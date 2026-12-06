@@ -1562,12 +1562,29 @@ def is_gpu_kernel_event(event: dict) -> bool:
 
 def infer_stage_from_annotation_name(name: str) -> Optional[str]:
     lowered = normalize_text(name).lower()
-    if not lowered:
-        return None
-    if "generation_1" in lowered or "decode" in lowered:
+    # vLLM emits request counts in both the short and detailed annotations.
+    batch = re.fullmatch(
+        r"execute_(?:[0-9]+_)?context_([0-9]+)(?:\([^)]*\))?"
+        r"_generation_([0-9]+)(?:\([^)]*\))?",
+        lowered,
+    )
+    if batch:
+        context, generation = map(int, batch.groups())
+        if context and generation:
+            return "mixed"
+        if generation:
+            return "decode"
+        return "extend" if context else None
+    step = re.match(r"step\[(extend|decode|mixed|verify|draft)(?:\s|\])", lowered)
+    if step:
+        return step[1]
+    if "decode" in lowered:
         return "decode"
-    if "generation_0" in lowered or "prefill" in lowered:
+    if "prefill" in lowered:
         return "extend"
+    generation = re.fullmatch(r"generation_([0-9]+)", lowered)
+    if generation:
+        return "decode" if int(generation[1]) else "extend"
     return None
 
 
@@ -1647,22 +1664,6 @@ def merge_stage_windows(annotations: Sequence[StageAnnotation]) -> List[StageWin
     return merged
 
 
-def resolve_stage_from_windows(
-    probe_ts: float,
-    windows: Sequence[StageWindow],
-) -> Tuple[Optional[str], Optional[float]]:
-    nearest_stage: Optional[str] = None
-    nearest_gap: Optional[float] = None
-    for window in windows:
-        if window.ts <= probe_ts <= window.end_ts + 1e-3:
-            return window.stage, 0.0
-        gap = min(abs(probe_ts - window.ts), abs(probe_ts - window.end_ts))
-        if nearest_gap is None or gap < nearest_gap:
-            nearest_gap = gap
-            nearest_stage = window.stage
-    return nearest_stage, nearest_gap
-
-
 def resolve_kernel_stage(
     *,
     kernel_ts: float,
@@ -1676,23 +1677,10 @@ def resolve_kernel_stage(
         if annotation is not None:
             return annotation.stage
     probe_ts = kernel_ts + 1e-3
-    nearest_stage: Optional[str] = None
-    nearest_gap: Optional[float] = None
     for windows in (gpu_annotations, cpu_annotations):
-        stage, gap = resolve_stage_from_windows(probe_ts, windows)
-        if gap == 0.0 and stage is not None:
-            return stage
-        if stage is not None and (
-            nearest_gap is None or (gap is not None and gap < nearest_gap)
-        ):
-            nearest_stage = stage
-            nearest_gap = gap
-    if (
-        nearest_stage is not None
-        and nearest_gap is not None
-        and nearest_gap <= 20_000.0
-    ):
-        return nearest_stage
+        for window in windows:
+            if window.ts <= probe_ts <= window.end_ts + 1e-3:
+                return window.stage
     return "all"
 
 
@@ -2096,7 +2084,7 @@ def group_kernels_by_stage(
 ) -> Dict[str, List[KernelEvent]]:
     grouped: DefaultDict[str, List[KernelEvent]] = defaultdict(list)
     for kernel in kernels:
-        stage = default_stage if default_stage != "all" else (kernel.stage or "all")
+        stage = default_stage if kernel.stage == "all" else kernel.stage
         grouped[stage].append(kernel)
     return dict(grouped)
 

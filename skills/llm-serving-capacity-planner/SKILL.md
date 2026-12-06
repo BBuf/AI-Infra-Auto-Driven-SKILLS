@@ -119,7 +119,12 @@ SGLang-only fields.
 The inspected SGLang source reserves runtime headroom from **pre-model-load
 free memory**: `headroom = pre_model_load_memory * (1 - mem_fraction_static)`.
 The KV budget starts from currently free memory minus this headroom and other
-model-specific reservations. It is not `post_weight_free * fraction`.
+model-specific reservations. For a startup failure, current SGLang reports
+a lower bound of
+`1 - (free_after_load - multimodal_reserve - draft_ring) / pre_load_free`.
+The ring reservation applies to eligible DFlash drafts.
+Read the separate activation/Mamba reserves and final pool count before
+using the bound for capacity. [Upstream sizing](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/mem_cache/kv_cache_configurator.py#L3428-L3506).
 Post-capture sizing may update target and eligible DFlash-family draft pools
 in one round. Sum target plus distinct draft-owner summaries per rank; a new
 target summary resets the round. VA upper bounds reserve address space rather
@@ -146,9 +151,10 @@ For standard GQA/MHA, each rank stores `max(1, num_key_value_heads // tp_size)` 
 
 Models like DeepSeek-V4 use CSA (Compressed Sliding Attention) and HCA
 (Hierarchical Context Attention) with sliding windows. This reduces per-token
-KV cache bytes compared to the theoretical full-attention calculation. The
-`bytes_per_full_token` reported in the log already accounts for this
-compression.
+KV cache bytes compared to the theoretical full-attention calculation. The logged `bytes_per_full_token` accounts for this compression.
+Use the
+logged `full_token` after fixed pools and page padding. Dividing the input
+budget by the coefficient alone overestimates capacity when these costs apply.
 
 ## Reporting Checklist
 
@@ -178,7 +184,7 @@ weight footprint.
 | Framework-specific checkpoints | SGLang and vLLM expose different memory checkpoints, so some fields are not comparable one-to-one | Report unknown fields and compare only shared, explicit evidence |
 | SWA compression models | Per-token KV bytes cannot be independently calculated from model config for CSA/HCA attention — the framework's internal SWA window parameters are needed | Use `bytes_per_full_token` from the log directly |
 | DeepGEMM JIT memory | The analyzer categorizes DeepGEMM JIT compilation memory as "other" because it is not explicitly reported in the log | Compare with nvidia-smi total for accurate accounting |
-| PP (Pipeline Parallelism) | Memory decomposition is per-rank; PP configurations may have uneven memory across stages | Specify `--target-rank` for each PP stage |
+| PP (Pipeline Parallelism) | Memory decomposition is per-rank; PP configurations may have uneven memory across stages | Separate logs by PP stage first, then use `--target-rank` for the TP rank in that stage |
 | MoE expert buffer | Some frameworks allocate additional buffers for expert routing that are not separately reported | Included in "model weights" or "other" depending on when allocated |
 
 ## References

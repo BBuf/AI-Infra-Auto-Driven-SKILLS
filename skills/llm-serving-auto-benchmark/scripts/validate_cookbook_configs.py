@@ -155,6 +155,13 @@ STATIC_SERVER_FLAGS = {
     },
 }
 
+NEGATIVE_FLAGS = {
+    ("vllm", "enable_chunked_prefill"): "--no-enable-chunked-prefill",
+    ("vllm", "enable_prefix_caching"): "--no-enable-prefix-caching",
+    ("vllm", "trust_remote_code"): "--no-trust-remote-code",
+    ("tokenspeed", "enable_prefix_caching"): "--disable-prefix-caching",
+}
+
 HELP_FILE_HINTS = {
     "sglang": ("sglang", "launch"),
     "vllm": ("vllm", "serve"),
@@ -167,6 +174,14 @@ def flag_name(framework: str, key: str) -> str:
     if framework in {"sglang", "vllm", "tokenspeed"}:
         return "--" + key.replace("_", "-")
     return "--" + key
+
+
+def _rendered_flag(framework: str, key: str, value: Any) -> str | None:
+    if value is None:
+        return None
+    if value is False:
+        return NEGATIVE_FLAGS.get((framework, key))
+    return flag_name(framework, key)
 
 
 def load_yaml(path: Path) -> dict[str, Any]:
@@ -230,10 +245,11 @@ def _command_tokens(
         command.append(model)
 
     for key, value in flags.items():
-        if value is None or value is False:
+        flag = _rendered_flag(framework, key, value)
+        if flag is None:
             continue
-        command.append(flag_name(framework, key))
-        if value is not True:
+        command.append(flag)
+        if not isinstance(value, bool):
             command.append(str(value))
 
     return command
@@ -275,6 +291,7 @@ def _known_flag(
     framework: str,
     key: str,
     help_flags: dict[str, set[str]] | None,
+    values: list[Any],
 ) -> bool:
     static_keys = STATIC_SERVER_FLAGS[framework]
     if key not in static_keys:
@@ -282,15 +299,21 @@ def _known_flag(
     if not help_flags or framework not in help_flags:
         return True
 
-    concrete = flag_name(framework, key).lstrip("-")
-    aliases = {concrete, concrete.replace("-", "_"), concrete.replace("_", "-")}
     if (
         framework == "tensorrt_llm"
         and key == "backend"
         and "backend" not in help_flags[framework]
     ):
         return True  # compatibility option deprecated on PyTorch-only current CLI
-    return bool(aliases & help_flags[framework])
+    for value in values:
+        flag = _rendered_flag(framework, key, value)
+        if flag is None:
+            continue
+        concrete = flag[2:]
+        aliases = {concrete, concrete.replace("-", "_"), concrete.replace("_", "-")}
+        if not aliases & help_flags[framework]:
+            return False
+    return True
 
 
 def _validate_framework(
@@ -324,7 +347,8 @@ def _validate_framework(
         errors.append(f"{framework}: server_command must be a string")
 
     for key in set(base_flags) | set(search_space):
-        if not _known_flag(framework, key, help_flags):
+        values = [base_flags.get(key), *_as_list(search_space.get(key))]
+        if not _known_flag(framework, key, help_flags, values):
             errors.append(f"{framework}: unknown or unsupported server flag {key!r}")
 
     if framework == "tensorrt_llm":

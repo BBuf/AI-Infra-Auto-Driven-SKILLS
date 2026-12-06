@@ -138,6 +138,7 @@ class SwKvMemoryCalc:
     bytes_per_full_token: float
     available_bytes_gb: float
     full_token: int
+    fixed_reservations_gib: Dict[str, float] = field(default_factory=dict)
 
 
 @dataclass
@@ -320,6 +321,12 @@ def parse_sw_kv_memory_calc(line: str) -> Optional[SwKvMemoryCalc]:
                 bytes_per_full_token=float(fields["bytes_per_full_token"]),
                 available_bytes_gb=float(fields["available_bytes"]),
                 full_token=int(fields["full_token"]),
+                fixed_reservations_gib={
+                    name: float(value)
+                    for name, value in re.findall(
+                        r"\b(\w+_fixed)=([\d.]+)\s+GB\b", line
+                    )
+                },
             )
     return None
 
@@ -507,6 +514,14 @@ class ParsedLog:
     kv_va_ranks: set = field(default_factory=set)
     framework: str = "unknown"  # "sglang" or "vllm"
     vllm: VllmMemoryInfo = field(default_factory=VllmMemoryInfo)
+
+    def sw_kv_for_rank(self, rank: int) -> Optional[SwKvMemoryCalc]:
+        return next((entry for entry in self.sw_kv_calcs if entry.rank == rank), None)
+
+    def memory_profile_for_rank(self, rank: int) -> Optional[MemoryProfiling]:
+        return next(
+            (entry for entry in self.memory_profilings if entry.rank == rank), None
+        )
 
 
 def parse_log(text: str) -> ParsedLog:
@@ -836,12 +851,6 @@ def decompose_memory(
         if ck.label == "load_weight_begin" and ck.rank == target_rank:
             avail_before_weight = ck.avail_gb
             break
-    # Fallback: use rank 0
-    if avail_before_weight is None:
-        for ck in parsed.checkpoints:
-            if ck.label == "load_weight_begin":
-                avail_before_weight = ck.avail_gb
-                break
 
     # Find memory_pool_end for target rank
     avail_after_pool = None
@@ -849,20 +858,6 @@ def decompose_memory(
         if ck.label == "memory_pool_end" and ck.rank == target_rank:
             avail_after_pool = ck.avail_gb
             break
-    if avail_after_pool is None:
-        for ck in parsed.checkpoints:
-            if ck.label == "memory_pool_end":
-                avail_after_pool = ck.avail_gb
-                break
-
-    # Find CUDA graph for target rank
-    cg_info = None
-    for cg in parsed.cuda_graphs:
-        if cg.rank == target_rank:
-            cg_info = cg
-            break
-    if cg_info is None and parsed.cuda_graphs:
-        cg_info = parsed.cuda_graphs[0]
 
     # Framework overhead
     if avail_before_weight is not None:
@@ -877,14 +872,7 @@ def decompose_memory(
     kv_pool_gb = None
 
     # Method 1: from Memory profiling line
-    mp_info = None
-    for mp in parsed.memory_profilings:
-        if mp.rank == target_rank:
-            mp_info = mp
-            break
-    if mp_info is None and parsed.memory_profilings:
-        mp_info = parsed.memory_profilings[0]
-
+    mp_info = parsed.memory_profile_for_rank(target_rank)
     if mp_info:
         kv_pool_gb = mp_info.rest_memory_gb
         bd.derivation["kv_pool"] = (
@@ -893,17 +881,11 @@ def decompose_memory(
 
     # Method 2: from SW KV memory calculation
     if kv_pool_gb is None:
-        sw_info = None
-        for dc in parsed.sw_kv_calcs:
-            if dc.rank == target_rank:
-                sw_info = dc
-                break
-        if sw_info is None and parsed.sw_kv_calcs:
-            sw_info = parsed.sw_kv_calcs[0]
+        sw_info = parsed.sw_kv_for_rank(target_rank)
         if sw_info:
             kv_pool_gb = sw_info.available_bytes_gb
             bd.derivation["kv_pool"] = (
-                f"available_bytes from SW KV memory calculation (rank {sw_info.rank})"
+                f"sizing budget from SW KV memory calculation (rank {sw_info.rank}, estimated)"
             )
 
     if kv_pool_gb is not None:
@@ -932,13 +914,6 @@ def decompose_memory(
         )
     else:
         bd.derivation["model_weights"] = "insufficient data to calculate"
-
-    # CUDA Graph
-    if cg_info:
-        bd.cuda_graph_gib = cg_info.mem_usage_gb
-        bd.derivation["cuda_graph"] = (
-            f"reported mem_usage from Capture cuda graph end (rank {cg_info.rank})"
-        )
 
     if (
         target_rank in parsed.kv_allocations
@@ -1058,12 +1033,14 @@ def estimate_concurrency(
 # ---------------------------------------------------------------------------
 
 
-def infer_gpu_from_log(parsed: ParsedLog, gpu_specs: Dict) -> Optional[str]:
+def infer_gpu_from_log(
+    parsed: ParsedLog, gpu_specs: Dict, target_rank: int = 0
+) -> Optional[str]:
     """Try to infer the GPU model from the log content."""
     # If avail_before_weight is known, try to match GPU HBM
     avail_before = None
     for ck in parsed.checkpoints:
-        if ck.label == "load_weight_begin":
+        if ck.label == "load_weight_begin" and ck.rank == target_rank:
             avail_before = ck.avail_gb
             break
 
@@ -1246,13 +1223,16 @@ def format_kv_pool_detail(
     lines.append("=" * 80)
     lines.append("")
 
-    if parsed.sw_kv_calcs:
-        dc = parsed.sw_kv_calcs[0]
+    dc = parsed.sw_kv_for_rank(bd.rank)
+    mp = parsed.memory_profile_for_rank(bd.rank)
+    if dc:
         lines.append(f"  Framework:          SGLang (SWA mode)")
         lines.append(
             f"  bytes_per_full_token: {dc.bytes_per_full_token:.2f} bytes ({dc.bytes_per_full_token / 1024:.2f} KB)"
         )
-        lines.append(f"  KV Pool capacity:   {dc.available_bytes_gb:.2f} GiB")
+        lines.append(f"  KV sizing budget:   {dc.available_bytes_gb:.2f} GiB")
+        for name, gib in dc.fixed_reservations_gib.items():
+            lines.append(f"  {name}: {gib:.2f} GiB")
         lines.append(f"  full_token count:   {dc.full_token}")
         lines.append(f"  KV dtype:           {kv_dtype}")
         if mc:
@@ -1264,8 +1244,7 @@ def format_kv_pool_detail(
                 lines.append(
                     f"  (SWA compression: theoretical KV >> actual due to sliding window)"
                 )
-    elif parsed.memory_profilings:
-        mp = parsed.memory_profilings[0]
+    elif mp:
         lines.append(f"  Framework:          SGLang")
         lines.append(f"  mem_fraction_static: {mp.mem_fraction_static}")
         lines.append(
@@ -1353,7 +1332,10 @@ def format_tuning_suggestions(
             )
 
     # FP8 KV suggestion
-    if "fp8" not in kv_dtype.lower():
+    if (
+        kv_dtype.lower() in {"bf16", "bfloat16", "fp16", "float16"}
+        and not parsed.sw_kv_calcs
+    ):
         est_tokens = (
             parsed.final_info.max_total_num_tokens * 2 if parsed.final_info else "N/A"
         )
@@ -1377,7 +1359,7 @@ def format_tuning_suggestions(
             lines.append(s)
     else:
         lines.append("")
-        lines.append("  Current configuration appears well-tuned.")
+        lines.append("  No tuning estimate from the supplied log.")
 
     lines.append("")
     return "\n".join(lines)
@@ -1430,15 +1412,15 @@ def generate_report(
     if smi_entries:
         sections.append(format_smi_table(smi_entries))
 
-    # KV pool detail
-    if sa:
+    # Sizing evidence can be present even when the log starts after server_args.
+    if sa or parsed.sw_kv_for_rank(bd.rank) or parsed.memory_profile_for_rank(bd.rank):
         sections.append(
             format_kv_pool_detail(
                 parsed,
                 bd,
-                mc,
-                kv_dtype=sa.kv_cache_dtype,
-                tp_size=sa.tp_size,
+                mc if sa else None,
+                kv_dtype=sa.kv_cache_dtype if sa else "unknown",
+                tp_size=sa.tp_size if sa else 1,
             )
         )
 
@@ -1525,15 +1507,17 @@ def generate_json_report(
         },
     }
 
-    if parsed.sw_kv_calcs:
-        dc = parsed.sw_kv_calcs[0]
+    dc = parsed.sw_kv_for_rank(bd.rank)
+    mp = parsed.memory_profile_for_rank(bd.rank)
+    if dc:
         report["kv_pool"] = {
             "bytes_per_full_token": dc.bytes_per_full_token,
             "available_bytes_gib": dc.available_bytes_gb,
             "full_token_count": dc.full_token,
         }
-    elif parsed.memory_profilings:
-        mp = parsed.memory_profilings[0]
+        if dc.fixed_reservations_gib:
+            report["kv_pool"]["fixed_reservations_gib"] = dc.fixed_reservations_gib
+    elif mp:
         report["kv_pool"] = {
             "available_gpu_memory_gib": mp.available_gpu_memory_gb,
             "total_gpu_memory_gib": mp.total_gpu_memory_gb,
@@ -1637,7 +1621,7 @@ def main():
     if args.gpu:
         gpu_key = GPU_ALIAS.get(args.gpu.lower(), args.gpu.lower())
     else:
-        gpu_key = infer_gpu_from_log(parsed, gpu_specs)
+        gpu_key = infer_gpu_from_log(parsed, gpu_specs, args.target_rank)
 
     # Get HBM
     gpu_hbm_gib = 0.0
@@ -1645,13 +1629,16 @@ def main():
         gpu_hbm_gib = gpu_specs[gpu_key].get("hbm_gb", 0)
     else:
         # Try to infer from nvidia-smi or log
-        if smi_entries:
-            total_mib = smi_entries[0].memory_used_mib + smi_entries[0].memory_free_mib
+        card = next(
+            (entry for entry in smi_entries if entry.index == args.target_rank), None
+        )
+        if card:
+            total_mib = card.memory_used_mib + card.memory_free_mib
             gpu_hbm_gib = total_mib / 1024.0
         elif parsed.checkpoints:
             # avail_before_weight + ~2GB framework = approximate HBM
             for ck in parsed.checkpoints:
-                if ck.label == "load_weight_begin":
+                if ck.label == "load_weight_begin" and ck.rank == args.target_rank:
                     gpu_hbm_gib = ck.avail_gb + 2.0  # rough estimate
                     break
 
@@ -1675,9 +1662,8 @@ def main():
     concurrency = []
     if parsed.final_info:
         kv_pool_gib = bd.kv_pool_gib
-        bytes_per_full_token = 0.0
-        if parsed.sw_kv_calcs:
-            bytes_per_full_token = parsed.sw_kv_calcs[0].bytes_per_full_token
+        calc = parsed.sw_kv_for_rank(args.target_rank)
+        bytes_per_full_token = calc.bytes_per_full_token if calc else 0.0
 
         kv_dtype = parsed.server_args.kv_cache_dtype if parsed.server_args else "bf16"
 

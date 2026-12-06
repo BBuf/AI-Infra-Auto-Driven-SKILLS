@@ -7,6 +7,9 @@ into something repeatable.
 
 ### Request dump
 
+On current builds, set `SGLANG_ADMIN_API_KEY` to the configured admin key
+before running the logging CLI. Omitted options retain their server values.
+
 ```bash
 python3 -m sglang.srt.managers.configure_logging \
   --url http://127.0.0.1:30000 \
@@ -249,15 +252,6 @@ Code reading indicates stock SafeUnpickler rejects embedded `ServerArgs`.
 Use `replay_trusted_request_dump.py` for locally captured, trusted dumps when
 stock replay rejects them. This has not been verified with a real GPU crash
 dump. Stock folder replay is non-recursive: point it at the hostname folder.
-
-On keyed Python servers use curl instead of the stock unauthenticated logging CLI:
-
-```bash
-curl -X POST http://127.0.0.1:30000/configure_logging \
-  -H "Authorization: Bearer $SGLANG_ADMIN_API_KEY" \
-  -H 'Content-Type: application/json' \
-  -d '{"log_requests":true,"dump_requests_folder":"/tmp/requests","dump_requests_threshold":1}'
-```
 
 `--crash-dump-folder X` alone enables CUDA coredump environment defaults and
 writes `X/<hostname>/core.cuda.<timestamp>.<pid>`; the `cuda_coredump_*` examples

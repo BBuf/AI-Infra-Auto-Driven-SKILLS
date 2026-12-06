@@ -56,7 +56,7 @@ frameworks:
     base_server_flags:
       tp_size: 4
       reasoning_parser: glm45
-      tool_call_parser: glm45
+      tool_call_parser: glm
       model_path: zai-org/Glyph
       mem_fraction_static: 0.82
     search_space:

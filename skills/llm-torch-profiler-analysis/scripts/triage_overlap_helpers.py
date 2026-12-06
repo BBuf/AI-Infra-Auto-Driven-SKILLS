@@ -541,7 +541,7 @@ def group_events_by_stage(
 ) -> Dict[str, List[KernelEvent]]:
     grouped: Dict[str, List[KernelEvent]] = defaultdict(list)
     for event in events:
-        stage = default_stage if default_stage != "all" else (event.stage or "all")
+        stage = default_stage if event.stage == "all" else event.stage
         grouped[stage].append(event)
     return dict(grouped)
 

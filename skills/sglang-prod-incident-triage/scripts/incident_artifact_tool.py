@@ -53,7 +53,7 @@ def request_text(
     url = parse.urljoin(base_url.rstrip("/") + "/", path.lstrip("/"))
     req = request.Request(url)
     if token:
-        req.add_header("Authorization", f"Bearer {token}")
+        req.add_unredirected_header("Authorization", f"Bearer {token}")
     try:
         with request.urlopen(req, timeout=timeout) as resp:
             body = resp.read().decode("utf-8", errors="replace")
@@ -112,6 +112,7 @@ def collect_bundle(
     token: Optional[str],
     outdir: Optional[str],
     timeout: float,
+    admin_token: Optional[str] = None,
 ) -> Path:
     timestamp = time.strftime("%Y%m%d_%H%M%S")
     bundle_dir = Path(outdir or f"./incident_bundle_{timestamp}").resolve()
@@ -131,22 +132,21 @@ def collect_bundle(
         result = request_endpoint(
             base_url,
             path,
-            token,
+            (admin_token or token) if path == "/hicache/storage-backend" else token,
             parse_json=(kind == "json"),
             timeout=max(timeout, 25.0) if path.startswith("/health") else timeout,
         )
         output_path = bundle_dir / filename
-        if kind == "text" and result.get("ok"):
-            write_text(output_path, str(result.get("text", "")))
+        if kind == "text":
+            error_path = bundle_dir / f"{filename}.error.json"
+            if result.get("ok"):
+                write_text(output_path, str(result.get("text", "")))
+                error_path.unlink(missing_ok=True)
+            else:
+                write_json(error_path, result)
+                output_path.unlink(missing_ok=True)
         else:
-            write_json(
-                (
-                    output_path
-                    if kind == "json"
-                    else bundle_dir / f"{filename}.error.json"
-                ),
-                result,
-            )
+            write_json(output_path, result)
         summary_lines.append(format_summary_line(filename, result))
 
     write_text(
@@ -303,6 +303,7 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
     )
     running_reqs = sum_loads("num_running_reqs")
     waiting_reqs = sum_loads("num_waiting_reqs")
+    unreceived_reqs = sum_loads("num_unreceived_reqs")
 
     ttft_avg = safe_div(
         metric_sum(metrics, "sglang:time_to_first_token_seconds_sum"),
@@ -331,6 +332,9 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
             "ready_ok": endpoint_ok(bundle_dir, "ready"),
             "ready_collected": (bundle_dir / "ready.txt").exists()
             or (bundle_dir / "ready.txt.error.json").exists(),
+            "ready_status": (load_json(bundle_dir / "ready.txt.error.json") or {}).get(
+                "status", 200 if endpoint_ok(bundle_dir, "ready") else None
+            ),
             "health_status": (
                 load_json(bundle_dir / "health.txt.error.json") or {}
             ).get("status", 200 if endpoint_ok(bundle_dir, "health") else None),
@@ -375,7 +379,9 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
             "token_capacity": memory_usage.get("token_capacity"),
         },
         "point_in_time_load": {
+            "process_start_time": loads_info.get("process_start_time"),
             "running_reqs": running_reqs,
+            "unreceived_reqs": unreceived_reqs,
             "waiting_reqs": waiting_reqs,
             "total_reqs": (
                 running_reqs + waiting_reqs
@@ -391,6 +397,8 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
                     key: row.get(key)
                     for key in (
                         "dp_rank",
+                        "num_unreceived_reqs",
+                        "num_unreceived_uncached_tokens",
                         "token_usage",
                         "cache_hit_rate",
                         "utilization",
@@ -422,7 +430,7 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
     running_reqs = point_in_time_load.get("running_reqs")
     waiting_reqs = point_in_time_load.get("waiting_reqs")
 
-    if health["ready_collected"] and health["health_ok"] and not health["ready_ok"]:
+    if health["ready_status"] == 503 and health["health_ok"]:
         add_signal(
             signals,
             "/ready failed while /health succeeded: check paused/draining state.",
@@ -454,6 +462,11 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
         add_signal(
             signals,
             "Speculative accept length <= 1; compare with the previous baseline for speculative collapse.",
+        )
+    if is_positive_number(unreceived_reqs):
+        add_signal(
+            signals,
+            f"The frontend reports {unreceived_reqs} pushed requests beyond scheduler intake at snapshot time.",
         )
     if is_positive_number(waiting_reqs):
         add_signal(
@@ -489,10 +502,10 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
             signals,
             f"Prefill forward dominates quick stage timing: prefill_forward~{fmt_float(prefill_forward)}s vs request_process~{fmt_float(request_process)}s.",
         )
-    if running_reqs == 0 and waiting_reqs == 0:
+    if running_reqs == 0 and waiting_reqs == 0 and not unreceived_reqs:
         add_signal(
             signals,
-            "Bundle snapshot was captured while the server was effectively idle. Reproduce under live traffic or replayed workload if the problem is intermittent.",
+            "The snapshot shows no running or waiting requests. Recollect during traffic if the problem is intermittent.",
         )
 
     return summary
@@ -525,6 +538,7 @@ def render_bundle_text(summary: Dict[str, Any]) -> str:
         f"graph_gb={fmt_float(capacity.get('graph_gb'))}",
         "Point-in-time load: "
         f"running={load.get('running_reqs')} waiting={load.get('waiting_reqs')} total={load.get('total_reqs')} "
+        f"unreceived={load.get('unreceived_reqs')} "
         f"token_usage={fmt_float(load.get('token_usage'))} throughput={fmt_float(load.get('avg_throughput'))} "
         f"cache_hit_rate={fmt_float(load.get('cache_hit_rate'))}",
         "Metrics: "
@@ -720,6 +734,11 @@ def main() -> int:
         default=os.environ.get("SGLANG_BEARER_TOKEN"),
         help="Bearer token for protected endpoints. Defaults to $SGLANG_BEARER_TOKEN.",
     )
+    collect_parser.add_argument(
+        "--admin-token",
+        default=os.environ.get("SGLANG_ADMIN_API_KEY"),
+        help="Admin key for HiCache status. Defaults to $SGLANG_ADMIN_API_KEY, then --token.",
+    )
     collect_parser.add_argument("--outdir", default=None)
     collect_parser.add_argument("--timeout", type=float, default=10.0)
 
@@ -743,7 +762,7 @@ def main() -> int:
 
     if args.command == "collect-bundle":
         bundle_dir = collect_bundle(
-            args.base_url, args.token, args.outdir, args.timeout
+            args.base_url, args.token, args.outdir, args.timeout, args.admin_token
         )
         print(bundle_dir)
         return 0

@@ -15,7 +15,7 @@ from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
 from typing import Callable, Dict, Iterable, List, Optional, Sequence, Tuple
-from urllib import request
+from urllib import error, request
 
 STAGE_ORDER = {"extend": 0, "prefill": 0, "decode": 1, "all": 2}
 FRAMEWORK_LABELS = {
@@ -470,11 +470,13 @@ def resolve_framework(
 
 
 def parse_stage(path: Path) -> str:
-    # The file or nearest stage directory wins over a label in an ancestor.
+    # SGLang/TokenSpeed append the actual stage after the user-supplied prefix
+    # and rank. The helper also appends its workload to vLLM's session prefix.
+    # Within the closest labeled component the last stage therefore wins.
     for part in reversed(path.parts[-6:]):
-        match = re.search(r"(?:^|[-_])(extend|prefill|decode)(?=[._-]|$)", part, re.I)
-        if match:
-            return "decode" if match[1].lower() == "decode" else "extend"
+        labels = re.findall(r"(?:^|[-_])(extend|prefill|decode)(?=[._-]|$)", part, re.I)
+        if labels:
+            return "decode" if labels[-1].lower() == "decode" else "extend"
     return "all"
 
 
@@ -493,7 +495,7 @@ def parse_tp_rank(path: Path) -> Optional[int]:
 
 def is_zero_replica(path: Path) -> bool:
     indices = re.findall(
-        r"(?:^|[_-])(?:dp|pp|ep|dcp|rank)[_-]?(\d+)(?=[_.-]|$)",
+        r"(?:^|[_-])(?:dp|pp|ep|pcp|dcp|rank)[_-]?(\d+)(?=[_.-]|$)",
         path.name,
         re.IGNORECASE,
     )
@@ -1129,8 +1131,17 @@ def run_sglang_profiler(
         data=json.dumps(payload).encode("utf-8"),
         headers={"Content-Type": "application/json"},
     )
-    with request.urlopen(req, timeout=300.0):
-        pass
+    try:
+        with request.urlopen(req, timeout=300.0):
+            pass
+    except error.HTTPError as exc:
+        if exc.code in {401, 403}:
+            raise RuntimeError(
+                f"SGLang /start_profile returned HTTP {exc.code}. "
+                "Current servers require --admin-api-key and an admin bearer "
+                "for profiler control. Use authenticated native capture, then --input."
+            ) from exc
+        raise
 
     if probe_plan.capture_requests > 0:
         try:

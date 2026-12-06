@@ -1,5 +1,14 @@
 # SGLang DeepSeek V4.1 Model PR Optimization History
 
+## December 6 dispatch review
+
+### PR #48456 - [Perf] [NVIDIA] dsv41: Run the side-stream mHC mix in BF16x3 for Blackwell decode batches
+
+- Status/date: merged / 2026-11-11 22:39 UTC
+- Reviewed the full [PR diff](https://github.com/sgl-project/sglang/pull/48456/files), 182 lines across three files (+75/−23). The goal was to reduce interference between the FFN-side mHC projection and MegaMoE during Blackwell decode.
+- In `deepseek_v4_mhc.py`, `_mix_stats_impl` selects the small BF16x3 grid for 32–256 contiguous BF16 rows on eligible SM100-family devices excluding SM107. It needs cached weight parts, enabled DeepGEMM prenorm and batch-invariant mode off. The row predicate can also match short prefill. [Current caller](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/models/deepseek_v4_mhc.py#L400-L450)
+- `hc_mix_stats_sinkhorn_bf16x3` in `kernels/ops/layernorm/mhc.py` sets `slices, block_m = 64, 64` for this grid. `test_blackwell_compensated_mhc` in `test_mhc_kernels.py` checks dispatch around 256/257 and 4095/4096 rows and compares the BF16x3 triplet with an FP64 reference. To reproduce the performance result, time the decode step with the concurrent MoE work. GPU results belong to the upstream experiment.
+
 ## Implementation File Coverage
 
 | File | Git-traced PRs |
@@ -90,7 +99,7 @@
 
 - Git-traced PRs: 39
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 39
+- PRs in the October inventory below: 39
 - File trace command: `git log --name-only -- <model-files>`
 - Diff audit source: GitHub Pull Request files API
 

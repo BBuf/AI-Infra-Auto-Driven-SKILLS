@@ -48,6 +48,58 @@ def test_collect_health_waits_for_server_verdict(tmp_path, monkeypatch):
     assert calls['/ready'] == 10
 
 
+def test_intake_backlog_on_second_rank_is_visible(tmp_path):
+    loads = [
+        {"dp_rank": rank, "num_running_reqs": 0, "num_waiting_reqs": 0,
+         "num_unreceived_reqs": count, "num_unreceived_uncached_tokens": count * 10}
+        for rank, count in enumerate([0, 4])
+    ]
+    (tmp_path / "loads_all.json").write_text(json.dumps({"loads": loads}))
+    result = MODULE.build_bundle_summary(tmp_path)
+    load = result["point_in_time_load"]
+    assert load["total_reqs"] == 0  # Scheduler's running + waiting requests.
+    assert load["unreceived_reqs"] == 4
+    assert load["per_rank"][1]["num_unreceived_uncached_tokens"] == 40
+    assert "unreceived=4" in MODULE.render_bundle_text(result)
+    assert any("4 pushed requests" in s for s in result["signals"])
+    assert not any("no running or waiting" in s for s in result["signals"])
+
+
+def test_recollect_replaces_probe_status_and_selects_hicache_key(tmp_path, monkeypatch):
+    calls = {}
+
+    def request(base_url, path, token, parse_json, timeout):
+        calls[path] = token
+        status = ready_status if path == "/ready" else 200
+        return {"ok": status == 200, "status": status, "text": "", "json": {}}
+
+    monkeypatch.setattr(MODULE, "request_endpoint", request)
+    for ready_status in (200, 404, 200):
+        MODULE.collect_bundle("http://test", "api", str(tmp_path), 10, admin_token="admin")
+        result = MODULE.build_bundle_summary(tmp_path)
+        assert result["health"]["ready_status"] == ready_status
+        assert result["health"]["ready_ok"] == (ready_status == 200)
+        assert not any("paused/draining" in s for s in result["signals"])
+    assert calls.pop("/hicache/storage-backend") == "admin"
+    assert set(calls.values()) == {"api"}
+
+
+def test_probe_credentials_stay_at_original_url(monkeypatch):
+    from urllib.request import HTTPRedirectHandler
+
+    def redirect(req, timeout):
+        assert req.get_header("Authorization") == "Bearer test-only"
+        redirected = HTTPRedirectHandler().redirect_request(
+            req, None, 302, "Found", {}, "https://other.example/probe"
+        )
+        assert redirected.get_header("Authorization") is None
+        raise TimeoutError("test transport")
+
+    monkeypatch.setattr(MODULE.request, "urlopen", redirect)
+    result = MODULE.request_text("https://service.example", "/hicache/storage-backend", "test-only")
+    assert result == (False, -1, "TimeoutError: test transport")
+
+
 def test_dump_resolved_config_fallback(tmp_path):
     dump = tmp_path / 'dump.pkl'
     dump.write_bytes(pickle.dumps({'server_args': None, 'resolved_config': {'model_path': 'public/model', 'tp_size': 2}, 'config_updates': {'dtype': 'bf16'}, 'requests': []}))

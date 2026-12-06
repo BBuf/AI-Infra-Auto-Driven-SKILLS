@@ -71,12 +71,10 @@ Return:
 
 ### 1. Collect a baseline bundle
 
-Confirm the ingress and build first. Current Rust route assembly includes
-load, metrics (when enabled), HiCache and profile controls but no `/ready`
-route (it is only exempt from auth), so `/ready` returns 404 there; Python
-route parity is not universal. A 404 can mean an older build, an unmounted
-optional route or an ingress difference. Record status and response body,
-then consult the actual route module. Health/readiness are different checks.
+Record which ingress and build served the bundle. Current Python and Rust
+ingresses expose `/ready`. A 503 is a readiness verdict. A 404 can identify
+an older build or a route missing from the proxy. Each Rust listener reports
+one scheduler's load as rank 0, so keep its address with the snapshot.
 
 If a live server is reachable, collect a read-only bundle before anything more
 intrusive:
@@ -90,14 +88,8 @@ python3 scripts/incident_artifact_tool.py summarize-bundle \
   /tmp/incident_bundle
 ```
 
-If the server is protected:
-
-```bash
-python3 scripts/incident_artifact_tool.py collect-bundle \
-  --base-url http://127.0.0.1:30000 \
-  --token "$SGLANG_BEARER_TOKEN" \
-  --outdir /tmp/incident_bundle
-```
+For a keyed server, set `SGLANG_BEARER_TOKEN` to its API key. Set
+`SGLANG_ADMIN_API_KEY` separately when collecting HiCache status.
 
 The bundle script collects:
 
@@ -126,8 +118,8 @@ Use the summary for a quick read on:
 - point-in-time queue and token usage
 - TTFT / E2E / queue-time heuristics from Prometheus metrics
 
-If the summary says the bundle was captured while the server was idle, recollect
-it during traffic or move quickly to dump plus replay.
+If running and waiting read zero, check for requests pushed since the last
+scheduler snapshot. Recollect during traffic or move quickly to dump plus replay.
 
 If no live server is reachable, start from the best dump or log already available:
 

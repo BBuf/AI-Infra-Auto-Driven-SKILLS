@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import contextlib
+import gzip
 import importlib.util
 import io
 import json
@@ -33,6 +34,10 @@ def load_module():
         return module
     finally:
         sys.path.remove(str(SCRIPT_DIR))
+
+
+def duration_event(category: str, name: str, ts: int, dur: int) -> dict:
+    return {"cat": category, "name": name, "ph": "X", "ts": ts, "dur": dur, "pid": 0, "tid": 2}
 
 
 class KernelStub:
@@ -184,6 +189,20 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
             all_selected, _ = common.discover_trace_targets(path, all_traces=True)
             self.assertEqual(len(all_selected), 3)
 
+    def test_vllm_rank_suffix_excludes_nonzero_prefill_context_replica(self):
+        common = sys.modules["profile_common"]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            paths = [
+                root / f"dp0_pp0_tp0_pcp{pcp}_dcp0_ep0.1.pt.trace.json"
+                for pcp in (0, 1)
+            ]
+            for index, path in enumerate(paths):
+                path.write_text('{"traceEvents":[]}')
+                os.utime(path, (index + 1, index + 1))
+            traces, _ = common.discover_trace_targets(root, all_traces=False)
+            self.assertEqual(traces, [paths[0].resolve()])
+
     def test_runtime_discovery_excludes_capture_and_viztracer(self):
         common = sys.modules["profile_common"]
         with tempfile.TemporaryDirectory() as tmp:
@@ -198,6 +217,101 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
                 [p.name for p in common.discover_trace_files(root, recursive=True)],
                 ["worker.trace.json"],
             )
+
+    def test_annotations_split_real_phases_inside_a_labeled_capture(self):
+        names = [
+            (
+                "execute_9_context_0(sq0sk0sqsq0sqsk0)_generation_9(sq9sk90sqsq9sqsk90)",
+                "decode",
+            ),
+            ("execute_context_2(7)_generation_16(16)", "mixed"),
+            ("execute_context_2(7)_generation_0(0)", "extend"),
+            ("step[EXTEND bs=2 toks=7]", "extend"),
+            ("step[VERIFY bs=2]", "verify"),
+            ("step[DRAFT bs=2]", "draft"),
+        ]
+        events = []
+        for index, (annotation, _) in enumerate(names):
+            start = 10 * index
+            events.append(duration_event("gpu_user_annotation", annotation, start, 5))
+            events.append(duration_event("kernel", f"k{index}", start + 1, 1))
+        events.append(duration_event("kernel", "outside", 60, 1))
+        trace = {"traceEvents": events}
+        kernels, *_ = self.mod.kernel_helpers.extract_trace_data(trace)
+        overlap, _ = self.mod.overlap_helpers.extract_kernel_events(trace, None)
+        expected = {f"k{i}": phase for i, (_, phase) in enumerate(names)}
+        expected["outside"] = "decode"
+        for grouped in (
+            self.mod.kernel_helpers.group_kernels_by_stage(kernels, "decode"),
+            self.mod.overlap_helpers.group_events_by_stage(overlap, "decode"),
+        ):
+            actual = {
+                event.name: phase for phase, group in grouped.items() for event in group
+            }
+            self.assertEqual(actual, expected)
+        self.assertIsNone(self.mod.pick_stage_value({"extend": object()}, "decode"))
+
+    def test_matching_capture_supplies_each_stage_when_rounds_overlap(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            traces = []
+            for capture in ("prefill", "decode"):
+                events = []
+                for index, phase in enumerate(("EXTEND", "DECODE")):
+                    start = 10 * index
+                    events.append(duration_event("gpu_user_annotation", f"step[{phase} bs=2]", start, 5))
+                    events.append(duration_event("kernel", f"{capture}_round_{phase}", start + 1, 1))
+                path = root / f"{capture}-TP-0.trace.json"
+                path.write_text(json.dumps({"traceEvents": events}))
+                traces.append(path)
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                self.assertEqual(
+                    self.mod.main(["--input", str(root), "--framework", "sglang"]), 0
+                )
+            self.assertIn("prefill_round_EXTEND", output.getvalue())
+            self.assertIn("decode_round_DECODE", output.getvalue())
+            self.assertNotIn("decode_round_EXTEND", output.getvalue())
+            self.assertNotIn("prefill_round_DECODE", output.getvalue())
+            bundles = self.mod.build_overlap_stage_bundle_map(
+                traces, label_prefix="test", server_args=None, pid_substring=None
+            )
+            self.assertEqual(
+                {stage: bundle.trace_path for stage, bundle in bundles.items()},
+                {"extend": traces[0], "decode": traces[1]},
+            )
+
+    def test_sglang_control_rejection_explains_admin_key(self):
+        common = sys.modules["profile_common"]
+        with (
+            tempfile.TemporaryDirectory() as tmp,
+            mock.patch.object(common, "try_get_json", return_value=None),
+        ):
+            for code in (401, 403, 500):
+                failure = common.error.HTTPError(
+                    "http://server/start_profile", code, "", {}, None
+                )
+                with (
+                    self.subTest(code=code),
+                    mock.patch.object(common.request, "urlopen", side_effect=failure),
+                ):
+                    expected = (
+                        RuntimeError if code in {401, 403} else common.error.HTTPError
+                    )
+                    with self.assertRaises(expected) as raised:
+                        common.run_sglang_profiler(
+                            "http://server",
+                            tmp,
+                            5,
+                            False,
+                            False,
+                            None,
+                            common.ProbePlan("x", 1, 0, 1, 0),
+                            0,
+                        )
+                    if code in {401, 403}:
+                        self.assertIn("--admin-api-key", str(raised.exception))
+                failure.close()
 
     def test_sglang_declared_v2_fails_before_control_requests(self):
         common = sys.modules["profile_common"]
@@ -526,6 +640,30 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
             [set(payload["kernels"]) for payload in payloads_seen_by_overlap],
             [{"k_extend"}, {"k_decode"}],
         )
+
+    def test_native_trace_stage_wins_over_session_prefix_and_directory(self):
+        common = sys.modules["profile_common"]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp).resolve() / "prefill-campaign"
+            paths = []
+            for stage in ("EXTEND", "DECODE"):
+                path = root / "decode-run" / f"decode-1777000000.1-TP-0-DP-0-EP-0-{stage}.trace.json.gz"
+                path.parent.mkdir(parents=True, exist_ok=True)
+                with gzip.open(path, "wt") as trace:
+                    json.dump({"traceEvents": []}, trace)
+                paths.append(path)
+            self.assertEqual([common.parse_stage(p) for p in paths], ["extend", "decode"])
+            selected, _ = common.discover_trace_targets(root, all_traces=False)
+            self.assertEqual(selected, paths)
+
+            for name, expected in [
+                ("prefill-1777000000.1-TP-0-DECODE.trace.json.gz", "decode"),
+                ("decode-request-DP0-TP0-EXTEND.trace.json.gz", "extend"),
+                ("decode-label-TP-0-prefill.trace.json.gz", "extend"),
+                ("prefill-label-decode_dp0_pp0_tp0_rank0.123.pt.trace.json.gz", "decode"),
+            ]:
+                with self.subTest(name=name):
+                    self.assertEqual(common.parse_stage(root / name), expected)
 
     def test_stage_parser_uses_parent_workload_directories(self) -> None:
         self.assertEqual(
