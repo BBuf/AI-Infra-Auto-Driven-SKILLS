@@ -391,7 +391,8 @@ def build_mapping_kernel_map(trace_paths: Sequence[Path], framework: str) -> dic
 
 
 def stage_index(stage: str) -> int:
-    return {"extend": 0, "prefill": 0, "decode": 1, "all": 2}.get(stage, 99)
+    order = ("extend", "prefill", "decode", "mixed", "verify", "draft", "all")
+    return order.index(stage) if stage in order else len(order)
 
 
 def sample_kernels_for_mapping(
@@ -427,9 +428,14 @@ def pick_stage_value(stage_to_value: Dict[str, object], stage: str) -> Optional[
         return stage_to_value[stage]
     if "all" in stage_to_value:
         return stage_to_value["all"]
-    if len(stage_to_value) == 1:
-        return next(iter(stage_to_value.values()))
     return None
+
+
+def prefer_stage_trace(stage: str, trace: Path, previous: Optional[Path]) -> bool:
+    # Prefer a capture driven for this stage when another round includes it too.
+    return previous is None or (
+        parse_stage(trace) == stage and parse_stage(previous) != stage
+    )
 
 
 def render_stages(stage_to_value: Dict[str, object]) -> List[str]:
@@ -461,7 +467,10 @@ def build_overlap_stage_bundle_map(
         default_stage = parse_stage(trace_path)
         stage_groups = overlap_helpers.group_events_by_stage(events, default_stage)
         for stage in render_stages(stage_groups):
-            if stage in stage_bundles:
+            existing = stage_bundles.get(stage)
+            if not prefer_stage_trace(
+                stage, trace_path, existing.trace_path if existing else None
+            ):
                 continue
             stage_bundles[stage] = overlap_helpers.TraceBundle(
                 label=f"{label_prefix}-{stage}",
@@ -655,8 +664,9 @@ def run_triage(args: argparse.Namespace) -> int:
 
     mapping_kernel_map = build_mapping_kernel_map(mapping_traces, mapping_framework)
 
-    kernel_rows_rendered: List[dict] = []
-    fuse_rows_rendered: List[dict] = []
+    kernel_rows_by_stage: Dict[str, List[dict]] = {}
+    fuse_rows_by_stage: Dict[str, List[dict]] = {}
+    formal_stage_paths: Dict[str, Path] = {}
     formal_stage_payloads: Dict[str, dict] = {}
 
     for formal_trace in formal_traces:
@@ -667,13 +677,22 @@ def run_triage(args: argparse.Namespace) -> int:
         if not kernels:
             continue
         default_stage = parse_stage(formal_trace)
-        stage_groups = kernel_helpers.group_kernels_by_stage(kernels, default_stage)
+        stage_groups = {
+            stage: events
+            for stage, events in kernel_helpers.group_kernels_by_stage(
+                kernels, default_stage
+            ).items()
+            if prefer_stage_trace(stage, formal_trace, formal_stage_paths.get(stage))
+        }
         formal_cpu_ops_by_external_id = kernel_helpers.build_cpu_op_index(cpu_ops)
         formal_launches_by_correlation = kernel_helpers.build_launch_index(
             launch_events
         )
         formal_site_context_cache = {}
         for stage_name, stage_kernels in stage_groups.items():
+            formal_stage_paths[stage_name] = formal_trace
+            kernel_rows_by_stage[stage_name] = []
+            fuse_rows_by_stage[stage_name] = []
             local_site_stats = kernel_helpers.aggregate_kernel_sites(
                 stage_kernels,
                 formal_cpu_ops_by_external_id,
@@ -717,7 +736,7 @@ def run_triage(args: argparse.Namespace) -> int:
                 share_pct = kernel_helpers.pct(row.total_us, total_us)
                 if share_pct < MIN_RENDER_SHARE_PCT:
                     continue
-                kernel_rows_rendered.append(
+                kernel_rows_by_stage[stage].append(
                     {
                         "stage": stage,
                         "kernel": row.name,
@@ -738,7 +757,7 @@ def run_triage(args: argparse.Namespace) -> int:
                 share_pct = kernel_helpers.pct(item.related_us, total_us)
                 if share_pct < MIN_RENDER_SHARE_PCT:
                     continue
-                fuse_rows_rendered.append(
+                fuse_rows_by_stage[stage].append(
                     {
                         "stage": stage,
                         "pattern": item.pattern,
@@ -752,6 +771,10 @@ def run_triage(args: argparse.Namespace) -> int:
                     }
                 )
 
+    kernel_rows_rendered = [
+        row for rows in kernel_rows_by_stage.values() for row in rows
+    ]
+    fuse_rows_rendered = [row for rows in fuse_rows_by_stage.values() for row in rows]
     overlap_rows_rendered: List[dict] = []
     if not single_trace_mode:
         mapping_overlap_bundles = build_overlap_stage_bundle_map(

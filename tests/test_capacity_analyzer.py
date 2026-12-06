@@ -711,3 +711,34 @@ def test_post_capture_dflash_drafts_add_to_target_and_reset_each_round():
     parsed = parse_log(log)
     assert decompose_memory(parsed, 80).kv_pool_gib == 30
     assert decompose_memory(parsed, 80, target_rank=1).kv_pool_gib == 28.5
+
+
+def test_dsv4_capacity_reports_follow_selected_tp_rank(tmp_path):
+    import subprocess
+
+    log = tmp_path / "interleaved.log"
+    log.write_text(
+        "sglang\n"
+        "[TP1] DSV4 memory calculation: bytes_per_full_token=400, available_bytes=11.25 GB, c128_state_fixed=0.50 GB, full_token=800\n"
+        "[TP0] DSV4 memory calculation: bytes_per_full_token=512, available_bytes=9 GB, swa_fixed=1 GB, full_token=512\n"
+        "[TP0] max_total_num_tokens=512, chunked_prefill_size=-1, max_prefill_tokens=512, max_running_requests=2, context_len=512, available_gpu_mem=2 GB\n"
+    )
+    cmd = [sys.executable, str(SCRIPT_DIR / "capacity_analyzer.py"), "--log-file", str(log), "--gpu", "h200"]
+    for rank, budget, full_tokens, byte_cost, fixed in [
+        (0, 9, 512, 512, {"swa_fixed": 1}),
+        (1, 11.25, 800, 400, {"c128_state_fixed": 0.50}),
+    ]:
+        rank_cmd = [*cmd, "--target-rank", str(rank)]
+        report = json.loads(subprocess.check_output([*rank_cmd, "--format", "json"], text=True))
+        assert report["memory_breakdown"]["kv_pool_gib"] == budget
+        assert report["kv_pool"] == {
+            "available_bytes_gib": budget, "full_token_count": full_tokens,
+            "bytes_per_full_token": byte_cost, "fixed_reservations_gib": fixed,
+        }
+        table = subprocess.check_output(rank_cmd, text=True)
+        assert f"bytes_per_full_token = {byte_cost:.2f}" in table
+        assert f"full_token count:   {full_tokens}" in table
+
+    missing = json.loads(subprocess.check_output([*cmd, "--target-rank", "2", "--format", "json"], text=True))
+    assert missing["kv_pool"] == {}
+    assert missing["memory_breakdown"]["kv_pool_gib"] == 0

@@ -50,9 +50,14 @@ Key semantics:
 Extracts: rank, bytes_per_full_token, available_bytes_gb, full_token
 
 Key semantics:
-- `bytes_per_full_token`: actual KV cache bytes per token including SWA (Sliding Window Attention) compression
-- `available_bytes`: same as `rest_memory` above (the KV pool budget)
-- `full_token`: `available_bytes / bytes_per_full_token` = max number of full tokens in KV pool
+- `available_bytes` is the input budget in GiB, despite the upstream “GB” label.
+- `bytes_per_full_token` is the size coefficient for growing the full-token pool.
+  DSV4 subtracts fixed C128/C2/C4 state and SWA reservations first. It then
+  rounds down to whole pages and removes pages if low-ratio KV padding or
+  indexer rounding exceeds the remaining budget.
+- `full_token` is the resulting count. Use the scheduler’s final
+  `max_total_num_tokens` for concurrency. A sizing budget is an estimate for
+  the breakdown when physical allocation logs are missing. [DSV4 sizing](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/model_executor/pool_configurator.py#L2032-L2098).
 
 ### 5. Memory Pool End
 

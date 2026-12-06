@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import importlib.util
+import shlex
 import tempfile
 import unittest
 from pathlib import Path
@@ -161,6 +162,57 @@ class LlmServingCookbookConfigsTest(unittest.TestCase):
         self.assertIn("--tensor-parallel-size 8", tokenspeed_command)
         self.assertIn("--max-model-len", tokenspeed_command)
         self.assertNotIn("--tp_size", tokenspeed_command)
+
+    def test_vllm_explicit_false_overrides_server_defaults(self) -> None:
+        config = self.load_config(CONFIG_ROOT / "glyph.yaml")
+        flags = {
+            "enable_chunked_prefill": False,
+            "enable_prefix_caching": False,
+            "trust_remote_code": None,
+        }
+        self.assertEqual(
+            shlex.split(self.mod.render_command("vllm", config, flags)),
+            [
+                "vllm",
+                "serve",
+                "zai-org/Glyph",
+                "--no-enable-chunked-prefill",
+                "--no-enable-prefix-caching",
+            ],
+        )
+
+    def test_prefix_cache_sweep_requires_each_frameworks_off_flag(self) -> None:
+        for framework, off_flag in [
+            ("vllm", "--no-enable-prefix-caching"),
+            ("tokenspeed", "--disable-prefix-caching"),
+        ]:
+            with self.subTest(framework=framework):
+                config = self.load_config(CONFIG_ROOT / "glyph.yaml")
+                section = config["frameworks"][framework]
+                section["search_space"]["enable_prefix_caching"] = [True, False]
+                for value, expected in [
+                    (True, "--enable-prefix-caching"),
+                    (False, off_flag),
+                ]:
+                    argv = shlex.split(
+                        self.mod.render_command(
+                            framework, config, {"enable_prefix_caching": value}
+                        )
+                    )
+                    self.assertEqual(argv[-1], expected)
+
+                available = {
+                    self.mod.flag_name(framework, key)[2:]
+                    for key in self.mod.STATIC_SERVER_FLAGS[framework]
+                }
+                with tempfile.TemporaryDirectory() as tmp:
+                    path = Path(tmp) / "recipe.yaml"
+                    path.write_text(yaml.safe_dump(config), encoding="utf-8")
+                    help_flags = {framework: available}
+                    errors = self.mod.validate_config(path, help_flags)
+                    self.assertTrue(any("enable_prefix_caching" in e for e in errors))
+                    available.add(off_flag[2:])
+                    self.assertEqual(self.mod.validate_config(path, help_flags), [])
 
     def test_glm_configs_explicitly_enable_trust_remote_code(self) -> None:
         glm_configs = (

@@ -140,7 +140,7 @@ to the target CLI.
 | Memory and KV cache | `--mem-fraction-static`, `--max-total-tokens`, `--kv-cache-dtype`, `--page-size`, `--cpu-offload-gb` | `--gpu-memory-utilization`, `--kv-cache-memory-bytes`, `--kv-cache-dtype`, `--block-size`, `--cpu-offload-gb` | `--kv_cache_free_gpu_memory_fraction`, plus `--max_num_tokens`, `--max_seq_len`, `--max_batch_size` | `--gpu-memory-utilization`, `--kv-cache-dtype`, `--max-total-tokens`, `--max-model-len`, `--max-prefill-tokens` |
 | Batching and scheduler | `--max-running-requests`, `--schedule-policy`, `--chunked-prefill-size`, `--max-prefill-tokens`, `--prefill-max-requests` | `--max-num-seqs`, `--max-num-batched-tokens`, `--enable-chunked-prefill`, `--long-prefill-token-threshold`, and DBO flags | `--max_batch_size`, `--max_num_tokens`, `--max_seq_len`; extra scheduler knobs may require `--extra_llm_api_options` | `--max-num-seqs`, `--chunked-prefill-size`, `--max-prefill-tokens`, `--max-total-tokens` |
 | Attention/backend | `--attention-backend`, `--prefill-attention-backend`, `--decode-attention-backend`, `--sampling-backend` | `--attention-backend`, `--gdn-prefill-backend`, `--mm-encoder-attn-backend` | current main is PyTorch-only; `--backend` deprecated | `--attention-backend`, `--drafter-attention-backend`, `--moe-backend`, `--draft-moe-backend` |
-| CUDA graph and compile | `--cuda-graph-backend-decode`, `--cuda-graph-backend-prefill`, `--cuda-graph-bs-decode`, `--cuda-graph-bs-prefill`, `--cuda-graph-max-bs-decode`, `--cuda-graph-max-bs-prefill`, `--cuda-graph-config`, `--cuda-graph-tc-compiler`, `--enable-torch-compile` | `--enforce-eager`, `--compilation-config`, `--cudagraph-capture-sizes`, `--max-cudagraph-capture-size` | use direct flags or `--extra_llm_api_options`; record resolved PyTorch config from logs | CUDA graph padding flags, runtime graph settings, and communication-fusion flags accepted by the target image |
+| CUDA graph and compile | `--cuda-graph-backend-decode`, `--cuda-graph-backend-prefill`, `--cuda-graph-bs-decode`, `--cuda-graph-bs-prefill`, `--cuda-graph-max-bs-decode`, `--cuda-graph-max-bs-prefill`, `--cuda-graph-config`, `--enable-torch-compile` | `--enforce-eager`, `--compilation-config`, `--cudagraph-capture-sizes`, `--max-cudagraph-capture-size` | use direct flags or `--extra_llm_api_options`; record resolved PyTorch config from logs | CUDA graph padding flags, runtime graph settings, and communication-fusion flags accepted by the target image |
 | Prefix/speculative | `--disable-radix-cache`, `--disable-chunked-prefix-cache`, speculative decoding flags | `--enable-prefix-caching`, `--speculative-config` | only use PyTorch-backend options accepted by the target image | `--enable-prefix-caching`, `--speculative-config`, `--speculative-algorithm`, `--speculative-num-steps`, `--speculative-num-draft-tokens` |
 | Dtype, quantization, loading | `--dtype`, `--quantization`, `--load-format`, `--model-loader-extra-config`, `--trust-remote-code` | `--dtype`, `--quantization`, `--load-format`, `--model-loader-extra-config`, `--trust-remote-code`, `--hf-token` | `--trust_remote_code`, `--tokenizer`; engine build and non-PyTorch quantization flows are out of scope | `--dtype`, `--quantization`, `--trust-remote-code`, tokenizer/model loader flags accepted by `tokenspeed serve --help` |
 
@@ -167,25 +167,28 @@ phase-1 graph cleanup, and document the Kimi K3 deployment contract
 respectively. Record stale-image risk when these surfaces affect a row, but do
 not treat source presence as benchmark validation.
 
-## Interface audit — 2026-10-05
+## Serving CLI compatibility
 
-SGLang's canonical client is `python -m sglang.benchmark.serving`; `bench_serving`
-is a deprecated shim and the auto-benchmark module was removed (#31941). Capture
-`sglang serve --help` and the client help from the target image. Current images
-require CUDA 13 and a compatible host driver (#38404); the final CUDA 12 tag was
-`v0.5.19-cu129`. MiniMax-M3 requires `lmsysorg/sglang:dev-minimax-m3`;
-Qwen3.8-Flash-Next H200/B200 requires `lmsysorg/sglang:qwen38flashnext`.
+SGLang main ships `python -m sglang.benchmark.serving`. Capture
+`sglang serve --help` and client help from the deployed image. For CUDA graph
+controls the December 6 parser accepts `full`, `breakable` and `disabled`
+and rejects `tc_piecewise`. Confirm backend support for the phase and model.
+An eager smoke run uses `--disable-decode-cuda-graph --disable-prefill-cuda-graph`.
+The old `--disable-cuda-graph` flag has been removed. Use
+`--cuda-graph-bs-decode` / `--cuda-graph-bs-prefill` for capture sizes and
+`--cuda-graph-max-bs-decode` / `--cuda-graph-max-bs-prefill` for their maxima.
+[Graph configuration](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/model_executor/cuda_graph_config.py)
+and [CLI fields](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/arg_groups/fields/exec_.py).
 
-Current SGLang uses phase-specific graph flags (#38375):
-`--cuda-graph-backend-decode` / `--cuda-graph-backend-prefill` accept
-`full`, `breakable`, `tc_piecewise`, `disabled`; capture sizes use
-`--cuda-graph-bs-decode` / `--cuda-graph-bs-prefill` and
-`--cuda-graph-max-bs-decode` / `--cuda-graph-max-bs-prefill`. Smoke eager mode is
-`--cuda-graph-backend-decode disabled --cuda-graph-backend-prefill disabled`.
-The old size aliases were removed and `--disable-cuda-graph` is deprecated.
-`--attn-dp-size` replaces the old attention-DP pair on main (#41818);
-`--dp-size` remains replica DP. v0.5.21 predates this spelling: inspect image help.
-Also inspect `--attn-cp-size`, `--dcp-size`, `--moe-dp-size` and the `--ep` alias.
+`--attn-dp-size` selects attention DP while `--dp-size` configures replica DP.
+Inspect the deployed build for `--attn-cp-size`, `--dcp-size`, `--moe-dp-size`
+and the `--ep` alias before rendering a sweep.
+
+### October 5 image and framework notes
+
+The October CUDA 13 image audit recorded `v0.5.19-cu129` as the final CUDA 12
+tag. The audited MiniMax-M3 setup used `lmsysorg/sglang:dev-minimax-m3`, and
+the Qwen3.8-Flash-Next H200/B200 setup used `lmsysorg/sglang:qwen38flashnext`.
 
 TensorRT-LLM at `bb367fc8` is PyTorch-only after #19028. `--backend pytorch`
 is a deprecated compatibility option; omit it on current main and select it

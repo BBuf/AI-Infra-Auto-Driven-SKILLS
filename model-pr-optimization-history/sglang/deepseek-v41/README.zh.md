@@ -1,5 +1,14 @@
 # SGLang DeepSeek V4.1 模型 PR 优化历史
 
+## 12 月 6 日 dispatch 核对
+
+### PR #48456 - [Perf] [NVIDIA] dsv41: Run the side-stream mHC mix in BF16x3 for Blackwell decode batches
+
+- 状态/时间: merged / 2026-11-11 22:39 UTC
+- 已读[完整 PR diff](https://github.com/sgl-project/sglang/pull/48456/files)，共 182 行、3 个文件，新增 75 行、删除 23 行。这个改动针对 Blackwell decode 中 FFN 侧 mHC 投影与 MegaMoE 并行时的资源竞争。
+- `deepseek_v4_mhc.py` 的 `_mix_stats_impl` 在 SM100 系列（排除 SM107）上对 32–256 行连续 BF16 输入选择小网格 BF16x3。此分支要求已缓存分解后的权重、开启 DeepGEMM prenorm 且关闭 batch-invariant 模式。行数条件也覆盖短 prefill。[当前调用方](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/models/deepseek_v4_mhc.py#L400-L450)
+- `kernels/ops/layernorm/mhc.py` 中的 `hc_mix_stats_sinkhorn_bf16x3` 对小网格设置 `slices, block_m = 64, 64`。`test_mhc_kernels.py` 的 `test_blackwell_compensated_mhc` 覆盖 256/257、4095/4096 行的分支边界，并把 BF16x3 输出的三组系数与 FP64 参考值对齐。复测性能时需要让 MoE 并发执行并测量整个 decode step。已有 GPU 结果来自上游实验。
+
 ## 模型实现文件覆盖
 
 | 文件 | git 追溯到的 PR |
@@ -90,7 +99,7 @@
 
 - git 追溯 PR 数: 39
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 39
+- 下方 10 月清单的 PR 数: 39
 - 文件追溯命令: `git log --name-only -- <model-files>`
 - diff 审计来源: GitHub Pull Request files API
 

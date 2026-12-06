@@ -55,35 +55,37 @@ L0/L1 guides and synthetic display lanes, or
 
 ## Capture against a running server
 
-The common helper defaults to separately driven prefill and decode workloads:
-nominal input/output lengths 4090/1 and 1/2048, with 10 warmup steps and 5
-requested capture steps. Override these to match the slow serving scenario.
-Synthetic prompt lengths are not a tokenizer-independent guarantee; save actual
-usage and batch/graph dimensions. A long-context decode bottleneck needs a
-representative KV length, not automatically the one-token-input default.
+Current SGLang Python and Rust servers require an admin bearer for
+`/start_profile` and `/stop_profile`. Configure the server with
+`--admin-api-key`. A missing server admin key returns 403. A missing or
+incorrect bearer on a configured server returns 401. On a warmed service, set
+`SGLANG_ADMIN_API_KEY` in the client environment and start a bounded v1 window:
 
 ```bash
-python3 scripts/analyze_llm_torch_profile.py \
-  --framework sglang --url http://127.0.0.1:30000 \
-  --output-dir /shared/profiles/run-001 \
-  --profile-workload both --warmup-steps 10 --num-steps 5 \
-  --prefill-input-len 4090 --prefill-output-len 1 \
-  --decode-input-len 4090 --decode-output-len 2048
+curl --fail-with-body -X POST http://127.0.0.1:30000/start_profile \
+  -H "Authorization: Bearer ${SGLANG_ADMIN_API_KEY}" \
+  -H 'Content-Type: application/json' \
+  -d '{"output_dir":"/shared/profiles/run-001","profile_id":"run-001","activities":["CPU","GPU"],"num_steps":5}'
 ```
 
-`--profile-workload` accepts `both`, `prefill`, `decode`, or `legacy` (explicit
-probe prompt/token settings). Workload labels alone do not make a trace purely
-decode: inspect stage annotations and exclude request prefill when needed.
-The helper targets SGLang profiler v1 (default). Declare `--sglang-profile-v2`
-if the remote server enables `SGLANG_PROFILE_V2=1`; the helper refuses this
-incompatible flow before issuing control requests. `/server_info` does not
-expose remote environment variables. Native v2 needs `profile_by_stage:true`
-and `num_steps`, without `start_step`, `merge_profiles` or `/stop_profile`.
-Current Rust ingress also supports start/stop with the same scheduler control.
-Older images may lack these routes; check the actual response. Keyed servers
-need the configured admin/API credential; the bundled helper has no auth flag,
-so use authenticated native control and offline analysis for those captures.
-The host launcher explicitly sets `SGLANG_PROFILE_V2=0`.
+Use a fresh output directory. Drive the intended workload while the window is
+armed, using the serving API key for inference when configured. For staged v1
+capture set `profile_by_stage:true` and supply both phases. Inspect the emitted
+rank traces with `--framework sglang --input /shared/profiles/run-001`.
+The native `python -m sglang.profiler` also reads `SGLANG_ADMIN_API_KEY` for
+its start request; its separate `/server_info` request has no bearer.
+
+The bundled live helper works with servers accepting unauthenticated control.
+For `--profile-workload both` it drives separate prefill and decode rounds,
+using nominal input/output lengths 4090/1 and 1/2048, 10 warmup steps and 5
+requested capture steps. Use `prefill`, `decode` or `legacy` for a single
+workload or explicit probe. Record actual token counts, batch size, graph
+dimensions and KV length. Override the defaults to match the measured workload.
+
+The helper targets SGLang profiler v1. Declare `--sglang-profile-v2` for a
+remote v2 server, since `/server_info` omits the environment setting. Native
+v2 needs `profile_by_stage:true` and `num_steps`; omit `start_step`,
+`merge_profiles` and manual stop.
 The helper puts its label in `profile_id`, so merging can discover rank files.
 SGLang can emit stage-specific traces; its scheduler stop counter may require
 a final forward to close the window. The helper's SGLang workload adds a guard
@@ -103,7 +105,9 @@ iteration controls differ:
   remain launch settings for this helper; probe steps do not override a
   warmup/wait/active schedule or guarantee a pure decode window.
   `torch_profiler_with_stack` defaults true in the inspected source. Frontend
-  traces can contain no kernels; select GPU-worker traces for GPU analysis.
+  traces are CPU-only and can share the session prefix with workers. Multiple
+  API processes sharing an engine disable native frontend profiling. Select
+  worker files by rank for GPU analysis.
   `active_iterations` only takes effect with a warmup/wait schedule; use
   `max_iterations` to bound workers. The host option is `--profiler-max-iterations`
   (`--profiler-active-iterations` remains an alias). Two capture rounds require
@@ -115,8 +119,10 @@ iteration controls differ:
   `output_dir` and `activities`; the helper sends both and stops after probes.
   Native traces are uniquely named per request and rank. There is no need for
   the retired `py_executor.py` rank0-only patch or host-specific matrix runner.
-  Current setup is in `_torch/pyexecutor/profiling.py`, still without
-  `with_stack=True`. Report unresolved Python attribution, or make a separate,
+  The shared `ProfileController` in `_torch/pyexecutor/profiling.py` runs Kineto
+  on the executor thread with shapes and module information. Python stacks are
+  disabled. Multiple environment-defined windows add `-iterations-<start>-<stop>`
+  to the ranked trace name. Report unresolved Python attribution, or make a separate,
   recorded mapping build against that installed file. Older images without
   HTTP support must use their documented capture method plus `--input`.
 - **TokenSpeed:** the helper sends `output_dir`, CPU/GPU activities,
@@ -129,7 +135,10 @@ iteration controls differ:
   `EXPERT_LOAD` writes `.expert-load.pt`, not Chrome traces.
   `TOKENSPEED_CUPTI_GRAPH_WARMUP=1` can leave zero GPU events in later captures.
   Current Torch capture requires process-global `profile_all_threads` support
-  for Rust-owned forward threads. AMD capture needs
+  for Rust-owned forward threads. On supported host builds, the torch trace
+  includes `host` and `scheduler` spans aligned to Kineto time. Their duration
+  measures host work. A failed span merge preserves the original torch trace.
+  AMD capture needs
   `HSA_TOOLS_DISABLE_REGISTER=0`; Proton cannot combine with GPU/CUDA_PROFILER,
   and expert-load recording refuses online EPLB. See the source contracts.
 
@@ -161,7 +170,11 @@ MEM and expert-load outputs require their own readers.
 
 1. Confirm nonzero GPU events, a complete warmed forward, actual dispatch and
    target/draft separation (`step[VERIFY ...]` versus `step[DRAFT ...]` in
-   SGLang; vLLM uses `execute_context_*_generation_*`). BS=1 need not mean kernel M=1 during speculation.
+   SGLang). vLLM annotations carry the counts of context and generation
+   requests. A step with positive counts for both is mixed. The analyzer
+   uses the annotation linked to a kernel or covering its timestamp, then the
+   workload label when stage evidence is missing. Running a decode workload
+   can include request prefill. BS=1 need not mean kernel M=1 during speculation.
 2. Read all relevant GPU streams. A CPU `cudaGraphLaunch` span is host time;
    missing lanes or dropped CUPTI records can look like GPU idle time.
 3. Separate sum of kernel durations, union of GPU busy intervals, and end-to-end

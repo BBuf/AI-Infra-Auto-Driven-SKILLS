@@ -1,17 +1,17 @@
 # Upstream source contracts
 
-Source inspection: **2026-11-08**. These frozen heads support the specific
-contracts below, not a full audit of every upstream model or a GPU benchmark.
+Source inspection on **2026-12-06** covered the serving interfaces and dispatch
+paths cited below. The per-model histories retain their own audit dates.
 Record the deployed image digest, framework commit, CUDA/Triton/FlashInfer
 versions and actual dispatch before applying a source-level conclusion.
 
 | Source | Ref | Inspected commit |
 |---|---|---|
-| SGLang | `main` | [`c24285bde97c`](https://github.com/sgl-project/sglang/commit/c24285bde97c3e6424cd5d8cb35788889034d8ea) |
-| vLLM | `main` | [`b022bb7a4873`](https://github.com/vllm-project/vllm/commit/b022bb7a4873a47cdcdf474edf3bd499c221f40d) |
-| TensorRT-LLM | `main` | [`b433473ba0d0`](https://github.com/NVIDIA/TensorRT-LLM/commit/b433473ba0d0d49764f4d2fb3d45c82716b946dc) |
-| TokenSpeed | `main` | [`7b21034e72bb`](https://github.com/lightseekorg/tokenspeed/commit/7b21034e72bb45d1edef3d3b5483b50b58c4c492) |
-| FlashInfer | `main` | [`31c146b16789`](https://github.com/flashinfer-ai/flashinfer/commit/31c146b16789f112e9b9861bd79247d4701e437a) |
+| SGLang | `main` | [`5bd6a3dd0c7d`](https://github.com/sgl-project/sglang/commit/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34) |
+| vLLM | `main` | [`8a2b2f0de14c`](https://github.com/vllm-project/vllm/commit/8a2b2f0de14ca4c3f4c8d1ce71ef0493c8d4a3a1) |
+| TensorRT-LLM | `main` | [`1bcac92769bc`](https://github.com/NVIDIA/TensorRT-LLM/commit/1bcac92769bc061558e00264fd40630c7e80e44e) |
+| TokenSpeed | `main` | [`7f1070fbed42`](https://github.com/lightseekorg/tokenspeed/commit/7f1070fbed420011bb0acca656a5080ba7752cca) |
+| FlashInfer | `main` | [`2842ff6c3909`](https://github.com/flashinfer-ai/flashinfer/commit/2842ff6c3909f6f76a6f26d1cbf68635644744b8) |
 
 The [October audit](refresh-2026-10-05.md), model PR dossiers and GPU experiment
 tables keep their original dates. The deleted SGLang `dsv4.1` branch at
@@ -22,17 +22,16 @@ is historical evidence; current V4.1 code lives on main.
 
 | Framework | Current contract | Capture consequence |
 |---|---|---|
-| SGLang | [SchedulerProfilerManager](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/python/sglang/srt/managers/scheduler_components/profiler_manager.py) is v1/default. Opt-in v2 moved to [observability/profile_utils.py](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/python/sglang/srt/observability/profile_utils.py); it remains stage-auto only, with `profile_by_stage=true`, no `start_step`, merge or manual stop. | The helper targets v1. `with_stack` defaults true; `record_shapes` defaults false in both v1 and v2. Set shapes explicitly for an attribution capture that needs them. Label `profile_id` for distributed merging. The staged helper returns a unique capture directory, excluding prior runs under the same root. `SGLANG_PROFILE_BY_STAGE_DECODE_MIN_BS` can defer native stage capture until sufficient admission; check the actual batch. |
-| vLLM | [StartProfileRequest](https://github.com/vllm-project/vllm/blob/b022bb7a4873a47cdcdf474edf3bd499c221f40d/vllm/entrypoints/serve/profile/api_router.py) accepts optional `profile_prefix`, `delay_iterations`, `max_iterations`, `profiler_kwargs`. Routes still require a configured profiler. [ProfilerConfig](https://github.com/vllm-project/vllm/blob/b022bb7a4873a47cdcdf474edf3bd499c221f40d/vllm/config/profiler.py) distinguishes iteration limits from warmup/wait/active schedules. | The helper negotiates prefix/limit fields through the running server's OpenAPI and sends only advertised overrides. Older or OpenAPI-disabled servers use bodyless launch-configured control. Output directory remains launch-configured. `capture_torch_profiler` is deprecated and has no effect; model runner V1 was removed. CPU-only frontend traces are not GPU evidence. |
-| TensorRT-LLM | [StartProfileRequest](https://github.com/NVIDIA/TensorRT-LLM/blob/b433473ba0d0d49764f4d2fb3d45c82716b946dc/tensorrt_llm/serve/openai_protocol.py) supports `output_dir`, `num_steps`, `start_step`, `activities`. [PyExecutorProfileManager](https://github.com/NVIDIA/TensorRT-LLM/blob/b433473ba0d0d49764f4d2fb3d45c82716b946dc/tensorrt_llm/_torch/pyexecutor/profiling.py) claims a pending window atomically, rejects overlapping starts, and starts/stops Kineto on the executor thread. | The helper sends native directory and CPU/GPU activities. No rank0 patch is needed. The inspected profiler still omits `with_stack`; unknown Python attribution stays unknown or needs a recorded mapping build. Do not use parallel capture clients on one engine. |
-| TokenSpeed | [worker Profiler](https://github.com/lightseekorg/tokenspeed/blob/7b21034e72bb45d1edef3d3b5483b50b58c4c492/python/tokenspeed/runtime/engine/profiler.py) is driven by the Rust host's forward thread; `note_forward` counts committed forwards. [Rust start_profile dispatcher](https://github.com/lightseekorg/tokenspeed/blob/7b21034e72bb45d1edef3d3b5483b50b58c4c492/tokenspeed-engine/crates/ts-control/src/calls.rs) translates known options into [ProfileReq](https://github.com/lightseekorg/tokenspeed/blob/7b21034e72bb45d1edef3d3b5483b50b58c4c492/tokenspeed-engine/crates/ts-wire/src/control.rs) and rejects unknown fields. | The old Python `request_handler`, `scheduler_control_client`, and `control_server` paths are gone. [serve orchestration](https://github.com/lightseekorg/tokenspeed/blob/7b21034e72bb45d1edef3d3b5483b50b58c4c492/python/tokenspeed/cli/serve_smg.py) fronts the headless engine with external pinned SMG wheels. Verify the installed gateway's HTTP forwarding; do not infer an old `port + 1` control sidecar. |
+| SGLang | [SchedulerProfilerManager](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/managers/scheduler_components/profiler_manager.py) is v1/default. Opt-in v2 moved to [observability/profile_utils.py](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/observability/profile_utils.py); it remains stage-auto only, with `profile_by_stage=true`, no `start_step`, merge or manual stop. | The helper targets v1 on builds permitting its unauthenticated requests. For current builds use the authenticated capture in the profiler skill. `with_stack` defaults true; `record_shapes` defaults false in both v1 and v2. Set shapes explicitly for an attribution capture that needs them. Label `profile_id` for distributed merging. The staged helper returns a unique capture directory, excluding prior runs under the same root. `SGLANG_PROFILE_BY_STAGE_DECODE_MIN_BS` can defer native stage capture until sufficient admission; check the actual batch. |
+| vLLM | [StartProfileRequest](https://github.com/vllm-project/vllm/blob/8a2b2f0de14ca4c3f4c8d1ce71ef0493c8d4a3a1/vllm/entrypoints/serve/profile/api_router.py) accepts optional `profile_prefix`, `delay_iterations`, `max_iterations`, `profiler_kwargs`. Routes still require a configured profiler. [ProfilerConfig](https://github.com/vllm-project/vllm/blob/8a2b2f0de14ca4c3f4c8d1ce71ef0493c8d4a3a1/vllm/config/profiler.py) distinguishes iteration limits from warmup/wait/active schedules. | The helper negotiates prefix/limit fields through the running server's OpenAPI and sends only advertised overrides. Older or OpenAPI-disabled servers use bodyless launch-configured control. Output directory remains launch-configured. `capture_torch_profiler` is deprecated and has no effect; model runner V1 was removed. A single API process can record a CPU trace with the same prefix as the workers. Select worker files for GPU timing. Multiple API processes sharing one engine disable frontend profiling. |
+| TensorRT-LLM | [StartProfileRequest](https://github.com/NVIDIA/TensorRT-LLM/blob/1bcac92769bc061558e00264fd40630c7e80e44e/tensorrt_llm/serve/openai_protocol.py) supports `output_dir`, `num_steps`, `start_step`, `activities`. [ProfileController](https://github.com/NVIDIA/TensorRT-LLM/blob/1bcac92769bc061558e00264fd40630c7e80e44e/tensorrt_llm/_torch/pyexecutor/profiling.py) claims a pending window atomically, rejects overlapping starts, and starts/stops Kineto on the executor thread. | The helper sends native directory and CPU/GPU activities. No rank0 patch is needed. Kineto records shapes and modules with Python stacks disabled. Do not use parallel capture clients on one engine. |
+| TokenSpeed | [worker Profiler](https://github.com/lightseekorg/tokenspeed/blob/7f1070fbed420011bb0acca656a5080ba7752cca/python/tokenspeed/runtime/engine/profiler.py) is driven by the Rust host's forward thread; `note_forward` counts committed forwards. [Rust start_profile dispatcher](https://github.com/lightseekorg/tokenspeed/blob/7f1070fbed420011bb0acca656a5080ba7752cca/tokenspeed-engine/crates/ts-control/src/calls.rs) translates known options into [ProfileReq](https://github.com/lightseekorg/tokenspeed/blob/7f1070fbed420011bb0acca656a5080ba7752cca/tokenspeed-engine/crates/ts-wire/src/control.rs) and rejects unknown fields. | The old Python `request_handler`, `scheduler_control_client`, and `control_server` paths are gone. [serve orchestration](https://github.com/lightseekorg/tokenspeed/blob/7f1070fbed420011bb0acca656a5080ba7752cca/python/tokenspeed/cli/serve_smg.py) fronts the headless engine with external pinned SMG wheels. Verify HTTP forwarding on the installed gateway. Supported Rust hosts align scheduler spans to Kineto time using `baseTimeNanoseconds`. If the span merge fails, the worker exports the original torch trace. |
 
-SGLang's [Rust HTTP ingress](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/rust/sglang-server/src/api_server/http/info.rs)
-now implements GET/POST start/stop and fans control out to scheduler ranks.
-[Rust authorization](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/rust/sglang-server/src/api_server/http/auth.rs)
-uses the admin key for profile routes when configured, otherwise the API key;
-health/ready/metrics probes remain open. Older Rust builds can return 404.
-The helper no longer rejects an ingress merely because `frontend=rust`.
+Both SGLang ingresses require a configured admin key for profiling. A missing
+server admin key returns 403. Missing or incorrect bearer credentials on a
+configured server return 401. Use the serving API key for inference and the
+admin key for control. [Shared route levels](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/utils/auth_levels.json)
+and [capture example](../skills/llm-torch-profiler-analysis/SKILL.md#capture-against-a-running-server).
 
 TokenSpeed's current worker validates profiler prerequisites before changing
 state: AMD GPU/Proton requires `HSA_TOOLS_DISABLE_REGISTER=0`; Proton cannot
@@ -45,9 +44,11 @@ MEM and expert-load artifacts are not Chrome traces.
 Trace names remain framework-specific:
 
 - SGLang: `[prefix-]<profile_id>-TP-<t>[-DP-<d>][-PP-<p>][-EP-<e>][-EXTEND|-DECODE].trace.json.gz`.
-- vLLM workers: `[prefix_]dp<d>_pp<p>_tp<t>_dcp<c>_ep<e>_rank<g>.<ts>.pt.trace.json.gz`;
-  frontend: `<host>_<pid>.async_llm.<ts>.pt.trace.json.gz`.
-- TensorRT-LLM: `trtllm-trace-<id>-rank-<rank>.json`.
+- vLLM workers: `[prefix_]dp<d>_pp<p>_tp<t>_pcp<c>_dcp<c>_ep<e>[_rank<g>].<ts>.pt.trace.json.gz`;
+  frontend: `[prefix_]<host>_<pid>.async_llm.<ts>.pt.trace.json[.gz]`.
+- TensorRT-LLM: HTTP windows write `trtllm-trace-<id>-rank-<rank>.json`.
+  Multiple environment-driven windows insert `-iterations-<start>-<stop>`
+  before the final extension.
 - TokenSpeed: `<profile_id>-[DP<d>-]TP<t>[-EXTEND|-DECODE].trace.json.gz`.
 
 A successful response does not prove a fresh GPU trace exists. Verify nonzero
@@ -57,15 +58,15 @@ for collective/skew diagnosis.
 
 ## DS V4.1 dispatch and numerical boundaries
 
-[deepseek_v4_mhc.py](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/python/sglang/srt/models/deepseek_v4_mhc.py)
+[deepseek_v4_mhc.py](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/models/deepseek_v4_mhc.py)
 owns mHC dispatch, while
-[deepseek_v4_boundary.py](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/python/sglang/srt/models/deepseek_v4_boundary.py)
-connects it to layer boundaries. V4.1 carries previous-sublayer pre coefficients;
-V4's fused post+pre formula is not interchangeable. Current V4.1 can fuse post,
-next combine, norm, quantization and next coefficient statistics. The old
-combine-only kernels and `MhcPostFusion` context hook have been removed.
-Use the [mHC dispatch matrix](../skills/llm-torch-profiler-analysis/references/fuse-overlap-catalog.md#residual-mixing-and-collective-epilogues)
-for row limits, collective ownership and consumer-format gates.
+[deepseek_v4_boundary.py](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/models/deepseek_v4_boundary.py)
+connects it to layer boundaries. V4.1 carries the previous sublayer's pre
+coefficients. Blackwell V4.1 decode/verify mHC post + combine + norm now admits 1–2048 rank-local rows when previous-pre, hidden width 5120, multiplicity 4 and a compatible next norm are present, with prefill CP and batch-invariant mode off. It can fill the next MegaMoE consumer's input views or emit FlashInfer-swizzled MXFP8 for a compatible consumer. Opt-in Mega mHC prefill uses DeepGEMM on SM100 and a BF16 aiter boundary on gfx950. [Dispatch](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/models/deepseek_v4_mhc.py#L781-L941) and [row limits](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/kernels/ops/layernorm/mhc_post_combine_norm_decode.py#L16-L59).
+
+The [mHC dispatch matrix](../skills/llm-torch-profiler-analysis/references/fuse-overlap-catalog.md#residual-mixing-and-collective-epilogues)
+tracks collective ownership and output formats. The [V4.1 dossier](../model-pr-optimization-history/sglang/deepseek-v41/README.en.md)
+records the independent 32–256-row gate for the BF16x3 coefficient projection.
 
 Cached state is valid only for the residual and rows that produced it.
 `HcState.with_residual` drops cached normalized/quantized input and statistics;
@@ -74,24 +75,34 @@ Engram seams and missing next boundaries can terminate a fused handoff.
 For overlap, `use_stats_stream` selects decode or nonempty target verify;
 Hopper restricts this to M=1 or decode M=2–64. `_compute_triplet` joins before
 post consumes coefficients. Mega mHC can supply cached next statistics, so
-a missing side-stream producer does not by itself indicate lost overlap.
+check for coefficients carried in state before looking for a side-stream producer.
+On CUDA decode/verify with attention DP1 and no active prefill CP, multistream
+Engram keeps embedding reductions in layer order, projects the hashed embeddings
+on a side stream and joins each layer before gating the residual.
+[Projection](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/models/deepseek_v4.py#L4205-L4252)
+and [consumer](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/models/deepseek_v4.py#L4470-L4499).
 
-[WO-A dispatch](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/python/sglang/srt/models/deepseek_v4.py)
+[WO-A dispatch](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/models/deepseek_v4.py)
 selects GEMV, small-batch GEMM or token-major BMM using phase, shape, strides,
 platform and consumer format. Check target and DSpark draft separately;
 request concurrency does not equal kernel M. Preserve intermediate BF16
 rounding and the next consumer's MXFP8 scale layout when moving quantization.
 
-[Main defaults](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/python/sglang/srt/environ.py)
+[Main defaults](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/environ.py)
 set `SGLANG_FLASHINFER_MOE_FUSED_FINALIZE=False`, `SGLANG_DSV4_KV_LAYOUT=v4`
-and `SGLANG_OPT_DSV41_MEGA_MHC_PREFILL=False`. The historical dsv4.1 branch
+and `SGLANG_OPT_DSV41_MEGA_MHC_PREFILL=False`. The V4.1
+[backend resolver](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/arg_groups/deepseek_v4_hook.py#L54-L70)
+can select `flashmla_mega` with an unset layout, SM100-family CUDA and E4M3
+cache, subject to the attention topology. In that case the
+[pool](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/mem_cache/deepseek_v4_memory_pool.py#L222-L254)
+resolves to `v41` unless `v41_new` was requested. The historical dsv4.1 branch
 enabled fused finalize by default; its accuracy results retain that setting.
 The [paged KV contract](../skills/llm-torch-profiler-analysis/references/fuse-overlap-catalog.md#paged-kv-storage-contract)
 distinguishes split and interleaved payload/scale layouts, page padding and
 reader compatibility. The 528 B/288 B figures are per stored token before
 page padding, not whole-model KV capacity.
 
-[Detailed step annotations](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/python/sglang/srt/model_executor/step_span_utils.py)
+[Detailed step annotations](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/model_executor/step_span_utils.py)
 carry context/generation sums of query lengths, KV lengths, squared query
 lengths and query×KV lengths. Verify/Draft widths come from speculative shape,
 not acceptance length. These aggregates help check an analytical template;
@@ -101,10 +112,13 @@ the bundled simulator does not automatically ingest them.
 
 Use the concrete producer and selector when diagnosing DSA/V4.1 traces:
 
-- Current V4.1 selects BF16 scores through DeepSelect. DSA's DCP route also
+- In the V4.1 full indexer, `flashinfer` top-k keeps dense scoring. Opt-in
+  FP4 prefill LiteTopK requires the sgl-kernel selector and matching hardware,
+  head count, K and rank-local chunk size. [Full-indexer dispatch](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/layers/attention/dsv4/v41_indexer/__init__.py#L93-L120).
+  DSA's DCP route also
   needs cross-rank selection/merge, local slots and local counts. A selector
   replacement must preserve those outputs and graph-owned storage.
-- The [DSA top-k backend](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/python/sglang/srt/layers/attention/dsa/dsa_topk_backend.py)
+- The [DSA top-k backend](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/layers/attention/dsa/dsa_topk_backend.py)
   already passes row mappings on eligible packed-v2 and FlashInfer paths;
   the legacy AOT fallback still gathers the wide page table. Attribute a
   visible gather to its actual branch before proposing its removal.
@@ -131,51 +145,39 @@ Use the concrete producer and selector when diagnosing DSA/V4.1 traces:
 
 ## Compiler and dependency dispatch
 
-- SGLang kernels live under `python/sglang/kernels/{aot,jit,ops}`. Its
-  [dependency pin](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/python/pyproject.toml)
-  uses FlashInfer 0.7.3 (cu13); check the deployed wheel as well as source.
-- vLLM's [pass manager](https://github.com/vllm-project/vllm/blob/b022bb7a4873a47cdcdf474edf3bd499c221f40d/vllm/compilation/passes/pass_manager.py)
-  and [PassConfig](https://github.com/vllm-project/vllm/blob/b022bb7a4873a47cdcdf474edf3bd499c221f40d/vllm/config/compilation.py)
-  no longer contain `enable_sp` or `fuse_gemm_comms`; runtime MoE sequence
-  parallelism is a separate decision. O2/O3 conditionally enable attention-output
-  quantization for quantized models. Resolved flags, graph splitting, custom-op
-  registration and compile range all affect whether a pattern can match.
-  Matched RoPE/cache fusion can still leave Q quantization as a separate op.
-  The [compile guide](../skills/llm-torch-profiler-analysis/references/vllm-torch-compile-fusions.md)
-  records current registration and provider gates.
-- CUDA Graph cache binding must use the deployed runner's real metadata,
-  persistent slot addresses and write owner. Current vLLM MRV2 builds metadata
-  for PIECEWISE; `for_capture=False` alone does not prove stale writes.
-- [FlashInfer block-scaled cluster split-K](https://github.com/flashinfer-ai/flashinfer/blob/31c146b16789f112e9b9861bd79247d4701e437a/flashinfer/gemm/kernels/dense_blockscaled_gemm_sm100_splitk.py)
-  retains M≤32, two/four K slices, `swap_ab=True`, R128C4 scales and
-  K divisibility by `128 * split_k_slices`. DSM reduction combines FP32
-  partials; per-token alpha is applied afterwards. The
-  [tactic selector](https://github.com/flashinfer-ai/flashinfer/blob/31c146b16789f112e9b9861bd79247d4701e437a/flashinfer/gemm/gemm_base.py)
-  still decides whether it runs.
+- SGLang's CUDA package requires `flashinfer_python[cu13]==0.7.5.post1`. Its Dockerfile uses the same default for the cubin package and adds a matching JIT cache only when `INSTALL_FLASHINFER_JIT_CACHE=1` (default 0). Record the installed distributions when interpreting kernel availability. [Package](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/pyproject.toml#L41) and [Docker build](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/docker/Dockerfile#L301-L324).
+- vLLM defaults attention-output quant fusion off at O0–O3, including for quantized checkpoints. An explicit request still needs the attention and quant nodes in the same graph and layer support for the quant key. Base CUDA/ROCm RoPE ordinarily goes through vLLM IR. After IR lowering, optional alias-aware view cleanup can expose downstream fusion. Ordinary ROCm RoPE/cache matching requires full rotary and a power-of-two head size. [Level defaults](https://github.com/vllm-project/vllm/blob/8a2b2f0de14ca4c3f4c8d1ce71ef0493c8d4a3a1/vllm/config/vllm.py#L199-L382) and [compile guide](../skills/llm-torch-profiler-analysis/references/vllm-torch-compile-fusions.md).
+- vLLM MRV2 prepares attention metadata for both full and piecewise graph capture.
+  Trace the persistent slot addresses and the cache-write owner. [Capture caller](https://github.com/vllm-project/vllm/blob/8a2b2f0de14ca4c3f4c8d1ce71ef0493c8d4a3a1/vllm/v1/worker/gpu/cudagraph_utils.py#L982-L1009).
+- FlashInfer's block-scaled cluster split-K tactic takes M≤32 and 2 or 4 K slices. K must be divisible by `128 × slices` for MXFP8 or `256 × slices` for NVFP4. With PDL, scalar alpha is read after the grid dependency wait. Each owner CTA acquires the cluster barrier before reading peer FP32 partials and applies per-token alpha to the reduced output. For eligible MXFP8 inputs the CuTe-DSL runner can instead select warp split-K. Record the resolved backend and tactic with the shape. [Kernel eligibility](https://github.com/flashinfer-ai/flashinfer/blob/2842ff6c3909f6f76a6f26d1cbf68635644744b8/flashinfer/gemm/kernels/dense_blockscaled_gemm_sm100_splitk.py#L187-L244), [cluster reduction](https://github.com/flashinfer-ai/flashinfer/blob/2842ff6c3909f6f76a6f26d1cbf68635644744b8/flashinfer/gemm/kernels/dense_blockscaled_gemm_sm100_splitk.py#L1586-L1643) and [runner selection](https://github.com/flashinfer-ai/flashinfer/blob/2842ff6c3909f6f76a6f26d1cbf68635644744b8/flashinfer/gemm/gemm_base.py#L8971-L9005).
+
 - FlashInfer Cake collective/finalize selection depends on TP, token count,
   expert layout, output dtype and available workspace. Preserve routing-weight
   rounding and the location of shared-expert addition. PDL permits early
   residence but dependency waits can remain inside the kernel duration.
   Scratch whose addresses were captured by a graph must remain alive.
-- TokenSpeed MNNVL post/norm fusion and MegaMHC have different admission.
-  MegaMHC is excluded from V4.1 breakable capture; its low-level eligibility
-  function alone does not guarantee graph safety. Deferred routed/shared
-  finalization also needs BF16 activations and the original hidden width.
-  DSpark cycle timing includes draft and verify work, so it is not TPOT per
-  accepted token. Use the [fusion catalog](../skills/llm-torch-profiler-analysis/references/fuse-overlap-catalog.md)
-  and [overlap catalog](../skills/llm-torch-profiler-analysis/references/overlap-catalog.md)
-  for concrete symbols and backend gates.
-
+- On the ordinary TokenSpeed V4.1 layer path, pending reductions take the
+  communication fusion first. Decode can use a packed boundary or overlap
+  coefficient work with the next sublayer. Where those routes decline, the
+  layer can try MegaMHC. Warm the capture stream before recording so DeepGEMM
+  initializes the split barriers whose epoch advances on replay. The earlier
+  breakable-capture exclusion applied to the November revision.
+  [Layer dispatch](https://github.com/lightseekorg/tokenspeed/blob/7f1070fbed420011bb0acca656a5080ba7752cca/python/tokenspeed/runtime/models/deepseek_v41.py#L2554-L2618)
+  and [barrier contract](https://github.com/lightseekorg/tokenspeed/blob/7f1070fbed420011bb0acca656a5080ba7752cca/tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/cuda/mega_mhc.py#L109-L130).
+  DSpark cycle timing includes draft and verify work. Compute per-accepted-token
+  latency from the actual accepted-token count.
 
 ## Memory sizing
 
-[KV sizing](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/python/sglang/srt/mem_cache/kv_cache_configurator.py)
+[KV sizing](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/mem_cache/kv_cache_configurator.py)
 reserves `pre_model_load_memory * (1 - mem_fraction_static)`, subtracting it
 and model-specific reservations from currently free memory. It does not
 multiply post-weight free memory by the fraction.
 
-[Post-capture eligibility](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/python/sglang/srt/arg_groups/overrides.py)
-and [physical pool resizing](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/python/sglang/srt/model_executor/model_runner_components/kv_pool_runtime.py)
+For SGLang startup OOMs, the fraction hint now includes post-sizing multimodal allocations and any fixed DFlash draft KV ring. Mamba and activation reserves can also constrain the actual budget. DSV4's logged `available_bytes` is the input to the pool solver. It subtracts C128/C2/C4 and SWA fixed amounts, aligns to pages and checks low-ratio KV/indexer padding before logging `full_token`. The capacity analyzer reports those reservations by TP rank and uses the final scheduler token cap for request estimates. [Pool solver](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/model_executor/pool_configurator.py#L2032-L2098).
+
+[Post-capture eligibility](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/arg_groups/overrides.py)
+and [physical pool resizing](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/model_executor/model_runner_components/kv_pool_runtime.py)
 now cover eligible DFlash-family draft pools with the target. Distinct backing
 owners are deduplicated; the final budget includes their physical bytes and
 reserves canary workspace. Target summary starts a resize round, followed by
@@ -184,7 +186,8 @@ Sum these per rank; never let the last draft overwrite the target. VA upper
 bounds are not allocations; independent pools and Mamba state remain separate.
 
 The feature remains opt-in and CUDA-only. Gates exclude logical-page KV
-sharding, memory saver, incompatible Mooncake/EFA pools, prefill-only cache
+sharding, memory saver, incompatible Mooncake/EFA pools, unified disaggregated NIXL transfers,
+MiniMax sparse attention, prefill-only cache
 disable, insufficient role-specific graph coverage and compressed-KV models.
 DCP/MLA need unified memory. There is no blanket exclusion of every speculative
 or mamba-ish model; uncovered decode/mamba activation reserves still matter.

@@ -4,41 +4,32 @@ Use this reference when checking a live server.
 
 ## Auth
 
-Python ingress authorization has three levels:
+Python and Rust read the same [route table](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/utils/auth_levels.json).
+Use the key for the endpoint being collected.
 
-- `/health*`, `/ready*`, `/metrics*` and OPTIONS are always open.
-- NORMAL routes need `api_key` when configured.
-- ADMIN_OPTIONAL routes accept no key when neither is configured; use the API key if it is the only key, and the admin key whenever it is configured. When both are set, the API key is rejected for admin routes.
+| Endpoints used in triage | Credential |
+|---|---|
+| `/health*`, `/liveness*`, `/ready*`, `/metrics*` | Open, as are OPTIONS requests. |
+| `/model_info`, `/server_info`, `/v1/loads`, `/ping` | API key when the server has one. |
+| `/configure_logging`, `/start_profile`, `/stop_profile`, `/set_internal_state`, expert-distribution controls, `/hicache/storage-backend` | Admin key required. An unconfigured admin key returns 403. A configured key with missing or incorrect credentials returns 401. |
+| `/set_trace_level`, `/freeze_gc`, `/abort_request`, `/hicache/storage-backend/clear` | Admin key when configured, otherwise API key when configured. |
 
-`/configure_logging`, `/start_profile`, `/stop_profile`, `/set_trace_level`,
-`/hicache/*`, `/abort_request`, `/set_internal_state`, `/freeze_gc` and
-expert-distribution routes are ADMIN_OPTIONAL. HiCache GET/PUT/DELETE additionally
-require an admin key to be configured; clear does not add that check.
-Pass the admin key to `collect-bundle --token` when both keys are configured.
+For a read-only bundle on a server with distinct keys, use `SGLANG_BEARER_TOKEN`
+for the normal API and `SGLANG_ADMIN_API_KEY` for HiCache status.
 
-```bash
-curl -H "Authorization: Bearer <admin token>" ...
-```
+## Rust ingress
 
-## Rust ingress — 2026-11-08
-
-The old claim that Rust ingress has no API-key boundary or profile routes is
-obsolete. [Current Rust auth](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/rust/sglang-server/src/api_server/http/auth.rs)
-requires the admin key for `/start_profile` and `/stop_profile` when configured,
-otherwise the API key; `/health*`, `/ready*`, `/metrics*` and OPTIONS are open.
-[Profile routes](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/rust/sglang-server/src/api_server/http/info.rs)
-accept GET/POST and fan out to scheduler ranks, returning plaintext on success.
-[Route assembly](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/rust/sglang-server/src/api_server/http/app.rs)
-includes loads, HiCache and optional metrics. It mounts no `/ready` route:
-`/ready*` appears only in the auth exemption list, so a Rust ingress answers
-404 there. The Python endpoint list below does not certify complete Rust
-parity; check each deployed route.
+The [Rust router](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/rust/sglang-server/src/api_server/http/info.rs)
+mounts `GET /ready` and `GET /ping` as flag checks. Pause makes only
+`/ready` return 503. Startup, drain and a runtime thread panic can make both
+return 503. Older builds may return 404 for an unmounted route. Record the
+status code and ingress revision before interpreting the probe.
 
 ## Core Endpoints
 
 ### `/health` and `/health_generate`
 
-Both use the same handler and run one-token generation by default. They return
+On Python ingress both use the same handler and probe the scheduler with generation or embedding, depending on the model. They return
 503 during startup/shutdown or when no detokenizer output arrives within
 `SGLANG_HEALTH_CHECK_TIMEOUT` (default 20 s). Use a client timeout of at least
 25 s; transport timeout is not a server 503 verdict.
@@ -47,8 +38,9 @@ Both use the same handler and run one-token generation by default. They return
 
 ### `/ready`
 
-Python ingress only (see the Rust note above). No generation. Returns 503 while paused, draining or not Up. `/ready` 503 with
-`/health` 200 points to paused/draining state. Added by #37488.
+Both ingresses expose a readiness flag. On Python ingress it returns 503
+during pause, drain or startup. Check this alongside the generation probe.
+A 404 on an older build gives no readiness verdict.
 
 ### `/model_info`
 
@@ -78,14 +70,21 @@ This is usually the single best live snapshot.
 
 ### `/v1/loads?include=all`
 
-Best structured load endpoint for a first pass. The response is
-`{timestamp, version, accelerator, num_accelerators, loads:[...]}`; there is no
-`aggregate`. Sum running/waiting requests across DP ranks. Report the maximum
-token usage and per-rank cache-hit/utilization values. Valid include values are
-`core,memory,spec,lora,disagg,queues,all`; others return 400. Snapshots publish
-every 15 decode iterations by default, so readings can lag.
-`loads[*].dp_rank` identifies the rank; optional `speculative`, `memory`,
-`disaggregation`, `queues` carry their nested fields.
+The JSON response contains `loads` and engine metadata. Check `process_start_time`
+(Unix seconds, when available) before comparing cumulative counters across
+samples from the same listener. Python can return several DP ranks. A
+[Rust listener](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/rust/sglang-server/src/api_server/http/loads.rs)
+returns its own scheduler under `dp_rank=0`, so preserve the listener identity
+when comparing ranks. Sum running and waiting only across the ranks sampled.
+Valid include values are `core,memory,spec,lora,disagg,queues,all`.
+
+The frontend fills `num_unreceived_reqs` from the number of generation
+requests pushed to a known rank beyond the intake recorded in its snapshot.
+This can rise while the scheduler queues still read zero. The accompanying
+`num_unreceived_uncached_tokens` estimates input tokens using the recent
+cache miss rate. Python leaves these fields at zero for elastic EP and cannot
+assign a multi-rank request without a known destination. Older snapshots omit
+them. [Counter implementation](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/managers/load_snapshot.py)
 
 Useful fields:
 
@@ -170,9 +169,10 @@ Typical payload:
 
 The payload also accepts `log_level`, `log_requests_format`, `crash_dump_folder`
 (runtime activation without restart), and `dump_requests_exclude_meta_keys`.
-The stock CLI sends no auth, defaults its threshold to 1000 and turns request
-logging off when `--log-requests` is omitted. Use authenticated curl on keyed
-servers and threshold 1–10 for rare failures; dumps flush after finished requests.
+The [logging CLI](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/managers/configure_logging.py)
+accepts `--admin-api-key` or `SGLANG_ADMIN_API_KEY` and sends only options
+you supplied. Set the threshold explicitly for a rare failure. Dumps flush
+after finished requests.
 
 Use this when the problem is ongoing and you need the next failing request
 without restarting the service.
