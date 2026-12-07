@@ -239,6 +239,12 @@ The [MiniCPM5-1B B300 run](../skills/llm-serving-auto-benchmark/references/paire
 exercised stage selection on native SGLang exports and records the corresponding
 token comparison, request timings and task scores.
 
+SGLang labels each CPU forward with a `step[...]` annotation. Use its
+same-thread interval to label traced ATen operators, including DSpark/DFlash
+draft forwards and target verification where those stages were recorded.
+The GPU annotation can share the name on a different track.
+[SGLang step names](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/observability/profile_utils.py#L474-L518).
+
 When loading a capture directory, prefer the original worker exports containing
 timed GPU kernels. If only CPU or incomplete originals remain beside a usable
 SGLang merged export, analyze the merged file. Count each capture once.

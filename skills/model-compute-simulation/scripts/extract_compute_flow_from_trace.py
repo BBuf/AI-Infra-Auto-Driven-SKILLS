@@ -37,6 +37,7 @@ Usage:
 """
 
 import argparse
+import bisect
 import gzip
 import json
 import math
@@ -583,6 +584,24 @@ def detect_cuda_graph_events(events: List[dict]) -> List[dict]:
 # ---------------------------------------------------------------------------
 # Stage detection from annotations
 # ---------------------------------------------------------------------------
+def step_spans(events):
+    """Index SGLang host step annotations by the recording CPU thread."""
+    spans = defaultdict(list)
+    for ev in events:
+        if ev.get("cat") != "user_annotation" or ev.get("ph") != "X":
+            continue
+        match = re.match(
+            r"step\[(EXTEND|DECODE|MIXED|VERIFY|DRAFT)(?:\s|\])", ev.get("name", "")
+        )
+        if match and ev.get("dur", 0) > 0:
+            spans[(ev.get("pid"), ev.get("tid"))].append(
+                (ev["ts"], ev["ts"] + ev["dur"], match[1].lower())
+            )
+    for items in spans.values():
+        items.sort()
+    return spans
+
+
 def detect_stage(ev: dict) -> str:
     """Detect the serving stage (extend/decode) from event annotations.
 
@@ -634,6 +653,7 @@ def extract_compute_flow(
     """
     # Build scope map for python_function events
     scope_map = build_scope_map(events)
+    stages = step_spans(events)
 
     # Detect CUDA graph events
     cuda_graph_events = detect_cuda_graph_events(events)
@@ -684,6 +704,13 @@ def extract_compute_flow(
 
         # Detect stage
         stage = detect_stage(ev)
+        if not stage and (spans := stages.get((ev.get("pid"), ev.get("tid")))):
+            ts = ev.get("ts", 0)
+            index = bisect.bisect_right(spans, ts, key=lambda span: span[0]) - 1
+            if index >= 0:
+                _, end, label = spans[index]
+                if ts < end and ts + ev.get("dur", 0) <= end:
+                    stage = label
 
         # Check if within CUDA graph capture
         in_capture = False
