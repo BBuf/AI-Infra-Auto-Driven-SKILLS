@@ -1,6 +1,7 @@
 {
-  "version": "2026-12-07",
+  "version": "2026-12-08",
   "sources": [
+    {"name": "Qwen3-ASR Technical Report", "repo": "https://arxiv.org/abs/2601.21337v1", "revision": "2601.21337v1"},
     {"name": "Phi-4-Reasoning-Vision Technical Report", "repo": "https://arxiv.org/abs/2603.03975v1", "revision": "2603.03975v1"},
     {"name": "Phi-4-Mini and Phi-4-Multimodal Technical Report", "repo": "https://arxiv.org/abs/2503.01743v1", "revision": "2503.01743v1"},
     {"name": "Qwen-Image Technical Report", "repo": "https://arxiv.org/abs/2508.02324v1", "revision": "2508.02324v1"},
@@ -68,6 +69,24 @@
     }
   ],
   "diagrams": [
+    {
+      "id": "qwen3-asr-aut",
+      "title": "Qwen3-ASR audio encoder and language model",
+      "aliases": ["Qwen3-ASR", "Qwen3-ASR-0.6B", "Qwen3-ASR-1.7B", "Qwen/Qwen3-ASR-0.6B", "Qwen/Qwen3-ASR-1.7B"],
+      "exact_match": true,
+      "source": "Qwen3-ASR Technical Report",
+      "path": "2601.21337v1, Figure 2",
+      "url": "https://arxiv.org/html/2601.21337v1/overview.svg"
+    },
+    {
+      "id": "qwen3-forced-aligner",
+      "title": "Qwen3-ForcedAligner timestamp prediction",
+      "aliases": ["Qwen3-ForcedAligner", "Qwen3-ForcedAligner-0.6B", "Qwen/Qwen3-ForcedAligner-0.6B"],
+      "exact_match": true,
+      "source": "Qwen3-ASR Technical Report",
+      "path": "2601.21337v1, Figure 3",
+      "url": "https://arxiv.org/html/2601.21337v1/figures/qwen3asr_fa.png"
+    },
     {
       "id": "phi4-reasoning-vision-architecture",
       "title": "Phi-4-Reasoning-Vision-15B image and text fusion",

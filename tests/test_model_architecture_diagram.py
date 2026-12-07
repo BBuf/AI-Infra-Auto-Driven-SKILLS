@@ -165,3 +165,11 @@ def test_request_labels_require_a_model_and_preserve_legacy_results():
         assert MODULE.find_existing(query, 4) == []
     for model in ("GLM-5", "Qwen3-VL", "GLM-5.3"):
         assert MODULE.find_existing(model + "架构图", 4) == MODULE.find_existing(model, 4)
+
+
+def test_speech_checkpoints_choose_their_own_output_head():
+    for name in ("Qwen/Qwen3-ASR-0.6B", "Qwen3-ASR-1.7B的架构图"):
+        assert [entry["id"] for entry in MODULE.find_existing(name, 4)] == ["qwen3-asr-aut"]
+    assert [entry["id"] for entry in MODULE.find_existing("Qwen/Qwen3-ForcedAligner-0.6B", 4)] == ["qwen3-forced-aligner"]
+    for name in ("Qwen3-ASR-7B", "Qwen3-ForcedAligner-1.7B"):
+        assert MODULE.find_existing(name, 4) == []
