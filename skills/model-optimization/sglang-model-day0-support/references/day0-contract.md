@@ -178,6 +178,30 @@ Validate architecture detection, weight mapping, quantization post-processing,
 memory allocation, and the advertised task on the eager fallback. Use short
 generation for a generator or a scored query/document pair for a reranker.
 
+#### Mistral Large 4 native checkpoint layout
+
+Record the file inventory at the release revision before staging a partial download. SGLang chooses a configuration parser and a weight loader separately. On Large 4, a Transformers `config.json` can coexist with Mistral-native weights. The FP8 and NVFP4 releases both take the native path.
+
+| Checkpoint | Released files that determine the loader | Quantization entry in `params.json` |
+|---|---|---|
+| [FP8](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/tree/6c0166e17ab8a3d504ff1553804abec9fb0993dc) | 54 consolidated weight shards, `params.json` and a Transformers config | `quantization` records block FP8 weights |
+| [NVFP4](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B-NVFP4/tree/b8897f6fc5e86fadd6ebd0bddf08fe99591790db) | 32 consolidated weight shards and `params.json`; the release omits `config.json` | `quantization_config` maps individual layers under ModelOpt mixed precision |
+
+For conversion or mirroring, retain the original names and repeat the dispatch check on the directory the server opens. Adding an HF-named weight file beside consolidated shards can change the selected loader. To check the pinned Hub inventory without loading weights:
+
+```python
+from huggingface_hub import HfApi
+
+repo = "mistralai/Mistral-Large-4-1T-A52B-NVFP4"
+revision = "b8897f6fc5e86fadd6ebd0bddf08fe99591790db"
+files = {item.rfilename for item in HfApi().model_info(repo, revision=revision).siblings}
+print("params.json" in files, "config.json" in files)
+for prefix in ("consolidated", "model"):
+    print(prefix, sum("/" not in f and f.startswith(prefix) and f.endswith(".safetensors") for f in files))
+```
+
+For the state gate, both released `kv_sharing.source_layers_str` maps assign layers 39, 43, …, 71 to provider 35. Compare the provider rows and generated output across a cold prompt, a prefix hit and a subsequent decode. For the bundled DSpark gate, record the target revision and confirm that the draft reads the configured activation layers 1, 18, 36, 54 and 71. Use an actual speculative request for acceptance and compare target-only output separately. [Parser dispatch](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/hf_transformers/config.py#L405-L414) · [Native weight-layout check](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/hf_transformers/mistral_utils.py#L685-L742) · [Bundled draft revision](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/arg_groups/speculative_hook.py#L879-L907) · [Reviewed runtime and cookbook evidence](../../../../model-pr-optimization-history/sglang/mistral-large-4/README.en.md).
+
 ### 3. Protocol gate
 
 Validate the public API fields, invalid inputs and task-specific behavior.
