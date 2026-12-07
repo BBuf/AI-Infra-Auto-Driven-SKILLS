@@ -102,6 +102,11 @@ separately from the framework that served the requests.
 · [vLLM result export](https://github.com/vllm-project/vllm/blob/4064369ebcca527d8a38bffc38090d50cd81561b/vllm/benchmarks/serve.py#L1392-L1525)
 · [Field mapping and replay command](../skills/llm-serving-auto-benchmark/references/result-schema.md).
 
+Streaming requests can deliver several tokens in a single chunk. Both clients
+emit zeros for an empty inter-token latency distribution. Keep measured ITL
+separate from per-request TPOT; omit an all-zero summary when it gives no
+evidence of a measured interval. [SGLang collection](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/benchmark/serving.py#L1176-L1186) · [vLLM summary](https://github.com/vllm-project/vllm/blob/6c22c50e23c20b2fe80ee912246b2e1a377a91ec/vllm/benchmarks/serve.py#L822-L832).
+
 The December 7 SGLang client reads the first decode worker's acceptance
 length from the final server-info snapshot, or the first worker for a
 colocated server. vLLM reads server counters before and after the run. With
@@ -190,6 +195,13 @@ diagrams for their input and output modalities.
 · [2.0 Figure 8](https://arxiv.org/html/2605.10730v1#S3.F8)
 · [LFM3 Figures 13 and 14](https://arxiv.org/html/2612.00514v1#S9.F13).
 
+Qwen3-ASR-0.6B, ASR-1.7B and ForcedAligner-0.6B all declare the same
+generation class. Inside the thinker, the aligner uses a classifier over
+timestamp bins where the recognizers project to the text vocabulary.
+The requested checkpoint determines which author diagram to return.
+[Head construction](https://github.com/QwenLM/Qwen3-ASR/blob/7c6daf77a2421100f5fb066495372c00129d39ff/qwen_asr/core/transformers_backend/modeling_qwen3_asr.py#L1084-L1089)
+· [Qwen3-ASR architecture figures](../skills/model-architecture-diagram/references/source-notes.md#upstream-diagram-sources).
+
 For Phi-4-Reasoning-Vision-15B, the original diagram follows SigLIP-2 visual
 tokens through an MLP into Phi-4-Reasoning. Microsoft's separate multimodal
 checkpoint adds an audio encoder, an audio projector and modality-specific
@@ -214,6 +226,11 @@ once it finds files with usable kernel data.
 The [MiniCPM5-1B B300 run](../skills/llm-serving-auto-benchmark/references/paired-validation.md#minicpm5-1b-on-one-b300-december-7-2026)
 exercised stage selection on native SGLang exports and records the corresponding
 token comparison, request timings and task scores.
+
+When loading a capture directory, prefer the original worker exports containing
+timed GPU kernels. If only CPU or incomplete originals remain beside a usable
+SGLang merged export, analyze the merged file. Count each capture once.
+[SGLang merge output](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/utils/profile_merger.py#L54-L79).
 
 In an SGLang merged trace, each worker's GPU and host PIDs share a bracketed
 rank prefix such as `[TP01-EP00]`. The merger preserves External IDs and CUDA
@@ -298,6 +315,12 @@ A successful response does not prove a fresh GPU trace exists. Verify nonzero
 GPU events, actual phases, ranks and warmup. Read from a shared mount or copy
 artifacts back explicitly; never substitute an older trace. Keep all ranks
 for collective/skew diagnosis.
+
+Shape-based FLOPs for ATen matmul use the broadcast output batch and promote
+vector operands to one row or column. For addmm and baddbmm, use the two
+matrix arguments following the bias. Linear stores its weight as output by
+input features. These are arithmetic counts for each recorded operation.
+[ATen matmul dispatch](https://github.com/pytorch/pytorch/blob/d0f2af8b66b20da4baa50644c0cd3f887a2eae2e/aten/src/ATen/native/LinearAlgebra.cpp#L2022-L2192).
 
 ## DS V4.1 dispatch and numerical boundaries
 
@@ -463,6 +486,11 @@ compressed pools or speculative buffers.
 
 ## Scheduler load during incident triage
 
+A partial transfer can truncate one saved endpoint while the other probes
+remain readable. Keep the damaged filename and the source filename for the
+usable load response in the summary. A corrupt health error sidecar leaves
+the verdict unknown even if an earlier success file remains.
+
 The SGLang native generation stream can carry an error after HTTP 200.
 Read the SSE body through its completion marker, inspect each result's
 finish reason and retain the batch index. A scheduler abort and a broken
@@ -494,6 +522,12 @@ to the narration and checking subtitle alignment remain part of the review.
 [FFprobe stream dispositions](https://github.com/FFmpeg/FFmpeg/blob/946fcce07b6dcd0331c8cc609192aeff5e1924f8/fftools/ffprobe.c#L1929-L1931)
 · [Format duration](https://github.com/FFmpeg/FFmpeg/blob/946fcce07b6dcd0331c8cc609192aeff5e1924f8/fftools/ffprobe.c#L2478)
 · [Publication checks](../skills/sglang-explainer-video/references/publishing.md).
+
+Frame compositions register a paused GSAP timeline on `window.__timelines`.
+A registration may immediately follow the registry initializer on the same
+line. When replacing it with a voice-time wrapper, keep the initializer and
+all adjacent JavaScript intact. The SGLang #42565 video used both layouts
+across 37 voiced frames. [Retiming workflow](../skills/sglang-explainer-video/SKILL.md).
 
 ## Maintaining this evidence
 

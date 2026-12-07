@@ -119,6 +119,17 @@ def normalize(
         latency_fields = {"e2e": "e2e_latency" if client == "sglang" else "e2el"}
         if streaming:
             latency_fields["ttft"] = "ttft"
+            # A multi-token response can arrive in one chunk with no intervals.
+            # Both clients summarize an empty ITL distribution as zeros.
+            observed_itl = any(
+                type(value) in (int, float) and math.isfinite(value) and value > 0
+                for value in (
+                    raw.get(key)
+                    for key in ("mean_itl_ms", "median_itl_ms", "p99_itl_ms")
+                )
+            )
+            if observed_itl:
+                latency_fields["itl"] = "itl"
             if tpot_samples != 0 and total_output > 1:
                 latency_fields["tpot"] = "tpot"
         for dest, src in latency_fields.items():

@@ -194,6 +194,7 @@ for different offered rates, concurrency limits or workload shapes.
 | Completed requests/s | `request_throughput` | `request_throughput` |
 | Output tokens/s across the run | `output_throughput` | `output_throughput` |
 | Input + output tokens/s | `total_throughput` | `total_token_throughput` |
+| Streaming inter-token latency in milliseconds | `mean_itl_ms`, `median_itl_ms`, `p99_itl_ms` | Same when exported; available as normalized mean/p50/p99 ITL in the CSV |
 | P50 TTFT and TPOT in milliseconds | `median_ttft_ms`, `median_tpot_ms` | Same |
 | Whole-request P50 in milliseconds | `median_e2e_latency_ms` | `median_e2el_ms` |
 | Success fraction | `completed / len(output_lens)` with details | `completed / (completed + failed)` |

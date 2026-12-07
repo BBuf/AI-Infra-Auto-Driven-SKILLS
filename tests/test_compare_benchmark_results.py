@@ -441,6 +441,7 @@ class CompareBenchmarkResultsTest(unittest.TestCase):
                     "completed_requests": 3, "attempted_requests": 4, "success_rate": 0.75,
                     "request_throughput": 3, "output_token_throughput": 7, "total_token_throughput": 19,
                     "p50_e2e_ms": 8, "p50_ttft_ms": 4, "p50_tpot_ms": 5, "p99_tpot_ms": 6,
+                    "p50_itl_ms": 1,
                 })
                 self.assertEqual(self.mod.best_by_framework_and_scenario([row]), [row])
                 with self.assertRaisesRegex(ValueError, "counts disagree"):
@@ -579,3 +580,25 @@ class CompareBenchmarkResultsTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_streaming_itl_preserves_observed_distribution_separately_from_tpot(tmp_path):
+    normalize = load_module(SCRIPT.with_name("normalize_serving_result.py")).normalize
+    compare = load_module()
+    raw = {"completed": 1, "total_output_tokens": 3, "output_throughput": 2,
+           "total_token_throughput": 4, "mean_itl_ms": 5, "median_itl_ms": 0,
+           "p99_itl_ms": 9, "median_tpot_ms": 3}
+    for stream in (False, True):
+        row = normalize(raw, {"workload": {"streaming": stream}}, "vllm", 1)
+        table = tmp_path / "candidates.csv"
+        compare.write_csv(table, [row])
+        with table.open() as handle:
+            result = next(csv.DictReader(handle))
+        assert result["p50_itl_ms"] == ("0" if stream else "")
+        assert result["mean_itl_ms"] == ("5" if stream else "")
+        assert result["p99_itl_ms"] == ("9" if stream else "")
+        assert result["p50_tpot_ms"] == ("3" if stream else "")
+
+    raw.update(mean_itl_ms=0, median_itl_ms=0, p99_itl_ms=0)
+    row = normalize(raw, {"workload": {"streaming": True}}, "vllm", 1)
+    assert "p50_itl_ms" not in row["metrics"]
