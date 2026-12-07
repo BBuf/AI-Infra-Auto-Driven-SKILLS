@@ -88,10 +88,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d) on 2026-12-07
-- Git-traced PRs: 12
+- Git timeline checked through [a61f5877417d](https://github.com/NVIDIA/TensorRT-LLM/commit/a61f5877417d18c0eb4f71e7f85a2fb98b256486) on 2026-12-08
+- Git-traced PRs: 13
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 12
+- Total PRs in this document: 13
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -111,6 +111,7 @@
 | 2026-11-19 | [#22517](https://github.com/NVIDIA/TensorRT-LLM/pull/22517) | merged | [None][feat] modeling_v2 qwen4_exp: store the PLE host table once per host by default | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ple_host_table.py` |
 | 2026-11-20 | [#22632](https://github.com/NVIDIA/TensorRT-LLM/pull/22632) | merged | [None][fix] modeling_v2 qwen4_exp: release a node PLE host table when it is collected | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ple_host_table.py` |
 | 2026-11-24 | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) | merged | [None][feat] Qwen3.8-Flash-Next modeling_v2: serve sm_107; NVFP4 tp2/tep2, MTP at dep2, dep8 across nodes | `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/test_routing.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/ops/ssm/gdn_cached_replay_cute__verify.py` |
+| 2026-12-07 | [#23386](https://github.com/NVIDIA/TensorRT-LLM/pull/23386) | merged | [None][fix] Charge the QSA index-K and position pages in the Qwen4-Exp KV cost estimate | `tensorrt_llm/_torch/modules/qwen4_exp/cache_manager.py`, `tests/unittest/_torch/modeling/test_qwen4_exp_support.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -537,6 +538,18 @@ diff -- tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp
   - tests: `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/test_routing.py` renamed +88/-38; `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_fp8__sm_10x__default/test_routing_and_layout.py` renamed +44/-25; `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/test_core_layout.py` renamed +50/-15
   - runtime: `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/modeling.py` renamed +65/-27; `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/ops/ssm/gdn_cached_replay_cute__verify.py` renamed +67/-13; `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/routing.py` modified +36/-42; `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/fp8_block_scale_moe_runner.py` modified +56/-14; `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/fp4_block_scale_moe_renorm_routed.py` modified +38/-15
 - Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/test_routing.py`, `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_fp8__sm_10x__default/test_routing_and_layout.py`, `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/test_core_layout.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23386 - [None][fix] Charge the QSA index-K and position pages in the Qwen4-Exp KV cost estimate
+
+- Status/date: merged / 2026-12-07T15:03:39Z
+
+Qwen4-Exp allocates QSA index keys and three int32 position coordinates alongside its attention pages. The hybrid cache manager's pre-allocation estimate previously omitted these bytes and could admit a larger cache than the budget allowed. Its override obtains the local attention layer count for the actual target or separate MTP draft. It charges index keys once per local attention layer, position coordinates once per token, and rounds one 16-byte packing step per block up to a per-token allowance.
+
+```python
+return slope + side_bytes, intercept, page_bytes
+```
+
+A recurrent-only local stage, a different sparse algorithm and a different model retain the inherited estimate. When the base slope is implicit, the override resolves the per-token cost first. For the upstream test with 32 tokens per block, index payload 64 bytes and three int32 coordinates, the target has two local attention layers and the draft has one. Compare the change in the per-token slope against 140 and 76 payload bytes respectively, plus at most one packing byte. The PR reports CPU tests on its final revision and a separate earlier GB300 run. [Full diff, 118 lines across two files, +84/−1](https://github.com/NVIDIA/TensorRT-LLM/pull/23386/files) · [Estimator and allocation](https://github.com/NVIDIA/TensorRT-LLM/blob/a61f5877417d18c0eb4f71e7f85a2fb98b256486/tensorrt_llm/_torch/modules/qwen4_exp/cache_manager.py#L1093-L1133).
 
 ## Gap-Closure Notes
 
