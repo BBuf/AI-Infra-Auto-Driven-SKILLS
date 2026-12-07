@@ -46,6 +46,9 @@ Fill `scope-contract.md` and `release-lock.md`.
 
 - Record full immutable revisions. Reject floating branches, mutable tags, and
   unpinned object-store paths as release evidence.
+- For speculative serving, record how the runtime resolves the target and draft
+  revisions. The [source gate](references/day0-contract.md#1-source-gate)
+  traces the independent Muse Spark Open and DFlash2 snapshots.
 - Name required hardware, precision, modality, serving topology, protocol, and
   performance lanes.
 - Separate Day-0 commitments from explicitly deferred work.

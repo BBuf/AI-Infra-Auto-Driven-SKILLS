@@ -1000,3 +1000,89 @@ def test_sglang_llama_residual_boundaries_and_operand_types():
     legacy = [{"name": "fused_add_rms_norm"}] * 4
     original, idx, _, desc = profiles.resolve_layer_trace(legacy, profile, config, 2, None, None, 0)
     assert original is legacy and idx == [0, 1, 2, 3, 4] and desc == "fused_add_rms_norm"
+
+
+def test_qwen35_text_config_counts_gates_on_the_correct_layers():
+    sim = load_simulator()
+    index = json.loads(CONFIG_INDEX.read_text())
+    cfg = dict(sim.resolve_model("Qwen/Qwen3.5-35B-A3B", index))
+    # A checkpoint wrapper contains separate text and vision dimensions.
+    wrapped = {"model_type": "qwen3_5_moe", "text_config": cfg,
+               "vision_config": {"hidden_size": 1152}}
+    raw = sim.normalize_model_config(wrapped)
+    assert raw["layer_types"][:4] == ["linear_attention"] * 3 + ["full_attention"]
+    assert raw["num_shared_experts"] == 1
+    linear = {op.name: op for op in sim.build_layer_ops(wrapped, 2, 3, 1, 1, layer_idx=0)}
+    full = {op.name: op for op in sim.build_layer_ops(wrapped, 2, 3, 1, 1, layer_idx=3)}
+    assert linear["linear_in_proj_qkvz"].shape_out == "[2×3×12288]"
+    assert "attention_gate_proj" not in linear
+    assert full["attention_gate_proj"].flops == 2 * 6 * 2048 * 4096
+    assert full["attention_gate_mul"].flops == 6 * 4096
+    assert full["qk_norm"].flops == 6 * 6 * (16 + 2) * 256
+    for ops in (linear, full):
+        assert ops["shared_experts_swiglu"].flops == 6 * 6 * 2048 * 512
+        assert ops["routed_experts_swiglu"].flops == 6 * 6 * 8 * 2048 * 512
+        assert ops["shared_expert_gate_proj"].shape_out == "[2×3×1]"
+        assert ops["shared_expert_gate_mul"].flops == 6 * 2048
+
+    # The explicit layout takes precedence over the default interval.
+    dense = dict(sim.resolve_model("Qwen/Qwen3.5-4B", index),
+                 layer_types=["full_attention"] * 32, attn_output_gate=False)
+    ops = {op.name for op in sim.build_layer_ops(dense, 1, 1, 1, 1)}
+    assert {"qk_norm", "attn_score", "ffn_swiglu"} <= ops
+    assert {"attention_gate_proj", "shared_expert_gate_proj", "gated_delta_attention"}.isdisjoint(ops)
+
+
+def test_kernel_attribution_conserves_work_across_rows_and_dtypes():
+    sim = load_simulator()
+    ops = [sim.Op(name, flops, "input", "output", "attention") for name, flops in
+           [("attn_score", 100), ("attn_v", 100), ("q_proj", 800)]]
+    sources = [("attention", "FMHA", 3), ("attention", "FMHB", 1),
+               ("gemm_fp8", "FP8", 1), ("gemm_bf16", "BF16", 3),
+               ("custom_event", "unmapped", 2)]
+    detail = {"kernels": [{"category": cat, "name": name, "dur_us": dur}
+                          for cat, name, dur in sources],
+              "category_summary": {"attention": {"dur_us": 4}, "gemm_fp8": {"dur_us": 1},
+                                   "gemm_bf16": {"dur_us": 3}, "custom_event": {"dur_us": 2}}}
+    mapped = sim.map_kernel_detail_to_ops(detail, ops, 2, 1)
+    assert mapped["op_measured_us"] == {0: 2, 1: 2, 2: 4}
+    assert mapped["overhead_us"] == 2
+    assert sim.map_kernel_ms_to_ops({"attention": .004, "gemm_bf16": .003},
+                                    ops, 2, 1) == {0: 2, 1: 2, 2: 3}
+    flow = sim.format_kernel_flow(detail, ops, 100, 2, 1)
+    # TP2. Of the 100 per-GPU attention FLOPs, FMHA gets 3/4 and FMHB 1/4.
+    # Both GEMMs together receive the projection's 400 per-GPU FLOPs.
+    for name, flops in [("FMHA", 75), ("FMHB", 25), ("FP8", 100), ("BF16", 300)]:
+        row = next(line for line in flow.splitlines() if name in line)
+        assert str(flops) in row.split()
+    assert "N/A" in next(line for line in flow.splitlines() if "unmapped" in line)
+
+
+def test_kernel_attribution_handles_duplicate_ops_and_unmatched_only():
+    sim = load_simulator()
+    ops = [sim.Op("rmsnorm", 100, "", "", "norm"), sim.Op("rmsnorm", 300, "", "", "norm")]
+    rows = [{"category": "rmsnorm", "dur_us": 1, "name": "NORM_A"},
+            {"category": "rmsnorm", "dur_us": 3, "name": "NORM_B"}]
+    detail = {"kernels": rows, "category_summary": {"rmsnorm": {"dur_us": 4}}}
+    mapping = sim.map_kernel_detail_to_ops(detail, ops, 1, 1)
+    assert mapping["op_measured_us"] == {0: 1, 1: 3}
+    text = sim.format_kernel_flow(detail, ops, 100, 1, 1)
+    for kernel, expected in [("NORM_A", 100), ("NORM_B", 300)]:
+        assert str(expected) in next(line for line in text.splitlines() if kernel in line).split()
+    unknown = {"kernels": [{"category": "unclassified", "dur_us": 3, "name": "KEEP_ME"}],
+               "category_summary": {"unclassified": {"dur_us": 3}}}
+    unmapped = sim.map_kernel_detail_to_ops(unknown, ops, 1, 1)
+    assert unmapped["overhead_us"] == 3 and not unmapped["op_measured_us"]
+    assert "N/A" in next(line for line in sim.format_kernel_flow(unknown, ops, 100, 1, 1).splitlines()
+                         if "KEEP_ME" in line)
+
+
+def test_zero_duration_does_not_claim_a_direct_operator():
+    sim = load_simulator()
+    ops = [sim.Op("attn_score", 100, "", "", "attention")]
+    detail = {"category_summary": {"attention": {"dur_us": 0}, "gemm_bf16": {"dur": 3}}}
+    mapping = sim.map_kernel_detail_to_ops(detail, ops, 1, 1)
+    assert mapping["direct_matched"] == {}
+    assert mapping["category_op_us"] == {"gemm_bf16": {0: 3}}
+    assert sim.map_kernel_ms_to_ops({"attention": 0, "gemm_bf16": .003}, ops, 1, 1) == {0: 3}
+    assert sim.map_kernel_ms_to_ops({"attention": 0}, ops, 1, 1) == {}

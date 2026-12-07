@@ -123,3 +123,55 @@ def test_current_phase_graph_schema_formats_without_crashing(tmp_path):
     assert result['point_in_time_load']['total_reqs'] == 17
     assert result['point_in_time_load']['cache_hit_rate'] is None
     assert 'graph_gb=1.750' in MODULE.render_bundle_text(result)
+
+
+def test_empty_rank_snapshot_retains_frontend_intake_without_reporting_idle(tmp_path):
+    snapshot = {"loads": [{"dp_rank": 1, "timestamp": 0, "num_running_reqs": 0,
+                           "num_waiting_reqs": 0, "max_running_requests": 0,
+                           "num_unreceived_reqs": 2}]}
+    (tmp_path / "loads_all.json").write_text(json.dumps(snapshot))
+    result = MODULE.build_bundle_summary(tmp_path)
+    load = result["point_in_time_load"]
+    assert load["running_reqs"] is None and load["token_usage"] is None
+    assert load["unreceived_reqs"] == 2 and load["unpublished_dp_ranks"] == [1]
+    assert result["capacity"]["effective_max_running_requests_per_dp"] is None
+    assert not any("no running or waiting" in s for s in result["signals"])
+    assert result["metrics"]["request_count"] is None
+    assert result["health"]["health_ok"] is None
+    assert "/health=not collected" in MODULE.render_bundle_text(result)
+
+
+def test_load_fallback_keeps_one_snapshot_and_shows_later_rank_host_staging(tmp_path):
+    all_file = tmp_path / "loads_all.json"
+    all_file.write_text(json.dumps({"ok": False, "status": 503}))
+    row = {"dp_rank": 1, "timestamp": 2, "num_running_reqs": 3,
+           "num_waiting_reqs": 0, "queues": {"prealloc_ready": 4},
+           "disaggregation": {"decode_host_pool_blocked": 1, "decode_host_staged_landed_reqs": 6}}
+    secondary_name = "loads_core_queues_disagg.json"
+    (tmp_path / secondary_name).write_text(json.dumps(
+        {"ok": True, "json": {"process_start_time": 5, "loads": [{"dp_rank": 0, "timestamp": 0}, row]}}))
+    (tmp_path / "metrics.txt").write_text('sglang:num_requests_total{worker="a"} 0\n')
+    result = MODULE.build_bundle_summary(tmp_path)
+    load = result["point_in_time_load"]
+    assert (load["source_file"], load["running_reqs"], load["process_start_time"]) == (secondary_name, 3, 5)
+    assert load["per_rank"][1]["queues"] == {"prealloc_ready": 4}
+    assert any("DP 1: 6 host-staged" in signal for signal in result["signals"])
+    assert "DP 1 queues: prealloc_ready=4" in MODULE.render_bundle_text(result)
+    assert result["metrics"]["request_count"] == 0
+    all_file.write_text(json.dumps({"loads": [{"dp_rank": 0, "num_running_reqs": 8}]}))
+    result = MODULE.build_bundle_summary(tmp_path)
+    assert result["point_in_time_load"]["running_reqs"] == 8
+    assert result["point_in_time_load"]["source_file"] == "loads_all.json"
+    assert not any("host-staged" in s for s in result["signals"])
+
+
+def test_active_health_probe_is_reported_separately_from_transport(tmp_path):
+    (tmp_path / 'health.txt').write_text('ok')
+    (tmp_path / 'health_generate.txt.error.json').write_text('{"status": 503}')
+    (tmp_path / 'ready.txt.error.json').write_text('{"status": -1}')
+    result = MODULE.build_bundle_summary(tmp_path)
+    assert result["health"]["ready_ok"] is None
+    assert result["health"]["health_generate_ok"] is False
+    text = MODULE.render_bundle_text(result)
+    assert "/ready=transport error" in text and "/health_generate=HTTP 503" in text
+    assert any("/health_generate returned HTTP 503" in s for s in result["signals"])

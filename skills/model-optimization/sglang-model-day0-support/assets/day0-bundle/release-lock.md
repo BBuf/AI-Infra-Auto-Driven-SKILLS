@@ -9,6 +9,9 @@
 | SGLang | `https://github.com/sgl-project/sglang` | `{{SGLANG_SHA}}` |
 | Dependency | `{{DEPENDENCY_SOURCE}}` | `{{DEPENDENCY_REVISION}}` |
 
+For a speculative lane, add the draft checkpoint and revision to the table.
+For a bundled draft, identify the containing snapshot and its path or weight prefix.
+
 ## Artifacts
 
 | Artifact | Public identifier | Build/source relation | Verified |

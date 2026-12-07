@@ -68,6 +68,7 @@ def build_record(
         (_file_record(payload) for payload in file_payloads),
         key=lambda item: item["filename"],
     )
+    state = _state(pr_payload)
     return {
         "schema_version": 1,
         "captured_at": captured_at,
@@ -75,7 +76,11 @@ def build_record(
         "number": pr_payload["number"],
         "url": pr_payload["html_url"],
         "title": pr_payload["title"],
-        "state": _state(pr_payload),
+        "state": state,
+        "evidence_state": "closed-unmerged" if state == "closed" else state,
+        "merge_commit_sha": (
+            pr_payload.get("merge_commit_sha") if state == "merged" else None
+        ),
         "draft": bool(pr_payload.get("draft")),
         "created_at": pr_payload.get("created_at"),
         "updated_at": pr_payload.get("updated_at"),
@@ -104,6 +109,11 @@ def fetch_record(pr: PublicPR, *, captured_at: str) -> dict[str, Any]:
     """Fetch PR metadata and its complete paginated file inventory."""
     prefix = f"repos/{pr.repository}/pulls/{pr.number}"
     pr_payload = _gh_api(prefix)
+    expected = pr_payload["changed_files"]
+    if expected > 3000:
+        raise ValueError(
+            f"{pr.url} has {expected} files, above GitHub's 3000-file REST limit; review the pinned Git diff"
+        )
     file_payloads: list[dict[str, Any]] = []
     page = 1
     while True:
@@ -111,10 +121,28 @@ def fetch_record(pr: PublicPR, *, captured_at: str) -> dict[str, Any]:
         if not isinstance(payload, list):
             raise ValueError(f"unexpected files response for {pr.url}")
         file_payloads.extend(payload)
-        if len(payload) < 100:
+        if len(payload) < 100 or len(file_payloads) >= expected:
             break
         page += 1
-    return build_record(pr_payload, file_payloads, captured_at=captured_at)
+    paths = {item["filename"] for item in file_payloads}
+    if len(paths) != expected or len(file_payloads) != expected:
+        raise ValueError(
+            f"incomplete or duplicate file inventory for {pr.url}: expected {expected} files, collected {len(file_payloads)} rows and {len(paths)} distinct paths"
+        )
+
+    # Each files page is selected by PR number. Confirm its revision and state
+    # still agree with the metadata used to open this capture.
+    latest = _gh_api(prefix)
+    if (
+        pr_payload["head"]["sha"] != latest["head"]["sha"]
+        or pr_payload["base"]["sha"] != latest["base"]["sha"]
+        or _state(pr_payload) != _state(latest)
+        or expected != latest["changed_files"]
+    ):
+        raise ValueError(
+            f"PR revisions, state or file count changed during collection for {pr.url}; retry"
+        )
+    return build_record(latest, file_payloads, captured_at=captured_at)
 
 
 def _utc_now() -> str:

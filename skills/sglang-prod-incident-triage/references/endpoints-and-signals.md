@@ -78,6 +78,22 @@ returns its own scheduler under `dp_rank=0`, so preserve the listener identity
 when comparing ranks. Sum running and waiting only across the ranks sampled.
 Valid include values are `core,memory,spec,lora,disagg,queues,all`.
 
+The shared-memory writer seeds a rank with a zero-timestamp snapshot. Treat
+its scheduler occupancy as unknown until it publishes. The frontend may
+already supply `num_unreceived_reqs` on this row. The bundle summary exposes
+`unpublished_dp_ranks` alongside totals from the published rows. Historical
+snapshots that omit the timestamp still contribute their recorded fields.
+If `include=all` provides no rows, the summary can use its separately
+collected core/queues/disagg/spec response. It names the selected file and
+takes the entire snapshot from it. [Initial slot](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/managers/load_snapshot.py#L504-L512)
+and [frontend intake](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/managers/tokenizer_control_mixin.py#L1073-L1085).
+
+On each decode rank, `decode_host_pool_blocked=1` means the host staging
+pool is holding back preallocation. `decode_host_staged_landed_reqs` counts
+requests whose KV has landed but is waiting for device admission. These
+two observations locate different waits. The summary retains the queue and
+disaggregation objects for each DP rank. [Upstream PD metrics](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/managers/load_snapshot.py#L177-L191).
+
 The frontend fills `num_unreceived_reqs` from the number of generation
 requests pushed to a known rank beyond the intake recorded in its snapshot.
 This can rise while the scheduler queues still read zero. The accompanying
@@ -119,6 +135,8 @@ What to look for:
 ### `/metrics`
 
 Prometheus endpoint, mounted only with `--enable-metrics` (otherwise 404).
+An absent counter is unknown. A reported zero is a measured zero. Histogram
+sums and counts in one scrape describe its cumulative observation period.
 Use it when you need trends rather than one live snapshot. TTFT/E2E/TPOT
 histograms carry `is_streaming` labels.
 

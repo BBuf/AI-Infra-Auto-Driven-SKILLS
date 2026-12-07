@@ -237,3 +237,68 @@ def test_case_studies_use_only_public_sglang_pr_urls():
             url.startswith("https://github.com/sgl-project/sglang/pull/")
             for url in urls
         )
+
+
+@pytest.mark.parametrize(
+    "api_state,merged_at,expected_state,expected_evidence_state",
+    [
+        ("open", None, "open", "open"),
+        ("closed", None, "closed", "closed-unmerged"),
+        ("closed", "2026-07-28T00:00:00Z", "merged", "merged"),
+    ],
+)
+def test_collected_state_round_trips_into_bundle(
+    tmp_path, api_state, merged_at, expected_state, expected_evidence_state
+):
+    payload = dict(PR_PAYLOAD, state=api_state, merged_at=merged_at, merge_commit_sha="c" * 40)
+    record = collector.build_record(payload, FILE_PAYLOAD, captured_at="2026-07-28T00:00:00Z")
+    assert record["state"] == expected_state
+    assert record["evidence_state"] == expected_evidence_state
+    assert record["merge_commit_sha"] == ("c" * 40 if merged_at else None)
+    write_complete_bundle(tmp_path)
+    with (tmp_path / "pr-body.md").open("a") as handle:
+        for state in {record["evidence_state"], record["state"]}:
+            handle.write(f'\n- Evidence: {record["url"]} | state: {state} | head: {record["head_sha"]} | limitation: metadata only\n')
+    assert validator.validate_bundle(tmp_path, {"sgl-project/sglang"}, []) == []
+
+
+@pytest.mark.parametrize("issue", ["missing", "duplicate", "head", "base", "merged", "rest-limit"])
+def test_incomplete_or_changing_pr_preserves_existing_output(tmp_path, monkeypatch, issue):
+    first = dict(PR_PAYLOAD, state="open", merged_at=None, changed_files=2)
+    second = dict(first)
+    files = [*FILE_PAYLOAD, dict(FILE_PAYLOAD[0], filename="second.py")]
+    if issue == "missing":
+        files.pop()
+    elif issue == "duplicate":
+        files[1] = files[0]
+    elif issue in {"head", "base"}:
+        second[issue] = {"sha": "c" * 40}
+    elif issue == "merged":
+        second.update(state="closed", merged_at="2026-07-28T01:00:00Z")
+    else:
+        first["changed_files"] = 3001
+    responses = iter([first, files, second])
+    monkeypatch.setattr(collector, "_gh_api", lambda _: next(responses))
+    destination = tmp_path / "evidence.json"
+    destination.write_bytes(b"previous evidence\n")
+    with pytest.raises(ValueError, match="inventory|changed during collection|REST limit"):
+        collector.main([PR_PAYLOAD["html_url"], "--output", str(destination)])
+    assert destination.read_bytes() == b"previous evidence\n"
+
+
+def test_bundled_case_study_records_work_in_a_release_bundle(tmp_path):
+    write_complete_bundle(tmp_path)
+    with (tmp_path / "architecture-gap-map.md").open("a") as handle:
+        for path in (SKILL_ROOT / "references").glob("*case-study.md"):
+            for line in path.read_text().splitlines():
+                if line.startswith("- Evidence:"):
+                    handle.write("\n" + line + "\n")
+    assert validator.validate_bundle(tmp_path, {"sgl-project/sglang"}, []) == []
+
+
+def test_evidence_record_requires_the_pr_url_itself(tmp_path):
+    write_complete_bundle(tmp_path)
+    with (tmp_path / "architecture-gap-map.md").open("a") as handle:
+        handle.write(f'\n- Evidence: {PR_PAYLOAD["html_url"]}/files | state: merged | head: {"a" * 40} | limitation: example\n')
+    findings = validator.validate_bundle(tmp_path, {"sgl-project/sglang"}, [])
+    assert any("malformed evidence record" in message for message in findings)

@@ -66,7 +66,7 @@ EVIDENCE_PATTERN = re.compile(
     r"^- Evidence:\s+"
     r"(https://github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/"
     r"pull/[1-9][0-9]*/?)"
-    r"(?P<fields>.*)$",
+    r"(?P<fields>[ \t]*\|[^\n]*)$",
     re.MULTILINE,
 )
 PRIVATE_PATH_PATTERN = re.compile(
@@ -85,7 +85,7 @@ SECRET_PATTERNS = (
         re.IGNORECASE,
     ),
 )
-VALID_EVIDENCE_STATES = {"open", "merged", "closed", "reverted"}
+VALID_EVIDENCE_STATES = {"open", "merged", "closed-unmerged", "closed", "reverted"}
 
 
 def _finding(filename: str, message: str) -> str:

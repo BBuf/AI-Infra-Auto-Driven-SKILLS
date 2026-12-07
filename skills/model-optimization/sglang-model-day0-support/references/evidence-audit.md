@@ -20,7 +20,20 @@ Use one machine-checkable line for every PR used as evidence:
 Allowed states are `merged`, `open`, and `closed-unmerged`. Always record the
 reviewed 40-character head. For open evidence, state the capture date in the
 surrounding prose and make the limitation explain that the behavior is not
-merged or released.
+merged or released. Keep dates in separate fields or prose so the state can be
+read mechanically.
+
+Use the collector's `evidence_state` for a new card. The older JSON `state`
+field retains `closed` for closed-unmerged PRs. A merged record also carries
+the commit GitHub reports for the merge. Depending on the method this can be
+a merge commit, the squash commit, or the commit the base branch advanced to
+after a rebase. For open and closed-unmerged PRs this field stays empty,
+including when GitHub returns a temporary test merge. The reviewed PR head
+identifies the proposed diff. The
+collector checks the distinct file count and re-reads the PR after pagination
+to catch a moving head, base, or state. Above GitHub's 3,000-file limit,
+capture the diff and file inventory from Git at the frozen revisions.
+[GitHub pull request files](https://docs.github.com/en/rest/pulls/pulls#list-pull-requests-files).
 
 ## Manual PR Card
 

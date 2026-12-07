@@ -118,8 +118,13 @@ Use the summary for a quick read on:
 - point-in-time queue and token usage
 - TTFT / E2E / queue-time heuristics from Prometheus metrics
 
-If running and waiting read zero, check for requests pushed since the last
-scheduler snapshot. Recollect during traffic or move quickly to dump plus replay.
+Check the load source and per-rank timestamps before calling a server idle.
+A zero timestamp marks a scheduler slot that has yet to publish. The frontend
+can already have pushed work to that rank. On disaggregated decode, inspect
+each rank's host staging pool and count of landed requests awaiting device
+admission. For partial bundles, the summary identifies missing probes and
+which of the two load responses supplied the numbers.
+[Load and capacity fields](references/endpoints-and-signals.md#load-and-capacity).
 
 If no live server is reachable, start from the best dump or log already available:
 

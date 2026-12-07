@@ -177,10 +177,32 @@ def read_text(path: Path) -> Optional[str]:
     return path.read_text(encoding="utf-8")
 
 
-def endpoint_ok(bundle_dir: Path, stem: str) -> bool:
-    return (bundle_dir / f"{stem}.txt").exists() and not (
-        bundle_dir / f"{stem}.txt.error.json"
-    ).exists()
+def endpoint_status(bundle_dir: Path, stem: str) -> Optional[int]:
+    failure = load_json(bundle_dir / f"{stem}.txt.error.json")
+    if failure is not None:
+        return failure.get("status")
+    return 200 if (bundle_dir / f"{stem}.txt").is_file() else None
+
+
+def format_probe(status: Optional[int]) -> str:
+    if status is None:
+        return "not collected"
+    if status == -1:
+        return "transport error"
+    return "ok" if status == 200 else f"HTTP {status}"
+
+
+def load_snapshot(bundle_dir: Path) -> tuple[dict, Optional[str]]:
+    """The two requests can observe different times. Pick one whole response."""
+    empty = ({}, None)
+    for filename in ("loads_all.json", "loads_core_queues_disagg.json"):
+        response = unwrap_result(bundle_dir / filename)
+        if isinstance(response, dict) and isinstance(response.get("loads"), list):
+            if response["loads"]:
+                return response, filename
+            if empty[1] is None:
+                empty = response, filename
+    return empty
 
 
 def parse_labels(raw: Optional[str]) -> Dict[str, str]:
@@ -210,8 +232,9 @@ def parse_metrics(metrics_text: str) -> Dict[str, list[dict[str, Any]]]:
     return series
 
 
-def metric_sum(metrics: Dict[str, list[dict[str, Any]]], name: str) -> float:
-    return sum(item["value"] for item in metrics.get(name, []))
+def metric_sum(metrics: Dict[str, list[dict[str, Any]]], name: str) -> Optional[float]:
+    samples = metrics.get(name)
+    return sum(item["value"] for item in samples) if samples else None
 
 
 def safe_div(
@@ -279,20 +302,27 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
     metadata = load_json(bundle_dir / "metadata.json") or {}
     model_info = unwrap_result(bundle_dir / "model_info.json") or {}
     server_info = unwrap_result(bundle_dir / "server_info.json") or {}
-    loads_info = unwrap_result(bundle_dir / "loads_all.json") or {}
+    loads_info, loads_source = load_snapshot(bundle_dir)
     metrics_text = read_text(bundle_dir / "metrics.txt") or ""
     metrics = parse_metrics(metrics_text)
 
-    def sum_loads(key):
-        values = [row[key] for row in loads if isinstance(row.get(key), (int, float))]
+    loads = loads_info.get("loads", [])
+    # SHM initializes each slot before the scheduler publishes its first sample.
+    # Older snapshots omit the timestamp. Their recorded fields remain usable.
+    published = [row for row in loads if row.get("timestamp") != 0]
+    unpublished = [row.get("dp_rank") for row in loads if row.get("timestamp") == 0]
+
+    def sum_loads(rows, key):
+        values = [row[key] for row in rows if isinstance(row.get(key), (int, float))]
         return sum(values) if values else None
 
     def max_loads(key):
-        values = [row[key] for row in loads if isinstance(row.get(key), (int, float))]
+        values = [
+            row[key] for row in published if isinstance(row.get(key), (int, float))
+        ]
         return max(values) if values else None
 
-    loads = loads_info.get("loads") or []
-    load0 = loads[0] if loads else {}
+    load0 = published[0] if published else {}
     internal_states = server_info.get("internal_states") or []
     runtime_state = internal_states[0] if internal_states else {}
     memory_usage = runtime_state.get("memory_usage") or load0.get("memory") or {}
@@ -301,9 +331,9 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
     graph_gb = (
         sum(graph_by_phase.values()) if isinstance(graph_usage, dict) else graph_usage
     )
-    running_reqs = sum_loads("num_running_reqs")
-    waiting_reqs = sum_loads("num_waiting_reqs")
-    unreceived_reqs = sum_loads("num_unreceived_reqs")
+    running_reqs = sum_loads(published, "num_running_reqs")
+    waiting_reqs = sum_loads(published, "num_waiting_reqs")
+    unreceived_reqs = sum_loads(loads, "num_unreceived_reqs")
 
     ttft_avg = safe_div(
         metric_sum(metrics, "sglang:time_to_first_token_seconds_sum"),
@@ -323,24 +353,19 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
         "sglang:per_stage_req_latency_seconds_count",
     )
 
+    health = {}
+    for probe in ("ready", "health", "health_generate"):
+        status = endpoint_status(bundle_dir, probe)
+        health[f"{probe}_status"] = status
+        health[f"{probe}_ok"] = status == 200 if status not in (None, -1) else None
+    health["ready_collected"] = health["ready_status"] is not None
+
     summary: Dict[str, Any] = {
         "artifact_type": "incident_bundle",
         "bundle_dir": str(bundle_dir),
         "base_url": metadata.get("base_url"),
         "collected_at": metadata.get("collected_at"),
-        "health": {
-            "ready_ok": endpoint_ok(bundle_dir, "ready"),
-            "ready_collected": (bundle_dir / "ready.txt").exists()
-            or (bundle_dir / "ready.txt.error.json").exists(),
-            "ready_status": (load_json(bundle_dir / "ready.txt.error.json") or {}).get(
-                "status", 200 if endpoint_ok(bundle_dir, "ready") else None
-            ),
-            "health_status": (
-                load_json(bundle_dir / "health.txt.error.json") or {}
-            ).get("status", 200 if endpoint_ok(bundle_dir, "health") else None),
-            "health_ok": endpoint_ok(bundle_dir, "health"),
-            "health_generate_ok": endpoint_ok(bundle_dir, "health_generate"),
-        },
+        "health": health,
         "model": {
             "model_path": model_info.get("model_path") or server_info.get("model_path"),
             "served_model_name": server_info.get("served_model_name"),
@@ -379,6 +404,9 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
             "token_capacity": memory_usage.get("token_capacity"),
         },
         "point_in_time_load": {
+            "source_file": loads_source,
+            "snapshot_at": loads_info.get("timestamp"),
+            "unpublished_dp_ranks": unpublished,
             "process_start_time": loads_info.get("process_start_time"),
             "running_reqs": running_reqs,
             "unreceived_reqs": unreceived_reqs,
@@ -389,7 +417,7 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
                 else None
             ),
             "token_usage": max_loads("token_usage"),
-            "avg_throughput": sum_loads("gen_throughput"),
+            "avg_throughput": sum_loads(published, "gen_throughput"),
             "avg_utilization": max_loads("utilization"),
             "cache_hit_rate": load0.get("cache_hit_rate") if len(loads) == 1 else None,
             "per_rank": [
@@ -397,12 +425,17 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
                     key: row.get(key)
                     for key in (
                         "dp_rank",
+                        "timestamp",
+                        "num_running_reqs",
+                        "num_waiting_reqs",
                         "num_unreceived_reqs",
                         "num_unreceived_uncached_tokens",
                         "token_usage",
                         "cache_hit_rate",
                         "utilization",
                         "speculative",
+                        "queues",
+                        "disaggregation",
                     )
                 }
                 for row in loads
@@ -425,7 +458,6 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
     }
 
     signals = summary["signals"]
-    health = summary["health"]
     point_in_time_load = summary["point_in_time_load"]
     running_reqs = point_in_time_load.get("running_reqs")
     waiting_reqs = point_in_time_load.get("waiting_reqs")
@@ -440,10 +472,20 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
             signals,
             "/health client transport failure or timeout; no server health verdict was received.",
         )
-    elif not health["health_ok"]:
+    elif health["health_status"] == 503:
         add_signal(
             signals,
-            "/health failed. Check startup, shutdown, crash and scheduler health.",
+            "/health returned HTTP 503. Check startup, shutdown and scheduler health.",
+        )
+    elif health["health_ok"] is False:
+        add_signal(
+            signals,
+            f"/health returned HTTP {health['health_status']}. Inspect the saved response.",
+        )
+    if health["health_ok"] and health["health_generate_status"] == 503:
+        add_signal(
+            signals,
+            "/health passed but /health_generate returned HTTP 503. Check the scheduler probe.",
         )
     if (bundle_dir / "metrics.txt.error.json").exists() and server_info.get(
         "enable_metrics"
@@ -451,7 +493,7 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
         add_signal(signals, "metrics disabled (--enable-metrics not set)")
     accept_lengths = [row.get("avg_spec_accept_length") for row in internal_states]
     accept_lengths += [
-        (row.get("speculative") or {}).get("accept_length") for row in loads
+        (row.get("speculative") or {}).get("accept_length") for row in published
     ]
     accept_lengths += [
         row["value"] for row in metrics.get("sglang:spec_accept_length", [])
@@ -463,6 +505,25 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
             signals,
             "Speculative accept length <= 1; compare with the previous baseline for speculative collapse.",
         )
+    if unpublished:
+        add_signal(
+            signals,
+            f"Waiting for the first scheduler snapshot from DP ranks {unpublished}.",
+        )
+    for row in published:
+        pd = row.get("disaggregation") or {}
+        rank = row.get("dp_rank", "?")
+        if is_positive_number(pd.get("decode_host_pool_blocked")):
+            add_signal(
+                signals,
+                f"DP {rank}: host staging pool is blocking decode preallocation.",
+            )
+        landed = pd.get("decode_host_staged_landed_reqs")
+        if is_positive_number(landed):
+            add_signal(
+                signals,
+                f"DP {rank}: {landed} host-staged requests have received KV and await device admission.",
+            )
     if is_positive_number(unreceived_reqs):
         add_signal(
             signals,
@@ -502,7 +563,12 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
             signals,
             f"Prefill forward dominates quick stage timing: prefill_forward~{fmt_float(prefill_forward)}s vs request_process~{fmt_float(request_process)}s.",
         )
-    if running_reqs == 0 and waiting_reqs == 0 and not unreceived_reqs:
+    if (
+        running_reqs == 0
+        and waiting_reqs == 0
+        and not unreceived_reqs
+        and not unpublished
+    ):
         add_signal(
             signals,
             "The snapshot shows no running or waiting requests. Recollect during traffic if the problem is intermittent.",
@@ -525,7 +591,11 @@ def render_bundle_text(summary: Dict[str, Any]) -> str:
         f"Base URL: {summary.get('base_url') or 'n/a'}",
         f"Collected At: {summary.get('collected_at') or 'n/a'}",
         "",
-        f"Health: /health={'ok' if health['health_ok'] else 'failed'} /health_generate={'ok' if health['health_generate_ok'] else 'failed'}",
+        "Health: "
+        + " ".join(
+            f"/{probe}={format_probe(health[f'{probe}_status'])}"
+            for probe in ("ready", "health", "health_generate")
+        ),
         f"Model: {model.get('model_path') or 'n/a'} weight_version={model.get('weight_version') or 'n/a'} type={model.get('model_type') or 'n/a'}",
         "Topology: "
         f"tp={topology.get('tp_size')} dp={topology.get('dp_size')} pp={topology.get('pp_size')} ep={topology.get('ep_size')} "
@@ -556,19 +626,16 @@ def render_bundle_text(summary: Dict[str, Any]) -> str:
         ]
         lines.append("Stage Averages (max across TP ranks): " + ", ".join(stage_parts))
 
-    queues = load.get("queues") or {}
-    if queues:
-        lines.append(
-            "Queues: "
-            + ", ".join(f"{key}={value}" for key, value in sorted(queues.items()))
-        )
-
-    disagg = load.get("disaggregation") or {}
-    if disagg:
-        lines.append(
-            "Disaggregation: "
-            + ", ".join(f"{key}={value}" for key, value in sorted(disagg.items()))
-        )
+    if load["source_file"]:
+        lines.append(f"Load snapshot: {load['source_file']}")
+    for row in load["per_rank"]:
+        for section in ("queues", "disaggregation"):
+            values = row.get(section)
+            if values:
+                details = ", ".join(
+                    f"{key}={value}" for key, value in sorted(values.items())
+                )
+                lines.append(f"DP {row['dp_rank']} {section}: {details}")
 
     lines.append("")
     lines.append("What stands out:")
