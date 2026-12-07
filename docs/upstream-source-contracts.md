@@ -225,6 +225,11 @@ The [MiniCPM5-1B B300 run](../skills/llm-serving-auto-benchmark/references/paire
 exercised stage selection on native SGLang exports and records the corresponding
 token comparison, request timings and task scores.
 
+When loading a capture directory, prefer the original worker exports containing
+timed GPU kernels. If only CPU or incomplete originals remain beside a usable
+SGLang merged export, analyze the merged file. Count each capture once.
+[SGLang merge output](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/utils/profile_merger.py#L54-L79).
+
 In an SGLang merged trace, each worker's GPU and host PIDs share a bracketed
 rank prefix such as `[TP01-EP00]`. The merger preserves External IDs and CUDA
 correlation IDs from the individual workers. Select the rank before joining

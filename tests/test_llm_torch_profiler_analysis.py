@@ -204,6 +204,21 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
         self.assertEqual(detect({**args, "engine": "TensorRT-LLM"}), "trtllm")
         self.assertEqual(detect({**args, "engine": "TokenSpeed"}), "tokenspeed")
 
+    def test_cpu_original_cannot_mask_merged_gpu_capture(self):
+        common = sys.modules["profile_common"]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cpu = root / "frontend.trace.json"
+            cpu.write_text(json.dumps({"traceEvents": [duration_event("cpu_op", "aten::mm", 0, 5)]}))
+            merged = root / "merged-profile.trace.json"
+            merged.write_text(json.dumps(kernel_trace()))
+            for all_traces in (False, True):
+                self.assertEqual(common.discover_trace_targets(root, all_traces)[0], [merged.resolve()])
+            worker = root / "profile-TP-0.trace.json"
+            worker.write_text(json.dumps(kernel_trace()))
+            for all_traces in (False, True):
+                self.assertEqual(common.discover_trace_targets(root, all_traces)[0], [worker.resolve()])
+
     def test_nested_worker_in_latest_capture_is_selected_despite_frontend_exports(self):
         common = sys.modules["profile_common"]
         with tempfile.TemporaryDirectory() as tmp:

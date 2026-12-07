@@ -10,7 +10,7 @@ import shutil
 import sys
 import tempfile
 import time
-from collections import Counter, defaultdict
+from collections import Counter
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
@@ -658,33 +658,36 @@ def discover_trace_targets(
     if not traces:
         raise FileNotFoundError(f"No trace files found under {trace_dir}")
 
-    non_merged = [trace for trace in traces if not trace.name.startswith("merged-")]
-    selected = non_merged or traces
-    if not all_traces:
-        grouped: Dict[str, List[Path]] = defaultdict(list)
-        for trace in selected:
-            grouped[parse_stage(trace)].append(trace)
+    def priority(trace: Path) -> tuple:
+        rank = parse_tp_rank(trace)
+        return (
+            rank is None,
+            rank or 0,
+            not is_zero_replica(trace),
+            -trace.stat().st_mtime_ns,
+            trace.name,
+        )
 
-        def priority(trace: Path) -> tuple:
-            rank = parse_tp_rank(trace)
-            return (
-                rank is None,
-                rank or 0,
-                not is_zero_replica(trace),
-                -trace.stat().st_mtime_ns,
-                trace.name,
-            )
-
-        selected = []
-        for group in grouped.values():
-            for trace in sorted(group, key=priority):
-                if trace_kind(trace, trace_signature(trace)) == "gpu":
-                    selected.append(trace)
-                    break
-        if not selected:
-            raise ValueError(
-                f"No timed GPU kernels under {trace_dir}. Select a worker GPU trace."
-            )
+    # Try original workers first. A CPU-only or incomplete original must
+    # not hide the merged GPU export of the same capture.
+    selected = []
+    for merged in (False, True):
+        stages = set()
+        for trace in sorted(traces, key=priority):
+            if trace.name.startswith("merged-") != merged:
+                continue
+            stage = parse_stage(trace)
+            if not all_traces and stage in stages:
+                continue
+            if trace_kind(trace, trace_signature(trace)) == "gpu":
+                selected.append(trace)
+                stages.add(stage)
+        if selected:
+            break
+    if not selected:
+        raise ValueError(
+            f"No timed GPU kernels under {trace_dir}. Select a worker GPU trace."
+        )
 
     selected.sort(key=lambda item: (STAGE_ORDER.get(parse_stage(item), 99), item.name))
     metadata = load_server_args(selected[0])
