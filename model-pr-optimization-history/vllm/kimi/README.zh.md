@@ -84,14 +84,14 @@
 | `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_kda_wide.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030), [#66532](https://github.com/vllm-project/vllm/pull/66532) |
 | `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_linears.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
 | `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_local_topk_cluster.py` | [#66532](https://github.com/vllm-project/vllm/pull/66532), [#69998](https://github.com/vllm-project/vllm/pull/69998) |
-| ... | 270 more files omitted from table; all were used for git tracing. |
+| ... | 271 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
-- git 追溯 PR 数: 266
+- Git 时间线核对至 [6c22c50e23c2](https://github.com/vllm-project/vllm/commit/6c22c50e23c20b2fe80ee912246b2e1a377a91ec)（2026-12-07）
+- git 追溯 PR 数: 267
 - 原文档显式引用补充 PR 数: 10
-- 当前文档总 PR 数: 276
+- 当前文档总 PR 数: 277
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -375,6 +375,7 @@
 | 2026-12-04 | [#69623](https://github.com/vllm-project/vllm/pull/69623) | merged | [Bugfix][Kimi-K3] Return 400 instead of 500 when the checkpoint encoder rejects a thinking effort | `tests/renderers/test_kimi_k3.py`, `vllm/renderers/kimi_k3.py` |
 | 2026-12-04 | [#65169](https://github.com/vllm-project/vllm/pull/65169) | merged | [Bugfix][Reasoning] kimi_k3: return the reply as content when the think channel is skipped | `vllm/reasoning/kimi_k3_reasoning_parser.py`, `tests/reasoning/test_kimi_k3_reasoning_parser.py`, `vllm/parser/kimi_k3.py` |
 | 2026-12-05 | [#54347](https://github.com/vllm-project/vllm/pull/54347) | merged | [Kimi K3] Support sequence parallelism with pipeline parallelism | `tests/models/kimi_k3/test_sequence_parallel.py`, `vllm/models/kimi_k3/nvidia/model.py` |
+| 2026-12-07 | [#72413](https://github.com/vllm-project/vllm/pull/72413) | merged | [Bugfix][Mamba] Handle unaligned Kimi K3 state rows in Triton gather | `vllm/model_executor/layers/mamba/ops/gather_initial_states.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -9236,6 +9237,20 @@ diff -- vllm/models/kimi_k3/nvidia/model.py
   - tests: `tests/models/kimi_k3/test_sequence_parallel.py` modified +104/-0
   - runtime: `vllm/models/kimi_k3/nvidia/model.py` modified +51/-20
 - 验证与风险: 选中的变更文件包含测试 `tests/models/kimi_k3/test_sequence_parallel.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #72413 - [Bugfix][Mamba] Handle unaligned Kimi K3 state rows in Triton gather
+
+- 状态/时间:merged / 2026-12-07T12:39:48Z
+
+Kimi K3 的 Triton prefill 路径在调用 `chunk_kda_with_fused_gate` 前，按序列从状态池读取递归状态。每行元素可以连续，但 BF16 行尾填充会使行跨度为奇数个元素，切片也可能改变池首地址。原 gather 封装要求首地址和以字节计的行跨度都 16 字节对齐，导致合法输入在 kernel 启动前触发断言。现在用这两个值决定编译期的对齐提示，仍要求单行连续，无历史状态的序列返回全零。[Kimi prefill 调用点](https://github.com/vllm-project/vllm/blob/6c22c50e23c20b2fe80ee912246b2e1a377a91ec/vllm/model_executor/layers/mamba/gdn/kimi_gdn_linear_attn.py#L596-L620) · [gather 入口](https://github.com/vllm-project/vllm/blob/6c22c50e23c20b2fe80ee912246b2e1a377a91ec/vllm/model_executor/layers/mamba/ops/gather_initial_states.py#L60-L107)。
+
+```python
+state_row = state_ptr + state_idx * stride_state_batch
+if state_rows_aligned:
+    state_row = tl.multiple_of(state_row, 16)
+```
+
+gather 单测分别构造奇数跨度和首地址偏移一个 BF16 元素的布局，用有、无历史状态的序列逐元素核对输出。Buildkite 的 Kimi K3 作业把这个公共内核加入触发依赖。作者报告两个用例在基线上都失败，修复后在 GB200 上均通过，全部 43 个 gather/scatter 用例也通过。gfx950 仅完成离线编译，PR 记录中的 MI355 运行验证仍待完成。[完整审阅的 diff，共 105 行、3 个文件、+34/−6](https://github.com/vllm-project/vllm/pull/72413/files) · [上游基线与验证](https://github.com/vllm-project/vllm/pull/72413)。
 
 ## 补漏结论
 

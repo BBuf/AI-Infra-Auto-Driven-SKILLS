@@ -1427,3 +1427,13 @@ def select_heaviest_pid(
         if preferred:
             return max(preferred, key=lambda pid: durations[pid])
     return max(durations, key=lambda pid: durations[pid])
+
+
+def events_for_rank(events: Sequence[dict], gpu_pid: Optional[str]) -> Sequence[dict]:
+    # SGLang's ProfileMerger prepends the same rank label to GPU and host PIDs.
+    # Correlation and External ids are local to the original worker trace.
+    rank = re.match(r"\[(?:TP|DP|PP|EP)\d+(?:-(?:TP|DP|PP|EP)\d+)*\] ", gpu_pid or "")
+    if rank is None:
+        return events
+    prefix = rank.group()
+    return [event for event in events if str(event.get("pid", "")).startswith(prefix)]

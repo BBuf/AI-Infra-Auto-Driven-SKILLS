@@ -78,6 +78,17 @@ the writes from prefill before evaluating the next decode step.
 · [Baidu processor differences](../model-pr-optimization-history/vllm/unlimited-ocr/README.en.md)
 · [Jet state layout](../model-pr-optimization-history/sglang/nemotron-super/README.en.md).
 
+At SGLang `1a4459760000`, a DeepSeek-V4 disaggregated decode worker clears
+a recycled row's request state after the previous forward and before the peer
+can write its replacement. The same head includes the Ling-3.2-Flash cookbook.
+Its published measurements used source builds with model and template changes
+that were still open at this cutoff. At vLLM `6c22c50e23c2`, Kimi K3's Triton
+prefill can gather from a dense state row whose start address or stride lacks
+16-byte alignment. Check both cases and the zero-state path.
+[DeepSeek-V4 state release](../model-pr-optimization-history/sglang/deepseek-v4/README.en.md)
+· [Ling-3.2-Flash recipe and measurements](../model-pr-optimization-history/sglang/ling3/README.en.md)
+· [Kimi gather alignment](../model-pr-optimization-history/vllm/kimi/README.en.md).
+
 ## Comparing serving-client results
 
 Both clients serialize zero milliseconds for an empty TPOT distribution.
@@ -90,6 +101,25 @@ separately from the framework that served the requests.
 [SGLang metrics](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/python/sglang/benchmark/serving.py#L1158-L1313)
 · [vLLM result export](https://github.com/vllm-project/vllm/blob/4064369ebcca527d8a38bffc38090d50cd81561b/vllm/benchmarks/serve.py#L1392-L1525)
 · [Field mapping and replay command](../skills/llm-serving-auto-benchmark/references/result-schema.md).
+
+The December 7 SGLang client reads the first decode worker's acceptance
+length from the final server-info snapshot, or the first worker for a
+colocated server. vLLM reads server counters before and after the run. With
+draft steps in the window, its mean length is one plus accepted tokens per
+draft step. Its acceptance percentage uses drafted tokens as the denominator.
+Keep the client and measurement scope with each result, especially on a shared server.
+[SGLang snapshot](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/benchmark/serving.py#L1666-L1686)
+· [vLLM counter deltas](https://github.com/vllm-project/vllm/blob/6c22c50e23c20b2fe80ee912246b2e1a377a91ec/vllm/benchmarks/serve.py#L1200-L1245).
+
+For Mistral Large 4, match precision to both the checkpoint and the hardware.
+SGLang publishes the FP8 target-only and DSpark commands for eight B300s.
+The NVFP4 low-latency command uses four GB300s, the bundled draft head and
+a 64-request scheduler cap. The cookbook's 1,000- and 8,000-token input
+scenarios have their own SLAs. Upstream's speed table used 1,024 input and
+512 output tokens.
+[FP8 commands](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/cli/_commands/mistralai--Mistral-Large-4-1T-A52B.json)
+· [NVFP4 commands](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/cli/_commands/mistralai--Mistral-Large-4-1T-A52B-NVFP4.json)
+· [Upstream benchmark shapes](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/docs/src/snippets/configs/mistralai/mistral-large-4-benchmarks.jsx).
 
 ## Checkpoint identity in model planning
 
@@ -158,6 +188,13 @@ diagrams for their input and output modalities.
 · [2.0 Figure 8](https://arxiv.org/html/2605.10730v1#S3.F8)
 · [LFM3 Figures 13 and 14](https://arxiv.org/html/2612.00514v1#S9.F13).
 
+For Phi-4-Reasoning-Vision-15B, the original diagram follows SigLIP-2 visual
+tokens through an MLP into Phi-4-Reasoning. Microsoft's separate multimodal
+checkpoint adds an audio encoder, an audio projector and modality-specific
+LoRAs around the Phi-4-Mini backbone.
+[Reasoning-Vision Figure 3](https://arxiv.org/html/2603.03975v1#S2.F3)
+· [Phi-4-Multimodal Figure 1](https://arxiv.org/html/2503.01743v1#S2.F1).
+
 ## Selecting a usable GPU trace
 
 On the vLLM main head inspected on December 7, `create_frontend_profiler`
@@ -175,6 +212,14 @@ once it finds files with usable kernel data.
 The [MiniCPM5-1B B300 run](../skills/llm-serving-auto-benchmark/references/paired-validation.md#minicpm5-1b-on-one-b300-december-7-2026)
 exercised stage selection on native SGLang exports and records the corresponding
 token comparison, request timings and task scores.
+
+In an SGLang merged trace, each worker's GPU and host PIDs share a bracketed
+rank prefix such as `[TP01-EP00]`. The merger preserves External IDs and CUDA
+correlation IDs from the individual workers. Select the rank before joining
+host launches, Python frames and stage annotations to its GPU kernels. The
+same selection applies to the mapping and formal traces of a paired report.
+[SGLang merger](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/utils/profile_merger.py#L115-L159)
+· [Profiler CLI](../skills/llm-torch-profiler-analysis/SKILL.md).
 
 ### Layer boundaries and CUDA graph display lanes
 

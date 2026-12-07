@@ -45,6 +45,29 @@ def count(value: Any, label: str) -> int:
     return value
 
 
+def add_spec_decode(row: dict[str, Any], raw: dict[str, Any], client: str) -> None:
+    if client == "sglang":
+        length = raw.get("accept_length")
+        source = "/server_info snapshot"
+    else:
+        length = raw.get("spec_decode_acceptance_length")
+        source = "/metrics delta"
+    block = row.get("spec_decode")
+    if block is not None and not isinstance(block, dict):
+        raise ValueError("metadata.spec_decode must be a JSON object")
+    spec = dict(block or {})
+    if spec.get("mean_accept_length") is None and type(length) in (int, float):
+        # vLLM writes zero when there was no draft-step denominator.
+        if 0 < length < math.inf:
+            spec.update(mean_accept_length=length, mean_accept_length_source=source)
+    if client == "vllm" and spec.get("acceptance_rate") is None:
+        percent = raw.get("spec_decode_acceptance_rate")
+        if type(percent) in (int, float) and 0 <= percent <= 100:
+            spec["acceptance_rate"] = percent / 100
+    if spec:
+        row["spec_decode"] = spec
+
+
 def normalize(
     raw: dict[str, Any], metadata: dict[str, Any], client: str, attempted: int | None
 ) -> dict[str, Any]:
@@ -112,6 +135,8 @@ def normalize(
                 continue
         metrics[dest] = value
     row = dict(metadata, metrics=metrics, benchmark_client=client)
+    if completed:
+        add_spec_decode(row, raw, client)
     if completed == 0 and row.get("status") == "ok":
         row.update(status="failed", failure_reason="No successful requests")
     return row

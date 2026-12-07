@@ -569,7 +569,9 @@ those rows `"profile"` or `"smoke"`. Preserve the measured p50 and success rate
 for each configured SLA limit. For a raw SGLang or vLLM client result, use
 `scripts/normalize_serving_result.py` with the candidate metadata. Select the
 client that wrote the file, including when it benchmarked a different server.
-See the [result schema and commands](references/result-schema.md).
+For speculative runs, check whether the imported accept length came from the
+final SGLang server snapshot or the vLLM server counter delta. See the
+[result schema and commands](references/result-schema.md).
 
 Run the comparator on the normalized JSONL:
 

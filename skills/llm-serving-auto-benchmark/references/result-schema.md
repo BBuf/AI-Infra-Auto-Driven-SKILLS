@@ -91,6 +91,7 @@ values; this schema is not tied to H100.
     "num_steps": null,
     "num_draft_tokens": null,
     "mean_accept_length": null,
+    "mean_accept_length_source": null,
     "acceptance_rate": null
   },
   "phase_metrics": {
@@ -216,6 +217,23 @@ denominator is unknown. Configured prompt counts can differ from requests
 actually sent. Zero completed requests produce a failed row. vLLM only writes
 the requested latency metrics. Include `e2el` in `--percentile-metrics` when
 checking an E2E SLA.
+
+### Speculative decoding evidence
+
+The importer fills missing `spec_decode.mean_accept_length` from the client
+result and labels its source in the Markdown and CSV. It preserves explicitly
+supplied observations and settings such as the configured algorithm.
+
+| Client | Native field | Observation |
+| --- | --- | --- |
+| SGLang | `accept_length` | Final `/server_info` snapshot of `internal_states[0].avg_spec_accept_length`. With disaggregated serving the client selects `decode[0]` first. Earlier requests can contribute. |
+| vLLM | `spec_decode_acceptance_length` | `1 + accepted_tokens / drafts` from server `/metrics` counter deltas over the benchmark interval. Concurrent traffic can contribute. A zero length denotes a missing denominator. |
+| vLLM | `spec_decode_acceptance_rate` | Accepted draft tokens divided by proposed tokens. The native percentage becomes a fraction in `spec_decode.acceptance_rate` and the CSV. Per-position acceptance has a different denominator. |
+
+Record the server configuration and traffic isolation when comparing speculative
+runs. Use separately captured, request-scoped measurements when the question is
+about acceptance for particular prompts. [SGLang reader](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/benchmark/serving.py#L1666-L1686)
+and [vLLM counter deltas](https://github.com/vllm-project/vllm/blob/6c22c50e23c20b2fe80ee912246b2e1a377a91ec/vllm/benchmarks/serve.py#L1200-L1245).
 
 Source paths checked on 2026-12-07:
 [SGLang metrics](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/python/sglang/benchmark/serving.py#L1158-L1313),

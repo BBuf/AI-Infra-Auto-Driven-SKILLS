@@ -191,6 +191,16 @@ def _optional_metric(row: dict[str, Any], *paths: str) -> Any:
     return None
 
 
+def _accept_length_label(row: dict[str, Any]) -> str:
+    length = _optional_metric(
+        row, "spec_decode.mean_accept_length", "metrics.mean_accept_length"
+    )
+    if length is None:
+        return ""
+    source = _get(row, "spec_decode.mean_accept_length_source")
+    return f"{_fmt(length)} ({source})" if source else _fmt(length)
+
+
 def load_rows(path: Path) -> list[dict[str, Any]]:
     rows: list[dict[str, Any]] = []
     with path.open(encoding="utf-8") as f:
@@ -251,6 +261,8 @@ def write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
         "measurement_kind",
         "ranking_exclusion",
         *evidence_fields,
+        "mean_accept_length_source",
+        "acceptance_rate",
     ]
     with path.open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fields)
@@ -294,6 +306,10 @@ def write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
                     "server_command": _server_command(row),
                     "failure_reason": _get(row, "failure_reason", ""),
                     **{key: _get(row, f"metrics.{key}", "") for key in evidence_fields},
+                    "mean_accept_length_source": _get(
+                        row, "spec_decode.mean_accept_length_source"
+                    ),
+                    "acceptance_rate": _get(row, "spec_decode.acceptance_rate"),
                 }
             )
 
@@ -329,13 +345,7 @@ def _append_best_commands_by_framework(
                     ttft=_cell(_latency_label(row, "ttft")),
                     tpot=_cell(_latency_label(row, "tpot")),
                     success=_cell("" if success_rate is None else str(success_rate)),
-                    accept=_cell(
-                        _optional_metric(
-                            row,
-                            "spec_decode.mean_accept_length",
-                            "metrics.mean_accept_length",
-                        )
-                    ),
+                    accept=_cell(_accept_length_label(row)),
                     sched=_cell(
                         _optional_metric(
                             row,
@@ -384,13 +394,7 @@ def _append_cross_framework_table(
                     otps=_cell(_get(row, "metrics.output_token_throughput")),
                     ttft=_cell(_latency_label(row, "ttft")),
                     tpot=_cell(_latency_label(row, "tpot")),
-                    accept=_cell(
-                        _optional_metric(
-                            row,
-                            "spec_decode.mean_accept_length",
-                            "metrics.mean_accept_length",
-                        )
-                    ),
+                    accept=_cell(_accept_length_label(row)),
                     sched=_cell(
                         _optional_metric(
                             row,

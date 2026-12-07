@@ -14,6 +14,7 @@ from typing import DefaultDict, Dict, Iterable, List, Optional, Sequence, Tuple
 from profile_common import (
     coerce_optional_int,
     contains_any_keyword,
+    events_for_rank,
     extract_trace_events,
     is_complete_duration_event,
     is_gpu_kernel_event,
@@ -1661,6 +1662,7 @@ def resolve_kernel_stage(
 
 def extract_trace_data(
     trace: dict,
+    pid_substring: Optional[str] = None,
 ) -> Tuple[
     List[KernelEvent],
     List[CpuOpEvent],
@@ -1673,17 +1675,23 @@ def extract_trace_data(
     # GPU kernels for ranking, CPU ops for External-id mapping, Python frames for
     # source attribution, and CUDA launch calls for correlation-based fallback.
     raw_events = extract_trace_events(trace)
+    chosen_pid = select_heaviest_pid(
+        raw_events,
+        is_gpu_kernel_event,
+        pid_substring=pid_substring,
+        preferred_substrings=(() if pid_substring else ("TP00", "TP-0")),
+    )
+    if pid_substring and chosen_pid is None:
+        raise ValueError(
+            f"No timed GPU events matched --pid-substring {pid_substring!r}."
+        )
+    raw_events = events_for_rank(raw_events, chosen_pid)
     correlation_external = build_correlation_external_lookup(raw_events)
     (
         annotations_by_external_id,
         gpu_stage_annotations,
         cpu_stage_annotations,
     ) = build_stage_annotations(raw_events)
-    chosen_pid = select_heaviest_pid(
-        raw_events,
-        is_gpu_kernel_event,
-        preferred_substrings=("TP00", "TP-0"),
-    )
 
     kernels: List[KernelEvent] = []
     cpu_ops: List[CpuOpEvent] = []

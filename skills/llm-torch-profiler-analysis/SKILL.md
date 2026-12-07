@@ -55,8 +55,12 @@ input, the CLI reports that it found no timed GPU compute kernels and renders
 the available tables. Live capture waits for GPU work because a CPU frontend
 export can finish before the worker export.
 
-Do not collapse a distributed run to rank0 when investigating rank skew or
-collective waits. Keep the original capture; a GPU-only or compact export is
+For rank skew or collective waits, analyze each worker file separately. For an
+SGLang merged file, pass its path explicitly with e.g. `--pid-substring '[TP01-EP00]'`.
+Use the full label visible on that worker's GPU PID. The filter applies to the
+kernel, overlap and fusion tables, including both inputs of a mapping/formal pair.
+On a merged trace the host frames, launch IDs and stage windows are scoped to
+the selected worker. Keep the original capture; a GPU-only or compact export is
 for sharing, not replacement evidence. Use
 [torch-profiler-layer-track](../torch-profiler-layer-track/SKILL.md) for verified
 L0/L1 guides and synthetic display lanes, or

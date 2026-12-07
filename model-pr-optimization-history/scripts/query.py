@@ -81,6 +81,8 @@ def _preferred_model_slugs(query: str) -> tuple[str, ...]:
         return ("qwen36", "qwen35")
     if "qwen4exp" in compact:
         return ("qwen4-exp",)
+    if re.search(r"(?:^|[/\s])ling-?3[.-]\d+\b", normalized):
+        return ("ling3",)
     if re.search(r"qwen3[.-]?8\b", normalized):
         return ("qwen38",)
     if re.search(r"deepseek-v4\.1|dsv4\.1|deepseek-v41|dsv41", normalized):

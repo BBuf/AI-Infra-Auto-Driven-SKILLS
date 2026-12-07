@@ -397,7 +397,10 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
             ],
             "exclude": ["*deepseek_v4*", "*deepseek-v4*"],
         },
-        "deepseek-v4": {"include": ["*deepseek_v4*", "*deepseek-v4*", "*/attention/dsv4/*", "*test_dsv4_*"], "exclude": []},
+        "deepseek-v4": {"include": [
+            "*deepseek_v4*", "*deepseek-v4*", "*/attention/dsv4/*", "*test_dsv4_*",
+            "test/registered/unit/disaggregation/test_decode_request_state_clear_order.py",
+        ], "exclude": []},
         # DSV4.1 shares the V4 model files; subject hints keep V4.1-specific PRs.
         "deepseek-v41": {
             "include": [
@@ -578,7 +581,10 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
             "include": ["*jina*", "*reranker*"],
             "exclude": ["*qwen3_reranker*", "*bge-reranker*"],
         },
-        "kimi": {"include": ["*kimi*", "*moonvit*"], "exclude": []},
+        "kimi": {"include": [
+            "*kimi*", "*moonvit*",
+            "vllm/model_executor/layers/mamba/ops/gather_initial_states.py",
+        ], "exclude": []},
         "ling25": {
             "include": ["*ling-2.5*", "*ling_2_5*", "*ling-25*", "*ling25*", "*bailing_moe_linear.py", "*bailing_linear_attn.py"],
             "exclude": [],

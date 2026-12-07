@@ -48,6 +48,7 @@ For a direct match, show the original image. Good direct matches include:
 - DeepSeek V3/V3.2/V4, GLM-5, Kimi K2/K2.5/K3, MiniMax M2.5, Qwen3.5, Qwen3-VL, and Step 3.5 Flash from InfraTech.
 - DeepSeek-OCR and DeepSeek-OCR 2 have separate encoder/decoder diagrams. GLM-OCR shows its layout detector, recognition model and key information extraction path.
 - Qwen3-Omni shows the Thinker, Talker and streaming codec decoder used by the 30B-A3B-Instruct release. Query the family or Instruct checkpoint for that figure. The Thinking and Captioner checkpoints have different outputs.
+- Phi-4-Reasoning-Vision-15B shows the image and text paths into Phi-4-Reasoning. Phi-4-Multimodal-Instruct has its own diagram with a speech path and modality-specific LoRAs.
 - For Qwen-Image, name the release. The original figure shows the double-stream MMDiT, Layered shows RGBA layer decomposition, and 2.0 shows the Qwen3-VL conditioning path.
 - Qwen3.8-Flash-Next has an official diagram (also named `qwen4_exp` in runtime code). Plain Qwen3.8 2.4T remains `no_match`; these are different architectures.
 - MiMo V2.6, MiMo V2.5 Pro and GLM-5.2 have indexed originals. GLM-5.3 remains `no_match` because no direct diagram was verified.

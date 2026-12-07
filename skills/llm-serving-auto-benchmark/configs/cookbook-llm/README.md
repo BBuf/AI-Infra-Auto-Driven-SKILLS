@@ -33,9 +33,22 @@ python skills/llm-serving-auto-benchmark/scripts/validate_cookbook_configs.py   
 
 With captured help files, add `--help-dir <artifact-help-dir>` to check the concrete flag names against that environment. This check only loads configs and renders candidate commands; it does not launch model servers.
 
+## Mistral Large 4
+
+The [FP8 plan](mistral-large-4-fp8.yaml) uses eight B300 GPUs. Its baseline runs the target alone and its second candidate enables the bundled DSpark head. The [NVFP4 plan](mistral-large-4-nvfp4.yaml) uses four GB300 GPUs with DSpark enabled. The upstream low-latency command caps running requests at 64. The sweep also tries 32 as a local tuning candidate. Both plans use the shared chat and summarization scenarios. Interpret acceptance length alongside the workload, GPU count and checkpoint precision. The recorded SGLang release image and generated commands provide the baseline provenance. [FP8 commands](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/cli/_commands/mistralai--Mistral-Large-4-1T-A52B.json) · [NVFP4 commands](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/cli/_commands/mistralai--Mistral-Large-4-1T-A52B-NVFP4.json)
+
+Run these commands in the benchmark client's working directory to populate the tokenizer paths in the two plans. When running one plan, download its tokenizer only. Set the client's `--tokenizer` to the directory in `benchmark.tokenizer`. The SGLang client loads its own tokenizer independently of the server's `--revision`. [Client tokenizer selection](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/benchmark/serving.py#L2178-L2195)
+
+```bash
+hf download mistralai/Mistral-Large-4-1T-A52B tokenizer.json tokenizer_config.json chat_template.jinja \
+  --revision 6c0166e17ab8a3d504ff1553804abec9fb0993dc --local-dir ./tokenizers/mistral-large-4-fp8-6c0166e17ab8
+hf download mistralai/Mistral-Large-4-1T-A52B-NVFP4 tokenizer.json tokenizer_config.json chat_template.jinja \
+  --revision b8897f6fc5e86fadd6ebd0bddf08fe99591790db --local-dir ./tokenizers/mistral-large-4-nvfp4-b8897f6fc5e8
+```
+
 ## 2026-10-05 source refresh
 
-The directory now contains 51 configs. Nine added recipes copy frozen-head
+The October inventory contained 51 configs. Nine added recipes copy frozen-head
 SGLang cells: GLM-5.3-Flash (B200 FP8; source verification in progress), GLM-5.3 (B300 BF16,
 non-speculative), Qwen3.8-Flash-Next (H200 FP8), Hy4-preview (B200 MXFP8),
 Granite4.2 3B (H200), K2-Horizon 0.9B (H200, pinned model revision),

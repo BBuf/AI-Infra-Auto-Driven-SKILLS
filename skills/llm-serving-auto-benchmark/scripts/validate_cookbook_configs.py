@@ -80,6 +80,7 @@ STATIC_SERVER_FLAGS = {
         "prefill_attention_backend",
         "reasoning_parser",
         "schedule_policy",
+        "speculative_algorithm",
         "tool_call_parser",
         "tp_size",
         "trust_remote_code",

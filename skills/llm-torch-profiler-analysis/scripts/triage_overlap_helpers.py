@@ -13,6 +13,7 @@ import triage_kernel_helpers as kernel_helpers
 from profile_common import (
     coerce_optional_int,
     contains_any_keyword,
+    events_for_rank,
     extract_trace_events,
     has_stream_marker,
     is_annotation_event,
@@ -470,6 +471,13 @@ def extract_kernel_events(
     # We first build a clean kernel list from the chosen TP rank, then later
     # overlap analysis can stay focused on stream timing instead of trace noise.
     raw_events = extract_trace_events(trace)
+    chosen_pid = select_heaviest_pid(
+        raw_events,
+        is_kernel_event,
+        pid_substring=pid_substring,
+        preferred_substrings=(() if pid_substring else ("TP00", "TP-0")),
+    )
+    raw_events = events_for_rank(raw_events, chosen_pid)
     thread_names = extract_thread_names(raw_events)
     correlation_external = build_correlation_external_lookup(raw_events)
     (
@@ -477,12 +485,6 @@ def extract_kernel_events(
         gpu_stage_annotations,
         cpu_stage_annotations,
     ) = kernel_helpers.build_stage_annotations(raw_events)
-    chosen_pid = select_heaviest_pid(
-        raw_events,
-        is_kernel_event,
-        pid_substring=pid_substring,
-        preferred_substrings=(() if pid_substring else ("TP00",)),
-    )
     kernel_events: List[KernelEvent] = []
     if chosen_pid is None:
         return kernel_events, None
