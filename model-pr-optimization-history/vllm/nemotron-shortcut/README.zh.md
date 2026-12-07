@@ -7,8 +7,8 @@
 | `tests/models/nemotron_shortcut/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
 | `tests/models/nemotron_shortcut/configuration_nemotron4.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
 | `tests/models/nemotron_shortcut/moe/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
-| `tests/models/nemotron_shortcut/moe/test_kernels.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71555](https://github.com/vllm-project/vllm/pull/71555) |
-| `tests/models/nemotron_shortcut/moe/test_moe.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `tests/models/nemotron_shortcut/moe/test_kernels.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71541](https://github.com/vllm-project/vllm/pull/71541), [#71555](https://github.com/vllm-project/vllm/pull/71555) |
+| `tests/models/nemotron_shortcut/moe/test_moe.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71540](https://github.com/vllm-project/vllm/pull/71540) |
 | `tests/models/nemotron_shortcut/moe/test_overlap.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
 | `tests/models/nemotron_shortcut/moe/test_selection.py` | [#62891](https://github.com/vllm-project/vllm/pull/62891), [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71285](https://github.com/vllm-project/vllm/pull/71285) |
 | `tests/models/nemotron_shortcut/sdsa/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
@@ -31,9 +31,9 @@
 | `vllm/models/nemotron_shortcut/nvidia/moe/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
 | `vllm/models/nemotron_shortcut/nvidia/moe/config.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71555](https://github.com/vllm-project/vllm/pull/71555) |
 | `vllm/models/nemotron_shortcut/nvidia/moe/experts.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71555](https://github.com/vllm-project/vllm/pull/71555) |
-| `vllm/models/nemotron_shortcut/nvidia/moe/flashinfer.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71555](https://github.com/vllm-project/vllm/pull/71555) |
+| `vllm/models/nemotron_shortcut/nvidia/moe/flashinfer.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71541](https://github.com/vllm-project/vllm/pull/71541), [#71555](https://github.com/vllm-project/vllm/pull/71555) |
 | `vllm/models/nemotron_shortcut/nvidia/moe/kernels.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
-| `vllm/models/nemotron_shortcut/nvidia/moe/layer.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/nvidia/moe/layer.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71540](https://github.com/vllm-project/vllm/pull/71540) |
 | `vllm/models/nemotron_shortcut/nvidia/moe/runner.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
 | `vllm/models/nemotron_shortcut/nvidia/mtp.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
 | `vllm/models/nemotron_shortcut/nvidia/sdsa/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
@@ -48,10 +48,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [4064369ebcca](https://github.com/vllm-project/vllm/commit/4064369ebcca527d8a38bffc38090d50cd81561b)（2026-12-07）
-- git 追溯 PR 数: 10
+- Git 时间线核对至 [a9e1beb424bd](https://github.com/vllm-project/vllm/commit/a9e1beb424bdec11a37919e108797d0cc01799fb)（2026-12-07）
+- git 追溯 PR 数: 12
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 10
+- 当前文档总 PR 数: 12
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -69,6 +69,8 @@
 | 2026-12-04 | [#71316](https://github.com/vllm-project/vllm/pull/71316) | merged | [Bugfix][Model] Nemotron Shortcut: remove GPU syncs from ragged MTP verify in GDP | `tests/models/nemotron_shortcut/test_gdp_kernels.py`, `vllm/models/nemotron_shortcut/nvidia/gdp.py` |
 | 2026-12-07 | [#71555](https://github.com/vllm-project/vllm/pull/71555) | merged | [Feature][Model] Add ordered Nemotron Shortcut expert sums | `tests/models/nemotron_shortcut/moe/test_kernels.py`, `vllm/models/nemotron_shortcut/nvidia/moe/flashinfer.py`, `vllm/models/nemotron_shortcut/nvidia/moe/config.py` |
 | 2026-12-07 | [#71546](https://github.com/vllm-project/vllm/pull/71546) | merged | [Bugfix][Model] Allow bucketed Nemotron Shortcut sparse refits | `tests/models/nemotron_shortcut/test_sdsa_engine.py`, `vllm/models/nemotron_shortcut/nvidia/model.py` |
+| 2026-12-07 | [#71540](https://github.com/vllm-project/vllm/pull/71540) | merged | [Bugfix][Model] Track Nemotron Shortcut expert refits | `tests/models/nemotron_shortcut/moe/test_moe.py`, `vllm/models/nemotron_shortcut/nvidia/moe/layer.py` |
+| 2026-12-07 | [#71541](https://github.com/vllm-project/vllm/pull/71541) | merged | [Bugfix][Model] Preserve Nemotron Shortcut MXFP8 scale addresses | `tests/models/nemotron_shortcut/moe/test_kernels.py`, `vllm/models/nemotron_shortcut/nvidia/moe/flashinfer.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -387,6 +389,32 @@ if weight_update_active() or getattr(model, "_sdsa_indexer_validated", False):
 ```
 
 `tests/models/nemotron_shortcut/test_sdsa_engine.py` 在各 worker 上分别覆盖两种顺序。在 `start_reload` 与 `finish_reload` 之间依次传入 norm、indexer、空桶；会话外依次传入 indexer、norm、空桶。两次都核对返回的参数名和权重精确值。上游 GB300 的 TP2+MTP 验证使用了回移补丁的旧版原生运行时。
+
+### PR #71540 - [Bugfix][Model] Track Nemotron Shortcut expert refits
+
+- 状态/时间: merged / 2026-12-07T11:23:17Z
+
+checkpoint 把各专家的上投影和下投影分别打包。MoE loader 按专家拆开张量，逐层重载则在每个目标参数上临时注册 loader，记录已收到的分片。旧代码直接调用 routed-experts 模块的 loader，绕过了重载记录。修改后每个专家分片都经过目标参数上的回调。[权重加载入口](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/models/nemotron_shortcut/nvidia/moe/layer.py#L213-L249) · [逐层重载回调](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/model_executor/model_loader/reload/layerwise.py#L151-L164)。
+
+```python
+for expert_id, expert_weight in enumerate(weight):
+    param.weight_loader(
+```
+
+回归测试对同一份打包权重分别做冷加载和逐层重载，完成重载后以零容差逐参数对照。作者在 GB300 上观察到旧版失败张量的 1,024 个元素全部不匹配，修改后两种加载方式都通过。此处检查权重内容，下一张卡另查 CUDA Graph 捕获的 scale 地址。[完整 diff，共 2 个文件、51 行，+16/−2](https://github.com/vllm-project/vllm/pull/71540/files) · [上游实测](https://github.com/vllm-project/vllm/pull/71540)。
+
+### PR #71541 - [Bugfix][Model] Preserve Nemotron Shortcut MXFP8 scale addresses
+
+- 状态/时间: merged / 2026-12-07T11:23:28Z
+
+CUDA Graph 捕获的是 MMA 布局下 MXFP8 scale 的地址。重载时若直接替换张量，即便 checkpoint 的行主序 scale 加载正确，graph replay 仍会读取旧值。FlashInfer 专家核转换两份 scale 后，在形状、dtype、设备一致时回填原存储，每个专家使用的常量 alpha 也只分配一次。改变几何形状时仍可能重新分配。[加载后处理](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/models/nemotron_shortcut/nvidia/moe/flashinfer.py#L245-L269) · [存储复用条件](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/model_executor/utils.py#L297-L312)。
+
+```python
+refill_derived(self, "_w1_sf", w1_sf)
+refill_derived(self, "_w2_sf", w2_sf)
+```
+
+kernel 测试先捕获读取两个原 scale 的操作，再连续写入两组不同的 checkpoint 值。每次后处理后重放，检查读取值和 alpha 对象身份。作者在 GB300 上报告旧版四个用例均读到过期 scale，修改后四个通过。[完整 diff，共 2 个文件、71 行，+26/−6](https://github.com/vllm-project/vllm/pull/71541/files) · [上游测试环境和结果](https://github.com/vllm-project/vllm/pull/71541)。
 
 ## 补漏结论
 

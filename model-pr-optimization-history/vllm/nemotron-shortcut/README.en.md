@@ -7,8 +7,8 @@
 | `tests/models/nemotron_shortcut/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
 | `tests/models/nemotron_shortcut/configuration_nemotron4.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
 | `tests/models/nemotron_shortcut/moe/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
-| `tests/models/nemotron_shortcut/moe/test_kernels.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71555](https://github.com/vllm-project/vllm/pull/71555) |
-| `tests/models/nemotron_shortcut/moe/test_moe.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `tests/models/nemotron_shortcut/moe/test_kernels.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71541](https://github.com/vllm-project/vllm/pull/71541), [#71555](https://github.com/vllm-project/vllm/pull/71555) |
+| `tests/models/nemotron_shortcut/moe/test_moe.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71540](https://github.com/vllm-project/vllm/pull/71540) |
 | `tests/models/nemotron_shortcut/moe/test_overlap.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
 | `tests/models/nemotron_shortcut/moe/test_selection.py` | [#62891](https://github.com/vllm-project/vllm/pull/62891), [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71285](https://github.com/vllm-project/vllm/pull/71285) |
 | `tests/models/nemotron_shortcut/sdsa/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
@@ -31,9 +31,9 @@
 | `vllm/models/nemotron_shortcut/nvidia/moe/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
 | `vllm/models/nemotron_shortcut/nvidia/moe/config.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71555](https://github.com/vllm-project/vllm/pull/71555) |
 | `vllm/models/nemotron_shortcut/nvidia/moe/experts.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71555](https://github.com/vllm-project/vllm/pull/71555) |
-| `vllm/models/nemotron_shortcut/nvidia/moe/flashinfer.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71555](https://github.com/vllm-project/vllm/pull/71555) |
+| `vllm/models/nemotron_shortcut/nvidia/moe/flashinfer.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71541](https://github.com/vllm-project/vllm/pull/71541), [#71555](https://github.com/vllm-project/vllm/pull/71555) |
 | `vllm/models/nemotron_shortcut/nvidia/moe/kernels.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
-| `vllm/models/nemotron_shortcut/nvidia/moe/layer.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/nvidia/moe/layer.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71540](https://github.com/vllm-project/vllm/pull/71540) |
 | `vllm/models/nemotron_shortcut/nvidia/moe/runner.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
 | `vllm/models/nemotron_shortcut/nvidia/mtp.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
 | `vllm/models/nemotron_shortcut/nvidia/sdsa/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
@@ -48,10 +48,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [4064369ebcca](https://github.com/vllm-project/vllm/commit/4064369ebcca527d8a38bffc38090d50cd81561b) on 2026-12-07
-- Git-traced PRs: 10
+- Git timeline checked through [a9e1beb424bd](https://github.com/vllm-project/vllm/commit/a9e1beb424bdec11a37919e108797d0cc01799fb) on 2026-12-07
+- Git-traced PRs: 12
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 10
+- Total PRs in this document: 12
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -69,6 +69,8 @@
 | 2026-12-04 | [#71316](https://github.com/vllm-project/vllm/pull/71316) | merged | [Bugfix][Model] Nemotron Shortcut: remove GPU syncs from ragged MTP verify in GDP | `tests/models/nemotron_shortcut/test_gdp_kernels.py`, `vllm/models/nemotron_shortcut/nvidia/gdp.py` |
 | 2026-12-07 | [#71555](https://github.com/vllm-project/vllm/pull/71555) | merged | [Feature][Model] Add ordered Nemotron Shortcut expert sums | `tests/models/nemotron_shortcut/moe/test_kernels.py`, `vllm/models/nemotron_shortcut/nvidia/moe/flashinfer.py`, `vllm/models/nemotron_shortcut/nvidia/moe/config.py` |
 | 2026-12-07 | [#71546](https://github.com/vllm-project/vllm/pull/71546) | merged | [Bugfix][Model] Allow bucketed Nemotron Shortcut sparse refits | `tests/models/nemotron_shortcut/test_sdsa_engine.py`, `vllm/models/nemotron_shortcut/nvidia/model.py` |
+| 2026-12-07 | [#71540](https://github.com/vllm-project/vllm/pull/71540) | merged | [Bugfix][Model] Track Nemotron Shortcut expert refits | `tests/models/nemotron_shortcut/moe/test_moe.py`, `vllm/models/nemotron_shortcut/nvidia/moe/layer.py` |
+| 2026-12-07 | [#71541](https://github.com/vllm-project/vllm/pull/71541) | merged | [Bugfix][Model] Preserve Nemotron Shortcut MXFP8 scale addresses | `tests/models/nemotron_shortcut/moe/test_kernels.py`, `vllm/models/nemotron_shortcut/nvidia/moe/flashinfer.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -387,6 +389,32 @@ if weight_update_active() or getattr(model, "_sdsa_indexer_validated", False):
 ```
 
 `tests/models/nemotron_shortcut/test_sdsa_engine.py` exercises both sequences on each worker. Between `start_reload` and `finish_reload` send norm, indexer, then an empty bucket. Outside the session send indexer, norm, then an empty bucket. Check exact parameter values and the returned names. The upstream GB300 TP2+MTP run used a backport on an older native runtime.
+
+### PR #71540 - [Bugfix][Model] Track Nemotron Shortcut expert refits
+
+- Status/date: merged / 2026-12-07T11:23:17Z
+
+Packed up/down expert projections arrive as one checkpoint tensor per projection. The MoE loader splits that tensor by expert. During a layerwise refit, vLLM attaches a temporary loader to each parameter to record which shards have arrived. Calling the routed-experts module's loader directly skipped that bookkeeping. The change dispatches each expert slice through the destination parameter. [MoE caller](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/models/nemotron_shortcut/nvidia/moe/layer.py#L213-L249) · [Reload hook](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/model_executor/model_loader/reload/layerwise.py#L151-L164).
+
+```python
+for expert_id, expert_weight in enumerate(weight):
+    param.weight_loader(
+```
+
+The test loads the same packed checkpoint into a cold module and a module after reload initialization. It finalizes the reload, then compares every named parameter with zero tolerance. On GB300 the authors reported a mismatch in all 1,024 elements of the failing tensor before the fix and both cases passing afterwards. This checks weight contents. The scale-address test below exercises graph replay separately. [Full diff, 51 lines in two files, +16/−2](https://github.com/vllm-project/vllm/pull/71540/files) · [Upstream run](https://github.com/vllm-project/vllm/pull/71540).
+
+### PR #71541 - [Bugfix][Model] Preserve Nemotron Shortcut MXFP8 scale addresses
+
+- Status/date: merged / 2026-12-07T11:23:28Z
+
+A CUDA Graph captures the addresses of the MMA-layout MXFP8 scales. Replacing those tensors after a refit left replay reading their old contents even when the row-major checkpoint scales had been loaded correctly. The FlashInfer expert kernel converts both scale tensors, refills the existing storage when shape, dtype and device match, and allocates its constant per-expert alpha once. A change of geometry can require new storage. [Post-load caller](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/models/nemotron_shortcut/nvidia/moe/flashinfer.py#L245-L269) · [Storage reuse predicate](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/model_executor/utils.py#L297-L312).
+
+```python
+refill_derived(self, "_w1_sf", w1_sf)
+refill_derived(self, "_w2_sf", w2_sf)
+```
+
+The kernel test captures reads of both original scales. It writes two different pairs of checkpoint values, processes the weights and replays after each update, checking the captured values and alpha identity. The authors report that all four GB300 cases failed the stale-read assertion on the baseline and passed on the patch. [Full diff, 71 lines in two files, +26/−6](https://github.com/vllm-project/vllm/pull/71541/files) · [Upstream run and build](https://github.com/vllm-project/vllm/pull/71541).
 
 ## Gap-Closure Notes
 

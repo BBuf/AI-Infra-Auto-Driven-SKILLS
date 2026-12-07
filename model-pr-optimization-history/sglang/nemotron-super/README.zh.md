@@ -24,6 +24,7 @@
 | `python/sglang/cli/_commands/nvidia--NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4.json` | 未匹配到收录的 PR |
 | `python/sglang/cli/_commands/nvidia--NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16.json` | 未匹配到收录的 PR |
 | `python/sglang/cli/_commands/nvidia--NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4.json` | 未匹配到收录的 PR |
+| `python/sglang/kernels/ops/attention/fla/fused_recurrent.py` | [#42306](https://github.com/sgl-project/sglang/pull/42306), [#53630](https://github.com/sgl-project/sglang/pull/53630) |
 | `python/sglang/srt/arg_groups/model_overrides/nemotron35_reranker.py` | [#47340](https://github.com/sgl-project/sglang/pull/47340) |
 | `python/sglang/srt/arg_groups/model_overrides/nemotron3_embedding.py` | [#45885](https://github.com/sgl-project/sglang/pull/45885) |
 | `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` | [#35599](https://github.com/sgl-project/sglang/pull/35599), [#43685](https://github.com/sgl-project/sglang/pull/43685), [#44750](https://github.com/sgl-project/sglang/pull/44750), [#48089](https://github.com/sgl-project/sglang/pull/48089), [#50021](https://github.com/sgl-project/sglang/pull/50021) |
@@ -50,6 +51,7 @@
 | `test/registered/e2e/models/test_nemotron35_rerank.py` | [#47340](https://github.com/sgl-project/sglang/pull/47340) |
 | `test/registered/e2e/models_large/test_nvidia_nemotron_3_super_nightly.py` | 未匹配到收录的 PR |
 | `test/registered/e2e/models_large/test_nvidia_nemotron_3_super_nvfp4.py` | [#43685](https://github.com/sgl-project/sglang/pull/43685) |
+| `test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py` | [#53630](https://github.com/sgl-project/sglang/pull/53630) |
 | `test/registered/prefill_only/test_nemotron3_embedding.py` | [#45885](https://github.com/sgl-project/sglang/pull/45885) |
 | `test/registered/unit/configs/test_nemotron35_reranker.py` | [#47340](https://github.com/sgl-project/sglang/pull/47340) |
 | `test/registered/unit/dllm/test_nemotron_fast_diffuser.py` | [#48943](https://github.com/sgl-project/sglang/pull/48943) |
@@ -67,10 +69,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
-- git 追溯 PR 数: 74
+- Git 时间线核对至 [4ff96cbf372c](https://github.com/sgl-project/sglang/commit/4ff96cbf372c0fcb12aa08acde5f11eee5926dff)（2026-12-07）
+- git 追溯 PR 数: 75
 - 原文档显式引用补充 PR 数: 39
-- 当前文档总 PR 数: 113
+- 当前文档总 PR 数: 114
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -191,6 +193,7 @@
 | 2026-12-04 | [#47500](https://github.com/sgl-project/sglang/pull/47500) | merged | [Feat] nemotron_parse: Support Nemotron 3.5 Parse | `python/sglang/srt/models/nemotron_parse.py`, `test/registered/unit/models/test_nemotron_parse.py`, `python/sglang/srt/multimodal/processors/nemotron_parse.py` |
 | 2026-12-05 | [#47340](https://github.com/sgl-project/sglang/pull/47340) | merged | [Feat] mistral3: Support Nemotron 3.5 Rerank multimodal reranking | `test/registered/e2e/models/test_nemotron35_rerank.py`, `test/registered/unit/configs/test_nemotron35_reranker.py`, `python/sglang/srt/configs/nemotron35_reranker.py` |
 | 2026-12-07 | [#27115](https://github.com/sgl-project/sglang/pull/27115) | merged | [Feat] multimodal: Make Nano-Nemotron VL video sampling configurable | `test/registered/unit/multimodal/processors/test_nano_nemotron_vl.py`, `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py`, `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` |
+| 2026-12-07 | [#53630](https://github.com/sgl-project/sglang/pull/53630) | merged | [Fix] jet-nemotron: Update the linear-attention state in place under unified memory | `test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py`, `python/sglang/kernels/ops/attention/fla/fused_recurrent.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -199,17 +202,34 @@
 - 链接: https://github.com/sgl-project/sglang/pull/5073
 - 状态/时间: closed / 2025-08-11
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3 个文件，+898/-1，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+898/-1，可读 patch 929 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/nemotron_nas.py` added +516/-0 (516 lines)；`python/sglang/srt/configs/model_config.py` modified +8/-0 (8 lines)；`python/sglang/srt/utils.py` modified +374/-1 (375 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/nemotron_nas.py` added +516/-0 (516 lines); hunks: -0,0 +1,516; symbols: _ffn_mult_to_intermediate_size, _find_multiple, DeciLMDecoderLayer, __init__，涉及 `_ffn_mult_to_intermediate_size, _find_multiple, DeciLMDecoderLayer`；`python/sglang/srt/configs/model_config.py` modified +8/-0 (8 lines); hunks: -320,6 +320,14 @@ def get_total_num_kv_heads(self) -> int:; symbols: get_total_num_kv_heads，涉及 `get_total_num_kv_heads`；`python/sglang/srt/utils.py` modified +374/-1 (375 lines); hunks: -55,6 +55,8; -439,8 +441,10 @@ def set_cpu_offload_max_bytes(max_bytes: int) -> None:; symbols: set_cpu_offload_max_bytes, maybe_offload_to_cpu, LayerFn, __call__，涉及 `set_cpu_offload_max_bytes, maybe_offload_to_cpu, LayerFn`。
 - 代码 diff 细节:
-  - `python/sglang/srt/models/nemotron_nas.py` added +516/-0 (516 lines)
-  - `python/sglang/srt/configs/model_config.py` modified +8/-0 (8 lines)
-  - `python/sglang/srt/utils.py` modified +374/-1 (375 lines)
+  - `python/sglang/srt/models/nemotron_nas.py` added +516/-0 (516 lines); hunks: -0,0 +1,516; symbols: _ffn_mult_to_intermediate_size, _find_multiple, DeciLMDecoderLayer, __init__
+  - `python/sglang/srt/configs/model_config.py` modified +8/-0 (8 lines); hunks: -320,6 +320,14 @@ def get_total_num_kv_heads(self) -> int:; symbols: get_total_num_kv_heads
+  - `python/sglang/srt/utils.py` modified +374/-1 (375 lines); hunks: -55,6 +55,8; -439,8 +441,10 @@ def set_cpu_offload_max_bytes(max_bytes: int) -> None:; symbols: set_cpu_offload_max_bytes, maybe_offload_to_cpu, LayerFn, __call__
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/models/nemotron_nas.py
+@@ -0,0 +1,516 @@
++# Copyright 2023-2025 SGLang Team
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
++#
++#     http://www.apache.org/licenses/LICENSE-2.0
+diff -- python/sglang/srt/configs/model_config.py
+@@ -320,6 +320,14 @@ def get_total_num_kv_heads(self) -> int:
++        if self.hf_config.model_type in ["nemotron-nas"]:
++            for block in self.hf_config.block_configs:
++                if not block.attention.no_op:
++                    return (
++                        self.hf_config.num_attention_heads
++                        // block.attention.n_heads_in_group
+diff -- python/sglang/srt/utils.py
+@@ -55,6 +55,8 @@
 ```
 
 - 提取文件（未人工审阅）:
@@ -3953,6 +3973,18 @@ No textual patch was returned by GitHub for the selected changed files.
   - tests: `test/registered/unit/multimodal/processors/test_nano_nemotron_vl.py` added +58/-0; `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +4/-0
   - runtime: `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +18/-4
 - 验证与风险: 选中的变更文件包含测试 `test/registered/unit/multimodal/processors/test_nano_nemotron_vl.py`, `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #53630 - [Fix] jet-nemotron: Update the linear-attention state in place under unified memory
+
+- 状态/时间: merged / 2026-12-07T10:46:38Z
+
+Jet-Nemotron 的线性注意力把循环状态池和批次槽位下标传给 fused GDN 更新，JetVLM 也使用这个语言模型。启用统一内存后，同一层的相邻槽位之间可以留有间隔，每个槽位内的 [H, V, K] 仍连续。旧 input guard 会把整个视图复制为连续张量，kernel 的写入落在临时副本，下一步解码读到原池的旧状态。[Jet 调用处](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/models/jet_nemotron.py#L314-L329) · [JetVLM 调用处](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/models/jet_vlm.py#L70-L82)。
+
+```python
+@input_guard(keep_strides=("initial_state_source",))
+```
+
+fused update 保留状态池的槽位步幅。需要回写时遇到槽内非连续布局会报错，只读时允许复制。中间状态缓冲区必须连续；分块和循环路径共用同一布局判断。上游测试先在三个不相邻槽位上做不等长 prefill，再各解码一个 token，对照连续池的输出和更新后状态，并检查目标行之外的每个字节。作者报告 B300 上 fused 测试文件 18 项通过、34 项跳过，尚未对两种内存模式做整模型生成对比。[布局检查](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/kernels/ops/attention/fla/fused_recurrent.py#L1279-L1298) · [完整 diff，共 4 个文件、258 行，+176/−11](https://github.com/sgl-project/sglang/pull/53630/files) · [上游测试范围](https://github.com/sgl-project/sglang/pull/53630)。
 
 ## 补漏结论
 

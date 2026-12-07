@@ -6,17 +6,17 @@
 | --- | --- |
 | `recipes/models/deepseek-ai/DeepSeek-OCR.yaml` | 未匹配到收录的 PR |
 | `tests/models/multimodal/generation/test_deepseek_ocr.py` | [#64091](https://github.com/vllm-project/vllm/pull/64091) |
-| `tests/models/multimodal/processing/test_deepseek_ocr.py` | [#36670](https://github.com/vllm-project/vllm/pull/36670), [#59417](https://github.com/vllm-project/vllm/pull/59417), [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
-| `vllm/model_executor/models/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#28617](https://github.com/vllm-project/vllm/pull/28617), [#31569](https://github.com/vllm-project/vllm/pull/31569), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#34085](https://github.com/vllm-project/vllm/pull/34085), [#36670](https://github.com/vllm-project/vllm/pull/36670), [#43586](https://github.com/vllm-project/vllm/pull/43586), [#59417](https://github.com/vllm-project/vllm/pull/59417), [#64091](https://github.com/vllm-project/vllm/pull/64091), [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
+| `tests/models/multimodal/processing/test_deepseek_ocr.py` | [#36670](https://github.com/vllm-project/vllm/pull/36670), [#59417](https://github.com/vllm-project/vllm/pull/59417), [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
+| `vllm/model_executor/models/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#28617](https://github.com/vllm-project/vllm/pull/28617), [#31569](https://github.com/vllm-project/vllm/pull/31569), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#34085](https://github.com/vllm-project/vllm/pull/34085), [#36670](https://github.com/vllm-project/vllm/pull/36670), [#43586](https://github.com/vllm-project/vllm/pull/43586), [#59417](https://github.com/vllm-project/vllm/pull/59417), [#64091](https://github.com/vllm-project/vllm/pull/64091), [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623), ... (13 total) |
 | `vllm/transformers_utils/chat_templates/template_deepseek_ocr.jinja` | [#27247](https://github.com/vllm-project/vllm/pull/27247) |
-| `vllm/transformers_utils/processors/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#33909](https://github.com/vllm-project/vllm/pull/33909) |
+| `vllm/transformers_utils/processors/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
-- git 追溯 PR 数: 12
+- Git 时间线核对至 [a9e1beb424bd](https://github.com/vllm-project/vllm/commit/a9e1beb424bdec11a37919e108797d0cc01799fb)（2026-12-07）
+- git 追溯 PR 数: 13
 - 原文档显式引用补充 PR 数: 30
-- 当前文档总 PR 数: 42
+- 当前文档总 PR 数: 43
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -66,6 +66,7 @@
 | 2026-10-28 | [#64091](https://github.com/vllm-project/vllm/pull/64091) | merged | [Bugfix][Multimodal] Fix DeepSeek-OCR zero-sum patch guard in _encode… | `tests/models/multimodal/generation/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py` |
 | 2026-11-19 | [#68127](https://github.com/vllm-project/vllm/pull/68127) | merged | [Bugfix][Multimodal] Size image placeholders from request-level processor kwargs in DeepSeek-OCR/VL2, LightOnOCR and Molmo2 | `tests/models/multimodal/processing/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py` |
 | 2026-11-27 | [#68623](https://github.com/vllm-project/vllm/pull/68623) | merged | [Bugfix][Multimodal] Match multimodal token counts to the processor for Unlimited-OCR, DeepSeek-OCR, MiniCPM-V 4.6 and MiniCPM-OCR | `tests/models/multimodal/processing/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py` |
+| 2026-12-07 | [#71612](https://github.com/vllm-project/vllm/pull/71612) | merged | [MM] Support mm_device_do_normalize for DeepSeek-OCR | `tests/models/multimodal/processing/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py`, `vllm/transformers_utils/processors/deepseek_ocr.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1701,6 +1702,18 @@ diff -- vllm/model_executor/models/deepseek_ocr.py
   - tests: `tests/models/multimodal/processing/test_deepseek_ocr.py` modified +29/-0
   - runtime: `vllm/model_executor/models/deepseek_ocr.py` modified +5/-3
 - 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/processing/test_deepseek_ocr.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #71612 - [MM] Support mm_device_do_normalize for DeepSeek-OCR
+
+- 状态/时间: merged / 2026-12-07T09:12:42Z
+
+DeepSeek-OCR 现在可把整页图和局部裁块以 uint8 传入视觉塔。缩放、填充和分块仍在主机完成。开启设备归一化时，处理器同时跳过 rescale 和 normalize，模型在 SAM/CLIP 前按 BCHW 布局执行处理，参数为 1/255、均值 0.5、标准差 0.5。普通编码和批量编码均覆盖，捕获 CUDA Graph 时也按归一化模块的输入 dtype 分配占位张量。[处理器入口](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/transformers_utils/processors/deepseek_ocr.py#L267-L286) · [视觉塔](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/model_executor/models/deepseek_ocr.py#L306-L320) · [捕获输入](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/model_executor/models/deepseek_ocr.py#L705-L730)。
+
+```python
+image_transform = self.image_transform if do_normalize else T.PILToTensor()
+```
+
+新增测试用 800 × 1,200 的 RGB 图像，分别比较整页和非空裁块与 CPU 归一化的数值。作者报告在 H200 上对三张图做贪心解码时输出 token 一致，另测了 DeepSeek-OCR 的 encoder graph。diff 涵盖共享处理器、模型、Unlimited-OCR 的覆写、测试和支持表。DeepSeek-OCR-2 有独立模型实现，本次修改未覆盖该模型。[完整 diff，共 5 个文件、295 行，+87/−10](https://github.com/vllm-project/vllm/pull/71612/files) · [上游验证](https://github.com/vllm-project/vllm/pull/71612)。
 
 ## 补漏结论
 

@@ -66,6 +66,18 @@ native KV transfer, cancellation and post-stress GSM8K. Read the worker layout a
 checkpoint alongside any reported acceptance length or accuracy.
 [ModelingV2 targets and two-node QA](../model-pr-optimization-history/tensorrt_llm/deepseek-v41/README.en.md).
 
+At vLLM `c1cfda79fab0`, check both the destination parameters and the
+already-captured scale reads after a Nemotron Shortcut expert refit. They
+exercise different stages of the loader. The same head enables uint8 page
+and crop transfer for DeepSeek-OCR and the two Baidu Unlimited-OCR
+checkpoints. DeepSeek-OCR-2 has its own vision implementation. At SGLang
+`52dd39189390`, check that Jet-Nemotron's strided recurrent pool receives
+the writes from prefill before evaluating the next decode step.
+[Shortcut reload](../model-pr-optimization-history/vllm/nemotron-shortcut/README.en.md)
+· [DeepSeek-OCR](../model-pr-optimization-history/vllm/deepseek-ocr/README.en.md)
+· [Baidu processor differences](../model-pr-optimization-history/vllm/unlimited-ocr/README.en.md)
+· [Jet state layout](../model-pr-optimization-history/sglang/nemotron-super/README.en.md).
+
 ## Comparing serving-client results
 
 Both clients serialize zero milliseconds for an empty TPOT distribution.
@@ -80,6 +92,16 @@ separately from the framework that served the requests.
 · [Field mapping and replay command](../skills/llm-serving-auto-benchmark/references/result-schema.md).
 
 ## Checkpoint identity in model planning
+
+For Qwen3-VL-Reranker-2B, compare the model and server templates using
+the arguments each expects. Supplying role-tagged messages and supplying
+separate query/document fields can render different prompts from the same
+inputs. Check rendered tokens and image placeholders before comparing
+scores. SGLang's generation-based scorer reads the first token's top 50
+logprobs. If a label is missing, the reported score can saturate even
+when the checkpoint reference has two finite logits.
+[Day-0 validation](../skills/model-optimization/sglang-model-day0-support/references/day0-contract.md#qwen3-vl-reranker-2b)
+· [Score calculation](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/entrypoints/openai/serving_rerank.py#L634-L708).
 
 For DeepSeek V4.1 Flash, count the local attention window and the compressed
 rows visible to each query. With ratio two, the first token in a pair has no
@@ -126,6 +148,15 @@ Resolve the requested variant before returning that figure.
 [DeepSeek-OCR 2](https://arxiv.org/html/2601.20552v1#S2.F3),
 [GLM-OCR](https://arxiv.org/html/2603.10910v1#S2.F2)
 and [Qwen3-Omni variant table](https://github.com/QwenLM/Qwen3-Omni/blob/e4235853125589c789f06a2dd83e9f4126df5e9d/README.md#L208-L212).
+
+The Qwen-Image base, Layered and 2.0 reports use different architecture
+figures. In particular, Layered includes the RGBA VAE and layer
+decomposition path. LFM3-Audio-2B and LFM3-Omni-2B also publish separate
+diagrams for their input and output modalities.
+[Qwen-Image Figure 6](https://arxiv.org/html/2508.02324v1#S2.F6)
+· [Layered Figure 4](https://arxiv.org/html/2512.15603v1#S3.F4)
+· [2.0 Figure 8](https://arxiv.org/html/2605.10730v1#S3.F8)
+· [LFM3 Figures 13 and 14](https://arxiv.org/html/2612.00514v1#S9.F13).
 
 ## Selecting a usable GPU trace
 
@@ -384,6 +415,15 @@ Use final logs rather than extrapolating ordinary dense-KV arithmetic to
 compressed pools or speculative buffers.
 
 ## Scheduler load during incident triage
+
+The SGLang native generation stream can carry an error after HTTP 200.
+Read the SSE body through its completion marker, inspect each result's
+finish reason and retain the batch index. A scheduler abort and a broken
+transport need different diagnoses. Include response-body time when
+reporting request latency.
+[HTTP stream writer](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/entrypoints/http_server.py#L1001-L1046)
+· [Abort propagation](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/managers/tokenizer_manager.py#L2925-L2948)
+· [Batch indices](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/managers/tokenizer_manager.py#L3268-L3305).
 
 A successful HTTP response can contain a scheduler slot initialized with
 `timestamp=0`. The shared-memory writer creates that slot with zero-valued

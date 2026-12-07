@@ -8,6 +8,7 @@ import json
 import re
 from pathlib import Path
 from typing import Sequence
+from urllib.parse import urlsplit
 
 REQUIRED_FILES = {
     "scope-contract.md": (
@@ -86,6 +87,10 @@ SECRET_PATTERNS = (
     ),
 )
 VALID_EVIDENCE_STATES = {"open", "merged", "closed-unmerged", "closed", "reverted"}
+GIT_URL = re.compile(
+    r"https://(?:github\.com|huggingface\.co|hf\.co)/[^\s`<>()[\]]+", re.I
+)
+COMMIT_SHA = re.compile(r"[0-9a-fA-F]{40}")
 
 
 def _finding(filename: str, message: str) -> str:
@@ -94,6 +99,41 @@ def _finding(filename: str, message: str) -> str:
 
 def _valid_ipv4(value: str) -> bool:
     return all(int(part) <= 255 for part in value.split("."))
+
+
+def _git_url_parts(url: str) -> tuple[str, str]:
+    """Return repository identity and a full revision if the URL pins one."""
+    parsed = urlsplit(url)
+    parts = parsed.path.strip("/").split("/")
+    if parsed.hostname == "github.com":
+        if len(parts) < 2:
+            return "", ""
+        repo = f"github.com/{parts[0]}/{parts[1].removesuffix('.git')}".lower()
+        tail = parts[2:]
+        routes = {"commit", "tree", "blob", "raw"}
+    else:
+        kind = "models"
+        routes = {"commit", "tree", "blob", "raw", "resolve"}
+        if parts[0] == "api":
+            if len(parts) < 3 or parts[1] not in {"models", "datasets", "spaces"}:
+                return "", ""
+            kind, parts = parts[1], parts[2:]
+            routes = {"revision"}
+        elif parts[0] in {"datasets", "spaces"}:
+            kind, parts = parts[0], parts[1:]
+        if not parts:
+            return "", ""
+        # Some Hub repositories have a single name with no owner prefix.
+        end = 1 if len(parts) == 1 or parts[1] in routes else 2
+        repo = f"huggingface.co/{kind}/" + "/".join(parts[:end])
+        tail = parts[end:]
+    if len(tail) < 2 or tail[0] not in routes or not COMMIT_SHA.fullmatch(tail[1]):
+        return repo, ""
+    if tail[0] in {"blob", "raw", "resolve"} and len(tail) < 3:
+        return repo, ""
+    if tail[0] in {"commit", "revision"} and len(tail) != 2:
+        return repo, ""
+    return repo, tail[1]
 
 
 def _parse_evidence_fields(raw_fields: str) -> dict[str, str]:
@@ -157,6 +197,50 @@ def _validate_evidence(
                 findings.append(_finding(filename, "open evidence requires limitation"))
             else:
                 findings.append(_finding(filename, "evidence requires limitation"))
+    return findings
+
+
+def _validate_release_revisions(text: str) -> list[str]:
+    """Check Git snapshots in the Source Revisions table supplied with the skill."""
+    findings = []
+    section = False
+    columns = {}
+    for line_no, raw in enumerate(text.splitlines(), 1):
+        line = raw.strip()
+        if line.startswith("## "):
+            section = line == "## Source Revisions"
+        if not section or "|" not in line:
+            columns = {}
+            continue
+        cells = [cell.strip() for cell in re.split(r"(?<!\\)\|", line.strip("|"))]
+        headers = [cell.lower() for cell in cells]
+        if "public source" in headers and "immutable revision" in headers:
+            columns = {name: i for i, name in enumerate(headers)}
+            continue
+        if not columns or columns["public source"] >= len(cells):
+            continue
+        source = GIT_URL.search(cells[columns["public source"]])
+        if source is None:
+            continue
+        idx = columns["immutable revision"]
+        revision = cells[idx] if idx < len(cells) else ""
+        ref = revision.strip("`")
+        # Accept a Markdown commit link as well as a literal full revision.
+        if match := re.fullmatch(r"\[[^\]]+\]\((https://[^\s)]+)\)", ref):
+            ref = match[1]
+        repo, source_sha = _git_url_parts(source.group())
+        sha = ref if COMMIT_SHA.fullmatch(ref) else ""
+        if GIT_URL.fullmatch(ref):
+            snapshot_repo, snapshot_sha = _git_url_parts(ref)
+            sha = snapshot_sha if snapshot_repo == repo else ""
+        if sha and (not source_sha or source_sha.lower() == sha.lower()):
+            continue
+        findings.append(
+            _finding(
+                "release-lock.md",
+                f"line {line_no} requires an immutable Git commit matching the public source",
+            )
+        )
     return findings
 
 
@@ -224,6 +308,8 @@ def validate_bundle(
             findings.append(f"missing required file: {filename}")
             continue
         text = path.read_text(encoding="utf-8")
+        if filename == "release-lock.md":
+            findings.extend(_validate_release_revisions(text))
         findings.extend(
             _validate_text(
                 filename,

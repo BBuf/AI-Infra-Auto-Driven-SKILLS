@@ -121,7 +121,10 @@ Fill `validation-matrix.md`. Do not construct the full Cartesian product.
 
 Always include:
 
-- one eager load and deterministic short generation;
+- one eager load and a deterministic result from the advertised task. For a
+  reranker, compare scores and document indices on the ranking endpoint. The
+  [Qwen3-VL-Reranker example](references/day0-contract.md#qwen3-vl-reranker-2b)
+  covers prompt serialization and missing label logprobs;
 - weight mapping and quantization post-processing;
 - chat, reasoning, tool, structured-output, streaming-split, and stop-marker
   behavior required by the model;

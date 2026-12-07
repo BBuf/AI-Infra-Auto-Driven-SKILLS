@@ -1,6 +1,11 @@
 {
   "version": "2026-12-07",
   "sources": [
+    {"name": "Qwen-Image Technical Report", "repo": "https://arxiv.org/abs/2508.02324v1", "revision": "2508.02324v1"},
+    {"name": "Qwen-Image-Layered Technical Report", "repo": "https://arxiv.org/abs/2512.15603v1", "revision": "2512.15603v1"},
+    {"name": "Qwen-Image-2.0 Technical Report", "repo": "https://arxiv.org/abs/2605.10730v1", "revision": "2605.10730v1"},
+    {"name": "Liquid AI LFM3-Audio", "repo": "https://huggingface.co/LiquidAI/LFM3-Audio-2B", "audited_commit": "58b8831d765fdb2e68e67595b0ff638616c7f8ce"},
+    {"name": "Liquid AI LFM3-Omni", "repo": "https://huggingface.co/LiquidAI/LFM3-Omni-2B", "audited_commit": "8a1db8d1217a2d50931d2b2e65038c9b362e2a83"},
     {"name": "DeepSeek-OCR Technical Report", "repo": "https://arxiv.org/abs/2510.18234v1", "revision": "2510.18234v1"},
     {"name": "DeepSeek-OCR 2 Technical Report", "repo": "https://arxiv.org/abs/2601.20552v1", "revision": "2601.20552v1"},
     {"name": "GLM-OCR Technical Report", "repo": "https://arxiv.org/abs/2603.10910v1", "revision": "2603.10910v1"},
@@ -61,6 +66,51 @@
     }
   ],
   "diagrams": [
+    {
+      "id": "qwen-image-architecture",
+      "title": "Qwen-Image double-stream MMDiT",
+      "aliases": ["Qwen-Image", "Qwen/Qwen-Image"],
+      "exact_match": true,
+      "source": "Qwen-Image Technical Report",
+      "path": "2508.02324v1, Figure 6",
+      "url": "https://arxiv.org/html/2508.02324v1/figure_qwen-image-arch2.png"
+    },
+    {
+      "id": "qwen-image-layered-architecture",
+      "title": "Qwen-Image-Layered VLD-MMDiT and Layer3D RoPE",
+      "aliases": ["Qwen-Image-Layered", "Qwen/Qwen-Image-Layered"],
+      "exact_match": true,
+      "source": "Qwen-Image-Layered Technical Report",
+      "path": "2512.15603v1, Figure 4",
+      "url": "https://arxiv.org/html/2512.15603v1/figure2.png"
+    },
+    {
+      "id": "qwen-image-20-architecture",
+      "title": "Qwen-Image-2.0 multimodal conditioning and generation",
+      "aliases": ["Qwen-Image-2.0"],
+      "exact_match": true,
+      "source": "Qwen-Image-2.0 Technical Report",
+      "path": "2605.10730v1, Figure 8",
+      "url": "https://arxiv.org/html/2605.10730v1/framework.png"
+    },
+    {
+      "id": "lfm3-audio-2b-architecture",
+      "title": "LFM3-Audio-2B speech and text architecture",
+      "aliases": ["LFM3-Audio-2B", "LiquidAI/LFM3-Audio-2B"],
+      "exact_match": true,
+      "source": "Liquid AI LFM3-Audio",
+      "path": "assets/lfm3-audio-architecture.webp",
+      "url": "https://huggingface.co/LiquidAI/LFM3-Audio-2B/resolve/58b8831d765fdb2e68e67595b0ff638616c7f8ce/assets/lfm3-audio-architecture.webp"
+    },
+    {
+      "id": "lfm3-omni-2b-architecture",
+      "title": "LFM3-Omni-2B audio, vision and text architecture",
+      "aliases": ["LFM3-Omni-2B", "LiquidAI/LFM3-Omni-2B"],
+      "exact_match": true,
+      "source": "Liquid AI LFM3-Omni",
+      "path": "assets/lfm3-omni-architecture-light.png",
+      "url": "https://huggingface.co/LiquidAI/LFM3-Omni-2B/resolve/8a1db8d1217a2d50931d2b2e65038c9b362e2a83/assets/lfm3-omni-architecture-light.png"
+    },
     {
       "id": "deepseek-ocr-architecture",
       "title": "DeepSeek-OCR encoder and MoE decoder",
