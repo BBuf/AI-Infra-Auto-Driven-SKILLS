@@ -506,6 +506,10 @@ compressed pools or speculative buffers.
 
 ## Scheduler load during incident triage
 
+An exported Prometheus sample can include a millisecond timestamp after its value.
+Keep the value and decode only the defined escapes in UTF-8 labels. An unavailable
+counter component leaves its total unknown. [Prometheus sample grammar](https://prometheus.io/docs/instrumenting/exposition_formats/#line-format).
+
 A partial transfer can truncate one saved endpoint while the other probes
 remain readable. Keep the damaged filename and the source filename for the
 usable load response in the summary. A corrupt health error sidecar leaves
