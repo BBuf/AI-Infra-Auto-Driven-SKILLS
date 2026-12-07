@@ -472,6 +472,11 @@ compressed pools or speculative buffers.
 
 ## Scheduler load during incident triage
 
+A partial transfer can truncate one saved endpoint while the other probes
+remain readable. Keep the damaged filename and the source filename for the
+usable load response in the summary. A corrupt health error sidecar leaves
+the verdict unknown even if an earlier success file remains.
+
 The SGLang native generation stream can carry an error after HTTP 200.
 Read the SSE body through its completion marker, inspect each result's
 finish reason and retain the batch index. A scheduler abort and a broken
