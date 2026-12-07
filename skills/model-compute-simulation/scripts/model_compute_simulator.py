@@ -133,6 +133,7 @@ class SimResult:
     context_len: Optional[int] = None
     all_token_logits: bool = False
     epilogue_flops: int = 0
+    trace_layer_id: Optional[int] = None
     layers: List[LayerResult] = field(default_factory=list)
     total_flops: int = 0
     embed_flops: int = 0
@@ -935,6 +936,7 @@ def simulate(
         context_len=context_len,
         all_token_logits=all_token_logits,
         epilogue_flops=epilogue,
+        trace_layer_id=trace_layer_id,
         layers=layers,
         total_flops=total_flops,
         embed_flops=embed_flops,
@@ -1275,10 +1277,7 @@ def format_text(result: SimResult, skip_compute_flow: bool = False) -> str:
 
     # Per-layer (skip when kernel-flow mode — redundant with kernel-flow table)
     if result.layers and not skip_compute_flow:
-        detail = getattr(result, "kernel_detail", None) or {}
-        l0 = representative_layer(
-            result.layers, detail.get("metadata", {}).get("layer_id")
-        )
+        l0 = representative_layer(result.layers, result.trace_layer_id)
         repr_idx = l0.layer_idx
         cr_val = getattr(l0, "compress_ratio", 0)
         cr_label = f" (compress_ratio={cr_val})" if cr_val else ""
@@ -1570,6 +1569,14 @@ def fmt_flops_short(f: int) -> str:
 
 
 def format_json(result: SimResult) -> str:
+    # Without trace evidence or an MFU table keep the original first-layer view.
+    layer = None
+    if result.layers:
+        layer = (
+            representative_layer(result.layers, result.trace_layer_id)
+            if result.trace_layer_id is not None or result.per_op_mfu
+            else result.layers[0]
+        )
     data = {
         "model": result.model,
         "config_source": result.config_source,
@@ -1585,6 +1592,7 @@ def format_json(result: SimResult) -> str:
         "dtype": result.dtype,
         "total_flops": result.total_flops,
         "embed_flops": result.embed_flops,
+        "layer_template_id": layer.layer_idx if layer is not None else None,
         "layer_template": (
             [
                 {
@@ -1594,9 +1602,9 @@ def format_json(result: SimResult) -> str:
                     "shape_out": op.shape_out,
                     "category": op.category,
                 }
-                for op in result.layers[0].ops
+                for op in layer.ops
             ]
-            if result.layers
+            if layer is not None
             else []
         ),
         "num_layers": len(result.layers),
@@ -1787,6 +1795,15 @@ def main():
         type(trace_layer_id) is not int or not 0 <= trace_layer_id < n_layers
     ):
         parser.error(f"trace metadata.layer_id must be an integer in [0, {n_layers})")
+
+    # Legacy flow reports sometimes supply only a compression ratio. Resolve it
+    # once so the JSON, per-op estimates and text kernel table use the same layer.
+    if trace_layer_id is None and kernel_flow_detail is not None:
+        ratio = detail.get("metadata", {}).get("compress_ratio", 0)
+        ratios = normalize_compress_ratios(cfg, n_layers)
+        trace_layer_id = next(
+            (i for i, value in enumerate(ratios) if value == ratio), 0
+        )
 
     result = simulate(
         cfg,

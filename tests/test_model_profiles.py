@@ -827,6 +827,18 @@ class TestRefreshCorrectness(unittest.TestCase):
                 for name in ("attn_score", "attn_v"):
                     self.assertEqual(ops[name].flops, 2 * 32 * 128 * expected)
 
+    def test_json_template_and_mfu_use_the_layer_selected_by_trace(self):
+        sim = load_simulator()
+        cfg = sim.load_json(sim.CONFIG_INDEX)["qwen3.5-4b"]
+        r = sim.simulate(cfg, "qwen", 1, 1, 1, 1, 1, "b200", "bf16",
+                         measured_ms=3, trace_layer_id=3)
+        doc = json.loads(sim.format_json(r))
+        self.assertEqual(doc["layer_template_id"], 3)
+        names = [op["name"] for op in doc["layer_template"]]
+        self.assertEqual(names, [op["name"] for op in doc["per_op_mfu"]])
+        self.assertEqual(names, [op.name for op in r.layers[3].ops])
+        self.assertNotEqual(names, [op.name for op in r.layers[0].ops])
+
     def test_csa2_counts_per_query_groups_and_keeps_owner_roles_separate(self):
         sim = load_simulator()
         cfg = json.loads(CONFIG_INDEX.read_text())["deepseek-v4.1-flash"]

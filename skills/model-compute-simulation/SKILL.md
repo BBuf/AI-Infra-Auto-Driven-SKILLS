@@ -331,6 +331,9 @@ python3 skills/model-compute-simulation/scripts/model_compute_simulator.py "GLM-
 
 Include:
 
+JSON reports include `layer_template_id`. Use it to match the operator sequence
+and per-op MFU rows to the trace's layer, particularly on hybrid decoders.
+
 1. **Model architecture summary**: model name, config source, num_layers, hidden_size, attention_type, MoE config (num_experts, topk, shared_experts), MHC, head_dim
 2. **Serving configuration**: batch_size, seq_len, TP, DP, EP, GPU, dtype
 3. **Per-layer compute flow** (showing first representative layer in detail):

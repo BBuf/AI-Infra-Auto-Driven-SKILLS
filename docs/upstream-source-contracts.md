@@ -193,6 +193,11 @@ includes that branch even if the serving backend fuses it.
 [SGLang QKV layout](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/models/qwen3_5.py#L1306-L1333)
 and [shared-expert dispatch](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/models/qwen2_moe.py#L413-L454).
 
+When comparing a trace to a hybrid decoder template, carry the reported
+layer index into the JSON operator list and per-operator MFU table. For
+example Qwen3.5-4B has a linear-attention first layer and full attention at
+zero-based layer 3. [Qwen3.5-4B config](https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/config.json).
+
 For Muse Spark Open, the external DFlash2 checkpoint can change independently
 of the target. SGLang defaults an omitted external draft revision to `main`.
 Record the target revision and draft revision separately in the release lock.
