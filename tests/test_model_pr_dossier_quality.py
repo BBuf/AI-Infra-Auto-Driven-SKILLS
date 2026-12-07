@@ -166,3 +166,11 @@ def test_exact_pr_lookup_reads_only_its_card(tmp_path):
     assert search("--lang", "zh", "#42").rstrip().endswith("实现说明。")
     assert search("#4") == search("--framework", "vllm", "#42") == ""
     assert "foo.py" in search("--model", "model", "#42", "foo")
+    other = tmp_path / "vllm" / "model"
+    other.mkdir(parents=True)
+    (other / "README.en.md").write_text(english.read_text().replace("foo.py", "vllm.py"))
+    url = "https://github.com/vllm-project/vllm/pull/42/files#diff-abc"
+    assert search(url) == search("--framework", "vllm", "#42")
+    assert search("--paths-only", url).strip() == "vllm/model/README.en.md"
+    assert search("--framework", "sglang", url) == ""
+    assert search("https://github.com/somewhere/else/pull/42") == ""

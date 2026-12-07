@@ -495,6 +495,8 @@ to the narration and checking subtitle alignment remain part of the review.
 
 ## Maintaining this evidence
 
+A full upstream PR URL identifies the repository as well as the number. Pass it to the [history query](../model-pr-optimization-history/SKILL.md) when retrieving a reviewed change across frameworks.
+
 Read caller and implementation at the same SHA. Keep numerical/performance
 claims tied to their actual experiment and distinguish pending proposals from
 code available in the deployed revision.

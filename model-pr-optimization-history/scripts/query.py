@@ -10,7 +10,13 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-FRAMEWORKS = ("sglang", "vllm", "tensorrt_llm", "tokenspeed")
+REPO_TO_FRAMEWORK = {
+    "sgl-project/sglang": "sglang",
+    "vllm-project/vllm": "vllm",
+    "nvidia/tensorrt-llm": "tensorrt_llm",
+    "lightseekorg/tokenspeed": "tokenspeed",
+}
+FRAMEWORKS = tuple(REPO_TO_FRAMEWORK.values())
 LANG_TO_FILES = {
     "en": ("README.en.md",),
     "zh": ("README.zh.md",),
@@ -273,10 +279,22 @@ def main() -> int:
         return 0
 
     query = " ".join(args.query).strip()
+    framework = args.framework
+    pr_url = re.fullmatch(
+        r"https?://github\.com/([^/?#]+/[^/?#]+)/pull/(\d+)(?:/(?:files|commits)?)?(?:[?#].*)?",
+        query, re.IGNORECASE,
+    )
+    if pr_url:
+        upstream = REPO_TO_FRAMEWORK.get(pr_url[1].lower())
+        if upstream is None or (framework and upstream != framework):
+            return 0
+        framework = upstream
+        query = f"#{pr_url[2]}"
+
     selected = args.model
     if not selected and (args.paths_only or len(query.split()) == 1) and _preferred_model_slugs(query):
         selected = query
-    docs = _docs(args.framework, selected, args.lang)
+    docs = _docs(framework, selected, args.lang)
     if args.paths_only and (not query or selected and not args.model):
         _print_paths(docs[:args.limit] if query else docs)
         return 0

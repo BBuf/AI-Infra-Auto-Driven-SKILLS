@@ -53,7 +53,8 @@ python3 scripts/query.py --framework sglang --paths-only nvidia/NVIDIA-Nemotron-
 Useful options:
 
 - Quote an exact PR number such as `'#22792'` to read its full card. Combine
-  it with `--framework` to disambiguate numbers across repositories. For file
+  it with `--framework` to disambiguate numbers across repositories. A GitHub
+  pull request URL selects its repository and exact card automatically. For file
   coverage or other mentions, use ordinary search terms.
 
 - `--framework sglang|vllm|tensorrt_llm|tokenspeed`: restrict to one serving
