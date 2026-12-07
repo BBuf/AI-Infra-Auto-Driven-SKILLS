@@ -583,6 +583,11 @@ to the narration and checking subtitle alignment remain part of the review.
 · [Format duration](https://github.com/FFmpeg/FFmpeg/blob/946fcce07b6dcd0331c8cc609192aeff5e1924f8/fftools/ffprobe.c#L2478)
 · [Publication checks](../skills/sglang-explainer-video/references/publishing.md).
 
+For re-voicing, the setup workspace owns the Python environment and
+HyperFrames scripts. The invoked skill supplies the retimer, quality checks
+and default narration engine. An older setup can still point to a previous
+checkout after a skill update. [Setup and re-voice workflow](../skills/sglang-explainer-video/SKILL.md).
+
 Frame compositions register a paused GSAP timeline on `window.__timelines`.
 A registration may immediately follow the registry initializer on the same
 line. When replacing it with a voice-time wrapper, keep the initializer and
