@@ -131,9 +131,78 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
             self.assertEqual(common.changed_trace_files(root, before), [frontend.resolve()])
             with self.assertRaises(TimeoutError):
                 common.wait_for_profiler_artifact(root, before=before, timeout_s=0)
-            with self.assertRaisesRegex(ValueError, "GPU kernel"):
-                common.discover_trace_targets(frontend, all_traces=False)
             self.assertEqual(common.discover_trace_targets(root, all_traces=False)[0], [worker.resolve()])
+
+    def test_explicit_offline_host_or_empty_trace_keeps_report_and_explains_limits(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "host.trace.json"
+            worker = root / "worker.trace.json"
+            worker.write_text(json.dumps(kernel_trace()))
+            for content in ('{"traceEvents":[]}', '[]', json.dumps({
+                "traceEvents": [duration_event("cpu_op", "aten::linear", 1, 2)],
+            })):
+                path.write_text(content)
+                for args in (["--input", str(path)],
+                             ["--mapping-input", str(path), "--formal-input", str(worker)]):
+                    with self.subTest(content=content, args=args):
+                        report, warnings = io.StringIO(), io.StringIO()
+                        with contextlib.redirect_stdout(report), contextlib.redirect_stderr(warnings):
+                            self.assertEqual(self.mod.main(["--framework", "sglang", *args]), 0)
+                        self.assertIn("Kernel Table", report.getvalue())
+                        self.assertIn("No timed GPU compute kernels", warnings.getvalue())
+
+            for invalid in ('{"traceEvents":[', '{"config":1}', '{"traceEvents":[42]}'):
+                with self.subTest(invalid=invalid):
+                    path.write_text(invalid)
+                    with self.assertRaisesRegex(ValueError, "Invalid or incomplete"):
+                        self.mod.main(["--framework", "sglang", "--input", str(path)])
+
+    def test_native_timestamped_runs_do_not_mix_stages_or_ranks(self):
+        common = sys.modules["profile_common"]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp).resolve()
+            old = root / "1793280753.125"
+            new = root / "1793281779.125"
+            old.mkdir()
+            new.mkdir()
+            for name in ("TP-0-EXTEND.trace.json", "TP-0-DECODE.trace.json"):
+                (old / name).write_text(json.dumps(kernel_trace()))
+            fresh = new / "TP-1-DECODE.trace.json"
+            fresh.write_text(json.dumps(kernel_trace()))
+            self.assertEqual(common.discover_trace_targets(root, False)[0], [fresh])
+            fresh.write_text('{"traceEvents":[]}')
+            with self.assertRaisesRegex(ValueError, "GPU kernels"):
+                common.discover_trace_targets(root, False)
+
+    def test_bare_gpu_event_array_renders_the_same_tables_as_wrapped_trace(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "worker.trace.json"
+            trace = kernel_trace()
+            for args in (["--input", str(path)],
+                         ["--mapping-input", str(path), "--formal-input", str(path)]):
+                reports = []
+                for payload in (trace, trace["traceEvents"]):
+                    path.write_text(json.dumps(payload))
+                    report = io.StringIO()
+                    with contextlib.redirect_stdout(report):
+                        self.assertEqual(self.mod.main(["--framework", "sglang", *args]), 0)
+                    reports.append(report.getvalue())
+                self.assertEqual(reports[0], reports[1])
+
+    def test_server_metadata_distinguishes_sglang_from_its_attention_backend(self):
+        detect = sys.modules["profile_common"].detect_framework_from_server_args
+        args = {
+            "model_path": "/scratch/models/Kimi-K3.1",
+            "schedule_policy": "fcfs",
+            "chunked_prefill_size": 4096,
+            "speculative_draft_attention_backend": "trtllm_mha",
+        }
+        self.assertEqual(detect(args), "sglang")
+        self.assertEqual(detect({**args, "attn_tp_size": 4}), "tokenspeed")
+        self.assertEqual(detect({**args, "framework": "vllm"}), "vllm")
+        self.assertEqual(detect({**args, "engine": "TensorRT-LLM"}), "trtllm")
+        self.assertEqual(detect({**args, "engine": "TokenSpeed"}), "tokenspeed")
 
     def test_nested_worker_in_latest_capture_is_selected_despite_frontend_exports(self):
         common = sys.modules["profile_common"]
@@ -174,6 +243,28 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
                      contextlib.redirect_stdout(io.StringIO()):
                     self.assertEqual(module.main(), 1)
                     self.assertFalse(json.loads(result.read_text())["passed"])
+
+    def test_probe_writes_discovery_failure_without_sending_generations(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("server_probe", SCRIPT_DIR / "probe_llm_server.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        with tempfile.TemporaryDirectory() as tmp:
+            result = Path(tmp) / "discovery.json"
+            argv = ["probe", "--framework", "vllm", "--url", "http://server", "--output", str(result)]
+            with (
+                mock.patch.object(sys, "argv", argv),
+                mock.patch.object(module, "get_json", return_value={"data": []}) as get,
+                mock.patch.object(module, "post_json") as post,
+                contextlib.redirect_stdout(io.StringIO()),
+            ):
+                self.assertEqual(module.main(), 1)
+                get.assert_called_once()
+                post.assert_not_called()
+            report = json.loads(result.read_text())
+            self.assertFalse(report["passed"])
+            self.assertEqual(report["success"], 0)
+            self.assertEqual(report["error_samples"][0]["phase"], "model_discovery")
 
     def test_openai_endpoint_alone_does_not_identify_vllm(self):
         common = sys.modules["profile_common"]

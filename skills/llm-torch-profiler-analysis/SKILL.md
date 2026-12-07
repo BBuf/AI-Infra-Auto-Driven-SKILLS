@@ -46,10 +46,14 @@ python3 scripts/analyze_llm_torch_profile.py \
   --formal-input /path/to/warmed-graph
 ```
 
-For a single capture directory the analyzer selects a file with timed GPU kernels
-per stage, preferring TP0 and the zero replica. A fresh CPU frontend export can
-arrive before the worker export. Live capture waits for GPU work and retains
-other completed traces from the same window.
+For a capture directory the analyzer selects a file with timed GPU kernels per
+stage, preferring TP0 and the zero replica. When several native timestamped
+SGLang runs share a directory, it selects the latest run before comparing ranks.
+Explicit offline files accept a Chrome event array or an object containing
+`traceEvents`, in plain JSON or gzip. For a CPU-only file, including a mapping
+input, the CLI reports that it found no timed GPU compute kernels and renders
+the available tables. Live capture waits for GPU work because a CPU frontend
+export can finish before the worker export.
 
 Do not collapse a distributed run to rank0 when investigating rank skew or
 collective waits. Keep the original capture; a GPU-only or compact export is

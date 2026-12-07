@@ -233,7 +233,9 @@ def load_trace_json(path: Path) -> dict:
 
 
 @lru_cache(maxsize=256)
-def trace_kind(path: Path, signature: Tuple[int, int]) -> Optional[str]:
+def trace_kind(
+    path: Path, signature: Tuple[int, int], *, explicit_file: bool = False
+) -> Optional[str]:
     # A fixed profiler filename may be rewritten. Cache only the verdict for this
     # file version, never the (potentially multi-GB) decoded event list.
     try:
@@ -242,9 +244,11 @@ def trace_kind(path: Path, signature: Tuple[int, int]) -> Optional[str]:
             events = trace.get("traceEvents")
         else:
             events = trace
-        if not isinstance(events, list) or (not isinstance(trace, dict) and not events):
+        if not isinstance(events, list):
             return None
-        if not all(isinstance(event, dict) for event in events[:8]):
+        if not events and isinstance(trace, list) and not explicit_file:
+            return None
+        if not all(isinstance(event, dict) for event in events):
             return None
         has_kernel = any(
             isinstance(event, dict)
@@ -402,6 +406,10 @@ def detect_framework_from_text(text: object) -> Optional[str]:
 def detect_framework_from_server_args(server_args: Optional[dict]) -> Optional[str]:
     if not isinstance(server_args, dict) or not server_args:
         return None
+    for key in ("framework", "engine"):
+        declared = canonicalize_framework(server_args.get(key))
+        if declared != "auto":
+            return declared
     lowered_keys = {normalize_text(key).lower() for key in server_args}
     text = json.dumps(server_args, sort_keys=True)
     if any(token in text.lower() for token in ("tokenspeed", "token-speed")):
@@ -416,6 +424,10 @@ def detect_framework_from_server_args(server_args: Optional[dict]) -> Optional[s
         "enable_allreduce_fusion",
     }:
         return "tokenspeed"
+    # SGLang can use a TensorRT-LLM attention backend. Its scheduling
+    # configuration identifies the serving engine independently of that choice.
+    if {"model_path", "chunked_prefill_size", "schedule_policy"} <= lowered_keys:
+        return "sglang"
     text_hint = detect_framework_from_text(text)
     if text_hint:
         return text_hint
@@ -614,9 +626,13 @@ def discover_trace_targets(
     path: Path, all_traces: bool
 ) -> Tuple[List[Path], Optional[dict]]:
     if path.is_file():
-        if not all_traces and trace_kind(path, trace_signature(path)) != "gpu":
-            raise ValueError(
-                f"No timed GPU kernels in {path}. Select a worker GPU trace."
+        kind = trace_kind(path, trace_signature(path), explicit_file=True)
+        if kind is None:
+            raise ValueError(f"Invalid or incomplete Chrome trace in {path}.")
+        if kind != "gpu":
+            print(
+                f"No timed GPU compute kernels in the specified trace: {path}",
+                file=sys.stderr,
             )
         return [path], load_server_args(path)
 
@@ -627,7 +643,17 @@ def discover_trace_targets(
         for entry in path.glob("capture-*")
         if entry.is_dir() and re.fullmatch(r"capture-\d+", entry.name)
     ]
-    trace_dir = max(captures, key=lambda item: int(item.name[8:]), default=path)
+    if captures:
+        trace_dir = max(captures, key=lambda item: int(item.name[8:]))
+    else:
+        # Native SGLang runs can share this parent. Choose one run before
+        # looking at stages or TP ranks, including when a rank export is absent.
+        native_runs = (
+            entry
+            for entry in path.iterdir()
+            if re.fullmatch(r"\d{10}(?:\.\d+)?", entry.name) and entry.is_dir()
+        )
+        trace_dir = max(native_runs, key=lambda entry: float(entry.name), default=path)
     traces = discover_trace_files(trace_dir, recursive=True)
     if not traces:
         raise FileNotFoundError(f"No trace files found under {trace_dir}")

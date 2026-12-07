@@ -8,6 +8,7 @@ import json
 import math
 import statistics
 import time
+from http.client import HTTPException
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 from urllib import request
@@ -100,7 +101,7 @@ def get_json(url: str, timeout: float) -> Dict[str, Any]:
 
 def discover_openai_model(base_url: str, timeout: float) -> str:
     payload = get_json(base_url.rstrip("/") + "/v1/models", timeout=timeout)
-    data = payload.get("data")
+    data = payload.get("data") if isinstance(payload, dict) else None
     if not isinstance(data, list) or not data:
         raise RuntimeError(f"No models returned by {base_url.rstrip('/')}/v1/models")
     first = data[0]
@@ -164,14 +165,18 @@ def openai_request(
 def run_probe(args: argparse.Namespace) -> Dict[str, Any]:
     prompts = args.prompt or list(DEFAULT_PROMPTS)
     model = args.model
-    if args.framework in {"vllm", "trtllm", "tokenspeed"} and not model:
-        model = discover_openai_model(args.url, timeout=args.timeout)
 
     latencies: List[float] = []
     samples: List[Dict[str, Any]] = []
     errors: List[Dict[str, str]] = []
 
     for request_idx in range(args.requests):
+        if args.framework != "sglang" and not model:
+            try:
+                model = discover_openai_model(args.url, timeout=args.timeout)
+            except (HTTPException, OSError, ValueError, RuntimeError) as exc:
+                errors.append({"phase": "model_discovery", "error": repr(exc)})
+                break
         prompt = prompts[request_idx % len(prompts)]
         start = time.perf_counter()
         try:

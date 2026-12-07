@@ -355,6 +355,27 @@ class CompareBenchmarkResultsTest(unittest.TestCase):
         for row in rows[1:]:
             self.assertIn(row["candidate_id"], report)
 
+    def test_archived_tail_limits_use_the_matching_percentile(self) -> None:
+        for metric in ("ttft", "tpot", "e2e"):
+            with self.subTest(metric=metric):
+                key = f"p99_{metric}_ms"
+                base = {
+                    "framework": "vllm", "status": "ok",
+                    "sla": {"passed": True, f"max_{key}": 100},
+                }
+                exact = dict(base, candidate_id="at-limit",
+                             metrics={"output_token_throughput": 10, key: 100})
+                wrong = dict(base, candidate_id="past-limit",
+                             metrics={"output_token_throughput": 20, key: 101})
+                missing = dict(base, candidate_id="no-p99",
+                               metrics={"output_token_throughput": 30, f"p50_{metric}_ms": 1})
+                self.assertEqual(
+                    self.mod.best_by_framework_and_scenario([missing, wrong, exact]),
+                    [exact],
+                )
+                self.assertIn(f"violates max_{key}", self.mod._exclusion_reason(wrong))
+                self.assertIn(f"metrics.{key}", self.mod._exclusion_reason(missing))
+
     def test_cli_ties_and_evidence_are_stable_across_input_order(self) -> None:
         base = {
             "framework": "vllm", "status": "ok", "sla": {"passed": True},
@@ -380,7 +401,15 @@ class CompareBenchmarkResultsTest(unittest.TestCase):
             self.assertIn("| default | 1 | vllm | a |", outputs[0][0])
             self.assertIn("4.00 (mean)", outputs[0][0])
             with csvout.open() as table:
-                records = {row["candidate_id"]: row for row in csv.DictReader(table)}
+                reader = csv.DictReader(table)
+                legacy_columns = (
+                    "framework scenario candidate_id status sla_passed request_throughput "
+                    "output_token_throughput p50_ttft_ms p50_tpot_ms mean_ttft_ms mean_tpot_ms "
+                    "p99_ttft_ms p99_tpot_ms mean_accept_length pre_scheduler_ms "
+                    "prefix_cache_hit_rate gpu_count server_command failure_reason"
+                ).split()
+                self.assertEqual(reader.fieldnames[:len(legacy_columns)], legacy_columns)
+                records = {row["candidate_id"]: row for row in reader}
             self.assertEqual(records["a"]["ranking_exclusion"], "")
             self.assertEqual(records["a"]["pre_scheduler_ms"], "0")
             self.assertEqual(records["a"]["prefix_cache_hit_rate"], "0")

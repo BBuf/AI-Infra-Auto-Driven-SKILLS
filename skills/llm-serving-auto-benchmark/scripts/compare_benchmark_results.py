@@ -81,6 +81,9 @@ def _exclusion_reason(row: dict[str, Any]) -> str:
         ("max_p50_ttft_ms", "p50_ttft_ms"),
         ("max_p50_tpot_ms", "p50_tpot_ms"),
         ("max_p50_e2e_ms", "p50_e2e_ms"),
+        ("max_p99_ttft_ms", "p99_ttft_ms"),
+        ("max_p99_tpot_ms", "p99_tpot_ms"),
+        ("max_p99_e2e_ms", "p99_e2e_ms"),
         ("min_success_rate", "success_rate"),
     ):
         if threshold not in row["sla"]:
@@ -214,8 +217,6 @@ def write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
         "candidate_id",
         "status",
         "sla_passed",
-        "measurement_kind",
-        "ranking_exclusion",
         "request_throughput",
         "output_token_throughput",
         "p50_ttft_ms",
@@ -230,6 +231,8 @@ def write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
         "gpu_count",
         "server_command",
         "failure_reason",
+        "measurement_kind",
+        "ranking_exclusion",
     ]
     with path.open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fields)

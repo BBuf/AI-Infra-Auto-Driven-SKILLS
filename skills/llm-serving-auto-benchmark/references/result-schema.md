@@ -19,6 +19,9 @@ must agree.
 Do not use `max_ttft_ms` or `max_tpot_ms` without the `p50_` prefix; those names
 hide whether the target is a mean, median, or tail latency. Older cookbook configs
 used stricter p99 targets and have been migrated to the p50 names above.
+When replaying archived result rows, the comparator still checks
+`max_p99_ttft_ms`, `max_p99_tpot_ms` and `max_p99_e2e_ms` against their
+recorded p99 metrics. These tail limits retain their original percentile.
 
 The config-level SLA block lives under `benchmark.sla` (cookbook configs) or at
 the top level (example plan). Either location is acceptable, but the key names
@@ -194,8 +197,9 @@ least one measured ranking metric (throughput, TTFT or TPOT).
 
 Exact metric ties use the framework name and candidate ID in ascending order.
 For repeated rows with the same identifiers, the sorted-key JSON record
-breaks any remaining tie. The CSV preserves the reported `sla_passed` and
-records a separate `ranking_exclusion` reason when applicable.
+breaks any remaining tie. The CSV preserves the original column order and the
+reported `sla_passed` value. It appends `measurement_kind` and a separate
+`ranking_exclusion` reason when applicable.
 
 A mean used for ranking is labeled `(mean)` in the Markdown table.
 
