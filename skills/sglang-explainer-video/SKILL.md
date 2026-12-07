@@ -355,11 +355,11 @@ Then retranslate changed caption groups, re-subset fonts, re-assemble, and re-re
 **Re-voicing a finished video** (new voice, same frames) is one command per project:
 
 ```bash
-bash $SEV_SKILL/scripts/revoice.sh $P            # VOICE=zh-CN-XiaoxiaoNeural by default
+bash "$SEV_SKILL/scripts/revoice.sh" "$P"        # VOICE=zh-CN-XiaoxiaoNeural by default
 ```
 
 It runs these steps:
-1. Back up the old state once to `revoice_backup/`.
+1. Back up the old state once to `revoice_backup/`. The wrapper accepts a relative project directory and uses the runtime from `SGLANG_VIDEO_HOME` or the sourced `SEV_WS`. Invoke the wrapper from the skill installation whose helpers should run.
 2. Synthesize the new take, through the pronunciation layer.
 3. Restore the frames, then retime them.
 4. Run the pause check, captions, font subset, assemble, lint and check.
