@@ -10,6 +10,8 @@ model.
 
 ## Upstream Diagram Sources
 
+Maarten Grootendorst’s visual guides in the Google Gemma repository cover the four initial variants and the later unified 12B. The resolver links the original PNGs embedded in those guides. The 31B decoder illustration labels its attention pattern 4:1. The checkpoint has ten repetitions of five sliding layers and one global layer, as shown in the indexed four-size comparison. For unified 12B, the two comparison diagrams show how image patches and 40 ms audio frames enter the model. [Attention patterns](https://github.com/google-gemma/docs/blob/2b27d3d74ca5db8e2bb57a3dac3e395573c9d23e/docs/tutorials/visual-guides/gemma-4.md#L77-L85) · [31B config](https://huggingface.co/google/gemma-4-31B-it/blob/842da3794eaa0b77d5f08bae87a17459d91ff475/config.json) · [12B vision and audio](https://github.com/google-gemma/docs/blob/2b27d3d74ca5db8e2bb57a3dac3e395573c9d23e/docs/tutorials/visual-guides/gemma-4-12b.md#L124-L147).
+
 On December 8, both Qwen3-ASR figures were checked against the versioned report and the released implementation. The project's architecture overview reproduces Figure 2. Its left panel shows AuT encoder training, while the right panel shows the pretrained audio encoder feeding Qwen3 for recognition. Figure 3 shows the aligner's timestamp slots and prediction head. [Project overview](https://github.com/QwenLM/Qwen3-ASR/blob/7c6daf77a2421100f5fb066495372c00129d39ff/README.md#model-architecture) · [Recognition](https://arxiv.org/html/2601.21337v1#S2.F2) · [Alignment](https://arxiv.org/html/2601.21337v1#S3.F3)
 
 The 2026-12-07 audit checked the rendered diagrams, their media types and the model variants identified by the authors.
@@ -61,6 +63,6 @@ HF links retain immutable resolve revisions rather than expiring signed CDN URLs
 
 InfraTech `48e358a4b5119c24cf472adc64d0b4f86f894e99` retains its 17 images.
 DeepSeek V4.1, Hy4, GLM-5.3-Flash, Inkling, Step-3.7, dots3, MiniMax-M3,
-Ling3, Gemma4 and GigaChat3.5 remain unindexed: inspected public images were
+Ling3 and GigaChat3.5 remain unindexed: inspected public images were
 benchmarks/training figures or absent. A runtime family alias is not enough to
 reuse a nearby architecture image.

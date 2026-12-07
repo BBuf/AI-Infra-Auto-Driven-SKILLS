@@ -189,6 +189,14 @@ The draft config fixes the target layer indices used by the drafter. The
 links the launch recipe, [revision default](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/arg_groups/speculative_hook.py#L131-L141)
 and [pinned draft config](https://huggingface.co/RadixArk/Muse-Spark-Open-DFlash2/blob/46c90f412549c472941a68382d91a99e5e6372a0/config.json#L8-L24).
 
+Match Gemma 4 figures to checkpoint size. The 26B-A4B config routes eight
+of 128 experts, while E2B and E4B use per-layer embeddings. Unified 12B
+projects image and audio inputs through its own embedding paths. The
+31B decoder's 60-layer configuration repeats five sliding layers followed
+by one global layer. [26B-A4B config](https://huggingface.co/google/gemma-4-26B-A4B-it/blob/4d7ae4984b7db7de8f8457170b3f1a419ee76d52/config.json)
+· [31B layer sequence](https://huggingface.co/google/gemma-4-31B-it/blob/842da3794eaa0b77d5f08bae87a17459d91ff475/config.json)
+· [Variant diagrams](../skills/model-architecture-diagram/references/source-notes.md#upstream-diagram-sources).
+
 The architecture index selects each DeepSeek-OCR generation's own Figure 3.
 GLM-OCR Figure 2 includes the document pipeline and key information
 extraction. The Qwen3-Omni overview includes the Talker used by Instruct.

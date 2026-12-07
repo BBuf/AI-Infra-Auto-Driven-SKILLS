@@ -53,6 +53,7 @@ For a direct match, show the original image. Good direct matches include:
 - For Qwen-Image, name the release. The original figure shows the double-stream MMDiT, Layered shows RGBA layer decomposition, and 2.0 shows the Qwen3-VL conditioning path.
 - Qwen3.8-Flash-Next has an official diagram (also named `qwen4_exp` in runtime code). Plain Qwen3.8 2.4T remains `no_match`; these are different architectures.
 - MiMo V2.6, MiMo V2.5 Pro and GLM-5.2 have indexed originals. GLM-5.3 remains `no_match` because no direct diagram was verified.
+- For Gemma 4, include the size for the 26B-A4B MoE, E2B/E4B per-layer embeddings or 12B encoder-free audio and image paths. The bare family query shows the original four-size attention comparison.
 - Granite 4.0 H-Tiny links to IBM’s diagram of the 40-layer hybrid with 64 routed experts.
 - MiniCPM-V 4.5 shows image and video token compression. MiniCPM-o 4.5 shows the full-duplex speech and video pipeline. Include the V or o variant and version in the query.
 - LFM2 links to the dense and MoE language backbone. LFM2-VL links to the official vision and text data flow for the 450M and 1.6B release.

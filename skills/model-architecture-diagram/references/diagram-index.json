@@ -1,6 +1,7 @@
 {
   "version": "2026-12-08",
   "sources": [
+    {"name": "Gemma visual guides by Maarten Grootendorst", "repo": "https://github.com/google-gemma/docs", "audited_commit": "2b27d3d74ca5db8e2bb57a3dac3e395573c9d23e"},
     {"name": "Qwen3-ASR Technical Report", "repo": "https://arxiv.org/abs/2601.21337v1", "revision": "2601.21337v1"},
     {"name": "Phi-4-Reasoning-Vision Technical Report", "repo": "https://arxiv.org/abs/2603.03975v1", "revision": "2603.03975v1"},
     {"name": "Phi-4-Mini and Phi-4-Multimodal Technical Report", "repo": "https://arxiv.org/abs/2503.01743v1", "revision": "2503.01743v1"},
@@ -69,6 +70,107 @@
     }
   ],
   "diagrams": [
+    {
+      "id": "gemma-4-moe",
+      "title": "Gemma 4 26B-A4B shared and routed experts",
+      "aliases": [
+        "gemma-4-26B-A4B",
+        "gemma-4-26B-A4B-it",
+        "google/gemma-4-26B-A4B-it",
+        "google/gemma-4-26B-A4B"
+      ],
+      "exact_match": true,
+      "rank": 1,
+      "source": "Gemma visual guides by Maarten Grootendorst",
+      "path": "docs/tutorials/visual-guides/gemma-4.md#L261",
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/af9da40e-432c-481c-8d1d-3699896517f1_3660x3870.png"
+    },
+    {
+      "id": "gemma-4-ple",
+      "title": "Gemma 4 E2B and E4B per-layer embeddings",
+      "aliases": [
+        "gemma-4-E2B",
+        "gemma-4-E2B-it",
+        "google/gemma-4-E2B-it",
+        "google/gemma-4-E2B",
+        "gemma-4-E4B",
+        "gemma-4-E4B-it",
+        "google/gemma-4-E4B-it",
+        "google/gemma-4-E4B"
+      ],
+      "exact_match": true,
+      "rank": 1,
+      "source": "Gemma visual guides by Maarten Grootendorst",
+      "path": "docs/tutorials/visual-guides/gemma-4.md#L302",
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/2e78b43b-e615-4ba0-a3de-7361138b28e2_5560x8280.png"
+    },
+    {
+      "id": "gemma-4-pattern",
+      "title": "Gemma 4 local and global layers across four released sizes",
+      "aliases": [
+        "gemma-4-E2B",
+        "gemma-4-E2B-it",
+        "google/gemma-4-E2B-it",
+        "google/gemma-4-E2B",
+        "gemma-4-E4B",
+        "gemma-4-E4B-it",
+        "google/gemma-4-E4B-it",
+        "google/gemma-4-E4B",
+        "gemma-4-26B-A4B",
+        "gemma-4-26B-A4B-it",
+        "google/gemma-4-26B-A4B-it",
+        "google/gemma-4-26B-A4B",
+        "gemma-4-31B",
+        "gemma-4-31B-it",
+        "google/gemma-4-31B-it",
+        "google/gemma-4-31B",
+        "Gemma 4",
+        "Gemma4"
+      ],
+      "exact_match": true,
+      "rank": 2,
+      "source": "Gemma visual guides by Maarten Grootendorst",
+      "path": "docs/tutorials/visual-guides/gemma-4.md#L83",
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/3253caa8-0499-42c7-beaf-ff1e828d890e_3012x3510.png"
+    },
+    {
+      "id": "gemma-4-vision",
+      "title": "Gemma 4 12B and 31B vision input paths",
+      "aliases": [
+        "gemma-4-12B",
+        "gemma-4-12B-it",
+        "google/gemma-4-12B-it",
+        "google/gemma-4-12B",
+        "gemma-4-31B",
+        "gemma-4-31B-it",
+        "google/gemma-4-31B-it",
+        "google/gemma-4-31B"
+      ],
+      "exact_match": true,
+      "rank": 3,
+      "source": "Gemma visual guides by Maarten Grootendorst",
+      "path": "docs/tutorials/visual-guides/gemma-4-12b.md#L126",
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/c1acf330-a0f3-4e60-9ec1-892a918900c5_4656x4864.png"
+    },
+    {
+      "id": "gemma-4-audio",
+      "title": "Gemma 4 12B and E4B audio input paths",
+      "aliases": [
+        "gemma-4-12B",
+        "gemma-4-12B-it",
+        "google/gemma-4-12B-it",
+        "google/gemma-4-12B",
+        "gemma-4-E4B",
+        "gemma-4-E4B-it",
+        "google/gemma-4-E4B-it",
+        "google/gemma-4-E4B"
+      ],
+      "exact_match": true,
+      "rank": 4,
+      "source": "Gemma visual guides by Maarten Grootendorst",
+      "path": "docs/tutorials/visual-guides/gemma-4-12b.md#L147",
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/fba73d61-baca-4a32-9f48-6116b4bdbfa3_4656x4864.png"
+    },
     {
       "id": "qwen3-asr-aut",
       "title": "Qwen3-ASR audio encoder and language model",
