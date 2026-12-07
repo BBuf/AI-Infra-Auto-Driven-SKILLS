@@ -12,6 +12,8 @@ import argparse
 import itertools
 import re
 import shlex
+from collections.abc import Callable
+from functools import partial
 from pathlib import Path
 from typing import Any
 
@@ -219,15 +221,23 @@ def _candidate_dicts(
     base_flags: dict[str, Any],
     search_space: dict[str, Any],
     limit: int,
+    *,
+    command_for: Callable[[dict[str, Any]], str] | None = None,
 ) -> list[dict[str, Any]]:
-    candidates = [dict(base_flags)]
+    candidates = []
+    signatures = []
     keys = list(search_space)
     values = [_as_list(search_space[key]) for key in keys]
-    for combo in itertools.product(*values):
-        candidate = dict(base_flags)
-        candidate.update(dict(zip(keys, combo, strict=True)))
-        if candidate not in candidates:
-            candidates.append(candidate)
+    combinations = (
+        base_flags | dict(zip(keys, combo, strict=True))
+        for combo in itertools.product(*values)
+    )
+    for flags in itertools.chain([dict(base_flags)], combinations):
+        signature = command_for(flags) if command_for else flags
+        if signature in signatures:
+            continue
+        signatures.append(signature)
+        candidates.append(flags)
         if len(candidates) >= limit:
             break
     return candidates
@@ -360,16 +370,15 @@ def _validate_framework(
         if "backend" in search_space:
             errors.append("tensorrt_llm: backend must not appear in search_space")
 
-    candidates = _candidate_dicts(base_flags, search_space, max_candidates)
-    if not candidates:
-        errors.append(f"{framework}: no candidates generated")
     can_render = server_command_is_valid and isinstance(
         config.get("model", {}).get("name"), str
     )
     if can_render:
-        for candidate in candidates:
-            command = render_command(framework, config, candidate)
-            if not command:
+        render = partial(render_command, framework, config)
+        for candidate in _candidate_dicts(
+            base_flags, search_space, max_candidates, command_for=render
+        ):
+            if not render(candidate):
                 errors.append(f"{framework}: rendered an empty command")
 
     return errors
@@ -492,7 +501,17 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("paths", nargs="+", type=Path)
     parser.add_argument("--help-dir", type=Path)
-    parser.add_argument("--print-commands", action="store_true")
+    output = parser.add_mutually_exclusive_group()
+    output.add_argument(
+        "--print-commands",
+        action="store_true",
+        help="Print the baseline for each enabled framework",
+    )
+    output.add_argument(
+        "--print-candidates",
+        action="store_true",
+        help="Print every distinct candidate command in the bounded sweep",
+    )
     args = parser.parse_args()
 
     help_flags = load_help_flags(args.help_dir) if args.help_dir else None
@@ -505,20 +524,28 @@ def main() -> None:
                 print(f"{path}: {error}")
             continue
 
-        if args.print_commands:
+        if args.print_commands or args.print_candidates:
             config = load_yaml(path)
             limit = int(config["search"].get("max_candidates_per_framework", 1))
             for framework in FRAMEWORKS:
                 if not _enabled(config, framework):
                     continue
                 server = config["frameworks"][framework]
+                render = partial(render_command, framework, config)
                 candidates = _candidate_dicts(
                     server["base_server_flags"],
                     server["search_space"],
-                    limit,
+                    limit if args.print_candidates else 1,
+                    command_for=render,
                 )
-                print(f"# {path.name} {framework}")
-                print(render_command(framework, config, candidates[0]))
+                for index, candidate in enumerate(candidates, start=1):
+                    label = (
+                        f" candidate {index}/{len(candidates)}"
+                        if args.print_candidates
+                        else ""
+                    )
+                    print(f"# {path.name} {framework}{label}")
+                    print(render(candidate))
 
     if failed:
         raise SystemExit(1)

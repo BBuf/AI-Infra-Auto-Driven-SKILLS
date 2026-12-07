@@ -31,6 +31,11 @@ python skills/llm-serving-auto-benchmark/scripts/validate_cookbook_configs.py \
   skills/llm-serving-auto-benchmark/configs/cookbook-llm/*.yaml
 ```
 
+Add `--print-candidates` to preview the launch commands before allocating GPUs.
+Each enabled framework starts with its baseline, followed by distinct commands
+up to the recipe’s `search.max_candidates_per_framework` limit. To print just
+the baseline for each framework, use `--print-commands`.
+
 If you have captured target-environment `--help` files, add
 `--help-dir <artifact-help-dir>`. That check only loads configs, verifies the
 server flag names, and renders candidate commands; it does not launch model
