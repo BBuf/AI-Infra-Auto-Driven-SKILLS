@@ -424,6 +424,11 @@ Use the concrete producer and selector when diagnosing DSA/V4.1 traces:
   a remaining Q cast to a missing RoPE fusion. Removing a BF16/FP16 intermediate
   before FP8 conversion changes the numerical contract.
 
+vLLM's DeepSeek V4.1 ROCm expert post-load hook can run on a draft with no
+eligible expert layer while preserving the target's fused route. Interpret a
+missing amd_kernels import in the context of the target or draft's selected
+layers. [Expert loader history](../model-pr-optimization-history/vllm/deepseek-v41/README.en.md).
+
 ## Compiler and dependency dispatch
 
 - SGLang's CUDA package requires `flashinfer_python[cu13]==0.7.5.post1`. Its Dockerfile uses the same default for the cubin package and adds a matching JIT cache only when `INSTALL_FLASHINFER_JIT_CACHE=1` (default 0). Record the installed distributions when interpreting kernel availability. [Package](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/pyproject.toml#L41) and [Docker build](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/docker/Dockerfile#L301-L324).
