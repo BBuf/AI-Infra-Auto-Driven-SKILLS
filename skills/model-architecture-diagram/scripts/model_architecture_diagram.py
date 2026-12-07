@@ -10,6 +10,7 @@ import sys
 import unicodedata
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 SKILL_DIR = Path(__file__).resolve().parents[1]
 INDEX_PATH = SKILL_DIR / "references" / "diagram-index.json"
@@ -117,6 +118,36 @@ def alias_score(
 
 
 def find_existing(query: str, max_results: int) -> list[dict[str, Any]]:
+    query = query.strip()
+    if "://" in query:
+        try:
+            url = urlsplit(query)
+        except ValueError:
+            return []
+        if url.scheme not in {"http", "https"} or url.netloc.lower() not in {
+            "huggingface.co",
+            "hf.co",
+        }:
+            return []
+        # URL paths identify a repository exactly. Ignore filenames and query
+        # strings, which can legitimately mention a different model.
+        match = re.fullmatch(
+            r"/([\w.-]+/[\w.-]+)(?:/tree/[^/]+(?:/.*)?|/(?:blob|resolve)/[^/]+/.+)?/?",
+            url.path,
+            flags=re.ASCII,
+        )
+        if not match:
+            return []
+        repo_id = match[1].casefold()
+        entries = (
+            entry
+            for entry in load_index()["diagrams"]
+            if any(alias.casefold() == repo_id for alias in entry.get("aliases", []))
+        )
+        return sorted(entries, key=lambda entry: int(entry.get("rank", 100)))[
+            :max_results
+        ]
+
     # Chinese requests often append the diagram label directly to the model ID.
     query = re.sub(
         r"(?:的\s*)?(?:模型)?(?:架构图|结构图)$", "", normalize(query)
@@ -191,7 +222,11 @@ def list_known(index: dict[str, Any]) -> str:
 
 def main(argv: list[str]) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("model", nargs="?", help="Model name or Hugging Face model id")
+    parser.add_argument(
+        "model",
+        nargs="?",
+        help="Model name, Hugging Face model ID or model repository URL",
+    )
     parser.add_argument("--format", choices=("markdown", "json"), default="markdown")
     parser.add_argument("--max-existing", type=int, default=4)
     parser.add_argument("--list-known", action="store_true")

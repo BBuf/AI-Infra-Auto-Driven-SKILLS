@@ -9,7 +9,7 @@ description: Return public original model architecture diagrams for user-specifi
 
 Return only public original diagrams indexed by this skill.
 
-1. Run the bundled resolver:
+1. Run the bundled resolver with a model name, model ID, or Hugging Face model URL. Model pages and links to files or revision trees resolve using the indexed owner and checkpoint name.
 
 ```bash
 python3 skills/model-architecture-diagram/scripts/model_architecture_diagram.py "<model name>"

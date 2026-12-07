@@ -185,3 +185,26 @@ def test_gemma_4_diagrams_follow_each_checkpoint_modality_and_decoder():
     assert diagrams("Gemma-4-E2B") == {"pattern", "ple"}
     assert diagrams("google/gemma-4-26B-A4B-it") == {"pattern", "moe"}
     assert diagrams("Gemma-4-9B") == set()
+
+
+def test_hub_model_urls_resolve_only_the_indexed_repository():
+    query = "https://huggingface.co/microsoft/Phi-4-reasoning-vision-15B?library=transformers"
+    output = json.loads(run_script(query, "--format", "json").stdout)
+    assert output["query"] == query
+    assert output["diagrams"][0]["title"] == "Phi-4-Reasoning-Vision-15B image and text fusion"
+    for model, path in (
+        ("google/gemma-4-12B-it", "/tree/main"),
+        ("Qwen/Qwen3-ASR-1.7B", "/resolve/main/config.json?download=true"),
+        ("Qwen/Qwen3-ForcedAligner-0.6B", "/blob/v1/README.md#architecture"),
+    ):
+        assert MODULE.find_existing("https://hf.co/" + model + path, 4) == MODULE.find_existing(model, 4)
+    for url in (
+        "https://huggingface.co/datasets/moonshotai/Kimi-K3",
+        "https://huggingface.co/spaces/moonshotai/Kimi-K3",
+        "https://huggingface.co/other/Kimi-K3",
+        "https://huggingface.co/moonshotai/Kimi-K3-GGUF",
+        "https://huggingface.co/other/repo/blob/main/moonshotai/Kimi-K3",
+        "https://github.com/moonshotai/Kimi-K3",
+        "https://huggingface.co@elsewhere.example/moonshotai/Kimi-K3",
+    ):
+        assert MODULE.find_existing(url, 4) == []
