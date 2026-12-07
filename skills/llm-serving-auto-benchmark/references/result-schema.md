@@ -51,6 +51,7 @@ values; this schema is not tied to H100.
   "workload": {
     "kind": "custom",
     "scenario": "chat",
+    "streaming": true,
     "dataset_path": "/bench/workload.autobench.jsonl",
     "input_len": 2048,
     "output_len": 512,
@@ -156,6 +157,72 @@ Optional blocks:
 - `normalization`: explicit fairness checks for same model, tokenizer, endpoint,
   and GPU count.
 
+## Import a raw serving-client result
+
+Use `scripts/normalize_serving_result.py` for generation results written by
+`python -m sglang.benchmark.serving` or `vllm bench serve`. The client can
+target any compatible server. Start with a JSON metadata file for the actual
+candidate. Include its identity, workload, hardware, commands, measurement
+kind, status and reported SLA decision. Leave the `metrics` block out.
+A minimal example for a common client targeting a vLLM server is:
+
+```json
+{
+  "framework": "vllm", "candidate_id": "tp1", "status": "ok",
+  "measurement_kind": "timing",
+  "workload": {"scenario": "chat-c4", "streaming": true},
+  "sla": {"passed": true, "max_p50_tpot_ms": 80, "min_success_rate": 0.99}
+}
+```
+
+```bash
+python skills/llm-serving-auto-benchmark/scripts/normalize_serving_result.py \
+  --client sglang --raw run/bench.jsonl --metadata run/candidate.json \
+  >> candidates.jsonl
+python skills/llm-serving-auto-benchmark/scripts/compare_benchmark_results.py \
+  --input candidates.jsonl --output summary.md --csv candidates.csv
+```
+
+For an appended raw file select one run with `--record N` (one-based).
+The row records the client, original path and record number. Group equivalent
+load points under the same scenario name in the metadata. Use distinct names
+for different offered rates, concurrency limits or workload shapes.
+
+| Normalized measure | SGLang source | vLLM source |
+| --- | --- | --- |
+| Completed requests/s | `request_throughput` | `request_throughput` |
+| Output tokens/s across the run | `output_throughput` | `output_throughput` |
+| Input + output tokens/s | `total_throughput` | `total_token_throughput` |
+| P50 TTFT and TPOT in milliseconds | `median_ttft_ms`, `median_tpot_ms` | Same |
+| Whole-request P50 in milliseconds | `median_e2e_latency_ms` | `median_e2el_ms` |
+| Success fraction | `completed / len(output_lens)` with details | `completed / (completed + failed)` |
+
+The importer maps mean and p99 from the corresponding millisecond fields.
+ITL measures individual token or chunk intervals. TPOT measures decode time
+per output token within each request after its first token. Both clients
+serialize a zero TPOT summary for an empty sample. The importer omits TPOT
+when detailed lengths contain no multi-token request. For summary-only
+results it omits an ambiguous zero unless total output tokens exceed completed
+requests. Set `workload.streaming` from the actual run. Non-streaming runs
+can supply whole-request timing and throughput. Peak tokens/s, goodput under
+per-request SLOs, queue-inclusive E2E, and probe measurements each have their
+own scope and stay in the raw artifact.
+
+For SGLang, `--output-details` retains the actual request count in
+`output_lens`. For a summary without counts, pass `--attempted-requests N`
+only if the client log gives the measured denominator. The importer checks
+available counts for agreement and leaves success rate absent when the
+denominator is unknown. Configured prompt counts can differ from requests
+actually sent. Zero completed requests produce a failed row. vLLM only writes
+the requested latency metrics. Include `e2el` in `--percentile-metrics` when
+checking an E2E SLA.
+
+Source paths checked on 2026-12-07:
+[SGLang metrics](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/python/sglang/benchmark/serving.py#L1158-L1313),
+[SGLang JSONL export](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/python/sglang/benchmark/serving.py#L1879-L1987),
+[vLLM metrics](https://github.com/vllm-project/vllm/blob/4064369ebcca527d8a38bffc38090d50cd81561b/vllm/benchmarks/serve.py#L660-L841)
+and [vLLM result fields](https://github.com/vllm-project/vllm/blob/4064369ebcca527d8a38bffc38090d50cd81561b/vllm/benchmarks/serve.py#L1392-L1525).
+
 ## Status Values
 
 - `ok`: benchmark finished and metrics are trustworthy
@@ -198,8 +265,10 @@ least one measured ranking metric (throughput, TTFT or TPOT).
 Exact metric ties use the framework name and candidate ID in ascending order.
 For repeated rows with the same identifiers, the sorted-key JSON record
 breaks any remaining tie. The CSV preserves the original column order and the
-reported `sla_passed` value. It appends `measurement_kind` and a separate
-`ranking_exclusion` reason when applicable.
+reported `sla_passed` value. Additional columns record the measurement kind,
+ranking exclusion, success fraction and counts, total throughput and E2E
+percentiles. A recorded zero success fraction excludes the run even when its
+SLA omitted a success threshold.
 
 A mean used for ranking is labeled `(mean)` in the Markdown table.
 

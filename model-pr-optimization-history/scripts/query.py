@@ -37,6 +37,15 @@ CHECKPOINT_ALIASES = {
     "paddleocrvl": "paddleocr-vl",
     "mistrallarge4": "mistral-large-4",
     "nemotronshortcut": "nemotron-shortcut",
+    "nemotron35decision": "nemotron-decision",
+    "nemotrondecision": "nemotron-decision",
+    "nemotron3super": "nemotron-super",
+    "nemotronh": "nemotron-super",
+    "step35flash": "step35",
+    "step37flash": "step37",
+    "bailingmoev3": "ling3",
+    "inclusionailing30": "ling3",
+    "inclusionailing31": "ling3",
 }
 
 
@@ -57,35 +66,42 @@ def _tokenize(value: str) -> list[str]:
     return list(dict.fromkeys(tokens))
 
 
-def _preferred_model_slug(query: str) -> str | None:
+def _preferred_model_slugs(query: str) -> tuple[str, ...]:
     normalized = query.lower().replace("_", "-")
-    if "qwen3.8-flash-next" in normalized or "qwen4-exp" in normalized:
-        return "qwen4-exp"
-    if re.search(r"deepseek-v4\.1|dsv4\.1|deepseek-v41|dsv41", normalized):
-        return "deepseek-v41"
-    if re.search(r"(?:^|[/\-\s])(?:hy4|hunyuan-v4|hy-v4)", normalized):
-        return "hunyuan4"
-    if "glm-5" in normalized or "glm5" in normalized:
-        return "glm5-glm51"
-    if "qwen3.5" in normalized or "qwen3-5" in normalized or "qwen35" in normalized:
-        return "qwen35"
-    if "qwen3-next" in normalized:
-        return "qwen3-next"
-    if "qwen3-coder" in normalized:
-        return "qwen3-coder"
-    if "qwen3-vl" in normalized or "qwen-vl" in normalized or "qwen3-omni" in normalized:
-        return "qwen-vlm-omni-asr"
-    if "qwen3.6" in normalized:
-        return "qwen36"
-    if "qwen3.8-27b" in normalized:
-        return "qwen35"
     compact = re.sub(r"[^a-z0-9]+", "", normalized)
+    # Published checkpoint names can have distinct implementation and recipe histories.
+    if "qwen38flashnext" in compact:
+        return ("qwen4-exp", "qwen38")
+    if "qwen3827b" in compact:
+        return ("qwen35", "qwen38")
+    if "qwen3627b" in compact or "qwen3635ba3b" in compact:
+        return ("qwen36", "qwen35")
+    if "qwen4exp" in compact:
+        return ("qwen4-exp",)
+    if re.search(r"qwen3[.-]?8\b", normalized):
+        return ("qwen38",)
+    if re.search(r"deepseek-v4\.1|dsv4\.1|deepseek-v41|dsv41", normalized):
+        return ("deepseek-v41",)
+    if re.search(r"(?:^|[/\-\s])(?:hy4|hunyuan-v4|hy-v4)", normalized):
+        return ("hunyuan4",)
+    if "glm-5" in normalized or "glm5" in normalized:
+        return ("glm5-glm51",)
+    if "qwen3.5" in normalized or "qwen3-5" in normalized or "qwen35" in normalized:
+        return ("qwen35",)
+    if "qwen3-next" in normalized:
+        return ("qwen3-next",)
+    if "qwen3-coder" in normalized:
+        return ("qwen3-coder",)
+    if "qwen3-vl" in normalized or "qwen-vl" in normalized or "qwen3-omni" in normalized:
+        return ("qwen-vlm-omni-asr",)
+    if re.search(r"qwen3[.-]?6\b", normalized):
+        return ("qwen36",)
     for alias, slug in CHECKPOINT_ALIASES.items():
         if alias in compact:
-            return slug
+            return (slug,)
     if re.search(r"(?:^|[/\-\s])qwen3-\d", normalized):
-        return "qwen3-core"
-    return None
+        return ("qwen3-core",)
+    return ()
 
 
 def _frameworks(selected: str | None) -> list[str]:
@@ -102,10 +118,9 @@ def _model_dirs(framework: str, selected: str | None) -> list[Path]:
         target = root / _slugify(selected)
         if target.is_dir():
             return [target]
-        preferred = _preferred_model_slug(selected)
+        preferred = _preferred_model_slugs(selected)
         if preferred:
-            target = root / preferred
-            return [target] if target.is_dir() else []
+            return [root / slug for slug in preferred if (root / slug).is_dir()]
         tokens = _tokenize(selected)
         return [
             path
@@ -147,11 +162,11 @@ def _print_paths(docs: list[Doc]) -> None:
         print(doc.path.relative_to(ROOT))
 
 
-def _score(doc: Doc, terms: list[str], preferred_model: str | None = None) -> int:
+def _score(doc: Doc, terms: list[str], preferred_models: tuple[str, ...] = ()) -> int:
     haystack = f"{doc.framework} {doc.model} {doc.path.name}\n{doc.text}".lower()
     model_slug = doc.model.lower()
     score = 0
-    if preferred_model and model_slug == preferred_model:
+    if model_slug in preferred_models:
         score += 100000
     for term in terms:
         slug_term = _slugify(term)
@@ -194,13 +209,16 @@ def _search(docs: list[Doc], query: str, limit: int, paths_only: bool = False) -
             print(doc.path.relative_to(ROOT))
         return
 
-    preferred_model = _preferred_model_slug(query)
+    preferred = _preferred_model_slugs(query)
+    priority = {slug: rank for rank, slug in enumerate(preferred)}
     scored = [
         (score, doc)
         for doc in docs
-        if (score := _score(doc, terms, preferred_model)) > 0
+        if (score := _score(doc, terms, preferred)) > 0
     ]
-    scored.sort(key=lambda item: (item[1].model != preferred_model, -item[0], str(item[1].path)))
+    scored.sort(key=lambda item: (
+        priority.get(item[1].model, len(preferred)), -item[0], str(item[1].path)
+    ))
 
     for score, doc in scored[:limit]:
         if paths_only:
@@ -237,11 +255,11 @@ def main() -> int:
 
     query = " ".join(args.query).strip()
     selected = args.model
-    if args.paths_only and not selected and query:
-        selected = _preferred_model_slug(query)
+    if not selected and (args.paths_only or len(query.split()) == 1) and _preferred_model_slugs(query):
+        selected = query
     docs = _docs(args.framework, selected, args.lang)
     if args.paths_only and (not query or selected and not args.model):
-        _print_paths(docs)
+        _print_paths(docs[:args.limit] if query else docs)
         return 0
 
     if not query and args.model:

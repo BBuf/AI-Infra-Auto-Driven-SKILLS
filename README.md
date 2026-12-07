@@ -9,8 +9,8 @@ and article explainer videos.**
 
 [![GitHub stars](https://img.shields.io/github/stars/BBuf/AI-Infra-Auto-Driven-SKILLS?style=social)](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/BBuf/AI-Infra-Auto-Driven-SKILLS?style=flat-square)](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/commits/main)
-[![Skills](https://img.shields.io/badge/skills-10-2f80ed?style=flat-square)](#skills)
-[![PR histories](https://img.shields.io/badge/pr_histories-118-2ea44f?style=flat-square)](#model-pr-history)
+[![Skills](https://img.shields.io/badge/skills-11-2f80ed?style=flat-square)](#skills)
+[![PR histories](https://img.shields.io/badge/pr_histories-166-2ea44f?style=flat-square)](#model-pr-history)
 [![KDA-Pilot](https://img.shields.io/badge/sibling-KDA--Pilot-ff7b72?style=flat-square)](https://github.com/BBuf/KDA-Pilot)
 
 </div>
@@ -42,12 +42,13 @@ Previous releases: [v0.1.5](release-notes/v0.1.5.md), [v0.1.0](release-notes/v0.
 | [`sglang-prod-incident-triage`](skills/sglang-prod-incident-triage/) | Turn queue growth, timeouts, wrong outputs, crashes, or stalls into a replay and the next debug step. |
 | [`model-architecture-diagram`](skills/model-architecture-diagram/) | Return original public architecture diagrams for popular LLM, VLM, MoE, OCR, and diffusion families. |
 | [`sglang-explainer-video`](skills/sglang-explainer-video/) | Turn an SGLang PR number or a technical article into a Chinese explainer video that fully explains its algorithms and code (length follows the material), with edge-tts narration, word-synced bilingual captions, a cover designed for each video, and ending links to the source and the cookbook, rendered with HyperFrames. |
+| [`model-pr-history-knowledge`](model-pr-optimization-history/) | Look up a checkpoint's implementation history and read the reviewed upstream changes before planning an optimization. |
 
 ## Model PR History
 
 [`model-pr-optimization-history/`](model-pr-optimization-history/) is one
 queryable knowledge base (installed as `model-pr-history-knowledge`) with
-165 bilingual dossiers across [SGLang](model-pr-optimization-history/sglang/) (60),
+166 bilingual dossiers across [SGLang](model-pr-optimization-history/sglang/) (61),
 [vLLM](model-pr-optimization-history/vllm/) (62), [TensorRT-LLM](model-pr-optimization-history/tensorrt_llm/) (24)
 and [TokenSpeed](model-pr-optimization-history/tokenspeed/) (19). Each timeline names its checked commit,
 matched implementation paths and PRs. New generated entries are explicitly marked as

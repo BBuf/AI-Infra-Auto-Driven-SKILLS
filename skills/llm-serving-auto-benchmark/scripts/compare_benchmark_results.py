@@ -77,6 +77,13 @@ def _exclusion_reason(row: dict[str, Any]) -> str:
         if _get(row, path) is not None and not _bool(row, path):
             return f"{path} did not pass"
 
+    if _get(row, "metrics.success_rate") is not None:
+        success_rate = _number(_get(row, "metrics.success_rate"))
+        if success_rate is None or success_rate > 1:
+            return "Missing or invalid measurement: metrics.success_rate"
+        if success_rate == 0:
+            return "No successful requests"
+
     for threshold, metric in (
         ("max_p50_ttft_ms", "p50_ttft_ms"),
         ("max_p50_tpot_ms", "p50_tpot_ms"),
@@ -170,6 +177,8 @@ def _artifact_summary(row: dict[str, Any]) -> str:
     for key in ("raw_result", "server_log", "benchmark_log", "summary"):
         value = artifacts.get(key)
         if value:
+            if key == "raw_result" and "raw_result_record" in artifacts:
+                value = f"{value} (record {artifacts['raw_result_record']})"
             parts.append(f"{key}: {value}")
     return "<br>".join(parts)
 
@@ -211,6 +220,14 @@ def best_by_framework_and_scenario(rows: list[dict[str, Any]]) -> list[dict[str,
 
 
 def write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
+    evidence_fields = (
+        "success_rate",
+        "completed_requests",
+        "attempted_requests",
+        "total_token_throughput",
+        "p50_e2e_ms",
+        "p99_e2e_ms",
+    )
     fields = [
         "framework",
         "scenario",
@@ -233,6 +250,7 @@ def write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
         "failure_reason",
         "measurement_kind",
         "ranking_exclusion",
+        *evidence_fields,
     ]
     with path.open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fields)
@@ -275,6 +293,7 @@ def write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
                     "gpu_count": _get(row, "hardware.gpu_count", ""),
                     "server_command": _server_command(row),
                     "failure_reason": _get(row, "failure_reason", ""),
+                    **{key: _get(row, f"metrics.{key}", "") for key in evidence_fields},
                 }
             )
 
@@ -297,6 +316,7 @@ def _append_best_commands_by_framework(
         )
         rows = [row for row in scenario_winners if _get(row, "framework") == framework]
         for row in sorted(rows, key=_scenario):
+            success_rate = _get(row, "metrics.success_rate")
             lines.append(
                 "| {scenario} | {candidate} | {status} | {sla} | {rps} | {otps} | {ttps} | {ttft} | {tpot} | {success} | {accept} | {sched} | {cache} | {gpus} | {command} | {artifacts} |".format(
                     scenario=_cell(_scenario(row)),
@@ -308,7 +328,7 @@ def _append_best_commands_by_framework(
                     ttps=_cell(_get(row, "metrics.total_token_throughput")),
                     ttft=_cell(_latency_label(row, "ttft")),
                     tpot=_cell(_latency_label(row, "tpot")),
-                    success=_cell(_get(row, "metrics.success_rate")),
+                    success=_cell("" if success_rate is None else str(success_rate)),
                     accept=_cell(
                         _optional_metric(
                             row,

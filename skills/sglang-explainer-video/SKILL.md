@@ -288,9 +288,11 @@ a warning at a time when one frame is alone on screen.
 
 ```bash
 (cd $P && hf render --skill=pr-to-video --quality high --output renders/video.mp4)
+$SEV_PY -I "$SEV_SKILL/scripts/publish_check.py" --video "$P/renders/video.mp4"
 bash $SEV_SKILL/scripts/qa_sheet.sh $P/renders/video.mp4 $P/qa 2.5
 ```
 
+Listen to the rendered MP4 alongside the picture to check narration and cue timing.
 Read **every** sheet of the rendered MP4 (not Studio snapshots): 乱码, wrong characters, untranslated or
 mistranslated terms, captions out of sync, content under the caption band, stray status lines. Fix, re-render,
 re-check. Before delivering, make sure this video's pronunciation fixes are in the skill (§4 "Keep the

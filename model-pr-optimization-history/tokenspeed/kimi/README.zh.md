@@ -1,5 +1,9 @@
 # TokenSpeed Kimi K2/K2.5/K3/Linear/VL 模型 PR 优化历史
 
+## 2026-12-07 K3.1 解码与图捕获
+
+排查 K3.1 的 FP8 query 舍入时，应查看 `glm5.py` 共享的 DSA mixin。排查释放显存后的图重放时，还需检查捕获用的 adapter；K3.1 的 padded-prefill 测试关闭了显存托管。[解码投影](https://github.com/lightseekorg/tokenspeed/pull/4314) · [图显存管理](https://github.com/lightseekorg/tokenspeed/pull/3826)
+
 ## 2026-08-23 源码 head 刷新
 
 已复核 TokenSpeed 上游 main：
@@ -113,10 +117,10 @@ collective-size hang、Kimi incremental DFlash capture，以及 Kimi-K2.7 EAGLE3
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [43493ad44cd7](https://github.com/lightseekorg/tokenspeed/commit/43493ad44cd7ae7246d04e2bff9548f9c23250df)（2026-12-07）
-- git 追溯 PR 数: 166
-- 原文档显式引用补充 PR 数: 30
-- 当前文档总 PR 数: 196
+- Git 时间线核对至 [e6bbb65f5755](https://github.com/lightseekorg/tokenspeed/commit/e6bbb65f57557b0b456a68c3ff83b449392a1997)（2026-12-07）
+- git 追溯 PR 数: 167
+- 原文档显式引用补充 PR 数: 31
+- 当前文档总 PR 数: 198
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -320,6 +324,8 @@ collective-size hang、Kimi incremental DFlash capture，以及 Kimi-K2.7 EAGLE3
 | 2026-12-05 | [#4235](https://github.com/lightseekorg/tokenspeed/pull/4235) | merged | perf(kimi-k3): prefill junctions keep the residual row-owned in one launch | `python/tokenspeed/runtime/models/kimi_k3_comm.py`, `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_sharded_residual.py` |
 | 2026-12-06 | [#4286](https://github.com/lightseekorg/tokenspeed/pull/4286) | merged | fix(kimi-k3): keep row-owned residuals off EP MoE layers | `python/tokenspeed/runtime/models/kimi_k3_comm.py`, `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_sharded_residual.py` |
 | 2026-12-06 | [#4258](https://github.com/lightseekorg/tokenspeed/pull/4258) | merged | perf(kimi-k3): one AttnRes junction for the block-write layers too | `python/tokenspeed/runtime/models/kimi_k3_comm.py`, `test/runtime/test_kimi_k3_attn_res.py`, `test/runtime/test_kimi_k3_comm_arming.py` |
+| 2026-12-07 | [#4314](https://github.com/lightseekorg/tokenspeed/pull/4314) | merged | fix(attention): use direct FP8 query projection in K3.1 decode | `test/runtime/test_kimi_k31.py`, `python/tokenspeed/runtime/models/glm5.py` |
+| 2026-12-07 | [#3826](https://github.com/lightseekorg/tokenspeed/pull/3826) | merged | fix(runtime): manage breakable graph storage across memory release | `python/tokenspeed/runtime/layers/attention/backends/state/prefill_capacity.py`, `python/tokenspeed/runtime/execution/model_executor.py`, `test/runtime/execution/prefill_graph_memory.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -7249,6 +7255,34 @@ diff -- test/runtime/test_kimi_k3_comm_arming.py
   - runtime: `python/tokenspeed/runtime/models/kimi_k3_comm.py` modified +15/-2
   - tests: `test/runtime/test_kimi_k3_attn_res.py` modified +62/-0; `test/runtime/test_kimi_k3_comm_arming.py` modified +50/-8
 - 验证与风险: 选中的变更文件包含测试 `test/runtime/test_kimi_k3_attn_res.py`, `test/runtime/test_kimi_k3_comm_arming.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #4314 - fix(attention): use direct FP8 query projection in K3.1 decode
+
+- 状态/时间: merged / 2026-12-07T09:04:55Z
+- 已逐行审阅完整 diff，共 165 行，+120/−4；涉及 `docs/design/attention-prologue.md`、`runtime/models/glm5.py` 和 `test/runtime/test_kimi_k31.py`。[TokenSpeed PR #4314](https://github.com/lightseekorg/tokenspeed/pull/4314)
+
+`KimiK31SparseMLAAttention` 继承 `glm5.py` 的 DSA mixin。在全是本地 decode 行时，MXFP4 index-K 打包路径可合并 NoPE query 尾部和 latent KV 写入。旧路径中 FP8 query 前缀可能经历一次 BF16 中间舍入。现在使用 FP8 latent cache 且未显式指定 absorption plan 时，`_index_launch_prologue` 用转置后的 absorption 权重选择兼容的投影内核。选中后 GEMM 直接产生 FP8 前缀，融合的 index 写入只补 query 尾部。形状或内核不匹配时沿用原有 absorption 路径。[Kimi 调用方](https://github.com/lightseekorg/tokenspeed/blob/e6bbb65f57557b0b456a68c3ff83b449392a1997/python/tokenspeed/runtime/models/kimi_k31.py#L361) · [Decode 分支](https://github.com/lightseekorg/tokenspeed/blob/e6bbb65f57557b0b456a68c3ff83b449392a1997/python/tokenspeed/runtime/models/glm5.py#L2029-L2057)
+
+```python
+nope_source, rope_out = None, query[..., rank:]
+```
+
+Blackwell 测试构造点积 `1.0625 + 2**-10`，直接转 FP8 得到 1.125，先转 BF16 再转 FP8 得到 1.0。在 5 或 20 个 token、12 或 96 个 head 的组合上重放 CUDA Graph，逐项检查 512 维前缀、64 维未旋转尾部、latent KV 的字节、index-key 缓存和打包的 index query。覆盖范围是 K3.1 fixture 中的这条内核调用路径。[回归测试](https://github.com/lightseekorg/tokenspeed/blob/e6bbb65f57557b0b456a68c3ff83b449392a1997/test/runtime/test_kimi_k31.py#L2552-L2647)
+
+### PR #3826 - fix(runtime): manage breakable graph storage across memory release
+
+- 状态/时间: merged / 2026-12-07T10:12:17Z
+- 已逐行审阅 40 个变更文件的完整 diff，共 2,609 行，+1,313/−168。[TokenSpeed PR #3826](https://github.com/lightseekorg/tokenspeed/pull/3826)
+
+副本释放显存后，分段捕获的 prefill 图和 drafter 图可能仍持有普通 CUDA allocator 的内存段。`BreakableCapture` 现在要求调用方显式传入 executor 的分配器适配层。每个 segment 在可丢弃的 `cuda_graph` 区域中捕获；段间交接、静态输入、输出和循环状态的容量元数据放在有 CPU 备份的命名区域，以便恢复原地址和内容。host 在释放指定区域后清理 eager allocator 空闲缓存。主要变更在 `breakable_cuda_graph.py`、`prefill_graph.py`、`torch_memory_saver_adapter.py`、`prefill_capacity.py`、drafter 的捕获调用方和 `rust_host.py`。[固定版本的分段捕获](https://github.com/lightseekorg/tokenspeed/blob/e6bbb65f57557b0b456a68c3ff83b449392a1997/python/tokenspeed/runtime/execution/breakable_cuda_graph.py#L315-L339)
+
+```python
+self._graph_context = self.memory_saver_adapter.capture_segment(
+    graph, pool=self.pool, stream=self._stream, tag="cuda_graph"
+)
+```
+
+K3.1 的 padded-prefill 和分布式 DCP indexer 测试均传入 `TorchMemorySaverAdapter.create(False, device="cuda")`，走普通捕获路径。验证显存释放与恢复要看单独的六组 `test_breakable_graph_storage_growth_survives_memory_release` 用例：启用 adapter，并使用小型 fixture 检查三轮释放恢复后的普通分配器字节数、持久张量地址和重放输出。作者报告这些生命周期用例在 H200、Torch 2.9 上验证；未给出完整 K3.1 checkpoint 运行结果。[K3.1 fixture](https://github.com/lightseekorg/tokenspeed/blob/e6bbb65f57557b0b456a68c3ff83b449392a1997/test/runtime/test_kimi_k31.py#L4022-L4032)
 
 ## 补漏结论
 

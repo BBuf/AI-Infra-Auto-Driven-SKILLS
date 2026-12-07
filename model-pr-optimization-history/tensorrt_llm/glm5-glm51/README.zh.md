@@ -84,14 +84,14 @@
 | `tensorrt_llm/_torch/modeling_v2/models/glm5_next/glm_5_3_flash_nvfp4__sm_10x__tp4/csrc/gemm.cpp` | [#21019](https://github.com/NVIDIA/TensorRT-LLM/pull/21019) |
 | `tensorrt_llm/_torch/modeling_v2/models/glm5_next/glm_5_3_flash_nvfp4__sm_10x__tp4/csrc/gemm.h` | [#21019](https://github.com/NVIDIA/TensorRT-LLM/pull/21019) |
 | `tensorrt_llm/_torch/modeling_v2/models/glm5_next/glm_5_3_flash_nvfp4__sm_10x__tp4/csrc/kernels/allreduce.cu` | [#21019](https://github.com/NVIDIA/TensorRT-LLM/pull/21019) |
-| ... | 881 more files omitted from table; all were used for git tracing. |
+| ... | 882 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d)（2026-12-07）
-- git 追溯 PR 数: 38
+- Git 时间线核对至 [ac7dba0aa5d9](https://github.com/NVIDIA/TensorRT-LLM/commit/ac7dba0aa5d926856e19a5d4416b4c116486420f)（2026-12-07）
+- git 追溯 PR 数: 39
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 38
+- 当前文档总 PR 数: 39
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -137,6 +137,7 @@
 | 2026-11-29 | [#21845](https://github.com/NVIDIA/TensorRT-LLM/pull/21845) | merged | [None][fix] Fix TMEM release ordering and cluster-scope mailbox waits in GLM-5.2 SM107 low-M split-K GEMMs | `tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__low_latency/gemm/test_modeling_v2_cute_dsl_low_m_splitk_sync.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__low_latency/ops/gemm/_low_m_splitk.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__low_latency/ops/gemm/_low_m_splitk_fused.py` |
 | 2026-11-30 | [#21846](https://github.com/NVIDIA/TensorRT-LLM/pull/21846) | merged | [None][fix] Fix TMEM release ordering and cluster-scope mailbox waits in GLM-5.2 TEP4 kernels | `tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/gemm/test_modeling_v2_cute_dsl_tgv_gemm_sync.py`, `tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/ops/moe/test_modeling_v2_cute_dsl_moe_prefill_gg1_sync.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/kernels/gemm/tgv_gemm_dsl.py` |
 | 2026-11-30 | [#22713](https://github.com/NVIDIA/TensorRT-LLM/pull/22713) | merged | [None][fix] Acquire the cluster-scope split-K mailbox barrier in the GLM-5.2 TEP4 MXF8 projection GEMM | `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/kernels/gemm/_projection_tcgen05_mxf8_template.py` |
+| 2026-12-07 | [#23370](https://github.com/NVIDIA/TensorRT-LLM/pull/23370) | merged | [None][test] Add GLM-5.3-Flash NVFP4 AgentX and FP8 ModelingV2 GB300 perf-sanity cases | `tests/scripts/perf-sanity/aggregated/gb300_glm53_flash_nvfp4_agentx_grace_blackwell.yaml`, `tests/scripts/perf-sanity/aggregated/gb300_glm53_flash_fp8_grace_blackwell.yaml` |
 
 ## 逐 PR diff 审计卡
 
@@ -1535,6 +1536,27 @@ diff -- tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103
 - 提取文件（未人工审阅）:
   - runtime: `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/kernels/gemm/_projection_tcgen05_mxf8_template.py` modified +11/-1
 - 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/kernels/gemm/_projection_tcgen05_mxf8_template.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #23370 - [None][test] Add GLM-5.3-Flash NVFP4 AgentX and FP8 ModelingV2 GB300 perf-sanity cases
+
+- 状态/时间: merged / 2026-12-07T09:23:39Z
+
+沿两个 GLM 性能测试配置的一阶父提交追溯到 `fd110456f13f`。已通读 4 个文件、333 行 diff（+271/−1）。这次改动给两个已有 ModelingV2 目标添加了四卡 GB300 的定期性能回归用例。[PR 完整变更](https://github.com/NVIDIA/TensorRT-LLM/pull/23370/files)
+
+| 目标 | 负载与并行方式 |
+| --- | --- |
+| NVFP4 AgentX | 三个流式轨迹回放用例。并发 1 的专家走 MoE TP4，并发 16 和 32 的专家走 MoE EP4，注意力均为 TP4。潜在 KV 缓存使用 BF16、128-token 页，关闭 KV 池重平衡，单会话最多复用三轮。每路预热三个请求，回放测量窗口为 3,600 秒。 |
+| 块量化 FP8 | 纯文本服务的注意力和专家均为 TP4，使用 FP8 KV 缓存并关闭块复用。OpenAI 客户端用 13,312 个输入 token、33 个输出 token，依次测并发 64、32、8、1。单列的 warmup 用例记录服务冷启动耗时。 |
+
+四种服务配置都要求 ModelingV2，MTP 草稿长度为 3，且均设置 `TLLM_SPEC_DECODE_FORCE_NUM_ACCEPTED_TOKENS=2.384`。AgentX 客户端使用以下配置，由轨迹决定各轮的输出长度。[NVFP4 配置](https://github.com/NVIDIA/TensorRT-LLM/blob/fd110456f13f93283ba25a3d2d2b230487562249/tests/scripts/perf-sanity/aggregated/gb300_glm53_flash_nvfp4_agentx_grace_blackwell.yaml) · [FP8 配置](https://github.com/NVIDIA/TensorRT-LLM/blob/fd110456f13f93283ba25a3d2d2b230487562249/tests/scripts/perf-sanity/aggregated/gb300_glm53_flash_fp8_grace_blackwell.yaml)
+
+```yaml
+    benchmark_client: agentx
+    dataset_file: semianalysis_cc_traces_weka_062126
+    client_env_var: AGENTX_MAX_CTX=996579 AGENTX_DURATION=3600 AGENTX_WARMUP_PER_LANE=3 AGENTX_TIMEOUT_GRACE=5400
+```
+
+测试清单把 FP8 接入 `test_e2e` 和 `test_warmup`。Jenkins 为 AgentX 的三个长回放分别分配作业，每个用例每四次合并后构建执行一次。路由检查要求 FP8 目标使用 MoE TP4 和 FP8 KV；NVFP4 的 TP4 目标允许两种专家布局，要求 BF16 KV。服务强制接受数后，AgentX 的结果检查允许缺少接受长度指标。这些用例能跟踪固定接受数下的性能变化，真实 MTP 接受率和加速比需要单独测量。[测试清单](https://github.com/NVIDIA/TensorRT-LLM/blob/fd110456f13f93283ba25a3d2d2b230487562249/tests/integration/test_lists/test-db/l0_gb300_multi_gpus_perf_sanity.yml) · [Jenkins 调度](https://github.com/NVIDIA/TensorRT-LLM/blob/fd110456f13f93283ba25a3d2d2b230487562249/jenkins/L0_Test.groovy) · [目标路由](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tensorrt_llm/_torch/modeling_v2/models/glm5_next/routing.py) · [性能测试入口](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tests/integration/defs/perf/test_perf_sanity.py#L6211-L6244)
 
 ## 补漏结论
 

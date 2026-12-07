@@ -49,6 +49,7 @@ Current model families:
 - [MOSS-VL](moss-vl/README.en.md) · [中文](moss-vl/README.zh.md)
 - [Muse Glimmer](muse-glimmer/README.en.md) · [中文](muse-glimmer/README.zh.md)
 - [Muse Spark](muse-spark/README.en.md) · [中文](muse-spark/README.zh.md)
+- [Nemotron 3.5 Decision](nemotron-decision/README.en.md) · [中文](nemotron-decision/README.zh.md)
 - [Nemotron Super](nemotron-super/README.en.md) · [中文](nemotron-super/README.zh.md)
 - [PaddleOCR-VL](paddleocr-vl/README.en.md) · [中文](paddleocr-vl/README.zh.md)
 - [Qwen VLM/Omni/ASR](qwen-vlm-omni-asr/README.en.md) · [中文](qwen-vlm-omni-asr/README.zh.md)

@@ -39,7 +39,49 @@ recipes and evaluations still belong to the checkpoint exercised.
 [Ring config](https://huggingface.co/inclusionAI/Ring-2.5-1T/blob/3461a277cce382c664f619569f5e7d4bcb23efd1/config.json) ·
 [vLLM registry](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/model_executor/models/registry.py)
 
+Later on December 7, the SGLang LFM and Nemotron Decision dossiers were
+traced through `71f4cf9dd5ab`, and vLLM Nemotron Shortcut through
+`4064369ebcca`. LFM's multi-tile prefill now writes convolution history
+from the first tile. Check the first output tokens as well as the final
+state when resuming a cached chunk. For Shortcut, deterministic top-k expert
+accumulation and indexer validation during bucketed sparse-weight reloads
+are separate changes, with different acceptance tests.
+[LFM patch and caller](../model-pr-optimization-history/sglang/lfm/README.en.md#pr-54336---fix-lfm2_moe-write-back-shortconv-state-in-the-first-prefill-tile)
+· [Shortcut changes](../model-pr-optimization-history/vllm/nemotron-shortcut/README.en.md).
+
+The TensorRT-LLM GLM-5.3-Flash GB300 cases at `ac7dba0aa5d9` configure a
+fixed draft acceptance length. Use those cases to compare the configured
+serving workloads. A natural acceptance length requires a separate run.
+On TokenSpeed at `e6bbb65f5755`, Kimi K3.1's direct FP8 query projection
+lives in the shared DSA code in `glm5.py`. Its K3.1 regression test exercises
+the projection through the model's decode path.
+[GLM perf-sanity cases](../model-pr-optimization-history/tensorrt_llm/glm5-glm51/README.en.md)
+· [Kimi decode and graph coverage](../model-pr-optimization-history/tokenspeed/kimi/README.en.md).
+
+## Comparing serving-client results
+
+Both clients serialize zero milliseconds for an empty TPOT distribution.
+For workloads with single-token outputs, retain the throughput and whole-request
+latency. Only apply a TPOT SLA when the raw result supports a measurement.
+The actual attempt count determines the success fraction. vLLM exposes failures
+directly. An SGLang summary may require the detailed output lengths or the
+measured count from the client log. The normalizer accepts the client format
+separately from the framework that served the requests.
+[SGLang metrics](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/python/sglang/benchmark/serving.py#L1158-L1313)
+· [vLLM result export](https://github.com/vllm-project/vllm/blob/4064369ebcca527d8a38bffc38090d50cd81561b/vllm/benchmarks/serve.py#L1392-L1525)
+· [Field mapping and replay command](../skills/llm-serving-auto-benchmark/references/result-schema.md).
+
 ## Checkpoint identity in model planning
+
+SGLang's Nemotron 3.5 Decision 8B scores single-token labels after one
+bidirectional prefill. The two decision APIs share the checkpoint encoder.
+Comparing their answers requires checking the prompt and label IDs, the
+calibrated candidate probabilities and the original label mass. A successful
+long-input read establishes capacity for that configuration. The upstream
+131,072-token marker test recovered one of three expected answers on both
+SGLang and the reference implementation.
+[Reviewed PR and validation limits](../model-pr-optimization-history/sglang/nemotron-decision/README.en.md)
+· [Scoring caller at the inspected head](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/python/sglang/srt/entrypoints/openai/serving_decisions.py#L432-L477).
 
 Qwen3.5 full attention packs an additional output gate alongside the query
 and normalizes Q and K. Its linear-attention layers use a different input
@@ -312,6 +354,17 @@ landed but still be waiting for device admission. Inspect the two fields on
 the affected rank. [Initial snapshot](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/managers/load_snapshot.py#L504-L512),
 [frontend intake](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/managers/tokenizer_control_mixin.py#L1073-L1085)
 and [decode queue fields](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/managers/load_snapshot.py#L177-L191).
+
+## Verifying an explainer video
+
+An MP4 can report the expected duration and dimensions after losing its
+narration or retaining only cover artwork. Read the streams from the file
+selected for delivery. Check for an audio stream and a video stream without
+the attached-picture disposition. Listening
+to the narration and checking subtitle alignment remain part of the review.
+[FFprobe stream dispositions](https://github.com/FFmpeg/FFmpeg/blob/946fcce07b6dcd0331c8cc609192aeff5e1924f8/fftools/ffprobe.c#L1929-L1931)
+· [Format duration](https://github.com/FFmpeg/FFmpeg/blob/946fcce07b6dcd0331c8cc609192aeff5e1924f8/fftools/ffprobe.c#L2478)
+· [Publication checks](../skills/sglang-explainer-video/references/publishing.md).
 
 ## Maintaining this evidence
 

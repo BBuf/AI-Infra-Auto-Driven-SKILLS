@@ -83,6 +83,18 @@ class TestModelHistoryConfiguration(unittest.TestCase):
                 self.assertIn(model, self.mod.MODEL_FILTERS[framework])
                 self.assertIn(model, self.mod.SUBJECT_HINTS)
 
+    def test_sglang_separates_decision_and_nemotron_h_implementations(self):
+        decision = "python/sglang/srt/models/nemotron_decision.py"
+        recipe = "docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Decision.mdx"
+        nemotron_h = "python/sglang/srt/models/nemotron_h.py"
+        files = [nemotron_h, decision, recipe]
+        self.assertEqual(
+            self.mod.selected_files("sglang", "nemotron-decision", files), [recipe, decision]
+        )
+        self.assertEqual(
+            self.mod.selected_files("sglang", "nemotron-super", files), [nemotron_h]
+        )
+
     def test_sglang_new_model_filters_select_only_the_intended_surfaces(self):
         files = [
             "docs_new/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx",

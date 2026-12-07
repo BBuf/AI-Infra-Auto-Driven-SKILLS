@@ -3,6 +3,7 @@
 Run it on the exact files you are about to upload and the exact text you are about to paste. It checks the
 things the sites accept without a word, or that already went wrong once:
 
+  the export has a video stream (apart from any cover art), an audio stream and a positive duration
   the upload copy is byte-identical to the render you mean to publish (a stale Desktop copy, or the
       previous video still selected in the file dialog, was uploaded once)
   the B站 cover is 1440×1080 (4:3)
@@ -27,6 +28,8 @@ It prints the video's duration and both text lengths: compare them with what the
 
 import argparse
 import filecmp
+import json
+import math
 import re
 import subprocess
 import sys
@@ -88,15 +91,26 @@ def names_model(text, model):
     return squash(model) in squash(text)
 
 
-def probe(path, entries):
-    r = subprocess.run(
-        ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries"]
-        + [entries, "-of", "csv=p=0", path],
+def probe(path):
+    """Read container duration and the streams actually muxed into this file."""
+    result = subprocess.run(
+        [
+            "ffprobe",
+            "-v",
+            "error",
+            "-show_entries",
+            "format=duration:stream=codec_type,width,height:stream_disposition=attached_pic",
+            "-of",
+            "json",
+            "-i",
+            path,
+        ],
         capture_output=True,
         text=True,
-        check=True,
     )
-    return r.stdout.strip().split(",")
+    if result.returncode:
+        raise SystemExit(f"✗ ffprobe could not read {path}: {result.stderr.strip()}")
+    return json.loads(result.stdout)
 
 
 def main():
@@ -119,23 +133,42 @@ def main():
         if not ok:
             bad.append(msg)
 
-    dur = float(
-        subprocess.run(
-            ["ffprobe", "-v", "error", "-show_entries", "format=duration"]
-            + ["-of", "csv=p=0", a.video],
-            capture_output=True,
-            text=True,
-            check=True,
-        ).stdout
+    video = probe(a.video)
+    streams = video.get("streams", [])
+    check(
+        any(
+            stream["codec_type"] == "video"
+            and not stream.get("disposition", {}).get("attached_pic")
+            for stream in streams
+        ),
+        "export contains a video stream apart from cover art",
     )
-    print(f"  · video {a.video}: {dur:.1f} s ({int(dur // 60)}:{int(dur % 60):02d})")
+    check(
+        any(s["codec_type"] == "audio" for s in streams),
+        "export contains an audio stream",
+    )
+    dur = float(video.get("format", {}).get("duration", 0))
+    if math.isfinite(dur) and dur > 0:
+        print(
+            f"  · video {a.video}: {dur:.1f} s ({int(dur // 60)}:{int(dur % 60):02d})"
+        )
+    else:
+        check(False, f"missing or invalid video duration in {a.video}")
     if a.render:
         check(
             filecmp.cmp(a.video, a.render, shallow=False), f"same bytes as {a.render}"
         )
     if a.cover:
-        w, h = probe(a.cover, "stream=width,height")
-        check((w, h) == ("1440", "1080"), f"cover {w}×{h} (want 1440×1080)")
+        cover = next(
+            (
+                s
+                for s in probe(a.cover).get("streams", [])
+                if s["codec_type"] == "video"
+            ),
+            {},
+        )
+        w, h = cover.get("width"), cover.get("height")
+        check((w, h) == (1440, 1080), f"cover {w}×{h} (want 1440×1080)")
     named = []  # (where, text) pairs that must carry the model's name
     if a.bili_title is not None:
         named.append(("B站 title", a.bili_title))

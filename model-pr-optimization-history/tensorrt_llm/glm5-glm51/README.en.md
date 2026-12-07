@@ -84,14 +84,14 @@
 | `tensorrt_llm/_torch/modeling_v2/models/glm5_next/glm_5_3_flash_nvfp4__sm_10x__tp4/csrc/gemm.cpp` | [#21019](https://github.com/NVIDIA/TensorRT-LLM/pull/21019) |
 | `tensorrt_llm/_torch/modeling_v2/models/glm5_next/glm_5_3_flash_nvfp4__sm_10x__tp4/csrc/gemm.h` | [#21019](https://github.com/NVIDIA/TensorRT-LLM/pull/21019) |
 | `tensorrt_llm/_torch/modeling_v2/models/glm5_next/glm_5_3_flash_nvfp4__sm_10x__tp4/csrc/kernels/allreduce.cu` | [#21019](https://github.com/NVIDIA/TensorRT-LLM/pull/21019) |
-| ... | 881 more files omitted from table; all were used for git tracing. |
+| ... | 882 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d) on 2026-12-07
-- Git-traced PRs: 38
+- Git timeline checked through [ac7dba0aa5d9](https://github.com/NVIDIA/TensorRT-LLM/commit/ac7dba0aa5d926856e19a5d4416b4c116486420f) on 2026-12-07
+- Git-traced PRs: 39
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 38
+- Total PRs in this document: 39
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -137,6 +137,7 @@
 | 2026-11-29 | [#21845](https://github.com/NVIDIA/TensorRT-LLM/pull/21845) | merged | [None][fix] Fix TMEM release ordering and cluster-scope mailbox waits in GLM-5.2 SM107 low-M split-K GEMMs | `tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__low_latency/gemm/test_modeling_v2_cute_dsl_low_m_splitk_sync.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__low_latency/ops/gemm/_low_m_splitk.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__low_latency/ops/gemm/_low_m_splitk_fused.py` |
 | 2026-11-30 | [#21846](https://github.com/NVIDIA/TensorRT-LLM/pull/21846) | merged | [None][fix] Fix TMEM release ordering and cluster-scope mailbox waits in GLM-5.2 TEP4 kernels | `tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/gemm/test_modeling_v2_cute_dsl_tgv_gemm_sync.py`, `tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/ops/moe/test_modeling_v2_cute_dsl_moe_prefill_gg1_sync.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/kernels/gemm/tgv_gemm_dsl.py` |
 | 2026-11-30 | [#22713](https://github.com/NVIDIA/TensorRT-LLM/pull/22713) | merged | [None][fix] Acquire the cluster-scope split-K mailbox barrier in the GLM-5.2 TEP4 MXF8 projection GEMM | `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/kernels/gemm/_projection_tcgen05_mxf8_template.py` |
+| 2026-12-07 | [#23370](https://github.com/NVIDIA/TensorRT-LLM/pull/23370) | merged | [None][test] Add GLM-5.3-Flash NVFP4 AgentX and FP8 ModelingV2 GB300 perf-sanity cases | `tests/scripts/perf-sanity/aggregated/gb300_glm53_flash_nvfp4_agentx_grace_blackwell.yaml`, `tests/scripts/perf-sanity/aggregated/gb300_glm53_flash_fp8_grace_blackwell.yaml` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1535,6 +1536,27 @@ diff -- tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103
 - Extracted files (not manually reviewed):
   - runtime: `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/kernels/gemm/_projection_tcgen05_mxf8_template.py` modified +11/-1
 - Risk and verification: Runtime changes concentrate in `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/kernels/gemm/_projection_tcgen05_mxf8_template.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #23370 - [None][test] Add GLM-5.3-Flash NVFP4 AgentX and FP8 ModelingV2 GB300 perf-sanity cases
+
+- Status/date: merged / 2026-12-07T09:23:39Z
+
+The first-parent trace found `fd110456f13f` through the two GLM perf-sanity recipes. The full diff covers four files and 333 lines (+271/−1). It schedules recurring performance checks for two existing ModelingV2 targets on four GB300 GPUs. [PR and full diff](https://github.com/NVIDIA/TensorRT-LLM/pull/23370/files)
+
+| Target | Workload and routing |
+| --- | --- |
+| NVFP4 AgentX | Three streaming replay jobs. At concurrency 1 the experts use MoE TP4. At 16 and 32 they use MoE EP4. Attention stays TP4 throughout. The jobs reuse a BF16 latent cache across up to three turns with 128-token pages and KV pool rebalancing disabled. Each lane warms three requests, then measures a 3,600-second replay window. |
+| Block-FP8 | One text-only server uses TP4 for attention and experts, with an FP8 KV cache and block reuse disabled. OpenAI clients request 13,312 input / 33 output tokens at concurrency 64, 32, 8 and 1. The separate warmup test records cold-start time. |
+
+All four server configurations require ModelingV2 and set `TLLM_SPEC_DECODE_FORCE_NUM_ACCEPTED_TOKENS=2.384` with three MTP drafts. The following client settings are from the AgentX recipe. The harness takes each turn’s output length from the trace. [NVFP4 recipe](https://github.com/NVIDIA/TensorRT-LLM/blob/fd110456f13f93283ba25a3d2d2b230487562249/tests/scripts/perf-sanity/aggregated/gb300_glm53_flash_nvfp4_agentx_grace_blackwell.yaml) · [FP8 recipe](https://github.com/NVIDIA/TensorRT-LLM/blob/fd110456f13f93283ba25a3d2d2b230487562249/tests/scripts/perf-sanity/aggregated/gb300_glm53_flash_fp8_grace_blackwell.yaml)
+
+```yaml
+    benchmark_client: agentx
+    dataset_file: semianalysis_cc_traces_weka_062126
+    client_env_var: AGENTX_MAX_CTX=996579 AGENTX_DURATION=3600 AGENTX_WARMUP_PER_LANE=3 AGENTX_TIMEOUT_GRACE=5400
+```
+
+The test list sends FP8 to both `test_e2e` and `test_warmup`. Jenkins schedules three AgentX shards so each long replay runs separately once per four post-merge builds. The FP8 target admits MoE TP4 with FP8 KV, while the NVFP4 TP4 target admits both expert layouts with BF16 KV. The performance harness permits missing acceptance-length telemetry for AgentX when the server forces the accepted count. These jobs track performance under controlled speculation. Claims about natural MTP acceptance or speedup need a separate run. [Test list](https://github.com/NVIDIA/TensorRT-LLM/blob/fd110456f13f93283ba25a3d2d2b230487562249/tests/integration/test_lists/test-db/l0_gb300_multi_gpus_perf_sanity.yml) · [Jenkins scheduling](https://github.com/NVIDIA/TensorRT-LLM/blob/fd110456f13f93283ba25a3d2d2b230487562249/jenkins/L0_Test.groovy) · [Routing predicates](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tensorrt_llm/_torch/modeling_v2/models/glm5_next/routing.py) · [Performance harness](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tests/integration/defs/perf/test_perf_sanity.py#L6211-L6244)
 
 ## Gap-Closure Notes
 

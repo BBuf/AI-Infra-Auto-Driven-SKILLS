@@ -26,6 +26,7 @@ A state-cache row can still contain the previous request's convolution history. 
 | `python/sglang/cli/_commands/LiquidAI--LFM2.5-VL-450M.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106), [#51517](https://github.com/sgl-project/sglang/pull/51517) |
 | `python/sglang/cli/_commands/LiquidAI--LFM3-1.7B.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/LiquidAI--LFM3-VL-2B.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
+| `python/sglang/kernels/ops/mamba/lfm_short_conv.py` | [#37622](https://github.com/sgl-project/sglang/pull/37622), [#54336](https://github.com/sgl-project/sglang/pull/54336) |
 | `python/sglang/srt/arg_groups/model_overrides/lfm2.py` | [#37087](https://github.com/sgl-project/sglang/pull/37087), [#40971](https://github.com/sgl-project/sglang/pull/40971) |
 | `python/sglang/srt/arg_groups/model_overrides/lfm3.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
 | `python/sglang/srt/configs/lfm2.py` | [#16890](https://github.com/sgl-project/sglang/pull/16890), [#17626](https://github.com/sgl-project/sglang/pull/17626), [#17777](https://github.com/sgl-project/sglang/pull/17777), [#18532](https://github.com/sgl-project/sglang/pull/18532), [#30492](https://github.com/sgl-project/sglang/pull/30492), [#50804](https://github.com/sgl-project/sglang/pull/50804) |
@@ -51,13 +52,14 @@ A state-cache row can still contain the previous request's convolution history. 
 | `python/sglang/srt/multimodal/processors/lfm3_audio.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
 | `python/sglang/srt/multimodal/processors/lfm3_omni.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
 | `python/sglang/srt/multimodal/processors/lfm3_vl.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
+| `test/registered/kernels/ops/mamba/test_lfm_short_conv.py` | [#37622](https://github.com/sgl-project/sglang/pull/37622), [#54336](https://github.com/sgl-project/sglang/pull/54336) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
-- Git-traced PRs: 51
+- Git timeline checked through [71f4cf9dd5ab](https://github.com/sgl-project/sglang/commit/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4) on 2026-12-07
+- Git-traced PRs: 52
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 51
+- Total PRs in this document: 52
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -116,6 +118,7 @@ A state-cache row can still contain the previous request's convolution history. 
 | 2026-11-30 | [#47370](https://github.com/sgl-project/sglang/pull/47370) | merged | [Doc] [XPU] Cookbook: Update to the cookbook for models supported by Intel Arc Pro B-Series GPUs | `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx` |
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx`, `docs/cookbook/autoregressive/LiquidAI/LFM3.mdx` |
 | 2026-12-07 | [#55842](https://github.com/sgl-project/sglang/pull/55842) | merged | [Refactor] layers: Move shared helpers out of model modules to their owners | `python/sglang/srt/models/lfm3.py` |
+| 2026-12-07 | [#54336](https://github.com/sgl-project/sglang/pull/54336) | merged | [Fix] lfm2_moe: Write back ShortConv state in the first prefill tile | `test/registered/kernels/ops/mamba/test_lfm_short_conv.py`, `python/sglang/kernels/ops/mamba/lfm_short_conv.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1738,6 +1741,22 @@ diff -- python/sglang/srt/models/lfm3.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/lfm3.py` modified +1/-1
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/lfm3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #54336 - [Fix] lfm2_moe: Write back ShortConv state in the first prefill tile
+
+- Status/date: merged / 2026-12-07T08:18:36Z
+- Reviewed the full diff across both files, +183/−21 in 246 diff lines. [SGLang PR #54336](https://github.com/sgl-project/sglang/pull/54336)
+
+On a continuation spanning several token tiles, the last CTA could overwrite the two cached gated inputs before the first CTA used them. The output for the first two tokens then depended on CTA scheduling, even when the final state was correct.
+
+In `kernels/ops/mamba/lfm_short_conv.py`, token tile zero of `_lfm_short_conv_prefill_kernel` now computes the tail directly from the chunk's last two input rows. For a one-token continuation it copies the most recent historical BF16 value into the older slot. A CTA-local barrier separates history reads from stores. `Lfm2MoeShortConv.forward` reaches this kernel on eligible fused prefill with prefix metadata. [Pinned caller](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/python/sglang/srt/models/lfm2_moe.py#L395-L413)
+
+```python
+tl.debug_barrier()
+tl.store(state_ptr + state_base, final_prev, mask=final_mask)
+```
+
+In `test/registered/kernels/ops/mamba/test_lfm_short_conv.py`, `test_prefill_tail_before_head` schedules the 65-token example in tile order 2, 0, 1. Check the first outputs (−23, −1) as well as the final state (2, 2). The other new tests compare split continuations and replay a CUDA graph with changed inputs, including a signed-zero history value checked by its BF16 bits.
 
 ## Gap-Closure Notes
 
