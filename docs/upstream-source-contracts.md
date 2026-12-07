@@ -59,9 +59,10 @@ the projection through the model's decode path.
 · [Kimi decode and graph coverage](../model-pr-optimization-history/tokenspeed/kimi/README.en.md).
 
 At the same TensorRT-LLM head, DeepSeek V4.1 Flash NVFP4's ModelingV2
-router selects distinct 2-, 8- and 32-rank GB300 targets. The two-node
-disaggregated stress case uses four ranks per worker and checks native KV
-transfer, cancellation and post-stress GSM8K. Read the worker layout and
+router selects a two-rank GB300 target for context workers. Generation
+workers use attention DP at 8 or 32 ranks, or attention TP at 8 ranks.
+The two-node disaggregated stress case uses four ranks per worker and checks
+native KV transfer, cancellation and post-stress GSM8K. Read the worker layout and
 checkpoint alongside any reported acceptance length or accuracy.
 [ModelingV2 targets and two-node QA](../model-pr-optimization-history/tensorrt_llm/deepseek-v41/README.en.md).
 
