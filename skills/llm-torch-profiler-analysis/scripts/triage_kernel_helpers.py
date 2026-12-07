@@ -362,6 +362,7 @@ class FusionPatternSpec:
     model_exclude: Tuple[str, ...] = ()
     min_tp_size: int = 1
     require_tp: bool = False
+    require_moe: bool = False
     min_share: float = 0.25
     likely_share: float = 3.0
     priority: int = 0
@@ -634,6 +635,7 @@ FUSION_PATTERN_REGISTRY: Tuple[FusionPatternSpec, ...] = (
         rationale_hint=(
             "MoE routing already has fused router, softcap, and top-k kernels."
         ),
+        require_moe=True,
         min_share=0.3,
         likely_share=1.5,
         priority=30,
@@ -658,6 +660,7 @@ FUSION_PATTERN_REGISTRY: Tuple[FusionPatternSpec, ...] = (
             " actual dispatch before replacing a router; a microbenchmark may"
             " exercise a different backend from the model."
         ),
+        require_moe=True,
         min_share=0.3,
         likely_share=1.5,
         priority=50,
@@ -682,6 +685,7 @@ FUSION_PATTERN_REGISTRY: Tuple[FusionPatternSpec, ...] = (
             "Qwen-style shared experts can already be appended into routed top-k"
             " output in one Triton prep kernel before fused MoE execution."
         ),
+        require_moe=True,
         min_share=0.05,
         likely_share=0.5,
         priority=55,
@@ -699,6 +703,7 @@ FUSION_PATTERN_REGISTRY: Tuple[FusionPatternSpec, ...] = (
         rationale_hint=(
             "The second MoE GEMM already has a fused sum-plus-all-reduce path."
         ),
+        require_moe=True,
         require_tp=True,
         min_tp_size=2,
         min_share=0.4,
@@ -725,6 +730,7 @@ FUSION_PATTERN_REGISTRY: Tuple[FusionPatternSpec, ...] = (
             " Shared-expert MLPs can use a separate path: match clamp, BF16"
             " rounding, quant group size and scale layout before reusing it."
         ),
+        require_moe=True,
         min_share=0.3,
         likely_share=1.5,
     ),
@@ -1095,6 +1101,7 @@ FUSION_PATTERN_REGISTRY: Tuple[FusionPatternSpec, ...] = (
             " decode batches."
         ),
         origin="upstream",
+        require_moe=True,
         min_share=0.3,
         likely_share=1.5,
     ),
@@ -1302,6 +1309,42 @@ def canonicalize_name(name: str) -> str:
     return text
 
 
+NEGATED_QUANT_RE = re.compile(
+    r"(?<![0-9a-z])(?:quantization[\\/])?(?:un|non)[_-]?quant(?:ized)?",
+    re.IGNORECASE,
+)
+QUANT_DTYPE_NEEDLES = frozenset({"fp8", "fp4", "mxfp", "mxfp4", "nvfp4", "float8"})
+MOE_EVIDENCE_KEYWORDS = (
+    "fused_moe",
+    "moe",
+    "expert",
+    "deepep",
+    "moonep",
+    "grouped_topk",
+    "biased_grouped_topk",
+    "topk_gating",
+    "topkgating",
+    "routed_",
+    "routed scaling",
+    "router",
+)
+MOE_MODEL_HINTS = ("moe", "mixtral")
+
+
+def strip_negated_quant_terms(text: str) -> str:
+    return NEGATED_QUANT_RE.sub(" ", text)
+
+
+def is_quant_evidence_needle(needle_compact: str) -> bool:
+    if needle_compact in QUANT_DTYPE_NEEDLES:
+        return True
+    return (
+        "quant" in needle_compact
+        and "unquant" not in needle_compact
+        and "nonquant" not in needle_compact
+    )
+
+
 @lru_cache(maxsize=65536)
 def classify_kernel(name: str) -> str:
     # Keep the matching order explicit: strong communication/memory signals win
@@ -1316,7 +1359,13 @@ def classify_kernel(name: str) -> str:
     if contains_any_keyword(lowered, MEMORY_WEAK_KEYWORDS) and not looks_compute_like:
         return "memory"
     for category, keywords in CATEGORY_PATTERNS:
-        if contains_any_keyword(lowered, keywords):
+        if category == "quantize":
+            candidate_text = strip_negated_quant_terms(lowered)
+            if candidate_text != lowered and "quant" not in candidate_text:
+                continue
+        else:
+            candidate_text = lowered
+        if contains_any_keyword(candidate_text, keywords):
             return category
     if (
         contains_any_keyword(lowered, COMMUNICATION_WEAK_KEYWORDS)
@@ -2495,14 +2544,56 @@ def alias_kernel_entry_lookup(
 def row_matches(row: KernelRow, *needles: str) -> bool:
     lowered = " ".join([row.name, row.location, row.cpu_op]).lower()
     lowered_compact = normalize_match_text(lowered)
+    quant_safe_lowered: Optional[str] = None
+    quant_safe_compact: Optional[str] = None
     for needle in needles:
         needle_lowered = needle.lower()
-        if needle_lowered in lowered:
-            return True
         needle_compact = normalize_match_text(needle)
-        if needle_compact and needle_compact in lowered_compact:
+        if is_quant_evidence_needle(needle_compact):
+            if quant_safe_lowered is None:
+                quant_safe_lowered = strip_negated_quant_terms(lowered)
+                quant_safe_compact = normalize_match_text(quant_safe_lowered)
+            if (
+                needle_compact in QUANT_DTYPE_NEEDLES
+                and quant_safe_lowered != lowered
+                and "quant" not in quant_safe_lowered
+            ):
+                continue
+            target_lowered = quant_safe_lowered
+            target_compact = quant_safe_compact or ""
+        else:
+            target_lowered = lowered
+            target_compact = lowered_compact
+        if needle_lowered in target_lowered or (
+            needle_compact and needle_compact in target_compact
+        ):
             return True
     return False
+
+
+def row_has_moe_evidence(row: KernelRow) -> bool:
+    if row.category == "router":
+        return True
+    cleaned_location = row.location.replace("sglang_omni_router", "sglang_omni")
+    if cleaned_location != row.location:
+        row = KernelRow(
+            row.name,
+            row.category,
+            row.aggregate,
+            cleaned_location,
+            row.cpu_op,
+            row.entry,
+        )
+    return row_matches(row, *MOE_EVIDENCE_KEYWORDS)
+
+
+def trace_has_moe_evidence(
+    kernel_rows: Sequence[KernelRow], model_path: str = ""
+) -> bool:
+    lowered_model = model_path.lower()
+    return any(h in lowered_model for h in MOE_MODEL_HINTS) or any(
+        row_has_moe_evidence(r) for r in kernel_rows
+    )
 
 
 def summarize_text(values: Iterable[str], limit: int = 4) -> str:
@@ -2659,6 +2750,7 @@ def detect_pattern_match(
     model_path: str,
     tp_size: int,
     framework: Optional[str],
+    has_moe_evidence: Optional[bool] = None,
 ) -> Optional[FusionOpportunity]:
     if total_us <= 0:
         return None
@@ -2668,6 +2760,11 @@ def detect_pattern_match(
         return None
     if not pattern_model_matches(spec, model_path):
         return None
+    if spec.require_moe:
+        if has_moe_evidence is None:
+            has_moe_evidence = trace_has_moe_evidence(kernel_rows, model_path)
+        if not has_moe_evidence:
+            return None
 
     active_rows = matching_rows_for_keywords(kernel_rows, spec.active_keywords)
     split_groups = [
@@ -2728,6 +2825,7 @@ def detect_fusion_opportunities(
     tp_size = 1
     if isinstance(server_args, dict):
         tp_size = int(server_args.get("tp_size") or 1)
+    has_moe_evidence = trace_has_moe_evidence(kernel_rows, model_path)
 
     raw_matches: List[FusionOpportunity] = []
     for spec in FUSION_PATTERN_REGISTRY:
@@ -2738,6 +2836,7 @@ def detect_fusion_opportunities(
             model_path=model_path,
             tp_size=tp_size,
             framework=framework,
+            has_moe_evidence=has_moe_evidence,
         )
         if opportunity is not None:
             raw_matches.append(opportunity)

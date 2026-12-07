@@ -1115,5 +1115,258 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
         self.assertGreater(overlap.source_scope_priority(best), 0)
 
 
+    def make_kernel_row(
+        self,
+        name: str,
+        total_us: float,
+        location: str = "unresolved",
+        cpu_op: str = "-",
+        category: str | None = None,
+    ):
+        kernel = self.mod.kernel_helpers
+        return kernel.KernelRow(
+            name=name,
+            category=category or kernel.classify_kernel(name),
+            aggregate=kernel.Aggregate(total_us=total_us, count=1, max_us=total_us),
+            location=location,
+            cpu_op=cpu_op,
+            entry=None,
+        )
+
+    def test_unquantized_call_sites_and_kernels_do_not_match_quant_rules(self) -> None:
+        kernel = self.mod.kernel_helpers
+        self.assertEqual(kernel.classify_kernel("unquantized_copy_kernel"), "memory")
+        self.assertEqual(
+            kernel.classify_kernel("unquantized_fp8_copy_kernel"), "memory"
+        )
+        self.assertEqual(kernel.classify_kernel("unquantized_fp8_op_kernel"), "other")
+        self.assertEqual(kernel.classify_kernel("unquant_custom_op_kernel"), "other")
+        self.assertEqual(kernel.classify_kernel("_run_quant_kernel"), "quantize")
+        cases = (
+            (
+                "sglang_dense_bf16_multimodal",
+                "sglang",
+                [
+                    self.make_kernel_row(
+                        "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm>",
+                        600.0,
+                        "python/sglang/multimodal_gen/runtime/layers/linear.py:245 apply_unquantized_linear",
+                        "aten::mm",
+                    ),
+                    self.make_kernel_row(
+                        "silu_and_mul_kernel",
+                        20.0,
+                        "python/sglang/srt/layers/activation.py:42 forward",
+                        "sglang::silu_and_mul",
+                    ),
+                ],
+                {"Fused activation-and-mul (SwiGLU / GeGLU)"},
+            ),
+            (
+                "sglang_dense_bf16_srt_unquant_module",
+                "sglang",
+                [
+                    self.make_kernel_row(
+                        "nvjet_bf16_gemm",
+                        700.0,
+                        "python/sglang/srt/layers/quantization/unquant.py:145 apply",
+                        "aten::mm",
+                    ),
+                    self.make_kernel_row(
+                        "_silu_mul_kernel",
+                        30.0,
+                        "python/sglang/kernels/ops/activation/activation.py:133 forward",
+                    ),
+                ],
+                set(),
+            ),
+            (
+                "vllm_dense_bf16_unquantized_linear",
+                "vllm",
+                [
+                    self.make_kernel_row(
+                        "cutlass_bf16_gemm",
+                        500.0,
+                        "vllm/model_executor/layers/linear.py:210 UnquantizedLinearMethod.apply",
+                        "vllm::rocm_unquantized_gemm",
+                    ),
+                    self.make_kernel_row(
+                        "flash_attn_fwd_kernel",
+                        250.0,
+                        "vllm/v1/attention/backends/flash_attn.py:180 forward",
+                    ),
+                    self.make_kernel_row(
+                        "rmsnorm_kernel",
+                        40.0,
+                        "vllm/model_executor/layers/layernorm.py:90 forward",
+                    ),
+                    self.make_kernel_row(
+                        "_silu_kernel",
+                        30.0,
+                        "vllm/model_executor/layers/activation.py:60 forward",
+                    ),
+                ],
+                set(),
+            ),
+            (
+                "vllm_unquantized_fp8_copy",
+                "vllm",
+                [
+                    self.make_kernel_row(
+                        "unquantized_fp8_copy_kernel",
+                        50.0,
+                        "vllm/v1/worker/gpu_input_batch.py:120 copy_fp8",
+                    ),
+                    self.make_kernel_row(
+                        "_silu_kernel",
+                        30.0,
+                        "vllm/model_executor/layers/activation.py:60 forward",
+                    ),
+                ],
+                set(),
+            ),
+            (
+                "bf16_unquantized_routed_moe",
+                "sglang",
+                [
+                    self.make_kernel_row(
+                        "flashinfer_trtllm_unquant_routed_moe_apply",
+                        600.0,
+                        "python/sglang/srt/layers/quantization/unquant.py:310 UnquantizedFusedMoEMethod.apply",
+                    ),
+                    self.make_kernel_row(
+                        "_silu_kernel",
+                        30.0,
+                        "python/sglang/srt/layers/moe/ep_moe/token_dispatcher.py:80 forward",
+                    ),
+                ],
+                set(),
+            ),
+        )
+        for label, framework, rows, expected in cases:
+            with self.subTest(label=label):
+                found = {
+                    it.pattern
+                    for it in kernel.detect_fusion_opportunities(
+                        rows,
+                        sum(r.total_us for r in rows),
+                        server_args=None,
+                        framework=framework,
+                    )
+                }
+                self.assertEqual(found, expected)
+
+    def test_moe_fusion_rules_require_moe_evidence_without_blocking_sibling_moe_rules(
+        self,
+    ) -> None:
+        kernel = self.mod.kernel_helpers
+        dense_quant_sglang_rows = [
+            self.make_kernel_row(
+                "void tensorrt_llm::kernels::quantize_with_block_size",
+                30.0,
+                "python/sglang/srt/layers/quantization/modelopt_quant.py:2122 apply",
+            ),
+            self.make_kernel_row(
+                "fused_sigmoid_gating_delta_rule_update_kernel",
+                50.0,
+                "sglang_omni_router/dispatch.py:42 forward",
+            ),
+            self.make_kernel_row(
+                "_silu_kernel",
+                20.0,
+                "python/sglang/srt/layers/activation.py:55 forward",
+            ),
+            self.make_kernel_row(
+                "residual_gate_add_broadcast_kernel",
+                25.0,
+                "python/sglang/kernels/kda_kernels/residual_gate_add_jit.py:173 residual_gate_add",
+            ),
+            self.make_kernel_row(
+                "sampling_topk_softmax_kernel",
+                15.0,
+                "python/sglang/srt/layers/sampler.py:120 forward",
+            ),
+            self.make_kernel_row(
+                "cutlass_grouped_mm_kernel",
+                180.0,
+                "python/sglang/srt/lora/triton_ops/grouped_mm.py:88 forward",
+                "aten::_grouped_mm",
+            ),
+        ]
+        dense_found = {
+            it.pattern
+            for it in kernel.detect_fusion_opportunities(
+                dense_quant_sglang_rows,
+                1000.0,
+                server_args={"model_path": "Qwen/Qwen3.5-27B"},
+                framework="sglang",
+            )
+        }
+        self.assertTrue(all("MoE" not in p for p in dense_found))
+        self.assertNotIn(
+            "Qwen-style shared-expert append into routed top-k output", dense_found
+        )
+
+        dense_quant_vllm_rows = [
+            self.make_kernel_row(
+                "cutlass_gemm_kernel",
+                500.0,
+                "vllm/model_executor/models/llama.py:140 gate_up_proj",
+            ),
+            self.make_kernel_row(
+                "_silu_kernel",
+                25.0,
+                "vllm/model_executor/layers/activation.py:60 forward",
+            ),
+            self.make_kernel_row(
+                "per_token_quant_fp8_kernel",
+                25.0,
+                "vllm/model_executor/layers/quantization/fp8.py:190 apply",
+            ),
+        ]
+        vllm_dense_found = {
+            it.pattern
+            for it in kernel.detect_fusion_opportunities(
+                dense_quant_vllm_rows, 1000.0, server_args=None, framework="vllm"
+            )
+        }
+        self.assertIn("vLLM-origin SiLU+Mul + Quantization", vllm_dense_found)
+        self.assertNotIn("vLLM-origin DSV3 router GEMM", vllm_dense_found)
+
+        moe_quant_rows = [
+            self.make_kernel_row(
+                "fused_moe_kernel",
+                500.0,
+                "python/sglang/srt/layers/moe/fused_moe_triton/fused_moe.py:210 forward",
+            ),
+            self.make_kernel_row(
+                "ncclDevKernel_AllReduce_Sum_bf16",
+                120.0,
+                "python/sglang/srt/distributed/communication_op.py:60 tensor_model_parallel_all_reduce",
+            ),
+            self.make_kernel_row(
+                "_silu_kernel",
+                20.0,
+                "python/sglang/srt/layers/activation.py:55 forward",
+            ),
+            self.make_kernel_row(
+                "_per_token_quant_fp8_kernel",
+                25.0,
+                "python/sglang/srt/layers/quantization/fp8_kernel.py:110 per_token_group_quant_fp8",
+            ),
+        ]
+        moe_opps = {
+            it.pattern: it
+            for it in kernel.detect_fusion_opportunities(
+                moe_quant_rows, 1000.0, server_args={"tp_size": 2}, framework="sglang"
+            )
+        }
+        self.assertIn("Fused MoE activation + quant / re-quant", moe_opps)
+        self.assertIn("Fused MoE sum + all-reduce", moe_opps)
+        self.assertAlmostEqual(
+            moe_opps["Fused MoE activation + quant / re-quant"].related_us, 45.0
+        )
+
+
 if __name__ == "__main__":
     unittest.main()
