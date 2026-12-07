@@ -327,6 +327,12 @@ items, and verify that mixed-batch image coordinates stay intact. The Ascend
 A3 entries in the same [Qwen3.5 history](../model-pr-optimization-history/sglang/qwen35/README.en.md)
 trace deployment choices for three specific model sizes.
 
+The compact trace's sidecar stores retired metadata and source event
+positions. Keep it together with the derived trace to reconstruct the original
+event order. Both compact and annotated exports finish their reports before
+writing their output trace and clean up newly created files on write errors.
+[Layer and compact trace outputs](../skills/torch-profiler-layer-track/SKILL.md).
+
 ## Profiler control and output
 
 | Framework | Current contract | Capture consequence |
