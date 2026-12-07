@@ -133,6 +133,11 @@ scenarios have their own SLAs. Upstream's speed table used 1,024 input and
 · [NVFP4 commands](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/cli/_commands/mistralai--Mistral-Large-4-1T-A52B-NVFP4.json)
 · [Upstream benchmark shapes](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/docs/src/snippets/configs/mistralai/mistral-large-4-benchmarks.jsx).
 
+Kimi-K2.5 converts to RGB before resize. Kimi K3 applies its source-mode resize
+before compositing the background. Validate pixel bytes and rounded normalized
+patch values, including transparent images and video frames. The upstream H200
+and ROCm paths have different processor dispatch. [Serving history](../model-pr-optimization-history/sglang/kimi/README.en.md).
+
 ## Checkpoint identity in model planning
 
 When pinning a GitHub-hosted renderer or template, the Contents API can
