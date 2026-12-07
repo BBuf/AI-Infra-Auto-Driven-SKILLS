@@ -8,12 +8,13 @@ unless it answers 200. Links are shown without a scheme on screen; https:// is a
 """
 
 import argparse
-import glob
 import os
 import re
 import subprocess
 import sys
 import time
+from html.parser import HTMLParser
+from pathlib import Path
 
 LINK = re.compile(
     r"(?:https?://)?((?:github\.com|(?:[\w-]+\.)*sglang\.io)(?:/[\w\-./%#?=&+~]*)?)"
@@ -30,13 +31,38 @@ def find_links(text):
     return seen
 
 
+class MountedFrames(HTMLParser):
+    """Collect the frame mounts in the document order emitted by assemble-index."""
+
+    def __init__(self):
+        super().__init__()
+        self.frames = []
+
+    def handle_starttag(self, tag, attrs):
+        src = dict(attrs).get("data-composition-src")
+        if src:
+            path = Path(src)
+            if path.parent == Path("compositions/frames") and path.suffix == ".html":
+                self.frames.append(path)
+
+
 def last_frame(project):
-    frames = sorted(
-        glob.glob(os.path.join(project, "compositions", "frames", "*.html"))
-    )
+    root = Path(project)
+    index = root / "index.html"
+    if index.is_file():
+        mounts = MountedFrames()
+        mounts.feed(index.read_text(encoding="utf-8"))
+        mounts.close()
+        if not mounts.frames:
+            sys.exit(f"no mounted frames in {index}")
+        ending = root / mounts.frames[-1]
+        if not ending.is_file():
+            sys.exit(f"missing ending frame mounted by {index}: {ending}")
+        return str(ending)
+    frames = sorted((root / "compositions/frames").glob("*.html"))
     if not frames:
         sys.exit(f"no frames under {project}/compositions/frames")
-    return frames[-1]
+    return str(frames[-1])
 
 
 def status(url):

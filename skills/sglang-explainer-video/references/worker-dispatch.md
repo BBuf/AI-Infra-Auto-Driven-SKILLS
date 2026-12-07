@@ -80,8 +80,7 @@ earlier film. The project's `dispatch.py` keeps the full list.
   clip is shorter than the frame, chain copies back to back (each `data-duration` ≤ the clip length, the last one
   trimmed to the frame end). `data-start` inside a frame is frame-local; `hf lint`'s
   `nested_media_start_basis_ambiguous` warning on chained copies is expected.
-- `check_frames.mjs` treats the highest-numbered frame on disk as the last frame, so mid-run it reports "missing
-  follow strip" (or "ending links card") on whatever frame is newest. Tell workers to ignore it unless they hold the real last frame.
+- `check_frames.mjs` checks the ending block on the last available storyboard frame in document order. During a partial build, apply that finding to the final-frame worker once its composition exists.
 - Excerpt line ranges come from the orchestrator. If a Scene line names a code line that is not in the packet's
   excerpt, the worker should report it, not paraphrase. The fix is upstream: correct the range in `frames.py`
   and regenerate the packet. In the 24GB video, a range was off by one and dropped the `copy_` line the narration
