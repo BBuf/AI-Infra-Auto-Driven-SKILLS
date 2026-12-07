@@ -157,6 +157,8 @@ For standard GQA/MHA, each rank stores `max(1, num_key_value_heads // tp_size)` 
 
 For an SGLang cold-request estimate, each request occupies a whole number of KV pages. A 65-token request on a 64-token page allocator reserves 128 token slots. Compare the padded token bound with the scheduler cap. Prefix sharing depends on the actual workload.
 
+For multiplexed vLLM logs, use `--target-rank` to select the tensor-parallel worker. If several workers share a TP rank, pass its complete prefix with `--vllm-worker Worker_DP1_TP0`. The engine reports scheduler capacity for the group.
+
 For Qwen3-Next and Qwen3.5, only the full-attention layers store token-wise
 K/V. Report them separately from the Gated DeltaNet recurrent state. Use the
 rank's allocator dtype when the launch requests `auto`. For example, a TP2

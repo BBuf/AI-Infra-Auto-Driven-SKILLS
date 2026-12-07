@@ -440,6 +440,11 @@ Use the concrete producer and selector when diagnosing DSA/V4.1 traces:
 
 ## Memory sizing
 
+vLLM decorates worker logs with their parallel coordinates. Weight loading
+and device memory belong to that worker, while the engine reports the shared KV
+token budget and scheduler limits. Keep the worker identity with the device
+figures when multiple ranks write the same log. [Worker log prefixes](https://github.com/vllm-project/vllm/blob/ea1e6f65f2fec8acafa150f4bea697fbee75bb61/vllm/v1/executor/multiproc_executor.py#L1299-L1331).
+
 For cold requests in an SGLang paged KV pool, use the page size resolved at
 startup. A page tail belongs to the request that owns the page. Round each
 independent sequence up before dividing the token capacity and applying the
