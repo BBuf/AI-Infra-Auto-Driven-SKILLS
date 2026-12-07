@@ -554,6 +554,11 @@ compressed pools or speculative buffers.
 
 ## Scheduler load during incident triage
 
+SGLang assigns `/generate` normal serving credentials. For a keyed trusted-dump
+replay, pass the serving API bearer key to the helper. A proxy prefix belongs in
+`--base-url`. [Route levels](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/utils/auth_levels.json#L24)
+and [authentication middleware](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/utils/auth.py).
+
 An exported Prometheus sample can include a millisecond timestamp after its value.
 Keep the value and decode only the defined escapes in UTF-8 labels. An unavailable
 counter component leaves its total unknown. [Prometheus sample grammar](https://prometheus.io/docs/instrumenting/exposition_formats/#line-format).

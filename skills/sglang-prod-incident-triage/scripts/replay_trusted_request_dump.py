@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import glob
 import json
+import os
 import pickle
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -194,8 +195,11 @@ def run_one_request(
     expected = expected_outputs(json_data, output)
     t0 = time.monotonic()
     stream = bool(json_data.get("stream"))
+    base_url = getattr(args, "base_url", None) or f"http://{args.host}:{args.port}"
+    token = getattr(args, "token", None)
     response = requests.post(
-        f"http://{args.host}:{args.port}/generate",
+        f"{base_url.rstrip('/')}/generate",
+        headers={"Authorization": f"Bearer {token}"} if token else {},
         json=json_data,
         timeout=args.timeout,
         stream=stream,
@@ -262,6 +266,15 @@ def main() -> int:
     )
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=30000)
+    parser.add_argument(
+        "--base-url",
+        help="Serving API URL including any path prefix; overrides --host and --port",
+    )
+    parser.add_argument(
+        "--token",
+        default=os.environ.get("SGLANG_BEARER_TOKEN"),
+        help="Serving API bearer key (default: SGLANG_BEARER_TOKEN)",
+    )
     parser.add_argument("--input-folder", default=None)
     parser.add_argument("--input-file", default=None)
     parser.add_argument("--file-number", type=int, default=1)
