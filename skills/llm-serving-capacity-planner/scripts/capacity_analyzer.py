@@ -175,6 +175,7 @@ class VllmMemoryInfo:
     peak_activation_gib: Optional[float] = None
     total_memory_gib: Optional[float] = None
     max_num_seqs: Optional[int] = None
+    worker: Optional[str] = None
     initial_free_gib: Optional[float] = None
     requested_utilization: Optional[float] = None
     requested_memory_gib: Optional[float] = None
@@ -391,7 +392,9 @@ def parse_max_total_tokens(line: str) -> Optional[FinalInfo]:
     return None
 
 
-def parse_vllm_memory_line(line: str, info: VllmMemoryInfo) -> bool:
+def parse_vllm_memory_line(
+    line: str, info: VllmMemoryInfo, include_device: bool = True
+) -> bool:
     """Parse one current vLLM startup-memory line into ``info``."""
     matched = False
     if "non-default args:" in line:
@@ -419,6 +422,24 @@ def parse_vllm_memory_line(line: str, info: VllmMemoryInfo) -> bool:
                 info.max_num_active_seqs = caps.get("max_num_active_seqs")
         except (ValueError, SyntaxError):
             pass
+    m = re.search(r"(\b\w+(?: \+ host)?) KV cache size:\s*([\d,]+)\s*tokens", line)
+    if m:
+        info.kv_capacity_scope = m.group(1)
+        info.gpu_kv_cache_tokens = int(m.group(2).replace(",", ""))
+        matched = True
+
+    m = re.search(
+        r"Maximum concurrency for\s*([\d,]+)\s*tokens per request:\s*" r"([\d.]+)x",
+        line,
+    )
+    if m:
+        info.max_model_len = int(m.group(1).replace(",", ""))
+        info.maximum_concurrency = float(m.group(2))
+        matched = True
+
+    if not include_device:
+        return matched
+
     m = re.search(
         r"Free memory on device \(([\d.]+)/([\d.]+) GiB\).*?utilization is \(([\d.]+), ([\d.]+) GiB\).*?([\d.]+) GiB for CUDAGraph memory.*?in use is ([\d.]+) GiB",
         line,
@@ -483,21 +504,6 @@ def parse_vllm_memory_line(line: str, info: VllmMemoryInfo) -> bool:
         info.cuda_graph_gib = float(m.group(1))
         matched = True
 
-    m = re.search(r"(\b\w+(?: \+ host)?) KV cache size:\s*([\d,]+)\s*tokens", line)
-    if m:
-        info.kv_capacity_scope = m.group(1)
-        info.gpu_kv_cache_tokens = int(m.group(2).replace(",", ""))
-        matched = True
-
-    m = re.search(
-        r"Maximum concurrency for\s*([\d,]+)\s*tokens per request:\s*" r"([\d.]+)x",
-        line,
-    )
-    if m:
-        info.max_model_len = int(m.group(1).replace(",", ""))
-        info.maximum_concurrency = float(m.group(2))
-        matched = True
-
     return matched
 
 
@@ -559,9 +565,29 @@ class ParsedLog:
         )
 
 
-def parse_log(text: str) -> ParsedLog:
+VLLM_WORKER_PREFIX = re.compile(r"\((Worker(?:_(?:DP|PP|PCP|TP|DCP|EP)\d+)+) pid=\d+\)")
+
+
+def vllm_worker_tp(worker: str) -> int:
+    match = re.search(r"_TP(\d+)(?:_|$)", worker)
+    return int(match[1]) if match else 0
+
+
+def parse_log(
+    text: str, target_rank: int = 0, vllm_worker: Optional[str] = None
+) -> ParsedLog:
     """Parse an entire serving log and extract all memory-related data points."""
     result = ParsedLog()
+    workers = set(VLLM_WORKER_PREFIX.findall(text))
+    selected = [name for name in workers if vllm_worker_tp(name) == target_rank]
+    if vllm_worker:
+        selected = [vllm_worker] if vllm_worker in workers else []
+    if (workers or vllm_worker) and len(selected) != 1:
+        raise ValueError(
+            f"Select one vLLM worker with --vllm-worker. Recorded worker prefixes: {', '.join(sorted(workers)) or 'none'}"
+        )
+    if selected:
+        result.vllm.worker = selected[0]
 
     for line in text.splitlines():
         # Detect framework
@@ -577,7 +603,13 @@ def parse_log(text: str) -> ParsedLog:
             if "vllm" in line.lower() or "vllm_engine" in line.lower():
                 result.framework = "vllm"
 
-        parse_vllm_memory_line(line, result.vllm)
+        worker = VLLM_WORKER_PREFIX.search(line)
+        if worker is None or worker[1] == result.vllm.worker:
+            parse_vllm_memory_line(
+                line,
+                result.vllm,
+                include_device=worker is not None or (not workers and target_rank == 0),
+            )
 
         # server_args (only parse once, from the first occurrence)
         if result.server_args is None and "server_args=" in line:
@@ -1319,6 +1351,8 @@ def format_vllm_evidence(info: VllmMemoryInfo) -> str:
         f"  Explicit active-sequence cap: {show(info.max_num_active_seqs)}",
         "",
     ]
+    if info.worker:
+        lines.insert(3, f"  Worker: {info.worker}")
     return "\n".join(lines)
 
 
@@ -1708,6 +1742,9 @@ def generate_json_report(
         },
     }
 
+    if parsed.vllm.worker:
+        report["vllm"]["worker"] = parsed.vllm.worker
+
     dc = parsed.sw_kv_for_rank(bd.rank)
     mp = parsed.memory_profile_for_rank(bd.rank)
     if dc:
@@ -1813,7 +1850,11 @@ def main():
         default="text",
         help="Output format (default: text)",
     )
-    parser.add_argument(
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument(
+        "--vllm-worker", help="Exact decorated worker such as Worker_DP1_TP0"
+    )
+    selection.add_argument(
         "--target-rank",
         type=int,
         default=0,
@@ -1831,7 +1872,12 @@ def main():
         log_text = f.read()
 
     # Parse log
-    parsed = parse_log(log_text)
+    if args.vllm_worker:
+        args.target_rank = vllm_worker_tp(args.vllm_worker)
+    try:
+        parsed = parse_log(log_text, args.target_rank, args.vllm_worker)
+    except ValueError as exc:
+        parser.error(str(exc))
 
     # Load nvidia-smi
     smi_entries = []

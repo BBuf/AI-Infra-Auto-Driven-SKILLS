@@ -920,3 +920,25 @@ def test_cold_requests_occupy_integral_kv_pages(tmp_path):
     assert rows[1]["kv_token_limit"] == 2
     assert rows[2]["reason"] == "exceeds_context_length"
     assert "occupies 128 KV slots" in subprocess.check_output(cmd, text=True)
+
+
+def test_vllm_worker_capacity_isolated_and_engine_report_kept():
+    import pytest
+    text = (
+        "(APIServer pid=9) vllm non-default args: {'max_num_seqs': 12}\n"
+        "(Worker_DP0_TP0 pid=1) Model loading took 14.0 GiB memory and 2 seconds\n"
+        "(Worker_DP0_TP1 pid=2) Model loading took 11.0 GiB memory and 2 seconds\n"
+        "(EngineCore pid=5) GPU KV cache size: 1,024 tokens\n"
+        "(EngineCore pid=5) Maximum concurrency for 128 tokens per request: 8.00x\n"
+    )
+    assert parse_log(text).vllm.model_loading_gib == 14
+    rank1 = parse_log(text, target_rank=1)
+    assert rank1.vllm.model_loading_gib == 11
+    assert rank1.final_info.max_total_num_tokens == 1024
+    assert rank1.final_info.max_running_requests == 12
+    with pytest.raises(ValueError, match="Recorded worker prefixes"):
+        parse_log(text, target_rank=2)
+    text += "(Worker_DP1_TP1 pid=3) Model loading took 9.0 GiB memory and 1 seconds"
+    with pytest.raises(ValueError, match="--vllm-worker"):
+        parse_log(text, target_rank=1)
+    assert parse_log(text, vllm_worker="Worker_DP1_TP1").vllm.model_loading_gib == 9
