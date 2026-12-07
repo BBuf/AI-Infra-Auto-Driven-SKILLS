@@ -1,7 +1,10 @@
 from __future__ import annotations
 
+import csv
 import importlib.util
 import json
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -103,7 +106,9 @@ class CompareBenchmarkResultsTest(unittest.TestCase):
         self.assertIn("Cross-Framework Best Comparison", summary)
         self.assertNotIn("Overall Winner", summary)
         self.assertNotIn("Best Per Framework", summary)
-        self.assertNotIn("| startup |", summary)
+        winner_tables, excluded = summary.split("## Candidates Excluded From Ranking")
+        self.assertNotIn("| startup |", winner_tables)
+        self.assertIn("| startup | sglang-startup-fail |", excluded)
         self.assertIn("records tried configs that were not selected", summary)
 
     def test_load_rows_rejects_non_object_json(self) -> None:
@@ -319,6 +324,67 @@ class CompareBenchmarkResultsTest(unittest.TestCase):
         self.assertEqual(
             [row["candidate_id"] for row in winners], ["sglang-lower-mean-tpot"]
         )
+
+    def test_rechecks_supplied_limits_and_excludes_diagnostic_runs(self) -> None:
+        base = {
+            "framework": "vllm", "status": "ok",
+            "sla": {"passed": True, "max_p50_ttft_ms": 10, "min_success_rate": 0.99},
+            "metrics": {"request_throughput": 10, "p50_ttft_ms": 10, "success_rate": 0.99},
+        }
+        clean = dict(base, candidate_id="clean", artifacts={"profile": "trace.json"})
+        rows = [clean]
+        for name, fields, reason in (
+            ("profile-run", {"measurement_kind": "profile"}, "measurement_kind=profile"),
+            ("startup-probe", {"measurement_kind": "smoke"}, "measurement_kind=smoke"),
+            ("wrong-endpoint", {"normalization": {"same_endpoint": False}}, "same_endpoint"),
+            ("e2e-miss", {"sla": {"passed": True, "max_p50_e2e_ms": 100}, "metrics": {"p50_e2e_ms": 900}}, "violates max_p50_e2e_ms"),
+            ("latency-miss", {"metrics": {"p50_ttft_ms": 11}}, "violates max_p50_ttft_ms"),
+            ("mean-only", {"metrics": {"p50_ttft_ms": None, "mean_ttft_ms": 1}}, "Missing or invalid"),
+            ("missing-success", {"metrics": {"success_rate": None}}, "Missing or invalid"),
+            ("percent-success", {"metrics": {"success_rate": 99.9}}, "Missing or invalid"),
+            ("nonfinite-latency", {"metrics": {"p50_ttft_ms": "NaN"}}, "Missing or invalid"),
+        ):
+            row = dict(base, candidate_id=name, **{k: v for k, v in fields.items() if k != "metrics"})
+            row["metrics"] = {**base["metrics"], "request_throughput": 999, **fields.get("metrics", {})}
+            rows.append(row)
+            self.assertIn(reason, self.mod._exclusion_reason(row))
+        self.assertEqual(self.mod.best_by_framework_and_scenario(rows), [clean])
+        self.assertEqual(self.mod.best_by_framework_and_scenario(rows[1:]), [])
+        self.assertEqual(self.mod.best_by_framework_and_scenario([{"status": "ok", "sla": {"passed": True}}]), [])
+        report = self.mod.render_markdown(rows[1:])
+        for row in rows[1:]:
+            self.assertIn(row["candidate_id"], report)
+
+    def test_cli_ties_and_evidence_are_stable_across_input_order(self) -> None:
+        base = {
+            "framework": "vllm", "status": "ok", "sla": {"passed": True},
+            "metrics": {"request_throughput": 0, "mean_ttft_ms": 4, "mean_tpot_ms": 2},
+            "phase_metrics": {"pre_scheduler_ms": 0}, "cache": {"prefix_cache_hit_rate": 0},
+        }
+        exact = dict(base, candidate_id="a")
+        other = dict(base, candidate_id="b")
+        missing = dict(base, candidate_id="0-missing", metrics={"request_throughput": None})
+        probe = dict(base, candidate_id="smoke", measurement_kind="smoke")
+        rows = [other, probe, missing, exact]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            src, md, csvout = root / "input.jsonl", root / "report.md", root / "report.csv"
+            command = [sys.executable, str(SCRIPT), "--input", str(src), "--output", str(md),
+                       "--csv", str(csvout)]
+            outputs = []
+            for seq in (rows, reversed(rows)):
+                src.write_text("".join(json.dumps(row) + "\n" for row in seq))
+                subprocess.run(command, check=True, capture_output=True)
+                outputs.append((md.read_text(), csvout.read_text()))
+            self.assertEqual(outputs[0], outputs[1])
+            self.assertIn("| default | 1 | vllm | a |", outputs[0][0])
+            self.assertIn("4.00 (mean)", outputs[0][0])
+            with csvout.open() as table:
+                records = {row["candidate_id"]: row for row in csv.DictReader(table)}
+            self.assertEqual(records["a"]["ranking_exclusion"], "")
+            self.assertEqual(records["a"]["pre_scheduler_ms"], "0")
+            self.assertEqual(records["a"]["prefix_cache_hit_rate"], "0")
+            self.assertEqual(records["smoke"]["ranking_exclusion"], "measurement_kind=smoke")
 
     def test_cli_writes_markdown_and_csv(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

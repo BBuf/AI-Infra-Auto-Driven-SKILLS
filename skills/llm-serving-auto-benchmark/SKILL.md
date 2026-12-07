@@ -561,8 +561,13 @@ the user explicitly wants a capacity study.
 
 ### 8. Normalize Results
 
-Write one JSONL row per candidate using the schema in
-[references/result-schema.md](references/result-schema.md). Then run:
+Write each candidate’s unprofiled benchmark as a `measurement_kind: "timing"`
+row. If the same file contains follow-up trace or readiness requests, label
+those rows `"profile"` or `"smoke"`. Preserve the measured p50 and success rate
+for each configured SLA limit. See the
+[result schema](references/result-schema.md).
+
+Run the comparator on the normalized JSONL:
 
 ```bash
 python skills/llm-serving-auto-benchmark/scripts/compare_benchmark_results.py \

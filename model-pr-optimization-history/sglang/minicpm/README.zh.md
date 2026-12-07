@@ -6,6 +6,12 @@
 
 原来的 `Resampler4_5.forward` 把二维位置编码加进 value，导致混合后的视觉 token 直接带上位置向量。补丁改为 `k = x + pos_embed_2d`、`v = x`，位置通过 attention 分数生效。另一处修改按配置版本或模型路径选择 4.5 模板，并按请求生成思考前缀；未显式设置时取决于 reasoning parser。4.6 和 4.7 继续使用各自 tokenizer 的模板。回归测试在两个不同尺寸的 patch 网格上直接检查 key 和 value，并逐个比较开启、关闭、未指定 thinking 时的 prompt。分析 OCR 或 MMMU 下降时，这两种输入都应先核对。[重采样](https://github.com/sgl-project/sglang/blob/ea9480eae519053b52b1182932544ef16e4d2a56/python/sglang/srt/models/minicpmv.py#L518-L530) · [模板选择](https://github.com/sgl-project/sglang/blob/ea9480eae519053b52b1182932544ef16e4d2a56/python/sglang/srt/parser/conversation.py#L1215-L1239) · [聊天渲染](https://github.com/sgl-project/sglang/blob/ea9480eae519053b52b1182932544ef16e4d2a56/python/sglang/srt/entrypoints/openai/serving_chat.py#L2398-L2421)
 
+### B300 重采样器验证，2026-12-07
+
+在单张 NVIDIA B300 SXM6 AC、PyTorch 2.14.1+cu130 上，用合成视觉特征运行固定版本的 `Resampler4_5.forward` 及其真实交叉注意力层。输入投影为恒等映射，宽度 64，4 个头、8 个查询。独立 CPU FP64 参考实现去掉填充补丁，逐头计算 Q/K/V 投影和 softmax。输入两张不同大小的图像（2×3、2×2 个补丁），FP32 与 BF16 的最大绝对输出误差分别为 9.27×10⁻⁷ 和 0.01361。同批放入一张图像及一段两帧视频（3×2、2×2、1×3），误差分别为 8.43×10⁻⁷ 和 0.01748。
+
+固定权重和输入，换用 #55849 合入前的实现，四组最大误差均在 3.31 至 3.47 之间。只扰动填充补丁时，修复版逐元素输出差为零。注意力层的输入输出以及 ATen 的批量矩阵乘法和 softmax 均在 `cuda:0` 上。这里测量的是重采样器的视觉 token 输出。[修复版实现](https://github.com/sgl-project/sglang/blob/ea9480eae519053b52b1182932544ef16e4d2a56/python/sglang/srt/models/minicpmv.py#L465-L570) · [修复前实现](https://github.com/sgl-project/sglang/blob/85484dbc277ed10d83891711510734bf08313696/python/sglang/srt/models/minicpmv.py#L518-L530)
+
 ## 模型实现文件覆盖
 
 | 文件 | git 追溯到的 PR |

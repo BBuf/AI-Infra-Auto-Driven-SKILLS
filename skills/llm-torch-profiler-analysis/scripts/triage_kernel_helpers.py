@@ -15,12 +15,8 @@ from profile_common import (
     coerce_optional_int,
     contains_any_keyword,
     extract_trace_events,
-    has_stream_marker,
-    is_annotation_event,
     is_complete_duration_event,
-    is_non_kernel_trace_category,
-    is_trace_metadata_name,
-    looks_like_python_scope_name,
+    is_gpu_kernel_event,
     normalize_repo_relative_path,
     normalize_text,
     select_heaviest_pid,
@@ -1537,27 +1533,6 @@ def _is_cuda_launch_event_cached(name: str, cat: str) -> bool:
 
 def is_cuda_launch_event(name: str, cat: str) -> bool:
     return _is_cuda_launch_event_cached(str(name), str(cat))
-
-
-def is_gpu_kernel_event(event: dict) -> bool:
-    # Be conservative here: first drop trace metadata / Python scopes /
-    # annotations, then only accept entries with clear GPU-kernel markers.
-    if not is_complete_duration_event(event):
-        return False
-    name = normalize_text(event.get("name", ""))
-    if is_trace_metadata_name(name):
-        return False
-    cat = normalize_text(event.get("cat", "")).lower()
-    args = event.get("args") or {}
-    if is_non_kernel_trace_category(cat):
-        return False
-    if is_annotation_event(name, cat):
-        return False
-    if "kernel" in cat or cat.startswith("gpu_"):
-        return True
-    if looks_like_python_scope_name(name):
-        return False
-    return has_stream_marker(args)
 
 
 def infer_stage_from_annotation_name(name: str) -> Optional[str]:

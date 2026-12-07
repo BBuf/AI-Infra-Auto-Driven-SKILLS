@@ -1,7 +1,7 @@
 # Result Schema
 
-Write one JSON object per candidate. Keep failed candidates in the same file so
-the final summary explains what was tried.
+Write one JSON object per candidate, scenario and measurement. Keep failed
+candidates in the same file so the final summary explains what was tried.
 
 ## SLA Key Convention
 
@@ -12,6 +12,7 @@ must agree.
 | --- | --- | --- |
 | `max_p50_ttft_ms` | both | float, milliseconds, p50 |
 | `max_p50_tpot_ms` | both | float, milliseconds, p50 |
+| `max_p50_e2e_ms` | both | float, milliseconds, median whole-request latency |
 | `min_success_rate` | both | float in [0, 1] |
 | `passed` | result only | bool; recomputed after the run |
 
@@ -37,6 +38,7 @@ values; this schema is not tied to H100.
   "candidate_id": "sglang-tp8-flashinfer",
   "model": "meta-llama/Llama-3.1-70B-Instruct",
   "status": "ok",
+  "measurement_kind": "timing",
   "failure_reason": "",
   "hardware": {
     "gpu_model": "NVIDIA H100 80GB HBM3",
@@ -159,6 +161,14 @@ Optional blocks:
 - `timeout`: server or benchmark timed out
 - `skipped`: intentionally not run, with a reason in `failure_reason`
 
+## Measurement provenance
+
+Use `measurement_kind: "timing"` for the unprofiled workload used to rank
+deployments, `"profile"` for a profiler-enabled request and `"smoke"` for a
+readiness or correctness probe. Rows without this field follow the legacy
+timing convention. A timing row may link a separately collected profile in
+`artifacts`. Store the metrics from the two measurements in separate rows.
+
 ## Ranking Rule
 
 The default ranking is:
@@ -174,9 +184,20 @@ The default ranking is:
 If the user cares more about token throughput than request throughput, swap
 steps 3 and 4 and state that in the final report.
 
-This ranking rule does not change the SLA gate. Keep `sla.max_p50_ttft_ms` and
-`sla.max_p50_tpot_ms` as the median latency constraints; use p50 TTFT and p50
-TPOT for default winner selection among rows that have already passed SLA.
+The comparator checks the unprofiled measurement type and excludes an
+explicitly failed normalization check. For each supplied SLA threshold, it
+compares the matching finite metric to the inclusive limit. A missing p50
+leaves a declared median SLA unverified, even if the row reports a mean or
+`sla.passed: true`. An explicit failed SLA remains ineligible. Older rows that
+record only `sla.passed` retain their reported decision. Ranking requires at
+least one measured ranking metric (throughput, TTFT or TPOT).
+
+Exact metric ties use the framework name and candidate ID in ascending order.
+For repeated rows with the same identifiers, the sorted-key JSON record
+breaks any remaining tie. The CSV preserves the reported `sla_passed` and
+records a separate `ranking_exclusion` reason when applicable.
+
+A mean used for ranking is labeled `(mean)` in the Markdown table.
 
 Missing metric semantics:
 
@@ -205,8 +226,9 @@ The markdown summary must include these sections:
 2. `Cross-Framework Best Comparison`: one table that compares the best SGLang,
    vLLM, TensorRT-LLM, and TokenSpeed command for each scenario. Sort each
    scenario by the ranking rule above so the best deployment choice is first.
-3. `Failed Or SLA-Failing Candidates`: include this table when any candidate
-   failed, was skipped, or completed without passing SLA. This table records
+3. `Candidates Excluded From Ranking`: include this table when any candidate
+   failed, was skipped, or was ineligible due to measurement provenance,
+   normalization or SLA evidence. This table records
    tried configs that were not selected. Keep each reason concrete enough to
    tell whether the candidate needs a retry, lower concurrency, a parameter fix,
    or no further action.

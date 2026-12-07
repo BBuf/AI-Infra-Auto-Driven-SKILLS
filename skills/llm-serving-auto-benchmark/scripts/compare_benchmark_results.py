@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import math
 from pathlib import Path
 from typing import Any
 
@@ -19,56 +20,111 @@ def _get(row: dict[str, Any], path: str, default: Any = None) -> Any:
     return current
 
 
-def _float(row: dict[str, Any], path: str, default: float = 0.0) -> float:
-    value = _get(row, path, default)
-    try:
-        return float(value)
-    except (TypeError, ValueError):
+def _number(value: Any, default: float | None = None) -> float | None:
+    if isinstance(value, bool):
         return default
+    try:
+        number = float(value)
+    except (TypeError, ValueError, OverflowError):
+        return default
+    return number if math.isfinite(number) and number >= 0 else default
 
 
 def _bool(row: dict[str, Any], path: str, default: bool = False) -> bool:
     value = _get(row, path, default)
-    if isinstance(value, bool):
-        return value
     if isinstance(value, str):
         return value.lower() in {"1", "true", "yes", "y"}
-    return bool(value)
+    return value is True or value == 1
 
 
-def _p50_or_mean_ttft_ms(row: dict[str, Any]) -> float:
-    if _get(row, "metrics.p50_ttft_ms") is not None:
-        return _float(row, "metrics.p50_ttft_ms", 1e30)
-    return _float(row, "metrics.mean_ttft_ms", 1e30)
+def _reported_sla(row: dict[str, Any]) -> bool | None:
+    return _bool(row, "sla.passed") if _get(row, "sla.passed") is not None else None
 
 
-def _p50_or_mean_tpot_ms(row: dict[str, Any]) -> float:
-    if _get(row, "metrics.p50_tpot_ms") is not None:
-        return _float(row, "metrics.p50_tpot_ms", 1e30)
-    return _float(row, "metrics.mean_tpot_ms", 1e30)
+def _latency(row: dict[str, Any], metric: str) -> tuple[float | None, str]:
+    for statistic in ("p50", "mean"):
+        value = _number(_get(row, f"metrics.{statistic}_{metric}_ms"))
+        if value is not None:
+            return value, statistic
+    return None, ""
 
 
-def _p50_or_mean_value(row: dict[str, Any], metric: str) -> Any:
-    p50_value = _get(row, f"metrics.p50_{metric}_ms")
-    if p50_value is not None:
-        return p50_value
-    return _get(row, f"metrics.mean_{metric}_ms")
+def _latency_label(row: dict[str, Any], metric: str) -> str:
+    value, statistic = _latency(row, metric)
+    return f"{_fmt(value)} (mean)" if statistic == "mean" else _fmt(value)
+
+
+def _exclusion_reason(row: dict[str, Any]) -> str:
+    if _get(row, "status") != "ok":
+        return str(
+            row.get("failure_reason") or f"status={row.get('status', 'missing')}"
+        )
+    if row.get("measurement_kind", "timing") != "timing":
+        return f"measurement_kind={row.get('measurement_kind')}"
+    passed = _reported_sla(row)
+    if passed is None:
+        return "Missing reported SLA decision"
+    if not passed:
+        return str(row.get("failure_reason") or "Reported SLA did not pass")
+
+    for field in (
+        "same_gpu_count",
+        "same_model_weights",
+        "same_tokenizer",
+        "same_endpoint",
+    ):
+        path = f"normalization.{field}"
+        if _get(row, path) is not None and not _bool(row, path):
+            return f"{path} did not pass"
+
+    for threshold, metric in (
+        ("max_p50_ttft_ms", "p50_ttft_ms"),
+        ("max_p50_tpot_ms", "p50_tpot_ms"),
+        ("max_p50_e2e_ms", "p50_e2e_ms"),
+        ("min_success_rate", "success_rate"),
+    ):
+        if threshold not in row["sla"]:
+            continue
+        limit = _number(row["sla"][threshold])
+        measured = _number(_get(row, f"metrics.{metric}"))
+        if limit is None or (metric == "success_rate" and limit > 1):
+            return f"Invalid SLA threshold: {threshold}"
+        if measured is None or (metric == "success_rate" and measured > 1):
+            return f"Missing or invalid measurement: metrics.{metric}"
+        outside_limit = (
+            measured < limit if metric == "success_rate" else measured > limit
+        )
+        if outside_limit:
+            return f"metrics.{metric}={measured:g} violates {threshold}={limit:g}"
+    if all(
+        _number(_get(row, f"metrics.{metric}")) is None
+        for metric in (
+            "request_throughput",
+            "output_token_throughput",
+            "p50_ttft_ms",
+            "mean_ttft_ms",
+            "p50_tpot_ms",
+            "mean_tpot_ms",
+        )
+    ):
+        return "No measured ranking metric"
+    return ""
 
 
 def _rank_key(row: dict[str, Any]) -> tuple[Any, ...]:
+    ttft, _ = _latency(row, "ttft")
+    tpot, _ = _latency(row, "tpot")
     return (
-        _get(row, "status") == "ok",
-        _bool(row, "sla.passed"),
-        _float(row, "metrics.request_throughput"),
-        _float(row, "metrics.output_token_throughput"),
-        -_p50_or_mean_ttft_ms(row),
-        -_p50_or_mean_tpot_ms(row),
-        -_float(row, "hardware.gpu_count", 1e30),
+        bool(_exclusion_reason(row)),
+        -_number(_get(row, "metrics.request_throughput"), -math.inf),
+        -_number(_get(row, "metrics.output_token_throughput"), -math.inf),
+        ttft if ttft is not None else math.inf,
+        tpot if tpot is not None else math.inf,
+        _number(_get(row, "hardware.gpu_count"), math.inf),
+        str(row.get("framework", "")),
+        str(row.get("candidate_id", "")),
+        json.dumps(row, sort_keys=True, ensure_ascii=False),
     )
-
-
-def _is_winner_candidate(row: dict[str, Any]) -> bool:
-    return _get(row, "status") == "ok" and _bool(row, "sla.passed")
 
 
 def _fmt(value: Any, digits: int = 2) -> str:
@@ -143,14 +199,12 @@ def load_rows(path: Path) -> list[dict[str, Any]]:
 def best_by_framework_and_scenario(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
     best: dict[tuple[str, str], dict[str, Any]] = {}
     for row in rows:
-        if not _is_winner_candidate(row):
+        if _exclusion_reason(row):
             continue
         key = (str(_get(row, "framework", "unknown")), _scenario(row))
-        if key not in best or _rank_key(row) > _rank_key(best[key]):
+        if key not in best or _rank_key(row) < _rank_key(best[key]):
             best[key] = row
-    return sorted(
-        best.values(), key=lambda row: (_scenario(row), _rank_key(row)), reverse=True
-    )
+    return sorted(best.values(), key=lambda row: (_scenario(row), _rank_key(row)))
 
 
 def write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
@@ -160,6 +214,8 @@ def write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
         "candidate_id",
         "status",
         "sla_passed",
+        "measurement_kind",
+        "ranking_exclusion",
         "request_throughput",
         "output_token_throughput",
         "p50_ttft_ms",
@@ -185,7 +241,9 @@ def write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
                     "scenario": _scenario(row),
                     "candidate_id": _get(row, "candidate_id", ""),
                     "status": _get(row, "status", ""),
-                    "sla_passed": _bool(row, "sla.passed"),
+                    "sla_passed": _reported_sla(row),
+                    "measurement_kind": row.get("measurement_kind", "timing"),
+                    "ranking_exclusion": _exclusion_reason(row),
                     "request_throughput": _get(row, "metrics.request_throughput", ""),
                     "output_token_throughput": _get(
                         row, "metrics.output_token_throughput", ""
@@ -200,20 +258,17 @@ def write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
                         row,
                         "spec_decode.mean_accept_length",
                         "metrics.mean_accept_length",
-                    )
-                    or "",
+                    ),
                     "pre_scheduler_ms": _optional_metric(
                         row,
                         "phase_metrics.pre_scheduler_ms",
                         "metrics.pre_scheduler_ms",
-                    )
-                    or "",
+                    ),
                     "prefix_cache_hit_rate": _optional_metric(
                         row,
                         "cache.prefix_cache_hit_rate",
                         "metrics.prefix_cache_hit_rate",
-                    )
-                    or "",
+                    ),
                     "gpu_count": _get(row, "hardware.gpu_count", ""),
                     "server_command": _server_command(row),
                     "failure_reason": _get(row, "failure_reason", ""),
@@ -244,12 +299,12 @@ def _append_best_commands_by_framework(
                     scenario=_cell(_scenario(row)),
                     candidate=_cell(_get(row, "candidate_id", "")),
                     status=_cell(_get(row, "status", "")),
-                    sla=_cell(_bool(row, "sla.passed")),
+                    sla=_cell(_reported_sla(row)),
                     rps=_cell(_get(row, "metrics.request_throughput")),
                     otps=_cell(_get(row, "metrics.output_token_throughput")),
                     ttps=_cell(_get(row, "metrics.total_token_throughput")),
-                    ttft=_cell(_p50_or_mean_value(row, "ttft")),
-                    tpot=_cell(_p50_or_mean_value(row, "tpot")),
+                    ttft=_cell(_latency_label(row, "ttft")),
+                    tpot=_cell(_latency_label(row, "tpot")),
                     success=_cell(_get(row, "metrics.success_rate")),
                     accept=_cell(
                         _optional_metric(
@@ -294,18 +349,18 @@ def _append_cross_framework_table(
     scenario_names = sorted({_scenario(row) for row in scenario_winners})
     for scenario_name in scenario_names:
         rows = [row for row in scenario_winners if _scenario(row) == scenario_name]
-        for rank, row in enumerate(sorted(rows, key=_rank_key, reverse=True), 1):
+        for rank, row in enumerate(sorted(rows, key=_rank_key), 1):
             lines.append(
                 "| {scenario} | {rank} | {framework} | {candidate} | {sla} | {rps} | {otps} | {ttft} | {tpot} | {accept} | {sched} | {cache} | {gpus} | {command} |".format(
                     scenario=_cell(scenario_name),
                     rank=rank,
                     framework=_cell(_get(row, "framework", "")),
                     candidate=_cell(_get(row, "candidate_id", "")),
-                    sla=_cell(_bool(row, "sla.passed")),
+                    sla=_cell(_reported_sla(row)),
                     rps=_cell(_get(row, "metrics.request_throughput")),
                     otps=_cell(_get(row, "metrics.output_token_throughput")),
-                    ttft=_cell(_p50_or_mean_value(row, "ttft")),
-                    tpot=_cell(_p50_or_mean_value(row, "tpot")),
+                    ttft=_cell(_latency_label(row, "ttft")),
+                    tpot=_cell(_latency_label(row, "tpot")),
                     accept=_cell(
                         _optional_metric(
                             row,
@@ -345,31 +400,29 @@ def render_markdown(rows: list[dict[str, Any]]) -> str:
     _append_best_commands_by_framework(lines, scenario_winners)
     _append_cross_framework_table(lines, scenario_winners)
 
-    failed = [
-        row
-        for row in rows
-        if _get(row, "status") != "ok" or not _bool(row, "sla.passed")
-    ]
+    failed = sorted((row for row in rows if _exclusion_reason(row)), key=_rank_key)
     if failed:
         lines.extend(
             [
                 "",
-                "## Failed Or SLA-Failing Candidates",
+                "## Candidates Excluded From Ranking",
                 "",
-                "This table records tried configs that were not selected. They either failed, were skipped by policy, or completed without passing the SLA.",
+                "This table records tried configs that were not selected and the reason each row was excluded from ranking.",
                 "",
-                "| Framework | Candidate | Status | SLA | Reason |",
-                "| --- | --- | --- | --- | --- |",
+                "| Framework | Scenario | Candidate | Measurement | Status | Reported SLA | Reason |",
+                "| --- | --- | --- | --- | --- | --- | --- |",
             ]
         )
         for row in failed:
             lines.append(
-                "| {framework} | {candidate} | {status} | {sla} | {reason} |".format(
+                "| {framework} | {scenario} | {candidate} | {measurement} | {status} | {sla} | {reason} |".format(
                     framework=_cell(_get(row, "framework", "")),
+                    scenario=_cell(_scenario(row)),
                     candidate=_cell(_get(row, "candidate_id", "")),
+                    measurement=_cell(row.get("measurement_kind", "timing")),
                     status=_cell(_get(row, "status", "")),
-                    sla=_cell(_bool(row, "sla.passed")),
-                    reason=_cell(_get(row, "failure_reason", "")),
+                    sla=_cell(_reported_sla(row)),
+                    reason=_cell(_exclusion_reason(row)),
                 )
             )
     return "\n".join(lines) + "\n"
@@ -387,7 +440,7 @@ def main() -> None:
     args.output.write_text(render_markdown(rows), encoding="utf-8")
     if args.csv:
         args.csv.parent.mkdir(parents=True, exist_ok=True)
-        write_csv(args.csv, sorted(rows, key=_rank_key, reverse=True))
+        write_csv(args.csv, sorted(rows, key=_rank_key))
 
 
 if __name__ == "__main__":

@@ -40,6 +40,10 @@ def duration_event(category: str, name: str, ts: int, dur: int) -> dict:
     return {"cat": category, "name": name, "ph": "X", "ts": ts, "dur": dur, "pid": 0, "tid": 2}
 
 
+def kernel_trace(name="worker_kernel"):
+    return {"traceEvents": [duration_event("kernel", name, 10, 5)]}
+
+
 class KernelStub:
     def __init__(self, name: str, stage: str) -> None:
         self.name = name
@@ -110,6 +114,67 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
                 path,
             )
 
+    def test_frontend_export_cannot_complete_or_displace_gpu_capture(self):
+        common = sys.modules["profile_common"]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            worker = root / "worker-rank-1.trace.json"
+            worker.write_text(json.dumps(kernel_trace()))
+            before = common.snapshot_trace_files(root)
+            frontend = root / "frontend-rank-0.trace.json"
+            launch = duration_event("cuda_runtime", "cudaLaunchKernel", 12, 2)
+            launch["args"] = {"stream": 7}
+            frontend.write_text(json.dumps({"traceEvents": [
+                launch, duration_event("gpu_memcpy", "Memcpy HtoD", 14, 1),
+                duration_event("gpu_user_annotation", "forward", 10, 8),
+            ]}))
+            self.assertEqual(common.changed_trace_files(root, before), [frontend.resolve()])
+            with self.assertRaises(TimeoutError):
+                common.wait_for_profiler_artifact(root, before=before, timeout_s=0)
+            with self.assertRaisesRegex(ValueError, "GPU kernel"):
+                common.discover_trace_targets(frontend, all_traces=False)
+            self.assertEqual(common.discover_trace_targets(root, all_traces=False)[0], [worker.resolve()])
+
+    def test_nested_worker_in_latest_capture_is_selected_despite_frontend_exports(self):
+        common = sys.modules["profile_common"]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp).resolve()
+            stale = root / "capture-9" / "worker-rank-0.trace.json"
+            stale.parent.mkdir()
+            stale.write_text(json.dumps(kernel_trace()))
+            latest = root / "capture-10"
+            worker = latest / "workers" / "rank-1.trace.json"
+            worker.parent.mkdir(parents=True)
+            worker.write_text(json.dumps(kernel_trace()))
+            (worker.parent / "server_args.json").write_text('{"tp_size": 2}')
+            for directory in (latest, latest / "frontend"):
+                directory.mkdir(exist_ok=True)
+                (directory / "frontend.trace.json").write_text('{"traceEvents": []}')
+            traces, metadata = common.discover_trace_targets(root, all_traces=False)
+            self.assertEqual(traces, [worker])
+            self.assertEqual(metadata, {"tp_size": 2})
+            worker.unlink()
+            with self.assertRaisesRegex(ValueError, "GPU kernels"):
+                common.discover_trace_targets(root, all_traces=False)
+
+    def test_probe_failure_retains_json_and_exits_unsuccessfully(self):
+        import importlib.util
+        path = SCRIPT_DIR / "probe_llm_server.py"
+        spec = importlib.util.spec_from_file_location("server_probe", path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        with tempfile.TemporaryDirectory() as tmp:
+            result = Path(tmp) / "probe.json"
+            argv = ["probe", "--framework", "sglang", "--url", "http://server", "--requests", "2",
+                    "--output", str(result)]
+            for response in (RuntimeError("HTTP 500"), {"text": None},
+                             {"text": "partial", "meta_info": {"finish_reason": {"type": "abort"}}}):
+                with self.subTest(response=response), mock.patch.object(sys, "argv", argv), \
+                     mock.patch.object(module, "post_json", side_effect=[{"text": "valid"}, response]), \
+                     contextlib.redirect_stdout(io.StringIO()):
+                    self.assertEqual(module.main(), 1)
+                    self.assertFalse(json.loads(result.read_text())["passed"])
+
     def test_openai_endpoint_alone_does_not_identify_vllm(self):
         common = sys.modules["profile_common"]
         for owner, expected in [
@@ -139,7 +204,7 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
 
             def post(url, payload=None, **kwargs):
                 if url.endswith("/stop_profile"):
-                    fixed.write_text(json.dumps({"traceEvents": [{"name": next(rounds)}]}))
+                    fixed.write_text(json.dumps(kernel_trace(next(rounds))))
 
             with (
                 mock.patch.object(common, "post_json", side_effect=post),
@@ -167,7 +232,7 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
             path = Path(tmp).resolve()
             for rank in [0, 1]:
                 trace = path / f"trtllm-trace-run-rank-{rank}.json"
-                trace.write_text(json.dumps({"traceEvents": []}))
+                trace.write_text(json.dumps(kernel_trace()))
             selected, _ = common.discover_trace_targets(path, all_traces=False)
             self.assertEqual(
                 [p.name for p in selected], ["trtllm-trace-run-rank-0.json"]
@@ -182,7 +247,7 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
                      "run-TP-0-DP-0-PP-1-DECODE.trace.json"]
             for index, name in enumerate(names):
                 trace = path / name
-                trace.write_text(json.dumps({"traceEvents": []}))
+                trace.write_text(json.dumps(kernel_trace()))
                 os.utime(trace, (index + 1, index + 1))
             selected, _ = common.discover_trace_targets(path, all_traces=False)
             self.assertEqual([p.name for p in selected], names[:1])
@@ -198,7 +263,7 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
                 for pcp in (0, 1)
             ]
             for index, path in enumerate(paths):
-                path.write_text('{"traceEvents":[]}')
+                path.write_text(json.dumps(kernel_trace()))
                 os.utime(path, (index + 1, index + 1))
             traces, _ = common.discover_trace_targets(root, all_traces=False)
             self.assertEqual(traces, [paths[0].resolve()])
@@ -212,7 +277,7 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
                          "graph_capture_profile/graph.trace.json"]:
                 trace = root / name
                 trace.parent.mkdir(parents=True, exist_ok=True)
-                trace.write_text(json.dumps({"traceEvents": []}))
+                trace.write_text(json.dumps(kernel_trace()))
             self.assertEqual(
                 [p.name for p in common.discover_trace_files(root, recursive=True)],
                 ["worker.trace.json"],
@@ -399,7 +464,7 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
                 if url.endswith("/start_profile"):
                     payloads.append(payload)
                 if url.endswith("/stop_profile"):
-                    fixed.write_text(json.dumps({"traceEvents": [{"name": "fresh"}]}))
+                    fixed.write_text(json.dumps(kernel_trace("fresh")))
 
             with (
                 mock.patch.object(common, "post_json", side_effect=post),
@@ -464,7 +529,7 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
                         payloads.append(payload)
                     else:
                         (root / "dp0_pp0_tp0.trace.json").write_text(
-                            json.dumps({"traceEvents": [{"name": "new"}]})
+                            json.dumps(kernel_trace("new"))
                         )
 
                 with (
@@ -650,7 +715,7 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
                 path = root / "decode-run" / f"decode-1777000000.1-TP-0-DP-0-EP-0-{stage}.trace.json.gz"
                 path.parent.mkdir(parents=True, exist_ok=True)
                 with gzip.open(path, "wt") as trace:
-                    json.dump({"traceEvents": []}, trace)
+                    json.dump(kernel_trace(), trace)
                 paths.append(path)
             self.assertEqual([common.parse_stage(p) for p in paths], ["extend", "decode"])
             selected, _ = common.discover_trace_targets(root, all_traces=False)
