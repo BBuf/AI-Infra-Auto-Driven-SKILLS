@@ -350,6 +350,11 @@ Include:
 
 ## Trace-Based Validation (extract_compute_flow_from_trace.py)
 
+JSONL keeps each observed ATen invocation and its shape-derived `flops`.
+When a linear or matmul wrapper calls a nested product on the same CPU thread,
+the nested row carries `accounted_flops: 0`. The summary and template
+comparison count the enclosing multiplication once.
+
 Use `scripts/extract_compute_flow_from_trace.py` to extract the real operator sequence and tensor dimensions from a torch profiler trace, then compare against the static template as ground truth validation.
 
 ```bash
