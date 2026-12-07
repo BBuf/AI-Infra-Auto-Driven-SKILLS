@@ -18,14 +18,13 @@ import json
 import sys
 
 from model_profiles import (
-    checked_anchor_indices,
-    choose_anchor,
-    configure_anchor_profile,
     get_profile,
     infer_profile,
+    last_kernel_end,
     layer_label,
     normalize_compress_ratios,
     normalize_model_config,
+    resolve_layer_trace,
     select_gpu,
 )
 
@@ -95,16 +94,20 @@ def main():
     else:
         profile = infer_profile(config)
 
-    # Determine anchor kernel
-    anchor_kernel = args.anchor_kernel or choose_anchor(gpu, profile)
-    profile = configure_anchor_profile(profile, anchor_kernel, args.blocks_per_layer)
     compress_ratios = normalize_compress_ratios(config, args.num_layers)
     num_hash_layers = config.get("num_hash_layers", 0)
     num_layers = args.num_layers or config.get("num_hidden_layers")
     if not num_layers or num_layers < 1:
         raise ValueError("Verified layer count required: pass --num-layers or --config")
-    anchor_indices = checked_anchor_indices(
-        gpu, anchor_kernel, num_layers, profile.blocks_per_layer, args.anchor_offset
+    selected_kernel_count = len(gpu)
+    gpu, anchor_indices, profile, anchor_kernel = resolve_layer_trace(
+        gpu,
+        profile,
+        config,
+        num_layers,
+        args.anchor_kernel,
+        args.blocks_per_layer,
+        args.anchor_offset,
     )
 
     bpl = profile.blocks_per_layer
@@ -114,7 +117,9 @@ def main():
     print(f"Trace: {args.trace}")
     print(f"Profile: {profile.name}, anchor: {anchor_kernel}")
     print(f"Perfetto 时间范围: 0.000s ~ {trace_dur_s:.3f}s")
-    print(f"GPU kernels: {len(gpu)}, anchor blocks: {len(anchor_indices)}")
+    print(
+        f"GPU kernels: {selected_kernel_count}, anchor blocks: {len(anchor_indices) - 1}"
+    )
     print(f"Forward passes: {n_passes}")
 
     # All forward passes
@@ -127,9 +132,11 @@ def main():
         if base + blocks_per_pass >= len(anchor_indices):
             break
         first_k = gpu[anchor_indices[base]]
-        last_k = gpu[anchor_indices[base + blocks_per_pass] - 1]
+        end_us = last_kernel_end(
+            gpu[anchor_indices[base] : anchor_indices[base + blocks_per_pass]]
+        )
         start_s = (first_k.get("ts", 0) - trace_start) / 1e6
-        end_s = (last_k.get("ts", 0) + last_k.get("dur", 0) - trace_start) / 1e6
+        end_s = (end_us - trace_start) / 1e6
         dur_ms = (end_s - start_s) * 1000
         print(f"  {p:>3d}  {start_s:>13.3f}s  {end_s:>11.3f}s  {dur_ms:>8.1f}ms")
 
@@ -159,10 +166,10 @@ def main():
                 break
 
             first_k = gpu[anchor_indices[b1]]
-            last_k = gpu[anchor_indices[b2_end] - 1]
+            end_us = last_kernel_end(gpu[anchor_indices[b1] : anchor_indices[b2_end]])
 
             start_s = (first_k.get("ts", 0) - trace_start) / 1e6
-            end_s = (last_k.get("ts", 0) + last_k.get("dur", 0) - trace_start) / 1e6
+            end_s = (end_us - trace_start) / 1e6
             wall_ms = (end_s - start_s) * 1000
 
             sum_dur = sum(

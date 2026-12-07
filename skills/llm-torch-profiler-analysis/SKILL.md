@@ -192,6 +192,9 @@ MEM and expert-load outputs require their own readers.
    can include request prefill. BS=1 need not mean kernel M=1 during speculation.
 2. Read all relevant GPU streams. A CPU `cudaGraphLaunch` span is host time;
    missing lanes or dropped CUPTI records can look like GPU idle time.
+   With PyTorch `graph_lanes="all"`, `tid` and `args.stream` are display
+   lanes. Use `args.original_stream` for cross-stream overlap, including
+   hardware stream zero. [PyTorch graph trace export](https://github.com/pytorch/pytorch/blob/5956ee9f0ec33c6a7b63afe13d213437df0444c4/torch/profiler/_chrome_trace_export.py#L378-L403).
 3. Separate sum of kernel durations, union of GPU busy intervals, and end-to-end
    wall time. Overlapping kernels can sum to more than wall time. A table's
    duration share is not removable latency or an additive speedup estimate.

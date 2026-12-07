@@ -180,6 +180,8 @@ class VllmMemoryInfo:
     gpu_kv_cache_tokens: Optional[int] = None
     max_model_len: Optional[int] = None
     maximum_concurrency: Optional[float] = None
+    kv_capacity_scope: Optional[str] = None
+    max_num_active_seqs: Optional[int] = None
 
 
 @dataclass
@@ -384,8 +386,27 @@ def parse_vllm_memory_line(line: str, info: VllmMemoryInfo) -> bool:
     matched = False
     if "non-default args:" in line:
         try:
-            config = ast.literal_eval(line.split("non-default args:", 1)[1].strip())
-            info.max_num_seqs = config.get("max_num_seqs")
+            # The dictionary can contain reprs such as ProfilerConfig(...).
+            # Read explicit admission settings without evaluating unrelated values.
+            config = ast.parse(
+                line.split("non-default args:", 1)[1].strip(), mode="eval"
+            ).body
+            if isinstance(config, ast.Dict):
+                caps = {}
+                for key, value in zip(config.keys, config.values):
+                    if not isinstance(key, ast.Constant) or key.value not in (
+                        "max_num_seqs",
+                        "max_num_active_seqs",
+                    ):
+                        continue
+                    if (
+                        isinstance(value, ast.Constant)
+                        and type(value.value) is int
+                        and value.value > 0
+                    ):
+                        caps[key.value] = value.value
+                info.max_num_seqs = caps.get("max_num_seqs")
+                info.max_num_active_seqs = caps.get("max_num_active_seqs")
         except (ValueError, SyntaxError):
             pass
     m = re.search(
@@ -452,9 +473,10 @@ def parse_vllm_memory_line(line: str, info: VllmMemoryInfo) -> bool:
         info.cuda_graph_gib = float(m.group(1))
         matched = True
 
-    m = re.search(r"\w+ KV cache size:\s*([\d,]+)\s*tokens", line)
+    m = re.search(r"(\b\w+(?: \+ host)?) KV cache size:\s*([\d,]+)\s*tokens", line)
     if m:
-        info.gpu_kv_cache_tokens = int(m.group(1).replace(",", ""))
+        info.kv_capacity_scope = m.group(1)
+        info.gpu_kv_cache_tokens = int(m.group(2).replace(",", ""))
         matched = True
 
     m = re.search(
@@ -614,6 +636,8 @@ def parse_log(text: str) -> ParsedLog:
         if fi:
             result.final_info = fi
 
+    if result.framework == "unknown" and result.vllm.gpu_kv_cache_tokens is not None:
+        result.framework = "vllm"
     if (
         result.framework == "vllm"
         and result.vllm.gpu_kv_cache_tokens is not None
@@ -621,7 +645,8 @@ def parse_log(text: str) -> ParsedLog:
     ):
         result.final_info = FinalInfo(
             max_total_num_tokens=result.vllm.gpu_kv_cache_tokens,
-            max_running_requests=result.vllm.max_num_seqs,
+            max_running_requests=result.vllm.max_num_active_seqs
+            or result.vllm.max_num_seqs,
             context_len=result.vllm.max_model_len or 0,
             available_gpu_mem_gb=result.vllm.available_kv_cache_gib or 0.0,
         )
@@ -796,16 +821,14 @@ def decompose_memory(
 
     if parsed.framework == "vllm":
         info = parsed.vllm
-        if info.initial_free_gib is not None:
+        if info.initial_free_gib is not None and gpu_hbm_gib > 0:
             bd.framework_overhead_gib = max(0.0, gpu_hbm_gib - info.initial_free_gib)
             bd.derivation["framework_overhead"] = (
                 f"{gpu_hbm_gib:.2f} - {info.initial_free_gib:.2f} "
                 "(HBM - initial free memory)"
             )
         else:
-            bd.derivation["framework_overhead"] = (
-                "initial free memory not found in vLLM log"
-            )
+            bd.derivation["framework_overhead"] = "total or initial free memory unknown"
         if info.model_loading_gib is not None:
             bd.model_weights_gib = info.model_loading_gib
             bd.derivation["model_weights"] = "vLLM Model loading took"
@@ -860,13 +883,13 @@ def decompose_memory(
             break
 
     # Framework overhead
-    if avail_before_weight is not None:
+    if avail_before_weight is not None and gpu_hbm_gib > 0:
         bd.framework_overhead_gib = max(0.0, gpu_hbm_gib - avail_before_weight)
         bd.derivation["framework_overhead"] = (
             f"{gpu_hbm_gib:.2f} - {avail_before_weight:.2f} (HBM - avail_before_weight)"
         )
     else:
-        bd.derivation["framework_overhead"] = "avail_before_weight not found in log"
+        bd.derivation["framework_overhead"] = "total or pre-load free memory unknown"
 
     # KV pool size
     kv_pool_gb = None
@@ -993,6 +1016,7 @@ class ConcurrencyEstimate:
     kv_pool_gib: float
     bytes_per_full_token: float
     kv_dtype: str
+    exceeds_context: bool = False
 
 
 def estimate_concurrency(
@@ -1009,6 +1033,7 @@ def estimate_concurrency(
     results = []
     for rt in request_tokens_list:
         token_limit = final_info.max_total_num_tokens // rt if rt > 0 else 0
+        exceeds_context = final_info.context_len > 0 and rt > final_info.context_len
         max_conc = (
             min(token_limit, final_info.max_running_requests)
             if final_info.max_running_requests is not None
@@ -1019,7 +1044,8 @@ def estimate_concurrency(
                 request_tokens=rt,
                 max_total_num_tokens=final_info.max_total_num_tokens,
                 max_running_requests=final_info.max_running_requests,
-                max_concurrent=max_conc,
+                max_concurrent=0 if exceeds_context else max_conc,
+                exceeds_context=exceeds_context,
                 kv_pool_gib=kv_pool_gib,
                 bytes_per_full_token=bytes_per_full_token,
                 kv_dtype=kv_dtype,
@@ -1102,7 +1128,8 @@ def format_breakdown_table(bd: MemoryBreakdown) -> str:
         lines.append(
             f"  nvidia-smi used: {bd.smi_used_mib} MiB = {bd.smi_used_mib / 1024:.2f} GiB"
         )
-    lines.append(f"  GPU HBM total:   {bd.gpu_hbm_gib:.2f} GiB")
+    hbm_total = f"{bd.gpu_hbm_gib:.2f} GiB" if bd.gpu_hbm_gib else "unknown"
+    lines.append(f"  GPU HBM total:   {hbm_total}")
     lines.append(
         f"  GPU HBM free:    {bd.smi_free_mib / 1024:.2f} GiB"
         if bd.smi_free_mib > 0
@@ -1156,9 +1183,11 @@ def format_vllm_evidence(info: VllmMemoryInfo) -> str:
         f"  Model loading memory:      {show(info.model_loading_gib, ' GiB')}",
         f"  Available KV cache memory: {show(info.available_kv_cache_gib, ' GiB')}",
         f"  CUDA graph memory:         {show(info.cuda_graph_gib, ' GiB')}",
-        f"  GPU KV cache tokens:       {show(info.gpu_kv_cache_tokens)}",
+        f"  KV capacity ({info.kv_capacity_scope or 'device'}): {show(info.gpu_kv_cache_tokens, ' tokens')}",
         f"  Reported max model length: {show(info.max_model_len)}",
-        f"  Reported concurrency:      {show(info.maximum_concurrency, 'x')}",
+        f"  KV concurrency at max len: {show(info.maximum_concurrency, 'x')}",
+        f"  Runner slots (max_num_seqs): {show(info.max_num_seqs)}",
+        f"  Explicit active-sequence cap: {show(info.max_num_active_seqs)}",
         "",
     ]
     return "\n".join(lines)
@@ -1191,6 +1220,7 @@ def format_concurrency_table(
         )
         lines.append(
             f"{est.request_tokens:>12}  {token_limit:>12}  {req_limit:>12}  {est.max_concurrent:>15}"
+            + ("  exceeds context length" if est.exceeds_context else "")
         )
 
     lines.append("")
@@ -1391,11 +1421,14 @@ def generate_report(
     header.append("")
     header.append(f"  Framework:          {parsed.framework}")
     header.append(f"  Model:              {sa.model_path if sa else 'N/A'}")
-    header.append(f"  GPU:                {gpu_key} ({gpu_hbm_gib:.0f} GiB HBM)")
+    hbm = f"{gpu_hbm_gib:.2f} GiB HBM" if gpu_hbm_gib else "HBM unknown"
+    header.append(f"  GPU:                {gpu_key} ({hbm})")
     if sa:
         header.append(f"  TP / PP / EP:       {sa.tp_size}/{sa.pp_size}/{sa.ep_size}")
         header.append(f"  mem-fraction-static: {sa.mem_fraction_static}")
         header.append(f"  kv-cache-dtype:     {sa.kv_cache_dtype}")
+    if parsed.final_info and parsed.final_info.context_len > 0:
+        header.append(f"  Context length:     {parsed.final_info.context_len} tokens")
     if sa and sa.disable_radix_cache:
         header.append(f"  radix-cache:        disabled")
     header.append("")
@@ -1500,6 +1533,9 @@ def generate_json_report(
             "available_kv_cache_gib": parsed.vllm.available_kv_cache_gib,
             "cuda_graph_gib": parsed.vllm.cuda_graph_gib,
             "gpu_kv_cache_tokens": parsed.vllm.gpu_kv_cache_tokens,
+            "kv_capacity_scope": parsed.vllm.kv_capacity_scope,
+            "max_num_seqs": parsed.vllm.max_num_seqs,
+            "max_num_active_seqs": parsed.vllm.max_num_active_seqs,
             "max_model_len": parsed.vllm.max_model_len,
             "maximum_concurrency": parsed.vllm.maximum_concurrency,
             "mem_fraction_static": None,
@@ -1527,14 +1563,16 @@ def generate_json_report(
     if parsed.final_info:
         report["max_total_num_tokens"] = parsed.final_info.max_total_num_tokens
         report["max_running_requests"] = parsed.final_info.max_running_requests
+        report["context_len"] = parsed.final_info.context_len or None
 
     for est in concurrency:
-        report["concurrency"].append(
-            {
-                "request_tokens": est.request_tokens,
-                "max_concurrent": est.max_concurrent,
-            }
-        )
+        row = {
+            "request_tokens": est.request_tokens,
+            "max_concurrent": est.max_concurrent,
+        }
+        if est.exceeds_context:
+            row["reason"] = "exceeds_context_length"
+        report["concurrency"].append(row)
 
     if mc:
         report["model_config"] = {
@@ -1578,7 +1616,7 @@ def main():
     parser.add_argument(
         "--request-tokens",
         default=None,
-        help="Comma-separated request token lengths for concurrency estimate (default: 4096,6144,8192)",
+        help="Comma-separated total request lengths (prompt + output tokens) for concurrency estimate (default: 4096,6144,8192)",
     )
     parser.add_argument(
         "--format",
@@ -1623,31 +1661,8 @@ def main():
     else:
         gpu_key = infer_gpu_from_log(parsed, gpu_specs, args.target_rank)
 
-    # Get HBM
-    gpu_hbm_gib = 0.0
-    if gpu_key and gpu_key in gpu_specs:
-        gpu_hbm_gib = gpu_specs[gpu_key].get("hbm_gb", 0)
-    else:
-        # Try to infer from nvidia-smi or log
-        card = next(
-            (entry for entry in smi_entries if entry.index == args.target_rank), None
-        )
-        if card:
-            total_mib = card.memory_used_mib + card.memory_free_mib
-            gpu_hbm_gib = total_mib / 1024.0
-        elif parsed.checkpoints:
-            # avail_before_weight + ~2GB framework = approximate HBM
-            for ck in parsed.checkpoints:
-                if ck.label == "load_weight_begin" and ck.rank == args.target_rank:
-                    gpu_hbm_gib = ck.avail_gb + 2.0  # rough estimate
-                    break
-
-    if gpu_hbm_gib == 0:
-        print(
-            "Warning: Could not determine GPU HBM size. Use --gpu flag.",
-            file=sys.stderr,
-        )
-        gpu_hbm_gib = 0  # keep total unknown; do not invent a SKU capacity
+    # decompose_memory prefers a logged/measured total over the SKU fallback.
+    gpu_hbm_gib = gpu_specs.get(gpu_key, {}).get("hbm_gb", 0.0)
 
     # Load model config
     mc = None
@@ -1657,6 +1672,11 @@ def main():
     # Decompose memory
     bd = decompose_memory(parsed, gpu_hbm_gib, smi_entries, args.target_rank)
     gpu_hbm_gib = bd.gpu_hbm_gib  # use the measured/logged total in every report
+    if gpu_hbm_gib == 0:
+        print(
+            "Warning: Could not determine GPU HBM size. Supply --nvidia-smi-file or --gpu.",
+            file=sys.stderr,
+        )
 
     # Concurrency estimation
     concurrency = []

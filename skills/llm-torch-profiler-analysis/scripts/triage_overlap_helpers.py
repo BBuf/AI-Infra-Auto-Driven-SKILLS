@@ -496,12 +496,17 @@ def extract_kernel_events(
             continue
         tid = str(event.get("tid"))
         args = event.get("args", {}) or {}
-        stream = (
-            args.get("stream")
-            or args.get("cuda_stream")
-            or thread_names.get((pid, tid))
-            or f"tid={tid}"
+        # Graph-lane exports retain the hardware stream in original_stream.
+        stream = next(
+            (
+                args[key]
+                for key in ("original_stream", "stream", "cuda_stream")
+                if args.get(key) is not None and args[key] != ""
+            ),
+            None,
         )
+        if stream is None:
+            stream = thread_names.get((pid, tid)) or f"tid={tid}"
         correlation = coerce_optional_int(args.get("correlation"))
         external_id = coerce_optional_int(args.get("External id"))
         if external_id is None and correlation is not None:

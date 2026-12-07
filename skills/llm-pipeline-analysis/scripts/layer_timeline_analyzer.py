@@ -26,14 +26,14 @@ from collections import defaultdict
 
 from model_profiles import (
     ModelProfile,
-    checked_anchor_indices,
     choose_anchor,
-    configure_anchor_profile,
     get_profile,
     infer_profile,
+    last_kernel_end,
     layer_label,
     normalize_compress_ratios,
     normalize_model_config,
+    resolve_layer_trace,
     select_gpu,
 )
 
@@ -48,11 +48,6 @@ def load_trace(path):
 
 
 # ── layer boundary detection ──────────────────────────────────────────────
-
-
-def find_layer_boundaries(gpu_kernels, anchor_kernel: str):
-    """Return sorted indices of anchor kernels in the trace."""
-    return [i for i, e in enumerate(gpu_kernels) if anchor_kernel in e.get("name", "")]
 
 
 def find_anchor_kernel(gpu_kernels, profile: ModelProfile) -> str:
@@ -154,9 +149,11 @@ def get_layer_info(
 
     # Wall-clock time
     first_k = gpu_kernels[anchor_indices[layer_blocks[0]]]
-    last_k = gpu_kernels[anchor_indices[next_layer_start] - 1]
+    end_us = last_kernel_end(
+        gpu_kernels[anchor_indices[layer_blocks[0]] : anchor_indices[next_layer_start]]
+    )
     info["wall_start_us"] = first_k.get("ts", 0)
-    info["wall_end_us"] = last_k.get("ts", 0) + last_k.get("dur", 0)
+    info["wall_end_us"] = end_us
     info["wall_us"] = info["wall_end_us"] - info["wall_start_us"]
 
     # Count AllReduce kernels
@@ -245,10 +242,12 @@ def print_all_passes_summary(
             break
 
         first_k = gpu_kernels[anchor_indices[base]]
-        last_k = gpu_kernels[anchor_indices[base + blocks_per_pass] - 1]
+        end_us = last_kernel_end(
+            gpu_kernels[anchor_indices[base] : anchor_indices[base + blocks_per_pass]]
+        )
 
         start_s = (first_k.get("ts", 0) - trace_start) / 1e6
-        end_s = (last_k.get("ts", 0) + last_k.get("dur", 0) - trace_start) / 1e6
+        end_s = (end_us - trace_start) / 1e6
         duration_ms = (end_s - start_s) * 1000
         avg_layer = duration_ms / num_layers
 
@@ -256,7 +255,7 @@ def print_all_passes_summary(
         info0 = get_layer_info(gpu_kernels, anchor_indices, p, 0, num_layers, profile)
         l0_ms = info0["wall_us"] / 1000 if info0 else 0
 
-        notes = "cold-start" if p == 0 else ""
+        notes = "first captured" if p == 0 else ""
         if p > 0 and info0:
             info0_prev = get_layer_info(
                 gpu_kernels, anchor_indices, p - 1, 0, num_layers, profile
@@ -268,7 +267,7 @@ def print_all_passes_summary(
                     else 0
                 )
                 if abs(growth - 1.0) < 0.05 and p > 2:
-                    notes = "steady-state"
+                    notes = "similar layer 0"
                 elif growth > 1.5:
                     notes = f"growing {growth:.1f}x"
 
@@ -289,12 +288,18 @@ def print_layer_detail(
     profile: ModelProfile,
 ):
     """Print per-layer detail for a chosen forward pass."""
+    attention = (
+        "attention"
+        if any(key == "attention" for _, key, _ in profile.category_rules)
+        else "mla"
+    )
+    attention_label = "Attn" if attention == "attention" else "MLA"
     print(f"\n{'=':>100s}")
     print(f"  Forward Pass #{fwd_pass} — Per-Layer Detail")
     print(f"{'=':>100s}")
     print(
         f"\n{'L':>3s} {'c_r':>4s} {'Type':<12s} {'Wall(ms)':>9s} {'SumDur(ms)':>10s} "
-        f"{'MLA':>7s} {'MoE':>7s} {'GEMM':>7s} {'NCCL':>6s} {'MHC':>6s} "
+        f"{attention_label:>7s} {'MoE':>7s} {'GEMM':>7s} {'NCCL':>6s} {'MHC':>6s} "
         f"{'Hadam':>6s} {'AR#':>4s} {'K#':>4s}"
     )
     print("-" * 100)
@@ -316,7 +321,7 @@ def print_layer_detail(
 
         print(
             f"  {layer_id:>2d}  {cr:>3d} {ltype:<12s} {info['wall_us']/1000:>8.2f} "
-            f"{info['total']/1000:>9.2f} {info.get('mla',0)/1000:>6.1f} "
+            f"{info['total']/1000:>9.2f} {info.get(attention,0)/1000:>6.1f} "
             f"{info.get('moe',0)/1000:>6.1f} {gemm/1000:>6.1f} "
             f"{info.get('allreduce',0)/1000:>5.1f} {mhc/1000:>5.1f} "
             f"{info.get('hadamard',0)/1000:>5.1f} {info.get('ar_count',0):>3d} "
@@ -334,6 +339,12 @@ def print_cluster_stats(
     profile: ModelProfile,
 ):
     """Print aggregate statistics by layer cluster."""
+    attention = (
+        "attention"
+        if any(key == "attention" for _, key, _ in profile.category_rules)
+        else "mla"
+    )
+    attention_label = "Attn%" if attention == "attention" else "MLA%"
     clusters = defaultdict(list)
     for layer_id in range(num_layers):
         info = get_layer_info(
@@ -348,7 +359,7 @@ def print_cluster_stats(
 
     print(
         f"\n{'Cluster':<16s} {'#':>3s} {'Avg Wall(ms)':>12s} {'Avg Sum(ms)':>11s} "
-        f"{'MLA%':>6s} {'MoE%':>6s} {'GEMM%':>6s} {'NCCL%':>6s} {'MHC%':>6s} {'Hadam%':>7s}"
+        f"{attention_label:>6s} {'MoE%':>6s} {'GEMM%':>6s} {'NCCL%':>6s} {'MHC%':>6s} {'Hadam%':>7s}"
     )
     print("-" * 85)
 
@@ -382,7 +393,7 @@ def print_cluster_stats(
 
         print(
             f"  {name:<14s} {n:>3d} {avg_wall:>11.2f} {avg_sum:>10.2f} "
-            f"{pct('mla'):>5.1f}% {pct('moe'):>5.1f}% {gemm_pct:>5.1f}% "
+            f"{pct(attention):>5.1f}% {pct('moe'):>5.1f}% {gemm_pct:>5.1f}% "
             f"{pct('allreduce'):>5.1f}% {pct_prefix('mhc'):>5.1f}% {pct('hadamard'):>6.1f}%"
         )
 
@@ -441,11 +452,6 @@ def main():
     else:
         profile = infer_profile(config)
 
-    # Determine anchor kernel
-    anchor_kernel = args.anchor_kernel or find_anchor_kernel(gpu, profile)
-    profile = configure_anchor_profile(profile, anchor_kernel, args.blocks_per_layer)
-    anchor_indices = find_layer_boundaries(gpu, anchor_kernel)
-
     compress_ratios = get_compress_ratios(config)
     num_hash_layers = config.get("num_hash_layers", 0)
     trace_start = min(
@@ -456,8 +462,15 @@ def main():
     if not num_layers or num_layers < 1:
         raise ValueError("Verified layer count required: pass --num-layers or --config")
 
-    anchor_indices = checked_anchor_indices(
-        gpu, anchor_kernel, num_layers, profile.blocks_per_layer, args.anchor_offset
+    selected_kernel_count = len(gpu)
+    gpu, anchor_indices, profile, anchor_kernel = resolve_layer_trace(
+        gpu,
+        profile,
+        config,
+        num_layers,
+        args.anchor_kernel,
+        args.blocks_per_layer,
+        args.anchor_offset,
     )
     bpl = profile.blocks_per_layer
     blocks_per_pass = num_layers * bpl
@@ -465,7 +478,9 @@ def main():
 
     print(f"Trace: {args.trace}")
     print(f"Profile: {profile.name}, anchor: {anchor_kernel}, blocks/layer: {bpl}")
-    print(f"GPU kernels: {len(gpu)}, anchor blocks: {len(anchor_indices)}")
+    print(
+        f"GPU kernels: {selected_kernel_count}, anchor blocks: {len(anchor_indices) - 1}"
+    )
     print(
         f"Detected: {num_layers} layers, {blocks_per_pass} blocks/pass, {n_passes} forward passes"
     )

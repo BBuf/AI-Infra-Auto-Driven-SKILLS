@@ -10,15 +10,23 @@ import json
 import math
 from collections import defaultdict
 from decimal import Decimal
+from itertools import accumulate
 from pathlib import Path
+from typing import NamedTuple
 
-from add_layer_track import event_list, finite_time, read_trace, write_trace
+from add_layer_track import (
+    event_list,
+    finite_time,
+    read_trace,
+    recorded_stream,
+    write_trace,
+)
 
 ACTIVITY = {"kernel", "gpu_memcpy", "gpu_memset"}
 PROVENANCE = "_compact_gpu_track"
 NOTICE = (
     "Synthetic GPU display lanes, NOT CUDA streams or runtime stream reduction. "
-    "Kernel names, ts/dur, original args.stream and CPU events are unchanged. "
+    "Kernel names, ts/dur, recorded stream fields and CPU events are unchanged. "
     "Original pid/tid and source event index are in each relocated event's "
     "args._compact_gpu_track. Use the original trace for stream scheduling analysis."
 )
@@ -37,6 +45,44 @@ def bounds_ns(event):
         math.floor(min(start, ts * 1000)),
         math.ceil(max(start, ts * 1000)) + math.ceil(max(duration, dur * 1000)),
     )
+
+
+class ActivityInterval(NamedTuple):
+    start: int | float
+    end: int | float
+    lane_tid: int
+    correlation: int | str | None
+
+
+def flow_matches(event, intervals, starts, max_ends):
+    ts = event.get("ts")
+    if not finite_time(ts):
+        raise ValueError("GPU flow has invalid timestamp")
+    first = bisect.bisect_left(starts, ts)
+    last = bisect.bisect_right(starts, ts, lo=first)
+    exact = intervals[first:last]
+    flow_id = event.get("id") if event.get("cat") == "ac2g" else None
+    if flow_id is not None:
+        # Kineto CUDA ac2g uses the CUPTI correlation ID. A graph-lane export
+        # can put multiple simultaneous activities on the same display track.
+        confirmed = [item for item in exact if item.correlation == flow_id]
+        if confirmed:
+            return confirmed
+    elif exact:
+        return exact
+
+    # A nonstandard endpoint can be inside the intended activity even when a
+    # different activity starts exactly here. Only scan intervals still in play.
+    left = bisect.bisect_left(max_ends, ts, hi=first)
+    enclosing = [item for item in intervals[left:first] if ts <= item.end]
+    if flow_id is not None:
+        confirmed = [item for item in enclosing if item.correlation == flow_id]
+        if confirmed:
+            return confirmed
+    candidates = exact or enclosing
+    if flow_id is not None and any(item.correlation is not None for item in candidates):
+        return []
+    return candidates
 
 
 def compact(document, *, max_lanes=10, pid=None):
@@ -112,7 +158,12 @@ def compact(document, *, max_lanes=10, pid=None):
             replacements[index] = (display_pid, tid)
             if kind == "activity":
                 by_original_track[(event["pid"], event["tid"])].append(
-                    (event["ts"], event["ts"] + event["dur"], index, tid)
+                    ActivityInterval(
+                        event["ts"],
+                        event["ts"] + event["dur"],
+                        tid,
+                        event.get("args", {}).get("correlation"),
+                    )
                 )
         for lane, tid in enumerate(lane_tids):
             label = (
@@ -144,10 +195,11 @@ def compact(document, *, max_lanes=10, pid=None):
                 display_pid=display_pid,
                 device=device,
                 kind=kind,
-                original_streams=len({e["tid"] for _, e in items}),
+                source_tracks=len({e["tid"] for _, e in items}),
+                original_streams=len({recorded_stream(e) for _, e in items}),
                 original_kernel_streams=len(
                     {
-                        e["tid"]
+                        recorded_stream(e)
                         for _, e in items
                         if "kernel" in e.get("cat", "").split(",")
                     }
@@ -162,9 +214,11 @@ def compact(document, *, max_lanes=10, pid=None):
         )
 
     starts = {}
+    max_ends = {}
     for key, intervals in by_original_track.items():
-        intervals.sort()
-        starts[key] = [item[0] for item in intervals]
+        intervals.sort(key=lambda item: item.start)
+        starts[key] = [item.start for item in intervals]
+        max_ends[key] = list(accumulate((item.end for item in intervals), max))
     relocated_tracks = {(events[i]["pid"], events[i]["tid"]) for i in replacements}
     retired = []
     flows = 0
@@ -178,21 +232,17 @@ def compact(document, *, max_lanes=10, pid=None):
         ):
             retired.append(dict(source_event_index=index, event=event))
         elif event.get("ph") in ("s", "t", "f"):
-            intervals = by_original_track.get(key, [])
-            ts = event.get("ts")
-            if not finite_time(ts):
-                raise ValueError("GPU flow has invalid timestamp")
-            pos = bisect.bisect_right(starts.get(key, []), ts)
-            # Prefer the exact kernel start (Torch ac2g), then a unique containing
-            # interval. Ambiguous bindings must not silently point at another op.
-            matches = [item for item in intervals[:pos] if item[0] == ts]
-            if not matches:
-                matches = [item for item in intervals[:pos] if item[0] <= ts <= item[1]]
+            matches = flow_matches(
+                event,
+                by_original_track.get(key, []),
+                starts.get(key, []),
+                max_ends.get(key, []),
+            )
             if len(matches) != 1:
                 raise ValueError(
                     f"Cannot uniquely bind GPU flow at source event {index}"
                 )
-            replacements[index] = (event["pid"], matches[0][3])
+            replacements[index] = (event["pid"], matches[0].lane_tid)
             flows += 1
         else:
             raise ValueError(

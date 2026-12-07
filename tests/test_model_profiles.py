@@ -362,7 +362,9 @@ class TestHotKernelOutput(unittest.TestCase):
             [k["name"] for k in payload["kernels"]],
             ["hot_a", "hot_b", "short", "tiny"],
         )
-        self.assertEqual(payload["metadata"]["wall_us"], 35)
+        self.assertEqual([k["ts"] for k in payload["kernels"]], [10, 20, 0, 30])
+        self.assertEqual(payload["metadata"]["wall_us"], 70)
+        self.assertEqual(payload["metadata"]["total_dur_us"], 115)
 
     def test_json_comparison_is_one_machine_readable_document(self):
         comparison = [
@@ -941,3 +943,60 @@ def test_minicpm5_measured_gate_and_trace_layer(tmp_path):
     invalid = subprocess.run(command + args, capture_output=True, text=True)
     assert invalid.returncode != 0
     assert 'metadata.layer_id' in invalid.stderr
+
+
+def test_sglang_llama_residual_boundaries_and_operand_types():
+    profiles = load_profiles()
+    breakdown = load_breakdown()
+    timeline = load_timeline()
+    config = {"model_type": "llama", "num_hidden_layers": 2}
+    profile = profiles.infer_profile(config)
+
+    def norm(mode):
+        return f"void sglang::rmsnorm_kernel<bf16, (sglang::RMSNormMode){mode}, 8>()"
+
+    names = ["embedding", norm(0), "fmhaSm103aKernel_QkvBfloat16PagedKv",
+             norm(1), "mlp", norm(1), "sglang::fused_rope_kernel", norm(1),
+             "mlp", norm(1), "output_head", "sampler"]
+    gpu = [{"name": name, "ts": i * 10, "dur": 1} for i, name in enumerate(names * 2)]
+    # This launch on another stream finishes after the final launch of L0.
+    gpu[2]["dur"] = 24
+    view, indices, selected, _ = profiles.resolve_layer_trace(gpu, profile, config, 2, None, None, 0)
+    assert indices == list(range(0, 17, 2))
+    for fwd in range(2):
+        first = breakdown.get_layer_kernels(view, indices, fwd, 0, 2, selected)
+        assert [(k["name"], k["half"]) for k in first] == [
+            (norm(0), "attn"), (names[2], "attn"), (norm(1), "ffn"), ("mlp", "ffn")]
+        second = breakdown.get_layer_kernels(view, indices, fwd, 1, 2, selected)
+        assert [k["name"] for k in second] == names[5:9]
+        assert [k["idx"] for k in second] == [fwd * len(names) + j for j in range(5, 9)]
+    assert timeline.get_layer_info(view, indices, 0, 0, 2, selected)["wall_end_us"] == 44
+    cases = {
+        names[2]: "attention",
+        "BlackwellDualGemmKernel_X_unquantized_tensorptrbf16align_tensorptrbf16align": "gemm_bf16",
+        "TgvGemmCuteExtKernel_X_outbfloat16_tensorptrbf16align_tensorptrbf16align": "gemm_bf16",
+        "BlackwellDualGemmKernel_X_quantized_tensorptrfp8align_tensorptrbf16align": "quant",
+        "TgvGemmCuteExtKernel_X_outbfloat16_tensorptrbf16align_tensorptrfp8align": "other",
+    }
+    for name, expected in cases.items():
+        assert breakdown.classify_kernel_key(name, selected) == expected
+
+    truncated = gpu[:9]
+    with unittest.TestCase().assertRaisesRegex(ValueError, "Incomplete or incompatible"):
+        profiles.resolve_layer_trace(truncated, profile, config, 2, None, None, 0)
+    mixed = [dict(k) for k in gpu]
+    mixed[3]["name"] = norm(3)
+    with unittest.TestCase().assertRaisesRegex(ValueError, "Incomplete or incompatible"):
+        profiles.resolve_layer_trace(mixed, profile, config, 2, None, None, 0)
+
+    # Unknown wrapper, different explicit profile and unrecognized (legacy)
+    # backend retain their existing fallback / manually selected anchor.
+    nested = profiles.normalize_model_config({"model_type": "wrapper", "text_config": config})
+    for cfg, explicit in [(nested, profile), (config, profiles.get_profile("generic"))]:
+        with unittest.TestCase().assertRaisesRegex(ValueError, "verified once-per-layer"):
+            profiles.resolve_layer_trace(gpu, explicit, cfg, 2, None, None, 0)
+    manual, idx, _, desc = profiles.resolve_layer_trace(gpu, profile, config, 2, "mlp", 1, 0)
+    assert manual is gpu and idx == [4, 8, 16, 20, 24] and desc == "mlp"
+    legacy = [{"name": "fused_add_rms_norm"}] * 4
+    original, idx, _, desc = profiles.resolve_layer_trace(legacy, profile, config, 2, None, None, 0)
+    assert original is legacy and idx == [0, 1, 2, 3, 4] and desc == "fused_add_rms_norm"

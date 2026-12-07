@@ -88,6 +88,91 @@ def test_many_streams_pack_without_modifying_timing_or_cpu_and_keep_flows():
             assert event["tid"] == target["tid"]
 
 
+def test_pytorch_graph_lanes_keep_physical_streams_and_correlated_flow_targets():
+    events = []
+    for stream, correlation, name in ((0, 101, "first"), (17, 202, "second")):
+        activity = kernel(10, 7)
+        activity["name"] = name
+        # PyTorch graph_lanes="all" has put both kernels on display tid 7.
+        activity["args"].update(original_stream=stream, correlation=correlation)
+        events.extend(
+            [
+                dict(ph="s", cat="ac2g", id=correlation, pid=30, tid=1, ts=1),
+                activity,
+                dict(ph="f", cat="ac2g", id=correlation, pid=0, tid=7, ts=10, bp="e"),
+            ]
+        )
+    source = {"cudaGraphInlineAnnotated": True, "traceEvents": events}
+    view, report = module.compact(source)
+    assert restore(view, report) == events
+    assert view["cudaGraphInlineAnnotated"] is True
+    group = report["groups"][0]
+    assert (
+        group["source_tracks"],
+        group["original_kernel_streams"],
+        group["lanes"],
+    ) == (1, 2, 2)
+    kernels = {
+        e["args"]["correlation"]: e
+        for e in view["traceEvents"]
+        if e.get("cat") == "kernel"
+    }
+    for event in view["traceEvents"]:
+        if event.get("ph") == "f":
+            assert event["tid"] == kernels[event["id"]]["tid"]
+        if event.get("ph") == "s":
+            assert event in events
+    assert kernels[101]["tid"] != kernels[202]["tid"]
+    assert kernels[101]["args"]["stream"] == 7
+    assert kernels[101]["args"]["original_stream"] == 0
+
+
+@pytest.mark.parametrize(
+    "category, flow_id", [("ac2g", 999), ("fwdbwd", 12), ("ac2g", 12)]
+)
+def test_same_timestamp_needs_one_supported_correlation(category, flow_id):
+    first, second = kernel(10, 7), kernel(10, 7)
+    first["args"]["correlation"] = 12
+    second["args"]["correlation"] = 12 if category == "ac2g" else 15
+    flow = dict(ph="f", cat=category, id=flow_id, pid=0, tid=7, ts=10)
+    with pytest.raises(ValueError, match="uniquely bind"):
+        module.compact([first, second, flow])
+
+
+def test_correlation_can_select_enclosing_activity_over_unrelated_exact_start():
+    first = kernel(1, 7, dur=12)
+    first["args"]["correlation"] = 21
+    second = kernel(5, 7)
+    second["args"]["correlation"] = 22
+    flow = dict(ph="f", cat="ac2g", id=21, pid=0, tid=7, ts=5)
+    view, report = module.compact([first, second, flow])
+    assert view[2]["tid"] == view[0]["tid"] != view[1]["tid"]
+    assert restore(view, report) == [first, second, flow]
+    with pytest.raises(ValueError, match="uniquely bind"):
+        module.compact([second, flow])
+    del second["args"]["correlation"]
+    view, _ = module.compact([second, flow])
+    assert view[1]["tid"] == view[0]["tid"]
+
+
+def test_three_step_flow_and_unrelated_async_scopes_survive_compaction():
+    events = [
+        dict(ph="s", cat="pipeline", id=9, pid=12, tid=3, ts=0),
+        dict(ph="b", cat="host_scope", name="request", id=4, pid=12, tid=3, ts=0),
+        kernel(3, 7),
+        dict(ph="t", cat="pipeline", id=9, pid=0, tid=7, ts=4),
+        kernel(8, 11, device=1),
+        dict(ph="f", cat="pipeline", id=9, pid=0, tid=11, ts=8, bp="e"),
+        dict(ph="e", cat="host_scope", name="request", id=4, pid=12, tid=4, ts=15),
+    ]
+    view, report = module.compact(events)
+    assert report["relocated_flows"] == 2
+    assert view[3]["tid"] == view[2]["tid"]
+    assert view[5]["tid"] == view[4]["tid"] != view[3]["tid"]
+    assert [view[i] for i in (0, 1, 6)] == [events[i] for i in (0, 1, 6)]
+    assert restore(view, report) == events
+
+
 def test_overlapping_same_stream_and_touching_intervals_are_flat():
     events = [kernel(0, 10), kernel(2, 10), kernel(5, 11), kernel(7, 11)]
     result, report = module.compact(events)

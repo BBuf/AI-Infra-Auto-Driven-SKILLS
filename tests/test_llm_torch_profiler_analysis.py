@@ -374,6 +374,23 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
                 ["worker.trace.json"],
             )
 
+    def test_overlap_uses_recorded_stream_even_when_display_lanes_differ(self):
+        for first, second, expected_overlap in (
+            ({"stream": 7, "original_stream": 0}, {"stream": 7, "original_stream": 25}, 2),
+            ({"stream": 7, "original_stream": 0}, {"stream": 8, "original_stream": 0}, 0),
+            ({"stream": 0}, {"cuda_stream": 0}, 0),
+        ):
+            with self.subTest(first=first, second=second):
+                trace = {"traceEvents": [
+                    {**duration_event("kernel", "A", 0, 4), "tid": first.get("stream", 2), "args": first},
+                    {**duration_event("kernel", "B", 1, 2), "tid": second.get("stream", 3), "args": second},
+                ]}
+                kernels, _ = self.mod.overlap_helpers.extract_kernel_events(trace, None)
+                self.assertEqual(kernels[0].stream, "0")
+                timing = self.mod.overlap_helpers.analyze_overlap(kernels)
+                self.assertEqual(timing["total_busy_us"], 4)
+                self.assertEqual(timing["total_overlap_us"], expected_overlap)
+
     def test_annotations_split_real_phases_inside_a_labeled_capture(self):
         names = [
             (

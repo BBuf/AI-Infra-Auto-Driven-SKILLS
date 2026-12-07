@@ -56,7 +56,7 @@ Current vLLM V1 logs instead expose:
 - `Model loading took ... GiB`
 - `Available KV cache memory: ... GiB`
 - `Graph capturing finished ... took ... GiB`
-- `<device> KV cache size: ... tokens, Maximum concurrency for ... tokens per request: ...x`
+- `<device> KV cache size: ... tokens, Maximum concurrency for ... tokens per request: ...x` (HiSparse can report `<device> + host`)
 - `Free memory on device (F/T GiB) ... Current kv cache memory in use is K GiB` (INFO)
 - `CUDA graph pool memory: A GiB (actual), E GiB (estimated), ...`
 - `Initial free memory X GiB, reserved Y GiB memory for KV Cache ...` (explicit KV bytes)
@@ -101,8 +101,16 @@ The analyzer prints:
 5. **Tuning notes**: configuration changes that may increase capacity
 
 For vLLM, the report also includes a `vLLM Startup Evidence` section. Values
-that are not present in the log stay unknown; do not translate them into
-SGLang-only fields.
+such as `6512.00x` describe KV capacity at the logged model length. A server
+started with `max_num_seqs=4` can still run at most four sequences at once.
+On vLLM versions with `max_num_active_seqs`, that setting can further limit
+admission while retaining a larger runner slot count.
+Use prompt plus generated tokens for `--request-tokens`. Totals above the
+logged context length return zero with `reason: exceeds_context_length` in
+JSON. When the scheduler cap is absent, report the KV-based estimate and
+mark the request limit unknown. For hybrid pools, shorter-length estimates
+also depend on block rounding and the mix of KV groups. See the
+[log formats and calculations](references/log-patterns.md#vllm-patterns).
 
 ## When To Use It
 

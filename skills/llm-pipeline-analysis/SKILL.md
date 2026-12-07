@@ -95,13 +95,30 @@ counts. Mixed ranks/devices and a count residue modulo `N*K` are rejected.
 A divisible count is necessary but insufficient: separate target/draft phases,
 MTP/DSPARK passes and TBO microbatches first. K3's extra output aggregation
 requires a phase-filtered trace for these timing analyzers; the layer-track
-helper supports the extra anchor explicitly. The final selected pass ends at
-the selected GPU event boundary, which must itself be verified as a complete
-pass. Anchors are navigation intervals; cross-stream kernels may overlap them.
+helper supports the extra anchor explicitly. For substring anchors, the final interval reaches the end of the selected GPU kernels. Verify that the resulting interval covers the intended layer. Each wall span runs from the first included GPU launch to the latest completion among its kernels. Concurrent streams can overlap adjacent spans.
+
+For a direct Llama checkpoint, all three scripts recognize the SGLang
+`sglang::rmsnorm_kernel` mode sequence. The first input norm is plain (0), then
+each remaining sublayer starts with fused add-norm (1). The last fused norm
+belongs to the model output. Supply the checkpoint config and select a single
+rank containing the full stack. The analyzer starts at the plain norm, excludes
+the final norm and any token sampling, and validates this cadence for every
+pass. Splitting on mode 1 alone shifts the attention and FFN halves by one.
+[SGLang layer stages](https://github.com/sgl-project/sglang/blob/32e022c79f5d6bb8e0267781dd52f13e18b65dd4/python/sglang/srt/models/llama.py#L412-L426),
+[final norm](https://github.com/sgl-project/sglang/blob/32e022c79f5d6bb8e0267781dd52f13e18b65dd4/python/sglang/srt/models/llama.py#L498-L513),
+[CUDA norm modes](https://github.com/sgl-project/sglang/blob/32e022c79f5d6bb8e0267781dd52f13e18b65dd4/python/sglang/kernels/jit/csrc/elementwise/rmsnorm.cuh#L20-L27).
+
+The B300 MiniCPM5-1B capture used 24 Llama layers, TP1 and eager execution.
+The stage annotation identified one 30-token EXTEND and three single-request
+DECODE steps. Each of the 96 layer intervals contained one paged GQA attention
+kernel and one RoPE launch. Read stage annotations and the capture settings to
+distinguish prefill, decode and warm-up. The decoder GPU span covers only the
+selected stack, while a step annotation can also cover embedding, logits and
+other work. [MiniCPM5-1B checkpoint config](https://huggingface.co/openbmb/MiniCPM5-1B/blob/ac83f813ba7da263c51a9f3ec37c2072597e54af/config.json).
 
 For compiled vLLM traces, norms can lower to Inductor kernels. Capture a short
 mapping trace with explicit norm custom ops or eager execution and verify an
-attention/backend anchor on the actual measured trace.
+attention/backend anchor on the actual measured trace. [vLLM Llama residual path](https://github.com/vllm-project/vllm/blob/d83ffa9bd374e69ce77d5767480d5c2f77085ecb/vllm/model_executor/models/llama.py#L319-L330).
 
 Source audit 2026-10-05: [SGLang V4 dispatch](https://github.com/sgl-project/sglang/blob/b1bbd74f287f13ed1276b0403a01ebb55c597e93/python/sglang/srt/models/deepseek_v4.py),
 [mHC kernels](https://github.com/sgl-project/sglang/blob/b1bbd74f287f13ed1276b0403a01ebb55c597e93/python/sglang/kernels/ops/layernorm/mhc.py),
@@ -112,7 +129,7 @@ Source audit 2026-10-05: [SGLang V4 dispatch](https://github.com/sgl-project/sgl
 ### 1. `layer_timeline_analyzer.py` — Per-layer timeline and cluster stats
 
 ```bash
-# Show all forward passes summary (cold-start vs steady-state)
+# Show all recorded forward passes
 python3 scripts/layer_timeline_analyzer.py \
   --trace /path/to/TP-0.trace.json.gz \
   --config /path/to/config.json \
@@ -133,7 +150,7 @@ python3 scripts/layer_timeline_analyzer.py \
 The script prints:
 - Per-layer wall-clock time, sum-duration, and category breakdown (MLA, MoE, GEMM, NCCL, MHC, Hadamard)
 - Layer cluster statistics grouped by type (CSA_C4, HCA_C128, HASH, etc.)
-- All-passes summary showing cold-start → steady-state growth
+- All-passes summary showing the first captured pass and subsequent layer-0 timing changes
 
 Automatic steady-state selection requires two consecutive layer-0 timing
 changes within 5%. It does not use an absolute latency threshold, so the same
@@ -203,7 +220,7 @@ python3 scripts/layer_timeline_analyzer.py \
   --trace $TRACE --config $CONFIG --show-all-passes
 ```
 
-Read the "all-passes" table. The first pass is cold-start (few tokens).
+Read the "all-passes" table. Establish warm-up history and token counts from the workload or trace annotations. The first captured pass may already be warm.
 Use the first relative-stability window selected by the script, or choose a
 pass explicitly when timings continue to change.
 
@@ -318,8 +335,8 @@ Include:
    - compress_ratios distribution (how many CSA_C4 / HCA_C128 / SWA_ONLY / HASH layers)
 3. **Per-batch forward passes summary table** (from `layer_timeline_analyzer.py --show-all-passes`):
    - Columns: Fwd#, Start(s), End(s), Duration(ms), Avg Layer(ms), First Layer(ms), Notes
-   - Identifies cold-start vs steady-state passes
-4. **Chosen forward pass**: index and rationale (cold-start vs steady-state)
+   - Report warm-up status when the capture records it
+4. **Chosen forward pass**: index, stage and rationale
 5. **Per-layer wall-clock and sum-duration table** (from `layer_timeline_analyzer.py --fwd-pass N`):
    - Columns: L, c_r, Type, Wall(ms), SumDur(ms), MLA, MoE, GEMM, NCCL, MHC, Hadam, AR#, K#
    - Each row is one layer, with layer type label
