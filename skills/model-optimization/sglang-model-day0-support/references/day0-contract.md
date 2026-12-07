@@ -147,7 +147,7 @@ and image revisions. Record missing public artifacts as blockers.
 
 In the bundle's Source Revisions table, use full Git commit IDs for
 GitHub and Hugging Face repositories. The offline validator checks that
-column when the public source is a repository URL. Check that each commit
+column for repository URLs, GitHub raw file downloads and GitHub Contents API URLs. A file link with a pinned commit must agree with the revision column. Check that each commit
 exists in its repository and that the running server consumed it. Narrative
 locks, package versions and image digests need their own verification.
 

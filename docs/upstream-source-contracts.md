@@ -128,6 +128,13 @@ scenarios have their own SLAs. Upstream's speed table used 1,024 input and
 
 ## Checkpoint identity in model planning
 
+When pinning a GitHub-hosted renderer or template, the Contents API can
+return a raw download URL for the same repository, revision and path.
+Compare a pinned `ref` or raw path with the release-lock commit. The
+Contents response's file `sha` identifies its blob.
+[GitHub Contents API](https://docs.github.com/en/rest/repos/contents#get-repository-content)
+· [Release lock](../skills/model-optimization/sglang-model-day0-support/references/day0-contract.md).
+
 For Qwen3-VL-Reranker-2B, compare the model and server templates using
 the arguments each expects. Supplying role-tagged messages and supplying
 separate query/document fields can render different prompts from the same
