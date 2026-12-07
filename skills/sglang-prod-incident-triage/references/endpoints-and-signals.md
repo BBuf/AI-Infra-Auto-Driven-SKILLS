@@ -134,6 +134,8 @@ What to look for:
 
 ### `/metrics`
 
+The artifact tool accepts raw or timestamped Prometheus text samples. An unavailable counter total appears as `null` in the JSON report.
+
 Prometheus endpoint, mounted only with `--enable-metrics` (otherwise 404).
 An absent counter is unknown. A reported zero is a measured zero. Histogram
 sums and counts in one scrape describe its cumulative observation period.

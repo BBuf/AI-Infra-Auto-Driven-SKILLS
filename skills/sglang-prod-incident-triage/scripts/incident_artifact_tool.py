@@ -18,7 +18,9 @@ from typing import Any, Dict, Optional, Sequence
 from urllib import error, parse, request
 
 METRIC_RE = re.compile(
-    r"^(?P<name>[^{\s]+)(?:\{(?P<labels>[^}]*)\})?\s+(?P<value>[-+]?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?)$"
+    r"^(?P<name>[^\s{]+)(?:\{(?P<labels>.*)\})?\s+"
+    r"(?P<value>[+-]?(?:(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][-+]?\d+)?|Inf)|NaN)"
+    r"(?:\s+[+-]?\d+)?$"
 )
 LABEL_RE = re.compile(r'([a-zA-Z_:][a-zA-Z0-9_:]*)="((?:[^"\\]|\\.)*)"')
 ENDPOINT_SPECS = (
@@ -232,7 +234,9 @@ def parse_labels(raw: Optional[str]) -> Dict[str, str]:
         return {}
     labels = {}
     for key, value in LABEL_RE.findall(raw):
-        labels[key] = bytes(value, "utf-8").decode("unicode_escape")
+        labels[key] = re.sub(
+            r'\\([n"\\])', lambda match: "\n" if match[1] == "n" else match[1], value
+        )
     return labels
 
 
@@ -256,7 +260,10 @@ def parse_metrics(metrics_text: str) -> Dict[str, list[dict[str, Any]]]:
 
 def metric_sum(metrics: Dict[str, list[dict[str, Any]]], name: str) -> Optional[float]:
     samples = metrics.get(name)
-    return sum(item["value"] for item in samples) if samples else None
+    if not samples:
+        return None
+    total = sum(item["value"] for item in samples)
+    return total if math.isfinite(total) else None
 
 
 def safe_div(
@@ -264,7 +271,10 @@ def safe_div(
 ) -> Optional[float]:
     if numerator is None or denominator in (None, 0):
         return None
-    return numerator / denominator
+    if not math.isfinite(numerator) or not math.isfinite(denominator):
+        return None
+    ratio = numerator / denominator
+    return ratio if math.isfinite(ratio) else None
 
 
 def coalesce(*values: Any) -> Any:
@@ -294,20 +304,20 @@ def is_positive_number(value: Any, threshold: float = 0.0) -> bool:
 def compute_stage_averages(
     metrics: Dict[str, list[dict[str, Any]]], sum_name: str, count_name: str
 ) -> Dict[str, float]:
-    grouped_sum: Dict[str, float] = defaultdict(float)
-    grouped_count: Dict[str, float] = defaultdict(float)
+    grouped_sum: Dict[tuple[str, str], float] = defaultdict(float)
+    grouped_count: Dict[tuple[str, str], float] = defaultdict(float)
     for item in metrics.get(sum_name, []):
         stage = item["labels"].get("stage", "")
         rank = item["labels"].get("tp_rank", "")
-        grouped_sum[f"{stage}|{rank}"] += item["value"]
+        grouped_sum[stage, rank] += item["value"]
     for item in metrics.get(count_name, []):
         stage = item["labels"].get("stage", "")
         rank = item["labels"].get("tp_rank", "")
-        grouped_count[f"{stage}|{rank}"] += item["value"]
+        grouped_count[stage, rank] += item["value"]
 
     result: Dict[str, float] = {}
     for key, total_sum in grouped_sum.items():
-        stage, _rank = key.split("|", 1)
+        stage, _rank = key
         avg = safe_div(total_sum, grouped_count.get(key))
         if avg is None:
             continue

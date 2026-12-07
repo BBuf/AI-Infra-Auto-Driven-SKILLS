@@ -192,3 +192,19 @@ def test_damaged_endpoint_keeps_other_evidence_and_reports_affected_files(tmp_pa
     assert summary["health"]["ready_ok"] is None
     assert set(summary["invalid_artifacts"]) == {"loads_all.json", "server_info.json", "ready.txt.error.json"}
     assert "loads_all.json" in MODULE.render_bundle_text(summary)
+
+
+def test_timestamped_scrape_preserves_stage_labels_and_missing_totals(tmp_path):
+    stage = r'stage="预填}|\"hot\"\\cold\nend",tp_rank="1"'
+    (tmp_path / "metrics.txt").write_text(
+        'sglang:num_requests_total{worker="one"} 12 1700000000000\n'
+        'sglang:prompt_tokens_total{worker="one"} 8. 1700000000000\n'
+        'sglang:prompt_tokens_total{worker="two"} NaN 1700000000000\n'
+        f'sglang:per_stage_req_latency_seconds_sum{{{stage}}} .75 1700000000000\n'
+        f'sglang:per_stage_req_latency_seconds_count{{{stage}}} 3 1700000000000\n'
+    )
+    summary = MODULE.build_bundle_summary(tmp_path)
+    assert summary["metrics"]["request_count"] == 12
+    assert summary["metrics"]["prompt_tokens_total"] is None
+    assert summary["metrics"]["stage_avg_seconds_max_tp_rank"] == {'预填}|"hot"\\cold\nend': .25}
+    json.dumps(summary, allow_nan=False)
