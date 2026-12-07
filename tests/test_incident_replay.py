@@ -79,6 +79,21 @@ class TestReplayHttpHandling(unittest.TestCase):
         response.json.assert_not_called()
         response.iter_lines.assert_not_called()
 
+    def test_replay_uses_target_url_and_normal_api_key(self):
+        for options, url, headers in [
+            ({}, "http://host:30123/generate", {}),
+            ({"base_url": "https://gateway/sglang/", "token": "serving-key"},
+             "https://gateway/sglang/generate", {"Authorization": "Bearer serving-key"}),
+        ]:
+            with self.subTest(url=url):
+                args = SimpleNamespace(host="host", port=30123, speed=1, ignore_eos=False, timeout=10, **options)
+                response = Mock(status_code=200)
+                response.json.return_value = {"meta_info": {"id": "r"}}
+                with patch.object(self.mod.requests, "post", return_value=response) as post, patch("builtins.print"):
+                    self.mod.run_one_request(({"text": "test"}, {}, 1, 1), args, 0, 1, 0)
+                assert post.call_args.args == (url,)
+                assert post.call_args.kwargs["headers"] == headers
+
     def replay(self, response, *, stream=True, request=None):
         args = SimpleNamespace(
             host="localhost", port=30000, speed=2, ignore_eos=False, timeout=10

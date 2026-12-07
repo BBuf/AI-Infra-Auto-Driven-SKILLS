@@ -209,6 +209,10 @@ python3 scripts/replay_trusted_request_dump.py \
   --parallel 1
 ```
 
+For a keyed replay target, set `SGLANG_BEARER_TOKEN` to its serving API key.
+Use `--base-url https://serving.example/sglang` for an HTTPS endpoint with
+a gateway path prefix. The helper appends `/generate` to this URL.
+
 Check the replay exit status and the native generation result. SGLang can
 send a scheduler abort or an input error after the stream has opened with
 HTTP 200. The helper reads through the final event, reports batch outputs
