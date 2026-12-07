@@ -36,7 +36,9 @@ def kernel(name, ts, pid=7, tid=10, dur=2):
 def fixture_trace():
     # Two passes, changing streams, draft work in the gap, CPU/flow metadata.
     events = [
-        dict(ph="M", name="thread_name", pid=7, tid=1000000, args={"name": "occupied"}),
+        dict(ph="M", name="thread_name", ts=0, pid=7, tid=1000000, args={"name": "occupied"}),
+        dict(ph="c", cat="__metadata", name="clock_sync", ts=5, pid=42, tid=1,
+             args={"sync_id": "host-worker"}),
         dict(ph="X", cat="cpu_op", name="CPU scope", ts=90, dur=400, pid=42, tid=1),
         dict(ph="s", cat="forward_backward", name="flow", ts=95, pid=42, tid=1, id=3),
     ]

@@ -45,6 +45,9 @@ ALIAS_MAP = {
     "deepseek-v4-flash": "deepseek-v4-flash",
     "deepseek-v4-flash-base": "deepseek-v4-flash-base",
     "deepseek-v4-base": "deepseek-v4-flash-base",
+    "deepseek-ai/deepseek-v4.1-flash-1017": "deepseek-v4.1-flash",
+    "nvidia/deepseek-v4.1-flash-nvfp4": "deepseek-v4.1-flash",
+    "nvidia/deepseek-v4.1-flash-1017-nvfp4": "deepseek-v4.1-flash",
     "qwen3-235b": "qwen3-235b-a22b",
     "qwen3-235b-a22b": "qwen3-235b-a22b",
     "kimi-k2": "kimi-k2",
@@ -237,15 +240,21 @@ def _layer_moe(cfg, i):
     return active
 
 
-def attention_pairs(S, context_len=None, limit=None):
-    """Causal query/KV pairs: context_len is total KV for decode, prefix for extend."""
-    if S == 1:
-        return min(context_len or 1, limit) if limit else (context_len or 1)
-    prefix = context_len or 0
-    total = sum(
-        min(prefix + q, limit) if limit else prefix + q for q in range(1, S + 1)
-    )
-    return total
+def attention_pairs(S, context_len=None, limit=None, group_size=1):
+    """Count visible KV groups per query. Decode context includes the current token."""
+    end = (context_len or 1) if S == 1 else (context_len or 0) + S
+
+    def cumulative(length):
+        # Each complete group count occurs group_size times before the
+        # final (possibly capped) count covers the remaining query positions.
+        groups = length // group_size
+        if limit:
+            groups = min(groups, limit)
+        return group_size * groups * (groups - 1) // 2 + groups * (
+            length - group_size * groups + 1
+        )
+
+    return cumulative(end) - cumulative(end - S)
 
 
 def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_len=None):
@@ -411,53 +420,96 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
             proj("q_proj", H, nh * dh)
         proj("kv_compress", H, nk * dh)
         ratio = compress_ratio
+        csa2 = attn == "csa_hca_v41" and ratio in (1, 2)
         kv_src = ratio in (4, 128) or layer_idx in cfg.get("kv_source_layer_ids", [])
         idx_src = ratio == 4 or layer_idx in cfg.get("index_source_layer_ids", [])
         if ratio and kv_src:
             # C4 overlaps two compression windows; V41 ratio 1 has no gate.
             coeff = 4 if ratio == 4 else 1 if ratio == 1 else 2
             proj("compressor_proj", H, coeff * dh)
+            if csa2:
+                # Index keys are projected from newly completed latent rows.
+                groups = ctx // ratio - (ctx - S) // ratio
+                idim = cfg.get("index_head_dim", 128)
+                ops.append(
+                    Op(
+                        "indexer_k_proj",
+                        matmul_flops(B * groups, idim, dh),
+                        fmt_shape(B, groups, dh),
+                        fmt_shape(B, groups, idim),
+                        "attention",
+                    )
+                )
         if idx_src:
             ih, idim = cfg.get("index_n_heads", 32), cfg.get("index_head_dim", 128)
             proj("indexer_proj", qr or H, ih * idim)
             proj("indexer_weights_proj", H, ih)
             if ratio == 4:
                 proj("indexer_compressor_proj", H, 4 * idim)
-            if ratio == 4:
                 add(
                     "hadamard",
                     T * ih * idim * (idim.bit_length() - 1),
                     ih * idim,
                     ih * idim,
                 )
-            indexed = max(1, (ctx + max(ratio, 1) - 1) // max(ratio, 1))
-            add("paged_mqa", 2 * T * ih * indexed * idim, ih * idim, indexed)
-            add("indexer_topk", 4 * T * indexed, indexed, cfg.get("index_topk", 512))
+            if csa2:
+                indexed = ctx // ratio
+                publisher = cfg.get("candidate_source_layer_id")
+                if publisher is not None and 0 <= publisher < layer_idx:
+                    block_size = cfg.get("candidate_block_size")
+                    topk_blocks = cfg.get("candidate_topk_blocks")
+                    if (
+                        not block_size
+                        or block_size < 0
+                        or topk_blocks is None
+                        or topk_blocks < 0
+                    ):
+                        raise ValueError(
+                            "Active CSA2 candidate selection requires a positive candidate_block_size "
+                            "and a nonnegative candidate_topk_blocks in the checkpoint config"
+                        )
+                    indexed = min(indexed, block_size * topk_blocks)
+                indexed_pairs = (
+                    B * attention_pairs(S, context_len, indexed, ratio)
+                    if indexed
+                    else 0
+                )
+            else:
+                compression = ratio or 1
+                indexed = (ctx + compression - 1) // compression
+                indexed_pairs = T * indexed
+            add("paged_mqa", 2 * ih * indexed_pairs * idim, ih * idim, indexed)
+            add("indexer_topk", 4 * indexed_pairs, indexed, cfg.get("index_topk", 512))
         win = min(ctx, cfg.get("sliding_window", 128))
-        compressed = (ctx + max(ratio, 1) - 1) // max(ratio, 1) if ratio else 0
-        if ratio in (1, 2, 4):
-            compressed = min(compressed, cfg.get("index_topk", 512))
-        effective = win + compressed
-        # Sparse rows are budget estimates; no second, fictitious HCA branch.
-        sparse_pairs = (
-            T * effective if ratio else B * attention_pairs(S, context_len, win)
-        )
+        if csa2:
+            topk = cfg.get("index_topk", 512)
+            effective = win + min(ctx // ratio, topk)
+            sparse_pairs = B * (
+                attention_pairs(S, context_len, win)
+                + attention_pairs(S, context_len, topk, ratio)
+            )
+        else:
+            compressed = (ctx + ratio - 1) // ratio if ratio else 0
+            if ratio in (1, 2, 4):
+                compressed = min(compressed, cfg.get("index_topk", 512))
+            effective = win + compressed
+            sparse_pairs = (
+                T * effective if ratio else B * attention_pairs(S, context_len, win)
+            )
+        score_name, value_name = {
+            1: ("csa2_attn_score", "csa2_attn_v"),
+            2: ("csa2_attn_score", "csa2_attn_v"),
+            4: ("c4_attn", "c4_attn_v"),
+            128: ("hca_attn_score", "hca_attn_v"),
+        }.get(ratio, ("csa_attn_score", "csa_attn_v"))
         add(
-            (
-                "c4_attn"
-                if ratio in (1, 2, 4)
-                else "hca_attn_score" if ratio == 128 else "csa_attn_score"
-            ),
+            score_name,
             2 * nh * sparse_pairs * dh,
             nh * dh,
             effective,
         )
         add(
-            (
-                "c4_attn_v"
-                if ratio in (1, 2, 4)
-                else "hca_attn_v" if ratio == 128 else "csa_attn_v"
-            ),
+            value_name,
             2 * nh * sparse_pairs * dh,
             effective,
             nh * dh,
@@ -698,7 +750,13 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
 # ---------------------------------------------------------------------------
 def compression_label(ops, ratio):
     if any(op.name == "kv_compress" for op in ops):
-        return {0: "SWA_ONLY", 4: "CSA_C4", 128: "HCA_C128"}.get(ratio, "")
+        return {
+            0: "SWA_ONLY",
+            1: "CSA2_R1",
+            2: "CSA2_R2",
+            4: "CSA_C4",
+            128: "HCA_C128",
+        }.get(ratio, "")
     return ""
 
 
@@ -974,6 +1032,8 @@ KERNEL_DETAIL_DIRECT_MAP = {
     "mla": [
         "csa_attn_score",
         "csa_attn_v",
+        "csa2_attn_score",
+        "csa2_attn_v",
         "hca_attn_score",
         "hca_attn_v",
         "c4_attn",

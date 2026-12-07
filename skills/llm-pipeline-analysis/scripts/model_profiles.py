@@ -554,6 +554,8 @@ def checked_anchor_indices(gpu, anchor, num_layers, bpl, offset=0):
 _SGLANG_RMSNORM_MODE = re.compile(
     r"\bsglang::rmsnorm_kernel<.*?\(sglang::RMSNormMode\)(\d+),"
 )
+_VLLM_RMSNORM_MODE = re.compile(r"\bvllm::(fused_add_)?rms_norm_kernel<")
+
 # Match the input operands as well as the output type. Quantized GEMMs may
 # produce BF16 using the same compiled kernel family.
 _LLAMA_BF16_GEMM = re.compile(
@@ -580,24 +582,30 @@ def resolve_layer_trace(
     gpu, profile, config, num_layers, anchor, blocks_per_layer, offset
 ):
     """Return the kernel view, block starts, effective profile and anchor description."""
-    llama = (
-        profile.name == "generic_addnorm"
-        and config.get("model_type") == "llama"
+    native_norms = {
+        "llama": (_SGLANG_RMSNORM_MODE, "0", "1", "SGLang Llama"),
+        "qwen2": (_VLLM_RMSNORM_MODE, None, "fused_add_", "vLLM Qwen2"),
+    }
+    native = native_norms.get(config.get("model_type"))
+    if (
+        native
+        and profile.name == "generic_addnorm"
         and "outer_model_type" not in config
-    )
-    if llama and not anchor:
-        matches = []
-        for i, event in enumerate(gpu):
-            match = _SGLANG_RMSNORM_MODE.search(event.get("name", ""))
-            if match:
-                matches.append((i, int(match[1])))
+        and not anchor
+    ):
+        pattern, plain, fused, family = native
+        matches = [
+            (i, match[1])
+            for i, event in enumerate(gpu)
+            if (match := pattern.search(event.get("name", "")))
+        ]
         if matches:
-            # Llama starts its residual stream with PLAIN, then runs one fused
-            # norm per other sublayer and one final norm outside the decoder.
-            modes = [0] + [1] * (2 * num_layers)
+            # The first input norm has no residual. The final fused norm runs
+            # after the last decoder layer and delimits its end.
+            modes = [plain] + [fused] * (2 * num_layers)
             if blocks_per_layer not in (None, 2) or offset:
                 raise ValueError(
-                    "SGLang Llama norm sequence uses two blocks per layer and zero offset; provide --anchor-kernel for a custom layout"
+                    f"{family} norm sequence uses two blocks per layer and zero offset; provide --anchor-kernel for a custom layout"
                 )
             blocks = []
             layer_gpu = []
@@ -605,21 +613,22 @@ def resolve_layer_trace(
                 group = matches[start : start + len(modes)]
                 if [mode for _, mode in group] != modes:
                     raise ValueError(
-                        "Incomplete or incompatible SGLang Llama RMSNorm sequence; expected a plain input norm, two residual boundaries per layer including the final norm"
+                        f"Incomplete or incompatible {family} RMSNorm sequence; expected a plain input norm, two residual boundaries per layer including the final norm"
                     )
                 first, last = group[0][0], group[-1][0]
                 blocks.extend(len(layer_gpu) + i - first for i, _ in group[:-1])
                 for i in range(first, last):
                     layer_gpu.append({**gpu[i], "_pipeline_kernel_index": i})
-            profile = replace(
-                profile, category_rules=_LLAMA_KERNEL_RULES + profile.category_rules
-            )
-            profile = configure_anchor_profile(profile, "SGLang RMSNorm", 2)
+            if config.get("model_type") == "llama":
+                profile = replace(
+                    profile, category_rules=_LLAMA_KERNEL_RULES + profile.category_rules
+                )
+            profile = configure_anchor_profile(profile, f"{family} RMSNorm", 2)
             return (
                 layer_gpu,
                 blocks + [len(layer_gpu)],
                 profile,
-                "SGLang Llama RMSNorm (decoder layers only)",
+                f"{family} RMSNorm (decoder layers only)",
             )
     anchor = anchor or choose_anchor(gpu, profile)
     profile = configure_anchor_profile(profile, anchor, blocks_per_layer)
@@ -627,6 +636,21 @@ def resolve_layer_trace(
         gpu, anchor, num_layers, profile.blocks_per_layer, offset
     )
     return gpu, indices, profile, anchor
+
+
+def trace_time_bounds(events):
+    """Bounds in Chrome microseconds for timed Kineto events across all tracks."""
+    start = float("inf")
+    end = float("-inf")
+    for event in events:
+        ts = event.get("ts")
+        if ts is None or event.get("ph") in ("M", "c", "s", "t", "f"):
+            continue
+        start = min(start, ts)
+        end = max(end, ts + (event.get("dur") or 0))
+    if start > end:
+        raise ValueError("Trace contains no timed events")
+    return start, end
 
 
 def last_kernel_end(kernels):

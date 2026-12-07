@@ -118,6 +118,32 @@ cuda_graph         = cuda_graph_end.mem_usage
 other              = nvidia_smi_used - sum(above)
 ```
 
+### Qwen hybrid attention and recurrent state
+
+In Qwen3-Next and Qwen3.5 on SGLang, one layer in every
+`full_attention_interval` uses full attention. Its K/V grows with the number
+of cached tokens. The remaining layers store convolution and recurrent state
+in slots. The allocator can also log additional ReplaySSM or lossless verify
+ring buffers. Count those bytes on the emitting rank once. If the ring is
+visible but the base state or attention allocation is missing, the logged sum is
+a physical lower bound. The report retains the sizing budget when it covers the
+visible allocations and identifies which value it used in `reported_size_basis`.
+[Layer selection](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/configs/qwen3_next.py#L259-L285)
+· [Pool sizing](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/model_executor/pool_configurator.py#L328-L343)
+· [Recurrent buffer accounting](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/mem_cache/memory_pool.py#L1172-L1228).
+
+An archived Qwen3.5-122B-A10B-FP8 H200 run logged TP2, 15.00 GiB for K,
+15.00 GiB for V and 26.97 GiB for recurrent state on each rank. Its 48-layer
+config has 12 full-attention layers, two KV heads and a head dimension of 256.
+Each rank stores one KV head in BF16, giving
+`2 × 12 × 1 × 256 × 2 = 12,288` bytes of attention payload per token.
+The 2,621,190 scheduler tokens account for 30.00 GiB at log precision.
+The combined `memory_breakdown.kv_pool_gib` remains 56.97 GiB. Look under
+`kv_pool` for the separate physical allocations. Pipeline stage boundaries,
+decode context sharding, a missing interval, or an unresolved storage dtype
+leave the rank-local payload estimate unknown.
+[Checkpoint config](https://huggingface.co/Qwen/Qwen3.5-122B-A10B-FP8/blob/a099dee70ccfcd8d5dda56aaa0b60cb8ecadabc9/config.json).
+
 ## nvidia-smi Output Format
 
 Expected format (from `nvidia-smi --query-gpu=index,memory.used,memory.free --format=csv,noheader`):

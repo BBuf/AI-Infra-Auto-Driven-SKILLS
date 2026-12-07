@@ -129,3 +129,36 @@ def test_checkpoint_lookup_finds_runtime_and_recipe_from_install(tmp_path) -> No
     missing = "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
     assert search("vllm", missing, "--paths-only") == []
     assert search("vllm", missing) == []
+
+
+def test_exact_pr_lookup_reads_only_its_card(tmp_path):
+    cli = tmp_path / "scripts" / "query.py"
+    cli.parent.mkdir()
+    cli.write_bytes((HISTORY_ROOT / "scripts" / "query.py").read_bytes())
+    family = tmp_path / "sglang" / "model"
+    family.mkdir(parents=True)
+    english = family / "README.en.md"
+    english.write_text(
+        "# Model history\n\n| File | PR |\n| foo.py | [#42](url) |\n\n"
+        "### PR #420 - Neighbor\n\nUnrelated patch.\n\n"
+        "### PR #42 - Load weights\n\nA comparison.\n\n```python\n    load(x)\n```\n\n"
+        "## Gap-Closure Notes\n\nOther notes.\n"
+    )
+    (family / "README.zh.md").write_text("## PR #42 - 权重加载\n\n实现说明。\n")
+    other = tmp_path / "vllm" / "another"
+    other.mkdir(parents=True)
+    (other / "README.en.md").write_text("# Other repository\n\nSee #42.\n")
+
+    def search(*args):
+        return subprocess.check_output([sys.executable, cli, *args], text=True)
+
+    output = search("--framework", "sglang", "--model", "model", "#42")
+    assert "sglang/model/README.en.md:10" in output
+    assert "### PR #42 - Load weights" in output and "    load(x)" in output
+    assert all(text not in output for text in ("foo.py", "#420", "Other notes."))
+    assert search("--paths-only", "--lang", "both", "#42").splitlines() == [
+        "sglang/model/README.en.md", "sglang/model/README.zh.md"
+    ]
+    assert search("--lang", "zh", "#42").rstrip().endswith("实现说明。")
+    assert search("#4") == search("--framework", "vllm", "#42") == ""
+    assert "foo.py" in search("--model", "model", "#42", "foo")

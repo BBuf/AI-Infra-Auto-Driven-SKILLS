@@ -45,6 +45,7 @@ from model_profiles import (
     normalize_model_config,
     resolve_layer_trace,
     select_gpu,
+    trace_time_bounds,
 )
 
 # ── trace loading ──────────────────────────────────────────────────────────
@@ -104,7 +105,11 @@ def get_layer_kernels(
     layer_blocks = [base + layer_id * bpl + i for i in range(bpl)]
     next_start = base + (layer_id + 1) * bpl
 
-    if next_start >= len(anchor_indices):
+    if (
+        fwd_pass < 0
+        or not 0 <= layer_id < num_layers
+        or next_start >= len(anchor_indices)
+    ):
         return []
 
     result = []
@@ -539,10 +544,7 @@ def main():
 
     events = load_trace(args.trace)
     gpu = select_gpu(events, args.pid, args.device)
-    trace_start_ts = min(
-        (e.get("ts", float("inf")) for e in events if e.get("ts") is not None),
-        default=0,
-    )
+    trace_start_ts, _ = trace_time_bounds(events)
 
     config = load_config(args.config)
 
@@ -568,7 +570,9 @@ def main():
         args.anchor_offset,
     )
 
-    cr = compress_ratios[args.layer] if args.layer < len(compress_ratios) else -1
+    for layer in (args.layer, args.compare_layer):
+        if layer is not None and not 0 <= layer < num_layers:
+            ap.error(f"layer {layer} outside available range [0, {num_layers})")
 
     kernels = get_layer_kernels(
         gpu, anchor_indices, args.fwd_pass, args.layer, num_layers, profile
@@ -634,6 +638,7 @@ def main():
         )
 
     if comparison_kernels:
+        cr = compress_ratios[args.layer] if args.layer < len(compress_ratios) else -1
         cr_b = (
             compress_ratios[args.compare_layer]
             if args.compare_layer < len(compress_ratios)

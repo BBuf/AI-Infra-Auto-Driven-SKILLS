@@ -118,7 +118,9 @@ floating-point overlaps; original timestamps and report anchor values stay intac
 Open the annotated file with Perfetto's **Open trace file**. Expand the selected
 GPU/process, locate `Layer guide (...) — anchor intervals`, and pin it beside
 the `GPU lane N (synthetic; ...)` tracks. Use relative times in the report to locate L0, L1, a middle
-layer and the final layer.
+layer and the final layer. The report measures offsets from the first timed
+trace event across all tracks. Perfetto ignores earlier timestamps on thread
+names, clock-sync metadata and flow arrows when setting the visible origin.
 
 If the browser cannot fetch a local trace URL, use the loopback viewer. It
 transfers local bytes after Perfetto's PING/PONG handshake:
