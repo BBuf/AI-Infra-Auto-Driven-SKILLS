@@ -79,19 +79,19 @@
 | `python/sglang/srt/model_loader/kimi_k3_gguf.py` | [#35314](https://github.com/sgl-project/sglang/pull/35314) |
 | `python/sglang/srt/models/kimi_k25.py` | [#17789](https://github.com/sgl-project/sglang/pull/17789), [#18370](https://github.com/sgl-project/sglang/pull/18370), [#18434](https://github.com/sgl-project/sglang/pull/18434), [#18440](https://github.com/sgl-project/sglang/pull/18440), [#18689](https://github.com/sgl-project/sglang/pull/18689), [#19331](https://github.com/sgl-project/sglang/pull/19331), [#19689](https://github.com/sgl-project/sglang/pull/19689), [#19959](https://github.com/sgl-project/sglang/pull/19959), [#20747](https://github.com/sgl-project/sglang/pull/20747), [#21004](https://github.com/sgl-project/sglang/pull/21004), [#22269](https://github.com/sgl-project/sglang/pull/22269), [#22858](https://github.com/sgl-project/sglang/pull/22858), ... (21 total) |
 | `python/sglang/srt/models/kimi_k25_eagle3.py` | [#24826](https://github.com/sgl-project/sglang/pull/24826), [#25033](https://github.com/sgl-project/sglang/pull/25033), [#26506](https://github.com/sgl-project/sglang/pull/26506), [#27647](https://github.com/sgl-project/sglang/pull/27647), [#29223](https://github.com/sgl-project/sglang/pull/29223) |
-| `python/sglang/srt/models/kimi_k3.py` | [#32541](https://github.com/sgl-project/sglang/pull/32541), [#33465](https://github.com/sgl-project/sglang/pull/33465), [#33623](https://github.com/sgl-project/sglang/pull/33623), [#33764](https://github.com/sgl-project/sglang/pull/33764), [#33916](https://github.com/sgl-project/sglang/pull/33916), [#33921](https://github.com/sgl-project/sglang/pull/33921), [#34198](https://github.com/sgl-project/sglang/pull/34198), [#34404](https://github.com/sgl-project/sglang/pull/34404), [#34642](https://github.com/sgl-project/sglang/pull/34642), [#34766](https://github.com/sgl-project/sglang/pull/34766), [#34883](https://github.com/sgl-project/sglang/pull/34883), [#35077](https://github.com/sgl-project/sglang/pull/35077), ... (79 total) |
+| `python/sglang/srt/models/kimi_k3.py` | [#32541](https://github.com/sgl-project/sglang/pull/32541), [#33465](https://github.com/sgl-project/sglang/pull/33465), [#33623](https://github.com/sgl-project/sglang/pull/33623), [#33764](https://github.com/sgl-project/sglang/pull/33764), [#33916](https://github.com/sgl-project/sglang/pull/33916), [#33921](https://github.com/sgl-project/sglang/pull/33921), [#34198](https://github.com/sgl-project/sglang/pull/34198), [#34404](https://github.com/sgl-project/sglang/pull/34404), [#34642](https://github.com/sgl-project/sglang/pull/34642), [#34766](https://github.com/sgl-project/sglang/pull/34766), [#34883](https://github.com/sgl-project/sglang/pull/34883), [#35077](https://github.com/sgl-project/sglang/pull/35077), ... (80 total) |
 | `python/sglang/srt/models/kimi_k3_amd/env_defaults.py` | [#51000](https://github.com/sgl-project/sglang/pull/51000), [#51666](https://github.com/sgl-project/sglang/pull/51666) |
 | `python/sglang/srt/models/kimi_k3_amd/kimi_k31_bf16_tuned_gemm.csv` | [#51000](https://github.com/sgl-project/sglang/pull/51000) |
 | `python/sglang/srt/models/kimi_k3_amd/kimi_k3_hip.py` | [#51000](https://github.com/sgl-project/sglang/pull/51000) |
 | `python/sglang/srt/models/kimi_k3_amd/moe.py` | [#51000](https://github.com/sgl-project/sglang/pull/51000), [#51369](https://github.com/sgl-project/sglang/pull/51369) |
-| ... | 95 more files omitted from table; all were used for git tracing. |
+| ... | 96 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
-- Git-traced PRs: 242
+- Git timeline checked through [cb342085b159](https://github.com/sgl-project/sglang/commit/cb342085b159fc20efd112958d7a9728c3c84db2) on 2026-12-08
+- Git-traced PRs: 243
 - Extra PRs preserved from existing docs: 83
-- Total PRs in this document: 325
+- Total PRs in this document: 326
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -424,6 +424,7 @@
 | 2026-12-04 | [#55336](https://github.com/sgl-project/sglang/pull/55336) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3 H200, DSV4.1 B300, Kimi-K3.1-Pro GB300) | `docs/src/snippets/agentx/moonshotai/kimi-k3.1-pro.jsx` |
 | 2026-12-04 | [#54542](https://github.com/sgl-project/sglang/pull/54542) | merged | [Perf] kimi_k3: Fused cluster-per-token Lamport AR + residual + attn_res + RMSNorm | `python/sglang/srt/models/kimi_k3.py`, `python/sglang/kernels/jit/csrc/kimi_k3/attn_res/fused_tma.cuh` |
 | 2026-12-07 | [#40450](https://github.com/sgl-project/sglang/pull/40450) | merged | [Doc] [NPU] cookbook: add A3 deployment scenarios to Kimi-K2.6 | `docs/src/snippets/autoregressive/kimi-k26-deployment.jsx`, `docs/cookbook/autoregressive/Moonshotai/Kimi-K2.6.mdx` |
+| 2026-12-07 | [#55535](https://github.com/sgl-project/sglang/pull/55535) | merged | [Fix] mm: Make Kimi-K2.5/K3 image preprocessing bit-exact with the checkpoint processors | `python/sglang/srt/multimodal/processors/kimi_k25.py`, `test/registered/unit/multimodal/test_kimi_k3_gpu_preprocess.py`, `test/registered/unit/models/test_kimi_k25.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -11231,6 +11232,19 @@ diff -- docs/cookbook/autoregressive/Moonshotai/Kimi-K2.6.mdx
 - Extracted files (not manually reviewed):
   - docs: `docs/src/snippets/autoregressive/kimi-k26-deployment.jsx` modified +203/-1; `docs/cookbook/autoregressive/Moonshotai/Kimi-K2.6.mdx` modified +135/-0
 - Risk and verification: The matched documentation or recipe is in `docs/src/snippets/autoregressive/kimi-k26-deployment.jsx`, `docs/cookbook/autoregressive/Moonshotai/Kimi-K2.6.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #55535 - [Fix] mm: Make Kimi-K2.5/K3 image preprocessing bit-exact with the checkpoint processors
+
+- Status/date: merged / 2026-12-07T14:57:51Z
+
+Kimi-K2.5 and K3 stage images differently. K2.5 converts to RGB before resizing, whereas K3 resizes in the source mode before alpha compositing. Converting palette, one-bit or transparency-bearing input too early changes the checkpoint pixels. The patch preserves source-mode behavior, uses premultiplied alpha for CUDA RGBA resizing and reproduces the checkpoint's normalization rounding with a 256-value lookup per channel.
+
+```python
+values -= np.asarray(image_mean, dtype=np.float64)
+values *= 1.0 / np.asarray(image_std, dtype=np.float64)
+```
+
+Reviewed the uint8 image operators, K2.5/K3 processors, encoder ownership after partial cache hits, and the checkpoint reference tests. Compare resized pixel bytes and normalized patch values, including transparent and palette modes, before checking generated answers. The reported H200 suite compared 188 cases against the checkpoint processors. CUDA handles the validated image kernel; ROCm falls back to the checkpoint CPU processor, including on the encoder owner. Video chunks run on the host path. [Full diff, 2,410 lines across 16 files, +869/−879](https://github.com/sgl-project/sglang/pull/55535/files) · [K3 staging and compositing](https://github.com/sgl-project/sglang/blob/cb342085b159fc20efd112958d7a9728c3c84db2/python/sglang/srt/multimodal/kimi_k3_image_processing.py) · [Upstream test matrix](https://github.com/sgl-project/sglang/pull/55535).
 
 ## Gap-Closure Notes
 
