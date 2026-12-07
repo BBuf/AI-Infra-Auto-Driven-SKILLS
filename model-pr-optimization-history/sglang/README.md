@@ -43,6 +43,7 @@ Current model families:
 - [MiMo V2 Flash](mimo-v2-flash/README.en.md) · [中文](mimo-v2-flash/README.zh.md)
 - [MiniCPM / MiniCPM-V / MiniCPM-o](minicpm/README.en.md) · [中文](minicpm/README.zh.md)
 - [MiniMax M2/M3 Series](minimax/README.en.md) · [中文](minimax/README.zh.md)
+- [Mistral Large 4](mistral-large-4/README.en.md) · [中文](mistral-large-4/README.zh.md)
 - [Mistral Small 4](mistral-small-4/README.en.md) · [中文](mistral-small-4/README.zh.md)
 - [Mixtral Quark INT4/FP8 MoE](mixtral-quark-int4fp8-moe/README.en.md) · [中文](mixtral-quark-int4fp8-moe/README.zh.md)
 - [ModernBERT](modernbert/README.en.md) · [中文](modernbert/README.zh.md)
