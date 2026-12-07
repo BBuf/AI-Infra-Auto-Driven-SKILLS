@@ -4,25 +4,28 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
+| `recipes/models/baidu/ERNIE-4.5-21B-A3B-PT.yaml` | 未匹配到收录的 PR |
+| `recipes/models/baidu/ERNIE-4.5-VL-28B-A3B-PT.yaml` | 未匹配到收录的 PR |
 | `tests/model_executor/test_ernie45_vl_mrope.py` | [#39753](https://github.com/vllm-project/vllm/pull/39753) |
+| `tests/models/multimodal/processing/test_ernie45_vl.py` | [#68122](https://github.com/vllm-project/vllm/pull/68122) |
 | `tests/reasoning/test_ernie45_reasoning_parser.py` | [#25027](https://github.com/vllm-project/vllm/pull/25027) |
-| `tests/tool_parsers/test_ernie45_moe_tool_parser.py` | 无直接 PR 号提交 |
+| `tests/tool_parsers/test_ernie45_moe_tool_parser.py` | 未匹配到收录的 PR |
 | `vllm/model_executor/layers/rotary_embedding/ernie45_vl_rope.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#55942](https://github.com/vllm-project/vllm/pull/55942) |
-| `vllm/model_executor/models/ernie45.py` | [#20220](https://github.com/vllm-project/vllm/pull/20220), [#21735](https://github.com/vllm-project/vllm/pull/21735) |
-| `vllm/model_executor/models/ernie45_moe.py` | [#20220](https://github.com/vllm-project/vllm/pull/20220), [#21586](https://github.com/vllm-project/vllm/pull/21586), [#21717](https://github.com/vllm-project/vllm/pull/21717), [#22100](https://github.com/vllm-project/vllm/pull/22100), [#25936](https://github.com/vllm-project/vllm/pull/25936), [#26684](https://github.com/vllm-project/vllm/pull/26684), [#27316](https://github.com/vllm-project/vllm/pull/27316) |
-| `vllm/model_executor/models/ernie45_vl.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#24074](https://github.com/vllm-project/vllm/pull/24074), [#31274](https://github.com/vllm-project/vllm/pull/31274), [#39753](https://github.com/vllm-project/vllm/pull/39753), [#45254](https://github.com/vllm-project/vllm/pull/45254), [#51461](https://github.com/vllm-project/vllm/pull/51461) |
+| `vllm/model_executor/models/ernie45_moe.py` | [#20220](https://github.com/vllm-project/vllm/pull/20220), [#21586](https://github.com/vllm-project/vllm/pull/21586), [#21717](https://github.com/vllm-project/vllm/pull/21717), [#22100](https://github.com/vllm-project/vllm/pull/22100), [#25936](https://github.com/vllm-project/vllm/pull/25936), [#26684](https://github.com/vllm-project/vllm/pull/26684), [#27316](https://github.com/vllm-project/vllm/pull/27316), [#65983](https://github.com/vllm-project/vllm/pull/65983) |
+| `vllm/model_executor/models/ernie45_vl.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#24074](https://github.com/vllm-project/vllm/pull/24074), [#31274](https://github.com/vllm-project/vllm/pull/31274), [#39753](https://github.com/vllm-project/vllm/pull/39753), [#45254](https://github.com/vllm-project/vllm/pull/45254), [#51461](https://github.com/vllm-project/vllm/pull/51461), [#66937](https://github.com/vllm-project/vllm/pull/66937), [#68122](https://github.com/vllm-project/vllm/pull/68122) |
 | `vllm/model_executor/models/ernie45_vl_moe.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#24074](https://github.com/vllm-project/vllm/pull/24074), [#25936](https://github.com/vllm-project/vllm/pull/25936), [#26885](https://github.com/vllm-project/vllm/pull/26885) |
-| `vllm/model_executor/models/ernie_mtp.py` | [#22169](https://github.com/vllm-project/vllm/pull/22169) |
+| `vllm/model_executor/models/ernie_mtp.py` | [#22169](https://github.com/vllm-project/vllm/pull/22169), [#69087](https://github.com/vllm-project/vllm/pull/69087) |
 | `vllm/reasoning/ernie45_reasoning_parser.py` | [#25027](https://github.com/vllm-project/vllm/pull/25027), [#27973](https://github.com/vllm-project/vllm/pull/27973), [#46255](https://github.com/vllm-project/vllm/pull/46255) |
-| `vllm/tool_parsers/ernie45_tool_parser.py` | 无直接 PR 号提交 |
+| `vllm/tool_parsers/ernie45_tool_parser.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 20
-- 原文档显式引用补充 PR 数: 7
-- 当前文档总 PR 数: 27
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 23
+- 原文档显式引用补充 PR 数: 8
+- 当前文档总 PR 数: 31
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -55,6 +58,10 @@
 | 2026-08-06 | [#45254](https://github.com/vllm-project/vllm/pull/45254) | merged | [MM][CG] Support ViT full CUDA graph for Ernie-4.5-VL image inference | `vllm/model_executor/models/ernie45_vl.py` |
 | 2026-08-11 | [#51461](https://github.com/vllm-project/vllm/pull/51461) | merged | [MM][CG][BugFix] Fix Ernie-4.5-VL encoder CG postprocess for multi-path outputs | `vllm/model_executor/models/ernie45_vl.py` |
 | 2026-09-10 | [#55942](https://github.com/vllm-project/vllm/pull/55942) | merged | [XPU][Bugfix] Add forward_xpu to Ernie4_5_VLRotaryEmbedding | `vllm/model_executor/layers/rotary_embedding/ernie45_vl_rope.py` |
+| 2026-11-10 | [#65983](https://github.com/vllm-project/vllm/pull/65983) | merged | [Bugfix][Model] Build the tied embedding on the last PP rank for ERNIE 4.5 MoE and Falcon-H1 | `vllm/model_executor/models/ernie45_moe.py` |
+| 2026-11-16 | [#66937](https://github.com/vllm-project/vllm/pull/66937) | merged | [Bugfix][Multimodal] Profile ERNIE-4.5-VL with the largest admitted video | `vllm/model_executor/models/ernie45_vl.py` |
+| 2026-11-17 | [#68122](https://github.com/vllm-project/vllm/pull/68122) | merged | [Bugfix][Multimodal] Size the ERNIE-4.5-VL image budget from the processor's pixel limits | `vllm/model_executor/models/ernie45_vl.py`, `tests/models/multimodal/processing/test_ernie45_vl.py` |
+| 2026-11-23 | [#69087](https://github.com/vllm-project/vllm/pull/69087) | merged | [Model] Migrate ERNIE 4.5 to Transformers backend | `vllm/model_executor/models/ernie_mtp.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -944,6 +951,124 @@ diff -- vllm/model_executor/layers/rotary_embedding/ernie45_vl_rope.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/layers/rotary_embedding/ernie45_vl_rope.py` modified +11/-0
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/layers/rotary_embedding/ernie45_vl_rope.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #65983 - [Bugfix][Model] Build the tied embedding on the last PP rank for ERNIE 4.5 MoE and Falcon-H1
+
+- 链接: https://github.com/vllm-project/vllm/pull/65983
+- 状态/时间: merged / 2026-11-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/ernie45_moe.py`；关联提交 `f10b0408be6b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+69/-5，可读 patch 109 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/ernie45_moe.py` modified +5/-3 (8 lines); hunks: -425,7 +425,9 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; -539,11 +541,11 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/ernie45_moe.py` modified +5/-3 (8 lines); hunks: -425,7 +425,9 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; -539,11 +541,11 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/ernie45_moe.py
+@@ -425,7 +425,9 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
+-        if get_pp_group().is_first_rank:
++        if get_pp_group().is_first_rank or (
++            config.tie_word_embeddings and get_pp_group().is_last_rank
++        ):
+@@ -539,11 +541,11 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
++            if self.config.tie_word_embeddings:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/ernie45_moe.py` modified +5/-3
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/ernie45_moe.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #66937 - [Bugfix][Multimodal] Profile ERNIE-4.5-VL with the largest admitted video
+
+- 链接: https://github.com/vllm-project/vllm/pull/66937
+- 状态/时间: merged / 2026-11-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/ernie45_vl.py`；关联提交 `2f70c32d07af`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+145/-21，可读 patch 227 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/ernie45_vl.py` modified +69/-21 (90 lines); hunks: -1005,6 +1005,60 @@ def get_image_size_with_most_features(self) -> ImageSize:; -1018,19 +1072,14 @@ def get_max_image_tokens(self) -> int:; symbols: get_image_size_with_most_features, _get_video_pixel_limits, _get_video_resize_factor, get_video_frame_size，涉及 `get_image_size_with_most_features, _get_video_pixel_limits, _get_video_resize_factor`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/ernie45_vl.py` modified +69/-21 (90 lines); hunks: -1005,6 +1005,60 @@ def get_image_size_with_most_features(self) -> ImageSize:; -1018,19 +1072,14 @@ def get_max_image_tokens(self) -> int:; symbols: get_image_size_with_most_features, _get_video_pixel_limits, _get_video_resize_factor, get_video_frame_size
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/ernie45_vl.py
+@@ -1005,6 +1005,60 @@ def get_image_size_with_most_features(self) -> ImageSize:
++    def _get_video_pixel_limits(self) -> tuple[int, int]:
++        hf_processor = self.get_hf_processor()
++        if self.ctx.model_config.trust_remote_code:
++            return hf_processor.video_min_pixels, hf_processor.video_max_pixels
++        size = hf_processor.video_processor.size
++        return size["shortest_edge"], size["longest_edge"]
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/ernie45_vl.py` modified +69/-21
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/ernie45_vl.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #68122 - [Bugfix][Multimodal] Size the ERNIE-4.5-VL image budget from the processor's pixel limits
+
+- 链接: https://github.com/vllm-project/vllm/pull/68122
+- 状态/时间: merged / 2026-11-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/processing/test_ernie45_vl.py`, `vllm/model_executor/models/ernie45_vl.py`；关联提交 `91fc1e1cc57c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+94/-44，可读 patch 181 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/ernie45_vl.py` modified +49/-44 (93 lines); hunks: -921,31 +921,16 @@ def _get_vision_info(; -994,16 +979,31 @@ def get_num_video_tokens(; symbols: _get_vision_info, get_num_video_tokens, get_image_size_with_most_features, _get_image_pixel_limits，涉及 `_get_vision_info, get_num_video_tokens, get_image_size_with_most_features`；`tests/models/multimodal/processing/test_ernie45_vl.py` added +45/-0 (45 lines); hunks: -0,0 +1,45; symbols: _image_embeds, test_image_budget_covers_non_square_images，涉及 `_image_embeds, test_image_budget_covers_non_square_images`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/ernie45_vl.py` modified +49/-44 (93 lines); hunks: -921,31 +921,16 @@ def _get_vision_info(; -994,16 +979,31 @@ def get_num_video_tokens(; symbols: _get_vision_info, get_num_video_tokens, get_image_size_with_most_features, _get_image_pixel_limits
+  - `tests/models/multimodal/processing/test_ernie45_vl.py` added +45/-0 (45 lines); hunks: -0,0 +1,45; symbols: _image_embeds, test_image_budget_covers_non_square_images
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/ernie45_vl.py
+@@ -921,31 +921,16 @@ def _get_vision_info(
+-        if self.ctx.model_config.trust_remote_code:
+-            # Defined in HF Hub repo
+-            min_pixels_key = "min_pixels"
+-            max_pixels_key = "max_pixels"
+-        else:
+-            # Defined in Transformers library (requires v5.0 or above)
+diff -- tests/models/multimodal/processing/test_ernie45_vl.py
+@@ -0,0 +1,45 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++import pytest
++from PIL import Image
++from vllm.multimodal import MULTIMODAL_REGISTRY
++from vllm.multimodal.encoder_budget import get_mm_max_toks_per_item
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/ernie45_vl.py` modified +49/-44
+  - tests: `tests/models/multimodal/processing/test_ernie45_vl.py` added +45/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/processing/test_ernie45_vl.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #69087 - [Model] Migrate ERNIE 4.5 to Transformers backend
+
+- 链接: https://github.com/vllm-project/vllm/pull/69087
+- 状态/时间: merged / 2026-11-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/ernie_mtp.py`；关联提交 `d9bfe86b9fe1`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+32/-76，可读 patch 198 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/ernie_mtp.py` modified +7/-2 (9 lines); hunks: -37,7 +37,7; -55,7 +55,12 @@ def __init__(; symbols: __init__, forward，涉及 `__init__, forward`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/ernie_mtp.py` modified +7/-2 (9 lines); hunks: -37,7 +37,7; -55,7 +55,12 @@ def __init__(; symbols: __init__, forward
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/ernie_mtp.py
+@@ -37,7 +37,7 @@
+-from .llama import LlamaDecoderLayer
++from .ernie45_moe import Ernie4_5_MoeDecoderLayer
+@@ -55,7 +55,12 @@ def __init__(
+-        self.mtp_block = LlamaDecoderLayer(vllm_config, prefix)
++        self.mtp_block = Ernie4_5_MoeDecoderLayer(
++            config=config,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/ernie_mtp.py` modified +7/-2
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/ernie_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

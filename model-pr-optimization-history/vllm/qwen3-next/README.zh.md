@@ -4,17 +4,17 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `vllm/model_executor/models/qwen3_next.py` | [#24526](https://github.com/vllm-project/vllm/pull/24526), [#24709](https://github.com/vllm-project/vllm/pull/24709), [#24957](https://github.com/vllm-project/vllm/pull/24957), [#24960](https://github.com/vllm-project/vllm/pull/24960), [#25079](https://github.com/vllm-project/vllm/pull/25079), [#25243](https://github.com/vllm-project/vllm/pull/25243), [#25268](https://github.com/vllm-project/vllm/pull/25268), [#26437](https://github.com/vllm-project/vllm/pull/26437), [#27030](https://github.com/vllm-project/vllm/pull/27030), [#27578](https://github.com/vllm-project/vllm/pull/27578), [#28202](https://github.com/vllm-project/vllm/pull/28202), [#28267](https://github.com/vllm-project/vllm/pull/28267), ... (23 total) |
-| `vllm/model_executor/models/qwen3_next_mtp.py` | [#24526](https://github.com/vllm-project/vllm/pull/24526), [#25079](https://github.com/vllm-project/vllm/pull/25079), [#39280](https://github.com/vllm-project/vllm/pull/39280) |
-| `vllm/transformers_utils/configs/qwen3_next.py` | [#24526](https://github.com/vllm-project/vllm/pull/24526) |
+| `vllm/model_executor/models/qwen3_next.py` | [#24526](https://github.com/vllm-project/vllm/pull/24526), [#24709](https://github.com/vllm-project/vllm/pull/24709), [#24957](https://github.com/vllm-project/vllm/pull/24957), [#24960](https://github.com/vllm-project/vllm/pull/24960), [#25079](https://github.com/vllm-project/vllm/pull/25079), [#25243](https://github.com/vllm-project/vllm/pull/25243), [#25268](https://github.com/vllm-project/vllm/pull/25268), [#26437](https://github.com/vllm-project/vllm/pull/26437), [#27030](https://github.com/vllm-project/vllm/pull/27030), [#27578](https://github.com/vllm-project/vllm/pull/27578), [#28202](https://github.com/vllm-project/vllm/pull/28202), [#28267](https://github.com/vllm-project/vllm/pull/28267), ... (24 total) |
+| `vllm/model_executor/models/qwen3_next_mtp.py` | [#24526](https://github.com/vllm-project/vllm/pull/24526), [#25079](https://github.com/vllm-project/vllm/pull/25079), [#39280](https://github.com/vllm-project/vllm/pull/39280), [#62111](https://github.com/vllm-project/vllm/pull/62111) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 23
-- 原文档显式引用补充 PR 数: 6
-- 当前文档总 PR 数: 29
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 25
+- 原文档显式引用补充 PR 数: 7
+- 当前文档总 PR 数: 32
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -49,6 +49,9 @@
 | 2026-05-22 | [#41126](https://github.com/vllm-project/vllm/pull/41126) | merged | [Attention] Mamba attention module refactor | `vllm/model_executor/models/olmo_hybrid.py`, `vllm/model_executor/layers/mamba/gdn/olmo_gdn_linear_attn.py`, `vllm/model_executor/layers/mamba/gdn/kimi_gdn_linear_attn.py` |
 | 2026-06-11 | [#45161](https://github.com/vllm-project/vllm/pull/45161) | merged | Deprecate Transformers v4 support | `vllm/model_executor/models/transformers/base.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py`, `vllm/model_executor/model_loader/weight_utils.py` |
 | 2026-08-19 | [#28182](https://github.com/vllm-project/vllm/pull/28182) | closed | [Qwen3-Next][Perf][Attention] Replace torch.zeros with torch.empty to reduce overhead | `vllm/model_executor/models/qwen3_next.py` |
+| 2026-10-30 | [#62111](https://github.com/vllm-project/vllm/pull/62111) | merged | [Bugfix] Fix multi-layer MTP module selection for Qwen3.5 and Qwen3-Next | `vllm/model_executor/models/qwen3_next_mtp.py` |
+| 2026-11-16 | [#66866](https://github.com/vllm-project/vllm/pull/66866) | merged | [Model] Support sequence parallelism with pipeline parallelism for Qwen3-Next, Qwen3.5 and DeepSeek-V2/V3 | `vllm/model_executor/models/qwen3_next.py` |
+| 2026-11-20 | [#68120](https://github.com/vllm-project/vllm/pull/68120) | merged | [Bugfix][Quantization] Load quantized Qwen3-Next MoE gate from INC/AutoRound checkpoints | `vllm/model_executor/models/qwen3_next.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -905,9 +908,9 @@ diff -- vllm/model_executor/model_loader/weight_utils.py
 - 链接: https://github.com/vllm-project/vllm/pull/28182
 - 状态/时间: closed / 2026-08-19
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 1 个文件，+2/-1，可读 patch 17 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[Qwen3-Next][Perf][Attention] Replace torch.zeros with torch.empty to reduce overhead」；模型线: Qwen3 Next；类别: 性能/后端优化；主要 diff: `vllm/model_executor/models/qwen3_next.py`；技术摘要: 覆盖「[Qwen3-Next][Perf][Attention] Replace torch.zeros with torch.empty to reduce overhead」；主要实现面是 `vllm/model_executor/models/qwen3_next.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `vllm/model_executor/models/qwen3_next.py` modified +2/-1 (3 lines); hunks: -462,7 +462,7 @@ def forward(; -503,6 +503,7 @@ def _forward_core(; symbols: forward, _forward_core，涉及 `forward, _forward_core`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+2/-1，可读 patch 17 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/qwen3_next.py` modified +2/-1 (3 lines); hunks: -462,7 +462,7 @@ def forward(; -503,6 +503,7 @@ def _forward_core(; symbols: forward, _forward_core，涉及 `forward, _forward_core`。
 - 代码 diff 细节:
   - `vllm/model_executor/models/qwen3_next.py` modified +2/-1 (3 lines); hunks: -462,7 +462,7 @@ def forward(; -503,6 +503,7 @@ def _forward_core(; symbols: forward, _forward_core
 - 关键代码摘录:
@@ -921,8 +924,89 @@ diff -- vllm/model_executor/models/qwen3_next.py
 +            core_attn_out.fill_(0)
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/qwen3_next.py` modified +2/-1
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/qwen3_next.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #62111 - [Bugfix] Fix multi-layer MTP module selection for Qwen3.5 and Qwen3-Next
+
+- 链接: https://github.com/vllm-project/vllm/pull/62111
+- 状态/时间: merged / 2026-10-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/qwen3_next_mtp.py`；关联提交 `dd5f5eebd7a0`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 9 个文件，+222/-16，可读 patch 388 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/qwen3_next_mtp.py` modified +19/-4 (23 lines); hunks: -41,7 +41,17; -171,7 +181,7 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Te...; symbols: should_torch_compile_mtp_drafter, Qwen3NextMultiTokenPredictor, load_weights, Qwen3NextMTP，涉及 `should_torch_compile_mtp_drafter, Qwen3NextMultiTokenPredictor, load_weights`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/qwen3_next_mtp.py` modified +19/-4 (23 lines); hunks: -41,7 +41,17; -171,7 +181,7 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Te...; symbols: should_torch_compile_mtp_drafter, Qwen3NextMultiTokenPredictor, load_weights, Qwen3NextMTP
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_next_mtp.py
+@@ -41,7 +41,17 @@
+-@support_torch_compile
++def should_torch_compile_mtp_drafter(vllm_config: VllmConfig) -> bool:
++    """`enable_if` for MTP drafters that pick their module by `spec_step_idx`.
++    The drafter is compiled once with guards dropped, so a compiled
++    multi-module drafter would reuse the first-traced module for every step.
++    """
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/qwen3_next_mtp.py` modified +19/-4
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/qwen3_next_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #66866 - [Model] Support sequence parallelism with pipeline parallelism for Qwen3-Next, Qwen3.5 and DeepSeek-V2/V3
+
+- 链接: https://github.com/vllm-project/vllm/pull/66866
+- 状态/时间: merged / 2026-11-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/qwen3_next.py`；关联提交 `107763852398`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+25/-14，可读 patch 103 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/qwen3_next.py` modified +7/-2 (9 lines); hunks: -97,7 +97,6 @@ def _should_use_sequence_parallel(vllm_config: VllmConfig) ->...; -731,7 +730,8 @@ def forward(; symbols: _should_use_sequence_parallel, forward，涉及 `_should_use_sequence_parallel, forward`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/qwen3_next.py` modified +7/-2 (9 lines); hunks: -97,7 +97,6 @@ def _should_use_sequence_parallel(vllm_config: VllmConfig) ->...; -731,7 +730,8 @@ def forward(; symbols: _should_use_sequence_parallel, forward
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_next.py
+@@ -97,7 +97,6 @@ def _should_use_sequence_parallel(vllm_config: VllmConfig) -> bool:
+-        and parallel_config.pipeline_parallel_size == 1
+@@ -731,7 +730,8 @@ def forward(
+-            assert residual is None
++            if residual is not None:
++                residual = sequence_parallel_chunk(residual)
+@@ -748,6 +748,11 @@ def forward(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/qwen3_next.py` modified +7/-2
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/qwen3_next.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #68120 - [Bugfix][Quantization] Load quantized Qwen3-Next MoE gate from INC/AutoRound checkpoints
+
+- 链接: https://github.com/vllm-project/vllm/pull/68120
+- 状态/时间: merged / 2026-11-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/qwen3_next.py`；关联提交 `2852f91c8575`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+129/-0，可读 patch 174 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/qwen3_next.py` modified +9/-0 (9 lines); hunks: -195,9 +195,18 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/qwen3_next.py` modified +9/-0 (9 lines); hunks: -195,9 +195,18 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_next.py
+@@ -195,9 +195,18 @@ def __init__(
++        # INC/AutoRound decides per layer whether the routed gate is quantized
++        # (Intel/Qwen3-Coder-Next-int4-AutoRound stores it as int4); other
++        # formats keep the historical unquantized gate.
++        gate_quant_config = (
++            quant_config
++            if quant_config is not None and quant_config.get_name() == "inc"
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/qwen3_next.py` modified +9/-0
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/qwen3_next.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论

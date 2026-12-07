@@ -4,42 +4,49 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Google/Gemma4.mdx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/gemma4-deployment.jsx` | 无直接 PR 号提交 |
-| `python/sglang/kernels/ops/layernorm/gemma4_fused_ops.py` | 无直接 PR 号提交 |
-| `python/sglang/kernels/ops/moe/gemma4_routing.py` | 无直接 PR 号提交 |
-| `python/sglang/srt/arg_groups/model_overrides/gemma4.py` | 无直接 PR 号提交 |
-| `python/sglang/srt/dllm/algorithm/gemma4_renoise.py` | 无直接 PR 号提交 |
-| `python/sglang/srt/function_call/gemma4_detector.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952) |
+| `docs/cookbook/autoregressive/Google/Gemma4.mdx` | [#44851](https://github.com/sgl-project/sglang/pull/44851), [#46816](https://github.com/sgl-project/sglang/pull/46816), [#49511](https://github.com/sgl-project/sglang/pull/49511) |
+| `docs/src/snippets/autoregressive/gemma4-deployment.jsx` | [#44851](https://github.com/sgl-project/sglang/pull/44851) |
+| `python/sglang/kernels/aot/csrc/cpu/model/gemma4.cpp` | [#53022](https://github.com/sgl-project/sglang/pull/53022) |
+| `python/sglang/kernels/ops/layernorm/gemma4_fused_ops.py` | 未匹配到收录的 PR |
+| `python/sglang/kernels/ops/moe/gemma4_routing.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/arg_groups/model_overrides/gemma4.py` | [#41293](https://github.com/sgl-project/sglang/pull/41293) |
+| `python/sglang/srt/dllm/algorithm/gemma4_renoise.py` | [#49782](https://github.com/sgl-project/sglang/pull/49782) |
+| `python/sglang/srt/function_call/gemma4_detector.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#48034](https://github.com/sgl-project/sglang/pull/48034), [#51592](https://github.com/sgl-project/sglang/pull/51592), [#51616](https://github.com/sgl-project/sglang/pull/51616) |
+| `python/sglang/srt/layers/communication/gemma4_ar_fusion.py` | [#48563](https://github.com/sgl-project/sglang/pull/48563), [#50002](https://github.com/sgl-project/sglang/pull/50002), [#50228](https://github.com/sgl-project/sglang/pull/50228) |
 | `python/sglang/srt/models/gemma4_audio.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952) |
-| `python/sglang/srt/models/gemma4_causal.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#22498](https://github.com/sgl-project/sglang/pull/22498), [#23280](https://github.com/sgl-project/sglang/pull/23280), [#24048](https://github.com/sgl-project/sglang/pull/24048), [#24436](https://github.com/sgl-project/sglang/pull/24436), [#24696](https://github.com/sgl-project/sglang/pull/24696), [#25054](https://github.com/sgl-project/sglang/pull/25054), [#25284](https://github.com/sgl-project/sglang/pull/25284), [#26026](https://github.com/sgl-project/sglang/pull/26026), [#26147](https://github.com/sgl-project/sglang/pull/26147), [#26502](https://github.com/sgl-project/sglang/pull/26502), [#27471](https://github.com/sgl-project/sglang/pull/27471), ... (13 total) |
-| `python/sglang/srt/models/gemma4_mm.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#22498](https://github.com/sgl-project/sglang/pull/22498), [#24048](https://github.com/sgl-project/sglang/pull/24048), [#24436](https://github.com/sgl-project/sglang/pull/24436), [#24696](https://github.com/sgl-project/sglang/pull/24696), [#25054](https://github.com/sgl-project/sglang/pull/25054), [#25284](https://github.com/sgl-project/sglang/pull/25284), [#26147](https://github.com/sgl-project/sglang/pull/26147), [#27471](https://github.com/sgl-project/sglang/pull/27471), [#31672](https://github.com/sgl-project/sglang/pull/31672) |
+| `python/sglang/srt/models/gemma4_causal.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#22498](https://github.com/sgl-project/sglang/pull/22498), [#23280](https://github.com/sgl-project/sglang/pull/23280), [#24048](https://github.com/sgl-project/sglang/pull/24048), [#24436](https://github.com/sgl-project/sglang/pull/24436), [#24696](https://github.com/sgl-project/sglang/pull/24696), [#25054](https://github.com/sgl-project/sglang/pull/25054), [#25284](https://github.com/sgl-project/sglang/pull/25284), [#26026](https://github.com/sgl-project/sglang/pull/26026), [#26147](https://github.com/sgl-project/sglang/pull/26147), [#26502](https://github.com/sgl-project/sglang/pull/26502), [#27471](https://github.com/sgl-project/sglang/pull/27471), ... (21 total) |
+| `python/sglang/srt/models/gemma4_mm.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#22498](https://github.com/sgl-project/sglang/pull/22498), [#24048](https://github.com/sgl-project/sglang/pull/24048), [#24436](https://github.com/sgl-project/sglang/pull/24436), [#24696](https://github.com/sgl-project/sglang/pull/24696), [#25054](https://github.com/sgl-project/sglang/pull/25054), [#25284](https://github.com/sgl-project/sglang/pull/25284), [#26147](https://github.com/sgl-project/sglang/pull/26147), [#27471](https://github.com/sgl-project/sglang/pull/27471), [#31672](https://github.com/sgl-project/sglang/pull/31672), [#42019](https://github.com/sgl-project/sglang/pull/42019), [#44399](https://github.com/sgl-project/sglang/pull/44399), ... (18 total) |
 | `python/sglang/srt/models/gemma4_mtp.py` | [#24436](https://github.com/sgl-project/sglang/pull/24436), [#26026](https://github.com/sgl-project/sglang/pull/26026), [#32440](https://github.com/sgl-project/sglang/pull/32440) |
-| `python/sglang/srt/models/gemma4_unified.py` | [#35809](https://github.com/sgl-project/sglang/pull/35809) |
-| `python/sglang/srt/models/gemma4_vision.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#22498](https://github.com/sgl-project/sglang/pull/22498) |
-| `python/sglang/srt/multimodal/processors/gemma4.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#26320](https://github.com/sgl-project/sglang/pull/26320) |
-| `python/sglang/srt/multimodal/processors/gemma4_unified.py` | 无直接 PR 号提交 |
-| `test/registered/attention/test_gemma4_swa_triton_oob_regression.py` | 无直接 PR 号提交 |
-| `test/registered/attention/test_gemma4_unified_swa_virtual_ids.py` | 无直接 PR 号提交 |
-| `test/registered/e2e/models/test_gemma4_fp8_per_expert_loading.py` | 无直接 PR 号提交 |
-| `test/registered/kernels/ops/layernorm/test_gemma4_qkv_norm.py` | 无直接 PR 号提交 |
-| `test/registered/kernels/ops/moe/test_gemma4_expert_activation.py` | 无直接 PR 号提交 |
-| `test/registered/kernels/ops/moe/test_gemma4_fused_routing.py` | 无直接 PR 号提交 |
-| `test/registered/pp/test_pp_gemma4.py` | 无直接 PR 号提交 |
+| `python/sglang/srt/models/gemma4_unified.py` | [#35809](https://github.com/sgl-project/sglang/pull/35809), [#51829](https://github.com/sgl-project/sglang/pull/51829) |
+| `python/sglang/srt/models/gemma4_vision.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#22498](https://github.com/sgl-project/sglang/pull/22498), [#51615](https://github.com/sgl-project/sglang/pull/51615), [#51718](https://github.com/sgl-project/sglang/pull/51718) |
+| `python/sglang/srt/multimodal/processors/gemma4.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#26320](https://github.com/sgl-project/sglang/pull/26320), [#51717](https://github.com/sgl-project/sglang/pull/51717) |
+| `python/sglang/srt/multimodal/processors/gemma4_unified.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/multimodal/processors/gemma4_validation.py` | [#51829](https://github.com/sgl-project/sglang/pull/51829) |
+| `test/registered/attention/test_gemma4_swa_triton_oob_regression.py` | 未匹配到收录的 PR |
+| `test/registered/attention/test_gemma4_unified_swa_virtual_ids.py` | 未匹配到收录的 PR |
+| `test/registered/cpu/test_gemma4_26b.py` | 未匹配到收录的 PR |
+| `test/registered/e2e/models/test_gemma4_fp8_per_expert_loading.py` | 未匹配到收录的 PR |
+| `test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py` | [#48563](https://github.com/sgl-project/sglang/pull/48563), [#50228](https://github.com/sgl-project/sglang/pull/50228), [#52126](https://github.com/sgl-project/sglang/pull/52126) |
+| `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` | [#48563](https://github.com/sgl-project/sglang/pull/48563), [#49160](https://github.com/sgl-project/sglang/pull/49160), [#49346](https://github.com/sgl-project/sglang/pull/49346), [#50002](https://github.com/sgl-project/sglang/pull/50002), [#50228](https://github.com/sgl-project/sglang/pull/50228), [#50941](https://github.com/sgl-project/sglang/pull/50941), [#55519](https://github.com/sgl-project/sglang/pull/55519) |
+| `test/registered/kernels/ops/layernorm/test_gemma4_qkv_norm.py` | 未匹配到收录的 PR |
+| `test/registered/kernels/ops/moe/test_gemma4_expert_activation.py` | 未匹配到收录的 PR |
+| `test/registered/kernels/ops/moe/test_gemma4_fused_routing.py` | 未匹配到收录的 PR |
+| `test/registered/pp/test_pp_gemma4.py` | 未匹配到收录的 PR |
 | `test/registered/spec/test_gemma4_dflash_31b_extra.py` | [#27471](https://github.com/sgl-project/sglang/pull/27471) |
 | `test/registered/spec/test_gemma4_mtp_31b_extra.py` | [#24552](https://github.com/sgl-project/sglang/pull/24552), [#27101](https://github.com/sgl-project/sglang/pull/27101) |
-| `test/registered/unit/dllm/algorithm/test_gemma4_sampling_cuda.py` | 无直接 PR 号提交 |
-| `test/registered/unit/dllm/test_gemma4_cuda_graph.py` | 无直接 PR 号提交 |
-| `test/registered/unit/dllm/test_gemma4_renoise.py` | 无直接 PR 号提交 |
-| `test/registered/unit/dllm/test_gemma4_uniform_lifecycle.py` | 无直接 PR 号提交 |
+| `test/registered/unit/dllm/algorithm/test_gemma4_sampling_cuda.py` | 未匹配到收录的 PR |
+| `test/registered/unit/dllm/test_gemma4_renoise.py` | 未匹配到收录的 PR |
+| `test/registered/unit/models/test_gemma4_language_model_only.py` | [#49511](https://github.com/sgl-project/sglang/pull/49511) |
+| `test/registered/unit/models/test_gemma4_vision_pooling.py` | [#51615](https://github.com/sgl-project/sglang/pull/51615) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 19
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- git 追溯 PR 数: 47
 - 原文档显式引用补充 PR 数: 21
-- 当前文档总 PR 数: 40
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 68
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -85,6 +92,34 @@
 | 2026-08-19 | [#32440](https://github.com/sgl-project/sglang/pull/32440) | merged | fix(gemma4): quantize MTP bridge projections | `python/sglang/srt/models/gemma4_mtp.py` |
 | 2026-09-15 | [#35809](https://github.com/sgl-project/sglang/pull/35809) | merged | fix(gemma4): set lm_head_is_tied for Gemma4UnifiedForConditionalGeneration | `python/sglang/srt/models/gemma4_unified.py` |
 | 2026-10-03 | [#42311](https://github.com/sgl-project/sglang/pull/42311) | merged | [Refactor] Build the ZAYA1, IQuest-Q1 and Gemma 4 decoders from stage boundaries | `python/sglang/srt/models/gemma4_causal.py` |
+| 2026-10-10 | [#42019](https://github.com/sgl-project/sglang/pull/42019) | merged | [Gemma4][Attention] Enable Gemma4 FA4 on SM90 with head-dim 512 support | `python/sglang/srt/models/gemma4_mm.py` |
+| 2026-11-02 | [#46816](https://github.com/sgl-project/sglang/pull/46816) | merged | [Fix] [Intel] gemma4: Bidirectional image attention on the intel_xpu backend | `python/sglang/srt/models/gemma4_mm.py`, `docs/cookbook/autoregressive/Google/Gemma4.mdx` |
+| 2026-11-06 | [#44399](https://github.com/sgl-project/sglang/pull/44399) | merged | [Feat] gemma4: per-layer attention backend | `python/sglang/srt/models/gemma4_mm.py` |
+| 2026-11-06 | [#41635](https://github.com/sgl-project/sglang/pull/41635) | merged | [Feat] gemma4: Add out-of-tree MoE expert executor selection | `python/sglang/srt/models/gemma4_causal.py` |
+| 2026-11-07 | [#48563](https://github.com/sgl-project/sglang/pull/48563) | merged | [Perf] [NVIDIA] gemma4: fuse the TP all-reduce with the layer epilogue and FP8 quant on NVLink multicast | `python/sglang/srt/layers/communication/gemma4_ar_fusion.py`, `python/sglang/srt/models/gemma4_causal.py`, `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` |
+| 2026-11-09 | [#49160](https://github.com/sgl-project/sglang/pull/49160) | merged | [Test] gemma4: Stop the AR fusion test from deadlocking on a tolerance miss | `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` |
+| 2026-11-09 | [#46663](https://github.com/sgl-project/sglang/pull/46663) | merged | [Fix] gemma4: Fix Bolt E4B and Gemma4 prefill CUDA graphs | `python/sglang/srt/models/gemma4_causal.py`, `python/sglang/srt/models/gemma4_mm.py` |
+| 2026-11-10 | [#49346](https://github.com/sgl-project/sglang/pull/49346) | merged | [Test] gemma4: Cover the multimem.ld_reduce rounding in the AR fusion residual check | `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` |
+| 2026-11-10 | [#41293](https://github.com/sgl-project/sglang/pull/41293) | merged | [Fix] gemma4: Honor OOT attention defaults | `python/sglang/srt/arg_groups/model_overrides/gemma4.py` |
+| 2026-11-15 | [#50002](https://github.com/sgl-project/sglang/pull/50002) | merged | [Perf] [NVIDIA] gemma4: write o_proj/down_proj partials straight into the AR-fusion symmetric buffer | `python/sglang/srt/models/gemma4_causal.py`, `python/sglang/srt/layers/communication/gemma4_ar_fusion.py`, `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` |
+| 2026-11-16 | [#49511](https://github.com/sgl-project/sglang/pull/49511) | merged | [Feat] gemma4: Support --language-model-only | `test/registered/unit/models/test_gemma4_language_model_only.py`, `python/sglang/srt/models/gemma4_mm.py`, `docs/cookbook/autoregressive/Google/Gemma4.mdx` |
+| 2026-11-17 | [#50941](https://github.com/sgl-project/sglang/pull/50941) | merged | [Fix] gemma4: Feed the AR fusion test's DeepGEMM UE8M0 weight scales on Blackwell | `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` |
+| 2026-11-19 | [#50228](https://github.com/sgl-project/sglang/pull/50228) | merged | [Perf] [NVIDIA] gemma4: run the fused all-reduce sites for decode batches inside the decode CUDA graphs | `python/sglang/srt/layers/communication/gemma4_ar_fusion.py`, `python/sglang/srt/models/gemma4_causal.py`, `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` |
+| 2026-11-20 | [#47824](https://github.com/sgl-project/sglang/pull/47824) | merged | [Fix] [Intel] gemma4: Enable GPTQ INT4 inference on CPU | `python/sglang/srt/models/gemma4_causal.py` |
+| 2026-11-20 | [#51615](https://github.com/sgl-project/sglang/pull/51615) | merged | [Fix] gemma4: Exclude padding and preserve range during vision pooling | `test/registered/unit/models/test_gemma4_vision_pooling.py`, `python/sglang/srt/models/gemma4_vision.py` |
+| 2026-11-20 | [#51718](https://github.com/sgl-project/sglang/pull/51718) | merged | [Fix] gemma4: Keep valid vision patches when pooling is skipped | `python/sglang/srt/models/gemma4_vision.py` |
+| 2026-11-20 | [#51616](https://github.com/sgl-project/sglang/pull/51616) | merged | [Fix] function_call: Preserve text between and after Gemma 4 tool calls | `python/sglang/srt/function_call/gemma4_detector.py` |
+| 2026-11-20 | [#51592](https://github.com/sgl-project/sglang/pull/51592) | merged | [Fix] function_call: Use call order for Gemma4 streaming tool indices | `python/sglang/srt/function_call/gemma4_detector.py` |
+| 2026-11-21 | [#52126](https://github.com/sgl-project/sglang/pull/52126) | merged | [Fix] jit: Import the rotation helper from marker.timing in the Gemma4 AR fusion benchmark | `test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py` |
+| 2026-11-28 | [#51778](https://github.com/sgl-project/sglang/pull/51778) | merged | [Fix] gemma4: Scope Triton image masks to sliding layers | `python/sglang/srt/models/gemma4_mm.py` |
+| 2026-12-01 | [#48034](https://github.com/sgl-project/sglang/pull/48034) | merged | [Fix] function_call: Parse null and exponent numbers in Gemma4 tool calls | `python/sglang/srt/function_call/gemma4_detector.py` |
+| 2026-12-02 | [#49782](https://github.com/sgl-project/sglang/pull/49782) | merged | [Fix] [Intel] gemma4-diffusion: Serve DiffusionGemma on Intel XPU | `python/sglang/srt/dllm/algorithm/gemma4_renoise.py` |
+| 2026-12-02 | [#51829](https://github.com/sgl-project/sglang/pull/51829) | merged | [Fix] gemma4: Reject malformed vision features before scheduling | `python/sglang/srt/multimodal/processors/gemma4_validation.py`, `python/sglang/srt/models/gemma4_mm.py`, `python/sglang/srt/models/gemma4_unified.py` |
+| 2026-12-02 | [#51717](https://github.com/sgl-project/sglang/pull/51717) | merged | [Fix] gemma4: Keep source timestamps for sampled video frames | `python/sglang/srt/multimodal/processors/gemma4.py` |
+| 2026-12-03 | [#44851](https://github.com/sgl-project/sglang/pull/44851) | merged | [Feat] gemma4: Support encoder-free text serving | `docs/cookbook/autoregressive/Google/Gemma4.mdx`, `docs/src/snippets/autoregressive/gemma4-deployment.jsx`, `python/sglang/srt/managers/tokenizer_manager.py` |
+| 2026-12-03 | [#53022](https://github.com/sgl-project/sglang/pull/53022) | merged | [Perf] [CPU] gemma4: Fuse attention, FFN, and MoE routing operators | `python/sglang/srt/models/gemma4_causal.py`, `python/sglang/kernels/aot/csrc/cpu/model/gemma4.cpp` |
+| 2026-12-03 | [#52081](https://github.com/sgl-project/sglang/pull/52081) | merged | [Fix] gemma4: Make DFlash drafts work on a Gemma-4 target | `python/sglang/srt/models/gemma4_causal.py`, `python/sglang/srt/models/gemma4_mm.py` |
+| 2026-12-05 | [#55519](https://github.com/sgl-project/sglang/pull/55519) | merged | [Test] gemma4: Give the AR fusion final-site check the ld_reduce rounding bound | `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1382,6 +1417,864 @@ diff -- python/sglang/srt/models/gemma4_causal.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/gemma4_causal.py` modified +96/-46
 - 验证与风险: diff 自带测试面 `test/registered/unit/layer_boundary/test_boundary_output_contracts.py`, `test/registered/unit/models/test_zaya_mod_tp.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #42019 - [Gemma4][Attention] Enable Gemma4 FA4 on SM90 with head-dim 512 support
+
+- 链接: https://github.com/sgl-project/sglang/pull/42019
+- 状态/时间: merged / 2026-10-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/gemma4_mm.py`；关联提交 `37678784c637`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 11 个文件，+485/-25，可读 patch 824 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/gemma4_mm.py` modified +44/-4 (48 lines); hunks: -335,11 +335,51 @@ def prepare_attn_masks(; -413,10 +453,10 @@ def prepare_attn_masks(; symbols: prepare_attn_masks, get_image_feature，涉及 `prepare_attn_masks, get_image_feature`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/gemma4_mm.py` modified +44/-4 (48 lines); hunks: -335,11 +335,51 @@ def prepare_attn_masks(; -413,10 +453,10 @@ def prepare_attn_masks(; symbols: prepare_attn_masks, get_image_feature
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/gemma4_mm.py
+@@ -335,11 +335,51 @@ def prepare_attn_masks(
+-        Currently only the TritonAttnBackend supports this.
++        Triton and FA4 use causal attention for image spans split across chunks.
+-        if not isinstance(get_attn_backend(), TritonAttnBackend):
++        attn_backend = get_attn_backend()
++        prefill_backend = getattr(attn_backend, "prefill_backend", attn_backend)
++        if getattr(prefill_backend, "fa_impl_ver", None) == 4:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/gemma4_mm.py` modified +44/-4
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/gemma4_mm.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #46816 - [Fix] [Intel] gemma4: Bidirectional image attention on the intel_xpu backend
+
+- 链接: https://github.com/sgl-project/sglang/pull/46816
+- 状态/时间: merged / 2026-11-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Google/Gemma4.mdx`, `python/sglang/srt/models/gemma4_mm.py`；关联提交 `cc69762cb73c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+139/-9，可读 patch 259 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/gemma4_mm.py` modified +30/-2 (32 lines); hunks: -66,7 +66,7; -327,17 +327,29 @@ def prepare_attn_masks(; symbols: prepare_attn_masks，涉及 `prepare_attn_masks`；`docs/cookbook/autoregressive/Google/Gemma4.mdx` modified +1/-0 (1 lines); hunks: -107,6 +107,7 @@ The Gemma 4 series offers models in various sizes and archit...。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/gemma4_mm.py` modified +30/-2 (32 lines); hunks: -66,7 +66,7; -327,17 +327,29 @@ def prepare_attn_masks(; symbols: prepare_attn_masks
+  - `docs/cookbook/autoregressive/Google/Gemma4.mdx` modified +1/-0 (1 lines); hunks: -107,6 +107,7 @@ The Gemma 4 series offers models in various sizes and archit...
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/gemma4_mm.py
+@@ -66,7 +66,7 @@
+-from sglang.srt.utils import add_prefix, cpu_has_amx_support, is_cpu
++from sglang.srt.utils import add_prefix, cpu_has_amx_support, is_cpu, is_xpu
+@@ -327,17 +327,29 @@ def prepare_attn_masks(
++        sliding_layers_only: bool = True,
+-        tokens), not across items.
++        tokens), not across items, and only for checkpoints with
+diff -- docs/cookbook/autoregressive/Google/Gemma4.mdx
+@@ -107,6 +107,7 @@ The Gemma 4 series offers models in various sizes and architectures, optimized f
++- **Attention backend on Intel XPU (BMG)**: for the 12B, 26B-A4B and 31B models (`use_bidirectional_attention: "vision"`), `--attention-backend intel_xpu` gives image tokens bidir
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/gemma4_mm.py` modified +30/-2
+  - docs: `docs/cookbook/autoregressive/Google/Gemma4.mdx` modified +1/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/gemma4_mm.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #44399 - [Feat] gemma4: per-layer attention backend
+
+- 链接: https://github.com/sgl-project/sglang/pull/44399
+- 状态/时间: merged / 2026-11-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/gemma4_mm.py`；关联提交 `62384de1ae5e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 12 个文件，+546/-58，可读 patch 947 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/gemma4_mm.py` modified +3/-1 (4 lines); hunks: -351,7 +351,9 @@ def prepare_attn_masks(; symbols: prepare_attn_masks，涉及 `prepare_attn_masks`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/gemma4_mm.py` modified +3/-1 (4 lines); hunks: -351,7 +351,9 @@ def prepare_attn_masks(; symbols: prepare_attn_masks
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/gemma4_mm.py
+@@ -351,7 +351,9 @@ def prepare_attn_masks(
+-        if getattr(prefill_backend, "fa_impl_ver", None) == 4:
++        if getattr(prefill_backend, "fa_impl_ver", None) == 4 or getattr(
++            prefill_backend, "fa3_upgrades_to_fa4", False
++        ):
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/gemma4_mm.py` modified +3/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/gemma4_mm.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41635 - [Feat] gemma4: Add out-of-tree MoE expert executor selection
+
+- 链接: https://github.com/sgl-project/sglang/pull/41635
+- 状态/时间: merged / 2026-11-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/gemma4_causal.py`；关联提交 `600dd9e57a7d`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+375/-4，可读 patch 442 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/gemma4_causal.py` modified +25/-3 (28 lines); hunks: -53,6 +53,7; -241,6 +242,7 @@ def __init__(; symbols: __init__, routing_function，涉及 `__init__, routing_function`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/gemma4_causal.py` modified +25/-3 (28 lines); hunks: -53,6 +53,7; -241,6 +242,7 @@ def __init__(; symbols: __init__, routing_function
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/gemma4_causal.py
+@@ -53,6 +53,7 @@
++from sglang.srt.layers.moe.expert_executor import MoeExpertExecutorContext
+@@ -241,6 +242,7 @@ def __init__(
++        parallel = get_parallel()
+@@ -283,16 +285,36 @@ def routing_function(
+-        experts_type = get_moe_impl_class(quant_config)
++        num_redundant_experts = get_exec().moe.ep_num_redundant_experts
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/gemma4_causal.py` modified +25/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/gemma4_causal.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #48563 - [Perf] [NVIDIA] gemma4: fuse the TP all-reduce with the layer epilogue and FP8 quant on NVLink multicast
+
+- 链接: https://github.com/sgl-project/sglang/pull/48563
+- 状态/时间: merged / 2026-11-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/layers/communication/gemma4_ar_fusion.py`, `python/sglang/srt/models/gemma4_causal.py`, `test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py`, `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py`；关联提交 `a20aba1937d5`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+1308/-1，可读 patch 1365 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/communication/gemma4_ar_fusion.py` added +245/-0 (245 lines); hunks: -0,0 +1,245; symbols: default_min_tokens, requested, _State, _get_state，涉及 `default_min_tokens, requested, _State`；`python/sglang/srt/models/gemma4_causal.py` modified +138/-1 (139 lines); hunks: -35,6 +35,7; -66,6 +67,7; symbols: __init__, _ar_fusion_linear_reason, _maybe_init_ar_fusion, _ar_fusion_applies，涉及 `__init__, _ar_fusion_linear_reason, _maybe_init_ar_fusion`；`test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` added +210/-0 (210 lines); hunks: -0,0 +1,210; symbols: _Symm, __init__, _init, _buffers，涉及 `_Symm, __init__, _init`；`python/sglang/kernels/ops/communication/gemma4_ar_fusion.py` added +168/-0 (168 lines); hunks: -0,0 +1,168; symbols: threads_for, _jit_module, register_comm, _comm，涉及 `threads_for, _jit_module, register_comm`。
+- 代码 diff 细节:
+  - `python/sglang/srt/layers/communication/gemma4_ar_fusion.py` added +245/-0 (245 lines); hunks: -0,0 +1,245; symbols: default_min_tokens, requested, _State, _get_state
+  - `python/sglang/srt/models/gemma4_causal.py` modified +138/-1 (139 lines); hunks: -35,6 +35,7; -66,6 +67,7; symbols: __init__, _ar_fusion_linear_reason, _maybe_init_ar_fusion, _ar_fusion_applies
+  - `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` added +210/-0 (210 lines); hunks: -0,0 +1,210; symbols: _Symm, __init__, _init, _buffers
+  - `python/sglang/kernels/ops/communication/gemma4_ar_fusion.py` added +168/-0 (168 lines); hunks: -0,0 +1,168; symbols: threads_for, _jit_module, register_comm, _comm
+  - `test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py` added +163/-0 (163 lines); hunks: -0,0 +1,163; symbols: _init, _stock_all_reduce, _symm, _buffers
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/layers/communication/gemma4_ar_fusion.py
+@@ -0,0 +1,245 @@
++"""Gemma-4 fused all-reduce sites: glue between ``models/gemma4_causal.py`` and
++``kernels.ops.communication.gemma4_ar_fusion``.
++Opt-in with ``SGLANG_GEMMA4_AR_FUSION=1``. Extend batches of
++``SGLANG_GEMMA4_AR_FUSION_MIN_TOKENS`` (default per TP size, see
++``DEFAULT_MIN_TOKENS``) .. ``_MAX_TOKENS`` tokens run every
++TP all-reduce + RMSNorm -> residual add (x layer_scalar) -> RMSNorm -> per-128
+diff -- python/sglang/srt/models/gemma4_causal.py
+@@ -35,6 +35,7 @@
++from sglang.srt.layers.communication import gemma4_ar_fusion
+@@ -66,6 +67,7 @@
++from sglang.srt.model_executor.forward_mode import ForwardMode
+@@ -74,7 +76,13 @@
+-from sglang.srt.runtime_context import get_exec, get_parallel, get_server_args
++from sglang.srt.runtime_context import (
+diff -- test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py
+@@ -0,0 +1,210 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/layers/communication/gemma4_ar_fusion.py` added +245/-0; `python/sglang/srt/models/gemma4_causal.py` modified +138/-1; `python/sglang/kernels/ops/communication/gemma4_ar_fusion.py` added +168/-0
+  - tests: `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` added +210/-0; `test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py` added +163/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py`, `test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #49160 - [Test] gemma4: Stop the AR fusion test from deadlocking on a tolerance miss
+
+- 链接: https://github.com/sgl-project/sglang/pull/49160
+- 状态/时间: merged / 2026-11-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py`；关联提交 `05a0d7f192b8`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+8/-4，可读 patch 36 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +8/-4 (12 lines); hunks: -159,17 +159,20 @@ def test_site(hidden: int, rows: int, round_a: bool):; -200,9 +203,10 @@ def test_final(hidden: int, rows: int):; symbols: test_site, test_final，涉及 `test_site, test_final`。
+- 代码 diff 细节:
+  - `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +8/-4 (12 lines); hunks: -159,17 +159,20 @@ def test_site(hidden: int, rows: int, round_a: bool):; -200,9 +203,10 @@ def test_final(hidden: int, rows: int):; symbols: test_site, test_final
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py
+@@ -159,17 +159,20 @@ def test_site(hidden: int, rows: int, round_a: bool):
++    # gather before any assert: a rank that fails alone would hang its peers
++    all_out, all_scales = _gather(out), _gather(scales)
++    # atol: one bf16 ulp of the first norm (1/32 for |a| < 8) times the 0.75 scalar
+-        residual.float(), ref_res[row0 : row0 + mine].float(), rtol=2e-2, atol=2e-2
++        residual.float(), ref_res[row0 : row0 + mine].float(), rtol=2e-2, atol=3e-2
+-    for name, t in (("out", out), ("scales", scales)):
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +8/-4
+- 验证与风险: 选中的变更文件包含测试 `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #46663 - [Fix] gemma4: Fix Bolt E4B and Gemma4 prefill CUDA graphs
+
+- 链接: https://github.com/sgl-project/sglang/pull/46663
+- 状态/时间: merged / 2026-11-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/gemma4_causal.py`, `python/sglang/srt/models/gemma4_mm.py`；关联提交 `4b2137e5dc1e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+44/-9，可读 patch 136 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/gemma4_causal.py` modified +6/-6 (12 lines); hunks: -433,6 +433,7 @@ def __init__(; -1033,13 +1034,12 @@ def forward(; symbols: __init__, forward，涉及 `__init__, forward`；`python/sglang/srt/models/gemma4_mm.py` modified +4/-0 (4 lines); hunks: -716,6 +716,10 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/gemma4_causal.py` modified +6/-6 (12 lines); hunks: -433,6 +433,7 @@ def __init__(; -1033,13 +1034,12 @@ def forward(; symbols: __init__, forward
+  - `python/sglang/srt/models/gemma4_mm.py` modified +4/-0 (4 lines); hunks: -716,6 +716,10 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/gemma4_causal.py
+@@ -433,6 +433,7 @@ def __init__(
++            graph_layer_id=self.layer_id,
+@@ -1033,13 +1034,12 @@ def forward(
+-            if (input_ids is None) ^ (input_embeds is not None):
+-                raise ValueError(
+-                    "You must specify exactly one of input_ids or inputs_embeds"
+-                )
+diff -- python/sglang/srt/models/gemma4_mm.py
+@@ -716,6 +716,10 @@ def forward(
++        # Graph PLE lookup needs the IDs from before multimodal embedding clamps them.
++        if is_first_rank and forward_batch.contains_mm_inputs():
++            input_ids = input_ids.clone()
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/gemma4_causal.py` modified +6/-6; `python/sglang/srt/models/gemma4_mm.py` modified +4/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/gemma4_causal.py`, `python/sglang/srt/models/gemma4_mm.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #49346 - [Test] gemma4: Cover the multimem.ld_reduce rounding in the AR fusion residual check
+
+- 链接: https://github.com/sgl-project/sglang/pull/49346
+- 状态/时间: merged / 2026-11-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py`；关联提交 `340f70fbe284`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+3/-2，可读 patch 13 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +3/-2 (5 lines); hunks: -162,9 +162,10 @@ def test_site(hidden: int, rows: int, round_a: bool):; symbols: test_site，涉及 `test_site`。
+- 代码 diff 细节:
+  - `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +3/-2 (5 lines); hunks: -162,9 +162,10 @@ def test_site(hidden: int, rows: int, round_a: bool):; symbols: test_site
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py
+@@ -162,9 +162,10 @@ def test_site(hidden: int, rows: int, round_a: bool):
+-    # atol: one bf16 ulp of the first norm (1/32 for |a| < 8) times the 0.75 scalar
++    # multimem.ld_reduce does not round to nearest, so x can sit one bf16 ulp off the
++    # fp32 sum; that moves a = bf16(norm(x)) by up to two ulps (2/32 for |a| < 8), times 0.75
+-        residual.float(), ref_res[row0 : row0 + mine].float(), rtol=2e-2, atol=3e-2
++        residual.float(), ref_res[row0 : row0 + mine].float(), rtol=2e-2, atol=5e-2
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +3/-2
+- 验证与风险: 选中的变更文件包含测试 `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #41293 - [Fix] gemma4: Honor OOT attention defaults
+
+- 链接: https://github.com/sgl-project/sglang/pull/41293
+- 状态/时间: merged / 2026-11-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/arg_groups/model_overrides/gemma4.py`；关联提交 `1f7eef8e39ed`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+131/-20，可读 patch 220 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/arg_groups/model_overrides/gemma4.py` modified +42/-7 (49 lines); hunks: -9,10 +9,47; -27,21 +64,19 @@ def _gemma4_overrides(server_args: Any, hf_config: Any) -> d...; symbols: gemma4_attention_backends, _gemma4_default_attention_backend, _gemma4_overrides，涉及 `gemma4_attention_backends, _gemma4_default_attention_backend, _gemma4_overrides`。
+- 代码 diff 细节:
+  - `python/sglang/srt/arg_groups/model_overrides/gemma4.py` modified +42/-7 (49 lines); hunks: -9,10 +9,47; -27,21 +64,19 @@ def _gemma4_overrides(server_args: Any, hf_config: Any) -> d...; symbols: gemma4_attention_backends, _gemma4_default_attention_backend, _gemma4_overrides
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/arg_groups/model_overrides/gemma4.py
+@@ -9,10 +9,47 @@
++from sglang.srt.platforms import current_platform
++_BUILTIN_ATTENTION_BACKENDS = (
++    "trtllm_mha",
++    "triton",
++    "fa4",
++    "fa3",
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/arg_groups/model_overrides/gemma4.py` modified +42/-7
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/arg_groups/model_overrides/gemma4.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #50002 - [Perf] [NVIDIA] gemma4: write o_proj/down_proj partials straight into the AR-fusion symmetric buffer
+
+- 链接: https://github.com/sgl-project/sglang/pull/50002
+- 状态/时间: merged / 2026-11-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/layers/communication/gemma4_ar_fusion.py`, `python/sglang/srt/models/gemma4_causal.py`, `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py`；关联提交 `5dc801cee30e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 9 个文件，+375/-36，可读 patch 593 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/gemma4_causal.py` modified +17/-5 (22 lines); hunks: -475,8 +475,10 @@ def forward(; -573,7 +575,9 @@ def forward(; symbols: forward, _forward_ar_fusion，涉及 `forward, _forward_ar_fusion`；`python/sglang/srt/layers/communication/gemma4_ar_fusion.py` modified +9/-3 (12 lines); hunks: -175,10 +175,16 @@ def rows(self, num_tokens: int) -> Tuple[int, int]:; symbols: rows, partial_out, _stage, site，涉及 `rows, partial_out, _stage`；`test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +84/-0 (84 lines); hunks: -10,6 +10,7; -23,6 +24,11; symbols: test_final, test_site_reads_a_gemm_written_partial, test_stage_skips_the_copy_for_its_own_buffer，涉及 `test_final, test_site_reads_a_gemm_written_partial, test_stage_skips_the_copy_for_its_own_buffer`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/gemma4_causal.py` modified +17/-5 (22 lines); hunks: -475,8 +475,10 @@ def forward(; -573,7 +575,9 @@ def forward(; symbols: forward, _forward_ar_fusion
+  - `python/sglang/srt/layers/communication/gemma4_ar_fusion.py` modified +9/-3 (12 lines); hunks: -175,10 +175,16 @@ def rows(self, num_tokens: int) -> Tuple[int, int]:; symbols: rows, partial_out, _stage, site
+  - `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +84/-0 (84 lines); hunks: -10,6 +10,7; -23,6 +24,11; symbols: test_final, test_site_reads_a_gemm_written_partial, test_stage_skips_the_copy_for_its_own_buffer
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/gemma4_causal.py
+@@ -475,8 +475,10 @@ def forward(
++        output_tensor: Optional[torch.Tensor] = None,
++        """``output_tensor``: optional caller-owned storage for o_proj's result."""
+@@ -573,7 +575,9 @@ def forward(
+-        output, _ = self.o_proj(attn_output)
++        # pass output_tensor only when given: LoRA-wrapped layers do not take it
++        kwargs = {} if output_tensor is None else {"output_tensor": output_tensor}
+diff -- python/sglang/srt/layers/communication/gemma4_ar_fusion.py
+@@ -175,10 +175,16 @@ def rows(self, num_tokens: int) -> Tuple[int, int]:
++    def partial_out(self, num_tokens: int) -> torch.Tensor:
++        """The symmetric storage a site reads its partial sums from. Pass it to
++        the producing linear (``RowParallelLinear(output_tensor=...)``) so the
++        GEMM writes it directly; a partial that lives elsewhere is copied in."""
++        return self.partial.tensor[:num_tokens]
+-        T = partial.shape[0]
+diff -- test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py
+@@ -10,6 +10,7 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/gemma4_causal.py` modified +17/-5; `python/sglang/srt/layers/communication/gemma4_ar_fusion.py` modified +9/-3
+  - tests: `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +84/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #49511 - [Feat] gemma4: Support --language-model-only
+
+- 链接: https://github.com/sgl-project/sglang/pull/49511
+- 状态/时间: merged / 2026-11-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Google/Gemma4.mdx`, `python/sglang/srt/models/gemma4_mm.py`, `test/registered/unit/models/test_gemma4_language_model_only.py`；关联提交 `41ceffe676ba`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+124/-1，可读 patch 161 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_gemma4_language_model_only.py` added +109/-0 (109 lines); hunks: -0,0 +1,109; symbols: build_config, TestGemma4LanguageModelOnly, setUp, _param_names，涉及 `build_config, TestGemma4LanguageModelOnly, setUp`；`python/sglang/srt/models/gemma4_mm.py` modified +12/-1 (13 lines); hunks: -180,7 +180,14 @@ def __init__(; -938,6 +945,10 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.T...; symbols: __init__, load_weights，涉及 `__init__, load_weights`；`docs/cookbook/autoregressive/Google/Gemma4.mdx` modified +1/-0 (1 lines); hunks: -112,6 +112,7 @@ The Gemma 4 series offers models in various sizes and archit...。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_gemma4_language_model_only.py` added +109/-0 (109 lines); hunks: -0,0 +1,109; symbols: build_config, TestGemma4LanguageModelOnly, setUp, _param_names
+  - `python/sglang/srt/models/gemma4_mm.py` modified +12/-1 (13 lines); hunks: -180,7 +180,14 @@ def __init__(; -938,6 +945,10 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.T...; symbols: __init__, load_weights
+  - `docs/cookbook/autoregressive/Google/Gemma4.mdx` modified +1/-0 (1 lines); hunks: -112,6 +112,7 @@ The Gemma 4 series offers models in various sizes and archit...
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/models/test_gemma4_language_model_only.py
+@@ -0,0 +1,109 @@
++"""Gemma4 --language-model-only drops the vision stack and nothing else."""
++import socket
++import unittest
++import torch
++from transformers import Gemma4Config, Gemma4TextConfig, Gemma4VisionConfig
++from sglang.srt.distributed.parallel_state import (
+diff -- python/sglang/srt/models/gemma4_mm.py
+@@ -180,7 +180,14 @@ def __init__(
+-        if self.pp_group.is_first_rank:
++        # --language-model-only builds neither: multimodal requests are rejected
++        # before they reach the model.
++        if config.language_model_only:
++            self.vision_tower = None
++            self.embed_vision = None
+diff -- docs/cookbook/autoregressive/Google/Gemma4.mdx
+@@ -112,6 +112,7 @@ The Gemma 4 series offers models in various sizes and architectures, optimized f
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_gemma4_language_model_only.py` added +109/-0
+  - runtime: `python/sglang/srt/models/gemma4_mm.py` modified +12/-1
+  - docs: `docs/cookbook/autoregressive/Google/Gemma4.mdx` modified +1/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_gemma4_language_model_only.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #50941 - [Fix] gemma4: Feed the AR fusion test's DeepGEMM UE8M0 weight scales on Blackwell
+
+- 链接: https://github.com/sgl-project/sglang/pull/50941
+- 状态/时间: merged / 2026-11-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py`；关联提交 `56d5f6cb71ac`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+6/-0，可读 patch 20 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +6/-0 (6 lines); hunks: -28,6 +28,7; -233,6 +234,11 @@ def test_site_reads_a_gemm_written_partial(rows: int):; symbols: test_site_reads_a_gemm_written_partial，涉及 `test_site_reads_a_gemm_written_partial`。
+- 代码 diff 细节:
+  - `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +6/-0 (6 lines); hunks: -28,6 +28,7; -233,6 +234,11 @@ def test_site_reads_a_gemm_written_partial(rows: int):; symbols: test_site_reads_a_gemm_written_partial
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py
+@@ -28,6 +28,7 @@
++    requant_weight_ue8m0,
+@@ -233,6 +234,11 @@ def test_site_reads_a_gemm_written_partial(rows: int):
++    if deep_gemm_wrapper.DEEPGEMM_SCALE_UE8M0:
++        # Blackwell DeepGEMM reads packed UE8M0 scales, which the loader requantizes to
++        weight, weight_scale = requant_weight_ue8m0(
++            weight, weight_scale, [GROUP, GROUP]
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +6/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #50228 - [Perf] [NVIDIA] gemma4: run the fused all-reduce sites for decode batches inside the decode CUDA graphs
+
+- 链接: https://github.com/sgl-project/sglang/pull/50228
+- 状态/时间: merged / 2026-11-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/layers/communication/gemma4_ar_fusion.py`, `python/sglang/srt/models/gemma4_causal.py`, `test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py`, `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py`；关联提交 `27997a872f3d`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 7 个文件，+297/-63，可读 patch 646 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/communication/gemma4_ar_fusion.py` modified +33/-27 (60 lines); hunks: -1,14 +1,15; -24,19 +25,20; symbols: default_min_tokens, _tma_aligned_rows, scales_view, requested，涉及 `default_min_tokens, _tma_aligned_rows, scales_view`；`python/sglang/srt/models/gemma4_causal.py` modified +6/-4 (10 lines); hunks: -1050,7 +1050,7 @@ def _ar_fusion_applies(; -1071,10 +1071,12 @@ def _forward_ar_fusion(; symbols: _ar_fusion_applies, _forward_ar_fusion，涉及 `_ar_fusion_applies, _forward_ar_fusion`；`test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +187/-5 (192 lines); hunks: -1,6 +1,7; -10,6 +11,7; symbols: _Symm, __init__, _init, _buffers，涉及 `_Symm, __init__, _init`；`test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py` modified +47/-17 (64 lines); hunks: -1,13 +1,15; -17,15 +19,17; symbols: _rotations, _symm, _buffers, benchmark，涉及 `_rotations, _symm, _buffers`。
+- 代码 diff 细节:
+  - `python/sglang/srt/layers/communication/gemma4_ar_fusion.py` modified +33/-27 (60 lines); hunks: -1,14 +1,15; -24,19 +25,20; symbols: default_min_tokens, _tma_aligned_rows, scales_view, requested
+  - `python/sglang/srt/models/gemma4_causal.py` modified +6/-4 (10 lines); hunks: -1050,7 +1050,7 @@ def _ar_fusion_applies(; -1071,10 +1071,12 @@ def _forward_ar_fusion(; symbols: _ar_fusion_applies, _forward_ar_fusion
+  - `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +187/-5 (192 lines); hunks: -1,6 +1,7; -10,6 +11,7; symbols: _Symm, __init__, _init, _buffers
+  - `test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py` modified +47/-17 (64 lines); hunks: -1,13 +1,15; -17,15 +19,17; symbols: _rotations, _symm, _buffers, benchmark
+  - `python/sglang/kernels/ops/communication/gemma4_ar_fusion.py` modified +3/-1 (4 lines); hunks: -17,7 +17,9
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/layers/communication/gemma4_ar_fusion.py
+@@ -1,14 +1,15 @@
+-Opt-in with ``SGLANG_GEMMA4_AR_FUSION=1``. Extend batches of
+-``SGLANG_GEMMA4_AR_FUSION_MIN_TOKENS`` (default per TP size, see
+-``DEFAULT_MIN_TOKENS``) .. ``_MAX_TOKENS`` tokens run every
++Opt-in with ``SGLANG_GEMMA4_AR_FUSION=1``. Extend, mixed and decode batches
++of up to ``SGLANG_GEMMA4_AR_FUSION_MAX_TOKENS`` tokens run every
+-takes the regular path. Needs SM90 with NVLink multicast (the TP group's
+diff -- python/sglang/srt/models/gemma4_causal.py
+@@ -1050,7 +1050,7 @@ def _ar_fusion_applies(
+-            (mode == ForwardMode.EXTEND or mode.is_mixed())
++            (mode in (ForwardMode.DECODE, ForwardMode.EXTEND) or mode.is_mixed())
+@@ -1071,10 +1071,12 @@ def _forward_ar_fusion(
+-        if not fusion.used:
+-            fusion.used = True
++        kind = "decode" if forward_batch.forward_mode.is_decode() else "extend"
+diff -- test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py
+@@ -1,6 +1,7 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/layers/communication/gemma4_ar_fusion.py` modified +33/-27; `python/sglang/srt/models/gemma4_causal.py` modified +6/-4; `python/sglang/kernels/ops/communication/gemma4_ar_fusion.py` modified +3/-1
+  - tests: `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +187/-5; `test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py` modified +47/-17
+- 验证与风险: 选中的变更文件包含测试 `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py`, `test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #47824 - [Fix] [Intel] gemma4: Enable GPTQ INT4 inference on CPU
+
+- 链接: https://github.com/sgl-project/sglang/pull/47824
+- 状态/时间: merged / 2026-11-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/gemma4_causal.py`；关联提交 `d215bb3b8c20`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+37/-18，可读 patch 148 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/gemma4_causal.py` modified +1/-1 (2 lines); hunks: -206,7 +206,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/gemma4_causal.py` modified +1/-1 (2 lines); hunks: -206,7 +206,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/gemma4_causal.py
+@@ -206,7 +206,7 @@ def __init__(
+-            quant_config=None,
++            quant_config=quant_config,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/gemma4_causal.py` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/gemma4_causal.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #51615 - [Fix] gemma4: Exclude padding and preserve range during vision pooling
+
+- 链接: https://github.com/sgl-project/sglang/pull/51615
+- 状态/时间: merged / 2026-11-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/gemma4_vision.py`, `test/registered/unit/models/test_gemma4_vision_pooling.py`；关联提交 `8f060f8337fd`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+63/-13，可读 patch 122 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_gemma4_vision_pooling.py` added +55/-0 (55 lines); hunks: -0,0 +1,55; symbols: TestGemma4VisionPooling, setUp, test_padding_does_not_change_first_image_token, test_fp16_scaling_before_standardization，涉及 `TestGemma4VisionPooling, setUp, test_padding_does_not_change_first_image_token`；`python/sglang/srt/models/gemma4_vision.py` modified +8/-12 (20 lines); hunks: -481,11 +481,10 @@ def forward(; -531,14 +530,14 @@ def forward(; symbols: forward, Gemma4VisionPooler, __init__, _avg_pool_by_positions，涉及 `forward, Gemma4VisionPooler, __init__`。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_gemma4_vision_pooling.py` added +55/-0 (55 lines); hunks: -0,0 +1,55; symbols: TestGemma4VisionPooling, setUp, test_padding_does_not_change_first_image_token, test_fp16_scaling_before_standardization
+  - `python/sglang/srt/models/gemma4_vision.py` modified +8/-12 (20 lines); hunks: -481,11 +481,10 @@ def forward(; -531,14 +530,14 @@ def forward(; symbols: forward, Gemma4VisionPooler, __init__, _avg_pool_by_positions
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/models/test_gemma4_vision_pooling.py
+@@ -0,0 +1,55 @@
++import unittest
++import torch
++from transformers import Gemma4VisionConfig
++from sglang.srt.models.gemma4_vision import Gemma4VisionEncoder
++from sglang.test.ci.ci_register import register_cpu_ci
++from sglang.test.test_utils import CustomTestCase
+diff -- python/sglang/srt/models/gemma4_vision.py
+@@ -481,11 +481,10 @@ def forward(
+-    def __init__(self, config: Gemma4VisionConfig, mask_pad_before_pool: bool = False):
++    def __init__(self, config: Gemma4VisionConfig):
+-        self.mask_pad_before_pool = mask_pad_before_pool
+@@ -531,14 +530,14 @@ def forward(
+-            if self.mask_pad_before_pool:
+-                hidden_states = hidden_states.masked_fill(
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_gemma4_vision_pooling.py` added +55/-0
+  - runtime: `python/sglang/srt/models/gemma4_vision.py` modified +8/-12
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_gemma4_vision_pooling.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #51718 - [Fix] gemma4: Keep valid vision patches when pooling is skipped
+
+- 链接: https://github.com/sgl-project/sglang/pull/51718
+- 状态/时间: merged / 2026-11-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/gemma4_vision.py`；关联提交 `ea442ff4ab19`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+35/-1，可读 patch 44 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/gemma4_vision.py` modified +1/-1 (2 lines); hunks: -529,7 +529,7 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/gemma4_vision.py` modified +1/-1 (2 lines); hunks: -529,7 +529,7 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/gemma4_vision.py
+@@ -529,7 +529,7 @@ def forward(
+-            mask = padding_positions
++            mask = ~padding_positions
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/gemma4_vision.py` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/gemma4_vision.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #51616 - [Fix] function_call: Preserve text between and after Gemma 4 tool calls
+
+- 链接: https://github.com/sgl-project/sglang/pull/51616
+- 状态/时间: merged / 2026-11-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/function_call/gemma4_detector.py`；关联提交 `fa4e39b36b10`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+9/-10，可读 patch 65 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/gemma4_detector.py` modified +7/-8 (15 lines); hunks: -247,14 +247,17 @@ def __init__(self):; -270,7 +273,7 @@ def _extract_tool_calls(text: str) -> list:; symbols: __init__, _extract_tool_calls, has_tool_call，涉及 `__init__, _extract_tool_calls, has_tool_call`。
+- 代码 diff 细节:
+  - `python/sglang/srt/function_call/gemma4_detector.py` modified +7/-8 (15 lines); hunks: -247,14 +247,17 @@ def __init__(self):; -270,7 +273,7 @@ def _extract_tool_calls(text: str) -> list:; symbols: __init__, _extract_tool_calls, has_tool_call
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/function_call/gemma4_detector.py
+@@ -247,14 +247,17 @@ def __init__(self):
+-    def _extract_tool_calls(text: str) -> list:
+-        """Extract (func_name, args_str) pairs using brace-balanced parsing."""
++    def _extract_tool_calls(text: str) -> tuple[str, list[tuple[str, str]]]:
++        """Return text outside tool blocks and the parsed (name, arguments) pairs."""
++        normal_text = []
++                normal_text.append(text[search_from:])
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/function_call/gemma4_detector.py` modified +7/-8
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/gemma4_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #51592 - [Fix] function_call: Use call order for Gemma4 streaming tool indices
+
+- 链接: https://github.com/sgl-project/sglang/pull/51592
+- 状态/时间: merged / 2026-11-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/function_call/gemma4_detector.py`；关联提交 `459b85fb6884`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+22/-10，可读 patch 74 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/gemma4_detector.py` modified +2/-9 (11 lines); hunks: -244,7 +244,6 @@ def __init__(self):; -316,8 +315,6 @@ def parse_streaming_increment(; symbols: __init__, _extract_tool_calls, parse_streaming_increment，涉及 `__init__, _extract_tool_calls, parse_streaming_increment`。
+- 代码 diff 细节:
+  - `python/sglang/srt/function_call/gemma4_detector.py` modified +2/-9 (11 lines); hunks: -244,7 +244,6 @@ def __init__(self):; -316,8 +315,6 @@ def parse_streaming_increment(; symbols: __init__, _extract_tool_calls, parse_streaming_increment
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/function_call/gemma4_detector.py
+@@ -244,7 +244,6 @@ def __init__(self):
+-        self._tool_indices: Optional[dict] = None
+@@ -316,8 +315,6 @@ def parse_streaming_increment(
+-        if self._tool_indices is None:
+-            self._tool_indices = self._get_tool_indices(tools)
+@@ -377,9 +374,7 @@ def parse_streaming_increment(
+-                                        tool_index=self._tool_indices.get(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/function_call/gemma4_detector.py` modified +2/-9
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/gemma4_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #52126 - [Fix] jit: Import the rotation helper from marker.timing in the Gemma4 AR fusion benchmark
+
+- 链接: https://github.com/sgl-project/sglang/pull/52126
+- 状态/时间: merged / 2026-11-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py`；关联提交 `2a2a15acef26`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+1/-1，可读 patch 9 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py` modified +1/-1 (2 lines); hunks: -24,7 +24,7。
+- 代码 diff 细节:
+  - `test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py` modified +1/-1 (2 lines); hunks: -24,7 +24,7
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py
+@@ -24,7 +24,7 @@
+-from sglang.kernels.jit.benchmark.marker import _calculate_rotation_count
++from sglang.kernels.jit.benchmark.marker.timing import _calculate_rotation_count
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/kernels/benchmark/communication/bench_gemma4_ar_fusion.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #51778 - [Fix] gemma4: Scope Triton image masks to sliding layers
+
+- 链接: https://github.com/sgl-project/sglang/pull/51778
+- 状态/时间: merged / 2026-11-28
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/gemma4_mm.py`；关联提交 `9ea1fd7a2c2a`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+141/-22，可读 patch 276 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/gemma4_mm.py` modified +9/-5 (14 lines); hunks: -312,12 +312,13 @@ def prepare_attn_masks(; -462,6 +463,9 @@ def prepare_attn_masks(; symbols: prepare_attn_masks, get_image_feature，涉及 `prepare_attn_masks, get_image_feature`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/gemma4_mm.py` modified +9/-5 (14 lines); hunks: -312,12 +312,13 @@ def prepare_attn_masks(; -462,6 +463,9 @@ def prepare_attn_masks(; symbols: prepare_attn_masks, get_image_feature
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/gemma4_mm.py
+@@ -312,12 +312,13 @@ def prepare_attn_masks(
++        Triton and XPU scope image attention to sliding-window layers when
++        ``sliding_layers_only`` (HF Gemma 4 keeps full-attention layers causal;
++        DiffusionGemma does not). FA4 layer scoping is not handled here yet.
+-        XPU passes Gemma 3's per-token image-block ids to the sgl-kernel-xpu
+-        prefill, on sliding-window layers only when ``sliding_layers_only`` (HF
+-        Gemma 4 keeps full-attention layers causal; DiffusionGemma does not).
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/gemma4_mm.py` modified +9/-5
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/gemma4_mm.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #48034 - [Fix] function_call: Parse null and exponent numbers in Gemma4 tool calls
+
+- 链接: https://github.com/sgl-project/sglang/pull/48034
+- 状态/时间: merged / 2026-12-01
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/function_call/gemma4_detector.py`；关联提交 `edd225c79bc6`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+51/-3，可读 patch 76 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/gemma4_detector.py` modified +9/-3 (12 lines); hunks: -1,5 +1,6; -29,11 +30,16 @@ def _parse_gemma4_value(value_str: str) -> object:; symbols: _parse_gemma4_value，涉及 `_parse_gemma4_value`。
+- 代码 diff 细节:
+  - `python/sglang/srt/function_call/gemma4_detector.py` modified +9/-3 (12 lines); hunks: -1,5 +1,6; -29,11 +30,16 @@ def _parse_gemma4_value(value_str: str) -> object:; symbols: _parse_gemma4_value
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/function_call/gemma4_detector.py
+@@ -1,5 +1,6 @@
++import math
+@@ -29,11 +30,16 @@ def _parse_gemma4_value(value_str: str) -> object:
++    if value_str == "null":
++        return None
+-    # Number (int or float)
++    # Number (int or float, including exponent notation)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/function_call/gemma4_detector.py` modified +9/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/gemma4_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #49782 - [Fix] [Intel] gemma4-diffusion: Serve DiffusionGemma on Intel XPU
+
+- 链接: https://github.com/sgl-project/sglang/pull/49782
+- 状态/时间: merged / 2026-12-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/dllm/algorithm/gemma4_renoise.py`；关联提交 `8f61d13b5aa6`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+130/-5，可读 patch 199 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/dllm/algorithm/gemma4_renoise.py` modified +3/-2 (5 lines); hunks: -82,9 +82,10 @@ class Gemma4Renoise(DllmAlgorithm):; symbols: Gemma4Renoise, configure_server_args，涉及 `Gemma4Renoise, configure_server_args`。
+- 代码 diff 细节:
+  - `python/sglang/srt/dllm/algorithm/gemma4_renoise.py` modified +3/-2 (5 lines); hunks: -82,9 +82,10 @@ class Gemma4Renoise(DllmAlgorithm):; symbols: Gemma4Renoise, configure_server_args
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/dllm/algorithm/gemma4_renoise.py
+@@ -82,9 +82,10 @@ class Gemma4Renoise(DllmAlgorithm):
+-        if cfg.device != "cuda":
++        if cfg.device not in ("cuda", "xpu"):
+-                "DiffusionGemma currently supports CUDA/ROCm GPU execution only"
++                "DiffusionGemma currently supports CUDA/ROCm and Intel XPU GPU "
++                "execution only"
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/dllm/algorithm/gemma4_renoise.py` modified +3/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/dllm/algorithm/gemma4_renoise.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #51829 - [Fix] gemma4: Reject malformed vision features before scheduling
+
+- 链接: https://github.com/sgl-project/sglang/pull/51829
+- 状态/时间: merged / 2026-12-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/gemma4_mm.py`, `python/sglang/srt/models/gemma4_unified.py`, `python/sglang/srt/multimodal/processors/gemma4_validation.py`；关联提交 `b7e9734e5b77`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 7 个文件，+403/-28，可读 patch 575 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/multimodal/processors/gemma4_validation.py` added +81/-0 (81 lines); hunks: -0,0 +1,81; symbols: _feature_shape, _as_batched, validate_gemma4_vision_inputs，涉及 `_feature_shape, _as_batched, validate_gemma4_vision_inputs`；`python/sglang/srt/models/gemma4_mm.py` modified +20/-0 (20 lines); hunks: -16,6 +16,7; -57,7 +58,11; symbols: Gemma4ForConditionalGeneration, build_mm_input_validator, __init__，涉及 `Gemma4ForConditionalGeneration, build_mm_input_validator, __init__`；`python/sglang/srt/models/gemma4_unified.py` modified +17/-0 (17 lines); hunks: -34,6 +34,7; -50,6 +51,10; symbols: Gemma4UnifiedForConditionalGeneration, build_mm_input_validator, __init__，涉及 `Gemma4UnifiedForConditionalGeneration, build_mm_input_validator, __init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/multimodal/processors/gemma4_validation.py` added +81/-0 (81 lines); hunks: -0,0 +1,81; symbols: _feature_shape, _as_batched, validate_gemma4_vision_inputs
+  - `python/sglang/srt/models/gemma4_mm.py` modified +20/-0 (20 lines); hunks: -16,6 +16,7; -57,7 +58,11; symbols: Gemma4ForConditionalGeneration, build_mm_input_validator, __init__
+  - `python/sglang/srt/models/gemma4_unified.py` modified +17/-0 (17 lines); hunks: -34,6 +34,7; -50,6 +51,10; symbols: Gemma4UnifiedForConditionalGeneration, build_mm_input_validator, __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/multimodal/processors/gemma4_validation.py
+@@ -0,0 +1,81 @@
++"""Validate Gemma 4 vision input metadata before entering model collectives."""
++from typing import Optional, Union
++import torch
++from sglang.srt.managers.req_types import MultimodalInputs, MultimodalProcessorOutput
++from sglang.srt.multimodal.transport.cuda_ipc import CudaIpcTensorTransportProxy
++from sglang.srt.multimodal.transport.cuda_vmm import CudaVmmTensorTransportProxy
+diff -- python/sglang/srt/models/gemma4_mm.py
+@@ -16,6 +16,7 @@
++from functools import partial
+@@ -57,7 +58,11 @@
++from sglang.srt.multimodal.mm_input_validation import MultimodalInputValidator
++from sglang.srt.multimodal.processors.gemma4_validation import (
++    validate_gemma4_vision_inputs,
++)
+diff -- python/sglang/srt/models/gemma4_unified.py
+@@ -34,6 +34,7 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/multimodal/processors/gemma4_validation.py` added +81/-0; `python/sglang/srt/models/gemma4_mm.py` modified +20/-0; `python/sglang/srt/models/gemma4_unified.py` modified +17/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/multimodal/processors/gemma4_validation.py`, `python/sglang/srt/models/gemma4_mm.py`, `python/sglang/srt/models/gemma4_unified.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #51717 - [Fix] gemma4: Keep source timestamps for sampled video frames
+
+- 链接: https://github.com/sgl-project/sglang/pull/51717
+- 状态/时间: merged / 2026-12-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/multimodal/processors/gemma4.py`；关联提交 `cf6c42125c3c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+74/-10，可读 patch 130 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/multimodal/processors/gemma4.py` modified +32/-10 (42 lines); hunks: -17,6 +17,7; -79,8 +80,10 @@ def _get_audio_pad_multiple(self) -> int:; symbols: _get_audio_pad_multiple, _video_decoder_to_tensor, process_mm_data，涉及 `_get_audio_pad_multiple, _video_decoder_to_tensor, process_mm_data`。
+- 代码 diff 细节:
+  - `python/sglang/srt/multimodal/processors/gemma4.py` modified +32/-10 (42 lines); hunks: -17,6 +17,7; -79,8 +80,10 @@ def _get_audio_pad_multiple(self) -> int:; symbols: _get_audio_pad_multiple, _video_decoder_to_tensor, process_mm_data
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/multimodal/processors/gemma4.py
+@@ -17,6 +17,7 @@
++from transformers.video_utils import VideoMetadata, make_batched_metadata
+@@ -79,8 +80,10 @@ def _get_audio_pad_multiple(self) -> int:
+-    def _video_decoder_to_tensor(self, vdw: VideoDecoderWrapper) -> torch.Tensor:
+-        """Convert a VideoDecoderWrapper to a (sampled_frames, C, H, W) uint8 tensor.
++    def _video_decoder_to_tensor(
++        self, vdw: VideoDecoderWrapper
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/multimodal/processors/gemma4.py` modified +32/-10
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/multimodal/processors/gemma4.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #44851 - [Feat] gemma4: Support encoder-free text serving
+
+- 链接: https://github.com/sgl-project/sglang/pull/44851
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Google/Gemma4.mdx`, `docs/src/snippets/autoregressive/gemma4-deployment.jsx`；关联提交 `dc98ab85c1d5`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+90/-17，可读 patch 220 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Google/Gemma4.mdx` modified +5/-3 (8 lines); hunks: -67,14 +67,14 @@ Gemma 4 is Google's next-generation family of open models, b...; -103,6 +103,8 @@ The Gemma 4 series offers models in various sizes and archit...；`docs/src/snippets/autoregressive/gemma4-deployment.jsx` modified +4/-1 (5 lines); hunks: -92,7 +92,7 @@ export const Gemma4Deployment = () => {; -166,6 +166,9 @@ export const Gemma4Deployment = () => {；`python/sglang/srt/managers/tokenizer_manager.py` modified +3/-2 (5 lines); hunks: -74,9 +74,9; -819,8 +819,9 @@ def init_tokenizer_and_processor(self):; symbols: init_tokenizer_and_processor，涉及 `init_tokenizer_and_processor`；`python/sglang/srt/hf_transformers/processor.py` modified +12/-0 (12 lines); hunks: -473,3 +473,15 @@ def _get_processor(; symbols: _get_processor, get_text_tokenizer，涉及 `_get_processor, get_text_tokenizer`。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Google/Gemma4.mdx` modified +5/-3 (8 lines); hunks: -67,14 +67,14 @@ Gemma 4 is Google's next-generation family of open models, b...; -103,6 +103,8 @@ The Gemma 4 series offers models in various sizes and archit...
+  - `docs/src/snippets/autoregressive/gemma4-deployment.jsx` modified +4/-1 (5 lines); hunks: -92,7 +92,7 @@ export const Gemma4Deployment = () => {; -166,6 +166,9 @@ export const Gemma4Deployment = () => {
+  - `python/sglang/srt/managers/tokenizer_manager.py` modified +3/-2 (5 lines); hunks: -74,9 +74,9; -819,8 +819,9 @@ def init_tokenizer_and_processor(self):; symbols: init_tokenizer_and_processor
+  - `python/sglang/srt/hf_transformers/processor.py` modified +12/-0 (12 lines); hunks: -473,3 +473,15 @@ def _get_processor(; symbols: _get_processor, get_text_tokenizer
+  - `python/sglang/srt/server_args.py` modified +1/-0 (1 lines); hunks: -356,6 +356,7 @@ def resolved_dict(self) -> dict[str, Any]:; symbols: resolved_dict
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/Google/Gemma4.mdx
+@@ -67,14 +67,14 @@ Gemma 4 is Google's next-generation family of open models, building on the Gemma
+-Gemma 4 (including the encoder-free unified 12B, [sgl-project/sglang#27167](https://github.com/sgl-project/sglang/pull/27167)) is supported on SGLang main. Install it together wit
++Gemma 4 (including the encoder-free unified 12B, [sgl-project/sglang#27167](https://github.com/sgl-project/sglang/pull/27167)) is supported on SGLang main. Install it together wit
+-# Install transformers with Gemma 4 support (encoder-free unified family included)
+-pip install 'git+https://github.com/huggingface/transformers.git@1423d22f7a3b62e8c70ad67b58ec25cd9b675897'
++# Match SGLang's Transformers dependency
++pip install transformers==5.19.0
+diff -- docs/src/snippets/autoregressive/gemma4-deployment.jsx
+@@ -92,7 +92,7 @@ export const Gemma4Deployment = () => {
+-      e2b: { tp: 1, mem: 0.80 },
++      e2b: { tp: 1, mem: 0.70 },
+@@ -166,6 +166,9 @@ export const Gemma4Deployment = () => {
++      if (modelSize === 'e2b') {
++        cmd += ` \\\n  --model-impl sglang \\\n  --language-model-only \\\n  --page-size 64 \\\n  --disable-overlap-schedule \\\n  --cuda-graph-backend-decode full`;
++      }
+diff -- python/sglang/srt/managers/tokenizer_manager.py
+@@ -74,9 +74,9 @@
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Google/Gemma4.mdx` modified +5/-3; `docs/src/snippets/autoregressive/gemma4-deployment.jsx` modified +4/-1
+  - runtime: `python/sglang/srt/managers/tokenizer_manager.py` modified +3/-2; `python/sglang/srt/hf_transformers/processor.py` modified +12/-0; `python/sglang/srt/server_args.py` modified +1/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/managers/tokenizer_manager.py`, `python/sglang/srt/hf_transformers/processor.py`, `python/sglang/srt/server_args.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #53022 - [Perf] [CPU] gemma4: Fuse attention, FFN, and MoE routing operators
+
+- 链接: https://github.com/sgl-project/sglang/pull/53022
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/kernels/aot/csrc/cpu/model/gemma4.cpp`, `python/sglang/srt/models/gemma4_causal.py`；关联提交 `f2c9e772c888`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+852/-7，可读 patch 939 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/gemma4_causal.py` modified +19/-7 (26 lines); hunks: -85,9 +85,22; -269,7 +282,7 @@ def routing_function(; symbols: routing_function, forward, _next_stream，涉及 `routing_function, forward, _next_stream`；`python/sglang/kernels/aot/csrc/cpu/model/gemma4.cpp` added +607/-0 (607 lines); hunks: -0,0 +1,607。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/gemma4_causal.py` modified +19/-7 (26 lines); hunks: -85,9 +85,22; -269,7 +282,7 @@ def routing_function(; symbols: routing_function, forward, _next_stream
+  - `python/sglang/kernels/aot/csrc/cpu/model/gemma4.cpp` added +607/-0 (607 lines); hunks: -0,0 +1,607
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/gemma4_causal.py
+@@ -85,9 +85,22 @@
++from sglang.srt.utils import is_cpu
++_is_cpu = is_cpu()
++if _is_cpu:
++    gemma_qkv_rmsnorm = torch.ops.sgl_kernel.gemma_qkv_rmsnorm_cpu
++    gemma_rmsnorm_residual_scalar = (
++        torch.ops.sgl_kernel.gemma_rmsnorm_residual_scalar_cpu
+diff -- python/sglang/kernels/aot/csrc/cpu/model/gemma4.cpp
+@@ -0,0 +1,607 @@
++// TODO: Fuse TP all-reduce, RMSNorm, residual add, RMSNorm, and FP8 quantization.
++// See gemma4_ar_fusion.py for the CUDA dense prefill path.
++#include <bit>
++#include <limits>
++#include "common.h"
++#include "vec.h"
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/gemma4_causal.py` modified +19/-7; `python/sglang/kernels/aot/csrc/cpu/model/gemma4.cpp` added +607/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/gemma4_causal.py`, `python/sglang/kernels/aot/csrc/cpu/model/gemma4.cpp`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #52081 - [Fix] gemma4: Make DFlash drafts work on a Gemma-4 target
+
+- 链接: https://github.com/sgl-project/sglang/pull/52081
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/gemma4_causal.py`, `python/sglang/srt/models/gemma4_mm.py`；关联提交 `90b32c99049e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+86/-8，可读 patch 148 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/gemma4_causal.py` modified +7/-0 (7 lines); hunks: -1404,6 +1404,13 @@ def get_attention_sliding_window_size(self):; symbols: get_attention_sliding_window_size, dtype, get_dflash_noise_embedding_scale, set_dflash_layers_to_capture，涉及 `get_attention_sliding_window_size, dtype, get_dflash_noise_embedding_scale`；`python/sglang/srt/models/gemma4_mm.py` modified +4/-0 (4 lines); hunks: -310,6 +310,10 @@ def get_input_embeddings(self) -> nn.Embedding:; symbols: get_input_embeddings, get_attention_sliding_window_size, get_dflash_noise_embedding_scale, set_dflash_layers_to_capture，涉及 `get_input_embeddings, get_attention_sliding_window_size, get_dflash_noise_embedding_scale`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/gemma4_causal.py` modified +7/-0 (7 lines); hunks: -1404,6 +1404,13 @@ def get_attention_sliding_window_size(self):; symbols: get_attention_sliding_window_size, dtype, get_dflash_noise_embedding_scale, set_dflash_layers_to_capture
+  - `python/sglang/srt/models/gemma4_mm.py` modified +4/-0 (4 lines); hunks: -310,6 +310,10 @@ def get_input_embeddings(self) -> nn.Embedding:; symbols: get_input_embeddings, get_attention_sliding_window_size, get_dflash_noise_embedding_scale, set_dflash_layers_to_capture
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/gemma4_causal.py
+@@ -1404,6 +1404,13 @@ def get_attention_sliding_window_size(self):
++    def get_dflash_noise_embedding_scale(self) -> float:
++        # DFlash drafts are trained on the raw embedding table (SpecForge, vLLM),
++        # while embed_tokens multiplies by sqrt(hidden_size) in forward. Read it
++        # from the config: under PP the draft sits on the last stage, where
++        # embed_tokens is a PPMissingLayer.
++        return 1.0 / self.config.hidden_size**0.5
+diff -- python/sglang/srt/models/gemma4_mm.py
+@@ -310,6 +310,10 @@ def get_input_embeddings(self) -> nn.Embedding:
++    def get_dflash_noise_embedding_scale(self) -> float:
++        # Same as Gemma4ForCausalLM: the draft takes the raw embedding.
++        return 1.0 / self.config.text_config.hidden_size**0.5
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/gemma4_causal.py` modified +7/-0; `python/sglang/srt/models/gemma4_mm.py` modified +4/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/gemma4_causal.py`, `python/sglang/srt/models/gemma4_mm.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #55519 - [Test] gemma4: Give the AR fusion final-site check the ld_reduce rounding bound
+
+- 链接: https://github.com/sgl-project/sglang/pull/55519
+- 状态/时间: merged / 2026-12-05
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py`；关联提交 `3571abd8b246`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+3/-1，可读 patch 11 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +3/-1 (4 lines); hunks: -259,7 +259,9 @@ def test_final(hidden: int, rows: int):; symbols: test_final，涉及 `test_final`。
+- 代码 diff 细节:
+  - `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +3/-1 (4 lines); hunks: -259,7 +259,9 @@ def test_final(hidden: int, rows: int):; symbols: test_final
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py
+@@ -259,7 +259,9 @@ def test_final(hidden: int, rows: int):
+-    torch.testing.assert_close(out.float(), ref_res.float(), rtol=2e-2, atol=2e-2)
++    # the same residual math as test_site, so the same bound: x one bf16 ulp off from
++    # multimem.ld_reduce moves a = bf16(norm(x)) by up to two ulps, times 0.75
++    torch.testing.assert_close(out.float(), ref_res.float(), rtol=2e-2, atol=5e-2)
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +3/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

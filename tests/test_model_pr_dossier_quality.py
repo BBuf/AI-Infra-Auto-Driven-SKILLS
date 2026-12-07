@@ -84,3 +84,14 @@ def test_model_pr_history_is_queryable_knowledge_base() -> None:
         capture_output=True,
     )
     assert model_id_result.stdout.startswith("## sglang/qwen3-core")
+
+def test_checkpoint_path_lookup_respects_family_and_framework() -> None:
+    def paths(*args):
+        return subprocess.check_output(
+            [sys.executable, "scripts/query.py", "--paths-only", *args],
+            cwd=HISTORY_ROOT, text=True,
+        ).splitlines()
+
+    model_id = "LiquidAI/LFM2-8B-A1B"
+    assert paths("--framework", "sglang", model_id) == ["sglang/lfm/README.en.md"]
+    assert paths("--framework", "tokenspeed", "--model", model_id) == []

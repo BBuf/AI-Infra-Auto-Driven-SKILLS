@@ -1,0 +1,402 @@
+# vLLM Nemotron Shortcut 模型 PR 优化历史
+
+## 模型实现文件覆盖
+
+| 文件 | git 追溯到的 PR |
+| --- | --- |
+| `tests/models/nemotron_shortcut/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `tests/models/nemotron_shortcut/configuration_nemotron4.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `tests/models/nemotron_shortcut/moe/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `tests/models/nemotron_shortcut/moe/test_kernels.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `tests/models/nemotron_shortcut/moe/test_moe.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `tests/models/nemotron_shortcut/moe/test_overlap.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `tests/models/nemotron_shortcut/moe/test_selection.py` | [#62891](https://github.com/vllm-project/vllm/pull/62891), [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71285](https://github.com/vllm-project/vllm/pull/71285) |
+| `tests/models/nemotron_shortcut/sdsa/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py` | [#62891](https://github.com/vllm-project/vllm/pull/62891), [#68198](https://github.com/vllm-project/vllm/pull/68198), [#69738](https://github.com/vllm-project/vllm/pull/69738), [#71276](https://github.com/vllm-project/vllm/pull/71276) |
+| `tests/models/nemotron_shortcut/sdsa/test_sdsa_config.py` | [#62891](https://github.com/vllm-project/vllm/pull/62891), [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `tests/models/nemotron_shortcut/sdsa/test_sdsa_dcp.py` | [#71276](https://github.com/vllm-project/vllm/pull/71276) |
+| `tests/models/nemotron_shortcut/test_gdp_kernels.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71316](https://github.com/vllm-project/vllm/pull/71316) |
+| `tests/models/nemotron_shortcut/test_gdp_sharding.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `tests/models/nemotron_shortcut/test_mtp.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `tests/models/nemotron_shortcut/test_pp_engine.py` | [#62891](https://github.com/vllm-project/vllm/pull/62891), [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71285](https://github.com/vllm-project/vllm/pull/71285) |
+| `tests/models/nemotron_shortcut/test_sdsa_engine.py` | [#62891](https://github.com/vllm-project/vllm/pull/62891), [#68198](https://github.com/vllm-project/vllm/pull/68198), [#69642](https://github.com/vllm-project/vllm/pull/69642), [#71276](https://github.com/vllm-project/vllm/pull/71276) |
+| `tests/models/nemotron_shortcut/test_video_processing.py` | [#62891](https://github.com/vllm-project/vllm/pull/62891), [#69642](https://github.com/vllm-project/vllm/pull/69642) |
+| `tests/models/nemotron_shortcut/test_vision.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `tests/models/nemotron_shortcut/utils.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/nvidia/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/nvidia/gdp.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71316](https://github.com/vllm-project/vllm/pull/71316) |
+| `vllm/models/nemotron_shortcut/nvidia/mlp.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/nvidia/model.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#69642](https://github.com/vllm-project/vllm/pull/69642), [#71333](https://github.com/vllm-project/vllm/pull/71333) |
+| `vllm/models/nemotron_shortcut/nvidia/moe/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/nvidia/moe/config.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/nvidia/moe/experts.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/nvidia/moe/flashinfer.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/nvidia/moe/kernels.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/nvidia/moe/layer.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/nvidia/moe/runner.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/nvidia/mtp.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/nvidia/sdsa/__init__.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/nvidia/sdsa/attention.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#71276](https://github.com/vllm-project/vllm/pull/71276) |
+| `vllm/models/nemotron_shortcut/nvidia/sdsa/backend.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#69738](https://github.com/vllm-project/vllm/pull/69738), [#71276](https://github.com/vllm-project/vllm/pull/71276) |
+| `vllm/models/nemotron_shortcut/nvidia/sdsa/dcp.py` | [#71276](https://github.com/vllm-project/vllm/pull/71276) |
+| `vllm/models/nemotron_shortcut/nvidia/sdsa/flashinfer_ops.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#69738](https://github.com/vllm-project/vllm/pull/69738) |
+| `vllm/models/nemotron_shortcut/nvidia/sdsa/kv_cache_grouping.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/nvidia/sdsa/mask.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
+| `vllm/models/nemotron_shortcut/nvidia/sdsa/prefill.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#69738](https://github.com/vllm-project/vllm/pull/69738), [#71276](https://github.com/vllm-project/vllm/pull/71276) |
+| `vllm/models/nemotron_shortcut/nvidia/vision.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#69642](https://github.com/vllm-project/vllm/pull/69642), [#71333](https://github.com/vllm-project/vllm/pull/71333) |
+
+## PR 覆盖总览
+
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 8
+- 原文档显式引用补充 PR 数: 0
+- 当前文档总 PR 数: 8
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
+
+## 时间线
+
+| 日期 | PR | 状态 | 标题 | 主要文件 |
+| --- | --- | --- | --- | --- |
+| 2026-11-22 | [#68198](https://github.com/vllm-project/vllm/pull/68198) | merged | [Model] Add Nemotron Shortcut (text, MTP, vision-language) | `vllm/models/nemotron_shortcut/nvidia/vision.py`, `vllm/models/nemotron_shortcut/nvidia/sdsa/prefill.py`, `vllm/models/nemotron_shortcut/nvidia/model.py` |
+| 2026-11-25 | [#69738](https://github.com/vllm-project/vllm/pull/69738) | merged | [Perf][Model] Nemotron Shortcut SDSA: convert NVFP4 K/V once per request by key position | `vllm/models/nemotron_shortcut/nvidia/sdsa/backend.py`, `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py`, `vllm/models/nemotron_shortcut/nvidia/sdsa/prefill.py` |
+| 2026-11-25 | [#69642](https://github.com/vllm-project/vllm/pull/69642) | merged | [Bugfix][Nemotron Shortcut] Fix refits and match training video preprocessing | `tests/models/nemotron_shortcut/test_video_processing.py`, `vllm/models/nemotron_shortcut/nvidia/vision.py`, `tests/models/nemotron_shortcut/test_sdsa_engine.py` |
+| 2026-11-30 | [#62891](https://github.com/vllm-project/vllm/pull/62891) | merged | [MyPy][9/N] Parent rollups and enable `tests/` | `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py`, `tests/models/nemotron_shortcut/test_video_processing.py`, `tests/models/nemotron_shortcut/moe/test_selection.py` |
+| 2026-12-02 | [#71285](https://github.com/vllm-project/vllm/pull/71285) | merged | [Bugfix][MoE] Support Nemotron Shortcut BF16 without an explicit backend flag | `tests/models/nemotron_shortcut/test_pp_engine.py`, `tests/models/nemotron_shortcut/moe/test_selection.py`, `vllm/model_executor/models/config.py` |
+| 2026-12-03 | [#71333](https://github.com/vllm-project/vllm/pull/71333) | merged | [Model] Nemotron Shortcut: support batch-sharded sampling | `vllm/models/nemotron_shortcut/nvidia/model.py`, `vllm/models/nemotron_shortcut/nvidia/vision.py` |
+| 2026-12-03 | [#71276](https://github.com/vllm-project/vllm/pull/71276) | merged | [Feature][Nemotron Shortcut] Long-context BF16 serving: bounded SDSA workspaces and SDSA decode context parallelism | `vllm/models/nemotron_shortcut/nvidia/sdsa/dcp.py`, `tests/models/nemotron_shortcut/sdsa/test_sdsa_dcp.py`, `vllm/models/nemotron_shortcut/nvidia/sdsa/backend.py` |
+| 2026-12-04 | [#71316](https://github.com/vllm-project/vllm/pull/71316) | merged | [Bugfix][Model] Nemotron Shortcut: remove GPU syncs from ragged MTP verify in GDP | `tests/models/nemotron_shortcut/test_gdp_kernels.py`, `vllm/models/nemotron_shortcut/nvidia/gdp.py` |
+
+## 逐 PR diff 审计卡
+
+### PR #68198 - [Model] Add Nemotron Shortcut (text, MTP, vision-language)
+
+- 链接: https://github.com/vllm-project/vllm/pull/68198
+- 状态/时间: merged / 2026-11-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/nemotron_shortcut/__init__.py`, `tests/models/nemotron_shortcut/configuration_nemotron4.py`, `tests/models/nemotron_shortcut/moe/__init__.py`, `tests/models/nemotron_shortcut/moe/test_kernels.py`, `tests/models/nemotron_shortcut/moe/test_moe.py` 等 38 个文件；关联提交 `0fa666893b29`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 44 个文件，+9593/-0，可读 patch 9694 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/nemotron_shortcut/nvidia/vision.py` added +1140/-0 (1140 lines); hunks: -0,0 +1,1140; symbols: get_video_temporal_patch_size, select_video_frame_count, pad_to_temporal_multiple, group_frames_into_tubelets，涉及 `get_video_temporal_patch_size, select_video_frame_count, pad_to_temporal_multiple`；`vllm/models/nemotron_shortcut/nvidia/sdsa/prefill.py` added +929/-0 (929 lines); hunks: -0,0 +1,929; symbols: SdsaConfig, decode, prefill, fused，涉及 `SdsaConfig, decode, prefill`；`vllm/models/nemotron_shortcut/nvidia/model.py` added +833/-0 (833 lines); hunks: -0,0 +1,833; symbols: NemotronShortcutAttention, __init__, forward, project，涉及 `NemotronShortcutAttention, __init__, forward`；`vllm/models/nemotron_shortcut/nvidia/gdp.py` added +766/-0 (766 lines); hunks: -0,0 +1,766; symbols: gdp_state_dtype, gdp_state_shape, missing_gdp_kernels, gdp_prefill，涉及 `gdp_state_dtype, gdp_state_shape, missing_gdp_kernels`。
+- 代码 diff 细节:
+  - `vllm/models/nemotron_shortcut/nvidia/vision.py` added +1140/-0 (1140 lines); hunks: -0,0 +1,1140; symbols: get_video_temporal_patch_size, select_video_frame_count, pad_to_temporal_multiple, group_frames_into_tubelets
+  - `vllm/models/nemotron_shortcut/nvidia/sdsa/prefill.py` added +929/-0 (929 lines); hunks: -0,0 +1,929; symbols: SdsaConfig, decode, prefill, fused
+  - `vllm/models/nemotron_shortcut/nvidia/model.py` added +833/-0 (833 lines); hunks: -0,0 +1,833; symbols: NemotronShortcutAttention, __init__, forward, project
+  - `vllm/models/nemotron_shortcut/nvidia/gdp.py` added +766/-0 (766 lines); hunks: -0,0 +1,766; symbols: gdp_state_dtype, gdp_state_shape, missing_gdp_kernels, gdp_prefill
+  - `vllm/models/nemotron_shortcut/nvidia/moe/experts.py` added +704/-0 (704 lines); hunks: -0,0 +1,704; symbols: DispatchedTokens, dispatch_tokens, run_experts, combine_tokens
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/nemotron_shortcut/nvidia/vision.py
+@@ -0,0 +1,1140 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++# Copyright (c) 2026, NVIDIA CORPORATION. All rights reserved.
++"""Nemotron Shortcut vision-language model.
++The vision tower is vLLM's Pixtral encoder and the projector is Mistral3's
++spatial merger, in front of the Nemotron Shortcut language model.
+diff -- vllm/models/nemotron_shortcut/nvidia/sdsa/prefill.py
+@@ -0,0 +1,929 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""SDSA selection: each query row's exact Top-K keys, by one of two selectors.
++Dense: score every key of the row's request, then Top-K.
++Fused: sample a threshold, select candidates in one sweep, exact Top-K among
++them. SAMPLES keys of every PAGES 64-key pages are scored, each at its own
+diff -- vllm/models/nemotron_shortcut/nvidia/model.py
+@@ -0,0 +1,833 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/nemotron_shortcut/nvidia/vision.py` added +1140/-0; `vllm/models/nemotron_shortcut/nvidia/sdsa/prefill.py` added +929/-0; `vllm/models/nemotron_shortcut/nvidia/model.py` added +833/-0; `vllm/models/nemotron_shortcut/nvidia/gdp.py` added +766/-0; `vllm/models/nemotron_shortcut/nvidia/moe/experts.py` added +704/-0; `vllm/models/nemotron_shortcut/nvidia/sdsa/backend.py` added +666/-0
+- 验证与风险: runtime 路径改动集中在 `vllm/models/nemotron_shortcut/nvidia/vision.py`, `vllm/models/nemotron_shortcut/nvidia/sdsa/prefill.py`, `vllm/models/nemotron_shortcut/nvidia/model.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #69738 - [Perf][Model] Nemotron Shortcut SDSA: convert NVFP4 K/V once per request by key position
+
+- 链接: https://github.com/vllm-project/vllm/pull/69738
+- 状态/时间: merged / 2026-11-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py`, `vllm/models/nemotron_shortcut/nvidia/sdsa/backend.py`, `vllm/models/nemotron_shortcut/nvidia/sdsa/flashinfer_ops.py`, `vllm/models/nemotron_shortcut/nvidia/sdsa/prefill.py`；关联提交 `99d66fffac23`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+473/-70，可读 patch 746 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/nemotron_shortcut/nvidia/sdsa/backend.py` modified +351/-55 (406 lines); hunks: -4,13 +4,17; -24,7 +28,11; symbols: supported_kv_cache_layouts, _nvfp4_prefill_launches, SdsaAttentionImpl, __init__，涉及 `supported_kv_cache_layouts, _nvfp4_prefill_launches, SdsaAttentionImpl`；`tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py` modified +83/-0 (83 lines); hunks: -24,6 +24,7; -453,3 +454,85 @@ def test_union_warm_up(monkeypatch, workspace_init) -> None:; symbols: test_union_warm_up, test_nvfp4_prefill_launches, test_nvfp4_writer_and_conversion_roundtrip，涉及 `test_union_warm_up, test_nvfp4_prefill_launches, test_nvfp4_writer_and_conversion_roundtrip`；`vllm/models/nemotron_shortcut/nvidia/sdsa/prefill.py` modified +28/-11 (39 lines); hunks: -88,7 +88,7 @@ class SdsaConfig:; -301,21 +301,27 @@ def _token_slots_kernel(; symbols: SdsaConfig, decode, _token_slots_kernel, _token_slots，涉及 `SdsaConfig, decode, _token_slots_kernel`；`vllm/models/nemotron_shortcut/nvidia/sdsa/flashinfer_ops.py` modified +11/-4 (15 lines); hunks: -55,10 +55,17 @@ def missing_requirements() -> tuple[str, ...]:; symbols: missing_requirements, has_nvfp4_kv_gather, has_nvfp4_kv_conversion, check_requirements，涉及 `missing_requirements, has_nvfp4_kv_gather, has_nvfp4_kv_conversion`。
+- 代码 diff 细节:
+  - `vllm/models/nemotron_shortcut/nvidia/sdsa/backend.py` modified +351/-55 (406 lines); hunks: -4,13 +4,17; -24,7 +28,11; symbols: supported_kv_cache_layouts, _nvfp4_prefill_launches, SdsaAttentionImpl, __init__
+  - `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py` modified +83/-0 (83 lines); hunks: -24,6 +24,7; -453,3 +454,85 @@ def test_union_warm_up(monkeypatch, workspace_init) -> None:; symbols: test_union_warm_up, test_nvfp4_prefill_launches, test_nvfp4_writer_and_conversion_roundtrip
+  - `vllm/models/nemotron_shortcut/nvidia/sdsa/prefill.py` modified +28/-11 (39 lines); hunks: -88,7 +88,7 @@ class SdsaConfig:; -301,21 +301,27 @@ def _token_slots_kernel(; symbols: SdsaConfig, decode, _token_slots_kernel, _token_slots
+  - `vllm/models/nemotron_shortcut/nvidia/sdsa/flashinfer_ops.py` modified +11/-4 (15 lines); hunks: -55,10 +55,17 @@ def missing_requirements() -> tuple[str, ...]:; symbols: missing_requirements, has_nvfp4_kv_gather, has_nvfp4_kv_conversion, check_requirements
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/nemotron_shortcut/nvidia/sdsa/backend.py
+@@ -4,13 +4,17 @@
++import numpy as np
+-from vllm.models.nemotron_shortcut.nvidia.sdsa.flashinfer_ops import has_nvfp4_kv_gather
++from vllm.logger import init_logger
++from vllm.models.nemotron_shortcut.nvidia.sdsa.flashinfer_ops import (
++    has_nvfp4_kv_conversion,
++)
+diff -- tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py
+@@ -24,6 +24,7 @@
++from vllm.utils.torch_utils import nvfp4_split_data_scale
+@@ -453,3 +454,85 @@ def test_union_warm_up(monkeypatch, workspace_init) -> None:
++def test_nvfp4_prefill_launches() -> None:
++    """A prefill whose rows select at least its context converts it densely;
++    one whose regions exceed the workspace splits into launches that fit."""
++    launches, groups = backend._nvfp4_prefill_launches(
+diff -- vllm/models/nemotron_shortcut/nvidia/sdsa/prefill.py
+@@ -88,7 +88,7 @@ class SdsaConfig:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/nemotron_shortcut/nvidia/sdsa/backend.py` modified +351/-55; `vllm/models/nemotron_shortcut/nvidia/sdsa/prefill.py` modified +28/-11; `vllm/models/nemotron_shortcut/nvidia/sdsa/flashinfer_ops.py` modified +11/-4
+  - tests: `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py` modified +83/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #69642 - [Bugfix][Nemotron Shortcut] Fix refits and match training video preprocessing
+
+- 链接: https://github.com/vllm-project/vllm/pull/69642
+- 状态/时间: merged / 2026-11-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/nemotron_shortcut/test_sdsa_engine.py`, `tests/models/nemotron_shortcut/test_video_processing.py`, `vllm/models/nemotron_shortcut/nvidia/model.py`, `vllm/models/nemotron_shortcut/nvidia/vision.py`；关联提交 `aec644a8f9e7`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+424/-95，可读 patch 684 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/nemotron_shortcut/test_video_processing.py` added +274/-0 (274 lines); hunks: -0,0 +1,274; symbols: processor, process, test_t1_timestamps_survive_cache, test_loader_labels_and_frame_cap，涉及 `processor, process, test_t1_timestamps_survive_cache`；`vllm/models/nemotron_shortcut/nvidia/vision.py` modified +130/-95 (225 lines); hunks: -11,9 +11,11; -69,6 +71,9; symbols: resize_video_frame, get_video_temporal_patch_size, training_video_frame_times, NemotronShortcutVideoBackend，涉及 `resize_video_frame, get_video_temporal_patch_size, training_video_frame_times`；`tests/models/nemotron_shortcut/test_sdsa_engine.py` modified +15/-0 (15 lines); hunks: -28,6 +28,19; -48,6 +61,8 @@ def run(path, index_topk, **kwargs) -> tuple[list, dict]:; symbols: refit_weight_buckets, run，涉及 `refit_weight_buckets, run`；`vllm/models/nemotron_shortcut/nvidia/model.py` modified +5/-0 (5 lines); hunks: -576,6 +576,8 @@ def mix(self, *projections: torch.Tensor) -> torch.Tensor:; -586,6 +588,9 @@ def check_sdsa_indexer_loaded(model: nn.Module, loaded: set[...; symbols: mix, check_sdsa_indexer_loaded, skip_indexer_weights，涉及 `mix, check_sdsa_indexer_loaded, skip_indexer_weights`。
+- 代码 diff 细节:
+  - `tests/models/nemotron_shortcut/test_video_processing.py` added +274/-0 (274 lines); hunks: -0,0 +1,274; symbols: processor, process, test_t1_timestamps_survive_cache, test_loader_labels_and_frame_cap
+  - `vllm/models/nemotron_shortcut/nvidia/vision.py` modified +130/-95 (225 lines); hunks: -11,9 +11,11; -69,6 +71,9; symbols: resize_video_frame, get_video_temporal_patch_size, training_video_frame_times, NemotronShortcutVideoBackend
+  - `tests/models/nemotron_shortcut/test_sdsa_engine.py` modified +15/-0 (15 lines); hunks: -28,6 +28,19; -48,6 +61,8 @@ def run(path, index_topk, **kwargs) -> tuple[list, dict]:; symbols: refit_weight_buckets, run
+  - `vllm/models/nemotron_shortcut/nvidia/model.py` modified +5/-0 (5 lines); hunks: -576,6 +576,8 @@ def mix(self, *projections: torch.Tensor) -> torch.Tensor:; -586,6 +588,9 @@ def check_sdsa_indexer_loaded(model: nn.Module, loaded: set[...; symbols: mix, check_sdsa_indexer_loaded, skip_indexer_weights
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/nemotron_shortcut/test_video_processing.py
+@@ -0,0 +1,274 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++import numpy as np
++import pytest
++import torch
++from PIL import Image
+diff -- vllm/models/nemotron_shortcut/nvidia/vision.py
+@@ -11,9 +11,11 @@
+-from functools import cached_property
++from functools import cached_property, partial
++import cv2
++import numpy as np
+@@ -69,6 +71,9 @@
++from vllm.transformers_utils.processors.nano_nemotron_vl import (
+diff -- tests/models/nemotron_shortcut/test_sdsa_engine.py
+@@ -28,6 +28,19 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/nemotron_shortcut/test_video_processing.py` added +274/-0; `tests/models/nemotron_shortcut/test_sdsa_engine.py` modified +15/-0
+  - runtime: `vllm/models/nemotron_shortcut/nvidia/vision.py` modified +130/-95; `vllm/models/nemotron_shortcut/nvidia/model.py` modified +5/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/models/nemotron_shortcut/test_video_processing.py`, `tests/models/nemotron_shortcut/test_sdsa_engine.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #62891 - [MyPy][9/N] Parent rollups and enable `tests/`
+
+- 链接: https://github.com/vllm-project/vllm/pull/62891
+- 状态/时间: merged / 2026-11-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/nemotron_shortcut/moe/test_selection.py`, `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py`, `tests/models/nemotron_shortcut/sdsa/test_sdsa_config.py`, `tests/models/nemotron_shortcut/test_pp_engine.py`, `tests/models/nemotron_shortcut/test_sdsa_engine.py` 等 6 个文件；关联提交 `deeb0ad9511b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 93 个文件，+433/-348，可读 patch 2703 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py` modified +12/-5 (17 lines); hunks: -125,7 +125,7 @@ def __init__(self, config, sdsa_config=NVFP4_KEYS, slack=0)...; -136,7 +136,9 @@ def __init__(self, config, sdsa_config=NVFP4_KEYS, slack=0)...; symbols: __init__, check, test_decode_cudagraph_replays_changed_metadata，涉及 `__init__, check, test_decode_cudagraph_replays_changed_metadata`；`tests/models/nemotron_shortcut/test_video_processing.py` modified +3/-1 (4 lines); hunks: -1,6 +1,8; -209,7 +211,7 @@ def test_video_resize_is_independent_of_checkpoint_image_size(; symbols: test_video_resize_is_independent_of_checkpoint_image_size，涉及 `test_video_resize_is_independent_of_checkpoint_image_size`；`tests/models/nemotron_shortcut/moe/test_selection.py` modified +2/-1 (3 lines); hunks: -100,7 +100,7 @@ def test_mixed_precision_resolves_each_expert_group(monkeypa...; -127,6 +127,7 @@ def test_unquantized_experts_prefer_flashinfer(monkeypatch,...; symbols: test_mixed_precision_resolves_each_expert_group, test_unquantized_experts_prefer_flashinfer，涉及 `test_mixed_precision_resolves_each_expert_group, test_unquantized_experts_prefer_flashinfer`；`tests/models/nemotron_shortcut/test_pp_engine.py` modified +1/-1 (2 lines); hunks: -32,7 +32,7 @@ def run(path, pipeline_parallel_size: int) -> list:; symbols: run，涉及 `run`。
+- 代码 diff 细节:
+  - `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py` modified +12/-5 (17 lines); hunks: -125,7 +125,7 @@ def __init__(self, config, sdsa_config=NVFP4_KEYS, slack=0)...; -136,7 +136,9 @@ def __init__(self, config, sdsa_config=NVFP4_KEYS, slack=0)...; symbols: __init__, check, test_decode_cudagraph_replays_changed_metadata
+  - `tests/models/nemotron_shortcut/test_video_processing.py` modified +3/-1 (4 lines); hunks: -1,6 +1,8; -209,7 +211,7 @@ def test_video_resize_is_independent_of_checkpoint_image_size(; symbols: test_video_resize_is_independent_of_checkpoint_image_size
+  - `tests/models/nemotron_shortcut/moe/test_selection.py` modified +2/-1 (3 lines); hunks: -100,7 +100,7 @@ def test_mixed_precision_resolves_each_expert_group(monkeypa...; -127,6 +127,7 @@ def test_unquantized_experts_prefer_flashinfer(monkeypatch,...; symbols: test_mixed_precision_resolves_each_expert_group, test_unquantized_experts_prefer_flashinfer
+  - `tests/models/nemotron_shortcut/test_pp_engine.py` modified +1/-1 (2 lines); hunks: -32,7 +32,7 @@ def run(path, pipeline_parallel_size: int) -> list:; symbols: run
+  - `tests/models/nemotron_shortcut/test_sdsa_engine.py` modified +1/-1 (2 lines); hunks: -53,7 +53,7 @@ def run(path, index_topk, **kwargs) -> tuple[list, dict]:; symbols: run
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py
+@@ -125,7 +125,7 @@ def __init__(self, config, sdsa_config=NVFP4_KEYS, slack=0) -> None:
+-            if core.impl.fp8_kv:
++            if core.impl.fp8_kv:  # type: ignore[attr-defined]
+@@ -136,7 +136,9 @@ def __init__(self, config, sdsa_config=NVFP4_KEYS, slack=0) -> None:
+-            spec = cache.get_kv_cache_config(config).spec
++            kv_cache_config = cache.get_kv_cache_config(config)
++            assert kv_cache_config is not None
+diff -- tests/models/nemotron_shortcut/test_video_processing.py
+@@ -1,6 +1,8 @@
++from typing import cast
+@@ -209,7 +211,7 @@ def test_video_resize_is_independent_of_checkpoint_image_size(
+-    [video] = builder.get_dummy_mm_data(4096, {"video": 1}, {})["video"]
++    [video] = cast(list, builder.get_dummy_mm_data(4096, {"video": 1}, {})["video"])
+diff -- tests/models/nemotron_shortcut/moe/test_selection.py
+@@ -100,7 +100,7 @@ def test_mixed_precision_resolves_each_expert_group(monkeypatch):
+-        (0, "NemotronShortcutModelOptNvFp4MoEMethod", (quant.nvfp4_config, config)),
++        (0, "NemotronShortcutModelOptNvFp4MoEMethod", (quant.nvfp4_config, config)),  # type: ignore[attr-defined]
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py` modified +12/-5; `tests/models/nemotron_shortcut/test_video_processing.py` modified +3/-1; `tests/models/nemotron_shortcut/moe/test_selection.py` modified +2/-1; `tests/models/nemotron_shortcut/test_pp_engine.py` modified +1/-1; `tests/models/nemotron_shortcut/test_sdsa_engine.py` modified +1/-1; `tests/models/nemotron_shortcut/sdsa/test_sdsa_config.py` modified +1/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py`, `tests/models/nemotron_shortcut/test_video_processing.py`, `tests/models/nemotron_shortcut/moe/test_selection.py`, `tests/models/nemotron_shortcut/test_pp_engine.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #71285 - [Bugfix][MoE] Support Nemotron Shortcut BF16 without an explicit backend flag
+
+- 链接: https://github.com/vllm-project/vllm/pull/71285
+- 状态/时间: merged / 2026-12-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/nemotron_shortcut/moe/test_selection.py`, `tests/models/nemotron_shortcut/test_pp_engine.py`；关联提交 `169477f50093`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+108/-3，可读 patch 155 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/nemotron_shortcut/test_pp_engine.py` modified +51/-2 (53 lines); hunks: -1,7 +1,6; -73,3 +72,53 @@ def test_pp_matches_one_stage(tmp_path, monkeypatch) -> None:; symbols: test_pp_matches_one_stage, test_auto_ep_matches_explicit_backend，涉及 `test_pp_matches_one_stage, test_auto_ep_matches_explicit_backend`；`tests/models/nemotron_shortcut/moe/test_selection.py` modified +38/-1 (39 lines); hunks: -1,6 +1,6; -13,6 +13,7; symbols: that, test_model_communication_restriction, _moe_config，涉及 `that, test_model_communication_restriction, _moe_config`；`vllm/model_executor/models/config.py` modified +19/-0 (19 lines); hunks: -1366,6 +1366,24 @@ def verify_and_update_model_config(cls, model_config: "Mo...; -1916,6 +1934,7 @@ def verify_and_update_config(vllm_config: "VllmConfig") ->...; symbols: verify_and_update_model_config, NemotronShortcutConfig, verify_and_update_config, NemotronHForCausalLMConfig，涉及 `verify_and_update_model_config, NemotronShortcutConfig, verify_and_update_config`。
+- 代码 diff 细节:
+  - `tests/models/nemotron_shortcut/test_pp_engine.py` modified +51/-2 (53 lines); hunks: -1,7 +1,6; -73,3 +72,53 @@ def test_pp_matches_one_stage(tmp_path, monkeypatch) -> None:; symbols: test_pp_matches_one_stage, test_auto_ep_matches_explicit_backend
+  - `tests/models/nemotron_shortcut/moe/test_selection.py` modified +38/-1 (39 lines); hunks: -1,6 +1,6; -13,6 +13,7; symbols: that, test_model_communication_restriction, _moe_config
+  - `vllm/model_executor/models/config.py` modified +19/-0 (19 lines); hunks: -1366,6 +1366,24 @@ def verify_and_update_model_config(cls, model_config: "Mo...; -1916,6 +1934,7 @@ def verify_and_update_config(vllm_config: "VllmConfig") ->...; symbols: verify_and_update_model_config, NemotronShortcutConfig, verify_and_update_config, NemotronHForCausalLMConfig
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/nemotron_shortcut/test_pp_engine.py
+@@ -1,7 +1,6 @@
+-"""Pipeline parallelism through the whole engine on a tiny random-weight
+-Nemotron Shortcut with `residual_in_fp32`, whose stages exchange fp32 streams."""
++"""Pipeline and expert parallelism through the engine on tiny Nemotron models."""
+@@ -73,3 +72,53 @@ def test_pp_matches_one_stage(tmp_path, monkeypatch) -> None:
++def test_auto_ep_matches_explicit_backend(tmp_path, monkeypatch) -> None:
++    """Automatic EP selection must use AG/RS and preserve generated tokens."""
+diff -- tests/models/nemotron_shortcut/moe/test_selection.py
+@@ -1,6 +1,6 @@
+-"""How Nemotron Shortcut picks its experts implementation (no GPU needed).
++"""How Nemotron Shortcut picks its experts and communication backends.
+@@ -13,6 +13,7 @@
++from vllm.config import ModelConfig, ParallelConfig, VllmConfig
+@@ -23,6 +24,42 @@
++from ..utils import make_config, save_checkpoint_config
+diff -- vllm/model_executor/models/config.py
+@@ -1366,6 +1366,24 @@ def verify_and_update_model_config(cls, model_config: "ModelConfig") -> None:
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/nemotron_shortcut/test_pp_engine.py` modified +51/-2; `tests/models/nemotron_shortcut/moe/test_selection.py` modified +38/-1
+  - runtime: `vllm/model_executor/models/config.py` modified +19/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/models/nemotron_shortcut/test_pp_engine.py`, `tests/models/nemotron_shortcut/moe/test_selection.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #71333 - [Model] Nemotron Shortcut: support batch-sharded sampling
+
+- 链接: https://github.com/vllm-project/vllm/pull/71333
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/models/nemotron_shortcut/nvidia/model.py`, `vllm/models/nemotron_shortcut/nvidia/vision.py`；关联提交 `739290e9bef2`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+6/-0，可读 patch 20 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/nemotron_shortcut/nvidia/model.py` modified +3/-0 (3 lines); hunks: -799,6 +799,9 @@ def forward(; symbols: forward, compute_logits, compute_logits_local, get_mamba_state_dtype_from_config，涉及 `forward, compute_logits, compute_logits_local`；`vllm/models/nemotron_shortcut/nvidia/vision.py` modified +3/-0 (3 lines); hunks: -1149,6 +1149,9 @@ def forward(; symbols: forward, compute_logits, compute_logits_local, load_weights，涉及 `forward, compute_logits, compute_logits_local`。
+- 代码 diff 细节:
+  - `vllm/models/nemotron_shortcut/nvidia/model.py` modified +3/-0 (3 lines); hunks: -799,6 +799,9 @@ def forward(; symbols: forward, compute_logits, compute_logits_local, get_mamba_state_dtype_from_config
+  - `vllm/models/nemotron_shortcut/nvidia/vision.py` modified +3/-0 (3 lines); hunks: -1149,6 +1149,9 @@ def forward(; symbols: forward, compute_logits, compute_logits_local, load_weights
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/nemotron_shortcut/nvidia/model.py
+@@ -799,6 +799,9 @@ def forward(
++    def compute_logits_local(self, hidden_states: torch.Tensor) -> torch.Tensor:
++        return self.logits_processor(self.lm_head, hidden_states, skip_gather=True)
+diff -- vllm/models/nemotron_shortcut/nvidia/vision.py
+@@ -1149,6 +1149,9 @@ def forward(
++    def compute_logits_local(self, hidden_states: torch.Tensor) -> torch.Tensor:
++        return self.language_model.compute_logits_local(hidden_states)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/nemotron_shortcut/nvidia/model.py` modified +3/-0; `vllm/models/nemotron_shortcut/nvidia/vision.py` modified +3/-0
+- 验证与风险: runtime 路径改动集中在 `vllm/models/nemotron_shortcut/nvidia/model.py`, `vllm/models/nemotron_shortcut/nvidia/vision.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #71276 - [Feature][Nemotron Shortcut] Long-context BF16 serving: bounded SDSA workspaces and SDSA decode context parallelism
+
+- 链接: https://github.com/vllm-project/vllm/pull/71276
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py`, `tests/models/nemotron_shortcut/sdsa/test_sdsa_dcp.py`, `tests/models/nemotron_shortcut/test_sdsa_engine.py`, `vllm/models/nemotron_shortcut/nvidia/sdsa/attention.py`, `vllm/models/nemotron_shortcut/nvidia/sdsa/backend.py` 等 7 个文件；关联提交 `800c5749fe49`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 7 个文件，+2171/-93，可读 patch 2657 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/nemotron_shortcut/nvidia/sdsa/dcp.py` added +728/-0 (728 lines); hunks: -0,0 +1,728; symbols: dcp_local_lengths, _order_keys, _threshold_bin, _tie_share，涉及 `dcp_local_lengths, _order_keys, _threshold_bin`；`tests/models/nemotron_shortcut/sdsa/test_sdsa_dcp.py` added +548/-0 (548 lines); hunks: -0,0 +1,548; symbols: tp_group, Ranks, __init__, _wait，涉及 `tp_group, Ranks, __init__`；`vllm/models/nemotron_shortcut/nvidia/sdsa/backend.py` modified +435/-26 (461 lines); hunks: -10,8 +10,20; -55,6 +67,9; symbols: SdsaIndexerBackend, build, DcpRound, SdsaIndexerMetadata，涉及 `SdsaIndexerBackend, build, DcpRound`；`vllm/models/nemotron_shortcut/nvidia/sdsa/attention.py` modified +205/-24 (229 lines); hunks: -15,18 +15,29; -35,6 +46,7; symbols: SdsaIndexerCache, get_attn_backend, __init__, select，涉及 `SdsaIndexerCache, get_attn_backend, __init__`。
+- 代码 diff 细节:
+  - `vllm/models/nemotron_shortcut/nvidia/sdsa/dcp.py` added +728/-0 (728 lines); hunks: -0,0 +1,728; symbols: dcp_local_lengths, _order_keys, _threshold_bin, _tie_share
+  - `tests/models/nemotron_shortcut/sdsa/test_sdsa_dcp.py` added +548/-0 (548 lines); hunks: -0,0 +1,548; symbols: tp_group, Ranks, __init__, _wait
+  - `vllm/models/nemotron_shortcut/nvidia/sdsa/backend.py` modified +435/-26 (461 lines); hunks: -10,8 +10,20; -55,6 +67,9; symbols: SdsaIndexerBackend, build, DcpRound, SdsaIndexerMetadata
+  - `vllm/models/nemotron_shortcut/nvidia/sdsa/attention.py` modified +205/-24 (229 lines); hunks: -15,18 +15,29; -35,6 +46,7; symbols: SdsaIndexerCache, get_attn_backend, __init__, select
+  - `tests/models/nemotron_shortcut/test_sdsa_engine.py` modified +142/-18 (160 lines); hunks: -26,6 +26,40; -44,6 +78,7 @@ def refit_weight_buckets(model: torch.nn.Module) -> None:; symbols: save_tiny_checkpoint, refit_weight_buckets, run
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/nemotron_shortcut/nvidia/sdsa/dcp.py
+@@ -0,0 +1,728 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""SDSA under decode context parallelism (DCP), for BF16 K/V.
++With `--decode-context-parallel-size W` and W equal to the TP size, the DCP
++ranks are the TP ranks and each rank's SDSA caches (core K/V and indexer keys)
++hold the keys at positions `rank, rank + W, ...` (interleave 1): local key `j`
+diff -- tests/models/nemotron_shortcut/sdsa/test_sdsa_dcp.py
+@@ -0,0 +1,548 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""SDSA under decode context parallelism (sdsa/dcp.py) on one GPU: W ranks run
++as threads, in lockstep, with emulated collectives (each rank deposits its
++input and reads every rank's; the combine merges as vLLM's DCP combine does).
++Rank r's caches hold the positions p with p % W == r, at local position
+diff -- vllm/models/nemotron_shortcut/nvidia/sdsa/backend.py
+@@ -10,8 +10,20 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/nemotron_shortcut/nvidia/sdsa/dcp.py` added +728/-0; `vllm/models/nemotron_shortcut/nvidia/sdsa/backend.py` modified +435/-26; `vllm/models/nemotron_shortcut/nvidia/sdsa/attention.py` modified +205/-24; `vllm/models/nemotron_shortcut/nvidia/sdsa/prefill.py` modified +52/-23
+  - tests: `tests/models/nemotron_shortcut/sdsa/test_sdsa_dcp.py` added +548/-0; `tests/models/nemotron_shortcut/test_sdsa_engine.py` modified +142/-18; `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py` modified +61/-2
+- 验证与风险: 选中的变更文件包含测试 `tests/models/nemotron_shortcut/sdsa/test_sdsa_dcp.py`, `tests/models/nemotron_shortcut/test_sdsa_engine.py`, `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #71316 - [Bugfix][Model] Nemotron Shortcut: remove GPU syncs from ragged MTP verify in GDP
+
+- 状态/时间: merged / 2026-12-04T04:43:06Z
+- 人工通读全部 2 个文件的改动，+77/−5，完整 diff 共 129 行。[上游 PR](https://github.com/vllm-project/vllm/pull/71316)
+
+受预算裁剪后，同一批 MTP 验证请求的草稿数可能不同。GDP 要把变长行整理成矩形状态槽位，原实现会触发设备到主机同步，导致 CUDA Graph 捕获失败。
+
+NemotronShortcutGDPMixer._spec_branch 为两处 repeat_interleave 显式传入调度器提供的 num_spec_decode_tokens 作为 output_size，再用 index_fill_ 将有效索引对应的掩码清零，让标量随 kernel 参数传入。填充槽位保留 -1，避免写回状态。 [固定版本源码](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/models/nemotron_shortcut/nvidia/gdp.py#L629)
+
+```python
+padded.index_fill_(0, dst, False)
+```
+
+改动涉及 gdp.py 和 tests/models/nemotron_shortcut/test_gdp_kernels.py。测试使用 (3, 1, 0, 3) 及 (0, 0) 两组草稿数，在 eager 模式遇到同步即报错，并以零容差逐项比较图回放与 eager 的输出、卷积状态和 SSM 状态。
+
+## PR #71316 - [Bugfix][Model] Nemotron Shortcut: remove GPU syncs from ragged MTP verify in GDP
+
+- 链接: https://github.com/vllm-project/vllm/pull/71316
+- 状态/时间: merged / 2026-12-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/nemotron_shortcut/test_gdp_kernels.py`, `vllm/models/nemotron_shortcut/nvidia/gdp.py`；关联提交 `11f8353ae74f`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+77/-5，可读 patch 121 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/nemotron_shortcut/test_gdp_kernels.py` modified +64/-0 (64 lines); hunks: -11,12 +11,14; -131,6 +133,68 @@ def run(out):; symbols: run, test_ragged_verify_runs_without_sync_and_in_a_graph, test_prefill_kernel_matches_recurrence，涉及 `run, test_ragged_verify_runs_without_sync_and_in_a_graph, test_prefill_kernel_matches_recurrence`；`vllm/models/nemotron_shortcut/nvidia/gdp.py` modified +13/-5 (18 lines); hunks: -589,15 +589,21 @@ def _spec_branch(; -618,7 +624,9 @@ def _spec_branch(; symbols: _spec_branch，涉及 `_spec_branch`。
+- 代码 diff 细节:
+  - `tests/models/nemotron_shortcut/test_gdp_kernels.py` modified +64/-0 (64 lines); hunks: -11,12 +11,14; -131,6 +133,68 @@ def run(out):; symbols: run, test_ragged_verify_runs_without_sync_and_in_a_graph, test_prefill_kernel_matches_recurrence
+  - `vllm/models/nemotron_shortcut/nvidia/gdp.py` modified +13/-5 (18 lines); hunks: -589,15 +589,21 @@ def _spec_branch(; -618,7 +624,9 @@ def _spec_branch(; symbols: _spec_branch
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/nemotron_shortcut/test_gdp_kernels.py
+@@ -11,12 +11,14 @@
++from vllm.model_executor.layers.mamba.mamba_utils import is_conv_state_dim_first
++from vllm.v1.attention.backends.gdn_attn import GDNAttentionMetadata
+@@ -131,6 +133,68 @@ def run(out):
++@pytest.mark.parametrize("drafts", [(3, 1, 0, 3), (0, 0)])
++def test_ragged_verify_runs_without_sync_and_in_a_graph(drafts):
++    """Rows with fewer drafts than the MTP width (budget-trimmed, or none at all)
+diff -- vllm/models/nemotron_shortcut/nvidia/gdp.py
+@@ -589,15 +589,21 @@ def _spec_branch(
+-            if mixed_vkq.size(0) != batch * width:
++            num_tokens = mixed_vkq.size(0)
++            if num_tokens != batch * width:
++                # Without output_size, repeat_interleave reads lens.sum() back
++                # from the GPU, which syncs and fails under graph capture.
++                num_spec_tokens = attn_metadata.num_spec_decode_tokens
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/nemotron_shortcut/test_gdp_kernels.py` modified +64/-0
+  - runtime: `vllm/models/nemotron_shortcut/nvidia/gdp.py` modified +13/-5
+- 验证与风险: 选中的变更文件包含测试 `tests/models/nemotron_shortcut/test_gdp_kernels.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+## 补漏结论
+
+- 验收规则: 每个 PR 卡片必须保留反查来源、diff 范围、实现要点、代码摘录、已读文件和验证风险。
+- 如果新模型文件落在当前过滤规则之外，先补文件过滤规则，再重新执行本轮 `git log --name-only -- <model-files>` 追溯。

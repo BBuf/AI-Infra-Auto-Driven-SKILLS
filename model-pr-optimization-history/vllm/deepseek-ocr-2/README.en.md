@@ -4,15 +4,17 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `vllm/model_executor/models/deepseek_ocr2.py` | [#33165](https://github.com/vllm-project/vllm/pull/33165), [#33909](https://github.com/vllm-project/vllm/pull/33909) |
+| `recipes/models/deepseek-ai/DeepSeek-OCR-2.yaml` | no retained PR matched this path |
+| `vllm/model_executor/models/deepseek_ocr2.py` | [#33165](https://github.com/vllm-project/vllm/pull/33165), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#64311](https://github.com/vllm-project/vllm/pull/64311) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 2
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 3
 - Extra PRs preserved from existing docs: 37
-- Total PRs in this document: 39
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 40
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -57,6 +59,7 @@
 | 2026-06-16 | [#43586](https://github.com/vllm-project/vllm/pull/43586) | merged | [MM][Perf][CG] Support dual-path ViT full CUDA graph for DeepSeek-OCR | `vllm/model_executor/models/deepseek_ocr.py`, `docs/design/cuda_graphs_multimodal.md`, `tests/models/multimodal/generation/test_vit_cudagraph.py` |
 | 2026-06-17 | [#41992](https://github.com/vllm-project/vllm/pull/41992) | merged | [MM][Perf][CG] Support ViT full CUDA graph for Kimi-VL | `vllm/model_executor/models/moonvit.py`, `vllm/model_executor/models/kimi_vl.py`, `tests/models/multimodal/generation/test_vit_cudagraph.py` |
 | 2026-06-22 | [#45993](https://github.com/vllm-project/vllm/pull/45993) | merged | [Model] Remove MiniMaxText01, MiniMaxVL01, MiniMaxForCausalLM | `tests/tool_parsers/test_minimax_tool_parser.py`, `vllm/model_executor/models/minimax_text_01.py`, `vllm/tool_parsers/minimax_tool_parser.py` |
+| 2026-11-26 | [#64311](https://github.com/vllm-project/vllm/pull/64311) | merged | [MM][CG] support ViT encoder cudagraph for DeepSeek-OCR2 | `vllm/model_executor/models/deepseek_ocr2.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1620,6 +1623,33 @@ diff -- vllm/tool_parsers/minimax_tool_parser.py
   - runtime: `vllm/model_executor/models/minimax_text_01.py` removed +0/-1000; `vllm/tool_parsers/minimax_tool_parser.py` removed +0/-852; `vllm/model_executor/models/minimax_vl_01.py` removed +0/-385
   - docs: `examples/generate/multimodal/vision_language_offline.py` modified +0/-34
 - Risk and verification: The diff ships test coverage in `rust/src/chat/tests/templates/vllm_examples/tool_chat_template_minimax_m1.jinja`, `tests/models/multimodal/generation/test_common.py`, `tests/models/multimodal/generation/vlm_utils/model_utils.py`, `tests/models/multimodal/processing/test_minimax_vl_01.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #64311 - [MM][CG] support ViT encoder cudagraph for DeepSeek-OCR2
+
+- Link: https://github.com/vllm-project/vllm/pull/64311
+- Status/date: merged / 2026-11-26
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/deepseek_ocr2.py`; associated commits `b935849ce645`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +317/-2, 408 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/deepseek_ocr2.py` modified +193/-2 (195 lines); hunks: -3,8 +3,9; -15,6 +16,7; symbols: get_replacement_deepseek_vl2, DeepseekOCR2ForCausalLM, __init__, get_mm_mapping, touching `get_replacement_deepseek_vl2, DeepseekOCR2ForCausalLM, __init__`.
+- Code diff details:
+  - `vllm/model_executor/models/deepseek_ocr2.py` modified +193/-2 (195 lines); hunks: -3,8 +3,9; -15,6 +16,7; symbols: get_replacement_deepseek_vl2, DeepseekOCR2ForCausalLM, __init__, get_mm_mapping
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/deepseek_ocr2.py
+@@ -3,8 +3,9 @@
+-from collections.abc import Iterable, Mapping, Sequence
++from collections.abc import Hashable, Iterable, Mapping, Sequence
++from typing import Any
+@@ -15,6 +16,7 @@
++    SupportsEncoderCudaGraph,
+@@ -54,6 +56,13 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/deepseek_ocr2.py` modified +193/-2
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/deepseek_ocr2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

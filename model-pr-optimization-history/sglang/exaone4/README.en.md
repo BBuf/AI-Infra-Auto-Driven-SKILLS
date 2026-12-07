@@ -4,17 +4,18 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `python/sglang/srt/models/exaone4.py` | [#8205](https://github.com/sgl-project/sglang/pull/8205), [#42303](https://github.com/sgl-project/sglang/pull/42303) |
-| `python/sglang/srt/models/exaone_moe.py` | [#16294](https://github.com/sgl-project/sglang/pull/16294), [#42303](https://github.com/sgl-project/sglang/pull/42303), [#42304](https://github.com/sgl-project/sglang/pull/42304), [#42305](https://github.com/sgl-project/sglang/pull/42305) |
+| `python/sglang/srt/models/exaone4.py` | [#8205](https://github.com/sgl-project/sglang/pull/8205), [#42303](https://github.com/sgl-project/sglang/pull/42303), [#48629](https://github.com/sgl-project/sglang/pull/48629) |
+| `python/sglang/srt/models/exaone_moe.py` | [#16294](https://github.com/sgl-project/sglang/pull/16294), [#42303](https://github.com/sgl-project/sglang/pull/42303), [#42304](https://github.com/sgl-project/sglang/pull/42304), [#42305](https://github.com/sgl-project/sglang/pull/42305), [#48629](https://github.com/sgl-project/sglang/pull/48629) |
 | `python/sglang/srt/models/exaone_moe_mtp.py` | [#16294](https://github.com/sgl-project/sglang/pull/16294) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 5
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git-traced PRs: 6
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 5
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 6
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -25,6 +26,7 @@
 | 2026-10-03 | [#42303](https://github.com/sgl-project/sglang/pull/42303) | merged | [Fix] EXAONE and ERNIE 4.5 VL MoE architecture, backend and PP issues | `python/sglang/srt/models/exaone_moe.py`, `python/sglang/srt/models/exaone4.py` |
 | 2026-10-03 | [#42304](https://github.com/sgl-project/sglang/pull/42304) | merged | [Refactor] Build the ERNIE 4.5 VL MoE and EXAONE MoE decoders from stage boundaries | `python/sglang/srt/models/exaone_moe.py` |
 | 2026-10-03 | [#42305](https://github.com/sgl-project/sglang/pull/42305) | merged | [Fix] EXAONE MoE under DP attention and DeepEP | `python/sglang/srt/models/exaone_moe.py` |
+| 2026-11-13 | [#48629](https://github.com/sgl-project/sglang/pull/48629) | merged | [Perf] models: use fused apply_qk_norm in Exaone, HunYuan-V3, AfMoE, and BailingMoE | `python/sglang/srt/models/exaone_moe.py`, `python/sglang/srt/models/exaone4.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -179,6 +181,42 @@ diff -- python/sglang/srt/models/exaone_moe.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/exaone_moe.py` modified +3/-1
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/exaone_moe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #48629 - [Perf] models: use fused apply_qk_norm in Exaone, HunYuan-V3, AfMoE, and BailingMoE
+
+- Link: https://github.com/sgl-project/sglang/pull/48629
+- Status/date: merged / 2026-11-13
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/exaone4.py`, `python/sglang/srt/models/exaone_moe.py`; associated commits `822e3e2dd1bb`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +64/-57, 295 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/exaone_moe.py` modified +12/-7 (19 lines); hunks: -62,6 +62,7; -307,9 +308,11 @@ def __init__(; symbols: __init__, forward, touching `__init__, forward`; `python/sglang/srt/models/exaone4.py` modified +8/-10 (18 lines); hunks: -41,6 +41,7; -203,16 +204,13 @@ def forward(; symbols: forward, touching `forward`.
+- Code diff details:
+  - `python/sglang/srt/models/exaone_moe.py` modified +12/-7 (19 lines); hunks: -62,6 +62,7; -307,9 +308,11 @@ def __init__(; symbols: __init__, forward
+  - `python/sglang/srt/models/exaone4.py` modified +8/-10 (18 lines); hunks: -41,6 +41,7; -203,16 +204,13 @@ def forward(; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/exaone_moe.py
+@@ -62,6 +62,7 @@
++from sglang.srt.models.utils import apply_qk_norm
+@@ -307,9 +308,11 @@ def __init__(
++        alt_stream: Optional[torch.cuda.Stream] = None,
++        self.alt_stream = alt_stream
+@@ -406,13 +409,14 @@ def forward(
+-        q = q.reshape(-1, self.head_dim)
+diff -- python/sglang/srt/models/exaone4.py
+@@ -41,6 +41,7 @@
++from sglang.srt.models.utils import apply_qk_norm
+@@ -203,16 +204,13 @@ def forward(
+-        # Add qk-norm
+-        q_shape = q.shape
+-        q = q.reshape(-1, self.head_dim)
+-        q = self.q_norm(q)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/exaone_moe.py` modified +12/-7; `python/sglang/srt/models/exaone4.py` modified +8/-10
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/exaone_moe.py`, `python/sglang/srt/models/exaone4.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

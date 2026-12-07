@@ -4,36 +4,44 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Mistral/Devstral-2.mdx` | 无直接 PR 号提交 |
-| `docs/cookbook/autoregressive/Mistral/Ministral-3.mdx` | 无直接 PR 号提交 |
-| `docs/cookbook/autoregressive/Mistral/Mistral-Medium-3.5.mdx` | 无直接 PR 号提交 |
-| `docs/cookbook/autoregressive/Mistral/Mistral-Small-4.mdx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/ministral-3-deployment.jsx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/mistral-medium-3-5-deployment.jsx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/mistral-small-4-deployment.jsx` | 无直接 PR 号提交 |
+| `docs/cookbook/autoregressive/Mistral/Devstral-2.mdx` | 未匹配到收录的 PR |
+| `docs/cookbook/autoregressive/Mistral/Ministral-3.mdx` | 未匹配到收录的 PR |
+| `docs/cookbook/autoregressive/Mistral/Mistral-Large-4.mdx` | 未匹配到收录的 PR |
+| `docs/cookbook/autoregressive/Mistral/Mistral-Medium-3.5.mdx` | 未匹配到收录的 PR |
+| `docs/cookbook/autoregressive/Mistral/Mistral-Small-4.mdx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/ministral-3-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/mistral-medium-3-5-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/mistral-small-4-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/configs/mistralai/mistral-large-4-benchmarks.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/configs/mistralai/mistral-large-4.jsx` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/mistralai--Mistral-Large-4-1T-A52B-NVFP4.json` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/mistralai--Mistral-Large-4-1T-A52B.json` | 未匹配到收录的 PR |
 | `python/sglang/srt/function_call/mistral_detector.py` | [#6597](https://github.com/sgl-project/sglang/pull/6597), [#14921](https://github.com/sgl-project/sglang/pull/14921), [#20708](https://github.com/sgl-project/sglang/pull/20708) |
+| `python/sglang/srt/hf_transformers/mistral_utils.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/models/ministral3.py` | [#14251](https://github.com/sgl-project/sglang/pull/14251), [#29111](https://github.com/sgl-project/sglang/pull/29111) |
-| `python/sglang/srt/models/mistral.py` | [#108](https://github.com/sgl-project/sglang/pull/108), [#5099](https://github.com/sgl-project/sglang/pull/5099), [#39185](https://github.com/sgl-project/sglang/pull/39185) |
-| `python/sglang/srt/models/mistral_eagle.py` | 无直接 PR 号提交 |
+| `python/sglang/srt/models/mistral.py` | [#108](https://github.com/sgl-project/sglang/pull/108), [#5099](https://github.com/sgl-project/sglang/pull/5099), [#39185](https://github.com/sgl-project/sglang/pull/39185), [#45656](https://github.com/sgl-project/sglang/pull/45656) |
+| `python/sglang/srt/models/mistral3_reranker.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/models/mistral_eagle.py` | [#49680](https://github.com/sgl-project/sglang/pull/49680) |
 | `python/sglang/srt/models/mistral_large_3.py` | [#14213](https://github.com/sgl-project/sglang/pull/14213), [#14466](https://github.com/sgl-project/sglang/pull/14466), [#14485](https://github.com/sgl-project/sglang/pull/14485) |
-| `python/sglang/srt/models/mistral_large_3_eagle.py` | [#14466](https://github.com/sgl-project/sglang/pull/14466), [#14485](https://github.com/sgl-project/sglang/pull/14485), [#20708](https://github.com/sgl-project/sglang/pull/20708), [#33785](https://github.com/sgl-project/sglang/pull/33785) |
-| `python/sglang/srt/utils/hf_transformers/mistral_utils.py` | [#30396](https://github.com/sgl-project/sglang/pull/30396), [#35215](https://github.com/sgl-project/sglang/pull/35215), [#35915](https://github.com/sgl-project/sglang/pull/35915) |
-| `test/manual/models/test_mistral_large3_basic.py` | 无直接 PR 号提交 |
-| `test/registered/e2e/models/test_ministral4_models.py` | 无直接 PR 号提交 |
-| `test/registered/e2e/models_large/test_mistral_large3.py` | 无直接 PR 号提交 |
-| `test/registered/npu/vlm_models/test_npu_mistral_small_3_1_24b_instruct_2503.py` | 无直接 PR 号提交 |
+| `python/sglang/srt/models/mistral_large_3_eagle.py` | [#14466](https://github.com/sgl-project/sglang/pull/14466), [#14485](https://github.com/sgl-project/sglang/pull/14485), [#20708](https://github.com/sgl-project/sglang/pull/20708), [#33785](https://github.com/sgl-project/sglang/pull/33785), [#49680](https://github.com/sgl-project/sglang/pull/49680) |
+| `test/manual/models/test_mistral_large3_basic.py` | 未匹配到收录的 PR |
+| `test/registered/e2e/models_large/test_mistral_large3.py` | 未匹配到收录的 PR |
+| `test/registered/npu/vlm_models/test_npu_mistral_small_3_1_24b_instruct_2503.py` | 未匹配到收录的 PR |
 | `test/registered/unit/constrained/test_mistral_common_xgrammar.py` | [#35215](https://github.com/sgl-project/sglang/pull/35215) |
 | `test/registered/unit/function_call/test_mistral_detector.py` | [#21399](https://github.com/sgl-project/sglang/pull/21399) |
-| `test/registered/unit/models/test_mistral3_vision_feature.py` | [#39185](https://github.com/sgl-project/sglang/pull/39185) |
+| `test/registered/unit/models/test_mistral3_reranker.py` | 未匹配到收录的 PR |
+| `test/registered/unit/models/test_mistral3_vision_feature.py` | [#39185](https://github.com/sgl-project/sglang/pull/39185), [#45656](https://github.com/sgl-project/sglang/pull/45656) |
+| `test/registered/unit/models/test_mistral_eagle_mm_embed.py` | [#49680](https://github.com/sgl-project/sglang/pull/49680) |
 | `test/registered/unit/tokenizer/test_mistral_empty_assistant.py` | [#35915](https://github.com/sgl-project/sglang/pull/35915) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 16
-- 原文档显式引用补充 PR 数: 12
-- 当前文档总 PR 数: 28
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- git 追溯 PR 数: 17
+- 原文档显式引用补充 PR 数: 13
+- 当前文档总 PR 数: 30
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -67,6 +75,8 @@
 | 2026-08-19 | [#35215](https://github.com/sgl-project/sglang/pull/35215) | merged | [Constrained] Support MistralCommon tokenizers in the XGrammar backend | `test/registered/unit/constrained/test_mistral_common_xgrammar.py`, `python/sglang/srt/utils/hf_transformers/mistral_utils.py` |
 | 2026-08-24 | [#35915](https://github.com/sgl-project/sglang/pull/35915) | merged | [OpenAI] Drop empty assistant turns for mistral_common tokenizers | `test/registered/unit/tokenizer/test_mistral_empty_assistant.py`, `python/sglang/srt/utils/hf_transformers/mistral_utils.py` |
 | 2026-09-18 | [#39185](https://github.com/sgl-project/sglang/pull/39185) | merged | Fix Mistral3 retaining every vision-tower layer to read one | `test/registered/unit/models/test_mistral3_vision_feature.py`, `python/sglang/srt/models/mistral.py` |
+| 2026-10-23 | [#45656](https://github.com/sgl-project/sglang/pull/45656) | merged | [Fix] mistral3: Subclass LlavaForConditionalGeneration instead of wrapping it | `test/registered/unit/models/test_mistral3_vision_feature.py`, `python/sglang/srt/models/mistral.py` |
+| 2026-12-02 | [#49680](https://github.com/sgl-project/sglang/pull/49680) | merged | [Fix] mistral_eagle: Use mm_input_embeds in the draft's prefill for multimodal requests | `test/registered/unit/models/test_mistral_eagle_mm_embed.py`, `python/sglang/srt/models/mistral_eagle.py`, `python/sglang/srt/models/mistral_large_3_eagle.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -989,6 +999,51 @@ diff -- python/sglang/srt/models/mistral.py
   - tests: `test/registered/unit/models/test_mistral3_vision_feature.py` added +109/-0
   - runtime: `python/sglang/srt/models/mistral.py` modified +12/-6
 - 验证与风险: diff 自带测试面 `test/registered/unit/models/test_mistral3_vision_feature.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #45656 - [Fix] mistral3: Subclass LlavaForConditionalGeneration instead of wrapping it
+
+- 链接: https://github.com/sgl-project/sglang/pull/45656
+- 状态/时间: merged / 2026-10-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/mistral.py`, `test/registered/unit/models/test_mistral3_vision_feature.py`；关联提交 `4542fc8f598e`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3 个文件，+125/-27，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_mistral3_vision_feature.py` modified +107/-1 (108 lines)；`python/sglang/srt/models/mistral.py` modified +15/-25 (40 lines)。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_mistral3_vision_feature.py` modified +107/-1 (108 lines)
+  - `python/sglang/srt/models/mistral.py` modified +15/-25 (40 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_mistral3_vision_feature.py` modified +107/-1
+  - runtime: `python/sglang/srt/models/mistral.py` modified +15/-25
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_mistral3_vision_feature.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #49680 - [Fix] mistral_eagle: Use mm_input_embeds in the draft's prefill for multimodal requests
+
+- 链接: https://github.com/sgl-project/sglang/pull/49680
+- 状态/时间: merged / 2026-12-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/mistral_eagle.py`, `python/sglang/srt/models/mistral_large_3_eagle.py`, `test/registered/unit/models/test_mistral_eagle_mm_embed.py`；关联提交 `f7b44543ffe8`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3 个文件，+180/-2，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_mistral_eagle_mm_embed.py` added +153/-0 (153 lines)；`python/sglang/srt/models/mistral_eagle.py` modified +14/-1 (15 lines)；`python/sglang/srt/models/mistral_large_3_eagle.py` modified +13/-1 (14 lines)。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_mistral_eagle_mm_embed.py` added +153/-0 (153 lines)
+  - `python/sglang/srt/models/mistral_eagle.py` modified +14/-1 (15 lines)
+  - `python/sglang/srt/models/mistral_large_3_eagle.py` modified +13/-1 (14 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_mistral_eagle_mm_embed.py` added +153/-0
+  - runtime: `python/sglang/srt/models/mistral_eagle.py` modified +14/-1; `python/sglang/srt/models/mistral_large_3_eagle.py` modified +13/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_mistral_eagle_mm_embed.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

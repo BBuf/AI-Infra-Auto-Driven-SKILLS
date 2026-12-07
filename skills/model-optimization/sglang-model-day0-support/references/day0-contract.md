@@ -6,6 +6,7 @@
 - [Capability Taxonomy](#capability-taxonomy)
 - [Evidence Classes](#evidence-classes)
 - [Seven Gates](#seven-gates)
+- [MiniCPM-V 4.5 release and repair](#minicpm-v-45-release-and-repair)
 - [PR DAG Rules](#pr-dag-rules)
 - [Risk-Pair Selection](#risk-pair-selection)
 - [Completion Rules](#completion-rules)
@@ -175,6 +176,52 @@ results bound to their exact revision, hardware, and workload.
 Lock public source, images, dependencies, cookbook, CI, limitations, support
 owners, and the post-Day-0 ledger. Re-run the public-evidence and sanitization
 checks on the final diff.
+
+## MiniCPM-V 4.5 release and repair
+
+A checkpoint can load and generate text while both the image features and the
+rendered prompt are wrong. Track those boundaries independently in
+`validation-matrix.md`. This example uses the February mainline merge as its
+source cut. An image or checkpoint release date needs its own release lock.
+
+| Cut | What the diff establishes | Evidence to record |
+|---|---|---|
+| Initial model implementation, merged 2026-02-01 | `_SUPPORT_VERSION` selects `MiniCPMV4_5` for `(4, 5)`. The wrapper connects Idefics2 vision features through `Resampler4_5` to Qwen3. The diff changes one model file and includes no test or benchmark artifact. | Mark the implementation present. Leave image-feature parity, protocol parity and task accuracy open until the pinned release has evidence. |
+| Correctness repair, merged 2026-12-07 | The resampler applies 2D positions to attention keys and uses normalized image features for values. A version-specific conversation template and the OpenAI serving caller also implement the thinking suffix. | Record the repair under `post-day0-fix`, pin its merge revision, and reopen the corresponding quality and protocol gates. |
+
+**Initial implementation.** [SGLang #9610](https://github.com/sgl-project/sglang/pull/9610)
+was opened 2025-08-25. The complete 434-line diff (+389/−5) added the
+version-specific vision-to-language path, including
+`return self.resampler(vision_embedding, tgt_sizes)`. The PR body describes
+the intent to support 4.5. Architecture registration alone supplies no
+model-level accuracy measurement.
+
+**Repair.** [SGLang #55849](https://github.com/sgl-project/sglang/pull/55849)
+was opened and merged 2026-12-07. The complete 345-line diff (+218/−10, six
+files) changes `Resampler4_5.forward`, `match_minicpm` and
+`_apply_conversation_template`, with separate model, parser and serving tests.
+The same public request can traverse both corrected paths. Match them against
+the checkpoint's [resampler](https://huggingface.co/openbmb/MiniCPM-V-4_5/blob/14a2004908140699317e2109e90573c1e6323c36/resampler.py)
+and [tokenizer template](https://huggingface.co/openbmb/MiniCPM-V-4_5/blob/14a2004908140699317e2109e90573c1e6323c36/tokenizer_config.json).
+
+- **Visual tokens.** Use differently sized patch grids in one batch and retain
+  the mask, encoder features and resampler output. The upstream CPU test uses
+  2×3 and 2×2 grids and checks attention operands against `k = x + pos_embed_2d`
+  and `v = x`. Compare the resulting visual tokens with the pinned reference
+  before attributing a task-level gap to the decoder. [Model test](https://github.com/sgl-project/sglang/blob/ea9480eae519053b52b1182932544ef16e4d2a56/test/registered/unit/models/test_minicpmv_resampler.py)
+- **Prompt IDs.** Exercise the Hub model ID and a renamed local checkpoint
+  whose config says `model_type=minicpmv`, `version=4.5`. Check the rendered
+  prefix and token IDs for explicit `enable_thinking=true`, `false` and omitted,
+  with and without the Qwen3 reasoning parser. The omitted case follows the
+  configured parser in SGLang. Save the exact prompt for a user-supplied
+  system message and for no system message. [Template selection](https://github.com/sgl-project/sglang/blob/ea9480eae519053b52b1182932544ef16e4d2a56/python/sglang/srt/parser/conversation.py) · [Serving test](https://github.com/sgl-project/sglang/blob/ea9480eae519053b52b1182932544ef16e4d2a56/test/registered/unit/entrypoints/openai/test_serving_chat.py)
+
+On a fresh release, run the same pinned multimodal task after both checks.
+Record hardware, precision, prompts and model revision with its results.
+The PRs and their unit-test definitions above are source evidence.
+
+- Evidence: https://github.com/sgl-project/sglang/pull/9610 | state: merged | head: e88a1a4aaae7a6e74092c84fafd8b0cdb8266bd6 | limitation: model wiring at the February merge; no test artifact in its diff
+- Evidence: https://github.com/sgl-project/sglang/pull/55849 | state: merged | head: 06e85dfb33aa12a453b4888ad39ff92808077bf8 | limitation: December repair and added unit coverage; no independent serving or benchmark rerun in this review
 
 ## PR DAG Rules
 

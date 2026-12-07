@@ -4,20 +4,28 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `tests/reasoning/test_glm4_moe_reasoning_parser.py` | 无直接 PR 号提交 |
+| `recipes/models/zai-org/GLM-4.5.yaml` | 未匹配到收录的 PR |
+| `recipes/models/zai-org/GLM-4.5V.yaml` | 未匹配到收录的 PR |
+| `rust/src/chat/tests/grammar_replay/GLM-4.5.json` | 未匹配到收录的 PR |
+| `rust/src/chat/tests/grammar_replay/GLM-4.5.txt` | 未匹配到收录的 PR |
+| `rust/src/parser/benches/glm45_moe.rs` | 未匹配到收录的 PR |
+| `rust/src/parser/src/reasoning/glm45.rs` | 未匹配到收录的 PR |
+| `rust/src/parser/src/tool/glm_xml/glm45_moe.rs` | 未匹配到收录的 PR |
+| `tests/reasoning/test_glm4_moe_reasoning_parser.py` | 未匹配到收录的 PR |
 | `tests/tool_parsers/test_glm4_moe_tool_parser.py` | [#39601](https://github.com/vllm-project/vllm/pull/39601) |
 | `vllm/model_executor/models/glm4_moe.py` | [#21435](https://github.com/vllm-project/vllm/pull/21435), [#22143](https://github.com/vllm-project/vllm/pull/22143), [#22203](https://github.com/vllm-project/vllm/pull/22203), [#22460](https://github.com/vllm-project/vllm/pull/22460), [#22520](https://github.com/vllm-project/vllm/pull/22520), [#22832](https://github.com/vllm-project/vllm/pull/22832), [#24849](https://github.com/vllm-project/vllm/pull/24849), [#25830](https://github.com/vllm-project/vllm/pull/25830), [#41755](https://github.com/vllm-project/vllm/pull/41755), [#44313](https://github.com/vllm-project/vllm/pull/44313) |
-| `vllm/model_executor/models/glm4_moe_lite.py` | 无直接 PR 号提交 |
-| `vllm/model_executor/models/glm4_moe_lite_mtp.py` | 无直接 PR 号提交 |
-| `vllm/model_executor/models/glm4_moe_mtp.py` | [#27597](https://github.com/vllm-project/vllm/pull/27597), [#28805](https://github.com/vllm-project/vllm/pull/28805), [#44313](https://github.com/vllm-project/vllm/pull/44313) |
+| `vllm/model_executor/models/glm4_moe_lite.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/glm4_moe_lite_mtp.py` | [#62234](https://github.com/vllm-project/vllm/pull/62234) |
+| `vllm/model_executor/models/glm4_moe_mtp.py` | [#27597](https://github.com/vllm-project/vllm/pull/27597), [#28805](https://github.com/vllm-project/vllm/pull/28805), [#44313](https://github.com/vllm-project/vllm/pull/44313), [#62234](https://github.com/vllm-project/vllm/pull/62234) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 13
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 14
 - 原文档显式引用补充 PR 数: 43
-- 当前文档总 PR 数: 56
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 57
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -79,6 +87,7 @@
 | 2026-06-18 | [#45915](https://github.com/vllm-project/vllm/pull/45915) | merged | [Frontend] Add Streaming Parser Engine and new GLM4.7/GLM5.1/GLM5.2 Parser | `tests/tool_parsers/test_glm4_moe_tool_parser.py`, `vllm/tool_parsers/glm4_moe_tool_parser.py`, `tests/reasoning/test_glm4_moe_reasoning_parser.py` |
 | 2026-06-25 | [#46651](https://github.com/vllm-project/vllm/pull/46651) | merged | [Perf] Remove redundant clone for GLM, Deepseek etc | `vllm/model_executor/models/AXK1.py`, `vllm/model_executor/models/deepseek_v2.py`, `vllm/model_executor/models/glm4_moe_lite.py` |
 | 2026-06-28 | [#44313](https://github.com/vllm-project/vllm/pull/44313) | merged | [ROCm][Perf] Add Fused Shared Expert (FSE) support for GLM-4.5/6/7 | `vllm/model_executor/models/glm4_moe.py`, `vllm/model_executor/models/glm4_moe_mtp.py` |
+| 2026-11-04 | [#62234](https://github.com/vllm-project/vllm/pull/62234) | merged | [Bugfix][Spec Decode] Align speculator hidden norm in GLM-4.5/4.6 MoE and GLM-OCR MTP with GLM5Next to recycle post-final-hidden. | `vllm/model_executor/models/glm4_moe_lite_mtp.py`, `vllm/model_executor/models/glm4_moe_mtp.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2058,6 +2067,42 @@ diff -- vllm/model_executor/models/glm4_moe_mtp.py
 - 已读文件:
   - runtime: `vllm/model_executor/models/glm4_moe.py` modified +138/-63; `vllm/model_executor/models/glm4_moe_mtp.py` modified +116/-42
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/glm4_moe.py`, `vllm/model_executor/models/glm4_moe_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #62234 - [Bugfix][Spec Decode] Align speculator hidden norm in GLM-4.5/4.6 MoE and GLM-OCR MTP with GLM5Next to recycle post-final-hidden.
+
+- 链接: https://github.com/vllm-project/vllm/pull/62234
+- 状态/时间: merged / 2026-11-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/glm4_moe_lite_mtp.py`, `vllm/model_executor/models/glm4_moe_mtp.py`；关联提交 `62966a7e00c4`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 9 个文件，+166/-14，可读 patch 282 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/glm4_moe_lite_mtp.py` modified +7/-5 (12 lines); hunks: -156,8 +156,12 @@ def forward(; -214,9 +218,7 @@ def compute_logits(; symbols: forward, Glm4MoeLiteMultiTokenPredictor, compute_logits，涉及 `forward, Glm4MoeLiteMultiTokenPredictor, compute_logits`；`vllm/model_executor/models/glm4_moe_mtp.py` modified +7/-5 (12 lines); hunks: -127,8 +127,12 @@ def forward(; -188,9 +192,7 @@ def compute_logits(; symbols: forward, Glm4MoeMultiTokenPredictor, compute_logits，涉及 `forward, Glm4MoeMultiTokenPredictor, compute_logits`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/glm4_moe_lite_mtp.py` modified +7/-5 (12 lines); hunks: -156,8 +156,12 @@ def forward(; -214,9 +218,7 @@ def compute_logits(; symbols: forward, Glm4MoeLiteMultiTokenPredictor, compute_logits
+  - `vllm/model_executor/models/glm4_moe_mtp.py` modified +7/-5 (12 lines); hunks: -127,8 +127,12 @@ def forward(; -188,9 +192,7 @@ def compute_logits(; symbols: forward, Glm4MoeMultiTokenPredictor, compute_logits
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/glm4_moe_lite_mtp.py
+@@ -156,8 +156,12 @@ def forward(
+-        hidden_states = residual + hidden_states
+-        return hidden_states
++        # Apply the final norm once (fused add+norm) and recycle the
++        # post-final-norm hidden into the next draft step; compute_logits uses
++        # it directly. Matches the GLM MTP recycle contract from #47448 and
++        # vllm/models/glm5next/common/mtp.py.
+diff -- vllm/model_executor/models/glm4_moe_mtp.py
+@@ -127,8 +127,12 @@ def forward(
+-        hidden_states = residual + hidden_states
+-        return hidden_states
++        # Apply the final norm once (fused add+norm) and recycle the
++        # post-final-norm hidden into the next draft step; compute_logits uses
++        # it directly. Matches the GLM MTP recycle contract from #47448 and
++        # vllm/models/glm5next/common/mtp.py.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/glm4_moe_lite_mtp.py` modified +7/-5; `vllm/model_executor/models/glm4_moe_mtp.py` modified +7/-5
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/glm4_moe_lite_mtp.py`, `vllm/model_executor/models/glm4_moe_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

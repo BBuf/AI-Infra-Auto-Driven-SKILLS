@@ -5,18 +5,19 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `vllm/model_executor/models/exaone4.py` | [#21060](https://github.com/vllm-project/vllm/pull/21060), [#23918](https://github.com/vllm-project/vllm/pull/23918), [#31621](https://github.com/vllm-project/vllm/pull/31621), [#39388](https://github.com/vllm-project/vllm/pull/39388), [#50524](https://github.com/vllm-project/vllm/pull/50524) |
-| `vllm/model_executor/models/exaone4_5.py` | [#39388](https://github.com/vllm-project/vllm/pull/39388), [#42246](https://github.com/vllm-project/vllm/pull/42246), [#45073](https://github.com/vllm-project/vllm/pull/45073) |
-| `vllm/model_executor/models/exaone4_5_mtp.py` | [#39388](https://github.com/vllm-project/vllm/pull/39388), [#39526](https://github.com/vllm-project/vllm/pull/39526), [#42246](https://github.com/vllm-project/vllm/pull/42246) |
-| `vllm/model_executor/models/exaone_moe.py` | [#31621](https://github.com/vllm-project/vllm/pull/31621), [#32196](https://github.com/vllm-project/vllm/pull/32196), [#50524](https://github.com/vllm-project/vllm/pull/50524) |
+| `vllm/model_executor/models/exaone4_5.py` | [#39388](https://github.com/vllm-project/vllm/pull/39388), [#42246](https://github.com/vllm-project/vllm/pull/42246), [#45073](https://github.com/vllm-project/vllm/pull/45073), [#61104](https://github.com/vllm-project/vllm/pull/61104) |
+| `vllm/model_executor/models/exaone4_5_mtp.py` | [#39388](https://github.com/vllm-project/vllm/pull/39388), [#39526](https://github.com/vllm-project/vllm/pull/39526), [#42246](https://github.com/vllm-project/vllm/pull/42246), [#61104](https://github.com/vllm-project/vllm/pull/61104) |
+| `vllm/model_executor/models/exaone_moe.py` | [#31621](https://github.com/vllm-project/vllm/pull/31621), [#32196](https://github.com/vllm-project/vllm/pull/32196), [#50524](https://github.com/vllm-project/vllm/pull/50524), [#60187](https://github.com/vllm-project/vllm/pull/60187) |
 | `vllm/model_executor/models/exaone_moe_mtp.py` | [#31621](https://github.com/vllm-project/vllm/pull/31621), [#39388](https://github.com/vllm-project/vllm/pull/39388), [#50524](https://github.com/vllm-project/vllm/pull/50524) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 9
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 11
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 9
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 11
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -31,6 +32,8 @@
 | 2026-05-11 | [#42246](https://github.com/vllm-project/vllm/pull/42246) | merged | Fix EXAONE-4.5 to align with Transformers update | `vllm/model_executor/models/exaone4_5_mtp.py`, `vllm/model_executor/models/exaone4_5.py` |
 | 2026-06-10 | [#45073](https://github.com/vllm-project/vllm/pull/45073) | merged | [Bugfix] Fix missing sequence_lengths in EXAONE-4.5 vision encoder | `vllm/model_executor/models/exaone4_5.py` |
 | 2026-08-03 | [#50524](https://github.com/vllm-project/vllm/pull/50524) | merged | [Model] Add K-EXAONE-2.0-750B-A37B | `vllm/model_executor/models/exaone_moe.py`, `vllm/model_executor/models/exaone4.py`, `vllm/model_executor/models/exaone_moe_mtp.py` |
+| 2026-10-10 | [#60187](https://github.com/vllm-project/vllm/pull/60187) | merged | [Bugfix][Model] K-EXAONE: restore loading of pre-2.0 configs and apply RoPE to the MTP layer | `vllm/model_executor/models/exaone_moe.py` |
+| 2026-10-13 | [#61104](https://github.com/vllm-project/vllm/pull/61104) | merged | [Bugfix][Model] Fix EXAONE-4.5 image inputs: ViT received un-normalised pixels | `vllm/model_executor/models/exaone4_5.py`, `vllm/model_executor/models/exaone4_5_mtp.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -324,6 +327,64 @@ diff -- vllm/model_executor/models/exaone_moe_mtp.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/exaone_moe.py` modified +152/-5; `vllm/model_executor/models/exaone4.py` modified +5/-2; `vllm/model_executor/models/exaone_moe_mtp.py` modified +1/-1
 - Risk and verification: The diff ships test coverage in `tests/models/registry.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #60187 - [Bugfix][Model] K-EXAONE: restore loading of pre-2.0 configs and apply RoPE to the MTP layer
+
+- Link: https://github.com/vllm-project/vllm/pull/60187
+- Status/date: merged / 2026-10-10
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/exaone_moe.py`; associated commits `bf16c9c13949`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +28/-16, 75 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/exaone_moe.py` modified +23/-16 (39 lines); hunks: -227,24 +227,31 @@ def __init__(; -279,7 +286,7 @@ def forward(; symbols: __init__, forward, touching `__init__, forward`.
+- Code diff details:
+  - `vllm/model_executor/models/exaone_moe.py` modified +23/-16 (39 lines); hunks: -227,24 +227,31 @@ def __init__(; -279,7 +286,7 @@ def forward(; symbols: __init__, forward
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/exaone_moe.py
+@@ -227,24 +227,31 @@ def __init__(
+-        if config.sliding_windows is not None:
+-            self.sliding_window_size = config.sliding_windows[layer_idx]
+-        if config.layer_types[layer_idx] == "full_attention":
+-            self.sliding_window_size = None
++        # Configs published before K-EXAONE 2.0 only have the scalar
++        # `sliding_window` and no MTP fields; their MTP layer follows the main
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/exaone_moe.py` modified +23/-16
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/exaone_moe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #61104 - [Bugfix][Model] Fix EXAONE-4.5 image inputs: ViT received un-normalised pixels
+
+- Link: https://github.com/vllm-project/vllm/pull/61104
+- Status/date: merged / 2026-10-13
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/exaone4_5.py`, `vllm/model_executor/models/exaone4_5_mtp.py`; associated commits `5555a2d8f711`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +7/-0, 50 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/exaone4_5.py` modified +6/-0 (6 lines); hunks: -36,6 +36,7; -272,13 +273,15 @@ def __init__(; symbols: __init__, touching `__init__`; `vllm/model_executor/models/exaone4_5_mtp.py` modified +1/-0 (1 lines); hunks: -75,6 +75,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `vllm/model_executor/models/exaone4_5.py` modified +6/-0 (6 lines); hunks: -36,6 +36,7; -272,13 +273,15 @@ def __init__(; symbols: __init__
+  - `vllm/model_executor/models/exaone4_5_mtp.py` modified +1/-0 (1 lines); hunks: -75,6 +75,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/exaone4_5.py
+@@ -36,6 +36,7 @@
++from vllm.model_executor.layers.fusion.mm_input_norm import build_mm_input_norm
+@@ -272,13 +273,15 @@ def __init__(
++        input_norm: nn.Module | None = None,
++            input_norm=input_norm,
+@@ -335,7 +338,9 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
++        self.model_config = vllm_config.model_config
+diff -- vllm/model_executor/models/exaone4_5_mtp.py
+@@ -75,6 +75,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
++                cache_config=vllm_config.cache_config,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/exaone4_5.py` modified +6/-0; `vllm/model_executor/models/exaone4_5_mtp.py` modified +1/-0
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/exaone4_5.py`, `vllm/model_executor/models/exaone4_5_mtp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

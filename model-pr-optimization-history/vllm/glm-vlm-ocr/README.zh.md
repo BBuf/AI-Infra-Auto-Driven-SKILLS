@@ -4,20 +4,22 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
+| `recipes/models/zai-org/GLM-OCR.yaml` | 未匹配到收录的 PR |
 | `tests/models/multimodal/processing/test_glm4_1v.py` | [#48729](https://github.com/vllm-project/vllm/pull/48729) |
-| `vllm/model_executor/models/glm4_1v.py` | [#21678](https://github.com/vllm-project/vllm/pull/21678), [#22751](https://github.com/vllm-project/vllm/pull/22751), [#33005](https://github.com/vllm-project/vllm/pull/33005), [#34483](https://github.com/vllm-project/vllm/pull/34483), [#37962](https://github.com/vllm-project/vllm/pull/37962), [#47155](https://github.com/vllm-project/vllm/pull/47155), [#48729](https://github.com/vllm-project/vllm/pull/48729), [#55389](https://github.com/vllm-project/vllm/pull/55389) |
-| `vllm/model_executor/models/glm4v.py` | 无直接 PR 号提交 |
-| `vllm/model_executor/models/glm_ocr.py` | [#33005](https://github.com/vllm-project/vllm/pull/33005), [#33350](https://github.com/vllm-project/vllm/pull/33350), [#37962](https://github.com/vllm-project/vllm/pull/37962), [#55389](https://github.com/vllm-project/vllm/pull/55389) |
-| `vllm/model_executor/models/glm_ocr_mtp.py` | [#33005](https://github.com/vllm-project/vllm/pull/33005), [#56447](https://github.com/vllm-project/vllm/pull/56447) |
-| `vllm/transformers_utils/processors/glm4v.py` | 无直接 PR 号提交 |
+| `vllm/model_executor/models/glm4_1v.py` | [#21678](https://github.com/vllm-project/vllm/pull/21678), [#22751](https://github.com/vllm-project/vllm/pull/22751), [#33005](https://github.com/vllm-project/vllm/pull/33005), [#34483](https://github.com/vllm-project/vllm/pull/34483), [#37962](https://github.com/vllm-project/vllm/pull/37962), [#47155](https://github.com/vllm-project/vllm/pull/47155), [#48729](https://github.com/vllm-project/vllm/pull/48729), [#55389](https://github.com/vllm-project/vllm/pull/55389), [#65778](https://github.com/vllm-project/vllm/pull/65778) |
+| `vllm/model_executor/models/glm4v.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/glm_ocr.py` | [#33005](https://github.com/vllm-project/vllm/pull/33005), [#33350](https://github.com/vllm-project/vllm/pull/33350), [#37962](https://github.com/vllm-project/vllm/pull/37962), [#55389](https://github.com/vllm-project/vllm/pull/55389), [#65778](https://github.com/vllm-project/vllm/pull/65778) |
+| `vllm/model_executor/models/glm_ocr_mtp.py` | [#33005](https://github.com/vllm-project/vllm/pull/33005), [#56447](https://github.com/vllm-project/vllm/pull/56447), [#62234](https://github.com/vllm-project/vllm/pull/62234) |
+| `vllm/transformers_utils/processors/glm4v.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 10
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 12
 - 原文档显式引用补充 PR 数: 10
-- 当前文档总 PR 数: 20
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 22
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -43,6 +45,8 @@
 | 2026-07-17 | [#48729](https://github.com/vllm-project/vllm/pull/48729) | merged | [Bugfix][GLM4V] Fix video dummy profiling and memory usage | `vllm/model_executor/models/glm4_1v.py`, `tests/models/multimodal/processing/test_glm4_1v.py` |
 | 2026-09-11 | [#56447](https://github.com/vllm-project/vllm/pull/56447) | merged | [Bugfix] Fix GLM-OCR MTP position masking during CUDA graph capture | `vllm/model_executor/models/glm_ocr_mtp.py` |
 | 2026-09-30 | [#55389](https://github.com/vllm-project/vllm/pull/55389) | merged | [Model] Extend device-side mm normalization to GLM4V/GLM5Next | `vllm/model_executor/models/glm4_1v.py`, `vllm/model_executor/models/glm_ocr.py` |
+| 2026-11-04 | [#62234](https://github.com/vllm-project/vllm/pull/62234) | merged | [Bugfix][Spec Decode] Align speculator hidden norm in GLM-4.5/4.6 MoE and GLM-OCR MTP with GLM5Next to recycle post-final-hidden. | `vllm/model_executor/models/glm_ocr_mtp.py` |
+| 2026-11-06 | [#65778](https://github.com/vllm-project/vllm/pull/65778) | merged | [Bugfix][Multimodal] Fix FlashInfer ViT attention for GLM-4.1V, GLM-OCR and GLM-5.3-Flash | `vllm/model_executor/models/glm_ocr.py`, `vllm/model_executor/models/glm4_1v.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -751,6 +755,69 @@ diff -- vllm/model_executor/models/glm_ocr.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/glm4_1v.py` modified +16/-7; `vllm/model_executor/models/glm_ocr.py` modified +12/-2
 - 验证与风险: diff 自带测试面 `tests/models/multimodal/generation_ppl_test/test_glm.py`, `tests/models/multimodal/processing/test_glm5next.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #62234 - [Bugfix][Spec Decode] Align speculator hidden norm in GLM-4.5/4.6 MoE and GLM-OCR MTP with GLM5Next to recycle post-final-hidden.
+
+- 链接: https://github.com/vllm-project/vllm/pull/62234
+- 状态/时间: merged / 2026-11-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/glm_ocr_mtp.py`；关联提交 `62966a7e00c4`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 9 个文件，+166/-14，可读 patch 282 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/glm_ocr_mtp.py` modified +6/-2 (8 lines); hunks: -99,8 +99,12 @@ def forward(; symbols: forward, GlmOcrMultiTokenPredictor，涉及 `forward, GlmOcrMultiTokenPredictor`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/glm_ocr_mtp.py` modified +6/-2 (8 lines); hunks: -99,8 +99,12 @@ def forward(; symbols: forward, GlmOcrMultiTokenPredictor
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/glm_ocr_mtp.py
+@@ -99,8 +99,12 @@ def forward(
+-        hidden_states = residual + hidden_states
+-        return hidden_states
++        # Apply the final norm once (fused add+norm) and recycle the
++        # post-final-norm hidden into the next draft step; compute_logits uses
++        # it directly. Matches the GLM MTP recycle contract from #47448 and
++        # vllm/models/glm5next/common/mtp.py.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/glm_ocr_mtp.py` modified +6/-2
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/glm_ocr_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #65778 - [Bugfix][Multimodal] Fix FlashInfer ViT attention for GLM-4.1V, GLM-OCR and GLM-5.3-Flash
+
+- 链接: https://github.com/vllm-project/vllm/pull/65778
+- 状态/时间: merged / 2026-11-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/glm4_1v.py`, `vllm/model_executor/models/glm_ocr.py`；关联提交 `4bfcd5d65fa8`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+60/-8，可读 patch 215 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/glm_ocr.py` modified +29/-5 (34 lines); hunks: -72,6 +72,7; -170,6 +171,7 @@ def forward(; symbols: forward，涉及 `forward`；`vllm/model_executor/models/glm4_1v.py` modified +8/-1 (9 lines); hunks: -353,14 +353,17 @@ def forward(; -377,6 +380,7 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/glm_ocr.py` modified +29/-5 (34 lines); hunks: -72,6 +72,7; -170,6 +171,7 @@ def forward(; symbols: forward
+  - `vllm/model_executor/models/glm4_1v.py` modified +8/-1 (9 lines); hunks: -353,14 +353,17 @@ def forward(; -377,6 +380,7 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/glm_ocr.py
+@@ -72,6 +72,7 @@
++from vllm.v1.attention.backends.registry import AttentionBackendEnum
+@@ -170,6 +171,7 @@ def forward(
++        sequence_lengths: torch.Tensor | None = None,  # Only used for FlashInfer
+@@ -182,7 +184,9 @@ def forward(
+-        q, k, v = (rearrange(x, "s b ... -> b s ...").contiguous() for x in (q, k, v))
++        q, k = (rearrange(x, "s b ... -> b s ...").contiguous() for x in (q, k))
+diff -- vllm/model_executor/models/glm4_1v.py
+@@ -353,14 +353,17 @@ def forward(
++        sequence_lengths: torch.Tensor | None = None,  # Only used for FlashInfer
+-        q, k, v = (rearrange(x, "s b ... -> b s ...").contiguous() for x in (q, k, v))
++        q, k = (rearrange(x, "s b ... -> b s ...").contiguous() for x in (q, k))
++        # Keep v a view into qkv, as FlashInfer's cu_seqlens expect.
++        v = rearrange(v, "s b ... -> b s ...")
+@@ -377,6 +380,7 @@ def forward(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/glm_ocr.py` modified +29/-5; `vllm/model_executor/models/glm4_1v.py` modified +8/-1
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/glm_ocr.py`, `vllm/model_executor/models/glm4_1v.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

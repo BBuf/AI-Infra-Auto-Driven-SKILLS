@@ -4,19 +4,22 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `tests/models/multimodal/pooling/test_intern_vit.py` | 无直接 PR 号提交 |
-| `tests/models/multimodal/processing/test_internvl.py` | [#12553](https://github.com/vllm-project/vllm/pull/12553), [#37260](https://github.com/vllm-project/vllm/pull/37260) |
+| `recipes/models/OpenGVLab/InternVL3_5-8B.yaml` | 未匹配到收录的 PR |
+| `tests/models/multimodal/generation_ppl_test/test_internvl.py` | [#71335](https://github.com/vllm-project/vllm/pull/71335) |
+| `tests/models/multimodal/pooling/test_intern_vit.py` | 未匹配到收录的 PR |
+| `tests/models/multimodal/processing/test_internvl.py` | [#12553](https://github.com/vllm-project/vllm/pull/12553), [#37260](https://github.com/vllm-project/vllm/pull/37260), [#68076](https://github.com/vllm-project/vllm/pull/68076), [#71335](https://github.com/vllm-project/vllm/pull/71335) |
 | `vllm/model_executor/models/intern_vit.py` | [#6514](https://github.com/vllm-project/vllm/pull/6514), [#7067](https://github.com/vllm-project/vllm/pull/7067), [#9528](https://github.com/vllm-project/vllm/pull/9528), [#23909](https://github.com/vllm-project/vllm/pull/23909), [#38049](https://github.com/vllm-project/vllm/pull/38049) |
-| `vllm/model_executor/models/internvl.py` | [#6514](https://github.com/vllm-project/vllm/pull/6514), [#7067](https://github.com/vllm-project/vllm/pull/7067), [#7164](https://github.com/vllm-project/vllm/pull/7164), [#7860](https://github.com/vllm-project/vllm/pull/7860), [#8201](https://github.com/vllm-project/vllm/pull/8201), [#8250](https://github.com/vllm-project/vllm/pull/8250), [#8299](https://github.com/vllm-project/vllm/pull/8299), [#8375](https://github.com/vllm-project/vllm/pull/8375), [#8614](https://github.com/vllm-project/vllm/pull/8614), [#8946](https://github.com/vllm-project/vllm/pull/8946), [#9351](https://github.com/vllm-project/vllm/pull/9351), [#9528](https://github.com/vllm-project/vllm/pull/9528), ... (30 total) |
-| `vllm/transformers_utils/processors/internvl.py` | [#37260](https://github.com/vllm-project/vllm/pull/37260), [#37324](https://github.com/vllm-project/vllm/pull/37324) |
+| `vllm/model_executor/models/internvl.py` | [#6514](https://github.com/vllm-project/vllm/pull/6514), [#7067](https://github.com/vllm-project/vllm/pull/7067), [#7164](https://github.com/vllm-project/vllm/pull/7164), [#7860](https://github.com/vllm-project/vllm/pull/7860), [#8201](https://github.com/vllm-project/vllm/pull/8201), [#8250](https://github.com/vllm-project/vllm/pull/8250), [#8299](https://github.com/vllm-project/vllm/pull/8299), [#8375](https://github.com/vllm-project/vllm/pull/8375), [#8614](https://github.com/vllm-project/vllm/pull/8614), [#8946](https://github.com/vllm-project/vllm/pull/8946), [#9351](https://github.com/vllm-project/vllm/pull/9351), [#9528](https://github.com/vllm-project/vllm/pull/9528), ... (32 total) |
+| `vllm/transformers_utils/processors/internvl.py` | [#37260](https://github.com/vllm-project/vllm/pull/37260), [#37324](https://github.com/vllm-project/vllm/pull/37324), [#71335](https://github.com/vllm-project/vllm/pull/71335) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 31
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 33
 - 原文档显式引用补充 PR 数: 7
-- 当前文档总 PR 数: 38
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 40
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -60,6 +63,8 @@
 | 2026-06-16 | [#43586](https://github.com/vllm-project/vllm/pull/43586) | merged | [MM][Perf][CG] Support dual-path ViT full CUDA graph for DeepSeek-OCR | `vllm/model_executor/models/deepseek_ocr.py`, `docs/design/cuda_graphs_multimodal.md`, `tests/models/multimodal/generation/test_vit_cudagraph.py` |
 | 2026-06-18 | [#42727](https://github.com/vllm-project/vllm/pull/42727) | merged | fix(quantization): Fix AWQ dequantize on Intel XPU and refactor AutoAWQ config | `vllm/model_executor/layers/quantization/auto_awq.py`, `vllm/model_executor/layers/quantization/awq.py`, `vllm/model_executor/layers/quantization/moe_wna16.py` |
 | 2026-09-08 | [#55779](https://github.com/vllm-project/vllm/pull/55779) | merged | [Bugfix][InternVL] Stop the video parser consuming image_embeds | `vllm/model_executor/models/internvl.py` |
+| 2026-11-17 | [#68076](https://github.com/vllm-project/vllm/pull/68076) | merged | [Bugfix][Multimodal] Don't forward image crop kwargs to the InternVL video processor | `vllm/model_executor/models/internvl.py`, `tests/models/multimodal/processing/test_internvl.py` |
+| 2026-12-04 | [#71335](https://github.com/vllm-project/vllm/pull/71335) | merged | [MM] Support mm_device_do_normalize for InternVL | `tests/models/multimodal/generation_ppl_test/test_internvl.py`, `tests/models/multimodal/processing/test_internvl.py`, `vllm/model_executor/models/internvl.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1294,6 +1299,81 @@ diff -- vllm/model_executor/models/internvl.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/internvl.py` modified +1/-1
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/internvl.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #68076 - [Bugfix][Multimodal] Don't forward image crop kwargs to the InternVL video processor
+
+- 链接: https://github.com/vllm-project/vllm/pull/68076
+- 状态/时间: merged / 2026-11-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/processing/test_internvl.py`, `vllm/model_executor/models/internvl.py`；关联提交 `990372cacb25`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+6/-4，可读 patch 24 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/internvl.py` modified +3/-3 (6 lines); hunks: -340,9 +340,9 @@ def get_video_processor(self, **kwargs):; symbols: get_video_processor, ctx_video_token，涉及 `get_video_processor, ctx_video_token`；`tests/models/multimodal/processing/test_internvl.py` modified +3/-1 (4 lines); hunks: -84,7 +84,9 @@ def _run_check(; symbols: _run_check，涉及 `_run_check`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/internvl.py` modified +3/-3 (6 lines); hunks: -340,9 +340,9 @@ def get_video_processor(self, **kwargs):; symbols: get_video_processor, ctx_video_token
+  - `tests/models/multimodal/processing/test_internvl.py` modified +3/-1 (4 lines); hunks: -84,7 +84,9 @@ def _run_check(; symbols: _run_check
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/internvl.py
+@@ -340,9 +340,9 @@ def get_video_processor(self, **kwargs):
+-        kwargs.setdefault("image_size", vision_config.image_size)
+-        return InternVLChatVideoProcessor(**kwargs)
++        return InternVLChatVideoProcessor(
++            image_size=kwargs.get("image_size", vision_config.image_size)
++        )
+diff -- tests/models/multimodal/processing/test_internvl.py
+@@ -84,7 +84,9 @@ def _run_check(
+-@pytest.mark.parametrize("model_id", ["OpenGVLab/InternVL2-2B"])
++@pytest.mark.parametrize(
++    "model_id", ["OpenGVLab/InternVL2-2B", "OpenGVLab/InternVL3-1B"]
++)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/internvl.py` modified +3/-3
+  - tests: `tests/models/multimodal/processing/test_internvl.py` modified +3/-1
+- 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/processing/test_internvl.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #71335 - [MM] Support mm_device_do_normalize for InternVL
+
+- 链接: https://github.com/vllm-project/vllm/pull/71335
+- 状态/时间: merged / 2026-12-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/generation_ppl_test/test_internvl.py`, `tests/models/multimodal/processing/test_internvl.py`, `vllm/model_executor/models/internvl.py`, `vllm/transformers_utils/processors/internvl.py`；关联提交 `b20c89322616`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+150/-8，可读 patch 305 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/multimodal/generation_ppl_test/test_internvl.py` added +54/-0 (54 lines); hunks: -0,0 +1,54; symbols: test_ppl, test_ppl_cg，涉及 `test_ppl, test_ppl_cg`；`tests/models/multimodal/processing/test_internvl.py` modified +44/-0 (44 lines); hunks: -4,6 +4,7; -138,3 +139,46 @@ def test_processor_override(; symbols: test_processor_override, test_mm_device_do_normalize, run，涉及 `test_processor_override, test_mm_device_do_normalize, run`；`vllm/model_executor/models/internvl.py` modified +28/-3 (31 lines); hunks: -19,6 +19,10; -48,6 +52,8; symbols: get_video_processor, InternVLChatModel, __init__, pixel_shuffle，涉及 `get_video_processor, InternVLChatModel, __init__`；`vllm/transformers_utils/processors/internvl.py` modified +21/-5 (26 lines); hunks: -30,16 +30,19; -179,10 +182,11 @@ def image_to_pixel_values_internvl(; symbols: build_transform, image_to_pixel_values_internvl, video_to_pixel_values_internvl, __init__，涉及 `build_transform, image_to_pixel_values_internvl, video_to_pixel_values_internvl`。
+- 代码 diff 细节:
+  - `tests/models/multimodal/generation_ppl_test/test_internvl.py` added +54/-0 (54 lines); hunks: -0,0 +1,54; symbols: test_ppl, test_ppl_cg
+  - `tests/models/multimodal/processing/test_internvl.py` modified +44/-0 (44 lines); hunks: -4,6 +4,7; -138,3 +139,46 @@ def test_processor_override(; symbols: test_processor_override, test_mm_device_do_normalize, run
+  - `vllm/model_executor/models/internvl.py` modified +28/-3 (31 lines); hunks: -19,6 +19,10; -48,6 +52,8; symbols: get_video_processor, InternVLChatModel, __init__, pixel_shuffle
+  - `vllm/transformers_utils/processors/internvl.py` modified +21/-5 (26 lines); hunks: -30,16 +30,19; -179,10 +182,11 @@ def image_to_pixel_values_internvl(; symbols: build_transform, image_to_pixel_values_internvl, video_to_pixel_values_internvl, __init__
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/multimodal/generation_ppl_test/test_internvl.py
+@@ -0,0 +1,54 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++import pytest
++from tests.models.utils import GenerateModelInfo
++from .ppl_utils import vqa_ppl_test
++# Qianfan-OCR subclasses InternVLChatModel and uses InternVL's image processor,
+diff -- tests/models/multimodal/processing/test_internvl.py
+@@ -4,6 +4,7 @@
++import numpy as np
+@@ -138,3 +139,46 @@ def test_processor_override(
++@pytest.mark.usefixtures("default_vllm_config")
++@pytest.mark.parametrize("model_id", ["OpenGVLab/InternVL3-1B"])
++def test_mm_device_do_normalize(model_id: str):
++    """Raw pixels normalised on device must match the CPU processor output."""
+diff -- vllm/model_executor/models/internvl.py
+@@ -19,6 +19,10 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/multimodal/generation_ppl_test/test_internvl.py` added +54/-0; `tests/models/multimodal/processing/test_internvl.py` modified +44/-0
+  - runtime: `vllm/model_executor/models/internvl.py` modified +28/-3; `vllm/transformers_utils/processors/internvl.py` modified +21/-5
+- 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/generation_ppl_test/test_internvl.py`, `tests/models/multimodal/processing/test_internvl.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

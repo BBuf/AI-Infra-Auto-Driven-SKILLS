@@ -6,6 +6,8 @@
 | --- | --- |
 | `docs/cookbook/autoregressive/RedNote/Dots3-Note.mdx` | [#33829](https://github.com/sgl-project/sglang/pull/33829), [#34797](https://github.com/sgl-project/sglang/pull/34797) |
 | `docs/src/snippets/configs/rednote/dots3-note.jsx` | [#33829](https://github.com/sgl-project/sglang/pull/33829), [#34797](https://github.com/sgl-project/sglang/pull/34797) |
+| `python/sglang/cli/_commands/dots-studio--dots3-note-prev-fp8.json` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/dots-studio--dots3-note-prev.json` | 未匹配到收录的 PR |
 | `python/sglang/srt/configs/dots3.py` | [#33829](https://github.com/sgl-project/sglang/pull/33829) |
 | `python/sglang/srt/models/dots3.py` | [#33829](https://github.com/sgl-project/sglang/pull/33829) |
 | `python/sglang/srt/models/dots3_common/__init__.py` | [#33829](https://github.com/sgl-project/sglang/pull/33829) |
@@ -19,11 +21,12 @@
 
 ## PR 覆盖总览
 
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
 - git 追溯 PR 数: 3
 - 原文档显式引用补充 PR 数: 0
 - 当前文档总 PR 数: 3
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 

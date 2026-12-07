@@ -4,6 +4,7 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
+| `recipes/models/dots-studio/dots3-note-prev.yaml` | 未匹配到收录的 PR |
 | `vllm/models/dots3_note/__init__.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
 | `vllm/models/dots3_note/common/__init__.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
 | `vllm/models/dots3_note/common/processor.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
@@ -15,18 +16,19 @@
 | `vllm/models/dots3_note/nvidia/model.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#52172](https://github.com/vllm-project/vllm/pull/52172), [#53517](https://github.com/vllm-project/vllm/pull/53517) |
 | `vllm/models/dots3_note/nvidia/mtp.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53517](https://github.com/vllm-project/vllm/pull/53517) |
 | `vllm/models/dots3_note/nvidia/multimodal.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53460](https://github.com/vllm-project/vllm/pull/53460) |
-| `vllm/models/dots3_note/nvidia/vision.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53460](https://github.com/vllm-project/vllm/pull/53460), [#53517](https://github.com/vllm-project/vllm/pull/53517) |
-| `vllm/models/dots3_note/nvidia/vision_attention.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53460](https://github.com/vllm-project/vllm/pull/53460), [#53517](https://github.com/vllm-project/vllm/pull/53517) |
+| `vllm/models/dots3_note/nvidia/vision.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53460](https://github.com/vllm-project/vllm/pull/53460), [#53517](https://github.com/vllm-project/vllm/pull/53517), [#66783](https://github.com/vllm-project/vllm/pull/66783) |
+| `vllm/models/dots3_note/nvidia/vision_attention.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53460](https://github.com/vllm-project/vllm/pull/53460), [#53517](https://github.com/vllm-project/vllm/pull/53517), [#66783](https://github.com/vllm-project/vllm/pull/66783) |
 | `vllm/models/dots3_note/nvidia/vision_moe.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
 | `vllm/transformers_utils/configs/dots3_note.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 5
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 6
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 5
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 6
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -37,6 +39,7 @@
 | 2026-08-13 | [#52172](https://github.com/vllm-project/vllm/pull/52172) | merged | [Bugfix] Disable sequence parallelism for Dots3 NOTE | `vllm/models/dots3_note/nvidia/model.py` |
 | 2026-08-23 | [#53460](https://github.com/vllm-project/vllm/pull/53460) | merged | [Model] Fix KV cache layout and optimize Dots3 NOTE Omni encoders | `vllm/models/dots3_note/nvidia/vision.py`, `vllm/models/dots3_note/nvidia/audio.py`, `vllm/models/dots3_note/nvidia/vision_attention.py` |
 | 2026-08-31 | [#53517](https://github.com/vllm-project/vllm/pull/53517) | merged | [Performance] Optimize Dots3 NOTE runtime | `vllm/models/dots3_note/nvidia/mtp.py`, `vllm/models/dots3_note/nvidia/model.py`, `vllm/models/dots3_note/nvidia/vision.py` |
+| 2026-11-18 | [#66783](https://github.com/vllm-project/vllm/pull/66783) | merged | [Bugfix][Model] Avoid host synchronization in the Dots3Note vision tower | `vllm/models/dots3_note/nvidia/vision_attention.py`, `vllm/models/dots3_note/nvidia/vision.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -216,6 +219,42 @@ diff -- vllm/models/dots3_note/nvidia/vision.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/models/dots3_note/nvidia/mtp.py` modified +37/-35; `vllm/models/dots3_note/nvidia/model.py` modified +25/-22; `vllm/models/dots3_note/nvidia/vision.py` modified +7/-21; `vllm/models/dots3_note/nvidia/vision_attention.py` modified +16/-6; `vllm/models/dots3_note/nvidia/attention.py` modified +7/-1
 - 验证与风险: runtime 路径改动集中在 `vllm/config/vllm.py`, `vllm/models/dots3_note/nvidia/attention.py`, `vllm/models/dots3_note/nvidia/model.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #66783 - [Bugfix][Model] Avoid host synchronization in the Dots3Note vision tower
+
+- 链接: https://github.com/vllm-project/vllm/pull/66783
+- 状态/时间: merged / 2026-11-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/models/dots3_note/nvidia/vision.py`, `vllm/models/dots3_note/nvidia/vision_attention.py`；关联提交 `7c3a9302f5ac`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+23/-22，可读 patch 96 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/dots3_note/nvidia/vision_attention.py` modified +18/-20 (38 lines); hunks: -165,6 +165,16 @@ def __init__(self, params: VisionAttentionParams) -> None:; -201,18 +211,13 @@ def forward(; symbols: __init__, _segment_ids, _qkv_with_rope, forward，涉及 `__init__, _segment_ids, _qkv_with_rope`；`vllm/models/dots3_note/nvidia/vision.py` modified +5/-2 (7 lines); hunks: -13,6 +13,7; -584,7 +585,9 @@ def get_pos_ids_by_grid(self, grid_thw_cpu: torch.Tensor):; symbols: get_pos_ids_by_grid, rot_pos_emb, prepare_meta，涉及 `get_pos_ids_by_grid, rot_pos_emb, prepare_meta`。
+- 代码 diff 细节:
+  - `vllm/models/dots3_note/nvidia/vision_attention.py` modified +18/-20 (38 lines); hunks: -165,6 +165,16 @@ def __init__(self, params: VisionAttentionParams) -> None:; -201,18 +211,13 @@ def forward(; symbols: __init__, _segment_ids, _qkv_with_rope, forward
+  - `vllm/models/dots3_note/nvidia/vision.py` modified +5/-2 (7 lines); hunks: -13,6 +13,7; -584,7 +585,9 @@ def get_pos_ids_by_grid(self, grid_thw_cpu: torch.Tensor):; symbols: get_pos_ids_by_grid, rot_pos_emb, prepare_meta
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/dots3_note/nvidia/vision_attention.py
+@@ -165,6 +165,16 @@ def __init__(self, params: VisionAttentionParams) -> None:
++    def _segment_ids(self, cu_seqlens: torch.Tensor, seq_length: int) -> torch.Tensor:
++        """Assign every token position to its varlen segment, on the device.
++        Using the `cu_seqlens` elements as Python slice bounds would copy
++        them back to the host once per segment.
++        """
++        positions = torch.arange(seq_length, device=cu_seqlens.device)
+diff -- vllm/models/dots3_note/nvidia/vision.py
+@@ -13,6 +13,7 @@
++from vllm.utils.torch_utils import async_tensor_h2d
+@@ -584,7 +585,9 @@ def get_pos_ids_by_grid(self, grid_thw_cpu: torch.Tensor):
+-        pos_ids = pos_ids.to(self.device, non_blocking=True)
++        # pos_ids is built on the host; stage it through pinned memory so the
++        # H2D copy stays asynchronous instead of stalling every vision step.
++        pos_ids = async_tensor_h2d(pos_ids, device=self.device)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/dots3_note/nvidia/vision_attention.py` modified +18/-20; `vllm/models/dots3_note/nvidia/vision.py` modified +5/-2
+- 验证与风险: runtime 路径改动集中在 `vllm/models/dots3_note/nvidia/vision_attention.py`, `vllm/models/dots3_note/nvidia/vision.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

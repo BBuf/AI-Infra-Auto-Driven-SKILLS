@@ -4,19 +4,22 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `examples/configs/curated/qwen3-next.yaml` | 无直接 PR 号提交 |
+| `examples/configs/curated/qwen3-next.yaml` | 未匹配到收录的 PR |
 | `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_next_weight_mapper.py` | [#7892](https://github.com/NVIDIA/TensorRT-LLM/pull/7892), [#10218](https://github.com/NVIDIA/TensorRT-LLM/pull/10218), [#11370](https://github.com/NVIDIA/TensorRT-LLM/pull/11370), [#16314](https://github.com/NVIDIA/TensorRT-LLM/pull/16314) |
-| `tensorrt_llm/_torch/models/modeling_qwen3_next.py` | [#7892](https://github.com/NVIDIA/TensorRT-LLM/pull/7892), [#8064](https://github.com/NVIDIA/TensorRT-LLM/pull/8064), [#8902](https://github.com/NVIDIA/TensorRT-LLM/pull/8902), [#9691](https://github.com/NVIDIA/TensorRT-LLM/pull/9691), [#10218](https://github.com/NVIDIA/TensorRT-LLM/pull/10218), [#10228](https://github.com/NVIDIA/TensorRT-LLM/pull/10228), [#11370](https://github.com/NVIDIA/TensorRT-LLM/pull/11370), [#15194](https://github.com/NVIDIA/TensorRT-LLM/pull/15194) |
-| `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py` | [#15194](https://github.com/NVIDIA/TensorRT-LLM/pull/15194) |
-| `tests/unittest/_torch/models/test_qwen3_next_moe_quant.py` | 无直接 PR 号提交 |
+| `tensorrt_llm/_torch/models/modeling_qwen3_next.py` | [#7892](https://github.com/NVIDIA/TensorRT-LLM/pull/7892), [#8064](https://github.com/NVIDIA/TensorRT-LLM/pull/8064), [#8902](https://github.com/NVIDIA/TensorRT-LLM/pull/8902), [#9691](https://github.com/NVIDIA/TensorRT-LLM/pull/9691), [#10218](https://github.com/NVIDIA/TensorRT-LLM/pull/10218), [#10228](https://github.com/NVIDIA/TensorRT-LLM/pull/10228), [#11370](https://github.com/NVIDIA/TensorRT-LLM/pull/11370), [#15194](https://github.com/NVIDIA/TensorRT-LLM/pull/15194), [#21209](https://github.com/NVIDIA/TensorRT-LLM/pull/21209) |
+| `tests/unittest/_torch/models/test_qwen3_next_decode_gates.py` | 未匹配到收录的 PR |
+| `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py` | [#15194](https://github.com/NVIDIA/TensorRT-LLM/pull/15194), [#21209](https://github.com/NVIDIA/TensorRT-LLM/pull/21209) |
+| `tests/unittest/_torch/models/test_qwen3_next_moe_quant.py` | 未匹配到收录的 PR |
+| `tests/unittest/_torch/models/test_qwen3_next_moe_sm_reserve.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 9
+- Git 时间线核对至 [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d)（2026-12-07）
+- git 追溯 PR 数: 10
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 9
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 10
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -31,6 +34,7 @@
 | 2026-04-03 | [#11370](https://github.com/NVIDIA/TensorRT-LLM/pull/11370) | merged | [None][feat] Qwen3-Next MTP | `tensorrt_llm/_torch/models/modeling_qwen3_next.py`, `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_next_weight_mapper.py` |
 | 2026-07-14 | [#16314](https://github.com/NVIDIA/TensorRT-LLM/pull/16314) | merged | [TRTLLM-14054][perf] Load Qwen3-Next GDN in_proj in dense layout and add a multi-row gated RMSNorm | `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_next_weight_mapper.py` |
 | 2026-07-24 | [#15194](https://github.com/NVIDIA/TensorRT-LLM/pull/15194) | merged | [TRTLLM-13349][perf] Fuse gemma RMSNorm into AllReduce for Qwen3-Next/Qwen3.5… | `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py`, `tensorrt_llm/_torch/models/modeling_qwen3_next.py` |
+| 2026-11-18 | [#21209](https://github.com/NVIDIA/TensorRT-LLM/pull/21209) | merged | [None][perf] Fuse residual add, RMSNorm and static FP8 quantization for the FP8 consumers of Qwen3-Next norms | `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py`, `tensorrt_llm/_torch/models/modeling_qwen3_next.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -309,6 +313,43 @@ diff -- tensorrt_llm/_torch/models/modeling_qwen3_next.py
   - tests: `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py` added +167/-0
   - runtime: `tensorrt_llm/_torch/models/modeling_qwen3_next.py` modified +93/-29
 - 验证与风险: diff 自带测试面 `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #21209 - [None][perf] Fuse residual add, RMSNorm and static FP8 quantization for the FP8 consumers of Qwen3-Next norms
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/21209
+- 状态/时间: merged / 2026-11-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_qwen3_next.py`, `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py`；关联提交 `3a7e34c871a9`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 7 个文件，+711/-15，可读 patch 894 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py` modified +275/-1 (276 lines); hunks: -21,18 +21,24; -753,3 +759,271 @@ def test_decode_layout_decisions(monkeypatch, batch, atten...; symbols: _new_causal_lm, test_decode_layout_decisions, _gemma_norm, _fp8_linear，涉及 `_new_causal_lm, test_decode_layout_decisions, _gemma_norm`；`tensorrt_llm/_torch/models/modeling_qwen3_next.py` modified +82/-11 (93 lines); hunks: -72,7 +72,7; -292,14 +292,17 @@ def _precompute_fused_norm_weights(module: nn.Module) -> N...; symbols: _precompute_fused_norm_weights, _eager_fusion_disabled_by_env, _eager_fusion_enabled, _Fp8HiddenStates，涉及 `_precompute_fused_norm_weights, _eager_fusion_disabled_by_env, _eager_fusion_enabled`。
+- 代码 diff 细节:
+  - `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py` modified +275/-1 (276 lines); hunks: -21,18 +21,24; -753,3 +759,271 @@ def test_decode_layout_decisions(monkeypatch, batch, atten...; symbols: _new_causal_lm, test_decode_layout_decisions, _gemma_norm, _fp8_linear
+  - `tensorrt_llm/_torch/models/modeling_qwen3_next.py` modified +82/-11 (93 lines); hunks: -72,7 +72,7; -292,14 +292,17 @@ def _precompute_fused_norm_weights(module: nn.Module) -> N...; symbols: _precompute_fused_norm_weights, _eager_fusion_disabled_by_env, _eager_fusion_enabled, _Fp8HiddenStates
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py
+@@ -21,18 +21,24 @@
++from tensorrt_llm._torch.models import modeling_qwen3_next
++    _attach_norm_fp8_scales,
++    _Fp8HiddenStates,
+-from tensorrt_llm._torch.modules.rms_norm import RMSNorm
++from tensorrt_llm._torch.modules.linear import Linear
++from tensorrt_llm._torch.modules.rms_norm import Fp8NormOutput, RMSNorm
+diff -- tensorrt_llm/_torch/models/modeling_qwen3_next.py
+@@ -72,7 +72,7 @@
+-from ..modules.rms_norm import RMSNorm
++from ..modules.rms_norm import Fp8NormOutput, RMSNorm
+@@ -292,14 +292,17 @@ def _precompute_fused_norm_weights(module: nn.Module) -> None:
++def _eager_fusion_disabled_by_env() -> bool:
++    return os.environ.get("TRTLLM_QWEN3_EAGER_FUSION_DISABLED", "0") != "0"
+-    return (os.environ.get("TRTLLM_QWEN3_EAGER_FUSION_DISABLED", "0") == "0"
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py` modified +275/-1
+  - runtime: `tensorrt_llm/_torch/models/modeling_qwen3_next.py` modified +82/-11
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

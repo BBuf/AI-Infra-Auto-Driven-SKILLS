@@ -4,19 +4,22 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `tests/models/multimodal/pooling/test_intern_vit.py` | no direct PR-number commit |
-| `tests/models/multimodal/processing/test_internvl.py` | [#12553](https://github.com/vllm-project/vllm/pull/12553), [#37260](https://github.com/vllm-project/vllm/pull/37260) |
+| `recipes/models/OpenGVLab/InternVL3_5-8B.yaml` | no retained PR matched this path |
+| `tests/models/multimodal/generation_ppl_test/test_internvl.py` | [#71335](https://github.com/vllm-project/vllm/pull/71335) |
+| `tests/models/multimodal/pooling/test_intern_vit.py` | no retained PR matched this path |
+| `tests/models/multimodal/processing/test_internvl.py` | [#12553](https://github.com/vllm-project/vllm/pull/12553), [#37260](https://github.com/vllm-project/vllm/pull/37260), [#68076](https://github.com/vllm-project/vllm/pull/68076), [#71335](https://github.com/vllm-project/vllm/pull/71335) |
 | `vllm/model_executor/models/intern_vit.py` | [#6514](https://github.com/vllm-project/vllm/pull/6514), [#7067](https://github.com/vllm-project/vllm/pull/7067), [#9528](https://github.com/vllm-project/vllm/pull/9528), [#23909](https://github.com/vllm-project/vllm/pull/23909), [#38049](https://github.com/vllm-project/vllm/pull/38049) |
-| `vllm/model_executor/models/internvl.py` | [#6514](https://github.com/vllm-project/vllm/pull/6514), [#7067](https://github.com/vllm-project/vllm/pull/7067), [#7164](https://github.com/vllm-project/vllm/pull/7164), [#7860](https://github.com/vllm-project/vllm/pull/7860), [#8201](https://github.com/vllm-project/vllm/pull/8201), [#8250](https://github.com/vllm-project/vllm/pull/8250), [#8299](https://github.com/vllm-project/vllm/pull/8299), [#8375](https://github.com/vllm-project/vllm/pull/8375), [#8614](https://github.com/vllm-project/vllm/pull/8614), [#8946](https://github.com/vllm-project/vllm/pull/8946), [#9351](https://github.com/vllm-project/vllm/pull/9351), [#9528](https://github.com/vllm-project/vllm/pull/9528), ... (30 total) |
-| `vllm/transformers_utils/processors/internvl.py` | [#37260](https://github.com/vllm-project/vllm/pull/37260), [#37324](https://github.com/vllm-project/vllm/pull/37324) |
+| `vllm/model_executor/models/internvl.py` | [#6514](https://github.com/vllm-project/vllm/pull/6514), [#7067](https://github.com/vllm-project/vllm/pull/7067), [#7164](https://github.com/vllm-project/vllm/pull/7164), [#7860](https://github.com/vllm-project/vllm/pull/7860), [#8201](https://github.com/vllm-project/vllm/pull/8201), [#8250](https://github.com/vllm-project/vllm/pull/8250), [#8299](https://github.com/vllm-project/vllm/pull/8299), [#8375](https://github.com/vllm-project/vllm/pull/8375), [#8614](https://github.com/vllm-project/vllm/pull/8614), [#8946](https://github.com/vllm-project/vllm/pull/8946), [#9351](https://github.com/vllm-project/vllm/pull/9351), [#9528](https://github.com/vllm-project/vllm/pull/9528), ... (32 total) |
+| `vllm/transformers_utils/processors/internvl.py` | [#37260](https://github.com/vllm-project/vllm/pull/37260), [#37324](https://github.com/vllm-project/vllm/pull/37324), [#71335](https://github.com/vllm-project/vllm/pull/71335) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 31
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 33
 - Extra PRs preserved from existing docs: 7
-- Total PRs in this document: 38
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 40
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -60,6 +63,8 @@
 | 2026-06-16 | [#43586](https://github.com/vllm-project/vllm/pull/43586) | merged | [MM][Perf][CG] Support dual-path ViT full CUDA graph for DeepSeek-OCR | `vllm/model_executor/models/deepseek_ocr.py`, `docs/design/cuda_graphs_multimodal.md`, `tests/models/multimodal/generation/test_vit_cudagraph.py` |
 | 2026-06-18 | [#42727](https://github.com/vllm-project/vllm/pull/42727) | merged | fix(quantization): Fix AWQ dequantize on Intel XPU and refactor AutoAWQ config | `vllm/model_executor/layers/quantization/auto_awq.py`, `vllm/model_executor/layers/quantization/awq.py`, `vllm/model_executor/layers/quantization/moe_wna16.py` |
 | 2026-09-08 | [#55779](https://github.com/vllm-project/vllm/pull/55779) | merged | [Bugfix][InternVL] Stop the video parser consuming image_embeds | `vllm/model_executor/models/internvl.py` |
+| 2026-11-17 | [#68076](https://github.com/vllm-project/vllm/pull/68076) | merged | [Bugfix][Multimodal] Don't forward image crop kwargs to the InternVL video processor | `vllm/model_executor/models/internvl.py`, `tests/models/multimodal/processing/test_internvl.py` |
+| 2026-12-04 | [#71335](https://github.com/vllm-project/vllm/pull/71335) | merged | [MM] Support mm_device_do_normalize for InternVL | `tests/models/multimodal/generation_ppl_test/test_internvl.py`, `tests/models/multimodal/processing/test_internvl.py`, `vllm/model_executor/models/internvl.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1294,6 +1299,81 @@ diff -- vllm/model_executor/models/internvl.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/internvl.py` modified +1/-1
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/internvl.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #68076 - [Bugfix][Multimodal] Don't forward image crop kwargs to the InternVL video processor
+
+- Link: https://github.com/vllm-project/vllm/pull/68076
+- Status/date: merged / 2026-11-17
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_internvl.py`, `vllm/model_executor/models/internvl.py`; associated commits `990372cacb25`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +6/-4, 24 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/internvl.py` modified +3/-3 (6 lines); hunks: -340,9 +340,9 @@ def get_video_processor(self, **kwargs):; symbols: get_video_processor, ctx_video_token, touching `get_video_processor, ctx_video_token`; `tests/models/multimodal/processing/test_internvl.py` modified +3/-1 (4 lines); hunks: -84,7 +84,9 @@ def _run_check(; symbols: _run_check, touching `_run_check`.
+- Code diff details:
+  - `vllm/model_executor/models/internvl.py` modified +3/-3 (6 lines); hunks: -340,9 +340,9 @@ def get_video_processor(self, **kwargs):; symbols: get_video_processor, ctx_video_token
+  - `tests/models/multimodal/processing/test_internvl.py` modified +3/-1 (4 lines); hunks: -84,7 +84,9 @@ def _run_check(; symbols: _run_check
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/internvl.py
+@@ -340,9 +340,9 @@ def get_video_processor(self, **kwargs):
+-        kwargs.setdefault("image_size", vision_config.image_size)
+-        return InternVLChatVideoProcessor(**kwargs)
++        return InternVLChatVideoProcessor(
++            image_size=kwargs.get("image_size", vision_config.image_size)
++        )
+diff -- tests/models/multimodal/processing/test_internvl.py
+@@ -84,7 +84,9 @@ def _run_check(
+-@pytest.mark.parametrize("model_id", ["OpenGVLab/InternVL2-2B"])
++@pytest.mark.parametrize(
++    "model_id", ["OpenGVLab/InternVL2-2B", "OpenGVLab/InternVL3-1B"]
++)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/internvl.py` modified +3/-3
+  - tests: `tests/models/multimodal/processing/test_internvl.py` modified +3/-1
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_internvl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #71335 - [MM] Support mm_device_do_normalize for InternVL
+
+- Link: https://github.com/vllm-project/vllm/pull/71335
+- Status/date: merged / 2026-12-04
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/generation_ppl_test/test_internvl.py`, `tests/models/multimodal/processing/test_internvl.py`, `vllm/model_executor/models/internvl.py`, `vllm/transformers_utils/processors/internvl.py`; associated commits `b20c89322616`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +150/-8, 305 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/generation_ppl_test/test_internvl.py` added +54/-0 (54 lines); hunks: -0,0 +1,54; symbols: test_ppl, test_ppl_cg, touching `test_ppl, test_ppl_cg`; `tests/models/multimodal/processing/test_internvl.py` modified +44/-0 (44 lines); hunks: -4,6 +4,7; -138,3 +139,46 @@ def test_processor_override(; symbols: test_processor_override, test_mm_device_do_normalize, run, touching `test_processor_override, test_mm_device_do_normalize, run`; `vllm/model_executor/models/internvl.py` modified +28/-3 (31 lines); hunks: -19,6 +19,10; -48,6 +52,8; symbols: get_video_processor, InternVLChatModel, __init__, pixel_shuffle, touching `get_video_processor, InternVLChatModel, __init__`; `vllm/transformers_utils/processors/internvl.py` modified +21/-5 (26 lines); hunks: -30,16 +30,19; -179,10 +182,11 @@ def image_to_pixel_values_internvl(; symbols: build_transform, image_to_pixel_values_internvl, video_to_pixel_values_internvl, __init__, touching `build_transform, image_to_pixel_values_internvl, video_to_pixel_values_internvl`.
+- Code diff details:
+  - `tests/models/multimodal/generation_ppl_test/test_internvl.py` added +54/-0 (54 lines); hunks: -0,0 +1,54; symbols: test_ppl, test_ppl_cg
+  - `tests/models/multimodal/processing/test_internvl.py` modified +44/-0 (44 lines); hunks: -4,6 +4,7; -138,3 +139,46 @@ def test_processor_override(; symbols: test_processor_override, test_mm_device_do_normalize, run
+  - `vllm/model_executor/models/internvl.py` modified +28/-3 (31 lines); hunks: -19,6 +19,10; -48,6 +52,8; symbols: get_video_processor, InternVLChatModel, __init__, pixel_shuffle
+  - `vllm/transformers_utils/processors/internvl.py` modified +21/-5 (26 lines); hunks: -30,16 +30,19; -179,10 +182,11 @@ def image_to_pixel_values_internvl(; symbols: build_transform, image_to_pixel_values_internvl, video_to_pixel_values_internvl, __init__
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/generation_ppl_test/test_internvl.py
+@@ -0,0 +1,54 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++import pytest
++from tests.models.utils import GenerateModelInfo
++from .ppl_utils import vqa_ppl_test
++# Qianfan-OCR subclasses InternVLChatModel and uses InternVL's image processor,
+diff -- tests/models/multimodal/processing/test_internvl.py
+@@ -4,6 +4,7 @@
++import numpy as np
+@@ -138,3 +139,46 @@ def test_processor_override(
++@pytest.mark.usefixtures("default_vllm_config")
++@pytest.mark.parametrize("model_id", ["OpenGVLab/InternVL3-1B"])
++def test_mm_device_do_normalize(model_id: str):
++    """Raw pixels normalised on device must match the CPU processor output."""
+diff -- vllm/model_executor/models/internvl.py
+@@ -19,6 +19,10 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/generation_ppl_test/test_internvl.py` added +54/-0; `tests/models/multimodal/processing/test_internvl.py` modified +44/-0
+  - runtime: `vllm/model_executor/models/internvl.py` modified +28/-3; `vllm/transformers_utils/processors/internvl.py` modified +21/-5
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/generation_ppl_test/test_internvl.py`, `tests/models/multimodal/processing/test_internvl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

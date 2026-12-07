@@ -4,35 +4,38 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/OpenAI/GPT-OSS.mdx` | no direct PR-number commit |
-| `docs/src/snippets/autoregressive/gpt-oss-deployment.jsx` | no direct PR-number commit |
-| `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` | no direct PR-number commit |
+| `docs/cookbook/autoregressive/OpenAI/GPT-OSS.mdx` | no retained PR matched this path |
+| `docs/src/snippets/autoregressive/gpt-oss-deployment.jsx` | no retained PR matched this path |
+| `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` | [#54712](https://github.com/sgl-project/sglang/pull/54712) |
 | `python/sglang/srt/function_call/gpt_oss_detector.py` | [#9043](https://github.com/sgl-project/sglang/pull/9043), [#9190](https://github.com/sgl-project/sglang/pull/9190), [#9657](https://github.com/sgl-project/sglang/pull/9657) |
-| `python/sglang/srt/models/gpt_oss.py` | [#8824](https://github.com/sgl-project/sglang/pull/8824), [#8843](https://github.com/sgl-project/sglang/pull/8843), [#8944](https://github.com/sgl-project/sglang/pull/8944), [#9028](https://github.com/sgl-project/sglang/pull/9028), [#9146](https://github.com/sgl-project/sglang/pull/9146), [#9161](https://github.com/sgl-project/sglang/pull/9161), [#9359](https://github.com/sgl-project/sglang/pull/9359), [#9433](https://github.com/sgl-project/sglang/pull/9433), [#9469](https://github.com/sgl-project/sglang/pull/9469), [#9783](https://github.com/sgl-project/sglang/pull/9783), [#14197](https://github.com/sgl-project/sglang/pull/14197), [#16775](https://github.com/sgl-project/sglang/pull/16775), ... (24 total) |
+| `python/sglang/srt/models/gpt_oss.py` | [#8824](https://github.com/sgl-project/sglang/pull/8824), [#8843](https://github.com/sgl-project/sglang/pull/8843), [#8944](https://github.com/sgl-project/sglang/pull/8944), [#9028](https://github.com/sgl-project/sglang/pull/9028), [#9146](https://github.com/sgl-project/sglang/pull/9146), [#9161](https://github.com/sgl-project/sglang/pull/9161), [#9359](https://github.com/sgl-project/sglang/pull/9359), [#9433](https://github.com/sgl-project/sglang/pull/9433), [#9469](https://github.com/sgl-project/sglang/pull/9469), [#9783](https://github.com/sgl-project/sglang/pull/9783), [#14197](https://github.com/sgl-project/sglang/pull/14197), [#16775](https://github.com/sgl-project/sglang/pull/16775), ... (26 total) |
 | `python/sglang/test/gpt_oss_common.py` | [#16426](https://github.com/sgl-project/sglang/pull/16426) |
-| `test/registered/amd/accuracy/mi30x/test_gpt_oss_eval_amd.py` | no direct PR-number commit |
+| `test/registered/amd/accuracy/mi30x/test_gpt_oss_eval_amd.py` | no retained PR matched this path |
 | `test/registered/amd/accuracy/mi35x/test_gpt_oss_eval_mi35x.py` | [#26884](https://github.com/sgl-project/sglang/pull/26884) |
 | `test/registered/amd/accuracy/mi35x/test_gpt_oss_w4a8_mxfp4_eval_mi35x.py` | [#27204](https://github.com/sgl-project/sglang/pull/27204) |
-| `test/registered/amd/accuracy/mi45x/test_gpt_oss_w4a8_mxfp4_eval_mi45x.py` | no direct PR-number commit |
 | `test/registered/amd/perf/mi30x/test_gpt_oss_perf_amd.py` | [#34645](https://github.com/sgl-project/sglang/pull/34645) |
 | `test/registered/amd/perf/mi35x/test_gpt_oss_perf_mi35x.py` | [#34645](https://github.com/sgl-project/sglang/pull/34645) |
+| `test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py` | [#47398](https://github.com/sgl-project/sglang/pull/47398) |
 | `test/registered/cp/test_gpt_oss_4gpu_mxfp4_cp.py` | [#31732](https://github.com/sgl-project/sglang/pull/31732) |
+| `test/registered/cpu/test_gpt_oss_20b.py` | no retained PR matched this path |
 | `test/registered/disaggregation/test_disaggregation_dwdp_gpt_oss.py` | [#39611](https://github.com/sgl-project/sglang/pull/39611) |
-| `test/registered/e2e/models/test_gpt_oss_4gpu_mxfp4.py` | no direct PR-number commit |
-| `test/registered/e2e/models/test_gpt_oss_sm120.py` | no direct PR-number commit |
-| `test/registered/e2e/models_large/test_gpt_oss_120b.py` | no direct PR-number commit |
+| `test/registered/e2e/models/test_gpt_oss_4gpu_mxfp4.py` | no retained PR matched this path |
+| `test/registered/e2e/models/test_gpt_oss_sm120.py` | no retained PR matched this path |
+| `test/registered/e2e/moe/test_paged_experts_gpt_oss.py` | no retained PR matched this path |
 | `test/registered/lora/test_lora_gpt_oss_20b_logprob_diff.py` | [#21570](https://github.com/sgl-project/sglang/pull/21570) |
 | `test/registered/mlx/models_e2e/test_gpt_oss_mlx_correctness.py` | [#30050](https://github.com/sgl-project/sglang/pull/30050) |
-| `test/registered/page_major/test_page_major_gpt_oss.py` | no direct PR-number commit |
+| `test/registered/page_major/test_page_major_gpt_oss.py` | no retained PR matched this path |
+| `test/registered/unit/models/test_gpt_oss_expert_loader_layout.py` | no retained PR matched this path |
 | `test/registered/unit/models/test_gpt_oss_runai_ownership.py` | [#38908](https://github.com/sgl-project/sglang/pull/38908) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 33
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git-traced PRs: 36
 - Extra PRs preserved from existing docs: 21
-- Total PRs in this document: 54
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 57
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -92,6 +95,9 @@
 | 2026-09-06 | [#37199](https://github.com/sgl-project/sglang/pull/37199) | merged | fix(gpt-oss): avoid duplicate MoE reduction with DP attention | `python/sglang/srt/models/gpt_oss.py` |
 | 2026-09-12 | [#38908](https://github.com/sgl-project/sglang/pull/38908) | merged | Fix gpt-oss RunAI streamer weight ownership | `test/registered/unit/models/test_gpt_oss_runai_ownership.py`, `python/sglang/srt/models/gpt_oss.py` |
 | 2026-09-15 | [#39611](https://github.com/sgl-project/sglang/pull/39611) | merged | [CI][Disaggregation] Fix EADDRINUSE flake in test_disaggregation_dwdp_gpt_oss | `test/registered/disaggregation/test_disaggregation_dwdp_gpt_oss.py` |
+| 2026-10-11 | [#43624](https://github.com/sgl-project/sglang/pull/43624) | merged | [Model] Keep gpt-oss router logits batch-invariant under deterministic inference | `python/sglang/srt/models/gpt_oss.py` |
+| 2026-11-10 | [#47398](https://github.com/sgl-project/sglang/pull/47398) | merged | [Feat] [AMD] gpt-oss: Mixed W4A8 MoE on gfx1250, Gluon below a token count and FlyDSL above | `python/sglang/srt/models/gpt_oss.py`, `test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py` |
+| 2026-12-05 | [#54712](https://github.com/sgl-project/sglang/pull/54712) | merged | [Perf] [SM90] gpt_oss: Use Marlin MXFP4 MoE runner and support block-sharded TP | `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1789,6 +1795,92 @@ diff -- test/registered/disaggregation/test_disaggregation_dwdp_gpt_oss.py
 - Extracted files (not manually reviewed):
   - tests: `test/registered/disaggregation/test_disaggregation_dwdp_gpt_oss.py` modified +25/-63
 - Risk and verification: The diff ships test coverage in `test/registered/disaggregation/test_disaggregation_dwdp_gpt_oss.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #43624 - [Model] Keep gpt-oss router logits batch-invariant under deterministic inference
+
+- Link: https://github.com/sgl-project/sglang/pull/43624
+- Status/date: merged / 2026-10-11
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/gpt_oss.py`; associated commits `7187bb593ea3`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +3/-0, 12 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/gpt_oss.py` modified +3/-0 (3 lines); hunks: -137,8 +137,11 @@ class TinyGemmLinear(ReplicatedLinear):; symbols: TinyGemmLinear, __init__, touching `TinyGemmLinear, __init__`.
+- Code diff details:
+  - `python/sglang/srt/models/gpt_oss.py` modified +3/-0 (3 lines); hunks: -137,8 +137,11 @@ class TinyGemmLinear(ReplicatedLinear):; symbols: TinyGemmLinear, __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/gpt_oss.py
+@@ -137,8 +137,11 @@ class TinyGemmLinear(ReplicatedLinear):
++        # tinygemm serves only up to 128 tokens, so with it a token's router
++        # logits would depend on how many tokens share its batch.
++            and not get_exec().deterministic.enable_deterministic_inference
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/gpt_oss.py` modified +3/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/gpt_oss.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #47398 - [Feat] [AMD] gpt-oss: Mixed W4A8 MoE on gfx1250, Gluon below a token count and FlyDSL above
+
+- Link: https://github.com/sgl-project/sglang/pull/47398
+- Status/date: merged / 2026-11-10
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/gpt_oss.py`, `test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py`; associated commits `4e864477f85c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +772/-39, 962 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/gpt_oss.py` modified +15/-1 (16 lines); hunks: -28,6 +28,7; -52,7 +53,7; symbols: __init__, touching `__init__`; `test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py` added +297/-0 (297 lines); hunks: -0,0 +1,297; symbols: _flydsl_available, _dequant_mxfp4, _fp8, _reference, touching `_flydsl_available, _dequant_mxfp4, _fp8`.
+- Code diff details:
+  - `python/sglang/srt/models/gpt_oss.py` modified +15/-1 (16 lines); hunks: -28,6 +28,7; -52,7 +53,7; symbols: __init__
+  - `test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py` added +297/-0 (297 lines); hunks: -0,0 +1,297; symbols: _flydsl_available, _dequant_mxfp4, _fp8, _reference
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/gpt_oss.py
+@@ -28,6 +28,7 @@
++from sglang.srt.environ import envs
+@@ -52,7 +53,7 @@
+-from sglang.srt.layers.moe.topk import TopK
++from sglang.srt.layers.moe.topk import TopK, TopKOutputFormat
+@@ -90,6 +91,7 @@
++    is_gfx1250_supported,
+diff -- test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py
+@@ -0,0 +1,297 @@
++"""gfx1250 GPT-OSS W4A8 MoE with SGLANG_GFX1250_W4A8_FLYDSL: FlyDSL a8w4 from
++SGLANG_GFX1250_W4A8_FLYDSL_MIN_TOKENS tokens up, gluon below it over zero-copy
++views of the same (FlyDSL-layout) weights.
++Synthetic MXFP4 experts with gpt-oss's hidden size 2880, which is not a
++multiple of 128: FlyDSL's weights are padded to 3072 and the gluon views cut at
++2944. The intermediate size is the TP1 one (2880) and the TP2 one (1440).
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/gpt_oss.py` modified +15/-1
+  - tests: `test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py` added +297/-0
+- Risk and verification: The selected diff files include tests in `test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #54712 - [Perf] [SM90] gpt_oss: Use Marlin MXFP4 MoE runner and support block-sharded TP
+
+- Link: https://github.com/sgl-project/sglang/pull/54712
+- Status/date: merged / 2026-12-05
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py`; associated commits `d41c75c4ea15`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +8/-3, 27 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` modified +2/-2 (4 lines); hunks: -69,10 +69,10 @@ def _gpt_oss_overrides(server_args: Any, hf_config: Any) ->...; symbols: _gpt_oss_overrides, touching `_gpt_oss_overrides`.
+- Code diff details:
+  - `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` modified +2/-2 (4 lines); hunks: -69,10 +69,10 @@ def _gpt_oss_overrides(server_args: Any, hf_config: Any) ->...; symbols: _gpt_oss_overrides
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/arg_groups/model_overrides/gpt_oss.py
+@@ -69,10 +69,10 @@ def _gpt_oss_overrides(server_args: Any, hf_config: Any) -> dict:
+-            overrides["moe_runner_backend"] = "flashinfer_mxfp4"
++            overrides["moe_runner_backend"] = "marlin"
+-                "enabling FlashInfer CUTLASS MXFP4 MOE kernel."
++                "enabling Marlin MXFP4 MOE kernel."
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` modified +2/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

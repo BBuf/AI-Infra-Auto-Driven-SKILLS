@@ -4,22 +4,24 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Ernie/Ernie4.5-VL.mdx` | no direct PR-number commit |
-| `docs/cookbook/autoregressive/Ernie/Ernie4.5.mdx` | no direct PR-number commit |
+| `docs/cookbook/autoregressive/Baidu/Ernie4.5-VL.mdx` | [#48546](https://github.com/sgl-project/sglang/pull/48546) |
+| `docs/cookbook/autoregressive/Baidu/Ernie4.5.mdx` | [#48546](https://github.com/sgl-project/sglang/pull/48546) |
 | `python/sglang/srt/arg_groups/model_overrides/ernie45_vl.py` | [#42303](https://github.com/sgl-project/sglang/pull/42303) |
 | `python/sglang/srt/models/ernie4.py` | [#7657](https://github.com/sgl-project/sglang/pull/7657), [#26038](https://github.com/sgl-project/sglang/pull/26038), [#35222](https://github.com/sgl-project/sglang/pull/35222) |
 | `python/sglang/srt/models/ernie45_moe_vl.py` | [#15679](https://github.com/sgl-project/sglang/pull/15679), [#42303](https://github.com/sgl-project/sglang/pull/42303), [#42304](https://github.com/sgl-project/sglang/pull/42304) |
 | `python/sglang/srt/models/ernie45_vl.py` | [#15679](https://github.com/sgl-project/sglang/pull/15679), [#19743](https://github.com/sgl-project/sglang/pull/19743) |
 | `python/sglang/srt/models/ernie4_eagle.py` | [#7657](https://github.com/sgl-project/sglang/pull/7657) |
 | `python/sglang/srt/multimodal/processors/ernie45_vl.py` | [#15679](https://github.com/sgl-project/sglang/pull/15679) |
+| `test/manual/models/test_ernie45_vl_visual_mask.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 7
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git-traced PRs: 8
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 7
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 8
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -32,6 +34,7 @@
 | 2026-08-27 | [#35222](https://github.com/sgl-project/sglang/pull/35222) | merged | [CPU] Enable ERNIE models on CPU | `python/sglang/srt/models/ernie4.py` |
 | 2026-10-03 | [#42303](https://github.com/sgl-project/sglang/pull/42303) | merged | [Fix] EXAONE and ERNIE 4.5 VL MoE architecture, backend and PP issues | `python/sglang/srt/models/ernie45_moe_vl.py`, `python/sglang/srt/arg_groups/model_overrides/ernie45_vl.py` |
 | 2026-10-03 | [#42304](https://github.com/sgl-project/sglang/pull/42304) | merged | [Refactor] Build the ERNIE 4.5 VL MoE and EXAONE MoE decoders from stage boundaries | `python/sglang/srt/models/ernie45_moe_vl.py` |
+| 2026-11-05 | [#48546](https://github.com/sgl-project/sglang/pull/48546) | merged | [Doc] cookbook: Add ERNIE-5.5-Flash deployment recipes | `docs/cookbook/autoregressive/Baidu/Ernie4.5-VL.mdx`, `docs/cookbook/autoregressive/Baidu/Ernie4.5.mdx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -250,6 +253,27 @@ diff -- python/sglang/srt/models/ernie45_moe_vl.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/ernie45_moe_vl.py` modified +66/-58
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/ernie45_moe_vl.py`, `python/sglang/srt/models/exaone_moe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #48546 - [Doc] cookbook: Add ERNIE-5.5-Flash deployment recipes
+
+- Link: https://github.com/sgl-project/sglang/pull/48546
+- Status/date: merged / 2026-11-05
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Baidu/Ernie4.5-VL.mdx`, `docs/cookbook/autoregressive/Baidu/Ernie4.5.mdx`; associated commits `e3b64bf2a13a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 11 files, +616/-10, 682 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/Baidu/Ernie4.5-VL.mdx` renamed +0/-0 (0 lines); `docs/cookbook/autoregressive/Baidu/Ernie4.5.mdx` renamed +0/-0 (0 lines).
+- Code diff details:
+  - `docs/cookbook/autoregressive/Baidu/Ernie4.5-VL.mdx` renamed +0/-0 (0 lines)
+  - `docs/cookbook/autoregressive/Baidu/Ernie4.5.mdx` renamed +0/-0 (0 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/Baidu/Ernie4.5-VL.mdx` renamed +0/-0; `docs/cookbook/autoregressive/Baidu/Ernie4.5.mdx` renamed +0/-0
+- Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/Baidu/Ernie4.5-VL.mdx`, `docs/cookbook/autoregressive/Baidu/Ernie4.5.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
 ## Gap-Closure Notes
 

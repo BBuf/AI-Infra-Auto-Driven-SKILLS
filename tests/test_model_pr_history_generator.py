@@ -51,6 +51,31 @@ class TestModelHistoryConfiguration(unittest.TestCase):
         self.assertIn("不是人工审计", zh)
         self.assertNotIn("- 已读文件:", zh)
 
+    def test_reused_review_keeps_code_indentation(self):
+        card = "### PR #7 - Cache update\n\n```python\n            return x\n```"
+        bundle = self.mod.PRBundle("sglang", "sgl-project/sglang", 7, {}, [],
+                                   self.mod.TraceInfo(), {"existing-card-reuse"})
+        doc = self.mod.render_history_en("sglang", "kimi", [], {}, [bundle], 1, {7: card})
+        self.assertIn(card, doc)
+
+    def test_recipe_only_change_is_scoped_to_matching_model(self):
+        beam = "recipes/models/reflection/Beam-1.0.yaml"
+        unrelated = "recipes/models/another/model.yaml"
+        bundle = self.mod.PRBundle(
+            "vllm", "vllm-project/vllm", 1, {}, [{"filename": beam}, {"filename": unrelated}],
+            self.mod.TraceInfo(files={beam}), {"git-trace"},
+        )
+        self.assertEqual(self.mod.file_category(beam), "docs")
+        self.assertIn(beam, self.mod.validation_en(bundle))
+        self.assertNotIn(unrelated, self.mod.validation_en(bundle))
+
+    def test_parser_and_checkpoint_paths_are_model_specific(self):
+        paths = ["rust/src/parser/src/tool/qwen_coder.rs", "vllm/model_executor/models/colqwen3.py",
+                 "tests/tool_parsers/test_qwen3coder_tool_parser.py"]
+        self.assertEqual(self.mod.selected_files("vllm", "qwen3-coder", paths), [paths[0], paths[2]])
+        paths = ["vllm/models/beam/config.py", "vllm/beam_search.py", "docs/beam_search.md"]
+        self.assertEqual(self.mod.selected_files("vllm", "beam", paths), [paths[0]])
+
     def test_every_framework_model_has_title_filter_and_subject_hints(self):
         for framework, models in self.mod.FRAMEWORK_MODEL_ORDER.items():
             for model in models:
@@ -355,6 +380,34 @@ class TestModelHistoryConfiguration(unittest.TestCase):
         self.assertIn("Key implementation: keep me", cards[36127])
         self.assertEqual(set(rows), {36127})
         self.assertIn("Kimi Audio", rows[36127])
+
+    def test_timeline_excludes_addenda_and_incomplete_rows(self):
+        prefix = "| 2026-07-07 | [#596](https://github.com/lightseekorg/tokenspeed/pull/596) |"
+        short = prefix + " DP + EAGLE3 mixed-step hang |"
+        canonical = prefix + r" merged | Fix DP \| EAGLE3 | `model.py` |"
+        for lang, heading in (("en", "## Timeline"), ("zh", "## 时间线")):
+            with self.subTest(lang=lang):
+                history = "\n".join(["## Addendum", short, canonical.replace("merged", "open"),
+                                     heading, short, canonical.replace("pull/596", "pull/999"),
+                                     canonical, "## Notes", canonical.replace("596", "597")])
+                with mock.patch.object(self.mod, "read_existing_history", return_value=history):
+                    rows = self.mod.extract_existing_timeline_rows("tokenspeed", "kimi", lang)
+                self.assertEqual(rows, {596: canonical})
+
+    def test_reuse_requires_both_cards_and_both_rows_to_confirm_merge(self):
+        en = "- Status/date: merged / 2026-01-01"
+        zh = "- 状态/时间: merged / 2026-01-01"
+        row = "| 2026-01-01 | [#1](https://github.com/x/y/pull/1) | merged | A |  |"
+        cases = (
+            (en, zh.replace("merged", "open"), row, row),
+            (en, zh, row.replace("merged", "closed"), row),
+            (en, zh, row, row.replace("merged", "open")),
+            (en, zh, row, row.replace(" | A |  |", " |")),
+        )
+        for cards_and_rows in cases:
+            with self.subTest(cards_and_rows=cards_and_rows):
+                inputs = [{1: value} for value in cards_and_rows]
+                self.assertEqual(self.mod.reusable_existing_numbers({1}, *inputs), set())
 
     def test_top_files_keep_supporting_runtime_when_trace_hits_a_test(self):
         bundle = self.mod.PRBundle(

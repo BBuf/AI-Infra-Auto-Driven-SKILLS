@@ -4,25 +4,32 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `tests/parser/engine/test_glm47_moe.py` | 无直接 PR 号提交 |
-| `tests/reasoning/test_glm4_moe_reasoning_parser.py` | 无直接 PR 号提交 |
+| `recipes/models/zai-org/GLM-4.6.yaml` | 未匹配到收录的 PR |
+| `recipes/models/zai-org/GLM-4.6V.yaml` | 未匹配到收录的 PR |
+| `recipes/models/zai-org/GLM-4.7.yaml` | 未匹配到收录的 PR |
+| `rust/src/chat/tests/grammar_replay/GLM-4.7-Flash.json` | 未匹配到收录的 PR |
+| `rust/src/chat/tests/grammar_replay/GLM-4.7-Flash.txt` | 未匹配到收录的 PR |
+| `rust/src/parser/src/tool/glm_xml/glm47_moe.rs` | 未匹配到收录的 PR |
+| `tests/parser/engine/test_glm47_moe.py` | [#64535](https://github.com/vllm-project/vllm/pull/64535), [#69637](https://github.com/vllm-project/vllm/pull/69637) |
+| `tests/reasoning/test_glm4_moe_reasoning_parser.py` | 未匹配到收录的 PR |
 | `tests/tool_parsers/test_glm47_moe_tool_parser.py` | [#37386](https://github.com/vllm-project/vllm/pull/37386) |
 | `tests/tool_parsers/test_glm4_moe_tool_parser.py` | [#37386](https://github.com/vllm-project/vllm/pull/37386) |
 | `vllm/model_executor/models/glm4_moe.py` | [#30876](https://github.com/vllm-project/vllm/pull/30876) |
 | `vllm/model_executor/models/glm4_moe_lite.py` | [#31386](https://github.com/vllm-project/vllm/pull/31386) |
 | `vllm/model_executor/models/glm4_moe_lite_mtp.py` | [#31386](https://github.com/vllm-project/vllm/pull/31386) |
 | `vllm/model_executor/models/glm4_moe_mtp.py` | [#27597](https://github.com/vllm-project/vllm/pull/27597), [#31386](https://github.com/vllm-project/vllm/pull/31386) |
-| `vllm/parser/glm47_moe.py` | 无直接 PR 号提交 |
-| `vllm/reasoning/glm47_moe_reasoning_parser.py` | 无直接 PR 号提交 |
+| `vllm/parser/glm47_moe.py` | [#64535](https://github.com/vllm-project/vllm/pull/64535), [#69637](https://github.com/vllm-project/vllm/pull/69637) |
+| `vllm/reasoning/glm47_moe_reasoning_parser.py` | 未匹配到收录的 PR |
 | `vllm/tool_parsers/glm47_moe_tool_parser.py` | [#30876](https://github.com/vllm-project/vllm/pull/30876), [#37386](https://github.com/vllm-project/vllm/pull/37386), [#56403](https://github.com/vllm-project/vllm/pull/56403) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 5
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 7
 - 原文档显式引用补充 PR 数: 20
-- 当前文档总 PR 数: 25
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 27
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -53,6 +60,8 @@
 | 2026-06-18 | [#45915](https://github.com/vllm-project/vllm/pull/45915) | merged | [Frontend] Add Streaming Parser Engine and new GLM4.7/GLM5.1/GLM5.2 Parser | `tests/tool_parsers/test_glm4_moe_tool_parser.py`, `vllm/tool_parsers/glm4_moe_tool_parser.py`, `tests/reasoning/test_glm4_moe_reasoning_parser.py` |
 | 2026-06-25 | [#46651](https://github.com/vllm-project/vllm/pull/46651) | merged | [Perf] Remove redundant clone for GLM, Deepseek etc | `vllm/model_executor/models/AXK1.py`, `vllm/model_executor/models/deepseek_v2.py`, `vllm/model_executor/models/glm4_moe_lite.py` |
 | 2026-10-02 | [#56403](https://github.com/vllm-project/vllm/pull/56403) | merged | [Frontend] Constrain non-strict GLM-4.7 tool calls with a shallow structural tag | `vllm/tool_parsers/glm47_moe_tool_parser.py` |
+| 2026-10-29 | [#64535](https://github.com/vllm-project/vllm/pull/64535) | merged | [Bugfix][Parser] Parse closed GLM-4.7 tool arguments once while streaming | `tests/parser/engine/test_glm47_moe.py`, `vllm/parser/glm47_moe.py` |
+| 2026-11-24 | [#69637](https://github.com/vllm-project/vllm/pull/69637) | merged | [Perf][Parser] Find GLM-4.7 tool-call arguments in linear time | `vllm/parser/glm47_moe.py`, `tests/parser/engine/test_glm47_moe.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1008,6 +1017,80 @@ diff -- vllm/tool_parsers/glm47_moe_tool_parser.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/tool_parsers/glm47_moe_tool_parser.py` modified +3/-0
 - 验证与风险: diff 自带测试面 `tests/tool_parsers/test_structural_tag_registry.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #64535 - [Bugfix][Parser] Parse closed GLM-4.7 tool arguments once while streaming
+
+- 链接: https://github.com/vllm-project/vllm/pull/64535
+- 状态/时间: merged / 2026-10-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/parser/engine/test_glm47_moe.py`, `vllm/parser/glm47_moe.py`；关联提交 `255431b5ed87`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+112/-8，可读 patch 181 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/parser/engine/test_glm47_moe.py` modified +61/-0 (61 lines); hunks: -18,6 +18,7; -140,6 +141,15 @@ def test_thinking_disabled(self, no_thinking_parser):; symbols: test_thinking_disabled, _pieces, counting_converter, test_repeated_closed_args_stream_non_streaming_arguments，涉及 `test_thinking_disabled, _pieces, counting_converter`；`vllm/parser/glm47_moe.py` modified +51/-8 (59 lines); hunks: -64,18 +64,47; -86,14 +115,20 @@ def _glm47_parse_args(; symbols: _ClosedArgs, __init__, _glm47_parse_args, _glm47_arg_converter，涉及 `_ClosedArgs, __init__, _glm47_parse_args`。
+- 代码 diff 细节:
+  - `tests/parser/engine/test_glm47_moe.py` modified +61/-0 (61 lines); hunks: -18,6 +18,7; -140,6 +141,15 @@ def test_thinking_disabled(self, no_thinking_parser):; symbols: test_thinking_disabled, _pieces, counting_converter, test_repeated_closed_args_stream_non_streaming_arguments
+  - `vllm/parser/glm47_moe.py` modified +51/-8 (59 lines); hunks: -64,18 +64,47; -86,14 +115,20 @@ def _glm47_parse_args(; symbols: _ClosedArgs, __init__, _glm47_parse_args, _glm47_arg_converter
+- 关键代码摘录:
+
+```diff
+diff -- tests/parser/engine/test_glm47_moe.py
+@@ -18,6 +18,7 @@
++from vllm.parser import glm47_moe
+@@ -140,6 +141,15 @@ def test_thinking_disabled(self, no_thinking_parser):
++# A model stuck in a loop repeats closed argument pairs inside one call.
++LOOP_HEAD = (
++    f"{THINK_END}{TOOL_CALL_START}Write\n"
++    "<arg_key>file_path</arg_key><arg_value>/repo/app.py</arg_value>\n"
+diff -- vllm/parser/glm47_moe.py
+@@ -64,18 +64,47 @@
++class _ClosedArgs:
++    """Closed key/value pairs of a raw argument text, reused by longer texts.
++    Raw arguments only grow while a call streams, so a parse of a text that
++    extends ``text`` resumes after its last closed value.
++    """
++    __slots__ = ("text", "params", "outside")
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/parser/engine/test_glm47_moe.py` modified +61/-0
+  - runtime: `vllm/parser/glm47_moe.py` modified +51/-8
+- 验证与风险: 选中的变更文件包含测试 `tests/parser/engine/test_glm47_moe.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #69637 - [Perf][Parser] Find GLM-4.7 tool-call arguments in linear time
+
+- 链接: https://github.com/vllm-project/vllm/pull/69637
+- 状态/时间: merged / 2026-11-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/parser/engine/test_glm47_moe.py`, `vllm/parser/glm47_moe.py`；关联提交 `212446ea87ba`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+56/-30，可读 patch 130 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/parser/glm47_moe.py` modified +48/-18 (66 lines); hunks: -14,6 +14,7; -52,16 +53,44; symbols: _find_arg, _closed_args, _ClosedArgs, _glm47_parse_args，涉及 `_find_arg, _closed_args, _ClosedArgs`；`tests/parser/engine/test_glm47_moe.py` modified +8/-12 (20 lines); hunks: -284,26 +284,22 @@ def test_repeated_closed_args_stream_non_streaming_arguments(; symbols: test_repeated_closed_args_stream_non_streaming_arguments, test_closed_pairs_are_parsed_once, CountingPattern, __getattr__，涉及 `test_repeated_closed_args_stream_non_streaming_arguments, test_closed_pairs_are_parsed_once, CountingPattern`。
+- 代码 diff 细节:
+  - `vllm/parser/glm47_moe.py` modified +48/-18 (66 lines); hunks: -14,6 +14,7; -52,16 +53,44; symbols: _find_arg, _closed_args, _ClosedArgs, _glm47_parse_args
+  - `tests/parser/engine/test_glm47_moe.py` modified +8/-12 (20 lines); hunks: -284,26 +284,22 @@ def test_repeated_closed_args_stream_non_streaming_arguments(; symbols: test_repeated_closed_args_stream_non_streaming_arguments, test_closed_pairs_are_parsed_once, CountingPattern, __getattr__
+- 关键代码摘录:
+
+```diff
+diff -- vllm/parser/glm47_moe.py
+@@ -14,6 +14,7 @@
++from collections.abc import Iterator
+@@ -52,16 +53,44 @@
+-_ARG_RE = re.compile(
+-    r"<arg_key>(?P<key>.*?)</arg_key>\s*"
+-    r"<arg_value>(?P<value>.*?)</arg_value>",
+-    re.DOTALL,
+diff -- tests/parser/engine/test_glm47_moe.py
+@@ -284,26 +284,22 @@ def test_repeated_closed_args_stream_non_streaming_arguments(
+-        arg_re = glm47_moe._ARG_RE
++        closed_args = glm47_moe._closed_args
+-        class CountingPattern:
+-            def __getattr__(self, name):
+-                return getattr(arg_re, name)
++        def counting_closed_args(*args):
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/parser/glm47_moe.py` modified +48/-18
+  - tests: `tests/parser/engine/test_glm47_moe.py` modified +8/-12
+- 验证与风险: 选中的变更文件包含测试 `tests/parser/engine/test_glm47_moe.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

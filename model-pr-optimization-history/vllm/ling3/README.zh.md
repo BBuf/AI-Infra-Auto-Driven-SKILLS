@@ -4,24 +4,30 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `tests/models/multimodal/processing/test_bailing_moe_v3_vl.py` | 无直接 PR 号提交 |
+| `recipes/models/inclusionAI/Ling-3.0-flash-VL.yaml` | 未匹配到收录的 PR |
+| `recipes/models/inclusionAI/Ling-3.0-flash.yaml` | 未匹配到收录的 PR |
+| `recipes/models/inclusionAI/Ling-3.0-tiny.yaml` | 未匹配到收录的 PR |
+| `recipes/models/inclusionAI/Ling-3.1-flash.yaml` | 未匹配到收录的 PR |
+| `tests/models/multimodal/generation/test_bailing_moe_v3_vl.py` | 未匹配到收录的 PR |
+| `tests/models/multimodal/processing/test_bailing_moe_v3_vl.py` | 未匹配到收录的 PR |
 | `tests/parser/engine/test_ling3.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
-| `tests/transformers_utils/test_bailing_moe_v3_vl_config.py` | 无直接 PR 号提交 |
-| `vllm/model_executor/models/bailing_moe_v3.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045), [#51265](https://github.com/vllm-project/vllm/pull/51265), [#53593](https://github.com/vllm-project/vllm/pull/53593) |
+| `tests/transformers_utils/test_bailing_moe_v3_vl_config.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/bailing_moe_v3.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045), [#51265](https://github.com/vllm-project/vllm/pull/51265), [#53593](https://github.com/vllm-project/vllm/pull/53593), [#61642](https://github.com/vllm-project/vllm/pull/61642), [#65088](https://github.com/vllm-project/vllm/pull/65088) |
 | `vllm/model_executor/models/bailing_moe_v3_mtp.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045), [#51265](https://github.com/vllm-project/vllm/pull/51265) |
-| `vllm/model_executor/models/bailing_moe_v3_vl.py` | 无直接 PR 号提交 |
+| `vllm/model_executor/models/bailing_moe_v3_vl.py` | 未匹配到收录的 PR |
 | `vllm/parser/ling3.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
 | `vllm/reasoning/ling3_reasoning_parser.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
 | `vllm/tool_parsers/ling3_tool_parser.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
-| `vllm/transformers_utils/configs/bailing_moe_v3_vl.py` | 无直接 PR 号提交 |
+| `vllm/transformers_utils/configs/bailing_moe_v3_vl.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 3
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 5
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 3
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 5
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -30,6 +36,8 @@
 | 2026-08-05 | [#51045](https://github.com/vllm-project/vllm/pull/51045) | merged | [Model][Frontend] Add Ling 3.0 Flash BF16, MTP, and parser support | `vllm/model_executor/models/bailing_moe_v3.py`, `vllm/model_executor/models/bailing_moe_v3_mtp.py`, `vllm/tool_parsers/ling3_tool_parser.py` |
 | 2026-08-10 | [#51265](https://github.com/vllm-project/vllm/pull/51265) | merged | `[Model][Quantization] Add Ling-3.0-flash-fp8 support` | `vllm/model_executor/models/bailing_moe_v3.py`, `vllm/model_executor/models/bailing_moe_v3_mtp.py` |
 | 2026-08-25 | [#53593](https://github.com/vllm-project/vllm/pull/53593) | merged | [Bugfix] BailingMoeV3 KDA: skip absent metadata during CUDA graph profiling | `vllm/model_executor/models/bailing_moe_v3.py` |
+| 2026-10-14 | [#61642](https://github.com/vllm-project/vllm/pull/61642) | merged | [Bugfix] Fix TP loading of small block-FP8 MLA gates in BailingMoeV3 | `vllm/model_executor/models/bailing_moe_v3.py` |
+| 2026-11-05 | [#65088](https://github.com/vllm-project/vllm/pull/65088) | merged | [Bugfix][Model] Fix Ling3 SwiGLU clamping | `vllm/model_executor/models/bailing_moe_v3.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -135,6 +143,58 @@ diff -- vllm/model_executor/models/bailing_moe_v3.py
 
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/bailing_moe_v3.py` modified +4/-1
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/bailing_moe_v3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #61642 - [Bugfix] Fix TP loading of small block-FP8 MLA gates in BailingMoeV3
+
+- 链接: https://github.com/vllm-project/vllm/pull/61642
+- 状态/时间: merged / 2026-10-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/bailing_moe_v3.py`；关联提交 `3895a8babee2`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+27/-3，可读 patch 51 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/bailing_moe_v3.py` modified +27/-3 (30 lines); hunks: -538,13 +538,34 @@ def __init__(; -593,9 +614,12 @@ def __init__(; symbols: __init__, forward，涉及 `__init__, forward`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/bailing_moe_v3.py` modified +27/-3 (30 lines); hunks: -538,13 +538,34 @@ def __init__(; -593,9 +614,12 @@ def __init__(; symbols: __init__, forward
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/bailing_moe_v3.py
+@@ -538,13 +538,34 @@ def __init__(
++        block_size = (
++            quant_config.weight_block_size
++            if _is_block_fp8_config(quant_config)
++            else None
++        )
++        self.replicate_g_proj = (
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/bailing_moe_v3.py` modified +27/-3
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/bailing_moe_v3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #65088 - [Bugfix][Model] Fix Ling3 SwiGLU clamping
+
+- 链接: https://github.com/vllm-project/vllm/pull/65088
+- 状态/时间: merged / 2026-11-05
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/bailing_moe_v3.py`；关联提交 `1ab4476ac9d1`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+6/-3，可读 patch 30 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/bailing_moe_v3.py` modified +3/-1 (4 lines); hunks: -1203,7 +1203,9 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/bailing_moe_v3.py` modified +3/-1 (4 lines); hunks: -1203,7 +1203,9 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/bailing_moe_v3.py
+@@ -1203,7 +1203,9 @@ def __init__(
+-            activation="silu",
++            activation=(
++                "swiglustep" if self.expert_swiglu_limit is not None else "silu"
++            ),
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/bailing_moe_v3.py` modified +3/-1
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/bailing_moe_v3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论

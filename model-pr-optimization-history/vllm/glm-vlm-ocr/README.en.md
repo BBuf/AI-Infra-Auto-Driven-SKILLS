@@ -4,20 +4,22 @@
 
 | File | Git-traced PRs |
 | --- | --- |
+| `recipes/models/zai-org/GLM-OCR.yaml` | no retained PR matched this path |
 | `tests/models/multimodal/processing/test_glm4_1v.py` | [#48729](https://github.com/vllm-project/vllm/pull/48729) |
-| `vllm/model_executor/models/glm4_1v.py` | [#21678](https://github.com/vllm-project/vllm/pull/21678), [#22751](https://github.com/vllm-project/vllm/pull/22751), [#33005](https://github.com/vllm-project/vllm/pull/33005), [#34483](https://github.com/vllm-project/vllm/pull/34483), [#37962](https://github.com/vllm-project/vllm/pull/37962), [#47155](https://github.com/vllm-project/vllm/pull/47155), [#48729](https://github.com/vllm-project/vllm/pull/48729), [#55389](https://github.com/vllm-project/vllm/pull/55389) |
-| `vllm/model_executor/models/glm4v.py` | no direct PR-number commit |
-| `vllm/model_executor/models/glm_ocr.py` | [#33005](https://github.com/vllm-project/vllm/pull/33005), [#33350](https://github.com/vllm-project/vllm/pull/33350), [#37962](https://github.com/vllm-project/vllm/pull/37962), [#55389](https://github.com/vllm-project/vllm/pull/55389) |
-| `vllm/model_executor/models/glm_ocr_mtp.py` | [#33005](https://github.com/vllm-project/vllm/pull/33005), [#56447](https://github.com/vllm-project/vllm/pull/56447) |
-| `vllm/transformers_utils/processors/glm4v.py` | no direct PR-number commit |
+| `vllm/model_executor/models/glm4_1v.py` | [#21678](https://github.com/vllm-project/vllm/pull/21678), [#22751](https://github.com/vllm-project/vllm/pull/22751), [#33005](https://github.com/vllm-project/vllm/pull/33005), [#34483](https://github.com/vllm-project/vllm/pull/34483), [#37962](https://github.com/vllm-project/vllm/pull/37962), [#47155](https://github.com/vllm-project/vllm/pull/47155), [#48729](https://github.com/vllm-project/vllm/pull/48729), [#55389](https://github.com/vllm-project/vllm/pull/55389), [#65778](https://github.com/vllm-project/vllm/pull/65778) |
+| `vllm/model_executor/models/glm4v.py` | no retained PR matched this path |
+| `vllm/model_executor/models/glm_ocr.py` | [#33005](https://github.com/vllm-project/vllm/pull/33005), [#33350](https://github.com/vllm-project/vllm/pull/33350), [#37962](https://github.com/vllm-project/vllm/pull/37962), [#55389](https://github.com/vllm-project/vllm/pull/55389), [#65778](https://github.com/vllm-project/vllm/pull/65778) |
+| `vllm/model_executor/models/glm_ocr_mtp.py` | [#33005](https://github.com/vllm-project/vllm/pull/33005), [#56447](https://github.com/vllm-project/vllm/pull/56447), [#62234](https://github.com/vllm-project/vllm/pull/62234) |
+| `vllm/transformers_utils/processors/glm4v.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 10
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 12
 - Extra PRs preserved from existing docs: 10
-- Total PRs in this document: 20
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 22
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -43,6 +45,8 @@
 | 2026-07-17 | [#48729](https://github.com/vllm-project/vllm/pull/48729) | merged | [Bugfix][GLM4V] Fix video dummy profiling and memory usage | `vllm/model_executor/models/glm4_1v.py`, `tests/models/multimodal/processing/test_glm4_1v.py` |
 | 2026-09-11 | [#56447](https://github.com/vllm-project/vllm/pull/56447) | merged | [Bugfix] Fix GLM-OCR MTP position masking during CUDA graph capture | `vllm/model_executor/models/glm_ocr_mtp.py` |
 | 2026-09-30 | [#55389](https://github.com/vllm-project/vllm/pull/55389) | merged | [Model] Extend device-side mm normalization to GLM4V/GLM5Next | `vllm/model_executor/models/glm4_1v.py`, `vllm/model_executor/models/glm_ocr.py` |
+| 2026-11-04 | [#62234](https://github.com/vllm-project/vllm/pull/62234) | merged | [Bugfix][Spec Decode] Align speculator hidden norm in GLM-4.5/4.6 MoE and GLM-OCR MTP with GLM5Next to recycle post-final-hidden. | `vllm/model_executor/models/glm_ocr_mtp.py` |
+| 2026-11-06 | [#65778](https://github.com/vllm-project/vllm/pull/65778) | merged | [Bugfix][Multimodal] Fix FlashInfer ViT attention for GLM-4.1V, GLM-OCR and GLM-5.3-Flash | `vllm/model_executor/models/glm_ocr.py`, `vllm/model_executor/models/glm4_1v.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -751,6 +755,69 @@ diff -- vllm/model_executor/models/glm_ocr.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/glm4_1v.py` modified +16/-7; `vllm/model_executor/models/glm_ocr.py` modified +12/-2
 - Risk and verification: The diff ships test coverage in `tests/models/multimodal/generation_ppl_test/test_glm.py`, `tests/models/multimodal/processing/test_glm5next.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #62234 - [Bugfix][Spec Decode] Align speculator hidden norm in GLM-4.5/4.6 MoE and GLM-OCR MTP with GLM5Next to recycle post-final-hidden.
+
+- Link: https://github.com/vllm-project/vllm/pull/62234
+- Status/date: merged / 2026-11-04
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/glm_ocr_mtp.py`; associated commits `62966a7e00c4`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 9 files, +166/-14, 282 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/glm_ocr_mtp.py` modified +6/-2 (8 lines); hunks: -99,8 +99,12 @@ def forward(; symbols: forward, GlmOcrMultiTokenPredictor, touching `forward, GlmOcrMultiTokenPredictor`.
+- Code diff details:
+  - `vllm/model_executor/models/glm_ocr_mtp.py` modified +6/-2 (8 lines); hunks: -99,8 +99,12 @@ def forward(; symbols: forward, GlmOcrMultiTokenPredictor
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/glm_ocr_mtp.py
+@@ -99,8 +99,12 @@ def forward(
+-        hidden_states = residual + hidden_states
+-        return hidden_states
++        # Apply the final norm once (fused add+norm) and recycle the
++        # post-final-norm hidden into the next draft step; compute_logits uses
++        # it directly. Matches the GLM MTP recycle contract from #47448 and
++        # vllm/models/glm5next/common/mtp.py.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/glm_ocr_mtp.py` modified +6/-2
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/glm_ocr_mtp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #65778 - [Bugfix][Multimodal] Fix FlashInfer ViT attention for GLM-4.1V, GLM-OCR and GLM-5.3-Flash
+
+- Link: https://github.com/vllm-project/vllm/pull/65778
+- Status/date: merged / 2026-11-06
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/glm4_1v.py`, `vllm/model_executor/models/glm_ocr.py`; associated commits `4bfcd5d65fa8`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +60/-8, 215 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/glm_ocr.py` modified +29/-5 (34 lines); hunks: -72,6 +72,7; -170,6 +171,7 @@ def forward(; symbols: forward, touching `forward`; `vllm/model_executor/models/glm4_1v.py` modified +8/-1 (9 lines); hunks: -353,14 +353,17 @@ def forward(; -377,6 +380,7 @@ def forward(; symbols: forward, touching `forward`.
+- Code diff details:
+  - `vllm/model_executor/models/glm_ocr.py` modified +29/-5 (34 lines); hunks: -72,6 +72,7; -170,6 +171,7 @@ def forward(; symbols: forward
+  - `vllm/model_executor/models/glm4_1v.py` modified +8/-1 (9 lines); hunks: -353,14 +353,17 @@ def forward(; -377,6 +380,7 @@ def forward(; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/glm_ocr.py
+@@ -72,6 +72,7 @@
++from vllm.v1.attention.backends.registry import AttentionBackendEnum
+@@ -170,6 +171,7 @@ def forward(
++        sequence_lengths: torch.Tensor | None = None,  # Only used for FlashInfer
+@@ -182,7 +184,9 @@ def forward(
+-        q, k, v = (rearrange(x, "s b ... -> b s ...").contiguous() for x in (q, k, v))
++        q, k = (rearrange(x, "s b ... -> b s ...").contiguous() for x in (q, k))
+diff -- vllm/model_executor/models/glm4_1v.py
+@@ -353,14 +353,17 @@ def forward(
++        sequence_lengths: torch.Tensor | None = None,  # Only used for FlashInfer
+-        q, k, v = (rearrange(x, "s b ... -> b s ...").contiguous() for x in (q, k, v))
++        q, k = (rearrange(x, "s b ... -> b s ...").contiguous() for x in (q, k))
++        # Keep v a view into qkv, as FlashInfer's cu_seqlens expect.
++        v = rearrange(v, "s b ... -> b s ...")
+@@ -377,6 +380,7 @@ def forward(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/glm_ocr.py` modified +29/-5; `vllm/model_executor/models/glm4_1v.py` modified +8/-1
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/glm_ocr.py`, `vllm/model_executor/models/glm4_1v.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

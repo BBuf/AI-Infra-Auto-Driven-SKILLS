@@ -47,10 +47,10 @@ Previous releases: [v0.1.5](release-notes/v0.1.5.md), [v0.1.0](release-notes/v0.
 
 [`model-pr-optimization-history/`](model-pr-optimization-history/) is one
 queryable knowledge base (installed as `model-pr-history-knowledge`) with
-118 bilingual dossiers: SGLang 45, vLLM
-44, TensorRT-LLM 15, TokenSpeed 14.
-Each lists a model family's implementation files, every PR that changed them,
-and per-PR evidence cards. New generated entries are explicitly marked as
+165 bilingual dossiers across [SGLang](model-pr-optimization-history/sglang/) (60),
+[vLLM](model-pr-optimization-history/vllm/) (62), [TensorRT-LLM](model-pr-optimization-history/tensorrt_llm/) (24)
+and [TokenSpeed](model-pr-optimization-history/tokenspeed/) (19). Each timeline names its checked commit,
+matched implementation paths and PRs. New generated entries are explicitly marked as
 source inventories pending manual diff review. Read it before
 patching a model path or calling an optimization new.
 

@@ -4,36 +4,62 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/GLM/GLM-5.1.mdx` | no direct PR-number commit |
-| `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` | [#31554](https://github.com/sgl-project/sglang/pull/31554), [#34379](https://github.com/sgl-project/sglang/pull/34379), [#35368](https://github.com/sgl-project/sglang/pull/35368), [#36440](https://github.com/sgl-project/sglang/pull/36440), [#39106](https://github.com/sgl-project/sglang/pull/39106), [#39230](https://github.com/sgl-project/sglang/pull/39230), [#39406](https://github.com/sgl-project/sglang/pull/39406), [#40148](https://github.com/sgl-project/sglang/pull/40148), [#40570](https://github.com/sgl-project/sglang/pull/40570), [#41597](https://github.com/sgl-project/sglang/pull/41597), [#42278](https://github.com/sgl-project/sglang/pull/42278) |
-| `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` | [#36440](https://github.com/sgl-project/sglang/pull/36440), [#36519](https://github.com/sgl-project/sglang/pull/36519), [#36544](https://github.com/sgl-project/sglang/pull/36544), [#36608](https://github.com/sgl-project/sglang/pull/36608), [#36660](https://github.com/sgl-project/sglang/pull/36660), [#36719](https://github.com/sgl-project/sglang/pull/36719), [#36740](https://github.com/sgl-project/sglang/pull/36740), [#37109](https://github.com/sgl-project/sglang/pull/37109), [#37380](https://github.com/sgl-project/sglang/pull/37380), [#38522](https://github.com/sgl-project/sglang/pull/38522), [#39213](https://github.com/sgl-project/sglang/pull/39213), [#39273](https://github.com/sgl-project/sglang/pull/39273), ... (15 total) |
-| `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` | [#36827](https://github.com/sgl-project/sglang/pull/36827), [#37392](https://github.com/sgl-project/sglang/pull/37392), [#40497](https://github.com/sgl-project/sglang/pull/40497) |
-| `docs/cookbook/autoregressive/GLM/GLM-5.mdx` | no direct PR-number commit |
-| `docs/src/snippets/autoregressive/glm-5-deployment.jsx` | no direct PR-number commit |
-| `docs/src/snippets/autoregressive/glm-51-deployment.jsx` | no direct PR-number commit |
+| `docs/cookbook/autoregressive/GLM/GLM-5.1.mdx` | [#45655](https://github.com/sgl-project/sglang/pull/45655) |
+| `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` | [#31554](https://github.com/sgl-project/sglang/pull/31554), [#34379](https://github.com/sgl-project/sglang/pull/34379), [#35368](https://github.com/sgl-project/sglang/pull/35368), [#36440](https://github.com/sgl-project/sglang/pull/36440), [#39106](https://github.com/sgl-project/sglang/pull/39106), [#39230](https://github.com/sgl-project/sglang/pull/39230), [#39406](https://github.com/sgl-project/sglang/pull/39406), [#40148](https://github.com/sgl-project/sglang/pull/40148), [#40570](https://github.com/sgl-project/sglang/pull/40570), [#41597](https://github.com/sgl-project/sglang/pull/41597), [#42167](https://github.com/sgl-project/sglang/pull/42167), [#42278](https://github.com/sgl-project/sglang/pull/42278), ... (20 total) |
+| `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` | [#36440](https://github.com/sgl-project/sglang/pull/36440), [#36519](https://github.com/sgl-project/sglang/pull/36519), [#36544](https://github.com/sgl-project/sglang/pull/36544), [#36608](https://github.com/sgl-project/sglang/pull/36608), [#36660](https://github.com/sgl-project/sglang/pull/36660), [#36719](https://github.com/sgl-project/sglang/pull/36719), [#36740](https://github.com/sgl-project/sglang/pull/36740), [#37109](https://github.com/sgl-project/sglang/pull/37109), [#37380](https://github.com/sgl-project/sglang/pull/37380), [#38522](https://github.com/sgl-project/sglang/pull/38522), [#39213](https://github.com/sgl-project/sglang/pull/39213), [#39273](https://github.com/sgl-project/sglang/pull/39273), ... (24 total) |
+| `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` | [#36827](https://github.com/sgl-project/sglang/pull/36827), [#37392](https://github.com/sgl-project/sglang/pull/37392), [#40497](https://github.com/sgl-project/sglang/pull/40497), [#45513](https://github.com/sgl-project/sglang/pull/45513), [#46662](https://github.com/sgl-project/sglang/pull/46662), [#46825](https://github.com/sgl-project/sglang/pull/46825), [#50678](https://github.com/sgl-project/sglang/pull/50678), [#53486](https://github.com/sgl-project/sglang/pull/53486), [#54225](https://github.com/sgl-project/sglang/pull/54225), [#54483](https://github.com/sgl-project/sglang/pull/54483) |
+| `docs/cookbook/autoregressive/GLM/GLM-5.mdx` | no retained PR matched this path |
+| `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` | [#42726](https://github.com/sgl-project/sglang/pull/42726), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#43799](https://github.com/sgl-project/sglang/pull/43799), [#43983](https://github.com/sgl-project/sglang/pull/43983), [#44065](https://github.com/sgl-project/sglang/pull/44065), [#45513](https://github.com/sgl-project/sglang/pull/45513), [#55065](https://github.com/sgl-project/sglang/pull/55065), [#55336](https://github.com/sgl-project/sglang/pull/55336) |
+| `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx` | [#55065](https://github.com/sgl-project/sglang/pull/55065), [#55336](https://github.com/sgl-project/sglang/pull/55336) |
+| `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` | [#45513](https://github.com/sgl-project/sglang/pull/45513), [#55065](https://github.com/sgl-project/sglang/pull/55065), [#55336](https://github.com/sgl-project/sglang/pull/55336) |
+| `docs/src/snippets/autoregressive/glm-5-deployment.jsx` | no retained PR matched this path |
+| `docs/src/snippets/autoregressive/glm-51-deployment.jsx` | no retained PR matched this path |
+| `docs/src/snippets/configs/zai-org/glm-5.1-ascend.jsx` | [#45655](https://github.com/sgl-project/sglang/pull/45655) |
 | `docs/src/snippets/configs/zai-org/glm-5.2-benchmarks.jsx` | [#31554](https://github.com/sgl-project/sglang/pull/31554) |
-| `docs/src/snippets/configs/zai-org/glm-5.2.jsx` | [#33935](https://github.com/sgl-project/sglang/pull/33935), [#34379](https://github.com/sgl-project/sglang/pull/34379), [#39106](https://github.com/sgl-project/sglang/pull/39106), [#39230](https://github.com/sgl-project/sglang/pull/39230), [#39406](https://github.com/sgl-project/sglang/pull/39406), [#40148](https://github.com/sgl-project/sglang/pull/40148), [#40570](https://github.com/sgl-project/sglang/pull/40570), [#41109](https://github.com/sgl-project/sglang/pull/41109), [#42109](https://github.com/sgl-project/sglang/pull/42109) |
+| `docs/src/snippets/configs/zai-org/glm-5.2.jsx` | [#33935](https://github.com/sgl-project/sglang/pull/33935), [#34379](https://github.com/sgl-project/sglang/pull/34379), [#39106](https://github.com/sgl-project/sglang/pull/39106), [#39230](https://github.com/sgl-project/sglang/pull/39230), [#39406](https://github.com/sgl-project/sglang/pull/39406), [#40148](https://github.com/sgl-project/sglang/pull/40148), [#40570](https://github.com/sgl-project/sglang/pull/40570), [#41109](https://github.com/sgl-project/sglang/pull/41109), [#42109](https://github.com/sgl-project/sglang/pull/42109), [#42167](https://github.com/sgl-project/sglang/pull/42167), [#42613](https://github.com/sgl-project/sglang/pull/42613), [#45642](https://github.com/sgl-project/sglang/pull/45642), ... (13 total) |
 | `docs/src/snippets/configs/zai-org/glm-5.3-benchmarks.jsx` | [#36827](https://github.com/sgl-project/sglang/pull/36827) |
-| `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` | [#36440](https://github.com/sgl-project/sglang/pull/36440), [#36513](https://github.com/sgl-project/sglang/pull/36513), [#36519](https://github.com/sgl-project/sglang/pull/36519), [#36544](https://github.com/sgl-project/sglang/pull/36544), [#36608](https://github.com/sgl-project/sglang/pull/36608), [#36660](https://github.com/sgl-project/sglang/pull/36660), [#37109](https://github.com/sgl-project/sglang/pull/37109), [#37380](https://github.com/sgl-project/sglang/pull/37380), [#37412](https://github.com/sgl-project/sglang/pull/37412), [#37576](https://github.com/sgl-project/sglang/pull/37576), [#39213](https://github.com/sgl-project/sglang/pull/39213), [#40036](https://github.com/sgl-project/sglang/pull/40036), ... (13 total) |
-| `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` | [#36440](https://github.com/sgl-project/sglang/pull/36440), [#36513](https://github.com/sgl-project/sglang/pull/36513), [#36519](https://github.com/sgl-project/sglang/pull/36519), [#36544](https://github.com/sgl-project/sglang/pull/36544), [#36608](https://github.com/sgl-project/sglang/pull/36608), [#36660](https://github.com/sgl-project/sglang/pull/36660), [#36740](https://github.com/sgl-project/sglang/pull/36740), [#37109](https://github.com/sgl-project/sglang/pull/37109), [#37380](https://github.com/sgl-project/sglang/pull/37380), [#37412](https://github.com/sgl-project/sglang/pull/37412), [#37576](https://github.com/sgl-project/sglang/pull/37576), [#38522](https://github.com/sgl-project/sglang/pull/38522), ... (17 total) |
-| `docs/src/snippets/configs/zai-org/glm-5.3.jsx` | [#36827](https://github.com/sgl-project/sglang/pull/36827), [#36950](https://github.com/sgl-project/sglang/pull/36950), [#37392](https://github.com/sgl-project/sglang/pull/37392), [#40497](https://github.com/sgl-project/sglang/pull/40497) |
-| `python/sglang/srt/configs/glm5_next.py` | [#36507](https://github.com/sgl-project/sglang/pull/36507) |
-| `python/sglang/srt/models/glm5_next.py` | [#36507](https://github.com/sgl-project/sglang/pull/36507), [#38546](https://github.com/sgl-project/sglang/pull/38546), [#38621](https://github.com/sgl-project/sglang/pull/38621), [#39200](https://github.com/sgl-project/sglang/pull/39200), [#39273](https://github.com/sgl-project/sglang/pull/39273), [#39688](https://github.com/sgl-project/sglang/pull/39688), [#39720](https://github.com/sgl-project/sglang/pull/39720), [#40466](https://github.com/sgl-project/sglang/pull/40466), [#41161](https://github.com/sgl-project/sglang/pull/41161), [#41198](https://github.com/sgl-project/sglang/pull/41198), [#41870](https://github.com/sgl-project/sglang/pull/41870) |
-| `python/sglang/srt/models/glm5_next_nextn.py` | [#36507](https://github.com/sgl-project/sglang/pull/36507), [#39779](https://github.com/sgl-project/sglang/pull/39779) |
-| `scripts/ci/slurm/recipes/mi355x-fp4/glm52/1k1k/1p1d-dp8ep8-mtp.yaml` | [#32120](https://github.com/sgl-project/sglang/pull/32120) |
-| `scripts/ci/slurm/recipes/mi355x-fp4/glm52/1k1k/1p1d-dp8ep8.yaml` | [#32120](https://github.com/sgl-project/sglang/pull/32120) |
-| `scripts/ci/slurm/recipes/mi355x-fp4/glm52/1k1k/1p1d-mtp.yaml` | [#32120](https://github.com/sgl-project/sglang/pull/32120), [#41135](https://github.com/sgl-project/sglang/pull/41135) |
-| `scripts/ci/slurm/recipes/mi355x-fp4/glm52/1k1k/1p1d.yaml` | [#32120](https://github.com/sgl-project/sglang/pull/32120) |
-| `scripts/ci/slurm/recipes/mi355x-fp4/glm52/1k1k/2p1d-ep16-mtp.yaml` | [#34476](https://github.com/sgl-project/sglang/pull/34476) |
-| `scripts/ci/slurm/recipes/mi355x-fp4/glm52/1k1k/2p1d-ep16.yaml` | [#34476](https://github.com/sgl-project/sglang/pull/34476) |
+| `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` | [#36440](https://github.com/sgl-project/sglang/pull/36440), [#36513](https://github.com/sgl-project/sglang/pull/36513), [#36519](https://github.com/sgl-project/sglang/pull/36519), [#36544](https://github.com/sgl-project/sglang/pull/36544), [#36608](https://github.com/sgl-project/sglang/pull/36608), [#36660](https://github.com/sgl-project/sglang/pull/36660), [#37109](https://github.com/sgl-project/sglang/pull/37109), [#37380](https://github.com/sgl-project/sglang/pull/37380), [#37412](https://github.com/sgl-project/sglang/pull/37412), [#37576](https://github.com/sgl-project/sglang/pull/37576), [#39213](https://github.com/sgl-project/sglang/pull/39213), [#40036](https://github.com/sgl-project/sglang/pull/40036), ... (15 total) |
+| `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` | [#36440](https://github.com/sgl-project/sglang/pull/36440), [#36513](https://github.com/sgl-project/sglang/pull/36513), [#36519](https://github.com/sgl-project/sglang/pull/36519), [#36544](https://github.com/sgl-project/sglang/pull/36544), [#36608](https://github.com/sgl-project/sglang/pull/36608), [#36660](https://github.com/sgl-project/sglang/pull/36660), [#36740](https://github.com/sgl-project/sglang/pull/36740), [#37109](https://github.com/sgl-project/sglang/pull/37109), [#37380](https://github.com/sgl-project/sglang/pull/37380), [#37412](https://github.com/sgl-project/sglang/pull/37412), [#37576](https://github.com/sgl-project/sglang/pull/37576), [#38522](https://github.com/sgl-project/sglang/pull/38522), ... (22 total) |
+| `docs/src/snippets/configs/zai-org/glm-5.3.jsx` | [#36827](https://github.com/sgl-project/sglang/pull/36827), [#36950](https://github.com/sgl-project/sglang/pull/36950), [#37392](https://github.com/sgl-project/sglang/pull/37392), [#40497](https://github.com/sgl-project/sglang/pull/40497), [#46662](https://github.com/sgl-project/sglang/pull/46662) |
+| `python/sglang/cli/_commands/OneNexus--GLM-5.3-Flash-MXFP4.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/RadixArk--GLM-5.3-Flash-NVFP4.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/RadixArk--GLM-5.3-NVFP4.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/amd--GLM-5.2-MXFP4.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/nvidia--GLM-5.2-NVFP4.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/nvidia--GLM-5.3-Flash-NVFP4.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/zai-org--GLM-5.2-FP8.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/zai-org--GLM-5.2.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/zai-org--GLM-5.3-BF16.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/zai-org--GLM-5.3-Flash.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/zai-org--GLM-5.3.json` | no retained PR matched this path |
+| `python/sglang/kernels/ops/gemm/dsv3_fused_a_gemm.py` | [#45862](https://github.com/sgl-project/sglang/pull/45862) |
+| `python/sglang/srt/arg_groups/glm5_next_hook.py` | [#42905](https://github.com/sgl-project/sglang/pull/42905) |
+| `python/sglang/srt/arg_groups/model_overrides/glm5_next.py` | [#50018](https://github.com/sgl-project/sglang/pull/50018) |
+| `python/sglang/srt/configs/glm5_next.py` | [#36507](https://github.com/sgl-project/sglang/pull/36507), [#42044](https://github.com/sgl-project/sglang/pull/42044), [#44093](https://github.com/sgl-project/sglang/pull/44093), [#44098](https://github.com/sgl-project/sglang/pull/44098) |
+| `python/sglang/srt/hardware_backend/npu/modules/glm5_next_processor.py` | [#43305](https://github.com/sgl-project/sglang/pull/43305) |
+| `python/sglang/srt/hf_transformers/common.py` | [#53518](https://github.com/sgl-project/sglang/pull/53518) |
+| `python/sglang/srt/models/glm5_next.py` | [#36507](https://github.com/sgl-project/sglang/pull/36507), [#38546](https://github.com/sgl-project/sglang/pull/38546), [#38621](https://github.com/sgl-project/sglang/pull/38621), [#39200](https://github.com/sgl-project/sglang/pull/39200), [#39273](https://github.com/sgl-project/sglang/pull/39273), [#39688](https://github.com/sgl-project/sglang/pull/39688), [#39720](https://github.com/sgl-project/sglang/pull/39720), [#40466](https://github.com/sgl-project/sglang/pull/40466), [#41161](https://github.com/sgl-project/sglang/pull/41161), [#41198](https://github.com/sgl-project/sglang/pull/41198), [#41870](https://github.com/sgl-project/sglang/pull/41870), [#42044](https://github.com/sgl-project/sglang/pull/42044), ... (19 total) |
+| `python/sglang/srt/models/glm5_next_nextn.py` | [#36507](https://github.com/sgl-project/sglang/pull/36507), [#39779](https://github.com/sgl-project/sglang/pull/39779), [#42044](https://github.com/sgl-project/sglang/pull/42044), [#43305](https://github.com/sgl-project/sglang/pull/43305) |
+| `python/sglang/srt/parser/glm53_chat_template.py` | [#45154](https://github.com/sgl-project/sglang/pull/45154) |
+| `python/sglang/test/glm53_flash_common.py` | [#44892](https://github.com/sgl-project/sglang/pull/44892) |
+| `rust/sglang-processor/src/render/models/glm53.rs` | [#43625](https://github.com/sgl-project/sglang/pull/43625) |
+| `rust/sglang-processor/tests/fixtures/openai_parity/glm-5.3.json` | [#43625](https://github.com/sgl-project/sglang/pull/43625) |
+| `rust/sglang-processor/tests/fixtures/parity/glm-5.3-flash.json` | [#43625](https://github.com/sgl-project/sglang/pull/43625) |
+| `rust/sglang-processor/tests/fixtures/parity/glm-5.3.json` | [#43625](https://github.com/sgl-project/sglang/pull/43625) |
+| `scripts/ci/slurm/recipes/mi355x-fp4/glm51/1k1k/1p1d-dp8ep8-mtp.yaml` | no retained PR matched this path |
+| `scripts/ci/slurm/recipes/mi355x-fp4/glm51/1k1k/1p1d-dp8ep8.yaml` | no retained PR matched this path |
+| `scripts/ci/slurm/recipes/mi355x-fp4/glm51/1k1k/1p1d-mtp.yaml` | no retained PR matched this path |
+| `scripts/ci/slurm/recipes/mi355x-fp4/glm51/1k1k/1p1d.yaml` | no retained PR matched this path |
+| `scripts/ci/slurm/recipes/mi355x-fp4/glm51/1k1k/2p1d-ep16-mtp.yaml` | no retained PR matched this path |
+| `scripts/ci/slurm/recipes/mi355x-fp4/glm51/1k1k/2p1d-ep16.yaml` | no retained PR matched this path |
+| `test/manual/parser/test_glm53_checkpoint_template.py` | no retained PR matched this path |
 | `test/registered/amd/accuracy/mi30x/test_glm51_eval_amd.py` | [#22336](https://github.com/sgl-project/sglang/pull/22336) |
-| `test/registered/amd/accuracy/mi30x/test_glm51_hisparse_eval_mi30x.py` | no direct PR-number commit |
+| `test/registered/amd/accuracy/mi30x/test_glm51_hisparse_eval_mi30x.py` | no retained PR matched this path |
 | `test/registered/amd/accuracy/mi30x/test_glm53_eval_mi30x.py` | [#41602](https://github.com/sgl-project/sglang/pull/41602) |
 | `test/registered/amd/accuracy/mi30x/test_glm5_eval_amd.py` | [#18911](https://github.com/sgl-project/sglang/pull/18911), [#21710](https://github.com/sgl-project/sglang/pull/21710) |
 | `test/registered/amd/accuracy/mi35x/test_glm51_eval_mi35x.py` | [#22336](https://github.com/sgl-project/sglang/pull/22336) |
-| `test/registered/amd/accuracy/mi35x/test_glm51_hisparse_eval_mi35x.py` | no direct PR-number commit |
+| `test/registered/amd/accuracy/mi35x/test_glm51_hisparse_eval_mi35x.py` | no retained PR matched this path |
 | `test/registered/amd/accuracy/mi35x/test_glm51_mxfp4_tp2_gsm8k_mi35x.py` | [#26396](https://github.com/sgl-project/sglang/pull/26396) |
-| `test/registered/amd/accuracy/mi35x/test_glm52_fp8_eval_mi35x.py` | [#32570](https://github.com/sgl-project/sglang/pull/32570) |
 | `test/registered/amd/accuracy/mi35x/test_glm53_eval_mi35x.py` | [#41602](https://github.com/sgl-project/sglang/pull/41602) |
 | `test/registered/amd/accuracy/mi35x/test_glm53_flash_eval_mi35x.py` | [#36903](https://github.com/sgl-project/sglang/pull/36903) |
 | `test/registered/amd/accuracy/mi35x/test_glm5_eval_mi35x.py` | [#18911](https://github.com/sgl-project/sglang/pull/18911), [#21710](https://github.com/sgl-project/sglang/pull/21710) |
@@ -41,40 +67,33 @@
 | `test/registered/amd/perf/mi30x/test_glm51_perf_amd.py` | [#22336](https://github.com/sgl-project/sglang/pull/22336) |
 | `test/registered/amd/perf/mi30x/test_glm5_perf_amd.py` | [#21710](https://github.com/sgl-project/sglang/pull/21710) |
 | `test/registered/amd/perf/mi35x/test_glm51_perf_mi35x.py` | [#22336](https://github.com/sgl-project/sglang/pull/22336) |
-| `test/registered/amd/perf/mi35x/test_glm52_fp8_perf_mi35x.py` | [#32570](https://github.com/sgl-project/sglang/pull/32570) |
+| `test/registered/amd/perf/mi35x/test_glm52_mxfp4_agentx_mi35x.py` | [#49614](https://github.com/sgl-project/sglang/pull/49614) |
 | `test/registered/amd/perf/mi35x/test_glm5_mxfp4_perf_mi35x.py` | [#21773](https://github.com/sgl-project/sglang/pull/21773) |
 | `test/registered/amd/perf/mi35x/test_glm5_perf_mi35x.py` | [#21710](https://github.com/sgl-project/sglang/pull/21710) |
-| `test/registered/e2e/models/test_dsa_glm52_dp_mtp.py` | no direct PR-number commit |
-| `test/registered/e2e/models/test_dsa_glm52_hisparse.py` | no direct PR-number commit |
+| `test/registered/dcp/test_glm52_dcp4_hicache_amd.py` | [#54345](https://github.com/sgl-project/sglang/pull/54345) |
+| `test/registered/dcp/test_glm53_dcp2.py` | [#43735](https://github.com/sgl-project/sglang/pull/43735) |
+| `test/registered/e2e/disaggregation/test_glm53_cp_bcg_dflash.py` | [#43774](https://github.com/sgl-project/sglang/pull/43774), [#49089](https://github.com/sgl-project/sglang/pull/49089) |
+| `test/registered/e2e/models/test_dsa_glm52_dp_mtp.py` | no retained PR matched this path |
+| `test/registered/e2e/models/test_dsa_glm52_hisparse.py` | [#44192](https://github.com/sgl-project/sglang/pull/44192), [#44256](https://github.com/sgl-project/sglang/pull/44256), [#44303](https://github.com/sgl-project/sglang/pull/44303), [#44597](https://github.com/sgl-project/sglang/pull/44597) |
 | `test/registered/e2e/models/test_dsa_glm52_nvfp4_dp_mtp.py` | [#38725](https://github.com/sgl-project/sglang/pull/38725) |
 | `test/registered/e2e/models/test_dsa_glm52_nvfp4_tp_mtp.py` | [#38725](https://github.com/sgl-project/sglang/pull/38725), [#39816](https://github.com/sgl-project/sglang/pull/39816) |
+| `test/registered/e2e/models/test_dsa_glm52_pd_kv_shard_hicache.py` | no retained PR matched this path |
 | `test/registered/e2e/models/test_dsa_glm52_pd_mtp_cp_layersplit.py` | [#41207](https://github.com/sgl-project/sglang/pull/41207) |
-| `test/registered/e2e/models/test_dsa_glm52_tp_mtp.py` | no direct PR-number commit |
-| `test/registered/e2e/models/test_glm53_flash_b200.py` | [#40862](https://github.com/sgl-project/sglang/pull/40862) |
-| `test/registered/e2e/models/test_glm53_flash_h200.py` | [#40862](https://github.com/sgl-project/sglang/pull/40862) |
-| `test/registered/e2e/models/test_glm53_flash_kda_ptx_prefill_blackwell.py` | no direct PR-number commit |
-| `test/registered/e2e/models_large/test_glm52_fp8.py` | no direct PR-number commit |
-| `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py` | [#38546](https://github.com/sgl-project/sglang/pull/38546), [#41464](https://github.com/sgl-project/sglang/pull/41464) |
-| `test/registered/gb300/test_glm52_nvfp4.py` | no direct PR-number commit |
-| `test/registered/kernels/ops/moe/test_glm53_shared_expert_fusion.py` | [#41161](https://github.com/sgl-project/sglang/pull/41161) |
-| `test/registered/npu/accuracy/glm5_1/test_npu_glm5_1_w4a8_1p1d_32p_in64k_out1k_50ms_aime26.py` | [#36459](https://github.com/sgl-project/sglang/pull/36459) |
-| `test/registered/npu/accuracy/glm5_2/test_npu_glm_5_2_w8a8_16p_gpqa.py` | [#38775](https://github.com/sgl-project/sglang/pull/38775) |
-| `test/registered/npu/accuracy/glm5_top64_pruned/test_npu_glm5_top64_pruned_bf16_8p_gsm8k.py` | [#38775](https://github.com/sgl-project/sglang/pull/38775) |
-| `test/registered/npu/performance/glm5_1/test_npu_glm5_1_w4a8_1p1d_32p_in64k_out1k_50ms.py` | no direct PR-number commit |
-| `test/registered/npu/rl/indexer_replay/test_npu_return_indexer_topk_glm52.py` | no direct PR-number commit |
-| `test/registered/radix_cache/unified_radix_tree/linker/test_unified_cache_linker_kl_glm52.py` | no direct PR-number commit |
-| `test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_glm52.py` | [#36281](https://github.com/sgl-project/sglang/pull/36281) |
-| `test/registered/unit/layer_boundary/test_glm5_next_dflash_capture.py` | no direct PR-number commit |
-| `test/registered/unit/models/test_glm5_next_bfg_fusion.py` | [#39688](https://github.com/sgl-project/sglang/pull/39688), [#41870](https://github.com/sgl-project/sglang/pull/41870) |
-| `test/registered/unit/models/test_glm5_next_modelopt.py` | [#38621](https://github.com/sgl-project/sglang/pull/38621), [#39273](https://github.com/sgl-project/sglang/pull/39273), [#39779](https://github.com/sgl-project/sglang/pull/39779) |
+| `test/registered/e2e/models/test_dsa_glm52_tp_mtp.py` | no retained PR matched this path |
+| `test/registered/e2e/models/test_glm53_cp_moe_fp8_transport.py` | no retained PR matched this path |
+| `test/registered/e2e/models/test_glm53_flash_b200.py` | [#40862](https://github.com/sgl-project/sglang/pull/40862), [#42845](https://github.com/sgl-project/sglang/pull/42845), [#43774](https://github.com/sgl-project/sglang/pull/43774), [#43975](https://github.com/sgl-project/sglang/pull/43975) |
+| `test/registered/e2e/models/test_glm53_flash_b200_high_throughput.py` | no retained PR matched this path |
+| `test/registered/e2e/models/test_glm53_flash_h200_high_throughput.py` | [#44892](https://github.com/sgl-project/sglang/pull/44892) |
+| ... | 23 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 64
-- Extra PRs preserved from existing docs: 52
-- Total PRs in this document: 116
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git-traced PRs: 124
+- Extra PRs preserved from existing docs: 56
+- Total PRs in this document: 180
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -147,10 +166,10 @@
 | 2026-08-26 | [#36440](https://github.com/sgl-project/sglang/pull/36440) | merged | Add GLM-5.3-Flash cookbook | `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
 | 2026-08-26 | [#36513](https://github.com/sgl-project/sglang/pull/36513) | merged | GLM-5.3-Flash cookbook: FP8 KV + TRT-LLM benchmark cards and Blackwell default | `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` |
 | 2026-08-26 | [#36519](https://github.com/sgl-project/sglang/pull/36519) | merged | GLM-5.3-Flash cookbook: default Blackwell recipes to FP8 KV + TRT-LLM DSA | `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
+| 2026-08-27 | [#36544](https://github.com/sgl-project/sglang/pull/36544) | merged | GLM-5.3-Flash cookbook: HiCache for LL, fusion-flag drop, EAGLE, default-cell numbers, DCP4 overlay | `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
 | 2026-08-27 | [#36608](https://github.com/sgl-project/sglang/pull/36608) | merged | [AMD] Add GLM-5.3-Flash recipes for MI300X, MI325X, and MI355X | `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
 | 2026-08-27 | [#36660](https://github.com/sgl-project/sglang/pull/36660) | merged | cookbook: fix GLM-5.3-Flash speculative flag, size Hopper memory, record GSM8K | `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
 | 2026-08-27 | [#36719](https://github.com/sgl-project/sglang/pull/36719) | merged | [Docs] GLM-5.3-Flash: point at compute-mamba-ratio for the KDA/KV pool split | `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
-| 2026-08-27 | [#36544](https://github.com/sgl-project/sglang/pull/36544) | merged | GLM-5.3-Flash cookbook: HiCache for LL, fusion-flag drop, EAGLE, default-cell numbers, DCP4 overlay | `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
 | 2026-08-27 | [#36740](https://github.com/sgl-project/sglang/pull/36740) | merged | cookbook: add a Speculative card to the GLM-5.3-Flash playground | `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
 | 2026-08-28 | [#36827](https://github.com/sgl-project/sglang/pull/36827) | merged | [Docs] Add GLM-5.3 cookbook | `docs/src/snippets/configs/zai-org/glm-5.3.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-benchmarks.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` |
 | 2026-08-29 | [#36950](https://github.com/sgl-project/sglang/pull/36950) | merged | [Docs] Restore the AIME25 label so GLM-5.3 FP8 and BF16 scores render again | `docs/src/snippets/configs/zai-org/glm-5.3.jsx` |
@@ -162,8 +181,8 @@
 | 2026-09-02 | [#35368](https://github.com/sgl-project/sglang/pull/35368) | merged | Update GLM-5.2 NVFP4 B200/B300 for AgentX HiCache | `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` |
 | 2026-09-03 | [#37576](https://github.com/sgl-project/sglang/pull/37576) | merged | [Docs] GLM-5.3-Flash cookbook: drop stale EP caveat, add B300/H100/B200 FP8 speed data | `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` |
 | 2026-09-06 | [#36507](https://github.com/sgl-project/sglang/pull/36507) | merged | GLM-5.3-Flash support | `python/sglang/srt/models/glm5_next.py`, `python/sglang/srt/configs/glm5_next.py`, `python/sglang/srt/models/glm5_next_nextn.py` |
-| 2026-09-09 | [#38725](https://github.com/sgl-project/sglang/pull/38725) | merged | Relax GSM8K thresholds for the GLM-5.2 DSA-MTP variants | `test/registered/e2e/models/test_dsa_glm52_nvfp4_dp_mtp.py`, `test/registered/e2e/models/test_dsa_glm52_nvfp4_tp_mtp.py` |
 | 2026-09-09 | [#38621](https://github.com/sgl-project/sglang/pull/38621) | merged | [Model] Support GLM-5.3 Flash NVFP4 loading | `test/registered/unit/models/test_glm5_next_modelopt.py`, `python/sglang/srt/models/glm5_next.py` |
+| 2026-09-09 | [#38725](https://github.com/sgl-project/sglang/pull/38725) | merged | Relax GSM8K thresholds for the GLM-5.2 DSA-MTP variants | `test/registered/e2e/models/test_dsa_glm52_nvfp4_dp_mtp.py`, `test/registered/e2e/models/test_dsa_glm52_nvfp4_tp_mtp.py` |
 | 2026-09-10 | [#38522](https://github.com/sgl-project/sglang/pull/38522) | merged | Add Opt-In for GLM-5.3 Flash breakable prefill CUDA graphs | `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `python/sglang/srt/layers/attention/dsa/kpool_prefill_cuda_graph.py` |
 | 2026-09-10 | [#38775](https://github.com/sgl-project/sglang/pull/38775) | merged | [NPU] Set DEEPEP_HYBRID_DEPLOYMENT for new DeepEP tests; switch glm5_2 to w8a8; tune nightly timeouts | `test/registered/npu/accuracy/glm5_2/test_npu_glm_5_2_w8a8_16p_gpqa.py`, `test/registered/npu/accuracy/glm5_top64_pruned/test_npu_glm5_top64_pruned_bf16_8p_gsm8k.py` |
 | 2026-09-11 | [#39106](https://github.com/sgl-project/sglang/pull/39106) | merged | [AMD] Use the triton DSA backend for GLM-5.2 MXFP4 on MI355X | `docs/src/snippets/configs/zai-org/glm-5.2.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` |
@@ -173,29 +192,93 @@
 | 2026-09-16 | [#39720](https://github.com/sgl-project/sglang/pull/39720) | merged | [Fix] Fix GLM5 mHC PP forward | `python/sglang/srt/models/glm5_next.py` |
 | 2026-09-17 | [#40036](https://github.com/sgl-project/sglang/pull/40036) | merged | [Docs] GLM-5.3-Flash cookbook: temporarily remove the DCP option | `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
 | 2026-09-18 | [#40148](https://github.com/sgl-project/sglang/pull/40148) | merged | [AMD] GLM-5.2 MI355X MXFP4: bump image to 20260916, use HIP Top-K | `docs/src/snippets/configs/zai-org/glm-5.2.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` |
-| 2026-09-20 | [#39688](https://github.com/sgl-project/sglang/pull/39688) | merged | Fuse GLM-5.3-Flash KDA projections and prefill metadata | `python/sglang/srt/models/glm5_next.py`, `test/registered/unit/models/test_glm5_next_bfg_fusion.py` |
 | 2026-09-20 | [#39200](https://github.com/sgl-project/sglang/pull/39200) | merged | [Perf] Fuse the glm5_next mHC attn->MLP boundary | `python/sglang/srt/models/glm5_next.py` |
+| 2026-09-20 | [#39688](https://github.com/sgl-project/sglang/pull/39688) | merged | Fuse GLM-5.3-Flash KDA projections and prefill metadata | `python/sglang/srt/models/glm5_next.py`, `test/registered/unit/models/test_glm5_next_bfg_fusion.py` |
 | 2026-09-21 | [#40570](https://github.com/sgl-project/sglang/pull/40570) | merged | [AMD] Enable HiCache for GLM-5.2 MI355X throughput recipe | `docs/src/snippets/configs/zai-org/glm-5.2.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` |
 | 2026-09-22 | [#38546](https://github.com/sgl-project/sglang/pull/38546) | merged | [AMD] [GLM-5.3-Flash Day 0] Enable FP8 and Quark MXFP4 MoE on gfx950 | `python/sglang/srt/models/glm5_next.py`, `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py` |
-| 2026-09-22 | [#40497](https://github.com/sgl-project/sglang/pull/40497) | merged | [Docs] GLM-5.3/5.3-Flash cookbooks: enable reasoning/tool-call parsers by default via auto | `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
 | 2026-09-22 | [#39779](https://github.com/sgl-project/sglang/pull/39779) | merged | [AMD] [GLM-5.3-Flash Day 0] Load the MXFP4 MTP draft layer | `test/registered/unit/models/test_glm5_next_modelopt.py`, `python/sglang/srt/models/glm5_next_nextn.py` |
+| 2026-09-22 | [#40497](https://github.com/sgl-project/sglang/pull/40497) | merged | [Docs] GLM-5.3/5.3-Flash cookbooks: enable reasoning/tool-call parsers by default via auto | `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
 | 2026-09-23 | [#40466](https://github.com/sgl-project/sglang/pull/40466) | merged | [deepep_v2] support GLM-5.3-Flash (Glm5NextForConditionalGeneration) | `python/sglang/srt/models/glm5_next.py` |
 | 2026-09-23 | [#40862](https://github.com/sgl-project/sglang/pull/40862) | merged | [CI] Update GLM-5.3-Flash H200/B200 test args | `test/registered/e2e/models/test_glm53_flash_b200.py`, `test/registered/e2e/models/test_glm53_flash_h200.py` |
 | 2026-09-24 | [#39816](https://github.com/sgl-project/sglang/pull/39816) | merged | Refactor the Cute-DSL AR fusion to support DeepseekV2 archs (GLM-5.3, etc.) | `test/registered/e2e/models/test_dsa_glm52_nvfp4_tp_mtp.py`, `python/sglang/srt/layers/moe/cutedsl_ar_fusion.py`, `python/sglang/srt/layers/flashinfer_mnnvl_cutedsl.py` |
 | 2026-09-24 | [#41109](https://github.com/sgl-project/sglang/pull/41109) | merged | [AMD] GLM-5.2 MI355X MXFP4: bump image to 20260923 daily | `docs/src/snippets/configs/zai-org/glm-5.2.jsx` |
-| 2026-09-25 | [#41207](https://github.com/sgl-project/sglang/pull/41207) | merged | [CI] Move GLM-5.2 layer-split test to extra-b-test-8-gpu-b300 | `test/registered/e2e/models/test_dsa_glm52_pd_mtp_cp_layersplit.py` |
 | 2026-09-25 | [#41198](https://github.com/sgl-project/sglang/pull/41198) | merged | [Refactor] Move Step-3.5, GLM5-Next, Dots3, MiniMax-M3 and Qwen3.5 onto ffn_exit | `python/sglang/srt/models/glm5_next.py` |
+| 2026-09-25 | [#41207](https://github.com/sgl-project/sglang/pull/41207) | merged | [CI] Move GLM-5.2 layer-split test to extra-b-test-8-gpu-b300 | `test/registered/e2e/models/test_dsa_glm52_pd_mtp_cp_layersplit.py` |
 | 2026-09-28 | [#36903](https://github.com/sgl-project/sglang/pull/36903) | merged | [AMD] Add GLM-5.3-Flash MI35x nightly test | `test/registered/amd/accuracy/mi35x/test_glm53_flash_eval_mi35x.py` |
 | 2026-09-28 | [#41161](https://github.com/sgl-project/sglang/pull/41161) | merged | [AMD] [GLM5] Fuse shared expert into AITER MoE on gfx950 | `python/sglang/srt/models/glm5_next.py`, `test/registered/kernels/ops/moe/test_glm53_shared_expert_fusion.py` |
 | 2026-09-28 | [#41597](https://github.com/sgl-project/sglang/pull/41597) | merged | [Docs][AMD] Update GLM-5.2 MI355X daily image | `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` |
 | 2026-09-29 | [#41464](https://github.com/sgl-project/sglang/pull/41464) | merged | [AMD] Fix GLM-5.3 quark MoE MI35x test runner config | `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py` |
 | 2026-09-29 | [#41602](https://github.com/sgl-project/sglang/pull/41602) | merged | [AMD] Add GLM-5.3 MI30x and MI35x nightly accuracy tests | `test/registered/amd/accuracy/mi35x/test_glm53_eval_mi35x.py`, `test/registered/amd/accuracy/mi30x/test_glm53_eval_mi30x.py` |
 | 2026-09-30 | [#41135](https://github.com/sgl-project/sglang/pull/41135) | merged | [AMD][DI][CI] Leave the GLM-5.2 MTP decode room to load its Triton kernels | `scripts/ci/slurm/recipes/mi355x-fp4/glm52/1k1k/1p1d-mtp.yaml` |
-| 2026-10-01 | [#41986](https://github.com/sgl-project/sglang/pull/41986) | merged | [Docs] Add NVIDIA NVFP4 checkpoint to GLM-5.3-Flash cookbook | `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
 | 2026-10-01 | [#39273](https://github.com/sgl-project/sglang/pull/39273) | merged | [AMD] [GLM-5.3-Flash] Enable FP8 and MXFP4 serving on gfx950 | `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `test/registered/unit/models/test_glm5_next_modelopt.py`, `python/sglang/srt/models/glm5_next.py` |
+| 2026-10-01 | [#41986](https://github.com/sgl-project/sglang/pull/41986) | merged | [Docs] Add NVIDIA NVFP4 checkpoint to GLM-5.3-Flash cookbook | `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
 | 2026-10-02 | [#42109](https://github.com/sgl-project/sglang/pull/42109) | merged | [Docs] GLM-5.2 GB300 NVFP4: add env vars from InferenceX AgentX recipe | `docs/src/snippets/configs/zai-org/glm-5.2.jsx` |
 | 2026-10-02 | [#42278](https://github.com/sgl-project/sglang/pull/42278) | merged | [Docs][AMD] Update GLM-5.2 MI355X daily image to 20260930 | `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` |
 | 2026-10-03 | [#41870](https://github.com/sgl-project/sglang/pull/41870) | merged | [AMD] GLM-5.3-Flash: fuse shared expert and KDA projections on Quark MXFP4 | `test/registered/unit/models/test_glm5_next_bfg_fusion.py`, `python/sglang/srt/models/glm5_next.py` |
+| 2026-10-06 | [#42167](https://github.com/sgl-project/sglang/pull/42167) | merged | [Docs] GLM-5.2: move GB300 AgentX recipe to the agentic HiCache section and drop no-op settings | `docs/src/snippets/configs/zai-org/glm-5.2.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` |
+| 2026-10-06 | [#42613](https://github.com/sgl-project/sglang/pull/42613) | merged | docs(cookbook): enable Top-K v2 for GLM-5.2 MI355X MTP | `docs/src/snippets/configs/zai-org/glm-5.2.jsx` |
+| 2026-10-06 | [#42693](https://github.com/sgl-project/sglang/pull/42693) | merged | [GLM-5.3-Flash] Autotune MoE kernels at prefill sizes | `python/sglang/srt/models/glm5_next.py` |
+| 2026-10-07 | [#42905](https://github.com/sgl-project/sglang/pull/42905) | merged | [KDA] Default GLM-5-Next spec verify to the CuTe DSL KDA kernel | `python/sglang/srt/arg_groups/glm5_next_hook.py` |
+| 2026-10-07 | [#43015](https://github.com/sgl-project/sglang/pull/43015) | merged | [Docs] GLM-5.3-Flash: measured MI355X MXFP4 agentic recipe | `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
+| 2026-10-08 | [#42726](https://github.com/sgl-project/sglang/pull/42726) | merged | [Docs] Cookbook: interactive SemiAnalysis InferenceX AgentX launches for GLM-5.2, DeepSeek-V4 and DeepSeek-V4.1 | `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` |
+| 2026-10-09 | [#42044](https://github.com/sgl-project/sglang/pull/42044) | merged | [CP] GLM-5.3-Flash Prefill CP implemented on layer boundaries | `python/sglang/srt/models/glm5_next.py`, `python/sglang/srt/models/glm5_next_nextn.py`, `python/sglang/srt/configs/glm5_next.py` |
+| 2026-10-09 | [#43083](https://github.com/sgl-project/sglang/pull/43083) | merged | [Docs] Cookbook: AgentX launches for Qwen3.5 / Qwen3.8-Flash-Next; refresh GLM-5.2, DeepSeek-V4, DeepSeek-V4.1 | `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` |
+| 2026-10-09 | [#42845](https://github.com/sgl-project/sglang/pull/42845) | merged | [GLM-5.3-Flash] Enable breakable prefill CUDA graph by default | `test/registered/e2e/models/test_glm53_flash_b200.py`, `python/sglang/srt/arg_groups/cuda_graph_hook.py`, `python/sglang/srt/arg_groups/pipeline.py` |
+| 2026-10-12 | [#43802](https://github.com/sgl-project/sglang/pull/43802) | merged | [Docs] Update GLM-5.3-Flash playground: B300 default, CP8, EP and PD | `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
+| 2026-10-12 | [#43799](https://github.com/sgl-project/sglang/pull/43799) | merged | [Docs] Cookbook: refresh SemiAnalysis AgentX launches (GLM-5.2 B300, DeepSeek-V4.1 GB300) | `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` |
+| 2026-10-13 | [#43983](https://github.com/sgl-project/sglang/pull/43983) | merged | [Docs] Cookbook: refresh SemiAnalysis AgentX launches (DeepSeek-V4.1 GB200/GB300, GLM-5.2 FP8 B300) | `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` |
+| 2026-10-13 | [#43975](https://github.com/sgl-project/sglang/pull/43975) | merged | [CI] Use sgl-eval for GLM-5.3-Flash GSM8K tests | `test/registered/e2e/models/test_glm53_flash_b200.py` |
+| 2026-10-13 | [#41790](https://github.com/sgl-project/sglang/pull/41790) | merged | [DSA] Q8KV8 FP8 Sparse Prefill on GLM-5.3-Flash with BF16 KV Cache | `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
+| 2026-10-13 | [#43735](https://github.com/sgl-project/sglang/pull/43735) | merged | [DCP] Decode context parallelism for DSA (GLM-5.2 / GLM-5.3) with MTP | `test/registered/dcp/test_glm53_dcp2.py`, `python/sglang/srt/layers/attention/dsa/dsa_dcp.py`, `python/sglang/srt/layers/attention/dsa_backend.py` |
+| 2026-10-14 | [#44098](https://github.com/sgl-project/sglang/pull/44098) | merged | [GLM-5.3-Flash] Drop the NextN layer from the KDA state pool | `python/sglang/srt/configs/glm5_next.py` |
+| 2026-10-14 | [#44192](https://github.com/sgl-project/sglang/pull/44192) | merged | [CI] glm5.2: Temporarily disable PD HiSparse+MTP B300 test | `test/registered/e2e/models/test_dsa_glm52_hisparse.py` |
+| 2026-10-14 | [#44065](https://github.com/sgl-project/sglang/pull/44065) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches to InferenceX main (GLM-5.2 NVFP4 B300 agg TP4, Dynamo frontend counts) | `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` |
+| 2026-10-14 | [#43625](https://github.com/sgl-project/sglang/pull/43625) | merged | [sgl-router] Render GLM-5.3 and GLM-5.3-Flash through sglang-processor | `rust/sglang-processor/src/render/models/glm53.rs`, `rust/sglang-processor/tests/fixtures/openai_parity/glm-5.3.json`, `rust/sglang-processor/tests/fixtures/parity/glm-5.3-flash.json` |
+| 2026-10-14 | [#44256](https://github.com/sgl-project/sglang/pull/44256) | merged | [Fix] glm5.2: Align PD HiSparse prefill KV layout | `test/registered/e2e/models/test_dsa_glm52_hisparse.py` |
+| 2026-10-14 | [#44303](https://github.com/sgl-project/sglang/pull/44303) | merged | [Fix] glm5.2: Align HiSparse warmup backends and move test to nightly | `test/registered/e2e/models/test_dsa_glm52_hisparse.py` |
+| 2026-10-15 | [#44093](https://github.com/sgl-project/sglang/pull/44093) | merged | [Fix] glm5_next: Correct num_experts_per_tok default to 8 | `python/sglang/srt/configs/glm5_next.py` |
+| 2026-10-17 | [#44597](https://github.com/sgl-project/sglang/pull/44597) | merged | [CI] glm5.2: Keep EOS in HiSparse needle test output | `test/registered/e2e/models/test_dsa_glm52_hisparse.py` |
+| 2026-10-18 | [#44892](https://github.com/sgl-project/sglang/pull/44892) | merged | [Fix] [H200] ci: Split GLM-5.3-Flash serving recipes into separate tests | `test/registered/e2e/models/test_glm53_flash_h200_low_latency.py`, `test/registered/e2e/models/test_glm53_flash_h200_high_throughput.py`, `python/sglang/test/glm53_flash_common.py` |
+| 2026-10-20 | [#45154](https://github.com/sgl-project/sglang/pull/45154) | merged | [Feat] glm-5.3: Render GLM-5.3 and GLM-5.3-Flash chat prompts with a Python chat template | `test/registered/unit/parser/test_glm53_chat_template.py`, `python/sglang/srt/parser/glm53_chat_template.py` |
+| 2026-10-21 | [#45326](https://github.com/sgl-project/sglang/pull/45326) | merged | [Doc] cookbook: add TPU7x recipe for GLM-5.3-Flash | `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
+| 2026-10-21 | [#45513](https://github.com/sgl-project/sglang/pull/45513) | merged | [Doc] cookbook: Add GLM-5.3 AgentX section and refresh with eight open InferenceX PRs | `docs/src/snippets/agentx/zai-org/glm-5.3.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` |
+| 2026-10-23 | [#43774](https://github.com/sgl-project/sglang/pull/43774) | merged | [Feat] glm5.3flash: Support padded CP BCG and prefix replay with PD/DFlash2 | `test/registered/e2e/models/test_glm53_flash_b200.py`, `test/registered/e2e/disaggregation/test_glm53_cp_bcg_dflash.py`, `python/sglang/srt/layers/cp/bcg/interleave_bcg.py` |
+| 2026-10-26 | [#45642](https://github.com/sgl-project/sglang/pull/45642) | merged | [Doc] [NPU] cookbook: add A3 deployment scenarios to GLM-5.2 | `docs/src/snippets/configs/zai-org/glm-5.2.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` |
+| 2026-10-29 | [#46825](https://github.com/sgl-project/sglang/pull/46825) | merged | [Doc] [AMD] cookbook: Add GLM-5.3 MI355X AgentX recipe | `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` |
+| 2026-10-30 | [#47331](https://github.com/sgl-project/sglang/pull/47331) | merged | [Doc] [AMD] cookbook: Add DCP4 to the GLM-5.2 MI355X MXFP4 high-throughput recipe | `docs/src/snippets/configs/zai-org/glm-5.2.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` |
+| 2026-10-31 | [#47615](https://github.com/sgl-project/sglang/pull/47615) | merged | [Doc] [AMD] cookbook: Add GLM-5.2 MI355X AgentX recipe | `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` |
+| 2026-11-06 | [#46662](https://github.com/sgl-project/sglang/pull/46662) | merged | [Doc] [AMD] GLM-5.3: Enable MTP on MI355X and add the agentic recipe with the AMD monokernel | `docs/src/snippets/configs/zai-org/glm-5.3.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` |
+| 2026-11-07 | [#47893](https://github.com/sgl-project/sglang/pull/47893) | merged | [Perf] [NVIDIA] glm5_next: Run the fused KDA decode kernel at 8 and 16 heads per rank | `python/sglang/srt/models/glm5_next.py` |
+| 2026-11-10 | [#48807](https://github.com/sgl-project/sglang/pull/48807) | merged | [Test] [Ascend] npu: GLM-5.3 1P1D accuracy cases + weekday gsm8k | `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py`, `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py`, `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_16p_gpqa.py` |
+| 2026-11-11 | [#49071](https://github.com/sgl-project/sglang/pull/49071) | merged | [Doc] GLM-5.3-Flash: Add B300 TP4 AgentX tuning results | `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
+| 2026-11-11 | [#49614](https://github.com/sgl-project/sglang/pull/49614) | merged | [CI] [AMD] nightly-benchmark: Run InferenceX's AgentX GLM-5.2 MXFP4 MTP curve on MI35x | `test/registered/amd/perf/mi35x/test_glm52_mxfp4_agentx_mi35x.py` |
+| 2026-11-12 | [#50018](https://github.com/sgl-project/sglang/pull/50018) | merged | [Perf] model_overrides: Default GLM-5.3-Flash to an agentic Mamba pool split | `python/sglang/srt/arg_groups/model_overrides/glm5_next.py` |
+| 2026-11-12 | [#50041](https://github.com/sgl-project/sglang/pull/50041) | merged | [Doc] cookbook: Pin GLM-5.3-Flash high-throughput recipes to mamba ratio 0.9 | `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
+| 2026-11-14 | [#50456](https://github.com/sgl-project/sglang/pull/50456) | merged | [Doc] [AMD] cookbook: Refresh GLM-5.2 MI355X AgentX recipe | `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` |
+| 2026-11-15 | [#49089](https://github.com/sgl-project/sglang/pull/49089) | merged | [Feat] glm5.3flash: Allow PD prefill CP with native MTP or without speculative decoding | `test/registered/e2e/disaggregation/test_glm53_cp_bcg_dflash.py`, `python/sglang/srt/arg_groups/cp_tp_group_sharing_hook.py` |
+| 2026-11-16 | [#45655](https://github.com/sgl-project/sglang/pull/45655) | merged | [Doc] [NPU] cookbook: add A3 deployment scenarios to GLM-5.1 | `docs/src/snippets/configs/zai-org/glm-5.1-ascend.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.1.mdx` |
+| 2026-11-16 | [#50678](https://github.com/sgl-project/sglang/pull/50678) | merged | [Doc] [AMD] cookbook: Run the GLM-5.3 MI355X AgentX TP4 command with write-back HiCache | `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` |
+| 2026-11-17 | [#43305](https://github.com/sgl-project/sglang/pull/43305) | merged | [Feat] [NPU] glm5: Support GLM-5.3-Flash on Ascend A3/A5 | `python/sglang/srt/models/glm5_next.py`, `python/sglang/srt/models/glm5_next_nextn.py`, `python/sglang/srt/hardware_backend/npu/modules/glm5_next_processor.py` |
+| 2026-11-18 | [#50965](https://github.com/sgl-project/sglang/pull/50965) | merged | [Test] [Ascend] npu: Rotate GLM-5.3 DCP/PCP accuracy suites by date parity and disable EPLB | `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py`, `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py` |
+| 2026-11-19 | [#51172](https://github.com/sgl-project/sglang/pull/51172) | merged | [Doc] [AMD] cookbook: Add the GLM-5.3-Flash MI300X and MI325X AgentX commands from InferenceX | `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` |
+| 2026-11-22 | [#47047](https://github.com/sgl-project/sglang/pull/47047) | merged | [Fix] glm5_next: Gather DFlash aux hidden states for every scattered MoE all-to-all backend | `python/sglang/srt/models/glm5_next.py`, `test/registered/unit/layer_boundary/test_glm5_next_dflash_capture.py` |
+| 2026-11-22 | [#50906](https://github.com/sgl-project/sglang/pull/50906) | merged | [Feat] glm5_next: Support LayerNorm sequence parallelism | `test/registered/unit/models/test_glm5_next_layernorm_sp.py`, `python/sglang/srt/models/glm5_next.py` |
+| 2026-11-23 | [#52484](https://github.com/sgl-project/sglang/pull/52484) | merged | [CI] [NPU] test: Collect pod logs on failure and add L3 Mooncake HiCache to the GLM-5.3 PCP GPQA case | `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py` |
+| 2026-11-25 | [#52460](https://github.com/sgl-project/sglang/pull/52460) | merged | [Doc] [AMD] glm-5.2: PD disaggregation on MI355X with the Infera router | `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` |
+| 2026-11-27 | [#53486](https://github.com/sgl-project/sglang/pull/53486) | merged | [Doc] [AMD] GLM-5.3: Add the MI355X FP8 DCP4 recipe for concurrency 16-24 | `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` |
+| 2026-11-28 | [#49812](https://github.com/sgl-project/sglang/pull/49812) | merged | [Fix] [AMD] deterministic: Batch-invariant mHC pre for GLM-5.3 on ROCm | `python/sglang/srt/models/glm5_next.py` |
+| 2026-11-30 | [#42795](https://github.com/sgl-project/sglang/pull/42795) | merged | [Fix] lora: Correct GLM-5.3 Flash projection dimensions | `python/sglang/srt/models/glm5_next.py` |
+| 2026-12-01 | [#54225](https://github.com/sgl-project/sglang/pull/54225) | merged | [Doc] [AMD] GLM-5.3: Align the MI355X FP8 C1-C10 recipes with InferenceX #5168 | `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` |
+| 2026-12-01 | [#54345](https://github.com/sgl-project/sglang/pull/54345) | merged | [Fix] [AMD] test: Bound the GLM-5.2 DCP4 evicted HiCache GSM8K budget | `test/registered/dcp/test_glm52_dcp4_hicache_amd.py` |
+| 2026-12-01 | [#54483](https://github.com/sgl-project/sglang/pull/54483) | merged | [Doc] [AMD] GLM-5.2/5.3: Align the MI355X MXFP4 recipes with InferenceX #5306 | `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx`, `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` |
+| 2026-12-02 | [#54356](https://github.com/sgl-project/sglang/pull/54356) | merged | [Test] [NPU] glm5_3: Fail fast on a stuck PD warmup in the DCP case | `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py` |
+| 2026-12-02 | [#54619](https://github.com/sgl-project/sglang/pull/54619) | merged | [Doc] [AMD] GLM-5.2: Restore the MI355X MXFP4 Gluon recipe | `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` |
+| 2026-12-03 | [#55065](https://github.com/sgl-project/sglang/pull/55065) | merged | [Doc] cookbook: Add GLM-5.3-Flash AgentX launches and refresh SemiAnalysis AgentX lanes | `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` |
+| 2026-12-04 | [#55336](https://github.com/sgl-project/sglang/pull/55336) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3 H200, DSV4.1 B300, Kimi-K3.1-Pro GB300) | `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx` |
+| 2026-12-07 | [#53518](https://github.com/sgl-project/sglang/pull/53518) | merged | [Fix] tokenizer: Stop GLM-5.3 at a generated assistant turn marker | `python/sglang/srt/hf_transformers/common.py` |
+| 2026-12-07 | [#45862](https://github.com/sgl-project/sglang/pull/45862) | merged | [Perf] [NVIDIA] gemm: Add W8A16 small-M GEMM for GLM-5.2 block-FP8 decode projections | `test/registered/kernels/ops/gemm/test_dsv3_fused_a_gemm.py`, `test/registered/kernels/benchmark/gemm/bench_dsv3_fused_a_gemm.py`, `python/sglang/kernels/ops/gemm/dsv3_fused_a_gemm.py` |
+| 2026-12-07 | [#53533](https://github.com/sgl-project/sglang/pull/53533) | merged | [Test] [NPU] deepseek_v4/glm5_3: enable breakable prefill graph in accuracy cases | `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_16p_gpqa.py` |
+| 2026-12-07 | [#55321](https://github.com/sgl-project/sglang/pull/55321) | merged | [Test] [NPU] glm5.3-flash: add the W8A8 1P1D 16P perf and accuracy cases | `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py`, `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2565,6 +2648,45 @@ diff -- docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx
   - docs: `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +60/-41; `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +10/-9; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +3/-3
 - Risk and verification: This is mostly docs/examples in `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `docs/src/snippets/_deployment.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
+### PR #36544 - GLM-5.3-Flash cookbook: HiCache for LL, fusion-flag drop, EAGLE, default-cell numbers, DCP4 overlay
+
+- Link: https://github.com/sgl-project/sglang/pull/36544
+- Status/date: merged / 2026-08-27
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`; associated commits `d1f14431fdf0`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +102/-53, 382 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +74/-32 (106 lines); hunks: -1,7 +1,7; -12,18 +12,18 @@ export const benchmarks = [; `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +22/-19 (41 lines); hunks: -30,7 +30,8 @@ export const config = {; -90,8 +91,6 @@ export const config = {; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +6/-2 (8 lines); hunks: -88,7 +88,7 @@ The deployment recipes use the checkpoint's generation configu...; -102,10 +102,14 @@ Keep the checkpoint's KDA lower-bound setting unchanged. I....
+- Code diff details:
+  - `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +74/-32 (106 lines); hunks: -1,7 +1,7; -12,18 +12,18 @@ export const benchmarks = [
+  - `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +22/-19 (41 lines); hunks: -30,7 +30,8 @@ export const config = {; -90,8 +91,6 @@ export const config = {
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +6/-2 (8 lines); hunks: -88,7 +88,7 @@ The deployment recipes use the checkpoint's generation configu...; -102,10 +102,14 @@ Keep the checkpoint's KDA lower-bound setting unchanged. I...
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx
+@@ -1,7 +1,7 @@
+-    sglang_version: "f13cb6f6a7",
++    sglang_version: "d6ab04bdf1",
+@@ -12,18 +12,18 @@ export const benchmarks = [
+-        ttft_ms: 599.91,
+-        tpot_ms: 6.48,
+-        tokens_per_sec_per_gpu: 2266.08,
+diff -- docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx
+@@ -30,7 +30,8 @@ export const config = {
+-      s.hicache === "off"
++      s.hicache === "off" &&
++      s.dcp === "off"
+@@ -90,8 +91,6 @@ export const config = {
+-          disabled: (s) => s.strategy === "low-latency",
+-          disableReason: "HiCache with MTP speculative decoding crashes at startup in the current build (DSA draft pool lacks full_kv_pool); use it with High Throughput only.",
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx
+@@ -88,7 +88,7 @@ The deployment recipes use the checkpoint's generation configuration. Override s
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +74/-32; `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +22/-19; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +6/-2
+- Risk and verification: This is mostly docs/examples in `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
 ### PR #36608 - [AMD] Add GLM-5.3-Flash recipes for MI300X, MI325X, and MI355X
 
 - Link: https://github.com/sgl-project/sglang/pull/36608
@@ -2666,45 +2788,6 @@ diff -- docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx
 - Extracted files (not manually reviewed):
   - docs: `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +4/-0
 - Risk and verification: This is mostly docs/examples in `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
-
-### PR #36544 - GLM-5.3-Flash cookbook: HiCache for LL, fusion-flag drop, EAGLE, default-cell numbers, DCP4 overlay
-
-- Link: https://github.com/sgl-project/sglang/pull/36544
-- Status/date: merged / 2026-08-27
-- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`; associated commits `d1f14431fdf0`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +102/-53, 382 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +74/-32 (106 lines); hunks: -1,7 +1,7; -12,18 +12,18 @@ export const benchmarks = [; `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +22/-19 (41 lines); hunks: -30,7 +30,8 @@ export const config = {; -90,8 +91,6 @@ export const config = {; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +6/-2 (8 lines); hunks: -88,7 +88,7 @@ The deployment recipes use the checkpoint's generation configu...; -102,10 +102,14 @@ Keep the checkpoint's KDA lower-bound setting unchanged. I....
-- Code diff details:
-  - `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +74/-32 (106 lines); hunks: -1,7 +1,7; -12,18 +12,18 @@ export const benchmarks = [
-  - `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +22/-19 (41 lines); hunks: -30,7 +30,8 @@ export const config = {; -90,8 +91,6 @@ export const config = {
-  - `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +6/-2 (8 lines); hunks: -88,7 +88,7 @@ The deployment recipes use the checkpoint's generation configu...; -102,10 +102,14 @@ Keep the checkpoint's KDA lower-bound setting unchanged. I...
-- Key code excerpts:
-
-```diff
-diff -- docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx
-@@ -1,7 +1,7 @@
--    sglang_version: "f13cb6f6a7",
-+    sglang_version: "d6ab04bdf1",
-@@ -12,18 +12,18 @@ export const benchmarks = [
--        ttft_ms: 599.91,
--        tpot_ms: 6.48,
--        tokens_per_sec_per_gpu: 2266.08,
-diff -- docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx
-@@ -30,7 +30,8 @@ export const config = {
--      s.hicache === "off"
-+      s.hicache === "off" &&
-+      s.dcp === "off"
-@@ -90,8 +91,6 @@ export const config = {
--          disabled: (s) => s.strategy === "low-latency",
--          disableReason: "HiCache with MTP speculative decoding crashes at startup in the current build (DSA draft pool lacks full_kv_pool); use it with High Throughput only.",
-diff -- docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx
-@@ -88,7 +88,7 @@ The deployment recipes use the checkpoint's generation configuration. Override s
-```
-
-- Extracted files (not manually reviewed):
-  - docs: `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +74/-32; `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +22/-19; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +6/-2
-- Risk and verification: This is mostly docs/examples in `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
 ### PR #36740 - cookbook: add a Speculative card to the GLM-5.3-Flash playground
 
@@ -3078,32 +3161,6 @@ diff -- python/sglang/srt/models/glm5_next_nextn.py
   - runtime: `python/sglang/srt/models/glm5_next.py` added +1630/-0; `python/sglang/srt/configs/glm5_next.py` added +341/-0; `python/sglang/srt/models/glm5_next_nextn.py` added +80/-0
 - Risk and verification: The diff ships test coverage in `test/registered/kernels/ops/attention/test_dsa_indexer.py`, `test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py`, `test/registered/kernels/test_lean_attention.py`, `test/registered/models_e2e/test_glm53_flash_b200.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
-### PR #38725 - Relax GSM8K thresholds for the GLM-5.2 DSA-MTP variants
-
-- Link: https://github.com/sgl-project/sglang/pull/38725
-- Status/date: merged / 2026-09-09
-- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/models/test_dsa_glm52_nvfp4_dp_mtp.py`, `test/registered/e2e/models/test_dsa_glm52_nvfp4_tp_mtp.py`; associated commits `95a88bfd69d3`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +5/-2, 28 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `test/registered/e2e/models/test_dsa_glm52_nvfp4_dp_mtp.py` modified +1/-0 (1 lines); hunks: -24,6 +24,7 @@ class TestGLM52NVFP4DPMTP(; symbols: TestGLM52NVFP4DPMTP, touching `TestGLM52NVFP4DPMTP`; `test/registered/e2e/models/test_dsa_glm52_nvfp4_tp_mtp.py` modified +1/-0 (1 lines); hunks: -22,6 +22,7 @@ class TestGLM52NVFP4TPMTP(; symbols: TestGLM52NVFP4TPMTP, touching `TestGLM52NVFP4TPMTP`.
-- Code diff details:
-  - `test/registered/e2e/models/test_dsa_glm52_nvfp4_dp_mtp.py` modified +1/-0 (1 lines); hunks: -24,6 +24,7 @@ class TestGLM52NVFP4DPMTP(; symbols: TestGLM52NVFP4DPMTP
-  - `test/registered/e2e/models/test_dsa_glm52_nvfp4_tp_mtp.py` modified +1/-0 (1 lines); hunks: -22,6 +22,7 @@ class TestGLM52NVFP4TPMTP(; symbols: TestGLM52NVFP4TPMTP
-- Key code excerpts:
-
-```diff
-diff -- test/registered/e2e/models/test_dsa_glm52_nvfp4_dp_mtp.py
-@@ -24,6 +24,7 @@ class TestGLM52NVFP4DPMTP(
-+    gsm8k_accuracy_thres = 0.92
-diff -- test/registered/e2e/models/test_dsa_glm52_nvfp4_tp_mtp.py
-@@ -22,6 +22,7 @@ class TestGLM52NVFP4TPMTP(
-+    gsm8k_accuracy_thres = 0.92
-```
-
-- Extracted files (not manually reviewed):
-  - tests: `test/registered/e2e/models/test_dsa_glm52_nvfp4_dp_mtp.py` modified +1/-0; `test/registered/e2e/models/test_dsa_glm52_nvfp4_tp_mtp.py` modified +1/-0
-- Risk and verification: The diff ships test coverage in `python/sglang/test/server_fixtures/dsa_mtp_fixture.py`, `test/registered/e2e/models/test_dsa_glm52_nvfp4_dp_mtp.py`, `test/registered/e2e/models/test_dsa_glm52_nvfp4_tp_mtp.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #38621 - [Model] Support GLM-5.3 Flash NVFP4 loading
 
 - Link: https://github.com/sgl-project/sglang/pull/38621
@@ -3140,6 +3197,32 @@ diff -- python/sglang/srt/models/glm5_next.py
   - tests: `test/registered/unit/models/test_glm5_next_modelopt.py` added +104/-0
   - runtime: `python/sglang/srt/models/glm5_next.py` modified +19/-0
 - Risk and verification: The diff ships test coverage in `test/registered/unit/models/test_glm5_next_modelopt.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #38725 - Relax GSM8K thresholds for the GLM-5.2 DSA-MTP variants
+
+- Link: https://github.com/sgl-project/sglang/pull/38725
+- Status/date: merged / 2026-09-09
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/models/test_dsa_glm52_nvfp4_dp_mtp.py`, `test/registered/e2e/models/test_dsa_glm52_nvfp4_tp_mtp.py`; associated commits `95a88bfd69d3`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +5/-2, 28 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/e2e/models/test_dsa_glm52_nvfp4_dp_mtp.py` modified +1/-0 (1 lines); hunks: -24,6 +24,7 @@ class TestGLM52NVFP4DPMTP(; symbols: TestGLM52NVFP4DPMTP, touching `TestGLM52NVFP4DPMTP`; `test/registered/e2e/models/test_dsa_glm52_nvfp4_tp_mtp.py` modified +1/-0 (1 lines); hunks: -22,6 +22,7 @@ class TestGLM52NVFP4TPMTP(; symbols: TestGLM52NVFP4TPMTP, touching `TestGLM52NVFP4TPMTP`.
+- Code diff details:
+  - `test/registered/e2e/models/test_dsa_glm52_nvfp4_dp_mtp.py` modified +1/-0 (1 lines); hunks: -24,6 +24,7 @@ class TestGLM52NVFP4DPMTP(; symbols: TestGLM52NVFP4DPMTP
+  - `test/registered/e2e/models/test_dsa_glm52_nvfp4_tp_mtp.py` modified +1/-0 (1 lines); hunks: -22,6 +22,7 @@ class TestGLM52NVFP4TPMTP(; symbols: TestGLM52NVFP4TPMTP
+- Key code excerpts:
+
+```diff
+diff -- test/registered/e2e/models/test_dsa_glm52_nvfp4_dp_mtp.py
+@@ -24,6 +24,7 @@ class TestGLM52NVFP4DPMTP(
++    gsm8k_accuracy_thres = 0.92
+diff -- test/registered/e2e/models/test_dsa_glm52_nvfp4_tp_mtp.py
+@@ -22,6 +22,7 @@ class TestGLM52NVFP4TPMTP(
++    gsm8k_accuracy_thres = 0.92
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/e2e/models/test_dsa_glm52_nvfp4_dp_mtp.py` modified +1/-0; `test/registered/e2e/models/test_dsa_glm52_nvfp4_tp_mtp.py` modified +1/-0
+- Risk and verification: The diff ships test coverage in `python/sglang/test/server_fixtures/dsa_mtp_fixture.py`, `test/registered/e2e/models/test_dsa_glm52_nvfp4_dp_mtp.py`, `test/registered/e2e/models/test_dsa_glm52_nvfp4_tp_mtp.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #38522 - Add Opt-In for GLM-5.3 Flash breakable prefill CUDA graphs
 
@@ -3447,6 +3530,33 @@ diff -- docs/cookbook/autoregressive/GLM/GLM-5.2.mdx
   - docs: `docs/src/snippets/configs/zai-org/glm-5.2.jsx` modified +5/-5; `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +1/-1
 - Risk and verification: This is mostly docs/examples in `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`, `docs/src/snippets/configs/zai-org/glm-5.2.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
+### PR #39200 - [Perf] Fuse the glm5_next mHC attn->MLP boundary
+
+- Link: https://github.com/sgl-project/sglang/pull/39200
+- Status/date: merged / 2026-09-20
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/glm5_next.py`; associated commits `2fa6b94e3440`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +162/-3, 256 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/glm5_next.py` modified +61/-1 (62 lines); hunks: -75,6 +75,10; -117,6 +121,15; symbols: swiglu_clamped, __init__, _hc_pre, hc_ffn_pre, touching `swiglu_clamped, __init__, _hc_pre`.
+- Code diff details:
+  - `python/sglang/srt/models/glm5_next.py` modified +61/-1 (62 lines); hunks: -75,6 +75,10; -117,6 +121,15; symbols: swiglu_clamped, __init__, _hc_pre, hc_ffn_pre
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/glm5_next.py
+@@ -75,6 +75,10 @@
++from sglang.srt.models.deepseek_common.amd.deepseek_v4_fused_mhc import (
++    apply_mhc_post_pre_boundary,
++    is_cross_layer_mhc_fusion_enabled,
++)
+@@ -117,6 +121,15 @@
++# Matches DeepSeek-V4's _MHC_POST_MULT_VALUE; the fused and unfused boundaries
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/glm5_next.py` modified +61/-1
+- Risk and verification: The diff ships test coverage in `test/registered/kernels/ops/layernorm/test_mhc_kernels.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
 ### PR #39688 - Fuse GLM-5.3-Flash KDA projections and prefill metadata
 
 - Link: https://github.com/sgl-project/sglang/pull/39688
@@ -3483,33 +3593,6 @@ diff -- test/registered/unit/models/test_glm5_next_bfg_fusion.py
   - runtime: `python/sglang/srt/models/glm5_next.py` modified +149/-62
   - tests: `test/registered/unit/models/test_glm5_next_bfg_fusion.py` added +182/-0
 - Risk and verification: The diff ships test coverage in `test/registered/kernel/attention/test_kda_gate_beta_cumsum.py`, `test/registered/unit/layers/test_mamba2_track_ssm_indices.py`, `test/registered/unit/layers/test_mamba_prefill_track_metadata.py`, `test/registered/unit/models/test_glm5_next_bfg_fusion.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
-### PR #39200 - [Perf] Fuse the glm5_next mHC attn->MLP boundary
-
-- Link: https://github.com/sgl-project/sglang/pull/39200
-- Status/date: merged / 2026-09-20
-- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/glm5_next.py`; associated commits `2fa6b94e3440`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +162/-3, 256 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/models/glm5_next.py` modified +61/-1 (62 lines); hunks: -75,6 +75,10; -117,6 +121,15; symbols: swiglu_clamped, __init__, _hc_pre, hc_ffn_pre, touching `swiglu_clamped, __init__, _hc_pre`.
-- Code diff details:
-  - `python/sglang/srt/models/glm5_next.py` modified +61/-1 (62 lines); hunks: -75,6 +75,10; -117,6 +121,15; symbols: swiglu_clamped, __init__, _hc_pre, hc_ffn_pre
-- Key code excerpts:
-
-```diff
-diff -- python/sglang/srt/models/glm5_next.py
-@@ -75,6 +75,10 @@
-+from sglang.srt.models.deepseek_common.amd.deepseek_v4_fused_mhc import (
-+    apply_mhc_post_pre_boundary,
-+    is_cross_layer_mhc_fusion_enabled,
-+)
-@@ -117,6 +121,15 @@
-+# Matches DeepSeek-V4's _MHC_POST_MULT_VALUE; the fused and unfused boundaries
-```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/models/glm5_next.py` modified +61/-1
-- Risk and verification: The diff ships test coverage in `test/registered/kernels/ops/layernorm/test_mhc_kernels.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #40570 - [AMD] Enable HiCache for GLM-5.2 MI355X throughput recipe
 
@@ -3580,6 +3663,43 @@ diff -- test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py
   - tests: `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py` added +397/-0
 - Risk and verification: The diff ships test coverage in `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py`, `test/registered/unit/layers/quantization/test_fp8_moe_runner_ownership.py`, `test/registered/unit/layers/quantization/test_quark_config.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
+### PR #39779 - [AMD] [GLM-5.3-Flash Day 0] Load the MXFP4 MTP draft layer
+
+- Link: https://github.com/sgl-project/sglang/pull/39779
+- Status/date: merged / 2026-09-22
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/glm5_next_nextn.py`, `test/registered/unit/models/test_glm5_next_modelopt.py`; associated commits `c19dc43cc732`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +147/-4, 193 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/models/test_glm5_next_modelopt.py` modified +18/-0 (18 lines); hunks: -5,6 +5,7; -99,6 +100,23 @@ def test_radixark_uniform_fp4_shared_experts_keep_fusion(self):; symbols: test_radixark_uniform_fp4_shared_experts_keep_fusion, test_nextn_mapper_routes_checkpoint_names_to_runtime_modules, touching `test_radixark_uniform_fp4_shared_experts_keep_fusion, test_nextn_mapper_routes_checkpoint_names_to_runtime_modules`; `python/sglang/srt/models/glm5_next_nextn.py` modified +12/-4 (16 lines); hunks: -25,10 +25,18 @@ class Glm5NextForConditionalGenerationNextN(DeepseekV3ForCau...; symbols: Glm5NextForConditionalGenerationNextN, get_hf_to_sglang_mapper, _resolve_nextn_quant_config, touching `Glm5NextForConditionalGenerationNextN, get_hf_to_sglang_mapper, _resolve_nextn_quant_config`.
+- Code diff details:
+  - `test/registered/unit/models/test_glm5_next_modelopt.py` modified +18/-0 (18 lines); hunks: -5,6 +5,7; -99,6 +100,23 @@ def test_radixark_uniform_fp4_shared_experts_keep_fusion(self):; symbols: test_radixark_uniform_fp4_shared_experts_keep_fusion, test_nextn_mapper_routes_checkpoint_names_to_runtime_modules
+  - `python/sglang/srt/models/glm5_next_nextn.py` modified +12/-4 (16 lines); hunks: -25,10 +25,18 @@ class Glm5NextForConditionalGenerationNextN(DeepseekV3ForCau...; symbols: Glm5NextForConditionalGenerationNextN, get_hf_to_sglang_mapper, _resolve_nextn_quant_config
+- Key code excerpts:
+
+```diff
+diff -- test/registered/unit/models/test_glm5_next_modelopt.py
+@@ -5,6 +5,7 @@
++from sglang.srt.models.glm5_next_nextn import Glm5NextForConditionalGenerationNextN
+@@ -99,6 +100,23 @@ def test_radixark_uniform_fp4_shared_experts_keep_fusion(self):
++    def test_nextn_mapper_routes_checkpoint_names_to_runtime_modules(self):
++        """Draft quant lookups miss unless checkpoint names reach NextN module paths."""
++        mapper = Glm5NextForConditionalGenerationNextN.get_hf_to_sglang_mapper(
++            self._hf_config()
+diff -- python/sglang/srt/models/glm5_next_nextn.py
+@@ -25,10 +25,18 @@ class Glm5NextForConditionalGenerationNextN(DeepseekV3ForCausalLMNextN):
+-        return WeightsMapper(
+-            orig_to_new_substr={
+-                f"model.layers.{text_config.num_hidden_layers}": "model.decoder",
+-            },
++        n = text_config.num_hidden_layers
++        # lookups arrive as checkpoint and normalized names, so every rule has both forms
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/models/test_glm5_next_modelopt.py` modified +18/-0
+  - runtime: `python/sglang/srt/models/glm5_next_nextn.py` modified +12/-4
+- Risk and verification: The diff ships test coverage in `test/registered/unit/layers/quantization/test_quark_config.py`, `test/registered/unit/models/test_glm5_next_modelopt.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
 ### PR #40497 - [Docs] GLM-5.3/5.3-Flash cookbooks: enable reasoning/tool-call parsers by default via auto
 
 - Link: https://github.com/sgl-project/sglang/pull/40497
@@ -3619,43 +3739,6 @@ diff -- docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx
 - Extracted files (not manually reviewed):
   - docs: `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +38/-56; `docs/src/snippets/configs/zai-org/glm-5.3.jsx` modified +36/-9; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +5/-5; `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +4/-4
 - Risk and verification: This is mostly docs/examples in `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
-
-### PR #39779 - [AMD] [GLM-5.3-Flash Day 0] Load the MXFP4 MTP draft layer
-
-- Link: https://github.com/sgl-project/sglang/pull/39779
-- Status/date: merged / 2026-09-22
-- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/glm5_next_nextn.py`, `test/registered/unit/models/test_glm5_next_modelopt.py`; associated commits `c19dc43cc732`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +147/-4, 193 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `test/registered/unit/models/test_glm5_next_modelopt.py` modified +18/-0 (18 lines); hunks: -5,6 +5,7; -99,6 +100,23 @@ def test_radixark_uniform_fp4_shared_experts_keep_fusion(self):; symbols: test_radixark_uniform_fp4_shared_experts_keep_fusion, test_nextn_mapper_routes_checkpoint_names_to_runtime_modules, touching `test_radixark_uniform_fp4_shared_experts_keep_fusion, test_nextn_mapper_routes_checkpoint_names_to_runtime_modules`; `python/sglang/srt/models/glm5_next_nextn.py` modified +12/-4 (16 lines); hunks: -25,10 +25,18 @@ class Glm5NextForConditionalGenerationNextN(DeepseekV3ForCau...; symbols: Glm5NextForConditionalGenerationNextN, get_hf_to_sglang_mapper, _resolve_nextn_quant_config, touching `Glm5NextForConditionalGenerationNextN, get_hf_to_sglang_mapper, _resolve_nextn_quant_config`.
-- Code diff details:
-  - `test/registered/unit/models/test_glm5_next_modelopt.py` modified +18/-0 (18 lines); hunks: -5,6 +5,7; -99,6 +100,23 @@ def test_radixark_uniform_fp4_shared_experts_keep_fusion(self):; symbols: test_radixark_uniform_fp4_shared_experts_keep_fusion, test_nextn_mapper_routes_checkpoint_names_to_runtime_modules
-  - `python/sglang/srt/models/glm5_next_nextn.py` modified +12/-4 (16 lines); hunks: -25,10 +25,18 @@ class Glm5NextForConditionalGenerationNextN(DeepseekV3ForCau...; symbols: Glm5NextForConditionalGenerationNextN, get_hf_to_sglang_mapper, _resolve_nextn_quant_config
-- Key code excerpts:
-
-```diff
-diff -- test/registered/unit/models/test_glm5_next_modelopt.py
-@@ -5,6 +5,7 @@
-+from sglang.srt.models.glm5_next_nextn import Glm5NextForConditionalGenerationNextN
-@@ -99,6 +100,23 @@ def test_radixark_uniform_fp4_shared_experts_keep_fusion(self):
-+    def test_nextn_mapper_routes_checkpoint_names_to_runtime_modules(self):
-+        """Draft quant lookups miss unless checkpoint names reach NextN module paths."""
-+        mapper = Glm5NextForConditionalGenerationNextN.get_hf_to_sglang_mapper(
-+            self._hf_config()
-diff -- python/sglang/srt/models/glm5_next_nextn.py
-@@ -25,10 +25,18 @@ class Glm5NextForConditionalGenerationNextN(DeepseekV3ForCausalLMNextN):
--        return WeightsMapper(
--            orig_to_new_substr={
--                f"model.layers.{text_config.num_hidden_layers}": "model.decoder",
--            },
-+        n = text_config.num_hidden_layers
-+        # lookups arrive as checkpoint and normalized names, so every rule has both forms
-```
-
-- Extracted files (not manually reviewed):
-  - tests: `test/registered/unit/models/test_glm5_next_modelopt.py` modified +18/-0
-  - runtime: `python/sglang/srt/models/glm5_next_nextn.py` modified +12/-4
-- Risk and verification: The diff ships test coverage in `test/registered/unit/layers/quantization/test_quark_config.py`, `test/registered/unit/models/test_glm5_next_modelopt.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #40466 - [deepep_v2] support GLM-5.3-Flash (Glm5NextForConditionalGeneration)
 
@@ -3785,29 +3868,6 @@ diff -- docs/src/snippets/configs/zai-org/glm-5.2.jsx
   - docs: `docs/src/snippets/configs/zai-org/glm-5.2.jsx` modified +1/-1
 - Risk and verification: This is mostly docs/examples in `docs/src/snippets/configs/zai-org/glm-5.2.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
-### PR #41207 - [CI] Move GLM-5.2 layer-split test to extra-b-test-8-gpu-b300
-
-- Link: https://github.com/sgl-project/sglang/pull/41207
-- Status/date: merged / 2026-09-25
-- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/models/test_dsa_glm52_pd_mtp_cp_layersplit.py`; associated commits `3fc7a669bfe3`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +1/-1, 9 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `test/registered/e2e/models/test_dsa_glm52_pd_mtp_cp_layersplit.py` modified +1/-1 (2 lines); hunks: -20,7 +20,7.
-- Code diff details:
-  - `test/registered/e2e/models/test_dsa_glm52_pd_mtp_cp_layersplit.py` modified +1/-1 (2 lines); hunks: -20,7 +20,7
-- Key code excerpts:
-
-```diff
-diff -- test/registered/e2e/models/test_dsa_glm52_pd_mtp_cp_layersplit.py
-@@ -20,7 +20,7 @@
--register_cuda_ci(est_time=898, stage="base-c", runner_config="8-gpu-b300")
-+register_cuda_ci(est_time=898, stage="extra-b", runner_config="8-gpu-b300")
-```
-
-- Extracted files (not manually reviewed):
-  - tests: `test/registered/e2e/models/test_dsa_glm52_pd_mtp_cp_layersplit.py` modified +1/-1
-- Risk and verification: The diff ships test coverage in `test/registered/e2e/models/test_dsa_glm52_pd_mtp_cp_layersplit.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #41198 - [Refactor] Move Step-3.5, GLM5-Next, Dots3, MiniMax-M3 and Qwen3.5 onto ffn_exit
 
 - Link: https://github.com/sgl-project/sglang/pull/41198
@@ -3834,6 +3894,29 @@ diff -- python/sglang/srt/models/glm5_next.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/glm5_next.py` modified +4/-29
 - Risk and verification: The diff ships test coverage in `test/registered/unit/models/test_step3p5_dense_reduce_scatter.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #41207 - [CI] Move GLM-5.2 layer-split test to extra-b-test-8-gpu-b300
+
+- Link: https://github.com/sgl-project/sglang/pull/41207
+- Status/date: merged / 2026-09-25
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/models/test_dsa_glm52_pd_mtp_cp_layersplit.py`; associated commits `3fc7a669bfe3`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +1/-1, 9 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/e2e/models/test_dsa_glm52_pd_mtp_cp_layersplit.py` modified +1/-1 (2 lines); hunks: -20,7 +20,7.
+- Code diff details:
+  - `test/registered/e2e/models/test_dsa_glm52_pd_mtp_cp_layersplit.py` modified +1/-1 (2 lines); hunks: -20,7 +20,7
+- Key code excerpts:
+
+```diff
+diff -- test/registered/e2e/models/test_dsa_glm52_pd_mtp_cp_layersplit.py
+@@ -20,7 +20,7 @@
+-register_cuda_ci(est_time=898, stage="base-c", runner_config="8-gpu-b300")
++register_cuda_ci(est_time=898, stage="extra-b", runner_config="8-gpu-b300")
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/e2e/models/test_dsa_glm52_pd_mtp_cp_layersplit.py` modified +1/-1
+- Risk and verification: The diff ships test coverage in `test/registered/e2e/models/test_dsa_glm52_pd_mtp_cp_layersplit.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #36903 - [AMD] Add GLM-5.3-Flash MI35x nightly test
 
@@ -4008,45 +4091,6 @@ diff -- scripts/ci/slurm/recipes/mi355x-fp4/glm52/1k1k/1p1d-mtp.yaml
   - other: `scripts/ci/slurm/recipes/mi355x-fp4/glm52/1k1k/1p1d-mtp.yaml` modified +10/-0
 - Risk and verification: No explicit test file appears in the diff; future edits should add or run model loading, short generation, and parser/multimodal regression checks.
 
-### PR #41986 - [Docs] Add NVIDIA NVFP4 checkpoint to GLM-5.3-Flash cookbook
-
-- Link: https://github.com/sgl-project/sglang/pull/41986
-- Status/date: merged / 2026-10-01
-- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`; associated commits `40e1bb0f3667`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +258/-227, 648 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +227/-66 (293 lines); hunks: -19,7 +19,13 @@ export const config = {; -150,6 +156,7 @@ export const config = {; `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +30/-160 (190 lines); hunks: -210,166 +210,6 @@ export const benchmarks = [; -509,12 +349,42 @@ export const benchmarks = [; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +1/-1 (2 lines); hunks: -71,7 +71,7 @@ GLM-5.3-Flash is a natively multimodal Mixture-of-Experts mode....
-- Code diff details:
-  - `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +227/-66 (293 lines); hunks: -19,7 +19,13 @@ export const config = {; -150,6 +156,7 @@ export const config = {
-  - `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +30/-160 (190 lines); hunks: -210,166 +210,6 @@ export const benchmarks = [; -509,12 +349,42 @@ export const benchmarks = [
-  - `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +1/-1 (2 lines); hunks: -71,7 +71,7 @@ GLM-5.3-Flash is a natively multimodal Mixture-of-Experts mode...
-- Key code excerpts:
-
-```diff
-diff -- docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx
-@@ -19,7 +19,13 @@ export const config = {
--          label: "NVFP4",
-+          label: "NVFP4 (RDXA)",
-+          disabled: (s) => !["gb300", "gb200", "b200", "b300"].includes(s.hw),
-+          disableReason: "The NVFP4 W4A4 kernels are Blackwell-only; Hopper cannot serve this checkpoint.",
-+        },
-+        {
-diff -- docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx
-@@ -210,166 +210,6 @@ export const benchmarks = [
--  {
--    match: { hw: "gb300", strategy: "low-latency", quant: "nvfp4", kvDsaPair: "bf16-tilelang" },
--    sglang_version: "fe236ea6c3",
--    latencyPercentile: "Mean",
--    speed: [
--      {
-diff -- docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx
-@@ -71,7 +71,7 @@ GLM-5.3-Flash is a natively multimodal Mixture-of-Experts model built around a h
-```
-
-- Extracted files (not manually reviewed):
-  - docs: `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +227/-66; `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +30/-160; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +1/-1
-- Risk and verification: This is mostly docs/examples in `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
-
 ### PR #39273 - [AMD] [GLM-5.3-Flash] Enable FP8 and MXFP4 serving on gfx950
 
 - Link: https://github.com/sgl-project/sglang/pull/39273
@@ -4088,6 +4132,45 @@ diff -- python/sglang/srt/models/glm5_next.py
   - tests: `test/registered/unit/models/test_glm5_next_modelopt.py` modified +43/-2
   - runtime: `python/sglang/srt/models/glm5_next.py` modified +9/-3
 - Risk and verification: The diff ships test coverage in `test/registered/kernels/ops/attention/test_fused_kda_conv_recurrent_verify.py`, `test/registered/kernels/ops/attention/test_kpool_topk_transform_fused.py`, `test/registered/unit/entrypoints/openai/test_serving_chat.py`, `test/registered/unit/layers/attention/test_dsa_mqa_logits_chunking.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #41986 - [Docs] Add NVIDIA NVFP4 checkpoint to GLM-5.3-Flash cookbook
+
+- Link: https://github.com/sgl-project/sglang/pull/41986
+- Status/date: merged / 2026-10-01
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`; associated commits `40e1bb0f3667`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +258/-227, 648 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +227/-66 (293 lines); hunks: -19,7 +19,13 @@ export const config = {; -150,6 +156,7 @@ export const config = {; `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +30/-160 (190 lines); hunks: -210,166 +210,6 @@ export const benchmarks = [; -509,12 +349,42 @@ export const benchmarks = [; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +1/-1 (2 lines); hunks: -71,7 +71,7 @@ GLM-5.3-Flash is a natively multimodal Mixture-of-Experts mode....
+- Code diff details:
+  - `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +227/-66 (293 lines); hunks: -19,7 +19,13 @@ export const config = {; -150,6 +156,7 @@ export const config = {
+  - `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +30/-160 (190 lines); hunks: -210,166 +210,6 @@ export const benchmarks = [; -509,12 +349,42 @@ export const benchmarks = [
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +1/-1 (2 lines); hunks: -71,7 +71,7 @@ GLM-5.3-Flash is a natively multimodal Mixture-of-Experts mode...
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx
+@@ -19,7 +19,13 @@ export const config = {
+-          label: "NVFP4",
++          label: "NVFP4 (RDXA)",
++          disabled: (s) => !["gb300", "gb200", "b200", "b300"].includes(s.hw),
++          disableReason: "The NVFP4 W4A4 kernels are Blackwell-only; Hopper cannot serve this checkpoint.",
++        },
++        {
+diff -- docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx
+@@ -210,166 +210,6 @@ export const benchmarks = [
+-  {
+-    match: { hw: "gb300", strategy: "low-latency", quant: "nvfp4", kvDsaPair: "bf16-tilelang" },
+-    sglang_version: "fe236ea6c3",
+-    latencyPercentile: "Mean",
+-    speed: [
+-      {
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx
+@@ -71,7 +71,7 @@ GLM-5.3-Flash is a natively multimodal Mixture-of-Experts model built around a h
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +227/-66; `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +30/-160; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +1/-1
+- Risk and verification: This is mostly docs/examples in `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
 ### PR #42109 - [Docs] GLM-5.2 GB300 NVFP4: add env vars from InferenceX AgentX recipe
 
@@ -4175,6 +4258,2007 @@ diff -- python/sglang/srt/models/glm5_next.py
   - tests: `test/registered/unit/models/test_glm5_next_bfg_fusion.py` modified +65/-0
   - runtime: `python/sglang/srt/models/glm5_next.py` modified +51/-7
 - Risk and verification: The diff ships test coverage in `test/registered/unit/models/test_glm5_next_bfg_fusion.py`, `test/registered/unit/models/test_shared_experts_fusion_gates.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #42167 - [Docs] GLM-5.2: move GB300 AgentX recipe to the agentic HiCache section and drop no-op settings
+
+- Link: https://github.com/sgl-project/sglang/pull/42167
+- Status/date: merged / 2026-10-06
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`, `docs/src/snippets/configs/zai-org/glm-5.2.jsx`; associated commits `f2f0be731cdc`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +78/-41, 153 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/zai-org/glm-5.2.jsx` modified +7/-41 (48 lines); hunks: -817,55 +817,28 @@ sgl-eval run aime25 \\; -887,14 +860,7 @@ sgl-eval run aime25 \\; `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +71/-0 (71 lines); hunks: -303,3 +303,74 @@ python3 -m sglang.launch_server \.
+- Code diff details:
+  - `docs/src/snippets/configs/zai-org/glm-5.2.jsx` modified +7/-41 (48 lines); hunks: -817,55 +817,28 @@ sgl-eval run aime25 \\; -887,14 +860,7 @@ sgl-eval run aime25 \\
+  - `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +71/-0 (71 lines); hunks: -303,3 +303,74 @@ python3 -m sglang.launch_server \
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/zai-org/glm-5.2.jsx
+@@ -817,55 +817,28 @@ sgl-eval run aime25 \\
+-      env: [
+-        "SGLANG_DISABLE_TP_MEMORY_INBALANCE_CHECK=1",
+-        "SGLANG_ENABLE_THINKING=1",
+-        "SGLANG_ENABLE_UNIFIED_RADIX_TREE=1",
+-        "SGLANG_HICACHE_DEBUG_LOG=1",
+-        "SGLANG_HICACHE_DEBUG_SAMPLE_RATE=16384",
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.2.mdx
+@@ -303,3 +303,74 @@ python3 -m sglang.launch_server \
++**GB300 (TP4, single node):** one 4-GPU GB300 node serves the whole model. All three commands offload KV cache to host DRAM with `--hicache-size 135` (GB of host memory per rank,
++Low-latency (TP4, MTP 5-1-6, up to 16 concurrent requests):
++'''bash Command
++sglang serve \
++  --model-path nvidia/GLM-5.2-NVFP4 \
++  --trust-remote-code \
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/zai-org/glm-5.2.jsx` modified +7/-41; `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +71/-0
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/zai-org/glm-5.2.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #42613 - docs(cookbook): enable Top-K v2 for GLM-5.2 MI355X MTP
+
+- Link: https://github.com/sgl-project/sglang/pull/42613
+- Status/date: merged / 2026-10-06
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/configs/zai-org/glm-5.2.jsx`; associated commits `c76faa1ff290`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +4/-3, 25 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/zai-org/glm-5.2.jsx` modified +4/-3 (7 lines); hunks: -1034,12 +1034,13 @@ sgl-eval run aime25 \\; -1082,7 +1083,7 @@ sgl-eval run aime25 \\.
+- Code diff details:
+  - `docs/src/snippets/configs/zai-org/glm-5.2.jsx` modified +4/-3 (7 lines); hunks: -1034,12 +1034,13 @@ sgl-eval run aime25 \\; -1082,7 +1083,7 @@ sgl-eval run aime25 \\
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/zai-org/glm-5.2.jsx
+@@ -1034,12 +1034,13 @@ sgl-eval run aime25 \\
+-    // DSA backend: triton (SGLang's ROCm default).
++    // DSA backend: triton (SGLang's ROCm default). Five-step MTP cells select
++    // the top-k v2 indexer kernel, matching InferenceX PR #3724.
+-      env: [],
++      env: ["SGLANG_OPT_USE_TOPK_V2=1"],
+@@ -1082,7 +1083,7 @@ sgl-eval run aime25 \\
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/zai-org/glm-5.2.jsx` modified +4/-3
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/zai-org/glm-5.2.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #42693 - [GLM-5.3-Flash] Autotune MoE kernels at prefill sizes
+
+- Link: https://github.com/sgl-project/sglang/pull/42693
+- Status/date: merged / 2026-10-06
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/glm5_next.py`; associated commits `fcbbefa82a78`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +32/-0, 53 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/glm5_next.py` modified +32/-0 (32 lines); hunks: -26,6 +26,7; -51,6 +52,7; symbols: determine_num_fused_shared_experts, wants_prefill_autotune, autotune_prefill_kernels, set_eagle3_layers_to_capture, touching `determine_num_fused_shared_experts, wants_prefill_autotune, autotune_prefill_kernels`.
+- Code diff details:
+  - `python/sglang/srt/models/glm5_next.py` modified +32/-0 (32 lines); hunks: -26,6 +26,7; -51,6 +52,7; symbols: determine_num_fused_shared_experts, wants_prefill_autotune, autotune_prefill_kernels, set_eagle3_layers_to_capture
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/glm5_next.py
+@@ -26,6 +26,7 @@
++from sglang.srt.layers.dp_attention import is_dp_attention_enabled
+@@ -51,6 +52,7 @@
++    get_moe_runner_backend,
+@@ -1457,6 +1459,36 @@ def determine_num_fused_shared_experts(self):
++    def wants_prefill_autotune(self) -> bool:
++        backend = get_moe_runner_backend()
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/glm5_next.py` modified +32/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/glm5_next.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #42905 - [KDA] Default GLM-5-Next spec verify to the CuTe DSL KDA kernel
+
+- Link: https://github.com/sgl-project/sglang/pull/42905
+- Status/date: merged / 2026-10-07
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/arg_groups/glm5_next_hook.py`; associated commits `f47d89564dc2`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +43/-0, 51 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/arg_groups/glm5_next_hook.py` added +36/-0 (36 lines); hunks: -0,0 +1,36; symbols: apply_glm5_next_spec_backend_defaults, touching `apply_glm5_next_spec_backend_defaults`.
+- Code diff details:
+  - `python/sglang/srt/arg_groups/glm5_next_hook.py` added +36/-0 (36 lines); hunks: -0,0 +1,36; symbols: apply_glm5_next_spec_backend_defaults
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/arg_groups/glm5_next_hook.py
+@@ -0,0 +1,36 @@
++from __future__ import annotations
++import logging
++from typing import TYPE_CHECKING
++from sglang.srt.arg_groups.overrides import (
++    declare_resolution,
++    resolving_view,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/arg_groups/glm5_next_hook.py` added +36/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/arg_groups/glm5_next_hook.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #43015 - [Docs] GLM-5.3-Flash: measured MI355X MXFP4 agentic recipe
+
+- Link: https://github.com/sgl-project/sglang/pull/43015
+- Status/date: merged / 2026-10-07
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`; associated commits `79ef49cb6bf9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +11/-10, 59 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +8/-9 (17 lines); hunks: -136,12 +136,11 @@ export const config = {; -394,9 +393,9 @@ sgl-eval run gsm8k \\; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +3/-1 (4 lines); hunks: -29,7 +29,7 @@ Choose your hardware, then choose the operating point that mat...; -126,6 +126,8 @@ On Blackwell, the recipes default to an FP8 KV cache with TR....
+- Code diff details:
+  - `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +8/-9 (17 lines); hunks: -136,12 +136,11 @@ export const config = {; -394,9 +393,9 @@ sgl-eval run gsm8k \\
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +3/-1 (4 lines); hunks: -29,7 +29,7 @@ Choose your hardware, then choose the operating point that mat...; -126,6 +126,8 @@ On Blackwell, the recipes default to an FP8 KV cache with TR...
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx
+@@ -136,12 +136,11 @@ export const config = {
+-            ? ["--enable-hierarchical-cache", "--hicache-ratio 0.50",
+-              "--hicache-write-policy write_through", "--hicache-io-backend direct",
+-              "--hicache-mem-layout page_first_direct"]
++            ? ["--enable-hierarchical-cache", "--hicache-size 180",
++              "--hicache-write-policy write_through"]
+-            ? ["Host cache matches the measured 0.50-ratio, write-through MI355X recipe; check available RAM."]
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx
+@@ -29,7 +29,7 @@ Choose your hardware, then choose the operating point that matches your workload
+-The recommended selection is only a starting point. The same panel also lets you override the KV/DSA pairing, multimodal feature transport, Breakable Cuda Graph, and HiCache tiers
++The recommended selection is only a starting point. The same panel also lets you override the KV/DSA pairing, multimodal feature transport, Breakable Cuda Graph, and HiCache tiers
+@@ -126,6 +126,8 @@ On Blackwell, the recipes default to an FP8 KV cache with TRT-LLM DSA: on GB300
++For agentic MXFP4 serving on MI355X, select **Low Latency** with **L1 + L2**. The host tier uses `--hicache-size 180` (about 190 GB of host memory per rank once the KDA state and
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +8/-9; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +3/-1
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #42726 - [Docs] Cookbook: interactive SemiAnalysis InferenceX AgentX launches for GLM-5.2, DeepSeek-V4 and DeepSeek-V4.1
+
+- Link: https://github.com/sgl-project/sglang/pull/42726
+- Status/date: merged / 2026-10-08
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`, `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`; associated commits `7b6b6ee25eed`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +16341/-255, 1160 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` added +5061/-0 (5061 lines); `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +14/-102 (116 lines); hunks: -49,7 +49,7 @@ import { Deployment } from "/src/snippets/_deployment.jsx";; -67,6 +67,19 @@ import { Playground } from "/src/snippets/_playground.jsx";.
+- Code diff details:
+  - `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` added +5061/-0 (5061 lines)
+  - `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +14/-102 (116 lines); hunks: -49,7 +49,7 @@ import { Deployment } from "/src/snippets/_deployment.jsx";; -67,6 +67,19 @@ import { Playground } from "/src/snippets/_playground.jsx";
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.2.mdx
+@@ -49,7 +49,7 @@ import { Deployment } from "/src/snippets/_deployment.jsx";
+-<Deployment config={config} benchmarks={benchmarks} />
++<Deployment config={config} benchmarks={benchmarks} agenticLink="agentic-long-context-deployment" />
+@@ -67,6 +67,19 @@ import { Playground } from "/src/snippets/_playground.jsx";
++## Agentic Long-Context Deployment
++Agentic workloads, such as coding agents and other multi-turn, tool-using assistants, send long prompts whose prefixes grow and repeat from turn to turn. Serving them well depends
++- **Router.** Each configuration was submitted behind one front door: Dynamo (`dynamo.frontend` with `dynamo.sglang` workers) or SGLang (`sglang.launch_server`, behind `sglang_rou
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` added +5061/-0; `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +14/-102
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #42044 - [CP] GLM-5.3-Flash Prefill CP implemented on layer boundaries
+
+- Link: https://github.com/sgl-project/sglang/pull/42044
+- Status/date: merged / 2026-10-09
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `python/sglang/srt/configs/glm5_next.py`, `python/sglang/srt/models/glm5_next.py`, `python/sglang/srt/models/glm5_next_nextn.py`; associated commits `33bffcd490f8`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 21 files, +590/-96, 1151 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/glm5_next.py` modified +85/-23 (108 lines); hunks: -30,6 +30,7; -68,6 +69,7; symbols: __init__, touching `__init__`; `python/sglang/srt/models/glm5_next_nextn.py` modified +9/-0 (9 lines); hunks: -22,6 +22,15; symbols: Glm5NextForConditionalGenerationNextN, prepare_cp_inputs, get_hf_to_sglang_mapper, touching `Glm5NextForConditionalGenerationNextN, prepare_cp_inputs, get_hf_to_sglang_mapper`; `python/sglang/srt/configs/glm5_next.py` modified +3/-2 (5 lines); hunks: -4,7 +4,6; -262,8 +261,10 @@ def full_attention_layer_ids(self):; symbols: full_attention_layer_ids, mamba2_cache_params, touching `full_attention_layer_ids, mamba2_cache_params`; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +33/-2 (35 lines); hunks: -130,7 +130,7 @@ For agentic MXFP4 serving on MI355X, select **Low Latency**...; -202,7 +202,38 @@ This topology served image requests and videos up to 238,08....
+- Code diff details:
+  - `python/sglang/srt/models/glm5_next.py` modified +85/-23 (108 lines); hunks: -30,6 +30,7; -68,6 +69,7; symbols: __init__
+  - `python/sglang/srt/models/glm5_next_nextn.py` modified +9/-0 (9 lines); hunks: -22,6 +22,15; symbols: Glm5NextForConditionalGenerationNextN, prepare_cp_inputs, get_hf_to_sglang_mapper
+  - `python/sglang/srt/configs/glm5_next.py` modified +3/-2 (5 lines); hunks: -4,7 +4,6; -262,8 +261,10 @@ def full_attention_layer_ids(self):; symbols: full_attention_layer_ids, mamba2_cache_params
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +33/-2 (35 lines); hunks: -130,7 +130,7 @@ For agentic MXFP4 serving on MI355X, select **Low Latency**...; -202,7 +202,38 @@ This topology served image requests and videos up to 238,08...
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/glm5_next.py
+@@ -30,6 +30,7 @@
++    SumGroup,
+@@ -68,6 +69,7 @@
++    prepare_mm_inputs,
+@@ -395,7 +397,13 @@ def __init__(
+-        head_shard_size = get_parallel().attn_tp_size
++        from sglang.srt.runtime_context import (
+diff -- python/sglang/srt/models/glm5_next_nextn.py
+@@ -22,6 +22,15 @@
++    def prepare_cp_inputs(self, forward_batch, **kwargs):
++        # The worker has rotated the target's multimodal embeddings per request.
++        # Fill each appended token while indices still address full sequences,
++        # then let the runner shard embeddings and target states together.
++        input_embeds = self.model.embed_input_ids(
++            forward_batch.input_ids, forward_batch
+diff -- python/sglang/srt/configs/glm5_next.py
+@@ -4,7 +4,6 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/glm5_next.py` modified +85/-23; `python/sglang/srt/models/glm5_next_nextn.py` modified +9/-0; `python/sglang/srt/configs/glm5_next.py` modified +3/-2
+  - docs: `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +33/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/glm5_next.py`, `python/sglang/srt/models/glm5_next_nextn.py`, `python/sglang/srt/configs/glm5_next.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #43083 - [Docs] Cookbook: AgentX launches for Qwen3.5 / Qwen3.8-Flash-Next; refresh GLM-5.2, DeepSeek-V4, DeepSeek-V4.1
+
+- Link: https://github.com/sgl-project/sglang/pull/43083
+- Status/date: merged / 2026-10-09
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`; associated commits `1fc6b8962c02`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 9 files, +14703/-1042, 5223 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +424/-162 (586 lines); hunks: -1,37 +1,57; -232,10 +252,10 @@ export const agentx = {.
+- Code diff details:
+  - `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +424/-162 (586 lines); hunks: -1,37 +1,57; -232,10 +252,10 @@ export const agentx = {
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/agentx/zai-org/glm-5.2.jsx
+@@ -1,37 +1,57 @@
+-// (SemiAnalysisAI/InferenceX main@0259609ce99d plus open PRs #3187, #3598, #3631, #3659, #3745), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@ceb50ba21208 plus open PRs #2978, #3606, #3701, #3744, #3782, #3816, #3817, #3836, #3840), with SA-specific settings removed.
+- "generatedOn": "2026-10-06",
++ "generatedOn": "2026-10-08",
+-  "main": "0259609ce99d0f4f7bd7180c3b3436e4f0334a46",
++  "main": "ceb50ba212080174e0563d2be1db9b0d654ab2ef",
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +424/-162
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #42845 - [GLM-5.3-Flash] Enable breakable prefill CUDA graph by default
+
+- Link: https://github.com/sgl-project/sglang/pull/42845
+- Status/date: merged / 2026-10-09
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/models/test_glm53_flash_b200.py`; associated commits `72eab59bf639`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +6/-35, 83 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/e2e/models/test_glm53_flash_b200.py` modified +0/-2 (2 lines); hunks: -107,8 +107,6 @@ class TestGLM53FlashB200HighThroughput(; symbols: TestGLM53FlashB200HighThroughput, touching `TestGLM53FlashB200HighThroughput`; `python/sglang/srt/arg_groups/cuda_graph_hook.py` modified +6/-30 (36 lines); hunks: -288,9 +288,12 @@ def disable_breakable_cudagraph_if_incompatible(server_args...; -409,33 +412,6 @@ def disable_prefill_cuda_graph_for_deepseek_trtllm_mla(serv...; symbols: disable_breakable_cudagraph_if_incompatible, disable_prefill_cuda_graph_for_deepseek_trtllm_mla, apply_glm5_prefill_cuda_graph_policy, apply_deepep_adjustments, touching `disable_breakable_cudagraph_if_incompatible, disable_prefill_cuda_graph_for_deepseek_trtllm_mla, apply_glm5_prefill_cuda_graph_policy`; `python/sglang/srt/arg_groups/pipeline.py` modified +0/-2 (2 lines); hunks: -162,7 +162,6 @@ def run_resolution_pipeline(server_args: Any) -> None:; -239,7 +238,6 @@ def run_resolution_pipeline(server_args: Any) -> None:; symbols: run_resolution_pipeline, touching `run_resolution_pipeline`; `python/sglang/srt/arg_groups/resolution_hooks.py` modified +0/-1 (1 lines); hunks: -56,7 +56,6.
+- Code diff details:
+  - `test/registered/e2e/models/test_glm53_flash_b200.py` modified +0/-2 (2 lines); hunks: -107,8 +107,6 @@ class TestGLM53FlashB200HighThroughput(; symbols: TestGLM53FlashB200HighThroughput
+  - `python/sglang/srt/arg_groups/cuda_graph_hook.py` modified +6/-30 (36 lines); hunks: -288,9 +288,12 @@ def disable_breakable_cudagraph_if_incompatible(server_args...; -409,33 +412,6 @@ def disable_prefill_cuda_graph_for_deepseek_trtllm_mla(serv...; symbols: disable_breakable_cudagraph_if_incompatible, disable_prefill_cuda_graph_for_deepseek_trtllm_mla, apply_glm5_prefill_cuda_graph_policy, apply_deepep_adjustments
+  - `python/sglang/srt/arg_groups/pipeline.py` modified +0/-2 (2 lines); hunks: -162,7 +162,6 @@ def run_resolution_pipeline(server_args: Any) -> None:; -239,7 +238,6 @@ def run_resolution_pipeline(server_args: Any) -> None:; symbols: run_resolution_pipeline
+  - `python/sglang/srt/arg_groups/resolution_hooks.py` modified +0/-1 (1 lines); hunks: -56,7 +56,6
+- Key code excerpts:
+
+```diff
+diff -- test/registered/e2e/models/test_glm53_flash_b200.py
+@@ -107,8 +107,6 @@ class TestGLM53FlashB200HighThroughput(
+-        "--cuda-graph-backend-prefill",
+-        "breakable",
+diff -- python/sglang/srt/arg_groups/cuda_graph_hook.py
+@@ -288,9 +288,12 @@ def disable_breakable_cudagraph_if_incompatible(server_args: Any):
+-            # GLM-5.3 Flash supports explicit BCG opt-in, but stays off by
+-            # default like other KDA models. Explicit backends skip these rules.
+-            lambda: uses_kda_attention(model_config_of(server_args).hf_config),
++            # GLM-5.3 Flash is BCG-validated; other KDA models stay off by default.
++            lambda: (
++                uses_kda_attention(model_config_of(server_args).hf_config)
+diff -- python/sglang/srt/arg_groups/pipeline.py
+@@ -162,7 +162,6 @@ def run_resolution_pipeline(server_args: Any) -> None:
+-        apply_glm5_prefill_cuda_graph_policy,
+@@ -239,7 +238,6 @@ def run_resolution_pipeline(server_args: Any) -> None:
+-    run_hook(apply_glm5_prefill_cuda_graph_policy, server_args)
+diff -- python/sglang/srt/arg_groups/resolution_hooks.py
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/e2e/models/test_glm53_flash_b200.py` modified +0/-2
+  - runtime: `python/sglang/srt/arg_groups/cuda_graph_hook.py` modified +6/-30; `python/sglang/srt/arg_groups/pipeline.py` modified +0/-2; `python/sglang/srt/arg_groups/resolution_hooks.py` modified +0/-1
+- Risk and verification: The selected diff files include tests in `test/registered/e2e/models/test_glm53_flash_b200.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #43802 - [Docs] Update GLM-5.3-Flash playground: B300 default, CP8, EP and PD
+
+- Link: https://github.com/sgl-project/sglang/pull/43802
+- Status/date: merged / 2026-10-12
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`; associated commits `450837e770ce`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +92/-32, 245 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +56/-26 (82 lines); hunks: -1,7 +1,7; -270,7 +270,16 @@ sgl-eval run gsm8k \\; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +6/-2 (8 lines); hunks: -22,7 +22,7 @@ For MI355X, follow the [AMD GPU installation guide](/docs/hard...; -45,7 +45,7 @@ Generated commands leave `--mamba-full-memory-ratio` at its `0....
+- Code diff details:
+  - `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +56/-26 (82 lines); hunks: -1,7 +1,7; -270,7 +270,16 @@ sgl-eval run gsm8k \\
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +6/-2 (8 lines); hunks: -22,7 +22,7 @@ For MI355X, follow the [AMD GPU installation guide](/docs/hard...; -45,7 +45,7 @@ Generated commands leave `--mamba-full-memory-ratio` at its `0...
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx
+@@ -1,7 +1,7 @@
+-  supportedHardware: ["gb300", "h100", "h200", "b200", "b300", "gb200", "mi355x"],
++  supportedHardware: ["b300", "gb300", "h100", "h200", "b200", "gb200", "mi355x"],
+@@ -270,7 +270,16 @@ sgl-eval run gsm8k \\
+-        { id: "cp", label: "CP", values: [null, 1, 2, 4] },
++        {
++          id: "cp", label: "CP",
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx
+@@ -22,7 +22,7 @@ For MI355X, follow the [AMD GPU installation guide](/docs/hardware-platforms/amd
+-Choose your hardware, then choose the operating point that matches your workload:
++The cookbook opens on **B300**. Choose your hardware, then choose the operating point that matches your workload:
+@@ -45,7 +45,7 @@ Generated commands leave `--mamba-full-memory-ratio` at its `0.9` default, which
+-Use the Playground for lower-level tuning such as attention parallelism, MoE communication, speculative decoding, and reasoning or tool parsers. It inherits every selection from t
++Use the Playground for lower-level tuning such as attention parallelism, MoE communication, PD disaggregation, speculative decoding, and reasoning or tool parsers. It inherits eve
+@@ -206,6 +206,8 @@ Install `torchcodec` for video and see the [encoder disaggregation guide](/docs/
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +56/-26; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +6/-2
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #43799 - [Docs] Cookbook: refresh SemiAnalysis AgentX launches (GLM-5.2 B300, DeepSeek-V4.1 GB300)
+
+- Link: https://github.com/sgl-project/sglang/pull/43799
+- Status/date: merged / 2026-10-12
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`; associated commits `b0c84d45189a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +1624/-590, 3227 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +223/-136 (359 lines); hunks: -1,28 +1,28; -34,23 +34,18 @@ export const agentx = {.
+- Code diff details:
+  - `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +223/-136 (359 lines); hunks: -1,28 +1,28; -34,23 +34,18 @@ export const agentx = {
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/agentx/zai-org/glm-5.2.jsx
+@@ -1,28 +1,28 @@
+-// (SemiAnalysisAI/InferenceX main@ceb50ba21208 plus open PRs #2978, #3606, #3701, #3744, #3782, #3816, #3817, #3836, #3840), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@4f00011e81e6 plus open PRs #2978, #3606, #3701, #3817, #3836, #3859, #3860, #3890), with SA-specific settings removed.
+- "generatedOn": "2026-10-08",
++ "generatedOn": "2026-10-12",
+-  "main": "ceb50ba212080174e0563d2be1db9b0d654ab2ef",
++  "main": "4f00011e81e6d9eb9bda5c0f6870b58d2254f40b",
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +223/-136
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #43983 - [Docs] Cookbook: refresh SemiAnalysis AgentX launches (DeepSeek-V4.1 GB200/GB300, GLM-5.2 FP8 B300)
+
+- Link: https://github.com/sgl-project/sglang/pull/43983
+- Status/date: merged / 2026-10-13
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`; associated commits `dbad07a06fbe`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +451/-845, 2033 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +111/-43 (154 lines); hunks: -1,52 +1,47; -2513,10 +2508,10 @@ export const agentx = {.
+- Code diff details:
+  - `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +111/-43 (154 lines); hunks: -1,52 +1,47; -2513,10 +2508,10 @@ export const agentx = {
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/agentx/zai-org/glm-5.2.jsx
+@@ -1,52 +1,47 @@
+-// (SemiAnalysisAI/InferenceX main@4f00011e81e6 plus open PRs #2978, #3606, #3701, #3817, #3836, #3859, #3860, #3890), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@029d019d1b4b plus open PRs #2978, #3606, #3817, #3836, #3859, #3860, #3927), with SA-specific settings removed.
+-  "main": "4f00011e81e6d9eb9bda5c0f6870b58d2254f40b",
++  "main": "029d019d1b4bb89717ca8db137e6000d8e6bf583",
+-   "2978": {
+-    "run": "https://github.com/SemiAnalysisAI/InferenceX/actions/runs/34548026742",
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +111/-43
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #43975 - [CI] Use sgl-eval for GLM-5.3-Flash GSM8K tests
+
+- Link: https://github.com/sgl-project/sglang/pull/43975
+- Status/date: merged / 2026-10-13
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/models/test_glm53_flash_b200.py`; associated commits `195cb7afb49f`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +45/-22, 130 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/e2e/models/test_glm53_flash_b200.py` modified +24/-12 (36 lines); hunks: -75,12 +75,14 @@ class TestGLM53FlashB200LowLatency(; -100,9 +102,14 @@ class TestGLM53FlashB200HighThroughput(; symbols: TestGLM53FlashB200LowLatency, TestGLM53FlashB200HighThroughput, TestGLM53FlashB200DFlash2, touching `TestGLM53FlashB200LowLatency, TestGLM53FlashB200HighThroughput, TestGLM53FlashB200DFlash2`.
+- Code diff details:
+  - `test/registered/e2e/models/test_glm53_flash_b200.py` modified +24/-12 (36 lines); hunks: -75,12 +75,14 @@ class TestGLM53FlashB200LowLatency(; -100,9 +102,14 @@ class TestGLM53FlashB200HighThroughput(; symbols: TestGLM53FlashB200LowLatency, TestGLM53FlashB200HighThroughput, TestGLM53FlashB200DFlash2
+- Key code excerpts:
+
+```diff
+diff -- test/registered/e2e/models/test_glm53_flash_b200.py
+@@ -75,12 +75,14 @@ class TestGLM53FlashB200LowLatency(
+-    gsm8k_score_threshold = 0.93
+-    # Match the established DSA+MTP accuracy workload. The generic 200-question,
+-    # 5-shot defaults leave a single question worth 0.5 percentage points and
+-    # make this tight quality floor unnecessarily sensitive to kernel numerics.
+-    gsm8k_num_examples = 500
+-    gsm8k_num_shots = 20
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/e2e/models/test_glm53_flash_b200.py` modified +24/-12
+- Risk and verification: The selected diff files include tests in `test/registered/e2e/models/test_glm53_flash_b200.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #41790 - [DSA] Q8KV8 FP8 Sparse Prefill on GLM-5.3-Flash with BF16 KV Cache
+
+- Link: https://github.com/sgl-project/sglang/pull/41790
+- Status/date: merged / 2026-10-13
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`; associated commits `5100f8d11d1d`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +752/-63, 1013 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +22/-2 (24 lines); hunks: -91,6 +91,22 @@ export const config = {; -927,7 +943,9 @@ sgl-eval run gsm8k \\; `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +6/-0 (6 lines); hunks: -265,6 +265,12 @@ export const benchmarks = [; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +2/-0 (2 lines); hunks: -122,6 +122,8 @@ Keep the checkpoint's KDA lower-bound setting unchanged. In...; `python/sglang/srt/layers/attention/dsa_backend.py` modified +172/-49 (221 lines); hunks: -21,13 +21,15; -404,6 +406,77 @@ def _resolve_dsa_triton_union(*, union: int, deterministic:...; symbols: _resolve_dsa_triton_union, _validate_flashmla_sparse_q8_backend, DeepseekSparseAttnBackend, __init__, touching `_resolve_dsa_triton_union, _validate_flashmla_sparse_q8_backend, DeepseekSparseAttnBackend`.
+- Code diff details:
+  - `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +22/-2 (24 lines); hunks: -91,6 +91,22 @@ export const config = {; -927,7 +943,9 @@ sgl-eval run gsm8k \\
+  - `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +6/-0 (6 lines); hunks: -265,6 +265,12 @@ export const benchmarks = [
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +2/-0 (2 lines); hunks: -122,6 +122,8 @@ Keep the checkpoint's KDA lower-bound setting unchanged. In...
+  - `python/sglang/srt/layers/attention/dsa_backend.py` modified +172/-49 (221 lines); hunks: -21,13 +21,15; -404,6 +406,77 @@ def _resolve_dsa_triton_union(*, union: int, deterministic:...; symbols: _resolve_dsa_triton_union, _validate_flashmla_sparse_q8_backend, DeepseekSparseAttnBackend, __init__
+  - `python/sglang/srt/layers/attention/dsa/dsa_backend_kpool.py` modified +9/-0 (9 lines); hunks: -39,6 +39,15 @@ def _check_kpool_tail_backend(; symbols: _check_kpool_tail_backend
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx
+@@ -91,6 +91,22 @@ export const config = {
++        // Order matters: a disabled pick is re-seated onto the first enabled
++        // option, so this entry must stay after BF16 + TileLang to keep the
++        // Hopper default unchanged.
++        {
++          id: "bf16-q8-prefill",
++          label: "BF16 + Q8 sparse prefill",
+diff -- docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx
+@@ -265,6 +265,12 @@ export const benchmarks = [
++  // BF16 + Q8 sparse prefill has only a relative A/B so far; these empty entries outrank the hw + strategy rows above.
++  // A defaultAccuracy added to glm-5.3-flash.jsx would show on them as if it were measured.
++  { match: { hw: "h200", strategy: "low-latency", kvDsaPair: "bf16-q8-prefill" } },
++  { match: { hw: "h200", strategy: "high-throughput", kvDsaPair: "bf16-q8-prefill" } },
++  { match: { hw: "h100", strategy: "low-latency", kvDsaPair: "bf16-q8-prefill" } },
++  { match: { hw: "h100", strategy: "high-throughput", kvDsaPair: "bf16-q8-prefill" } },
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx
+@@ -122,6 +122,8 @@ Keep the checkpoint's KDA lower-bound setting unchanged. In particular, do not o
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +22/-2; `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +6/-0; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +2/-0
+  - runtime: `python/sglang/srt/layers/attention/dsa_backend.py` modified +172/-49; `python/sglang/srt/layers/attention/dsa/dsa_backend_kpool.py` modified +9/-0; `python/sglang/kernels/ops/attention/dsa/dequant_k_cache.py` modified +103/-7; `python/sglang/kernels/ops/kvcache/cache_ops.py` modified +8/-4
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/attention/dsa_backend.py`, `python/sglang/srt/layers/attention/dsa/dsa_backend_kpool.py`, `python/sglang/kernels/ops/attention/dsa/dequant_k_cache.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #43735 - [DCP] Decode context parallelism for DSA (GLM-5.2 / GLM-5.3) with MTP
+
+- Link: https://github.com/sgl-project/sglang/pull/43735
+- Status/date: merged / 2026-10-13
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/dcp/test_glm53_dcp2.py`; associated commits `8bf145d11903`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 26 files, +565/-88, 1241 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/dcp/test_glm53_dcp2.py` added +22/-0 (22 lines); hunks: -0,0 +1,22; symbols: TestGLM53NVFP4DCP2MTP, touching `TestGLM53NVFP4DCP2MTP`; `python/sglang/srt/layers/attention/dsa/dsa_dcp.py` added +118/-0 (118 lines); hunks: -0,0 +1,118; symbols: trtllm_rows_per_call, DcpPageTableCache, localize_dcp_page_table, dcp_trtllm_sparse_attention, touching `trtllm_rows_per_call, DcpPageTableCache, localize_dcp_page_table`; `python/sglang/srt/layers/attention/dsa_backend.py` modified +55/-11 (66 lines); hunks: -58,6 +58,11; -456,6 +461,13 @@ def __init__(; symbols: __init__, _multi_ctas_kv_counter_for, _ensure_multi_ctas_kv_counter_capacity, touching `__init__, _multi_ctas_kv_counter_for, _ensure_multi_ctas_kv_counter_capacity`; `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py` modified +31/-19 (50 lines); hunks: -92,15 +92,6 @@ def _select_local_dcp_heads_for_autotune(; -131,6 +122,26 @@ def _apply_attention_output_gate(module, attn_output, gate):; symbols: _select_local_dcp_heads_for_autotune, is_dcp_mla_decode_phase, is_mla_dcp_lse_base_on_e, _apply_attention_output_gate, touching `_select_local_dcp_heads_for_autotune, is_dcp_mla_decode_phase, is_mla_dcp_lse_base_on_e`.
+- Code diff details:
+  - `test/registered/dcp/test_glm53_dcp2.py` added +22/-0 (22 lines); hunks: -0,0 +1,22; symbols: TestGLM53NVFP4DCP2MTP
+  - `python/sglang/srt/layers/attention/dsa/dsa_dcp.py` added +118/-0 (118 lines); hunks: -0,0 +1,118; symbols: trtllm_rows_per_call, DcpPageTableCache, localize_dcp_page_table, dcp_trtllm_sparse_attention
+  - `python/sglang/srt/layers/attention/dsa_backend.py` modified +55/-11 (66 lines); hunks: -58,6 +58,11; -456,6 +461,13 @@ def __init__(; symbols: __init__, _multi_ctas_kv_counter_for, _ensure_multi_ctas_kv_counter_capacity
+  - `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py` modified +31/-19 (50 lines); hunks: -92,15 +92,6 @@ def _select_local_dcp_heads_for_autotune(; -131,6 +122,26 @@ def _apply_attention_output_gate(module, attn_output, gate):; symbols: _select_local_dcp_heads_for_autotune, is_dcp_mla_decode_phase, is_mla_dcp_lse_base_on_e, _apply_attention_output_gate
+  - `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_rocm.py` modified +11/-13 (24 lines); hunks: -51,7 +51,6; -441,7 +440,7 @@ def _can_fuse_bmm_rope_cat_and_cache(attn: DeepseekV2Attenti...; symbols: _can_fuse_bmm_rope_cat_and_cache, forward_absorb_rocm_prepare
+- Key code excerpts:
+
+```diff
+diff -- test/registered/dcp/test_glm53_dcp2.py
+@@ -0,0 +1,22 @@
++import unittest
++from sglang.test.ci.ci_register import register_cuda_ci
++from sglang.test.kits.eval_accuracy_kit import GSM8KMixin
++from sglang.test.server_fixtures.dsa_mtp_fixture import (
++    DsaMtpEvalConfigDefaults,
++    DsaMtpServerBase,
+diff -- python/sglang/srt/layers/attention/dsa/dsa_dcp.py
+@@ -0,0 +1,118 @@
++from __future__ import annotations
++from typing import Optional
++import msgspec
++import torch
++from sglang.kernels.ops.attention.dsa.transform_index import (
++    transform_index_page_table_dcp,
+diff -- python/sglang/srt/layers/attention/dsa_backend.py
+@@ -58,6 +58,11 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/dcp/test_glm53_dcp2.py` added +22/-0
+  - runtime: `python/sglang/srt/layers/attention/dsa/dsa_dcp.py` added +118/-0; `python/sglang/srt/layers/attention/dsa_backend.py` modified +55/-11; `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py` modified +31/-19; `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_rocm.py` modified +11/-13; `python/sglang/srt/layers/attention/dsa/dsa_indexer.py` modified +9/-9; `python/sglang/srt/model_executor/pool_configurator.py` modified +4/-8
+- Risk and verification: The selected diff files include tests in `test/registered/dcp/test_glm53_dcp2.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #44098 - [GLM-5.3-Flash] Drop the NextN layer from the KDA state pool
+
+- Link: https://github.com/sgl-project/sglang/pull/44098
+- Status/date: merged / 2026-10-14
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/configs/glm5_next.py`; associated commits `7f0434e4af02`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +3/-11, 32 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/configs/glm5_next.py` modified +0/-5 (5 lines); hunks: -250,11 +250,6 @@ def is_kda_layer(self, layer_idx: int):; symbols: is_kda_layer, linear_layer_ids, nextn_layer_ids, full_attention_layer_ids, touching `is_kda_layer, linear_layer_ids, nextn_layer_ids`.
+- Code diff details:
+  - `python/sglang/srt/configs/glm5_next.py` modified +0/-5 (5 lines); hunks: -250,11 +250,6 @@ def is_kda_layer(self, layer_idx: int):; symbols: is_kda_layer, linear_layer_ids, nextn_layer_ids, full_attention_layer_ids
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/configs/glm5_next.py
+@@ -250,11 +250,6 @@ def is_kda_layer(self, layer_idx: int):
+-    @property
+-    def nextn_layer_ids(self):
+-        num_nextn_layers = self.num_nextn_predict_layers or 0
+-        return [self.num_hidden_layers + i for i in range(num_nextn_layers)]
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/configs/glm5_next.py` modified +0/-5
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/configs/glm5_next.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #44192 - [CI] glm5.2: Temporarily disable PD HiSparse+MTP B300 test
+
+- Link: https://github.com/sgl-project/sglang/pull/44192
+- Status/date: merged / 2026-10-14
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/models/test_dsa_glm52_hisparse.py`; associated commits `ff8d964cf5b6`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +8/-1, 20 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/e2e/models/test_dsa_glm52_hisparse.py` modified +8/-1 (9 lines); hunks: -10,11 +10,18; symbols: TestGLM52PDHiSparseSpec, touching `TestGLM52PDHiSparseSpec`.
+- Code diff details:
+  - `test/registered/e2e/models/test_dsa_glm52_hisparse.py` modified +8/-1 (9 lines); hunks: -10,11 +10,18; symbols: TestGLM52PDHiSparseSpec
+- Key code excerpts:
+
+```diff
+diff -- test/registered/e2e/models/test_dsa_glm52_hisparse.py
+@@ -10,11 +10,18 @@
+-register_cuda_ci(est_time=700, stage="extra-b", runner_config="8-gpu-b300")
++register_cuda_ci(
++    est_time=700,
++    stage="extra-b",
++    runner_config="8-gpu-b300",
++    disabled="Temporarily disabled: NaN in EAGLE verify target logits on B300.",
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/e2e/models/test_dsa_glm52_hisparse.py` modified +8/-1
+- Risk and verification: The selected diff files include tests in `test/registered/e2e/models/test_dsa_glm52_hisparse.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #44065 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches to InferenceX main (GLM-5.2 NVFP4 B300 agg TP4, Dynamo frontend counts)
+
+- Link: https://github.com/sgl-project/sglang/pull/44065
+- Status/date: merged / 2026-10-14
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`; associated commits `721953c6f640`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +1177/-3524, 6663 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +607/-206 (813 lines); hunks: -1,47 +1,22; -158,57 +133,49 @@ export const agentx = {.
+- Code diff details:
+  - `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +607/-206 (813 lines); hunks: -1,47 +1,22; -158,57 +133,49 @@ export const agentx = {
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/agentx/zai-org/glm-5.2.jsx
+@@ -1,47 +1,22 @@
+-// (SemiAnalysisAI/InferenceX main@029d019d1b4b plus open PRs #2978, #3606, #3817, #3836, #3859, #3860, #3927), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@01e3b46aea55 plus open PRs #3927, #3953), with SA-specific settings removed.
+- "generatedOn": "2026-10-12",
++ "generatedOn": "2026-10-13",
+-  "main": "029d019d1b4bb89717ca8db137e6000d8e6bf583",
++  "main": "01e3b46aea55f1840b5a430efafc2112de01b68b",
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +607/-206
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #43625 - [sgl-router] Render GLM-5.3 and GLM-5.3-Flash through sglang-processor
+
+- Link: https://github.com/sgl-project/sglang/pull/43625
+- Status/date: merged / 2026-10-14
+- Trace source: `git log --name-only -- <model-files>` found it through `rust/sglang-processor/src/render/models/glm53.rs`, `rust/sglang-processor/tests/fixtures/openai_parity/glm-5.3.json`, `rust/sglang-processor/tests/fixtures/parity/glm-5.3-flash.json`, `rust/sglang-processor/tests/fixtures/parity/glm-5.3.json`; associated commits `4560da58eebe`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 29 files, +1743/-94, 2456 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `rust/sglang-processor/src/render/models/glm53.rs` added +321/-0 (321 lines); hunks: -0,0 +1,321; `rust/sglang-processor/tests/fixtures/openai_parity/glm-5.3.json` added +465/-0 (465 lines); hunks: -0,0 +1,465; `rust/sglang-processor/tests/fixtures/parity/glm-5.3-flash.json` added +114/-0 (114 lines); hunks: -0,0 +1,114; `rust/sglang-processor/tests/fixtures/parity/glm-5.3.json` added +114/-0 (114 lines); hunks: -0,0 +1,114.
+- Code diff details:
+  - `rust/sglang-processor/src/render/models/glm53.rs` added +321/-0 (321 lines); hunks: -0,0 +1,321
+  - `rust/sglang-processor/tests/fixtures/openai_parity/glm-5.3.json` added +465/-0 (465 lines); hunks: -0,0 +1,465
+  - `rust/sglang-processor/tests/fixtures/parity/glm-5.3-flash.json` added +114/-0 (114 lines); hunks: -0,0 +1,114
+  - `rust/sglang-processor/tests/fixtures/parity/glm-5.3.json` added +114/-0 (114 lines); hunks: -0,0 +1,114
+- Key code excerpts:
+
+```diff
+diff -- rust/sglang-processor/src/render/models/glm53.rs
+@@ -0,0 +1,321 @@
++//! GLM-5.3 prompts as SGLang's `serving_chat.py` renders them with the
++//! checkpoint's Jinja template, on Dynamo's template formatter.
++use std::collections::HashMap;
++use dynamo_renderer::{OAIChatLikeRequest, PromptFormatter};
++use serde_json::{Value, json};
++use super::deepseek_v4::{engine_message, normalize_tools, split_continuation};
+diff -- rust/sglang-processor/tests/fixtures/openai_parity/glm-5.3.json
+@@ -0,0 +1,465 @@
++{
++  "model": "zai-org/GLM-5.3",
++  "revision": "aca966e4e02791568aa6a4ced368624b3d897f42",
++  "settings": {"reasoning_parser": "glm45", "tool_call_parser": "glm47"},
++  "cases": [
++    {
+diff -- rust/sglang-processor/tests/fixtures/parity/glm-5.3-flash.json
+@@ -0,0 +1,114 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `rust/sglang-processor/src/render/models/glm53.rs` added +321/-0
+  - tests: `rust/sglang-processor/tests/fixtures/openai_parity/glm-5.3.json` added +465/-0; `rust/sglang-processor/tests/fixtures/parity/glm-5.3-flash.json` added +114/-0; `rust/sglang-processor/tests/fixtures/parity/glm-5.3.json` added +114/-0
+- Risk and verification: The selected diff files include tests in `rust/sglang-processor/tests/fixtures/openai_parity/glm-5.3.json`, `rust/sglang-processor/tests/fixtures/parity/glm-5.3-flash.json`, `rust/sglang-processor/tests/fixtures/parity/glm-5.3.json`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #44256 - [Fix] glm5.2: Align PD HiSparse prefill KV layout
+
+- Link: https://github.com/sgl-project/sglang/pull/44256
+- Status/date: merged / 2026-10-14
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/models/test_dsa_glm52_hisparse.py`; associated commits `7b53a134016c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +6/-4, 29 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/e2e/models/test_dsa_glm52_hisparse.py` modified +6/-4 (10 lines); hunks: -14,14 +14,11; -53,7 +50,12 @@ class TestGLM52PDHiSparseSpec(PDDisaggregationServerBase, GSM...; symbols: TestGLM52PDHiSparseSpec, touching `TestGLM52PDHiSparseSpec`.
+- Code diff details:
+  - `test/registered/e2e/models/test_dsa_glm52_hisparse.py` modified +6/-4 (10 lines); hunks: -14,14 +14,11; -53,7 +50,12 @@ class TestGLM52PDHiSparseSpec(PDDisaggregationServerBase, GSM...; symbols: TestGLM52PDHiSparseSpec
+- Key code excerpts:
+
+```diff
+diff -- test/registered/e2e/models/test_dsa_glm52_hisparse.py
+@@ -14,14 +14,11 @@
+-    disabled="Temporarily disabled: NaN in EAGLE verify target logits on B300.",
+-# Also skip selective reruns, which bypass the registry's disabled marker.
+-@unittest.skip("Temporarily disabled: NaN in EAGLE verify target logits on B300")
+@@ -53,7 +50,12 @@ class TestGLM52PDHiSparseSpec(PDDisaggregationServerBase, GSM8KMixin):
+-    extra_prefill_args = common_args
++    # PD transfers KV bytes without converting layouts. Match FlashMLA decode's
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/e2e/models/test_dsa_glm52_hisparse.py` modified +6/-4
+- Risk and verification: The selected diff files include tests in `test/registered/e2e/models/test_dsa_glm52_hisparse.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #44303 - [Fix] glm5.2: Align HiSparse warmup backends and move test to nightly
+
+- Link: https://github.com/sgl-project/sglang/pull/44303
+- Status/date: merged / 2026-10-14
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/models/test_dsa_glm52_hisparse.py`; associated commits `b67785153a55`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +6/-3, 30 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/e2e/models/test_dsa_glm52_hisparse.py` modified +6/-3 (9 lines); hunks: -12,8 +12,8; -22,7 +22,7; symbols: TestGLM52PDHiSparseSpec, touching `TestGLM52PDHiSparseSpec`.
+- Code diff details:
+  - `test/registered/e2e/models/test_dsa_glm52_hisparse.py` modified +6/-3 (9 lines); hunks: -12,8 +12,8; -22,7 +22,7; symbols: TestGLM52PDHiSparseSpec
+- Key code excerpts:
+
+```diff
+diff -- test/registered/e2e/models/test_dsa_glm52_hisparse.py
+@@ -12,8 +12,8 @@
+-    stage="extra-b",
+-    runner_config="8-gpu-b300",
++    stage="nightly",
++    runner_config="8-gpu-b200",
+@@ -22,7 +22,7 @@
+-    # Match the existing GLM-5.2 PD test: NVFP4 fits TP4 + TP4 on eight B300s.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/e2e/models/test_dsa_glm52_hisparse.py` modified +6/-3
+- Risk and verification: The selected diff files include tests in `test/registered/e2e/models/test_dsa_glm52_hisparse.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #44093 - [Fix] glm5_next: Correct num_experts_per_tok default to 8
+
+- Link: https://github.com/sgl-project/sglang/pull/44093
+- Status/date: merged / 2026-10-15
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/configs/glm5_next.py`; associated commits `c4870d98cfef`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +1/-1, 9 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/configs/glm5_next.py` modified +1/-1 (2 lines); hunks: -104,7 +104,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/configs/glm5_next.py` modified +1/-1 (2 lines); hunks: -104,7 +104,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/configs/glm5_next.py
+@@ -104,7 +104,7 @@ def __init__(
+-        num_experts_per_tok: int = 7,
++        num_experts_per_tok: int = 8,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/configs/glm5_next.py` modified +1/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/configs/glm5_next.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #44597 - [CI] glm5.2: Keep EOS in HiSparse needle test output
+
+- Link: https://github.com/sgl-project/sglang/pull/44597
+- Status/date: merged / 2026-10-17
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/models/test_dsa_glm52_hisparse.py`; associated commits `4fc86f73c224`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +1/-0, 8 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/e2e/models/test_dsa_glm52_hisparse.py` modified +1/-0 (1 lines); hunks: -147,6 +147,7 @@ def _test_long_context_spec_swap(self, temperature):; symbols: _test_long_context_spec_swap, touching `_test_long_context_spec_swap`.
+- Code diff details:
+  - `test/registered/e2e/models/test_dsa_glm52_hisparse.py` modified +1/-0 (1 lines); hunks: -147,6 +147,7 @@ def _test_long_context_spec_swap(self, temperature):; symbols: _test_long_context_spec_swap
+- Key code excerpts:
+
+```diff
+diff -- test/registered/e2e/models/test_dsa_glm52_hisparse.py
+@@ -147,6 +147,7 @@ def _test_long_context_spec_swap(self, temperature):
++                    "skip_special_tokens": False,
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/e2e/models/test_dsa_glm52_hisparse.py` modified +1/-0
+- Risk and verification: The selected diff files include tests in `test/registered/e2e/models/test_dsa_glm52_hisparse.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #44892 - [Fix] [H200] ci: Split GLM-5.3-Flash serving recipes into separate tests
+
+- Link: https://github.com/sgl-project/sglang/pull/44892
+- Status/date: merged / 2026-10-18
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/test/glm53_flash_common.py`, `test/registered/e2e/models/test_glm53_flash_h200_high_throughput.py`, `test/registered/e2e/models/test_glm53_flash_h200_low_latency.py`; associated commits `8dee3f6bdb29`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +132/-121, 257 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/e2e/models/test_glm53_flash_h200_low_latency.py` added +42/-0 (42 lines); hunks: -0,0 +1,42; symbols: TestGLM53FlashH200LowLatency, touching `TestGLM53FlashH200LowLatency`; `test/registered/e2e/models/test_glm53_flash_h200_high_throughput.py` added +33/-0 (33 lines); hunks: -0,0 +1,33; symbols: TestGLM53FlashH200HighThroughput, touching `TestGLM53FlashH200HighThroughput`; `python/sglang/test/glm53_flash_common.py` added +57/-0 (57 lines); hunks: -0,0 +1,57; symbols: _stop_server, _GLM53FlashH200Base, setUpClass, tearDownClass, touching `_stop_server, _GLM53FlashH200Base, setUpClass`.
+- Code diff details:
+  - `test/registered/e2e/models/test_glm53_flash_h200_low_latency.py` added +42/-0 (42 lines); hunks: -0,0 +1,42; symbols: TestGLM53FlashH200LowLatency
+  - `test/registered/e2e/models/test_glm53_flash_h200_high_throughput.py` added +33/-0 (33 lines); hunks: -0,0 +1,33; symbols: TestGLM53FlashH200HighThroughput
+  - `python/sglang/test/glm53_flash_common.py` added +57/-0 (57 lines); hunks: -0,0 +1,57; symbols: _stop_server, _GLM53FlashH200Base, setUpClass, tearDownClass
+- Key code excerpts:
+
+```diff
+diff -- test/registered/e2e/models/test_glm53_flash_h200_low_latency.py
+@@ -0,0 +1,42 @@
++"""H200 per-commit coverage for the GLM-5.3-Flash low latency recipe."""
++import unittest
++from sglang.test.ci.ci_register import register_cuda_ci
++from sglang.test.glm53_flash_common import COMMON_SERVER_ARGS, _GLM53FlashH200Base
++from sglang.test.kits.eval_accuracy_kit import GSM8KMixin
++from sglang.test.kits.spec_decoding_kit import SpecDecodingMixin
+diff -- test/registered/e2e/models/test_glm53_flash_h200_high_throughput.py
+@@ -0,0 +1,33 @@
++"""H200 per-commit coverage for the GLM-5.3-Flash high throughput recipe."""
++import unittest
++from sglang.test.ci.ci_register import register_cuda_ci
++from sglang.test.glm53_flash_common import COMMON_SERVER_ARGS, _GLM53FlashH200Base
++from sglang.test.kits.eval_accuracy_kit import GSM8KMixin
++register_cuda_ci(est_time=1200, stage="extra-b", runner_config="8-gpu-h200")
+diff -- python/sglang/test/glm53_flash_common.py
+@@ -0,0 +1,57 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/e2e/models/test_glm53_flash_h200_low_latency.py` added +42/-0; `test/registered/e2e/models/test_glm53_flash_h200_high_throughput.py` added +33/-0; `python/sglang/test/glm53_flash_common.py` added +57/-0
+- Risk and verification: The selected diff files include tests in `test/registered/e2e/models/test_glm53_flash_h200_low_latency.py`, `test/registered/e2e/models/test_glm53_flash_h200_high_throughput.py`, `python/sglang/test/glm53_flash_common.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #45154 - [Feat] glm-5.3: Render GLM-5.3 and GLM-5.3-Flash chat prompts with a Python chat template
+
+- Link: https://github.com/sgl-project/sglang/pull/45154
+- Status/date: merged / 2026-10-20
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/parser/glm53_chat_template.py`, `test/registered/unit/parser/test_glm53_chat_template.py`; associated commits `ca473ef3e437`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +1438/-6, 1554 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/parser/test_glm53_chat_template.py` added +645/-0 (645 lines); hunks: -0,0 +1,645; symbols: _render, _glm53_like_template, _hf_config, _tiny_tokenizer, touching `_render, _glm53_like_template, _hf_config`; `python/sglang/srt/parser/glm53_chat_template.py` added +438/-0 (438 lines); hunks: -0,0 +1,438; symbols: _get, _first, _string, _is_iterable, touching `_get, _first, _string`.
+- Code diff details:
+  - `test/registered/unit/parser/test_glm53_chat_template.py` added +645/-0 (645 lines); hunks: -0,0 +1,645; symbols: _render, _glm53_like_template, _hf_config, _tiny_tokenizer
+  - `python/sglang/srt/parser/glm53_chat_template.py` added +438/-0 (438 lines); hunks: -0,0 +1,438; symbols: _get, _first, _string, _is_iterable
+- Key code excerpts:
+
+```diff
+diff -- test/registered/unit/parser/test_glm53_chat_template.py
+@@ -0,0 +1,645 @@
++"""GLM-5.3 / GLM-5.3-Flash Python chat templates.
++The expected prompts below were rendered with the checkpoints' chat_template.jinja.
++Set SGLANG_TEST_GLM53_CHECKPOINT / SGLANG_TEST_GLM53_FLASH_CHECKPOINT to model
++directories to also compare against their Jinja templates directly.
++"""
++import inspect
+diff -- python/sglang/srt/parser/glm53_chat_template.py
+@@ -0,0 +1,438 @@
++# Adapted from the GLM-5.3 / GLM-5.3-Flash reference chat_template.py by Z.ai.
++"""Python version of the GLM-5.3 and GLM-5.3-Flash chat templates.
++The two templates are the same apart from the multimodal block, so a single
++renderer serves both. The output is byte-identical to the Jinja templates.
++Where a template fails on malformed input, the renderer fails at the same
++point, raising ``ValueError`` for Jinja's ``UndefinedError`` and the very
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/parser/test_glm53_chat_template.py` added +645/-0
+  - runtime: `python/sglang/srt/parser/glm53_chat_template.py` added +438/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/parser/test_glm53_chat_template.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #45326 - [Doc] cookbook: add TPU7x recipe for GLM-5.3-Flash
+
+- Link: https://github.com/sgl-project/sglang/pull/45326
+- Status/date: merged / 2026-10-21
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`; associated commits `c1c287a42928`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +155/-17, 334 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +118/-15 (133 lines); hunks: -1,15 +1,24; -41,6 +50,7 @@ export const config = {; `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +21/-0 (21 lines); hunks: -210,6 +210,27 @@ export const benchmarks = [; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +16/-2 (18 lines); hunks: -1,6 +1,6; -20,14 +20,24 @@ For the listed NVIDIA hardware, the deployment panel can ren....
+- Code diff details:
+  - `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +118/-15 (133 lines); hunks: -1,15 +1,24; -41,6 +50,7 @@ export const config = {
+  - `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +21/-0 (21 lines); hunks: -210,6 +210,27 @@ export const benchmarks = [
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +16/-2 (18 lines); hunks: -1,6 +1,6; -20,14 +20,24 @@ For the listed NVIDIA hardware, the deployment panel can ren...
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx
+@@ -1,15 +1,24 @@
+-  supportedHardware: ["b300", "gb300", "h100", "h200", "b200", "gb200", "mi355x"],
++  supportedHardware: ["b300", "gb300", "h100", "h200", "b200", "gb200", "mi355x", "tpu7x"],
++  // One TPU7x (Ironwood) host: 4 chips, 8 TensorCores, served by sglang-torchtpu.
++  hardware: [{ id: "tpu7x", label: "TPU7x", vram: "192GB", vendor: "tpu" }],
+-        { id: "high-throughput", label: "High Throughput", subtitle: "Spec decode off" },
++        {
+diff -- docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx
+@@ -210,6 +210,27 @@ export const benchmarks = [
++  {
++    match: { hw: "tpu7x", strategy: "low-latency", quant: "fp8" },
++    sglang_version: "sglang-torchtpu 46a6f50291",
++    latencyPercentile: "P50",
++    speed: [
++      {
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx
+@@ -1,6 +1,6 @@
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +118/-15; `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx` modified +21/-0; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +16/-2
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #45513 - [Doc] cookbook: Add GLM-5.3 AgentX section and refresh with eight open InferenceX PRs
+
+- Link: https://github.com/sgl-project/sglang/pull/45513
+- Status/date: merged / 2026-10-21
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx`, `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3.jsx`; associated commits `1689cb2d5262`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +2698/-1040, 1739 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` added +450/-0 (450 lines); hunks: -0,0 +1,450; `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +71/-49 (120 lines); hunks: -1,37 +1,52; -226,18 +241,20 @@ export const agentx = {; `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +14/-1 (15 lines); hunks: -50,7 +50,7 @@ import { Deployment } from "/src/snippets/_deployment.jsx";; -64,6 +64,19 @@ import { Playground } from "/src/snippets/_playground.jsx";.
+- Code diff details:
+  - `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` added +450/-0 (450 lines); hunks: -0,0 +1,450
+  - `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +71/-49 (120 lines); hunks: -1,37 +1,52; -226,18 +241,20 @@ export const agentx = {
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +14/-1 (15 lines); hunks: -50,7 +50,7 @@ import { Deployment } from "/src/snippets/_deployment.jsx";; -64,6 +64,19 @@ import { Playground } from "/src/snippets/_playground.jsx";
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/agentx/zai-org/glm-5.3.jsx
+@@ -0,0 +1,450 @@
++// GENERATED by the sa-infx-cookbook sync scripts — do not edit by hand.
++// Launch commands mirrored from SemiAnalysis InferenceX AgentX submissions
++// (SemiAnalysisAI/InferenceX main@6046414d2d1a plus open PRs #3930, #4333, #4341, #4342, #4343, #4344, #4346, #4350), with SA-specific settings removed.
++export const agentx = {
++ "model": "GLM-5.3",
++ "generatedOn": "2026-10-20",
+diff -- docs/src/snippets/agentx/zai-org/glm-5.2.jsx
+@@ -1,37 +1,52 @@
+-// (SemiAnalysisAI/InferenceX main@660b5a8dbda9 plus open PRs #3817, #4300, #4327, #4333, #4334), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@6046414d2d1a plus open PRs #3930, #4333, #4341, #4342, #4343, #4344, #4346, #4350), with SA-specific settings removed.
+- "generatedOn": "2026-10-19",
++ "generatedOn": "2026-10-20",
+-  "main": "660b5a8dbda948f1042f1f11da354b2d2a39e169",
++  "main": "6046414d2d1ad2fb17aa857f01fd3146f429b4fc",
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3.mdx
+@@ -50,7 +50,7 @@ import { Deployment } from "/src/snippets/_deployment.jsx";
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` added +450/-0; `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +71/-49; `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +14/-1
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/zai-org/glm-5.3.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #43774 - [Feat] glm5.3flash: Support padded CP BCG and prefix replay with PD/DFlash2
+
+- Link: https://github.com/sgl-project/sglang/pull/43774
+- Status/date: merged / 2026-10-23
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/disaggregation/test_glm53_cp_bcg_dflash.py`, `test/registered/e2e/models/test_glm53_flash_b200.py`; associated commits `ea226cf78267`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 17 files, +398/-195, 821 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/e2e/models/test_glm53_flash_b200.py` modified +1/-25 (26 lines); hunks: -1,6 +1,6; -22,7 +22,6; symbols: TestGLM53FlashB200HighThroughput, TestGLM53FlashB200DFlash2, touching `TestGLM53FlashB200HighThroughput, TestGLM53FlashB200DFlash2`; `test/registered/e2e/disaggregation/test_glm53_cp_bcg_dflash.py` added +223/-0 (223 lines); hunks: -0,0 +1,223; symbols: TestGlm53CpBcgDflashPD, setUpClass, launch_lb, _prompt, touching `TestGlm53CpBcgDflashPD, setUpClass, launch_lb`; `python/sglang/srt/layers/cp/bcg/interleave_bcg.py` modified +18/-17 (35 lines); hunks: -1,8 +1,7; -27,16 +26,14 @@ def create(cls, runner):; symbols: create, allows_replay, supports, prepare, touching `create, allows_replay, supports`; `python/sglang/srt/layers/attention/graph_utils.py` modified +20/-3 (23 lines); hunks: -32,8 +32,23 @@ def _zero_padded_tokens(output, actual_tokens):; -56,9 +71,11 @@ def attention_input_scope(forward_batch, output, query_tokens...; symbols: _zero_padded_tokens, attention_query_tokens, attention_output_tokens, attention_input_scope, touching `_zero_padded_tokens, attention_query_tokens, attention_output_tokens`.
+- Code diff details:
+  - `test/registered/e2e/models/test_glm53_flash_b200.py` modified +1/-25 (26 lines); hunks: -1,6 +1,6; -22,7 +22,6; symbols: TestGLM53FlashB200HighThroughput, TestGLM53FlashB200DFlash2
+  - `test/registered/e2e/disaggregation/test_glm53_cp_bcg_dflash.py` added +223/-0 (223 lines); hunks: -0,0 +1,223; symbols: TestGlm53CpBcgDflashPD, setUpClass, launch_lb, _prompt
+  - `python/sglang/srt/layers/cp/bcg/interleave_bcg.py` modified +18/-17 (35 lines); hunks: -1,8 +1,7; -27,16 +26,14 @@ def create(cls, runner):; symbols: create, allows_replay, supports, prepare
+  - `python/sglang/srt/layers/attention/graph_utils.py` modified +20/-3 (23 lines); hunks: -32,8 +32,23 @@ def _zero_padded_tokens(output, actual_tokens):; -56,9 +71,11 @@ def attention_input_scope(forward_batch, output, query_tokens...; symbols: _zero_padded_tokens, attention_query_tokens, attention_output_tokens, attention_input_scope
+  - `python/sglang/srt/layers/cp/padding.py` modified +19/-0 (19 lines); hunks: -60,3 +60,22 @@ def pad_local_rows(x: torch.Tensor, metadata: Any, dim: int)...; symbols: pad_local_rows, attention_query_tokens, attention_output_tokens
+- Key code excerpts:
+
+```diff
+diff -- test/registered/e2e/models/test_glm53_flash_b200.py
+@@ -1,6 +1,6 @@
+-Runs the Low Latency, DFlash2, and High Throughput TP4 recipes on four B200
++Runs the Low Latency and High Throughput TP4 recipes on four B200
+@@ -22,7 +22,6 @@
+-DFLASH2_DRAFT_MODEL_PATH = "incoai/GLM-5.3-Flash-DFlash2"
+@@ -118,28 +117,5 @@ class TestGLM53FlashB200HighThroughput(
+-class TestGLM53FlashB200DFlash2(
+diff -- test/registered/e2e/disaggregation/test_glm53_cp_bcg_dflash.py
+@@ -0,0 +1,223 @@
++"""GLM CP4/BCG prefill -> TP4 DFlash2 decode, with padding and cached prefixes."""
++import unittest
++import requests
++from transformers import AutoTokenizer
++from sglang.test.ci.ci_register import register_cuda_ci
++from sglang.test.kits.eval_accuracy_kit import GSM8KMixin
+diff -- python/sglang/srt/layers/cp/bcg/interleave_bcg.py
+@@ -1,8 +1,7 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/e2e/models/test_glm53_flash_b200.py` modified +1/-25; `test/registered/e2e/disaggregation/test_glm53_cp_bcg_dflash.py` added +223/-0
+  - runtime: `python/sglang/srt/layers/cp/bcg/interleave_bcg.py` modified +18/-17; `python/sglang/srt/layers/attention/graph_utils.py` modified +20/-3; `python/sglang/srt/layers/cp/padding.py` modified +19/-0; `python/sglang/srt/layers/cp/base.py` modified +17/-0; `python/sglang/srt/layers/cp/interleave.py` modified +12/-2; `python/sglang/srt/layers/radix_attention.py` modified +6/-1
+- Risk and verification: The selected diff files include tests in `test/registered/e2e/models/test_glm53_flash_b200.py`, `test/registered/e2e/disaggregation/test_glm53_cp_bcg_dflash.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #45642 - [Doc] [NPU] cookbook: add A3 deployment scenarios to GLM-5.2
+
+- Link: https://github.com/sgl-project/sglang/pull/45642
+- Status/date: merged / 2026-10-26
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`, `docs/src/snippets/configs/zai-org/glm-5.2.jsx`; associated commits `d1bbcbdc0db5`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +17/-4, 51 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/zai-org/glm-5.2.jsx` modified +2/-2 (4 lines); hunks: -101,7 +101,7 @@ sgl-eval run aime25 \\; -291,7 +291,7 @@ sgl-eval run aime25 \\; `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +15/-2 (17 lines); hunks: -49,10 +49,10 @@ Use a Linux host with the Ascend driver and a compatible CAN...; -188,6 +188,19 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.....
+- Code diff details:
+  - `docs/src/snippets/configs/zai-org/glm-5.2.jsx` modified +2/-2 (4 lines); hunks: -101,7 +101,7 @@ sgl-eval run aime25 \\; -291,7 +291,7 @@ sgl-eval run aime25 \\
+  - `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +15/-2 (17 lines); hunks: -49,10 +49,10 @@ Use a Linux host with the Ascend driver and a compatible CAN...; -188,6 +188,19 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5....
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/zai-org/glm-5.2.jsx
+@@ -101,7 +101,7 @@ sgl-eval run aime25 \\
+-    a3: "quay.io/ascend/sglang:cann9.0.0-a3-v0.5.16",
++    a3: "quay.io/ascend/sglang:v0.5.22-cann9.1.0-a3",
+@@ -291,7 +291,7 @@ sgl-eval run aime25 \\
+-      commands: { python: router.command, docker: `docker run --network host --rm ${s.hw === "a5" ? "<your-compatible-950pr-dt-series-image>" : "quay.io/ascend/sglang:cann9.0.0-a3
++      commands: { python: router.command, docker: `docker run --network host --rm ${s.hw === "a5" ? "<your-compatible-950pr-dt-series-image>" : "quay.io/ascend/sglang:v0.5.22-cann
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.2.mdx
+@@ -49,10 +49,10 @@ Use a Linux host with the Ascend driver and a compatible CANN / TorchNPU environ
+-docker pull quay.io/ascend/sglang:cann9.0.0-a3-v0.5.16
++docker pull quay.io/ascend/sglang:v0.5.22-cann9.1.0-a3
+-Run the following setup before copying the generated command (CANN 9.0.0). CPU tuning requires host privileges.
++Run the following setup before copying the generated command (CANN 9.1.0). CPU tuning requires host privileges.
+@@ -188,6 +188,19 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.2.jsx";
++- **Ascend NPU (A3 Series) topology.** One A3 node is 8 cards x 2 dies = **16 devices**, so every A3 recipe runs `--tp-size 16` per node. **Single Node** is PD mixed on one node;
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/zai-org/glm-5.2.jsx` modified +2/-2; `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +15/-2
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/zai-org/glm-5.2.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #46825 - [Doc] [AMD] cookbook: Add GLM-5.3 MI355X AgentX recipe
+
+- Link: https://github.com/sgl-project/sglang/pull/46825
+- Status/date: merged / 2026-10-29
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx`; associated commits `f854e3df13cd`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +64/-1, 79 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +64/-1 (65 lines); hunks: -131,6 +131,69 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5....; -178,7 +241,7 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.3....
+- Code diff details:
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +64/-1 (65 lines); hunks: -131,6 +131,69 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5....; -178,7 +241,7 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.3...
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3.mdx
+@@ -131,6 +131,69 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.3.jsx";
++### MI355X deployment measured with SemiAnalysis InferenceX
++MXFP4 checkpoint with EAGLE MTP on MI355X, benchmarked in [SemiAnalysis InferenceX](https://inferencex.semianalysis.com/) ([InferenceX #4593](https://github.com/SemiAnalysisAI/Inf
++- **Container image.** `lmsysorg/sglang-rocm:v0.5.22-rocm10-mi35x-20261025` (`sha256:bb3370918fb7fc4adce40d4192e61ad7dbccbc8159e2f6063318120d0bc0e949`, the image tested in Inferen
++- **Batch limits.** Set `--max-running-requests` and `--cuda-graph-max-bs-decode` to twice the concurrency. The commands below use concurrency 10 for TP4·EP4 and 4 for TP8·EP1.
++- **HiCache.** `--hicache-size` is the host tier in GB per rank, so 180 GB needs about 720 GB of host memory across the four ranks.
++'''bash TP4·EP4 (concurrency 4–16)
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +64/-1
+- Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #47331 - [Doc] [AMD] cookbook: Add DCP4 to the GLM-5.2 MI355X MXFP4 high-throughput recipe
+
+- Link: https://github.com/sgl-project/sglang/pull/47331
+- Status/date: merged / 2026-10-30
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`, `docs/src/snippets/configs/zai-org/glm-5.2.jsx`; associated commits `56280587141d`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +7/-7, 49 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/zai-org/glm-5.2.jsx` modified +6/-6 (12 lines); hunks: -107,7 +107,7 @@ sgl-eval run aime25 \\; -1269,9 +1269,9 @@ sgl-eval run aime25 \\; `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +1/-1 (2 lines); hunks: -186,7 +186,7 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.2....
+- Code diff details:
+  - `docs/src/snippets/configs/zai-org/glm-5.2.jsx` modified +6/-6 (12 lines); hunks: -107,7 +107,7 @@ sgl-eval run aime25 \\; -1269,9 +1269,9 @@ sgl-eval run aime25 \\
+  - `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +1/-1 (2 lines); hunks: -186,7 +186,7 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.2...
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/zai-org/glm-5.2.jsx
+@@ -107,7 +107,7 @@ sgl-eval run aime25 \\
+-    "mi355x|mxfp4": "lmsysorg/sglang-rocm:v0.5.20-rocm720-mi35x-20260923",
++    "mi355x|mxfp4": "lmsysorg/sglang-rocm:v0.5.22-rocm720-mi35x-20261028",
+@@ -1269,9 +1269,9 @@ sgl-eval run aime25 \\
+-    // newer image (v0.5.20, see dockerImages["mi355x|mxfp4"]) than the FP8/BF16
+-    // mi355x cells. Low-Latency uses validated TP8/EP1; High-Throughput uses
+-    // validated TP4/EP4. Both use five-step MTP from InferenceX PR #2900.
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.2.mdx
+@@ -186,7 +186,7 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.2.jsx";
+-- **MTP / EAGLE speculative decoding on AMD.** Five-step MTP is validated for `amd/GLM-5.2-MXFP4` on MI355X with `lmsysorg/sglang-rocm:v0.5.20-rocm720-mi35x-20260930`. Choose **Lo
++- **MTP / EAGLE speculative decoding on AMD.** Five-step MTP is validated for `amd/GLM-5.2-MXFP4` on MI355X with `lmsysorg/sglang-rocm:v0.5.22-rocm720-mi35x-20261028`. Choose **Lo
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/zai-org/glm-5.2.jsx` modified +6/-6; `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +1/-1
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/zai-org/glm-5.2.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #47615 - [Doc] [AMD] cookbook: Add GLM-5.2 MI355X AgentX recipe
+
+- Link: https://github.com/sgl-project/sglang/pull/47615
+- Status/date: merged / 2026-10-31
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`; associated commits `2e80af28577d`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +90/-0, 97 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +90/-0 (90 lines); hunks: -129,6 +129,96 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.....
+- Code diff details:
+  - `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +90/-0 (90 lines); hunks: -129,6 +129,96 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5....
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.2.mdx
+@@ -129,6 +129,96 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.2.jsx";
++### MI355X deployment measured with SemiAnalysis InferenceX
++MXFP4 checkpoint with EAGLE MTP on MI355X, benchmarked in [SemiAnalysis InferenceX](https://inferencex.semianalysis.com/) ([InferenceX #4064](https://github.com/SemiAnalysisAI/Inf
++Image: `lmsysorg/sglang-rocm:v0.5.22-rocm720-mi35x-20261028` (`sha256:2456fff6cfaffb822026d089a0629a4859c84d2448864ffd6d5fa4f945ef2c86`). Set `--max-running-requests` to twice the
++These commands match the InferenceX runs; the Deploy panel cells above are general-purpose starting points.
++'''bash TP8·EP1 (concurrency 1–4)
++SGLANG_OPT_USE_TOPK_V2=true \
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +90/-0
+- Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #46662 - [Doc] [AMD] GLM-5.3: Enable MTP on MI355X and add the agentic recipe with the AMD monokernel
+
+- Link: https://github.com/sgl-project/sglang/pull/46662
+- Status/date: merged / 2026-11-06
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx`, `docs/src/snippets/configs/zai-org/glm-5.3.jsx`; associated commits `c117e31f9f6b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +80/-8, 126 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/zai-org/glm-5.3.jsx` modified +24/-7 (31 lines); hunks: -236,13 +236,23 @@ sgl-eval run aime25 \\; -1089,9 +1099,12 @@ sgl-eval run aime25 \\; `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +56/-1 (57 lines); hunks: -194,6 +194,61 @@ python -m sglang.launch_server \; -241,7 +296,7 @@ python -m sglang.launch_server \.
+- Code diff details:
+  - `docs/src/snippets/configs/zai-org/glm-5.3.jsx` modified +24/-7 (31 lines); hunks: -236,13 +236,23 @@ sgl-eval run aime25 \\; -1089,9 +1099,12 @@ sgl-eval run aime25 \\
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +56/-1 (57 lines); hunks: -194,6 +194,61 @@ python -m sglang.launch_server \; -241,7 +296,7 @@ python -m sglang.launch_server \
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/zai-org/glm-5.3.jsx
+@@ -236,13 +236,23 @@ sgl-eval run aime25 \\
+-          disable: { hw: ["mi355x", "mi325x", "mi300x"] },
+-          disableReason: "MTP/EAGLE speculative decoding is not yet validated on AMD ROCm (MI300X/MI325X/MI355X): the gfx950 spec-decode draft kernel is not yet validated and at -
++          disable: [
++            { when: { hw: ["mi325x", "mi300x"] },
++              reason: "Not validated on MI300X/MI325X." },
++            { when: { hw: ["mi355x"], quant: ["bf16"] },
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3.mdx
+@@ -194,6 +194,61 @@ python -m sglang.launch_server \
++### MI355X FP8 deployment with the AMD monokernel
++Official FP8 checkpoint `zai-org/GLM-5.3` with EAGLE MTP, an FP8 E4M3 KV cache, and the AMD monokernel on MI355X, measured with the InferenceX AgentX harness ([InferenceX #4829](h
++- **Checkpoint.** The monokernel accepts only FP8 block-128 weights. With the MXFP4 checkpoint of the [recipe above](#mi355x-deployment-measured-with-semianalysis-inferencex), `--
++- **Monokernel.** `--enable-amd-monokernel` runs the target model's verify step on the gfx950 monokernel when one or two requests are running (4 or 8 tokens a step). Larger steps
++- **KV cache.** Keep `--kv-cache-dtype fp8_e4m3`. The monokernel also accepts the BF16 cache, but BF16 KV slows the DSA prefill and raises TTFT on long agentic prompts.
++- **Container image.** Use `lmsysorg/sglang-rocm:v0.5.23-rocm720-mi35x-20261105` or a later MI35x image. Its SGLang pins sgl-amd-mono [`e52803f9`](https://github.com/sgl-project/s
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/zai-org/glm-5.3.jsx` modified +24/-7; `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +56/-1
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/zai-org/glm-5.3.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #47893 - [Perf] [NVIDIA] glm5_next: Run the fused KDA decode kernel at 8 and 16 heads per rank
+
+- Link: https://github.com/sgl-project/sglang/pull/47893
+- Status/date: merged / 2026-11-07
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/glm5_next.py`; associated commits `644dd3ac4ae9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 9 files, +353/-45, 734 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/glm5_next.py` modified +98/-3 (101 lines); hunks: -1,4 +1,5; -7,6 +8,7; symbols: swiglu_clamped, __init__, _prepare_fused_decode, forward_qkvbfg, touching `swiglu_clamped, __init__, _prepare_fused_decode`.
+- Code diff details:
+  - `python/sglang/srt/models/glm5_next.py` modified +98/-3 (101 lines); hunks: -1,4 +1,5; -7,6 +8,7; symbols: swiglu_clamped, __init__, _prepare_fused_decode, forward_qkvbfg
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/glm5_next.py
+@@ -1,4 +1,5 @@
++import math
+@@ -7,6 +8,7 @@
++from sglang.kernels.ops.attention import kda_fused_decode
+@@ -110,7 +112,7 @@
+-from sglang.srt.models.utils import WeightsMapper
++from sglang.srt.models.utils import WeightsMapper, bind_or_assign
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/glm5_next.py` modified +98/-3
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/glm5_next.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #48807 - [Test] [Ascend] npu: GLM-5.3 1P1D accuracy cases + weekday gsm8k
+
+- Link: https://github.com/sgl-project/sglang/pull/48807
+- Status/date: merged / 2026-11-10
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_16p_gpqa.py`, `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py`, `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py`, `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_in128k_out1k_prefix90_20ms.py`; associated commits `5c4244400236`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 16 files, +347/-129, 1093 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py` renamed +70/-37 (107 lines); hunks: -5,7 +5,7; -16,7 +16,7; symbols: TestNPUGLM5_2_W8A8_2P2D_DCP_GPQA, TestNPUGLM5_3_W8A8_1P1D_DCP_GPQA, test_npu_glm_5_2_w8a8_2p2d_dcp_gpqa, test_npu_glm_5_3_w8a8_1p1d_dcp_gpqa, touching `TestNPUGLM5_2_W8A8_2P2D_DCP_GPQA, TestNPUGLM5_3_W8A8_1P1D_DCP_GPQA, test_npu_glm_5_2_w8a8_2p2d_dcp_gpqa`; `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py` renamed +59/-36 (95 lines); hunks: -5,7 +5,7; -16,7 +16,7; symbols: TestNPUGLM5_2_W8A8_2P2D_PCP_GPQA, TestNPUGLM5_3_W8A8_1P1D_PCP_GPQA, test_npu_glm_5_2_w8a8_2p2d_pcp_gpqa, test_npu_glm_5_3_w8a8_1p1d_pcp_gpqa, touching `TestNPUGLM5_2_W8A8_2P2D_PCP_GPQA, TestNPUGLM5_3_W8A8_1P1D_PCP_GPQA, test_npu_glm_5_2_w8a8_2p2d_pcp_gpqa`; `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_16p_gpqa.py` renamed +25/-17 (42 lines); hunks: -6,7 +6,7; -17,7 +17,7; symbols: TestNPUGLM_5_2_W8A8_16P_GPQA, TestNPUGLM_5_3_W8A8_16P_GPQA, test_npu_glm_5_2_w8a8_16p_gpqa, test_npu_glm_5_3_w8a8_16p_gpqa, touching `TestNPUGLM_5_2_W8A8_16P_GPQA, TestNPUGLM_5_3_W8A8_16P_GPQA, test_npu_glm_5_2_w8a8_16p_gpqa`; `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_in128k_out1k_prefix90_20ms.py` renamed +3/-3 (6 lines); hunks: -169,10 +169,10; -187,7 +187,7 @@ class TestNPUGLM5_3_W8A8_2P2D_32P_In128k_Out1k_Prefix90_20ms(; symbols: TestNPUGLM5_3_W8A8_2P2D_32P_In128k_Out1k_Prefix90_20ms, TestNPUGLM5_3_W8A8_1P1D_32P_In128k_Out1k_Prefix90_20ms, test_npu_glm_5_3_w8a8_2p2d_32p_in128k_out1k_prefix90_20ms, test_npu_glm_5_3_w8a8_1p1d_32p_in128k_out1k_prefix90_20ms, touching `TestNPUGLM5_3_W8A8_2P2D_32P_In128k_Out1k_Prefix90_20ms, TestNPUGLM5_3_W8A8_1P1D_32P_In128k_Out1k_Prefix90_20ms, test_npu_glm_5_3_w8a8_2p2d_32p_in128k_out1k_prefix90_20ms`.
+- Code diff details:
+  - `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py` renamed +70/-37 (107 lines); hunks: -5,7 +5,7; -16,7 +16,7; symbols: TestNPUGLM5_2_W8A8_2P2D_DCP_GPQA, TestNPUGLM5_3_W8A8_1P1D_DCP_GPQA, test_npu_glm_5_2_w8a8_2p2d_dcp_gpqa, test_npu_glm_5_3_w8a8_1p1d_dcp_gpqa
+  - `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py` renamed +59/-36 (95 lines); hunks: -5,7 +5,7; -16,7 +16,7; symbols: TestNPUGLM5_2_W8A8_2P2D_PCP_GPQA, TestNPUGLM5_3_W8A8_1P1D_PCP_GPQA, test_npu_glm_5_2_w8a8_2p2d_pcp_gpqa, test_npu_glm_5_3_w8a8_1p1d_pcp_gpqa
+  - `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_16p_gpqa.py` renamed +25/-17 (42 lines); hunks: -6,7 +6,7; -17,7 +17,7; symbols: TestNPUGLM_5_2_W8A8_16P_GPQA, TestNPUGLM_5_3_W8A8_16P_GPQA, test_npu_glm_5_2_w8a8_16p_gpqa, test_npu_glm_5_3_w8a8_16p_gpqa
+  - `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_in128k_out1k_prefix90_20ms.py` renamed +3/-3 (6 lines); hunks: -169,10 +169,10; -187,7 +187,7 @@ class TestNPUGLM5_3_W8A8_2P2D_32P_In128k_Out1k_Prefix90_20ms(; symbols: TestNPUGLM5_3_W8A8_2P2D_32P_In128k_Out1k_Prefix90_20ms, TestNPUGLM5_3_W8A8_1P1D_32P_In128k_Out1k_Prefix90_20ms, test_npu_glm_5_3_w8a8_2p2d_32p_in128k_out1k_prefix90_20ms, test_npu_glm_5_3_w8a8_1p1d_32p_in128k_out1k_prefix90_20ms
+- Key code excerpts:
+
+```diff
+diff -- test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py
+@@ -5,7 +5,7 @@
+-    GLM_5_2_W8A8_MODEL_PATH,
++    GLM_5_3_W8A8_MODEL_PATH,
+@@ -16,7 +16,7 @@
+-GLM_5_2_DCP_PD_SEP_PREFILL_ENVS = {
++GLM_5_3_DCP_PD_SEP_PREFILL_ENVS = {
+@@ -28,7 +28,7 @@
+diff -- test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py
+@@ -5,7 +5,7 @@
+-    GLM_5_2_W8A8_MODEL_PATH,
++    GLM_5_3_W8A8_MODEL_PATH,
+@@ -16,7 +16,7 @@
+-GLM_5_2_PCP_PD_SEP_PREFILL_ENVS = {
++GLM_5_3_PCP_PD_SEP_PREFILL_ENVS = {
+@@ -28,7 +28,7 @@
+diff -- test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_16p_gpqa.py
+@@ -6,7 +6,7 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py` renamed +70/-37; `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py` renamed +59/-36; `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_16p_gpqa.py` renamed +25/-17; `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_in128k_out1k_prefix90_20ms.py` renamed +3/-3
+- Risk and verification: The selected diff files include tests in `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py`, `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py`, `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_16p_gpqa.py`, `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_in128k_out1k_prefix90_20ms.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #49071 - [Doc] GLM-5.3-Flash: Add B300 TP4 AgentX tuning results
+
+- Link: https://github.com/sgl-project/sglang/pull/49071
+- Status/date: merged / 2026-11-11
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`; associated commits `7bd413016839`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +81/-0, 88 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +81/-0 (81 lines); hunks: -183,6 +183,87 @@ Keep the prefix cache enabled for every strategy..
+- Code diff details:
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +81/-0 (81 lines); hunks: -183,6 +183,87 @@ Keep the prefix cache enabled for every strategy.
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx
+@@ -183,6 +183,87 @@ Keep the prefix cache enabled for every strategy.
++### Tune B300 TP4 for long-context agent traffic
++For long-context agent workloads with prefix reuse, tune the prefill interval together with the KV/KDA memory split. On **four NVIDIA B300 GPUs with TP4 and FP8 weights**, the con
++| Parameter | Baseline | Tuned |
++| --- | --- | --- |
++| `--prefill-decode-interval` | `0` | `1` |
++| `--chunked-prefill-size` | `16384` | `16384` |
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +81/-0
+- Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #49614 - [CI] [AMD] nightly-benchmark: Run InferenceX's AgentX GLM-5.2 MXFP4 MTP curve on MI35x
+
+- Link: https://github.com/sgl-project/sglang/pull/49614
+- Status/date: merged / 2026-11-11
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/amd/perf/mi35x/test_glm52_mxfp4_agentx_mi35x.py`; associated commits `7e9c55927f14`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +150/-0, 162 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/amd/perf/mi35x/test_glm52_mxfp4_agentx_mi35x.py` added +43/-0 (43 lines); hunks: -0,0 +1,43; symbols: TestGLM52MXFP4AgentXMI35x, test_agentx_point, touching `TestGLM52MXFP4AgentXMI35x, test_agentx_point`.
+- Code diff details:
+  - `test/registered/amd/perf/mi35x/test_glm52_mxfp4_agentx_mi35x.py` added +43/-0 (43 lines); hunks: -0,0 +1,43; symbols: TestGLM52MXFP4AgentXMI35x, test_agentx_point
+- Key code excerpts:
+
+```diff
+diff -- test/registered/amd/perf/mi35x/test_glm52_mxfp4_agentx_mi35x.py
+@@ -0,0 +1,43 @@
++"""MI35x InferenceX AgentX curve for GLM-5.2 MXFP4 with EAGLE MTP, one point per
++run.
++Runs the point AGENTX_POINT (``tp8-c1``, ``tp4-c16``, ``tp4-dcp4-c48``, ...) of
++InferenceX's ``glm5.2-fp4-mi355x-sglang-agentic-mtp`` row against this checkout;
++see ``sglang.test.agentx_common``. The row has three arms: TP8 on GPU KV, TP4
++with HiCache host-DRAM offload, and TP4 with DCP4. Both TP4 arms have a c16
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/amd/perf/mi35x/test_glm52_mxfp4_agentx_mi35x.py` added +43/-0
+- Risk and verification: The selected diff files include tests in `test/registered/amd/perf/mi35x/test_glm52_mxfp4_agentx_mi35x.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #50018 - [Perf] model_overrides: Default GLM-5.3-Flash to an agentic Mamba pool split
+
+- Link: https://github.com/sgl-project/sglang/pull/50018
+- Status/date: merged / 2026-11-12
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/arg_groups/model_overrides/glm5_next.py`; associated commits `36027fd1529e`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +85/-0, 99 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/arg_groups/model_overrides/glm5_next.py` added +32/-0 (32 lines); hunks: -0,0 +1,32; symbols: _glm5_next_overrides, touching `_glm5_next_overrides`.
+- Code diff details:
+  - `python/sglang/srt/arg_groups/model_overrides/glm5_next.py` added +32/-0 (32 lines); hunks: -0,0 +1,32; symbols: _glm5_next_overrides
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/arg_groups/model_overrides/glm5_next.py
+@@ -0,0 +1,32 @@
++"""Config-time override declarations for glm5_next."""
++from typing import Any, Dict
++from sglang.srt.arg_groups.model_override_base import (
++    _register_for,
++    resolving_view,
++)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/arg_groups/model_overrides/glm5_next.py` added +32/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/arg_groups/model_overrides/glm5_next.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #50041 - [Doc] cookbook: Pin GLM-5.3-Flash high-throughput recipes to mamba ratio 0.9
+
+- Link: https://github.com/sgl-project/sglang/pull/50041
+- Status/date: merged / 2026-11-12
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`; associated commits `353ab94207c0`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +7/-1, 57 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +6/-0 (6 lines); hunks: -905,6 +905,7 @@ sgl-eval run gsm8k \\; -985,6 +986,7 @@ sgl-eval run gsm8k \\; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +1/-1 (2 lines); hunks: -101,7 +101,7 @@ import { benchmarks } from "/src/snippets/configs/zai-org/gl....
+- Code diff details:
+  - `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +6/-0 (6 lines); hunks: -905,6 +905,7 @@ sgl-eval run gsm8k \\; -985,6 +986,7 @@ sgl-eval run gsm8k \\
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +1/-1 (2 lines); hunks: -101,7 +101,7 @@ import { benchmarks } from "/src/snippets/configs/zai-org/gl...
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx
+@@ -905,6 +905,7 @@ sgl-eval run gsm8k \\
++        "--mamba-full-memory-ratio 0.9",
+@@ -985,6 +986,7 @@ sgl-eval run gsm8k \\
++        "--mamba-full-memory-ratio 0.9",
+@@ -1155,6 +1157,7 @@ sgl-eval run gsm8k \\
++        "--mamba-full-memory-ratio 0.9",
+@@ -1296,6 +1299,7 @@ sgl-eval run gsm8k \\
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx
+@@ -101,7 +101,7 @@ import { benchmarks } from "/src/snippets/configs/zai-org/glm-5.3-flash-benchmar
+-Generated commands leave `--mamba-full-memory-ratio` at its `0.9` default, which is a generic starting point rather than a workload-tuned split: too low starves the KDA state pool
++GLM-5.3-Flash defaults to `--mamba-full-memory-ratio 0.25` with `--mamba-radix-cache-strategy extra_buffer_lazy`: a small KDA state pool and a large KV pool, so multi-turn agent s
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx` modified +6/-0; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +1/-1
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #50456 - [Doc] [AMD] cookbook: Refresh GLM-5.2 MI355X AgentX recipe
+
+- Link: https://github.com/sgl-project/sglang/pull/50456
+- Status/date: merged / 2026-11-14
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`; associated commits `263011ca42cb`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +16/-14, 93 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +16/-14 (30 lines); hunks: -131,29 +131,31 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5...; -166,11 +168,11 @@ python -m sglang.launch_server \.
+- Code diff details:
+  - `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +16/-14 (30 lines); hunks: -131,29 +131,31 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5...; -166,11 +168,11 @@ python -m sglang.launch_server \
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.2.mdx
+@@ -131,29 +131,31 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.2.jsx";
+-MXFP4 checkpoint with EAGLE MTP on MI355X, benchmarked in [SemiAnalysis InferenceX](https://inferencex.semianalysis.com/) ([InferenceX #4064](https://github.com/SemiAnalysisAI/Inf
++MXFP4 checkpoint with EAGLE MTP on MI355X, benchmarked in [SemiAnalysis InferenceX](https://inferencex.semianalysis.com/) ([InferenceX #4748](https://github.com/SemiAnalysisAI/Inf
+-Image: `lmsysorg/sglang-rocm:v0.5.22-rocm720-mi35x-20261028` (`sha256:2456fff6cfaffb822026d089a0629a4859c84d2448864ffd6d5fa4f945ef2c86`). Set `--max-running-requests` to twice the
++Image: `lmsysorg/sglang-rocm:v0.5.23-rocm720-mi35x-20261113` (`sha256:d4bb5c35e50960e209341f5f9b5e01564f31c9dbfc86a499bfba0c6e8664fd26`). Set `--max-running-requests` to twice the
+-'''bash TP8·EP1 (concurrency 1–4)
++'''bash TP8·EP1 with Gluon target MoE (concurrency 1–2)
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +16/-14
+- Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #49089 - [Feat] glm5.3flash: Allow PD prefill CP with native MTP or without speculative decoding
+
+- Link: https://github.com/sgl-project/sglang/pull/49089
+- Status/date: merged / 2026-11-15
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/disaggregation/test_glm53_cp_bcg_dflash.py`; associated commits `4167502ea57f`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +59/-10, 116 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/e2e/disaggregation/test_glm53_cp_bcg_dflash.py` modified +57/-8 (65 lines); hunks: -1,4 +1,4; -12,7 +12,7; symbols: TestGlm53CpBcgDflashPD, speculative_args, setUpClass, _prefill_graph_passes, touching `TestGlm53CpBcgDflashPD, speculative_args, setUpClass`; `python/sglang/srt/arg_groups/cp_tp_group_sharing_hook.py` modified +2/-2 (4 lines); hunks: -93,13 +93,13 @@ def resolve_cp_tp_group_sharing(server_args: Any, model: Any...; symbols: resolve_cp_tp_group_sharing, touching `resolve_cp_tp_group_sharing`.
+- Code diff details:
+  - `test/registered/e2e/disaggregation/test_glm53_cp_bcg_dflash.py` modified +57/-8 (65 lines); hunks: -1,4 +1,4; -12,7 +12,7; symbols: TestGlm53CpBcgDflashPD, speculative_args, setUpClass, _prefill_graph_passes
+  - `python/sglang/srt/arg_groups/cp_tp_group_sharing_hook.py` modified +2/-2 (4 lines); hunks: -93,13 +93,13 @@ def resolve_cp_tp_group_sharing(server_args: Any, model: Any...; symbols: resolve_cp_tp_group_sharing
+- Key code excerpts:
+
+```diff
+diff -- test/registered/e2e/disaggregation/test_glm53_cp_bcg_dflash.py
+@@ -1,4 +1,4 @@
+-"""GLM CP4/BCG prefill -> TP4 DFlash2 decode, with padding and cached prefixes."""
++"""GLM CP4/BCG prefill -> TP4 decode with DFlash2 or MTP, with padding and cached prefixes."""
+@@ -12,7 +12,7 @@
+-register_cuda_ci(est_time=900, stage="extra-b", runner_config="8-gpu-b300")
++register_cuda_ci(est_time=1800, stage="extra-b", runner_config="8-gpu-b300")
+@@ -23,10 +23,6 @@
+diff -- python/sglang/srt/arg_groups/cp_tp_group_sharing_hook.py
+@@ -93,13 +93,13 @@ def resolve_cp_tp_group_sharing(server_args: Any, model: Any) -> None:
++            # Decode pairs with this prefill as plain TP whether it runs no
++            # speculation or one of the algorithms the check above admits.
+-                "speculative-algorithm != DFLASH": cfg.speculative_algorithm
+-                != "DFLASH",
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/e2e/disaggregation/test_glm53_cp_bcg_dflash.py` modified +57/-8
+  - runtime: `python/sglang/srt/arg_groups/cp_tp_group_sharing_hook.py` modified +2/-2
+- Risk and verification: The selected diff files include tests in `test/registered/e2e/disaggregation/test_glm53_cp_bcg_dflash.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #45655 - [Doc] [NPU] cookbook: add A3 deployment scenarios to GLM-5.1
+
+- Link: https://github.com/sgl-project/sglang/pull/45655
+- Status/date: merged / 2026-11-16
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.1.mdx`, `docs/src/snippets/configs/zai-org/glm-5.1-ascend.jsx`; associated commits `2605373abbdb`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +299/-3, 326 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/zai-org/glm-5.1-ascend.jsx` added +254/-0 (254 lines); hunks: -0,0 +1,254; `docs/cookbook/autoregressive/GLM/GLM-5.1.mdx` modified +45/-3 (48 lines); hunks: -1,7 +1,7; -24,17 +24,59 @@ This section provides deployment configurations optimized fo....
+- Code diff details:
+  - `docs/src/snippets/configs/zai-org/glm-5.1-ascend.jsx` added +254/-0 (254 lines); hunks: -0,0 +1,254
+  - `docs/cookbook/autoregressive/GLM/GLM-5.1.mdx` modified +45/-3 (48 lines); hunks: -1,7 +1,7; -24,17 +24,59 @@ This section provides deployment configurations optimized fo...
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/zai-org/glm-5.1-ascend.jsx
+@@ -0,0 +1,254 @@
++// Single `export const config` literal — no spreads/calls/IIFE (Mintlify re-evals at hydration).
++// Cells are denormalized: no `--nnodes`/`--node-rank`/`--dist-init-addr`/`--host`/`--port` literals — engine injects them.
++//
++// Ascend NPU (Atlas 800I A3) deployments for GLM-5.1. The GPU recipes on the
++// same page still come from the legacy generator (glm-51-deployment.jsx); this
++// config only carries the A3 cells, so it can fold into a config-driven
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.1.mdx
+@@ -1,7 +1,7 @@
+-    description: "Deploy GLM-5.1 with SGLang on NVIDIA H100/H200/B300/GB300 and AMD MI300X/MI325X/MI355X."
++    description: "Deploy GLM-5.1 with SGLang on NVIDIA H100/H200/B300/GB300, AMD MI300X/MI325X/MI355X, and Ascend Atlas 800I A3 NPUs."
+@@ -24,17 +24,59 @@ This section provides deployment configurations optimized for different hardware
+-**Interactive Command Generator**: Use the configuration selector below to automatically generate the appropriate deployment command for your hardware platform, quantization metho
++**Interactive Command Generator**: Use the configuration selector below to automatically generate the appropriate deployment command for your hardware platform, quantization metho
++import { Deployment } from '/src/snippets/_deployment.jsx'
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/zai-org/glm-5.1-ascend.jsx` added +254/-0; `docs/cookbook/autoregressive/GLM/GLM-5.1.mdx` modified +45/-3
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/zai-org/glm-5.1-ascend.jsx`, `docs/cookbook/autoregressive/GLM/GLM-5.1.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #50678 - [Doc] [AMD] cookbook: Run the GLM-5.3 MI355X AgentX TP4 command with write-back HiCache
+
+- Link: https://github.com/sgl-project/sglang/pull/50678
+- Status/date: merged / 2026-11-16
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx`; associated commits `488889009d07`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +8/-4, 34 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +8/-4 (12 lines); hunks: -133,15 +133,18 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5...; -160,9 +163,10 @@ python -m sglang.launch_server \.
+- Code diff details:
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +8/-4 (12 lines); hunks: -133,15 +133,18 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5...; -160,9 +163,10 @@ python -m sglang.launch_server \
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3.mdx
+@@ -133,15 +133,18 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.3.jsx";
+-MXFP4 checkpoint with EAGLE MTP on MI355X, benchmarked in [SemiAnalysis InferenceX](https://inferencex.semianalysis.com/) ([InferenceX #4593](https://github.com/SemiAnalysisAI/Inf
++MXFP4 checkpoint with EAGLE MTP on MI355X, benchmarked in [SemiAnalysis InferenceX](https://inferencex.semianalysis.com/) ([InferenceX #4593](https://github.com/SemiAnalysisAI/Inf
+-- **HiCache.** `--hicache-size` is the host tier in GB per rank, so 180 GB needs about 720 GB of host memory across the four ranks.
++- **HiCache.** `--hicache-size` is the host tier in GB per rank, so 180 GB needs about 720 GB of host memory across the four ranks. With `--hicache-write-policy write_back`, a pag
++- **TreeCore backend.** Set `SGLANG_UNIFIED_RADIX_TREE_CORE_BACKEND=python` with write-back. Each rank picks the Rust or the Python TreeCore on its own, and the two fold the write
++- **Prefill CUDA graphs.** TP4·EP4 captures prefill with `--cuda-graph-backend-prefill breakable`. TP8·EP1 keeps eager prefill: in this image, aiter `gemm_afp4wfp4` returns non-fi
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +8/-4
+- Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #43305 - [Feat] [NPU] glm5: Support GLM-5.3-Flash on Ascend A3/A5
+
+- Link: https://github.com/sgl-project/sglang/pull/43305
+- Status/date: merged / 2026-11-17
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/hardware_backend/npu/modules/glm5_next_processor.py`, `python/sglang/srt/models/glm5_next.py`, `python/sglang/srt/models/glm5_next_nextn.py`; associated commits `5b35f1badbd6`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 24 files, +1347/-125, 2129 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/glm5_next.py` modified +27/-0 (27 lines); hunks: -126,6 +126,7; -242,6 +243,7 @@ def __init__(; symbols: __init__, Glm5NextForConditionalGeneration, register_modelslim_projection_aliases, touching `__init__, Glm5NextForConditionalGeneration, register_modelslim_projection_aliases`; `python/sglang/srt/models/glm5_next_nextn.py` modified +3/-0 (3 lines); hunks: -70,6 +70,9 @@ def _resolve_nextn_quant_config(self, config, quant_config):; symbols: _resolve_nextn_quant_config, __init__, touching `_resolve_nextn_quant_config, __init__`; `python/sglang/srt/hardware_backend/npu/modules/glm5_next_processor.py` added +54/-0 (54 lines); hunks: -0,0 +1,54; symbols: _npu_image_patchify, _npu_video_patchify, npu_apply_glm5_next_preprocess_patch, touching `_npu_image_patchify, _npu_video_patchify, npu_apply_glm5_next_preprocess_patch`.
+- Code diff details:
+  - `python/sglang/srt/models/glm5_next.py` modified +27/-0 (27 lines); hunks: -126,6 +126,7; -242,6 +243,7 @@ def __init__(; symbols: __init__, Glm5NextForConditionalGeneration, register_modelslim_projection_aliases
+  - `python/sglang/srt/models/glm5_next_nextn.py` modified +3/-0 (3 lines); hunks: -70,6 +70,9 @@ def _resolve_nextn_quant_config(self, config, quant_config):; symbols: _resolve_nextn_quant_config, __init__
+  - `python/sglang/srt/hardware_backend/npu/modules/glm5_next_processor.py` added +54/-0 (54 lines); hunks: -0,0 +1,54; symbols: _npu_image_patchify, _npu_video_patchify, npu_apply_glm5_next_preprocess_patch
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/glm5_next.py
+@@ -126,6 +126,7 @@
++from sglang.srt.utils import is_npu
+@@ -242,6 +243,7 @@ def __init__(
++            layer_norm_eps=rms_norm_eps,
+@@ -1306,6 +1308,16 @@ class Glm5NextForConditionalGeneration(nn.Module):
++            **(
++                {
+diff -- python/sglang/srt/models/glm5_next_nextn.py
+@@ -70,6 +70,9 @@ def _resolve_nextn_quant_config(self, config, quant_config):
++        Glm5NextForConditionalGeneration.register_modelslim_projection_aliases(
++            quant_config
++        )
+diff -- python/sglang/srt/hardware_backend/npu/modules/glm5_next_processor.py
+@@ -0,0 +1,54 @@
++"""NPU-safe patch extraction for Transformers GLM5-Next processors.
++The generated Transformers GLM5-Next image and video processors materialize
++9- and 10-dimensional tensors in ``patchify``. Ascend's ``aclnnPermute`` supports
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/glm5_next.py` modified +27/-0; `python/sglang/srt/models/glm5_next_nextn.py` modified +3/-0; `python/sglang/srt/hardware_backend/npu/modules/glm5_next_processor.py` added +54/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/glm5_next.py`, `python/sglang/srt/models/glm5_next_nextn.py`, `python/sglang/srt/hardware_backend/npu/modules/glm5_next_processor.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #50965 - [Test] [Ascend] npu: Rotate GLM-5.3 DCP/PCP accuracy suites by date parity and disable EPLB
+
+- Link: https://github.com/sgl-project/sglang/pull/50965
+- Status/date: merged / 2026-11-18
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py`, `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py`; associated commits `6a31888b3304`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +197/-109, 488 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py` modified +26/-24 (50 lines); hunks: -123,16 +123,17; -193,16 +194,17; symbols: TestNPUGLM5_3_W8A8_1P1D_DCP_GPQA, test_npu_glm_5_3_w8a8_1p1d_dcp_gpqa, touching `TestNPUGLM5_3_W8A8_1P1D_DCP_GPQA, test_npu_glm_5_3_w8a8_1p1d_dcp_gpqa`; `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py` modified +26/-24 (50 lines); hunks: -124,16 +124,17; -192,16 +193,17; symbols: TestNPUGLM5_3_W8A8_1P1D_PCP_GPQA, test_npu_glm_5_3_w8a8_1p1d_pcp_gpqa, touching `TestNPUGLM5_3_W8A8_1P1D_PCP_GPQA, test_npu_glm_5_3_w8a8_1p1d_pcp_gpqa`.
+- Code diff details:
+  - `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py` modified +26/-24 (50 lines); hunks: -123,16 +123,17; -193,16 +194,17; symbols: TestNPUGLM5_3_W8A8_1P1D_DCP_GPQA, test_npu_glm_5_3_w8a8_1p1d_dcp_gpqa
+  - `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py` modified +26/-24 (50 lines); hunks: -124,16 +124,17; -192,16 +193,17; symbols: TestNPUGLM5_3_W8A8_1P1D_PCP_GPQA, test_npu_glm_5_3_w8a8_1p1d_pcp_gpqa
+- Key code excerpts:
+
+```diff
+diff -- test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py
+@@ -123,16 +123,17 @@
+-    # EPLB
+-    "--enable-eplb",
+-    "--expert-distribution-recorder-mode",
+-    "stat",
+-    "--ep-num-redundant-experts",
+-    16,
+diff -- test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py
+@@ -124,16 +124,17 @@
+-    # EPLB
+-    "--enable-eplb",
+-    "--expert-distribution-recorder-mode",
+-    "stat",
+-    "--ep-num-redundant-experts",
+-    16,
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py` modified +26/-24; `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py` modified +26/-24
+- Risk and verification: The selected diff files include tests in `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py`, `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #51172 - [Doc] [AMD] cookbook: Add the GLM-5.3-Flash MI300X and MI325X AgentX commands from InferenceX
+
+- Link: https://github.com/sgl-project/sglang/pull/51172
+- Status/date: merged / 2026-11-19
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`; associated commits `9aa3b9e33816`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +121/-1, 142 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +121/-1 (122 lines); hunks: -1,6 +1,6; -20,6 +20,8 @@ For the listed NVIDIA hardware, the deployment panel can rende....
+- Code diff details:
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +121/-1 (122 lines); hunks: -1,6 +1,6; -20,6 +20,8 @@ For the listed NVIDIA hardware, the deployment panel can rende...
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx
+@@ -1,6 +1,6 @@
+-description: "Deploy GLM-5.3-Flash with SGLang using recipes for H100, H200, B200, B300, GB200, GB300, MI355X, and TPU7x, with MTP and multimodal serving, plus Ascend A3 and 950PR
++description: "Deploy GLM-5.3-Flash with SGLang using recipes for H100, H200, B200, B300, GB200, GB300, MI300X, MI325X, MI355X, and TPU7x, with MTP and multimodal serving, plus Asc
+@@ -20,6 +20,8 @@ For the listed NVIDIA hardware, the deployment panel can render a complete `dock
++For MI300X and MI325X, use the `lmsysorg/sglang:v0.5.22-rocm10-mi30x` image and the launch commands in [MI300X and MI325X deployment measured with SemiAnalysis InferenceX](#mi300x
+@@ -112,6 +114,124 @@ import { Playground } from "/src/snippets/_playground.jsx";
++## Agentic Long-Context Deployment
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +121/-1
+- Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #47047 - [Fix] glm5_next: Gather DFlash aux hidden states for every scattered MoE all-to-all backend
+
+- Link: https://github.com/sgl-project/sglang/pull/47047
+- Status/date: merged / 2026-11-22
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/glm5_next.py`, `test/registered/unit/layer_boundary/test_glm5_next_dflash_capture.py`; associated commits `448764da636a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +71/-10, 143 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/glm5_next.py` modified +18/-10 (28 lines); hunks: -33,6 +33,7; -57,6 +58,7; symbols: __init__, get_input_embeddings, _captures_attn_tp_slices, _prepare_aux_hidden_state, touching `__init__, get_input_embeddings, _captures_attn_tp_slices`; `test/registered/unit/layer_boundary/test_glm5_next_dflash_capture.py` modified +47/-0 (47 lines); hunks: -5,6 +5,9; -13,8 +16,16; symbols: test_dflash_contracts_mhc_hidden_state_without_residual, test_capture_after_a_rank_row_moe_gathers_only_split_rows, batch, touching `test_dflash_contracts_mhc_hidden_state_without_residual, test_capture_after_a_rank_row_moe_gathers_only_split_rows, batch`.
+- Code diff details:
+  - `python/sglang/srt/models/glm5_next.py` modified +18/-10 (28 lines); hunks: -33,6 +33,7; -57,6 +58,7; symbols: __init__, get_input_embeddings, _captures_attn_tp_slices, _prepare_aux_hidden_state
+  - `test/registered/unit/layer_boundary/test_glm5_next_dflash_capture.py` modified +47/-0 (47 lines); hunks: -5,6 +5,9; -13,8 +16,16; symbols: test_dflash_contracts_mhc_hidden_state_without_residual, test_capture_after_a_rank_row_moe_gathers_only_split_rows, batch
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/glm5_next.py
+@@ -33,6 +33,7 @@
++    TokenAxis,
+@@ -57,6 +58,7 @@
++    is_moe_input_scattered_across_dp_ranks,
+@@ -1175,19 +1177,19 @@ def __init__(
+-        if (
+-            get_moe_a2a_backend().is_deepep()
+diff -- test/registered/unit/layer_boundary/test_glm5_next_dflash_capture.py
+@@ -5,6 +5,9 @@
++Under a MoE that runs on each rank's attention-TP rows, the capture is gathered
++over attention TP only for a batch whose captured rows are on those slices.
+@@ -13,8 +16,16 @@
++from sglang.srt.layers.layer_boundary import (
++    append_stages,
++    declare_attn,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/glm5_next.py` modified +18/-10
+  - tests: `test/registered/unit/layer_boundary/test_glm5_next_dflash_capture.py` modified +47/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layer_boundary/test_glm5_next_dflash_capture.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #50906 - [Feat] glm5_next: Support LayerNorm sequence parallelism
+
+- Link: https://github.com/sgl-project/sglang/pull/50906
+- Status/date: merged / 2026-11-22
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/glm5_next.py`, `test/registered/unit/models/test_glm5_next_layernorm_sp.py`; associated commits `cb337923d576`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +346/-16, 491 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/models/test_glm5_next_layernorm_sp.py` added +181/-0 (181 lines); hunks: -0,0 +1,181; symbols: _rank1_group, reduce_scatter, _layer, _run_attn_sp, touching `_rank1_group, reduce_scatter, _layer`; `python/sglang/srt/models/glm5_next.py` modified +84/-11 (95 lines); hunks: -24,13 +24,15; -52,6 +54,7; symbols: forward, _run_attn, _run_attn_sp, touching `forward, _run_attn, _run_attn_sp`.
+- Code diff details:
+  - `test/registered/unit/models/test_glm5_next_layernorm_sp.py` added +181/-0 (181 lines); hunks: -0,0 +1,181; symbols: _rank1_group, reduce_scatter, _layer, _run_attn_sp
+  - `python/sglang/srt/models/glm5_next.py` modified +84/-11 (95 lines); hunks: -24,13 +24,15; -52,6 +54,7; symbols: forward, _run_attn, _run_attn_sp
+- Key code excerpts:
+
+```diff
+diff -- test/registered/unit/models/test_glm5_next_layernorm_sp.py
+@@ -0,0 +1,181 @@
++from functools import partial
++from types import SimpleNamespace
++from unittest.mock import MagicMock, patch
++import torch
++from sglang.srt.layers.layer_boundary import AttentionInputs, get_attn_tp_context
++from sglang.srt.models import glm5_next
+diff -- python/sglang/srt/models/glm5_next.py
+@@ -24,13 +24,15 @@
++from sglang.srt.layers import layernorm_sp
++    AttentionInputs,
+@@ -52,6 +54,7 @@
++from sglang.srt.layers.moe import post_experts_output_is_complete
+@@ -118,6 +121,7 @@
++    get_forward,
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/models/test_glm5_next_layernorm_sp.py` added +181/-0
+  - runtime: `python/sglang/srt/models/glm5_next.py` modified +84/-11
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_glm5_next_layernorm_sp.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #52484 - [CI] [NPU] test: Collect pod logs on failure and add L3 Mooncake HiCache to the GLM-5.3 PCP GPQA case
+
+- Link: https://github.com/sgl-project/sglang/pull/52484
+- Status/date: merged / 2026-11-23
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py`; associated commits `2be81e0ddc57`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +776/-291, 1482 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py` modified +84/-21 (105 lines); hunks: -1,12 +1,21; -37,6 +46,19; symbols: TestNPUGLM5_3_W8A8_1P1D_PCP_GPQA, setUpClass, test_npu_glm_5_3_w8a8_1p1d_pcp_gpqa, touching `TestNPUGLM5_3_W8A8_1P1D_PCP_GPQA, setUpClass, test_npu_glm_5_3_w8a8_1p1d_pcp_gpqa`.
+- Code diff details:
+  - `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py` modified +84/-21 (105 lines); hunks: -1,12 +1,21; -37,6 +46,19; symbols: TestNPUGLM5_3_W8A8_1P1D_PCP_GPQA, setUpClass, test_npu_glm_5_3_w8a8_1p1d_pcp_gpqa
+- Key code excerpts:
+
+```diff
+diff -- test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py
+@@ -1,12 +1,21 @@
++import json
+-from sglang.test.ascend.e2e.test_npu_multi_node_utils import NIC_NAME
++from sglang.test.ascend.e2e.test_npu_multi_node_utils import (
++    NIC_NAME,
++    get_mooncake_master_server_address,
++)
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py` modified +84/-21
+- Risk and verification: The selected diff files include tests in `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #52460 - [Doc] [AMD] glm-5.2: PD disaggregation on MI355X with the Infera router
+
+- Link: https://github.com/sgl-project/sglang/pull/52460
+- Status/date: merged / 2026-11-25
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`; associated commits `3255a00b17c5`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +130/-0, 137 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +130/-0 (130 lines); hunks: -221,6 +221,136 @@ sglang serve \.
+- Code diff details:
+  - `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +130/-0 (130 lines); hunks: -221,6 +221,136 @@ sglang serve \
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.2.mdx
+@@ -221,6 +221,136 @@ sglang serve \
++### MI355X prefill/decode disaggregation with the Infera router
++MXFP4 checkpoint with EAGLE MTP on MI355X as prefill/decode disaggregation behind [Infera](https://github.com/AMD-AGI/Infera)'s KV-aware router, benchmarked in [SemiAnalysis Infer
++| Shape | Prefill | Decode | GPUs | Concurrency | Router `--decode-request-weight` |
++|---|---|---|---|---|---|
++| 1P1D | 1 × TP1·PP4 | TP8, DP attention 8 | 12 | 32–88 | `1000000` |
++| 1P + 4-GPU decode | 1 × TP1·PP4 | TP4, DP attention 4 | 8 | 64–80 | default (`0`) |
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +130/-0
+- Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #53486 - [Doc] [AMD] GLM-5.3: Add the MI355X FP8 DCP4 recipe for concurrency 16-24
+
+- Link: https://github.com/sgl-project/sglang/pull/53486
+- Status/date: merged / 2026-11-27
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx`; associated commits `6fb9096be004`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +69/-0, 76 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +69/-0 (69 lines); hunks: -253,6 +253,75 @@ sglang serve \.
+- Code diff details:
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +69/-0 (69 lines); hunks: -253,6 +253,75 @@ sglang serve \
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3.mdx
+@@ -253,6 +253,75 @@ sglang serve \
++### MI355X FP8 high-concurrency deployment with DCP4
++Official FP8 checkpoint `zai-org/GLM-5.3` at concurrency 16 and 24 on one 8×MI355X node, measured with the InferenceX AgentX harness ([InferenceX #5168](https://github.com/SemiAna
++- **Decode context parallelism.** At TP8 every rank holds a full copy of the KV cache, so the pool stays near 3.3M tokens. From concurrency 16, the agentic working set no longer f
++- **KV cache.** The GPU pool holds the working set at DCP4, so these commands run without HiCache. Adding `--enable-hierarchical-cache --hicache-ratio 1.0` changed throughput by l
++- **Prefill.** Pass `--cuda-graph-backend-prefill disabled`: breakable prefill CUDA graphs fail with DCP larger than 1 on this image. The prefill delayer batches up to two long pr
++- **MTP.** EAGLE runs 3 steps with 4 draft tokens. 5 steps with 6 draft tokens slowed each decode step enough to cancel the higher acceptance length.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +69/-0
+- Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #49812 - [Fix] [AMD] deterministic: Batch-invariant mHC pre for GLM-5.3 on ROCm
+
+- Link: https://github.com/sgl-project/sglang/pull/49812
+- Status/date: merged / 2026-11-28
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/glm5_next.py`; associated commits `a8f2d96a8f64`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +357/-5, 431 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/glm5_next.py` modified +7/-1 (8 lines); hunks: -13,6 +13,7; -978,7 +979,12 @@ def hc_ffn_post_pre(; symbols: hc_ffn_post_pre, touching `hc_ffn_post_pre`.
+- Code diff details:
+  - `python/sglang/srt/models/glm5_next.py` modified +7/-1 (8 lines); hunks: -13,6 +13,7; -978,7 +979,12 @@ def hc_ffn_post_pre(; symbols: hc_ffn_post_pre
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/glm5_next.py
+@@ -13,6 +13,7 @@
++from sglang.srt.batch_invariant_ops import is_batch_invariant_mode_enabled
+@@ -978,7 +979,12 @@ def hc_ffn_post_pre(
+-        if num_tokens > _MHC_FUSED_BOUNDARY_MAX_TOKENS:
++        # The fused boundary is used only up to a token count, so in batch-invariant
++        # mode a token's kernels would follow its batch size.
++        if (
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/glm5_next.py` modified +7/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/glm5_next.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #42795 - [Fix] lora: Correct GLM-5.3 Flash projection dimensions
+
+- Link: https://github.com/sgl-project/sglang/pull/42795
+- Status/date: merged / 2026-11-30
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/glm5_next.py`; associated commits `e4da960392eb`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +49/-0, 83 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/glm5_next.py` modified +11/-0 (11 lines); hunks: -74,6 +74,7; -1412,6 +1413,16 @@ class Glm5NextForConditionalGeneration(nn.Module):; symbols: Glm5NextForConditionalGeneration, get_hidden_dim, register_modelslim_projection_aliases, touching `Glm5NextForConditionalGeneration, get_hidden_dim, register_modelslim_projection_aliases`.
+- Code diff details:
+  - `python/sglang/srt/models/glm5_next.py` modified +11/-0 (11 lines); hunks: -74,6 +74,7; -1412,6 +1413,16 @@ class Glm5NextForConditionalGeneration(nn.Module):; symbols: Glm5NextForConditionalGeneration, get_hidden_dim, register_modelslim_projection_aliases
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/glm5_next.py
+@@ -74,6 +74,7 @@
++from sglang.srt.lora.utils import get_default_hidden_dim
+@@ -1412,6 +1413,16 @@ class Glm5NextForConditionalGeneration(nn.Module):
++    def get_hidden_dim(self, module_name: str, layer_idx: int):
++        if self.config.is_kda_layer(layer_idx):
++            linear = self.config.linear_attn_config
++            width = linear["num_heads"] * linear["head_dim"]
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/glm5_next.py` modified +11/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/glm5_next.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #54225 - [Doc] [AMD] GLM-5.3: Align the MI355X FP8 C1-C10 recipes with InferenceX #5168
+
+- Link: https://github.com/sgl-project/sglang/pull/54225
+- Status/date: merged / 2026-12-01
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx`; associated commits `980770a30621`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +58/-13, 121 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +58/-13 (71 lines); hunks: -200,62 +200,107 @@ python -m sglang.launch_server \.
+- Code diff details:
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +58/-13 (71 lines); hunks: -200,62 +200,107 @@ python -m sglang.launch_server \
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3.mdx
+@@ -200,62 +200,107 @@ python -m sglang.launch_server \
+-Official FP8 checkpoint `zai-org/GLM-5.3` with EAGLE MTP, an FP8 E4M3 KV cache, and the AMD monokernel on MI355X, measured with the InferenceX AgentX harness ([InferenceX #4829](h
++Official FP8 checkpoint `zai-org/GLM-5.3` with EAGLE MTP, an FP8 E4M3 KV cache, and the AMD monokernel on MI355X, measured with the InferenceX AgentX harness ([InferenceX #5168](h
+-The braced value `{max-running-requests}` follows concurrency and sets both `--max-running-requests` and `--cuda-graph-max-bs-decode`:
++`--max-running-requests` and `--cuda-graph-max-bs-decode` stay at 80 at every concurrency.
++'''bash TP8·EP1 (concurrency 1–4)
++SGLANG_OPT_USE_TOPK_V2=false \
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +58/-13
+- Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #54345 - [Fix] [AMD] test: Bound the GLM-5.2 DCP4 evicted HiCache GSM8K budget
+
+- Link: https://github.com/sgl-project/sglang/pull/54345
+- Status/date: merged / 2026-12-01
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/dcp/test_glm52_dcp4_hicache_amd.py`; associated commits `6f0788437967`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +3/-0, 10 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/dcp/test_glm52_dcp4_hicache_amd.py` modified +3/-0 (3 lines); hunks: -76,6 +76,9 @@ class TestGLM52MXFP4DCP4MTPHiCacheEvicted(TestGLM52MXFP4DCP4MT...; symbols: TestGLM52MXFP4DCP4MTPHiCacheEvicted, _generate, touching `TestGLM52MXFP4DCP4MTPHiCacheEvicted, _generate`.
+- Code diff details:
+  - `test/registered/dcp/test_glm52_dcp4_hicache_amd.py` modified +3/-0 (3 lines); hunks: -76,6 +76,9 @@ class TestGLM52MXFP4DCP4MTPHiCacheEvicted(TestGLM52MXFP4DCP4MT...; symbols: TestGLM52MXFP4DCP4MTPHiCacheEvicted, _generate
+- Key code excerpts:
+
+```diff
+diff -- test/registered/dcp/test_glm52_dcp4_hicache_amd.py
+@@ -76,6 +76,9 @@ class TestGLM52MXFP4DCP4MTPHiCacheEvicted(TestGLM52MXFP4DCP4MTPHiCache):
++    # The pool holds 16384 tokens (4096 rows x DCP4); a request needing more is
++    # rejected, so leave room for the few-shot prompt.
++    gsm8k_max_new_tokens = 9000
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/dcp/test_glm52_dcp4_hicache_amd.py` modified +3/-0
+- Risk and verification: The selected diff files include tests in `test/registered/dcp/test_glm52_dcp4_hicache_amd.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #54483 - [Doc] [AMD] GLM-5.2/5.3: Align the MI355X MXFP4 recipes with InferenceX #5306
+
+- Link: https://github.com/sgl-project/sglang/pull/54483
+- Status/date: merged / 2026-12-01
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`, `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx`; associated commits `4765cf233d23`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +30/-22, 140 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +16/-12 (28 lines); hunks: -133,13 +133,14 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5...; -172,27 +173,30 @@ python -m sglang.launch_server \; `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +14/-10 (24 lines); hunks: -131,21 +131,24 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5...; -154,12 +157,13 @@ sglang serve \.
+- Code diff details:
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +16/-12 (28 lines); hunks: -133,13 +133,14 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5...; -172,27 +173,30 @@ python -m sglang.launch_server \
+  - `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +14/-10 (24 lines); hunks: -131,21 +131,24 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5...; -154,12 +157,13 @@ sglang serve \
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3.mdx
+@@ -133,13 +133,14 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.3.jsx";
+-MXFP4 checkpoint with EAGLE MTP on MI355X, benchmarked in [SemiAnalysis InferenceX](https://inferencex.semianalysis.com/) ([InferenceX #4593](https://github.com/SemiAnalysisAI/Inf
++MXFP4 checkpoint with EAGLE MTP on MI355X, benchmarked in [SemiAnalysis InferenceX](https://inferencex.semianalysis.com/) ([InferenceX #5306](https://github.com/SemiAnalysisAI/Inf
+-- **Container image.** `lmsysorg/sglang-rocm:v0.5.22-rocm10-mi35x-20261025` (`sha256:bb3370918fb7fc4adce40d4192e61ad7dbccbc8159e2f6063318120d0bc0e949`, the image tested in Inferen
+-- **Batch limits.** Set `--max-running-requests` and `--cuda-graph-max-bs-decode` to twice the concurrency. The commands below use concurrency 10 for TP4·EP4 and 4 for TP8·EP1.
++- **Container image.** `lmsysorg/sglang-rocm:v0.5.23-rocm10-mi35x-20261120` (`sha256:d548ce1ad6479ec8004521e1964a464ebecd8b1f28b4625cf05b88646264a386`), the image tested in Infere
++- **Batch limits.** For TP4·EP4, set `--max-running-requests` and `--cuda-graph-max-bs-decode` to twice the concurrency; the command below uses concurrency 10.
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.2.mdx
+@@ -131,21 +131,24 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.2.jsx";
+-MXFP4 checkpoint with EAGLE MTP on MI355X, benchmarked in [SemiAnalysis InferenceX](https://inferencex.semianalysis.com/) ([InferenceX #4748](https://github.com/SemiAnalysisAI/Inf
++MXFP4 checkpoint with EAGLE MTP on MI355X, benchmarked in [SemiAnalysis InferenceX](https://inferencex.semianalysis.com/) ([InferenceX #5306](https://github.com/SemiAnalysisAI/Inf
+-Image: `lmsysorg/sglang-rocm:v0.5.23-rocm720-mi35x-20261113` (`sha256:d4bb5c35e50960e209341f5f9b5e01564f31c9dbfc86a499bfba0c6e8664fd26`). Set `--max-running-requests` to twice the
++Image: `lmsysorg/sglang-rocm:v0.5.23-rocm10-mi35x-20261120` (`sha256:d548ce1ad6479ec8004521e1964a464ebecd8b1f28b4625cf05b88646264a386`). Its sgl-amd-mono ([`32a1220`](https://gith
++- **Monokernel.** `--enable-amd-monokernel` runs the verify step of one or two running requests (4 or 8 tokens) and the NextN draft steps on the gfx950 monokernel; larger steps ta
++- **Weights.** The checkpoint keeps its attention and dense matrices, and the NextN layer's experts, in bf16. The monokernel copies them to 128 x 128 block FP8 at startup (the sta
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` modified +16/-12; `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +14/-10
+- Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx`, `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #54356 - [Test] [NPU] glm5_3: Fail fast on a stuck PD warmup in the DCP case
+
+- Link: https://github.com/sgl-project/sglang/pull/54356
+- Status/date: merged / 2026-12-02
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py`; associated commits `0315cb687687`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +50/-1, 74 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py` modified +50/-1 (51 lines); hunks: -1,9 +1,12; -225,6 +228,46; symbols: assert_pd_service_warmup, setUpClass, run_accuracy, test_npu_glm_5_3_w8a8_1p1d_dcp_gpqa, touching `assert_pd_service_warmup, setUpClass, run_accuracy`.
+- Code diff details:
+  - `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py` modified +50/-1 (51 lines); hunks: -1,9 +1,12; -225,6 +228,46; symbols: assert_pd_service_warmup, setUpClass, run_accuracy, test_npu_glm_5_3_w8a8_1p1d_dcp_gpqa
+- Key code excerpts:
+
+```diff
+diff -- test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py
+@@ -1,9 +1,12 @@
++import os
++import requests
+-from sglang.test.ascend.e2e.test_npu_multi_node_utils import NIC_NAME
++from sglang.test.ascend.e2e.test_npu_multi_node_utils import NIC_NAME, check_role
+@@ -225,6 +228,46 @@
++PD_WARMUP_TIMEOUT = 120
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py` modified +50/-1
+- Risk and verification: The selected diff files include tests in `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #54619 - [Doc] [AMD] GLM-5.2: Restore the MI355X MXFP4 Gluon recipe
+
+- Link: https://github.com/sgl-project/sglang/pull/54619
+- Status/date: merged / 2026-12-02
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`; associated commits `31c7474f0af9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +10/-14, 63 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +10/-14 (24 lines); hunks: -132,24 +132,21 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5...; -158,13 +155,12 @@ sglang serve \.
+- Code diff details:
+  - `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +10/-14 (24 lines); hunks: -132,24 +132,21 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5...; -158,13 +155,12 @@ sglang serve \
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.2.mdx
+@@ -132,24 +132,21 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.2.jsx";
+-MXFP4 checkpoint with EAGLE MTP on MI355X, benchmarked in [SemiAnalysis InferenceX](https://inferencex.semianalysis.com/) ([InferenceX #5306](https://github.com/SemiAnalysisAI/Inf
++MXFP4 checkpoint with EAGLE MTP on MI355X, benchmarked in [SemiAnalysis InferenceX](https://inferencex.semianalysis.com/) ([InferenceX #4748](https://github.com/SemiAnalysisAI/Inf
+-Image: `lmsysorg/sglang-rocm:v0.5.23-rocm10-mi35x-20261120` (`sha256:d548ce1ad6479ec8004521e1964a464ebecd8b1f28b4625cf05b88646264a386`). Its sgl-amd-mono ([`32a1220`](https://gith
+-- **Monokernel.** `--enable-amd-monokernel` runs the verify step of one or two running requests (4 or 8 tokens) and the NextN draft steps on the gfx950 monokernel; larger steps ta
+-- **Weights.** The checkpoint keeps its attention and dense matrices, and the NextN layer's experts, in bf16. The monokernel copies them to 128 x 128 block FP8 at startup (the sta
++Image: `lmsysorg/sglang-rocm:v0.5.23-rocm720-mi35x-20261113` (`sha256:d4bb5c35e50960e209341f5f9b5e01564f31c9dbfc86a499bfba0c6e8664fd26`). Set `--max-running-requests` to twice the
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +10/-14
+- Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #55065 - [Doc] cookbook: Add GLM-5.3-Flash AgentX launches and refresh SemiAnalysis AgentX lanes
+
+- Link: https://github.com/sgl-project/sglang/pull/55065
+- Status/date: merged / 2026-12-03
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx`, `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3.jsx`; associated commits `21b83e264aa2`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +5754/-1156, 2875 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx` added +4107/-0 (4107 lines); `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` modified +643/-370 (1013 lines); `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +21/-16 (37 lines); hunks: -1,32 +1,37; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +11/-2 (13 lines); hunks: -101,7 +101,7 @@ import { Deployment } from "/src/snippets/_deployment.jsx";; -117,7 +117,16 @@ import { Playground } from "/src/snippets/_playground.jsx";.
+- Code diff details:
+  - `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx` added +4107/-0 (4107 lines)
+  - `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` modified +643/-370 (1013 lines)
+  - `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +21/-16 (37 lines); hunks: -1,32 +1,37
+  - `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +11/-2 (13 lines); hunks: -101,7 +101,7 @@ import { Deployment } from "/src/snippets/_deployment.jsx";; -117,7 +117,16 @@ import { Playground } from "/src/snippets/_playground.jsx";
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/agentx/zai-org/glm-5.2.jsx
+@@ -1,32 +1,37 @@
+-// (SemiAnalysisAI/InferenceX main@a76d56f23f75 plus open PRs #5021, #5063, #5065, #5242), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@1e6dd5bc3e58 plus open PRs #5063, #5312, #5346, #5354, #5364), with SA-specific settings removed.
+- "generatedOn": "2026-11-29",
++ "generatedOn": "2026-12-03",
+-  "main": "a76d56f23f75c1545376c47c53407f99fe0f1f3a",
++  "main": "1e6dd5bc3e58962e33c8f70eae342744280ca271",
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx
+@@ -101,7 +101,7 @@ import { Deployment } from "/src/snippets/_deployment.jsx";
+-<Deployment config={config} benchmarks={benchmarks} />
++<Deployment config={config} benchmarks={benchmarks} agenticLink="agentic-long-context-deployment" />
+@@ -117,7 +117,16 @@ import { Playground } from "/src/snippets/_playground.jsx";
+-Agentic workloads, such as coding agents and other multi-turn, tool-using assistants, send long prompts whose prefixes grow and repeat from turn to turn. This section gives comple
++Agentic workloads, such as coding agents and other multi-turn, tool-using assistants, send long prompts whose prefixes grow and repeat from turn to turn. Serving them well depends
++- **Router.** Each configuration was submitted behind one front door: Dynamo (`dynamo.frontend` with `dynamo.sglang` workers) or SGLang (`sglang.launch_server`, behind a router wh
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx` added +4107/-0; `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` modified +643/-370; `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +21/-16; `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` modified +11/-2
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #55336 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3 H200, DSV4.1 B300, Kimi-K3.1-Pro GB300)
+
+- Link: https://github.com/sgl-project/sglang/pull/55336
+- Status/date: merged / 2026-12-04
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3.jsx`; associated commits `e452d7d5da3f`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +2029/-1149, 4277 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +18/-747 (765 lines); hunks: -1,26 +1,36; -47,10 +57,6 @@ export const agentx = {; `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` modified +344/-49 (393 lines); hunks: -1,26 +1,36; -43,11 +53,18 @@ export const agentx = {; `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx` modified +74/-29 (103 lines); hunks: -1,26 +1,36; -425,17 +435,22 @@ export const agentx = {.
+- Code diff details:
+  - `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +18/-747 (765 lines); hunks: -1,26 +1,36; -47,10 +57,6 @@ export const agentx = {
+  - `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` modified +344/-49 (393 lines); hunks: -1,26 +1,36; -43,11 +53,18 @@ export const agentx = {
+  - `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx` modified +74/-29 (103 lines); hunks: -1,26 +1,36; -425,17 +435,22 @@ export const agentx = {
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/agentx/zai-org/glm-5.2.jsx
+@@ -1,26 +1,36 @@
+-// (SemiAnalysisAI/InferenceX main@1e6dd5bc3e58 plus open PRs #5063, #5312, #5346, #5354, #5364), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@e2bd14eadc46 plus open PRs #5063, #5312, #5346, #5364, #5366, #5371, #5380), with SA-specific settings removed.
+- "generatedOn": "2026-12-03",
++ "generatedOn": "2026-12-04",
+-  "main": "1e6dd5bc3e58962e33c8f70eae342744280ca271",
++  "main": "e2bd14eadc46b0fc2456680cb79b127331d06635",
+diff -- docs/src/snippets/agentx/zai-org/glm-5.3.jsx
+@@ -1,26 +1,36 @@
+-// (SemiAnalysisAI/InferenceX main@1e6dd5bc3e58 plus open PRs #5063, #5312, #5346, #5354, #5364), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@e2bd14eadc46 plus open PRs #5063, #5312, #5346, #5364, #5366, #5371, #5380), with SA-specific settings removed.
+- "generatedOn": "2026-12-03",
++ "generatedOn": "2026-12-04",
+-  "main": "1e6dd5bc3e58962e33c8f70eae342744280ca271",
++  "main": "e2bd14eadc46b0fc2456680cb79b127331d06635",
+diff -- docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx
+@@ -1,26 +1,36 @@
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +18/-747; `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` modified +344/-49; `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx` modified +74/-29
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #53518 - [Fix] tokenizer: Stop GLM-5.3 at a generated assistant turn marker
+
+- Link: https://github.com/sgl-project/sglang/pull/53518
+- Status/date: merged / 2026-12-07
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/hf_transformers/common.py`; associated commits `98677066978b`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +42/-0, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/hf_transformers/common.py` modified +7/-0 (7 lines).
+- Code diff details:
+  - `python/sglang/srt/hf_transformers/common.py` modified +7/-0 (7 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/hf_transformers/common.py` modified +7/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/hf_transformers/common.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #45862 - [Perf] [NVIDIA] gemm: Add W8A16 small-M GEMM for GLM-5.2 block-FP8 decode projections
+
+- Link: https://github.com/sgl-project/sglang/pull/45862
+- Status/date: merged / 2026-12-07
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/gemm/dsv3_fused_a_gemm.py`; associated commits `64267f1444f5`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 9 files, +1084/-6, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/kernels/ops/gemm/test_dsv3_fused_a_gemm.py` modified +318/-4 (322 lines); `test/registered/kernels/benchmark/gemm/bench_dsv3_fused_a_gemm.py` modified +74/-1 (75 lines); `python/sglang/kernels/ops/gemm/dsv3_fused_a_gemm.py` modified +55/-1 (56 lines).
+- Code diff details:
+  - `test/registered/kernels/ops/gemm/test_dsv3_fused_a_gemm.py` modified +318/-4 (322 lines)
+  - `test/registered/kernels/benchmark/gemm/bench_dsv3_fused_a_gemm.py` modified +74/-1 (75 lines)
+  - `python/sglang/kernels/ops/gemm/dsv3_fused_a_gemm.py` modified +55/-1 (56 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/kernels/ops/gemm/test_dsv3_fused_a_gemm.py` modified +318/-4; `test/registered/kernels/benchmark/gemm/bench_dsv3_fused_a_gemm.py` modified +74/-1
+  - runtime: `python/sglang/kernels/ops/gemm/dsv3_fused_a_gemm.py` modified +55/-1
+- Risk and verification: The selected diff files include tests in `test/registered/kernels/ops/gemm/test_dsv3_fused_a_gemm.py`, `test/registered/kernels/benchmark/gemm/bench_dsv3_fused_a_gemm.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #53533 - [Test] [NPU] deepseek_v4/glm5_3: enable breakable prefill graph in accuracy cases
+
+- Link: https://github.com/sgl-project/sglang/pull/53533
+- Status/date: merged / 2026-12-07
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_16p_gpqa.py`; associated commits `aa962a2c1551`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +30/-12, 100 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_16p_gpqa.py` modified +9/-3 (12 lines); hunks: -56,6 +56,12; -65,9 +71,9.
+- Code diff details:
+  - `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_16p_gpqa.py` modified +9/-3 (12 lines); hunks: -56,6 +56,12; -65,9 +71,9
+- Key code excerpts:
+
+```diff
+diff -- test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_16p_gpqa.py
+@@ -56,6 +56,12 @@
++    "--cuda-graph-backend-prefill",
++    "breakable",
++    "--cuda-graph-bs-prefill",
++    128,
++    512,
++    1024,
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_16p_gpqa.py` modified +9/-3
+- Risk and verification: The selected diff files include tests in `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_16p_gpqa.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #55321 - [Test] [NPU] glm5.3-flash: add the W8A8 1P1D 16P perf and accuracy cases
+
+- Link: https://github.com/sgl-project/sglang/pull/55321
+- Status/date: merged / 2026-12-07
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py`, `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py`; associated commits `23d57a4ecb34`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +600/-2, 674 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py` added +312/-0 (312 lines); hunks: -0,0 +1,312; symbols: TestNPUGLM5_3_FLASH_W8A8_1P1D_16P_GPQA, setUpClass, test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa, touching `TestNPUGLM5_3_FLASH_W8A8_1P1D_16P_GPQA, setUpClass, test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa`; `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py` added +252/-0 (252 lines); hunks: -0,0 +1,252; symbols: TestNPUGLM5_3_FLASH_W8A8_1P1D_16P_In128k_Out1k_Prefix100_20ms, setUpClass, test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms, touching `TestNPUGLM5_3_FLASH_W8A8_1P1D_16P_In128k_Out1k_Prefix100_20ms, setUpClass, test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms`.
+- Code diff details:
+  - `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py` added +312/-0 (312 lines); hunks: -0,0 +1,312; symbols: TestNPUGLM5_3_FLASH_W8A8_1P1D_16P_GPQA, setUpClass, test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa
+  - `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py` added +252/-0 (252 lines); hunks: -0,0 +1,252; symbols: TestNPUGLM5_3_FLASH_W8A8_1P1D_16P_In128k_Out1k_Prefix100_20ms, setUpClass, test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms
+- Key code excerpts:
+
+```diff
+diff -- test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py
+@@ -0,0 +1,312 @@
++import json
++import unittest
++from sglang.test.ascend.e2e.test_npu_accuracy_utils import (
++    TestNpuAccuracyMultiNodePdSepTestCaseBase,
++)
++from sglang.test.ascend.e2e.test_npu_multi_node_utils import (
+diff -- test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py
+@@ -0,0 +1,252 @@
++import importlib.util
++import unittest
++from sglang.test.ascend.e2e.test_npu_multi_node_utils import NIC_NAME
++from sglang.test.ascend.e2e.test_npu_performance_utils import (
++    AISBENCHMARK,
++    AISBENCHMARK_DATASET_GSM8K,
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py` added +312/-0; `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py` added +252/-0
+- Risk and verification: The selected diff files include tests in `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py`, `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

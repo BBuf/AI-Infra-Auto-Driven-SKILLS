@@ -4,15 +4,17 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `vllm/model_executor/models/deepseek_ocr2.py` | [#33165](https://github.com/vllm-project/vllm/pull/33165), [#33909](https://github.com/vllm-project/vllm/pull/33909) |
+| `recipes/models/deepseek-ai/DeepSeek-OCR-2.yaml` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/deepseek_ocr2.py` | [#33165](https://github.com/vllm-project/vllm/pull/33165), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#64311](https://github.com/vllm-project/vllm/pull/64311) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 2
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 3
 - 原文档显式引用补充 PR 数: 37
-- 当前文档总 PR 数: 39
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 40
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -57,6 +59,7 @@
 | 2026-06-16 | [#43586](https://github.com/vllm-project/vllm/pull/43586) | merged | [MM][Perf][CG] Support dual-path ViT full CUDA graph for DeepSeek-OCR | `vllm/model_executor/models/deepseek_ocr.py`, `docs/design/cuda_graphs_multimodal.md`, `tests/models/multimodal/generation/test_vit_cudagraph.py` |
 | 2026-06-17 | [#41992](https://github.com/vllm-project/vllm/pull/41992) | merged | [MM][Perf][CG] Support ViT full CUDA graph for Kimi-VL | `vllm/model_executor/models/moonvit.py`, `vllm/model_executor/models/kimi_vl.py`, `tests/models/multimodal/generation/test_vit_cudagraph.py` |
 | 2026-06-22 | [#45993](https://github.com/vllm-project/vllm/pull/45993) | merged | [Model] Remove MiniMaxText01, MiniMaxVL01, MiniMaxForCausalLM | `tests/tool_parsers/test_minimax_tool_parser.py`, `vllm/model_executor/models/minimax_text_01.py`, `vllm/tool_parsers/minimax_tool_parser.py` |
+| 2026-11-26 | [#64311](https://github.com/vllm-project/vllm/pull/64311) | merged | [MM][CG] support ViT encoder cudagraph for DeepSeek-OCR2 | `vllm/model_executor/models/deepseek_ocr2.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1620,6 +1623,33 @@ diff -- vllm/tool_parsers/minimax_tool_parser.py
   - runtime: `vllm/model_executor/models/minimax_text_01.py` removed +0/-1000; `vllm/tool_parsers/minimax_tool_parser.py` removed +0/-852; `vllm/model_executor/models/minimax_vl_01.py` removed +0/-385
   - docs: `examples/generate/multimodal/vision_language_offline.py` modified +0/-34
 - 验证与风险: diff 自带测试面 `rust/src/chat/tests/templates/vllm_examples/tool_chat_template_minimax_m1.jinja`, `tests/models/multimodal/generation/test_common.py`, `tests/models/multimodal/generation/vlm_utils/model_utils.py`, `tests/models/multimodal/processing/test_minimax_vl_01.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #64311 - [MM][CG] support ViT encoder cudagraph for DeepSeek-OCR2
+
+- 链接: https://github.com/vllm-project/vllm/pull/64311
+- 状态/时间: merged / 2026-11-26
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/deepseek_ocr2.py`；关联提交 `b935849ce645`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+317/-2，可读 patch 408 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/deepseek_ocr2.py` modified +193/-2 (195 lines); hunks: -3,8 +3,9; -15,6 +16,7; symbols: get_replacement_deepseek_vl2, DeepseekOCR2ForCausalLM, __init__, get_mm_mapping，涉及 `get_replacement_deepseek_vl2, DeepseekOCR2ForCausalLM, __init__`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/deepseek_ocr2.py` modified +193/-2 (195 lines); hunks: -3,8 +3,9; -15,6 +16,7; symbols: get_replacement_deepseek_vl2, DeepseekOCR2ForCausalLM, __init__, get_mm_mapping
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/deepseek_ocr2.py
+@@ -3,8 +3,9 @@
+-from collections.abc import Iterable, Mapping, Sequence
++from collections.abc import Hashable, Iterable, Mapping, Sequence
++from typing import Any
+@@ -15,6 +16,7 @@
++    SupportsEncoderCudaGraph,
+@@ -54,6 +56,13 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/deepseek_ocr2.py` modified +193/-2
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/deepseek_ocr2.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

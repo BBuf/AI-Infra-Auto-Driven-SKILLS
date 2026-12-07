@@ -873,3 +873,71 @@ def test_kernel_duration_sum_does_not_become_wall_clock():
                             capture_output=True, text=True)
     assert result.returncode != 0
     assert "wall-clock latency" in result.stderr
+
+
+def test_minicpm5_expanded_query_and_moe_layer_shapes():
+    sim = load_simulator()
+    index = json.loads(CONFIG_INDEX.read_text())
+    dense = sim.resolve_model('openbmb/MiniCPM5-1B', index)
+    ops = {op.name: op.flops for op in sim.build_layer_ops(dense, 2, 3, 1, 1)}
+    assert ops['q_proj'] == 2 * 6 * 1536 * (16 * 128)
+    assert ops['kv_proj'] == 2 * 6 * 1536 * (2 * 2 * 128)
+    assert 'attention_gate_proj' not in ops
+
+    moe = sim.resolve_model('openbmb/MiniCPM5-15B-A2.5B', index)
+    first = {op.name: op.flops for op in sim.build_layer_ops(moe, 2, 3, 1, 1)}
+    later = {op.name: op.flops for op in sim.build_layer_ops(moe, 2, 3, 1, 1, layer_idx=1)}
+    assert first['attention_gate_proj'] == later['attention_gate_proj'] == 2 * 6 * 2048 * 4096
+    assert later['attention_gate_mul'] == 6 * 4096
+    assert first['ffn_swiglu'] == 6 * 6 * 2048 * 8192
+    assert 'router' not in first
+    assert later['router'] == 2 * 6 * 2048 * 160
+    assert later['routed_experts_swiglu'] == 6 * 6 * 16 * 2048 * 512
+    assert later['shared_experts_swiglu'] == 6 * 6 * 2048 * 512
+
+
+def test_minicpm5_measured_gate_and_trace_layer(tmp_path):
+    sim = load_simulator()
+    cfg = json.loads(CONFIG_INDEX.read_text())['minicpm5-15b-a2.5b']
+    ops = sim.build_layer_ops(cfg, 2, 1, 1, 1, layer_idx=1, context_len=2048)
+    gate_index = next(i for i, op in enumerate(ops) if op.name == 'attention_gate_mul')
+    detail = {
+        'metadata': {'layer_id': 1, 'total_dur_us': 14},
+        'kernels': [
+            {'name': '_attention_gate_kernel', 'category': 'other', 'dur_us': 3},
+            {'name': 'copy', 'category': 'other', 'dur_us': 1},
+            {'name': 'gemm', 'category': 'gemm_bf16', 'dur_us': 10},
+        ],
+        'category_summary': {
+            'other': {'dur_us': 4, 'count': 2},
+            'gemm_bf16': {'dur_us': 10, 'count': 1},
+        },
+    }
+    mapped = sim.map_kernel_detail_to_ops(detail, ops, 1, 1)
+    assert mapped['op_measured_us'][gate_index] == 3
+    assert mapped['overhead_us'] == 1
+    assert 'attention_gate_mul' not in mapped['gemm_distributed']
+    assert gate_index not in sim.map_kernel_ms_to_ops({'gemm_bf16': 1}, ops, 1, 1)
+    assert sim.map_kernel_ms_to_ops({'attention_gate': 0.003}, ops, 1, 1)[gate_index] == 3
+
+    detail_path = tmp_path / 'layer1.json'
+    detail_path.write_text(json.dumps(detail))
+    command = [sys.executable, str(SIM_SCRIPT_DIR / 'model_compute_simulator.py'),
+               'MiniCPM5-15B-A2.5B', '--gpu', 'b200', '--measured-ms', '2']
+    args = ['--kernel-detail', '@' + str(detail_path), '--format', 'json']
+    result = json.loads(subprocess.check_output(command + args, text=True))
+    per_op = {op['name']: op for op in result['per_op_mfu']}
+    assert 'routed_experts_swiglu' in per_op
+    assert 'ffn_swiglu' not in per_op
+    assert per_op['attention_gate_mul']['measured_us'] == 3
+    flow = subprocess.check_output(command + ['--kernel-flow', '@' + str(detail_path)], text=True)
+    gate_row = next(line for line in flow.splitlines() if '_attention_gate_kernel' in line)
+    assert 'attention_gate_mul' in gate_row
+    assert 'SWA_ONLY' not in flow
+    assert detail['category_summary']['other']['dur_us'] == 4
+
+    detail['metadata']['layer_id'] = cfg['num_hidden_layers']
+    detail_path.write_text(json.dumps(detail))
+    invalid = subprocess.run(command + args, capture_output=True, text=True)
+    assert invalid.returncode != 0
+    assert 'metadata.layer_id' in invalid.stderr

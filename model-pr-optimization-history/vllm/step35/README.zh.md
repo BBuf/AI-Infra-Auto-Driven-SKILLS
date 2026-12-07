@@ -4,29 +4,32 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `tests/models/multimodal/processing/test_step3_vl_image_embeds.py` | 无直接 PR 号提交 |
+| `recipes/models/stepfun-ai/Step-3.5-Flash.yaml` | 未匹配到收录的 PR |
+| `rust/src/chat/src/multimodal/models/step3_vl.rs` | 未匹配到收录的 PR |
+| `rust/src/chat/src/multimodal/models/step3_vl/processor.rs` | 未匹配到收录的 PR |
+| `rust/src/parser/src/reasoning/step3p5.rs` | 未匹配到收录的 PR |
+| `tests/models/multimodal/processing/test_step3_vl_image_embeds.py` | 未匹配到收录的 PR |
 | `tests/parser/engine/test_step3p5.py` | [#59321](https://github.com/vllm-project/vllm/pull/59321) |
 | `tests/reasoning/test_step3p5_reasoning_parser.py` | [#34211](https://github.com/vllm-project/vllm/pull/34211), [#53174](https://github.com/vllm-project/vllm/pull/53174), [#59321](https://github.com/vllm-project/vllm/pull/59321) |
 | `tests/tool_parsers/test_step3p5_tool_parser.py` | [#33690](https://github.com/vllm-project/vllm/pull/33690), [#51810](https://github.com/vllm-project/vllm/pull/51810), [#59321](https://github.com/vllm-project/vllm/pull/59321) |
-| `vllm/model_executor/models/step3_text.py` | 无直接 PR 号提交 |
-| `vllm/model_executor/models/step3_vl.py` | 无直接 PR 号提交 |
+| `vllm/model_executor/models/step3_text.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/step3_vl.py` | 未匹配到收录的 PR |
 | `vllm/model_executor/models/step3p5.py` | [#33523](https://github.com/vllm-project/vllm/pull/33523), [#33755](https://github.com/vllm-project/vllm/pull/33755), [#34478](https://github.com/vllm-project/vllm/pull/34478), [#41892](https://github.com/vllm-project/vllm/pull/41892) |
 | `vllm/model_executor/models/step3p5_mtp.py` | [#33523](https://github.com/vllm-project/vllm/pull/33523), [#48883](https://github.com/vllm-project/vllm/pull/48883) |
 | `vllm/parser/step3p5.py` | [#59321](https://github.com/vllm-project/vllm/pull/59321) |
 | `vllm/reasoning/step3p5_engine_reasoning_parser.py` | [#59321](https://github.com/vllm-project/vllm/pull/59321) |
 | `vllm/tool_parsers/step3p5_tool_parser.py` | [#33523](https://github.com/vllm-project/vllm/pull/33523), [#33690](https://github.com/vllm-project/vllm/pull/33690), [#51810](https://github.com/vllm-project/vllm/pull/51810), [#59321](https://github.com/vllm-project/vllm/pull/59321) |
-| `vllm/transformers_utils/configs/step3_vl.py` | 无直接 PR 号提交 |
-| `vllm/transformers_utils/configs/step3p5.py` | [#33523](https://github.com/vllm-project/vllm/pull/33523) |
-| `vllm/transformers_utils/processors/step3_vl.py` | 无直接 PR 号提交 |
-| `vllm/v1/spec_decode/step3p5.py` | 无直接 PR 号提交 |
+| `vllm/transformers_utils/configs/step3_vl.py` | 未匹配到收录的 PR |
+| `vllm/transformers_utils/processors/step3_vl.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
 - git 追溯 PR 数: 10
 - 原文档显式引用补充 PR 数: 4
 - 当前文档总 PR 数: 14
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 

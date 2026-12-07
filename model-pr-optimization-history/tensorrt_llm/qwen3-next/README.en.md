@@ -4,19 +4,22 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `examples/configs/curated/qwen3-next.yaml` | no direct PR-number commit |
+| `examples/configs/curated/qwen3-next.yaml` | no retained PR matched this path |
 | `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_next_weight_mapper.py` | [#7892](https://github.com/NVIDIA/TensorRT-LLM/pull/7892), [#10218](https://github.com/NVIDIA/TensorRT-LLM/pull/10218), [#11370](https://github.com/NVIDIA/TensorRT-LLM/pull/11370), [#16314](https://github.com/NVIDIA/TensorRT-LLM/pull/16314) |
-| `tensorrt_llm/_torch/models/modeling_qwen3_next.py` | [#7892](https://github.com/NVIDIA/TensorRT-LLM/pull/7892), [#8064](https://github.com/NVIDIA/TensorRT-LLM/pull/8064), [#8902](https://github.com/NVIDIA/TensorRT-LLM/pull/8902), [#9691](https://github.com/NVIDIA/TensorRT-LLM/pull/9691), [#10218](https://github.com/NVIDIA/TensorRT-LLM/pull/10218), [#10228](https://github.com/NVIDIA/TensorRT-LLM/pull/10228), [#11370](https://github.com/NVIDIA/TensorRT-LLM/pull/11370), [#15194](https://github.com/NVIDIA/TensorRT-LLM/pull/15194) |
-| `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py` | [#15194](https://github.com/NVIDIA/TensorRT-LLM/pull/15194) |
-| `tests/unittest/_torch/models/test_qwen3_next_moe_quant.py` | no direct PR-number commit |
+| `tensorrt_llm/_torch/models/modeling_qwen3_next.py` | [#7892](https://github.com/NVIDIA/TensorRT-LLM/pull/7892), [#8064](https://github.com/NVIDIA/TensorRT-LLM/pull/8064), [#8902](https://github.com/NVIDIA/TensorRT-LLM/pull/8902), [#9691](https://github.com/NVIDIA/TensorRT-LLM/pull/9691), [#10218](https://github.com/NVIDIA/TensorRT-LLM/pull/10218), [#10228](https://github.com/NVIDIA/TensorRT-LLM/pull/10228), [#11370](https://github.com/NVIDIA/TensorRT-LLM/pull/11370), [#15194](https://github.com/NVIDIA/TensorRT-LLM/pull/15194), [#21209](https://github.com/NVIDIA/TensorRT-LLM/pull/21209) |
+| `tests/unittest/_torch/models/test_qwen3_next_decode_gates.py` | no retained PR matched this path |
+| `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py` | [#15194](https://github.com/NVIDIA/TensorRT-LLM/pull/15194), [#21209](https://github.com/NVIDIA/TensorRT-LLM/pull/21209) |
+| `tests/unittest/_torch/models/test_qwen3_next_moe_quant.py` | no retained PR matched this path |
+| `tests/unittest/_torch/models/test_qwen3_next_moe_sm_reserve.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 9
+- Git timeline checked through [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d) on 2026-12-07
+- Git-traced PRs: 10
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 9
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 10
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -31,6 +34,7 @@
 | 2026-04-03 | [#11370](https://github.com/NVIDIA/TensorRT-LLM/pull/11370) | merged | [None][feat] Qwen3-Next MTP | `tensorrt_llm/_torch/models/modeling_qwen3_next.py`, `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_next_weight_mapper.py` |
 | 2026-07-14 | [#16314](https://github.com/NVIDIA/TensorRT-LLM/pull/16314) | merged | [TRTLLM-14054][perf] Load Qwen3-Next GDN in_proj in dense layout and add a multi-row gated RMSNorm | `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_next_weight_mapper.py` |
 | 2026-07-24 | [#15194](https://github.com/NVIDIA/TensorRT-LLM/pull/15194) | merged | [TRTLLM-13349][perf] Fuse gemma RMSNorm into AllReduce for Qwen3-Next/Qwen3.5… | `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py`, `tensorrt_llm/_torch/models/modeling_qwen3_next.py` |
+| 2026-11-18 | [#21209](https://github.com/NVIDIA/TensorRT-LLM/pull/21209) | merged | [None][perf] Fuse residual add, RMSNorm and static FP8 quantization for the FP8 consumers of Qwen3-Next norms | `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py`, `tensorrt_llm/_torch/models/modeling_qwen3_next.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -309,6 +313,43 @@ diff -- tensorrt_llm/_torch/models/modeling_qwen3_next.py
   - tests: `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py` added +167/-0
   - runtime: `tensorrt_llm/_torch/models/modeling_qwen3_next.py` modified +93/-29
 - Risk and verification: The diff ships test coverage in `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #21209 - [None][perf] Fuse residual add, RMSNorm and static FP8 quantization for the FP8 consumers of Qwen3-Next norms
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/21209
+- Status/date: merged / 2026-11-18
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_qwen3_next.py`, `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py`; associated commits `3a7e34c871a9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +711/-15, 894 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py` modified +275/-1 (276 lines); hunks: -21,18 +21,24; -753,3 +759,271 @@ def test_decode_layout_decisions(monkeypatch, batch, atten...; symbols: _new_causal_lm, test_decode_layout_decisions, _gemma_norm, _fp8_linear, touching `_new_causal_lm, test_decode_layout_decisions, _gemma_norm`; `tensorrt_llm/_torch/models/modeling_qwen3_next.py` modified +82/-11 (93 lines); hunks: -72,7 +72,7; -292,14 +292,17 @@ def _precompute_fused_norm_weights(module: nn.Module) -> N...; symbols: _precompute_fused_norm_weights, _eager_fusion_disabled_by_env, _eager_fusion_enabled, _Fp8HiddenStates, touching `_precompute_fused_norm_weights, _eager_fusion_disabled_by_env, _eager_fusion_enabled`.
+- Code diff details:
+  - `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py` modified +275/-1 (276 lines); hunks: -21,18 +21,24; -753,3 +759,271 @@ def test_decode_layout_decisions(monkeypatch, batch, atten...; symbols: _new_causal_lm, test_decode_layout_decisions, _gemma_norm, _fp8_linear
+  - `tensorrt_llm/_torch/models/modeling_qwen3_next.py` modified +82/-11 (93 lines); hunks: -72,7 +72,7; -292,14 +292,17 @@ def _precompute_fused_norm_weights(module: nn.Module) -> N...; symbols: _precompute_fused_norm_weights, _eager_fusion_disabled_by_env, _eager_fusion_enabled, _Fp8HiddenStates
+- Key code excerpts:
+
+```diff
+diff -- tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py
+@@ -21,18 +21,24 @@
++from tensorrt_llm._torch.models import modeling_qwen3_next
++    _attach_norm_fp8_scales,
++    _Fp8HiddenStates,
+-from tensorrt_llm._torch.modules.rms_norm import RMSNorm
++from tensorrt_llm._torch.modules.linear import Linear
++from tensorrt_llm._torch.modules.rms_norm import Fp8NormOutput, RMSNorm
+diff -- tensorrt_llm/_torch/models/modeling_qwen3_next.py
+@@ -72,7 +72,7 @@
+-from ..modules.rms_norm import RMSNorm
++from ..modules.rms_norm import Fp8NormOutput, RMSNorm
+@@ -292,14 +292,17 @@ def _precompute_fused_norm_weights(module: nn.Module) -> None:
++def _eager_fusion_disabled_by_env() -> bool:
++    return os.environ.get("TRTLLM_QWEN3_EAGER_FUSION_DISABLED", "0") != "0"
+-    return (os.environ.get("TRTLLM_QWEN3_EAGER_FUSION_DISABLED", "0") == "0"
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py` modified +275/-1
+  - runtime: `tensorrt_llm/_torch/models/modeling_qwen3_next.py` modified +82/-11
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

@@ -4,26 +4,27 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Meta/Llama4.mdx` | no direct PR-number commit |
-| `docs/src/snippets/autoregressive/llama4-maverick-deployment.jsx` | no direct PR-number commit |
-| `docs/src/snippets/autoregressive/llama4-scout-deployment.jsx` | no direct PR-number commit |
+| `docs/cookbook/autoregressive/Meta/Llama4.mdx` | no retained PR matched this path |
+| `docs/src/snippets/autoregressive/llama4-maverick-deployment.jsx` | no retained PR matched this path |
+| `docs/src/snippets/autoregressive/llama4-scout-deployment.jsx` | no retained PR matched this path |
 | `examples/chat_template/tool_chat_template_llama4_pythonic.jinja` | [#6679](https://github.com/sgl-project/sglang/pull/6679) |
-| `python/sglang/srt/arg_groups/model_overrides/llama4.py` | no direct PR-number commit |
+| `python/sglang/srt/arg_groups/model_overrides/llama4.py` | no retained PR matched this path |
 | `python/sglang/srt/models/llama4.py` | [#5092](https://github.com/sgl-project/sglang/pull/5092), [#5127](https://github.com/sgl-project/sglang/pull/5127), [#5128](https://github.com/sgl-project/sglang/pull/5128), [#5144](https://github.com/sgl-project/sglang/pull/5144), [#5159](https://github.com/sgl-project/sglang/pull/5159), [#5194](https://github.com/sgl-project/sglang/pull/5194), [#6752](https://github.com/sgl-project/sglang/pull/6752), [#7729](https://github.com/sgl-project/sglang/pull/7729), [#8512](https://github.com/sgl-project/sglang/pull/8512), [#8683](https://github.com/sgl-project/sglang/pull/8683), [#9101](https://github.com/sgl-project/sglang/pull/9101), [#10047](https://github.com/sgl-project/sglang/pull/10047), ... (17 total) |
 | `python/sglang/srt/models/mllama4.py` | [#5092](https://github.com/sgl-project/sglang/pull/5092), [#5144](https://github.com/sgl-project/sglang/pull/5144), [#5194](https://github.com/sgl-project/sglang/pull/5194), [#6985](https://github.com/sgl-project/sglang/pull/6985), [#7129](https://github.com/sgl-project/sglang/pull/7129), [#8272](https://github.com/sgl-project/sglang/pull/8272), [#8512](https://github.com/sgl-project/sglang/pull/8512), [#10042](https://github.com/sgl-project/sglang/pull/10042), [#10047](https://github.com/sgl-project/sglang/pull/10047), [#10611](https://github.com/sgl-project/sglang/pull/10611), [#11282](https://github.com/sgl-project/sglang/pull/11282) |
 | `python/sglang/srt/multimodal/processors/mllama4.py` | [#7840](https://github.com/sgl-project/sglang/pull/7840), [#8156](https://github.com/sgl-project/sglang/pull/8156) |
-| `test/manual/8-gpu-models/test_llama4.py` | no direct PR-number commit |
-| `test/manual/lora/test_lora_llama4.py` | no direct PR-number commit |
-| `test/manual/models/test_llama4_models.py` | no direct PR-number commit |
-| `test/registered/npu/llm_models/test_npu_llama4_scount_17b_16e.py` | no direct PR-number commit |
+| `test/manual/8-gpu-models/test_llama4.py` | no retained PR matched this path |
+| `test/manual/lora/test_lora_llama4.py` | no retained PR matched this path |
+| `test/manual/models/test_llama4_models.py` | no retained PR matched this path |
+| `test/registered/npu/llm_models/test_npu_llama4_scount_17b_16e.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
 - Git-traced PRs: 26
 - Extra PRs preserved from existing docs: 8
 - Total PRs in this document: 34
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 

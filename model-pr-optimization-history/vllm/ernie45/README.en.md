@@ -4,25 +4,28 @@
 
 | File | Git-traced PRs |
 | --- | --- |
+| `recipes/models/baidu/ERNIE-4.5-21B-A3B-PT.yaml` | no retained PR matched this path |
+| `recipes/models/baidu/ERNIE-4.5-VL-28B-A3B-PT.yaml` | no retained PR matched this path |
 | `tests/model_executor/test_ernie45_vl_mrope.py` | [#39753](https://github.com/vllm-project/vllm/pull/39753) |
+| `tests/models/multimodal/processing/test_ernie45_vl.py` | [#68122](https://github.com/vllm-project/vllm/pull/68122) |
 | `tests/reasoning/test_ernie45_reasoning_parser.py` | [#25027](https://github.com/vllm-project/vllm/pull/25027) |
-| `tests/tool_parsers/test_ernie45_moe_tool_parser.py` | no direct PR-number commit |
+| `tests/tool_parsers/test_ernie45_moe_tool_parser.py` | no retained PR matched this path |
 | `vllm/model_executor/layers/rotary_embedding/ernie45_vl_rope.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#55942](https://github.com/vllm-project/vllm/pull/55942) |
-| `vllm/model_executor/models/ernie45.py` | [#20220](https://github.com/vllm-project/vllm/pull/20220), [#21735](https://github.com/vllm-project/vllm/pull/21735) |
-| `vllm/model_executor/models/ernie45_moe.py` | [#20220](https://github.com/vllm-project/vllm/pull/20220), [#21586](https://github.com/vllm-project/vllm/pull/21586), [#21717](https://github.com/vllm-project/vllm/pull/21717), [#22100](https://github.com/vllm-project/vllm/pull/22100), [#25936](https://github.com/vllm-project/vllm/pull/25936), [#26684](https://github.com/vllm-project/vllm/pull/26684), [#27316](https://github.com/vllm-project/vllm/pull/27316) |
-| `vllm/model_executor/models/ernie45_vl.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#24074](https://github.com/vllm-project/vllm/pull/24074), [#31274](https://github.com/vllm-project/vllm/pull/31274), [#39753](https://github.com/vllm-project/vllm/pull/39753), [#45254](https://github.com/vllm-project/vllm/pull/45254), [#51461](https://github.com/vllm-project/vllm/pull/51461) |
+| `vllm/model_executor/models/ernie45_moe.py` | [#20220](https://github.com/vllm-project/vllm/pull/20220), [#21586](https://github.com/vllm-project/vllm/pull/21586), [#21717](https://github.com/vllm-project/vllm/pull/21717), [#22100](https://github.com/vllm-project/vllm/pull/22100), [#25936](https://github.com/vllm-project/vllm/pull/25936), [#26684](https://github.com/vllm-project/vllm/pull/26684), [#27316](https://github.com/vllm-project/vllm/pull/27316), [#65983](https://github.com/vllm-project/vllm/pull/65983) |
+| `vllm/model_executor/models/ernie45_vl.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#24074](https://github.com/vllm-project/vllm/pull/24074), [#31274](https://github.com/vllm-project/vllm/pull/31274), [#39753](https://github.com/vllm-project/vllm/pull/39753), [#45254](https://github.com/vllm-project/vllm/pull/45254), [#51461](https://github.com/vllm-project/vllm/pull/51461), [#66937](https://github.com/vllm-project/vllm/pull/66937), [#68122](https://github.com/vllm-project/vllm/pull/68122) |
 | `vllm/model_executor/models/ernie45_vl_moe.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#24074](https://github.com/vllm-project/vllm/pull/24074), [#25936](https://github.com/vllm-project/vllm/pull/25936), [#26885](https://github.com/vllm-project/vllm/pull/26885) |
-| `vllm/model_executor/models/ernie_mtp.py` | [#22169](https://github.com/vllm-project/vllm/pull/22169) |
+| `vllm/model_executor/models/ernie_mtp.py` | [#22169](https://github.com/vllm-project/vllm/pull/22169), [#69087](https://github.com/vllm-project/vllm/pull/69087) |
 | `vllm/reasoning/ernie45_reasoning_parser.py` | [#25027](https://github.com/vllm-project/vllm/pull/25027), [#27973](https://github.com/vllm-project/vllm/pull/27973), [#46255](https://github.com/vllm-project/vllm/pull/46255) |
-| `vllm/tool_parsers/ernie45_tool_parser.py` | no direct PR-number commit |
+| `vllm/tool_parsers/ernie45_tool_parser.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 20
-- Extra PRs preserved from existing docs: 7
-- Total PRs in this document: 27
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 23
+- Extra PRs preserved from existing docs: 8
+- Total PRs in this document: 31
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -55,6 +58,10 @@
 | 2026-08-06 | [#45254](https://github.com/vllm-project/vllm/pull/45254) | merged | [MM][CG] Support ViT full CUDA graph for Ernie-4.5-VL image inference | `vllm/model_executor/models/ernie45_vl.py` |
 | 2026-08-11 | [#51461](https://github.com/vllm-project/vllm/pull/51461) | merged | [MM][CG][BugFix] Fix Ernie-4.5-VL encoder CG postprocess for multi-path outputs | `vllm/model_executor/models/ernie45_vl.py` |
 | 2026-09-10 | [#55942](https://github.com/vllm-project/vllm/pull/55942) | merged | [XPU][Bugfix] Add forward_xpu to Ernie4_5_VLRotaryEmbedding | `vllm/model_executor/layers/rotary_embedding/ernie45_vl_rope.py` |
+| 2026-11-10 | [#65983](https://github.com/vllm-project/vllm/pull/65983) | merged | [Bugfix][Model] Build the tied embedding on the last PP rank for ERNIE 4.5 MoE and Falcon-H1 | `vllm/model_executor/models/ernie45_moe.py` |
+| 2026-11-16 | [#66937](https://github.com/vllm-project/vllm/pull/66937) | merged | [Bugfix][Multimodal] Profile ERNIE-4.5-VL with the largest admitted video | `vllm/model_executor/models/ernie45_vl.py` |
+| 2026-11-17 | [#68122](https://github.com/vllm-project/vllm/pull/68122) | merged | [Bugfix][Multimodal] Size the ERNIE-4.5-VL image budget from the processor's pixel limits | `vllm/model_executor/models/ernie45_vl.py`, `tests/models/multimodal/processing/test_ernie45_vl.py` |
+| 2026-11-23 | [#69087](https://github.com/vllm-project/vllm/pull/69087) | merged | [Model] Migrate ERNIE 4.5 to Transformers backend | `vllm/model_executor/models/ernie_mtp.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -944,6 +951,124 @@ diff -- vllm/model_executor/layers/rotary_embedding/ernie45_vl_rope.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/layers/rotary_embedding/ernie45_vl_rope.py` modified +11/-0
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/layers/rotary_embedding/ernie45_vl_rope.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #65983 - [Bugfix][Model] Build the tied embedding on the last PP rank for ERNIE 4.5 MoE and Falcon-H1
+
+- Link: https://github.com/vllm-project/vllm/pull/65983
+- Status/date: merged / 2026-11-10
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/ernie45_moe.py`; associated commits `f10b0408be6b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +69/-5, 109 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/ernie45_moe.py` modified +5/-3 (8 lines); hunks: -425,7 +425,9 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; -539,11 +541,11 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `vllm/model_executor/models/ernie45_moe.py` modified +5/-3 (8 lines); hunks: -425,7 +425,9 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; -539,11 +541,11 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/ernie45_moe.py
+@@ -425,7 +425,9 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
+-        if get_pp_group().is_first_rank:
++        if get_pp_group().is_first_rank or (
++            config.tie_word_embeddings and get_pp_group().is_last_rank
++        ):
+@@ -539,11 +541,11 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
++            if self.config.tie_word_embeddings:
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/ernie45_moe.py` modified +5/-3
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/ernie45_moe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #66937 - [Bugfix][Multimodal] Profile ERNIE-4.5-VL with the largest admitted video
+
+- Link: https://github.com/vllm-project/vllm/pull/66937
+- Status/date: merged / 2026-11-16
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/ernie45_vl.py`; associated commits `2f70c32d07af`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +145/-21, 227 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/ernie45_vl.py` modified +69/-21 (90 lines); hunks: -1005,6 +1005,60 @@ def get_image_size_with_most_features(self) -> ImageSize:; -1018,19 +1072,14 @@ def get_max_image_tokens(self) -> int:; symbols: get_image_size_with_most_features, _get_video_pixel_limits, _get_video_resize_factor, get_video_frame_size, touching `get_image_size_with_most_features, _get_video_pixel_limits, _get_video_resize_factor`.
+- Code diff details:
+  - `vllm/model_executor/models/ernie45_vl.py` modified +69/-21 (90 lines); hunks: -1005,6 +1005,60 @@ def get_image_size_with_most_features(self) -> ImageSize:; -1018,19 +1072,14 @@ def get_max_image_tokens(self) -> int:; symbols: get_image_size_with_most_features, _get_video_pixel_limits, _get_video_resize_factor, get_video_frame_size
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/ernie45_vl.py
+@@ -1005,6 +1005,60 @@ def get_image_size_with_most_features(self) -> ImageSize:
++    def _get_video_pixel_limits(self) -> tuple[int, int]:
++        hf_processor = self.get_hf_processor()
++        if self.ctx.model_config.trust_remote_code:
++            return hf_processor.video_min_pixels, hf_processor.video_max_pixels
++        size = hf_processor.video_processor.size
++        return size["shortest_edge"], size["longest_edge"]
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/ernie45_vl.py` modified +69/-21
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/ernie45_vl.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #68122 - [Bugfix][Multimodal] Size the ERNIE-4.5-VL image budget from the processor's pixel limits
+
+- Link: https://github.com/vllm-project/vllm/pull/68122
+- Status/date: merged / 2026-11-17
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_ernie45_vl.py`, `vllm/model_executor/models/ernie45_vl.py`; associated commits `91fc1e1cc57c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +94/-44, 181 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/ernie45_vl.py` modified +49/-44 (93 lines); hunks: -921,31 +921,16 @@ def _get_vision_info(; -994,16 +979,31 @@ def get_num_video_tokens(; symbols: _get_vision_info, get_num_video_tokens, get_image_size_with_most_features, _get_image_pixel_limits, touching `_get_vision_info, get_num_video_tokens, get_image_size_with_most_features`; `tests/models/multimodal/processing/test_ernie45_vl.py` added +45/-0 (45 lines); hunks: -0,0 +1,45; symbols: _image_embeds, test_image_budget_covers_non_square_images, touching `_image_embeds, test_image_budget_covers_non_square_images`.
+- Code diff details:
+  - `vllm/model_executor/models/ernie45_vl.py` modified +49/-44 (93 lines); hunks: -921,31 +921,16 @@ def _get_vision_info(; -994,16 +979,31 @@ def get_num_video_tokens(; symbols: _get_vision_info, get_num_video_tokens, get_image_size_with_most_features, _get_image_pixel_limits
+  - `tests/models/multimodal/processing/test_ernie45_vl.py` added +45/-0 (45 lines); hunks: -0,0 +1,45; symbols: _image_embeds, test_image_budget_covers_non_square_images
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/ernie45_vl.py
+@@ -921,31 +921,16 @@ def _get_vision_info(
+-        if self.ctx.model_config.trust_remote_code:
+-            # Defined in HF Hub repo
+-            min_pixels_key = "min_pixels"
+-            max_pixels_key = "max_pixels"
+-        else:
+-            # Defined in Transformers library (requires v5.0 or above)
+diff -- tests/models/multimodal/processing/test_ernie45_vl.py
+@@ -0,0 +1,45 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++import pytest
++from PIL import Image
++from vllm.multimodal import MULTIMODAL_REGISTRY
++from vllm.multimodal.encoder_budget import get_mm_max_toks_per_item
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/ernie45_vl.py` modified +49/-44
+  - tests: `tests/models/multimodal/processing/test_ernie45_vl.py` added +45/-0
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_ernie45_vl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #69087 - [Model] Migrate ERNIE 4.5 to Transformers backend
+
+- Link: https://github.com/vllm-project/vllm/pull/69087
+- Status/date: merged / 2026-11-23
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/ernie_mtp.py`; associated commits `d9bfe86b9fe1`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +32/-76, 198 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/ernie_mtp.py` modified +7/-2 (9 lines); hunks: -37,7 +37,7; -55,7 +55,12 @@ def __init__(; symbols: __init__, forward, touching `__init__, forward`.
+- Code diff details:
+  - `vllm/model_executor/models/ernie_mtp.py` modified +7/-2 (9 lines); hunks: -37,7 +37,7; -55,7 +55,12 @@ def __init__(; symbols: __init__, forward
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/ernie_mtp.py
+@@ -37,7 +37,7 @@
+-from .llama import LlamaDecoderLayer
++from .ernie45_moe import Ernie4_5_MoeDecoderLayer
+@@ -55,7 +55,12 @@ def __init__(
+-        self.mtp_block = LlamaDecoderLayer(vllm_config, prefix)
++        self.mtp_block = Ernie4_5_MoeDecoderLayer(
++            config=config,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/ernie_mtp.py` modified +7/-2
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/ernie_mtp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

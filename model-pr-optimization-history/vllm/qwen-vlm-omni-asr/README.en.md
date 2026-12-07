@@ -4,52 +4,66 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `examples/generate/multimodal/qwen2_5_omni/README.md` | no direct PR-number commit |
-| `examples/generate/multimodal/qwen2_5_omni/only_thinker.py` | no direct PR-number commit |
-| `examples/generate/multimodal/qwen3_omni/only_thinker.py` | no direct PR-number commit |
-| `examples/pooling/embed/template/dse_qwen2_vl.jinja` | no direct PR-number commit |
+| `examples/generate/multimodal/qwen2_5_omni/README.md` | no retained PR matched this path |
+| `examples/generate/multimodal/qwen2_5_omni/only_thinker.py` | no retained PR matched this path |
+| `examples/generate/multimodal/qwen3_omni/only_thinker.py` | no retained PR matched this path |
+| `examples/pooling/embed/template/dse_qwen2_vl.jinja` | no retained PR matched this path |
 | `examples/pooling/score/template/qwen3_vl_reranker.jinja` | [#31890](https://github.com/vllm-project/vllm/pull/31890) |
+| `recipes/models/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16.yaml` | no retained PR matched this path |
 | `tests/entrypoints/speech_to_text/transcription/test_qwen3_asr_sanitize_prompt.py` | [#35415](https://github.com/vllm-project/vllm/pull/35415) |
-| `tests/model_executor/test_qwen3_asr_mrope.py` | no direct PR-number commit |
-| `tests/model_executor/test_qwen3_omni.py` | [#27721](https://github.com/vllm-project/vllm/pull/27721), [#52560](https://github.com/vllm-project/vllm/pull/52560), [#54886](https://github.com/vllm-project/vllm/pull/54886), [#56011](https://github.com/vllm-project/vllm/pull/56011), [#56600](https://github.com/vllm-project/vllm/pull/56600), [#57044](https://github.com/vllm-project/vllm/pull/57044) |
-| `tests/model_executor/test_qwen3_omni_mrope.py` | [#58890](https://github.com/vllm-project/vllm/pull/58890) |
-| `tests/model_executor/test_qwen3_vl_mrope.py` | no direct PR-number commit |
-| `tests/model_executor/test_qwen_vl_triton_warmup.py` | no direct PR-number commit |
-| `tests/models/multimodal/generation/test_qwen2_5_vl.py` | [#40830](https://github.com/vllm-project/vllm/pull/40830), [#47736](https://github.com/vllm-project/vllm/pull/47736), [#48072](https://github.com/vllm-project/vllm/pull/48072) |
-| `tests/models/multimodal/generation/test_qwen2_vl.py` | no direct PR-number commit |
-| `tests/models/multimodal/pooling/test_dse_qwen2_vl.py` | no direct PR-number commit |
-| `tests/models/multimodal/pooling/test_qwen3_asr_forced_aligner.py` | no direct PR-number commit |
-| `tests/models/multimodal/processing/test_qwen2_5_omni_embed.py` | [#35368](https://github.com/vllm-project/vllm/pull/35368), [#46213](https://github.com/vllm-project/vllm/pull/46213) |
-| `tests/models/multimodal/processing/test_qwen2_vl.py` | [#47736](https://github.com/vllm-project/vllm/pull/47736) |
-| `tests/models/multimodal/processing/test_qwen3_omni.py` | [#29255](https://github.com/vllm-project/vllm/pull/29255) |
-| `tests/models/multimodal/processing/test_qwen3_vl.py` | [#36136](https://github.com/vllm-project/vllm/pull/36136), [#46026](https://github.com/vllm-project/vllm/pull/46026), [#46305](https://github.com/vllm-project/vllm/pull/46305), [#54380](https://github.com/vllm-project/vllm/pull/54380) |
-| `tests/models/multimodal/test_mimo_v2_omni.py` | no direct PR-number commit |
-| `vllm/model_executor/models/glmasr.py` | [#31436](https://github.com/vllm-project/vllm/pull/31436), [#31779](https://github.com/vllm-project/vllm/pull/31779), [#32540](https://github.com/vllm-project/vllm/pull/32540), [#40160](https://github.com/vllm-project/vllm/pull/40160) |
-| `vllm/model_executor/models/glmasr_utils.py` | [#31436](https://github.com/vllm-project/vllm/pull/31436), [#31779](https://github.com/vllm-project/vllm/pull/31779) |
-| `vllm/model_executor/models/mimo_v2_omni.py` | no direct PR-number commit |
-| `vllm/model_executor/models/qwen2_5_omni_thinker.py` | [#15130](https://github.com/vllm-project/vllm/pull/15130), [#16872](https://github.com/vllm-project/vllm/pull/16872), [#17301](https://github.com/vllm-project/vllm/pull/17301), [#17838](https://github.com/vllm-project/vllm/pull/17838), [#23058](https://github.com/vllm-project/vllm/pull/23058), [#24231](https://github.com/vllm-project/vllm/pull/24231), [#24420](https://github.com/vllm-project/vllm/pull/24420), [#26004](https://github.com/vllm-project/vllm/pull/26004), [#27721](https://github.com/vllm-project/vllm/pull/27721), [#27920](https://github.com/vllm-project/vllm/pull/27920), [#30883](https://github.com/vllm-project/vllm/pull/30883), [#32772](https://github.com/vllm-project/vllm/pull/32772), ... (21 total) |
+| `tests/model_executor/test_qwen3_asr_mrope.py` | no retained PR matched this path |
+| `tests/model_executor/test_qwen3_omni.py` | [#27721](https://github.com/vllm-project/vllm/pull/27721), [#52560](https://github.com/vllm-project/vllm/pull/52560), [#54886](https://github.com/vllm-project/vllm/pull/54886), [#56011](https://github.com/vllm-project/vllm/pull/56011), [#56600](https://github.com/vllm-project/vllm/pull/56600), [#57044](https://github.com/vllm-project/vllm/pull/57044), [#68099](https://github.com/vllm-project/vllm/pull/68099), [#68200](https://github.com/vllm-project/vllm/pull/68200) |
+| `tests/model_executor/test_qwen3_omni_mrope.py` | [#58890](https://github.com/vllm-project/vllm/pull/58890), [#59842](https://github.com/vllm-project/vllm/pull/59842) |
+| `tests/model_executor/test_qwen3_vl_mrope.py` | [#68270](https://github.com/vllm-project/vllm/pull/68270) |
+| `tests/model_executor/test_qwen_vl_triton_warmup.py` | no retained PR matched this path |
+| `tests/models/multimodal/generation/test_qwen2_5_vl.py` | [#40830](https://github.com/vllm-project/vllm/pull/40830), [#47736](https://github.com/vllm-project/vllm/pull/47736), [#48072](https://github.com/vllm-project/vllm/pull/48072), [#66432](https://github.com/vllm-project/vllm/pull/66432) |
+| `tests/models/multimodal/generation/test_qwen2_vl.py` | no retained PR matched this path |
+| `tests/models/multimodal/generation/test_qwen3_asr.py` | [#68083](https://github.com/vllm-project/vllm/pull/68083) |
+| `tests/models/multimodal/generation/test_qwen3_vl.py` | [#68270](https://github.com/vllm-project/vllm/pull/68270), [#68314](https://github.com/vllm-project/vllm/pull/68314) |
+| `tests/models/multimodal/generation/test_transformers_omni.py` | [#60648](https://github.com/vllm-project/vllm/pull/60648) |
+| `tests/models/multimodal/pooling/test_clef_omni.py` | [#61064](https://github.com/vllm-project/vllm/pull/61064) |
+| `tests/models/multimodal/pooling/test_dse_qwen2_vl.py` | no retained PR matched this path |
+| `tests/models/multimodal/pooling/test_qwen3_asr_forced_aligner.py` | [#63274](https://github.com/vllm-project/vllm/pull/63274) |
+| `tests/models/multimodal/processing/test_lfm3_omni.py` | [#65829](https://github.com/vllm-project/vllm/pull/65829) |
+| `tests/models/multimodal/processing/test_mimo_v2_omni.py` | [#66201](https://github.com/vllm-project/vllm/pull/66201) |
+| `tests/models/multimodal/processing/test_qwen2_5_omni.py` | [#66190](https://github.com/vllm-project/vllm/pull/66190), [#66690](https://github.com/vllm-project/vllm/pull/66690) |
+| `tests/models/multimodal/processing/test_qwen2_5_omni_embed.py` | [#35368](https://github.com/vllm-project/vllm/pull/35368), [#46213](https://github.com/vllm-project/vllm/pull/46213), [#68099](https://github.com/vllm-project/vllm/pull/68099), [#68200](https://github.com/vllm-project/vllm/pull/68200) |
+| `tests/models/multimodal/processing/test_qwen2_vl.py` | [#47736](https://github.com/vllm-project/vllm/pull/47736), [#66432](https://github.com/vllm-project/vllm/pull/66432) |
+| `tests/models/multimodal/processing/test_qwen3_asr.py` | [#57146](https://github.com/vllm-project/vllm/pull/57146) |
+| `tests/models/multimodal/processing/test_qwen3_omni.py` | [#29255](https://github.com/vllm-project/vllm/pull/29255), [#61064](https://github.com/vllm-project/vllm/pull/61064), [#66017](https://github.com/vllm-project/vllm/pull/66017), [#66190](https://github.com/vllm-project/vllm/pull/66190) |
+| `tests/models/multimodal/processing/test_qwen3_vl.py` | [#36136](https://github.com/vllm-project/vllm/pull/36136), [#46026](https://github.com/vllm-project/vllm/pull/46026), [#46305](https://github.com/vllm-project/vllm/pull/46305), [#54380](https://github.com/vllm-project/vllm/pull/54380), [#68583](https://github.com/vllm-project/vllm/pull/68583), [#68832](https://github.com/vllm-project/vllm/pull/68832) |
+| `tests/models/multimodal/processing/test_transformers_omni.py` | [#60648](https://github.com/vllm-project/vllm/pull/60648) |
+| `tests/models/multimodal/test_mimo_v2_omni.py` | no retained PR matched this path |
+| `vllm/model_executor/models/clef_omni.py` | [#61064](https://github.com/vllm-project/vllm/pull/61064), [#66017](https://github.com/vllm-project/vllm/pull/66017), [#66190](https://github.com/vllm-project/vllm/pull/66190) |
+| `vllm/model_executor/models/glmasr.py` | [#31436](https://github.com/vllm-project/vllm/pull/31436), [#31779](https://github.com/vllm-project/vllm/pull/31779), [#32540](https://github.com/vllm-project/vllm/pull/32540), [#40160](https://github.com/vllm-project/vllm/pull/40160), [#71298](https://github.com/vllm-project/vllm/pull/71298) |
+| `vllm/model_executor/models/glmasr_utils.py` | [#31436](https://github.com/vllm-project/vllm/pull/31436), [#31779](https://github.com/vllm-project/vllm/pull/31779), [#71298](https://github.com/vllm-project/vllm/pull/71298) |
+| `vllm/model_executor/models/lfm3_omni.py` | [#65829](https://github.com/vllm-project/vllm/pull/65829), [#68099](https://github.com/vllm-project/vllm/pull/68099), [#68200](https://github.com/vllm-project/vllm/pull/68200), [#70521](https://github.com/vllm-project/vllm/pull/70521) |
+| `vllm/model_executor/models/mimo_v2_omni.py` | [#66201](https://github.com/vllm-project/vllm/pull/66201) |
+| `vllm/model_executor/models/qwen2_5_omni_thinker.py` | [#15130](https://github.com/vllm-project/vllm/pull/15130), [#16872](https://github.com/vllm-project/vllm/pull/16872), [#17301](https://github.com/vllm-project/vllm/pull/17301), [#17838](https://github.com/vllm-project/vllm/pull/17838), [#23058](https://github.com/vllm-project/vllm/pull/23058), [#24231](https://github.com/vllm-project/vllm/pull/24231), [#24420](https://github.com/vllm-project/vllm/pull/24420), [#26004](https://github.com/vllm-project/vllm/pull/26004), [#27721](https://github.com/vllm-project/vllm/pull/27721), [#27920](https://github.com/vllm-project/vllm/pull/27920), [#30883](https://github.com/vllm-project/vllm/pull/30883), [#32772](https://github.com/vllm-project/vllm/pull/32772), ... (27 total) |
 | `vllm/model_executor/models/qwen2_5_vl.py` | [#12944](https://github.com/vllm-project/vllm/pull/12944), [#13155](https://github.com/vllm-project/vllm/pull/13155), [#13286](https://github.com/vllm-project/vllm/pull/13286), [#13533](https://github.com/vllm-project/vllm/pull/13533), [#13968](https://github.com/vllm-project/vllm/pull/13968), [#14377](https://github.com/vllm-project/vllm/pull/14377), [#15130](https://github.com/vllm-project/vllm/pull/15130), [#15200](https://github.com/vllm-project/vllm/pull/15200), [#15273](https://github.com/vllm-project/vllm/pull/15273), [#16907](https://github.com/vllm-project/vllm/pull/16907), [#16974](https://github.com/vllm-project/vllm/pull/16974), [#17726](https://github.com/vllm-project/vllm/pull/17726), ... (31 total) |
 | `vllm/model_executor/models/qwen2_audio.py` | [#11258](https://github.com/vllm-project/vllm/pull/11258), [#35994](https://github.com/vllm-project/vllm/pull/35994) |
 | `vllm/model_executor/models/qwen2_vl.py` | [#7905](https://github.com/vllm-project/vllm/pull/7905), [#8442](https://github.com/vllm-project/vllm/pull/8442), [#8696](https://github.com/vllm-project/vllm/pull/8696), [#8770](https://github.com/vllm-project/vllm/pull/8770), [#8837](https://github.com/vllm-project/vllm/pull/8837), [#9250](https://github.com/vllm-project/vllm/pull/9250), [#10112](https://github.com/vllm-project/vllm/pull/10112), [#10169](https://github.com/vllm-project/vllm/pull/10169), [#10221](https://github.com/vllm-project/vllm/pull/10221), [#11258](https://github.com/vllm-project/vllm/pull/11258), [#11430](https://github.com/vllm-project/vllm/pull/11430), [#11663](https://github.com/vllm-project/vllm/pull/11663), ... (32 total) |
-| `vllm/model_executor/models/qwen3_asr.py` | [#33312](https://github.com/vllm-project/vllm/pull/33312), [#33410](https://github.com/vllm-project/vllm/pull/33410), [#33644](https://github.com/vllm-project/vllm/pull/33644), [#35415](https://github.com/vllm-project/vllm/pull/35415), [#37247](https://github.com/vllm-project/vllm/pull/37247), [#42478](https://github.com/vllm-project/vllm/pull/42478) |
-| `vllm/model_executor/models/qwen3_asr_forced_aligner.py` | no direct PR-number commit |
+| `vllm/model_executor/models/qwen3_asr.py` | [#33312](https://github.com/vllm-project/vllm/pull/33312), [#33410](https://github.com/vllm-project/vllm/pull/33410), [#33644](https://github.com/vllm-project/vllm/pull/33644), [#35415](https://github.com/vllm-project/vllm/pull/35415), [#37247](https://github.com/vllm-project/vllm/pull/37247), [#42478](https://github.com/vllm-project/vllm/pull/42478), [#52824](https://github.com/vllm-project/vllm/pull/52824), [#57146](https://github.com/vllm-project/vllm/pull/57146), [#60979](https://github.com/vllm-project/vllm/pull/60979), [#66097](https://github.com/vllm-project/vllm/pull/66097), [#68099](https://github.com/vllm-project/vllm/pull/68099), [#68831](https://github.com/vllm-project/vllm/pull/68831) |
+| `vllm/model_executor/models/qwen3_asr_forced_aligner.py` | [#63274](https://github.com/vllm-project/vllm/pull/63274), [#66097](https://github.com/vllm-project/vllm/pull/66097) |
 | `vllm/model_executor/models/qwen3_asr_realtime.py` | [#34613](https://github.com/vllm-project/vllm/pull/34613), [#35869](https://github.com/vllm-project/vllm/pull/35869) |
-| `vllm/model_executor/models/qwen3_omni_moe_thinker.py` | [#25550](https://github.com/vllm-project/vllm/pull/25550), [#26608](https://github.com/vllm-project/vllm/pull/26608), [#26815](https://github.com/vllm-project/vllm/pull/26815), [#27705](https://github.com/vllm-project/vllm/pull/27705), [#27721](https://github.com/vllm-project/vllm/pull/27721), [#27920](https://github.com/vllm-project/vllm/pull/27920), [#29255](https://github.com/vllm-project/vllm/pull/29255), [#29828](https://github.com/vllm-project/vllm/pull/29828), [#29896](https://github.com/vllm-project/vllm/pull/29896), [#29974](https://github.com/vllm-project/vllm/pull/29974), [#31007](https://github.com/vllm-project/vllm/pull/31007), [#31790](https://github.com/vllm-project/vllm/pull/31790), ... (34 total) |
-| `vllm/model_executor/models/qwen3_vl.py` | [#24727](https://github.com/vllm-project/vllm/pull/24727), [#24955](https://github.com/vllm-project/vllm/pull/24955), [#25337](https://github.com/vllm-project/vllm/pull/25337), [#25347](https://github.com/vllm-project/vllm/pull/25347), [#25557](https://github.com/vllm-project/vllm/pull/25557), [#25646](https://github.com/vllm-project/vllm/pull/25646), [#25648](https://github.com/vllm-project/vllm/pull/25648), [#25788](https://github.com/vllm-project/vllm/pull/25788), [#26000](https://github.com/vllm-project/vllm/pull/26000), [#27104](https://github.com/vllm-project/vllm/pull/27104), [#27705](https://github.com/vllm-project/vllm/pull/27705), [#28663](https://github.com/vllm-project/vllm/pull/28663), ... (29 total) |
-| `vllm/model_executor/models/qwen3_vl_moe.py` | [#24727](https://github.com/vllm-project/vllm/pull/24727), [#24955](https://github.com/vllm-project/vllm/pull/24955), [#25300](https://github.com/vllm-project/vllm/pull/25300), [#26000](https://github.com/vllm-project/vllm/pull/26000), [#42394](https://github.com/vllm-project/vllm/pull/42394), [#42716](https://github.com/vllm-project/vllm/pull/42716), [#43272](https://github.com/vllm-project/vllm/pull/43272), [#44863](https://github.com/vllm-project/vllm/pull/44863) |
-| `vllm/model_executor/warmup/qwen_vl_triton_warmup.py` | no direct PR-number commit |
-| `vllm/transformers_utils/configs/mimo_v2_omni.py` | no direct PR-number commit |
-| `vllm/transformers_utils/configs/qwen3_asr.py` | [#33312](https://github.com/vllm-project/vllm/pull/33312) |
+| `vllm/model_executor/models/qwen3_omni_moe_thinker.py` | [#25550](https://github.com/vllm-project/vllm/pull/25550), [#26608](https://github.com/vllm-project/vllm/pull/26608), [#26815](https://github.com/vllm-project/vllm/pull/26815), [#27705](https://github.com/vllm-project/vllm/pull/27705), [#27721](https://github.com/vllm-project/vllm/pull/27721), [#27920](https://github.com/vllm-project/vllm/pull/27920), [#29255](https://github.com/vllm-project/vllm/pull/29255), [#29828](https://github.com/vllm-project/vllm/pull/29828), [#29896](https://github.com/vllm-project/vllm/pull/29896), [#29974](https://github.com/vllm-project/vllm/pull/29974), [#31007](https://github.com/vllm-project/vllm/pull/31007), [#31790](https://github.com/vllm-project/vllm/pull/31790), ... (45 total) |
+| `vllm/model_executor/models/qwen3_vl.py` | [#24727](https://github.com/vllm-project/vllm/pull/24727), [#24955](https://github.com/vllm-project/vllm/pull/24955), [#25337](https://github.com/vllm-project/vllm/pull/25337), [#25347](https://github.com/vllm-project/vllm/pull/25347), [#25557](https://github.com/vllm-project/vllm/pull/25557), [#25646](https://github.com/vllm-project/vllm/pull/25646), [#25648](https://github.com/vllm-project/vllm/pull/25648), [#25788](https://github.com/vllm-project/vllm/pull/25788), [#26000](https://github.com/vllm-project/vllm/pull/26000), [#27104](https://github.com/vllm-project/vllm/pull/27104), [#27705](https://github.com/vllm-project/vllm/pull/27705), [#28663](https://github.com/vllm-project/vllm/pull/28663), ... (37 total) |
+| `vllm/model_executor/models/qwen3_vl_moe.py` | [#24727](https://github.com/vllm-project/vllm/pull/24727), [#24955](https://github.com/vllm-project/vllm/pull/24955), [#25300](https://github.com/vllm-project/vllm/pull/25300), [#26000](https://github.com/vllm-project/vllm/pull/26000), [#42394](https://github.com/vllm-project/vllm/pull/42394), [#42716](https://github.com/vllm-project/vllm/pull/42716), [#43272](https://github.com/vllm-project/vllm/pull/43272), [#44863](https://github.com/vllm-project/vllm/pull/44863), [#59853](https://github.com/vllm-project/vllm/pull/59853), [#68314](https://github.com/vllm-project/vllm/pull/68314) |
+| `vllm/model_executor/warmup/qwen_vl_triton_warmup.py` | no retained PR matched this path |
+| `vllm/models/muse_spark/common/omni.py` | no retained PR matched this path |
+| `vllm/transformers_utils/configs/lfm3_omni.py` | [#65829](https://github.com/vllm-project/vllm/pull/65829) |
+| `vllm/transformers_utils/configs/mimo_v2_omni.py` | no retained PR matched this path |
+| `vllm/transformers_utils/processors/lfm3_omni.py` | [#65829](https://github.com/vllm-project/vllm/pull/65829) |
 | `vllm/transformers_utils/processors/mimo_v2_omni.py` | [#43117](https://github.com/vllm-project/vllm/pull/43117) |
-| `vllm/transformers_utils/processors/qwen3_asr.py` | [#33312](https://github.com/vllm-project/vllm/pull/33312) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 137
-- Extra PRs preserved from existing docs: 14
-- Total PRs in this document: 151
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 163
+- Extra PRs preserved from existing docs: 16
+- Total PRs in this document: 179
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -199,13 +213,41 @@
 | 2026-08-30 | [#54380](https://github.com/vllm-project/vllm/pull/54380) | merged | [Model] Honor cap_pixels_per_frame in Qwen3-VL memory profiling | `tests/models/multimodal/processing/test_qwen3_vl.py`, `vllm/model_executor/models/qwen3_vl.py` |
 | 2026-09-04 | [#54886](https://github.com/vllm-project/vllm/pull/54886) | merged | [Bugfix] Reject tokenizer-less Qwen VL processor init | `tests/model_executor/test_qwen3_omni.py`, `vllm/multimodal/processing/processor.py`, `vllm/model_executor/models/terratorch.py` |
 | 2026-09-05 | [#55415](https://github.com/vllm-project/vllm/pull/55415) | merged | [Perf][Multimodal] Avoid duplicate text embedding in Qwen2.5-Omni | `vllm/model_executor/models/qwen2_5_omni_thinker.py` |
-| 2026-09-09 | [#56011](https://github.com/vllm-project/vllm/pull/56011) | merged | [CI][Test][Spec Decode] Fix CI failure of Qwen3 Omni DSpark loader mock | `tests/model_executor/test_qwen3_omni.py` |
 | 2026-09-09 | [#45900](https://github.com/vllm-project/vllm/pull/45900) | merged | [ROCm][Perf] Fix Qwen3-vLLM audio encoder TP when heads are not divisible by TP size | `vllm/model_executor/models/qwen3_omni_moe_thinker.py` |
+| 2026-09-09 | [#56011](https://github.com/vllm-project/vllm/pull/56011) | merged | [CI][Test][Spec Decode] Fix CI failure of Qwen3 Omni DSpark loader mock | `tests/model_executor/test_qwen3_omni.py` |
 | 2026-09-10 | [#43272](https://github.com/vllm-project/vllm/pull/43272) | merged | [Bugfix] Qwen3-VL(-MoE): pass architectures to with_hf_config for pipeline parallelism | `vllm/model_executor/models/qwen3_vl.py`, `vllm/model_executor/models/qwen3_vl_moe.py` |
 | 2026-09-12 | [#56600](https://github.com/vllm-project/vllm/pull/56600) | merged | [CI] Fix Qwen3 Omni DSpark load test config | `tests/model_executor/test_qwen3_omni.py` |
 | 2026-09-15 | [#57044](https://github.com/vllm-project/vllm/pull/57044) | merged | [CI] Keep Qwen3 Omni DSpark config fixture complete | `tests/model_executor/test_qwen3_omni.py` |
 | 2026-09-22 | [#47736](https://github.com/vllm-project/vllm/pull/47736) | merged | [Bugfix][Qwen2.5-VL] Honor video fps for temporal M-RoPE | `vllm/model_executor/models/qwen2_5_vl.py`, `tests/models/multimodal/processing/test_qwen2_vl.py`, `tests/models/multimodal/generation/test_qwen2_5_vl.py` |
 | 2026-10-03 | [#58890](https://github.com/vllm-project/vllm/pull/58890) | merged | [Bugfix][Model] Fix M-RoPE offset double-count in Qwen3-Omni | `tests/model_executor/test_qwen3_omni_mrope.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py` |
+| 2026-10-05 | [#52824](https://github.com/vllm-project/vllm/pull/52824) | merged | [Model] Declare SupportsEagle3 on Qwen3ASRForConditionalGeneration | `vllm/model_executor/models/qwen3_asr.py` |
+| 2026-10-06 | [#59842](https://github.com/vllm-project/vllm/pull/59842) | merged | [Bugfix][Model] Fix Qwen3-Omni interleaved M-RoPE boundary positions | `tests/model_executor/test_qwen3_omni_mrope.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py` |
+| 2026-10-10 | [#59853](https://github.com/vllm-project/vllm/pull/59853) | merged | [Model] Drop the 4x M-RoPE cache headroom for Qwen3-VL, Qwen3.5 and Qwen3.8 | `vllm/model_executor/models/qwen3_vl.py`, `vllm/model_executor/models/qwen3_vl_moe.py` |
+| 2026-10-12 | [#57146](https://github.com/vllm-project/vllm/pull/57146) | merged | [Bugfix][Multimodal] Fix Qwen3-ASR audio preprocessing parity | `vllm/transformers_utils/processors/qwen3_asr.py`, `tests/models/multimodal/processing/test_qwen3_asr.py`, `vllm/model_executor/models/qwen3_asr.py` |
+| 2026-10-12 | [#61064](https://github.com/vllm-project/vllm/pull/61064) | merged | [Model] Support Cloudflare/clef-omni on /v1/systemone | `vllm/model_executor/models/clef_omni.py`, `tests/models/multimodal/pooling/test_clef_omni.py`, `tests/models/multimodal/processing/test_qwen3_omni.py` |
+| 2026-10-13 | [#60979](https://github.com/vllm-project/vllm/pull/60979) | merged | [Bugfix][Model][Rust Frontend] Qwen3_ASR: Handle ragged Qwen audio batches from Rust frontend | `vllm/model_executor/models/qwen2_5_omni_thinker.py`, `vllm/model_executor/models/qwen3_asr.py` |
+| 2026-10-27 | [#63274](https://github.com/vllm-project/vllm/pull/63274) | merged | [UX] Remove `--hf-overrides` necessity for Qwen3-ASR-ForceAligner | `tests/models/multimodal/pooling/test_qwen3_asr_forced_aligner.py`, `vllm/model_executor/models/qwen3_asr_forced_aligner.py` |
+| 2026-11-02 | [#64984](https://github.com/vllm-project/vllm/pull/64984) | merged | [Bugfix][MM] Keep FlashInfer cu_seqlens halves aligned in Qwen3-VL encoder CUDA graph replay | `vllm/model_executor/models/qwen3_vl.py` |
+| 2026-11-06 | [#66017](https://github.com/vllm-project/vllm/pull/66017) | merged | [Bugfix][Qwen3-Omni] Size the video encoder budget from the processor's video limits | `tests/models/multimodal/processing/test_qwen3_omni.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py`, `vllm/model_executor/models/clef_omni.py` |
+| 2026-11-06 | [#66097](https://github.com/vllm-project/vllm/pull/66097) | merged | [Model] Use the upstream config for Qwen3-ASR | `vllm/transformers_utils/configs/qwen3_asr.py`, `vllm/model_executor/models/qwen3_asr.py`, `vllm/model_executor/models/qwen3_asr_forced_aligner.py` |
+| 2026-11-08 | [#66190](https://github.com/vllm-project/vllm/pull/66190) | merged | [Bugfix][Qwen2.5-Omni] Size the video encoder budget from the processor's video limits | `tests/models/multimodal/processing/test_qwen2_5_omni.py`, `vllm/model_executor/models/qwen2_5_omni_thinker.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py` |
+| 2026-11-09 | [#66432](https://github.com/vllm-project/vllm/pull/66432) | merged | [Bugfix][Multimodal] Fill the Qwen2-VL video budget up to the context length | `tests/models/multimodal/processing/test_qwen2_vl.py`, `vllm/model_executor/models/qwen2_vl.py`, `tests/models/multimodal/generation/test_qwen2_5_vl.py` |
+| 2026-11-10 | [#66690](https://github.com/vllm-project/vllm/pull/66690) | merged | [MM] Support mm_device_do_normalize for Qwen2.5-Omni | `tests/models/multimodal/processing/test_qwen2_5_omni.py`, `vllm/model_executor/models/qwen2_5_omni_thinker.py` |
+| 2026-11-10 | [#66201](https://github.com/vllm-project/vllm/pull/66201) | merged | [Bugfix][Model] MiMo-V2 omni: label video grids with the sampled frames' media time | `tests/models/multimodal/processing/test_mimo_v2_omni.py`, `vllm/model_executor/models/mimo_v2_omni.py` |
+| 2026-11-14 | [#67426](https://github.com/vllm-project/vllm/pull/67426) | merged | [MM] Support mm_device_do_normalize for Qwen3-Omni | `vllm/model_executor/models/qwen3_omni_moe_thinker.py` |
+| 2026-11-16 | [#65829](https://github.com/vllm-project/vllm/pull/65829) | merged | [Model] Add LFM3-Omni | `vllm/model_executor/models/lfm3_omni.py`, `tests/models/multimodal/processing/test_lfm3_omni.py`, `vllm/transformers_utils/processors/lfm3_omni.py` |
+| 2026-11-17 | [#68099](https://github.com/vllm-project/vllm/pull/68099) | merged | [Bugfix][Multimodal] Skip the Omni audio-in-video host read without audio and video | `vllm/model_executor/models/qwen3_omni_moe_thinker.py`, `tests/model_executor/test_qwen3_omni.py`, `vllm/model_executor/models/qwen2_5_omni_thinker.py` |
+| 2026-11-18 | [#66067](https://github.com/vllm-project/vllm/pull/66067) | merged | [Refactor][Multimodal] Share encoder CUDA graph code: Qwen2-VL-style mixin + default budget range | `vllm/model_executor/models/qwen3_vl.py`, `vllm/model_executor/models/qwen2_vl.py`, `vllm/model_executor/models/qwen2_5_vl.py` |
+| 2026-11-19 | [#68200](https://github.com/vllm-project/vllm/pull/68200) | merged | [Multimodal] Pass placement with Omni embeddings to drop the audio-in-video host read | `tests/models/multimodal/processing/test_qwen2_5_omni_embed.py`, `vllm/model_executor/models/qwen2_5_omni_thinker.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py` |
+| 2026-11-20 | [#68270](https://github.com/vllm-project/vllm/pull/68270) | merged | [Bugfix][Multimodal] Fix Qwen3-VL M-RoPE input positions after a pruned video | `tests/model_executor/test_qwen3_vl_mrope.py`, `tests/models/multimodal/generation/test_qwen3_vl.py`, `vllm/model_executor/models/qwen3_vl.py` |
+| 2026-11-20 | [#68832](https://github.com/vllm-project/vllm/pull/68832) | merged | [Bugfix][Multimodal] Qwen3-VL: accept integer per-video fps lists | `vllm/model_executor/models/qwen3_vl.py`, `tests/models/multimodal/processing/test_qwen3_vl.py` |
+| 2026-11-20 | [#60648](https://github.com/vllm-project/vllm/pull/60648) | merged | [feat] Add Omni support to the Transformers backend | `tests/models/multimodal/processing/test_transformers_omni.py`, `tests/models/multimodal/generation/test_transformers_omni.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py` |
+| 2026-11-21 | [#68831](https://github.com/vllm-project/vllm/pull/68831) | merged | [Perf][Multimodal] Encoder CUDA graphs for the Qwen3-Omni / Qwen3-ASR audio tower | `vllm/model_executor/models/qwen3_omni_moe_thinker.py`, `vllm/model_executor/models/qwen3_asr.py` |
+| 2026-11-21 | [#68314](https://github.com/vllm-project/vllm/pull/68314) | merged | [Bugfix][EC Connector] Keep marker token embeddings for pruned Qwen3-VL video on encoder-only instances | `vllm/model_executor/models/qwen3_vl.py`, `tests/models/multimodal/generation/test_qwen3_vl.py`, `vllm/model_executor/models/qwen3_vl_moe.py` |
+| 2026-11-27 | [#68583](https://github.com/vllm-project/vllm/pull/68583) | merged | [Bugfix][Multimodal] Size video placeholders from the processor's sampled output in LLaVA, Qwen3-VL, Molmo2 and GLM-4.1V | `tests/models/multimodal/processing/test_qwen3_vl.py`, `vllm/model_executor/models/qwen3_vl.py` |
+| 2026-11-30 | [#70521](https://github.com/vllm-project/vllm/pull/70521) | merged | [Bugfix] Qwen3-VL video: replace the placeholder transformers replaces (huggingface/transformers#51229) | `vllm/model_executor/models/qwen3_vl.py`, `vllm/model_executor/models/lfm3_omni.py` |
+| 2026-12-03 | [#68083](https://github.com/vllm-project/vllm/pull/68083) | merged | [Bugfix][Multimodal] Pass FlashInfer metadata in the Qwen3-Omni audio encoder | `tests/models/multimodal/generation/test_qwen3_asr.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py` |
+| 2026-12-07 | [#71298](https://github.com/vllm-project/vllm/pull/71298) | merged | [Perf] Packed varlen audio encoder for fixed-window transformer encoder (GLM-ASR) | `vllm/model_executor/models/glmasr.py`, `vllm/model_executor/models/glmasr_utils.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -4830,30 +4872,6 @@ diff -- vllm/model_executor/models/qwen2_5_omni_thinker.py
   - runtime: `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +5/-7
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/qwen2_5_omni_thinker.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
-### PR #56011 - [CI][Test][Spec Decode] Fix CI failure of Qwen3 Omni DSpark loader mock
-
-- Link: https://github.com/vllm-project/vllm/pull/56011
-- Status/date: merged / 2026-09-09
-- Trace source: `git log --name-only -- <model-files>` found it through `tests/model_executor/test_qwen3_omni.py`; associated commits `95cf420ac171`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +2/-1, 13 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `tests/model_executor/test_qwen3_omni.py` modified +2/-1 (3 lines); hunks: -347,10 +347,11 @@ def test_dspark_shares_target_embedding_with_smaller_draft...; symbols: test_dspark_shares_target_embedding_with_smaller_draft_vocabulary, touching `test_dspark_shares_target_embedding_with_smaller_draft_vocabulary`.
-- Code diff details:
-  - `tests/model_executor/test_qwen3_omni.py` modified +2/-1 (3 lines); hunks: -347,10 +347,11 @@ def test_dspark_shares_target_embedding_with_smaller_draft...; symbols: test_dspark_shares_target_embedding_with_smaller_draft_vocabulary
-- Key code excerpts:
-
-```diff
-diff -- tests/model_executor/test_qwen3_omni.py
-@@ -347,10 +347,11 @@ def test_dspark_shares_target_embedding_with_smaller_draft_vocabulary():
--            draft_parallel_config=SimpleNamespace(),
-+            draft_parallel_config=SimpleNamespace(tensor_parallel_size=1),
-+        parallel_config=SimpleNamespace(tensor_parallel_size=1),
-```
-
-- Extracted files (not manually reviewed):
-  - tests: `tests/model_executor/test_qwen3_omni.py` modified +2/-1
-- Risk and verification: The diff ships test coverage in `tests/model_executor/test_qwen3_omni.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #45900 - [ROCm][Perf] Fix Qwen3-vLLM audio encoder TP when heads are not divisible by TP size
 
 - Link: https://github.com/vllm-project/vllm/pull/45900
@@ -4880,6 +4898,30 @@ diff -- vllm/model_executor/models/qwen3_omni_moe_thinker.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +9/-6
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/qwen3_omni_moe_thinker.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #56011 - [CI][Test][Spec Decode] Fix CI failure of Qwen3 Omni DSpark loader mock
+
+- Link: https://github.com/vllm-project/vllm/pull/56011
+- Status/date: merged / 2026-09-09
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/model_executor/test_qwen3_omni.py`; associated commits `95cf420ac171`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +2/-1, 13 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/model_executor/test_qwen3_omni.py` modified +2/-1 (3 lines); hunks: -347,10 +347,11 @@ def test_dspark_shares_target_embedding_with_smaller_draft...; symbols: test_dspark_shares_target_embedding_with_smaller_draft_vocabulary, touching `test_dspark_shares_target_embedding_with_smaller_draft_vocabulary`.
+- Code diff details:
+  - `tests/model_executor/test_qwen3_omni.py` modified +2/-1 (3 lines); hunks: -347,10 +347,11 @@ def test_dspark_shares_target_embedding_with_smaller_draft...; symbols: test_dspark_shares_target_embedding_with_smaller_draft_vocabulary
+- Key code excerpts:
+
+```diff
+diff -- tests/model_executor/test_qwen3_omni.py
+@@ -347,10 +347,11 @@ def test_dspark_shares_target_embedding_with_smaller_draft_vocabulary():
+-            draft_parallel_config=SimpleNamespace(),
++            draft_parallel_config=SimpleNamespace(tensor_parallel_size=1),
++        parallel_config=SimpleNamespace(tensor_parallel_size=1),
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/model_executor/test_qwen3_omni.py` modified +2/-1
+- Risk and verification: The diff ships test coverage in `tests/model_executor/test_qwen3_omni.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #43272 - [Bugfix] Qwen3-VL(-MoE): pass architectures to with_hf_config for pipeline parallelism
 
@@ -5043,6 +5085,1040 @@ diff -- vllm/model_executor/models/qwen3_omni_moe_thinker.py
   - tests: `tests/model_executor/test_qwen3_omni_mrope.py` added +198/-0
   - runtime: `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +4/-8
 - Risk and verification: The diff ships test coverage in `tests/model_executor/test_qwen3_omni_mrope.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #52824 - [Model] Declare SupportsEagle3 on Qwen3ASRForConditionalGeneration
+
+- Link: https://github.com/vllm-project/vllm/pull/52824
+- Status/date: merged / 2026-10-05
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/qwen3_asr.py`; associated commits `b1f229fb75dd`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +2/-0, 16 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen3_asr.py` modified +2/-0 (2 lines); hunks: -39,6 +39,7; -345,6 +346,7 @@ class Qwen3ASRForConditionalGeneration(; symbols: Qwen3ASRForConditionalGeneration, touching `Qwen3ASRForConditionalGeneration`.
+- Code diff details:
+  - `vllm/model_executor/models/qwen3_asr.py` modified +2/-0 (2 lines); hunks: -39,6 +39,7; -345,6 +346,7 @@ class Qwen3ASRForConditionalGeneration(; symbols: Qwen3ASRForConditionalGeneration
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_asr.py
+@@ -39,6 +39,7 @@
++    SupportsEagle3,
+@@ -345,6 +346,7 @@ class Qwen3ASRForConditionalGeneration(
++    SupportsEagle3,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/qwen3_asr.py` modified +2/-0
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/qwen3_asr.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #59842 - [Bugfix][Model] Fix Qwen3-Omni interleaved M-RoPE boundary positions
+
+- Link: https://github.com/vllm-project/vllm/pull/59842
+- Status/date: merged / 2026-10-06
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/model_executor/test_qwen3_omni_mrope.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py`; associated commits `8c417a2dae64`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +36/-17, 81 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/model_executor/test_qwen3_omni_mrope.py` modified +33/-15 (48 lines); hunks: -145,27 +145,45 @@ def test_mrope_positions_video_at_prompt_end():; symbols: test_mrope_positions_video_at_prompt_end, test_mrope_positions_audio_in_video_at_prompt_end, test_mrope_positions_audio_in_video_boundaries, test_mrope_positions_image_then_text, touching `test_mrope_positions_video_at_prompt_end, test_mrope_positions_audio_in_video_at_prompt_end, test_mrope_positions_audio_in_video_boundaries`; `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +3/-2 (5 lines); hunks: -2311,16 +2311,17 @@ def get_mrope_input_positions(; symbols: get_mrope_input_positions, touching `get_mrope_input_positions`.
+- Code diff details:
+  - `tests/model_executor/test_qwen3_omni_mrope.py` modified +33/-15 (48 lines); hunks: -145,27 +145,45 @@ def test_mrope_positions_video_at_prompt_end():; symbols: test_mrope_positions_video_at_prompt_end, test_mrope_positions_audio_in_video_at_prompt_end, test_mrope_positions_audio_in_video_boundaries, test_mrope_positions_image_then_text
+  - `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +3/-2 (5 lines); hunks: -2311,16 +2311,17 @@ def get_mrope_input_positions(; symbols: get_mrope_input_positions
+- Key code excerpts:
+
+```diff
+diff -- tests/model_executor/test_qwen3_omni_mrope.py
+@@ -145,27 +145,45 @@ def test_mrope_positions_video_at_prompt_end():
+-def test_mrope_positions_audio_in_video_at_prompt_end():
++@pytest.mark.parametrize("num_videos", [1, 2])
++@pytest.mark.parametrize("trailing_tokens", [0, 3])
++def test_mrope_positions_audio_in_video_boundaries(num_videos, trailing_tokens):
++    """Interleaved BOS/EOS positions and decode delta match Qwen3-Omni HF."""
+-    # video grid (1, 2, 2) -> 4 video tokens; audio_feature_length=16 -> 2
+diff -- vllm/model_executor/models/qwen3_omni_moe_thinker.py
+@@ -2311,16 +2311,17 @@ def get_mrope_input_positions(
+-                    audio_bos_pos = np.broadcast_to(np.array([st_idx - 1]), (3, 1))
++                    audio_bos_pos = np.broadcast_to(np.array([st_idx]), (3, 1))
++                    st_idx += 1
+-                    llm_pos_ids_list.append(eos_pos)
++                    llm_pos_ids_list.append(eos_pos + 1)
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/model_executor/test_qwen3_omni_mrope.py` modified +33/-15
+  - runtime: `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +3/-2
+- Risk and verification: The selected diff files include tests in `tests/model_executor/test_qwen3_omni_mrope.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #59853 - [Model] Drop the 4x M-RoPE cache headroom for Qwen3-VL, Qwen3.5 and Qwen3.8
+
+- Link: https://github.com/vllm-project/vllm/pull/59853
+- Status/date: merged / 2026-10-10
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/qwen3_vl.py`, `vllm/model_executor/models/qwen3_vl_moe.py`; associated commits `a98247ab4db6`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 11 files, +56/-6, 275 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen3_vl.py` modified +20/-2 (22 lines); hunks: -52,7 +52,7; -148,7 +148,7; symbols: get_video_repl, mrope_positions_factor, Qwen3VLDecoderLayer, __init__, touching `get_video_repl, mrope_positions_factor, Qwen3VLDecoderLayer`; `vllm/model_executor/models/qwen3_vl_moe.py` modified +2/-0 (2 lines); hunks: -56,6 +56,7; -73,6 +74,7 @@ def __init__(self, vllm_config: VllmConfig, prefix: str = "")...; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `vllm/model_executor/models/qwen3_vl.py` modified +20/-2 (22 lines); hunks: -52,7 +52,7; -148,7 +148,7; symbols: get_video_repl, mrope_positions_factor, Qwen3VLDecoderLayer, __init__
+  - `vllm/model_executor/models/qwen3_vl_moe.py` modified +2/-0 (2 lines); hunks: -56,6 +56,7; -73,6 +74,7 @@ def __init__(self, vllm_config: VllmConfig, prefix: str = "")...; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_vl.py
+@@ -52,7 +52,7 @@
+-from vllm.config import VllmConfig
++from vllm.config import VllmConfig, get_current_vllm_config
+@@ -148,7 +148,7 @@
+-from .qwen3 import Qwen3ForCausalLM, Qwen3Model
++from .qwen3 import Qwen3DecoderLayer, Qwen3ForCausalLM, Qwen3Model
+@@ -1748,6 +1748,22 @@ def get_video_repl(
+diff -- vllm/model_executor/models/qwen3_vl_moe.py
+@@ -56,6 +56,7 @@
++    mrope_positions_factor,
+@@ -73,6 +74,7 @@ def __init__(self, vllm_config: VllmConfig, prefix: str = "") -> None:
++            mrope_positions_factor=mrope_positions_factor(vllm_config),
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/qwen3_vl.py` modified +20/-2; `vllm/model_executor/models/qwen3_vl_moe.py` modified +2/-0
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/qwen3_vl.py`, `vllm/model_executor/models/qwen3_vl_moe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #57146 - [Bugfix][Multimodal] Fix Qwen3-ASR audio preprocessing parity
+
+- Link: https://github.com/vllm-project/vllm/pull/57146
+- Status/date: merged / 2026-10-12
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_qwen3_asr.py`, `vllm/model_executor/models/qwen3_asr.py`; associated commits `f7a3a7265f51`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +243/-242, 550 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/transformers_utils/processors/qwen3_asr.py` removed +0/-229 (229 lines); hunks: -1,229 +0,0; symbols: Qwen3ASRProcessorKwargs, _get_feat_extract_output_lengths, Qwen3ASRProcessor, __init__, touching `Qwen3ASRProcessorKwargs, _get_feat_extract_output_lengths, Qwen3ASRProcessor`; `tests/models/multimodal/processing/test_qwen3_asr.py` added +181/-0 (181 lines); hunks: -0,0 +1,181; symbols: asr_processor, test_audio_processing_matches_hf, test_audio_processing_cache_is_batch_independent, test_text_only_processing, touching `asr_processor, test_audio_processing_matches_hf, test_audio_processing_cache_is_batch_independent`; `vllm/model_executor/models/qwen3_asr.py` modified +62/-11 (73 lines); hunks: -29,6 +29,7; -54,7 +55,6; symbols: get_hf_config, get_hf_processor, get_feature_extractor, get_supported_mm_limits, touching `get_hf_config, get_hf_processor, get_feature_extractor`.
+- Code diff details:
+  - `vllm/transformers_utils/processors/qwen3_asr.py` removed +0/-229 (229 lines); hunks: -1,229 +0,0; symbols: Qwen3ASRProcessorKwargs, _get_feat_extract_output_lengths, Qwen3ASRProcessor, __init__
+  - `tests/models/multimodal/processing/test_qwen3_asr.py` added +181/-0 (181 lines); hunks: -0,0 +1,181; symbols: asr_processor, test_audio_processing_matches_hf, test_audio_processing_cache_is_batch_independent, test_text_only_processing
+  - `vllm/model_executor/models/qwen3_asr.py` modified +62/-11 (73 lines); hunks: -29,6 +29,7; -54,7 +55,6; symbols: get_hf_config, get_hf_processor, get_feature_extractor, get_supported_mm_limits
+- Key code excerpts:
+
+```diff
+diff -- vllm/transformers_utils/processors/qwen3_asr.py
+@@ -1,229 +0,0 @@
+-# SPDX-License-Identifier: Apache-2.0
+-# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
+-# ruff: noqa
+-# mypy: ignore-errors
+-# coding=utf-8
+-# Copyright 2026 The Qwen team, Alibaba Group and the HuggingFace Inc. team. All rights reserved.
+diff -- tests/models/multimodal/processing/test_qwen3_asr.py
+@@ -0,0 +1,181 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""Qwen3-ASR preprocessing must preserve its HF processor's audio inputs."""
++import numpy as np
++import pytest
++import torch
+diff -- vllm/model_executor/models/qwen3_asr.py
+@@ -29,6 +29,7 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/transformers_utils/processors/qwen3_asr.py` removed +0/-229; `vllm/model_executor/models/qwen3_asr.py` modified +62/-11
+  - tests: `tests/models/multimodal/processing/test_qwen3_asr.py` added +181/-0
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_qwen3_asr.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #61064 - [Model] Support Cloudflare/clef-omni on /v1/systemone
+
+- Link: https://github.com/vllm-project/vllm/pull/61064
+- Status/date: merged / 2026-10-12
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/pooling/test_clef_omni.py`, `tests/models/multimodal/processing/test_qwen3_omni.py`, `vllm/model_executor/models/clef_omni.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py`; associated commits `092c35dd155d`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 20 files, +1592/-69, 2027 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/clef_omni.py` added +437/-0 (437 lines); hunks: -0,0 +1,437; symbols: segment_mean, SchemaIndices, EvidenceRoutingLayer, __init__, touching `segment_mean, SchemaIndices, EvidenceRoutingLayer`; `tests/models/multimodal/pooling/test_clef_omni.py` added +168/-0 (168 lines); hunks: -0,0 +1,168; symbols: reference_logits, pooler, schema, test_pooler_matches_reference, touching `reference_logits, pooler, schema`; `tests/models/multimodal/processing/test_qwen3_omni.py` modified +30/-0 (30 lines); hunks: -108,3 +108,33 @@ def get_token_count(duration: float) -> int:; symbols: get_token_count, test_audio_in_video_follows_requested_fps, touching `get_token_count, test_audio_in_video_follows_requested_fps`; `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +9/-2 (11 lines); hunks: -83,6 +83,7; -1498,8 +1499,12 @@ def get_replacement_qwen2_use_audio_in_video(item_idx: int):; symbols: get_replacement_qwen2_use_audio_in_video, embed_input_ids, touching `get_replacement_qwen2_use_audio_in_video, embed_input_ids`.
+- Code diff details:
+  - `vllm/model_executor/models/clef_omni.py` added +437/-0 (437 lines); hunks: -0,0 +1,437; symbols: segment_mean, SchemaIndices, EvidenceRoutingLayer, __init__
+  - `tests/models/multimodal/pooling/test_clef_omni.py` added +168/-0 (168 lines); hunks: -0,0 +1,168; symbols: reference_logits, pooler, schema, test_pooler_matches_reference
+  - `tests/models/multimodal/processing/test_qwen3_omni.py` modified +30/-0 (30 lines); hunks: -108,3 +108,33 @@ def get_token_count(duration: float) -> int:; symbols: get_token_count, test_audio_in_video_follows_requested_fps
+  - `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +9/-2 (11 lines); hunks: -83,6 +83,7; -1498,8 +1499,12 @@ def get_replacement_qwen2_use_audio_in_video(item_idx: int):; symbols: get_replacement_qwen2_use_audio_in_video, embed_input_ids
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/clef_omni.py
+@@ -0,0 +1,437 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""Clef-Omni (https://huggingface.co/Cloudflare/clef-omni).
++The Qwen3-Omni thinker with a joint schema head that scores every option of
++every question in one forward pass. The head reads the final hidden states of
++the whole prompt, so it runs as a ``token_classify`` pooler.
+diff -- tests/models/multimodal/pooling/test_clef_omni.py
+@@ -0,0 +1,168 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""The Clef-Omni pooler against a port of the checkpoint's joint schema head,
++which loops over questions where the pooler batches them."""
++import math
++from types import SimpleNamespace
+diff -- tests/models/multimodal/processing/test_qwen3_omni.py
+@@ -108,3 +108,33 @@ def get_token_count(duration: float) -> int:
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/clef_omni.py` added +437/-0; `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +9/-2
+  - tests: `tests/models/multimodal/pooling/test_clef_omni.py` added +168/-0; `tests/models/multimodal/processing/test_qwen3_omni.py` modified +30/-0
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/pooling/test_clef_omni.py`, `tests/models/multimodal/processing/test_qwen3_omni.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #60979 - [Bugfix][Model][Rust Frontend] Qwen3_ASR: Handle ragged Qwen audio batches from Rust frontend
+
+- Link: https://github.com/vllm-project/vllm/pull/60979
+- Status/date: merged / 2026-10-13
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/qwen2_5_omni_thinker.py`, `vllm/model_executor/models/qwen3_asr.py`; associated commits `426f3bd36b94`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +11/-7, 41 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +7/-5 (12 lines); hunks: -132,11 +132,11 @@ def _get_feature_tensor(feature: MultiModalFeatureSpec, ke...; -920,8 +920,10 @@ def _parse_and_validate_audio_input(; symbols: _get_feature_tensor, unpad_and_flat_audio_features, _parse_and_validate_audio_input, touching `_get_feature_tensor, unpad_and_flat_audio_features, _parse_and_validate_audio_input`; `vllm/model_executor/models/qwen3_asr.py` modified +4/-2 (6 lines); hunks: -478,8 +478,10 @@ def _parse_and_validate_audio_input(; symbols: _parse_and_validate_audio_input, touching `_parse_and_validate_audio_input`.
+- Code diff details:
+  - `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +7/-5 (12 lines); hunks: -132,11 +132,11 @@ def _get_feature_tensor(feature: MultiModalFeatureSpec, ke...; -920,8 +920,10 @@ def _parse_and_validate_audio_input(; symbols: _get_feature_tensor, unpad_and_flat_audio_features, _parse_and_validate_audio_input
+  - `vllm/model_executor/models/qwen3_asr.py` modified +4/-2 (6 lines); hunks: -478,8 +478,10 @@ def _parse_and_validate_audio_input(; symbols: _parse_and_validate_audio_input
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/qwen2_5_omni_thinker.py
+@@ -132,11 +132,11 @@ def _get_feature_tensor(feature: MultiModalFeatureSpec, key: str) -> torch.Tenso
+-    input_audio_features: torch.Tensor,
++    input_audio_features: torch.Tensor | Sequence[torch.Tensor],
+-    """Unpad and flatten batched audio features."""
+-    if len(audio_feature_lengths) != input_audio_features.size(0):
++    """Unpad and flatten stacked or ragged per-audio features."""
++    if len(audio_feature_lengths) != len(input_audio_features):
+diff -- vllm/model_executor/models/qwen3_asr.py
+@@ -478,8 +478,10 @@ def _parse_and_validate_audio_input(
+-        # from python's shape [n_mels, batch_size * seq_len]
+-        if (
++        # from python's shape [n_mels, batch_size * seq_len].
++        # Requests with different padded lengths are batched as a
++        # list of [n_mels, padded_seq_len] tensors.
++        if isinstance(input_audio_features, (list, tuple)) or (
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +7/-5; `vllm/model_executor/models/qwen3_asr.py` modified +4/-2
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/qwen2_5_omni_thinker.py`, `vllm/model_executor/models/qwen3_asr.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #63274 - [UX] Remove `--hf-overrides` necessity for Qwen3-ASR-ForceAligner
+
+- Link: https://github.com/vllm-project/vllm/pull/63274
+- Status/date: merged / 2026-10-27
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/pooling/test_qwen3_asr_forced_aligner.py`, `vllm/model_executor/models/qwen3_asr_forced_aligner.py`; associated commits `a9b727a6122a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +15/-14, 71 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/pooling/test_qwen3_asr_forced_aligner.py` modified +0/-5 (5 lines); hunks: -35,11 +35,6 @@ def test_qwen3_forced_aligner(; symbols: test_qwen3_forced_aligner, touching `test_qwen3_forced_aligner`; `vllm/model_executor/models/qwen3_asr_forced_aligner.py` modified +0/-3 (3 lines); hunks: -41,9 +41,6 @@ class Qwen3ASRForcedAlignerForTokenClassification(; symbols: Qwen3ASRForcedAlignerForTokenClassification, touching `Qwen3ASRForcedAlignerForTokenClassification`.
+- Code diff details:
+  - `tests/models/multimodal/pooling/test_qwen3_asr_forced_aligner.py` modified +0/-5 (5 lines); hunks: -35,11 +35,6 @@ def test_qwen3_forced_aligner(; symbols: test_qwen3_forced_aligner
+  - `vllm/model_executor/models/qwen3_asr_forced_aligner.py` modified +0/-3 (3 lines); hunks: -41,9 +41,6 @@ class Qwen3ASRForcedAlignerForTokenClassification(; symbols: Qwen3ASRForcedAlignerForTokenClassification
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/pooling/test_qwen3_asr_forced_aligner.py
+@@ -35,11 +35,6 @@ def test_qwen3_forced_aligner(
+-        hf_overrides={
+-            "architectures": [
+-                "Qwen3ASRForcedAlignerForTokenClassification",
+-            ],
+-        },
+diff -- vllm/model_executor/models/qwen3_asr_forced_aligner.py
+@@ -41,9 +41,6 @@ class Qwen3ASRForcedAlignerForTokenClassification(
+-            hf_overrides={
+-                "architectures": ["Qwen3ASRForcedAlignerForTokenClassification"]
+-            },
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/pooling/test_qwen3_asr_forced_aligner.py` modified +0/-5
+  - runtime: `vllm/model_executor/models/qwen3_asr_forced_aligner.py` modified +0/-3
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/pooling/test_qwen3_asr_forced_aligner.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #64984 - [Bugfix][MM] Keep FlashInfer cu_seqlens halves aligned in Qwen3-VL encoder CUDA graph replay
+
+- Link: https://github.com/vllm-project/vllm/pull/64984
+- Status/date: merged / 2026-11-02
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/qwen3_vl.py`; associated commits `45fc9fd0485d`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +108/-0, 133 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen3_vl.py` modified +16/-0 (16 lines); hunks: -120,6 +120,7; -144,6 +145,8; symbols: get_encoder_cudagraph_config, touching `get_encoder_cudagraph_config`.
+- Code diff details:
+  - `vllm/model_executor/models/qwen3_vl.py` modified +16/-0 (16 lines); hunks: -120,6 +120,7; -144,6 +145,8; symbols: get_encoder_cudagraph_config
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_vl.py
+@@ -120,6 +120,7 @@
++from vllm.v1.attention.backends.registry import AttentionBackendEnum
+@@ -144,6 +145,8 @@
++    _pad_cumulative_seqlens_buffer,
++    _pad_flashinfer_cu_seqlens_buffer,
+@@ -2146,6 +2149,19 @@ def get_encoder_cudagraph_config(self):
++            # FlashInfer packs the q/k/o and v offsets into one cu_seqlens
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/qwen3_vl.py` modified +16/-0
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/qwen3_vl.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #66017 - [Bugfix][Qwen3-Omni] Size the video encoder budget from the processor's video limits
+
+- Link: https://github.com/vllm-project/vllm/pull/66017
+- Status/date: merged / 2026-11-06
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_qwen3_omni.py`, `vllm/model_executor/models/clef_omni.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py`; associated commits `9465d04afc87`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +182/-6, 249 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_qwen3_omni.py` modified +98/-0 (98 lines); hunks: -138,3 +138,101 @@ def test_audio_in_video_follows_requested_fps(model_id: st...; symbols: test_audio_in_video_follows_requested_fps, _create_video_processor, _num_video_embeds, test_video_budget_reaches_max_model_len, touching `test_audio_in_video_follows_requested_fps, _create_video_processor, _num_video_embeds`; `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +74/-5 (79 lines); hunks: -39,15 +39,17; -72,7 +74,7; symbols: get_data_parser, get_supported_mm_limits, get_video_size_with_most_features, get_num_frames_with_most_features, touching `get_data_parser, get_supported_mm_limits, get_video_size_with_most_features`; `vllm/model_executor/models/clef_omni.py` modified +10/-1 (11 lines); hunks: -15,6 +15,7; -58,6 +59,14 @@ def _cap_video(item: Any) -> Any:; symbols: _cap_video, ClefOmniProcessingInfo, get_video_size_with_most_features, ClefOmniMultiModalProcessor, touching `_cap_video, ClefOmniProcessingInfo, get_video_size_with_most_features`.
+- Code diff details:
+  - `tests/models/multimodal/processing/test_qwen3_omni.py` modified +98/-0 (98 lines); hunks: -138,3 +138,101 @@ def test_audio_in_video_follows_requested_fps(model_id: st...; symbols: test_audio_in_video_follows_requested_fps, _create_video_processor, _num_video_embeds, test_video_budget_reaches_max_model_len
+  - `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +74/-5 (79 lines); hunks: -39,15 +39,17; -72,7 +74,7; symbols: get_data_parser, get_supported_mm_limits, get_video_size_with_most_features, get_num_frames_with_most_features
+  - `vllm/model_executor/models/clef_omni.py` modified +10/-1 (11 lines); hunks: -15,6 +15,7; -58,6 +59,14 @@ def _cap_video(item: Any) -> Any:; symbols: _cap_video, ClefOmniProcessingInfo, get_video_size_with_most_features, ClefOmniMultiModalProcessor
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/processing/test_qwen3_omni.py
+@@ -138,3 +138,101 @@ def test_audio_in_video_follows_requested_fps(model_id: str) -> None:
++def _create_video_processor(
++    max_model_len: int,
++    mm_processor_kwargs: dict[str, Any] | None = None,
++    model_id: str = "Qwen/Qwen3-Omni-30B-A3B-Instruct",
++):
++    ctx = build_model_context(
+diff -- vllm/model_executor/models/qwen3_omni_moe_thinker.py
+@@ -39,15 +39,17 @@
++    Qwen3OmniMoeProcessorKwargs,
++from vllm.config.multimodal import MultiModalDummyOptions
+-from vllm.inputs import PromptType, TextPrompt
++from vllm.inputs import MultiModalDataDict, PromptType, TextPrompt
+@@ -72,7 +74,7 @@
+-from vllm.multimodal.parse import AudioProcessorItems, MultiModalDataItems
+diff -- vllm/model_executor/models/clef_omni.py
+@@ -15,6 +15,7 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/processing/test_qwen3_omni.py` modified +98/-0
+  - runtime: `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +74/-5; `vllm/model_executor/models/clef_omni.py` modified +10/-1
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_qwen3_omni.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #66097 - [Model] Use the upstream config for Qwen3-ASR
+
+- Link: https://github.com/vllm-project/vllm/pull/66097
+- Status/date: merged / 2026-11-06
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/qwen3_asr.py`, `vllm/model_executor/models/qwen3_asr_forced_aligner.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py`; associated commits `fae0ac86ad16`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +25/-487, 622 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/transformers_utils/configs/qwen3_asr.py` removed +0/-455 (455 lines); hunks: -1,455 +0,0; symbols: Qwen3ASRAudioEncoderConfig, to, __init__, Qwen3ASRTextConfig, touching `Qwen3ASRAudioEncoderConfig, to, __init__`; `vllm/model_executor/models/qwen3_asr.py` modified +6/-11 (17 lines); hunks: -28,6 +28,7; -88,10 +89,6; symbols: _get_feat_extract_output_lengths, Qwen3ASRProcessingInfo, get_hf_config, get_hf_processor, touching `_get_feat_extract_output_lengths, Qwen3ASRProcessingInfo, get_hf_config`; `vllm/model_executor/models/qwen3_asr_forced_aligner.py` modified +2/-3 (5 lines); hunks: -65,21 +65,20 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__, touching `__init__`; `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +2/-1 (3 lines); hunks: -364,7 +364,8 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `vllm/transformers_utils/configs/qwen3_asr.py` removed +0/-455 (455 lines); hunks: -1,455 +0,0; symbols: Qwen3ASRAudioEncoderConfig, to, __init__, Qwen3ASRTextConfig
+  - `vllm/model_executor/models/qwen3_asr.py` modified +6/-11 (17 lines); hunks: -28,6 +28,7; -88,10 +89,6; symbols: _get_feat_extract_output_lengths, Qwen3ASRProcessingInfo, get_hf_config, get_hf_processor
+  - `vllm/model_executor/models/qwen3_asr_forced_aligner.py` modified +2/-3 (5 lines); hunks: -65,21 +65,20 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
+  - `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +2/-1 (3 lines); hunks: -364,7 +364,8 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- vllm/transformers_utils/configs/qwen3_asr.py
+@@ -1,455 +0,0 @@
+-# SPDX-License-Identifier: Apache-2.0
+-# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
+-# ruff: noqa
+-# mypy: ignore-errors
+-# coding=utf-8
+-# Copyright 2026 The Qwen team, Alibaba Group and the HuggingFace Inc. team. All rights reserved.
+diff -- vllm/model_executor/models/qwen3_asr.py
+@@ -28,6 +28,7 @@
++from transformers import Qwen3ASRConfig
+@@ -88,10 +89,6 @@
+-from vllm.transformers_utils.configs.qwen3_asr import (
+-    Qwen3ASRConfig,
+-    Qwen3ASRThinkerConfig,
+-)
+diff -- vllm/model_executor/models/qwen3_asr_forced_aligner.py
+@@ -65,21 +65,20 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/transformers_utils/configs/qwen3_asr.py` removed +0/-455; `vllm/model_executor/models/qwen3_asr.py` modified +6/-11; `vllm/model_executor/models/qwen3_asr_forced_aligner.py` modified +2/-3; `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +2/-1
+- Risk and verification: Runtime changes concentrate in `vllm/transformers_utils/configs/qwen3_asr.py`, `vllm/model_executor/models/qwen3_asr.py`, `vllm/model_executor/models/qwen3_asr_forced_aligner.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #66190 - [Bugfix][Qwen2.5-Omni] Size the video encoder budget from the processor's video limits
+
+- Link: https://github.com/vllm-project/vllm/pull/66190
+- Status/date: merged / 2026-11-08
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_qwen2_5_omni.py`, `tests/models/multimodal/processing/test_qwen3_omni.py`, `vllm/model_executor/models/clef_omni.py`, `vllm/model_executor/models/qwen2_5_omni_thinker.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py`; associated commits `73d0083d2820`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +325/-87, 540 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_qwen2_5_omni.py` added +148/-0 (148 lines); hunks: -0,0 +1,148; symbols: _create_video_processor, _num_video_embeds, test_video_budget_reaches_max_model_len, test_fps_sampled_video_fits_video_budget, touching `_create_video_processor, _num_video_embeds, test_video_budget_reaches_max_model_len`; `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +92/-9 (101 lines); hunks: -40,12 +40,14; -79,6 +81,7; symbols: _parse_video_data, Qwen2_5OmniThinkerProcessingInfo, get_hf_config, get_target_channels, touching `_parse_video_data, Qwen2_5OmniThinkerProcessingInfo, get_hf_config`; `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +9/-75 (84 lines); hunks: -46,10 +46,9; -74,7 +73,7; symbols: __init__, Qwen3OmniMoeThinkerProcessingInfo, get_hf_config, get_data_parser, touching `__init__, Qwen3OmniMoeThinkerProcessingInfo, get_hf_config`; `tests/models/multimodal/processing/test_qwen3_omni.py` modified +62/-0 (62 lines); hunks: -227,6 +227,68 @@ def test_video_canvas_matches_processed_frame_budget(; symbols: test_video_canvas_matches_processed_frame_budget, test_dummy_video_follows_size_hint, test_image_budget_is_unchanged, touching `test_video_canvas_matches_processed_frame_budget, test_dummy_video_follows_size_hint, test_image_budget_is_unchanged`.
+- Code diff details:
+  - `tests/models/multimodal/processing/test_qwen2_5_omni.py` added +148/-0 (148 lines); hunks: -0,0 +1,148; symbols: _create_video_processor, _num_video_embeds, test_video_budget_reaches_max_model_len, test_fps_sampled_video_fits_video_budget
+  - `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +92/-9 (101 lines); hunks: -40,12 +40,14; -79,6 +81,7; symbols: _parse_video_data, Qwen2_5OmniThinkerProcessingInfo, get_hf_config, get_target_channels
+  - `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +9/-75 (84 lines); hunks: -46,10 +46,9; -74,7 +73,7; symbols: __init__, Qwen3OmniMoeThinkerProcessingInfo, get_hf_config, get_data_parser
+  - `tests/models/multimodal/processing/test_qwen3_omni.py` modified +62/-0 (62 lines); hunks: -227,6 +227,68 @@ def test_video_canvas_matches_processed_frame_budget(; symbols: test_video_canvas_matches_processed_frame_budget, test_dummy_video_follows_size_hint, test_image_budget_is_unchanged
+  - `vllm/model_executor/models/clef_omni.py` modified +14/-3 (17 lines); hunks: -29,16 +29,24; -66,6 +74,9 @@ def get_video_size_with_most_features(self) -> ImageSize:; symbols: capped_frame_size, cap_frame_pixels, get_video_size_with_most_features, get_video_frame_size
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/processing/test_qwen2_5_omni.py
+@@ -0,0 +1,148 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++from typing import Any
++import numpy as np
++import pytest
++from vllm.multimodal import MULTIMODAL_REGISTRY
+diff -- vllm/model_executor/models/qwen2_5_omni_thinker.py
+@@ -40,12 +40,14 @@
++    Qwen2_5OmniProcessorKwargs,
++from transformers.models.qwen2_vl.image_processing_qwen2_vl import smart_resize
+-from vllm.config.multimodal import MultiModalDummyOptions
++from vllm.config.multimodal import MultiModalDummyOptions, VideoDummyOptions
+@@ -79,6 +81,7 @@
++    ImageSize,
+diff -- vllm/model_executor/models/qwen3_omni_moe_thinker.py
+@@ -46,10 +46,9 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/processing/test_qwen2_5_omni.py` added +148/-0; `tests/models/multimodal/processing/test_qwen3_omni.py` modified +62/-0
+  - runtime: `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +92/-9; `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +9/-75; `vllm/model_executor/models/clef_omni.py` modified +14/-3
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_qwen2_5_omni.py`, `tests/models/multimodal/processing/test_qwen3_omni.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #66432 - [Bugfix][Multimodal] Fill the Qwen2-VL video budget up to the context length
+
+- Link: https://github.com/vllm-project/vllm/pull/66432
+- Status/date: merged / 2026-11-09
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/generation/test_qwen2_5_vl.py`, `tests/models/multimodal/processing/test_qwen2_vl.py`, `vllm/model_executor/models/qwen2_vl.py`; associated commits `821851eab038`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +251/-11, 324 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_qwen2_vl.py` modified +150/-0 (150 lines); hunks: -402,6 +402,156 @@ def test_get_image_size_with_most_features(; symbols: test_get_image_size_with_most_features, test_max_video_tokens_fills_context, _count_video_tokens, test_dummy_video_follows_size_hint, touching `test_get_image_size_with_most_features, test_max_video_tokens_fills_context, _count_video_tokens`; `vllm/model_executor/models/qwen2_vl.py` modified +65/-11 (76 lines); hunks: -89,6 +89,7; -1176,19 +1177,72 @@ def get_num_frames_with_most_features(; symbols: get_num_frames_with_most_features, get_max_video_tokens, get_video_size_and_frames_with_most_features, num_tokens, touching `get_num_frames_with_most_features, get_max_video_tokens, get_video_size_and_frames_with_most_features`; `tests/models/multimodal/generation/test_qwen2_5_vl.py` modified +35/-0 (35 lines); hunks: -1,6 +1,7; -183,6 +184,40 @@ def test_qwen2_5_vl_evs_batched_videos(; symbols: test_qwen2_5_vl_evs_batched_videos, test_qwen2_5_vl_video_fits_max_model_len, touching `test_qwen2_5_vl_evs_batched_videos, test_qwen2_5_vl_video_fits_max_model_len`.
+- Code diff details:
+  - `tests/models/multimodal/processing/test_qwen2_vl.py` modified +150/-0 (150 lines); hunks: -402,6 +402,156 @@ def test_get_image_size_with_most_features(; symbols: test_get_image_size_with_most_features, test_max_video_tokens_fills_context, _count_video_tokens, test_dummy_video_follows_size_hint
+  - `vllm/model_executor/models/qwen2_vl.py` modified +65/-11 (76 lines); hunks: -89,6 +89,7; -1176,19 +1177,72 @@ def get_num_frames_with_most_features(; symbols: get_num_frames_with_most_features, get_max_video_tokens, get_video_size_and_frames_with_most_features, num_tokens
+  - `tests/models/multimodal/generation/test_qwen2_5_vl.py` modified +35/-0 (35 lines); hunks: -1,6 +1,7; -183,6 +184,40 @@ def test_qwen2_5_vl_evs_batched_videos(; symbols: test_qwen2_5_vl_evs_batched_videos, test_qwen2_5_vl_video_fits_max_model_len
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/processing/test_qwen2_vl.py
+@@ -402,6 +402,156 @@ def test_get_image_size_with_most_features(
++@pytest.mark.parametrize(
++    ("model_id", "max_model_len", "mm_processor_kwargs"),
++    [
++        ("Qwen/Qwen2-VL-2B-Instruct", 20000, None),
++        ("Qwen/Qwen2.5-VL-3B-Instruct", 20000, None),
++        ("Qwen/Qwen2.5-VL-3B-Instruct", 20000, {"max_pixels": 4096 * 28 * 28}),
+diff -- vllm/model_executor/models/qwen2_vl.py
+@@ -89,6 +89,7 @@
++from vllm.utils.math_utils import cdiv
+@@ -1176,19 +1177,72 @@ def get_num_frames_with_most_features(
+-    def get_max_video_tokens(
++    def get_video_size_and_frames_with_most_features(
+-    ) -> int:
++    ) -> tuple[ImageSize, int]:
+diff -- tests/models/multimodal/generation/test_qwen2_5_vl.py
+@@ -1,6 +1,7 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/processing/test_qwen2_vl.py` modified +150/-0; `tests/models/multimodal/generation/test_qwen2_5_vl.py` modified +35/-0
+  - runtime: `vllm/model_executor/models/qwen2_vl.py` modified +65/-11
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_qwen2_vl.py`, `tests/models/multimodal/generation/test_qwen2_5_vl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #66690 - [MM] Support mm_device_do_normalize for Qwen2.5-Omni
+
+- Link: https://github.com/vllm-project/vllm/pull/66690
+- Status/date: merged / 2026-11-10
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_qwen2_5_omni.py`, `vllm/model_executor/models/qwen2_5_omni_thinker.py`; associated commits `7abe7247209d`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +64/-4, 130 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_qwen2_5_omni.py` modified +50/-0 (50 lines); hunks: -4,8 +4,12; -146,3 +150,49 @@ def test_image_budget_is_unchanged() -> None:; symbols: test_image_budget_is_unchanged, test_mm_device_do_normalize, run, touching `test_image_budget_is_unchanged, test_mm_device_do_normalize, run`; `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +6/-4 (10 lines); hunks: -51,6 +51,7; -1142,7 +1143,7 @@ def _process_image_input(; symbols: _process_image_input, _process_video_input, Qwen2_5OmniThinkerForConditionalGeneration, __init__, touching `_process_image_input, _process_video_input, Qwen2_5OmniThinkerForConditionalGeneration`.
+- Code diff details:
+  - `tests/models/multimodal/processing/test_qwen2_5_omni.py` modified +50/-0 (50 lines); hunks: -4,8 +4,12; -146,3 +150,49 @@ def test_image_budget_is_unchanged() -> None:; symbols: test_image_budget_is_unchanged, test_mm_device_do_normalize, run
+  - `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +6/-4 (10 lines); hunks: -51,6 +51,7; -1142,7 +1143,7 @@ def _process_image_input(; symbols: _process_image_input, _process_video_input, Qwen2_5OmniThinkerForConditionalGeneration, __init__
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/processing/test_qwen2_5_omni.py
+@@ -4,8 +4,12 @@
++import torch
++from PIL import Image
++from vllm.model_executor.layers.fusion.mm_input_norm import build_mm_input_norm
++from vllm.platforms import current_platform
+@@ -146,3 +150,49 @@ def test_image_budget_is_unchanged() -> None:
++@pytest.mark.usefixtures("default_vllm_config")
+diff -- vllm/model_executor/models/qwen2_5_omni_thinker.py
+@@ -51,6 +51,7 @@
++from vllm.model_executor.layers.fusion.mm_input_norm import build_mm_input_norm
+@@ -1142,7 +1143,7 @@ def _process_image_input(
+-            pixel_values = image_input["pixel_values"].type(self.visual.dtype)
++            pixel_values = image_input["pixel_values"]
+@@ -1161,9 +1162,7 @@ def _process_video_input(
+-            pixel_values_videos = video_input["pixel_values_videos"].type(
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/processing/test_qwen2_5_omni.py` modified +50/-0
+  - runtime: `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +6/-4
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_qwen2_5_omni.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #66201 - [Bugfix][Model] MiMo-V2 omni: label video grids with the sampled frames' media time
+
+- Link: https://github.com/vllm-project/vllm/pull/66201
+- Status/date: merged / 2026-11-10
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_mimo_v2_omni.py`, `vllm/model_executor/models/mimo_v2_omni.py`; associated commits `9f3644bbdc94`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +148/-5, 203 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_mimo_v2_omni.py` added +112/-0 (112 lines); hunks: -0,0 +1,112; symbols: processor, _metadata, _process, test_labels_use_frame_media_time, touching `processor, _metadata, _process`; `vllm/model_executor/models/mimo_v2_omni.py` modified +36/-5 (41 lines); hunks: -32,7 +32,11; -678,13 +682,37 @@ def load_weights(self, weights: Iterable[tuple[str, torch....; symbols: load_weights, _video_timestamps, MiMoV2OmniMultiModalDataParser, _get_video_with_metadata, touching `load_weights, _video_timestamps, MiMoV2OmniMultiModalDataParser`.
+- Code diff details:
+  - `tests/models/multimodal/processing/test_mimo_v2_omni.py` added +112/-0 (112 lines); hunks: -0,0 +1,112; symbols: processor, _metadata, _process, test_labels_use_frame_media_time
+  - `vllm/model_executor/models/mimo_v2_omni.py` modified +36/-5 (41 lines); hunks: -32,7 +32,11; -678,13 +682,37 @@ def load_weights(self, weights: Iterable[tuple[str, torch....; symbols: load_weights, _video_timestamps, MiMoV2OmniMultiModalDataParser, _get_video_with_metadata
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/processing/test_mimo_v2_omni.py
+@@ -0,0 +1,112 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""MiMo-V2 omni video timestamps must follow the sampled frames' media time.
++Uses the public `XiaomiMiMo/MiMo-V2.5` config and tokenizer (no weights).
++"""
++import numpy as np
+diff -- vllm/model_executor/models/mimo_v2_omni.py
+@@ -32,7 +32,11 @@
+-from vllm.multimodal.inputs import MultiModalFieldConfig, MultiModalKwargsItems
++from vllm.multimodal.inputs import (
++    MultiModalFieldConfig,
++    MultiModalKwargsItems,
++    VideoItem,
++)
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/processing/test_mimo_v2_omni.py` added +112/-0
+  - runtime: `vllm/model_executor/models/mimo_v2_omni.py` modified +36/-5
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_mimo_v2_omni.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #67426 - [MM] Support mm_device_do_normalize for Qwen3-Omni
+
+- Link: https://github.com/vllm-project/vllm/pull/67426
+- Status/date: merged / 2026-11-14
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/qwen3_omni_moe_thinker.py`; associated commits `0e73a584534e`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +22/-1, 86 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +9/-1 (10 lines); hunks: -55,6 +55,10; -767,6 +771,7 @@ def __init__(; symbols: __init__, forward, Qwen3OmniMoeThinkerForConditionalGeneration, touching `__init__, forward, Qwen3OmniMoeThinkerForConditionalGeneration`.
+- Code diff details:
+  - `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +9/-1 (10 lines); hunks: -55,6 +55,10; -767,6 +771,7 @@ def __init__(; symbols: __init__, forward, Qwen3OmniMoeThinkerForConditionalGeneration
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_omni_moe_thinker.py
+@@ -55,6 +55,10 @@
++from vllm.model_executor.layers.fusion.mm_input_norm import (
++    IdentityInputNorm,
++    build_mm_input_norm,
++)
+@@ -767,6 +771,7 @@ def __init__(
++        input_norm: nn.Module | None = None,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +9/-1
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/qwen3_omni_moe_thinker.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #65829 - [Model] Add LFM3-Omni
+
+- Link: https://github.com/vllm-project/vllm/pull/65829
+- Status/date: merged / 2026-11-16
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_lfm3_omni.py`, `vllm/model_executor/models/lfm3_omni.py`, `vllm/transformers_utils/configs/lfm3_omni.py`, `vllm/transformers_utils/processors/lfm3_omni.py`; associated commits `f418f616efd1`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 11 files, +685/-1, 753 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/lfm3_omni.py` added +460/-0 (460 lines); hunks: -0,0 +1,460; symbols: Lfm3OmniProcessingInfo, get_hf_config, get_hf_processor, get_data_parser, touching `Lfm3OmniProcessingInfo, get_hf_config, get_hf_processor`; `tests/models/multimodal/processing/test_lfm3_omni.py` added +133/-0 (133 lines); hunks: -0,0 +1,133; symbols: test_config_layouts, soundtrack_data, test_soundtrack_without_placeholder, run, touching `test_config_layouts, soundtrack_data, test_soundtrack_without_placeholder`; `vllm/transformers_utils/processors/lfm3_omni.py` added +44/-0 (44 lines); hunks: -0,0 +1,44; symbols: Lfm3OmniProcessor, __init__, from_pretrained, replace_audio_token, touching `Lfm3OmniProcessor, __init__, from_pretrained`; `vllm/transformers_utils/configs/lfm3_omni.py` added +32/-0 (32 lines); hunks: -0,0 +1,32; symbols: Lfm3OmniConfig, __init__, touching `Lfm3OmniConfig, __init__`.
+- Code diff details:
+  - `vllm/model_executor/models/lfm3_omni.py` added +460/-0 (460 lines); hunks: -0,0 +1,460; symbols: Lfm3OmniProcessingInfo, get_hf_config, get_hf_processor, get_data_parser
+  - `tests/models/multimodal/processing/test_lfm3_omni.py` added +133/-0 (133 lines); hunks: -0,0 +1,133; symbols: test_config_layouts, soundtrack_data, test_soundtrack_without_placeholder, run
+  - `vllm/transformers_utils/processors/lfm3_omni.py` added +44/-0 (44 lines); hunks: -0,0 +1,44; symbols: Lfm3OmniProcessor, __init__, from_pretrained, replace_audio_token
+  - `vllm/transformers_utils/configs/lfm3_omni.py` added +32/-0 (32 lines); hunks: -0,0 +1,32; symbols: Lfm3OmniConfig, __init__
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/lfm3_omni.py
+@@ -0,0 +1,460 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""Inference-only LFM3-Omni model: images, videos and speech in, text out.
++Prompts follow the Transformers processor: every image, video and clip is wrapped
++in one span pair, a video is a series of timestamped frame groups, and with
++`use_audio_in_video` each video takes the first clip after it as its soundtrack,
+diff -- tests/models/multimodal/processing/test_lfm3_omni.py
+@@ -0,0 +1,133 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++import numpy as np
++import pytest
++from vllm.multimodal import MULTIMODAL_REGISTRY
++from vllm.multimodal.cache import LruKeyReplicatedSenderCache
+diff -- vllm/transformers_utils/processors/lfm3_omni.py
+@@ -0,0 +1,44 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/lfm3_omni.py` added +460/-0; `vllm/transformers_utils/processors/lfm3_omni.py` added +44/-0; `vllm/transformers_utils/configs/lfm3_omni.py` added +32/-0
+  - tests: `tests/models/multimodal/processing/test_lfm3_omni.py` added +133/-0
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_lfm3_omni.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #68099 - [Bugfix][Multimodal] Skip the Omni audio-in-video host read without audio and video
+
+- Link: https://github.com/vllm-project/vllm/pull/68099
+- Status/date: merged / 2026-11-17
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/model_executor/test_qwen3_omni.py`, `tests/models/multimodal/processing/test_qwen2_5_omni_embed.py`, `vllm/model_executor/models/lfm3_omni.py`, `vllm/model_executor/models/qwen2_5_omni_thinker.py`, `vllm/model_executor/models/qwen3_asr.py` and 6 files; associated commits `7a1d2818b63e`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +166/-95, 449 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +58/-73 (131 lines); hunks: -113,6 +113,7; -157,6 +158,14; symbols: _get_feat_extract_output_lengths, __init__, compute_attn_mask_seqlen, dtype, touching `_get_feat_extract_output_lengths, __init__, compute_attn_mask_seqlen`; `tests/model_executor/test_qwen3_omni.py` modified +45/-0 (45 lines); hunks: -10,9 +10,14; -412,5 +417,45 @@ def fake_replace(config, **changes):; symbols: fake_replace, test_qwen3_omni_audio_encoder_has_no_gpu_sync, touching `fake_replace, test_qwen3_omni_audio_encoder_has_no_gpu_sync`; `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +29/-9 (38 lines); hunks: -155,6 +155,17 @@ def unpad_and_flat_audio_features(; -1129,24 +1140,26 @@ def _process_audio_input(; symbols: unpad_and_flat_audio_features, may_interleave_audio_video, check_interleaved_audio_video, _process_audio_input, touching `unpad_and_flat_audio_features, may_interleave_audio_video, check_interleaved_audio_video`; `tests/models/multimodal/processing/test_qwen2_5_omni_embed.py` modified +22/-0 (22 lines); hunks: -16,6 +16,7; -63,6 +64,27 @@ def _mm_embed(shape: tuple[int, ...], value: float, modality:...; symbols: _mm_embed, test_may_interleave_audio_video, touching `_mm_embed, test_may_interleave_audio_video`.
+- Code diff details:
+  - `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +58/-73 (131 lines); hunks: -113,6 +113,7; -157,6 +158,14; symbols: _get_feat_extract_output_lengths, __init__, compute_attn_mask_seqlen, dtype
+  - `tests/model_executor/test_qwen3_omni.py` modified +45/-0 (45 lines); hunks: -10,9 +10,14; -412,5 +417,45 @@ def fake_replace(config, **changes):; symbols: fake_replace, test_qwen3_omni_audio_encoder_has_no_gpu_sync
+  - `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +29/-9 (38 lines); hunks: -155,6 +155,17 @@ def unpad_and_flat_audio_features(; -1129,24 +1140,26 @@ def _process_audio_input(; symbols: unpad_and_flat_audio_features, may_interleave_audio_video, check_interleaved_audio_video, _process_audio_input
+  - `tests/models/multimodal/processing/test_qwen2_5_omni_embed.py` modified +22/-0 (22 lines); hunks: -16,6 +16,7; -63,6 +64,27 @@ def _mm_embed(shape: tuple[int, ...], value: float, modality:...; symbols: _mm_embed, test_may_interleave_audio_video
+  - `vllm/model_executor/models/qwen3_asr.py` modified +3/-11 (14 lines); hunks: -90,8 +90,6; -511,22 +509,16 @@ def _process_audio_input(; symbols: _process_audio_input, embed_multimodal
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_omni_moe_thinker.py
+@@ -113,6 +113,7 @@
++    may_interleave_audio_video,
+@@ -157,6 +158,14 @@
++# Encoder attention backends that take `max_seqlen` as a kernel launch bound.
++_MAX_SEQLEN_BACKENDS = {
++    AttentionBackendEnum.FLASH_ATTN,
++    AttentionBackendEnum.ROCM_AITER_FA,
+diff -- tests/model_executor/test_qwen3_omni.py
+@@ -10,9 +10,14 @@
++from transformers.models.qwen3_omni_moe.configuration_qwen3_omni_moe import (
++    Qwen3OmniMoeAudioEncoderConfig,
++)
++from vllm.platforms import current_platform
++from vllm.utils.torch_utils import set_default_torch_dtype
+@@ -412,5 +417,45 @@ def fake_replace(config, **changes):
+diff -- vllm/model_executor/models/qwen2_5_omni_thinker.py
+@@ -155,6 +155,17 @@ def unpad_and_flat_audio_features(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +58/-73; `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +29/-9; `vllm/model_executor/models/qwen3_asr.py` modified +3/-11; `vllm/model_executor/models/lfm3_omni.py` modified +9/-2
+  - tests: `tests/model_executor/test_qwen3_omni.py` modified +45/-0; `tests/models/multimodal/processing/test_qwen2_5_omni_embed.py` modified +22/-0
+- Risk and verification: The selected diff files include tests in `tests/model_executor/test_qwen3_omni.py`, `tests/models/multimodal/processing/test_qwen2_5_omni_embed.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #66067 - [Refactor][Multimodal] Share encoder CUDA graph code: Qwen2-VL-style mixin + default budget range
+
+- Link: https://github.com/vllm-project/vllm/pull/66067
+- Status/date: merged / 2026-11-18
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/qwen2_5_vl.py`, `vllm/model_executor/models/qwen2_vl.py`, `vllm/model_executor/models/qwen3_vl.py`; associated commits `bd3e00f0600c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 16 files, +326/-1039, 1662 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen3_vl.py` modified +3/-242 (245 lines); hunks: -24,7 +24,7; -120,15 +120,14; symbols: __init__, Qwen3VLForConditionalGeneration, get_encoder_cudagraph_config, get_input_modality, touching `__init__, Qwen3VLForConditionalGeneration, get_encoder_cudagraph_config`; `vllm/model_executor/models/qwen2_vl.py` modified +3/-206 (209 lines); hunks: -26,7 +26,7; -93,11 +93,10; symbols: Qwen2VLForConditionalGeneration, get_max_frames_per_video, get_encoder_cudagraph_budget_range, _get_pixel_values_by_modality, touching `Qwen2VLForConditionalGeneration, get_max_frames_per_video, get_encoder_cudagraph_budget_range`; `vllm/model_executor/models/qwen2_5_vl.py` modified +2/-162 (164 lines); hunks: -95,14 +95,13; -1262,7 +1261,7 @@ def get_replacement_qwen2vl(item_idx: int, modality: str):; symbols: get_replacement_qwen2vl, Qwen2_5_VLForConditionalGeneration, get_encoder_cudagraph_config, get_input_modality, touching `get_replacement_qwen2vl, Qwen2_5_VLForConditionalGeneration, get_encoder_cudagraph_config`.
+- Code diff details:
+  - `vllm/model_executor/models/qwen3_vl.py` modified +3/-242 (245 lines); hunks: -24,7 +24,7; -120,15 +120,14; symbols: __init__, Qwen3VLForConditionalGeneration, get_encoder_cudagraph_config, get_input_modality
+  - `vllm/model_executor/models/qwen2_vl.py` modified +3/-206 (209 lines); hunks: -26,7 +26,7; -93,11 +93,10; symbols: Qwen2VLForConditionalGeneration, get_max_frames_per_video, get_encoder_cudagraph_budget_range, _get_pixel_values_by_modality
+  - `vllm/model_executor/models/qwen2_5_vl.py` modified +2/-162 (164 lines); hunks: -95,14 +95,13; -1262,7 +1261,7 @@ def get_replacement_qwen2vl(item_idx: int, modality: str):; symbols: get_replacement_qwen2vl, Qwen2_5_VLForConditionalGeneration, get_encoder_cudagraph_config, get_input_modality
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_vl.py
+@@ -24,7 +24,7 @@
+-from collections.abc import Callable, Hashable, Iterable, Iterator, Mapping, Sequence
++from collections.abc import Callable, Iterable, Iterator, Mapping, Sequence
+@@ -120,15 +120,14 @@
+-from vllm.v1.worker.encoder_cudagraph_defs import EncoderCudaGraphReplayBuffers
++from .encoder_cudagraph_utils import Qwen2VLEncoderCudaGraphMixin
+-    SupportsEncoderCudaGraph,
+diff -- vllm/model_executor/models/qwen2_vl.py
+@@ -26,7 +26,7 @@
+-from collections.abc import Callable, Hashable, Iterable, Iterator, Mapping, Sequence
++from collections.abc import Callable, Iterable, Iterator, Mapping, Sequence
+@@ -93,11 +93,10 @@
+-from vllm.v1.worker.encoder_cudagraph_defs import EncoderCudaGraphReplayBuffers
++from .encoder_cudagraph_utils import Qwen2VLEncoderCudaGraphMixin
+-    SupportsEncoderCudaGraph,
+diff -- vllm/model_executor/models/qwen2_5_vl.py
+@@ -95,14 +95,13 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/qwen3_vl.py` modified +3/-242; `vllm/model_executor/models/qwen2_vl.py` modified +3/-206; `vllm/model_executor/models/qwen2_5_vl.py` modified +2/-162
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/qwen3_vl.py`, `vllm/model_executor/models/qwen2_vl.py`, `vllm/model_executor/models/qwen2_5_vl.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #68200 - [Multimodal] Pass placement with Omni embeddings to drop the audio-in-video host read
+
+- Link: https://github.com/vllm-project/vllm/pull/68200
+- Status/date: merged / 2026-11-19
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/model_executor/test_qwen3_omni.py`, `tests/models/multimodal/processing/test_qwen2_5_omni_embed.py`, `vllm/model_executor/models/lfm3_omni.py`, `vllm/model_executor/models/qwen2_5_omni_thinker.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py`; associated commits `6dd7ce86b613`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 9 files, +248/-39, 460 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_qwen2_5_omni_embed.py` modified +58/-1 (59 lines); hunks: -16,10 +16,14; -85,6 +89,59 @@ def test_may_interleave_audio_video(modalities, expected):; symbols: test_may_interleave_audio_video, _placed_omni_embeds, test_modality_masks_from_placement_skip_input_ids, test_modality_masks_without_placement_read_input_ids, touching `test_may_interleave_audio_video, _placed_omni_embeds, test_modality_masks_from_placement_skip_input_ids`; `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +38/-7 (45 lines); hunks: -102,6 +102,7; -166,6 +167,34 @@ def may_interleave_audio_video(multimodal_embeddings: Seque...; symbols: may_interleave_audio_video, get_omni_modality_masks, check_interleaved_audio_video, embed_input_ids, touching `may_interleave_audio_video, get_omni_modality_masks, check_interleaved_audio_video`; `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +23/-13 (36 lines); hunks: -91,7 +91,6; -113,6 +112,7; symbols: forward, embed_input_ids, touching `forward, embed_input_ids`; `vllm/model_executor/models/lfm3_omni.py` modified +12/-7 (19 lines); hunks: -33,7 +33,6; -50,6 +49,7; symbols: embed_input_ids, touching `embed_input_ids`.
+- Code diff details:
+  - `tests/models/multimodal/processing/test_qwen2_5_omni_embed.py` modified +58/-1 (59 lines); hunks: -16,10 +16,14; -85,6 +89,59 @@ def test_may_interleave_audio_video(modalities, expected):; symbols: test_may_interleave_audio_video, _placed_omni_embeds, test_modality_masks_from_placement_skip_input_ids, test_modality_masks_without_placement_read_input_ids
+  - `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +38/-7 (45 lines); hunks: -102,6 +102,7; -166,6 +167,34 @@ def may_interleave_audio_video(multimodal_embeddings: Seque...; symbols: may_interleave_audio_video, get_omni_modality_masks, check_interleaved_audio_video, embed_input_ids
+  - `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +23/-13 (36 lines); hunks: -91,7 +91,6; -113,6 +112,7; symbols: forward, embed_input_ids
+  - `vllm/model_executor/models/lfm3_omni.py` modified +12/-7 (19 lines); hunks: -33,7 +33,6; -50,6 +49,7; symbols: embed_input_ids
+  - `tests/model_executor/test_qwen3_omni.py` modified +1/-1 (2 lines); hunks: -440,7 +440,7 @@ def test_qwen3_omni_audio_encoder_has_no_gpu_sync(; symbols: test_qwen3_omni_audio_encoder_has_no_gpu_sync
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/processing/test_qwen2_5_omni_embed.py
+@@ -16,10 +16,14 @@
++    get_omni_modality_masks,
+-from vllm.multimodal.utils import set_mm_embedding_modality
++from vllm.multimodal.utils import (
++    copy_mm_embedding_modality,
++    set_mm_embedding_modality,
++)
+diff -- vllm/model_executor/models/qwen2_5_omni_thinker.py
+@@ -102,6 +102,7 @@
++from vllm.multimodal.utils import get_mm_embedding_modality_masks
+@@ -166,6 +167,34 @@ def may_interleave_audio_video(multimodal_embeddings: Sequence[torch.Tensor]) ->
++def get_omni_modality_masks(
++    input_ids: torch.Tensor,
++    multimodal_embeddings: Sequence[torch.Tensor],
++    is_multimodal: torch.Tensor,
+diff -- vllm/model_executor/models/qwen3_omni_moe_thinker.py
+@@ -91,7 +91,6 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/processing/test_qwen2_5_omni_embed.py` modified +58/-1; `tests/model_executor/test_qwen3_omni.py` modified +1/-1
+  - runtime: `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +38/-7; `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +23/-13; `vllm/model_executor/models/lfm3_omni.py` modified +12/-7
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_qwen2_5_omni_embed.py`, `tests/model_executor/test_qwen3_omni.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #68270 - [Bugfix][Multimodal] Fix Qwen3-VL M-RoPE input positions after a pruned video
+
+- Link: https://github.com/vllm-project/vllm/pull/68270
+- Status/date: merged / 2026-11-20
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/model_executor/test_qwen3_vl_mrope.py`, `tests/models/multimodal/generation/test_qwen3_vl.py`, `vllm/model_executor/models/qwen3_vl.py`; associated commits `56adf393d564`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +378/-57, 483 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/model_executor/test_qwen3_vl_mrope.py` modified +211/-0 (211 lines); hunks: -14,6 +14,7; -235,3 +236,213 @@ def test_match_qwen3vl_mrope_evs_on(; symbols: test_match_qwen3vl_mrope_evs_on, _build_prompt, add_text, add_grid, touching `test_match_qwen3vl_mrope_evs_on, _build_prompt, add_text`; `tests/models/multimodal/generation/test_qwen3_vl.py` added +124/-0 (124 lines); hunks: -0,0 +1,124; symbols: qwen3_vl_chat_template, max_logprob_gap, test_qwen3_vl_pruned_video_prefix_cache_hit, touching `qwen3_vl_chat_template, max_logprob_gap, test_qwen3_vl_pruned_video_prefix_cache_hit`; `vllm/model_executor/models/qwen3_vl.py` modified +43/-57 (100 lines); hunks: -2242,14 +2242,17 @@ def _postprocess_video_embeds_evs(; -2264,13 +2267,16 @@ def _postprocess_video_embeds_evs(; symbols: _postprocess_video_embeds_evs, _get_mrope_input_positions, touching `_postprocess_video_embeds_evs, _get_mrope_input_positions`.
+- Code diff details:
+  - `tests/model_executor/test_qwen3_vl_mrope.py` modified +211/-0 (211 lines); hunks: -14,6 +14,7; -235,3 +236,213 @@ def test_match_qwen3vl_mrope_evs_on(; symbols: test_match_qwen3vl_mrope_evs_on, _build_prompt, add_text, add_grid
+  - `tests/models/multimodal/generation/test_qwen3_vl.py` added +124/-0 (124 lines); hunks: -0,0 +1,124; symbols: qwen3_vl_chat_template, max_logprob_gap, test_qwen3_vl_pruned_video_prefix_cache_hit
+  - `vllm/model_executor/models/qwen3_vl.py` modified +43/-57 (100 lines); hunks: -2242,14 +2242,17 @@ def _postprocess_video_embeds_evs(; -2264,13 +2267,16 @@ def _postprocess_video_embeds_evs(; symbols: _postprocess_video_embeds_evs, _get_mrope_input_positions
+- Key code excerpts:
+
+```diff
+diff -- tests/model_executor/test_qwen3_vl_mrope.py
+@@ -14,6 +14,7 @@
++from vllm.multimodal.video_prune import evs, vidcom2
+@@ -235,3 +236,213 @@ def test_match_qwen3vl_mrope_evs_on(
++TEXT_TOKEN_ID = 1
++def _build_prompt(
++    layout: list[str],
++    video_grid_thw: tuple[int, int, int],
+diff -- tests/models/multimodal/generation/test_qwen3_vl.py
+@@ -0,0 +1,124 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++import math
++import pytest
++from vllm import SamplingParams
++from vllm.outputs import CompletionOutput
+diff -- vllm/model_executor/models/qwen3_vl.py
+@@ -2242,14 +2242,17 @@ def _postprocess_video_embeds_evs(
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/model_executor/test_qwen3_vl_mrope.py` modified +211/-0; `tests/models/multimodal/generation/test_qwen3_vl.py` added +124/-0
+  - runtime: `vllm/model_executor/models/qwen3_vl.py` modified +43/-57
+- Risk and verification: The selected diff files include tests in `tests/model_executor/test_qwen3_vl_mrope.py`, `tests/models/multimodal/generation/test_qwen3_vl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #68832 - [Bugfix][Multimodal] Qwen3-VL: accept integer per-video fps lists
+
+- Link: https://github.com/vllm-project/vllm/pull/68832
+- Status/date: merged / 2026-11-20
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_qwen3_vl.py`, `vllm/model_executor/models/qwen3_vl.py`; associated commits `6fe28b1edc66`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +5/-6, 39 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen3_vl.py` modified +1/-5 (6 lines); hunks: -1452,7 +1452,7 @@ def _apply_hf_processor_main(; -1576,10 +1576,6 @@ def get_video_replacement_qwen3vl(item_idx: int):; symbols: _apply_hf_processor_main, get_video_replacement_qwen3vl, touching `_apply_hf_processor_main, get_video_replacement_qwen3vl`; `tests/models/multimodal/processing/test_qwen3_vl.py` modified +4/-1 (5 lines); hunks: -345,6 +345,7 @@ def test_processor_kwargs_videos_kwargs_does_not_leak_into_i...; -460,7 +461,9 @@ def process(values: list[float | int]) -> None:; symbols: test_processor_kwargs_videos_kwargs_does_not_leak_into_image_budget, process, test_processor_profiles_fewer_videos_than_configured_options, touching `test_processor_kwargs_videos_kwargs_does_not_leak_into_image_budget, process, test_processor_profiles_fewer_videos_than_configured_options`.
+- Code diff details:
+  - `vllm/model_executor/models/qwen3_vl.py` modified +1/-5 (6 lines); hunks: -1452,7 +1452,7 @@ def _apply_hf_processor_main(; -1576,10 +1576,6 @@ def get_video_replacement_qwen3vl(item_idx: int):; symbols: _apply_hf_processor_main, get_video_replacement_qwen3vl
+  - `tests/models/multimodal/processing/test_qwen3_vl.py` modified +4/-1 (5 lines); hunks: -345,6 +345,7 @@ def test_processor_kwargs_videos_kwargs_does_not_leak_into_i...; -460,7 +461,9 @@ def process(values: list[float | int]) -> None:; symbols: test_processor_kwargs_videos_kwargs_does_not_leak_into_image_budget, process, test_processor_profiles_fewer_videos_than_configured_options
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_vl.py
+@@ -1452,7 +1452,7 @@ def _apply_hf_processor_main(
+-                if is_list_of(sampled_fps, float):
++                if is_list_of(sampled_fps, (int, float)):
+@@ -1576,10 +1576,6 @@ def get_video_replacement_qwen3vl(item_idx: int):
+-            sampled_fps = hf_processor_mm_kwargs.get("fps")
+-            if is_list_of(sampled_fps, float):
+-                sampled_fps = sampled_fps[item_idx]
+diff -- tests/models/multimodal/processing/test_qwen3_vl.py
+@@ -345,6 +345,7 @@ def test_processor_kwargs_videos_kwargs_does_not_leak_into_image_budget(
++        ({"fps": [2, 4]}, [{"fps": 2}, {"fps": 4}]),
+@@ -460,7 +461,9 @@ def process(values: list[float | int]) -> None:
+-@pytest.mark.parametrize("kwargs", [{"fps": [2.0, 4.0]}, {"num_frames": [8, 16]}])
++@pytest.mark.parametrize(
++    "kwargs", [{"fps": [2.0, 4.0]}, {"fps": [2, 4]}, {"num_frames": [8, 16]}]
++)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/qwen3_vl.py` modified +1/-5
+  - tests: `tests/models/multimodal/processing/test_qwen3_vl.py` modified +4/-1
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_qwen3_vl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #60648 - [feat] Add Omni support to the Transformers backend
+
+- Link: https://github.com/vllm-project/vllm/pull/60648
+- Status/date: merged / 2026-11-20
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/generation/test_transformers_omni.py`, `tests/models/multimodal/processing/test_transformers_omni.py`, `vllm/model_executor/models/qwen2_5_omni_thinker.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py`; associated commits `8f8f6c8fc85d`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 20 files, +861/-207, 1612 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_transformers_omni.py` added +191/-0 (191 lines); hunks: -0,0 +1,191; symbols: _audio, _image, _video, _mm_data, touching `_audio, _image, _video`; `tests/models/multimodal/generation/test_transformers_omni.py` added +132/-0 (132 lines); hunks: -0,0 +1,132; symbols: use_spawn_for_omni_models, test_transformers_omni_generation, touching `use_spawn_for_omni_models, test_transformers_omni_generation`; `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +2/-7 (9 lines); hunks: -34,7 +34,6; -1164,7 +1163,7 @@ class Qwen3OmniMoeThinkerProcessingInfo(Qwen2_5OmniThinker...; symbols: Qwen3OmniMoeThinkerProcessingInfo, get_hf_config, get_hf_processor, get_placeholder_str, touching `Qwen3OmniMoeThinkerProcessingInfo, get_hf_config, get_hf_processor`; `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +2/-5 (7 lines); hunks: -34,7 +34,6; -461,7 +460,7 @@ class Qwen2_5OmniThinkerProcessingInfo(; symbols: Qwen2_5OmniThinkerProcessingInfo, get_hf_config, get_hf_processor, get_placeholder_str, touching `Qwen2_5OmniThinkerProcessingInfo, get_hf_config, get_hf_processor`.
+- Code diff details:
+  - `tests/models/multimodal/processing/test_transformers_omni.py` added +191/-0 (191 lines); hunks: -0,0 +1,191; symbols: _audio, _image, _video, _mm_data
+  - `tests/models/multimodal/generation/test_transformers_omni.py` added +132/-0 (132 lines); hunks: -0,0 +1,132; symbols: use_spawn_for_omni_models, test_transformers_omni_generation
+  - `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +2/-7 (9 lines); hunks: -34,7 +34,6; -1164,7 +1163,7 @@ class Qwen3OmniMoeThinkerProcessingInfo(Qwen2_5OmniThinker...; symbols: Qwen3OmniMoeThinkerProcessingInfo, get_hf_config, get_hf_processor, get_placeholder_str
+  - `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +2/-5 (7 lines); hunks: -34,7 +34,6; -461,7 +460,7 @@ class Qwen2_5OmniThinkerProcessingInfo(; symbols: Qwen2_5OmniThinkerProcessingInfo, get_hf_config, get_hf_processor, get_placeholder_str
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/processing/test_transformers_omni.py
+@@ -0,0 +1,191 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++import numpy as np
++import pytest
++import torch
++import transformers
+diff -- tests/models/multimodal/generation/test_transformers_omni.py
+@@ -0,0 +1,132 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++from typing import Any
++import pytest
++import transformers
++from packaging.version import Version
+diff -- vllm/model_executor/models/qwen3_omni_moe_thinker.py
+@@ -34,7 +34,6 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/processing/test_transformers_omni.py` added +191/-0; `tests/models/multimodal/generation/test_transformers_omni.py` added +132/-0
+  - runtime: `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +2/-7; `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +2/-5
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_transformers_omni.py`, `tests/models/multimodal/generation/test_transformers_omni.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #68831 - [Perf][Multimodal] Encoder CUDA graphs for the Qwen3-Omni / Qwen3-ASR audio tower
+
+- Link: https://github.com/vllm-project/vllm/pull/68831
+- Status/date: merged / 2026-11-21
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/qwen3_asr.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py`; associated commits `f8b29fab4148`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +518/-10, 627 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +272/-10 (282 lines); hunks: -22,7 +22,8; -90,12 +91,20; symbols: _get_feat_extract_output_lengths, __init__, forward, embed_audio_features, touching `_get_feat_extract_output_lengths, __init__, forward`; `vllm/model_executor/models/qwen3_asr.py` modified +2/-0 (2 lines); hunks: -56,6 +56,7; -393,6 +394,7 @@ class Qwen3ASRForConditionalGeneration(; symbols: Qwen3ASRForConditionalGeneration, touching `Qwen3ASRForConditionalGeneration`.
+- Code diff details:
+  - `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +272/-10 (282 lines); hunks: -22,7 +22,8; -90,12 +91,20; symbols: _get_feat_extract_output_lengths, __init__, forward, embed_audio_features
+  - `vllm/model_executor/models/qwen3_asr.py` modified +2/-0 (2 lines); hunks: -56,6 +56,7; -393,6 +394,7 @@ class Qwen3ASRForConditionalGeneration(; symbols: Qwen3ASRForConditionalGeneration
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_omni_moe_thinker.py
+@@ -22,7 +22,8 @@
+-from collections.abc import Callable, Iterable, Iterator, Mapping, Sequence
++import itertools
++from collections.abc import Callable, Hashable, Iterable, Iterator, Mapping, Sequence
+@@ -90,12 +91,20 @@
++from vllm.utils.math_utils import cdiv
++from vllm.v1.worker.encoder_cudagraph_defs import (
+diff -- vllm/model_executor/models/qwen3_asr.py
+@@ -56,6 +56,7 @@
++    Qwen3OmniMoeAudioEncoderCudaGraphMixin,
+@@ -393,6 +394,7 @@ class Qwen3ASRForConditionalGeneration(
++    Qwen3OmniMoeAudioEncoderCudaGraphMixin,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +272/-10; `vllm/model_executor/models/qwen3_asr.py` modified +2/-0
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/qwen3_omni_moe_thinker.py`, `vllm/model_executor/models/qwen3_asr.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #68314 - [Bugfix][EC Connector] Keep marker token embeddings for pruned Qwen3-VL video on encoder-only instances
+
+- Link: https://github.com/vllm-project/vllm/pull/68314
+- Status/date: merged / 2026-11-21
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/generation/test_qwen3_vl.py`, `vllm/model_executor/models/qwen3_vl.py`, `vllm/model_executor/models/qwen3_vl_moe.py`; associated commits `dd8c157895f0`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +146/-2, 215 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen3_vl.py` modified +47/-2 (49 lines); hunks: -25,6 +25,7; -78,7 +79,10; symbols: _init_video_pruning, _init_marker_embed_tokens, _get_marker_embed_weights_mapper, _embed_marker_tokens, touching `_init_video_pruning, _init_marker_embed_tokens, _get_marker_embed_weights_mapper`; `tests/models/multimodal/generation/test_qwen3_vl.py` modified +40/-0 (40 lines); hunks: -4,6 +4,7; -122,3 +123,42 @@ def test_qwen3_vl_pruned_video_prefix_cache_hit(; symbols: test_qwen3_vl_pruned_video_prefix_cache_hit, _embed_dummy_video, test_encoder_only_matches_full_model_for_pruned_video, touching `test_qwen3_vl_pruned_video_prefix_cache_hit, _embed_dummy_video, test_encoder_only_matches_full_model_for_pruned_video`; `vllm/model_executor/models/qwen3_vl_moe.py` modified +1/-0 (1 lines); hunks: -295,6 +295,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `vllm/model_executor/models/qwen3_vl.py` modified +47/-2 (49 lines); hunks: -25,6 +25,7; -78,7 +79,10; symbols: _init_video_pruning, _init_marker_embed_tokens, _get_marker_embed_weights_mapper, _embed_marker_tokens
+  - `tests/models/multimodal/generation/test_qwen3_vl.py` modified +40/-0 (40 lines); hunks: -4,6 +4,7; -122,3 +123,42 @@ def test_qwen3_vl_pruned_video_prefix_cache_hit(; symbols: test_qwen3_vl_pruned_video_prefix_cache_hit, _embed_dummy_video, test_encoder_only_matches_full_model_for_pruned_video
+  - `vllm/model_executor/models/qwen3_vl_moe.py` modified +1/-0 (1 lines); hunks: -295,6 +295,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_vl.py
+@@ -25,6 +25,7 @@
++from dataclasses import replace
+@@ -78,7 +79,10 @@
+-from vllm.model_executor.layers.vocab_parallel_embedding import ParallelLMHead
++from vllm.model_executor.layers.vocab_parallel_embedding import (
++    ParallelLMHead,
++    VocabParallelEmbedding,
+diff -- tests/models/multimodal/generation/test_qwen3_vl.py
+@@ -4,6 +4,7 @@
++import torch
+@@ -122,3 +123,42 @@ def test_qwen3_vl_pruned_video_prefix_cache_hit(
++@torch.inference_mode()
++def _embed_dummy_video(worker) -> torch.Tensor:
++    from vllm.multimodal import MULTIMODAL_REGISTRY
++    from vllm.multimodal.encoder_budget import MultiModalBudget
+diff -- vllm/model_executor/models/qwen3_vl_moe.py
+@@ -295,6 +295,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/qwen3_vl.py` modified +47/-2; `vllm/model_executor/models/qwen3_vl_moe.py` modified +1/-0
+  - tests: `tests/models/multimodal/generation/test_qwen3_vl.py` modified +40/-0
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/generation/test_qwen3_vl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #68583 - [Bugfix][Multimodal] Size video placeholders from the processor's sampled output in LLaVA, Qwen3-VL, Molmo2 and GLM-4.1V
+
+- Link: https://github.com/vllm-project/vllm/pull/68583
+- Status/date: merged / 2026-11-27
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_qwen3_vl.py`, `vllm/model_executor/models/qwen3_vl.py`; associated commits `d83003b72257`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 11 files, +543/-333, 1184 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_qwen3_vl.py` modified +148/-0 (148 lines); hunks: -14,8 +14,10; -788,3 +790,149 @@ def test_processor_image_hash_survives_video_partitioning(; symbols: test_processor_image_hash_survives_video_partitioning, test_video_sampling_matches_hf_timestamps, test_video_scoped_frame_limits, test_video_budget_rejects_num_frames_before_sampling, touching `test_processor_image_hash_survives_video_partitioning, test_video_sampling_matches_hf_timestamps, test_video_scoped_frame_limits`; `vllm/model_executor/models/qwen3_vl.py` modified +65/-41 (106 lines); hunks: -25,6 +25,7; -937,10 +938,22 @@ def get_hf_config(self):; symbols: get_hf_config, get_hf_processor, get_image_processor, _get_video_second_idx, touching `get_hf_config, get_hf_processor, get_image_processor`.
+- Code diff details:
+  - `tests/models/multimodal/processing/test_qwen3_vl.py` modified +148/-0 (148 lines); hunks: -14,8 +14,10; -788,3 +790,149 @@ def test_processor_image_hash_survives_video_partitioning(; symbols: test_processor_image_hash_survives_video_partitioning, test_video_sampling_matches_hf_timestamps, test_video_scoped_frame_limits, test_video_budget_rejects_num_frames_before_sampling
+  - `vllm/model_executor/models/qwen3_vl.py` modified +65/-41 (106 lines); hunks: -25,6 +25,7; -937,10 +938,22 @@ def get_hf_config(self):; symbols: get_hf_config, get_hf_processor, get_image_processor, _get_video_second_idx
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/processing/test_qwen3_vl.py
+@@ -14,8 +14,10 @@
++from vllm import envs
++from vllm.exceptions import VLLMValidationError
+@@ -788,3 +790,149 @@ def test_processor_image_hash_survives_video_partitioning(
++@pytest.mark.parametrize(
++    "kwargs",
++    [
+diff -- vllm/model_executor/models/qwen3_vl.py
+@@ -25,6 +25,7 @@
++from copy import copy
+@@ -937,10 +938,22 @@ def get_hf_config(self):
+-        return self.ctx.get_hf_processor(
+-            Qwen3VLProcessor,
+-            **kwargs,
+-        )
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/processing/test_qwen3_vl.py` modified +148/-0
+  - runtime: `vllm/model_executor/models/qwen3_vl.py` modified +65/-41
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_qwen3_vl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #70521 - [Bugfix] Qwen3-VL video: replace the placeholder transformers replaces (huggingface/transformers#51229)
+
+- Link: https://github.com/vllm-project/vllm/pull/70521
+- Status/date: merged / 2026-11-30
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/lfm3_omni.py`, `vllm/model_executor/models/qwen3_vl.py`; associated commits `1f9a1e4cbcac`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +134/-50, 313 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen3_vl.py` modified +19/-23 (42 lines); hunks: -35,7 +35,9; -1359,14 +1361,10 @@ def _get_per_video_lists(; symbols: _get_per_video_lists, _expands_only_video_token, _get_hf_mm_text, get_video_replacement_qwen3vl, touching `_get_per_video_lists, _expands_only_video_token, _get_hf_mm_text`; `vllm/model_executor/models/lfm3_omni.py` modified +3/-2 (5 lines); hunks: -46,14 +46,15; -120,7 +121,7 @@ class _VideoGroups(PromptUpdateDetails):; symbols: _VideoGroups, Lfm3OmniMultiModalProcessor, _get_mm_fields_config, touching `_VideoGroups, Lfm3OmniMultiModalProcessor, _get_mm_fields_config`.
+- Code diff details:
+  - `vllm/model_executor/models/qwen3_vl.py` modified +19/-23 (42 lines); hunks: -35,7 +35,9; -1359,14 +1361,10 @@ def _get_per_video_lists(; symbols: _get_per_video_lists, _expands_only_video_token, _get_hf_mm_text, get_video_replacement_qwen3vl
+  - `vllm/model_executor/models/lfm3_omni.py` modified +3/-2 (5 lines); hunks: -46,14 +46,15; -120,7 +121,7 @@ class _VideoGroups(PromptUpdateDetails):; symbols: _VideoGroups, Lfm3OmniMultiModalProcessor, _get_mm_fields_config
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_vl.py
+@@ -35,7 +35,9 @@
+-from transformers import BatchFeature, ProcessorMixin
++import transformers
++from packaging.version import Version
++from transformers import BatchFeature
+@@ -1359,14 +1361,10 @@ def _get_per_video_lists(
+-    @staticmethod
+diff -- vllm/model_executor/models/lfm3_omni.py
+@@ -46,14 +46,15 @@
++    Lfm3VlMultiModalProcessor,
+-from .qwen3_vl import Qwen3VLMultiModalDataParser, Qwen3VLMultiModalProcessor
++from .qwen3_vl import Qwen3VLMultiModalDataParser
+@@ -120,7 +121,7 @@ class _VideoGroups(PromptUpdateDetails):
+-class Lfm3OmniMultiModalProcessor(Qwen3VLMultiModalProcessor):
++class Lfm3OmniMultiModalProcessor(Lfm3VlMultiModalProcessor):
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/qwen3_vl.py` modified +19/-23; `vllm/model_executor/models/lfm3_omni.py` modified +3/-2
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/qwen3_vl.py`, `vllm/model_executor/models/lfm3_omni.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #68083 - [Bugfix][Multimodal] Pass FlashInfer metadata in the Qwen3-Omni audio encoder
+
+- Link: https://github.com/vllm-project/vllm/pull/68083
+- Status/date: merged / 2026-12-03
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/generation/test_qwen3_asr.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py`; associated commits `5bfbdca9f85b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +104/-2, 129 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/generation/test_qwen3_asr.py` added +71/-0 (71 lines); hunks: -0,0 +1,71; symbols: test_qwen3_asr_encoder_backends, touching `test_qwen3_asr_encoder_backends`; `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +33/-2 (35 lines); hunks: -396,6 +396,10 @@ def __init__(; -633,6 +637,31 @@ def prepare_encoder_metadata(; symbols: __init__, prepare_encoder_metadata, forward_transformer, touching `__init__, prepare_encoder_metadata, forward_transformer`.
+- Code diff details:
+  - `tests/models/multimodal/generation/test_qwen3_asr.py` added +71/-0 (71 lines); hunks: -0,0 +1,71; symbols: test_qwen3_asr_encoder_backends
+  - `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +33/-2 (35 lines); hunks: -396,6 +396,10 @@ def __init__(; -633,6 +637,31 @@ def prepare_encoder_metadata(; symbols: __init__, prepare_encoder_metadata, forward_transformer
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/generation/test_qwen3_asr.py
+@@ -0,0 +1,71 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""Qwen3-ASR's packed audio attention must preserve clip boundaries."""
++import math
++import pytest
++from vllm.assets.audio import AudioAsset
+diff -- vllm/model_executor/models/qwen3_omni_moe_thinker.py
+@@ -396,6 +396,10 @@ def __init__(
++        self.embed_dim = embed_dim
++        self.tp_size = get_tensor_model_parallel_world_size()
++        if config.encoder_attention_heads % self.tp_size != 0:
++            self.tp_size = 1
+@@ -633,6 +637,31 @@ def prepare_encoder_metadata(
++        if self.attn_backend == AttentionBackendEnum.FLASHINFER:
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/generation/test_qwen3_asr.py` added +71/-0
+  - runtime: `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +33/-2
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/generation/test_qwen3_asr.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #71298 - [Perf] Packed varlen audio encoder for fixed-window transformer encoder (GLM-ASR)
+
+- Link: https://github.com/vllm-project/vllm/pull/71298
+- Status/date: merged / 2026-12-07
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/glmasr.py`, `vllm/model_executor/models/glmasr_utils.py`; associated commits `7a967d47bdc9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +140/-169, 433 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/glmasr.py` modified +140/-100 (240 lines); hunks: -49,14 +49,12; -206,17 +204,21 @@ def forward(; symbols: forward, touching `forward`; `vllm/model_executor/models/glmasr_utils.py` modified +0/-69 (69 lines); hunks: -1,11 +1,9; -63,70 +61,3 @@ def _get_audio_output_lengths_from_mask(; symbols: _get_audio_output_lengths_from_mask, _get_audio_output_lengths_for_tower, _flatten_audio_features_by_length, _group_audio_embeddings, touching `_get_audio_output_lengths_from_mask, _get_audio_output_lengths_for_tower, _flatten_audio_features_by_length`.
+- Code diff details:
+  - `vllm/model_executor/models/glmasr.py` modified +140/-100 (240 lines); hunks: -49,14 +49,12; -206,17 +204,21 @@ def forward(; symbols: forward
+  - `vllm/model_executor/models/glmasr_utils.py` modified +0/-69 (69 lines); hunks: -1,11 +1,9; -63,70 +61,3 @@ def _get_audio_output_lengths_from_mask(; symbols: _get_audio_output_lengths_from_mask, _get_audio_output_lengths_for_tower, _flatten_audio_features_by_length, _group_audio_embeddings
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/glmasr.py
+@@ -49,14 +49,12 @@
++from vllm.utils.torch_utils import async_tensor_h2d
+-    _flatten_audio_features_by_length,
+-    _get_audio_output_lengths_for_tower,
+-    _group_audio_embeddings,
+@@ -206,17 +204,21 @@ def forward(
++        cu_seqlens: torch.Tensor,
+diff -- vllm/model_executor/models/glmasr_utils.py
+@@ -1,11 +1,9 @@
+-from collections.abc import Sequence
+-import torch.nn as nn
+@@ -63,70 +61,3 @@ def _get_audio_output_lengths_from_mask(
+-def _get_audio_output_lengths_for_tower(
+-    audio_tower: nn.Module,
+-    audio_lengths: torch.Tensor,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/glmasr.py` modified +140/-100; `vllm/model_executor/models/glmasr_utils.py` modified +0/-69
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/glmasr.py`, `vllm/model_executor/models/glmasr_utils.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

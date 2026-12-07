@@ -4,24 +4,27 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `python/tokenspeed/runtime/models/gpt_oss.py` | [#154](https://github.com/lightseekorg/tokenspeed/pull/154) |
-| `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` | [#139](https://github.com/lightseekorg/tokenspeed/pull/139), [#154](https://github.com/lightseekorg/tokenspeed/pull/154), [#278](https://github.com/lightseekorg/tokenspeed/pull/278), [#479](https://github.com/lightseekorg/tokenspeed/pull/479), [#801](https://github.com/lightseekorg/tokenspeed/pull/801) |
-| `test/ci/perf/gpt-oss-120b-mxfp4-evalscope-mi350.yaml` | [#487](https://github.com/lightseekorg/tokenspeed/pull/487), [#489](https://github.com/lightseekorg/tokenspeed/pull/489) |
-| `test/runtime/models/test_gpt_oss.py` | no direct PR-number commit |
-| `test/runtime/test_gpt_oss_mxfp4_streaming.py` | no direct PR-number commit |
+| `docs/recipes/gpt-oss.md` | no retained PR matched this path |
+| `python/tokenspeed/runtime/models/gpt_oss.py` | [#154](https://github.com/lightseekorg/tokenspeed/pull/154), [#3017](https://github.com/lightseekorg/tokenspeed/pull/3017) |
+| `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond-amd.yaml` | [#2664](https://github.com/lightseekorg/tokenspeed/pull/2664) |
+| `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` | [#42](https://github.com/lightseekorg/tokenspeed/pull/42), [#139](https://github.com/lightseekorg/tokenspeed/pull/139), [#154](https://github.com/lightseekorg/tokenspeed/pull/154), [#278](https://github.com/lightseekorg/tokenspeed/pull/278), [#479](https://github.com/lightseekorg/tokenspeed/pull/479), [#801](https://github.com/lightseekorg/tokenspeed/pull/801), [#2664](https://github.com/lightseekorg/tokenspeed/pull/2664), [#2665](https://github.com/lightseekorg/tokenspeed/pull/2665) |
+| `test/runtime/models/test_gpt_oss.py` | no retained PR matched this path |
+| `test/runtime/test_gpt_oss_mxfp4_streaming.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 7
-- Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 7
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Git timeline checked through [43493ad44cd7](https://github.com/lightseekorg/tokenspeed/commit/43493ad44cd7ae7246d04e2bff9548f9c23250df) on 2026-12-07
+- Git-traced PRs: 9
+- Extra PRs preserved from existing docs: 2
+- Total PRs in this document: 11
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
 | Date | PR | State | Title | Main files |
 | --- | --- | --- | --- | --- |
+| 2026-05-09 | [#42](https://github.com/lightseekorg/tokenspeed/pull/42) | merged | Fix GPT-OSS MXFP4 scale dtype | `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml`, `python/tokenspeed/runtime/layers/moe/backends/mxfp4/triton_kernel.py`, `python/tokenspeed/runtime/layers/moe/backends/mxfp4/weights.py` |
 | 2026-05-14 | [#139](https://github.com/lightseekorg/tokenspeed/pull/139) | merged | chore(ci): drop `--stream` and generation-config from gpt-oss gpqa eval | `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` |
 | 2026-05-15 | [#154](https://github.com/lightseekorg/tokenspeed/pull/154) | merged | [AMD]Support a-fp8-w-mxfp4 gpt-oss-120b model | `python/tokenspeed/runtime/models/gpt_oss.py`, `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` |
 | 2026-05-27 | [#278](https://github.com/lightseekorg/tokenspeed/pull/278) | merged | ci(eval): use --repeats 3 on gpt-oss-120b gpqa-diamond to suppress noise | `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` |
@@ -29,8 +32,51 @@
 | 2026-06-20 | [#487](https://github.com/lightseekorg/tokenspeed/pull/487) | merged | ci: add mi350 1gpu gpt-oss perf bench | `test/ci/perf/gpt-oss-120b-mxfp4-evalscope-mi350.yaml` |
 | 2026-06-20 | [#489](https://github.com/lightseekorg/tokenspeed/pull/489) | merged | ci: deduplicate mi350/mi355 gpt-oss bench yaml | `test/ci/perf/gpt-oss-120b-mxfp4-evalscope-mi355.yaml`, `test/ci/perf/gpt-oss-120b-mxfp4-evalscope-mi35x.yaml` |
 | 2026-07-27 | [#801](https://github.com/lightseekorg/tokenspeed/pull/801) | merged | ci: enable flat KV cache build for GPT-OSS tasks | `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` |
+| 2026-10-24 | [#2664](https://github.com/lightseekorg/tokenspeed/pull/2664) | merged | ci: run the AMD gpt-oss-120b GPQA-Diamond eval post-submit | `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond-amd.yaml`, `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` |
+| 2026-10-24 | [#2665](https://github.com/lightseekorg/tokenspeed/pull/2665) | merged | ci: run the B200 gpt-oss and Inkling evals post-submit | `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` |
+| 2026-11-04 | [#3017](https://github.com/lightseekorg/tokenspeed/pull/3017) | merged | refactor(models): run gpt-oss decoder layers on CommManager | `python/tokenspeed/runtime/models/gpt_oss.py` |
 
 ## Per-PR Diff Audit Cards
+
+### PR #42 - Fix GPT-OSS MXFP4 scale dtype
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/42
+- Status/date: merged / 2026-05-09
+- Trace source: `git log --name-only -- <model-files>` found it through `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml`; associated commits `eaefdb979974`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +47/-12, 103 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` modified +1/-0 (1 lines); hunks: -54,3 +54,4 @@ eval:; `python/tokenspeed/runtime/layers/moe/backends/mxfp4/triton_kernel.py` modified +0/-8 (8 lines); hunks: -43,13 +43,6; -157,7 +150,6 @@ def swizzle_mxfp4(quant_tensor, scale, num_warps):; symbols: _mxfp4_scale_for_layout, swizzle_mxfp4, touching `_mxfp4_scale_for_layout, swizzle_mxfp4`; `python/tokenspeed/runtime/layers/moe/backends/mxfp4/weights.py` modified +3/-4 (7 lines); hunks: -26,7 +26,6; -56,7 +55,7 @@ def create_mxfp4_weights(; symbols: create_mxfp4_weights, touching `create_mxfp4_weights`.
+- Code diff details:
+  - `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` modified +1/-0 (1 lines); hunks: -54,3 +54,4 @@ eval:
+  - `python/tokenspeed/runtime/layers/moe/backends/mxfp4/triton_kernel.py` modified +0/-8 (8 lines); hunks: -43,13 +43,6; -157,7 +150,6 @@ def swizzle_mxfp4(quant_tensor, scale, num_warps):; symbols: _mxfp4_scale_for_layout, swizzle_mxfp4
+  - `python/tokenspeed/runtime/layers/moe/backends/mxfp4/weights.py` modified +3/-4 (7 lines); hunks: -26,7 +26,6; -56,7 +55,7 @@ def create_mxfp4_weights(; symbols: create_mxfp4_weights
+- Key code excerpts:
+
+```diff
+diff -- test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml
+@@ -54,3 +54,4 @@ eval:
++score_threshold: 0.7
+diff -- python/tokenspeed/runtime/layers/moe/backends/mxfp4/triton_kernel.py
+@@ -43,13 +43,6 @@
+-def _mxfp4_scale_for_layout(scale: torch.Tensor):
+-    e8m0_dtype = getattr(torch, "float8_e8m0fnu", None)
+-    if e8m0_dtype is not None and scale.dtype == e8m0_dtype:
+-        return scale.view(torch.uint8)
+-    return scale
+@@ -157,7 +150,6 @@ def swizzle_mxfp4(quant_tensor, scale, num_warps):
+diff -- python/tokenspeed/runtime/layers/moe/backends/mxfp4/weights.py
+@@ -26,7 +26,6 @@
+-MXFP4_SCALE_DTYPE = getattr(torch, "float8_e8m0fnu", torch.uint8)
+@@ -56,7 +55,7 @@ def create_mxfp4_weights(
+-            dtype=MXFP4_SCALE_DTYPE,
++            dtype=torch.uint8,
+@@ -79,7 +78,7 @@ def create_mxfp4_weights(
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` modified +1/-0
+  - runtime: `python/tokenspeed/runtime/layers/moe/backends/mxfp4/triton_kernel.py` modified +0/-8; `python/tokenspeed/runtime/layers/moe/backends/mxfp4/weights.py` modified +3/-4
+- Risk and verification: The selected diff files include tests in `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #139 - chore(ci): drop `--stream` and generation-config from gpt-oss gpqa eval
 
@@ -229,6 +275,92 @@ diff -- test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml
 - Extracted files (not manually reviewed):
   - tests: `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` modified +1/-0
 - Risk and verification: The diff ships test coverage in `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml`, `test/ci/perf/gpt-oss-120b-mxfp4-evalscope-mi35x.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #2664 - ci: run the AMD gpt-oss-120b GPQA-Diamond eval post-submit
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/2664
+- Status/date: merged / 2026-10-24
+- Trace source: `git log --name-only -- <model-files>` found it through `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond-amd.yaml`, `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml`; associated commits `ff5cbaf78cc8`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +102/-27, 194 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond-amd.yaml` added +64/-0 (64 lines); hunks: -0,0 +1,64; `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` modified +6/-18 (24 lines); hunks: -2,31 +2,22 @@ api_version: ci.tokenspeed.io/v1; -46,11 +37,8 @@ eval:.
+- Code diff details:
+  - `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond-amd.yaml` added +64/-0 (64 lines); hunks: -0,0 +1,64
+  - `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` modified +6/-18 (24 lines); hunks: -2,31 +2,22 @@ api_version: ci.tokenspeed.io/v1; -46,11 +37,8 @@ eval:
+- Key code excerpts:
+
+```diff
+diff -- test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond-amd.yaml
+@@ -0,0 +1,64 @@
++api_version: ci.tokenspeed.io/v1
++name: eval-gpt-oss-120b-mxfp4-gpqa-diamond-amd
++type: eval
++workflow_stage: model-test
++# One extra server+eval attempt covers remaining infra crashes.
++retries: 1
+diff -- test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml
+@@ -2,31 +2,22 @@ api_version: ci.tokenspeed.io/v1
+-# AMD MI35x has hit GPU memory-access faults at eval-batch-size 64; NVIDIA
+-# keeps 64. One extra server+eval attempt covers remaining infra crashes.
++# One extra server+eval attempt covers remaining infra crashes.
+-    - amd-mi35x-2gpu-test
+-  env:
+-    b200-2gpu:
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond-amd.yaml` added +64/-0; `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` modified +6/-18
+- Risk and verification: The selected diff files include tests in `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond-amd.yaml`, `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #2665 - ci: run the B200 gpt-oss and Inkling evals post-submit
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/2665
+- Status/date: merged / 2026-10-24
+- Trace source: `git log --name-only -- <model-files>` found it through `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml`; associated commits `953e237cf83b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +3/-3, 27 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` modified +1/-1 (2 lines); hunks: -5,7 +5,7 @@ workflow_stage: model-test.
+- Code diff details:
+  - `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` modified +1/-1 (2 lines); hunks: -5,7 +5,7 @@ workflow_stage: model-test
+- Key code excerpts:
+
+```diff
+diff -- test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml
+@@ -5,7 +5,7 @@ workflow_stage: model-test
+-  - per-commit
++  - post-submit
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` modified +1/-1
+- Risk and verification: The selected diff files include tests in `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #3017 - refactor(models): run gpt-oss decoder layers on CommManager
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/3017
+- Status/date: merged / 2026-11-04
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/gpt_oss.py`; associated commits `a7650bb6d111`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +58/-64, 248 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/gpt_oss.py` modified +26/-28 (54 lines); hunks: -35,9 +35,6; -60,8 +57,8; symbols: __init__, get_attention_sliding_window_size, GptOssDecoderLayer, touching `__init__, get_attention_sliding_window_size, GptOssDecoderLayer`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/gpt_oss.py` modified +26/-28 (54 lines); hunks: -35,9 +35,6; -60,8 +57,8; symbols: __init__, get_attention_sliding_window_size, GptOssDecoderLayer
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/gpt_oss.py
+@@ -35,9 +35,6 @@
+-from tokenspeed.runtime.distributed.process_group_manager import (
+-    process_group_manager as pg_manager,
+-)
+@@ -60,8 +57,8 @@
++    BaseMoEDecoderLayer,
+-    CompiledMoEDecoderLayer,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/gpt_oss.py` modified +26/-28
+- Risk and verification: Runtime changes concentrate in `python/tokenspeed/runtime/models/gpt_oss.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

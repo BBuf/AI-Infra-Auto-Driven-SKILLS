@@ -1,6 +1,6 @@
 # Model Architecture Diagram Source Notes
 
-Audited on `2026-10-05`; hosted gallery remains its 2026-05-02 snapshot.
+The latest source audit was on 2026-12-07. The hosted gallery is the 2026-05-02 snapshot.
 
 Selection rule added on `2026-05-01`: prefer detailed implementation,
 cookbook, and architecture-card diagrams over direct paper figures whenever the
@@ -9,6 +9,18 @@ when no more detailed public original diagram is indexed for the requested
 model.
 
 ## Upstream Diagram Sources
+
+The 2026-12-07 audit checked the rendered diagrams, their media types and the model variants identified by the authors.
+
+- OpenBMB publishes two different 4.5 diagrams. MiniCPM-V connects image slices and packed video frames to the unified 3D resampler and LLM decoder. MiniCPM-o connects streaming audio and video encoders to the full-duplex language model, speech token decoder and flow-matching decoder. Both PNGs resolved at Git revision `c338612890a93889f08be0155c62706c6e4d00ef`. The respective dimensions are 2510 × 1204 and 2430 × 1114 pixels. [MiniCPM-V 4.5 model documentation](https://github.com/OpenBMB/MiniCPM-o/blob/c338612890a93889f08be0155c62706c6e4d00ef/docs/minicpm_v4dot5_en.md) · [MiniCPM-o 4.5 model documentation](https://github.com/OpenBMB/MiniCPM-o/blob/c338612890a93889f08be0155c62706c6e4d00ef/docs/minicpm_o4dot5_en.md)
+- Liquid AI’s LFM2 technical report shows the gated short convolution and GQA sequence blocks alongside dense SwiGLU and routed MoE alternatives. Figure 2 is an SVG in arXiv revision `2511.23404v1`. The aliases cover the four dense text models and the 8B-A1B MoE listed in the report. [LFM2 technical report, Figure 2](https://arxiv.org/html/2511.23404v1#S2.F2)
+- The LFM2-VL launch article labels Figure 2 as the data flow for the 450M and 1.6B models. It shows tiled patches, the global thumbnail, SigLIP2 NaFlex, PixelUnshuffle and the MLP connector. The pinned model card links to the article. The 2058 × 1476 vendor-hosted PNG had SHA-256 `4a6f719344bca0d66a0c5701b8524d8ef39737bfd4fdf804cc1e03285debc4da` on the audit date. [LFM2-VL model card at 2c2e7f9](https://huggingface.co/LiquidAI/LFM2-VL-1.6B/blob/2c2e7f9b0f48a478d7d497ef1864519dfd3994cd/README.md) · [Liquid AI release article, Figure 2](https://www.liquid.ai/blog/lfm2-vl-efficient-vision-language-models)
+
+The MiniCPM-V 4.6 and 4.7 release assets inspected at the OpenBMB revision above cover benchmarks and device demos. Those versions remain unindexed. The new entries require a listed model alias so that a bare family name or a different release can be reported accurately.
+
+IBM’s Granite 4.0 launch diagram shows four attention blocks interleaved with Mamba-2, two shared expert branches and a router with experts 0–63. That layout matches the 40-layer H-Tiny checkpoint with 64 routed experts. H-Small configures 72 routed experts and H-Micro configures zero, so the resolver requires the H-Tiny identifier. The IBM-hosted 3072 × 3072 PNG had SHA-256 `cc39131e93cc1ceded094994acdb4ea2e1be9da8bb7bcc2d3d540416e412978f` on 2026-12-07. [IBM launch diagram](https://www.ibm.com/new/announcements/ibm-granite-4-0-hyper-efficient-high-performance-hybrid-models) · [H-Tiny configuration](https://huggingface.co/ibm-granite/granite-4.0-h-tiny/blob/791e0d3d28c86e106c9b6e0b4cecdee0375b6124/config.json) · [H-Small configuration](https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/config.json) · [H-Micro configuration](https://huggingface.co/ibm-granite/granite-4.0-h-micro/blob/d5f01a3ea75f088947be3aae039f4ad52837dfde/config.json)
+
+Earlier audits covered the following sources.
 
 - `datawhalechina/self-llm` at `e0fe14a35123f5cab6d32cb9e716b571bf0994cf` (`master`): broad model deployment/tutorial repository. Confirmed architecture-style diagrams include Hunyuan-A13B, Kimi-VL, Qwen3, Qwen3-VL detail flows, MiniMax M2, and Llama 4.
 - `CalvinXKY/InfraTech` at `48e358a4b5119c24cf472adc64d0b4f86f894e99` (`main`): architecture-card repository with original diagrams for DeepSeek V3/V3.2/V4, GLM-5, Kimi K2/K2.5/K3, MiniMax M2.5, Qwen3.5, Qwen3-VL, and Step 3.5 Flash. The Kimi K3 original is `models/kimi_k_3/kimi_k_3_architecture.jpg` (10,850 × 12,619 pixels); the skill links to the public raw image rather than vendoring it.

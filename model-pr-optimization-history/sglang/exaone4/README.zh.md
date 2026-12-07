@@ -4,17 +4,18 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `python/sglang/srt/models/exaone4.py` | [#8205](https://github.com/sgl-project/sglang/pull/8205), [#42303](https://github.com/sgl-project/sglang/pull/42303) |
-| `python/sglang/srt/models/exaone_moe.py` | [#16294](https://github.com/sgl-project/sglang/pull/16294), [#42303](https://github.com/sgl-project/sglang/pull/42303), [#42304](https://github.com/sgl-project/sglang/pull/42304), [#42305](https://github.com/sgl-project/sglang/pull/42305) |
+| `python/sglang/srt/models/exaone4.py` | [#8205](https://github.com/sgl-project/sglang/pull/8205), [#42303](https://github.com/sgl-project/sglang/pull/42303), [#48629](https://github.com/sgl-project/sglang/pull/48629) |
+| `python/sglang/srt/models/exaone_moe.py` | [#16294](https://github.com/sgl-project/sglang/pull/16294), [#42303](https://github.com/sgl-project/sglang/pull/42303), [#42304](https://github.com/sgl-project/sglang/pull/42304), [#42305](https://github.com/sgl-project/sglang/pull/42305), [#48629](https://github.com/sgl-project/sglang/pull/48629) |
 | `python/sglang/srt/models/exaone_moe_mtp.py` | [#16294](https://github.com/sgl-project/sglang/pull/16294) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 5
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- git 追溯 PR 数: 6
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 5
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 6
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -25,6 +26,7 @@
 | 2026-10-03 | [#42303](https://github.com/sgl-project/sglang/pull/42303) | merged | [Fix] EXAONE and ERNIE 4.5 VL MoE architecture, backend and PP issues | `python/sglang/srt/models/exaone_moe.py`, `python/sglang/srt/models/exaone4.py` |
 | 2026-10-03 | [#42304](https://github.com/sgl-project/sglang/pull/42304) | merged | [Refactor] Build the ERNIE 4.5 VL MoE and EXAONE MoE decoders from stage boundaries | `python/sglang/srt/models/exaone_moe.py` |
 | 2026-10-03 | [#42305](https://github.com/sgl-project/sglang/pull/42305) | merged | [Fix] EXAONE MoE under DP attention and DeepEP | `python/sglang/srt/models/exaone_moe.py` |
+| 2026-11-13 | [#48629](https://github.com/sgl-project/sglang/pull/48629) | merged | [Perf] models: use fused apply_qk_norm in Exaone, HunYuan-V3, AfMoE, and BailingMoE | `python/sglang/srt/models/exaone_moe.py`, `python/sglang/srt/models/exaone4.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -179,6 +181,42 @@ diff -- python/sglang/srt/models/exaone_moe.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/exaone_moe.py` modified +3/-1
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/exaone_moe.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #48629 - [Perf] models: use fused apply_qk_norm in Exaone, HunYuan-V3, AfMoE, and BailingMoE
+
+- 链接: https://github.com/sgl-project/sglang/pull/48629
+- 状态/时间: merged / 2026-11-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/exaone4.py`, `python/sglang/srt/models/exaone_moe.py`；关联提交 `822e3e2dd1bb`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+64/-57，可读 patch 295 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/exaone_moe.py` modified +12/-7 (19 lines); hunks: -62,6 +62,7; -307,9 +308,11 @@ def __init__(; symbols: __init__, forward，涉及 `__init__, forward`；`python/sglang/srt/models/exaone4.py` modified +8/-10 (18 lines); hunks: -41,6 +41,7; -203,16 +204,13 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/exaone_moe.py` modified +12/-7 (19 lines); hunks: -62,6 +62,7; -307,9 +308,11 @@ def __init__(; symbols: __init__, forward
+  - `python/sglang/srt/models/exaone4.py` modified +8/-10 (18 lines); hunks: -41,6 +41,7; -203,16 +204,13 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/exaone_moe.py
+@@ -62,6 +62,7 @@
++from sglang.srt.models.utils import apply_qk_norm
+@@ -307,9 +308,11 @@ def __init__(
++        alt_stream: Optional[torch.cuda.Stream] = None,
++        self.alt_stream = alt_stream
+@@ -406,13 +409,14 @@ def forward(
+-        q = q.reshape(-1, self.head_dim)
+diff -- python/sglang/srt/models/exaone4.py
+@@ -41,6 +41,7 @@
++from sglang.srt.models.utils import apply_qk_norm
+@@ -203,16 +204,13 @@ def forward(
+-        # Add qk-norm
+-        q_shape = q.shape
+-        q = q.reshape(-1, self.head_dim)
+-        q = self.q_norm(q)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/exaone_moe.py` modified +12/-7; `python/sglang/srt/models/exaone4.py` modified +8/-10
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/exaone_moe.py`, `python/sglang/srt/models/exaone4.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

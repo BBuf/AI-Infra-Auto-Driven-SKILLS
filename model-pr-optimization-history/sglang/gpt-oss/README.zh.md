@@ -4,35 +4,38 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/OpenAI/GPT-OSS.mdx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/gpt-oss-deployment.jsx` | 无直接 PR 号提交 |
-| `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` | 无直接 PR 号提交 |
+| `docs/cookbook/autoregressive/OpenAI/GPT-OSS.mdx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/gpt-oss-deployment.jsx` | 未匹配到收录的 PR |
+| `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` | [#54712](https://github.com/sgl-project/sglang/pull/54712) |
 | `python/sglang/srt/function_call/gpt_oss_detector.py` | [#9043](https://github.com/sgl-project/sglang/pull/9043), [#9190](https://github.com/sgl-project/sglang/pull/9190), [#9657](https://github.com/sgl-project/sglang/pull/9657) |
-| `python/sglang/srt/models/gpt_oss.py` | [#8824](https://github.com/sgl-project/sglang/pull/8824), [#8843](https://github.com/sgl-project/sglang/pull/8843), [#8944](https://github.com/sgl-project/sglang/pull/8944), [#9028](https://github.com/sgl-project/sglang/pull/9028), [#9146](https://github.com/sgl-project/sglang/pull/9146), [#9161](https://github.com/sgl-project/sglang/pull/9161), [#9359](https://github.com/sgl-project/sglang/pull/9359), [#9433](https://github.com/sgl-project/sglang/pull/9433), [#9469](https://github.com/sgl-project/sglang/pull/9469), [#9783](https://github.com/sgl-project/sglang/pull/9783), [#14197](https://github.com/sgl-project/sglang/pull/14197), [#16775](https://github.com/sgl-project/sglang/pull/16775), ... (24 total) |
+| `python/sglang/srt/models/gpt_oss.py` | [#8824](https://github.com/sgl-project/sglang/pull/8824), [#8843](https://github.com/sgl-project/sglang/pull/8843), [#8944](https://github.com/sgl-project/sglang/pull/8944), [#9028](https://github.com/sgl-project/sglang/pull/9028), [#9146](https://github.com/sgl-project/sglang/pull/9146), [#9161](https://github.com/sgl-project/sglang/pull/9161), [#9359](https://github.com/sgl-project/sglang/pull/9359), [#9433](https://github.com/sgl-project/sglang/pull/9433), [#9469](https://github.com/sgl-project/sglang/pull/9469), [#9783](https://github.com/sgl-project/sglang/pull/9783), [#14197](https://github.com/sgl-project/sglang/pull/14197), [#16775](https://github.com/sgl-project/sglang/pull/16775), ... (26 total) |
 | `python/sglang/test/gpt_oss_common.py` | [#16426](https://github.com/sgl-project/sglang/pull/16426) |
-| `test/registered/amd/accuracy/mi30x/test_gpt_oss_eval_amd.py` | 无直接 PR 号提交 |
+| `test/registered/amd/accuracy/mi30x/test_gpt_oss_eval_amd.py` | 未匹配到收录的 PR |
 | `test/registered/amd/accuracy/mi35x/test_gpt_oss_eval_mi35x.py` | [#26884](https://github.com/sgl-project/sglang/pull/26884) |
 | `test/registered/amd/accuracy/mi35x/test_gpt_oss_w4a8_mxfp4_eval_mi35x.py` | [#27204](https://github.com/sgl-project/sglang/pull/27204) |
-| `test/registered/amd/accuracy/mi45x/test_gpt_oss_w4a8_mxfp4_eval_mi45x.py` | 无直接 PR 号提交 |
 | `test/registered/amd/perf/mi30x/test_gpt_oss_perf_amd.py` | [#34645](https://github.com/sgl-project/sglang/pull/34645) |
 | `test/registered/amd/perf/mi35x/test_gpt_oss_perf_mi35x.py` | [#34645](https://github.com/sgl-project/sglang/pull/34645) |
+| `test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py` | [#47398](https://github.com/sgl-project/sglang/pull/47398) |
 | `test/registered/cp/test_gpt_oss_4gpu_mxfp4_cp.py` | [#31732](https://github.com/sgl-project/sglang/pull/31732) |
+| `test/registered/cpu/test_gpt_oss_20b.py` | 未匹配到收录的 PR |
 | `test/registered/disaggregation/test_disaggregation_dwdp_gpt_oss.py` | [#39611](https://github.com/sgl-project/sglang/pull/39611) |
-| `test/registered/e2e/models/test_gpt_oss_4gpu_mxfp4.py` | 无直接 PR 号提交 |
-| `test/registered/e2e/models/test_gpt_oss_sm120.py` | 无直接 PR 号提交 |
-| `test/registered/e2e/models_large/test_gpt_oss_120b.py` | 无直接 PR 号提交 |
+| `test/registered/e2e/models/test_gpt_oss_4gpu_mxfp4.py` | 未匹配到收录的 PR |
+| `test/registered/e2e/models/test_gpt_oss_sm120.py` | 未匹配到收录的 PR |
+| `test/registered/e2e/moe/test_paged_experts_gpt_oss.py` | 未匹配到收录的 PR |
 | `test/registered/lora/test_lora_gpt_oss_20b_logprob_diff.py` | [#21570](https://github.com/sgl-project/sglang/pull/21570) |
 | `test/registered/mlx/models_e2e/test_gpt_oss_mlx_correctness.py` | [#30050](https://github.com/sgl-project/sglang/pull/30050) |
-| `test/registered/page_major/test_page_major_gpt_oss.py` | 无直接 PR 号提交 |
+| `test/registered/page_major/test_page_major_gpt_oss.py` | 未匹配到收录的 PR |
+| `test/registered/unit/models/test_gpt_oss_expert_loader_layout.py` | 未匹配到收录的 PR |
 | `test/registered/unit/models/test_gpt_oss_runai_ownership.py` | [#38908](https://github.com/sgl-project/sglang/pull/38908) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 33
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- git 追溯 PR 数: 36
 - 原文档显式引用补充 PR 数: 21
-- 当前文档总 PR 数: 54
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 57
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -92,6 +95,9 @@
 | 2026-09-06 | [#37199](https://github.com/sgl-project/sglang/pull/37199) | merged | fix(gpt-oss): avoid duplicate MoE reduction with DP attention | `python/sglang/srt/models/gpt_oss.py` |
 | 2026-09-12 | [#38908](https://github.com/sgl-project/sglang/pull/38908) | merged | Fix gpt-oss RunAI streamer weight ownership | `test/registered/unit/models/test_gpt_oss_runai_ownership.py`, `python/sglang/srt/models/gpt_oss.py` |
 | 2026-09-15 | [#39611](https://github.com/sgl-project/sglang/pull/39611) | merged | [CI][Disaggregation] Fix EADDRINUSE flake in test_disaggregation_dwdp_gpt_oss | `test/registered/disaggregation/test_disaggregation_dwdp_gpt_oss.py` |
+| 2026-10-11 | [#43624](https://github.com/sgl-project/sglang/pull/43624) | merged | [Model] Keep gpt-oss router logits batch-invariant under deterministic inference | `python/sglang/srt/models/gpt_oss.py` |
+| 2026-11-10 | [#47398](https://github.com/sgl-project/sglang/pull/47398) | merged | [Feat] [AMD] gpt-oss: Mixed W4A8 MoE on gfx1250, Gluon below a token count and FlyDSL above | `python/sglang/srt/models/gpt_oss.py`, `test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py` |
+| 2026-12-05 | [#54712](https://github.com/sgl-project/sglang/pull/54712) | merged | [Perf] [SM90] gpt_oss: Use Marlin MXFP4 MoE runner and support block-sharded TP | `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1789,6 +1795,92 @@ diff -- test/registered/disaggregation/test_disaggregation_dwdp_gpt_oss.py
 - 提取文件（未人工审阅）:
   - tests: `test/registered/disaggregation/test_disaggregation_dwdp_gpt_oss.py` modified +25/-63
 - 验证与风险: diff 自带测试面 `test/registered/disaggregation/test_disaggregation_dwdp_gpt_oss.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #43624 - [Model] Keep gpt-oss router logits batch-invariant under deterministic inference
+
+- 链接: https://github.com/sgl-project/sglang/pull/43624
+- 状态/时间: merged / 2026-10-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/gpt_oss.py`；关联提交 `7187bb593ea3`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+3/-0，可读 patch 12 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/gpt_oss.py` modified +3/-0 (3 lines); hunks: -137,8 +137,11 @@ class TinyGemmLinear(ReplicatedLinear):; symbols: TinyGemmLinear, __init__，涉及 `TinyGemmLinear, __init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/gpt_oss.py` modified +3/-0 (3 lines); hunks: -137,8 +137,11 @@ class TinyGemmLinear(ReplicatedLinear):; symbols: TinyGemmLinear, __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/gpt_oss.py
+@@ -137,8 +137,11 @@ class TinyGemmLinear(ReplicatedLinear):
++        # tinygemm serves only up to 128 tokens, so with it a token's router
++        # logits would depend on how many tokens share its batch.
++            and not get_exec().deterministic.enable_deterministic_inference
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/gpt_oss.py` modified +3/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/gpt_oss.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #47398 - [Feat] [AMD] gpt-oss: Mixed W4A8 MoE on gfx1250, Gluon below a token count and FlyDSL above
+
+- 链接: https://github.com/sgl-project/sglang/pull/47398
+- 状态/时间: merged / 2026-11-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/gpt_oss.py`, `test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py`；关联提交 `4e864477f85c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+772/-39，可读 patch 962 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/gpt_oss.py` modified +15/-1 (16 lines); hunks: -28,6 +28,7; -52,7 +53,7; symbols: __init__，涉及 `__init__`；`test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py` added +297/-0 (297 lines); hunks: -0,0 +1,297; symbols: _flydsl_available, _dequant_mxfp4, _fp8, _reference，涉及 `_flydsl_available, _dequant_mxfp4, _fp8`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/gpt_oss.py` modified +15/-1 (16 lines); hunks: -28,6 +28,7; -52,7 +53,7; symbols: __init__
+  - `test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py` added +297/-0 (297 lines); hunks: -0,0 +1,297; symbols: _flydsl_available, _dequant_mxfp4, _fp8, _reference
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/gpt_oss.py
+@@ -28,6 +28,7 @@
++from sglang.srt.environ import envs
+@@ -52,7 +53,7 @@
+-from sglang.srt.layers.moe.topk import TopK
++from sglang.srt.layers.moe.topk import TopK, TopKOutputFormat
+@@ -90,6 +91,7 @@
++    is_gfx1250_supported,
+diff -- test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py
+@@ -0,0 +1,297 @@
++"""gfx1250 GPT-OSS W4A8 MoE with SGLANG_GFX1250_W4A8_FLYDSL: FlyDSL a8w4 from
++SGLANG_GFX1250_W4A8_FLYDSL_MIN_TOKENS tokens up, gluon below it over zero-copy
++views of the same (FlyDSL-layout) weights.
++Synthetic MXFP4 experts with gpt-oss's hidden size 2880, which is not a
++multiple of 128: FlyDSL's weights are padded to 3072 and the gluon views cut at
++2944. The intermediate size is the TP1 one (2880) and the TP2 one (1440).
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/gpt_oss.py` modified +15/-1
+  - tests: `test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py` added +297/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #54712 - [Perf] [SM90] gpt_oss: Use Marlin MXFP4 MoE runner and support block-sharded TP
+
+- 链接: https://github.com/sgl-project/sglang/pull/54712
+- 状态/时间: merged / 2026-12-05
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py`；关联提交 `d41c75c4ea15`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+8/-3，可读 patch 27 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` modified +2/-2 (4 lines); hunks: -69,10 +69,10 @@ def _gpt_oss_overrides(server_args: Any, hf_config: Any) ->...; symbols: _gpt_oss_overrides，涉及 `_gpt_oss_overrides`。
+- 代码 diff 细节:
+  - `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` modified +2/-2 (4 lines); hunks: -69,10 +69,10 @@ def _gpt_oss_overrides(server_args: Any, hf_config: Any) ->...; symbols: _gpt_oss_overrides
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/arg_groups/model_overrides/gpt_oss.py
+@@ -69,10 +69,10 @@ def _gpt_oss_overrides(server_args: Any, hf_config: Any) -> dict:
+-            overrides["moe_runner_backend"] = "flashinfer_mxfp4"
++            overrides["moe_runner_backend"] = "marlin"
+-                "enabling FlashInfer CUTLASS MXFP4 MOE kernel."
++                "enabling Marlin MXFP4 MOE kernel."
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` modified +2/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

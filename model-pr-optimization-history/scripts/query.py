@@ -18,6 +18,28 @@ LANG_TO_FILES = {
 }
 
 
+# Checkpoint IDs and implementation class names can join words or add versions.
+CHECKPOINT_ALIASES = {
+    "reflectionbeam": "beam",
+    "reflectionaibeam": "beam",
+    "musespark": "muse-spark",
+    "museglimmer": "muse-glimmer",
+    "ernie55": "ernie55",
+    "gigachat": "gigachat",
+    "interns2": "intern-s2",
+    "loopcoder": "iquest",
+    "iquest": "iquest",
+    "liquidailfm": "lfm",
+    "lfm2": "lfm",
+    "lfm3": "lfm",
+    "minicpm": "minicpm",
+    "unlimitedocr": "unlimited-ocr",
+    "paddleocrvl": "paddleocr-vl",
+    "mistrallarge4": "mistral-large-4",
+    "nemotronshortcut": "nemotron-shortcut",
+}
+
+
 @dataclass(frozen=True)
 class Doc:
     framework: str
@@ -53,7 +75,15 @@ def _preferred_model_slug(query: str) -> str | None:
         return "qwen3-coder"
     if "qwen3-vl" in normalized or "qwen-vl" in normalized or "qwen3-omni" in normalized:
         return "qwen-vlm-omni-asr"
-    if re.search(r"(?:^|[/\-\s])qwen3-\d", normalized) or "qwen/qwen3" in normalized:
+    if "qwen3.6" in normalized:
+        return "qwen36"
+    if "qwen3.8-27b" in normalized:
+        return "qwen35"
+    compact = re.sub(r"[^a-z0-9]+", "", normalized)
+    for alias, slug in CHECKPOINT_ALIASES.items():
+        if alias in compact:
+            return slug
+    if re.search(r"(?:^|[/\-\s])qwen3-\d", normalized):
         return "qwen3-core"
     return None
 
@@ -70,8 +100,12 @@ def _model_dirs(framework: str, selected: str | None) -> list[Path]:
         return []
     if selected:
         target = root / _slugify(selected)
-        if target.exists():
+        if target.is_dir():
             return [target]
+        preferred = _preferred_model_slug(selected)
+        if preferred:
+            target = root / preferred
+            return [target] if target.is_dir() else []
         tokens = _tokenize(selected)
         return [
             path
@@ -153,7 +187,7 @@ def _matching_lines(doc: Doc, terms: list[str], limit: int = 6) -> list[str]:
     return fallback
 
 
-def _search(docs: list[Doc], query: str, limit: int) -> None:
+def _search(docs: list[Doc], query: str, limit: int, paths_only: bool = False) -> None:
     terms = _tokenize(query)
     if not terms:
         for doc in docs[:limit]:
@@ -166,9 +200,12 @@ def _search(docs: list[Doc], query: str, limit: int) -> None:
         for doc in docs
         if (score := _score(doc, terms, preferred_model)) > 0
     ]
-    scored.sort(key=lambda item: (-item[0], str(item[1].path)))
+    scored.sort(key=lambda item: (item[1].model != preferred_model, -item[0], str(item[1].path)))
 
     for score, doc in scored[:limit]:
+        if paths_only:
+            print(doc.path.relative_to(ROOT))
+            continue
         print(f"## {doc.framework}/{doc.model} ({doc.path.name}) score={score}")
         print(f"Read: {doc.path.relative_to(ROOT)}")
         for line in _matching_lines(doc, terms):
@@ -198,18 +235,21 @@ def main() -> int:
         _list_models(args.framework)
         return 0
 
-    docs = _docs(args.framework, args.model, args.lang)
-    if args.paths_only:
+    query = " ".join(args.query).strip()
+    selected = args.model
+    if args.paths_only and not selected and query:
+        selected = _preferred_model_slug(query)
+    docs = _docs(args.framework, selected, args.lang)
+    if args.paths_only and (not query or selected and not args.model):
         _print_paths(docs)
         return 0
 
-    query = " ".join(args.query).strip()
     if not query and args.model:
         query = args.model
     if not query:
         parser.error("provide a query, --model, --paths-only, or --list")
 
-    _search(docs, query, args.limit)
+    _search(docs, query, args.limit, paths_only=args.paths_only)
     return 0
 
 

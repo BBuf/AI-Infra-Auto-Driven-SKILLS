@@ -4,16 +4,19 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
+| `recipes/models/Qwen/Qwen3.6-27B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#63830](https://github.com/vllm-project/vllm/pull/63830), [#65044](https://github.com/vllm-project/vllm/pull/65044), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#68110](https://github.com/vllm-project/vllm/pull/68110), [#68901](https://github.com/vllm-project/vllm/pull/68901) |
+| `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#63830](https://github.com/vllm-project/vllm/pull/63830), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#68901](https://github.com/vllm-project/vllm/pull/68901) |
 | `tests/evals/gsm8k/configs/humming/Qwen3.6-35B-A3B-NVFP4-humming.yaml` | [#41652](https://github.com/vllm-project/vllm/pull/41652) |
-| `tests/lora/test_qwen36_moe_lora.py` | [#42242](https://github.com/vllm-project/vllm/pull/42242) |
+| `tests/lora/test_qwen36_moe_lora.py` | [#42242](https://github.com/vllm-project/vllm/pull/42242), [#67964](https://github.com/vllm-project/vllm/pull/67964), [#68884](https://github.com/vllm-project/vllm/pull/68884) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 2
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 10
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 2
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 10
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -21,6 +24,14 @@
 | --- | --- | --- | --- | --- |
 | 2026-05-18 | [#42242](https://github.com/vllm-project/vllm/pull/42242) | merged | [LoRA] Support 2D and 3D MoE LoRA adapter at the same time | `tests/lora/test_qwen36_moe_lora.py`, `vllm/entrypoints/openai/models/serving.py`, `vllm/lora/layers/fused_moe.py` |
 | 2026-07-06 | [#41652](https://github.com/vllm-project/vllm/pull/41652) | merged | [Quantization] add humming moe backend to all dense/moe oracles | `tests/evals/gsm8k/configs/humming/Qwen3.6-35B-A3B-NVFP4-humming.yaml`, `vllm/model_executor/kernels/linear/scaled_mm/humming.py`, `vllm/model_executor/layers/fused_moe/oracle/int_wna16.py` |
+| 2026-10-17 | [#61302](https://github.com/vllm-project/vllm/pull/61302) | merged | [Doc] Host model recipes in recipes/ | `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` |
+| 2026-11-02 | [#65044](https://github.com/vllm-project/vllm/pull/65044) | merged | [Doc] Move the Ascend content of the recipes to vllm-ascend overlays | `recipes/models/Qwen/Qwen3.6-27B.yaml` |
+| 2026-11-12 | [#67071](https://github.com/vllm-project/vllm/pull/67071) | merged | [Doc][Tests] Stop setting `gpu_memory_utilization` in most extensible KV cache cases | `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml`, `vllm/entrypoints/llm.py` |
+| 2026-11-17 | [#68110](https://github.com/vllm-project/vllm/pull/68110) | merged | [Recipe] Refresh nightly requirements after v0.34.0 | `recipes/models/Qwen/Qwen3.6-27B.yaml` |
+| 2026-11-17 | [#67964](https://github.com/vllm-project/vllm/pull/67964) | merged | [CI] Only use trust_remote_code for checkpoints that need it | `tests/lora/test_qwen36_moe_lora.py`, `.buildkite/lm-eval-harness/configs/DeepSeek-V2-Lite-Chat.yaml`, `.buildkite/lm-eval-harness/configs/DeepSeek-V4-Flash-MXFP4.yaml` |
+| 2026-11-20 | [#63830](https://github.com/vllm-project/vllm/pull/63830) | merged | [Core][Mamba] Remove mamba_cache_mode | `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml`, `vllm/model_executor/models/config.py` |
+| 2026-11-23 | [#68884](https://github.com/vllm-project/vllm/pull/68884) | merged | [CI] Use test runner for sampling and LoRA tests | `tests/lora/test_qwen36_moe_lora.py` |
+| 2026-11-24 | [#68901](https://github.com/vllm-project/vllm/pull/68901) | merged | [Recipes][XPU] Add validated 8192-token context defaults for some Qwen, Nemotron-3-Nano, and GPT-OSS models on Arc Pro B60/B70 | `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` |
 
 ## 逐 PR diff 审计卡
 
@@ -109,6 +120,246 @@ diff -- vllm/model_executor/layers/fused_moe/oracle/int_wna16.py
   - tests: `tests/evals/gsm8k/configs/humming/Qwen3.6-35B-A3B-NVFP4-humming.yaml` added +10/-0
   - runtime: `vllm/model_executor/kernels/linear/scaled_mm/humming.py` added +156/-0; `vllm/model_executor/layers/fused_moe/oracle/int_wna16.py` modified +111/-21; `vllm/model_executor/layers/fused_moe/oracle/int8.py` modified +82/-1; `vllm/model_executor/layers/fused_moe/oracle/fp8.py` modified +81/-0; `vllm/model_executor/kernels/linear/nvfp4/humming.py` added +73/-0; `vllm/model_executor/layers/fused_moe/oracle/nvfp4.py` modified +69/-1
 - 验证与风险: diff 自带测试面 `tests/evals/gsm8k/configs/humming/Qwen2-1.5B-Instruct-FP8W8-humming-act-fp8.yaml`, `tests/evals/gsm8k/configs/humming/Qwen2-1.5B-Instruct-FP8W8-humming.yaml`, `tests/evals/gsm8k/configs/humming/Qwen3-0.6B-MXFP8-humming-act-fp8.yaml`, `tests/evals/gsm8k/configs/humming/Qwen3-0.6B-MXFP8-humming.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #61302 - [Doc] Host model recipes in recipes/
+
+- 链接: https://github.com/vllm-project/vllm/pull/61302
+- 状态/时间: merged / 2026-10-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml`；关联提交 `b51564864122`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 193 个文件，+44859/-6，可读 patch 45089 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `recipes/models/Qwen/Qwen3.6-27B.yaml` added +637/-0 (637 lines); hunks: -0,0 +1,637；`recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` added +381/-0 (381 lines); hunks: -0,0 +1,381。
+- 代码 diff 细节:
+  - `recipes/models/Qwen/Qwen3.6-27B.yaml` added +637/-0 (637 lines); hunks: -0,0 +1,637
+  - `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` added +381/-0 (381 lines); hunks: -0,0 +1,381
+- 关键代码摘录:
+
+```diff
+diff -- recipes/models/Qwen/Qwen3.6-27B.yaml
+@@ -0,0 +1,637 @@
++meta:
++  title: "Qwen3.6-27B"
++  slug: "Qwen3.6-27b"
++  provider: "Qwen"
++  description: "Qwen3.6 dense multimodal model (27B) with gated delta networks hybrid attention, MTP, and 262K context"
++  date_added: 2026-04-22
+diff -- recipes/models/Qwen/Qwen3.6-35B-A3B.yaml
+@@ -0,0 +1,381 @@
++meta:
++  title: "Qwen3.6-35B-A3B"
++  slug: "qwen3.6-35b-a3b"
++  provider: "Qwen"
++  description: "Smaller Qwen3.6 multimodal MoE model (35B total / 3B active) with BF16, FP8, and NVIDIA NVFP4 variants"
++  date_added: 2026-04-16
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `recipes/models/Qwen/Qwen3.6-27B.yaml` added +637/-0; `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` added +381/-0
+- 验证与风险: 该 PR 主要落在文档/示例 `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #65044 - [Doc] Move the Ascend content of the recipes to vllm-ascend overlays
+
+- 链接: https://github.com/vllm-project/vllm/pull/65044
+- 状态/时间: merged / 2026-11-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/Qwen/Qwen3.6-27B.yaml`；关联提交 `7fc467825d43`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 11 个文件，+10/-814，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +0/-114 (114 lines)。
+- 代码 diff 细节:
+  - `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +0/-114 (114 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +0/-114
+- 验证与风险: 该 PR 主要落在文档/示例 `recipes/models/Qwen/Qwen3.6-27B.yaml`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #67071 - [Doc][Tests] Stop setting `gpu_memory_utilization` in most extensible KV cache cases
+
+- 链接: https://github.com/vllm-project/vllm/pull/67071
+- 状态/时间: merged / 2026-11-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml`；关联提交 `3b95523ed904`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 153 个文件，+199/-462，可读 patch 2952 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +0/-8 (8 lines); hunks: -136,8 +136,6 @@ variants:; -173,8 +171,6 @@ variants:；`recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` modified +0/-6 (6 lines); hunks: -156,8 +156,6 @@ variants:; -181,8 +179,6 @@ variants:；`vllm/entrypoints/llm.py` modified +4/-0 (4 lines); hunks: -110,6 +110,10 @@ class LLM(; symbols: LLM，涉及 `LLM`；`vllm/config/cache.py` modified +8/-1 (9 lines); hunks: -224,7 +224,14 @@ class CacheConfig:; symbols: CacheConfig, device_memory_utilization，涉及 `CacheConfig, device_memory_utilization`。
+- 代码 diff 细节:
+  - `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +0/-8 (8 lines); hunks: -136,8 +136,6 @@ variants:; -173,8 +171,6 @@ variants:
+  - `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` modified +0/-6 (6 lines); hunks: -156,8 +156,6 @@ variants:; -181,8 +179,6 @@ variants:
+  - `vllm/entrypoints/llm.py` modified +4/-0 (4 lines); hunks: -110,6 +110,10 @@ class LLM(; symbols: LLM
+  - `vllm/config/cache.py` modified +8/-1 (9 lines); hunks: -224,7 +224,14 @@ class CacheConfig:; symbols: CacheConfig, device_memory_utilization
+  - `vllm/v1/core/kv_cache_planning.py` modified +7/-2 (9 lines); hunks: -1498,14 +1498,19 @@ def _auto_fit_max_model_len(; symbols: _auto_fit_max_model_len
+- 关键代码摘录:
+
+```diff
+diff -- recipes/models/Qwen/Qwen3.6-27B.yaml
+@@ -136,8 +136,6 @@ variants:
+-          - "--gpu-memory-utilization"
+-          - "0.92"
+@@ -173,8 +171,6 @@ variants:
+-          - "--gpu-memory-utilization"
+-          - "0.9"
+@@ -194,8 +190,6 @@ variants:
+diff -- recipes/models/Qwen/Qwen3.6-35B-A3B.yaml
+@@ -156,8 +156,6 @@ variants:
+-          - "--gpu-memory-utilization"
+-          - "0.92"
+@@ -181,8 +179,6 @@ variants:
+-          - "--gpu-memory-utilization"
+-          - "0.9"
+@@ -209,8 +205,6 @@ variants:
+diff -- vllm/entrypoints/llm.py
+@@ -110,6 +110,10 @@ class LLM(
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +0/-8; `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` modified +0/-6
+  - runtime: `vllm/entrypoints/llm.py` modified +4/-0; `vllm/config/cache.py` modified +8/-1; `vllm/v1/core/kv_cache_planning.py` modified +7/-2; `vllm/v1/worker/gpu/pool/pooling_runner.py` modified +1/-2
+- 验证与风险: runtime 路径改动集中在 `vllm/entrypoints/llm.py`, `vllm/config/cache.py`, `vllm/v1/core/kv_cache_planning.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #68110 - [Recipe] Refresh nightly requirements after v0.34.0
+
+- 链接: https://github.com/vllm-project/vllm/pull/68110
+- 状态/时间: merged / 2026-11-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/Qwen/Qwen3.6-27B.yaml`；关联提交 `96b0d1466d6b`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 22 个文件，+102/-168，可读 patch 851 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +3/-4 (7 lines); hunks: -4,7 +4,7 @@ meta:; -127,7 +127,6 @@ variants:。
+- 代码 diff 细节:
+  - `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +3/-4 (7 lines); hunks: -4,7 +4,7 @@ meta:; -127,7 +127,6 @@ variants:
+- 关键代码摘录:
+
+```diff
+diff -- recipes/models/Qwen/Qwen3.6-27B.yaml
+@@ -4,7 +4,7 @@ meta:
+-  date_updated: 2026-10-12
++  date_updated: 2026-11-17
+@@ -127,7 +127,6 @@ variants:
+-    nightly_required: true
+@@ -246,7 +245,7 @@ guide: |
+-  - **NVFP4 vLLM version:** >= 0.28.0 (currently nightly). 0.24.0 loads the
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +3/-4
+- 验证与风险: 该 PR 主要落在文档/示例 `recipes/models/Qwen/Qwen3.6-27B.yaml`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #67964 - [CI] Only use trust_remote_code for checkpoints that need it
+
+- 链接: https://github.com/vllm-project/vllm/pull/67964
+- 状态/时间: merged / 2026-11-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/lora/test_qwen36_moe_lora.py`；关联提交 `891a2d787efb`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 168 个文件，+225/-497，可读 patch 2980 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/lora/test_qwen36_moe_lora.py` modified +0/-1 (1 lines); hunks: -68,7 +68,6 @@ def _run_mixed_2d_3d_lora_test(; symbols: _run_mixed_2d_3d_lora_test，涉及 `_run_mixed_2d_3d_lora_test`；`.buildkite/lm-eval-harness/configs/DeepSeek-V2-Lite-Chat.yaml` modified +0/-1 (1 lines); hunks: -10,4 +10,3 @@ tasks:；`.buildkite/lm-eval-harness/configs/DeepSeek-V4-Flash-MXFP4.yaml` modified +0/-1 (1 lines); hunks: -16,7 +16,6 @@ max_model_len: 8192；`.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16.yaml` modified +0/-1 (1 lines); hunks: -12,4 +12,3 @@ max_model_len: 262144。
+- 代码 diff 细节:
+  - `tests/lora/test_qwen36_moe_lora.py` modified +0/-1 (1 lines); hunks: -68,7 +68,6 @@ def _run_mixed_2d_3d_lora_test(; symbols: _run_mixed_2d_3d_lora_test
+  - `.buildkite/lm-eval-harness/configs/DeepSeek-V2-Lite-Chat.yaml` modified +0/-1 (1 lines); hunks: -10,4 +10,3 @@ tasks:
+  - `.buildkite/lm-eval-harness/configs/DeepSeek-V4-Flash-MXFP4.yaml` modified +0/-1 (1 lines); hunks: -16,7 +16,6 @@ max_model_len: 8192
+  - `.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16.yaml` modified +0/-1 (1 lines); hunks: -12,4 +12,3 @@ max_model_len: 262144
+  - `.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8-xpu.yaml` modified +0/-1 (1 lines); hunks: -13,4 +13,3 @@ kv_cache_dtype: fp8
+- 关键代码摘录:
+
+```diff
+diff -- tests/lora/test_qwen36_moe_lora.py
+@@ -68,7 +68,6 @@ def _run_mixed_2d_3d_lora_test(
+-        trust_remote_code=True,
+diff -- .buildkite/lm-eval-harness/configs/DeepSeek-V2-Lite-Chat.yaml
+@@ -10,4 +10,3 @@ tasks:
+-trust_remote_code: True
+diff -- .buildkite/lm-eval-harness/configs/DeepSeek-V4-Flash-MXFP4.yaml
+@@ -16,7 +16,6 @@ max_model_len: 8192
+-trust_remote_code: true
+diff -- .buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16.yaml
+@@ -12,4 +12,3 @@ max_model_len: 262144
+-trust_remote_code: true
+diff -- .buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8-xpu.yaml
+@@ -13,4 +13,3 @@ kv_cache_dtype: fp8
+-trust_remote_code: true
+diff -- .buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8.yaml
+@@ -14,4 +14,3 @@ kv_cache_dtype: fp8
+-trust_remote_code: true
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/lora/test_qwen36_moe_lora.py` modified +0/-1
+  - runtime: `.buildkite/lm-eval-harness/configs/DeepSeek-V2-Lite-Chat.yaml` modified +0/-1; `.buildkite/lm-eval-harness/configs/DeepSeek-V4-Flash-MXFP4.yaml` modified +0/-1; `.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16.yaml` modified +0/-1; `.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8-xpu.yaml` modified +0/-1; `.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8.yaml` modified +0/-1
+- 验证与风险: 选中的变更文件包含测试 `tests/lora/test_qwen36_moe_lora.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #63830 - [Core][Mamba] Remove mamba_cache_mode
+
+- 链接: https://github.com/vllm-project/vllm/pull/63830
+- 状态/时间: merged / 2026-11-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml`；关联提交 `9a4930a79784`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 116 个文件，+535/-555，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +1/-1 (2 lines)；`recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` modified +1/-1 (2 lines)；`vllm/model_executor/models/config.py` modified +2/-16 (18 lines)；`vllm/model_executor/warmup/replayssm_warmup.py` modified +10/-5 (15 lines)。
+- 代码 diff 细节:
+  - `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +1/-1 (2 lines)
+  - `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` modified +1/-1 (2 lines)
+  - `vllm/model_executor/models/config.py` modified +2/-16 (18 lines)
+  - `vllm/model_executor/warmup/replayssm_warmup.py` modified +10/-5 (15 lines)
+  - `vllm/model_executor/layers/attention/attention.py` modified +9/-0 (9 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +1/-1; `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` modified +1/-1
+  - runtime: `vllm/model_executor/models/config.py` modified +2/-16; `vllm/model_executor/warmup/replayssm_warmup.py` modified +10/-5; `vllm/model_executor/layers/attention/attention.py` modified +9/-0; `vllm/model_executor/layers/attention/mla_attention.py` modified +7/-0; `vllm/model_executor/layers/mamba/gdn/qwen_gdn_linear_attn.py` modified +3/-3; `vllm/models/kimi_k3/nvidia/kda_metadata.py` modified +3/-3
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/config.py`, `vllm/model_executor/warmup/replayssm_warmup.py`, `vllm/model_executor/layers/attention/attention.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #68884 - [CI] Use test runner for sampling and LoRA tests
+
+- 链接: https://github.com/vllm-project/vllm/pull/68884
+- 状态/时间: merged / 2026-11-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/lora/test_qwen36_moe_lora.py`；关联提交 `ee1d07c7b2c3`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 22 个文件，+861/-801，可读 patch 2584 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/lora/test_qwen36_moe_lora.py` modified +54/-49 (103 lines); hunks: -51,13 +51,14 @@ def _generate(llm: vllm.LLM, lora_request) -> list[str]:; -74,64 +75,66 @@ def _run_mixed_2d_3d_lora_test(; symbols: _generate, _run_mixed_2d_3d_lora_test, test_qwen36_moe_mixed_2d_3d_lora_tp2，涉及 `_generate, _run_mixed_2d_3d_lora_test, test_qwen36_moe_mixed_2d_3d_lora_tp2`。
+- 代码 diff 细节:
+  - `tests/lora/test_qwen36_moe_lora.py` modified +54/-49 (103 lines); hunks: -51,13 +51,14 @@ def _generate(llm: vllm.LLM, lora_request) -> list[str]:; -74,64 +75,66 @@ def _run_mixed_2d_3d_lora_test(; symbols: _generate, _run_mixed_2d_3d_lora_test, test_qwen36_moe_mixed_2d_3d_lora_tp2
+- 关键代码摘录:
+
+```diff
+diff -- tests/lora/test_qwen36_moe_lora.py
+@@ -51,13 +51,14 @@ def _generate(llm: vllm.LLM, lora_request) -> list[str]:
++    vllm_runner,
+-    llm = vllm.LLM(
+-        model=MODEL_PATH,
++    with vllm_runner(
++        MODEL_PATH,
+@@ -74,64 +75,66 @@ def _run_mixed_2d_3d_lora_test(
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/lora/test_qwen36_moe_lora.py` modified +54/-49
+- 验证与风险: 选中的变更文件包含测试 `tests/lora/test_qwen36_moe_lora.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #68901 - [Recipes][XPU] Add validated 8192-token context defaults for some Qwen, Nemotron-3-Nano, and GPT-OSS models on Arc Pro B60/B70
+
+- 链接: https://github.com/vllm-project/vllm/pull/68901
+- 状态/时间: merged / 2026-11-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml`；关联提交 `03a905b941a2`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 10 个文件，+115/-0，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +8/-0 (8 lines)；`recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` modified +8/-0 (8 lines)。
+- 代码 diff 细节:
+  - `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +8/-0 (8 lines)
+  - `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` modified +8/-0 (8 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +8/-0; `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` modified +8/-0
+- 验证与风险: 该 PR 主要落在文档/示例 `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
 ## 补漏结论
 

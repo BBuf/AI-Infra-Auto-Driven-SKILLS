@@ -4,23 +4,24 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Meituan/LongCat-2.0.mdx` | 无直接 PR 号提交 |
-| `docs/src/snippets/configs/meituan-longcat/longcat-2.0-benchmarks.jsx` | 无直接 PR 号提交 |
-| `docs/src/snippets/configs/meituan-longcat/longcat-2.0.jsx` | 无直接 PR 号提交 |
+| `docs/cookbook/autoregressive/Meituan/LongCat-2.0.mdx` | 未匹配到收录的 PR |
+| `docs/src/snippets/configs/LongCat/longcat-image.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/configs/meituan-longcat/longcat-2.0-benchmarks.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/configs/meituan-longcat/longcat-2.0.jsx` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/meituan-longcat--LongCat-2.0-FP8.json` | 未匹配到收录的 PR |
 | `python/sglang/srt/configs/longcat_flash.py` | [#9824](https://github.com/sgl-project/sglang/pull/9824), [#17838](https://github.com/sgl-project/sglang/pull/17838), [#30275](https://github.com/sgl-project/sglang/pull/30275) |
-| `python/sglang/srt/models/longcat_flash.py` | [#9824](https://github.com/sgl-project/sglang/pull/9824), [#9916](https://github.com/sgl-project/sglang/pull/9916), [#14007](https://github.com/sgl-project/sglang/pull/14007), [#14161](https://github.com/sgl-project/sglang/pull/14161), [#17838](https://github.com/sgl-project/sglang/pull/17838), [#30247](https://github.com/sgl-project/sglang/pull/30247), [#30275](https://github.com/sgl-project/sglang/pull/30275), [#31311](https://github.com/sgl-project/sglang/pull/31311), [#40799](https://github.com/sgl-project/sglang/pull/40799), [#41436](https://github.com/sgl-project/sglang/pull/41436) |
-| `python/sglang/srt/models/longcat_flash_nextn.py` | [#9824](https://github.com/sgl-project/sglang/pull/9824), [#9916](https://github.com/sgl-project/sglang/pull/9916), [#32125](https://github.com/sgl-project/sglang/pull/32125) |
-| `test/registered/e2e/models_large/test_longcat_flash_lite_fp8.py` | 无直接 PR 号提交 |
-| `test/registered/unit/layer_boundary/test_longcat_flash_shortcut.py` | 无直接 PR 号提交 |
-| `test/registered/unit/models/test_longcat_flash_router_hpc_gemm.py` | [#30247](https://github.com/sgl-project/sglang/pull/30247) |
+| `python/sglang/srt/models/longcat_flash.py` | [#9824](https://github.com/sgl-project/sglang/pull/9824), [#9916](https://github.com/sgl-project/sglang/pull/9916), [#14007](https://github.com/sgl-project/sglang/pull/14007), [#14161](https://github.com/sgl-project/sglang/pull/14161), [#17838](https://github.com/sgl-project/sglang/pull/17838), [#30247](https://github.com/sgl-project/sglang/pull/30247), [#30275](https://github.com/sgl-project/sglang/pull/30275), [#31311](https://github.com/sgl-project/sglang/pull/31311), [#40799](https://github.com/sgl-project/sglang/pull/40799), [#41436](https://github.com/sgl-project/sglang/pull/41436), [#47917](https://github.com/sgl-project/sglang/pull/47917) |
+| `python/sglang/srt/models/longcat_flash_nextn.py` | [#9824](https://github.com/sgl-project/sglang/pull/9824), [#9916](https://github.com/sgl-project/sglang/pull/9916), [#32125](https://github.com/sgl-project/sglang/pull/32125), [#47917](https://github.com/sgl-project/sglang/pull/47917) |
+| `test/registered/e2e/models_large/test_longcat_flash_lite_fp8.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 11
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- git 追溯 PR 数: 12
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 11
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 12
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -37,6 +38,7 @@
 | 2026-07-24 | [#32125](https://github.com/sgl-project/sglang/pull/32125) | merged | ci: add LongCat-Flash-Lite-FP8 8-GPU nightly test + fix NextN rope_theta | `python/sglang/srt/models/longcat_flash_nextn.py` |
 | 2026-09-23 | [#40799](https://github.com/sgl-project/sglang/pull/40799) | merged | [Fix] Avoid duplicate residual in LongCat MoE shortcut | `python/sglang/srt/models/longcat_flash.py` |
 | 2026-09-27 | [#41436](https://github.com/sgl-project/sglang/pull/41436) | merged | [Fix] LongCat-Flash under attention DP: branch and merge the dense FFNs through the communicators | `python/sglang/srt/models/longcat_flash.py` |
+| 2026-11-10 | [#47917](https://github.com/sgl-project/sglang/pull/47917) | merged | [Feat] [NPU] longcat: Support Longcat2.0 for arch22 NPU | `python/sglang/srt/models/longcat_flash.py`, `python/sglang/srt/models/longcat_flash_nextn.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -379,6 +381,42 @@ diff -- python/sglang/srt/models/longcat_flash.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/longcat_flash.py` modified +21/-56
 - 验证与风险: diff 自带测试面 `test/registered/unit/layers/test_communicator_ffn_exit.py`, `test/registered/unit/layers/test_declared_decoder_boundary.py`, `test/registered/unit/models/test_longcat_flash_shortcut.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #47917 - [Feat] [NPU] longcat: Support Longcat2.0 for arch22 NPU
+
+- 链接: https://github.com/sgl-project/sglang/pull/47917
+- 状态/时间: merged / 2026-11-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/longcat_flash.py`, `python/sglang/srt/models/longcat_flash_nextn.py`；关联提交 `2d93fbfe5115`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 10 个文件，+376/-72，可读 patch 839 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/longcat_flash.py` modified +56/-8 (64 lines); hunks: -32,6 +32,7; -42,7 +43,6; symbols: __init__, forward，涉及 `__init__, forward`；`python/sglang/srt/models/longcat_flash_nextn.py` modified +54/-8 (62 lines); hunks: -43,6 +43,7; -78,7 +79,7; symbols: __init__, forward, LongcatFlashModelNextN，涉及 `__init__, forward, LongcatFlashModelNextN`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/longcat_flash.py` modified +56/-8 (64 lines); hunks: -32,6 +32,7; -42,7 +43,6; symbols: __init__, forward
+  - `python/sglang/srt/models/longcat_flash_nextn.py` modified +54/-8 (62 lines); hunks: -43,6 +43,7; -78,7 +79,7; symbols: __init__, forward, LongcatFlashModelNextN
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/longcat_flash.py
+@@ -32,6 +32,7 @@
++import re
+@@ -42,7 +43,6 @@
+-from sglang.kernels.ops.moe.ep_moe_kernels import zero_experts_compute_triton
+@@ -59,6 +59,7 @@
++from sglang.srt.layers.layer_boundary.ops import move_rows
+@@ -72,6 +73,7 @@
+diff -- python/sglang/srt/models/longcat_flash_nextn.py
+@@ -43,6 +43,7 @@
++from sglang.srt.layers.attention.index_topk_share import IndexTopKShareState
+@@ -78,7 +79,7 @@
+-from sglang.srt.runtime_context import get_stream
++from sglang.srt.runtime_context import get_parallel, get_stream
+@@ -145,11 +146,16 @@ def __init__(
+-            quant_config=quant_config,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/longcat_flash.py` modified +56/-8; `python/sglang/srt/models/longcat_flash_nextn.py` modified +54/-8
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/longcat_flash.py`, `python/sglang/srt/models/longcat_flash_nextn.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

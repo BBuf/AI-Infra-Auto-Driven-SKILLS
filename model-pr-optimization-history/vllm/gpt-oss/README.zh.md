@@ -4,45 +4,54 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `tests/evals/gpt_oss/README.md` | 无直接 PR 号提交 |
+| `recipes/models/openai/gpt-oss-120b.yaml` | [#70982](https://github.com/vllm-project/vllm/pull/70982), [#71095](https://github.com/vllm-project/vllm/pull/71095) |
+| `recipes/models/openai/gpt-oss-20b.yaml` | [#68901](https://github.com/vllm-project/vllm/pull/68901), [#71095](https://github.com/vllm-project/vllm/pull/71095) |
+| `rust/src/chat/tests/grammar_replay/gpt-oss-20b.json` | [#71095](https://github.com/vllm-project/vllm/pull/71095) |
+| `rust/src/chat/tests/grammar_replay/gpt-oss-20b.txt` | [#71095](https://github.com/vllm-project/vllm/pull/71095) |
+| `tests/evals/gpt_oss/README.md` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/__init__.py` | [#24920](https://github.com/vllm-project/vllm/pull/24920) |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-baseline.yaml` | 无直接 PR 号提交 |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-bf16-cutlass.yaml` | 无直接 PR 号提交 |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-bf16-trtllm.yaml` | 无直接 PR 号提交 |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-mxfp8-cutlass.yaml` | 无直接 PR 号提交 |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-marlin.yaml` | 无直接 PR 号提交 |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-baseline.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-bf16-cutlass.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-bf16-trtllm.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-mxfp8-cutlass.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-humming-mxfp4-mxfp8.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-marlin.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-baseline.yaml` | [#36179](https://github.com/vllm-project/vllm/pull/36179) |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-aiter.yaml` | 无直接 PR 号提交 |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-triton.yaml` | 无直接 PR 号提交 |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-fp8-triton.yaml` | 无直接 PR 号提交 |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-sm100-fi-mxfp4-mxfp8-trtllm.yaml` | 无直接 PR 号提交 |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-sm120.yaml` | 无直接 PR 号提交 |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-aiter.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-triton.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-fp8-triton.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-sm100-fi-mxfp4-mxfp8-trtllm-deepep-v2.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-sm100-fi-mxfp4-mxfp8-trtllm.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-sm120.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-xpu-baseline.yaml` | [#48703](https://github.com/vllm-project/vllm/pull/48703) |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-xpu-triton-attn.yaml` | [#48703](https://github.com/vllm-project/vllm/pull/48703) |
-| `tests/evals/gpt_oss/configs/models-b200.txt` | 无直接 PR 号提交 |
+| `tests/evals/gpt_oss/configs/models-b200-deepep-v2.txt` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/models-b200.txt` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/models-gfx942.txt` | [#36179](https://github.com/vllm-project/vllm/pull/36179) |
 | `tests/evals/gpt_oss/configs/models-gfx950.txt` | [#36179](https://github.com/vllm-project/vllm/pull/36179), [#38292](https://github.com/vllm-project/vllm/pull/38292) |
-| `tests/evals/gpt_oss/configs/models-h100.txt` | 无直接 PR 号提交 |
-| `tests/evals/gpt_oss/configs/models-spark.txt` | 无直接 PR 号提交 |
+| `tests/evals/gpt_oss/configs/models-h100.txt` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/models-spark.txt` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/models-xpu.txt` | [#48703](https://github.com/vllm-project/vllm/pull/48703) |
 | `tests/evals/gpt_oss/conftest.py` | [#24920](https://github.com/vllm-project/vllm/pull/24920) |
-| `tests/evals/gpt_oss/run_gpqa_eval.py` | 无直接 PR 号提交 |
+| `tests/evals/gpt_oss/run_gpqa_eval.py` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/test_gpqa_correctness.py` | [#24920](https://github.com/vllm-project/vllm/pull/24920), [#26030](https://github.com/vllm-project/vllm/pull/26030) |
-| `tests/evals/gsm8k/configs/humming/gpt-oss-20b-humming-act-fp8.yaml` | 无直接 PR 号提交 |
-| `tests/evals/gsm8k/configs/humming/gpt-oss-20b-humming.yaml` | 无直接 PR 号提交 |
+| `tests/evals/gsm8k/configs/gpt-oss-20b-AITER-W4A16-DEP2-ROCm.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/humming/gpt-oss-20b-humming-act-fp8.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/humming/gpt-oss-20b-humming.yaml` | 未匹配到收录的 PR |
 | `tests/kernels/moe/test_gpt_oss_triton_kernels.py` | [#22421](https://github.com/vllm-project/vllm/pull/22421), [#29008](https://github.com/vllm-project/vllm/pull/29008), [#37683](https://github.com/vllm-project/vllm/pull/37683), [#39007](https://github.com/vllm-project/vllm/pull/39007), [#45457](https://github.com/vllm-project/vllm/pull/45457), [#55934](https://github.com/vllm-project/vllm/pull/55934) |
-| `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` | [#52209](https://github.com/vllm-project/vllm/pull/52209) |
+| `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` | [#52209](https://github.com/vllm-project/vllm/pull/52209), [#65353](https://github.com/vllm-project/vllm/pull/65353) |
 | `tests/models/quantization/test_gpt_oss.py` | [#29008](https://github.com/vllm-project/vllm/pull/29008), [#35806](https://github.com/vllm-project/vllm/pull/35806), [#35887](https://github.com/vllm-project/vllm/pull/35887), [#36174](https://github.com/vllm-project/vllm/pull/36174), [#43571](https://github.com/vllm-project/vllm/pull/43571) |
 | `vllm/model_executor/layers/fused_moe/experts/gpt_oss_triton_kernels_moe.py` | [#39007](https://github.com/vllm-project/vllm/pull/39007), [#43135](https://github.com/vllm-project/vllm/pull/43135), [#45457](https://github.com/vllm-project/vllm/pull/45457), [#55934](https://github.com/vllm-project/vllm/pull/55934) |
-| `vllm/model_executor/models/gpt_oss.py` | [#22327](https://github.com/vllm-project/vllm/pull/22327), [#22401](https://github.com/vllm-project/vllm/pull/22401), [#22446](https://github.com/vllm-project/vllm/pull/22446), [#22508](https://github.com/vllm-project/vllm/pull/22508), [#22538](https://github.com/vllm-project/vllm/pull/22538), [#22678](https://github.com/vllm-project/vllm/pull/22678), [#22948](https://github.com/vllm-project/vllm/pull/22948), [#22951](https://github.com/vllm-project/vllm/pull/22951), [#23613](https://github.com/vllm-project/vllm/pull/23613), [#23680](https://github.com/vllm-project/vllm/pull/23680), [#23807](https://github.com/vllm-project/vllm/pull/23807), [#23815](https://github.com/vllm-project/vllm/pull/23815), ... (32 total) |
+| `vllm/model_executor/models/gpt_oss.py` | [#22327](https://github.com/vllm-project/vllm/pull/22327), [#22401](https://github.com/vllm-project/vllm/pull/22401), [#22446](https://github.com/vllm-project/vllm/pull/22446), [#22508](https://github.com/vllm-project/vllm/pull/22508), [#22538](https://github.com/vllm-project/vllm/pull/22538), [#22678](https://github.com/vllm-project/vllm/pull/22678), [#22948](https://github.com/vllm-project/vllm/pull/22948), [#22951](https://github.com/vllm-project/vllm/pull/22951), [#23613](https://github.com/vllm-project/vllm/pull/23613), [#23680](https://github.com/vllm-project/vllm/pull/23680), [#23807](https://github.com/vllm-project/vllm/pull/23807), [#23815](https://github.com/vllm-project/vllm/pull/23815), ... (34 total) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 47
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 52
 - 原文档显式引用补充 PR 数: 22
-- 当前文档总 PR 数: 69
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 74
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -117,6 +126,11 @@
 | 2026-08-23 | [#52209](https://github.com/vllm-project/vllm/pull/52209) | merged | Add routed expert loading for gpt-oss | `vllm/model_executor/models/gpt_oss.py`, `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` |
 | 2026-08-29 | [#45457](https://github.com/vllm-project/vllm/pull/45457) | merged | [Perf] Reuse topk SparseMatrix routing metadata in GPT-OSS MoE forward | `vllm/model_executor/layers/fused_moe/experts/gpt_oss_triton_kernels_moe.py`, `tests/kernels/moe/test_gpt_oss_triton_kernels.py` |
 | 2026-09-17 | [#55934](https://github.com/vllm-project/vllm/pull/55934) | merged | [ROCm] triton+triton_kernels 3.8 mxfp4 MoE support (gpt-oss + DeepSeek-V4) | `vllm/model_executor/layers/fused_moe/experts/gpt_oss_triton_kernels_moe.py`, `tests/kernels/moe/test_gpt_oss_triton_kernels.py` |
+| 2026-10-14 | [#61257](https://github.com/vllm-project/vllm/pull/61257) | merged | [Model Runner V2] Enable batch-sharded sampling for GPT-OSS | `vllm/model_executor/models/gpt_oss.py` |
+| 2026-11-18 | [#65353](https://github.com/vllm-project/vllm/pull/65353) | merged | [Bugfix][gpt-oss] Split streamed MXFP4 experts in whole blocks across TP; keep the caller's w2_bias | `vllm/model_executor/models/gpt_oss.py`, `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` |
+| 2026-11-24 | [#68901](https://github.com/vllm-project/vllm/pull/68901) | merged | [Recipes][XPU] Add validated 8192-token context defaults for some Qwen, Nemotron-3-Nano, and GPT-OSS models on Arc Pro B60/B70 | `recipes/models/openai/gpt-oss-20b.yaml` |
+| 2026-12-01 | [#70982](https://github.com/vllm-project/vllm/pull/70982) | merged | [Recipe][XPU] Exclude unsupported AMD GPT-OSS-120B variant from Intel Arc GPUs | `recipes/models/openai/gpt-oss-120b.yaml` |
+| 2026-12-02 | [#71095](https://github.com/vllm-project/vllm/pull/71095) | merged | [Rust Frontend] Parse gpt-oss output with a Harmony unified parser and drop `oss-harmony` | `recipes/models/openai/gpt-oss-20b.yaml`, `recipes/models/openai/gpt-oss-120b.yaml`, `rust/src/chat/tests/grammar_replay/gpt-oss-20b.json` |
 
 ## 逐 PR diff 审计卡
 
@@ -2306,6 +2320,130 @@ diff -- tests/kernels/moe/test_gpt_oss_triton_kernels.py
   - runtime: `vllm/model_executor/layers/fused_moe/experts/gpt_oss_triton_kernels_moe.py` modified +176/-38
   - tests: `tests/kernels/moe/test_gpt_oss_triton_kernels.py` modified +1/-2
 - 验证与风险: diff 自带测试面 `tests/kernels/moe/test_gpt_oss_triton_kernels.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #61257 - [Model Runner V2] Enable batch-sharded sampling for GPT-OSS
+
+- 链接: https://github.com/vllm-project/vllm/pull/61257
+- 状态/时间: merged / 2026-10-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/gpt_oss.py`；关联提交 `2c74fd1873e3`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+118/-37，可读 patch 215 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/gpt_oss.py` modified +3/-0 (3 lines); hunks: -1482,6 +1482,9 @@ def compute_logits(self, hidden_states: torch.Tensor) -> t...; symbols: compute_logits, compute_logits_local, load_weights，涉及 `compute_logits, compute_logits_local, load_weights`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/gpt_oss.py` modified +3/-0 (3 lines); hunks: -1482,6 +1482,9 @@ def compute_logits(self, hidden_states: torch.Tensor) -> t...; symbols: compute_logits, compute_logits_local, load_weights
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/gpt_oss.py
+@@ -1482,6 +1482,9 @@ def compute_logits(self, hidden_states: torch.Tensor) -> torch.Tensor:
++    def compute_logits_local(self, hidden_states: torch.Tensor) -> torch.Tensor:
++        return self.logits_processor(self.lm_head, hidden_states, skip_gather=True)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/gpt_oss.py` modified +3/-0
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/gpt_oss.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #65353 - [Bugfix][gpt-oss] Split streamed MXFP4 experts in whole blocks across TP; keep the caller's w2_bias
+
+- 链接: https://github.com/vllm-project/vllm/pull/65353
+- 状态/时间: merged / 2026-11-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py`, `vllm/model_executor/models/gpt_oss.py`；关联提交 `a156bb084381`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+88/-61，可读 patch 250 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/gpt_oss.py` modified +29/-45 (74 lines); hunks: -82,6 +82,9; -200,16 +203,21 @@ def forward(; symbols: _get_weight_loader, forward, GptOssRoutedExperts, _narrow_for_rank，涉及 `_get_weight_loader, forward, GptOssRoutedExperts`；`tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` modified +58/-15 (73 lines); hunks: -19,13 +19,15 @@ def __init__(; -125,28 +127,69 @@ def test_streamed_gate_up_bias_tp_slice() -> None:; symbols: __init__, test_streamed_gate_up_bias_tp_slice, test_streamed_quantized_expert_layout, test_streamed_nvfp4_expert_layout，涉及 `__init__, test_streamed_gate_up_bias_tp_slice, test_streamed_quantized_expert_layout`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/gpt_oss.py` modified +29/-45 (74 lines); hunks: -82,6 +82,9; -200,16 +203,21 @@ def forward(; symbols: _get_weight_loader, forward, GptOssRoutedExperts, _narrow_for_rank
+  - `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` modified +58/-15 (73 lines); hunks: -19,13 +19,15 @@ def __init__(; -125,28 +127,69 @@ def test_streamed_gate_up_bias_tp_slice() -> None:; symbols: __init__, test_streamed_gate_up_bias_tp_slice, test_streamed_quantized_expert_layout, test_streamed_nvfp4_expert_layout
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/gpt_oss.py
+@@ -82,6 +82,9 @@
++_MXFP4_WEIGHT_DTYPES = ("gpt_oss_mxfp4", "mxfp4")
+@@ -200,16 +203,21 @@ def forward(
+-    @staticmethod
+-    def _narrow_for_rank(
+-        loaded_weight: torch.Tensor,
+-        dim: int,
+diff -- tests/model_executor/model_loader/test_gpt_oss_weight_loading.py
+@@ -19,13 +19,15 @@ def __init__(
++        intermediate_size: int = 4,
+-            moe_parallel_config=SimpleNamespace(tp_size=2, tp_rank=tp_rank)
++            moe_parallel_config=SimpleNamespace(tp_size=2, tp_rank=tp_rank),
++            intermediate_size=intermediate_size,
+@@ -125,28 +127,69 @@ def test_streamed_gate_up_bias_tp_slice() -> None:
+-@pytest.mark.parametrize("case", ["mxfp4", "nvfp4"])
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/gpt_oss.py` modified +29/-45
+  - tests: `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` modified +58/-15
+- 验证与风险: 选中的变更文件包含测试 `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #68901 - [Recipes][XPU] Add validated 8192-token context defaults for some Qwen, Nemotron-3-Nano, and GPT-OSS models on Arc Pro B60/B70
+
+- 链接: https://github.com/vllm-project/vllm/pull/68901
+- 状态/时间: merged / 2026-11-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/openai/gpt-oss-20b.yaml`；关联提交 `03a905b941a2`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 10 个文件，+115/-0，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `recipes/models/openai/gpt-oss-20b.yaml` modified +9/-0 (9 lines)。
+- 代码 diff 细节:
+  - `recipes/models/openai/gpt-oss-20b.yaml` modified +9/-0 (9 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `recipes/models/openai/gpt-oss-20b.yaml` modified +9/-0
+- 验证与风险: 该 PR 主要落在文档/示例 `recipes/models/openai/gpt-oss-20b.yaml`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #70982 - [Recipe][XPU] Exclude unsupported AMD GPT-OSS-120B variant from Intel Arc GPUs
+
+- 链接: https://github.com/vllm-project/vllm/pull/70982
+- 状态/时间: merged / 2026-12-01
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/openai/gpt-oss-120b.yaml`；关联提交 `760b17929490`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+2/-0，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `recipes/models/openai/gpt-oss-120b.yaml` modified +2/-0 (2 lines)。
+- 代码 diff 细节:
+  - `recipes/models/openai/gpt-oss-120b.yaml` modified +2/-0 (2 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `recipes/models/openai/gpt-oss-120b.yaml` modified +2/-0
+- 验证与风险: 该 PR 主要落在文档/示例 `recipes/models/openai/gpt-oss-120b.yaml`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #71095 - [Rust Frontend] Parse gpt-oss output with a Harmony unified parser and drop `oss-harmony`
+
+- 链接: https://github.com/vllm-project/vllm/pull/71095
+- 状态/时间: merged / 2026-12-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/openai/gpt-oss-120b.yaml`, `recipes/models/openai/gpt-oss-20b.yaml`, `rust/src/chat/tests/grammar_replay/gpt-oss-20b.json`, `rust/src/chat/tests/grammar_replay/gpt-oss-20b.txt`；关联提交 `92b74f8e8763`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 24 个文件，+5255/-1145，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `recipes/models/openai/gpt-oss-20b.yaml` modified +5/-2 (7 lines)；`recipes/models/openai/gpt-oss-120b.yaml` modified +4/-2 (6 lines)；`rust/src/chat/tests/grammar_replay/gpt-oss-20b.json` added +2995/-0 (2995 lines)；`rust/src/chat/tests/grammar_replay/gpt-oss-20b.txt` added +143/-0 (143 lines)。
+- 代码 diff 细节:
+  - `recipes/models/openai/gpt-oss-20b.yaml` modified +5/-2 (7 lines)
+  - `recipes/models/openai/gpt-oss-120b.yaml` modified +4/-2 (6 lines)
+  - `rust/src/chat/tests/grammar_replay/gpt-oss-20b.json` added +2995/-0 (2995 lines)
+  - `rust/src/chat/tests/grammar_replay/gpt-oss-20b.txt` added +143/-0 (143 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `recipes/models/openai/gpt-oss-20b.yaml` modified +5/-2; `recipes/models/openai/gpt-oss-120b.yaml` modified +4/-2
+  - tests: `rust/src/chat/tests/grammar_replay/gpt-oss-20b.json` added +2995/-0; `rust/src/chat/tests/grammar_replay/gpt-oss-20b.txt` added +143/-0
+- 验证与风险: 选中的变更文件包含测试 `rust/src/chat/tests/grammar_replay/gpt-oss-20b.json`, `rust/src/chat/tests/grammar_replay/gpt-oss-20b.txt`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

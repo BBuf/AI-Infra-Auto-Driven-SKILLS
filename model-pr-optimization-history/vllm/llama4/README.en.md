@@ -7,21 +7,22 @@
 | `examples/tool_chat_template_llama4_json.jinja` | [#16428](https://github.com/vllm-project/vllm/pull/16428) |
 | `examples/tool_chat_template_llama4_pythonic.jinja` | [#16463](https://github.com/vllm-project/vllm/pull/16463), [#17917](https://github.com/vllm-project/vllm/pull/17917) |
 | `tests/models/multimodal/processing/test_llama4.py` | [#16113](https://github.com/vllm-project/vllm/pull/16113) |
-| `tests/models/multimodal/processing/test_mllama4.py` | no direct PR-number commit |
-| `tests/tool_parsers/test_llama4_pythonic_tool_parser.py` | no direct PR-number commit |
+| `tests/models/multimodal/processing/test_mllama4.py` | [#67813](https://github.com/vllm-project/vllm/pull/67813) |
+| `tests/tool_parsers/test_llama4_pythonic_tool_parser.py` | no retained PR matched this path |
 | `vllm/model_executor/layers/rotary_embedding/llama4_vision_rope.py` | [#25145](https://github.com/vllm-project/vllm/pull/25145), [#25889](https://github.com/vllm-project/vllm/pull/25889), [#26790](https://github.com/vllm-project/vllm/pull/26790), [#30709](https://github.com/vllm-project/vllm/pull/30709) |
-| `vllm/model_executor/models/llama4.py` | [#16113](https://github.com/vllm-project/vllm/pull/16113), [#16311](https://github.com/vllm-project/vllm/pull/16311), [#16439](https://github.com/vllm-project/vllm/pull/16439), [#16512](https://github.com/vllm-project/vllm/pull/16512), [#16801](https://github.com/vllm-project/vllm/pull/16801), [#17315](https://github.com/vllm-project/vllm/pull/17315), [#19997](https://github.com/vllm-project/vllm/pull/19997), [#20419](https://github.com/vllm-project/vllm/pull/20419), [#20788](https://github.com/vllm-project/vllm/pull/20788), [#21499](https://github.com/vllm-project/vllm/pull/21499), [#22691](https://github.com/vllm-project/vllm/pull/22691), [#22701](https://github.com/vllm-project/vllm/pull/22701), ... (20 total) |
-| `vllm/model_executor/models/llama4_eagle.py` | [#20591](https://github.com/vllm-project/vllm/pull/20591), [#20788](https://github.com/vllm-project/vllm/pull/20788), [#27136](https://github.com/vllm-project/vllm/pull/27136), [#29926](https://github.com/vllm-project/vllm/pull/29926) |
-| `vllm/model_executor/models/mllama4.py` | [#16113](https://github.com/vllm-project/vllm/pull/16113), [#16201](https://github.com/vllm-project/vllm/pull/16201), [#16365](https://github.com/vllm-project/vllm/pull/16365), [#16746](https://github.com/vllm-project/vllm/pull/16746), [#18368](https://github.com/vllm-project/vllm/pull/18368), [#20419](https://github.com/vllm-project/vllm/pull/20419), [#22021](https://github.com/vllm-project/vllm/pull/22021), [#22107](https://github.com/vllm-project/vllm/pull/22107), [#25961](https://github.com/vllm-project/vllm/pull/25961), [#28602](https://github.com/vllm-project/vllm/pull/28602), [#30709](https://github.com/vllm-project/vllm/pull/30709), [#35147](https://github.com/vllm-project/vllm/pull/35147), ... (15 total) |
-| `vllm/tool_parsers/llama4_pythonic_tool_parser.py` | no direct PR-number commit |
+| `vllm/model_executor/models/llama4.py` | [#16113](https://github.com/vllm-project/vllm/pull/16113), [#16311](https://github.com/vllm-project/vllm/pull/16311), [#16439](https://github.com/vllm-project/vllm/pull/16439), [#16512](https://github.com/vllm-project/vllm/pull/16512), [#16801](https://github.com/vllm-project/vllm/pull/16801), [#17315](https://github.com/vllm-project/vllm/pull/17315), [#19997](https://github.com/vllm-project/vllm/pull/19997), [#20419](https://github.com/vllm-project/vllm/pull/20419), [#20788](https://github.com/vllm-project/vllm/pull/20788), [#21499](https://github.com/vllm-project/vllm/pull/21499), [#22691](https://github.com/vllm-project/vllm/pull/22691), [#22701](https://github.com/vllm-project/vllm/pull/22701), ... (21 total) |
+| `vllm/model_executor/models/llama4_eagle.py` | [#20591](https://github.com/vllm-project/vllm/pull/20591), [#20788](https://github.com/vllm-project/vllm/pull/20788), [#27136](https://github.com/vllm-project/vllm/pull/27136), [#29926](https://github.com/vllm-project/vllm/pull/29926), [#57633](https://github.com/vllm-project/vllm/pull/57633) |
+| `vllm/model_executor/models/mllama4.py` | [#16113](https://github.com/vllm-project/vllm/pull/16113), [#16201](https://github.com/vllm-project/vllm/pull/16201), [#16365](https://github.com/vllm-project/vllm/pull/16365), [#16746](https://github.com/vllm-project/vllm/pull/16746), [#18368](https://github.com/vllm-project/vllm/pull/18368), [#20419](https://github.com/vllm-project/vllm/pull/20419), [#22021](https://github.com/vllm-project/vllm/pull/22021), [#22107](https://github.com/vllm-project/vllm/pull/22107), [#25961](https://github.com/vllm-project/vllm/pull/25961), [#28602](https://github.com/vllm-project/vllm/pull/28602), [#30709](https://github.com/vllm-project/vllm/pull/30709), [#35147](https://github.com/vllm-project/vllm/pull/35147), ... (16 total) |
+| `vllm/tool_parsers/llama4_pythonic_tool_parser.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 40
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 43
 - Extra PRs preserved from existing docs: 20
-- Total PRs in this document: 60
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 63
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -87,6 +88,9 @@
 | 2026-06-12 | [#40660](https://github.com/vllm-project/vllm/pull/40660) | merged | [MM][Perf][CG] Support ViT full cudagraphs for mllama4 | `vllm/model_executor/models/mllama4.py` |
 | 2026-06-15 | [#44645](https://github.com/vllm-project/vllm/pull/44645) | merged | [Bugfix] Stream Llama4 weight loading to avoid host-OOM with copy-returning loaders | `vllm/model_executor/models/mllama4.py`, `vllm/model_executor/models/llama4.py` |
 | 2026-06-16 | [#43586](https://github.com/vllm-project/vllm/pull/43586) | merged | [MM][Perf][CG] Support dual-path ViT full CUDA graph for DeepSeek-OCR | `vllm/model_executor/models/deepseek_ocr.py`, `docs/design/cuda_graphs_multimodal.md`, `tests/models/multimodal/generation/test_vit_cudagraph.py` |
+| 2026-10-09 | [#57633](https://github.com/vllm-project/vllm/pull/57633) | merged | [Bugfix][Spec Decode] Fix multimodal embedding merge in Llama 4 and Mistral Large 3 EAGLE drafters | `vllm/model_executor/models/llama4_eagle.py` |
+| 2026-11-10 | [#65987](https://github.com/vllm-project/vllm/pull/65987) | merged | [Bugfix] Make fused MoE expert weights contiguous before GPU copy in Llama-4 | `vllm/model_executor/models/llama4.py` |
+| 2026-11-16 | [#67813](https://github.com/vllm-project/vllm/pull/67813) | merged | [Bugfix][Multimodal] Llama 4: honor per-request max_patches | `tests/models/multimodal/processing/test_mllama4.py`, `vllm/model_executor/models/mllama4.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2108,6 +2112,97 @@ diff -- tests/models/multimodal/generation/test_vit_cudagraph.py
   - docs: `docs/design/cuda_graphs_multimodal.md` modified +63/-16; `examples/generate/multimodal/vision_language_offline.py` modified +3/-2
   - tests: `tests/models/multimodal/generation/test_vit_cudagraph.py` modified +41/-15
 - Risk and verification: The diff ships test coverage in `tests/models/multimodal/generation/test_vit_cudagraph.py`, `tests/v1/cudagraph/test_encoder_cudagraph.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #57633 - [Bugfix][Spec Decode] Fix multimodal embedding merge in Llama 4 and Mistral Large 3 EAGLE drafters
+
+- Link: https://github.com/vllm-project/vllm/pull/57633
+- Status/date: merged / 2026-10-09
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/llama4_eagle.py`; associated commits `581692cc0fd5`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +71/-5, 114 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/llama4_eagle.py` modified +21/-2 (23 lines); hunks: -36,10 +36,15; -204,7 +209,21 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__, get_language_model, embed_input_ids, forward, touching `__init__, get_language_model, embed_input_ids`.
+- Code diff details:
+  - `vllm/model_executor/models/llama4_eagle.py` modified +21/-2 (23 lines); hunks: -36,10 +36,15; -204,7 +209,21 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__, get_language_model, embed_input_ids, forward
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/llama4_eagle.py
+@@ -36,10 +36,15 @@
+-from .interfaces import SupportsMultiModal, SupportsMultiModalEmbeddings
++from .interfaces import (
++    MultiModalEmbeddings,
++    SupportsMultiModalEmbeddings,
++    _require_is_multimodal,
++)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/llama4_eagle.py` modified +21/-2
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/llama4_eagle.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #65987 - [Bugfix] Make fused MoE expert weights contiguous before GPU copy in Llama-4
+
+- Link: https://github.com/vllm-project/vllm/pull/65987
+- Status/date: merged / 2026-11-10
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/llama4.py`; associated commits `499a3d1e1e33`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +10/-0, 17 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/llama4.py` modified +10/-0 (10 lines); hunks: -522,6 +522,16 @@ def load_moe_expert_weights(; symbols: load_moe_expert_weights, touching `load_moe_expert_weights`.
+- Code diff details:
+  - `vllm/model_executor/models/llama4.py` modified +10/-0 (10 lines); hunks: -522,6 +522,16 @@ def load_moe_expert_weights(; symbols: load_moe_expert_weights
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/llama4.py
+@@ -522,6 +522,16 @@ def load_moe_expert_weights(
++            # Ensure the tensor is contiguous before the GPU transfer. The
++            # transpose/chunk/indexing above can leave it as a non-contiguous
++            # view, and copying a non-contiguous CPU tensor to GPU is much
++            # slower than copying a contiguous one. Doing this on the final
++            # sliced tensor here (rather than on the whole weight right after
++            # the transpose) avoids making the contiguous copy larger than
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/llama4.py` modified +10/-0
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/llama4.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #67813 - [Bugfix][Multimodal] Llama 4: honor per-request max_patches
+
+- Link: https://github.com/vllm-project/vllm/pull/67813
+- Status/date: merged / 2026-11-16
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_mllama4.py`, `vllm/model_executor/models/mllama4.py`; associated commits `777288d2eb12`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +65/-6, 111 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_mllama4.py` modified +47/-0 (47 lines); hunks: -9,6 +9,7; -54,3 +55,49 @@ def test_profiling(model_id: str, max_model_len: int):; symbols: test_profiling, test_processor_override, touching `test_profiling, test_processor_override`; `vllm/model_executor/models/mllama4.py` modified +18/-6 (24 lines); hunks: -559,9 +559,22 @@ def get_patch_per_chunk(vision_config: Llama4VisionConfig)...; -583,8 +596,7 @@ def _postprocess_hf_mm_data(; symbols: get_patch_per_chunk, get_max_num_tiles, get_images_kwargs, get_image_size_with_most_features, touching `get_patch_per_chunk, get_max_num_tiles, get_images_kwargs`.
+- Code diff details:
+  - `tests/models/multimodal/processing/test_mllama4.py` modified +47/-0 (47 lines); hunks: -9,6 +9,7; -54,3 +55,49 @@ def test_profiling(model_id: str, max_model_len: int):; symbols: test_profiling, test_processor_override
+  - `vllm/model_executor/models/mllama4.py` modified +18/-6 (24 lines); hunks: -559,9 +559,22 @@ def get_patch_per_chunk(vision_config: Llama4VisionConfig)...; -583,8 +596,7 @@ def _postprocess_hf_mm_data(; symbols: get_patch_per_chunk, get_max_num_tiles, get_images_kwargs, get_image_size_with_most_features
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/processing/test_mllama4.py
+@@ -9,6 +9,7 @@
++from ....conftest import ImageTestAssets
+@@ -54,3 +55,49 @@ def test_profiling(model_id: str, max_model_len: int):
++@pytest.mark.parametrize("model_id", ["meta-llama/Llama-Guard-4-12B"])
++@pytest.mark.parametrize(
++    "mm_processor_kwargs",
++    [
+diff -- vllm/model_executor/models/mllama4.py
+@@ -559,9 +559,22 @@ def get_patch_per_chunk(vision_config: Llama4VisionConfig) -> int:
+-    def get_max_num_tiles(self) -> int:
++    def get_images_kwargs(
++        self,
++        mm_processor_kwargs: Mapping[str, object] | None = None,
++    ) -> dict[str, Any]:
+-        return image_processor.max_patches
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/processing/test_mllama4.py` modified +47/-0
+  - runtime: `vllm/model_executor/models/mllama4.py` modified +18/-6
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_mllama4.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

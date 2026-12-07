@@ -4,19 +4,20 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `tests/tool_parsers/test_longcat_tool_parser.py` | 无直接 PR 号提交 |
-| `vllm/model_executor/models/longcat_flash.py` | [#23991](https://github.com/vllm-project/vllm/pull/23991), [#28891](https://github.com/vllm-project/vllm/pull/28891), [#41448](https://github.com/vllm-project/vllm/pull/41448), [#47857](https://github.com/vllm-project/vllm/pull/47857) |
-| `vllm/model_executor/models/longcat_flash_mtp.py` | [#23991](https://github.com/vllm-project/vllm/pull/23991), [#47857](https://github.com/vllm-project/vllm/pull/47857) |
+| `tests/tool_parsers/test_longcat_tool_parser.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/longcat_flash.py` | [#23991](https://github.com/vllm-project/vllm/pull/23991), [#28891](https://github.com/vllm-project/vllm/pull/28891), [#41448](https://github.com/vllm-project/vllm/pull/41448), [#47857](https://github.com/vllm-project/vllm/pull/47857), [#60080](https://github.com/vllm-project/vllm/pull/60080) |
+| `vllm/model_executor/models/longcat_flash_mtp.py` | [#23991](https://github.com/vllm-project/vllm/pull/23991), [#47857](https://github.com/vllm-project/vllm/pull/47857), [#60080](https://github.com/vllm-project/vllm/pull/60080) |
 | `vllm/model_executor/models/longcat_flash_ngram.py` | [#47857](https://github.com/vllm-project/vllm/pull/47857) |
-| `vllm/tool_parsers/longcat_tool_parser.py` | 无直接 PR 号提交 |
+| `vllm/tool_parsers/longcat_tool_parser.py` | [#60747](https://github.com/vllm-project/vllm/pull/60747) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 4
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 6
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 4
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 6
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -26,6 +27,8 @@
 | 2025-12-20 | [#28891](https://github.com/vllm-project/vllm/pull/28891) | merged | [MoE Refactor][5/N] Isolate zero expert to LongCatFlash | `vllm/model_executor/models/longcat_flash.py` |
 | 2026-05-01 | [#41448](https://github.com/vllm-project/vllm/pull/41448) | merged | Refractor longcat loading to use AutoWeightsLoader | `vllm/model_executor/models/longcat_flash.py` |
 | 2026-07-10 | [#47857](https://github.com/vllm-project/vllm/pull/47857) | merged | [Model] Add LongCat-Flash-Lite (n-gram embedding) | `vllm/model_executor/models/longcat_flash_ngram.py`, `vllm/model_executor/models/longcat_flash_mtp.py`, `vllm/model_executor/models/longcat_flash.py` |
+| 2026-10-06 | [#60080](https://github.com/vllm-project/vllm/pull/60080) | merged | [Model] LongCat-Flash: scale MLA norms while loading and drop the post-load sweep | `vllm/model_executor/models/longcat_flash.py`, `vllm/model_executor/models/longcat_flash_mtp.py` |
+| 2026-10-09 | [#60747](https://github.com/vllm-project/vllm/pull/60747) | merged | [Bugfix][Tool Parser] Use LongCat tags in the LongCat structural tag | `vllm/tool_parsers/longcat_tool_parser.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -157,6 +160,64 @@ diff -- vllm/model_executor/models/longcat_flash.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/longcat_flash_ngram.py` added +405/-0; `vllm/model_executor/models/longcat_flash_mtp.py` modified +14/-4; `vllm/model_executor/models/longcat_flash.py` modified +12/-3
 - 验证与风险: diff 自带测试面 `tests/models/registry.py`, `tests/models/utils.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #60080 - [Model] LongCat-Flash: scale MLA norms while loading and drop the post-load sweep
+
+- 链接: https://github.com/vllm-project/vllm/pull/60080
+- 状态/时间: merged / 2026-10-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/longcat_flash.py`, `vllm/model_executor/models/longcat_flash_mtp.py`；关联提交 `31e2443c9054`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+30/-104，可读 patch 223 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/longcat_flash.py` modified +28/-59 (87 lines); hunks: -58,13 +58,17; -80,6 +84,23; symbols: _scaled_weight_loader, scale_mla_lora_norms_on_load, FlashMLP, __init__，涉及 `_scaled_weight_loader, scale_mla_lora_norms_on_load, FlashMLP`；`vllm/model_executor/models/longcat_flash_mtp.py` modified +2/-45 (47 lines); hunks: -14,7 +14,6; -23,6 +22,7; symbols: __init__, forward, load_weights, _rewrite_spec_layer_name，涉及 `__init__, forward, load_weights`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/longcat_flash.py` modified +28/-59 (87 lines); hunks: -58,13 +58,17; -80,6 +84,23; symbols: _scaled_weight_loader, scale_mla_lora_norms_on_load, FlashMLP, __init__
+  - `vllm/model_executor/models/longcat_flash_mtp.py` modified +2/-45 (47 lines); hunks: -14,7 +14,6; -23,6 +22,7; symbols: __init__, forward, load_weights, _rewrite_spec_layer_name
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/longcat_flash.py
+@@ -58,13 +58,17 @@
+-from vllm.model_executor.layers.quantization.utils.int8_utils import block_dequant
+-from vllm.model_executor.model_loader.weight_utils import default_weight_loader
++from vllm.model_executor.model_loader.weight_utils import (
++    LoaderFunction,
++    composed_weight_loader,
++    default_weight_loader,
+diff -- vllm/model_executor/models/longcat_flash_mtp.py
+@@ -14,7 +14,6 @@
+-from vllm.model_executor.layers.quantization.utils.int8_utils import block_dequant
+@@ -23,6 +22,7 @@
++from .longcat_flash import scale_mla_lora_norms_on_load
+@@ -45,6 +45,7 @@ def __init__(
++        scale_mla_lora_norms_on_load(self.mtp_block.self_attn, config)
+@@ -263,50 +264,6 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Tensor]]) -> set[str]:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/longcat_flash.py` modified +28/-59; `vllm/model_executor/models/longcat_flash_mtp.py` modified +2/-45
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/longcat_flash.py`, `vllm/model_executor/models/longcat_flash_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #60747 - [Bugfix][Tool Parser] Use LongCat tags in the LongCat structural tag
+
+- 链接: https://github.com/vllm-project/vllm/pull/60747
+- 状态/时间: merged / 2026-10-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/tool_parsers/longcat_tool_parser.py`；关联提交 `e31b823bf59b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+84/-17，可读 patch 172 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/tool_parsers/longcat_tool_parser.py` modified +2/-0 (2 lines); hunks: -9,6 +9,8; symbols: LongcatFlashToolParser, __init__，涉及 `LongcatFlashToolParser, __init__`。
+- 代码 diff 细节:
+  - `vllm/tool_parsers/longcat_tool_parser.py` modified +2/-0 (2 lines); hunks: -9,6 +9,8; symbols: LongcatFlashToolParser, __init__
+- 关键代码摘录:
+
+```diff
+diff -- vllm/tool_parsers/longcat_tool_parser.py
+@@ -9,6 +9,8 @@
++    structural_tag_model = "longcat"
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/tool_parsers/longcat_tool_parser.py` modified +2/-0
+- 验证与风险: runtime 路径改动集中在 `vllm/tool_parsers/longcat_tool_parser.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

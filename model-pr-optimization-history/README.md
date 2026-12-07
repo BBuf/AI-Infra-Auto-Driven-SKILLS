@@ -20,9 +20,10 @@ validation/risk notes. SGLang, vLLM, TensorRT-LLM, and TokenSpeed entries use
 the same timeline plus per-PR diff-card format whenever a model family has
 upstream PR evidence.
 
-Model availability is framework-specific rather than a cross-framework
-promise. For example, MOSS-VL is SGLang-only and Inkling has no TensorRT-LLM
-implementation at the audited heads.
+Each framework index links both dossier languages. The PR coverage summary records
+the commit checked for that model. A quiet family can have an older final PR.
+Muse Spark has entries for all four frameworks. Muse Glimmer has separate SGLang
+and vLLM entries, and TensorRT-LLM tracks Inkling in the `modeling_v2` path.
 
 All four framework trees are rebuilt by
 `tools/rebuild_model_pr_history_from_git.py` from upstream git history. Merged
@@ -33,9 +34,10 @@ bypasses the merged cache. Hand-written dated notes (a source-head
 refresh, a backfill audit, or a reviewed kernel addendum) sit between the title
 and `Implementation File Coverage` and survive regeneration. Read them first.
 
-Open PRs are deliberately kept out of the merged-history cards until their
-diffs are manually reviewed. Regenerate `open-pr-watch.md` before long refresh
-work and treat it as a triage queue, not as a source of implemented behavior.
+Previously cited open and closed PRs retain a state-labelled timeline row when
+the upstream reference resolves. Before a long refresh, scan all open PR pages. Publish the compact watch view
+with `--preview-per-repo 12` and use `--output /tmp/open-pr-watch.md` without the
+preview option for a full local copy. Review the diff before using any open item.
 
 Generated entries labeled **not a manual audit** are PR discovery inventories.
 Read their full diffs and current callers before making optimization conclusions;

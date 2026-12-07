@@ -4,20 +4,25 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `examples/ray_serving/elastic_ep/serve_deepseek_v2.sh` | 无直接 PR 号提交 |
+| `examples/ray_serving/elastic_ep/serve_deepseek_v2.sh` | 未匹配到收录的 PR |
 | `examples/tool_chat_template_deepseekv31.jinja` | [#23454](https://github.com/vllm-project/vllm/pull/23454) |
-| `tests/tool_parsers/test_deepseekv31_tool_parser.py` | 无直接 PR 号提交 |
-| `vllm/model_executor/models/deepseek_mtp.py` | 无直接 PR 号提交 |
-| `vllm/model_executor/models/deepseek_v2.py` | 无直接 PR 号提交 |
-| `vllm/tool_parsers/deepseekv31_tool_parser.py` | 无直接 PR 号提交 |
+| `recipes/models/deepseek-ai/DeepSeek-V3.1.yaml` | 未匹配到收录的 PR |
+| `rust/src/parser/benches/deepseek_v31.rs` | 未匹配到收录的 PR |
+| `rust/src/parser/src/tool/deepseek_json/deepseek_v31.rs` | 未匹配到收录的 PR |
+| `tests/model_executor/test_deepseek_v2_sequence_parallel.py` | 未匹配到收录的 PR |
+| `tests/tool_parsers/test_deepseekv31_tool_parser.py` | [#60362](https://github.com/vllm-project/vllm/pull/60362) |
+| `vllm/model_executor/models/deepseek_mtp.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/deepseek_v2.py` | 未匹配到收录的 PR |
+| `vllm/tool_parsers/deepseekv31_tool_parser.py` | [#60362](https://github.com/vllm-project/vllm/pull/60362) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 1
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 2
 - 原文档显式引用补充 PR 数: 52
-- 当前文档总 PR 数: 53
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 54
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -76,6 +81,7 @@
 | 2026-06-19 | [#45895](https://github.com/vllm-project/vllm/pull/45895) | merged | [bugfix]Indexer init skip and MTP TopK share for iteration | `vllm/model_executor/models/deepseek_v2.py`, `vllm/model_executor/models/deepseek_mtp.py`, `vllm/model_executor/layers/attention/mla_attention.py` |
 | 2026-06-20 | [#46199](https://github.com/vllm-project/vllm/pull/46199) | merged | [Bugfix] Move extract_layer_index back inside is_v32 guard | `vllm/model_executor/models/deepseek_v2.py` |
 | 2026-06-25 | [#46651](https://github.com/vllm-project/vllm/pull/46651) | merged | [Perf] Remove redundant clone for GLM, Deepseek etc | `vllm/model_executor/models/AXK1.py`, `vllm/model_executor/models/deepseek_v2.py`, `vllm/model_executor/models/glm4_moe_lite.py` |
+| 2026-10-19 | [#60362](https://github.com/vllm-project/vllm/pull/60362) | merged | [Bugfix][Tool Parser] Parse multi-line JSON arguments in the DeepSeek V3 and V3.1 parsers | `tests/tool_parsers/test_deepseekv31_tool_parser.py`, `vllm/tool_parsers/deepseekv31_tool_parser.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2012,6 +2018,42 @@ diff -- vllm/model_executor/models/openpangu.py
 - 已读文件:
   - runtime: `vllm/model_executor/models/AXK1.py` modified +1/-1; `vllm/model_executor/models/deepseek_v2.py` modified +1/-1; `vllm/model_executor/models/glm4_moe_lite.py` modified +1/-1; `vllm/model_executor/models/openpangu.py` modified +1/-1
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/AXK1.py`, `vllm/model_executor/models/deepseek_v2.py`, `vllm/model_executor/models/glm4_moe_lite.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #60362 - [Bugfix][Tool Parser] Parse multi-line JSON arguments in the DeepSeek V3 and V3.1 parsers
+
+- 链接: https://github.com/vllm-project/vllm/pull/60362
+- 状态/时间: merged / 2026-10-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/tool_parsers/test_deepseekv31_tool_parser.py`, `vllm/tool_parsers/deepseekv31_tool_parser.py`；关联提交 `e347836d68be`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+55/-4，可读 patch 108 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/tool_parsers/test_deepseekv31_tool_parser.py` modified +22/-0 (22 lines); hunks: -1,8 +1,11; -59,3 +62,22 @@ def test_extract_tool_calls_with_multiple_tools(parser):; symbols: test_extract_tool_calls_with_multiple_tools, test_extract_tool_calls_with_multiline_arguments，涉及 `test_extract_tool_calls_with_multiple_tools, test_extract_tool_calls_with_multiline_arguments`；`vllm/tool_parsers/deepseekv31_tool_parser.py` modified +3/-2 (5 lines); hunks: -43,12 +43,13 @@ def __init__(self, tokenizer: TokenizerLike, tools: list[Too...; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `tests/tool_parsers/test_deepseekv31_tool_parser.py` modified +22/-0 (22 lines); hunks: -1,8 +1,11; -59,3 +62,22 @@ def test_extract_tool_calls_with_multiple_tools(parser):; symbols: test_extract_tool_calls_with_multiple_tools, test_extract_tool_calls_with_multiline_arguments
+  - `vllm/tool_parsers/deepseekv31_tool_parser.py` modified +3/-2 (5 lines); hunks: -43,12 +43,13 @@ def __init__(self, tokenizer: TokenizerLike, tools: list[Too...; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- tests/tool_parsers/test_deepseekv31_tool_parser.py
+@@ -1,8 +1,11 @@
++import json
++from tests.tool_parsers.utils import run_tool_extraction
+@@ -59,3 +62,22 @@ def test_extract_tool_calls_with_multiple_tools(parser):
++@pytest.mark.parametrize("streaming", [True, False])
++def test_extract_tool_calls_with_multiline_arguments(parser, streaming):
++    # The model may pretty-print the JSON arguments over several lines.
+diff -- vllm/tool_parsers/deepseekv31_tool_parser.py
+@@ -43,12 +43,13 @@ def __init__(self, tokenizer: TokenizerLike, tools: list[Tool] | None = None):
++        # The arguments may be pretty-printed over several lines.
+-            r"<｜tool▁call▁begin｜>(?P<function_name>.*?)<｜tool▁sep｜>(?P<function_arguments>.*?)<｜tool▁call▁end｜>"
++            r"<｜tool▁call▁begin｜>(?P<function_name>.*?)<｜tool▁sep｜>(?P<function_arguments>[\s\S]*?)<｜tool▁call▁end｜>"
+-            r"(?P<function_name>.*)<｜tool▁sep｜>(?P<function_arguments>.*)"
++            r"(?P<function_name>.*)<｜tool▁sep｜>(?P<function_arguments>[\s\S]*)"
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/tool_parsers/test_deepseekv31_tool_parser.py` modified +22/-0
+  - runtime: `vllm/tool_parsers/deepseekv31_tool_parser.py` modified +3/-2
+- 验证与风险: 选中的变更文件包含测试 `tests/tool_parsers/test_deepseekv31_tool_parser.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

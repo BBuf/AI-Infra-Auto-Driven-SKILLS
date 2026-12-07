@@ -4,27 +4,48 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash-VL.mdx` | [#38434](https://github.com/sgl-project/sglang/pull/38434), [#38527](https://github.com/sgl-project/sglang/pull/38527), [#38539](https://github.com/sgl-project/sglang/pull/38539), [#39419](https://github.com/sgl-project/sglang/pull/39419) |
+| `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash-VL.mdx` | [#38434](https://github.com/sgl-project/sglang/pull/38434), [#38527](https://github.com/sgl-project/sglang/pull/38527), [#38539](https://github.com/sgl-project/sglang/pull/38539), [#39419](https://github.com/sgl-project/sglang/pull/39419), [#44301](https://github.com/sgl-project/sglang/pull/44301) |
 | `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash.mdx` | [#33556](https://github.com/sgl-project/sglang/pull/33556), [#33882](https://github.com/sgl-project/sglang/pull/33882), [#34363](https://github.com/sgl-project/sglang/pull/34363), [#35861](https://github.com/sgl-project/sglang/pull/35861), [#36204](https://github.com/sgl-project/sglang/pull/36204), [#38434](https://github.com/sgl-project/sglang/pull/38434) |
 | `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-tiny.mdx` | [#34283](https://github.com/sgl-project/sglang/pull/34283), [#34395](https://github.com/sgl-project/sglang/pull/34395), [#38434](https://github.com/sgl-project/sglang/pull/38434) |
+| `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx` | [#44301](https://github.com/sgl-project/sglang/pull/44301), [#44307](https://github.com/sgl-project/sglang/pull/44307), [#52598](https://github.com/sgl-project/sglang/pull/52598) |
+| `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx` | [#52598](https://github.com/sgl-project/sglang/pull/52598), [#53082](https://github.com/sgl-project/sglang/pull/53082) |
 | `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-benchmarks.jsx` | [#33556](https://github.com/sgl-project/sglang/pull/33556), [#34363](https://github.com/sgl-project/sglang/pull/34363), [#35861](https://github.com/sgl-project/sglang/pull/35861), [#36204](https://github.com/sgl-project/sglang/pull/36204), [#36364](https://github.com/sgl-project/sglang/pull/36364) |
 | `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-vl-benchmarks.jsx` | [#38434](https://github.com/sgl-project/sglang/pull/38434), [#38527](https://github.com/sgl-project/sglang/pull/38527), [#39419](https://github.com/sgl-project/sglang/pull/39419) |
 | `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-vl.jsx` | [#38434](https://github.com/sgl-project/sglang/pull/38434), [#38527](https://github.com/sgl-project/sglang/pull/38527), [#39419](https://github.com/sgl-project/sglang/pull/39419) |
 | `docs/src/snippets/configs/inclusionAI/ling-3.0-flash.jsx` | [#33556](https://github.com/sgl-project/sglang/pull/33556), [#33882](https://github.com/sgl-project/sglang/pull/33882), [#34363](https://github.com/sgl-project/sglang/pull/34363), [#35861](https://github.com/sgl-project/sglang/pull/35861), [#36204](https://github.com/sgl-project/sglang/pull/36204), [#36364](https://github.com/sgl-project/sglang/pull/36364) |
 | `docs/src/snippets/configs/inclusionAI/ling-3.0-tiny-benchmarks.jsx` | [#34283](https://github.com/sgl-project/sglang/pull/34283), [#34395](https://github.com/sgl-project/sglang/pull/34395) |
 | `docs/src/snippets/configs/inclusionAI/ling-3.0-tiny.jsx` | [#34283](https://github.com/sgl-project/sglang/pull/34283), [#34395](https://github.com/sgl-project/sglang/pull/34395) |
+| `docs/src/snippets/configs/inclusionAI/ling-3.1-flash-benchmarks.jsx` | [#44301](https://github.com/sgl-project/sglang/pull/44301), [#44307](https://github.com/sgl-project/sglang/pull/44307) |
+| `docs/src/snippets/configs/inclusionAI/ling-3.1-flash.jsx` | [#44301](https://github.com/sgl-project/sglang/pull/44301), [#44307](https://github.com/sgl-project/sglang/pull/44307) |
+| `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx` | [#52598](https://github.com/sgl-project/sglang/pull/52598), [#53082](https://github.com/sgl-project/sglang/pull/53082) |
+| `docs/src/snippets/configs/inclusionAI/ling-3.2-air.jsx` | [#52598](https://github.com/sgl-project/sglang/pull/52598) |
+| `python/sglang/cli/_commands/inclusionAI--Ling-3.0-flash-VL-FP8.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/inclusionAI--Ling-3.0-flash-VL-fp4.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/inclusionAI--Ling-3.0-flash-VL-int4.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/inclusionAI--Ling-3.0-flash-VL.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/inclusionAI--Ling-3.0-flash-fp4.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/inclusionAI--Ling-3.0-flash-fp8.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/inclusionAI--Ling-3.0-flash-int4.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/inclusionAI--Ling-3.0-flash.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/inclusionAI--Ling-3.0-tiny-fp8.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/inclusionAI--Ling-3.0-tiny-int4.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/inclusionAI--Ling-3.0-tiny.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/inclusionAI--Ling-3.1-flash.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/inclusionAI--Ling-3.2-air.json` | [#52598](https://github.com/sgl-project/sglang/pull/52598) |
 | `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py` | [#38526](https://github.com/sgl-project/sglang/pull/38526) |
 | `python/sglang/srt/function_call/ling3_detector.py` | [#33561](https://github.com/sgl-project/sglang/pull/33561) |
 | `python/sglang/srt/models/bailing_mm_v3.py` | [#38526](https://github.com/sgl-project/sglang/pull/38526) |
-| `python/sglang/srt/models/bailing_moe_v3.py` | [#33561](https://github.com/sgl-project/sglang/pull/33561), [#36584](https://github.com/sgl-project/sglang/pull/36584), [#38526](https://github.com/sgl-project/sglang/pull/38526) |
+| `python/sglang/srt/models/bailing_moe_v3.py` | [#33561](https://github.com/sgl-project/sglang/pull/33561), [#36584](https://github.com/sgl-project/sglang/pull/36584), [#38526](https://github.com/sgl-project/sglang/pull/38526), [#48390](https://github.com/sgl-project/sglang/pull/48390) |
+| `test/registered/unit/models/test_bailing_moe_v3_shared_expert_fusion_layout.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 15
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git-traced PRs: 20
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 15
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 20
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -38,13 +59,18 @@
 | 2026-08-21 | [#35861](https://github.com/sgl-project/sglang/pull/35861) | merged | docs: add DSPARK speculative decoding option to Ling-3.0-flash cookbook | `docs/src/snippets/configs/inclusionAI/ling-3.0-flash.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash.mdx` |
 | 2026-08-24 | [#36204](https://github.com/sgl-project/sglang/pull/36204) | merged | docs: mark Ling-3.0-flash DSPARK verified for all four quantizations on H200 | `docs/src/snippets/configs/inclusionAI/ling-3.0-flash.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash.mdx` |
 | 2026-08-27 | [#33561](https://github.com/sgl-project/sglang/pull/33561) | merged | [Model] Support Ling-3.0-flash (BailingMoeV3) | `python/sglang/srt/models/bailing_moe_v3.py`, `python/sglang/srt/function_call/ling3_detector.py` |
-| 2026-08-27 | [#36584](https://github.com/sgl-project/sglang/pull/36584) | merged | Fix BailingMoeV3 reading enable_dp_lm_head off live topology instead of config | `python/sglang/srt/models/bailing_moe_v3.py` |
 | 2026-08-27 | [#36364](https://github.com/sgl-project/sglang/pull/36364) | merged | docs(cookbook): add GB10 (DGX Spark) MXFP4 cells for Ling-3.0-flash | `docs/src/snippets/configs/inclusionAI/ling-3.0-flash.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-benchmarks.jsx` |
+| 2026-08-27 | [#36584](https://github.com/sgl-project/sglang/pull/36584) | merged | Fix BailingMoeV3 reading enable_dp_lm_head off live topology instead of config | `python/sglang/srt/models/bailing_moe_v3.py` |
 | 2026-09-08 | [#38434](https://github.com/sgl-project/sglang/pull/38434) | merged | Add Ling-3.0-flash-VL cookbook | `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-vl.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-vl-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash-VL.mdx` |
 | 2026-09-08 | [#38539](https://github.com/sgl-project/sglang/pull/38539) | merged | Point Ling-3.0-flash-VL cookbook install section at the model image | `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash-VL.mdx` |
 | 2026-09-10 | [#38527](https://github.com/sgl-project/sglang/pull/38527) | merged | Add INT4 and FP4 lanes to the Ling-3.0-flash-VL cookbook | `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-vl.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-vl-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash-VL.mdx` |
 | 2026-09-16 | [#38526](https://github.com/sgl-project/sglang/pull/38526) | merged | Add Ling-3.0-flash-VL model support | `python/sglang/srt/models/bailing_mm_v3.py`, `python/sglang/srt/models/bailing_moe_v3.py`, `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py` |
 | 2026-09-18 | [#39419](https://github.com/sgl-project/sglang/pull/39419) | merged | Verify the Ling-3.0-flash-VL FP4 lane on H200 and disable shared-expert fusion in quant recipes | `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-vl.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-vl-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash-VL.mdx` |
+| 2026-10-14 | [#44301](https://github.com/sgl-project/sglang/pull/44301) | merged | [Doc] cookbook: add Ling-3.1-flash | `docs/src/snippets/configs/inclusionAI/ling-3.1-flash.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.1-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx` |
+| 2026-10-19 | [#44307](https://github.com/sgl-project/sglang/pull/44307) | merged | [Doc] cookbook: GB300 full-set accuracy and tool follow-up output for Ling-3.1-flash | `docs/src/snippets/configs/inclusionAI/ling-3.1-flash.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.1-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx` |
+| 2026-11-23 | [#52598](https://github.com/sgl-project/sglang/pull/52598) | merged | [Doc] cookbook: Add Ling-3.2-air | `docs/src/snippets/configs/inclusionAI/ling-3.2-air.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx` |
+| 2026-11-25 | [#53082](https://github.com/sgl-project/sglang/pull/53082) | merged | [Doc] cookbook: Update Ling-3.2-air MTP benchmarks | `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx` |
+| 2026-12-03 | [#48390](https://github.com/sgl-project/sglang/pull/48390) | merged | [Feat] bailing: add TP-only FP8 and native Ling3 serving support | `python/sglang/srt/models/bailing_moe_v3.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -353,29 +379,6 @@ diff -- python/sglang/srt/function_call/ling3_detector.py
   - runtime: `python/sglang/srt/models/bailing_moe_v3.py` added +1982/-0; `python/sglang/srt/function_call/ling3_detector.py` added +28/-0
 - Risk and verification: The diff ships test coverage in `test/registered/attention/test_kda_kernels.py`, `test/registered/attention/test_kda_prefill_flashkda.py`, `test/registered/kernels/test_fused_kda_conv_recurrent_verify.py`, `test/registered/unit/configs/test_model_config_shapes.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
-### PR #36584 - Fix BailingMoeV3 reading enable_dp_lm_head off live topology instead of config
-
-- Link: https://github.com/sgl-project/sglang/pull/36584
-- Status/date: merged / 2026-08-27
-- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_v3.py`; associated commits `15688fea7d8b`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +2/-2, 18 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_v3.py` modified +1/-1 (2 lines); hunks: -1333,7 +1333,7 @@ def __init__(; symbols: __init__, touching `__init__`.
-- Code diff details:
-  - `python/sglang/srt/models/bailing_moe_v3.py` modified +1/-1 (2 lines); hunks: -1333,7 +1333,7 @@ def __init__(; symbols: __init__
-- Key code excerpts:
-
-```diff
-diff -- python/sglang/srt/models/bailing_moe_v3.py
-@@ -1333,7 +1333,7 @@ def __init__(
--                    use_attn_tp_group=get_parallel().enable_dp_lm_head,
-+                    use_attn_tp_group=get_parallel().config.enable_dp_lm_head,
-```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/models/bailing_moe_v3.py` modified +1/-1
-- Risk and verification: The diff ships test coverage in `test/registered/unit/models/test_shared_experts_fusion_gates.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #36364 - docs(cookbook): add GB10 (DGX Spark) MXFP4 cells for Ling-3.0-flash
 
 - Link: https://github.com/sgl-project/sglang/pull/36364
@@ -411,6 +414,29 @@ diff -- docs/src/snippets/configs/inclusionAI/ling-3.0-flash-benchmarks.jsx
 - Extracted files (not manually reviewed):
   - docs: `docs/src/snippets/configs/inclusionAI/ling-3.0-flash.jsx` modified +29/-1; `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-benchmarks.jsx` modified +28/-0
 - Risk and verification: This is mostly docs/examples in `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-benchmarks.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.0-flash.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #36584 - Fix BailingMoeV3 reading enable_dp_lm_head off live topology instead of config
+
+- Link: https://github.com/sgl-project/sglang/pull/36584
+- Status/date: merged / 2026-08-27
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_v3.py`; associated commits `15688fea7d8b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +2/-2, 18 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_v3.py` modified +1/-1 (2 lines); hunks: -1333,7 +1333,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_v3.py` modified +1/-1 (2 lines); hunks: -1333,7 +1333,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_v3.py
+@@ -1333,7 +1333,7 @@ def __init__(
+-                    use_attn_tp_group=get_parallel().enable_dp_lm_head,
++                    use_attn_tp_group=get_parallel().config.enable_dp_lm_head,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_v3.py` modified +1/-1
+- Risk and verification: The diff ships test coverage in `test/registered/unit/models/test_shared_experts_fusion_gates.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #38434 - Add Ling-3.0-flash-VL cookbook
 
@@ -596,6 +622,190 @@ diff -- docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash-VL.mdx
 - Extracted files (not manually reviewed):
   - docs: `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-vl.jsx` modified +16/-0; `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-vl-benchmarks.jsx` modified +6/-0; `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash-VL.mdx` modified +2/-2
 - Risk and verification: This is mostly docs/examples in `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash-VL.mdx`, `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-vl-benchmarks.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-vl.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #44301 - [Doc] cookbook: add Ling-3.1-flash
+
+- Link: https://github.com/sgl-project/sglang/pull/44301
+- Status/date: merged / 2026-10-14
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash-VL.mdx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx`, `docs/src/snippets/configs/inclusionAI/ling-3.1-flash-benchmarks.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.1-flash.jsx`; associated commits `ed40c7fc66e7`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +624/-2, 650 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/inclusionAI/ling-3.1-flash.jsx` added +234/-0 (234 lines); hunks: -0,0 +1,234; symbols: hardware, touching `hardware`; `docs/src/snippets/configs/inclusionAI/ling-3.1-flash-benchmarks.jsx` added +24/-0 (24 lines); hunks: -0,0 +1,24; `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx` added +364/-0 (364 lines); hunks: -0,0 +1,364; symbols: get_weather, touching `get_weather`; `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash-VL.mdx` modified +0/-1 (1 lines); hunks: -1,7 +1,6.
+- Code diff details:
+  - `docs/src/snippets/configs/inclusionAI/ling-3.1-flash.jsx` added +234/-0 (234 lines); hunks: -0,0 +1,234; symbols: hardware
+  - `docs/src/snippets/configs/inclusionAI/ling-3.1-flash-benchmarks.jsx` added +24/-0 (24 lines); hunks: -0,0 +1,24
+  - `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx` added +364/-0 (364 lines); hunks: -0,0 +1,364; symbols: get_weather
+  - `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash-VL.mdx` modified +0/-1 (1 lines); hunks: -1,7 +1,6
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/inclusionAI/ling-3.1-flash.jsx
+@@ -0,0 +1,234 @@
++export const config = {
++  modelName: "Ling-3.1-flash",
++  supportedHardware: ["h20-3e", "h200", "h800", "h100", "b200", "gb300"],
++  groupHardware: false,
++  variants: [{ id: "default", label: "Ling-3.1-flash" }],
++  quantizations: [{ id: "fp8", label: "FP8" }],
+diff -- docs/src/snippets/configs/inclusionAI/ling-3.1-flash-benchmarks.jsx
+@@ -0,0 +1,24 @@
++export const benchmarks = [
++  {
++    match: { hw: "h200", variant: "default", quant: "fp8", strategy: "low-latency", nodes: "single" },
++    sglang_version: "dev-ling-3.1-flash",
++    speed: [
++      { workload: { dataset: "random", isl: 2048, osl: 512, max_concurrency: 1 },
+diff -- docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx
+@@ -0,0 +1,364 @@
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/inclusionAI/ling-3.1-flash.jsx` added +234/-0; `docs/src/snippets/configs/inclusionAI/ling-3.1-flash-benchmarks.jsx` added +24/-0; `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx` added +364/-0; `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash-VL.mdx` modified +0/-1
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/inclusionAI/ling-3.1-flash.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.1-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #44307 - [Doc] cookbook: GB300 full-set accuracy and tool follow-up output for Ling-3.1-flash
+
+- Link: https://github.com/sgl-project/sglang/pull/44307
+- Status/date: merged / 2026-10-19
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx`, `docs/src/snippets/configs/inclusionAI/ling-3.1-flash-benchmarks.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.1-flash.jsx`; associated commits `97857f9f96d5`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +249/-40, 434 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/inclusionAI/ling-3.1-flash.jsx` modified +161/-8 (169 lines); hunks: -1,10 +1,10; -17,7 +17,7 @@ export const config = {; `docs/src/snippets/configs/inclusionAI/ling-3.1-flash-benchmarks.jsx` modified +32/-8 (40 lines); hunks: -4,21 +4,45 @@ export const benchmarks = [; `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx` modified +56/-24 (80 lines); hunks: -22,11 +22,23 @@ Select **Docker** in the command panel to launch the matchin...; -60,6 +72,8 @@ The model has about 560B total parameters (512 routed experts...; symbols: nodes, touching `nodes`.
+- Code diff details:
+  - `docs/src/snippets/configs/inclusionAI/ling-3.1-flash.jsx` modified +161/-8 (169 lines); hunks: -1,10 +1,10; -17,7 +17,7 @@ export const config = {
+  - `docs/src/snippets/configs/inclusionAI/ling-3.1-flash-benchmarks.jsx` modified +32/-8 (40 lines); hunks: -4,21 +4,45 @@ export const benchmarks = [
+  - `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx` modified +56/-24 (80 lines); hunks: -22,11 +22,23 @@ Select **Docker** in the command panel to launch the matchin...; -60,6 +72,8 @@ The model has about 560B total parameters (512 routed experts...; symbols: nodes
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/inclusionAI/ling-3.1-flash.jsx
+@@ -1,10 +1,10 @@
+-  supportedHardware: ["h20-3e", "h200", "h800", "h100", "b200", "gb300"],
++  supportedHardware: ["h20-3e", "h200", "h800", "h100", "b200", "gb300", "mi300x", "mi325x", "mi350x", "mi355x"],
+-  strategies: [{ id: "low-latency", label: "Low-Latency" }],
++  strategies: [{ id: "low-latency", label: "Low-Latency" }, { id: "high-throughput", label: "High-Throughput" }],
+@@ -17,7 +17,7 @@ export const config = {
+-  dockerImages: { "h20-3e": "lmsysorg/sglang:dev-ling-3.1-flash", h200: "lmsysorg/sglang:dev-ling-3.1-flash", h800: "lmsysorg/sglang:dev-ling-3.1-flash", h100: "lmsysorg/sglang:de
+diff -- docs/src/snippets/configs/inclusionAI/ling-3.1-flash-benchmarks.jsx
+@@ -4,21 +4,45 @@ export const benchmarks = [
+-        ttft_ms: 217.91, tpot_ms: 3.63, tokens_per_sec_per_gpu: 156.7 },
+-      { workload: { dataset: "random", isl: 4096, osl: 512, max_concurrency: 32 },
+-        ttft_ms: 680.80, tpot_ms: 19.06, tokens_per_sec_per_gpu: 1640.8 },
++        ttft_ms: 228.0, tpot_ms: 3.35, tokens_per_sec_per_gpu: 168.3 },
+-    accuracy: { gsm8k_pct: 96.89, stop_rate_pct: 99.85 },
+-    notes: "NEXTN. Matched standard-decoding control: GSM8K 96.97%, stop rate 99.77%. bs=1 output 250.7 tok/s, acceptance length 2.61 (random) / 2.13 (real text).",
+diff -- docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx
+@@ -22,11 +22,23 @@ Select **Docker** in the command panel to launch the matching image. The **Pytho
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/inclusionAI/ling-3.1-flash.jsx` modified +161/-8; `docs/src/snippets/configs/inclusionAI/ling-3.1-flash-benchmarks.jsx` modified +32/-8; `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx` modified +56/-24
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/inclusionAI/ling-3.1-flash.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.1-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #52598 - [Doc] cookbook: Add Ling-3.2-air
+
+- Link: https://github.com/sgl-project/sglang/pull/52598
+- Status/date: merged / 2026-11-23
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx`, `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.2-air.jsx`, `python/sglang/cli/_commands/inclusionAI--Ling-3.2-air.json`; associated commits `563813c0d602`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +698/-2, 725 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/inclusionAI/ling-3.2-air.jsx` added +199/-0 (199 lines); hunks: -0,0 +1,199; `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx` added +62/-0 (62 lines); hunks: -0,0 +1,62; `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx` added +426/-0 (426 lines); hunks: -0,0 +1,426; `python/sglang/cli/_commands/inclusionAI--Ling-3.2-air.json` added +9/-0 (9 lines); hunks: -0,0 +1,9.
+- Code diff details:
+  - `docs/src/snippets/configs/inclusionAI/ling-3.2-air.jsx` added +199/-0 (199 lines); hunks: -0,0 +1,199
+  - `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx` added +62/-0 (62 lines); hunks: -0,0 +1,62
+  - `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx` added +426/-0 (426 lines); hunks: -0,0 +1,426
+  - `python/sglang/cli/_commands/inclusionAI--Ling-3.2-air.json` added +9/-0 (9 lines); hunks: -0,0 +1,9
+  - `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx` modified +0/-1 (1 lines); hunks: -1,7 +1,6
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/inclusionAI/ling-3.2-air.jsx
+@@ -0,0 +1,199 @@
++export const config = {
++  modelName: "Ling-3.2-air",
++  supportedHardware: ["b200", "gb300", "b300", "h200", "h20-3e", "h100", "h800"],
++  // One measured or model-card layout per GPU; other TP sizes are Playground overrides.
++  matchDims: [],
++  overlayDims: [
+diff -- docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx
+@@ -0,0 +1,62 @@
++export const benchmarks = [
++  {
++    match: { hw: "b200", mtp: "nextn" },
++    sglang_version: "14290c76749e7c878cb95e01a8479ad407009979",
++    latencyPercentile: "Mean",
++    notes: "2× B200, TP2, MTP (NEXTN: 3 steps, top-k 1, 4 draft tokens), native 256K-token RoPE configuration. Random prompts with fixed lengths, --flush-cache, 32 requests at con
+diff -- docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx
+@@ -0,0 +1,426 @@
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/inclusionAI/ling-3.2-air.jsx` added +199/-0; `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx` added +62/-0; `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx` added +426/-0; `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx` modified +0/-1
+  - runtime: `python/sglang/cli/_commands/inclusionAI--Ling-3.2-air.json` added +9/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/cli/_commands/inclusionAI--Ling-3.2-air.json`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #53082 - [Doc] cookbook: Update Ling-3.2-air MTP benchmarks
+
+- Link: https://github.com/sgl-project/sglang/pull/53082
+- Status/date: merged / 2026-11-25
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx`, `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx`; associated commits `b87ff3fe0ca2`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +16/-30, 93 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx` modified +6/-21 (27 lines); hunks: -1,19 +1,4; -31,18 +16,18 @@ export const benchmarks = [; `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx` modified +10/-9 (19 lines); hunks: -23,7 +23,7 @@ Select **Docker** in the command panel to launch the image on...; -119,9 +119,10 @@ import { Playground } from "/src/snippets/_playground.jsx";.
+- Code diff details:
+  - `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx` modified +6/-21 (27 lines); hunks: -1,19 +1,4; -31,18 +16,18 @@ export const benchmarks = [
+  - `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx` modified +10/-9 (19 lines); hunks: -23,7 +23,7 @@ Select **Docker** in the command panel to launch the image on...; -119,9 +119,10 @@ import { Playground } from "/src/snippets/_playground.jsx";
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx
+@@ -1,19 +1,4 @@
+-  {
+-    match: { hw: "b200", mtp: "nextn" },
+-    sglang_version: "14290c76749e7c878cb95e01a8479ad407009979",
+-    latencyPercentile: "Mean",
+-    notes: "2× B200, TP2, MTP (NEXTN: 3 steps, top-k 1, 4 draft tokens), native 256K-token RoPE configuration. Random prompts with fixed lengths, --flush-cache, 32 requests at con
+-    speed: [
+diff -- docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx
+@@ -23,7 +23,7 @@ Select **Docker** in the command panel to launch the image on the host. The **Py
+-- **Spec Decode → MTP (NEXTN)** — speculative decoding with the MTP layer built into the checkpoint, on the same layout. On the measured GPUs it is slower than standard decoding;
++- **Spec Decode → MTP (NEXTN)** — speculative decoding with the MTP layer built into the checkpoint, on the same layout. On GB300 it raised output throughput over standard decodin
+@@ -119,9 +119,10 @@ import { Playground } from "/src/snippets/_playground.jsx";
+-- Measured accept length was 2.81 on B200 TP2 and 2.79 on GB300 TP4 over full GSM8K, and 2.49 on GB300 TP4 over ShareGPT prompts (tokens per verify step, including the target's bo
++- On Blackwell GPUs, SGLang runs the MTP draft on the `trtllm_mla` attention backend with `--page-size 64` unless either is set, so every draft forward runs in a CUDA graph.
++- Measured accept length on GB300 TP4 was 2.86 over full GSM8K and 2.48 over ShareGPT prompts (tokens per verify step, including the target's bonus token). Full GSM8K accuracy wit
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx` modified +6/-21; `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx` modified +10/-9
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #48390 - [Feat] bailing: add TP-only FP8 and native Ling3 serving support
+
+- Link: https://github.com/sgl-project/sglang/pull/48390
+- Status/date: merged / 2026-12-03
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_v3.py`; associated commits `7df0542f727e`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +858/-13, 1103 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_v3.py` modified +853/-13 (866 lines); hunks: -3,6 +3,7; -16,10 +17,13; symbols: is_pp_missing_parameter, BailingMLP, requires_standalone_fp8_tail, standalone_fp8_tail_route, touching `is_pp_missing_parameter, BailingMLP, requires_standalone_fp8_tail`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_v3.py` modified +853/-13 (866 lines); hunks: -3,6 +3,7; -16,10 +17,13; symbols: is_pp_missing_parameter, BailingMLP, requires_standalone_fp8_tail, standalone_fp8_tail_route
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_v3.py
+@@ -3,6 +3,7 @@
++from functools import partial
+@@ -16,10 +17,13 @@
++    block_quant_fp8,
++from sglang.srt.configs.shared_experts import SharedExpertsConfig
++from sglang.srt.distributed.utils import get_group_rank_size
+@@ -44,6 +48,7 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_v3.py` modified +853/-13
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_v3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

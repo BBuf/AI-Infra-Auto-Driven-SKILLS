@@ -4,21 +4,22 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/InternLM/Intern-S1.mdx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/intern-s1-deployment.jsx` | 无直接 PR 号提交 |
+| `docs/cookbook/autoregressive/InternLM/Intern-S1.mdx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/intern-s1-deployment.jsx` | 未匹配到收录的 PR |
 | `python/sglang/srt/function_call/internlm_detector.py` | [#14866](https://github.com/sgl-project/sglang/pull/14866) |
 | `python/sglang/srt/models/interns1.py` | [#8350](https://github.com/sgl-project/sglang/pull/8350), [#9299](https://github.com/sgl-project/sglang/pull/9299), [#12367](https://github.com/sgl-project/sglang/pull/12367), [#28629](https://github.com/sgl-project/sglang/pull/28629) |
 | `python/sglang/srt/models/interns1pro.py` | [#18145](https://github.com/sgl-project/sglang/pull/18145) |
 | `python/sglang/srt/multimodal/processors/interns1pro.py` | [#18145](https://github.com/sgl-project/sglang/pull/18145) |
-| `test/registered/unit/models/test_interns1pro_processor.py` | 无直接 PR 号提交 |
+| `test/registered/unit/models/test_interns1pro_fope_loader_layout.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
 - git 追溯 PR 数: 6
 - 原文档显式引用补充 PR 数: 7
 - 当前文档总 PR 数: 13
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 

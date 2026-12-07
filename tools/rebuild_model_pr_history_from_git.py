@@ -79,6 +79,30 @@ TODAY = date.today().isoformat()
 DIFFUSION_MODELS = {"ltx23-hq", "qwen-image", "z-image-turbo"}
 
 MODEL_TITLES = {
+    "alpamayo2": "Alpamayo 2",
+    "beam": "Reflection Beam",
+    "cosmos3": "Cosmos 3",
+    "ergo": "Amazon Ergo",
+    "ernie55": "ERNIE 5.5 Flash",
+    "flint": "Flint",
+    "gigachat": "GigaChat 3.5/4",
+    "granite": "IBM Granite",
+    "intern-s2": "Intern-S2 Preview/Mobius",
+    "iquest": "IQuest Q1/LoopCoder",
+    "laguna": "Laguna",
+    "lfm": "LiquidAI LFM2/LFM3",
+    "llama": "Llama",
+    "minicpm": "MiniCPM / MiniCPM-V / MiniCPM-o",
+    "mistral-large-4": "Mistral Large 4",
+    "modernbert": "ModernBERT",
+    "muse-glimmer": "Muse Glimmer",
+    "muse-spark": "Muse Spark",
+    "nemotron-shortcut": "Nemotron Shortcut",
+    "paddleocr-vl": "PaddleOCR-VL",
+    "shieldgemma2": "ShieldGemma 2",
+    "step5": "Step5",
+    "unlimited-ocr": "Unlimited-OCR / Unlimited-OCR v2",
+    "xing4": "Xing 4.0",
     "deepseek-ocr": "DeepSeek OCR",
     "deepseek-ocr-2": "DeepSeek OCR 2",
     "deepseek-v3-r1": "DeepSeek V3/R1",
@@ -130,6 +154,21 @@ MODEL_TITLES = {
 
 FRAMEWORK_MODEL_ORDER = {
     "sglang": [
+        "beam",
+        "ernie55",
+        "flint",
+        "gigachat",
+        "granite",
+        "intern-s2",
+        "iquest",
+        "lfm",
+        "minicpm",
+        "modernbert",
+        "muse-glimmer",
+        "muse-spark",
+        "paddleocr-vl",
+        "unlimited-ocr",
+        "xing4",
         "deepseek-ocr",
         "deepseek-ocr-2",
         "deepseek-v3-r1",
@@ -177,6 +216,24 @@ FRAMEWORK_MODEL_ORDER = {
         "step37",
     ],
     "vllm": [
+        "alpamayo2",
+        "beam",
+        "ergo",
+        "flint",
+        "granite",
+        "intern-s2",
+        "iquest",
+        "lfm",
+        "minicpm",
+        "mistral-large-4",
+        "modernbert",
+        "muse-glimmer",
+        "muse-spark",
+        "nemotron-shortcut",
+        "paddleocr-vl",
+        "shieldgemma2",
+        "step5",
+        "unlimited-ocr",
         "deepseek-ocr",
         "deepseek-ocr-2",
         "deepseek-v3-r1",
@@ -223,6 +280,15 @@ FRAMEWORK_MODEL_ORDER = {
         "step37",
     ],
     "tensorrt_llm": [
+        "beam",
+        "cosmos3",
+        "deepseek-v41",
+        "inkling",
+        "laguna",
+        "minicpm",
+        "mistral-large-4",
+        "muse-spark",
+        "qwen-vlm-omni-asr",
         "deepseek-v3-r1",
         "deepseek-v32",
         "deepseek-v4",
@@ -240,6 +306,11 @@ FRAMEWORK_MODEL_ORDER = {
         "step37",
     ],
     "tokenspeed": [
+        "beam",
+        "deepseek-v32",
+        "dots3",
+        "llama",
+        "muse-spark",
         "deepseek-v3-r1",
         "deepseek-v4",
         "deepseek-v41",
@@ -266,6 +337,21 @@ MODEL_ORDER = sorted(
 # model-specific docs/tests that usually ship in the same support PR.
 MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
     "sglang": {
+        "beam": {"include": ["*/models/beam.py", "*/configs/beam.py", "*/model_overrides/beam.py", "*beam_fused*", "*beam_decode_gemv*", "*test_beam_10*"], "exclude": []},
+        "ernie55": {"include": ["*ernie55*", "*ernie-5.5*", "*ernie_5_5*"], "exclude": []},
+        "flint": {"include": ["*flint*"], "exclude": []},
+        "gigachat": {"include": ["*gigachat*", "*giga_chat*"], "exclude": []},
+        "granite": {"include": ["*granite*"], "exclude": []},
+        "intern-s2": {"include": ["*interns2*", "*intern-s2*", "*intern_s2*"], "exclude": []},
+        "iquest": {"include": ["*iquest*"], "exclude": []},
+        "lfm": {"include": ["*lfm2*", "*lfm3*", "*lfm-2*", "*lfm-3*"], "exclude": []},
+        "minicpm": {"include": ["*minicpm*", "*mini-cpm*"], "exclude": []},
+        "modernbert": {"include": ["*modernbert*", "*modern_bert*"], "exclude": []},
+        "muse-glimmer": {"include": ["*muse_glimmer*", "*muse-glimmer*", "*museglimmer*"], "exclude": []},
+        "muse-spark": {"include": ["*muse_spark*", "*muse-spark*", "*musespark*"], "exclude": []},
+        "paddleocr-vl": {"include": ["*paddleocr_vl*", "*paddleocr-vl*", "*paddleocrvl*"], "exclude": []},
+        "unlimited-ocr": {"include": ["*unlimited_ocr*", "*unlimited-ocr*"], "exclude": []},
+        "xing4": {"include": ["*xing4_0*", "*xing4.0*"], "exclude": []},
         "deepseek-ocr": {
             "include": ["*deepseek_ocr*", "*deepseek-ocr*", "*DeepSeek-OCR*"],
             "exclude": ["*deepseek-ocr-2*", "*deepseek-ocr-v2*", "*ocr2*"],
@@ -308,10 +394,18 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
             ],
             "exclude": ["*deepseek_v4*", "*deepseek-v4*"],
         },
-        "deepseek-v4": {"include": ["*deepseek_v4*", "*deepseek-v4*"], "exclude": []},
+        "deepseek-v4": {"include": ["*deepseek_v4*", "*deepseek-v4*", "*/attention/dsv4/*", "*test_dsv4_*"], "exclude": []},
         # DSV4.1 shares the V4 model files; subject hints keep V4.1-specific PRs.
         "deepseek-v41": {
-            "include": ["*deepseek_v41*", "*deepseek-v4.1*", "*dsv41*", "*deepseek_v4*", "*deepseek-v4*"],
+            "include": [
+                "*deepseek_v41*",
+                "*deepseek-v4.1*",
+                "*dsv41*",
+                "*deepseek_v4*",
+                "*deepseek-v4*",
+                "*deepseekv41*",
+                "test/registered/unit/entrypoints/openai/test_serving_deepseek_recipe.py",
+            ],
             "exclude": [],
         },
         "dots3": {"include": ["*dots3*", "*dots.note*", "*dots-note*"], "exclude": []},
@@ -321,19 +415,41 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
         "glm-vlm-ocr": {"include": ["*glm_ocr*", "*glm-ocr*", "*glm4v*", "*glm-vlm*", "*glm_vlm*"], "exclude": []},
         "glm45": {"include": ["*glm4_moe*", "*glm-4.5*", "*glm45*"], "exclude": ["*glm47*", "*glm-4.7*", "*glm5*"]},
         "glm46-glm47": {"include": ["*glm47*", "*glm4_moe*", "*glm-4.6*", "*glm-4.7*"], "exclude": ["*glm5*"]},
-        "glm5-glm51": {"include": ["*glm5*", "*glm-5*", "*glm51*", "*glm-5.1*", "*glm53*", "*glm-5.3*"], "exclude": []},
+        "glm5-glm51": {"include": [
+            "*glm5*",
+            "*glm-5*",
+            "*glm51*",
+            "*glm-5.1*",
+            "*glm53*",
+            "*glm-5.3*",
+            "python/sglang/kernels/ops/gemm/dsv3_fused_a_gemm.py",
+            "python/sglang/srt/hf_transformers/common.py",
+        ], "exclude": []},
         "gpt-oss": {"include": ["*gpt_oss*", "*gpt-oss*"], "exclude": []},
         "hunyuan3-preview": {
             "include": ["*hunyuan3-preview*", "*hunyuan3_preview*", "*hy3_preview*", "*hunyuan_detector*", "*hy3*"],
             "exclude": ["*hunyuan3d*", "*diffusion*", "*image_generation*"],
         },
-        "hunyuan4": {"include": ["*hunyuan_v4*", "*hunyuan-v4*", "*hy_v4*", "*hy4*"], "exclude": ["*hunyuan3d*", "*diffusion*"]},
+        "hunyuan4": {"include": [
+            "*hunyuan_v4*",
+            "*hunyuan-v4*",
+            "*hy_v4*",
+            "*hy4*",
+            "*triton_3_8_0/E=512,N=384,device_name=NVIDIA_H200,dtype=fp8_w8a8,block_shape=*.json",
+        ], "exclude": ["*hunyuan3d*", "*diffusion*"]},
         "inkling": {"include": ["*inkling*"], "exclude": []},
         "intern-s1": {"include": ["*interns1*", "*intern-s1*", "*internlm_detector*"], "exclude": []},
         "internvl35": {"include": ["*internvl*", "*intern_vit*", "*internvl35*", "*internvl3.5*"], "exclude": ["*interns1*"]},
-        "kimi": {"include": ["*kimi*", "*moonvit*"], "exclude": []},
+        "kimi": {"include": [
+            "*kimi*",
+            "*moonvit*",
+            "python/sglang/srt/model_executor/model_runner.py",
+            "python/sglang/kernels/ops/attention/attn_res_hip.py",
+            "python/sglang/srt/layers/attention/dsa/dsa_indexer_hip.py",
+            "python/sglang/srt/kernel_plugins/nvidia/binding.py",
+        ], "exclude": []},
         "ling25": {
-            "include": ["*ling-2.5*", "*ling_2_5*", "*ling-25*", "*ling25*"],
+            "include": ["*ling-2.5*", "*ling_2_5*", "*ling-25*", "*ling25*", "*bailing_moe_linear.py", "*bailing_linear_attn.py"],
             "exclude": ["*lingbot*", "*diffusion*"],
         },
         "ling3": {
@@ -352,7 +468,12 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
         "llama4": {"include": ["*llama4*", "*mllama4*"], "exclude": []},
         "longcat-flash": {"include": ["*longcat*"], "exclude": ["*diffusion*", "*longcat_video*", "*longcat-video*", "*longcat_image*"]},
         "mimo-v2-flash": {"include": ["*mimo*", "*mimo_v2_flash*"], "exclude": []},
-        "minimax": {"include": ["*minimax*"], "exclude": []},
+        "minimax": {"include": [
+            "*minimax*",
+            "test/registered/unit/disaggregation/test_mooncake_transfer_batching.py",
+            "python/sglang/kernels/ops/gemm/hopper_fp8_block_gemv.py",
+            "python/sglang/srt/mem_cache/hybrid_cache/linker_pool_assembler.py",
+        ], "exclude": []},
         "mistral-small-4": {"include": ["*mistral*", "*ministral*"], "exclude": []},
         "mixtral-quark-int4fp8-moe": {"include": ["*mixtral*", "*quark*"], "exclude": []},
         "moss-vl": {"include": ["*moss_vl*", "*moss-vl*"], "exclude": []},
@@ -371,7 +492,7 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
             ],
             "exclude": ["*qwen-image*", "*qwen_image*", "*diffusion*"],
         },
-        "qwen3-coder": {"include": ["*qwen3_coder*", "*qwen3-coder*", "*qwen3.py"], "exclude": []},
+        "qwen3-coder": {"include": ["*qwen3_coder*", "*qwen3-coder*", "*qwen3coder*", "rust/*/qwen_coder.rs", "*/models/qwen3_moe.py"], "exclude": []},
         "qwen3-core": {"include": ["*qwen3.py", "*qwen3_moe.py", "*qwen3_moe_mtp.py", "*qwen3-deployment*", "*Qwen3.mdx"], "exclude": ["*qwen3_next*", "*qwen3_5*", "*qwen35*", "*qwen36*", "*qwen38*", "*qwen3.8*", "*qwen3_8*", "*qwen3_vl*", "*qwen3_omni*", "*qwen3_asr*", "*qwen3-coder*", "*qwen-image*", "*diffusion*"]},
         "qwen3-next": {"include": ["*qwen3_next*"], "exclude": []},
         "qwen35": {"include": ["*qwen3_5*", "*qwen35*", "*qwen3.5*", "*qwen3-5*"], "exclude": ["*qwen38*", "*qwen3.8*"]},
@@ -385,18 +506,36 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
         },
         "qwen4-exp": {"include": ["*qwen4_exp*", "*qwen4-exp*", "*qwen4exp*"], "exclude": []},
         "ring25": {
-            "include": ["*ring-2.5*", "*ring_2_5*", "*ring-25*", "*ring25*"],
+            "include": ["*ring-2.5*", "*ring_2_5*", "*ring-25*", "*ring25*", "*bailing_moe_linear.py", "*bailing_linear_attn.py"],
             "exclude": ["*diffusion*", "*ring_sp*"],
         },
         "step35": {"include": ["*step3p5*", "*step-3.5*", "*step35*", "*step3_5*"], "exclude": []},
         "step37": {"include": ["*step3p7*", "*step-3.7*", "*step37*", "*step3_7*"], "exclude": []},
     },
     "vllm": {
+        "alpamayo2": {"include": ["*alpamayo2*", "*alpamayo-2*"], "exclude": []},
+        "beam": {"include": ["*/models/beam/*", "*/configs/beam.py", "*/parser/beam.py", "*/parsers/beam*", "*beam_reasoning_parser*", "*beam_tool_parser*", "*/beam/allreduce_norm.cu", "*reflection/beam-*"], "exclude": []},
+        "ergo": {"include": ["*/models/ergo/*", "*/ergo.py", "*ergo_engine*", "*/Amazon-FMR/Ergo.yaml"], "exclude": []},
+        "flint": {"include": ["*/models/flint/*", "*flint*"], "exclude": []},
+        "granite": {"include": ["*granite*"], "exclude": []},
+        "intern-s2": {"include": ["*interns2*", "*intern-s2*", "*intern_s2*"], "exclude": []},
+        "iquest": {"include": ["*iquest*"], "exclude": []},
+        "lfm": {"include": ["*lfm2*", "*lfm3*"], "exclude": []},
+        "minicpm": {"include": ["*minicpm*", "*mini-cpm*"], "exclude": []},
+        "mistral-large-4": {"include": ["*mistral_large4*", "*mistral-large-4*", "*mistral_large_4*"], "exclude": []},
+        "modernbert": {"include": ["*modernbert*", "*modern_bert*"], "exclude": []},
+        "muse-glimmer": {"include": ["*muse_glimmer*", "*muse-glimmer*"], "exclude": []},
+        "muse-spark": {"include": ["*muse_spark*", "*muse-spark*"], "exclude": []},
+        "nemotron-shortcut": {"include": ["*nemotron_shortcut*", "*nemotron-shortcut*"], "exclude": []},
+        "paddleocr-vl": {"include": ["*paddleocr_vl*", "*paddleocr-vl*"], "exclude": []},
+        "shieldgemma2": {"include": ["*shieldgemma2*", "*shieldgemma-2*"], "exclude": []},
+        "step5": {"include": ["*step5*", "*step-5*"], "exclude": []},
+        "unlimited-ocr": {"include": ["*unlimited_ocr*", "*unlimited-ocr*"], "exclude": []},
         "deepseek-ocr": {
             "include": ["*deepseek_ocr*", "*deepseek-ocr*", "*template_deepseek_ocr*"],
             "exclude": ["*deepseek_ocr2*", "*deepseek-ocr-2*", "*ocr2*"],
         },
-        "deepseek-ocr-2": {"include": ["*deepseek_ocr2*", "*deepseek-ocr-2*", "*ocr2*"], "exclude": []},
+        "deepseek-ocr-2": {"include": ["*deepseek_ocr2*", "*deepseek-ocr-2*", "*ocr2*"], "exclude": ["*unlimited_ocr*", "*unlimited-ocr*"]},
         "deepseek-v3-r1": {
             "include": ["*deepseek_v2*", "*deepseek_mtp*", "*deepseekv3*", "*deepseek-v3*", "*deepseek-r1*", "*deepseek_r1*"],
             "exclude": ["*deepseek-v3.1*", "*deepseek-v3.2*", "*deepseek_v4*", "*deepseek-v4*", "*deepseek_ocr*"],
@@ -434,7 +573,7 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
         },
         "kimi": {"include": ["*kimi*", "*moonvit*"], "exclude": []},
         "ling25": {
-            "include": ["*ling-2.5*", "*ling_2_5*", "*ling-25*", "*ling25*"],
+            "include": ["*ling-2.5*", "*ling_2_5*", "*ling-25*", "*ling25*", "*bailing_moe_linear.py", "*bailing_linear_attn.py"],
             "exclude": [],
         },
         "ling3": {
@@ -454,9 +593,9 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
         "longcat-flash": {"include": ["*longcat*"], "exclude": ["*diffusion*", "*longcat_video*", "*longcat-video*", "*longcat_image*"]},
         "mimo-v2-flash": {"include": ["*mimo*", "*mimo_v2_flash*"], "exclude": []},
         "minimax": {"include": ["*minimax*"], "exclude": []},
-        "mistral-small-4": {"include": ["*mistral*", "*ministral*"], "exclude": []},
+        "mistral-small-4": {"include": ["*mistral*", "*ministral*"], "exclude": ["*mistral_large4*", "*mistral-large-4*", "*mistral_large_4*"]},
         "mixtral-quark-int4fp8-moe": {"include": ["*mixtral*", "*quark*"], "exclude": []},
-        "nemotron-super": {"include": ["*nemotron*", "*jet_nemotron*", "*nano_nemotron*"], "exclude": []},
+        "nemotron-super": {"include": ["*nemotron*", "*jet_nemotron*", "*nano_nemotron*"], "exclude": ["*nemotron_shortcut*", "*nemotron-shortcut*"]},
         "qwen-vlm-omni-asr": {
             "include": [
                 "*qwen2_vl*",
@@ -471,7 +610,7 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
             ],
             "exclude": ["*qwen-image*", "*qwen_image*", "*diffusion*"],
         },
-        "qwen3-coder": {"include": ["*qwen3_coder*", "*qwen3-coder*", "*qwen3.py"], "exclude": []},
+        "qwen3-coder": {"include": ["*qwen3_coder*", "*qwen3-coder*", "*qwen3coder*", "rust/*/qwen_coder.rs", "*/models/qwen3_moe.py"], "exclude": []},
         "qwen3-core": {"include": ["*qwen3.py", "*qwen3_moe.py", "*qwen3_moe_mtp.py", "*qwen3_dflash.py", "*qwen3-deployment*", "*Qwen3.mdx"], "exclude": ["*qwen3_next*", "*qwen3_5*", "*qwen35*", "*qwen36*", "*qwen38*", "*qwen3.8*", "*qwen3_8*", "*qwen3_vl*", "*qwen3_omni*", "*qwen3_asr*", "*qwen3-coder*", "*qwen-image*", "*diffusion*"]},
         "qwen3-next": {"include": ["*qwen3_next*"], "exclude": []},
         "qwen35": {"include": ["*qwen3_5*", "*qwen35*", "*qwen3.5*", "*qwen3-5*"], "exclude": ["*qwen38*", "*qwen3.8*"]},
@@ -485,13 +624,35 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
         },
         "qwen4-exp": {"include": ["*qwen4_exp*", "*qwen4-exp*", "*qwen4exp*"], "exclude": []},
         "ring25": {
-            "include": ["*ring-2.5*", "*ring_2_5*", "*ring-25*", "*ring25*"],
+            "include": ["*ring-2.5*", "*ring_2_5*", "*ring-25*", "*ring25*", "*bailing_moe_linear.py", "*bailing_linear_attn.py"],
             "exclude": [],
         },
         "step35": {"include": ["*step3p5*", "*step-3.5*", "*step35*", "*step3_5*", "*step3_text*", "*step3_vl*"], "exclude": []},
         "step37": {"include": ["*step3p7*", "*step-3.7*", "*step37*", "*step3_7*"], "exclude": []},
     },
     "tensorrt_llm": {
+        "beam": {"include": [
+            "*/models/beam/*",
+            "*/checkpoints/beam/*",
+            "*/configs/beam.py",
+            "*/curated/beam-*.yaml",
+            "*deployment-guide-for-beam-*",
+            "*/defs/beam/*",
+            "*/beam_component_qa.py",
+            "*/test_beam_reasoning_parser.py",
+            "*/test_beam_structured_output.py",
+            "*/test_beam_baseline_accuracy_gate.py",
+            "tensorrt_llm/serve/extensions/beam.py",
+            "tests/integration/defs/accuracy/modeling_v2/beam/*",
+        ], "exclude": []},
+        "cosmos3": {"include": ["*cosmos3*", "*cosmos-3*", "*cosmos_3*"], "exclude": []},
+        "deepseek-v41": {"include": ["*deepseekv41*", "*deepseek_v41*", "*deepseek-v4.1*", "*deepseekv4.1*", "*dspark_v41*", "*dsv41*"], "exclude": []},
+        "inkling": {"include": ["*inkling*"], "exclude": []},
+        "laguna": {"include": ["*laguna*"], "exclude": []},
+        "minicpm": {"include": ["*minicpm*", "*mini-cpm*"], "exclude": []},
+        "mistral-large-4": {"include": ["*mistral_large4*", "*mistral_large_4*", "*mistral-large-4*"], "exclude": []},
+        "muse-spark": {"include": ["*muse_spark*", "*musespark*", "*muse-spark*"], "exclude": []},
+        "qwen-vlm-omni-asr": {"include": ["*qwen2vl*", "*qwen2_5_vl*", "*qwen3vl*", "*qwen3_vl*", "*qwen3-vl*", "*qwen2-vl*", "*qwen2.5-vl*"], "exclude": []},
         "deepseek-v3-r1": {
             "include": ["*deepseekv3*", "*deepseek_v3*", "*deepseek-v3*", "*deepseek-r1*", "*deepseek_r1*", "*dsv3*"],
             "exclude": ["*deepseek-v3.2*", "*deepseek_v32*", "*deepseekv4*", "*deepseek_v4*", "*deepseek-v4*"],
@@ -500,7 +661,15 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
             "include": ["*deepseekv3*", "*deepseek_v3*", "*deepseek-v3.2*", "*deepseek_v32*", "*dsv32*"],
             "exclude": ["*deepseekv4*", "*deepseek_v4*", "*deepseek-v4*"],
         },
-        "deepseek-v4": {"include": ["*deepseekv4*", "*deepseek_v4*", "*deepseek-v4*"], "exclude": []},
+        "deepseek-v4": {"include": [
+            "*deepseekv4*",
+            "*deepseek_v4*",
+            "*deepseek-v4*",
+            "*dsv4_*",
+            "*policy_dsv4.py",
+            "*dsv4constants.h",
+            "*fmhadsv4epiloguefusiontest.cpp",
+        ], "exclude": []},
         "exaone4": {"include": ["*exaone4*", "*exaone_moe*", "*exaone-4*", "*k-exaone*"], "exclude": []},
         "gemma4": {"include": ["*gemma4*"], "exclude": []},
         "glm5-glm51": {"include": ["*glm5*", "*glm-5*", "*glm_moe_dsa*", "*glm53*"], "exclude": []},
@@ -518,13 +687,24 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
         "step37": {"include": ["*step3p7*", "*step-3.7*", "*step37*", "*step3_7*"], "exclude": []},
     },
     "tokenspeed": {
+        "beam": {"include": ["*/models/beam.py", "*/models/beam_*.py", "*/beam_config.py", "*/test_beam_*.py", "*/recipes/beam.md"], "exclude": []},
+        "deepseek-v32": {"include": ["*deepseek_v32*", "*deepseek-v3.2*", "*dsv32*"], "exclude": []},
+        "dots3": {"include": ["*dots3*", "*dots_note*", "*dots-note*"], "exclude": []},
+        "llama": {"include": ["*/models/llama.py", "*/models/llama_eagle*.py", "*/test_llama_eagle*.py"], "exclude": []},
+        "muse-spark": {"include": [
+            "*muse_spark*",
+            "*musespark*",
+            "*muse-spark*",
+            "test/runtime/distributed/test_muse_owned_projections.py",
+            "tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_moetail_gfx950.py",
+        ], "exclude": []},
         "deepseek-v3-r1": {
             "include": ["*deepseek_v3*", "*deepseek_nextn*", "*deepseek-v3*", "*deepseek-r1*", "*deepseek_r1*"],
             "exclude": ["*deepseek_v32*", "*deepseek-v3.2*", "*deepseek_v4*", "*deepseek-v4*"],
         },
-        "deepseek-v4": {"include": ["*deepseek_v4*", "*deepseek-v4*"], "exclude": []},
+        "deepseek-v4": {"include": ["*deepseek_v4*", "*deepseek-v4*", "*dsv4_*"], "exclude": []},
         "deepseek-v41": {
-            "include": ["*deepseek_v41*", "*deepseek-v4.1*", "*dsv41*", "*deepseek_v4*", "*deepseek-v4*"],
+            "include": ["*deepseek_v41*", "*deepseek-v4.1*", "*dsv41*", "*deepseek_v4*", "*deepseek-v4*", "*deepseek-v4-1*", "*test_mhc_v41_gfx950.py"],
             "exclude": [],
         },
         "glm5-glm51": {"include": ["*glm5*", "*glm-5*", "*glm53*", "*glm_moe_dsa*"], "exclude": []},
@@ -548,6 +728,30 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
 }
 
 SUBJECT_HINTS = {
+    "alpamayo2": ["alpamayo"],
+    "beam": ["beam", "reflection beam", "[beam]", "beam-1", "beam 1"],
+    "cosmos3": ["cosmos3", "cosmos 3", "cosmos-3"],
+    "ergo": ["ergo"],
+    "ernie55": ["ernie55", "ernie 5.5", "ernie-5.5"],
+    "flint": ["flint"],
+    "gigachat": ["gigachat", "giga-chat"],
+    "granite": ["granite"],
+    "intern-s2": ["interns2", "intern-s2", "intern s2"],
+    "iquest": ["iquest", "loopcoder"],
+    "laguna": ["laguna"],
+    "lfm": ["lfm2", "lfm3", "lfm-2", "lfm-3", "liquidai"],
+    "llama": ["llama", "eagle3", "eagle4"],
+    "minicpm": ["minicpm", "mini-cpm"],
+    "mistral-large-4": ["mistral large 4", "mistral-large-4", "mistral_large4", "mistral large4", "mistrallarge4", "ml4"],
+    "modernbert": ["modernbert", "modern-bert", "modern bert"],
+    "muse-glimmer": ["muse glimmer", "muse-glimmer", "museglimmer", "muse models"],
+    "muse-spark": ["muse spark", "musespark", "muse_spark", "muse-spark", "muse models"],
+    "nemotron-shortcut": ["nemotron shortcut", "nemotron-shortcut", "nemotronshortcut"],
+    "paddleocr-vl": ["paddleocr", "paddle-ocr"],
+    "shieldgemma2": ["shieldgemma"],
+    "step5": ["step5", "step-5", "step 5"],
+    "unlimited-ocr": ["unlimited-ocr", "unlimited ocr", "unlimitedocr"],
+    "xing4": ["xing4", "xing 4", "xing-4"],
     "deepseek-ocr": ["deepseek-ocr", "deepseek ocr", "deepseek_ocr"],
     "deepseek-ocr-2": ["deepseek-ocr-2", "deepseek ocr 2", "deepseek_ocr2", "ocr2"],
     "deepseek-v3-r1": ["deepseek-v3", "deepseek v3", "deepseek-r1", "deepseek r1", "deepseekv3", "r1", "dsv3"],
@@ -601,6 +805,78 @@ SUBJECT_HINTS = {
 # shared backend (for example LoRA or quantization). Keep a narrowly scoped
 # path fallback for identifiers that cannot collide with a neighboring model.
 PATH_IDENTITY_HINTS = {
+    ("tokenspeed", "deepseek-v41"): ["deepseek_v41", "deepseek-v4.1", "deepseek-v4-1", "dsv41", "test_mhc_v41_gfx950.py"],
+    ("tokenspeed", "deepseek-v4"): ["dsv4_"],
+    ("tensorrt_llm", "deepseek-v4"): ["dsv4_", "policy_dsv4.py", "dsv4constants.h", "fmhadsv4epiloguefusiontest.cpp"],
+    ("sglang", "qwen35"): ["/srt/models/qwen3_5.py"],
+    ("sglang", "qwen3-coder"): ["qwen3coder", "qwen3-coder", "/qwen_coder.rs"],
+    ("sglang", "llama33-70b"): ["llama-3.3-70b"],
+    ("sglang", "ling25"): ["bailing_moe_linear.py", "bailing_linear_attn.py", "ling-2.5", "ling-25"],
+    ("sglang", "ring25"): ["bailing_moe_linear.py", "bailing_linear_attn.py", "ring-2.5", "ring-25", "ring_2_5"],
+    ("vllm", "qwen3-coder"): ["qwen3coder", "qwen3-coder", "/qwen_coder.rs"],
+    ("vllm", "llama33-70b"): ["llama-3.3-70b"],
+    ("vllm", "ling25"): ["bailing_moe_linear.py", "bailing_linear_attn.py", "ling-2.5", "ling-25"],
+    ("vllm", "ring25"): ["bailing_moe_linear.py", "bailing_linear_attn.py", "ring-2.5", "ring-25", "ring_2_5"],
+    ("sglang", "beam"): ["/models/beam.py", "/configs/beam.py", "/model_overrides/beam.py", "beam_fused", "beam_decode_gemv", "test_beam_10"],
+    ("sglang", "deepseek-v41"): ["/v41_indexer/", "deepseek_v41", "/dsv41_", "deepseekv41"],
+    ("sglang", "ernie55"): ["ernie55", "ernie-5.5", "ernie_5_5"],
+    ("sglang", "flint"): ["flint"],
+    ("sglang", "gigachat"): ["gigachat", "giga_chat"],
+    ("sglang", "granite"): ["granite"],
+    ("sglang", "intern-s2"): ["interns2", "intern-s2", "intern_s2"],
+    ("sglang", "iquest"): ["iquest"],
+    ("sglang", "lfm"): ["lfm2", "lfm3", "lfm-2", "lfm-3"],
+    ("sglang", "minicpm"): ["minicpm", "mini-cpm"],
+    ("sglang", "modernbert"): ["modernbert", "modern_bert"],
+    ("sglang", "muse-glimmer"): ["muse_glimmer", "muse-glimmer", "museglimmer"],
+    ("sglang", "muse-spark"): ["muse_spark", "muse-spark", "musespark"],
+    ("sglang", "paddleocr-vl"): ["paddleocr_vl", "paddleocr-vl", "paddleocrvl"],
+    ("sglang", "unlimited-ocr"): ["unlimited_ocr", "unlimited-ocr"],
+    ("sglang", "xing4"): ["xing4_0", "xing4.0"],
+    ("tensorrt_llm", "beam"): [
+        "models/beam",
+        "checkpoints/beam",
+        "configs/beam.py",
+        "deployment-guide-for-beam-",
+        "defs/beam",
+        "beam_component_qa.py",
+        "test_beam_reasoning_parser.py",
+        "test_beam_structured_output.py",
+        "test_beam_baseline_accuracy_gate.py",
+        "serve/extensions/beam.py",
+        "defs/accuracy/modeling_v2/beam/",
+    ],
+    ("tensorrt_llm", "cosmos3"): ["cosmos3", "cosmos-3", "cosmos_3"],
+    ("tensorrt_llm", "deepseek-v41"): ["deepseekv41", "deepseek_v41", "deepseek-v4.1", "deepseekv4.1", "dspark_v41", "dsv41"],
+    ("tensorrt_llm", "inkling"): ["inkling"],
+    ("tensorrt_llm", "laguna"): ["laguna"],
+    ("tensorrt_llm", "minicpm"): ["minicpm", "mini-cpm"],
+    ("tensorrt_llm", "mistral-large-4"): ["mistral_large4", "mistral_large_4", "mistral-large-4"],
+    ("tensorrt_llm", "muse-spark"): ["muse_spark", "musespark", "muse-spark"],
+    ("tensorrt_llm", "qwen-vlm-omni-asr"): ["qwen2vl", "qwen2_5_vl", "qwen3vl", "qwen3_vl", "qwen3-vl", "qwen2-vl", "qwen2.5-vl"],
+    ("tokenspeed", "beam"): ["models/beam.py", "beam_config.py", "recipes/beam.md"],
+    ("tokenspeed", "deepseek-v32"): ["deepseek_v32", "deepseek-v3.2", "dsv32"],
+    ("tokenspeed", "dots3"): ["dots3", "dots_note", "dots-note"],
+    ("tokenspeed", "llama"): ["models/llama.py"],
+    ("tokenspeed", "muse-spark"): ["muse_spark", "musespark", "muse-spark", "test_muse_owned_projections.py", "test_iris_muse_moetail_gfx950.py"],
+    ("vllm", "alpamayo2"): ["alpamayo2", "alpamayo-2"],
+    ("vllm", "beam"): ["/models/beam/", "/configs/beam.py", "/parser/beam.py", "/parsers/beam", "beam_reasoning_parser", "beam_tool_parser", "/beam/allreduce_norm.cu", "reflection/beam-"],
+    ("vllm", "ergo"): ["/models/ergo/", "/ergo.py", "ergo_engine", "/Amazon-FMR/Ergo.yaml"],
+    ("vllm", "flint"): ["/models/flint/", "flint"],
+    ("vllm", "granite"): ["granite"],
+    ("vllm", "intern-s2"): ["interns2", "intern-s2", "intern_s2"],
+    ("vllm", "iquest"): ["iquest"],
+    ("vllm", "lfm"): ["lfm2", "lfm3"],
+    ("vllm", "minicpm"): ["minicpm", "mini-cpm"],
+    ("vllm", "mistral-large-4"): ["mistral_large4", "mistral-large-4", "mistral_large_4"],
+    ("vllm", "modernbert"): ["modernbert", "modern_bert"],
+    ("vllm", "muse-glimmer"): ["muse_glimmer", "muse-glimmer"],
+    ("vllm", "muse-spark"): ["muse_spark", "muse-spark"],
+    ("vllm", "nemotron-shortcut"): ["nemotron_shortcut", "nemotron-shortcut"],
+    ("vllm", "paddleocr-vl"): ["paddleocr_vl", "paddleocr-vl"],
+    ("vllm", "shieldgemma2"): ["shieldgemma2", "shieldgemma-2"],
+    ("vllm", "step5"): ["step5", "step-5"],
+    ("vllm", "unlimited-ocr"): ["unlimited_ocr", "unlimited-ocr"],
     ("vllm", "qwen36"): ["qwen3.6", "qwen36", "qwen3_6"],
 }
 
@@ -762,6 +1038,8 @@ def selected_files(framework: str, model: str, all_files: list[str]) -> list[str
         "examples",
         "python/",
         "scripts/",
+        "recipes/",
+        "rust/",
         "sglang/",
         "tensorrt_llm/",
         "test",
@@ -870,7 +1148,9 @@ def read_existing_history(framework: str, model: str, lang: str) -> str:
     head_text = run(
         ["git", "show", f"HEAD:{relpath.as_posix()}"], ROOT, check=False
     )
-    base = run(["git", "merge-base", "HEAD", "main"], ROOT, check=False).strip()
+    base = run(["git", "merge-base", "HEAD", "origin/main"], ROOT, check=False).strip()
+    if not base:
+        base = run(["git", "merge-base", "HEAD", "main"], ROOT, check=False).strip()
     base_text = (
         run(["git", "show", f"{base}:{relpath.as_posix()}"], ROOT, check=False)
         if base
@@ -908,7 +1188,14 @@ def extract_preamble(framework: str, model: str, lang: str) -> str:
     if end is None:
         return ""
     body = "\n".join(lines[1:end]).strip()
-    body = CARD_BLOCK_RE.sub("", body)
+    def review_link(match: re.Match[str]) -> str:
+        number = match.group().split(" ", 3)[2].removeprefix("#")
+        url = f"https://github.com/{REPOS[framework]}/pull/{number}"
+        if lang == "zh":
+            return f"本次审阅的 [PR #{number}]({url}) 详见下方对应的 PR 卡片。\n\n"
+        return f"See the card below for this review of [PR #{number}]({url}).\n\n"
+
+    body = CARD_BLOCK_RE.sub(review_link, body)
     return re.sub(r"\n{3,}", "\n\n", body).strip()
 
 
@@ -917,7 +1204,20 @@ def card_state(card_text: str) -> str:
     return match.group(1).strip() if match else "unknown"
 
 
-REUSABLE_STATES = {"merged"}
+def parse_timeline_row(line: str) -> tuple[int, str] | None:
+    """Read a five-column generated row, including escaped pipes in its text."""
+    if not line.startswith("| ") or not line.endswith(" |"):
+        return None
+    cells = [cell.strip() for cell in re.split(r"(?<!\\)\|", line[1:-1])]
+    if len(cells) != 5:
+        return None
+    day, pr, state, title, _files = cells
+    link = re.fullmatch(r"\[#(\d+)\]\(https://github\.com/[^/\s]+/[^/\s]+/pull/\1\)", pr)
+    if not link or not title or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day):
+        return None
+    if state not in {"open", "closed", "closed-unmerged", "merged"}:
+        return None
+    return int(link.group(1)), state
 
 
 def reusable_existing_numbers(
@@ -938,7 +1238,11 @@ def reusable_existing_numbers(
     for number in numbers:
         if not all(number in table for table in (cards_en, cards_zh, rows_en, rows_zh)):
             continue
-        if card_state(cards_en[number]) in REUSABLE_STATES:
+        if (
+            card_state(cards_en[number]) == card_state(cards_zh[number]) == "merged"
+            and parse_timeline_row(rows_en[number]) == (number, "merged")
+            and parse_timeline_row(rows_zh[number]) == (number, "merged")
+        ):
             reusable.add(number)
     return reusable
 
@@ -1002,13 +1306,15 @@ def extract_existing_timeline_rows(
 ) -> dict[int, str]:
     text = read_existing_history(framework, model, lang)
     rows: dict[int, str] = {}
+    heading = "## Timeline" if lang == "en" else "## 时间线"
+    in_timeline = False
     for line in text.splitlines():
-        match = re.match(
-            r"^\| \d{4}-\d{2}-\d{2} \| \[#(\d+)\]\(https://github\.com/",
-            line,
-        )
-        if match:
-            rows.setdefault(int(match.group(1)), line)
+        if line.startswith(("# ", "## ")):
+            in_timeline = line == heading
+        elif in_timeline:
+            row = parse_timeline_row(line)
+            if row is not None:
+                rows.setdefault(row[0], line)
     return rows
 
 
@@ -1293,7 +1599,7 @@ def file_category(path: str) -> str:
     lower = path.lower()
     if "test/" in lower or "tests/" in lower:
         return "tests"
-    if lower.startswith("docs") or "/docs" in lower or lower.startswith("examples") or "cookbook" in lower:
+    if lower.startswith(("docs", "recipes/")) or "/docs" in lower or lower.startswith("examples") or "cookbook" in lower:
         return "docs"
     if is_runtime_file(path) or lower.startswith(
         ("python/", "vllm/", "tensorrt_llm/", "cpp/", "tokenspeed-")
@@ -1430,17 +1736,13 @@ def implementation_zh(bundle: PRBundle) -> str:
 
 
 def validation_zh(bundle: PRBundle) -> str:
-    files = [
-        file
-        for file in (bundle.files or [])
-        if not is_global_excluded(file.get("filename", ""))
-    ]
+    files = top_files(bundle)
     tests = [f.get("filename", "") for f in files if file_category(f.get("filename", "")) == "tests"]
     docs = [f.get("filename", "") for f in files if file_category(f.get("filename", "")) == "docs"]
     runtime = [f.get("filename", "") for f in files if file_category(f.get("filename", "")) == "runtime"]
     if tests:
         names = ", ".join(f"`{p}`" for p in tests[:4])
-        return f"diff 自带测试面 {names}；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。"
+        return f"选中的变更文件包含测试 {names}；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。"
     if runtime:
         names = ", ".join(f"`{p}`" for p in runtime[:3])
         return f"runtime 路径改动集中在 {names}；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。"
@@ -1463,27 +1765,24 @@ def implementation_en(bundle: PRBundle) -> str:
 
 
 def validation_en(bundle: PRBundle) -> str:
-    files = [
-        file
-        for file in (bundle.files or [])
-        if not is_global_excluded(file.get("filename", ""))
-    ]
+    files = top_files(bundle)
     tests = [f.get("filename", "") for f in files if file_category(f.get("filename", "")) == "tests"]
     docs = [f.get("filename", "") for f in files if file_category(f.get("filename", "")) == "docs"]
     runtime = [f.get("filename", "") for f in files if file_category(f.get("filename", "")) == "runtime"]
     if tests:
         names = ", ".join(f"`{p}`" for p in tests[:4])
-        return f"The diff ships test coverage in {names}; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke."
+        return f"The selected diff files include tests in {names}; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke."
     if runtime:
         names = ", ".join(f"`{p}`" for p in runtime[:3])
         return f"Runtime changes concentrate in {names}; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output."
     if docs:
         names = ", ".join(f"`{p}`" for p in docs[:3])
-        return f"This is mostly docs/examples in {names}; validation should confirm the documented command still maps to current CLI flags and model repo names."
-    return "No explicit test file appears in the diff; future edits should add or run model loading, short generation, and parser/multimodal regression checks."
+        return f"The matched documentation or recipe is in {names}; validation should confirm the documented command still maps to current CLI flags and model repo names."
+    return "No explicit test appears among the selected files; future edits should add or run model loading, short generation, and parser/multimodal regression checks."
 
 
 def card_zh(bundle: PRBundle, model_title: str) -> str:
+    inventory_origin = "GitHub GraphQL 文件列表与上游统一 diff" if (bundle.info or {}).get("file_inventory_origin") == "graphql" else "GitHub Pull Request files API"
     files = top_files(bundle, 8)
     total_files = len(bundle.files)
     additions = sum(int(f.get("additions") or 0) for f in bundle.files)
@@ -1502,7 +1801,7 @@ def card_zh(bundle: PRBundle, model_title: str) -> str:
         - 链接: {pr_url(bundle)}
         - 状态/时间: {pr_state(bundle)} / {pr_when(bundle)}
         - 反查来源: {source_text_zh(bundle)}
-        - 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 {total_files} 个文件，+{additions}/-{deletions}，可读 patch {patch_count} 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+        - 提取的 diff 范围（不是人工审计）: {inventory_origin} 返回 {total_files} 个文件，+{additions}/-{deletions}，可读 patch {patch_count} 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
         - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
         - 实现变更清单（机器提取）: {implementation_zh(bundle)}
         - 代码 diff 细节:
@@ -1521,6 +1820,7 @@ def card_zh(bundle: PRBundle, model_title: str) -> str:
 
 
 def card_en(bundle: PRBundle, model_title: str) -> str:
+    inventory_origin = "GitHub GraphQL file inventory and upstream unified diff" if (bundle.info or {}).get("file_inventory_origin") == "graphql" else "GitHub Pull Request files API"
     files = top_files(bundle, 8)
     total_files = len(bundle.files)
     additions = sum(int(f.get("additions") or 0) for f in bundle.files)
@@ -1539,7 +1839,7 @@ def card_en(bundle: PRBundle, model_title: str) -> str:
         - Link: {pr_url(bundle)}
         - Status/date: {pr_state(bundle)} / {pr_when(bundle)}
         - Trace source: {source_text_en(bundle)}
-        - Extracted diff scope (not a manual audit): GitHub Pull Request files API returned {total_files} files, +{additions}/-{deletions}, {patch_count} readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+        - Extracted diff scope (not a manual audit): {inventory_origin} returned {total_files} files, +{additions}/-{deletions}, {patch_count} readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
         - Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
         - Key implementation inventory (machine-extracted): {implementation_en(bundle)}
         - Code diff details:
@@ -1602,7 +1902,7 @@ def coverage_table(files: list[str], traces: dict[int, TraceInfo], repo: str, la
         pr_text = ", ".join(f"[#{num}](https://github.com/{repo}/pull/{num})" for num in nums[:12])
         if len(nums) > 12:
             pr_text += f", ... ({len(nums)} total)"
-        rows.append(f"| `{relpath}` | {pr_text or ('无直接 PR 号提交' if lang == 'zh' else 'no direct PR-number commit')} |")
+        rows.append(f"| `{relpath}` | {pr_text or ('未匹配到收录的 PR' if lang == 'zh' else 'no retained PR matched this path')} |")
     if len(files) > 80:
         rows.append(f"| ... | {len(files) - 80} more files omitted from table; all were used for git tracing. |")
     return "\n".join(rows)
@@ -1650,6 +1950,7 @@ def render_history_zh(
     existing_cards: dict[int, str] | None = None,
     existing_timeline_rows: dict[int, str] | None = None,
     preamble: str = "",
+    source_head: str = "",
 ) -> str:
     title = MODEL_TITLES[model]
     repo = REPOS[framework]
@@ -1679,6 +1980,8 @@ def render_history_zh(
         if bundles
         else "| 日期 | PR | 状态 | 标题 | 主要文件 |\n| --- | --- | --- | --- | --- |\n| - | - | - | 未发现可归档 PR | - |"
     )
+    commit_link = f"[{source_head[:12]}](https://github.com/{repo}/commit/{source_head})"
+    cards_marker = "<!-- PR cards -->"
     body = clean_block(
         f"""\
         # {FRAMEWORK_TITLES[framework]} {title} 模型 PR 优化历史
@@ -1689,17 +1992,18 @@ def render_history_zh(
 
         ## PR 覆盖总览
 
+        {f"- Git 时间线核对至 {commit_link}（{TODAY}）" if source_head else ""}
         - git 追溯 PR 数: {traced_count}
         - 原文档显式引用补充 PR 数: {existing_only_count}
         - 当前文档总 PR 数: {len(bundles)}
-        - 文件追溯命令: `git log --name-only -- <model-files>`
-        - diff 清单来源: GitHub Pull Request files API；新生成条目不是人工审计
+        - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+        - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
         ## 时间线
 
         {timeline}
 
-        {pr_section}
+        {cards_marker}
 
         ## 补漏结论
 
@@ -1707,7 +2011,7 @@ def render_history_zh(
         - 如果新模型文件落在当前过滤规则之外，先补文件过滤规则，再重新执行本轮 `git log --name-only -- <model-files>` 追溯。
         """
     )
-    return body.strip() + "\n"
+    return body.replace(cards_marker, pr_section, 1).strip() + "\n"
 
 
 def render_history_en(
@@ -1720,6 +2024,7 @@ def render_history_en(
     existing_cards: dict[int, str] | None = None,
     existing_timeline_rows: dict[int, str] | None = None,
     preamble: str = "",
+    source_head: str = "",
 ) -> str:
     title = MODEL_TITLES[model]
     repo = REPOS[framework]
@@ -1749,6 +2054,8 @@ def render_history_en(
         if bundles
         else "| Date | PR | State | Title | Main files |\n| --- | --- | --- | --- | --- |\n| - | - | - | no archived PR found | - |"
     )
+    commit_link = f"[{source_head[:12]}](https://github.com/{repo}/commit/{source_head})"
+    cards_marker = "<!-- PR cards -->"
     body = clean_block(
         f"""\
         # {FRAMEWORK_TITLES[framework]} {title} Model PR Optimization History
@@ -1759,17 +2066,18 @@ def render_history_en(
 
         ## PR Coverage Summary
 
+        {f"- Git timeline checked through {commit_link} on {TODAY}" if source_head else ""}
         - Git-traced PRs: {traced_count}
         - Extra PRs preserved from existing docs: {existing_only_count}
         - Total PRs in this document: {len(bundles)}
-        - File trace command: `git log --name-only -- <model-files>`
-        - Diff inventory source: GitHub Pull Request files API; generated entries are not manual audits
+        - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+        - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
         ## Timeline
 
         {timeline}
 
-        {pr_section}
+        {cards_marker}
 
         ## Gap-Closure Notes
 
@@ -1777,7 +2085,7 @@ def render_history_en(
         - If new model files fall outside the current filters, add the file filter first and rerun the same `git log --name-only -- <model-files>` trace.
         """
     )
-    return body.strip() + "\n"
+    return body.replace(cards_marker, pr_section, 1).strip() + "\n"
 
 
 def index_tail(framework: str) -> str:
@@ -1798,7 +2106,8 @@ def update_indexes(
         return
     for framework in frameworks or list(REPOS):
         model_lines = "\n".join(
-            f"- `{model}`" for model in FRAMEWORK_MODEL_ORDER[framework]
+            f"- [{MODEL_TITLES[model]}]({model}/README.en.md) · [中文]({model}/README.zh.md)"
+            for model in sorted(FRAMEWORK_MODEL_ORDER[framework])
         )
         head = framework_commit(framework)
         tail = index_tail(framework)
@@ -1807,9 +2116,8 @@ def update_indexes(
             f"Refresh: `{TODAY}`. Source head: `{REPOS[framework]}@{head}`.\n\n"
             "Current model families:\n\n"
             f"{model_lines}\n\n"
-            "Open and recently landed work is tracked by `tools/check_open_pr_watch.py`; "
-            "regenerate that report before a long model-history refresh so open PRs "
-            "are not confused with missing support.\n"
+            "The [open PR watch](../open-pr-watch.md) lists proposals awaiting merge. "
+            "Use the timeline in each dossier to find landed changes.\n"
         )
         if tail:
             text += "\n" + tail + "\n"
@@ -1825,8 +2133,8 @@ def rebuild(
     frameworks = frameworks or list(REPOS)
     cache = {"prs": {}} if refetch_existing else load_cache()
     all_files = {framework: git_files(framework) for framework in frameworks}
-    update_indexes(dry_run=dry_run, frameworks=frameworks)
     for framework in frameworks:
+        head = "" if dry_run else framework_commit(framework)
         print(f"== {framework} ==")
         for model in FRAMEWORK_MODEL_ORDER[framework]:
             if models and model not in models:
@@ -1885,7 +2193,9 @@ def rebuild(
                         bundle.number in existing_cards_en
                         and bundle.number in existing_cards_zh
                         and card_state(existing_cards_en[bundle.number])
-                        in REUSABLE_STATES
+                        == card_state(existing_cards_zh[bundle.number])
+                        == pr_state(bundle)
+                        == "merged"
                     ):
                         bundle.source_tags.add("existing-card-keep")
             bundles = sorted(
@@ -1905,6 +2215,7 @@ def rebuild(
             # evidence must not reappear as PRs in the file-coverage table.
             valid_numbers = {bundle.number for bundle in bundles}
             traces = {number: trace for number, trace in traces.items() if number in valid_numbers}
+            existing_only_count = len(valid_numbers - traces.keys())
             model_dir = HISTORY_ROOT / framework / model
             model_dir.mkdir(parents=True, exist_ok=True)
             (model_dir / "README.zh.md").write_text(
@@ -1918,6 +2229,7 @@ def rebuild(
                     existing_cards_zh,
                     existing_timeline_rows_zh,
                     extract_preamble(framework, model, "zh"),
+                    source_head=head,
                 ),
                 encoding="utf-8",
             )
@@ -1932,10 +2244,13 @@ def rebuild(
                     existing_cards_en,
                     existing_timeline_rows_en,
                     extract_preamble(framework, model, "en"),
+                    source_head=head,
                 ),
                 encoding="utf-8",
             )
             save_cache(cache)
+        if models is None:
+            update_indexes(dry_run=dry_run, frameworks=[framework])
 
 
 def main() -> None:

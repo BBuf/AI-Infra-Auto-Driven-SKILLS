@@ -6,59 +6,71 @@
 | --- | --- |
 | `docs/source/blogs/tech_blog/blog15_Optimizing_DeepSeek_V32_on_NVIDIA_Blackwell_GPUs.md` | [#10565](https://github.com/NVIDIA/TensorRT-LLM/pull/10565) |
 | `examples/models/core/deepseek_v3/README.md` | [#9141](https://github.com/NVIDIA/TensorRT-LLM/pull/9141), [#9383](https://github.com/NVIDIA/TensorRT-LLM/pull/9383) |
-| `examples/serve/chat_templates/tool_chat_template_deepseekv31.jinja` | no direct PR-number commit |
-| `tensorrt_llm/_torch/_experimental/modeling_v2/models/deepseek_v3/__init__.py` | no direct PR-number commit |
-| `tensorrt_llm/_torch/_experimental/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_103__dep4/__init__.py` | no direct PR-number commit |
-| `tensorrt_llm/_torch/_experimental/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_103__dep4/modeling.py` | no direct PR-number commit |
-| `tensorrt_llm/_torch/_experimental/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_103__dep4/weights.py` | no direct PR-number commit |
-| `tensorrt_llm/_torch/_experimental/modeling_v2/models/deepseek_v3/routing.py` | no direct PR-number commit |
+| `examples/serve/chat_templates/tool_chat_template_deepseekv31.jinja` | no retained PR matched this path |
 | `tensorrt_llm/_torch/configs/deepseek_v3.py` | [#8405](https://github.com/NVIDIA/TensorRT-LLM/pull/8405) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/__init__.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/__init__.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/ops/__init__.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/ops/moe/__init__.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/ops/moe/fused_moe.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/routing.py` | no retained PR matched this path |
 | `tensorrt_llm/_torch/models/modeling_deepseekv3.py` | [#8405](https://github.com/NVIDIA/TensorRT-LLM/pull/8405), [#11507](https://github.com/NVIDIA/TensorRT-LLM/pull/11507), [#11989](https://github.com/NVIDIA/TensorRT-LLM/pull/11989), [#14848](https://github.com/NVIDIA/TensorRT-LLM/pull/14848) |
-| `tensorrt_llm/serve/tool_parser/deepseekv31_parser.py` | no direct PR-number commit |
+| `tensorrt_llm/serve/tool_parser/deepseekv31_parser.py` | no retained PR matched this path |
 | `tensorrt_llm/serve/tool_parser/deepseekv32_parser.py` | [#10126](https://github.com/NVIDIA/TensorRT-LLM/pull/10126), [#11935](https://github.com/NVIDIA/TensorRT-LLM/pull/11935) |
-| `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py` | no direct PR-number commit |
+| `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py` | no retained PR matched this path |
 | `tensorrt_llm/tokenizer/deepseek_v32/__init__.py` | [#9814](https://github.com/NVIDIA/TensorRT-LLM/pull/9814) |
-| `tensorrt_llm/tokenizer/deepseek_v32/encoding.py` | [#9814](https://github.com/NVIDIA/TensorRT-LLM/pull/9814), [#11935](https://github.com/NVIDIA/TensorRT-LLM/pull/11935) |
+| `tensorrt_llm/tokenizer/deepseek_v32/encoding.py` | [#9814](https://github.com/NVIDIA/TensorRT-LLM/pull/9814), [#11935](https://github.com/NVIDIA/TensorRT-LLM/pull/11935), [#21055](https://github.com/NVIDIA/TensorRT-LLM/pull/21055) |
 | `tensorrt_llm/tokenizer/deepseek_v32/tokenizer.py` | [#9814](https://github.com/NVIDIA/TensorRT-LLM/pull/9814) |
-| `tests/integration/defs/accuracy/test_modeling_v2_deepseek_v3.py` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_cache_aware_balance_deepseek_v3.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_cache_reuse_deepseek_v3.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_conditional_deepseek_v3.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_conditional_deepseek_v3_v2.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp1_gentp1_deepseek_v3_lite.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp1_gentp1_deepseek_v3_lite_one_mtp.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp1_gentp1_deepseek_v3_lite_one_mtp_attention_dp_overlap.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp1_gentp1_deepseek_v3_lite_one_mtp_ctxpp2_gentp2.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp1_gentp1_deepseek_v3_lite_two_mtp.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp1_gentp1_deepseek_v3_lite_ucx.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_attention_dp.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_attention_dp_one.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_attention_dp_one_mtp.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_attention_dp_overlap.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_attention_dp_overlap_cuda_graph.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_mpi.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_nixl.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_overlap_cuda_graph.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2ep2pp2_gentp4_deepseek_v3_lite_one_mtp_block_reuse.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2ep2pp2_gentp4_deepseek_v3_lite_one_mtp_block_reuse_chunked.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_deepseek_v3_lite_empty_batch.yaml` | no direct PR-number commit |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_gentp2_deepseek_v3_lite_attention_dp_gen_only.yaml` | no direct PR-number commit |
-| `tests/scripts/perf-sanity/aggregated/deepseek_v32_fp4_blackwell.yaml` | no direct PR-number commit |
-| `tests/scripts/perf-sanity/aggregated/deepseek_v32_fp4_grace_blackwell.yaml` | no direct PR-number commit |
-| `tests/scripts/perf-sanity/aggregated/dynamo_deepseek_v32_fp4_2_nodes_grace_blackwell.yaml` | no direct PR-number commit |
-| `tests/scripts/perf-sanity/aggregated/host_perf_deepseek_v3_lite.yaml` | no direct PR-number commit |
-| `tests/unittest/_torch/modeling/test_modeling_deepseekv3.py` | no direct PR-number commit |
+| `tests/integration/defs/accuracy/modeling_v2/deepseek_v3/__init__.py` | no retained PR matched this path |
+| `tests/integration/defs/accuracy/modeling_v2/deepseek_v3/r1_0528_nvfp4__sm_10x__default/__init__.py` | no retained PR matched this path |
+| `tests/integration/defs/accuracy/modeling_v2/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_accuracy.py` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_cache_aware_balance_deepseek_v3.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_cache_reuse_deepseek_v3.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_conditional_deepseek_v3.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_conditional_deepseek_v3_v2.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp1_gentp1_deepseek_v3_lite.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp1_gentp1_deepseek_v3_lite_one_mtp.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp1_gentp1_deepseek_v3_lite_one_mtp_attention_dp_overlap.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp1_gentp1_deepseek_v3_lite_one_mtp_ctxpp2_gentp2.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp1_gentp1_deepseek_v3_lite_two_mtp.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_attention_dp.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_attention_dp_one.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_attention_dp_one_mtp.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_attention_dp_overlap.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_attention_dp_overlap_cuda_graph.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_nixl.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_overlap_cuda_graph.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2ep2pp2_gentp4_deepseek_v3_lite_one_mtp_block_reuse.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2ep2pp2_gentp4_deepseek_v3_lite_one_mtp_block_reuse_chunked.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_deepseek_v3_lite_empty_batch.yaml` | no retained PR matched this path |
+| `tests/integration/defs/disaggregated/test_configs/disagg_config_gentp2_deepseek_v3_lite_attention_dp_gen_only.yaml` | no retained PR matched this path |
+| `tests/scripts/perf-sanity/aggregated/deepseek_v32_fp4_blackwell.yaml` | no retained PR matched this path |
+| `tests/scripts/perf-sanity/aggregated/deepseek_v32_fp4_grace_blackwell.yaml` | no retained PR matched this path |
+| `tests/scripts/perf-sanity/aggregated/dynamo_deepseek_v32_fp4_2_nodes_grace_blackwell.yaml` | no retained PR matched this path |
+| `tests/scripts/perf-sanity/aggregated/host_perf_deepseek_v3_lite.yaml` | no retained PR matched this path |
+| `tests/unittest/_torch/modeling/test_modeling_deepseekv3.py` | no retained PR matched this path |
 | `tests/unittest/_torch/modeling/test_modeling_deepseekv32.py` | [#19332](https://github.com/NVIDIA/TensorRT-LLM/pull/19332) |
+| `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/ops/moe/test_modeling_v2_fused_moe.py` | no retained PR matched this path |
+| `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` | no retained PR matched this path |
+| `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py` | no retained PR matched this path |
+| `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py` | no retained PR matched this path |
+| `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_weight_table.py` | no retained PR matched this path |
+| `tests/unittest/_torch/pyexecutor/test_model_loader_mx_deepseek_v3.py` | no retained PR matched this path |
+| `tests/unittest/llmapi/test_deepseek_v32_encoding.py` | [#21055](https://github.com/NVIDIA/TensorRT-LLM/pull/21055) |
+| `tests/unittest/llmapi/test_deepseek_v32_tokenizer.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 11
+- Git timeline checked through [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d) on 2026-12-07
+- Git-traced PRs: 12
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 11
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 12
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -75,6 +87,7 @@
 | 2026-03-17 | [#11989](https://github.com/NVIDIA/TensorRT-LLM/pull/11989) | merged | [TRTLLM-9521][feat] Unfuse indexer.wk from attention GEMM for DS-V3.2 NVFP4 | `tensorrt_llm/_torch/models/modeling_deepseekv3.py` |
 | 2026-07-15 | [#14848](https://github.com/NVIDIA/TensorRT-LLM/pull/14848) | merged | [TRTLLM-12373][feat] RMSNorm nvfp4 quant fusion for DS V3.2 / Kimi-K2.5 | `tensorrt_llm/_torch/models/modeling_deepseekv3.py` |
 | 2026-09-21 | [#19332](https://github.com/NVIDIA/TensorRT-LLM/pull/19332) | merged | [None][test] Add coverage for DeepseekV32ForCausalLM | `tests/unittest/_torch/modeling/test_modeling_deepseekv32.py` |
+| 2026-10-27 | [#21055](https://github.com/NVIDIA/TensorRT-LLM/pull/21055) | merged | [None][fix] DeepSeek-V3.2 encoder: restore the blank lines of the tools preamble | `tensorrt_llm/tokenizer/deepseek_v32/encoding.py`, `tests/unittest/llmapi/test_deepseek_v32_encoding.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -413,6 +426,38 @@ diff -- tests/unittest/_torch/modeling/test_modeling_deepseekv32.py
 - Extracted files (not manually reviewed):
   - tests: `tests/unittest/_torch/modeling/test_modeling_deepseekv32.py` added +201/-0
 - Risk and verification: The diff ships test coverage in `tests/integration/test_lists/test-db/l0_h100.yml`, `tests/unittest/_torch/modeling/test_modeling_deepseekv32.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #21055 - [None][fix] DeepSeek-V3.2 encoder: restore the blank lines of the tools preamble
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/21055
+- Status/date: merged / 2026-10-27
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/tokenizer/deepseek_v32/encoding.py`, `tests/unittest/llmapi/test_deepseek_v32_encoding.py`; associated commits `c932dd8abb2c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +129/-0, 160 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/tokenizer/deepseek_v32/encoding.py` modified +7/-0 (7 lines); hunks: -6,6 +6,7; -17,15 +18,21; `tests/unittest/llmapi/test_deepseek_v32_encoding.py` added +121/-0 (121 lines); hunks: -0,0 +1,121; symbols: test_tools_preamble_keeps_its_blank_lines, test_matches_the_checkpoint_golden_prompts, touching `test_tools_preamble_keeps_its_blank_lines, test_matches_the_checkpoint_golden_prompts`.
+- Code diff details:
+  - `tensorrt_llm/tokenizer/deepseek_v32/encoding.py` modified +7/-0 (7 lines); hunks: -6,6 +6,7; -17,15 +18,21
+  - `tests/unittest/llmapi/test_deepseek_v32_encoding.py` added +121/-0 (121 lines); hunks: -0,0 +1,121; symbols: test_tools_preamble_keeps_its_blank_lines, test_matches_the_checkpoint_golden_prompts
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/tokenizer/deepseek_v32/encoding.py
+@@ -6,6 +6,7 @@
+@@ -17,15 +18,21 @@
+diff -- tests/unittest/llmapi/test_deepseek_v32_encoding.py
+@@ -0,0 +1,121 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/tokenizer/deepseek_v32/encoding.py` modified +7/-0
+  - tests: `tests/unittest/llmapi/test_deepseek_v32_encoding.py` added +121/-0
+- Risk and verification: The selected diff files include tests in `tests/unittest/llmapi/test_deepseek_v32_encoding.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

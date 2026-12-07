@@ -4,45 +4,54 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `tests/evals/gpt_oss/README.md` | no direct PR-number commit |
+| `recipes/models/openai/gpt-oss-120b.yaml` | [#70982](https://github.com/vllm-project/vllm/pull/70982), [#71095](https://github.com/vllm-project/vllm/pull/71095) |
+| `recipes/models/openai/gpt-oss-20b.yaml` | [#68901](https://github.com/vllm-project/vllm/pull/68901), [#71095](https://github.com/vllm-project/vllm/pull/71095) |
+| `rust/src/chat/tests/grammar_replay/gpt-oss-20b.json` | [#71095](https://github.com/vllm-project/vllm/pull/71095) |
+| `rust/src/chat/tests/grammar_replay/gpt-oss-20b.txt` | [#71095](https://github.com/vllm-project/vllm/pull/71095) |
+| `tests/evals/gpt_oss/README.md` | no retained PR matched this path |
 | `tests/evals/gpt_oss/__init__.py` | [#24920](https://github.com/vllm-project/vllm/pull/24920) |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-baseline.yaml` | no direct PR-number commit |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-bf16-cutlass.yaml` | no direct PR-number commit |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-bf16-trtllm.yaml` | no direct PR-number commit |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-mxfp8-cutlass.yaml` | no direct PR-number commit |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-marlin.yaml` | no direct PR-number commit |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-baseline.yaml` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-bf16-cutlass.yaml` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-bf16-trtllm.yaml` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-mxfp8-cutlass.yaml` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-humming-mxfp4-mxfp8.yaml` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-marlin.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-baseline.yaml` | [#36179](https://github.com/vllm-project/vllm/pull/36179) |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-aiter.yaml` | no direct PR-number commit |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-triton.yaml` | no direct PR-number commit |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-fp8-triton.yaml` | no direct PR-number commit |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-sm100-fi-mxfp4-mxfp8-trtllm.yaml` | no direct PR-number commit |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-sm120.yaml` | no direct PR-number commit |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-aiter.yaml` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-triton.yaml` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-fp8-triton.yaml` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-sm100-fi-mxfp4-mxfp8-trtllm-deepep-v2.yaml` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-sm100-fi-mxfp4-mxfp8-trtllm.yaml` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-sm120.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-xpu-baseline.yaml` | [#48703](https://github.com/vllm-project/vllm/pull/48703) |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-xpu-triton-attn.yaml` | [#48703](https://github.com/vllm-project/vllm/pull/48703) |
-| `tests/evals/gpt_oss/configs/models-b200.txt` | no direct PR-number commit |
+| `tests/evals/gpt_oss/configs/models-b200-deepep-v2.txt` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/models-b200.txt` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/models-gfx942.txt` | [#36179](https://github.com/vllm-project/vllm/pull/36179) |
 | `tests/evals/gpt_oss/configs/models-gfx950.txt` | [#36179](https://github.com/vllm-project/vllm/pull/36179), [#38292](https://github.com/vllm-project/vllm/pull/38292) |
-| `tests/evals/gpt_oss/configs/models-h100.txt` | no direct PR-number commit |
-| `tests/evals/gpt_oss/configs/models-spark.txt` | no direct PR-number commit |
+| `tests/evals/gpt_oss/configs/models-h100.txt` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/models-spark.txt` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/models-xpu.txt` | [#48703](https://github.com/vllm-project/vllm/pull/48703) |
 | `tests/evals/gpt_oss/conftest.py` | [#24920](https://github.com/vllm-project/vllm/pull/24920) |
-| `tests/evals/gpt_oss/run_gpqa_eval.py` | no direct PR-number commit |
+| `tests/evals/gpt_oss/run_gpqa_eval.py` | no retained PR matched this path |
 | `tests/evals/gpt_oss/test_gpqa_correctness.py` | [#24920](https://github.com/vllm-project/vllm/pull/24920), [#26030](https://github.com/vllm-project/vllm/pull/26030) |
-| `tests/evals/gsm8k/configs/humming/gpt-oss-20b-humming-act-fp8.yaml` | no direct PR-number commit |
-| `tests/evals/gsm8k/configs/humming/gpt-oss-20b-humming.yaml` | no direct PR-number commit |
+| `tests/evals/gsm8k/configs/gpt-oss-20b-AITER-W4A16-DEP2-ROCm.yaml` | no retained PR matched this path |
+| `tests/evals/gsm8k/configs/humming/gpt-oss-20b-humming-act-fp8.yaml` | no retained PR matched this path |
+| `tests/evals/gsm8k/configs/humming/gpt-oss-20b-humming.yaml` | no retained PR matched this path |
 | `tests/kernels/moe/test_gpt_oss_triton_kernels.py` | [#22421](https://github.com/vllm-project/vllm/pull/22421), [#29008](https://github.com/vllm-project/vllm/pull/29008), [#37683](https://github.com/vllm-project/vllm/pull/37683), [#39007](https://github.com/vllm-project/vllm/pull/39007), [#45457](https://github.com/vllm-project/vllm/pull/45457), [#55934](https://github.com/vllm-project/vllm/pull/55934) |
-| `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` | [#52209](https://github.com/vllm-project/vllm/pull/52209) |
+| `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` | [#52209](https://github.com/vllm-project/vllm/pull/52209), [#65353](https://github.com/vllm-project/vllm/pull/65353) |
 | `tests/models/quantization/test_gpt_oss.py` | [#29008](https://github.com/vllm-project/vllm/pull/29008), [#35806](https://github.com/vllm-project/vllm/pull/35806), [#35887](https://github.com/vllm-project/vllm/pull/35887), [#36174](https://github.com/vllm-project/vllm/pull/36174), [#43571](https://github.com/vllm-project/vllm/pull/43571) |
 | `vllm/model_executor/layers/fused_moe/experts/gpt_oss_triton_kernels_moe.py` | [#39007](https://github.com/vllm-project/vllm/pull/39007), [#43135](https://github.com/vllm-project/vllm/pull/43135), [#45457](https://github.com/vllm-project/vllm/pull/45457), [#55934](https://github.com/vllm-project/vllm/pull/55934) |
-| `vllm/model_executor/models/gpt_oss.py` | [#22327](https://github.com/vllm-project/vllm/pull/22327), [#22401](https://github.com/vllm-project/vllm/pull/22401), [#22446](https://github.com/vllm-project/vllm/pull/22446), [#22508](https://github.com/vllm-project/vllm/pull/22508), [#22538](https://github.com/vllm-project/vllm/pull/22538), [#22678](https://github.com/vllm-project/vllm/pull/22678), [#22948](https://github.com/vllm-project/vllm/pull/22948), [#22951](https://github.com/vllm-project/vllm/pull/22951), [#23613](https://github.com/vllm-project/vllm/pull/23613), [#23680](https://github.com/vllm-project/vllm/pull/23680), [#23807](https://github.com/vllm-project/vllm/pull/23807), [#23815](https://github.com/vllm-project/vllm/pull/23815), ... (32 total) |
+| `vllm/model_executor/models/gpt_oss.py` | [#22327](https://github.com/vllm-project/vllm/pull/22327), [#22401](https://github.com/vllm-project/vllm/pull/22401), [#22446](https://github.com/vllm-project/vllm/pull/22446), [#22508](https://github.com/vllm-project/vllm/pull/22508), [#22538](https://github.com/vllm-project/vllm/pull/22538), [#22678](https://github.com/vllm-project/vllm/pull/22678), [#22948](https://github.com/vllm-project/vllm/pull/22948), [#22951](https://github.com/vllm-project/vllm/pull/22951), [#23613](https://github.com/vllm-project/vllm/pull/23613), [#23680](https://github.com/vllm-project/vllm/pull/23680), [#23807](https://github.com/vllm-project/vllm/pull/23807), [#23815](https://github.com/vllm-project/vllm/pull/23815), ... (34 total) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 47
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 52
 - Extra PRs preserved from existing docs: 22
-- Total PRs in this document: 69
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 74
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -117,6 +126,11 @@
 | 2026-08-23 | [#52209](https://github.com/vllm-project/vllm/pull/52209) | merged | Add routed expert loading for gpt-oss | `vllm/model_executor/models/gpt_oss.py`, `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` |
 | 2026-08-29 | [#45457](https://github.com/vllm-project/vllm/pull/45457) | merged | [Perf] Reuse topk SparseMatrix routing metadata in GPT-OSS MoE forward | `vllm/model_executor/layers/fused_moe/experts/gpt_oss_triton_kernels_moe.py`, `tests/kernels/moe/test_gpt_oss_triton_kernels.py` |
 | 2026-09-17 | [#55934](https://github.com/vllm-project/vllm/pull/55934) | merged | [ROCm] triton+triton_kernels 3.8 mxfp4 MoE support (gpt-oss + DeepSeek-V4) | `vllm/model_executor/layers/fused_moe/experts/gpt_oss_triton_kernels_moe.py`, `tests/kernels/moe/test_gpt_oss_triton_kernels.py` |
+| 2026-10-14 | [#61257](https://github.com/vllm-project/vllm/pull/61257) | merged | [Model Runner V2] Enable batch-sharded sampling for GPT-OSS | `vllm/model_executor/models/gpt_oss.py` |
+| 2026-11-18 | [#65353](https://github.com/vllm-project/vllm/pull/65353) | merged | [Bugfix][gpt-oss] Split streamed MXFP4 experts in whole blocks across TP; keep the caller's w2_bias | `vllm/model_executor/models/gpt_oss.py`, `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` |
+| 2026-11-24 | [#68901](https://github.com/vllm-project/vllm/pull/68901) | merged | [Recipes][XPU] Add validated 8192-token context defaults for some Qwen, Nemotron-3-Nano, and GPT-OSS models on Arc Pro B60/B70 | `recipes/models/openai/gpt-oss-20b.yaml` |
+| 2026-12-01 | [#70982](https://github.com/vllm-project/vllm/pull/70982) | merged | [Recipe][XPU] Exclude unsupported AMD GPT-OSS-120B variant from Intel Arc GPUs | `recipes/models/openai/gpt-oss-120b.yaml` |
+| 2026-12-02 | [#71095](https://github.com/vllm-project/vllm/pull/71095) | merged | [Rust Frontend] Parse gpt-oss output with a Harmony unified parser and drop `oss-harmony` | `recipes/models/openai/gpt-oss-20b.yaml`, `recipes/models/openai/gpt-oss-120b.yaml`, `rust/src/chat/tests/grammar_replay/gpt-oss-20b.json` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2306,6 +2320,130 @@ diff -- tests/kernels/moe/test_gpt_oss_triton_kernels.py
   - runtime: `vllm/model_executor/layers/fused_moe/experts/gpt_oss_triton_kernels_moe.py` modified +176/-38
   - tests: `tests/kernels/moe/test_gpt_oss_triton_kernels.py` modified +1/-2
 - Risk and verification: The diff ships test coverage in `tests/kernels/moe/test_gpt_oss_triton_kernels.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #61257 - [Model Runner V2] Enable batch-sharded sampling for GPT-OSS
+
+- Link: https://github.com/vllm-project/vllm/pull/61257
+- Status/date: merged / 2026-10-14
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/gpt_oss.py`; associated commits `2c74fd1873e3`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +118/-37, 215 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/gpt_oss.py` modified +3/-0 (3 lines); hunks: -1482,6 +1482,9 @@ def compute_logits(self, hidden_states: torch.Tensor) -> t...; symbols: compute_logits, compute_logits_local, load_weights, touching `compute_logits, compute_logits_local, load_weights`.
+- Code diff details:
+  - `vllm/model_executor/models/gpt_oss.py` modified +3/-0 (3 lines); hunks: -1482,6 +1482,9 @@ def compute_logits(self, hidden_states: torch.Tensor) -> t...; symbols: compute_logits, compute_logits_local, load_weights
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/gpt_oss.py
+@@ -1482,6 +1482,9 @@ def compute_logits(self, hidden_states: torch.Tensor) -> torch.Tensor:
++    def compute_logits_local(self, hidden_states: torch.Tensor) -> torch.Tensor:
++        return self.logits_processor(self.lm_head, hidden_states, skip_gather=True)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/gpt_oss.py` modified +3/-0
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/gpt_oss.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #65353 - [Bugfix][gpt-oss] Split streamed MXFP4 experts in whole blocks across TP; keep the caller's w2_bias
+
+- Link: https://github.com/vllm-project/vllm/pull/65353
+- Status/date: merged / 2026-11-18
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py`, `vllm/model_executor/models/gpt_oss.py`; associated commits `a156bb084381`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +88/-61, 250 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/gpt_oss.py` modified +29/-45 (74 lines); hunks: -82,6 +82,9; -200,16 +203,21 @@ def forward(; symbols: _get_weight_loader, forward, GptOssRoutedExperts, _narrow_for_rank, touching `_get_weight_loader, forward, GptOssRoutedExperts`; `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` modified +58/-15 (73 lines); hunks: -19,13 +19,15 @@ def __init__(; -125,28 +127,69 @@ def test_streamed_gate_up_bias_tp_slice() -> None:; symbols: __init__, test_streamed_gate_up_bias_tp_slice, test_streamed_quantized_expert_layout, test_streamed_nvfp4_expert_layout, touching `__init__, test_streamed_gate_up_bias_tp_slice, test_streamed_quantized_expert_layout`.
+- Code diff details:
+  - `vllm/model_executor/models/gpt_oss.py` modified +29/-45 (74 lines); hunks: -82,6 +82,9; -200,16 +203,21 @@ def forward(; symbols: _get_weight_loader, forward, GptOssRoutedExperts, _narrow_for_rank
+  - `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` modified +58/-15 (73 lines); hunks: -19,13 +19,15 @@ def __init__(; -125,28 +127,69 @@ def test_streamed_gate_up_bias_tp_slice() -> None:; symbols: __init__, test_streamed_gate_up_bias_tp_slice, test_streamed_quantized_expert_layout, test_streamed_nvfp4_expert_layout
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/gpt_oss.py
+@@ -82,6 +82,9 @@
++_MXFP4_WEIGHT_DTYPES = ("gpt_oss_mxfp4", "mxfp4")
+@@ -200,16 +203,21 @@ def forward(
+-    @staticmethod
+-    def _narrow_for_rank(
+-        loaded_weight: torch.Tensor,
+-        dim: int,
+diff -- tests/model_executor/model_loader/test_gpt_oss_weight_loading.py
+@@ -19,13 +19,15 @@ def __init__(
++        intermediate_size: int = 4,
+-            moe_parallel_config=SimpleNamespace(tp_size=2, tp_rank=tp_rank)
++            moe_parallel_config=SimpleNamespace(tp_size=2, tp_rank=tp_rank),
++            intermediate_size=intermediate_size,
+@@ -125,28 +127,69 @@ def test_streamed_gate_up_bias_tp_slice() -> None:
+-@pytest.mark.parametrize("case", ["mxfp4", "nvfp4"])
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/gpt_oss.py` modified +29/-45
+  - tests: `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` modified +58/-15
+- Risk and verification: The selected diff files include tests in `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #68901 - [Recipes][XPU] Add validated 8192-token context defaults for some Qwen, Nemotron-3-Nano, and GPT-OSS models on Arc Pro B60/B70
+
+- Link: https://github.com/vllm-project/vllm/pull/68901
+- Status/date: merged / 2026-11-24
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/openai/gpt-oss-20b.yaml`; associated commits `03a905b941a2`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 10 files, +115/-0, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `recipes/models/openai/gpt-oss-20b.yaml` modified +9/-0 (9 lines).
+- Code diff details:
+  - `recipes/models/openai/gpt-oss-20b.yaml` modified +9/-0 (9 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `recipes/models/openai/gpt-oss-20b.yaml` modified +9/-0
+- Risk and verification: The matched documentation or recipe is in `recipes/models/openai/gpt-oss-20b.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #70982 - [Recipe][XPU] Exclude unsupported AMD GPT-OSS-120B variant from Intel Arc GPUs
+
+- Link: https://github.com/vllm-project/vllm/pull/70982
+- Status/date: merged / 2026-12-01
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/openai/gpt-oss-120b.yaml`; associated commits `760b17929490`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 1 files, +2/-0, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `recipes/models/openai/gpt-oss-120b.yaml` modified +2/-0 (2 lines).
+- Code diff details:
+  - `recipes/models/openai/gpt-oss-120b.yaml` modified +2/-0 (2 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `recipes/models/openai/gpt-oss-120b.yaml` modified +2/-0
+- Risk and verification: The matched documentation or recipe is in `recipes/models/openai/gpt-oss-120b.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #71095 - [Rust Frontend] Parse gpt-oss output with a Harmony unified parser and drop `oss-harmony`
+
+- Link: https://github.com/vllm-project/vllm/pull/71095
+- Status/date: merged / 2026-12-02
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/openai/gpt-oss-120b.yaml`, `recipes/models/openai/gpt-oss-20b.yaml`, `rust/src/chat/tests/grammar_replay/gpt-oss-20b.json`, `rust/src/chat/tests/grammar_replay/gpt-oss-20b.txt`; associated commits `92b74f8e8763`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 24 files, +5255/-1145, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `recipes/models/openai/gpt-oss-20b.yaml` modified +5/-2 (7 lines); `recipes/models/openai/gpt-oss-120b.yaml` modified +4/-2 (6 lines); `rust/src/chat/tests/grammar_replay/gpt-oss-20b.json` added +2995/-0 (2995 lines); `rust/src/chat/tests/grammar_replay/gpt-oss-20b.txt` added +143/-0 (143 lines).
+- Code diff details:
+  - `recipes/models/openai/gpt-oss-20b.yaml` modified +5/-2 (7 lines)
+  - `recipes/models/openai/gpt-oss-120b.yaml` modified +4/-2 (6 lines)
+  - `rust/src/chat/tests/grammar_replay/gpt-oss-20b.json` added +2995/-0 (2995 lines)
+  - `rust/src/chat/tests/grammar_replay/gpt-oss-20b.txt` added +143/-0 (143 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `recipes/models/openai/gpt-oss-20b.yaml` modified +5/-2; `recipes/models/openai/gpt-oss-120b.yaml` modified +4/-2
+  - tests: `rust/src/chat/tests/grammar_replay/gpt-oss-20b.json` added +2995/-0; `rust/src/chat/tests/grammar_replay/gpt-oss-20b.txt` added +143/-0
+- Risk and verification: The selected diff files include tests in `rust/src/chat/tests/grammar_replay/gpt-oss-20b.json`, `rust/src/chat/tests/grammar_replay/gpt-oss-20b.txt`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

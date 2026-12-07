@@ -15,29 +15,49 @@ serving 方案。
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `docs/cookbook/autoregressive/Qwen/Qwen3.8-27B.mdx` | [#34860](https://github.com/sgl-project/sglang/pull/34860), [#34863](https://github.com/sgl-project/sglang/pull/34863), [#35064](https://github.com/sgl-project/sglang/pull/35064), [#35065](https://github.com/sgl-project/sglang/pull/35065), [#35121](https://github.com/sgl-project/sglang/pull/35121), [#35663](https://github.com/sgl-project/sglang/pull/35663), [#35753](https://github.com/sgl-project/sglang/pull/35753), [#35767](https://github.com/sgl-project/sglang/pull/35767), [#35786](https://github.com/sgl-project/sglang/pull/35786), [#35825](https://github.com/sgl-project/sglang/pull/35825), [#36020](https://github.com/sgl-project/sglang/pull/36020), [#36496](https://github.com/sgl-project/sglang/pull/36496), ... (13 total) |
-| `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` | [#36496](https://github.com/sgl-project/sglang/pull/36496), [#36497](https://github.com/sgl-project/sglang/pull/36497), [#36499](https://github.com/sgl-project/sglang/pull/36499), [#37995](https://github.com/sgl-project/sglang/pull/37995), [#41046](https://github.com/sgl-project/sglang/pull/41046) |
-| `docs/cookbook/autoregressive/Qwen/Qwen3.8.mdx` | [#34587](https://github.com/sgl-project/sglang/pull/34587), [#34590](https://github.com/sgl-project/sglang/pull/34590), [#34601](https://github.com/sgl-project/sglang/pull/34601), [#34860](https://github.com/sgl-project/sglang/pull/34860) |
-| `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_8_max.mdx` | [#34836](https://github.com/sgl-project/sglang/pull/34836) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` | [#36496](https://github.com/sgl-project/sglang/pull/36496), [#36499](https://github.com/sgl-project/sglang/pull/36499), [#37995](https://github.com/sgl-project/sglang/pull/37995), [#41046](https://github.com/sgl-project/sglang/pull/41046), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#43159](https://github.com/sgl-project/sglang/pull/43159), [#45245](https://github.com/sgl-project/sglang/pull/45245), [#47520](https://github.com/sgl-project/sglang/pull/47520), [#47560](https://github.com/sgl-project/sglang/pull/47560), [#47951](https://github.com/sgl-project/sglang/pull/47951), [#48432](https://github.com/sgl-project/sglang/pull/48432), [#48879](https://github.com/sgl-project/sglang/pull/48879), ... (13 total) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3.8.mdx` | [#34587](https://github.com/sgl-project/sglang/pull/34587), [#34590](https://github.com/sgl-project/sglang/pull/34590), [#34601](https://github.com/sgl-project/sglang/pull/34601), [#34860](https://github.com/sgl-project/sglang/pull/34860), [#45594](https://github.com/sgl-project/sglang/pull/45594) |
+| `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_8_max.mdx` | [#34836](https://github.com/sgl-project/sglang/pull/34836), [#45574](https://github.com/sgl-project/sglang/pull/45574) |
 | `docs/src/snippets/_qwen38_mamba_ratio_calculator.jsx` | [#34860](https://github.com/sgl-project/sglang/pull/34860), [#35064](https://github.com/sgl-project/sglang/pull/35064), [#36020](https://github.com/sgl-project/sglang/pull/36020), [#38611](https://github.com/sgl-project/sglang/pull/38611) |
+| `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` | [#43083](https://github.com/sgl-project/sglang/pull/43083), [#45039](https://github.com/sgl-project/sglang/pull/45039) |
 | `docs/src/snippets/configs/Qwen/qwen3.8-27b-benchmarks.jsx` | [#34863](https://github.com/sgl-project/sglang/pull/34863), [#35065](https://github.com/sgl-project/sglang/pull/35065), [#36020](https://github.com/sgl-project/sglang/pull/36020) |
 | `docs/src/snippets/configs/Qwen/qwen3.8-27b.jsx` | [#34860](https://github.com/sgl-project/sglang/pull/34860), [#34863](https://github.com/sgl-project/sglang/pull/34863), [#35065](https://github.com/sgl-project/sglang/pull/35065), [#35121](https://github.com/sgl-project/sglang/pull/35121), [#35663](https://github.com/sgl-project/sglang/pull/35663), [#35753](https://github.com/sgl-project/sglang/pull/35753), [#35786](https://github.com/sgl-project/sglang/pull/35786), [#35825](https://github.com/sgl-project/sglang/pull/35825), [#36020](https://github.com/sgl-project/sglang/pull/36020), [#38611](https://github.com/sgl-project/sglang/pull/38611) |
 | `docs/src/snippets/configs/Qwen/qwen3.8-benchmarks.jsx` | [#34587](https://github.com/sgl-project/sglang/pull/34587) |
-| `docs/src/snippets/configs/Qwen/qwen3.8-flash-next-benchmarks.jsx` | [#36496](https://github.com/sgl-project/sglang/pull/36496), [#37995](https://github.com/sgl-project/sglang/pull/37995) |
-| `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx` | [#36496](https://github.com/sgl-project/sglang/pull/36496), [#36611](https://github.com/sgl-project/sglang/pull/36611), [#37995](https://github.com/sgl-project/sglang/pull/37995), [#41046](https://github.com/sgl-project/sglang/pull/41046) |
-| `docs/src/snippets/configs/Qwen/qwen3.8.jsx` | [#34587](https://github.com/sgl-project/sglang/pull/34587), [#34590](https://github.com/sgl-project/sglang/pull/34590), [#34601](https://github.com/sgl-project/sglang/pull/34601) |
-| `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/README.md` | 无直接 PR 号提交 |
-| `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/__init__.py` | 无直接 PR 号提交 |
-| `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/kernel.py` | 无直接 PR 号提交 |
-| `test/registered/amd/accuracy/mi35x/test_qwen38_mxfp4_eval_mi35x.py` | [#35383](https://github.com/sgl-project/sglang/pull/35383) |
+| `docs/src/snippets/configs/Qwen/qwen3.8-flash-next-benchmarks.jsx` | [#36496](https://github.com/sgl-project/sglang/pull/36496), [#37995](https://github.com/sgl-project/sglang/pull/37995), [#55406](https://github.com/sgl-project/sglang/pull/55406) |
+| `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx` | [#36496](https://github.com/sgl-project/sglang/pull/36496), [#36611](https://github.com/sgl-project/sglang/pull/36611), [#37995](https://github.com/sgl-project/sglang/pull/37995), [#41046](https://github.com/sgl-project/sglang/pull/41046), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#43159](https://github.com/sgl-project/sglang/pull/43159), [#45245](https://github.com/sgl-project/sglang/pull/45245), [#55406](https://github.com/sgl-project/sglang/pull/55406) |
+| `docs/src/snippets/configs/Qwen/qwen3.8.jsx` | [#34587](https://github.com/sgl-project/sglang/pull/34587), [#34590](https://github.com/sgl-project/sglang/pull/34590), [#34601](https://github.com/sgl-project/sglang/pull/34601), [#45594](https://github.com/sgl-project/sglang/pull/45594) |
+| `python/sglang/cli/_commands/Qwen--Qwen3.8-2.4T-A95B-FP8-MXFP4.json` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/Qwen--Qwen3.8-27B-FP8.json` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/Qwen--Qwen3.8-27B.json` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/Qwen--Qwen3.8-Flash-Next-FP8.json` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/Qwen--Qwen3.8-Flash-Next.json` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/RadixArk--Qwen3.8-2.4T-A95B-NVFP4.json` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/RadixArk--Qwen3.8-27B-NVFP4-BF16-LMHead.json` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/RadixArk--Qwen3.8-27B-NVFP4.json` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/RadixArk--Qwen3.8-Flash-Next-NVFP4.json` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/amd--Qwen3.8-Flash-Next-Quark-MXFP4-AttnFP8-PLEFP8.json` | [#55406](https://github.com/sgl-project/sglang/pull/55406) |
+| `python/sglang/cli/_commands/nvidia--Qwen3.8-27B-NVFP4.json` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/nvidia--Qwen3.8-Flash-Next-NVFP4.json` | 未匹配到收录的 PR |
+| `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/README.md` | 未匹配到收录的 PR |
+| `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/__init__.py` | 未匹配到收录的 PR |
+| `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/kernel.py` | 未匹配到收录的 PR |
+| `rust/sglang-processor/src/render/models/qwen38.rs` | [#43689](https://github.com/sgl-project/sglang/pull/43689) |
+| `rust/sglang-processor/tests/fixtures/openai_parity/qwen3.8-27b.json` | [#43689](https://github.com/sgl-project/sglang/pull/43689) |
+| `rust/sglang-processor/tests/fixtures/parity/qwen3.8-2.4t-a95b.json` | [#43689](https://github.com/sgl-project/sglang/pull/43689) |
+| `rust/sglang-processor/tests/fixtures/parity/qwen3.8-27b.json` | [#43689](https://github.com/sgl-project/sglang/pull/43689) |
+| `rust/sglang-processor/tests/fixtures/parity/qwen3.8-flash-next.json` | [#43689](https://github.com/sgl-project/sglang/pull/43689) |
+| `test/registered/amd/accuracy/mi35x/test_qwen38_mxfp4_eval_mi35x.py` | [#35383](https://github.com/sgl-project/sglang/pull/35383), [#41899](https://github.com/sgl-project/sglang/pull/41899) |
 | `test/registered/amd/accuracy/test_qwen38_flash_next_fp8_eval.py` | [#36901](https://github.com/sgl-project/sglang/pull/36901) |
+| `test/registered/amd/test_qwen38_moe_softmax_topk_gating.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 24
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 24
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- git 追溯 PR 数: 37
+- 原文档显式引用补充 PR 数: 1
+- 当前文档总 PR 数: 38
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -67,6 +87,20 @@ serving 方案。
 | 2026-09-11 | [#38611](https://github.com/sgl-project/sglang/pull/38611) | merged | [docs] Add the NVIDIA NVFP4 export to the Qwen3.8-27B cookbook | `docs/src/snippets/configs/Qwen/qwen3.8-27b.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.8-27B.mdx`, `docs/src/snippets/_qwen38_mamba_ratio_calculator.jsx` |
 | 2026-09-24 | [#41046](https://github.com/sgl-project/sglang/pull/41046) | merged | [Docs] Enable Qwen3.8 Flash Next NVIDIA NVFP4 on B200/B300/GB300 | `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` |
 | 2026-09-30 | [#36901](https://github.com/sgl-project/sglang/pull/36901) | merged | [AMD] Add Qwen3.8-Flash-Next-FP8 nightly validation | `test/registered/amd/accuracy/test_qwen38_flash_next_fp8_eval.py` |
+| 2026-10-08 | [#43159](https://github.com/sgl-project/sglang/pull/43159) | merged | docs(cookbook): add Qwen3.8 GB300 long-context recipe | `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` |
+| 2026-10-09 | [#43083](https://github.com/sgl-project/sglang/pull/43083) | merged | [Docs] Cookbook: AgentX launches for Qwen3.5 / Qwen3.8-Flash-Next; refresh GLM-5.2, DeepSeek-V4, DeepSeek-V4.1 | `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx`, `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` |
+| 2026-10-14 | [#43689](https://github.com/sgl-project/sglang/pull/43689) | merged | [Feat] sgl-router: Render Qwen3.8 (Max, 27B, Flash-Next) through sglang-processor | `rust/sglang-processor/src/render/models/qwen38.rs`, `rust/sglang-processor/tests/fixtures/openai_parity/qwen3.8-27b.json`, `rust/sglang-processor/tests/fixtures/parity/qwen3.8-2.4t-a95b.json` |
+| 2026-10-19 | [#45039](https://github.com/sgl-project/sglang/pull/45039) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches for Qwen3.8-Flash-Next H200 (v0.5.22, TP2 points) | `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` |
+| 2026-10-19 | [#45245](https://github.com/sgl-project/sglang/pull/45245) | merged | [Doc] cookbook: Default Qwen3.8-Flash-Next datacenter recipes to FP8 KV cache and QSA indexer | `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` |
+| 2026-10-21 | [#45574](https://github.com/sgl-project/sglang/pull/45574) | merged | [Doc] [NPU] docs: reference released Qwen3.8-Max W4A8 checkpoint in tutorial | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_8_max.mdx` |
+| 2026-10-26 | [#41899](https://github.com/sgl-project/sglang/pull/41899) | merged | [Perf] [AMD] quark/Qwen3.8: Quantize the BF16 shared expert of Quark MXFP4 checkpoints to MXFP4 while loading for shared-expert fusion | `test/registered/amd/accuracy/mi35x/test_qwen38_mxfp4_eval_mi35x.py`, `python/sglang/srt/layers/quantization/quark/quark.py`, `python/sglang/srt/layers/moe/fused_moe_triton/layer.py` |
+| 2026-10-31 | [#47520](https://github.com/sgl-project/sglang/pull/47520) | merged | [Doc] [AMD] cookbook: Add Qwen3.8-Flash-Next MI355X AgentX recipe | `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` |
+| 2026-10-31 | [#47560](https://github.com/sgl-project/sglang/pull/47560) | merged | [Doc] cookbook: Add Qwen3.8-Flash-Next B300 NVFP4 AgentX recipes | `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` |
+| 2026-11-02 | [#47951](https://github.com/sgl-project/sglang/pull/47951) | merged | [Doc] [AMD] cookbook: Qwen3.8-Flash-Next MI355X, add the monokernel command for concurrency 1-8 | `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` |
+| 2026-11-04 | [#48432](https://github.com/sgl-project/sglang/pull/48432) | merged | [Doc] [AMD] cookbook: Qwen3.8-Flash-Next MI355X, add the HiCache commands for concurrency 24-80 | `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` |
+| 2026-11-09 | [#48879](https://github.com/sgl-project/sglang/pull/48879) | merged | [Doc] cookbook: Fix Qwen3.8-Flash-Next thinking-mode description | `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` |
+| 2026-12-06 | [#55406](https://github.com/sgl-project/sglang/pull/55406) | merged | [Doc] [AMD] cookbook: Qwen3.8-Flash-Next, add the MXFP4 option on MI355X with the v1.0.0 image recipe | `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx`, `docs/src/snippets/configs/Qwen/qwen3.8-flash-next-benchmarks.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` |
+| 2026-12-07 | [#45594](https://github.com/sgl-project/sglang/pull/45594) | merged | [Doc] [NPU] cookbook: add A3 deployment scenario to Qwen3.8 | `docs/src/snippets/configs/Qwen/qwen3.8.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.8.mdx` |
 
 ## 逐 PR diff 审计卡
 
@@ -761,42 +795,25 @@ diff -- docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx
 
 - 链接: https://github.com/sgl-project/sglang/pull/36497
 - 状态/时间: closed / 2026-09-08
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`；关联提交 `8eaffdf382e0`
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 115 个文件，+20609/-116，可读 patch 22023 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 反查来源: 保留自原 history/skill 显式引用
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 115 个文件，+20609/-116，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen4_exp.py` added +2182/-0 (2182 lines); hunks: -0,0 +1,2182; symbols: _ple_table_is_fp8, _get_ple_forward_mode, _get_processed_token_count, _PLEBatch，涉及 `_ple_table_is_fp8, _get_ple_forward_mode, _get_processed_token_count`；`python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0 (1883 lines); hunks: -0,0 +1,1883; symbols: _resolve_trtllm_sparse_decode, _resolve_flash_attn_varlen_func, flash_attn_varlen_func, QwenSparseAttnMetadata，涉及 `_resolve_trtllm_sparse_decode, _resolve_flash_attn_varlen_func, flash_attn_varlen_func`；`python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0 (652 lines); hunks: -0,0 +1,652; symbols: _qsa_prefill_row_chunk_size, QSAIndexer, __init__, _validate_config，涉及 `_qsa_prefill_row_chunk_size, QSAIndexer, __init__`；`python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0 (483 lines); hunks: -0,0 +1,483; symbols: PleFilePrefetcher, __init__, pages_for_rows, _advise，涉及 `PleFilePrefetcher, __init__, pages_for_rows`。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen4_exp.py` added +2182/-0 (2182 lines)；`python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0 (1883 lines)；`python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0 (652 lines)；`python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0 (483 lines)。
 - 代码 diff 细节:
-  - `python/sglang/srt/models/qwen4_exp.py` added +2182/-0 (2182 lines); hunks: -0,0 +1,2182; symbols: _ple_table_is_fp8, _get_ple_forward_mode, _get_processed_token_count, _PLEBatch
-  - `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0 (1883 lines); hunks: -0,0 +1,1883; symbols: _resolve_trtllm_sparse_decode, _resolve_flash_attn_varlen_func, flash_attn_varlen_func, QwenSparseAttnMetadata
-  - `python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0 (652 lines); hunks: -0,0 +1,652; symbols: _qsa_prefill_row_chunk_size, QSAIndexer, __init__, _validate_config
-  - `python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0 (483 lines); hunks: -0,0 +1,483; symbols: PleFilePrefetcher, __init__, pages_for_rows, _advise
-  - `python/sglang/srt/layers/attention/qsa/sparse_attn.py` added +456/-0 (456 lines); hunks: -0,0 +1,456; symbols: _get_best_config, _sparse_gqa_prefill, sparse_gqa_fwd_interface_triton, _sparse_gqa_chunk_prefill
+  - `python/sglang/srt/models/qwen4_exp.py` added +2182/-0 (2182 lines)
+  - `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0 (1883 lines)
+  - `python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0 (652 lines)
+  - `python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0 (483 lines)
+  - `python/sglang/srt/layers/attention/qsa/sparse_attn.py` added +456/-0 (456 lines)
 - 关键代码摘录:
 
 ```diff
-diff -- python/sglang/srt/models/qwen4_exp.py
-@@ -0,0 +1,2182 @@
-+"""Inference-only Qwen4-Exp (text + VL) on the Qwen3.5 backbone."""
-+import math
-+from contextlib import nullcontext
-+from typing import Any, Iterable, Optional, Set, Tuple
-+import msgspec
-+import sympy
-diff -- python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
-@@ -0,0 +1,1883 @@
-+"""Sparse-attention backend for Qwen4-Exp models with an indexer.
-+The backend is installed as the full-attention side of Qwen4-Exp's hybrid backend;
-+linear-attention layers continue to use GDN.
-+"""
-+from __future__ import annotations
-+import logging
-diff -- python/sglang/srt/layers/attention/qsa/qsa_indexer.py
-@@ -0,0 +1,652 @@
+No textual patch was returned by GitHub for the selected changed files.
 ```
 
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/qwen4_exp.py` added +2182/-0; `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0; `python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0; `python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0; `python/sglang/srt/layers/attention/qsa/sparse_attn.py` added +456/-0; `python/sglang/srt/layers/attention/qsa/mqa.py` added +422/-0
-- 验证与风险: diff 自带测试面 `python/sglang/test/run_eval.py`, `python/sglang/test/simple_eval_aime25.py`, `python/sglang/test/simple_eval_aime26.py`, `python/sglang/test/simple_eval_common.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen4_exp.py`, `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py`, `python/sglang/srt/layers/attention/qsa/qsa_indexer.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #38611 - [docs] Add the NVIDIA NVFP4 export to the Qwen3.8-27B cookbook
 
@@ -899,6 +916,322 @@ diff -- test/registered/amd/accuracy/test_qwen38_flash_next_fp8_eval.py
 - 提取文件（未人工审阅）:
   - tests: `test/registered/amd/accuracy/test_qwen38_flash_next_fp8_eval.py` added +229/-0
 - 验证与风险: diff 自带测试面 `test/registered/amd/accuracy/test_qwen38_flash_next_fp8_eval.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #43159 - docs(cookbook): add Qwen3.8 GB300 long-context recipe
+
+- 链接: https://github.com/sgl-project/sglang/pull/43159
+- 状态/时间: merged / 2026-10-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`, `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx`；关联提交 `2b94cb4eb5fb`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+94/-5，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx` modified +52/-5 (57 lines)；`docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +42/-0 (42 lines)。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx` modified +52/-5 (57 lines)
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +42/-0 (42 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx` modified +52/-5; `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +42/-0
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #43083 - [Docs] Cookbook: AgentX launches for Qwen3.5 / Qwen3.8-Flash-Next; refresh GLM-5.2, DeepSeek-V4, DeepSeek-V4.1
+
+- 链接: https://github.com/sgl-project/sglang/pull/43083
+- 状态/时间: merged / 2026-10-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`, `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx`, `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx`；关联提交 `1fc6b8962c02`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 9 个文件，+14703/-1042，可读 patch 5223 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx` modified +1/-1 (2 lines); hunks: -812,7 +812,7 @@ export const config = {；`docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` added +1046/-0 (1046 lines); hunks: -0,0 +1,1046；`docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +14/-43 (57 lines); hunks: -26,7 +26,7 @@ import { Deployment } from "/src/snippets/_deployment.jsx";; -69,6 +69,19 @@ import { Playground } from "/src/snippets/_playground.jsx";。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx` modified +1/-1 (2 lines); hunks: -812,7 +812,7 @@ export const config = {
+  - `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` added +1046/-0 (1046 lines); hunks: -0,0 +1,1046
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +14/-43 (57 lines); hunks: -26,7 +26,7 @@ import { Deployment } from "/src/snippets/_deployment.jsx";; -69,6 +69,19 @@ import { Playground } from "/src/snippets/_playground.jsx";
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx
+@@ -812,7 +812,7 @@ export const config = {
+-      warn: "Long-context recipe: reserve 224 GiB of host RAM for HiCache, approximately 48 GiB for pinned PLE offload, and loading headroom. See [GB300 configuration notes](#23-g
++      warn: "Long-context recipe: reserve 224 GiB of host RAM for HiCache, approximately 48 GiB for pinned PLE offload, and loading headroom. See the [Agentic Long-Context Deploym
+diff -- docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx
+@@ -0,0 +1,1046 @@
++// GENERATED by the sa-infx-cookbook sync scripts — do not edit by hand.
++// Launch commands mirrored from SemiAnalysis InferenceX AgentX submissions
++// (SemiAnalysisAI/InferenceX main@ceb50ba21208 plus open PRs #2978, #3606, #3701, #3744, #3782, #3816, #3817, #3836, #3840), with SA-specific settings removed.
++export const agentx = {
++ "model": "Qwen3.8-Flash-Next",
++ "generatedOn": "2026-10-08",
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx
+@@ -26,7 +26,7 @@ import { Deployment } from "/src/snippets/_deployment.jsx";
+-<Deployment config={config} benchmarks={benchmarks} />
++<Deployment config={config} benchmarks={benchmarks} agenticLink="agentic-long-context-deployment" />
+@@ -69,6 +69,19 @@ import { Playground } from "/src/snippets/_playground.jsx";
++## Agentic Long-Context Deployment
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx` modified +1/-1; `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` added +1046/-0; `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +14/-43
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx`, `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #43689 - [Feat] sgl-router: Render Qwen3.8 (Max, 27B, Flash-Next) through sglang-processor
+
+- 链接: https://github.com/sgl-project/sglang/pull/43689
+- 状态/时间: merged / 2026-10-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `rust/sglang-processor/src/render/models/qwen38.rs`, `rust/sglang-processor/tests/fixtures/openai_parity/qwen3.8-27b.json`, `rust/sglang-processor/tests/fixtures/parity/qwen3.8-2.4t-a95b.json`, `rust/sglang-processor/tests/fixtures/parity/qwen3.8-27b.json`, `rust/sglang-processor/tests/fixtures/parity/qwen3.8-flash-next.json`；关联提交 `817781b8285e`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 28 个文件，+5695/-106，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `rust/sglang-processor/src/render/models/qwen38.rs` added +351/-0 (351 lines)；`rust/sglang-processor/tests/fixtures/openai_parity/qwen3.8-27b.json` added +1299/-0 (1299 lines)；`rust/sglang-processor/tests/fixtures/parity/qwen3.8-2.4t-a95b.json` added +138/-0 (138 lines)；`rust/sglang-processor/tests/fixtures/parity/qwen3.8-27b.json` added +138/-0 (138 lines)。
+- 代码 diff 细节:
+  - `rust/sglang-processor/src/render/models/qwen38.rs` added +351/-0 (351 lines)
+  - `rust/sglang-processor/tests/fixtures/openai_parity/qwen3.8-27b.json` added +1299/-0 (1299 lines)
+  - `rust/sglang-processor/tests/fixtures/parity/qwen3.8-2.4t-a95b.json` added +138/-0 (138 lines)
+  - `rust/sglang-processor/tests/fixtures/parity/qwen3.8-27b.json` added +138/-0 (138 lines)
+  - `rust/sglang-processor/tests/fixtures/parity/qwen3.8-flash-next.json` added +138/-0 (138 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `rust/sglang-processor/src/render/models/qwen38.rs` added +351/-0
+  - tests: `rust/sglang-processor/tests/fixtures/openai_parity/qwen3.8-27b.json` added +1299/-0; `rust/sglang-processor/tests/fixtures/parity/qwen3.8-2.4t-a95b.json` added +138/-0; `rust/sglang-processor/tests/fixtures/parity/qwen3.8-27b.json` added +138/-0; `rust/sglang-processor/tests/fixtures/parity/qwen3.8-flash-next.json` added +138/-0
+- 验证与风险: 选中的变更文件包含测试 `rust/sglang-processor/tests/fixtures/openai_parity/qwen3.8-27b.json`, `rust/sglang-processor/tests/fixtures/parity/qwen3.8-2.4t-a95b.json`, `rust/sglang-processor/tests/fixtures/parity/qwen3.8-27b.json`, `rust/sglang-processor/tests/fixtures/parity/qwen3.8-flash-next.json`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #45039 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches for Qwen3.8-Flash-Next H200 (v0.5.22, TP2 points)
+
+- 链接: https://github.com/sgl-project/sglang/pull/45039
+- 状态/时间: merged / 2026-10-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx`；关联提交 `7b1710324c08`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+187/-63，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` modified +187/-63 (250 lines)。
+- 代码 diff 细节:
+  - `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` modified +187/-63 (250 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` modified +187/-63
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #45245 - [Doc] cookbook: Default Qwen3.8-Flash-Next datacenter recipes to FP8 KV cache and QSA indexer
+
+- 链接: https://github.com/sgl-project/sglang/pull/45245
+- 状态/时间: merged / 2026-10-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`, `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx`；关联提交 `28448a86d47e`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+72/-21，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx` modified +71/-20 (91 lines)；`docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +1/-1 (2 lines)。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx` modified +71/-20 (91 lines)
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +1/-1 (2 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx` modified +71/-20; `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +1/-1
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #45574 - [Doc] [NPU] docs: reference released Qwen3.8-Max W4A8 checkpoint in tutorial
+
+- 链接: https://github.com/sgl-project/sglang/pull/45574
+- 状态/时间: merged / 2026-10-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_8_max.mdx`；关联提交 `fda84f80b7f9`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+4/-3，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_8_max.mdx` modified +4/-3 (7 lines)。
+- 代码 diff 细节:
+  - `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_8_max.mdx` modified +4/-3 (7 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_8_max.mdx` modified +4/-3
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_8_max.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #41899 - [Perf] [AMD] quark/Qwen3.8: Quantize the BF16 shared expert of Quark MXFP4 checkpoints to MXFP4 while loading for shared-expert fusion
+
+- 链接: https://github.com/sgl-project/sglang/pull/41899
+- 状态/时间: merged / 2026-10-26
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/amd/accuracy/mi35x/test_qwen38_mxfp4_eval_mi35x.py`；关联提交 `0cd2a63b3634`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 9 个文件，+1470/-19，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/amd/accuracy/mi35x/test_qwen38_mxfp4_eval_mi35x.py` modified +103/-6 (109 lines)；`python/sglang/srt/layers/quantization/quark/quark.py` modified +211/-7 (218 lines)；`python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +81/-0 (81 lines)；`python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +52/-0 (52 lines)。
+- 代码 diff 细节:
+  - `test/registered/amd/accuracy/mi35x/test_qwen38_mxfp4_eval_mi35x.py` modified +103/-6 (109 lines)
+  - `python/sglang/srt/layers/quantization/quark/quark.py` modified +211/-7 (218 lines)
+  - `python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +81/-0 (81 lines)
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +52/-0 (52 lines)
+  - `python/sglang/srt/arg_groups/fields/exec_.py` modified +1/-1 (2 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/amd/accuracy/mi35x/test_qwen38_mxfp4_eval_mi35x.py` modified +103/-6
+  - runtime: `python/sglang/srt/layers/quantization/quark/quark.py` modified +211/-7; `python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +81/-0; `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +52/-0; `python/sglang/srt/arg_groups/fields/exec_.py` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/accuracy/mi35x/test_qwen38_mxfp4_eval_mi35x.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #47520 - [Doc] [AMD] cookbook: Add Qwen3.8-Flash-Next MI355X AgentX recipe
+
+- 链接: https://github.com/sgl-project/sglang/pull/47520
+- 状态/时间: merged / 2026-10-31
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`；关联提交 `1f152be6c5e1`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+46/-0，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +46/-0 (46 lines)。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +46/-0 (46 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +46/-0
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #47560 - [Doc] cookbook: Add Qwen3.8-Flash-Next B300 NVFP4 AgentX recipes
+
+- 链接: https://github.com/sgl-project/sglang/pull/47560
+- 状态/时间: merged / 2026-10-31
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`；关联提交 `26452a6cfa87`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+437/-1，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +6/-1 (7 lines)。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +6/-1 (7 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +6/-1
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #47951 - [Doc] [AMD] cookbook: Qwen3.8-Flash-Next MI355X, add the monokernel command for concurrency 1-8
+
+- 链接: https://github.com/sgl-project/sglang/pull/47951
+- 状态/时间: merged / 2026-11-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`；关联提交 `251eb36da0b7`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+40/-5，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +40/-5 (45 lines)。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +40/-5 (45 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +40/-5
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #48432 - [Doc] [AMD] cookbook: Qwen3.8-Flash-Next MI355X, add the HiCache commands for concurrency 24-80
+
+- 链接: https://github.com/sgl-project/sglang/pull/48432
+- 状态/时间: merged / 2026-11-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`；关联提交 `c67efab427ac`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+140/-5，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +140/-5 (145 lines)。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +140/-5 (145 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +140/-5
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #48879 - [Doc] cookbook: Fix Qwen3.8-Flash-Next thinking-mode description
+
+- 链接: https://github.com/sgl-project/sglang/pull/48879
+- 状态/时间: merged / 2026-11-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`；关联提交 `76dafba55a5e`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+14/-8，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +14/-8 (22 lines)。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +14/-8 (22 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +14/-8
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #55406 - [Doc] [AMD] cookbook: Qwen3.8-Flash-Next, add the MXFP4 option on MI355X with the v1.0.0 image recipe
+
+- 链接: https://github.com/sgl-project/sglang/pull/55406
+- 状态/时间: merged / 2026-12-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`, `docs/src/snippets/configs/Qwen/qwen3.8-flash-next-benchmarks.jsx`, `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx`, `python/sglang/cli/_commands/amd--Qwen3.8-Flash-Next-Quark-MXFP4-AttnFP8-PLEFP8.json`；关联提交 `67897c4f828e`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 4 个文件，+175/-61，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx` modified +137/-4 (141 lines)；`docs/src/snippets/configs/Qwen/qwen3.8-flash-next-benchmarks.jsx` modified +2/-0 (2 lines)；`docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +32/-57 (89 lines)；`python/sglang/cli/_commands/amd--Qwen3.8-Flash-Next-Quark-MXFP4-AttnFP8-PLEFP8.json` added +4/-0 (4 lines)。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx` modified +137/-4 (141 lines)
+  - `docs/src/snippets/configs/Qwen/qwen3.8-flash-next-benchmarks.jsx` modified +2/-0 (2 lines)
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +32/-57 (89 lines)
+  - `python/sglang/cli/_commands/amd--Qwen3.8-Flash-Next-Quark-MXFP4-AttnFP8-PLEFP8.json` added +4/-0 (4 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx` modified +137/-4; `docs/src/snippets/configs/Qwen/qwen3.8-flash-next-benchmarks.jsx` modified +2/-0; `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +32/-57
+  - runtime: `python/sglang/cli/_commands/amd--Qwen3.8-Flash-Next-Quark-MXFP4-AttnFP8-PLEFP8.json` added +4/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/cli/_commands/amd--Qwen3.8-Flash-Next-Quark-MXFP4-AttnFP8-PLEFP8.json`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #45594 - [Doc] [NPU] cookbook: add A3 deployment scenario to Qwen3.8
+
+- 链接: https://github.com/sgl-project/sglang/pull/45594
+- 状态/时间: merged / 2026-12-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.8.mdx`, `docs/src/snippets/configs/Qwen/qwen3.8.jsx`；关联提交 `e01dffb63324`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3 个文件，+139/-26，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/Qwen/qwen3.8.jsx` modified +112/-24 (136 lines)；`docs/cookbook/autoregressive/Qwen/Qwen3.8.mdx` modified +26/-1 (27 lines)。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/Qwen/qwen3.8.jsx` modified +112/-24 (136 lines)
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.8.mdx` modified +26/-1 (27 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/Qwen/qwen3.8.jsx` modified +112/-24; `docs/cookbook/autoregressive/Qwen/Qwen3.8.mdx` modified +26/-1
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/configs/Qwen/qwen3.8.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.8.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
 ## 补漏结论
 

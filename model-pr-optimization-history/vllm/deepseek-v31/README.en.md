@@ -4,20 +4,25 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `examples/ray_serving/elastic_ep/serve_deepseek_v2.sh` | no direct PR-number commit |
+| `examples/ray_serving/elastic_ep/serve_deepseek_v2.sh` | no retained PR matched this path |
 | `examples/tool_chat_template_deepseekv31.jinja` | [#23454](https://github.com/vllm-project/vllm/pull/23454) |
-| `tests/tool_parsers/test_deepseekv31_tool_parser.py` | no direct PR-number commit |
-| `vllm/model_executor/models/deepseek_mtp.py` | no direct PR-number commit |
-| `vllm/model_executor/models/deepseek_v2.py` | no direct PR-number commit |
-| `vllm/tool_parsers/deepseekv31_tool_parser.py` | no direct PR-number commit |
+| `recipes/models/deepseek-ai/DeepSeek-V3.1.yaml` | no retained PR matched this path |
+| `rust/src/parser/benches/deepseek_v31.rs` | no retained PR matched this path |
+| `rust/src/parser/src/tool/deepseek_json/deepseek_v31.rs` | no retained PR matched this path |
+| `tests/model_executor/test_deepseek_v2_sequence_parallel.py` | no retained PR matched this path |
+| `tests/tool_parsers/test_deepseekv31_tool_parser.py` | [#60362](https://github.com/vllm-project/vllm/pull/60362) |
+| `vllm/model_executor/models/deepseek_mtp.py` | no retained PR matched this path |
+| `vllm/model_executor/models/deepseek_v2.py` | no retained PR matched this path |
+| `vllm/tool_parsers/deepseekv31_tool_parser.py` | [#60362](https://github.com/vllm-project/vllm/pull/60362) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 1
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 2
 - Extra PRs preserved from existing docs: 52
-- Total PRs in this document: 53
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 54
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -76,6 +81,7 @@
 | 2026-06-19 | [#45895](https://github.com/vllm-project/vllm/pull/45895) | merged | [bugfix]Indexer init skip and MTP TopK share for iteration | `vllm/model_executor/models/deepseek_v2.py`, `vllm/model_executor/models/deepseek_mtp.py`, `vllm/model_executor/layers/attention/mla_attention.py` |
 | 2026-06-20 | [#46199](https://github.com/vllm-project/vllm/pull/46199) | merged | [Bugfix] Move extract_layer_index back inside is_v32 guard | `vllm/model_executor/models/deepseek_v2.py` |
 | 2026-06-25 | [#46651](https://github.com/vllm-project/vllm/pull/46651) | merged | [Perf] Remove redundant clone for GLM, Deepseek etc | `vllm/model_executor/models/AXK1.py`, `vllm/model_executor/models/deepseek_v2.py`, `vllm/model_executor/models/glm4_moe_lite.py` |
+| 2026-10-19 | [#60362](https://github.com/vllm-project/vllm/pull/60362) | merged | [Bugfix][Tool Parser] Parse multi-line JSON arguments in the DeepSeek V3 and V3.1 parsers | `tests/tool_parsers/test_deepseekv31_tool_parser.py`, `vllm/tool_parsers/deepseekv31_tool_parser.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2012,6 +2018,42 @@ diff -- vllm/model_executor/models/openpangu.py
 - Reviewed files:
   - runtime: `vllm/model_executor/models/AXK1.py` modified +1/-1; `vllm/model_executor/models/deepseek_v2.py` modified +1/-1; `vllm/model_executor/models/glm4_moe_lite.py` modified +1/-1; `vllm/model_executor/models/openpangu.py` modified +1/-1
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/AXK1.py`, `vllm/model_executor/models/deepseek_v2.py`, `vllm/model_executor/models/glm4_moe_lite.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #60362 - [Bugfix][Tool Parser] Parse multi-line JSON arguments in the DeepSeek V3 and V3.1 parsers
+
+- Link: https://github.com/vllm-project/vllm/pull/60362
+- Status/date: merged / 2026-10-19
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/tool_parsers/test_deepseekv31_tool_parser.py`, `vllm/tool_parsers/deepseekv31_tool_parser.py`; associated commits `e347836d68be`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +55/-4, 108 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/tool_parsers/test_deepseekv31_tool_parser.py` modified +22/-0 (22 lines); hunks: -1,8 +1,11; -59,3 +62,22 @@ def test_extract_tool_calls_with_multiple_tools(parser):; symbols: test_extract_tool_calls_with_multiple_tools, test_extract_tool_calls_with_multiline_arguments, touching `test_extract_tool_calls_with_multiple_tools, test_extract_tool_calls_with_multiline_arguments`; `vllm/tool_parsers/deepseekv31_tool_parser.py` modified +3/-2 (5 lines); hunks: -43,12 +43,13 @@ def __init__(self, tokenizer: TokenizerLike, tools: list[Too...; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `tests/tool_parsers/test_deepseekv31_tool_parser.py` modified +22/-0 (22 lines); hunks: -1,8 +1,11; -59,3 +62,22 @@ def test_extract_tool_calls_with_multiple_tools(parser):; symbols: test_extract_tool_calls_with_multiple_tools, test_extract_tool_calls_with_multiline_arguments
+  - `vllm/tool_parsers/deepseekv31_tool_parser.py` modified +3/-2 (5 lines); hunks: -43,12 +43,13 @@ def __init__(self, tokenizer: TokenizerLike, tools: list[Too...; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- tests/tool_parsers/test_deepseekv31_tool_parser.py
+@@ -1,8 +1,11 @@
++import json
++from tests.tool_parsers.utils import run_tool_extraction
+@@ -59,3 +62,22 @@ def test_extract_tool_calls_with_multiple_tools(parser):
++@pytest.mark.parametrize("streaming", [True, False])
++def test_extract_tool_calls_with_multiline_arguments(parser, streaming):
++    # The model may pretty-print the JSON arguments over several lines.
+diff -- vllm/tool_parsers/deepseekv31_tool_parser.py
+@@ -43,12 +43,13 @@ def __init__(self, tokenizer: TokenizerLike, tools: list[Tool] | None = None):
++        # The arguments may be pretty-printed over several lines.
+-            r"<｜tool▁call▁begin｜>(?P<function_name>.*?)<｜tool▁sep｜>(?P<function_arguments>.*?)<｜tool▁call▁end｜>"
++            r"<｜tool▁call▁begin｜>(?P<function_name>.*?)<｜tool▁sep｜>(?P<function_arguments>[\s\S]*?)<｜tool▁call▁end｜>"
+-            r"(?P<function_name>.*)<｜tool▁sep｜>(?P<function_arguments>.*)"
++            r"(?P<function_name>.*)<｜tool▁sep｜>(?P<function_arguments>[\s\S]*)"
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/tool_parsers/test_deepseekv31_tool_parser.py` modified +22/-0
+  - runtime: `vllm/tool_parsers/deepseekv31_tool_parser.py` modified +3/-2
+- Risk and verification: The selected diff files include tests in `tests/tool_parsers/test_deepseekv31_tool_parser.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

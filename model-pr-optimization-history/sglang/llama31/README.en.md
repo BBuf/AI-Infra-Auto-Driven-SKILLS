@@ -4,18 +4,21 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Meta/Llama3.1.mdx` | no direct PR-number commit |
-| `docs/src/snippets/autoregressive/llama31-deployment.jsx` | no direct PR-number commit |
+| `docs/cookbook/autoregressive/Meta/Llama3.1.mdx` | no retained PR matched this path |
+| `docs/src/snippets/autoregressive/llama31-deployment.jsx` | no retained PR matched this path |
 | `examples/chat_template/tool_chat_template_llama3.1_json.jinja` | [#13935](https://github.com/sgl-project/sglang/pull/13935) |
-| `test/manual/quant/kv_cache_scales_llama3_1_8b.json` | no direct PR-number commit |
+| `test/manual/quant/kv_cache_scales_llama3_1_8b.json` | no retained PR matched this path |
+| `test/registered/cpu/test_llama31_8b.py` | no retained PR matched this path |
+| `test/registered/cpu/test_llama31_8b_w8a8.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
 - Git-traced PRs: 1
 - Extra PRs preserved from existing docs: 12
 - Total PRs in this document: 13
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 

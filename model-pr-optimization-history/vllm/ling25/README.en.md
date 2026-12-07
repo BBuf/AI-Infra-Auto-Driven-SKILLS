@@ -4,15 +4,17 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| - | No matching implementation file on current main |
+| `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` | [#43556](https://github.com/vllm-project/vllm/pull/43556), [#44880](https://github.com/vllm-project/vllm/pull/44880), [#48500](https://github.com/vllm-project/vllm/pull/48500), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#53306](https://github.com/vllm-project/vllm/pull/53306), [#58550](https://github.com/vllm-project/vllm/pull/58550), [#67533](https://github.com/vllm-project/vllm/pull/67533), [#68510](https://github.com/vllm-project/vllm/pull/68510), [#69244](https://github.com/vllm-project/vllm/pull/69244), [#70362](https://github.com/vllm-project/vllm/pull/70362) |
+| `vllm/model_executor/models/bailing_moe_linear.py` | [#35102](https://github.com/vllm-project/vllm/pull/35102), [#35782](https://github.com/vllm-project/vllm/pull/35782), [#35949](https://github.com/vllm-project/vllm/pull/35949), [#37195](https://github.com/vllm-project/vllm/pull/37195), [#37487](https://github.com/vllm-project/vllm/pull/37487), [#40671](https://github.com/vllm-project/vllm/pull/40671), [#40859](https://github.com/vllm-project/vllm/pull/40859), [#41184](https://github.com/vllm-project/vllm/pull/41184), [#41185](https://github.com/vllm-project/vllm/pull/41185), [#41188](https://github.com/vllm-project/vllm/pull/41188), [#43410](https://github.com/vllm-project/vllm/pull/43410), [#43556](https://github.com/vllm-project/vllm/pull/43556), ... (21 total) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 0
-- Extra PRs preserved from existing docs: 38
-- Total PRs in this document: 38
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 26
+- Extra PRs preserved from existing docs: 26
+- Total PRs in this document: 52
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -56,6 +58,20 @@
 | 2026-06-01 | [#43770](https://github.com/vllm-project/vllm/pull/43770) | merged | [Bugfix] fix wrong partial_rotary_factor calculation for bailing_moe model. | `vllm/model_executor/models/bailing_moe.py` |
 | 2026-06-04 | [#43556](https://github.com/vllm-project/vllm/pull/43556) | merged | [Attention] Mamba attention module refactor - LINEAR | `vllm/model_executor/models/bailing_moe_linear.py`, `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/layers/mamba/linear/minimax_linear_attn.py` |
 | 2026-06-08 | [#41184](https://github.com/vllm-project/vllm/pull/41184) | merged | [MoE Refactor] FusedMoE/MoERunner inversion refactor | `vllm/model_executor/layers/fused_moe/layer.py`, `vllm/model_executor/layers/fused_moe/routed_experts.py`, `vllm/model_executor/layers/fused_moe/runner/moe_runner.py` |
+| 2026-07-06 | [#44880](https://github.com/vllm-project/vllm/pull/44880) | merged | [Feature] Support MTP speculative decoding for Bailing hybrid models | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/models/bailing_moe_linear.py` |
+| 2026-07-16 | [#48500](https://github.com/vllm-project/vllm/pull/48500) | merged | [Refactor] Move fla to third party | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
+| 2026-07-31 | [#44941](https://github.com/vllm-project/vllm/pull/44941) | merged | [MoE Refactor] Rename FusedMoE to FusedMoEFactory | `vllm/model_executor/models/bailing_moe_linear.py` |
+| 2026-08-06 | [#48977](https://github.com/vllm-project/vllm/pull/48977) | merged | [Mypy Fix] Mypy fix for "vllm/model_executor/models/[aA][bB]" | `vllm/model_executor/models/bailing_moe_linear.py` |
+| 2026-08-24 | [#53306](https://github.com/vllm-project/vllm/pull/53306) | merged | [Model Runner V2] Reserve CUDA graph memory | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
+| 2026-09-16 | [#52136](https://github.com/vllm-project/vllm/pull/52136) | merged | [Docs] Add `pydocstyle` to the `ruff` rules | `vllm/model_executor/models/bailing_moe_linear.py`, `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
+| 2026-09-23 | [#58234](https://github.com/vllm-project/vllm/pull/58234) | merged | [MoE] Use GateLinear for all MoE models | `vllm/model_executor/models/bailing_moe_linear.py` |
+| 2026-09-24 | [#58550](https://github.com/vllm-project/vllm/pull/58550) | merged | [Chore] Use Transformers v5 names and drop redundant processor `use_fast` | `vllm/model_executor/models/bailing_moe_linear.py`, `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
+| 2026-11-12 | [#66859](https://github.com/vllm-project/vllm/pull/66859) | merged | [MoE] Replace routed-scale bool flags with a RoutedScaleMode enum | `vllm/model_executor/models/bailing_moe_linear.py` |
+| 2026-11-13 | [#67533](https://github.com/vllm-project/vllm/pull/67533) | merged | [Chore] Remove deprecated `rope_scaling` usage and forbid it in pre-commit | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/models/bailing_moe_linear.py` |
+| 2026-11-19 | [#68510](https://github.com/vllm-project/vllm/pull/68510) | merged | [Refactor] Remove dead code in models | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
+| 2026-11-28 | [#69244](https://github.com/vllm-project/vllm/pull/69244) | merged | [Perf][Model] Export Bailing V2.5 linear attention prefill checkpoints | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
+| 2026-11-30 | [#70362](https://github.com/vllm-project/vllm/pull/70362) | merged | [Cleanup] Remove unused MiniMaxText01 linear attention code | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
+| 2026-12-03 | [#70858](https://github.com/vllm-project/vllm/pull/70858) | merged | [CI] Add pre-commit dead code check using unref | `vllm/model_executor/models/bailing_moe_linear.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1548,6 +1564,360 @@ diff -- vllm/model_executor/layers/fused_moe/runner/moe_runner.py
 - Reviewed files:
   - runtime: `vllm/model_executor/layers/fused_moe/layer.py` modified +314/-1334; `vllm/model_executor/layers/fused_moe/routed_experts.py` added +1144/-0; `vllm/model_executor/layers/fused_moe/runner/moe_runner.py` modified +257/-82; `vllm/lora/layers/fused_moe.py` modified +76/-43; `vllm/model_executor/model_loader/weight_utils.py` modified +106/-1; `vllm/model_executor/layers/fused_moe/runner/moe_runner_interface.py` modified +102/-2
 - Risk and verification: The diff ships test coverage in `tests/distributed/test_eplb_fused_moe_layer.py`, `tests/distributed/test_eplb_fused_moe_layer_dep_nvfp4.py`, `tests/kernels/moe/modular_kernel_tools/common.py`, `tests/kernels/moe/modular_kernel_tools/parallel_utils.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #44880 - [Feature] Support MTP speculative decoding for Bailing hybrid models
+
+- Link: https://github.com/vllm-project/vllm/pull/44880
+- Status/date: merged / 2026-07-06
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/models/bailing_moe_linear.py`; associated commits `f2aaf5915102`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 11 files, +1200/-6, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +322/-3 (325 lines); `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-0 (4 lines).
+- Code diff details:
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +322/-3 (325 lines)
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-0 (4 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +322/-3; `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-0
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #48500 - [Refactor] Move fla to third party
+
+- Link: https://github.com/vllm-project/vllm/pull/48500
+- Status/date: merged / 2026-07-16
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`; associated commits `626c90b2d51e`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 42 files, +86/-61, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +4/-4 (8 lines).
+- Code diff details:
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +4/-4 (8 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +4/-4
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #44941 - [MoE Refactor] Rename FusedMoE to FusedMoEFactory
+
+- Link: https://github.com/vllm-project/vllm/pull/44941
+- Status/date: merged / 2026-07-31
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/bailing_moe_linear.py`; associated commits `6e311c6e2014`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 80 files, +243/-234, 1837 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-4 (8 lines); hunks: -18,7 +18,7; -329,8 +329,8 @@ def __init__(; symbols: __init__, load_weights, load_param, touching `__init__, load_weights, load_param`.
+- Code diff details:
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-4 (8 lines); hunks: -18,7 +18,7; -329,8 +329,8 @@ def __init__(; symbols: __init__, load_weights, load_param
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/bailing_moe_linear.py
+@@ -18,7 +18,7 @@
+-    FusedMoE,
++    FusedMoEFactory,
+@@ -329,8 +329,8 @@ def __init__(
+-        # Routed experts using FusedMoE
+-        self.experts = FusedMoE(
++        # Routed experts using FusedMoEFactory
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-4
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #48977 - [Mypy Fix] Mypy fix for "vllm/model_executor/models/[aA][bB]"
+
+- Link: https://github.com/vllm-project/vllm/pull/48977
+- Status/date: merged / 2026-08-06
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/bailing_moe_linear.py`; associated commits `adc3e03517d2`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 23 files, +214/-167, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/bailing_moe_linear.py` modified +26/-15 (41 lines).
+- Code diff details:
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +26/-15 (41 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/bailing_moe_linear.py` modified +26/-15
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #53306 - [Model Runner V2] Reserve CUDA graph memory
+
+- Link: https://github.com/vllm-project/vllm/pull/53306
+- Status/date: merged / 2026-08-24
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`; associated commits `a4d70bef3724`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 13 files, +573/-31, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +2/-1 (3 lines).
+- Code diff details:
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +2/-1 (3 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +2/-1
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #52136 - [Docs] Add `pydocstyle` to the `ruff` rules
+
+- Link: https://github.com/vllm-project/vllm/pull/52136
+- Status/date: merged / 2026-09-16
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/models/bailing_moe_linear.py`; associated commits `8c1557a79c53`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2002 files, +15050/-14295, 84301 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/bailing_moe_linear.py` modified +1/-4 (5 lines); hunks: -75,9 +75,7 @@ def is_linear_layer(layer_idx, layer_group_size):; -594,7 +592,6 @@ def get_expert_mapping(self) -> list[tuple[str, str, int, st...; symbols: is_linear_layer, BailingMoeV25MLAAttention, __init__, get_expert_mapping, touching `is_linear_layer, BailingMoeV25MLAAttention, __init__`; `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +1/-1 (2 lines); hunks: -523,7 +523,7 @@ def forward(; symbols: forward, touching `forward`.
+- Code diff details:
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +1/-4 (5 lines); hunks: -75,9 +75,7 @@ def is_linear_layer(layer_idx, layer_group_size):; -594,7 +592,6 @@ def get_expert_mapping(self) -> list[tuple[str, str, int, st...; symbols: is_linear_layer, BailingMoeV25MLAAttention, __init__, get_expert_mapping
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +1/-1 (2 lines); hunks: -523,7 +523,7 @@ def forward(; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/bailing_moe_linear.py
+@@ -75,9 +75,7 @@ def is_linear_layer(layer_idx, layer_group_size):
+-    """
+-    MLA Attention for BailingMoeV2.5 full attention layers.
+-    """
++    """MLA Attention for BailingMoeV2.5 full attention layers."""
+@@ -594,7 +592,6 @@ def get_expert_mapping(self) -> list[tuple[str, str, int, str]]:
+diff -- vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py
+@@ -523,7 +523,7 @@ def forward(
+-        """Forward method called by torch.ops.vllm.linear_attention"""
++        """Forward method called by torch.ops.vllm.linear_attention."""
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/bailing_moe_linear.py` modified +1/-4; `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +1/-1
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/bailing_moe_linear.py`, `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #58234 - [MoE] Use GateLinear for all MoE models
+
+- Link: https://github.com/vllm-project/vllm/pull/58234
+- Status/date: merged / 2026-09-23
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/bailing_moe_linear.py`; associated commits `de6674b0023b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 34 files, +221/-225, 1257 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/bailing_moe_linear.py` modified +12/-35 (47 lines); hunks: -5,7 +5,6; -19,6 +18,7; symbols: forward, BailingMoEGate, __init__, BailingMoeV25, touching `forward, BailingMoEGate, __init__`.
+- Code diff details:
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +12/-35 (47 lines); hunks: -5,7 +5,6; -19,6 +18,7; symbols: forward, BailingMoEGate, __init__, BailingMoeV25
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/bailing_moe_linear.py
+@@ -5,7 +5,6 @@
+-import torch.nn.functional as F
+@@ -19,6 +18,7 @@
++    GateLinear,
+@@ -229,37 +229,6 @@ def forward(
+-class BailingMoEGate(nn.Module):
+-    def __init__(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/bailing_moe_linear.py` modified +12/-35
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #58550 - [Chore] Use Transformers v5 names and drop redundant processor `use_fast`
+
+- Link: https://github.com/vllm-project/vllm/pull/58550
+- Status/date: merged / 2026-09-24
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/models/bailing_moe_linear.py`; associated commits `d881812500b4`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 218 files, +869/-813, 6698 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-4 (8 lines); hunks: -5,7 +5,7; -79,7 +79,7 @@ class BailingMoeV25MLAAttention(nn.Module):; symbols: BailingMoeV25MLAAttention, __init__, BailingMoeV25, BailingMoeV25DecoderLayer, touching `BailingMoeV25MLAAttention, __init__, BailingMoeV25`; `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +3/-3 (6 lines); hunks: -4,7 +4,7; -37,7 +37,7; symbols: _build_rope_parameters, BailingMoELinearAttention, __init__, touching `_build_rope_parameters, BailingMoELinearAttention, __init__`.
+- Code diff details:
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-4 (8 lines); hunks: -5,7 +5,7; -79,7 +79,7 @@ class BailingMoeV25MLAAttention(nn.Module):; symbols: BailingMoeV25MLAAttention, __init__, BailingMoeV25, BailingMoeV25DecoderLayer
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +3/-3 (6 lines); hunks: -4,7 +4,7; -37,7 +37,7; symbols: _build_rope_parameters, BailingMoELinearAttention, __init__
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/bailing_moe_linear.py
+@@ -5,7 +5,7 @@
+-from transformers.configuration_utils import PretrainedConfig
++from transformers.configuration_utils import PreTrainedConfig
+@@ -79,7 +79,7 @@ class BailingMoeV25MLAAttention(nn.Module):
+-        config: PretrainedConfig,
++        config: PreTrainedConfig,
+@@ -234,7 +234,7 @@ class BailingMoeV25(nn.Module):
+diff -- vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py
+@@ -4,7 +4,7 @@
+-from transformers.configuration_utils import PretrainedConfig
++from transformers.configuration_utils import PreTrainedConfig
+@@ -37,7 +37,7 @@
+-def _build_rope_parameters(config: PretrainedConfig) -> dict | None:
++def _build_rope_parameters(config: PreTrainedConfig) -> dict | None:
+@@ -385,7 +385,7 @@ class BailingMoELinearAttention(LinearAttention):
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-4; `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +3/-3
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/bailing_moe_linear.py`, `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #66859 - [MoE] Replace routed-scale bool flags with a RoutedScaleMode enum
+
+- Link: https://github.com/vllm-project/vllm/pull/66859
+- Status/date: merged / 2026-11-12
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/bailing_moe_linear.py`; associated commits `c9c36486c3f7`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 20 files, +139/-73, 657 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/bailing_moe_linear.py` modified +2/-1 (3 lines); hunks: -19,6 +19,7; -325,7 +326,7 @@ def __init__(; symbols: __init__, forward, touching `__init__, forward`.
+- Code diff details:
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +2/-1 (3 lines); hunks: -19,6 +19,7; -325,7 +326,7 @@ def __init__(; symbols: __init__, forward
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/bailing_moe_linear.py
+@@ -19,6 +19,7 @@
++    RoutedScaleMode,
+@@ -325,7 +326,7 @@ def __init__(
+-            apply_routed_scale_to_output=True,
++            routed_scale_mode=RoutedScaleMode.OUTPUT,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/bailing_moe_linear.py` modified +2/-1
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #67533 - [Chore] Remove deprecated `rope_scaling` usage and forbid it in pre-commit
+
+- Link: https://github.com/vllm-project/vllm/pull/67533
+- Status/date: merged / 2026-11-13
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/models/bailing_moe_linear.py`; associated commits `fc870cd1522b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 28 files, +116/-218, 811 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +1/-20 (21 lines); hunks: -37,25 +37,6; -464,7 +445,7 @@ def __init__(; symbols: _build_rope_parameters, clear_linear_attention_cache_for_new_sequences, __init__, touching `_build_rope_parameters, clear_linear_attention_cache_for_new_sequences, __init__`; `vllm/model_executor/models/bailing_moe_linear.py` modified +3/-3 (6 lines); hunks: -32,7 +32,6; -175,11 +174,12 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +1/-20 (21 lines); hunks: -37,25 +37,6; -464,7 +445,7 @@ def __init__(; symbols: _build_rope_parameters, clear_linear_attention_cache_for_new_sequences, __init__
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +3/-3 (6 lines); hunks: -32,7 +32,6; -175,11 +174,12 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py
+@@ -37,25 +37,6 @@
+-def _build_rope_parameters(config: PreTrainedConfig) -> dict | None:
+-    rope_parameters = copy.deepcopy(getattr(config, "rope_parameters", None)) or {}
+-    if "rope_theta" not in rope_parameters and hasattr(config, "rope_theta"):
+-        rope_parameters["rope_theta"] = config.rope_theta
+-    if "partial_rotary_factor" not in rope_parameters and hasattr(
+-        config, "partial_rotary_factor"
+diff -- vllm/model_executor/models/bailing_moe_linear.py
+@@ -32,7 +32,6 @@
+-    _build_rope_parameters,
+@@ -175,11 +174,12 @@ def __init__(
+-        rope_parameters = _build_rope_parameters(config) or {}
+-            k: v for k, v in rope_parameters.items() if k != "partial_rotary_factor"
++            k: v
++            for k, v in (getattr(config, "rope_parameters", None) or {}).items()
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +1/-20; `vllm/model_executor/models/bailing_moe_linear.py` modified +3/-3
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #68510 - [Refactor] Remove dead code in models
+
+- Link: https://github.com/vllm-project/vllm/pull/68510
+- Status/date: merged / 2026-11-19
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`; associated commits `4ae51478154c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +2/-305, 430 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +0/-19 (19 lines); hunks: -479,25 +479,6 @@ def get_attn_backend(self):; symbols: get_attn_backend, weight_direct_load, forward, touching `get_attn_backend, weight_direct_load, forward`.
+- Code diff details:
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +0/-19 (19 lines); hunks: -479,25 +479,6 @@ def get_attn_backend(self):; symbols: get_attn_backend, weight_direct_load, forward
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py
+@@ -479,25 +479,6 @@ def get_attn_backend(self):
+-    @staticmethod
+-    def weight_direct_load(param: torch.Tensor, loaded_weight: torch.Tensor) -> None:
+-        """Load weight for linear attention layers.
+-        For FP8 quantized parameters, we need to use the weight_loader if available,
+-        as it handles special cases like tensor parallelism sharding.
+-        """
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +0/-19
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #69244 - [Perf][Model] Export Bailing V2.5 linear attention prefill checkpoints
+
+- Link: https://github.com/vllm-project/vllm/pull/69244
+- Status/date: merged / 2026-11-28
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`; associated commits `d9c167204953`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 3 files, +138/-13, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +31/-13 (44 lines).
+- Code diff details:
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +31/-13 (44 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +31/-13
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #70362 - [Cleanup] Remove unused MiniMaxText01 linear attention code
+
+- Link: https://github.com/vllm-project/vllm/pull/70362
+- Status/date: merged / 2026-11-30
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`; associated commits `1b9e16f8bf27`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 9 files, +116/-372, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +99/-8 (107 lines).
+- Code diff details:
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +99/-8 (107 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +99/-8
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #70858 - [CI] Add pre-commit dead code check using unref
+
+- Link: https://github.com/vllm-project/vllm/pull/70858
+- Status/date: merged / 2026-12-03
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/bailing_moe_linear.py`; associated commits `0e7d89931640`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 194 files, +1870/-581, 4925 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/bailing_moe_linear.py` modified +0/-3 (3 lines); hunks: -15,7 +15,6; -62,8 +61,6; symbols: is_linear_layer, touching `is_linear_layer`.
+- Code diff details:
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +0/-3 (3 lines); hunks: -15,7 +15,6; -62,8 +61,6; symbols: is_linear_layer
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/bailing_moe_linear.py
+@@ -15,7 +15,6 @@
+-from vllm.logger import init_logger
+@@ -62,8 +61,6 @@
+-logger = init_logger(__name__)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/bailing_moe_linear.py` modified +0/-3
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

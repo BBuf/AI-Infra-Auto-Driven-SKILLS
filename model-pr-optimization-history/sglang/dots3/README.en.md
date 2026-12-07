@@ -6,6 +6,8 @@
 | --- | --- |
 | `docs/cookbook/autoregressive/RedNote/Dots3-Note.mdx` | [#33829](https://github.com/sgl-project/sglang/pull/33829), [#34797](https://github.com/sgl-project/sglang/pull/34797) |
 | `docs/src/snippets/configs/rednote/dots3-note.jsx` | [#33829](https://github.com/sgl-project/sglang/pull/33829), [#34797](https://github.com/sgl-project/sglang/pull/34797) |
+| `python/sglang/cli/_commands/dots-studio--dots3-note-prev-fp8.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/dots-studio--dots3-note-prev.json` | no retained PR matched this path |
 | `python/sglang/srt/configs/dots3.py` | [#33829](https://github.com/sgl-project/sglang/pull/33829) |
 | `python/sglang/srt/models/dots3.py` | [#33829](https://github.com/sgl-project/sglang/pull/33829) |
 | `python/sglang/srt/models/dots3_common/__init__.py` | [#33829](https://github.com/sgl-project/sglang/pull/33829) |
@@ -19,11 +21,12 @@
 
 ## PR Coverage Summary
 
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
 - Git-traced PRs: 3
 - Extra PRs preserved from existing docs: 0
 - Total PRs in this document: 3
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 

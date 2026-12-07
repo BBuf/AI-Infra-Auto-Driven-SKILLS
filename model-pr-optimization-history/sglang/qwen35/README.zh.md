@@ -4,53 +4,68 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` | [#32945](https://github.com/sgl-project/sglang/pull/32945), [#34357](https://github.com/sgl-project/sglang/pull/34357), [#35194](https://github.com/sgl-project/sglang/pull/35194), [#36245](https://github.com/sgl-project/sglang/pull/36245), [#38374](https://github.com/sgl-project/sglang/pull/38374), [#39104](https://github.com/sgl-project/sglang/pull/39104), [#39358](https://github.com/sgl-project/sglang/pull/39358), [#39572](https://github.com/sgl-project/sglang/pull/39572), [#41849](https://github.com/sgl-project/sglang/pull/41849) |
-| `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_397b.mdx` | 无直接 PR 号提交 |
-| `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_5_397b.mdx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/qwen35-deployment.jsx` | [#32945](https://github.com/sgl-project/sglang/pull/32945), [#34357](https://github.com/sgl-project/sglang/pull/34357), [#35445](https://github.com/sgl-project/sglang/pull/35445), [#36245](https://github.com/sgl-project/sglang/pull/36245), [#37360](https://github.com/sgl-project/sglang/pull/37360), [#38374](https://github.com/sgl-project/sglang/pull/38374), [#39104](https://github.com/sgl-project/sglang/pull/39104), [#39358](https://github.com/sgl-project/sglang/pull/39358), [#39572](https://github.com/sgl-project/sglang/pull/39572), [#40770](https://github.com/sgl-project/sglang/pull/40770), [#41849](https://github.com/sgl-project/sglang/pull/41849) |
-| `python/sglang/srt/arg_groups/model_overrides/qwen3_5.py` | 无直接 PR 号提交 |
+| `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` | [#32945](https://github.com/sgl-project/sglang/pull/32945), [#34357](https://github.com/sgl-project/sglang/pull/34357), [#35194](https://github.com/sgl-project/sglang/pull/35194), [#36245](https://github.com/sgl-project/sglang/pull/36245), [#38374](https://github.com/sgl-project/sglang/pull/38374), [#39104](https://github.com/sgl-project/sglang/pull/39104), [#39358](https://github.com/sgl-project/sglang/pull/39358), [#39572](https://github.com/sgl-project/sglang/pull/39572), [#41849](https://github.com/sgl-project/sglang/pull/41849), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#46017](https://github.com/sgl-project/sglang/pull/46017), [#46032](https://github.com/sgl-project/sglang/pull/46032), ... (18 total) |
+| `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_122b.mdx` | 未匹配到收录的 PR |
+| `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_35b_a3b.mdx` | 未匹配到收录的 PR |
+| `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_397b.mdx` | [#47990](https://github.com/sgl-project/sglang/pull/47990) |
+| `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_5_122b.mdx` | 未匹配到收录的 PR |
+| `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_5_35b_a3b.mdx` | 未匹配到收录的 PR |
+| `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_5_397b.mdx` | 未匹配到收录的 PR |
+| `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` | [#43083](https://github.com/sgl-project/sglang/pull/43083), [#44712](https://github.com/sgl-project/sglang/pull/44712), [#53253](https://github.com/sgl-project/sglang/pull/53253), [#53280](https://github.com/sgl-project/sglang/pull/53280) |
+| `docs/src/snippets/autoregressive/qwen35-deployment.jsx` | [#32945](https://github.com/sgl-project/sglang/pull/32945), [#34357](https://github.com/sgl-project/sglang/pull/34357), [#35445](https://github.com/sgl-project/sglang/pull/35445), [#36245](https://github.com/sgl-project/sglang/pull/36245), [#37360](https://github.com/sgl-project/sglang/pull/37360), [#38374](https://github.com/sgl-project/sglang/pull/38374), [#39104](https://github.com/sgl-project/sglang/pull/39104), [#39358](https://github.com/sgl-project/sglang/pull/39358), [#39572](https://github.com/sgl-project/sglang/pull/39572), [#40770](https://github.com/sgl-project/sglang/pull/40770), [#41849](https://github.com/sgl-project/sglang/pull/41849), [#46017](https://github.com/sgl-project/sglang/pull/46017), ... (15 total) |
+| `python/sglang/srt/arg_groups/model_overrides/qwen3_5.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/configs/qwen3_5.py` | [#18489](https://github.com/sgl-project/sglang/pull/18489) |
-| `python/sglang/srt/models/qwen3_5.py` | [#18489](https://github.com/sgl-project/sglang/pull/18489), [#18538](https://github.com/sgl-project/sglang/pull/18538), [#18544](https://github.com/sgl-project/sglang/pull/18544), [#18937](https://github.com/sgl-project/sglang/pull/18937), [#19070](https://github.com/sgl-project/sglang/pull/19070), [#19220](https://github.com/sgl-project/sglang/pull/19220), [#19411](https://github.com/sgl-project/sglang/pull/19411), [#19484](https://github.com/sgl-project/sglang/pull/19484), [#19670](https://github.com/sgl-project/sglang/pull/19670), [#19767](https://github.com/sgl-project/sglang/pull/19767), [#20386](https://github.com/sgl-project/sglang/pull/20386), [#20736](https://github.com/sgl-project/sglang/pull/20736), ... (45 total) |
-| `python/sglang/srt/models/qwen3_5_mtp.py` | [#18489](https://github.com/sgl-project/sglang/pull/18489), [#18538](https://github.com/sgl-project/sglang/pull/18538), [#18926](https://github.com/sgl-project/sglang/pull/18926), [#18937](https://github.com/sgl-project/sglang/pull/18937), [#19391](https://github.com/sgl-project/sglang/pull/19391), [#19767](https://github.com/sgl-project/sglang/pull/19767), [#20918](https://github.com/sgl-project/sglang/pull/20918), [#23146](https://github.com/sgl-project/sglang/pull/23146), [#23331](https://github.com/sgl-project/sglang/pull/23331), [#35719](https://github.com/sgl-project/sglang/pull/35719), [#37471](https://github.com/sgl-project/sglang/pull/37471), [#38878](https://github.com/sgl-project/sglang/pull/38878), ... (13 total) |
-| `python/sglang/srt/models/qwen3_5_text.py` | [#32401](https://github.com/sgl-project/sglang/pull/32401), [#34771](https://github.com/sgl-project/sglang/pull/34771), [#42002](https://github.com/sgl-project/sglang/pull/42002) |
-| `test/lm_eval_configs/Qwen3.5-397B-A17B.yaml` | 无直接 PR 号提交 |
-| `test/manual/4-gpu-models/test_qwen35_fp4_triton.py` | 无直接 PR 号提交 |
-| `test/manual/4-gpu-models/test_qwen35_models_archived.py` | 无直接 PR 号提交 |
+| `python/sglang/srt/models/qwen3_5.py` | [#17784](https://github.com/sgl-project/sglang/pull/17784), [#18489](https://github.com/sgl-project/sglang/pull/18489), [#18538](https://github.com/sgl-project/sglang/pull/18538), [#18544](https://github.com/sgl-project/sglang/pull/18544), [#18860](https://github.com/sgl-project/sglang/pull/18860), [#18937](https://github.com/sgl-project/sglang/pull/18937), [#19070](https://github.com/sgl-project/sglang/pull/19070), [#19220](https://github.com/sgl-project/sglang/pull/19220), [#19411](https://github.com/sgl-project/sglang/pull/19411), [#19484](https://github.com/sgl-project/sglang/pull/19484), [#19670](https://github.com/sgl-project/sglang/pull/19670), [#19767](https://github.com/sgl-project/sglang/pull/19767), ... (144 total) |
+| `python/sglang/srt/models/qwen3_5_mtp.py` | [#18489](https://github.com/sgl-project/sglang/pull/18489), [#18538](https://github.com/sgl-project/sglang/pull/18538), [#18860](https://github.com/sgl-project/sglang/pull/18860), [#18926](https://github.com/sgl-project/sglang/pull/18926), [#18937](https://github.com/sgl-project/sglang/pull/18937), [#19391](https://github.com/sgl-project/sglang/pull/19391), [#19767](https://github.com/sgl-project/sglang/pull/19767), [#20918](https://github.com/sgl-project/sglang/pull/20918), [#23146](https://github.com/sgl-project/sglang/pull/23146), [#23331](https://github.com/sgl-project/sglang/pull/23331), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#30137](https://github.com/sgl-project/sglang/pull/30137), ... (29 total) |
+| `python/sglang/srt/models/qwen3_5_text.py` | [#32401](https://github.com/sgl-project/sglang/pull/32401), [#33889](https://github.com/sgl-project/sglang/pull/33889), [#34771](https://github.com/sgl-project/sglang/pull/34771), [#35758](https://github.com/sgl-project/sglang/pull/35758), [#40068](https://github.com/sgl-project/sglang/pull/40068), [#42002](https://github.com/sgl-project/sglang/pull/42002), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#55790](https://github.com/sgl-project/sglang/pull/55790) |
+| `rust/sglang-processor/tests/fixtures/mm_parity/qwen3.5-0.8b.json` | 未匹配到收录的 PR |
+| `test/lm_eval_configs/Qwen3.5-397B-A17B.yaml` | 未匹配到收录的 PR |
+| `test/manual/4-gpu-models/test_qwen35_fp4_triton.py` | 未匹配到收录的 PR |
+| `test/manual/4-gpu-models/test_qwen35_models_archived.py` | 未匹配到收录的 PR |
+| `test/manual/ep/test_qwen35_397b_a17b_sail_deepgemm_int8_ep.py` | 未匹配到收录的 PR |
+| `test/manual/quant/test_qwen35_397b_a17b_sail_deepgemm_int8_tp.py` | 未匹配到收录的 PR |
 | `test/registered/amd/accuracy/mi30x/test_qwen35_eval_amd.py` | [#21669](https://github.com/sgl-project/sglang/pull/21669) |
 | `test/registered/amd/accuracy/mi35x/test_qwen35_eval_mi35x.py` | [#21669](https://github.com/sgl-project/sglang/pull/21669) |
-| `test/registered/amd/accuracy/mi35x/test_qwen35_mxfp4_eval_mi35x.py` | 无直接 PR 号提交 |
 | `test/registered/amd/perf/mi30x/test_qwen35_fp8_perf_amd.py` | [#21669](https://github.com/sgl-project/sglang/pull/21669) |
 | `test/registered/amd/perf/mi35x/test_qwen35_fp8_ar_fusion_mi35x.py` | [#24651](https://github.com/sgl-project/sglang/pull/24651) |
+| `test/registered/amd/perf/mi35x/test_qwen35_fp8_fixed_length_bench_mi35x.py` | [#54380](https://github.com/sgl-project/sglang/pull/54380) |
 | `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py` | [#21669](https://github.com/sgl-project/sglang/pull/21669) |
-| `test/registered/amd/test_qwen35_gdn_packed_fp8_in_proj.py` | [#39902](https://github.com/sgl-project/sglang/pull/39902) |
-| `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` | [#39902](https://github.com/sgl-project/sglang/pull/39902) |
+| `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_agentx_mi35x.py` | [#49534](https://github.com/sgl-project/sglang/pull/49534) |
+| `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_fixed_length_bench_mi35x.py` | [#54380](https://github.com/sgl-project/sglang/pull/54380) |
+| `test/registered/amd/test_qwen35_gdn_online_mxfp4.py` | [#43839](https://github.com/sgl-project/sglang/pull/43839) |
+| `test/registered/amd/test_qwen35_gdn_packed_fp8_in_proj.py` | [#39902](https://github.com/sgl-project/sglang/pull/39902), [#50024](https://github.com/sgl-project/sglang/pull/50024) |
+| `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` | [#39902](https://github.com/sgl-project/sglang/pull/39902), [#47899](https://github.com/sgl-project/sglang/pull/47899), [#50024](https://github.com/sgl-project/sglang/pull/50024) |
 | `test/registered/amd/test_qwen35_moe_softmax_topk.py` | [#39986](https://github.com/sgl-project/sglang/pull/39986) |
 | `test/registered/attention/test_qwen35_deterministic.py` | [#27869](https://github.com/sgl-project/sglang/pull/27869) |
+| `test/registered/cpu/test_qwen35_35b_a3b_gptq_int4.py` | 未匹配到收录的 PR |
+| `test/registered/cpu/test_qwen35_35b_fp8.py` | 未匹配到收录的 PR |
+| `test/registered/cpu/test_qwen35_4b_w8a8.py` | 未匹配到收录的 PR |
 | `test/registered/e2e/gdn/test_qwen35_gdn_multi_item_scoring.py` | [#33922](https://github.com/sgl-project/sglang/pull/33922) |
-| `test/registered/e2e/models/test_qwen35_9b_nvfp4_kv_cache_sm100.py` | 无直接 PR 号提交 |
-| `test/registered/e2e/models/test_qwen35_fp4_mtp.py` | 无直接 PR 号提交 |
-| `test/registered/e2e/models_large/test_qwen35.py` | 无直接 PR 号提交 |
-| `test/registered/gb300/test_qwen35_fp8_dp.py` | 无直接 PR 号提交 |
-| `test/registered/gb300/test_qwen35_fp8_tp.py` | 无直接 PR 号提交 |
-| `test/registered/hicache/test_qwen35_hicache.py` | [#34560](https://github.com/sgl-project/sglang/pull/34560) |
-| `test/registered/lora/test_lora_qwen3_5_35b_a3b_logprob_diff.py` | [#23594](https://github.com/sgl-project/sglang/pull/23594) |
-| `test/registered/lora/test_lora_qwen3_5_4b_logprob_diff.py` | [#23594](https://github.com/sgl-project/sglang/pull/23594) |
-| `test/registered/npu/accuracy/qwen3_5_9b/test_npu_qwen3_5_9b_bf16_1p_gsm8k.py` | 无直接 PR 号提交 |
+| `test/registered/e2e/models/test_qwen35_9b_nvfp4_kv_cache_sm100.py` | [#48781](https://github.com/sgl-project/sglang/pull/48781) |
+| `test/registered/e2e/models/test_qwen35_fp4_mtp.py` | 未匹配到收录的 PR |
+| `test/registered/e2e/models/test_qwen35_fp4_mtp_unified_memory.py` | 未匹配到收录的 PR |
+| `test/registered/hicache/test_qwen35_hicache.py` | [#34560](https://github.com/sgl-project/sglang/pull/34560), [#53774](https://github.com/sgl-project/sglang/pull/53774), [#53781](https://github.com/sgl-project/sglang/pull/53781) |
+| `test/registered/lora/test_lora_qwen3_5_35b_a3b_logprob_diff.py` | [#23594](https://github.com/sgl-project/sglang/pull/23594), [#37210](https://github.com/sgl-project/sglang/pull/37210) |
+| `test/registered/lora/test_lora_qwen3_5_4b_logprob_diff.py` | [#23594](https://github.com/sgl-project/sglang/pull/23594), [#37210](https://github.com/sgl-project/sglang/pull/37210) |
+| `test/registered/npu/accuracy/qwen3_5_9b/test_npu_qwen3_5_9b_bf16_1p_gsm8k.py` | 未匹配到收录的 PR |
 | `test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py` | [#39047](https://github.com/sgl-project/sglang/pull/39047) |
-| `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py` | [#31220](https://github.com/sgl-project/sglang/pull/31220) |
+| `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` | [#39741](https://github.com/sgl-project/sglang/pull/39741) |
+| `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py` | [#31220](https://github.com/sgl-project/sglang/pull/31220), [#44491](https://github.com/sgl-project/sglang/pull/44491), [#55842](https://github.com/sgl-project/sglang/pull/55842) |
 | `test/registered/unit/models/test_qwen3_5_mtp_quant_config.py` | [#39064](https://github.com/sgl-project/sglang/pull/39064) |
-| `test/registered/unit/models/test_qwen3_5_packed_weight_loader.py` | [#23062](https://github.com/sgl-project/sglang/pull/23062) |
-| `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py` | [#37471](https://github.com/sgl-project/sglang/pull/37471) |
-| `test/registered/xpu/llm_models/test_xpu_qwen3_5_35b_a3b.py` | 无直接 PR 号提交 |
-| `test/registered/xpu/llm_models/test_xpu_qwen3_5_9b.py` | [#33354](https://github.com/sgl-project/sglang/pull/33354) |
+| `test/registered/unit/models/test_qwen3_5_packed_weight_loader.py` | [#23062](https://github.com/sgl-project/sglang/pull/23062), [#51579](https://github.com/sgl-project/sglang/pull/51579) |
+| `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py` | [#29753](https://github.com/sgl-project/sglang/pull/29753), [#34447](https://github.com/sgl-project/sglang/pull/34447), [#37471](https://github.com/sgl-project/sglang/pull/37471), [#55790](https://github.com/sgl-project/sglang/pull/55790) |
+| `test/registered/xpu/llm_models/test_xpu_qwen3_5_35b_a3b.py` | 未匹配到收录的 PR |
+| `test/registered/xpu/llm_models/test_xpu_qwen3_5_9b.py` | [#33354](https://github.com/sgl-project/sglang/pull/33354), [#44017](https://github.com/sgl-project/sglang/pull/44017) |
+| `test/registered/xpu/llm_models/test_xpu_qwen3_5_9b_spec_decode.py` | [#44017](https://github.com/sgl-project/sglang/pull/44017) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 75
-- 原文档显式引用补充 PR 数: 55
-- 当前文档总 PR 数: 130
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- git 追溯 PR 数: 190
+- 原文档显式引用补充 PR 数: 45
+- 当前文档总 PR 数: 235
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -59,6 +74,7 @@
 | 2026-02-09 | [#18489](https://github.com/sgl-project/sglang/pull/18489) | merged | [MODEL] Adding Support for Qwen3.5 Models | `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/configs/qwen3_5.py` |
 | 2026-02-12 | [#18538](https://github.com/sgl-project/sglang/pull/18538) | merged | [Qwen3_5] Refactor `Qwen3_5ForCausalLMMTP` class implementation | `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5.py` |
 | 2026-02-12 | [#18544](https://github.com/sgl-project/sglang/pull/18544) | merged | [Ascend]Support qwen3.5 | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-02-15 | [#18860](https://github.com/sgl-project/sglang/pull/18860) | merged | update pre-commit config | `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py` |
 | 2026-02-18 | [#18926](https://github.com/sgl-project/sglang/pull/18926) | merged | feat: [Qwen3.5] Support block-wise FP8 quantization and model adaptation | `python/sglang/srt/models/qwen3_5_mtp.py` |
 | 2026-02-19 | [#18937](https://github.com/sgl-project/sglang/pull/18937) | merged | [Qwen3.5] Enable nvfp4 checkpoint | `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py` |
 | 2026-02-25 | [#19070](https://github.com/sgl-project/sglang/pull/19070) | merged | fix(dense): fix Qwen3.5 dense model precision bug in TP_SIZE>1 | `python/sglang/srt/models/qwen3_5.py` |
@@ -73,6 +89,7 @@
 | 2026-03-18 | [#19150](https://github.com/sgl-project/sglang/pull/19150) | merged | [NVIDIA] Integrate FlashInfer decode kernel (Blackwell) for Qwen3.5 | `python/sglang/srt/layers/attention/linear/kernels/gdn_flashinfer.py`, `python/sglang/srt/layers/attention/linear/gdn_backend.py`, `test/registered/4-gpu-models/test_qwen35_models.py` |
 | 2026-03-18 | [#19889](https://github.com/sgl-project/sglang/pull/19889) | merged | Use TRTLLM allreduce fusion for Qwen 3.5 | `python/sglang/srt/layers/layernorm.py`, `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen2_moe.py` |
 | 2026-03-18 | [#19961](https://github.com/sgl-project/sglang/pull/19961) | merged | fix: change qwen 3.5 linear attention a_log to fp32 | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-03-18 | [#17784](https://github.com/sgl-project/sglang/pull/17784) | merged | Upgrade transformers==5.3.0 | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-03-20 | [#19321](https://github.com/sgl-project/sglang/pull/19321) | merged | [Qwen3-Next] Fuse Qwen3-Next GDN's qkvz_proj and ba_proj | `python/sglang/srt/models/qwen3_next.py`, `python/sglang/srt/layers/linear.py` |
 | 2026-03-21 | [#21070](https://github.com/sgl-project/sglang/pull/21070) | merged | [Qwen3.5] Fix broken pipeline parallelism layer splitting | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-03-21 | [#21081](https://github.com/sgl-project/sglang/pull/21081) | merged | Fix test_qwen35_models | `test/registered/4-gpu-models/test_qwen35_models.py` |
@@ -99,6 +116,7 @@
 | 2026-04-21 | [#22908](https://github.com/sgl-project/sglang/pull/22908) | merged | [AMD] Resolve Qwen3.5 MTP (speculative decoding) radix cache conflict. | `python/sglang/srt/server_args.py` |
 | 2026-04-22 | [#22493](https://github.com/sgl-project/sglang/pull/22493) | merged | Add MambaPool kvcache offloading during retraction | `test/registered/unit/mem_cache/test_mamba_unittest.py`, `python/sglang/srt/mem_cache/memory_pool.py`, `python/sglang/srt/mem_cache/allocator.py` |
 | 2026-04-22 | [#23467](https://github.com/sgl-project/sglang/pull/23467) | merged | fix: dot-boundary match in is_layer_skipped for FP8 modules_to_not_convert | `python/sglang/srt/layers/quantization/utils.py` |
+| 2026-04-25 | [#23575](https://github.com/sgl-project/sglang/pull/23575) | merged | [AMD] fused qk gemma norm kernels to reduce four kernels | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-04-26 | [#19484](https://github.com/sgl-project/sglang/pull/19484) | merged | [CPU] Add Qwen3.5 model optimization for CPU | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-04-27 | [#20918](https://github.com/sgl-project/sglang/pull/20918) | merged | [NPU] Support MTP for Qwen3.5 | `python/sglang/srt/models/qwen3_5_mtp.py` |
 | 2026-04-28 | [#23471](https://github.com/sgl-project/sglang/pull/23471) | merged | [Fix] NVFP4 qwen3.5 quant error fix by add packed_modules_mapping | `python/sglang/srt/models/qwen3_5.py` |
@@ -142,50 +160,152 @@
 | 2026-06-25 | [#28103](https://github.com/sgl-project/sglang/pull/28103) | merged | Add DeepSeek V4 Pro GB300 nightly and expand Kimi K25 nightly test | `test/registered/gb300/test_deepseek_v4_pro_fp4.py`, `test/registered/gb300/test_kimi_k25_nvfp4.py`, `.github/workflows/nightly-test-nvidia.yml` |
 | 2026-06-25 | [#28320](https://github.com/sgl-project/sglang/pull/28320) | merged | Fused QK GemmaRMSNorm + RoPE + gate kernel for Qwen3.5 | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-06-25 | [#29267](https://github.com/sgl-project/sglang/pull/29267) | merged | [CPU] add indices in chunk_gated_delta_rule | `python/sglang/srt/layers/attention/linear/kernels/gdn_triton.py`, `python/sglang/srt/model_executor/cpu_graph_runner.py`, `python/sglang/srt/layers/attention/linear/gdn_backend.py` |
+| 2026-06-29 | [#29378](https://github.com/sgl-project/sglang/pull/29378) | merged | [CPU] enable fused_sigmoid_mul on CPU device | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-07-05 | [#30137](https://github.com/sgl-project/sglang/pull/30137) | merged | [refactor] Config resolution pipeline: full-stack review (10-PR series, review only) | `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py` |
+| 2026-07-07 | [#30216](https://github.com/sgl-project/sglang/pull/30216) | merged | [CPU] add fused_qk_gemma_norm and refactor norm kernel implementation | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-07-08 | [#30346](https://github.com/sgl-project/sglang/pull/30346) | merged | [refactor] Read resolved config from server_args fields; retire the flags mirror tier | `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py` |
+| 2026-07-08 | [#30348](https://github.com/sgl-project/sglang/pull/30348) | merged | [refactor] ctx.resources: named slots, stream leases, and workspace buffer leases | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-07-11 | [#30802](https://github.com/sgl-project/sglang/pull/30802) | merged | [refactor] Move MLP collective flags onto ForwardFlags | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-07-14 | [#30787](https://github.com/sgl-project/sglang/pull/30787) | merged | [Kernel] Migrate top-level srt/layers stray kernels to sglang.kernels (RFC #29630, Phase 2.5, 3/7) | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-07-15 | [#31171](https://github.com/sgl-project/sglang/pull/31171) | merged | [CPU] add fused input proj for qwen3.5 | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-07-15 | [#31258](https://github.com/sgl-project/sglang/pull/31258) | merged | [AMD] Update qwen3.5 cookbook | `docs_new/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs_new/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
+| 2026-07-15 | [#30795](https://github.com/sgl-project/sglang/pull/30795) | merged | [Kernel] Relocate vendored fla and mamba kernel trees to sglang.kernels (RFC #29630, Phase 2.5, 7/7) | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-07-16 | [#31454](https://github.com/sgl-project/sglang/pull/31454) | merged | cookbook(qwen3.5): bump AMD ROCm docker images to v0.5.15.post1 | `docs_new/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
 | 2026-07-17 | [#31174](https://github.com/sgl-project/sglang/pull/31174) | merged | fix: Qwen3.5-35B-A3B-AWQ w2_weight KeyError and related params for CPU | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-07-20 | [#31737](https://github.com/sgl-project/sglang/pull/31737) | merged | [AMD] Update qwen3.5 cookbook | `docs_new/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs_new/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
 | 2026-07-22 | [#24651](https://github.com/sgl-project/sglang/pull/24651) | merged | [AMD] Add fused all-reduce RMSNorm per-group quant for Qwen3.5 FP8 | `python/sglang/srt/models/qwen3_5.py`, `test/registered/amd/perf/mi35x/test_qwen35_fp8_ar_fusion_mi35x.py` |
+| 2026-07-22 | [#31814](https://github.com/sgl-project/sglang/pull/31814) | merged | config: read resolved config via namespace accessors | `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py` |
+| 2026-07-22 | [#32045](https://github.com/sgl-project/sglang/pull/32045) | merged | [Kernel] Phase 4 batch-3: migrate tangled JIT subsystems + new groups into kernels.ops (RFC #29630) | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-07-22 | [#32096](https://github.com/sgl-project/sglang/pull/32096) | merged | Fix get_server_args import lint error | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-07-22 | [#32100](https://github.com/sgl-project/sglang/pull/32100) | merged | Revert RuntimeContext config-namespace reads/roles (#31813–#31817) | `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5.py` |
+| 2026-07-23 | [#32148](https://github.com/sgl-project/sglang/pull/32148) | merged | [Kernel] Classification cleanup: unify _jit_ naming, drop empty/model groups, add elementwise (RFC #29630) | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-07-28 | [#32401](https://github.com/sgl-project/sglang/pull/32401) | merged | [Model] Support standalone text-only Qwen3.5 checkpoints | `python/sglang/srt/models/qwen3_5_text.py` |
 | 2026-07-29 | [#32022](https://github.com/sgl-project/sglang/pull/32022) | merged | fix(qwen3.5): restrict MoE weights to local PP layers | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-07-30 | [#31220](https://github.com/sgl-project/sglang/pull/31220) | merged | Qwen3.5-MoE: support modelopt_fp4 checkpoints that quantize attention (+ load baked FP8 KV scales) | `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py`, `python/sglang/srt/models/qwen3_5.py` |
+| 2026-07-31 | [#33013](https://github.com/sgl-project/sglang/pull/33013) | merged | config: read resolved config via namespace accessors | `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5.py` |
 | 2026-08-06 | [#33772](https://github.com/sgl-project/sglang/pull/33772) | merged | [CI] Temporarily disable prefill cuda graph for qwen3.5 nightly test | `test/registered/8-gpu-models/test_qwen35.py` |
 | 2026-08-07 | [#32945](https://github.com/sgl-project/sglang/pull/32945) | merged | Qwen3.5 NVFP4 V2 | `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx` |
+| 2026-08-08 | [#33889](https://github.com/sgl-project/sglang/pull/33889) | merged | moe: the shared-experts-fusion decision is a per-runner value the loader installs | `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_text.py` |
+| 2026-08-08 | [#32858](https://github.com/sgl-project/sglang/pull/32858) | merged | Fix DCP KV head mapping for GQA models | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-08-09 | [#22867](https://github.com/sgl-project/sglang/pull/22867) | merged | [feat] Add language_model_only parameter support for Qwen35 | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-08-11 | [#34357](https://github.com/sgl-project/sglang/pull/34357) | merged | Update Qwen3.5 B200 NVFP4 MTP config | `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
+| 2026-08-12 | [#34447](https://github.com/sgl-project/sglang/pull/34447) | merged | [Fix][Qwen]: fused shared-expert detection PP-safe protection | `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py`, `python/sglang/srt/models/qwen3_5.py` |
 | 2026-08-13 | [#34421](https://github.com/sgl-project/sglang/pull/34421) | merged | [AMD][Perf] Fuse GatedDeltaNet QKVZBA split/reshape/cat into a single Triton kernel for Qwen3.5-architecture MoE on HIP | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-08-14 | [#34560](https://github.com/sgl-project/sglang/pull/34560) | merged | [Fix] Fix Qwen3.5 MTP startup with HiCache | `test/registered/hicache/test_qwen35_hicache.py`, `python/sglang/srt/configs/model_config.py`, `python/sglang/srt/mem_cache/hybrid_cache/hybrid_pool_assembler.py` |
 | 2026-08-15 | [#34771](https://github.com/sgl-project/sglang/pull/34771) | merged | [Spec] Wire DFLASH aux-hidden capture into the Qwen3.5 text-only wrapper | `python/sglang/srt/models/qwen3_5_text.py` |
 | 2026-08-16 | [#34474](https://github.com/sgl-project/sglang/pull/34474) | merged | [AMD] Qwen3.5: guard attn layers against empty DP-attention batch | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-08-18 | [#35194](https://github.com/sgl-project/sglang/pull/35194) | merged | Update Qwen3.5 H200 FP8 for AgentX HiCache MTP | `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
 | 2026-08-19 | [#35445](https://github.com/sgl-project/sglang/pull/35445) | merged | [AMD] cookbook: serve Qwen3.5 MXFP4 on MI355X with an fp8_e4m3 KV cache | `docs/src/snippets/autoregressive/qwen35-deployment.jsx` |
+| 2026-08-19 | [#34859](https://github.com/sgl-project/sglang/pull/34859) | merged | Qwen3.8-27B Model Support | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-08-20 | [#35455](https://github.com/sgl-project/sglang/pull/35455) | merged | [Quant] Load compressed-tensors kv_cache_scheme scales | `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py` |
 | 2026-08-24 | [#33354](https://github.com/sgl-project/sglang/pull/33354) | merged | [XPU] Use a fused GDN kernel from sgl-kernel for Qwen3.5 | `python/sglang/srt/models/qwen3_5.py`, `test/registered/xpu/llm_models/test_xpu_qwen3_5_9b.py` |
 | 2026-08-24 | [#35719](https://github.com/sgl-project/sglang/pull/35719) | merged | [AMD] Fix Qwen3.5 MTP dropping fused shared-expert weights | `python/sglang/srt/models/qwen3_5_mtp.py` |
+| 2026-08-24 | [#35669](https://github.com/sgl-project/sglang/pull/35669) | merged | [CPU] Add check for fused_input_proj in TP=4 | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-08-24 | [#35506](https://github.com/sgl-project/sglang/pull/35506) | merged | [CPU] Add graph register for fused_sigmoid_mul_cpu, fused_qk_gemma_rmsnorm | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-08-25 | [#36245](https://github.com/sgl-project/sglang/pull/36245) | merged | [AMD] cookbook: add HiCache host-DRAM KV tier for Qwen3.5 MXFP4 on MI355X | `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
 | 2026-08-28 | [#35341](https://github.com/sgl-project/sglang/pull/35341) | merged | [AMD][Fix] Qwen3.5: make empty-batch guard tuple-aware on fused AR+quant path | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-08-29 | [#35758](https://github.com/sgl-project/sglang/pull/35758) | merged | qwen 3.8 rebase | `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_text.py`, `python/sglang/srt/models/qwen3_5_mtp.py` |
 | 2026-08-30 | [#34446](https://github.com/sgl-project/sglang/pull/34446) | merged | [rotary] Fix the fused Qwen3.5 RoPE kernel discarding mrope height and width | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-08-31 | [#23474](https://github.com/sgl-project/sglang/pull/23474) | closed | [Bugfix] Try to fix --cpu-offload-gb on hybrid linear-attn models | `test/registered/unit/utils/test_offloader_tied_params.py`, `python/sglang/srt/utils/offloader.py` |
+| 2026-08-31 | [#35805](https://github.com/sgl-project/sglang/pull/35805) | merged | [CPU] Fix weight missing issue in fused_input_proj_cpu for GPTQ INT4 for Qwen 3.5 | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-09-01 | [#37360](https://github.com/sgl-project/sglang/pull/37360) | merged | docs(cookbook): enable FlashInfer GDN for Qwen3.5 B200 | `docs/src/snippets/autoregressive/qwen35-deployment.jsx` |
+| 2026-09-01 | [#35120](https://github.com/sgl-project/sglang/pull/35120) | merged | [FlashInfer v0.6.18] add FlashInfer CuTe DSL NVFP4 W4A16 mode | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-09-02 | [#37471](https://github.com/sgl-project/sglang/pull/37471) | merged | [Bugfix] Load Qwen3.5 MTP embedding under PP | `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py`, `python/sglang/srt/models/qwen3_5_mtp.py` |
+| 2026-09-03 | [#37210](https://github.com/sgl-project/sglang/pull/37210) | merged | [CI][RFC] Replace black-jupyter with ruff-format | `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`, `test/registered/lora/test_lora_qwen3_5_35b_a3b_logprob_diff.py` |
 | 2026-09-04 | [#36267](https://github.com/sgl-project/sglang/pull/36267) | merged | [Performance] Optimize Qwen3.5 GDN prefill projection layouts | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-09-08 | [#38374](https://github.com/sgl-project/sglang/pull/38374) | merged | docs(cookbook): Qwen3.5 FP8 on B200/B300 — trtllm-gen MoE + symm mem | `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
+| 2026-09-08 | [#37500](https://github.com/sgl-project/sglang/pull/37500) | merged | support qwen 3.8 flash next | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-09-10 | [#33922](https://github.com/sgl-project/sglang/pull/33922) | merged | Fix Qwen3.5 GDN multi-item scoring | `test/registered/e2e/gdn/test_qwen35_gdn_multi_item_scoring.py`, `python/sglang/srt/layers/attention/linear/gdn_backend.py`, `python/sglang/srt/layers/attention/linear/kernels/gdn_triton.py` |
 | 2026-09-12 | [#39104](https://github.com/sgl-project/sglang/pull/39104) | merged | [AMD] Update MI355X MXFP4 HiCache defaults and quick-reduce quantization for Qwen3.5 cookbook | `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
-| 2026-09-14 | [#39358](https://github.com/sgl-project/sglang/pull/39358) | merged | [AMD] Align Qwen3.5 MI355X cookbook with AttnFP8-V2 and HiCache direct / page_first_direct | `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
 | 2026-09-14 | [#39047](https://github.com/sgl-project/sglang/pull/39047) | merged | [NPU] Remove temperature/top_p from Qwen3.5-397B-A17B perf test | `test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py` |
+| 2026-09-14 | [#39358](https://github.com/sgl-project/sglang/pull/39358) | merged | [AMD] Align Qwen3.5 MI355X cookbook with AttnFP8-V2 and HiCache direct / page_first_direct | `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
 | 2026-09-16 | [#39572](https://github.com/sgl-project/sglang/pull/39572) | merged | [AMD] Align Qwen3.5 MI355X HiCache cookbook with kernel / page_first | `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
 | 2026-09-17 | [#38878](https://github.com/sgl-project/sglang/pull/38878) | merged | [AMD] Load fused shared experts for Qwen4-Exp and Qwen3.5 MTP | `python/sglang/srt/models/qwen3_5_mtp.py` |
+| 2026-09-19 | [#40068](https://github.com/sgl-project/sglang/pull/40068) | merged | Read process groups through the runtime context | `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_text.py` |
 | 2026-09-21 | [#39986](https://github.com/sgl-project/sglang/pull/39986) | merged | [AMD] Use Triton softmax routing for Qwen3.5 on gfx950 | `test/registered/amd/test_qwen35_moe_softmax_topk.py`, `python/sglang/srt/layers/moe/topk.py` |
 | 2026-09-22 | [#39902](https://github.com/sgl-project/sglang/pull/39902) | merged | [AMD] Pack Qwen3.5 GDN input projections on ROCm | `python/sglang/srt/models/qwen3_5.py`, `test/registered/amd/test_qwen35_gdn_packed_in_proj.py`, `test/registered/amd/test_qwen35_gdn_packed_fp8_in_proj.py` |
 | 2026-09-22 | [#40770](https://github.com/sgl-project/sglang/pull/40770) | merged | Add GB200/GB300 hardware to Qwen3.5 | `docs/src/snippets/autoregressive/qwen35-deployment.jsx` |
 | 2026-09-23 | [#35958](https://github.com/sgl-project/sglang/pull/35958) | merged | [npu] decoding procedure optimization on qwen3.5/3.6 | `python/sglang/srt/models/qwen3_5.py` |
-| 2026-09-25 | [#41198](https://github.com/sgl-project/sglang/pull/41198) | merged | [Refactor] Move Step-3.5, GLM5-Next, Dots3, MiniMax-M3 and Qwen3.5 onto ffn_exit | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-23 | [#28417](https://github.com/sgl-project/sglang/pull/28417) | merged | [NPU] Enable piecewise CUDA graph support on NPU | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-23 | [#40895](https://github.com/sgl-project/sglang/pull/40895) | merged | Revert " [NPU] Enable piecewise CUDA graph support on NPU" | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-24 | [#40754](https://github.com/sgl-project/sglang/pull/40754) | merged | [AMD] Critical fix enabling Qwen3.8 FP8: restore dropped fused shared-expert weights | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-24 | [#39816](https://github.com/sgl-project/sglang/pull/39816) | merged | Refactor the Cute-DSL AR fusion to support DeepseekV2 archs (GLM-5.3, etc.) | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-24 | [#41079](https://github.com/sgl-project/sglang/pull/41079) | merged | [Fix] Complete the deferred FFN all-reduce before a pipeline-parallel send | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-24 | [#41080](https://github.com/sgl-project/sglang/pull/41080) | merged | [Fix] Complete the deferred FFN all-reduce before deepstack addition and aux hidden-state capture | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-24 | [#41081](https://github.com/sgl-project/sglang/pull/41081) | merged | [Refactor] Pass each layer stack's output through a communicator exit | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-09-25 | [#39064](https://github.com/sgl-project/sglang/pull/39064) | merged | [ROCm][Bugfix] Keep quantization for mixed Quark Qwen3.5 MTP checkpoints | `test/registered/unit/models/test_qwen3_5_mtp_quant_config.py`, `python/sglang/srt/models/qwen3_5_mtp.py` |
-| 2026-09-30 | [#41849](https://github.com/sgl-project/sglang/pull/41849) | merged | [Docs] Add MI355X FP8 agentic recipe to the Qwen3.5 cookbook | `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
+| 2026-09-25 | [#41198](https://github.com/sgl-project/sglang/pull/41198) | merged | [Refactor] Move Step-3.5, GLM5-Next, Dots3, MiniMax-M3 and Qwen3.5 onto ffn_exit | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-25 | [#41196](https://github.com/sgl-project/sglang/pull/41196) | merged | [Refactor] Carry a deferred FFN all-reduce as UnreducedOutput and complete it in the next layer without the fused kernel | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-25 | [#41199](https://github.com/sgl-project/sglang/pull/41199) | merged | [Refactor] Take a layer's last-layer fact from its scatter-mode plan | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-27 | [#41431](https://github.com/sgl-project/sglang/pull/41431) | merged | [Refactor] Move CuTe DSL-fused layers onto the declared boundaries and FFN-exit kernel entries | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-27 | [#41442](https://github.com/sgl-project/sglang/pull/41442) | merged | [Refactor] Give a layer its CuTe DSL kernels at construction instead of a subclass | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-27 | [#41443](https://github.com/sgl-project/sglang/pull/41443) | merged | [Refactor] Replace LayerScatterModes with LayerFacts and remove ScatterMode | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-29 | [#41547](https://github.com/sgl-project/sglang/pull/41547) | merged | [Refactor] Group communicator fusion and CP adapters | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-29 | [#41548](https://github.com/sgl-project/sglang/pull/41548) | merged | [Refactor] Centralize decoder output access | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-29 | [#41549](https://github.com/sgl-project/sglang/pull/41549) | merged | [Refactor] Carry residual state across stage boundaries | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-29 | [#41550](https://github.com/sgl-project/sglang/pull/41550) | merged | [Refactor] Capture auxiliary states at residual reads | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-29 | [#41551](https://github.com/sgl-project/sglang/pull/41551) | merged | [Refactor] Select reduction fusion at the consumer | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-29 | [#41553](https://github.com/sgl-project/sglang/pull/41553) | merged | [Refactor] Migrate specialized decoder and overlap boundaries | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-29 | [#41554](https://github.com/sgl-project/sglang/pull/41554) | merged | [Refactor] Retire the layer facade and simplify boundary internals | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-29 | [#41555](https://github.com/sgl-project/sglang/pull/41555) | merged | [Refactor] Rename the module to layer_boundary | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-09-30 | [#41154](https://github.com/sgl-project/sglang/pull/41154) | merged | fix(spec): enable Qwen3.5 EAGLE3 capture and streaming overlap | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-30 | [#41849](https://github.com/sgl-project/sglang/pull/41849) | merged | [Docs] Add MI355X FP8 agentic recipe to the Qwen3.5 cookbook | `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
+| 2026-09-30 | [#41750](https://github.com/sgl-project/sglang/pull/41750) | merged | [Refactor] Rename layer boundary protocols, contracts and helpers | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-09-30 | [#41816](https://github.com/sgl-project/sglang/pull/41816) | merged | [Refactor] Add make_pp_layers so models stop handing their PP position down | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-10-02 | [#42002](https://github.com/sgl-project/sglang/pull/42002) | merged | [Spec] Fix Qwen3.5 text model EAGLE3/DFLASH aux-layer capture | `python/sglang/srt/models/qwen3_5_text.py` |
+| 2026-10-03 | [#42183](https://github.com/sgl-project/sglang/pull/42183) | merged | [Feature] Serve pplx-decider decision checkpoints on /v1/systemone | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-10-03 | [#42301](https://github.com/sgl-project/sglang/pull/42301) | merged | [Refactor] Let stage boundaries complete every stage-output sum | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-10-04 | [#42478](https://github.com/sgl-project/sglang/pull/42478) | merged | [Refactor] Build the Qwen4 experimental decoders from stage boundaries | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-10-04 | [#42481](https://github.com/sgl-project/sglang/pull/42481) | merged | [Refactor] Build layer stacks in order with append_stages | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-10-07 | [#42587](https://github.com/sgl-project/sglang/pull/42587) | merged | [Refactor] Select parallel groups for remaining model projections | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-10-07 | [#42588](https://github.com/sgl-project/sglang/pull/42588) | merged | [Refactor] Retain process groups in parallel linear layers | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-10-08 | [#42645](https://github.com/sgl-project/sglang/pull/42645) | merged | [Feature] Serve pplx-decider-v1.1 and update the pplx-decider cookbooks | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-10-08 | [#41134](https://github.com/sgl-project/sglang/pull/41134) | merged | [AMD] Small-M W8A8 FP8 projection GEMM for Qwen3.5 AttnFP8 on gfx950 | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-10-08 | [#39723](https://github.com/sgl-project/sglang/pull/39723) | merged | [Qwen3.8 CP 3/4] Collocated prefill CP integration | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-10-09 | [#43083](https://github.com/sgl-project/sglang/pull/43083) | merged | [Docs] Cookbook: AgentX launches for Qwen3.5 / Qwen3.8-Flash-Next; refresh GLM-5.2, DeepSeek-V4, DeepSeek-V4.1 | `docs/src/snippets/agentx/Qwen/qwen3.5.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
+| 2026-10-09 | [#42721](https://github.com/sgl-project/sglang/pull/42721) | merged | [Model] Support Clef and Clef-Flash decision models on /v1/systemone | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-10-10 | [#43460](https://github.com/sgl-project/sglang/pull/43460) | merged | [Refactor] Declare every model's stages from a shared function and drop the meta-device neighbour build | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-10-11 | [#43037](https://github.com/sgl-project/sglang/pull/43037) | merged | [Spec] Allow Qwen3.5 backends to opt into packed target verification | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-10-15 | [#29753](https://github.com/sgl-project/sglang/pull/29753) | merged | [NPU] [Bugfix] Fix rope sin cos pre-calculation for Qwen3.5 during Pipeline Parallelism | `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py`, `python/sglang/srt/models/qwen3_5.py` |
+| 2026-10-16 | [#44712](https://github.com/sgl-project/sglang/pull/44712) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches for Qwen3.5 and DeepSeek-V4.1-Flash GB300 | `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` |
+| 2026-10-19 | [#34535](https://github.com/sgl-project/sglang/pull/34535) | merged | [Fix] hybrid-SSM: DP attention failures at low concurrency | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-10-21 | [#32745](https://github.com/sgl-project/sglang/pull/32745) | merged | [Fix] [NPU] qwen3.5: Fix dense serving on Ascend 950 | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-10-23 | [#46017](https://github.com/sgl-project/sglang/pull/46017) | merged | [Doc] cookbook: Qwen3.5 MI355X FP8 agentic uses HiCache write_through on the v0.5.22 image | `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx` |
+| 2026-10-23 | [#46032](https://github.com/sgl-project/sglang/pull/46032) | merged | [Doc] cookbook: Qwen3.5 MI355X FP8 agentic adds scheduler/tokenizer tuning from the InferenceX recipe | `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
+| 2026-10-27 | [#43839](https://github.com/sgl-project/sglang/pull/43839) | merged | [Perf] [AMD] qwen3_5: Quantize the BF16 GDN projections to MXFP4 online | `python/sglang/srt/models/qwen3_5.py`, `test/registered/amd/test_qwen35_gdn_online_mxfp4.py` |
+| 2026-10-28 | [#46757](https://github.com/sgl-project/sglang/pull/46757) | merged | [Doc] [AMD] cookbook: Add the Qwen3.5 MI355X FP8 agentic recipe covering the GPU-resident and HiCache bands | `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
+| 2026-10-30 | [#44302](https://github.com/sgl-project/sglang/pull/44302) | merged | [Perf] [AMD] Qwen3.8: Enable fused GDN packing for ratio-3 heads | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-11-03 | [#47990](https://github.com/sgl-project/sglang/pull/47990) | merged | [Refactor] imports: Import names from where they are defined; remove re-export shims | `python/sglang/srt/models/qwen3_5.py`, `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_397b.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
+| 2026-11-05 | [#44491](https://github.com/sgl-project/sglang/pull/44491) | merged | [Perf] qwen3: Fuse SiLU*mul with the NVFP4 quantization of down_proj in Qwen2MLP | `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py`, `python/sglang/srt/models/qwen3_5.py` |
+| 2026-11-06 | [#48758](https://github.com/sgl-project/sglang/pull/48758) | merged | [Refactor] utils: Move domain-dependent modules out of `srt.utils` | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-11-06 | [#48781](https://github.com/sgl-project/sglang/pull/48781) | merged | [Refactor] utils: Split `common.py` into topic modules and owner packages | `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5_text.py` |
+| 2026-11-06 | [#48399](https://github.com/sgl-project/sglang/pull/48399) | merged | [Refactor] env: Dispatch on the GPU architecture instead of env vars that restate it | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-11-07 | [#47695](https://github.com/sgl-project/sglang/pull/47695) | merged | [Feat] [AMD] quark: Quark int4 W4A16 on ROCm, and gfx1151 kernels for Strix Halo decode and prefill | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-11-09 | [#47899](https://github.com/sgl-project/sglang/pull/47899) | merged | [Fix] qwen3.5: Keep CPU-offloaded GDN input projections separate | `python/sglang/srt/models/qwen3_5.py`, `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` |
+| 2026-11-10 | [#48126](https://github.com/sgl-project/sglang/pull/48126) | merged | [Feat] [NPU] attention: Support Modelslim GQA mxfp8 kvcache for 950 NPU | `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py` |
+| 2026-11-11 | [#49534](https://github.com/sgl-project/sglang/pull/49534) | merged | [CI] [AMD] nightly-benchmark: Run InferenceX's AgentX Qwen3.5 MXFP4 MTP curve on MI35x | `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_agentx_mi35x.py` |
+| 2026-11-12 | [#44017](https://github.com/sgl-project/sglang/pull/44017) | merged | [Feat] [XPU] GDN: support speculative decoding | `python/sglang/srt/models/qwen3_5.py`, `test/registered/xpu/llm_models/test_xpu_qwen3_5_9b_spec_decode.py`, `test/registered/xpu/llm_models/test_xpu_qwen3_5_9b.py` |
+| 2026-11-16 | [#39741](https://github.com/sgl-project/sglang/pull/39741) | merged | [Fix] quantization: Determine Qwen3.5 GDN dense vs. GPTQ init from checkpoint precision and dynamic exclusions (#38854) | `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py`, `python/sglang/srt/models/qwen3_5.py` |
+| 2026-11-16 | [#50402](https://github.com/sgl-project/sglang/pull/50402) | merged | [Doc] [AMD] cookbook: Add the Qwen3.5 MI300X FP8 agentic recipe | `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
+| 2026-11-17 | [#41683](https://github.com/sgl-project/sglang/pull/41683) | merged | [Perf] [AMD] qwen3_5: use strided GDN prefill projection views on HIP | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-11-18 | [#51152](https://github.com/sgl-project/sglang/pull/51152) | merged | [Doc] [AMD] cookbook: Qwen3.5 MI355X FP8 agentic sets SGLANG_AITER_HONOR_EXPLICIT_MEM_FRACTION=1 on the v0.5.23 image | `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx` |
+| 2026-11-19 | [#49790](https://github.com/sgl-project/sglang/pull/49790) | merged | [Fix] [NPU] qwen3_5_mtp: adapt mtp.fc quantization as ReplicatedLinear | `python/sglang/srt/models/qwen3_5_mtp.py` |
+| 2026-11-20 | [#49995](https://github.com/sgl-project/sglang/pull/49995) | merged | [Refactor] [NPU] operators: Migrate sgl-kernel-npu calls to public operators entry points | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-11-24 | [#52609](https://github.com/sgl-project/sglang/pull/52609) | merged | [Doc] cookbook: Document FP32 state for Qwen3.5-122B FP8 on two H200s | `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
+| 2026-11-26 | [#53253](https://github.com/sgl-project/sglang/pull/53253) | merged | [Doc] cookbook: Add Qwen3.5 GB300 PP2 AgentX deployments / 补充 Qwen3.5 GB300 PP2 AgentX 部署 | `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` |
+| 2026-11-26 | [#53280](https://github.com/sgl-project/sglang/pull/53280) | merged | [Doc] cookbook: Pin the Qwen3.5 H200 AgentX lanes of InferenceX #5236 to its measured run | `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` |
+| 2026-11-28 | [#53781](https://github.com/sgl-project/sglang/pull/53781) | merged | [CI] hicache: Set Qwen3.5 file-backend page size explicitly | `test/registered/hicache/test_qwen35_hicache.py` |
+| 2026-11-29 | [#53774](https://github.com/sgl-project/sglang/pull/53774) | merged | [Test] hicache: Migrate Qwen3.5 accuracy evaluation to sgl-eval | `test/registered/hicache/test_qwen35_hicache.py` |
+| 2026-12-03 | [#50024](https://github.com/sgl-project/sglang/pull/50024) | merged | [Perf] [AMD] Qwen3.8-Flash-Next: Pack the FP8 GDN input projections on ROCm | `python/sglang/srt/models/qwen3_5.py`, `test/registered/amd/test_qwen35_gdn_packed_fp8_in_proj.py`, `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` |
+| 2026-12-03 | [#54331](https://github.com/sgl-project/sglang/pull/54331) | merged | [Refactor] cleanup: Remove dead code left by recent refactors, with no behavior change | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-12-03 | [#55051](https://github.com/sgl-project/sglang/pull/55051) | merged | [Refactor] attention: Resolve linear-attention kernels once per model | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-12-03 | [#55052](https://github.com/sgl-project/sglang/pull/55052) | merged | [Refactor] moe: Resolve MoE backends and the shared-expert layout once per model | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-12-05 | [#54380](https://github.com/sgl-project/sglang/pull/54380) | merged | [CI] [AMD] nightly-benchmark: Add a daily fixed-length serving benchmark for Qwen3.5 on MI35x | `test/registered/amd/perf/mi35x/test_qwen35_fp8_fixed_length_bench_mi35x.py`, `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_fixed_length_bench_mi35x.py` |
+| 2026-12-06 | [#55790](https://github.com/sgl-project/sglang/pull/55790) | merged | [Refactor] qwen: Decide shared-expert fusion once per model | `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py`, `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py` |
+| 2026-12-07 | [#55842](https://github.com/sgl-project/sglang/pull/55842) | merged | [Refactor] layers: Move shared helpers out of model modules to their owners | `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py`, `python/sglang/srt/models/qwen3_5.py` |
+| 2026-12-07 | [#55847](https://github.com/sgl-project/sglang/pull/55847) | merged | [Refactor] aiter: Decide whether AITER is on in one use_aiter() helper | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-12-07 | [#51579](https://github.com/sgl-project/sglang/pull/51579) | merged | [Fix] qwen3_5: Map fused expert scale tensors in the VL MoE loader | `test/registered/unit/models/test_qwen3_5_packed_weight_loader.py`, `python/sglang/srt/models/qwen3_5.py` |
+| 2026-12-07 | [#54135](https://github.com/sgl-project/sglang/pull/54135) | merged | [Doc] [Ascend] cookbook: Add Atlas A3 deployment for Qwen3.5 | `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
 
 ## 逐 PR diff 审计卡
 
@@ -290,6 +410,30 @@ diff -- python/sglang/srt/models/qwen3_5.py
 - 已读文件:
   - runtime: `python/sglang/srt/models/qwen3_5.py` modified +12/-2
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py`, `python/sglang/srt/layers/quantization/modelslim/modelslim.py`, `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #18860 - update pre-commit config
+
+- 链接: https://github.com/sgl-project/sglang/pull/18860
+- 状态/时间: merged / 2026-02-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`；关联提交 `07a24f1a3846`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 135 个文件，+239/-198，可读 patch 1632 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +1/-0 (1 lines); hunks: -13,6 +13,7；`python/sglang/srt/models/qwen3_5_mtp.py` modified +1/-0 (1 lines); hunks: -13,6 +13,7。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +1/-0 (1 lines); hunks: -13,6 +13,7
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +1/-0 (1 lines); hunks: -13,6 +13,7
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -13,6 +13,7 @@
+diff -- python/sglang/srt/models/qwen3_5_mtp.py
+@@ -13,6 +13,7 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +1/-0; `python/sglang/srt/models/qwen3_5_mtp.py` modified +1/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #18926 - feat: [Qwen3.5] Support block-wise FP8 quantization and model adaptation
 
@@ -706,6 +850,33 @@ diff -- python/sglang/srt/models/qwen3_5.py
 
 - 已读文件:
   - runtime: `python/sglang/srt/models/qwen3_5.py` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #17784 - Upgrade transformers==5.3.0
+
+- 链接: https://github.com/sgl-project/sglang/pull/17784
+- 状态/时间: merged / 2026-03-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `d1e95af28206`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 95 个文件，+1136/-343，可读 patch 2752 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +8/-9 (17 lines); hunks: -80,7 +80,7; -444,15 +444,14 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +8/-9 (17 lines); hunks: -80,7 +80,7; -444,15 +444,14 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -80,7 +80,7 @@
+-from sglang.srt.utils.hf_transformers_utils import get_processor
++from sglang.srt.utils.hf_transformers_utils import get_processor, get_rope_config
+@@ -444,15 +444,14 @@ def __init__(
+-        if hasattr(config, "rope_parameters"):
+-            self.rope_scaling = getattr(config, "rope_parameters", None)
+-        else:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +8/-9
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #19321 - [Qwen3-Next] Fuse Qwen3-Next GDN's qkvz_proj and ba_proj
@@ -1543,6 +1714,33 @@ diff -- python/sglang/srt/layers/quantization/utils.py
 - 已读文件:
   - runtime: `python/sglang/srt/layers/quantization/utils.py` modified +31/-4
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/quantization/utils.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #23575 - [AMD] fused qk gemma norm kernels to reduce four kernels
+
+- 链接: https://github.com/sgl-project/sglang/pull/23575
+- 状态/时间: merged / 2026-04-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `393252f5141c`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+105/-1，可读 patch 140 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +10/-1 (11 lines); hunks: -79,6 +79,7; -106,7 +107,6; symbols: _apply_qk_norm，涉及 `_apply_qk_norm`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +10/-1 (11 lines); hunks: -79,6 +79,7; -106,7 +107,6; symbols: _apply_qk_norm
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -79,6 +79,7 @@
++from sglang.srt.models.utils import fused_qk_gemma_rmsnorm
+@@ -106,7 +107,6 @@
+@@ -791,6 +791,15 @@ def _apply_qk_norm(
++        elif _is_hip:
++            q_by_head, k_by_head = fused_qk_gemma_rmsnorm(
++                q,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +10/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #19484 - [CPU] Add Qwen3.5 model optimization for CPU
 
@@ -3074,6 +3272,202 @@ diff -- sgl-kernel/csrc/cpu/mamba/fla.cpp
   - tests: `test/registered/cpu/test_mamba.py` modified +17/-5
 - 验证与风险: diff 自带测试面 `test/registered/cpu/test_mamba.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
+### PR #29378 - [CPU] enable fused_sigmoid_mul on CPU device
+
+- 链接: https://github.com/sgl-project/sglang/pull/29378
+- 状态/时间: merged / 2026-06-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `3217410cf653`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 4 个文件，+144/-35，可读 patch 245 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +4/-1 (5 lines); hunks: -142,6 +142,9 @@ def _disable_shared_experts_fusion() -> bool:; -1023,7 +1026,7 @@ def self_attention(; symbols: _disable_shared_experts_fusion, self_attention，涉及 `_disable_shared_experts_fusion, self_attention`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +4/-1 (5 lines); hunks: -142,6 +142,9 @@ def _disable_shared_experts_fusion() -> bool:; -1023,7 +1026,7 @@ def self_attention(; symbols: _disable_shared_experts_fusion, self_attention
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -142,6 +142,9 @@ def _disable_shared_experts_fusion() -> bool:
++if _is_cpu:
++    fused_sigmoid_mul = torch.ops.sgl_kernel.fused_sigmoid_mul_cpu
+@@ -1023,7 +1026,7 @@ def self_attention(
+-            if not (_is_npu or _is_cpu):
++            if not _is_npu:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +4/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #30137 - [refactor] Config resolution pipeline: full-stack review (10-PR series, review only)
+
+- 链接: https://github.com/sgl-project/sglang/pull/30137
+- 状态/时间: merged / 2026-07-05
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`；关联提交 `8fb99bbaf8dc`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 74 个文件，+2035/-628，可读 patch 4159 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +9/-6 (15 lines); hunks: -91,8 +91,7; -134,7 +133,7; symbols: _disable_shared_experts_fusion, get_hidden_dim, _maybe_autodisable_shared_experts_fusion，涉及 `_disable_shared_experts_fusion, get_hidden_dim, _maybe_autodisable_shared_experts_fusion`；`python/sglang/srt/models/qwen3_5_mtp.py` modified +2/-2 (4 lines); hunks: -34,7 +34,7; -148,7 +148,7 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +9/-6 (15 lines); hunks: -91,8 +91,7; -134,7 +133,7; symbols: _disable_shared_experts_fusion, get_hidden_dim, _maybe_autodisable_shared_experts_fusion
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +2/-2 (4 lines); hunks: -34,7 +34,7; -148,7 +148,7 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -91,8 +91,7 @@
+-from sglang.srt.runtime_context import get_parallel
+-from sglang.srt.server_args import get_global_server_args
++from sglang.srt.runtime_context import get_flags, get_parallel
+@@ -134,7 +133,7 @@
+-    return get_global_server_args().disable_shared_experts_fusion
++    return get_flags().disable_shared_experts_fusion
+diff -- python/sglang/srt/models/qwen3_5_mtp.py
+@@ -34,7 +34,7 @@
+-from sglang.srt.runtime_context import get_parallel
++from sglang.srt.runtime_context import get_flags, get_parallel
+@@ -148,7 +148,7 @@ def forward(
+-            and get_global_server_args().quantization is not None
++            and get_flags().quantization is not None
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +9/-6; `python/sglang/srt/models/qwen3_5_mtp.py` modified +2/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #30216 - [CPU] add fused_qk_gemma_norm and refactor norm kernel implementation
+
+- 链接: https://github.com/sgl-project/sglang/pull/30216
+- 状态/时间: merged / 2026-07-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `30fb0dd8516b`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 6 个文件，+958/-1106，可读 patch 2398 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +6/-2 (8 lines); hunks: -143,6 +143,10 @@ def _disable_shared_experts_fusion() -> bool:; -876,7 +880,7 @@ def _apply_qk_norm(; symbols: _disable_shared_experts_fusion, _apply_qk_norm, self_attention，涉及 `_disable_shared_experts_fusion, _apply_qk_norm, self_attention`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +6/-2 (8 lines); hunks: -143,6 +143,10 @@ def _disable_shared_experts_fusion() -> bool:; -876,7 +880,7 @@ def _apply_qk_norm(; symbols: _disable_shared_experts_fusion, _apply_qk_norm, self_attention
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -143,6 +143,10 @@ def _disable_shared_experts_fusion() -> bool:
++    fused_qk_gemma_rmsnorm = torch.ops.sgl_kernel.fused_qk_gemma_rmsnorm_cpu
++    fused_qk_gemma_rmsnorm_with_gate = (
++        torch.ops.sgl_kernel.fused_qk_gemma_rmsnorm_with_gate_cpu
++    )
+@@ -876,7 +880,7 @@ def _apply_qk_norm(
+-        elif _is_hip or _is_xpu:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +6/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #30346 - [refactor] Read resolved config from server_args fields; retire the flags mirror tier
+
+- 链接: https://github.com/sgl-project/sglang/pull/30346
+- 状态/时间: merged / 2026-07-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`；关联提交 `be32c575983a`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 60 个文件，+236/-793，可读 patch 2167 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +3/-3 (6 lines); hunks: -91,7 +91,7; -133,7 +133,7; symbols: _disable_shared_experts_fusion, _maybe_autodisable_shared_experts_fusion，涉及 `_disable_shared_experts_fusion, _maybe_autodisable_shared_experts_fusion`；`python/sglang/srt/models/qwen3_5_mtp.py` modified +2/-2 (4 lines); hunks: -34,7 +34,7; -157,7 +157,7 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +3/-3 (6 lines); hunks: -91,7 +91,7; -133,7 +133,7; symbols: _disable_shared_experts_fusion, _maybe_autodisable_shared_experts_fusion
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +2/-2 (4 lines); hunks: -34,7 +34,7; -157,7 +157,7 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -91,7 +91,7 @@
+-from sglang.srt.runtime_context import get_flags, get_parallel
++from sglang.srt.runtime_context import get_parallel, get_server_args
+@@ -133,7 +133,7 @@
+-    return get_flags().disable_shared_experts_fusion
++    return get_server_args().disable_shared_experts_fusion
+@@ -1177,7 +1177,7 @@ def _maybe_autodisable_shared_experts_fusion(self, config, quant_config):
+diff -- python/sglang/srt/models/qwen3_5_mtp.py
+@@ -34,7 +34,7 @@
+-from sglang.srt.runtime_context import get_flags, get_parallel
++from sglang.srt.runtime_context import get_parallel, get_server_args
+@@ -157,7 +157,7 @@ def forward(
+-            and get_flags().quantization is not None
++            and get_server_args().quantization is not None
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +3/-3; `python/sglang/srt/models/qwen3_5_mtp.py` modified +2/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #30348 - [refactor] ctx.resources: named slots, stream leases, and workspace buffer leases
+
+- 链接: https://github.com/sgl-project/sglang/pull/30348
+- 状态/时间: merged / 2026-07-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `7709a1f358d4`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 45 个文件，+336/-172，可读 patch 1204 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +2/-2 (4 lines); hunks: -91,7 +91,7; -1206,7 +1206,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +2/-2 (4 lines); hunks: -91,7 +91,7; -1206,7 +1206,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -91,7 +91,7 @@
+-from sglang.srt.runtime_context import get_parallel, get_server_args
++from sglang.srt.runtime_context import get_parallel, get_server_args, get_stream
+@@ -1206,7 +1206,7 @@ def __init__(
+-        alt_stream = torch.cuda.Stream() if _is_cuda or _hip_use_alt_stream else None
++        alt_stream = get_stream("alt") if _is_cuda or _hip_use_alt_stream else None
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +2/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #30802 - [refactor] Move MLP collective flags onto ForwardFlags
+
+- 链接: https://github.com/sgl-project/sglang/pull/30802
+- 状态/时间: merged / 2026-07-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `fc2ef3530886`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 37 个文件，+469/-546，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +34/-29 (63 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +34/-29 (63 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +34/-29
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #30787 - [Kernel] Migrate top-level srt/layers stray kernels to sglang.kernels (RFC #29630, Phase 2.5, 3/7)
+
+- 链接: https://github.com/sgl-project/sglang/pull/30787
+- 状态/时间: merged / 2026-07-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `e9ef06c56084`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 37 个文件，+269/-177，可读 patch 769 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +2/-2 (4 lines); hunks: -25,6 +25,7; -45,7 +46,6; symbols: _disable_shared_experts_fusion，涉及 `_disable_shared_experts_fusion`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +2/-2 (4 lines); hunks: -25,6 +25,7; -45,7 +46,6; symbols: _disable_shared_experts_fusion
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -25,6 +25,7 @@
++from sglang.kernels.ops.layernorm.elementwise import fused_sigmoid_mul
+@@ -45,7 +46,6 @@
+-from sglang.srt.layers.elementwise import fused_sigmoid_mul
+@@ -142,7 +142,7 @@ def _disable_shared_experts_fusion() -> bool:
+-    from sglang.srt.layers.fused_qk_rmsnorm_rope_gate import (
++    from sglang.kernels.ops.attention.fused_qk_rmsnorm_rope_gate import (
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +2/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
 ### PR #31171 - [CPU] add fused input proj for qwen3.5
 
 - 链接: https://github.com/sgl-project/sglang/pull/31171
@@ -3135,6 +3529,26 @@ diff -- docs_new/cookbook/autoregressive/Qwen/Qwen3.5.mdx
 - 已读文件:
   - docs: `docs_new/src/snippets/autoregressive/qwen35-deployment.jsx` modified +5/-1; `docs_new/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +3/-1
 - 验证与风险: 该 PR 主要落在文档/示例 `docs_new/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs_new/src/snippets/autoregressive/qwen35-deployment.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #30795 - [Kernel] Relocate vendored fla and mamba kernel trees to sglang.kernels (RFC #29630, Phase 2.5, 7/7)
+
+- 链接: https://github.com/sgl-project/sglang/pull/30795
+- 状态/时间: merged / 2026-07-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `4aadf94146b1`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 88 个文件，+225/-182，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +3/-3 (6 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +3/-3 (6 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +3/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #31454 - cookbook(qwen3.5): bump AMD ROCm docker images to v0.5.15.post1
 
@@ -3253,6 +3667,135 @@ diff -- test/registered/amd/perf/mi35x/test_qwen35_fp8_ar_fusion_mi35x.py
   - tests: `test/registered/amd/perf/mi35x/test_qwen35_fp8_ar_fusion_mi35x.py` added +234/-0
 - 验证与风险: diff 自带测试面 `test/registered/amd/perf/mi35x/test_qwen35_fp8_ar_fusion_mi35x.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
+### PR #31814 - config: read resolved config via namespace accessors
+
+- 链接: https://github.com/sgl-project/sglang/pull/31814
+- 状态/时间: merged / 2026-07-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`；关联提交 `11a4c2d05771`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 162 个文件，+1103/-1209，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +4/-6 (10 lines)；`python/sglang/srt/models/qwen3_5_mtp.py` modified +7/-3 (10 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +4/-6 (10 lines)
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +7/-3 (10 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +4/-6; `python/sglang/srt/models/qwen3_5_mtp.py` modified +7/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #32045 - [Kernel] Phase 4 batch-3: migrate tangled JIT subsystems + new groups into kernels.ops (RFC #29630)
+
+- 链接: https://github.com/sgl-project/sglang/pull/32045
+- 状态/时间: merged / 2026-07-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `74338e94f10e`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 389 个文件，+8187/-8159，可读 patch 19895 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +3/-4 (7 lines); hunks: -22,12 +22,11。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +3/-4 (7 lines); hunks: -22,12 +22,11
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -22,12 +22,11 @@
+-from sglang.jit_kernel.triton.gdn_fused_proj import (
+-    fused_qkvzba_split_reshape_cat_contiguous,
+-)
++from sglang.kernels.ops.attention.triton_gdn_fused_proj import (
++    fused_qkvzba_split_reshape_cat_contiguous,
++)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +3/-4
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #32096 - Fix get_server_args import lint error
+
+- 链接: https://github.com/sgl-project/sglang/pull/32096
+- 状态/时间: merged / 2026-07-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `40ac197fb237`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+1/-0，可读 patch 8 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +1/-0 (1 lines); hunks: -92,6 +92,7。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +1/-0 (1 lines); hunks: -92,6 +92,7
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -92,6 +92,7 @@
++    get_server_args,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +1/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #32100 - Revert RuntimeContext config-namespace reads/roles (#31813–#31817)
+
+- 链接: https://github.com/sgl-project/sglang/pull/32100
+- 状态/时间: merged / 2026-07-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`；关联提交 `f5dcbe8f142f`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 187 个文件，+1432/-1441，可读 patch 9351 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5_mtp.py` modified +3/-7 (10 lines); hunks: -34,11 +34,7; -67,7 +63,7 @@ def __init__(; symbols: __init__, forward，涉及 `__init__, forward`；`python/sglang/srt/models/qwen3_5.py` modified +5/-4 (9 lines); hunks: -42,7 +42,9; -89,7 +91,6; symbols: _disable_shared_experts_fusion, _maybe_autodisable_shared_experts_fusion，涉及 `_disable_shared_experts_fusion, _maybe_autodisable_shared_experts_fusion`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +3/-7 (10 lines); hunks: -34,11 +34,7; -67,7 +63,7 @@ def __init__(; symbols: __init__, forward
+  - `python/sglang/srt/models/qwen3_5.py` modified +5/-4 (9 lines); hunks: -42,7 +42,9; -89,7 +91,6; symbols: _disable_shared_experts_fusion, _maybe_autodisable_shared_experts_fusion
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5_mtp.py
+@@ -34,11 +34,7 @@
+-from sglang.srt.runtime_context import (
+-    get_model,
+-    get_parallel,
+-    get_spec,
+-)
++from sglang.srt.runtime_context import get_parallel, get_server_args
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -42,7 +42,9 @@
+-from sglang.srt.layers.dp_attention import is_dp_attention_enabled
++from sglang.srt.layers.dp_attention import (
++    is_dp_attention_enabled,
++)
+@@ -89,7 +91,6 @@
+-    get_exec,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5_mtp.py` modified +3/-7; `python/sglang/srt/models/qwen3_5.py` modified +5/-4
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #32148 - [Kernel] Classification cleanup: unify _jit_ naming, drop empty/model groups, add elementwise (RFC #29630)
+
+- 链接: https://github.com/sgl-project/sglang/pull/32148
+- 状态/时间: merged / 2026-07-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `11b0e5c5add9`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 102 个文件，+171/-218，可读 patch 1291 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +1/-1 (2 lines); hunks: -27,7 +27,7。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +1/-1 (2 lines); hunks: -27,7 +27,7
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -27,7 +27,7 @@
+-from sglang.kernels.ops.layernorm.elementwise import fused_sigmoid_mul
++from sglang.kernels.ops.elementwise.elementwise import fused_sigmoid_mul
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
 ### PR #32401 - [Model] Support standalone text-only Qwen3.5 checkpoints
 
 - 链接: https://github.com/sgl-project/sglang/pull/32401
@@ -3344,6 +3887,42 @@ diff -- python/sglang/srt/models/qwen3_5.py
   - runtime: `python/sglang/srt/models/qwen3_5.py` modified +20/-14
 - 验证与风险: diff 自带测试面 `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
+### PR #33013 - config: read resolved config via namespace accessors
+
+- 链接: https://github.com/sgl-project/sglang/pull/33013
+- 状态/时间: merged / 2026-07-31
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`；关联提交 `55b6769b0ede`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 187 个文件，+1110/-923，可读 patch 7373 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5_mtp.py` modified +7/-3 (10 lines); hunks: -34,7 +34,11; -63,7 +67,7 @@ def __init__(; symbols: __init__, forward，涉及 `__init__, forward`；`python/sglang/srt/models/qwen3_5.py` modified +4/-4 (8 lines); hunks: -92,9 +92,9; -139,7 +139,7; symbols: _disable_shared_experts_fusion, _enable_qwen35_fused_ar_quant, _linear_accepts_fp8_tuple, _maybe_autodisable_shared_experts_fusion，涉及 `_disable_shared_experts_fusion, _enable_qwen35_fused_ar_quant, _linear_accepts_fp8_tuple`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +7/-3 (10 lines); hunks: -34,7 +34,11; -63,7 +67,7 @@ def __init__(; symbols: __init__, forward
+  - `python/sglang/srt/models/qwen3_5.py` modified +4/-4 (8 lines); hunks: -92,9 +92,9; -139,7 +139,7; symbols: _disable_shared_experts_fusion, _enable_qwen35_fused_ar_quant, _linear_accepts_fp8_tuple, _maybe_autodisable_shared_experts_fusion
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5_mtp.py
+@@ -34,7 +34,11 @@
+-from sglang.srt.runtime_context import get_parallel, get_server_args
++from sglang.srt.runtime_context import (
++    get_model,
++    get_parallel,
++    get_spec,
++)
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -92,9 +92,9 @@
++    get_exec,
+-    get_server_args,
+@@ -139,7 +139,7 @@
+-    return get_server_args().disable_shared_experts_fusion
++    return get_exec().moe.disable_shared_experts_fusion
+@@ -181,7 +181,7 @@ def _enable_qwen35_fused_ar_quant() -> bool:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5_mtp.py` modified +7/-3; `python/sglang/srt/models/qwen3_5.py` modified +4/-4
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
 ### PR #33772 - [CI] Temporarily disable prefill cuda graph for qwen3.5 nightly test
 
 - 链接: https://github.com/sgl-project/sglang/pull/33772
@@ -3399,6 +3978,72 @@ diff -- docs/src/snippets/autoregressive/qwen35-deployment.jsx
 - 已读文件:
   - docs: `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +2/-2; `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +2/-2
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #33889 - moe: the shared-experts-fusion decision is a per-runner value the loader installs
+
+- 链接: https://github.com/sgl-project/sglang/pull/33889
+- 状态/时间: merged / 2026-08-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5_text.py`；关联提交 `b61a06921ef0`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 40 个文件，+1492/-416，可读 patch 2564 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5_mtp.py` modified +42/-25 (67 lines); hunks: -44,8 +44,49; -61,31 +102,7 @@ def __init__(; symbols: _mtp_quant_config, Qwen3_5ForCausalLMMTP, shared_experts_fusion_disable_reason, __init__，涉及 `_mtp_quant_config, Qwen3_5ForCausalLMMTP, shared_experts_fusion_disable_reason`；`python/sglang/srt/models/qwen3_5.py` modified +41/-25 (66 lines); hunks: -57,6 +57,9; -137,9 +140,10; symbols: _disable_shared_experts_fusion, get_hidden_dim, _maybe_autodisable_shared_experts_fusion, __init__，涉及 `_disable_shared_experts_fusion, get_hidden_dim, _maybe_autodisable_shared_experts_fusion`；`python/sglang/srt/models/qwen3_5_text.py` modified +7/-0 (7 lines); hunks: -43,6 +43,13 @@ class Qwen3_5ForCausalLM(nn.Module):; symbols: Qwen3_5ForCausalLM, shared_experts_fusion_disable_reason, __init__，涉及 `Qwen3_5ForCausalLM, shared_experts_fusion_disable_reason, __init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +42/-25 (67 lines); hunks: -44,8 +44,49; -61,31 +102,7 @@ def __init__(; symbols: _mtp_quant_config, Qwen3_5ForCausalLMMTP, shared_experts_fusion_disable_reason, __init__
+  - `python/sglang/srt/models/qwen3_5.py` modified +41/-25 (66 lines); hunks: -57,6 +57,9; -137,9 +140,10; symbols: _disable_shared_experts_fusion, get_hidden_dim, _maybe_autodisable_shared_experts_fusion, __init__
+  - `python/sglang/srt/models/qwen3_5_text.py` modified +7/-0 (7 lines); hunks: -43,6 +43,13 @@ class Qwen3_5ForCausalLM(nn.Module):; symbols: Qwen3_5ForCausalLM, shared_experts_fusion_disable_reason, __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5_mtp.py
+@@ -44,8 +44,49 @@
++def _mtp_quant_config(quant_config):
++    """The quantization the MTP module itself is built with.
++    The MTP module often ships unquantized even though the target checkpoint is
++    quantized; the loader's fusion gate has to see the same normalization the
++    constructor applies, or it would answer for the target's quantization.
++    """
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -57,6 +57,9 @@
++from sglang.srt.layers.moe.utils import (
++    is_shared_experts_fusion_disabled,
++)
+@@ -137,9 +140,10 @@
+-    # Resolved lazily: the global server args is not set at module import time
+-    # (e.g. when this module is imported by unit tests).
+diff -- python/sglang/srt/models/qwen3_5_text.py
+@@ -43,6 +43,13 @@ class Qwen3_5ForCausalLM(nn.Module):
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5_mtp.py` modified +42/-25; `python/sglang/srt/models/qwen3_5.py` modified +41/-25; `python/sglang/srt/models/qwen3_5_text.py` modified +7/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_text.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #32858 - Fix DCP KV head mapping for GQA models
+
+- 链接: https://github.com/sgl-project/sglang/pull/32858
+- 状态/时间: merged / 2026-08-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `a59bb931c61b`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 17 个文件，+172/-63，可读 patch 548 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +13/-4 (17 lines); hunks: -844,15 +844,20 @@ def __init__(; -882,6 +887,8 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +13/-4 (17 lines); hunks: -844,15 +844,20 @@ def __init__(; -882,6 +887,8 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -844,15 +844,20 @@ def __init__(
++        # A Qwen3.5 draft is rewritten to the MTP arch (model_config._config_draft_model),
++        # so is_nextn marks it. Drafts are TP-sharded and do not replicate KV under DCP.
++        dcp_size = 1 if is_nextn else get_parallel().attn_dcp_size
++        self.kv_tp_size = self.attn_tp_size // dcp_size
++        self.kv_tp_rank = self.attn_tp_rank // dcp_size
+-        if self.total_num_kv_heads >= self.attn_tp_size:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +13/-4
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #22867 - [feat] Add language_model_only parameter support for Qwen35
 
@@ -3461,6 +4106,43 @@ diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
 - 已读文件:
   - docs: `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +6/-1; `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +2/-2
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #34447 - [Fix][Qwen]: fused shared-expert detection PP-safe protection
+
+- 链接: https://github.com/sgl-project/sglang/pull/34447
+- 状态/时间: merged / 2026-08-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py`；关联提交 `93e9db5eb89d`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+75/-6，可读 patch 90 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py` added +69/-0 (69 lines); hunks: -0,0 +1,69; symbols: TestQwen3_5PipelineParallel, _get_num_fused_shared_experts, test_get_num_fused_shared_experts_returns_zero_without_layers, test_get_num_fused_shared_experts_uses_local_pp_layers，涉及 `TestQwen3_5PipelineParallel, _get_num_fused_shared_experts, test_get_num_fused_shared_experts_returns_zero_without_layers`；`python/sglang/srt/models/qwen3_5.py` modified +6/-6 (12 lines); hunks: -1961,13 +1961,13 @@ def should_apply_lora(self, module_name: str) -> bool:; symbols: should_apply_lora, _get_num_fused_shared_experts, get_embed_and_head，涉及 `should_apply_lora, _get_num_fused_shared_experts, get_embed_and_head`。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py` added +69/-0 (69 lines); hunks: -0,0 +1,69; symbols: TestQwen3_5PipelineParallel, _get_num_fused_shared_experts, test_get_num_fused_shared_experts_returns_zero_without_layers, test_get_num_fused_shared_experts_uses_local_pp_layers
+  - `python/sglang/srt/models/qwen3_5.py` modified +6/-6 (12 lines); hunks: -1961,13 +1961,13 @@ def should_apply_lora(self, module_name: str) -> bool:; symbols: should_apply_lora, _get_num_fused_shared_experts, get_embed_and_head
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/models/test_qwen3_5_pipeline_parallel.py
+@@ -0,0 +1,69 @@
++import unittest
++from types import SimpleNamespace
++from sglang.srt.layers.utils import PPMissingLayer
++from sglang.srt.models.qwen3_5 import Qwen3_5MoeForConditionalGeneration
++from sglang.test.ci.ci_register import register_cpu_ci
++from sglang.test.test_utils import CustomTestCase
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -1961,13 +1961,13 @@ def should_apply_lora(self, module_name: str) -> bool:
+-        if not (
+-            hasattr(self.model, "layers")
+-            and len(self.model.layers) > 0
+-            and hasattr(self.model.layers[0].mlp, "num_fused_shared_experts")
+-        ):
++        if not hasattr(self.model, "layers"):
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py` added +69/-0
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +6/-6
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #34421 - [AMD][Perf] Fuse GatedDeltaNet QKVZBA split/reshape/cat into a single Triton kernel for Qwen3.5-architecture MoE on HIP
 
@@ -3632,6 +4314,54 @@ diff -- docs/src/snippets/autoregressive/qwen35-deployment.jsx
   - docs: `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +1/-0
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/autoregressive/qwen35-deployment.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
+### PR #34859 - Qwen3.8-27B Model Support
+
+- 链接: https://github.com/sgl-project/sglang/pull/34859
+- 状态/时间: merged / 2026-08-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `8a1e6e4e4610`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 18 个文件，+836/-55，可读 patch 1179 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +35/-3 (38 lines); hunks: -15,6 +15,7; -139,9 +140,13; symbols: _disable_shared_experts_fusion, _maybe_enable_silu_fp4_quant_fusion, __init__，涉及 `_disable_shared_experts_fusion, _maybe_enable_silu_fp4_quant_fusion, __init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +35/-3 (38 lines); hunks: -15,6 +15,7; -139,9 +140,13; symbols: _disable_shared_experts_fusion, _maybe_enable_silu_fp4_quant_fusion, __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -15,6 +15,7 @@
++import os
+@@ -139,9 +140,13 @@
+-# plus the `torch.cat` of the unfused fallback. Other backends keep the
+-# original tuple so their control flow is unchanged.
+-_GDN_FUSED_QKVZBA_RATIOS = (1, 2, 4, 8) if _use_aiter else (1, 2, 4)
++# plus the `torch.cat` of the unfused fallback. On CUDA the ratio-3 dense 27B
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +35/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #35455 - [Quant] Load compressed-tensors kv_cache_scheme scales
+
+- 链接: https://github.com/sgl-project/sglang/pull/35455
+- 状态/时间: merged / 2026-08-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`；关联提交 `710267dc4c81`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 4 个文件，+157/-3，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +3/-0 (3 lines)；`python/sglang/srt/models/qwen3_5_mtp.py` modified +2/-1 (3 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +3/-0 (3 lines)
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +2/-1 (3 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +3/-0; `python/sglang/srt/models/qwen3_5_mtp.py` modified +2/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
 ### PR #33354 - [XPU] Use a fused GDN kernel from sgl-kernel for Qwen3.5
 
 - 链接: https://github.com/sgl-project/sglang/pull/33354
@@ -3696,6 +4426,46 @@ diff -- python/sglang/srt/models/qwen3_5_mtp.py
   - runtime: `python/sglang/srt/models/qwen3_5_mtp.py` modified +24/-2
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
+### PR #35669 - [CPU] Add check for fused_input_proj in TP=4
+
+- 链接: https://github.com/sgl-project/sglang/pull/35669
+- 状态/时间: merged / 2026-08-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `167c339c8e8f`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+4/-0，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +4/-0 (4 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +4/-0 (4 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +4/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #35506 - [CPU] Add graph register for fused_sigmoid_mul_cpu, fused_qk_gemma_rmsnorm
+
+- 链接: https://github.com/sgl-project/sglang/pull/35506
+- 状态/时间: merged / 2026-08-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `fd73d4b01906`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 5 个文件，+43/-15，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +8/-1 (9 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +8/-1 (9 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +8/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
 ### PR #36245 - [AMD] cookbook: add HiCache host-DRAM KV tier for Qwen3.5 MXFP4 on MI355X
 
 - 链接: https://github.com/sgl-project/sglang/pull/36245
@@ -3757,6 +4527,28 @@ diff -- python/sglang/srt/models/qwen3_5.py
   - runtime: `python/sglang/srt/models/qwen3_5.py` modified +6/-2
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
+### PR #35758 - qwen 3.8 rebase
+
+- 链接: https://github.com/sgl-project/sglang/pull/35758
+- 状态/时间: merged / 2026-08-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5_text.py`；关联提交 `5f216fc33f31`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 97 个文件，+14480/-370，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +238/-13 (251 lines)；`python/sglang/srt/models/qwen3_5_text.py` modified +48/-16 (64 lines)；`python/sglang/srt/models/qwen3_5_mtp.py` modified +17/-5 (22 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +238/-13 (251 lines)
+  - `python/sglang/srt/models/qwen3_5_text.py` modified +48/-16 (64 lines)
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +17/-5 (22 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +238/-13; `python/sglang/srt/models/qwen3_5_text.py` modified +48/-16; `python/sglang/srt/models/qwen3_5_mtp.py` modified +17/-5
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_text.py`, `python/sglang/srt/models/qwen3_5_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
 ### PR #34446 - [rotary] Fix the fused Qwen3.5 RoPE kernel discarding mrope height and width
 
 - 链接: https://github.com/sgl-project/sglang/pull/34446
@@ -3784,37 +4576,42 @@ diff -- python/sglang/srt/models/qwen3_5.py
 - 链接: https://github.com/sgl-project/sglang/pull/23474
 - 状态/时间: closed / 2026-08-31
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 2 个文件，+284/-8，可读 patch 330 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[Bugfix] Try to fix --cpu-offload-gb on hybrid linear-attn models」；模型线: Qwen3.5；类别: 缺陷修复；主要 diff: `test/registered/unit/utils/test_offloader_tied_params.py`, `python/sglang/srt/utils/offloader.py`；技术摘要: 覆盖「[Bugfix] Try to fix --cpu-offload-gb on hybrid linear-attn models」；主要实现面是 `test/registered/unit/utils/test_offloader_tied_params.py`, `python/sglang/srt/utils/offloader.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `test/registered/unit/utils/test_offloader_tied_params.py` added +199/-0 (199 lines); hunks: -0,0 +1,199; symbols: _TiedChild, __init__, forward, _TiedParent，涉及 `_TiedChild, __init__, forward`；`python/sglang/srt/utils/offloader.py` modified +85/-8 (93 lines); hunks: -1,7 +1,7; -106,16 +106,52 @@ def maybe_offload_to_cpu(self, module: torch.nn.Module) ->...; symbols: maybe_offload_to_cpu, forward，涉及 `maybe_offload_to_cpu, forward`。
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+284/-8，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/utils/test_offloader_tied_params.py` added +199/-0 (199 lines)；`python/sglang/srt/utils/offloader.py` modified +85/-8 (93 lines)。
 - 代码 diff 细节:
-  - `test/registered/unit/utils/test_offloader_tied_params.py` added +199/-0 (199 lines); hunks: -0,0 +1,199; symbols: _TiedChild, __init__, forward, _TiedParent
-  - `python/sglang/srt/utils/offloader.py` modified +85/-8 (93 lines); hunks: -1,7 +1,7; -106,16 +106,52 @@ def maybe_offload_to_cpu(self, module: torch.nn.Module) ->...; symbols: maybe_offload_to_cpu, forward
+  - `test/registered/unit/utils/test_offloader_tied_params.py` added +199/-0 (199 lines)
+  - `python/sglang/srt/utils/offloader.py` modified +85/-8 (93 lines)
 - 关键代码摘录:
 
 ```diff
-diff -- test/registered/unit/utils/test_offloader_tied_params.py
-@@ -0,0 +1,199 @@
-+"""Tests for OffloaderV1 with tied parameters and view aliases (see issue #23150).
-+Two failure modes caused the Qwen3-Next / Qwen3.5 CPU-offload regression:
-+1. **Tied parameters**: a single nn.Parameter is registered under both a parent
-+   and a child module (Qwen3GatedDeltaNet + RadixLinearAttention share
-+   ``A_log`` / ``dt_bias``). state_dict() then lists the same tensor under
-+   multiple keys, and functional_call(..., tie_weights=True) rejects it when
-diff -- python/sglang/srt/utils/offloader.py
-@@ -1,7 +1,7 @@
--from typing import Callable, Generator, List, Optional
-+from typing import Callable, Dict, Generator, List, Optional
-@@ -106,16 +106,52 @@ def maybe_offload_to_cpu(self, module: torch.nn.Module) -> torch.nn.Module:
-+        # Record tensor views that alias each parameter's *original* storage
-+        # BEFORE we rebind .data to pinned CPU memory. Some hybrid linear-attn
-+        # models (e.g. Qwen3-Next) cache such views, which would otherwise point
+No textual patch was returned by GitHub for the selected changed files.
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - tests: `test/registered/unit/utils/test_offloader_tied_params.py` added +199/-0
   - runtime: `python/sglang/srt/utils/offloader.py` modified +85/-8
-- 验证与风险: diff 自带测试面 `test/registered/unit/utils/test_offloader_tied_params.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/utils/test_offloader_tied_params.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #35805 - [CPU] Fix weight missing issue in fused_input_proj_cpu for GPTQ INT4 for Qwen 3.5
+
+- 链接: https://github.com/sgl-project/sglang/pull/35805
+- 状态/时间: merged / 2026-08-31
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `a9d5ca723a30`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+4/-2，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +4/-2 (6 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +4/-2 (6 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +4/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #37360 - docs(cookbook): enable FlashInfer GDN for Qwen3.5 B200
 
@@ -3842,6 +4639,26 @@ diff -- docs/src/snippets/autoregressive/qwen35-deployment.jsx
 - 提取文件（未人工审阅）:
   - docs: `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +9/-0
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/autoregressive/qwen35-deployment.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #35120 - [FlashInfer v0.6.18] add FlashInfer CuTe DSL NVFP4 W4A16 mode
+
+- 链接: https://github.com/sgl-project/sglang/pull/35120
+- 状态/时间: merged / 2026-09-01
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `9a85473a8959`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 12 个文件，+287/-68，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +1/-0 (1 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +1/-0 (1 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +1/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #37471 - [Bugfix] Load Qwen3.5 MTP embedding under PP
 
@@ -3879,6 +4696,43 @@ diff -- python/sglang/srt/models/qwen3_5_mtp.py
   - tests: `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py` modified +35/-0
   - runtime: `python/sglang/srt/models/qwen3_5_mtp.py` modified +17/-0
 - 验证与风险: diff 自带测试面 `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #37210 - [CI][RFC] Replace black-jupyter with ruff-format
+
+- 链接: https://github.com/sgl-project/sglang/pull/37210
+- 状态/时间: merged / 2026-09-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`, `test/registered/lora/test_lora_qwen3_5_35b_a3b_logprob_diff.py`, `test/registered/lora/test_lora_qwen3_5_4b_logprob_diff.py`；关联提交 `28262c20df6f`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1411 个文件，+7767/-8177，可读 patch 38144 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +3/-3 (6 lines); hunks: -559,9 +559,9 @@ def weight_loader(param, loaded_weight, loaded_shard_id=None):; symbols: weight_loader，涉及 `weight_loader`；`python/sglang/srt/models/qwen3_5_mtp.py` modified +0/-1 (1 lines); hunks: -83,7 +83,6 @@ def _mtp_quant_config(quant_config):; symbols: _mtp_quant_config, Qwen3_5ForCausalLMMTP, shared_experts_fusion_disable_reason，涉及 `_mtp_quant_config, Qwen3_5ForCausalLMMTP, shared_experts_fusion_disable_reason`；`test/registered/lora/test_lora_qwen3_5_35b_a3b_logprob_diff.py` modified +0/-1 (1 lines); hunks: -77,7 +77,6 @@ def get_prompt_logprobs(engine, input_ids, lora_path):; symbols: get_prompt_logprobs, TestLoRAQwen3_5_35B_A3B_LogprobDiff, test_lora_qwen3_5_35b_a3b_logprob_accuracy，涉及 `get_prompt_logprobs, TestLoRAQwen3_5_35B_A3B_LogprobDiff, test_lora_qwen3_5_35b_a3b_logprob_accuracy`；`test/registered/lora/test_lora_qwen3_5_4b_logprob_diff.py` modified +0/-1 (1 lines); hunks: -69,7 +69,6 @@ def get_prompt_logprobs(engine, input_ids, lora_path):; symbols: get_prompt_logprobs, TestLoRAQwen3_5_4BLogprobDiff, test_lora_qwen3_5_4b_logprob_accuracy，涉及 `get_prompt_logprobs, TestLoRAQwen3_5_4BLogprobDiff, test_lora_qwen3_5_4b_logprob_accuracy`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +3/-3 (6 lines); hunks: -559,9 +559,9 @@ def weight_loader(param, loaded_weight, loaded_shard_id=None):; symbols: weight_loader
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +0/-1 (1 lines); hunks: -83,7 +83,6 @@ def _mtp_quant_config(quant_config):; symbols: _mtp_quant_config, Qwen3_5ForCausalLMMTP, shared_experts_fusion_disable_reason
+  - `test/registered/lora/test_lora_qwen3_5_35b_a3b_logprob_diff.py` modified +0/-1 (1 lines); hunks: -77,7 +77,6 @@ def get_prompt_logprobs(engine, input_ids, lora_path):; symbols: get_prompt_logprobs, TestLoRAQwen3_5_35B_A3B_LogprobDiff, test_lora_qwen3_5_35b_a3b_logprob_accuracy
+  - `test/registered/lora/test_lora_qwen3_5_4b_logprob_diff.py` modified +0/-1 (1 lines); hunks: -69,7 +69,6 @@ def get_prompt_logprobs(engine, input_ids, lora_path):; symbols: get_prompt_logprobs, TestLoRAQwen3_5_4BLogprobDiff, test_lora_qwen3_5_4b_logprob_accuracy
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -559,9 +559,9 @@ def weight_loader(param, loaded_weight, loaded_shard_id=None):
+-                        assert (
+-                            sum(cpu_split_sizes) == target_size_sim
+-                        ), f"Padding the loaded weight failed due to sizes are not divisible cleanly from {cpu_split_sizes} to {target_size_sim}"
++                        assert sum(cpu_split_sizes) == target_size_sim, (
++                            f"Padding the loaded weight failed due to sizes are not divisible cleanly from {cpu_split_sizes} to {target_size_sim}"
++                        )
+diff -- python/sglang/srt/models/qwen3_5_mtp.py
+@@ -83,7 +83,6 @@ def _mtp_quant_config(quant_config):
+diff -- test/registered/lora/test_lora_qwen3_5_35b_a3b_logprob_diff.py
+@@ -77,7 +77,6 @@ def get_prompt_logprobs(engine, input_ids, lora_path):
+diff -- test/registered/lora/test_lora_qwen3_5_4b_logprob_diff.py
+@@ -69,7 +69,6 @@ def get_prompt_logprobs(engine, input_ids, lora_path):
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +3/-3; `python/sglang/srt/models/qwen3_5_mtp.py` modified +0/-1
+  - tests: `test/registered/lora/test_lora_qwen3_5_35b_a3b_logprob_diff.py` modified +0/-1; `test/registered/lora/test_lora_qwen3_5_4b_logprob_diff.py` modified +0/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/lora/test_lora_qwen3_5_35b_a3b_logprob_diff.py`, `test/registered/lora/test_lora_qwen3_5_4b_logprob_diff.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #36267 - [Performance] Optimize Qwen3.5 GDN prefill projection layouts
 
@@ -3941,6 +4795,26 @@ diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
 - 提取文件（未人工审阅）:
   - docs: `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +13/-2; `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +3/-1
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #37500 - support qwen 3.8 flash next
+
+- 链接: https://github.com/sgl-project/sglang/pull/37500
+- 状态/时间: merged / 2026-09-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `52fecfdf0908`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 91 个文件，+16407/-68，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +94/-29 (123 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +94/-29 (123 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +94/-29
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #33922 - Fix Qwen3.5 GDN multi-item scoring
 
@@ -4020,6 +4894,32 @@ diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
   - docs: `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +6/-6; `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +3/-3
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
+### PR #39047 - [NPU] Remove temperature/top_p from Qwen3.5-397B-A17B perf test
+
+- 链接: https://github.com/sgl-project/sglang/pull/39047
+- 状态/时间: merged / 2026-09-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py`；关联提交 `d5f1c593c160`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+3/-2，可读 patch 12 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py` modified +3/-2 (5 lines); hunks: -125,8 +125,9 @@ class TestNPUQwen3_5_397B_A17B_3K5_1K5_50ms(TestNpuPerforman...; symbols: TestNPUQwen3_5_397B_A17B_3K5_1K5_50ms, test_npu_qwen3_5_397b_a17b_3k5_1k5，涉及 `TestNPUQwen3_5_397B_A17B_3K5_1K5_50ms, test_npu_qwen3_5_397b_a17b_3k5_1k5`。
+- 代码 diff 细节:
+  - `test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py` modified +3/-2 (5 lines); hunks: -125,8 +125,9 @@ class TestNPUQwen3_5_397B_A17B_3K5_1K5_50ms(TestNpuPerforman...; symbols: TestNPUQwen3_5_397B_A17B_3K5_1K5_50ms, test_npu_qwen3_5_397b_a17b_3k5_1k5
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py
+@@ -125,8 +125,9 @@ class TestNPUQwen3_5_397B_A17B_3K5_1K5_50ms(TestNpuPerformanceTestCaseBase):
+-    temperature = 0.6
+-    top_p = 0.95
++    # Disabled to work around DTS2026091033366; re-enable after the fix.
++    # temperature = 0.6
++    # top_p = 0.95
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py` modified +3/-2
+- 验证与风险: diff 自带测试面 `test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
 ### PR #39358 - [AMD] Align Qwen3.5 MI355X cookbook with AttnFP8-V2 and HiCache direct / page_first_direct
 
 - 链接: https://github.com/sgl-project/sglang/pull/39358
@@ -4055,32 +4955,6 @@ diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
 - 提取文件（未人工审阅）:
   - docs: `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +4/-4; `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +3/-3
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
-
-### PR #39047 - [NPU] Remove temperature/top_p from Qwen3.5-397B-A17B perf test
-
-- 链接: https://github.com/sgl-project/sglang/pull/39047
-- 状态/时间: merged / 2026-09-14
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py`；关联提交 `d5f1c593c160`
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+3/-2，可读 patch 12 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py` modified +3/-2 (5 lines); hunks: -125,8 +125,9 @@ class TestNPUQwen3_5_397B_A17B_3K5_1K5_50ms(TestNpuPerforman...; symbols: TestNPUQwen3_5_397B_A17B_3K5_1K5_50ms, test_npu_qwen3_5_397b_a17b_3k5_1k5，涉及 `TestNPUQwen3_5_397B_A17B_3K5_1K5_50ms, test_npu_qwen3_5_397b_a17b_3k5_1k5`。
-- 代码 diff 细节:
-  - `test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py` modified +3/-2 (5 lines); hunks: -125,8 +125,9 @@ class TestNPUQwen3_5_397B_A17B_3K5_1K5_50ms(TestNpuPerforman...; symbols: TestNPUQwen3_5_397B_A17B_3K5_1K5_50ms, test_npu_qwen3_5_397b_a17b_3k5_1k5
-- 关键代码摘录:
-
-```diff
-diff -- test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py
-@@ -125,8 +125,9 @@ class TestNPUQwen3_5_397B_A17B_3K5_1K5_50ms(TestNpuPerformanceTestCaseBase):
--    temperature = 0.6
--    top_p = 0.95
-+    # Disabled to work around DTS2026091033366; re-enable after the fix.
-+    # temperature = 0.6
-+    # top_p = 0.95
-```
-
-- 提取文件（未人工审阅）:
-  - tests: `test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py` modified +3/-2
-- 验证与风险: diff 自带测试面 `test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #39572 - [AMD] Align Qwen3.5 MI355X HiCache cookbook with kernel / page_first
 
@@ -4138,6 +5012,45 @@ diff -- python/sglang/srt/models/qwen3_5_mtp.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/qwen3_5_mtp.py` modified +13/-8
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen4_exp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #40068 - Read process groups through the runtime context
+
+- 链接: https://github.com/sgl-project/sglang/pull/40068
+- 状态/时间: merged / 2026-09-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5_text.py`；关联提交 `afe71f4b9e9c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 165 个文件，+569/-608，可读 patch 4904 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5_mtp.py` modified +2/-3 (5 lines); hunks: -23,7 +23,6; -112,7 +111,7 @@ def __init__(; symbols: __init__，涉及 `__init__`；`python/sglang/srt/models/qwen3_5.py` modified +1/-2 (3 lines); hunks: -39,7 +39,6; -1628,7 +1627,7 @@ def __init__(; symbols: __init__，涉及 `__init__`；`python/sglang/srt/models/qwen3_5_text.py` modified +1/-2 (3 lines); hunks: -19,7 +19,6; -60,7 +59,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +2/-3 (5 lines); hunks: -23,7 +23,6; -112,7 +111,7 @@ def __init__(; symbols: __init__
+  - `python/sglang/srt/models/qwen3_5.py` modified +1/-2 (3 lines); hunks: -39,7 +39,6; -1628,7 +1627,7 @@ def __init__(; symbols: __init__
+  - `python/sglang/srt/models/qwen3_5_text.py` modified +1/-2 (3 lines); hunks: -19,7 +19,6; -60,7 +59,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5_mtp.py
+@@ -23,7 +23,6 @@
+-from sglang.srt.distributed import get_pp_group
+@@ -112,7 +111,7 @@ def __init__(
+-        self.pp_group = get_pp_group()
++        self.pp_group = get_parallel().pp_group
+@@ -130,7 +129,7 @@ def __init__(
+-        if get_pp_group().is_last_rank:
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -39,7 +39,6 @@
+-from sglang.srt.distributed import get_pp_group
+@@ -1628,7 +1627,7 @@ def __init__(
+-        self.pp_group = get_pp_group()
++        self.pp_group = get_parallel().pp_group
+diff -- python/sglang/srt/models/qwen3_5_text.py
+@@ -19,7 +19,6 @@
+-from sglang.srt.distributed import get_pp_group
+@@ -60,7 +59,7 @@ def __init__(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5_mtp.py` modified +2/-3; `python/sglang/srt/models/qwen3_5.py` modified +1/-2; `python/sglang/srt/models/qwen3_5_text.py` modified +1/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_text.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #39986 - [AMD] Use Triton softmax routing for Qwen3.5 on gfx950
 
@@ -4270,32 +5183,165 @@ diff -- python/sglang/srt/models/qwen3_5.py
   - runtime: `python/sglang/srt/models/qwen3_5.py` modified +11/-2
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/attention/linear/kernels/gdn_triton.py`, `python/sglang/srt/models/qwen2_moe.py`, `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
-### PR #41198 - [Refactor] Move Step-3.5, GLM5-Next, Dots3, MiniMax-M3 and Qwen3.5 onto ffn_exit
+### PR #28417 - [NPU] Enable piecewise CUDA graph support on NPU
 
-- 链接: https://github.com/sgl-project/sglang/pull/41198
-- 状态/时间: merged / 2026-09-25
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `b7f6d04a9af1`
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+50/-219，可读 patch 402 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 链接: https://github.com/sgl-project/sglang/pull/28417
+- 状态/时间: merged / 2026-09-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `2d2576775981`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 12 个文件，+416/-37，可读 patch 655 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +6/-93 (99 lines); hunks: -46,7 +46,6; -108,7 +107,6; symbols: _select_fused_ar_input_for_linear, _finish_mlp_output, forward, Qwen3_5AttentionDecoderLayer，涉及 `_select_fused_ar_input_for_linear, _finish_mlp_output, forward`。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +9/-3 (12 lines); hunks: -16,6 +16,7; -1781,9 +1782,14 @@ def forward(; symbols: forward，涉及 `forward`。
 - 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3_5.py` modified +6/-93 (99 lines); hunks: -46,7 +46,6; -108,7 +107,6; symbols: _select_fused_ar_input_for_linear, _finish_mlp_output, forward, Qwen3_5AttentionDecoderLayer
+  - `python/sglang/srt/models/qwen3_5.py` modified +9/-3 (12 lines); hunks: -16,6 +16,7; -1781,9 +1782,14 @@ def forward(; symbols: forward
 - 关键代码摘录:
 
 ```diff
 diff -- python/sglang/srt/models/qwen3_5.py
-@@ -46,7 +46,6 @@
--    UnreducedOutput,
-@@ -108,7 +107,6 @@
--    get_forward,
-@@ -307,19 +305,6 @@ def _select_fused_ar_input_for_linear(hidden_states, linear: nn.Module):
--def _finish_mlp_output(hidden_states, *, expect_deferred: bool):
--    from sglang.srt.layers.moe.cutedsl_ar_fusion import MoeFinalizeHandoff
+@@ -16,6 +16,7 @@
++from contextlib import nullcontext
+@@ -1781,9 +1782,14 @@ def forward(
+-            with get_global_expert_distribution_recorder().with_current_layer(
+-                layer_idx
+-            ):
++            ctx = (
 ```
 
 - 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +6/-93
-- 验证与风险: diff 自带测试面 `test/registered/unit/models/test_step3p5_dense_reduce_scatter.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +9/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #40895 - Revert " [NPU] Enable piecewise CUDA graph support on NPU"
+
+- 链接: https://github.com/sgl-project/sglang/pull/40895
+- 状态/时间: merged / 2026-09-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `5c154c214df5`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 12 个文件，+37/-416，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +3/-9 (12 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +3/-9 (12 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +3/-9
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #40754 - [AMD] Critical fix enabling Qwen3.8 FP8: restore dropped fused shared-expert weights
+
+- 链接: https://github.com/sgl-project/sglang/pull/40754
+- 状态/时间: merged / 2026-09-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `e2f4fedf04fe`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+101/-3，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +101/-3 (104 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +101/-3 (104 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +101/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #39816 - Refactor the Cute-DSL AR fusion to support DeepseekV2 archs (GLM-5.3, etc.)
+
+- 链接: https://github.com/sgl-project/sglang/pull/39816
+- 状态/时间: merged / 2026-09-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `3177d10ca6f7`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 20 个文件，+1327/-855，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +28/-90 (118 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +28/-90 (118 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +28/-90
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41079 - [Fix] Complete the deferred FFN all-reduce before a pipeline-parallel send
+
+- 链接: https://github.com/sgl-project/sglang/pull/41079
+- 状态/时间: merged / 2026-09-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `928e683f948a`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 23 个文件，+285/-30，可读 patch 631 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +6/-1 (7 lines); hunks: -43,7 +43,11; -1940,6 +1944,7 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +6/-1 (7 lines); hunks: -43,7 +43,11; -1940,6 +1944,7 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -43,7 +43,11 @@
+-from sglang.srt.layers.communicator import LayerCommunicator, LayerScatterModes
++from sglang.srt.layers.communicator import (
++    LayerCommunicator,
++    LayerScatterModes,
++    complete_deferred_allreduce,
++)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +6/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41080 - [Fix] Complete the deferred FFN all-reduce before deepstack addition and aux hidden-state capture
+
+- 链接: https://github.com/sgl-project/sglang/pull/41080
+- 状态/时间: merged / 2026-09-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `07a3735e9494`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 11 个文件，+298/-0，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +1/-0 (1 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +1/-0 (1 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +1/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41081 - [Refactor] Pass each layer stack's output through a communicator exit
+
+- 链接: https://github.com/sgl-project/sglang/pull/41081
+- 状态/时间: merged / 2026-09-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `5df1667077ab`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 33 个文件，+470/-210，可读 patch 1021 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +5/-1 (6 lines); hunks: -1943,9 +1943,13 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +5/-1 (6 lines); hunks: -1943,9 +1943,13 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -1943,9 +1943,13 @@ def forward(
++        last_layer = self.layers[self.end_layer - 1]
++        hidden_states, residual = last_layer.layer_communicator.finish_layer_stack(
++            hidden_states, residual, forward_batch
++        )
+-            hidden_states = complete_deferred_allreduce(hidden_states)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +5/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #39064 - [ROCm][Bugfix] Keep quantization for mixed Quark Qwen3.5 MTP checkpoints
 
@@ -4334,6 +5380,376 @@ diff -- python/sglang/srt/models/qwen3_5_mtp.py
   - runtime: `python/sglang/srt/models/qwen3_5_mtp.py` modified +23/-9
 - 验证与风险: diff 自带测试面 `test/registered/unit/models/test_qwen3_5_mtp_quant_config.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
+### PR #41198 - [Refactor] Move Step-3.5, GLM5-Next, Dots3, MiniMax-M3 and Qwen3.5 onto ffn_exit
+
+- 链接: https://github.com/sgl-project/sglang/pull/41198
+- 状态/时间: merged / 2026-09-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `b7f6d04a9af1`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+50/-219，可读 patch 402 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +6/-93 (99 lines); hunks: -46,7 +46,6; -108,7 +107,6; symbols: _select_fused_ar_input_for_linear, _finish_mlp_output, forward, Qwen3_5AttentionDecoderLayer，涉及 `_select_fused_ar_input_for_linear, _finish_mlp_output, forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +6/-93 (99 lines); hunks: -46,7 +46,6; -108,7 +107,6; symbols: _select_fused_ar_input_for_linear, _finish_mlp_output, forward, Qwen3_5AttentionDecoderLayer
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -46,7 +46,6 @@
+-    UnreducedOutput,
+@@ -108,7 +107,6 @@
+-    get_forward,
+@@ -307,19 +305,6 @@ def _select_fused_ar_input_for_linear(hidden_states, linear: nn.Module):
+-def _finish_mlp_output(hidden_states, *, expect_deferred: bool):
+-    from sglang.srt.layers.moe.cutedsl_ar_fusion import MoeFinalizeHandoff
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +6/-93
+- 验证与风险: diff 自带测试面 `test/registered/unit/models/test_step3p5_dense_reduce_scatter.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #41196 - [Refactor] Carry a deferred FFN all-reduce as UnreducedOutput and complete it in the next layer without the fused kernel
+
+- 链接: https://github.com/sgl-project/sglang/pull/41196
+- 状态/时间: merged / 2026-09-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `9d7f44bdbb1e`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 27 个文件，+426/-165，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +4/-4 (8 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +4/-4 (8 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +4/-4
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41199 - [Refactor] Take a layer's last-layer fact from its scatter-mode plan
+
+- 链接: https://github.com/sgl-project/sglang/pull/41199
+- 状态/时间: merged / 2026-09-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `26a3214cdae3`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 28 个文件，+46/-57，可读 patch 419 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +0/-2 (2 lines); hunks: -1129,7 +1129,6 @@ def __init__(; -1333,7 +1332,6 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +0/-2 (2 lines); hunks: -1129,7 +1129,6 @@ def __init__(; -1333,7 +1332,6 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -1129,7 +1129,6 @@ def __init__(
+-            is_last_layer=(layer_id == config.num_hidden_layers - 1),
+@@ -1333,7 +1332,6 @@ def __init__(
+-            is_last_layer=(layer_id == config.num_hidden_layers - 1),
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +0/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41431 - [Refactor] Move CuTe DSL-fused layers onto the declared boundaries and FFN-exit kernel entries
+
+- 链接: https://github.com/sgl-project/sglang/pull/41431
+- 状态/时间: merged / 2026-09-27
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `f0ecf15c84d2`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 8 个文件，+375/-125，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +6/-1 (7 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +6/-1 (7 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +6/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41442 - [Refactor] Give a layer its CuTe DSL kernels at construction instead of a subclass
+
+- 链接: https://github.com/sgl-project/sglang/pull/41442
+- 状态/时间: merged / 2026-09-27
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `06d012eacad7`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 5 个文件，+207/-160，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +9/-8 (17 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +9/-8 (17 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +9/-8
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41443 - [Refactor] Replace LayerScatterModes with LayerFacts and remove ScatterMode
+
+- 链接: https://github.com/sgl-project/sglang/pull/41443
+- 状态/时间: merged / 2026-09-27
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `81f27fb3a71d`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 49 个文件，+294/-471，可读 patch 2258 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +5/-5 (10 lines); hunks: -45,7 +45,7; -1104,7 +1104,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +5/-5 (10 lines); hunks: -45,7 +45,7; -1104,7 +1104,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -45,7 +45,7 @@
+-    LayerScatterModes,
++    LayerFacts,
+@@ -1104,7 +1104,7 @@ def __init__(
+-        self.layer_scatter_modes = LayerScatterModes.init_new(
++        self.layer_facts = LayerFacts.init_new(
+@@ -1124,7 +1124,7 @@ def __init__(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +5/-5
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41547 - [Refactor] Group communicator fusion and CP adapters
+
+- 链接: https://github.com/sgl-project/sglang/pull/41547
+- 状态/时间: merged / 2026-09-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `0a8ca8556569`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 12 个文件，+36/-24，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +5/-3 (8 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +5/-3 (8 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +5/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41548 - [Refactor] Centralize decoder output access
+
+- 链接: https://github.com/sgl-project/sglang/pull/41548
+- 状态/时间: merged / 2026-09-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `6f72cc3b642c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 52 个文件，+750/-298，可读 patch 2013 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +7/-6 (13 lines); hunks: -46,7 +46,6; -1821,8 +1820,9 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +7/-6 (13 lines); hunks: -46,7 +46,6; -1821,8 +1820,9 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -46,7 +46,6 @@
+-    reduce_output,
+@@ -1821,8 +1820,9 @@ def forward(
+-            hidden_states = pp_proxy_tensors["hidden_states"]
+-            residual = pp_proxy_tensors["residual"]
++            hidden_states, residual = self.layers[
++                self.start_layer
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +7/-6
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41549 - [Refactor] Carry residual state across stage boundaries
+
+- 链接: https://github.com/sgl-project/sglang/pull/41549
+- 状态/时间: merged / 2026-09-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `42f58b4da700`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 73 个文件，+1599/-239，可读 patch 3840 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +5/-4 (9 lines); hunks: -30,8 +30,6; -47,6 +45,9; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +5/-4 (9 lines); hunks: -30,8 +30,6; -47,6 +45,9; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -30,8 +30,6 @@
+-# Configs
+@@ -47,6 +45,9 @@
++# Configs
++from sglang.srt.layers.communicator.residual import batch as residual_batch
+@@ -1817,12 +1818,12 @@ def forward(
+-            residual = None
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +5/-4
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41550 - [Refactor] Capture auxiliary states at residual reads
+
+- 链接: https://github.com/sgl-project/sglang/pull/41550
+- 状态/时间: merged / 2026-09-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `cb1fa3c3995a`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 29 个文件，+725/-216，可读 patch 1686 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +8/-3 (11 lines); hunks: -23,7 +23,6; -41,6 +40,12; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +8/-3 (11 lines); hunks: -23,7 +23,6; -41,6 +40,12; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -23,7 +23,6 @@
+-# Layers - Attention
+@@ -41,6 +40,12 @@
++# Layers - Attention
++from sglang.srt.layers.aux_hidden_states import (
++    AuxHiddenStateAccumulator,
++    AuxHiddenStateList,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +8/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41551 - [Refactor] Select reduction fusion at the consumer
+
+- 链接: https://github.com/sgl-project/sglang/pull/41551
+- 状态/时间: merged / 2026-09-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `acffb0d20d4e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 44 个文件，+639/-396，可读 patch 2029 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +1/-2 (3 lines); hunks: -1746,8 +1746,6 @@ def get_layer(idx: int, prefix: str):; -1870,6 +1868,7 @@ def forward(; symbols: get_layer, forward，涉及 `get_layer, forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +1/-2 (3 lines); hunks: -1746,8 +1746,6 @@ def get_layer(idx: int, prefix: str):; -1870,6 +1868,7 @@ def forward(; symbols: get_layer, forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -1746,8 +1746,6 @@ def get_layer(idx: int, prefix: str):
+-                # The final GemmaRMSNorm closes out the last layer's handoff.
+-                final_norm_consumes_handoff=True,
+@@ -1870,6 +1868,7 @@ def forward(
++            preserve_declared=not self.pp_group.is_last_rank,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +1/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41553 - [Refactor] Migrate specialized decoder and overlap boundaries
+
+- 链接: https://github.com/sgl-project/sglang/pull/41553
+- 状态/时间: merged / 2026-09-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `9b89b9623025`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 61 个文件，+1727/-2035，可读 patch 6935 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +89/-116 (205 lines); hunks: -40,18 +40,17; -271,7 +270,7 @@ def _enable_qwen35_fused_ar_quant() -> bool:; symbols: _enable_qwen35_fused_ar_quant, __init__, forward，涉及 `_enable_qwen35_fused_ar_quant, __init__, forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +89/-116 (205 lines); hunks: -40,18 +40,17; -271,7 +270,7 @@ def _enable_qwen35_fused_ar_quant() -> bool:; symbols: _enable_qwen35_fused_ar_quant, __init__, forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -40,18 +40,17 @@
+-# Layers - Attention
+-    LayerCommunicator,
+-    LayerFacts,
++    declare_attn,
++    declare_ffn,
++    make_stages,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +89/-116
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41554 - [Refactor] Retire the layer facade and simplify boundary internals
+
+- 链接: https://github.com/sgl-project/sglang/pull/41554
+- 状态/时间: merged / 2026-09-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `701213c867a9`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 101 个文件，+3076/-6027，可读 patch 13073 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +18/-41 (59 lines); hunks: -29,6 +29,8; -52,12 +54,13; symbols: fused_sigmoid_mul, _enable_qwen35_fused_ar_quant, _linear_accepts_fp8_tuple, __init__，涉及 `fused_sigmoid_mul, _enable_qwen35_fused_ar_quant, _linear_accepts_fp8_tuple`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +18/-41 (59 lines); hunks: -29,6 +29,8; -52,12 +54,13; symbols: fused_sigmoid_mul, _enable_qwen35_fused_ar_quant, _linear_accepts_fp8_tuple, __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -29,6 +29,8 @@
++# Configs
+@@ -52,12 +54,13 @@
++# Layers - Others
++from sglang.srt.layers.communicator.residual.add_norm import Fp8Input, NormQuantRead
+-# Layers - Others
+@@ -259,32 +262,6 @@ def fused_sigmoid_mul(x, gate, inplace=True):
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +18/-41
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41555 - [Refactor] Rename the module to layer_boundary
+
+- 链接: https://github.com/sgl-project/sglang/pull/41555
+- 状态/时间: merged / 2026-09-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `de9f850b36db`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 124 个文件，+810/-803，可读 patch 4630 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +20/-20 (40 lines); hunks: -46,21 +46,21; -224,7 +224,7 @@ def _use_mnnvl_cutedsl_fusion(config: Qwen3_5TextConfig, is_...; symbols: _use_mnnvl_cutedsl_fusion, _layer_fusions, __init__, forward，涉及 `_use_mnnvl_cutedsl_fusion, _layer_fusions, __init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +20/-20 (40 lines); hunks: -46,21 +46,21; -224,7 +224,7 @@ def _use_mnnvl_cutedsl_fusion(config: Qwen3_5TextConfig, is_...; symbols: _use_mnnvl_cutedsl_fusion, _layer_fusions, __init__, forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -46,21 +46,21 @@
+-from sglang.srt.layers.communicator import (
++from sglang.srt.layers.dp_attention import (
++    is_dp_attention_enabled,
++)
++from sglang.srt.layers.flashinfer_comm_fusion import uses_cutedsl_ar_fusion
++from sglang.srt.layers.layer_boundary import (
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +20/-20
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41154 - fix(spec): enable Qwen3.5 EAGLE3 capture and streaming overlap
+
+- 链接: https://github.com/sgl-project/sglang/pull/41154
+- 状态/时间: merged / 2026-09-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `f050ab194ab5`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+90/-19，可读 patch 233 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +5/-0 (5 lines); hunks: -1770,6 +1770,11 @@ def set_dflash_layers_to_capture(self, layers_to_capture:...; symbols: set_dflash_layers_to_capture, set_eagle3_layers_to_capture, start_layer，涉及 `set_dflash_layers_to_capture, set_eagle3_layers_to_capture, start_layer`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +5/-0 (5 lines); hunks: -1770,6 +1770,11 @@ def set_dflash_layers_to_capture(self, layers_to_capture:...; symbols: set_dflash_layers_to_capture, set_eagle3_layers_to_capture, start_layer
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -1770,6 +1770,11 @@ def set_dflash_layers_to_capture(self, layers_to_capture: list[int]):
++    def set_eagle3_layers_to_capture(self, layers_to_capture: list[int]):
++        self.layers_to_capture = layers_to_capture
++        for layer_id in self.layers_to_capture:
++            setattr(self.layers[layer_id], "_is_layer_to_capture", True)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +5/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/model_executor/cuda_graph_buffer_registry.py`, `python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py`, `python/sglang/srt/model_executor/runner_utils/buffers.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
 ### PR #41849 - [Docs] Add MI355X FP8 agentic recipe to the Qwen3.5 cookbook
 
 - 链接: https://github.com/sgl-project/sglang/pull/41849
@@ -4370,30 +5786,59 @@ diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
   - docs: `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +26/-4; `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +4/-3
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
-### PR #41154 - fix(spec): enable Qwen3.5 EAGLE3 capture and streaming overlap
+### PR #41750 - [Refactor] Rename layer boundary protocols, contracts and helpers
 
-- 链接: https://github.com/sgl-project/sglang/pull/41154
+- 链接: https://github.com/sgl-project/sglang/pull/41750
 - 状态/时间: merged / 2026-09-30
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `f050ab194ab5`
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+90/-19，可读 patch 233 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `01b5f572b7b6`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 109 个文件，+2240/-2243，可读 patch 11748 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +5/-0 (5 lines); hunks: -1770,6 +1770,11 @@ def set_dflash_layers_to_capture(self, layers_to_capture:...; symbols: set_dflash_layers_to_capture, set_eagle3_layers_to_capture, start_layer，涉及 `set_dflash_layers_to_capture, set_eagle3_layers_to_capture, start_layer`。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +14/-11 (25 lines); hunks: -60,7 +60,10; -1097,7 +1100,7 @@ def __init__(; symbols: __init__, forward，涉及 `__init__, forward`。
 - 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3_5.py` modified +5/-0 (5 lines); hunks: -1770,6 +1770,11 @@ def set_dflash_layers_to_capture(self, layers_to_capture:...; symbols: set_dflash_layers_to_capture, set_eagle3_layers_to_capture, start_layer
+  - `python/sglang/srt/models/qwen3_5.py` modified +14/-11 (25 lines); hunks: -60,7 +60,10; -1097,7 +1100,7 @@ def __init__(; symbols: __init__, forward
 - 关键代码摘录:
 
 ```diff
 diff -- python/sglang/srt/models/qwen3_5.py
-@@ -1770,6 +1770,11 @@ def set_dflash_layers_to_capture(self, layers_to_capture: list[int]):
-+    def set_eagle3_layers_to_capture(self, layers_to_capture: list[int]):
-+        self.layers_to_capture = layers_to_capture
-+        for layer_id in self.layers_to_capture:
-+            setattr(self.layers[layer_id], "_is_layer_to_capture", True)
+@@ -60,7 +60,10 @@
+-from sglang.srt.layers.layer_boundary.residual.add_norm import Fp8Input, NormQuantRead
++from sglang.srt.layers.layer_boundary.residual.add_norm import (
++    Fp8Input,
++    NormQuantReadout,
++)
+@@ -1097,7 +1100,7 @@ def __init__(
 ```
 
 - 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +5/-0
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/model_executor/cuda_graph_buffer_registry.py`, `python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py`, `python/sglang/srt/model_executor/runner_utils/buffers.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +14/-11
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41816 - [Refactor] Add make_pp_layers so models stop handing their PP position down
+
+- 链接: https://github.com/sgl-project/sglang/pull/41816
+- 状态/时间: merged / 2026-09-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `e7f6a9931363`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 50 个文件，+183/-192，可读 patch 1334 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +2/-4 (6 lines); hunks: -134,7 +134,7; -1691,11 +1691,9 @@ def get_layer(idx: int, prefix: str):; symbols: get_layer，涉及 `get_layer`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +2/-4 (6 lines); hunks: -134,7 +134,7; -1691,11 +1691,9 @@ def get_layer(idx: int, prefix: str):; symbols: get_layer
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -134,7 +134,7 @@
+-    make_layers,
++    make_pp_layers,
+@@ -1691,11 +1691,9 @@ def get_layer(idx: int, prefix: str):
+-        self.layers, self._start_layer, self._end_layer = make_layers(
++        self.layers, self._start_layer, self._end_layer = make_pp_layers(
+-            pp_rank=self.pp_group.rank_in_group,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +2/-4
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #42002 - [Spec] Fix Qwen3.5 text model EAGLE3/DFLASH aux-layer capture
 
@@ -4421,6 +5866,1462 @@ diff -- python/sglang/srt/models/qwen3_5_text.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/qwen3_5_text.py` modified +11/-10
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5_text.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #42183 - [Feature] Serve pplx-decider decision checkpoints on /v1/systemone
+
+- 链接: https://github.com/sgl-project/sglang/pull/42183
+- 状态/时间: merged / 2026-10-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `482b062d282b`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 14 个文件，+740/-46，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +30/-0 (30 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +30/-0 (30 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +30/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #42301 - [Refactor] Let stage boundaries complete every stage-output sum
+
+- 链接: https://github.com/sgl-project/sglang/pull/42301
+- 状态/时间: merged / 2026-10-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `b157d548bb3a`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 63 个文件，+617/-524，可读 patch 2868 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +10/-0 (10 lines); hunks: -1041,6 +1041,9 @@ def forward(; -1073,6 +1076,7 @@ def __init__(; symbols: forward, Qwen3_5LinearDecoderLayer, __init__，涉及 `forward, Qwen3_5LinearDecoderLayer, __init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +10/-0 (10 lines); hunks: -1041,6 +1041,9 @@ def forward(; -1073,6 +1076,7 @@ def __init__(; symbols: forward, Qwen3_5LinearDecoderLayer, __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -1041,6 +1041,9 @@ def forward(
++    # True in a subclass built without stage boundaries.
++    _ffn_sums_itself = False
+@@ -1073,6 +1076,7 @@ def __init__(
++                reduce_results=self._ffn_sums_itself,
+@@ -1084,6 +1088,7 @@ def __init__(
++                reduce_results=self._ffn_sums_itself,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +10/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #42478 - [Refactor] Build the Qwen4 experimental decoders from stage boundaries
+
+- 链接: https://github.com/sgl-project/sglang/pull/42478
+- 状态/时间: merged / 2026-10-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `f07c1a398efd`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 10 个文件，+857/-307，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +64/-58 (122 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +64/-58 (122 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +64/-58
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #42481 - [Refactor] Build layer stacks in order with append_stages
+
+- 链接: https://github.com/sgl-project/sglang/pull/42481
+- 状态/时间: merged / 2026-10-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `1f299e9f2f34`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 96 个文件，+1848/-1293，可读 patch 5539 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +3/-20 (23 lines); hunks: -54,9 +54,9; -447,7 +447,6 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +3/-20 (23 lines); hunks: -54,9 +54,9; -447,7 +447,6 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -54,9 +54,9 @@
++    append_stages,
+-    make_stages,
+@@ -447,7 +447,6 @@ def __init__(
+-            device=torch.get_device_module().current_device(),
+@@ -1078,7 +1077,6 @@ def __init__(
+-            is_previous_layer_sparse = True
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +3/-20
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #42587 - [Refactor] Select parallel groups for remaining model projections
+
+- 链接: https://github.com/sgl-project/sglang/pull/42587
+- 状态/时间: merged / 2026-10-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `267e34516cae`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 35 个文件，+2598/-275，可读 patch 3931 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +20/-24 (44 lines); hunks: -72,9 +72,12; -341,8 +344,7 @@ def __init__(; symbols: __init__, create_qkvz_proj, create_ba_proj，涉及 `__init__, create_qkvz_proj, create_ba_proj`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +20/-24 (44 lines); hunks: -72,9 +72,12; -341,8 +344,7 @@ def __init__(; symbols: __init__, create_qkvz_proj, create_ba_proj
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -72,9 +72,12 @@
++    LinearParallelGroup,
++    ReplicatedParallelGroup,
++    resolve_linear_parallel_group,
+@@ -341,8 +344,7 @@ def __init__(
+-            tp_rank=self.attn_tp_rank,
+-            tp_size=self.attn_tp_size,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +20/-24
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #42588 - [Refactor] Retain process groups in parallel linear layers
+
+- 链接: https://github.com/sgl-project/sglang/pull/42588
+- 状态/时间: merged / 2026-10-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `64c7f65eaccc`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 55 个文件，+1244/-738，可读 patch 3897 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +8/-2 (10 lines); hunks: -421,8 +421,14 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +8/-2 (10 lines); hunks: -421,8 +421,14 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -421,8 +421,14 @@ def __init__(
+-        set_weight_attrs(self.A_log, {"weight_loader": sharded_weight_loader(0)})
+-        set_weight_attrs(self.dt_bias, {"weight_loader": sharded_weight_loader(0)})
++        set_weight_attrs(
++            self.A_log,
++            {"weight_loader": sharded_weight_loader(0, parallel_group="attn_tp")},
++        )
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +8/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #42645 - [Feature] Serve pplx-decider-v1.1 and update the pplx-decider cookbooks
+
+- 链接: https://github.com/sgl-project/sglang/pull/42645
+- 状态/时间: merged / 2026-10-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `5cb7fb886cdf`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 15 个文件，+1498/-137，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +7/-1 (8 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +7/-1 (8 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +7/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41134 - [AMD] Small-M W8A8 FP8 projection GEMM for Qwen3.5 AttnFP8 on gfx950
+
+- 链接: https://github.com/sgl-project/sglang/pull/41134
+- 状态/时间: merged / 2026-10-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `33883a5fa3c3`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 9 个文件，+607/-12，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +40/-1 (41 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +40/-1 (41 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +40/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #39723 - [Qwen3.8 CP 3/4] Collocated prefill CP integration
+
+- 链接: https://github.com/sgl-project/sglang/pull/39723
+- 状态/时间: merged / 2026-10-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `3d8d44a4a9f5`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 9 个文件，+123/-12，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +11/-8 (19 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +11/-8 (19 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +11/-8
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #43083 - [Docs] Cookbook: AgentX launches for Qwen3.5 / Qwen3.8-Flash-Next; refresh GLM-5.2, DeepSeek-V4, DeepSeek-V4.1
+
+- 链接: https://github.com/sgl-project/sglang/pull/43083
+- 状态/时间: merged / 2026-10-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/agentx/Qwen/qwen3.5.jsx`；关联提交 `1fc6b8962c02`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 9 个文件，+14703/-1042，可读 patch 5223 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` added +12051/-0 (12051 lines)；`docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +15/-38 (53 lines); hunks: -232,6 +232,21 @@ This section provides deployment configurations optimized f...; -1023,44 +1038,6 @@ Max ITL (ms): 1220.68。
+- 代码 diff 细节:
+  - `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` added +12051/-0 (12051 lines)
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +15/-38 (53 lines); hunks: -232,6 +232,21 @@ This section provides deployment configurations optimized f...; -1023,44 +1038,6 @@ Max ITL (ms): 1220.68
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
+@@ -232,6 +232,21 @@ This section provides deployment configurations optimized for different hardware
++<a id="agentic-long-context-deployment" />
++### 3.3 Agentic Long-Context Deployment
++Agentic workloads, such as coding agents and other multi-turn, tool-using assistants, send long prompts whose prefixes grow and repeat from turn to turn. Serving them well depends
++- **Router.** Each configuration was submitted behind one front door: Dynamo (`dynamo.frontend` with `dynamo.sglang` workers) or SGLang (`sglang.launch_server`, behind `sglang_rou
++- **KV offload.** Choose among these KV cache offloading mechanisms: none (GPU KV only), HiCache (host DRAM), or a Mooncake store attached through the external linker. The Mooncak
++- **Container image.** Run the commands inside the image listed for each configuration. Several are SGLang nightly images, so flag names follow that image.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` added +12051/-0; `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +15/-38
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/agentx/Qwen/qwen3.5.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #42721 - [Model] Support Clef and Clef-Flash decision models on /v1/systemone
+
+- 链接: https://github.com/sgl-project/sglang/pull/42721
+- 状态/时间: merged / 2026-10-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `bd2d73daa5af`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 20 个文件，+1763/-2，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +30/-1 (31 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +30/-1 (31 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +30/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #43460 - [Refactor] Declare every model's stages from a shared function and drop the meta-device neighbour build
+
+- 链接: https://github.com/sgl-project/sglang/pull/43460
+- 状态/时间: merged / 2026-10-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `234ccba7f625`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 65 个文件，+1404/-1072，可读 patch 4300 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +50/-50 (100 lines); hunks: -69,6 +69,7; -252,6 +253,27 @@ def _layer_fusions(config: Qwen3_5TextConfig, is_nextn: bool):; symbols: _layer_fusions, _qwen3_5_is_moe, _qwen3_5_stage_facts, forward，涉及 `_layer_fusions, _qwen3_5_is_moe, _qwen3_5_stage_facts`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +50/-50 (100 lines); hunks: -69,6 +69,7; -252,6 +253,27 @@ def _layer_fusions(config: Qwen3_5TextConfig, is_nextn: bool):; symbols: _layer_fusions, _qwen3_5_is_moe, _qwen3_5_stage_facts, forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -69,6 +69,7 @@
++    NORM_QUANT_READOUT,
+@@ -252,6 +253,27 @@ def _layer_fusions(config: Qwen3_5TextConfig, is_nextn: bool):
++def _qwen3_5_is_moe(config: Qwen3_5TextConfig) -> bool:
++    """Whether the model's layers run sparse MoE blocks rather than dense MLPs:
++    every layer of either kind alike."""
++    return config.model_type in _QWEN3_5_MOE_TEXT_MODEL_TYPES
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +50/-50
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #43037 - [Spec] Allow Qwen3.5 backends to opt into packed target verification
+
+- 链接: https://github.com/sgl-project/sglang/pull/43037
+- 状态/时间: merged / 2026-10-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `5678b71b6cca`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+12/-6，可读 patch 41 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +12/-6 (18 lines); hunks: -976,16 +976,23 @@ def forward(; -1033,11 +1040,10 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +12/-6 (18 lines); hunks: -976,16 +976,23 @@ def forward(; -1033,11 +1040,10 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -976,16 +976,23 @@ def forward(
+-        use_fused_decode_proj_conv = (
++        packed_verify = False
++        if forward_batch.forward_mode.is_target_verify():
++            from sglang.srt.model_executor.forward_context import get_attn_backend
++            backend = get_attn_backend()
++            backend = getattr(backend, "linear_attn_backend", backend)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +12/-6
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #29753 - [NPU] [Bugfix] Fix rope sin cos pre-calculation for Qwen3.5 during Pipeline Parallelism
+
+- 链接: https://github.com/sgl-project/sglang/pull/29753
+- 状态/时间: merged / 2026-10-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py`；关联提交 `fa66e7d816d7`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+99/-3，可读 patch 154 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py` modified +64/-1 (65 lines); hunks: -1,10 +1,17; -99,6 +106,62 @@ def test_mtp_loads_text_target_embedding_for_last_pp_stage(s...; symbols: test_mtp_loads_text_target_embedding_for_last_pp_stage, test_rope_refresh_at_first_attention_layer_of_each_pp_stage, test_rope_refresh_for_draft_ignores_target_pp_split，涉及 `test_mtp_loads_text_target_embedding_for_last_pp_stage, test_rope_refresh_at_first_attention_layer_of_each_pp_stage, test_rope_refresh_for_draft_ignores_target_pp_split`；`python/sglang/srt/models/qwen3_5.py` modified +30/-2 (32 lines); hunks: -45,6 +45,7; -1227,6 +1228,31 @@ def forward(; symbols: forward, _refreshes_rope_cos_sin, Qwen3_5AttentionDecoderLayer, __init__，涉及 `forward, _refreshes_rope_cos_sin, Qwen3_5AttentionDecoderLayer`。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py` modified +64/-1 (65 lines); hunks: -1,10 +1,17; -99,6 +106,62 @@ def test_mtp_loads_text_target_embedding_for_last_pp_stage(s...; symbols: test_mtp_loads_text_target_embedding_for_last_pp_stage, test_rope_refresh_at_first_attention_layer_of_each_pp_stage, test_rope_refresh_for_draft_ignores_target_pp_split
+  - `python/sglang/srt/models/qwen3_5.py` modified +30/-2 (32 lines); hunks: -45,6 +45,7; -1227,6 +1228,31 @@ def forward(; symbols: forward, _refreshes_rope_cos_sin, Qwen3_5AttentionDecoderLayer, __init__
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/models/test_qwen3_5_pipeline_parallel.py
+@@ -1,10 +1,17 @@
++import os
++from unittest.mock import patch
++from sglang.srt.configs.qwen3_5 import Qwen3_5TextConfig
++from sglang.srt.distributed import get_pp_indices
+-from sglang.srt.models.qwen3_5 import Qwen3_5MoeForConditionalGeneration
++from sglang.srt.models.qwen3_5 import (
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -45,6 +45,7 @@
++from sglang.srt.distributed import get_pp_indices
+@@ -1227,6 +1228,31 @@ def forward(
++def _refreshes_rope_cos_sin(
++    config: Qwen3_5TextConfig, layer_id: int, is_nextn: bool
++) -> bool:
++    """rotary_emb is shared by all layers, so its per-forward cos/sin is refreshed
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py` modified +64/-1
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +30/-2
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #44712 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches for Qwen3.5 and DeepSeek-V4.1-Flash GB300
+
+- 链接: https://github.com/sgl-project/sglang/pull/44712
+- 状态/时间: merged / 2026-10-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/Qwen/qwen3.5.jsx`；关联提交 `5e240a200dd0`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+827/-1423，可读 patch 3401 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` modified +564/-1131 (1695 lines); hunks: -1,37 +1,22; -177,13 +162,13 @@ export const agentx = {。
+- 代码 diff 细节:
+  - `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` modified +564/-1131 (1695 lines); hunks: -1,37 +1,22; -177,13 +162,13 @@ export const agentx = {
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/agentx/Qwen/qwen3.5.jsx
+@@ -1,37 +1,22 @@
+-// (SemiAnalysisAI/InferenceX main@c08eb51d3bd5 plus open PRs #4094, #4111, #4112, #4141, #4146), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@12dbddac599f plus open PRs #4033, #4162), with SA-specific settings removed.
+- "generatedOn": "2026-10-15",
++ "generatedOn": "2026-10-16",
+-  "main": "c08eb51d3bd536ae3aac8d9b1843b363411611ff",
++  "main": "12dbddac599f461400aa6a5542d29bc6e40a497c",
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` modified +564/-1131
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/agentx/Qwen/qwen3.5.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #34535 - [Fix] hybrid-SSM: DP attention failures at low concurrency
+
+- 链接: https://github.com/sgl-project/sglang/pull/34535
+- 状态/时间: merged / 2026-10-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `33dd8f6a2eee`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 16 个文件，+234/-21，可读 patch 454 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +4/-1 (5 lines); hunks: -1029,8 +1029,11 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +4/-1 (5 lines); hunks: -1029,8 +1029,11 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -1029,8 +1029,11 @@ def forward(
++            # The strided views feed only prefill GDN; DP-relabeled decode rows
++            # run the decode kernels, so pick the layout from the logical mode.
+-                _is_cuda and forward_batch.forward_mode.is_extend_without_speculative()
++                _is_cuda
++                and forward_batch.logical_forward_mode.is_extend_without_speculative()
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +4/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #32745 - [Fix] [NPU] qwen3.5: Fix dense serving on Ascend 950
+
+- 链接: https://github.com/sgl-project/sglang/pull/32745
+- 状态/时间: merged / 2026-10-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `844d2b5decf6`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 9 个文件，+501/-29，可读 patch 662 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +31/-5 (36 lines); hunks: -347,6 +347,9 @@ def _select_fused_ar_input_for_linear(hidden_states, linear:...; -1538,6 +1541,31 @@ def forward_prepare_fused_gate(self, positions, hidden_st...; symbols: _select_fused_ar_input_for_linear, forward_prepare_fused_gate, forward_prepare_npu_prefill, forward_prepare_npu，涉及 `_select_fused_ar_input_for_linear, forward_prepare_fused_gate, forward_prepare_npu_prefill`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +31/-5 (36 lines); hunks: -347,6 +347,9 @@ def _select_fused_ar_input_for_linear(hidden_states, linear:...; -1538,6 +1541,31 @@ def forward_prepare_fused_gate(self, positions, hidden_st...; symbols: _select_fused_ar_input_for_linear, forward_prepare_fused_gate, forward_prepare_npu_prefill, forward_prepare_npu
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -347,6 +347,9 @@ def _select_fused_ar_input_for_linear(hidden_states, linear: nn.Module):
++    from sgl_kernel_npu.norm.split_qkv_rmsnorm_mrope import (
++        triton_split_qkv_rmsnorm_mrope,
++    )
+@@ -1538,6 +1541,31 @@ def forward_prepare_fused_gate(self, positions, hidden_states):
++    def forward_prepare_npu_prefill(self, positions, hidden_states):
++        rotary_emb = self.rotary_emb
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +31/-5
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #46017 - [Doc] cookbook: Qwen3.5 MI355X FP8 agentic uses HiCache write_through on the v0.5.22 image
+
+- 链接: https://github.com/sgl-project/sglang/pull/46017
+- 状态/时间: merged / 2026-10-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx`；关联提交 `69f830756e59`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+4/-4，可读 patch 31 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +3/-3 (6 lines); hunks: -103,10 +103,10 @@ uv pip install --prerelease=allow 'git+https://github.com/...; -127,7 +127,7 @@ This section provides deployment configurations optimized fo...；`docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +1/-1 (2 lines); hunks: -578,7 +578,7 @@ export const Qwen35Deployment = () => {。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +3/-3 (6 lines); hunks: -103,10 +103,10 @@ uv pip install --prerelease=allow 'git+https://github.com/...; -127,7 +127,7 @@ This section provides deployment configurations optimized fo...
+  - `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +1/-1 (2 lines); hunks: -578,7 +578,7 @@ export const Qwen35Deployment = () => {
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
+@@ -103,10 +103,10 @@ uv pip install --prerelease=allow 'git+https://github.com/sgl-project/sglang.git
+-docker pull lmsysorg/sglang-rocm:v0.5.15.post1-rocm720-mi30x-20260715
++docker pull lmsysorg/sglang-rocm:v0.5.22-rocm720-mi30x-20261020
+-docker pull lmsysorg/sglang-rocm:v0.5.20-rocm720-mi35x-20260927
++docker pull lmsysorg/sglang-rocm:v0.5.22-rocm720-mi35x-20261020
+@@ -127,7 +127,7 @@ This section provides deployment configurations optimized for different hardware
+-- **KV cache offloading (397B FP8 on MI355X):** A separate recipe from the MXFP4 one above, for long-context agentic serving of the FP8 checkpoint. Selecting **Host DRAM (HiCache)
+diff -- docs/src/snippets/autoregressive/qwen35-deployment.jsx
+@@ -578,7 +578,7 @@ export const Qwen35Deployment = () => {
+-      cmd += ' \\\n  --hicache-write-policy write_through_selective';
++      cmd += ' \\\n  --hicache-write-policy write_through';
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +3/-3; `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +1/-1
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #46032 - [Doc] cookbook: Qwen3.5 MI355X FP8 agentic adds scheduler/tokenizer tuning from the InferenceX recipe
+
+- 链接: https://github.com/sgl-project/sglang/pull/46032
+- 状态/时间: merged / 2026-10-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx`；关联提交 `f967418a35cf`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+9/-1，可读 patch 24 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +8/-0 (8 lines); hunks: -582,6 +582,14 @@ export const Qwen35Deployment = () => {；`docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +1/-1 (2 lines); hunks: -127,7 +127,7 @@ This section provides deployment configurations optimized fo...。
+- 代码 diff 细节:
+  - `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +8/-0 (8 lines); hunks: -582,6 +582,14 @@ export const Qwen35Deployment = () => {
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +1/-1 (2 lines); hunks: -127,7 +127,7 @@ This section provides deployment configurations optimized fo...
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/autoregressive/qwen35-deployment.jsx
+@@ -582,6 +582,14 @@ export const Qwen35Deployment = () => {
++      // Scheduler / tokenizer tuning from the same recipe: larger prefill chunks,
++      // coarser scheduler polling and token streaming, and parallel tokenization
++      // so 256k-token warmups stay within client timeouts.
++      cmd += ' \\\n  --chunked-prefill-size 16384';
++      cmd += ' \\\n  --max-prefill-tokens 16384';
++      cmd += ' \\\n  --scheduler-recv-interval 60';
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
+@@ -127,7 +127,7 @@ This section provides deployment configurations optimized for different hardware
+-- **KV cache offloading (397B FP8 on MI355X):** A separate recipe from the MXFP4 one above, for long-context agentic serving of the FP8 checkpoint. Selecting **Host DRAM (HiCache)
++- **KV cache offloading (397B FP8 on MI355X):** A separate recipe from the MXFP4 one above, for long-context agentic serving of the FP8 checkpoint. Selecting **Host DRAM (HiCache)
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +8/-0; `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +1/-1
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #43839 - [Perf] [AMD] qwen3_5: Quantize the BF16 GDN projections to MXFP4 online
+
+- 链接: https://github.com/sgl-project/sglang/pull/43839
+- 状态/时间: merged / 2026-10-27
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `test/registered/amd/test_qwen35_gdn_online_mxfp4.py`；关联提交 `3145c7ae6650`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 5 个文件，+187/-1，可读 patch 249 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +32/-0 (32 lines); hunks: -184,6 +184,11; -528,6 +533,22 @@ def __init__(; symbols: __init__, _override_weight_loader, get_input_embeddings, prepare_before_cuda_graph_capture，涉及 `__init__, _override_weight_loader, get_input_embeddings`；`test/registered/amd/test_qwen35_gdn_online_mxfp4.py` added +62/-0 (62 lines); hunks: -0,0 +1,62; symbols: TestQwen35GdnOnlineMxfp4, test_matches_dequantized_reference，涉及 `TestQwen35GdnOnlineMxfp4, test_matches_dequantized_reference`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +32/-0 (32 lines); hunks: -184,6 +184,11; -528,6 +533,22 @@ def __init__(; symbols: __init__, _override_weight_loader, get_input_embeddings, prepare_before_cuda_graph_capture
+  - `test/registered/amd/test_qwen35_gdn_online_mxfp4.py` added +62/-0 (62 lines); hunks: -0,0 +1,62; symbols: TestQwen35GdnOnlineMxfp4, test_matches_dequantized_reference
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -184,6 +184,11 @@
++_gdn_online_mxfp4 = (
++    ("in_proj_qkvz", "out_proj")
++    if envs.SGLANG_ROCM_GDN_ONLINE_MXFP4.get() and _use_aiter and _is_gfx95
++    else ()
++)
+@@ -528,6 +533,22 @@ def __init__(
+diff -- test/registered/amd/test_qwen35_gdn_online_mxfp4.py
+@@ -0,0 +1,62 @@
++"""ROCm coverage for the online MXFP4 Qwen3.5/3.8 GDN projections."""
++import itertools
++import unittest
++import torch
++from sglang.srt.utils import is_gfx95_supported
++from sglang.test.ci.ci_register import register_amd_ci
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +32/-0
+  - tests: `test/registered/amd/test_qwen35_gdn_online_mxfp4.py` added +62/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/test_qwen35_gdn_online_mxfp4.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #46757 - [Doc] [AMD] cookbook: Add the Qwen3.5 MI355X FP8 agentic recipe covering the GPU-resident and HiCache bands
+
+- 链接: https://github.com/sgl-project/sglang/pull/46757
+- 状态/时间: merged / 2026-10-28
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`；关联提交 `45252c64ca85`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+81/-2，可读 patch 104 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +81/-2 (83 lines); hunks: -127,7 +127,7 @@ This section provides deployment configurations optimized fo...; -227,7 +227,7 @@ This section provides deployment configurations optimized fo...。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +81/-2 (83 lines); hunks: -127,7 +127,7 @@ This section provides deployment configurations optimized fo...; -227,7 +227,7 @@ This section provides deployment configurations optimized fo...
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
+@@ -127,7 +127,7 @@ This section provides deployment configurations optimized for different hardware
+-- **KV cache offloading (397B FP8 on MI355X):** A separate recipe from the MXFP4 one above, for long-context agentic serving of the FP8 checkpoint. Selecting **Host DRAM (HiCache)
++- **KV cache offloading (397B FP8 on MI355X):** A separate recipe from the MXFP4 one above, for long-context agentic serving of the FP8 checkpoint. Selecting **Host DRAM (HiCache)
+@@ -227,7 +227,7 @@ This section provides deployment configurations optimized for different hardware
+-**FP8 KV Cache**: `--kv-cache-dtype fp8_e4m3` quantizes the KV cache to FP8 at runtime. Since these FP8 model checkpoints do not include pre-calibrated KV cache scaling factors, S
++**FP8 KV Cache**: `--kv-cache-dtype fp8_e4m3` quantizes the KV cache to FP8 at runtime. Since these FP8 model checkpoints do not include pre-calibrated KV cache scaling factors, S
+@@ -247,6 +247,85 @@ import { agentx } from "/src/snippets/agentx/Qwen/qwen3.5.jsx";
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +81/-2
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #44302 - [Perf] [AMD] Qwen3.8: Enable fused GDN packing for ratio-3 heads
+
+- 链接: https://github.com/sgl-project/sglang/pull/44302
+- 状态/时间: merged / 2026-10-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `5035bc97fbc6`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+3/-3，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +3/-3 (6 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +3/-3 (6 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +3/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #47990 - [Refactor] imports: Import names from where they are defined; remove re-export shims
+
+- 链接: https://github.com/sgl-project/sglang/pull/47990
+- 状态/时间: merged / 2026-11-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_397b.mdx`, `python/sglang/srt/models/qwen3_5.py`；关联提交 `5bffd7427425`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 648 个文件，+1559/-3192，可读 patch 13111 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +1/-1 (2 lines); hunks: -154,7 +154,7；`docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_397b.mdx` modified +10/-10 (20 lines); hunks: -129,7 +129,7 @@ python3 -m sglang.launch_server \; -238,7 +238,7 @@ python3 -m sglang.launch_server \；`docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +4/-4 (8 lines); hunks: -1010,7 +1010,7 @@ SGLANG_USE_CUDA_IPC_TRANSPORT=1 python -m sglang.launch_se...; -1065,7 +1065,7 @@ Max ITL (ms): 58.03。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +1/-1 (2 lines); hunks: -154,7 +154,7
+  - `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_397b.mdx` modified +10/-10 (20 lines); hunks: -129,7 +129,7 @@ python3 -m sglang.launch_server \; -238,7 +238,7 @@ python3 -m sglang.launch_server \
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +4/-4 (8 lines); hunks: -1010,7 +1010,7 @@ SGLANG_USE_CUDA_IPC_TRANSPORT=1 python -m sglang.launch_se...; -1065,7 +1065,7 @@ Max ITL (ms): 58.03
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -154,7 +154,7 @@
+-from sglang.srt.utils.hf_transformers_utils import get_processor, get_rope_config
++from sglang.srt.utils.hf_transformers import get_processor, get_rope_config
+diff -- docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_397b.mdx
+@@ -129,7 +129,7 @@ python3 -m sglang.launch_server \
+-python -m sglang.bench_serving \
++python -m sglang.benchmark.serving \
+@@ -238,7 +238,7 @@ python3 -m sglang.launch_server \
+-python -m sglang.bench_serving \
++python -m sglang.benchmark.serving \
+@@ -353,7 +353,7 @@ We tested it based on the `generated-shared-prefix` dataset with 90% cache hit (
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
+@@ -1010,7 +1010,7 @@ SGLANG_USE_CUDA_IPC_TRANSPORT=1 python -m sglang.launch_server \
+-python3 -m sglang.bench_serving \
++python3 -m sglang.benchmark.serving \
+@@ -1065,7 +1065,7 @@ Max ITL (ms):                            58.03
+-python3 -m sglang.bench_serving \
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +1/-1
+  - docs: `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_397b.mdx` modified +10/-10; `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +4/-4
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #44491 - [Perf] qwen3: Fuse SiLU*mul with the NVFP4 quantization of down_proj in Qwen2MLP
+
+- 链接: https://github.com/sgl-project/sglang/pull/44491
+- 状态/时间: merged / 2026-11-05
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py`；关联提交 `f85fef81a8a9`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 7 个文件，+205/-63，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py` modified +93/-2 (95 lines)；`python/sglang/srt/models/qwen3_5.py` modified +2/-29 (31 lines)。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py` modified +93/-2 (95 lines)
+  - `python/sglang/srt/models/qwen3_5.py` modified +2/-29 (31 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py` modified +93/-2
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +2/-29
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #48758 - [Refactor] utils: Move domain-dependent modules out of `srt.utils`
+
+- 链接: https://github.com/sgl-project/sglang/pull/48758
+- 状态/时间: merged / 2026-11-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `93cfea6b12a9`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 185 个文件，+355/-380，可读 patch 2976 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +1/-1 (2 lines); hunks: -48,6 +48,7; -154,7 +155,6。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +1/-1 (2 lines); hunks: -48,6 +48,7; -154,7 +155,6
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -48,6 +48,7 @@
++from sglang.srt.hf_transformers import get_processor, get_rope_config
+@@ -154,7 +155,6 @@
+-from sglang.srt.utils.hf_transformers import get_processor, get_rope_config
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #48781 - [Refactor] utils: Split `common.py` into topic modules and owner packages
+
+- 链接: https://github.com/sgl-project/sglang/pull/48781
+- 状态/时间: merged / 2026-11-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5_text.py`, `test/registered/e2e/models/test_qwen35_9b_nvfp4_kv_cache_sm100.py`；关联提交 `6b13469f91d6`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 586 个文件，+6036/-5598，可读 patch 13352 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +2/-3 (5 lines); hunks: -103,6 +103,8; -142,7 +144,6；`python/sglang/srt/models/qwen3_5_mtp.py` modified +2/-1 (3 lines); hunks: -29,6 +29,7; -39,7 +40,7；`python/sglang/srt/models/qwen3_5_text.py` modified +2/-1 (3 lines); hunks: -27,14 +27,15；`test/registered/e2e/models/test_qwen35_9b_nvfp4_kv_cache_sm100.py` modified +1/-1 (2 lines); hunks: -2,7 +2,7。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +2/-3 (5 lines); hunks: -103,6 +103,8; -142,7 +144,6
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +2/-1 (3 lines); hunks: -29,6 +29,7; -39,7 +40,7
+  - `python/sglang/srt/models/qwen3_5_text.py` modified +2/-1 (3 lines); hunks: -27,14 +27,15
+  - `test/registered/e2e/models/test_qwen35_9b_nvfp4_kv_cache_sm100.py` modified +1/-1 (2 lines); hunks: -2,7 +2,7
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -103,6 +103,8 @@
++from sglang.srt.layers.utils.common import add_prefix, set_weight_attrs
++from sglang.srt.layers.utils.layer_list import make_pp_layers
+@@ -142,7 +144,6 @@
+-    add_prefix,
+@@ -151,8 +152,6 @@
+-    make_pp_layers,
+diff -- python/sglang/srt/models/qwen3_5_mtp.py
+@@ -29,6 +29,7 @@
++from sglang.srt.layers.utils.common import add_prefix
+@@ -39,7 +40,7 @@
+-from sglang.srt.utils import add_prefix, get_bool_env_var, is_hip, is_npu
++from sglang.srt.utils import get_bool_env_var, is_hip, is_npu
+diff -- python/sglang/srt/models/qwen3_5_text.py
+@@ -27,14 +27,15 @@
++from sglang.srt.layers.utils.common import add_prefix
+-from sglang.srt.utils import LazyValue, add_prefix
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +2/-3; `python/sglang/srt/models/qwen3_5_mtp.py` modified +2/-1; `python/sglang/srt/models/qwen3_5_text.py` modified +2/-1
+  - tests: `test/registered/e2e/models/test_qwen35_9b_nvfp4_kv_cache_sm100.py` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/e2e/models/test_qwen35_9b_nvfp4_kv_cache_sm100.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #48399 - [Refactor] env: Dispatch on the GPU architecture instead of env vars that restate it
+
+- 链接: https://github.com/sgl-project/sglang/pull/48399
+- 状态/时间: merged / 2026-11-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `27bc1a0615b6`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 111 个文件，+494/-717，可读 patch 3440 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +1/-1 (2 lines); hunks: -293,7 +293,7 @@ def _linear_accepts_fp8_tuple(linear: nn.Module) -> bool:; symbols: _linear_accepts_fp8_tuple, _fp8_tuple_input，涉及 `_linear_accepts_fp8_tuple, _fp8_tuple_input`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +1/-1 (2 lines); hunks: -293,7 +293,7 @@ def _linear_accepts_fp8_tuple(linear: nn.Module) -> bool:; symbols: _linear_accepts_fp8_tuple, _fp8_tuple_input
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -293,7 +293,7 @@ def _linear_accepts_fp8_tuple(linear: nn.Module) -> bool:
+-    """Whether the producer hands ``linear`` a per-token FP8 (q, scale) pair (SGLANG_ROCM_SMALLM_FP8_PROJ)."""
++    """Whether the producer hands ``linear`` a per-token FP8 (q, scale) pair for the gfx950 small-M FP8 GEMM."""
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #47695 - [Feat] [AMD] quark: Quark int4 W4A16 on ROCm, and gfx1151 kernels for Strix Halo decode and prefill
+
+- 链接: https://github.com/sgl-project/sglang/pull/47695
+- 状态/时间: merged / 2026-11-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `92b1d7be5fbd`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 20 个文件，+2320/-33，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +15/-2 (17 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +15/-2 (17 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +15/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #47899 - [Fix] qwen3.5: Keep CPU-offloaded GDN input projections separate
+
+- 链接: https://github.com/sgl-project/sglang/pull/47899
+- 状态/时间: merged / 2026-11-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `test/registered/amd/test_qwen35_gdn_packed_in_proj.py`；关联提交 `d18e36cb8204`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3 个文件，+59/-1，可读 patch 81 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +4/-0 (4 lines); hunks: -718,6 +718,10 @@ def finalize_fused_in_proj(self) -> None:; symbols: finalize_fused_in_proj，涉及 `finalize_fused_in_proj`；`test/registered/amd/test_qwen35_gdn_packed_in_proj.py` modified +3/-1 (4 lines); hunks: -98,7 +98,9 @@ def _scope_gdn(model_type):; symbols: _scope_gdn, linear，涉及 `_scope_gdn, linear`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +4/-0 (4 lines); hunks: -718,6 +718,10 @@ def finalize_fused_in_proj(self) -> None:; symbols: finalize_fused_in_proj
+  - `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` modified +3/-1 (4 lines); hunks: -98,7 +98,9 @@ def _scope_gdn(model_type):; symbols: _scope_gdn, linear
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -718,6 +718,10 @@ def finalize_fused_in_proj(self) -> None:
++        if qkvz.weight.device.type == "cpu" or ba.weight.device.type == "cpu":
++            # CPU offload stages registered parameters, but this derived cache
++            # would remain on the host. Keep the separate-projection path.
++            return
+diff -- test/registered/amd/test_qwen35_gdn_packed_in_proj.py
+@@ -98,7 +98,9 @@ def _scope_gdn(model_type):
+-                    torch.arange(rows * 4, dtype=torch.bfloat16).reshape(rows, 4),
++                    torch.arange(rows * 4, dtype=torch.bfloat16, device="cuda").reshape(
++                        rows, 4
++                    ),
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +4/-0
+  - tests: `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` modified +3/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/test_qwen35_gdn_packed_in_proj.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #48126 - [Feat] [NPU] attention: Support Modelslim GQA mxfp8 kvcache for 950 NPU
+
+- 链接: https://github.com/sgl-project/sglang/pull/48126
+- 状态/时间: merged / 2026-11-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`；关联提交 `5f7f971d3f59`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 19 个文件，+865/-48，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +23/-0 (23 lines)；`python/sglang/srt/models/qwen3_5_mtp.py` modified +8/-1 (9 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +23/-0 (23 lines)
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +8/-1 (9 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +23/-0; `python/sglang/srt/models/qwen3_5_mtp.py` modified +8/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #49534 - [CI] [AMD] nightly-benchmark: Run InferenceX's AgentX Qwen3.5 MXFP4 MTP curve on MI35x
+
+- 链接: https://github.com/sgl-project/sglang/pull/49534
+- 状态/时间: merged / 2026-11-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_agentx_mi35x.py`；关联提交 `8d5712689432`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 4 个文件，+618/-391，可读 patch 1089 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_agentx_mi35x.py` added +38/-0 (38 lines); hunks: -0,0 +1,38; symbols: TestQwen35MXFP4AgentXMI35x, test_agentx_point，涉及 `TestQwen35MXFP4AgentXMI35x, test_agentx_point`。
+- 代码 diff 细节:
+  - `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_agentx_mi35x.py` added +38/-0 (38 lines); hunks: -0,0 +1,38; symbols: TestQwen35MXFP4AgentXMI35x, test_agentx_point
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/amd/perf/mi35x/test_qwen35_mxfp4_agentx_mi35x.py
+@@ -0,0 +1,38 @@
++"""MI35x InferenceX AgentX curve for Qwen3.5-397B-A17B MXFP4 with EAGLE MTP,
++one point per run.
++Runs the point AGENTX_POINT (``tp2-c1``, ``tp2-c16``, ...) of InferenceX's
++``qwen3.5-fp4-mi355x-sglang-agentic-mtp`` row against this checkout; see
++``sglang.test.agentx_common``. From c16 the row offloads KV to host DRAM with
++HiCache. InferenceX runs this row on rocm720 and the nightly on rocm10, so its
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_agentx_mi35x.py` added +38/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_agentx_mi35x.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #44017 - [Feat] [XPU] GDN: support speculative decoding
+
+- 链接: https://github.com/sgl-project/sglang/pull/44017
+- 状态/时间: merged / 2026-11-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `test/registered/xpu/llm_models/test_xpu_qwen3_5_9b.py`, `test/registered/xpu/llm_models/test_xpu_qwen3_5_9b_spec_decode.py`；关联提交 `46dc69747c72`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 12 个文件，+786/-233，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +1/-44 (45 lines)；`test/registered/xpu/llm_models/test_xpu_qwen3_5_9b_spec_decode.py` added +107/-0 (107 lines)；`test/registered/xpu/llm_models/test_xpu_qwen3_5_9b.py` modified +6/-12 (18 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +1/-44 (45 lines)
+  - `test/registered/xpu/llm_models/test_xpu_qwen3_5_9b_spec_decode.py` added +107/-0 (107 lines)
+  - `test/registered/xpu/llm_models/test_xpu_qwen3_5_9b.py` modified +6/-12 (18 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +1/-44
+  - tests: `test/registered/xpu/llm_models/test_xpu_qwen3_5_9b_spec_decode.py` added +107/-0; `test/registered/xpu/llm_models/test_xpu_qwen3_5_9b.py` modified +6/-12
+- 验证与风险: 选中的变更文件包含测试 `test/registered/xpu/llm_models/test_xpu_qwen3_5_9b_spec_decode.py`, `test/registered/xpu/llm_models/test_xpu_qwen3_5_9b.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #39741 - [Fix] quantization: Determine Qwen3.5 GDN dense vs. GPTQ init from checkpoint precision and dynamic exclusions (#38854)
+
+- 链接: https://github.com/sgl-project/sglang/pull/39741
+- 状态/时间: merged / 2026-11-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py`；关联提交 `5a31013d6b30`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 9 个文件，+1995/-63，可读 patch 2524 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` added +1201/-0 (1201 lines); hunks: -0,0 +1,1201; symbols: _make_gptq_marlin_config, _make_dummy_loader_module, _DummyModel, __init__，涉及 `_make_gptq_marlin_config, _make_dummy_loader_module, _DummyModel`；`python/sglang/srt/models/qwen3_5.py` modified +37/-8 (45 lines); hunks: -99,6 +99,7; -548,17 +549,27 @@ def _override_weight_loader(param, loader):; symbols: _override_weight_loader, _bind_packed_weight_loaders, _get_split_sizes_for_param，涉及 `_override_weight_loader, _bind_packed_weight_loaders, _get_split_sizes_for_param`。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` added +1201/-0 (1201 lines); hunks: -0,0 +1,1201; symbols: _make_gptq_marlin_config, _make_dummy_loader_module, _DummyModel, __init__
+  - `python/sglang/srt/models/qwen3_5.py` modified +37/-8 (45 lines); hunks: -99,6 +99,7; -548,17 +549,27 @@ def _override_weight_loader(param, loader):; symbols: _override_weight_loader, _bind_packed_weight_loaders, _get_split_sizes_for_param
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py
+@@ -0,0 +1,1201 @@
++import json
++import tempfile
++import unittest
++from copy import deepcopy
++from fractions import Fraction
++from pathlib import Path
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -99,6 +99,7 @@
++from sglang.srt.layers.quantization.utils import validate_quant_param_compatibility
+@@ -548,17 +549,27 @@ def _override_weight_loader(param, loader):
+-    def _bind_packed_weight_loaders(self, module):
++    @classmethod
++    def _bind_packed_weight_loaders(cls, module):
+-        for attr_name in ("weight", "weight_scale_inv", "weight_scale", "input_scale"):
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` added +1201/-0
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +37/-8
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #50402 - [Doc] [AMD] cookbook: Add the Qwen3.5 MI300X FP8 agentic recipe
+
+- 链接: https://github.com/sgl-project/sglang/pull/50402
+- 状态/时间: merged / 2026-11-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`；关联提交 `a75b6bffe90e`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+52/-1，可读 patch 67 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +52/-1 (53 lines); hunks: -227,7 +227,7 @@ This section provides deployment configurations optimized fo...; -326,6 +326,57 @@ A few notes on the command:。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +52/-1 (53 lines); hunks: -227,7 +227,7 @@ This section provides deployment configurations optimized fo...; -326,6 +326,57 @@ A few notes on the command:
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
+@@ -227,7 +227,7 @@ This section provides deployment configurations optimized for different hardware
+-**FP8 KV Cache**: `--kv-cache-dtype fp8_e4m3` quantizes the KV cache to FP8 at runtime. Since these FP8 model checkpoints do not include pre-calibrated KV cache scaling factors, S
++**FP8 KV Cache**: `--kv-cache-dtype fp8_e4m3` quantizes the KV cache to FP8 at runtime. Since these FP8 model checkpoints do not include pre-calibrated KV cache scaling factors, S
+@@ -326,6 +326,57 @@ A few notes on the command:
++#### 3.3.2 Agentic Long-Context on MI300X (FP8, MTP)
++Agentic replay on MI300X serves `Qwen/Qwen3.5-397B-A17B-FP8` with MTP on eight GPUs (TP8), benchmarked on the `lmsysorg/sglang-rocm:v0.5.23-rocm10-mi30x-20261109` image. Concurren
++The braced values in the command follow concurrency. **Max running** is `--max-running-requests`, and **Graph max batch** is `--cuda-graph-max-bs-decode`:
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +52/-1
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #41683 - [Perf] [AMD] qwen3_5: use strided GDN prefill projection views on HIP
+
+- 链接: https://github.com/sgl-project/sglang/pull/41683
+- 状态/时间: merged / 2026-11-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `f549aa8b7b92`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+8/-5，可读 patch 43 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +4/-4 (8 lines); hunks: -199,7 +199,8; -1024,9 +1025,8 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +4/-4 (8 lines); hunks: -199,7 +199,8; -1024,9 +1025,8 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -199,7 +199,8 @@
+-# tuple so their control flow is unchanged.
++# tuple so their control flow is unchanged. Plain extend batches skip the fused
++# kernel on both CUDA and HIP and use qwen3_5_gdn_prefill_projection_views.
+@@ -1024,9 +1025,8 @@ def forward(
+-                _is_cuda
+-                and forward_batch.logical_forward_mode.is_extend_without_speculative()
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +4/-4
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #51152 - [Doc] [AMD] cookbook: Qwen3.5 MI355X FP8 agentic sets SGLANG_AITER_HONOR_EXPLICIT_MEM_FRACTION=1 on the v0.5.23 image
+
+- 链接: https://github.com/sgl-project/sglang/pull/51152
+- 状态/时间: merged / 2026-11-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx`；关联提交 `9d3c71cbbe0e`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+11/-4，可读 patch 57 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +6/-4 (10 lines); hunks: -106,7 +106,7 @@ docker pull lmsysorg/sglang:latest; -127,7 +127,7 @@ This section provides deployment configurations optimized fo...；`docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +5/-0 (5 lines); hunks: -538,6 +538,11 @@ export const Qwen35Deployment = () => {。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +6/-4 (10 lines); hunks: -106,7 +106,7 @@ docker pull lmsysorg/sglang:latest; -127,7 +127,7 @@ This section provides deployment configurations optimized fo...
+  - `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +5/-0 (5 lines); hunks: -538,6 +538,11 @@ export const Qwen35Deployment = () => {
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
+@@ -106,7 +106,7 @@ docker pull lmsysorg/sglang:latest
+-docker pull lmsysorg/sglang-rocm:v0.5.22-rocm720-mi35x-20261020
++docker pull lmsysorg/sglang-rocm:v0.5.23-rocm720-mi35x-20261109
+@@ -127,7 +127,7 @@ This section provides deployment configurations optimized for different hardware
+-- **KV cache offloading (397B FP8 on MI355X):** A separate recipe from the MXFP4 one above, for long-context agentic serving of the FP8 checkpoint. Selecting **Host DRAM (HiCache)
++- **KV cache offloading (397B FP8 on MI355X):** A separate recipe from the MXFP4 one above, for long-context agentic serving of the FP8 checkpoint. Selecting **Host DRAM (HiCache)
+@@ -249,7 +249,7 @@ import { agentx } from "/src/snippets/agentx/Qwen/qwen3.5.jsx";
+diff -- docs/src/snippets/autoregressive/qwen35-deployment.jsx
+@@ -538,6 +538,11 @@ export const Qwen35Deployment = () => {
++      // 397B FP8 HiCache agentic recipe: aiter scales an explicit --mem-fraction-static
++      // by 0.85 above 8k context; honor the 0.8 below as-is (KV pool +45%).
++      if (model === '397b' && hardware === 'mi355x' && quantization === 'fp8' && kvOffload === 'hicache') {
++        amdEnv += "SGLANG_AITER_HONOR_EXPLICIT_MEM_FRACTION=1 \\\n";
++      }
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +6/-4; `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +5/-0
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #49790 - [Fix] [NPU] qwen3_5_mtp: adapt mtp.fc quantization as ReplicatedLinear
+
+- 链接: https://github.com/sgl-project/sglang/pull/49790
+- 状态/时间: merged / 2026-11-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5_mtp.py`；关联提交 `2886093fa9b6`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+14/-2，可读 patch 44 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5_mtp.py` modified +14/-2 (16 lines); hunks: -27,6 +27,7; -151,7 +152,6 @@ def __init__(; symbols: __init__, forward，涉及 `__init__, forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +14/-2 (16 lines); hunks: -27,6 +27,7; -151,7 +152,6 @@ def __init__(; symbols: __init__, forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5_mtp.py
+@@ -27,6 +27,7 @@
++from sglang.srt.layers.linear import ReplicatedLinear
+@@ -151,7 +152,6 @@ def __init__(
+-        self.fc = nn.Linear(2 * config.hidden_size, config.hidden_size, bias=False)
+@@ -166,6 +166,13 @@ def __init__(
++        self.fc = ReplicatedLinear(
++            2 * config.hidden_size,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5_mtp.py` modified +14/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #49995 - [Refactor] [NPU] operators: Migrate sgl-kernel-npu calls to public operators entry points
+
+- 链接: https://github.com/sgl-project/sglang/pull/49995
+- 状态/时间: merged / 2026-11-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `401d0c792902`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 67 个文件，+283/-287，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +7/-7 (14 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +7/-7 (14 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +7/-7
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #52609 - [Doc] cookbook: Document FP32 state for Qwen3.5-122B FP8 on two H200s
+
+- 链接: https://github.com/sgl-project/sglang/pull/52609
+- 状态/时间: merged / 2026-11-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`；关联提交 `42c1baa1c255`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+18/-0，可读 patch 22 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +18/-0 (18 lines); hunks: -1218,3 +1218,21 @@ python3 -m sglang.benchmark.serving \。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +18/-0 (18 lines); hunks: -1218,3 +1218,21 @@ python3 -m sglang.benchmark.serving \
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
+@@ -1218,3 +1218,21 @@ python3 -m sglang.benchmark.serving \
++### 5.4 Long text on two H200 GPUs with Qwen3.5-122B-A10B-FP8
++Use this recipe for text-only serving on two 141 GB H200 GPUs (TP2), with speculative decoding disabled. It was tested at 128 concurrent requests with 8192 input tokens before cha
++'''bash
++python3 -m sglang.launch_server \
++  --model-path "$MODEL_PATH" --served-model-name Qwen/Qwen3.5-122B-A10B-FP8 --tp-size 2 \
++  --reasoning-parser qwen3 --tool-call-parser qwen3_coder --tokenizer-worker-num 6 \
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +18/-0
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #53253 - [Doc] cookbook: Add Qwen3.5 GB300 PP2 AgentX deployments / 补充 Qwen3.5 GB300 PP2 AgentX 部署
+
+- 链接: https://github.com/sgl-project/sglang/pull/53253
+- 状态/时间: merged / 2026-11-26
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/Qwen/qwen3.5.jsx`；关联提交 `6387ceafcc0c`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+1388/-132，可读 patch 1948 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` modified +1371/-129 (1500 lines); hunks: -1,9 +1,9; -42,6 +42,11 @@ export const agentx = {。
+- 代码 diff 细节:
+  - `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` modified +1371/-129 (1500 lines); hunks: -1,9 +1,9; -42,6 +42,11 @@ export const agentx = {
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/agentx/Qwen/qwen3.5.jsx
+@@ -1,9 +1,9 @@
+-// (SemiAnalysisAI/InferenceX main@ad39ddd246b7 plus open PRs #5065, #5137, #5143, #5186, #5194, #5235, #5236), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@ad39ddd246b7 plus open PRs #5065, #5137, #5143, #5186, #5194, #5233, #5235, #5236), with SA-specific settings removed.
+- "generatedOn": "2026-11-24",
++ "generatedOn": "2026-11-25",
+@@ -42,6 +42,11 @@ export const agentx = {
++   },
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` modified +1371/-129
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/agentx/Qwen/qwen3.5.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #53280 - [Doc] cookbook: Pin the Qwen3.5 H200 AgentX lanes of InferenceX #5236 to its measured run
+
+- 链接: https://github.com/sgl-project/sglang/pull/53280
+- 状态/时间: merged / 2026-11-26
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/Qwen/qwen3.5.jsx`；关联提交 `b0f145c8feda`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+34/-45，可读 patch 160 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` modified +34/-45 (79 lines); hunks: -9,9 +9,9 @@ export const agentx = {; -13512,9 +13512,11 @@ export const agentx = {。
+- 代码 diff 细节:
+  - `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` modified +34/-45 (79 lines); hunks: -9,9 +9,9 @@ export const agentx = {; -13512,9 +13512,11 @@ export const agentx = {
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/agentx/Qwen/qwen3.5.jsx
+@@ -9,9 +9,9 @@ export const agentx = {
+-    "run": null,
+-    "sha": "4d5230ad975779820c5b22954d55466209a554ea",
+-    "status": "in-progress"
++    "run": "https://github.com/SemiAnalysisAI/InferenceX/actions/runs/45715126870",
++    "sha": "d7862e6d04fbee1d07e7ca2a85aead6f504b20e0",
++    "status": "verified-pr"
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` modified +34/-45
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/agentx/Qwen/qwen3.5.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #53781 - [CI] hicache: Set Qwen3.5 file-backend page size explicitly
+
+- 链接: https://github.com/sgl-project/sglang/pull/53781
+- 状态/时间: merged / 2026-11-28
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/hicache/test_qwen35_hicache.py`；关联提交 `7c483341e819`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+3/-0，可读 patch 10 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/hicache/test_qwen35_hicache.py` modified +3/-0 (3 lines); hunks: -56,6 +56,9 @@ def setUpClass(cls):; symbols: setUpClass，涉及 `setUpClass`。
+- 代码 diff 细节:
+  - `test/registered/hicache/test_qwen35_hicache.py` modified +3/-0 (3 lines); hunks: -56,6 +56,9 @@ def setUpClass(cls):; symbols: setUpClass
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/hicache/test_qwen35_hicache.py
+@@ -56,6 +56,9 @@ def setUpClass(cls):
++                # Avoid a separate storage file for every KV token.
++                "--page-size",
++                "128",
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/hicache/test_qwen35_hicache.py` modified +3/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/hicache/test_qwen35_hicache.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #53774 - [Test] hicache: Migrate Qwen3.5 accuracy evaluation to sgl-eval
+
+- 链接: https://github.com/sgl-project/sglang/pull/53774
+- 状态/时间: merged / 2026-11-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/hicache/test_qwen35_hicache.py`；关联提交 `2dfccb84d229`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+9/-9，可读 patch 49 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/hicache/test_qwen35_hicache.py` modified +5/-7 (12 lines); hunks: -10,10 +10,7; -101,19 +98,20 @@ def _run_gsm8k(self):; symbols: _run_gsm8k, test_gsm8k，涉及 `_run_gsm8k, test_gsm8k`。
+- 代码 diff 细节:
+  - `test/registered/hicache/test_qwen35_hicache.py` modified +5/-7 (12 lines); hunks: -10,10 +10,7; -101,19 +98,20 @@ def _run_gsm8k(self):; symbols: _run_gsm8k, test_gsm8k
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/hicache/test_qwen35_hicache.py
+@@ -10,10 +10,7 @@
+-# This eval harness applies the chat_template, which is critical for qwen3.5
+-# to get good accuracy on gsm8k
+-from sglang.test.run_eval import run_eval
++from sglang.test.sgl_eval_utils import run_sgl_eval
+@@ -101,19 +98,20 @@ def _run_gsm8k(self):
+-            num_shots=5,
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/hicache/test_qwen35_hicache.py` modified +5/-7
+- 验证与风险: 选中的变更文件包含测试 `test/registered/hicache/test_qwen35_hicache.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #50024 - [Perf] [AMD] Qwen3.8-Flash-Next: Pack the FP8 GDN input projections on ROCm
+
+- 链接: https://github.com/sgl-project/sglang/pull/50024
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `test/registered/amd/test_qwen35_gdn_packed_fp8_in_proj.py`, `test/registered/amd/test_qwen35_gdn_packed_in_proj.py`；关联提交 `37c6b4cf167b`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 4 个文件，+50/-13，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +15/-4 (19 lines)；`test/registered/amd/test_qwen35_gdn_packed_fp8_in_proj.py` modified +18/-7 (25 lines)；`test/registered/amd/test_qwen35_gdn_packed_in_proj.py` modified +12/-2 (14 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +15/-4 (19 lines)
+  - `test/registered/amd/test_qwen35_gdn_packed_fp8_in_proj.py` modified +18/-7 (25 lines)
+  - `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` modified +12/-2 (14 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +15/-4
+  - tests: `test/registered/amd/test_qwen35_gdn_packed_fp8_in_proj.py` modified +18/-7; `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` modified +12/-2
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/test_qwen35_gdn_packed_fp8_in_proj.py`, `test/registered/amd/test_qwen35_gdn_packed_in_proj.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #54331 - [Refactor] cleanup: Remove dead code left by recent refactors, with no behavior change
+
+- 链接: https://github.com/sgl-project/sglang/pull/54331
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `918b20cc1a62`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 129 个文件，+31/-1605，可读 patch 2940 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +1/-4 (5 lines); hunks: -15,7 +15,6; -48,7 +47,7; symbols: _disable_shared_experts_fusion，涉及 `_disable_shared_experts_fusion`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +1/-4 (5 lines); hunks: -15,7 +15,6; -48,7 +47,7; symbols: _disable_shared_experts_fusion
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -15,7 +15,6 @@
+-from functools import lru_cache
+@@ -48,7 +47,7 @@
+-from sglang.srt.hf_transformers import get_processor, get_rope_config
++from sglang.srt.hf_transformers import get_rope_config
+@@ -209,8 +208,6 @@
+-cached_get_processor = lru_cache(get_processor)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +1/-4
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #55051 - [Refactor] attention: Resolve linear-attention kernels once per model
+
+- 链接: https://github.com/sgl-project/sglang/pull/55051
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `49a73ae3b9a0`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 30 个文件，+1438/-275，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +0/-2 (2 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +0/-2 (2 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +0/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #55052 - [Refactor] moe: Resolve MoE backends and the shared-expert layout once per model
+
+- 链接: https://github.com/sgl-project/sglang/pull/55052
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `bc223cc43157`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 42 个文件，+1345/-262，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +2/-2 (4 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +2/-2 (4 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +2/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #54380 - [CI] [AMD] nightly-benchmark: Add a daily fixed-length serving benchmark for Qwen3.5 on MI35x
+
+- 链接: https://github.com/sgl-project/sglang/pull/54380
+- 状态/时间: merged / 2026-12-05
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/amd/perf/mi35x/test_qwen35_fp8_fixed_length_bench_mi35x.py`, `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_fixed_length_bench_mi35x.py`；关联提交 `4d2b0aea4af1`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 6 个文件，+826/-0，可读 patch 848 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/amd/perf/mi35x/test_qwen35_fp8_fixed_length_bench_mi35x.py` added +88/-0 (88 lines); hunks: -0,0 +1,88; symbols: _server_args, TestQwen35FP8FixedLengthBenchMI35x, test_fixed_length_bench，涉及 `_server_args, TestQwen35FP8FixedLengthBenchMI35x, test_fixed_length_bench`；`test/registered/amd/perf/mi35x/test_qwen35_mxfp4_fixed_length_bench_mi35x.py` added +81/-0 (81 lines); hunks: -0,0 +1,81; symbols: _server_args, TestQwen35MXFP4FixedLengthBenchMI35x, test_fixed_length_bench，涉及 `_server_args, TestQwen35MXFP4FixedLengthBenchMI35x, test_fixed_length_bench`。
+- 代码 diff 细节:
+  - `test/registered/amd/perf/mi35x/test_qwen35_fp8_fixed_length_bench_mi35x.py` added +88/-0 (88 lines); hunks: -0,0 +1,88; symbols: _server_args, TestQwen35FP8FixedLengthBenchMI35x, test_fixed_length_bench
+  - `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_fixed_length_bench_mi35x.py` added +81/-0 (81 lines); hunks: -0,0 +1,81; symbols: _server_args, TestQwen35MXFP4FixedLengthBenchMI35x, test_fixed_length_bench
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/amd/perf/mi35x/test_qwen35_fp8_fixed_length_bench_mi35x.py
+@@ -0,0 +1,88 @@
++"""MI35x fixed-length benchmark for Qwen3.5-397B-A17B FP8 with EAGLE MTP on TP4.
++--max-running-requests is the concurrency, so each concurrency is its own
++server cell (``tp4-c<conc>``) and runs 1K/1K, 8K/1K and 70K/300 on it.
++Concurrency 1 to 8 adds the AMD monokernel, which serves steps of 1 to 8
++running requests. See ``sglang.test.amd.fixed_length_bench_common``.
++Registry: nightly-perf-test-8-gpu-amd-mi35x-fixed-length-bench suite
+diff -- test/registered/amd/perf/mi35x/test_qwen35_mxfp4_fixed_length_bench_mi35x.py
+@@ -0,0 +1,81 @@
++"""MI35x fixed-length benchmark for Qwen3.5-397B-A17B MXFP4 with EAGLE MTP on TP2.
++--max-running-requests is the concurrency, so each concurrency is its own
++server cell (``tp2-c<conc>``) and runs 1K/1K, 8K/1K and 70K/300 on it. See
++``sglang.test.amd.fixed_length_bench_common``.
++Registry: nightly-perf-test-8-gpu-amd-mi35x-fixed-length-bench suite
++"""
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/amd/perf/mi35x/test_qwen35_fp8_fixed_length_bench_mi35x.py` added +88/-0; `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_fixed_length_bench_mi35x.py` added +81/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/perf/mi35x/test_qwen35_fp8_fixed_length_bench_mi35x.py`, `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_fixed_length_bench_mi35x.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #55790 - [Refactor] qwen: Decide shared-expert fusion once per model
+
+- 链接: https://github.com/sgl-project/sglang/pull/55790
+- 状态/时间: merged / 2026-12-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5_text.py`, `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py`；关联提交 `436aaf05c23f`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 16 个文件，+893/-179，可读 patch 1562 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py` modified +95/-12 (107 lines); hunks: -1,3 +1,4; -7,10 +8,7; symbols: _make_mtp_weight_loader_stub, _get_num_fused_shared_experts, _load_shared_expert_into_stub, test_mtp_loads_fused_shared_expert_into_the_slot_after_routed，涉及 `_make_mtp_weight_loader_stub, _get_num_fused_shared_experts, _load_shared_expert_into_stub`；`python/sglang/srt/models/qwen3_5.py` modified +30/-47 (77 lines); hunks: -87,6 +87,7; -122,6 +123,7; symbols: _disable_shared_experts_fusion, _use_mnnvl_cutedsl_fusion, __init__，涉及 `_disable_shared_experts_fusion, _use_mnnvl_cutedsl_fusion, __init__`；`python/sglang/srt/models/qwen3_5_mtp.py` modified +14/-16 (30 lines); hunks: -31,6 +31,7; -44,13 +45,10; symbols: _mtp_quant_config, Qwen3_5ForCausalLMMTP, own_quant_config, shared_experts_fusion_disable_reason，涉及 `_mtp_quant_config, Qwen3_5ForCausalLMMTP, own_quant_config`；`python/sglang/srt/models/qwen3_5_text.py` modified +6/-1 (7 lines); hunks: -52,13 +52,18 @@ class Qwen3_5ForCausalLM(nn.Module):; symbols: Qwen3_5ForCausalLM, shared_experts_fusion_disable_reason, num_fusable_shared_experts, __init__，涉及 `Qwen3_5ForCausalLM, shared_experts_fusion_disable_reason, num_fusable_shared_experts`。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py` modified +95/-12 (107 lines); hunks: -1,3 +1,4; -7,10 +8,7; symbols: _make_mtp_weight_loader_stub, _get_num_fused_shared_experts, _load_shared_expert_into_stub, test_mtp_loads_fused_shared_expert_into_the_slot_after_routed
+  - `python/sglang/srt/models/qwen3_5.py` modified +30/-47 (77 lines); hunks: -87,6 +87,7; -122,6 +123,7; symbols: _disable_shared_experts_fusion, _use_mnnvl_cutedsl_fusion, __init__
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +14/-16 (30 lines); hunks: -31,6 +31,7; -44,13 +45,10; symbols: _mtp_quant_config, Qwen3_5ForCausalLMMTP, own_quant_config, shared_experts_fusion_disable_reason
+  - `python/sglang/srt/models/qwen3_5_text.py` modified +6/-1 (7 lines); hunks: -52,13 +52,18 @@ class Qwen3_5ForCausalLM(nn.Module):; symbols: Qwen3_5ForCausalLM, shared_experts_fusion_disable_reason, num_fusable_shared_experts, __init__
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/models/test_qwen3_5_pipeline_parallel.py
+@@ -1,3 +1,4 @@
++import contextlib
+@@ -7,10 +8,7 @@
+-from sglang.srt.models.qwen3_5 import (
+-    Qwen3_5MoeForConditionalGeneration,
+-    _refreshes_rope_cos_sin,
+-)
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -87,6 +87,7 @@
++    get_num_fused_shared_experts,
+@@ -122,6 +123,7 @@
++    num_fusable_qwen_shared_experts,
+@@ -212,12 +214,7 @@
+-    # Resolved lazily: the flag is written by the owning model's gate before
+-    # its layers build (per runner); models without a gate see the config
+diff -- python/sglang/srt/models/qwen3_5_mtp.py
+@@ -31,6 +31,7 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py` modified +95/-12
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +30/-47; `python/sglang/srt/models/qwen3_5_mtp.py` modified +14/-16; `python/sglang/srt/models/qwen3_5_text.py` modified +6/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #55842 - [Refactor] layers: Move shared helpers out of model modules to their owners
+
+- 链接: https://github.com/sgl-project/sglang/pull/55842
+- 状态/时间: merged / 2026-12-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py`；关联提交 `a64280166190`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 57 个文件，+854/-1102，可读 patch 2985 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py` modified +9/-73 (82 lines); hunks: -1,18 +1,5; -30,14 +17,13; symbols: TestModelOptFp4AttentionExclusion, test_moe_only_checkpoint_excludes_attention, test_uniform_w4a4_checkpoint_quantizes_attention，涉及 `TestModelOptFp4AttentionExclusion, test_moe_only_checkpoint_excludes_attention, test_uniform_w4a4_checkpoint_quantizes_attention`；`python/sglang/srt/models/qwen3_5.py` modified +8/-6 (14 lines); hunks: -94,7 +94,14; -128,12 +135,7。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py` modified +9/-73 (82 lines); hunks: -1,18 +1,5; -30,14 +17,13; symbols: TestModelOptFp4AttentionExclusion, test_moe_only_checkpoint_excludes_attention, test_uniform_w4a4_checkpoint_quantizes_attention
+  - `python/sglang/srt/models/qwen3_5.py` modified +8/-6 (14 lines); hunks: -94,7 +94,14; -128,12 +135,7
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/models/test_qwen3_5_modelopt_fp4.py
+@@ -1,18 +1,5 @@
+-"""Unit tests for modelopt_fp4 checkpoints that quantize Qwen3.5 attention.
+-Covers four things:
+-  1. ModelOptFp4Config.is_layer_excluded() decides per prefix whether attention is
+-     quantized or kept in BF16.
+-  2. RadixAttention registers k_scale/v_scale when built with a quant_config that
+-     declares kv_cache_quant_algo; without them, baked KV scales have nowhere to
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -94,7 +94,14 @@
++from sglang.srt.layers.qk_norm import (
++    fused_qk_gemma_rmsnorm,
++    fused_qk_gemma_rmsnorm_with_gate,
++)
++from sglang.srt.layers.quantization.silu_fp4_quant_fusion import (
++    maybe_enable_silu_fp4_quant_fusion,
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py` modified +9/-73
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +8/-6
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #55847 - [Refactor] aiter: Decide whether AITER is on in one use_aiter() helper
+
+- 链接: https://github.com/sgl-project/sglang/pull/55847
+- 状态/时间: merged / 2026-12-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `f59ded83a258`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 77 个文件，+254/-199，可读 patch 1807 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +2/-1 (3 lines); hunks: -156,6 +156,7; -170,7 +171,7。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +2/-1 (3 lines); hunks: -156,6 +156,7; -170,7 +171,7
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -156,6 +156,7 @@
++from sglang.srt.utils.aiter import use_aiter
+@@ -170,7 +171,7 @@
+-_use_aiter = get_bool_env_var("SGLANG_USE_AITER") and _is_hip
++_use_aiter = use_aiter()
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +2/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #51579 - [Fix] qwen3_5: Map fused expert scale tensors in the VL MoE loader
+
+- 链接: https://github.com/sgl-project/sglang/pull/51579
+- 状态/时间: merged / 2026-12-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `test/registered/unit/models/test_qwen3_5_packed_weight_loader.py`；关联提交 `fc22d8c1eb8d`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+57/-4，可读 patch 81 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_qwen3_5_packed_weight_loader.py` modified +54/-1 (55 lines); hunks: -19,7 +19,11; -129,5 +133,54 @@ def original_loader(p, chunk, shard_id):; symbols: _make_mock_module, original_loader, TestFusedExpertScaleLoading, test_scale_tensor_loads_without_its_weight_tensor，涉及 `_make_mock_module, original_loader, TestFusedExpertScaleLoading`；`python/sglang/srt/models/qwen3_5.py` modified +3/-3 (6 lines); hunks: -2838,9 +2838,9 @@ def load_fused_expert_weights(; symbols: load_fused_expert_weights，涉及 `load_fused_expert_weights`。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_qwen3_5_packed_weight_loader.py` modified +54/-1 (55 lines); hunks: -19,7 +19,11; -129,5 +133,54 @@ def original_loader(p, chunk, shard_id):; symbols: _make_mock_module, original_loader, TestFusedExpertScaleLoading, test_scale_tensor_loads_without_its_weight_tensor
+  - `python/sglang/srt/models/qwen3_5.py` modified +3/-3 (6 lines); hunks: -2838,9 +2838,9 @@ def load_fused_expert_weights(; symbols: load_fused_expert_weights
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/models/test_qwen3_5_packed_weight_loader.py
+@@ -19,7 +19,11 @@
+-from sglang.srt.models.qwen3_5 import Qwen3_5GatedDeltaNet
++from sglang.srt.models.qwen3_5 import (
++    Qwen3_5GatedDeltaNet,
++    Qwen3_5MoeForConditionalGeneration,
++)
++from sglang.test.test_utils import CustomTestCase
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -2838,9 +2838,9 @@ def load_fused_expert_weights(
+-                if name.endswith("experts.gate_up_proj") or name.endswith(
+-                    "experts.down_proj"
+-                ):
++                # Substring match: fused expert scales carry a suffix
++                # (e.g. `experts.gate_up_proj_scale_inv`).
++                if "experts.gate_up_proj" in name or "experts.down_proj" in name:
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_qwen3_5_packed_weight_loader.py` modified +54/-1
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +3/-3
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_qwen3_5_packed_weight_loader.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #54135 - [Doc] [Ascend] cookbook: Add Atlas A3 deployment for Qwen3.5
+
+- 链接: https://github.com/sgl-project/sglang/pull/54135
+- 状态/时间: merged / 2026-12-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx`；关联提交 `f61c8c97cdde`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+107/-6，可读 patch 195 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +81/-5 (86 lines); hunks: -37,6 +37,62 @@ export const Qwen35Deployment = () => {; -68,7 +124,10 @@ export const Qwen35Deployment = () => {；`docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +26/-1 (27 lines); hunks: -112,9 +112,11 @@ docker pull lmsysorg/sglang-rocm:v0.5.23-rocm720-mi35x-2026...; -380,6 +382,29 @@ A few notes on the command:。
+- 代码 diff 细节:
+  - `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +81/-5 (86 lines); hunks: -37,6 +37,62 @@ export const Qwen35Deployment = () => {; -68,7 +124,10 @@ export const Qwen35Deployment = () => {
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +26/-1 (27 lines); hunks: -112,9 +112,11 @@ docker pull lmsysorg/sglang-rocm:v0.5.23-rocm720-mi35x-2026...; -380,6 +382,29 @@ A few notes on the command:
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/autoregressive/qwen35-deployment.jsx
+@@ -37,6 +37,62 @@ export const Qwen35Deployment = () => {
++  // Atlas A3 single-node PD mixed recipe (3.5K input, 1.5K output).
++  const ascendA3Command = String.raw`MODEL_PATH=/path/to/model-weights
++unset https_proxy http_proxy HTTPS_PROXY HTTP_PROXY ASCEND_LAUNCH_BLOCKING
++source /usr/local/Ascend/cann/set_env.sh
++source /usr/local/Ascend/nnal/atb/set_env.sh
++export PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
+@@ -112,9 +112,11 @@ docker pull lmsysorg/sglang-rocm:v0.5.23-rocm720-mi35x-20261109
++For the Atlas A3 setup and the quantized checkpoint, see [Ascend NPU deployment](#3-4-ascend-npu-deployment).
+-This section provides deployment configurations optimized for different hardware platforms including NVIDIA GPUs, AMD GPUs, Intel Arc Pro B-Series GPUs(codename: BMG (Battlemage))
++This section provides deployment configurations optimized for different hardware platforms including NVIDIA GPUs, AMD GPUs, Intel Arc Pro B-Series GPUs(codename: BMG (Battlemage))
+@@ -380,6 +382,29 @@ A few notes on the command:
++### 3.4 Ascend NPU deployment
++This recipe serves Qwen3.5-397B-A17B in PD mixed mode, with prefill and decode on one Atlas A3 node. Use **8 physical cards** with **16 visible NPU devices** (two dies per card) a
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +81/-5; `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +26/-1
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
 ## 补漏结论
 

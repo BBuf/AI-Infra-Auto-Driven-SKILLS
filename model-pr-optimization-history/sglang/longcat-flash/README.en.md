@@ -4,23 +4,24 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Meituan/LongCat-2.0.mdx` | no direct PR-number commit |
-| `docs/src/snippets/configs/meituan-longcat/longcat-2.0-benchmarks.jsx` | no direct PR-number commit |
-| `docs/src/snippets/configs/meituan-longcat/longcat-2.0.jsx` | no direct PR-number commit |
+| `docs/cookbook/autoregressive/Meituan/LongCat-2.0.mdx` | no retained PR matched this path |
+| `docs/src/snippets/configs/LongCat/longcat-image.jsx` | no retained PR matched this path |
+| `docs/src/snippets/configs/meituan-longcat/longcat-2.0-benchmarks.jsx` | no retained PR matched this path |
+| `docs/src/snippets/configs/meituan-longcat/longcat-2.0.jsx` | no retained PR matched this path |
+| `python/sglang/cli/_commands/meituan-longcat--LongCat-2.0-FP8.json` | no retained PR matched this path |
 | `python/sglang/srt/configs/longcat_flash.py` | [#9824](https://github.com/sgl-project/sglang/pull/9824), [#17838](https://github.com/sgl-project/sglang/pull/17838), [#30275](https://github.com/sgl-project/sglang/pull/30275) |
-| `python/sglang/srt/models/longcat_flash.py` | [#9824](https://github.com/sgl-project/sglang/pull/9824), [#9916](https://github.com/sgl-project/sglang/pull/9916), [#14007](https://github.com/sgl-project/sglang/pull/14007), [#14161](https://github.com/sgl-project/sglang/pull/14161), [#17838](https://github.com/sgl-project/sglang/pull/17838), [#30247](https://github.com/sgl-project/sglang/pull/30247), [#30275](https://github.com/sgl-project/sglang/pull/30275), [#31311](https://github.com/sgl-project/sglang/pull/31311), [#40799](https://github.com/sgl-project/sglang/pull/40799), [#41436](https://github.com/sgl-project/sglang/pull/41436) |
-| `python/sglang/srt/models/longcat_flash_nextn.py` | [#9824](https://github.com/sgl-project/sglang/pull/9824), [#9916](https://github.com/sgl-project/sglang/pull/9916), [#32125](https://github.com/sgl-project/sglang/pull/32125) |
-| `test/registered/e2e/models_large/test_longcat_flash_lite_fp8.py` | no direct PR-number commit |
-| `test/registered/unit/layer_boundary/test_longcat_flash_shortcut.py` | no direct PR-number commit |
-| `test/registered/unit/models/test_longcat_flash_router_hpc_gemm.py` | [#30247](https://github.com/sgl-project/sglang/pull/30247) |
+| `python/sglang/srt/models/longcat_flash.py` | [#9824](https://github.com/sgl-project/sglang/pull/9824), [#9916](https://github.com/sgl-project/sglang/pull/9916), [#14007](https://github.com/sgl-project/sglang/pull/14007), [#14161](https://github.com/sgl-project/sglang/pull/14161), [#17838](https://github.com/sgl-project/sglang/pull/17838), [#30247](https://github.com/sgl-project/sglang/pull/30247), [#30275](https://github.com/sgl-project/sglang/pull/30275), [#31311](https://github.com/sgl-project/sglang/pull/31311), [#40799](https://github.com/sgl-project/sglang/pull/40799), [#41436](https://github.com/sgl-project/sglang/pull/41436), [#47917](https://github.com/sgl-project/sglang/pull/47917) |
+| `python/sglang/srt/models/longcat_flash_nextn.py` | [#9824](https://github.com/sgl-project/sglang/pull/9824), [#9916](https://github.com/sgl-project/sglang/pull/9916), [#32125](https://github.com/sgl-project/sglang/pull/32125), [#47917](https://github.com/sgl-project/sglang/pull/47917) |
+| `test/registered/e2e/models_large/test_longcat_flash_lite_fp8.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 11
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git-traced PRs: 12
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 11
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 12
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -37,6 +38,7 @@
 | 2026-07-24 | [#32125](https://github.com/sgl-project/sglang/pull/32125) | merged | ci: add LongCat-Flash-Lite-FP8 8-GPU nightly test + fix NextN rope_theta | `python/sglang/srt/models/longcat_flash_nextn.py` |
 | 2026-09-23 | [#40799](https://github.com/sgl-project/sglang/pull/40799) | merged | [Fix] Avoid duplicate residual in LongCat MoE shortcut | `python/sglang/srt/models/longcat_flash.py` |
 | 2026-09-27 | [#41436](https://github.com/sgl-project/sglang/pull/41436) | merged | [Fix] LongCat-Flash under attention DP: branch and merge the dense FFNs through the communicators | `python/sglang/srt/models/longcat_flash.py` |
+| 2026-11-10 | [#47917](https://github.com/sgl-project/sglang/pull/47917) | merged | [Feat] [NPU] longcat: Support Longcat2.0 for arch22 NPU | `python/sglang/srt/models/longcat_flash.py`, `python/sglang/srt/models/longcat_flash_nextn.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -379,6 +381,42 @@ diff -- python/sglang/srt/models/longcat_flash.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/longcat_flash.py` modified +21/-56
 - Risk and verification: The diff ships test coverage in `test/registered/unit/layers/test_communicator_ffn_exit.py`, `test/registered/unit/layers/test_declared_decoder_boundary.py`, `test/registered/unit/models/test_longcat_flash_shortcut.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #47917 - [Feat] [NPU] longcat: Support Longcat2.0 for arch22 NPU
+
+- Link: https://github.com/sgl-project/sglang/pull/47917
+- Status/date: merged / 2026-11-10
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/longcat_flash.py`, `python/sglang/srt/models/longcat_flash_nextn.py`; associated commits `2d93fbfe5115`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +376/-72, 839 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/longcat_flash.py` modified +56/-8 (64 lines); hunks: -32,6 +32,7; -42,7 +43,6; symbols: __init__, forward, touching `__init__, forward`; `python/sglang/srt/models/longcat_flash_nextn.py` modified +54/-8 (62 lines); hunks: -43,6 +43,7; -78,7 +79,7; symbols: __init__, forward, LongcatFlashModelNextN, touching `__init__, forward, LongcatFlashModelNextN`.
+- Code diff details:
+  - `python/sglang/srt/models/longcat_flash.py` modified +56/-8 (64 lines); hunks: -32,6 +32,7; -42,7 +43,6; symbols: __init__, forward
+  - `python/sglang/srt/models/longcat_flash_nextn.py` modified +54/-8 (62 lines); hunks: -43,6 +43,7; -78,7 +79,7; symbols: __init__, forward, LongcatFlashModelNextN
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/longcat_flash.py
+@@ -32,6 +32,7 @@
++import re
+@@ -42,7 +43,6 @@
+-from sglang.kernels.ops.moe.ep_moe_kernels import zero_experts_compute_triton
+@@ -59,6 +59,7 @@
++from sglang.srt.layers.layer_boundary.ops import move_rows
+@@ -72,6 +73,7 @@
+diff -- python/sglang/srt/models/longcat_flash_nextn.py
+@@ -43,6 +43,7 @@
++from sglang.srt.layers.attention.index_topk_share import IndexTopKShareState
+@@ -78,7 +79,7 @@
+-from sglang.srt.runtime_context import get_stream
++from sglang.srt.runtime_context import get_parallel, get_stream
+@@ -145,11 +146,16 @@ def __init__(
+-            quant_config=quant_config,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/longcat_flash.py` modified +56/-8; `python/sglang/srt/models/longcat_flash_nextn.py` modified +54/-8
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/longcat_flash.py`, `python/sglang/srt/models/longcat_flash_nextn.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

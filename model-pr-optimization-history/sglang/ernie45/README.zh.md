@@ -4,22 +4,24 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Ernie/Ernie4.5-VL.mdx` | 无直接 PR 号提交 |
-| `docs/cookbook/autoregressive/Ernie/Ernie4.5.mdx` | 无直接 PR 号提交 |
+| `docs/cookbook/autoregressive/Baidu/Ernie4.5-VL.mdx` | [#48546](https://github.com/sgl-project/sglang/pull/48546) |
+| `docs/cookbook/autoregressive/Baidu/Ernie4.5.mdx` | [#48546](https://github.com/sgl-project/sglang/pull/48546) |
 | `python/sglang/srt/arg_groups/model_overrides/ernie45_vl.py` | [#42303](https://github.com/sgl-project/sglang/pull/42303) |
 | `python/sglang/srt/models/ernie4.py` | [#7657](https://github.com/sgl-project/sglang/pull/7657), [#26038](https://github.com/sgl-project/sglang/pull/26038), [#35222](https://github.com/sgl-project/sglang/pull/35222) |
 | `python/sglang/srt/models/ernie45_moe_vl.py` | [#15679](https://github.com/sgl-project/sglang/pull/15679), [#42303](https://github.com/sgl-project/sglang/pull/42303), [#42304](https://github.com/sgl-project/sglang/pull/42304) |
 | `python/sglang/srt/models/ernie45_vl.py` | [#15679](https://github.com/sgl-project/sglang/pull/15679), [#19743](https://github.com/sgl-project/sglang/pull/19743) |
 | `python/sglang/srt/models/ernie4_eagle.py` | [#7657](https://github.com/sgl-project/sglang/pull/7657) |
 | `python/sglang/srt/multimodal/processors/ernie45_vl.py` | [#15679](https://github.com/sgl-project/sglang/pull/15679) |
+| `test/manual/models/test_ernie45_vl_visual_mask.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 7
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- git 追溯 PR 数: 8
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 7
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 8
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -32,6 +34,7 @@
 | 2026-08-27 | [#35222](https://github.com/sgl-project/sglang/pull/35222) | merged | [CPU] Enable ERNIE models on CPU | `python/sglang/srt/models/ernie4.py` |
 | 2026-10-03 | [#42303](https://github.com/sgl-project/sglang/pull/42303) | merged | [Fix] EXAONE and ERNIE 4.5 VL MoE architecture, backend and PP issues | `python/sglang/srt/models/ernie45_moe_vl.py`, `python/sglang/srt/arg_groups/model_overrides/ernie45_vl.py` |
 | 2026-10-03 | [#42304](https://github.com/sgl-project/sglang/pull/42304) | merged | [Refactor] Build the ERNIE 4.5 VL MoE and EXAONE MoE decoders from stage boundaries | `python/sglang/srt/models/ernie45_moe_vl.py` |
+| 2026-11-05 | [#48546](https://github.com/sgl-project/sglang/pull/48546) | merged | [Doc] cookbook: Add ERNIE-5.5-Flash deployment recipes | `docs/cookbook/autoregressive/Baidu/Ernie4.5-VL.mdx`, `docs/cookbook/autoregressive/Baidu/Ernie4.5.mdx` |
 
 ## 逐 PR diff 审计卡
 
@@ -250,6 +253,27 @@ diff -- python/sglang/srt/models/ernie45_moe_vl.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/ernie45_moe_vl.py` modified +66/-58
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/ernie45_moe_vl.py`, `python/sglang/srt/models/exaone_moe.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #48546 - [Doc] cookbook: Add ERNIE-5.5-Flash deployment recipes
+
+- 链接: https://github.com/sgl-project/sglang/pull/48546
+- 状态/时间: merged / 2026-11-05
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Baidu/Ernie4.5-VL.mdx`, `docs/cookbook/autoregressive/Baidu/Ernie4.5.mdx`；关联提交 `e3b64bf2a13a`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 11 个文件，+616/-10，可读 patch 682 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Baidu/Ernie4.5-VL.mdx` renamed +0/-0 (0 lines)；`docs/cookbook/autoregressive/Baidu/Ernie4.5.mdx` renamed +0/-0 (0 lines)。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Baidu/Ernie4.5-VL.mdx` renamed +0/-0 (0 lines)
+  - `docs/cookbook/autoregressive/Baidu/Ernie4.5.mdx` renamed +0/-0 (0 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Baidu/Ernie4.5-VL.mdx` renamed +0/-0; `docs/cookbook/autoregressive/Baidu/Ernie4.5.mdx` renamed +0/-0
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Baidu/Ernie4.5-VL.mdx`, `docs/cookbook/autoregressive/Baidu/Ernie4.5.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
 ## 补漏结论
 

@@ -4,44 +4,48 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx` | no direct PR-number commit |
+| `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx` | [#45612](https://github.com/sgl-project/sglang/pull/45612) |
 | `docs/cookbook/autoregressive/Xiaomi/MiMo-V2.5.mdx` | [#40622](https://github.com/sgl-project/sglang/pull/40622) |
 | `docs/cookbook/autoregressive/Xiaomi/MiMo-V2.6.mdx` | [#40622](https://github.com/sgl-project/sglang/pull/40622), [#40969](https://github.com/sgl-project/sglang/pull/40969) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/mimo_v2_5_pro.mdx` | [#40577](https://github.com/sgl-project/sglang/pull/40577) |
-| `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/mimo_v2_flash.mdx` | no direct PR-number commit |
-| `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/mimo_v2_flash.mdx` | no direct PR-number commit |
-| `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx` | no direct PR-number commit |
-| `docs/src/snippets/autoregressive/mimo-v25-deployment.jsx` | no direct PR-number commit |
+| `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/mimo_v2_flash.mdx` | no retained PR matched this path |
+| `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/mimo_v2_5_pro.mdx` | no retained PR matched this path |
+| `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/mimo_v2_flash.mdx` | no retained PR matched this path |
+| `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx` | [#45612](https://github.com/sgl-project/sglang/pull/45612) |
+| `docs/src/snippets/autoregressive/mimo-v25-deployment.jsx` | no retained PR matched this path |
 | `docs/src/snippets/configs/XiaomiMiMo/mimo-v2.6.jsx` | [#40622](https://github.com/sgl-project/sglang/pull/40622), [#40969](https://github.com/sgl-project/sglang/pull/40969) |
+| `python/sglang/kernels/ops/attention/mimo_local_attention.py` | [#42101](https://github.com/sgl-project/sglang/pull/42101) |
 | `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py` | [#41668](https://github.com/sgl-project/sglang/pull/41668), [#41886](https://github.com/sgl-project/sglang/pull/41886), [#42172](https://github.com/sgl-project/sglang/pull/42172) |
 | `python/sglang/srt/entrypoints/openai/transcription_adapters/mimo_v2_asr.py` | [#26278](https://github.com/sgl-project/sglang/pull/26278) |
 | `python/sglang/srt/function_call/mimo_detector.py` | [#15207](https://github.com/sgl-project/sglang/pull/15207) |
 | `python/sglang/srt/models/mimo.py` | [#6059](https://github.com/sgl-project/sglang/pull/6059) |
-| `python/sglang/srt/models/mimo_audio.py` | [#23811](https://github.com/sgl-project/sglang/pull/23811), [#26278](https://github.com/sgl-project/sglang/pull/26278), [#31343](https://github.com/sgl-project/sglang/pull/31343) |
+| `python/sglang/srt/models/mimo_audio.py` | [#23811](https://github.com/sgl-project/sglang/pull/23811), [#26278](https://github.com/sgl-project/sglang/pull/26278), [#31343](https://github.com/sgl-project/sglang/pull/31343), [#42101](https://github.com/sgl-project/sglang/pull/42101) |
 | `python/sglang/srt/models/mimo_mtp.py` | [#6059](https://github.com/sgl-project/sglang/pull/6059), [#7370](https://github.com/sgl-project/sglang/pull/7370) |
-| `python/sglang/srt/models/mimo_v2.py` | [#23808](https://github.com/sgl-project/sglang/pull/23808), [#23811](https://github.com/sgl-project/sglang/pull/23811), [#24931](https://github.com/sgl-project/sglang/pull/24931), [#25455](https://github.com/sgl-project/sglang/pull/25455), [#26278](https://github.com/sgl-project/sglang/pull/26278), [#29493](https://github.com/sgl-project/sglang/pull/29493), [#31343](https://github.com/sgl-project/sglang/pull/31343), [#37565](https://github.com/sgl-project/sglang/pull/37565), [#40448](https://github.com/sgl-project/sglang/pull/40448) |
+| `python/sglang/srt/models/mimo_v2.py` | [#23808](https://github.com/sgl-project/sglang/pull/23808), [#23811](https://github.com/sgl-project/sglang/pull/23811), [#24931](https://github.com/sgl-project/sglang/pull/24931), [#25455](https://github.com/sgl-project/sglang/pull/25455), [#26278](https://github.com/sgl-project/sglang/pull/26278), [#29493](https://github.com/sgl-project/sglang/pull/29493), [#31343](https://github.com/sgl-project/sglang/pull/31343), [#37565](https://github.com/sgl-project/sglang/pull/37565), [#40448](https://github.com/sgl-project/sglang/pull/40448), [#40888](https://github.com/sgl-project/sglang/pull/40888), [#40890](https://github.com/sgl-project/sglang/pull/40890), [#41108](https://github.com/sgl-project/sglang/pull/41108), ... (14 total) |
 | `python/sglang/srt/models/mimo_v2_asr.py` | [#26278](https://github.com/sgl-project/sglang/pull/26278), [#31343](https://github.com/sgl-project/sglang/pull/31343) |
 | `python/sglang/srt/models/mimo_v2_nextn.py` | [#23808](https://github.com/sgl-project/sglang/pull/23808), [#23811](https://github.com/sgl-project/sglang/pull/23811) |
-| `python/sglang/srt/models/mimo_vl.py` | [#23811](https://github.com/sgl-project/sglang/pull/23811), [#29994](https://github.com/sgl-project/sglang/pull/29994), [#31343](https://github.com/sgl-project/sglang/pull/31343) |
+| `python/sglang/srt/models/mimo_vl.py` | [#23811](https://github.com/sgl-project/sglang/pull/23811), [#29994](https://github.com/sgl-project/sglang/pull/29994), [#31343](https://github.com/sgl-project/sglang/pull/31343), [#40888](https://github.com/sgl-project/sglang/pull/40888) |
 | `python/sglang/srt/multimodal/processors/mimo_audio.py` | [#26278](https://github.com/sgl-project/sglang/pull/26278), [#41667](https://github.com/sgl-project/sglang/pull/41667) |
-| `python/sglang/srt/multimodal/processors/mimo_v2.py` | [#23811](https://github.com/sgl-project/sglang/pull/23811), [#24931](https://github.com/sgl-project/sglang/pull/24931), [#25588](https://github.com/sgl-project/sglang/pull/25588), [#26278](https://github.com/sgl-project/sglang/pull/26278), [#41667](https://github.com/sgl-project/sglang/pull/41667) |
-| `python/sglang/srt/multimodal/processors/mimo_v2_asr.py` | [#26278](https://github.com/sgl-project/sglang/pull/26278) |
+| `python/sglang/srt/multimodal/processors/mimo_v2.py` | [#23811](https://github.com/sgl-project/sglang/pull/23811), [#24931](https://github.com/sgl-project/sglang/pull/24931), [#25588](https://github.com/sgl-project/sglang/pull/25588), [#26278](https://github.com/sgl-project/sglang/pull/26278), [#40888](https://github.com/sgl-project/sglang/pull/40888), [#41667](https://github.com/sgl-project/sglang/pull/41667) |
+| `python/sglang/srt/multimodal/processors/mimo_v2_asr.py` | [#26278](https://github.com/sgl-project/sglang/pull/26278), [#54224](https://github.com/sgl-project/sglang/pull/54224) |
 | `test/manual/ascend/llm_models/test_npu_mimo_v2_5_pro_fp4_dflash.py` | [#37565](https://github.com/sgl-project/sglang/pull/37565) |
 | `test/manual/ascend/llm_models/test_npu_mimo_v2_5_w8a8.py` | [#29131](https://github.com/sgl-project/sglang/pull/29131) |
 | `test/manual/ascend/llm_models/test_npu_mimo_v2_flash.py` | [#28223](https://github.com/sgl-project/sglang/pull/28223) |
-| `test/registered/e2e/models/test_mimo_v2.py` | no direct PR-number commit |
-| `test/registered/e2e/models/test_mimo_v2_flash.py` | no direct PR-number commit |
-| `test/registered/npu/llm_models/test_npu_mimo_7b_rl.py` | no direct PR-number commit |
-| `test/registered/npu/vlm_models/test_npu_mimo_vl_7b_rl.py` | no direct PR-number commit |
-| `test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_mimo.py` | no direct PR-number commit |
+| `test/registered/e2e/models/test_mimo_v2.py` | no retained PR matched this path |
+| `test/registered/e2e/models/test_mimo_v2_flash.py` | no retained PR matched this path |
+| `test/registered/npu/llm_models/test_npu_mimo_7b_rl.py` | no retained PR matched this path |
+| `test/registered/npu/vlm_models/test_npu_mimo_vl_7b_rl.py` | no retained PR matched this path |
+| `test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_mimo.py` | no retained PR matched this path |
+| `test/registered/unit/models/test_mimo_fused_qkv_loader_layout.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 23
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git-traced PRs: 31
 - Extra PRs preserved from existing docs: 23
-- Total PRs in this document: 46
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 54
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -90,9 +94,17 @@
 | 2026-09-21 | [#40622](https://github.com/sgl-project/sglang/pull/40622) | merged | Add MiMo-V2.6 cookbook | `docs/src/snippets/configs/XiaomiMiMo/mimo-v2.6.jsx`, `docs/cookbook/autoregressive/Xiaomi/MiMo-V2.6.mdx`, `docs/cookbook/autoregressive/Xiaomi/MiMo-V2.5.mdx` |
 | 2026-09-23 | [#40969](https://github.com/sgl-project/sglang/pull/40969) | merged | [Doc] Add H200 recipes to MiMo-V2.6 cookbook | `docs/src/snippets/configs/XiaomiMiMo/mimo-v2.6.jsx`, `docs/cookbook/autoregressive/Xiaomi/MiMo-V2.6.mdx` |
 | 2026-09-30 | [#41667](https://github.com/sgl-project/sglang/pull/41667) | merged | [Fix] Keep MiMo-V2 processor available without TorchCodec | `python/sglang/srt/multimodal/processors/mimo_audio.py`, `python/sglang/srt/multimodal/processors/mimo_v2.py` |
-| 2026-10-01 | [#41886](https://github.com/sgl-project/sglang/pull/41886) | merged | [Perf] Use FA4 by default for MiMo on SM100 | `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py` |
 | 2026-10-01 | [#41668](https://github.com/sgl-project/sglang/pull/41668) | merged | [Fix] Select the MXFP4 MoE runner for MiMo-V2 packed experts on SM100 | `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py` |
+| 2026-10-01 | [#41886](https://github.com/sgl-project/sglang/pull/41886) | merged | [Perf] Use FA4 by default for MiMo on SM100 | `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py` |
 | 2026-10-02 | [#42172](https://github.com/sgl-project/sglang/pull/42172) | merged | [Fix] Select the Marlin MoE runner for MiMo-V2 packed MXFP4 experts on SM90 | `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py` |
+| 2026-10-05 | [#42101](https://github.com/sgl-project/sglang/pull/42101) | merged | [Perf] Optimize MiMo local audio attention on Hopper | `python/sglang/srt/models/mimo_audio.py`, `python/sglang/kernels/ops/attention/mimo_local_attention.py` |
+| 2026-10-06 | [#40888](https://github.com/sgl-project/sglang/pull/40888) | merged | fix(mimo-vl): keep multimodal features when capturing aux hidden states, and correct vision preprocessing | `python/sglang/srt/models/mimo_v2.py`, `python/sglang/srt/multimodal/processors/mimo_v2.py`, `python/sglang/srt/models/mimo_vl.py` |
+| 2026-10-14 | [#43639](https://github.com/sgl-project/sglang/pull/43639) | merged | [Perf] Enable native MXFP4 routing and CuTeDSL fusion for MiMo | `python/sglang/srt/models/mimo_v2.py` |
+| 2026-10-15 | [#43106](https://github.com/sgl-project/sglang/pull/43106) | merged | Fuse MiMo verification RoPE and KV cache writes | `python/sglang/srt/models/mimo_v2.py` |
+| 2026-10-31 | [#40890](https://github.com/sgl-project/sglang/pull/40890) | merged | [Perf] [NPU] mimo: fold attention_value_scale into o_proj weights | `python/sglang/srt/models/mimo_v2.py` |
+| 2026-11-05 | [#41108](https://github.com/sgl-project/sglang/pull/41108) | merged | [Perf] mimo-v2: Optimize router GEMM with the HPC-Ops bf16xfp32 kernel | `python/sglang/srt/models/mimo_v2.py` |
+| 2026-12-03 | [#54224](https://github.com/sgl-project/sglang/pull/54224) | merged | [Fix] multimodal: Preserve token IDs in MiMo-ASR audio prompts | `python/sglang/srt/multimodal/processors/mimo_v2_asr.py` |
+| 2026-12-07 | [#45612](https://github.com/sgl-project/sglang/pull/45612) | merged | [Doc] [NPU] cookbook: add A3 deployment scenarios to MiMo-V2-Flash | `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx`, `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1547,32 +1559,6 @@ diff -- python/sglang/srt/multimodal/processors/mimo_v2.py
   - runtime: `python/sglang/srt/multimodal/processors/mimo_audio.py` modified +5/-2; `python/sglang/srt/multimodal/processors/mimo_v2.py` modified +6/-1
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/multimodal/processors/mimo_audio.py`, `python/sglang/srt/multimodal/processors/mimo_v2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
-### PR #41886 - [Perf] Use FA4 by default for MiMo on SM100
-
-- Link: https://github.com/sgl-project/sglang/pull/41886
-- Status/date: merged / 2026-10-01
-- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py`; associated commits `a702970ecbb7`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +32/-6, 74 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py` modified +5/-0 (5 lines); hunks: -5,6 +5,7; -22,6 +23,10 @@ def _mimo_v2_overrides(server_args: Any, hf_config: Any) -> d...; symbols: _mimo_v2_overrides, touching `_mimo_v2_overrides`.
-- Code diff details:
-  - `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py` modified +5/-0 (5 lines); hunks: -5,6 +5,7; -22,6 +23,10 @@ def _mimo_v2_overrides(server_args: Any, hf_config: Any) -> d...; symbols: _mimo_v2_overrides
-- Key code excerpts:
-
-```diff
-diff -- python/sglang/srt/arg_groups/model_overrides/mimo_v2.py
-@@ -5,6 +5,7 @@
-+    is_attention_backend_not_set,
-@@ -22,6 +23,10 @@ def _mimo_v2_overrides(server_args: Any, hf_config: Any) -> dict:
-+    if get_platform().is_sm100 and is_attention_backend_not_set(cfg):
-+        overrides["attention_backend"] = "fa4"
-+        logger.info("MiMoV2 on SM100: attention_backend=fa4.")
-```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py` modified +5/-0
-- Risk and verification: The diff ships test coverage in `test/registered/unit/test_model_overrides.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #41668 - [Fix] Select the MXFP4 MoE runner for MiMo-V2 packed experts on SM100
 
 - Link: https://github.com/sgl-project/sglang/pull/41668
@@ -1598,6 +1584,32 @@ diff -- python/sglang/srt/arg_groups/model_overrides/mimo_v2.py
 
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py` modified +15/-4
+- Risk and verification: The diff ships test coverage in `test/registered/unit/test_model_overrides.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #41886 - [Perf] Use FA4 by default for MiMo on SM100
+
+- Link: https://github.com/sgl-project/sglang/pull/41886
+- Status/date: merged / 2026-10-01
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py`; associated commits `a702970ecbb7`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +32/-6, 74 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py` modified +5/-0 (5 lines); hunks: -5,6 +5,7; -22,6 +23,10 @@ def _mimo_v2_overrides(server_args: Any, hf_config: Any) -> d...; symbols: _mimo_v2_overrides, touching `_mimo_v2_overrides`.
+- Code diff details:
+  - `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py` modified +5/-0 (5 lines); hunks: -5,6 +5,7; -22,6 +23,10 @@ def _mimo_v2_overrides(server_args: Any, hf_config: Any) -> d...; symbols: _mimo_v2_overrides
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/arg_groups/model_overrides/mimo_v2.py
+@@ -5,6 +5,7 @@
++    is_attention_backend_not_set,
+@@ -22,6 +23,10 @@ def _mimo_v2_overrides(server_args: Any, hf_config: Any) -> dict:
++    if get_platform().is_sm100 and is_attention_backend_not_set(cfg):
++        overrides["attention_backend"] = "fa4"
++        logger.info("MiMoV2 on SM100: attention_backend=fa4.")
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py` modified +5/-0
 - Risk and verification: The diff ships test coverage in `test/registered/unit/test_model_overrides.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #42172 - [Fix] Select the Marlin MoE runner for MiMo-V2 packed MXFP4 experts on SM90
@@ -1626,6 +1638,252 @@ diff -- python/sglang/srt/arg_groups/model_overrides/mimo_v2.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py` modified +9/-0
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #42101 - [Perf] Optimize MiMo local audio attention on Hopper
+
+- Link: https://github.com/sgl-project/sglang/pull/42101
+- Status/date: merged / 2026-10-05
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/attention/mimo_local_attention.py`, `python/sglang/srt/models/mimo_audio.py`; associated commits `abd6c374c71c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +181/-0, 209 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/mimo_audio.py` modified +66/-0 (66 lines); hunks: -14,8 +14,13; -26,10 +31,58; symbols: _mimo_local_attention_forward, _compute_default_rope_parameters, build_audio_encoder, touching `_mimo_local_attention_forward, _compute_default_rope_parameters, build_audio_encoder`; `python/sglang/kernels/ops/attention/mimo_local_attention.py` added +115/-0 (115 lines); hunks: -0,0 +1,115; symbols: _mimo_local_attention_kernel, mimo_local_attention, touching `_mimo_local_attention_kernel, mimo_local_attention`.
+- Code diff details:
+  - `python/sglang/srt/models/mimo_audio.py` modified +66/-0 (66 lines); hunks: -14,8 +14,13; -26,10 +31,58; symbols: _mimo_local_attention_forward, _compute_default_rope_parameters, build_audio_encoder
+  - `python/sglang/kernels/ops/attention/mimo_local_attention.py` added +115/-0 (115 lines); hunks: -0,0 +1,115; symbols: _mimo_local_attention_kernel, mimo_local_attention
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/mimo_audio.py
+@@ -14,8 +14,13 @@
++from transformers import AttentionInterface
++from transformers.masking_utils import (
++    ALL_MASK_ATTENTION_FUNCTIONS,
++    AttentionMaskInterface,
++)
+@@ -26,10 +31,58 @@
+diff -- python/sglang/kernels/ops/attention/mimo_local_attention.py
+@@ -0,0 +1,115 @@
++"""Attention for MiMo's independent groups of at most four audio tokens."""
++import torch
++import triton
++import triton.language as tl
++@triton.jit
++def _mimo_local_attention_kernel(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/mimo_audio.py` modified +66/-0; `python/sglang/kernels/ops/attention/mimo_local_attention.py` added +115/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/mimo_audio.py`, `python/sglang/kernels/ops/attention/mimo_local_attention.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #40888 - fix(mimo-vl): keep multimodal features when capturing aux hidden states, and correct vision preprocessing
+
+- Link: https://github.com/sgl-project/sglang/pull/40888
+- Status/date: merged / 2026-10-06
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/mimo_v2.py`, `python/sglang/srt/models/mimo_vl.py`, `python/sglang/srt/multimodal/processors/mimo_v2.py`; associated commits `679d2851ba28`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +27/-14, 82 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/mimo_v2.py` modified +10/-11 (21 lines); hunks: -1326,16 +1326,11 @@ def forward(; -1344,13 +1339,17 @@ def forward(; symbols: forward, touching `forward`; `python/sglang/srt/multimodal/processors/mimo_v2.py` modified +10/-2 (12 lines); hunks: -214,8 +214,16 @@ def __post_init__(self):; symbols: __post_init__, touching `__post_init__`; `python/sglang/srt/models/mimo_vl.py` modified +7/-1 (8 lines); hunks: -318,6 +318,10 @@ def __init__(; -328,7 +332,9 @@ def apply_index(self, tensor: torch.Tensor, index: torch.Ten...; symbols: __init__, apply_index, _post_init, get_window_index_1d, touching `__init__, apply_index, _post_init`.
+- Code diff details:
+  - `python/sglang/srt/models/mimo_v2.py` modified +10/-11 (21 lines); hunks: -1326,16 +1326,11 @@ def forward(; -1344,13 +1339,17 @@ def forward(; symbols: forward
+  - `python/sglang/srt/multimodal/processors/mimo_v2.py` modified +10/-2 (12 lines); hunks: -214,8 +214,16 @@ def __post_init__(self):; symbols: __post_init__
+  - `python/sglang/srt/models/mimo_vl.py` modified +7/-1 (8 lines); hunks: -318,6 +318,10 @@ def __init__(; -328,7 +332,9 @@ def apply_index(self, tensor: torch.Tensor, index: torch.Ten...; symbols: __init__, apply_index, _post_init, get_window_index_1d
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/mimo_v2.py
+@@ -1326,16 +1326,11 @@ def forward(
+-        if self.capture_aux_hidden_states:
+-            hidden_states, hidden_states_before_norm, aux_hidden_states = self.model(
+-                input_ids,
+-                positions,
+-                forward_batch,
+-                input_embeds,
+diff -- python/sglang/srt/multimodal/processors/mimo_v2.py
+@@ -214,8 +214,16 @@ def __post_init__(self):
+-_QWEN2VL_PIXEL_MEAN = torch.Tensor([123.675, 116.28, 103.53]).view(-1, 1, 1)
+-_QWEN2VL_PIXEL_STD = torch.Tensor([58.395, 57.12, 57.375]).view(-1, 1, 1)
++# OPENAI_CLIP stats, matching Qwen2VLImageProcessor (preprocessor_config.json
++# image_mean/image_std with do_rescale 1/255). Kept in 0-255 space because
++# standardize_batch sees un-rescaled PIL tensors. ImageNet values were wrong
++# for MiMo-VL and scrambled colors.
+diff -- python/sglang/srt/models/mimo_vl.py
+@@ -318,6 +318,10 @@ def __init__(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/mimo_v2.py` modified +10/-11; `python/sglang/srt/multimodal/processors/mimo_v2.py` modified +10/-2; `python/sglang/srt/models/mimo_vl.py` modified +7/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/mimo_v2.py`, `python/sglang/srt/multimodal/processors/mimo_v2.py`, `python/sglang/srt/models/mimo_vl.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #43639 - [Perf] Enable native MXFP4 routing and CuTeDSL fusion for MiMo
+
+- Link: https://github.com/sgl-project/sglang/pull/43639
+- Status/date: merged / 2026-10-14
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/mimo_v2.py`; associated commits `c54ba66cd40f`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +203/-48, 567 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/mimo_v2.py` modified +99/-10 (109 lines); hunks: -26,6 +26,7; -37,12 +38,18; symbols: __init__, forward, forward_normal, touching `__init__, forward, forward_normal`.
+- Code diff details:
+  - `python/sglang/srt/models/mimo_v2.py` modified +99/-10 (109 lines); hunks: -26,6 +26,7; -37,12 +38,18; symbols: __init__, forward, forward_normal
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/mimo_v2.py
+@@ -26,6 +26,7 @@
++from sglang.srt.environ import envs
+@@ -37,12 +38,18 @@
++from sglang.srt.layers.flashinfer_comm_fusion import uses_cutedsl_ar_fusion
++from sglang.srt.layers.layer_boundary.fusions.cutedsl import (
++    CuteDSLFusion,
++    MoeDeferredFinalize,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/mimo_v2.py` modified +99/-10
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/mimo_v2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #43106 - Fuse MiMo verification RoPE and KV cache writes
+
+- Link: https://github.com/sgl-project/sglang/pull/43106
+- Status/date: merged / 2026-10-15
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/mimo_v2.py`; associated commits `93dbe88183df`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +283/-0, 358 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/mimo_v2.py` modified +30/-0 (30 lines); hunks: -78,6 +78,7; -801,13 +802,42 @@ def forward_core(self, intermediate_state):; symbols: forward_core, _forward_rope_store, forward, touching `forward_core, _forward_rope_store, forward`.
+- Code diff details:
+  - `python/sglang/srt/models/mimo_v2.py` modified +30/-0 (30 lines); hunks: -78,6 +78,7; -801,13 +802,42 @@ def forward_core(self, intermediate_state):; symbols: forward_core, _forward_rope_store, forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/mimo_v2.py
+@@ -78,6 +78,7 @@
++from sglang.srt.layers.rotary_embedding.base import RotaryEmbedding
+@@ -801,13 +802,42 @@ def forward_core(self, intermediate_state):
++    def _forward_rope_store(self, qkv, positions, forward_batch):
++        from sglang.srt.model_executor.forward_context import get_attn_backend
++        query = self.rotary_emb.try_bf16_rope_store(
++            qkv,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/mimo_v2.py` modified +30/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/mimo_v2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #40890 - [Perf] [NPU] mimo: fold attention_value_scale into o_proj weights
+
+- Link: https://github.com/sgl-project/sglang/pull/40890
+- Status/date: merged / 2026-10-31
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/mimo_v2.py`; associated commits `c7290006d1db`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +53/-4, 99 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/mimo_v2.py` modified +46/-3 (49 lines); hunks: -708,6 +708,9 @@ def __init__(; -785,7 +788,7 @@ def forward_prepare(; symbols: __init__, forward_prepare, _forward_rope_store, forward, touching `__init__, forward_prepare, _forward_rope_store`.
+- Code diff details:
+  - `python/sglang/srt/models/mimo_v2.py` modified +46/-3 (49 lines); hunks: -708,6 +708,9 @@ def __init__(; -785,7 +788,7 @@ def forward_prepare(; symbols: __init__, forward_prepare, _forward_rope_store, forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/mimo_v2.py
+@@ -708,6 +708,9 @@ def __init__(
++        # Set once attention_value_scale has been folded into o_proj weights,
++        # disabling the runtime V multiply (see _fold_attention_value_scale_into_o_proj).
++        self.v_scale_folded = False
+@@ -785,7 +788,7 @@ def forward_prepare(
+-        if self.v_scale is not None:
++        if self.v_scale is not None and not self.v_scale_folded:
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/mimo_v2.py` modified +46/-3
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/mimo_v2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41108 - [Perf] mimo-v2: Optimize router GEMM with the HPC-Ops bf16xfp32 kernel
+
+- Link: https://github.com/sgl-project/sglang/pull/41108
+- Status/date: merged / 2026-11-05
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/mimo_v2.py`; associated commits `fe6a8a32fd2d`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +121/-6, 179 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/mimo_v2.py` modified +27/-0 (27 lines); hunks: -23,6 +23,7; -116,6 +117,18; symbols: load_mimo_v2_qkv_proj_weight, __init__, forward, touching `load_mimo_v2_qkv_proj_weight, __init__, forward`.
+- Code diff details:
+  - `python/sglang/srt/models/mimo_v2.py` modified +27/-0 (27 lines); hunks: -23,6 +23,7; -116,6 +117,18; symbols: load_mimo_v2_qkv_proj_weight, __init__, forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/mimo_v2.py
+@@ -23,6 +23,7 @@
++from sglang.kernels.ops.gemm.bf16_fp32 import linear_bf16_fp32
+@@ -116,6 +117,18 @@
++# Minimum m (num_tokens) from which the HPC-Ops bf16xfp32 router GEMM is at
++# least as fast as cublas, benchmarked per router shape
++# (hidden_size, n_routed_experts) on H100; below it the dispatcher falls back.
++# Opt-in via SGLANG_OPT_BF16_FP32_GEMM_ALGO=hpc, for two reasons: the split
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/mimo_v2.py` modified +27/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/mimo_v2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #54224 - [Fix] multimodal: Preserve token IDs in MiMo-ASR audio prompts
+
+- Link: https://github.com/sgl-project/sglang/pull/54224
+- Status/date: merged / 2026-12-03
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/multimodal/processors/mimo_v2_asr.py`; associated commits `0cc979cbd92e`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +79/-31, 142 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/multimodal/processors/mimo_v2_asr.py` modified +79/-31 (110 lines); hunks: -113,6 +113,50 @@ def _process_contents(self, contents: List[_Content]):; -126,55 +170,59 @@ async def process_mm_data_async(; symbols: _process_contents, _split_token_ids_on_audio, _audio_content, process_mm_data_async, touching `_process_contents, _split_token_ids_on_audio, _audio_content`.
+- Code diff details:
+  - `python/sglang/srt/multimodal/processors/mimo_v2_asr.py` modified +79/-31 (110 lines); hunks: -113,6 +113,50 @@ def _process_contents(self, contents: List[_Content]):; -126,55 +170,59 @@ async def process_mm_data_async(; symbols: _process_contents, _split_token_ids_on_audio, _audio_content, process_mm_data_async
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/multimodal/processors/mimo_v2_asr.py
+@@ -113,6 +113,50 @@ def _process_contents(self, contents: List[_Content]):
++    def _split_token_ids_on_audio(self, input_ids: List[int]) -> List[List[int] | None]:
++        """Split token IDs around ``<|sosp|> <|empty|>+ <|eosp|>`` spans.
++        Text stays as the caller's original IDs; each audio span becomes ``None``.
++        """
++        start, pad, end = (
++            self.audio_start_token_id,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/multimodal/processors/mimo_v2_asr.py` modified +79/-31
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/multimodal/processors/mimo_v2_asr.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #45612 - [Doc] [NPU] cookbook: add A3 deployment scenarios to MiMo-V2-Flash
+
+- Link: https://github.com/sgl-project/sglang/pull/45612
+- Status/date: merged / 2026-12-07
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx`, `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx`; associated commits `c6d4575c1fb0`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +174/-4, 242 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx` modified +149/-4 (153 lines); hunks: -7,7 +7,8 @@ export const MiMoV2FlashDeployment = () => {; -28,6 +29,14 @@ export const MiMoV2FlashDeployment = () => {; `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx` modified +25/-0 (25 lines); hunks: -53,6 +53,12 @@ pip install sglang==0.5.6.post2.dev8005+pr.15207.g39d5bd57a \; -63,6 +69,25 @@ import { MiMoV2FlashDeployment } from "/src/snippets/autoregr....
+- Code diff details:
+  - `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx` modified +149/-4 (153 lines); hunks: -7,7 +7,8 @@ export const MiMoV2FlashDeployment = () => {; -28,6 +29,14 @@ export const MiMoV2FlashDeployment = () => {
+  - `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx` modified +25/-0 (25 lines); hunks: -53,6 +53,12 @@ pip install sglang==0.5.6.post2.dev8005+pr.15207.g39d5bd57a \; -63,6 +69,25 @@ import { MiMoV2FlashDeployment } from "/src/snippets/autoregr...
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx
+@@ -7,7 +7,8 @@ export const MiMoV2FlashDeployment = () => {
+-        { id: 'mi355x', label: 'MI355X', default: false }
++        { id: 'mi355x', label: 'MI355X', default: false },
++        { id: 'ascend-a3', label: 'A3', default: false }
+@@ -28,6 +29,14 @@ export const MiMoV2FlashDeployment = () => {
++    topology: {
++      name: 'topology',
+diff -- docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx
+@@ -53,6 +53,12 @@ pip install sglang==0.5.6.post2.dev8005+pr.15207.g39d5bd57a \
++### Ascend NPU
++On Ascend A3 Series, SGLang is deployed with the Ascend CANN software stack. Follow the [Ascend NPU installation guide](/docs/hardware-platforms/ascend-npus/getting-started/instal
++The NPU recipe uses the W8A8 INT8 weights [MiMo-V2-Flash-W8A8](https://www.modelscope.cn/models/iridiumine/MiMo-V2-Flash-W8A8) (ModelScope, 311.5 GB). Download them to a directory
+@@ -63,6 +69,25 @@ import { MiMoV2FlashDeployment } from "/src/snippets/autoregressive/mimo-v2-flas
++Ascend A3 is validated in the selector above with the 2-node PD-disaggregated recipe (1 prefill node + 1 decode node + router).
++### Ascend NPU deployment (A3 Series)
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx` modified +149/-4; `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx` modified +25/-0
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx`, `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
 ## Gap-Closure Notes
 
