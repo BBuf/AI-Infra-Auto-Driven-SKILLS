@@ -453,6 +453,10 @@ Use the concrete producer and selector when diagnosing DSA/V4.1 traces:
   DSpark cycle timing includes draft and verify work. Compute per-accepted-token
   latency from the actual accepted-token count.
 
+TensorRT-LLM's Qwen4-Exp QSA budget includes local attention layers’ index keys,
+shared position coordinates and block packing. Compare the target and a separately allocated
+MTP draft using their respective local layer counts. [Estimator change and test geometry](../model-pr-optimization-history/tensorrt_llm/qwen4-exp/README.en.md).
+
 ## Memory sizing
 
 For cold requests in an SGLang paged KV pool, use the page size resolved at
