@@ -696,6 +696,8 @@ def extract_compute_flow(
         # Build result
         op_record = {
             "op": name,
+            "pid": ev.get("pid"),
+            "tid": ev.get("tid"),
             "scope": scope,
             "input_dims": input_dims,
             "output_dims": output_dims,
@@ -722,7 +724,32 @@ def extract_compute_flow(
         valid_layers = set(range(layer_limit)) | {-1}
         results = [r for r in results if r["layer_idx"] in valid_layers]
 
+    _account_nested_products(results)
     return results
+
+
+def _account_nested_products(records):
+    """Count each synchronous ATen product once while preserving all observed calls."""
+    wrapper_end = {}
+    # Equal timestamp records can still nest. Process enclosing wrappers first.
+    products = [r for r in records if r["op"] in MATMUL_OPS and r["flops"] > 0]
+    for row in sorted(
+        products,
+        key=lambda r: (
+            r["ts_us"],
+            -r["dur_us"],
+            r["op"] not in {"aten::linear", "aten::matmul"},
+        ),
+    ):
+        thread = (row["pid"], row["tid"])
+        if None in thread or row["dur_us"] <= 0:
+            continue
+        end = row["ts_us"] + row["dur_us"]
+        active_end = wrapper_end.get(thread)
+        if active_end is not None and row["ts_us"] < active_end and end <= active_end:
+            row["accounted_flops"] = 0
+        elif row["op"] in {"aten::linear", "aten::matmul"}:
+            wrapper_end[thread] = end
 
 
 # ---------------------------------------------------------------------------
@@ -795,9 +822,10 @@ def _format_summary(ops: List[dict]) -> str:
     layer_flops: Dict[int, Dict[str, int]] = defaultdict(lambda: defaultdict(int))
 
     for op in ops:
-        cat_flops[op["category"]] += op["flops"]
+        accounted = op.get("accounted_flops", op["flops"])
+        cat_flops[op["category"]] += accounted
         cat_count[op["category"]] += 1
-        layer_flops[op["layer_idx"]][op["category"]] += op["flops"]
+        layer_flops[op["layer_idx"]][op["category"]] += accounted
 
     total_flops = sum(cat_flops.values())
 
@@ -923,7 +951,7 @@ def compare_with_template(
 
     for op in ops:
         cat = op["category"]
-        flops = op["flops"]
+        flops = op.get("accounted_flops", op["flops"])
         lidx = op["layer_idx"]
 
         # Scale FLOPs by tp for comparison with template

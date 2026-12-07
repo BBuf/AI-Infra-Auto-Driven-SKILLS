@@ -655,6 +655,18 @@ class TestMeasuredComputeFlow(unittest.TestCase):
             with self.subTest(op=op, shapes=shapes):
                 self.assertEqual(mod.compute_op_flops("aten::" + op, shapes), expected)
 
+    def test_nested_products_count_once_on_their_own_cpu_thread(self):
+        mod = load_compute_extractor()
+        def event(name, tid, ts, dur):
+            return {"cat": "cpu_op", "pid": 4, "tid": tid, "name": "aten::" + name, "ts": ts, "dur": dur,
+                    "args": {"Input Dims": [[2, 2], [2, 2]]}}
+        events = [event("mm", 1, 12, 2), event("matmul", 1, 11, 5), event("linear", 1, 10, 10),
+                  event("mm", 2, 12, 2), event("mm", 1, 20, 1)]
+        ops = mod.extract_compute_flow(events)
+        self.assertEqual([o["flops"] for o in ops], [16] * 5)
+        self.assertEqual(sum(o.get("accounted_flops", o["flops"]) for o in ops), 48)
+        self.assertIn("Total FLOPs: " + mod.fmt_flops(48), mod.format_summary(ops))
+
     def test_positive_min_flops_excludes_unknown_zero_flop_ops(self):
         mod = load_compute_extractor()
         events = [

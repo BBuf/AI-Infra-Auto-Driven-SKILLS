@@ -335,6 +335,9 @@ Shape-based FLOPs for ATen matmul use the broadcast output batch and promote
 vector operands to one row or column. For addmm and baddbmm, use the two
 matrix arguments following the bias. Linear stores its weight as output by
 input features. These are arithmetic counts for each recorded operation.
+A single logical linear can emit nested matmul and mm scopes in the same
+CPU thread. Use the outer product once when aggregating arithmetic.
+[ATen linear implementation](https://github.com/pytorch/pytorch/blob/d0f2af8b66b20da4baa50644c0cd3f887a2eae2e/aten/src/ATen/native/Linear.cpp).
 [ATen matmul dispatch](https://github.com/pytorch/pytorch/blob/d0f2af8b66b20da4baa50644c0cd3f887a2eae2e/aten/src/ATen/native/LinearAlgebra.cpp#L2022-L2192).
 
 ## DS V4.1 dispatch and numerical boundaries
