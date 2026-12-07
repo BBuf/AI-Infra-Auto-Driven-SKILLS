@@ -205,6 +205,13 @@ def test_public_release_table_reports_the_unpinned_revision(tmp_path, revision):
         ("github.com/org/code", "github.com/org/code/blob/REV/file.py", True),
         ("github.com/org/code/blob/" + "b" * 40 + "/config", "github.com/org/code/tree/REV", False),
         ("hf.co/org/model/resolve/" + "a" * 40 + "/config.json", "hf.co/org/model/tree/REV", True),
+        ("raw.githubusercontent.com/org/code/REV/file", "github.com/org/code/commit/REV", True),
+        ("github.com/org/code", "raw.githubusercontent.com/org/code/REV/config.json", True),
+        ("api.github.com/repos/org/code/contents/config.json?ref=" + "b" * 40, "github.com/org/code/tree/REV", False),
+        ("raw.githubusercontent.com/org/code/" + "b" * 40 + "/file", "github.com/org/code/commit/REV", False),
+        ("github.com/org/code", "api.github.com/repos/org/code/contents/config.json?ref=REV", True),
+        ("raw.githubusercontent.com/org/code/main/file", "raw.githubusercontent.com/org/code/main/file", False),
+        ("github.com/org/code", "api.github.com/repos/org/code/git/blobs/REV", False),
         ("hf.co/legacy", "huggingface.co/legacy/resolve/REV/config.json", True),
     ],
 )
@@ -212,7 +219,7 @@ def test_release_lock_commit_link_uses_the_source_repository(tmp_path, source, r
     write_complete_bundle(tmp_path)
     lock = tmp_path / "release-lock.md"
     table = ("| Public source | Immutable revision |\n|---|---|\n"
-             f"| https://{source} | [snapshot](https://{revision.replace('REV', 'a' * 40)}) |")
+             f"| https://{source.replace('REV', 'a' * 40)} | [snapshot](https://{revision.replace('REV', 'a' * 40)}) |")
     lock.write_text(lock.read_text().replace("All revisions are immutable.", table))
     findings = validator.validate_bundle(tmp_path, {"sgl-project/sglang"}, [])
     assert (findings == []) == valid

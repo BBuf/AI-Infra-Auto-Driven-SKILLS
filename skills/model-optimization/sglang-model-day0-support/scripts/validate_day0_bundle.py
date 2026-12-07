@@ -8,7 +8,7 @@ import json
 import re
 from pathlib import Path
 from typing import Sequence
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 REQUIRED_FILES = {
     "scope-contract.md": (
@@ -88,7 +88,8 @@ SECRET_PATTERNS = (
 )
 VALID_EVIDENCE_STATES = {"open", "merged", "closed-unmerged", "closed", "reverted"}
 GIT_URL = re.compile(
-    r"https://(?:github\.com|huggingface\.co|hf\.co)/[^\s`<>()[\]]+", re.I
+    r"https://(?:github\.com|raw\.githubusercontent\.com|api\.github\.com/repos|huggingface\.co|hf\.co)/[^\s`<>()[\]]+",
+    re.I,
 )
 COMMIT_SHA = re.compile(r"[0-9a-fA-F]{40}")
 
@@ -105,11 +106,26 @@ def _git_url_parts(url: str) -> tuple[str, str]:
     """Return repository identity and a full revision if the URL pins one."""
     parsed = urlsplit(url)
     parts = parsed.path.strip("/").split("/")
-    if parsed.hostname == "github.com":
+    if parsed.hostname in {"github.com", "raw.githubusercontent.com", "api.github.com"}:
+        if parsed.hostname == "api.github.com":
+            parts = parts[1:]  # /repos/{owner}/{repo}/contents/{path}
         if len(parts) < 2:
             return "", ""
         repo = f"github.com/{parts[0]}/{parts[1].removesuffix('.git')}".lower()
         tail = parts[2:]
+        if parsed.hostname == "raw.githubusercontent.com":
+            sha = tail[0] if len(tail) >= 2 and COMMIT_SHA.fullmatch(tail[0]) else ""
+            return repo, sha
+        if parsed.hostname == "api.github.com":
+            refs = parse_qs(parsed.query).get("ref", [])
+            if (
+                len(tail) >= 2
+                and tail[0] == "contents"
+                and len(refs) == 1
+                and COMMIT_SHA.fullmatch(refs[0])
+            ):
+                return repo, refs[0]
+            return repo, ""
         routes = {"commit", "tree", "blob", "raw"}
     else:
         kind = "models"
