@@ -4,7 +4,7 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` | [#32945](https://github.com/sgl-project/sglang/pull/32945), [#34357](https://github.com/sgl-project/sglang/pull/34357), [#35194](https://github.com/sgl-project/sglang/pull/35194), [#36245](https://github.com/sgl-project/sglang/pull/36245), [#38374](https://github.com/sgl-project/sglang/pull/38374), [#39104](https://github.com/sgl-project/sglang/pull/39104), [#39358](https://github.com/sgl-project/sglang/pull/39358), [#39572](https://github.com/sgl-project/sglang/pull/39572), [#41849](https://github.com/sgl-project/sglang/pull/41849), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#46017](https://github.com/sgl-project/sglang/pull/46017), [#46032](https://github.com/sgl-project/sglang/pull/46032), ... (18 total) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` | [#32945](https://github.com/sgl-project/sglang/pull/32945), [#34357](https://github.com/sgl-project/sglang/pull/34357), [#35194](https://github.com/sgl-project/sglang/pull/35194), [#36245](https://github.com/sgl-project/sglang/pull/36245), [#38374](https://github.com/sgl-project/sglang/pull/38374), [#39104](https://github.com/sgl-project/sglang/pull/39104), [#39358](https://github.com/sgl-project/sglang/pull/39358), [#39572](https://github.com/sgl-project/sglang/pull/39572), [#41849](https://github.com/sgl-project/sglang/pull/41849), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#46017](https://github.com/sgl-project/sglang/pull/46017), [#46032](https://github.com/sgl-project/sglang/pull/46032), ... (19 total) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_122b.mdx` | no retained PR matched this path |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_35b_a3b.mdx` | no retained PR matched this path |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_397b.mdx` | [#47990](https://github.com/sgl-project/sglang/pull/47990) |
@@ -12,7 +12,7 @@
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_5_35b_a3b.mdx` | no retained PR matched this path |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_5_397b.mdx` | no retained PR matched this path |
 | `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` | [#43083](https://github.com/sgl-project/sglang/pull/43083), [#44712](https://github.com/sgl-project/sglang/pull/44712), [#53253](https://github.com/sgl-project/sglang/pull/53253), [#53280](https://github.com/sgl-project/sglang/pull/53280) |
-| `docs/src/snippets/autoregressive/qwen35-deployment.jsx` | [#32945](https://github.com/sgl-project/sglang/pull/32945), [#34357](https://github.com/sgl-project/sglang/pull/34357), [#35445](https://github.com/sgl-project/sglang/pull/35445), [#36245](https://github.com/sgl-project/sglang/pull/36245), [#37360](https://github.com/sgl-project/sglang/pull/37360), [#38374](https://github.com/sgl-project/sglang/pull/38374), [#39104](https://github.com/sgl-project/sglang/pull/39104), [#39358](https://github.com/sgl-project/sglang/pull/39358), [#39572](https://github.com/sgl-project/sglang/pull/39572), [#40770](https://github.com/sgl-project/sglang/pull/40770), [#41849](https://github.com/sgl-project/sglang/pull/41849), [#46017](https://github.com/sgl-project/sglang/pull/46017), ... (15 total) |
+| `docs/src/snippets/autoregressive/qwen35-deployment.jsx` | [#32945](https://github.com/sgl-project/sglang/pull/32945), [#34357](https://github.com/sgl-project/sglang/pull/34357), [#35445](https://github.com/sgl-project/sglang/pull/35445), [#36245](https://github.com/sgl-project/sglang/pull/36245), [#37360](https://github.com/sgl-project/sglang/pull/37360), [#38374](https://github.com/sgl-project/sglang/pull/38374), [#39104](https://github.com/sgl-project/sglang/pull/39104), [#39358](https://github.com/sgl-project/sglang/pull/39358), [#39572](https://github.com/sgl-project/sglang/pull/39572), [#40770](https://github.com/sgl-project/sglang/pull/40770), [#41849](https://github.com/sgl-project/sglang/pull/41849), [#46017](https://github.com/sgl-project/sglang/pull/46017), ... (16 total) |
 | `python/sglang/srt/arg_groups/model_overrides/qwen3_5.py` | no retained PR matched this path |
 | `python/sglang/srt/configs/qwen3_5.py` | [#18489](https://github.com/sgl-project/sglang/pull/18489) |
 | `python/sglang/srt/models/qwen3_5.py` | [#17784](https://github.com/sgl-project/sglang/pull/17784), [#18489](https://github.com/sgl-project/sglang/pull/18489), [#18538](https://github.com/sgl-project/sglang/pull/18538), [#18544](https://github.com/sgl-project/sglang/pull/18544), [#18860](https://github.com/sgl-project/sglang/pull/18860), [#18937](https://github.com/sgl-project/sglang/pull/18937), [#19070](https://github.com/sgl-project/sglang/pull/19070), [#19220](https://github.com/sgl-project/sglang/pull/19220), [#19411](https://github.com/sgl-project/sglang/pull/19411), [#19484](https://github.com/sgl-project/sglang/pull/19484), [#19670](https://github.com/sgl-project/sglang/pull/19670), [#19767](https://github.com/sgl-project/sglang/pull/19767), ... (144 total) |
@@ -49,6 +49,7 @@
 | `test/registered/lora/test_lora_qwen3_5_4b_logprob_diff.py` | [#23594](https://github.com/sgl-project/sglang/pull/23594), [#37210](https://github.com/sgl-project/sglang/pull/37210) |
 | `test/registered/npu/accuracy/qwen3_5_9b/test_npu_qwen3_5_9b_bf16_1p_gsm8k.py` | no retained PR matched this path |
 | `test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py` | [#39047](https://github.com/sgl-project/sglang/pull/39047) |
+| `test/registered/unit/layers/attention/test_flashinfer_multi_item_scoring.py` | [#46755](https://github.com/sgl-project/sglang/pull/46755) |
 | `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` | [#39741](https://github.com/sgl-project/sglang/pull/39741) |
 | `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py` | [#31220](https://github.com/sgl-project/sglang/pull/31220), [#44491](https://github.com/sgl-project/sglang/pull/44491), [#55842](https://github.com/sgl-project/sglang/pull/55842) |
 | `test/registered/unit/models/test_qwen3_5_mtp_quant_config.py` | [#39064](https://github.com/sgl-project/sglang/pull/39064) |
@@ -60,10 +61,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
-- Git-traced PRs: 190
+- Git timeline checked through [cb342085b159](https://github.com/sgl-project/sglang/commit/cb342085b159fc20efd112958d7a9728c3c84db2) on 2026-12-08
+- Git-traced PRs: 192
 - Extra PRs preserved from existing docs: 45
-- Total PRs in this document: 235
+- Total PRs in this document: 237
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -206,8 +207,8 @@
 | 2026-08-28 | [#35341](https://github.com/sgl-project/sglang/pull/35341) | merged | [AMD][Fix] Qwen3.5: make empty-batch guard tuple-aware on fused AR+quant path | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-08-29 | [#35758](https://github.com/sgl-project/sglang/pull/35758) | merged | qwen 3.8 rebase | `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_text.py`, `python/sglang/srt/models/qwen3_5_mtp.py` |
 | 2026-08-30 | [#34446](https://github.com/sgl-project/sglang/pull/34446) | merged | [rotary] Fix the fused Qwen3.5 RoPE kernel discarding mrope height and width | `python/sglang/srt/models/qwen3_5.py` |
-| 2026-08-31 | [#23474](https://github.com/sgl-project/sglang/pull/23474) | closed | [Bugfix] Try to fix --cpu-offload-gb on hybrid linear-attn models | `test/registered/unit/utils/test_offloader_tied_params.py`, `python/sglang/srt/utils/offloader.py` |
 | 2026-08-31 | [#35805](https://github.com/sgl-project/sglang/pull/35805) | merged | [CPU] Fix weight missing issue in fused_input_proj_cpu for GPTQ INT4 for Qwen 3.5 | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-08-31 | [#23474](https://github.com/sgl-project/sglang/pull/23474) | closed | [Bugfix] Try to fix --cpu-offload-gb on hybrid linear-attn models | `test/registered/unit/utils/test_offloader_tied_params.py`, `python/sglang/srt/utils/offloader.py` |
 | 2026-09-01 | [#37360](https://github.com/sgl-project/sglang/pull/37360) | merged | docs(cookbook): enable FlashInfer GDN for Qwen3.5 B200 | `docs/src/snippets/autoregressive/qwen35-deployment.jsx` |
 | 2026-09-01 | [#35120](https://github.com/sgl-project/sglang/pull/35120) | merged | [FlashInfer v0.6.18] add FlashInfer CuTe DSL NVFP4 W4A16 mode | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-09-02 | [#37471](https://github.com/sgl-project/sglang/pull/37471) | merged | [Bugfix] Load Qwen3.5 MTP embedding under PP | `test/registered/unit/models/test_qwen3_5_pipeline_parallel.py`, `python/sglang/srt/models/qwen3_5_mtp.py` |
@@ -306,6 +307,8 @@
 | 2026-12-07 | [#55847](https://github.com/sgl-project/sglang/pull/55847) | merged | [Refactor] aiter: Decide whether AITER is on in one use_aiter() helper | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-12-07 | [#51579](https://github.com/sgl-project/sglang/pull/51579) | merged | [Fix] qwen3_5: Map fused expert scale tensors in the VL MoE loader | `test/registered/unit/models/test_qwen3_5_packed_weight_loader.py`, `python/sglang/srt/models/qwen3_5.py` |
 | 2026-12-07 | [#54135](https://github.com/sgl-project/sglang/pull/54135) | merged | [Doc] [Ascend] cookbook: Add Atlas A3 deployment for Qwen3.5 | `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
+| 2026-12-07 | [#55977](https://github.com/sgl-project/sglang/pull/55977) | merged | [Doc] [NPU] docs: pdate npu cookbook about qwen3.5 and mimo v2.5 pro | `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
+| 2026-12-07 | [#46755](https://github.com/sgl-project/sglang/pull/46755) | merged | [Fix] attention: Synchronize Qwen3.5 text MIS MRoPE positions | `test/registered/unit/layers/attention/test_flashinfer_multi_item_scoring.py`, `python/sglang/srt/layers/attention/flashinfer_backend.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -4571,28 +4574,6 @@ diff -- python/sglang/srt/models/qwen3_5.py
   - runtime: `python/sglang/srt/models/qwen3_5.py` modified +1/-0
 - Risk and verification: The diff ships test coverage in `test/registered/kernels/ops/attention/test_fused_qk_rmsnorm_rope_gate.py`, `test/registered/rotary/test_mrope_axis_map.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
-### PR #23474 - [Bugfix] Try to fix --cpu-offload-gb on hybrid linear-attn models
-
-- Link: https://github.com/sgl-project/sglang/pull/23474
-- Status/date: closed / 2026-08-31
-- Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +284/-8, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `test/registered/unit/utils/test_offloader_tied_params.py` added +199/-0 (199 lines); `python/sglang/srt/utils/offloader.py` modified +85/-8 (93 lines).
-- Code diff details:
-  - `test/registered/unit/utils/test_offloader_tied_params.py` added +199/-0 (199 lines)
-  - `python/sglang/srt/utils/offloader.py` modified +85/-8 (93 lines)
-- Key code excerpts:
-
-```diff
-No textual patch was returned by GitHub for the selected changed files.
-```
-
-- Extracted files (not manually reviewed):
-  - tests: `test/registered/unit/utils/test_offloader_tied_params.py` added +199/-0
-  - runtime: `python/sglang/srt/utils/offloader.py` modified +85/-8
-- Risk and verification: The selected diff files include tests in `test/registered/unit/utils/test_offloader_tied_params.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #35805 - [CPU] Fix weight missing issue in fused_input_proj_cpu for GPTQ INT4 for Qwen 3.5
 
 - Link: https://github.com/sgl-project/sglang/pull/35805
@@ -4612,6 +4593,43 @@ No textual patch was returned by GitHub for the selected changed files.
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/qwen3_5.py` modified +4/-2
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/qwen3_5.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #23474 - [Bugfix] Try to fix --cpu-offload-gb on hybrid linear-attn models
+
+- Link: https://github.com/sgl-project/sglang/pull/23474
+- Status/date: closed / 2026-08-31
+- Trace source: preserved from an explicit existing history/skill citation
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +284/-8, 330 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/utils/test_offloader_tied_params.py` added +199/-0 (199 lines); hunks: -0,0 +1,199; symbols: _TiedChild, __init__, forward, _TiedParent, touching `_TiedChild, __init__, forward`; `python/sglang/srt/utils/offloader.py` modified +85/-8 (93 lines); hunks: -1,7 +1,7; -106,16 +106,52 @@ def maybe_offload_to_cpu(self, module: torch.nn.Module) ->...; symbols: maybe_offload_to_cpu, forward, touching `maybe_offload_to_cpu, forward`.
+- Code diff details:
+  - `test/registered/unit/utils/test_offloader_tied_params.py` added +199/-0 (199 lines); hunks: -0,0 +1,199; symbols: _TiedChild, __init__, forward, _TiedParent
+  - `python/sglang/srt/utils/offloader.py` modified +85/-8 (93 lines); hunks: -1,7 +1,7; -106,16 +106,52 @@ def maybe_offload_to_cpu(self, module: torch.nn.Module) ->...; symbols: maybe_offload_to_cpu, forward
+- Key code excerpts:
+
+```diff
+diff -- test/registered/unit/utils/test_offloader_tied_params.py
+@@ -0,0 +1,199 @@
++"""Tests for OffloaderV1 with tied parameters and view aliases (see issue #23150).
++Two failure modes caused the Qwen3-Next / Qwen3.5 CPU-offload regression:
++1. **Tied parameters**: a single nn.Parameter is registered under both a parent
++   and a child module (Qwen3GatedDeltaNet + RadixLinearAttention share
++   ``A_log`` / ``dt_bias``). state_dict() then lists the same tensor under
++   multiple keys, and functional_call(..., tie_weights=True) rejects it when
+diff -- python/sglang/srt/utils/offloader.py
+@@ -1,7 +1,7 @@
+-from typing import Callable, Generator, List, Optional
++from typing import Callable, Dict, Generator, List, Optional
+@@ -106,16 +106,52 @@ def maybe_offload_to_cpu(self, module: torch.nn.Module) -> torch.nn.Module:
++        # Record tensor views that alias each parameter's *original* storage
++        # BEFORE we rebind .data to pinned CPU memory. Some hybrid linear-attn
++        # models (e.g. Qwen3-Next) cache such views, which would otherwise point
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/utils/test_offloader_tied_params.py` added +199/-0
+  - runtime: `python/sglang/srt/utils/offloader.py` modified +85/-8
+- Risk and verification: The selected diff files include tests in `test/registered/unit/utils/test_offloader_tied_params.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #37360 - docs(cookbook): enable FlashInfer GDN for Qwen3.5 B200
 
@@ -7322,6 +7340,32 @@ diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
 - Extracted files (not manually reviewed):
   - docs: `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +81/-5; `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +26/-1
 - Risk and verification: The matched documentation or recipe is in `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #55977 - [Doc] [NPU] docs: pdate npu cookbook about qwen3.5 and mimo v2.5 pro
+
+- Status/date: merged / 2026-12-07T12:22:58Z
+
+The Qwen3.5 Ascend A3 selector previously offered the 397B-A17B quantized command. It now also selects BF16 122B-A10B and 35B-A3B commands. The 397B setup still uses W4A8 with eight physical cards and 16 visible dies at TP16. Both smaller recipes use four cards with eight visible dies at TP8; 122B is text-only and 35B enables multimodal serving. These A3 recipes colocate prefill and decode.
+
+```text
+--attention-backend ascend
+```
+
+Match checkpoint precision, card-to-die mapping, CANN image, and multimodal setting before exercising the generated command. The patch updates the Qwen3.5 and MiMo-V2.5 pages and both deployment selectors. MiMo's separate A5 PD and DFlash settings belong to that model. The PR reports documentation changes with no new accuracy or speed results. [Full diff, 579 lines across four files, +361/−40](https://github.com/sgl-project/sglang/pull/55977/files) · [Qwen A3 selector](https://github.com/sgl-project/sglang/blob/cb342085b159fc20efd112958d7a9728c3c84db2/docs/src/snippets/autoregressive/qwen35-deployment.jsx#L515-L530).
+
+### PR #46755 - [Fix] attention: Synchronize Qwen3.5 text MIS MRoPE positions
+
+- Status/date: merged / 2026-12-07T14:31:19Z
+
+FlashInfer multi-item scoring packs a common query with several independent items. The attention mask hides earlier items, but Qwen3.5 text can take rotary indices from three MRoPE axes while MIS previously rewrote only scalar positions. A later item then appeared farther from the query when another item preceded it. The per-request text path now copies the existing item-relative assignment into all three axes.
+
+```python
+forward_batch.mrope_positions[:, token_slice] = forward_batch.positions[
+    token_slice
+].clamp_min(0)
+```
+
+An empty query retains −1 as the scalar delimiter position used by the attention predicate. Only the indices used for rotary-cache lookup are clamped. In a mixed batch an actual multimodal request keeps its spatial axes. Reviewed the backend and the registered prefill-only and unit tests. Compare a text item's score when packed after different preceding items; also check disabled MIS, ordinary prefill and decode. [Full diff, 228 lines across three files, +197/−1](https://github.com/sgl-project/sglang/pull/46755/files) · [Per-request assignment](https://github.com/sgl-project/sglang/blob/cb342085b159fc20efd112958d7a9728c3c84db2/python/sglang/srt/layers/attention/flashinfer_backend.py#L860-L878).
 
 ## Gap-Closure Notes
 
