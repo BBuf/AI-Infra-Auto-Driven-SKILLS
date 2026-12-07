@@ -173,3 +173,15 @@ def test_speech_checkpoints_choose_their_own_output_head():
     assert [entry["id"] for entry in MODULE.find_existing("Qwen/Qwen3-ForcedAligner-0.6B", 4)] == ["qwen3-forced-aligner"]
     for name in ("Qwen3-ASR-7B", "Qwen3-ForcedAligner-1.7B"):
         assert MODULE.find_existing(name, 4) == []
+
+
+def test_gemma_4_diagrams_follow_each_checkpoint_modality_and_decoder():
+    def diagrams(name):
+        return {row["id"].removeprefix("gemma-4-") for row in MODULE.find_existing(name, 4)}
+
+    assert diagrams("google/gemma-4-12B-it") == {"vision", "audio"}
+    assert diagrams("Gemma 4 31B") == {"pattern", "vision"}
+    assert diagrams("Gemma-4-E4B") == {"pattern", "ple", "audio"}
+    assert diagrams("Gemma-4-E2B") == {"pattern", "ple"}
+    assert diagrams("google/gemma-4-26B-A4B-it") == {"pattern", "moe"}
+    assert diagrams("Gemma-4-9B") == set()
