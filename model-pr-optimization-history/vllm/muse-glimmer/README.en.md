@@ -1,5 +1,9 @@
 # vLLM Muse Glimmer Model PR Optimization History
 
+## PR #68021 on B300
+
+On December 7, 2026, we used one NVIDIA B300 SXM6 AC and PyTorch 2.14.1+cu130 to run the original `_get_pos_emb_layout` and `_get_pos_emb` with a seeded 32 × 32 × 8 position table. For 6 × 10, 22 × 286 and 96 × 170 output grids, the CUDA gather, weighting and sum agreed with an independent CPU FP64 `grid_sample` oracle within 8.40 × 10⁻⁶ for FP64 tables and 8.50 × 10⁻⁶ for FP32 tables (absolute tolerance 5 × 10⁻⁵). Under identical inputs the PR parent produced maximum errors of 2.73–5.16 on the rectangular grids. Both revisions matched exactly on the 32 × 32 square control. The tested scope was positional interpolation with synthetic weights. [Pinned serving method](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/model_executor/models/muse_glimmer.py#L553) · [Upstream trainer-reference test](https://github.com/vllm-project/vllm/blob/88456c78cedb8a7c5c32f6d33013ff41f299e2e9/tests/models/multimodal/generation/test_muse_vision_encoders.py#L107)
+
 ## Implementation File Coverage
 
 | File | Git-traced PRs |

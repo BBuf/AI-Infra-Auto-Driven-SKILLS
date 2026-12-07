@@ -1,5 +1,9 @@
 # vLLM Muse Glimmer 模型 PR 优化历史
 
+## 在 B300 上复验 PR #68021
+
+2026-12-07，在一张 NVIDIA B300 SXM6 AC（PyTorch 2.14.1+cu130）上，用固定种子生成 32 × 32 × 8 的位置表，执行原始 `_get_pos_emb_layout` 和 `_get_pos_emb`。对 6 × 10、22 × 286、96 × 170 三种矩形网格，CUDA 索引、加权和归约相对独立 CPU FP64 `grid_sample` 的最大绝对误差，FP64 表为 8.40 × 10⁻⁶ 以内，FP32 表为 8.50 × 10⁻⁶ 以内，均低于 5 × 10⁻⁵ 的门槛。相同输入下，PR 父版本在矩形上的最大误差为 2.73–5.16。32 × 32 方形对照中两版误差均为零。本次覆盖使用合成权重的视觉位置插值。[固定版本推理路径](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/model_executor/models/muse_glimmer.py#L553) · [上游训练端参考测试](https://github.com/vllm-project/vllm/blob/88456c78cedb8a7c5c32f6d33013ff41f299e2e9/tests/models/multimodal/generation/test_muse_vision_encoders.py#L107)
+
 ## 模型实现文件覆盖
 
 | 文件 | git 追溯到的 PR |

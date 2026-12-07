@@ -6,20 +6,20 @@ usage() {
 Usage:
   run_vllm_torch_profile_host.sh \
     --model Qwen/Qwen3-8B \
-    --run-dir /data/bbuf/validate/unified_llm_profiler_skill/runs/example_vllm_formal \
+    --run-dir /data/profiles/example_vllm_formal \
     --port 31088 \
     --gpus 1
 
   run_vllm_torch_profile_host.sh \
     --model openai/gpt-oss-20b \
-    --run-dir /data/bbuf/validate/unified_llm_profiler_skill/runs/example_vllm_4gpu \
+    --run-dir /data/profiles/example_vllm_4gpu \
     --port 31088 \
     --gpus 2,3,4,5 \
     --tensor-parallel-size 4
 
 Options:
   --model TEXT                   Hugging Face model id.
-  --run-dir PATH                Shared /data directory for logs and traces.
+  --run-dir PATH                Host directory to bind-mount for logs and traces.
   --port INT                    Host port for vllm serve.
   --gpus TEXT                   CUDA_VISIBLE_DEVICES value, for example 1 or 2,3,4,5.
   --gpu TEXT                    Alias for --gpus.
@@ -44,17 +44,17 @@ Options:
   --help                        Show this message.
 
 Environment:
-  HF_TOKEN or HUGGINGFACE_HUB_TOKEN must be set.
+  For gated checkpoints set HF_TOKEN or HUGGINGFACE_HUB_TOKEN.
 
 Notes:
-  - Run this on the H100 host, not inside `sglang_bbuf`.
+  - Run on a Linux Docker host with GPU support.
   - This uses the vLLM torch-profiler flow: `--profiler-config`, then POST
     `/start_profile` and `/stop_profile`.
   - Default capture is two labeled profiles: prefill 4090->1 and decode 1->2048.
   - Current vLLM profiler config already defaults `torch_profiler_with_stack=true`.
   - max_iterations bounds worker capture; active_iterations alone needs a schedule.
   - Two rounds require vLLM #57460 (merged 2026-09-21).
-  - A small benchmark summary is written after profiling.
+  - A response smoke test runs after profiling and records its JSON result.
 EOF
 }
 
@@ -184,17 +184,6 @@ while [[ $# -gt 0 ]]; do
   esac
 done
 
-if [[ -z "${HF_TOKEN:-}" && -z "${HUGGINGFACE_HUB_TOKEN:-}" ]]; then
-  echo "Set HF_TOKEN or HUGGINGFACE_HUB_TOKEN before running." >&2
-  exit 2
-fi
-if [[ -z "${HF_TOKEN:-}" ]]; then
-  HF_TOKEN="$HUGGINGFACE_HUB_TOKEN"
-fi
-if [[ -z "${HUGGINGFACE_HUB_TOKEN:-}" ]]; then
-  HUGGINGFACE_HUB_TOKEN="$HF_TOKEN"
-fi
-
 if [[ -z "$MODEL" || -z "$RUN_DIR" || -z "$PORT" || -z "$GPUS" ]]; then
   usage >&2
   exit 2
@@ -218,6 +207,8 @@ if (( PROFILER_MAX_ITERATIONS < 1 )); then
   exit 2
 fi
 
+mkdir -p "$RUN_DIR"
+RUN_DIR="$(cd "$RUN_DIR" && pwd)"
 PROFILE_DIR="$RUN_DIR/vllm_profile"
 LOG_PATH="$RUN_DIR/server.log"
 ANALYSIS_PATH="$RUN_DIR/analysis_vllm_live.txt"
@@ -235,32 +226,37 @@ if [[ -z "$CONTAINER_NAME" ]]; then
   fi
 fi
 
-docker exec sglang_bbuf bash -lc "mkdir -p '$PROFILE_DIR'"
-docker rm -f "$CONTAINER_NAME" >/dev/null 2>&1 || true
+mkdir -p "$PROFILE_DIR"
 
-profiler_config=$(python3 - <<PY
+profiler_config=$(python3 - "$PROFILE_DIR" "$PROFILER_MAX_ITERATIONS" <<'PYCONF'
 import json
+import sys
+
 print(json.dumps({
     "profiler": "torch",
-    "torch_profiler_dir": ${PROFILE_DIR@Q},
-    "max_iterations": int(${PROFILER_MAX_ITERATIONS@Q}),
+    "torch_profiler_dir": sys.argv[1],
+    "max_iterations": int(sys.argv[2]),
     "ignore_frontend": True,
 }))
-PY
+PYCONF
 )
 
 docker_args=(
-  run -d --rm
+  create
   --name "$CONTAINER_NAME"
   --gpus all
   --ipc=host
   --network host
   -e "CUDA_VISIBLE_DEVICES=$GPUS"
-  -e "HF_TOKEN=$HF_TOKEN"
-  -e "HUGGINGFACE_HUB_TOKEN=$HUGGINGFACE_HUB_TOKEN"
   -v "$HF_CACHE:/root/.cache/huggingface"
   -v "$RUN_DIR:$RUN_DIR"
 )
+
+if [[ -n "${HF_TOKEN:-${HUGGINGFACE_HUB_TOKEN:-}}" ]]; then
+  export HF_TOKEN="${HF_TOKEN:-$HUGGINGFACE_HUB_TOKEN}"
+  export HUGGINGFACE_HUB_TOKEN="${HUGGINGFACE_HUB_TOKEN:-$HF_TOKEN}"
+  docker_args+=(-e HF_TOKEN -e HUGGINGFACE_HUB_TOKEN)
+fi
 
 docker_cmd=(
   "$IMAGE"
@@ -280,15 +276,31 @@ if [[ "$TRUST_REMOTE_CODE" -eq 1 ]]; then
   docker_cmd+=(--trust-remote-code)
 fi
 
-docker "${docker_args[@]}" "${docker_cmd[@]}" >/dev/null
+# Host networking shares the port with every other service on this machine.
+python3 - "$PORT" <<'PYPORT'
+import socket
+import sys
+
+with socket.socket() as sock:
+    sock.settimeout(1)
+    if sock.connect_ex(("127.0.0.1", int(sys.argv[1]))) == 0:
+        sys.exit(f"Port {sys.argv[1]} already has a listener")
+PYPORT
+
+container_id=$(docker "${docker_args[@]}" "${docker_cmd[@]}")
 cleanup() {
-  docker rm -f "$CONTAINER_NAME" >/dev/null 2>&1 || true
+  docker logs "$container_id" > "$LOG_PATH" 2>&1 || true
+  docker rm -f "$container_id" >/dev/null 2>&1 || true
 }
 trap cleanup EXIT
+docker start "$container_id" >/dev/null
 
 ready=0
 for _ in $(seq 1 180); do
-  if curl -sf "http://127.0.0.1:${PORT}/v1/models" >/dev/null; then
+  if [[ "$(docker inspect --format '{{.State.Running}}' "$container_id")" != "true" ]]; then
+    break
+  fi
+  if curl -sf --max-time 2 "http://127.0.0.1:${PORT}/v1/models" >/dev/null; then
     ready=1
     break
   fi
@@ -296,7 +308,7 @@ for _ in $(seq 1 180); do
 done
 if [[ "$ready" -ne 1 ]]; then
   echo "Server did not become ready on port ${PORT}. Recent logs:" >&2
-  docker logs "$CONTAINER_NAME" 2>&1 | tail -n 120 >&2 || true
+  docker logs "$container_id" 2>&1 | tail -n 120 >&2 || true
   exit 1
 fi
 
@@ -317,27 +329,12 @@ python3 "$SCRIPT_DIR/analyze_llm_torch_profile.py" \
   --decode-output-len "$DECODE_OUTPUT_LEN" \
   > "$ANALYSIS_PATH"
 
-profile_found=0
-for _ in $(seq 1 240); do
-  if find "$PROFILE_DIR" -type f \( -name '*.pt.trace.json' -o -name '*.pt.trace.json.gz' -o -name '*.trace.json' -o -name '*.trace.json.gz' \) | grep -q .; then
-    profile_found=1
-    break
-  fi
-  sleep 2
-done
-if [[ "$profile_found" -ne 1 ]]; then
-  echo "No vLLM profiler traces appeared under $PROFILE_DIR" >&2
-  docker logs "$CONTAINER_NAME" 2>&1 | tail -n 120 >&2 || true
-  exit 1
-fi
-
 python3 "$SCRIPT_DIR/probe_llm_server.py" \
   --framework vllm \
   --url "http://127.0.0.1:${PORT}" \
   --model "$MODEL" \
-  | docker exec -i sglang_bbuf bash -lc "cat > '$BENCHMARK_PATH'" >/dev/null
+  > "$BENCHMARK_PATH"
 
-docker logs "$CONTAINER_NAME" 2>&1 | docker exec -i sglang_bbuf bash -lc "cat > '$LOG_PATH'" || true
 sed -n '1,240p' "$ANALYSIS_PATH"
 echo "PROFILE_DIR=$PROFILE_DIR"
 echo "LOG_PATH=$LOG_PATH"

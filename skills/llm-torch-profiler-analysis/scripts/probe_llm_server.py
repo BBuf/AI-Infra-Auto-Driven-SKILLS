@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run a small correctness and latency probe against an LLM server."""
+"""Run a response and latency smoke test against an LLM server."""
 
 from __future__ import annotations
 
@@ -8,6 +8,7 @@ import json
 import math
 import statistics
 import time
+from http.client import HTTPException
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 from urllib import request
@@ -73,7 +74,10 @@ def parse_args() -> argparse.Namespace:
         default=None,
         help="Optional JSON output path.",
     )
-    return parser.parse_args()
+    args = parser.parse_args()
+    if args.requests < 1 or args.max_tokens < 1 or args.timeout <= 0:
+        parser.error("--requests, --max-tokens and --timeout must be positive")
+    return args
 
 
 def post_json(url: str, payload: Dict[str, Any], timeout: float) -> Dict[str, Any]:
@@ -97,7 +101,7 @@ def get_json(url: str, timeout: float) -> Dict[str, Any]:
 
 def discover_openai_model(base_url: str, timeout: float) -> str:
     payload = get_json(base_url.rstrip("/") + "/v1/models", timeout=timeout)
-    data = payload.get("data")
+    data = payload.get("data") if isinstance(payload, dict) else None
     if not isinstance(data, list) or not data:
         raise RuntimeError(f"No models returned by {base_url.rstrip('/')}/v1/models")
     first = data[0]
@@ -124,7 +128,13 @@ def sglang_request(base_url: str, prompt: str, max_tokens: int, timeout: float) 
         "stream": False,
     }
     body = post_json(base_url.rstrip("/") + "/generate", payload, timeout=timeout)
-    return str(body.get("text", ""))
+    finish_reason = (body.get("meta_info") or {}).get("finish_reason") or {}
+    if body.get("error") or (
+        isinstance(finish_reason, dict) and finish_reason.get("type") == "abort"
+    ):
+        raise RuntimeError("SGLang aborted the generation request")
+    text = body.get("text")
+    return text if isinstance(text, str) else ""
 
 
 def openai_request(
@@ -146,6 +156,8 @@ def openai_request(
         payload,
         timeout=timeout,
     )
+    if body.get("error"):
+        raise RuntimeError("Server returned a generation error")
     text, source = extract_openai_chat_text(body)
     return {"text": text, "source": source}
 
@@ -153,16 +165,20 @@ def openai_request(
 def run_probe(args: argparse.Namespace) -> Dict[str, Any]:
     prompts = args.prompt or list(DEFAULT_PROMPTS)
     model = args.model
-    if args.framework in {"vllm", "trtllm", "tokenspeed"} and not model:
-        model = discover_openai_model(args.url, timeout=args.timeout)
 
     latencies: List[float] = []
     samples: List[Dict[str, Any]] = []
     errors: List[Dict[str, str]] = []
 
     for request_idx in range(args.requests):
+        if args.framework != "sglang" and not model:
+            try:
+                model = discover_openai_model(args.url, timeout=args.timeout)
+            except (HTTPException, OSError, ValueError, RuntimeError) as exc:
+                errors.append({"phase": "model_discovery", "error": repr(exc)})
+                break
         prompt = prompts[request_idx % len(prompts)]
-        start = time.time()
+        start = time.perf_counter()
         try:
             if args.framework == "sglang":
                 text = sglang_request(
@@ -183,7 +199,7 @@ def run_probe(args: argparse.Namespace) -> Dict[str, Any]:
                 )
                 text = result["text"]
                 source = result["source"]
-            elapsed = time.time() - start
+            elapsed = time.perf_counter() - start
             latencies.append(elapsed)
             samples.append(
                 {
@@ -197,7 +213,13 @@ def run_probe(args: argparse.Namespace) -> Dict[str, Any]:
         except Exception as exc:  # pragma: no cover - runtime probe path
             errors.append({"prompt": prompt, "error": repr(exc)})
 
+    passed = (
+        len(samples) == args.requests
+        and bool(samples)
+        and all(sample["non_empty"] for sample in samples)
+    )
     return {
+        "passed": passed,
         "framework": args.framework,
         "url": args.url,
         "model": model,
@@ -223,7 +245,7 @@ def main() -> int:
         output_path = Path(args.output).expanduser().resolve()
         output_path.parent.mkdir(parents=True, exist_ok=True)
         output_path.write_text(rendered + "\n", encoding="utf-8")
-    return 0
+    return 0 if summary["passed"] else 1
 
 
 if __name__ == "__main__":

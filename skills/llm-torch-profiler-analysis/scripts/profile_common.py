@@ -44,7 +44,15 @@ TRACE_METADATA_NAMES = {
     "process_sort_index",
     "thread_sort_index",
 }
-NON_KERNEL_TRACE_CATEGORIES = ("python_function", "cpu_op", "trace")
+NON_KERNEL_TRACE_CATEGORIES = (
+    "python_function",
+    "cpu_op",
+    "trace",
+    "cuda_runtime",
+    "cuda_driver",
+    "hip_runtime",
+    "hip_driver",
+)
 PYTHON_SCOPE_NAME_PREFIXES = ("python/", "nn.module:")
 PROFILE_WORKLOAD_CHOICES = ("legacy", "prefill", "decode", "both")
 DEFAULT_PREFILL_INPUT_LEN = 4090
@@ -195,12 +203,67 @@ def has_stream_marker(args: Optional[dict]) -> bool:
     return "stream" in trace_args or "cuda_stream" in trace_args
 
 
+def is_gpu_kernel_event(event: dict) -> bool:
+    # Be conservative here: first drop trace metadata / Python scopes /
+    # annotations, then only accept entries with clear GPU-kernel markers.
+    if not is_complete_duration_event(event):
+        return False
+    name = normalize_text(event.get("name", ""))
+    if is_trace_metadata_name(name):
+        return False
+    cat = normalize_text(event.get("cat", "")).lower()
+    args = event.get("args") or {}
+    if is_non_kernel_trace_category(cat):
+        return False
+    if is_annotation_event(name, cat):
+        return False
+    if "kernel" in cat or cat.startswith("gpu_"):
+        return True
+    if looks_like_python_scope_name(name):
+        return False
+    return has_stream_marker(args)
+
+
 def load_trace_json(path: Path) -> dict:
     if path.suffix == ".gz":
         with gzip.open(path, "rt", encoding="utf-8") as handle:
             return json.load(handle)
     with open(path, "r", encoding="utf-8") as handle:
         return json.load(handle)
+
+
+@lru_cache(maxsize=256)
+def trace_kind(
+    path: Path, signature: Tuple[int, int], *, explicit_file: bool = False
+) -> Optional[str]:
+    # A fixed profiler filename may be rewritten. Cache only the verdict for this
+    # file version, never the (potentially multi-GB) decoded event list.
+    try:
+        trace = load_trace_json(path)
+        if isinstance(trace, dict):
+            events = trace.get("traceEvents")
+        else:
+            events = trace
+        if not isinstance(events, list):
+            return None
+        if not events and isinstance(trace, list) and not explicit_file:
+            return None
+        if not all(isinstance(event, dict) for event in events):
+            return None
+        has_kernel = any(
+            isinstance(event, dict)
+            and event.get("cat") not in ("gpu_memcpy", "gpu_memset")
+            and is_gpu_kernel_event(event)
+            for event in events
+        )
+        return "gpu" if has_kernel else "other"
+    except (OSError, ValueError, EOFError):
+        return None
+
+
+def trace_signature(path: Path) -> Tuple[int, int]:
+    stat = path.stat()
+    return stat.st_mtime_ns, stat.st_size
 
 
 def load_server_args(path: Path) -> Optional[dict]:
@@ -343,6 +406,10 @@ def detect_framework_from_text(text: object) -> Optional[str]:
 def detect_framework_from_server_args(server_args: Optional[dict]) -> Optional[str]:
     if not isinstance(server_args, dict) or not server_args:
         return None
+    for key in ("framework", "engine"):
+        declared = canonicalize_framework(server_args.get(key))
+        if declared != "auto":
+            return declared
     lowered_keys = {normalize_text(key).lower() for key in server_args}
     text = json.dumps(server_args, sort_keys=True)
     if any(token in text.lower() for token in ("tokenspeed", "token-speed")):
@@ -357,6 +424,10 @@ def detect_framework_from_server_args(server_args: Optional[dict]) -> Optional[s
         "enable_allreduce_fusion",
     }:
         return "tokenspeed"
+    # SGLang can use a TensorRT-LLM attention backend. Its scheduling
+    # configuration identifies the serving engine independently of that choice.
+    if {"model_path", "chunked_prefill_size", "schedule_policy"} <= lowered_keys:
+        return "sglang"
     text_hint = detect_framework_from_text(text)
     if text_hint:
         return text_hint
@@ -502,7 +573,7 @@ def is_zero_replica(path: Path) -> bool:
     return all(int(index) == 0 for index in indices)
 
 
-def file_looks_like_trace(path: Path, *, validate_content: bool = False) -> bool:
+def file_looks_like_trace(path: Path) -> bool:
     name = path.name.lower()
     if name in TRACE_FILE_IGNORE_NAMES:
         return False
@@ -512,23 +583,13 @@ def file_looks_like_trace(path: Path, *, validate_content: bool = False) -> bool
         return False
     if name.endswith((".viztracer.json", "-merged.json")):
         return False
-    if not validate_content and any(
-        name.endswith(suffix) for suffix in (".trace.json", ".trace.json.gz")
-    ):
+    if any(name.endswith(suffix) for suffix in (".trace.json", ".trace.json.gz")):
         return True
-    if not validate_content and ".pt.trace.json" in name:
+    if ".pt.trace.json" in name:
         return True
     if not any(name.endswith(suffix) for suffix in (".json", ".json.gz")):
         return False
-    try:
-        trace = load_trace_json(path)
-    except Exception:
-        return False
-    if isinstance(trace, dict):
-        return isinstance(trace.get("traceEvents"), list)
-    if isinstance(trace, list):
-        return bool(trace) and all(isinstance(item, dict) for item in trace[:8])
-    return False
+    return trace_kind(path, trace_signature(path)) is not None
 
 
 def discover_trace_files(
@@ -561,74 +622,73 @@ def discover_trace_files(
     return candidates
 
 
-def newest_trace_dir(path: Path) -> Path:
-    if path.is_file():
-        return path.parent
-    direct = discover_trace_files(path, recursive=False)
-    if direct:
-        return path
-    traces = discover_trace_files(path, recursive=True)
-    trace_dirs = list({trace.parent for trace in traces})
-    if not trace_dirs:
-        raise FileNotFoundError(f"No trace files found under {path}")
-    trace_dirs.sort(
-        key=lambda item: max(
-            trace.stat().st_mtime for trace in traces if trace.parent == item
-        )
-    )
-    return trace_dirs[-1]
-
-
 def discover_trace_targets(
     path: Path, all_traces: bool
 ) -> Tuple[List[Path], Optional[dict]]:
     if path.is_file():
+        kind = trace_kind(path, trace_signature(path), explicit_file=True)
+        if kind is None:
+            raise ValueError(f"Invalid or incomplete Chrome trace in {path}.")
+        if kind != "gpu":
+            print(
+                f"No timed GPU compute kernels in the specified trace: {path}",
+                file=sys.stderr,
+            )
         return [path], load_server_args(path)
 
-    direct_traces = discover_trace_files(path, recursive=False)
-    recursive_traces = discover_trace_files(path, recursive=True)
-    recursive_stages = {parse_stage(trace) for trace in recursive_traces}
-    if (
-        not direct_traces
-        and recursive_traces
-        and any(stage != "all" for stage in recursive_stages)
-    ):
-        traces = recursive_traces
-        trace_dir = path
+    # A collection produced by this helper may include earlier captures. Scope
+    # selection to the latest run before looking through its worker directories.
+    captures = [
+        entry
+        for entry in path.glob("capture-*")
+        if entry.is_dir() and re.fullmatch(r"capture-\d+", entry.name)
+    ]
+    if captures:
+        trace_dir = max(captures, key=lambda item: int(item.name[8:]))
     else:
-        trace_dir = newest_trace_dir(path)
-        traces = discover_trace_files(trace_dir, recursive=False)
+        # Native SGLang runs can share this parent. Choose one run before
+        # looking at stages or TP ranks, including when a rank export is absent.
+        native_runs = (
+            entry
+            for entry in path.iterdir()
+            if re.fullmatch(r"\d{10}(?:\.\d+)?", entry.name) and entry.is_dir()
+        )
+        trace_dir = max(native_runs, key=lambda entry: float(entry.name), default=path)
+    traces = discover_trace_files(trace_dir, recursive=True)
     if not traces:
         raise FileNotFoundError(f"No trace files found under {trace_dir}")
 
     non_merged = [trace for trace in traces if not trace.name.startswith("merged-")]
     selected = non_merged or traces
     if not all_traces:
-        ranks = sorted(
-            {
-                rank
-                for rank in (parse_tp_rank(trace) for trace in selected)
-                if rank is not None
-            }
-        )
-        if ranks:
-            rank = 0 if 0 in ranks else ranks[0]
-            selected = [trace for trace in selected if parse_tp_rank(trace) == rank]
-        # TP0 can occur on every DP/PP replica. Prefer the all-zero replica
-        # before choosing the newest file within each stage.
-        zero_replica = [trace for trace in selected if is_zero_replica(trace)]
-        if zero_replica:
-            selected = zero_replica
         grouped: Dict[str, List[Path]] = defaultdict(list)
         for trace in selected:
             grouped[parse_stage(trace)].append(trace)
-        selected = [
-            sorted(group, key=lambda item: item.stat().st_mtime)[-1]
-            for group in grouped.values()
-        ]
+
+        def priority(trace: Path) -> tuple:
+            rank = parse_tp_rank(trace)
+            return (
+                rank is None,
+                rank or 0,
+                not is_zero_replica(trace),
+                -trace.stat().st_mtime_ns,
+                trace.name,
+            )
+
+        selected = []
+        for group in grouped.values():
+            for trace in sorted(group, key=priority):
+                if trace_kind(trace, trace_signature(trace)) == "gpu":
+                    selected.append(trace)
+                    break
+        if not selected:
+            raise ValueError(
+                f"No timed GPU kernels under {trace_dir}. Select a worker GPU trace."
+            )
 
     selected.sort(key=lambda item: (STAGE_ORDER.get(parse_stage(item), 99), item.name))
-    return selected, load_server_args(trace_dir)
+    metadata = load_server_args(selected[0])
+    return selected, metadata if metadata is not None else load_server_args(trace_dir)
 
 
 def post_json(
@@ -830,7 +890,7 @@ def snapshot_trace_files(path: Path) -> Dict[Path, Tuple[int, int]]:
     """Track replacements as well as newly named traces in a shared directory."""
     return (
         {
-            trace: (trace.stat().st_mtime_ns, trace.stat().st_size)
+            trace: trace_signature(trace)
             for trace in discover_trace_files(path, recursive=True)
         }
         if path.exists()
@@ -842,8 +902,7 @@ def changed_trace_files(path: Path, before: Dict[Path, Tuple[int, int]]) -> List
     return sorted(
         trace
         for trace, signature in snapshot_trace_files(path).items()
-        if before.get(trace) != signature
-        and file_looks_like_trace(trace, validate_content=True)
+        if before.get(trace) != signature and trace_kind(trace, signature) is not None
     )
 
 
@@ -855,10 +914,13 @@ def wait_for_profiler_artifact(
     deadline = time.monotonic() + timeout_s
     while True:
         fresh = changed_trace_files(path, before or {})
-        if fresh:
-            return path if path.is_file() else fresh[-1].parent
+        for trace in fresh:
+            if trace_kind(trace, trace_signature(trace)) == "gpu":
+                return path if path.is_file() else trace.parent
         if time.monotonic() >= deadline:
-            raise TimeoutError(f"No new profiler trace appeared under {path}")
+            raise TimeoutError(
+                f"No new profiler trace with timed GPU kernels appeared under {path}"
+            )
         time.sleep(0.5)
 
 

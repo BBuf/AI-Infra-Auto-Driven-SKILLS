@@ -86,3 +86,46 @@ establish equivalence; use a predeclared margin and enough data if that claim
 is needed. Conversely, do not blame an unexecuted kernel for score fluctuation.
 Keep operator correctness, dispatch coverage, task accuracy and unprofiled
 performance as separate evidence in a PR description.
+
+## MiniCPM5-1B on one B300, December 7, 2026
+
+This example ties one set of frozen weights to four measurements. SGLang ran
+`LlamaForCausalLM` in BF16 at TP1 with `trtllm_mha` attention, the FlashInfer
+sampler, a 2,048-token context, and prefix caching and both CUDA graph paths
+disabled. The installed SGLang build was `11249fb587ad`, with PyTorch
+`2.14.1+cu130`, Transformers `5.19.0` and driver `595.112.07`.
+[Checkpoint and tokenizer revision](https://huggingface.co/openbmb/MiniCPM5-1B/tree/ac83f813ba7da263c51a9f3ec37c2072597e54af) ·
+[SGLang runtime revision](https://github.com/sgl-project/sglang/tree/11249fb587ad0d909e34990020a59767751e98da)
+
+| Check | Input and observed result |
+|---|---|
+| Token agreement | Render “Write the integers from 1 to 20 in ascending order, separated by commas.” with the checkpoint chat template and thinking disabled. Send the same 30 token IDs to SGLang and Transformers eager attention. With greedy decoding and 16 forced output positions, all 16 IDs matched. On these selected tokens, the maximum absolute difference from the teacher-forced reference log-probabilities was 0.01262 and the mean was 0.00161. |
+| Unprofiled request timing | Send the same request sequentially to the non-streaming `/generate` route with log-probabilities enabled. After 3 warmups, the 15 client wall times had a median of 353.97 ms and a nearest-rank p95 of 355.46 ms. The normalized row uses `measurement_kind: "smoke"` because this fixed prompt checks reproducibility. |
+| Dispatch | Take a separate native profile with CPU and GPU activities, stage splitting and `num_steps=3`. The analyzer read 296 timed kernel events from the EXTEND file and 730 from DECODE at TP0. The prefill table contained 24 launches of the SM103 BF16 paged attention kernel. |
+| Task accuracy | Use zero-shot chat, thinking disabled, greedy decoding and up to 512 new tokens on GSM8K `main/test` rows 0–15. The prompt requested a final number after `####`. Two of 16 answers matched with that rule, 14 omitted a parseable marked answer and four reached the length limit. A separate offline pass using lm-eval’s flexible numeric extraction matched 9/16 on the same outputs, including a truncated response whose last number matched the gold answer. Both counts include all 16 rows. |
+
+To replay the serving configuration, use the pinned checkpoint directory for
+both model and tokenizer. The measured launch included these options.
+
+```bash
+python3 -m sglang.launch_server --model-path "$checkpoint" \
+  --host 127.0.0.1 --port 30217 --dtype bfloat16 --tp-size 1 \
+  --context-length 2048 --max-running-requests 4 --mem-fraction-static 0.45 \
+  --disable-radix-cache --disable-decode-cuda-graph --disable-prefill-cuda-graph
+```
+
+In the token comparison, render with `add_generation_prompt=True` and
+`enable_thinking=False`, then encode with `add_special_tokens=False`. Send
+`input_ids` with `temperature=0`, `max_new_tokens=16`, `ignore_eos=true`,
+`return_logprob=true` and `logprob_start_len=-1`. The independent reference
+runs greedy generation, then a full causal forward on the prompt and first 15
+chosen tokens, applying FP32 `log_softmax` to the BF16 model's output logits.
+On the same configuration the repository readiness probe received three
+nonempty replies, including an off-topic reply to the arithmetic prompt. The
+token and task-score checks above evaluate different properties.
+
+Record the dataset revision and output parser alongside the score. These 16
+consecutive examples describe this short zero-shot run. The full lm-eval task
+also specifies a different prompt and five examples.
+[Dataset revision](https://huggingface.co/datasets/openai/gsm8k/tree/740312add88f781978c0658806c59bc2815b9866) ·
+[GSM8K task and answer filters](https://github.com/EleutherAI/lm-evaluation-harness/blob/6d2abda4fd171e68a8789330c4149e37c1ca0bda/lm_eval/tasks/gsm8k/gsm8k.yaml)

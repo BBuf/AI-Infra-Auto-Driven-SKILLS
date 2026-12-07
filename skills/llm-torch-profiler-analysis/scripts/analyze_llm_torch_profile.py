@@ -18,6 +18,7 @@ from profile_common import (
     DEFAULT_WARMUP_STEPS,
     PROFILE_WORKLOAD_CHOICES,
     discover_trace_targets,
+    extract_trace_events,
     framework_display_name,
     load_server_args,
     load_trace_json,
@@ -457,10 +458,7 @@ def build_overlap_stage_bundle_map(
         trace_paths, key=lambda item: (stage_index(parse_stage(item)), item.name)
     ):
         trace_json = load_trace_json(trace_path)
-        raw_events = trace_json.get(
-            "traceEvents",
-            trace_json if isinstance(trace_json, list) else [],
-        )
+        raw_events = extract_trace_events(trace_json)
         events, pid = overlap_helpers.extract_kernel_events(trace_json, pid_substring)
         if not events:
             continue

@@ -46,12 +46,27 @@ python3 scripts/analyze_llm_torch_profile.py \
   --formal-input /path/to/warmed-graph
 ```
 
+For a capture directory the analyzer selects a file with timed GPU kernels per
+stage, preferring TP0 and the zero replica. When several native timestamped
+SGLang runs share a directory, it selects the latest run before comparing ranks.
+Explicit offline files accept a Chrome event array or an object containing
+`traceEvents`, in plain JSON or gzip. For a CPU-only file, including a mapping
+input, the CLI reports that it found no timed GPU compute kernels and renders
+the available tables. Live capture waits for GPU work because a CPU frontend
+export can finish before the worker export.
+
 Do not collapse a distributed run to rank0 when investigating rank skew or
 collective waits. Keep the original capture; a GPU-only or compact export is
 for sharing, not replacement evidence. Use
 [torch-profiler-layer-track](../torch-profiler-layer-track/SKILL.md) for verified
 L0/L1 guides and synthetic display lanes, or
 [llm-pipeline-analysis](../llm-pipeline-analysis/SKILL.md) for layer intervals.
+
+The vLLM Docker host runner writes logs, traces and the post-capture response
+probe to `--run-dir` on the launching host. Each probe must return nonempty text
+for the command to succeed. The saved JSON records request errors, sample text
+and wall-clock latency. Verify output token IDs or task answers separately
+before using a serving configuration in a correctness comparison.
 
 ## Capture against a running server
 

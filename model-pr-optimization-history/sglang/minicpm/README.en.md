@@ -6,6 +6,12 @@
 
 `Resampler4_5.forward` used to inject 2D position embeddings into the values mixed into visual tokens. The corrected placement is `k = x + pos_embed_2d`, `v = x`, so position affects attention scores. The separate prompt fix selects the 4.5 template by config version or model path and respects the requested thinking suffix. With no override, the suffix follows the reasoning parser. Versions 4.6 and 4.7 keep their own tokenizer templates. Regression checks capture attention keys and values on two differently sized patch grids and compare rendered prompts for true, false and omitted thinking overrides. Inspect both tensors and prompts before attributing an OCR or MMMU regression to a language kernel. [Resampler](https://github.com/sgl-project/sglang/blob/ea9480eae519053b52b1182932544ef16e4d2a56/python/sglang/srt/models/minicpmv.py#L518-L530) · [Template selection](https://github.com/sgl-project/sglang/blob/ea9480eae519053b52b1182932544ef16e4d2a56/python/sglang/srt/parser/conversation.py#L1215-L1239) · [Chat renderer](https://github.com/sgl-project/sglang/blob/ea9480eae519053b52b1182932544ef16e4d2a56/python/sglang/srt/entrypoints/openai/serving_chat.py#L2398-L2421)
 
+### B300 resampler check, 2026-12-07
+
+On one NVIDIA B300 SXM6 AC with PyTorch 2.14.1+cu130, the pinned `Resampler4_5.forward` ran its real cross-attention on synthetic features with eight queries, four heads, width 64 and an identity input projection. A float64 CPU reference discarded padded patches and evaluated each head’s projected Q/K/V and softmax independently. Two unequal image grids (2×3, 2×2) gave maximum absolute output errors of 9.27×10⁻⁷ in FP32 and 0.01361 in BF16. Grouping an image with a separate two-frame video (3×2, 2×2, 1×3) gave 8.43×10⁻⁷ and 0.01748 respectively.
+
+Identical weights and inputs on the parent of #55849 produced maximum errors between 3.31 and 3.47 across the four comparisons. Perturbing only padded patches in the fixed version changed every output by exactly zero. The attention inputs, output and ATen batched matrix multiplications and softmax all used `cuda:0`. These measurements cover the resampler’s token output. [Fixed implementation](https://github.com/sgl-project/sglang/blob/ea9480eae519053b52b1182932544ef16e4d2a56/python/sglang/srt/models/minicpmv.py#L465-L570) · [Parent implementation](https://github.com/sgl-project/sglang/blob/85484dbc277ed10d83891711510734bf08313696/python/sglang/srt/models/minicpmv.py#L518-L530)
+
 ## Implementation File Coverage
 
 | File | Git-traced PRs |

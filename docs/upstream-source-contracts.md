@@ -39,6 +39,24 @@ recipes and evaluations still belong to the checkpoint exercised.
 [Ring config](https://huggingface.co/inclusionAI/Ring-2.5-1T/blob/3461a277cce382c664f619569f5e7d4bcb23efd1/config.json) ·
 [vLLM registry](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/model_executor/models/registry.py)
 
+## Selecting a usable GPU trace
+
+On the vLLM main head inspected on December 7, `create_frontend_profiler`
+selects CPU activity. The GPU worker constructs a separate profiler with its own
+worker name. Frontend export can therefore finish while the requested worker
+file is still being written. In a shared output directory, require fresh file
+content and a completed device kernel event. A host launch with a stream
+argument, a memory transfer or a GPU user annotation alone cannot establish
+model kernel execution. The analyzer keeps its rank preference within the capture
+once it finds files with usable kernel data.
+[vLLM frontend activities](https://github.com/vllm-project/vllm/blob/aa151b40925e42a20c79475660c3d84555687af9/vllm/profiler/wrapper.py#L785-L809) ·
+[vLLM worker](https://github.com/vllm-project/vllm/blob/aa151b40925e42a20c79475660c3d84555687af9/vllm/v1/worker/gpu_worker.py#L1550-L1588) ·
+[SGLang stage and rank export](https://github.com/sgl-project/sglang/blob/9c0721f5391b96f5ae4849c8d71902eeac58f257/python/sglang/srt/managers/scheduler_components/profiler_manager.py#L345-L372)
+
+The [MiniCPM5-1B B300 run](../skills/llm-serving-auto-benchmark/references/paired-validation.md#minicpm5-1b-on-one-b300-december-7-2026)
+exercised stage selection on native SGLang exports and records the corresponding
+token comparison, request timings and task scores.
+
 ## Profiler control and output
 
 | Framework | Current contract | Capture consequence |
