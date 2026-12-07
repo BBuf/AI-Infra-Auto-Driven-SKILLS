@@ -504,6 +504,12 @@ to the narration and checking subtitle alignment remain part of the review.
 · [Format duration](https://github.com/FFmpeg/FFmpeg/blob/946fcce07b6dcd0331c8cc609192aeff5e1924f8/fftools/ffprobe.c#L2478)
 · [Publication checks](../skills/sglang-explainer-video/references/publishing.md).
 
+Frame compositions register a paused GSAP timeline on `window.__timelines`.
+A registration may immediately follow the registry initializer on the same
+line. When replacing it with a voice-time wrapper, keep the initializer and
+all adjacent JavaScript intact. The SGLang #42565 video used both layouts
+across 37 voiced frames. [Retiming workflow](../skills/sglang-explainer-video/SKILL.md).
+
 ## Maintaining this evidence
 
 A full upstream PR URL identifies the repository as well as the number. Pass it to the [history query](../model-pr-optimization-history/SKILL.md) when retrieving a reviewed change across frameworks.
