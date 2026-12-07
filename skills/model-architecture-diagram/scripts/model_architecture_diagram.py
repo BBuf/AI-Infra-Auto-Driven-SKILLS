@@ -87,9 +87,7 @@ def alias_score(
         # Keep decimal points in model sizes. LFM2-1.2B and LFM2-12B differ.
         requested = q.replace("-", " ")
         model = re.sub(
-            r"(?: (?:architecture(?: diagram)?|diagram)|\s*(?:架构图|结构图))$",
-            "",
-            requested,
+            r" (?:model )?(?:architecture(?: diagram)?|diagram)$", "", requested
         )
         for candidate in candidates:
             if candidate.replace("-", " ") in (requested, model):
@@ -119,6 +117,12 @@ def alias_score(
 
 
 def find_existing(query: str, max_results: int) -> list[dict[str, Any]]:
+    # Chinese requests often append the diagram label directly to the model ID.
+    query = re.sub(
+        r"(?:的\s*)?(?:模型)?(?:架构图|结构图)$", "", normalize(query)
+    ).strip()
+    if not query or set(query.split()) <= {"model", "architecture", "diagram"}:
+        return []
     index = load_index()
     matches: list[tuple[int, int, dict[str, Any]]] = []
     for entry in index["diagrams"]:

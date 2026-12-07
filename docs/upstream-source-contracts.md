@@ -39,6 +39,34 @@ recipes and evaluations still belong to the checkpoint exercised.
 [Ring config](https://huggingface.co/inclusionAI/Ring-2.5-1T/blob/3461a277cce382c664f619569f5e7d4bcb23efd1/config.json) ·
 [vLLM registry](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/model_executor/models/registry.py)
 
+## Checkpoint identity in model planning
+
+Qwen3.5 full attention packs an additional output gate alongside the query
+and normalizes Q and K. Its linear-attention layers use a different input
+projection. Qwen3.5-35B-A3B also applies a width-512 shared expert
+alongside the eight selected routed experts. The text-decoder FLOP estimate
+includes that branch even if the serving backend fuses it.
+[Checkpoint config](https://huggingface.co/Qwen/Qwen3.5-35B-A3B/blob/2508b2437e382c605eb0fc52b83f5545960f6b4a/config.json),
+[SGLang QKV layout](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/models/qwen3_5.py#L1306-L1333)
+and [shared-expert dispatch](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/models/qwen2_moe.py#L413-L454).
+
+For Muse Spark Open, the external DFlash2 checkpoint can change independently
+of the target. SGLang defaults an omitted external draft revision to `main`.
+Record the target revision and draft revision separately in the release lock.
+The draft config fixes the target layer indices used by the drafter. The
+[Day-0 release contract](../skills/model-optimization/sglang-model-day0-support/references/day0-contract.md)
+links the launch recipe, [revision default](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/arg_groups/speculative_hook.py#L131-L141)
+and [pinned draft config](https://huggingface.co/RadixArk/Muse-Spark-Open-DFlash2/blob/46c90f412549c472941a68382d91a99e5e6372a0/config.json#L8-L24).
+
+The architecture index selects each DeepSeek-OCR generation's own Figure 3.
+GLM-OCR Figure 2 includes the document pipeline and key information
+extraction. The Qwen3-Omni overview includes the Talker used by Instruct.
+Resolve the requested variant before returning that figure.
+[DeepSeek-OCR](https://arxiv.org/html/2510.18234v1#S2.F3),
+[DeepSeek-OCR 2](https://arxiv.org/html/2601.20552v1#S2.F3),
+[GLM-OCR](https://arxiv.org/html/2603.10910v1#S2.F2)
+and [Qwen3-Omni variant table](https://github.com/QwenLM/Qwen3-Omni/blob/e4235853125589c789f06a2dd83e9f4126df5e9d/README.md#L208-L212).
+
 ## Selecting a usable GPU trace
 
 On the vLLM main head inspected on December 7, `create_frontend_profiler`
@@ -270,6 +298,20 @@ DCP/MLA need unified memory. There is no blanket exclusion of every speculative
 or mamba-ish model; uncovered decode/mamba activation reserves still matter.
 Use final logs rather than extrapolating ordinary dense-KV arithmetic to
 compressed pools or speculative buffers.
+
+## Scheduler load during incident triage
+
+A successful HTTP response can contain a scheduler slot initialized with
+`timestamp=0`. The shared-memory writer creates that slot with zero-valued
+occupancy before its first scheduler update. The Python frontend can already
+attach pushed-but-unreceived counts. Read those independently and report
+which DP ranks have published occupancy. The full and filtered load probes
+are separate requests, so select one response at a time. In PD decode the
+host staging pool may block new preallocation, or transferred KV may have
+landed but still be waiting for device admission. Inspect the two fields on
+the affected rank. [Initial snapshot](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/managers/load_snapshot.py#L504-L512),
+[frontend intake](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/managers/tokenizer_control_mixin.py#L1073-L1085)
+and [decode queue fields](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/managers/load_snapshot.py#L177-L191).
 
 ## Maintaining this evidence
 

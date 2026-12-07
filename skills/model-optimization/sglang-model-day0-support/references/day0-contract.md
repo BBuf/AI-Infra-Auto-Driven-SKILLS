@@ -144,6 +144,27 @@ Assign exactly one class to each item:
 Pin immutable model, configuration, tokenizer/processor, SGLang, dependency,
 and image revisions. Record missing public artifacts as blockers.
 
+A separate draft checkpoint has its own release cut. For example, the Muse
+Spark Open cookbook selects the external DFlash2 draft. With a remote draft
+path, SGLang resolves an omitted `--speculative-draft-model-revision` to
+`main`. Record both `--revision` and `--speculative-draft-model-revision` in
+the launch command, or use independently pinned local snapshots. Identify the
+snapshot holding the weights if the draft is bundled with the target.
+[Cookbook draft selection](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/docs/src/snippets/configs/meta-models/muse-spark.jsx#L66-L72),
+[DFLASH launch flags](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/docs/src/snippets/configs/meta-models/muse-spark.jsx#L332-L346),
+[draft revision default](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/arg_groups/speculative_hook.py#L131-L141)
+and [draft config resolution](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/arg_groups/speculative_hook.py#L1058-L1065).
+
+The public target metadata at `a604fa753b67` declares
+`MuseSparkForConditionalGeneration`. The draft at `46c90f412549` declares
+`DFlash2DraftModel`, an eight-token block and target layer IDs 1, 16, 30, 44
+and 59. Record these bindings with the paired snapshots. Use the target-only
+lane and an actual draft/verify lane to check acceptance and token agreement
+before making a quality claim.
+[Target metadata](https://huggingface.co/api/models/meta-models/Muse-Spark-Open-816B-A42B/revision/a604fa753b672b5dca3304d8648cf756120e29db),
+[draft configuration](https://huggingface.co/RadixArk/Muse-Spark-Open-DFlash2/blob/46c90f412549c472941a68382d91a99e5e6372a0/config.json#L2-L25)
+and [SGLang context feature selection](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/models/dflash.py#L1263-L1282).
+
 ### 2. Load gate
 
 Validate architecture detection, weight mapping, quantization post-processing,

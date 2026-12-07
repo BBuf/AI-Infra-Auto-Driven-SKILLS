@@ -527,10 +527,12 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
         proj("mamba_out_proj", inner, H)
     elif attn in ("gqa", "gqa_qk_norm", "qsa", "hybrid_mamba2_gqa"):
         proj("q_proj", H, nh * dh)
-        # MiniCPM5-MoE packs one gate per query channel into the Q projection.
-        channel_gate = cfg.get("model_type") == "minicpm5_moe" and cfg.get(
-            "use_gated_attention"
-        )
+        # Both families pack a second head-width of gate channels alongside Q.
+        model_type = cfg.get("model_type")
+        channel_gate = (
+            model_type in ("qwen3_5_text", "qwen3_5_moe_text")
+            and cfg["attn_output_gate"]
+        ) or (model_type == "minicpm5_moe" and cfg.get("use_gated_attention"))
         if channel_gate:
             proj("attention_gate_proj", H, nh * dh)
         proj("kv_proj", H, (1 if cfg.get("attention_k_eq_v") else 2) * nk * dh)
@@ -638,6 +640,9 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
                     H,
                     "moe",
                 )
+                if cfg.get("model_type") == "qwen3_5_moe_text":
+                    proj("shared_expert_gate_proj", H, 1, "moe")
+                    add("shared_expert_gate_mul", T * H, H, H, "moe")
             if cfg.get("parallel_dense_mlp"):
                 add("ffn_swiglu", 6 * T * H * cfg["intermediate_size"], H, H, "ffn")
         else:
@@ -888,6 +893,7 @@ def simulate(
 
 KERNEL_TO_OP_CATEGORY = {
     "attention_gate": ["attention_gate"],
+    "attention": ["attention"],
     "mla": ["attention"],  # flash_fwd_splitkv_mla
     "moe": ["moe"],  # fused_moe_kernel
     "allreduce": [],  # NCCL — no compute FLOPs
@@ -925,35 +931,26 @@ def map_kernel_ms_to_ops(kernel_ms: dict, ops: list, tp: int, ep: int) -> list:
     Strategy: distribute each kernel category's measured time proportionally
     across matching operators based on their FLOPs share.
     """
-    # Step 1: Group ops by category and compute FLOPs share within each category
-    cat_flops = {}  # category → total FLOPs
-    for op in ops:
-        cat = op.category
-        cat_flops[cat] = cat_flops.get(cat, 0) + op.flops
-
-    # Step 2: For each kernel category, find which op categories it maps to
-    # and distribute the measured time proportionally
-    op_measured_us = {}  # op index → measured microseconds
-
-    for kernel_cat, duration_ms in kernel_ms.items():
-        duration_us = duration_ms * 1000  # convert ms to μs
-        mapped_op_cats = KERNEL_TO_OP_CATEGORY.get(kernel_cat, [])
-
-        if not mapped_op_cats:
-            # No compute FLOPs (e.g. allreduce, other) — skip
+    op_measured_us = {}
+    dense_attention_ops = {"attn_score", "attn_v"}
+    for category, duration_ms in kernel_ms.items():
+        if duration_ms <= 0:
             continue
-
-        # Sum FLOPs across all ops in the mapped categories
-        total_cat_flops = sum(cat_flops.get(c, 0) for c in mapped_op_cats)
-        if total_cat_flops == 0:
-            continue
-
-        # Distribute measured time to each op proportionally
-        for i, op in enumerate(ops):
-            if op.category in mapped_op_cats:
-                share = op.flops / total_cat_flops
-                op_measured_us[i] = op_measured_us.get(i, 0) + duration_us * share
-
+        targets = KERNEL_TO_OP_CATEGORY.get(category, [])
+        if category == "attention":
+            indices = [i for i, op in enumerate(ops) if op.name in dense_attention_ops]
+        else:
+            indices = [i for i, op in enumerate(ops) if op.category in targets]
+            if (
+                category in ("gemm_bf16", "gemm_fp8")
+                and kernel_ms.get("attention", 0) > 0
+            ):
+                indices = [i for i in indices if ops[i].name not in dense_attention_ops]
+        total = sum(ops[i].flops for i in indices)
+        if total:
+            for i in indices:
+                duration = duration_ms * 1000 * ops[i].flops / total
+                op_measured_us[i] = op_measured_us.get(i, 0) + duration
     return op_measured_us
 
 
@@ -1012,6 +1009,7 @@ KERNEL_DETAIL_DIRECT_MAP = {
     "topk": ["topk"],
     "moe_gate": ["router"],
     "attention_gate": ["attention_gate_mul"],
+    "attention": ["attn_score", "attn_v"],
     # Direct-match operators (have FLOPs in template)
     "hadamard": ["hadamard"],
     "indexer": [],  # trace kernel is fused_store_indexer_cache only; proj compute is in gemm_bf16
@@ -1094,115 +1092,66 @@ def map_kernel_detail_to_ops(kernel_detail: dict, ops: list, tp: int, ep: int) -
           gemm_distributed: [op_names] for info
     """
     kernel_detail = identify_attention_gate(kernel_detail, ops)
-    cat_summary = kernel_detail.get("category_summary", {})
+    durations = {}
+    for category, info in kernel_detail.get("category_summary", {}).items():
+        duration = info.get("dur_us", info.get("dur", 0))
+        if duration > 0:
+            durations[category] = duration
 
-    # Build op name → list of indices mapping (same name may appear multiple times)
-    op_name_to_indices = {}
-    for i, op in enumerate(ops):
-        op_name_to_indices.setdefault(op.name, []).append(i)
+    category_indices = {}
+    direct_matched = {}
+    direct_indices = set()
+    for category in durations:
+        targets = KERNEL_DETAIL_DIRECT_MAP.get(category)
+        if not targets:
+            continue
+        indices = [i for i, op in enumerate(ops) if op.name in targets]
+        if indices:
+            category_indices[category] = indices
+            direct_indices.update(indices)
+            direct_matched[category] = list(dict.fromkeys(ops[i].name for i in indices))
 
-    # Step 1: Direct-match assignment
-    op_measured_us = {}  # op_index → measured_us
-    direct_matched = {}  # kernel_cat → [op_names]  (for reporting)
-    assigned_op_indices = set()  # ops that already got measured time
+    # First reserve operators with direct evidence. Several GEMM dtypes can
+    # contribute to one remaining projection.
+    gemm_indices = set()
+    for category in ("gemm_fp8", "gemm_bf16"):
+        if category not in durations:
+            continue
+        eligible = {"attention", "mhc", "ffn"}
+        if category == "gemm_fp8":
+            eligible.update(("moe", "norm"))
+        indices = [
+            i
+            for i, op in enumerate(ops)
+            if i not in direct_indices
+            and op.category in eligible
+            and op.name != "shared_expert_gate_mul"
+        ]
+        category_indices[category] = indices
+        gemm_indices.update(indices)
+
+    op_measured_us = {}
+    by_category = {}
     overhead_us = 0.0
-
-    for cat_key, info in cat_summary.items():
-        cat_dur_us = info.get("dur_us", info.get("dur", 0))
-        mapping = KERNEL_DETAIL_DIRECT_MAP.get(cat_key)
-
-        if mapping is None:
-            # Generic GEMM — will handle in Step 2
+    for category, duration in durations.items():
+        indices = category_indices.get(category, [])
+        if not indices:
+            overhead_us += duration
             continue
-        elif len(mapping) == 0:
-            # No compute FLOPs — overhead
-            overhead_us += cat_dur_us
-            continue
-
-        # Direct match: distribute duration proportionally by FLOPs
-        # across all matching op instances
-        matched_indices = []
-        matched_names = []
-        for op_name in mapping:
-            if op_name in op_name_to_indices:
-                indices = [
-                    idx
-                    for idx in op_name_to_indices[op_name]
-                    if idx not in assigned_op_indices
-                ]
-                for idx in indices:
-                    matched_indices.append(idx)
-                if indices:
-                    matched_names.append(op_name)
-
-        if matched_indices:
-            # Compute FLOPs share within the matched ops
-            total_matched_flops = sum(ops[idx].flops for idx in matched_indices)
-            if total_matched_flops > 0:
-                for idx in matched_indices:
-                    share = ops[idx].flops / total_matched_flops
-                    op_measured_us[idx] = (
-                        op_measured_us.get(idx, 0) + cat_dur_us * share
-                    )
-                    assigned_op_indices.add(idx)
-            else:
-                # Equal distribution as fallback
-                per_op_dur = cat_dur_us / len(matched_indices)
-                for idx in matched_indices:
-                    op_measured_us[idx] = op_measured_us.get(idx, 0) + per_op_dur
-                    assigned_op_indices.add(idx)
-            direct_matched[cat_key] = matched_names
-
-    # Step 2: Distribute generic GEMM time to remaining ops by FLOPs share
-    gemm_distributed = []
-    for cat_key in ("gemm_fp8", "gemm_bf16"):
-        info = cat_summary.get(cat_key)
-        if not info:
-            continue
-        cat_dur_us = info.get("dur_us", info.get("dur", 0))
-        if cat_dur_us <= 0:
-            continue
-
-        # Find ops NOT yet assigned that are GEMM-like (attention, moe, mhc, norm, ffn)
-        # and could be executed by this GEMM type
-        gemm_categories = ["attention", "moe", "mhc", "norm", "ffn"]
-        if cat_key == "gemm_fp8":
-            # fp8 GEMM could serve any category
-            eligible_cats = gemm_categories
-        else:
-            # bf16 GEMM typically serves attention, mhc
-            eligible_cats = ["attention", "mhc", "ffn"]
-
-        # Compute FLOPs share among unassigned eligible ops
-        eligible_flops = 0
-        for i, op in enumerate(ops):
-            if i not in assigned_op_indices and op.category in eligible_cats:
-                eligible_flops += op.flops
-
-        if eligible_flops == 0:
-            # All eligible ops already assigned; distribute to any unassigned
-            for i, op in enumerate(ops):
-                if i not in assigned_op_indices:
-                    eligible_flops += op.flops
-            if eligible_flops == 0:
-                overhead_us += cat_dur_us
-                continue
-
-        for i, op in enumerate(ops):
-            if i not in assigned_op_indices and op.category in eligible_cats:
-                share = op.flops / eligible_flops
-                op_measured_us[i] = op_measured_us.get(i, 0) + cat_dur_us * share
-                assigned_op_indices.add(i)
-                gemm_distributed.append(op.name)
-
-    # Step 3: Any remaining unassigned ops get no measured time
-    # (they will show as MFU=N/A in the output)
+        total_flops = sum(ops[i].flops for i in indices)
+        by_category[category] = {}
+        for i in indices:
+            share = ops[i].flops / total_flops if total_flops else 1 / len(indices)
+            measured = duration * share
+            by_category[category][i] = measured
+            op_measured_us[i] = op_measured_us.get(i, 0) + measured
 
     return {
         "op_measured_us": op_measured_us,
+        "category_op_us": by_category,
         "overhead_us": overhead_us,
         "direct_matched": direct_matched,
-        "gemm_distributed": gemm_distributed,
+        "gemm_distributed": [ops[i].name for i in sorted(gemm_indices)],
     }
 
 
@@ -1434,129 +1383,28 @@ def format_kernel_flow(
     lines = []
     kernel_detail = identify_attention_gate(kernel_detail, ops)
     kernels = kernel_detail.get("kernels", [])
-    cat_summary = kernel_detail.get("category_summary", {})
     meta = kernel_detail.get("metadata", {})
+    mapping = map_kernel_detail_to_ops(kernel_detail, ops, tp, ep)
 
-    # Step 1: Run the full operator-level mapping to get per-operator measured time
-    mapping_result = map_kernel_detail_to_ops(kernel_detail, ops, tp, ep)
-    op_measured_us = mapping_result["op_measured_us"]
+    # Allocate each operator once, even when two kernel categories share it.
+    # The measured duration splits one category across its individual rows.
+    category_flops = {}
+    for category, measured in mapping["category_op_us"].items():
+        allocations = {}
+        for i, duration in measured.items():
+            if duration <= 0:
+                continue
+            op = ops[i]
+            shards = ep if op.name.startswith("routed_experts") else tp
+            allocations[i] = op.flops / shards * duration / mapping["op_measured_us"][i]
+        category_flops[category] = allocations
 
-    # Step 2: Build op name → {flops, theo_us, measured_us, shape_in, shape_out} dict
-    # For ops with measured time, compute overall MFU per operator
-    op_info = {}
-    op_idx_by_name = {}
-    for i, op in enumerate(ops):
-        per_gpu = (
-            op.flops / ep
-            if (
-                op.category == "moe" and op.name.startswith("routed_experts") and ep > 0
-            )
-            else op.flops / tp if tp > 0 else op.flops
-        )
-        theo_us = per_gpu / (peak_tflops * 1e6) if peak_tflops > 0 else 0
-        meas_us = op_measured_us.get(i, None)
-        mfu = (
-            (theo_us / meas_us * 100)
-            if (meas_us and meas_us > 0 and theo_us > 0)
-            else None
-        )
-        op_info[i] = {
-            "name": op.name,
-            "flops": op.flops,
-            "per_gpu": per_gpu,
-            "theo_us": theo_us,
-            "measured_us": meas_us,
-            "mfu": mfu,
-            "shape_in": op.shape_in,
-            "shape_out": op.shape_out,
-            "category": op.category,
-        }
-        # Track first index for each op name
-        if op.name not in op_idx_by_name:
-            op_idx_by_name[op.name] = i
-
-    # Step 3: For each kernel category, determine the mapped operator index
-    # Build category → [op_indices] mapping
-    cat_to_op_indices = {}
-    assigned_op_indices = set()
-
-    for cat_key in cat_summary:
-        mapping = KERNEL_DETAIL_DIRECT_MAP.get(cat_key)
-        if mapping is None:
-            # Generic GEMM — will resolve later
-            cat_to_op_indices[cat_key] = None
-        elif len(mapping) == 0:
-            # Overhead
-            cat_to_op_indices[cat_key] = []
-        else:
-            # Direct match
-            indices = []
-            for op_name in mapping:
-                if op_name in op_idx_by_name:
-                    idx = op_idx_by_name[op_name]
-                    indices.append(idx)
-                    assigned_op_indices.add(idx)
-            cat_to_op_indices[cat_key] = indices
-
-    # Resolve GEMM categories — both fp8 and bf16 share the same pool of
-    # unassigned GEMM-like ops; don't mark them as exclusively assigned
-    gemm_eligible_indices = []
-    for cat_key in ("gemm_fp8", "gemm_bf16"):
-        if cat_key not in cat_summary:
-            continue
-        gemm_categories = ["attention", "moe", "mhc", "norm", "ffn"]
-
-        eligible_indices = [
-            i
-            for i in range(len(ops))
-            if i not in assigned_op_indices and ops[i].category in gemm_categories
-        ]
-        if not eligible_indices:
-            eligible_indices = [
-                i
-                for i in range(len(ops))
-                if i not in assigned_op_indices and ops[i].category != "attention_gate"
-            ]
-        cat_to_op_indices[cat_key] = eligible_indices
-        gemm_eligible_indices.extend(eligible_indices)
-    # Deduplicate
-    gemm_eligible_indices = list(dict.fromkeys(gemm_eligible_indices))
-    for idx in gemm_eligible_indices:
-        assigned_op_indices.add(idx)
-
-    # Step 4: For each kernel, find the mapped operator(s)
-    def get_mapped_ops_info(cat_key):
-        """Return list of (op_idx, flops_share) for a kernel category.
-
-        For direct-match: returns the mapped ops with FLOPs-proportional shares.
-        For GEMM: returns all eligible ops with FLOPs-proportional shares.
-        For overhead: returns empty list.
-        """
-        indices = cat_to_op_indices.get(cat_key)
-        if indices is None or len(indices) == 0:
-            return []
-        # Compute FLOPs share among the mapped ops
-        total_flops = sum(ops[i].flops for i in indices if i < len(ops))
-        if total_flops == 0:
-            return [(indices[0], 1.0 / len(indices))] * len(indices)
-        return [(i, ops[i].flops / total_flops) for i in indices if i < len(ops)]
-
-    # Step 5: Compute per-kernel FLOPs allocation
-    # For each kernel, allocate a proportional share of the mapped operator's FLOPs
-    # based on the kernel's duration relative to the total duration of its category.
-    # This prevents MFU > 100% when multiple kernels share the same operator.
-
-    # Build category → total duration mapping
     cat_total_dur = {}
-    for k in kernels:
-        ck = k.get("category", "other")
-        cat_total_dur[ck] = cat_total_dur.get(ck, 0) + k.get("dur_us", 0)
+    for row in kernels:
+        category = row.get("category", "other")
+        cat_total_dur[category] = cat_total_dur.get(category, 0) + row.get("dur_us", 0)
 
-    # For GEMM categories, they share the same operator pool,
-    # so we need to combine their durations
-    gemm_total_dur = sum(cat_total_dur.get(gk, 0) for gk in ("gemm_fp8", "gemm_bf16"))
-
-    # Step 6: Format the kernel-flow table
+    # Format the kernel-flow table
     total_dur = meta.get("total_dur_us", sum(k.get("dur_us", 0) for k in kernels))
     layer_id = meta.get("layer_id", 0)
     cr = meta.get("compress_ratio", compress_ratio)
@@ -1590,38 +1438,21 @@ def format_kernel_flow(
         if len(name) > 42:
             name = name[:39] + "..."
 
-        # Find mapped operator(s) and compute per-kernel FLOPs allocation
-        mapped_ops = get_mapped_ops_info(cat_key)
-        if mapped_ops:
-            # Determine the reference duration for proportional FLOPs splitting
-            # For GEMM categories, use combined gemm duration since they share the pool
-            if cat_key in ("gemm_fp8", "gemm_bf16"):
-                ref_dur = (
-                    gemm_total_dur
-                    if gemm_total_dur > 0
-                    else cat_total_dur.get(cat_key, dur_us)
+        allocations = category_flops.get(cat_key, {})
+        total_allocated = sum(allocations.values())
+        if total_allocated > 0 and cat_total_dur[cat_key] > 0:
+            ranked = sorted(allocations, key=allocations.get, reverse=True)
+            primary = ops[ranked[0]]
+            if len(ranked) == 1:
+                mapped_name = primary.name
+            else:
+                mapped_name = "+".join(
+                    f"{ops[i].name}({100 * allocations[i] / total_allocated:.0f}%)"
+                    for i in ranked[:2]
                 )
-            else:
-                ref_dur = cat_total_dur.get(cat_key, dur_us)
-            kernel_share = dur_us / ref_dur if ref_dur > 0 else 1.0
-
-            # Show the primary (largest share) operator for the row
-            primary_idx = max(mapped_ops, key=lambda x: x[1])[0]
-            oi = op_info[primary_idx]
-            # Build mapped name showing shares if multiple ops
-            if len(mapped_ops) > 1:
-                # Show top-2 ops with share percentages
-                sorted_ops = sorted(mapped_ops, key=lambda x: -x[1])[:2]
-                parts = []
-                for idx, share in sorted_ops:
-                    parts.append(f"{op_info[idx]['name']}({share*100:.0f}%)")
-                mapped_name = "+".join(parts)
-            else:
-                mapped_name = oi["name"]
             if len(mapped_name) > 24:
                 mapped_name = mapped_name[:21] + "..."
-            # Per-kernel FLOPs: operator's FLOPs * this kernel's share of the category
-            kernel_flops = oi["per_gpu"] * kernel_share
+            kernel_flops = total_allocated * dur_us / cat_total_dur[cat_key]
             # Use fp8 peak for kernels known to compute internally in fp8
             effective_peak = (
                 fp8_peak_tflops
@@ -1642,7 +1473,7 @@ def format_kernel_flow(
             # Add fp8 indicator for kernels using fp8 peak
             if cat_key in FP8_INTERNAL_KERNEL_CATEGORIES and fp8_peak_tflops > 0:
                 mfu_str = f"{mfu:.1f}%⁸" if mfu is not None else "N/A"
-            shape_str = f"{oi['shape_in']}→{oi['shape_out']}"
+            shape_str = f"{primary.shape_in}→{primary.shape_out}"
             if len(shape_str) > 22:
                 shape_str = shape_str[:19] + "..."
         else:

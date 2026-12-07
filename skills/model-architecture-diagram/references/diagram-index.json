@@ -1,6 +1,10 @@
 {
   "version": "2026-12-07",
   "sources": [
+    {"name": "DeepSeek-OCR Technical Report", "repo": "https://arxiv.org/abs/2510.18234v1", "revision": "2510.18234v1"},
+    {"name": "DeepSeek-OCR 2 Technical Report", "repo": "https://arxiv.org/abs/2601.20552v1", "revision": "2601.20552v1"},
+    {"name": "GLM-OCR Technical Report", "repo": "https://arxiv.org/abs/2603.10910v1", "revision": "2603.10910v1"},
+    {"name": "Qwen3-Omni", "repo": "https://github.com/QwenLM/Qwen3-Omni", "audited_commit": "e4235853125589c789f06a2dd83e9f4126df5e9d"},
     {"name": "IBM Granite", "repo": "https://huggingface.co/ibm-granite/granite-4.0-h-tiny", "audited_commit": "791e0d3d28c86e106c9b6e0b4cecdee0375b6124"},
     {"name": "OpenBMB", "repo": "https://github.com/OpenBMB/MiniCPM-o", "branch": "main", "audited_commit": "c338612890a93889f08be0155c62706c6e4d00ef"},
     {"name": "Liquid AI LFM2 Technical Report", "repo": "https://arxiv.org/abs/2511.23404v1", "revision": "2511.23404v1"},
@@ -57,6 +61,42 @@
     }
   ],
   "diagrams": [
+    {
+      "id": "deepseek-ocr-architecture",
+      "title": "DeepSeek-OCR encoder and MoE decoder",
+      "aliases": ["DeepSeek-OCR", "deepseek-ai/DeepSeek-OCR"],
+      "exact_match": true,
+      "source": "DeepSeek-OCR Technical Report",
+      "path": "2510.18234v1, Figure 3",
+      "url": "https://arxiv.org/html/2510.18234v1/1.png"
+    },
+    {
+      "id": "deepseek-ocr-2-architecture",
+      "title": "DeepSeek-OCR 2 with DeepEncoder V2",
+      "aliases": ["DeepSeek-OCR-2", "DeepSeek-OCR2", "deepseek-ai/DeepSeek-OCR-2"],
+      "exact_match": true,
+      "source": "DeepSeek-OCR 2 Technical Report",
+      "path": "2601.20552v1, Figure 3",
+      "url": "https://arxiv.org/html/2601.20552v1/2.png"
+    },
+    {
+      "id": "glm-ocr-architecture",
+      "title": "GLM-OCR document parsing and key information extraction",
+      "aliases": ["GLM-OCR", "zai-org/GLM-OCR"],
+      "exact_match": true,
+      "source": "GLM-OCR Technical Report",
+      "path": "2603.10910v1, Figure 2",
+      "url": "https://arxiv.org/html/2603.10910v1/model.png"
+    },
+    {
+      "id": "qwen3-omni-thinker-talker",
+      "title": "Qwen3-Omni Thinker and Talker architecture",
+      "aliases": ["Qwen3-Omni", "Qwen3-Omni-30B-A3B-Instruct", "Qwen/Qwen3-Omni-30B-A3B-Instruct"],
+      "exact_match": true,
+      "source": "Qwen3-Omni",
+      "path": "Qwen3-Omni/overview.png",
+      "url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen3-Omni/overview.png"
+    },
     {
       "id": "granite-40-h-tiny-architecture",
       "title": "Granite 4.0 H Tiny architecture",

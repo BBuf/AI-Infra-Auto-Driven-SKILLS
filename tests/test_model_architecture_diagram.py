@@ -76,10 +76,8 @@ def test_newly_indexed_models_return_public_originals() -> None:
 
 
 def test_unindexed_models_return_no_match() -> None:
-    deepseek_ocr = json.loads(run_script("DeepSeek-OCR", "--format", "json").stdout)
     qwen_image = json.loads(run_script("Qwen-Image", "--format", "json").stdout)
 
-    assert deepseek_ocr["kind"] == "no_match"
     assert qwen_image["kind"] == "no_match"
     assert "No public original architecture diagram" in qwen_image["message"]
 
@@ -117,3 +115,27 @@ def test_official_figures_are_scoped_to_documented_models():
         "LFM2-12B", "LFM2.5", "LFM2-Audio", "LFM2-VL-3B",
     ):
         assert MODULE.find_existing(query, 4) == []
+
+
+def test_ocr_versions_and_omni_variants_resolve_only_applicable_figures():
+    cases = {
+        "deepseek-ai/DeepSeek-OCR": "deepseek-ocr-architecture",
+        "DeepSeek-OCR 2 的模型结构图": "deepseek-ocr-2-architecture",
+        "deepseek-ai/DeepSeek-OCR-2": "deepseek-ocr-2-architecture",
+        "DeepSeek-OCR2架构图": "deepseek-ocr-2-architecture",
+        "zai-org/GLM-OCR architecture diagram": "glm-ocr-architecture",
+        "Qwen/Qwen3-Omni-30B-A3B-Instruct的架构图": "qwen3-omni-thinker-talker",
+    }
+    for query, expected in cases.items():
+        assert [entry["id"] for entry in MODULE.find_existing(query, 4)] == [expected]
+
+    for query in ("DeepSeek-OCR-3", "DeepSeek-OCR-2.1", "GLM-OCR-2",
+                  "Qwen3-Omni-30B-A3B-Thinking", "Qwen3-Omni-30B-A3B-Captioner"):
+        assert MODULE.find_existing(query, 4) == []
+
+
+def test_request_labels_require_a_model_and_preserve_legacy_results():
+    for query in ("architecture diagram", "model architecture", "模型结构图"):
+        assert MODULE.find_existing(query, 4) == []
+    for model in ("GLM-5", "Qwen3-VL", "GLM-5.3"):
+        assert MODULE.find_existing(model + "架构图", 4) == MODULE.find_existing(model, 4)

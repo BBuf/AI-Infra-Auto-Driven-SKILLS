@@ -23,6 +23,22 @@ def normalize_model_config(raw: dict) -> dict:
             or config.get("hybrid_override_pattern")
             or []
         )
+    if config.get("model_type") in ("qwen3_5_text", "qwen3_5_moe_text"):
+        config.setdefault("attention_type", "hybrid_gated_delta_gqa_qk_norm")
+        config.setdefault("attn_output_gate", True)
+        if config.get("layer_types") is None:
+            interval = config.get("full_attention_interval", 4)
+            if not isinstance(interval, int) or interval < 1:
+                raise ValueError("full_attention_interval must be a positive integer")
+            config["layer_types"] = [
+                "full_attention" if i % interval == 0 else "linear_attention"
+                for i in range(1, config["num_hidden_layers"] + 1)
+            ]
+        if (
+            config["model_type"] == "qwen3_5_moe_text"
+            and (config.get("shared_expert_intermediate_size") or 0) > 0
+        ):
+            config.setdefault("num_shared_experts", config.get("n_shared_experts", 1))
     has_total_shared_width = "shared_expert_intermediate_size" in config
     aliases = {
         "num_experts": ("n_routed_experts", "num_local_experts", "moe_num_experts"),

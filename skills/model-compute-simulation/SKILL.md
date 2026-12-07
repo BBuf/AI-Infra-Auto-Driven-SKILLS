@@ -54,6 +54,24 @@ and logits scaling are omitted from the estimate.
 [MiniCPM5-MoE implementation](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/models/minicpm5_moe/nvidia/model.py#L62),
 [Granite implementation](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/model_executor/models/granite.py#L149).
 
+For Qwen3.5-4B and Qwen3.5-35B-A3B, pass either the checkpoint ID or its
+downloaded config. The same Qwen3.5 text architecture also underlies the
+indexed Qwen3.6-35B-A3B-FP8 and Qwen3.8-27B. Follow the text layer schedule:
+linear layers already include their gate in `linear_in_proj_qkvz`. On full
+attention layers, Q and K are normalized, and a channelwise output gate adds a
+projection as wide as Q plus a multiply before the output projection. On the
+35B-A3B checkpoint each text layer runs eight routed experts and one shared
+SwiGLU expert of width 512. Its scalar gate projects hidden size to one and
+scales all 2,048 output channels. Count the shared branch once, including
+when the runtime fuses it into routed execution. These estimates cover the
+text decoder and omit sigmoid instruction cost, vision and MTP work.
+[Dense checkpoint](https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/config.json),
+[MoE checkpoint](https://huggingface.co/Qwen/Qwen3.5-35B-A3B/blob/2508b2437e382c605eb0fc52b83f5545960f6b4a/config.json),
+[SGLang QKV construction](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/models/qwen3_5.py#L1306-L1333),
+[attention gate](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/models/qwen3_5.py#L1629-L1641),
+[shared-expert fusion](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/models/qwen2_moe.py#L413-L454)
+and [reference MoE forward](https://github.com/huggingface/transformers/blob/e42188fddd16a63b62cf5c9b35aa1d3aa1f95f64/src/transformers/models/qwen3_5_moe/modeling_qwen3_5_moe.py#L994-L1012).
+
 ## Shape and timing limits for speculative MoE
 
 For DSV4.1, obtain actual target/draft row counts from the trace: request BS=1
@@ -76,6 +94,12 @@ attention work. Use these values to audit shapes manually against
 [source contracts](../../docs/upstream-source-contracts.md). The simulator
 still accepts a homogeneous B/S shape and does not parse these suffixes or
 model arbitrary sparse attention from their sums.
+
+A dense `attention` row from the pipeline skill accounts for both
+`attn_score` and `attn_v`. When multiple recorded kernels contribute to the
+same operator, the flow table divides that operator’s FLOPs across their
+durations. Generic GEMM attribution is proportional and needs dispatch
+evidence for a kernel-specific performance claim.
 
 Kernel-duration sums include overlap and possibly PDL dependency waits. Use
 wall-clock time for a whole-pass MFU denominator, and measured GPU SKU/dtype
