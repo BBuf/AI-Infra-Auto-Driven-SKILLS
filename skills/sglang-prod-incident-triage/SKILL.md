@@ -91,6 +91,9 @@ python3 scripts/incident_artifact_tool.py summarize-bundle \
 For a keyed server, set `SGLANG_BEARER_TOKEN` to its API key. Set
 `SGLANG_ADMIN_API_KEY` separately when collecting HiCache status.
 
+If one saved JSON response is unreadable, check `invalid_artifacts` in the summary.
+The report can still use a complete alternate load snapshot and the other probes.
+
 The bundle script collects:
 
 - `/ready`

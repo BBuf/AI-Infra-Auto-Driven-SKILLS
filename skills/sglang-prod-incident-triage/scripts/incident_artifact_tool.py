@@ -156,18 +156,32 @@ def collect_bundle(
     return bundle_dir
 
 
-def load_json(path: Path) -> Optional[Dict[str, Any]]:
-    if not path.exists():
+def load_json(path: Path, issues: dict[str, str]) -> Optional[Dict[str, Any]]:
+    try:
+        value = json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
         return None
-    return json.loads(path.read_text(encoding="utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        issues[path.name] = str(exc)
+        return None
+    if not isinstance(value, dict):
+        issues[path.name] = "expected a JSON object"
+        return None
+    return value
 
 
-def unwrap_result(path: Path) -> Optional[Dict[str, Any]]:
-    obj = load_json(path)
+def unwrap_result(path: Path, issues: dict[str, str]) -> Optional[Dict[str, Any]]:
+    obj = load_json(path, issues)
     if obj is None:
         return None
-    if isinstance(obj, dict) and "json" in obj:
-        return obj.get("json")
+    if "decode_error" in obj:
+        issues[path.name] = str(obj["decode_error"])
+        return None
+    if "json" in obj:
+        if isinstance(obj["json"], dict):
+            return obj["json"]
+        issues[path.name] = "expected a JSON object in the endpoint response"
+        return None
     return obj
 
 
@@ -177,10 +191,13 @@ def read_text(path: Path) -> Optional[str]:
     return path.read_text(encoding="utf-8")
 
 
-def endpoint_status(bundle_dir: Path, stem: str) -> Optional[int]:
-    failure = load_json(bundle_dir / f"{stem}.txt.error.json")
-    if failure is not None:
-        return failure.get("status")
+def endpoint_status(
+    bundle_dir: Path, stem: str, issues: dict[str, str]
+) -> Optional[int]:
+    error_path = bundle_dir / f"{stem}.txt.error.json"
+    if error_path.exists():
+        failure = load_json(error_path, issues)
+        return failure.get("status") if failure else None
     return 200 if (bundle_dir / f"{stem}.txt").is_file() else None
 
 
@@ -192,12 +209,17 @@ def format_probe(status: Optional[int]) -> str:
     return "ok" if status == 200 else f"HTTP {status}"
 
 
-def load_snapshot(bundle_dir: Path) -> tuple[dict, Optional[str]]:
+def load_snapshot(
+    bundle_dir: Path, issues: dict[str, str]
+) -> tuple[dict, Optional[str]]:
     """The two requests can observe different times. Pick one whole response."""
     empty = ({}, None)
     for filename in ("loads_all.json", "loads_core_queues_disagg.json"):
-        response = unwrap_result(bundle_dir / filename)
+        response = unwrap_result(bundle_dir / filename, issues)
         if isinstance(response, dict) and isinstance(response.get("loads"), list):
+            if any(not isinstance(row, dict) for row in response["loads"]):
+                issues[filename] = "expected a JSON object for each scheduler row"
+                continue
             if response["loads"]:
                 return response, filename
             if empty[1] is None:
@@ -299,10 +321,11 @@ def add_signal(signals: list[str], text: str) -> None:
 
 
 def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
-    metadata = load_json(bundle_dir / "metadata.json") or {}
-    model_info = unwrap_result(bundle_dir / "model_info.json") or {}
-    server_info = unwrap_result(bundle_dir / "server_info.json") or {}
-    loads_info, loads_source = load_snapshot(bundle_dir)
+    issues: dict[str, str] = {}
+    metadata = load_json(bundle_dir / "metadata.json", issues) or {}
+    model_info = unwrap_result(bundle_dir / "model_info.json", issues) or {}
+    server_info = unwrap_result(bundle_dir / "server_info.json", issues) or {}
+    loads_info, loads_source = load_snapshot(bundle_dir, issues)
     metrics_text = read_text(bundle_dir / "metrics.txt") or ""
     metrics = parse_metrics(metrics_text)
 
@@ -355,7 +378,7 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
 
     health = {}
     for probe in ("ready", "health", "health_generate"):
-        status = endpoint_status(bundle_dir, probe)
+        status = endpoint_status(bundle_dir, probe, issues)
         health[f"{probe}_status"] = status
         health[f"{probe}_ok"] = status == 200 if status not in (None, -1) else None
     health["ready_collected"] = health["ready_status"] is not None
@@ -457,7 +480,11 @@ def build_bundle_summary(bundle_dir: Path) -> Dict[str, Any]:
         "signals": [],
     }
 
+    if issues:
+        summary["invalid_artifacts"] = issues
     signals = summary["signals"]
+    for name, reason in issues.items():
+        add_signal(signals, f"Could not use {name}: {reason}.")
     point_in_time_load = summary["point_in_time_load"]
     running_reqs = point_in_time_load.get("running_reqs")
     waiting_reqs = point_in_time_load.get("waiting_reqs")

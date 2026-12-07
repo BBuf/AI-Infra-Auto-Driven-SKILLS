@@ -175,3 +175,20 @@ def test_active_health_probe_is_reported_separately_from_transport(tmp_path):
     text = MODULE.render_bundle_text(result)
     assert "/ready=transport error" in text and "/health_generate=HTTP 503" in text
     assert any("/health_generate returned HTTP 503" in s for s in result["signals"])
+
+
+def test_damaged_endpoint_keeps_other_evidence_and_reports_affected_files(tmp_path):
+    (tmp_path / "loads_all.json").write_bytes(b'{"loads":[')
+    (tmp_path / "loads_core_queues_disagg.json").write_text(json.dumps({"loads": [
+        {"dp_rank": 0, "num_running_reqs": 4, "num_waiting_reqs": 2}]}))
+    (tmp_path / "server_info.json").write_text('{"json":[]}')
+    (tmp_path / "health.txt").write_text("ok")
+    (tmp_path / "ready.txt").write_text("old ready")
+    (tmp_path / "ready.txt.error.json").write_bytes(b"\xff")
+    summary = MODULE.build_bundle_summary(tmp_path)
+    assert summary["point_in_time_load"]["source_file"] == "loads_core_queues_disagg.json"
+    assert summary["point_in_time_load"]["running_reqs"] == 4
+    assert summary["health"]["health_ok"] is True
+    assert summary["health"]["ready_ok"] is None
+    assert set(summary["invalid_artifacts"]) == {"loads_all.json", "server_info.json", "ready.txt.error.json"}
+    assert "loads_all.json" in MODULE.render_bundle_text(summary)
