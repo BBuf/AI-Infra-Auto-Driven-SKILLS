@@ -5,39 +5,48 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `examples/chat_template/tool_chat_template_deepseekv31.jinja` | [#9446](https://github.com/sgl-project/sglang/pull/9446), [#9895](https://github.com/sgl-project/sglang/pull/9895), [#14837](https://github.com/sgl-project/sglang/pull/14837) |
-| `python/sglang/srt/arg_groups/model_overrides/deepseek_v2.py` | no direct PR-number commit |
-| `python/sglang/srt/function_call/deepseekv31_detector.py` | [#9446](https://github.com/sgl-project/sglang/pull/9446), [#11589](https://github.com/sgl-project/sglang/pull/11589), [#13394](https://github.com/sgl-project/sglang/pull/13394) |
-| `python/sglang/srt/hardware_backend/npu/modules/deepseek_v2_attention_mla_npu.py` | no direct PR-number commit |
-| `python/sglang/srt/models/deepseek_common/__init__.py` | no direct PR-number commit |
-| `python/sglang/srt/models/deepseek_common/amd/__init__.py` | no direct PR-number commit |
-| `python/sglang/srt/models/deepseek_common/amd/deepseek_v2_hip_act.py` | no direct PR-number commit |
-| `python/sglang/srt/models/deepseek_common/amd/deepseek_v2_hip_moe.py` | no direct PR-number commit |
-| `python/sglang/srt/models/deepseek_common/attention_backend_handler.py` | no direct PR-number commit |
-| `python/sglang/srt/models/deepseek_common/attention_forward_methods/__init__.py` | no direct PR-number commit |
-| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_methods.py` | no direct PR-number commit |
-| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py` | no direct PR-number commit |
-| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha_rocm.py` | no direct PR-number commit |
-| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py` | no direct PR-number commit |
-| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_cpu.py` | no direct PR-number commit |
-| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py` | no direct PR-number commit |
-| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_rocm.py` | no direct PR-number commit |
-| `python/sglang/srt/models/deepseek_common/attention_forward_methods/triton_qk_rmsnorm.py` | no direct PR-number commit |
-| `python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py` | no direct PR-number commit |
-| `python/sglang/srt/models/deepseek_common/utils.py` | no direct PR-number commit |
+| `python/sglang/srt/arg_groups/model_overrides/deepseek_v2.py` | no retained PR matched this path |
+| `python/sglang/srt/function_call/deepseekv31_detector.py` | [#9446](https://github.com/sgl-project/sglang/pull/9446), [#11589](https://github.com/sgl-project/sglang/pull/11589), [#13394](https://github.com/sgl-project/sglang/pull/13394), [#43544](https://github.com/sgl-project/sglang/pull/43544) |
+| `python/sglang/srt/hardware_backend/npu/modules/deepseek_v2_attention_mla_npu.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/__init__.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/amd/__init__.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/amd/aiter_intree_configs/triton/gfx950/gemm_a8w8_blockscale_preshuffled/GEMM-A8W8_BLOCKSCALE_PRESHUFFLED-N=2048-K=7168.json` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/amd/aiter_intree_configs/triton/gfx950/gemm_a8w8_blockscale_preshuffled/GEMM-A8W8_BLOCKSCALE_PRESHUFFLED-N=7168-K=2048.json` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/amd/aiter_intree_configs/triton/gfx950/gemm_a8w8_blockscale_preshuffled/GEMM-A8W8_BLOCKSCALE_PRESHUFFLED-N=8192-K=1536.json` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/amd/aiter_intree_tune.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/amd/deepseek_v2_hip_act.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/amd/deepseek_v2_hip_moe.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/amd/routed_mxfp8_gather.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/attention_backend_handler.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/attention_forward_methods/__init__.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_methods.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha_rocm.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_cpu.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_rocm.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/attention_forward_methods/triton_qk_rmsnorm.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/cp_moe_fp8_transport.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/decoder_swa_bounded_replay.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/moe_transport.py` | no retained PR matched this path |
+| `python/sglang/srt/models/deepseek_common/utils.py` | no retained PR matched this path |
 | `python/sglang/srt/models/deepseek_v2.py` | [#13954](https://github.com/sgl-project/sglang/pull/13954) |
-| `test/manual/nightly/test_deepseek_v31_perf.py` | no direct PR-number commit |
-| `test/manual/test_deepseek_v31.py` | no direct PR-number commit |
-| `test/registered/amd/accuracy/mi30x/test_deepseek_v31_eval_amd.py` | no direct PR-number commit |
-| `test/registered/amd/perf/mi30x/test_deepseek_v31_perf.py` | no direct PR-number commit |
-| `test/registered/xpu/llm_models/test_xpu_deepseek_v2_lite_chat_fp8_gsm8k_eval.py` | no direct PR-number commit |
+| `test/manual/nightly/test_deepseek_v31_perf.py` | no retained PR matched this path |
+| `test/manual/test_deepseek_v31.py` | no retained PR matched this path |
+| `test/registered/amd/accuracy/mi30x/test_deepseek_v31_eval_amd.py` | no retained PR matched this path |
+| `test/registered/amd/perf/mi30x/test_deepseek_v31_perf.py` | no retained PR matched this path |
+| `test/registered/xpu/llm_models/test_xpu_deepseek_v2_lite_chat_fp8_gsm8k_eval.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 6
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git-traced PRs: 7
 - Extra PRs preserved from existing docs: 100
-- Total PRs in this document: 106
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 107
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -66,8 +75,8 @@
 | 2026-04-11 | [#21593](https://github.com/sgl-project/sglang/pull/21593) | merged | Fix tool call constrained decoding and parsing for models with native formats | `test/registered/unit/function_call/test_function_call_parser.py`, `python/sglang/srt/entrypoints/openai/serving_chat.py`, `python/sglang/srt/function_call/function_call_parser.py` |
 | 2026-04-17 | [#22128](https://github.com/sgl-project/sglang/pull/22128) | merged | Allow piecewise CUDA graph with speculative decoding | `python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py`, `python/sglang/srt/model_executor/model_runner.py`, `test/registered/piecewise_cuda_graph/test_pcg_with_speculative_decoding.py` |
 | 2026-04-20 | [#21599](https://github.com/sgl-project/sglang/pull/21599) | merged | [SPEC][1/N] feat: add adaptive speculative_num_steps for EAGLE topk=1 | `python/sglang/srt/model_executor/cuda_graph_runner.py`, `benchmark/bench_adaptive_speculative.py`, `test/registered/unit/spec/test_adaptive_spec_params.py` |
-| 2026-04-21 | [#22950](https://github.com/sgl-project/sglang/pull/22950) | closed | [fix] Parser-gated two-phase cache stripping for reasoning radix caches (fixes #22373) | `python/sglang/srt/parser/reasoning_parser.py`, `python/sglang/srt/configs/model_config.py`, `test/registered/unit/mem_cache/test_radix_cache_thinking.py` |
 | 2026-04-21 | [#23315](https://github.com/sgl-project/sglang/pull/23315) | merged | Opt-in strip of thinking tokens from radix cache | `test/registered/unit/mem_cache/test_unified_radix_cache_unittest.py`, `python/sglang/srt/managers/schedule_batch.py`, `python/sglang/srt/server_args.py` |
+| 2026-04-21 | [#22950](https://github.com/sgl-project/sglang/pull/22950) | closed | [fix] Parser-gated two-phase cache stripping for reasoning radix caches (fixes #22373) | `python/sglang/srt/parser/reasoning_parser.py`, `python/sglang/srt/configs/model_config.py`, `test/registered/unit/mem_cache/test_radix_cache_thinking.py` |
 | 2026-04-24 | [#22774](https://github.com/sgl-project/sglang/pull/22774) | merged | [MUSA][16/N] Add MUSA backend support for layers and DeepSeek models (V2/V3/R1) | `python/sglang/srt/layers/layernorm.py`, `python/sglang/srt/layers/moe/topk.py`, `python/sglang/srt/layers/deep_gemm_wrapper/compile_utils.py` |
 | 2026-04-26 | [#23732](https://github.com/sgl-project/sglang/pull/23732) | merged | Apply should_use_dp_reduce_scatterv guard to remaining MoE models (follow-up to #23731) | `python/sglang/srt/models/llada2.py`, `python/sglang/srt/models/hunyuan_v3.py`, `python/sglang/srt/models/bailing_moe_linear.py` |
 | 2026-04-27 | [#23748](https://github.com/sgl-project/sglang/pull/23748) | merged | refactor(moe): centralize post-experts all-reduce skip predicate | `python/sglang/srt/layers/moe/utils.py`, `python/sglang/srt/models/sarvam_moe.py`, `python/sglang/srt/models/deepseek_v2.py` |
@@ -149,6 +158,7 @@
 | 2026-08-20 | [#18236](https://github.com/sgl-project/sglang/pull/18236) | closed | Fix function call arguments missing in streaming mode for DeepSeek V3.1 | `python/sglang/srt/function_call/deepseekv31_detector.py` |
 | 2026-08-27 | [#22433](https://github.com/sgl-project/sglang/pull/22433) | closed | [Test] Add unit tests for DeepSeekV31Detector | `test/registered/unit/function_call/test_deepseekv31_detector.py` |
 | 2026-09-18 | [#22981](https://github.com/sgl-project/sglang/pull/22981) | closed | [Test] Add unit tests for 7 missing function call detectors | `test/registered/unit/function_call/test_function_call_parser.py`, `test/manual/openai_server/function_call/test_tool_choice.py`, `test/registered/unit/function_call/test_kimik2_detector.py` |
+| 2026-11-24 | [#43544](https://github.com/sgl-project/sglang/pull/43544) | merged | [Fix] function_call: Match the first buffered call in DeepSeek V3/V3.1 streaming | `python/sglang/srt/function_call/deepseekv31_detector.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -699,9 +709,9 @@ diff -- python/sglang/test/run_eval.py
 - Link: https://github.com/sgl-project/sglang/pull/17320
 - Status/date: closed / 2026-01-19
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 2 files, +14/-16, 56 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "fix: Fixed the issue where "finish_reason":"stop" appeared when calling the tool and the tool was in the content."; model line: DeepSeek V3.1; category: bug fix; main diff: `python/sglang/srt/function_call/deepseekv32_detector.py`, `examples/chat_template/tool_chat_template_deepseekv32.jinja`; technical summary: Covers "fix: Fixed the issue where "finish_reason":"stop" appeared when calling the tool and the tool was in the content."; the main implementation surface is `python/sglang/srt/function_call/deepseekv32_detector.py`, `examples/chat_template/tool_chat_template_deepseekv32.jinja`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse, touching `detect_and_parse`; `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +14/-16, 56 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse, touching `detect_and_parse`; `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14.
 - Code diff details:
   - `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse
   - `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14
@@ -726,7 +736,7 @@ diff -- examples/chat_template/tool_chat_template_deepseekv32.jinja
 -        {%- if message['content'] is none %}
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4
   - docs: `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/function_call/deepseekv32_detector.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
@@ -736,9 +746,9 @@ diff -- examples/chat_template/tool_chat_template_deepseekv32.jinja
 - Link: https://github.com/sgl-project/sglang/pull/17141
 - Status/date: closed / 2026-01-22
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 2 files, +14/-16, 56 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "fix: Fixed the issue where "finish_reason":"stop" appeared when calling the tool and the tool was in the content."; model line: DeepSeek V3.1; category: bug fix; main diff: `python/sglang/srt/function_call/deepseekv32_detector.py`, `examples/chat_template/tool_chat_template_deepseekv32.jinja`; technical summary: Covers "fix: Fixed the issue where "finish_reason":"stop" appeared when calling the tool and the tool was in the content."; the main implementation surface is `python/sglang/srt/function_call/deepseekv32_detector.py`, `examples/chat_template/tool_chat_template_deepseekv32.jinja`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse, touching `detect_and_parse`; `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +14/-16, 56 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse, touching `detect_and_parse`; `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14.
 - Code diff details:
   - `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse
   - `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14
@@ -763,7 +773,7 @@ diff -- examples/chat_template/tool_chat_template_deepseekv32.jinja
 -        {%- if message['content'] is none %}
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4
   - docs: `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/function_call/deepseekv32_detector.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
@@ -773,9 +783,9 @@ diff -- examples/chat_template/tool_chat_template_deepseekv32.jinja
 - Link: https://github.com/sgl-project/sglang/pull/17558
 - Status/date: closed / 2026-01-24
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 2 files, +14/-16, 56 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "fix: Fixed the issue where "finish_reason":"stop" appeared when calling the tool and the tool was in the content."; model line: DeepSeek V3.1; category: bug fix; main diff: `python/sglang/srt/function_call/deepseekv32_detector.py`, `examples/chat_template/tool_chat_template_deepseekv32.jinja`; technical summary: Covers "fix: Fixed the issue where "finish_reason":"stop" appeared when calling the tool and the tool was in the content."; the main implementation surface is `python/sglang/srt/function_call/deepseekv32_detector.py`, `examples/chat_template/tool_chat_template_deepseekv32.jinja`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse, touching `detect_and_parse`; `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +14/-16, 56 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse, touching `detect_and_parse`; `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14.
 - Code diff details:
   - `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse
   - `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14
@@ -800,7 +810,7 @@ diff -- examples/chat_template/tool_chat_template_deepseekv32.jinja
 -        {%- if message['content'] is none %}
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4
   - docs: `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/function_call/deepseekv32_detector.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
@@ -932,48 +942,6 @@ diff -- test/registered/unit/spec/test_adaptive_spec_params.py
   - docs: `docs/advanced_features/adaptive_speculative_decoding.md` added +156/-0
 - Risk and verification: The diff ships test coverage in `test/registered/spec/eagle/test_adaptive_speculative.py`, `test/registered/unit/spec/test_adaptive_spec_params.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
-### PR #22950 - [fix] Parser-gated two-phase cache stripping for reasoning radix caches (fixes #22373)
-
-- Link: https://github.com/sgl-project/sglang/pull/22950
-- Status/date: closed / 2026-04-21
-- Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 11 files, +597/-64, 850 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "[fix] Parser-gated two-phase cache stripping for reasoning radix caches (fixes #22373)"; model line: DeepSeek V3.1; category: bug fix; main diff: `python/sglang/srt/parser/reasoning_parser.py`, `python/sglang/srt/configs/model_config.py`, `test/registered/unit/mem_cache/test_radix_cache_thinking.py`; technical summary: Covers "[fix] Parser-gated two-phase cache stripping for reasoning radix caches (fixes #22373)"; the main implementation surface is `python/sglang/srt/parser/reasoning_parser.py`, `python/sglang/srt/configs/model_config.py`, `test/registered/unit/mem_cache/test_radix_cache_thinking.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0 (8 lines); hunks: -19,6 +19,10 @@ def __init__(; -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):; symbols: __init__, BaseReasoningFormatDetector, providing, MiniMaxAppendThinkDetector, touching `__init__, BaseReasoningFormatDetector, providing`; `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__, touching `__init__`; `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0 (238 lines); hunks: -0,0 +1,238; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator, touching `_MockReqToTokenPool, __init__, write`; `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0 (220 lines); hunks: -0,0 +1,220; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator, touching `_MockReqToTokenPool, __init__, write`.
-- Code diff details:
-  - `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0 (8 lines); hunks: -19,6 +19,10 @@ def __init__(; -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):; symbols: __init__, BaseReasoningFormatDetector, providing, MiniMaxAppendThinkDetector
-  - `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__
-  - `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0 (238 lines); hunks: -0,0 +1,238; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator
-  - `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0 (220 lines); hunks: -0,0 +1,220; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator
-  - `python/sglang/srt/mem_cache/mamba_radix_cache.py` modified +62/-50 (112 lines); hunks: -28,7 +28,6; -45,6 +44,7; symbols: cache_finished_req, _skip_cache_unfinished_req
-- Key code excerpts:
-
-```diff
-diff -- python/sglang/srt/parser/reasoning_parser.py
-@@ -19,6 +19,10 @@ def __init__(
-+    # Most reasoning parsers separate hidden thinking from visible assistant
-+    # content, so those tokens should not be cached across turns.
-+    strip_thinking_from_cache: bool = True
-@@ -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):
-+    # MiniMax appends thinking into visible assistant content, so future turns
-+    # may include it verbatim and the full output should stay cacheable.
-diff -- python/sglang/srt/configs/model_config.py
-@@ -242,6 +242,7 @@ def __init__(
-+        self.strip_thinking_from_cache: bool = True
-diff -- test/registered/unit/mem_cache/test_radix_cache_thinking.py
-@@ -0,0 +1,238 @@
-+import unittest
-+import torch
-+from sglang.srt.mem_cache.base_prefix_cache import MatchPrefixParams
-+from sglang.srt.mem_cache.cache_init_params import CacheInitParams
-+from sglang.srt.mem_cache.common import maybe_strip_thinking_tokens
-```
-
-- Reviewed files:
-  - runtime: `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0; `python/sglang/srt/configs/model_config.py` modified +1/-0; `python/sglang/srt/mem_cache/mamba_radix_cache.py` modified +62/-50; `python/sglang/srt/mem_cache/radix_cache_cpp.py` modified +27/-14; `python/sglang/srt/mem_cache/common.py` modified +22/-0; `python/sglang/srt/mem_cache/radix_cache.py` modified +7/-0
-  - tests: `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0; `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0
-- Risk and verification: The diff ships test coverage in `test/registered/unit/mem_cache/test_radix_cache_thinking.py`, `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #23315 - Opt-in strip of thinking tokens from radix cache
 
 - Link: https://github.com/sgl-project/sglang/pull/23315
@@ -1014,6 +982,48 @@ diff -- python/sglang/srt/server_args.py
   - tests: `test/registered/unit/mem_cache/test_unified_radix_cache_unittest.py` modified +52/-1
   - runtime: `python/sglang/srt/managers/schedule_batch.py` modified +9/-2; `python/sglang/srt/server_args.py` modified +8/-0; `python/sglang/srt/mem_cache/common.py` modified +3/-1
 - Risk and verification: The diff ships test coverage in `test/registered/unit/mem_cache/test_unified_radix_cache_unittest.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #22950 - [fix] Parser-gated two-phase cache stripping for reasoning radix caches (fixes #22373)
+
+- Link: https://github.com/sgl-project/sglang/pull/22950
+- Status/date: closed / 2026-04-21
+- Trace source: preserved from an explicit existing history/skill citation
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 11 files, +597/-64, 850 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0 (8 lines); hunks: -19,6 +19,10 @@ def __init__(; -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):; symbols: __init__, BaseReasoningFormatDetector, providing, MiniMaxAppendThinkDetector, touching `__init__, BaseReasoningFormatDetector, providing`; `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__, touching `__init__`; `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0 (238 lines); hunks: -0,0 +1,238; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator, touching `_MockReqToTokenPool, __init__, write`; `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0 (220 lines); hunks: -0,0 +1,220; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator, touching `_MockReqToTokenPool, __init__, write`.
+- Code diff details:
+  - `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0 (8 lines); hunks: -19,6 +19,10 @@ def __init__(; -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):; symbols: __init__, BaseReasoningFormatDetector, providing, MiniMaxAppendThinkDetector
+  - `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__
+  - `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0 (238 lines); hunks: -0,0 +1,238; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator
+  - `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0 (220 lines); hunks: -0,0 +1,220; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator
+  - `python/sglang/srt/mem_cache/mamba_radix_cache.py` modified +62/-50 (112 lines); hunks: -28,7 +28,6; -45,6 +44,7; symbols: cache_finished_req, _skip_cache_unfinished_req
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/parser/reasoning_parser.py
+@@ -19,6 +19,10 @@ def __init__(
++    # Most reasoning parsers separate hidden thinking from visible assistant
++    # content, so those tokens should not be cached across turns.
++    strip_thinking_from_cache: bool = True
+@@ -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):
++    # MiniMax appends thinking into visible assistant content, so future turns
++    # may include it verbatim and the full output should stay cacheable.
+diff -- python/sglang/srt/configs/model_config.py
+@@ -242,6 +242,7 @@ def __init__(
++        self.strip_thinking_from_cache: bool = True
+diff -- test/registered/unit/mem_cache/test_radix_cache_thinking.py
+@@ -0,0 +1,238 @@
++import unittest
++import torch
++from sglang.srt.mem_cache.base_prefix_cache import MatchPrefixParams
++from sglang.srt.mem_cache.cache_init_params import CacheInitParams
++from sglang.srt.mem_cache.common import maybe_strip_thinking_tokens
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0; `python/sglang/srt/configs/model_config.py` modified +1/-0; `python/sglang/srt/mem_cache/mamba_radix_cache.py` modified +62/-50; `python/sglang/srt/mem_cache/radix_cache_cpp.py` modified +27/-14; `python/sglang/srt/mem_cache/common.py` modified +22/-0; `python/sglang/srt/mem_cache/radix_cache.py` modified +7/-0
+  - tests: `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0; `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/mem_cache/test_radix_cache_thinking.py`, `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #22774 - [MUSA][16/N] Add MUSA backend support for layers and DeepSeek models (V2/V3/R1)
 
@@ -3899,9 +3909,9 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 - Link: https://github.com/sgl-project/sglang/pull/21739
 - Status/date: closed / 2026-08-11
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 1 files, +163/-19, 270 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "[NPU] Update DeepSeek-V3.1 and DeepSeek-V3.2 model deployment instructions in documentation"; model line: DeepSeek V3.1; category: docs/tests/CI; main diff: `docs/platforms/ascend/ascend_npu_best_practice.md`; technical summary: Covers "[NPU] Update DeepSeek-V3.1 and DeepSeek-V3.2 model deployment instructions in documentation"; the main implementation surface is `docs/platforms/ascend/ascend_npu_best_practice.md`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `docs/platforms/ascend/ascend_npu_best_practice.md` modified +163/-19 (182 lines); hunks: -20,6 +20,7 @@ you encounter issues or have any questions, please [open an is...; -177,7 +178,148 @@ We tested it based on the `RANDOM` dataset..
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +163/-19, 270 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/platforms/ascend/ascend_npu_best_practice.md` modified +163/-19 (182 lines); hunks: -20,6 +20,7 @@ you encounter issues or have any questions, please [open an is...; -177,7 +178,148 @@ We tested it based on the `RANDOM` dataset..
 - Code diff details:
   - `docs/platforms/ascend/ascend_npu_best_practice.md` modified +163/-19 (182 lines); hunks: -20,6 +20,7 @@ you encounter issues or have any questions, please [open an is...; -177,7 +178,148 @@ We tested it based on the `RANDOM` dataset.
 - Key code excerpts:
@@ -3917,18 +3927,18 @@ diff -- docs/platforms/ascend/ascend_npu_best_practice.md
 +DeployMode: PD Separation
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - docs: `docs/platforms/ascend/ascend_npu_best_practice.md` modified +163/-19
-- Risk and verification: This is mostly docs/examples in `docs/platforms/ascend/ascend_npu_best_practice.md`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+- Risk and verification: The matched documentation or recipe is in `docs/platforms/ascend/ascend_npu_best_practice.md`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
 ### PR #17761 - fix: missing Assistant token after tool output in DeepSeek v3.1/v3.2 chat templates
 
 - Link: https://github.com/sgl-project/sglang/pull/17761
 - Status/date: closed / 2026-08-19
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 3 files, +79/-2, 102 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "fix: missing Assistant token after tool output in DeepSeek v3.1/v3.2 chat templates"; model line: DeepSeek V3.1; category: bug fix; main diff: `test/manual/test_deepseek_chat_templates.py`, `examples/chat_template/tool_chat_template_deepseekv31.jinja`, `examples/chat_template/tool_chat_template_deepseekv32.jinja`; technical summary: Covers "fix: missing Assistant token after tool output in DeepSeek v3.1/v3.2 chat templates"; the main implementation surface is `test/manual/test_deepseek_chat_templates.py`, `examples/chat_template/tool_chat_template_deepseekv31.jinja`, `examples/chat_template/tool_chat_template_deepseekv32.jinja`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `test/manual/test_deepseek_chat_templates.py` modified +77/-0 (77 lines); hunks: -313,6 +313,83 @@ def test_tool_call_with_content(self):; symbols: test_tool_call_with_content, test_assistant_marker_after_tool_output, touching `test_tool_call_with_content, test_assistant_marker_after_tool_output`; `examples/chat_template/tool_chat_template_deepseekv31.jinja` modified +1/-1 (2 lines); hunks: -60,7 +60,7; `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +1/-1 (2 lines); hunks: -57,7 +57,7.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +79/-2, 102 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/manual/test_deepseek_chat_templates.py` modified +77/-0 (77 lines); hunks: -313,6 +313,83 @@ def test_tool_call_with_content(self):; symbols: test_tool_call_with_content, test_assistant_marker_after_tool_output, touching `test_tool_call_with_content, test_assistant_marker_after_tool_output`; `examples/chat_template/tool_chat_template_deepseekv31.jinja` modified +1/-1 (2 lines); hunks: -60,7 +60,7; `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +1/-1 (2 lines); hunks: -57,7 +57,7.
 - Code diff details:
   - `test/manual/test_deepseek_chat_templates.py` modified +77/-0 (77 lines); hunks: -313,6 +313,83 @@ def test_tool_call_with_content(self):; symbols: test_tool_call_with_content, test_assistant_marker_after_tool_output
   - `examples/chat_template/tool_chat_template_deepseekv31.jinja` modified +1/-1 (2 lines); hunks: -60,7 +60,7
@@ -3954,19 +3964,19 @@ diff -- examples/chat_template/tool_chat_template_deepseekv32.jinja
 +    {%- if ns.is_last_user or ns.is_tool %}
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - tests: `test/manual/test_deepseek_chat_templates.py` modified +77/-0
   - docs: `examples/chat_template/tool_chat_template_deepseekv31.jinja` modified +1/-1; `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +1/-1
-- Risk and verification: The diff ships test coverage in `test/manual/test_deepseek_chat_templates.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+- Risk and verification: The selected diff files include tests in `test/manual/test_deepseek_chat_templates.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #18236 - Fix function call arguments missing in streaming mode for DeepSeek V3.1
 
 - Link: https://github.com/sgl-project/sglang/pull/18236
 - Status/date: closed / 2026-08-20
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 1 files, +21/-3, 57 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "Fix function call arguments missing in streaming mode for DeepSeek V3.1"; model line: DeepSeek V3.1; category: bug fix; main diff: `python/sglang/srt/function_call/deepseekv31_detector.py`; technical summary: Covers "Fix function call arguments missing in streaming mode for DeepSeek V3.1"; the main implementation surface is `python/sglang/srt/function_call/deepseekv31_detector.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/function_call/deepseekv31_detector.py` modified +21/-3 (24 lines); hunks: -52,6 +52,7 @@ def __init__(self):; -111,6 +112,18 @@ def parse_streaming_increment(; symbols: __init__, has_tool_call, parse_streaming_increment, touching `__init__, has_tool_call, parse_streaming_increment`.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +21/-3, 57 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/function_call/deepseekv31_detector.py` modified +21/-3 (24 lines); hunks: -52,6 +52,7 @@ def __init__(self):; -111,6 +112,18 @@ def parse_streaming_increment(; symbols: __init__, has_tool_call, parse_streaming_increment, touching `__init__, has_tool_call, parse_streaming_increment`.
 - Code diff details:
   - `python/sglang/srt/function_call/deepseekv31_detector.py` modified +21/-3 (24 lines); hunks: -52,6 +52,7 @@ def __init__(self):; -111,6 +112,18 @@ def parse_streaming_increment(; symbols: __init__, has_tool_call, parse_streaming_increment
 - Key code excerpts:
@@ -3982,7 +3992,7 @@ diff -- python/sglang/srt/function_call/deepseekv31_detector.py
 +            # Find the first tool call marker
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/function_call/deepseekv31_detector.py` modified +21/-3
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/function_call/deepseekv31_detector.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
@@ -3991,9 +4001,9 @@ diff -- python/sglang/srt/function_call/deepseekv31_detector.py
 - Link: https://github.com/sgl-project/sglang/pull/22433
 - Status/date: closed / 2026-08-27
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 1 files, +314/-0, 315 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "[Test] Add unit tests for DeepSeekV31Detector"; model line: DeepSeek V3.1; category: docs/tests/CI; main diff: `test/registered/unit/function_call/test_deepseekv31_detector.py`; technical summary: Covers "[Test] Add unit tests for DeepSeekV31Detector"; the main implementation surface is `test/registered/unit/function_call/test_deepseekv31_detector.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `test/registered/unit/function_call/test_deepseekv31_detector.py` added +314/-0 (314 lines); hunks: -0,0 +1,314; symbols: _wrap_single, _make_tools, TestDeepSeekV31DetectorHasToolCall, setUp, touching `_wrap_single, _make_tools, TestDeepSeekV31DetectorHasToolCall`.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +314/-0, 315 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/function_call/test_deepseekv31_detector.py` added +314/-0 (314 lines); hunks: -0,0 +1,314; symbols: _wrap_single, _make_tools, TestDeepSeekV31DetectorHasToolCall, setUp, touching `_wrap_single, _make_tools, TestDeepSeekV31DetectorHasToolCall`.
 - Code diff details:
   - `test/registered/unit/function_call/test_deepseekv31_detector.py` added +314/-0 (314 lines); hunks: -0,0 +1,314; symbols: _wrap_single, _make_tools, TestDeepSeekV31DetectorHasToolCall, setUp
 - Key code excerpts:
@@ -4009,18 +4019,18 @@ diff -- test/registered/unit/function_call/test_deepseekv31_detector.py
 +    <｜tool▁calls▁end｜>
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - tests: `test/registered/unit/function_call/test_deepseekv31_detector.py` added +314/-0
-- Risk and verification: The diff ships test coverage in `test/registered/unit/function_call/test_deepseekv31_detector.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+- Risk and verification: The selected diff files include tests in `test/registered/unit/function_call/test_deepseekv31_detector.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #22981 - [Test] Add unit tests for 7 missing function call detectors
 
 - Link: https://github.com/sgl-project/sglang/pull/22981
 - Status/date: closed / 2026-09-18
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 3 files, +1015/-0, 1059 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "[Test] Add unit tests for 7 missing function call detectors"; model line: DeepSeek V3.1; category: docs/tests/CI; main diff: `test/registered/unit/function_call/test_function_call_parser.py`, `test/manual/openai_server/function_call/test_tool_choice.py`, `test/registered/unit/function_call/test_kimik2_detector.py`; technical summary: Covers "[Test] Add unit tests for 7 missing function call detectors"; the main implementation surface is `test/registered/unit/function_call/test_function_call_parser.py`, `test/manual/openai_server/function_call/test_tool_choice.py`, `test/registered/unit/function_call/test_kimik2_detector.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `test/registered/unit/function_call/test_function_call_parser.py` modified +958/-0 (958 lines); hunks: -7,10 +7,12; -23,13 +25,18; symbols: setUp, test_has_tool_call, test_detect_and_parse_single, test_detect_and_parse_multiple, touching `setUp, test_has_tool_call, test_detect_and_parse_single`; `test/manual/openai_server/function_call/test_tool_choice.py` modified +57/-0 (57 lines); hunks: -890,5 +890,62 @@ def setUpClass(cls):; symbols: setUpClass, TestToolChoiceWithConstrainedDecoding, test_tool_choice_required_strict_finish_reason, touching `setUpClass, TestToolChoiceWithConstrainedDecoding, test_tool_choice_required_strict_finish_reason`; `test/registered/unit/function_call/test_kimik2_detector.py` renamed +0/-0 (0 lines).
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +1015/-0, 1059 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/function_call/test_function_call_parser.py` modified +958/-0 (958 lines); hunks: -7,10 +7,12; -23,13 +25,18; symbols: setUp, test_has_tool_call, test_detect_and_parse_single, test_detect_and_parse_multiple, touching `setUp, test_has_tool_call, test_detect_and_parse_single`; `test/manual/openai_server/function_call/test_tool_choice.py` modified +57/-0 (57 lines); hunks: -890,5 +890,62 @@ def setUpClass(cls):; symbols: setUpClass, TestToolChoiceWithConstrainedDecoding, test_tool_choice_required_strict_finish_reason, touching `setUpClass, TestToolChoiceWithConstrainedDecoding, test_tool_choice_required_strict_finish_reason`; `test/registered/unit/function_call/test_kimik2_detector.py` renamed +0/-0 (0 lines).
 - Code diff details:
   - `test/registered/unit/function_call/test_function_call_parser.py` modified +958/-0 (958 lines); hunks: -7,10 +7,12; -23,13 +25,18; symbols: setUp, test_has_tool_call, test_detect_and_parse_single, test_detect_and_parse_multiple
   - `test/manual/openai_server/function_call/test_tool_choice.py` modified +57/-0 (57 lines); hunks: -890,5 +890,62 @@ def setUpClass(cls):; symbols: setUpClass, TestToolChoiceWithConstrainedDecoding, test_tool_choice_required_strict_finish_reason
@@ -4046,9 +4056,33 @@ diff -- test/manual/openai_server/function_call/test_tool_choice.py
 +    @classmethod
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - tests: `test/registered/unit/function_call/test_function_call_parser.py` modified +958/-0; `test/manual/openai_server/function_call/test_tool_choice.py` modified +57/-0; `test/registered/unit/function_call/test_kimik2_detector.py` renamed +0/-0
-- Risk and verification: The diff ships test coverage in `test/manual/openai_server/function_call/test_tool_choice.py`, `test/registered/unit/function_call/test_function_call_parser.py`, `test/registered/unit/function_call/test_kimik2_detector.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+- Risk and verification: The selected diff files include tests in `test/registered/unit/function_call/test_function_call_parser.py`, `test/manual/openai_server/function_call/test_tool_choice.py`, `test/registered/unit/function_call/test_kimik2_detector.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #43544 - [Fix] function_call: Match the first buffered call in DeepSeek V3/V3.1 streaming
+
+- Link: https://github.com/sgl-project/sglang/pull/43544
+- Status/date: merged / 2026-11-24
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/function_call/deepseekv31_detector.py`; associated commits `bdbfd879da4f`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +45/-2, 77 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/function_call/deepseekv31_detector.py` modified +2/-1 (3 lines); hunks: -113,8 +113,9 @@ def parse_streaming_increment(; symbols: parse_streaming_increment, touching `parse_streaming_increment`.
+- Code diff details:
+  - `python/sglang/srt/function_call/deepseekv31_detector.py` modified +2/-1 (3 lines); hunks: -113,8 +113,9 @@ def parse_streaming_increment(; symbols: parse_streaming_increment
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/function_call/deepseekv31_detector.py
+@@ -113,8 +113,9 @@ def parse_streaming_increment(
++            # Non-greedy, so a buffer holding several calls matches the first one.
+-                pattern=r"<｜tool▁call▁begin｜>(.*)<｜tool▁sep｜>(.*?)(<｜tool▁call▁end｜>|$)",
++                pattern=r"<｜tool▁call▁begin｜>(.*?)<｜tool▁sep｜>(.*?)(<｜tool▁call▁end｜>|$)",
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/function_call/deepseekv31_detector.py` modified +2/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/function_call/deepseekv31_detector.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

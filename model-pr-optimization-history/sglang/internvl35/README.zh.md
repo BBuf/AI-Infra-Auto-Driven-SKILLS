@@ -4,20 +4,21 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/InternVL/InternVL3.5.mdx` | 无直接 PR 号提交 |
+| `docs/cookbook/autoregressive/InternVL/InternVL3.5.mdx` | 未匹配到收录的 PR |
 | `python/sglang/srt/configs/internvl.py` | [#5350](https://github.com/sgl-project/sglang/pull/5350), [#8067](https://github.com/sgl-project/sglang/pull/8067), [#9705](https://github.com/sgl-project/sglang/pull/9705) |
 | `python/sglang/srt/models/internvl.py` | [#5350](https://github.com/sgl-project/sglang/pull/5350), [#6870](https://github.com/sgl-project/sglang/pull/6870), [#9705](https://github.com/sgl-project/sglang/pull/9705), [#13640](https://github.com/sgl-project/sglang/pull/13640), [#13925](https://github.com/sgl-project/sglang/pull/13925), [#15942](https://github.com/sgl-project/sglang/pull/15942), [#16732](https://github.com/sgl-project/sglang/pull/16732), [#19127](https://github.com/sgl-project/sglang/pull/19127) |
-| `python/sglang/srt/multimodal/internvl_utils.py` | 无直接 PR 号提交 |
+| `python/sglang/srt/multimodal/internvl_utils.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/multimodal/internvl_vit_cuda_graph_runner.py` | [#16732](https://github.com/sgl-project/sglang/pull/16732) |
 | `python/sglang/srt/multimodal/processors/internvl.py` | [#9381](https://github.com/sgl-project/sglang/pull/9381), [#9795](https://github.com/sgl-project/sglang/pull/9795), [#10375](https://github.com/sgl-project/sglang/pull/10375), [#15942](https://github.com/sgl-project/sglang/pull/15942), [#17040](https://github.com/sgl-project/sglang/pull/17040), [#19127](https://github.com/sgl-project/sglang/pull/19127), [#19997](https://github.com/sgl-project/sglang/pull/19997) |
 
 ## PR 覆盖总览
 
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
 - git 追溯 PR 数: 14
 - 原文档显式引用补充 PR 数: 12
 - 当前文档总 PR 数: 26
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -57,9 +58,9 @@
 - 链接: https://github.com/sgl-project/sglang/pull/3351
 - 状态/时间: closed / 2025-03-21
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 24 个文件，+4538/-163，可读 patch 5186 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「model: Intern vl 2.5」；模型线: InternVL 3.5；类别: 模型实现调整；主要 diff: `python/sglang/srt/models/deepseek_janus_pro.py`, `python/sglang/srt/models/internvl.py`, `python/sglang/srt/tokenizers/lmtokenizer.py`；技术摘要: 覆盖「model: Intern vl 2.5」；主要实现面是 `python/sglang/srt/models/deepseek_janus_pro.py`, `python/sglang/srt/models/internvl.py`, `python/sglang/srt/tokenizers/lmtokenizer.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/models/deepseek_janus_pro.py` added +2174/-0 (2174 lines); hunks: -0,0 +1,2174; symbols: VQ_16, ModelArgs, _ntuple, parse，涉及 `VQ_16, ModelArgs, _ntuple`；`python/sglang/srt/models/internvl.py` added +622/-0 (622 lines); hunks: -0,0 +1,622; symbols: InternVisionEmbeddings, __init__, _get_pos_embed, forward，涉及 `InternVisionEmbeddings, __init__, _get_pos_embed`；`python/sglang/srt/tokenizers/lmtokenizer.py` added +242/-0 (242 lines); hunks: -0,0 +1,242; symbols: InternLM2Tokenizer, __init__, no_prefix_space_tokens, vocab_size，涉及 `InternLM2Tokenizer, __init__, no_prefix_space_tokens`；`python/sglang/srt/configs/janus.py` added +155/-0 (155 lines); hunks: -0,0 +1,155; symbols: DictToObject, __init__, VisionConfig, GenAlignerConfig，涉及 `DictToObject, __init__, VisionConfig`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 24 个文件，+4538/-163，可读 patch 5186 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/deepseek_janus_pro.py` added +2174/-0 (2174 lines); hunks: -0,0 +1,2174; symbols: VQ_16, ModelArgs, _ntuple, parse，涉及 `VQ_16, ModelArgs, _ntuple`；`python/sglang/srt/models/internvl.py` added +622/-0 (622 lines); hunks: -0,0 +1,622; symbols: InternVisionEmbeddings, __init__, _get_pos_embed, forward，涉及 `InternVisionEmbeddings, __init__, _get_pos_embed`；`python/sglang/srt/tokenizers/lmtokenizer.py` added +242/-0 (242 lines); hunks: -0,0 +1,242; symbols: InternLM2Tokenizer, __init__, no_prefix_space_tokens, vocab_size，涉及 `InternLM2Tokenizer, __init__, no_prefix_space_tokens`；`python/sglang/srt/configs/janus.py` added +155/-0 (155 lines); hunks: -0,0 +1,155; symbols: DictToObject, __init__, VisionConfig, GenAlignerConfig，涉及 `DictToObject, __init__, VisionConfig`。
 - 代码 diff 细节:
   - `python/sglang/srt/models/deepseek_janus_pro.py` added +2174/-0 (2174 lines); hunks: -0,0 +1,2174; symbols: VQ_16, ModelArgs, _ntuple, parse
   - `python/sglang/srt/models/internvl.py` added +622/-0 (622 lines); hunks: -0,0 +1,622; symbols: InternVisionEmbeddings, __init__, _get_pos_embed, forward
@@ -89,9 +90,9 @@ diff -- python/sglang/srt/tokenizers/lmtokenizer.py
 @@ -0,0 +1,242 @@
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/deepseek_janus_pro.py` added +2174/-0; `python/sglang/srt/models/internvl.py` added +622/-0; `python/sglang/srt/tokenizers/lmtokenizer.py` added +242/-0; `python/sglang/srt/configs/janus.py` added +155/-0; `python/sglang/srt/models/minicpmv.py` modified +11/-73; `python/sglang/srt/models/qwen2_vl.py` modified +12/-35
-- 验证与风险: diff 自带测试面 `python/sglang/test/test_utils.py`, `test/srt/test_vision_openai_server.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/deepseek_janus_pro.py`, `python/sglang/srt/models/internvl.py`, `python/sglang/srt/tokenizers/lmtokenizer.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #5350 - Support InternVL3
 
@@ -137,9 +138,9 @@ diff -- python/sglang/srt/managers/multimodal_processors/internvl.py
 - 链接: https://github.com/sgl-project/sglang/pull/4433
 - 状态/时间: closed / 2025-05-30
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 16 个文件，+1210/-16，可读 patch 1464 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「Support InternVL2.5」；模型线: InternVL 3.5；类别: 模型支持/运行时入口；主要 diff: `python/sglang/srt/models/internvl.py`, `python/sglang/srt/managers/tokenizer_manager.py`, `python/sglang/srt/configs/model_config.py`；技术摘要: 覆盖「Support InternVL2.5」；主要实现面是 `python/sglang/srt/models/internvl.py`, `python/sglang/srt/managers/tokenizer_manager.py`, `python/sglang/srt/configs/model_config.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/models/internvl.py` added +733/-0 (733 lines); hunks: -0,0 +1,733; symbols: FlashAttention, __init__, forward, InternVisionEmbeddings，涉及 `FlashAttention, __init__, forward`；`python/sglang/srt/managers/tokenizer_manager.py` modified +7/-2 (9 lines); hunks: -49,7 +49,11; -187,7 +191,7 @@ def __init__(; symbols: __init__，涉及 `__init__`；`python/sglang/srt/configs/model_config.py` modified +5/-1 (6 lines); hunks: -318,7 +318,10 @@ def _verify_quantization(self) -> None:; -472,6 +475,7 @@ def is_generation_model(model_architectures: List[str], is_e...; symbols: _verify_quantization, get_hf_eos_token_id, is_generation_model，涉及 `_verify_quantization, get_hf_eos_token_id, is_generation_model`；`python/sglang/srt/models/deepseek_janus_pro.py` modified +1/-1 (2 lines); hunks: -1984,7 +1984,7 @@ def forward(; symbols: forward，涉及 `forward`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 16 个文件，+1210/-16，可读 patch 1464 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/internvl.py` added +733/-0 (733 lines); hunks: -0,0 +1,733; symbols: FlashAttention, __init__, forward, InternVisionEmbeddings，涉及 `FlashAttention, __init__, forward`；`python/sglang/srt/managers/tokenizer_manager.py` modified +7/-2 (9 lines); hunks: -49,7 +49,11; -187,7 +191,7 @@ def __init__(; symbols: __init__，涉及 `__init__`；`python/sglang/srt/configs/model_config.py` modified +5/-1 (6 lines); hunks: -318,7 +318,10 @@ def _verify_quantization(self) -> None:; -472,6 +475,7 @@ def is_generation_model(model_architectures: List[str], is_e...; symbols: _verify_quantization, get_hf_eos_token_id, is_generation_model，涉及 `_verify_quantization, get_hf_eos_token_id, is_generation_model`；`python/sglang/srt/models/deepseek_janus_pro.py` modified +1/-1 (2 lines); hunks: -1984,7 +1984,7 @@ def forward(; symbols: forward，涉及 `forward`。
 - 代码 diff 细节:
   - `python/sglang/srt/models/internvl.py` added +733/-0 (733 lines); hunks: -0,0 +1,733; symbols: FlashAttention, __init__, forward, InternVisionEmbeddings
   - `python/sglang/srt/managers/tokenizer_manager.py` modified +7/-2 (9 lines); hunks: -49,7 +49,11; -187,7 +191,7 @@ def __init__(; symbols: __init__
@@ -169,9 +170,9 @@ diff -- python/sglang/srt/configs/model_config.py
 @@ -318,7 +318,10 @@ def _verify_quantization(self) -> None:
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/internvl.py` added +733/-0; `python/sglang/srt/managers/tokenizer_manager.py` modified +7/-2; `python/sglang/srt/configs/model_config.py` modified +5/-1; `python/sglang/srt/models/deepseek_janus_pro.py` modified +1/-1; `python/sglang/srt/models/internlm2.py` modified +1/-1; `python/sglang/srt/managers/image_processors/intern_vl.py` added +230/-0
-- 验证与风险: diff 自带测试面 `python/sglang/test/test_utils.py`, `test/srt/test_vision_openai_server.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/internvl.py`, `python/sglang/srt/managers/tokenizer_manager.py`, `python/sglang/srt/configs/model_config.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #6870 - vlm: adapt internvl to VisionAttention
 

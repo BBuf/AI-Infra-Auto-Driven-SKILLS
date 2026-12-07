@@ -4,19 +4,20 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `tests/tool_parsers/test_longcat_tool_parser.py` | no direct PR-number commit |
-| `vllm/model_executor/models/longcat_flash.py` | [#23991](https://github.com/vllm-project/vllm/pull/23991), [#28891](https://github.com/vllm-project/vllm/pull/28891), [#41448](https://github.com/vllm-project/vllm/pull/41448), [#47857](https://github.com/vllm-project/vllm/pull/47857) |
-| `vllm/model_executor/models/longcat_flash_mtp.py` | [#23991](https://github.com/vllm-project/vllm/pull/23991), [#47857](https://github.com/vllm-project/vllm/pull/47857) |
+| `tests/tool_parsers/test_longcat_tool_parser.py` | no retained PR matched this path |
+| `vllm/model_executor/models/longcat_flash.py` | [#23991](https://github.com/vllm-project/vllm/pull/23991), [#28891](https://github.com/vllm-project/vllm/pull/28891), [#41448](https://github.com/vllm-project/vllm/pull/41448), [#47857](https://github.com/vllm-project/vllm/pull/47857), [#60080](https://github.com/vllm-project/vllm/pull/60080) |
+| `vllm/model_executor/models/longcat_flash_mtp.py` | [#23991](https://github.com/vllm-project/vllm/pull/23991), [#47857](https://github.com/vllm-project/vllm/pull/47857), [#60080](https://github.com/vllm-project/vllm/pull/60080) |
 | `vllm/model_executor/models/longcat_flash_ngram.py` | [#47857](https://github.com/vllm-project/vllm/pull/47857) |
-| `vllm/tool_parsers/longcat_tool_parser.py` | no direct PR-number commit |
+| `vllm/tool_parsers/longcat_tool_parser.py` | [#60747](https://github.com/vllm-project/vllm/pull/60747) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 4
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 6
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 4
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 6
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -26,6 +27,8 @@
 | 2025-12-20 | [#28891](https://github.com/vllm-project/vllm/pull/28891) | merged | [MoE Refactor][5/N] Isolate zero expert to LongCatFlash | `vllm/model_executor/models/longcat_flash.py` |
 | 2026-05-01 | [#41448](https://github.com/vllm-project/vllm/pull/41448) | merged | Refractor longcat loading to use AutoWeightsLoader | `vllm/model_executor/models/longcat_flash.py` |
 | 2026-07-10 | [#47857](https://github.com/vllm-project/vllm/pull/47857) | merged | [Model] Add LongCat-Flash-Lite (n-gram embedding) | `vllm/model_executor/models/longcat_flash_ngram.py`, `vllm/model_executor/models/longcat_flash_mtp.py`, `vllm/model_executor/models/longcat_flash.py` |
+| 2026-10-06 | [#60080](https://github.com/vllm-project/vllm/pull/60080) | merged | [Model] LongCat-Flash: scale MLA norms while loading and drop the post-load sweep | `vllm/model_executor/models/longcat_flash.py`, `vllm/model_executor/models/longcat_flash_mtp.py` |
+| 2026-10-09 | [#60747](https://github.com/vllm-project/vllm/pull/60747) | merged | [Bugfix][Tool Parser] Use LongCat tags in the LongCat structural tag | `vllm/tool_parsers/longcat_tool_parser.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -157,6 +160,64 @@ diff -- vllm/model_executor/models/longcat_flash.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/longcat_flash_ngram.py` added +405/-0; `vllm/model_executor/models/longcat_flash_mtp.py` modified +14/-4; `vllm/model_executor/models/longcat_flash.py` modified +12/-3
 - Risk and verification: The diff ships test coverage in `tests/models/registry.py`, `tests/models/utils.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #60080 - [Model] LongCat-Flash: scale MLA norms while loading and drop the post-load sweep
+
+- Link: https://github.com/vllm-project/vllm/pull/60080
+- Status/date: merged / 2026-10-06
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/longcat_flash.py`, `vllm/model_executor/models/longcat_flash_mtp.py`; associated commits `31e2443c9054`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +30/-104, 223 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/longcat_flash.py` modified +28/-59 (87 lines); hunks: -58,13 +58,17; -80,6 +84,23; symbols: _scaled_weight_loader, scale_mla_lora_norms_on_load, FlashMLP, __init__, touching `_scaled_weight_loader, scale_mla_lora_norms_on_load, FlashMLP`; `vllm/model_executor/models/longcat_flash_mtp.py` modified +2/-45 (47 lines); hunks: -14,7 +14,6; -23,6 +22,7; symbols: __init__, forward, load_weights, _rewrite_spec_layer_name, touching `__init__, forward, load_weights`.
+- Code diff details:
+  - `vllm/model_executor/models/longcat_flash.py` modified +28/-59 (87 lines); hunks: -58,13 +58,17; -80,6 +84,23; symbols: _scaled_weight_loader, scale_mla_lora_norms_on_load, FlashMLP, __init__
+  - `vllm/model_executor/models/longcat_flash_mtp.py` modified +2/-45 (47 lines); hunks: -14,7 +14,6; -23,6 +22,7; symbols: __init__, forward, load_weights, _rewrite_spec_layer_name
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/longcat_flash.py
+@@ -58,13 +58,17 @@
+-from vllm.model_executor.layers.quantization.utils.int8_utils import block_dequant
+-from vllm.model_executor.model_loader.weight_utils import default_weight_loader
++from vllm.model_executor.model_loader.weight_utils import (
++    LoaderFunction,
++    composed_weight_loader,
++    default_weight_loader,
+diff -- vllm/model_executor/models/longcat_flash_mtp.py
+@@ -14,7 +14,6 @@
+-from vllm.model_executor.layers.quantization.utils.int8_utils import block_dequant
+@@ -23,6 +22,7 @@
++from .longcat_flash import scale_mla_lora_norms_on_load
+@@ -45,6 +45,7 @@ def __init__(
++        scale_mla_lora_norms_on_load(self.mtp_block.self_attn, config)
+@@ -263,50 +264,6 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Tensor]]) -> set[str]:
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/longcat_flash.py` modified +28/-59; `vllm/model_executor/models/longcat_flash_mtp.py` modified +2/-45
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/longcat_flash.py`, `vllm/model_executor/models/longcat_flash_mtp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #60747 - [Bugfix][Tool Parser] Use LongCat tags in the LongCat structural tag
+
+- Link: https://github.com/vllm-project/vllm/pull/60747
+- Status/date: merged / 2026-10-09
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/tool_parsers/longcat_tool_parser.py`; associated commits `e31b823bf59b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +84/-17, 172 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/tool_parsers/longcat_tool_parser.py` modified +2/-0 (2 lines); hunks: -9,6 +9,8; symbols: LongcatFlashToolParser, __init__, touching `LongcatFlashToolParser, __init__`.
+- Code diff details:
+  - `vllm/tool_parsers/longcat_tool_parser.py` modified +2/-0 (2 lines); hunks: -9,6 +9,8; symbols: LongcatFlashToolParser, __init__
+- Key code excerpts:
+
+```diff
+diff -- vllm/tool_parsers/longcat_tool_parser.py
+@@ -9,6 +9,8 @@
++    structural_tag_model = "longcat"
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/tool_parsers/longcat_tool_parser.py` modified +2/-0
+- Risk and verification: Runtime changes concentrate in `vllm/tool_parsers/longcat_tool_parser.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

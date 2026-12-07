@@ -20,7 +20,9 @@ executes the candidate before treating end-to-end tests as coverage.
 1. Read [day0-contract.md](references/day0-contract.md) completely.
 2. Copy `assets/day0-bundle/` into the active model-support workspace.
 3. Lock immutable model, weight, tokenizer/processor, SGLang, dependency, and
-   image revisions before describing support.
+   image revisions before describing support. For a VLM, use the
+   [MiniCPM-V 4.5 example](references/day0-contract.md#minicpm-v-45-release-and-repair)
+   to separate visual-token parity from chat-template parity.
 4. Read [evidence-audit.md](references/evidence-audit.md) before citing PRs.
 5. If any input is non-public, read
    [sanitization.md](references/sanitization.md) before writing public output.

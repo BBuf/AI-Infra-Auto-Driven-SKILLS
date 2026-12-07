@@ -4,80 +4,75 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/DeepSeek/DeepSeek-R1.mdx` | 无直接 PR 号提交 |
-| `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3.mdx` | 无直接 PR 号提交 |
-| `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_1.mdx` | 无直接 PR 号提交 |
-| `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_2.mdx` | 无直接 PR 号提交 |
-| `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/deepseek_r1.mdx` | 无直接 PR 号提交 |
-| `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_r1.mdx` | 无直接 PR 号提交 |
-| `docs/docs/references/multi_node_deployment/rbg_pd/deepseekv32_pd.mdx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/deepseek-r1-advanced-deployment.jsx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/deepseek-v3-deployment.jsx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/deepseek-v31-deployment.jsx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/deepseek-v32-deployment.jsx` | 无直接 PR 号提交 |
+| `docs/cookbook/autoregressive/DeepSeek/DeepSeek-R1.mdx` | 未匹配到收录的 PR |
+| `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3.mdx` | 未匹配到收录的 PR |
+| `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_1.mdx` | 未匹配到收录的 PR |
+| `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_2.mdx` | 未匹配到收录的 PR |
+| `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/deepseek_r1.mdx` | 未匹配到收录的 PR |
+| `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_r1.mdx` | 未匹配到收录的 PR |
+| `docs/docs/references/multi_node_deployment/rbg_pd/deepseekv32_pd.mdx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/deepseek-r1-advanced-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/deepseek-v3-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/deepseek-v31-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/deepseek-v32-deployment.jsx` | 未匹配到收录的 PR |
 | `examples/chat_template/tool_chat_template_deepseekv3.jinja` | [#5908](https://github.com/sgl-project/sglang/pull/5908), [#9525](https://github.com/sgl-project/sglang/pull/9525), [#10209](https://github.com/sgl-project/sglang/pull/10209) |
 | `examples/chat_template/tool_chat_template_deepseekv31.jinja` | [#9446](https://github.com/sgl-project/sglang/pull/9446), [#9895](https://github.com/sgl-project/sglang/pull/9895), [#14837](https://github.com/sgl-project/sglang/pull/14837) |
 | `examples/chat_template/tool_chat_template_deepseekv32.jinja` | [#11063](https://github.com/sgl-project/sglang/pull/11063) |
-| `python/sglang/kernels/ops/attention/nsa_triton_decode/__init__.py` | 无直接 PR 号提交 |
-| `python/sglang/kernels/ops/attention/nsa_triton_decode/triton_mla_kernels_decode_fused.py` | 无直接 PR 号提交 |
-| `python/sglang/kernels/ops/attention/nsa_triton_decode/triton_mla_kernels_decode_optimized.py` | 无直接 PR 号提交 |
-| `python/sglang/srt/arg_groups/model_overrides/deepseek_v2.py` | 无直接 PR 号提交 |
-| `python/sglang/srt/function_call/deepseekv31_detector.py` | [#9446](https://github.com/sgl-project/sglang/pull/9446), [#11589](https://github.com/sgl-project/sglang/pull/11589), [#13394](https://github.com/sgl-project/sglang/pull/13394) |
+| `python/sglang/srt/arg_groups/model_overrides/deepseek_v2.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/function_call/deepseekv31_detector.py` | [#9446](https://github.com/sgl-project/sglang/pull/9446), [#11589](https://github.com/sgl-project/sglang/pull/11589), [#13394](https://github.com/sgl-project/sglang/pull/13394), [#43544](https://github.com/sgl-project/sglang/pull/43544) |
 | `python/sglang/srt/function_call/deepseekv32_detector.py` | [#14573](https://github.com/sgl-project/sglang/pull/14573), [#14750](https://github.com/sgl-project/sglang/pull/14750), [#15278](https://github.com/sgl-project/sglang/pull/15278), [#16091](https://github.com/sgl-project/sglang/pull/16091), [#18174](https://github.com/sgl-project/sglang/pull/18174), [#25233](https://github.com/sgl-project/sglang/pull/25233) |
-| `python/sglang/srt/function_call/deepseekv3_detector.py` | [#6655](https://github.com/sgl-project/sglang/pull/6655), [#7562](https://github.com/sgl-project/sglang/pull/7562), [#9525](https://github.com/sgl-project/sglang/pull/9525) |
+| `python/sglang/srt/function_call/deepseekv3_detector.py` | [#6655](https://github.com/sgl-project/sglang/pull/6655), [#7562](https://github.com/sgl-project/sglang/pull/7562), [#9525](https://github.com/sgl-project/sglang/pull/9525), [#43544](https://github.com/sgl-project/sglang/pull/43544) |
 | `python/sglang/srt/hardware_backend/npu/modules/deepseek_v2_attention_mla_npu.py` | [#13959](https://github.com/sgl-project/sglang/pull/13959), [#14541](https://github.com/sgl-project/sglang/pull/14541), [#14572](https://github.com/sgl-project/sglang/pull/14572), [#15381](https://github.com/sgl-project/sglang/pull/15381), [#17007](https://github.com/sgl-project/sglang/pull/17007), [#19428](https://github.com/sgl-project/sglang/pull/19428) |
-| `python/sglang/srt/layers/attention/nsa/__init__.py` | 无直接 PR 号提交 |
-| `python/sglang/srt/layers/attention/nsa/dequant_k_cache.py` | [#11061](https://github.com/sgl-project/sglang/pull/11061), [#11655](https://github.com/sgl-project/sglang/pull/11655), [#15086](https://github.com/sgl-project/sglang/pull/15086), [#15938](https://github.com/sgl-project/sglang/pull/15938) |
-| `python/sglang/srt/layers/attention/nsa/index_buf_accessor.py` | [#11061](https://github.com/sgl-project/sglang/pull/11061), [#12520](https://github.com/sgl-project/sglang/pull/12520), [#18280](https://github.com/sgl-project/sglang/pull/18280), [#19319](https://github.com/sgl-project/sglang/pull/19319), [#25205](https://github.com/sgl-project/sglang/pull/25205) |
-| `python/sglang/srt/layers/attention/nsa/nsa_backend_mtp_precompute.py` | 无直接 PR 号提交 |
-| `python/sglang/srt/layers/attention/nsa/nsa_indexer.py` | [#11061](https://github.com/sgl-project/sglang/pull/11061), [#11565](https://github.com/sgl-project/sglang/pull/11565), [#11652](https://github.com/sgl-project/sglang/pull/11652), [#11682](https://github.com/sgl-project/sglang/pull/11682), [#11892](https://github.com/sgl-project/sglang/pull/11892), [#12065](https://github.com/sgl-project/sglang/pull/12065), [#12094](https://github.com/sgl-project/sglang/pull/12094), [#12583](https://github.com/sgl-project/sglang/pull/12583), [#12816](https://github.com/sgl-project/sglang/pull/12816), [#13236](https://github.com/sgl-project/sglang/pull/13236), [#13459](https://github.com/sgl-project/sglang/pull/13459), [#13646](https://github.com/sgl-project/sglang/pull/13646), ... (37 total) |
-| `python/sglang/srt/layers/attention/nsa/quant_k_cache.py` | [#11061](https://github.com/sgl-project/sglang/pull/11061), [#11655](https://github.com/sgl-project/sglang/pull/11655), [#15938](https://github.com/sgl-project/sglang/pull/15938) |
-| `python/sglang/srt/layers/attention/nsa/tilelang_kernel.py` | [#11061](https://github.com/sgl-project/sglang/pull/11061), [#18488](https://github.com/sgl-project/sglang/pull/18488), [#19945](https://github.com/sgl-project/sglang/pull/19945) |
-| `python/sglang/srt/layers/attention/nsa/transform_index.py` | [#11061](https://github.com/sgl-project/sglang/pull/11061), [#12300](https://github.com/sgl-project/sglang/pull/12300) |
-| `python/sglang/srt/layers/attention/nsa/triton_kernel.py` | 无直接 PR 号提交 |
-| `python/sglang/srt/layers/attention/nsa/utils.py` | [#11061](https://github.com/sgl-project/sglang/pull/11061), [#11682](https://github.com/sgl-project/sglang/pull/11682), [#12065](https://github.com/sgl-project/sglang/pull/12065), [#13959](https://github.com/sgl-project/sglang/pull/13959), [#14541](https://github.com/sgl-project/sglang/pull/14541), [#15938](https://github.com/sgl-project/sglang/pull/15938), [#17076](https://github.com/sgl-project/sglang/pull/17076), [#25205](https://github.com/sgl-project/sglang/pull/25205) |
-| `python/sglang/srt/models/deepseek_common/__init__.py` | 无直接 PR 号提交 |
-| `python/sglang/srt/models/deepseek_common/amd/__init__.py` | 无直接 PR 号提交 |
-| `python/sglang/srt/models/deepseek_common/amd/deepseek_v2_hip_act.py` | 无直接 PR 号提交 |
-| `python/sglang/srt/models/deepseek_common/amd/deepseek_v2_hip_moe.py` | 无直接 PR 号提交 |
-| `python/sglang/srt/models/deepseek_common/attention_backend_handler.py` | 无直接 PR 号提交 |
-| `python/sglang/srt/models/deepseek_common/attention_forward_methods/__init__.py` | 无直接 PR 号提交 |
-| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_methods.py` | 无直接 PR 号提交 |
+| `python/sglang/srt/models/deepseek_common/__init__.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/models/deepseek_common/amd/__init__.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/models/deepseek_common/amd/aiter_intree_configs/triton/gfx950/gemm_a8w8_blockscale_preshuffled/GEMM-A8W8_BLOCKSCALE_PRESHUFFLED-N=2048-K=7168.json` | 未匹配到收录的 PR |
+| `python/sglang/srt/models/deepseek_common/amd/aiter_intree_configs/triton/gfx950/gemm_a8w8_blockscale_preshuffled/GEMM-A8W8_BLOCKSCALE_PRESHUFFLED-N=7168-K=2048.json` | 未匹配到收录的 PR |
+| `python/sglang/srt/models/deepseek_common/amd/aiter_intree_configs/triton/gfx950/gemm_a8w8_blockscale_preshuffled/GEMM-A8W8_BLOCKSCALE_PRESHUFFLED-N=8192-K=1536.json` | 未匹配到收录的 PR |
+| `python/sglang/srt/models/deepseek_common/amd/aiter_intree_tune.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/models/deepseek_common/amd/deepseek_v2_hip_act.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/models/deepseek_common/amd/deepseek_v2_hip_moe.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/models/deepseek_common/amd/routed_mxfp8_gather.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/models/deepseek_common/attention_backend_handler.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/models/deepseek_common/attention_forward_methods/__init__.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_methods.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py` | [#22774](https://github.com/sgl-project/sglang/pull/22774) |
-| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha_rocm.py` | 无直接 PR 号提交 |
+| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha_rocm.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py` | [#21405](https://github.com/sgl-project/sglang/pull/21405), [#22774](https://github.com/sgl-project/sglang/pull/22774), [#31619](https://github.com/sgl-project/sglang/pull/31619), [#31888](https://github.com/sgl-project/sglang/pull/31888) |
-| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_cpu.py` | 无直接 PR 号提交 |
-| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py` | 无直接 PR 号提交 |
+| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_cpu.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_rocm.py` | [#37762](https://github.com/sgl-project/sglang/pull/37762) |
-| `python/sglang/srt/models/deepseek_common/attention_forward_methods/triton_qk_rmsnorm.py` | 无直接 PR 号提交 |
+| `python/sglang/srt/models/deepseek_common/attention_forward_methods/triton_qk_rmsnorm.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/models/deepseek_common/cp_moe_fp8_transport.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/models/deepseek_common/decoder_swa_bounded_replay.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py` | [#18461](https://github.com/sgl-project/sglang/pull/18461), [#22774](https://github.com/sgl-project/sglang/pull/22774) |
+| `python/sglang/srt/models/deepseek_common/moe_transport.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/models/deepseek_common/utils.py` | [#18461](https://github.com/sgl-project/sglang/pull/18461), [#22774](https://github.com/sgl-project/sglang/pull/22774), [#34693](https://github.com/sgl-project/sglang/pull/34693) |
 | `python/sglang/srt/models/deepseek_v2.py` | [#2667](https://github.com/sgl-project/sglang/pull/2667), [#3237](https://github.com/sgl-project/sglang/pull/3237), [#3550](https://github.com/sgl-project/sglang/pull/3550), [#3582](https://github.com/sgl-project/sglang/pull/3582), [#3730](https://github.com/sgl-project/sglang/pull/3730), [#3785](https://github.com/sgl-project/sglang/pull/3785), [#3888](https://github.com/sgl-project/sglang/pull/3888), [#4836](https://github.com/sgl-project/sglang/pull/4836), [#4918](https://github.com/sgl-project/sglang/pull/4918), [#5571](https://github.com/sgl-project/sglang/pull/5571), [#5662](https://github.com/sgl-project/sglang/pull/5662), [#5707](https://github.com/sgl-project/sglang/pull/5707), ... (84 total) |
-| `test/registered/amd/accuracy/mi30x/test_deepseek_r1_eval_amd.py` | 无直接 PR 号提交 |
+| `test/registered/amd/accuracy/mi30x/test_deepseek_r1_eval_amd.py` | 未匹配到收录的 PR |
 | `test/registered/amd/accuracy/mi35x/test_deepseek_r1_eval_mi35x.py` | [#17523](https://github.com/sgl-project/sglang/pull/17523) |
-| `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_ar_fusion_eval_mi35x.py` | 无直接 PR 号提交 |
+| `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_ar_fusion_eval_mi35x.py` | 未匹配到收录的 PR |
 | `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_eval_mi35x.py` | [#17179](https://github.com/sgl-project/sglang/pull/17179), [#17523](https://github.com/sgl-project/sglang/pull/17523) |
-| `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_kv_fp8_eval_mi35x.py` | 无直接 PR 号提交 |
+| `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_kv_fp8_eval_mi35x.py` | 未匹配到收录的 PR |
 | `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_tp2_mi35x.py` | [#27188](https://github.com/sgl-project/sglang/pull/27188), [#27243](https://github.com/sgl-project/sglang/pull/27243) |
 | `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_tp4_mi35x.py` | [#27188](https://github.com/sgl-project/sglang/pull/27188), [#27243](https://github.com/sgl-project/sglang/pull/27243) |
-| `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_tp4_mtp_mi35x.py` | [#29290](https://github.com/sgl-project/sglang/pull/29290) |
-| `test/registered/amd/accuracy/mi45x/test_deepseek_r1_0528_mxfp4_eval_mi45x.py` | 无直接 PR 号提交 |
-| `test/registered/amd/perf/mi35x/test_deepseek_r1_mxfp4_ar_fusion_perf_mi35x.py` | 无直接 PR 号提交 |
-| `test/registered/amd/perf/mi35x/test_deepseek_r1_mxfp4_kv_fp8_perf_mi35x.py` | 无直接 PR 号提交 |
+| `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_tp4_mtp_mi35x.py` | [#29290](https://github.com/sgl-project/sglang/pull/29290), [#49384](https://github.com/sgl-project/sglang/pull/49384) |
+| `test/registered/amd/perf/mi35x/test_deepseek_r1_mxfp4_ar_fusion_perf_mi35x.py` | 未匹配到收录的 PR |
+| `test/registered/amd/perf/mi35x/test_deepseek_r1_mxfp4_kv_fp8_perf_mi35x.py` | 未匹配到收录的 PR |
 | `test/registered/amd/perf/mi35x/test_deepseek_r1_mxfp4_perf_mi35x.py` | [#17179](https://github.com/sgl-project/sglang/pull/17179) |
 | `test/registered/amd/test_deepseek_r1_hicache_mi35x.py` | [#26395](https://github.com/sgl-project/sglang/pull/26395) |
-| `test/registered/amd/test_deepseek_r1_mxfp4_8gpu.py` | [#27163](https://github.com/sgl-project/sglang/pull/27163) |
-| `test/registered/unit/model_executor/test_compensated_mhc_update_guard.py` | 无直接 PR 号提交 |
-| `test/registered/xpu/llm_models/test_xpu_deepseek_v2_lite_chat_fp8_gsm8k_eval.py` | 无直接 PR 号提交 |
+| `test/registered/unit/function_call/test_deepseekv32_detector.py` | 未匹配到收录的 PR |
+| `test/registered/unit/model_executor/test_compensated_mhc_update_guard.py` | 未匹配到收录的 PR |
+| `test/registered/xpu/llm_models/test_xpu_deepseek_v2_lite_chat_fp8_gsm8k_eval.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 141
-- 原文档显式引用补充 PR 数: 193
-- 当前文档总 PR 数: 334
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- git 追溯 PR 数: 112
+- 原文档显式引用补充 PR 数: 224
+- 当前文档总 PR 数: 336
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -192,8 +187,8 @@
 | 2025-10-14 | [#11565](https://github.com/sgl-project/sglang/pull/11565) | merged | [DSv32] Use torch.compile for _get_logits_head_gate | `python/sglang/srt/layers/attention/nsa/nsa_indexer.py` |
 | 2025-10-15 | [#8247](https://github.com/sgl-project/sglang/pull/8247) | merged | [1/N]Support DeepSeek-R1 w4a8 normal deepep | `python/sglang/srt/layers/moe/cutlass_w4a8_moe.py`, `python/sglang/srt/layers/quantization/w4afp8.py`, `python/sglang/srt/layers/moe/ep_moe/layer.py` |
 | 2025-10-16 | [#11510](https://github.com/sgl-project/sglang/pull/11510) | merged | [Bugfix] Fix Qwen3/DSV3/DSV3.2 model support | `python/sglang/srt/models/deepseek_v2.py` |
-| 2025-10-17 | [#11109](https://github.com/sgl-project/sglang/pull/11109) | closed | [Draft] Support MTP for DeepSeek-V3.2 | `python/sglang/srt/layers/attention/nsa_backend.py`, `python/sglang/srt/layers/attention/nsa/nsa_indexer.py`, `python/sglang/srt/configs/model_config.py` |
 | 2025-10-17 | [#11682](https://github.com/sgl-project/sglang/pull/11682) | merged | Cleaning indexer for DeepSeek V3.2 | `python/sglang/srt/layers/attention/nsa/nsa_indexer.py`, `python/sglang/srt/layers/attention/nsa/utils.py` |
+| 2025-10-17 | [#11109](https://github.com/sgl-project/sglang/pull/11109) | closed | [Draft] Support MTP for DeepSeek-V3.2 | `python/sglang/srt/layers/attention/nsa_backend.py`, `python/sglang/srt/layers/attention/nsa/nsa_indexer.py`, `python/sglang/srt/configs/model_config.py` |
 | 2025-10-19 | [#11652](https://github.com/sgl-project/sglang/pull/11652) | merged | [Spec Decoding] Support MTP for dsv3.2 | `python/sglang/srt/layers/attention/nsa_backend.py`, `python/sglang/srt/layers/attention/nsa/nsa_indexer.py` |
 | 2025-10-24 | [#12000](https://github.com/sgl-project/sglang/pull/12000) | merged | [1/2] deepseek deterministic: support deterministic inference for deepseek arch models on a single GPU | `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/batch_invariant_ops/batch_invariant_ops.py`, `python/sglang/srt/server_args.py` |
 | 2025-10-25 | [#8464](https://github.com/sgl-project/sglang/pull/8464) | merged | [2/N]Support DeepSeek-R1 w4a8 low latency deepep | `python/sglang/srt/layers/moe/ep_moe/kernels.py`, `python/sglang/srt/layers/moe/cutlass_w4a8_moe.py`, `python/sglang/srt/layers/quantization/w4afp8.py` |
@@ -304,8 +299,8 @@
 | 2026-04-17 | [#22128](https://github.com/sgl-project/sglang/pull/22128) | merged | Allow piecewise CUDA graph with speculative decoding | `python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py`, `python/sglang/srt/model_executor/model_runner.py`, `test/registered/piecewise_cuda_graph/test_pcg_with_speculative_decoding.py` |
 | 2026-04-20 | [#21599](https://github.com/sgl-project/sglang/pull/21599) | merged | [SPEC][1/N] feat: add adaptive speculative_num_steps for EAGLE topk=1 | `python/sglang/srt/model_executor/cuda_graph_runner.py`, `benchmark/bench_adaptive_speculative.py`, `test/registered/unit/spec/test_adaptive_spec_params.py` |
 | 2026-04-21 | [#22933](https://github.com/sgl-project/sglang/pull/22933) | merged | [CPU] expand the interface of shared_expert without scaling factor | `sgl-kernel/csrc/cpu/moe_int4.cpp`, `sgl-kernel/csrc/cpu/moe.h`, `sgl-kernel/csrc/cpu/moe.cpp` |
-| 2026-04-21 | [#22950](https://github.com/sgl-project/sglang/pull/22950) | closed | [fix] Parser-gated two-phase cache stripping for reasoning radix caches (fixes #22373) | `python/sglang/srt/parser/reasoning_parser.py`, `python/sglang/srt/configs/model_config.py`, `test/registered/unit/mem_cache/test_radix_cache_thinking.py` |
 | 2026-04-21 | [#23315](https://github.com/sgl-project/sglang/pull/23315) | merged | Opt-in strip of thinking tokens from radix cache | `test/registered/unit/mem_cache/test_unified_radix_cache_unittest.py`, `python/sglang/srt/managers/schedule_batch.py`, `python/sglang/srt/server_args.py` |
+| 2026-04-21 | [#22950](https://github.com/sgl-project/sglang/pull/22950) | closed | [fix] Parser-gated two-phase cache stripping for reasoning radix caches (fixes #22373) | `python/sglang/srt/parser/reasoning_parser.py`, `python/sglang/srt/configs/model_config.py`, `test/registered/unit/mem_cache/test_radix_cache_thinking.py` |
 | 2026-04-24 | [#22774](https://github.com/sgl-project/sglang/pull/22774) | merged | [MUSA][16/N] Add MUSA backend support for layers and DeepSeek models (V2/V3/R1) | `python/sglang/srt/layers/deep_gemm_wrapper/compile_utils.py`, `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py` |
 | 2026-05-02 | [#23195](https://github.com/sgl-project/sglang/pull/23195) | closed | [Bugfix] Guard .weight access in DeepseekV2AttentionMLA for AWQ / compressed-tensors | `test/registered/unit/models/test_deepseek_v2_attention_mla.py`, `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_cpu.py` |
 | 2026-05-05 | [#24356](https://github.com/sgl-project/sglang/pull/24356) | merged | [Intel GPU] Enable DeepSeek V3.2 inference on XPU | `python/sglang/srt/layers/attention/nsa/nsa_indexer.py` |
@@ -369,11 +364,11 @@
 | 2026-06-06 | [#27248](https://github.com/sgl-project/sglang/pull/27248) | merged | [Doc][CPU]Update Cookbook with Xeon support info | `docs_new/src/snippets/autoregressive/deepseek-v3-deployment.jsx`, `docs_new/src/snippets/autoregressive/deepseek-v31-deployment.jsx`, `docs_new/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx` |
 | 2026-06-07 | [#22299](https://github.com/sgl-project/sglang/pull/22299) | merged | [AMD] Enable Piecewise CUDA Graph for AMD GPUs | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4.py`, `python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py`, `python/sglang/srt/model_executor/model_runner.py` |
 | 2026-06-08 | [#27289](https://github.com/sgl-project/sglang/pull/27289) | merged | [ROCm] dsv4: remove the redundant fp8 scale transpose-copy on decode | `python/sglang/srt/layers/quantization/fp8_utils.py`, `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py`, `python/sglang/srt/layers/communicator.py` |
-| 2026-06-10 | [#6011](https://github.com/sgl-project/sglang/pull/6011) | closed | feat: flashinfer_mla speculative decoding with custom mask | `python/sglang/srt/layers/attention/flashinfer_mla_backend.py`, `test/srt/test_mla_flashinfer.py`, `python/sglang/srt/speculative/eagle_worker.py` |
 | 2026-06-10 | [#23906](https://github.com/sgl-project/sglang/pull/23906) | merged | [Refactor] Cuda Graph Runner/Backend Refactor | `python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py`, `python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py`, `python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py` |
 | 2026-06-10 | [#27510](https://github.com/sgl-project/sglang/pull/27510) | merged | [deepseek] Enable DP attention + TBO + shared experts fusion | `python/sglang/srt/models/deepseek_v2.py`, `test/registered/ep/test_tbo_shared_experts_fusion.py`, `python/sglang/srt/batch_overlap/two_batch_overlap.py` |
-| 2026-06-11 | [#15315](https://github.com/sgl-project/sglang/pull/15315) | closed | [Performance] Optimize group gemm in DeepSeek-R1-W4AFP8 w4a8 moe | `python/sglang/srt/layers/moe/cutlass_w4a8_moe.py`, `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu`, `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` |
+| 2026-06-10 | [#6011](https://github.com/sgl-project/sglang/pull/6011) | closed | feat: flashinfer_mla speculative decoding with custom mask | `python/sglang/srt/layers/attention/flashinfer_mla_backend.py`, `test/srt/test_mla_flashinfer.py`, `python/sglang/srt/speculative/eagle_worker.py` |
 | 2026-06-11 | [#27964](https://github.com/sgl-project/sglang/pull/27964) | merged | [Spec] Retire Spec V1 | `test/registered/ep/test_deepep_large.py`, `docs_new/docs/hardware-platforms/ascend-npus/ascend_npu_best_practice.mdx`, `python/sglang/srt/arg_groups/speculative_hook.py` |
+| 2026-06-11 | [#15315](https://github.com/sgl-project/sglang/pull/15315) | closed | [Performance] Optimize group gemm in DeepSeek-R1-W4AFP8 w4a8 moe | `python/sglang/srt/layers/moe/cutlass_w4a8_moe.py`, `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu`, `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` |
 | 2026-06-12 | [#27956](https://github.com/sgl-project/sglang/pull/27956) | merged | Use the correct wrapper for `fp4_quantize` | `python/sglang/srt/models/deepseek_v2.py` |
 | 2026-06-13 | [#27720](https://github.com/sgl-project/sglang/pull/27720) | merged | [DeepSeek V3] Defer moe finalize and fused it with main stream add | `python/sglang/srt/models/deepseek_v2.py` |
 | 2026-06-13 | [#28129](https://github.com/sgl-project/sglang/pull/28129) | merged | [Spec] Remove deprecated EAGLE v1 DRAFT_EXTEND forward mode | `python/sglang/srt/layers/attention/aiter_backend.py`, `python/sglang/srt/model_executor/forward_batch_info.py`, `python/sglang/srt/layers/attention/triton_backend.py` |
@@ -417,6 +412,8 @@
 | 2026-09-15 | [#38176](https://github.com/sgl-project/sglang/pull/38176) | merged | keeping router GEMM in fp32 for deterministic inference (DeepSeek V3/V4) | `python/sglang/srt/models/deepseek_v2.py` |
 | 2026-09-21 | [#37762](https://github.com/sgl-project/sglang/pull/37762) | merged | [AMD] Fix DeepSeek-R1-MXFP4 accuracy with AITER FP8 | `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_rocm.py` |
 | 2026-09-22 | [#7005](https://github.com/sgl-project/sglang/pull/7005) | closed | FlowMLA: zero-overhead DP MLA throughput boost via memory optimization | `python/sglang/srt/layers/linear.py`, `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/model_executor/cuda_graph_runner.py` |
+| 2026-11-17 | [#49384](https://github.com/sgl-project/sglang/pull/49384) | merged | [CI] [AMD] deepseek-r1: Align the MI35x MXFP4 TP4 MTP GSM8K gate with the non-MTP test | `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_tp4_mtp_mi35x.py` |
+| 2026-11-24 | [#43544](https://github.com/sgl-project/sglang/pull/43544) | merged | [Fix] function_call: Match the first buffered call in DeepSeek V3/V3.1 streaming | `python/sglang/srt/function_call/deepseekv31_detector.py`, `python/sglang/srt/function_call/deepseekv3_detector.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2364,9 +2361,9 @@ diff -- python/sglang/srt/model_executor/cuda_graph_runner.py
 - 链接: https://github.com/sgl-project/sglang/pull/6151
 - 状态/时间: closed / 2025-05-18
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 3 个文件，+39/-9，可读 patch 116 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[Feat] optimize Qwen3 on H20 by hybrid Attention Backend」；模型线: DeepSeek V3/R1；类别: 性能/后端优化；主要 diff: `python/sglang/srt/model_executor/model_runner.py`, `python/sglang/srt/model_executor/cuda_graph_runner.py`, `python/sglang/srt/server_args.py`；技术摘要: 覆盖「[Feat] optimize Qwen3 on H20 by hybrid Attention Backend」；主要实现面是 `python/sglang/srt/model_executor/model_runner.py`, `python/sglang/srt/model_executor/cuda_graph_runner.py`, `python/sglang/srt/server_args.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/model_executor/model_runner.py` modified +24/-4 (28 lines); hunks: -143,6 +143,7 @@ def __init__(; -977,6 +978,12 @@ def init_attention_backend(self):; symbols: __init__, init_attention_backend, init_double_sparsity_channel_config, apply_torch_tp，涉及 `__init__, init_attention_backend, init_double_sparsity_channel_config`；`python/sglang/srt/model_executor/cuda_graph_runner.py` modified +9/-5 (14 lines); hunks: -211,9 +211,13 @@ def __init__(self, model_runner: ModelRunner):; -445,7 +449,7 @@ def capture_one_batch_size(self, bs: int, forward: Callable):; symbols: __init__, capture_one_batch_size, replay_prepare，涉及 `__init__, capture_one_batch_size, replay_prepare`；`python/sglang/srt/server_args.py` modified +6/-0 (6 lines); hunks: -127,6 +127,7 @@ class ServerArgs:; -873,6 +874,11 @@ def add_cli_args(parser: argparse.ArgumentParser):; symbols: ServerArgs, add_cli_args，涉及 `ServerArgs, add_cli_args`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+39/-9，可读 patch 116 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/model_executor/model_runner.py` modified +24/-4 (28 lines); hunks: -143,6 +143,7 @@ def __init__(; -977,6 +978,12 @@ def init_attention_backend(self):; symbols: __init__, init_attention_backend, init_double_sparsity_channel_config, apply_torch_tp，涉及 `__init__, init_attention_backend, init_double_sparsity_channel_config`；`python/sglang/srt/model_executor/cuda_graph_runner.py` modified +9/-5 (14 lines); hunks: -211,9 +211,13 @@ def __init__(self, model_runner: ModelRunner):; -445,7 +449,7 @@ def capture_one_batch_size(self, bs: int, forward: Callable):; symbols: __init__, capture_one_batch_size, replay_prepare，涉及 `__init__, capture_one_batch_size, replay_prepare`；`python/sglang/srt/server_args.py` modified +6/-0 (6 lines); hunks: -127,6 +127,7 @@ class ServerArgs:; -873,6 +874,11 @@ def add_cli_args(parser: argparse.ArgumentParser):; symbols: ServerArgs, add_cli_args，涉及 `ServerArgs, add_cli_args`。
 - 代码 diff 细节:
   - `python/sglang/srt/model_executor/model_runner.py` modified +24/-4 (28 lines); hunks: -143,6 +143,7 @@ def __init__(; -977,6 +978,12 @@ def init_attention_backend(self):; symbols: __init__, init_attention_backend, init_double_sparsity_channel_config, apply_torch_tp
   - `python/sglang/srt/model_executor/cuda_graph_runner.py` modified +9/-5 (14 lines); hunks: -211,9 +211,13 @@ def __init__(self, model_runner: ModelRunner):; -445,7 +449,7 @@ def capture_one_batch_size(self, bs: int, forward: Callable):; symbols: __init__, capture_one_batch_size, replay_prepare
@@ -2394,9 +2391,9 @@ diff -- python/sglang/srt/server_args.py
 @@ -127,6 +127,7 @@ class ServerArgs:
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/model_executor/model_runner.py` modified +24/-4; `python/sglang/srt/model_executor/cuda_graph_runner.py` modified +9/-5; `python/sglang/srt/server_args.py` modified +6/-0
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/model_executor/cuda_graph_runner.py`, `python/sglang/srt/model_executor/model_runner.py`, `python/sglang/srt/server_args.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/model_executor/model_runner.py`, `python/sglang/srt/model_executor/cuda_graph_runner.py`, `python/sglang/srt/server_args.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #6655 - fix(deepseekv3): Fix DeepSeekV3Detector tool_index assignment and multi-tool call streaming support
 
@@ -3266,9 +3263,9 @@ diff -- python/sglang/srt/function_call/deepseekv3_detector.py
 - 链接: https://github.com/sgl-project/sglang/pull/8311
 - 状态/时间: closed / 2025-07-28
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 219 个文件，+16292/-3879，可读 patch 27289 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「Support DeepSeek-R1 w4a8 low latency deepep」；模型线: DeepSeek V3/R1；类别: 性能/后端优化；主要 diff: `python/sglang/srt/models/glm4_moe.py`, `test/srt/test_function_call_parser.py`, `python/sglang/srt/layers/moe/ep_moe/layer.py`；技术摘要: 覆盖「Support DeepSeek-R1 w4a8 low latency deepep」；主要实现面是 `python/sglang/srt/models/glm4_moe.py`, `test/srt/test_function_call_parser.py`, `python/sglang/srt/layers/moe/ep_moe/layer.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/models/glm4_moe.py` added +1035/-0 (1035 lines); hunks: -0,0 +1,1035; symbols: Glm4MoeMLP, __init__, forward, Glm4MoeAttention，涉及 `Glm4MoeMLP, __init__, forward`；`test/srt/test_function_call_parser.py` modified +639/-0 (639 lines); hunks: -6,10 +6,12; -507,7 +509,9 @@ def setUp(self):; symbols: setUp, test_pythonic_detector_ebnf, test_qwen25_detector_ebnf, test_glm45_detector_ebnf，涉及 `setUp, test_pythonic_detector_ebnf, test_qwen25_detector_ebnf`；`python/sglang/srt/layers/moe/ep_moe/layer.py` modified +211/-203 (414 lines); hunks: -47,13 +47,15; -64,6 +66,13; symbols: forward, EPMoE, _get_tile_tokens_dim, __init__，涉及 `forward, EPMoE, _get_tile_tokens_dim`；`test/srt/openai_server/function_call/test_openai_function_calling.py` modified +360/-4 (364 lines); hunks: -16,6 +16,20; -73,9 +87,13 @@ def test_function_calling_format(self):; symbols: TestOpenAIServerFunctionCalling, setUpClass, test_function_calling_format, _test_function_calling_multiturn，涉及 `TestOpenAIServerFunctionCalling, setUpClass, test_function_calling_format`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 219 个文件，+16292/-3879，可读 patch 27289 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/glm4_moe.py` added +1035/-0 (1035 lines); hunks: -0,0 +1,1035; symbols: Glm4MoeMLP, __init__, forward, Glm4MoeAttention，涉及 `Glm4MoeMLP, __init__, forward`；`test/srt/test_function_call_parser.py` modified +639/-0 (639 lines); hunks: -6,10 +6,12; -507,7 +509,9 @@ def setUp(self):; symbols: setUp, test_pythonic_detector_ebnf, test_qwen25_detector_ebnf, test_glm45_detector_ebnf，涉及 `setUp, test_pythonic_detector_ebnf, test_qwen25_detector_ebnf`；`python/sglang/srt/layers/moe/ep_moe/layer.py` modified +211/-203 (414 lines); hunks: -47,13 +47,15; -64,6 +66,13; symbols: forward, EPMoE, _get_tile_tokens_dim, __init__，涉及 `forward, EPMoE, _get_tile_tokens_dim`；`test/srt/openai_server/function_call/test_openai_function_calling.py` modified +360/-4 (364 lines); hunks: -16,6 +16,20; -73,9 +87,13 @@ def test_function_calling_format(self):; symbols: TestOpenAIServerFunctionCalling, setUpClass, test_function_calling_format, _test_function_calling_multiturn，涉及 `TestOpenAIServerFunctionCalling, setUpClass, test_function_calling_format`。
 - 代码 diff 细节:
   - `python/sglang/srt/models/glm4_moe.py` added +1035/-0 (1035 lines); hunks: -0,0 +1,1035; symbols: Glm4MoeMLP, __init__, forward, Glm4MoeAttention
   - `test/srt/test_function_call_parser.py` modified +639/-0 (639 lines); hunks: -6,10 +6,12; -507,7 +509,9 @@ def setUp(self):; symbols: setUp, test_pythonic_detector_ebnf, test_qwen25_detector_ebnf, test_glm45_detector_ebnf
@@ -3298,10 +3295,10 @@ diff -- python/sglang/srt/layers/moe/ep_moe/layer.py
 @@ -47,13 +47,15 @@
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/glm4_moe.py` added +1035/-0; `python/sglang/srt/layers/moe/ep_moe/layer.py` modified +211/-203; `python/sglang/srt/models/interns1.py` added +328/-0; `python/sglang/srt/layers/quantization/fp8.py` modified +25/-247; `python/sglang/srt/layers/moe/fused_moe_triton/fused_moe.py` modified +25/-224; `python/sglang/srt/model_executor/forward_batch_info.py` modified +201/-29
   - tests: `test/srt/test_function_call_parser.py` modified +639/-0; `test/srt/openai_server/function_call/test_openai_function_calling.py` modified +360/-4
-- 验证与风险: diff 自带测试面 `python/sglang/test/runners.py`, `python/sglang/test/test_activation.py`, `python/sglang/test/test_utils.py`, `sgl-kernel/tests/test_kvcacheio.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 验证与风险: 选中的变更文件包含测试 `test/srt/test_function_call_parser.py`, `test/srt/openai_server/function_call/test_openai_function_calling.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #8051 - Update batch size limitation of dsv3_router_gemm kernel to 16
 
@@ -3332,9 +3329,9 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 - 链接: https://github.com/sgl-project/sglang/pull/7711
 - 状态/时间: closed / 2025-08-04
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 6 个文件，+2127/-65，可读 patch 2500 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[POC] enable trtllm fp4 from trtllm wheel」；模型线: DeepSeek V3/R1；类别: 性能/后端优化；主要 diff: `python/sglang/srt/layers/quantization/modelopt_quant.py`, `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/layers/moe/fused_moe_triton/layer.py`；技术摘要: 覆盖「[POC] enable trtllm fp4 from trtllm wheel」；主要实现面是 `python/sglang/srt/layers/quantization/modelopt_quant.py`, `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/layers/moe/fused_moe_triton/layer.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/layers/quantization/modelopt_quant.py` modified +335/-51 (386 lines); hunks: -2,7 +2,7; -29,10 +29,10; symbols: ModelOptFp4LinearMethod, __init__, create_weights, apply，涉及 `ModelOptFp4LinearMethod, __init__, create_weights`；`python/sglang/srt/models/deepseek_v2.py` modified +22/-6 (28 lines); hunks: -117,6 +117,8; -227,9 +229,10 @@ def __init__(; symbols: __init__, forward, forward_normal_dual_stream，涉及 `__init__, forward, forward_normal_dual_stream`；`python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +17/-7 (24 lines); hunks: -19,12 +19,20; -102,10 +110,13 @@ def __init__(; symbols: __init__, weight_loader，涉及 `__init__, weight_loader`；`python/sglang/srt/layers/quantization/petit.py` modified +4/-1 (5 lines); hunks: -21,6 +21,9; -104,7 +107,7 @@ def override_quantization_method(cls, hf_quant_cfg, user_qua...; symbols: override_quantization_method, is_petit_nvfp4_compatible, is_layer_excluded，涉及 `override_quantization_method, is_petit_nvfp4_compatible, is_layer_excluded`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+2127/-65，可读 patch 2500 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/quantization/modelopt_quant.py` modified +335/-51 (386 lines); hunks: -2,7 +2,7; -29,10 +29,10; symbols: ModelOptFp4LinearMethod, __init__, create_weights, apply，涉及 `ModelOptFp4LinearMethod, __init__, create_weights`；`python/sglang/srt/models/deepseek_v2.py` modified +22/-6 (28 lines); hunks: -117,6 +117,8; -227,9 +229,10 @@ def __init__(; symbols: __init__, forward, forward_normal_dual_stream，涉及 `__init__, forward, forward_normal_dual_stream`；`python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +17/-7 (24 lines); hunks: -19,12 +19,20; -102,10 +110,13 @@ def __init__(; symbols: __init__, weight_loader，涉及 `__init__, weight_loader`；`python/sglang/srt/layers/quantization/petit.py` modified +4/-1 (5 lines); hunks: -21,6 +21,9; -104,7 +107,7 @@ def override_quantization_method(cls, hf_quant_cfg, user_qua...; symbols: override_quantization_method, is_petit_nvfp4_compatible, is_layer_excluded，涉及 `override_quantization_method, is_petit_nvfp4_compatible, is_layer_excluded`。
 - 代码 diff 细节:
   - `python/sglang/srt/layers/quantization/modelopt_quant.py` modified +335/-51 (386 lines); hunks: -2,7 +2,7; -29,10 +29,10; symbols: ModelOptFp4LinearMethod, __init__, create_weights, apply
   - `python/sglang/srt/models/deepseek_v2.py` modified +22/-6 (28 lines); hunks: -117,6 +117,8; -227,9 +229,10 @@ def __init__(; symbols: __init__, forward, forward_normal_dual_stream
@@ -3364,10 +3361,10 @@ diff -- python/sglang/srt/layers/moe/fused_moe_triton/layer.py
 @@ -19,12 +19,20 @@
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/layers/quantization/modelopt_quant.py` modified +335/-51; `python/sglang/srt/models/deepseek_v2.py` modified +22/-6; `python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +17/-7; `python/sglang/srt/layers/quantization/petit.py` modified +4/-1
   - tests: `test/srt/trtllm/test_trtllm_moe.py` added +1341/-0; `test/srt/trtllm/utils.py` added +408/-0
-- 验证与风险: diff 自带测试面 `test/srt/trtllm/test_trtllm_moe.py`, `test/srt/trtllm/utils.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 验证与风险: 选中的变更文件包含测试 `test/srt/trtllm/test_trtllm_moe.py`, `test/srt/trtllm/utils.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #9525 - tool-call(dsv3): Improve deepseek-v3 chat template and tool_choice = `required`
 
@@ -3922,46 +3919,6 @@ diff -- python/sglang/srt/models/deepseek_v2.py
   - runtime: `python/sglang/srt/models/deepseek_v2.py` modified +1/-0
 - 验证与风险: diff 自带测试面 `test/srt/ascend/test_ascend_deepep.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
-### PR #11109 - [Draft] Support MTP for DeepSeek-V3.2
-
-- 链接: https://github.com/sgl-project/sglang/pull/11109
-- 状态/时间: closed / 2025-10-17
-- 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 4 个文件，+180/-25，可读 patch 309 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[Draft] Support MTP for DeepSeek-V3.2」；模型线: DeepSeek V3/R1；类别: 模型支持/运行时入口；主要 diff: `python/sglang/srt/layers/attention/nsa_backend.py`, `python/sglang/srt/layers/attention/nsa/nsa_indexer.py`, `python/sglang/srt/configs/model_config.py`；技术摘要: 覆盖「[Draft] Support MTP for DeepSeek-V3.2」；主要实现面是 `python/sglang/srt/layers/attention/nsa_backend.py`, `python/sglang/srt/layers/attention/nsa/nsa_indexer.py`, `python/sglang/srt/configs/model_config.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/layers/attention/nsa_backend.py` modified +146/-21 (167 lines); hunks: -149,7 +149,14 @@ def compute_cu_seqlens(seqlens: torch.Tensor) -> torch.Tensor:; -186,6 +193,14 @@ def __init__(self, model_runner: ModelRunner):; symbols: compute_cu_seqlens, NativeSparseAttnBackend, __init__，涉及 `compute_cu_seqlens, NativeSparseAttnBackend, __init__`；`python/sglang/srt/layers/attention/nsa/nsa_indexer.py` modified +11/-3 (14 lines); hunks: -373,6 +373,9 @@ def _get_topk_ragged(; -385,7 +388,9 @@ def _get_topk_ragged(; symbols: _get_topk_ragged, _forward，涉及 `_get_topk_ragged, _forward`；`python/sglang/srt/configs/model_config.py` modified +5/-1 (6 lines); hunks: -53,7 +53,11 @@ def is_deepseek_nsa(config: PretrainedConfig) -> bool:; symbols: is_deepseek_nsa，涉及 `is_deepseek_nsa`；`python/sglang/srt/speculative/eagle_worker.py` modified +18/-0 (18 lines); hunks: -225,6 +225,7 @@ def _create_decode_backend(self):; -247,6 +248,7 @@ def _create_draft_extend_backend(self):; symbols: _create_decode_backend, _create_draft_extend_backend, _create_flashmla_decode_backend, _create_nsa_decode_backend，涉及 `_create_decode_backend, _create_draft_extend_backend, _create_flashmla_decode_backend`。
-- 代码 diff 细节:
-  - `python/sglang/srt/layers/attention/nsa_backend.py` modified +146/-21 (167 lines); hunks: -149,7 +149,14 @@ def compute_cu_seqlens(seqlens: torch.Tensor) -> torch.Tensor:; -186,6 +193,14 @@ def __init__(self, model_runner: ModelRunner):; symbols: compute_cu_seqlens, NativeSparseAttnBackend, __init__
-  - `python/sglang/srt/layers/attention/nsa/nsa_indexer.py` modified +11/-3 (14 lines); hunks: -373,6 +373,9 @@ def _get_topk_ragged(; -385,7 +388,9 @@ def _get_topk_ragged(; symbols: _get_topk_ragged, _forward
-  - `python/sglang/srt/configs/model_config.py` modified +5/-1 (6 lines); hunks: -53,7 +53,11 @@ def is_deepseek_nsa(config: PretrainedConfig) -> bool:; symbols: is_deepseek_nsa
-  - `python/sglang/srt/speculative/eagle_worker.py` modified +18/-0 (18 lines); hunks: -225,6 +225,7 @@ def _create_decode_backend(self):; -247,6 +248,7 @@ def _create_draft_extend_backend(self):; symbols: _create_decode_backend, _create_draft_extend_backend, _create_flashmla_decode_backend, _create_nsa_decode_backend
-- 关键代码摘录:
-
-```diff
-diff -- python/sglang/srt/layers/attention/nsa_backend.py
-@@ -149,7 +149,14 @@ def compute_cu_seqlens(seqlens: torch.Tensor) -> torch.Tensor:
--    def __init__(self, model_runner: ModelRunner):
-+    def __init__(
-+        self,
-+        model_runner: ModelRunner,
-+        skip_prefill: bool = False,
-+        speculative_step_id=0,
-diff -- python/sglang/srt/layers/attention/nsa/nsa_indexer.py
-@@ -373,6 +373,9 @@ def _get_topk_ragged(
-+            print(
-+                f"forward_batch.mode: {forward_batch.forward_mode.name}, extend_seq_len: {extend_seq_len}"
-+            )
-@@ -385,7 +388,9 @@ def _get_topk_ragged(
-+        print(
-+            f"forward_batch.mode: {forward_batch.forward_mode.name}, q_fp8.shape: {q_fp8.shape}, ks.shape: {ks.shape}, ke.shape: {ke.shape}"
-diff -- python/sglang/srt/configs/model_config.py
-@@ -53,7 +53,11 @@ def is_deepseek_nsa(config: PretrainedConfig) -> bool:
-```
-
-- 已读文件:
-  - runtime: `python/sglang/srt/layers/attention/nsa_backend.py` modified +146/-21; `python/sglang/srt/layers/attention/nsa/nsa_indexer.py` modified +11/-3; `python/sglang/srt/configs/model_config.py` modified +5/-1; `python/sglang/srt/speculative/eagle_worker.py` modified +18/-0
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/configs/model_config.py`, `python/sglang/srt/layers/attention/nsa/nsa_indexer.py`, `python/sglang/srt/layers/attention/nsa_backend.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
-
 ### PR #11682 - Cleaning indexer for DeepSeek V3.2
 
 - 链接: https://github.com/sgl-project/sglang/pull/11682
@@ -3992,6 +3949,46 @@ diff -- python/sglang/srt/layers/attention/nsa/utils.py
 - 已读文件:
   - runtime: `python/sglang/srt/layers/attention/nsa/nsa_indexer.py` modified +3/-65; `python/sglang/srt/layers/attention/nsa/utils.py` modified +0/-1
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/attention/nsa/nsa_indexer.py`, `python/sglang/srt/layers/attention/nsa/utils.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #11109 - [Draft] Support MTP for DeepSeek-V3.2
+
+- 链接: https://github.com/sgl-project/sglang/pull/11109
+- 状态/时间: closed / 2025-10-17
+- 反查来源: 保留自原 history/skill 显式引用
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+180/-25，可读 patch 309 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/nsa_backend.py` modified +146/-21 (167 lines); hunks: -149,7 +149,14 @@ def compute_cu_seqlens(seqlens: torch.Tensor) -> torch.Tensor:; -186,6 +193,14 @@ def __init__(self, model_runner: ModelRunner):; symbols: compute_cu_seqlens, NativeSparseAttnBackend, __init__，涉及 `compute_cu_seqlens, NativeSparseAttnBackend, __init__`；`python/sglang/srt/layers/attention/nsa/nsa_indexer.py` modified +11/-3 (14 lines); hunks: -373,6 +373,9 @@ def _get_topk_ragged(; -385,7 +388,9 @@ def _get_topk_ragged(; symbols: _get_topk_ragged, _forward，涉及 `_get_topk_ragged, _forward`；`python/sglang/srt/configs/model_config.py` modified +5/-1 (6 lines); hunks: -53,7 +53,11 @@ def is_deepseek_nsa(config: PretrainedConfig) -> bool:; symbols: is_deepseek_nsa，涉及 `is_deepseek_nsa`；`python/sglang/srt/speculative/eagle_worker.py` modified +18/-0 (18 lines); hunks: -225,6 +225,7 @@ def _create_decode_backend(self):; -247,6 +248,7 @@ def _create_draft_extend_backend(self):; symbols: _create_decode_backend, _create_draft_extend_backend, _create_flashmla_decode_backend, _create_nsa_decode_backend，涉及 `_create_decode_backend, _create_draft_extend_backend, _create_flashmla_decode_backend`。
+- 代码 diff 细节:
+  - `python/sglang/srt/layers/attention/nsa_backend.py` modified +146/-21 (167 lines); hunks: -149,7 +149,14 @@ def compute_cu_seqlens(seqlens: torch.Tensor) -> torch.Tensor:; -186,6 +193,14 @@ def __init__(self, model_runner: ModelRunner):; symbols: compute_cu_seqlens, NativeSparseAttnBackend, __init__
+  - `python/sglang/srt/layers/attention/nsa/nsa_indexer.py` modified +11/-3 (14 lines); hunks: -373,6 +373,9 @@ def _get_topk_ragged(; -385,7 +388,9 @@ def _get_topk_ragged(; symbols: _get_topk_ragged, _forward
+  - `python/sglang/srt/configs/model_config.py` modified +5/-1 (6 lines); hunks: -53,7 +53,11 @@ def is_deepseek_nsa(config: PretrainedConfig) -> bool:; symbols: is_deepseek_nsa
+  - `python/sglang/srt/speculative/eagle_worker.py` modified +18/-0 (18 lines); hunks: -225,6 +225,7 @@ def _create_decode_backend(self):; -247,6 +248,7 @@ def _create_draft_extend_backend(self):; symbols: _create_decode_backend, _create_draft_extend_backend, _create_flashmla_decode_backend, _create_nsa_decode_backend
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/layers/attention/nsa_backend.py
+@@ -149,7 +149,14 @@ def compute_cu_seqlens(seqlens: torch.Tensor) -> torch.Tensor:
+-    def __init__(self, model_runner: ModelRunner):
++    def __init__(
++        self,
++        model_runner: ModelRunner,
++        skip_prefill: bool = False,
++        speculative_step_id=0,
+diff -- python/sglang/srt/layers/attention/nsa/nsa_indexer.py
+@@ -373,6 +373,9 @@ def _get_topk_ragged(
++            print(
++                f"forward_batch.mode: {forward_batch.forward_mode.name}, extend_seq_len: {extend_seq_len}"
++            )
+@@ -385,7 +388,9 @@ def _get_topk_ragged(
++        print(
++            f"forward_batch.mode: {forward_batch.forward_mode.name}, q_fp8.shape: {q_fp8.shape}, ks.shape: {ks.shape}, ke.shape: {ke.shape}"
+diff -- python/sglang/srt/configs/model_config.py
+@@ -53,7 +53,11 @@ def is_deepseek_nsa(config: PretrainedConfig) -> bool:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/layers/attention/nsa_backend.py` modified +146/-21; `python/sglang/srt/layers/attention/nsa/nsa_indexer.py` modified +11/-3; `python/sglang/srt/configs/model_config.py` modified +5/-1; `python/sglang/srt/speculative/eagle_worker.py` modified +18/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/attention/nsa_backend.py`, `python/sglang/srt/layers/attention/nsa/nsa_indexer.py`, `python/sglang/srt/configs/model_config.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #11652 - [Spec Decoding] Support MTP for dsv3.2
 
@@ -7593,48 +7590,6 @@ diff -- sgl-kernel/csrc/cpu/moe.cpp
   - tests: `test/srt/cpu/test_shared_expert.py` modified +64/-50; `test/srt/cpu/test_moe.py` modified +8/-27; `test/srt/cpu/utils.py` modified +18/-4
 - 验证与风险: diff 自带测试面 `test/srt/cpu/test_moe.py`, `test/srt/cpu/test_shared_expert.py`, `test/srt/cpu/utils.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
-### PR #22950 - [fix] Parser-gated two-phase cache stripping for reasoning radix caches (fixes #22373)
-
-- 链接: https://github.com/sgl-project/sglang/pull/22950
-- 状态/时间: closed / 2026-04-21
-- 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 11 个文件，+597/-64，可读 patch 850 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[fix] Parser-gated two-phase cache stripping for reasoning radix caches (fixes #22373)」；模型线: DeepSeek V3/R1；类别: 缺陷修复；主要 diff: `python/sglang/srt/parser/reasoning_parser.py`, `python/sglang/srt/configs/model_config.py`, `test/registered/unit/mem_cache/test_radix_cache_thinking.py`；技术摘要: 覆盖「[fix] Parser-gated two-phase cache stripping for reasoning radix caches (fixes #22373)」；主要实现面是 `python/sglang/srt/parser/reasoning_parser.py`, `python/sglang/srt/configs/model_config.py`, `test/registered/unit/mem_cache/test_radix_cache_thinking.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0 (8 lines); hunks: -19,6 +19,10 @@ def __init__(; -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):; symbols: __init__, BaseReasoningFormatDetector, providing, MiniMaxAppendThinkDetector，涉及 `__init__, BaseReasoningFormatDetector, providing`；`python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__，涉及 `__init__`；`test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0 (238 lines); hunks: -0,0 +1,238; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator，涉及 `_MockReqToTokenPool, __init__, write`；`test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0 (220 lines); hunks: -0,0 +1,220; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator，涉及 `_MockReqToTokenPool, __init__, write`。
-- 代码 diff 细节:
-  - `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0 (8 lines); hunks: -19,6 +19,10 @@ def __init__(; -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):; symbols: __init__, BaseReasoningFormatDetector, providing, MiniMaxAppendThinkDetector
-  - `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__
-  - `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0 (238 lines); hunks: -0,0 +1,238; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator
-  - `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0 (220 lines); hunks: -0,0 +1,220; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator
-  - `python/sglang/srt/mem_cache/mamba_radix_cache.py` modified +62/-50 (112 lines); hunks: -28,7 +28,6; -45,6 +44,7; symbols: cache_finished_req, _skip_cache_unfinished_req
-- 关键代码摘录:
-
-```diff
-diff -- python/sglang/srt/parser/reasoning_parser.py
-@@ -19,6 +19,10 @@ def __init__(
-+    # Most reasoning parsers separate hidden thinking from visible assistant
-+    # content, so those tokens should not be cached across turns.
-+    strip_thinking_from_cache: bool = True
-@@ -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):
-+    # MiniMax appends thinking into visible assistant content, so future turns
-+    # may include it verbatim and the full output should stay cacheable.
-diff -- python/sglang/srt/configs/model_config.py
-@@ -242,6 +242,7 @@ def __init__(
-+        self.strip_thinking_from_cache: bool = True
-diff -- test/registered/unit/mem_cache/test_radix_cache_thinking.py
-@@ -0,0 +1,238 @@
-+import unittest
-+import torch
-+from sglang.srt.mem_cache.base_prefix_cache import MatchPrefixParams
-+from sglang.srt.mem_cache.cache_init_params import CacheInitParams
-+from sglang.srt.mem_cache.common import maybe_strip_thinking_tokens
-```
-
-- 已读文件:
-  - runtime: `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0; `python/sglang/srt/configs/model_config.py` modified +1/-0; `python/sglang/srt/mem_cache/mamba_radix_cache.py` modified +62/-50; `python/sglang/srt/mem_cache/radix_cache_cpp.py` modified +27/-14; `python/sglang/srt/mem_cache/common.py` modified +22/-0; `python/sglang/srt/mem_cache/radix_cache.py` modified +7/-0
-  - tests: `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0; `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0
-- 验证与风险: diff 自带测试面 `test/registered/unit/mem_cache/test_radix_cache_thinking.py`, `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
-
 ### PR #23315 - Opt-in strip of thinking tokens from radix cache
 
 - 链接: https://github.com/sgl-project/sglang/pull/23315
@@ -7675,6 +7630,48 @@ diff -- python/sglang/srt/server_args.py
   - tests: `test/registered/unit/mem_cache/test_unified_radix_cache_unittest.py` modified +52/-1
   - runtime: `python/sglang/srt/managers/schedule_batch.py` modified +9/-2; `python/sglang/srt/server_args.py` modified +8/-0; `python/sglang/srt/mem_cache/common.py` modified +3/-1
 - 验证与风险: diff 自带测试面 `test/registered/unit/mem_cache/test_unified_radix_cache_unittest.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22950 - [fix] Parser-gated two-phase cache stripping for reasoning radix caches (fixes #22373)
+
+- 链接: https://github.com/sgl-project/sglang/pull/22950
+- 状态/时间: closed / 2026-04-21
+- 反查来源: 保留自原 history/skill 显式引用
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 11 个文件，+597/-64，可读 patch 850 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0 (8 lines); hunks: -19,6 +19,10 @@ def __init__(; -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):; symbols: __init__, BaseReasoningFormatDetector, providing, MiniMaxAppendThinkDetector，涉及 `__init__, BaseReasoningFormatDetector, providing`；`python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__，涉及 `__init__`；`test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0 (238 lines); hunks: -0,0 +1,238; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator，涉及 `_MockReqToTokenPool, __init__, write`；`test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0 (220 lines); hunks: -0,0 +1,220; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator，涉及 `_MockReqToTokenPool, __init__, write`。
+- 代码 diff 细节:
+  - `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0 (8 lines); hunks: -19,6 +19,10 @@ def __init__(; -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):; symbols: __init__, BaseReasoningFormatDetector, providing, MiniMaxAppendThinkDetector
+  - `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__
+  - `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0 (238 lines); hunks: -0,0 +1,238; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator
+  - `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0 (220 lines); hunks: -0,0 +1,220; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator
+  - `python/sglang/srt/mem_cache/mamba_radix_cache.py` modified +62/-50 (112 lines); hunks: -28,7 +28,6; -45,6 +44,7; symbols: cache_finished_req, _skip_cache_unfinished_req
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/parser/reasoning_parser.py
+@@ -19,6 +19,10 @@ def __init__(
++    # Most reasoning parsers separate hidden thinking from visible assistant
++    # content, so those tokens should not be cached across turns.
++    strip_thinking_from_cache: bool = True
+@@ -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):
++    # MiniMax appends thinking into visible assistant content, so future turns
++    # may include it verbatim and the full output should stay cacheable.
+diff -- python/sglang/srt/configs/model_config.py
+@@ -242,6 +242,7 @@ def __init__(
++        self.strip_thinking_from_cache: bool = True
+diff -- test/registered/unit/mem_cache/test_radix_cache_thinking.py
+@@ -0,0 +1,238 @@
++import unittest
++import torch
++from sglang.srt.mem_cache.base_prefix_cache import MatchPrefixParams
++from sglang.srt.mem_cache.cache_init_params import CacheInitParams
++from sglang.srt.mem_cache.common import maybe_strip_thinking_tokens
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0; `python/sglang/srt/configs/model_config.py` modified +1/-0; `python/sglang/srt/mem_cache/mamba_radix_cache.py` modified +62/-50; `python/sglang/srt/mem_cache/radix_cache_cpp.py` modified +27/-14; `python/sglang/srt/mem_cache/common.py` modified +22/-0; `python/sglang/srt/mem_cache/radix_cache.py` modified +7/-0
+  - tests: `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0; `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/mem_cache/test_radix_cache_thinking.py`, `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #22774 - [MUSA][16/N] Add MUSA backend support for layers and DeepSeek models (V2/V3/R1)
 
@@ -7722,9 +7719,9 @@ diff -- python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py
 - 链接: https://github.com/sgl-project/sglang/pull/23195
 - 状态/时间: closed / 2026-05-02
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 4 个文件，+138/-14，可读 patch 186 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[Bugfix] Guard .weight access in DeepseekV2AttentionMLA for AWQ / compressed-tensors」；模型线: DeepSeek V3/R1；类别: 缺陷修复；主要 diff: `test/registered/unit/models/test_deepseek_v2_attention_mla.py`, `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_cpu.py`；技术摘要: 覆盖「[Bugfix] Guard .weight access in DeepseekV2AttentionMLA for AWQ / compressed-tensors」；主要实现面是 `test/registered/unit/models/test_deepseek_v2_attention_mla.py`, `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_cpu.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `test/registered/unit/models/test_deepseek_v2_attention_mla.py` added +111/-0 (111 lines); hunks: -0,0 +1,111; symbols: TestDeepseekV2AttentionMLA, _make_attn, test_get_fused_qkv_a_proj_weight_returns_none_when_missing, test_can_use_min_latency_fused_a_gemm_preserves_bf16_path，涉及 `TestDeepseekV2AttentionMLA, _make_attn, test_get_fused_qkv_a_proj_weight_returns_none_when_missing`；`python/sglang/srt/models/deepseek_v2.py` modified +18/-9 (27 lines); hunks: -1135,6 +1135,23 @@ class DeepseekV2AttentionMLA(; -1351,15 +1368,7 @@ def __init__(; symbols: DeepseekV2AttentionMLA, _get_fused_qkv_a_proj_weight, _can_use_min_latency_fused_a_gemm, __init__，涉及 `DeepseekV2AttentionMLA, _get_fused_qkv_a_proj_weight, _can_use_min_latency_fused_a_gemm`；`python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_cpu.py` modified +5/-4 (9 lines); hunks: -29,15 +29,16 @@ def init_mla_fused_rope_cpu_forward(self: DeepseekV2Attentio...; symbols: init_mla_fused_rope_cpu_forward，涉及 `init_mla_fused_rope_cpu_forward`；`python/sglang/srt/models/deepseek_common/attention_backend_handler.py` modified +4/-1 (5 lines); hunks: -29,7 +29,10 @@ def _dispatch_mla_subtype(attn, forward_batch):; symbols: _dispatch_mla_subtype，涉及 `_dispatch_mla_subtype`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+138/-14，可读 patch 186 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_deepseek_v2_attention_mla.py` added +111/-0 (111 lines); hunks: -0,0 +1,111; symbols: TestDeepseekV2AttentionMLA, _make_attn, test_get_fused_qkv_a_proj_weight_returns_none_when_missing, test_can_use_min_latency_fused_a_gemm_preserves_bf16_path，涉及 `TestDeepseekV2AttentionMLA, _make_attn, test_get_fused_qkv_a_proj_weight_returns_none_when_missing`；`python/sglang/srt/models/deepseek_v2.py` modified +18/-9 (27 lines); hunks: -1135,6 +1135,23 @@ class DeepseekV2AttentionMLA(; -1351,15 +1368,7 @@ def __init__(; symbols: DeepseekV2AttentionMLA, _get_fused_qkv_a_proj_weight, _can_use_min_latency_fused_a_gemm, __init__，涉及 `DeepseekV2AttentionMLA, _get_fused_qkv_a_proj_weight, _can_use_min_latency_fused_a_gemm`；`python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_cpu.py` modified +5/-4 (9 lines); hunks: -29,15 +29,16 @@ def init_mla_fused_rope_cpu_forward(self: DeepseekV2Attentio...; symbols: init_mla_fused_rope_cpu_forward，涉及 `init_mla_fused_rope_cpu_forward`；`python/sglang/srt/models/deepseek_common/attention_backend_handler.py` modified +4/-1 (5 lines); hunks: -29,7 +29,10 @@ def _dispatch_mla_subtype(attn, forward_batch):; symbols: _dispatch_mla_subtype，涉及 `_dispatch_mla_subtype`。
 - 代码 diff 细节:
   - `test/registered/unit/models/test_deepseek_v2_attention_mla.py` added +111/-0 (111 lines); hunks: -0,0 +1,111; symbols: TestDeepseekV2AttentionMLA, _make_attn, test_get_fused_qkv_a_proj_weight_returns_none_when_missing, test_can_use_min_latency_fused_a_gemm_preserves_bf16_path
   - `python/sglang/srt/models/deepseek_v2.py` modified +18/-9 (27 lines); hunks: -1135,6 +1135,23 @@ class DeepseekV2AttentionMLA(; -1351,15 +1368,7 @@ def __init__(; symbols: DeepseekV2AttentionMLA, _get_fused_qkv_a_proj_weight, _can_use_min_latency_fused_a_gemm, __init__
@@ -7753,10 +7750,10 @@ diff -- python/sglang/srt/models/deepseek_common/attention_forward_methods/forwa
 @@ -29,15 +29,16 @@ def init_mla_fused_rope_cpu_forward(self: DeepseekV2AttentionMLA):
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - tests: `test/registered/unit/models/test_deepseek_v2_attention_mla.py` added +111/-0
   - runtime: `python/sglang/srt/models/deepseek_v2.py` modified +18/-9; `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_cpu.py` modified +5/-4; `python/sglang/srt/models/deepseek_common/attention_backend_handler.py` modified +4/-1
-- 验证与风险: diff 自带测试面 `test/registered/unit/models/test_deepseek_v2_attention_mla.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_deepseek_v2_attention_mla.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #24356 - [Intel GPU] Enable DeepSeek V3.2 inference on XPU
 
@@ -10016,46 +10013,6 @@ diff -- python/sglang/srt/layers/communicator.py
   - runtime: `python/sglang/srt/layers/quantization/fp8_utils.py` modified +4/-2; `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py` modified +4/-0; `python/sglang/srt/layers/communicator.py` modified +3/-0; `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py` modified +3/-0; `python/sglang/srt/models/deepseek_v2.py` modified +2/-1; `python/sglang/srt/models/deepseek_common/utils.py` modified +2/-0
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/communicator.py`, `python/sglang/srt/layers/quantization/fp8_utils.py`, `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
-### PR #6011 - feat: flashinfer_mla speculative decoding with custom mask
-
-- 链接: https://github.com/sgl-project/sglang/pull/6011
-- 状态/时间: closed / 2026-06-10
-- 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 3 个文件，+70/-3，可读 patch 101 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「feat: flashinfer_mla speculative decoding with custom mask」；模型线: DeepSeek V3/R1；类别: 性能/后端优化；主要 diff: `python/sglang/srt/layers/attention/flashinfer_mla_backend.py`, `test/srt/test_mla_flashinfer.py`, `python/sglang/srt/speculative/eagle_worker.py`；技术摘要: 覆盖「feat: flashinfer_mla speculative decoding with custom mask」；主要实现面是 `python/sglang/srt/layers/attention/flashinfer_mla_backend.py`, `test/srt/test_mla_flashinfer.py`, `python/sglang/srt/speculative/eagle_worker.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/layers/attention/flashinfer_mla_backend.py` modified +2/-0 (2 lines); hunks: -634,6 +634,7 @@ def call_begin_forward(; -651,6 +652,7 @@ def call_begin_forward(; symbols: call_begin_forward，涉及 `call_begin_forward`；`test/srt/test_mla_flashinfer.py` modified +61/-0 (61 lines); hunks: -162,6 +162,67 @@ def test_gsm8k(self):; symbols: test_gsm8k, TestFlashinferMLAMTPTopK, setUpClass, tearDownClass，涉及 `test_gsm8k, TestFlashinferMLAMTPTopK, setUpClass`；`python/sglang/srt/speculative/eagle_worker.py` modified +7/-3 (10 lines); hunks: -346,9 +346,13 @@ def draft(self, batch: ScheduleBatch):; symbols: draft，涉及 `draft`。
-- 代码 diff 细节:
-  - `python/sglang/srt/layers/attention/flashinfer_mla_backend.py` modified +2/-0 (2 lines); hunks: -634,6 +634,7 @@ def call_begin_forward(; -651,6 +652,7 @@ def call_begin_forward(; symbols: call_begin_forward
-  - `test/srt/test_mla_flashinfer.py` modified +61/-0 (61 lines); hunks: -162,6 +162,67 @@ def test_gsm8k(self):; symbols: test_gsm8k, TestFlashinferMLAMTPTopK, setUpClass, tearDownClass
-  - `python/sglang/srt/speculative/eagle_worker.py` modified +7/-3 (10 lines); hunks: -346,9 +346,13 @@ def draft(self, batch: ScheduleBatch):; symbols: draft
-- 关键代码摘录:
-
-```diff
-diff -- python/sglang/srt/layers/attention/flashinfer_mla_backend.py
-@@ -634,6 +634,7 @@ def call_begin_forward(
-+                custom_mask=custom_mask,
-@@ -651,6 +652,7 @@ def call_begin_forward(
-+                custom_mask=custom_mask,
-diff -- test/srt/test_mla_flashinfer.py
-@@ -162,6 +162,67 @@ def test_gsm8k(self):
-+class TestFlashinferMLAMTPTopK(CustomTestCase):
-+    @classmethod
-+    def setUpClass(cls):
-+        cls.model = "lmsys/sglang-ci-dsv3-test"
-+        cls.base_url = DEFAULT_URL_FOR_TEST
-+        other_args = ["--trust-remote-code"]
-diff -- python/sglang/srt/speculative/eagle_worker.py
-@@ -346,9 +346,13 @@ def draft(self, batch: ScheduleBatch):
--                raise NotImplementedError(
--                    "page_size > 1 and top_k > 1 are not supported."
--                )
-```
-
-- 已读文件:
-  - runtime: `python/sglang/srt/layers/attention/flashinfer_mla_backend.py` modified +2/-0; `python/sglang/srt/speculative/eagle_worker.py` modified +7/-3
-  - tests: `test/srt/test_mla_flashinfer.py` modified +61/-0
-- 验证与风险: diff 自带测试面 `test/srt/test_mla_flashinfer.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
-
 ### PR #23906 - [Refactor] Cuda Graph Runner/Backend Refactor
 
 - 链接: https://github.com/sgl-project/sglang/pull/23906
@@ -10138,48 +10095,45 @@ diff -- python/sglang/srt/batch_overlap/two_batch_overlap.py
   - tests: `test/registered/ep/test_tbo_shared_experts_fusion.py` added +73/-0
 - 验证与风险: diff 自带测试面 `test/registered/ep/test_tbo_shared_experts_fusion.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
-### PR #15315 - [Performance] Optimize group gemm in DeepSeek-R1-W4AFP8 w4a8 moe
+### PR #6011 - feat: flashinfer_mla speculative decoding with custom mask
 
-- 链接: https://github.com/sgl-project/sglang/pull/15315
-- 状态/时间: closed / 2026-06-11
+- 链接: https://github.com/sgl-project/sglang/pull/6011
+- 状态/时间: closed / 2026-06-10
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 7 个文件，+58/-11，可读 patch 205 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[Performance] Optimize group gemm in DeepSeek-R1-W4AFP8 w4a8 moe」；模型线: DeepSeek V3/R1；类别: 性能/后端优化；主要 diff: `python/sglang/srt/layers/moe/cutlass_w4a8_moe.py`, `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu`, `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu`；技术摘要: 覆盖「[Performance] Optimize group gemm in DeepSeek-R1-W4AFP8 w4a8 moe」；主要实现面是 `python/sglang/srt/layers/moe/cutlass_w4a8_moe.py`, `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu`, `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/layers/moe/cutlass_w4a8_moe.py` modified +6/-0 (6 lines); hunks: -170,6 +170,7 @@ def cutlass_w4a8_moe(; -193,6 +194,7 @@ def cutlass_w4a8_moe(; symbols: cutlass_w4a8_moe, cutlass_w4a8_moe_deepep_normal, cutlass_w4a8_moe_deepep_ll，涉及 `cutlass_w4a8_moe, cutlass_w4a8_moe_deepep_normal, cutlass_w4a8_moe_deepep_ll`；`sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +38/-6 (44 lines); hunks: -79,10 +79,12 @@ void dispatch_w4a8_moe_mm_sm90(; -114,6 +116,20 @@ void dispatch_w4a8_moe_mm_sm90(；`sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3 (9 lines); hunks: -23,7 +23,8 @@ void cutlass_w4a8_moe_mm_sm90(; -49,7 +50,8 @@ void cutlass_w4a8_moe_mm(；`sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0 (4 lines); hunks: -57,6 +57,7 @@ def cutlass_w4a8_moe_mm(; -83,6 +84,8 @@ def cutlass_w4a8_moe_mm(; symbols: cutlass_w4a8_moe_mm，涉及 `cutlass_w4a8_moe_mm`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+70/-3，可读 patch 101 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/flashinfer_mla_backend.py` modified +2/-0 (2 lines); hunks: -634,6 +634,7 @@ def call_begin_forward(; -651,6 +652,7 @@ def call_begin_forward(; symbols: call_begin_forward，涉及 `call_begin_forward`；`test/srt/test_mla_flashinfer.py` modified +61/-0 (61 lines); hunks: -162,6 +162,67 @@ def test_gsm8k(self):; symbols: test_gsm8k, TestFlashinferMLAMTPTopK, setUpClass, tearDownClass，涉及 `test_gsm8k, TestFlashinferMLAMTPTopK, setUpClass`；`python/sglang/srt/speculative/eagle_worker.py` modified +7/-3 (10 lines); hunks: -346,9 +346,13 @@ def draft(self, batch: ScheduleBatch):; symbols: draft，涉及 `draft`。
 - 代码 diff 细节:
-  - `python/sglang/srt/layers/moe/cutlass_w4a8_moe.py` modified +6/-0 (6 lines); hunks: -170,6 +170,7 @@ def cutlass_w4a8_moe(; -193,6 +194,7 @@ def cutlass_w4a8_moe(; symbols: cutlass_w4a8_moe, cutlass_w4a8_moe_deepep_normal, cutlass_w4a8_moe_deepep_ll
-  - `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +38/-6 (44 lines); hunks: -79,10 +79,12 @@ void dispatch_w4a8_moe_mm_sm90(; -114,6 +116,20 @@ void dispatch_w4a8_moe_mm_sm90(
-  - `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3 (9 lines); hunks: -23,7 +23,8 @@ void cutlass_w4a8_moe_mm_sm90(; -49,7 +50,8 @@ void cutlass_w4a8_moe_mm(
-  - `sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0 (4 lines); hunks: -57,6 +57,7 @@ def cutlass_w4a8_moe_mm(; -83,6 +84,8 @@ def cutlass_w4a8_moe_mm(; symbols: cutlass_w4a8_moe_mm
-  - `sgl-kernel/include/sgl_kernel_ops.h` modified +2/-1 (3 lines); hunks: -459,7 +459,8 @@ void cutlass_w4a8_moe_mm(
+  - `python/sglang/srt/layers/attention/flashinfer_mla_backend.py` modified +2/-0 (2 lines); hunks: -634,6 +634,7 @@ def call_begin_forward(; -651,6 +652,7 @@ def call_begin_forward(; symbols: call_begin_forward
+  - `test/srt/test_mla_flashinfer.py` modified +61/-0 (61 lines); hunks: -162,6 +162,67 @@ def test_gsm8k(self):; symbols: test_gsm8k, TestFlashinferMLAMTPTopK, setUpClass, tearDownClass
+  - `python/sglang/srt/speculative/eagle_worker.py` modified +7/-3 (10 lines); hunks: -346,9 +346,13 @@ def draft(self, batch: ScheduleBatch):; symbols: draft
 - 关键代码摘录:
 
 ```diff
-diff -- python/sglang/srt/layers/moe/cutlass_w4a8_moe.py
-@@ -170,6 +170,7 @@ def cutlass_w4a8_moe(
-+        num_local_experts,
-@@ -193,6 +194,7 @@ def cutlass_w4a8_moe(
-+        num_local_experts,
-@@ -360,6 +362,7 @@ def cutlass_w4a8_moe_deepep_normal(
-+        num_experts,
-@@ -383,6 +386,7 @@ def cutlass_w4a8_moe_deepep_normal(
-diff -- sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu
-@@ -79,10 +79,12 @@ void dispatch_w4a8_moe_mm_sm90(
--    int64_t topk) {
--  uint32_t const m = a_tensors.size(0) / topk;
--  uint32_t const n = d_tensors.size(1);
--  uint32_t const k = a_tensors.size(1);
-+    int64_t topk,
-+    int64_t num_experts) {
-diff -- sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu
-@@ -23,7 +23,8 @@ void cutlass_w4a8_moe_mm_sm90(
+diff -- python/sglang/srt/layers/attention/flashinfer_mla_backend.py
+@@ -634,6 +634,7 @@ def call_begin_forward(
++                custom_mask=custom_mask,
+@@ -651,6 +652,7 @@ def call_begin_forward(
++                custom_mask=custom_mask,
+diff -- test/srt/test_mla_flashinfer.py
+@@ -162,6 +162,67 @@ def test_gsm8k(self):
++class TestFlashinferMLAMTPTopK(CustomTestCase):
++    @classmethod
++    def setUpClass(cls):
++        cls.model = "lmsys/sglang-ci-dsv3-test"
++        cls.base_url = DEFAULT_URL_FOR_TEST
++        other_args = ["--trust-remote-code"]
+diff -- python/sglang/srt/speculative/eagle_worker.py
+@@ -346,9 +346,13 @@ def draft(self, batch: ScheduleBatch):
+-                raise NotImplementedError(
+-                    "page_size > 1 and top_k > 1 are not supported."
+-                )
 ```
 
-- 已读文件:
-  - runtime: `python/sglang/srt/layers/moe/cutlass_w4a8_moe.py` modified +6/-0
-  - other: `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +38/-6; `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3; `sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0; `sgl-kernel/include/sgl_kernel_ops.h` modified +2/-1; `sgl-kernel/csrc/common_extension.cc` modified +1/-1
-  - tests: `python/sglang/test/test_cutlass_w4a8_moe.py` modified +1/-0
-- 验证与风险: diff 自带测试面 `python/sglang/test/test_cutlass_w4a8_moe.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/layers/attention/flashinfer_mla_backend.py` modified +2/-0; `python/sglang/srt/speculative/eagle_worker.py` modified +7/-3
+  - tests: `test/srt/test_mla_flashinfer.py` modified +61/-0
+- 验证与风险: 选中的变更文件包含测试 `test/srt/test_mla_flashinfer.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #27964 - [Spec] Retire Spec V1
 
@@ -10223,6 +10177,49 @@ diff -- python/sglang/srt/arg_groups/speculative_hook.py
   - docs: `docs_new/docs/hardware-platforms/ascend-npus/ascend_npu_best_practice.mdx` modified +0/-64; `docs_new/docs/advanced_features/speculative_decoding.mdx` modified +4/-21; `docs_new/docs/hardware-platforms/ascend-npus/ascend_npu_optimization.mdx` modified +3/-8
   - runtime: `python/sglang/srt/arg_groups/speculative_hook.py` modified +10/-26
 - 验证与风险: diff 自带测试面 `python/sglang/test/server_fixtures/spec_eagle_fixture.py`, `python/sglang/test/server_fixtures/standalone_fixture.py`, `test/manual/dsv4/test_dsv4_flash_mtp_tp8.py`, `test/manual/dsv4/test_dsv4_pro_mtp.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #15315 - [Performance] Optimize group gemm in DeepSeek-R1-W4AFP8 w4a8 moe
+
+- 链接: https://github.com/sgl-project/sglang/pull/15315
+- 状态/时间: closed / 2026-06-11
+- 反查来源: 保留自原 history/skill 显式引用
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 7 个文件，+58/-11，可读 patch 205 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/moe/cutlass_w4a8_moe.py` modified +6/-0 (6 lines); hunks: -170,6 +170,7 @@ def cutlass_w4a8_moe(; -193,6 +194,7 @@ def cutlass_w4a8_moe(; symbols: cutlass_w4a8_moe, cutlass_w4a8_moe_deepep_normal, cutlass_w4a8_moe_deepep_ll，涉及 `cutlass_w4a8_moe, cutlass_w4a8_moe_deepep_normal, cutlass_w4a8_moe_deepep_ll`；`sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +38/-6 (44 lines); hunks: -79,10 +79,12 @@ void dispatch_w4a8_moe_mm_sm90(; -114,6 +116,20 @@ void dispatch_w4a8_moe_mm_sm90(；`sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3 (9 lines); hunks: -23,7 +23,8 @@ void cutlass_w4a8_moe_mm_sm90(; -49,7 +50,8 @@ void cutlass_w4a8_moe_mm(；`sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0 (4 lines); hunks: -57,6 +57,7 @@ def cutlass_w4a8_moe_mm(; -83,6 +84,8 @@ def cutlass_w4a8_moe_mm(; symbols: cutlass_w4a8_moe_mm，涉及 `cutlass_w4a8_moe_mm`。
+- 代码 diff 细节:
+  - `python/sglang/srt/layers/moe/cutlass_w4a8_moe.py` modified +6/-0 (6 lines); hunks: -170,6 +170,7 @@ def cutlass_w4a8_moe(; -193,6 +194,7 @@ def cutlass_w4a8_moe(; symbols: cutlass_w4a8_moe, cutlass_w4a8_moe_deepep_normal, cutlass_w4a8_moe_deepep_ll
+  - `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +38/-6 (44 lines); hunks: -79,10 +79,12 @@ void dispatch_w4a8_moe_mm_sm90(; -114,6 +116,20 @@ void dispatch_w4a8_moe_mm_sm90(
+  - `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3 (9 lines); hunks: -23,7 +23,8 @@ void cutlass_w4a8_moe_mm_sm90(; -49,7 +50,8 @@ void cutlass_w4a8_moe_mm(
+  - `sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0 (4 lines); hunks: -57,6 +57,7 @@ def cutlass_w4a8_moe_mm(; -83,6 +84,8 @@ def cutlass_w4a8_moe_mm(; symbols: cutlass_w4a8_moe_mm
+  - `sgl-kernel/include/sgl_kernel_ops.h` modified +2/-1 (3 lines); hunks: -459,7 +459,8 @@ void cutlass_w4a8_moe_mm(
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/layers/moe/cutlass_w4a8_moe.py
+@@ -170,6 +170,7 @@ def cutlass_w4a8_moe(
++        num_local_experts,
+@@ -193,6 +194,7 @@ def cutlass_w4a8_moe(
++        num_local_experts,
+@@ -360,6 +362,7 @@ def cutlass_w4a8_moe_deepep_normal(
++        num_experts,
+@@ -383,6 +386,7 @@ def cutlass_w4a8_moe_deepep_normal(
+diff -- sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu
+@@ -79,10 +79,12 @@ void dispatch_w4a8_moe_mm_sm90(
+-    int64_t topk) {
+-  uint32_t const m = a_tensors.size(0) / topk;
+-  uint32_t const n = d_tensors.size(1);
+-  uint32_t const k = a_tensors.size(1);
++    int64_t topk,
++    int64_t num_experts) {
+diff -- sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu
+@@ -23,7 +23,8 @@ void cutlass_w4a8_moe_mm_sm90(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/layers/moe/cutlass_w4a8_moe.py` modified +6/-0
+  - other: `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +38/-6; `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3; `sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0; `sgl-kernel/include/sgl_kernel_ops.h` modified +2/-1; `sgl-kernel/csrc/common_extension.cc` modified +1/-1
+  - tests: `python/sglang/test/test_cutlass_w4a8_moe.py` modified +1/-0
+- 验证与风险: 选中的变更文件包含测试 `python/sglang/test/test_cutlass_w4a8_moe.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #27956 - Use the correct wrapper for `fp4_quantize`
 
@@ -11112,9 +11109,9 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 - 链接: https://github.com/sgl-project/sglang/pull/22268
 - 状态/时间: closed / 2026-06-27
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 1 个文件，+5/-0，可读 patch 17 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[Bugfix] Fix prepare_qkv_latent bypassing LoRA adapters in DeepSeek V2/V3」；模型线: DeepSeek V3/R1；类别: 缺陷修复；主要 diff: `python/sglang/srt/models/deepseek_v2.py`；技术摘要: 覆盖「[Bugfix] Fix prepare_qkv_latent bypassing LoRA adapters in DeepSeek V2/V3」；主要实现面是 `python/sglang/srt/models/deepseek_v2.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/models/deepseek_v2.py` modified +5/-0 (5 lines); hunks: -1562,11 +1562,16 @@ def prepare_qkv_latent(; symbols: prepare_qkv_latent，涉及 `prepare_qkv_latent`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+5/-0，可读 patch 17 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/deepseek_v2.py` modified +5/-0 (5 lines); hunks: -1562,11 +1562,16 @@ def prepare_qkv_latent(; symbols: prepare_qkv_latent，涉及 `prepare_qkv_latent`。
 - 代码 diff 细节:
   - `python/sglang/srt/models/deepseek_v2.py` modified +5/-0 (5 lines); hunks: -1562,11 +1562,16 @@ def prepare_qkv_latent(; symbols: prepare_qkv_latent
 - 关键代码摘录:
@@ -11129,7 +11126,7 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 +            and not is_lora_wrapped
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/deepseek_v2.py` modified +5/-0
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/deepseek_v2.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
@@ -11307,9 +11304,9 @@ diff -- python/sglang/srt/models/deepseek_common/attention_forward_methods/forwa
 - 链接: https://github.com/sgl-project/sglang/pull/18892
 - 状态/时间: closed / 2026-08-05
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 9 个文件，+1284/-0，可读 patch 1299 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[Kernel] Add JIT support for DeepSeek V3 GEMM」；模型线: DeepSeek V3/R1；类别: 性能/后端优化；主要 diff: `python/sglang/jit_kernel/csrc/gemm/dsv3_fused_a_gemm.cuh`, `python/sglang/jit_kernel/csrc/gemm/dsv3_router_gemm.cuh`, `python/sglang/jit_kernel/benchmark/bench_dsv3_router_gemm.py`；技术摘要: 覆盖「[Kernel] Add JIT support for DeepSeek V3 GEMM」；主要实现面是 `python/sglang/jit_kernel/csrc/gemm/dsv3_fused_a_gemm.cuh`, `python/sglang/jit_kernel/csrc/gemm/dsv3_router_gemm.cuh`, `python/sglang/jit_kernel/benchmark/bench_dsv3_router_gemm.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/jit_kernel/csrc/gemm/dsv3_fused_a_gemm.cuh` added +602/-0 (602 lines); hunks: -0,0 +1,602; symbols: Type，涉及 `Type`；`python/sglang/jit_kernel/csrc/gemm/dsv3_router_gemm.cuh` added +176/-0 (176 lines); hunks: -0,0 +1,176；`python/sglang/jit_kernel/benchmark/bench_dsv3_router_gemm.py` added +118/-0 (118 lines); hunks: -0,0 +1,118; symbols: benchmark_bf16, tflops, benchmark_fp32，涉及 `benchmark_bf16, tflops, benchmark_fp32`；`python/sglang/jit_kernel/benchmark/bench_dsv3_fused_a_gemm.py` added +83/-0 (83 lines); hunks: -0,0 +1,83; symbols: _make_inputs, benchmark, tflops，涉及 `_make_inputs, benchmark, tflops`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 9 个文件，+1284/-0，可读 patch 1299 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/jit_kernel/csrc/gemm/dsv3_fused_a_gemm.cuh` added +602/-0 (602 lines); hunks: -0,0 +1,602; symbols: Type，涉及 `Type`；`python/sglang/jit_kernel/csrc/gemm/dsv3_router_gemm.cuh` added +176/-0 (176 lines); hunks: -0,0 +1,176；`python/sglang/jit_kernel/benchmark/bench_dsv3_router_gemm.py` added +118/-0 (118 lines); hunks: -0,0 +1,118; symbols: benchmark_bf16, tflops, benchmark_fp32，涉及 `benchmark_bf16, tflops, benchmark_fp32`；`python/sglang/jit_kernel/benchmark/bench_dsv3_fused_a_gemm.py` added +83/-0 (83 lines); hunks: -0,0 +1,83; symbols: _make_inputs, benchmark, tflops，涉及 `_make_inputs, benchmark, tflops`。
 - 代码 diff 细节:
   - `python/sglang/jit_kernel/csrc/gemm/dsv3_fused_a_gemm.cuh` added +602/-0 (602 lines); hunks: -0,0 +1,602; symbols: Type
   - `python/sglang/jit_kernel/csrc/gemm/dsv3_router_gemm.cuh` added +176/-0 (176 lines); hunks: -0,0 +1,176
@@ -11339,19 +11336,19 @@ diff -- python/sglang/jit_kernel/benchmark/bench_dsv3_router_gemm.py
 @@ -0,0 +1,118 @@
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/jit_kernel/csrc/gemm/dsv3_fused_a_gemm.cuh` added +602/-0; `python/sglang/jit_kernel/csrc/gemm/dsv3_router_gemm.cuh` added +176/-0; `python/sglang/jit_kernel/benchmark/bench_dsv3_router_gemm.py` added +118/-0; `python/sglang/jit_kernel/benchmark/bench_dsv3_fused_a_gemm.py` added +83/-0; `python/sglang/jit_kernel/dsv3_fused_a_gemm.py` added +82/-0; `python/sglang/jit_kernel/dsv3_router_gemm.py` added +76/-0
   - tests: `python/sglang/jit_kernel/tests/test_dsv3_fused_a_gemm.py` added +69/-0; `python/sglang/jit_kernel/tests/test_dsv3_router_gemm.py` added +61/-0
-- 验证与风险: diff 自带测试面 `python/sglang/jit_kernel/tests/test_dsv3_fused_a_gemm.py`, `python/sglang/jit_kernel/tests/test_dsv3_router_gemm.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 验证与风险: 选中的变更文件包含测试 `python/sglang/jit_kernel/tests/test_dsv3_fused_a_gemm.py`, `python/sglang/jit_kernel/tests/test_dsv3_router_gemm.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #21526 - Fix aiter router GEMM regression for non-DSR1 MoE models on ROCm gfx95
 
 - 链接: https://github.com/sgl-project/sglang/pull/21526
 - 状态/时间: closed / 2026-08-10
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 1 个文件，+1/-0，可读 patch 8 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「Fix aiter router GEMM regression for non-DSR1 MoE models on ROCm gfx95」；模型线: DeepSeek V3/R1；类别: 缺陷修复；主要 diff: `python/sglang/srt/models/deepseek_v2.py`；技术摘要: 覆盖「Fix aiter router GEMM regression for non-DSR1 MoE models on ROCm gfx95」；主要实现面是 `python/sglang/srt/models/deepseek_v2.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/models/deepseek_v2.py` modified +1/-0 (1 lines); hunks: -330,6 +330,7 @@ def forward(; symbols: forward，涉及 `forward`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+1/-0，可读 patch 8 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/deepseek_v2.py` modified +1/-0 (1 lines); hunks: -330,6 +330,7 @@ def forward(; symbols: forward，涉及 `forward`。
 - 代码 diff 细节:
   - `python/sglang/srt/models/deepseek_v2.py` modified +1/-0 (1 lines); hunks: -330,6 +330,7 @@ def forward(; symbols: forward
 - 关键代码摘录:
@@ -11362,7 +11359,7 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 +                and hidden_states.shape[1] == 7168  # tuned for DSR1/V3
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/deepseek_v2.py` modified +1/-0
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/deepseek_v2.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
@@ -11371,9 +11368,9 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 - 链接: https://github.com/sgl-project/sglang/pull/6738
 - 状态/时间: closed / 2026-08-13
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 1 个文件，+41/-0，可读 patch 83 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「Partially supports using MHA kernels in MLA forward when page-size > 1.」；模型线: DeepSeek V3/R1；类别: 模型支持/运行时入口；主要 diff: `python/sglang/srt/models/deepseek_v2.py`；技术摘要: 覆盖「Partially supports using MHA kernels in MLA forward when page-size > 1.」；主要实现面是 `python/sglang/srt/models/deepseek_v2.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/models/deepseek_v2.py` modified +41/-0 (41 lines); hunks: -152,6 +152,10 @@ class AttnForwardMethod(IntEnum):; -1005,6 +1009,7 @@ def _dispatch_mla_subtype():; symbols: AttnForwardMethod, _dispatch_mla_subtype, forward_prepare, forward_core，涉及 `AttnForwardMethod, _dispatch_mla_subtype, forward_prepare`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+41/-0，可读 patch 83 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/deepseek_v2.py` modified +41/-0 (41 lines); hunks: -152,6 +152,10 @@ class AttnForwardMethod(IntEnum):; -1005,6 +1009,7 @@ def _dispatch_mla_subtype():; symbols: AttnForwardMethod, _dispatch_mla_subtype, forward_prepare, forward_core，涉及 `AttnForwardMethod, _dispatch_mla_subtype, forward_prepare`。
 - 代码 diff 细节:
   - `python/sglang/srt/models/deepseek_v2.py` modified +41/-0 (41 lines); hunks: -152,6 +152,10 @@ class AttnForwardMethod(IntEnum):; -1005,6 +1009,7 @@ def _dispatch_mla_subtype():; symbols: AttnForwardMethod, _dispatch_mla_subtype, forward_prepare, forward_core
 - 关键代码摘录:
@@ -11389,7 +11386,7 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 @@ -1018,6 +1023,16 @@ def _dispatch_mla_subtype():
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/deepseek_v2.py` modified +41/-0
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/deepseek_v2.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
@@ -11398,9 +11395,9 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 - 链接: https://github.com/sgl-project/sglang/pull/22938
 - 状态/时间: closed / 2026-08-18
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 2 个文件，+12/-8，可读 patch 76 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[AMD][MI30X] Restore DeepSeek MLA MI300X paths after MLA refactor (#19122)」；模型线: DeepSeek V3/R1；类别: 模型实现调整；主要 diff: `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py`, `python/sglang/srt/models/deepseek_v2.py`；技术摘要: 覆盖「[AMD][MI30X] Restore DeepSeek MLA MI300X paths after MLA refactor (#19122)」；主要实现面是 `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py`, `python/sglang/srt/models/deepseek_v2.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py` modified +12/-5 (17 lines); hunks: -19,7 +19,6; -67,6 +66,9 @@ def bmm_fp8(A, B, A_scale, B_scale, dtype, out=None):; symbols: bmm_fp8, DeepseekMLAForwardMixin, forward_absorb_prepare, forward_absorb_core，涉及 `bmm_fp8, DeepseekMLAForwardMixin, forward_absorb_prepare`；`python/sglang/srt/models/deepseek_v2.py` modified +0/-3 (3 lines); hunks: -169,9 +169,6。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+12/-8，可读 patch 76 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py` modified +12/-5 (17 lines); hunks: -19,7 +19,6; -67,6 +66,9 @@ def bmm_fp8(A, B, A_scale, B_scale, dtype, out=None):; symbols: bmm_fp8, DeepseekMLAForwardMixin, forward_absorb_prepare, forward_absorb_core，涉及 `bmm_fp8, DeepseekMLAForwardMixin, forward_absorb_prepare`；`python/sglang/srt/models/deepseek_v2.py` modified +0/-3 (3 lines); hunks: -169,9 +169,6。
 - 代码 diff 细节:
   - `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py` modified +12/-5 (17 lines); hunks: -19,7 +19,6; -67,6 +66,9 @@ def bmm_fp8(A, B, A_scale, B_scale, dtype, out=None):; symbols: bmm_fp8, DeepseekMLAForwardMixin, forward_absorb_prepare, forward_absorb_core
   - `python/sglang/srt/models/deepseek_v2.py` modified +0/-3 (3 lines); hunks: -169,9 +169,6
@@ -11421,7 +11418,7 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 -    pass
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py` modified +12/-5; `python/sglang/srt/models/deepseek_v2.py` modified +0/-3
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py`, `python/sglang/srt/models/deepseek_v2.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
@@ -11430,9 +11427,9 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 - 链接: https://github.com/sgl-project/sglang/pull/23257
 - 状态/时间: closed / 2026-08-19
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 2 个文件，+5/-0，可读 patch 33 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「Fix double-reduce in DeepseekV2MoE with flashinfer_cutedsl + EP + DP-attention」；模型线: DeepSeek V3/R1；类别: 缺陷修复；主要 diff: `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/layers/moe/moe_runner/flashinfer_cutedsl.py`；技术摘要: 覆盖「Fix double-reduce in DeepseekV2MoE with flashinfer_cutedsl + EP + DP-attention」；主要实现面是 `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/layers/moe/moe_runner/flashinfer_cutedsl.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/models/deepseek_v2.py` modified +3/-0 (3 lines); hunks: -89,6 +89,7; -648,6 +649,7 @@ def forward_normal_dual_stream(; symbols: forward_normal_dual_stream, _post_combine_hook，涉及 `forward_normal_dual_stream, _post_combine_hook`；`python/sglang/srt/layers/moe/moe_runner/flashinfer_cutedsl.py` modified +2/-0 (2 lines); hunks: -249,6 +249,8 @@ def ensure_cutedsl_wrapper(layer: torch.nn.Module) -> None:; symbols: ensure_cutedsl_wrapper，涉及 `ensure_cutedsl_wrapper`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+5/-0，可读 patch 33 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/deepseek_v2.py` modified +3/-0 (3 lines); hunks: -89,6 +89,7; -648,6 +649,7 @@ def forward_normal_dual_stream(; symbols: forward_normal_dual_stream, _post_combine_hook，涉及 `forward_normal_dual_stream, _post_combine_hook`；`python/sglang/srt/layers/moe/moe_runner/flashinfer_cutedsl.py` modified +2/-0 (2 lines); hunks: -249,6 +249,8 @@ def ensure_cutedsl_wrapper(layer: torch.nn.Module) -> None:; symbols: ensure_cutedsl_wrapper，涉及 `ensure_cutedsl_wrapper`。
 - 代码 diff 细节:
   - `python/sglang/srt/models/deepseek_v2.py` modified +3/-0 (3 lines); hunks: -89,6 +89,7; -648,6 +649,7 @@ def forward_normal_dual_stream(; symbols: forward_normal_dual_stream, _post_combine_hook
   - `python/sglang/srt/layers/moe/moe_runner/flashinfer_cutedsl.py` modified +2/-0 (2 lines); hunks: -249,6 +249,8 @@ def ensure_cutedsl_wrapper(layer: torch.nn.Module) -> None:; symbols: ensure_cutedsl_wrapper
@@ -11452,18 +11449,18 @@ diff -- python/sglang/srt/layers/moe/moe_runner/flashinfer_cutedsl.py
 +        max_num_tokens *= server_args.dp_size
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/deepseek_v2.py` modified +3/-0; `python/sglang/srt/layers/moe/moe_runner/flashinfer_cutedsl.py` modified +2/-0
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/moe/moe_runner/flashinfer_cutedsl.py`, `python/sglang/srt/models/deepseek_v2.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/layers/moe/moe_runner/flashinfer_cutedsl.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #15380 - [Performance] sgl-kernel, optimize group gemm in DeepSeek-R1-W4AFP8 w4a8 moe
 
 - 链接: https://github.com/sgl-project/sglang/pull/15380
 - 状态/时间: closed / 2026-08-24
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 5 个文件，+79/-56，可读 patch 233 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[Performance] sgl-kernel, optimize group gemm in DeepSeek-R1-W4AFP8 w4a8 moe」；模型线: DeepSeek V3/R1；类别: 性能/后端优化；主要 diff: `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu`, `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu`, `sgl-kernel/python/sgl_kernel/cutlass_moe.py`；技术摘要: 覆盖「[Performance] sgl-kernel, optimize group gemm in DeepSeek-R1-W4AFP8 w4a8 moe」；主要实现面是 `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu`, `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu`, `sgl-kernel/python/sgl_kernel/cutlass_moe.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +66/-51 (117 lines); hunks: -98,17 +98,22 @@ void dispatch_w4a8_moe_mm_sm90(; -124,62 +129,70 @@ void dispatch_w4a8_moe_mm_sm90(；`sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3 (9 lines); hunks: -23,7 +23,8 @@ void cutlass_w4a8_moe_mm_sm90(; -49,7 +50,8 @@ void cutlass_w4a8_moe_mm(；`sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0 (4 lines); hunks: -57,6 +57,7 @@ def cutlass_w4a8_moe_mm(; -83,6 +84,8 @@ def cutlass_w4a8_moe_mm(; symbols: cutlass_w4a8_moe_mm，涉及 `cutlass_w4a8_moe_mm`；`sgl-kernel/include/sgl_kernel_ops.h` modified +2/-1 (3 lines); hunks: -383,7 +383,8 @@ void cutlass_w4a8_moe_mm(。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+79/-56，可读 patch 233 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +66/-51 (117 lines); hunks: -98,17 +98,22 @@ void dispatch_w4a8_moe_mm_sm90(; -124,62 +129,70 @@ void dispatch_w4a8_moe_mm_sm90(；`sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3 (9 lines); hunks: -23,7 +23,8 @@ void cutlass_w4a8_moe_mm_sm90(; -49,7 +50,8 @@ void cutlass_w4a8_moe_mm(；`sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0 (4 lines); hunks: -57,6 +57,7 @@ def cutlass_w4a8_moe_mm(; -83,6 +84,8 @@ def cutlass_w4a8_moe_mm(; symbols: cutlass_w4a8_moe_mm，涉及 `cutlass_w4a8_moe_mm`；`sgl-kernel/include/sgl_kernel_ops.h` modified +2/-1 (3 lines); hunks: -383,7 +383,8 @@ void cutlass_w4a8_moe_mm(。
 - 代码 diff 细节:
   - `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +66/-51 (117 lines); hunks: -98,17 +98,22 @@ void dispatch_w4a8_moe_mm_sm90(; -124,62 +129,70 @@ void dispatch_w4a8_moe_mm_sm90(
   - `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3 (9 lines); hunks: -23,7 +23,8 @@ void cutlass_w4a8_moe_mm_sm90(; -49,7 +50,8 @@ void cutlass_w4a8_moe_mm(
@@ -11493,7 +11490,7 @@ diff -- sgl-kernel/python/sgl_kernel/cutlass_moe.py
 @@ -57,6 +57,7 @@ def cutlass_w4a8_moe_mm(
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - other: `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +66/-51; `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3; `sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0; `sgl-kernel/include/sgl_kernel_ops.h` modified +2/-1; `sgl-kernel/csrc/common_extension.cc` modified +1/-1
 - 验证与风险: 未看到显式测试文件；下一次修改同一区域时需要补足模型加载、短文本生成和 parser/多模态输入的回归验证。
 
@@ -11502,9 +11499,9 @@ diff -- sgl-kernel/python/sgl_kernel/cutlass_moe.py
 - 链接: https://github.com/sgl-project/sglang/pull/21530
 - 状态/时间: closed / 2026-08-25
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 2 个文件，+103/-33，可读 patch 224 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[ROCm] Fix fused MLA decode rope path for Kimi K2.5 and DeepSeek-variant models」；模型线: DeepSeek V3/R1；类别: 缺陷修复；主要 diff: `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py`, `python/sglang/srt/layers/attention/triton_ops/rocm_mla_decode_rope.py`；技术摘要: 覆盖「[ROCm] Fix fused MLA decode rope path for Kimi K2.5 and DeepSeek-variant models」；主要实现面是 `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py`, `python/sglang/srt/layers/attention/triton_ops/rocm_mla_decode_rope.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py` modified +68/-19 (87 lines); hunks: -25,6 +25,53; -42,9 +89,6 @@ def forward_absorb_fused_mla_rope_prepare(; symbols: _get_cos_sin_cache, _ensure_cuda_2d, _bmm_absorb, DeepseekMLARocmForwardMixin，涉及 `_get_cos_sin_cache, _ensure_cuda_2d, _bmm_absorb`；`python/sglang/srt/layers/attention/triton_ops/rocm_mla_decode_rope.py` modified +35/-14 (49 lines); hunks: -20,6 +20,7; -115,7 +116,7 @@ def _fwd_grouped_kernel_stage1_rope(; symbols: _fwd_grouped_kernel_stage1_rope, decode_attention_fwd_grouped_rope，涉及 `_fwd_grouped_kernel_stage1_rope, decode_attention_fwd_grouped_rope`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+103/-33，可读 patch 224 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py` modified +68/-19 (87 lines); hunks: -25,6 +25,53; -42,9 +89,6 @@ def forward_absorb_fused_mla_rope_prepare(; symbols: _get_cos_sin_cache, _ensure_cuda_2d, _bmm_absorb, DeepseekMLARocmForwardMixin，涉及 `_get_cos_sin_cache, _ensure_cuda_2d, _bmm_absorb`；`python/sglang/srt/layers/attention/triton_ops/rocm_mla_decode_rope.py` modified +35/-14 (49 lines); hunks: -20,6 +20,7; -115,7 +116,7 @@ def _fwd_grouped_kernel_stage1_rope(; symbols: _fwd_grouped_kernel_stage1_rope, decode_attention_fwd_grouped_rope，涉及 `_fwd_grouped_kernel_stage1_rope, decode_attention_fwd_grouped_rope`。
 - 代码 diff 细节:
   - `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py` modified +68/-19 (87 lines); hunks: -25,6 +25,53; -42,9 +89,6 @@ def forward_absorb_fused_mla_rope_prepare(; symbols: _get_cos_sin_cache, _ensure_cuda_2d, _bmm_absorb, DeepseekMLARocmForwardMixin
   - `python/sglang/srt/layers/attention/triton_ops/rocm_mla_decode_rope.py` modified +35/-14 (49 lines); hunks: -20,6 +20,7; -115,7 +116,7 @@ def _fwd_grouped_kernel_stage1_rope(; symbols: _fwd_grouped_kernel_stage1_rope, decode_attention_fwd_grouped_rope
@@ -11529,18 +11526,18 @@ diff -- python/sglang/srt/layers/attention/triton_ops/rocm_mla_decode_rope.py
 -            # debug assert
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py` modified +68/-19; `python/sglang/srt/layers/attention/triton_ops/rocm_mla_decode_rope.py` modified +35/-14
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/attention/triton_ops/rocm_mla_decode_rope.py`, `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py`, `python/sglang/srt/layers/attention/triton_ops/rocm_mla_decode_rope.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #21529 - Add MXFP4 (including Quark W4A4) quantization support for DeepSeek-architecture on ROCm
 
 - 链接: https://github.com/sgl-project/sglang/pull/21529
 - 状态/时间: closed / 2026-08-26
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 10 个文件，+308/-126，可读 patch 644 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「Add MXFP4 (including Quark W4A4) quantization support for DeepSeek-architecture on ROCm」；模型线: DeepSeek V3/R1；类别: 性能/后端优化；主要 diff: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `python/sglang/srt/layers/moe/fused_moe_triton/layer.py`, `python/sglang/srt/models/deepseek_v2.py`；技术摘要: 覆盖「Add MXFP4 (including Quark W4A4) quantization support for DeepSeek-architecture on ROCm」；主要实现面是 `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `python/sglang/srt/layers/moe/fused_moe_triton/layer.py`, `python/sglang/srt/models/deepseek_v2.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +85/-44 (129 lines); hunks: -33,8 +33,7; -52,7 +51,7 @@ def __init__(self, weight_config: dict[str, Any], input_config...; symbols: __init__, create_weights, process_weights_after_loading, create_moe_runner，涉及 `__init__, create_weights, process_weights_after_loading`；`python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +28/-14 (42 lines); hunks: -297,6 +297,21 @@ def __init__(; -444,8 +459,11 @@ def _load_w13(; symbols: __init__, _load_w13, _load_w2, weight_loader，涉及 `__init__, _load_w13, _load_w2`；`python/sglang/srt/models/deepseek_v2.py` modified +20/-2 (22 lines); hunks: -2057,8 +2057,10 @@ def forward(; -2160,6 +2162,22 @@ def determine_num_fused_shared_experts(; symbols: forward, DeepseekV2ForCausalLM, __init__, determine_num_fused_shared_experts，涉及 `forward, DeepseekV2ForCausalLM, __init__`；`python/sglang/srt/layers/quantization/mxfp4.py` modified +7/-1 (8 lines); hunks: -298,7 +298,7 @@ def get_quant_method(; -332,6 +332,12 @@ def create_weights(; symbols: get_quant_method, get_scaled_act_names, create_weights，涉及 `get_quant_method, get_scaled_act_names, create_weights`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 10 个文件，+308/-126，可读 patch 644 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +85/-44 (129 lines); hunks: -33,8 +33,7; -52,7 +51,7 @@ def __init__(self, weight_config: dict[str, Any], input_config...; symbols: __init__, create_weights, process_weights_after_loading, create_moe_runner，涉及 `__init__, create_weights, process_weights_after_loading`；`python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +28/-14 (42 lines); hunks: -297,6 +297,21 @@ def __init__(; -444,8 +459,11 @@ def _load_w13(; symbols: __init__, _load_w13, _load_w2, weight_loader，涉及 `__init__, _load_w13, _load_w2`；`python/sglang/srt/models/deepseek_v2.py` modified +20/-2 (22 lines); hunks: -2057,8 +2057,10 @@ def forward(; -2160,6 +2162,22 @@ def determine_num_fused_shared_experts(; symbols: forward, DeepseekV2ForCausalLM, __init__, determine_num_fused_shared_experts，涉及 `forward, DeepseekV2ForCausalLM, __init__`；`python/sglang/srt/layers/quantization/mxfp4.py` modified +7/-1 (8 lines); hunks: -298,7 +298,7 @@ def get_quant_method(; -332,6 +332,12 @@ def create_weights(; symbols: get_quant_method, get_scaled_act_names, create_weights，涉及 `get_quant_method, get_scaled_act_names, create_weights`。
 - 代码 diff 细节:
   - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +85/-44 (129 lines); hunks: -33,8 +33,7; -52,7 +51,7 @@ def __init__(self, weight_config: dict[str, Any], input_config...; symbols: __init__, create_weights, process_weights_after_loading, create_moe_runner
   - `python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +28/-14 (42 lines); hunks: -297,6 +297,21 @@ def __init__(; -444,8 +459,11 @@ def _load_w13(; symbols: __init__, _load_w13, _load_w2, weight_loader
@@ -11570,9 +11567,9 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 @@ -2057,8 +2057,10 @@ def forward(
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +85/-44; `python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +28/-14; `python/sglang/srt/models/deepseek_v2.py` modified +20/-2; `python/sglang/srt/layers/quantization/mxfp4.py` modified +7/-1; `python/sglang/srt/layers/quantization/quark/quark.py` modified +6/-2; `python/sglang/srt/layers/quantization/quark/utils.py` modified +3/-1
-- 验证与风险: diff 自带测试面 `test/registered/amd/test_glm5_mxfp4.py`, `test/registered/amd/test_kimi_k25_mxfp4.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `python/sglang/srt/layers/moe/fused_moe_triton/layer.py`, `python/sglang/srt/models/deepseek_v2.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #34693 - [Kernel] Replace dsv3_router_gemm with the unified tiny GEMM
 
@@ -11662,9 +11659,9 @@ diff -- python/sglang/srt/models/deepseek_common/attention_forward_methods/forwa
 - 链接: https://github.com/sgl-project/sglang/pull/7005
 - 状态/时间: closed / 2026-09-22
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 11 个文件，+601/-19，可读 patch 856 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「FlowMLA: zero-overhead DP MLA throughput boost via memory optimization」；模型线: DeepSeek V3/R1；类别: 性能/后端优化；主要 diff: `python/sglang/srt/layers/linear.py`, `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/model_executor/cuda_graph_runner.py`；技术摘要: 覆盖「FlowMLA: zero-overhead DP MLA throughput boost via memory optimization」；主要实现面是 `python/sglang/srt/layers/linear.py`, `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/model_executor/cuda_graph_runner.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/layers/linear.py` modified +107/-8 (115 lines); hunks: -7,6 +7,7; -17,6 +18,8; symbols: adjust_marlin_shard, create_weights, __init__，涉及 `adjust_marlin_shard, create_weights, __init__`；`python/sglang/srt/models/deepseek_v2.py` modified +97/-6 (103 lines); hunks: -23,6 +23,7; -124,6 +125,25; symbols: PrefetchStreamManager, initialize_stream, get_stream, AttnForwardMethod，涉及 `PrefetchStreamManager, initialize_stream, get_stream`；`python/sglang/srt/model_executor/cuda_graph_runner.py` modified +19/-2 (21 lines); hunks: -287,6 +287,15 @@ def __init__(self, model_runner: ModelRunner):; -556,8 +565,16 @@ def run_once():; symbols: __init__, run_once，涉及 `__init__, run_once`；`python/sglang/srt/layers/quantization/fp8.py` modified +9/-2 (11 lines); hunks: -219,6 +219,7 @@ def create_weights(; -263,8 +264,14 @@ def create_weights(; symbols: create_weights，涉及 `create_weights`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 11 个文件，+601/-19，可读 patch 856 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/linear.py` modified +107/-8 (115 lines); hunks: -7,6 +7,7; -17,6 +18,8; symbols: adjust_marlin_shard, create_weights, __init__，涉及 `adjust_marlin_shard, create_weights, __init__`；`python/sglang/srt/models/deepseek_v2.py` modified +97/-6 (103 lines); hunks: -23,6 +23,7; -124,6 +125,25; symbols: PrefetchStreamManager, initialize_stream, get_stream, AttnForwardMethod，涉及 `PrefetchStreamManager, initialize_stream, get_stream`；`python/sglang/srt/model_executor/cuda_graph_runner.py` modified +19/-2 (21 lines); hunks: -287,6 +287,15 @@ def __init__(self, model_runner: ModelRunner):; -556,8 +565,16 @@ def run_once():; symbols: __init__, run_once，涉及 `__init__, run_once`；`python/sglang/srt/layers/quantization/fp8.py` modified +9/-2 (11 lines); hunks: -219,6 +219,7 @@ def create_weights(; -263,8 +264,14 @@ def create_weights(; symbols: create_weights，涉及 `create_weights`。
 - 代码 diff 细节:
   - `python/sglang/srt/layers/linear.py` modified +107/-8 (115 lines); hunks: -7,6 +7,7; -17,6 +18,8; symbols: adjust_marlin_shard, create_weights, __init__
   - `python/sglang/srt/models/deepseek_v2.py` modified +97/-6 (103 lines); hunks: -23,6 +23,7; -124,6 +125,25; symbols: PrefetchStreamManager, initialize_stream, get_stream, AttnForwardMethod
@@ -11694,11 +11691,66 @@ diff -- python/sglang/srt/model_executor/cuda_graph_runner.py
 @@ -287,6 +287,15 @@ def __init__(self, model_runner: ModelRunner):
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/layers/linear.py` modified +107/-8; `python/sglang/srt/models/deepseek_v2.py` modified +97/-6; `python/sglang/srt/model_executor/cuda_graph_runner.py` modified +19/-2; `python/sglang/srt/layers/quantization/fp8.py` modified +9/-2
   - other: `vtensor/vtensor.cpp` added +196/-0; `vtensor/vtensor.h` added +101/-0; `vtensor/setup.py` added +28/-0
   - tests: `vtensor/test/test_vtensor.py` added +25/-0
-- 验证与风险: diff 自带测试面 `vtensor/test/test_vtensor.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 验证与风险: 选中的变更文件包含测试 `vtensor/test/test_vtensor.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #49384 - [CI] [AMD] deepseek-r1: Align the MI35x MXFP4 TP4 MTP GSM8K gate with the non-MTP test
+
+- 链接: https://github.com/sgl-project/sglang/pull/49384
+- 状态/时间: merged / 2026-11-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_tp4_mtp_mi35x.py`；关联提交 `ddb012983188`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+3/-1，可读 patch 11 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_tp4_mtp_mi35x.py` modified +3/-1 (4 lines); hunks: -35,7 +35,9; symbols: get_one_example，涉及 `get_one_example`。
+- 代码 diff 细节:
+  - `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_tp4_mtp_mi35x.py` modified +3/-1 (4 lines); hunks: -35,7 +35,9; symbols: get_one_example
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_tp4_mtp_mi35x.py
+@@ -35,7 +35,9 @@
+-GSM8K_MTP_ACCURACY_THRESHOLD = 0.944
++# Same gate as the non-MTP TP4 test: greedy EAGLE should not change accuracy,
++# and full GSM8K runs here have ranged 0.940-0.951 night to night.
++GSM8K_MTP_ACCURACY_THRESHOLD = 0.93
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_tp4_mtp_mi35x.py` modified +3/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_tp4_mtp_mi35x.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #43544 - [Fix] function_call: Match the first buffered call in DeepSeek V3/V3.1 streaming
+
+- 链接: https://github.com/sgl-project/sglang/pull/43544
+- 状态/时间: merged / 2026-11-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/function_call/deepseekv31_detector.py`, `python/sglang/srt/function_call/deepseekv3_detector.py`；关联提交 `bdbfd879da4f`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+45/-2，可读 patch 77 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/deepseekv31_detector.py` modified +2/-1 (3 lines); hunks: -113,8 +113,9 @@ def parse_streaming_increment(; symbols: parse_streaming_increment，涉及 `parse_streaming_increment`；`python/sglang/srt/function_call/deepseekv3_detector.py` modified +2/-1 (3 lines); hunks: -111,8 +111,9 @@ def parse_streaming_increment(; symbols: parse_streaming_increment，涉及 `parse_streaming_increment`。
+- 代码 diff 细节:
+  - `python/sglang/srt/function_call/deepseekv31_detector.py` modified +2/-1 (3 lines); hunks: -113,8 +113,9 @@ def parse_streaming_increment(; symbols: parse_streaming_increment
+  - `python/sglang/srt/function_call/deepseekv3_detector.py` modified +2/-1 (3 lines); hunks: -111,8 +111,9 @@ def parse_streaming_increment(; symbols: parse_streaming_increment
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/function_call/deepseekv31_detector.py
+@@ -113,8 +113,9 @@ def parse_streaming_increment(
++            # Non-greedy, so a buffer holding several calls matches the first one.
+-                pattern=r"<｜tool▁call▁begin｜>(.*)<｜tool▁sep｜>(.*?)(<｜tool▁call▁end｜>|$)",
++                pattern=r"<｜tool▁call▁begin｜>(.*?)<｜tool▁sep｜>(.*?)(<｜tool▁call▁end｜>|$)",
+diff -- python/sglang/srt/function_call/deepseekv3_detector.py
+@@ -111,8 +111,9 @@ def parse_streaming_increment(
++            # Non-greedy, so a buffer holding several calls matches the first one.
+-                pattern=r"<｜tool▁call▁begin｜>(.*)<｜tool▁sep｜>(.*)\n'''json\n(.*)\n'''.*",
++                pattern=r"<｜tool▁call▁begin｜>(.*?)<｜tool▁sep｜>(.*?)\n'''json\n(.*?)\n'''.*",
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/function_call/deepseekv31_detector.py` modified +2/-1; `python/sglang/srt/function_call/deepseekv3_detector.py` modified +2/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/deepseekv31_detector.py`, `python/sglang/srt/function_call/deepseekv3_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

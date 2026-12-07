@@ -4,28 +4,30 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `examples/pooling/embed/embed_jina_embeddings_v3_offline.py` | no direct PR-number commit |
+| `examples/pooling/embed/embed_jina_embeddings_v3_offline.py` | no retained PR matched this path |
 | `examples/pooling/score/template/qwen3_vl_reranker.jinja` | [#31890](https://github.com/vllm-project/vllm/pull/31890), [#42412](https://github.com/vllm-project/vllm/pull/42412) |
-| `examples/pooling/score/vision_reranker_offline.py` | no direct PR-number commit |
-| `examples/pooling/token_embed/jina_embeddings_v4_offline.py` | no direct PR-number commit |
+| `examples/pooling/score/vision_reranker_offline.py` | no retained PR matched this path |
+| `examples/pooling/token_embed/jina_embeddings_v4_offline.py` | no retained PR matched this path |
 | `examples/pooling/token_embed/jina_reranker_v3_offline.py` | [#38800](https://github.com/vllm-project/vllm/pull/38800) |
 | `examples/pooling/token_embed/jina_reranker_v3_online.py` | [#47590](https://github.com/vllm-project/vllm/pull/47590) |
-| `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py` | [#49963](https://github.com/vllm-project/vllm/pull/49963), [#56415](https://github.com/vllm-project/vllm/pull/56415) |
-| `tests/models/language/pooling/test_jina_embeddings_v5.py` | [#50352](https://github.com/vllm-project/vllm/pull/50352), [#50688](https://github.com/vllm-project/vllm/pull/50688) |
-| `tests/models/language/pooling/test_jina_reranker_v3.py` | [#38800](https://github.com/vllm-project/vllm/pull/38800), [#47590](https://github.com/vllm-project/vllm/pull/47590) |
-| `tests/models/language/pooling_mteb_test/test_bge_reranker_v2_gemma.py` | no direct PR-number commit |
-| `tests/models/language/pooling_mteb_test/test_jina.py` | [#26687](https://github.com/vllm-project/vllm/pull/26687), [#39575](https://github.com/vllm-project/vllm/pull/39575), [#50688](https://github.com/vllm-project/vllm/pull/50688), [#50917](https://github.com/vllm-project/vllm/pull/50917) |
+| `recipes/models/jinaai/jina-embeddings-v5-text-small.yaml` | [#70800](https://github.com/vllm-project/vllm/pull/70800) |
+| `recipes/models/jinaai/jina-reranker-m0.yaml` | no retained PR matched this path |
+| `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py` | [#49963](https://github.com/vllm-project/vllm/pull/49963), [#55200](https://github.com/vllm-project/vllm/pull/55200), [#56415](https://github.com/vllm-project/vllm/pull/56415), [#69967](https://github.com/vllm-project/vllm/pull/69967) |
+| `tests/models/language/pooling/test_jina_reranker_v3.py` | [#38800](https://github.com/vllm-project/vllm/pull/38800), [#47590](https://github.com/vllm-project/vllm/pull/47590), [#55200](https://github.com/vllm-project/vllm/pull/55200) |
+| `tests/models/language/pooling_mteb_test/test_bge_reranker_v2_gemma.py` | no retained PR matched this path |
+| `tests/models/language/pooling_mteb_test/test_jina.py` | [#26687](https://github.com/vllm-project/vllm/pull/26687), [#39575](https://github.com/vllm-project/vllm/pull/39575), [#50688](https://github.com/vllm-project/vllm/pull/50688), [#50917](https://github.com/vllm-project/vllm/pull/50917), [#70800](https://github.com/vllm-project/vllm/pull/70800) |
 | `tests/models/multimodal/pooling/test_jinavl_reranker.py` | [#20260](https://github.com/vllm-project/vllm/pull/20260), [#20907](https://github.com/vllm-project/vllm/pull/20907), [#31445](https://github.com/vllm-project/vllm/pull/31445), [#57347](https://github.com/vllm-project/vllm/pull/57347) |
-| `vllm/model_executor/models/jina.py` | [#38800](https://github.com/vllm-project/vllm/pull/38800), [#39575](https://github.com/vllm-project/vllm/pull/39575), [#50688](https://github.com/vllm-project/vllm/pull/50688), [#52037](https://github.com/vllm-project/vllm/pull/52037) |
+| `vllm/model_executor/models/jina.py` | [#38800](https://github.com/vllm-project/vllm/pull/38800), [#39575](https://github.com/vllm-project/vllm/pull/39575), [#50688](https://github.com/vllm-project/vllm/pull/50688), [#52037](https://github.com/vllm-project/vllm/pull/52037), [#70800](https://github.com/vllm-project/vllm/pull/70800) |
 | `vllm/model_executor/models/jina_vl.py` | [#20260](https://github.com/vllm-project/vllm/pull/20260), [#53553](https://github.com/vllm-project/vllm/pull/53553) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 17
-- Extra PRs preserved from existing docs: 35
-- Total PRs in this document: 52
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 19
+- Extra PRs preserved from existing docs: 36
+- Total PRs in this document: 55
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -83,6 +85,9 @@
 | 2026-08-25 | [#53553](https://github.com/vllm-project/vllm/pull/53553) | merged | [Bugfix][MM] Fix JinaVL processing cache order | `vllm/model_executor/models/jina_vl.py` |
 | 2026-09-11 | [#56415](https://github.com/vllm-project/vllm/pull/56415) | merged | [Bugfix][Pooling] Restore token limits for offline Jina scoring | `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py`, `vllm/entrypoints/pooling/scoring/io_processor.py` |
 | 2026-09-24 | [#57347](https://github.com/vllm-project/vllm/pull/57347) | merged | [Bugfix][Pooling] Fix JinaVL label configuration and restore multimodal tests | `tests/models/multimodal/pooling/test_jinavl_reranker.py`, `vllm/model_executor/models/config.py` |
+| 2026-10-28 | [#55200](https://github.com/vllm-project/vllm/pull/55200) | merged | [Bugfix][Pooling] Reject prompt-wide truncation for Jina ranking | `tests/models/language/pooling/test_jina_reranker_v3.py`, `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py`, `vllm/entrypoints/pooling/scoring/io_processor.py` |
+| 2026-11-26 | [#69967](https://github.com/vllm-project/vllm/pull/69967) | merged | [Security] Bound Jina ranking prompt preprocessing | `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py`, `vllm/entrypoints/pooling/scoring/io_processor.py` |
+| 2026-11-30 | [#70800](https://github.com/vllm-project/vllm/pull/70800) | merged | [Model] Remove `JinaEmbeddingsV5Model` and the `jina_task` override | `vllm/model_executor/models/jina.py`, `recipes/models/jinaai/jina-embeddings-v5-text-small.yaml`, `tests/models/language/pooling_mteb_test/test_jina.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2126,6 +2131,124 @@ diff -- vllm/model_executor/models/config.py
   - tests: `tests/models/multimodal/pooling/test_jinavl_reranker.py` modified +2/-7
   - runtime: `vllm/model_executor/models/config.py` modified +1/-0
 - Risk and verification: The diff ships test coverage in `tests/models/multimodal/pooling/test_jinavl_reranker.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #55200 - [Bugfix][Pooling] Reject prompt-wide truncation for Jina ranking
+
+- Link: https://github.com/vllm-project/vllm/pull/55200
+- Status/date: merged / 2026-10-28
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py`, `tests/models/language/pooling/test_jina_reranker_v3.py`; associated commits `e82e6d422fb0`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +193/-63, 349 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/language/pooling/test_jina_reranker_v3.py` modified +166/-0 (166 lines); hunks: -7,8 +7,10; -53,6 +55,8 @@ def test_offline(vllm_runner, monkeypatch):; symbols: test_offline, test_online, _test_offline_token_embed_illegal_inputs, _test_offline_truncation, touching `test_offline, test_online, _test_offline_token_embed_illegal_inputs`; `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py` modified +0/-54 (54 lines); hunks: -3,74 +3,20; symbols: test_online_forwards_truncate_prompt_tokens_to_proxy, _spy_base, offline_processor_and_context, touching `test_online_forwards_truncate_prompt_tokens_to_proxy, _spy_base, offline_processor_and_context`; `vllm/entrypoints/pooling/scoring/io_processor.py` modified +18/-9 (27 lines); hunks: -8,7 +8,7; -833,7 +833,17 @@ def default_tokenizer_encode():; symbols: default_tokenizer_encode, JinaRankingIOProcessorMixin, render, format_docs_prompts_func, touching `default_tokenizer_encode, JinaRankingIOProcessorMixin, render`.
+- Code diff details:
+  - `tests/models/language/pooling/test_jina_reranker_v3.py` modified +166/-0 (166 lines); hunks: -7,8 +7,10; -53,6 +55,8 @@ def test_offline(vllm_runner, monkeypatch):; symbols: test_offline, test_online, _test_offline_token_embed_illegal_inputs, _test_offline_truncation
+  - `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py` modified +0/-54 (54 lines); hunks: -3,74 +3,20; symbols: test_online_forwards_truncate_prompt_tokens_to_proxy, _spy_base, offline_processor_and_context
+  - `vllm/entrypoints/pooling/scoring/io_processor.py` modified +18/-9 (27 lines); hunks: -8,7 +8,7; -833,7 +833,17 @@ def default_tokenizer_encode():; symbols: default_tokenizer_encode, JinaRankingIOProcessorMixin, render, format_docs_prompts_func
+- Key code excerpts:
+
+```diff
+diff -- tests/models/language/pooling/test_jina_reranker_v3.py
+@@ -7,8 +7,10 @@
++from vllm import PoolingParams
++from vllm.exceptions import VLLMValidationError
+@@ -53,6 +55,8 @@ def test_offline(vllm_runner, monkeypatch):
++        _test_offline_truncation(llm)
++        _test_offline_nested_markers(llm)
+@@ -65,6 +69,8 @@ def test_online():
+diff -- tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py
+@@ -3,74 +3,20 @@
+-from unittest.mock import MagicMock
+-from vllm.entrypoints.pooling.base.io_processor import PoolingIOProcessor
+-from vllm.entrypoints.pooling.scoring.protocol import RerankRequest
+-def test_online_forwards_truncate_prompt_tokens_to_proxy(monkeypatch):
+-    """The proxy request handed to the base factory must carry
+-    truncate_prompt_tokens/truncation_side from the real request.
+diff -- vllm/entrypoints/pooling/scoring/io_processor.py
+@@ -8,7 +8,7 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/language/pooling/test_jina_reranker_v3.py` modified +166/-0; `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py` modified +0/-54
+  - runtime: `vllm/entrypoints/pooling/scoring/io_processor.py` modified +18/-9
+- Risk and verification: The selected diff files include tests in `tests/models/language/pooling/test_jina_reranker_v3.py`, `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #69967 - [Security] Bound Jina ranking prompt preprocessing
+
+- Link: https://github.com/vllm-project/vllm/pull/69967
+- Status/date: merged / 2026-11-26
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py`; associated commits `8901d8ce7ec4`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +48/-25, 117 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py` modified +15/-0 (15 lines); hunks: -17,6 +17,21; symbols: test_prompt_formatting_preserves_text_around_reserved_markers, offline_processor_and_context, touching `test_prompt_formatting_preserves_text_around_reserved_markers, offline_processor_and_context`; `vllm/entrypoints/pooling/scoring/io_processor.py` modified +33/-25 (58 lines); hunks: -887,6 +887,34 @@ def default_tokenizer_encode():; -902,29 +930,12 @@ def render(self, render_params: AnyRenderParam) -> Pooling...; symbols: default_tokenizer_encode, _strip_jina_markers, JinaRankingIOProcessorMixin, render, touching `default_tokenizer_encode, _strip_jina_markers, JinaRankingIOProcessorMixin`.
+- Code diff details:
+  - `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py` modified +15/-0 (15 lines); hunks: -17,6 +17,21; symbols: test_prompt_formatting_preserves_text_around_reserved_markers, offline_processor_and_context
+  - `vllm/entrypoints/pooling/scoring/io_processor.py` modified +33/-25 (58 lines); hunks: -887,6 +887,34 @@ def default_tokenizer_encode():; -902,29 +930,12 @@ def render(self, render_params: AnyRenderParam) -> Pooling...; symbols: default_tokenizer_encode, _strip_jina_markers, JinaRankingIOProcessorMixin, render
+- Key code excerpts:
+
+```diff
+diff -- tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py
+@@ -17,6 +17,21 @@
++def test_prompt_formatting_preserves_text_around_reserved_markers():
++    clean_prompt = JinaRankingIOProcessor.format_docs_prompts_func(
++        query="¿Qué cafés hay?",
++        docs=["Café São Paulo", "喫茶店"],
++        instruction="Prioriza locales céntricos.",
++    )
+diff -- vllm/entrypoints/pooling/scoring/io_processor.py
+@@ -887,6 +887,34 @@ def default_tokenizer_encode():
++_JINA_QUERY_MARKER = "<|rerank_token|>"
++_JINA_DOC_MARKER = "<|embed_token|>"
++_JINA_MARKER_BYTES = (_JINA_QUERY_MARKER.encode(), _JINA_DOC_MARKER.encode())
++def _strip_jina_markers(text: str) -> str:
++    if _JINA_QUERY_MARKER not in text and _JINA_DOC_MARKER not in text:
++        return text
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py` modified +15/-0
+  - runtime: `vllm/entrypoints/pooling/scoring/io_processor.py` modified +33/-25
+- Risk and verification: The selected diff files include tests in `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #70800 - [Model] Remove `JinaEmbeddingsV5Model` and the `jina_task` override
+
+- Link: https://github.com/vllm-project/vllm/pull/70800
+- Status/date: merged / 2026-11-30
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/jinaai/jina-embeddings-v5-text-small.yaml`, `tests/models/language/pooling_mteb_test/test_jina.py`, `vllm/model_executor/models/jina.py`; associated commits `e9132ed8bcfc`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +57/-355, 569 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/jina.py` modified +2/-225 (227 lines); hunks: -1,22 +1,15; -27,18 +20,8; symbols: JinaForRanking, forward, _load_adapter, _build_lora_pairs, touching `JinaForRanking, forward, _load_adapter`; `recipes/models/jinaai/jina-embeddings-v5-text-small.yaml` modified +16/-15 (31 lines); hunks: -4,7 +4,7 @@ meta:; -19,7 +19,6 @@ model:; `tests/models/language/pooling_mteb_test/test_jina.py` modified +10/-11 (21 lines); hunks: -33,20 +33,18; -74,11 +72,13; symbols: test_embed_models_mteb, hf_model_callback, test_embed_models_correctness, touching `test_embed_models_mteb, hf_model_callback, test_embed_models_correctness`.
+- Code diff details:
+  - `vllm/model_executor/models/jina.py` modified +2/-225 (227 lines); hunks: -1,22 +1,15; -27,18 +20,8; symbols: JinaForRanking, forward, _load_adapter, _build_lora_pairs
+  - `recipes/models/jinaai/jina-embeddings-v5-text-small.yaml` modified +16/-15 (31 lines); hunks: -4,7 +4,7 @@ meta:; -19,7 +19,6 @@ model:
+  - `tests/models/language/pooling_mteb_test/test_jina.py` modified +10/-11 (21 lines); hunks: -33,20 +33,18; -74,11 +72,13; symbols: test_embed_models_mteb, hf_model_callback, test_embed_models_correctness
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/jina.py
+@@ -1,22 +1,15 @@
+-import json
+-import logging
+-from collections import defaultdict
+-from safetensors.torch import load as safetensors_load
+-from vllm.model_executor.layers.logits_processor import LogitsProcessor
+-from vllm.model_executor.layers.vocab_parallel_embedding import ParallelLMHead
+diff -- recipes/models/jinaai/jina-embeddings-v5-text-small.yaml
+@@ -4,7 +4,7 @@ meta:
+-  date_updated: 2026-05-09
++  date_updated: 2026-11-30
+@@ -19,7 +19,6 @@ model:
+-    - "--trust-remote-code"
+@@ -75,8 +74,7 @@ guide: |
+-  vLLM support landed in [PR #39575](https://github.com/vllm-project/vllm/pull/39575)
+diff -- tests/models/language/pooling_mteb_test/test_jina.py
+@@ -33,20 +33,18 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/jina.py` modified +2/-225
+  - docs: `recipes/models/jinaai/jina-embeddings-v5-text-small.yaml` modified +16/-15
+  - tests: `tests/models/language/pooling_mteb_test/test_jina.py` modified +10/-11
+- Risk and verification: The selected diff files include tests in `tests/models/language/pooling_mteb_test/test_jina.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

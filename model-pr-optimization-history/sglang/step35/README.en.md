@@ -7,15 +7,17 @@
 | `python/sglang/srt/configs/step3p5.py` | [#18084](https://github.com/sgl-project/sglang/pull/18084) |
 | `python/sglang/srt/models/step3p5.py` | [#18084](https://github.com/sgl-project/sglang/pull/18084), [#22076](https://github.com/sgl-project/sglang/pull/22076), [#22773](https://github.com/sgl-project/sglang/pull/22773), [#41082](https://github.com/sgl-project/sglang/pull/41082), [#41198](https://github.com/sgl-project/sglang/pull/41198), [#41437](https://github.com/sgl-project/sglang/pull/41437), [#41754](https://github.com/sgl-project/sglang/pull/41754), [#42302](https://github.com/sgl-project/sglang/pull/42302) |
 | `python/sglang/srt/models/step3p5_mtp.py` | [#18084](https://github.com/sgl-project/sglang/pull/18084) |
-| `test/registered/e2e/models/test_step3p5_flash_chain_mtp.py` | no direct PR-number commit |
+| `rust/sglang-processor/src/render/models/step3p5.rs` | [#49392](https://github.com/sgl-project/sglang/pull/49392) |
+| `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json` | [#49392](https://github.com/sgl-project/sglang/pull/49392) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 8
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git-traced PRs: 9
 - Extra PRs preserved from existing docs: 12
-- Total PRs in this document: 20
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 21
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -41,6 +43,7 @@
 | 2026-09-27 | [#41437](https://github.com/sgl-project/sglang/pull/41437) | merged | [Refactor] Step-3.5: complete the dense MLP's sum through ffn_exit | `python/sglang/srt/models/step3p5.py` |
 | 2026-09-30 | [#41754](https://github.com/sgl-project/sglang/pull/41754) | merged | [Fix] Step-3.5: build the shared expert without TP under all-to-all MoE backends | `python/sglang/srt/models/step3p5.py` |
 | 2026-10-03 | [#42302](https://github.com/sgl-project/sglang/pull/42302) | merged | [Fix] Step-3.5 DeepEP routed scaling and Sarvam shared expert under dense TP1 | `python/sglang/srt/models/step3p5.py` |
+| 2026-11-10 | [#49392](https://github.com/sgl-project/sglang/pull/49392) | merged | [Feat] sgl-router: Render StepFun (Step-3.5-Flash, Step-3.7-Flash, Step-5-Preview) through sglang-processor | `rust/sglang-processor/src/render/models/step3p5.rs`, `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json` |
 
 ## Per-PR Diff Audit Cards
 
@@ -721,6 +724,28 @@ diff -- python/sglang/srt/models/step3p5.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/step3p5.py` modified +10/-2
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/sarvam_moe.py`, `python/sglang/srt/models/step3p5.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #49392 - [Feat] sgl-router: Render StepFun (Step-3.5-Flash, Step-3.7-Flash, Step-5-Preview) through sglang-processor
+
+- Link: https://github.com/sgl-project/sglang/pull/49392
+- Status/date: merged / 2026-11-10
+- Trace source: `git log --name-only -- <model-files>` found it through `rust/sglang-processor/src/render/models/step3p5.rs`, `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json`; associated commits `4da93c2318c1`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 25 files, +1706/-180, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `rust/sglang-processor/src/render/models/step3p5.rs` added +459/-0 (459 lines); `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json` added +268/-0 (268 lines).
+- Code diff details:
+  - `rust/sglang-processor/src/render/models/step3p5.rs` added +459/-0 (459 lines)
+  - `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json` added +268/-0 (268 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `rust/sglang-processor/src/render/models/step3p5.rs` added +459/-0
+  - tests: `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json` added +268/-0
+- Risk and verification: The selected diff files include tests in `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

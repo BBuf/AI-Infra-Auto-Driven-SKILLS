@@ -18,6 +18,27 @@ tables keep their original dates. The deleted SGLang `dsv4.1` branch at
 [`f238b3cae10d`](https://github.com/sgl-project/sglang/commit/f238b3cae10db1575a632855fc69b2d1fe003142)
 is historical evidence; current V4.1 code lives on main.
 
+## Model history through December 7
+
+The model dossiers trace first-parent history through the four main heads read
+on 2026-12-07 at 07:18 UTC. A dossier can have an earlier last PR. Merged,
+open and closed entries retain their individual dates. The December 6 serving
+interface inspection above has its own source revisions.
+
+| Framework and history | Frozen source and model boundary |
+|---|---|
+| [SGLang](../model-pr-optimization-history/sglang/README.md) | [`ea9480eae519` · MiniCPM-V resampler](https://github.com/sgl-project/sglang/blob/ea9480eae519053b52b1182932544ef16e4d2a56/python/sglang/srt/models/minicpmv.py). In 4.5, visual keys carry the 2-D positional term and values carry the unmodified features. Version-specific template selection separately controls the thinking suffix. [Reviewed change](../model-pr-optimization-history/sglang/minicpm/README.en.md) |
+| [vLLM](../model-pr-optimization-history/vllm/README.md) | [`486a9b171d0e` · Muse Spark DSpark context KV](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/models/muse_spark/nvidia/dspark.py). The drafter shares layer 0's RoPE table. Preserving that FP32 buffer and measuring the rotation precision of the selected provider are separate checks. [Reviewed change](../model-pr-optimization-history/vllm/muse-spark/README.en.md) |
+| [TensorRT-LLM](../model-pr-optimization-history/tensorrt_llm/README.md) | [`7a6a9d4fb713` · DeepSeek V4.1 constructor](https://github.com/NVIDIA/TensorRT-LLM/blob/7a6a9d4fb7137f52e61e8f981620b260a0f1281d/tensorrt_llm/_torch/models/modeling_deepseekv41.py). A lowered CSA2 layout with a candidate publisher and consuming index layers checks SM100-family support, sparse DeepGEMM and index geometry before serving. [Consumer requirements](https://github.com/NVIDIA/TensorRT-LLM/blob/7a6a9d4fb7137f52e61e8f981620b260a0f1281d/tensorrt_llm/_torch/attention/backends/sparse/csa2/indexer.py) |
+| [TokenSpeed](../model-pr-optimization-history/tokenspeed/README.md) | [`43493ad44cd7` · Muse Spark logits](https://github.com/lightseekorg/tokenspeed/blob/43493ad44cd7ae7246d04e2bff9548f9c23250df/python/tokenspeed/runtime/models/muse_spark.py). Attention DP can place the LM head on a different group from attention TP. Check which ranks own vocabulary shards and compare full-vocabulary logits for unequal row counts before sampling. [Reviewed change](../model-pr-optimization-history/tokenspeed/muse-spark/README.en.md) |
+
+Ling 2.5 and Ring 2.5 both declare `BailingMoeV2_5ForCausalLM`. Their histories
+include changes to the same `bailing_moe_linear.py` implementation. Model-specific
+recipes and evaluations still belong to the checkpoint exercised.
+[Ling config](https://huggingface.co/inclusionAI/Ling-2.5-1T/blob/9c9d569b9183743eadee7f5ff13c15526fd0c751/config.json) ·
+[Ring config](https://huggingface.co/inclusionAI/Ring-2.5-1T/blob/3461a277cce382c664f619569f5e7d4bcb23efd1/config.json) ·
+[vLLM registry](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/model_executor/models/registry.py)
+
 ## Profiler control and output
 
 | Framework | Current contract | Capture consequence |

@@ -5,21 +5,22 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `tests/models/multimodal/pooling/test_colqwen3.py` | [#34398](https://github.com/vllm-project/vllm/pull/34398), [#34574](https://github.com/vllm-project/vllm/pull/34574), [#55588](https://github.com/vllm-project/vllm/pull/55588), [#55878](https://github.com/vllm-project/vllm/pull/55878), [#55889](https://github.com/vllm-project/vllm/pull/55889) |
-| `tests/parser/engine/test_qwen3.py` | [#45413](https://github.com/vllm-project/vllm/pull/45413), [#46047](https://github.com/vllm-project/vllm/pull/46047), [#46351](https://github.com/vllm-project/vllm/pull/46351), [#48846](https://github.com/vllm-project/vllm/pull/48846) |
-| `vllm/model_executor/models/colqwen3.py` | [#34398](https://github.com/vllm-project/vllm/pull/34398), [#34574](https://github.com/vllm-project/vllm/pull/34574), [#51289](https://github.com/vllm-project/vllm/pull/51289) |
-| `vllm/model_executor/models/qwen3.py` | [#15289](https://github.com/vllm-project/vllm/pull/15289), [#17735](https://github.com/vllm-project/vllm/pull/17735), [#19260](https://github.com/vllm-project/vllm/pull/19260), [#21924](https://github.com/vllm-project/vllm/pull/21924), [#29816](https://github.com/vllm-project/vllm/pull/29816) |
+| `tests/parser/engine/test_qwen3.py` | [#45413](https://github.com/vllm-project/vllm/pull/45413), [#46047](https://github.com/vllm-project/vllm/pull/46047), [#46351](https://github.com/vllm-project/vllm/pull/46351), [#48846](https://github.com/vllm-project/vllm/pull/48846), [#59928](https://github.com/vllm-project/vllm/pull/59928), [#62027](https://github.com/vllm-project/vllm/pull/62027), [#64675](https://github.com/vllm-project/vllm/pull/64675) |
+| `vllm/model_executor/models/colqwen3.py` | [#34398](https://github.com/vllm-project/vllm/pull/34398), [#34574](https://github.com/vllm-project/vllm/pull/34574), [#51289](https://github.com/vllm-project/vllm/pull/51289), [#71390](https://github.com/vllm-project/vllm/pull/71390) |
+| `vllm/model_executor/models/qwen3.py` | [#15289](https://github.com/vllm-project/vllm/pull/15289), [#17735](https://github.com/vllm-project/vllm/pull/17735), [#19260](https://github.com/vllm-project/vllm/pull/19260), [#21924](https://github.com/vllm-project/vllm/pull/21924), [#29816](https://github.com/vllm-project/vllm/pull/29816), [#59853](https://github.com/vllm-project/vllm/pull/59853) |
 | `vllm/model_executor/models/qwen3_dflash.py` | [#52560](https://github.com/vllm-project/vllm/pull/52560) |
 | `vllm/model_executor/models/qwen3_moe.py` | [#15289](https://github.com/vllm-project/vllm/pull/15289), [#16203](https://github.com/vllm-project/vllm/pull/16203), [#17735](https://github.com/vllm-project/vllm/pull/17735), [#18118](https://github.com/vllm-project/vllm/pull/18118), [#19598](https://github.com/vllm-project/vllm/pull/19598), [#19860](https://github.com/vllm-project/vllm/pull/19860), [#20101](https://github.com/vllm-project/vllm/pull/20101), [#20815](https://github.com/vllm-project/vllm/pull/20815), [#21924](https://github.com/vllm-project/vllm/pull/21924), [#22017](https://github.com/vllm-project/vllm/pull/22017), [#22785](https://github.com/vllm-project/vllm/pull/22785), [#23169](https://github.com/vllm-project/vllm/pull/23169), ... (24 total) |
-| `vllm/parser/qwen3.py` | [#45413](https://github.com/vllm-project/vllm/pull/45413), [#45763](https://github.com/vllm-project/vllm/pull/45763), [#46047](https://github.com/vllm-project/vllm/pull/46047), [#46314](https://github.com/vllm-project/vllm/pull/46314), [#46351](https://github.com/vllm-project/vllm/pull/46351), [#48846](https://github.com/vllm-project/vllm/pull/48846) |
+| `vllm/parser/qwen3.py` | [#45413](https://github.com/vllm-project/vllm/pull/45413), [#45763](https://github.com/vllm-project/vllm/pull/45763), [#46047](https://github.com/vllm-project/vllm/pull/46047), [#46314](https://github.com/vllm-project/vllm/pull/46314), [#46351](https://github.com/vllm-project/vllm/pull/46351), [#48846](https://github.com/vllm-project/vllm/pull/48846), [#59928](https://github.com/vllm-project/vllm/pull/59928), [#62027](https://github.com/vllm-project/vllm/pull/62027), [#64675](https://github.com/vllm-project/vllm/pull/64675) |
 | `vllm/transformers_utils/configs/colqwen3.py` | [#34398](https://github.com/vllm-project/vllm/pull/34398) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 38
-- Extra PRs preserved from existing docs: 4
-- Total PRs in this document: 42
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 42
+- Extra PRs preserved from existing docs: 5
+- Total PRs in this document: 47
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -67,6 +68,11 @@
 | 2026-09-08 | [#55878](https://github.com/vllm-project/vllm/pull/55878) | merged | [CI] Increase ColQwen3 pooling test memory budget on H200 MIG | `tests/models/multimodal/pooling/test_colqwen3.py` |
 | 2026-09-08 | [#55889](https://github.com/vllm-project/vllm/pull/55889) | merged | [CI] Reuse ColQwen3 models across pooling tests | `tests/models/multimodal/pooling/test_colqwen3.py` |
 | 2026-09-29 | [#51289](https://github.com/vllm-project/vllm/pull/51289) | merged | [Model] Extend device-side mm normalization to Qwen3VL/Qwen3.5/Qwen4Next | `vllm/model_executor/models/colqwen3.py` |
+| 2026-10-10 | [#59853](https://github.com/vllm-project/vllm/pull/59853) | merged | [Model] Drop the 4x M-RoPE cache headroom for Qwen3-VL, Qwen3.5 and Qwen3.8 | `vllm/model_executor/models/qwen3.py`, `vllm/model_executor/models/qwen3_moe.py` |
+| 2026-10-14 | [#59928](https://github.com/vllm-project/vllm/pull/59928) | merged | [Bugfix][Parser] Recover genuine tool calls after unclosed Qwen3 <function= opener in prose | `tests/parser/engine/test_qwen3.py`, `vllm/parser/qwen3.py` |
+| 2026-10-17 | [#62027](https://github.com/vllm-project/vllm/pull/62027) | merged | [Perf][Parser] Stream Qwen3 tool argument values incrementally (12 KB call: 2.1 s to 11 ms) | `tests/parser/engine/test_qwen3.py`, `vllm/parser/qwen3.py` |
+| 2026-10-31 | [#64675](https://github.com/vllm-project/vllm/pull/64675) | merged | [Bugfix][Parser] Parse closed Qwen3 tool parameters once while streaming | `tests/parser/engine/test_qwen3.py`, `vllm/parser/qwen3.py` |
+| 2026-12-07 | [#71390](https://github.com/vllm-project/vllm/pull/71390) | merged | [MM] Support mm_device_do_normalize for ColQwen3 | `vllm/model_executor/models/colqwen3.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1352,6 +1358,176 @@ diff -- vllm/model_executor/models/colqwen3.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/colqwen3.py` modified +2/-0
 - Risk and verification: The diff ships test coverage in `tests/models/multimodal/generation_ppl_test/ppl_utils.py`, `tests/models/multimodal/generation_ppl_test/test_qwen.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #59853 - [Model] Drop the 4x M-RoPE cache headroom for Qwen3-VL, Qwen3.5 and Qwen3.8
+
+- Link: https://github.com/vllm-project/vllm/pull/59853
+- Status/date: merged / 2026-10-10
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/qwen3.py`, `vllm/model_executor/models/qwen3_moe.py`; associated commits `a98247ab4db6`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 11 files, +56/-6, 275 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen3.py` modified +9/-1 (10 lines); hunks: -79,6 +79,7 @@ def __init__(; -124,6 +125,7 @@ def __init__(; symbols: __init__, forward, touching `__init__, forward`; `vllm/model_executor/models/qwen3_moe.py` modified +4/-0 (4 lines); hunks: -256,6 +256,7 @@ def __init__(; -303,6 +304,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `vllm/model_executor/models/qwen3.py` modified +9/-1 (10 lines); hunks: -79,6 +79,7 @@ def __init__(; -124,6 +125,7 @@ def __init__(; symbols: __init__, forward
+  - `vllm/model_executor/models/qwen3_moe.py` modified +4/-0 (4 lines); hunks: -256,6 +256,7 @@ def __init__(; -303,6 +304,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/qwen3.py
+@@ -79,6 +79,7 @@ def __init__(
++        mrope_positions_factor: int = 4,
+@@ -124,6 +125,7 @@ def __init__(
++            mrope_positions_factor=mrope_positions_factor,
+@@ -179,6 +181,7 @@ def __init__(
++        mrope_positions_factor: int = 4,
+@@ -211,6 +214,7 @@ def __init__(
+diff -- vllm/model_executor/models/qwen3_moe.py
+@@ -256,6 +256,7 @@ def __init__(
++        mrope_positions_factor: int = 4,
+@@ -303,6 +304,7 @@ def __init__(
++            mrope_positions_factor=mrope_positions_factor,
+@@ -351,6 +353,7 @@ def __init__(
++        mrope_positions_factor: int = 4,
+@@ -376,6 +379,7 @@ def __init__(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/qwen3.py` modified +9/-1; `vllm/model_executor/models/qwen3_moe.py` modified +4/-0
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/qwen3.py`, `vllm/model_executor/models/qwen3_moe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #59928 - [Bugfix][Parser] Recover genuine tool calls after unclosed Qwen3 <function= opener in prose
+
+- Link: https://github.com/vllm-project/vllm/pull/59928
+- Status/date: merged / 2026-10-14
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/parser/engine/test_qwen3.py`, `vllm/parser/qwen3.py`; associated commits `3f466c852cfd`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +137/-0, 162 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/parser/engine/test_qwen3.py` modified +110/-0 (110 lines); hunks: -274,6 +274,53 @@ def test_nested_json_array_parameter(self, parser, mock_req...; -635,6 +682,69 @@ def test_streaming_multiline_two_tool_calls(self, parser, m...; symbols: test_nested_json_array_parameter, test_regression_issue_58227, test_tool_call_tag_is_ok_inside_parameter, TestStreaming, touching `test_nested_json_array_parameter, test_regression_issue_58227, test_tool_call_tag_is_ok_inside_parameter`; `vllm/parser/qwen3.py` modified +27/-0 (27 lines); hunks: -169,10 +169,37 @@ def qwen3_config(; symbols: qwen3_config, touching `qwen3_config`.
+- Code diff details:
+  - `tests/parser/engine/test_qwen3.py` modified +110/-0 (110 lines); hunks: -274,6 +274,53 @@ def test_nested_json_array_parameter(self, parser, mock_req...; -635,6 +682,69 @@ def test_streaming_multiline_two_tool_calls(self, parser, m...; symbols: test_nested_json_array_parameter, test_regression_issue_58227, test_tool_call_tag_is_ok_inside_parameter, TestStreaming
+  - `vllm/parser/qwen3.py` modified +27/-0 (27 lines); hunks: -169,10 +169,37 @@ def qwen3_config(; symbols: qwen3_config
+- Key code excerpts:
+
+```diff
+diff -- tests/parser/engine/test_qwen3.py
+@@ -274,6 +274,53 @@ def test_nested_json_array_parameter(self, parser, mock_request):
++    @pytest.mark.parametrize(
++        "unclosed_func",
++        ["<function=function_name", "<function=function_name>"],
++    )
++    def test_regression_issue_58227(self, parser, mock_request, unclosed_func):
++        """Regression issue 58227
+diff -- vllm/parser/qwen3.py
+@@ -169,10 +169,37 @@ def qwen3_config(
++            # regression issue 58227
++            # <function=...</tool_call>
++            # function name is not closed, go to content
++            (ParserState.TOOL_NAME, "TOOL_END"): Transition(
++                ParserState.CONTENT,
++                (EventType.TOOL_CALL_END,),
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/parser/engine/test_qwen3.py` modified +110/-0
+  - runtime: `vllm/parser/qwen3.py` modified +27/-0
+- Risk and verification: The selected diff files include tests in `tests/parser/engine/test_qwen3.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #62027 - [Perf][Parser] Stream Qwen3 tool argument values incrementally (12 KB call: 2.1 s to 11 ms)
+
+- Link: https://github.com/vllm-project/vllm/pull/62027
+- Status/date: merged / 2026-10-17
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/parser/engine/test_qwen3.py`, `vllm/parser/qwen3.py`; associated commits `5c1c90350192`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +196/-0, 252 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/parser/engine/test_qwen3.py` modified +131/-0 (131 lines); hunks: -6,6 +6,7; -808,6 +809,136 @@ def test_partial_value_with_angle_bracket_and_complete_par...; symbols: test_partial_value_with_angle_bracket_and_complete_param, TestArgValueExtender, write_tool, test_long_call_streams_non_streaming_arguments, touching `test_partial_value_with_angle_bracket_and_complete_param, TestArgValueExtender, write_tool`; `vllm/parser/qwen3.py` modified +60/-0 (60 lines); hunks: -25,6 +25,7; -86,6 +87,64 @@ def _qwen3_arg_converter(raw_args: str, partial: bool) -> str:; symbols: _qwen3_arg_converter, _param_value_end_window, _param_value_extender, extend, touching `_qwen3_arg_converter, _param_value_end_window, _param_value_extender`.
+- Code diff details:
+  - `tests/parser/engine/test_qwen3.py` modified +131/-0 (131 lines); hunks: -6,6 +6,7; -808,6 +809,136 @@ def test_partial_value_with_angle_bracket_and_complete_par...; symbols: test_partial_value_with_angle_bracket_and_complete_param, TestArgValueExtender, write_tool, test_long_call_streams_non_streaming_arguments
+  - `vllm/parser/qwen3.py` modified +60/-0 (60 lines); hunks: -25,6 +25,7; -86,6 +87,64 @@ def _qwen3_arg_converter(raw_args: str, partial: bool) -> str:; symbols: _qwen3_arg_converter, _param_value_end_window, _param_value_extender, extend
+- Key code excerpts:
+
+```diff
+diff -- tests/parser/engine/test_qwen3.py
+@@ -6,6 +6,7 @@
++import dataclasses
+@@ -808,6 +809,136 @@ def test_partial_value_with_angle_bracket_and_complete_param(self):
++WRITE_CALL_HEAD = (
++    "<tool_call>\n<function=write_file>\n"
++    "<parameter=path>\n/repo/app.py\n</parameter>\n"
++    "<parameter=mode>\n644\n</parameter>\n"
+diff -- vllm/parser/qwen3.py
+@@ -25,6 +25,7 @@
++    ArgValueExtender,
+@@ -86,6 +87,64 @@ def _qwen3_arg_converter(raw_args: str, partial: bool) -> str:
++# What ends an open value in ``_PARAM_RE``: a closing tag or the next opener.
++_PARAM_VALUE_END_RE = re.compile(r"<\s*/\s*parameter\s*>|<\s*parameter\s*=")
++def _param_value_end_window(text: str) -> str:
++    """Return the suffix of *text* that may still grow into a value end."""
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/parser/engine/test_qwen3.py` modified +131/-0
+  - runtime: `vllm/parser/qwen3.py` modified +60/-0
+- Risk and verification: The selected diff files include tests in `tests/parser/engine/test_qwen3.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #64675 - [Bugfix][Parser] Parse closed Qwen3 tool parameters once while streaming
+
+- Link: https://github.com/vllm-project/vllm/pull/64675
+- Status/date: merged / 2026-10-31
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/parser/engine/test_qwen3.py`, `vllm/parser/qwen3.py`; associated commits `c7a683bde590`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +160/-18, 241 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/parser/engine/test_qwen3.py` modified +94/-0 (94 lines); hunks: -819,6 +819,14 @@ def test_partial_value_with_angle_bracket_and_complete_para...; -908,6 +916,92 @@ def counting_converter(raw_args: str, partial: bool) -> str:; symbols: test_partial_value_with_angle_bracket_and_complete_param, TestArgValueExtender, counting_converter, test_repeated_closed_params_stream_non_streaming_arguments, touching `test_partial_value_with_angle_bracket_and_complete_param, TestArgValueExtender, counting_converter`; `vllm/parser/qwen3.py` modified +66/-18 (84 lines); hunks: -56,6 +56,7; -67,22 +68,60 @@ def _trim_wrapping_newlines(value: str) -> str:; symbols: _trim_wrapping_newlines, _qwen3_arg_converter, _ClosedParams, __init__, touching `_trim_wrapping_newlines, _qwen3_arg_converter, _ClosedParams`.
+- Code diff details:
+  - `tests/parser/engine/test_qwen3.py` modified +94/-0 (94 lines); hunks: -819,6 +819,14 @@ def test_partial_value_with_angle_bracket_and_complete_para...; -908,6 +916,92 @@ def counting_converter(raw_args: str, partial: bool) -> str:; symbols: test_partial_value_with_angle_bracket_and_complete_param, TestArgValueExtender, counting_converter, test_repeated_closed_params_stream_non_streaming_arguments
+  - `vllm/parser/qwen3.py` modified +66/-18 (84 lines); hunks: -56,6 +56,7; -67,22 +68,60 @@ def _trim_wrapping_newlines(value: str) -> str:; symbols: _trim_wrapping_newlines, _qwen3_arg_converter, _ClosedParams, __init__
+- Key code excerpts:
+
+```diff
+diff -- tests/parser/engine/test_qwen3.py
+@@ -819,6 +819,14 @@ def test_partial_value_with_angle_bracket_and_complete_param(self):
++# A model stuck in a loop repeats closed parameters inside one call.
++LOOP_HEAD = (
++    "<tool_call>\n<function=write_file>\n<parameter=path>\n/repo/app.py\n</parameter>\n"
++)
++LOOP_PARAMS = (
++    "<parameter=content>\na > b\n</parameter>\n<parameter=mode>\n644\n</parameter>\n"
+diff -- vllm/parser/qwen3.py
+@@ -56,6 +56,7 @@
++_PARAM_OPENER_RE = re.compile(r"<\s*parameter\s*=")
+@@ -67,22 +68,60 @@ def _trim_wrapping_newlines(value: str) -> str:
+-def _qwen3_arg_converter(raw_args: str, partial: bool) -> str:
+-    params: dict[str, object] = {}
++class _ClosedParams:
++    """Closed parameters of a raw argument text, reused by longer texts.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/parser/engine/test_qwen3.py` modified +94/-0
+  - runtime: `vllm/parser/qwen3.py` modified +66/-18
+- Risk and verification: The selected diff files include tests in `tests/parser/engine/test_qwen3.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #71390 - [MM] Support mm_device_do_normalize for ColQwen3
+
+- Link: https://github.com/vllm-project/vllm/pull/71390
+- Status/date: merged / 2026-12-07
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/colqwen3.py`; associated commits `899943466f2d`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +1/-2, 17 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/colqwen3.py` modified +0/-2 (2 lines); hunks: -134,8 +134,6 @@ class ColQwen3Model(Qwen3VLForConditionalGeneration, Support...; symbols: ColQwen3Model, touching `ColQwen3Model`.
+- Code diff details:
+  - `vllm/model_executor/models/colqwen3.py` modified +0/-2 (2 lines); hunks: -134,8 +134,6 @@ class ColQwen3Model(Qwen3VLForConditionalGeneration, Support...; symbols: ColQwen3Model
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/colqwen3.py
+@@ -134,8 +134,6 @@ class ColQwen3Model(Qwen3VLForConditionalGeneration, SupportsLateInteraction):
+-    # Mark as false to avoid collision with the checkpoint's custom code path
+-    supports_mm_device_do_normalize = False
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/colqwen3.py` modified +0/-2
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/colqwen3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

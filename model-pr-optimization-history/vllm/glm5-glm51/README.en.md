@@ -5,51 +5,95 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `benchmarks/attention_benchmarks/configs/mla_sparse_masked_mha_vs_mqa_glm5.yaml` | [#53785](https://github.com/vllm-project/vllm/pull/53785) |
-| `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-HiSparse.yaml` | no direct PR-number commit |
-| `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP1-PCP4-DCP4-EP.yaml` | no direct PR-number commit |
-| `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP1-PCP4-EP.yaml` | [#51015](https://github.com/vllm-project/vllm/pull/51015) |
-| `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP2-PCP2-EP.yaml` | no direct PR-number commit |
+| `benchmarks/kernels/benchmark_glm5next_kda_prefill_conv.py` | [#66884](https://github.com/vllm-project/vllm/pull/66884) |
+| `recipes/models/zai-org/GLM-5.1.yaml` | [#65968](https://github.com/vllm-project/vllm/pull/65968) |
+| `recipes/models/zai-org/GLM-5.2.yaml` | no retained PR matched this path |
+| `recipes/models/zai-org/GLM-5.3-Flash.yaml` | [#62424](https://github.com/vllm-project/vllm/pull/62424), [#63102](https://github.com/vllm-project/vllm/pull/63102), [#66812](https://github.com/vllm-project/vllm/pull/66812), [#66884](https://github.com/vllm-project/vllm/pull/66884) |
+| `recipes/models/zai-org/GLM-5.3.yaml` | [#62424](https://github.com/vllm-project/vllm/pull/62424) |
+| `recipes/models/zai-org/GLM-5.yaml` | [#65968](https://github.com/vllm-project/vllm/pull/65968) |
+| `rust/src/chat/src/renderer/glm5_next/encoding.rs` | [#62424](https://github.com/vllm-project/vllm/pull/62424), [#68922](https://github.com/vllm-project/vllm/pull/68922), [#70796](https://github.com/vllm-project/vllm/pull/70796) |
+| `rust/src/chat/src/renderer/glm5_next/fixtures/glm_5_3.jinja` | [#62424](https://github.com/vllm-project/vllm/pull/62424) |
+| `rust/src/chat/src/renderer/glm5_next/fixtures/glm_5_3_flash.jinja` | [#62424](https://github.com/vllm-project/vllm/pull/62424) |
+| `rust/src/chat/src/renderer/glm5_next/fixtures/test_cases.json` | [#62424](https://github.com/vllm-project/vllm/pull/62424) |
+| `rust/src/chat/src/renderer/glm5_next/mod.rs` | [#62424](https://github.com/vllm-project/vllm/pull/62424), [#70796](https://github.com/vllm-project/vllm/pull/70796) |
+| `rust/src/chat/src/renderer/glm5_next/tests.rs` | [#62424](https://github.com/vllm-project/vllm/pull/62424), [#68922](https://github.com/vllm-project/vllm/pull/68922), [#70796](https://github.com/vllm-project/vllm/pull/70796) |
+| `rust/src/chat/tests/grammar_replay/GLM-5.2-FP8.json` | no retained PR matched this path |
+| `rust/src/chat/tests/grammar_replay/GLM-5.2-FP8.txt` | no retained PR matched this path |
+| `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP1-PCP4-EP-ROCm.yaml` | [#66321](https://github.com/vllm-project/vllm/pull/66321) |
+| `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP2-PCP2-EP-ROCm.yaml` | [#66321](https://github.com/vllm-project/vllm/pull/66321) |
+| `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-HiSparse.yaml` | no retained PR matched this path |
+| `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP1-PCP4-DCP4-EP.yaml` | no retained PR matched this path |
+| `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP1-PCP4-EP.yaml` | [#51015](https://github.com/vllm-project/vllm/pull/51015), [#66616](https://github.com/vllm-project/vllm/pull/66616) |
+| `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP2-PCP2-EP.yaml` | no retained PR matched this path |
 | `tests/models/glm5next/__init__.py` | [#55736](https://github.com/vllm-project/vllm/pull/55736) |
-| `tests/models/glm5next/test_kda_recurrent.py` | [#55736](https://github.com/vllm-project/vllm/pull/55736), [#56960](https://github.com/vllm-project/vllm/pull/56960), [#57979](https://github.com/vllm-project/vllm/pull/57979) |
+| `tests/models/glm5next/test_epd_metadata.py` | [#64071](https://github.com/vllm-project/vllm/pull/64071), [#67237](https://github.com/vllm-project/vllm/pull/67237) |
+| `tests/models/glm5next/test_kda_conv_weight_refit.py` | [#56327](https://github.com/vllm-project/vllm/pull/56327), [#60991](https://github.com/vllm-project/vllm/pull/60991), [#63544](https://github.com/vllm-project/vllm/pull/63544) |
+| `tests/models/glm5next/test_kda_flashinfer.py` | [#63544](https://github.com/vllm-project/vllm/pull/63544) |
+| `tests/models/glm5next/test_kda_o_norm.py` | [#66219](https://github.com/vllm-project/vllm/pull/66219) |
+| `tests/models/glm5next/test_kda_prefill_conv.py` | [#66884](https://github.com/vllm-project/vllm/pull/66884) |
+| `tests/models/glm5next/test_kda_recurrent.py` | [#55736](https://github.com/vllm-project/vllm/pull/55736), [#56960](https://github.com/vllm-project/vllm/pull/56960), [#56974](https://github.com/vllm-project/vllm/pull/56974), [#57979](https://github.com/vllm-project/vllm/pull/57979), [#60991](https://github.com/vllm-project/vllm/pull/60991), [#63544](https://github.com/vllm-project/vllm/pull/63544), [#66884](https://github.com/vllm-project/vllm/pull/66884) |
+| `tests/models/glm5next/test_kda_state_dtype.py` | [#59147](https://github.com/vllm-project/vllm/pull/59147) |
+| `tests/models/glm5next/test_mega_moe.py` | [#60895](https://github.com/vllm-project/vllm/pull/60895), [#66812](https://github.com/vllm-project/vllm/pull/66812), [#67040](https://github.com/vllm-project/vllm/pull/67040) |
+| `tests/models/glm5next/test_online_quantization.py` | [#64373](https://github.com/vllm-project/vllm/pull/64373) |
 | `tests/models/glm5next/test_sequence_parallel.py` | [#57387](https://github.com/vllm-project/vllm/pull/57387), [#58061](https://github.com/vllm-project/vllm/pull/58061) |
 | `tests/models/glm5next/test_sparse_indexer_topk_dispatch.py` | [#57327](https://github.com/vllm-project/vllm/pull/57327), [#57546](https://github.com/vllm-project/vllm/pull/57546), [#58167](https://github.com/vllm-project/vllm/pull/58167) |
-| `tests/models/multimodal/processing/test_glm5next.py` | [#55389](https://github.com/vllm-project/vllm/pull/55389), [#55647](https://github.com/vllm-project/vllm/pull/55647), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#59565](https://github.com/vllm-project/vllm/pull/59565) |
-| `tests/v1/attention/test_rocm_glm5next_sparse.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#55239](https://github.com/vllm-project/vllm/pull/55239), [#58008](https://github.com/vllm-project/vllm/pull/58008) |
-| `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` | [#49791](https://github.com/vllm-project/vllm/pull/49791) |
+| `tests/models/glm5next/test_specialized_decode_all_reduce_norm.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
+| `tests/models/glm5next/test_specialized_decode_ar_mhc.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#69001](https://github.com/vllm-project/vllm/pull/69001), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
+| `tests/models/glm5next/test_specialized_decode_dense_mlp.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
+| `tests/models/glm5next/test_specialized_decode_dsa_attention.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
+| `tests/models/glm5next/test_specialized_decode_indexer.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
+| `tests/models/glm5next/test_specialized_decode_kda.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
+| `tests/models/glm5next/test_specialized_decode_kpool.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
+| `tests/models/glm5next/test_specialized_decode_logits_gather.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
+| `tests/models/glm5next/test_specialized_decode_mega_moe.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102) |
+| `tests/models/glm5next/test_specialized_decode_shared_expert.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
+| `tests/models/glm5next/tp4.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102) |
+| `tests/models/multimodal/processing/test_glm5next.py` | [#55389](https://github.com/vllm-project/vllm/pull/55389), [#55647](https://github.com/vllm-project/vllm/pull/55647), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#59565](https://github.com/vllm-project/vllm/pull/59565), [#64071](https://github.com/vllm-project/vllm/pull/64071), [#64644](https://github.com/vllm-project/vllm/pull/64644), [#67237](https://github.com/vllm-project/vllm/pull/67237) |
+| `tests/v1/attention/test_glm5next_indexer_block_sizes.py` | [#57169](https://github.com/vllm-project/vllm/pull/57169) |
+| `tests/v1/attention/test_rocm_glm5next_sparse.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#55239](https://github.com/vllm-project/vllm/pull/55239), [#57169](https://github.com/vllm-project/vllm/pull/57169), [#58008](https://github.com/vllm-project/vllm/pull/58008) |
+| `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` | [#49791](https://github.com/vllm-project/vllm/pull/49791), [#62843](https://github.com/vllm-project/vllm/pull/62843), [#64481](https://github.com/vllm-project/vllm/pull/64481), [#65706](https://github.com/vllm-project/vllm/pull/65706) |
 | `vllm/models/glm5next/__init__.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#56176](https://github.com/vllm-project/vllm/pull/56176) |
 | `vllm/models/glm5next/amd/__init__.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906) |
 | `vllm/models/glm5next/amd/ops/__init__.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906) |
-| `vllm/models/glm5next/amd/ops/kpool_compress.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#55214](https://github.com/vllm-project/vllm/pull/55214), [#58454](https://github.com/vllm-project/vllm/pull/58454) |
+| `vllm/models/glm5next/amd/ops/kpool_compress.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#55214](https://github.com/vllm-project/vllm/pull/55214), [#58454](https://github.com/vllm-project/vllm/pull/58454), [#60919](https://github.com/vllm-project/vllm/pull/60919), [#61243](https://github.com/vllm-project/vllm/pull/61243), [#63910](https://github.com/vllm-project/vllm/pull/63910) |
 | `vllm/models/glm5next/amd/ops/third_party/__init__.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906) |
 | `vllm/models/glm5next/amd/ops/third_party/kda/__init__.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906) |
 | `vllm/models/glm5next/amd/ops/third_party/kda/fused_recurrent.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#57979](https://github.com/vllm-project/vllm/pull/57979) |
 | `vllm/models/glm5next/amd/ops/third_party/kda/kernels.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#57979](https://github.com/vllm-project/vllm/pull/57979) |
-| `vllm/models/glm5next/amd/sparse_indexer.py` | [#55358](https://github.com/vllm-project/vllm/pull/55358), [#57425](https://github.com/vllm-project/vllm/pull/57425), [#57701](https://github.com/vllm-project/vllm/pull/57701), [#58167](https://github.com/vllm-project/vllm/pull/58167) |
+| `vllm/models/glm5next/amd/sparse_indexer.py` | [#55358](https://github.com/vllm-project/vllm/pull/55358), [#57425](https://github.com/vllm-project/vllm/pull/57425), [#57701](https://github.com/vllm-project/vllm/pull/57701), [#58167](https://github.com/vllm-project/vllm/pull/58167), [#59211](https://github.com/vllm-project/vllm/pull/59211), [#60753](https://github.com/vllm-project/vllm/pull/60753), [#60919](https://github.com/vllm-project/vllm/pull/60919), [#63910](https://github.com/vllm-project/vllm/pull/63910) |
 | `vllm/models/glm5next/common/__init__.py` | [#56176](https://github.com/vllm-project/vllm/pull/56176) |
-| `vllm/models/glm5next/common/attention.py` | [#55222](https://github.com/vllm-project/vllm/pull/55222), [#55358](https://github.com/vllm-project/vllm/pull/55358), [#56176](https://github.com/vllm-project/vllm/pull/56176), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#57701](https://github.com/vllm-project/vllm/pull/57701), [#58454](https://github.com/vllm-project/vllm/pull/58454) |
-| `vllm/models/glm5next/common/kda.py` | [#56176](https://github.com/vllm-project/vllm/pull/56176), [#56960](https://github.com/vllm-project/vllm/pull/56960), [#57387](https://github.com/vllm-project/vllm/pull/57387) |
-| `vllm/models/glm5next/common/model.py` | [#55389](https://github.com/vllm-project/vllm/pull/55389), [#56176](https://github.com/vllm-project/vllm/pull/56176), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#58061](https://github.com/vllm-project/vllm/pull/58061) |
-| `vllm/models/glm5next/common/mtp.py` | [#56176](https://github.com/vllm-project/vllm/pull/56176), [#57387](https://github.com/vllm-project/vllm/pull/57387) |
-| `vllm/models/glm5next/common/multimodal.py` | [#55389](https://github.com/vllm-project/vllm/pull/55389), [#55647](https://github.com/vllm-project/vllm/pull/55647), [#56176](https://github.com/vllm-project/vllm/pull/56176), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#59126](https://github.com/vllm-project/vllm/pull/59126), [#59565](https://github.com/vllm-project/vllm/pull/59565) |
-| `vllm/models/glm5next/common/sparse_indexer.py` | [#55358](https://github.com/vllm-project/vllm/pull/55358) |
+| `vllm/models/glm5next/common/attention.py` | [#55222](https://github.com/vllm-project/vllm/pull/55222), [#55358](https://github.com/vllm-project/vllm/pull/55358), [#56176](https://github.com/vllm-project/vllm/pull/56176), [#56327](https://github.com/vllm-project/vllm/pull/56327), [#57169](https://github.com/vllm-project/vllm/pull/57169), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#57701](https://github.com/vllm-project/vllm/pull/57701), [#58454](https://github.com/vllm-project/vllm/pull/58454), [#59211](https://github.com/vllm-project/vllm/pull/59211) |
+| `vllm/models/glm5next/common/kda.py` | [#56176](https://github.com/vllm-project/vllm/pull/56176), [#56960](https://github.com/vllm-project/vllm/pull/56960), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#59147](https://github.com/vllm-project/vllm/pull/59147), [#60919](https://github.com/vllm-project/vllm/pull/60919), [#60991](https://github.com/vllm-project/vllm/pull/60991), [#61614](https://github.com/vllm-project/vllm/pull/61614), [#63544](https://github.com/vllm-project/vllm/pull/63544), [#64373](https://github.com/vllm-project/vllm/pull/64373), [#66219](https://github.com/vllm-project/vllm/pull/66219), [#66884](https://github.com/vllm-project/vllm/pull/66884) |
+| `vllm/models/glm5next/common/model.py` | [#55389](https://github.com/vllm-project/vllm/pull/55389), [#56176](https://github.com/vllm-project/vllm/pull/56176), [#56327](https://github.com/vllm-project/vllm/pull/56327), [#56983](https://github.com/vllm-project/vllm/pull/56983), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#58061](https://github.com/vllm-project/vllm/pull/58061), [#59147](https://github.com/vllm-project/vllm/pull/59147), [#59221](https://github.com/vllm-project/vllm/pull/59221), [#60763](https://github.com/vllm-project/vllm/pull/60763), [#60895](https://github.com/vllm-project/vllm/pull/60895), [#60991](https://github.com/vllm-project/vllm/pull/60991), [#63102](https://github.com/vllm-project/vllm/pull/63102), ... (17 total) |
+| `vllm/models/glm5next/common/mtp.py` | [#56176](https://github.com/vllm-project/vllm/pull/56176), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#59221](https://github.com/vllm-project/vllm/pull/59221), [#60895](https://github.com/vllm-project/vllm/pull/60895), [#63102](https://github.com/vllm-project/vllm/pull/63102), [#69001](https://github.com/vllm-project/vllm/pull/69001), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
+| `vllm/models/glm5next/common/multimodal.py` | [#55389](https://github.com/vllm-project/vllm/pull/55389), [#55647](https://github.com/vllm-project/vllm/pull/55647), [#56176](https://github.com/vllm-project/vllm/pull/56176), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#59126](https://github.com/vllm-project/vllm/pull/59126), [#59565](https://github.com/vllm-project/vllm/pull/59565), [#64071](https://github.com/vllm-project/vllm/pull/64071), [#65778](https://github.com/vllm-project/vllm/pull/65778), [#67194](https://github.com/vllm-project/vllm/pull/67194), [#67235](https://github.com/vllm-project/vllm/pull/67235), [#67237](https://github.com/vllm-project/vllm/pull/67237) |
+| `vllm/models/glm5next/common/sparse_indexer.py` | [#55358](https://github.com/vllm-project/vllm/pull/55358), [#60229](https://github.com/vllm-project/vllm/pull/60229) |
 | `vllm/models/glm5next/nvidia/__init__.py` | [#55214](https://github.com/vllm-project/vllm/pull/55214) |
+| `vllm/models/glm5next/nvidia/mega_moe.py` | [#60895](https://github.com/vllm-project/vllm/pull/60895), [#66812](https://github.com/vllm-project/vllm/pull/66812), [#67040](https://github.com/vllm-project/vllm/pull/67040) |
+| `vllm/models/glm5next/nvidia/model_state.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102) |
 | `vllm/models/glm5next/nvidia/ops/__init__.py` | [#55214](https://github.com/vllm-project/vllm/pull/55214) |
 | `vllm/models/glm5next/nvidia/ops/fused_eh_norm.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906) |
-| `vllm/models/glm5next/nvidia/ops/kpool_compress.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#55214](https://github.com/vllm-project/vllm/pull/55214), [#57477](https://github.com/vllm-project/vllm/pull/57477), [#58454](https://github.com/vllm-project/vllm/pull/58454) |
+| `vllm/models/glm5next/nvidia/ops/kda_prefill_conv.py` | [#66884](https://github.com/vllm-project/vllm/pull/66884) |
+| `vllm/models/glm5next/nvidia/ops/kpool_compress.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#55214](https://github.com/vllm-project/vllm/pull/55214), [#57169](https://github.com/vllm-project/vllm/pull/57169), [#57477](https://github.com/vllm-project/vllm/pull/57477), [#58454](https://github.com/vllm-project/vllm/pull/58454), [#61243](https://github.com/vllm-project/vllm/pull/61243), [#63102](https://github.com/vllm-project/vllm/pull/63102) |
 | `vllm/models/glm5next/nvidia/ops/third_party/__init__.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906) |
 | `vllm/models/glm5next/nvidia/ops/third_party/kda/__init__.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906) |
-| `vllm/models/glm5next/nvidia/ops/third_party/kda/fused_recurrent.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#55736](https://github.com/vllm-project/vllm/pull/55736) |
-| `vllm/models/glm5next/nvidia/ops/third_party/kda/kernels.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#55736](https://github.com/vllm-project/vllm/pull/55736) |
-| `vllm/models/glm5next/nvidia/sparse_indexer.py` | [#55270](https://github.com/vllm-project/vllm/pull/55270), [#55358](https://github.com/vllm-project/vllm/pull/55358), [#57327](https://github.com/vllm-project/vllm/pull/57327), [#57546](https://github.com/vllm-project/vllm/pull/57546), [#57701](https://github.com/vllm-project/vllm/pull/57701) |
-| `vllm/models/glm5next/sparse_indexer.py` | [#55358](https://github.com/vllm-project/vllm/pull/55358) |
+| `vllm/models/glm5next/nvidia/ops/third_party/kda/fused_recurrent.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#55736](https://github.com/vllm-project/vllm/pull/55736), [#56974](https://github.com/vllm-project/vllm/pull/56974) |
+| `vllm/models/glm5next/nvidia/ops/third_party/kda/kernels.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#55736](https://github.com/vllm-project/vllm/pull/55736), [#56974](https://github.com/vllm-project/vllm/pull/56974) |
+| `vllm/models/glm5next/nvidia/sparse_indexer.py` | [#54951](https://github.com/vllm-project/vllm/pull/54951), [#55270](https://github.com/vllm-project/vllm/pull/55270), [#55358](https://github.com/vllm-project/vllm/pull/55358), [#57327](https://github.com/vllm-project/vllm/pull/57327), [#57546](https://github.com/vllm-project/vllm/pull/57546), [#57701](https://github.com/vllm-project/vllm/pull/57701), [#59211](https://github.com/vllm-project/vllm/pull/59211), [#60032](https://github.com/vllm-project/vllm/pull/60032), [#63102](https://github.com/vllm-project/vllm/pull/63102) |
+| `vllm/models/glm5next/nvidia/specialized_decode/__init__.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102) |
+| `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#69001](https://github.com/vllm-project/vllm/pull/69001) |
+| `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_norm.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102) |
+| `vllm/models/glm5next/nvidia/specialized_decode/cutedsl/__init__.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102) |
+| ... | 25 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 27
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 72
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 27
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 72
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -62,8 +106,8 @@
 | 2026-09-04 | [#55214](https://github.com/vllm-project/vllm/pull/55214) | merged | [Bugfix][Docs] Package glm5next nvidia subtree and fix its docstrings | `vllm/models/glm5next/amd/ops/kpool_compress.py`, `vllm/models/glm5next/nvidia/ops/kpool_compress.py`, `vllm/models/glm5next/nvidia/__init__.py` |
 | 2026-09-10 | [#55736](https://github.com/vllm-project/vllm/pull/55736) | merged | [Perf][GLM-5.3-Flash] Decode hot-path cleanups: strided KDA recurrent inputs, NoPE MQA query without concat, no duplicate router GEMM | `tests/models/glm5next/test_kda_recurrent.py`, `vllm/models/glm5next/nvidia/ops/third_party/kda/fused_recurrent.py`, `vllm/models/glm5next/nvidia/ops/third_party/kda/kernels.py` |
 | 2026-09-11 | [#55239](https://github.com/vllm-project/vllm/pull/55239) | merged | [ROCm][Bugfix] Route GLM-5.3-Flash MTP through ragged sparse MLA | `tests/v1/attention/test_rocm_glm5next_sparse.py`, `vllm/v1/attention/backends/mla/rocm_aiter_mla_sparse.py` |
-| 2026-09-16 | [#56176](https://github.com/vllm-project/vllm/pull/56176) | merged | [ROCm] [Bugfix] Enable Load and Inference of GLM-5.3-Flash Quark MXFP4 Checkpoint | `vllm/models/glm5next/common/model.py`, `vllm/models/glm5next/__init__.py`, `vllm/models/glm5next/common/__init__.py` |
 | 2026-09-16 | [#55358](https://github.com/vllm-project/vllm/pull/55358) | merged | [Refactor][GLM-5.3-Flash] Move sparse_attn_indexer_kpool into the model folder and split AMD/NVIDIA | `vllm/models/glm5next/amd/sparse_indexer.py`, `vllm/models/glm5next/nvidia/sparse_indexer.py`, `vllm/models/glm5next/common/sparse_indexer.py` |
+| 2026-09-16 | [#56176](https://github.com/vllm-project/vllm/pull/56176) | merged | [ROCm] [Bugfix] Enable Load and Inference of GLM-5.3-Flash Quark MXFP4 Checkpoint | `vllm/models/glm5next/common/model.py`, `vllm/models/glm5next/__init__.py`, `vllm/models/glm5next/common/__init__.py` |
 | 2026-09-18 | [#57327](https://github.com/vllm-project/vllm/pull/57327) | merged | [Perf][GLM5.3-Flash] Use cooperative top-k for small GLM decode batches | `tests/models/glm5next/test_sparse_indexer_topk_dispatch.py`, `vllm/models/glm5next/nvidia/sparse_indexer.py` |
 | 2026-09-18 | [#57425](https://github.com/vllm-project/vllm/pull/57425) | merged | [Bugfix][ROCm] Alias SparseAttnIndexerKpool.forward_cuda to forward_native (GLM-5.3-Flash boot crash) | `vllm/models/glm5next/amd/sparse_indexer.py` |
 | 2026-09-19 | [#57701](https://github.com/vllm-project/vllm/pull/57701) | merged | [GLM5.3 Perf] Size the GLM-5 sparse indexer decode workspace, 3072 MiB GPU memory saved | `vllm/models/glm5next/amd/sparse_indexer.py`, `vllm/models/glm5next/nvidia/sparse_indexer.py`, `vllm/models/glm5next/common/attention.py` |
@@ -72,16 +116,61 @@
 | 2026-09-22 | [#58061](https://github.com/vllm-project/vllm/pull/58061) | merged | [Bugfix][GLM-5.3-Flash] Run the dense MLP layers on the sequence-parallel shard | `tests/models/glm5next/test_sequence_parallel.py`, `vllm/models/glm5next/common/model.py` |
 | 2026-09-25 | [#55270](https://github.com/vllm-project/vllm/pull/55270) | merged | [Bugfix] GLM-5.3-Flash: launch the kpool paged MQA logits in the varlen mode its schedule was built with | `vllm/models/glm5next/nvidia/sparse_indexer.py` |
 | 2026-09-25 | [#58454](https://github.com/vllm-project/vllm/pull/58454) | merged | [Bugfix][GLM-5.3-Flash] kpool corruption with speculative decoding | `vllm/models/glm5next/amd/ops/kpool_compress.py`, `vllm/models/glm5next/nvidia/ops/kpool_compress.py`, `vllm/models/glm5next/common/attention.py` |
+| 2026-09-29 | [#55222](https://github.com/vllm-project/vllm/pull/55222) | merged | [Bugfix] GLM-5.3-Flash: fp8 plan dtype on SM90 sparse MLA, and right-size the indexer prefill workspace | `vllm/models/glm5next/common/attention.py` |
 | 2026-09-29 | [#55647](https://github.com/vllm-project/vllm/pull/55647) | merged | [Bugfix][GLM-5.3-Flash] Take video placeholder timestamps from the pixel path's frame sampler | `tests/models/multimodal/processing/test_glm5next.py`, `vllm/models/glm5next/common/multimodal.py` |
 | 2026-09-29 | [#56960](https://github.com/vllm-project/vllm/pull/56960) | merged | [Feat][Model] Enable KDA prefill checkpoints for GLM-5.3-Flash | `tests/models/glm5next/test_kda_recurrent.py`, `vllm/models/glm5next/common/kda.py` |
-| 2026-09-29 | [#55222](https://github.com/vllm-project/vllm/pull/55222) | merged | [Bugfix] GLM-5.3-Flash: fp8 plan dtype on SM90 sparse MLA, and right-size the indexer prefill workspace | `vllm/models/glm5next/common/attention.py` |
 | 2026-09-30 | [#55389](https://github.com/vllm-project/vllm/pull/55389) | merged | [Model] Extend device-side mm normalization to GLM4V/GLM5Next | `tests/models/multimodal/processing/test_glm5next.py`, `vllm/models/glm5next/common/multimodal.py`, `vllm/models/glm5next/common/model.py` |
 | 2026-09-30 | [#57979](https://github.com/vllm-project/vllm/pull/57979) | merged | [ROCm][Perf][GLM-5.3-Flash] Stride-aware decode KDA | `vllm/models/glm5next/amd/ops/third_party/kda/fused_recurrent.py`, `vllm/models/glm5next/amd/ops/third_party/kda/kernels.py`, `tests/models/glm5next/test_kda_recurrent.py` |
 | 2026-09-30 | [#58008](https://github.com/vllm-project/vllm/pull/58008) | merged | [ROCm][Perf][GLM-5.3-Flash] "Fit kpool top-k indices to AITER" with a single Triton kernel | `tests/v1/attention/test_rocm_glm5next_sparse.py`, `vllm/v1/attention/backends/mla/rocm_aiter_mla_sparse.py` |
 | 2026-10-02 | [#57387](https://github.com/vllm-project/vllm/pull/57387) | merged | [Model] Use upstream GLM-5.3 and Qwen4-Exp configs and processor | `tests/transformers_utils/processors/test_glm5next.py`, `vllm/models/glm5next/common/multimodal.py`, `vllm/models/glm5next/common/model.py` |
-| 2026-10-02 | [#59565](https://github.com/vllm-project/vllm/pull/59565) | merged | [Bugfix][GLM-5.3] Size the image encoder cache from the exact token ceiling | `tests/models/multimodal/processing/test_glm5next.py`, `vllm/models/glm5next/common/multimodal.py` |
 | 2026-10-02 | [#58167](https://github.com/vllm-project/vllm/pull/58167) | merged | [ROCm][Perf][GLM-5.3-Flash] Add AITER topk backend for decodes | `tests/models/glm5next/test_sparse_indexer_topk_dispatch.py`, `vllm/models/glm5next/amd/sparse_indexer.py` |
 | 2026-10-02 | [#59126](https://github.com/vllm-project/vllm/pull/59126) | merged | [Bugfix][Multimodal] Fix GLM-5.3-Flash vision tower crashes on image input | `vllm/models/glm5next/common/multimodal.py` |
+| 2026-10-02 | [#59565](https://github.com/vllm-project/vllm/pull/59565) | merged | [Bugfix][GLM-5.3] Size the image encoder cache from the exact token ceiling | `tests/models/multimodal/processing/test_glm5next.py`, `vllm/models/glm5next/common/multimodal.py` |
+| 2026-10-05 | [#56974](https://github.com/vllm-project/vllm/pull/56974) | merged | [Bugfix][GLM-5.3-Flash] Keep batch x heads out of gridDim.z in the GLM-5.3-Flash fused recurrent KDA kernel | `tests/models/glm5next/test_kda_recurrent.py`, `vllm/models/glm5next/nvidia/ops/third_party/kda/fused_recurrent.py`, `vllm/models/glm5next/nvidia/ops/third_party/kda/kernels.py` |
+| 2026-10-05 | [#59211](https://github.com/vllm-project/vllm/pull/59211) | merged | [Model][GLM-5.3-Flash] Support DCP for the kpool sparse indexer | `vllm/models/glm5next/nvidia/sparse_indexer.py`, `vllm/models/glm5next/amd/sparse_indexer.py`, `vllm/models/glm5next/common/attention.py` |
+| 2026-10-07 | [#59221](https://github.com/vllm-project/vllm/pull/59221) | merged | [ROCm][Perf][GLM-5.3-Flash] Enable AITER fused shared experts on gfx950 | `vllm/models/glm5next/common/model.py`, `vllm/models/glm5next/common/mtp.py` |
+| 2026-10-08 | [#60032](https://github.com/vllm-project/vllm/pull/60032) | merged | [Model][GLM-5.3-Flash] Warm up the DCP top-k merge kernels for the kpool indexer | `vllm/models/glm5next/nvidia/sparse_indexer.py` |
+| 2026-10-08 | [#56983](https://github.com/vllm-project/vllm/pull/56983) | merged | [Spec Decode][Model] Support DFlash2 draft models with GLM-5.3-Flash | `vllm/models/glm5next/common/model.py` |
+| 2026-10-09 | [#60763](https://github.com/vllm-project/vllm/pull/60763) | merged | [Bugfix][Spec Decode] Fix GLM-5.3-Flash DFlash2/EAGLE3 aux hidden-state capture with the upstream config | `vllm/models/glm5next/common/model.py` |
+| 2026-10-09 | [#57169](https://github.com/vllm-project/vllm/pull/57169) | merged | [KV Cache] GLM-5.3-Flash: use the generic packed KV layout; CircularBufferSpec tail with speculative ring slots | `vllm/models/glm5next/common/attention.py`, `vllm/model_executor/layers/attention/mla_attention.py`, `vllm/models/glm5next/nvidia/ops/kpool_compress.py` |
+| 2026-10-11 | [#54951](https://github.com/vllm-project/vllm/pull/54951) | merged | [Perf][GLM-5.3-Flash] Shard long-context indexer prefill rows across TP | `vllm/models/glm5next/nvidia/sparse_indexer.py` |
+| 2026-10-11 | [#59147](https://github.com/vllm-project/vllm/pull/59147) | merged | [Bugfix][GLM-5.3-Flash] Honor `--mamba-ssm-cache-dtype` for the KDA recurrent state | `tests/models/glm5next/test_kda_state_dtype.py`, `vllm/models/glm5next/common/kda.py`, `vllm/models/glm5next/common/model.py` |
+| 2026-10-14 | [#60753](https://github.com/vllm-project/vllm/pull/60753) | merged | [Perf][ROCm][GLM-5.3-Flash] AITER prefill indexer topk | `vllm/models/glm5next/amd/sparse_indexer.py` |
+| 2026-10-22 | [#62843](https://github.com/vllm-project/vllm/pull/62843) | merged | [Perf][GLM-5.3] Enable GLM low-latency BF16 GEMM on SM107 | `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` |
+| 2026-10-27 | [#60991](https://github.com/vllm-project/vllm/pull/60991) | merged | [Bugfix] Fuse GLM-5.3 KDA q\|k\|v convs into one conv1d parameter | `tests/models/glm5next/test_kda_conv_weight_refit.py`, `vllm/models/glm5next/common/kda.py`, `tests/models/glm5next/test_kda_recurrent.py` |
+| 2026-10-29 | [#64481](https://github.com/vllm-project/vllm/pull/64481) | merged | [Perf][GLM-5.3] Enable GLM low-latency BF16 GEMM on SM100 | `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` |
+| 2026-10-29 | [#60229](https://github.com/vllm-project/vllm/pull/60229) | merged | [Spec Decode][GLM-5.3-Flash] Support adaptive verification | `vllm/models/glm5next/common/sparse_indexer.py` |
+| 2026-10-30 | [#64071](https://github.com/vllm-project/vllm/pull/64071) | merged | [EPD] Metadata-only image and video inputs for GLM-5.3-Flash | `tests/models/multimodal/processing/test_glm5next.py`, `tests/models/glm5next/test_epd_metadata.py`, `vllm/models/glm5next/common/multimodal.py` |
+| 2026-10-30 | [#64644](https://github.com/vllm-project/vllm/pull/64644) | merged | [CI] Fix mypy errors in test_glm5next.py | `tests/models/multimodal/processing/test_glm5next.py` |
+| 2026-10-30 | [#62424](https://github.com/vllm-project/vllm/pull/62424) | merged | [Rust Frontend] Add native GLM-5.3 / GLM-5.3-Flash chat rendering | `recipes/models/zai-org/GLM-5.3.yaml`, `recipes/models/zai-org/GLM-5.3-Flash.yaml`, `rust/src/chat/src/renderer/glm5_next/fixtures/test_cases.json` |
+| 2026-10-31 | [#61614](https://github.com/vllm-project/vllm/pull/61614) | merged | [Perf][GLM-5.3-Flash] Update FlashKDA pin, consume row-strided QKV directly | `vllm/models/glm5next/common/kda.py` |
+| 2026-11-04 | [#60919](https://github.com/vllm-project/vllm/pull/60919) | merged | [JIT][ROCm] Fully warmup GLM-5.3-Flash | `vllm/models/glm5next/amd/ops/kpool_compress.py`, `vllm/models/glm5next/amd/sparse_indexer.py`, `vllm/models/glm5next/common/kda.py` |
+| 2026-11-05 | [#60895](https://github.com/vllm-project/vllm/pull/60895) | merged | [Perf][GLM-5.3-Flash] DeepGEMM FP8 MegaMoE with fused shared experts | `tests/models/glm5next/test_mega_moe.py`, `vllm/models/glm5next/nvidia/mega_moe.py`, `vllm/models/glm5next/common/model.py` |
+| 2026-11-06 | [#65968](https://github.com/vllm-project/vllm/pull/65968) | merged | [Docs][ROCm] Fix stale AMD recipe images for GLM-5 and GLM-5.1 | `recipes/models/zai-org/GLM-5.1.yaml`, `recipes/models/zai-org/GLM-5.yaml` |
+| 2026-11-06 | [#65778](https://github.com/vllm-project/vllm/pull/65778) | merged | [Bugfix][Multimodal] Fix FlashInfer ViT attention for GLM-4.1V, GLM-OCR and GLM-5.3-Flash | `vllm/models/glm5next/common/multimodal.py` |
+| 2026-11-09 | [#66616](https://github.com/vllm-project/vllm/pull/66616) | merged | [CI] Fit the GLM-5.2 TP1-PCP4 eval's KV cache on B200 | `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP1-PCP4-EP.yaml` |
+| 2026-11-09 | [#66321](https://github.com/vllm-project/vllm/pull/66321) | merged | [ROCm][CI] Support prefill context parallel for GLM-5.2 sparse MLA and mirror LM Eval PCP | `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP2-PCP2-EP-ROCm.yaml`, `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP1-PCP4-EP-ROCm.yaml`, `vllm/models/deepseek_v32/amd/rocm.py` |
+| 2026-11-10 | [#63102](https://github.com/vllm-project/vllm/pull/63102) | merged | [Perf][GLM-5.3-Flash] Specialized decode for GB300 TP4 | `vllm/models/glm5next/nvidia/specialized_decode/grouped_moe.py`, `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py`, `vllm/models/glm5next/nvidia/specialized_decode/cutedsl/primitives.py` |
+| 2026-11-12 | [#67040](https://github.com/vllm-project/vllm/pull/67040) | merged | [Perf][GLM-5.3] DeepGEMM BF16 MegaMoE for unquantized checkpoints | `tests/models/glm5next/test_mega_moe.py`, `vllm/models/glm5next/nvidia/mega_moe.py`, `vllm/models/glm5next/common/model.py` |
+| 2026-11-12 | [#65521](https://github.com/vllm-project/vllm/pull/65521) | merged | [Perf][mHC] use FlashInfer mega mHC for MHCFusedPostPreOp (GLM-5.3-Fl… | `vllm/models/glm5next/common/model.py` |
+| 2026-11-12 | [#67099](https://github.com/vllm-project/vllm/pull/67099) | merged | [GLM-5.3-Flash Perf] Enable `latency_specialized` by default, 27.0% E2E Throughput improvement | `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` |
+| 2026-11-12 | [#67104](https://github.com/vllm-project/vllm/pull/67104) | merged | [GLM-5.3-Flash Perf] Skip unused MTP post-attention rows, 4.2% E2E throughput improvement | `vllm/models/glm5next/nvidia/specialized_decode/runtime/decode.py`, `vllm/models/glm5next/nvidia/specialized_decode/runtime/draft.py` |
+| 2026-11-12 | [#61243](https://github.com/vllm-project/vllm/pull/61243) | merged | [HiSparse] GLM-5.3-Flash support | `vllm/models/glm5next/amd/ops/kpool_compress.py`, `vllm/models/glm5next/nvidia/ops/kpool_compress.py` |
+| 2026-11-13 | [#67235](https://github.com/vllm-project/vllm/pull/67235) | merged | [Kernel][GLM-5.3-Flash] Fused in-place q/k RMSNorm + RoPE and residual add inside RMSNorm | `vllm/models/glm5next/common/multimodal.py` |
+| 2026-11-13 | [#66219](https://github.com/vllm-project/vllm/pull/66219) | merged | [ROCm][Perf][GLM-5.3-Flash] Keep the fused gated RMSNorm for the KDA o_norm | `tests/models/glm5next/test_kda_o_norm.py`, `vllm/models/glm5next/common/kda.py`, `vllm/third_party/flash_linear_attention/ops/kda.py` |
+| 2026-11-13 | [#67194](https://github.com/vllm-project/vllm/pull/67194) | merged | [Perf][GLM-5.3] build eager attention metadata on the host for ViT | `vllm/models/glm5next/common/multimodal.py` |
+| 2026-11-16 | [#67237](https://github.com/vllm-project/vllm/pull/67237) | merged | [Multimodal] Require Rust preprocessing for GLM-5.3-Flash | `tests/models/multimodal/processing/test_glm5next.py`, `vllm/models/glm5next/common/multimodal.py`, `tests/models/glm5next/test_epd_metadata.py` |
+| 2026-11-17 | [#65706](https://github.com/vllm-project/vllm/pull/65706) | merged | [Perf][GLM-5.3] Add FlashInfer warp split-K GEMMs to the SM107 low-latency table and fix q_b's M=1 fallback | `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` |
+| 2026-11-18 | [#64373](https://github.com/vllm-project/vllm/pull/64373) | merged | [Quantization][GLM-5.3] Let online quantization reach the BF16 attention projections | `tests/models/glm5next/test_online_quantization.py`, `vllm/models/glm5next/common/model.py`, `vllm/models/glm5next/common/kda.py` |
+| 2026-11-18 | [#63544](https://github.com/vllm-project/vllm/pull/63544) | merged | [Perf][GLM-5.3-Flash] KDA decode and prefill through FlashInfer | `vllm/models/glm5next/common/kda.py`, `tests/models/glm5next/test_kda_flashinfer.py`, `tests/models/glm5next/test_kda_recurrent.py` |
+| 2026-11-18 | [#63910](https://github.com/vllm-project/vllm/pull/63910) | merged | [ROCm][Perf][GLM-5.3-Flash] Drop int32/int64 copies in the kpool sparse indexer | `vllm/models/glm5next/amd/sparse_indexer.py`, `vllm/models/glm5next/amd/ops/kpool_compress.py` |
+| 2026-11-19 | [#56327](https://github.com/vllm-project/vllm/pull/56327) | merged | [LoRA][Model] Add LoRA support for GLM-5.3-Flash | `vllm/models/glm5next/common/model.py`, `tests/models/glm5next/test_kda_conv_weight_refit.py`, `vllm/models/glm5next/common/attention.py` |
+| 2026-11-19 | [#66812](https://github.com/vllm-project/vllm/pull/66812) | merged | [Kernel][Perf] Run GLM-5.3-Flash FP8 routed experts in SM90 DeepGEMM Mega MoE | `tests/models/glm5next/test_mega_moe.py`, `vllm/models/glm5next/nvidia/mega_moe.py`, `vllm/model_executor/layers/fused_moe/deep_gemm_mega_moe.py` |
+| 2026-11-23 | [#69001](https://github.com/vllm-project/vllm/pull/69001) | merged | [Perf][GLM-5.3-Flash] Enable fused all-reduce + mHC + RMSNorm on Hopper, 8.7%E2E Throughput Improvement | `tests/models/glm5next/test_specialized_decode_ar_mhc.py`, `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py`, `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py` |
+| 2026-11-24 | [#68922](https://github.com/vllm-project/vllm/pull/68922) | merged | [Bugfix][Rust Frontend] glm5_next: render developer messages like the HF renderer | `rust/src/chat/src/renderer/glm5_next/tests.rs`, `rust/src/chat/src/renderer/glm5_next/encoding.rs` |
+| 2026-11-25 | [#66884](https://github.com/vllm-project/vllm/pull/66884) | merged | [Perf][GLM-5.3-Flash] KDA: planar short conv for chunked prefill on SM10x | `vllm/models/glm5next/nvidia/ops/kda_prefill_conv.py`, `tests/models/glm5next/test_kda_prefill_conv.py`, `vllm/models/glm5next/common/kda.py` |
+| 2026-12-01 | [#70796](https://github.com/vllm-project/vllm/pull/70796) | merged | [Rust Frontend] Share one special-token prompt writer between GLM-5 and DeepSeek | `rust/src/chat/src/renderer/glm5_next/encoding.rs`, `rust/src/chat/src/renderer/glm5_next/mod.rs`, `rust/src/chat/src/renderer/glm5_next/tests.rs` |
+| 2026-12-02 | [#70003](https://github.com/vllm-project/vllm/pull/70003) | merged | [Perf][GLM-5.3-Flash] Enable full specialized decode on Hopper, 11.8%~12.0% E2E Throughput Improvement | `tests/models/glm5next/test_specialized_decode_ar_mhc.py`, `vllm/models/glm5next/nvidia/specialized_decode/policy.py`, `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -320,47 +409,6 @@ diff -- vllm/v1/attention/backends/mla/rocm_aiter_mla_sparse.py
   - runtime: `vllm/v1/attention/backends/mla/rocm_aiter_mla_sparse.py` modified +7/-4
 - Risk and verification: The diff ships test coverage in `tests/v1/attention/test_rocm_glm5next_sparse.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
-### PR #56176 - [ROCm] [Bugfix] Enable Load and Inference of GLM-5.3-Flash Quark MXFP4 Checkpoint
-
-- Link: https://github.com/vllm-project/vllm/pull/56176
-- Status/date: merged / 2026-09-16
-- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/__init__.py`, `vllm/models/glm5next/common/__init__.py`, `vllm/models/glm5next/common/attention.py`, `vllm/models/glm5next/common/kda.py`, `vllm/models/glm5next/common/model.py` and 7 files; associated commits `c8d1cf077a78`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +164/-4, 208 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `vllm/models/glm5next/common/model.py` renamed +14/-1 (15 lines); hunks: -1036,6 +1036,17 @@ class Glm5NextForConditionalGeneration(; -1259,7 +1270,9 @@ def _try_load_fp8_attn_proj(; symbols: Glm5NextForConditionalGeneration, _try_load_fp8_attn_proj, touching `Glm5NextForConditionalGeneration, _try_load_fp8_attn_proj`; `vllm/models/glm5next/__init__.py` modified +2/-2 (4 lines); hunks: -6,8 +6,8; `vllm/models/glm5next/common/__init__.py` added +2/-0 (2 lines); hunks: -0,0 +1,2; `vllm/models/glm5next/common/mtp.py` renamed +1/-1 (2 lines); hunks: -22,6 +22,7; -33,7 +34,6; symbols: Glm5NextMultiTokenPredictorLayer, touching `Glm5NextMultiTokenPredictorLayer`.
-- Code diff details:
-  - `vllm/models/glm5next/common/model.py` renamed +14/-1 (15 lines); hunks: -1036,6 +1036,17 @@ class Glm5NextForConditionalGeneration(; -1259,7 +1270,9 @@ def _try_load_fp8_attn_proj(; symbols: Glm5NextForConditionalGeneration, _try_load_fp8_attn_proj
-  - `vllm/models/glm5next/__init__.py` modified +2/-2 (4 lines); hunks: -6,8 +6,8
-  - `vllm/models/glm5next/common/__init__.py` added +2/-0 (2 lines); hunks: -0,0 +1,2
-  - `vllm/models/glm5next/common/mtp.py` renamed +1/-1 (2 lines); hunks: -22,6 +22,7; -33,7 +34,6; symbols: Glm5NextMultiTokenPredictorLayer
-  - `vllm/models/glm5next/common/attention.py` renamed +0/-0 (0 lines)
-- Key code excerpts:
-
-```diff
-diff -- vllm/models/glm5next/common/model.py
-@@ -1036,6 +1036,17 @@ class Glm5NextForConditionalGeneration(
-+    # GLM-5.3-Flash stores the dense-MLP gate/up as separate tensors (like
-+    # ``Glm4vMoeForConditionalGeneration``, ``glm4_moe`` and ``deepseek_v2``),
-+    # so the fused ``gate_up_proj`` must expand to its real shard names for
-+    # per-layer quant-scheme resolution. The identity ``gate_up_proj`` entry
-+    # inherited from ``Glm4vForConditionalGeneration`` (pre-fused gate_up_proj)
-+    # would otherwise route the module to ``global_quant_config`` and mismatch
-diff -- vllm/models/glm5next/__init__.py
-@@ -6,8 +6,8 @@
--from .nvidia.model import Glm5NextForCausalLM, Glm5NextForConditionalGeneration
--from .nvidia.mtp import Glm5NextMTP
-+from .common.model import Glm5NextForCausalLM, Glm5NextForConditionalGeneration
-+from .common.mtp import Glm5NextMTP
-diff -- vllm/models/glm5next/common/__init__.py
-@@ -0,0 +1,2 @@
-+# SPDX-License-Identifier: Apache-2.0
-+# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
-```
-
-- Extracted files (not manually reviewed):
-  - runtime: `vllm/models/glm5next/common/model.py` renamed +14/-1; `vllm/models/glm5next/__init__.py` modified +2/-2; `vllm/models/glm5next/common/__init__.py` added +2/-0; `vllm/models/glm5next/common/mtp.py` renamed +1/-1; `vllm/models/glm5next/common/attention.py` renamed +0/-0; `vllm/models/glm5next/common/kda.py` renamed +0/-0
-- Risk and verification: The diff ships test coverage in `tests/quantization/test_quark.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #55358 - [Refactor][GLM-5.3-Flash] Move sparse_attn_indexer_kpool into the model folder and split AMD/NVIDIA
 
 - Link: https://github.com/vllm-project/vllm/pull/55358
@@ -401,6 +449,47 @@ diff -- vllm/models/glm5next/common/sparse_indexer.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/models/glm5next/amd/sparse_indexer.py` added +729/-0; `vllm/models/glm5next/nvidia/sparse_indexer.py` renamed +76/-391; `vllm/models/glm5next/common/sparse_indexer.py` added +170/-0; `vllm/models/glm5next/sparse_indexer.py` added +22/-0; `vllm/models/glm5next/common/attention.py` modified +1/-1
 - Risk and verification: The diff ships test coverage in `tests/v1/attention/test_sparse_indexer_decode_seq_lens.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #56176 - [ROCm] [Bugfix] Enable Load and Inference of GLM-5.3-Flash Quark MXFP4 Checkpoint
+
+- Link: https://github.com/vllm-project/vllm/pull/56176
+- Status/date: merged / 2026-09-16
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/__init__.py`, `vllm/models/glm5next/common/__init__.py`, `vllm/models/glm5next/common/attention.py`, `vllm/models/glm5next/common/kda.py`, `vllm/models/glm5next/common/model.py` and 7 files; associated commits `c8d1cf077a78`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +164/-4, 208 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/common/model.py` renamed +14/-1 (15 lines); hunks: -1036,6 +1036,17 @@ class Glm5NextForConditionalGeneration(; -1259,7 +1270,9 @@ def _try_load_fp8_attn_proj(; symbols: Glm5NextForConditionalGeneration, _try_load_fp8_attn_proj, touching `Glm5NextForConditionalGeneration, _try_load_fp8_attn_proj`; `vllm/models/glm5next/__init__.py` modified +2/-2 (4 lines); hunks: -6,8 +6,8; `vllm/models/glm5next/common/__init__.py` added +2/-0 (2 lines); hunks: -0,0 +1,2; `vllm/models/glm5next/common/mtp.py` renamed +1/-1 (2 lines); hunks: -22,6 +22,7; -33,7 +34,6; symbols: Glm5NextMultiTokenPredictorLayer, touching `Glm5NextMultiTokenPredictorLayer`.
+- Code diff details:
+  - `vllm/models/glm5next/common/model.py` renamed +14/-1 (15 lines); hunks: -1036,6 +1036,17 @@ class Glm5NextForConditionalGeneration(; -1259,7 +1270,9 @@ def _try_load_fp8_attn_proj(; symbols: Glm5NextForConditionalGeneration, _try_load_fp8_attn_proj
+  - `vllm/models/glm5next/__init__.py` modified +2/-2 (4 lines); hunks: -6,8 +6,8
+  - `vllm/models/glm5next/common/__init__.py` added +2/-0 (2 lines); hunks: -0,0 +1,2
+  - `vllm/models/glm5next/common/mtp.py` renamed +1/-1 (2 lines); hunks: -22,6 +22,7; -33,7 +34,6; symbols: Glm5NextMultiTokenPredictorLayer
+  - `vllm/models/glm5next/common/attention.py` renamed +0/-0 (0 lines)
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/common/model.py
+@@ -1036,6 +1036,17 @@ class Glm5NextForConditionalGeneration(
++    # GLM-5.3-Flash stores the dense-MLP gate/up as separate tensors (like
++    # ``Glm4vMoeForConditionalGeneration``, ``glm4_moe`` and ``deepseek_v2``),
++    # so the fused ``gate_up_proj`` must expand to its real shard names for
++    # per-layer quant-scheme resolution. The identity ``gate_up_proj`` entry
++    # inherited from ``Glm4vForConditionalGeneration`` (pre-fused gate_up_proj)
++    # would otherwise route the module to ``global_quant_config`` and mismatch
+diff -- vllm/models/glm5next/__init__.py
+@@ -6,8 +6,8 @@
+-from .nvidia.model import Glm5NextForCausalLM, Glm5NextForConditionalGeneration
+-from .nvidia.mtp import Glm5NextMTP
++from .common.model import Glm5NextForCausalLM, Glm5NextForConditionalGeneration
++from .common.mtp import Glm5NextMTP
+diff -- vllm/models/glm5next/common/__init__.py
+@@ -0,0 +1,2 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/common/model.py` renamed +14/-1; `vllm/models/glm5next/__init__.py` modified +2/-2; `vllm/models/glm5next/common/__init__.py` added +2/-0; `vllm/models/glm5next/common/mtp.py` renamed +1/-1; `vllm/models/glm5next/common/attention.py` renamed +0/-0; `vllm/models/glm5next/common/kda.py` renamed +0/-0
+- Risk and verification: The diff ships test coverage in `tests/quantization/test_quark.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #57327 - [Perf][GLM5.3-Flash] Use cooperative top-k for small GLM decode batches
 
@@ -662,6 +751,31 @@ diff -- vllm/models/glm5next/common/attention.py
   - runtime: `vllm/models/glm5next/amd/ops/kpool_compress.py` modified +18/-16; `vllm/models/glm5next/nvidia/ops/kpool_compress.py` modified +17/-15; `vllm/models/glm5next/common/attention.py` modified +15/-3
 - Risk and verification: The diff ships test coverage in `tests/kernels/test_kpool_decode_update_batched.py`, `tests/v1/attention/test_kpool_tail_slot_mapping.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
+### PR #55222 - [Bugfix] GLM-5.3-Flash: fp8 plan dtype on SM90 sparse MLA, and right-size the indexer prefill workspace
+
+- Link: https://github.com/vllm-project/vllm/pull/55222
+- Status/date: merged / 2026-09-29
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/common/attention.py`; associated commits `c37f86e5721f`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +84/-19, 206 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/common/attention.py` modified +3/-1 (4 lines); hunks: -312,7 +312,9 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `vllm/models/glm5next/common/attention.py` modified +3/-1 (4 lines); hunks: -312,7 +312,9 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/common/attention.py
+@@ -312,7 +312,9 @@ def __init__(
+-        self.max_total_seq_len = get_max_prefill_buffer_size(vllm_config)
++        self.max_total_seq_len = (
++            get_max_prefill_buffer_size(vllm_config) // self.index_kpool
++        )
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/common/attention.py` modified +3/-1
+- Risk and verification: The diff ships test coverage in `tests/v1/attention/test_flashinfer_mla_sparse_sm90.py`, `tests/v1/attention/test_indexer_deepseek_v4_slot_mapping.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
 ### PR #55647 - [Bugfix][GLM-5.3-Flash] Take video placeholder timestamps from the pixel path's frame sampler
 
 - Link: https://github.com/vllm-project/vllm/pull/55647
@@ -735,31 +849,6 @@ diff -- vllm/models/glm5next/common/kda.py
   - tests: `tests/models/glm5next/test_kda_recurrent.py` modified +167/-0
   - runtime: `vllm/models/glm5next/common/kda.py` modified +59/-3
 - Risk and verification: The diff ships test coverage in `tests/models/glm5next/test_kda_recurrent.py`, `tests/v1/attention/test_gdn_metadata_builder.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
-### PR #55222 - [Bugfix] GLM-5.3-Flash: fp8 plan dtype on SM90 sparse MLA, and right-size the indexer prefill workspace
-
-- Link: https://github.com/vllm-project/vllm/pull/55222
-- Status/date: merged / 2026-09-29
-- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/common/attention.py`; associated commits `c37f86e5721f`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +84/-19, 206 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `vllm/models/glm5next/common/attention.py` modified +3/-1 (4 lines); hunks: -312,7 +312,9 @@ def __init__(; symbols: __init__, touching `__init__`.
-- Code diff details:
-  - `vllm/models/glm5next/common/attention.py` modified +3/-1 (4 lines); hunks: -312,7 +312,9 @@ def __init__(; symbols: __init__
-- Key code excerpts:
-
-```diff
-diff -- vllm/models/glm5next/common/attention.py
-@@ -312,7 +312,9 @@ def __init__(
--        self.max_total_seq_len = get_max_prefill_buffer_size(vllm_config)
-+        self.max_total_seq_len = (
-+            get_max_prefill_buffer_size(vllm_config) // self.index_kpool
-+        )
-```
-
-- Extracted files (not manually reviewed):
-  - runtime: `vllm/models/glm5next/common/attention.py` modified +3/-1
-- Risk and verification: The diff ships test coverage in `tests/v1/attention/test_flashinfer_mla_sparse_sm90.py`, `tests/v1/attention/test_indexer_deepseek_v4_slot_mapping.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #55389 - [Model] Extend device-side mm normalization to GLM4V/GLM5Next
 
@@ -920,43 +1009,6 @@ diff -- vllm/models/glm5next/common/model.py
   - runtime: `vllm/models/glm5next/common/multimodal.py` modified +68/-52; `vllm/models/glm5next/common/model.py` modified +74/-26; `vllm/models/qwen4_exp/amd/model.py` modified +10/-37; `vllm/models/qwen4_exp/nvidia/model.py` modified +10/-37; `vllm/models/glm5next/common/attention.py` modified +18/-14; `vllm/models/glm5next/common/mtp.py` modified +4/-4
 - Risk and verification: The diff ships test coverage in `tests/models/glm5next/test_sequence_parallel.py`, `tests/models/multimodal/processing/test_glm5next.py`, `tests/models/qwen4_exp/test_config.py`, `tests/models/qwen4_exp/test_ple.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
-### PR #59565 - [Bugfix][GLM-5.3] Size the image encoder cache from the exact token ceiling
-
-- Link: https://github.com/vllm-project/vllm/pull/59565
-- Status/date: merged / 2026-10-02
-- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_glm5next.py`, `vllm/models/glm5next/common/multimodal.py`; associated commits `5688a4dd4a1e`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +75/-0, 93 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_glm5next.py` modified +51/-0 (51 lines); hunks: -188,3 +188,54 @@ def test_mm_device_do_normalize():; symbols: test_mm_device_do_normalize, _image_info, test_image_encoder_cache_covers_full_token_budget, test_image_encoder_cache_follows_max_pixels_override, touching `test_mm_device_do_normalize, _image_info, test_image_encoder_cache_covers_full_token_budget`; `vllm/models/glm5next/common/multimodal.py` modified +24/-0 (24 lines); hunks: -2,6 +2,7; -672,6 +673,29 @@ def _get_video_max_pixels(self) -> int:; symbols: _get_video_max_pixels, get_image_size_with_most_features, _get_video_second_idx_glm46v, touching `_get_video_max_pixels, get_image_size_with_most_features, _get_video_second_idx_glm46v`.
-- Code diff details:
-  - `tests/models/multimodal/processing/test_glm5next.py` modified +51/-0 (51 lines); hunks: -188,3 +188,54 @@ def test_mm_device_do_normalize():; symbols: test_mm_device_do_normalize, _image_info, test_image_encoder_cache_covers_full_token_budget, test_image_encoder_cache_follows_max_pixels_override
-  - `vllm/models/glm5next/common/multimodal.py` modified +24/-0 (24 lines); hunks: -2,6 +2,7; -672,6 +673,29 @@ def _get_video_max_pixels(self) -> int:; symbols: _get_video_max_pixels, get_image_size_with_most_features, _get_video_second_idx_glm46v
-- Key code excerpts:
-
-```diff
-diff -- tests/models/multimodal/processing/test_glm5next.py
-@@ -188,3 +188,54 @@ def test_mm_device_do_normalize():
-+def _image_info(**kwargs):
-+    ctx = build_model_context(
-+        "zai-org/GLM-5.3-Flash",
-+        limit_mm_per_prompt={"image": 1},
-+        **kwargs,
-+    )
-diff -- vllm/models/glm5next/common/multimodal.py
-@@ -2,6 +2,7 @@
-+import math
-@@ -672,6 +673,29 @@ def _get_video_max_pixels(self) -> int:
-+    def get_image_size_with_most_features(self) -> ImageSize:
-+        # The inherited square probe strands budget whenever the token
-+        # ceiling is not a perfect square: with max_image_tokens=8000 the
-+        # square refits to 2492x2492 (89x89 = 7921 tokens) while a
-```
-
-- Extracted files (not manually reviewed):
-  - tests: `tests/models/multimodal/processing/test_glm5next.py` modified +51/-0
-  - runtime: `vllm/models/glm5next/common/multimodal.py` modified +24/-0
-- Risk and verification: The diff ships test coverage in `tests/models/multimodal/processing/test_glm5next.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #58167 - [ROCm][Perf][GLM-5.3-Flash] Add AITER topk backend for decodes
 
 - Link: https://github.com/vllm-project/vllm/pull/58167
@@ -1020,6 +1072,1552 @@ diff -- vllm/models/glm5next/common/multimodal.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/models/glm5next/common/multimodal.py` modified +4/-3
 - Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/common/multimodal.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #59565 - [Bugfix][GLM-5.3] Size the image encoder cache from the exact token ceiling
+
+- Link: https://github.com/vllm-project/vllm/pull/59565
+- Status/date: merged / 2026-10-02
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_glm5next.py`, `vllm/models/glm5next/common/multimodal.py`; associated commits `5688a4dd4a1e`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +75/-0, 93 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_glm5next.py` modified +51/-0 (51 lines); hunks: -188,3 +188,54 @@ def test_mm_device_do_normalize():; symbols: test_mm_device_do_normalize, _image_info, test_image_encoder_cache_covers_full_token_budget, test_image_encoder_cache_follows_max_pixels_override, touching `test_mm_device_do_normalize, _image_info, test_image_encoder_cache_covers_full_token_budget`; `vllm/models/glm5next/common/multimodal.py` modified +24/-0 (24 lines); hunks: -2,6 +2,7; -672,6 +673,29 @@ def _get_video_max_pixels(self) -> int:; symbols: _get_video_max_pixels, get_image_size_with_most_features, _get_video_second_idx_glm46v, touching `_get_video_max_pixels, get_image_size_with_most_features, _get_video_second_idx_glm46v`.
+- Code diff details:
+  - `tests/models/multimodal/processing/test_glm5next.py` modified +51/-0 (51 lines); hunks: -188,3 +188,54 @@ def test_mm_device_do_normalize():; symbols: test_mm_device_do_normalize, _image_info, test_image_encoder_cache_covers_full_token_budget, test_image_encoder_cache_follows_max_pixels_override
+  - `vllm/models/glm5next/common/multimodal.py` modified +24/-0 (24 lines); hunks: -2,6 +2,7; -672,6 +673,29 @@ def _get_video_max_pixels(self) -> int:; symbols: _get_video_max_pixels, get_image_size_with_most_features, _get_video_second_idx_glm46v
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/processing/test_glm5next.py
+@@ -188,3 +188,54 @@ def test_mm_device_do_normalize():
++def _image_info(**kwargs):
++    ctx = build_model_context(
++        "zai-org/GLM-5.3-Flash",
++        limit_mm_per_prompt={"image": 1},
++        **kwargs,
++    )
+diff -- vllm/models/glm5next/common/multimodal.py
+@@ -2,6 +2,7 @@
++import math
+@@ -672,6 +673,29 @@ def _get_video_max_pixels(self) -> int:
++    def get_image_size_with_most_features(self) -> ImageSize:
++        # The inherited square probe strands budget whenever the token
++        # ceiling is not a perfect square: with max_image_tokens=8000 the
++        # square refits to 2492x2492 (89x89 = 7921 tokens) while a
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/processing/test_glm5next.py` modified +51/-0
+  - runtime: `vllm/models/glm5next/common/multimodal.py` modified +24/-0
+- Risk and verification: The diff ships test coverage in `tests/models/multimodal/processing/test_glm5next.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #56974 - [Bugfix][GLM-5.3-Flash] Keep batch x heads out of gridDim.z in the GLM-5.3-Flash fused recurrent KDA kernel
+
+- Link: https://github.com/vllm-project/vllm/pull/56974
+- Status/date: merged / 2026-10-05
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/glm5next/test_kda_recurrent.py`, `vllm/models/glm5next/nvidia/ops/third_party/kda/fused_recurrent.py`, `vllm/models/glm5next/nvidia/ops/third_party/kda/kernels.py`; associated commits `ae53b06898bc`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +78/-3, 109 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/glm5next/test_kda_recurrent.py` modified +71/-0 (71 lines); hunks: -194,6 +194,77 @@ def test_fused_recurrent_kda_rejects_unaddressable_layouts():; symbols: test_fused_recurrent_kda_rejects_unaddressable_layouts, test_fused_recurrent_kda_more_than_65535_programs, run, touching `test_fused_recurrent_kda_rejects_unaddressable_layouts, test_fused_recurrent_kda_more_than_65535_programs, run`; `vllm/models/glm5next/nvidia/ops/third_party/kda/fused_recurrent.py` modified +4/-2 (6 lines); hunks: -87,7 +87,7 @@ def fused_recurrent_gated_delta_rule_fwd_kernel(; -260,7 +260,9 @@ def fused_recurrent_gated_delta_rule_fwd(; symbols: fused_recurrent_gated_delta_rule_fwd_kernel, fused_recurrent_gated_delta_rule_fwd, touching `fused_recurrent_gated_delta_rule_fwd_kernel, fused_recurrent_gated_delta_rule_fwd`; `vllm/models/glm5next/nvidia/ops/third_party/kda/kernels.py` modified +3/-1 (4 lines); hunks: -95,7 +95,9 @@ def fused_recurrent_kda_fwd(; symbols: fused_recurrent_kda_fwd, touching `fused_recurrent_kda_fwd`.
+- Code diff details:
+  - `tests/models/glm5next/test_kda_recurrent.py` modified +71/-0 (71 lines); hunks: -194,6 +194,77 @@ def test_fused_recurrent_kda_rejects_unaddressable_layouts():; symbols: test_fused_recurrent_kda_rejects_unaddressable_layouts, test_fused_recurrent_kda_more_than_65535_programs, run
+  - `vllm/models/glm5next/nvidia/ops/third_party/kda/fused_recurrent.py` modified +4/-2 (6 lines); hunks: -87,7 +87,7 @@ def fused_recurrent_gated_delta_rule_fwd_kernel(; -260,7 +260,9 @@ def fused_recurrent_gated_delta_rule_fwd(; symbols: fused_recurrent_gated_delta_rule_fwd_kernel, fused_recurrent_gated_delta_rule_fwd
+  - `vllm/models/glm5next/nvidia/ops/third_party/kda/kernels.py` modified +3/-1 (4 lines); hunks: -95,7 +95,9 @@ def fused_recurrent_kda_fwd(; symbols: fused_recurrent_kda_fwd
+- Key code excerpts:
+
+```diff
+diff -- tests/models/glm5next/test_kda_recurrent.py
+@@ -194,6 +194,77 @@ def test_fused_recurrent_kda_rejects_unaddressable_layouts():
++@pytest.mark.skipif(
++    not current_platform.is_cuda(), reason="The large-grid fix is NVIDIA-only"
++)
++@pytest.mark.parametrize("num_seqs,num_heads", [(1024, 64), (2048, 48)])
++def test_fused_recurrent_kda_more_than_65535_programs(num_seqs: int, num_heads: int):
++    """Regression test for the launch grid.
+diff -- vllm/models/glm5next/nvidia/ops/third_party/kda/fused_recurrent.py
+@@ -87,7 +87,7 @@ def fused_recurrent_gated_delta_rule_fwd_kernel(
+-    i_k, i_v, i_nh = tl.program_id(0), tl.program_id(1), tl.program_id(2)
++    i_nh, i_v, i_k = tl.program_id(0), tl.program_id(1), tl.program_id(2)
+@@ -260,7 +260,9 @@ def fused_recurrent_gated_delta_rule_fwd(
+-    grid = (NK, NV, N * HV)
++    # N * HV goes in gridDim.x: gridDim.z is capped at 65535 and batch x heads exceeds it
++    # (e.g. GLM-5.3-Flash at TP=1: 1024 x 64 = 65536 -> "invalid argument" at CUDA-graph capture).
+diff -- vllm/models/glm5next/nvidia/ops/third_party/kda/kernels.py
+@@ -95,7 +95,9 @@ def fused_recurrent_kda_fwd(
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/glm5next/test_kda_recurrent.py` modified +71/-0
+  - runtime: `vllm/models/glm5next/nvidia/ops/third_party/kda/fused_recurrent.py` modified +4/-2; `vllm/models/glm5next/nvidia/ops/third_party/kda/kernels.py` modified +3/-1
+- Risk and verification: The selected diff files include tests in `tests/models/glm5next/test_kda_recurrent.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #59211 - [Model][GLM-5.3-Flash] Support DCP for the kpool sparse indexer
+
+- Link: https://github.com/vllm-project/vllm/pull/59211
+- Status/date: merged / 2026-10-05
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/amd/sparse_indexer.py`, `vllm/models/glm5next/common/attention.py`, `vllm/models/glm5next/nvidia/sparse_indexer.py`; associated commits `30d4032363d4`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 9 files, +242/-37, 537 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/nvidia/sparse_indexer.py` modified +86/-27 (113 lines); hunks: -7,10 +7,12; -121,6 +123,9 @@ def sparse_attn_indexer_kpool(; symbols: sparse_attn_indexer_kpool, touching `sparse_attn_indexer_kpool`; `vllm/models/glm5next/amd/sparse_indexer.py` modified +4/-0 (4 lines); hunks: -733,6 +733,10 @@ def __init__(; symbols: __init__, forward_hip, touching `__init__, forward_hip`; `vllm/models/glm5next/common/attention.py` modified +3/-0 (3 lines); hunks: -209,6 +209,9 @@ def get_kv_cache_spec(self, vllm_config: VllmConfig):; symbols: get_kv_cache_spec, get_attn_backend, touching `get_kv_cache_spec, get_attn_backend`.
+- Code diff details:
+  - `vllm/models/glm5next/nvidia/sparse_indexer.py` modified +86/-27 (113 lines); hunks: -7,10 +7,12; -121,6 +123,9 @@ def sparse_attn_indexer_kpool(; symbols: sparse_attn_indexer_kpool
+  - `vllm/models/glm5next/amd/sparse_indexer.py` modified +4/-0 (4 lines); hunks: -733,6 +733,10 @@ def __init__(; symbols: __init__, forward_hip
+  - `vllm/models/glm5next/common/attention.py` modified +3/-0 (3 lines); hunks: -209,6 +209,9 @@ def get_kv_cache_spec(self, vllm_config: VllmConfig):; symbols: get_kv_cache_spec, get_attn_backend
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/nvidia/sparse_indexer.py
+@@ -7,10 +7,12 @@
++from vllm.distributed import get_dcp_group
++from vllm.model_executor.layers.sparse_attn_indexer import _merge_dcp_topk_global
+@@ -121,6 +123,9 @@ def sparse_attn_indexer_kpool(
++    dcp_rank: int = 0,
++    dcp_world_size: int = 1,
++    cp_kv_cache_interleave_size: int = 1,
+diff -- vllm/models/glm5next/amd/sparse_indexer.py
+@@ -733,6 +733,10 @@ def __init__(
++        if cfg is not None and cfg.parallel_config.decode_context_parallel_size > 1:
++            raise NotImplementedError(
++                "SparseAttnIndexerKpool on ROCm does not support DCP."
++            )
+diff -- vllm/models/glm5next/common/attention.py
+@@ -209,6 +209,9 @@ def get_kv_cache_spec(self, vllm_config: VllmConfig):
++            # Tiny per-request ring; every DCP rank keeps the full tail so the
++            # rank owning a pool can compress it.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/nvidia/sparse_indexer.py` modified +86/-27; `vllm/models/glm5next/amd/sparse_indexer.py` modified +4/-0; `vllm/models/glm5next/common/attention.py` modified +3/-0
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/nvidia/sparse_indexer.py`, `vllm/models/glm5next/amd/sparse_indexer.py`, `vllm/models/glm5next/common/attention.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #59221 - [ROCm][Perf][GLM-5.3-Flash] Enable AITER fused shared experts on gfx950
+
+- Link: https://github.com/vllm-project/vllm/pull/59221
+- Status/date: merged / 2026-10-07
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/common/model.py`, `vllm/models/glm5next/common/mtp.py`; associated commits `2a54f6b625f2`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +213/-6, 362 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/common/model.py` modified +82/-3 (85 lines); hunks: -23,6 +23,10; -258,7 +262,12 @@ def __init__(; symbols: __init__, get_layer, load_weights, touching `__init__, get_layer, load_weights`; `vllm/models/glm5next/common/mtp.py` modified +14/-1 (15 lines); hunks: -10,6 +10,9; -30,6 +33,8; symbols: __init__, set_moe_parameters, load_weights, touching `__init__, set_moe_parameters, load_weights`.
+- Code diff details:
+  - `vllm/models/glm5next/common/model.py` modified +82/-3 (85 lines); hunks: -23,6 +23,10; -258,7 +262,12 @@ def __init__(; symbols: __init__, get_layer, load_weights
+  - `vllm/models/glm5next/common/mtp.py` modified +14/-1 (15 lines); hunks: -10,6 +10,9; -30,6 +33,8; symbols: __init__, set_moe_parameters, load_weights
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/common/model.py
+@@ -23,6 +23,10 @@
++from vllm.model_executor.layers.fused_moe.utils import (
++    is_model_fused_shared_expert_compatible,
++    resolve_layer_fused_shared_expert,
++)
+@@ -258,7 +262,12 @@ def __init__(
+-        if config.n_shared_experts is None:
+diff -- vllm/models/glm5next/common/mtp.py
+@@ -10,6 +10,9 @@
++from vllm.model_executor.layers.fused_moe.utils import (
++    is_model_fused_shared_expert_compatible,
++)
+@@ -30,6 +33,8 @@
++    _fused_shared_expert_name,
++    _num_fused_shared_experts,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/common/model.py` modified +82/-3; `vllm/models/glm5next/common/mtp.py` modified +14/-1
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/common/model.py`, `vllm/models/glm5next/common/mtp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #60032 - [Model][GLM-5.3-Flash] Warm up the DCP top-k merge kernels for the kpool indexer
+
+- Link: https://github.com/vllm-project/vllm/pull/60032
+- Status/date: merged / 2026-10-08
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/nvidia/sparse_indexer.py`; associated commits `70bdce6133d0`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +9/-0, 23 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/nvidia/sparse_indexer.py` modified +9/-0 (9 lines); hunks: -26,6 +26,7; -717,6 +718,14 @@ def __init__(; symbols: __init__, cp_kv_cache_interleave_size, touching `__init__, cp_kv_cache_interleave_size`.
+- Code diff details:
+  - `vllm/models/glm5next/nvidia/sparse_indexer.py` modified +9/-0 (9 lines); hunks: -26,6 +26,7; -717,6 +718,14 @@ def __init__(; symbols: __init__, cp_kv_cache_interleave_size
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/nvidia/sparse_indexer.py
+@@ -26,6 +26,7 @@
++from vllm.utils.import_utils import has_cutedsl
+@@ -717,6 +718,14 @@ def __init__(
++            if current_platform.is_cuda() and has_cutedsl():
++                from vllm.model_executor.kernels.attention.dsa.dcp_indexer_cutedsl import (  # noqa: E501
++                    _PACK_DCP_TOPK_CANDIDATES_KERNEL,
++                    _STABLE_TOPK_FROM_GATHERED_CANDIDATES_KERNEL,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/nvidia/sparse_indexer.py` modified +9/-0
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/nvidia/sparse_indexer.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #56983 - [Spec Decode][Model] Support DFlash2 draft models with GLM-5.3-Flash
+
+- Link: https://github.com/vllm-project/vllm/pull/56983
+- Status/date: merged / 2026-10-08
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/common/model.py`; associated commits `2274e86842d6`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +47/-4, 114 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/common/model.py` modified +47/-4 (51 lines); hunks: -66,9 +66,11; -684,7 +686,7 @@ def hc_fused_post_pre(; symbols: hc_fused_post_pre, Glm5NextModel, __init__, get_layer, touching `hc_fused_post_pre, Glm5NextModel, __init__`.
+- Code diff details:
+  - `vllm/models/glm5next/common/model.py` modified +47/-4 (51 lines); hunks: -66,9 +66,11; -684,7 +686,7 @@ def hc_fused_post_pre(; symbols: hc_fused_post_pre, Glm5NextModel, __init__, get_layer
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/common/model.py
+@@ -66,9 +66,11 @@
++    EagleModelMixin,
++    SupportsEagle3,
+@@ -684,7 +686,7 @@ def hc_fused_post_pre(
+-class Glm5NextModel(nn.Module):
++class Glm5NextModel(nn.Module, EagleModelMixin):
+@@ -742,6 +744,7 @@ def get_layer(prefix: str):
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/common/model.py` modified +47/-4
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/common/model.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #60763 - [Bugfix][Spec Decode] Fix GLM-5.3-Flash DFlash2/EAGLE3 aux hidden-state capture with the upstream config
+
+- Link: https://github.com/vllm-project/vllm/pull/60763
+- Status/date: merged / 2026-10-09
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/common/model.py`; associated commits `d095e61c0b38`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +1/-1, 9 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/common/model.py` modified +1/-1 (2 lines); hunks: -788,7 +788,7 @@ def _aux_hidden_state(; symbols: _aux_hidden_state, forward, touching `_aux_hidden_state, forward`.
+- Code diff details:
+  - `vllm/models/glm5next/common/model.py` modified +1/-1 (2 lines); hunks: -788,7 +788,7 @@ def _aux_hidden_state(; symbols: _aux_hidden_state, forward
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/common/model.py
+@@ -788,7 +788,7 @@ def _aux_hidden_state(
+-        return hc_contract(completed, self.config.mhc_num_residual_streams)
++        return hc_contract(completed, self.config.hc_mult)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/common/model.py` modified +1/-1
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/common/model.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #57169 - [KV Cache] GLM-5.3-Flash: use the generic packed KV layout; CircularBufferSpec tail with speculative ring slots
+
+- Link: https://github.com/vllm-project/vllm/pull/57169
+- Status/date: merged / 2026-10-09
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/v1/attention/test_glm5next_indexer_block_sizes.py`, `tests/v1/attention/test_rocm_glm5next_sparse.py`, `vllm/models/glm5next/common/attention.py`, `vllm/models/glm5next/nvidia/ops/kpool_compress.py`; associated commits `02e55d2af38a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 83 files, +1281/-1987, 6039 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/common/attention.py` modified +14/-50 (64 lines); hunks: -33,9 +33,9; -89,15 +89,9 @@ class Glm5NextIndexerCache(DeepseekV32IndexerCache):; symbols: Glm5NextIndexerCache, __init__, get_kv_cache_spec, touching `Glm5NextIndexerCache, __init__, get_kv_cache_spec`; `vllm/model_executor/layers/attention/mla_attention.py` modified +0/-8 (8 lines); hunks: -1376,14 +1376,6 @@ def get_kv_cache_spec(self, vllm_config: VllmConfig) -> K...; symbols: get_kv_cache_spec, _v_up_proj, touching `get_kv_cache_spec, _v_up_proj`; `vllm/models/glm5next/nvidia/ops/kpool_compress.py` modified +0/-5 (5 lines); hunks: -396,11 +396,6 @@ def _kpool_tail_seed_kernel(; symbols: _kpool_tail_seed_kernel, touching `_kpool_tail_seed_kernel`; `tests/kernels/attention/test_deepgemm_attention.py` modified +46/-0 (46 lines); hunks: -313,3 +313,49 @@ def test_deepgemm_fp8_fp4_paged_mqa_logits(batch_size: int,...; symbols: test_deepgemm_fp8_fp4_paged_mqa_logits, test_deepgemm_paged_mqa_packed_manager_block_stride, touching `test_deepgemm_fp8_fp4_paged_mqa_logits, test_deepgemm_paged_mqa_packed_manager_block_stride`.
+- Code diff details:
+  - `vllm/models/glm5next/common/attention.py` modified +14/-50 (64 lines); hunks: -33,9 +33,9; -89,15 +89,9 @@ class Glm5NextIndexerCache(DeepseekV32IndexerCache):; symbols: Glm5NextIndexerCache, __init__, get_kv_cache_spec
+  - `vllm/model_executor/layers/attention/mla_attention.py` modified +0/-8 (8 lines); hunks: -1376,14 +1376,6 @@ def get_kv_cache_spec(self, vllm_config: VllmConfig) -> K...; symbols: get_kv_cache_spec, _v_up_proj
+  - `vllm/models/glm5next/nvidia/ops/kpool_compress.py` modified +0/-5 (5 lines); hunks: -396,11 +396,6 @@ def _kpool_tail_seed_kernel(; symbols: _kpool_tail_seed_kernel
+  - `tests/kernels/attention/test_deepgemm_attention.py` modified +46/-0 (46 lines); hunks: -313,3 +313,49 @@ def test_deepgemm_fp8_fp4_paged_mqa_logits(batch_size: int,...; symbols: test_deepgemm_fp8_fp4_paged_mqa_logits, test_deepgemm_paged_mqa_packed_manager_block_stride
+  - `tests/v1/attention/test_glm5next_indexer_block_sizes.py` added +40/-0 (40 lines); hunks: -0,0 +1,40; symbols: test_glm5next_indexer_kernel_block_sizes
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/common/attention.py
+@@ -33,9 +33,9 @@
+-from vllm.utils.deep_gemm import PAGED_MQA_PAGE_SIZES
+-from vllm.v1.kv_cache_interface import KpoolTailSpec, MLAAttentionSpec
++from vllm.v1.attention.backends.mla.indexer import Glm5NextIndexerBackend
++from vllm.v1.kv_cache_interface import CircularBufferSpec, MLAAttentionSpec
+@@ -89,15 +89,9 @@ class Glm5NextIndexerCache(DeepseekV32IndexerCache):
+-    ``cache_config.block_size``. DeepGEMM's paged-MQA kernel
+diff -- vllm/model_executor/layers/attention/mla_attention.py
+@@ -1376,14 +1376,6 @@ def get_kv_cache_spec(self, vllm_config: VllmConfig) -> KVCacheSpec:
+-        # SM100 FlashMLA paged kernels also express TMA coordinates in token rows.
+-        uses_tma_rows = (
+-            self.attn_backend.get_name() == "FLASHMLA_SPARSE"
+-            and self.kv_cache_dtype in ("fp8_ds_mla", "nvfp4_ds_mla")
+-            and current_platform.is_device_capability_family(100)
+-        )
+diff -- vllm/models/glm5next/nvidia/ops/kpool_compress.py
+@@ -396,11 +396,6 @@ def _kpool_tail_seed_kernel(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/common/attention.py` modified +14/-50; `vllm/model_executor/layers/attention/mla_attention.py` modified +0/-8; `vllm/models/glm5next/nvidia/ops/kpool_compress.py` modified +0/-5
+  - tests: `tests/kernels/attention/test_deepgemm_attention.py` modified +46/-0; `tests/v1/attention/test_glm5next_indexer_block_sizes.py` added +40/-0; `tests/v1/attention/test_rocm_glm5next_sparse.py` modified +6/-0
+- Risk and verification: The selected diff files include tests in `tests/kernels/attention/test_deepgemm_attention.py`, `tests/v1/attention/test_glm5next_indexer_block_sizes.py`, `tests/v1/attention/test_rocm_glm5next_sparse.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #54951 - [Perf][GLM-5.3-Flash] Shard long-context indexer prefill rows across TP
+
+- Link: https://github.com/vllm-project/vllm/pull/54951
+- Status/date: merged / 2026-10-11
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/nvidia/sparse_indexer.py`; associated commits `3e8e1364ff41`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +436/-38, 658 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/nvidia/sparse_indexer.py` modified +40/-23 (63 lines); hunks: -12,7 +12,11; -169,6 +173,10 @@ def sparse_attn_indexer_kpool(; symbols: sparse_attn_indexer_kpool, touching `sparse_attn_indexer_kpool`.
+- Code diff details:
+  - `vllm/models/glm5next/nvidia/sparse_indexer.py` modified +40/-23 (63 lines); hunks: -12,7 +12,11; -169,6 +173,10 @@ def sparse_attn_indexer_kpool(; symbols: sparse_attn_indexer_kpool
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/nvidia/sparse_indexer.py
+@@ -12,7 +12,11 @@
+-from vllm.model_executor.layers.sparse_attn_indexer import _merge_dcp_topk_global
++from vllm.model_executor.layers.sparse_attn_indexer import (
++    PrefillRowShard,
++    _merge_dcp_topk_global,
++    _reserve_row_shard_exchange_transient,
++)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/nvidia/sparse_indexer.py` modified +40/-23
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/nvidia/sparse_indexer.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #59147 - [Bugfix][GLM-5.3-Flash] Honor `--mamba-ssm-cache-dtype` for the KDA recurrent state
+
+- Link: https://github.com/vllm-project/vllm/pull/59147
+- Status/date: merged / 2026-10-11
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/glm5next/test_kda_state_dtype.py`, `vllm/models/glm5next/common/kda.py`, `vllm/models/glm5next/common/model.py`; associated commits `f26d9f432ced`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +47/-2, 64 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/glm5next/test_kda_state_dtype.py` added +41/-0 (41 lines); hunks: -0,0 +1,41; symbols: test_kda_recurrent_state_dtype_follows_ssm_cache_dtype, touching `test_kda_recurrent_state_dtype_follows_ssm_cache_dtype`; `vllm/models/glm5next/common/kda.py` modified +3/-1 (4 lines); hunks: -181,7 +181,9 @@ def get_state_dtype(; symbols: get_state_dtype, get_state_shape, touching `get_state_dtype, get_state_shape`; `vllm/models/glm5next/common/model.py` modified +3/-1 (4 lines); hunks: -1092,7 +1092,9 @@ def get_mamba_state_dtype_from_config(; symbols: get_mamba_state_dtype_from_config, touching `get_mamba_state_dtype_from_config`.
+- Code diff details:
+  - `tests/models/glm5next/test_kda_state_dtype.py` added +41/-0 (41 lines); hunks: -0,0 +1,41; symbols: test_kda_recurrent_state_dtype_follows_ssm_cache_dtype
+  - `vllm/models/glm5next/common/kda.py` modified +3/-1 (4 lines); hunks: -181,7 +181,9 @@ def get_state_dtype(; symbols: get_state_dtype, get_state_shape
+  - `vllm/models/glm5next/common/model.py` modified +3/-1 (4 lines); hunks: -1092,7 +1092,9 @@ def get_mamba_state_dtype_from_config(; symbols: get_mamba_state_dtype_from_config
+- Key code excerpts:
+
+```diff
+diff -- tests/models/glm5next/test_kda_state_dtype.py
+@@ -0,0 +1,41 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""``--mamba-ssm-cache-dtype`` must reach GLM-5.3-Flash's KDA recurrent state
++(it used to be dropped, leaving the state float32 unconditionally)."""
++from types import SimpleNamespace
++import pytest
+diff -- vllm/models/glm5next/common/kda.py
+@@ -181,7 +181,9 @@ def get_state_dtype(
+-            self.model_config.dtype, self.cache_config.mamba_cache_dtype
++            self.model_config.dtype,
++            self.cache_config.mamba_cache_dtype,
++            self.cache_config.mamba_ssm_cache_dtype,
+diff -- vllm/models/glm5next/common/model.py
+@@ -1092,7 +1092,9 @@ def get_mamba_state_dtype_from_config(
+-            vllm_config.model_config.dtype, vllm_config.cache_config.mamba_cache_dtype
++            vllm_config.model_config.dtype,
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/glm5next/test_kda_state_dtype.py` added +41/-0
+  - runtime: `vllm/models/glm5next/common/kda.py` modified +3/-1; `vllm/models/glm5next/common/model.py` modified +3/-1
+- Risk and verification: The selected diff files include tests in `tests/models/glm5next/test_kda_state_dtype.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #60753 - [Perf][ROCm][GLM-5.3-Flash] AITER prefill indexer topk
+
+- Link: https://github.com/vllm-project/vllm/pull/60753
+- Status/date: merged / 2026-10-14
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/amd/sparse_indexer.py`; associated commits `3f729dafcc5a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +146/-10, 164 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/amd/sparse_indexer.py` modified +27/-10 (37 lines); hunks: -396,16 +396,33 @@ def sparse_attn_indexer_kpool(; symbols: sparse_attn_indexer_kpool, touching `sparse_attn_indexer_kpool`.
+- Code diff details:
+  - `vllm/models/glm5next/amd/sparse_indexer.py` modified +27/-10 (37 lines); hunks: -396,16 +396,33 @@ def sparse_attn_indexer_kpool(; symbols: sparse_attn_indexer_kpool
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/amd/sparse_indexer.py
+@@ -396,16 +396,33 @@ def sparse_attn_indexer_kpool(
+-            torch.ops._C.top_k_per_row_prefill(
+-                logits,
+-                chunk.cu_seqlen_ks,
+-                chunk.cu_seqlen_ke,
+-                topk_dst,
+-                num_rows,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/amd/sparse_indexer.py` modified +27/-10
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/amd/sparse_indexer.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #62843 - [Perf][GLM-5.3] Enable GLM low-latency BF16 GEMM on SM107
+
+- Link: https://github.com/vllm-project/vllm/pull/62843
+- Status/date: merged / 2026-10-22
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py`; associated commits `38955340b752`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +239/-55, 430 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` modified +142/-8 (150 lines); hunks: -1,6 +1,13; -64,7 +71,7 @@ def build_plan(self) -> dict[int, ResolvedCall]:; symbols: build_plan, _is_sm103, _low_latency_table, _is_supported_row_major, touching `build_plan, _is_sm103, _low_latency_table`.
+- Code diff details:
+  - `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` modified +142/-8 (150 lines); hunks: -1,6 +1,13; -64,7 +71,7 @@ def build_plan(self) -> dict[int, ResolvedCall]:; symbols: build_plan, _is_sm103, _low_latency_table, _is_supported_row_major
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py
+@@ -1,6 +1,13 @@
+-"""GLM-5.2 decode GEMM selection for unquantized BF16 on SM103."""
++"""GLM-5.2 decode GEMM selection for unquantized BF16 on SM103/SM107.
++Dispatch is by local ``(N, K)`` weight shape and token count ``M``.
++:data:`GLM52_PROJECTIONS` was measured on B300 (SM103) and
++:data:`GLM52_PROJECTIONS_SM107` on VRNVL72 (SM107). The SM107 table also covers
++the TP4 projections (q_b, o_proj, shared expert) and the replicated indexer
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` modified +142/-8
+- Risk and verification: Runtime changes concentrate in `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #60991 - [Bugfix] Fuse GLM-5.3 KDA q|k|v convs into one conv1d parameter
+
+- Link: https://github.com/vllm-project/vllm/pull/60991
+- Status/date: merged / 2026-10-27
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/glm5next/test_kda_conv_weight_refit.py`, `tests/models/glm5next/test_kda_recurrent.py`, `vllm/models/glm5next/common/kda.py`, `vllm/models/glm5next/common/model.py`; associated commits `de096755ad7b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +184/-46, 274 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/glm5next/test_kda_conv_weight_refit.py` added +133/-0 (133 lines); hunks: -0,0 +1,133; symbols: _checkpoint_weights, _load, _kernel_view, conv1d, touching `_checkpoint_weights, _load, _kernel_view`; `vllm/models/glm5next/common/kda.py` modified +44/-44 (88 lines); hunks: -21,6 +21,9; -160,6 +163,36 @@ def _resolve_kda_prefill_backend(; symbols: _resolve_kda_prefill_backend, _fused_qkv_conv1d, Glm5NextLinearAttention, __init__, touching `_resolve_kda_prefill_backend, _fused_qkv_conv1d, Glm5NextLinearAttention`; `tests/models/glm5next/test_kda_recurrent.py` modified +3/-2 (5 lines); hunks: -303,8 +303,9 @@ def test_prefill_checkpoint_resumes_suffix(monkeypatch, dim_...; symbols: test_prefill_checkpoint_resumes_suffix, touching `test_prefill_checkpoint_resumes_suffix`; `vllm/models/glm5next/common/model.py` modified +4/-0 (4 lines); hunks: -874,6 +874,10 @@ def load_weights(self, weights: Iterable[tuple[str, torch.T...; symbols: load_weights, touching `load_weights`.
+- Code diff details:
+  - `tests/models/glm5next/test_kda_conv_weight_refit.py` added +133/-0 (133 lines); hunks: -0,0 +1,133; symbols: _checkpoint_weights, _load, _kernel_view, conv1d
+  - `vllm/models/glm5next/common/kda.py` modified +44/-44 (88 lines); hunks: -21,6 +21,9; -160,6 +163,36 @@ def _resolve_kda_prefill_backend(; symbols: _resolve_kda_prefill_backend, _fused_qkv_conv1d, Glm5NextLinearAttention, __init__
+  - `tests/models/glm5next/test_kda_recurrent.py` modified +3/-2 (5 lines); hunks: -303,8 +303,9 @@ def test_prefill_checkpoint_resumes_suffix(monkeypatch, dim_...; symbols: test_prefill_checkpoint_resumes_suffix
+  - `vllm/models/glm5next/common/model.py` modified +4/-0 (4 lines); hunks: -874,6 +874,10 @@ def load_weights(self, weights: Iterable[tuple[str, torch.T...; symbols: load_weights
+- Key code excerpts:
+
+```diff
+diff -- tests/models/glm5next/test_kda_conv_weight_refit.py
+@@ -0,0 +1,133 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""GLM-5.3-Flash KDA q|k|v short convs are one fused parameter.
++The conv kernels read ``conv1d.weight`` directly, so an RL refit must reach it
++through every write path (#55087), and FULL cudagraphs capture its address, so
++it must never move.
+diff -- vllm/models/glm5next/common/kda.py
+@@ -21,6 +21,9 @@
++from vllm.model_executor.layers.mamba.gdn.kimi_gdn_linear_attn import (
++    _make_fused_conv1d_weight_loader,
++)
+@@ -160,6 +163,36 @@ def _resolve_kda_prefill_backend(
++def _fused_qkv_conv1d(
++    conv_size: int, projection_size: int, tp_size: int, tp_rank: int, prefix: str
+diff -- tests/models/glm5next/test_kda_recurrent.py
+@@ -303,8 +303,9 @@ def test_prefill_checkpoint_resumes_suffix(monkeypatch, dim_first, num_spec, off
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/glm5next/test_kda_conv_weight_refit.py` added +133/-0; `tests/models/glm5next/test_kda_recurrent.py` modified +3/-2
+  - runtime: `vllm/models/glm5next/common/kda.py` modified +44/-44; `vllm/models/glm5next/common/model.py` modified +4/-0
+- Risk and verification: The selected diff files include tests in `tests/models/glm5next/test_kda_conv_weight_refit.py`, `tests/models/glm5next/test_kda_recurrent.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #64481 - [Perf][GLM-5.3] Enable GLM low-latency BF16 GEMM on SM100
+
+- Link: https://github.com/vllm-project/vllm/pull/64481
+- Status/date: merged / 2026-10-29
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py`; associated commits `1ca0dfb97612`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +129/-5, 176 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` modified +126/-3 (129 lines); hunks: -1,10 +1,11; -208,12 +209,134 @@ def build_plan(self) -> dict[int, ResolvedCall]:; symbols: build_plan, _low_latency_table, touching `build_plan, _low_latency_table`.
+- Code diff details:
+  - `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` modified +126/-3 (129 lines); hunks: -1,10 +1,11; -208,12 +209,134 @@ def build_plan(self) -> dict[int, ResolvedCall]:; symbols: build_plan, _low_latency_table
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py
+@@ -1,10 +1,11 @@
+-"""GLM-5.2 decode GEMM selection for unquantized BF16 on SM103/SM107.
++"""GLM-5.2 decode GEMM selection for unquantized BF16 on SM100/SM103/SM107.
+-:data:`GLM52_PROJECTIONS` was measured on B300 (SM103) and
+-:data:`GLM52_PROJECTIONS_SM107` on VRNVL72 (SM107). The SM107 table also covers
++:data:`GLM52_PROJECTIONS` was measured on B300 (SM103),
++:data:`GLM52_PROJECTIONS_SM107` on VRNVL72 (SM107) and
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` modified +126/-3
+- Risk and verification: Runtime changes concentrate in `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #60229 - [Spec Decode][GLM-5.3-Flash] Support adaptive verification
+
+- Link: https://github.com/vllm-project/vllm/pull/60229
+- Status/date: merged / 2026-10-29
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/common/sparse_indexer.py`; associated commits `cebe1097232e`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +287/-16, 495 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/common/sparse_indexer.py` modified +29/-10 (39 lines); hunks: -16,29 +16,45 @@ def _build_decode_scatter_indices(; -59,14 +75,17 @@ def _scatter_decode_tokens_by_request(; symbols: _build_decode_scatter_indices, _scatter_decode_tokens_by_request, _decode_topk_seq_lens, touching `_build_decode_scatter_indices, _scatter_decode_tokens_by_request, _decode_topk_seq_lens`.
+- Code diff details:
+  - `vllm/models/glm5next/common/sparse_indexer.py` modified +29/-10 (39 lines); hunks: -16,29 +16,45 @@ def _build_decode_scatter_indices(; -59,14 +75,17 @@ def _scatter_decode_tokens_by_request(; symbols: _build_decode_scatter_indices, _scatter_decode_tokens_by_request, _decode_topk_seq_lens
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/common/sparse_indexer.py
+@@ -16,29 +16,45 @@ def _build_decode_scatter_indices(
+-    batch, with ``n == decode_lens.sum()`` as a host int (avoids a
+-    device sync and keeps both repeat_interleaves sync-free).
++    batch. ``n`` is the graph-padded token count and may be larger than
++    ``decode_lens.sum()`` under adaptive verification. All graph-padding tokens
++    are mapped to a dummy request that is appended as the last one
++    (``idx=num_requests``).
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/common/sparse_indexer.py` modified +29/-10
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/common/sparse_indexer.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #64071 - [EPD] Metadata-only image and video inputs for GLM-5.3-Flash
+
+- Link: https://github.com/vllm-project/vllm/pull/64071
+- Status/date: merged / 2026-10-30
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/glm5next/test_epd_metadata.py`, `tests/models/multimodal/processing/test_glm5next.py`, `vllm/models/glm5next/common/multimodal.py`; associated commits `a17e79abde45`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +636/-52, 834 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_glm5next.py` modified +214/-1 (215 lines); hunks: -9,9 +9,14; -21,13 +26,179; symbols: _video_with_metadata, test_glm5_metadata_only_roundtrip, test_glm5_raw_video_timestamps_follow_sampled_frames, processor, touching `_video_with_metadata, test_glm5_metadata_only_roundtrip, test_glm5_raw_video_timestamps_follow_sampled_frames`; `tests/models/glm5next/test_epd_metadata.py` added +132/-0 (132 lines); hunks: -0,0 +1,132; symbols: test_glm5_image_metadata_requires_ec_consumer, test_glm5_video_metadata_requires_timestamps, test_glm_dict_embeds_must_match_grid_and_hidden_size, touching `test_glm5_image_metadata_requires_ec_consumer, test_glm5_video_metadata_requires_timestamps, test_glm_dict_embeds_must_match_grid_and_hidden_size`; `vllm/models/glm5next/common/multimodal.py` modified +8/-9 (17 lines); hunks: -713,13 +713,15 @@ def _get_video_second_idx_glm46v(; -820,10 +822,7 @@ def _get_vision_info(; symbols: _get_video_second_idx_glm46v, _get_vision_info, Glm5NextMultiModalProcessor, _hf_processor_applies_updates, touching `_get_video_second_idx_glm46v, _get_vision_info, Glm5NextMultiModalProcessor`.
+- Code diff details:
+  - `tests/models/multimodal/processing/test_glm5next.py` modified +214/-1 (215 lines); hunks: -9,9 +9,14; -21,13 +26,179; symbols: _video_with_metadata, test_glm5_metadata_only_roundtrip, test_glm5_raw_video_timestamps_follow_sampled_frames, processor
+  - `tests/models/glm5next/test_epd_metadata.py` added +132/-0 (132 lines); hunks: -0,0 +1,132; symbols: test_glm5_image_metadata_requires_ec_consumer, test_glm5_video_metadata_requires_timestamps, test_glm_dict_embeds_must_match_grid_and_hidden_size
+  - `vllm/models/glm5next/common/multimodal.py` modified +8/-9 (17 lines); hunks: -713,13 +713,15 @@ def _get_video_second_idx_glm46v(; -820,10 +822,7 @@ def _get_vision_info(; symbols: _get_video_second_idx_glm46v, _get_vision_info, Glm5NextMultiModalProcessor, _hf_processor_applies_updates
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/processing/test_glm5next.py
+@@ -9,9 +9,14 @@
+-The checks below are arithmetic: no weights, no GPU.
++The grid checks below are arithmetic: no weights, no GPU.
++``test_glm5_metadata_only_roundtrip`` loads the processor and compares
++raw media with metadata-only prompts.
++import json
++import numpy as np
+diff -- tests/models/glm5next/test_epd_metadata.py
+@@ -0,0 +1,132 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""EPD metadata-only parser contract shared by GLM-4V and GLM-5.3-Flash."""
++import pytest
++import torch
++from vllm.model_executor.models.glm4_1v import Glm4vMultiModalDataParser
+diff -- vllm/models/glm5next/common/multimodal.py
+@@ -713,13 +713,15 @@ def _get_video_second_idx_glm46v(
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/processing/test_glm5next.py` modified +214/-1; `tests/models/glm5next/test_epd_metadata.py` added +132/-0
+  - runtime: `vllm/models/glm5next/common/multimodal.py` modified +8/-9
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_glm5next.py`, `tests/models/glm5next/test_epd_metadata.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #64644 - [CI] Fix mypy errors in test_glm5next.py
+
+- Link: https://github.com/vllm-project/vllm/pull/64644
+- Status/date: merged / 2026-10-30
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_glm5next.py`; associated commits `335dd77b0916`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +7/-5, 22 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_glm5next.py` modified +7/-5 (12 lines); hunks: -158,14 +158,16 @@ def test_glm5_raw_video_timestamps_follow_sampled_frames():; symbols: test_glm5_raw_video_timestamps_follow_sampled_frames, touching `test_glm5_raw_video_timestamps_follow_sampled_frames`.
+- Code diff details:
+  - `tests/models/multimodal/processing/test_glm5next.py` modified +7/-5 (12 lines); hunks: -158,14 +158,16 @@ def test_glm5_raw_video_timestamps_follow_sampled_frames():; symbols: test_glm5_raw_video_timestamps_follow_sampled_frames
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/processing/test_glm5next.py
+@@ -158,14 +158,16 @@ def test_glm5_raw_video_timestamps_follow_sampled_frames():
+-    item = raw["mm_kwargs"]["video"][0].get_data()
++    video_item = raw["mm_kwargs"]["video"][0]
++    assert video_item is not None
++    item = video_item.get_data()
+-    grid_t = int(grid.reshape(-1)[0] if hasattr(grid, "reshape") else grid[0])
+-    if hasattr(timestamps, "reshape"):
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/processing/test_glm5next.py` modified +7/-5
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_glm5next.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #62424 - [Rust Frontend] Add native GLM-5.3 / GLM-5.3-Flash chat rendering
+
+- Link: https://github.com/vllm-project/vllm/pull/62424
+- Status/date: merged / 2026-10-30
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/zai-org/GLM-5.3-Flash.yaml`, `recipes/models/zai-org/GLM-5.3.yaml`, `rust/src/chat/src/renderer/glm5_next/encoding.rs`, `rust/src/chat/src/renderer/glm5_next/fixtures/glm_5_3.jinja`, `rust/src/chat/src/renderer/glm5_next/fixtures/glm_5_3_flash.jinja` and 8 files; associated commits `d14f72c7fe13`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 18 files, +4965/-59, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `recipes/models/zai-org/GLM-5.3.yaml` modified +36/-15 (51 lines); `recipes/models/zai-org/GLM-5.3-Flash.yaml` modified +32/-8 (40 lines); `rust/src/chat/src/renderer/glm5_next/fixtures/test_cases.json` added +3001/-0 (3001 lines); `rust/src/chat/src/renderer/glm5_next/encoding.rs` added +535/-0 (535 lines).
+- Code diff details:
+  - `recipes/models/zai-org/GLM-5.3.yaml` modified +36/-15 (51 lines)
+  - `recipes/models/zai-org/GLM-5.3-Flash.yaml` modified +32/-8 (40 lines)
+  - `rust/src/chat/src/renderer/glm5_next/fixtures/test_cases.json` added +3001/-0 (3001 lines)
+  - `rust/src/chat/src/renderer/glm5_next/encoding.rs` added +535/-0 (535 lines)
+  - `rust/src/chat/src/renderer/glm5_next/tests.rs` added +492/-0 (492 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `recipes/models/zai-org/GLM-5.3.yaml` modified +36/-15; `recipes/models/zai-org/GLM-5.3-Flash.yaml` modified +32/-8
+  - other: `rust/src/chat/src/renderer/glm5_next/fixtures/test_cases.json` added +3001/-0; `rust/src/chat/src/renderer/glm5_next/encoding.rs` added +535/-0; `rust/src/chat/src/renderer/glm5_next/tests.rs` added +492/-0; `rust/src/chat/src/renderer/glm5_next/fixtures/glm_5_3_flash.jinja` added +257/-0; `rust/src/chat/src/renderer/glm5_next/fixtures/glm_5_3.jinja` added +251/-0; `rust/src/chat/src/renderer/glm5_next/mod.rs` added +74/-0
+- Risk and verification: The matched documentation or recipe is in `recipes/models/zai-org/GLM-5.3.yaml`, `recipes/models/zai-org/GLM-5.3-Flash.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #61614 - [Perf][GLM-5.3-Flash] Update FlashKDA pin, consume row-strided QKV directly
+
+- Link: https://github.com/vllm-project/vllm/pull/61614
+- Status/date: merged / 2026-10-31
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/common/kda.py`; associated commits `602811546b03`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +6/-5, 26 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/common/kda.py` modified +5/-4 (9 lines); hunks: -424,11 +424,12 @@ def _flashkda_prefill(; symbols: _flashkda_prefill, touching `_flashkda_prefill`.
+- Code diff details:
+  - `vllm/models/glm5next/common/kda.py` modified +5/-4 (9 lines); hunks: -424,11 +424,12 @@ def _flashkda_prefill(; symbols: _flashkda_prefill
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/common/kda.py
+@@ -424,11 +424,12 @@ def _flashkda_prefill(
+-        # FlashKDA hardcodes dense q/k/v/g strides; beta may be row-strided.
++        # FlashKDA accepts row-strided q/k/v (contiguous H/D rows, aligned
++        # token stride), so the packed q|k|v views are passed without a copy.
+-            q.contiguous(),
+-            k.contiguous(),
+-            v.contiguous(),
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/common/kda.py` modified +5/-4
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/common/kda.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #60919 - [JIT][ROCm] Fully warmup GLM-5.3-Flash
+
+- Link: https://github.com/vllm-project/vllm/pull/60919
+- Status/date: merged / 2026-11-04
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/amd/ops/kpool_compress.py`, `vllm/models/glm5next/amd/sparse_indexer.py`, `vllm/models/glm5next/common/kda.py`; associated commits `beaa72618e3b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +310/-47, 531 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/amd/ops/kpool_compress.py` modified +151/-28 (179 lines); hunks: -12,8 +12,16; -68,7 +76,7 @@ def _hadamard128(x):; symbols: _hadamard128, _kpool_softmax_rotate_write_cache_kernel, _kpool_compress_warmup_inputs, kpool_compress_dispatch, touching `_hadamard128, _kpool_softmax_rotate_write_cache_kernel, _kpool_compress_warmup_inputs`; `vllm/models/glm5next/amd/sparse_indexer.py` modified +16/-0 (16 lines); hunks: -754,6 +754,22 @@ def __init__(; symbols: __init__, forward_hip, touching `__init__, forward_hip`; `vllm/models/glm5next/common/kda.py` modified +6/-0 (6 lines); hunks: -48,6 +48,7; -358,6 +359,11 @@ def _a_log_weight_loader(param, loaded_weight):; symbols: _a_log_weight_loader, touching `_a_log_weight_loader`.
+- Code diff details:
+  - `vllm/models/glm5next/amd/ops/kpool_compress.py` modified +151/-28 (179 lines); hunks: -12,8 +12,16; -68,7 +76,7 @@ def _hadamard128(x):; symbols: _hadamard128, _kpool_softmax_rotate_write_cache_kernel, _kpool_compress_warmup_inputs, kpool_compress_dispatch
+  - `vllm/models/glm5next/amd/sparse_indexer.py` modified +16/-0 (16 lines); hunks: -754,6 +754,22 @@ def __init__(; symbols: __init__, forward_hip
+  - `vllm/models/glm5next/common/kda.py` modified +6/-0 (6 lines); hunks: -48,6 +48,7; -358,6 +359,11 @@ def _a_log_weight_loader(param, loaded_weight):; symbols: _a_log_weight_loader
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/amd/ops/kpool_compress.py
+@@ -12,8 +12,16 @@
++from typing import Any
++from vllm.model_executor.warmup.jit_warmup_triton_helper import (
++    DispatchSpec,
++    TritonWarmupTensor,
++    triton_kernel_dispatcher_with_warmup,
++    triton_ptr_range,
+diff -- vllm/models/glm5next/amd/sparse_indexer.py
+@@ -754,6 +754,22 @@ def __init__(
++        model_config = cfg.model_config if cfg is not None else None
++        hf_config = model_config.hf_text_config if model_config is not None else None
++        index_kpool = getattr(hf_config, "index_kpool", None) or 1
++        if index_kpool > 1:
++            kpool_ops.kpool_compress_dispatch.register_warmup(
++                k_cache=k_cache,
+diff -- vllm/models/glm5next/common/kda.py
+@@ -48,6 +48,7 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/amd/ops/kpool_compress.py` modified +151/-28; `vllm/models/glm5next/amd/sparse_indexer.py` modified +16/-0; `vllm/models/glm5next/common/kda.py` modified +6/-0
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/amd/ops/kpool_compress.py`, `vllm/models/glm5next/amd/sparse_indexer.py`, `vllm/models/glm5next/common/kda.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #60895 - [Perf][GLM-5.3-Flash] DeepGEMM FP8 MegaMoE with fused shared experts
+
+- Link: https://github.com/vllm-project/vllm/pull/60895
+- Status/date: merged / 2026-11-05
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/glm5next/test_mega_moe.py`, `vllm/models/glm5next/common/model.py`, `vllm/models/glm5next/common/mtp.py`, `vllm/models/glm5next/nvidia/mega_moe.py`; associated commits `7e3c015543a3`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +656/-3, 779 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/glm5next/test_mega_moe.py` added +277/-0 (277 lines); hunks: -0,0 +1,277; symbols: sm100_mega_moe_layout, _block_fp8, _dequant_block, _dequant_ue8m0, touching `sm100_mega_moe_layout, _block_fp8, _dequant_block`; `vllm/models/glm5next/nvidia/mega_moe.py` added +228/-0 (228 lines); hunks: -0,0 +1,228; symbols: Glm5NextMegaMoEExperts, __init__, _fusable_shared_experts, _create_weights, touching `Glm5NextMegaMoEExperts, __init__, _fusable_shared_experts`; `vllm/models/glm5next/common/model.py` modified +110/-3 (113 lines); hunks: -9,7 +9,8; -24,6 +25,9; symbols: __init__, _init_mega_moe_experts, finalize_mega_moe_weights, touching `__init__, _init_mega_moe_experts, finalize_mega_moe_weights`; `vllm/models/glm5next/common/mtp.py` modified +15/-0 (15 lines); hunks: -8,6 +8,7; -211,6 +212,9 @@ def get_top_tokens(; symbols: get_top_tokens, Glm5NextMTP, __init__, load_weights, touching `get_top_tokens, Glm5NextMTP, __init__`.
+- Code diff details:
+  - `tests/models/glm5next/test_mega_moe.py` added +277/-0 (277 lines); hunks: -0,0 +1,277; symbols: sm100_mega_moe_layout, _block_fp8, _dequant_block, _dequant_ue8m0
+  - `vllm/models/glm5next/nvidia/mega_moe.py` added +228/-0 (228 lines); hunks: -0,0 +1,228; symbols: Glm5NextMegaMoEExperts, __init__, _fusable_shared_experts, _create_weights
+  - `vllm/models/glm5next/common/model.py` modified +110/-3 (113 lines); hunks: -9,7 +9,8; -24,6 +25,9; symbols: __init__, _init_mega_moe_experts, finalize_mega_moe_weights
+  - `vllm/models/glm5next/common/mtp.py` modified +15/-0 (15 lines); hunks: -8,6 +8,7; -211,6 +212,9 @@ def get_top_tokens(; symbols: get_top_tokens, Glm5NextMTP, __init__, load_weights
+- Key code excerpts:
+
+```diff
+diff -- tests/models/glm5next/test_mega_moe.py
+@@ -0,0 +1,277 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""GLM-5.3-Flash MegaMoE: block-FP8 checkpoint shards requantized to the
++MXFP8 MegaMoE kernel layout."""
++from types import SimpleNamespace
++import pytest
+diff -- vllm/models/glm5next/nvidia/mega_moe.py
+@@ -0,0 +1,228 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""GLM-5.3-Flash adapter for the DeepGEMM MegaMoE kernel."""
++import torch
++from torch import nn
++from vllm.config import VllmConfig
+diff -- vllm/models/glm5next/common/model.py
+@@ -9,7 +9,8 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/glm5next/test_mega_moe.py` added +277/-0
+  - runtime: `vllm/models/glm5next/nvidia/mega_moe.py` added +228/-0; `vllm/models/glm5next/common/model.py` modified +110/-3; `vllm/models/glm5next/common/mtp.py` modified +15/-0
+- Risk and verification: The selected diff files include tests in `tests/models/glm5next/test_mega_moe.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #65968 - [Docs][ROCm] Fix stale AMD recipe images for GLM-5 and GLM-5.1
+
+- Link: https://github.com/vllm-project/vllm/pull/65968
+- Status/date: merged / 2026-11-06
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/zai-org/GLM-5.1.yaml`, `recipes/models/zai-org/GLM-5.yaml`; associated commits `a7809d0cc5ba`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +8/-17, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `recipes/models/zai-org/GLM-5.1.yaml` modified +4/-9 (13 lines); `recipes/models/zai-org/GLM-5.yaml` modified +4/-8 (12 lines).
+- Code diff details:
+  - `recipes/models/zai-org/GLM-5.1.yaml` modified +4/-9 (13 lines)
+  - `recipes/models/zai-org/GLM-5.yaml` modified +4/-8 (12 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `recipes/models/zai-org/GLM-5.1.yaml` modified +4/-9; `recipes/models/zai-org/GLM-5.yaml` modified +4/-8
+- Risk and verification: The matched documentation or recipe is in `recipes/models/zai-org/GLM-5.1.yaml`, `recipes/models/zai-org/GLM-5.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #65778 - [Bugfix][Multimodal] Fix FlashInfer ViT attention for GLM-4.1V, GLM-OCR and GLM-5.3-Flash
+
+- Link: https://github.com/vllm-project/vllm/pull/65778
+- Status/date: merged / 2026-11-06
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/common/multimodal.py`; associated commits `4bfcd5d65fa8`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +60/-8, 215 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/common/multimodal.py` modified +20/-1 (21 lines); hunks: -193,6 +193,7 @@ def forward(; -211,7 +212,9 @@ def forward(; symbols: forward, touching `forward`.
+- Code diff details:
+  - `vllm/models/glm5next/common/multimodal.py` modified +20/-1 (21 lines); hunks: -193,6 +193,7 @@ def forward(; -211,7 +212,9 @@ def forward(; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/common/multimodal.py
+@@ -193,6 +193,7 @@ def forward(
++        sequence_lengths: torch.Tensor | None = None,  # Only used for FlashInfer
+@@ -211,7 +212,9 @@ def forward(
+-        q, k, v = (rearrange(t, "s b ... -> b s ...").contiguous() for t in (q, k, v))
++        q, k = (rearrange(t, "s b ... -> b s ...").contiguous() for t in (q, k))
++        # Keep v a view into qkv, as FlashInfer's cu_seqlens expect.
++        v = rearrange(v, "s b ... -> b s ...")
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/common/multimodal.py` modified +20/-1
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/common/multimodal.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #66616 - [CI] Fit the GLM-5.2 TP1-PCP4 eval's KV cache on B200
+
+- Link: https://github.com/vllm-project/vllm/pull/66616
+- Status/date: merged / 2026-11-09
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP1-PCP4-EP.yaml`; associated commits `80362712b979`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +3/-1, 14 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP1-PCP4-EP.yaml` modified +3/-1 (4 lines); hunks: -3,10 +3,12 @@ accuracy_threshold: 0.90.
+- Code diff details:
+  - `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP1-PCP4-EP.yaml` modified +3/-1 (4 lines); hunks: -3,10 +3,12 @@ accuracy_threshold: 0.90
+- Key code excerpts:
+
+```diff
+diff -- tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP1-PCP4-EP.yaml
+@@ -3,10 +3,12 @@ accuracy_threshold: 0.90
++# The extensible KV cache keeps 1.75x the profiled activation peak free. At
++# 32,768 batched tokens that peak (26.8 GiB) leaves no KV cache on a B200.
+-  --max-num-batched-tokens 32768
++  --max-num-batched-tokens 16384
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP1-PCP4-EP.yaml` modified +3/-1
+- Risk and verification: The selected diff files include tests in `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP1-PCP4-EP.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #66321 - [ROCm][CI] Support prefill context parallel for GLM-5.2 sparse MLA and mirror LM Eval PCP
+
+- Link: https://github.com/vllm-project/vllm/pull/66321
+- Status/date: merged / 2026-11-09
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP1-PCP4-EP-ROCm.yaml`, `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP2-PCP2-EP-ROCm.yaml`; associated commits `ef5f913afdf2`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +119/-6, 256 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP2-PCP2-EP-ROCm.yaml` added +18/-0 (18 lines); hunks: -0,0 +1,18; `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP1-PCP4-EP-ROCm.yaml` added +17/-0 (17 lines); hunks: -0,0 +1,17; `vllm/models/deepseek_v32/amd/rocm.py` modified +28/-6 (34 lines); hunks: -59,7 +59,7 @@ def __init__(self, vllm_config, config, prefix, topk_indices_b...; -115,11 +115,12 @@ def _run_indexer(; symbols: __init__, _run_indexer, _build_q_for_attn, _fused_attention, touching `__init__, _run_indexer, _build_q_for_attn`; `vllm/model_executor/layers/sparse_attn_indexer.py` modified +2/-0 (2 lines); hunks: -1426,6 +1426,8 @@ def forward_hip(; symbols: forward_hip, touching `forward_hip`.
+- Code diff details:
+  - `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP2-PCP2-EP-ROCm.yaml` added +18/-0 (18 lines); hunks: -0,0 +1,18
+  - `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP1-PCP4-EP-ROCm.yaml` added +17/-0 (17 lines); hunks: -0,0 +1,17
+  - `vllm/models/deepseek_v32/amd/rocm.py` modified +28/-6 (34 lines); hunks: -59,7 +59,7 @@ def __init__(self, vllm_config, config, prefix, topk_indices_b...; -115,11 +115,12 @@ def _run_indexer(; symbols: __init__, _run_indexer, _build_q_for_attn, _fused_attention
+  - `vllm/model_executor/layers/sparse_attn_indexer.py` modified +2/-0 (2 lines); hunks: -1426,6 +1426,8 @@ def forward_hip(; symbols: forward_hip
+  - `vllm/v1/attention/ops/rocm_aiter_mla_sparse.py` modified +18/-0 (18 lines); hunks: -13,13 +13,15; -1326,6 +1328,8 @@ def rocm_aiter_sparse_attn_indexer_fake(; symbols: rocm_aiter_sparse_attn_indexer_fake, rocm_aiter_sparse_attn_indexer
+- Key code excerpts:
+
+```diff
+diff -- tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP2-PCP2-EP-ROCm.yaml
+@@ -0,0 +1,18 @@
++model_name: "amd/GLM-5.2-MXFP4"
++accuracy_threshold: 0.90
++num_questions: 1319
++num_fewshot: 5
++max_concurrency: 100
++startup_max_wait_seconds: 2400
+diff -- tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP1-PCP4-EP-ROCm.yaml
+@@ -0,0 +1,17 @@
++model_name: "amd/GLM-5.2-MXFP4"
++accuracy_threshold: 0.90
++num_questions: 1319
++num_fewshot: 5
++max_concurrency: 100
++startup_max_wait_seconds: 2400
+diff -- vllm/models/deepseek_v32/amd/rocm.py
+@@ -59,7 +59,7 @@ def __init__(self, vllm_config, config, prefix, topk_indices_buffer=None):
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP2-PCP2-EP-ROCm.yaml` added +18/-0; `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP1-PCP4-EP-ROCm.yaml` added +17/-0
+  - runtime: `vllm/models/deepseek_v32/amd/rocm.py` modified +28/-6; `vllm/model_executor/layers/sparse_attn_indexer.py` modified +2/-0; `vllm/v1/attention/ops/rocm_aiter_mla_sparse.py` modified +18/-0
+- Risk and verification: The selected diff files include tests in `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP2-PCP2-EP-ROCm.yaml`, `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP1-PCP4-EP-ROCm.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #63102 - [Perf][GLM-5.3-Flash] Specialized decode for GB300 TP4
+
+- Link: https://github.com/vllm-project/vllm/pull/63102
+- Status/date: merged / 2026-11-10
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/zai-org/GLM-5.3-Flash.yaml`, `tests/models/glm5next/test_specialized_decode_all_reduce_norm.py`, `tests/models/glm5next/test_specialized_decode_ar_mhc.py`, `tests/models/glm5next/test_specialized_decode_dense_mlp.py`, `tests/models/glm5next/test_specialized_decode_dsa_attention.py` and 44 files; associated commits `ade4feed90d9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 45 files, +12906/-11, 13166 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/nvidia/specialized_decode/grouped_moe.py` added +1290/-0 (1290 lines); hunks: -0,0 +1,1290; symbols: _umma, _atomic_add, _red_add, _atomic_inc, touching `_umma, _atomic_add, _red_add`; `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py` added +1231/-0 (1231 lines); hunks: -0,0 +1,1231; symbols: _gmem_ptr, _sigmoid, _rcp, _PublishDeviceKernel, touching `_gmem_ptr, _sigmoid, _rcp`; `vllm/models/glm5next/nvidia/specialized_decode/cutedsl/primitives.py` added +932/-0 (932 lines); hunks: -0,0 +1,932; symbols: ptx, asm, wrap, op, touching `ptx, asm, wrap`; `vllm/models/glm5next/nvidia/specialized_decode/kda_split.py` added +843/-0 (843 lines); hunks: -0,0 +1,843; symbols: reciprocal_guess, reciprocal_rn, sigmoids, advance, touching `reciprocal_guess, reciprocal_rn, sigmoids`.
+- Code diff details:
+  - `vllm/models/glm5next/nvidia/specialized_decode/grouped_moe.py` added +1290/-0 (1290 lines); hunks: -0,0 +1,1290; symbols: _umma, _atomic_add, _red_add, _atomic_inc
+  - `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py` added +1231/-0 (1231 lines); hunks: -0,0 +1,1231; symbols: _gmem_ptr, _sigmoid, _rcp, _PublishDeviceKernel
+  - `vllm/models/glm5next/nvidia/specialized_decode/cutedsl/primitives.py` added +932/-0 (932 lines); hunks: -0,0 +1,932; symbols: ptx, asm, wrap, op
+  - `vllm/models/glm5next/nvidia/specialized_decode/kda_split.py` added +843/-0 (843 lines); hunks: -0,0 +1,843; symbols: reciprocal_guess, reciprocal_rn, sigmoids, advance
+  - `vllm/models/glm5next/nvidia/specialized_decode/kpool.py` added +775/-0 (775 lines); hunks: -0,0 +1,775; symbols: _exp, _fma, _add, _div
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/nvidia/specialized_decode/grouped_moe.py
+@@ -0,0 +1,1290 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""Routed experts plus the shared expert of 8-64 decode tokens as one persistent
++kernel, grouped by expert, on the TRTLLM-Gen FP8 weights (see `mega_moe`).
++One CTA per SM. CTA `t` routes and quantizes token `t` into a global plan;
++every CTA then cuts the routes into units of up to 16 tokens of one expert (the
+diff -- vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py
+@@ -0,0 +1,1231 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""Lamport TP all-reduce fused with GLM-5.3-Flash's mHC sublayer boundary.
++A publish kernel multicasts each rank's partial sublayer output into a Lamport
++mailbox (DSV4.1's `AllReduceMHC` protocol). One cluster of CTAs per token
++then
+diff -- vllm/models/glm5next/nvidia/specialized_decode/cutedsl/primitives.py
+@@ -0,0 +1,932 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/nvidia/specialized_decode/grouped_moe.py` added +1290/-0; `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py` added +1231/-0; `vllm/models/glm5next/nvidia/specialized_decode/cutedsl/primitives.py` added +932/-0; `vllm/models/glm5next/nvidia/specialized_decode/kda_split.py` added +843/-0; `vllm/models/glm5next/nvidia/specialized_decode/kpool.py` added +775/-0; `vllm/models/glm5next/nvidia/specialized_decode/runtime/decode.py` added +662/-0
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/nvidia/specialized_decode/grouped_moe.py`, `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py`, `vllm/models/glm5next/nvidia/specialized_decode/cutedsl/primitives.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #67040 - [Perf][GLM-5.3] DeepGEMM BF16 MegaMoE for unquantized checkpoints
+
+- Link: https://github.com/vllm-project/vllm/pull/67040
+- Status/date: merged / 2026-11-12
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/glm5next/test_mega_moe.py`, `vllm/models/glm5next/common/model.py`, `vllm/models/glm5next/nvidia/mega_moe.py`; associated commits `20ad1db3fe90`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +63/-25, 204 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/glm5next/test_mega_moe.py` modified +39/-11 (50 lines); hunks: -1,7 +1,7; -68,7 +68,7 @@ def test_requant_is_exact_for_power_of_two_block_scales():; symbols: test_requant_is_exact_for_power_of_two_block_scales, _experts, _load_shuffled, touching `test_requant_is_exact_for_power_of_two_block_scales, _experts, _load_shuffled`; `vllm/models/glm5next/nvidia/mega_moe.py` modified +16/-9 (25 lines); hunks: -8,6 +8,7; -23,13 +24,14; symbols: Glm5NextMegaMoEExperts, __init__, _fusable_shared_experts, touching `Glm5NextMegaMoEExperts, __init__, _fusable_shared_experts`; `vllm/models/glm5next/common/model.py` modified +8/-5 (13 lines); hunks: -357,7 +357,8 @@ def _init_mega_moe_experts(; -376,9 +377,9 @@ def _init_mega_moe_experts(; symbols: _init_mega_moe_experts, finalize_mega_moe_weights, forward, touching `_init_mega_moe_experts, finalize_mega_moe_weights, forward`.
+- Code diff details:
+  - `tests/models/glm5next/test_mega_moe.py` modified +39/-11 (50 lines); hunks: -1,7 +1,7; -68,7 +68,7 @@ def test_requant_is_exact_for_power_of_two_block_scales():; symbols: test_requant_is_exact_for_power_of_two_block_scales, _experts, _load_shuffled
+  - `vllm/models/glm5next/nvidia/mega_moe.py` modified +16/-9 (25 lines); hunks: -8,6 +8,7; -23,13 +24,14; symbols: Glm5NextMegaMoEExperts, __init__, _fusable_shared_experts
+  - `vllm/models/glm5next/common/model.py` modified +8/-5 (13 lines); hunks: -357,7 +357,8 @@ def _init_mega_moe_experts(; -376,9 +377,9 @@ def _init_mega_moe_experts(; symbols: _init_mega_moe_experts, finalize_mega_moe_weights, forward
+- Key code excerpts:
+
+```diff
+diff -- tests/models/glm5next/test_mega_moe.py
+@@ -1,7 +1,7 @@
+-"""GLM-5.3-Flash MegaMoE: block-FP8 checkpoint shards requantized to the
+-MXFP8 MegaMoE kernel layout."""
++"""GLM-5.3 MegaMoE: block-FP8 checkpoint shards requantized to the MXFP8
++MegaMoE kernel layout, and BF16 shards loaded as they are."""
+@@ -68,7 +68,7 @@ def test_requant_is_exact_for_power_of_two_block_scales():
+-def _experts() -> Glm5NextMegaMoEExperts:
+diff -- vllm/models/glm5next/nvidia/mega_moe.py
+@@ -8,6 +8,7 @@
++    MEGA_MOE_BF16,
+@@ -23,13 +24,14 @@
+-    """MXFP8 MegaMoE experts loaded from GLM-5.3-Flash's block-FP8 checkpoint.
+-    The checkpoint stores E4M3 weights with one float32 scale per
+-    `weight_block_size` block; the kernel takes power-of-two UE8M0 scales per
+-    1x32. Loading writes each weight shard straight into the kernel layout and
+diff -- vllm/models/glm5next/common/model.py
+@@ -357,7 +357,8 @@ def _init_mega_moe_experts(
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/glm5next/test_mega_moe.py` modified +39/-11
+  - runtime: `vllm/models/glm5next/nvidia/mega_moe.py` modified +16/-9; `vllm/models/glm5next/common/model.py` modified +8/-5
+- Risk and verification: The selected diff files include tests in `tests/models/glm5next/test_mega_moe.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #65521 - [Perf][mHC] use FlashInfer mega mHC for MHCFusedPostPreOp (GLM-5.3-Fl…
+
+- Link: https://github.com/vllm-project/vllm/pull/65521
+- Status/date: merged / 2026-11-12
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/common/model.py`; associated commits `3de0b48c8513`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +790/-0, 885 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/common/model.py` modified +91/-0 (91 lines); hunks: -19,6 +19,11; -114,6 +119,11; symbols: get_sparse_topk_buffer_width, __init__, _load_hc_attn_fn, touching `get_sparse_topk_buffer_width, __init__, _load_hc_attn_fn`.
+- Code diff details:
+  - `vllm/models/glm5next/common/model.py` modified +91/-0 (91 lines); hunks: -19,6 +19,11; -114,6 +119,11; symbols: get_sparse_topk_buffer_width, __init__, _load_hc_attn_fn
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/common/model.py
+@@ -19,6 +19,11 @@
++from vllm.model_executor.kernels.mhc.flashinfer_mega import (
++    MEGA_MHC_KERNEL,
++    mega_mhc_supported,
++    split_mhc_fn,
++)
+@@ -114,6 +119,11 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/common/model.py` modified +91/-0
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/common/model.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #67099 - [GLM-5.3-Flash Perf] Enable `latency_specialized` by default, 27.0% E2E Throughput improvement
+
+- Link: https://github.com/vllm-project/vllm/pull/67099
+- Status/date: merged / 2026-11-12
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py`; associated commits `02981a8f53fe`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +34/-8, 84 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` modified +34/-8 (42 lines); hunks: -1,7 +1,7; -19,15 +19,20 @@ class DecodeConfig:; symbols: DecodeConfig, specialized_decode_config, unsupported, touching `DecodeConfig, specialized_decode_config, unsupported`.
+- Code diff details:
+  - `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` modified +34/-8 (42 lines); hunks: -1,7 +1,7; -19,15 +19,20 @@ class DecodeConfig:; symbols: DecodeConfig, specialized_decode_config, unsupported
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py
+@@ -1,7 +1,7 @@
+-GB300 TP4, enabled by `additional_config={"decode_backend": "latency_specialized"}`.
++GB300 TP4, enabled by default; `decode_backend=stock` disables it.
+@@ -19,15 +19,20 @@ class DecodeConfig:
+-    Raises when the specialized decode is requested for an unsupported deployment."""
++    Auto falls back for unsupported deployments; latency_specialized raises."""
+-    backend = extra.get("decode_backend", "auto") if isinstance(extra, dict) else "auto"
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` modified +34/-8
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #67104 - [GLM-5.3-Flash Perf] Skip unused MTP post-attention rows, 4.2% E2E throughput improvement
+
+- Link: https://github.com/vllm-project/vllm/pull/67104
+- Status/date: merged / 2026-11-12
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/nvidia/specialized_decode/runtime/decode.py`, `vllm/models/glm5next/nvidia/specialized_decode/runtime/draft.py`; associated commits `778f0fe60024`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +22/-9, 94 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/nvidia/specialized_decode/runtime/decode.py` modified +14/-7 (21 lines); hunks: -105,7 +105,7 @@ class LayerStages:; -115,6 +115,11 @@ def _build_mega(self) -> dict[int, Any]:; symbols: LayerStages, _build_mega, _build_dense, touching `LayerStages, _build_mega, _build_dense`; `vllm/models/glm5next/nvidia/specialized_decode/runtime/draft.py` modified +4/-2 (6 lines); hunks: -86,7 +86,7 @@ def __init__(self, predictor, config):; -223,7 +223,9 @@ def run(; symbols: __init__, run, touching `__init__, run`.
+- Code diff details:
+  - `vllm/models/glm5next/nvidia/specialized_decode/runtime/decode.py` modified +14/-7 (21 lines); hunks: -105,7 +105,7 @@ class LayerStages:; -115,6 +115,11 @@ def _build_mega(self) -> dict[int, Any]:; symbols: LayerStages, _build_mega, _build_dense
+  - `vllm/models/glm5next/nvidia/specialized_decode/runtime/draft.py` modified +4/-2 (6 lines); hunks: -86,7 +86,7 @@ def __init__(self, predictor, config):; -223,7 +223,9 @@ def run(; symbols: __init__, run
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/nvidia/specialized_decode/runtime/decode.py
+@@ -105,7 +105,7 @@ class LayerStages:
+-    def _build_mega(self) -> dict[int, Any]:
++    def _build_mega(self, prefill_q: int = 1) -> dict[int, Any]:
+@@ -115,6 +115,11 @@ def _build_mega(self) -> dict[int, Any]:
++        if prefill_q > 1:
++            # only prune when requests rows > 1, eg. MTP 5-> prefill_q = 6
++            for sizes in (per_route_tokens, grouped_tokens):
+diff -- vllm/models/glm5next/nvidia/specialized_decode/runtime/draft.py
+@@ -86,7 +86,7 @@ def __init__(self, predictor, config):
+-            self.mega = self._build_mega()
++            self.mega = self._build_mega(prefill_q=self.q)
+@@ -223,7 +223,9 @@ def run(
+-            x, partial = self.mlp(layer, x)
++            x, partial = self.mlp(
++                layer, x, moe_policy_tokens=tokens if rows is not None else None
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/nvidia/specialized_decode/runtime/decode.py` modified +14/-7; `vllm/models/glm5next/nvidia/specialized_decode/runtime/draft.py` modified +4/-2
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/nvidia/specialized_decode/runtime/decode.py`, `vllm/models/glm5next/nvidia/specialized_decode/runtime/draft.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #61243 - [HiSparse] GLM-5.3-Flash support
+
+- Link: https://github.com/vllm-project/vllm/pull/61243
+- Status/date: merged / 2026-11-12
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/amd/ops/kpool_compress.py`, `vllm/models/glm5next/nvidia/ops/kpool_compress.py`; associated commits `df8c0296af83`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 30 files, +689/-94, 1479 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/amd/ops/kpool_compress.py` modified +7/-5 (12 lines); hunks: -877,7 +877,7 @@ def append_tail_to_topk(; -931,17 +931,19 @@ def _expand_pools_and_append_tail_kernel(; symbols: append_tail_to_topk, _expand_pools_and_append_tail_kernel, touching `append_tail_to_topk, _expand_pools_and_append_tail_kernel`; `vllm/models/glm5next/nvidia/ops/kpool_compress.py` modified +7/-5 (12 lines); hunks: -828,7 +828,7 @@ def append_tail_to_topk(; -883,17 +883,19 @@ def _expand_pools_and_append_tail_kernel(; symbols: append_tail_to_topk, _expand_pools_and_append_tail_kernel, touching `append_tail_to_topk, _expand_pools_and_append_tail_kernel`.
+- Code diff details:
+  - `vllm/models/glm5next/amd/ops/kpool_compress.py` modified +7/-5 (12 lines); hunks: -877,7 +877,7 @@ def append_tail_to_topk(; -931,17 +931,19 @@ def _expand_pools_and_append_tail_kernel(; symbols: append_tail_to_topk, _expand_pools_and_append_tail_kernel
+  - `vllm/models/glm5next/nvidia/ops/kpool_compress.py` modified +7/-5 (12 lines); hunks: -828,7 +828,7 @@ def append_tail_to_topk(; -883,17 +883,19 @@ def _expand_pools_and_append_tail_kernel(; symbols: append_tail_to_topk, _expand_pools_and_append_tail_kernel
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/amd/ops/kpool_compress.py
+@@ -877,7 +877,7 @@ def append_tail_to_topk(
+-    history_len = n_cols
++    history_len = tail_start.clamp(max=n_cols)[:, None]
+@@ -931,17 +931,19 @@ def _expand_pools_and_append_tail_kernel(
++    # The tail follows the selected pools: valid entries must form a prefix.
++    history_len = tl.minimum(tail_start, topk)
+-    # History region [0, topk): expand selected pool g = cols // POOL_SIZE.
+diff -- vllm/models/glm5next/nvidia/ops/kpool_compress.py
+@@ -828,7 +828,7 @@ def append_tail_to_topk(
+-    history_len = n_cols
++    history_len = tail_start.clamp(max=n_cols)[:, None]
+@@ -883,17 +883,19 @@ def _expand_pools_and_append_tail_kernel(
++    # The tail follows the selected pools: valid entries must form a prefix.
++    history_len = tl.minimum(tail_start, topk)
+-    # History region [0, topk): expand selected pool g = cols // POOL_SIZE.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/amd/ops/kpool_compress.py` modified +7/-5; `vllm/models/glm5next/nvidia/ops/kpool_compress.py` modified +7/-5
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/amd/ops/kpool_compress.py`, `vllm/models/glm5next/nvidia/ops/kpool_compress.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #67235 - [Kernel][GLM-5.3-Flash] Fused in-place q/k RMSNorm + RoPE and residual add inside RMSNorm
+
+- Link: https://github.com/vllm-project/vllm/pull/67235
+- Status/date: merged / 2026-11-13
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/common/multimodal.py`; associated commits `7e4fc7cf4b9a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +45/-43, 161 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/common/multimodal.py` modified +45/-43 (88 lines); hunks: -13,6 +13,7; -31,7 +32,6; symbols: __init__, split_qkv, forward, touching `__init__, split_qkv, forward`.
+- Code diff details:
+  - `vllm/models/glm5next/common/multimodal.py` modified +45/-43 (88 lines); hunks: -13,6 +13,7; -31,7 +32,6; symbols: __init__, split_qkv, forward
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/common/multimodal.py
+@@ -13,6 +13,7 @@
++from vllm import _custom_ops as ops
+@@ -31,7 +32,6 @@
+-from vllm.model_executor.layers.rotary_embedding.common import ApplyRotaryEmb
+@@ -44,7 +44,6 @@
+-from vllm.models.common.ops import fused_q_kv_rmsnorm
+@@ -172,7 +171,6 @@ def __init__(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/common/multimodal.py` modified +45/-43
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/common/multimodal.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #66219 - [ROCm][Perf][GLM-5.3-Flash] Keep the fused gated RMSNorm for the KDA o_norm
+
+- Link: https://github.com/vllm-project/vllm/pull/66219
+- Status/date: merged / 2026-11-13
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/glm5next/test_kda_o_norm.py`, `vllm/models/glm5next/common/kda.py`; associated commits `18480131cde3`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +77/-2, 107 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/glm5next/test_kda_o_norm.py` added +37/-0 (37 lines); hunks: -0,0 +1,37; symbols: test_o_norm_kernel_with_custom_ops_off, touching `test_o_norm_kernel_with_custom_ops_off`; `vllm/models/glm5next/common/kda.py` modified +5/-1 (6 lines); hunks: -310,7 +310,11 @@ def __init__(; symbols: __init__, touching `__init__`; `vllm/third_party/flash_linear_attention/ops/kda.py` modified +2/-1 (3 lines); hunks: -463,9 +463,10 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `tests/models/glm5next/test_kda_o_norm.py` added +37/-0 (37 lines); hunks: -0,0 +1,37; symbols: test_o_norm_kernel_with_custom_ops_off
+  - `vllm/models/glm5next/common/kda.py` modified +5/-1 (6 lines); hunks: -310,7 +310,11 @@ def __init__(; symbols: __init__
+  - `vllm/third_party/flash_linear_attention/ops/kda.py` modified +2/-1 (3 lines); hunks: -463,9 +463,10 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- tests/models/glm5next/test_kda_o_norm.py
+@@ -0,0 +1,37 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""On ROCm, GLM-5.3-Flash's KDA output norm runs the fused gated-RMSNorm kernel."""
++from types import SimpleNamespace
++import torch
++from transformers import Glm5NextTextConfig
+diff -- vllm/models/glm5next/common/kda.py
+@@ -310,7 +310,11 @@ def __init__(
+-        self.o_norm = FusedRMSNormGated(self.head_dim, activation="sigmoid")
++        self.o_norm = FusedRMSNormGated(
++            self.head_dim,
++            activation="sigmoid",
++            enforce_enable=current_platform.is_rocm(),
++        )
+diff -- vllm/third_party/flash_linear_attention/ops/kda.py
+@@ -463,9 +463,10 @@ def __init__(
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/glm5next/test_kda_o_norm.py` added +37/-0
+  - runtime: `vllm/models/glm5next/common/kda.py` modified +5/-1; `vllm/third_party/flash_linear_attention/ops/kda.py` modified +2/-1
+- Risk and verification: The selected diff files include tests in `tests/models/glm5next/test_kda_o_norm.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #67194 - [Perf][GLM-5.3] build eager attention metadata on the host for ViT
+
+- Link: https://github.com/vllm-project/vllm/pull/67194
+- Status/date: merged / 2026-11-13
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/common/multimodal.py`; associated commits `eed3ad5edf35`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +9/-46, 82 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/common/multimodal.py` modified +9/-46 (55 lines); hunks: -486,19 +486,6 @@ def rot_pos_emb(; -575,40 +562,16 @@ def forward(; symbols: rot_pos_emb, compute_attn_mask_seqlen, prepare_encoder_metadata, forward, touching `rot_pos_emb, compute_attn_mask_seqlen, prepare_encoder_metadata`.
+- Code diff details:
+  - `vllm/models/glm5next/common/multimodal.py` modified +9/-46 (55 lines); hunks: -486,19 +486,6 @@ def rot_pos_emb(; -575,40 +562,16 @@ def forward(; symbols: rot_pos_emb, compute_attn_mask_seqlen, prepare_encoder_metadata, forward
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/common/multimodal.py
+@@ -486,19 +486,6 @@ def rot_pos_emb(
+-    def compute_attn_mask_seqlen(
+-        self,
+-        cu_seqlens: torch.Tensor,
+-    ) -> torch.Tensor | None:
+-        max_seqlen = None
+-        if self.attn_backend in {
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/common/multimodal.py` modified +9/-46
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/common/multimodal.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #67237 - [Multimodal] Require Rust preprocessing for GLM-5.3-Flash
+
+- Link: https://github.com/vllm-project/vllm/pull/67237
+- Status/date: merged / 2026-11-16
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/glm5next/test_epd_metadata.py`, `tests/models/multimodal/processing/test_glm5next.py`, `vllm/models/glm5next/common/model.py`, `vllm/models/glm5next/common/multimodal.py`; associated commits `7c869102912b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +265/-483, 943 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_glm5next.py` modified +62/-385 (447 lines); hunks: -1,410 +1,90; -413,10 +93,7 @@ def _image_info(**kwargs):; symbols: _video_with_metadata, test_python_multimodal_initialization_requires_rust, test_glm5_metadata_only_roundtrip, test_glm5_raw_video_timestamps_follow_sampled_frames, touching `_video_with_metadata, test_python_multimodal_initialization_requires_rust, test_glm5_metadata_only_roundtrip`; `vllm/models/glm5next/common/multimodal.py` modified +155/-91 (246 lines); hunks: -1,24 +1,25; -33,9 +34,9; symbols: load_weights, Glm5NextProcessingInfo, get_hf_processor, _alignment_factor, touching `load_weights, Glm5NextProcessingInfo, get_hf_processor`; `tests/models/glm5next/test_epd_metadata.py` modified +13/-0 (13 lines); hunks: -8,6 +8,19; symbols: test_python_llm_requires_rust_for_multimodal, test_glm5_image_metadata_requires_ec_consumer, touching `test_python_llm_requires_rust_for_multimodal, test_glm5_image_metadata_requires_ec_consumer`; `vllm/models/glm5next/common/model.py` modified +5/-4 (9 lines); hunks: -72,7 +72,6; -108,8 +107,9; symbols: process_weights_after_loading, Glm5NextForConditionalGeneration, touching `process_weights_after_loading, Glm5NextForConditionalGeneration`.
+- Code diff details:
+  - `tests/models/multimodal/processing/test_glm5next.py` modified +62/-385 (447 lines); hunks: -1,410 +1,90; -413,10 +93,7 @@ def _image_info(**kwargs):; symbols: _video_with_metadata, test_python_multimodal_initialization_requires_rust, test_glm5_metadata_only_roundtrip, test_glm5_raw_video_timestamps_follow_sampled_frames
+  - `vllm/models/glm5next/common/multimodal.py` modified +155/-91 (246 lines); hunks: -1,24 +1,25; -33,9 +34,9; symbols: load_weights, Glm5NextProcessingInfo, get_hf_processor, _alignment_factor
+  - `tests/models/glm5next/test_epd_metadata.py` modified +13/-0 (13 lines); hunks: -8,6 +8,19; symbols: test_python_llm_requires_rust_for_multimodal, test_glm5_image_metadata_requires_ec_consumer
+  - `vllm/models/glm5next/common/model.py` modified +5/-4 (9 lines); hunks: -72,7 +72,6; -108,8 +107,9; symbols: process_weights_after_loading, Glm5NextForConditionalGeneration
+  - `vllm/config/model.py` modified +3/-1 (4 lines); hunks: -195,7 +195,9 @@ class ModelConfig:; symbols: ModelConfig
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/processing/test_glm5next.py
+@@ -1,410 +1,90 @@
+-"""Video placeholder accounting for GLM-5.3-Flash.
+-`Glm4vProcessingInfo._construct_video_placeholder` emits one frame of
+-placeholders per timestamp, so the timestamps returned by
+-`_get_video_second_idx_glm46v` decide how many placeholders the prompt gets
+-while `video_grid_thw` decides how many rows the vision tower produces. If
+-the two disagree they collide in `_merge_multimodal_embeddings`, which raises
+diff -- vllm/models/glm5next/common/multimodal.py
+@@ -1,24 +1,25 @@
+-"""GLM-5.3-Flash vision tower and multimodal processor."""
++"""GLM-5.3-Flash vision tower and encoder profiling inputs."""
+-from typing import Any
+-from transformers.video_utils import VideoMetadata
++from vllm import envs
++from vllm.config import SchedulerConfig
+diff -- tests/models/glm5next/test_epd_metadata.py
+@@ -8,6 +8,19 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/processing/test_glm5next.py` modified +62/-385; `tests/models/glm5next/test_epd_metadata.py` modified +13/-0
+  - runtime: `vllm/models/glm5next/common/multimodal.py` modified +155/-91; `vllm/models/glm5next/common/model.py` modified +5/-4; `vllm/config/model.py` modified +3/-1
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_glm5next.py`, `tests/models/glm5next/test_epd_metadata.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #65706 - [Perf][GLM-5.3] Add FlashInfer warp split-K GEMMs to the SM107 low-latency table and fix q_b's M=1 fallback
+
+- Link: https://github.com/vllm-project/vllm/pull/65706
+- Status/date: merged / 2026-11-17
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py`; associated commits `f538463a2e23`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +364/-55, 594 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` modified +174/-54 (228 lines); hunks: -12,8 +12,10; -28,10 +30,14; symbols: GLM52ProjectionSpec, build_plan, _warp_splitk_rows, touching `GLM52ProjectionSpec, build_plan, _warp_splitk_rows`.
+- Code diff details:
+  - `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` modified +174/-54 (228 lines); hunks: -12,8 +12,10; -28,10 +30,14; symbols: GLM52ProjectionSpec, build_plan, _warp_splitk_rows
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py
+@@ -12,8 +12,10 @@
++import functools
++from collections.abc import Iterable
+-from typing import Literal
++from typing import Any, Literal
+@@ -28,10 +30,14 @@
++from vllm.model_executor.warmup.jit_warmup import VllmJitKernel, zip_inputs
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` modified +174/-54
+- Risk and verification: Runtime changes concentrate in `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #64373 - [Quantization][GLM-5.3] Let online quantization reach the BF16 attention projections
+
+- Link: https://github.com/vllm-project/vllm/pull/64373
+- Status/date: merged / 2026-11-18
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/glm5next/test_online_quantization.py`, `vllm/models/glm5next/common/kda.py`, `vllm/models/glm5next/common/model.py`, `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py`; associated commits `5f0f87e80ad3`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +155/-13, 220 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/glm5next/test_online_quantization.py` added +107/-0 (107 lines); hunks: -0,0 +1,107; symbols: test_fp8_checkpoint_keeps_kda_projections_bf16, test_nvfp4_checkpoint_keeps_mtp_layer_bf16, touching `test_fp8_checkpoint_keeps_kda_projections_bf16, test_nvfp4_checkpoint_keeps_mtp_layer_bf16`; `vllm/models/glm5next/common/model.py` modified +42/-6 (48 lines); hunks: -4,6 +4,7; -82,6 +83,7; symbols: __init__, Glm5NextForConditionalGeneration, get_mamba_state_dtype_from_config, _fused_shared_expert_name, touching `__init__, Glm5NextForConditionalGeneration, get_mamba_state_dtype_from_config`; `vllm/models/glm5next/common/kda.py` modified +1/-7 (8 lines); hunks: -234,13 +234,7 @@ def __init__(; symbols: __init__, touching `__init__`; `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` modified +5/-0 (5 lines); hunks: -165,5 +165,10 @@ def unsupported(vllm_config) -> list[str]:; symbols: unsupported, touching `unsupported`.
+- Code diff details:
+  - `tests/models/glm5next/test_online_quantization.py` added +107/-0 (107 lines); hunks: -0,0 +1,107; symbols: test_fp8_checkpoint_keeps_kda_projections_bf16, test_nvfp4_checkpoint_keeps_mtp_layer_bf16
+  - `vllm/models/glm5next/common/model.py` modified +42/-6 (48 lines); hunks: -4,6 +4,7; -82,6 +83,7; symbols: __init__, Glm5NextForConditionalGeneration, get_mamba_state_dtype_from_config, _fused_shared_expert_name
+  - `vllm/models/glm5next/common/kda.py` modified +1/-7 (8 lines); hunks: -234,13 +234,7 @@ def __init__(; symbols: __init__
+  - `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` modified +5/-0 (5 lines); hunks: -165,5 +165,10 @@ def unsupported(vllm_config) -> list[str]:; symbols: unsupported
+- Key code excerpts:
+
+```diff
+diff -- tests/models/glm5next/test_online_quantization.py
+@@ -0,0 +1,107 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""GLM-5.3-Flash checkpoints name their BF16 layers under `model.layers.N`; the
++quant config must still match them under vLLM's module names."""
++import pytest
++import torch
+diff -- vllm/models/glm5next/common/model.py
+@@ -4,6 +4,7 @@
++import regex as re
+@@ -82,6 +83,7 @@
++    WeightsMapper,
+@@ -513,7 +515,11 @@ def __init__(
+-                quant_config=None,  # MLA projections run in BF16 (Glm5NextMLAAttention)
++                # FP8 / Quark checkpoints store the MLA projections in FP8, and
+diff -- vllm/models/glm5next/common/kda.py
+@@ -234,13 +234,7 @@ def __init__(
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/glm5next/test_online_quantization.py` added +107/-0
+  - runtime: `vllm/models/glm5next/common/model.py` modified +42/-6; `vllm/models/glm5next/common/kda.py` modified +1/-7; `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` modified +5/-0
+- Risk and verification: The selected diff files include tests in `tests/models/glm5next/test_online_quantization.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #63544 - [Perf][GLM-5.3-Flash] KDA decode and prefill through FlashInfer
+
+- Link: https://github.com/vllm-project/vllm/pull/63544
+- Status/date: merged / 2026-11-18
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/glm5next/test_kda_conv_weight_refit.py`, `tests/models/glm5next/test_kda_flashinfer.py`, `tests/models/glm5next/test_kda_recurrent.py`, `vllm/models/glm5next/common/kda.py`; associated commits `f3f612ecfa76`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +1035/-73, 1254 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/common/kda.py` modified +504/-72 (576 lines); hunks: -10,6 +10,7; -45,14 +46,26; symbols: _cast_sigmoid, _resolve_kda_prefill_backend, _fused_qkv_conv1d, _is_flashinfer_kda_prefill_supported, touching `_cast_sigmoid, _resolve_kda_prefill_backend, _fused_qkv_conv1d`; `tests/models/glm5next/test_kda_flashinfer.py` added +527/-0 (527 lines); hunks: -0,0 +1,527; symbols: model_dir, conv_state_layout, _make_layer, _require_flashinfer_decode, touching `model_dir, conv_state_layout, _make_layer`; `tests/models/glm5next/test_kda_recurrent.py` modified +2/-1 (3 lines); hunks: -316,6 +316,7 @@ def test_prefill_checkpoint_resumes_suffix(; -413,7 +414,7 @@ def run(qkv, g, b, slots, has_initial, checkpoint=None):; symbols: test_prefill_checkpoint_resumes_suffix, run, touching `test_prefill_checkpoint_resumes_suffix, run`; `tests/models/glm5next/test_kda_conv_weight_refit.py` modified +2/-0 (2 lines); hunks: -80,6 +80,7 @@ def _decode_layer(conv1d: nn.Module) -> kda.Glm5NextLinearAtte...; -122,6 +123,7 @@ def decode() -> torch.Tensor:; symbols: _decode_layer, decode, touching `_decode_layer, decode`.
+- Code diff details:
+  - `vllm/models/glm5next/common/kda.py` modified +504/-72 (576 lines); hunks: -10,6 +10,7; -45,14 +46,26; symbols: _cast_sigmoid, _resolve_kda_prefill_backend, _fused_qkv_conv1d, _is_flashinfer_kda_prefill_supported
+  - `tests/models/glm5next/test_kda_flashinfer.py` added +527/-0 (527 lines); hunks: -0,0 +1,527; symbols: model_dir, conv_state_layout, _make_layer, _require_flashinfer_decode
+  - `tests/models/glm5next/test_kda_recurrent.py` modified +2/-1 (3 lines); hunks: -316,6 +316,7 @@ def test_prefill_checkpoint_resumes_suffix(; -413,7 +414,7 @@ def run(qkv, g, b, slots, has_initial, checkpoint=None):; symbols: test_prefill_checkpoint_resumes_suffix, run
+  - `tests/models/glm5next/test_kda_conv_weight_refit.py` modified +2/-0 (2 lines); hunks: -80,6 +80,7 @@ def _decode_layer(conv1d: nn.Module) -> kda.Glm5NextLinearAtte...; -122,6 +123,7 @@ def decode() -> torch.Tensor:; symbols: _decode_layer, decode
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/common/kda.py
+@@ -10,6 +10,7 @@
++from vllm.logger import init_logger
+@@ -45,14 +46,26 @@
++    refill_derived,
++from vllm.utils.flashinfer import (
++    flashinfer_fused_kda_decode,
++    flashinfer_packed_fused_kda_decode,
+diff -- tests/models/glm5next/test_kda_flashinfer.py
+@@ -0,0 +1,527 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""GLM-5.3-Flash KDA layers on FlashInfer's kernels: the fused decode (conv +
++SiLU, the recurrence and the gated RMSNorm in one launch) and the CuTe DSL
++chunked prefill.
++Each test runs the same layer, weights, caches and step once on the Triton
+diff -- tests/models/glm5next/test_kda_recurrent.py
+@@ -316,6 +316,7 @@ def test_prefill_checkpoint_resumes_suffix(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/common/kda.py` modified +504/-72
+  - tests: `tests/models/glm5next/test_kda_flashinfer.py` added +527/-0; `tests/models/glm5next/test_kda_recurrent.py` modified +2/-1; `tests/models/glm5next/test_kda_conv_weight_refit.py` modified +2/-0
+- Risk and verification: The selected diff files include tests in `tests/models/glm5next/test_kda_flashinfer.py`, `tests/models/glm5next/test_kda_recurrent.py`, `tests/models/glm5next/test_kda_conv_weight_refit.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #63910 - [ROCm][Perf][GLM-5.3-Flash] Drop int32/int64 copies in the kpool sparse indexer
+
+- Link: https://github.com/vllm-project/vllm/pull/63910
+- Status/date: merged / 2026-11-18
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/glm5next/amd/ops/kpool_compress.py`, `vllm/models/glm5next/amd/sparse_indexer.py`; associated commits `6f687a083636`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +140/-26, 290 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/amd/sparse_indexer.py` modified +42/-16 (58 lines); hunks: -293,7 +293,20 @@ def sparse_attn_indexer_kpool(; -431,26 +444,25 @@ def sparse_attn_indexer_kpool(; symbols: sparse_attn_indexer_kpool, touching `sparse_attn_indexer_kpool`; `vllm/models/glm5next/amd/ops/kpool_compress.py` modified +31/-8 (39 lines); hunks: -532,7 +532,7 @@ def _kpool_decode_update_batched_kernel(; -721,7 +721,8 @@ def kpool_decode_update_and_maybe_write_cache_batched(; symbols: _kpool_decode_update_batched_kernel, kpool_decode_update_and_maybe_write_cache_batched, append_tail_to_topk, _expand_pools_and_append_tail_kernel, touching `_kpool_decode_update_batched_kernel, kpool_decode_update_and_maybe_write_cache_batched, append_tail_to_topk`.
+- Code diff details:
+  - `vllm/models/glm5next/amd/sparse_indexer.py` modified +42/-16 (58 lines); hunks: -293,7 +293,20 @@ def sparse_attn_indexer_kpool(; -431,26 +444,25 @@ def sparse_attn_indexer_kpool(; symbols: sparse_attn_indexer_kpool
+  - `vllm/models/glm5next/amd/ops/kpool_compress.py` modified +31/-8 (39 lines); hunks: -532,7 +532,7 @@ def _kpool_decode_update_batched_kernel(; -721,7 +721,8 @@ def kpool_decode_update_and_maybe_write_cache_batched(; symbols: _kpool_decode_update_batched_kernel, kpool_decode_update_and_maybe_write_cache_batched, append_tail_to_topk, _expand_pools_and_append_tail_kernel
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/amd/sparse_indexer.py
+@@ -293,7 +293,20 @@ def sparse_attn_indexer_kpool(
+-    topk_indices_buffer[: hidden_states.shape[0]] = -1
++    # The decode paths below write their rows full-width (tail -1 included),
++    # so only the rows after them need the -1 fill. Every decode return taken
++    # while this is True must keep writing full width (marked below), or the
++    # previous step's indices survive in the tail columns.
++    decode_rows_self_filled = (
+diff -- vllm/models/glm5next/amd/ops/kpool_compress.py
+@@ -532,7 +532,7 @@ def _kpool_decode_update_batched_kernel(
+-    positions_ptr,  # [B, NEXT_N] int32
++    positions_ptr,  # [B, NEXT_N] int32 or int64
+@@ -721,7 +721,8 @@ def kpool_decode_update_and_maybe_write_cache_batched(
+-        positions: `[num_requests, next_n]` int32.
++        positions: `[num_requests, next_n]` int32 or int64 (pass the
++            model's int64 positions directly; no narrowing copy needed).
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/amd/sparse_indexer.py` modified +42/-16; `vllm/models/glm5next/amd/ops/kpool_compress.py` modified +31/-8
+- Risk and verification: Runtime changes concentrate in `vllm/models/glm5next/amd/sparse_indexer.py`, `vllm/models/glm5next/amd/ops/kpool_compress.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #56327 - [LoRA][Model] Add LoRA support for GLM-5.3-Flash
+
+- Link: https://github.com/vllm-project/vllm/pull/56327
+- Status/date: merged / 2026-11-19
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/glm5next/test_kda_conv_weight_refit.py`, `vllm/models/glm5next/common/attention.py`, `vllm/models/glm5next/common/model.py`; associated commits `4c1ddc6d9f38`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 13 files, +561/-45, 931 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/common/model.py` modified +47/-11 (58 lines); hunks: -80,6 +80,7; -1155,6 +1156,10 @@ def load_weights(self, weights: Iterable[tuple[str, torch...; symbols: load_weights, Glm5NextForConditionalGeneration, touching `load_weights, Glm5NextForConditionalGeneration`; `tests/models/glm5next/test_kda_conv_weight_refit.py` modified +47/-0 (47 lines); hunks: -12,13 +12,17; -50,6 +54,49 @@ def test_fused_conv_loads_checkpoint_shards_in_qkv_order(conv...; symbols: test_fused_conv_loads_checkpoint_shards_in_qkv_order, test_model_refits_lora_wrapped_conv, test_refit_updates_fused_conv_without_moving_it, touching `test_fused_conv_loads_checkpoint_shards_in_qkv_order, test_model_refits_lora_wrapped_conv, test_refit_updates_fused_conv_without_moving_it`; `vllm/models/glm5next/common/attention.py` modified +31/-16 (47 lines); hunks: -21,6 +21,7; -201,6 +202,28 @@ def get_attn_backend(self):; symbols: get_attn_backend, Glm5NextIndexerWkWeightsLinear, process_weights_after_loading, forward, touching `get_attn_backend, Glm5NextIndexerWkWeightsLinear, process_weights_after_loading`; `vllm/model_executor/layers/attention/mla_attention.py` modified +30/-3 (33 lines); hunks: -662,6 +662,8 @@ def __init__(; -1174,6 +1176,8 @@ def forward_impl(; symbols: __init__, forward_impl, prepare_mqa_query, touching `__init__, forward_impl, prepare_mqa_query`.
+- Code diff details:
+  - `vllm/models/glm5next/common/model.py` modified +47/-11 (58 lines); hunks: -80,6 +80,7; -1155,6 +1156,10 @@ def load_weights(self, weights: Iterable[tuple[str, torch...; symbols: load_weights, Glm5NextForConditionalGeneration
+  - `tests/models/glm5next/test_kda_conv_weight_refit.py` modified +47/-0 (47 lines); hunks: -12,13 +12,17; -50,6 +54,49 @@ def test_fused_conv_loads_checkpoint_shards_in_qkv_order(conv...; symbols: test_fused_conv_loads_checkpoint_shards_in_qkv_order, test_model_refits_lora_wrapped_conv, test_refit_updates_fused_conv_without_moving_it
+  - `vllm/models/glm5next/common/attention.py` modified +31/-16 (47 lines); hunks: -21,6 +21,7; -201,6 +202,28 @@ def get_attn_backend(self):; symbols: get_attn_backend, Glm5NextIndexerWkWeightsLinear, process_weights_after_loading, forward
+  - `vllm/model_executor/layers/attention/mla_attention.py` modified +30/-3 (33 lines); hunks: -662,6 +662,8 @@ def __init__(; -1174,6 +1176,8 @@ def forward_impl(; symbols: __init__, forward_impl, prepare_mqa_query
+  - `vllm/models/deepseek_v32/nvidia/model.py` modified +4/-0 (4 lines); hunks: -457,6 +457,10 @@ class DeepseekV32ForCausalLM(DeepseekV2ForCausalLM):; symbols: DeepseekV32ForCausalLM, __init__
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/common/model.py
+@@ -80,6 +80,7 @@
++from vllm.model_executor.models.module_mapping import MultiModelKeys
+@@ -1155,6 +1156,10 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Tensor]]) -> set[str]:
++                if name_mapped not in params_dict:
++                    wrapped = _lora_base_layer_name(name_mapped)
++                    if wrapped in params_dict:
++                        name_mapped = wrapped
+diff -- tests/models/glm5next/test_kda_conv_weight_refit.py
+@@ -12,13 +12,17 @@
++from transformers import Glm5NextConfig, Glm5NextTextConfig
++from vllm.config import ModelConfig, VllmConfig, set_current_vllm_config
++from vllm.lora.layers import ColumnParallelLinearWithLoRA
++from vllm.models.glm5next.common.model import Glm5NextModel
+@@ -50,6 +54,49 @@ def test_fused_conv_loads_checkpoint_shards_in_qkv_order(conv1d):
++def test_model_refits_lora_wrapped_conv(dist_init, tmp_path):
+diff -- vllm/models/glm5next/common/attention.py
+@@ -21,6 +21,7 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/common/model.py` modified +47/-11; `vllm/models/glm5next/common/attention.py` modified +31/-16; `vllm/model_executor/layers/attention/mla_attention.py` modified +30/-3; `vllm/models/deepseek_v32/nvidia/model.py` modified +4/-0
+  - tests: `tests/models/glm5next/test_kda_conv_weight_refit.py` modified +47/-0
+- Risk and verification: The selected diff files include tests in `tests/models/glm5next/test_kda_conv_weight_refit.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #66812 - [Kernel][Perf] Run GLM-5.3-Flash FP8 routed experts in SM90 DeepGEMM Mega MoE
+
+- Link: https://github.com/vllm-project/vllm/pull/66812
+- Status/date: merged / 2026-11-19
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/zai-org/GLM-5.3-Flash.yaml`, `tests/models/glm5next/test_mega_moe.py`, `vllm/models/glm5next/common/model.py`, `vllm/models/glm5next/nvidia/mega_moe.py`; associated commits `5328ae2fefc4`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 13 files, +447/-83, 972 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/glm5next/test_mega_moe.py` modified +113/-24 (137 lines); hunks: -1,14 +1,19; -19,9 +24,13; symbols: sm100_mega_moe_layout, _block_fp8, utccp, _expected_routed, touching `sm100_mega_moe_layout, _block_fp8, utccp`; `vllm/models/glm5next/nvidia/mega_moe.py` modified +58/-15 (73 lines); hunks: -9,13 +9,16; -28,12 +31,14 @@ class Glm5NextMegaMoEExperts(DeepGemmMegaMoEExperts):; symbols: Glm5NextMegaMoEExperts, __init__, _fusable_shared_experts, shared_weight_loader, touching `Glm5NextMegaMoEExperts, __init__, _fusable_shared_experts`; `vllm/model_executor/layers/fused_moe/deep_gemm_mega_moe.py` modified +42/-14 (56 lines); hunks: -6,7 +6,8; -39,7 +40,7; symbols: MegaMoEWeightSpec, has_global_scale, MegaMoEWeightFormat, uses_nvfp4_api, touching `MegaMoEWeightSpec, has_global_scale, MegaMoEWeightFormat`; `recipes/models/zai-org/GLM-5.3-Flash.yaml` modified +39/-1 (40 lines); hunks: -4,13 +4,14 @@ meta:; -145,6 +146,20 @@ hardware_notes:.
+- Code diff details:
+  - `tests/models/glm5next/test_mega_moe.py` modified +113/-24 (137 lines); hunks: -1,14 +1,19; -19,9 +24,13; symbols: sm100_mega_moe_layout, _block_fp8, utccp, _expected_routed
+  - `vllm/models/glm5next/nvidia/mega_moe.py` modified +58/-15 (73 lines); hunks: -9,13 +9,16; -28,12 +31,14 @@ class Glm5NextMegaMoEExperts(DeepGemmMegaMoEExperts):; symbols: Glm5NextMegaMoEExperts, __init__, _fusable_shared_experts, shared_weight_loader
+  - `vllm/model_executor/layers/fused_moe/deep_gemm_mega_moe.py` modified +42/-14 (56 lines); hunks: -6,7 +6,8; -39,7 +40,7; symbols: MegaMoEWeightSpec, has_global_scale, MegaMoEWeightFormat, uses_nvfp4_api
+  - `recipes/models/zai-org/GLM-5.3-Flash.yaml` modified +39/-1 (40 lines); hunks: -4,13 +4,14 @@ meta:; -145,6 +146,20 @@ hardware_notes:
+  - `vllm/models/glm5next/common/model.py` modified +17/-13 (30 lines); hunks: -32,8 +32,8; -250,6 +250,7 @@ def __init__(; symbols: __init__, _init_mega_moe_experts, finalize_mega_moe_weights
+- Key code excerpts:
+
+```diff
+diff -- tests/models/glm5next/test_mega_moe.py
+@@ -1,14 +1,19 @@
+-MegaMoE kernel layout, and BF16 shards loaded as they are."""
++MegaMoE kernel layout (kept as block-FP8 on SM90), and BF16 shards loaded as
++they are."""
+-from vllm.model_executor.layers.fused_moe.deep_gemm_mega_moe import MegaMoEActivation
++from vllm.model_executor.layers.fused_moe.deep_gemm_mega_moe import (
++    MEGA_MOE_FP8_BLOCK_SM90,
+diff -- vllm/models/glm5next/nvidia/mega_moe.py
+@@ -9,13 +9,16 @@
++    MEGA_MOE_FP8_BLOCK_SM90,
++from vllm.platforms import current_platform
++from vllm.utils.deep_gemm import transform_fp8_block_sf_for_sm90_mega_moe
+@@ -28,12 +31,14 @@ class Glm5NextMegaMoEExperts(DeepGemmMegaMoEExperts):
+-    float32 scale per `weight_block_size` block; the kernel takes power-of-two
+-    UE8M0 scales per 1x32. Loading writes each weight shard straight into the
+diff -- vllm/model_executor/layers/fused_moe/deep_gemm_mega_moe.py
+@@ -6,7 +6,8 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/glm5next/test_mega_moe.py` modified +113/-24; `tests/kernels/moe/test_deep_gemm_mega_moe.py` modified +126/-0
+  - runtime: `vllm/models/glm5next/nvidia/mega_moe.py` modified +58/-15; `vllm/model_executor/layers/fused_moe/deep_gemm_mega_moe.py` modified +42/-14; `vllm/models/glm5next/common/model.py` modified +17/-13
+  - docs: `recipes/models/zai-org/GLM-5.3-Flash.yaml` modified +39/-1
+- Risk and verification: The selected diff files include tests in `tests/models/glm5next/test_mega_moe.py`, `tests/kernels/moe/test_deep_gemm_mega_moe.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #69001 - [Perf][GLM-5.3-Flash] Enable fused all-reduce + mHC + RMSNorm on Hopper, 8.7%E2E Throughput Improvement
+
+- Link: https://github.com/vllm-project/vllm/pull/69001
+- Status/date: merged / 2026-11-23
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/glm5next/test_specialized_decode_ar_mhc.py`, `vllm/models/glm5next/common/mtp.py`, `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py`, `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py`; associated commits `a289c722dd59`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +313/-19, 493 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/glm5next/test_specialized_decode_ar_mhc.py` modified +195/-1 (196 lines); hunks: -25,6 +25,18 @@ def _reference(peers, i):; -131,10 +143,192 @@ def check(outputs, i):; symbols: _reference, check, connected, test_all_reduce_mhc_boundary_matches_reference, touching `_reference, check, connected`; `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` modified +47/-11 (58 lines); hunks: -1,7 +1,8; -15,6 +16,9 @@ class DecodeConfig:; symbols: DecodeConfig, specialized_decode_config, unsupported, touching `DecodeConfig, specialized_decode_config, unsupported`; `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py` modified +50/-6 (56 lines); hunks: -160,6 +160,7 @@ def __init__(; -179,6 +180,7 @@ def __init__(; symbols: __init__, smem_size_in_bytes, kernel, touching `__init__, smem_size_in_bytes, kernel`; `vllm/models/glm5next/common/mtp.py` modified +4/-1 (5 lines); hunks: -152,7 +152,10 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__, _specialized_draft, touching `__init__, _specialized_draft`.
+- Code diff details:
+  - `tests/models/glm5next/test_specialized_decode_ar_mhc.py` modified +195/-1 (196 lines); hunks: -25,6 +25,18 @@ def _reference(peers, i):; -131,10 +143,192 @@ def check(outputs, i):; symbols: _reference, check, connected, test_all_reduce_mhc_boundary_matches_reference
+  - `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` modified +47/-11 (58 lines); hunks: -1,7 +1,8; -15,6 +16,9 @@ class DecodeConfig:; symbols: DecodeConfig, specialized_decode_config, unsupported
+  - `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py` modified +50/-6 (56 lines); hunks: -160,6 +160,7 @@ def __init__(; -179,6 +180,7 @@ def __init__(; symbols: __init__, smem_size_in_bytes, kernel
+  - `vllm/models/glm5next/common/mtp.py` modified +4/-1 (5 lines); hunks: -152,7 +152,10 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__, _specialized_draft
+- Key code excerpts:
+
+```diff
+diff -- tests/models/glm5next/test_specialized_decode_ar_mhc.py
+@@ -25,6 +25,18 @@ def _reference(peers, i):
++    if current_platform.is_device_capability_family(90):
++        from vllm.model_executor.kernels.mhc.tilelang import (
++            mhc_fused_post_pre_tilelang,
++        )
++        # The deployed TileLang path computes small-batch mix coefficients
++        # from the FP32 post output, and norm variance before BF16 collapse.
+diff -- vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py
+@@ -1,7 +1,8 @@
+-GB300 TP4, enabled by default; `decode_backend=stock` disables it.
++Blackwell TP4 and fused mHC boundaries on Hopper TP4, enabled by default;
++`decode_backend=stock` disables it.
+@@ -15,6 +16,9 @@ class DecodeConfig:
++    boundary_only: bool = (
++        False  # TODO(wentao): refactor this after fully support in hopper
+diff -- vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py
+@@ -160,6 +160,7 @@ def __init__(
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/glm5next/test_specialized_decode_ar_mhc.py` modified +195/-1
+  - runtime: `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` modified +47/-11; `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py` modified +50/-6; `vllm/models/glm5next/common/mtp.py` modified +4/-1
+- Risk and verification: The selected diff files include tests in `tests/models/glm5next/test_specialized_decode_ar_mhc.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #68922 - [Bugfix][Rust Frontend] glm5_next: render developer messages like the HF renderer
+
+- Link: https://github.com/vllm-project/vllm/pull/68922
+- Status/date: merged / 2026-11-24
+- Trace source: `git log --name-only -- <model-files>` found it through `rust/src/chat/src/renderer/glm5_next/encoding.rs`, `rust/src/chat/src/renderer/glm5_next/tests.rs`; associated commits `f4655507a93f`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +207/-4, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `rust/src/chat/src/renderer/glm5_next/tests.rs` modified +134/-0 (134 lines); `rust/src/chat/src/renderer/glm5_next/encoding.rs` modified +73/-4 (77 lines).
+- Code diff details:
+  - `rust/src/chat/src/renderer/glm5_next/tests.rs` modified +134/-0 (134 lines)
+  - `rust/src/chat/src/renderer/glm5_next/encoding.rs` modified +73/-4 (77 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - other: `rust/src/chat/src/renderer/glm5_next/tests.rs` modified +134/-0; `rust/src/chat/src/renderer/glm5_next/encoding.rs` modified +73/-4
+- Risk and verification: No explicit test appears among the selected files; future edits should add or run model loading, short generation, and parser/multimodal regression checks.
+
+### PR #66884 - [Perf][GLM-5.3-Flash] KDA: planar short conv for chunked prefill on SM10x
+
+- Link: https://github.com/vllm-project/vllm/pull/66884
+- Status/date: merged / 2026-11-25
+- Trace source: `git log --name-only -- <model-files>` found it through `benchmarks/kernels/benchmark_glm5next_kda_prefill_conv.py`, `recipes/models/zai-org/GLM-5.3-Flash.yaml`, `tests/models/glm5next/test_kda_prefill_conv.py`, `tests/models/glm5next/test_kda_recurrent.py`, `vllm/models/glm5next/common/kda.py` and 6 files; associated commits `a588d3974e08`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +2719/-11, 2798 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/glm5next/nvidia/ops/kda_prefill_conv.py` added +1212/-0 (1212 lines); hunks: -0,0 +1,1212; symbols: _split_rows, _join_rows, _rows4, _unrows4, touching `_split_rows, _join_rows, _rows4`; `tests/models/glm5next/test_kda_prefill_conv.py` added +1021/-0 (1021 lines); hunks: -0,0 +1,1021; symbols: model_row_pad, _assert_within_one_ulp, _run, states, touching `model_row_pad, _assert_within_one_ulp, _run`; `vllm/models/glm5next/common/kda.py` modified +163/-10 (173 lines); hunks: -49,6 +49,11; -194,6 +199,61 @@ def _resolve_kda_prefill_backend(; symbols: _resolve_kda_prefill_backend, _resolve_kda_prefill_conv, _fused_qkv_conv1d, Glm5NextLinearAttention, touching `_resolve_kda_prefill_backend, _resolve_kda_prefill_conv, _fused_qkv_conv1d`; `recipes/models/zai-org/GLM-5.3-Flash.yaml` modified +11/-1 (12 lines); hunks: -4,7 +4,7 @@ meta:; -299,6 +299,16 @@ guide: |.
+- Code diff details:
+  - `vllm/models/glm5next/nvidia/ops/kda_prefill_conv.py` added +1212/-0 (1212 lines); hunks: -0,0 +1,1212; symbols: _split_rows, _join_rows, _rows4, _unrows4
+  - `tests/models/glm5next/test_kda_prefill_conv.py` added +1021/-0 (1021 lines); hunks: -0,0 +1,1021; symbols: model_row_pad, _assert_within_one_ulp, _run, states
+  - `vllm/models/glm5next/common/kda.py` modified +163/-10 (173 lines); hunks: -49,6 +49,11; -194,6 +199,61 @@ def _resolve_kda_prefill_backend(; symbols: _resolve_kda_prefill_backend, _resolve_kda_prefill_conv, _fused_qkv_conv1d, Glm5NextLinearAttention
+  - `recipes/models/zai-org/GLM-5.3-Flash.yaml` modified +11/-1 (12 lines); hunks: -4,7 +4,7 @@ meta:; -299,6 +299,16 @@ guide: |
+  - `tests/models/glm5next/test_kda_recurrent.py` modified +1/-0 (1 lines); hunks: -317,6 +317,7 @@ def test_prefill_checkpoint_resumes_suffix(; symbols: test_prefill_checkpoint_resumes_suffix
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/glm5next/nvidia/ops/kda_prefill_conv.py
+@@ -0,0 +1,1212 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""Varlen causal short conv + SiLU as a tile stencil, planar output.
++Written for the GLM-5.3-Flash KDA prefill path (`kda_prefill_conv`: the
++default `auto` takes it on SM10x); the kernels are width-4 `causal_conv1d_fn`
++replacements for any caller.
+diff -- tests/models/glm5next/test_kda_prefill_conv.py
+@@ -0,0 +1,1021 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""GLM-5.3-Flash planar KDA prefill conv (`kda_prefill_conv`: `auto`, the default,
++takes it on SM10x): the kernel, its startup JIT warmup and its wiring in the KDA
++layer.
++Kernel. `causal_conv1d_planar` replaces `causal_conv1d_fn` on the chunked
+diff -- vllm/models/glm5next/common/kda.py
+@@ -49,6 +49,11 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/glm5next/nvidia/ops/kda_prefill_conv.py` added +1212/-0; `vllm/models/glm5next/common/kda.py` modified +163/-10
+  - tests: `tests/models/glm5next/test_kda_prefill_conv.py` added +1021/-0; `tests/models/glm5next/test_kda_recurrent.py` modified +1/-0
+  - docs: `recipes/models/zai-org/GLM-5.3-Flash.yaml` modified +11/-1
+  - other: `benchmarks/kernels/benchmark_glm5next_kda_prefill_conv.py` added +311/-0
+- Risk and verification: The selected diff files include tests in `tests/models/glm5next/test_kda_prefill_conv.py`, `tests/models/glm5next/test_kda_recurrent.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #70796 - [Rust Frontend] Share one special-token prompt writer between GLM-5 and DeepSeek
+
+- Link: https://github.com/vllm-project/vllm/pull/70796
+- Status/date: merged / 2026-12-01
+- Trace source: `git log --name-only -- <model-files>` found it through `rust/src/chat/src/renderer/glm5_next/encoding.rs`, `rust/src/chat/src/renderer/glm5_next/mod.rs`, `rust/src/chat/src/renderer/glm5_next/tests.rs`; associated commits `0a04108d59fd`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 12 files, +348/-382, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `rust/src/chat/src/renderer/glm5_next/encoding.rs` modified +68/-38 (106 lines); `rust/src/chat/src/renderer/glm5_next/mod.rs` modified +8/-4 (12 lines); `rust/src/chat/src/renderer/glm5_next/tests.rs` modified +4/-3 (7 lines); `rust/src/chat/src/renderer/deepseek_v41/mod.rs` modified +3/-2 (5 lines).
+- Code diff details:
+  - `rust/src/chat/src/renderer/glm5_next/encoding.rs` modified +68/-38 (106 lines)
+  - `rust/src/chat/src/renderer/glm5_next/mod.rs` modified +8/-4 (12 lines)
+  - `rust/src/chat/src/renderer/glm5_next/tests.rs` modified +4/-3 (7 lines)
+  - `rust/src/chat/src/renderer/deepseek_v41/mod.rs` modified +3/-2 (5 lines)
+  - `rust/src/chat/src/renderer/mod.rs` modified +1/-0 (1 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - other: `rust/src/chat/src/renderer/glm5_next/encoding.rs` modified +68/-38; `rust/src/chat/src/renderer/glm5_next/mod.rs` modified +8/-4; `rust/src/chat/src/renderer/glm5_next/tests.rs` modified +4/-3; `rust/src/chat/src/renderer/deepseek_v41/mod.rs` modified +3/-2; `rust/src/chat/src/renderer/mod.rs` modified +1/-0
+- Risk and verification: No explicit test appears among the selected files; future edits should add or run model loading, short generation, and parser/multimodal regression checks.
+
+### PR #70003 - [Perf][GLM-5.3-Flash] Enable full specialized decode on Hopper, 11.8%~12.0% E2E Throughput Improvement
+
+- Link: https://github.com/vllm-project/vllm/pull/70003
+- Status/date: merged / 2026-12-02
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/glm5next/test_specialized_decode_all_reduce_norm.py`, `tests/models/glm5next/test_specialized_decode_ar_mhc.py`, `tests/models/glm5next/test_specialized_decode_dense_mlp.py`, `tests/models/glm5next/test_specialized_decode_dsa_attention.py`, `tests/models/glm5next/test_specialized_decode_indexer.py` and 23 files; associated commits `ad1b88ff18cb`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 27 files, +728/-320, 1932 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/glm5next/test_specialized_decode_ar_mhc.py` modified +91/-31 (122 lines); hunks: -6,17 +6,22; -194,31 +199,55 @@ def test_all_reduce_mhc_boundary_matches_reference():; symbols: _reference, test_all_reduce_mhc_boundary_matches_reference, _HopperDummyModelLoader, load_weights, touching `_reference, test_all_reduce_mhc_boundary_matches_reference, _HopperDummyModelLoader`; `vllm/models/glm5next/nvidia/specialized_decode/policy.py` modified +110/-3 (113 lines); hunks: -7,9 +7,7; -63,6 +61,115; symbols: _kda_restrictions, unsupported_platform, _supports_sm90_dsa, platform_policy, touching `_kda_restrictions, unsupported_platform, _supports_sm90_dsa`; `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` modified +18/-85 (103 lines); hunks: -1,8 +1,9; -16,9 +17,6 @@ class DecodeConfig:; symbols: DecodeConfig, specialized_decode_config, kda_dtypes, touching `DecodeConfig, specialized_decode_config, kda_dtypes`; `vllm/models/glm5next/nvidia/specialized_decode/triton_moe.py` added +101/-0 (101 lines); hunks: -0,0 +1,101; symbols: build_triton_moe, _build_layer, run, touching `build_triton_moe, _build_layer, run`.
+- Code diff details:
+  - `tests/models/glm5next/test_specialized_decode_ar_mhc.py` modified +91/-31 (122 lines); hunks: -6,17 +6,22; -194,31 +199,55 @@ def test_all_reduce_mhc_boundary_matches_reference():; symbols: _reference, test_all_reduce_mhc_boundary_matches_reference, _HopperDummyModelLoader, load_weights
+  - `vllm/models/glm5next/nvidia/specialized_decode/policy.py` modified +110/-3 (113 lines); hunks: -7,9 +7,7; -63,6 +61,115; symbols: _kda_restrictions, unsupported_platform, _supports_sm90_dsa, platform_policy
+  - `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` modified +18/-85 (103 lines); hunks: -1,8 +1,9; -16,9 +17,6 @@ class DecodeConfig:; symbols: DecodeConfig, specialized_decode_config, kda_dtypes
+  - `vllm/models/glm5next/nvidia/specialized_decode/triton_moe.py` added +101/-0 (101 lines); hunks: -0,0 +1,101; symbols: build_triton_moe, _build_layer, run
+  - `vllm/models/glm5next/nvidia/specialized_decode/runtime/decode.py` modified +44/-27 (71 lines); hunks: -99,12 +99,35 @@ class LayerStages:; -179,16 +202,7 @@ def _build_mega(self, prefill_q: int = 1) -> dict[int, Any]:; symbols: LayerStages, _build_moe, _prepare_router, _build_mega
+- Key code excerpts:
+
+```diff
+diff -- tests/models/glm5next/test_specialized_decode_ar_mhc.py
+@@ -6,17 +6,22 @@
+-from vllm.distributed.parallel_state import get_tp_group
++from vllm.distributed.parallel_state import get_tensor_model_parallel_rank, get_tp_group
++from vllm.model_executor.layers.vocab_parallel_embedding import ParallelLMHead
++from vllm.model_executor.model_loader import register_model_loader
++from vllm.model_executor.model_loader.dummy_loader import DummyModelLoader
++from vllm.model_executor.model_loader.weight_utils import initialize_single_dummy_weight
+diff -- vllm/models/glm5next/nvidia/specialized_decode/policy.py
+@@ -7,9 +7,7 @@
+-from .cutedsl.policy import (
+-    batch_table,
+-)
++from .cutedsl.policy import batch_table
+@@ -63,6 +61,115 @@
++_SM90_OVERRIDES = {
+diff -- vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py
+@@ -1,8 +1,9 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/glm5next/test_specialized_decode_ar_mhc.py` modified +91/-31; `tests/models/glm5next/test_specialized_decode_dsa_attention.py` modified +21/-12
+  - runtime: `vllm/models/glm5next/nvidia/specialized_decode/policy.py` modified +110/-3; `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` modified +18/-85; `vllm/models/glm5next/nvidia/specialized_decode/triton_moe.py` added +101/-0; `vllm/models/glm5next/nvidia/specialized_decode/runtime/decode.py` modified +44/-27; `vllm/models/glm5next/nvidia/specialized_decode/dsa_attention.py` modified +40/-20; `vllm/model_executor/layers/fused_moe/experts/triton_moe.py` modified +19/-12
+- Risk and verification: The selected diff files include tests in `tests/models/glm5next/test_specialized_decode_ar_mhc.py`, `tests/models/glm5next/test_specialized_decode_dsa_attention.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

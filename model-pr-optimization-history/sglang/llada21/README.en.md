@@ -4,19 +4,22 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx` | no direct PR-number commit |
-| `docs/src/snippets/autoregressive/llada-21-deployment.jsx` | no direct PR-number commit |
-| `python/sglang/srt/models/llada2.py` | [#18485](https://github.com/sgl-project/sglang/pull/18485), [#27127](https://github.com/sgl-project/sglang/pull/27127), [#31772](https://github.com/sgl-project/sglang/pull/31772) |
-| `test/registered/dllm/test_llada2_mini_amd.py` | no direct PR-number commit |
-| `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py` | no direct PR-number commit |
+| `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx` | no retained PR matched this path |
+| `docs/src/snippets/autoregressive/llada-21-deployment.jsx` | no retained PR matched this path |
+| `python/sglang/srt/layers/attention/llada2_cfg_flashinfer_backend.py` | no retained PR matched this path |
+| `python/sglang/srt/models/llada2.py` | [#18485](https://github.com/sgl-project/sglang/pull/18485), [#27127](https://github.com/sgl-project/sglang/pull/27127), [#31768](https://github.com/sgl-project/sglang/pull/31768), [#31772](https://github.com/sgl-project/sglang/pull/31772), [#43654](https://github.com/sgl-project/sglang/pull/43654) |
+| `test/registered/dllm/test_llada2_mini_amd.py` | no retained PR matched this path |
+| `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py` | [#45153](https://github.com/sgl-project/sglang/pull/45153), [#50105](https://github.com/sgl-project/sglang/pull/50105) |
+| `test/registered/unit/models/test_llada2.py` | [#31768](https://github.com/sgl-project/sglang/pull/31768), [#43654](https://github.com/sgl-project/sglang/pull/43654) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 3
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git-traced PRs: 7
 - Extra PRs preserved from existing docs: 34
-- Total PRs in this document: 37
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 41
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -59,6 +62,10 @@
 | 2026-06-25 | [#29042](https://github.com/sgl-project/sglang/pull/29042) | merged | [NPU] Fix the DeepSeek-V2-Coder model accuracy issue | `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/models/llada2.py`, `python/sglang/srt/hardware_backend/npu/moe/topk.py` |
 | 2026-07-20 | [#27127](https://github.com/sgl-project/sglang/pull/27127) | merged | use sgl_kernel_npu rmsrope accelerate llada2 | `python/sglang/srt/models/llada2.py` |
 | 2026-07-21 | [#31772](https://github.com/sgl-project/sglang/pull/31772) | merged | [NPU] Fix LLaDA2 MoE OOM after the FRACTAL_NZ cast, re-enabling the NZ speedup | `python/sglang/srt/models/llada2.py` |
+| 2026-10-09 | [#31768](https://github.com/sgl-project/sglang/pull/31768) | merged | [Model] Add LLaDA2.2 Block Routing MoE support | `python/sglang/srt/models/llada2.py`, `test/registered/unit/models/test_llada2.py` |
+| 2026-10-19 | [#45153](https://github.com/sgl-project/sglang/pull/45153) | merged | [CI] npu: Move llada2-mini FDFO test to full test | `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py` |
+| 2026-11-16 | [#50105](https://github.com/sgl-project/sglang/pull/50105) | merged | [Test] [NPU] llada2-mini: Run FDFO performance case with 32 prompts at 6K/3K | `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py` |
+| 2026-11-29 | [#43654](https://github.com/sgl-project/sglang/pull/43654) | merged | [Feat] diffusion: Serve the LLaDA-Image Turbo FP8 checkpoint on one GPU | `test/registered/unit/models/test_llada2.py`, `python/sglang/srt/models/llada2.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1527,6 +1534,131 @@ diff -- python/sglang/srt/models/llada2.py
 - Reviewed files:
   - runtime: `python/sglang/srt/models/llada2.py` modified +12/-6
 - Risk and verification: The diff ships test coverage in `test/registered/ascend/basic_function/dllm/test_npu_llada2_mini.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #31768 - [Model] Add LLaDA2.2 Block Routing MoE support
+
+- Link: https://github.com/sgl-project/sglang/pull/31768
+- Status/date: merged / 2026-10-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/llada2.py`, `test/registered/unit/models/test_llada2.py`; associated commits `2f1acef3d886`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +1167/-9, 1260 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/llada2.py` modified +562/-9 (571 lines); hunks: -24,9 +24,13; -52,11 +56,17; symbols: _require_block_routing_ep1, _require_block_routing_simulated_experts_compatibility, _get_effective_moe_runner_backend, _require_block_routing_runner_compatibility, touching `_require_block_routing_ep1, _require_block_routing_simulated_experts_compatibility, _get_effective_moe_runner_backend`; `test/registered/unit/models/test_llada2.py` added +348/-0 (348 lines); hunks: -0,0 +1,348; symbols: TestLLaDA2BlockRoutingValidation, test_block_routing_accepts_ep1, test_block_routing_rejects_expert_parallelism, test_block_routing_uses_five_field_triton_output, touching `TestLLaDA2BlockRoutingValidation, test_block_routing_accepts_ep1, test_block_routing_rejects_expert_parallelism`.
+- Code diff details:
+  - `python/sglang/srt/models/llada2.py` modified +562/-9 (571 lines); hunks: -24,9 +24,13; -52,11 +56,17; symbols: _require_block_routing_ep1, _require_block_routing_simulated_experts_compatibility, _get_effective_moe_runner_backend, _require_block_routing_runner_compatibility
+  - `test/registered/unit/models/test_llada2.py` added +348/-0 (348 lines); hunks: -0,0 +1,348; symbols: TestLLaDA2BlockRoutingValidation, test_block_routing_accepts_ep1, test_block_routing_rejects_expert_parallelism, test_block_routing_uses_five_field_triton_output
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/llada2.py
+@@ -24,9 +24,13 @@
++import triton
++import triton.language as tl
++from triton.language.extra import libdevice
++from sglang.srt.environ import envs
+@@ -52,11 +56,17 @@
++    get_moe_runner_backend,
+diff -- test/registered/unit/models/test_llada2.py
+@@ -0,0 +1,348 @@
++"""Unit tests for LLaDA2 model validation and routing metadata."""
++import unittest
++from tempfile import TemporaryDirectory
++from types import SimpleNamespace
++from unittest.mock import patch
++import torch
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/llada2.py` modified +562/-9
+  - tests: `test/registered/unit/models/test_llada2.py` added +348/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_llada2.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #45153 - [CI] npu: Move llada2-mini FDFO test to full test
+
+- Link: https://github.com/sgl-project/sglang/pull/45153
+- Status/date: merged / 2026-10-19
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py`; associated commits `8c4680cb65fd`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +2/-1, 10 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py` modified +2/-1 (3 lines); hunks: -7,7 +7,8; symbols: TestLLaDA2MiniFDFO, touching `TestLLaDA2MiniFDFO`.
+- Code diff details:
+  - `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py` modified +2/-1 (3 lines); hunks: -7,7 +7,8; symbols: TestLLaDA2MiniFDFO
+- Key code excerpts:
+
+```diff
+diff -- test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py
+@@ -7,7 +7,8 @@
+-register_npu_ci(est_time=400, suite="nightly-2-npu-a3", nightly=True)
++# Moved from nightly-2-npu-a3 to full-2-npu-a3: the model requires maintenance.
++register_npu_ci(est_time=400, suite="full-2-npu-a3", nightly=True)
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py` modified +2/-1
+- Risk and verification: The selected diff files include tests in `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #50105 - [Test] [NPU] llada2-mini: Run FDFO performance case with 32 prompts at 6K/3K
+
+- Link: https://github.com/sgl-project/sglang/pull/50105
+- Status/date: merged / 2026-11-16
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py`; associated commits `b41e00c09dcd`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +4/-9, 42 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py` modified +4/-9 (13 lines); hunks: -21,7 +21,6 @@ class TestLLaDA2MiniFDFO(CustomTestCase):; -56,29 +55,25 @@ def test_dlla_fdfo_vs_no_fdfo_performance(self):; symbols: TestLLaDA2MiniFDFO, test_dlla_fdfo_vs_no_fdfo_performance, touching `TestLLaDA2MiniFDFO, test_dlla_fdfo_vs_no_fdfo_performance`.
+- Code diff details:
+  - `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py` modified +4/-9 (13 lines); hunks: -21,7 +21,6 @@ class TestLLaDA2MiniFDFO(CustomTestCase):; -56,29 +55,25 @@ def test_dlla_fdfo_vs_no_fdfo_performance(self):; symbols: TestLLaDA2MiniFDFO, test_dlla_fdfo_vs_no_fdfo_performance
+- Key code excerpts:
+
+```diff
+diff -- test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py
+@@ -21,7 +21,6 @@ class TestLLaDA2MiniFDFO(CustomTestCase):
+-        p99_ttfts = []
+@@ -56,29 +55,25 @@ def test_dlla_fdfo_vs_no_fdfo_performance(self):
+-                num_prompts=128,
+-                random_input_len=3584,
+-                random_output_len=1024,
++                num_prompts=32,
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py` modified +4/-9
+- Risk and verification: The selected diff files include tests in `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #43654 - [Feat] diffusion: Serve the LLaDA-Image Turbo FP8 checkpoint on one GPU
+
+- Link: https://github.com/sgl-project/sglang/pull/43654
+- Status/date: merged / 2026-11-29
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/llada2.py`, `test/registered/unit/models/test_llada2.py`; associated commits `48565ba59cb1`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +240/-16, 395 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/models/test_llada2.py` modified +10/-1 (11 lines); hunks: -370,12 +370,17 @@ def test_fp32_router_logits_are_not_rounded_to_the_activat...; -387,12 +392,16 @@ def test_language_checkpoint_layout_is_normalized(self):; symbols: test_fp32_router_logits_are_not_rounded_to_the_activation_dtype, test_language_checkpoint_layout_is_normalized, touching `test_fp32_router_logits_are_not_rounded_to_the_activation_dtype, test_language_checkpoint_layout_is_normalized`; `python/sglang/srt/models/llada2.py` modified +6/-1 (7 lines); hunks: -1209,6 +1209,11 @@ def _prepare_llada2_language_weights(; -1225,7 +1230,7 @@ def _prepare_llada2_language_weights(; symbols: _prepare_llada2_language_weights, touching `_prepare_llada2_language_weights`.
+- Code diff details:
+  - `test/registered/unit/models/test_llada2.py` modified +10/-1 (11 lines); hunks: -370,12 +370,17 @@ def test_fp32_router_logits_are_not_rounded_to_the_activat...; -387,12 +392,16 @@ def test_language_checkpoint_layout_is_normalized(self):; symbols: test_fp32_router_logits_are_not_rounded_to_the_activation_dtype, test_language_checkpoint_layout_is_normalized
+  - `python/sglang/srt/models/llada2.py` modified +6/-1 (7 lines); hunks: -1209,6 +1209,11 @@ def _prepare_llada2_language_weights(; -1225,7 +1230,7 @@ def _prepare_llada2_language_weights(; symbols: _prepare_llada2_language_weights
+- Key code excerpts:
+
+```diff
+diff -- test/registered/unit/models/test_llada2.py
+@@ -370,12 +370,17 @@ def test_fp32_router_logits_are_not_rounded_to_the_activation_dtype(self):
++        fused_scale = torch.rand(2, 1, 1)
++                    (
++                        "model.language_model.layers.1.mlp.experts.gate_proj_scale",
++                        fused_scale,
++                    ),
+@@ -387,12 +392,16 @@ def test_language_checkpoint_layout_is_normalized(self):
+diff -- python/sglang/srt/models/llada2.py
+@@ -1209,6 +1209,11 @@ def _prepare_llada2_language_weights(
++        parameter_name = "weight"
++        # Fused FP8 block scales multiply the codes, as weight_scale_inv does.
++        if projection_name.endswith("_scale"):
++            projection_name = projection_name.removesuffix("_scale")
++            parameter_name = "weight_scale_inv"
+@@ -1225,7 +1230,7 @@ def _prepare_llada2_language_weights(
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/models/test_llada2.py` modified +10/-1
+  - runtime: `python/sglang/srt/models/llada2.py` modified +6/-1
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_llada2.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

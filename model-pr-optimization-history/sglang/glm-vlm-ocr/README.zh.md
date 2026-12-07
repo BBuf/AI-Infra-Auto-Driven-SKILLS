@@ -4,22 +4,23 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/GLM/GLM-OCR.mdx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/glm-ocr-deployment.jsx` | 无直接 PR 号提交 |
+| `docs/cookbook/autoregressive/GLM/GLM-OCR.mdx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/glm-ocr-deployment.jsx` | 未匹配到收录的 PR |
 | `python/sglang/srt/models/glm4v.py` | [#9884](https://github.com/sgl-project/sglang/pull/9884), [#10147](https://github.com/sgl-project/sglang/pull/10147), [#17582](https://github.com/sgl-project/sglang/pull/17582), [#20033](https://github.com/sgl-project/sglang/pull/20033), [#39088](https://github.com/sgl-project/sglang/pull/39088) |
 | `python/sglang/srt/models/glm4v_moe.py` | [#20463](https://github.com/sgl-project/sglang/pull/20463), [#20740](https://github.com/sgl-project/sglang/pull/20740), [#21134](https://github.com/sgl-project/sglang/pull/21134) |
-| `python/sglang/srt/models/glm_ocr.py` | [#17582](https://github.com/sgl-project/sglang/pull/17582), [#20463](https://github.com/sgl-project/sglang/pull/20463), [#20740](https://github.com/sgl-project/sglang/pull/20740), [#21134](https://github.com/sgl-project/sglang/pull/21134) |
+| `python/sglang/srt/models/glm_ocr.py` | [#17582](https://github.com/sgl-project/sglang/pull/17582), [#20463](https://github.com/sgl-project/sglang/pull/20463), [#20740](https://github.com/sgl-project/sglang/pull/20740), [#21134](https://github.com/sgl-project/sglang/pull/21134), [#37597](https://github.com/sgl-project/sglang/pull/37597) |
 | `python/sglang/srt/models/glm_ocr_nextn.py` | [#17582](https://github.com/sgl-project/sglang/pull/17582), [#39088](https://github.com/sgl-project/sglang/pull/39088) |
-| `python/sglang/srt/multimodal/processors/glm4v.py` | [#17582](https://github.com/sgl-project/sglang/pull/17582), [#18885](https://github.com/sgl-project/sglang/pull/18885), [#37971](https://github.com/sgl-project/sglang/pull/37971) |
-| `test/registered/unit/multimodal/test_glm4v_mixed_offsets.py` | [#37971](https://github.com/sgl-project/sglang/pull/37971) |
+| `python/sglang/srt/multimodal/processors/glm4v.py` | [#17582](https://github.com/sgl-project/sglang/pull/17582), [#18885](https://github.com/sgl-project/sglang/pull/18885), [#37971](https://github.com/sgl-project/sglang/pull/37971), [#43871](https://github.com/sgl-project/sglang/pull/43871) |
+| `test/registered/unit/multimodal/test_glm4v_mixed_offsets.py` | [#37971](https://github.com/sgl-project/sglang/pull/37971), [#43871](https://github.com/sgl-project/sglang/pull/43871) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 10
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- git 追溯 PR 数: 12
 - 原文档显式引用补充 PR 数: 30
-- 当前文档总 PR 数: 40
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 42
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -65,6 +66,8 @@
 | 2026-08-14 | [#14662](https://github.com/sgl-project/sglang/pull/14662) | closed | [Glm46v] support ktransformers | `python/sglang/srt/models/glm4v_moe.py` |
 | 2026-09-05 | [#37971](https://github.com/sgl-project/sglang/pull/37971) | merged | fix(glm4v): disambiguate mixed image video offsets | `test/registered/unit/multimodal/test_glm4v_mixed_offsets.py`, `python/sglang/srt/multimodal/processors/glm4v.py` |
 | 2026-09-19 | [#39088](https://github.com/sgl-project/sglang/pull/39088) | merged | Fix GLM-OCR MTP multimodal embeddings and positions | `python/sglang/srt/models/glm_ocr_nextn.py`, `python/sglang/srt/models/glm4v.py` |
+| 2026-10-18 | [#43871](https://github.com/sgl-project/sglang/pull/43871) | merged | [Fix] glm4v: Clamp request video budgets to the deployment limit | `test/registered/unit/multimodal/test_glm4v_mixed_offsets.py`, `python/sglang/srt/multimodal/processors/glm4v.py` |
+| 2026-11-05 | [#37597](https://github.com/sgl-project/sglang/pull/37597) | merged | [Feat] [CPU] glm_ocr: Add model support | `python/sglang/srt/models/glm_ocr.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -73,9 +76,9 @@
 - 链接: https://github.com/sgl-project/sglang/pull/8015
 - 状态/时间: closed / 2025-08-07
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 13 个文件，+1019/-12，可读 patch 1136 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[WIP] Support glm4.1v」；模型线: GLM VLM/OCR；类别: 模型支持/运行时入口；主要 diff: `python/sglang/srt/models/glm4v.py`, `python/sglang/srt/multimodal/processors/glm4v.py`, `python/sglang/srt/layers/rotary_embedding.py`；技术摘要: 覆盖「[WIP] Support glm4.1v」；主要实现面是 `python/sglang/srt/models/glm4v.py`, `python/sglang/srt/multimodal/processors/glm4v.py`, `python/sglang/srt/layers/rotary_embedding.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/models/glm4v.py` added +552/-0 (552 lines); hunks: -0,0 +1,552; symbols: Glm4vRMSNorm, forward, Glm4vVisionMLP, __init__，涉及 `Glm4vRMSNorm, forward, Glm4vVisionMLP`；`python/sglang/srt/multimodal/processors/glm4v.py` added +185/-0 (185 lines); hunks: -0,0 +1,185; symbols: Glm4vImageProcessor, __init__, preprocess_video, process_mm_data_async，涉及 `Glm4vImageProcessor, __init__, preprocess_video`；`python/sglang/srt/layers/rotary_embedding.py` modified +175/-1 (176 lines); hunks: -1,6 +1,7; -946,7 +947,37 @@ def __init__(; symbols: __init__, forward, get_rope_index, get_rope_index_glm4v，涉及 `__init__, forward, get_rope_index`；`python/sglang/srt/multimodal/processors/base_processor.py` modified +9/-3 (12 lines); hunks: -22,13 +22,19 @@ class BaseMultiModalProcessorOutput:; symbols: BaseMultiModalProcessorOutput, organize_results，涉及 `BaseMultiModalProcessorOutput, organize_results`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 13 个文件，+1019/-12，可读 patch 1136 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/glm4v.py` added +552/-0 (552 lines); hunks: -0,0 +1,552; symbols: Glm4vRMSNorm, forward, Glm4vVisionMLP, __init__，涉及 `Glm4vRMSNorm, forward, Glm4vVisionMLP`；`python/sglang/srt/multimodal/processors/glm4v.py` added +185/-0 (185 lines); hunks: -0,0 +1,185; symbols: Glm4vImageProcessor, __init__, preprocess_video, process_mm_data_async，涉及 `Glm4vImageProcessor, __init__, preprocess_video`；`python/sglang/srt/layers/rotary_embedding.py` modified +175/-1 (176 lines); hunks: -1,6 +1,7; -946,7 +947,37 @@ def __init__(; symbols: __init__, forward, get_rope_index, get_rope_index_glm4v，涉及 `__init__, forward, get_rope_index`；`python/sglang/srt/multimodal/processors/base_processor.py` modified +9/-3 (12 lines); hunks: -22,13 +22,19 @@ class BaseMultiModalProcessorOutput:; symbols: BaseMultiModalProcessorOutput, organize_results，涉及 `BaseMultiModalProcessorOutput, organize_results`。
 - 代码 diff 细节:
   - `python/sglang/srt/models/glm4v.py` added +552/-0 (552 lines); hunks: -0,0 +1,552; symbols: Glm4vRMSNorm, forward, Glm4vVisionMLP, __init__
   - `python/sglang/srt/multimodal/processors/glm4v.py` added +185/-0 (185 lines); hunks: -0,0 +1,185; symbols: Glm4vImageProcessor, __init__, preprocess_video, process_mm_data_async
@@ -105,10 +108,10 @@ diff -- python/sglang/srt/layers/rotary_embedding.py
 @@ -1,6 +1,7 @@
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/glm4v.py` added +552/-0; `python/sglang/srt/multimodal/processors/glm4v.py` added +185/-0; `python/sglang/srt/layers/rotary_embedding.py` modified +175/-1; `python/sglang/srt/multimodal/processors/base_processor.py` modified +9/-3; `python/sglang/srt/models/glm4.py` modified +6/-0; `python/sglang/srt/configs/model_config.py` modified +1/-0
   - tests: `test/srt/test_jinja_template_utils.py` modified +40/-0; `test/srt/test_vision_openai_server_c.py` added +39/-0
-- 验证与风险: diff 自带测试面 `test/srt/run_suite.py`, `test/srt/test_jinja_template_utils.py`, `test/srt/test_vision_openai_server_c.py`, `test/srt/test_vision_openai_server_common.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 验证与风险: 选中的变更文件包含测试 `test/srt/test_jinja_template_utils.py`, `test/srt/test_vision_openai_server_c.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #8798 - Support glm4.1v and glm4.5v
 
@@ -1070,9 +1073,9 @@ diff -- python/sglang/srt/models/glm_ocr.py
 - 链接: https://github.com/sgl-project/sglang/pull/19788
 - 状态/时间: closed / 2026-03-29
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 3 个文件，+155/-12，可读 patch 209 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[Feature] Optimizations for class Qwen3VLMoeVisionModel (Conv3d to Linear) in Qwen3VL」；模型线: GLM VLM/OCR；类别: 性能/后端优化；主要 diff: `python/sglang/srt/models/qwen3_vl.py`, `python/sglang/srt/models/qwen3_vl_moe.py`, `test/registered/vlm/test_qwen3vl_conv3d_to_linear.py`；技术摘要: 覆盖「[Feature] Optimizations for class Qwen3VLMoeVisionModel (Conv3d to Linear) in Qwen3VL」；主要实现面是 `python/sglang/srt/models/qwen3_vl.py`, `python/sglang/srt/models/qwen3_vl_moe.py`, `test/registered/vlm/test_qwen3vl_conv3d_to_linear.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/models/qwen3_vl.py` modified +26/-12 (38 lines); hunks: -147,20 +147,26 @@ def __init__(self, config) -> None:; -407,10 +413,16 @@ def __init__(; symbols: __init__, copy_conv3d_weight_to_linear, forward, Qwen3_VisionBlock，涉及 `__init__, copy_conv3d_weight_to_linear, forward`；`python/sglang/srt/models/qwen3_vl_moe.py` modified +2/-0 (2 lines); hunks: -355,6 +355,8 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.Te...; symbols: load_weights，涉及 `load_weights`；`test/registered/vlm/test_qwen3vl_conv3d_to_linear.py` added +127/-0 (127 lines); hunks: -0,0 +1,127; symbols: _set_default_device_npu, _build_model, test_conv3d_to_linear，涉及 `_set_default_device_npu, _build_model, test_conv3d_to_linear`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+155/-12，可读 patch 209 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_vl.py` modified +26/-12 (38 lines); hunks: -147,20 +147,26 @@ def __init__(self, config) -> None:; -407,10 +413,16 @@ def __init__(; symbols: __init__, copy_conv3d_weight_to_linear, forward, Qwen3_VisionBlock，涉及 `__init__, copy_conv3d_weight_to_linear, forward`；`python/sglang/srt/models/qwen3_vl_moe.py` modified +2/-0 (2 lines); hunks: -355,6 +355,8 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.Te...; symbols: load_weights，涉及 `load_weights`；`test/registered/vlm/test_qwen3vl_conv3d_to_linear.py` added +127/-0 (127 lines); hunks: -0,0 +1,127; symbols: _set_default_device_npu, _build_model, test_conv3d_to_linear，涉及 `_set_default_device_npu, _build_model, test_conv3d_to_linear`。
 - 代码 diff 细节:
   - `python/sglang/srt/models/qwen3_vl.py` modified +26/-12 (38 lines); hunks: -147,20 +147,26 @@ def __init__(self, config) -> None:; -407,10 +413,16 @@ def __init__(; symbols: __init__, copy_conv3d_weight_to_linear, forward, Qwen3_VisionBlock
   - `python/sglang/srt/models/qwen3_vl_moe.py` modified +2/-0 (2 lines); hunks: -355,6 +355,8 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.Te...; symbols: load_weights
@@ -1100,19 +1103,19 @@ diff -- test/registered/vlm/test_qwen3vl_conv3d_to_linear.py
 +from sglang.srt.distributed.parallel_state import (
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/qwen3_vl.py` modified +26/-12; `python/sglang/srt/models/qwen3_vl_moe.py` modified +2/-0
   - tests: `test/registered/vlm/test_qwen3vl_conv3d_to_linear.py` added +127/-0
-- 验证与风险: diff 自带测试面 `test/registered/vlm/test_qwen3vl_conv3d_to_linear.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 验证与风险: 选中的变更文件包含测试 `test/registered/vlm/test_qwen3vl_conv3d_to_linear.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #18559 - Optimizations for Qwen3VL models
 
 - 链接: https://github.com/sgl-project/sglang/pull/18559
 - 状态/时间: closed / 2026-03-30
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 6 个文件，+512/-33，可读 patch 730 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「Optimizations for Qwen3VL models」；模型线: GLM VLM/OCR；类别: 性能/后端优化；主要 diff: `python/sglang/srt/models/qwen3_vl.py`, `python/sglang/srt/layers/attention/vision.py`, `python/sglang/srt/multimodal/processors/base_processor.py`；技术摘要: 覆盖「Optimizations for Qwen3VL models」；主要实现面是 `python/sglang/srt/models/qwen3_vl.py`, `python/sglang/srt/layers/attention/vision.py`, `python/sglang/srt/multimodal/processors/base_processor.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/models/qwen3_vl.py` modified +445/-15 (460 lines); hunks: -16,15 +16,17; -90,8 +92,12 @@ def __init__(; symbols: __init__, forward, Qwen3VLVisionPatchEmbed，涉及 `__init__, forward, Qwen3VLVisionPatchEmbed`；`python/sglang/srt/layers/attention/vision.py` modified +32/-14 (46 lines); hunks: -3,6 +3,7; -755,8 +756,13 @@ def __init__(; symbols: __init__, forward，涉及 `__init__, forward`；`python/sglang/srt/multimodal/processors/base_processor.py` modified +6/-1 (7 lines); hunks: -431,7 +431,12 @@ def _load_single_item(; symbols: _load_single_item，涉及 `_load_single_item`；`python/sglang/srt/utils/common.py` modified +20/-2 (22 lines); hunks: -101,6 +101,8; -923,8 +925,24 @@ def load_image(; symbols: load_image，涉及 `load_image`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+512/-33，可读 patch 730 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_vl.py` modified +445/-15 (460 lines); hunks: -16,15 +16,17; -90,8 +92,12 @@ def __init__(; symbols: __init__, forward, Qwen3VLVisionPatchEmbed，涉及 `__init__, forward, Qwen3VLVisionPatchEmbed`；`python/sglang/srt/layers/attention/vision.py` modified +32/-14 (46 lines); hunks: -3,6 +3,7; -755,8 +756,13 @@ def __init__(; symbols: __init__, forward，涉及 `__init__, forward`；`python/sglang/srt/multimodal/processors/base_processor.py` modified +6/-1 (7 lines); hunks: -431,7 +431,12 @@ def _load_single_item(; symbols: _load_single_item，涉及 `_load_single_item`；`python/sglang/srt/utils/common.py` modified +20/-2 (22 lines); hunks: -101,6 +101,8; -923,8 +925,24 @@ def load_image(; symbols: load_image，涉及 `load_image`。
 - 代码 diff 细节:
   - `python/sglang/srt/models/qwen3_vl.py` modified +445/-15 (460 lines); hunks: -16,15 +16,17; -90,8 +92,12 @@ def __init__(; symbols: __init__, forward, Qwen3VLVisionPatchEmbed
   - `python/sglang/srt/layers/attention/vision.py` modified +32/-14 (46 lines); hunks: -3,6 +3,7; -755,8 +756,13 @@ def __init__(; symbols: __init__, forward
@@ -1142,9 +1145,9 @@ diff -- python/sglang/srt/multimodal/processors/base_processor.py
 @@ -431,7 +431,12 @@ def _load_single_item(
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/qwen3_vl.py` modified +445/-15; `python/sglang/srt/layers/attention/vision.py` modified +32/-14; `python/sglang/srt/multimodal/processors/base_processor.py` modified +6/-1; `python/sglang/srt/utils/common.py` modified +20/-2; `python/sglang/srt/model_loader/loader.py` modified +8/-0; `python/sglang/srt/batch_invariant_ops/batch_invariant_ops.py` modified +1/-1
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/batch_invariant_ops/batch_invariant_ops.py`, `python/sglang/srt/layers/attention/vision.py`, `python/sglang/srt/model_loader/loader.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_vl.py`, `python/sglang/srt/layers/attention/vision.py`, `python/sglang/srt/multimodal/processors/base_processor.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #17122 - [bugfix]GLM-4V model
 
@@ -1300,9 +1303,9 @@ diff -- python/sglang/srt/models/gpt_oss.py
 - 链接: https://github.com/sgl-project/sglang/pull/19728
 - 状态/时间: closed / 2026-08-11
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 4 个文件，+104/-4，可读 patch 179 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「Fix ROCm GLM-4.5V-FP8 startup with unpadded MoE weights and padded FP8 fallback」；模型线: GLM VLM/OCR；类别: 缺陷修复；主要 diff: `python/sglang/srt/layers/quantization/fp8_kernel.py`, `python/sglang/srt/layers/moe/fused_moe_triton/fused_moe.py`, `test/registered/moe/test_fused_moe.py`；技术摘要: 覆盖「Fix ROCm GLM-4.5V-FP8 startup with unpadded MoE weights and padded FP8 fallback」；主要实现面是 `python/sglang/srt/layers/quantization/fp8_kernel.py`, `python/sglang/srt/layers/moe/fused_moe_triton/fused_moe.py`, `test/registered/moe/test_fused_moe.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/layers/quantization/fp8_kernel.py` modified +21/-4 (25 lines); hunks: -1541,6 +1541,23 @@ def per_token_group_quant_mla_deep_gemm_masked_fp8(; -1549,10 +1566,10 @@ def _native_dynamic_per_token_quant_fp8(output, input, s...; symbols: per_token_group_quant_mla_deep_gemm_masked_fp8, _copy_with_optional_row_padding, _native_dynamic_per_token_quant_fp8, _native_dynamic_per_tensor_quant_fp8，涉及 `per_token_group_quant_mla_deep_gemm_masked_fp8, _copy_with_optional_row_padding, _native_dynamic_per_token_quant_fp8`；`python/sglang/srt/layers/moe/fused_moe_triton/fused_moe.py` modified +6/-0 (6 lines); hunks: -351,6 +351,12 @@ def fused_experts_impl(; symbols: fused_experts_impl，涉及 `fused_experts_impl`；`test/registered/moe/test_fused_moe.py` modified +66/-0 (66 lines); hunks: -1,9 +1,11; -239,6 +241,70 @@ def test_various_configurations(self):; symbols: test_various_configurations, test_fp8_unpadded_weights_with_global_moe_padding，涉及 `test_various_configurations, test_fp8_unpadded_weights_with_global_moe_padding`；`python/sglang/test/test_custom_ops.py` modified +11/-0 (11 lines); hunks: -3,11 +3,14; -141,6 +144,14 @@ def test_scaled_fp8_quant_with_padding(dtype) -> None:; symbols: test_scaled_fp8_quant_with_padding，涉及 `test_scaled_fp8_quant_with_padding`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+104/-4，可读 patch 179 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/quantization/fp8_kernel.py` modified +21/-4 (25 lines); hunks: -1541,6 +1541,23 @@ def per_token_group_quant_mla_deep_gemm_masked_fp8(; -1549,10 +1566,10 @@ def _native_dynamic_per_token_quant_fp8(output, input, s...; symbols: per_token_group_quant_mla_deep_gemm_masked_fp8, _copy_with_optional_row_padding, _native_dynamic_per_token_quant_fp8, _native_dynamic_per_tensor_quant_fp8，涉及 `per_token_group_quant_mla_deep_gemm_masked_fp8, _copy_with_optional_row_padding, _native_dynamic_per_token_quant_fp8`；`python/sglang/srt/layers/moe/fused_moe_triton/fused_moe.py` modified +6/-0 (6 lines); hunks: -351,6 +351,12 @@ def fused_experts_impl(; symbols: fused_experts_impl，涉及 `fused_experts_impl`；`test/registered/moe/test_fused_moe.py` modified +66/-0 (66 lines); hunks: -1,9 +1,11; -239,6 +241,70 @@ def test_various_configurations(self):; symbols: test_various_configurations, test_fp8_unpadded_weights_with_global_moe_padding，涉及 `test_various_configurations, test_fp8_unpadded_weights_with_global_moe_padding`；`python/sglang/test/test_custom_ops.py` modified +11/-0 (11 lines); hunks: -3,11 +3,14; -141,6 +144,14 @@ def test_scaled_fp8_quant_with_padding(dtype) -> None:; symbols: test_scaled_fp8_quant_with_padding，涉及 `test_scaled_fp8_quant_with_padding`。
 - 代码 diff 细节:
   - `python/sglang/srt/layers/quantization/fp8_kernel.py` modified +21/-4 (25 lines); hunks: -1541,6 +1541,23 @@ def per_token_group_quant_mla_deep_gemm_masked_fp8(; -1549,10 +1566,10 @@ def _native_dynamic_per_token_quant_fp8(output, input, s...; symbols: per_token_group_quant_mla_deep_gemm_masked_fp8, _copy_with_optional_row_padding, _native_dynamic_per_token_quant_fp8, _native_dynamic_per_tensor_quant_fp8
   - `python/sglang/srt/layers/moe/fused_moe_triton/fused_moe.py` modified +6/-0 (6 lines); hunks: -351,6 +351,12 @@ def fused_experts_impl(; symbols: fused_experts_impl
@@ -1331,19 +1334,19 @@ diff -- test/registered/moe/test_fused_moe.py
 @@ -1,9 +1,11 @@
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/layers/quantization/fp8_kernel.py` modified +21/-4; `python/sglang/srt/layers/moe/fused_moe_triton/fused_moe.py` modified +6/-0
   - tests: `test/registered/moe/test_fused_moe.py` modified +66/-0; `python/sglang/test/test_custom_ops.py` modified +11/-0
-- 验证与风险: diff 自带测试面 `python/sglang/test/test_custom_ops.py`, `test/registered/moe/test_fused_moe.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 验证与风险: 选中的变更文件包含测试 `test/registered/moe/test_fused_moe.py`, `python/sglang/test/test_custom_ops.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #9349 - Add support for GLM 4.5V FP8
 
 - 链接: https://github.com/sgl-project/sglang/pull/9349
 - 状态/时间: closed / 2026-08-12
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 2 个文件，+153/-4，可读 patch 165 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「Add support for GLM 4.5V FP8」；模型线: GLM VLM/OCR；类别: 性能/后端优化；主要 diff: `python/sglang/srt/layers/moe/fused_moe_triton/configs/triton_3_4_0/E=128,N=352,device_name=NVIDIA_L40S,dtype=fp8_w8a8.json`, `benchmark/kernels/fused_moe_triton/tuning_fused_moe_triton.py`；技术摘要: 覆盖「Add support for GLM 4.5V FP8」；主要实现面是 `python/sglang/srt/layers/moe/fused_moe_triton/configs/triton_3_4_0/E=128,N=352,device_name=NVIDIA_L40S,dtype=fp8_w8a8.json`, `benchmark/kernels/fused_moe_triton/tuning_fused_moe_triton.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/layers/moe/fused_moe_triton/configs/triton_3_4_0/E=128,N=352,device_name=NVIDIA_L40S,dtype=fp8_w8a8.json` added +146/-0 (146 lines); hunks: -0,0 +1,146；`benchmark/kernels/fused_moe_triton/tuning_fused_moe_triton.py` modified +7/-4 (11 lines); hunks: -441,10 +441,13 @@ def main(args: argparse.Namespace):; symbols: main，涉及 `main`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+153/-4，可读 patch 165 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/moe/fused_moe_triton/configs/triton_3_4_0/E=128,N=352,device_name=NVIDIA_L40S,dtype=fp8_w8a8.json` added +146/-0 (146 lines); hunks: -0,0 +1,146；`benchmark/kernels/fused_moe_triton/tuning_fused_moe_triton.py` modified +7/-4 (11 lines); hunks: -441,10 +441,13 @@ def main(args: argparse.Namespace):; symbols: main，涉及 `main`。
 - 代码 diff 细节:
   - `python/sglang/srt/layers/moe/fused_moe_triton/configs/triton_3_4_0/E=128,N=352,device_name=NVIDIA_L40S,dtype=fp8_w8a8.json` added +146/-0 (146 lines); hunks: -0,0 +1,146
   - `benchmark/kernels/fused_moe_triton/tuning_fused_moe_triton.py` modified +7/-4 (11 lines); hunks: -441,10 +441,13 @@ def main(args: argparse.Namespace):; symbols: main
@@ -1368,7 +1371,7 @@ diff -- benchmark/kernels/fused_moe_triton/tuning_fused_moe_triton.py
 +        cfg_source = config
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/layers/moe/fused_moe_triton/configs/triton_3_4_0/E=128,N=352,device_name=NVIDIA_L40S,dtype=fp8_w8a8.json` added +146/-0
   - other: `benchmark/kernels/fused_moe_triton/tuning_fused_moe_triton.py` modified +7/-4
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/moe/fused_moe_triton/configs/triton_3_4_0/E=128,N=352,device_name=NVIDIA_L40S,dtype=fp8_w8a8.json`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
@@ -1378,9 +1381,9 @@ diff -- benchmark/kernels/fused_moe_triton/tuning_fused_moe_triton.py
 - 链接: https://github.com/sgl-project/sglang/pull/14662
 - 状态/时间: closed / 2026-08-14
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 1 个文件，+8/-0，可读 patch 21 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[Glm46v] support ktransformers」；模型线: GLM VLM/OCR；类别: 模型支持/运行时入口；主要 diff: `python/sglang/srt/models/glm4v_moe.py`；技术摘要: 覆盖「[Glm46v] support ktransformers」；主要实现面是 `python/sglang/srt/models/glm4v_moe.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/models/glm4v_moe.py` modified +8/-0 (8 lines); hunks: -16,6 +16,7; -281,5 +282,12 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.T...; symbols: load_weights, get_model_config_for_expert_location，涉及 `load_weights, get_model_config_for_expert_location`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+8/-0，可读 patch 21 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/glm4v_moe.py` modified +8/-0 (8 lines); hunks: -16,6 +16,7; -281,5 +282,12 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.T...; symbols: load_weights, get_model_config_for_expert_location，涉及 `load_weights, get_model_config_for_expert_location`。
 - 代码 diff 细节:
   - `python/sglang/srt/models/glm4v_moe.py` modified +8/-0 (8 lines); hunks: -16,6 +16,7; -281,5 +282,12 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.T...; symbols: load_weights, get_model_config_for_expert_location
 - 关键代码摘录:
@@ -1396,7 +1399,7 @@ diff -- python/sglang/srt/models/glm4v_moe.py
 +            num_layers=config.text_config.num_hidden_layers,
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/glm4v_moe.py` modified +8/-0
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/glm4v_moe.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
@@ -1468,6 +1471,65 @@ diff -- python/sglang/srt/models/glm4v.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/glm_ocr_nextn.py` modified +19/-3; `python/sglang/srt/models/glm4v.py` modified +1/-1
 - 验证与风险: diff 自带测试面 `python/sglang/test/kits/attention_unittest/attention_methods/dense_attention.py`, `python/sglang/test/kits/attention_unittest/attention_methods/dsa_attention.py`, `python/sglang/test/kits/attention_unittest/attention_methods/dsv4_attention.py`, `python/sglang/test/kits/attention_unittest/attention_methods/gdn_attention.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #43871 - [Fix] glm4v: Clamp request video budgets to the deployment limit
+
+- 链接: https://github.com/sgl-project/sglang/pull/43871
+- 状态/时间: merged / 2026-10-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/multimodal/processors/glm4v.py`, `test/registered/unit/multimodal/test_glm4v_mixed_offsets.py`；关联提交 `5a930cfd88b7`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+266/-14，可读 patch 377 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/multimodal/test_glm4v_mixed_offsets.py` modified +179/-1 (180 lines); hunks: -1,9 +1,19; -97,5 +107,173 @@ def test_glm4v_uses_default_offsets_when_token_ids_are_dist...; symbols: test_glm4v_uses_default_offsets_when_token_ids_are_distinct, _Glm5NextLikeVideoProcessor, _Glm4vLikeVideoProcessor, sample_frames，涉及 `test_glm4v_uses_default_offsets_when_token_ids_are_distinct, _Glm5NextLikeVideoProcessor, _Glm4vLikeVideoProcessor`；`python/sglang/srt/multimodal/processors/glm4v.py` modified +74/-5 (79 lines); hunks: -16,7 +16,7; -34,6 +34,7; symbols: _glm_video_metadata, glm_processor_video_config, _glm_effective_presize_budget, _glm_video_budget_ceiling，涉及 `_glm_video_metadata, glm_processor_video_config, _glm_effective_presize_budget`。
+- 代码 diff 细节:
+  - `test/registered/unit/multimodal/test_glm4v_mixed_offsets.py` modified +179/-1 (180 lines); hunks: -1,9 +1,19; -97,5 +107,173 @@ def test_glm4v_uses_default_offsets_when_token_ids_are_dist...; symbols: test_glm4v_uses_default_offsets_when_token_ids_are_distinct, _Glm5NextLikeVideoProcessor, _Glm4vLikeVideoProcessor, sample_frames
+  - `python/sglang/srt/multimodal/processors/glm4v.py` modified +74/-5 (79 lines); hunks: -16,7 +16,7; -34,6 +34,7; symbols: _glm_video_metadata, glm_processor_video_config, _glm_effective_presize_budget, _glm_video_budget_ceiling
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/multimodal/test_glm4v_mixed_offsets.py
+@@ -1,9 +1,19 @@
++import numpy as np
++from pydantic import ValidationError
++from sglang.srt.entrypoints.openai.protocol import ChatCompletionMessageContentVideoURL
++from sglang.srt.multimodal.processors import glm4v as glm4v_module
+-from sglang.srt.multimodal.processors.glm4v import Glm4vImageProcessor
++from sglang.srt.multimodal.processors.glm4v import (
+diff -- python/sglang/srt/multimodal/processors/glm4v.py
+@@ -16,7 +16,7 @@
+-from sglang.srt.utils import GLM_MEDIA_CONFIG_KEYS
++from sglang.srt.utils import GLM_MEDIA_CONFIG_KEYS, print_warning_once
+@@ -34,6 +34,7 @@
++GLM_VIDEO_FRAME_PIXELS_PER_TOKEN = (GLM_VIDEO_PATCH_SIZE * GLM_VIDEO_MERGE_SIZE) ** 2
+@@ -116,6 +117,8 @@ def glm_processor_video_config(processor):
++    if (max_duration := getattr(processor, "max_duration", None) or 0) > 0:
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/multimodal/test_glm4v_mixed_offsets.py` modified +179/-1
+  - runtime: `python/sglang/srt/multimodal/processors/glm4v.py` modified +74/-5
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/multimodal/test_glm4v_mixed_offsets.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #37597 - [Feat] [CPU] glm_ocr: Add model support
+
+- 链接: https://github.com/sgl-project/sglang/pull/37597
+- 状态/时间: merged / 2026-11-05
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/glm_ocr.py`；关联提交 `3e9ce4394443`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 7 个文件，+306/-252，可读 patch 824 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/glm_ocr.py` modified +1/-0 (1 lines); hunks: -205,6 +205,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/glm_ocr.py` modified +1/-0 (1 lines); hunks: -205,6 +205,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/glm_ocr.py
+@@ -205,6 +205,7 @@ def __init__(
++                    num_dummy_heads=vision_config.num_dummy_heads,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/glm_ocr.py` modified +1/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/glm_ocr.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

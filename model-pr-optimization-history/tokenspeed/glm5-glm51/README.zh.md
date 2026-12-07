@@ -4,13 +4,16 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `python/tokenspeed/runtime/configs/glm53_flash_config.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
+| `docs/recipes/glm-5-3-flash.md` | 未匹配到收录的 PR |
+| `docs/recipes/glm-5-3.md` | 未匹配到收录的 PR |
+| `docs/recipes/glm5-glm5-2.md` | 未匹配到收录的 PR |
+| `python/tokenspeed/runtime/configs/glm53_flash_config.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774) |
 | `python/tokenspeed/runtime/layers/attention/kv_cache/hybrid_glm53_flash.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
 | `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/glm53_flash.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
-| `python/tokenspeed/runtime/models/glm5.py` | [#348](https://github.com/lightseekorg/tokenspeed/pull/348), [#509](https://github.com/lightseekorg/tokenspeed/pull/509), [#528](https://github.com/lightseekorg/tokenspeed/pull/528), [#533](https://github.com/lightseekorg/tokenspeed/pull/533), [#554](https://github.com/lightseekorg/tokenspeed/pull/554), [#586](https://github.com/lightseekorg/tokenspeed/pull/586), [#590](https://github.com/lightseekorg/tokenspeed/pull/590), [#599](https://github.com/lightseekorg/tokenspeed/pull/599), [#835](https://github.com/lightseekorg/tokenspeed/pull/835), [#1240](https://github.com/lightseekorg/tokenspeed/pull/1240), [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1840](https://github.com/lightseekorg/tokenspeed/pull/1840) |
-| `python/tokenspeed/runtime/models/glm53_flash.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1429](https://github.com/lightseekorg/tokenspeed/pull/1429) |
-| `python/tokenspeed/runtime/models/glm53_flash_nextn.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
-| `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
+| `python/tokenspeed/runtime/models/glm5.py` | [#348](https://github.com/lightseekorg/tokenspeed/pull/348), [#509](https://github.com/lightseekorg/tokenspeed/pull/509), [#528](https://github.com/lightseekorg/tokenspeed/pull/528), [#533](https://github.com/lightseekorg/tokenspeed/pull/533), [#554](https://github.com/lightseekorg/tokenspeed/pull/554), [#586](https://github.com/lightseekorg/tokenspeed/pull/586), [#590](https://github.com/lightseekorg/tokenspeed/pull/590), [#599](https://github.com/lightseekorg/tokenspeed/pull/599), [#835](https://github.com/lightseekorg/tokenspeed/pull/835), [#1240](https://github.com/lightseekorg/tokenspeed/pull/1240), [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1840](https://github.com/lightseekorg/tokenspeed/pull/1840), ... (18 total) |
+| `python/tokenspeed/runtime/models/glm53_flash.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1429](https://github.com/lightseekorg/tokenspeed/pull/1429), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997), [#3018](https://github.com/lightseekorg/tokenspeed/pull/3018), [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069), [#4094](https://github.com/lightseekorg/tokenspeed/pull/4094) |
+| `python/tokenspeed/runtime/models/glm53_flash_nextn.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774), [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069) |
+| `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#3018](https://github.com/lightseekorg/tokenspeed/pull/3018), [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069), [#4259](https://github.com/lightseekorg/tokenspeed/pull/4259) |
 | `test/agentic_benchmark/glm5.2/tokenspeed/agentic_bench.sh` | [#532](https://github.com/lightseekorg/tokenspeed/pull/532) |
 | `test/agentic_benchmark/glm5.2/tokenspeed/collect_outputs.py` | [#532](https://github.com/lightseekorg/tokenspeed/pull/532) |
 | `test/agentic_benchmark/glm5.2/tokenspeed/configs/attn_tp4_moe_ep4.sh` | [#532](https://github.com/lightseekorg/tokenspeed/pull/532) |
@@ -24,23 +27,33 @@
 | `test/agentic_benchmark/glm5.2/trtllm/configs/attn_tp8_moe_ep8.yaml` | [#532](https://github.com/lightseekorg/tokenspeed/pull/532) |
 | `test/agentic_benchmark/glm5.2/trtllm/configs/attn_tp8_moe_tp8.yaml` | [#532](https://github.com/lightseekorg/tokenspeed/pull/532) |
 | `test/ci/eval/glm-5.2-nvfp4-mtp-evalscope-aime26.yaml` | [#572](https://github.com/lightseekorg/tokenspeed/pull/572), [#1942](https://github.com/lightseekorg/tokenspeed/pull/1942) |
-| `test/ci/eval/glm-5.3-flash-fp8-mtp-evalscope-aime26-amd.yaml` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
 | `test/ci/eval/glm-5.3-flash-fp8-mtp-evalscope-aime26.yaml` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1581](https://github.com/lightseekorg/tokenspeed/pull/1581) |
-| `test/runtime/models/test_glm53_flash_models.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1429](https://github.com/lightseekorg/tokenspeed/pull/1429) |
+| `test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml` | [#4154](https://github.com/lightseekorg/tokenspeed/pull/4154) |
+| `test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml` | [#4154](https://github.com/lightseekorg/tokenspeed/pull/4154) |
+| `test/runtime/models/test_glm53_flash_models.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1429](https://github.com/lightseekorg/tokenspeed/pull/1429), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774), [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069), [#4094](https://github.com/lightseekorg/tokenspeed/pull/4094) |
 | `test/runtime/test_glm53_flash_cache_pool.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
 | `test/runtime/test_glm53_flash_cache_spec.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
-| `test/runtime/test_glm53_flash_config.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
+| `test/runtime/test_glm53_flash_config.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774) |
+| `test/runtime/test_glm53_flash_indexer_wk_loading.py` | [#3018](https://github.com/lightseekorg/tokenspeed/pull/3018) |
+| `test/runtime/test_glm5_decode_prologue.py` | [#4094](https://github.com/lightseekorg/tokenspeed/pull/4094), [#4245](https://github.com/lightseekorg/tokenspeed/pull/4245) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md` | [#4123](https://github.com/lightseekorg/tokenspeed/pull/4123) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json` | [#4123](https://github.com/lightseekorg/tokenspeed/pull/4123) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json` | [#4123](https://github.com/lightseekorg/tokenspeed/pull/4123) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json` | [#4123](https://github.com/lightseekorg/tokenspeed/pull/4123) |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/dsa.json` | [#1721](https://github.com/lightseekorg/tokenspeed/pull/1721) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/gemm.json` | 未匹配到收录的 PR |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/kda.json` | [#1721](https://github.com/lightseekorg/tokenspeed/pull/1721) |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/moe.json` | [#1723](https://github.com/lightseekorg/tokenspeed/pull/1723) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/residual.json` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 20
+- Git 时间线核对至 [43493ad44cd7](https://github.com/lightseekorg/tokenspeed/commit/43493ad44cd7ae7246d04e2bff9548f9c23250df)（2026-12-07）
+- git 追溯 PR 数: 32
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 20
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 32
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -66,6 +79,18 @@
 | 2026-09-23 | [#1723](https://github.com/lightseekorg/tokenspeed/pull/1723) | merged | ci(amd-kernel): Add GLM 5.3 Flash MoE Kernel Benchmarks | `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/moe.json` |
 | 2026-09-28 | [#1840](https://github.com/lightseekorg/tokenspeed/pull/1840) | merged | fix(glm5): pass explicit batch invariance to DSA top-k | `python/tokenspeed/runtime/models/glm5.py` |
 | 2026-10-03 | [#1942](https://github.com/lightseekorg/tokenspeed/pull/1942) | merged | ci: make glm-5.2 nvfp4 aime26 eval manual only | `test/ci/eval/glm-5.2-nvfp4-mtp-evalscope-aime26.yaml` |
+| 2026-10-30 | [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774) | merged | fix(glm53): honor checkpoint MTP index sharing | `test/runtime/models/test_glm53_flash_models.py`, `python/tokenspeed/runtime/models/glm53_flash.py`, `python/tokenspeed/runtime/configs/glm53_flash_config.py` |
+| 2026-11-04 | [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986) | merged | refactor(models): move DSV4.1, GLM-5.3-Flash, MiniMax-M3 and Inkling MLPs onto GatedMLP | `python/tokenspeed/runtime/models/glm53_flash.py` |
+| 2026-11-04 | [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997) | merged | refactor(moe): share one MoE block forward across DSV3, GLM-5.3-Flash and MiniMax-M3 | `python/tokenspeed/runtime/models/glm53_flash.py` |
+| 2026-11-06 | [#3018](https://github.com/lightseekorg/tokenspeed/pull/3018) | merged | fix(glm53-flash): dequantize an FP8 indexer wk into the fused projection | `python/tokenspeed/runtime/models/glm5.py`, `python/tokenspeed/runtime/models/glm53_flash.py`, `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` |
+| 2026-12-01 | [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069) | merged | fix(amd): serve Quark MXFP4 GLM-5.3 checkpoints with block-FP8 layers | `test/runtime/models/test_glm53_flash_models.py`, `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py`, `python/tokenspeed/runtime/models/glm53_flash_nextn.py` |
+| 2026-12-03 | [#4123](https://github.com/lightseekorg/tokenspeed/pull/4123) | merged | ci(amd-kernel): add GLM-5.3 gfx950 benchmarks | `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json` |
+| 2026-12-03 | [#4154](https://github.com/lightseekorg/tokenspeed/pull/4154) | merged | ci: gate the AMD Quark GLM-5.3 checkpoints on gfx950 | `test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml`, `test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml` |
+| 2026-12-04 | [#4094](https://github.com/lightseekorg/tokenspeed/pull/4094) | merged | perf(gfx950): faster GLM-5.3 DSA decode attention and MLA prologue | `python/tokenspeed/runtime/models/glm5.py`, `python/tokenspeed/runtime/models/glm53_flash.py`, `test/runtime/models/test_glm53_flash_models.py` |
+| 2026-12-05 | [#4241](https://github.com/lightseekorg/tokenspeed/pull/4241) | merged | perf(gfx950): producer-quantized FP8 rows for GLM-5.3's block-FP8 projections | `python/tokenspeed/runtime/models/glm5.py` |
+| 2026-12-05 | [#4255](https://github.com/lightseekorg/tokenspeed/pull/4255) | merged | feat(glm5): padded prefill replay graphs for GLM-MoE-DSA | `python/tokenspeed/runtime/models/glm5.py` |
+| 2026-12-05 | [#4245](https://github.com/lightseekorg/tokenspeed/pull/4245) | merged | perf(gfx950): faster GLM-5.3 DSA indexer decode and prefill | `python/tokenspeed/runtime/models/glm5.py`, `test/runtime/test_glm5_decode_prologue.py` |
+| 2026-12-06 | [#4259](https://github.com/lightseekorg/tokenspeed/pull/4259) | merged | perf(glm5): faster MTP draft step; fix the NextN draft embedding under TP | `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -653,6 +678,420 @@ diff -- test/ci/eval/glm-5.2-nvfp4-mtp-evalscope-aime26.yaml
 - 提取文件（未人工审阅）:
   - tests: `test/ci/eval/glm-5.2-nvfp4-mtp-evalscope-aime26.yaml` modified +0/-1
 - 验证与风险: diff 自带测试面 `test/ci/eval/glm-5.2-nvfp4-mtp-evalscope-aime26.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #2774 - fix(glm53): honor checkpoint MTP index sharing
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2774
+- 状态/时间: merged / 2026-10-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/configs/glm53_flash_config.py`, `python/tokenspeed/runtime/models/glm53_flash.py`, `python/tokenspeed/runtime/models/glm53_flash_nextn.py`, `test/runtime/models/test_glm53_flash_models.py`, `test/runtime/test_glm53_flash_config.py`；关联提交 `37e1b1f873c8`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+124/-1，可读 patch 189 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/runtime/models/test_glm53_flash_models.py` modified +108/-0 (108 lines); hunks: -14,8 +14,14; -447,6 +453,108 @@ def test_text_and_nextn_model_hierarchies(monkeypatch) ->...; symbols: test_text_and_nextn_model_hierarchies, test_nextn_reuses_first_draft_selection_only_when_configured, select_topk, sparse_attention，涉及 `test_text_and_nextn_model_hierarchies, test_nextn_reuses_first_draft_selection_only_when_configured, select_topk`；`python/tokenspeed/runtime/models/glm53_flash.py` modified +3/-0 (3 lines); hunks: -1276,6 +1276,9 @@ def __init__(; symbols: __init__，涉及 `__init__`；`python/tokenspeed/runtime/configs/glm53_flash_config.py` modified +2/-0 (2 lines); hunks: -128,6 +128,7 @@ def __init__(; -242,6 +243,7 @@ def __init__(; symbols: __init__，涉及 `__init__`；`python/tokenspeed/runtime/models/glm53_flash_nextn.py` modified +1/-0 (1 lines); hunks: -151,6 +151,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `test/runtime/models/test_glm53_flash_models.py` modified +108/-0 (108 lines); hunks: -14,8 +14,14; -447,6 +453,108 @@ def test_text_and_nextn_model_hierarchies(monkeypatch) ->...; symbols: test_text_and_nextn_model_hierarchies, test_nextn_reuses_first_draft_selection_only_when_configured, select_topk, sparse_attention
+  - `python/tokenspeed/runtime/models/glm53_flash.py` modified +3/-0 (3 lines); hunks: -1276,6 +1276,9 @@ def __init__(; symbols: __init__
+  - `python/tokenspeed/runtime/configs/glm53_flash_config.py` modified +2/-0 (2 lines); hunks: -128,6 +128,7 @@ def __init__(; -242,6 +243,7 @@ def __init__(; symbols: __init__
+  - `python/tokenspeed/runtime/models/glm53_flash_nextn.py` modified +1/-0 (1 lines); hunks: -151,6 +151,7 @@ def __init__(; symbols: __init__
+  - `test/runtime/test_glm53_flash_config.py` modified +10/-1 (11 lines); hunks: -94,13 +94,18 @@ def test_top_level_materializes_text_and_vision(self):; -123,6 +128,10 @@ def test_legacy_checkpoint_metadata_loads_canonical_config(...; symbols: test_top_level_materializes_text_and_vision, test_legacy_checkpoint_metadata_loads_canonical_config, test_vision_swiglu_limit_precedence
+- 关键代码摘录:
+
+```diff
+diff -- test/runtime/models/test_glm53_flash_models.py
+@@ -14,8 +14,14 @@
++from tokenspeed.runtime.execution.context import ForwardContext
++from tokenspeed.runtime.execution.drafter.eagle import Eagle
++from tokenspeed.runtime.execution.forward_batch_info import ForwardMode
++from tokenspeed.runtime.execution.output_layout import ForwardOutputLayout
++from tokenspeed.runtime.layers.attention.backends.base import SparseTopKShare
++from tokenspeed.runtime.layers.dense import unquant
+diff -- python/tokenspeed/runtime/models/glm53_flash.py
+@@ -1276,6 +1276,9 @@ def __init__(
++            if is_nextn and config.index_share_for_mtp_iteration:
++                # Later draft steps reuse the first step's sparse selection.
++                self.self_attn.skip_indexer_topk = True
+diff -- python/tokenspeed/runtime/configs/glm53_flash_config.py
+@@ -128,6 +128,7 @@ def __init__(
++        index_share_for_mtp_iteration: bool = False,
+@@ -242,6 +243,7 @@ def __init__(
++        self.index_share_for_mtp_iteration = index_share_for_mtp_iteration
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/runtime/models/test_glm53_flash_models.py` modified +108/-0; `test/runtime/test_glm53_flash_config.py` modified +10/-1
+  - runtime: `python/tokenspeed/runtime/models/glm53_flash.py` modified +3/-0; `python/tokenspeed/runtime/configs/glm53_flash_config.py` modified +2/-0; `python/tokenspeed/runtime/models/glm53_flash_nextn.py` modified +1/-0
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/models/test_glm53_flash_models.py`, `test/runtime/test_glm53_flash_config.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #2986 - refactor(models): move DSV4.1, GLM-5.3-Flash, MiniMax-M3 and Inkling MLPs onto GatedMLP
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2986
+- 状态/时间: merged / 2026-11-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/glm53_flash.py`；关联提交 `17f57c78a666`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 19 个文件，+197/-270，可读 patch 828 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/glm53_flash.py` modified +18/-62 (80 lines); hunks: -36,7 +36,7; -66,6 +66,7; symbols: Glm53FlashIndexerOutput, Glm53FlashMLP, __init__, forward，涉及 `Glm53FlashIndexerOutput, Glm53FlashMLP, __init__`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/glm53_flash.py` modified +18/-62 (80 lines); hunks: -36,7 +36,7; -66,6 +66,7; symbols: Glm53FlashIndexerOutput, Glm53FlashMLP, __init__, forward
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm53_flash.py
+@@ -36,7 +36,7 @@
+-from tokenspeed_kernel.ops.activation.triton import rmsnorm_gated_sigmoid, silu_and_mul
++from tokenspeed_kernel.ops.activation.triton import rmsnorm_gated_sigmoid
+@@ -66,6 +66,7 @@
++from tokenspeed.runtime.layers.mlp import GatedMLP, gated_activation
+@@ -391,60 +392,6 @@ class Glm53FlashIndexerOutput:
+-class Glm53FlashMLP(nn.Module):
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/glm53_flash.py` modified +18/-62
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/glm53_flash.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #2997 - refactor(moe): share one MoE block forward across DSV3, GLM-5.3-Flash and MiniMax-M3
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2997
+- 状态/时间: merged / 2026-11-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/glm53_flash.py`；关联提交 `0158b47b8e80`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+381/-185，可读 patch 804 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/glm53_flash.py` modified +17/-17 (34 lines); hunks: -72,6 +72,7; -85,7 +86,6; symbols: Glm53FlashIndexerOutput, Glm53FlashMoE, __init__，涉及 `Glm53FlashIndexerOutput, Glm53FlashMoE, __init__`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/glm53_flash.py` modified +17/-17 (34 lines); hunks: -72,6 +72,7; -85,7 +86,6; symbols: Glm53FlashIndexerOutput, Glm53FlashMoE, __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm53_flash.py
+@@ -72,6 +72,7 @@
++from tokenspeed.runtime.layers.moe.block import MoEBlock, MoEBlockFusion
+@@ -85,7 +86,6 @@
+-    DeepseekV3MoE,
+@@ -104,7 +104,6 @@
+-from tokenspeed.runtime.utils.cuda_stream import StreamFork
+@@ -392,7 +391,7 @@ class Glm53FlashIndexerOutput:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/glm53_flash.py` modified +17/-17
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/glm53_flash.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #3018 - fix(glm53-flash): dequantize an FP8 indexer wk into the fused projection
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/3018
+- 状态/时间: merged / 2026-11-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/glm5.py`, `python/tokenspeed/runtime/models/glm53_flash.py`, `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py`, `test/runtime/test_glm53_flash_indexer_wk_loading.py`；关联提交 `4f33edb7e5b5`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+194/-163，可读 patch 429 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/glm5.py` modified +57/-141 (198 lines); hunks: -1799,6 +1799,57 @@ def pad_fused_qkv_a_proj_weight_for_fp8_blockscale(attn)...; -1856,144 +1907,6 @@ def end_weight_update(self) -> None:; symbols: pad_fused_qkv_a_proj_weight_for_fp8_blockscale, load_fused_indexer_projection, GlmMoeDsaForCausalLM, end_weight_update，涉及 `pad_fused_qkv_a_proj_weight_for_fp8_blockscale, load_fused_indexer_projection, GlmMoeDsaForCausalLM`；`python/tokenspeed/runtime/models/glm53_flash.py` modified +19/-19 (38 lines); hunks: -94,6 +94,7; -1535,6 +1536,7 @@ def load_glm53_flash_text_weights(; symbols: load_glm53_flash_text_weights, Glm53FlashForCausalLM，涉及 `load_glm53_flash_text_weights, Glm53FlashForCausalLM`；`python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +7/-3 (10 lines); hunks: -53,6 +53,7; -311,13 +312,16 @@ def load_weights(self, weights: Iterable[tuple[str, torch....; symbols: load_weights，涉及 `load_weights`；`test/runtime/test_glm53_flash_indexer_wk_loading.py` added +111/-0 (111 lines); hunks: -0,0 +1,111; symbols: _param, _fused_loader, _Indexer, __init__，涉及 `_param, _fused_loader, _Indexer`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/glm5.py` modified +57/-141 (198 lines); hunks: -1799,6 +1799,57 @@ def pad_fused_qkv_a_proj_weight_for_fp8_blockscale(attn)...; -1856,144 +1907,6 @@ def end_weight_update(self) -> None:; symbols: pad_fused_qkv_a_proj_weight_for_fp8_blockscale, load_fused_indexer_projection, GlmMoeDsaForCausalLM, end_weight_update
+  - `python/tokenspeed/runtime/models/glm53_flash.py` modified +19/-19 (38 lines); hunks: -94,6 +94,7; -1535,6 +1536,7 @@ def load_glm53_flash_text_weights(; symbols: load_glm53_flash_text_weights, Glm53FlashForCausalLM
+  - `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +7/-3 (10 lines); hunks: -53,6 +53,7; -311,13 +312,16 @@ def load_weights(self, weights: Iterable[tuple[str, torch....; symbols: load_weights
+  - `test/runtime/test_glm53_flash_indexer_wk_loading.py` added +111/-0 (111 lines); hunks: -0,0 +1,111; symbols: _param, _fused_loader, _Indexer, __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm5.py
+@@ -1799,6 +1799,57 @@ def pad_fused_qkv_a_proj_weight_for_fp8_blockscale(attn) -> None:
++def load_fused_indexer_projection(
++    name: str,
++    loaded_weight: torch.Tensor,
++    *,
++    params_dict: dict[str, torch.Tensor],
++    modules_dict: dict[str, nn.Module],
+diff -- python/tokenspeed/runtime/models/glm53_flash.py
+@@ -94,6 +94,7 @@
++    load_fused_indexer_projection,
+@@ -1535,6 +1536,7 @@ def load_glm53_flash_text_weights(
++    pending_fp8_wk: dict[str, dict[str, torch.Tensor]] = {}
+@@ -1579,25 +1581,17 @@ def load_glm53_flash_text_weights(
+-            if name.endswith(".weight"):
+-                if ".indexer.wk." in name:
+diff -- python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py
+@@ -53,6 +53,7 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/glm5.py` modified +57/-141; `python/tokenspeed/runtime/models/glm53_flash.py` modified +19/-19; `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +7/-3
+  - tests: `test/runtime/test_glm53_flash_indexer_wk_loading.py` added +111/-0
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/test_glm53_flash_indexer_wk_loading.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #4069 - fix(amd): serve Quark MXFP4 GLM-5.3 checkpoints with block-FP8 layers
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4069
+- 状态/时间: merged / 2026-12-01
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/glm5.py`, `python/tokenspeed/runtime/models/glm53_flash.py`, `python/tokenspeed/runtime/models/glm53_flash_nextn.py`, `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py`, `test/runtime/models/test_glm53_flash_models.py`；关联提交 `8baef5a601d1`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 18 个文件，+1006/-60，可读 patch 1681 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/runtime/models/test_glm53_flash_models.py` modified +61/-0 (61 lines); hunks: -25,6 +25,7; -360,6 +361,28 @@ def test_glm53_flash_vision_loader_routes_checkpoint_weight...; symbols: test_glm53_flash_vision_loader_routes_checkpoint_weights, test_quark_block_fp8_scales_reach_the_text_loader_renamed, test_kda_checkpoint_input_weights_load_into_one_projection, test_nextn_checkpoint_prefix_preserves_bf16_kv_b_projection，涉及 `test_glm53_flash_vision_loader_routes_checkpoint_weights, test_quark_block_fp8_scales_reach_the_text_loader_renamed, test_kda_checkpoint_input_weights_load_into_one_projection`；`python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +11/-0 (11 lines); hunks: -39,6 +39,9; -56,6 +59,9; symbols: GlmMoeDsaModelNextN, forward, _nextn_param, load_weights，涉及 `GlmMoeDsaModelNextN, forward, _nextn_param`；`python/tokenspeed/runtime/models/glm53_flash_nextn.py` modified +9/-0 (9 lines); hunks: -40,6 +40,9; -255,6 +258,12 @@ def checkpoint_weight_name_filter(self, name: str) -> bool:; symbols: checkpoint_weight_name_filter, load_weights, nextn_weights，涉及 `checkpoint_weight_name_filter, load_weights, nextn_weights`；`python/tokenspeed/runtime/models/glm5.py` modified +8/-0 (8 lines); hunks: -84,6 +84,9; -2423,6 +2426,11 @@ def end_weight_update(self) -> None:; symbols: end_weight_update, load_weights，涉及 `end_weight_update, load_weights`。
+- 代码 diff 细节:
+  - `test/runtime/models/test_glm53_flash_models.py` modified +61/-0 (61 lines); hunks: -25,6 +25,7; -360,6 +361,28 @@ def test_glm53_flash_vision_loader_routes_checkpoint_weight...; symbols: test_glm53_flash_vision_loader_routes_checkpoint_weights, test_quark_block_fp8_scales_reach_the_text_loader_renamed, test_kda_checkpoint_input_weights_load_into_one_projection, test_nextn_checkpoint_prefix_preserves_bf16_kv_b_projection
+  - `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +11/-0 (11 lines); hunks: -39,6 +39,9; -56,6 +59,9; symbols: GlmMoeDsaModelNextN, forward, _nextn_param, load_weights
+  - `python/tokenspeed/runtime/models/glm53_flash_nextn.py` modified +9/-0 (9 lines); hunks: -40,6 +40,9; -255,6 +258,12 @@ def checkpoint_weight_name_filter(self, name: str) -> bool:; symbols: checkpoint_weight_name_filter, load_weights, nextn_weights
+  - `python/tokenspeed/runtime/models/glm5.py` modified +8/-0 (8 lines); hunks: -84,6 +84,9; -2423,6 +2426,11 @@ def end_weight_update(self) -> None:; symbols: end_weight_update, load_weights
+  - `python/tokenspeed/runtime/models/glm53_flash.py` modified +8/-0 (8 lines); hunks: -76,6 +76,9; -1841,6 +1844,11 @@ def post_load_weights(self) -> None:; symbols: post_load_weights, load_weights
+- 关键代码摘录:
+
+```diff
+diff -- test/runtime/models/test_glm53_flash_models.py
+@@ -25,6 +25,7 @@
++from tokenspeed.runtime.layers.quantization.mxfp4 import Mxfp4Config
+@@ -360,6 +361,28 @@ def test_glm53_flash_vision_loader_routes_checkpoint_weights(monkeypatch) -> Non
++def test_quark_block_fp8_scales_reach_the_text_loader_renamed(monkeypatch) -> None:
++    """Quark stores block-FP8 scales as ``weight_scale``; the text loader
++    reads ``weight_scale_inv``."""
++    o_proj = "model.language_model.layers.3.self_attn.o_proj"
+diff -- python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py
+@@ -39,6 +39,9 @@
++from tokenspeed.runtime.layers.quantization.mxfp4 import (
++    preprocess_mxfp4_checkpoint_weights,
++)
+@@ -56,6 +59,9 @@
++    # Quark MXFP4 checkpoints list the draft layer's block-FP8 attention
++    # modules by checkpoint name (``model.layers.78.self_attn.*``).
+diff -- python/tokenspeed/runtime/models/glm53_flash_nextn.py
+@@ -40,6 +40,9 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/runtime/models/test_glm53_flash_models.py` modified +61/-0
+  - runtime: `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +11/-0; `python/tokenspeed/runtime/models/glm53_flash_nextn.py` modified +9/-0; `python/tokenspeed/runtime/models/glm5.py` modified +8/-0; `python/tokenspeed/runtime/models/glm53_flash.py` modified +8/-0
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/models/test_glm53_flash_models.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #4123 - ci(amd-kernel): add GLM-5.3 gfx950 benchmarks
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4123
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json`；关联提交 `b2a18c76279b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 12 个文件，+961/-42，可读 patch 1244 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json` added +148/-0 (148 lines); hunks: -0,0 +1,148；`tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json` added +145/-0 (145 lines); hunks: -0,0 +1,145；`tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json` added +81/-0 (81 lines); hunks: -0,0 +1,81；`tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md` added +55/-0 (55 lines); hunks: -0,0 +1,55。
+- 代码 diff 细节:
+  - `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json` added +148/-0 (148 lines); hunks: -0,0 +1,148
+  - `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json` added +145/-0 (145 lines); hunks: -0,0 +1,145
+  - `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json` added +81/-0 (81 lines); hunks: -0,0 +1,81
+  - `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md` added +55/-0 (55 lines); hunks: -0,0 +1,55
+- 关键代码摘录:
+
+```diff
+diff -- tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json
+@@ -0,0 +1,148 @@
++{
++  "schema_version": 1,
++  "common_parameters": {
++    "model_profile": "glm53_tp4",
++    "dtype": "bfloat16",
++    "kv_cache_dtype": "float8_e4m3fn",
+diff -- tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json
+@@ -0,0 +1,145 @@
++{
++  "schema_version": 1,
++  "common_parameters": {
++    "num_experts": 256,
++    "num_local_experts": 256,
++    "topk": 8,
+diff -- tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json
+@@ -0,0 +1,81 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json` added +148/-0; `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json` added +145/-0; `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json` added +81/-0; `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md` added +55/-0
+- 验证与风险: runtime 路径改动集中在 `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #4154 - ci: gate the AMD Quark GLM-5.3 checkpoints on gfx950
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4154
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml`, `test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml`；关联提交 `6da51ecedbb5`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+72/-10，可读 patch 126 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml` added +60/-0 (60 lines); hunks: -0,0 +1,60；`test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml` renamed +9/-8 (17 lines); hunks: -1,5 +1,5; -20,14 +20,15 @@ install:。
+- 代码 diff 细节:
+  - `test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml` added +60/-0 (60 lines); hunks: -0,0 +1,60
+  - `test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml` renamed +9/-8 (17 lines); hunks: -1,5 +1,5; -20,14 +20,15 @@ install:
+- 关键代码摘录:
+
+```diff
+diff -- test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml
+@@ -0,0 +1,60 @@
++api_version: ci.tokenspeed.io/v1
++name: eval-glm-5.3-mxfp4-mtp-gsm8k-amd
++type: eval
++workflow_stage: model-test
++# Not on pull requests: a run holds a 4-GPU MI35x runner for about 12 minutes.
++triggers:
+diff -- test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml
+@@ -1,5 +1,5 @@
+-name: eval-glm-5.3-flash-fp8-mtp-aime26-amd
++name: eval-glm-5.3-flash-mxfp4-mtp-aime26-amd
+@@ -20,14 +20,15 @@ install:
+-    --model zai-org/GLM-5.3-Flash
+-    --served-model-name glm-5.3-flash-fp8-mtp
++    --model amd/GLM-5.3-Flash-Quark-MXFP4
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml` added +60/-0; `test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml` renamed +9/-8
+- 验证与风险: 选中的变更文件包含测试 `test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml`, `test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #4094 - perf(gfx950): faster GLM-5.3 DSA decode attention and MLA prologue
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4094
+- 状态/时间: merged / 2026-12-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/glm5.py`, `python/tokenspeed/runtime/models/glm53_flash.py`, `test/runtime/models/test_glm53_flash_models.py`, `test/runtime/test_glm5_decode_prologue.py`；关联提交 `eb83435e622c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 23 个文件，+2567/-170，可读 patch 3416 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/glm5.py` modified +121/-9 (130 lines); hunks: -37,12 +37,17; -193,6 +198,9 @@ class GlmDsaPrefillTopK:; symbols: GlmDsaPrefillTopK, _compute_prefill_topk_indices_portable, _index_launch_prologue, _absorbing_decode_prologue，涉及 `GlmDsaPrefillTopK, _compute_prefill_topk_indices_portable, _index_launch_prologue`；`python/tokenspeed/runtime/models/glm53_flash.py` modified +5/-0 (5 lines); hunks: -37,6 +37,7; -1191,6 +1192,10 @@ def _compute_prefill_topk_indices(; symbols: _compute_prefill_topk_indices，涉及 `_compute_prefill_topk_indices`；`test/runtime/models/test_glm53_flash_models.py` modified +3/-0 (3 lines); hunks: -678,6 +678,9 @@ def test_nextn_keeps_flat_kv_prefill_slots_when_compacting_t...; symbols: test_nextn_keeps_flat_kv_prefill_slots_when_compacting_topk，涉及 `test_nextn_keeps_flat_kv_prefill_slots_when_compacting_topk`；`test/runtime/test_glm5_decode_prologue.py` added +165/-0 (165 lines); hunks: -0,0 +1,165; symbols: _attention, _ctx, _rows, test_one_launch_decode_prologue_matches_absorption_then_prologue，涉及 `_attention, _ctx, _rows`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/glm5.py` modified +121/-9 (130 lines); hunks: -37,12 +37,17; -193,6 +198,9 @@ class GlmDsaPrefillTopK:; symbols: GlmDsaPrefillTopK, _compute_prefill_topk_indices_portable, _index_launch_prologue, _absorbing_decode_prologue
+  - `python/tokenspeed/runtime/models/glm53_flash.py` modified +5/-0 (5 lines); hunks: -37,6 +37,7; -1191,6 +1192,10 @@ def _compute_prefill_topk_indices(; symbols: _compute_prefill_topk_indices
+  - `test/runtime/models/test_glm53_flash_models.py` modified +3/-0 (3 lines); hunks: -678,6 +678,9 @@ def test_nextn_keeps_flat_kv_prefill_slots_when_compacting_t...; symbols: test_nextn_keeps_flat_kv_prefill_slots_when_compacting_topk
+  - `test/runtime/test_glm5_decode_prologue.py` added +165/-0 (165 lines); hunks: -0,0 +1,165; symbols: _attention, _ctx, _rows, test_one_launch_decode_prologue_matches_absorption_then_prologue
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm5.py
+@@ -37,12 +37,17 @@
+-from tokenspeed_kernel.ops.attention.dsv41.triton import mla_query_absorb_folds
++from tokenspeed_kernel.ops.attention.dsv41.triton import (
++    mla_absorb_prologue_folds,
++    mla_absorb_rope_set_kv_buffer,
++    mla_query_absorb_folds,
++)
+diff -- python/tokenspeed/runtime/models/glm53_flash.py
+@@ -37,6 +37,7 @@
++from tokenspeed_kernel.ops.attention.dsa.triton import workspace_topk_to_global_slots
+@@ -1191,6 +1192,10 @@ def _compute_prefill_topk_indices(
++            topk_slots=workspace_topk_to_global_slots(
++                workspace_indices=selected.workspace_indices,
++                kv_workspace_slots=selected.kv_workspace_slots,
++            ),
+diff -- test/runtime/models/test_glm53_flash_models.py
+@@ -678,6 +678,9 @@ def test_nextn_keeps_flat_kv_prefill_slots_when_compacting_topk() -> None:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/glm5.py` modified +121/-9; `python/tokenspeed/runtime/models/glm53_flash.py` modified +5/-0
+  - tests: `test/runtime/models/test_glm53_flash_models.py` modified +3/-0; `test/runtime/test_glm5_decode_prologue.py` added +165/-0
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/models/test_glm53_flash_models.py`, `test/runtime/test_glm5_decode_prologue.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #4241 - perf(gfx950): producer-quantized FP8 rows for GLM-5.3's block-FP8 projections
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4241
+- 状态/时间: merged / 2026-12-05
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/glm5.py`；关联提交 `408d4a9eb282`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 17 个文件，+986/-26，可读 patch 1452 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/glm5.py` modified +126/-12 (138 lines); hunks: -49,6 +49,7; -83,6 +84,11; symbols: forward, forward_dsa_core，涉及 `forward, forward_dsa_core`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/glm5.py` modified +126/-12 (138 lines); hunks: -49,6 +49,7; -83,6 +84,11; symbols: forward, forward_dsa_core
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm5.py
+@@ -49,6 +49,7 @@
++from tokenspeed_kernel.ops.communication.iris import fp8_group_quantize_into
+@@ -83,6 +84,11 @@
++from tokenspeed.runtime.layers.dense.fp8 import (
++    GroupFp8Rows,
++    apply_on_rows,
++    takes_group_fp8_rows,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/glm5.py` modified +126/-12
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/glm5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #4255 - feat(glm5): padded prefill replay graphs for GLM-MoE-DSA
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4255
+- 状态/时间: merged / 2026-12-05
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/glm5.py`；关联提交 `2c665a674e9f`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+264/-17，可读 patch 385 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/glm5.py` modified +50/-10 (60 lines); hunks: -2359,7 +2359,6 @@ def input_takes_group_fp8_rows(self, rows: int) -> bool:; -2369,18 +2368,21 @@ def forward(; symbols: input_takes_group_fp8_rows, forward，涉及 `input_takes_group_fp8_rows, forward`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/glm5.py` modified +50/-10 (60 lines); hunks: -2359,7 +2359,6 @@ def input_takes_group_fp8_rows(self, rows: int) -> bool:; -2369,18 +2368,21 @@ def forward(; symbols: input_takes_group_fp8_rows, forward
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm5.py
+@@ -2359,7 +2359,6 @@ def input_takes_group_fp8_rows(self, rows: int) -> bool:
+-    @break_point
+@@ -2369,18 +2368,21 @@ def forward(
+-        """GLM-5 DSA attention, one COARSE breakable-graph break point.
++        """GLM-5 DSA attention with a NARROW prefill-graph break.
+-        Like DeepSeek V4.1 it does cache-group writes, a data-dependent indexer
+-        -> top-k stage and the FlashMLA sparse kernel (plus pre-attn
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/glm5.py` modified +50/-10
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/glm5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #4245 - perf(gfx950): faster GLM-5.3 DSA indexer decode and prefill
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4245
+- 状态/时间: merged / 2026-12-05
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/glm5.py`, `test/runtime/test_glm5_decode_prologue.py`；关联提交 `1047630abb6f`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 23 个文件，+3576/-236，可读 patch 4707 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/glm5.py` modified +184/-22 (206 lines); hunks: -29,6 +29,7; -48,12 +49,15; symbols: _prefill_query_requests, scorers_take_quantized_index_queries, GlmDsaIndexerOutput, query_rows，涉及 `_prefill_query_requests, scorers_take_quantized_index_queries, GlmDsaIndexerOutput`；`test/runtime/test_glm5_decode_prologue.py` modified +5/-3 (8 lines); hunks: -57,16 +57,18 @@ def _attention(*, absorption_kernel_plan) -> glm5.GlmMoeDsaA...; symbols: _attention，涉及 `_attention`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/glm5.py` modified +184/-22 (206 lines); hunks: -29,6 +29,7; -48,12 +49,15; symbols: _prefill_query_requests, scorers_take_quantized_index_queries, GlmDsaIndexerOutput, query_rows
+  - `test/runtime/test_glm5_decode_prologue.py` modified +5/-3 (8 lines); hunks: -57,16 +57,18 @@ def _attention(*, absorption_kernel_plan) -> glm5.GlmMoeDsaA...; symbols: _attention
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm5.py
+@@ -29,6 +29,7 @@
++    MXFP4_INDEX_QUERY_FORMAT,
+@@ -48,12 +49,15 @@
++    Rotary,
++from tokenspeed_kernel.selection import NoKernelFoundError, select_kernel
++from tokenspeed_kernel.signature import dense_tensor_format, format_signature
+@@ -175,19 +179,57 @@ def _prefill_query_requests(
+diff -- test/runtime/test_glm5_decode_prologue.py
+@@ -57,16 +57,18 @@ def _attention(*, absorption_kernel_plan) -> glm5.GlmMoeDsaAttention:
++    # GLM keeps its RoPE (no skip_rope): the layer and its core share one.
++    attention.rotary_emb = get_rope(
++        _ROPE, rotary_dim=_ROPE, max_position=4096, base=10000, is_neox_style=False
++    ).cuda()
+-        rotary_emb=get_rope(
+-            _ROPE, rotary_dim=_ROPE, max_position=4096, base=10000, is_neox_style=False
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/glm5.py` modified +184/-22
+  - tests: `test/runtime/test_glm5_decode_prologue.py` modified +5/-3
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/test_glm5_decode_prologue.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #4259 - perf(glm5): faster MTP draft step; fix the NextN draft embedding under TP
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4259
+- 状态/时间: merged / 2026-12-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py`；关联提交 `07980bc6935a`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 20 个文件，+688/-41，可读 patch 956 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +10/-12 (22 lines); hunks: -70,22 +70,20 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +10/-12 (22 lines); hunks: -70,22 +70,20 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py
+@@ -70,22 +70,20 @@ def forward(
+-        hidden_states = self.embed_tokens(input_ids)
+-        hidden_states = torch.where(positions.unsqueeze(-1) == 0, 0, hidden_states)
+-            captured_hidden_states = hidden_states
+-        hidden_states = self.eh_proj(
+-            torch.cat(
+-                (
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +10/-12
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

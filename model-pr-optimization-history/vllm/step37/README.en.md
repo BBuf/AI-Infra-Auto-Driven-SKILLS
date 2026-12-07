@@ -4,15 +4,17 @@
 
 | File | Git-traced PRs |
 | --- | --- |
+| `recipes/models/stepfun-ai/Step-3.7-Flash.yaml` | no retained PR matched this path |
 | `vllm/model_executor/models/step3p7.py` | [#43859](https://github.com/vllm-project/vllm/pull/43859) |
 
 ## PR Coverage Summary
 
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
 - Git-traced PRs: 1
 - Extra PRs preserved from existing docs: 0
 - Total PRs in this document: 1
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 

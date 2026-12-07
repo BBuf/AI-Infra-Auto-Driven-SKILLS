@@ -1,25 +1,30 @@
 # TokenSpeed Model PR Optimization History
 
-Refresh: `2026-10-05`. Source head: `lightseekorg/tokenspeed@6fa10840d5c3c23065f60428ad264fba60fa04ae`.
+Refresh: `2026-12-07`. Source head: `lightseekorg/tokenspeed@43493ad44cd7ae7246d04e2bff9548f9c23250df`.
 
 Current model families:
 
-- `deepseek-v3-r1`
-- `deepseek-v4`
-- `deepseek-v41`
-- `glm5-glm51`
-- `gpt-oss`
-- `inkling`
-- `kimi`
-- `longcat-flash`
-- `minimax`
-- `nemotron-super`
-- `qwen-vlm-omni-asr`
-- `qwen3-core`
-- `qwen35`
-- `qwen4-exp`
+- [Reflection Beam](beam/README.en.md) · [中文](beam/README.zh.md)
+- [DeepSeek V3/R1](deepseek-v3-r1/README.en.md) · [中文](deepseek-v3-r1/README.zh.md)
+- [DeepSeek V3.2](deepseek-v32/README.en.md) · [中文](deepseek-v32/README.zh.md)
+- [DeepSeek V4](deepseek-v4/README.en.md) · [中文](deepseek-v4/README.zh.md)
+- [DeepSeek V4.1](deepseek-v41/README.en.md) · [中文](deepseek-v41/README.zh.md)
+- [dots3 (dots.note)](dots3/README.en.md) · [中文](dots3/README.zh.md)
+- [GLM-5 Series (5/5.1/5.2/5.3-Flash)](glm5-glm51/README.en.md) · [中文](glm5-glm51/README.zh.md)
+- [GPT-OSS](gpt-oss/README.en.md) · [中文](gpt-oss/README.zh.md)
+- [Inkling](inkling/README.en.md) · [中文](inkling/README.zh.md)
+- [Kimi K2/K2.5/K3/Linear/VL](kimi/README.en.md) · [中文](kimi/README.zh.md)
+- [Llama](llama/README.en.md) · [中文](llama/README.zh.md)
+- [LongCat-Flash](longcat-flash/README.en.md) · [中文](longcat-flash/README.zh.md)
+- [MiniMax M2/M3 Series](minimax/README.en.md) · [中文](minimax/README.zh.md)
+- [Muse Spark](muse-spark/README.en.md) · [中文](muse-spark/README.zh.md)
+- [Nemotron Super](nemotron-super/README.en.md) · [中文](nemotron-super/README.zh.md)
+- [Qwen VLM/Omni/ASR](qwen-vlm-omni-asr/README.en.md) · [中文](qwen-vlm-omni-asr/README.zh.md)
+- [Qwen3 Core](qwen3-core/README.en.md) · [中文](qwen3-core/README.zh.md)
+- [Qwen3.5](qwen35/README.en.md) · [中文](qwen35/README.zh.md)
+- [Qwen4-Exp (Qwen3.8-Flash-Next)](qwen4-exp/README.en.md) · [中文](qwen4-exp/README.zh.md)
 
-Open and recently landed work is tracked by `tools/check_open_pr_watch.py`; regenerate that report before a long model-history refresh so open PRs are not confused with missing support.
+The [open PR watch](../open-pr-watch.md) lists proposals awaiting merge. Use the timeline in each dossier to find landed changes.
 
 ## Curated Watch / Landed Items (2026-08-23 audit)
 

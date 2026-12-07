@@ -4,15 +4,16 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| - | 当前主线没有匹配到实现文件 |
+| `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#62245](https://github.com/vllm-project/vllm/pull/62245), [#68680](https://github.com/vllm-project/vllm/pull/68680), [#69605](https://github.com/vllm-project/vllm/pull/69605) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 0
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 4
 - 原文档显式引用补充 PR 数: 10
-- 当前文档总 PR 数: 10
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 14
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -28,6 +29,10 @@
 | 2026-05-15 | [#42607](https://github.com/vllm-project/vllm/pull/42607) | merged | Update Intel Xeon model list and vLLM Benchmark Suite BKMs | `docs/models/hardware_supported_models/cpu.md`, `.buildkite/performance-benchmarks/tests/serving-tests-cpu-text.json` |
 | 2026-06-03 | [#44128](https://github.com/vllm-project/vllm/pull/44128) | merged | [Misc] Remove dead VLLM_RPC_TIMEOUT env var and fix profiling doc that references it | `vllm/envs.py`, `docs/contributing/profiling.md`, `.buildkite/performance-benchmarks/tests/latency-tests-arm64-cpu.json` |
 | 2026-06-16 | [#42726](https://github.com/vllm-project/vllm/pull/42726) | merged | [ZenCPU] Add zencpu Platform Runtime Logging and Docs | `tests/model_executor/test_cpu_unquantized_gemm_dispatch.py`, `vllm/model_executor/layers/utils.py`, `docs/models/hardware_supported_models/cpu.md` |
+| 2026-10-17 | [#61302](https://github.com/vllm-project/vllm/pull/61302) | merged | [Doc] Host model recipes in recipes/ | `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` |
+| 2026-10-18 | [#62245](https://github.com/vllm-project/vllm/pull/62245) | merged | [Doc][Recipe] Fix for redhat fp8 xeon support issue | `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` |
+| 2026-11-25 | [#69605](https://github.com/vllm-project/vllm/pull/69605) | merged | [XPU] Enable XPU graph mode for 6 recipes | `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` |
+| 2026-12-03 | [#68680](https://github.com/vllm-project/vllm/pull/68680) | merged | [ROCm][Recipe] Llama-3.3-70B-Instruct: add AMD FP8 variant (MI300X/MI325X/MI350X/MI355X, TP1) | `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` |
 
 ## 逐 PR diff 审计卡
 
@@ -429,6 +434,93 @@ diff -- docs/models/hardware_supported_models/cpu.md
   - runtime: `vllm/model_executor/layers/utils.py` modified +11/-0; `vllm/platforms/__init__.py` modified +1/-1
   - docs: `docs/models/hardware_supported_models/cpu.md` modified +3/-0; `docs/getting_started/installation/cpu.x86.inc.md` modified +45/-2; `docs/getting_started/installation/cpu.md` modified +25/-0
 - 验证与风险: diff 自带测试面 `tests/model_executor/test_cpu_unquantized_gemm_dispatch.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #61302 - [Doc] Host model recipes in recipes/
+
+- 链接: https://github.com/vllm-project/vllm/pull/61302
+- 状态/时间: merged / 2026-10-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml`；关联提交 `b51564864122`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 193 个文件，+44859/-6，可读 patch 45089 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` added +307/-0 (307 lines); hunks: -0,0 +1,307。
+- 代码 diff 细节:
+  - `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` added +307/-0 (307 lines); hunks: -0,0 +1,307
+- 关键代码摘录:
+
+```diff
+diff -- recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml
+@@ -0,0 +1,307 @@
++meta:
++  title: "Llama-3.3-70B"
++  slug: "llama3.3-70b"
++  provider: "Meta"
++  description: "Llama 3.3 70B dense model with NVIDIA FP8/FP4 quantized variants for Hopper and Blackwell GPUs"
++  date_added: 2025-08-06
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` added +307/-0
+- 验证与风险: 该 PR 主要落在文档/示例 `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #62245 - [Doc][Recipe] Fix for redhat fp8 xeon support issue
+
+- 链接: https://github.com/vllm-project/vllm/pull/62245
+- 状态/时间: merged / 2026-10-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml`；关联提交 `1b2a666391f2`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 5 个文件，+11/-0，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +3/-0 (3 lines)。
+- 代码 diff 细节:
+  - `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +3/-0 (3 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +3/-0
+- 验证与风险: 该 PR 主要落在文档/示例 `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #69605 - [XPU] Enable XPU graph mode for 6 recipes
+
+- 链接: https://github.com/vllm-project/vllm/pull/69605
+- 状态/时间: merged / 2026-11-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml`；关联提交 `d51a5147112a`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 6 个文件，+26/-31，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +1/-3 (4 lines)。
+- 代码 diff 细节:
+  - `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +1/-3 (4 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +1/-3
+- 验证与风险: 该 PR 主要落在文档/示例 `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #68680 - [ROCm][Recipe] Llama-3.3-70B-Instruct: add AMD FP8 variant (MI300X/MI325X/MI350X/MI355X, TP1)
+
+- 链接: https://github.com/vllm-project/vllm/pull/68680
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml`；关联提交 `fee6e17c7a8e`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+62/-2，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +62/-2 (64 lines)。
+- 代码 diff 细节:
+  - `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +62/-2 (64 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +62/-2
+- 验证与风险: 该 PR 主要落在文档/示例 `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
 ## 补漏结论
 

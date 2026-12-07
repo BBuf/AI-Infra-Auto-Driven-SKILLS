@@ -4,25 +4,32 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `tests/parser/engine/test_glm47_moe.py` | no direct PR-number commit |
-| `tests/reasoning/test_glm4_moe_reasoning_parser.py` | no direct PR-number commit |
+| `recipes/models/zai-org/GLM-4.6.yaml` | no retained PR matched this path |
+| `recipes/models/zai-org/GLM-4.6V.yaml` | no retained PR matched this path |
+| `recipes/models/zai-org/GLM-4.7.yaml` | no retained PR matched this path |
+| `rust/src/chat/tests/grammar_replay/GLM-4.7-Flash.json` | no retained PR matched this path |
+| `rust/src/chat/tests/grammar_replay/GLM-4.7-Flash.txt` | no retained PR matched this path |
+| `rust/src/parser/src/tool/glm_xml/glm47_moe.rs` | no retained PR matched this path |
+| `tests/parser/engine/test_glm47_moe.py` | [#64535](https://github.com/vllm-project/vllm/pull/64535), [#69637](https://github.com/vllm-project/vllm/pull/69637) |
+| `tests/reasoning/test_glm4_moe_reasoning_parser.py` | no retained PR matched this path |
 | `tests/tool_parsers/test_glm47_moe_tool_parser.py` | [#37386](https://github.com/vllm-project/vllm/pull/37386) |
 | `tests/tool_parsers/test_glm4_moe_tool_parser.py` | [#37386](https://github.com/vllm-project/vllm/pull/37386) |
 | `vllm/model_executor/models/glm4_moe.py` | [#30876](https://github.com/vllm-project/vllm/pull/30876) |
 | `vllm/model_executor/models/glm4_moe_lite.py` | [#31386](https://github.com/vllm-project/vllm/pull/31386) |
 | `vllm/model_executor/models/glm4_moe_lite_mtp.py` | [#31386](https://github.com/vllm-project/vllm/pull/31386) |
 | `vllm/model_executor/models/glm4_moe_mtp.py` | [#27597](https://github.com/vllm-project/vllm/pull/27597), [#31386](https://github.com/vllm-project/vllm/pull/31386) |
-| `vllm/parser/glm47_moe.py` | no direct PR-number commit |
-| `vllm/reasoning/glm47_moe_reasoning_parser.py` | no direct PR-number commit |
+| `vllm/parser/glm47_moe.py` | [#64535](https://github.com/vllm-project/vllm/pull/64535), [#69637](https://github.com/vllm-project/vllm/pull/69637) |
+| `vllm/reasoning/glm47_moe_reasoning_parser.py` | no retained PR matched this path |
 | `vllm/tool_parsers/glm47_moe_tool_parser.py` | [#30876](https://github.com/vllm-project/vllm/pull/30876), [#37386](https://github.com/vllm-project/vllm/pull/37386), [#56403](https://github.com/vllm-project/vllm/pull/56403) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 5
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 7
 - Extra PRs preserved from existing docs: 20
-- Total PRs in this document: 25
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 27
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -53,6 +60,8 @@
 | 2026-06-18 | [#45915](https://github.com/vllm-project/vllm/pull/45915) | merged | [Frontend] Add Streaming Parser Engine and new GLM4.7/GLM5.1/GLM5.2 Parser | `tests/tool_parsers/test_glm4_moe_tool_parser.py`, `vllm/tool_parsers/glm4_moe_tool_parser.py`, `tests/reasoning/test_glm4_moe_reasoning_parser.py` |
 | 2026-06-25 | [#46651](https://github.com/vllm-project/vllm/pull/46651) | merged | [Perf] Remove redundant clone for GLM, Deepseek etc | `vllm/model_executor/models/AXK1.py`, `vllm/model_executor/models/deepseek_v2.py`, `vllm/model_executor/models/glm4_moe_lite.py` |
 | 2026-10-02 | [#56403](https://github.com/vllm-project/vllm/pull/56403) | merged | [Frontend] Constrain non-strict GLM-4.7 tool calls with a shallow structural tag | `vllm/tool_parsers/glm47_moe_tool_parser.py` |
+| 2026-10-29 | [#64535](https://github.com/vllm-project/vllm/pull/64535) | merged | [Bugfix][Parser] Parse closed GLM-4.7 tool arguments once while streaming | `tests/parser/engine/test_glm47_moe.py`, `vllm/parser/glm47_moe.py` |
+| 2026-11-24 | [#69637](https://github.com/vllm-project/vllm/pull/69637) | merged | [Perf][Parser] Find GLM-4.7 tool-call arguments in linear time | `vllm/parser/glm47_moe.py`, `tests/parser/engine/test_glm47_moe.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1008,6 +1017,80 @@ diff -- vllm/tool_parsers/glm47_moe_tool_parser.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/tool_parsers/glm47_moe_tool_parser.py` modified +3/-0
 - Risk and verification: The diff ships test coverage in `tests/tool_parsers/test_structural_tag_registry.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #64535 - [Bugfix][Parser] Parse closed GLM-4.7 tool arguments once while streaming
+
+- Link: https://github.com/vllm-project/vllm/pull/64535
+- Status/date: merged / 2026-10-29
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/parser/engine/test_glm47_moe.py`, `vllm/parser/glm47_moe.py`; associated commits `255431b5ed87`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +112/-8, 181 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/parser/engine/test_glm47_moe.py` modified +61/-0 (61 lines); hunks: -18,6 +18,7; -140,6 +141,15 @@ def test_thinking_disabled(self, no_thinking_parser):; symbols: test_thinking_disabled, _pieces, counting_converter, test_repeated_closed_args_stream_non_streaming_arguments, touching `test_thinking_disabled, _pieces, counting_converter`; `vllm/parser/glm47_moe.py` modified +51/-8 (59 lines); hunks: -64,18 +64,47; -86,14 +115,20 @@ def _glm47_parse_args(; symbols: _ClosedArgs, __init__, _glm47_parse_args, _glm47_arg_converter, touching `_ClosedArgs, __init__, _glm47_parse_args`.
+- Code diff details:
+  - `tests/parser/engine/test_glm47_moe.py` modified +61/-0 (61 lines); hunks: -18,6 +18,7; -140,6 +141,15 @@ def test_thinking_disabled(self, no_thinking_parser):; symbols: test_thinking_disabled, _pieces, counting_converter, test_repeated_closed_args_stream_non_streaming_arguments
+  - `vllm/parser/glm47_moe.py` modified +51/-8 (59 lines); hunks: -64,18 +64,47; -86,14 +115,20 @@ def _glm47_parse_args(; symbols: _ClosedArgs, __init__, _glm47_parse_args, _glm47_arg_converter
+- Key code excerpts:
+
+```diff
+diff -- tests/parser/engine/test_glm47_moe.py
+@@ -18,6 +18,7 @@
++from vllm.parser import glm47_moe
+@@ -140,6 +141,15 @@ def test_thinking_disabled(self, no_thinking_parser):
++# A model stuck in a loop repeats closed argument pairs inside one call.
++LOOP_HEAD = (
++    f"{THINK_END}{TOOL_CALL_START}Write\n"
++    "<arg_key>file_path</arg_key><arg_value>/repo/app.py</arg_value>\n"
+diff -- vllm/parser/glm47_moe.py
+@@ -64,18 +64,47 @@
++class _ClosedArgs:
++    """Closed key/value pairs of a raw argument text, reused by longer texts.
++    Raw arguments only grow while a call streams, so a parse of a text that
++    extends ``text`` resumes after its last closed value.
++    """
++    __slots__ = ("text", "params", "outside")
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/parser/engine/test_glm47_moe.py` modified +61/-0
+  - runtime: `vllm/parser/glm47_moe.py` modified +51/-8
+- Risk and verification: The selected diff files include tests in `tests/parser/engine/test_glm47_moe.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #69637 - [Perf][Parser] Find GLM-4.7 tool-call arguments in linear time
+
+- Link: https://github.com/vllm-project/vllm/pull/69637
+- Status/date: merged / 2026-11-24
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/parser/engine/test_glm47_moe.py`, `vllm/parser/glm47_moe.py`; associated commits `212446ea87ba`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +56/-30, 130 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/parser/glm47_moe.py` modified +48/-18 (66 lines); hunks: -14,6 +14,7; -52,16 +53,44; symbols: _find_arg, _closed_args, _ClosedArgs, _glm47_parse_args, touching `_find_arg, _closed_args, _ClosedArgs`; `tests/parser/engine/test_glm47_moe.py` modified +8/-12 (20 lines); hunks: -284,26 +284,22 @@ def test_repeated_closed_args_stream_non_streaming_arguments(; symbols: test_repeated_closed_args_stream_non_streaming_arguments, test_closed_pairs_are_parsed_once, CountingPattern, __getattr__, touching `test_repeated_closed_args_stream_non_streaming_arguments, test_closed_pairs_are_parsed_once, CountingPattern`.
+- Code diff details:
+  - `vllm/parser/glm47_moe.py` modified +48/-18 (66 lines); hunks: -14,6 +14,7; -52,16 +53,44; symbols: _find_arg, _closed_args, _ClosedArgs, _glm47_parse_args
+  - `tests/parser/engine/test_glm47_moe.py` modified +8/-12 (20 lines); hunks: -284,26 +284,22 @@ def test_repeated_closed_args_stream_non_streaming_arguments(; symbols: test_repeated_closed_args_stream_non_streaming_arguments, test_closed_pairs_are_parsed_once, CountingPattern, __getattr__
+- Key code excerpts:
+
+```diff
+diff -- vllm/parser/glm47_moe.py
+@@ -14,6 +14,7 @@
++from collections.abc import Iterator
+@@ -52,16 +53,44 @@
+-_ARG_RE = re.compile(
+-    r"<arg_key>(?P<key>.*?)</arg_key>\s*"
+-    r"<arg_value>(?P<value>.*?)</arg_value>",
+-    re.DOTALL,
+diff -- tests/parser/engine/test_glm47_moe.py
+@@ -284,26 +284,22 @@ def test_repeated_closed_args_stream_non_streaming_arguments(
+-        arg_re = glm47_moe._ARG_RE
++        closed_args = glm47_moe._closed_args
+-        class CountingPattern:
+-            def __getattr__(self, name):
+-                return getattr(arg_re, name)
++        def counting_closed_args(*args):
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/parser/glm47_moe.py` modified +48/-18
+  - tests: `tests/parser/engine/test_glm47_moe.py` modified +8/-12
+- Risk and verification: The selected diff files include tests in `tests/parser/engine/test_glm47_moe.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

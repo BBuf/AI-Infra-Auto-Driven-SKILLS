@@ -4,17 +4,17 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `vllm/model_executor/models/qwen3_next.py` | [#24526](https://github.com/vllm-project/vllm/pull/24526), [#24709](https://github.com/vllm-project/vllm/pull/24709), [#24957](https://github.com/vllm-project/vllm/pull/24957), [#24960](https://github.com/vllm-project/vllm/pull/24960), [#25079](https://github.com/vllm-project/vllm/pull/25079), [#25243](https://github.com/vllm-project/vllm/pull/25243), [#25268](https://github.com/vllm-project/vllm/pull/25268), [#26437](https://github.com/vllm-project/vllm/pull/26437), [#27030](https://github.com/vllm-project/vllm/pull/27030), [#27578](https://github.com/vllm-project/vllm/pull/27578), [#28202](https://github.com/vllm-project/vllm/pull/28202), [#28267](https://github.com/vllm-project/vllm/pull/28267), ... (23 total) |
-| `vllm/model_executor/models/qwen3_next_mtp.py` | [#24526](https://github.com/vllm-project/vllm/pull/24526), [#25079](https://github.com/vllm-project/vllm/pull/25079), [#39280](https://github.com/vllm-project/vllm/pull/39280) |
-| `vllm/transformers_utils/configs/qwen3_next.py` | [#24526](https://github.com/vllm-project/vllm/pull/24526) |
+| `vllm/model_executor/models/qwen3_next.py` | [#24526](https://github.com/vllm-project/vllm/pull/24526), [#24709](https://github.com/vllm-project/vllm/pull/24709), [#24957](https://github.com/vllm-project/vllm/pull/24957), [#24960](https://github.com/vllm-project/vllm/pull/24960), [#25079](https://github.com/vllm-project/vllm/pull/25079), [#25243](https://github.com/vllm-project/vllm/pull/25243), [#25268](https://github.com/vllm-project/vllm/pull/25268), [#26437](https://github.com/vllm-project/vllm/pull/26437), [#27030](https://github.com/vllm-project/vllm/pull/27030), [#27578](https://github.com/vllm-project/vllm/pull/27578), [#28202](https://github.com/vllm-project/vllm/pull/28202), [#28267](https://github.com/vllm-project/vllm/pull/28267), ... (24 total) |
+| `vllm/model_executor/models/qwen3_next_mtp.py` | [#24526](https://github.com/vllm-project/vllm/pull/24526), [#25079](https://github.com/vllm-project/vllm/pull/25079), [#39280](https://github.com/vllm-project/vllm/pull/39280), [#62111](https://github.com/vllm-project/vllm/pull/62111) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 23
-- Extra PRs preserved from existing docs: 6
-- Total PRs in this document: 29
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 25
+- Extra PRs preserved from existing docs: 7
+- Total PRs in this document: 32
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -49,6 +49,9 @@
 | 2026-05-22 | [#41126](https://github.com/vllm-project/vllm/pull/41126) | merged | [Attention] Mamba attention module refactor | `vllm/model_executor/models/olmo_hybrid.py`, `vllm/model_executor/layers/mamba/gdn/olmo_gdn_linear_attn.py`, `vllm/model_executor/layers/mamba/gdn/kimi_gdn_linear_attn.py` |
 | 2026-06-11 | [#45161](https://github.com/vllm-project/vllm/pull/45161) | merged | Deprecate Transformers v4 support | `vllm/model_executor/models/transformers/base.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py`, `vllm/model_executor/model_loader/weight_utils.py` |
 | 2026-08-19 | [#28182](https://github.com/vllm-project/vllm/pull/28182) | closed | [Qwen3-Next][Perf][Attention] Replace torch.zeros with torch.empty to reduce overhead | `vllm/model_executor/models/qwen3_next.py` |
+| 2026-10-30 | [#62111](https://github.com/vllm-project/vllm/pull/62111) | merged | [Bugfix] Fix multi-layer MTP module selection for Qwen3.5 and Qwen3-Next | `vllm/model_executor/models/qwen3_next_mtp.py` |
+| 2026-11-16 | [#66866](https://github.com/vllm-project/vllm/pull/66866) | merged | [Model] Support sequence parallelism with pipeline parallelism for Qwen3-Next, Qwen3.5 and DeepSeek-V2/V3 | `vllm/model_executor/models/qwen3_next.py` |
+| 2026-11-20 | [#68120](https://github.com/vllm-project/vllm/pull/68120) | merged | [Bugfix][Quantization] Load quantized Qwen3-Next MoE gate from INC/AutoRound checkpoints | `vllm/model_executor/models/qwen3_next.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -905,9 +908,9 @@ diff -- vllm/model_executor/model_loader/weight_utils.py
 - Link: https://github.com/vllm-project/vllm/pull/28182
 - Status/date: closed / 2026-08-19
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 1 files, +2/-1, 17 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "[Qwen3-Next][Perf][Attention] Replace torch.zeros with torch.empty to reduce overhead"; model line: Qwen3 Next; category: performance/backend optimization; main diff: `vllm/model_executor/models/qwen3_next.py`; technical summary: Covers "[Qwen3-Next][Perf][Attention] Replace torch.zeros with torch.empty to reduce overhead"; the main implementation surface is `vllm/model_executor/models/qwen3_next.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `vllm/model_executor/models/qwen3_next.py` modified +2/-1 (3 lines); hunks: -462,7 +462,7 @@ def forward(; -503,6 +503,7 @@ def _forward_core(; symbols: forward, _forward_core, touching `forward, _forward_core`.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +2/-1, 17 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen3_next.py` modified +2/-1 (3 lines); hunks: -462,7 +462,7 @@ def forward(; -503,6 +503,7 @@ def _forward_core(; symbols: forward, _forward_core, touching `forward, _forward_core`.
 - Code diff details:
   - `vllm/model_executor/models/qwen3_next.py` modified +2/-1 (3 lines); hunks: -462,7 +462,7 @@ def forward(; -503,6 +503,7 @@ def _forward_core(; symbols: forward, _forward_core
 - Key code excerpts:
@@ -921,8 +924,89 @@ diff -- vllm/model_executor/models/qwen3_next.py
 +            core_attn_out.fill_(0)
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/qwen3_next.py` modified +2/-1
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/qwen3_next.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #62111 - [Bugfix] Fix multi-layer MTP module selection for Qwen3.5 and Qwen3-Next
+
+- Link: https://github.com/vllm-project/vllm/pull/62111
+- Status/date: merged / 2026-10-30
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/qwen3_next_mtp.py`; associated commits `dd5f5eebd7a0`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 9 files, +222/-16, 388 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen3_next_mtp.py` modified +19/-4 (23 lines); hunks: -41,7 +41,17; -171,7 +181,7 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Te...; symbols: should_torch_compile_mtp_drafter, Qwen3NextMultiTokenPredictor, load_weights, Qwen3NextMTP, touching `should_torch_compile_mtp_drafter, Qwen3NextMultiTokenPredictor, load_weights`.
+- Code diff details:
+  - `vllm/model_executor/models/qwen3_next_mtp.py` modified +19/-4 (23 lines); hunks: -41,7 +41,17; -171,7 +181,7 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Te...; symbols: should_torch_compile_mtp_drafter, Qwen3NextMultiTokenPredictor, load_weights, Qwen3NextMTP
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_next_mtp.py
+@@ -41,7 +41,17 @@
+-@support_torch_compile
++def should_torch_compile_mtp_drafter(vllm_config: VllmConfig) -> bool:
++    """`enable_if` for MTP drafters that pick their module by `spec_step_idx`.
++    The drafter is compiled once with guards dropped, so a compiled
++    multi-module drafter would reuse the first-traced module for every step.
++    """
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/qwen3_next_mtp.py` modified +19/-4
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/qwen3_next_mtp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #66866 - [Model] Support sequence parallelism with pipeline parallelism for Qwen3-Next, Qwen3.5 and DeepSeek-V2/V3
+
+- Link: https://github.com/vllm-project/vllm/pull/66866
+- Status/date: merged / 2026-11-16
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/qwen3_next.py`; associated commits `107763852398`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +25/-14, 103 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen3_next.py` modified +7/-2 (9 lines); hunks: -97,7 +97,6 @@ def _should_use_sequence_parallel(vllm_config: VllmConfig) ->...; -731,7 +730,8 @@ def forward(; symbols: _should_use_sequence_parallel, forward, touching `_should_use_sequence_parallel, forward`.
+- Code diff details:
+  - `vllm/model_executor/models/qwen3_next.py` modified +7/-2 (9 lines); hunks: -97,7 +97,6 @@ def _should_use_sequence_parallel(vllm_config: VllmConfig) ->...; -731,7 +730,8 @@ def forward(; symbols: _should_use_sequence_parallel, forward
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_next.py
+@@ -97,7 +97,6 @@ def _should_use_sequence_parallel(vllm_config: VllmConfig) -> bool:
+-        and parallel_config.pipeline_parallel_size == 1
+@@ -731,7 +730,8 @@ def forward(
+-            assert residual is None
++            if residual is not None:
++                residual = sequence_parallel_chunk(residual)
+@@ -748,6 +748,11 @@ def forward(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/qwen3_next.py` modified +7/-2
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/qwen3_next.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #68120 - [Bugfix][Quantization] Load quantized Qwen3-Next MoE gate from INC/AutoRound checkpoints
+
+- Link: https://github.com/vllm-project/vllm/pull/68120
+- Status/date: merged / 2026-11-20
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/qwen3_next.py`; associated commits `2852f91c8575`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +129/-0, 174 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen3_next.py` modified +9/-0 (9 lines); hunks: -195,9 +195,18 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `vllm/model_executor/models/qwen3_next.py` modified +9/-0 (9 lines); hunks: -195,9 +195,18 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_next.py
+@@ -195,9 +195,18 @@ def __init__(
++        # INC/AutoRound decides per layer whether the routed gate is quantized
++        # (Intel/Qwen3-Coder-Next-int4-AutoRound stores it as int4); other
++        # formats keep the historical unquantized gate.
++        gate_quant_config = (
++            quant_config
++            if quant_config is not None and quant_config.get_name() == "inc"
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/qwen3_next.py` modified +9/-0
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/qwen3_next.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes

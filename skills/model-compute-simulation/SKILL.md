@@ -35,6 +35,25 @@ Step-3.7, Nemotron-3/3.5, LongCat and Gemma4, and corrects older model dimension
 Use `--config /path/to/config.json` for a raw nested HF config; the local
 normalizer expands text wrappers and expert/layer aliases.
 
+The index also pins dense MiniCPM5-1B/2B, MiniCPM5-15B-A2.5B and dense
+Granite 4.1 8B. The 1B checkpoint has 16 query heads of width 128, so its
+query projection expands 1536 hidden channels to 2048. The 15B checkpoint
+projects a separate gate for each query channel, packed with Q in the runtime.
+Its first layer has a dense FFN. Each of the remaining 27 layers routes to
+16 of 160 experts and also runs one shared expert. The template counts the
+gate projection and final multiply. The router uses FP32 weights and returns
+FP32 scores. Whole-model MFU uses the selected dtype's peak, so measure the
+router separately for a precision-specific utilization figure. The NVIDIA
+BF16/FP16 path multiplies the attention result by the sigmoid gate in a separate
+`_attention_gate_kernel`. When that name appears in kernel detail, its
+duration maps to `attention_gate_mul`. Aggregated timing can use the explicit
+`attention_gate` category. A generic GEMM duration only covers the projection
+portion of this gate. Sigmoid instruction cost and Granite's embedding, residual
+and logits scaling are omitted from the estimate.
+[MiniCPM5-1B configuration](https://huggingface.co/openbmb/MiniCPM5-1B/blob/ac83f813ba7da263c51a9f3ec37c2072597e54af/config.json),
+[MiniCPM5-MoE implementation](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/models/minicpm5_moe/nvidia/model.py#L62),
+[Granite implementation](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/model_executor/models/granite.py#L149).
+
 ## Shape and timing limits for speculative MoE
 
 For DSV4.1, obtain actual target/draft row counts from the trace: request BS=1
@@ -135,7 +154,10 @@ running on those local boxes.
 ### Step 4: Per-operator MFU with kernel-level latency
 
 When you have per-kernel measured latency, compute per-operator MFU by mapping
-kernel durations to the compute flow.
+kernel durations to the compute flow. Keep the zero-based
+`metadata.layer_id` from the trace export when using `--kernel-detail` or
+`--kernel-flow`. MiniCPM5-MoE layer 0 and layer 1 have different FFNs
+even though both use full GQA.
 
 #### Method A: `--kernel-flow` (kernel-level MFU, recommended)
 

@@ -4,15 +4,17 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| - | 当前主线没有匹配到实现文件 |
+| `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` | [#43556](https://github.com/vllm-project/vllm/pull/43556), [#44880](https://github.com/vllm-project/vllm/pull/44880), [#48500](https://github.com/vllm-project/vllm/pull/48500), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#53306](https://github.com/vllm-project/vllm/pull/53306), [#58550](https://github.com/vllm-project/vllm/pull/58550), [#67533](https://github.com/vllm-project/vllm/pull/67533), [#68510](https://github.com/vllm-project/vllm/pull/68510), [#69244](https://github.com/vllm-project/vllm/pull/69244), [#70362](https://github.com/vllm-project/vllm/pull/70362) |
+| `vllm/model_executor/models/bailing_moe_linear.py` | [#35102](https://github.com/vllm-project/vllm/pull/35102), [#35782](https://github.com/vllm-project/vllm/pull/35782), [#35949](https://github.com/vllm-project/vllm/pull/35949), [#37195](https://github.com/vllm-project/vllm/pull/37195), [#37487](https://github.com/vllm-project/vllm/pull/37487), [#40671](https://github.com/vllm-project/vllm/pull/40671), [#40859](https://github.com/vllm-project/vllm/pull/40859), [#41184](https://github.com/vllm-project/vllm/pull/41184), [#41185](https://github.com/vllm-project/vllm/pull/41185), [#41188](https://github.com/vllm-project/vllm/pull/41188), [#43410](https://github.com/vllm-project/vllm/pull/43410), [#43556](https://github.com/vllm-project/vllm/pull/43556), ... (21 total) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 0
-- 原文档显式引用补充 PR 数: 38
-- 当前文档总 PR 数: 38
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 26
+- 原文档显式引用补充 PR 数: 26
+- 当前文档总 PR 数: 52
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -56,6 +58,20 @@
 | 2026-06-01 | [#43770](https://github.com/vllm-project/vllm/pull/43770) | merged | [Bugfix] fix wrong partial_rotary_factor calculation for bailing_moe model. | `vllm/model_executor/models/bailing_moe.py` |
 | 2026-06-04 | [#43556](https://github.com/vllm-project/vllm/pull/43556) | merged | [Attention] Mamba attention module refactor - LINEAR | `vllm/model_executor/models/bailing_moe_linear.py`, `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/layers/mamba/linear/minimax_linear_attn.py` |
 | 2026-06-08 | [#41184](https://github.com/vllm-project/vllm/pull/41184) | merged | [MoE Refactor] FusedMoE/MoERunner inversion refactor | `vllm/model_executor/layers/fused_moe/layer.py`, `vllm/model_executor/layers/fused_moe/routed_experts.py`, `vllm/model_executor/layers/fused_moe/runner/moe_runner.py` |
+| 2026-07-06 | [#44880](https://github.com/vllm-project/vllm/pull/44880) | merged | [Feature] Support MTP speculative decoding for Bailing hybrid models | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/models/bailing_moe_linear.py` |
+| 2026-07-16 | [#48500](https://github.com/vllm-project/vllm/pull/48500) | merged | [Refactor] Move fla to third party | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
+| 2026-07-31 | [#44941](https://github.com/vllm-project/vllm/pull/44941) | merged | [MoE Refactor] Rename FusedMoE to FusedMoEFactory | `vllm/model_executor/models/bailing_moe_linear.py` |
+| 2026-08-06 | [#48977](https://github.com/vllm-project/vllm/pull/48977) | merged | [Mypy Fix] Mypy fix for "vllm/model_executor/models/[aA][bB]" | `vllm/model_executor/models/bailing_moe_linear.py` |
+| 2026-08-24 | [#53306](https://github.com/vllm-project/vllm/pull/53306) | merged | [Model Runner V2] Reserve CUDA graph memory | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
+| 2026-09-16 | [#52136](https://github.com/vllm-project/vllm/pull/52136) | merged | [Docs] Add `pydocstyle` to the `ruff` rules | `vllm/model_executor/models/bailing_moe_linear.py`, `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
+| 2026-09-23 | [#58234](https://github.com/vllm-project/vllm/pull/58234) | merged | [MoE] Use GateLinear for all MoE models | `vllm/model_executor/models/bailing_moe_linear.py` |
+| 2026-09-24 | [#58550](https://github.com/vllm-project/vllm/pull/58550) | merged | [Chore] Use Transformers v5 names and drop redundant processor `use_fast` | `vllm/model_executor/models/bailing_moe_linear.py`, `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
+| 2026-11-12 | [#66859](https://github.com/vllm-project/vllm/pull/66859) | merged | [MoE] Replace routed-scale bool flags with a RoutedScaleMode enum | `vllm/model_executor/models/bailing_moe_linear.py` |
+| 2026-11-13 | [#67533](https://github.com/vllm-project/vllm/pull/67533) | merged | [Chore] Remove deprecated `rope_scaling` usage and forbid it in pre-commit | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/models/bailing_moe_linear.py` |
+| 2026-11-19 | [#68510](https://github.com/vllm-project/vllm/pull/68510) | merged | [Refactor] Remove dead code in models | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
+| 2026-11-28 | [#69244](https://github.com/vllm-project/vllm/pull/69244) | merged | [Perf][Model] Export Bailing V2.5 linear attention prefill checkpoints | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
+| 2026-11-30 | [#70362](https://github.com/vllm-project/vllm/pull/70362) | merged | [Cleanup] Remove unused MiniMaxText01 linear attention code | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
+| 2026-12-03 | [#70858](https://github.com/vllm-project/vllm/pull/70858) | merged | [CI] Add pre-commit dead code check using unref | `vllm/model_executor/models/bailing_moe_linear.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1548,6 +1564,360 @@ diff -- vllm/model_executor/layers/fused_moe/runner/moe_runner.py
 - 已读文件:
   - runtime: `vllm/model_executor/layers/fused_moe/layer.py` modified +314/-1334; `vllm/model_executor/layers/fused_moe/routed_experts.py` added +1144/-0; `vllm/model_executor/layers/fused_moe/runner/moe_runner.py` modified +257/-82; `vllm/lora/layers/fused_moe.py` modified +76/-43; `vllm/model_executor/model_loader/weight_utils.py` modified +106/-1; `vllm/model_executor/layers/fused_moe/runner/moe_runner_interface.py` modified +102/-2
 - 验证与风险: diff 自带测试面 `tests/distributed/test_eplb_fused_moe_layer.py`, `tests/distributed/test_eplb_fused_moe_layer_dep_nvfp4.py`, `tests/kernels/moe/modular_kernel_tools/common.py`, `tests/kernels/moe/modular_kernel_tools/parallel_utils.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #44880 - [Feature] Support MTP speculative decoding for Bailing hybrid models
+
+- 链接: https://github.com/vllm-project/vllm/pull/44880
+- 状态/时间: merged / 2026-07-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/models/bailing_moe_linear.py`；关联提交 `f2aaf5915102`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 11 个文件，+1200/-6，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +322/-3 (325 lines)；`vllm/model_executor/models/bailing_moe_linear.py` modified +4/-0 (4 lines)。
+- 代码 diff 细节:
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +322/-3 (325 lines)
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-0 (4 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +322/-3; `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-0
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #48500 - [Refactor] Move fla to third party
+
+- 链接: https://github.com/vllm-project/vllm/pull/48500
+- 状态/时间: merged / 2026-07-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`；关联提交 `626c90b2d51e`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 42 个文件，+86/-61，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +4/-4 (8 lines)。
+- 代码 diff 细节:
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +4/-4 (8 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +4/-4
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #44941 - [MoE Refactor] Rename FusedMoE to FusedMoEFactory
+
+- 链接: https://github.com/vllm-project/vllm/pull/44941
+- 状态/时间: merged / 2026-07-31
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/bailing_moe_linear.py`；关联提交 `6e311c6e2014`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 80 个文件，+243/-234，可读 patch 1837 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-4 (8 lines); hunks: -18,7 +18,7; -329,8 +329,8 @@ def __init__(; symbols: __init__, load_weights, load_param，涉及 `__init__, load_weights, load_param`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-4 (8 lines); hunks: -18,7 +18,7; -329,8 +329,8 @@ def __init__(; symbols: __init__, load_weights, load_param
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/bailing_moe_linear.py
+@@ -18,7 +18,7 @@
+-    FusedMoE,
++    FusedMoEFactory,
+@@ -329,8 +329,8 @@ def __init__(
+-        # Routed experts using FusedMoE
+-        self.experts = FusedMoE(
++        # Routed experts using FusedMoEFactory
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-4
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #48977 - [Mypy Fix] Mypy fix for "vllm/model_executor/models/[aA][bB]"
+
+- 链接: https://github.com/vllm-project/vllm/pull/48977
+- 状态/时间: merged / 2026-08-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/bailing_moe_linear.py`；关联提交 `adc3e03517d2`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 23 个文件，+214/-167，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/bailing_moe_linear.py` modified +26/-15 (41 lines)。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +26/-15 (41 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/bailing_moe_linear.py` modified +26/-15
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #53306 - [Model Runner V2] Reserve CUDA graph memory
+
+- 链接: https://github.com/vllm-project/vllm/pull/53306
+- 状态/时间: merged / 2026-08-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`；关联提交 `a4d70bef3724`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 13 个文件，+573/-31，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +2/-1 (3 lines)。
+- 代码 diff 细节:
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +2/-1 (3 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +2/-1
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #52136 - [Docs] Add `pydocstyle` to the `ruff` rules
+
+- 链接: https://github.com/vllm-project/vllm/pull/52136
+- 状态/时间: merged / 2026-09-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/models/bailing_moe_linear.py`；关联提交 `8c1557a79c53`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2002 个文件，+15050/-14295，可读 patch 84301 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/bailing_moe_linear.py` modified +1/-4 (5 lines); hunks: -75,9 +75,7 @@ def is_linear_layer(layer_idx, layer_group_size):; -594,7 +592,6 @@ def get_expert_mapping(self) -> list[tuple[str, str, int, st...; symbols: is_linear_layer, BailingMoeV25MLAAttention, __init__, get_expert_mapping，涉及 `is_linear_layer, BailingMoeV25MLAAttention, __init__`；`vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +1/-1 (2 lines); hunks: -523,7 +523,7 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +1/-4 (5 lines); hunks: -75,9 +75,7 @@ def is_linear_layer(layer_idx, layer_group_size):; -594,7 +592,6 @@ def get_expert_mapping(self) -> list[tuple[str, str, int, st...; symbols: is_linear_layer, BailingMoeV25MLAAttention, __init__, get_expert_mapping
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +1/-1 (2 lines); hunks: -523,7 +523,7 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/bailing_moe_linear.py
+@@ -75,9 +75,7 @@ def is_linear_layer(layer_idx, layer_group_size):
+-    """
+-    MLA Attention for BailingMoeV2.5 full attention layers.
+-    """
++    """MLA Attention for BailingMoeV2.5 full attention layers."""
+@@ -594,7 +592,6 @@ def get_expert_mapping(self) -> list[tuple[str, str, int, str]]:
+diff -- vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py
+@@ -523,7 +523,7 @@ def forward(
+-        """Forward method called by torch.ops.vllm.linear_attention"""
++        """Forward method called by torch.ops.vllm.linear_attention."""
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/bailing_moe_linear.py` modified +1/-4; `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/bailing_moe_linear.py`, `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #58234 - [MoE] Use GateLinear for all MoE models
+
+- 链接: https://github.com/vllm-project/vllm/pull/58234
+- 状态/时间: merged / 2026-09-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/bailing_moe_linear.py`；关联提交 `de6674b0023b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 34 个文件，+221/-225，可读 patch 1257 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/bailing_moe_linear.py` modified +12/-35 (47 lines); hunks: -5,7 +5,6; -19,6 +18,7; symbols: forward, BailingMoEGate, __init__, BailingMoeV25，涉及 `forward, BailingMoEGate, __init__`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +12/-35 (47 lines); hunks: -5,7 +5,6; -19,6 +18,7; symbols: forward, BailingMoEGate, __init__, BailingMoeV25
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/bailing_moe_linear.py
+@@ -5,7 +5,6 @@
+-import torch.nn.functional as F
+@@ -19,6 +18,7 @@
++    GateLinear,
+@@ -229,37 +229,6 @@ def forward(
+-class BailingMoEGate(nn.Module):
+-    def __init__(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/bailing_moe_linear.py` modified +12/-35
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #58550 - [Chore] Use Transformers v5 names and drop redundant processor `use_fast`
+
+- 链接: https://github.com/vllm-project/vllm/pull/58550
+- 状态/时间: merged / 2026-09-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/models/bailing_moe_linear.py`；关联提交 `d881812500b4`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 218 个文件，+869/-813，可读 patch 6698 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-4 (8 lines); hunks: -5,7 +5,7; -79,7 +79,7 @@ class BailingMoeV25MLAAttention(nn.Module):; symbols: BailingMoeV25MLAAttention, __init__, BailingMoeV25, BailingMoeV25DecoderLayer，涉及 `BailingMoeV25MLAAttention, __init__, BailingMoeV25`；`vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +3/-3 (6 lines); hunks: -4,7 +4,7; -37,7 +37,7; symbols: _build_rope_parameters, BailingMoELinearAttention, __init__，涉及 `_build_rope_parameters, BailingMoELinearAttention, __init__`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-4 (8 lines); hunks: -5,7 +5,7; -79,7 +79,7 @@ class BailingMoeV25MLAAttention(nn.Module):; symbols: BailingMoeV25MLAAttention, __init__, BailingMoeV25, BailingMoeV25DecoderLayer
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +3/-3 (6 lines); hunks: -4,7 +4,7; -37,7 +37,7; symbols: _build_rope_parameters, BailingMoELinearAttention, __init__
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/bailing_moe_linear.py
+@@ -5,7 +5,7 @@
+-from transformers.configuration_utils import PretrainedConfig
++from transformers.configuration_utils import PreTrainedConfig
+@@ -79,7 +79,7 @@ class BailingMoeV25MLAAttention(nn.Module):
+-        config: PretrainedConfig,
++        config: PreTrainedConfig,
+@@ -234,7 +234,7 @@ class BailingMoeV25(nn.Module):
+diff -- vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py
+@@ -4,7 +4,7 @@
+-from transformers.configuration_utils import PretrainedConfig
++from transformers.configuration_utils import PreTrainedConfig
+@@ -37,7 +37,7 @@
+-def _build_rope_parameters(config: PretrainedConfig) -> dict | None:
++def _build_rope_parameters(config: PreTrainedConfig) -> dict | None:
+@@ -385,7 +385,7 @@ class BailingMoELinearAttention(LinearAttention):
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/bailing_moe_linear.py` modified +4/-4; `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +3/-3
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/bailing_moe_linear.py`, `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #66859 - [MoE] Replace routed-scale bool flags with a RoutedScaleMode enum
+
+- 链接: https://github.com/vllm-project/vllm/pull/66859
+- 状态/时间: merged / 2026-11-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/bailing_moe_linear.py`；关联提交 `c9c36486c3f7`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 20 个文件，+139/-73，可读 patch 657 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/bailing_moe_linear.py` modified +2/-1 (3 lines); hunks: -19,6 +19,7; -325,7 +326,7 @@ def __init__(; symbols: __init__, forward，涉及 `__init__, forward`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +2/-1 (3 lines); hunks: -19,6 +19,7; -325,7 +326,7 @@ def __init__(; symbols: __init__, forward
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/bailing_moe_linear.py
+@@ -19,6 +19,7 @@
++    RoutedScaleMode,
+@@ -325,7 +326,7 @@ def __init__(
+-            apply_routed_scale_to_output=True,
++            routed_scale_mode=RoutedScaleMode.OUTPUT,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/bailing_moe_linear.py` modified +2/-1
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #67533 - [Chore] Remove deprecated `rope_scaling` usage and forbid it in pre-commit
+
+- 链接: https://github.com/vllm-project/vllm/pull/67533
+- 状态/时间: merged / 2026-11-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/models/bailing_moe_linear.py`；关联提交 `fc870cd1522b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 28 个文件，+116/-218，可读 patch 811 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +1/-20 (21 lines); hunks: -37,25 +37,6; -464,7 +445,7 @@ def __init__(; symbols: _build_rope_parameters, clear_linear_attention_cache_for_new_sequences, __init__，涉及 `_build_rope_parameters, clear_linear_attention_cache_for_new_sequences, __init__`；`vllm/model_executor/models/bailing_moe_linear.py` modified +3/-3 (6 lines); hunks: -32,7 +32,6; -175,11 +174,12 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +1/-20 (21 lines); hunks: -37,25 +37,6; -464,7 +445,7 @@ def __init__(; symbols: _build_rope_parameters, clear_linear_attention_cache_for_new_sequences, __init__
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +3/-3 (6 lines); hunks: -32,7 +32,6; -175,11 +174,12 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py
+@@ -37,25 +37,6 @@
+-def _build_rope_parameters(config: PreTrainedConfig) -> dict | None:
+-    rope_parameters = copy.deepcopy(getattr(config, "rope_parameters", None)) or {}
+-    if "rope_theta" not in rope_parameters and hasattr(config, "rope_theta"):
+-        rope_parameters["rope_theta"] = config.rope_theta
+-    if "partial_rotary_factor" not in rope_parameters and hasattr(
+-        config, "partial_rotary_factor"
+diff -- vllm/model_executor/models/bailing_moe_linear.py
+@@ -32,7 +32,6 @@
+-    _build_rope_parameters,
+@@ -175,11 +174,12 @@ def __init__(
+-        rope_parameters = _build_rope_parameters(config) or {}
+-            k: v for k, v in rope_parameters.items() if k != "partial_rotary_factor"
++            k: v
++            for k, v in (getattr(config, "rope_parameters", None) or {}).items()
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +1/-20; `vllm/model_executor/models/bailing_moe_linear.py` modified +3/-3
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`, `vllm/model_executor/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #68510 - [Refactor] Remove dead code in models
+
+- 链接: https://github.com/vllm-project/vllm/pull/68510
+- 状态/时间: merged / 2026-11-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`；关联提交 `4ae51478154c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 10 个文件，+2/-305，可读 patch 430 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +0/-19 (19 lines); hunks: -479,25 +479,6 @@ def get_attn_backend(self):; symbols: get_attn_backend, weight_direct_load, forward，涉及 `get_attn_backend, weight_direct_load, forward`。
+- 代码 diff 细节:
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +0/-19 (19 lines); hunks: -479,25 +479,6 @@ def get_attn_backend(self):; symbols: get_attn_backend, weight_direct_load, forward
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py
+@@ -479,25 +479,6 @@ def get_attn_backend(self):
+-    @staticmethod
+-    def weight_direct_load(param: torch.Tensor, loaded_weight: torch.Tensor) -> None:
+-        """Load weight for linear attention layers.
+-        For FP8 quantized parameters, we need to use the weight_loader if available,
+-        as it handles special cases like tensor parallelism sharding.
+-        """
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +0/-19
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #69244 - [Perf][Model] Export Bailing V2.5 linear attention prefill checkpoints
+
+- 链接: https://github.com/vllm-project/vllm/pull/69244
+- 状态/时间: merged / 2026-11-28
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`；关联提交 `d9c167204953`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3 个文件，+138/-13，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +31/-13 (44 lines)。
+- 代码 diff 细节:
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +31/-13 (44 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +31/-13
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #70362 - [Cleanup] Remove unused MiniMaxText01 linear attention code
+
+- 链接: https://github.com/vllm-project/vllm/pull/70362
+- 状态/时间: merged / 2026-11-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`；关联提交 `1b9e16f8bf27`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 9 个文件，+116/-372，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +99/-8 (107 lines)。
+- 代码 diff 细节:
+  - `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +99/-8 (107 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` modified +99/-8
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #70858 - [CI] Add pre-commit dead code check using unref
+
+- 链接: https://github.com/vllm-project/vllm/pull/70858
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/bailing_moe_linear.py`；关联提交 `0e7d89931640`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 194 个文件，+1870/-581，可读 patch 4925 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/bailing_moe_linear.py` modified +0/-3 (3 lines); hunks: -15,7 +15,6; -62,8 +61,6; symbols: is_linear_layer，涉及 `is_linear_layer`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/bailing_moe_linear.py` modified +0/-3 (3 lines); hunks: -15,7 +15,6; -62,8 +61,6; symbols: is_linear_layer
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/bailing_moe_linear.py
+@@ -15,7 +15,6 @@
+-from vllm.logger import init_logger
+@@ -62,8 +61,6 @@
+-logger = init_logger(__name__)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/bailing_moe_linear.py` modified +0/-3
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

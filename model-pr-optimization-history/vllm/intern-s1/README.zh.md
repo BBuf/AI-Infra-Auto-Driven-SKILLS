@@ -4,21 +4,26 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `examples/tool_chat_template_internlm2_tool.jinja` | 无直接 PR 号提交 |
-| `tests/tool_parsers/test_internlm2_tool_parser.py` | 无直接 PR 号提交 |
-| `vllm/model_executor/models/internlm2.py` | 无直接 PR 号提交 |
+| `examples/tool_chat_template_internlm2_tool.jinja` | 未匹配到收录的 PR |
+| `recipes/models/internlm/Intern-S1.yaml` | 未匹配到收录的 PR |
+| `recipes/models/internlm/Intern-S2-397B.yaml` | 未匹配到收录的 PR |
+| `recipes/models/internlm/Intern-S2-Preview.yaml` | 未匹配到收录的 PR |
+| `rust/src/parser/src/tool/json/internlm2.rs` | 未匹配到收录的 PR |
+| `tests/tool_parsers/test_internlm2_tool_parser.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/internlm2.py` | 未匹配到收录的 PR |
 | `vllm/model_executor/models/interns1.py` | [#21628](https://github.com/vllm-project/vllm/pull/21628), [#21671](https://github.com/vllm-project/vllm/pull/21671), [#22417](https://github.com/vllm-project/vllm/pull/22417), [#23510](https://github.com/vllm-project/vllm/pull/23510), [#25644](https://github.com/vllm-project/vllm/pull/25644) |
 | `vllm/model_executor/models/interns1_pro.py` | [#33636](https://github.com/vllm-project/vllm/pull/33636), [#33793](https://github.com/vllm-project/vllm/pull/33793) |
 | `vllm/model_executor/models/interns1_vit.py` | [#21628](https://github.com/vllm-project/vllm/pull/21628), [#27480](https://github.com/vllm-project/vllm/pull/27480) |
-| `vllm/tool_parsers/internlm2_tool_parser.py` | 无直接 PR 号提交 |
+| `vllm/tool_parsers/internlm2_tool_parser.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
 - git 追溯 PR 数: 8
 - 原文档显式引用补充 PR 数: 16
 - 当前文档总 PR 数: 24
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 

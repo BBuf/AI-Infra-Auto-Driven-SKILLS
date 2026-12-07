@@ -78,10 +78,25 @@ def safe_contains(needle: str, haystack: str) -> bool:
     return True
 
 
-def alias_score(query: str, aliases: list[str], title: str) -> int:
+def alias_score(
+    query: str, aliases: list[str], title: str, *, exact_match: bool = False
+) -> int:
     q = normalize(query)
-    qc = compact(query)
     candidates = [normalize(title), *(normalize(alias) for alias in aliases)]
+    if exact_match:
+        # Keep decimal points in model sizes. LFM2-1.2B and LFM2-12B differ.
+        requested = q.replace("-", " ")
+        model = re.sub(
+            r"(?: (?:architecture(?: diagram)?|diagram)|\s*(?:架构图|结构图))$",
+            "",
+            requested,
+        )
+        for candidate in candidates:
+            if candidate.replace("-", " ") in (requested, model):
+                return 100
+        return 0
+
+    qc = compact(query)
     best = 0
     for candidate in candidates:
         if not candidate:
@@ -107,7 +122,12 @@ def find_existing(query: str, max_results: int) -> list[dict[str, Any]]:
     index = load_index()
     matches: list[tuple[int, int, dict[str, Any]]] = []
     for entry in index["diagrams"]:
-        score = alias_score(query, entry.get("aliases", []), entry["title"])
+        score = alias_score(
+            query,
+            entry.get("aliases", []),
+            entry["title"],
+            exact_match=entry.get("exact_match", False),
+        )
         if score >= 70:
             rank = int(entry.get("rank", 100))
             matches.append((score, -rank, entry))

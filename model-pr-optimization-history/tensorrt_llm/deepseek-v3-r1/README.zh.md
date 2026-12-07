@@ -10,89 +10,90 @@
 | `cpp/tensorrt_llm/kernels/dsv3MinLatencyKernels/dsv3RouterGemm.cu` | [#4560](https://github.com/NVIDIA/TensorRT-LLM/pull/4560), [#9799](https://github.com/NVIDIA/TensorRT-LLM/pull/9799) |
 | `cpp/tensorrt_llm/kernels/dsv3MinLatencyKernels/dsv3RouterGemm.h` | [#4560](https://github.com/NVIDIA/TensorRT-LLM/pull/4560) |
 | `cpp/tensorrt_llm/thop/dsv3FusedAGemmOp.cpp` | [#4560](https://github.com/NVIDIA/TensorRT-LLM/pull/4560) |
-| `cpp/tensorrt_llm/thop/dsv3RopeOp.cpp` | 无直接 PR 号提交 |
+| `cpp/tensorrt_llm/thop/dsv3RopeOp.cpp` | 未匹配到收录的 PR |
 | `cpp/tensorrt_llm/thop/dsv3RouterGemmOp.cpp` | [#4560](https://github.com/NVIDIA/TensorRT-LLM/pull/4560) |
 | `docs/source/blogs/Best_perf_practice_on_DeepSeek-R1_in_TensorRT-LLM.md` | [#3232](https://github.com/NVIDIA/TensorRT-LLM/pull/3232), [#5235](https://github.com/NVIDIA/TensorRT-LLM/pull/5235), [#5600](https://github.com/NVIDIA/TensorRT-LLM/pull/5600), [#5796](https://github.com/NVIDIA/TensorRT-LLM/pull/5796) |
-| `docs/source/blogs/tech_blog/blog01_Pushing_Latency_Boundaries_Optimizing_DeepSeek-R1_Performance_on_NVIDIA_B200_GPUs.md` | 无直接 PR 号提交 |
-| `docs/source/blogs/tech_blog/blog02_DeepSeek_R1_MTP_Implementation_and_Optimization.md` | 无直接 PR 号提交 |
-| `docs/source/blogs/tech_blog/blog03_Optimizing_DeepSeek_R1_Throughput_on_NVIDIA_Blackwell_GPUs.md` | 无直接 PR 号提交 |
-| `docs/source/deployment-guide/deployment-guide-for-deepseek-r1-on-trtllm.md` | 无直接 PR 号提交 |
-| `examples/configs/curated/deepseek-r1-deepgemm.yaml` | 无直接 PR 号提交 |
-| `examples/configs/curated/deepseek-r1-latency.yaml` | 无直接 PR 号提交 |
-| `examples/configs/curated/deepseek-r1-throughput.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp4_conc16.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp4_conc8.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc1.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc1024.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc128.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc16.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc2.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc2048.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc256.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc32.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc4.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc512.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc64.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc8.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc1.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc1024.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc128.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc16.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc2.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc2048.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc256.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc32.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc4.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc512.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc64.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc8.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp4_conc16.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp4_conc32.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp4_conc8.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc1.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc1024.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc128.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc16.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc2.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc2048.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc256.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc32.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc4.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc512.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc64.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc8.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc1.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc1024.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc128.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc16.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc2.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc2048.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc256.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc32.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc4.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc512.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc64.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc8.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc1.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc128.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc16.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc2.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc256.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc32.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc4.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc512.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc64.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc8.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/8k1k_tp8_conc1.yaml` | 无直接 PR 号提交 |
-| ... | 170 more files omitted from table; all were used for git tracing. |
+| `docs/source/blogs/tech_blog/blog01_Pushing_Latency_Boundaries_Optimizing_DeepSeek-R1_Performance_on_NVIDIA_B200_GPUs.md` | 未匹配到收录的 PR |
+| `docs/source/blogs/tech_blog/blog02_DeepSeek_R1_MTP_Implementation_and_Optimization.md` | 未匹配到收录的 PR |
+| `docs/source/blogs/tech_blog/blog03_Optimizing_DeepSeek_R1_Throughput_on_NVIDIA_Blackwell_GPUs.md` | 未匹配到收录的 PR |
+| `docs/source/deployment-guide/deployment-guide-for-deepseek-r1-on-trtllm.md` | 未匹配到收录的 PR |
+| `examples/configs/curated/deepseek-r1-deepgemm.yaml` | 未匹配到收录的 PR |
+| `examples/configs/curated/deepseek-r1-latency.yaml` | 未匹配到收录的 PR |
+| `examples/configs/curated/deepseek-r1-throughput.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp4_conc16.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp4_conc8.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc1.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc1024.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc128.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc16.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc2.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc2048.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc256.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc32.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc4.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc512.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc64.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc8.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc1.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc1024.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc128.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc16.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc2.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc2048.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc256.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc32.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc4.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc512.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc64.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc8.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp4_conc16.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp4_conc32.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp4_conc8.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc1.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc1024.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc128.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc16.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc2.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc2048.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc256.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc32.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc4.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc512.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc64.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc8.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc1.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc1024.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc128.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc16.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc2.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc2048.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc256.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc32.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc4.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc512.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc64.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc8.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc1.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc128.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc16.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc2.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc256.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc32.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc4.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc512.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc64.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc8.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/8k1k_tp8_conc1.yaml` | 未匹配到收录的 PR |
+| ... | 167 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 41
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 41
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- Git 时间线核对至 [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d)（2026-12-07）
+- git 追溯 PR 数: 45
+- 原文档显式引用补充 PR 数: 1
+- 当前文档总 PR 数: 46
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -139,6 +140,11 @@
 | 2026-08-07 | [#17397](https://github.com/NVIDIA/TensorRT-LLM/pull/17397) | merged | [https://nvbugs/6523520][fix] Halve gb200 r1-fp4 128k8k con128 multi_round to fit perf-sanity budget | `tests/scripts/perf-sanity/disaggregated/gb200_deepseek-r1-fp4_128k8k_con128_ctx1_pp8_gen1_dep16_eplb0_mtp1_ccb-NIXL.yaml` |
 | 2026-08-12 | [#17427](https://github.com/NVIDIA/TensorRT-LLM/pull/17427) | merged | [https://nvbugs/6472256][fix] Fix disagg stress cluster flapping and DeepSeek R1 FP4 ctx OOM; add aiperf error-rate gate | `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp4_gentp4_deepseek_r1_v2_fp4_tllm.yaml`, `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp4_gentp4_deepseek_r1_v2_fp4_tllm_mtp.yaml` |
 | 2026-09-21 | [#19332](https://github.com/NVIDIA/TensorRT-LLM/pull/19332) | merged | [None][test] Add coverage for DeepseekV32ForCausalLM | `tests/unittest/_torch/modeling/test_modeling_deepseekv32.py` |
+| 2026-10-07 | [#19226](https://github.com/NVIDIA/TensorRT-LLM/pull/19226) | merged | [#19225][fix] Keep markdown fences in DeepSeek V3 streamed content | `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py` |
+| 2026-11-17 | [#22136](https://github.com/NVIDIA/TensorRT-LLM/pull/22136) | merged | [TRTLLM-14886][feat] Qualify DeepSeek-V3 (MLA + CUTLASS MoE) for MX | `tensorrt_llm/_torch/models/modeling_deepseekv3.py`, `tests/unittest/_torch/pyexecutor/test_model_loader_mx_deepseek_v3.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv3.py` |
+| 2026-11-25 | [#22282](https://github.com/NVIDIA/TensorRT-LLM/pull/22282) | merged | [TRTLLM-17824][feat] Static EPLB for the DeepSeek-R1 modeling_v2 target | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py` |
+| 2026-12-02 | [#22797](https://github.com/NVIDIA/TensorRT-LLM/pull/22797) | merged | [TRTLLM-17824][fix] Release checkpoint keys as the DeepSeek-R1 Modeling V2 target loads | `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` |
+| 2026-12-03 | [#23178](https://github.com/NVIDIA/TensorRT-LLM/pull/23178) | merged | [https://nvbugs/7045027][test] Fix VR200 startup timeout for DeepSeek-V3-Lite disagg tests | `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml` |
 
 ## 逐 PR diff 审计卡
 
@@ -1385,6 +1391,172 @@ diff -- tests/unittest/_torch/modeling/test_modeling_deepseekv32.py
 - 提取文件（未人工审阅）:
   - tests: `tests/unittest/_torch/modeling/test_modeling_deepseekv32.py` added +201/-0
 - 验证与风险: diff 自带测试面 `tests/integration/test_lists/test-db/l0_h100.yml`, `tests/unittest/_torch/modeling/test_modeling_deepseekv32.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #19226 - [#19225][fix] Keep markdown fences in DeepSeek V3 streamed content
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/19226
+- 状态/时间: merged / 2026-10-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py`；关联提交 `0f4c99e739ac`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+17/-1，可读 patch 32 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py` modified +1/-1 (2 lines); hunks: -109,7 +109,7 @@ def parse_streaming_increment(self, new_text: str, tools: Li...; symbols: parse_streaming_increment，涉及 `parse_streaming_increment`。
+- 代码 diff 细节:
+  - `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py` modified +1/-1 (2 lines); hunks: -109,7 +109,7 @@ def parse_streaming_increment(self, new_text: str, tools: Li...; symbols: parse_streaming_increment
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/serve/tool_parser/deepseekv3_parser.py
+@@ -109,7 +109,7 @@ def parse_streaming_increment(self, new_text: str, tools: List[Tool]) -> Streami
+-            for e_token in [self.eot_token, "'''", "<｜tool▁call▁end｜>"]:
++            for e_token in [self.eot_token, "<｜tool▁call▁end｜>"]:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #22136 - [TRTLLM-14886][feat] Qualify DeepSeek-V3 (MLA + CUTLASS MoE) for MX
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22136
+- 状态/时间: merged / 2026-11-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_deepseekv3.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv3.py`, `tests/unittest/_torch/pyexecutor/test_model_loader_mx_deepseek_v3.py`；关联提交 `a8b2da508369`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 16 个文件，+1867/-104，可读 patch 2413 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv3.py` modified +14/-0 (14 lines); hunks: -2108,6 +2108,20 @@ def load_weights(self, weights: ConsumableWeightsDict):; symbols: load_weights, setup_post_transform_receiver_aliases, setup_aliases，涉及 `load_weights, setup_post_transform_receiver_aliases, setup_aliases`；`tests/unittest/_torch/pyexecutor/test_model_loader_mx_deepseek_v3.py` added +1096/-0 (1096 lines); hunks: -0,0 +1,1096; symbols: _UnqualifiedDeepseekV3ForCausalLM, _hf_config, _tiny_model, _hf_state_dict，涉及 `_UnqualifiedDeepseekV3ForCausalLM, _hf_config, _tiny_model`；`tests/unittest/_torch/modeling/test_modeling_deepseekv3.py` modified +152/-0 (152 lines); hunks: -540,3 +540,155 @@ def fresh_metadata(length):; symbols: fresh_metadata, _tiny_dense_deepseek_v3, test_mla_v_b_proj_alias_is_restored_structurally_and_idempotently, _break_dtype，涉及 `fresh_metadata, _tiny_dense_deepseek_v3, test_mla_v_b_proj_alias_is_restored_structurally_and_idempotently`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv3.py` modified +14/-0 (14 lines); hunks: -2108,6 +2108,20 @@ def load_weights(self, weights: ConsumableWeightsDict):; symbols: load_weights, setup_post_transform_receiver_aliases, setup_aliases
+  - `tests/unittest/_torch/pyexecutor/test_model_loader_mx_deepseek_v3.py` added +1096/-0 (1096 lines); hunks: -0,0 +1,1096; symbols: _UnqualifiedDeepseekV3ForCausalLM, _hf_config, _tiny_model, _hf_state_dict
+  - `tests/unittest/_torch/modeling/test_modeling_deepseekv3.py` modified +152/-0 (152 lines); hunks: -540,3 +540,155 @@ def fresh_metadata(length):; symbols: fresh_metadata, _tiny_dense_deepseek_v3, test_mla_v_b_proj_alias_is_restored_structurally_and_idempotently, _break_dtype
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv3.py
+@@ -2108,6 +2108,20 @@ def load_weights(self, weights: ConsumableWeightsDict):
++    def setup_post_transform_receiver_aliases(self) -> None:
++        """Bind each MLA `v_b_proj` as a view of the V rows of `kv_b_proj.weight`.
++        `DeepseekV3WeightLoader` makes that binding while it loads. A staged MX
++        receiver gets its weights without the loader, so MX receiver
++        preparation (`model_hooks.prepare_post_transform_receiver`) calls this
++        before the weights arrive, and only for a root that qualified for
+diff -- tests/unittest/_torch/pyexecutor/test_model_loader_mx_deepseek_v3.py
+@@ -0,0 +1,1096 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+diff -- tests/unittest/_torch/modeling/test_modeling_deepseekv3.py
+@@ -540,3 +540,155 @@ def fresh_metadata(length):
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv3.py` modified +14/-0
+  - tests: `tests/unittest/_torch/pyexecutor/test_model_loader_mx_deepseek_v3.py` added +1096/-0; `tests/unittest/_torch/modeling/test_modeling_deepseekv3.py` modified +152/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/pyexecutor/test_model_loader_mx_deepseek_v3.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv3.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22282 - [TRTLLM-17824][feat] Static EPLB for the DeepSeek-R1 modeling_v2 target
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22282
+- 状态/时间: merged / 2026-11-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/routing.py`, `tests/integration/defs/accuracy/modeling_v2/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_accuracy.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` 等 8 个文件；关联提交 `5119b0ccd25c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 22 个文件，+1829/-124，可读 patch 2476 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py` modified +104/-68 (172 lines); hunks: -26,6 +26,11; -74,6 +79,7; symbols: __init__, _LayerWeights, _layer_views，涉及 `__init__, _LayerWeights, _layer_views`；`tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py` added +146/-0 (146 lines); hunks: -0,0 +1,146; symbols: _placement, _eplb_core, test_eplb_slots_hold_the_placed_experts, test_eplb_load_fills_every_slot_with_its_expert，涉及 `_placement, _eplb_core, test_eplb_slots_hold_the_placed_experts`；`tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py` added +129/-0 (129 lines); hunks: -0,0 +1,129; symbols: _placement, test_static_eplb_registers_every_routed_layer，涉及 `_placement, test_static_eplb_registers_every_routed_layer`；`tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +45/-29 (74 lines); hunks: -17,8 +17,13; -65,8 +70,9; symbols: _pair, _expert_window, build, DeepseekV3DefaultWeights，涉及 `_pair, _expert_window, build`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py` modified +104/-68 (172 lines); hunks: -26,6 +26,11; -74,6 +79,7; symbols: __init__, _LayerWeights, _layer_views
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py` added +146/-0 (146 lines); hunks: -0,0 +1,146; symbols: _placement, _eplb_core, test_eplb_slots_hold_the_placed_experts, test_eplb_load_fills_every_slot_with_its_expert
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py` added +129/-0 (129 lines); hunks: -0,0 +1,129; symbols: _placement, test_static_eplb_registers_every_routed_layer
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +45/-29 (74 lines); hunks: -17,8 +17,13; -65,8 +70,9; symbols: _pair, _expert_window, build, DeepseekV3DefaultWeights
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/routing.py` modified +33/-1 (34 lines); hunks: -16,7 +16,13; -69,6 +75,16; symbols: route
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py
+@@ -26,6 +26,11 @@
++Under static EPLB (`moe_config.load_balancer`, attention DP at dep4 and dep8) every routed
++MoE layer registers with the engine's load balancer, its experts are loaded by slot rather than
++by a contiguous expert window (weights.py), and `_experts` routes the router's expert ids to
++slot ids before the runner, which then works in slots. See `catalog/moe/eplb.py`.
+@@ -74,6 +79,7 @@
++from tensorrt_llm._torch.modeling_v2.catalog.moe.eplb import EplbLayer, eplb_call
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py
+@@ -0,0 +1,146 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""The deepseek default target's per-rank weight shares under static EPLB, checked on the CPU.
++Under static EPLB a rank holds a contiguous range of expert slots, and each slot holds the
++expert the load balancer's placement puts there, possibly an expert another slot also holds.
++The checks reuse the shares test's synthetic checkpoint and its world-size-1 oracle
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py
+@@ -0,0 +1,129 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py` modified +104/-68; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +45/-29; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/routing.py` modified +33/-1
+  - tests: `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py` added +146/-0; `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py` added +129/-0; `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` modified +10/-6; `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_weight_table.py` modified +3/-2; `tests/unittest/_torch/modeling_v2/test_modeling_v2_routing.py` modified +173/-4
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_weight_table.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22797 - [TRTLLM-17824][fix] Release checkpoint keys as the DeepSeek-R1 Modeling V2 target loads
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22797
+- 状态/时间: merged / 2026-12-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py`；关联提交 `7d0152449a28`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+102/-5，可读 patch 170 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` modified +68/-1 (69 lines); hunks: -240,11 +240,18 @@ def __init__(self, cfg, keys=None):; -255,6 +262,18 @@ def __getitem__(self, key):; symbols: __init__, __contains__, __getitem__, full，涉及 `__init__, __contains__, __getitem__`；`tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +34/-4 (38 lines); hunks: -75,6 +75,7; -783,18 +784,48 @@ def expected_unconsumed(self, core, weights) -> set:; symbols: expected_unconsumed, load, done, fill，涉及 `expected_unconsumed, load, done`。
+- 代码 diff 细节:
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` modified +68/-1 (69 lines); hunks: -240,11 +240,18 @@ def __init__(self, cfg, keys=None):; -255,6 +262,18 @@ def __getitem__(self, key):; symbols: __init__, __contains__, __getitem__, full
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +34/-4 (38 lines); hunks: -75,6 +75,7; -783,18 +784,48 @@ def expected_unconsumed(self, core, weights) -> set:; symbols: expected_unconsumed, load, done, fill
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py
+@@ -240,11 +240,18 @@ def __init__(self, cfg, keys=None):
++        self.released: set = set()
++        # ("read", (key,)) per item access and ("release", keys) per
++        # mark_consumed_keys call, in the order `load` made them.
++        self.events: list = []
+-        return self.open or dict.__contains__(self, key)
++        return key not in self.released and (self.open or dict.__contains__(self, key))
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py
+@@ -75,6 +75,7 @@
++from collections import Counter
+@@ -783,18 +784,48 @@ def expected_unconsumed(self, core, weights) -> set:
+-        coverage is asserted in both directions, not only checkpoint-side."""
++        coverage is asserted in both directions, not only checkpoint-side.
++        Keys leave the engine's dict (`mark_consumed_keys`) as early as they can, as
++        the built-in models release what they consume: the keys this rank never reads
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` modified +68/-1
+  - runtime: `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +34/-4
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #23178 - [https://nvbugs/7045027][test] Fix VR200 startup timeout for DeepSeek-V3-Lite disagg tests
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23178
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml`；关联提交 `94563bc094b8`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+6/-4，可读 patch 45 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml` modified +2/-0 (2 lines); hunks: -8,6 +8,7 @@ backend: pytorch; -21,6 +22,7 @@ context_servers:。
+- 代码 diff 细节:
+  - `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml` modified +2/-0 (2 lines); hunks: -8,6 +8,7 @@ backend: pytorch; -21,6 +22,7 @@ context_servers:
+- 关键代码摘录:
+
+```diff
+diff -- tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml
+@@ -8,6 +8,7 @@ backend: pytorch
++  max_batch_size: 8
+@@ -21,6 +22,7 @@ context_servers:
++  max_batch_size: 8
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml` modified +2/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

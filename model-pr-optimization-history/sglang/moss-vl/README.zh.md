@@ -4,18 +4,19 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `python/sglang/srt/arg_groups/model_overrides/moss_vl.py` | 无直接 PR 号提交 |
+| `python/sglang/srt/arg_groups/model_overrides/moss_vl.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/models/moss_vl.py` | [#23454](https://github.com/sgl-project/sglang/pull/23454), [#23932](https://github.com/sgl-project/sglang/pull/23932), [#28940](https://github.com/sgl-project/sglang/pull/28940) |
 | `python/sglang/srt/multimodal/processors/moss_vl.py` | [#23454](https://github.com/sgl-project/sglang/pull/23454) |
-| `test/registered/unit/models/test_moss_vl_processor.py` | 无直接 PR 号提交 |
+| `test/registered/unit/models/test_moss_vl_processor.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
 - git 追溯 PR 数: 3
 - 原文档显式引用补充 PR 数: 0
 - 当前文档总 PR 数: 3
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 

@@ -4,16 +4,18 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/ling-25-1t-deployment.jsx` | 无直接 PR 号提交 |
+| `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
+| `docs/src/snippets/autoregressive/ling-25-1t-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123) |
+| `python/sglang/srt/models/bailing_moe_linear.py` | [#9744](https://github.com/sgl-project/sglang/pull/9744), [#18598](https://github.com/sgl-project/sglang/pull/18598), [#18793](https://github.com/sgl-project/sglang/pull/18793), [#21126](https://github.com/sgl-project/sglang/pull/21126), [#23732](https://github.com/sgl-project/sglang/pull/23732), [#23748](https://github.com/sgl-project/sglang/pull/23748), [#23837](https://github.com/sgl-project/sglang/pull/23837), [#23906](https://github.com/sgl-project/sglang/pull/23906), [#26474](https://github.com/sgl-project/sglang/pull/26474), [#26623](https://github.com/sgl-project/sglang/pull/26623), [#27116](https://github.com/sgl-project/sglang/pull/27116), [#27120](https://github.com/sgl-project/sglang/pull/27120), ... (67 total) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 0
-- 原文档显式引用补充 PR 数: 43
-- 当前文档总 PR 数: 43
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- git 追溯 PR 数: 70
+- 原文档显式引用补充 PR 数: 30
+- 当前文档总 PR 数: 100
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -62,6 +64,63 @@
 | 2026-06-03 | [#27120](https://github.com/sgl-project/sglang/pull/27120) | merged | Fix hybrid linear attention dispatch by layer id with draft-worker awareness | `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py`, `python/sglang/srt/layers/attention/attention_registry.py`, `python/sglang/srt/models/bailing_moe_linear.py` |
 | 2026-06-10 | [#23906](https://github.com/sgl-project/sglang/pull/23906) | merged | [Refactor] Cuda Graph Runner/Backend Refactor | `python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py`, `python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py`, `python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py` |
 | 2026-06-18 | [#28567](https://github.com/sgl-project/sglang/pull/28567) | merged | Add get_parallel(): a structured accessor for parallel-topology state | `python/sglang/srt/models/apertus.py`, `python/sglang/srt/models/solar.py`, `python/sglang/srt/models/gpt_oss.py` |
+| 2026-07-05 | [#30137](https://github.com/sgl-project/sglang/pull/30137) | merged | [refactor] Config resolution pipeline: full-stack review (10-PR series, review only) | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-08 | [#30346](https://github.com/sgl-project/sglang/pull/30346) | merged | [refactor] Read resolved config from server_args fields; retire the flags mirror tier | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-08 | [#30348](https://github.com/sgl-project/sglang/pull/30348) | merged | [refactor] ctx.resources: named slots, stream leases, and workspace buffer leases | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-09 | [#30493](https://github.com/sgl-project/sglang/pull/30493) | merged | [refactor] Retire the legacy config accessor and the remaining process singletons | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-11 | [#30802](https://github.com/sgl-project/sglang/pull/30802) | merged | [refactor] Move MLP collective flags onto ForwardFlags | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-13 | [#30784](https://github.com/sgl-project/sglang/pull/30784) | merged | [Kernel] Migrate scattered quantization kernels to sglang.kernels (RFC #29630, Phase 2.5, 1/7) | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-15 | [#30795](https://github.com/sgl-project/sglang/pull/30795) | merged | [Kernel] Relocate vendored fla and mamba kernel trees to sglang.kernels (RFC #29630, Phase 2.5, 7/7) | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-22 | [#31814](https://github.com/sgl-project/sglang/pull/31814) | merged | config: read resolved config via namespace accessors | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-22 | [#31816](https://github.com/sgl-project/sglang/pull/31816) | merged | config: read parallel config leaves via get_parallel() | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-22 | [#32100](https://github.com/sgl-project/sglang/pull/32100) | merged | Revert RuntimeContext config-namespace reads/roles (#31813–#31817) | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-31 | [#33013](https://github.com/sgl-project/sglang/pull/33013) | merged | config: read resolved config via namespace accessors | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-08-01 | [#33170](https://github.com/sgl-project/sglang/pull/33170) | merged | config: route parallel config-leaf reads through get_parallel() | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-08-03 | [#32123](https://github.com/sgl-project/sglang/pull/32123) | merged | [Docs] Rename docs_new/ to docs/ | `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx`, `docs/src/snippets/autoregressive/ling-25-1t-deployment.jsx`, `python/sglang/lang/api.py` |
+| 2026-08-26 | [#36250](https://github.com/sgl-project/sglang/pull/36250) | merged | config: spell the parallel config tier at the call site | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-08-27 | [#36620](https://github.com/sgl-project/sglang/pull/36620) | merged | config: a parallel leaf with no live counterpart is read bare | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-08-30 | [#37086](https://github.com/sgl-project/sglang/pull/37086) | merged | [Config] Round 5.1: the published-side readers ask the bags, and a platform fact gets one address | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-03 | [#37210](https://github.com/sgl-project/sglang/pull/37210) | merged | [CI][RFC] Replace black-jupyter with ruff-format | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-10 | [#32114](https://github.com/sgl-project/sglang/pull/32114) | merged | Delete cutlass_mla, non-Marlin GPTQ, AWQ AOT kernel, and Dual Chunk Flash Attention | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-19 | [#40068](https://github.com/sgl-project/sglang/pull/40068) | merged | Read process groups through the runtime context | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-23 | [#40868](https://github.com/sgl-project/sglang/pull/40868) | merged | [Fix] Stop deferring the last layer's FFN all-reduce in five models | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-23 | [#40871](https://github.com/sgl-project/sglang/pull/40871) | merged | [Refactor] Move eleven more MoE models to LayerCommunicator.ffn_exit | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-24 | [#41079](https://github.com/sgl-project/sglang/pull/41079) | merged | [Fix] Complete the deferred FFN all-reduce before a pipeline-parallel send | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-24 | [#41081](https://github.com/sgl-project/sglang/pull/41081) | merged | [Refactor] Pass each layer stack's output through a communicator exit | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-24 | [#41097](https://github.com/sgl-project/sglang/pull/41097) | merged | [Refactor] Share the MoE output all-reduce between models | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-25 | [#41194](https://github.com/sgl-project/sglang/pull/41194) | merged | [Fix] Plan NextN / MTP draft layers as one-layer models and fix the Bailing V2 NextN draft | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-25 | [#41199](https://github.com/sgl-project/sglang/pull/41199) | merged | [Refactor] Take a layer's last-layer fact from its scatter-mode plan | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-25 | [#41215](https://github.com/sgl-project/sglang/pull/41215) | merged | [Test] Remove dead eval modules and point GSM8K/MMLU docs to sgl-eval | `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx`, `python/sglang/srt/debug_utils/text_comparator.py` |
+| 2026-09-27 | [#41443](https://github.com/sgl-project/sglang/pull/41443) | merged | [Refactor] Replace LayerScatterModes with LayerFacts and remove ScatterMode | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-29 | [#41548](https://github.com/sgl-project/sglang/pull/41548) | merged | [Refactor] Centralize decoder output access | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-29 | [#41549](https://github.com/sgl-project/sglang/pull/41549) | merged | [Refactor] Carry residual state across stage boundaries | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-29 | [#41551](https://github.com/sgl-project/sglang/pull/41551) | merged | [Refactor] Select reduction fusion at the consumer | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-29 | [#41552](https://github.com/sgl-project/sglang/pull/41552) | merged | [Refactor] Construct independent decoder stage boundaries | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-29 | [#41554](https://github.com/sgl-project/sglang/pull/41554) | merged | [Refactor] Retire the layer facade and simplify boundary internals | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-29 | [#41555](https://github.com/sgl-project/sglang/pull/41555) | merged | [Refactor] Rename the module to layer_boundary | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-29 | [#40980](https://github.com/sgl-project/sglang/pull/40980) | merged | [Fix] MoE: require TopK layer_id to ensure routed expert captures | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-30 | [#41750](https://github.com/sgl-project/sglang/pull/41750) | merged | [Refactor] Rename layer boundary protocols, contracts and helpers | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-30 | [#41812](https://github.com/sgl-project/sglang/pull/41812) | merged | [Refactor] Drop model placement attributes and parameters nothing reads | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-30 | [#41816](https://github.com/sgl-project/sglang/pull/41816) | merged | [Refactor] Add make_pp_layers so models stop handing their PP position down | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-03 | [#42301](https://github.com/sgl-project/sglang/pull/42301) | merged | [Refactor] Let stage boundaries complete every stage-output sum | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-03 | [#42312](https://github.com/sgl-project/sglang/pull/42312) | merged | [Refactor] Drop the reduction-skip mechanisms stage boundaries no longer use | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-04 | [#42481](https://github.com/sgl-project/sglang/pull/42481) | merged | [Refactor] Build layer stacks in order with append_stages | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-07 | [#42426](https://github.com/sgl-project/sglang/pull/42426) | merged | [Refactor] Let linear layers select their parallel group | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-07 | [#42589](https://github.com/sgl-project/sglang/pull/42589) | merged | [Refactor] Load auxiliary and expert checkpoints using owner partitions | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-10 | [#43460](https://github.com/sgl-project/sglang/pull/43460) | merged | [Refactor] Declare every model's stages from a shared function and drop the meta-device neighbour build | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-19 | [#44690](https://github.com/sgl-project/sglang/pull/44690) | merged | [Refactor] kernels/diffusion/tests: Prune dead code and fix tests that never ran | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-20 | [#44993](https://github.com/sgl-project/sglang/pull/44993) | merged | [Refactor] moe: Derive layer contracts from the selected quant method | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-21 | [#45662](https://github.com/sgl-project/sglang/pull/45662) | merged | [Fix] bailing: Renormalize top-k routing weights by default for Ling-2.5/2.6 | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-23 | [#45917](https://github.com/sgl-project/sglang/pull/45917) | merged | [Fix] moe: Preserve CUTLASS routing metadata and execution budgets | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-11-02 | [#38719](https://github.com/sgl-project/sglang/pull/38719) | merged | [Fix] moe: Preserve FP32 router precision across model gates | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-11-06 | [#48781](https://github.com/sgl-project/sglang/pull/48781) | merged | [Refactor] utils: Split `common.py` into topic modules and owner packages | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-11-06 | [#48399](https://github.com/sgl-project/sglang/pull/48399) | merged | [Refactor] env: Dispatch on the GPU architecture instead of env vars that restate it | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-11-13 | [#48629](https://github.com/sgl-project/sglang/pull/48629) | merged | [Perf] models: use fused apply_qk_norm in Exaone, HunYuan-V3, AfMoE, and BailingMoE | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-11-20 | [#50823](https://github.com/sgl-project/sglang/pull/50823) | merged | [Feat] xpu: Consolidate simple XPU enablements | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-11-25 | [#50804](https://github.com/sgl-project/sglang/pull/50804) | merged | [Refactor] models: Fix silent failures and prune dead code in srt models and layers (2/4) | `python/sglang/srt/models/bailing_moe_linear.py`, `test/registered/unit/models/test_bailing_moe_linear.py` |
+| 2026-11-28 | [#52304](https://github.com/sgl-project/sglang/pull/52304) | merged | [Fix] awq: Match modules_to_not_convert against a fused layer's shards | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` |
+| 2026-12-07 | [#55842](https://github.com/sgl-project/sglang/pull/55842) | merged | [Refactor] layers: Move shared helpers out of model modules to their owners | `python/sglang/srt/models/bailing_moe_linear.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1677,6 +1736,1494 @@ diff -- python/sglang/srt/models/gpt_oss.py
 - 已读文件:
   - runtime: `python/sglang/srt/models/apertus.py` modified +686/-687; `python/sglang/srt/models/solar.py` modified +28/-27; `python/sglang/srt/models/gpt_oss.py` modified +17/-24; `python/sglang/srt/models/deepseek_v2.py` modified +14/-23; `python/sglang/srt/layers/communicator.py` modified +13/-19; `python/sglang/srt/models/qwen3_moe.py` modified +12/-18
 - 验证与风险: diff 自带测试面 `python/sglang/test/kits/attention_unittest/attention_methods/dense_attention.py`, `python/sglang/test/kits/attention_unittest/attention_methods/dsa_attention.py`, `python/sglang/test/kits/attention_unittest/attention_methods/dsv4_attention.py`, `python/sglang/test/kits/attention_unittest/attention_methods/dual_chunk_attention.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #30137 - [refactor] Config resolution pipeline: full-stack review (10-PR series, review only)
+
+- 链接: https://github.com/sgl-project/sglang/pull/30137
+- 状态/时间: merged / 2026-07-05
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `8fb99bbaf8dc`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 74 个文件，+2035/-628，可读 patch 4159 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -58,7 +58,7; -1089,7 +1089,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -58,7 +58,7; -1089,7 +1089,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -58,7 +58,7 @@
+-from sglang.srt.runtime_context import get_parallel
++from sglang.srt.runtime_context import get_flags, get_parallel
+@@ -1089,7 +1089,7 @@ def __init__(
+-                    use_attn_tp_group=get_global_server_args().enable_dp_lm_head,
++                    use_attn_tp_group=get_flags().enable_dp_lm_head,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #30346 - [refactor] Read resolved config from server_args fields; retire the flags mirror tier
+
+- 链接: https://github.com/sgl-project/sglang/pull/30346
+- 状态/时间: merged / 2026-07-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `be32c575983a`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 60 个文件，+236/-793，可读 patch 2167 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -58,7 +58,7; -1089,7 +1089,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -58,7 +58,7; -1089,7 +1089,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -58,7 +58,7 @@
+-from sglang.srt.runtime_context import get_flags, get_parallel
++from sglang.srt.runtime_context import get_parallel, get_server_args
+@@ -1089,7 +1089,7 @@ def __init__(
+-                    use_attn_tp_group=get_flags().enable_dp_lm_head,
++                    use_attn_tp_group=get_server_args().enable_dp_lm_head,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #30348 - [refactor] ctx.resources: named slots, stream leases, and workspace buffer leases
+
+- 链接: https://github.com/sgl-project/sglang/pull/30348
+- 状态/时间: merged / 2026-07-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `7709a1f358d4`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 45 个文件，+336/-172，可读 patch 1204 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -58,7 +58,7; -957,7 +957,7 @@ def __init__(; symbols: __init__, layer_fn，涉及 `__init__, layer_fn`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -58,7 +58,7; -957,7 +957,7 @@ def __init__(; symbols: __init__, layer_fn
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -58,7 +58,7 @@
+-from sglang.srt.runtime_context import get_parallel, get_server_args
++from sglang.srt.runtime_context import get_parallel, get_server_args, get_stream
+@@ -957,7 +957,7 @@ def __init__(
+-        self.alt_stream = torch.cuda.Stream() if _is_cuda else None
++        self.alt_stream = get_stream("alt") if _is_cuda else None
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #30493 - [refactor] Retire the legacy config accessor and the remaining process singletons
+
+- 链接: https://github.com/sgl-project/sglang/pull/30493
+- 状态/时间: merged / 2026-07-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `1f15308dca98`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 158 个文件，+773/-710，可读 patch 4840 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3 (5 lines); hunks: -59,7 +59,6; -534,7 +533,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3 (5 lines); hunks: -59,7 +59,6; -534,7 +533,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -59,7 +59,6 @@
+-from sglang.srt.server_args import get_global_server_args
+@@ -534,7 +533,7 @@ def __init__(
+-            device=get_global_server_args().device,
++            device=get_server_args().device,
+@@ -695,7 +694,7 @@ def __init__(
+-            device=get_global_server_args().device,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #30802 - [refactor] Move MLP collective flags onto ForwardFlags
+
+- 链接: https://github.com/sgl-project/sglang/pull/30802
+- 状态/时间: merged / 2026-07-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `fc2ef3530886`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 37 个文件，+469/-546，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +20/-19 (39 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +20/-19 (39 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +20/-19
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #30784 - [Kernel] Migrate scattered quantization kernels to sglang.kernels (RFC #29630, Phase 2.5, 1/7)
+
+- 链接: https://github.com/sgl-project/sglang/pull/30784
+- 状态/时间: merged / 2026-07-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `874fc07d9bbb`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 252 个文件，+294/-214，可读 patch 1512 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -9,6 +9,7; -35,7 +36,6。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -9,6 +9,7; -35,7 +36,6
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -9,6 +9,7 @@
++from sglang.kernels.ops.quantization.fp8_kernel import is_fp8_fnuz
+@@ -35,7 +36,6 @@
+-from sglang.srt.layers.quantization.fp8_kernel import is_fp8_fnuz
+@@ -102,7 +102,7 @@
+-    from sglang.srt.layers.quantization.awq.awq_triton import (
++    from sglang.kernels.ops.quantization.awq_triton import (
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #30795 - [Kernel] Relocate vendored fla and mamba kernel trees to sglang.kernels (RFC #29630, Phase 2.5, 7/7)
+
+- 链接: https://github.com/sgl-project/sglang/pull/30795
+- 状态/时间: merged / 2026-07-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `4aadf94146b1`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 88 个文件，+225/-182，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #31814 - config: read resolved config via namespace accessors
+
+- 链接: https://github.com/sgl-project/sglang/pull/31814
+- 状态/时间: merged / 2026-07-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `11a4c2d05771`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 162 个文件，+1103/-1209，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-9 (14 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-9 (14 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-9
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #31816 - config: read parallel config leaves via get_parallel()
+
+- 链接: https://github.com/sgl-project/sglang/pull/31816
+- 状态/时间: merged / 2026-07-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `745b2ca45c7f`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 61 个文件，+151/-192，可读 patch 1504 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-2 (3 lines); hunks: -57,7 +57,6; -1085,7 +1084,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-2 (3 lines); hunks: -57,7 +57,6; -1085,7 +1084,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -57,7 +57,6 @@
+-    get_server_args,
+@@ -1085,7 +1084,7 @@ def __init__(
+-                    use_attn_tp_group=get_server_args().enable_dp_lm_head,
++                    use_attn_tp_group=get_parallel().enable_dp_lm_head,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #32100 - Revert RuntimeContext config-namespace reads/roles (#31813–#31817)
+
+- 链接: https://github.com/sgl-project/sglang/pull/32100
+- 状态/时间: merged / 2026-07-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `f5dcbe8f142f`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 187 个文件，+1432/-1441，可读 patch 9351 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +11/-6 (17 lines); hunks: -12,12 +12,17; -54,9 +59,9; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +11/-6 (17 lines); hunks: -12,12 +12,17; -54,9 +59,9; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -12,12 +12,17 @@
+-from sglang.srt.distributed import get_pp_group, tensor_model_parallel_all_reduce
++from sglang.srt.distributed import (
++    get_pp_group,
++    tensor_model_parallel_all_reduce,
++)
+-from sglang.srt.layers.dp_attention import is_dp_attention_enabled
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +11/-6
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #33013 - config: read resolved config via namespace accessors
+
+- 链接: https://github.com/sgl-project/sglang/pull/33013
+- 状态/时间: merged / 2026-07-31
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `55b6769b0ede`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 187 个文件，+1110/-923，可读 patch 7373 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -59,6 +59,7; -529,7 +530,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -59,6 +59,7; -529,7 +530,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -59,6 +59,7 @@
++    get_device,
+@@ -529,7 +530,7 @@ def __init__(
+-            device=get_server_args().device,
++            device=get_device().device,
+@@ -690,7 +691,7 @@ def __init__(
+-            device=get_server_args().device,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #33170 - config: route parallel config-leaf reads through get_parallel()
+
+- 链接: https://github.com/sgl-project/sglang/pull/33170
+- 状态/时间: merged / 2026-08-01
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `47d8b5b749fd`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 81 个文件，+344/-405，可读 patch 2247 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-8 (10 lines); hunks: -58,13 +58,7; -1090,7 +1084,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-8 (10 lines); hunks: -58,13 +58,7; -1090,7 +1084,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -58,13 +58,7 @@
+-from sglang.srt.runtime_context import (
+-    get_device,
+-    get_forward,
+-    get_parallel,
+-    get_server_args,
+-    get_stream,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-8
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #32123 - [Docs] Rename docs_new/ to docs/
+
+- 链接: https://github.com/sgl-project/sglang/pull/32123
+- 状态/时间: merged / 2026-08-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx`, `docs/src/snippets/autoregressive/ling-25-1t-deployment.jsx`；关联提交 `b819d2fb5bbd`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 491 个文件，+122/-102，可读 patch 741 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` renamed +0/-0 (0 lines)；`docs/src/snippets/autoregressive/ling-25-1t-deployment.jsx` renamed +0/-0 (0 lines)；`python/sglang/lang/api.py` modified +1/-1 (2 lines); hunks: -97,7 +97,7 @@ def gen(; symbols: gen，涉及 `gen`；`python/sglang/lang/ir.py` modified +1/-1 (2 lines); hunks: -473,7 +473,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` renamed +0/-0 (0 lines)
+  - `docs/src/snippets/autoregressive/ling-25-1t-deployment.jsx` renamed +0/-0 (0 lines)
+  - `python/sglang/lang/api.py` modified +1/-1 (2 lines); hunks: -97,7 +97,7 @@ def gen(; symbols: gen
+  - `python/sglang/lang/ir.py` modified +1/-1 (2 lines); hunks: -473,7 +473,7 @@ def __init__(; symbols: __init__
+  - `python/sglang/srt/disaggregation/ascend/transfer_engine.py` modified +1/-1 (2 lines); hunks: -31,7 +31,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/lang/api.py
+@@ -97,7 +97,7 @@ def gen(
+-    """Call the model to generate. See the meaning of the arguments in docs_new/docs/basic_usage/sampling_params.mdx"""
++    """Call the model to generate. See the meaning of the arguments in docs/docs/basic_usage/sampling_params.mdx"""
+diff -- python/sglang/lang/ir.py
+@@ -473,7 +473,7 @@ def __init__(
+-        """Call the model to generate. See the meaning of the arguments in docs_new/docs/basic_usage/sampling_params.mdx"""
++        """Call the model to generate. See the meaning of the arguments in docs/docs/basic_usage/sampling_params.mdx"""
+diff -- python/sglang/srt/disaggregation/ascend/transfer_engine.py
+@@ -31,7 +31,7 @@ def __init__(
+-                "Please install memfabric_hybrid, for details, see docs_new/docs/advanced_features/pd_disaggregation.mdx"
++                "Please install memfabric_hybrid, for details, see docs/docs/advanced_features/pd_disaggregation.mdx"
+diff -- python/sglang/srt/sampling/sampling_params.py
+@@ -46,7 +46,7 @@ class SamplingParams(msgspec.Struct, kw_only=True, array_like=True):
+-    See docs_new/docs/basic_usage/sampling_params.mdx
++    See docs/docs/basic_usage/sampling_params.mdx
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` renamed +0/-0; `docs/src/snippets/autoregressive/ling-25-1t-deployment.jsx` renamed +0/-0
+  - runtime: `python/sglang/lang/api.py` modified +1/-1; `python/sglang/lang/ir.py` modified +1/-1; `python/sglang/srt/disaggregation/ascend/transfer_engine.py` modified +1/-1; `python/sglang/srt/sampling/sampling_params.py` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/lang/api.py`, `python/sglang/lang/ir.py`, `python/sglang/srt/disaggregation/ascend/transfer_engine.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #36250 - config: spell the parallel config tier at the call site
+
+- 链接: https://github.com/sgl-project/sglang/pull/36250
+- 状态/时间: merged / 2026-08-26
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `8005df61d32c`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 136 个文件，+1037/-799，可读 patch 4465 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1 (2 lines); hunks: -1084,7 +1084,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1 (2 lines); hunks: -1084,7 +1084,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -1084,7 +1084,7 @@ def __init__(
+-                    use_attn_tp_group=get_parallel().enable_dp_lm_head,
++                    use_attn_tp_group=get_parallel().config.enable_dp_lm_head,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #36620 - config: a parallel leaf with no live counterpart is read bare
+
+- 链接: https://github.com/sgl-project/sglang/pull/36620
+- 状态/时间: merged / 2026-08-27
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `ca1d7ed8e64c`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 125 个文件，+343/-405，可读 patch 2510 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1 (2 lines); hunks: -1084,7 +1084,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1 (2 lines); hunks: -1084,7 +1084,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -1084,7 +1084,7 @@ def __init__(
+-                    use_attn_tp_group=get_parallel().config.enable_dp_lm_head,
++                    use_attn_tp_group=get_parallel().enable_dp_lm_head,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #37086 - [Config] Round 5.1: the published-side readers ask the bags, and a platform fact gets one address
+
+- 链接: https://github.com/sgl-project/sglang/pull/37086
+- 状态/时间: merged / 2026-08-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `7e751153eb59`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 148 个文件，+1585/-1114，可读 patch 7577 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +8/-3 (11 lines); hunks: -58,7 +58,13; -72,7 +78,6; symbols: DsV3MLA，涉及 `DsV3MLA`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +8/-3 (11 lines); hunks: -58,7 +58,13; -72,7 +78,6; symbols: DsV3MLA
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -58,7 +58,13 @@
+-from sglang.srt.runtime_context import get_device, get_forward, get_parallel, get_stream
++from sglang.srt.runtime_context import (
++    get_device,
++    get_forward,
++    get_parallel,
++    get_platform,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +8/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #37210 - [CI][RFC] Replace black-jupyter with ruff-format
+
+- 链接: https://github.com/sgl-project/sglang/pull/37210
+- 状态/时间: merged / 2026-09-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `28262c20df6f`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1411 个文件，+7767/-8177，可读 patch 38144 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +12/-19 (31 lines); hunks: -164,7 +164,6 @@ def inner_func(; -233,7 +232,6 @@ def forward(self, hidden_states):; symbols: inner_func, BailingMLP, __init__, forward，涉及 `inner_func, BailingMLP, __init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +12/-19 (31 lines); hunks: -164,7 +164,6 @@ def inner_func(; -233,7 +232,6 @@ def forward(self, hidden_states):; symbols: inner_func, BailingMLP, __init__, forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -164,7 +164,6 @@ def inner_func(
+@@ -233,7 +232,6 @@ def forward(self, hidden_states):
+@@ -296,7 +294,9 @@ def __init__(
+-            ), "score_function and correction_bias should be in 2 combination (softmax, None) or (sigmoid, not None)"
++            ), (
++                "score_function and correction_bias should be in 2 combination (softmax, None) or (sigmoid, not None)"
++            )
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +12/-19
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #32114 - Delete cutlass_mla, non-Marlin GPTQ, AWQ AOT kernel, and Dual Chunk Flash Attention
+
+- 链接: https://github.com/sgl-project/sglang/pull/32114
+- 状态/时间: merged / 2026-09-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `c0b790cf7fe6`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 71 个文件，+48/-12654，可读 patch 13321 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1 (2 lines); hunks: -98,7 +98,7。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1 (2 lines); hunks: -98,7 +98,7
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -98,7 +98,7 @@
+-    from sgl_kernel import awq_dequantize
++    from sglang.kernels.ops.quantization.awq_dequantize import awq_dequantize
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #40068 - Read process groups through the runtime context
+
+- 链接: https://github.com/sgl-project/sglang/pull/40068
+- 状态/时间: merged / 2026-09-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `afe71f4b9e9c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 165 个文件，+569/-608，可读 patch 4904 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3 (5 lines); hunks: -13,7 +13,6; -923,7 +922,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3 (5 lines); hunks: -13,7 +13,6; -923,7 +922,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -13,7 +13,6 @@
+-    get_pp_group,
+@@ -923,7 +922,7 @@ def __init__(
+-        self.pp_group = get_pp_group()
++        self.pp_group = get_parallel().pp_group
+@@ -1069,7 +1068,7 @@ def __init__(
+-        self.pp_group = get_pp_group()
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #40868 - [Fix] Stop deferring the last layer's FFN all-reduce in five models
+
+- 链接: https://github.com/sgl-project/sglang/pull/40868
+- 状态/时间: merged / 2026-09-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `e31cbc01a293`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 8 个文件，+217/-4，可读 patch 299 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-0 (1 lines); hunks: -835,6 +835,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-0 (1 lines); hunks: -835,6 +835,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -835,6 +835,7 @@ def __init__(
++            is_last_layer=(is_nextn or layer_id == config.num_hidden_layers - 1),
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #40871 - [Refactor] Move eleven more MoE models to LayerCommunicator.ffn_exit
+
+- 链接: https://github.com/sgl-project/sglang/pull/40871
+- 状态/时间: merged / 2026-09-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `ab0c31bd94f3`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 11 个文件，+30/-238，可读 patch 456 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-19 (21 lines); hunks: -59,7 +59,6; -884,25 +883,9 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-19 (21 lines); hunks: -59,7 +59,6; -884,25 +883,9 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -59,7 +59,6 @@
+-    get_forward,
+@@ -884,25 +883,9 @@ def forward(
+-        fuse_mlp_allreduce = (
+-            self.layer_communicator.should_fuse_mlp_allreduce_with_next_layer(
+-                forward_batch
+-            )
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-19
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41079 - [Fix] Complete the deferred FFN all-reduce before a pipeline-parallel send
+
+- 链接: https://github.com/sgl-project/sglang/pull/41079
+- 状态/时间: merged / 2026-09-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `928e683f948a`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 23 个文件，+285/-30，可读 patch 631 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +6/-1 (7 lines); hunks: -18,7 +18,11; -1008,6 +1012,7 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +6/-1 (7 lines); hunks: -18,7 +18,11; -1008,6 +1012,7 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -18,7 +18,11 @@
+-from sglang.srt.layers.communicator import LayerCommunicator, LayerScatterModes
++from sglang.srt.layers.communicator import (
++    LayerCommunicator,
++    LayerScatterModes,
++    complete_deferred_allreduce,
++)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +6/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41081 - [Refactor] Pass each layer stack's output through a communicator exit
+
+- 链接: https://github.com/sgl-project/sglang/pull/41081
+- 状态/时间: merged / 2026-09-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `5df1667077ab`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 33 个文件，+470/-210，可读 patch 1021 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-2 (6 lines); hunks: -21,7 +21,6; -1011,8 +1010,11 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-2 (6 lines); hunks: -21,7 +21,6; -1011,8 +1010,11 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -21,7 +21,6 @@
+-    complete_deferred_allreduce,
+@@ -1011,8 +1010,11 @@ def forward(
++        last_layer = self.layers[self.end_layer - 1]
++        hidden_states, residual = last_layer.layer_communicator.finish_layer_stack(
++            hidden_states, residual, forward_batch
++        )
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41097 - [Refactor] Share the MoE output all-reduce between models
+
+- 链接: https://github.com/sgl-project/sglang/pull/41097
+- 状态/时间: merged / 2026-09-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `62ae032c4601`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 21 个文件，+226/-171，可读 patch 810 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-8 (10 lines); hunks: -12,9 +12,6; -33,7 +30,7; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-8 (10 lines); hunks: -12,9 +12,6; -33,7 +30,7; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -12,9 +12,6 @@
+-from sglang.srt.distributed import (
+-    tensor_model_parallel_all_reduce,
+-)
+@@ -33,7 +30,7 @@
+-from sglang.srt.layers.moe import should_skip_post_experts_all_reduce
++from sglang.srt.layers.moe import reduce_moe_output
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-8
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41194 - [Fix] Plan NextN / MTP draft layers as one-layer models and fix the Bailing V2 NextN draft
+
+- 链接: https://github.com/sgl-project/sglang/pull/41194
+- 状态/时间: merged / 2026-09-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `1409f469be46`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 6 个文件，+91/-16，可读 patch 180 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -781,7 +781,7 @@ def __init__(; -815,7 +815,8 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -781,7 +781,7 @@ def __init__(; -815,7 +815,8 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -781,7 +781,7 @@ def __init__(
+-        is_moe_layer = self._is_layer_sparse(config, self.layer_id)
++        is_moe_layer = self._is_layer_sparse(config, self.layer_id, is_nextn=is_nextn)
+@@ -815,7 +815,8 @@ def __init__(
+-            num_layers=config.num_hidden_layers,
++            # A NextN draft is a one-layer model.
++            num_layers=1 if is_nextn else config.num_hidden_layers,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41199 - [Refactor] Take a layer's last-layer fact from its scatter-mode plan
+
+- 链接: https://github.com/sgl-project/sglang/pull/41199
+- 状态/时间: merged / 2026-09-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `26a3214cdae3`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 28 个文件，+46/-57，可读 patch 419 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +0/-1 (1 lines); hunks: -832,7 +832,6 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +0/-1 (1 lines); hunks: -832,7 +832,6 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -832,7 +832,6 @@ def __init__(
+-            is_last_layer=(is_nextn or layer_id == config.num_hidden_layers - 1),
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +0/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41215 - [Test] Remove dead eval modules and point GSM8K/MMLU docs to sgl-eval
+
+- 链接: https://github.com/sgl-project/sglang/pull/41215
+- 状态/时间: merged / 2026-09-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx`；关联提交 `f337f01b80db`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 80 个文件，+394/-2388，可读 patch 3592 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` modified +6/-1 (7 lines); hunks: -205,9 +205,14 @@ Output:；`python/sglang/srt/debug_utils/text_comparator.py` modified +1/-1 (2 lines); hunks: -9,7 +9,7。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` modified +6/-1 (7 lines); hunks: -205,9 +205,14 @@ Output:
+  - `python/sglang/srt/debug_utils/text_comparator.py` modified +1/-1 (2 lines); hunks: -9,7 +9,7
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx
+@@ -205,9 +205,14 @@ Output:
+-python3 benchmark/gsm8k/bench_sglang.py
++sgl-eval run gsm8k \
++  --base-url http://127.0.0.1:30000/v1 \
++  --num-examples 200 \
++  --num-threads 64
++Historical results below use the removed harness and are not measurements of the sgl-eval command above.
+diff -- python/sglang/srt/debug_utils/text_comparator.py
+@@ -9,7 +9,7 @@
+-* The output from `gsm8k/bench_sglang.py --raw-result-file FILE_NAME` (or mmlu)
++* Legacy benchmark JSONL with prompt_id, prompt, output, and correct fields
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` modified +6/-1
+  - runtime: `python/sglang/srt/debug_utils/text_comparator.py` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/debug_utils/text_comparator.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41443 - [Refactor] Replace LayerScatterModes with LayerFacts and remove ScatterMode
+
+- 链接: https://github.com/sgl-project/sglang/pull/41443
+- 状态/时间: merged / 2026-09-27
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `81f27fb3a71d`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 49 个文件，+294/-471，可读 patch 2258 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-3 (6 lines); hunks: -17,7 +17,7; -813,7 +813,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-3 (6 lines); hunks: -17,7 +17,7; -813,7 +813,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -17,7 +17,7 @@
+-    LayerScatterModes,
++    LayerFacts,
+@@ -813,7 +813,7 @@ def __init__(
+-        self.layer_scatter_modes = LayerScatterModes.init_new(
++        self.layer_facts = LayerFacts.init_new(
+@@ -828,7 +828,7 @@ def __init__(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41548 - [Refactor] Centralize decoder output access
+
+- 链接: https://github.com/sgl-project/sglang/pull/41548
+- 状态/时间: merged / 2026-09-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `6f72cc3b642c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 52 个文件，+750/-298，可读 patch 2013 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -983,8 +983,9 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -983,8 +983,9 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -983,8 +983,9 @@ def forward(
+-            hidden_states = pp_proxy_tensors["hidden_states"]
+-            residual = pp_proxy_tensors["residual"]
++            hidden_states, residual = self.layers[
++                self.start_layer
++            ].layer_communicator.from_pp(pp_proxy_tensors)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41549 - [Refactor] Carry residual state across stage boundaries
+
+- 链接: https://github.com/sgl-project/sglang/pull/41549
+- 状态/时间: merged / 2026-09-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `42f58b4da700`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 73 个文件，+1599/-239，可读 patch 3840 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -19,6 +19,7; -980,12 +981,12 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -19,6 +19,7; -980,12 +981,12 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -19,6 +19,7 @@
++from sglang.srt.layers.communicator.residual import batch as residual_batch
+@@ -980,12 +981,12 @@ def forward(
+-            residual = None
++            residual = residual_batch.start(forward_batch)
+-            ].layer_communicator.from_pp(pp_proxy_tensors)
++            ].layer_communicator.from_pp(pp_proxy_tensors, forward_batch)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41551 - [Refactor] Select reduction fusion at the consumer
+
+- 链接: https://github.com/sgl-project/sglang/pull/41551
+- 状态/时间: merged / 2026-09-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `acffb0d20d4e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 44 个文件，+639/-396，可读 patch 2029 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-1 (5 lines); hunks: -1008,7 +1008,10 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-1 (5 lines); hunks: -1008,7 +1008,10 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -1008,7 +1008,10 @@ def forward(
+-            hidden_states, residual, forward_batch
++            hidden_states,
++            residual,
++            forward_batch,
++            preserve_declared=not self.pp_group.is_last_rank,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41552 - [Refactor] Construct independent decoder stage boundaries
+
+- 链接: https://github.com/sgl-project/sglang/pull/41552
+- 状态/时间: merged / 2026-09-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `49b5e76e4504`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 79 个文件，+5180/-2316，可读 patch 11521 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +37/-48 (85 lines); hunks: -16,8 +16,9; -814,26 +815,28 @@ def __init__(; symbols: __init__, _is_layer_sparse, forward, shared_moe_coefficient_loader，涉及 `__init__, _is_layer_sparse, forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +37/-48 (85 lines); hunks: -16,8 +16,9; -814,26 +815,28 @@ def __init__(; symbols: __init__, _is_layer_sparse, forward, shared_moe_coefficient_loader
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -16,8 +16,9 @@
+-    LayerCommunicator,
+-    LayerFacts,
++    declare_attn,
++    declare_ffn,
++    make_stages,
+@@ -814,26 +815,28 @@ def __init__(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +37/-48
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41554 - [Refactor] Retire the layer facade and simplify boundary internals
+
+- 链接: https://github.com/sgl-project/sglang/pull/41554
+- 状态/时间: merged / 2026-09-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `701213c867a9`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 101 个文件，+3076/-6027，可读 patch 13073 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -57,7 +57,7; -1007,7 +1007,7 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -57,7 +57,7; -1007,7 +1007,7 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -57,7 +57,7 @@
+-from sglang.srt.models.deepseek_v2 import DeepseekV2AttentionMLA, DeepseekV2MLP, _is_hip
++from sglang.srt.models.deepseek_v2 import DeepseekV2AttentionMLA, DeepseekV2MLP
+@@ -1007,7 +1007,7 @@ def forward(
+-            hidden_states = residual_batch.finish(hidden_states, forward_batch)
++            hidden_states = residual_batch.complete_output(hidden_states, forward_batch)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41555 - [Refactor] Rename the module to layer_boundary
+
+- 链接: https://github.com/sgl-project/sglang/pull/41555
+- 状态/时间: merged / 2026-09-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `de9f850b36db`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 124 个文件，+810/-803，可读 patch 4630 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +11/-11 (22 lines); hunks: -15,15 +15,15; -820,7 +820,7 @@ def __init__(; symbols: __init__, forward，涉及 `__init__, forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +11/-11 (22 lines); hunks: -15,15 +15,15; -820,7 +820,7 @@ def __init__(; symbols: __init__, forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -15,15 +15,15 @@
+-from sglang.srt.layers.communicator import (
++from sglang.srt.layers.dp_attention import (
++    is_dp_attention_enabled,
++)
++from sglang.srt.layers.layer_boundary import (
+-from sglang.srt.layers.communicator.residual import batch as residual_batch
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +11/-11
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #40980 - [Fix] MoE: require TopK layer_id to ensure routed expert captures
+
+- 链接: https://github.com/sgl-project/sglang/pull/40980
+- 状态/时间: merged / 2026-09-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `3d4953839c39`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 23 个文件，+34/-2，可读 patch 267 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-0 (1 lines); hunks: -298,6 +298,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-0 (1 lines); hunks: -298,6 +298,7 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -298,6 +298,7 @@ def __init__(
++            layer_id=self.layer_id,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41750 - [Refactor] Rename layer boundary protocols, contracts and helpers
+
+- 链接: https://github.com/sgl-project/sglang/pull/41750
+- 状态/时间: merged / 2026-09-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `01b5f572b7b6`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 109 个文件，+2240/-2243，可读 patch 11748 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-3 (8 lines); hunks: -830,11 +830,13 @@ def __init__(; -1010,7 +1012,7 @@ def forward(; symbols: __init__, forward，涉及 `__init__, forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-3 (8 lines); hunks: -830,11 +830,13 @@ def __init__(; -1010,7 +1012,7 @@ def forward(; symbols: __init__, forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -830,11 +830,13 @@ def __init__(
+-                    next_sparse=is_next_layer_moe_layer,
++                    next_layer_sparse=is_next_layer_moe_layer,
+-            previous=declare_ffn(sparse=is_previous_moe_layer, next_sparse=is_moe_layer)
++            previous=declare_ffn(
++                sparse=is_previous_moe_layer, next_layer_sparse=is_moe_layer
++            )
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41812 - [Refactor] Drop model placement attributes and parameters nothing reads
+
+- 链接: https://github.com/sgl-project/sglang/pull/41812
+- 状态/时间: merged / 2026-09-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `a09aedf1ca5e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 56 个文件，+1/-124，可读 patch 765 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +0/-1 (1 lines); hunks: -246,7 +246,6 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +0/-1 (1 lines); hunks: -246,7 +246,6 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -246,7 +246,6 @@ def __init__(
+-        self.tp_rank = get_parallel().tp_rank
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +0/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41816 - [Refactor] Add make_pp_layers so models stop handing their PP position down
+
+- 链接: https://github.com/sgl-project/sglang/pull/41816
+- 状态/时间: merged / 2026-09-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `e7f6a9931363`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 50 个文件，+183/-192，可读 patch 1334 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-4 (6 lines); hunks: -78,7 +78,7; -951,11 +951,9 @@ def layer_fn(idx, prefix):; symbols: layer_fn，涉及 `layer_fn`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-4 (6 lines); hunks: -78,7 +78,7; -951,11 +951,9 @@ def layer_fn(idx, prefix):; symbols: layer_fn
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -78,7 +78,7 @@
+-    make_layers,
++    make_pp_layers,
+@@ -951,11 +951,9 @@ def layer_fn(idx, prefix):
+-        self.layers, self.start_layer, self.end_layer = make_layers(
++        self.layers, self.start_layer, self.end_layer = make_pp_layers(
+-            pp_rank=self.pp_group.rank_in_group,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-4
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #42301 - [Refactor] Let stage boundaries complete every stage-output sum
+
+- 链接: https://github.com/sgl-project/sglang/pull/42301
+- 状态/时间: merged / 2026-10-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `b157d548bb3a`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 63 个文件，+617/-524，可读 patch 2868 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -32,7 +32,6; -365,7 +364,6 @@ def forward(; symbols: forward, __init__，涉及 `forward, __init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -32,7 +32,6; -365,7 +364,6 @@ def forward(; symbols: forward, __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -32,7 +32,6 @@
+-from sglang.srt.layers.moe import reduce_moe_output
+@@ -365,7 +364,6 @@ def forward(
+-        final_hidden_states = reduce_moe_output(final_hidden_states)
+@@ -671,6 +669,7 @@ def __init__(
++            reduce_results=False,
+@@ -792,6 +791,7 @@ def __init__(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #42312 - [Refactor] Drop the reduction-skip mechanisms stage boundaries no longer use
+
+- 链接: https://github.com/sgl-project/sglang/pull/42312
+- 状态/时间: merged / 2026-10-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `7be5e3473cdb`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 73 个文件，+290/-429，可读 patch 1678 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3 (5 lines); hunks: -883,9 +883,8 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3 (5 lines); hunks: -883,9 +883,8 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -883,9 +883,8 @@ def forward(
+-        with self.ffn_boundary.exit(forward_batch) as ffn_exit:
+-            hidden_states = self.mlp(hidden_states)
+-        hidden_states = ffn_exit.finish(hidden_states)
++        hidden_states = self.mlp(hidden_states)
++        hidden_states = self.ffn_boundary.finish(hidden_states, forward_batch)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #42481 - [Refactor] Build layer stacks in order with append_stages
+
+- 链接: https://github.com/sgl-project/sglang/pull/42481
+- 状态/时间: merged / 2026-10-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `1f299e9f2f34`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 96 个文件，+1848/-1293，可读 patch 5539 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-9 (11 lines); hunks: -19,9 +19,9; -783,7 +783,6 @@ def __init__(; symbols: __init__, _is_layer_sparse，涉及 `__init__, _is_layer_sparse`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-9 (11 lines); hunks: -19,9 +19,9; -783,7 +783,6 @@ def __init__(; symbols: __init__, _is_layer_sparse
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -19,9 +19,9 @@
++    append_stages,
+-    make_stages,
+@@ -783,7 +783,6 @@ def __init__(
+-        is_previous_moe_layer = self._is_layer_sparse(config, self.layer_id - 1)
+@@ -821,7 +820,7 @@ def __init__(
+-        self.attn_boundary, self.ffn_boundary = make_stages(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-9
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #42426 - [Refactor] Let linear layers select their parallel group
+
+- 链接: https://github.com/sgl-project/sglang/pull/42426
+- 状态/时间: merged / 2026-10-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `4c5130ac5ab9`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 28 个文件，+832/-177，可读 patch 1816 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-6 (9 lines); hunks: -459,8 +459,7 @@ def __init__(; -473,17 +472,15 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-6 (9 lines); hunks: -459,8 +459,7 @@ def __init__(; -473,17 +472,15 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -459,8 +459,7 @@ def __init__(
+-            tp_rank=self.tp_rank,
+-            tp_size=self.tp_size,
++            parallel_group="attn_tp",
+@@ -473,17 +472,15 @@ def __init__(
+-            tp_rank=self.tp_rank,
+-            tp_size=self.tp_size,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-6
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #42589 - [Refactor] Load auxiliary and expert checkpoints using owner partitions
+
+- 链接: https://github.com/sgl-project/sglang/pull/42589
+- 状态/时间: merged / 2026-10-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `5e12831cec1c`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 17 个文件，+1025/-119，可读 patch 1445 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-5 (10 lines); hunks: -386,17 +386,17 @@ def __init__(; symbols: __init__, weight_loader，涉及 `__init__, weight_loader`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-5 (10 lines); hunks: -386,17 +386,17 @@ def __init__(; symbols: __init__, weight_loader
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -386,17 +386,17 @@ def __init__(
++        self.tp_size = get_parallel().attn_tp_size
++        self.tp_rank = get_parallel().attn_tp_rank
+-    @staticmethod
++        self,
+-        tp_size = get_parallel().attn_tp_size
+-        tp_rank = get_parallel().attn_tp_rank
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-5
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #43460 - [Refactor] Declare every model's stages from a shared function and drop the meta-device neighbour build
+
+- 链接: https://github.com/sgl-project/sglang/pull/43460
+- 状态/时间: merged / 2026-10-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `234ccba7f625`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 65 个文件，+1404/-1072，可读 patch 4300 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +21/-14 (35 lines); hunks: -779,8 +779,7 @@ def __init__(; -818,22 +817,27 @@ def __init__(; symbols: __init__, stage_facts, _is_layer_sparse, layer_fn，涉及 `__init__, stage_facts, _is_layer_sparse`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +21/-14 (35 lines); hunks: -779,8 +779,7 @@ def __init__(; -818,22 +817,27 @@ def __init__(; symbols: __init__, stage_facts, _is_layer_sparse, layer_fn
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -779,8 +779,7 @@ def __init__(
+-        is_moe_layer = self._is_layer_sparse(config, self.layer_id, is_nextn=is_nextn)
+-        is_next_layer_moe_layer = self._is_layer_sparse(config, self.layer_id + 1)
++        attn, ffn = self.stage_facts(config, self.layer_id, is_nextn=is_nextn)
+@@ -818,22 +817,27 @@ def __init__(
+-            (
+-                declare_attn(),
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +21/-14
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #44690 - [Refactor] kernels/diffusion/tests: Prune dead code and fix tests that never ran
+
+- 链接: https://github.com/sgl-project/sglang/pull/44690
+- 状态/时间: merged / 2026-10-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `329072d99a7e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 414 个文件，+3701/-26357，可读 patch 39414 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-1 (3 lines); hunks: -12,6 +12,7; -1159,7 +1160,7 @@ def post_load_weights(self, is_nextn=False, weight_names=N...; symbols: post_load_weights，涉及 `post_load_weights`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-1 (3 lines); hunks: -12,6 +12,7; -1159,7 +1160,7 @@ def post_load_weights(self, is_nextn=False, weight_names=N...; symbols: post_load_weights
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -12,6 +12,7 @@
++from sglang.srt.environ import envs
+@@ -1159,7 +1160,7 @@ def post_load_weights(self, is_nextn=False, weight_names=None):
+-                            and get_bool_env_var("SGL_USE_DEEPGEMM_BMM", "false")
++                            and envs.SGLANG_USE_DEEPGEMM_BMM.get()
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #44993 - [Refactor] moe: Derive layer contracts from the selected quant method
+
+- 链接: https://github.com/sgl-project/sglang/pull/44993
+- 状态/时间: merged / 2026-10-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `4f8f06faf3ac`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 95 个文件，+2599/-372，可读 patch 4583 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +17/-11 (28 lines); hunks: -97,17 +97,6; -318,6 +307,10 @@ def __init__(; symbols: __init__, post_load_weights，涉及 `__init__, post_load_weights`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +17/-11 (28 lines); hunks: -97,17 +97,6; -318,6 +307,10 @@ def __init__(; symbols: __init__, post_load_weights
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -97,17 +97,6 @@
+-if _is_cuda:
+-    from sglang.kernels.ops.quantization.awq_dequantize import awq_dequantize
+-elif _is_cpu and _is_cpu_amx_available:
+-    pass
+-elif _is_hip:
+-    from sglang.kernels.ops.quantization.awq_triton import (
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +17/-11
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #45662 - [Fix] bailing: Renormalize top-k routing weights by default for Ling-2.5/2.6
+
+- 链接: https://github.com/sgl-project/sglang/pull/45662
+- 状态/时间: merged / 2026-10-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `aa5880e2b8f7`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+3/-1，可读 patch 11 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-1 (4 lines); hunks: -237,7 +237,9 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-1 (4 lines); hunks: -237,7 +237,9 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -237,7 +237,9 @@ def __init__(
+-        self.norm_expert_prob = getattr(config, "norm_topk_prob", False)
++        # The reference modeling always renormalizes the top-k weights, and the
++        # Ling-2.5/2.6 configs carry no norm_topk_prob key.
++        self.norm_expert_prob = getattr(config, "norm_topk_prob", True)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #45917 - [Fix] moe: Preserve CUTLASS routing metadata and execution budgets
+
+- 链接: https://github.com/sgl-project/sglang/pull/45917
+- 状态/时间: merged / 2026-10-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `ac3db731b3f9`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 32 个文件，+3220/-205，可读 patch 4184 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-1 (5 lines); hunks: -312,7 +312,10 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-1 (5 lines); hunks: -312,7 +312,10 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -312,7 +312,10 @@ def __init__(
+-        self.topk.bind_runner_backend(self.experts.runner_backend)
++        self.topk.bind_runner_backend(
++            self.experts.runner_backend,
++            routing_method_type=self.experts.routing_method_type,
++        )
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #38719 - [Fix] moe: Preserve FP32 router precision across model gates
+
+- 链接: https://github.com/sgl-project/sglang/pull/38719
+- 状态/时间: merged / 2026-11-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `c35f89fc9a26`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 5 个文件，+8/-22，可读 patch 73 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-4 (5 lines); hunks: -214,10 +214,7 @@ def __init__(; symbols: __init__, forward, BailingMoE，涉及 `__init__, forward, BailingMoE`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-4 (5 lines); hunks: -214,10 +214,7 @@ def __init__(; symbols: __init__, forward, BailingMoE
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -214,10 +214,7 @@ def __init__(
+-        logits = F.linear(hidden_states.to(self.weight.dtype), self.weight, None).to(
+-            hidden_states.dtype
+-        )
+-        return logits
++        return F.linear(hidden_states.to(self.weight.dtype), self.weight, None)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-4
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #48781 - [Refactor] utils: Split `common.py` into topic modules and owner packages
+
+- 链接: https://github.com/sgl-project/sglang/pull/48781
+- 状态/时间: merged / 2026-11-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `6b13469f91d6`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 586 个文件，+6036/-5598，可读 patch 13352 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-5 (9 lines); hunks: -50,6 +50,8; -58,7 +60,7。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-5 (9 lines); hunks: -50,6 +50,8; -58,7 +60,7
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -50,6 +50,8 @@
++from sglang.srt.layers.utils.common import add_prefix
++from sglang.srt.layers.utils.layer_list import make_pp_layers
+@@ -58,7 +60,7 @@
+-from sglang.srt.models.utils import WeightsMapper
++from sglang.srt.models.utils import WeightsMapper, bind_or_assign
+@@ -67,8 +69,6 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-5
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #48399 - [Refactor] env: Dispatch on the GPU architecture instead of env vars that restate it
+
+- 链接: https://github.com/sgl-project/sglang/pull/48399
+- 状态/时间: merged / 2026-11-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `27bc1a0615b6`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 111 个文件，+494/-717，可读 patch 3440 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-1 (3 lines); hunks: -9,6 +9,7; -1166,7 +1167,7 @@ def post_load_weights(self, is_nextn=False, weight_names=N...; symbols: post_load_weights，涉及 `post_load_weights`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-1 (3 lines); hunks: -9,6 +9,7; -1166,7 +1167,7 @@ def post_load_weights(self, is_nextn=False, weight_names=N...; symbols: post_load_weights
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -9,6 +9,7 @@
++from sglang.kernels.arch import current_arch
+@@ -1166,7 +1167,7 @@ def post_load_weights(self, is_nextn=False, weight_names=None):
+-                            and not deep_gemm_wrapper.DEEPGEMM_BLACKWELL
++                            and current_arch().is_sm(9)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #48629 - [Perf] models: use fused apply_qk_norm in Exaone, HunYuan-V3, AfMoE, and BailingMoE
+
+- 链接: https://github.com/sgl-project/sglang/pull/48629
+- 状态/时间: merged / 2026-11-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `822e3e2dd1bb`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+64/-57，可读 patch 295 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +12/-13 (25 lines); hunks: -61,7 +61,7; -616,9 +616,11 @@ def __init__(; symbols: __init__, _apply_qk_norm, forward，涉及 `__init__, _apply_qk_norm, forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +12/-13 (25 lines); hunks: -61,7 +61,7; -616,9 +616,11 @@ def __init__(; symbols: __init__, _apply_qk_norm, forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -61,7 +61,7 @@
+-from sglang.srt.models.utils import WeightsMapper, bind_or_assign
++from sglang.srt.models.utils import WeightsMapper, apply_qk_norm, bind_or_assign
+@@ -616,9 +616,11 @@ def __init__(
++        alt_stream: Optional[torch.cuda.Stream] = None,
++        self.alt_stream = alt_stream
+@@ -690,17 +692,6 @@ def __init__(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +12/-13
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #50823 - [Feat] xpu: Consolidate simple XPU enablements
+
+- 链接: https://github.com/sgl-project/sglang/pull/50823
+- 状态/时间: merged / 2026-11-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `2510a8b7bc21`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 12 个文件，+254/-21，可读 patch 450 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-1 (4 lines); hunks: -79,12 +79,14; -107,7 +109,7; symbols: DsV3MLA, __init__，涉及 `DsV3MLA, __init__`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-1 (4 lines); hunks: -79,12 +79,14; -107,7 +109,7; symbols: DsV3MLA, __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -79,12 +79,14 @@
++    is_xpu,
++_is_xpu = is_xpu()
+@@ -107,7 +109,7 @@
+-        if kwargs["rope_scaling"]:
++        if kwargs["rope_scaling"] and not _is_xpu:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #50804 - [Refactor] models: Fix silent failures and prune dead code in srt models and layers (2/4)
+
+- 链接: https://github.com/sgl-project/sglang/pull/50804
+- 状态/时间: merged / 2026-11-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `b1ef3a60797a`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 311 个文件，+3324/-5988，可读 patch 15825 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +23/-116 (139 lines); hunks: -2,7 +2,7; -60,50 +60,30; symbols: DsV3MLA, __init__, is_linear_layer, is_pp_missing_parameter，涉及 `DsV3MLA, __init__, is_linear_layer`；`test/registered/unit/models/test_bailing_moe_linear.py` added +83/-0 (83 lines); hunks: -0,0 +1,83; symbols: _EmbeddingOnlyModel, __init__, TestBailingMoELinearTiedLMHead, setUp，涉及 `_EmbeddingOnlyModel, __init__, TestBailingMoELinearTiedLMHead`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +23/-116 (139 lines); hunks: -2,7 +2,7; -60,50 +60,30; symbols: DsV3MLA, __init__, is_linear_layer, is_pp_missing_parameter
+  - `test/registered/unit/models/test_bailing_moe_linear.py` added +83/-0 (83 lines); hunks: -0,0 +1,83; symbols: _EmbeddingOnlyModel, __init__, TestBailingMoELinearTiedLMHead, setUp
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -2,7 +2,7 @@
+-from typing import Callable, Iterable, Optional, Set, Tuple, Union
++from typing import Iterable, Optional, Set, Tuple, Union
+@@ -60,50 +60,30 @@
++from sglang.srt.models.bailing_moe import BailingMoEGate
+-    get_platform,
+-    get_bool_env_var,
+diff -- test/registered/unit/models/test_bailing_moe_linear.py
+@@ -0,0 +1,83 @@
++"""Unit tests for srt/models/bailing_moe_linear.py."""
++import unittest
++from types import SimpleNamespace
++from unittest.mock import patch
++import torch
++from torch import nn
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +23/-116
+  - tests: `test/registered/unit/models/test_bailing_moe_linear.py` added +83/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_bailing_moe_linear.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #52304 - [Fix] awq: Match modules_to_not_convert against a fused layer's shards
+
+- 链接: https://github.com/sgl-project/sglang/pull/52304
+- 状态/时间: merged / 2026-11-28
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `1840464670c9`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 10 个文件，+580/-19，可读 patch 760 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-0 (2 lines); hunks: -916,6 +916,8 @@ class BailingMoELinearForCausalLM(nn.Module):; symbols: BailingMoELinearForCausalLM，涉及 `BailingMoELinearForCausalLM`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-0 (2 lines); hunks: -916,6 +916,8 @@ class BailingMoELinearForCausalLM(nn.Module):; symbols: BailingMoELinearForCausalLM
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -916,6 +916,8 @@ class BailingMoELinearForCausalLM(nn.Module):
++        # Both attention variants load qkv_proj from one query_key_value.
++        "attention.qkv_proj": ["attention.query_key_value"],
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #54271 - [Doc] cookbook: Browse models by modality and use case from page tags
+
+- 链接: https://github.com/sgl-project/sglang/pull/54271
+- 状态/时间: merged / 2026-12-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx`；关联提交 `ae39f65932c2`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 210 个文件，+1404/-215，可读 patch 3140 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` modified +1/-0 (1 lines); hunks: -2,6 +2,7。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` modified +1/-0 (1 lines); hunks: -2,6 +2,7
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx
+@@ -2,6 +2,7 @@
++modalities: [text]
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` modified +1/-0
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #55842 - [Refactor] layers: Move shared helpers out of model modules to their owners
+
+- 链接: https://github.com/sgl-project/sglang/pull/55842
+- 状态/时间: merged / 2026-12-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `a64280166190`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 57 个文件，+854/-1102，可读 patch 2985 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -37,6 +37,7; -51,7 +52,7。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -37,6 +37,7; -51,7 +52,7
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -37,6 +37,7 @@
++from sglang.srt.layers.qk_norm import apply_qk_norm
+@@ -51,7 +52,7 @@
+-from sglang.srt.layers.utils.common import add_prefix
++from sglang.srt.layers.utils.common import add_prefix, bind_or_assign
+@@ -62,7 +63,7 @@
+-from sglang.srt.models.utils import WeightsMapper, apply_qk_norm, bind_or_assign
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

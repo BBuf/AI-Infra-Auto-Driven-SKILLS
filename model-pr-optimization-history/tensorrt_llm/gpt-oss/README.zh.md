@@ -9,90 +9,91 @@
 | `docs/source/deployment-guide/deployment-guide-for-gpt-oss-on-trtllm.md` | [#10283](https://github.com/NVIDIA/TensorRT-LLM/pull/10283), [#11074](https://github.com/NVIDIA/TensorRT-LLM/pull/11074) |
 | `examples/configs/curated/gpt-oss-120b-latency.yaml` | [#10283](https://github.com/NVIDIA/TensorRT-LLM/pull/10283) |
 | `examples/configs/curated/gpt-oss-120b-throughput.yaml` | [#10283](https://github.com/NVIDIA/TensorRT-LLM/pull/10283) |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp1_conc256.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp2_conc256.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc128.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc1280.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc1536.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc256.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc8.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc1.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc16.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc1792.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc2.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc2048.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc32.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc384.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc4.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc512.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc64.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc640.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc768.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc896.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp2_conc256.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp2_conc4.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc10.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc128.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc384.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc64.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc640.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc896.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc1.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc1024.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc1280.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc16.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc1792.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc2.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc2048.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc32.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc768.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc8.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc128.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc16.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc256.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc32.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc4.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc64.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc8.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp2_conc1280.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp2_conc768.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc1.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc10.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc1536.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc1792.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc2.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc256.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc32.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc4.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc64.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc128.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc16.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc2048.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc384.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc640.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc8.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp1_conc64.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp1_conc8.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp2_conc32.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp2_conc4.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc1024.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc128.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc16.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc32.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc384.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc4.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc8.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp8_conc16.yaml` | 无直接 PR 号提交 |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp8_conc2048.yaml` | 无直接 PR 号提交 |
-| ... | 67 more files omitted from table; all were used for git tracing. |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp1_conc256.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp2_conc256.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc128.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc1280.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc1536.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc256.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc8.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc1.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc16.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc1792.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc2.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc2048.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc32.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc384.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc4.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc512.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc64.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc640.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc768.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc896.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp2_conc256.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp2_conc4.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc10.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc128.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc384.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc64.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc640.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc896.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc1.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc1024.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc1280.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc16.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc1792.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc2.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc2048.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc32.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc768.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc8.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc128.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc16.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc256.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc32.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc4.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc64.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc8.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp2_conc1280.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp2_conc768.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc1.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc10.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc1536.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc1792.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc2.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc256.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc32.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc4.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc64.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc128.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc16.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc2048.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc384.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc640.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc8.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp1_conc64.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp1_conc8.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp2_conc32.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp2_conc4.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc1024.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc128.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc16.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc32.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc384.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc4.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc8.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp8_conc16.yaml` | 未匹配到收录的 PR |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp8_conc2048.yaml` | 未匹配到收录的 PR |
+| ... | 77 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
+- Git 时间线核对至 [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d)（2026-12-07）
 - git 追溯 PR 数: 22
 - 原文档显式引用补充 PR 数: 0
 - 当前文档总 PR 数: 22
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 

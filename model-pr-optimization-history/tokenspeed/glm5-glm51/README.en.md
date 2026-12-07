@@ -4,13 +4,16 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `python/tokenspeed/runtime/configs/glm53_flash_config.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
+| `docs/recipes/glm-5-3-flash.md` | no retained PR matched this path |
+| `docs/recipes/glm-5-3.md` | no retained PR matched this path |
+| `docs/recipes/glm5-glm5-2.md` | no retained PR matched this path |
+| `python/tokenspeed/runtime/configs/glm53_flash_config.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774) |
 | `python/tokenspeed/runtime/layers/attention/kv_cache/hybrid_glm53_flash.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
 | `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/glm53_flash.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
-| `python/tokenspeed/runtime/models/glm5.py` | [#348](https://github.com/lightseekorg/tokenspeed/pull/348), [#509](https://github.com/lightseekorg/tokenspeed/pull/509), [#528](https://github.com/lightseekorg/tokenspeed/pull/528), [#533](https://github.com/lightseekorg/tokenspeed/pull/533), [#554](https://github.com/lightseekorg/tokenspeed/pull/554), [#586](https://github.com/lightseekorg/tokenspeed/pull/586), [#590](https://github.com/lightseekorg/tokenspeed/pull/590), [#599](https://github.com/lightseekorg/tokenspeed/pull/599), [#835](https://github.com/lightseekorg/tokenspeed/pull/835), [#1240](https://github.com/lightseekorg/tokenspeed/pull/1240), [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1840](https://github.com/lightseekorg/tokenspeed/pull/1840) |
-| `python/tokenspeed/runtime/models/glm53_flash.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1429](https://github.com/lightseekorg/tokenspeed/pull/1429) |
-| `python/tokenspeed/runtime/models/glm53_flash_nextn.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
-| `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
+| `python/tokenspeed/runtime/models/glm5.py` | [#348](https://github.com/lightseekorg/tokenspeed/pull/348), [#509](https://github.com/lightseekorg/tokenspeed/pull/509), [#528](https://github.com/lightseekorg/tokenspeed/pull/528), [#533](https://github.com/lightseekorg/tokenspeed/pull/533), [#554](https://github.com/lightseekorg/tokenspeed/pull/554), [#586](https://github.com/lightseekorg/tokenspeed/pull/586), [#590](https://github.com/lightseekorg/tokenspeed/pull/590), [#599](https://github.com/lightseekorg/tokenspeed/pull/599), [#835](https://github.com/lightseekorg/tokenspeed/pull/835), [#1240](https://github.com/lightseekorg/tokenspeed/pull/1240), [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1840](https://github.com/lightseekorg/tokenspeed/pull/1840), ... (18 total) |
+| `python/tokenspeed/runtime/models/glm53_flash.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1429](https://github.com/lightseekorg/tokenspeed/pull/1429), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997), [#3018](https://github.com/lightseekorg/tokenspeed/pull/3018), [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069), [#4094](https://github.com/lightseekorg/tokenspeed/pull/4094) |
+| `python/tokenspeed/runtime/models/glm53_flash_nextn.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774), [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069) |
+| `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#3018](https://github.com/lightseekorg/tokenspeed/pull/3018), [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069), [#4259](https://github.com/lightseekorg/tokenspeed/pull/4259) |
 | `test/agentic_benchmark/glm5.2/tokenspeed/agentic_bench.sh` | [#532](https://github.com/lightseekorg/tokenspeed/pull/532) |
 | `test/agentic_benchmark/glm5.2/tokenspeed/collect_outputs.py` | [#532](https://github.com/lightseekorg/tokenspeed/pull/532) |
 | `test/agentic_benchmark/glm5.2/tokenspeed/configs/attn_tp4_moe_ep4.sh` | [#532](https://github.com/lightseekorg/tokenspeed/pull/532) |
@@ -24,23 +27,33 @@
 | `test/agentic_benchmark/glm5.2/trtllm/configs/attn_tp8_moe_ep8.yaml` | [#532](https://github.com/lightseekorg/tokenspeed/pull/532) |
 | `test/agentic_benchmark/glm5.2/trtllm/configs/attn_tp8_moe_tp8.yaml` | [#532](https://github.com/lightseekorg/tokenspeed/pull/532) |
 | `test/ci/eval/glm-5.2-nvfp4-mtp-evalscope-aime26.yaml` | [#572](https://github.com/lightseekorg/tokenspeed/pull/572), [#1942](https://github.com/lightseekorg/tokenspeed/pull/1942) |
-| `test/ci/eval/glm-5.3-flash-fp8-mtp-evalscope-aime26-amd.yaml` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
 | `test/ci/eval/glm-5.3-flash-fp8-mtp-evalscope-aime26.yaml` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1581](https://github.com/lightseekorg/tokenspeed/pull/1581) |
-| `test/runtime/models/test_glm53_flash_models.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1429](https://github.com/lightseekorg/tokenspeed/pull/1429) |
+| `test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml` | [#4154](https://github.com/lightseekorg/tokenspeed/pull/4154) |
+| `test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml` | [#4154](https://github.com/lightseekorg/tokenspeed/pull/4154) |
+| `test/runtime/models/test_glm53_flash_models.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1429](https://github.com/lightseekorg/tokenspeed/pull/1429), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774), [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069), [#4094](https://github.com/lightseekorg/tokenspeed/pull/4094) |
 | `test/runtime/test_glm53_flash_cache_pool.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
 | `test/runtime/test_glm53_flash_cache_spec.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
-| `test/runtime/test_glm53_flash_config.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
+| `test/runtime/test_glm53_flash_config.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774) |
+| `test/runtime/test_glm53_flash_indexer_wk_loading.py` | [#3018](https://github.com/lightseekorg/tokenspeed/pull/3018) |
+| `test/runtime/test_glm5_decode_prologue.py` | [#4094](https://github.com/lightseekorg/tokenspeed/pull/4094), [#4245](https://github.com/lightseekorg/tokenspeed/pull/4245) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md` | [#4123](https://github.com/lightseekorg/tokenspeed/pull/4123) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json` | [#4123](https://github.com/lightseekorg/tokenspeed/pull/4123) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json` | [#4123](https://github.com/lightseekorg/tokenspeed/pull/4123) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json` | [#4123](https://github.com/lightseekorg/tokenspeed/pull/4123) |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/dsa.json` | [#1721](https://github.com/lightseekorg/tokenspeed/pull/1721) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/gemm.json` | no retained PR matched this path |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/kda.json` | [#1721](https://github.com/lightseekorg/tokenspeed/pull/1721) |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/moe.json` | [#1723](https://github.com/lightseekorg/tokenspeed/pull/1723) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/residual.json` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 20
+- Git timeline checked through [43493ad44cd7](https://github.com/lightseekorg/tokenspeed/commit/43493ad44cd7ae7246d04e2bff9548f9c23250df) on 2026-12-07
+- Git-traced PRs: 32
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 20
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 32
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -66,6 +79,18 @@
 | 2026-09-23 | [#1723](https://github.com/lightseekorg/tokenspeed/pull/1723) | merged | ci(amd-kernel): Add GLM 5.3 Flash MoE Kernel Benchmarks | `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/moe.json` |
 | 2026-09-28 | [#1840](https://github.com/lightseekorg/tokenspeed/pull/1840) | merged | fix(glm5): pass explicit batch invariance to DSA top-k | `python/tokenspeed/runtime/models/glm5.py` |
 | 2026-10-03 | [#1942](https://github.com/lightseekorg/tokenspeed/pull/1942) | merged | ci: make glm-5.2 nvfp4 aime26 eval manual only | `test/ci/eval/glm-5.2-nvfp4-mtp-evalscope-aime26.yaml` |
+| 2026-10-30 | [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774) | merged | fix(glm53): honor checkpoint MTP index sharing | `test/runtime/models/test_glm53_flash_models.py`, `python/tokenspeed/runtime/models/glm53_flash.py`, `python/tokenspeed/runtime/configs/glm53_flash_config.py` |
+| 2026-11-04 | [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986) | merged | refactor(models): move DSV4.1, GLM-5.3-Flash, MiniMax-M3 and Inkling MLPs onto GatedMLP | `python/tokenspeed/runtime/models/glm53_flash.py` |
+| 2026-11-04 | [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997) | merged | refactor(moe): share one MoE block forward across DSV3, GLM-5.3-Flash and MiniMax-M3 | `python/tokenspeed/runtime/models/glm53_flash.py` |
+| 2026-11-06 | [#3018](https://github.com/lightseekorg/tokenspeed/pull/3018) | merged | fix(glm53-flash): dequantize an FP8 indexer wk into the fused projection | `python/tokenspeed/runtime/models/glm5.py`, `python/tokenspeed/runtime/models/glm53_flash.py`, `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` |
+| 2026-12-01 | [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069) | merged | fix(amd): serve Quark MXFP4 GLM-5.3 checkpoints with block-FP8 layers | `test/runtime/models/test_glm53_flash_models.py`, `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py`, `python/tokenspeed/runtime/models/glm53_flash_nextn.py` |
+| 2026-12-03 | [#4123](https://github.com/lightseekorg/tokenspeed/pull/4123) | merged | ci(amd-kernel): add GLM-5.3 gfx950 benchmarks | `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json` |
+| 2026-12-03 | [#4154](https://github.com/lightseekorg/tokenspeed/pull/4154) | merged | ci: gate the AMD Quark GLM-5.3 checkpoints on gfx950 | `test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml`, `test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml` |
+| 2026-12-04 | [#4094](https://github.com/lightseekorg/tokenspeed/pull/4094) | merged | perf(gfx950): faster GLM-5.3 DSA decode attention and MLA prologue | `python/tokenspeed/runtime/models/glm5.py`, `python/tokenspeed/runtime/models/glm53_flash.py`, `test/runtime/models/test_glm53_flash_models.py` |
+| 2026-12-05 | [#4241](https://github.com/lightseekorg/tokenspeed/pull/4241) | merged | perf(gfx950): producer-quantized FP8 rows for GLM-5.3's block-FP8 projections | `python/tokenspeed/runtime/models/glm5.py` |
+| 2026-12-05 | [#4255](https://github.com/lightseekorg/tokenspeed/pull/4255) | merged | feat(glm5): padded prefill replay graphs for GLM-MoE-DSA | `python/tokenspeed/runtime/models/glm5.py` |
+| 2026-12-05 | [#4245](https://github.com/lightseekorg/tokenspeed/pull/4245) | merged | perf(gfx950): faster GLM-5.3 DSA indexer decode and prefill | `python/tokenspeed/runtime/models/glm5.py`, `test/runtime/test_glm5_decode_prologue.py` |
+| 2026-12-06 | [#4259](https://github.com/lightseekorg/tokenspeed/pull/4259) | merged | perf(glm5): faster MTP draft step; fix the NextN draft embedding under TP | `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -653,6 +678,420 @@ diff -- test/ci/eval/glm-5.2-nvfp4-mtp-evalscope-aime26.yaml
 - Extracted files (not manually reviewed):
   - tests: `test/ci/eval/glm-5.2-nvfp4-mtp-evalscope-aime26.yaml` modified +0/-1
 - Risk and verification: The diff ships test coverage in `test/ci/eval/glm-5.2-nvfp4-mtp-evalscope-aime26.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #2774 - fix(glm53): honor checkpoint MTP index sharing
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/2774
+- Status/date: merged / 2026-10-30
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/configs/glm53_flash_config.py`, `python/tokenspeed/runtime/models/glm53_flash.py`, `python/tokenspeed/runtime/models/glm53_flash_nextn.py`, `test/runtime/models/test_glm53_flash_models.py`, `test/runtime/test_glm53_flash_config.py`; associated commits `37e1b1f873c8`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +124/-1, 189 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/runtime/models/test_glm53_flash_models.py` modified +108/-0 (108 lines); hunks: -14,8 +14,14; -447,6 +453,108 @@ def test_text_and_nextn_model_hierarchies(monkeypatch) ->...; symbols: test_text_and_nextn_model_hierarchies, test_nextn_reuses_first_draft_selection_only_when_configured, select_topk, sparse_attention, touching `test_text_and_nextn_model_hierarchies, test_nextn_reuses_first_draft_selection_only_when_configured, select_topk`; `python/tokenspeed/runtime/models/glm53_flash.py` modified +3/-0 (3 lines); hunks: -1276,6 +1276,9 @@ def __init__(; symbols: __init__, touching `__init__`; `python/tokenspeed/runtime/configs/glm53_flash_config.py` modified +2/-0 (2 lines); hunks: -128,6 +128,7 @@ def __init__(; -242,6 +243,7 @@ def __init__(; symbols: __init__, touching `__init__`; `python/tokenspeed/runtime/models/glm53_flash_nextn.py` modified +1/-0 (1 lines); hunks: -151,6 +151,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `test/runtime/models/test_glm53_flash_models.py` modified +108/-0 (108 lines); hunks: -14,8 +14,14; -447,6 +453,108 @@ def test_text_and_nextn_model_hierarchies(monkeypatch) ->...; symbols: test_text_and_nextn_model_hierarchies, test_nextn_reuses_first_draft_selection_only_when_configured, select_topk, sparse_attention
+  - `python/tokenspeed/runtime/models/glm53_flash.py` modified +3/-0 (3 lines); hunks: -1276,6 +1276,9 @@ def __init__(; symbols: __init__
+  - `python/tokenspeed/runtime/configs/glm53_flash_config.py` modified +2/-0 (2 lines); hunks: -128,6 +128,7 @@ def __init__(; -242,6 +243,7 @@ def __init__(; symbols: __init__
+  - `python/tokenspeed/runtime/models/glm53_flash_nextn.py` modified +1/-0 (1 lines); hunks: -151,6 +151,7 @@ def __init__(; symbols: __init__
+  - `test/runtime/test_glm53_flash_config.py` modified +10/-1 (11 lines); hunks: -94,13 +94,18 @@ def test_top_level_materializes_text_and_vision(self):; -123,6 +128,10 @@ def test_legacy_checkpoint_metadata_loads_canonical_config(...; symbols: test_top_level_materializes_text_and_vision, test_legacy_checkpoint_metadata_loads_canonical_config, test_vision_swiglu_limit_precedence
+- Key code excerpts:
+
+```diff
+diff -- test/runtime/models/test_glm53_flash_models.py
+@@ -14,8 +14,14 @@
++from tokenspeed.runtime.execution.context import ForwardContext
++from tokenspeed.runtime.execution.drafter.eagle import Eagle
++from tokenspeed.runtime.execution.forward_batch_info import ForwardMode
++from tokenspeed.runtime.execution.output_layout import ForwardOutputLayout
++from tokenspeed.runtime.layers.attention.backends.base import SparseTopKShare
++from tokenspeed.runtime.layers.dense import unquant
+diff -- python/tokenspeed/runtime/models/glm53_flash.py
+@@ -1276,6 +1276,9 @@ def __init__(
++            if is_nextn and config.index_share_for_mtp_iteration:
++                # Later draft steps reuse the first step's sparse selection.
++                self.self_attn.skip_indexer_topk = True
+diff -- python/tokenspeed/runtime/configs/glm53_flash_config.py
+@@ -128,6 +128,7 @@ def __init__(
++        index_share_for_mtp_iteration: bool = False,
+@@ -242,6 +243,7 @@ def __init__(
++        self.index_share_for_mtp_iteration = index_share_for_mtp_iteration
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/runtime/models/test_glm53_flash_models.py` modified +108/-0; `test/runtime/test_glm53_flash_config.py` modified +10/-1
+  - runtime: `python/tokenspeed/runtime/models/glm53_flash.py` modified +3/-0; `python/tokenspeed/runtime/configs/glm53_flash_config.py` modified +2/-0; `python/tokenspeed/runtime/models/glm53_flash_nextn.py` modified +1/-0
+- Risk and verification: The selected diff files include tests in `test/runtime/models/test_glm53_flash_models.py`, `test/runtime/test_glm53_flash_config.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #2986 - refactor(models): move DSV4.1, GLM-5.3-Flash, MiniMax-M3 and Inkling MLPs onto GatedMLP
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/2986
+- Status/date: merged / 2026-11-04
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/glm53_flash.py`; associated commits `17f57c78a666`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 19 files, +197/-270, 828 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/glm53_flash.py` modified +18/-62 (80 lines); hunks: -36,7 +36,7; -66,6 +66,7; symbols: Glm53FlashIndexerOutput, Glm53FlashMLP, __init__, forward, touching `Glm53FlashIndexerOutput, Glm53FlashMLP, __init__`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/glm53_flash.py` modified +18/-62 (80 lines); hunks: -36,7 +36,7; -66,6 +66,7; symbols: Glm53FlashIndexerOutput, Glm53FlashMLP, __init__, forward
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm53_flash.py
+@@ -36,7 +36,7 @@
+-from tokenspeed_kernel.ops.activation.triton import rmsnorm_gated_sigmoid, silu_and_mul
++from tokenspeed_kernel.ops.activation.triton import rmsnorm_gated_sigmoid
+@@ -66,6 +66,7 @@
++from tokenspeed.runtime.layers.mlp import GatedMLP, gated_activation
+@@ -391,60 +392,6 @@ class Glm53FlashIndexerOutput:
+-class Glm53FlashMLP(nn.Module):
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/glm53_flash.py` modified +18/-62
+- Risk and verification: Runtime changes concentrate in `python/tokenspeed/runtime/models/glm53_flash.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #2997 - refactor(moe): share one MoE block forward across DSV3, GLM-5.3-Flash and MiniMax-M3
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/2997
+- Status/date: merged / 2026-11-04
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/glm53_flash.py`; associated commits `0158b47b8e80`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +381/-185, 804 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/glm53_flash.py` modified +17/-17 (34 lines); hunks: -72,6 +72,7; -85,7 +86,6; symbols: Glm53FlashIndexerOutput, Glm53FlashMoE, __init__, touching `Glm53FlashIndexerOutput, Glm53FlashMoE, __init__`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/glm53_flash.py` modified +17/-17 (34 lines); hunks: -72,6 +72,7; -85,7 +86,6; symbols: Glm53FlashIndexerOutput, Glm53FlashMoE, __init__
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm53_flash.py
+@@ -72,6 +72,7 @@
++from tokenspeed.runtime.layers.moe.block import MoEBlock, MoEBlockFusion
+@@ -85,7 +86,6 @@
+-    DeepseekV3MoE,
+@@ -104,7 +104,6 @@
+-from tokenspeed.runtime.utils.cuda_stream import StreamFork
+@@ -392,7 +391,7 @@ class Glm53FlashIndexerOutput:
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/glm53_flash.py` modified +17/-17
+- Risk and verification: Runtime changes concentrate in `python/tokenspeed/runtime/models/glm53_flash.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #3018 - fix(glm53-flash): dequantize an FP8 indexer wk into the fused projection
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/3018
+- Status/date: merged / 2026-11-06
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/glm5.py`, `python/tokenspeed/runtime/models/glm53_flash.py`, `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py`, `test/runtime/test_glm53_flash_indexer_wk_loading.py`; associated commits `4f33edb7e5b5`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +194/-163, 429 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/glm5.py` modified +57/-141 (198 lines); hunks: -1799,6 +1799,57 @@ def pad_fused_qkv_a_proj_weight_for_fp8_blockscale(attn)...; -1856,144 +1907,6 @@ def end_weight_update(self) -> None:; symbols: pad_fused_qkv_a_proj_weight_for_fp8_blockscale, load_fused_indexer_projection, GlmMoeDsaForCausalLM, end_weight_update, touching `pad_fused_qkv_a_proj_weight_for_fp8_blockscale, load_fused_indexer_projection, GlmMoeDsaForCausalLM`; `python/tokenspeed/runtime/models/glm53_flash.py` modified +19/-19 (38 lines); hunks: -94,6 +94,7; -1535,6 +1536,7 @@ def load_glm53_flash_text_weights(; symbols: load_glm53_flash_text_weights, Glm53FlashForCausalLM, touching `load_glm53_flash_text_weights, Glm53FlashForCausalLM`; `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +7/-3 (10 lines); hunks: -53,6 +53,7; -311,13 +312,16 @@ def load_weights(self, weights: Iterable[tuple[str, torch....; symbols: load_weights, touching `load_weights`; `test/runtime/test_glm53_flash_indexer_wk_loading.py` added +111/-0 (111 lines); hunks: -0,0 +1,111; symbols: _param, _fused_loader, _Indexer, __init__, touching `_param, _fused_loader, _Indexer`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/glm5.py` modified +57/-141 (198 lines); hunks: -1799,6 +1799,57 @@ def pad_fused_qkv_a_proj_weight_for_fp8_blockscale(attn)...; -1856,144 +1907,6 @@ def end_weight_update(self) -> None:; symbols: pad_fused_qkv_a_proj_weight_for_fp8_blockscale, load_fused_indexer_projection, GlmMoeDsaForCausalLM, end_weight_update
+  - `python/tokenspeed/runtime/models/glm53_flash.py` modified +19/-19 (38 lines); hunks: -94,6 +94,7; -1535,6 +1536,7 @@ def load_glm53_flash_text_weights(; symbols: load_glm53_flash_text_weights, Glm53FlashForCausalLM
+  - `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +7/-3 (10 lines); hunks: -53,6 +53,7; -311,13 +312,16 @@ def load_weights(self, weights: Iterable[tuple[str, torch....; symbols: load_weights
+  - `test/runtime/test_glm53_flash_indexer_wk_loading.py` added +111/-0 (111 lines); hunks: -0,0 +1,111; symbols: _param, _fused_loader, _Indexer, __init__
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm5.py
+@@ -1799,6 +1799,57 @@ def pad_fused_qkv_a_proj_weight_for_fp8_blockscale(attn) -> None:
++def load_fused_indexer_projection(
++    name: str,
++    loaded_weight: torch.Tensor,
++    *,
++    params_dict: dict[str, torch.Tensor],
++    modules_dict: dict[str, nn.Module],
+diff -- python/tokenspeed/runtime/models/glm53_flash.py
+@@ -94,6 +94,7 @@
++    load_fused_indexer_projection,
+@@ -1535,6 +1536,7 @@ def load_glm53_flash_text_weights(
++    pending_fp8_wk: dict[str, dict[str, torch.Tensor]] = {}
+@@ -1579,25 +1581,17 @@ def load_glm53_flash_text_weights(
+-            if name.endswith(".weight"):
+-                if ".indexer.wk." in name:
+diff -- python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py
+@@ -53,6 +53,7 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/glm5.py` modified +57/-141; `python/tokenspeed/runtime/models/glm53_flash.py` modified +19/-19; `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +7/-3
+  - tests: `test/runtime/test_glm53_flash_indexer_wk_loading.py` added +111/-0
+- Risk and verification: The selected diff files include tests in `test/runtime/test_glm53_flash_indexer_wk_loading.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4069 - fix(amd): serve Quark MXFP4 GLM-5.3 checkpoints with block-FP8 layers
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4069
+- Status/date: merged / 2026-12-01
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/glm5.py`, `python/tokenspeed/runtime/models/glm53_flash.py`, `python/tokenspeed/runtime/models/glm53_flash_nextn.py`, `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py`, `test/runtime/models/test_glm53_flash_models.py`; associated commits `8baef5a601d1`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 18 files, +1006/-60, 1681 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/runtime/models/test_glm53_flash_models.py` modified +61/-0 (61 lines); hunks: -25,6 +25,7; -360,6 +361,28 @@ def test_glm53_flash_vision_loader_routes_checkpoint_weight...; symbols: test_glm53_flash_vision_loader_routes_checkpoint_weights, test_quark_block_fp8_scales_reach_the_text_loader_renamed, test_kda_checkpoint_input_weights_load_into_one_projection, test_nextn_checkpoint_prefix_preserves_bf16_kv_b_projection, touching `test_glm53_flash_vision_loader_routes_checkpoint_weights, test_quark_block_fp8_scales_reach_the_text_loader_renamed, test_kda_checkpoint_input_weights_load_into_one_projection`; `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +11/-0 (11 lines); hunks: -39,6 +39,9; -56,6 +59,9; symbols: GlmMoeDsaModelNextN, forward, _nextn_param, load_weights, touching `GlmMoeDsaModelNextN, forward, _nextn_param`; `python/tokenspeed/runtime/models/glm53_flash_nextn.py` modified +9/-0 (9 lines); hunks: -40,6 +40,9; -255,6 +258,12 @@ def checkpoint_weight_name_filter(self, name: str) -> bool:; symbols: checkpoint_weight_name_filter, load_weights, nextn_weights, touching `checkpoint_weight_name_filter, load_weights, nextn_weights`; `python/tokenspeed/runtime/models/glm5.py` modified +8/-0 (8 lines); hunks: -84,6 +84,9; -2423,6 +2426,11 @@ def end_weight_update(self) -> None:; symbols: end_weight_update, load_weights, touching `end_weight_update, load_weights`.
+- Code diff details:
+  - `test/runtime/models/test_glm53_flash_models.py` modified +61/-0 (61 lines); hunks: -25,6 +25,7; -360,6 +361,28 @@ def test_glm53_flash_vision_loader_routes_checkpoint_weight...; symbols: test_glm53_flash_vision_loader_routes_checkpoint_weights, test_quark_block_fp8_scales_reach_the_text_loader_renamed, test_kda_checkpoint_input_weights_load_into_one_projection, test_nextn_checkpoint_prefix_preserves_bf16_kv_b_projection
+  - `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +11/-0 (11 lines); hunks: -39,6 +39,9; -56,6 +59,9; symbols: GlmMoeDsaModelNextN, forward, _nextn_param, load_weights
+  - `python/tokenspeed/runtime/models/glm53_flash_nextn.py` modified +9/-0 (9 lines); hunks: -40,6 +40,9; -255,6 +258,12 @@ def checkpoint_weight_name_filter(self, name: str) -> bool:; symbols: checkpoint_weight_name_filter, load_weights, nextn_weights
+  - `python/tokenspeed/runtime/models/glm5.py` modified +8/-0 (8 lines); hunks: -84,6 +84,9; -2423,6 +2426,11 @@ def end_weight_update(self) -> None:; symbols: end_weight_update, load_weights
+  - `python/tokenspeed/runtime/models/glm53_flash.py` modified +8/-0 (8 lines); hunks: -76,6 +76,9; -1841,6 +1844,11 @@ def post_load_weights(self) -> None:; symbols: post_load_weights, load_weights
+- Key code excerpts:
+
+```diff
+diff -- test/runtime/models/test_glm53_flash_models.py
+@@ -25,6 +25,7 @@
++from tokenspeed.runtime.layers.quantization.mxfp4 import Mxfp4Config
+@@ -360,6 +361,28 @@ def test_glm53_flash_vision_loader_routes_checkpoint_weights(monkeypatch) -> Non
++def test_quark_block_fp8_scales_reach_the_text_loader_renamed(monkeypatch) -> None:
++    """Quark stores block-FP8 scales as ``weight_scale``; the text loader
++    reads ``weight_scale_inv``."""
++    o_proj = "model.language_model.layers.3.self_attn.o_proj"
+diff -- python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py
+@@ -39,6 +39,9 @@
++from tokenspeed.runtime.layers.quantization.mxfp4 import (
++    preprocess_mxfp4_checkpoint_weights,
++)
+@@ -56,6 +59,9 @@
++    # Quark MXFP4 checkpoints list the draft layer's block-FP8 attention
++    # modules by checkpoint name (``model.layers.78.self_attn.*``).
+diff -- python/tokenspeed/runtime/models/glm53_flash_nextn.py
+@@ -40,6 +40,9 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/runtime/models/test_glm53_flash_models.py` modified +61/-0
+  - runtime: `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +11/-0; `python/tokenspeed/runtime/models/glm53_flash_nextn.py` modified +9/-0; `python/tokenspeed/runtime/models/glm5.py` modified +8/-0; `python/tokenspeed/runtime/models/glm53_flash.py` modified +8/-0
+- Risk and verification: The selected diff files include tests in `test/runtime/models/test_glm53_flash_models.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4123 - ci(amd-kernel): add GLM-5.3 gfx950 benchmarks
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4123
+- Status/date: merged / 2026-12-03
+- Trace source: `git log --name-only -- <model-files>` found it through `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json`; associated commits `b2a18c76279b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 12 files, +961/-42, 1244 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json` added +148/-0 (148 lines); hunks: -0,0 +1,148; `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json` added +145/-0 (145 lines); hunks: -0,0 +1,145; `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json` added +81/-0 (81 lines); hunks: -0,0 +1,81; `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md` added +55/-0 (55 lines); hunks: -0,0 +1,55.
+- Code diff details:
+  - `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json` added +148/-0 (148 lines); hunks: -0,0 +1,148
+  - `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json` added +145/-0 (145 lines); hunks: -0,0 +1,145
+  - `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json` added +81/-0 (81 lines); hunks: -0,0 +1,81
+  - `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md` added +55/-0 (55 lines); hunks: -0,0 +1,55
+- Key code excerpts:
+
+```diff
+diff -- tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json
+@@ -0,0 +1,148 @@
++{
++  "schema_version": 1,
++  "common_parameters": {
++    "model_profile": "glm53_tp4",
++    "dtype": "bfloat16",
++    "kv_cache_dtype": "float8_e4m3fn",
+diff -- tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json
+@@ -0,0 +1,145 @@
++{
++  "schema_version": 1,
++  "common_parameters": {
++    "num_experts": 256,
++    "num_local_experts": 256,
++    "topk": 8,
+diff -- tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json
+@@ -0,0 +1,81 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json` added +148/-0; `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json` added +145/-0; `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json` added +81/-0; `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md` added +55/-0
+- Risk and verification: Runtime changes concentrate in `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #4154 - ci: gate the AMD Quark GLM-5.3 checkpoints on gfx950
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4154
+- Status/date: merged / 2026-12-03
+- Trace source: `git log --name-only -- <model-files>` found it through `test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml`, `test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml`; associated commits `6da51ecedbb5`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +72/-10, 126 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml` added +60/-0 (60 lines); hunks: -0,0 +1,60; `test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml` renamed +9/-8 (17 lines); hunks: -1,5 +1,5; -20,14 +20,15 @@ install:.
+- Code diff details:
+  - `test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml` added +60/-0 (60 lines); hunks: -0,0 +1,60
+  - `test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml` renamed +9/-8 (17 lines); hunks: -1,5 +1,5; -20,14 +20,15 @@ install:
+- Key code excerpts:
+
+```diff
+diff -- test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml
+@@ -0,0 +1,60 @@
++api_version: ci.tokenspeed.io/v1
++name: eval-glm-5.3-mxfp4-mtp-gsm8k-amd
++type: eval
++workflow_stage: model-test
++# Not on pull requests: a run holds a 4-GPU MI35x runner for about 12 minutes.
++triggers:
+diff -- test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml
+@@ -1,5 +1,5 @@
+-name: eval-glm-5.3-flash-fp8-mtp-aime26-amd
++name: eval-glm-5.3-flash-mxfp4-mtp-aime26-amd
+@@ -20,14 +20,15 @@ install:
+-    --model zai-org/GLM-5.3-Flash
+-    --served-model-name glm-5.3-flash-fp8-mtp
++    --model amd/GLM-5.3-Flash-Quark-MXFP4
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml` added +60/-0; `test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml` renamed +9/-8
+- Risk and verification: The selected diff files include tests in `test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml`, `test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4094 - perf(gfx950): faster GLM-5.3 DSA decode attention and MLA prologue
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4094
+- Status/date: merged / 2026-12-04
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/glm5.py`, `python/tokenspeed/runtime/models/glm53_flash.py`, `test/runtime/models/test_glm53_flash_models.py`, `test/runtime/test_glm5_decode_prologue.py`; associated commits `eb83435e622c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 23 files, +2567/-170, 3416 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/glm5.py` modified +121/-9 (130 lines); hunks: -37,12 +37,17; -193,6 +198,9 @@ class GlmDsaPrefillTopK:; symbols: GlmDsaPrefillTopK, _compute_prefill_topk_indices_portable, _index_launch_prologue, _absorbing_decode_prologue, touching `GlmDsaPrefillTopK, _compute_prefill_topk_indices_portable, _index_launch_prologue`; `python/tokenspeed/runtime/models/glm53_flash.py` modified +5/-0 (5 lines); hunks: -37,6 +37,7; -1191,6 +1192,10 @@ def _compute_prefill_topk_indices(; symbols: _compute_prefill_topk_indices, touching `_compute_prefill_topk_indices`; `test/runtime/models/test_glm53_flash_models.py` modified +3/-0 (3 lines); hunks: -678,6 +678,9 @@ def test_nextn_keeps_flat_kv_prefill_slots_when_compacting_t...; symbols: test_nextn_keeps_flat_kv_prefill_slots_when_compacting_topk, touching `test_nextn_keeps_flat_kv_prefill_slots_when_compacting_topk`; `test/runtime/test_glm5_decode_prologue.py` added +165/-0 (165 lines); hunks: -0,0 +1,165; symbols: _attention, _ctx, _rows, test_one_launch_decode_prologue_matches_absorption_then_prologue, touching `_attention, _ctx, _rows`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/glm5.py` modified +121/-9 (130 lines); hunks: -37,12 +37,17; -193,6 +198,9 @@ class GlmDsaPrefillTopK:; symbols: GlmDsaPrefillTopK, _compute_prefill_topk_indices_portable, _index_launch_prologue, _absorbing_decode_prologue
+  - `python/tokenspeed/runtime/models/glm53_flash.py` modified +5/-0 (5 lines); hunks: -37,6 +37,7; -1191,6 +1192,10 @@ def _compute_prefill_topk_indices(; symbols: _compute_prefill_topk_indices
+  - `test/runtime/models/test_glm53_flash_models.py` modified +3/-0 (3 lines); hunks: -678,6 +678,9 @@ def test_nextn_keeps_flat_kv_prefill_slots_when_compacting_t...; symbols: test_nextn_keeps_flat_kv_prefill_slots_when_compacting_topk
+  - `test/runtime/test_glm5_decode_prologue.py` added +165/-0 (165 lines); hunks: -0,0 +1,165; symbols: _attention, _ctx, _rows, test_one_launch_decode_prologue_matches_absorption_then_prologue
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm5.py
+@@ -37,12 +37,17 @@
+-from tokenspeed_kernel.ops.attention.dsv41.triton import mla_query_absorb_folds
++from tokenspeed_kernel.ops.attention.dsv41.triton import (
++    mla_absorb_prologue_folds,
++    mla_absorb_rope_set_kv_buffer,
++    mla_query_absorb_folds,
++)
+diff -- python/tokenspeed/runtime/models/glm53_flash.py
+@@ -37,6 +37,7 @@
++from tokenspeed_kernel.ops.attention.dsa.triton import workspace_topk_to_global_slots
+@@ -1191,6 +1192,10 @@ def _compute_prefill_topk_indices(
++            topk_slots=workspace_topk_to_global_slots(
++                workspace_indices=selected.workspace_indices,
++                kv_workspace_slots=selected.kv_workspace_slots,
++            ),
+diff -- test/runtime/models/test_glm53_flash_models.py
+@@ -678,6 +678,9 @@ def test_nextn_keeps_flat_kv_prefill_slots_when_compacting_topk() -> None:
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/glm5.py` modified +121/-9; `python/tokenspeed/runtime/models/glm53_flash.py` modified +5/-0
+  - tests: `test/runtime/models/test_glm53_flash_models.py` modified +3/-0; `test/runtime/test_glm5_decode_prologue.py` added +165/-0
+- Risk and verification: The selected diff files include tests in `test/runtime/models/test_glm53_flash_models.py`, `test/runtime/test_glm5_decode_prologue.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4241 - perf(gfx950): producer-quantized FP8 rows for GLM-5.3's block-FP8 projections
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4241
+- Status/date: merged / 2026-12-05
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/glm5.py`; associated commits `408d4a9eb282`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 17 files, +986/-26, 1452 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/glm5.py` modified +126/-12 (138 lines); hunks: -49,6 +49,7; -83,6 +84,11; symbols: forward, forward_dsa_core, touching `forward, forward_dsa_core`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/glm5.py` modified +126/-12 (138 lines); hunks: -49,6 +49,7; -83,6 +84,11; symbols: forward, forward_dsa_core
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm5.py
+@@ -49,6 +49,7 @@
++from tokenspeed_kernel.ops.communication.iris import fp8_group_quantize_into
+@@ -83,6 +84,11 @@
++from tokenspeed.runtime.layers.dense.fp8 import (
++    GroupFp8Rows,
++    apply_on_rows,
++    takes_group_fp8_rows,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/glm5.py` modified +126/-12
+- Risk and verification: Runtime changes concentrate in `python/tokenspeed/runtime/models/glm5.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #4255 - feat(glm5): padded prefill replay graphs for GLM-MoE-DSA
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4255
+- Status/date: merged / 2026-12-05
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/glm5.py`; associated commits `2c665a674e9f`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +264/-17, 385 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/glm5.py` modified +50/-10 (60 lines); hunks: -2359,7 +2359,6 @@ def input_takes_group_fp8_rows(self, rows: int) -> bool:; -2369,18 +2368,21 @@ def forward(; symbols: input_takes_group_fp8_rows, forward, touching `input_takes_group_fp8_rows, forward`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/glm5.py` modified +50/-10 (60 lines); hunks: -2359,7 +2359,6 @@ def input_takes_group_fp8_rows(self, rows: int) -> bool:; -2369,18 +2368,21 @@ def forward(; symbols: input_takes_group_fp8_rows, forward
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm5.py
+@@ -2359,7 +2359,6 @@ def input_takes_group_fp8_rows(self, rows: int) -> bool:
+-    @break_point
+@@ -2369,18 +2368,21 @@ def forward(
+-        """GLM-5 DSA attention, one COARSE breakable-graph break point.
++        """GLM-5 DSA attention with a NARROW prefill-graph break.
+-        Like DeepSeek V4.1 it does cache-group writes, a data-dependent indexer
+-        -> top-k stage and the FlashMLA sparse kernel (plus pre-attn
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/glm5.py` modified +50/-10
+- Risk and verification: Runtime changes concentrate in `python/tokenspeed/runtime/models/glm5.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #4245 - perf(gfx950): faster GLM-5.3 DSA indexer decode and prefill
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4245
+- Status/date: merged / 2026-12-05
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/glm5.py`, `test/runtime/test_glm5_decode_prologue.py`; associated commits `1047630abb6f`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 23 files, +3576/-236, 4707 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/glm5.py` modified +184/-22 (206 lines); hunks: -29,6 +29,7; -48,12 +49,15; symbols: _prefill_query_requests, scorers_take_quantized_index_queries, GlmDsaIndexerOutput, query_rows, touching `_prefill_query_requests, scorers_take_quantized_index_queries, GlmDsaIndexerOutput`; `test/runtime/test_glm5_decode_prologue.py` modified +5/-3 (8 lines); hunks: -57,16 +57,18 @@ def _attention(*, absorption_kernel_plan) -> glm5.GlmMoeDsaA...; symbols: _attention, touching `_attention`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/glm5.py` modified +184/-22 (206 lines); hunks: -29,6 +29,7; -48,12 +49,15; symbols: _prefill_query_requests, scorers_take_quantized_index_queries, GlmDsaIndexerOutput, query_rows
+  - `test/runtime/test_glm5_decode_prologue.py` modified +5/-3 (8 lines); hunks: -57,16 +57,18 @@ def _attention(*, absorption_kernel_plan) -> glm5.GlmMoeDsaA...; symbols: _attention
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm5.py
+@@ -29,6 +29,7 @@
++    MXFP4_INDEX_QUERY_FORMAT,
+@@ -48,12 +49,15 @@
++    Rotary,
++from tokenspeed_kernel.selection import NoKernelFoundError, select_kernel
++from tokenspeed_kernel.signature import dense_tensor_format, format_signature
+@@ -175,19 +179,57 @@ def _prefill_query_requests(
+diff -- test/runtime/test_glm5_decode_prologue.py
+@@ -57,16 +57,18 @@ def _attention(*, absorption_kernel_plan) -> glm5.GlmMoeDsaAttention:
++    # GLM keeps its RoPE (no skip_rope): the layer and its core share one.
++    attention.rotary_emb = get_rope(
++        _ROPE, rotary_dim=_ROPE, max_position=4096, base=10000, is_neox_style=False
++    ).cuda()
+-        rotary_emb=get_rope(
+-            _ROPE, rotary_dim=_ROPE, max_position=4096, base=10000, is_neox_style=False
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/glm5.py` modified +184/-22
+  - tests: `test/runtime/test_glm5_decode_prologue.py` modified +5/-3
+- Risk and verification: The selected diff files include tests in `test/runtime/test_glm5_decode_prologue.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4259 - perf(glm5): faster MTP draft step; fix the NextN draft embedding under TP
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4259
+- Status/date: merged / 2026-12-06
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py`; associated commits `07980bc6935a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 20 files, +688/-41, 956 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +10/-12 (22 lines); hunks: -70,22 +70,20 @@ def forward(; symbols: forward, touching `forward`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +10/-12 (22 lines); hunks: -70,22 +70,20 @@ def forward(; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py
+@@ -70,22 +70,20 @@ def forward(
+-        hidden_states = self.embed_tokens(input_ids)
+-        hidden_states = torch.where(positions.unsqueeze(-1) == 0, 0, hidden_states)
+-            captured_hidden_states = hidden_states
+-        hidden_states = self.eh_proj(
+-            torch.cat(
+-                (
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +10/-12
+- Risk and verification: Runtime changes concentrate in `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

@@ -1,52 +1,70 @@
 # vLLM Model PR Optimization History
 
-Refresh: `2026-10-05`. Source head: `vllm-project/vllm@0c16eee3f1ff777298cc894c3eeb85f3880c6d6a`.
+Refresh: `2026-12-07`. Source head: `vllm-project/vllm@486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e`.
 
 Current model families:
 
-- `deepseek-ocr`
-- `deepseek-ocr-2`
-- `deepseek-v3-r1`
-- `deepseek-v31`
-- `deepseek-v32`
-- `deepseek-v4`
-- `deepseek-v41`
-- `dots3`
-- `ernie45`
-- `exaone4`
-- `gemma4`
-- `glm-vlm-ocr`
-- `glm45`
-- `glm46-glm47`
-- `glm5-glm51`
-- `gpt-oss`
-- `hunyuan3-preview`
-- `hunyuan4`
-- `inkling`
-- `intern-s1`
-- `internvl35`
-- `jina-reranker-m0`
-- `kimi`
-- `ling25`
-- `ling3`
-- `llama31`
-- `llama33-70b`
-- `llama4`
-- `longcat-flash`
-- `mimo-v2-flash`
-- `minimax`
-- `mistral-small-4`
-- `mixtral-quark-int4fp8-moe`
-- `nemotron-super`
-- `qwen-vlm-omni-asr`
-- `qwen3-coder`
-- `qwen3-core`
-- `qwen3-next`
-- `qwen35`
-- `qwen36`
-- `qwen4-exp`
-- `ring25`
-- `step35`
-- `step37`
+- [Alpamayo 2](alpamayo2/README.en.md) · [中文](alpamayo2/README.zh.md)
+- [Reflection Beam](beam/README.en.md) · [中文](beam/README.zh.md)
+- [DeepSeek OCR](deepseek-ocr/README.en.md) · [中文](deepseek-ocr/README.zh.md)
+- [DeepSeek OCR 2](deepseek-ocr-2/README.en.md) · [中文](deepseek-ocr-2/README.zh.md)
+- [DeepSeek V3/R1](deepseek-v3-r1/README.en.md) · [中文](deepseek-v3-r1/README.zh.md)
+- [DeepSeek V3.1](deepseek-v31/README.en.md) · [中文](deepseek-v31/README.zh.md)
+- [DeepSeek V3.2](deepseek-v32/README.en.md) · [中文](deepseek-v32/README.zh.md)
+- [DeepSeek V4](deepseek-v4/README.en.md) · [中文](deepseek-v4/README.zh.md)
+- [DeepSeek V4.1](deepseek-v41/README.en.md) · [中文](deepseek-v41/README.zh.md)
+- [dots3 (dots.note)](dots3/README.en.md) · [中文](dots3/README.zh.md)
+- [Amazon Ergo](ergo/README.en.md) · [中文](ergo/README.zh.md)
+- [ERNIE 4.5](ernie45/README.en.md) · [中文](ernie45/README.zh.md)
+- [EXAONE 4/4.5/K-EXAONE](exaone4/README.en.md) · [中文](exaone4/README.zh.md)
+- [Flint](flint/README.en.md) · [中文](flint/README.zh.md)
+- [Gemma 4](gemma4/README.en.md) · [中文](gemma4/README.zh.md)
+- [GLM VLM/OCR](glm-vlm-ocr/README.en.md) · [中文](glm-vlm-ocr/README.zh.md)
+- [GLM-4.5](glm45/README.en.md) · [中文](glm45/README.zh.md)
+- [GLM-4.6/4.7](glm46-glm47/README.en.md) · [中文](glm46-glm47/README.zh.md)
+- [GLM-5 Series (5/5.1/5.2/5.3-Flash)](glm5-glm51/README.en.md) · [中文](glm5-glm51/README.zh.md)
+- [GPT-OSS](gpt-oss/README.en.md) · [中文](gpt-oss/README.zh.md)
+- [IBM Granite](granite/README.en.md) · [中文](granite/README.zh.md)
+- [Hunyuan3 Preview](hunyuan3-preview/README.en.md) · [中文](hunyuan3-preview/README.zh.md)
+- [Hunyuan V4 (Hy4)](hunyuan4/README.en.md) · [中文](hunyuan4/README.zh.md)
+- [Inkling](inkling/README.en.md) · [中文](inkling/README.zh.md)
+- [Intern-S1](intern-s1/README.en.md) · [中文](intern-s1/README.zh.md)
+- [Intern-S2 Preview/Mobius](intern-s2/README.en.md) · [中文](intern-s2/README.zh.md)
+- [InternVL 3.5](internvl35/README.en.md) · [中文](internvl35/README.zh.md)
+- [IQuest Q1/LoopCoder](iquest/README.en.md) · [中文](iquest/README.zh.md)
+- [Jina Reranker M0](jina-reranker-m0/README.en.md) · [中文](jina-reranker-m0/README.zh.md)
+- [Kimi K2/K2.5/K3/Linear/VL](kimi/README.en.md) · [中文](kimi/README.zh.md)
+- [LiquidAI LFM2/LFM3](lfm/README.en.md) · [中文](lfm/README.zh.md)
+- [Ling 2.5](ling25/README.en.md) · [中文](ling25/README.zh.md)
+- [Ling 3.0 (BailingMoeV3)](ling3/README.en.md) · [中文](ling3/README.zh.md)
+- [Llama 3.1](llama31/README.en.md) · [中文](llama31/README.zh.md)
+- [Llama 3.3 70B](llama33-70b/README.en.md) · [中文](llama33-70b/README.zh.md)
+- [Llama 4](llama4/README.en.md) · [中文](llama4/README.zh.md)
+- [LongCat-Flash](longcat-flash/README.en.md) · [中文](longcat-flash/README.zh.md)
+- [MiMo V2 Flash](mimo-v2-flash/README.en.md) · [中文](mimo-v2-flash/README.zh.md)
+- [MiniCPM / MiniCPM-V / MiniCPM-o](minicpm/README.en.md) · [中文](minicpm/README.zh.md)
+- [MiniMax M2/M3 Series](minimax/README.en.md) · [中文](minimax/README.zh.md)
+- [Mistral Large 4](mistral-large-4/README.en.md) · [中文](mistral-large-4/README.zh.md)
+- [Mistral Small 4](mistral-small-4/README.en.md) · [中文](mistral-small-4/README.zh.md)
+- [Mixtral Quark INT4/FP8 MoE](mixtral-quark-int4fp8-moe/README.en.md) · [中文](mixtral-quark-int4fp8-moe/README.zh.md)
+- [ModernBERT](modernbert/README.en.md) · [中文](modernbert/README.zh.md)
+- [Muse Glimmer](muse-glimmer/README.en.md) · [中文](muse-glimmer/README.zh.md)
+- [Muse Spark](muse-spark/README.en.md) · [中文](muse-spark/README.zh.md)
+- [Nemotron Shortcut](nemotron-shortcut/README.en.md) · [中文](nemotron-shortcut/README.zh.md)
+- [Nemotron Super](nemotron-super/README.en.md) · [中文](nemotron-super/README.zh.md)
+- [PaddleOCR-VL](paddleocr-vl/README.en.md) · [中文](paddleocr-vl/README.zh.md)
+- [Qwen VLM/Omni/ASR](qwen-vlm-omni-asr/README.en.md) · [中文](qwen-vlm-omni-asr/README.zh.md)
+- [Qwen3 Coder](qwen3-coder/README.en.md) · [中文](qwen3-coder/README.zh.md)
+- [Qwen3 Core](qwen3-core/README.en.md) · [中文](qwen3-core/README.zh.md)
+- [Qwen3 Next](qwen3-next/README.en.md) · [中文](qwen3-next/README.zh.md)
+- [Qwen3.5](qwen35/README.en.md) · [中文](qwen35/README.zh.md)
+- [Qwen3.6](qwen36/README.en.md) · [中文](qwen36/README.zh.md)
+- [Qwen4-Exp (Qwen3.8-Flash-Next)](qwen4-exp/README.en.md) · [中文](qwen4-exp/README.zh.md)
+- [Ring 2.5](ring25/README.en.md) · [中文](ring25/README.zh.md)
+- [ShieldGemma 2](shieldgemma2/README.en.md) · [中文](shieldgemma2/README.zh.md)
+- [Step 3.5](step35/README.en.md) · [中文](step35/README.zh.md)
+- [Step 3.7](step37/README.en.md) · [中文](step37/README.zh.md)
+- [Step5](step5/README.en.md) · [中文](step5/README.zh.md)
+- [Unlimited-OCR / Unlimited-OCR v2](unlimited-ocr/README.en.md) · [中文](unlimited-ocr/README.zh.md)
 
-Open and recently landed work is tracked by `tools/check_open_pr_watch.py`; regenerate that report before a long model-history refresh so open PRs are not confused with missing support.
+The [open PR watch](../open-pr-watch.md) lists proposals awaiting merge. Use the timeline in each dossier to find landed changes.

@@ -4,27 +4,55 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `python/tokenspeed/runtime/models/longcat_flash.py` | [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582), [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952), [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973) |
+| `python/tokenspeed/runtime/models/longcat_flash.py` | [#1](https://github.com/lightseekorg/tokenspeed/pull/1), [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582), [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952), [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973) |
 | `test/runtime/models/test_longcat_flash.py` | [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582), [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952), [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973) |
-| `tokenspeed-kernel/test/ops/test_longcat_lsa_topk.py` | 无直接 PR 号提交 |
+| `tokenspeed-kernel/test/ops/test_longcat_lsa_topk.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 3
+- Git 时间线核对至 [43493ad44cd7](https://github.com/lightseekorg/tokenspeed/commit/43493ad44cd7ae7246d04e2bff9548f9c23250df)（2026-12-07）
+- git 追溯 PR 数: 4
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 3
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 4
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
 | 日期 | PR | 状态 | 标题 | 主要文件 |
 | --- | --- | --- | --- | --- |
+| 2026-05-06 | [#1](https://github.com/lightseekorg/tokenspeed/pull/1) | merged | Use CUDA routing gemm for LongCat | `python/tokenspeed/runtime/models/longcat_flash.py` |
 | 2026-09-19 | [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582) | merged | fix(longcat): select precomputed SwiGLU expert routing | `test/runtime/models/test_longcat_flash.py`, `python/tokenspeed/runtime/models/longcat_flash.py` |
 | 2026-10-04 | [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952) | merged | fix(longcat): keep the attention branches in the dense row layout under attention DP | `test/runtime/models/test_longcat_flash.py`, `python/tokenspeed/runtime/models/longcat_flash.py` |
 | 2026-10-04 | [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973) | merged | fix(longcat): count the identity zero-expert residual once under MoE TP/EP | `test/runtime/models/test_longcat_flash.py`, `python/tokenspeed/runtime/models/longcat_flash.py` |
 
 ## 逐 PR diff 审计卡
+
+### PR #1 - Use CUDA routing gemm for LongCat
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/1
+- 状态/时间: merged / 2026-05-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/longcat_flash.py`；关联提交 `e89cd8a04672`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+2/-2，可读 patch 25 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/longcat_flash.py` modified +2/-2 (4 lines); hunks: -21,15 +21,14; -82,6 +81,7。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/longcat_flash.py` modified +2/-2 (4 lines); hunks: -21,15 +21,14; -82,6 +81,7
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/longcat_flash.py
+@@ -21,15 +21,14 @@
+-from typing import Any as _Any
+-from tokenspeed_kernel.ops.routing.trtllm import dsv3_router_gemm as _dsv3_router_gemm
++from tokenspeed_kernel.ops.routing.cuda import dsv3_router_gemm as _dsv3_router_gemm
+@@ -82,6 +81,7 @@
++from tokenspeed.runtime.utils.env import global_server_args_dict
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/longcat_flash.py` modified +2/-2
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/longcat_flash.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #1582 - fix(longcat): select precomputed SwiGLU expert routing
 

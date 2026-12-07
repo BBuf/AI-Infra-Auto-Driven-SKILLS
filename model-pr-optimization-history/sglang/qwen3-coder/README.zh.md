@@ -4,26 +4,27 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` | 无直接 PR 号提交 |
-| `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/qwen3-coder-480b-a35b-deployment.jsx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/qwen3-coder-deployment.jsx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/qwen3-coder-next-deployment.jsx` | 无直接 PR 号提交 |
-| `python/sglang/srt/function_call/qwen3_coder_detector.py` | [#8371](https://github.com/sgl-project/sglang/pull/8371), [#16744](https://github.com/sgl-project/sglang/pull/16744), [#30832](https://github.com/sgl-project/sglang/pull/30832) |
-| `python/sglang/srt/models/qwen3.py` | 无直接 PR 号提交 |
-| `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py` | [#18608](https://github.com/sgl-project/sglang/pull/18608) |
-| `test/registered/amd/test_qwen3_coder_next_8gpu.py` | [#18608](https://github.com/sgl-project/sglang/pull/18608) |
-| `test/registered/cpu/test_qwen3.py` | 无直接 PR 号提交 |
-| `test/registered/lora/test_lora_qwen3.py` | 无直接 PR 号提交 |
-| `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` | 无直接 PR 号提交 |
+| `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#41818](https://github.com/sgl-project/sglang/pull/41818), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
+| `docs/src/snippets/autoregressive/qwen3-coder-480b-a35b-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123) |
+| `docs/src/snippets/autoregressive/qwen3-coder-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41818](https://github.com/sgl-project/sglang/pull/41818) |
+| `docs/src/snippets/autoregressive/qwen3-coder-next-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123) |
+| `python/sglang/srt/function_call/qwen3_coder_detector.py` | [#8357](https://github.com/sgl-project/sglang/pull/8357), [#8371](https://github.com/sgl-project/sglang/pull/8371), [#8445](https://github.com/sgl-project/sglang/pull/8445), [#9595](https://github.com/sgl-project/sglang/pull/9595), [#12226](https://github.com/sgl-project/sglang/pull/12226), [#13163](https://github.com/sgl-project/sglang/pull/13163), [#16744](https://github.com/sgl-project/sglang/pull/16744), [#21722](https://github.com/sgl-project/sglang/pull/21722), [#28370](https://github.com/sgl-project/sglang/pull/28370), [#30832](https://github.com/sgl-project/sglang/pull/30832), [#36626](https://github.com/sgl-project/sglang/pull/36626), [#44124](https://github.com/sgl-project/sglang/pull/44124), ... (13 total) |
+| `python/sglang/srt/models/qwen3_moe.py` | [#47990](https://github.com/sgl-project/sglang/pull/47990) |
+| `rust/sglang-processor/src/tool_call/models/qwen3_coder.rs` | [#43689](https://github.com/sgl-project/sglang/pull/43689), [#47119](https://github.com/sgl-project/sglang/pull/47119) |
+| `rust/sglang-processor/tests/fixtures/tool_parity/qwen3_coder.json` | [#43689](https://github.com/sgl-project/sglang/pull/43689) |
+| `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py` | [#18608](https://github.com/sgl-project/sglang/pull/18608), [#27001](https://github.com/sgl-project/sglang/pull/27001), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#49620](https://github.com/sgl-project/sglang/pull/49620), [#50874](https://github.com/sgl-project/sglang/pull/50874) |
+| `test/registered/amd/test_qwen3_coder_next_8gpu.py` | [#18608](https://github.com/sgl-project/sglang/pull/18608), [#21463](https://github.com/sgl-project/sglang/pull/21463), [#29726](https://github.com/sgl-project/sglang/pull/29726), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#40795](https://github.com/sgl-project/sglang/pull/40795), [#46085](https://github.com/sgl-project/sglang/pull/46085), [#49620](https://github.com/sgl-project/sglang/pull/49620), [#50874](https://github.com/sgl-project/sglang/pull/50874) |
+| `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` | [#31952](https://github.com/sgl-project/sglang/pull/31952), [#33685](https://github.com/sgl-project/sglang/pull/33685), [#50874](https://github.com/sgl-project/sglang/pull/50874), [#51074](https://github.com/sgl-project/sglang/pull/51074) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 4
-- 原文档显式引用补充 PR 数: 37
-- 当前文档总 PR 数: 41
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- git 追溯 PR 数: 32
+- 原文档显式引用补充 PR 数: 30
+- 当前文档总 PR 数: 62
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -34,6 +35,7 @@
 | 2025-07-28 | [#8224](https://github.com/sgl-project/sglang/pull/8224) | merged | GLM-4.5 Model Support | `python/sglang/srt/models/glm4_moe.py`, `test/srt/test_function_call_parser.py`, `python/sglang/srt/models/glm4_moe_nextn.py` |
 | 2025-07-28 | [#8445](https://github.com/sgl-project/sglang/pull/8445) | merged | GLM-4.5 Model Support Follow-up | `test/srt/openai_server/function_call/test_tool_choice.py`, `python/sglang/srt/function_call/glm4_moe_detector.py`, `test/srt/openai_server/function_call/test_openai_function_calling.py` |
 | 2025-08-08 | [#8371](https://github.com/sgl-project/sglang/pull/8371) | merged | Update qwen3_coder_detector.py for streaming | `python/sglang/srt/function_call/qwen3_coder_detector.py` |
+| 2025-09-08 | [#9595](https://github.com/sgl-project/sglang/pull/9595) | merged | [fix] Relax white space rules in EBNFComposer | `python/sglang/srt/function_call/qwen3_coder_detector.py` |
 | 2025-11-01 | [#12226](https://github.com/sgl-project/sglang/pull/12226) | merged | Forward unknown tool calls instead of dropping | `python/sglang/srt/function_call/qwen3_coder_detector.py`, `test/srt/function_call/test_unknown_tool_name.py`, `python/sglang/srt/function_call/base_format_detector.py` |
 | 2025-11-13 | [#13163](https://github.com/sgl-project/sglang/pull/13163) | merged | Remove EBNF Composer | `test/srt/test_function_call_parser.py`, `python/sglang/srt/function_call/ebnf_composer.py`, `test/srt/function_call/test_json_schema_constraint.py` |
 | 2025-11-26 | [#13979](https://github.com/sgl-project/sglang/pull/13979) | open | Add Qwen3-Coder-480B to nightly tests | `.github/workflows/nightly-test-nvidia.yml`, `test/nightly/test_qwen3_coder_480b_perf.py`, `test/nightly/nightly_utils.py` |
@@ -68,8 +70,28 @@
 | 2026-06-18 | [#28567](https://github.com/sgl-project/sglang/pull/28567) | merged | Add get_parallel(): a structured accessor for parallel-topology state | `python/sglang/srt/models/apertus.py`, `python/sglang/srt/models/solar.py`, `python/sglang/srt/models/gpt_oss.py` |
 | 2026-06-19 | [#28697](https://github.com/sgl-project/sglang/pull/28697) | merged | [docs] Add B300 cookbook deployment options | `docs_new/src/snippets/autoregressive/intern-s1-deployment.jsx`, `docs_new/src/snippets/autoregressive/deepseek-r1-advanced-deployment.jsx`, `docs_new/src/snippets/autoregressive/glm-5-deployment.jsx` |
 | 2026-06-20 | [#28810](https://github.com/sgl-project/sglang/pull/28810) | merged | [CI] Remove deprecated test/srt legacy CI setup | `test/srt/cpu/test_qkv_proj_with_rope.py`, `test/srt/cpu/utils.py`, `test/srt/cpu/test_norm.py` |
+| 2026-07-01 | [#29726](https://github.com/sgl-project/sglang/pull/29726) | merged | [AMD] Rebalance stage-c-large-8-gpu-mi35x partitions to fix 60-min timeout | `test/registered/amd/test_qwen3_coder_next_8gpu.py` |
 | 2026-07-22 | [#30832](https://github.com/sgl-project/sglang/pull/30832) | merged | Add 'anyOf' schema support for qwen3_coder tool call parser | `python/sglang/srt/function_call/qwen3_coder_detector.py` |
+| 2026-07-28 | [#28370](https://github.com/sgl-project/sglang/pull/28370) | merged | Fix invalid escape warnings in tool parsers | `python/sglang/srt/function_call/qwen3_coder_detector.py` |
+| 2026-08-01 | [#31952](https://github.com/sgl-project/sglang/pull/31952) | merged | Add pr tests | `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` |
+| 2026-08-03 | [#32123](https://github.com/sgl-project/sglang/pull/32123) | merged | [Docs] Rename docs_new/ to docs/ | `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`, `docs/src/snippets/autoregressive/qwen3-coder-480b-a35b-deployment.jsx` |
+| 2026-08-18 | [#33685](https://github.com/sgl-project/sglang/pull/33685) | merged | [NPU CI] Reorganize test output/log directory structure with workflow context | `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` |
+| 2026-08-28 | [#36626](https://github.com/sgl-project/sglang/pull/36626) | merged | [Fix] Resolve tool argument types through top-level anyOf/oneOf/allOf | `python/sglang/srt/function_call/qwen3_coder_detector.py` |
 | 2026-09-02 | [#21829](https://github.com/sgl-project/sglang/pull/21829) | closed | [Feature] Support incremental streaming for tool_call arguments in Qwen3CoderDetector | `python/sglang/srt/function_call/qwen3_coder_detector.py` |
+| 2026-09-03 | [#37210](https://github.com/sgl-project/sglang/pull/37210) | merged | [CI][RFC] Replace black-jupyter with ruff-format | `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py`, `test/registered/amd/test_qwen3_coder_next_8gpu.py`, `python/sglang/srt/managers/tokenizer_control_mixin.py` |
+| 2026-09-23 | [#40795](https://github.com/sgl-project/sglang/pull/40795) | merged | [misc] Remove deprecated endpoints, env vars and aliases past two releases | `test/registered/amd/test_qwen3_coder_next_8gpu.py`, `python/sglang/srt/entrypoints/http_server.py`, `python/sglang/srt/layers/dcp/comm.py` |
+| 2026-09-25 | [#41215](https://github.com/sgl-project/sglang/pull/41215) | merged | [Test] Remove dead eval modules and point GSM8K/MMLU docs to sgl-eval | `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`, `python/sglang/srt/debug_utils/text_comparator.py` |
+| 2026-09-30 | [#41818](https://github.com/sgl-project/sglang/pull/41818) | merged | [Feature] Add --attn-dp-size and deprecate --enable-dp-attention | `docs/src/snippets/autoregressive/qwen3-coder-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`, `python/sglang/srt/layers/dp_attention.py` |
+| 2026-10-14 | [#43689](https://github.com/sgl-project/sglang/pull/43689) | merged | [Feat] sgl-router: Render Qwen3.8 (Max, 27B, Flash-Next) through sglang-processor | `rust/sglang-processor/src/tool_call/models/qwen3_coder.rs`, `rust/sglang-processor/tests/fixtures/tool_parity/qwen3_coder.json` |
+| 2026-10-25 | [#46085](https://github.com/sgl-project/sglang/pull/46085) | merged | [CI] [AMD] pr-test: Move large-model and perf tests from AMD PR CI to nightly | `test/registered/amd/test_qwen3_coder_next_8gpu.py` |
+| 2026-10-27 | [#44124](https://github.com/sgl-project/sglang/pull/44124) | merged | [Fix] qwen3_coder: Preserve structured values in qwen3_coder mixed unions | `python/sglang/srt/function_call/qwen3_coder_detector.py` |
+| 2026-11-03 | [#47990](https://github.com/sgl-project/sglang/pull/47990) | merged | [Refactor] imports: Import names from where they are defined; remove re-export shims | `python/sglang/srt/models/qwen3_moe.py`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` |
+| 2026-11-03 | [#47119](https://github.com/sgl-project/sglang/pull/47119) | merged | [Feat] sgl-router: Render MiniMax-M3 and M3.1 through sglang-processor | `rust/sglang-processor/src/tool_call/models/qwen3_coder.rs` |
+| 2026-11-11 | [#49620](https://github.com/sgl-project/sglang/pull/49620) | merged | [CI] [AMD] nightly: Drop models older than the latest two generations | `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py`, `test/registered/amd/test_qwen3_coder_next_8gpu.py` |
+| 2026-11-13 | [#49600](https://github.com/sgl-project/sglang/pull/49600) | merged | [Feat] function_call: Add granite_toolcall_parser for Granite 4.2 | `python/sglang/srt/function_call/qwen3_coder_detector.py` |
+| 2026-11-17 | [#50874](https://github.com/sgl-project/sglang/pull/50874) | merged | [CI] suites: Unify CI suite and command names, skip instead of fail without run-ci, and share one finish-job check | `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py`, `test/registered/amd/test_qwen3_coder_next_8gpu.py`, `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` |
+| 2026-11-18 | [#51074](https://github.com/sgl-project/sglang/pull/51074) | merged | [Refactor] server_args: Remove deprecated flags, choice values and environment variables | `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py`, `python/sglang/srt/entrypoints/http_server.py`, `python/sglang/srt/layers/attention/attention_registry.py` |
+| 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` |
 
 ## 逐 PR diff 审计卡
 
@@ -263,6 +285,26 @@ diff -- python/sglang/srt/function_call/qwen3_coder_detector.py
   - runtime: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +219/-9
 - 验证与风险: diff 自带测试面 `test/srt/test_function_call_parser.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
+### PR #9595 - [fix] Relax white space rules in EBNFComposer
+
+- 链接: https://github.com/sgl-project/sglang/pull/9595
+- 状态/时间: merged / 2025-09-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/function_call/qwen3_coder_detector.py`；关联提交 `9a18aa54c2a8`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 4 个文件，+30/-28，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +1/-1 (2 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +1/-1 (2 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/qwen3_coder_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
 ### PR #12226 - Forward unknown tool calls instead of dropping
 
 - 链接: https://github.com/sgl-project/sglang/pull/12226
@@ -353,40 +395,23 @@ diff -- test/srt/function_call/test_json_schema_constraint.py
 - 链接: https://github.com/sgl-project/sglang/pull/13979
 - 状态/时间: open / 2025-11-26
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 3 个文件，+288/-171，可读 patch 521 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「Add Qwen3-Coder-480B to nightly tests」；模型线: Qwen3 Coder；类别: 性能/后端优化；主要 diff: `.github/workflows/nightly-test-nvidia.yml`, `test/nightly/test_qwen3_coder_480b_perf.py`, `test/nightly/nightly_utils.py`；技术摘要: 覆盖「Add Qwen3-Coder-480B to nightly tests」；主要实现面是 `.github/workflows/nightly-test-nvidia.yml`, `test/nightly/test_qwen3_coder_480b_perf.py`, `test/nightly/nightly_utils.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `.github/workflows/nightly-test-nvidia.yml` modified +232/-170 (402 lines); hunks: -72,89 +72,118 @@ jobs:; -370,119 +399,152 @@ jobs:；`test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0 (53 lines); hunks: -0,0 +1,53; symbols: TestNightlyQwen3Coder480BPerformance, setUpClass, test_bench_one_batch，涉及 `TestNightlyQwen3Coder480BPerformance, setUpClass, test_bench_one_batch`；`test/nightly/nightly_utils.py` modified +3/-1 (4 lines); hunks: -211,6 +211,7 @@ def run_benchmark_for_model(; -228,6 +229,7 @@ def run_benchmark_for_model(; symbols: run_benchmark_for_model，涉及 `run_benchmark_for_model`。
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3 个文件，+288/-171，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `.github/workflows/nightly-test-nvidia.yml` modified +232/-170 (402 lines)；`test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0 (53 lines)；`test/nightly/nightly_utils.py` modified +3/-1 (4 lines)。
 - 代码 diff 细节:
-  - `.github/workflows/nightly-test-nvidia.yml` modified +232/-170 (402 lines); hunks: -72,89 +72,118 @@ jobs:; -370,119 +399,152 @@ jobs:
-  - `test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0 (53 lines); hunks: -0,0 +1,53; symbols: TestNightlyQwen3Coder480BPerformance, setUpClass, test_bench_one_batch
-  - `test/nightly/nightly_utils.py` modified +3/-1 (4 lines); hunks: -211,6 +211,7 @@ def run_benchmark_for_model(; -228,6 +229,7 @@ def run_benchmark_for_model(; symbols: run_benchmark_for_model
+  - `.github/workflows/nightly-test-nvidia.yml` modified +232/-170 (402 lines)
+  - `test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0 (53 lines)
+  - `test/nightly/nightly_utils.py` modified +3/-1 (4 lines)
 - 关键代码摘录:
 
 ```diff
-diff -- .github/workflows/nightly-test-nvidia.yml
-@@ -72,89 +72,118 @@ jobs:
--      - name: Run test
--        timeout-minutes: 30
--        env:
--          GPU_CONFIG: "8-gpu-h200"
--        run: |
--          cd test
-diff -- test/nightly/test_qwen3_coder_480b_perf.py
-@@ -0,0 +1,53 @@
-+import unittest
-+from nightly_utils import NightlyBenchmarkRunner
-+from sglang.test.test_utils import DEFAULT_URL_FOR_TEST, _parse_int_list_env
-+QWEN3_CODER_480B_MODEL_PATH = "Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8"
-+PROFILE_DIR = "performance_profiles_qwen3_coder_480b"
-+class TestNightlyQwen3Coder480BPerformance(unittest.TestCase):
-diff -- test/nightly/nightly_utils.py
-@@ -211,6 +211,7 @@ def run_benchmark_for_model(
+No textual patch was returned by GitHub for the selected changed files.
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - ci: `.github/workflows/nightly-test-nvidia.yml` modified +232/-170
   - tests: `test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0; `test/nightly/nightly_utils.py` modified +3/-1
-- 验证与风险: diff 自带测试面 `test/nightly/nightly_utils.py`, `test/nightly/test_qwen3_coder_480b_perf.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 验证与风险: 选中的变更文件包含测试 `test/nightly/test_qwen3_coder_480b_perf.py`, `test/nightly/nightly_utils.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #16744 - support new qwen3_coder_detector
 
@@ -1363,37 +1388,22 @@ diff -- python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
 - 链接: https://github.com/sgl-project/sglang/pull/13411
 - 状态/时间: closed / 2026-06-11
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 2 个文件，+155/-10，可读 patch 222 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「Improve Qwen3CoderDetector with schema-aware parameter type conversion」；模型线: Qwen3 Coder；类别: 文档/测试/CI；主要 diff: `python/sglang/srt/function_call/qwen3_coder_detector.py`, `test/per_commit/function_call/test_function_call_parser.py`；技术摘要: 覆盖「Improve Qwen3CoderDetector with schema-aware parameter type conversion」；主要实现面是 `python/sglang/srt/function_call/qwen3_coder_detector.py`, `test/per_commit/function_call/test_function_call_parser.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10 (145 lines); hunks: -17,15 +17,118; -84,6 +187,14 @@ def parse_streaming_increment(; symbols: _safe_val, _convert_param_value, Qwen3CoderDetector, parse_streaming_increment，涉及 `_safe_val, _convert_param_value, Qwen3CoderDetector`；`test/per_commit/function_call/test_function_call_parser.py` modified +20/-0 (20 lines); hunks: -1422,6 +1422,10 @@ def test_extract_tool_calls_type_conversion(self):; -1444,6 +1448,18 @@ def test_extract_tool_calls_type_conversion(self):; symbols: test_extract_tool_calls_type_conversion, test_parse_streaming_incremental，涉及 `test_extract_tool_calls_type_conversion, test_parse_streaming_incremental`。
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+155/-10，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10 (145 lines)；`test/per_commit/function_call/test_function_call_parser.py` modified +20/-0 (20 lines)。
 - 代码 diff 细节:
-  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10 (145 lines); hunks: -17,15 +17,118; -84,6 +187,14 @@ def parse_streaming_increment(; symbols: _safe_val, _convert_param_value, Qwen3CoderDetector, parse_streaming_increment
-  - `test/per_commit/function_call/test_function_call_parser.py` modified +20/-0 (20 lines); hunks: -1422,6 +1422,10 @@ def test_extract_tool_calls_type_conversion(self):; -1444,6 +1448,18 @@ def test_extract_tool_calls_type_conversion(self):; symbols: test_extract_tool_calls_type_conversion, test_parse_streaming_incremental
+  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10 (145 lines)
+  - `test/per_commit/function_call/test_function_call_parser.py` modified +20/-0 (20 lines)
 - 关键代码摘录:
 
 ```diff
-diff -- python/sglang/srt/function_call/qwen3_coder_detector.py
-@@ -17,15 +17,118 @@
--def _safe_val(raw: str) -> Any:
--    raw = html.unescape(raw.strip())
--    try:
--        return json.loads(raw)
--    except Exception:
-+def _convert_param_value(
-diff -- test/per_commit/function_call/test_function_call_parser.py
-@@ -1422,6 +1422,10 @@ def test_extract_tool_calls_type_conversion(self):
-+                        "str_param_int_content": {"type": "string"},
-+                        "str_param_float_content": {"type": "string"},
-+                        "str_param_bool_content": {"type": "string"},
-+                        "str_param_obj_content": {"type": "string"},
-@@ -1444,6 +1448,18 @@ def test_extract_tool_calls_type_conversion(self):
-+<parameter=str_param_int_content>
+No textual patch was returned by GitHub for the selected changed files.
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10
   - tests: `test/per_commit/function_call/test_function_call_parser.py` modified +20/-0
-- 验证与风险: diff 自带测试面 `test/per_commit/function_call/test_function_call_parser.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 验证与风险: 选中的变更文件包含测试 `test/per_commit/function_call/test_function_call_parser.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #28567 - Add get_parallel(): a structured accessor for parallel-topology state
 
@@ -1518,6 +1528,26 @@ diff -- test/srt/cpu/test_norm.py
   - tests: `test/srt/cpu/test_qkv_proj_with_rope.py` removed +0/-440; `test/srt/cpu/utils.py` removed +0/-440; `test/srt/cpu/test_norm.py` removed +0/-432; `test/srt/cpu/test_extend.py` removed +0/-400; `test/srt/cpu/test_mamba.py` removed +0/-394; `test/srt/cpu/test_moe.py` removed +0/-352
 - 验证与风险: diff 自带测试面 `test/README.md`, `test/srt/cpu/arm64/test_moe.py`, `test/srt/cpu/test_activation.py`, `test/srt/cpu/test_binding.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
+### PR #29726 - [AMD] Rebalance stage-c-large-8-gpu-mi35x partitions to fix 60-min timeout
+
+- 链接: https://github.com/sgl-project/sglang/pull/29726
+- 状态/时间: merged / 2026-07-01
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/amd/test_qwen3_coder_next_8gpu.py`；关联提交 `2a6e5c60fe33`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 5 个文件，+5/-5，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +1/-1 (2 lines)。
+- 代码 diff 细节:
+  - `test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +1/-1 (2 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/test_qwen3_coder_next_8gpu.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
 ### PR #30832 - Add 'anyOf' schema support for qwen3_coder tool call parser
 
 - 链接: https://github.com/sgl-project/sglang/pull/30832
@@ -1545,32 +1575,586 @@ diff -- python/sglang/srt/function_call/qwen3_coder_detector.py
   - runtime: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +9/-7
 - 验证与风险: diff 自带测试面 `test/registered/unit/function_call/test_function_call_parser.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
+### PR #28370 - Fix invalid escape warnings in tool parsers
+
+- 链接: https://github.com/sgl-project/sglang/pull/28370
+- 状态/时间: merged / 2026-07-28
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/function_call/qwen3_coder_detector.py`；关联提交 `ee236086db41`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 12 个文件，+218/-23，可读 patch 479 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +5/-3 (8 lines); hunks: -1,4 +1,3; -11,7 +10,10; symbols: _convert_param_value，涉及 `_convert_param_value`。
+- 代码 diff 细节:
+  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +5/-3 (8 lines); hunks: -1,4 +1,3; -11,7 +10,10; symbols: _convert_param_value
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/function_call/qwen3_coder_detector.py
+@@ -1,4 +1,3 @@
+-import ast
+@@ -11,7 +10,10 @@
+-from sglang.srt.function_call.utils import infer_type_from_json_schema
++from sglang.srt.function_call.utils import (
++    infer_type_from_json_schema,
++    safe_literal_eval,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +5/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/qwen3_coder_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #31952 - Add pr tests
+
+- 链接: https://github.com/sgl-project/sglang/pull/31952
+- 状态/时间: merged / 2026-08-01
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py`；关联提交 `33ecf4bcd823`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 170 个文件，+1968/-329，可读 patch 2789 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` renamed +0/-0 (0 lines)。
+- 代码 diff 细节:
+  - `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` renamed +0/-0 (0 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` renamed +0/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #32123 - [Docs] Rename docs_new/ to docs/
+
+- 链接: https://github.com/sgl-project/sglang/pull/32123
+- 状态/时间: merged / 2026-08-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`, `docs/src/snippets/autoregressive/qwen3-coder-480b-a35b-deployment.jsx`, `docs/src/snippets/autoregressive/qwen3-coder-deployment.jsx`, `docs/src/snippets/autoregressive/qwen3-coder-next-deployment.jsx`；关联提交 `b819d2fb5bbd`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 491 个文件，+122/-102，可读 patch 741 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` renamed +0/-0 (0 lines)；`docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` renamed +0/-0 (0 lines)；`docs/src/snippets/autoregressive/qwen3-coder-480b-a35b-deployment.jsx` renamed +0/-0 (0 lines)；`docs/src/snippets/autoregressive/qwen3-coder-deployment.jsx` renamed +0/-0 (0 lines)。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` renamed +0/-0 (0 lines)
+  - `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` renamed +0/-0 (0 lines)
+  - `docs/src/snippets/autoregressive/qwen3-coder-480b-a35b-deployment.jsx` renamed +0/-0 (0 lines)
+  - `docs/src/snippets/autoregressive/qwen3-coder-deployment.jsx` renamed +0/-0 (0 lines)
+  - `docs/src/snippets/autoregressive/qwen3-coder-next-deployment.jsx` renamed +0/-0 (0 lines)
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/lang/api.py
+@@ -97,7 +97,7 @@ def gen(
+-    """Call the model to generate. See the meaning of the arguments in docs_new/docs/basic_usage/sampling_params.mdx"""
++    """Call the model to generate. See the meaning of the arguments in docs/docs/basic_usage/sampling_params.mdx"""
+diff -- python/sglang/lang/ir.py
+@@ -473,7 +473,7 @@ def __init__(
+-        """Call the model to generate. See the meaning of the arguments in docs_new/docs/basic_usage/sampling_params.mdx"""
++        """Call the model to generate. See the meaning of the arguments in docs/docs/basic_usage/sampling_params.mdx"""
+diff -- python/sglang/srt/disaggregation/ascend/transfer_engine.py
+@@ -31,7 +31,7 @@ def __init__(
+-                "Please install memfabric_hybrid, for details, see docs_new/docs/advanced_features/pd_disaggregation.mdx"
++                "Please install memfabric_hybrid, for details, see docs/docs/advanced_features/pd_disaggregation.mdx"
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` renamed +0/-0; `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` renamed +0/-0; `docs/src/snippets/autoregressive/qwen3-coder-480b-a35b-deployment.jsx` renamed +0/-0; `docs/src/snippets/autoregressive/qwen3-coder-deployment.jsx` renamed +0/-0; `docs/src/snippets/autoregressive/qwen3-coder-next-deployment.jsx` renamed +0/-0
+  - runtime: `python/sglang/lang/api.py` modified +1/-1; `python/sglang/lang/ir.py` modified +1/-1; `python/sglang/srt/disaggregation/ascend/transfer_engine.py` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/lang/api.py`, `python/sglang/lang/ir.py`, `python/sglang/srt/disaggregation/ascend/transfer_engine.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #33685 - [NPU CI] Reorganize test output/log directory structure with workflow context
+
+- 链接: https://github.com/sgl-project/sglang/pull/33685
+- 状态/时间: merged / 2026-08-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py`；关联提交 `499e90a12569`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 139 个文件，+776/-685，可读 patch 2811 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` modified +1/-1 (2 lines); hunks: -9,7 +9,7。
+- 代码 diff 细节:
+  - `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` modified +1/-1 (2 lines); hunks: -9,7 +9,7
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py
+@@ -9,7 +9,7 @@
+-    suite="nightly-16-npu-a3",
++    suite="full-16-npu-a3",
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #36626 - [Fix] Resolve tool argument types through top-level anyOf/oneOf/allOf
+
+- 链接: https://github.com/sgl-project/sglang/pull/36626
+- 状态/时间: merged / 2026-08-28
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/function_call/qwen3_coder_detector.py`；关联提交 `0665102ce5e2`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 16 个文件，+311/-42，可读 patch 585 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +5/-3 (8 lines); hunks: -11,6 +11,7; -80,9 +81,10 @@ def _get_arguments_config(; symbols: _get_arguments_config，涉及 `_get_arguments_config`。
+- 代码 diff 细节:
+  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +5/-3 (8 lines); hunks: -11,6 +11,7; -80,9 +81,10 @@ def _get_arguments_config(; symbols: _get_arguments_config
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/function_call/qwen3_coder_detector.py
+@@ -11,6 +11,7 @@
++    get_schema_properties,
+@@ -80,9 +81,10 @@ def _get_arguments_config(
+-                if isinstance(params, dict) and "properties" in params:
+-                    return params["properties"]
+-                elif isinstance(params, dict):
++                if isinstance(params, dict):
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +5/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/qwen3_coder_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
 ### PR #21829 - [Feature] Support incremental streaming for tool_call arguments in Qwen3CoderDetector
 
 - 链接: https://github.com/sgl-project/sglang/pull/21829
 - 状态/时间: closed / 2026-09-02
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 1 个文件，+143/-0，可读 patch 171 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[Feature] Support incremental streaming for tool_call arguments in Qwen3CoderDetector」；模型线: Qwen3 Coder；类别: 模型支持/运行时入口；主要 diff: `python/sglang/srt/function_call/qwen3_coder_detector.py`；技术摘要: 覆盖「[Feature] Support incremental streaming for tool_call arguments in Qwen3CoderDetector」；主要实现面是 `python/sglang/srt/function_call/qwen3_coder_detector.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0 (143 lines); hunks: -54,6 +54,13 @@ def __init__(self):; -169,6 +176,54 @@ def _convert_param_value(; symbols: __init__, has_tool_call, _convert_param_value, _should_stream_param，涉及 `__init__, has_tool_call, _convert_param_value`。
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+143/-0，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0 (143 lines)。
 - 代码 diff 细节:
-  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0 (143 lines); hunks: -54,6 +54,13 @@ def __init__(self):; -169,6 +176,54 @@ def _convert_param_value(; symbols: __init__, has_tool_call, _convert_param_value, _should_stream_param
+  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0 (143 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/qwen3_coder_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #37210 - [CI][RFC] Replace black-jupyter with ruff-format
+
+- 链接: https://github.com/sgl-project/sglang/pull/37210
+- 状态/时间: merged / 2026-09-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py`, `test/registered/amd/test_qwen3_coder_next_8gpu.py`；关联提交 `28262c20df6f`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1411 个文件，+7767/-8177，可读 patch 38144 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py` modified +2/-2 (4 lines); hunks: -202,9 +202,9 @@ def test_qwen3_coder_next_accuracy(self):; symbols: test_qwen3_coder_next_accuracy，涉及 `test_qwen3_coder_next_accuracy`；`test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +2/-2 (4 lines); hunks: -82,7 +82,7 @@ def test_a_gsm8k(self):; -95,7 +95,7 @@ def test_bs_1_speed(self):; symbols: test_a_gsm8k, test_bs_1_speed，涉及 `test_a_gsm8k, test_bs_1_speed`；`python/sglang/srt/managers/tokenizer_control_mixin.py` modified +42/-42 (84 lines); hunks: -427,9 +427,9 @@ async def init_weights_update_group(; -440,9 +440,9 @@ async def destroy_weights_update_group(; symbols: init_weights_update_group, destroy_weights_update_group, update_weights_from_distributed, init_weights_send_group_for_remote_instance，涉及 `init_weights_update_group, destroy_weights_update_group, update_weights_from_distributed`；`python/sglang/srt/layers/moe/flashinfer_cutedsl_moe.py` modified +40/-41 (81 lines); hunks: -59,44 +59,43 @@ def flashinfer_cutedsl_moe_masked(; -116,25 +115,25 @@ def flashinfer_cutedsl_moe_masked(; symbols: flashinfer_cutedsl_moe_masked，涉及 `flashinfer_cutedsl_moe_masked`。
+- 代码 diff 细节:
+  - `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py` modified +2/-2 (4 lines); hunks: -202,9 +202,9 @@ def test_qwen3_coder_next_accuracy(self):; symbols: test_qwen3_coder_next_accuracy
+  - `test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +2/-2 (4 lines); hunks: -82,7 +82,7 @@ def test_a_gsm8k(self):; -95,7 +95,7 @@ def test_bs_1_speed(self):; symbols: test_a_gsm8k, test_bs_1_speed
+  - `python/sglang/srt/managers/tokenizer_control_mixin.py` modified +42/-42 (84 lines); hunks: -427,9 +427,9 @@ async def init_weights_update_group(; -440,9 +440,9 @@ async def destroy_weights_update_group(; symbols: init_weights_update_group, destroy_weights_update_group, update_weights_from_distributed, init_weights_send_group_for_remote_instance
+  - `python/sglang/srt/layers/moe/flashinfer_cutedsl_moe.py` modified +40/-41 (81 lines); hunks: -59,44 +59,43 @@ def flashinfer_cutedsl_moe_masked(; -116,25 +115,25 @@ def flashinfer_cutedsl_moe_masked(; symbols: flashinfer_cutedsl_moe_masked
+  - `python/sglang/srt/models/dots3_common/modeling.py` modified +30/-24 (54 lines); hunks: -735,14 +735,16 @@ def __init__(; -832,9 +834,9 @@ def __init__(; symbols: __init__, forward_prepare, post_load_weights
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py
+@@ -202,9 +202,9 @@ def test_qwen3_coder_next_accuracy(self):
+-                print(f"\n{'='*60}")
++                print(f"\n{'=' * 60}")
+-                print(f"{'='*60}")
++                print(f"{'=' * 60}")
+diff -- test/registered/amd/test_qwen3_coder_next_8gpu.py
+@@ -82,7 +82,7 @@ def test_a_gsm8k(self):
+-                f"### test_gsm8k (qwen3-coder-next)\n" f'{metrics["accuracy"]=:.3f}\n'
++                f'### test_gsm8k (qwen3-coder-next)\n{metrics["accuracy"]=:.3f}\n'
+@@ -95,7 +95,7 @@ def test_bs_1_speed(self):
+-                f"### test_bs_1_speed (qwen3-coder-next)\n" f"{speed=:.2f} token/s\n"
++                f"### test_bs_1_speed (qwen3-coder-next)\n{speed=:.2f} token/s\n"
+diff -- python/sglang/srt/managers/tokenizer_control_mixin.py
+@@ -427,9 +427,9 @@ async def init_weights_update_group(
+-        assert (
+-            get_parallel().dp_size == 1 or get_parallel().enable_dp_attention
+-        ), "dp_size must be 1 or dp attention must be enabled for update weights from distributed"
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py` modified +2/-2; `test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +2/-2
+  - runtime: `python/sglang/srt/managers/tokenizer_control_mixin.py` modified +42/-42; `python/sglang/srt/layers/moe/flashinfer_cutedsl_moe.py` modified +40/-41; `python/sglang/srt/models/dots3_common/modeling.py` modified +30/-24; `python/sglang/srt/multimodal/processors/mimo_v2.py` modified +22/-22; `python/sglang/srt/layers/attention/dsa/dsa_indexer.py` modified +21/-21; `python/sglang/srt/layers/attention/flashinfer_backend.py` modified +21/-21
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py`, `test/registered/amd/test_qwen3_coder_next_8gpu.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #40795 - [misc] Remove deprecated endpoints, env vars and aliases past two releases
+
+- 链接: https://github.com/sgl-project/sglang/pull/40795
+- 状态/时间: merged / 2026-09-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/amd/test_qwen3_coder_next_8gpu.py`；关联提交 `78980a3b0bdd`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 183 个文件，+179/-904，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +2/-2 (4 lines)；`python/sglang/srt/entrypoints/http_server.py` modified +1/-52 (53 lines)；`python/sglang/srt/layers/dcp/comm.py` modified +0/-31 (31 lines)；`python/sglang/srt/entrypoints/engine.py` modified +0/-29 (29 lines)。
+- 代码 diff 细节:
+  - `test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +2/-2 (4 lines)
+  - `python/sglang/srt/entrypoints/http_server.py` modified +1/-52 (53 lines)
+  - `python/sglang/srt/layers/dcp/comm.py` modified +0/-31 (31 lines)
+  - `python/sglang/srt/entrypoints/engine.py` modified +0/-29 (29 lines)
+  - `python/sglang/srt/layers/attention/nsa_backend.py` deleted +0/-23 (23 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +2/-2
+  - runtime: `python/sglang/srt/entrypoints/http_server.py` modified +1/-52; `python/sglang/srt/layers/dcp/comm.py` modified +0/-31; `python/sglang/srt/entrypoints/engine.py` modified +0/-29; `python/sglang/srt/layers/attention/nsa_backend.py` deleted +0/-23; `python/sglang/srt/layers/moe/token_dispatcher/moriep.py` modified +0/-22; `python/sglang/srt/layers/dcp/__init__.py` modified +1/-11
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/test_qwen3_coder_next_8gpu.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #41215 - [Test] Remove dead eval modules and point GSM8K/MMLU docs to sgl-eval
+
+- 链接: https://github.com/sgl-project/sglang/pull/41215
+- 状态/时间: merged / 2026-09-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`；关联提交 `f337f01b80db`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 80 个文件，+394/-2388，可读 patch 3592 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +11/-4 (15 lines); hunks: -818,9 +818,14 @@ Max ITL (ms): 2783.23; -835,11 +840,13 @@ Output throughput: 929.132 token/s；`docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +5/-1 (6 lines); hunks: -752,9 +752,13 @@ Max ITL (ms): 548.82；`python/sglang/srt/debug_utils/text_comparator.py` modified +1/-1 (2 lines); hunks: -9,7 +9,7。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +11/-4 (15 lines); hunks: -818,9 +818,14 @@ Max ITL (ms): 2783.23; -835,11 +840,13 @@ Output throughput: 929.132 token/s
+  - `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +5/-1 (6 lines); hunks: -752,9 +752,13 @@ Max ITL (ms): 548.82
+  - `python/sglang/srt/debug_utils/text_comparator.py` modified +1/-1 (2 lines); hunks: -9,7 +9,7
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx
+@@ -818,9 +818,14 @@ Max ITL (ms):                            2783.23
+-python benchmark/gsm8k/bench_sglang.py --port 30000
++sgl-eval run gsm8k \
++  --base-url http://127.0.0.1:30000/v1 \
++  --num-examples 200 \
++  --num-threads 64
++Historical results below use the removed harness and are not measurements of the sgl-eval command above.
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx
+@@ -752,9 +752,13 @@ Max ITL (ms):                            548.82
+-python3 -m sglang.test.few_shot_gsm8k --num-questions 200
++sgl-eval run gsm8k \
++  --base-url http://127.0.0.1:30000/v1 \
++  --num-examples 200
++The command above uses sgl-eval. Historical scores from other harnesses are not directly comparable; rerun this command for a matching result.
+diff -- python/sglang/srt/debug_utils/text_comparator.py
+@@ -9,7 +9,7 @@
+-* The output from `gsm8k/bench_sglang.py --raw-result-file FILE_NAME` (or mmlu)
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +11/-4; `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +5/-1
+  - runtime: `python/sglang/srt/debug_utils/text_comparator.py` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/debug_utils/text_comparator.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #41818 - [Feature] Add --attn-dp-size and deprecate --enable-dp-attention
+
+- 链接: https://github.com/sgl-project/sglang/pull/41818
+- 状态/时间: merged / 2026-09-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`, `docs/src/snippets/autoregressive/qwen3-coder-deployment.jsx`；关联提交 `a9c97c9f6973`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 366 个文件，+1697/-1900，可读 patch 11488 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/autoregressive/qwen3-coder-deployment.jsx` modified +0/-5 (5 lines); hunks: -119,11 +119,6 @@ export const Qwen3CoderDeployment = () => {；`docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +1/-1 (2 lines); hunks: -51,7 +51,7 @@ This section provides deployment configurations verified on AM...；`python/sglang/srt/layers/dp_attention.py` modified +22/-35 (57 lines); hunks: -23,7 +23,7; -51,13 +51,7 @@ def deployment_attn_dp_size() -> int:; symbols: deployment_attn_dp_size, dp_gather_width, update_dp_attention_post_scale, is_sum_len，涉及 `deployment_attn_dp_size, dp_gather_width, update_dp_attention_post_scale`；`python/sglang/srt/managers/tokenizer_control_mixin.py` modified +23/-23 (46 lines); hunks: -186,7 +186,7 @@ def init_communicators(self: TokenizerManager):; -195,7 +195,7 @@ def init_communicators(self: TokenizerManager):; symbols: init_communicators, update_control_communicator_fan_out, init_weights_update_group, destroy_weights_update_group，涉及 `init_communicators, update_control_communicator_fan_out, init_weights_update_group`。
+- 代码 diff 细节:
+  - `docs/src/snippets/autoregressive/qwen3-coder-deployment.jsx` modified +0/-5 (5 lines); hunks: -119,11 +119,6 @@ export const Qwen3CoderDeployment = () => {
+  - `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +1/-1 (2 lines); hunks: -51,7 +51,7 @@ This section provides deployment configurations verified on AM...
+  - `python/sglang/srt/layers/dp_attention.py` modified +22/-35 (57 lines); hunks: -23,7 +23,7; -51,13 +51,7 @@ def deployment_attn_dp_size() -> int:; symbols: deployment_attn_dp_size, dp_gather_width, update_dp_attention_post_scale, is_sum_len
+  - `python/sglang/srt/managers/tokenizer_control_mixin.py` modified +23/-23 (46 lines); hunks: -186,7 +186,7 @@ def init_communicators(self: TokenizerManager):; -195,7 +195,7 @@ def init_communicators(self: TokenizerManager):; symbols: init_communicators, update_control_communicator_fan_out, init_weights_update_group, destroy_weights_update_group
+  - `python/sglang/srt/entrypoints/http_server.py` modified +10/-6 (16 lines); hunks: -2249,7 +2249,7 @@ async def send_request(session: aiohttp.ClientSession, dp_...; -2313,9 +2313,11 @@ def _execute_server_warmup(server_args: ServerArgs):; symbols: send_request, _execute_server_warmup
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/autoregressive/qwen3-coder-deployment.jsx
+@@ -119,11 +119,6 @@ export const Qwen3CoderDeployment = () => {
+-    // DP attention setting
+-    if (quantization === 'nvfp4') {
+-      cmd += ` \\\n  --enable-dp-attention`;
+-    }
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx
+@@ -51,7 +51,7 @@ This section provides deployment configurations verified on AMD MI300X, MI325X,
+-* **DP Attention**: NVFP4 configuration supports `--enable-dp-attention` for improved throughput.
++* **DP Attention**: NVFP4 configuration supports DP attention (`--attn-dp-size <N>`) for improved throughput.
+diff -- python/sglang/srt/layers/dp_attention.py
+@@ -23,7 +23,7 @@
+-    derive_attention_widths,
++    derive_attn_tp_size,
+@@ -51,13 +51,7 @@ def deployment_attn_dp_size() -> int:
+-    attn_dp_size, _ = derive_attention_widths(
+-        tp_size=parallel.tp_size,
+-        attn_cp_size=parallel.attn_cp_size,
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/autoregressive/qwen3-coder-deployment.jsx` modified +0/-5; `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +1/-1
+  - runtime: `python/sglang/srt/layers/dp_attention.py` modified +22/-35; `python/sglang/srt/managers/tokenizer_control_mixin.py` modified +23/-23; `python/sglang/srt/entrypoints/http_server.py` modified +10/-6; `python/sglang/srt/managers/tokenizer_manager.py` modified +7/-7; `python/sglang/srt/entrypoints/engine.py` modified +6/-6; `python/sglang/srt/model_executor/runner/base_runner.py` modified +7/-5
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/dp_attention.py`, `python/sglang/srt/managers/tokenizer_control_mixin.py`, `python/sglang/srt/entrypoints/http_server.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #43689 - [Feat] sgl-router: Render Qwen3.8 (Max, 27B, Flash-Next) through sglang-processor
+
+- 链接: https://github.com/sgl-project/sglang/pull/43689
+- 状态/时间: merged / 2026-10-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `rust/sglang-processor/src/tool_call/models/qwen3_coder.rs`, `rust/sglang-processor/tests/fixtures/tool_parity/qwen3_coder.json`；关联提交 `817781b8285e`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 28 个文件，+5695/-106，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `rust/sglang-processor/src/tool_call/models/qwen3_coder.rs` added +998/-0 (998 lines)；`rust/sglang-processor/tests/fixtures/tool_parity/qwen3_coder.json` added +1738/-0 (1738 lines)。
+- 代码 diff 细节:
+  - `rust/sglang-processor/src/tool_call/models/qwen3_coder.rs` added +998/-0 (998 lines)
+  - `rust/sglang-processor/tests/fixtures/tool_parity/qwen3_coder.json` added +1738/-0 (1738 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `rust/sglang-processor/src/tool_call/models/qwen3_coder.rs` added +998/-0
+  - tests: `rust/sglang-processor/tests/fixtures/tool_parity/qwen3_coder.json` added +1738/-0
+- 验证与风险: 选中的变更文件包含测试 `rust/sglang-processor/tests/fixtures/tool_parity/qwen3_coder.json`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #46085 - [CI] [AMD] pr-test: Move large-model and perf tests from AMD PR CI to nightly
+
+- 链接: https://github.com/sgl-project/sglang/pull/46085
+- 状态/时间: merged / 2026-10-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/amd/test_qwen3_coder_next_8gpu.py`；关联提交 `b48809dfc2d2`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 10 个文件，+356/-338，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +1/-1 (2 lines)。
+- 代码 diff 细节:
+  - `test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +1/-1 (2 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/test_qwen3_coder_next_8gpu.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #44124 - [Fix] qwen3_coder: Preserve structured values in qwen3_coder mixed unions
+
+- 链接: https://github.com/sgl-project/sglang/pull/44124
+- 状态/时间: merged / 2026-10-27
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/function_call/qwen3_coder_detector.py`；关联提交 `9d45fdda46d5`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+240/-13，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +58/-13 (71 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +58/-13 (71 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +58/-13
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/qwen3_coder_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #47990 - [Refactor] imports: Import names from where they are defined; remove re-export shims
+
+- 链接: https://github.com/sgl-project/sglang/pull/47990
+- 状态/时间: merged / 2026-11-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`, `python/sglang/srt/models/qwen3_moe.py`；关联提交 `5bffd7427425`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 648 个文件，+1559/-3192，可读 patch 13111 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_moe.py` modified +1/-1 (2 lines); hunks: -77,7 +77,7；`docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +9/-9 (18 lines); hunks: -281,7 +281,7 @@ python -m sglang.launch_server \; -338,7 +338,7 @@ Max ITL (ms): 13.45；`docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +3/-3 (6 lines); hunks: -316,7 +316,7 @@ SGLANG_USE_AITER=0 python -m sglang.launch_server \; -373,7 +373,7 @@ Max ITL (ms): 18.53。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_moe.py` modified +1/-1 (2 lines); hunks: -77,7 +77,7
+  - `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +9/-9 (18 lines); hunks: -281,7 +281,7 @@ python -m sglang.launch_server \; -338,7 +338,7 @@ Max ITL (ms): 13.45
+  - `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +3/-3 (6 lines); hunks: -316,7 +316,7 @@ SGLANG_USE_AITER=0 python -m sglang.launch_server \; -373,7 +373,7 @@ Max ITL (ms): 18.53
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_moe.py
+@@ -77,7 +77,7 @@
+-from sglang.srt.utils.hf_transformers_utils import get_rope_config
++from sglang.srt.utils.hf_transformers import get_rope_config
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx
+@@ -281,7 +281,7 @@ python -m sglang.launch_server \
+-python3 -m sglang.bench_serving \
++python3 -m sglang.benchmark.serving \
+@@ -338,7 +338,7 @@ Max ITL (ms):                            13.45
+-python3 -m sglang.bench_serving \
++python3 -m sglang.benchmark.serving \
+@@ -395,7 +395,7 @@ Max ITL (ms):                            394.39
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx
+@@ -316,7 +316,7 @@ SGLANG_USE_AITER=0 python -m sglang.launch_server \
+-python3 -m sglang.bench_serving \
++python3 -m sglang.benchmark.serving \
+@@ -373,7 +373,7 @@ Max ITL (ms):                            18.53
+-python3 -m sglang.bench_serving \
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_moe.py` modified +1/-1
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +9/-9; `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +3/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_moe.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #47119 - [Feat] sgl-router: Render MiniMax-M3 and M3.1 through sglang-processor
+
+- 链接: https://github.com/sgl-project/sglang/pull/47119
+- 状态/时间: merged / 2026-11-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `rust/sglang-processor/src/tool_call/models/qwen3_coder.rs`；关联提交 `4387a94cf218`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 57 个文件，+2376/-157，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `rust/sglang-processor/src/tool_call/models/qwen3_coder.rs` modified +2/-12 (14 lines)。
+- 代码 diff 细节:
+  - `rust/sglang-processor/src/tool_call/models/qwen3_coder.rs` modified +2/-12 (14 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `rust/sglang-processor/src/tool_call/models/qwen3_coder.rs` modified +2/-12
+- 验证与风险: runtime 路径改动集中在 `rust/sglang-processor/src/tool_call/models/qwen3_coder.rs`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #49620 - [CI] [AMD] nightly: Drop models older than the latest two generations
+
+- 链接: https://github.com/sgl-project/sglang/pull/49620
+- 状态/时间: merged / 2026-11-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py`, `test/registered/amd/test_qwen3_coder_next_8gpu.py`；关联提交 `adea078db2f3`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 50 个文件，+185/-146，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py` modified +6/-1 (7 lines)；`test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +6/-1 (7 lines)。
+- 代码 diff 细节:
+  - `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py` modified +6/-1 (7 lines)
+  - `test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +6/-1 (7 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py` modified +6/-1; `test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +6/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py`, `test/registered/amd/test_qwen3_coder_next_8gpu.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #49600 - [Feat] function_call: Add granite_toolcall_parser for Granite 4.2
+
+- 链接: https://github.com/sgl-project/sglang/pull/49600
+- 状态/时间: merged / 2026-11-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/function_call/qwen3_coder_detector.py`；关联提交 `0745bfe49b85`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 10 个文件，+738/-37，可读 patch 907 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +6/-35 (41 lines); hunks: -1,12 +1,8; -15,6 +11,7; symbols: _get_param_type, _parse_finite_float, _convert_param_value，涉及 `_get_param_type, _parse_finite_float, _convert_param_value`。
+- 代码 diff 细节:
+  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +6/-35 (41 lines); hunks: -1,12 +1,8; -15,6 +11,7; symbols: _get_param_type, _parse_finite_float, _convert_param_value
 - 关键代码摘录:
 
 ```diff
 diff -- python/sglang/srt/function_call/qwen3_coder_detector.py
-@@ -54,6 +54,13 @@ def __init__(self):
-+        # Incremental parameter streaming state
-+        # When a string parameter value is very long (e.g. code), we stream it
-+        # incrementally instead of waiting for the complete </parameter> tag.
-+        self._streaming_param_active: bool = False
-+        self._streaming_param_emitted: int = 0  # chars processed in rest_of_slice
-+        self._streaming_param_leading_checked: bool = False
+@@ -1,12 +1,8 @@
+-import math
+-from jsonschema import Draft202012Validator
+-from referencing import Registry
+@@ -15,6 +11,7 @@
++    convert_string_union_value,
+@@ -102,13 +99,6 @@ def _get_param_type(self, param_schema: Any) -> str:
 ```
 
-- 已读文件:
-  - runtime: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +6/-35
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/qwen3_coder_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #50874 - [CI] suites: Unify CI suite and command names, skip instead of fail without run-ci, and share one finish-job check
+
+- 链接: https://github.com/sgl-project/sglang/pull/50874
+- 状态/时间: merged / 2026-11-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py`, `test/registered/amd/test_qwen3_coder_next_8gpu.py`, `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py`；关联提交 `31e55a512052`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 972 个文件，+2408/-5845，可读 patch 18337 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py` modified +2/-2 (4 lines); hunks: -3,7 +3,7; -30,7 +30,7；`test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +2/-2 (4 lines); hunks: -5,7 +5,7; -27,7 +27,7；`test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` modified +1/-1 (2 lines); hunks: -9,7 +9,7；`.github/workflows/pr-test-multimodal-gen.yml` modified +17/-9 (26 lines); hunks: -77,7 +77,8 @@ jobs:; -91,7 +92,8 @@ jobs:。
+- 代码 diff 细节:
+  - `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py` modified +2/-2 (4 lines); hunks: -3,7 +3,7; -30,7 +30,7
+  - `test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +2/-2 (4 lines); hunks: -5,7 +5,7; -27,7 +27,7
+  - `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` modified +1/-1 (2 lines); hunks: -9,7 +9,7
+  - `.github/workflows/pr-test-multimodal-gen.yml` modified +17/-9 (26 lines); hunks: -77,7 +77,8 @@ jobs:; -91,7 +92,8 @@ jobs:
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py
+@@ -3,7 +3,7 @@
+-Registry: nightly-amd-8-gpu-mi35x-qwen3-coder-next suite
++Registry: nightly-test-8-gpu-amd-mi35x suite
+@@ -30,7 +30,7 @@
+-    suite="nightly-amd-8-gpu-mi35x",
++    suite="nightly-test-8-gpu-amd-mi35x",
+diff -- test/registered/amd/test_qwen3_coder_next_8gpu.py
+@@ -5,7 +5,7 @@
+-Registry: stage-c-test-large-8-gpu-amd-mi35x-qwen3-coder-next suite
++Registry: nightly-test-8-gpu-amd-mi35x suite (disabled)
+@@ -27,7 +27,7 @@
+-    suite="nightly-amd-8-gpu-mi35x",
++    suite="nightly-test-8-gpu-amd-mi35x",
+diff -- test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py
+@@ -9,7 +9,7 @@
+-    suite="full-16-npu-a3",
++    suite="full-test-16-npu-a3",
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py` modified +2/-2; `test/registered/amd/test_qwen3_coder_next_8gpu.py` modified +2/-2; `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` modified +1/-1
+  - runtime: `.github/workflows/pr-test-multimodal-gen.yml` modified +17/-9
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py`, `test/registered/amd/test_qwen3_coder_next_8gpu.py`, `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #51074 - [Refactor] server_args: Remove deprecated flags, choice values and environment variables
+
+- 链接: https://github.com/sgl-project/sglang/pull/51074
+- 状态/时间: merged / 2026-11-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py`；关联提交 `7946e589c54d`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 392 个文件，+1478/-2385，可读 patch 10590 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` modified +2/-1 (3 lines); hunks: -30,7 +30,8 @@ class TestQwen3Coder480BA35B(GSM8KAscendMixin, CustomTestCase):; symbols: TestQwen3Coder480BA35B，涉及 `TestQwen3Coder480BA35B`；`python/sglang/srt/entrypoints/http_server.py` modified +7/-7 (14 lines); hunks: -1750,18 +1750,18 @@ async def parse_function_call_request(; symbols: parse_function_call_request，涉及 `parse_function_call_request`；`python/sglang/srt/layers/attention/attention_registry.py` modified +0/-12 (12 lines); hunks: -1,5 +1,4; -207,17 +206,6 @@ def create_qsa_backend(runner):; symbols: create_qsa_backend, _create_nsa_compat, create_dsv4_backend，涉及 `create_qsa_backend, _create_nsa_compat, create_dsv4_backend`；`python/sglang/srt/entrypoints/engine.py` modified +7/-1 (8 lines); hunks: -143,7 +143,12; -311,6 +316,7 @@ def __init__(self, **kwargs):; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` modified +2/-1 (3 lines); hunks: -30,7 +30,8 @@ class TestQwen3Coder480BA35B(GSM8KAscendMixin, CustomTestCase):; symbols: TestQwen3Coder480BA35B
+  - `python/sglang/srt/entrypoints/http_server.py` modified +7/-7 (14 lines); hunks: -1750,18 +1750,18 @@ async def parse_function_call_request(; symbols: parse_function_call_request
+  - `python/sglang/srt/layers/attention/attention_registry.py` modified +0/-12 (12 lines); hunks: -1,5 +1,4; -207,17 +206,6 @@ def create_qsa_backend(runner):; symbols: create_qsa_backend, _create_nsa_compat, create_dsv4_backend
+  - `python/sglang/srt/entrypoints/engine.py` modified +7/-1 (8 lines); hunks: -143,7 +143,12; -311,6 +316,7 @@ def __init__(self, **kwargs):; symbols: __init__
+  - `python/sglang/srt/function_call/function_call_parser.py` modified +5/-3 (8 lines); hunks: -2,6 +2,7; -89,7 +90,6 @@ class FunctionCallParser:; symbols: FunctionCallParser, __init__
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py
+@@ -30,7 +30,8 @@ class TestQwen3Coder480BA35B(GSM8KAscendMixin, CustomTestCase):
+-        "--disable-cuda-graph",
++        "--disable-decode-cuda-graph",
++        "--disable-prefill-cuda-graph",
+diff -- python/sglang/srt/entrypoints/http_server.py
+@@ -1750,18 +1750,18 @@ async def parse_function_call_request(
++        if text_parser is None:
++            # 1) Initialize the parser based on the request body
++            parser = FunctionCallParser(
++                tools=obj.tools,
++                tool_call_parser=obj.tool_call_parser,
++                tokenizer=get_global_state().tokenizer_manager.tokenizer,
+diff -- python/sglang/srt/layers/attention/attention_registry.py
+@@ -1,5 +1,4 @@
+-import warnings
+@@ -207,17 +206,6 @@ def create_qsa_backend(runner):
+-@register_attention_backend("nsa")
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` modified +2/-1
+  - runtime: `python/sglang/srt/entrypoints/http_server.py` modified +7/-7; `python/sglang/srt/layers/attention/attention_registry.py` modified +0/-12; `python/sglang/srt/entrypoints/engine.py` modified +7/-1; `python/sglang/srt/function_call/function_call_parser.py` modified +5/-3; `python/sglang/srt/models/sarvam_moe.py` modified +1/-4; `python/sglang/srt/multimodal/token_space_mm_process/serving_processor.py` modified +1/-4
+- 验证与风险: 选中的变更文件包含测试 `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #54271 - [Doc] cookbook: Browse models by modality and use case from page tags
+
+- 链接: https://github.com/sgl-project/sglang/pull/54271
+- 状态/时间: merged / 2026-12-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`；关联提交 `ae39f65932c2`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 210 个文件，+1404/-215，可读 patch 3140 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +1/-0 (1 lines); hunks: -2,6 +2,7；`docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +1/-0 (1 lines); hunks: -2,6 +2,7。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +1/-0 (1 lines); hunks: -2,6 +2,7
+  - `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +1/-0 (1 lines); hunks: -2,6 +2,7
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx
+@@ -2,6 +2,7 @@
++modalities: [text]
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx
+@@ -2,6 +2,7 @@
++modalities: [text]
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +1/-0; `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +1/-0
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
 ## 补漏结论
 

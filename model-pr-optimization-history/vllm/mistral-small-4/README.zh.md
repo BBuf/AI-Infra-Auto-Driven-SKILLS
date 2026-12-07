@@ -4,44 +4,81 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `examples/generate/multimodal/mistral-small_offline.py` | 无直接 PR 号提交 |
+| `examples/generate/multimodal/mistral-small_offline.py` | 未匹配到收录的 PR |
 | `examples/tool_chat_template_mistral.jinja` | [#5649](https://github.com/vllm-project/vllm/pull/5649) |
 | `examples/tool_chat_template_mistral3.jinja` | [#17195](https://github.com/vllm-project/vllm/pull/17195), [#17644](https://github.com/vllm-project/vllm/pull/17644) |
 | `examples/tool_chat_template_mistral_parallel.jinja` | [#5649](https://github.com/vllm-project/vllm/pull/5649) |
-| `tests/model_executor/test_mistral_large_3_eagle.py` | [#45217](https://github.com/vllm-project/vllm/pull/45217) |
-| `tests/models/fixtures/ministral_3b_chat.json` | 无直接 PR 号提交 |
+| `recipes/models/mistralai/Ministral-3-14B-Instruct-2512.yaml` | 未匹配到收录的 PR |
+| `recipes/models/mistralai/Ministral-3-8B-Reasoning-2512.yaml` | 未匹配到收录的 PR |
+| `recipes/models/mistralai/Mistral-Large-3-675B-Instruct-2512.yaml` | 未匹配到收录的 PR |
+| `recipes/models/mistralai/Mistral-Medium-3.5-128B.yaml` | 未匹配到收录的 PR |
+| `recipes/models/mistralai/Mistral-Small-4-119B-2603.yaml` | 未匹配到收录的 PR |
+| `recipes/models/mistralai/Voxtral-Mini-4B-Realtime-2602.yaml` | 未匹配到收录的 PR |
+| `rust/src/parser/src/reasoning/mistral.rs` | [#48013](https://github.com/vllm-project/vllm/pull/48013) |
+| `rust/src/parser/src/tool/json/mistral.rs` | [#69601](https://github.com/vllm-project/vllm/pull/69601) |
+| `rust/src/parser/src/tool/mistral.rs` | [#69601](https://github.com/vllm-project/vllm/pull/69601) |
+| `tests/model_executor/test_mistral_large_3_eagle.py` | [#45217](https://github.com/vllm-project/vllm/pull/45217), [#65449](https://github.com/vllm-project/vllm/pull/65449), [#67515](https://github.com/vllm-project/vllm/pull/67515) |
+| `tests/models/fixtures/ministral_3b_chat.json` | 未匹配到收录的 PR |
 | `tests/models/fixtures/mistral_small_3_chat.json` | [#14977](https://github.com/vllm-project/vllm/pull/14977) |
 | `tests/models/language/generation/test_mistral.py` | [#20093](https://github.com/vllm-project/vllm/pull/20093), [#28659](https://github.com/vllm-project/vllm/pull/28659), [#29918](https://github.com/vllm-project/vllm/pull/29918), [#48947](https://github.com/vllm-project/vllm/pull/48947) |
+| `tests/models/mistral/test_fused_ops.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#67984](https://github.com/vllm-project/vllm/pull/67984), [#68103](https://github.com/vllm-project/vllm/pull/68103) |
+| `tests/models/mistral/test_ml4_compressed_tensors.py` | [#71088](https://github.com/vllm-project/vllm/pull/71088) |
+| `tests/models/mistral/test_ml4_dspark.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `tests/models/multimodal/processing/test_mistral3.py` | [#52874](https://github.com/vllm-project/vllm/pull/52874), [#53758](https://github.com/vllm-project/vllm/pull/53758), [#57531](https://github.com/vllm-project/vllm/pull/57531) |
 | `tests/parser/mistral/__init__.py` | [#48947](https://github.com/vllm-project/vllm/pull/48947) |
 | `tests/parser/mistral/test_reasoning.py` | [#48947](https://github.com/vllm-project/vllm/pull/48947) |
-| `tests/parser/mistral/test_tool_calls.py` | [#48947](https://github.com/vllm-project/vllm/pull/48947) |
-| `tests/renderers/test_mistral.py` | 无直接 PR 号提交 |
-| `tests/tokenizers_/test_mistral.py` | [#29757](https://github.com/vllm-project/vllm/pull/29757), [#38150](https://github.com/vllm-project/vllm/pull/38150), [#41658](https://github.com/vllm-project/vllm/pull/41658), [#44622](https://github.com/vllm-project/vllm/pull/44622), [#48947](https://github.com/vllm-project/vllm/pull/48947), [#55735](https://github.com/vllm-project/vllm/pull/55735) |
-| `tests/tool_use/mistral/__init__.py` | 无直接 PR 号提交 |
-| `tests/tool_use/mistral/conftest.py` | 无直接 PR 号提交 |
-| `tests/tool_use/mistral/test_mistral_tool_calls.py` | [#39217](https://github.com/vllm-project/vllm/pull/39217), [#48947](https://github.com/vllm-project/vllm/pull/48947) |
+| `tests/parser/mistral/test_tool_calls.py` | [#48947](https://github.com/vllm-project/vllm/pull/48947), [#54844](https://github.com/vllm-project/vllm/pull/54844), [#64169](https://github.com/vllm-project/vllm/pull/64169), [#65118](https://github.com/vllm-project/vllm/pull/65118) |
+| `tests/renderers/test_mistral.py` | [#63812](https://github.com/vllm-project/vllm/pull/63812), [#70646](https://github.com/vllm-project/vllm/pull/70646) |
+| `tests/tokenizers_/test_mistral.py` | [#29757](https://github.com/vllm-project/vllm/pull/29757), [#38150](https://github.com/vllm-project/vllm/pull/38150), [#41658](https://github.com/vllm-project/vllm/pull/41658), [#44622](https://github.com/vllm-project/vllm/pull/44622), [#48947](https://github.com/vllm-project/vllm/pull/48947), [#55735](https://github.com/vllm-project/vllm/pull/55735), [#63812](https://github.com/vllm-project/vllm/pull/63812), [#64169](https://github.com/vllm-project/vllm/pull/64169) |
+| `tests/tool_use/mistral/__init__.py` | 未匹配到收录的 PR |
+| `tests/tool_use/mistral/conftest.py` | 未匹配到收录的 PR |
+| `tests/tool_use/mistral/test_mistral_tool_calls.py` | [#39217](https://github.com/vllm-project/vllm/pull/39217), [#48947](https://github.com/vllm-project/vllm/pull/48947), [#62638](https://github.com/vllm-project/vllm/pull/62638) |
 | `tests/tool_use/mistral/utils.py` | [#39217](https://github.com/vllm-project/vllm/pull/39217) |
 | `vllm/model_executor/models/mistral.py` | [#1196](https://github.com/vllm-project/vllm/pull/1196), [#1220](https://github.com/vllm-project/vllm/pull/1220), [#1254](https://github.com/vllm-project/vllm/pull/1254), [#1303](https://github.com/vllm-project/vllm/pull/1303), [#2868](https://github.com/vllm-project/vllm/pull/2868), [#32780](https://github.com/vllm-project/vllm/pull/32780), [#33095](https://github.com/vllm-project/vllm/pull/33095) |
-| `vllm/model_executor/models/mistral3.py` | [#15505](https://github.com/vllm-project/vllm/pull/15505), [#15950](https://github.com/vllm-project/vllm/pull/15950), [#17270](https://github.com/vllm-project/vllm/pull/17270), [#17428](https://github.com/vllm-project/vllm/pull/17428), [#21945](https://github.com/vllm-project/vllm/pull/21945), [#33939](https://github.com/vllm-project/vllm/pull/33939), [#36928](https://github.com/vllm-project/vllm/pull/36928), [#52874](https://github.com/vllm-project/vllm/pull/52874), [#53758](https://github.com/vllm-project/vllm/pull/53758), [#57531](https://github.com/vllm-project/vllm/pull/57531) |
+| `vllm/model_executor/models/mistral3.py` | [#15505](https://github.com/vllm-project/vllm/pull/15505), [#15950](https://github.com/vllm-project/vllm/pull/15950), [#17270](https://github.com/vllm-project/vllm/pull/17270), [#17428](https://github.com/vllm-project/vllm/pull/17428), [#21945](https://github.com/vllm-project/vllm/pull/21945), [#33939](https://github.com/vllm-project/vllm/pull/33939), [#36928](https://github.com/vllm-project/vllm/pull/36928), [#52874](https://github.com/vllm-project/vllm/pull/52874), [#53758](https://github.com/vllm-project/vllm/pull/53758), [#56277](https://github.com/vllm-project/vllm/pull/56277), [#57531](https://github.com/vllm-project/vllm/pull/57531) |
 | `vllm/model_executor/models/mistral_eagle.py` | [#41024](https://github.com/vllm-project/vllm/pull/41024) |
 | `vllm/model_executor/models/mistral_large_3.py` | [#29757](https://github.com/vllm-project/vllm/pull/29757), [#48153](https://github.com/vllm-project/vllm/pull/48153) |
-| `vllm/model_executor/models/mistral_large_3_eagle.py` | [#29757](https://github.com/vllm-project/vllm/pull/29757), [#36163](https://github.com/vllm-project/vllm/pull/36163), [#37232](https://github.com/vllm-project/vllm/pull/37232), [#45217](https://github.com/vllm-project/vllm/pull/45217), [#48153](https://github.com/vllm-project/vllm/pull/48153) |
-| `vllm/parser/mistral.py` | [#44596](https://github.com/vllm-project/vllm/pull/44596), [#48947](https://github.com/vllm-project/vllm/pull/48947), [#50515](https://github.com/vllm-project/vllm/pull/50515) |
+| `vllm/model_executor/models/mistral_large_3_eagle.py` | [#29757](https://github.com/vllm-project/vllm/pull/29757), [#36163](https://github.com/vllm-project/vllm/pull/36163), [#37232](https://github.com/vllm-project/vllm/pull/37232), [#45217](https://github.com/vllm-project/vllm/pull/45217), [#48153](https://github.com/vllm-project/vllm/pull/48153), [#57633](https://github.com/vllm-project/vllm/pull/57633), [#65449](https://github.com/vllm-project/vllm/pull/65449), [#67515](https://github.com/vllm-project/vllm/pull/67515) |
+| `vllm/models/mistral/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/amd/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/amd/attention.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/amd/indexer.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#67984](https://github.com/vllm-project/vllm/pull/67984) |
+| `vllm/models/mistral/amd/mlp.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/amd/moe.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/amd/ops/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/amd/ops/indexer.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#67984](https://github.com/vllm-project/vllm/pull/67984) |
+| `vllm/models/mistral/amd/ops/layernorm.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/amd/ops/ssmax.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/amd/ssmax.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/common/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/common/layer_spec.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/common/rope.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/nvidia/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/nvidia/attention.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/nvidia/indexer.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#68103](https://github.com/vllm-project/vllm/pull/68103) |
+| `vllm/models/mistral/nvidia/mlp.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/nvidia/moe.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/nvidia/ops/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/nvidia/ops/indexer.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/nvidia/ops/layernorm.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/nvidia/ops/ssmax.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/nvidia/ssmax.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/parser/mistral.py` | [#44596](https://github.com/vllm-project/vllm/pull/44596), [#48947](https://github.com/vllm-project/vllm/pull/48947), [#50515](https://github.com/vllm-project/vllm/pull/50515), [#54844](https://github.com/vllm-project/vllm/pull/54844), [#64169](https://github.com/vllm-project/vllm/pull/64169), [#65118](https://github.com/vllm-project/vllm/pull/65118) |
 | `vllm/reasoning/mistral_reasoning_parser.py` | [#30391](https://github.com/vllm-project/vllm/pull/30391), [#44596](https://github.com/vllm-project/vllm/pull/44596), [#48947](https://github.com/vllm-project/vllm/pull/48947) |
-| `vllm/renderers/mistral.py` | 无直接 PR 号提交 |
-| `vllm/tokenizers/mistral.py` | [#29757](https://github.com/vllm-project/vllm/pull/29757), [#31138](https://github.com/vllm-project/vllm/pull/31138), [#34651](https://github.com/vllm-project/vllm/pull/34651), [#36971](https://github.com/vllm-project/vllm/pull/36971), [#37209](https://github.com/vllm-project/vllm/pull/37209), [#38150](https://github.com/vllm-project/vllm/pull/38150), [#39217](https://github.com/vllm-project/vllm/pull/39217), [#41658](https://github.com/vllm-project/vllm/pull/41658), [#48947](https://github.com/vllm-project/vllm/pull/48947), [#55735](https://github.com/vllm-project/vllm/pull/55735), [#56325](https://github.com/vllm-project/vllm/pull/56325) |
+| `vllm/renderers/mistral.py` | [#63812](https://github.com/vllm-project/vllm/pull/63812) |
+| `vllm/tokenizers/mistral.py` | [#29757](https://github.com/vllm-project/vllm/pull/29757), [#31138](https://github.com/vllm-project/vllm/pull/31138), [#34651](https://github.com/vllm-project/vllm/pull/34651), [#36971](https://github.com/vllm-project/vllm/pull/36971), [#37209](https://github.com/vllm-project/vllm/pull/37209), [#38150](https://github.com/vllm-project/vllm/pull/38150), [#39217](https://github.com/vllm-project/vllm/pull/39217), [#41658](https://github.com/vllm-project/vllm/pull/41658), [#48947](https://github.com/vllm-project/vllm/pull/48947), [#55735](https://github.com/vllm-project/vllm/pull/55735), [#56325](https://github.com/vllm-project/vllm/pull/56325), [#63812](https://github.com/vllm-project/vllm/pull/63812), ... (13 total) |
 | `vllm/tool_parsers/mistral_tool_parser.py` | [#30724](https://github.com/vllm-project/vllm/pull/30724), [#34651](https://github.com/vllm-project/vllm/pull/34651), [#37209](https://github.com/vllm-project/vllm/pull/37209), [#38150](https://github.com/vllm-project/vllm/pull/38150), [#39217](https://github.com/vllm-project/vllm/pull/39217), [#39294](https://github.com/vllm-project/vllm/pull/39294), [#40043](https://github.com/vllm-project/vllm/pull/40043), [#40531](https://github.com/vllm-project/vllm/pull/40531), [#41658](https://github.com/vllm-project/vllm/pull/41658), [#41730](https://github.com/vllm-project/vllm/pull/41730), [#44596](https://github.com/vllm-project/vllm/pull/44596), [#47550](https://github.com/vllm-project/vllm/pull/47550), ... (14 total) |
-| `vllm/transformers_utils/configs/mistral.py` | [#1196](https://github.com/vllm-project/vllm/pull/1196), [#1254](https://github.com/vllm-project/vllm/pull/1254), [#20570](https://github.com/vllm-project/vllm/pull/20570), [#28659](https://github.com/vllm-project/vllm/pull/28659), [#29172](https://github.com/vllm-project/vllm/pull/29172), [#29239](https://github.com/vllm-project/vllm/pull/29239), [#29757](https://github.com/vllm-project/vllm/pull/29757), [#33521](https://github.com/vllm-project/vllm/pull/33521), [#34104](https://github.com/vllm-project/vllm/pull/34104), [#36163](https://github.com/vllm-project/vllm/pull/36163), [#37104](https://github.com/vllm-project/vllm/pull/37104), ... (13 total) |
+| `vllm/transformers_utils/configs/mistral.py` | [#1196](https://github.com/vllm-project/vllm/pull/1196), [#1254](https://github.com/vllm-project/vllm/pull/1254), [#20570](https://github.com/vllm-project/vllm/pull/20570), [#28659](https://github.com/vllm-project/vllm/pull/28659), [#29172](https://github.com/vllm-project/vllm/pull/29172), [#29239](https://github.com/vllm-project/vllm/pull/29239), [#29757](https://github.com/vllm-project/vllm/pull/29757), [#33521](https://github.com/vllm-project/vllm/pull/33521), [#34104](https://github.com/vllm-project/vllm/pull/34104), [#36163](https://github.com/vllm-project/vllm/pull/36163), [#37104](https://github.com/vllm-project/vllm/pull/37104), [#37292](https://github.com/vllm-project/vllm/pull/37292), ... (13 total) |
 | `vllm/utils/mistral.py` | [#34651](https://github.com/vllm-project/vllm/pull/34651), [#40043](https://github.com/vllm-project/vllm/pull/40043), [#48947](https://github.com/vllm-project/vllm/pull/48947) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 57
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 73
 - 原文档显式引用补充 PR 数: 14
-- 当前文档总 PR 数: 71
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 87
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -118,6 +155,22 @@
 | 2026-09-18 | [#56325](https://github.com/vllm-project/vllm/pull/56325) | merged | [Tokenizer] Drop dead Mistral tokenizer shims for transformers#41962 | `vllm/tokenizers/mistral.py` |
 | 2026-09-21 | [#53758](https://github.com/vllm-project/vllm/pull/53758) | merged | [Bugfix][Model] Mistral3: align placeholder grid with public processor | `tests/models/multimodal/processing/test_mistral3.py`, `vllm/model_executor/models/mistral3.py` |
 | 2026-09-29 | [#57531](https://github.com/vllm-project/vllm/pull/57531) | merged | [MM][Mistral3] Image preprocessing optimization | `tests/models/multimodal/processing/test_mistral3.py`, `vllm/model_executor/models/mistral3.py` |
+| 2026-10-06 | [#54844](https://github.com/vllm-project/vllm/pull/54844) | merged | [Bugfix][Parser] Mistral pre-v11: don't fail requests on unexpected tool call JSON | `tests/parser/mistral/test_tool_calls.py`, `vllm/parser/mistral.py` |
+| 2026-10-09 | [#57633](https://github.com/vllm-project/vllm/pull/57633) | merged | [Bugfix][Spec Decode] Fix multimodal embedding merge in Llama 4 and Mistral Large 3 EAGLE drafters | `vllm/model_executor/models/mistral_large_3_eagle.py` |
+| 2026-10-21 | [#62638](https://github.com/vllm-project/vllm/pull/62638) | merged | [XPU][Test] Relax streaming/non-streaming equality in mistral tool_choice=none test | `tests/tool_use/mistral/test_mistral_tool_calls.py`, `.buildkite/intel_jobs/entrypoints_intel.yaml` |
+| 2026-10-27 | [#63812](https://github.com/vllm-project/vllm/pull/63812) | merged | [Frontend][Mistral] Forward response_format to mistral-common chat templating | `tests/tokenizers_/test_mistral.py`, `vllm/tokenizers/mistral.py`, `tests/renderers/test_mistral.py` |
+| 2026-10-29 | [#64169](https://github.com/vllm-project/vllm/pull/64169) | merged | [Mistral] Use get_grammar_for_chat_request in MistralParser and require mistral-common 1.13.0 | `tests/tokenizers_/test_mistral.py`, `tests/parser/mistral/test_tool_calls.py`, `vllm/parser/mistral.py` |
+| 2026-11-02 | [#65118](https://github.com/vllm-project/vllm/pull/65118) | merged | [Bugfix][Mistral] Keep skip_special_tokens for MistralTokenizer in Responses / legacy parser path | `tests/parser/mistral/test_tool_calls.py`, `vllm/parser/mistral.py` |
+| 2026-11-03 | [#56277](https://github.com/vllm-project/vllm/pull/56277) | merged | [MM] Mistral vision Encoder CG support | `vllm/model_executor/models/mistral3.py` |
+| 2026-11-04 | [#65449](https://github.com/vllm-project/vllm/pull/65449) | merged | [Bugfix][Spec Decode] Initialize Mistral EAGLE weight-loader state | `tests/model_executor/test_mistral_large_3_eagle.py`, `vllm/model_executor/models/mistral_large_3_eagle.py` |
+| 2026-11-13 | [#64534](https://github.com/vllm-project/vllm/pull/64534) | merged | [Model] Add Mistral Large 4 | `vllm/models/mistral/amd/ops/indexer.py`, `vllm/models/mistral/nvidia/ops/indexer.py`, `tests/models/mistral/test_fused_ops.py` |
+| 2026-11-16 | [#67984](https://github.com/vllm-project/vllm/pull/67984) | merged | [ROCm][Bugfix] Port Mistral Large 4 AMD indexer cache to get_kv_cache_config | `tests/models/mistral/test_fused_ops.py`, `vllm/models/mistral/amd/indexer.py`, `vllm/models/mistral/amd/ops/indexer.py` |
+| 2026-11-20 | [#48013](https://github.com/vllm-project/vllm/pull/48013) | merged | [Rust Frontend] Add mistral reasoning parser | `rust/src/parser/src/reasoning/mistral.rs` |
+| 2026-11-24 | [#68103](https://github.com/vllm-project/vllm/pull/68103) | merged | [Bugfix][Model] Port Mistral Large 4 NVIDIA indexer cache to get_kv_cache_config | `tests/models/mistral/test_fused_ops.py`, `vllm/models/mistral/nvidia/indexer.py` |
+| 2026-11-24 | [#69601](https://github.com/vllm-project/vllm/pull/69601) | merged | [Rust Frontend] Parse Mistral v11+ tool calls | `rust/src/parser/src/tool/mistral.rs`, `rust/src/parser/src/tool/json/mistral.rs` |
+| 2026-11-30 | [#70646](https://github.com/vllm-project/vllm/pull/70646) | merged | [Bugfix][Frontend] Support image_pil chat content in MistralTokenizer | `vllm/tokenizers/mistral.py`, `tests/renderers/test_mistral.py` |
+| 2026-11-30 | [#67515](https://github.com/vllm-project/vllm/pull/67515) | merged | [Bugfix][Spec Decode] Isolate Mistral EAGLE draft configuration | `tests/model_executor/test_mistral_large_3_eagle.py`, `vllm/model_executor/models/mistral_large_3_eagle.py` |
+| 2026-12-02 | [#71088](https://github.com/vllm-project/vllm/pull/71088) | merged | [Bugfix][Mistral] Skip KV-cache quantization params in the Mistral Large 4 loader check | `tests/models/mistral/test_ml4_compressed_tensors.py`, `vllm/models/mistral/mistral_large4/nvidia/model.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -966,11 +1019,10 @@ diff -- vllm/reasoning/mistral_reasoning_parser.py
 
 - 链接: https://github.com/vllm-project/vllm/pull/30588
 - 状态/时间: closed / 2025-12-15
-- 元数据刷新说明: 当前 GitHub API 查询失败（`command failed: gh api repos/vllm-project/vllm/pulls/30588 gh: API rate limit exceeded for user ID 35585791. If you reach out to GitHub Support for help, please include the requ...`）；保留此前已审计卡片，避免丢弃不可变提交与 diff 证据。
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 241 个文件，+6757/-2646，可读 patch 15228 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「Fix edge case Mistral tool parser」；模型线: Mistral Small 4；类别: 缺陷修复；主要 diff: `vllm/model_executor/models/audioflamingo3.py`, `vllm/model_executor/models/bagel.py`, `vllm/model_executor/models/qwen3_vl.py`；技术摘要: 覆盖「Fix edge case Mistral tool parser」；主要实现面是 `vllm/model_executor/models/audioflamingo3.py`, `vllm/model_executor/models/bagel.py`, `vllm/model_executor/models/qwen3_vl.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `vllm/model_executor/models/audioflamingo3.py` added +639/-0 (639 lines); hunks: -0,0 +1,639; symbols: AudioFlamingo3FeatureInputs, AudioFlamingo3EmbeddingInputs, AudioFlamingo3Encoder, __init__，涉及 `AudioFlamingo3FeatureInputs, AudioFlamingo3EmbeddingInputs, AudioFlamingo3Encoder`；`vllm/model_executor/models/bagel.py` added +584/-0 (584 lines); hunks: -0,0 +1,584; symbols: BagelImagePixelInputs, BagelVisionMLP, __init__, forward，涉及 `BagelImagePixelInputs, BagelVisionMLP, __init__`；`vllm/model_executor/models/qwen3_vl.py` modified +448/-34 (482 lines); hunks: -50,7 +50,7; -67,12 +67,19; symbols: __init__, forward，涉及 `__init__, forward`；`tests/models/multimodal/generation/test_vit_backend_functionality.py` added +434/-0 (434 lines); hunks: -0,0 +1,434; symbols: build_dots_ocr_prompt, build_processor_prompt, build_ovis_prompt, build_qwen2_5_video_prompt，涉及 `build_dots_ocr_prompt, build_processor_prompt, build_ovis_prompt`。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 241 个文件，+6757/-2646，可读 patch 15228 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/audioflamingo3.py` added +639/-0 (639 lines); hunks: -0,0 +1,639; symbols: AudioFlamingo3FeatureInputs, AudioFlamingo3EmbeddingInputs, AudioFlamingo3Encoder, __init__，涉及 `AudioFlamingo3FeatureInputs, AudioFlamingo3EmbeddingInputs, AudioFlamingo3Encoder`；`vllm/model_executor/models/bagel.py` added +584/-0 (584 lines); hunks: -0,0 +1,584; symbols: BagelImagePixelInputs, BagelVisionMLP, __init__, forward，涉及 `BagelImagePixelInputs, BagelVisionMLP, __init__`；`vllm/model_executor/models/qwen3_vl.py` modified +448/-34 (482 lines); hunks: -50,7 +50,7; -67,12 +67,19; symbols: __init__, forward，涉及 `__init__, forward`；`tests/models/multimodal/generation/test_vit_backend_functionality.py` added +434/-0 (434 lines); hunks: -0,0 +1,434; symbols: build_dots_ocr_prompt, build_processor_prompt, build_ovis_prompt, build_qwen2_5_video_prompt，涉及 `build_dots_ocr_prompt, build_processor_prompt, build_ovis_prompt`。
 - 代码 diff 细节:
   - `vllm/model_executor/models/audioflamingo3.py` added +639/-0 (639 lines); hunks: -0,0 +1,639; symbols: AudioFlamingo3FeatureInputs, AudioFlamingo3EmbeddingInputs, AudioFlamingo3Encoder, __init__
   - `vllm/model_executor/models/bagel.py` added +584/-0 (584 lines); hunks: -0,0 +1,584; symbols: BagelImagePixelInputs, BagelVisionMLP, __init__, forward
@@ -1000,10 +1052,10 @@ diff -- vllm/model_executor/models/qwen3_vl.py
 @@ -50,7 +50,7 @@
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/audioflamingo3.py` added +639/-0; `vllm/model_executor/models/bagel.py` added +584/-0; `vllm/model_executor/models/qwen3_vl.py` modified +448/-34; `vllm/attention/layers/mm_encoder_attention.py` added +284/-0; `vllm/model_executor/layers/quantization/fp8.py` modified +157/-92
   - tests: `tests/models/multimodal/generation/test_vit_backend_functionality.py` added +434/-0; `tests/entrypoints/openai/test_sparse_tensor_validation.py` added +342/-0; `tests/models/multimodal/generation/test_whisper.py` modified +123/-111
-- 验证与风险: diff 自带测试面 `.buildkite/scripts/scheduled_integration_test/qwen3_next_mtp_async_eplb.sh`, `tests/compile/distributed/test_fusions_e2e.py`, `tests/compile/test_dynamic_shapes_compilation.py`, `tests/conftest.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+- 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/generation/test_vit_backend_functionality.py`, `tests/entrypoints/openai/test_sparse_tensor_validation.py`, `tests/models/multimodal/generation/test_whisper.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #30724 - Fix edge case Mistral tool parser
 
@@ -2485,6 +2537,570 @@ diff -- vllm/model_executor/models/mistral3.py
   - tests: `tests/models/multimodal/processing/test_mistral3.py` modified +128/-2
   - runtime: `vllm/model_executor/models/mistral3.py` modified +19/-3
 - 验证与风险: diff 自带测试面 `tests/models/multimodal/processing/test_mistral3.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #54844 - [Bugfix][Parser] Mistral pre-v11: don't fail requests on unexpected tool call JSON
+
+- 链接: https://github.com/vllm-project/vllm/pull/54844
+- 状态/时间: merged / 2026-10-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/parser/mistral/test_tool_calls.py`, `vllm/parser/mistral.py`；关联提交 `a3e0243b1c3e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+208/-56，可读 patch 387 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/parser/mistral/test_tool_calls.py` modified +128/-11 (139 lines); hunks: -475,17 +475,22 @@ def test_extract_tool_calls_pre_v11_tokenizer(; -506,15 +511,126 @@ def test_extract_tool_calls_pre_v11_regex_fallback(; symbols: test_extract_tool_calls_pre_v11_tokenizer, test_extract_tool_calls_pre_v11_multiple_bot_tokens_raises, test_extract_tool_calls_pre_v11_multiple_bot_tokens, test_extract_tool_calls_pre_v11_regex_fallback，涉及 `test_extract_tool_calls_pre_v11_tokenizer, test_extract_tool_calls_pre_v11_multiple_bot_tokens_raises, test_extract_tool_calls_pre_v11_multiple_bot_tokens`；`vllm/parser/mistral.py` modified +80/-45 (125 lines); hunks: -117,6 +117,37 @@ def _is_pre_v11_tokeniser(model_tokenizer: TokenizerLike) -...; -301,6 +332,7 @@ def __init__(; symbols: _is_pre_v11_tokeniser, _pre_v11_function_calls, mistral_config, __init__，涉及 `_is_pre_v11_tokeniser, _pre_v11_function_calls, mistral_config`。
+- 代码 diff 细节:
+  - `tests/parser/mistral/test_tool_calls.py` modified +128/-11 (139 lines); hunks: -475,17 +475,22 @@ def test_extract_tool_calls_pre_v11_tokenizer(; -506,15 +511,126 @@ def test_extract_tool_calls_pre_v11_regex_fallback(; symbols: test_extract_tool_calls_pre_v11_tokenizer, test_extract_tool_calls_pre_v11_multiple_bot_tokens_raises, test_extract_tool_calls_pre_v11_multiple_bot_tokens, test_extract_tool_calls_pre_v11_regex_fallback
+  - `vllm/parser/mistral.py` modified +80/-45 (125 lines); hunks: -117,6 +117,37 @@ def _is_pre_v11_tokeniser(model_tokenizer: TokenizerLike) -...; -301,6 +332,7 @@ def __init__(; symbols: _is_pre_v11_tokeniser, _pre_v11_function_calls, mistral_config, __init__
+- 关键代码摘录:
+
+```diff
+diff -- tests/parser/mistral/test_tool_calls.py
+@@ -475,17 +475,22 @@ def test_extract_tool_calls_pre_v11_tokenizer(
+-def test_extract_tool_calls_pre_v11_multiple_bot_tokens_raises(
++def test_extract_tool_calls_pre_v11_multiple_bot_tokens(
++    """A second BOT token must not fail the request; like streaming, only the
++    calls after the first BOT token are extracted."""
+-    with pytest.raises(ValueError, match="Only one BOT token"):
+-        mistral_pre_v11_tool_parser.extract_tool_calls(
+diff -- vllm/parser/mistral.py
+@@ -117,6 +117,37 @@ def _is_pre_v11_tokeniser(model_tokenizer: TokenizerLike) -> bool:
++def _pre_v11_function_calls(parsed: Any) -> list[FunctionCall]:
++    """Decode the JSON after a pre-v11 ``[TOOL_CALLS]`` marker.
++    Mirrors the streaming path: a bare object is a single call, entries that
++    are not call objects are skipped, a missing or non-string name becomes
++    ``""`` (as in the v11+ path) and string arguments are kept as-is.
++    """
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/parser/mistral/test_tool_calls.py` modified +128/-11
+  - runtime: `vllm/parser/mistral.py` modified +80/-45
+- 验证与风险: 选中的变更文件包含测试 `tests/parser/mistral/test_tool_calls.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #57633 - [Bugfix][Spec Decode] Fix multimodal embedding merge in Llama 4 and Mistral Large 3 EAGLE drafters
+
+- 链接: https://github.com/vllm-project/vllm/pull/57633
+- 状态/时间: merged / 2026-10-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/mistral_large_3_eagle.py`；关联提交 `581692cc0fd5`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+71/-5，可读 patch 114 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/mistral_large_3_eagle.py` modified +26/-3 (29 lines); hunks: -23,8 +23,17; -148,7 +157,21 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__, get_language_model, embed_input_ids, forward，涉及 `__init__, get_language_model, embed_input_ids`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/mistral_large_3_eagle.py` modified +26/-3 (29 lines); hunks: -23,8 +23,17; -148,7 +157,21 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__, get_language_model, embed_input_ids, forward
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/mistral_large_3_eagle.py
+@@ -23,8 +23,17 @@
+-from .interfaces import SupportsMultiModal, SupportsMultiModalEmbeddings
+-from .utils import WeightsMapper, make_empty_intermediate_tensors_factory, maybe_prefix
++from .interfaces import (
++    MultiModalEmbeddings,
++    SupportsMultiModalEmbeddings,
++    _require_is_multimodal,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/mistral_large_3_eagle.py` modified +26/-3
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/mistral_large_3_eagle.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #62638 - [XPU][Test] Relax streaming/non-streaming equality in mistral tool_choice=none test
+
+- 链接: https://github.com/vllm-project/vllm/pull/62638
+- 状态/时间: merged / 2026-10-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/tool_use/mistral/test_mistral_tool_calls.py`；关联提交 `fc9b7e654643`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+11/-2，可读 patch 41 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/tool_use/mistral/test_mistral_tool_calls.py` modified +11/-1 (12 lines); hunks: -2,6 +2,7; -17,6 +18,7; symbols: test_tool_call_none_with_tools，涉及 `test_tool_call_none_with_tools`；`.buildkite/intel_jobs/entrypoints_intel.yaml` modified +0/-1 (1 lines); hunks: -137,7 +137,6 @@ steps:。
+- 代码 diff 细节:
+  - `tests/tool_use/mistral/test_mistral_tool_calls.py` modified +11/-1 (12 lines); hunks: -2,6 +2,7; -17,6 +18,7; symbols: test_tool_call_none_with_tools
+  - `.buildkite/intel_jobs/entrypoints_intel.yaml` modified +0/-1 (1 lines); hunks: -137,7 +137,6 @@ steps:
+- 关键代码摘录:
+
+```diff
+diff -- tests/tool_use/mistral/test_mistral_tool_calls.py
+@@ -2,6 +2,7 @@
++import os
+@@ -17,6 +18,7 @@
++from vllm.platforms import current_platform
+@@ -334,7 +336,15 @@ async def test_tool_call_none_with_tools(
+-        assert streamed_content == non_streaming_content
++        if current_platform.is_xpu():
+diff -- .buildkite/intel_jobs/entrypoints_intel.yaml
+@@ -137,7 +137,6 @@ steps:
+-    --deselect="tests/tool_use/mistral/test_mistral_tool_calls.py::test_tool_call_none_with_tools[ministral-3b]"
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/tool_use/mistral/test_mistral_tool_calls.py` modified +11/-1
+  - runtime: `.buildkite/intel_jobs/entrypoints_intel.yaml` modified +0/-1
+- 验证与风险: 选中的变更文件包含测试 `tests/tool_use/mistral/test_mistral_tool_calls.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #63812 - [Frontend][Mistral] Forward response_format to mistral-common chat templating
+
+- 链接: https://github.com/vllm-project/vllm/pull/63812
+- 状态/时间: merged / 2026-10-27
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/renderers/test_mistral.py`, `tests/tokenizers_/test_mistral.py`, `vllm/renderers/mistral.py`, `vllm/tokenizers/mistral.py`；关联提交 `5d35ce3934a7`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+139/-70，可读 patch 328 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/tokenizers_/test_mistral.py` modified +21/-52 (73 lines); hunks: -2325,19 +2325,17 @@ def v15_mistral_tokenizer() -> MistralTokenizer:; -2352,54 +2350,25 @@ def fake_apply_chat_template(**kwargs):; symbols: v15_mistral_tokenizer, v13_mistral_tokenizer, test_v15_apply_chat_template_passes_reasoning_effort_high, test_apply_chat_template_forwards_kwargs，涉及 `v15_mistral_tokenizer, v13_mistral_tokenizer, test_v15_apply_chat_template_passes_reasoning_effort_high`；`vllm/tokenizers/mistral.py` modified +10/-12 (22 lines); hunks: -390,22 +390,20 @@ def apply_chat_template(; -416,7 +414,7 @@ def apply_chat_template(; symbols: apply_chat_template, decode，涉及 `apply_chat_template, decode`；`tests/renderers/test_mistral.py` modified +54/-0 (54 lines); hunks: -10,6 +10,12; -94,6 +100,54 @@ def mocked_apply_chat_template(*_args, **_kwargs):; symbols: mocked_apply_chat_template, test_renderer_passes_response_format_to_tokenizer, test_apply_mistral_chat_template_thinking_chunk，涉及 `mocked_apply_chat_template, test_renderer_passes_response_format_to_tokenizer, test_apply_mistral_chat_template_thinking_chunk`；`vllm/renderers/mistral.py` modified +16/-6 (22 lines); hunks: -1,6 +1,8; -47,6 +49,18 @@ def safe_apply_chat_template(; symbols: safe_apply_chat_template, _get_chat_template_kwargs, MistralRenderer, __init__，涉及 `safe_apply_chat_template, _get_chat_template_kwargs, MistralRenderer`。
+- 代码 diff 细节:
+  - `tests/tokenizers_/test_mistral.py` modified +21/-52 (73 lines); hunks: -2325,19 +2325,17 @@ def v15_mistral_tokenizer() -> MistralTokenizer:; -2352,54 +2350,25 @@ def fake_apply_chat_template(**kwargs):; symbols: v15_mistral_tokenizer, v13_mistral_tokenizer, test_v15_apply_chat_template_passes_reasoning_effort_high, test_apply_chat_template_forwards_kwargs
+  - `vllm/tokenizers/mistral.py` modified +10/-12 (22 lines); hunks: -390,22 +390,20 @@ def apply_chat_template(; -416,7 +414,7 @@ def apply_chat_template(; symbols: apply_chat_template, decode
+  - `tests/renderers/test_mistral.py` modified +54/-0 (54 lines); hunks: -10,6 +10,12; -94,6 +100,54 @@ def mocked_apply_chat_template(*_args, **_kwargs):; symbols: mocked_apply_chat_template, test_renderer_passes_response_format_to_tokenizer, test_apply_mistral_chat_template_thinking_chunk
+  - `vllm/renderers/mistral.py` modified +16/-6 (22 lines); hunks: -1,6 +1,8; -47,6 +49,18 @@ def safe_apply_chat_template(; symbols: safe_apply_chat_template, _get_chat_template_kwargs, MistralRenderer, __init__
+- 关键代码摘录:
+
+```diff
+diff -- tests/tokenizers_/test_mistral.py
+@@ -2325,19 +2325,17 @@ def v15_mistral_tokenizer() -> MistralTokenizer:
+-@pytest.fixture(scope="module")
+-def v13_mistral_tokenizer() -> MistralTokenizer:
+-    """Load the v13 Mistral tokenizer; skip if unavailable."""
+-    try:
+-        return MistralTokenizer.from_pretrained("mistralai/Magistral-Small-2509")
+-    except Exception:
+diff -- vllm/tokenizers/mistral.py
+@@ -390,22 +390,20 @@ def apply_chat_template(
+-        continue_final_message = kwargs.get("continue_final_message", False)
+-        tokenize = kwargs.get("tokenize", True)
+-        padding = kwargs.get("padding", False)
+-        truncation = kwargs.get("truncation", False)
+-        max_length = kwargs.get("max_length")
+-        version_kwargs = {}
+diff -- tests/renderers/test_mistral.py
+@@ -10,6 +10,12 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/tokenizers_/test_mistral.py` modified +21/-52; `tests/renderers/test_mistral.py` modified +54/-0
+  - runtime: `vllm/tokenizers/mistral.py` modified +10/-12; `vllm/renderers/mistral.py` modified +16/-6
+- 验证与风险: 选中的变更文件包含测试 `tests/tokenizers_/test_mistral.py`, `tests/renderers/test_mistral.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #64169 - [Mistral] Use get_grammar_for_chat_request in MistralParser and require mistral-common 1.13.0
+
+- 链接: https://github.com/vllm-project/vllm/pull/64169
+- 状态/时间: merged / 2026-10-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/parser/mistral/test_tool_calls.py`, `tests/tokenizers_/test_mistral.py`, `vllm/parser/mistral.py`；关联提交 `e5571b97fce2`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 13 个文件，+275/-175，可读 patch 739 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/tokenizers_/test_mistral.py` modified +4/-12 (16 lines); hunks: -2276,7 +2276,10 @@ def test_convert_ids_to_tokens_pre_args_tekken():; -2286,17 +2289,6 @@ def test_validate_request_params_valid_effort(reasoning_e...; symbols: test_convert_ids_to_tokens_pre_args_tekken, test_validate_request_params_valid_effort, test_validate_request_params_rejects_unsupported_effort, test_validate_request_params_rejects_chat_template，涉及 `test_convert_ids_to_tokens_pre_args_tekken, test_validate_request_params_valid_effort, test_validate_request_params_rejects_unsupported_effort`；`tests/parser/mistral/test_tool_calls.py` modified +202/-66 (268 lines); hunks: -10,6 +10,9; -38,7 +41,7; symbols: _make_request, _adjusted_grammar, test_adjust_request_grammar_factory，涉及 `_make_request, _adjusted_grammar, test_adjust_request_grammar_factory`；`vllm/parser/mistral.py` modified +59/-84 (143 lines); hunks: -13,20 +13,12; -40,6 +32,7; symbols: is_valid_id, _mistral_response_format, _is_pre_v11_tokeniser, adjust_request，涉及 `is_valid_id, _mistral_response_format, _is_pre_v11_tokeniser`。
+- 代码 diff 细节:
+  - `tests/tokenizers_/test_mistral.py` modified +4/-12 (16 lines); hunks: -2276,7 +2276,10 @@ def test_convert_ids_to_tokens_pre_args_tekken():; -2286,17 +2289,6 @@ def test_validate_request_params_valid_effort(reasoning_e...; symbols: test_convert_ids_to_tokens_pre_args_tekken, test_validate_request_params_valid_effort, test_validate_request_params_rejects_unsupported_effort, test_validate_request_params_rejects_chat_template
+  - `tests/parser/mistral/test_tool_calls.py` modified +202/-66 (268 lines); hunks: -10,6 +10,9; -38,7 +41,7; symbols: _make_request, _adjusted_grammar, test_adjust_request_grammar_factory
+  - `vllm/parser/mistral.py` modified +59/-84 (143 lines); hunks: -13,20 +13,12; -40,6 +32,7; symbols: is_valid_id, _mistral_response_format, _is_pre_v11_tokeniser, adjust_request
+- 关键代码摘录:
+
+```diff
+diff -- tests/tokenizers_/test_mistral.py
+@@ -2276,7 +2276,10 @@ def test_convert_ids_to_tokens_pre_args_tekken():
+-@pytest.mark.parametrize("reasoning_effort", [None, "none", "high"])
++@pytest.mark.parametrize(
++    "reasoning_effort",
++    [None, "none", "minimal", "low", "medium", "high", "xhigh", "max"],
++)
+@@ -2286,17 +2289,6 @@ def test_validate_request_params_valid_effort(reasoning_effort: str | None) -> N
+diff -- tests/parser/mistral/test_tool_calls.py
+@@ -10,6 +10,9 @@
++from mistral_common.protocol.instruct.request import (
++    ResponseFormats as MistralResponseFormats,
++)
+@@ -38,7 +41,7 @@
+-from vllm.parser.mistral import _DEFAULT_JSON_SCHEMA, MistralParser, mistral_config
++from vllm.parser.mistral import MistralParser, mistral_config
+diff -- vllm/parser/mistral.py
+@@ -13,20 +13,12 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/tokenizers_/test_mistral.py` modified +4/-12; `tests/parser/mistral/test_tool_calls.py` modified +202/-66
+  - runtime: `vllm/parser/mistral.py` modified +59/-84
+- 验证与风险: 选中的变更文件包含测试 `tests/tokenizers_/test_mistral.py`, `tests/parser/mistral/test_tool_calls.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #65118 - [Bugfix][Mistral] Keep skip_special_tokens for MistralTokenizer in Responses / legacy parser path
+
+- 链接: https://github.com/vllm-project/vllm/pull/65118
+- 状态/时间: merged / 2026-11-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/parser/mistral/test_tool_calls.py`, `vllm/parser/mistral.py`；关联提交 `3fbc8d8b4fe0`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+26/-5，可读 patch 52 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/parser/mistral/test_tool_calls.py` modified +23/-0 (23 lines); hunks: -38,6 +38,7; -1925,6 +1926,28 @@ def test_adjust_request_non_mistral_tokenizer(; symbols: test_adjust_request_non_mistral_tokenizer, test_adjust_request_mistral_tokenizer_keeps_skip_special_tokens，涉及 `test_adjust_request_non_mistral_tokenizer, test_adjust_request_mistral_tokenizer_keeps_skip_special_tokens`；`vllm/parser/mistral.py` modified +3/-5 (8 lines); hunks: -396,11 +396,9 @@ def adjust_request(; symbols: adjust_request，涉及 `adjust_request`。
+- 代码 diff 细节:
+  - `tests/parser/mistral/test_tool_calls.py` modified +23/-0 (23 lines); hunks: -38,6 +38,7; -1925,6 +1926,28 @@ def test_adjust_request_non_mistral_tokenizer(; symbols: test_adjust_request_non_mistral_tokenizer, test_adjust_request_mistral_tokenizer_keeps_skip_special_tokens
+  - `vllm/parser/mistral.py` modified +3/-5 (8 lines); hunks: -396,11 +396,9 @@ def adjust_request(; symbols: adjust_request
+- 关键代码摘录:
+
+```diff
+diff -- tests/parser/mistral/test_tool_calls.py
+@@ -38,6 +38,7 @@
++from vllm.entrypoints.openai.responses.protocol import ResponsesRequest
+@@ -1925,6 +1926,28 @@ def test_adjust_request_non_mistral_tokenizer(
++@pytest.mark.parametrize("responses", [True, False])
++def test_adjust_request_mistral_tokenizer_keeps_skip_special_tokens(
++    mistral_tool_parser: MistralToolParser, responses: bool
++) -> None:
+diff -- vllm/parser/mistral.py
+@@ -396,11 +396,9 @@ def adjust_request(
+-            request = super().adjust_request(request)
+-            if request.tools and request.tool_choice != "none":
+-                # Keep special tokens so the [TOOL_CALLS] marker
+-                # survives for tool detection.
+-                request.skip_special_tokens = False
++            # MistralTokenizer keeps the parser's special tokens when skipping.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/parser/mistral/test_tool_calls.py` modified +23/-0
+  - runtime: `vllm/parser/mistral.py` modified +3/-5
+- 验证与风险: 选中的变更文件包含测试 `tests/parser/mistral/test_tool_calls.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #56277 - [MM] Mistral vision Encoder CG support
+
+- 链接: https://github.com/vllm-project/vllm/pull/56277
+- 状态/时间: merged / 2026-11-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/mistral3.py`；关联提交 `2142c95e67bc`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 7 个文件，+751/-141，可读 patch 1185 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/mistral3.py` modified +43/-1 (44 lines); hunks: -48,7 +48,12; -136,6 +141,15 @@ def forward(; symbols: forward, forward_packed, Mistral3MultiModalProjector, __init__，涉及 `forward, forward_packed, Mistral3MultiModalProjector`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/mistral3.py` modified +43/-1 (44 lines); hunks: -48,7 +48,12; -136,6 +141,15 @@ def forward(; symbols: forward, forward_packed, Mistral3MultiModalProjector, __init__
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/mistral3.py
+@@ -48,7 +48,12 @@
+-from .pixtral import PixtralHFEncoderInfo, PixtralHFVisionModel
++from .pixtral import (
++    PixtralEncoderCudaGraphMixin,
++    PixtralHFEncoderInfo,
++    PixtralHFVisionModel,
++    _merge_patches_by_index,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/mistral3.py` modified +43/-1
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/mistral3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #65449 - [Bugfix][Spec Decode] Initialize Mistral EAGLE weight-loader state
+
+- 链接: https://github.com/vllm-project/vllm/pull/65449
+- 状态/时间: merged / 2026-11-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/model_executor/test_mistral_large_3_eagle.py`, `vllm/model_executor/models/mistral_large_3_eagle.py`；关联提交 `20d7dd9ac152`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+45/-5，可读 patch 122 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/model_executor/test_mistral_large_3_eagle.py` modified +37/-5 (42 lines); hunks: -1,12 +1,15; -77,16 +80,14 @@ def make_vllm_config(; symbols: make_vllm_config, patch_heavy_modules, test_eagle_mistral_large3_initializes_deepseek_runtime_attrs，涉及 `make_vllm_config, patch_heavy_modules, test_eagle_mistral_large3_initializes_deepseek_runtime_attrs`；`vllm/model_executor/models/mistral_large_3_eagle.py` modified +8/-0 (8 lines); hunks: -20,6 +20,7; -31,6 +32,7; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `tests/model_executor/test_mistral_large_3_eagle.py` modified +37/-5 (42 lines); hunks: -1,12 +1,15; -77,16 +80,14 @@ def make_vllm_config(; symbols: make_vllm_config, patch_heavy_modules, test_eagle_mistral_large3_initializes_deepseek_runtime_attrs
+  - `vllm/model_executor/models/mistral_large_3_eagle.py` modified +8/-0 (8 lines); hunks: -20,6 +20,7; -31,6 +32,7; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- tests/model_executor/test_mistral_large_3_eagle.py
+@@ -1,12 +1,15 @@
++from pathlib import Path
++from transformers import DeepseekV2Config
++from vllm.config import ModelConfig, ParallelConfig, VllmConfig, set_current_vllm_config
+@@ -77,16 +80,14 @@ def make_vllm_config(
+-        parallel_config=SimpleNamespace(
+-            eplb_config=SimpleNamespace(num_redundant_experts=0),
+diff -- vllm/model_executor/models/mistral_large_3_eagle.py
+@@ -20,6 +20,7 @@
++    DeepseekV2MoE,
+@@ -31,6 +32,7 @@
++    get_fused_shared_expert_layers,
+@@ -60,6 +62,7 @@ def __init__(
++        self.hidden_size = config.hidden_size
+@@ -81,6 +84,11 @@ def __init__(
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/model_executor/test_mistral_large_3_eagle.py` modified +37/-5
+  - runtime: `vllm/model_executor/models/mistral_large_3_eagle.py` modified +8/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/model_executor/test_mistral_large_3_eagle.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #64534 - [Model] Add Mistral Large 4
+
+- 链接: https://github.com/vllm-project/vllm/pull/64534
+- 状态/时间: merged / 2026-11-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/mistral/test_fused_ops.py`, `tests/models/mistral/test_ml4_dspark.py`, `vllm/models/mistral/__init__.py`, `vllm/models/mistral/amd/__init__.py`, `vllm/models/mistral/amd/attention.py` 等 27 个文件；关联提交 `25e9f7b3f247`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 118 个文件，+20739/-226，可读 patch 16497 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/mistral/amd/ops/indexer.py` added +482/-0 (482 lines); hunks: -0,0 +1,482; symbols: _indexer_q_kernel, fused_indexer_q_ssmax_rope_quant, _indexer_k_kernel, _launch_indexer_k，涉及 `_indexer_q_kernel, fused_indexer_q_ssmax_rope_quant, _indexer_k_kernel`；`vllm/models/mistral/nvidia/ops/indexer.py` added +452/-0 (452 lines); hunks: -0,0 +1,452; symbols: _indexer_q_kernel, fused_indexer_q_ssmax_rope_quant, _indexer_k_kernel, _launch_indexer_k，涉及 `_indexer_q_kernel, fused_indexer_q_ssmax_rope_quant, _indexer_k_kernel`；`tests/models/mistral/test_fused_ops.py` added +429/-0 (429 lines); hunks: -0,0 +1,429; symbols: _rope_ref, _assert_close_ulp, _eager_config, rope，涉及 `_rope_ref, _assert_close_ulp, _eager_config`；`vllm/model_executor/layers/attention/mla_attention.py` modified +249/-135 (384 lines); hunks: -227,10 +227,15; -290,6 +295,7; symbols: update_kv_cache, _gather_pcp_cache_inputs, _gather_pcp_cache_inputs_into, prepare_kv_cache_update，涉及 `update_kv_cache, _gather_pcp_cache_inputs, _gather_pcp_cache_inputs_into`。
+- 代码 diff 细节:
+  - `vllm/models/mistral/amd/ops/indexer.py` added +482/-0 (482 lines); hunks: -0,0 +1,482; symbols: _indexer_q_kernel, fused_indexer_q_ssmax_rope_quant, _indexer_k_kernel, _launch_indexer_k
+  - `vllm/models/mistral/nvidia/ops/indexer.py` added +452/-0 (452 lines); hunks: -0,0 +1,452; symbols: _indexer_q_kernel, fused_indexer_q_ssmax_rope_quant, _indexer_k_kernel, _launch_indexer_k
+  - `tests/models/mistral/test_fused_ops.py` added +429/-0 (429 lines); hunks: -0,0 +1,429; symbols: _rope_ref, _assert_close_ulp, _eager_config, rope
+  - `vllm/model_executor/layers/attention/mla_attention.py` modified +249/-135 (384 lines); hunks: -227,10 +227,15; -290,6 +295,7; symbols: update_kv_cache, _gather_pcp_cache_inputs, _gather_pcp_cache_inputs_into, prepare_kv_cache_update
+  - `vllm/models/mistral/amd/indexer.py` added +288/-0 (288 lines); hunks: -0,0 +1,288; symbols: MistralIndexerCache, __init__, bind_kv_cache, get_kv_cache_spec
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/mistral/amd/ops/indexer.py
+@@ -0,0 +1,482 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""DSA indexer Q/K epilogues.
++Q: SSMax, optional RoPE and per-head UE8M0 FP8 quantization in one launch,
++with the quantization scale folded into the head weights (extends
++`fused_indexer_q_rope_quant` from `sparse_attn_indexer`).
+diff -- vllm/models/mistral/nvidia/ops/indexer.py
+@@ -0,0 +1,452 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""DSA indexer Q/K epilogues.
++Q: SSMax, optional RoPE and per-head UE8M0 FP8 quantization in one launch,
++with the quantization scale folded into the head weights (extends
++`fused_indexer_q_rope_quant` from `sparse_attn_indexer`).
+diff -- tests/models/mistral/test_fused_ops.py
+@@ -0,0 +1,429 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/mistral/amd/ops/indexer.py` added +482/-0; `vllm/models/mistral/nvidia/ops/indexer.py` added +452/-0; `vllm/model_executor/layers/attention/mla_attention.py` modified +249/-135; `vllm/models/mistral/amd/indexer.py` added +288/-0; `vllm/models/mistral/nvidia/attention.py` added +284/-0; `vllm/models/mistral/nvidia/indexer.py` added +278/-0
+  - tests: `tests/models/mistral/test_fused_ops.py` added +429/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/models/mistral/test_fused_ops.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #67984 - [ROCm][Bugfix] Port Mistral Large 4 AMD indexer cache to get_kv_cache_config
+
+- 链接: https://github.com/vllm-project/vllm/pull/67984
+- 状态/时间: merged / 2026-11-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/mistral/test_fused_ops.py`, `vllm/models/mistral/amd/indexer.py`, `vllm/models/mistral/amd/ops/indexer.py`；关联提交 `9b0ae78af601`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+24/-5，可读 patch 85 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/mistral/test_fused_ops.py` modified +13/-0 (13 lines); hunks: -7,6 +7,7; -30,6 +31,7; symbols: empty_cache，涉及 `empty_cache`；`vllm/models/mistral/amd/indexer.py` modified +9/-3 (12 lines); hunks: -38,7 +38,12; -62,7 +67,7 @@ def bind_kv_cache(self, kv_cache: torch.Tensor) -> None:; symbols: MistralIndexerCache, bind_kv_cache, get_kv_cache_spec, get_kv_cache_config，涉及 `MistralIndexerCache, bind_kv_cache, get_kv_cache_spec`；`vllm/models/mistral/amd/ops/indexer.py` modified +2/-2 (4 lines); hunks: -382,8 +382,8 @@ def _launch_indexer_k(; symbols: _launch_indexer_k，涉及 `_launch_indexer_k`。
+- 代码 diff 细节:
+  - `tests/models/mistral/test_fused_ops.py` modified +13/-0 (13 lines); hunks: -7,6 +7,7; -30,6 +31,7; symbols: empty_cache
+  - `vllm/models/mistral/amd/indexer.py` modified +9/-3 (12 lines); hunks: -38,7 +38,12; -62,7 +67,7 @@ def bind_kv_cache(self, kv_cache: torch.Tensor) -> None:; symbols: MistralIndexerCache, bind_kv_cache, get_kv_cache_spec, get_kv_cache_config
+  - `vllm/models/mistral/amd/ops/indexer.py` modified +2/-2 (4 lines); hunks: -382,8 +382,8 @@ def _launch_indexer_k(; symbols: _launch_indexer_k
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/mistral/test_fused_ops.py
+@@ -7,6 +7,7 @@
++    CacheConfig,
+@@ -30,6 +31,7 @@
++    from vllm.models.mistral.amd.indexer import MistralIndexerCache  # noqa: E402
+@@ -351,6 +353,17 @@ def empty_cache():
++        # The model's indexer layer requests pages of this cache's geometry.
++        vllm_config = _eager_config()
+diff -- vllm/models/mistral/amd/indexer.py
+@@ -38,7 +38,12 @@
+-from vllm.v1.kv_cache_interface import KVCacheSpec, MLAAttentionSpec, SparseCacheRole
++from vllm.v1.core.single_type_kv_cache_manager import FullAttentionManager
++from vllm.v1.kv_cache_interface import (
++    KVCacheLayerConfig,
++    MLAAttentionSpec,
++    SparseCacheRole,
+diff -- vllm/models/mistral/amd/ops/indexer.py
+@@ -382,8 +382,8 @@ def _launch_indexer_k(
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/mistral/test_fused_ops.py` modified +13/-0
+  - runtime: `vllm/models/mistral/amd/indexer.py` modified +9/-3; `vllm/models/mistral/amd/ops/indexer.py` modified +2/-2
+- 验证与风险: 选中的变更文件包含测试 `tests/models/mistral/test_fused_ops.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #48013 - [Rust Frontend] Add mistral reasoning parser
+
+- 链接: https://github.com/vllm-project/vllm/pull/48013
+- 状态/时间: merged / 2026-11-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `rust/src/parser/src/reasoning/mistral.rs`；关联提交 `09fa18222090`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 7 个文件，+272/-4，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `rust/src/parser/src/reasoning/mistral.rs` added +221/-0 (221 lines)。
+- 代码 diff 细节:
+  - `rust/src/parser/src/reasoning/mistral.rs` added +221/-0 (221 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `rust/src/parser/src/reasoning/mistral.rs` added +221/-0
+- 验证与风险: runtime 路径改动集中在 `rust/src/parser/src/reasoning/mistral.rs`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #68103 - [Bugfix][Model] Port Mistral Large 4 NVIDIA indexer cache to get_kv_cache_config
+
+- 链接: https://github.com/vllm-project/vllm/pull/68103
+- 状态/时间: merged / 2026-11-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/mistral/test_fused_ops.py`, `vllm/models/mistral/nvidia/indexer.py`；关联提交 `77569b7a69a1`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+21/-14，可读 patch 71 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/mistral/test_fused_ops.py` modified +12/-11 (23 lines); hunks: -46,6 +46,7; -352,18 +353,18 @@ def empty_cache():; symbols: empty_cache，涉及 `empty_cache`；`vllm/models/mistral/nvidia/indexer.py` modified +9/-3 (12 lines); hunks: -36,7 +36,12; -60,15 +65,16 @@ def bind_kv_cache(self, kv_cache: torch.Tensor) -> None:; symbols: MistralIndexerCache, bind_kv_cache, get_kv_cache_spec, get_kv_cache_config，涉及 `MistralIndexerCache, bind_kv_cache, get_kv_cache_spec`。
+- 代码 diff 细节:
+  - `tests/models/mistral/test_fused_ops.py` modified +12/-11 (23 lines); hunks: -46,6 +46,7; -352,18 +353,18 @@ def empty_cache():; symbols: empty_cache
+  - `vllm/models/mistral/nvidia/indexer.py` modified +9/-3 (12 lines); hunks: -36,7 +36,12; -60,15 +65,16 @@ def bind_kv_cache(self, kv_cache: torch.Tensor) -> None:; symbols: MistralIndexerCache, bind_kv_cache, get_kv_cache_spec, get_kv_cache_config
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/mistral/test_fused_ops.py
+@@ -46,6 +46,7 @@
++    from vllm.models.mistral.nvidia.indexer import MistralIndexerCache  # noqa: E402
+@@ -352,18 +353,18 @@ def empty_cache():
++    # The model's indexer layer requests pages of this cache's geometry.
++    vllm_config = _eager_config()
++    with set_current_vllm_config(vllm_config):
++        k_cache = MistralIndexerCache(
+diff -- vllm/models/mistral/nvidia/indexer.py
+@@ -36,7 +36,12 @@
+-from vllm.v1.kv_cache_interface import KVCacheSpec, MLAAttentionSpec, SparseCacheRole
++from vllm.v1.core.single_type_kv_cache_manager import FullAttentionManager
++from vllm.v1.kv_cache_interface import (
++    KVCacheLayerConfig,
++    MLAAttentionSpec,
++    SparseCacheRole,
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/mistral/test_fused_ops.py` modified +12/-11
+  - runtime: `vllm/models/mistral/nvidia/indexer.py` modified +9/-3
+- 验证与风险: 选中的变更文件包含测试 `tests/models/mistral/test_fused_ops.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #69601 - [Rust Frontend] Parse Mistral v11+ tool calls
+
+- 链接: https://github.com/vllm-project/vllm/pull/69601
+- 状态/时间: merged / 2026-11-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `rust/src/parser/src/tool/json/mistral.rs`, `rust/src/parser/src/tool/mistral.rs`；关联提交 `fbf9dadde6e8`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 7 个文件，+558/-16，可读 patch 711 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `rust/src/parser/src/tool/mistral.rs` added +475/-0 (475 lines); hunks: -0,0 +1,475；`rust/src/parser/src/tool/json/mistral.rs` modified +14/-14 (28 lines); hunks: -17,7 +17,7 @@ const MISTRAL_CONFIG: JsonToolCallConfig = JsonToolCallConfig {; -27,11 +27,11 @@ const MISTRAL_CONFIG: JsonToolCallConfig = JsonToolCallConfig {。
+- 代码 diff 细节:
+  - `rust/src/parser/src/tool/mistral.rs` added +475/-0 (475 lines); hunks: -0,0 +1,475
+  - `rust/src/parser/src/tool/json/mistral.rs` modified +14/-14 (28 lines); hunks: -17,7 +17,7 @@ const MISTRAL_CONFIG: JsonToolCallConfig = JsonToolCallConfig {; -27,11 +27,11 @@ const MISTRAL_CONFIG: JsonToolCallConfig = JsonToolCallConfig {
+- 关键代码摘录:
+
+```diff
+diff -- rust/src/parser/src/tool/mistral.rs
+@@ -0,0 +1,475 @@
++// SPDX-License-Identifier: Apache-2.0
++// SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++use std::collections::BTreeMap;
++use vllm_tokenizer::{DecodedText, DynTokenizer, Tokenizer};
++use winnow::ascii::multispace0 as ws0;
++use winnow::combinator::alt;
+diff -- rust/src/parser/src/tool/json/mistral.rs
+@@ -17,7 +17,7 @@ const MISTRAL_CONFIG: JsonToolCallConfig = JsonToolCallConfig {
+-/// Tool parser for Mistral JSON-array tool calls.
++/// Tool parser for the pre-v11 Mistral JSON-array tool calls.
+@@ -27,11 +27,11 @@ const MISTRAL_CONFIG: JsonToolCallConfig = JsonToolCallConfig {
+-pub struct MistralToolParser {
++pub(crate) struct MistralJsonArrayToolParser {
+-impl MistralToolParser {
+```
+
+- 提取文件（未人工审阅）:
+  - other: `rust/src/parser/src/tool/mistral.rs` added +475/-0; `rust/src/parser/src/tool/json/mistral.rs` modified +14/-14
+- 验证与风险: 未看到显式测试文件；下一次修改同一区域时需要补足模型加载、短文本生成和 parser/多模态输入的回归验证。
+
+### PR #70646 - [Bugfix][Frontend] Support image_pil chat content in MistralTokenizer
+
+- 链接: https://github.com/vllm-project/vllm/pull/70646
+- 状态/时间: merged / 2026-11-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/renderers/test_mistral.py`, `vllm/tokenizers/mistral.py`；关联提交 `dae5341d4eb3`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+93/-1，可读 patch 140 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/tokenizers/mistral.py` modified +32/-1 (33 lines); hunks: -35,6 +35,8; -114,6 +116,35 @@ def truncate_tool_call_ids(request: "MistralChatCompletionR...; symbols: truncate_tool_call_ids, _image_pil_parts_to_urls, convert, _validate_apply_chat_template_args，涉及 `truncate_tool_call_ids, _image_pil_parts_to_urls, convert`；`tests/renderers/test_mistral.py` modified +61/-0 (61 lines); hunks: -2,20 +2,25; -196,3 +201,59 @@ def test_apply_mistral_chat_template_thinking_chunk():; symbols: test_apply_mistral_chat_template_thinking_chunk, test_render_chat_image_pil_matches_image_url, render，涉及 `test_apply_mistral_chat_template_thinking_chunk, test_render_chat_image_pil_matches_image_url, render`。
+- 代码 diff 细节:
+  - `vllm/tokenizers/mistral.py` modified +32/-1 (33 lines); hunks: -35,6 +35,8; -114,6 +116,35 @@ def truncate_tool_call_ids(request: "MistralChatCompletionR...; symbols: truncate_tool_call_ids, _image_pil_parts_to_urls, convert, _validate_apply_chat_template_args
+  - `tests/renderers/test_mistral.py` modified +61/-0 (61 lines); hunks: -2,20 +2,25; -196,3 +201,59 @@ def test_apply_mistral_chat_template_thinking_chunk():; symbols: test_apply_mistral_chat_template_thinking_chunk, test_render_chat_image_pil_matches_image_url, render
+- 关键代码摘录:
+
+```diff
+diff -- vllm/tokenizers/mistral.py
+@@ -35,6 +35,8 @@
++from vllm.multimodal.image import normalize_image
++from vllm.multimodal.utils import encode_image_url
+@@ -114,6 +116,35 @@ def truncate_tool_call_ids(request: "MistralChatCompletionRequest"):
++def _image_pil_parts_to_urls(
++    messages: list["ChatCompletionMessageParam"],
++) -> list["ChatCompletionMessageParam"]:
+diff -- tests/renderers/test_mistral.py
+@@ -2,20 +2,25 @@
++import io
++from PIL import Image
++from vllm.config import DeviceConfig, ModelConfig, VllmConfig
++from vllm.multimodal.image import normalize_image
++from vllm.multimodal.utils import encode_image_url
+@@ -196,3 +201,59 @@ def test_apply_mistral_chat_template_thinking_chunk():
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/tokenizers/mistral.py` modified +32/-1
+  - tests: `tests/renderers/test_mistral.py` modified +61/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/renderers/test_mistral.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #67515 - [Bugfix][Spec Decode] Isolate Mistral EAGLE draft configuration
+
+- 链接: https://github.com/vllm-project/vllm/pull/67515
+- 状态/时间: merged / 2026-11-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/model_executor/test_mistral_large_3_eagle.py`, `vllm/model_executor/models/mistral_large_3_eagle.py`；关联提交 `f8cb60fa994d`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+68/-8，可读 patch 107 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/model_executor/test_mistral_large_3_eagle.py` modified +58/-3 (61 lines); hunks: -7,9 +7,16; -175,3 +182,51 @@ def test_eagle_mistral_large3_loads_weights(tmp_path: Path):; symbols: test_eagle_mistral_large3_loads_weights, test_eagle_mistral_large3_preserves_target_config，涉及 `test_eagle_mistral_large3_loads_weights, test_eagle_mistral_large3_preserves_target_config`；`vllm/model_executor/models/mistral_large_3_eagle.py` modified +10/-5 (15 lines); hunks: -11,7 +11,7; -151,16 +151,21 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__, get_language_model，涉及 `__init__, get_language_model`。
+- 代码 diff 细节:
+  - `tests/model_executor/test_mistral_large_3_eagle.py` modified +58/-3 (61 lines); hunks: -7,9 +7,16; -175,3 +182,51 @@ def test_eagle_mistral_large3_loads_weights(tmp_path: Path):; symbols: test_eagle_mistral_large3_loads_weights, test_eagle_mistral_large3_preserves_target_config
+  - `vllm/model_executor/models/mistral_large_3_eagle.py` modified +10/-5 (15 lines); hunks: -11,7 +11,7; -151,16 +151,21 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__, get_language_model
+- 关键代码摘录:
+
+```diff
+diff -- tests/model_executor/test_mistral_large_3_eagle.py
+@@ -7,9 +7,16 @@
+-from transformers import DeepseekV2Config
+-from vllm.config import ModelConfig, ParallelConfig, VllmConfig, set_current_vllm_config
++from transformers import DeepseekV2Config, Mistral3Config
++from vllm.config import (
++    ModelConfig,
++    ParallelConfig,
+diff -- vllm/model_executor/models/mistral_large_3_eagle.py
+@@ -11,7 +11,7 @@
+-from vllm.config import VllmConfig
++from vllm.config import VllmConfig, replace, set_current_vllm_config
+@@ -151,16 +151,21 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
+-        vllm_config.model_config = speculative_config.draft_model_config
+-        self.quant_config = VllmConfig.get_quantization_config(
++        draft_quant_config = VllmConfig.get_quantization_config(
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/model_executor/test_mistral_large_3_eagle.py` modified +58/-3
+  - runtime: `vllm/model_executor/models/mistral_large_3_eagle.py` modified +10/-5
+- 验证与风险: 选中的变更文件包含测试 `tests/model_executor/test_mistral_large_3_eagle.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #71088 - [Bugfix][Mistral] Skip KV-cache quantization params in the Mistral Large 4 loader check
+
+- 链接: https://github.com/vllm-project/vllm/pull/71088
+- 状态/时间: merged / 2026-12-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/mistral/test_ml4_compressed_tensors.py`；关联提交 `e842a19029e3`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+266/-1，可读 patch 283 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/mistral/test_ml4_compressed_tensors.py` added +255/-0 (255 lines); hunks: -0,0 +1,255; symbols: _params, _checkpoint_tensors, dense, fp8，涉及 `_params, _checkpoint_tensors, dense`；`vllm/models/mistral/mistral_large4/nvidia/model.py` modified +11/-1 (12 lines); hunks: -23,6 +23,7; -436,8 +437,17 @@ def _load_weights(; symbols: _load_weights，涉及 `_load_weights`。
+- 代码 diff 细节:
+  - `tests/models/mistral/test_ml4_compressed_tensors.py` added +255/-0 (255 lines); hunks: -0,0 +1,255; symbols: _params, _checkpoint_tensors, dense, fp8
+  - `vllm/models/mistral/mistral_large4/nvidia/model.py` modified +11/-1 (12 lines); hunks: -23,6 +23,7; -436,8 +437,17 @@ def _load_weights(; symbols: _load_weights
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/mistral/test_ml4_compressed_tensors.py
+@@ -0,0 +1,255 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""Mistral Large 4 on a compressed-tensors checkpoint without a KV-cache scheme.
++The checkpoint is a scaled-down Mistral-format Mistral Large 4 with random
++weights, laid out like RedHatAI/Mistral-Large-4-1T-A52B-MXFP4xFP8: block-FP8
++`wo` in the target and the DSpark draft, block-FP8 draft `joint_proj` and
+diff -- vllm/models/mistral/mistral_large4/nvidia/model.py
+@@ -23,6 +23,7 @@
++from vllm.model_executor.layers.quantization.kv_cache import BaseKVCacheMethod
+@@ -436,8 +437,17 @@ def _load_weights(
++    # KV-cache quantization parameters (e.g. the q/k/v scales and zero points
++    # compressed-tensors creates on every attention layer) fall back to their
++    # defaults when the checkpoint has none, as in the default loader's check.
++    optional = {
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/mistral/test_ml4_compressed_tensors.py` added +255/-0
+  - runtime: `vllm/models/mistral/mistral_large4/nvidia/model.py` modified +11/-1
+- 验证与风险: 选中的变更文件包含测试 `tests/models/mistral/test_ml4_compressed_tensors.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

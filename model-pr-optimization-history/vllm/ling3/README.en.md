@@ -4,24 +4,30 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `tests/models/multimodal/processing/test_bailing_moe_v3_vl.py` | no direct PR-number commit |
+| `recipes/models/inclusionAI/Ling-3.0-flash-VL.yaml` | no retained PR matched this path |
+| `recipes/models/inclusionAI/Ling-3.0-flash.yaml` | no retained PR matched this path |
+| `recipes/models/inclusionAI/Ling-3.0-tiny.yaml` | no retained PR matched this path |
+| `recipes/models/inclusionAI/Ling-3.1-flash.yaml` | no retained PR matched this path |
+| `tests/models/multimodal/generation/test_bailing_moe_v3_vl.py` | no retained PR matched this path |
+| `tests/models/multimodal/processing/test_bailing_moe_v3_vl.py` | no retained PR matched this path |
 | `tests/parser/engine/test_ling3.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
-| `tests/transformers_utils/test_bailing_moe_v3_vl_config.py` | no direct PR-number commit |
-| `vllm/model_executor/models/bailing_moe_v3.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045), [#51265](https://github.com/vllm-project/vllm/pull/51265), [#53593](https://github.com/vllm-project/vllm/pull/53593) |
+| `tests/transformers_utils/test_bailing_moe_v3_vl_config.py` | no retained PR matched this path |
+| `vllm/model_executor/models/bailing_moe_v3.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045), [#51265](https://github.com/vllm-project/vllm/pull/51265), [#53593](https://github.com/vllm-project/vllm/pull/53593), [#61642](https://github.com/vllm-project/vllm/pull/61642), [#65088](https://github.com/vllm-project/vllm/pull/65088) |
 | `vllm/model_executor/models/bailing_moe_v3_mtp.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045), [#51265](https://github.com/vllm-project/vllm/pull/51265) |
-| `vllm/model_executor/models/bailing_moe_v3_vl.py` | no direct PR-number commit |
+| `vllm/model_executor/models/bailing_moe_v3_vl.py` | no retained PR matched this path |
 | `vllm/parser/ling3.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
 | `vllm/reasoning/ling3_reasoning_parser.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
 | `vllm/tool_parsers/ling3_tool_parser.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
-| `vllm/transformers_utils/configs/bailing_moe_v3_vl.py` | no direct PR-number commit |
+| `vllm/transformers_utils/configs/bailing_moe_v3_vl.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 3
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 5
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 3
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 5
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -30,6 +36,8 @@
 | 2026-08-05 | [#51045](https://github.com/vllm-project/vllm/pull/51045) | merged | [Model][Frontend] Add Ling 3.0 Flash BF16, MTP, and parser support | `vllm/model_executor/models/bailing_moe_v3.py`, `vllm/model_executor/models/bailing_moe_v3_mtp.py`, `vllm/tool_parsers/ling3_tool_parser.py` |
 | 2026-08-10 | [#51265](https://github.com/vllm-project/vllm/pull/51265) | merged | `[Model][Quantization] Add Ling-3.0-flash-fp8 support` | `vllm/model_executor/models/bailing_moe_v3.py`, `vllm/model_executor/models/bailing_moe_v3_mtp.py` |
 | 2026-08-25 | [#53593](https://github.com/vllm-project/vllm/pull/53593) | merged | [Bugfix] BailingMoeV3 KDA: skip absent metadata during CUDA graph profiling | `vllm/model_executor/models/bailing_moe_v3.py` |
+| 2026-10-14 | [#61642](https://github.com/vllm-project/vllm/pull/61642) | merged | [Bugfix] Fix TP loading of small block-FP8 MLA gates in BailingMoeV3 | `vllm/model_executor/models/bailing_moe_v3.py` |
+| 2026-11-05 | [#65088](https://github.com/vllm-project/vllm/pull/65088) | merged | [Bugfix][Model] Fix Ling3 SwiGLU clamping | `vllm/model_executor/models/bailing_moe_v3.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -135,6 +143,58 @@ diff -- vllm/model_executor/models/bailing_moe_v3.py
 
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/bailing_moe_v3.py` modified +4/-1
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/bailing_moe_v3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #61642 - [Bugfix] Fix TP loading of small block-FP8 MLA gates in BailingMoeV3
+
+- Link: https://github.com/vllm-project/vllm/pull/61642
+- Status/date: merged / 2026-10-14
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/bailing_moe_v3.py`; associated commits `3895a8babee2`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +27/-3, 51 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/bailing_moe_v3.py` modified +27/-3 (30 lines); hunks: -538,13 +538,34 @@ def __init__(; -593,9 +614,12 @@ def __init__(; symbols: __init__, forward, touching `__init__, forward`.
+- Code diff details:
+  - `vllm/model_executor/models/bailing_moe_v3.py` modified +27/-3 (30 lines); hunks: -538,13 +538,34 @@ def __init__(; -593,9 +614,12 @@ def __init__(; symbols: __init__, forward
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/bailing_moe_v3.py
+@@ -538,13 +538,34 @@ def __init__(
++        block_size = (
++            quant_config.weight_block_size
++            if _is_block_fp8_config(quant_config)
++            else None
++        )
++        self.replicate_g_proj = (
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/bailing_moe_v3.py` modified +27/-3
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/bailing_moe_v3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #65088 - [Bugfix][Model] Fix Ling3 SwiGLU clamping
+
+- Link: https://github.com/vllm-project/vllm/pull/65088
+- Status/date: merged / 2026-11-05
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/bailing_moe_v3.py`; associated commits `1ab4476ac9d1`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +6/-3, 30 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/bailing_moe_v3.py` modified +3/-1 (4 lines); hunks: -1203,7 +1203,9 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `vllm/model_executor/models/bailing_moe_v3.py` modified +3/-1 (4 lines); hunks: -1203,7 +1203,9 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/bailing_moe_v3.py
+@@ -1203,7 +1203,9 @@ def __init__(
+-            activation="silu",
++            activation=(
++                "swiglustep" if self.expert_swiglu_limit is not None else "silu"
++            ),
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/bailing_moe_v3.py` modified +3/-1
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/bailing_moe_v3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes

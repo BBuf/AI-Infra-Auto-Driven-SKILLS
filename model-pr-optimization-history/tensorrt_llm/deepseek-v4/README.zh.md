@@ -4,35 +4,68 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.cu` | [#16028](https://github.com/NVIDIA/TensorRT-LLM/pull/16028), [#18723](https://github.com/NVIDIA/TensorRT-LLM/pull/18723) |
+| `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.cu` | [#16028](https://github.com/NVIDIA/TensorRT-LLM/pull/16028), [#18723](https://github.com/NVIDIA/TensorRT-LLM/pull/18723), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438) |
 | `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.h` | [#16028](https://github.com/NVIDIA/TensorRT-LLM/pull/16028) |
-| `cpp/tensorrt_llm/kernels/deepseekV4QNormKernel.cu` | [#15390](https://github.com/NVIDIA/TensorRT-LLM/pull/15390), [#15717](https://github.com/NVIDIA/TensorRT-LLM/pull/15717), [#17273](https://github.com/NVIDIA/TensorRT-LLM/pull/17273) |
-| `cpp/tensorrt_llm/kernels/deepseekV4QNormKernel.h` | [#15390](https://github.com/NVIDIA/TensorRT-LLM/pull/15390), [#15717](https://github.com/NVIDIA/TensorRT-LLM/pull/15717), [#17273](https://github.com/NVIDIA/TensorRT-LLM/pull/17273) |
+| `cpp/tensorrt_llm/kernels/deepseekV4QNormKernel.cu` | [#15390](https://github.com/NVIDIA/TensorRT-LLM/pull/15390), [#15717](https://github.com/NVIDIA/TensorRT-LLM/pull/15717), [#17273](https://github.com/NVIDIA/TensorRT-LLM/pull/17273), [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727) |
+| `cpp/tensorrt_llm/kernels/deepseekV4QNormKernel.h` | [#15390](https://github.com/NVIDIA/TensorRT-LLM/pull/15390), [#15717](https://github.com/NVIDIA/TensorRT-LLM/pull/15717), [#17273](https://github.com/NVIDIA/TensorRT-LLM/pull/17273), [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727) |
+| `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/trtllmGen_fmha_export/Dsv4Constants.h` | [#16036](https://github.com/NVIDIA/TensorRT-LLM/pull/16036), [#18183](https://github.com/NVIDIA/TensorRT-LLM/pull/18183) |
 | `cpp/tensorrt_llm/thop/deepseekV4BlockTableOp.cpp` | [#16028](https://github.com/NVIDIA/TensorRT-LLM/pull/16028) |
-| `cpp/tensorrt_llm/thop/deepseekV4QNormOp.cpp` | [#15390](https://github.com/NVIDIA/TensorRT-LLM/pull/15390), [#15717](https://github.com/NVIDIA/TensorRT-LLM/pull/15717), [#17273](https://github.com/NVIDIA/TensorRT-LLM/pull/17273) |
+| `cpp/tensorrt_llm/thop/deepseekV4QNormOp.cpp` | [#15390](https://github.com/NVIDIA/TensorRT-LLM/pull/15390), [#15717](https://github.com/NVIDIA/TensorRT-LLM/pull/15717), [#17273](https://github.com/NVIDIA/TensorRT-LLM/pull/17273), [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727) |
+| `cpp/tests/unit_tests/kernels/fmhaDsv4EpilogueFusionTest.cpp` | [#19025](https://github.com/NVIDIA/TensorRT-LLM/pull/19025), [#20054](https://github.com/NVIDIA/TensorRT-LLM/pull/20054) |
 | `docs/source/blogs/tech_blog/blog26_DeepSeek_V4_on_NVIDIA_Blackwell_Model_Specific_and_Agentic_Workload_Optimizations_in_TensorRT-LLM.md` | [#16539](https://github.com/NVIDIA/TensorRT-LLM/pull/16539) |
 | `examples/configs/curated/deepseek-v4-pro-latency.yaml` | [#15919](https://github.com/NVIDIA/TensorRT-LLM/pull/15919) |
 | `examples/configs/curated/deepseek-v4-pro-throughput.yaml` | [#15919](https://github.com/NVIDIA/TensorRT-LLM/pull/15919) |
+| `examples/models/core/deepseek_v4/CONFIDENCE_REPRODUCTION.md` | 未匹配到收录的 PR |
 | `examples/models/core/deepseek_v4/README.md` | [#15414](https://github.com/NVIDIA/TensorRT-LLM/pull/15414), [#16940](https://github.com/NVIDIA/TensorRT-LLM/pull/16940) |
-| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/__init__.py` | 无直接 PR 号提交 |
-| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/backend.py` | [#18723](https://github.com/NVIDIA/TensorRT-LLM/pull/18723), [#19305](https://github.com/NVIDIA/TensorRT-LLM/pull/19305), [#19502](https://github.com/NVIDIA/TensorRT-LLM/pull/19502) |
-| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py` | [#18723](https://github.com/NVIDIA/TensorRT-LLM/pull/18723), [#19305](https://github.com/NVIDIA/TensorRT-LLM/pull/19305), [#19502](https://github.com/NVIDIA/TensorRT-LLM/pull/19502) |
-| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/compressor.py` | [#18723](https://github.com/NVIDIA/TensorRT-LLM/pull/18723), [#19305](https://github.com/NVIDIA/TensorRT-LLM/pull/19305) |
-| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/flash_mla.py` | 无直接 PR 号提交 |
-| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/flashinfer.py` | 无直接 PR 号提交 |
-| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/footer_scale_kv.py` | 无直接 PR 号提交 |
+| `examples/models/core/deepseek_v4/dspark_artifacts/calibration.json` | 未匹配到收录的 PR |
+| `examples/models/core/deepseek_v4/dspark_artifacts/costs-b300-dep8.json` | 未匹配到收录的 PR |
+| `examples/models/core/deepseek_v4/dspark_artifacts/costs-b300-tep8.json` | 未匹配到收录的 PR |
+| `examples/models/core/deepseek_v4/dspark_benchmark/analyze.py` | 未匹配到收录的 PR |
+| `examples/models/core/deepseek_v4/dspark_benchmark/build_datasets.py` | 未匹配到收录的 PR |
+| `examples/models/core/deepseek_v4/dspark_benchmark/datasets_manifest.json` | 未匹配到收录的 PR |
+| `examples/models/core/deepseek_v4/dspark_benchmark/make_configs.py` | 未匹配到收录的 PR |
+| `examples/models/core/deepseek_v4/dspark_benchmark/run_benchmark.sh` | 未匹配到收录的 PR |
+| `examples/models/core/deepseek_v4/dspark_benchmark/sampler.yaml` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/__init__.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/backend.py` | [#18723](https://github.com/NVIDIA/TensorRT-LLM/pull/18723), [#19305](https://github.com/NVIDIA/TensorRT-LLM/pull/19305), [#19502](https://github.com/NVIDIA/TensorRT-LLM/pull/19502), [#20119](https://github.com/NVIDIA/TensorRT-LLM/pull/20119), [#21350](https://github.com/NVIDIA/TensorRT-LLM/pull/21350) |
+| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py` | [#18723](https://github.com/NVIDIA/TensorRT-LLM/pull/18723), [#19213](https://github.com/NVIDIA/TensorRT-LLM/pull/19213), [#19305](https://github.com/NVIDIA/TensorRT-LLM/pull/19305), [#19502](https://github.com/NVIDIA/TensorRT-LLM/pull/19502), [#21350](https://github.com/NVIDIA/TensorRT-LLM/pull/21350) |
+| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/compressor.py` | [#18723](https://github.com/NVIDIA/TensorRT-LLM/pull/18723), [#19305](https://github.com/NVIDIA/TensorRT-LLM/pull/19305), [#21350](https://github.com/NVIDIA/TensorRT-LLM/pull/21350) |
+| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/flash_mla.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/flashinfer.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/footer_scale_kv.py` | 未匹配到收录的 PR |
 | `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/indexer.py` | [#19184](https://github.com/NVIDIA/TensorRT-LLM/pull/19184) |
-| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/kernels.py` | [#18723](https://github.com/NVIDIA/TensorRT-LLM/pull/18723), [#19502](https://github.com/NVIDIA/TensorRT-LLM/pull/19502) |
-| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/metadata.py` | [#18723](https://github.com/NVIDIA/TensorRT-LLM/pull/18723), [#19502](https://github.com/NVIDIA/TensorRT-LLM/pull/19502) |
-| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py` | [#19139](https://github.com/NVIDIA/TensorRT-LLM/pull/19139) |
-| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/offload.py` | [#19502](https://github.com/NVIDIA/TensorRT-LLM/pull/19502) |
-| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/params.py` | [#19502](https://github.com/NVIDIA/TensorRT-LLM/pull/19502) |
+| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/kernels.py` | [#18723](https://github.com/NVIDIA/TensorRT-LLM/pull/18723), [#19502](https://github.com/NVIDIA/TensorRT-LLM/pull/19502), [#21350](https://github.com/NVIDIA/TensorRT-LLM/pull/21350) |
+| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/metadata.py` | [#18723](https://github.com/NVIDIA/TensorRT-LLM/pull/18723), [#19502](https://github.com/NVIDIA/TensorRT-LLM/pull/19502), [#20209](https://github.com/NVIDIA/TensorRT-LLM/pull/20209), [#21319](https://github.com/NVIDIA/TensorRT-LLM/pull/21319), [#21350](https://github.com/NVIDIA/TensorRT-LLM/pull/21350) |
+| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py` | [#19139](https://github.com/NVIDIA/TensorRT-LLM/pull/19139), [#19961](https://github.com/NVIDIA/TensorRT-LLM/pull/19961), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22367](https://github.com/NVIDIA/TensorRT-LLM/pull/22367) |
+| `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/params.py` | [#19502](https://github.com/NVIDIA/TensorRT-LLM/pull/19502), [#21350](https://github.com/NVIDIA/TensorRT-LLM/pull/21350) |
+| `tensorrt_llm/_torch/attention/kernels/blackwell/throwaway_topk/prefill/policy_dsv4.py` | [#21892](https://github.com/NVIDIA/TensorRT-LLM/pull/21892) |
+| `tensorrt_llm/_torch/attention/kernels/rubin/dsv4_qb_fusion/__init__.py` | [#19275](https://github.com/NVIDIA/TensorRT-LLM/pull/19275) |
+| `tensorrt_llm/_torch/attention/kernels/rubin/dsv4_qb_fusion/clc_tile_scheduler.py` | [#19275](https://github.com/NVIDIA/TensorRT-LLM/pull/19275) |
+| `tensorrt_llm/_torch/attention/kernels/rubin/dsv4_qb_fusion/kernel.py` | [#19275](https://github.com/NVIDIA/TensorRT-LLM/pull/19275) |
+| `tensorrt_llm/_torch/configs/deepseek_v41.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22414](https://github.com/NVIDIA/TensorRT-LLM/pull/22414), [#22866](https://github.com/NVIDIA/TensorRT-LLM/pull/22866) |
 | `tensorrt_llm/_torch/configs/deepseekv4.py` | [#15414](https://github.com/NVIDIA/TensorRT-LLM/pull/15414) |
-| `tensorrt_llm/_torch/models/modeling_deepseekv4.py` | [#15414](https://github.com/NVIDIA/TensorRT-LLM/pull/15414), [#15633](https://github.com/NVIDIA/TensorRT-LLM/pull/15633), [#16224](https://github.com/NVIDIA/TensorRT-LLM/pull/16224), [#16433](https://github.com/NVIDIA/TensorRT-LLM/pull/16433), [#16881](https://github.com/NVIDIA/TensorRT-LLM/pull/16881), [#16940](https://github.com/NVIDIA/TensorRT-LLM/pull/16940), [#18185](https://github.com/NVIDIA/TensorRT-LLM/pull/18185), [#19184](https://github.com/NVIDIA/TensorRT-LLM/pull/19184) |
+| `tensorrt_llm/_torch/models/deepseek_v41_processor.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438) |
+| `tensorrt_llm/_torch/models/deepseek_v41_vision.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727) |
+| `tensorrt_llm/_torch/models/deepseekv41_decoder_graph.py` | [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22866](https://github.com/NVIDIA/TensorRT-LLM/pull/22866) |
+| `tensorrt_llm/_torch/models/modeling_deepseekv4.py` | [#15414](https://github.com/NVIDIA/TensorRT-LLM/pull/15414), [#15633](https://github.com/NVIDIA/TensorRT-LLM/pull/15633), [#16224](https://github.com/NVIDIA/TensorRT-LLM/pull/16224), [#16433](https://github.com/NVIDIA/TensorRT-LLM/pull/16433), [#16881](https://github.com/NVIDIA/TensorRT-LLM/pull/16881), [#16940](https://github.com/NVIDIA/TensorRT-LLM/pull/16940), [#18185](https://github.com/NVIDIA/TensorRT-LLM/pull/18185), [#19184](https://github.com/NVIDIA/TensorRT-LLM/pull/19184), [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#19961](https://github.com/NVIDIA/TensorRT-LLM/pull/19961), [#20233](https://github.com/NVIDIA/TensorRT-LLM/pull/20233), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), ... (18 total) |
+| `tensorrt_llm/_torch/models/modeling_deepseekv41.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22355](https://github.com/NVIDIA/TensorRT-LLM/pull/22355), [#22360](https://github.com/NVIDIA/TensorRT-LLM/pull/22360), [#22363](https://github.com/NVIDIA/TensorRT-LLM/pull/22363), [#22364](https://github.com/NVIDIA/TensorRT-LLM/pull/22364), [#22367](https://github.com/NVIDIA/TensorRT-LLM/pull/22367), [#22368](https://github.com/NVIDIA/TensorRT-LLM/pull/22368), [#22370](https://github.com/NVIDIA/TensorRT-LLM/pull/22370), [#22414](https://github.com/NVIDIA/TensorRT-LLM/pull/22414), [#22694](https://github.com/NVIDIA/TensorRT-LLM/pull/22694), [#22866](https://github.com/NVIDIA/TensorRT-LLM/pull/22866), ... (14 total) |
+| `tensorrt_llm/_torch/models/modeling_deepseekv41_multimodal.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438) |
+| `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_one.py` | [#22363](https://github.com/NVIDIA/TensorRT-LLM/pull/22363) |
+| `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py` | [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22099](https://github.com/NVIDIA/TensorRT-LLM/pull/22099), [#22363](https://github.com/NVIDIA/TensorRT-LLM/pull/22363) |
+| `tensorrt_llm/serve/extensions/deepseek_v41.py` | [#21104](https://github.com/NVIDIA/TensorRT-LLM/pull/21104) |
+| `tensorrt_llm/serve/tool_parser/deepseekv41_parser.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727) |
 | `tensorrt_llm/serve/tool_parser/deepseekv4_parser.py` | [#15414](https://github.com/NVIDIA/TensorRT-LLM/pull/15414) |
 | `tensorrt_llm/tokenizer/deepseek_v4/__init__.py` | [#15414](https://github.com/NVIDIA/TensorRT-LLM/pull/15414) |
-| `tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py` | [#15414](https://github.com/NVIDIA/TensorRT-LLM/pull/15414) |
+| `tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py` | [#15414](https://github.com/NVIDIA/TensorRT-LLM/pull/15414), [#20191](https://github.com/NVIDIA/TensorRT-LLM/pull/20191), [#21051](https://github.com/NVIDIA/TensorRT-LLM/pull/21051) |
+| `tensorrt_llm/tokenizer/deepseek_v41/__init__.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727) |
+| `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21051](https://github.com/NVIDIA/TensorRT-LLM/pull/21051), [#21053](https://github.com/NVIDIA/TensorRT-LLM/pull/21053), [#21104](https://github.com/NVIDIA/TensorRT-LLM/pull/21104) |
+| `tests/integration/defs/deepseek_v41_gsm8k.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727) |
+| `tests/integration/defs/deepseek_v41_serving.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438) |
 | `tests/integration/defs/examples/test_deepseek_v4_pro.py` | [#15710](https://github.com/NVIDIA/TensorRT-LLM/pull/15710), [#18306](https://github.com/NVIDIA/TensorRT-LLM/pull/18306) |
+| `tests/integration/defs/test_deepseek_v41_ced.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438) |
+| `tests/microbenchmarks/dsv4_block_table_perf.py` | [#16028](https://github.com/NVIDIA/TensorRT-LLM/pull/16028), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438) |
+| `tests/scripts/perf-sanity/aggregated/deepseek_v41_flash_grace_blackwell.yaml` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21080](https://github.com/NVIDIA/TensorRT-LLM/pull/21080) |
+| `tests/scripts/perf-sanity/aggregated/gb300_deepseek_v41_flash_nvfp4_grace_blackwell.yaml` | [#20680](https://github.com/NVIDIA/TensorRT-LLM/pull/20680) |
 | `tests/scripts/perf-sanity/disaggregated/deepseek-v4-pro-eplb/moe_load_balancer_ctx_ep4_384.yaml` | [#16540](https://github.com/NVIDIA/TensorRT-LLM/pull/16540) |
 | `tests/scripts/perf-sanity/disaggregated/deepseek-v4-pro-eplb/moe_load_balancer_gen_ep16_slots384.yaml` | [#16540](https://github.com/NVIDIA/TensorRT-LLM/pull/16540) |
 | `tests/scripts/perf-sanity/disaggregated/deepseek-v4-pro-eplb/moe_load_balancer_gen_ep16_slots416.yaml` | [#16540](https://github.com/NVIDIA/TensorRT-LLM/pull/16540) |
@@ -48,46 +81,19 @@
 | `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con4301_ctx12_dep4_gen1_dep8_eplb384_mtp1_ccb-NIXL.yaml` | [#16540](https://github.com/NVIDIA/TensorRT-LLM/pull/16540) |
 | `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con666_ctx6_dep4_gen1_dep16_eplb384_mtp3_ccb-NIXL.yaml` | [#16540](https://github.com/NVIDIA/TensorRT-LLM/pull/16540) |
 | `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con8_ctx1_dep4_gen4_tep8_eplb0_mtp3_ccb-NIXL.yaml` | [#16540](https://github.com/NVIDIA/TensorRT-LLM/pull/16540), [#19424](https://github.com/NVIDIA/TensorRT-LLM/pull/19424) |
+| `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con1579_ctx2_dep2_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml` | [#20680](https://github.com/NVIDIA/TensorRT-LLM/pull/20680), [#22866](https://github.com/NVIDIA/TensorRT-LLM/pull/22866) |
+| `tests/scripts/perf/disaggregated/b200_deepseek-v41-flash-fp4_1k1k_con8_ctx1_dep4_gen1_dep4_eplb0_dspark5_ccb-NIXL.yaml` | [#23331](https://github.com/NVIDIA/TensorRT-LLM/pull/23331) |
 | `tests/scripts/perf/disaggregated/deepseek-v4-pro-eplb/moe_load_balancer_ctx_ep4_384.yaml` | [#16611](https://github.com/NVIDIA/TensorRT-LLM/pull/16611) |
-| `tests/scripts/perf/disaggregated/deepseek-v4-pro-eplb/moe_load_balancer_gen_ep16_slots384.yaml` | [#16611](https://github.com/NVIDIA/TensorRT-LLM/pull/16611) |
-| `tests/scripts/perf/disaggregated/deepseek-v4-pro-eplb/moe_load_balancer_gen_ep16_slots416.yaml` | [#16611](https://github.com/NVIDIA/TensorRT-LLM/pull/16611) |
-| `tests/scripts/perf/disaggregated/deepseek-v4-pro-eplb/moe_load_balancer_gen_ep32_slots384.yaml` | [#16611](https://github.com/NVIDIA/TensorRT-LLM/pull/16611) |
-| `tests/scripts/perf/disaggregated/deepseek-v4-pro-eplb/moe_load_balancer_gen_ep32_slots416.yaml` | [#16611](https://github.com/NVIDIA/TensorRT-LLM/pull/16611) |
-| `tests/scripts/perf/disaggregated/deepseek-v4-pro-eplb/moe_load_balancer_gen_ep4_slots384.yaml` | [#16611](https://github.com/NVIDIA/TensorRT-LLM/pull/16611) |
-| `tests/scripts/perf/disaggregated/deepseek-v4-pro-eplb/moe_load_balancer_gen_ep4_slots416.yaml` | [#16611](https://github.com/NVIDIA/TensorRT-LLM/pull/16611) |
-| `tests/scripts/perf/disaggregated/deepseek-v4-pro-eplb/moe_load_balancer_gen_ep8_slots384.yaml` | [#16611](https://github.com/NVIDIA/TensorRT-LLM/pull/16611) |
-| `tests/scripts/perf/disaggregated/deepseek-v4-pro-eplb/moe_load_balancer_gen_ep8_slots416.yaml` | [#16611](https://github.com/NVIDIA/TensorRT-LLM/pull/16611) |
-| `tests/scripts/perf/disaggregated/gb300_deepseek-v4-pro-dspark_agentx_con1156_ctx2_dep8_gen1_dep8_eplb0_dspark3_ccb-NIXL.yaml` | [#18298](https://github.com/NVIDIA/TensorRT-LLM/pull/18298), [#18633](https://github.com/NVIDIA/TensorRT-LLM/pull/18633) |
-| `tests/scripts/perf/disaggregated/gb300_deepseek-v4-pro-dspark_agentx_con1456_ctx3_dep8_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml` | [#18298](https://github.com/NVIDIA/TensorRT-LLM/pull/18298), [#18633](https://github.com/NVIDIA/TensorRT-LLM/pull/18633) |
-| `tests/scripts/perf/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con1229_ctx7_dep4_gen1_dep8_eplb384_mtp3_ccb-NIXL.yaml` | [#16611](https://github.com/NVIDIA/TensorRT-LLM/pull/16611) |
-| `tests/scripts/perf/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con2_ctx1_dep4_gen5_tep4_eplb0_mtp3_ccb-NIXL.yaml` | [#16611](https://github.com/NVIDIA/TensorRT-LLM/pull/16611) |
-| `tests/scripts/perf/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con666_ctx8_dep4_gen1_dep32_eplb384_mtp3_ccb-NIXL.yaml` | [#16611](https://github.com/NVIDIA/TensorRT-LLM/pull/16611) |
-| `tests/scripts/perf/disaggregated/vr200_deepseek-v4-pro-fp4_8k1k_con1229_ctx7_dep4_gen1_dep8_eplb384_mtp3_ccb-NIXL.yaml` | 无直接 PR 号提交 |
-| `tests/scripts/perf/disaggregated/vr200_deepseek-v4-pro-fp4_8k1k_con2_ctx1_dep4_gen5_tep4_eplb0_mtp3_ccb-NIXL.yaml` | 无直接 PR 号提交 |
-| `tests/unittest/_torch/attention/kernels/test_deepseek_v4_block_table.py` | 无直接 PR 号提交 |
-| `tests/unittest/_torch/attention/kernels/test_deepseek_v4_q_norm.py` | 无直接 PR 号提交 |
-| `tests/unittest/_torch/attention/sparse/deepseek_v4/__init__.py` | [#15379](https://github.com/NVIDIA/TensorRT-LLM/pull/15379) |
-| `tests/unittest/_torch/attention/sparse/deepseek_v4/test_compressor_kernel.py` | [#15379](https://github.com/NVIDIA/TensorRT-LLM/pull/15379), [#18723](https://github.com/NVIDIA/TensorRT-LLM/pull/18723) |
-| `tests/unittest/_torch/attention/sparse/deepseek_v4/test_compressor_module.py` | [#15394](https://github.com/NVIDIA/TensorRT-LLM/pull/15394), [#15633](https://github.com/NVIDIA/TensorRT-LLM/pull/15633), [#15717](https://github.com/NVIDIA/TensorRT-LLM/pull/15717), [#16734](https://github.com/NVIDIA/TensorRT-LLM/pull/16734), [#16940](https://github.com/NVIDIA/TensorRT-LLM/pull/16940), [#18723](https://github.com/NVIDIA/TensorRT-LLM/pull/18723) |
-| `tests/unittest/_torch/attention/sparse/deepseek_v4/test_compressor_tf32.py` | [#15379](https://github.com/NVIDIA/TensorRT-LLM/pull/15379) |
-| `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py` | [#15394](https://github.com/NVIDIA/TensorRT-LLM/pull/15394), [#15633](https://github.com/NVIDIA/TensorRT-LLM/pull/15633), [#15717](https://github.com/NVIDIA/TensorRT-LLM/pull/15717), [#16224](https://github.com/NVIDIA/TensorRT-LLM/pull/16224), [#16466](https://github.com/NVIDIA/TensorRT-LLM/pull/16466), [#18723](https://github.com/NVIDIA/TensorRT-LLM/pull/18723), [#18783](https://github.com/NVIDIA/TensorRT-LLM/pull/18783), [#19502](https://github.com/NVIDIA/TensorRT-LLM/pull/19502) |
-| `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_fp4_indexer.py` | [#15717](https://github.com/NVIDIA/TensorRT-LLM/pull/15717) |
-| `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_indices_transform.py` | [#15409](https://github.com/NVIDIA/TensorRT-LLM/pull/15409), [#15633](https://github.com/NVIDIA/TensorRT-LLM/pull/15633) |
-| `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_kernels.py` | [#19502](https://github.com/NVIDIA/TensorRT-LLM/pull/19502) |
-| `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_o_proj.py` | [#15409](https://github.com/NVIDIA/TensorRT-LLM/pull/15409), [#15717](https://github.com/NVIDIA/TensorRT-LLM/pull/15717), [#19139](https://github.com/NVIDIA/TensorRT-LLM/pull/19139), [#19184](https://github.com/NVIDIA/TensorRT-LLM/pull/19184) |
-| `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_offload.py` | [#19502](https://github.com/NVIDIA/TensorRT-LLM/pull/19502) |
-| `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_sparse_mla.py` | [#15409](https://github.com/NVIDIA/TensorRT-LLM/pull/15409), [#15633](https://github.com/NVIDIA/TensorRT-LLM/pull/15633) |
-| `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py` | [#15414](https://github.com/NVIDIA/TensorRT-LLM/pull/15414), [#15633](https://github.com/NVIDIA/TensorRT-LLM/pull/15633), [#15717](https://github.com/NVIDIA/TensorRT-LLM/pull/15717), [#16224](https://github.com/NVIDIA/TensorRT-LLM/pull/16224), [#16433](https://github.com/NVIDIA/TensorRT-LLM/pull/16433), [#16940](https://github.com/NVIDIA/TensorRT-LLM/pull/16940), [#17273](https://github.com/NVIDIA/TensorRT-LLM/pull/17273), [#18185](https://github.com/NVIDIA/TensorRT-LLM/pull/18185), [#19184](https://github.com/NVIDIA/TensorRT-LLM/pull/19184) |
-| `tests/unittest/disaggregated/test_deepseek_v4_kv_transfer.py` | [#15633](https://github.com/NVIDIA/TensorRT-LLM/pull/15633), [#16466](https://github.com/NVIDIA/TensorRT-LLM/pull/16466), [#16940](https://github.com/NVIDIA/TensorRT-LLM/pull/16940) |
-| `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py` | [#15414](https://github.com/NVIDIA/TensorRT-LLM/pull/15414) |
+| ... | 55 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 32
+- Git 时间线核对至 [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d)（2026-12-07）
+- git 追溯 PR 数: 73
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 32
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 73
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -100,8 +106,9 @@
 | 2026-06-28 | [#15414](https://github.com/NVIDIA/TensorRT-LLM/pull/15414) | merged | [None][feat] DSv4: model, tokenizer, and integration coverage | `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `examples/models/core/deepseek_v4/README.md`, `tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py` |
 | 2026-07-03 | [#15633](https://github.com/NVIDIA/TensorRT-LLM/pull/15633) | merged | [None][feat] DSv4 follow-up: runtime KV and cache foundations | `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py`, `tests/unittest/disaggregated/test_deepseek_v4_kv_transfer.py` |
 | 2026-07-06 | [#15717](https://github.com/NVIDIA/TensorRT-LLM/pull/15717) | merged | [None][perf] DSv4 follow-up: sparse attention and model defaults | `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_fp4_indexer.py`, `cpp/tensorrt_llm/kernels/deepseekV4QNormKernel.cu`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py` |
-| 2026-07-09 | [#16028](https://github.com/NVIDIA/TensorRT-LLM/pull/16028) | merged | [None][perf] Port remaining DeepSeek V4 optimizations to main | `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.cu`, `cpp/tensorrt_llm/thop/deepseekV4BlockTableOp.cpp`, `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.h` |
+| 2026-07-08 | [#16036](https://github.com/NVIDIA/TensorRT-LLM/pull/16036) | merged | [None][opt] Dsv4-Pro attn kernel epilogue fuse RopeQuant (#14947) | `cpp/tensorrt_llm/common/attentionOp.cpp`, `cpp/tensorrt_llm/kernels/contextFusedMultiHeadAttention/fused_multihead_attention_common.h`, `cpp/tensorrt_llm/kernels/fmhaDispatcher.cpp` |
 | 2026-07-09 | [#15710](https://github.com/NVIDIA/TensorRT-LLM/pull/15710) | merged | [None][test] DSv4 PR-6 coverage and import safety | `tests/integration/defs/examples/test_deepseek_v4_pro.py`, `tensorrt_llm/_torch/attention_backend/flashinfer.py`, `tensorrt_llm/_torch/cuda_tile_utils.py` |
+| 2026-07-09 | [#16028](https://github.com/NVIDIA/TensorRT-LLM/pull/16028) | merged | [None][perf] Port remaining DeepSeek V4 optimizations to main | `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.cu`, `cpp/tensorrt_llm/thop/deepseekV4BlockTableOp.cpp`, `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.h` |
 | 2026-07-16 | [#15919](https://github.com/NVIDIA/TensorRT-LLM/pull/15919) | merged | [None][feat] Add DeepSeek-V4-Pro curated configs | `examples/configs/curated/deepseek-v4-pro-latency.yaml`, `examples/configs/curated/deepseek-v4-pro-throughput.yaml` |
 | 2026-07-17 | [#16539](https://github.com/NVIDIA/TensorRT-LLM/pull/16539) | merged | [None][doc] Add DeepSeek-V4 optimization tech blog | `docs/source/blogs/tech_blog/blog26_DeepSeek_V4_on_NVIDIA_Blackwell_Model_Specific_and_Agentic_Workload_Optimizations_in_TensorRT-LLM.md` |
 | 2026-07-20 | [#16466](https://github.com/NVIDIA/TensorRT-LLM/pull/16466) | merged | [None][fix] Fix DeepSeek V4 KV cache warmup handling and serveral other issues | `tests/unittest/disaggregated/test_deepseek_v4_kv_transfer.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py`, `tensorrt_llm/_torch/pyexecutor/cuda_graph_runner.py` |
@@ -114,17 +121,57 @@
 | 2026-08-24 | [#16224](https://github.com/NVIDIA/TensorRT-LLM/pull/16224) | merged | [None][feat] Enable DeepSeek-V4 and DSA (DeepSeek-V3.2/GLM) serving on SM120 via FlashInfer sparse-MLA | `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py` |
 | 2026-08-27 | [#18185](https://github.com/NVIDIA/TensorRT-LLM/pull/18185) | merged | [https://nvbugs/6644226][fix] Reduce DeepSeek V4 EPLB loading memory | `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py` |
 | 2026-08-28 | [#16940](https://github.com/NVIDIA/TensorRT-LLM/pull/16940) | merged | [TRTLLM-14116][feat] Add DeepSeek-V4 Hopper support | `examples/models/core/deepseek_v4/README.md`, `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_compressor_module.py` |
-| 2026-08-28 | [#18306](https://github.com/NVIDIA/TensorRT-LLM/pull/18306) | merged | [https://nvbugs/6670227][fix] Drop redundant min_tokens from DSv4-Pro token-boundary smoke | `tests/integration/defs/examples/test_deepseek_v4_pro.py` |
 | 2026-08-28 | [#17137](https://github.com/NVIDIA/TensorRT-LLM/pull/17137) | merged | [https://nvbugs/6480621][test] Revert to 60-second KV transfer timeout for GB300 DeepSeek V4 Pro disaggregated perf-sanity | `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con180_ctx3_dep4_gen1_dep32_eplb384_mtp3_ccb-NIXL.yaml` |
+| 2026-08-28 | [#18306](https://github.com/NVIDIA/TensorRT-LLM/pull/18306) | merged | [https://nvbugs/6670227][fix] Drop redundant min_tokens from DSv4-Pro token-boundary smoke | `tests/integration/defs/examples/test_deepseek_v4_pro.py` |
+| 2026-08-30 | [#18183](https://github.com/NVIDIA/TensorRT-LLM/pull/18183) | merged | [None][chore] Update trtllm-gen FMHA kernels and cubins | `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ16Kv128StaticSwapsAbForGen.cubin.tar.zst`, `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ32Kv128StaticSwapsAbForGen.cubin.tar.zst`, `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ8Kv128StaticSwapsAbForGen.cubin.tar.zst` |
 | 2026-08-31 | [#18298](https://github.com/NVIDIA/TensorRT-LLM/pull/18298) | merged | [None][test] Add AgentX DeepSeek-V4-Pro-DSpark perf-sanity lanes on GB300 | `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-dspark_agentx_con1156_ctx2_dep8_gen1_dep8_eplb0_dspark3_ccb-NIXL.yaml`, `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-dspark_agentx_con1456_ctx3_dep8_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml`, `tests/scripts/perf/disaggregated/gb300_deepseek-v4-pro-dspark_agentx_con1156_ctx2_dep8_gen1_dep8_eplb0_dspark3_ccb-NIXL.yaml` |
 | 2026-09-05 | [#18633](https://github.com/NVIDIA/TensorRT-LLM/pull/18633) | merged | [None][test] Add the 40-GPU AgentX DeepSeek-V4-Pro-DSpark case to post-merge and switch both cases to the NVFP4 checkpoint | `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-dspark_agentx_con1156_ctx2_dep8_gen1_dep8_eplb0_dspark3_ccb-NIXL.yaml`, `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-dspark_agentx_con1456_ctx3_dep8_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml`, `tests/scripts/perf/disaggregated/gb300_deepseek-v4-pro-dspark_agentx_con1156_ctx2_dep8_gen1_dep8_eplb0_dspark3_ccb-NIXL.yaml` |
 | 2026-09-16 | [#18723](https://github.com/NVIDIA/TensorRT-LLM/pull/18723) | merged | [None][feat] Enable NVFP4 KV for DSV4 | `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/backend.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/compressor.py` |
 | 2026-09-16 | [#18783](https://github.com/NVIDIA/TensorRT-LLM/pull/18783) | merged | [None][feat] Add DeepSeek-V4 support to NVFP4 cold-page KV Cache Compression | `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py`, `tensorrt_llm/_torch/kv_cache_compression/quantization_for_cold_page/nvfp4_quantization.py`, `cpp/tensorrt_llm/kernels/nvfp4ColdPageKernels.cu` |
 | 2026-09-16 | [#19139](https://github.com/NVIDIA/TensorRT-LLM/pull/19139) | merged | [None][fix] Complete DeepSeek-V4 Rubin BF16 dispatch and optimize MLA KV expansion | `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_o_proj.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py` |
+| 2026-09-16 | [#19025](https://github.com/NVIDIA/TensorRT-LLM/pull/19025) | merged | [https://nvbugs/6555619][fix] Dispatch DeepSeek-V4 FMHA epilogue-fusion kernels on SM107 | `cpp/tests/unit_tests/kernels/fmhaDsv4EpilogueFusionTest.cpp` |
 | 2026-09-19 | [#19184](https://github.com/NVIDIA/TensorRT-LLM/pull/19184) | merged | [None][feat] Rubin kernels & attention: DSV4/DSA, CuteDSL GEMM | `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/indexer.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_o_proj.py` |
-| 2026-09-22 | [#19424](https://github.com/NVIDIA/TensorRT-LLM/pull/19424) | merged | [None][test] Disable ctx overlap scheduler for deepseek-v4-pro con8 disagg config | `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con8_ctx1_dep4_gen4_tep8_eplb0_mtp3_ccb-NIXL.yaml` |
 | 2026-09-22 | [#19305](https://github.com/NVIDIA/TensorRT-LLM/pull/19305) | merged | [None][feat] NVFP4 MLA residual switch for DeepSeek-V4 | `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/compressor.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/backend.py` |
+| 2026-09-22 | [#19424](https://github.com/NVIDIA/TensorRT-LLM/pull/19424) | merged | [None][test] Disable ctx overlap scheduler for deepseek-v4-pro con8 disagg config | `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con8_ctx1_dep4_gen4_tep8_eplb0_mtp3_ccb-NIXL.yaml` |
 | 2026-10-01 | [#19502](https://github.com/NVIDIA/TensorRT-LLM/pull/19502) | merged | [TRTLLM-16283][feat] Prepare DeepSeek V4 attention for sparse KV offload | `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_offload.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_kernels.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/kernels.py` |
+| 2026-10-06 | [#19213](https://github.com/NVIDIA/TensorRT-LLM/pull/19213) | merged | [None][fix] Scope KVCM warmup capacity constraints to DeepSeek V4 | `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py` |
+| 2026-10-11 | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727) | merged | [TRTLLM-16621][feat] Support DeepSeek-V4.1-Flash | `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tensorrt_llm/_torch/configs/deepseek_v41.py`, `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py` |
+| 2026-10-12 | [#20054](https://github.com/NVIDIA/TensorRT-LLM/pull/20054) | merged | [None][chore] Update trtllm-gen FMHA artifacts | `cpp/tensorrt_llm/kernels/fmhaDispatcher.cpp`, `cpp/tensorrt_llm/common/attentionOp.cpp`, `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCausalP32VarSeqQ256Kv128PersistentContext.cubin.tar.zst` |
+| 2026-10-15 | [#20191](https://github.com/NVIDIA/TensorRT-LLM/pull/20191) | merged | [TRTLLM-16460][fix] deepseek_v4 tokenizer: do not deep-copy the OpenAI server's pending media loads | `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py`, `tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py` |
+| 2026-10-15 | [#20233](https://github.com/NVIDIA/TensorRT-LLM/pull/20233) | merged | [https://nvbugs/6919428][fix] Keep DeepSeek-V4 TP decode all-reduces off NCCL | `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py` |
+| 2026-10-20 | [#19275](https://github.com/NVIDIA/TensorRT-LLM/pull/19275) | merged | [TRTLLM-14558][chore] Split cute_dsl_kernels/ into the domain kernel trees and consolidate the thop unit tests | `tensorrt_llm/_torch/kernels/__init__.py`, `tensorrt_llm/_torch/moe/kernels/__init__.py`, `tensorrt_llm/_torch/visual_gen/kernels/__init__.py` |
+| 2026-10-22 | [#20680](https://github.com/NVIDIA/TensorRT-LLM/pull/20680) | merged | [None][test] Add Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash and GLM-5.3-Flash perf-sanity cases; reset perf-sanity timeouts | `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con1579_ctx2_dep2_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml`, `tests/scripts/perf-sanity/aggregated/gb300_deepseek_v41_flash_nvfp4_grace_blackwell.yaml` |
+| 2026-10-23 | [#20119](https://github.com/NVIDIA/TensorRT-LLM/pull/20119) | merged | [https://nvbugs/6796296][fix] Pad DSv4 NVFP4 compressed FP8 scratch by one FMHA KV tile | `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/backend.py` |
+| 2026-10-24 | [#19961](https://github.com/NVIDIA/TensorRT-LLM/pull/19961) | merged | [None][feat] DeepSeek V4 / DSpark optimizations on Rubin | `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_q_b_fusion.py` |
+| 2026-10-26 | [#20209](https://github.com/NVIDIA/TensorRT-LLM/pull/20209) | merged | [None][feat] Add the PrimTS native sparse MLA FMHA for DeepSeek-V4 generation and enable it by default on SM100 | `tests/unittest/_torch/attention/sparse/deepseek_v4/test_prims_ts_sparse_mla_fmha.py`, `tensorrt_llm/_torch/attention/backends/prims_ts/q_token_kv_block_sparse_metadata.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/metadata.py` |
+| 2026-10-27 | [#21051](https://github.com/NVIDIA/TensorRT-LLM/pull/21051) | merged | [None][fix] DeepSeek renderers: tools join the leading system message; V4.1 renders developer as system | `tests/unittest/llmapi/test_deepseek_v32_tokenizer.py`, `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py`, `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py` |
+| 2026-10-28 | [#21080](https://github.com/NVIDIA/TensorRT-LLM/pull/21080) | merged | [None][test] Add DeepSeek-V4.1-Flash, GLM-5.3-Flash, Qwen3.8-Flash-Next, Kimi-K3 and MiniMax-M3 perf-sanity cases | `tests/scripts/perf-sanity/aggregated/deepseek_v41_flash_grace_blackwell.yaml` |
+| 2026-10-30 | [#21053](https://github.com/NVIDIA/TensorRT-LLM/pull/21053) | merged | [None][fix] Responses: a reasoning object turns thinking on; DeepSeek-V4.1 takes OpenAI effort levels | `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py`, `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py` |
+| 2026-10-30 | [#21104](https://github.com/NVIDIA/TensorRT-LLM/pull/21104) | merged | [None][fix] DeepSeek-V4.1: namespaced Responses tools and calls in the checkpoint's form | `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py`, `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py`, `tests/unittest/llmapi/apps/test_responses_deepseek_v41_namespaces.py` |
+| 2026-10-30 | [#20769](https://github.com/NVIDIA/TensorRT-LLM/pull/20769) | merged | [None][fix] Run DeepSeek-V4.1-Flash on SM120 | `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py`, `tensorrt_llm/_torch/modules/linear.py`, `tensorrt_llm/_torch/attention/backends/sparse/csa2/module.py` |
+| 2026-11-04 | [#21063](https://github.com/NVIDIA/TensorRT-LLM/pull/21063) | merged | [None][test] Add coverage for DeepseekV41ForConditionalGeneration | `tests/unittest/_torch/modeling/test_modeling_deepseekv41_multimodal.py` |
+| 2026-11-05 | [#21319](https://github.com/NVIDIA/TensorRT-LLM/pull/21319) | merged | [https://nvbugs/6993575][fix] Remove the DeepSeek-V4 metadata recompile and nondeterministic mHC split-K | `tests/unittest/_torch/attention/sparse/deepseek_v4/test_compressor_module.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/metadata.py`, `tensorrt_llm/_torch/pyexecutor/engine/runners/decoder/metadata.py` |
+| 2026-11-11 | [#21350](https://github.com/NVIDIA/TensorRT-LLM/pull/21350) | merged | [TRTLLM-16288][feat] Integrate sparse KV offload for DeepSeek-V4 Flash and GLM5.2 on KVCM2 | `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_offload.py`, `tests/unittest/_torch/attention/sparse/dsa/test_dsa_offload_cache_manager.py` |
+| 2026-11-11 | [#21892](https://github.com/NVIDIA/TensorRT-LLM/pull/21892) | merged | [None][feat] Fused DSA prefill indexer + exact top-k (throwaway top-k) on SM100/SM103 | `tensorrt_llm/_torch/attention/kernels/blackwell/throwaway_topk/prefill/policy_dsv4.py` |
+| 2026-11-14 | [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438) | merged | [TRTLLM-16622][feat] DeepSeek-V4.1: Perf optimizations for DS-V4.1-Flash-NVFP4 | `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tensorrt_llm/_torch/models/deepseekv41_decoder_graph.py` |
+| 2026-11-18 | [#22414](https://github.com/NVIDIA/TensorRT-LLM/pull/22414) | merged | [TRTLLM-16622][feat] DeepSeek-V4.1: MXFP4 Engram tables | `tensorrt_llm/_torch/configs/deepseek_v41.py`, `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py` |
+| 2026-11-18 | [#22360](https://github.com/NVIDIA/TensorRT-LLM/pull/22360) | merged | [TRTLLM-16622][perf] DeepSeek-V4.1: mHC split boundaries and coefficient kernels for decode batches | `tensorrt_llm/_torch/models/modeling_deepseekv41.py` |
+| 2026-11-18 | [#22359](https://github.com/NVIDIA/TensorRT-LLM/pull/22359) | merged | [TRTLLM-16622][perf] DeepSeek-V4.1: small-M FP8/MXFP8 GEMM with BF16 weight conversion, swapped operands, packed index queries and SwiGLU output | `tensorrt_llm/_torch/models/modeling_deepseekv4.py` |
+| 2026-11-18 | [#22364](https://github.com/NVIDIA/TensorRT-LLM/pull/22364) | merged | [TRTLLM-16622][perf] DeepSeek-V4.1: Engram decode hashes and history scatter in one launch, pair gathers and a prologue fork | `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py` |
+| 2026-11-19 | [#22358](https://github.com/NVIDIA/TensorRT-LLM/pull/22358) | merged | [TRTLLM-16622][perf] DeepSeek-V4.1: SM107 MXFP8 prefill GEMM, CSA2 projections and self-sampling GVR decode | `tensorrt_llm/_torch/models/modeling_deepseekv4.py` |
+| 2026-11-20 | [#22355](https://github.com/NVIDIA/TensorRT-LLM/pull/22355) | merged | [TRTLLM-16622][perf] DeepSeek-V4.1: cheaper executor, scheduler and sampler host work per step | `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py` |
+| 2026-11-21 | [#22363](https://github.com/NVIDIA/TensorRT-LLM/pull/22363) | merged | [TRTLLM-16622][perf] DeepSeek-V4.1: MoE decode at attention TP with FC1-only TRTLLM-Gen runs, a CuTe DSL FC2, one-cluster routing and dynamic EP | `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_one.py` |
+| 2026-11-23 | [#22352](https://github.com/NVIDIA/TensorRT-LLM/pull/22352) | merged | [TRTLLM-16622][feat] DeepSeek-V4.1: restore earlier encoder checkpoints without shortening prefix reuse (KVCacheManagerV2 OPTIONAL endpoints) | `tests/unittest/_torch/modeling/test_deepseek_v41_encoder_replay.py`, `tests/unittest/_torch/modeling/test_deepseek_v41_snapshots.py`, `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py` |
+| 2026-11-26 | [#22370](https://github.com/NVIDIA/TensorRT-LLM/pull/22370) | merged | [TRTLLM-16622][perf] DeepSeek-V4.1: steady decode-step prepare, row-bounded CSA2 page tables and cross-rank tactic merge | `tensorrt_llm/_torch/models/modeling_deepseekv41.py` |
+| 2026-11-26 | [#22694](https://github.com/NVIDIA/TensorRT-LLM/pull/22694) | merged | [None][perf] Enable qualified SM107 DeepSeek-V4.1 decode paths | `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py` |
+| 2026-11-27 | [#22367](https://github.com/NVIDIA/TensorRT-LLM/pull/22367) | merged | [TRTLLM-16622][perf] DeepSeek-V4.1: mHC all-reduce boundaries | `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tensorrt_llm/_torch/attention/backends/sparse/csa2/module.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py` |
+| 2026-12-01 | [#22368](https://github.com/NVIDIA/TensorRT-LLM/pull/22368) | merged | [TRTLLM-16622][perf] DeepSeek-V4.1: CSA2 small-M decode with keys-as-M direct decode, rotated-back output and projection prefetch | `tensorrt_llm/_torch/models/modeling_deepseekv41.py` |
+| 2026-12-02 | [#22866](https://github.com/NVIDIA/TensorRT-LLM/pull/22866) | merged | [None][feat] BREAKING: Support V4.1 CTX DSpark with unified draft KV | `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tensorrt_llm/_torch/configs/deepseek_v41.py`, `tensorrt_llm/_torch/models/deepseekv41_decoder_graph.py` |
+| 2026-12-03 | [#22099](https://github.com/NVIDIA/TensorRT-LLM/pull/22099) | merged | [None][perf] MegaMoE CuteDSL integration: one-kernel decode staging, padding rows dropped, EPLB allreduce wait, autotune candidates | `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py` |
+| 2026-12-04 | [#23127](https://github.com/NVIDIA/TensorRT-LLM/pull/23127) | merged | [None][test] Consolidate DeepSeek V4 speculative MLA dispatch coverage | `tests/unittest/_torch/attention/sparse/deepseek_v4/test_prims_ts_sparse_mla_fmha.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_sparse_mla.py` |
+| 2026-12-04 | [#22880](https://github.com/NVIDIA/TensorRT-LLM/pull/22880) | merged | [https://nvbugs/7144939][fix] DeepSeek-V4.1: compile row-count-specialized kernels during warmup | `tensorrt_llm/_torch/models/modeling_deepseekv41.py` |
+| 2026-12-04 | [#23331](https://github.com/NVIDIA/TensorRT-LLM/pull/23331) | merged | [https://nvbugs/7194672][fix] Declare DeepseekV4ForCausalLM architecture in B200 DeepSeek-V4.1-Flash disagg perf config | `tests/scripts/perf/disaggregated/b200_deepseek-v41-flash-fp4_1k1k_con8_ctx1_dep4_gen1_dep4_eplb0_dspark5_ccb-NIXL.yaml` |
+| 2026-12-04 | [#23345](https://github.com/NVIDIA/TensorRT-LLM/pull/23345) | merged | [https://nvbugs/7191154][docs] Clarify support for DS v4.1 Flash | `tensorrt_llm/_torch/models/modeling_deepseekv41.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -420,44 +467,29 @@ diff -- tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cach
   - runtime: `cpp/tensorrt_llm/kernels/deepseekV4QNormKernel.cu` modified +116/-0; `cpp/tensorrt_llm/thop/deepseekV4QNormOp.cpp` modified +67/-0; `cpp/tensorrt_llm/kernels/deepseekV4QNormKernel.h` modified +17/-0
 - 验证与风险: diff 自带测试面 `tests/integration/defs/accuracy/references/mmlu.yaml`, `tests/integration/defs/accuracy/test_llm_api_pytorch.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_compressor_module.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
-### PR #16028 - [None][perf] Port remaining DeepSeek V4 optimizations to main
+### PR #16036 - [None][opt] Dsv4-Pro attn kernel epilogue fuse RopeQuant (#14947)
 
-- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/16028
-- 状态/时间: merged / 2026-07-09
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.cu`, `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.h`, `cpp/tensorrt_llm/thop/deepseekV4BlockTableOp.cpp`；关联提交 `4899f00f32e7`
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 13 个文件，+1301/-115，可读 patch 1590 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/16036
+- 状态/时间: merged / 2026-07-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/trtllmGen_fmha_export/Dsv4Constants.h`；关联提交 `3892f2048ade`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3000 个文件，+6309/-5475，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.cu` added +372/-0 (372 lines); hunks: -0,0 +1,372；`cpp/tensorrt_llm/thop/deepseekV4BlockTableOp.cpp` added +201/-0 (201 lines); hunks: -0,0 +1,201；`cpp/tensorrt_llm/kernels/deepseekV4BlockTable.h` added +43/-0 (43 lines); hunks: -0,0 +1,43。
+- 实现变更清单（机器提取）: `cpp/tensorrt_llm/common/attentionOp.cpp` modified +23/-1 (24 lines)；`cpp/tensorrt_llm/kernels/contextFusedMultiHeadAttention/fused_multihead_attention_common.h` modified +17/-1 (18 lines)；`cpp/tensorrt_llm/kernels/fmhaDispatcher.cpp` modified +10/-3 (13 lines)；`cpp/tensorrt_llm/kernels/mlaKernels.h` modified +13/-0 (13 lines)。
 - 代码 diff 细节:
-  - `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.cu` added +372/-0 (372 lines); hunks: -0,0 +1,372
-  - `cpp/tensorrt_llm/thop/deepseekV4BlockTableOp.cpp` added +201/-0 (201 lines); hunks: -0,0 +1,201
-  - `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.h` added +43/-0 (43 lines); hunks: -0,0 +1,43
+  - `cpp/tensorrt_llm/common/attentionOp.cpp` modified +23/-1 (24 lines)
+  - `cpp/tensorrt_llm/kernels/contextFusedMultiHeadAttention/fused_multihead_attention_common.h` modified +17/-1 (18 lines)
+  - `cpp/tensorrt_llm/kernels/fmhaDispatcher.cpp` modified +10/-3 (13 lines)
+  - `cpp/tensorrt_llm/kernels/mlaKernels.h` modified +13/-0 (13 lines)
+  - `cpp/tensorrt_llm/common/attentionOp.h` modified +5/-3 (8 lines)
 - 关键代码摘录:
 
 ```diff
-diff -- cpp/tensorrt_llm/kernels/deepseekV4BlockTable.cu
-@@ -0,0 +1,372 @@
-+/*
-+ * Copyright (c) 2026, NVIDIA CORPORATION.  All rights reserved.
-+ *
-+ * Licensed under the Apache License, Version 2.0 (the "License");
-+ * you may not use this file except in compliance with the License.
-+ * You may obtain a copy of the License at
-diff -- cpp/tensorrt_llm/thop/deepseekV4BlockTableOp.cpp
-@@ -0,0 +1,201 @@
-+/*
-+ * Copyright (c) 2026, NVIDIA CORPORATION.  All rights reserved.
-+ *
-+ * Licensed under the Apache License, Version 2.0 (the "License");
-+ * you may not use this file except in compliance with the License.
-+ * You may obtain a copy of the License at
-diff -- cpp/tensorrt_llm/kernels/deepseekV4BlockTable.h
-@@ -0,0 +1,43 @@
+No textual patch was returned by GitHub for the selected changed files.
 ```
 
 - 提取文件（未人工审阅）:
-  - runtime: `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.cu` added +372/-0; `cpp/tensorrt_llm/thop/deepseekV4BlockTableOp.cpp` added +201/-0; `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.h` added +43/-0
-- 验证与风险: diff 自带测试面 `tests/microbenchmarks/dsv4_block_table_perf.py`, `tests/unittest/_torch/custom_ops/test_deepseek_v4_block_table.py`, `tests/unittest/api_stability/references/trtllm_serve_api.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+  - runtime: `cpp/tensorrt_llm/common/attentionOp.cpp` modified +23/-1; `cpp/tensorrt_llm/kernels/contextFusedMultiHeadAttention/fused_multihead_attention_common.h` modified +17/-1; `cpp/tensorrt_llm/kernels/fmhaDispatcher.cpp` modified +10/-3; `cpp/tensorrt_llm/kernels/mlaKernels.h` modified +13/-0; `cpp/tensorrt_llm/common/attentionOp.h` modified +5/-3; `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OE4m3H128PagedKvCausalP32VarSeqQ128Kv128PersistentContext.cubin.tar.zst` modified +2/-2
+- 验证与风险: runtime 路径改动集中在 `cpp/tensorrt_llm/common/attentionOp.cpp`, `cpp/tensorrt_llm/kernels/contextFusedMultiHeadAttention/fused_multihead_attention_common.h`, `cpp/tensorrt_llm/kernels/fmhaDispatcher.cpp`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #15710 - [None][test] DSv4 PR-6 coverage and import safety
 
@@ -500,6 +532,45 @@ diff -- tensorrt_llm/_torch/cuda_tile_utils.py
   - tests: `tests/integration/defs/examples/test_deepseek_v4_pro.py` added +151/-0
   - runtime: `tensorrt_llm/_torch/attention_backend/flashinfer.py` modified +6/-3; `tensorrt_llm/_torch/cuda_tile_utils.py` modified +7/-1; `tensorrt_llm/runtime/kv_cache_manager_v2/_core/_kv_cache.py` modified +2/-4; `tensorrt_llm/_torch/attention_backend/triton_prefill.py` modified +3/-1
 - 验证与风险: diff 自带测试面 `tests/integration/defs/accuracy/accuracy_core.py`, `tests/integration/defs/accuracy/references/gsm8k.yaml`, `tests/integration/defs/accuracy/test_disaggregated_serving.py`, `tests/integration/defs/accuracy/test_llm_api_pytorch.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #16028 - [None][perf] Port remaining DeepSeek V4 optimizations to main
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/16028
+- 状态/时间: merged / 2026-07-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.cu`, `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.h`, `cpp/tensorrt_llm/thop/deepseekV4BlockTableOp.cpp`；关联提交 `4899f00f32e7`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 13 个文件，+1301/-115，可读 patch 1590 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.cu` added +372/-0 (372 lines); hunks: -0,0 +1,372；`cpp/tensorrt_llm/thop/deepseekV4BlockTableOp.cpp` added +201/-0 (201 lines); hunks: -0,0 +1,201；`cpp/tensorrt_llm/kernels/deepseekV4BlockTable.h` added +43/-0 (43 lines); hunks: -0,0 +1,43。
+- 代码 diff 细节:
+  - `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.cu` added +372/-0 (372 lines); hunks: -0,0 +1,372
+  - `cpp/tensorrt_llm/thop/deepseekV4BlockTableOp.cpp` added +201/-0 (201 lines); hunks: -0,0 +1,201
+  - `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.h` added +43/-0 (43 lines); hunks: -0,0 +1,43
+- 关键代码摘录:
+
+```diff
+diff -- cpp/tensorrt_llm/kernels/deepseekV4BlockTable.cu
+@@ -0,0 +1,372 @@
++/*
++ * Copyright (c) 2026, NVIDIA CORPORATION.  All rights reserved.
++ *
++ * Licensed under the Apache License, Version 2.0 (the "License");
++ * you may not use this file except in compliance with the License.
++ * You may obtain a copy of the License at
+diff -- cpp/tensorrt_llm/thop/deepseekV4BlockTableOp.cpp
+@@ -0,0 +1,201 @@
++/*
++ * Copyright (c) 2026, NVIDIA CORPORATION.  All rights reserved.
++ *
++ * Licensed under the Apache License, Version 2.0 (the "License");
++ * you may not use this file except in compliance with the License.
++ * You may obtain a copy of the License at
+diff -- cpp/tensorrt_llm/kernels/deepseekV4BlockTable.h
+@@ -0,0 +1,43 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.cu` added +372/-0; `cpp/tensorrt_llm/thop/deepseekV4BlockTableOp.cpp` added +201/-0; `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.h` added +43/-0
+- 验证与风险: diff 自带测试面 `tests/microbenchmarks/dsv4_block_table_perf.py`, `tests/unittest/_torch/custom_ops/test_deepseek_v4_block_table.py`, `tests/unittest/api_stability/references/trtllm_serve_api.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #15919 - [None][feat] Add DeepSeek-V4-Pro curated configs
 
@@ -949,28 +1020,6 @@ diff -- tests/unittest/_torch/attention/sparse/deepseek_v4/test_compressor_modul
   - tests: `tests/unittest/_torch/attention/sparse/deepseek_v4/test_compressor_module.py` modified +25/-18; `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py` modified +27/-3; `tests/unittest/disaggregated/test_deepseek_v4_kv_transfer.py` modified +3/-2
 - 验证与风险: diff 自带测试面 `tests/unittest/_torch/attention/sparse/deepseek_v4/test_compressor_module.py`, `tests/unittest/_torch/attention/sparse/test_sparse_mla_forward.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py`, `tests/unittest/disaggregated/test_deepseek_v4_kv_transfer.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
-### PR #18306 - [https://nvbugs/6670227][fix] Drop redundant min_tokens from DSv4-Pro token-boundary smoke
-
-- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/18306
-- 状态/时间: merged / 2026-08-28
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/integration/defs/examples/test_deepseek_v4_pro.py`；关联提交 `40b9cbc2f4c7`
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+0/-2，可读 patch 16 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `tests/integration/defs/examples/test_deepseek_v4_pro.py` modified +0/-1 (1 lines); hunks: -121,7 +121,6 @@ def _run_token_id_smoke_wave(llm, prompt_lengths, max_tokens...; symbols: _run_token_id_smoke_wave，涉及 `_run_token_id_smoke_wave`。
-- 代码 diff 细节:
-  - `tests/integration/defs/examples/test_deepseek_v4_pro.py` modified +0/-1 (1 lines); hunks: -121,7 +121,6 @@ def _run_token_id_smoke_wave(llm, prompt_lengths, max_tokens...; symbols: _run_token_id_smoke_wave
-- 关键代码摘录:
-
-```diff
-diff -- tests/integration/defs/examples/test_deepseek_v4_pro.py
-@@ -121,7 +121,6 @@ def _run_token_id_smoke_wave(llm, prompt_lengths, max_tokens, vocab_size):
--        min_tokens=max_tokens,
-```
-
-- 提取文件（未人工审阅）:
-  - tests: `tests/integration/defs/examples/test_deepseek_v4_pro.py` modified +0/-1
-- 验证与风险: diff 自带测试面 `tests/integration/defs/examples/test_deepseek_v4_pro.py`, `tests/integration/test_lists/waives.txt`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
-
 ### PR #17137 - [https://nvbugs/6480621][test] Revert to 60-second KV transfer timeout for GB300 DeepSeek V4 Pro disaggregated perf-sanity
 
 - 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/17137
@@ -997,6 +1046,52 @@ diff -- tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_c
 - 提取文件（未人工审阅）:
   - tests: `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con180_ctx3_dep4_gen1_dep32_eplb384_mtp3_ccb-NIXL.yaml` modified +5/-2
 - 验证与风险: diff 自带测试面 `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con180_ctx3_dep4_gen1_dep32_eplb384_mtp3_ccb-NIXL.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #18306 - [https://nvbugs/6670227][fix] Drop redundant min_tokens from DSv4-Pro token-boundary smoke
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/18306
+- 状态/时间: merged / 2026-08-28
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/integration/defs/examples/test_deepseek_v4_pro.py`；关联提交 `40b9cbc2f4c7`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+0/-2，可读 patch 16 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/integration/defs/examples/test_deepseek_v4_pro.py` modified +0/-1 (1 lines); hunks: -121,7 +121,6 @@ def _run_token_id_smoke_wave(llm, prompt_lengths, max_tokens...; symbols: _run_token_id_smoke_wave，涉及 `_run_token_id_smoke_wave`。
+- 代码 diff 细节:
+  - `tests/integration/defs/examples/test_deepseek_v4_pro.py` modified +0/-1 (1 lines); hunks: -121,7 +121,6 @@ def _run_token_id_smoke_wave(llm, prompt_lengths, max_tokens...; symbols: _run_token_id_smoke_wave
+- 关键代码摘录:
+
+```diff
+diff -- tests/integration/defs/examples/test_deepseek_v4_pro.py
+@@ -121,7 +121,6 @@ def _run_token_id_smoke_wave(llm, prompt_lengths, max_tokens, vocab_size):
+-        min_tokens=max_tokens,
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/integration/defs/examples/test_deepseek_v4_pro.py` modified +0/-1
+- 验证与风险: diff 自带测试面 `tests/integration/defs/examples/test_deepseek_v4_pro.py`, `tests/integration/test_lists/waives.txt`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #18183 - [None][chore] Update trtllm-gen FMHA kernels and cubins
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/18183
+- 状态/时间: merged / 2026-08-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/trtllmGen_fmha_export/Dsv4Constants.h`；关联提交 `6c1ce33e7fbb`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3000 个文件，+5320/-4078，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ16Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2 (4 lines)；`cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ32Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2 (4 lines)；`cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ8Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2 (4 lines)；`cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvVarSeqQ16Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2 (4 lines)。
+- 代码 diff 细节:
+  - `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ16Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2 (4 lines)
+  - `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ32Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2 (4 lines)
+  - `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ8Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2 (4 lines)
+  - `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvVarSeqQ16Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2 (4 lines)
+  - `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvVarSeqQ32Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2 (4 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ16Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2; `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ32Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2; `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ8Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2; `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvVarSeqQ16Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2; `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvVarSeqQ32Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2; `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvVarSeqQ8Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2
+- 验证与风险: runtime 路径改动集中在 `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ16Kv128StaticSwapsAbForGen.cubin.tar.zst`, `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ32Kv128StaticSwapsAbForGen.cubin.tar.zst`, `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ8Kv128StaticSwapsAbForGen.cubin.tar.zst`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #18298 - [None][test] Add AgentX DeepSeek-V4-Pro-DSpark perf-sanity lanes on GB300
 
@@ -1199,6 +1294,33 @@ diff -- tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py
   - runtime: `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py` modified +39/-28
 - 验证与风险: diff 自带测试面 `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_o_proj.py`, `tests/unittest/_torch/attention/test_attention_mla.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
+### PR #19025 - [https://nvbugs/6555619][fix] Dispatch DeepSeek-V4 FMHA epilogue-fusion kernels on SM107
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/19025
+- 状态/时间: merged / 2026-09-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `cpp/tests/unit_tests/kernels/fmhaDsv4EpilogueFusionTest.cpp`；关联提交 `3b4faa281a8c`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+385/-0，可读 patch 393 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `cpp/tests/unit_tests/kernels/fmhaDsv4EpilogueFusionTest.cpp` added +384/-0 (384 lines); hunks: -0,0 +1,384; symbols: FmhaDsv4EpilogueFusionTest，涉及 `FmhaDsv4EpilogueFusionTest`。
+- 代码 diff 细节:
+  - `cpp/tests/unit_tests/kernels/fmhaDsv4EpilogueFusionTest.cpp` added +384/-0 (384 lines); hunks: -0,0 +1,384; symbols: FmhaDsv4EpilogueFusionTest
+- 关键代码摘录:
+
+```diff
+diff -- cpp/tests/unit_tests/kernels/fmhaDsv4EpilogueFusionTest.cpp
+@@ -0,0 +1,384 @@
++/*
++ * SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++ * SPDX-License-Identifier: Apache-2.0
++ *
++ * Licensed under the Apache License, Version 2.0 (the "License");
++ * you may not use this file except in compliance with the License.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `cpp/tests/unit_tests/kernels/fmhaDsv4EpilogueFusionTest.cpp` added +384/-0
+- 验证与风险: 选中的变更文件包含测试 `cpp/tests/unit_tests/kernels/fmhaDsv4EpilogueFusionTest.cpp`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
 ### PR #19184 - [None][feat] Rubin kernels & attention: DSV4/DSA, CuteDSL GEMM
 
 - 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/19184
@@ -1240,29 +1362,6 @@ diff -- tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_o_pr
   - tests: `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_o_proj.py` modified +31/-18; `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py` modified +3/-0
 - 验证与风险: diff 自带测试面 `cpp/tests/unit_tests/common/attentionWorkspaceTest.cpp`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_o_proj.py`, `tests/unittest/_torch/attention/sparse/dsa/test_indexer_gvr_prior.py`, `tests/unittest/_torch/attention/sparse/dsa/test_metadata_topk_init.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
-### PR #19424 - [None][test] Disable ctx overlap scheduler for deepseek-v4-pro con8 disagg config
-
-- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/19424
-- 状态/时间: merged / 2026-09-22
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con8_ctx1_dep4_gen4_tep8_eplb0_mtp3_ccb-NIXL.yaml`；关联提交 `83624baf69fa`
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+1/-1，可读 patch 7 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con8_ctx1_dep4_gen4_tep8_eplb0_mtp3_ccb-NIXL.yaml` modified +1/-1 (2 lines); hunks: -103,5 +103,5 @@ worker_config:。
-- 代码 diff 细节:
-  - `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con8_ctx1_dep4_gen4_tep8_eplb0_mtp3_ccb-NIXL.yaml` modified +1/-1 (2 lines); hunks: -103,5 +103,5 @@ worker_config:
-- 关键代码摘录:
-
-```diff
-diff -- tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con8_ctx1_dep4_gen4_tep8_eplb0_mtp3_ccb-NIXL.yaml
-@@ -103,5 +103,5 @@ worker_config:
--    disable_overlap_scheduler: false
-+    disable_overlap_scheduler: true
-```
-
-- 提取文件（未人工审阅）:
-  - tests: `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con8_ctx1_dep4_gen4_tep8_eplb0_mtp3_ccb-NIXL.yaml` modified +1/-1
-- 验证与风险: diff 自带测试面 `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con8_ctx1_dep4_gen4_tep8_eplb0_mtp3_ccb-NIXL.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
-
 ### PR #19305 - [None][feat] NVFP4 MLA residual switch for DeepSeek-V4
 
 - 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/19305
@@ -1301,6 +1400,29 @@ diff -- tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/backend.py
 - 提取文件（未人工审阅）:
   - runtime: `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py` modified +27/-15; `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/compressor.py` modified +12/-1; `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/backend.py` modified +5/-5
 - 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/backend.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/compressor.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #19424 - [None][test] Disable ctx overlap scheduler for deepseek-v4-pro con8 disagg config
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/19424
+- 状态/时间: merged / 2026-09-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con8_ctx1_dep4_gen4_tep8_eplb0_mtp3_ccb-NIXL.yaml`；关联提交 `83624baf69fa`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+1/-1，可读 patch 7 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con8_ctx1_dep4_gen4_tep8_eplb0_mtp3_ccb-NIXL.yaml` modified +1/-1 (2 lines); hunks: -103,5 +103,5 @@ worker_config:。
+- 代码 diff 细节:
+  - `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con8_ctx1_dep4_gen4_tep8_eplb0_mtp3_ccb-NIXL.yaml` modified +1/-1 (2 lines); hunks: -103,5 +103,5 @@ worker_config:
+- 关键代码摘录:
+
+```diff
+diff -- tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con8_ctx1_dep4_gen4_tep8_eplb0_mtp3_ccb-NIXL.yaml
+@@ -103,5 +103,5 @@ worker_config:
+-    disable_overlap_scheduler: false
++    disable_overlap_scheduler: true
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con8_ctx1_dep4_gen4_tep8_eplb0_mtp3_ccb-NIXL.yaml` modified +1/-1
+- 验证与风险: diff 自带测试面 `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v4-pro-fp4_8k1k_con8_ctx1_dep4_gen4_tep8_eplb0_mtp3_ccb-NIXL.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #19502 - [TRTLLM-16283][feat] Prepare DeepSeek V4 attention for sparse KV offload
 
@@ -1343,6 +1465,1329 @@ diff -- tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/kernels.py
   - tests: `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_offload.py` added +936/-0; `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_kernels.py` added +484/-0; `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py` modified +378/-1
   - runtime: `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/kernels.py` modified +467/-2; `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py` modified +357/-16; `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/metadata.py` modified +124/-0; `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/offload.py` added +88/-0; `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/backend.py` modified +25/-0
 - 验证与风险: diff 自带测试面 `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_kernels.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_offload.py`, `tests/unittest/llmapi/test_llm_args.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #19213 - [None][fix] Scope KVCM warmup capacity constraints to DeepSeek V4
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/19213
+- 状态/时间: merged / 2026-10-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py`；关联提交 `af645b780699`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 11 个文件，+188/-67，可读 patch 424 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py` modified +80/-6 (86 lines); hunks: -370,7 +370,13 @@ def test_sparse_offload_cache_roles(; -452,6 +458,70 @@ def test_typical_seq_len_preserves_deepseek_v4_fallback(; symbols: test_sparse_offload_cache_roles, test_typical_seq_len_preserves_deepseek_v4_fallback, test_build_cache_config_long_decode_constraint, test_cache_size_estimation_uses_model_attention_layer_count，涉及 `test_sparse_offload_cache_roles, test_typical_seq_len_preserves_deepseek_v4_fallback, test_build_cache_config_long_decode_constraint`；`tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py` modified +31/-1 (32 lines); hunks: -47,10 +47,12; -1062,7 +1064,7 @@ def _get_max_tokens_from_quota(self, quota: int) -> float:; symbols: _get_max_tokens_from_quota, _build_cache_config, _add_layer, _init_indexer_dtype，涉及 `_get_max_tokens_from_quota, _build_cache_config, _add_layer`。
+- 代码 diff 细节:
+  - `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py` modified +80/-6 (86 lines); hunks: -370,7 +370,13 @@ def test_sparse_offload_cache_roles(; -452,6 +458,70 @@ def test_typical_seq_len_preserves_deepseek_v4_fallback(; symbols: test_sparse_offload_cache_roles, test_typical_seq_len_preserves_deepseek_v4_fallback, test_build_cache_config_long_decode_constraint, test_cache_size_estimation_uses_model_attention_layer_count
+  - `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py` modified +31/-1 (32 lines); hunks: -47,10 +47,12; -1062,7 +1064,7 @@ def _get_max_tokens_from_quota(self, quota: int) -> float:; symbols: _get_max_tokens_from_quota, _build_cache_config, _add_layer, _init_indexer_dtype
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py
+@@ -370,7 +370,13 @@ def test_sparse_offload_cache_roles(
+-    manager._max_draft_len = 0
++    manager.max_seq_len = 1024
++    manager.max_batch_size = 2
++    manager.is_estimating_kv_cache = False
++    manager.max_cuda_graph_batch_size = None
++    manager.max_attention_window_vec = [None] * len(pp_layers)
+diff -- tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py
+@@ -47,10 +47,12 @@
++    BatchDesc,
++    KVCacheDesc,
+@@ -1062,7 +1064,7 @@ def _get_max_tokens_from_quota(self, quota: int) -> float:
+-        Add DeepSeek-V4 layers to the cache config.
++        Add DeepSeek-V4 layers and warmup constraints to the cache config.
+@@ -1213,9 +1215,37 @@ def _add_layer(
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py` modified +80/-6
+  - runtime: `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py` modified +31/-1
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #19727 - [TRTLLM-16621][feat] Support DeepSeek-V4.1-Flash
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/19727
+- 状态/时间: merged / 2026-10-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `cpp/tensorrt_llm/kernels/deepseekV4QNormKernel.cu`, `cpp/tensorrt_llm/kernels/deepseekV4QNormKernel.h`, `cpp/tensorrt_llm/thop/deepseekV4QNormOp.cpp`, `tensorrt_llm/_torch/configs/deepseek_v41.py`, `tensorrt_llm/_torch/models/deepseek_v41_processor.py` 等 34 个文件；关联提交 `16df7eaf251a`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 262 个文件，+54974/-1547，可读 patch 43948 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` added +2568/-0 (2568 lines)；`tensorrt_llm/_torch/configs/deepseek_v41.py` added +1314/-0 (1314 lines); hunks: -0,0 +1,1314; symbols: DeepseekV41LayerDescriptor, to_dump_dict, build_layer_descriptors, DeepseekV41QuantRole，涉及 `DeepseekV41LayerDescriptor, to_dump_dict, build_layer_descriptors`；`tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py` added +638/-0 (638 lines); hunks: -0,0 +1,638; symbols: _to_json, _reject_image_content, _message_content_to_text, _split_tool_name，涉及 `_to_json, _reject_image_content, _message_content_to_text`；`tests/unittest/llmapi/test_deepseek_v41_tokenizer.py` added +576/-0 (576 lines); hunks: -0,0 +1,576; symbols: _DummyTokenizer, encode, test_thinking_mode_emits_the_numeric_reasoning_effort_preamble_by_default, test_chat_mode_emits_no_reasoning_effort_preamble，涉及 `_DummyTokenizer, encode, test_thinking_mode_emits_the_numeric_reasoning_effort_preamble_by_default`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` added +2568/-0 (2568 lines)
+  - `tensorrt_llm/_torch/configs/deepseek_v41.py` added +1314/-0 (1314 lines); hunks: -0,0 +1,1314; symbols: DeepseekV41LayerDescriptor, to_dump_dict, build_layer_descriptors, DeepseekV41QuantRole
+  - `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py` added +638/-0 (638 lines); hunks: -0,0 +1,638; symbols: _to_json, _reject_image_content, _message_content_to_text, _split_tool_name
+  - `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py` added +576/-0 (576 lines); hunks: -0,0 +1,576; symbols: _DummyTokenizer, encode, test_thinking_mode_emits_the_numeric_reasoning_effort_preamble_by_default, test_chat_mode_emits_no_reasoning_effort_preamble
+  - `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +473/-63 (536 lines); hunks: -31,9 +31,10; -149,12 +150,44 @@ def weight_dequant(x: torch.Tensor, s: torch.Tensor, block...; symbols: weight_dequant, _deepseek_v4_layer_compress_ratio, _deepseek_v4_pos_embd_params, _rename_deepseek_v4_ffn_subkey
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/configs/deepseek_v41.py
+@@ -0,0 +1,1314 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""In-tree config for DeepSeek-V4.1 ("deepseek_v41") checkpoints.
++DeepSeek-V4.1 is **not** a config-compatible variant of DeepSeek-V4. Reusing
++:class:`~tensorrt_llm._torch.configs.deepseekv4.DeepseekV4Config` for it builds a
++silently wrong network, so this module ships a separate config family:
+diff -- tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py
+@@ -0,0 +1,638 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+diff -- tests/unittest/llmapi/test_deepseek_v41_tokenizer.py
+@@ -0,0 +1,576 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` added +2568/-0; `tensorrt_llm/_torch/configs/deepseek_v41.py` added +1314/-0; `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py` added +638/-0; `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +473/-63; `tensorrt_llm/_torch/models/deepseek_v41_processor.py` added +387/-0
+  - tests: `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py` added +576/-0; `tests/unittest/_torch/modeling/test_deepseek_v41_multimodal.py` added +302/-0; `tests/unittest/_torch/modeling/test_deepseek_v41_multimodal_backbone.py` added +282/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py`, `tests/unittest/_torch/modeling/test_deepseek_v41_multimodal.py`, `tests/unittest/_torch/modeling/test_deepseek_v41_multimodal_backbone.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #20054 - [None][chore] Update trtllm-gen FMHA artifacts
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/20054
+- 状态/时间: merged / 2026-10-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `cpp/tests/unit_tests/kernels/fmhaDsv4EpilogueFusionTest.cpp`；关联提交 `8fb3037883f6`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3000 个文件，+6074/-5612，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `cpp/tensorrt_llm/kernels/fmhaDispatcher.cpp` modified +40/-9 (49 lines)；`cpp/tensorrt_llm/common/attentionOp.cpp` modified +3/-4 (7 lines)；`cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCausalP32VarSeqQ256Kv128PersistentContext.cubin.tar.zst` modified +2/-2 (4 lines)；`cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCausalP32VarSeqQ256Kv128StaticContext.cubin.tar.zst` modified +2/-2 (4 lines)。
+- 代码 diff 细节:
+  - `cpp/tensorrt_llm/kernels/fmhaDispatcher.cpp` modified +40/-9 (49 lines)
+  - `cpp/tensorrt_llm/common/attentionOp.cpp` modified +3/-4 (7 lines)
+  - `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCausalP32VarSeqQ256Kv128PersistentContext.cubin.tar.zst` modified +2/-2 (4 lines)
+  - `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCausalP32VarSeqQ256Kv128StaticContext.cubin.tar.zst` modified +2/-2 (4 lines)
+  - `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ16Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2 (4 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `cpp/tensorrt_llm/kernels/fmhaDispatcher.cpp` modified +40/-9; `cpp/tensorrt_llm/common/attentionOp.cpp` modified +3/-4; `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCausalP32VarSeqQ256Kv128PersistentContext.cubin.tar.zst` modified +2/-2; `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCausalP32VarSeqQ256Kv128StaticContext.cubin.tar.zst` modified +2/-2; `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ16Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2; `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCustomP32MultiCtasKvCgaVarSeqQ32Kv128StaticSwapsAbForGen.cubin.tar.zst` modified +2/-2
+- 验证与风险: runtime 路径改动集中在 `cpp/tensorrt_llm/kernels/fmhaDispatcher.cpp`, `cpp/tensorrt_llm/common/attentionOp.cpp`, `cpp/tensorrt_llm/kernels/trtllmGenKernels/fmha/cubin/FmhaSm100aKernel_QE4m3KvE2m1OBfloat16H128PagedKvCausalP32VarSeqQ256Kv128PersistentContext.cubin.tar.zst`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #20191 - [TRTLLM-16460][fix] deepseek_v4 tokenizer: do not deep-copy the OpenAI server's pending media loads
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/20191
+- 状态/时间: merged / 2026-10-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py`, `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py`；关联提交 `4290a08bd444`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+40/-1，可读 patch 52 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py` modified +37/-0 (37 lines); hunks: -447,3 +447,40 @@ def test_deepseek_v4_server_chat_template_path_forwards_too...; symbols: test_deepseek_v4_server_chat_template_path_forwards_tools, test_deepseek_v4_server_chat_template_path_leaves_pending_media_alone, pending_image_load，涉及 `test_deepseek_v4_server_chat_template_path_forwards_tools, test_deepseek_v4_server_chat_template_path_leaves_pending_media_alone, pending_image_load`；`tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py` modified +3/-1 (4 lines); hunks: -159,7 +159,9 @@ def _find_last_user_index(messages: list[dict[str, Any]]) ->...; symbols: _find_last_user_index, _merge_tool_messages，涉及 `_find_last_user_index, _merge_tool_messages`。
+- 代码 diff 细节:
+  - `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py` modified +37/-0 (37 lines); hunks: -447,3 +447,40 @@ def test_deepseek_v4_server_chat_template_path_forwards_too...; symbols: test_deepseek_v4_server_chat_template_path_forwards_tools, test_deepseek_v4_server_chat_template_path_leaves_pending_media_alone, pending_image_load
+  - `tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py` modified +3/-1 (4 lines); hunks: -159,7 +159,9 @@ def _find_last_user_index(messages: list[dict[str, Any]]) ->...; symbols: _find_last_user_index, _merge_tool_messages
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/llmapi/test_deepseek_v4_tokenizer.py
+@@ -447,3 +447,40 @@ def test_deepseek_v4_server_chat_template_path_forwards_tools():
++def test_deepseek_v4_server_chat_template_path_leaves_pending_media_alone():
++    """An image chat request reaches the renderer as the OpenAI server parsed it.
++    That is the text (with the model's image placeholder already inserted) plus a "media" list
++    of pending loads, which are coroutines and cannot be deep-copied. The renderer must neither
++    copy nor consume them; the server awaits them after rendering.
++    """
+diff -- tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py
+@@ -159,7 +159,9 @@ def _find_last_user_index(messages: list[dict[str, Any]]) -> int:
+-        message = copy.deepcopy(message)
++        # A message parsed by the OpenAI server carries its pending media loads (coroutines,
++        # which cannot be deep-copied) under "media"; the renderer never reads them.
++        message = copy.deepcopy({key: value for key, value in message.items() if key != "media"})
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py` modified +37/-0
+  - runtime: `tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py` modified +3/-1
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #20233 - [https://nvbugs/6919428][fix] Keep DeepSeek-V4 TP decode all-reduces off NCCL
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/20233
+- 状态/时间: merged / 2026-10-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py`；关联提交 `bf0e298f11ec`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+261/-6，可读 patch 310 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +10/-5 (15 lines); hunks: -1714,8 +1714,12 @@ def __init__(; -1962,8 +1966,6 @@ def __init__(; symbols: __init__，涉及 `__init__`；`tests/unittest/_torch/modeling/test_modeling_deepseekv4.py` modified +251/-1 (252 lines); hunks: -39,6 +39,7; -57,7 +58,7; symbols: fake_decoder_layer_init, _RecordingAllReduce, __init__, __call__，涉及 `fake_decoder_layer_init, _RecordingAllReduce, __init__`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +10/-5 (15 lines); hunks: -1714,8 +1714,12 @@ def __init__(; -1962,8 +1966,6 @@ def __init__(; symbols: __init__
+  - `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py` modified +251/-1 (252 lines); hunks: -39,6 +39,7; -57,7 +58,7; symbols: fake_decoder_layer_init, _RecordingAllReduce, __init__, __call__
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv4.py
+@@ -1714,8 +1714,12 @@ def __init__(
++            # The dtype lets AUTO route a multi-node TP group to MNNVL AllReduce;
++            # without it the reduction always takes the NCCL path.
+-                mapping=model_config.mapping, strategy=model_config.allreduce_strategy
++                mapping=model_config.mapping,
++                strategy=model_config.allreduce_strategy,
++                dtype=config.torch_dtype,
+diff -- tests/unittest/_torch/modeling/test_modeling_deepseekv4.py
+@@ -39,6 +39,7 @@
++from tensorrt_llm._torch.distributed import AllReduceParams
+@@ -57,7 +58,7 @@
+-from tensorrt_llm.functional import PositionEmbeddingType, RotaryScalingType
++from tensorrt_llm.functional import AllReduceStrategy, PositionEmbeddingType, RotaryScalingType
+@@ -777,6 +778,255 @@ def fake_decoder_layer_init(self, model_config, *_args, **_kwargs):
++class _RecordingAllReduce:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +10/-5
+  - tests: `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py` modified +251/-1
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #19275 - [TRTLLM-14558][chore] Split cute_dsl_kernels/ into the domain kernel trees and consolidate the thop unit tests
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/19275
+- 状态/时间: merged / 2026-10-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/attention/kernels/rubin/dsv4_qb_fusion/__init__.py`, `tensorrt_llm/_torch/attention/kernels/rubin/dsv4_qb_fusion/clc_tile_scheduler.py`, `tensorrt_llm/_torch/attention/kernels/rubin/dsv4_qb_fusion/kernel.py`；关联提交 `c14609482b20`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 299 个文件，+1076/-645，可读 patch 3139 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/kernels/__init__.py` renamed +7/-17 (24 lines); hunks: -12,22 +12,12；`tensorrt_llm/_torch/moe/kernels/__init__.py` added +23/-0 (23 lines); hunks: -0,0 +1,23；`tensorrt_llm/_torch/visual_gen/kernels/__init__.py` added +23/-0 (23 lines); hunks: -0,0 +1,23；`tensorrt_llm/_torch/attention/kernels/blackwell/dspark/__init__.py` added +19/-0 (19 lines); hunks: -0,0 +1,19。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/kernels/__init__.py` renamed +7/-17 (24 lines); hunks: -12,22 +12,12
+  - `tensorrt_llm/_torch/moe/kernels/__init__.py` added +23/-0 (23 lines); hunks: -0,0 +1,23
+  - `tensorrt_llm/_torch/visual_gen/kernels/__init__.py` added +23/-0 (23 lines); hunks: -0,0 +1,23
+  - `tensorrt_llm/_torch/attention/kernels/blackwell/dspark/__init__.py` added +19/-0 (19 lines); hunks: -0,0 +1,19
+  - `tensorrt_llm/_torch/attention/kernels/rubin/__init__.py` added +19/-0 (19 lines); hunks: -0,0 +1,19
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/kernels/__init__.py
+@@ -12,22 +12,12 @@
++"""Architecture-neutral home for kernels with no single owning module layer.
+-from ..cuda_tile_utils import IS_CUDA_TILE_AVAILABLE
++Kernels whose consumers span more than one module layer, or which have no
++module layer at all, live here; anything owned by exactly one layer lives
++beside that layer instead (attention/kernels, moe/kernels, ...).
+-if IS_CUDA_TILE_AVAILABLE:
+diff -- tensorrt_llm/_torch/moe/kernels/__init__.py
+@@ -0,0 +1,23 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+diff -- tensorrt_llm/_torch/visual_gen/kernels/__init__.py
+@@ -0,0 +1,23 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/kernels/__init__.py` renamed +7/-17; `tensorrt_llm/_torch/moe/kernels/__init__.py` added +23/-0; `tensorrt_llm/_torch/visual_gen/kernels/__init__.py` added +23/-0; `tensorrt_llm/_torch/attention/kernels/blackwell/dspark/__init__.py` added +19/-0; `tensorrt_llm/_torch/attention/kernels/rubin/__init__.py` added +19/-0; `tensorrt_llm/_torch/kernels/blackwell/__init__.py` added +19/-0
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/kernels/__init__.py`, `tensorrt_llm/_torch/moe/kernels/__init__.py`, `tensorrt_llm/_torch/visual_gen/kernels/__init__.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #20680 - [None][test] Add Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash and GLM-5.3-Flash perf-sanity cases; reset perf-sanity timeouts
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/20680
+- 状态/时间: merged / 2026-10-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/scripts/perf-sanity/aggregated/gb300_deepseek_v41_flash_nvfp4_grace_blackwell.yaml`, `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con1579_ctx2_dep2_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml`；关联提交 `e9d64fd54d5b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 33 个文件，+514/-85，可读 patch 822 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con1579_ctx2_dep2_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml` added +154/-0 (154 lines); hunks: -0,0 +1,154；`tests/scripts/perf-sanity/aggregated/gb300_deepseek_v41_flash_nvfp4_grace_blackwell.yaml` added +102/-0 (102 lines); hunks: -0,0 +1,102。
+- 代码 diff 细节:
+  - `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con1579_ctx2_dep2_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml` added +154/-0 (154 lines); hunks: -0,0 +1,154
+  - `tests/scripts/perf-sanity/aggregated/gb300_deepseek_v41_flash_nvfp4_grace_blackwell.yaml` added +102/-0 (102 lines); hunks: -0,0 +1,102
+- 关键代码摘录:
+
+```diff
+diff -- tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con1579_ctx2_dep2_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml
+@@ -0,0 +1,154 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# DeepSeek-V4.1-Flash NVFP4, AgentX agentic trace replay, disaggregated (GB300).
++# The "middle" point of the AgentX Pareto (published row r28-mid):
++#   2 x DEP2 ctx + 1 x DEP16 gen (batch 16, DSpark k=5, MegaMoE CuTe DSL),
+diff -- tests/scripts/perf-sanity/aggregated/gb300_deepseek_v41_flash_nvfp4_grace_blackwell.yaml
+@@ -0,0 +1,102 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++# DeepSeek-V4.1-Flash NVFP4 on one 4xGB300 tray, 8k/1k, embedded DSpark k=5.
++# Two shapes, the same ones the CI accuracy gate
++# TestDeepSeekV41::test_gsm8k_dspark[nvfp4-tp4 / nvfp4-dp4] runs: TEP4
++# (attention TP) at low concurrency and DEP4 (attention DP) at high
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con1579_ctx2_dep2_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml` added +154/-0; `tests/scripts/perf-sanity/aggregated/gb300_deepseek_v41_flash_nvfp4_grace_blackwell.yaml` added +102/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con1579_ctx2_dep2_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml`, `tests/scripts/perf-sanity/aggregated/gb300_deepseek_v41_flash_nvfp4_grace_blackwell.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #20119 - [https://nvbugs/6796296][fix] Pad DSv4 NVFP4 compressed FP8 scratch by one FMHA KV tile
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/20119
+- 状态/时间: merged / 2026-10-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/backend.py`；关联提交 `36d8aef55e4f`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+32/-11，可读 patch 83 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/backend.py` modified +32/-10 (42 lines); hunks: -43,6 +43,31; -399,16 +424,15 @@ def sparse_attn_predict(; symbols: _alloc_nvfp4_compress_fp8_scratch, DeepseekV4TrtllmAttention, sparse_attn_predict，涉及 `_alloc_nvfp4_compress_fp8_scratch, DeepseekV4TrtllmAttention, sparse_attn_predict`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/backend.py` modified +32/-10 (42 lines); hunks: -43,6 +43,31; -399,16 +424,15 @@ def sparse_attn_predict(; symbols: _alloc_nvfp4_compress_fp8_scratch, DeepseekV4TrtllmAttention, sparse_attn_predict
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/backend.py
+@@ -43,6 +43,31 @@
++# The trtllm-gen DSv4 dynamic sparse MLA FMHA can read its aux KV pool up to one KV tile
++# (tileSizeKv, 128 rows) past the rows named in the sparse indices. With FP8 KV the aux pool
++# is the whole compressed KV pool, so those reads stay inside it; with NVFP4 KV it is the
++# per-call FP8 scratch below, which is sized to the batch.
++_SPARSE_MLA_FMHA_KV_TILE_SIZE = 128
++def _alloc_nvfp4_compress_fp8_scratch(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/backend.py` modified +32/-10
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/backend.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #19961 - [None][feat] DeepSeek V4 / DSpark optimizations on Rubin
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/19961
+- 状态/时间: merged / 2026-10-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py`, `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_q_b_fusion.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py`；关联提交 `d7e0ecac925d`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 22 个文件，+1799/-194，可读 patch 2571 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +4/-1 (5 lines); hunks: -2921,7 +2921,10 @@ def get_model_defaults(cls, llm_args: "TorchLlmArgs") ->...; symbols: get_model_defaults, get_preferred_kv_cache_manager_version，涉及 `get_model_defaults, get_preferred_kv_cache_manager_version`；`tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py` modified +339/-53 (392 lines); hunks: -11,6 +11,7; -99,6 +100,9 @@ def initialize_sparse_attn(self) -> None:; symbols: initialize_sparse_attn, _create_dsv4_epilogue_buffers, _uses_rubin_dsv4_o_b_proj_out, _rubin_dsv4_o_b_proj_out，涉及 `initialize_sparse_attn, _create_dsv4_epilogue_buffers, _uses_rubin_dsv4_o_b_proj_out`；`tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_q_b_fusion.py` added +51/-0 (51 lines); hunks: -0,0 +1,51; symbols: test_q_b_gemm_cu_seqlens_per_phase, test_q_b_gemm_cu_seqlens_absent_without_dsa_metadata，涉及 `test_q_b_gemm_cu_seqlens_per_phase, test_q_b_gemm_cu_seqlens_absent_without_dsa_metadata`；`tests/unittest/_torch/modeling/test_modeling_deepseekv4.py` modified +16/-3 (19 lines); hunks: -168,7 +168,8 @@ def test_deepseek_v4_kv_cache_defaults_and_v2_preference(mon...; -183,10 +184,21 @@ def test_deepseek_v4_hopper_uses_fp8_ds_mla_defaults(monke...; symbols: test_deepseek_v4_kv_cache_defaults_and_v2_preference, test_deepseek_v4_hopper_uses_fp8_ds_mla_defaults, test_deepseek_v4_sm107_enables_cute_dsl_blockscaling_mm, test_deepseek_v4_fp8_ds_mla_uses_256_token_blocks，涉及 `test_deepseek_v4_kv_cache_defaults_and_v2_preference, test_deepseek_v4_hopper_uses_fp8_ds_mla_defaults, test_deepseek_v4_sm107_enables_cute_dsl_blockscaling_mm`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +4/-1 (5 lines); hunks: -2921,7 +2921,10 @@ def get_model_defaults(cls, llm_args: "TorchLlmArgs") ->...; symbols: get_model_defaults, get_preferred_kv_cache_manager_version
+  - `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py` modified +339/-53 (392 lines); hunks: -11,6 +11,7; -99,6 +100,9 @@ def initialize_sparse_attn(self) -> None:; symbols: initialize_sparse_attn, _create_dsv4_epilogue_buffers, _uses_rubin_dsv4_o_b_proj_out, _rubin_dsv4_o_b_proj_out
+  - `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_q_b_fusion.py` added +51/-0 (51 lines); hunks: -0,0 +1,51; symbols: test_q_b_gemm_cu_seqlens_per_phase, test_q_b_gemm_cu_seqlens_absent_without_dsa_metadata
+  - `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py` modified +16/-3 (19 lines); hunks: -168,7 +168,8 @@ def test_deepseek_v4_kv_cache_defaults_and_v2_preference(mon...; -183,10 +184,21 @@ def test_deepseek_v4_hopper_uses_fp8_ds_mla_defaults(monke...; symbols: test_deepseek_v4_kv_cache_defaults_and_v2_preference, test_deepseek_v4_hopper_uses_fp8_ds_mla_defaults, test_deepseek_v4_sm107_enables_cute_dsl_blockscaling_mm, test_deepseek_v4_fp8_ds_mla_uses_256_token_blocks
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv4.py
+@@ -2921,7 +2921,10 @@ def get_model_defaults(cls, llm_args: "TorchLlmArgs") -> dict:
+-        return {"kv_cache_config": kv_cache_defaults}
++        return {
++            "kv_cache_config": kv_cache_defaults,
++            "use_cute_dsl_blockscaling_mm": get_sm_version() == 107,
++        }
+diff -- tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py
+@@ -11,6 +11,7 @@
++from tensorrt_llm._torch.attention.backends.trtllm import TrtllmAttention
+@@ -99,6 +100,9 @@ def initialize_sparse_attn(self) -> None:
++    # Unit FP8 Q scale for the fused Q paths. Allocated here, not on first use, so
++    # a first forward under CUDA graph capture never issues an H2D copy.
++    self.register_buffer("_quant_scale_qkv", torch.ones(1, dtype=torch.float32), persistent=False)
+@@ -232,14 +236,131 @@ def _create_dsv4_epilogue_buffers(
+diff -- tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_q_b_fusion.py
+@@ -0,0 +1,51 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +4/-1; `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py` modified +339/-53
+  - tests: `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_q_b_fusion.py` added +51/-0; `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py` modified +16/-3
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_q_b_fusion.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #20209 - [None][feat] Add the PrimTS native sparse MLA FMHA for DeepSeek-V4 generation and enable it by default on SM100
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/20209
+- 状态/时间: merged / 2026-10-26
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/metadata.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_sparse_mla.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_prims_ts_sparse_mla_fmha.py`；关联提交 `178ac92fed31`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 64 个文件，+11539/-1224，可读 patch 17286 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/_torch/attention/sparse/deepseek_v4/test_prims_ts_sparse_mla_fmha.py` added +1477/-0 (1477 lines); hunks: -0,0 +1,1477; symbols: _strict_precompile_workers, _skip_unless_toolchain, test_registry_entry_is_default_before_fallback, test_sm103_stays_on_the_fallback_until_qualified，涉及 `_strict_precompile_workers, _skip_unless_toolchain, test_registry_entry_is_default_before_fallback`；`tensorrt_llm/_torch/attention/backends/prims_ts/q_token_kv_block_sparse_metadata.py` modified +161/-118 (279 lines); hunks: -25,11 +25,12; -189,6 +190,7 @@ class _PrimsTSQTokenKvBlockSparseWorkspaceLayout:; symbols: _PrimsTSQTokenKvBlockSparseWorkspaceLayout, _PrimsTSQTokenKvBlockSparseMetadataPlan, run，涉及 `_PrimsTSQTokenKvBlockSparseWorkspaceLayout, _PrimsTSQTokenKvBlockSparseMetadataPlan, run`；`tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/metadata.py` modified +43/-2 (45 lines); hunks: -241,6 +241,18 @@ def __post_init__(self):; -309,6 +321,28 @@ def __post_init__(self):; symbols: __post_init__, prepare_for_deepseek_v4_indices, _prepare_deepseek_v4_indices_compiled，涉及 `__post_init__, prepare_for_deepseek_v4_indices, _prepare_deepseek_v4_indices_compiled`；`tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_sparse_mla.py` modified +6/-0 (6 lines); hunks: -48,6 +48,12; symbols: _strict_precompile_workers, Scenario，涉及 `_strict_precompile_workers, Scenario`。
+- 代码 diff 细节:
+  - `tests/unittest/_torch/attention/sparse/deepseek_v4/test_prims_ts_sparse_mla_fmha.py` added +1477/-0 (1477 lines); hunks: -0,0 +1,1477; symbols: _strict_precompile_workers, _skip_unless_toolchain, test_registry_entry_is_default_before_fallback, test_sm103_stays_on_the_fallback_until_qualified
+  - `tensorrt_llm/_torch/attention/backends/prims_ts/q_token_kv_block_sparse_metadata.py` modified +161/-118 (279 lines); hunks: -25,11 +25,12; -189,6 +190,7 @@ class _PrimsTSQTokenKvBlockSparseWorkspaceLayout:; symbols: _PrimsTSQTokenKvBlockSparseWorkspaceLayout, _PrimsTSQTokenKvBlockSparseMetadataPlan, run
+  - `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/metadata.py` modified +43/-2 (45 lines); hunks: -241,6 +241,18 @@ def __post_init__(self):; -309,6 +321,28 @@ def __post_init__(self):; symbols: __post_init__, prepare_for_deepseek_v4_indices, _prepare_deepseek_v4_indices_compiled
+  - `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_sparse_mla.py` modified +6/-0 (6 lines); hunks: -48,6 +48,12; symbols: _strict_precompile_workers, Scenario
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/_torch/attention/sparse/deepseek_v4/test_prims_ts_sparse_mla_fmha.py
+@@ -0,0 +1,1477 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""Tests for the PrimTS native sparse MLA FMHA library (DeepSeek-V4, SM100)."""
++import gc
++import math
++from types import SimpleNamespace
+diff -- tensorrt_llm/_torch/attention/backends/prims_ts/q_token_kv_block_sparse_metadata.py
+@@ -25,11 +25,12 @@
+-directly. Q2--Q8 radix-sort at most ``G * (topk + 1)`` selected/tail IDs,
+-segmented-OR equal-key memberships, and emit only unique pages; work and
+-temporary storage are independent of the model context length. On SM90 and
+-newer, the metadata grid releases the prepared attention grid through
+-programmatic dependent launch (PDL).
++directly. Q2--Q8 union at most ``G * (topk + 1)`` selected/tail IDs using a
+diff -- tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/metadata.py
+@@ -241,6 +241,18 @@ def __post_init__(self):
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/_torch/attention/sparse/deepseek_v4/test_prims_ts_sparse_mla_fmha.py` added +1477/-0; `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_sparse_mla.py` modified +6/-0
+  - runtime: `tensorrt_llm/_torch/attention/backends/prims_ts/q_token_kv_block_sparse_metadata.py` modified +161/-118; `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/metadata.py` modified +43/-2
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/attention/sparse/deepseek_v4/test_prims_ts_sparse_mla_fmha.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_sparse_mla.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #21051 - [None][fix] DeepSeek renderers: tools join the leading system message; V4.1 renders developer as system
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/21051
+- 状态/时间: merged / 2026-10-27
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py`, `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py`, `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py`, `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py`；关联提交 `32d8adad8625`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 7 个文件，+165/-6，可读 patch 226 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/llmapi/test_deepseek_v32_tokenizer.py` added +62/-0 (62 lines); hunks: -0,0 +1,62; symbols: _DummyTokenizer, test_tools_argument_joins_the_leading_system_message, test_tools_argument_follows_the_system_prompt, test_tools_argument_without_a_system_message_gets_one，涉及 `_DummyTokenizer, test_tools_argument_joins_the_leading_system_message, test_tools_argument_follows_the_system_prompt`；`tests/unittest/llmapi/test_deepseek_v41_tokenizer.py` modified +49/-0 (49 lines); hunks: -335,6 +335,35 @@ def test_tools_argument_is_folded_into_a_leading_system_mes...; -464,6 +493,26 @@ def _load_vendor_encoding():; symbols: test_tools_argument_is_folded_into_a_leading_system_message, test_tools_argument_joins_the_leading_system_message, test_developer_message_renders_as_a_system_message, render，涉及 `test_tools_argument_is_folded_into_a_leading_system_message, test_tools_argument_joins_the_leading_system_message, test_developer_message_renders_as_a_system_message`；`tests/unittest/llmapi/test_deepseek_v4_tokenizer.py` modified +24/-0 (24 lines); hunks: -484,3 +484,27 @@ async def pending_image_load():; symbols: pending_image_load, test_deepseek_v4_tools_argument_joins_the_leading_system_message，涉及 `pending_image_load, test_deepseek_v4_tools_argument_joins_the_leading_system_message`；`tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py` modified +14/-3 (17 lines); hunks: -43,7 +43,8; -616,9 +617,19 @@ def apply_chat_template(self, messages, tools=None, **kwargs):; symbols: apply_chat_template，涉及 `apply_chat_template`。
+- 代码 diff 细节:
+  - `tests/unittest/llmapi/test_deepseek_v32_tokenizer.py` added +62/-0 (62 lines); hunks: -0,0 +1,62; symbols: _DummyTokenizer, test_tools_argument_joins_the_leading_system_message, test_tools_argument_follows_the_system_prompt, test_tools_argument_without_a_system_message_gets_one
+  - `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py` modified +49/-0 (49 lines); hunks: -335,6 +335,35 @@ def test_tools_argument_is_folded_into_a_leading_system_mes...; -464,6 +493,26 @@ def _load_vendor_encoding():; symbols: test_tools_argument_is_folded_into_a_leading_system_message, test_tools_argument_joins_the_leading_system_message, test_developer_message_renders_as_a_system_message, render
+  - `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py` modified +24/-0 (24 lines); hunks: -484,3 +484,27 @@ async def pending_image_load():; symbols: pending_image_load, test_deepseek_v4_tools_argument_joins_the_leading_system_message
+  - `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py` modified +14/-3 (17 lines); hunks: -43,7 +43,8; -616,9 +617,19 @@ def apply_chat_template(self, messages, tools=None, **kwargs):; symbols: apply_chat_template
+  - `tensorrt_llm/tokenizer/deepseek_v32/tokenizer.py` modified +7/-2 (9 lines); hunks: -53,8 +53,13 @@ def apply_chat_template(self, messages, tools=None, **kwargs):; symbols: apply_chat_template
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/llmapi/test_deepseek_v32_tokenizer.py
+@@ -0,0 +1,62 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+diff -- tests/unittest/llmapi/test_deepseek_v41_tokenizer.py
+@@ -335,6 +335,35 @@ def test_tools_argument_is_folded_into_a_leading_system_message():
++def test_tools_argument_joins_the_leading_system_message():
++    """Tools render after the leading system message's content, in one system block."""
++    tokenizer = DeepseekV41Tokenizer(_DummyTokenizer())
++    conversation = [
++        {"role": "system", "content": "You are terse."},
++        {"role": "user", "content": "weather?"},
+diff -- tests/unittest/llmapi/test_deepseek_v4_tokenizer.py
+@@ -484,3 +484,27 @@ async def pending_image_load():
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/llmapi/test_deepseek_v32_tokenizer.py` added +62/-0; `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py` modified +49/-0; `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py` modified +24/-0
+  - runtime: `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py` modified +14/-3; `tensorrt_llm/tokenizer/deepseek_v32/tokenizer.py` modified +7/-2; `tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py` modified +7/-1
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/llmapi/test_deepseek_v32_tokenizer.py`, `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py`, `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #21080 - [None][test] Add DeepSeek-V4.1-Flash, GLM-5.3-Flash, Qwen3.8-Flash-Next, Kimi-K3 and MiniMax-M3 perf-sanity cases
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/21080
+- 状态/时间: merged / 2026-10-28
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/scripts/perf-sanity/aggregated/deepseek_v41_flash_grace_blackwell.yaml`；关联提交 `1c661a0927b1`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 17 个文件，+1315/-15，可读 patch 1477 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/scripts/perf-sanity/aggregated/deepseek_v41_flash_grace_blackwell.yaml` modified +6/-1 (7 lines); hunks: -10,7 +10,9; -49,6 +51,7 @@ server_configs:。
+- 代码 diff 细节:
+  - `tests/scripts/perf-sanity/aggregated/deepseek_v41_flash_grace_blackwell.yaml` modified +6/-1 (7 lines); hunks: -10,7 +10,9; -49,6 +51,7 @@ server_configs:
+- 关键代码摘录:
+
+```diff
+diff -- tests/scripts/perf-sanity/aggregated/deepseek_v41_flash_grace_blackwell.yaml
+@@ -10,7 +10,9 @@
+-#                             anything but auto/bfloat16.
++#                             anything but auto/bfloat16. Written out as `auto`
++#                             (the default) only because the perf harness
++#                             records a missing dtype as fp8.
+@@ -49,6 +51,7 @@ server_configs:
++      dtype: auto
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/scripts/perf-sanity/aggregated/deepseek_v41_flash_grace_blackwell.yaml` modified +6/-1
+- 验证与风险: 选中的变更文件包含测试 `tests/scripts/perf-sanity/aggregated/deepseek_v41_flash_grace_blackwell.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #21053 - [None][fix] Responses: a reasoning object turns thinking on; DeepSeek-V4.1 takes OpenAI effort levels
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/21053
+- 状态/时间: merged / 2026-10-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py`, `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py`；关联提交 `0c259e600387`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+77/-4，可读 patch 119 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py` modified +14/-1 (15 lines); hunks: -89,6 +89,16; -612,8 +622,11 @@ def apply_chat_template(self, messages, tools=None, **kwargs):; symbols: apply_chat_template，涉及 `apply_chat_template`；`tests/unittest/llmapi/test_deepseek_v41_tokenizer.py` modified +15/-0 (15 lines); hunks: -311,6 +311,21 @@ def test_apply_chat_template_passes_through_reasoning_effor...; symbols: test_apply_chat_template_passes_through_reasoning_effort, test_apply_chat_template_places_openai_effort_levels_on_the_budget, test_apply_chat_template_tokenizes_the_rendered_prompt，涉及 `test_apply_chat_template_passes_through_reasoning_effort, test_apply_chat_template_places_openai_effort_levels_on_the_budget, test_apply_chat_template_tokenizes_the_rendered_prompt`。
+- 代码 diff 细节:
+  - `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py` modified +14/-1 (15 lines); hunks: -89,6 +89,16; -612,8 +622,11 @@ def apply_chat_template(self, messages, tools=None, **kwargs):; symbols: apply_chat_template
+  - `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py` modified +15/-0 (15 lines); hunks: -311,6 +311,21 @@ def test_apply_chat_template_passes_through_reasoning_effor...; symbols: test_apply_chat_template_passes_through_reasoning_effort, test_apply_chat_template_places_openai_effort_levels_on_the_budget, test_apply_chat_template_tokenizes_the_rendered_prompt
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py
+@@ -89,6 +89,16 @@
++# OpenAI's reasoning levels, placed on the same budget: the levels the checkpoint
++# names keep their budgets, and the others fall between them in order.
++OPENAI_REASONING_EFFORTS = {
++    "minimal": 25,
++    "low": 50,
++    "medium": 62,
+diff -- tests/unittest/llmapi/test_deepseek_v41_tokenizer.py
+@@ -311,6 +311,21 @@ def test_apply_chat_template_passes_through_reasoning_effort(effort, budget):
++@pytest.mark.parametrize(
++    "effort, budget",
++    [("minimal", 25), ("low", 50), ("medium", 62), ("high", 75), ("xhigh", 87), ("max", 100)],
++)
++def test_apply_chat_template_places_openai_effort_levels_on_the_budget(effort, budget):
++    """OpenAI's level names reach the renderer as budgets; the renderer itself stays strict."""
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py` modified +14/-1
+  - tests: `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py` modified +15/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #21104 - [None][fix] DeepSeek-V4.1: namespaced Responses tools and calls in the checkpoint's form
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/21104
+- 状态/时间: merged / 2026-10-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/serve/extensions/deepseek_v41.py`, `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py`, `tests/unittest/llmapi/apps/test_responses_deepseek_v41_namespaces.py`, `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py`；关联提交 `a8ec29c58e19`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 10 个文件，+745/-28，可读 patch 900 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py` modified +119/-0 (119 lines); hunks: -226,6 +226,104 @@ def test_tool_names_are_namespace_qualified():; -426,6 +524,21 @@ def _load_vendor_encoding():; symbols: test_tool_names_are_namespace_qualified, _assistant_call, test_tool_call_names_are_namespace_qualified, test_a_call_name_the_encoder_rejects_is_rendered_as_written，涉及 `test_tool_names_are_namespace_qualified, _assistant_call, test_tool_call_names_are_namespace_qualified`；`tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py` modified +87/-8 (95 lines); hunks: -40,8 +40,9; -207,12 +208,89 @@ def _tools_from_openai_format(tools: list[dict[str, Any]])...; symbols: _tools_from_openai_format, _tool_calls_from_openai_format, _tool_call_name_for_encoding, _qualified_names_by_dotted_spelling，涉及 `_tools_from_openai_format, _tool_calls_from_openai_format, _tool_call_name_for_encoding`；`tests/unittest/llmapi/apps/test_responses_deepseek_v41_namespaces.py` added +323/-0 (323 lines); hunks: -0,0 +1,323; symbols: _object, _responses_tools, _checkpoint_tools, _request，涉及 `_object, _responses_tools, _checkpoint_tools`；`tensorrt_llm/serve/extensions/deepseek_v41.py` added +57/-0 (57 lines); hunks: -0,0 +1,57; symbols: DeepseekV41ServingExtension, serialize_tool，涉及 `DeepseekV41ServingExtension, serialize_tool`。
+- 代码 diff 细节:
+  - `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py` modified +119/-0 (119 lines); hunks: -226,6 +226,104 @@ def test_tool_names_are_namespace_qualified():; -426,6 +524,21 @@ def _load_vendor_encoding():; symbols: test_tool_names_are_namespace_qualified, _assistant_call, test_tool_call_names_are_namespace_qualified, test_a_call_name_the_encoder_rejects_is_rendered_as_written
+  - `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py` modified +87/-8 (95 lines); hunks: -40,8 +40,9; -207,12 +208,89 @@ def _tools_from_openai_format(tools: list[dict[str, Any]])...; symbols: _tools_from_openai_format, _tool_calls_from_openai_format, _tool_call_name_for_encoding, _qualified_names_by_dotted_spelling
+  - `tests/unittest/llmapi/apps/test_responses_deepseek_v41_namespaces.py` added +323/-0 (323 lines); hunks: -0,0 +1,323; symbols: _object, _responses_tools, _checkpoint_tools, _request
+  - `tensorrt_llm/serve/extensions/deepseek_v41.py` added +57/-0 (57 lines); hunks: -0,0 +1,57; symbols: DeepseekV41ServingExtension, serialize_tool
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/llmapi/test_deepseek_v41_tokenizer.py
+@@ -226,6 +226,104 @@ def test_tool_names_are_namespace_qualified():
++def _assistant_call(name, **namespace_fields):
++    """An assistant turn with one call; ``namespace_fields`` go on the call."""
++    call = {"id": "c1", "type": "function", "function": {"name": name, "arguments": "{}"}}
++    for location, namespace in namespace_fields.items():
++        target = call if location == "call" else call["function"]
++        target["namespace"] = namespace
+diff -- tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py
+@@ -40,8 +40,9 @@
+-5. **Tool names are namespace-qualified** (``namespace::name``), and a namespace
+-   description is prepended to the tool description.
++5. **Tool names are namespace-qualified** (``namespace::name``), in the tool
++   schemas and in the tool calls, and a namespace description is prepended to
++   the tool description.
+@@ -207,12 +208,89 @@ def _tools_from_openai_format(tools: list[dict[str, Any]]) -> list[dict[str, Any
+diff -- tests/unittest/llmapi/apps/test_responses_deepseek_v41_namespaces.py
+@@ -0,0 +1,323 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py` modified +119/-0; `tests/unittest/llmapi/apps/test_responses_deepseek_v41_namespaces.py` added +323/-0
+  - runtime: `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py` modified +87/-8; `tensorrt_llm/serve/extensions/deepseek_v41.py` added +57/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py`, `tests/unittest/llmapi/apps/test_responses_deepseek_v41_namespaces.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #20769 - [None][fix] Run DeepSeek-V4.1-Flash on SM120
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/20769
+- 状态/时间: merged / 2026-10-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py`；关联提交 `c94fc1c5ada2`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 11 个文件，+140/-31，可读 patch 411 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py` modified +2/-0 (2 lines); hunks: -2317,6 +2317,8 @@ def test_empty_decoder_layer_participates_only_in_required...; symbols: test_empty_decoder_layer_participates_only_in_required_collectives, test_empty_decoder_moe_runs_expert_communication_without_local_gemms，涉及 `test_empty_decoder_layer_participates_only_in_required_collectives, test_empty_decoder_moe_runs_expert_communication_without_local_gemms`；`tensorrt_llm/_torch/modules/linear.py` modified +35/-7 (42 lines); hunks: -3462,15 +3462,42 @@ def apply(self, module: Linear, input: torch.Tensor,; -3532,8 +3559,9 @@ class MXFP8LinearMethod(LinearMethodBase):; symbols: apply, _mxfp8_cutlass_op_available, _mxfp8_flashinfer_only, mxfp8_gemm_backend_override，涉及 `apply, _mxfp8_cutlass_op_available, _mxfp8_flashinfer_only`；`tensorrt_llm/_torch/attention/backends/sparse/csa2/module.py` modified +19/-5 (24 lines); hunks: -13,7 +13,11; -108,15 +112,21 @@ def __init__(; symbols: __init__, _project_output, forward，涉及 `__init__, _project_output, forward`；`tensorrt_llm/_torch/attention/backends/sparse/csa2/weights.py` modified +17/-0 (17 lines); hunks: -5,6 +5,9; -188,5 +191,19 @@ def load_attention_weights(; symbols: load_attention_weights，涉及 `load_attention_weights`。
+- 代码 diff 细节:
+  - `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py` modified +2/-0 (2 lines); hunks: -2317,6 +2317,8 @@ def test_empty_decoder_layer_participates_only_in_required...; symbols: test_empty_decoder_layer_participates_only_in_required_collectives, test_empty_decoder_moe_runs_expert_communication_without_local_gemms
+  - `tensorrt_llm/_torch/modules/linear.py` modified +35/-7 (42 lines); hunks: -3462,15 +3462,42 @@ def apply(self, module: Linear, input: torch.Tensor,; -3532,8 +3559,9 @@ class MXFP8LinearMethod(LinearMethodBase):; symbols: apply, _mxfp8_cutlass_op_available, _mxfp8_flashinfer_only, mxfp8_gemm_backend_override
+  - `tensorrt_llm/_torch/attention/backends/sparse/csa2/module.py` modified +19/-5 (24 lines); hunks: -13,7 +13,11; -108,15 +112,21 @@ def __init__(; symbols: __init__, _project_output, forward
+  - `tensorrt_llm/_torch/attention/backends/sparse/csa2/weights.py` modified +17/-0 (17 lines); hunks: -5,6 +5,9; -188,5 +191,19 @@ def load_attention_weights(; symbols: load_attention_weights
+  - `tensorrt_llm/_torch/pyexecutor/engine/runners/decoder/warmup.py` modified +7/-3 (10 lines); hunks: -961,7 +961,11 @@ def _run_autotuner_warmup(; -985,15 +989,15 @@ def _run_autotuner_warmup(; symbols: _run_autotuner_warmup
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_modeling_deepseekv41.py
+@@ -2317,6 +2317,8 @@ def test_empty_decoder_layer_participates_only_in_required_collectives(
++# SM120 pads attention-DP inputs to the largest rank; this checks the unpadded path.
++@skip_blackwell_geforce
+diff -- tensorrt_llm/_torch/modules/linear.py
+@@ -3462,15 +3462,42 @@ def apply(self, module: Linear, input: torch.Tensor,
+-    """Cached check for whether the CUTLASS MXFP8xMXFP8 GEMM op is compiled in.
++    """Check whether the CUTLASS MXFP8xMXFP8 GEMM op is compiled in and runs on this GPU.
+-    return hasattr(torch.ops.trtllm,
+-                   "mxfp8_mxfp8_gemm") and torch.cuda.is_available(
+-                   ) and torch.cuda.get_device_capability()[0] >= 10
++    return hasattr(
+diff -- tensorrt_llm/_torch/attention/backends/sparse/csa2/module.py
+@@ -13,7 +13,11 @@
+-from tensorrt_llm._torch.modules.linear import Linear, TensorParallelMode
++from tensorrt_llm._torch.modules.linear import (
++    Linear,
++    TensorParallelMode,
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py` modified +2/-0
+  - runtime: `tensorrt_llm/_torch/modules/linear.py` modified +35/-7; `tensorrt_llm/_torch/attention/backends/sparse/csa2/module.py` modified +19/-5; `tensorrt_llm/_torch/attention/backends/sparse/csa2/weights.py` modified +17/-0; `tensorrt_llm/_torch/pyexecutor/engine/runners/decoder/warmup.py` modified +7/-3; `cpp/tensorrt_llm/kernels/cutlass_kernels/fp8_blockscale_gemm/sm120_blockwise_gemm/sm120_fp8_gemm_1d1d.cuh` modified +7/-1; `tensorrt_llm/_torch/attention/backends/sparse/csa2/backend.py` modified +4/-4
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #21063 - [None][test] Add coverage for DeepseekV41ForConditionalGeneration
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/21063
+- 状态/时间: merged / 2026-11-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/_torch/modeling/test_modeling_deepseekv41_multimodal.py`；关联提交 `19c1f46acc73`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+168/-0，可读 patch 176 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/_torch/modeling/test_modeling_deepseekv41_multimodal.py` added +167/-0 (167 lines); hunks: -0,0 +1,167; symbols: test_conditional_generation_image_forward，涉及 `test_conditional_generation_image_forward`。
+- 代码 diff 细节:
+  - `tests/unittest/_torch/modeling/test_modeling_deepseekv41_multimodal.py` added +167/-0 (167 lines); hunks: -0,0 +1,167; symbols: test_conditional_generation_image_forward
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_modeling_deepseekv41_multimodal.py
+@@ -0,0 +1,167 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/_torch/modeling/test_modeling_deepseekv41_multimodal.py` added +167/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling/test_modeling_deepseekv41_multimodal.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #21319 - [https://nvbugs/6993575][fix] Remove the DeepSeek-V4 metadata recompile and nondeterministic mHC split-K
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/21319
+- 状态/时间: merged / 2026-11-05
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/metadata.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_compressor_module.py`；关联提交 `3dbc06fbc978`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 12 个文件，+1149/-247，可读 patch 2039 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/_torch/attention/sparse/deepseek_v4/test_compressor_module.py` modified +109/-0 (109 lines); hunks: -394,6 +394,7 @@ def _active_compressed_position_ids(; -514,6 +515,114 @@ def run(new_comp_by_ratio):; symbols: _active_compressed_position_ids, run, _reference_gen_position_ids, test_gen_compressed_position_ids_static_shapes_no_recompile，涉及 `_active_compressed_position_ids, run, _reference_gen_position_ids`；`tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/metadata.py` modified +59/-37 (96 lines); hunks: -203,6 +203,16 @@ def __post_init__(self):; -954,22 +964,16 @@ def prepare_compressed_kv_metadata(; symbols: __post_init__, prepare_compressed_kv_metadata, on_update_kv_lens, _compute_token_positions，涉及 `__post_init__, prepare_compressed_kv_metadata, on_update_kv_lens`；`tensorrt_llm/_torch/pyexecutor/engine/runners/decoder/metadata.py` modified +25/-21 (46 lines); hunks: -165,20 +165,21 @@ def _ragged_verification_enabled(self) -> bool:; -192,6 +193,7 @@ def _warmup_dspark_ragged_compressor_metadata(self) -> None:; symbols: _ragged_verification_enabled, _warmup_dspark_ragged_compressor_metadata，涉及 `_ragged_verification_enabled, _warmup_dspark_ragged_compressor_metadata`。
+- 代码 diff 细节:
+  - `tests/unittest/_torch/attention/sparse/deepseek_v4/test_compressor_module.py` modified +109/-0 (109 lines); hunks: -394,6 +394,7 @@ def _active_compressed_position_ids(; -514,6 +515,114 @@ def run(new_comp_by_ratio):; symbols: _active_compressed_position_ids, run, _reference_gen_position_ids, test_gen_compressed_position_ids_static_shapes_no_recompile
+  - `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/metadata.py` modified +59/-37 (96 lines); hunks: -203,6 +203,16 @@ def __post_init__(self):; -954,22 +964,16 @@ def prepare_compressed_kv_metadata(; symbols: __post_init__, prepare_compressed_kv_metadata, on_update_kv_lens, _compute_token_positions
+  - `tensorrt_llm/_torch/pyexecutor/engine/runners/decoder/metadata.py` modified +25/-21 (46 lines); hunks: -165,20 +165,21 @@ def _ragged_verification_enabled(self) -> bool:; -192,6 +193,7 @@ def _warmup_dspark_ragged_compressor_metadata(self) -> None:; symbols: _ragged_verification_enabled, _warmup_dspark_ragged_compressor_metadata
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/_torch/attention/sparse/deepseek_v4/test_compressor_module.py
+@@ -394,6 +394,7 @@ def _active_compressed_position_ids(
++    metadata.gen_position_params_cuda = torch.empty(3, dtype=torch.int32, device=DEVICE)
+@@ -514,6 +515,114 @@ def run(new_comp_by_ratio):
++def _reference_gen_position_ids(
++    cu: list[int],
++    past: list[int],
++    num_contexts: int,
+diff -- tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/metadata.py
+@@ -203,6 +203,16 @@ def __post_init__(self):
++        # Device scalars (num_contexts, num_generations, num_gen_tokens_per_seq)
++        # for the shape-static generation position-id graph.
++        self.gen_position_params_cuda = self.get_empty(
++            self.cuda_graph_buffers,
++            (3,),
++            dtype=torch.int,
+diff -- tensorrt_llm/_torch/pyexecutor/engine/runners/decoder/metadata.py
+@@ -165,20 +165,21 @@ def _ragged_verification_enabled(self) -> bool:
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/_torch/attention/sparse/deepseek_v4/test_compressor_module.py` modified +109/-0
+  - runtime: `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/metadata.py` modified +59/-37; `tensorrt_llm/_torch/pyexecutor/engine/runners/decoder/metadata.py` modified +25/-21
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/attention/sparse/deepseek_v4/test_compressor_module.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #21350 - [TRTLLM-16288][feat] Integrate sparse KV offload for DeepSeek-V4 Flash and GLM5.2 on KVCM2
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/21350
+- 状态/时间: merged / 2026-11-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/backend.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/compressor.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/kernels.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/metadata.py` 等 14 个文件；关联提交 `15e973a7cffa`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 107 个文件，+13135/-3622，可读 patch 21095 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py` modified +1674/-141 (1815 lines); hunks: -21,6 +21,7; -30,6 +31,7; symbols: _SparseRuntime, __init__, sparse_index_table_specs, configure_buffers，涉及 `_SparseRuntime, __init__, sparse_index_table_specs`；`tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_offload.py` modified +585/-699 (1284 lines); hunks: -13,48 +13,42; -124,124 +118,218 @@ def test_sparse_offload_stage_without_local_csa_allocate...; symbols: _metadata, test_sparse_offload_stage_without_local_csa_allocates_nothing, test_sparse_metadata_uses_native_capacity_and_configured_width, test_nvfp4_scratch_keeps_a_zeroed_tail_past_its_rows，涉及 `_metadata, test_sparse_offload_stage_without_local_csa_allocates_nothing, test_sparse_metadata_uses_native_capacity_and_configured_width`；`tests/unittest/_torch/attention/sparse/dsa/test_dsa_offload_cache_manager.py` added +1083/-0 (1083 lines); hunks: -0,0 +1,1083; symbols: _pretrained_config, _pretrained_config_all_full, _manager, _request，涉及 `_pretrained_config, _pretrained_config_all_full, _manager`；`tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py` modified +325/-395 (720 lines); hunks: -15,22 +15,23; -44,30 +45,24; symbols: _estimate_non_sliding_attn_size_per_token, _estimate_swa_cache_size, _get_attn_bytes_per_token，涉及 `_estimate_non_sliding_attn_size_per_token, _estimate_swa_cache_size, _get_attn_bytes_per_token`。
+- 代码 diff 细节:
+  - `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py` modified +1674/-141 (1815 lines); hunks: -21,6 +21,7; -30,6 +31,7; symbols: _SparseRuntime, __init__, sparse_index_table_specs, configure_buffers
+  - `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_offload.py` modified +585/-699 (1284 lines); hunks: -13,48 +13,42; -124,124 +118,218 @@ def test_sparse_offload_stage_without_local_csa_allocate...; symbols: _metadata, test_sparse_offload_stage_without_local_csa_allocates_nothing, test_sparse_metadata_uses_native_capacity_and_configured_width, test_nvfp4_scratch_keeps_a_zeroed_tail_past_its_rows
+  - `tests/unittest/_torch/attention/sparse/dsa/test_dsa_offload_cache_manager.py` added +1083/-0 (1083 lines); hunks: -0,0 +1,1083; symbols: _pretrained_config, _pretrained_config_all_full, _manager, _request
+  - `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py` modified +325/-395 (720 lines); hunks: -15,22 +15,23; -44,30 +45,24; symbols: _estimate_non_sliding_attn_size_per_token, _estimate_swa_cache_size, _get_attn_bytes_per_token
+  - `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/kernels.py` modified +175/-466 (641 lines); hunks: -9,12 +9,19; -58,6 +65,23 @@ def _deepseek_v4_local_to_global_kernel(; symbols: _deepseek_v4_local_to_global_kernel, deepseek_v4_local_to_global_indices
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py
+@@ -21,6 +21,7 @@
++from tensorrt_llm._torch.attention.backends.sparse import offload as sparse_offload
+@@ -30,6 +31,7 @@
++from tensorrt_llm._torch.attention.backends.sparse.offload import SparseOffloadPaddingRegion
+@@ -41,10 +43,17 @@
++from tensorrt_llm._torch.pyexecutor.kv_cache import kv_cache_manager_v2 as kv_cache_v2_module
++    CUDA_GRAPH_DUMMY_REQUEST_ID,
+diff -- tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_offload.py
+@@ -13,48 +13,42 @@
+-"""Sparse offload metadata, attention integration, and CUDA graph replay tests."""
++"""Native Batch fetch adaptation and persistent DeepSeek-V4 offload metadata."""
+-import math
+-from dataclasses import replace
+-import triton
+-import triton.language as tl
+diff -- tests/unittest/_torch/attention/sparse/dsa/test_dsa_offload_cache_manager.py
+@@ -0,0 +1,1083 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py` modified +1674/-141; `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_offload.py` modified +585/-699; `tests/unittest/_torch/attention/sparse/dsa/test_dsa_offload_cache_manager.py` added +1083/-0; `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_kernels.py` modified +260/-315
+  - runtime: `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/cache_manager.py` modified +325/-395; `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/kernels.py` modified +175/-466; `tensorrt_llm/_torch/attention/backends/sparse/offload_kernels.py` added +454/-0; `tensorrt_llm/_torch/attention/backends/sparse/dsa/cache_manager.py` modified +347/-38
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_offload.py`, `tests/unittest/_torch/attention/sparse/dsa/test_dsa_offload_cache_manager.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_kernels.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #21892 - [None][feat] Fused DSA prefill indexer + exact top-k (throwaway top-k) on SM100/SM103
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/21892
+- 状态/时间: merged / 2026-11-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/attention/kernels/blackwell/throwaway_topk/prefill/policy_dsv4.py`；关联提交 `5626ccfa7d7e`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 82 个文件，+41992/-2，可读 patch 42157 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/attention/kernels/blackwell/throwaway_topk/prefill/policy_dsv4.py` added +71/-0 (71 lines); hunks: -0,0 +1,71; symbols: runtime_samples, block_samples, individual_sample_key, model_proposal_rank，涉及 `runtime_samples, block_samples, individual_sample_key`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/attention/kernels/blackwell/throwaway_topk/prefill/policy_dsv4.py` added +71/-0 (71 lines); hunks: -0,0 +1,71; symbols: runtime_samples, block_samples, individual_sample_key, model_proposal_rank
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/attention/kernels/blackwell/throwaway_topk/prefill/policy_dsv4.py
+@@ -0,0 +1,71 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/attention/kernels/blackwell/throwaway_topk/prefill/policy_dsv4.py` added +71/-0
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/attention/kernels/blackwell/throwaway_topk/prefill/policy_dsv4.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #21438 - [TRTLLM-16622][feat] DeepSeek-V4.1: Perf optimizations for DS-V4.1-Flash-NVFP4
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/21438
+- 状态/时间: merged / 2026-11-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `cpp/tensorrt_llm/kernels/deepseekV4BlockTable.cu`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py`, `tensorrt_llm/_torch/configs/deepseek_v41.py`, `tensorrt_llm/_torch/models/deepseek_v41_processor.py`, `tensorrt_llm/_torch/models/deepseekv41_decoder_graph.py` 等 24 个文件；关联提交 `bb8356191651`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 419 个文件，+61116/-5851，可读 patch 73313 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +1298/-106 (1404 lines); hunks: -15,14 +15,18; -44,20 +48,37; symbols: __init__, forward, attend_live_rows, _forward_live_rows，涉及 `__init__, forward, attend_live_rows`；`tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +559/-50 (609 lines); hunks: -31,7 +31,8; -49,13 +50,17; symbols: forward, DeepseekV4Linear, fetch_e_score_correction_bias，涉及 `forward, DeepseekV4Linear, fetch_e_score_correction_bias`；`tensorrt_llm/_torch/models/deepseekv41_decoder_graph.py` added +427/-0 (427 lines); hunks: -0,0 +1,427; symbols: PassRows, clear, live_counts, decoder_pass_buckets，涉及 `PassRows, clear, live_counts`；`tensorrt_llm/_torch/models/deepseek_v41_processor.py` modified +121/-2 (123 lines); hunks: -14,8 +14,10; -29,15 +31,101; symbols: _TurnPrefixTokenCache, __init__, supports, encode，涉及 `_TurnPrefixTokenCache, __init__, supports`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +1298/-106 (1404 lines); hunks: -15,14 +15,18; -44,20 +48,37; symbols: __init__, forward, attend_live_rows, _forward_live_rows
+  - `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +559/-50 (609 lines); hunks: -31,7 +31,8; -49,13 +50,17; symbols: forward, DeepseekV4Linear, fetch_e_score_correction_bias
+  - `tensorrt_llm/_torch/models/deepseekv41_decoder_graph.py` added +427/-0 (427 lines); hunks: -0,0 +1,427; symbols: PassRows, clear, live_counts, decoder_pass_buckets
+  - `tensorrt_llm/_torch/models/deepseek_v41_processor.py` modified +121/-2 (123 lines); hunks: -14,8 +14,10; -29,15 +31,101; symbols: _TurnPrefixTokenCache, __init__, supports, encode
+  - `tests/unittest/_torch/modeling/test_deepseek_v41_multimodal.py` modified +107/-0 (107 lines); hunks: -2,6 +2,8; -25,6 +27,7; symbols: test_wrapper_request_lifecycle_preserves_image_history, _shared_cache_frontend, test_prompt_token_cache_shared_by_processes
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -15,14 +15,18 @@
++import json
++from collections.abc import Callable
++from pathlib import Path
++from tensorrt_llm._utils import mpi_disabled
+@@ -44,20 +48,37 @@
++    bounded_replay_tokens,
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv4.py
+@@ -31,7 +31,8 @@
+-from typing import TYPE_CHECKING, Any, Dict, List, Literal, Optional
++from collections.abc import Callable
++from typing import TYPE_CHECKING, Any, Dict, List, Literal, Optional, Union
+@@ -49,13 +50,17 @@
++from tensorrt_llm.logger import logger
++from ..custom_ops import router_logit_partials as router_partials
+diff -- tensorrt_llm/_torch/models/deepseekv41_decoder_graph.py
+@@ -0,0 +1,427 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +1298/-106; `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +559/-50; `tensorrt_llm/_torch/models/deepseekv41_decoder_graph.py` added +427/-0; `tensorrt_llm/_torch/models/deepseek_v41_processor.py` modified +121/-2; `tensorrt_llm/_torch/configs/deepseek_v41.py` modified +54/-10; `tensorrt_llm/_torch/models/modeling_deepseekv41_multimodal.py` modified +4/-0
+  - tests: `tests/unittest/_torch/modeling/test_deepseek_v41_multimodal.py` modified +107/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling/test_deepseek_v41_multimodal.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22414 - [TRTLLM-16622][feat] DeepSeek-V4.1: MXFP4 Engram tables
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22414
+- 状态/时间: merged / 2026-11-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/configs/deepseek_v41.py`, `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py`；关联提交 `befcc89dcf1f`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 11 个文件，+296/-78，可读 patch 866 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/configs/deepseek_v41.py` modified +43/-0 (43 lines); hunks: -63,6 +63,7; -374,6 +375,17 @@ def logical_shape(self, stored_shape: Sequence[int]) -> Tup...; symbols: logical_shape, parse_quantization_layout, engram_table_is_mxfp4，涉及 `logical_shape, parse_quantization_layout, engram_table_is_mxfp4`；`tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +18/-7 (25 lines); hunks: -52,6 +52,7; -434,7 +435,8 @@ def _engram_table_share_key(checkpoint_dir: Optional[str], l...; symbols: _engram_table_share_key, DeepseekV41Engram, __init__, _load_from_state_dict，涉及 `_engram_table_share_key, DeepseekV41Engram, __init__`；`tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py` modified +56/-26 (82 lines); hunks: -52,17 +52,35 @@ def _buckets(num_heads: int) -> list[int]:; -100,7 +118,7 @@ def _hash_provider(num_heads: int) -> EngramHashProvider:; symbols: _buckets, _checkpoint, _table_values, _config，涉及 `_buckets, _checkpoint, _table_values`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/configs/deepseek_v41.py` modified +43/-0 (43 lines); hunks: -63,6 +63,7; -374,6 +375,17 @@ def logical_shape(self, stored_shape: Sequence[int]) -> Tup...; symbols: logical_shape, parse_quantization_layout, engram_table_is_mxfp4
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +18/-7 (25 lines); hunks: -52,6 +52,7; -434,7 +435,8 @@ def _engram_table_share_key(checkpoint_dir: Optional[str], l...; symbols: _engram_table_share_key, DeepseekV41Engram, __init__, _load_from_state_dict
+  - `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py` modified +56/-26 (82 lines); hunks: -52,17 +52,35 @@ def _buckets(num_heads: int) -> list[int]:; -100,7 +118,7 @@ def _hash_provider(num_heads: int) -> EngramHashProvider:; symbols: _buckets, _checkpoint, _table_values, _config
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/configs/deepseek_v41.py
+@@ -63,6 +63,7 @@
++    "engram_table_is_mxfp4",
+@@ -374,6 +375,17 @@ def logical_shape(self, stored_shape: Sequence[int]) -> Tuple[int, ...]:
++# Engram tables of a checkpoint with ``quantization_config.engram_embed_quant == "mxfp4"``: e2m1
++# pairs in uint8, element ``2k`` in byte ``k``'s low nibble, one e8m0 scale per 32 columns.
++_ENGRAM_EMBED_MXFP4 = DeepseekV41QuantLayout(
++    weight_dtype="mxfp4_e2m1",
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -52,6 +52,7 @@
++    engram_table_is_mxfp4,
+@@ -434,7 +435,8 @@ def _engram_table_share_key(checkpoint_dir: Optional[str], layer_id: int) -> Opt
+-    """Pinned-CPU FP8 lookup, keys-first WKV and FP32 gating, without convolution.
++    """Pinned-CPU FP8 or MXFP4 (``table_mxfp4``) lookup, keys-first WKV and FP32 gating, without
++    convolution.
+@@ -452,6 +454,7 @@ def __init__(
+diff -- tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py
+@@ -52,17 +52,35 @@ def _buckets(num_heads: int) -> list[int]:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/configs/deepseek_v41.py` modified +43/-0; `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +18/-7
+  - tests: `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py` modified +56/-26
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22360 - [TRTLLM-16622][perf] DeepSeek-V4.1: mHC split boundaries and coefficient kernels for decode batches
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22360
+- 状态/时间: merged / 2026-11-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_deepseekv41.py`；关联提交 `079a3fb6bc3c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 9 个文件，+3167/-107，可读 patch 3729 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +63/-21 (84 lines); hunks: -60,9 +60,12; -1010,17 +1013,38 @@ def apply(states: torch.Tensor) -> None:; symbols: apply, _mhc_split, _mhc_fused_allreduce, forward，涉及 `apply, _mhc_split, _mhc_fused_allreduce`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +63/-21 (84 lines); hunks: -60,9 +60,12; -1010,17 +1013,38 @@ def apply(states: torch.Tensor) -> None:; symbols: apply, _mhc_split, _mhc_fused_allreduce, forward
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -60,9 +60,12 @@
++    LOWM_MAX_TOKENS,
++    MMA_SYNC_MAX_TOKENS,
++    mhc_post_collapse_norm,
+@@ -1010,17 +1013,38 @@ def apply(states: torch.Tensor) -> None:
+-    def _mhc_split(self, num_tokens: int) -> bool:
+-        """Split this layer's boundaries: decode-sized rows under CUDA-graph multi-stream.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +63/-21
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_deepseekv41.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #22359 - [TRTLLM-16622][perf] DeepSeek-V4.1: small-M FP8/MXFP8 GEMM with BF16 weight conversion, swapped operands, packed index queries and SwiGLU output
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22359
+- 状态/时间: merged / 2026-11-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_deepseekv4.py`；关联提交 `f95465183795`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+842/-85，可读 patch 1190 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +10/-2 (12 lines); hunks: -48,7 +48,7; -1708,10 +1708,18 @@ def full_tp_shared_expert_forward(; symbols: full_tp_shared_expert_forward，涉及 `full_tp_shared_expert_forward`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +10/-2 (12 lines); hunks: -48,7 +48,7; -1708,10 +1708,18 @@ def full_tp_shared_expert_forward(; symbols: full_tp_shared_expert_forward
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv4.py
+@@ -48,7 +48,7 @@
+-from tensorrt_llm._utils import get_sm_version, is_sm_100f, is_sm_120f
++from tensorrt_llm._utils import get_sm_version, is_blackwell_datacenter, is_sm_100f, is_sm_120f
+@@ -1708,10 +1708,18 @@ def full_tp_shared_expert_forward(
+-    from ..modules.low_m_gemm import mxfp8_lowm_linear
++    from ..modules.low_m_gemm import mxfp8_lowm_linear, swiglu_out_supported
++    if is_blackwell_datacenter() and swiglu_out_supported(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +10/-2
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_deepseekv4.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #22364 - [TRTLLM-16622][perf] DeepSeek-V4.1: Engram decode hashes and history scatter in one launch, pair gathers and a prologue fork
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22364
+- 状态/时间: merged / 2026-11-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py`；关联提交 `6e0b82f87d69`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 14 个文件，+861/-110，可读 patch 1478 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +244/-29 (273 lines); hunks: -26,7 +26,7; -70,7 +70,7; symbols: __init__, _EngramKvPair, launch_on, take，涉及 `__init__, _EngramKvPair, launch_on`；`tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +20/-9 (29 lines); hunks: -3155,8 +3155,12 @@ def forward(; -3229,6 +3233,9 @@ def launch_engram_precomputes(start_layer: int) -> None:; symbols: forward, launch_engram_precomputes，涉及 `forward, launch_engram_precomputes`；`tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py` modified +4/-0 (4 lines); hunks: -87,11 +87,15 @@ def _hash_provider(num_heads: int) -> EngramHashProvider:; symbols: _hash_provider，涉及 `_hash_provider`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +244/-29 (273 lines); hunks: -26,7 +26,7; -70,7 +70,7; symbols: __init__, _EngramKvPair, launch_on, take
+  - `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +20/-9 (29 lines); hunks: -3155,8 +3155,12 @@ def forward(; -3229,6 +3233,9 @@ def launch_engram_precomputes(start_layer: int) -> None:; symbols: forward, launch_engram_precomputes
+  - `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py` modified +4/-0 (4 lines); hunks: -87,11 +87,15 @@ def _hash_provider(num_heads: int) -> EngramHashProvider:; symbols: _hash_provider
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -26,7 +26,7 @@
+-from tensorrt_llm._utils import mpi_disabled
++from tensorrt_llm._utils import is_blackwell_datacenter, mpi_disabled
+@@ -70,7 +70,7 @@
+-from ..utils import AuxStreamType, MxFp8QuantizedTensor
++from ..utils import AuxStreamType, MxFp8QuantizedTensor, decode_stream_priority
+@@ -94,6 +94,7 @@
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv4.py
+@@ -3155,8 +3155,12 @@ def forward(
++        prologue = None
+-            inputs_embeds = self.embed_tokens(input_ids)
++            prologue = self._fork_prologue(input_ids)
++            inputs_embeds = (
++                prologue.inputs_embeds if prologue is not None else self.embed_tokens(input_ids)
++            )
+diff -- tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py
+@@ -87,11 +87,15 @@ def _hash_provider(num_heads: int) -> EngramHashProvider:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +244/-29; `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +20/-9
+  - tests: `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py` modified +4/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22358 - [TRTLLM-16622][perf] DeepSeek-V4.1: SM107 MXFP8 prefill GEMM, CSA2 projections and self-sampling GVR decode
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22358
+- 状态/时间: merged / 2026-11-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_deepseekv4.py`；关联提交 `d1819e9b2597`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 17 个文件，+588/-114，可读 patch 1155 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +3/-1 (4 lines); hunks: -3627,10 +3627,12 @@ def __init__(self, model_config: ModelConfig[PretrainedC...; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +3/-1 (4 lines); hunks: -3627,10 +3627,12 @@ def __init__(self, model_config: ModelConfig[PretrainedC...; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv4.py
+@@ -3627,10 +3627,12 @@ def __init__(self, model_config: ModelConfig[PretrainedConfig]):
+-        # FP8 block-scale projections race the small-M kernel against the quantized GEMM.
++        # FP8 block-scale projections race the small-M kernel against the quantized GEMM; on SM107
++        # prefill-sized MXFP8 projections run on the CuTe DSL GEMM.
++                module.use_sm107_mxfp8_prefill_gemm = True
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +3/-1
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_deepseekv4.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #22355 - [TRTLLM-16622][perf] DeepSeek-V4.1: cheaper executor, scheduler and sampler host work per step
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22355
+- 状态/时间: merged / 2026-11-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py`；关联提交 `886ac90c524c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 40 个文件，+890/-223，可读 patch 2144 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +6/-5 (11 lines); hunks: -3890,11 +3890,12 @@ def prepare_request_inputs(; symbols: prepare_request_inputs，涉及 `prepare_request_inputs`；`tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +2/-0 (2 lines); hunks: -3538,6 +3538,8 @@ def _finalize_hc_state(self, hc_state) -> torch.Tensor:; symbols: _finalize_hc_state，涉及 `_finalize_hc_state`；`tests/unittest/_torch/modeling/test_modeling_deepseekv41.py` modified +1/-0 (1 lines); hunks: -2180,6 +2180,7 @@ def test_adp_replay_counts_follow_final_execution(monkeypa...; symbols: test_adp_replay_counts_follow_final_execution，涉及 `test_adp_replay_counts_follow_final_execution`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +6/-5 (11 lines); hunks: -3890,11 +3890,12 @@ def prepare_request_inputs(; symbols: prepare_request_inputs
+  - `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +2/-0 (2 lines); hunks: -3538,6 +3538,8 @@ def _finalize_hc_state(self, hc_state) -> torch.Tensor:; symbols: _finalize_hc_state
+  - `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py` modified +1/-0 (1 lines); hunks: -2180,6 +2180,7 @@ def test_adp_replay_counts_follow_final_execution(monkeypa...; symbols: test_adp_replay_counts_follow_final_execution
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -3890,11 +3890,12 @@ def prepare_request_inputs(
+-        contexts.extend(
+-            request
+-            for request in scheduled_requests.generation_requests
+-            if not request.is_dummy and request.py_request_id in promoted_context_request_ids
+-        )
++        if promoted_context_request_ids:
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv4.py
+@@ -3538,6 +3538,8 @@ def _finalize_hc_state(self, hc_state) -> torch.Tensor:
++    skip_adp_count_gather=True,
++    skip_verify_row_gather=True,
+diff -- tests/unittest/_torch/modeling/test_modeling_deepseekv41.py
+@@ -2180,6 +2180,7 @@ def test_adp_replay_counts_follow_final_execution(monkeypatch, mode, speculative
++            cuda_graph_runner=None,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +6/-5; `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +2/-0
+  - tests: `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py` modified +1/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22363 - [TRTLLM-16622][perf] DeepSeek-V4.1: MoE decode at attention TP with FC1-only TRTLLM-Gen runs, a CuTe DSL FC2, one-cluster routing and dynamic EP
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22363
+- 状态/时间: merged / 2026-11-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_one.py`, `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py` 等 6 个文件；关联提交 `97e061417cce`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 28 个文件，+1944/-220，可读 patch 3100 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +16/-1 (17 lines); hunks: -18,7 +18,7; -70,6 +70,7; symbols: _AttentionDPEngramEmbeddings, DeepseekV41Model, __init__，涉及 `_AttentionDPEngramEmbeddings, DeepseekV41Model, __init__`；`tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +9/-1 (10 lines); hunks: -1544,11 +1544,14 @@ def __init__(; -1615,7 +1618,9 @@ def forward(; symbols: __init__, forward，涉及 `__init__, forward`；`tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_one.py` added +604/-0 (604 lines); hunks: -0,0 +1,604; symbols: _Kernel, __init__, check, launch，涉及 `_Kernel, __init__, check`；`tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py` modified +154/-7 (161 lines); hunks: -16,6 +16,8; -197,9 +199,11 @@ class DSv4RouteNvfp4QuantKernel:; symbols: DSv4RouteNvfp4QuantKernel, __init__, kernel，涉及 `DSv4RouteNvfp4QuantKernel, __init__, kernel`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +16/-1 (17 lines); hunks: -18,7 +18,7; -70,6 +70,7; symbols: _AttentionDPEngramEmbeddings, DeepseekV41Model, __init__
+  - `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +9/-1 (10 lines); hunks: -1544,11 +1544,14 @@ def __init__(; -1615,7 +1618,9 @@ def forward(; symbols: __init__, forward
+  - `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_one.py` added +604/-0 (604 lines); hunks: -0,0 +1,604; symbols: _Kernel, __init__, check, launch
+  - `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py` modified +154/-7 (161 lines); hunks: -16,6 +16,8; -197,9 +199,11 @@ class DSv4RouteNvfp4QuantKernel:; symbols: DSv4RouteNvfp4QuantKernel, __init__, kernel
+  - `tests/unittest/_torch/moe/test_dsv4_route_quant.py` modified +92/-0 (92 lines); hunks: -208,3 +208,95 @@ def run(tactic, routing_tables):; symbols: run, _assert_same_tables, test_one_cluster_route_matches_the_cute_kernel
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -18,7 +18,7 @@
+-from dataclasses import dataclass, field
++from dataclasses import dataclass, field, replace
+@@ -70,6 +70,7 @@
++from ..moe.fused_moe.impl_contract import MOE_DECODE_OPTIONS, MoEDecodeOptions
+@@ -334,6 +335,9 @@ class _AttentionDPEngramEmbeddings:
++# MoE calls of up to this many rows (decode sizes, where the 8-row FC2 cubin tiles run in rounds) take the CuTe DSL
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv4.py
+@@ -1544,11 +1544,14 @@ def __init__(
++        small_m_logit_partials: bool = False,
++        # The model opted into partials from ``router_logit_partials.SMALL_M_MIN_ROWS`` rows.
++        self.small_m_logit_partials = small_m_logit_partials
+@@ -1615,7 +1618,9 @@ def forward(
+-        if partials and router_partials.applies(hidden_states, self.weight):
++        if partials and router_partials.applies(
+diff -- tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_one.py
+@@ -0,0 +1,604 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +16/-1; `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +9/-1; `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_one.py` added +604/-0; `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py` modified +154/-7
+  - tests: `tests/unittest/_torch/moe/test_dsv4_route_quant.py` modified +92/-0; `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py` modified +1/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/moe/test_dsv4_route_quant.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv4.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22352 - [TRTLLM-16622][feat] DeepSeek-V4.1: restore earlier encoder checkpoints without shortening prefix reuse (KVCacheManagerV2 OPTIONAL endpoints)
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22352
+- 状态/时间: merged / 2026-11-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py`, `tests/unittest/_torch/modeling/test_deepseek_v41_encoder_replay.py`, `tests/unittest/_torch/modeling/test_deepseek_v41_snapshots.py`, `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py`；关联提交 `8727fd0b19e2`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 30 个文件，+1537/-338，可读 patch 3294 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/_torch/modeling/test_deepseek_v41_encoder_replay.py` modified +172/-16 (188 lines); hunks: -60,9 +60,10 @@ def _prepare_chunk(manager, request, offset, length):; -77,10 +78,11 @@ def reference(model, metadata, ids, prefix=256, chunks=None,...; symbols: _prepare_chunk, reference，涉及 `_prepare_chunk, reference`；`tests/unittest/_torch/modeling/test_deepseek_v41_snapshots.py` modified +52/-30 (82 lines); hunks: -109,21 +109,22 @@ def test_snapshot_policy_follows_reuse_and_encoder_recovery(; -132,11 +133,16 @@ def test_partial_global_hit_copies_tail_and_replays_encode...; symbols: test_snapshot_policy_follows_reuse_and_encoder_recovery, test_partial_global_hit_copies_tail_and_replays_encoder, test_dummy_context_uses_base_lifecycle_without_publishing，涉及 `test_snapshot_policy_follows_reuse_and_encoder_recovery, test_partial_global_hit_copies_tail_and_replays_encoder, test_dummy_context_uses_base_lifecycle_without_publishing`；`tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py` modified +13/-6 (19 lines); hunks: -520,7 +520,9 @@ def check(indices, rows, counts, label):; -854,7 +856,7 @@ def cache(local_mapping: Mapping) -> Iterator[tuple]:; symbols: check, _replay_attention, cache, check_floor，涉及 `check, _replay_attention, cache`；`tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py` modified +8/-1 (9 lines); hunks: -653,7 +653,14 @@ def __init__(self, tokens_per_block: int, cuda_stream: int)...; symbols: __init__, resize，涉及 `__init__, resize`。
+- 代码 diff 细节:
+  - `tests/unittest/_torch/modeling/test_deepseek_v41_encoder_replay.py` modified +172/-16 (188 lines); hunks: -60,9 +60,10 @@ def _prepare_chunk(manager, request, offset, length):; -77,10 +78,11 @@ def reference(model, metadata, ids, prefix=256, chunks=None,...; symbols: _prepare_chunk, reference
+  - `tests/unittest/_torch/modeling/test_deepseek_v41_snapshots.py` modified +52/-30 (82 lines); hunks: -109,21 +109,22 @@ def test_snapshot_policy_follows_reuse_and_encoder_recovery(; -132,11 +133,16 @@ def test_partial_global_hit_copies_tail_and_replays_encode...; symbols: test_snapshot_policy_follows_reuse_and_encoder_recovery, test_partial_global_hit_copies_tail_and_replays_encoder, test_dummy_context_uses_base_lifecycle_without_publishing
+  - `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py` modified +13/-6 (19 lines); hunks: -520,7 +520,9 @@ def check(indices, rows, counts, label):; -854,7 +856,7 @@ def cache(local_mapping: Mapping) -> Iterator[tuple]:; symbols: check, _replay_attention, cache, check_floor
+  - `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py` modified +8/-1 (9 lines); hunks: -653,7 +653,14 @@ def __init__(self, tokens_per_block: int, cuda_stream: int)...; symbols: __init__, resize
+  - `cpp/tensorrt_llm/batch_manager/kv_cache_manager_v2/kvCache.cpp` modified +265/-134 (399 lines); hunks: -61,7 +61,7 @@ int64_t sumSlotBytes(StorageManager const& storage, CacheLevel...; -130,7 +130,9 @@ KvCache::KvCache(KvCacheManager& manager, ReuseScope reuseSc...
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_deepseek_v41_encoder_replay.py
+@@ -60,9 +60,10 @@ def _prepare_chunk(manager, request, offset, length):
+-def reference(model, metadata, ids, prefix=256, chunks=None, window=128, *, request):
+-    """Explicit frozen Global encoder and final-window Decoder, without replay plans."""
+-    start, end = max(0, prefix - window), ids.numel()
++def reference(model, metadata, ids, prefix=256, chunks=None, window=128, *, request, start, floor):
++    """Explicit layer loop from the request's recovery start and read floor: frozen Global
++    encoder and final-window Decoder."""
+diff -- tests/unittest/_torch/modeling/test_deepseek_v41_snapshots.py
+@@ -109,21 +109,22 @@ def test_snapshot_policy_follows_reuse_and_encoder_recovery(
+-@pytest.mark.parametrize("prefix", [129, 255])
+-def test_partial_global_hit_copies_tail_and_replays_encoder(cache_config, monkeypatch, prefix):
+-    from tensorrt_llm._torch.pyexecutor.ced_replay import EncoderReplay
++@pytest.mark.parametrize("prefix,source_end", [(129, 384), (254, 384), (255, 384), (253, 255)])
++def test_partial_global_hit_copies_tail_and_replays_encoder(
++    cache_config, monkeypatch, prefix, source_end
+diff -- tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py
+@@ -520,7 +520,9 @@ def check(indices, rows, counts, label):
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/_torch/modeling/test_deepseek_v41_encoder_replay.py` modified +172/-16; `tests/unittest/_torch/modeling/test_deepseek_v41_snapshots.py` modified +52/-30; `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py` modified +13/-6; `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py` modified +8/-1
+  - runtime: `cpp/tensorrt_llm/batch_manager/kv_cache_manager_v2/kvCache.cpp` modified +265/-134; `tensorrt_llm/_torch/attention/backends/sparse/csa2/cache_manager.py` modified +117/-19; `cpp/tensorrt_llm/batch_manager/kv_cache_manager_v2/blockRadixTree.cpp` modified +88/-8; `cpp/tensorrt_llm/nanobind/batch_manager/kvCacheManagerV2.cpp` modified +37/-17
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling/test_deepseek_v41_encoder_replay.py`, `tests/unittest/_torch/modeling/test_deepseek_v41_snapshots.py`, `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_cache_manager.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22370 - [TRTLLM-16622][perf] DeepSeek-V4.1: steady decode-step prepare, row-bounded CSA2 page tables and cross-rank tactic merge
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22370
+- 状态/时间: merged / 2026-11-26
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_deepseekv41.py`；关联提交 `7a8a07721021`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 40 个文件，+3359/-505，可读 patch 5680 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +22/-3 (25 lines); hunks: -57,7 +57,13; -73,6 +79,7; symbols: DeepseekV41ForCausalLM, runtime_hooks, __pp_init__, forward，涉及 `DeepseekV41ForCausalLM, runtime_hooks, __pp_init__`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +22/-3 (25 lines); hunks: -57,7 +57,13; -73,6 +79,7; symbols: DeepseekV41ForCausalLM, runtime_hooks, __pp_init__, forward
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -57,7 +57,13 @@
+-from ..modules.engram import Engram, ShardedFp8MultiHeadEmbedding, adp_exchange, engram_gate
++from ..modules.engram import (
++    Engram,
++    EngramPreReplayHook,
++    ShardedFp8MultiHeadEmbedding,
++    adp_exchange,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +22/-3
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_deepseekv41.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #22694 - [None][perf] Enable qualified SM107 DeepSeek-V4.1 decode paths
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22694
+- 状态/时间: merged / 2026-11-26
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py`；关联提交 `837548d6ce55`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 28 个文件，+2043/-437，可读 patch 3542 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +74/-21 (95 lines); hunks: -26,7 +26,7; -360,24 +360,45 @@ def __init__(self, shard: torch.Tensor) -> None:; symbols: __init__, _EngramKvPair, on_first_use，涉及 `__init__, _EngramKvPair, on_first_use`；`tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +16/-4 (20 lines); hunks: -1717,14 +1717,26 @@ def full_tp_shared_expert_forward(; symbols: full_tp_shared_expert_forward，涉及 `full_tp_shared_expert_forward`；`tests/unittest/_torch/modeling/test_modeling_deepseekv41.py` modified +93/-0 (93 lines); hunks: -56,6 +56,7; -68,6 +69,98; symbols: test_engram_projection_schedule_follows_topology, init_base, test_engram_consumer_pair_schedule_at_row_limit, test_engram_wkv_pair_joins_projection_once，涉及 `test_engram_projection_schedule_follows_topology, init_base, test_engram_consumer_pair_schedule_at_row_limit`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +74/-21 (95 lines); hunks: -26,7 +26,7; -360,24 +360,45 @@ def __init__(self, shard: torch.Tensor) -> None:; symbols: __init__, _EngramKvPair, on_first_use
+  - `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +16/-4 (20 lines); hunks: -1717,14 +1717,26 @@ def full_tp_shared_expert_forward(; symbols: full_tp_shared_expert_forward
+  - `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py` modified +93/-0 (93 lines); hunks: -56,6 +56,7; -68,6 +69,98; symbols: test_engram_projection_schedule_follows_topology, init_base, test_engram_consumer_pair_schedule_at_row_limit, test_engram_wkv_pair_joins_projection_once
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -26,7 +26,7 @@
+-from tensorrt_llm._utils import is_blackwell_datacenter, mpi_disabled
++from tensorrt_llm._utils import get_sm_version, is_blackwell_datacenter, mpi_disabled
+@@ -360,24 +360,45 @@ def __init__(self, shard: torch.Tensor) -> None:
++# SM107 pairs the small TP8 WKV projections and gathers on the consuming stream.
++_SM107_ENGRAM_PAIR_MAX_ROWS = 8
+-    """Two Engram layers' WKV shards ``[rows, out / tp]``, gathered in one launch on the Engram
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv4.py
+@@ -1717,14 +1717,26 @@ def full_tp_shared_expert_forward(
+-    if is_blackwell_datacenter() and swiglu_out_supported(
++    sm107_fusion = (
++        get_sm_version() == 107
++        and 0 < x.shape[0] <= 16
++        and w13.shape == (640, 5120)
++        and w2.shape == (5120, 320)
+diff -- tests/unittest/_torch/modeling/test_modeling_deepseekv41.py
+@@ -56,6 +56,7 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +74/-21; `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +16/-4
+  - tests: `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py` modified +93/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22367 - [TRTLLM-16622][perf] DeepSeek-V4.1: mHC all-reduce boundaries
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22367
+- 状态/时间: merged / 2026-11-27
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py`, `tensorrt_llm/_torch/models/modeling_deepseekv41.py`；关联提交 `125850cb2e0b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 9 个文件，+833/-128，可读 patch 1426 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +57/-6 (63 lines); hunks: -206,6 +206,35 @@ def forward(; -245,6 +274,8 @@ def _forward_live_rows(self, hidden_states, positions, attn_...; symbols: forward, _forward, _forward_live_rows, forward_live_rows，涉及 `forward, _forward, _forward_live_rows`；`tensorrt_llm/_torch/attention/backends/sparse/csa2/module.py` modified +26/-15 (41 lines); hunks: -199,6 +199,8 @@ def __init__(; -1178,6 +1180,17 @@ def _lowm_o_a(self, rows: int) -> bool:; symbols: __init__, _lowm_o_a, _o_b, _reduce_o_b，涉及 `__init__, _lowm_o_a, _o_b`；`tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py` modified +10/-8 (18 lines); hunks: -300,11 +300,12 @@ def _rubin_dsv4_o_lora_quantized_input(; -320,7 +321,7 @@ def _deepseek_v4_fp8_o_a_proj(; symbols: _rubin_dsv4_o_lora_quantized_input, _deepseek_v4_fp8_o_a_proj, _run_dsv4_o_lora_bmms, project_sparse_attn_output，涉及 `_rubin_dsv4_o_lora_quantized_input, _deepseek_v4_fp8_o_a_proj, _run_dsv4_o_lora_bmms`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +57/-6 (63 lines); hunks: -206,6 +206,35 @@ def forward(; -245,6 +274,8 @@ def _forward_live_rows(self, hidden_states, positions, attn_...; symbols: forward, _forward, _forward_live_rows, forward_live_rows
+  - `tensorrt_llm/_torch/attention/backends/sparse/csa2/module.py` modified +26/-15 (41 lines); hunks: -199,6 +199,8 @@ def __init__(; -1178,6 +1180,17 @@ def _lowm_o_a(self, rows: int) -> bool:; symbols: __init__, _lowm_o_a, _o_b, _reduce_o_b
+  - `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py` modified +10/-8 (18 lines); hunks: -300,11 +300,12 @@ def _rubin_dsv4_o_lora_quantized_input(; -320,7 +321,7 @@ def _deepseek_v4_fp8_o_a_proj(; symbols: _rubin_dsv4_o_lora_quantized_input, _deepseek_v4_fp8_o_a_proj, _run_dsv4_o_lora_bmms, project_sparse_attn_output
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -206,6 +206,35 @@ def forward(
++        # O-B's TP reduction takes the caller's parameters, e.g. an early PDL trigger.
++        self.o_b_all_reduce_params = all_reduce_params
++        try:
++            return self._forward(
++                position_ids,
++                hidden_states,
+diff -- tensorrt_llm/_torch/attention/backends/sparse/csa2/module.py
+@@ -199,6 +199,8 @@ def __init__(
++        # The caller's all-reduce parameters for O-B's TP reduction, set for one forward.
++        self.o_b_all_reduce_params = None
+@@ -1178,6 +1180,17 @@ def _lowm_o_a(self, rows: int) -> bool:
++    def _o_b(self, x: torch.Tensor) -> torch.Tensor:
++        """O-B with its TP reduction under the caller's all-reduce parameters."""
++        return self.o_b_proj(x, all_reduce_params=self.o_b_all_reduce_params)
+diff -- tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py
+@@ -300,11 +300,12 @@ def _rubin_dsv4_o_lora_quantized_input(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +57/-6; `tensorrt_llm/_torch/attention/backends/sparse/csa2/module.py` modified +26/-15; `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py` modified +10/-8
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tensorrt_llm/_torch/attention/backends/sparse/csa2/module.py`, `tensorrt_llm/_torch/attention/backends/sparse/deepseek_v4/module.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #22368 - [TRTLLM-16622][perf] DeepSeek-V4.1: CSA2 small-M decode with keys-as-M direct decode, rotated-back output and projection prefetch
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22368
+- 状态/时间: merged / 2026-12-01
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_deepseekv41.py`；关联提交 `8ff2f5ffb6fc`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 20 个文件，+1318/-157，可读 patch 2516 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +3/-0 (3 lines); hunks: -1895,6 +1895,9 @@ def forward(self, attn_metadata, *args, **kwargs):; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +3/-0 (3 lines); hunks: -1895,6 +1895,9 @@ def forward(self, attn_metadata, *args, **kwargs):; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -1895,6 +1895,9 @@ def forward(self, attn_metadata, *args, **kwargs):
++            join_swa_refresh = getattr(attn_metadata, "join_swa_refresh_fork", None)
++            if join_swa_refresh is not None:
++                join_swa_refresh()
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +3/-0
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_deepseekv41.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #22866 - [None][feat] BREAKING: Support V4.1 CTX DSpark with unified draft KV
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22866
+- 状态/时间: merged / 2026-12-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/configs/deepseek_v41.py`, `tensorrt_llm/_torch/models/deepseekv41_decoder_graph.py`, `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con1579_ctx2_dep2_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml`, `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py`；关联提交 `39a2b2959adf`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 54 个文件，+4514/-315，可读 patch 6808 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +45/-6 (51 lines); hunks: -1240,6 +1240,21 @@ def _mhc_split(; -1297,6 +1312,7 @@ def forward(; symbols: _mhc_split, _capture_pass_rows, capture, _mhc_fused_allreduce，涉及 `_mhc_split, _capture_pass_rows, capture`；`tensorrt_llm/_torch/configs/deepseek_v41.py` modified +11/-0 (11 lines); hunks: -592,6 +592,17 @@ def disagg_context_decoder_skipping_enabled(bounded_replay_...; symbols: disagg_context_decoder_skipping_enabled, disagg_context_draft_kv_only_enabled, layout_for_role，涉及 `disagg_context_decoder_skipping_enabled, disagg_context_draft_kv_only_enabled, layout_for_role`；`tensorrt_llm/_torch/models/deepseekv41_decoder_graph.py` modified +7/-0 (7 lines); hunks: -45,6 +45,7; -68,11 +69,13 @@ class PassRows:; symbols: PassRows, clear, live_counts, _replay，涉及 `PassRows, clear, live_counts`；`tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py` modified +70/-3 (73 lines); hunks: -1181,7 +1181,15 @@ def test_attention_dp_decoder_bounded_replay(; -1235,6 +1243,7 @@ def _decoder_pass_case(; symbols: test_attention_dp_decoder_bounded_replay, _decoder_pass_case, _run_decoder_pass_graph，涉及 `test_attention_dp_decoder_bounded_replay, _decoder_pass_case, _run_decoder_pass_graph`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +45/-6 (51 lines); hunks: -1240,6 +1240,21 @@ def _mhc_split(; -1297,6 +1312,7 @@ def forward(; symbols: _mhc_split, _capture_pass_rows, capture, _mhc_fused_allreduce
+  - `tensorrt_llm/_torch/configs/deepseek_v41.py` modified +11/-0 (11 lines); hunks: -592,6 +592,17 @@ def disagg_context_decoder_skipping_enabled(bounded_replay_...; symbols: disagg_context_decoder_skipping_enabled, disagg_context_draft_kv_only_enabled, layout_for_role
+  - `tensorrt_llm/_torch/models/deepseekv41_decoder_graph.py` modified +7/-0 (7 lines); hunks: -45,6 +45,7; -68,11 +69,13 @@ class PassRows:; symbols: PassRows, clear, live_counts, _replay
+  - `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py` modified +70/-3 (73 lines); hunks: -1181,7 +1181,15 @@ def test_attention_dp_decoder_bounded_replay(; -1235,6 +1243,7 @@ def _decoder_pass_case(; symbols: test_attention_dp_decoder_bounded_replay, _decoder_pass_case, _run_decoder_pass_graph
+  - `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con1579_ctx2_dep2_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml` modified +3/-2 (5 lines); hunks: -60,7 +60,7 @@ environment:; -104,7 +104,7 @@ worker_config:
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -1240,6 +1240,21 @@ def _mhc_split(
++    def _capture_pass_rows(self, residual: torch.Tensor, live: PassRows) -> None:
++        """Capture live decoder rows into this forward's speculative buffer."""
++        def capture(states: torch.Tensor) -> None:
++            metadata = live.spec_metadata
++            if not live.rows or metadata is None:
++                return
+diff -- tensorrt_llm/_torch/configs/deepseek_v41.py
+@@ -592,6 +592,17 @@ def disagg_context_decoder_skipping_enabled(bounded_replay_on_generation: bool)
++def disagg_context_draft_kv_only_enabled(spec_config) -> bool:
++    """Whether an explicitly designated context worker only seeds embedded DSpark KV."""
++    mode = getattr(spec_config, "spec_dec_mode", None)
++    return (
++        os.environ.get("TRTLLM_DISAGG_ROLE") == "context"
++        and mode is not None
+diff -- tensorrt_llm/_torch/models/deepseekv41_decoder_graph.py
+@@ -45,6 +45,7 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +45/-6; `tensorrt_llm/_torch/configs/deepseek_v41.py` modified +11/-0; `tensorrt_llm/_torch/models/deepseekv41_decoder_graph.py` modified +7/-0
+  - tests: `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py` modified +70/-3; `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con1579_ctx2_dep2_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml` modified +3/-2
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py`, `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con1579_ctx2_dep2_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22099 - [None][perf] MegaMoE CuteDSL integration: one-kernel decode staging, padding rows dropped, EPLB allreduce wait, autotune candidates
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22099
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py`；关联提交 `0e2b15a2761a`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 59 个文件，+4565/-558，可读 patch 6872 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py` modified +56/-2 (58 lines); hunks: -193,7 +193,8 @@ class DSv4RouteNvfp4QuantKernel:; -227,6 +228,7 @@ def __init__(; symbols: DSv4RouteNvfp4QuantKernel, __init__, __call__，涉及 `DSv4RouteNvfp4QuantKernel, __init__, __call__`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py` modified +56/-2 (58 lines); hunks: -193,7 +193,8 @@ class DSv4RouteNvfp4QuantKernel:; -227,6 +228,7 @@ def __init__(; symbols: DSv4RouteNvfp4QuantKernel, __init__, __call__
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py
+@@ -193,7 +193,8 @@ class DSv4RouteNvfp4QuantKernel:
+-    the rows past the tokens expert -1 and weight 0. ``remap`` writes the bucket ids through an
++    the rows past the tokens expert -1 and weight 0; with ``drop_rows`` the rows past a live-row
++    word's live rows (its padding requests) get them too. ``remap`` writes the bucket ids through an
+@@ -227,6 +228,7 @@ def __init__(
++        drop_rows: bool = False,
+@@ -243,6 +245,7 @@ def __init__(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py` modified +56/-2
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #23127 - [None][test] Consolidate DeepSeek V4 speculative MLA dispatch coverage
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23127
+- 状态/时间: merged / 2026-12-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_sparse_mla.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_prims_ts_sparse_mla_fmha.py`；关联提交 `529f740af593`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+36/-43，可读 patch 120 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/_torch/attention/sparse/deepseek_v4/test_prims_ts_sparse_mla_fmha.py` modified +0/-40 (40 lines); hunks: -921,46 +921,6 @@ def forward_after_warmup(mla, *, attn_metadata, **kwargs):; symbols: forward_after_warmup, test_speculative_decoding_rows_run_on_prims_ts, spy_forward, _dequant_fused，涉及 `forward_after_warmup, test_speculative_decoding_rows_run_on_prims_ts, spy_forward`；`tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_sparse_mla.py` modified +36/-3 (39 lines); hunks: -18,14 +18,18; -49,6 +53,7; symbols: test_deepseek_v4_sparse_mla_single_token_tp4_local_heads_repro, test_deepseek_v4_sparse_mla, record_rows, test_deepseek_v4_sparse_mla_mixed_batch，涉及 `test_deepseek_v4_sparse_mla_single_token_tp4_local_heads_repro, test_deepseek_v4_sparse_mla, record_rows`。
+- 代码 diff 细节:
+  - `tests/unittest/_torch/attention/sparse/deepseek_v4/test_prims_ts_sparse_mla_fmha.py` modified +0/-40 (40 lines); hunks: -921,46 +921,6 @@ def forward_after_warmup(mla, *, attn_metadata, **kwargs):; symbols: forward_after_warmup, test_speculative_decoding_rows_run_on_prims_ts, spy_forward, _dequant_fused
+  - `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_sparse_mla.py` modified +36/-3 (39 lines); hunks: -18,14 +18,18; -49,6 +53,7; symbols: test_deepseek_v4_sparse_mla_single_token_tp4_local_heads_repro, test_deepseek_v4_sparse_mla, record_rows, test_deepseek_v4_sparse_mla_mixed_batch
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/_torch/attention/sparse/deepseek_v4/test_prims_ts_sparse_mla_fmha.py
+@@ -921,46 +921,6 @@ def forward_after_warmup(mla, *, attn_metadata, **kwargs):
+-@pytest.mark.parametrize(
+-    "generation_seq_len_q",
+-    [2, 6, [1, 2, 4]],
+-    ids=["mtp_next_n_2", "mtp_next_n_6", "ragged_1_2_4"],
+-)
+-def test_speculative_decoding_rows_run_on_prims_ts(monkeypatch, generation_seq_len_q):
+diff -- tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_sparse_mla.py
+@@ -18,14 +18,18 @@
++import os
+-from tensorrt_llm._torch.attention.backends.fmha.prims_ts_sparse_mla import PrimsTSSparseMlaFmha
++from tensorrt_llm._torch.attention.backends.fmha.prims_ts_sparse_mla import (
++    PrimsTSSparseMlaFmha,
++    get_prims_ts_toolchain_unsupported_reason,
++)
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/_torch/attention/sparse/deepseek_v4/test_prims_ts_sparse_mla_fmha.py` modified +0/-40; `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_sparse_mla.py` modified +36/-3
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/attention/sparse/deepseek_v4/test_prims_ts_sparse_mla_fmha.py`, `tests/unittest/_torch/attention/sparse/deepseek_v4/test_deepseek_v4_sparse_mla.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22880 - [https://nvbugs/7144939][fix] DeepSeek-V4.1: compile row-count-specialized kernels during warmup
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22880
+- 状态/时间: merged / 2026-12-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_deepseekv41.py`；关联提交 `593014ea7d32`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 12 个文件，+362/-43，可读 patch 663 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +11/-0 (11 lines); hunks: -1782,6 +1782,17 @@ def __init__(self, model_config: ModelConfig[PretrainedCo...; symbols: __init__, prewarm_decode_kernels, _precompute_engram_kv，涉及 `__init__, prewarm_decode_kernels, _precompute_engram_kv`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +11/-0 (11 lines); hunks: -1782,6 +1782,17 @@ def __init__(self, model_config: ModelConfig[PretrainedCo...; symbols: __init__, prewarm_decode_kernels, _precompute_engram_kv
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -1782,6 +1782,17 @@ def __init__(self, model_config: ModelConfig[PretrainedConfig], *args, **kwargs)
++    def prewarm_decode_kernels(self, max_num_tokens: int, verify_batches: bool) -> int:
++        """Compile the mHC boundary kernels eager forwards choose by their row count, which a
++        request would otherwise build at the first size that reaches one. ``verify_batches``
++        changes nothing: eager verify batches take the same BF16, non-deferred boundaries."""
++        return sum(
++            hc.prewarm_boundary(max_num_tokens)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +11/-0
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_deepseekv41.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #23331 - [https://nvbugs/7194672][fix] Declare DeepseekV4ForCausalLM architecture in B200 DeepSeek-V4.1-Flash disagg perf config
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23331
+- 状态/时间: merged / 2026-12-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/scripts/perf/disaggregated/b200_deepseek-v41-flash-fp4_1k1k_con8_ctx1_dep4_gen1_dep4_eplb0_dspark5_ccb-NIXL.yaml`；关联提交 `5194af294f6f`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+5/-2，可读 patch 19 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/scripts/perf/disaggregated/b200_deepseek-v41-flash-fp4_1k1k_con8_ctx1_dep4_gen1_dep4_eplb0_dspark5_ccb-NIXL.yaml` modified +5/-0 (5 lines); hunks: -7,6 +7,11; symbols: only，涉及 `only`。
+- 代码 diff 细节:
+  - `tests/scripts/perf/disaggregated/b200_deepseek-v41-flash-fp4_1k1k_con8_ctx1_dep4_gen1_dep4_eplb0_dspark5_ccb-NIXL.yaml` modified +5/-0 (5 lines); hunks: -7,6 +7,11; symbols: only
+- 关键代码摘录:
+
+```diff
+diff -- tests/scripts/perf/disaggregated/b200_deepseek-v41-flash-fp4_1k1k_con8_ctx1_dep4_gen1_dep4_eplb0_dspark5_ccb-NIXL.yaml
+@@ -7,6 +7,11 @@
++  # Cache-transceiver precheck hint: selects the model class only when no checkpoint
++  # is staged (a staged checkpoint's own DeepseekV41ForCausalLM takes precedence).
++  # DeepseekV41ForCausalLM inherits the KV-cache-manager and transceiver preferences
++  # of this base class.
++  architecture: DeepseekV4ForCausalLM
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/scripts/perf/disaggregated/b200_deepseek-v41-flash-fp4_1k1k_con8_ctx1_dep4_gen1_dep4_eplb0_dspark5_ccb-NIXL.yaml` modified +5/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/scripts/perf/disaggregated/b200_deepseek-v41-flash-fp4_1k1k_con8_ctx1_dep4_gen1_dep4_eplb0_dspark5_ccb-NIXL.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #23345 - [https://nvbugs/7191154][docs] Clarify support for DS v4.1 Flash
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23345
+- 状态/时间: merged / 2026-12-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_deepseekv41.py`；关联提交 `60960846d78d`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+23/-34，可读 patch 97 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +21/-32 (53 lines); hunks: -3630,28 +3630,6 @@ def assert_load_complete(self) -> None:; -3672,8 +3650,8 @@ def _candidate_source_ratio(text: PretrainedConfig, candid...; symbols: assert_load_complete, _candidate_prefilter_is_wired, _candidate_inert_up_to_positions, _candidate_source_ratio，涉及 `assert_load_complete, _candidate_prefilter_is_wired, _candidate_inert_up_to_positions`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +21/-32 (53 lines); hunks: -3630,28 +3630,6 @@ def assert_load_complete(self) -> None:; -3672,8 +3650,8 @@ def _candidate_source_ratio(text: PretrainedConfig, candid...; symbols: assert_load_complete, _candidate_prefilter_is_wired, _candidate_inert_up_to_positions, _candidate_source_ratio
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -3630,28 +3630,6 @@ def assert_load_complete(self) -> None:
+-def _candidate_prefilter_is_wired(model_config: ModelConfig[PretrainedConfig]) -> bool:
+-    """Whether this build actually runs both prefilter levels for this config.
+-    Inspect the lowered ``CSA2Params.layout`` rather than the checkpoint
+-    config, because that is the ownership and candidate plan CSA2Indexer reads:
+-    the two can disagree, and the interesting direction is a checkpoint that
+-    carries the three fields against a ``to_sparse_params`` that does not forward
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +21/-32
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_deepseekv41.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

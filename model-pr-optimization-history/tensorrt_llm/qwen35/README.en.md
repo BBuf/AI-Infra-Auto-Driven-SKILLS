@@ -32,24 +32,96 @@ Filter used in this pass: merged PRs whose titles or files matched `Qwen3.5`, `Q
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/source/deployment-guide/deployment-guide-for-qwen3.8-qwen3.5-on-trtllm.md` | no direct PR-number commit |
+| `docs/source/blogs/tech_blog/blog36_TensorRT-LLM_for_Reinforcement_Learning_Fastest_MLPerf_Qwen3_5_397B_GRPO_on_Vera_Rubin.md` | no retained PR matched this path |
+| `docs/source/deployment-guide/deployment-guide-for-qwen3.8-qwen3.5-on-trtllm.md` | [#20514](https://github.com/NVIDIA/TensorRT-LLM/pull/20514), [#21997](https://github.com/NVIDIA/TensorRT-LLM/pull/21997), [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204), [#22883](https://github.com/NVIDIA/TensorRT-LLM/pull/22883) |
+| `examples/configs/curated/qwen3.5-gb300-agentic-decode.yaml` | [#20514](https://github.com/NVIDIA/TensorRT-LLM/pull/20514) |
+| `examples/configs/curated/qwen3.5-gb300-agentic-prefill.yaml` | [#20514](https://github.com/NVIDIA/TensorRT-LLM/pull/20514) |
+| `examples/configs/curated/qwen3.5-gb300-agentic.env` | [#20514](https://github.com/NVIDIA/TensorRT-LLM/pull/20514) |
+| `examples/configs/curated/qwen3.5-gb300-agentx-dep8-decode.yaml` | [#22883](https://github.com/NVIDIA/TensorRT-LLM/pull/22883) |
+| `examples/configs/curated/qwen3.5-gb300-agentx-dep8-prefill.yaml` | [#22883](https://github.com/NVIDIA/TensorRT-LLM/pull/22883) |
+| `examples/configs/curated/qwen3.5-gb300-agentx-tep16-decode.yaml` | [#22883](https://github.com/NVIDIA/TensorRT-LLM/pull/22883) |
+| `examples/configs/curated/qwen3.5-gb300-agentx-tep16-prefill.yaml` | [#22883](https://github.com/NVIDIA/TensorRT-LLM/pull/22883) |
+| `examples/configs/curated/qwen3.5-gb300-agentx-tep8-decode.yaml` | [#22883](https://github.com/NVIDIA/TensorRT-LLM/pull/22883) |
+| `examples/configs/curated/qwen3.5-gb300-agentx-tep8-prefill.yaml` | [#22883](https://github.com/NVIDIA/TensorRT-LLM/pull/22883) |
+| `examples/configs/curated/qwen3.5-gb300-agentx.env` | [#22883](https://github.com/NVIDIA/TensorRT-LLM/pull/22883) |
 | `examples/configs/curated/qwen3.5.yaml` | [#15111](https://github.com/NVIDIA/TensorRT-LLM/pull/15111) |
-| `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py` | [#12242](https://github.com/NVIDIA/TensorRT-LLM/pull/12242), [#13090](https://github.com/NVIDIA/TensorRT-LLM/pull/13090), [#13716](https://github.com/NVIDIA/TensorRT-LLM/pull/13716), [#14164](https://github.com/NVIDIA/TensorRT-LLM/pull/14164), [#14465](https://github.com/NVIDIA/TensorRT-LLM/pull/14465), [#14599](https://github.com/NVIDIA/TensorRT-LLM/pull/14599), [#15067](https://github.com/NVIDIA/TensorRT-LLM/pull/15067), [#15249](https://github.com/NVIDIA/TensorRT-LLM/pull/15249), [#16642](https://github.com/NVIDIA/TensorRT-LLM/pull/16642), [#16936](https://github.com/NVIDIA/TensorRT-LLM/pull/16936), [#17433](https://github.com/NVIDIA/TensorRT-LLM/pull/17433), [#19519](https://github.com/NVIDIA/TensorRT-LLM/pull/19519) |
-| `tensorrt_llm/_torch/models/modeling_qwen3_5.py` | [#12242](https://github.com/NVIDIA/TensorRT-LLM/pull/12242), [#12646](https://github.com/NVIDIA/TensorRT-LLM/pull/12646), [#14164](https://github.com/NVIDIA/TensorRT-LLM/pull/14164), [#14465](https://github.com/NVIDIA/TensorRT-LLM/pull/14465), [#14599](https://github.com/NVIDIA/TensorRT-LLM/pull/14599), [#15067](https://github.com/NVIDIA/TensorRT-LLM/pull/15067), [#15249](https://github.com/NVIDIA/TensorRT-LLM/pull/15249), [#16353](https://github.com/NVIDIA/TensorRT-LLM/pull/16353), [#16642](https://github.com/NVIDIA/TensorRT-LLM/pull/16642), [#17293](https://github.com/NVIDIA/TensorRT-LLM/pull/17293), [#17700](https://github.com/NVIDIA/TensorRT-LLM/pull/17700) |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp1_gentp1_qwen3_5_4b_fp8_tllm.yaml` | no direct PR-number commit |
-| `tests/scripts/perf-sanity/aggregated/qwen3_5_397b_fp4_blackwell.yaml` | [#15650](https://github.com/NVIDIA/TensorRT-LLM/pull/15650) |
-| `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` | [#15249](https://github.com/NVIDIA/TensorRT-LLM/pull/15249), [#16065](https://github.com/NVIDIA/TensorRT-LLM/pull/16065), [#16264](https://github.com/NVIDIA/TensorRT-LLM/pull/16264) |
-| `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl_moe.py` | [#14164](https://github.com/NVIDIA/TensorRT-LLM/pull/14164), [#14465](https://github.com/NVIDIA/TensorRT-LLM/pull/14465), [#14599](https://github.com/NVIDIA/TensorRT-LLM/pull/14599), [#16065](https://github.com/NVIDIA/TensorRT-LLM/pull/16065), [#17293](https://github.com/NVIDIA/TensorRT-LLM/pull/17293), [#17700](https://github.com/NVIDIA/TensorRT-LLM/pull/17700) |
-| `tests/unittest/_torch/modeling/test_qwen3_5_partial_loading.py` | [#16642](https://github.com/NVIDIA/TensorRT-LLM/pull/16642) |
-| `tests/unittest/_torch/models/checkpoints/hf/test_qwen3_5_weight_mapper.py` | [#17433](https://github.com/NVIDIA/TensorRT-LLM/pull/17433), [#19519](https://github.com/NVIDIA/TensorRT-LLM/pull/19519) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/__init__.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/csrc/CMakeLists.txt` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/README.md` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/__init__.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/cache_manager.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/attentionSm120Op.cpp` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/contextFmhaSm120Run.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/cudaCoreNvfp4Gemm.cu` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/cudaCoreNvfp4Gemm.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/cudaCoreNvfp4GemmOp.cpp` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/contextFmhaLastTileSplit.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/contextFmhaSm120.cu` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/contextFmhaSm120.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/contextFmhaSm120Run.cpp` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/contextFmhaSm120TestOp.cpp` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/fmhaSm120GmemTileO.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/fmhaSm120KernelTraits.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/fmhaSm120NoloopTiled.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/fmhaSm120Softmax.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlin.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4DispatchUtils.cpp` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4Gemm.cu` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4Template.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlinNvfp4W4a16Op.cpp` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/nvfp4GateUpSwigluOp.cpp` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/nvfp4GateUpSwigluSm120.cu` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/nvfp4GateUpSwigluSm120.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/nvfp4W4a16Gemv.cu` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/nvfp4W4a16Gemv.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/nvfp4W4a16GemvOp.cpp` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/barriers.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/cuda_hint.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/defines.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/hostUtils.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/ldgsts.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha.cu` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mhaUtils.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha_components.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha_stdheaders.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mma.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/platform.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/specDec.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/utils.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/utils.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqaDecodeSm120.cu` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqaDecodeSm120.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/fake_ops.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/modeling.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/__init__.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/activation/__init__.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/activation/_sigmoid_mul_nvfp4.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/activation/_silu_mul_nvfp4.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/activation/fused_sigmoid_mul_inplace.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/activation/sigmoid_mul_nvfp4.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/activation/silu_mul_nvfp4_permuted.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/attention/__init__.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/attention/_qkv_gemma_rmsnorm_rope_gate.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/attention/attention_sm120.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/attention/qkv_gemma_rmsnorm_rope_gate.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/embedding/__init__.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/embedding/_masked_embedding_gather.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/embedding/masked_embedding_gather.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/gemm/__init__.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/gemm/_nvfp4_gemm_runner.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/gemm/_small_n_gemv.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
+| ... | 86 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 20
-- Extra PRs preserved from existing docs: 13
-- Total PRs in this document: 33
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Git timeline checked through [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d) on 2026-12-07
+- Git-traced PRs: 29
+- Extra PRs preserved from existing docs: 14
+- Total PRs in this document: 43
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -75,19 +147,29 @@ Filter used in this pass: merged PRs whose titles or files matched `Qwen3.5`, `Q
 | 2026-06-13 | [#15185](https://github.com/NVIDIA/TensorRT-LLM/pull/15185) | merged | Qwen3.5 whitelist sharding and lm_head sharding | AutoDeploy sharding IR/tests |
 | 2026-06-26 | [#15543](https://github.com/NVIDIA/TensorRT-LLM/pull/15543) | merged | Add EPLB support for Qwen3.5 | MoE load balancer and B200/GB200 tests |
 | 2026-06-26 | [#15650](https://github.com/NVIDIA/TensorRT-LLM/pull/15650) | merged | [None][test] Add Qwen3.5-397B-A17B-NVFP4 B200 aggregated perf-sanity tests | `tests/scripts/perf-sanity/aggregated/qwen3_5_397b_fp4_blackwell.yaml` |
-| 2026-07-04 | [#14599](https://github.com/NVIDIA/TensorRT-LLM/pull/14599) | Qwen3.5 MoE VLM + MTP |
-| 2026-07-07 | [#15249](https://github.com/NVIDIA/TensorRT-LLM/pull/15249) | Qwen3.5 dense VLM |
+| 2026-07-04 | [#14599](https://github.com/NVIDIA/TensorRT-LLM/pull/14599) | merged | [TRTLLM-12500][feat] Add support for Qwen3.5 VL MoE (with the MTP fixes) | `tensorrt_llm/_torch/models/modeling_qwen3_5.py`, `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py`, `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl_moe.py` |
+| 2026-07-07 | [#15249](https://github.com/NVIDIA/TensorRT-LLM/pull/15249) | merged | [TRTLLM-13383][feat] Add support for Qwen3.5 VL Dense | `tensorrt_llm/_torch/models/modeling_qwen3_5.py`, `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py`, `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` |
 | 2026-07-08 | [#16065](https://github.com/NVIDIA/TensorRT-LLM/pull/16065) | merged | [https://nvbugs/6422332][fix] Keep SSM cache in weights dtype when ma… | `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl_moe.py`, `tensorrt_llm/_torch/pyexecutor/config_utils.py`, `tensorrt_llm/_torch/pyexecutor/model_loader.py` |
 | 2026-07-14 | [#16264](https://github.com/NVIDIA/TensorRT-LLM/pull/16264) | merged | [None][fix] Align dense Qwen3.5-VL SSM cache dtype test with #16065 semantics | `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` |
 | 2026-07-14 | [#16353](https://github.com/NVIDIA/TensorRT-LLM/pull/16353) | merged | [TRTLLM-14054][perf] Qwen3.5-VL: pass the inner LM's normalized model_config to the weight mapper | `tensorrt_llm/_torch/models/modeling_qwen3_5.py` |
-| 2026-07-21 | [#16469](https://github.com/NVIDIA/TensorRT-LLM/pull/16469) | fused QK norm + RoPE + gate |
-| 2026-07-24 | [#15194](https://github.com/NVIDIA/TensorRT-LLM/pull/15194) | fused AllReduce + Gemma RMSNorm |
+| 2026-07-21 | [#16469](https://github.com/NVIDIA/TensorRT-LLM/pull/16469) | merged | [TRTLLM-14352][perf] Fuse Qwen3.5/3.6 attention preprocessing (QK-nor… | `tensorrt_llm/_torch/models/modeling_qwen3_next.py`, `tensorrt_llm/_torch/modules/fused_ops/fused_qk_norm_rope_gate.py`, `tests/unittest/_torch/modules/fused_ops/test_fused_qk_norm_rope_gate.py` |
+| 2026-07-24 | [#15194](https://github.com/NVIDIA/TensorRT-LLM/pull/15194) | merged | [TRTLLM-13349][perf] Fuse gemma RMSNorm into AllReduce for Qwen3-Next/Qwen3.5… | `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py`, `tensorrt_llm/_torch/models/modeling_qwen3_next.py`, `tensorrt_llm/_torch/modules/fla/fused_sigmoid_gating_recurrent.py` |
 | 2026-07-29 | [#16936](https://github.com/NVIDIA/TensorRT-LLM/pull/16936) | merged | [None][fix] Fix Qwen3.5 weight-load memory growth and MTP CUTLASS fallback | `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py` |
 | 2026-07-31 | [#16642](https://github.com/NVIDIA/TensorRT-LLM/pull/16642) | merged | [TRTLLM-14497][feat] Add BF16/FP8 refit for qwen3.5_397b | `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py`, `tensorrt_llm/_torch/models/modeling_qwen3_5.py`, `tests/unittest/_torch/modeling/test_qwen3_5_partial_loading.py` |
 | 2026-08-10 | [#17293](https://github.com/NVIDIA/TensorRT-LLM/pull/17293) | merged | [https://nvbugs/6434512][fix] Select Marlin for Qwen3.5 MoE on Hopper | `tensorrt_llm/_torch/models/modeling_qwen3_5.py`, `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl_moe.py` |
 | 2026-08-11 | [#17433](https://github.com/NVIDIA/TensorRT-LLM/pull/17433) | merged | [None][fix] Qwen3.5 weight mapper for FP8 per-channel checkpoints | `tests/unittest/_torch/models/checkpoints/hf/test_qwen3_5_weight_mapper.py`, `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py` |
 | 2026-08-21 | [#17700](https://github.com/NVIDIA/TensorRT-LLM/pull/17700) | merged | [None][perf] Qwen3.5/3.8 wave-2: MoE, attention-DP, GDN replay, weight loading | `tensorrt_llm/_torch/models/modeling_qwen3_5.py`, `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl_moe.py` |
 | 2026-09-23 | [#19519](https://github.com/NVIDIA/TensorRT-LLM/pull/19519) | merged | [https://nvbugs/6771102][fix] Support Qwen3.5 global FP8 checkpoints | `tests/unittest/_torch/models/checkpoints/hf/test_qwen3_5_weight_mapper.py`, `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py` |
+| 2026-10-08 | [#19892](https://github.com/NVIDIA/TensorRT-LLM/pull/19892) | merged | [None][fix] route Qwen3.6/3.8 VLM checkpoints to the generic Qwen3.5 VLM wrapper | `tensorrt_llm/_torch/models/modeling_qwen3_5.py`, `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py`, `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` |
+| 2026-10-17 | [#20514](https://github.com/NVIDIA/TensorRT-LLM/pull/20514) | merged | [None][doc] Document Qwen3.5 GB300 agentic serving | `examples/configs/curated/qwen3.5-gb300-agentic-prefill.yaml`, `examples/configs/curated/qwen3.5-gb300-agentic-decode.yaml`, `examples/configs/curated/qwen3.5-gb300-agentic.env` |
+| 2026-11-01 | [#20815](https://github.com/NVIDIA/TensorRT-LLM/pull/20815) | merged | [None][perf] Qwen3.5 GB300: upstream the AgentX side-branch optimizations | `tensorrt_llm/_torch/models/modeling_qwen3_5.py`, `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_vl.py` |
+| 2026-11-07 | [#21434](https://github.com/NVIDIA/TensorRT-LLM/pull/21434) | merged | [#20969][fix] Qwen3.5/3.8: default dense NVFP4 checkpoints to Marlin on Ada/Hopper | `tensorrt_llm/_torch/models/modeling_qwen3_5.py`, `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` |
+| 2026-11-09 | [#21876](https://github.com/NVIDIA/TensorRT-LLM/pull/21876) | merged | [https://nvbugs/7061740][fix] Update Qwen3.5 checkpoint loader test API | `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` |
+| 2026-11-09 | [#21287](https://github.com/NVIDIA/TensorRT-LLM/pull/21287) | merged | [None][perf] Support FP8 rowwise GDN projections in Qwen3.5 and fuse their norm + per-token FP8 quantize | `tests/unittest/_torch/models/checkpoints/hf/test_qwen3_5_weight_mapper.py`, `tensorrt_llm/_torch/models/modeling_qwen3_5.py`, `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py` |
+| 2026-11-16 | [#21997](https://github.com/NVIDIA/TensorRT-LLM/pull/21997) | merged | [None][feat] Qwen3.5 GB300 round 2: decode/prefill kernels, KVCM2 remote tier, disagg GEN admission | `tensorrt_llm/_torch/models/modeling_qwen3_5.py`, `docs/source/deployment-guide/deployment-guide-for-qwen3.8-qwen3.5-on-trtllm.md` |
+| 2026-11-19 | [#22135](https://github.com/NVIDIA/TensorRT-LLM/pull/22135) | merged | [TRTLLM-14893][feat] Qualify the Qwen3.5 MoE vision-language root (CUTLASS BF16) for MX | `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_moe_vl.py`, `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_vl.py`, `tensorrt_llm/_torch/models/checkpoints/mx/model_loading.py` |
+| 2026-11-25 | [#22883](https://github.com/NVIDIA/TensorRT-LLM/pull/22883) | merged | [None][doc] Add Qwen3.5 GB300 AgentX serving with the remote KV cache | `examples/configs/curated/qwen3.5-gb300-agentx-dep8-prefill.yaml`, `examples/configs/curated/qwen3.5-gb300-agentx-tep8-prefill.yaml`, `examples/configs/curated/qwen3.5-gb300-agentx-tep16-prefill.yaml` |
+| 2026-12-05 | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) | merged | [None][feat] modeling_v2: Qwen3.8-27B-NVFP4 sm_120 tp1 target (qwen3_5) | `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha.cu`, `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4Template.h`, `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha_stdheaders.cuh` |
 
 ## Per-PR Diff Audit Cards
 
@@ -530,7 +612,6 @@ diff -- examples/configs/curated/qwen3.5.yaml
 - Reviewed files: `moe_load_balancer.py`, `test_llm_api_pytorch.py`, B200/GB200 test DB YAMLs
 - Risk and verification: record whether load balancing is enabled when comparing SGLang EP/EPLB behavior.
 
-
 ### PR #15650 - [None][test] Add Qwen3.5-397B-A17B-NVFP4 B200 aggregated perf-sanity tests
 
 - Link: https://github.com/NVIDIA/TensorRT-LLM/pull/15650
@@ -948,6 +1029,381 @@ diff -- tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py
   - tests: `tests/unittest/_torch/models/checkpoints/hf/test_qwen3_5_weight_mapper.py` modified +92/-2
   - runtime: `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py` modified +23/-17
 - Risk and verification: The diff ships test coverage in `tests/unittest/_torch/models/checkpoints/hf/test_qwen3_5_weight_mapper.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #19892 - [None][fix] route Qwen3.6/3.8 VLM checkpoints to the generic Qwen3.5 VLM wrapper
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/19892
+- Status/date: merged / 2026-10-08
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py`, `tensorrt_llm/_torch/models/modeling_qwen3_5.py`, `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py`; associated commits `2e2a3cb925ee`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +40/-456, 671 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/models/modeling_qwen3_5.py` modified +5/-5 (10 lines); hunks: -171,10 +171,10 @@ class Qwen35ConfigCompat:; -206,7 +206,7 @@ def _extract_text_config(config_dict: dict, require_text_con...; symbols: Qwen35ConfigCompat, normalize, _extract_text_config, touching `Qwen35ConfigCompat, normalize, _extract_text_config`; `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py` modified +0/-1 (1 lines); hunks: -21,7 +21,6; `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` modified +11/-4 (15 lines); hunks: -56,7 +56,7; -114,6 +114,7 @@ def _write_qwen35_dense_vl_config(tmp_path: Path) -> Path:; symbols: _write_qwen35_dense_vl_config, test_qwen35_dense_vl_resolves_mamba_ssm_cache_dtype, test_qwen35_dense_vl_resolves_model_and_mapper, touching `_write_qwen35_dense_vl_config, test_qwen35_dense_vl_resolves_mamba_ssm_cache_dtype, test_qwen35_dense_vl_resolves_model_and_mapper`.
+- Code diff details:
+  - `tensorrt_llm/_torch/models/modeling_qwen3_5.py` modified +5/-5 (10 lines); hunks: -171,10 +171,10 @@ class Qwen35ConfigCompat:; -206,7 +206,7 @@ def _extract_text_config(config_dict: dict, require_text_con...; symbols: Qwen35ConfigCompat, normalize, _extract_text_config
+  - `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py` modified +0/-1 (1 lines); hunks: -21,7 +21,6
+  - `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` modified +11/-4 (15 lines); hunks: -56,7 +56,7; -114,6 +114,7 @@ def _write_qwen35_dense_vl_config(tmp_path: Path) -> Path:; symbols: _write_qwen35_dense_vl_config, test_qwen35_dense_vl_resolves_mamba_ssm_cache_dtype, test_qwen35_dense_vl_resolves_model_and_mapper
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_qwen3_5.py
+@@ -171,10 +171,10 @@ class Qwen35ConfigCompat:
+-        `require_text_config=True` is used by the Qwen-Image-Bench composite
+-        checkpoint, which always nests its language model under `text_config`;
+-        it forces extraction of that nested config rather than falling back to
+-        treating the top-level dict as the text config.
++        `require_text_config=True` is used by composite checkpoints such as
++        MiniCPM-V 4.6, which always nest their language model under
+diff -- tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py
+@@ -21,7 +21,6 @@
+-@register_mapper("HF", "QwenImageBenchForConditionalGeneration")
+diff -- tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py
+@@ -56,7 +56,7 @@
+-def _write_qwen35_dense_vl_config(tmp_path: Path) -> Path:
++def _write_qwen35_dense_vl_config(tmp_path: Path, **extra_config) -> Path:
+@@ -114,6 +114,7 @@ def _write_qwen35_dense_vl_config(tmp_path: Path) -> Path:
++        **extra_config,
+@@ -173,11 +174,17 @@ def test_qwen35_dense_vl_resolves_mamba_ssm_cache_dtype(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/models/modeling_qwen3_5.py` modified +5/-5; `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py` modified +0/-1
+  - tests: `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` modified +11/-4
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #20514 - [None][doc] Document Qwen3.5 GB300 agentic serving
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/20514
+- Status/date: merged / 2026-10-17
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/source/deployment-guide/deployment-guide-for-qwen3.8-qwen3.5-on-trtllm.md`, `examples/configs/curated/qwen3.5-gb300-agentic-decode.yaml`, `examples/configs/curated/qwen3.5-gb300-agentic-prefill.yaml`, `examples/configs/curated/qwen3.5-gb300-agentic.env`; associated commits `5de29bb28f2c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +385/-0, 395 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `examples/configs/curated/qwen3.5-gb300-agentic-prefill.yaml` added +73/-0 (73 lines); hunks: -0,0 +1,73; `examples/configs/curated/qwen3.5-gb300-agentic-decode.yaml` added +55/-0 (55 lines); hunks: -0,0 +1,55; `examples/configs/curated/qwen3.5-gb300-agentic.env` added +17/-0 (17 lines); hunks: -0,0 +1,17; `docs/source/deployment-guide/deployment-guide-for-qwen3.8-qwen3.5-on-trtllm.md` modified +240/-0 (240 lines); hunks: -158,6 +158,246 @@ Qwen3.8 and Qwen3.5 both use the `qwen3_5` reasoning parse....
+- Code diff details:
+  - `examples/configs/curated/qwen3.5-gb300-agentic-prefill.yaml` added +73/-0 (73 lines); hunks: -0,0 +1,73
+  - `examples/configs/curated/qwen3.5-gb300-agentic-decode.yaml` added +55/-0 (55 lines); hunks: -0,0 +1,55
+  - `examples/configs/curated/qwen3.5-gb300-agentic.env` added +17/-0 (17 lines); hunks: -0,0 +1,17
+  - `docs/source/deployment-guide/deployment-guide-for-qwen3.8-qwen3.5-on-trtllm.md` modified +240/-0 (240 lines); hunks: -158,6 +158,246 @@ Qwen3.8 and Qwen3.5 both use the `qwen3_5` reasoning parse...
+- Key code excerpts:
+
+```diff
+diff -- examples/configs/curated/qwen3.5-gb300-agentic-prefill.yaml
+@@ -0,0 +1,73 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++attention_dp_config:
++  kv_cache_routing_conversation_affinity: true
++cache_transceiver_config:
++  backend: NIXL
+diff -- examples/configs/curated/qwen3.5-gb300-agentic-decode.yaml
+@@ -0,0 +1,55 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++cache_transceiver_config:
++  backend: NIXL
++  kv_transfer_sender_future_timeout_ms: 20
++  kv_transfer_timeout_ms: 600000
+diff -- examples/configs/curated/qwen3.5-gb300-agentic.env
+@@ -0,0 +1,17 @@
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `examples/configs/curated/qwen3.5-gb300-agentic-prefill.yaml` added +73/-0; `examples/configs/curated/qwen3.5-gb300-agentic-decode.yaml` added +55/-0; `examples/configs/curated/qwen3.5-gb300-agentic.env` added +17/-0; `docs/source/deployment-guide/deployment-guide-for-qwen3.8-qwen3.5-on-trtllm.md` modified +240/-0
+- Risk and verification: The matched documentation or recipe is in `examples/configs/curated/qwen3.5-gb300-agentic-prefill.yaml`, `examples/configs/curated/qwen3.5-gb300-agentic-decode.yaml`, `examples/configs/curated/qwen3.5-gb300-agentic.env`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #20815 - [None][perf] Qwen3.5 GB300: upstream the AgentX side-branch optimizations
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/20815
+- Status/date: merged / 2026-11-01
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_qwen3_5.py`, `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_vl.py`; associated commits `5d86481f60bd`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 223 files, +29353/-836, 31775 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/models/modeling_qwen3_5.py` modified +11/-0 (11 lines); hunks: -744,6 +744,8 @@ class _Qwen3_5VLModel(Qwen3VLModelBase):; -784,6 +786,15 @@ def multimodal_data_device_paths(self) -> List[str]:; symbols: _Qwen3_5VLModel, get_model_defaults, multimodal_data_device_paths, prepare_mrope_config, touching `_Qwen3_5VLModel, get_model_defaults, multimodal_data_device_paths`; `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_vl.py` modified +0/-1 (1 lines); hunks: -501,7 +501,6 @@ def test_qwen3_5_vl_profile_qualifies_tp2_rank_lifecycle(; symbols: test_qwen3_5_vl_profile_qualifies_tp2_rank_lifecycle, touching `test_qwen3_5_vl_profile_qualifies_tp2_rank_lifecycle`.
+- Code diff details:
+  - `tensorrt_llm/_torch/models/modeling_qwen3_5.py` modified +11/-0 (11 lines); hunks: -744,6 +744,8 @@ class _Qwen3_5VLModel(Qwen3VLModelBase):; -784,6 +786,15 @@ def multimodal_data_device_paths(self) -> List[str]:; symbols: _Qwen3_5VLModel, get_model_defaults, multimodal_data_device_paths, prepare_mrope_config
+  - `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_vl.py` modified +0/-1 (1 lines); hunks: -501,7 +501,6 @@ def test_qwen3_5_vl_profile_qualifies_tp2_rank_lifecycle(; symbols: test_qwen3_5_vl_profile_qualifies_tp2_rank_lifecycle
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_qwen3_5.py
+@@ -744,6 +744,8 @@ class _Qwen3_5VLModel(Qwen3VLModelBase):
++    # The inner Qwen3.5 decoder implements them (see Qwen3NextForCausalLM).
++    model_specific_llm_args = Qwen3NextForCausalLM.model_specific_llm_args
+@@ -784,6 +786,15 @@ def multimodal_data_device_paths(self) -> List[str]:
++    def prepare_mrope_config(
++        self, multimodal_params, num_generation_requests, position_ids, **kwargs
++    ):
+diff -- tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_vl.py
+@@ -501,7 +501,6 @@ def test_qwen3_5_vl_profile_qualifies_tp2_rank_lifecycle(
+-    monkeypatch.setattr(modeling_qwen3_next_mod, "MoEAllReduce", AllReduceStub)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/models/modeling_qwen3_5.py` modified +11/-0
+  - tests: `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_vl.py` modified +0/-1
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_vl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #21434 - [#20969][fix] Qwen3.5/3.8: default dense NVFP4 checkpoints to Marlin on Ada/Hopper
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/21434
+- Status/date: merged / 2026-11-07
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_qwen3_5.py`, `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py`; associated commits `bcb64e145964`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +196/-23, 267 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/models/modeling_qwen3_5.py` modified +24/-21 (45 lines); hunks: -61,25 +61,28; -717,6 +720,10 @@ def __init__(self, model_config):; symbols: _get_qwen35_moe_model_defaults, _use_nvfp4_marlin, _get_qwen35_dense_model_defaults, __init__, touching `_get_qwen35_moe_model_defaults, _use_nvfp4_marlin, _get_qwen35_dense_model_defaults`; `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` modified +172/-2 (174 lines); hunks: -18,7 +18,7; -31,9 +31,19; symbols: test_qwen35_dense_vl_resolves_model_and_mapper, test_qwen35_dense_model_defaults, test_qwen35_dense_model_defaults_keep_explicit_backends, _qwen38_layers, touching `test_qwen35_dense_vl_resolves_model_and_mapper, test_qwen35_dense_model_defaults, test_qwen35_dense_model_defaults_keep_explicit_backends`.
+- Code diff details:
+  - `tensorrt_llm/_torch/models/modeling_qwen3_5.py` modified +24/-21 (45 lines); hunks: -61,25 +61,28; -717,6 +720,10 @@ def __init__(self, model_config):; symbols: _get_qwen35_moe_model_defaults, _use_nvfp4_marlin, _get_qwen35_dense_model_defaults, __init__
+  - `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` modified +172/-2 (174 lines); hunks: -18,7 +18,7; -31,9 +31,19; symbols: test_qwen35_dense_vl_resolves_model_and_mapper, test_qwen35_dense_model_defaults, test_qwen35_dense_model_defaults_keep_explicit_backends, _qwen38_layers
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_qwen3_5.py
+@@ -61,25 +61,28 @@
+-def _get_qwen35_moe_model_defaults(llm_args: "TorchLlmArgs") -> dict:
+-    """Return Marlin defaults for Qwen3.5 MoE with NVFP4 experts on Ada/Hopper."""
+-    defaults = Qwen3NextForCausalLM.get_model_defaults(llm_args)
++def _use_nvfp4_marlin(llm_args: "TorchLlmArgs") -> bool:
+-    if getattr(quant_config, "quant_algo", None) in (
++    return getattr(quant_config, "quant_algo", None) in (
+diff -- tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py
+@@ -18,7 +18,7 @@
+-from tensorrt_llm._torch.models import Qwen3_5VLModel
++from tensorrt_llm._torch.models import Qwen3_5ForCausalLM, Qwen3_5VLModel
+@@ -31,9 +31,19 @@
+-from tensorrt_llm._torch.pyexecutor.model_loader import validate_and_set_mamba_ssm_cache_dtype
++from tensorrt_llm._torch.pyexecutor.model_loader import ModelLoader as TorchModelLoader
++from tensorrt_llm._torch.pyexecutor.model_loader import (
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/models/modeling_qwen3_5.py` modified +24/-21
+  - tests: `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` modified +172/-2
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #21876 - [https://nvbugs/7061740][fix] Update Qwen3.5 checkpoint loader test API
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/21876
+- Status/date: merged / 2026-11-09
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py`; associated commits `769cdb1b7865`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +2/-2, 18 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` modified +2/-2 (4 lines); hunks: -33,7 +33,7; -345,7 +345,7 @@ def test_qwen38_nvfp4_checkpoint_load_applies_hopper_defaults(; symbols: test_qwen38_nvfp4_checkpoint_load_applies_hopper_defaults, touching `test_qwen38_nvfp4_checkpoint_load_applies_hopper_defaults`.
+- Code diff details:
+  - `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` modified +2/-2 (4 lines); hunks: -33,7 +33,7; -345,7 +345,7 @@ def test_qwen38_nvfp4_checkpoint_load_applies_hopper_defaults(; symbols: test_qwen38_nvfp4_checkpoint_load_applies_hopper_defaults
+- Key code excerpts:
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py
+@@ -33,7 +33,7 @@
+-    _construct_checkpoint_loader,
++    construct_checkpoint_loader,
+@@ -345,7 +345,7 @@ def test_qwen38_nvfp4_checkpoint_load_applies_hopper_defaults(
+-    checkpoint_loader = _construct_checkpoint_loader(
++    checkpoint_loader = construct_checkpoint_loader(
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` modified +2/-2
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #21287 - [None][perf] Support FP8 rowwise GDN projections in Qwen3.5 and fuse their norm + per-token FP8 quantize
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/21287
+- Status/date: merged / 2026-11-09
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py`, `tensorrt_llm/_torch/models/modeling_qwen3_5.py`, `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py`, `tests/unittest/_torch/models/checkpoints/hf/test_qwen3_5_weight_mapper.py`; associated commits `85fe425c45e2`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 13 files, +620/-40, 886 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/unittest/_torch/models/checkpoints/hf/test_qwen3_5_weight_mapper.py` modified +62/-0 (62 lines); hunks: -472,3 +472,65 @@ def test_modelopt_fp8_excluded_linear_attention_falls_back_...; symbols: test_modelopt_fp8_excluded_linear_attention_falls_back_to_bf16, test_modelopt_fp8_per_channel_linear_attention, touching `test_modelopt_fp8_excluded_linear_attention_falls_back_to_bf16, test_modelopt_fp8_per_channel_linear_attention`; `tensorrt_llm/_torch/models/modeling_qwen3_5.py` modified +17/-16 (33 lines); hunks: -556,20 +556,19 @@ def _normalize_qwen35_quant_config_dict(; -624,7 +623,11 @@ def _normalize_qwen35_quant_config_dict(; symbols: _normalize_qwen35_quant_config_dict, touching `_normalize_qwen35_quant_config_dict`; `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py` modified +13/-1 (14 lines); hunks: -543,13 +543,22 @@ def _dequantize_linear_attn_fp8_per_tensor(self, weights:...; -558,6 +567,9 @@ def _dequantize_linear_attn_fp8_per_tensor(self, weights: di...; symbols: _dequantize_linear_attn_fp8_per_tensor, touching `_dequantize_linear_attn_fp8_per_tensor`; `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` modified +45/-4 (49 lines); hunks: -385,6 +385,42 @@ def test_qwen35_dense_vl_normalizes_native_nvfp4_mlp_paths(...; -542,17 +578,22 @@ def test_qwen35_mapper_dequantizes_lm_head_nvfp4_by_scale_...; symbols: test_qwen35_dense_vl_normalizes_native_nvfp4_mlp_paths, test_qwen35_fuses_fp8_linear_attn_in_proj_entries, test_qwen35_mapper_dequantizes_lm_head_nvfp4_by_scale_shape, test_qwen35_dense_vl_leaves_fp8_mlp_paths_unchanged, touching `test_qwen35_dense_vl_normalizes_native_nvfp4_mlp_paths, test_qwen35_fuses_fp8_linear_attn_in_proj_entries, test_qwen35_mapper_dequantizes_lm_head_nvfp4_by_scale_shape`.
+- Code diff details:
+  - `tests/unittest/_torch/models/checkpoints/hf/test_qwen3_5_weight_mapper.py` modified +62/-0 (62 lines); hunks: -472,3 +472,65 @@ def test_modelopt_fp8_excluded_linear_attention_falls_back_...; symbols: test_modelopt_fp8_excluded_linear_attention_falls_back_to_bf16, test_modelopt_fp8_per_channel_linear_attention
+  - `tensorrt_llm/_torch/models/modeling_qwen3_5.py` modified +17/-16 (33 lines); hunks: -556,20 +556,19 @@ def _normalize_qwen35_quant_config_dict(; -624,7 +623,11 @@ def _normalize_qwen35_quant_config_dict(; symbols: _normalize_qwen35_quant_config_dict
+  - `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py` modified +13/-1 (14 lines); hunks: -543,13 +543,22 @@ def _dequantize_linear_attn_fp8_per_tensor(self, weights:...; -558,6 +567,9 @@ def _dequantize_linear_attn_fp8_per_tensor(self, weights: di...; symbols: _dequantize_linear_attn_fp8_per_tensor
+  - `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` modified +45/-4 (49 lines); hunks: -385,6 +385,42 @@ def test_qwen35_dense_vl_normalizes_native_nvfp4_mlp_paths(...; -542,17 +578,22 @@ def test_qwen35_mapper_dequantizes_lm_head_nvfp4_by_scale_...; symbols: test_qwen35_dense_vl_normalizes_native_nvfp4_mlp_paths, test_qwen35_fuses_fp8_linear_attn_in_proj_entries, test_qwen35_mapper_dequantizes_lm_head_nvfp4_by_scale_shape, test_qwen35_dense_vl_leaves_fp8_mlp_paths_unchanged
+- Key code excerpts:
+
+```diff
+diff -- tests/unittest/_torch/models/checkpoints/hf/test_qwen3_5_weight_mapper.py
+@@ -472,3 +472,65 @@ def test_modelopt_fp8_excluded_linear_attention_falls_back_to_bf16() -> None:
++@pytest.mark.parametrize("tp_size", [1, 2])
++def test_modelopt_fp8_per_channel_linear_attention(tp_size: int) -> None:
++    # Per-channel FP8 in_proj_qkv / in_proj_z: 1-D per-row weight scales, no input scales.
++    checkpoint_prefix = "model.language_model.layers.0.linear_attn"
++    qkv_rows = _Q_ROWS * 2 + _V_ROWS
++    # Each row's scale equals its value, so packed rows and scales must stay paired.
+diff -- tensorrt_llm/_torch/models/modeling_qwen3_5.py
+@@ -556,20 +556,19 @@ def _normalize_qwen35_quant_config_dict(
+-    entries with 32-element blocks are rejected before promotion. Dense MLP keys are
+-    additionally re-pathed to the doubled ``.mlp.mlp.`` form to match the
+-    ``_DenseMlpAdapter`` runtime module tree. Other W4A16_NVFP4 modules retain
++    entries with 32-element blocks are rejected before promotion. Dense MLP keys of
++    every quant algorithm are re-pathed to the doubled ``.mlp.mlp.`` form to match
++    the ``_DenseMlpAdapter`` runtime module tree. Other W4A16_NVFP4 modules retain
+diff -- tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py
+@@ -543,13 +543,22 @@ def _dequantize_linear_attn_fp8_per_tensor(self, weights: dict) -> dict:
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/unittest/_torch/models/checkpoints/hf/test_qwen3_5_weight_mapper.py` modified +62/-0; `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` modified +45/-4
+  - runtime: `tensorrt_llm/_torch/models/modeling_qwen3_5.py` modified +17/-16; `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py` modified +13/-1
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/models/checkpoints/hf/test_qwen3_5_weight_mapper.py`, `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #21997 - [None][feat] Qwen3.5 GB300 round 2: decode/prefill kernels, KVCM2 remote tier, disagg GEN admission
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/21997
+- Status/date: merged / 2026-11-16
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/source/deployment-guide/deployment-guide-for-qwen3.8-qwen3.5-on-trtllm.md`, `tensorrt_llm/_torch/models/modeling_qwen3_5.py`; associated commits `c654904a47d3`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 294 files, +45024/-1750, 55967 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/models/modeling_qwen3_5.py` modified +5/-0 (5 lines); hunks: -706,6 +706,9 @@ class Qwen3_5MoeForCausalLM(Qwen3NextForCausalLM):; -727,6 +730,8 @@ class Qwen3_5ForCausalLM(Qwen3NextForCausalLM):; symbols: Qwen3_5MoeForCausalLM, that, get_model_defaults, Qwen3_5ForCausalLM, touching `Qwen3_5MoeForCausalLM, that, get_model_defaults`; `docs/source/deployment-guide/deployment-guide-for-qwen3.8-qwen3.5-on-trtllm.md` modified +17/-0 (17 lines); hunks: -210,6 +210,15 @@ source system has 840 GiB of host memory per four-GPU node....; -304,6 +313,14 @@ mpirun --allow-run-as-root -np 2 --bind-to none \.
+- Code diff details:
+  - `tensorrt_llm/_torch/models/modeling_qwen3_5.py` modified +5/-0 (5 lines); hunks: -706,6 +706,9 @@ class Qwen3_5MoeForCausalLM(Qwen3NextForCausalLM):; -727,6 +730,8 @@ class Qwen3_5ForCausalLM(Qwen3NextForCausalLM):; symbols: Qwen3_5MoeForCausalLM, that, get_model_defaults, Qwen3_5ForCausalLM
+  - `docs/source/deployment-guide/deployment-guide-for-qwen3.8-qwen3.5-on-trtllm.md` modified +17/-0 (17 lines); hunks: -210,6 +210,15 @@ source system has 840 GiB of host memory per four-GPU node....; -304,6 +313,14 @@ mpirun --allow-run-as-root -np 2 --bind-to none \
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_qwen3_5.py
+@@ -706,6 +706,9 @@ class Qwen3_5MoeForCausalLM(Qwen3NextForCausalLM):
++    prefill_kernels = True
++    decode_kernels = True
+@@ -727,6 +730,8 @@ class Qwen3_5ForCausalLM(Qwen3NextForCausalLM):
++    decode_kernels = True
+diff -- docs/source/deployment-guide/deployment-guide-for-qwen3.8-qwen3.5-on-trtllm.md
+@@ -210,6 +210,15 @@ source system has 840 GiB of host memory per four-GPU node. A fully occupied
++These profiles do not use the
++[remote KV cache level](../features/kvcache.md#remote-cache-level-in-donated-host-memory-prototype).
++If you add it, every rank with `remote_cache_config.donor.size` also holds that
++many bytes of host memory for the life of its process, on top of its
++`host_cache_size`. For example, decode ranks that donate 100 GiB each on a full
++four-rank node with 128 GiB host caches use 912 GiB, which exceeds the 840 GiB of
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/models/modeling_qwen3_5.py` modified +5/-0
+  - docs: `docs/source/deployment-guide/deployment-guide-for-qwen3.8-qwen3.5-on-trtllm.md` modified +17/-0
+- Risk and verification: Runtime changes concentrate in `tensorrt_llm/_torch/models/modeling_qwen3_5.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #22135 - [TRTLLM-14893][feat] Qualify the Qwen3.5 MoE vision-language root (CUTLASS BF16) for MX
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/22135
+- Status/date: merged / 2026-11-19
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_moe_vl.py`, `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_vl.py`; associated commits `5e5f6813dcb2`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 9 files, +1143/-33, 1333 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_moe_vl.py` added +973/-0 (973 lines); hunks: -0,0 +1,973; symbols: _UnqualifiedQwen3_5MoeVLModel, _tiny_moe_hf_config_dict, _write_tiny_moe_checkpoint_config, _tiny_moe_vl_model, touching `_UnqualifiedQwen3_5MoeVLModel, _tiny_moe_hf_config_dict, _write_tiny_moe_checkpoint_config`; `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_vl.py` modified +1/-1 (2 lines); hunks: -631,7 +631,7 @@ def test_qwen3_5_vl_profile_matches_its_exact_identity() ->...; symbols: test_qwen3_5_vl_profile_matches_its_exact_identity, touching `test_qwen3_5_vl_profile_matches_its_exact_identity`; `tensorrt_llm/_torch/models/checkpoints/mx/model_loading.py` modified +22/-0 (22 lines); hunks: -33,6 +33,7; -144,6 +145,14; symbols: _with_fp8_block_scale_weights, touching `_with_fp8_block_scale_weights`; `tensorrt_llm/_torch/weight_sharing/post_transform_profiles.py` modified +14/-0 (14 lines); hunks: -915,3 +915,17 @@ def qualify(; symbols: qualify, touching `qualify`.
+- Code diff details:
+  - `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_moe_vl.py` added +973/-0 (973 lines); hunks: -0,0 +1,973; symbols: _UnqualifiedQwen3_5MoeVLModel, _tiny_moe_hf_config_dict, _write_tiny_moe_checkpoint_config, _tiny_moe_vl_model
+  - `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_vl.py` modified +1/-1 (2 lines); hunks: -631,7 +631,7 @@ def test_qwen3_5_vl_profile_matches_its_exact_identity() ->...; symbols: test_qwen3_5_vl_profile_matches_its_exact_identity
+  - `tensorrt_llm/_torch/models/checkpoints/mx/model_loading.py` modified +22/-0 (22 lines); hunks: -33,6 +33,7; -144,6 +145,14; symbols: _with_fp8_block_scale_weights
+  - `tensorrt_llm/_torch/weight_sharing/post_transform_profiles.py` modified +14/-0 (14 lines); hunks: -915,3 +915,17 @@ def qualify(; symbols: qualify
+  - `tensorrt_llm/_torch/weight_sharing/__init__.py` modified +2/-0 (2 lines); hunks: -25,6 +25,7; -79,6 +80,7
+- Key code excerpts:
+
+```diff
+diff -- tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_moe_vl.py
+@@ -0,0 +1,973 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+diff -- tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_vl.py
+@@ -631,7 +631,7 @@ def test_qwen3_5_vl_profile_matches_its_exact_identity() -> None:
+-            PostTransformQualificationReason.ROOT_MODEL_CLASS_NOT_REGISTERED,
++            PostTransformQualificationReason.ARCHITECTURE_NOT_REGISTERED,
+diff -- tensorrt_llm/_torch/models/checkpoints/mx/model_loading.py
+@@ -33,6 +33,7 @@
++    QWEN3_5_MOE_VL_CUTLASS_POST_TRANSFORM_LAYOUT_ABI_V1,
+@@ -144,6 +145,14 @@
++# The Qwen3.5 MoE vision-language root realizes the Qwen3.5 vision-language
++# runtime (interleaved M-RoPE through the fused QK-norm/RoPE kernel) over the
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_moe_vl.py` added +973/-0; `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_vl.py` modified +1/-1
+  - runtime: `tensorrt_llm/_torch/models/checkpoints/mx/model_loading.py` modified +22/-0; `tensorrt_llm/_torch/weight_sharing/post_transform_profiles.py` modified +14/-0; `tensorrt_llm/_torch/weight_sharing/__init__.py` modified +2/-0
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_moe_vl.py`, `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_vl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #22883 - [None][doc] Add Qwen3.5 GB300 AgentX serving with the remote KV cache
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/22883
+- Status/date: merged / 2026-11-25
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/source/deployment-guide/deployment-guide-for-qwen3.8-qwen3.5-on-trtllm.md`, `examples/configs/curated/qwen3.5-gb300-agentx-dep8-decode.yaml`, `examples/configs/curated/qwen3.5-gb300-agentx-dep8-prefill.yaml`, `examples/configs/curated/qwen3.5-gb300-agentx-tep16-decode.yaml`, `examples/configs/curated/qwen3.5-gb300-agentx-tep16-prefill.yaml` and 8 files; associated commits `52b1602f3558`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 9 files, +975/-0, 1003 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `examples/configs/curated/qwen3.5-gb300-agentx-dep8-prefill.yaml` added +109/-0 (109 lines); hunks: -0,0 +1,109; `examples/configs/curated/qwen3.5-gb300-agentx-tep8-prefill.yaml` added +107/-0 (107 lines); hunks: -0,0 +1,107; `examples/configs/curated/qwen3.5-gb300-agentx-tep16-prefill.yaml` added +97/-0 (97 lines); hunks: -0,0 +1,97; `examples/configs/curated/qwen3.5-gb300-agentx-tep8-decode.yaml` added +83/-0 (83 lines); hunks: -0,0 +1,83.
+- Code diff details:
+  - `examples/configs/curated/qwen3.5-gb300-agentx-dep8-prefill.yaml` added +109/-0 (109 lines); hunks: -0,0 +1,109
+  - `examples/configs/curated/qwen3.5-gb300-agentx-tep8-prefill.yaml` added +107/-0 (107 lines); hunks: -0,0 +1,107
+  - `examples/configs/curated/qwen3.5-gb300-agentx-tep16-prefill.yaml` added +97/-0 (97 lines); hunks: -0,0 +1,97
+  - `examples/configs/curated/qwen3.5-gb300-agentx-tep8-decode.yaml` added +83/-0 (83 lines); hunks: -0,0 +1,83
+  - `examples/configs/curated/qwen3.5-gb300-agentx-dep8-decode.yaml` added +75/-0 (75 lines); hunks: -0,0 +1,75
+- Key code excerpts:
+
+```diff
+diff -- examples/configs/curated/qwen3.5-gb300-agentx-dep8-prefill.yaml
+@@ -0,0 +1,109 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++# TEP2 prefill worker with MTP1 that claims a remote KV cache level over the NIXL
++# transport. Pair with qwen3.5-gb300-agentx-dep8-decode.yaml.
++allreduce_strategy: TWOSHOT
++attention_dp_config:
+diff -- examples/configs/curated/qwen3.5-gb300-agentx-tep8-prefill.yaml
+@@ -0,0 +1,107 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++# TEP2 prefill worker with MTP1 that claims a remote KV cache level over the fabric
++# transport. Pair with qwen3.5-gb300-agentx-tep8-decode.yaml.
++allreduce_strategy: TWOSHOT
++attention_dp_config:
+diff -- examples/configs/curated/qwen3.5-gb300-agentx-tep16-prefill.yaml
+@@ -0,0 +1,97 @@
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `examples/configs/curated/qwen3.5-gb300-agentx-dep8-prefill.yaml` added +109/-0; `examples/configs/curated/qwen3.5-gb300-agentx-tep8-prefill.yaml` added +107/-0; `examples/configs/curated/qwen3.5-gb300-agentx-tep16-prefill.yaml` added +97/-0; `examples/configs/curated/qwen3.5-gb300-agentx-tep8-decode.yaml` added +83/-0; `examples/configs/curated/qwen3.5-gb300-agentx-dep8-decode.yaml` added +75/-0; `examples/configs/curated/qwen3.5-gb300-agentx-tep16-decode.yaml` added +61/-0
+- Risk and verification: The matched documentation or recipe is in `examples/configs/curated/qwen3.5-gb300-agentx-dep8-prefill.yaml`, `examples/configs/curated/qwen3.5-gb300-agentx-tep8-prefill.yaml`, `examples/configs/curated/qwen3.5-gb300-agentx-tep16-prefill.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #22204 - [None][feat] modeling_v2: Qwen3.8-27B-NVFP4 sm_120 tp1 target (qwen3_5)
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/22204
+- Status/date: merged / 2026-12-05
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/source/deployment-guide/deployment-guide-for-qwen3.8-qwen3.5-on-trtllm.md`, `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/__init__.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/csrc/CMakeLists.txt`, `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/README.md`, `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/__init__.py` and 142 files; associated commits `f57e776f97ca`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 164 files, +31913/-23, 28072 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha.cu` added +4239/-0 (4239 lines); `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4Template.h` added +2329/-0 (2329 lines); hunks: -0,0 +1,2329; `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha_stdheaders.cuh` added +1298/-0 (1298 lines); hunks: -0,0 +1,1298; symbols: numeric_limits, T, touching `numeric_limits, T`; `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/modeling.py` added +1184/-0 (1184 lines); hunks: -0,0 +1,1184; symbols: _ProjectionRows, _in_rows, _step_args, _Bound, touching `_ProjectionRows, _in_rows, _step_args`.
+- Code diff details:
+  - `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha.cu` added +4239/-0 (4239 lines)
+  - `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4Template.h` added +2329/-0 (2329 lines); hunks: -0,0 +1,2329
+  - `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha_stdheaders.cuh` added +1298/-0 (1298 lines); hunks: -0,0 +1,1298; symbols: numeric_limits, T
+  - `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/modeling.py` added +1184/-0 (1184 lines); hunks: -0,0 +1,1184; symbols: _ProjectionRows, _in_rows, _step_args, _Bound
+  - `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/utils.cuh` added +1134/-0 (1134 lines); hunks: -0,0 +1,1134; symbols: Timer
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4Template.h
+@@ -0,0 +1,2329 @@
++/*
++ * SPDX-FileCopyrightText: Copyright (c) 2022-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++ * SPDX-License-Identifier: Apache-2.0
++ *
++ * Licensed under the Apache License, Version 2.0 (the "License");
++ * you may not use this file except in compliance with the License.
+diff -- tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha_stdheaders.cuh
+@@ -0,0 +1,1298 @@
++/*
++ * SPDX-FileCopyrightText: Copyright (c) 2024-2025 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++ * SPDX-License-Identifier: Apache-2.0
++ *
++ * Licensed under the Apache License, Version 2.0 (the "License");
++ * you may not use this file except in compliance with the License.
+diff -- tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/modeling.py
+@@ -0,0 +1,1184 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha.cu` added +4239/-0; `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4Template.h` added +2329/-0; `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha_stdheaders.cuh` added +1298/-0; `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/modeling.py` added +1184/-0; `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/utils.cuh` added +1134/-0; `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/fmhaSm120NoloopTiled.cuh` added +1019/-0
+- Risk and verification: Runtime changes concentrate in `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha.cu`, `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4Template.h`, `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha_stdheaders.cuh`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

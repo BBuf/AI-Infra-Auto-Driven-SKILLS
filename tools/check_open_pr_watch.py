@@ -43,6 +43,14 @@ DEFAULT_TERMS = [
     "MiniMax-H3",
     "Inkling",
     "Unlimited OCR",
+    "Muse Spark",
+    "Muse Glimmer",
+    "MiniCPM",
+    "Reflection Beam",
+    "LFM2",
+    "LFM3",
+    "Mistral Large 4",
+    "Intern-S2",
     "GLM-5",
     "GLM-5.2",
     "GLM-5.3",
@@ -88,18 +96,24 @@ def run(cmd: list[str]) -> str:
 
 
 def gh_search_open_prs(repo: str, _terms: list[str], per_page: int) -> list[dict[str, Any]]:
-    pages = json.loads(
-        run(
-            [
-                "gh",
-                "api",
-                f"/repos/{repo}/pulls?state=open&sort=created&direction=asc&per_page={per_page}",
-                "--paginate",
-                "--slurp",
-            ]
-        )
-    )
-    return [item for page in pages for item in page]
+    owner, name = repo.split("/", 1)
+    query = """
+        query($owner: String!, $name: String!, $size: Int!, $endCursor: String) {
+          repository(owner: $owner, name: $name) {
+            pullRequests(states: OPEN, first: $size, after: $endCursor,
+                         orderBy: {field: CREATED_AT, direction: ASC}) {
+              nodes { number title body html_url: url updated_at: updatedAt }
+              pageInfo { hasNextPage endCursor }
+            }
+          }
+        }
+    """
+    pages = json.loads(run([
+        "gh", "api", "graphql", "--paginate", "--slurp",
+        "-f", f"query={query}", "-f", f"owner={owner}", "-f", f"name={name}",
+        "-F", f"size={per_page}",
+    ]))
+    return [item for page in pages for item in page["data"]["repository"]["pullRequests"]["nodes"]]
 
 
 def http_fetch_open_prs(repo: str, per_page: int) -> list[dict[str, Any]]:
@@ -183,7 +197,7 @@ def collect_watch_items(
                 failures.append(message)
                 print(f"warning: skipped {message}", file=sys.stderr)
                 continue
-            print(f"warning: used anonymous REST fallback for {repo}: {exc}", file=sys.stderr)
+            print(f"warning: used REST fallback for {repo}: {exc}", file=sys.stderr)
         for item in repo_items:
             terms_matched = matched_terms_for_item(item, terms)
             if not terms_matched:
@@ -209,7 +223,9 @@ def collect_watch_items(
     return sorted(watch_items, key=lambda item: (item.repo.lower(), item.number))
 
 
-def render_markdown(items: list[WatchItem], *, generated_on: str) -> str:
+def render_markdown(
+    items: list[WatchItem], *, generated_on: str, preview_per_repo: int | None = None
+) -> str:
     lines = [
         "# Open PR Watch",
         "",
@@ -226,18 +242,32 @@ def render_markdown(items: list[WatchItem], *, generated_on: str) -> str:
         lines.extend(["No open PRs matched the configured watch terms.", ""])
         return "\n".join(lines)
 
+    if preview_per_repo is not None:
+        lines.extend([
+            f"The scan found {len(items):,} matching open PRs. Each section shows up to "
+            f"{preview_per_repo}, ordered by update date and then PR number, newest first.",
+            "Run `python3 tools/check_open_pr_watch.py --output /tmp/open-pr-watch.md` "
+            "from the repository root for the full live inventory.",
+            "",
+        ])
     for repo in repos:
+        candidates = [item for item in items if item.repo == repo]
+        heading = f"## {repo}"
+        if preview_per_repo is not None:
+            heading += f" ({len(candidates):,} matches)"
+            candidates = sorted(candidates, key=lambda item: (item.updated_at, item.number),
+                                reverse=True)[:preview_per_repo]
         lines.extend(
             [
-                f"## {repo}",
+                heading,
                 "",
                 "| PR | Updated | Matched terms | Title |",
                 "| --- | --- | --- | --- |",
             ]
         )
-        for item in [candidate for candidate in items if candidate.repo == repo]:
+        for item in candidates:
             terms = ", ".join(f"`{term}`" for term in item.terms)
-            title = item.title.replace("|", "\\|")
+            title = " ".join(item.title.split()).replace("|", "\\|")
             lines.append(f"| [#{item.number}]({item.url}) | {item.updated_at} | {terms} | {title} |")
         lines.append("")
     return "\n".join(lines)
@@ -269,11 +299,15 @@ def main() -> None:
         choices=range(1, 101),
         metavar="1..100",
         default=100,
-        help="REST page size; all pages are read (--per-term-limit is a legacy alias)",
+        help="API page size; all pages are read (--per-term-limit is a legacy alias)",
     )
     parser.add_argument("--format", choices=("markdown", "json"), default="markdown")
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--preview-per-repo", type=int, help="Limit displayed rows per repository in Markdown after the full scan")
     args = parser.parse_args()
+
+    if args.preview_per_repo is not None and (args.preview_per_repo < 1 or args.format != "markdown"):
+        parser.error("--preview-per-repo requires Markdown and a positive row count")
 
     repo_keys = args.repo or list(DEFAULT_REPOS)
     repos = {key: DEFAULT_REPOS[key] for key in repo_keys}
@@ -282,7 +316,7 @@ def main() -> None:
         items = collect_watch_items(repos, terms, args.page_size)
     except RuntimeError as exc:
         parser.exit(2, f"error: {exc}\n")
-    text = render_json(items) if args.format == "json" else render_markdown(items, generated_on=date.today().isoformat())
+    text = render_json(items) if args.format == "json" else render_markdown(items, generated_on=date.today().isoformat(), preview_per_repo=args.preview_per_repo)
 
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)

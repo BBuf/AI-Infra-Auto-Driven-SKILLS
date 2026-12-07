@@ -4,38 +4,94 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `python/tokenspeed/runtime/configs/inkling_config.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827), [#1110](https://github.com/lightseekorg/tokenspeed/pull/1110) |
-| `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py` | 无直接 PR 号提交 |
-| `python/tokenspeed/runtime/layers/attention/kv_cache/hybrid_inkling.py` | 无直接 PR 号提交 |
-| `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/inkling.py` | [#996](https://github.com/lightseekorg/tokenspeed/pull/996), [#1040](https://github.com/lightseekorg/tokenspeed/pull/1040), [#1110](https://github.com/lightseekorg/tokenspeed/pull/1110) |
-| `python/tokenspeed/runtime/models/inkling.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#771](https://github.com/lightseekorg/tokenspeed/pull/771), [#996](https://github.com/lightseekorg/tokenspeed/pull/996), [#1040](https://github.com/lightseekorg/tokenspeed/pull/1040), [#1110](https://github.com/lightseekorg/tokenspeed/pull/1110) |
+| `docs/recipes/inkling-2.md` | 未匹配到收录的 PR |
+| `docs/recipes/inkling.md` | 未匹配到收录的 PR |
+| `python/tokenspeed/runtime/configs/inkling2.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3398](https://github.com/lightseekorg/tokenspeed/pull/3398), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `python/tokenspeed/runtime/configs/inkling_config.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827), [#1110](https://github.com/lightseekorg/tokenspeed/pull/1110), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `python/tokenspeed/runtime/execution/drafter/inkling2.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `python/tokenspeed/runtime/grammar/inkling2_json.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
+| `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py` | [#2638](https://github.com/lightseekorg/tokenspeed/pull/2638), [#3127](https://github.com/lightseekorg/tokenspeed/pull/3127), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
+| `python/tokenspeed/runtime/layers/attention/kv_cache/hybrid_inkling.py` | [#3127](https://github.com/lightseekorg/tokenspeed/pull/3127), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/inkling.py` | [#996](https://github.com/lightseekorg/tokenspeed/pull/996), [#1040](https://github.com/lightseekorg/tokenspeed/pull/1040), [#1110](https://github.com/lightseekorg/tokenspeed/pull/1110), [#3127](https://github.com/lightseekorg/tokenspeed/pull/3127), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `python/tokenspeed/runtime/layers/moe/inkling2.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
+| `python/tokenspeed/runtime/layers/quantization/inkling2.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
+| `python/tokenspeed/runtime/models/inkling.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#771](https://github.com/lightseekorg/tokenspeed/pull/771), [#996](https://github.com/lightseekorg/tokenspeed/pull/996), [#1040](https://github.com/lightseekorg/tokenspeed/pull/1040), [#1110](https://github.com/lightseekorg/tokenspeed/pull/1110), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#3127](https://github.com/lightseekorg/tokenspeed/pull/3127), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
+| `python/tokenspeed/runtime/models/inkling2.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3398](https://github.com/lightseekorg/tokenspeed/pull/3398), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `python/tokenspeed/runtime/models/inkling2_attention.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `python/tokenspeed/runtime/models/inkling2_loop.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `python/tokenspeed/runtime/models/inkling2_monokernel.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682), [#3714](https://github.com/lightseekorg/tokenspeed/pull/3714) |
+| `python/tokenspeed/runtime/models/inkling2_mtp.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3398](https://github.com/lightseekorg/tokenspeed/pull/3398), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `python/tokenspeed/runtime/models/inkling2_sequence.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
+| `python/tokenspeed/runtime/models/inkling2_vision.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
 | `python/tokenspeed/runtime/models/inkling_nextn.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689) |
-| `test/agentic_benchmark/inkling/tokenspeed/agentic_bench.sh` | 无直接 PR 号提交 |
-| `test/agentic_benchmark/inkling/tokenspeed/collect_outputs.py` | 无直接 PR 号提交 |
-| `test/agentic_benchmark/inkling/tokenspeed/configs/attn_tp4_moe_ep4.sh` | 无直接 PR 号提交 |
-| `test/agentic_benchmark/inkling/tokenspeed/configs/attn_tp4_moe_tp4.sh` | 无直接 PR 号提交 |
-| `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` | [#1150](https://github.com/lightseekorg/tokenspeed/pull/1150), [#1960](https://github.com/lightseekorg/tokenspeed/pull/1960) |
-| `test/ci/eval/inkling-nvfp4-mtp-evalscope-aime25.yaml` | [#1150](https://github.com/lightseekorg/tokenspeed/pull/1150) |
+| `test/agentic_benchmark/inkling/tokenspeed/agentic_bench.sh` | 未匹配到收录的 PR |
+| `test/agentic_benchmark/inkling/tokenspeed/collect_outputs.py` | 未匹配到收录的 PR |
+| `test/agentic_benchmark/inkling/tokenspeed/configs/attn_tp4_moe_ep4.sh` | 未匹配到收录的 PR |
+| `test/agentic_benchmark/inkling/tokenspeed/configs/attn_tp4_moe_tp4.sh` | 未匹配到收录的 PR |
+| `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` | [#1150](https://github.com/lightseekorg/tokenspeed/pull/1150), [#1960](https://github.com/lightseekorg/tokenspeed/pull/1960), [#2232](https://github.com/lightseekorg/tokenspeed/pull/2232) |
+| `test/ci/eval/inkling-nvfp4-mtp-evalscope-aime25.yaml` | [#1150](https://github.com/lightseekorg/tokenspeed/pull/1150), [#2665](https://github.com/lightseekorg/tokenspeed/pull/2665) |
+| `test/runtime/layers/test_inkling2_moe.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3398](https://github.com/lightseekorg/tokenspeed/pull/3398) |
 | `test/runtime/models/inkling_fixtures.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827) |
+| `test/runtime/models/test_inkling2_capture.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `test/runtime/models/test_inkling2_config.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3398](https://github.com/lightseekorg/tokenspeed/pull/3398) |
+| `test/runtime/models/test_inkling2_loop.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `test/runtime/models/test_inkling2_model.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `test/runtime/models/test_inkling2_mtp.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3398](https://github.com/lightseekorg/tokenspeed/pull/3398), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `test/runtime/models/test_inkling2_multimodal.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
+| `test/runtime/models/test_inkling2_vision.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
 | `test/runtime/models/test_inkling_models.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827), [#996](https://github.com/lightseekorg/tokenspeed/pull/996), [#1040](https://github.com/lightseekorg/tokenspeed/pull/1040) |
 | `test/runtime/models/test_inkling_multimodal.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#771](https://github.com/lightseekorg/tokenspeed/pull/771), [#827](https://github.com/lightseekorg/tokenspeed/pull/827) |
-| `test/runtime/test_inkling_activation_parity.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827), [#996](https://github.com/lightseekorg/tokenspeed/pull/996), [#1040](https://github.com/lightseekorg/tokenspeed/pull/1040), [#1110](https://github.com/lightseekorg/tokenspeed/pull/1110) |
+| `test/runtime/test_inkling2_drafter.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
+| `test/runtime/test_inkling2_json_framing.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
+| `test/runtime/test_inkling2_monokernel_seam.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `test/runtime/test_inkling2_quantization.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `test/runtime/test_inkling_activation_parity.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827), [#996](https://github.com/lightseekorg/tokenspeed/pull/996), [#1040](https://github.com/lightseekorg/tokenspeed/pull/1040), [#1110](https://github.com/lightseekorg/tokenspeed/pull/1110), [#3127](https://github.com/lightseekorg/tokenspeed/pull/3127) |
+| `test/runtime/test_inkling_cache_capacity.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3398](https://github.com/lightseekorg/tokenspeed/pull/3398), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `test/runtime/test_inkling_cache_plan.py` | [#3127](https://github.com/lightseekorg/tokenspeed/pull/3127), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
+| `test/runtime/test_inkling_json_grammar.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
 | `test/runtime/test_inkling_load_weights.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827), [#1110](https://github.com/lightseekorg/tokenspeed/pull/1110) |
-| `test/runtime/test_inkling_mtp_conv_state.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#996](https://github.com/lightseekorg/tokenspeed/pull/996), [#1040](https://github.com/lightseekorg/tokenspeed/pull/1040) |
+| `test/runtime/test_inkling_mtp_conv_state.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#996](https://github.com/lightseekorg/tokenspeed/pull/996), [#1040](https://github.com/lightseekorg/tokenspeed/pull/1040), [#2638](https://github.com/lightseekorg/tokenspeed/pull/2638), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
 | `test/runtime/test_inkling_mtp_load_weights.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827) |
 | `test/runtime/test_inkling_mtp_text_config.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827), [#1110](https://github.com/lightseekorg/tokenspeed/pull/1110) |
 | `test/runtime/test_inkling_real_checkpoint_load.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689) |
 | `test/runtime/test_inkling_reference_parity.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827) |
-| `tokenspeed-kernel/python/tokenspeed_kernel/ops/moe/triton/inkling_topk.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/README.md` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/__init__.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/attention.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/conv.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/dims.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/experts.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/head.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/inputs.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/layer.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/mix.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/plan.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/projection.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/quant.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/route.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/inkling2/__init__.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/inkling2/monokernel/__init__.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/inkling2/monokernel/gluon.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel/python/tokenspeed_kernel/ops/moe/_triton/inkling_topk.py` | 未匹配到收录的 PR |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_inkling2_attention_gfx950.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_inkling2_boundary_gfx950.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_inkling2_experts_gfx950.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_inkling2_full_gfx950.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_inkling2_head_gfx950.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_inkling2_layer_gfx950.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_inkling2_mxfp8_gfx950.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_inkling2_plan.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_inkling2_projection_gfx950.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
 | `tokenspeed-kernel/test/ops/test_inkling_topk.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 8
+- Git 时间线核对至 [43493ad44cd7](https://github.com/lightseekorg/tokenspeed/commit/43493ad44cd7ae7246d04e2bff9548f9c23250df)（2026-12-07）
+- git 追溯 PR 数: 17
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 8
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 17
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -49,6 +105,15 @@
 | 2026-08-15 | [#1110](https://github.com/lightseekorg/tokenspeed/pull/1110) | merged | perf(inkling): eliminate per-step elementwise/copy kernels on the decode path | `python/tokenspeed/runtime/models/inkling.py`, `python/tokenspeed/runtime/configs/inkling_config.py`, `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/inkling.py` |
 | 2026-08-19 | [#1150](https://github.com/lightseekorg/tokenspeed/pull/1150) | merged | ci(inkling): switch Inkling CI from GSM8K to AIME25 | `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml`, `test/ci/eval/inkling-nvfp4-mtp-evalscope-aime25.yaml` |
 | 2026-10-03 | [#1960](https://github.com/lightseekorg/tokenspeed/pull/1960) | merged | ci(amd): Run all Inkling AIME25 problems concurrently | `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` |
+| 2026-10-12 | [#2232](https://github.com/lightseekorg/tokenspeed/pull/2232) | merged | ci: add post-submit trigger and use for mi35x Inkling eval | `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` |
+| 2026-10-24 | [#2665](https://github.com/lightseekorg/tokenspeed/pull/2665) | merged | ci: run the B200 gpt-oss and Inkling evals post-submit | `test/ci/eval/inkling-nvfp4-mtp-evalscope-aime25.yaml` |
+| 2026-10-25 | [#2638](https://github.com/lightseekorg/tokenspeed/pull/2638) | merged | perf(inkling): commit every conv stream's verified window in one launch | `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py`, `test/runtime/test_inkling_mtp_conv_state.py` |
+| 2026-11-04 | [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986) | merged | refactor(models): move DSV4.1, GLM-5.3-Flash, MiniMax-M3 and Inkling MLPs onto GatedMLP | `python/tokenspeed/runtime/models/inkling.py` |
+| 2026-11-07 | [#3127](https://github.com/lightseekorg/tokenspeed/pull/3127) | merged | perf(inkling): store ShortConv hidden checkpoints on the KV planes | `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/inkling.py`, `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py`, `python/tokenspeed/runtime/layers/attention/kv_cache/hybrid_inkling.py` |
+| 2026-11-13 | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) | merged | feat(model): day 0 support for Inkling 2 Small | `python/tokenspeed/runtime/models/inkling2.py`, `python/tokenspeed/runtime/models/inkling2_mtp.py`, `python/tokenspeed/runtime/models/inkling2_attention.py` |
+| 2026-11-13 | [#3398](https://github.com/lightseekorg/tokenspeed/pull/3398) | merged | fix(inkling2): minor fixes | `test/runtime/models/test_inkling2_config.py`, `python/tokenspeed/runtime/models/inkling2.py`, `python/tokenspeed/runtime/configs/inkling2.py` |
+| 2026-11-21 | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) | merged | feat(model): day 0 support for Inkling 2 Mini | `test/runtime/models/test_inkling2_loop.py`, `python/tokenspeed/runtime/models/inkling2_monokernel.py`, `python/tokenspeed/runtime/models/inkling2.py` |
+| 2026-11-24 | [#3714](https://github.com/lightseekorg/tokenspeed/pull/3714) | merged | fix(inkling2): guard Iris imports on Ascend | `python/tokenspeed/runtime/models/inkling2_monokernel.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -361,6 +426,311 @@ diff -- test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml
 - 提取文件（未人工审阅）:
   - tests: `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` modified +4/-2
 - 验证与风险: diff 自带测试面 `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #2232 - ci: add post-submit trigger and use for mi35x Inkling eval
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2232
+- 状态/时间: merged / 2026-10-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml`；关联提交 `67a4e3092368`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 9 个文件，+37/-9，可读 patch 118 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` modified +1/-1 (2 lines); hunks: -3,7 +3,7 @@ name: eval-inkling-mxfp4-mtp-aime25。
+- 代码 diff 细节:
+  - `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` modified +1/-1 (2 lines); hunks: -3,7 +3,7 @@ name: eval-inkling-mxfp4-mtp-aime25
+- 关键代码摘录:
+
+```diff
+diff -- test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml
+@@ -3,7 +3,7 @@ name: eval-inkling-mxfp4-mtp-aime25
+-  - per-commit
++  - post-submit
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #2665 - ci: run the B200 gpt-oss and Inkling evals post-submit
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2665
+- 状态/时间: merged / 2026-10-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/ci/eval/inkling-nvfp4-mtp-evalscope-aime25.yaml`；关联提交 `953e237cf83b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+3/-3，可读 patch 27 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/ci/eval/inkling-nvfp4-mtp-evalscope-aime25.yaml` modified +1/-1 (2 lines); hunks: -3,7 +3,7 @@ name: eval-inkling-nvfp4-mtp-aime25。
+- 代码 diff 细节:
+  - `test/ci/eval/inkling-nvfp4-mtp-evalscope-aime25.yaml` modified +1/-1 (2 lines); hunks: -3,7 +3,7 @@ name: eval-inkling-nvfp4-mtp-aime25
+- 关键代码摘录:
+
+```diff
+diff -- test/ci/eval/inkling-nvfp4-mtp-evalscope-aime25.yaml
+@@ -3,7 +3,7 @@ name: eval-inkling-nvfp4-mtp-aime25
+-  - per-commit
++  - post-submit
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/ci/eval/inkling-nvfp4-mtp-evalscope-aime25.yaml` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `test/ci/eval/inkling-nvfp4-mtp-evalscope-aime25.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #2638 - perf(inkling): commit every conv stream's verified window in one launch
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2638
+- 状态/时间: merged / 2026-10-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py`, `test/runtime/test_inkling_mtp_conv_state.py`；关联提交 `983cfed1de95`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+537/-62，可读 patch 787 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py` modified +45/-41 (86 lines); hunks: -58,7 +58,12; -284,6 +289,9 @@ def __init__(; symbols: __init__, _inner_max_context_len, _publish_cache_pool, commit_state_after_acceptance，涉及 `__init__, _inner_max_context_len, _publish_cache_pool`；`test/runtime/test_inkling_mtp_conv_state.py` modified +126/-18 (144 lines); hunks: -77,6 +77,7 @@ def test_remote_restore_pending_is_consumed_once_and_cleared_o...; -94,13 +95,13 @@ def test_committed_window_round_trip_through_the_live_slot(s...; symbols: test_remote_restore_pending_is_consumed_once_and_cleared_on_reuse, test_committed_window_round_trip_through_the_live_slot，涉及 `test_remote_restore_pending_is_consumed_once_and_cleared_on_reuse, test_committed_window_round_trip_through_the_live_slot`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py` modified +45/-41 (86 lines); hunks: -58,7 +58,12; -284,6 +289,9 @@ def __init__(; symbols: __init__, _inner_max_context_len, _publish_cache_pool, commit_state_after_acceptance
+  - `test/runtime/test_inkling_mtp_conv_state.py` modified +126/-18 (144 lines); hunks: -77,6 +77,7 @@ def test_remote_restore_pending_is_consumed_once_and_cleared_o...; -94,13 +95,13 @@ def test_committed_window_round_trip_through_the_live_slot(s...; symbols: test_remote_restore_pending_is_consumed_once_and_cleared_on_reuse, test_committed_window_round_trip_through_the_live_slot
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py
+@@ -58,7 +58,12 @@
+-from tokenspeed_kernel.ops.conv import seq_idx_from_cu_seqlens
++from tokenspeed_kernel.ops.conv import (
++    InklingCommitTable,
++    inkling_commit_tables,
++    inkling_ring_commit,
++    seq_idx_from_cu_seqlens,
+diff -- test/runtime/test_inkling_mtp_conv_state.py
+@@ -77,6 +77,7 @@ def test_remote_restore_pending_is_consumed_once_and_cleared_on_reuse(self):
++    @pytest.mark.skipif(not (torch.cuda.is_available()), reason=("needs CUDA"))
+@@ -94,13 +95,13 @@ def test_committed_window_round_trip_through_the_live_slot(self):
+-            device="cpu",
++            device="cuda",
+-        checkpoints = torch.zeros(8, 3, 2)
++        checkpoints = torch.zeros(8, 3, 2, device="cuda")
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py` modified +45/-41
+  - tests: `test/runtime/test_inkling_mtp_conv_state.py` modified +126/-18
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/test_inkling_mtp_conv_state.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #2986 - refactor(models): move DSV4.1, GLM-5.3-Flash, MiniMax-M3 and Inkling MLPs onto GatedMLP
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2986
+- 状态/时间: merged / 2026-11-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/inkling.py`；关联提交 `17f57c78a666`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 19 个文件，+197/-270，可读 patch 828 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/inkling.py` modified +6/-8 (14 lines); hunks: -112,6 +112,7; -631,7 +632,7 @@ def forward(; symbols: forward, InklingDenseMLP, __init__，涉及 `forward, InklingDenseMLP, __init__`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/inkling.py` modified +6/-8 (14 lines); hunks: -112,6 +112,7; -631,7 +632,7 @@ def forward(; symbols: forward, InklingDenseMLP, __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/inkling.py
+@@ -112,6 +112,7 @@
++from tokenspeed.runtime.layers.mlp import GatedMLP
+@@ -631,7 +632,7 @@ def forward(
+-class InklingDenseMLP(nn.Module):
++class InklingDenseMLP(GatedMLP):
+@@ -641,11 +642,10 @@ def __init__(
+-        super().__init__()
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/inkling.py` modified +6/-8
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/inkling.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #3127 - perf(inkling): store ShortConv hidden checkpoints on the KV planes
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/3127
+- 状态/时间: merged / 2026-11-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py`, `python/tokenspeed/runtime/layers/attention/kv_cache/hybrid_inkling.py`, `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/inkling.py`, `python/tokenspeed/runtime/models/inkling.py`, `test/runtime/test_inkling_activation_parity.py` 等 6 个文件；关联提交 `bde4d05837ac`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+361/-36，可读 patch 555 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/inkling.py` modified +34/-15 (49 lines); hunks: -20,9 +20,10; -118,15 +119,15 @@ def prefix_granularity(self) -> int:; symbols: prefix_granularity, max_padding_fraction, groups, fields_for_layer，涉及 `prefix_granularity, max_padding_fraction, groups`；`python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py` modified +24/-10 (34 lines); hunks: -36,12 +36,13; -78,6 +79,10; symbols: InklingConvColumns, conv_columns_for_pool, refresh_decode_metadata，涉及 `InklingConvColumns, conv_columns_for_pool, refresh_decode_metadata`；`python/tokenspeed/runtime/layers/attention/kv_cache/hybrid_inkling.py` modified +5/-3 (8 lines); hunks: -42,12 +42,14 @@ def kvconv_checkpoint_buffers(; symbols: kvconv_checkpoint_buffers, hiddenconv_checkpoint_buffer, hiddenconv_checkpoint, HybridInklingTokenToKVPoolMXFP8，涉及 `kvconv_checkpoint_buffers, hiddenconv_checkpoint_buffer, hiddenconv_checkpoint`；`python/tokenspeed/runtime/models/inkling.py` modified +3/-3 (6 lines); hunks: -386,10 +386,10 @@ def _sconv_apply(; symbols: _sconv_apply，涉及 `_sconv_apply`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/inkling.py` modified +34/-15 (49 lines); hunks: -20,9 +20,10; -118,15 +119,15 @@ def prefix_granularity(self) -> int:; symbols: prefix_granularity, max_padding_fraction, groups, fields_for_layer
+  - `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py` modified +24/-10 (34 lines); hunks: -36,12 +36,13; -78,6 +79,10; symbols: InklingConvColumns, conv_columns_for_pool, refresh_decode_metadata
+  - `python/tokenspeed/runtime/layers/attention/kv_cache/hybrid_inkling.py` modified +5/-3 (8 lines); hunks: -42,12 +42,14 @@ def kvconv_checkpoint_buffers(; symbols: kvconv_checkpoint_buffers, hiddenconv_checkpoint_buffer, hiddenconv_checkpoint, HybridInklingTokenToKVPoolMXFP8
+  - `python/tokenspeed/runtime/models/inkling.py` modified +3/-3 (6 lines); hunks: -386,10 +386,10 @@ def _sconv_apply(; symbols: _sconv_apply
+  - `test/runtime/test_inkling_cache_plan.py` added +209/-0 (209 lines); hunks: -0,0 +1,209; symbols: _setup, _plan, _is_hidden, _layer
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/layers/attention/kv_cache/recipes/inkling.py
+@@ -20,9 +20,10 @@
+-Every attention layer costs bytes in three groups -- its own attention group
+-and the two conv checkpoint columns -- so the conv groups are declared whole
+-(spec and fields together) rather than derived from a layer label.
++Every attention layer costs bytes in three groups -- its own attention group,
++the kvconv column, and its attention group's hiddenconv column -- so the conv
++groups are declared whole (spec and fields together) rather than derived from
+diff -- python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py
+@@ -36,12 +36,13 @@
+-The conv windows are also checkpointed in two state groups (kvconv +
+-hiddenconv), each a two-slot block table per request: slot 0 holds the input
+-checkpoint a chunk resumes from (a prefix hit, or the previous chunk's window
+-the scheduler rotated there), slot 1 the live block that receives the window
+-at the chunk end. A fresh prefill runs with ``has_initial_state=False`` so a
+-reused ring slot's previous contents are ignored and overwritten.
+diff -- python/tokenspeed/runtime/layers/attention/kv_cache/hybrid_inkling.py
+@@ -42,12 +42,14 @@ def kvconv_checkpoint_buffers(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/inkling.py` modified +34/-15; `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py` modified +24/-10; `python/tokenspeed/runtime/layers/attention/kv_cache/hybrid_inkling.py` modified +5/-3; `python/tokenspeed/runtime/models/inkling.py` modified +3/-3
+  - tests: `test/runtime/test_inkling_cache_plan.py` added +209/-0; `test/runtime/test_inkling_activation_parity.py` modified +5/-5
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/test_inkling_cache_plan.py`, `test/runtime/test_inkling_activation_parity.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #3371 - feat(model): day 0 support for Inkling 2 Small
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/3371
+- 状态/时间: merged / 2026-11-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/configs/inkling2.py`, `python/tokenspeed/runtime/execution/drafter/inkling2.py`, `python/tokenspeed/runtime/grammar/inkling2_json.py`, `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py`, `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/inkling.py` 等 27 个文件；关联提交 `c485a46a1364`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 201 个文件，+30682/-903，可读 patch 36311 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/inkling2.py` added +893/-0 (893 lines); hunks: -0,0 +1,893; symbols: Inkling2LMHeadMethod, apply, Inkling2LogitsProcessor, __init__，涉及 `Inkling2LMHeadMethod, apply, Inkling2LogitsProcessor`；`python/tokenspeed/runtime/models/inkling2_mtp.py` added +844/-0 (844 lines); hunks: -0,0 +1,844; symbols: padded_shard_ids_to_vocab, vocab_ids_to_padded_shards, _norm, Inkling2MTPAttention，涉及 `padded_shard_ids_to_vocab, vocab_ids_to_padded_shards, _norm`；`python/tokenspeed/runtime/models/inkling2_attention.py` added +726/-0 (726 lines); hunks: -0,0 +1,726; symbols: _fp32_split_k_sums, FP32AccumulationLinearMethod, apply, apply_into，涉及 `_fp32_split_k_sums, FP32AccumulationLinearMethod, apply`；`test/runtime/models/test_inkling2_mtp.py` added +663/-0 (663 lines); hunks: -0,0 +1,663; symbols: _config, _mapping, test_default_loader_loads_native_draft_from_target_directory, _native_weights，涉及 `_config, _mapping, test_default_loader_loads_native_draft_from_target_directory`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/inkling2.py` added +893/-0 (893 lines); hunks: -0,0 +1,893; symbols: Inkling2LMHeadMethod, apply, Inkling2LogitsProcessor, __init__
+  - `python/tokenspeed/runtime/models/inkling2_mtp.py` added +844/-0 (844 lines); hunks: -0,0 +1,844; symbols: padded_shard_ids_to_vocab, vocab_ids_to_padded_shards, _norm, Inkling2MTPAttention
+  - `python/tokenspeed/runtime/models/inkling2_attention.py` added +726/-0 (726 lines); hunks: -0,0 +1,726; symbols: _fp32_split_k_sums, FP32AccumulationLinearMethod, apply, apply_into
+  - `test/runtime/models/test_inkling2_mtp.py` added +663/-0 (663 lines); hunks: -0,0 +1,663; symbols: _config, _mapping, test_default_loader_loads_native_draft_from_target_directory, _native_weights
+  - `test/runtime/models/test_inkling2_multimodal.py` added +597/-0 (597 lines); hunks: -0,0 +1,597; symbols: _config, _quant, _model, _item
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/inkling2.py
+@@ -0,0 +1,893 @@
++# Copyright (c) 2026 LightSeek Foundation
++#
++# Permission is hereby granted, free of charge, to any person obtaining a copy
++# of this software and associated documentation files (the "Software"), to deal
++# in the Software without restriction, including without limitation the rights
++# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+diff -- python/tokenspeed/runtime/models/inkling2_mtp.py
+@@ -0,0 +1,844 @@
++# Copyright (c) 2026 LightSeek Foundation
++#
++# Permission is hereby granted, free of charge, to any person obtaining a copy
++# of this software and associated documentation files (the "Software"), to deal
++# in the Software without restriction, including without limitation the rights
++# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+diff -- python/tokenspeed/runtime/models/inkling2_attention.py
+@@ -0,0 +1,726 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/inkling2.py` added +893/-0; `python/tokenspeed/runtime/models/inkling2_mtp.py` added +844/-0; `python/tokenspeed/runtime/models/inkling2_attention.py` added +726/-0; `python/tokenspeed/runtime/models/inkling2_vision.py` added +472/-0
+  - tests: `test/runtime/models/test_inkling2_mtp.py` added +663/-0; `test/runtime/models/test_inkling2_multimodal.py` added +597/-0; `test/runtime/layers/test_inkling2_moe.py` added +461/-0; `test/runtime/models/test_inkling2_model.py` added +441/-0
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/models/test_inkling2_mtp.py`, `test/runtime/models/test_inkling2_multimodal.py`, `test/runtime/layers/test_inkling2_moe.py`, `test/runtime/models/test_inkling2_model.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #3398 - fix(inkling2): minor fixes
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/3398
+- 状态/时间: merged / 2026-11-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/configs/inkling2.py`, `python/tokenspeed/runtime/models/inkling2.py`, `python/tokenspeed/runtime/models/inkling2_mtp.py`, `test/runtime/layers/test_inkling2_moe.py`, `test/runtime/models/test_inkling2_config.py` 等 7 个文件；关联提交 `7225fbc1499e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 15 个文件，+49/-138，可读 patch 650 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/runtime/models/test_inkling2_config.py` modified +6/-14 (20 lines); hunks: -68,8 +68,6 @@ def _checkpoint() -> dict:; -137,8 +135,6 @@ def test_checkpoint_values_and_independent_draft() -> None:; symbols: _checkpoint, test_checkpoint_values_and_independent_draft, test_config_roundtrip_and_native_registration, test_multimodal_draft_restores_native_image_payload_token，涉及 `_checkpoint, test_checkpoint_values_and_independent_draft, test_config_roundtrip_and_native_registration`；`python/tokenspeed/runtime/models/inkling2.py` modified +4/-14 (18 lines); hunks: -166,12 +166,7 @@ def __init__(; -203,7 +198,7 @@ def norm() -> PrecisionRMSNorm:; symbols: __init__, norm，涉及 `__init__, norm`；`python/tokenspeed/runtime/configs/inkling2.py` modified +2/-4 (6 lines); hunks: -50,8 +50,6 @@ def __init__(; -116,15 +114,15 @@ def __init__(; symbols: __init__，涉及 `__init__`；`test/runtime/models/test_inkling2_mtp.py` modified +2/-2 (4 lines); hunks: -243,7 +243,7 @@ def test_missing_native_file_does_not_fall_back_to_target(tm...; -588,7 +588,7 @@ def test_model_rejects_other_attention_and_anchor_semantics(...; symbols: test_missing_native_file_does_not_fall_back_to_target, _bind, test_model_rejects_other_attention_and_anchor_semantics, test_residual_statistics_precede_the_bf16_residual_store，涉及 `test_missing_native_file_does_not_fall_back_to_target, _bind, test_model_rejects_other_attention_and_anchor_semantics`。
+- 代码 diff 细节:
+  - `test/runtime/models/test_inkling2_config.py` modified +6/-14 (20 lines); hunks: -68,8 +68,6 @@ def _checkpoint() -> dict:; -137,8 +135,6 @@ def test_checkpoint_values_and_independent_draft() -> None:; symbols: _checkpoint, test_checkpoint_values_and_independent_draft, test_config_roundtrip_and_native_registration, test_multimodal_draft_restores_native_image_payload_token
+  - `python/tokenspeed/runtime/models/inkling2.py` modified +4/-14 (18 lines); hunks: -166,12 +166,7 @@ def __init__(; -203,7 +198,7 @@ def norm() -> PrecisionRMSNorm:; symbols: __init__, norm
+  - `python/tokenspeed/runtime/configs/inkling2.py` modified +2/-4 (6 lines); hunks: -50,8 +50,6 @@ def __init__(; -116,15 +114,15 @@ def __init__(; symbols: __init__
+  - `test/runtime/models/test_inkling2_mtp.py` modified +2/-2 (4 lines); hunks: -243,7 +243,7 @@ def test_missing_native_file_does_not_fall_back_to_target(tm...; -588,7 +588,7 @@ def test_model_rejects_other_attention_and_anchor_semantics(...; symbols: test_missing_native_file_does_not_fall_back_to_target, _bind, test_model_rejects_other_attention_and_anchor_semantics, test_residual_statistics_precede_the_bf16_residual_store
+  - `python/tokenspeed/runtime/models/inkling2_mtp.py` modified +1/-2 (3 lines); hunks: -112,7 +112,7 @@ def vocab_ids_to_padded_shards(; -263,7 +263,6 @@ def _add_norm(; symbols: vocab_ids_to_padded_shards, _norm, Inkling2MTPAttention, _add_norm
+- 关键代码摘录:
+
+```diff
+diff -- test/runtime/models/test_inkling2_config.py
+@@ -68,8 +68,6 @@ def _checkpoint() -> dict:
+-            pre_norm_pre_affine=False,
+-            final_norm_pre_affine=False,
+@@ -137,8 +135,6 @@ def test_checkpoint_values_and_independent_draft() -> None:
+-    assert not text.pre_norm_pre_affine
+-    assert not text.final_norm_pre_affine
+@@ -189,7 +185,7 @@ def test_config_roundtrip_and_native_registration(tmp_path: Path) -> None:
+diff -- python/tokenspeed/runtime/models/inkling2.py
+@@ -166,12 +166,7 @@ def __init__(
+-                config.hidden_size,
+-                config.rms_norm_eps,
+-                config.pre_norm_pre_affine,
+-                torch.bfloat16,
+-                True,
+-                False,
+diff -- python/tokenspeed/runtime/configs/inkling2.py
+@@ -50,8 +50,6 @@ def __init__(
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/runtime/models/test_inkling2_config.py` modified +6/-14; `test/runtime/models/test_inkling2_mtp.py` modified +2/-2; `test/runtime/layers/test_inkling2_moe.py` modified +0/-2; `test/runtime/test_inkling_cache_capacity.py` modified +0/-2
+  - runtime: `python/tokenspeed/runtime/models/inkling2.py` modified +4/-14; `python/tokenspeed/runtime/configs/inkling2.py` modified +2/-4; `python/tokenspeed/runtime/models/inkling2_mtp.py` modified +1/-2
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/models/test_inkling2_config.py`, `test/runtime/models/test_inkling2_mtp.py`, `test/runtime/layers/test_inkling2_moe.py`, `test/runtime/test_inkling_cache_capacity.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #3682 - feat(model): day 0 support for Inkling 2 Mini
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/3682
+- 状态/时间: merged / 2026-11-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/configs/inkling2.py`, `python/tokenspeed/runtime/configs/inkling_config.py`, `python/tokenspeed/runtime/execution/drafter/inkling2.py`, `python/tokenspeed/runtime/layers/attention/kv_cache/hybrid_inkling.py`, `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/inkling.py` 等 43 个文件；关联提交 `c2ab053770c0`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 114 个文件，+17658/-1435，可读 patch 21746 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/runtime/models/test_inkling2_loop.py` added +1407/-0 (1407 lines); hunks: -0,0 +1,1407; symbols: _looped_checkpoint, test_looped_visits_and_cache_layers, test_unlooped_cache_view_is_one_cache_layer_per_decoder_layer, test_invalid_loop_config，涉及 `_looped_checkpoint, test_looped_visits_and_cache_layers, test_unlooped_cache_view_is_one_cache_layer_per_decoder_layer`；`python/tokenspeed/runtime/models/inkling2_monokernel.py` added +645/-0 (645 lines); hunks: -0,0 +1,645; symbols: launch_rows, launch_requests, verify_positions, Inkling2Monokernel，涉及 `launch_rows, launch_requests, verify_positions`；`python/tokenspeed/runtime/models/inkling2.py` modified +270/-27 (297 lines); hunks: -24,17 +24,23; -66,6 +72,7; symbols: __init__, fuse_argmax, keep_sampled_logits_vocab_sharded, sampled_shard_dtype，涉及 `__init__, fuse_argmax, keep_sampled_logits_vocab_sharded`；`python/tokenspeed/runtime/models/inkling2_attention.py` modified +166/-49 (215 lines); hunks: -26,6 +26,7; -117,22 +118,34 @@ def apply(; symbols: apply, project, apply_into, Inkling2DynamicTaps，涉及 `apply, project, apply_into`。
+- 代码 diff 细节:
+  - `test/runtime/models/test_inkling2_loop.py` added +1407/-0 (1407 lines); hunks: -0,0 +1,1407; symbols: _looped_checkpoint, test_looped_visits_and_cache_layers, test_unlooped_cache_view_is_one_cache_layer_per_decoder_layer, test_invalid_loop_config
+  - `python/tokenspeed/runtime/models/inkling2_monokernel.py` added +645/-0 (645 lines); hunks: -0,0 +1,645; symbols: launch_rows, launch_requests, verify_positions, Inkling2Monokernel
+  - `python/tokenspeed/runtime/models/inkling2.py` modified +270/-27 (297 lines); hunks: -24,17 +24,23; -66,6 +72,7; symbols: __init__, fuse_argmax, keep_sampled_logits_vocab_sharded, sampled_shard_dtype
+  - `python/tokenspeed/runtime/models/inkling2_attention.py` modified +166/-49 (215 lines); hunks: -26,6 +26,7; -117,22 +118,34 @@ def apply(; symbols: apply, project, apply_into, Inkling2DynamicTaps
+  - `python/tokenspeed/runtime/configs/inkling2.py` modified +206/-5 (211 lines); hunks: -23,6 +23,15; -57,8 +66,11 @@ def __init__(; symbols: __init__, _validate_loop_config
+- 关键代码摘录:
+
+```diff
+diff -- test/runtime/models/test_inkling2_loop.py
+@@ -0,0 +1,1407 @@
++# Copyright (c) 2026 LightSeek Foundation
++#
++# Permission is hereby granted, free of charge, to any person obtaining a copy
++# of this software and associated documentation files (the "Software"), to deal
++# in the Software without restriction, including without limitation the rights
++# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+diff -- python/tokenspeed/runtime/models/inkling2_monokernel.py
+@@ -0,0 +1,645 @@
++# Copyright (c) 2026 LightSeek Foundation
++#
++# Permission is hereby granted, free of charge, to any person obtaining a copy
++# of this software and associated documentation files (the "Software"), to deal
++# in the Software without restriction, including without limitation the rights
++# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+diff -- python/tokenspeed/runtime/models/inkling2.py
+@@ -24,17 +24,23 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/runtime/models/test_inkling2_loop.py` added +1407/-0; `test/runtime/models/test_inkling2_model.py` modified +77/-2
+  - runtime: `python/tokenspeed/runtime/models/inkling2_monokernel.py` added +645/-0; `python/tokenspeed/runtime/models/inkling2.py` modified +270/-27; `python/tokenspeed/runtime/models/inkling2_attention.py` modified +166/-49; `python/tokenspeed/runtime/configs/inkling2.py` modified +206/-5; `python/tokenspeed/runtime/models/inkling2_loop.py` added +205/-0; `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/inkling.py` modified +57/-37
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/models/test_inkling2_loop.py`, `test/runtime/models/test_inkling2_model.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #3714 - fix(inkling2): guard Iris imports on Ascend
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/3714
+- 状态/时间: merged / 2026-11-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/inkling2_monokernel.py`；关联提交 `c5a765fac248`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+35/-12，可读 patch 88 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/inkling2_monokernel.py` modified +11/-6 (17 lines); hunks: -50,19 +50,14; -71,6 +66,16。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/inkling2_monokernel.py` modified +11/-6 (17 lines); hunks: -50,19 +50,14; -71,6 +66,16
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/inkling2_monokernel.py
+@@ -50,19 +50,14 @@
+-from tokenspeed_kernel.ops.communication.iris import (
+-    create_iris_heap,
+-    iris_heap_bytes,
+-    iris_symmetric_heap,
+-    reserve_iris_heap,
+-)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/inkling2_monokernel.py` modified +11/-6
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/inkling2_monokernel.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

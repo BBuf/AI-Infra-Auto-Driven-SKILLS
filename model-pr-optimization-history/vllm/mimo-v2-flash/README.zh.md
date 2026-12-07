@@ -4,17 +4,27 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `tests/models/multimodal/test_mimo_v2_omni.py` | [#49815](https://github.com/vllm-project/vllm/pull/49815), [#58900](https://github.com/vllm-project/vllm/pull/58900) |
-| `tests/models/quantization/test_mimo_v2_qkv_shard.py` | [#57508](https://github.com/vllm-project/vllm/pull/57508) |
+| `recipes/models/XiaomiMiMo/MiMo-V2-Flash.yaml` | 未匹配到收录的 PR |
+| `recipes/models/XiaomiMiMo/MiMo-V2.5-Pro.yaml` | [#64588](https://github.com/vllm-project/vllm/pull/64588) |
+| `recipes/models/XiaomiMiMo/MiMo-V2.5.yaml` | 未匹配到收录的 PR |
+| `recipes/models/XiaomiMiMo/MiMo-V2.6-Flash-RL.yaml` | [#67050](https://github.com/vllm-project/vllm/pull/67050) |
+| `recipes/models/XiaomiMiMo/MiMo-V2.6-Pro-RL.yaml` | [#67050](https://github.com/vllm-project/vllm/pull/67050) |
+| `rust/src/chat/tests/grammar_replay/MiMo-V2.6-Flash-RL.json` | 未匹配到收录的 PR |
+| `rust/src/chat/tests/grammar_replay/MiMo-V2.6-Flash-RL.txt` | 未匹配到收录的 PR |
+| `rust/src/parser/src/tool/mimo.rs` | [#57933](https://github.com/vllm-project/vllm/pull/57933), [#59148](https://github.com/vllm-project/vllm/pull/59148) |
+| `tests/models/multimodal/processing/test_mimo_v2_omni.py` | [#66201](https://github.com/vllm-project/vllm/pull/66201) |
+| `tests/models/multimodal/test_mimo_v2_omni.py` | [#49815](https://github.com/vllm-project/vllm/pull/49815), [#58900](https://github.com/vllm-project/vllm/pull/58900), [#64179](https://github.com/vllm-project/vllm/pull/64179), [#69436](https://github.com/vllm-project/vllm/pull/69436) |
+| `tests/models/quantization/test_mimo_v2_qkv_shard.py` | [#57508](https://github.com/vllm-project/vllm/pull/57508), [#58184](https://github.com/vllm-project/vllm/pull/58184), [#59053](https://github.com/vllm-project/vllm/pull/59053) |
 | `tests/models/quantization/test_mimo_v2_w4a16_routing.py` | [#58262](https://github.com/vllm-project/vllm/pull/58262) |
-| `tests/v1/e2e/spec_decode/mtp/mimo/__init__.py` | 无直接 PR 号提交 |
-| `tests/v1/e2e/spec_decode/mtp/mimo/test_mtp.py` | 无直接 PR 号提交 |
+| `tests/models/test_mimo_v2_attention_backend.py` | [#64064](https://github.com/vllm-project/vllm/pull/64064) |
+| `tests/v1/e2e/spec_decode/mtp/mimo/__init__.py` | 未匹配到收录的 PR |
+| `tests/v1/e2e/spec_decode/mtp/mimo/test_mtp.py` | 未匹配到收录的 PR |
 | `vllm/model_executor/models/mimo.py` | [#17433](https://github.com/vllm-project/vllm/pull/17433) |
 | `vllm/model_executor/models/mimo_audio.py` | [#40967](https://github.com/vllm-project/vllm/pull/40967) |
 | `vllm/model_executor/models/mimo_mtp.py` | [#17433](https://github.com/vllm-project/vllm/pull/17433), [#25136](https://github.com/vllm-project/vllm/pull/25136) |
-| `vllm/model_executor/models/mimo_v2.py` | [#40967](https://github.com/vllm-project/vllm/pull/40967), [#41029](https://github.com/vllm-project/vllm/pull/41029), [#41797](https://github.com/vllm-project/vllm/pull/41797), [#45200](https://github.com/vllm-project/vllm/pull/45200), [#46104](https://github.com/vllm-project/vllm/pull/46104), [#57508](https://github.com/vllm-project/vllm/pull/57508), [#57784](https://github.com/vllm-project/vllm/pull/57784), [#58142](https://github.com/vllm-project/vllm/pull/58142) |
-| `vllm/model_executor/models/mimo_v2_mtp.py` | [#40967](https://github.com/vllm-project/vllm/pull/40967), [#41905](https://github.com/vllm-project/vllm/pull/41905), [#57508](https://github.com/vllm-project/vllm/pull/57508), [#58142](https://github.com/vllm-project/vllm/pull/58142) |
-| `vllm/model_executor/models/mimo_v2_omni.py` | [#40967](https://github.com/vllm-project/vllm/pull/40967), [#49815](https://github.com/vllm-project/vllm/pull/49815), [#57784](https://github.com/vllm-project/vllm/pull/57784), [#58938](https://github.com/vllm-project/vllm/pull/58938) |
+| `vllm/model_executor/models/mimo_v2.py` | [#40967](https://github.com/vllm-project/vllm/pull/40967), [#41029](https://github.com/vllm-project/vllm/pull/41029), [#41797](https://github.com/vllm-project/vllm/pull/41797), [#45200](https://github.com/vllm-project/vllm/pull/45200), [#46104](https://github.com/vllm-project/vllm/pull/46104), [#57508](https://github.com/vllm-project/vllm/pull/57508), [#57784](https://github.com/vllm-project/vllm/pull/57784), [#58128](https://github.com/vllm-project/vllm/pull/58128), [#58142](https://github.com/vllm-project/vllm/pull/58142), [#58184](https://github.com/vllm-project/vllm/pull/58184), [#59053](https://github.com/vllm-project/vllm/pull/59053), [#64064](https://github.com/vllm-project/vllm/pull/64064) |
+| `vllm/model_executor/models/mimo_v2_mtp.py` | [#40967](https://github.com/vllm-project/vllm/pull/40967), [#41905](https://github.com/vllm-project/vllm/pull/41905), [#57508](https://github.com/vllm-project/vllm/pull/57508), [#58128](https://github.com/vllm-project/vllm/pull/58128), [#58142](https://github.com/vllm-project/vllm/pull/58142) |
+| `vllm/model_executor/models/mimo_v2_omni.py` | [#40967](https://github.com/vllm-project/vllm/pull/40967), [#49815](https://github.com/vllm-project/vllm/pull/49815), [#57784](https://github.com/vllm-project/vllm/pull/57784), [#58938](https://github.com/vllm-project/vllm/pull/58938), [#64179](https://github.com/vllm-project/vllm/pull/64179), [#66201](https://github.com/vllm-project/vllm/pull/66201), [#69436](https://github.com/vllm-project/vllm/pull/69436) |
 | `vllm/parser/mimo.py` | [#58019](https://github.com/vllm-project/vllm/pull/58019) |
 | `vllm/reasoning/mimo_engine_reasoning_parser.py` | [#58019](https://github.com/vllm-project/vllm/pull/58019) |
 | `vllm/tool_parsers/mimo_tool_parser.py` | [#58019](https://github.com/vllm-project/vllm/pull/58019) |
@@ -23,11 +33,12 @@
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 17
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 28
 - 原文档显式引用补充 PR 数: 4
-- 当前文档总 PR 数: 21
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 32
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -49,11 +60,22 @@
 | 2026-08-10 | [#49815](https://github.com/vllm-project/vllm/pull/49815) | merged | [Bugfix][MiMo] Apply vision attention sinks in the window attention path | `tests/models/multimodal/test_mimo_v2_omni.py`, `vllm/model_executor/models/mimo_v2_omni.py` |
 | 2026-09-19 | [#57508](https://github.com/vllm-project/vllm/pull/57508) | merged | [Bugfix][Model] Fix MiMo-V2.5 fused fp8 qkv_proj sharding (pre-shard count is num_key_value_heads; MTP path too) | `tests/models/quantization/test_mimo_v2_qkv_shard.py`, `vllm/model_executor/models/mimo_v2.py`, `vllm/model_executor/models/mimo_v2_mtp.py` |
 | 2026-09-20 | [#57784](https://github.com/vllm-project/vllm/pull/57784) | merged | [Feature] support bf16 MoE router and mxfp4 MoE for MiMo V2 | `vllm/model_executor/models/mimo_v2.py`, `vllm/model_executor/models/mimo_v2_omni.py` |
+| 2026-09-22 | [#57933](https://github.com/vllm-project/vllm/pull/57933) | merged | [Rust Frontend] Add MiMo V2.6 parser support | `rust/src/parser/src/tool/mimo.rs`, `rust/src/chat/src/parser/reasoning/mod.rs`, `rust/src/parser/src/reasoning/mod.rs` |
 | 2026-09-28 | [#58900](https://github.com/vllm-project/vllm/pull/58900) | merged | [Bugfix] Fix the two multimodal root tests that fail on main (OpenPangu-VL embed merge, MiMo sink test fixture) | `tests/models/multimodal/test_mimo_v2_omni.py`, `vllm/model_executor/models/openpangu_vl.py` |
-| 2026-09-29 | [#58142](https://github.com/vllm-project/vllm/pull/58142) | merged | [Bugfix][Model] MiMo: keep fused fp8 qkv_proj pairing state across weight-loading calls | `vllm/model_executor/models/mimo_v2.py`, `vllm/model_executor/models/mimo_v2_mtp.py` |
 | 2026-09-29 | [#58019](https://github.com/vllm-project/vllm/pull/58019) | merged | [Frontend] Support strict MiMo-V2.6 tool calling | `vllm/tool_parsers/mimo_tool_parser.py`, `vllm/reasoning/mimo_engine_reasoning_parser.py`, `vllm/parser/mimo.py` |
+| 2026-09-29 | [#58142](https://github.com/vllm-project/vllm/pull/58142) | merged | [Bugfix][Model] MiMo: keep fused fp8 qkv_proj pairing state across weight-loading calls | `vllm/model_executor/models/mimo_v2.py`, `vllm/model_executor/models/mimo_v2_mtp.py` |
 | 2026-09-29 | [#58938](https://github.com/vllm-project/vllm/pull/58938) | merged | [Bugfix][MiMo] Declare embedding_fields so an EPD pair can serve images | `vllm/model_executor/models/mimo_v2_omni.py` |
 | 2026-09-30 | [#58262](https://github.com/vllm-project/vllm/pull/58262) | merged | [ROCm][MoE] Support MiMo-V2.6 MXFP4 on gfx942 | `tests/models/quantization/test_mimo_v2_w4a16_routing.py`, `vllm/model_executor/layers/fused_moe/experts/aiter_mxfp4_w4a16_moe.py` |
+| 2026-09-30 | [#59148](https://github.com/vllm-project/vllm/pull/59148) | merged | [Rust Frontend] Use the MiMo structural-tag builder | `rust/src/parser/src/tool/mimo.rs` |
+| 2026-10-06 | [#58128](https://github.com/vllm-project/vllm/pull/58128) | merged | [Attention][Model] FP8 KV cache for Triton DiffKV and MiMo-V2.6-Flash | `vllm/model_executor/models/mimo_v2_mtp.py`, `vllm/model_executor/models/mimo_v2.py` |
+| 2026-10-20 | [#59053](https://github.com/vllm-project/vllm/pull/59053) | merged | [Feature][Quantization] Gather MiMo fused-QKV FP8 rows exactly by default | `tests/models/quantization/test_mimo_v2_qkv_shard.py`, `vllm/model_executor/models/mimo_v2.py` |
+| 2026-10-20 | [#58184](https://github.com/vllm-project/vllm/pull/58184) | merged | [Bugfix][Model] MiMo-V2: skip fused fp8 qkv_proj tensors for layers the model does not have | `tests/models/quantization/test_mimo_v2_qkv_shard.py`, `vllm/model_executor/models/mimo_v2.py` |
+| 2026-10-29 | [#64064](https://github.com/vllm-project/vllm/pull/64064) | merged | [ROCm][Model] Enable ROCm AITER unified attention for MiMo-V2.6 | `tests/models/test_mimo_v2_attention_backend.py`, `vllm/model_executor/models/mimo_v2.py` |
+| 2026-11-02 | [#64179](https://github.com/vllm-project/vllm/pull/64179) | merged | [Model] Enable --mm-encoder-tp-mode data for MiMo-V2.6 | `tests/models/multimodal/test_mimo_v2_omni.py`, `vllm/model_executor/models/mimo_v2_omni.py` |
+| 2026-11-07 | [#64588](https://github.com/vllm-project/vllm/pull/64588) | merged | [Doc][Recipe] MiMo-V2.5-Pro: split fused --max-model-len base arg | `recipes/models/XiaomiMiMo/MiMo-V2.5-Pro.yaml` |
+| 2026-11-10 | [#66201](https://github.com/vllm-project/vllm/pull/66201) | merged | [Bugfix][Model] MiMo-V2 omni: label video grids with the sampled frames' media time | `tests/models/multimodal/processing/test_mimo_v2_omni.py`, `vllm/model_executor/models/mimo_v2_omni.py` |
+| 2026-11-13 | [#67050](https://github.com/vllm-project/vllm/pull/67050) | merged | [Recipe][ROCm] MiMo-V2.6: use ROCM_AITER_UNIFIED_ATTN and add encoder-parallel opt-in | `recipes/models/XiaomiMiMo/MiMo-V2.6-Flash-RL.yaml`, `recipes/models/XiaomiMiMo/MiMo-V2.6-Pro-RL.yaml` |
+| 2026-12-02 | [#69436](https://github.com/vllm-project/vllm/pull/69436) | merged | [Bugfix][Model] MiMo-V2.6: apply ViT attention sink as a softmax-only logit | `vllm/model_executor/models/mimo_v2_omni.py`, `tests/models/multimodal/test_mimo_v2_omni.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -599,6 +621,29 @@ diff -- vllm/model_executor/models/mimo_v2_omni.py
   - runtime: `vllm/model_executor/models/mimo_v2.py` modified +8/-5; `vllm/model_executor/models/mimo_v2_omni.py` modified +4/-1
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/mimo_v2.py`, `vllm/model_executor/models/mimo_v2_omni.py`, `vllm/model_executor/models/qwen3_dflash.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
+### PR #57933 - [Rust Frontend] Add MiMo V2.6 parser support
+
+- 链接: https://github.com/vllm-project/vllm/pull/57933
+- 状态/时间: merged / 2026-09-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `rust/src/parser/src/tool/mimo.rs`；关联提交 `ff3c9cba3f45`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 13 个文件，+251/-36，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `rust/src/parser/src/tool/mimo.rs` added +91/-0 (91 lines)；`rust/src/chat/src/parser/reasoning/mod.rs` modified +7/-4 (11 lines)；`rust/src/parser/src/reasoning/mod.rs` modified +2/-0 (2 lines)。
+- 代码 diff 细节:
+  - `rust/src/parser/src/tool/mimo.rs` added +91/-0 (91 lines)
+  - `rust/src/chat/src/parser/reasoning/mod.rs` modified +7/-4 (11 lines)
+  - `rust/src/parser/src/reasoning/mod.rs` modified +2/-0 (2 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - other: `rust/src/parser/src/tool/mimo.rs` added +91/-0
+  - runtime: `rust/src/chat/src/parser/reasoning/mod.rs` modified +7/-4; `rust/src/parser/src/reasoning/mod.rs` modified +2/-0
+- 验证与风险: runtime 路径改动集中在 `rust/src/chat/src/parser/reasoning/mod.rs`, `rust/src/parser/src/reasoning/mod.rs`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
 ### PR #58900 - [Bugfix] Fix the two multimodal root tests that fail on main (OpenPangu-VL embed merge, MiMo sink test fixture)
 
 - 链接: https://github.com/vllm-project/vllm/pull/58900
@@ -635,42 +680,6 @@ diff -- vllm/model_executor/models/openpangu_vl.py
   - tests: `tests/models/multimodal/test_mimo_v2_omni.py` modified +3/-18
   - runtime: `vllm/model_executor/models/openpangu_vl.py` modified +12/-9
 - 验证与风险: diff 自带测试面 `tests/models/multimodal/test_mimo_v2_omni.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
-
-### PR #58142 - [Bugfix][Model] MiMo: keep fused fp8 qkv_proj pairing state across weight-loading calls
-
-- 链接: https://github.com/vllm-project/vllm/pull/58142
-- 状态/时间: merged / 2026-09-29
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/mimo_v2.py`, `vllm/model_executor/models/mimo_v2_mtp.py`；关联提交 `77e52645e9ba`
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+12/-3，可读 patch 29 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `vllm/model_executor/models/mimo_v2.py` modified +6/-2 (8 lines); hunks: -742,8 +742,12 @@ def load_weights(self, weights: Iterable[tuple[str, torch.T...; symbols: load_weights，涉及 `load_weights`；`vllm/model_executor/models/mimo_v2_mtp.py` modified +6/-1 (7 lines); hunks: -266,7 +266,12 @@ def load_weights(self, weights: Iterable[tuple[str, torch.T...; symbols: load_weights，涉及 `load_weights`。
-- 代码 diff 细节:
-  - `vllm/model_executor/models/mimo_v2.py` modified +6/-2 (8 lines); hunks: -742,8 +742,12 @@ def load_weights(self, weights: Iterable[tuple[str, torch.T...; symbols: load_weights
-  - `vllm/model_executor/models/mimo_v2_mtp.py` modified +6/-1 (7 lines); hunks: -266,7 +266,12 @@ def load_weights(self, weights: Iterable[tuple[str, torch.T...; symbols: load_weights
-- 关键代码摘录:
-
-```diff
-diff -- vllm/model_executor/models/mimo_v2.py
-@@ -742,8 +742,12 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Tensor]]) -> set[str]:
--        # sharded together.
--        pending_fp8_qkv_proj: dict[str, dict[str, torch.Tensor]] = {}
-+        # sharded together. The state must outlive this call: AutoWeightsLoader
-+        # delegates per contiguous group of names, so a pair can straddle two
-+        # calls and would otherwise be dropped silently.
-+        pending_fp8_qkv_proj = getattr(self, "_pending_fp8_qkv_proj", None)
-diff -- vllm/model_executor/models/mimo_v2_mtp.py
-@@ -266,7 +266,12 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Tensor]]) -> set[str]:
--        pending_qkv_proj: dict[str, dict[str, torch.Tensor]] = {}
-+        # The pairing state must outlive this call: AutoWeightsLoader delegates
-+        # per contiguous group of names, so a pair can straddle two calls and
-+        # would otherwise be dropped silently.
-+        pending_qkv_proj = getattr(self, "_pending_qkv_proj", None)
-+        if pending_qkv_proj is None:
-```
-
-- 提取文件（未人工审阅）:
-  - runtime: `vllm/model_executor/models/mimo_v2.py` modified +6/-2; `vllm/model_executor/models/mimo_v2_mtp.py` modified +6/-1
-- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/mimo_v2.py`, `vllm/model_executor/models/mimo_v2_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #58019 - [Frontend] Support strict MiMo-V2.6 tool calling
 
@@ -710,6 +719,42 @@ diff -- vllm/parser/mimo.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/tool_parsers/mimo_tool_parser.py` added +25/-0; `vllm/reasoning/mimo_engine_reasoning_parser.py` added +6/-0; `vllm/parser/mimo.py` added +42/-0
 - 验证与风险: diff 自带测试面 `requirements/test/cpu.txt`, `requirements/test/cuda.txt`, `requirements/test/rocm.txt`, `requirements/test/xpu.txt`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #58142 - [Bugfix][Model] MiMo: keep fused fp8 qkv_proj pairing state across weight-loading calls
+
+- 链接: https://github.com/vllm-project/vllm/pull/58142
+- 状态/时间: merged / 2026-09-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/mimo_v2.py`, `vllm/model_executor/models/mimo_v2_mtp.py`；关联提交 `77e52645e9ba`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+12/-3，可读 patch 29 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/mimo_v2.py` modified +6/-2 (8 lines); hunks: -742,8 +742,12 @@ def load_weights(self, weights: Iterable[tuple[str, torch.T...; symbols: load_weights，涉及 `load_weights`；`vllm/model_executor/models/mimo_v2_mtp.py` modified +6/-1 (7 lines); hunks: -266,7 +266,12 @@ def load_weights(self, weights: Iterable[tuple[str, torch.T...; symbols: load_weights，涉及 `load_weights`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/mimo_v2.py` modified +6/-2 (8 lines); hunks: -742,8 +742,12 @@ def load_weights(self, weights: Iterable[tuple[str, torch.T...; symbols: load_weights
+  - `vllm/model_executor/models/mimo_v2_mtp.py` modified +6/-1 (7 lines); hunks: -266,7 +266,12 @@ def load_weights(self, weights: Iterable[tuple[str, torch.T...; symbols: load_weights
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/mimo_v2.py
+@@ -742,8 +742,12 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Tensor]]) -> set[str]:
+-        # sharded together.
+-        pending_fp8_qkv_proj: dict[str, dict[str, torch.Tensor]] = {}
++        # sharded together. The state must outlive this call: AutoWeightsLoader
++        # delegates per contiguous group of names, so a pair can straddle two
++        # calls and would otherwise be dropped silently.
++        pending_fp8_qkv_proj = getattr(self, "_pending_fp8_qkv_proj", None)
+diff -- vllm/model_executor/models/mimo_v2_mtp.py
+@@ -266,7 +266,12 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Tensor]]) -> set[str]:
+-        pending_qkv_proj: dict[str, dict[str, torch.Tensor]] = {}
++        # The pairing state must outlive this call: AutoWeightsLoader delegates
++        # per contiguous group of names, so a pair can straddle two calls and
++        # would otherwise be dropped silently.
++        pending_qkv_proj = getattr(self, "_pending_qkv_proj", None)
++        if pending_qkv_proj is None:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/mimo_v2.py` modified +6/-2; `vllm/model_executor/models/mimo_v2_mtp.py` modified +6/-1
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/mimo_v2.py`, `vllm/model_executor/models/mimo_v2_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #58938 - [Bugfix][MiMo] Declare embedding_fields so an EPD pair can serve images
 
@@ -774,6 +819,322 @@ diff -- vllm/model_executor/layers/fused_moe/experts/aiter_mxfp4_w4a16_moe.py
   - tests: `tests/models/quantization/test_mimo_v2_w4a16_routing.py` added +176/-0
   - runtime: `vllm/model_executor/layers/fused_moe/experts/aiter_mxfp4_w4a16_moe.py` modified +16/-5
 - 验证与风险: diff 自带测试面 `tests/models/quantization/test_mimo_v2_w4a16_routing.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #59148 - [Rust Frontend] Use the MiMo structural-tag builder
+
+- 链接: https://github.com/vllm-project/vllm/pull/59148
+- 状态/时间: merged / 2026-09-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `rust/src/parser/src/tool/mimo.rs`；关联提交 `8039d3cbfd55`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 4 个文件，+34/-5，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `rust/src/parser/src/tool/mimo.rs` modified +30/-1 (31 lines)。
+- 代码 diff 细节:
+  - `rust/src/parser/src/tool/mimo.rs` modified +30/-1 (31 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - other: `rust/src/parser/src/tool/mimo.rs` modified +30/-1
+- 验证与风险: 未看到显式测试文件；下一次修改同一区域时需要补足模型加载、短文本生成和 parser/多模态输入的回归验证。
+
+### PR #58128 - [Attention][Model] FP8 KV cache for Triton DiffKV and MiMo-V2.6-Flash
+
+- 链接: https://github.com/vllm-project/vllm/pull/58128
+- 状态/时间: merged / 2026-10-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/mimo_v2.py`, `vllm/model_executor/models/mimo_v2_mtp.py`；关联提交 `21d93d0d8c0e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+111/-15，可读 patch 321 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/mimo_v2_mtp.py` modified +6/-1 (7 lines); hunks: -24,7 +24,7; -64,6 +64,7 @@ def __init__(; symbols: __init__，涉及 `__init__`；`vllm/model_executor/models/mimo_v2.py` modified +6/-0 (6 lines); hunks: -372,6 +372,10 @@ def __init__(self, vllm_config: VllmConfig, prefix: str = "...; -389,6 +393,7 @@ def __init__(self, vllm_config: VllmConfig, prefix: str = ""...; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/mimo_v2_mtp.py` modified +6/-1 (7 lines); hunks: -24,7 +24,7; -64,6 +64,7 @@ def __init__(; symbols: __init__
+  - `vllm/model_executor/models/mimo_v2.py` modified +6/-0 (6 lines); hunks: -372,6 +372,10 @@ def __init__(self, vllm_config: VllmConfig, prefix: str = "...; -389,6 +393,7 @@ def __init__(self, vllm_config: VllmConfig, prefix: str = ""...; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/mimo_v2_mtp.py
+@@ -24,7 +24,7 @@
+-from vllm.config import VllmConfig
++from vllm.config import CacheConfig, VllmConfig
+@@ -64,6 +64,7 @@ def __init__(
++        cache_config: CacheConfig | None = None,
+@@ -100,6 +101,7 @@ def __init__(
++            cache_config=cache_config,
+diff -- vllm/model_executor/models/mimo_v2.py
+@@ -372,6 +372,10 @@ def __init__(self, vllm_config: VllmConfig, prefix: str = "") -> None:
++        # cache_config.sliding_window holds MiMo's SWA window; global layers
++        # would otherwise fall back to it in Attention.
++        cache_config = vllm_config.cache_config
++        cache_config.sliding_window = None
+@@ -389,6 +393,7 @@ def __init__(self, vllm_config: VllmConfig, prefix: str = "") -> None:
++                cache_config=cache_config,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/mimo_v2_mtp.py` modified +6/-1; `vllm/model_executor/models/mimo_v2.py` modified +6/-0
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/mimo_v2_mtp.py`, `vllm/model_executor/models/mimo_v2.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #59053 - [Feature][Quantization] Gather MiMo fused-QKV FP8 rows exactly by default
+
+- 链接: https://github.com/vllm-project/vllm/pull/59053
+- 状态/时间: merged / 2026-10-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/quantization/test_mimo_v2_qkv_shard.py`, `vllm/model_executor/models/mimo_v2.py`；关联提交 `3b518982806c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+327/-18，可读 patch 452 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/quantization/test_mimo_v2_qkv_shard.py` modified +179/-5 (184 lines); hunks: -17,7 +17,11; -76,10 +80,10 @@ def _quantize_chunks(truth, num_heads, num_kv_heads, head_di...; symbols: _quantize_chunks, _owned_rows, _owned_index，涉及 `_quantize_chunks, _owned_rows, _owned_index`；`vllm/model_executor/models/mimo_v2.py` modified +148/-13 (161 lines); hunks: -234,6 +234,7 @@ def __init__(; -260,16 +261,36 @@ def __init__(; symbols: __init__, forward，涉及 `__init__, forward`。
+- 代码 diff 细节:
+  - `tests/models/quantization/test_mimo_v2_qkv_shard.py` modified +179/-5 (184 lines); hunks: -17,7 +17,11; -76,10 +80,10 @@ def _quantize_chunks(truth, num_heads, num_kv_heads, head_di...; symbols: _quantize_chunks, _owned_rows, _owned_index
+  - `vllm/model_executor/models/mimo_v2.py` modified +148/-13 (161 lines); hunks: -234,6 +234,7 @@ def __init__(; -260,16 +261,36 @@ def __init__(; symbols: __init__, forward
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/quantization/test_mimo_v2_qkv_shard.py
+@@ -17,7 +17,11 @@
+-from vllm.model_executor.models.mimo_v2 import _shard_fp8_qkv_proj
++from vllm.model_executor.models.mimo_v2 import (
++    _fused_qkv_kv_chunk_rows,
++    _shard_fp8_qkv_proj,
++    _split_qkv,
++)
+diff -- vllm/model_executor/models/mimo_v2.py
+@@ -234,6 +234,7 @@ def __init__(
++        fused_qkv_chunks: int = 0,
+@@ -260,16 +261,36 @@ def __init__(
+-        self.qkv_proj = QKVParallelLinear(
+-            hidden_size,
+-            self.head_dim,
+-            self.total_num_heads,
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/quantization/test_mimo_v2_qkv_shard.py` modified +179/-5
+  - runtime: `vllm/model_executor/models/mimo_v2.py` modified +148/-13
+- 验证与风险: 选中的变更文件包含测试 `tests/models/quantization/test_mimo_v2_qkv_shard.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #58184 - [Bugfix][Model] MiMo-V2: skip fused fp8 qkv_proj tensors for layers the model does not have
+
+- 链接: https://github.com/vllm-project/vllm/pull/58184
+- 状态/时间: merged / 2026-10-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/quantization/test_mimo_v2_qkv_shard.py`, `vllm/model_executor/models/mimo_v2.py`；关联提交 `79218659a6d7`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+65/-0，可读 patch 83 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/quantization/test_mimo_v2_qkv_shard.py` modified +62/-0 (62 lines); hunks: -14,6 +14,8; -405,3 +407,63 @@ def test_wrong_chunk_count_is_detected():; symbols: test_wrong_chunk_count_is_detected, test_load_weights_pairs_split_fp8_qkv_proj_and_skips_absent_layers，涉及 `test_wrong_chunk_count_is_detected, test_load_weights_pairs_split_fp8_qkv_proj_and_skips_absent_layers`；`vllm/model_executor/models/mimo_v2.py` modified +3/-0 (3 lines); hunks: -1020,6 +1020,9 @@ def _try_load_fp8_qkv_proj(; symbols: _try_load_fp8_qkv_proj，涉及 `_try_load_fp8_qkv_proj`。
+- 代码 diff 细节:
+  - `tests/models/quantization/test_mimo_v2_qkv_shard.py` modified +62/-0 (62 lines); hunks: -14,6 +14,8; -405,3 +407,63 @@ def test_wrong_chunk_count_is_detected():; symbols: test_wrong_chunk_count_is_detected, test_load_weights_pairs_split_fp8_qkv_proj_and_skips_absent_layers
+  - `vllm/model_executor/models/mimo_v2.py` modified +3/-0 (3 lines); hunks: -1020,6 +1020,9 @@ def _try_load_fp8_qkv_proj(; symbols: _try_load_fp8_qkv_proj
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/quantization/test_mimo_v2_qkv_shard.py
+@@ -14,6 +14,8 @@
++from types import SimpleNamespace
+@@ -405,3 +407,63 @@ def test_wrong_chunk_count_is_detected():
++def test_load_weights_pairs_split_fp8_qkv_proj_and_skips_absent_layers(monkeypatch):
++    """Through ``MiMoV2Model.load_weights``: a layer's fused fp8 ``qkv_proj``
++    weight and scale arriving in separate calls (AutoWeightsLoader groups, #58142)
++    still load; the pair for a layer the instance does not have (checkpoint
+diff -- vllm/model_executor/models/mimo_v2.py
+@@ -1020,6 +1020,9 @@ def _try_load_fp8_qkv_proj(
++        if f"{prefix}.weight" not in params_dict:
++            # Layer absent from this instance, e.g. truncated num_hidden_layers.
++            return True
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/quantization/test_mimo_v2_qkv_shard.py` modified +62/-0
+  - runtime: `vllm/model_executor/models/mimo_v2.py` modified +3/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/models/quantization/test_mimo_v2_qkv_shard.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #64064 - [ROCm][Model] Enable ROCm AITER unified attention for MiMo-V2.6
+
+- 链接: https://github.com/vllm-project/vllm/pull/64064
+- 状态/时间: merged / 2026-10-29
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/test_mimo_v2_attention_backend.py`, `vllm/model_executor/models/mimo_v2.py`；关联提交 `a6c3635e3660`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 10 个文件，+637/-31，可读 patch 826 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/test_mimo_v2_attention_backend.py` added +205/-0 (205 lines); hunks: -0,0 +1,205; symbols: bf16_default_dtype, restore_diffkv_head_size_v, state, _build_attention，涉及 `bf16_default_dtype, restore_diffkv_head_size_v, state`；`vllm/model_executor/models/mimo_v2.py` modified +19/-7 (26 lines); hunks: -317,15 +317,24 @@ def __init__(; -337,8 +346,11 @@ def __init__(; symbols: __init__, attribute，涉及 `__init__, attribute`。
+- 代码 diff 细节:
+  - `tests/models/test_mimo_v2_attention_backend.py` added +205/-0 (205 lines); hunks: -0,0 +1,205; symbols: bf16_default_dtype, restore_diffkv_head_size_v, state, _build_attention
+  - `vllm/model_executor/models/mimo_v2.py` modified +19/-7 (26 lines); hunks: -317,15 +317,24 @@ def __init__(; -337,8 +346,11 @@ def __init__(; symbols: __init__, attribute
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/test_mimo_v2_attention_backend.py
+@@ -0,0 +1,205 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""MiMo-V2.6 has head_dim 192 but v_head_dim 128, so only backends that keep
++V's width out of the K path can serve it. An explicit ``--attention-backend``
++from that set has to be honored; any other request has to fall back to the
++DiffKV auto-pick with a warning rather than mount a backend that cannot serve
+diff -- vllm/model_executor/models/mimo_v2.py
+@@ -317,15 +317,24 @@ def __init__(
+-        # Use DiffKV backend when V has a different head dim than K.
+-        # Auto-pick FA-DiffKV when FA3/4 is usable on this device, else fall
+-        # back to TRITON_ATTN_DIFFKV.  Users can force a choice via
+-        # `--attention-backend <FLASH_ATTN_DIFFKV|TRITON_ATTN_DIFFKV>`.
++        # V has a different head dim than K. Honor an explicit backend that
++        # declares it can serve that geometry; anything else keeps the auto-pick
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/test_mimo_v2_attention_backend.py` added +205/-0
+  - runtime: `vllm/model_executor/models/mimo_v2.py` modified +19/-7
+- 验证与风险: 选中的变更文件包含测试 `tests/models/test_mimo_v2_attention_backend.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #64179 - [Model] Enable --mm-encoder-tp-mode data for MiMo-V2.6
+
+- 链接: https://github.com/vllm-project/vllm/pull/64179
+- 状态/时间: merged / 2026-11-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/test_mimo_v2_omni.py`, `vllm/model_executor/models/mimo_v2_omni.py`；关联提交 `0e5b2ba118cf`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+111/-2，可读 patch 145 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/multimodal/test_mimo_v2_omni.py` modified +101/-0 (101 lines); hunks: -5,6 +5,11; -73,3 +78,99 @@ def test_window_attention_applies_sinks(vision_attn_env, num_...; symbols: test_window_attention_applies_sinks, _build_attention, _stub_encoder_parallelism, _attention_inputs，涉及 `test_window_attention_applies_sinks, _build_attention, _stub_encoder_parallelism`；`vllm/model_executor/models/mimo_v2_omni.py` modified +8/-1 (9 lines); hunks: -162,7 +162,12 @@ def __init__(; -1229,6 +1234,8 @@ def get_dummy_mm_data(; symbols: __init__, get_dummy_mm_data, MiMoV2OmniForCausalLM，涉及 `__init__, get_dummy_mm_data, MiMoV2OmniForCausalLM`。
+- 代码 diff 细节:
+  - `tests/models/multimodal/test_mimo_v2_omni.py` modified +101/-0 (101 lines); hunks: -5,6 +5,11; -73,3 +78,99 @@ def test_window_attention_applies_sinks(vision_attn_env, num_...; symbols: test_window_attention_applies_sinks, _build_attention, _stub_encoder_parallelism, _attention_inputs
+  - `vllm/model_executor/models/mimo_v2_omni.py` modified +8/-1 (9 lines); hunks: -162,7 +162,12 @@ def __init__(; -1229,6 +1234,8 @@ def get_dummy_mm_data(; symbols: __init__, get_dummy_mm_data, MiMoV2OmniForCausalLM
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/multimodal/test_mimo_v2_omni.py
+@@ -5,6 +5,11 @@
++from vllm.config.multimodal import MultiModalConfig
++from vllm.model_executor.models import mimo_v2_omni
++from vllm.model_executor.models.interfaces import (
++    supports_multimodal_encoder_tp_data,
++)
+@@ -73,3 +78,99 @@ def test_window_attention_applies_sinks(vision_attn_env, num_kv_heads):
+diff -- vllm/model_executor/models/mimo_v2_omni.py
+@@ -162,7 +162,12 @@ def __init__(
+-        self.tp_rank = parallel_state.get_tensor_model_parallel_rank()
++        # Data parallel runs the whole encoder on every rank, so the rank has to
++        # collapse with the size: otherwise the per-head slices below start past
++        # the end of the head range on ranks > 0.
++        self.tp_rank = (
++            0 if use_data_parallel else parallel_state.get_tensor_model_parallel_rank()
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/multimodal/test_mimo_v2_omni.py` modified +101/-0
+  - runtime: `vllm/model_executor/models/mimo_v2_omni.py` modified +8/-1
+- 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/test_mimo_v2_omni.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #64588 - [Doc][Recipe] MiMo-V2.5-Pro: split fused --max-model-len base arg
+
+- 链接: https://github.com/vllm-project/vllm/pull/64588
+- 状态/时间: merged / 2026-11-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/XiaomiMiMo/MiMo-V2.5-Pro.yaml`；关联提交 `d90f5573a3bc`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+4/-1，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `recipes/models/XiaomiMiMo/MiMo-V2.5-Pro.yaml` modified +4/-1 (5 lines)。
+- 代码 diff 细节:
+  - `recipes/models/XiaomiMiMo/MiMo-V2.5-Pro.yaml` modified +4/-1 (5 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `recipes/models/XiaomiMiMo/MiMo-V2.5-Pro.yaml` modified +4/-1
+- 验证与风险: 该 PR 主要落在文档/示例 `recipes/models/XiaomiMiMo/MiMo-V2.5-Pro.yaml`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #66201 - [Bugfix][Model] MiMo-V2 omni: label video grids with the sampled frames' media time
+
+- 链接: https://github.com/vllm-project/vllm/pull/66201
+- 状态/时间: merged / 2026-11-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/processing/test_mimo_v2_omni.py`, `vllm/model_executor/models/mimo_v2_omni.py`；关联提交 `9f3644bbdc94`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+148/-5，可读 patch 203 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/multimodal/processing/test_mimo_v2_omni.py` added +112/-0 (112 lines); hunks: -0,0 +1,112; symbols: processor, _metadata, _process, test_labels_use_frame_media_time，涉及 `processor, _metadata, _process`；`vllm/model_executor/models/mimo_v2_omni.py` modified +36/-5 (41 lines); hunks: -32,7 +32,11; -678,13 +682,37 @@ def load_weights(self, weights: Iterable[tuple[str, torch....; symbols: load_weights, _video_timestamps, MiMoV2OmniMultiModalDataParser, _get_video_with_metadata，涉及 `load_weights, _video_timestamps, MiMoV2OmniMultiModalDataParser`。
+- 代码 diff 细节:
+  - `tests/models/multimodal/processing/test_mimo_v2_omni.py` added +112/-0 (112 lines); hunks: -0,0 +1,112; symbols: processor, _metadata, _process, test_labels_use_frame_media_time
+  - `vllm/model_executor/models/mimo_v2_omni.py` modified +36/-5 (41 lines); hunks: -32,7 +32,11; -678,13 +682,37 @@ def load_weights(self, weights: Iterable[tuple[str, torch....; symbols: load_weights, _video_timestamps, MiMoV2OmniMultiModalDataParser, _get_video_with_metadata
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/multimodal/processing/test_mimo_v2_omni.py
+@@ -0,0 +1,112 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""MiMo-V2 omni video timestamps must follow the sampled frames' media time.
++Uses the public `XiaomiMiMo/MiMo-V2.5` config and tokenizer (no weights).
++"""
++import numpy as np
+diff -- vllm/model_executor/models/mimo_v2_omni.py
+@@ -32,7 +32,11 @@
+-from vllm.multimodal.inputs import MultiModalFieldConfig, MultiModalKwargsItems
++from vllm.multimodal.inputs import (
++    MultiModalFieldConfig,
++    MultiModalKwargsItems,
++    VideoItem,
++)
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/multimodal/processing/test_mimo_v2_omni.py` added +112/-0
+  - runtime: `vllm/model_executor/models/mimo_v2_omni.py` modified +36/-5
+- 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/processing/test_mimo_v2_omni.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #67050 - [Recipe][ROCm] MiMo-V2.6: use ROCM_AITER_UNIFIED_ATTN and add encoder-parallel opt-in
+
+- 链接: https://github.com/vllm-project/vllm/pull/67050
+- 状态/时间: merged / 2026-11-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/XiaomiMiMo/MiMo-V2.6-Flash-RL.yaml`, `recipes/models/XiaomiMiMo/MiMo-V2.6-Pro-RL.yaml`；关联提交 `9763d76048b3`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+65/-7，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `recipes/models/XiaomiMiMo/MiMo-V2.6-Flash-RL.yaml` modified +44/-2 (46 lines)；`recipes/models/XiaomiMiMo/MiMo-V2.6-Pro-RL.yaml` modified +21/-5 (26 lines)。
+- 代码 diff 细节:
+  - `recipes/models/XiaomiMiMo/MiMo-V2.6-Flash-RL.yaml` modified +44/-2 (46 lines)
+  - `recipes/models/XiaomiMiMo/MiMo-V2.6-Pro-RL.yaml` modified +21/-5 (26 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `recipes/models/XiaomiMiMo/MiMo-V2.6-Flash-RL.yaml` modified +44/-2; `recipes/models/XiaomiMiMo/MiMo-V2.6-Pro-RL.yaml` modified +21/-5
+- 验证与风险: 该 PR 主要落在文档/示例 `recipes/models/XiaomiMiMo/MiMo-V2.6-Flash-RL.yaml`, `recipes/models/XiaomiMiMo/MiMo-V2.6-Pro-RL.yaml`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #69436 - [Bugfix][Model] MiMo-V2.6: apply ViT attention sink as a softmax-only logit
+
+- 链接: https://github.com/vllm-project/vllm/pull/69436
+- 状态/时间: merged / 2026-12-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/test_mimo_v2_omni.py`, `vllm/model_executor/models/mimo_v2_omni.py`；关联提交 `743bfe51c5b1`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+11/-8，可读 patch 58 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/mimo_v2_omni.py` modified +7/-5 (12 lines); hunks: -241,11 +241,11 @@ def _forward_window_attn(; -272,7 +272,7 @@ def _forward_window_attn(; symbols: _forward_window_attn, MiMoV2OmniForCausalLM，涉及 `_forward_window_attn, MiMoV2OmniForCausalLM`；`tests/models/multimodal/test_mimo_v2_omni.py` modified +4/-3 (7 lines); hunks: -29,19 +29,20 @@ def vision_attn_env(dist_init):; symbols: vision_attn_env, _reference，涉及 `vision_attn_env, _reference`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/mimo_v2_omni.py` modified +7/-5 (12 lines); hunks: -241,11 +241,11 @@ def _forward_window_attn(; -272,7 +272,7 @@ def _forward_window_attn(; symbols: _forward_window_attn, MiMoV2OmniForCausalLM
+  - `tests/models/multimodal/test_mimo_v2_omni.py` modified +4/-3 (7 lines); hunks: -29,19 +29,20 @@ def vision_attn_env(dist_init):; symbols: vision_attn_env, _reference
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/mimo_v2_omni.py
+@@ -241,11 +241,11 @@ def _forward_window_attn(
+-        """Window attention with the per-head sink applied to key 0.
++        """Window attention with the per-head sink as a null softmax logit.
+-        The reference adds `sinks[h]` to the logit of each sequence's first
+-        key, which the Triton prefill kernel supports directly, so the softmax
+-        normalizes over the biased scores in one pass.
++        The sink only enlarges the softmax denominator and carries no value.
+diff -- tests/models/multimodal/test_mimo_v2_omni.py
+@@ -29,19 +29,20 @@ def vision_attn_env(dist_init):
+-    """Dense windowed softmax with the sink added to each sequence's key 0."""
++    """Dense windowed softmax with the sink as an extra null logit."""
+-        scores[..., 0] += sinks.float().view(-1, 1)
+-        out[start:end] = torch.einsum("hqk,khd->qhd", scores.softmax(-1), vs)
++        sink = sinks.float().view(-1, 1, 1).expand(-1, end - start, 1)
++        probs = torch.cat([scores, sink], dim=-1).softmax(-1)[..., :-1]
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/mimo_v2_omni.py` modified +7/-5
+  - tests: `tests/models/multimodal/test_mimo_v2_omni.py` modified +4/-3
+- 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/test_mimo_v2_omni.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

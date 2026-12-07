@@ -10,89 +10,90 @@
 | `cpp/tensorrt_llm/kernels/dsv3MinLatencyKernels/dsv3RouterGemm.cu` | [#4560](https://github.com/NVIDIA/TensorRT-LLM/pull/4560), [#9799](https://github.com/NVIDIA/TensorRT-LLM/pull/9799) |
 | `cpp/tensorrt_llm/kernels/dsv3MinLatencyKernels/dsv3RouterGemm.h` | [#4560](https://github.com/NVIDIA/TensorRT-LLM/pull/4560) |
 | `cpp/tensorrt_llm/thop/dsv3FusedAGemmOp.cpp` | [#4560](https://github.com/NVIDIA/TensorRT-LLM/pull/4560) |
-| `cpp/tensorrt_llm/thop/dsv3RopeOp.cpp` | no direct PR-number commit |
+| `cpp/tensorrt_llm/thop/dsv3RopeOp.cpp` | no retained PR matched this path |
 | `cpp/tensorrt_llm/thop/dsv3RouterGemmOp.cpp` | [#4560](https://github.com/NVIDIA/TensorRT-LLM/pull/4560) |
 | `docs/source/blogs/Best_perf_practice_on_DeepSeek-R1_in_TensorRT-LLM.md` | [#3232](https://github.com/NVIDIA/TensorRT-LLM/pull/3232), [#5235](https://github.com/NVIDIA/TensorRT-LLM/pull/5235), [#5600](https://github.com/NVIDIA/TensorRT-LLM/pull/5600), [#5796](https://github.com/NVIDIA/TensorRT-LLM/pull/5796) |
-| `docs/source/blogs/tech_blog/blog01_Pushing_Latency_Boundaries_Optimizing_DeepSeek-R1_Performance_on_NVIDIA_B200_GPUs.md` | no direct PR-number commit |
-| `docs/source/blogs/tech_blog/blog02_DeepSeek_R1_MTP_Implementation_and_Optimization.md` | no direct PR-number commit |
-| `docs/source/blogs/tech_blog/blog03_Optimizing_DeepSeek_R1_Throughput_on_NVIDIA_Blackwell_GPUs.md` | no direct PR-number commit |
-| `docs/source/deployment-guide/deployment-guide-for-deepseek-r1-on-trtllm.md` | no direct PR-number commit |
-| `examples/configs/curated/deepseek-r1-deepgemm.yaml` | no direct PR-number commit |
-| `examples/configs/curated/deepseek-r1-latency.yaml` | no direct PR-number commit |
-| `examples/configs/curated/deepseek-r1-throughput.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp4_conc16.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp4_conc8.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc1.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc1024.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc128.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc16.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc2.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc2048.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc256.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc32.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc4.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc512.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc64.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc8.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc1.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc1024.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc128.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc16.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc2.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc2048.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc256.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc32.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc4.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc512.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc64.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc8.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp4_conc16.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp4_conc32.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp4_conc8.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc1.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc1024.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc128.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc16.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc2.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc2048.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc256.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc32.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc4.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc512.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc64.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc8.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc1.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc1024.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc128.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc16.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc2.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc2048.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc256.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc32.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc4.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc512.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc64.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc8.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc1.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc128.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc16.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc2.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc256.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc32.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc4.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc512.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc64.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc8.yaml` | no direct PR-number commit |
-| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/8k1k_tp8_conc1.yaml` | no direct PR-number commit |
-| ... | 170 more files omitted from table; all were used for git tracing. |
+| `docs/source/blogs/tech_blog/blog01_Pushing_Latency_Boundaries_Optimizing_DeepSeek-R1_Performance_on_NVIDIA_B200_GPUs.md` | no retained PR matched this path |
+| `docs/source/blogs/tech_blog/blog02_DeepSeek_R1_MTP_Implementation_and_Optimization.md` | no retained PR matched this path |
+| `docs/source/blogs/tech_blog/blog03_Optimizing_DeepSeek_R1_Throughput_on_NVIDIA_Blackwell_GPUs.md` | no retained PR matched this path |
+| `docs/source/deployment-guide/deployment-guide-for-deepseek-r1-on-trtllm.md` | no retained PR matched this path |
+| `examples/configs/curated/deepseek-r1-deepgemm.yaml` | no retained PR matched this path |
+| `examples/configs/curated/deepseek-r1-latency.yaml` | no retained PR matched this path |
+| `examples/configs/curated/deepseek-r1-throughput.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp4_conc16.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp4_conc8.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc1.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc1024.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc128.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc16.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc2.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc2048.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc256.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc32.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc4.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc512.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc64.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k1k_tp8_conc8.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc1.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc1024.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc128.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc16.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc2.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc2048.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc256.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc32.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc4.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc512.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc64.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/1k8k_tp8_conc8.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp4_conc16.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp4_conc32.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp4_conc8.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc1.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc1024.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc128.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc16.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc2.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc2048.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc256.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc32.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc4.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc512.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc64.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/B200/8k1k_tp8_conc8.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc1.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc1024.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc128.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc16.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc2.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc2048.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc256.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc32.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc4.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc512.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc64.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k1k_tp8_conc8.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc1.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc128.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc16.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc2.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc256.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc32.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc4.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc512.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc64.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc8.yaml` | no retained PR matched this path |
+| `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/8k1k_tp8_conc1.yaml` | no retained PR matched this path |
+| ... | 167 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 41
-- Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 41
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Git timeline checked through [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d) on 2026-12-07
+- Git-traced PRs: 45
+- Extra PRs preserved from existing docs: 1
+- Total PRs in this document: 46
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -139,6 +140,11 @@
 | 2026-08-07 | [#17397](https://github.com/NVIDIA/TensorRT-LLM/pull/17397) | merged | [https://nvbugs/6523520][fix] Halve gb200 r1-fp4 128k8k con128 multi_round to fit perf-sanity budget | `tests/scripts/perf-sanity/disaggregated/gb200_deepseek-r1-fp4_128k8k_con128_ctx1_pp8_gen1_dep16_eplb0_mtp1_ccb-NIXL.yaml` |
 | 2026-08-12 | [#17427](https://github.com/NVIDIA/TensorRT-LLM/pull/17427) | merged | [https://nvbugs/6472256][fix] Fix disagg stress cluster flapping and DeepSeek R1 FP4 ctx OOM; add aiperf error-rate gate | `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp4_gentp4_deepseek_r1_v2_fp4_tllm.yaml`, `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp4_gentp4_deepseek_r1_v2_fp4_tllm_mtp.yaml` |
 | 2026-09-21 | [#19332](https://github.com/NVIDIA/TensorRT-LLM/pull/19332) | merged | [None][test] Add coverage for DeepseekV32ForCausalLM | `tests/unittest/_torch/modeling/test_modeling_deepseekv32.py` |
+| 2026-10-07 | [#19226](https://github.com/NVIDIA/TensorRT-LLM/pull/19226) | merged | [#19225][fix] Keep markdown fences in DeepSeek V3 streamed content | `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py` |
+| 2026-11-17 | [#22136](https://github.com/NVIDIA/TensorRT-LLM/pull/22136) | merged | [TRTLLM-14886][feat] Qualify DeepSeek-V3 (MLA + CUTLASS MoE) for MX | `tensorrt_llm/_torch/models/modeling_deepseekv3.py`, `tests/unittest/_torch/pyexecutor/test_model_loader_mx_deepseek_v3.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv3.py` |
+| 2026-11-25 | [#22282](https://github.com/NVIDIA/TensorRT-LLM/pull/22282) | merged | [TRTLLM-17824][feat] Static EPLB for the DeepSeek-R1 modeling_v2 target | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py` |
+| 2026-12-02 | [#22797](https://github.com/NVIDIA/TensorRT-LLM/pull/22797) | merged | [TRTLLM-17824][fix] Release checkpoint keys as the DeepSeek-R1 Modeling V2 target loads | `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` |
+| 2026-12-03 | [#23178](https://github.com/NVIDIA/TensorRT-LLM/pull/23178) | merged | [https://nvbugs/7045027][test] Fix VR200 startup timeout for DeepSeek-V3-Lite disagg tests | `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1385,6 +1391,172 @@ diff -- tests/unittest/_torch/modeling/test_modeling_deepseekv32.py
 - Extracted files (not manually reviewed):
   - tests: `tests/unittest/_torch/modeling/test_modeling_deepseekv32.py` added +201/-0
 - Risk and verification: The diff ships test coverage in `tests/integration/test_lists/test-db/l0_h100.yml`, `tests/unittest/_torch/modeling/test_modeling_deepseekv32.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #19226 - [#19225][fix] Keep markdown fences in DeepSeek V3 streamed content
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/19226
+- Status/date: merged / 2026-10-07
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py`; associated commits `0f4c99e739ac`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +17/-1, 32 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py` modified +1/-1 (2 lines); hunks: -109,7 +109,7 @@ def parse_streaming_increment(self, new_text: str, tools: Li...; symbols: parse_streaming_increment, touching `parse_streaming_increment`.
+- Code diff details:
+  - `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py` modified +1/-1 (2 lines); hunks: -109,7 +109,7 @@ def parse_streaming_increment(self, new_text: str, tools: Li...; symbols: parse_streaming_increment
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/serve/tool_parser/deepseekv3_parser.py
+@@ -109,7 +109,7 @@ def parse_streaming_increment(self, new_text: str, tools: List[Tool]) -> Streami
+-            for e_token in [self.eot_token, "'''", "<｜tool▁call▁end｜>"]:
++            for e_token in [self.eot_token, "<｜tool▁call▁end｜>"]:
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py` modified +1/-1
+- Risk and verification: Runtime changes concentrate in `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #22136 - [TRTLLM-14886][feat] Qualify DeepSeek-V3 (MLA + CUTLASS MoE) for MX
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/22136
+- Status/date: merged / 2026-11-17
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_deepseekv3.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv3.py`, `tests/unittest/_torch/pyexecutor/test_model_loader_mx_deepseek_v3.py`; associated commits `a8b2da508369`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 16 files, +1867/-104, 2413 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/models/modeling_deepseekv3.py` modified +14/-0 (14 lines); hunks: -2108,6 +2108,20 @@ def load_weights(self, weights: ConsumableWeightsDict):; symbols: load_weights, setup_post_transform_receiver_aliases, setup_aliases, touching `load_weights, setup_post_transform_receiver_aliases, setup_aliases`; `tests/unittest/_torch/pyexecutor/test_model_loader_mx_deepseek_v3.py` added +1096/-0 (1096 lines); hunks: -0,0 +1,1096; symbols: _UnqualifiedDeepseekV3ForCausalLM, _hf_config, _tiny_model, _hf_state_dict, touching `_UnqualifiedDeepseekV3ForCausalLM, _hf_config, _tiny_model`; `tests/unittest/_torch/modeling/test_modeling_deepseekv3.py` modified +152/-0 (152 lines); hunks: -540,3 +540,155 @@ def fresh_metadata(length):; symbols: fresh_metadata, _tiny_dense_deepseek_v3, test_mla_v_b_proj_alias_is_restored_structurally_and_idempotently, _break_dtype, touching `fresh_metadata, _tiny_dense_deepseek_v3, test_mla_v_b_proj_alias_is_restored_structurally_and_idempotently`.
+- Code diff details:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv3.py` modified +14/-0 (14 lines); hunks: -2108,6 +2108,20 @@ def load_weights(self, weights: ConsumableWeightsDict):; symbols: load_weights, setup_post_transform_receiver_aliases, setup_aliases
+  - `tests/unittest/_torch/pyexecutor/test_model_loader_mx_deepseek_v3.py` added +1096/-0 (1096 lines); hunks: -0,0 +1,1096; symbols: _UnqualifiedDeepseekV3ForCausalLM, _hf_config, _tiny_model, _hf_state_dict
+  - `tests/unittest/_torch/modeling/test_modeling_deepseekv3.py` modified +152/-0 (152 lines); hunks: -540,3 +540,155 @@ def fresh_metadata(length):; symbols: fresh_metadata, _tiny_dense_deepseek_v3, test_mla_v_b_proj_alias_is_restored_structurally_and_idempotently, _break_dtype
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv3.py
+@@ -2108,6 +2108,20 @@ def load_weights(self, weights: ConsumableWeightsDict):
++    def setup_post_transform_receiver_aliases(self) -> None:
++        """Bind each MLA `v_b_proj` as a view of the V rows of `kv_b_proj.weight`.
++        `DeepseekV3WeightLoader` makes that binding while it loads. A staged MX
++        receiver gets its weights without the loader, so MX receiver
++        preparation (`model_hooks.prepare_post_transform_receiver`) calls this
++        before the weights arrive, and only for a root that qualified for
+diff -- tests/unittest/_torch/pyexecutor/test_model_loader_mx_deepseek_v3.py
+@@ -0,0 +1,1096 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+diff -- tests/unittest/_torch/modeling/test_modeling_deepseekv3.py
+@@ -540,3 +540,155 @@ def fresh_metadata(length):
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv3.py` modified +14/-0
+  - tests: `tests/unittest/_torch/pyexecutor/test_model_loader_mx_deepseek_v3.py` added +1096/-0; `tests/unittest/_torch/modeling/test_modeling_deepseekv3.py` modified +152/-0
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/pyexecutor/test_model_loader_mx_deepseek_v3.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv3.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #22282 - [TRTLLM-17824][feat] Static EPLB for the DeepSeek-R1 modeling_v2 target
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/22282
+- Status/date: merged / 2026-11-25
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/routing.py`, `tests/integration/defs/accuracy/modeling_v2/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_accuracy.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` and 8 files; associated commits `5119b0ccd25c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 22 files, +1829/-124, 2476 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py` modified +104/-68 (172 lines); hunks: -26,6 +26,11; -74,6 +79,7; symbols: __init__, _LayerWeights, _layer_views, touching `__init__, _LayerWeights, _layer_views`; `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py` added +146/-0 (146 lines); hunks: -0,0 +1,146; symbols: _placement, _eplb_core, test_eplb_slots_hold_the_placed_experts, test_eplb_load_fills_every_slot_with_its_expert, touching `_placement, _eplb_core, test_eplb_slots_hold_the_placed_experts`; `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py` added +129/-0 (129 lines); hunks: -0,0 +1,129; symbols: _placement, test_static_eplb_registers_every_routed_layer, touching `_placement, test_static_eplb_registers_every_routed_layer`; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +45/-29 (74 lines); hunks: -17,8 +17,13; -65,8 +70,9; symbols: _pair, _expert_window, build, DeepseekV3DefaultWeights, touching `_pair, _expert_window, build`.
+- Code diff details:
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py` modified +104/-68 (172 lines); hunks: -26,6 +26,11; -74,6 +79,7; symbols: __init__, _LayerWeights, _layer_views
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py` added +146/-0 (146 lines); hunks: -0,0 +1,146; symbols: _placement, _eplb_core, test_eplb_slots_hold_the_placed_experts, test_eplb_load_fills_every_slot_with_its_expert
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py` added +129/-0 (129 lines); hunks: -0,0 +1,129; symbols: _placement, test_static_eplb_registers_every_routed_layer
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +45/-29 (74 lines); hunks: -17,8 +17,13; -65,8 +70,9; symbols: _pair, _expert_window, build, DeepseekV3DefaultWeights
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/routing.py` modified +33/-1 (34 lines); hunks: -16,7 +16,13; -69,6 +75,16; symbols: route
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py
+@@ -26,6 +26,11 @@
++Under static EPLB (`moe_config.load_balancer`, attention DP at dep4 and dep8) every routed
++MoE layer registers with the engine's load balancer, its experts are loaded by slot rather than
++by a contiguous expert window (weights.py), and `_experts` routes the router's expert ids to
++slot ids before the runner, which then works in slots. See `catalog/moe/eplb.py`.
+@@ -74,6 +79,7 @@
++from tensorrt_llm._torch.modeling_v2.catalog.moe.eplb import EplbLayer, eplb_call
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py
+@@ -0,0 +1,146 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""The deepseek default target's per-rank weight shares under static EPLB, checked on the CPU.
++Under static EPLB a rank holds a contiguous range of expert slots, and each slot holds the
++expert the load balancer's placement puts there, possibly an expert another slot also holds.
++The checks reuse the shares test's synthetic checkpoint and its world-size-1 oracle
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py
+@@ -0,0 +1,129 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py` modified +104/-68; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +45/-29; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/routing.py` modified +33/-1
+  - tests: `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py` added +146/-0; `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py` added +129/-0; `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` modified +10/-6; `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_weight_table.py` modified +3/-2; `tests/unittest/_torch/modeling_v2/test_modeling_v2_routing.py` modified +173/-4
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_weight_table.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #22797 - [TRTLLM-17824][fix] Release checkpoint keys as the DeepSeek-R1 Modeling V2 target loads
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/22797
+- Status/date: merged / 2026-12-02
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py`; associated commits `7d0152449a28`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +102/-5, 170 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` modified +68/-1 (69 lines); hunks: -240,11 +240,18 @@ def __init__(self, cfg, keys=None):; -255,6 +262,18 @@ def __getitem__(self, key):; symbols: __init__, __contains__, __getitem__, full, touching `__init__, __contains__, __getitem__`; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +34/-4 (38 lines); hunks: -75,6 +75,7; -783,18 +784,48 @@ def expected_unconsumed(self, core, weights) -> set:; symbols: expected_unconsumed, load, done, fill, touching `expected_unconsumed, load, done`.
+- Code diff details:
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` modified +68/-1 (69 lines); hunks: -240,11 +240,18 @@ def __init__(self, cfg, keys=None):; -255,6 +262,18 @@ def __getitem__(self, key):; symbols: __init__, __contains__, __getitem__, full
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +34/-4 (38 lines); hunks: -75,6 +75,7; -783,18 +784,48 @@ def expected_unconsumed(self, core, weights) -> set:; symbols: expected_unconsumed, load, done, fill
+- Key code excerpts:
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py
+@@ -240,11 +240,18 @@ def __init__(self, cfg, keys=None):
++        self.released: set = set()
++        # ("read", (key,)) per item access and ("release", keys) per
++        # mark_consumed_keys call, in the order `load` made them.
++        self.events: list = []
+-        return self.open or dict.__contains__(self, key)
++        return key not in self.released and (self.open or dict.__contains__(self, key))
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py
+@@ -75,6 +75,7 @@
++from collections import Counter
+@@ -783,18 +784,48 @@ def expected_unconsumed(self, core, weights) -> set:
+-        coverage is asserted in both directions, not only checkpoint-side."""
++        coverage is asserted in both directions, not only checkpoint-side.
++        Keys leave the engine's dict (`mark_consumed_keys`) as early as they can, as
++        the built-in models release what they consume: the keys this rank never reads
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` modified +68/-1
+  - runtime: `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +34/-4
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23178 - [https://nvbugs/7045027][test] Fix VR200 startup timeout for DeepSeek-V3-Lite disagg tests
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23178
+- Status/date: merged / 2026-12-03
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml`; associated commits `94563bc094b8`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +6/-4, 45 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml` modified +2/-0 (2 lines); hunks: -8,6 +8,7 @@ backend: pytorch; -21,6 +22,7 @@ context_servers:.
+- Code diff details:
+  - `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml` modified +2/-0 (2 lines); hunks: -8,6 +8,7 @@ backend: pytorch; -21,6 +22,7 @@ context_servers:
+- Key code excerpts:
+
+```diff
+diff -- tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml
+@@ -8,6 +8,7 @@ backend: pytorch
++  max_batch_size: 8
+@@ -21,6 +22,7 @@ context_servers:
++  max_batch_size: 8
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml` modified +2/-0
+- Risk and verification: The selected diff files include tests in `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

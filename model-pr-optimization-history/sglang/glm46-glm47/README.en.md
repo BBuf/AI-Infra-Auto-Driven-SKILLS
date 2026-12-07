@@ -4,29 +4,29 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/GLM/GLM-4.6.mdx` | no direct PR-number commit |
-| `docs/cookbook/autoregressive/GLM/GLM-4.6V.mdx` | no direct PR-number commit |
-| `docs/cookbook/autoregressive/GLM/GLM-4.7-Flash.mdx` | no direct PR-number commit |
-| `docs/cookbook/autoregressive/GLM/GLM-4.7.mdx` | no direct PR-number commit |
-| `python/sglang/srt/arg_groups/model_overrides/glm4_moe.py` | no direct PR-number commit |
+| `docs/cookbook/autoregressive/GLM/GLM-4.6.mdx` | no retained PR matched this path |
+| `docs/cookbook/autoregressive/GLM/GLM-4.6V.mdx` | no retained PR matched this path |
+| `docs/cookbook/autoregressive/GLM/GLM-4.7-Flash.mdx` | no retained PR matched this path |
+| `docs/cookbook/autoregressive/GLM/GLM-4.7.mdx` | no retained PR matched this path |
+| `python/sglang/srt/arg_groups/model_overrides/glm4_moe.py` | no retained PR matched this path |
 | `python/sglang/srt/function_call/glm47_moe_detector.py` | [#15333](https://github.com/sgl-project/sglang/pull/15333), [#15753](https://github.com/sgl-project/sglang/pull/15753), [#28149](https://github.com/sgl-project/sglang/pull/28149), [#38890](https://github.com/sgl-project/sglang/pull/38890) |
 | `python/sglang/srt/function_call/glm4_moe_detector.py` | [#13989](https://github.com/sgl-project/sglang/pull/13989), [#15333](https://github.com/sgl-project/sglang/pull/15333), [#15753](https://github.com/sgl-project/sglang/pull/15753), [#38890](https://github.com/sgl-project/sglang/pull/38890) |
 | `python/sglang/srt/models/glm4_moe.py` | [#13873](https://github.com/sgl-project/sglang/pull/13873), [#14585](https://github.com/sgl-project/sglang/pull/14585), [#15333](https://github.com/sgl-project/sglang/pull/15333), [#17166](https://github.com/sgl-project/sglang/pull/17166), [#21403](https://github.com/sgl-project/sglang/pull/21403), [#21660](https://github.com/sgl-project/sglang/pull/21660), [#21851](https://github.com/sgl-project/sglang/pull/21851) |
-| `python/sglang/srt/models/glm4_moe_lite.py` | [#21851](https://github.com/sgl-project/sglang/pull/21851), [#22509](https://github.com/sgl-project/sglang/pull/22509), [#26088](https://github.com/sgl-project/sglang/pull/26088), [#28516](https://github.com/sgl-project/sglang/pull/28516), [#31388](https://github.com/sgl-project/sglang/pull/31388) |
+| `python/sglang/srt/models/glm4_moe_lite.py` | [#21851](https://github.com/sgl-project/sglang/pull/21851), [#22509](https://github.com/sgl-project/sglang/pull/22509), [#26088](https://github.com/sgl-project/sglang/pull/26088), [#28516](https://github.com/sgl-project/sglang/pull/28516), [#31388](https://github.com/sgl-project/sglang/pull/31388), [#49531](https://github.com/sgl-project/sglang/pull/49531), [#50849](https://github.com/sgl-project/sglang/pull/50849) |
 | `python/sglang/srt/models/glm4_moe_lite_nextn.py` | [#26088](https://github.com/sgl-project/sglang/pull/26088) |
 | `python/sglang/srt/models/glm4_moe_nextn.py` | [#13873](https://github.com/sgl-project/sglang/pull/13873) |
 | `test/registered/amd/accuracy/mi35x/test_glm47_fp8_eval_mi35x.py` | [#21534](https://github.com/sgl-project/sglang/pull/21534) |
-| `test/registered/attention/test_glm4_moe_lite_deterministic.py` | [#33945](https://github.com/sgl-project/sglang/pull/33945) |
-| `test/registered/moe/test_glm4_moe_models.py` | no direct PR-number commit |
-| `test/registered/unit/function_call/test_glm47_schema_types.py` | no direct PR-number commit |
+| `test/registered/moe/test_glm4_moe_models.py` | no retained PR matched this path |
+| `test/registered/unit/function_call/test_glm47_schema_types.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 17
-- Extra PRs preserved from existing docs: 39
-- Total PRs in this document: 56
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git-traced PRs: 18
+- Extra PRs preserved from existing docs: 40
+- Total PRs in this document: 58
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -35,8 +35,8 @@
 | 2025-11-05 | [#12456](https://github.com/sgl-project/sglang/pull/12456) | merged | [fix] Handle escaped characters in GLM tool call parser to prevent double serialization | `test/srt/test_function_call_parser.py`, `python/sglang/srt/function_call/glm4_moe_detector.py` |
 | 2025-11-25 | [#13786](https://github.com/sgl-project/sglang/pull/13786) | merged | Overlap glm moe gemms in two cuda streams | `python/sglang/srt/models/glm4_moe.py` |
 | 2025-12-01 | [#13873](https://github.com/sgl-project/sglang/pull/13873) | merged | Feat: GLM-4.6 supports shared experts fusion | `python/sglang/srt/models/glm4_moe.py`, `python/sglang/srt/models/glm4_moe_nextn.py` |
-| 2025-12-08 | [#14568](https://github.com/sgl-project/sglang/pull/14568) | closed | update custom_logit_processor.py for. GLM-4.5 and GLM-4.6 support | `python/sglang/srt/models/glm4v_moe.py`, `docs/basic_usage/glmv.md`, `docs/basic_usage/glm45.md` |
 | 2025-12-08 | [#14585](https://github.com/sgl-project/sglang/pull/14585) | merged | [Glm46v] Bug fix for accuracy drop and unable to launch server | `python/sglang/srt/models/glm4_moe.py` |
+| 2025-12-08 | [#14568](https://github.com/sgl-project/sglang/pull/14568) | closed | update custom_logit_processor.py for. GLM-4.5 and GLM-4.6 support | `python/sglang/srt/models/glm4v_moe.py`, `docs/basic_usage/glmv.md`, `docs/basic_usage/glm45.md` |
 | 2025-12-13 | [#13989](https://github.com/sgl-project/sglang/pull/13989) | merged | Fix GLM-4.6 tool calls don't support streaming output for arguments i… | `python/sglang/srt/function_call/glm4_moe_detector.py` |
 | 2025-12-20 | [#15333](https://github.com/sgl-project/sglang/pull/15333) | merged | [GLM-4.7] GLM-4.7 Tool Parser and Doc Update | `python/sglang/srt/function_call/glm47_moe_detector.py`, `python/sglang/srt/function_call/glm4_moe_detector.py`, `python/sglang/srt/models/glm4_moe.py` |
 | 2025-12-21 | [#15520](https://github.com/sgl-project/sglang/pull/15520) | merged | [model-gateway]: Tool parser for glm47 | `sgl-model-gateway/tests/tool_parser_glm47_moe.rs`, `sgl-model-gateway/src/tool_parser/parsers/glm4_moe.rs`, `sgl-model-gateway/tests/tool_parser_glm4_moe.rs` |
@@ -61,8 +61,8 @@
 | 2026-04-28 | [#22961](https://github.com/sgl-project/sglang/pull/22961) | merged | [NPU] Fix issue and support GLM-4.5V | `python/sglang/srt/models/glm4_moe.py` |
 | 2026-05-14 | [#25197](https://github.com/sgl-project/sglang/pull/25197) | merged | ci: decouple stage and runner for cuda registry | `test/registered/layers/test_fla_layernorm_guard.py`, `test/registered/models/test_dummy_grok_models.py`, `test/registered/models/test_ministral3_models.py` |
 | 2026-05-16 | [#25420](https://github.com/sgl-project/sglang/pull/25420) | merged | [CI] Rename basic CI `stage-a/b/c` -> `base-a/b/c` for symmetry with extra CI | `.github/workflows/pr-test-multimodal-gen.yml`, `test/registered/bench_fn/test_bench_serving_reasoning_stream.py`, `test/registered/function_call/test_kimik2_detector.py` |
-| 2026-05-18 | [#17869](https://github.com/sgl-project/sglang/pull/17869) | closed | [NPU]Support model GLM-4.7-Flash for npu, accuracy 81% | `test/registered/ascend/llm_models/test_ascend_glm4_7_flash.py`, `python/sglang/srt/hardware_backend/npu/attention/ascend_backend.py`, `python/sglang/srt/hardware_backend/npu/modules/deepseek_v2_attention_mla_npu.py` |
 | 2026-05-18 | [#22822](https://github.com/sgl-project/sglang/pull/22822) | merged | [Refactor] Refactor DeepEP dispatcher | `python/sglang/srt/layers/moe/token_dispatcher/deepep.py`, `python/sglang/srt/layers/moe/utils.py`, `python/sglang/srt/layers/moe/ep_moe/layer.py` |
+| 2026-05-18 | [#17869](https://github.com/sgl-project/sglang/pull/17869) | closed | [NPU]Support model GLM-4.7-Flash for npu, accuracy 81% | `test/registered/ascend/llm_models/test_ascend_glm4_7_flash.py`, `python/sglang/srt/hardware_backend/npu/attention/ascend_backend.py`, `python/sglang/srt/hardware_backend/npu/modules/deepseek_v2_attention_mla_npu.py` |
 | 2026-05-19 | [#25524](https://github.com/sgl-project/sglang/pull/25524) | merged | [Bug Fix] Align glm4_moe_nextn NPU MTP loading with qwen3 MTP | `python/sglang/srt/models/glm4_moe_nextn.py` |
 | 2026-05-20 | [#25821](https://github.com/sgl-project/sglang/pull/25821) | merged | [Refactor] Rename NSA → DSA: user-facing aliases, file/class/import rename | `python/sglang/srt/layers/attention/nsa/tilelang_kernel.py`, `python/sglang/srt/layers/attention/dsa/tilelang_kernel.py`, `python/sglang/srt/layers/attention/nsa_backend.py` |
 | 2026-05-20 | [#25825](https://github.com/sgl-project/sglang/pull/25825) | merged | [Refactor] Pass PP start_layer via model constructor instead of forward_batch.token_to_kv_pool | `python/sglang/srt/models/llama.py`, `python/sglang/srt/models/glm4_moe.py`, `python/sglang/srt/models/qwen2.py` |
@@ -81,13 +81,15 @@
 | 2026-06-25 | [#29261](https://github.com/sgl-project/sglang/pull/29261) | merged | [Docs] Fix broken links in cookbook | `docs_new/cookbook/autoregressive/DeepSeek/DeepSeek-V4.mdx`, `docs_new/cookbook/autoregressive/GLM/GLM-4.7.mdx`, `docs_new/cookbook/autoregressive/NVIDIA/Nemotron3-Nano-Omni.mdx` |
 | 2026-07-16 | [#31388](https://github.com/sgl-project/sglang/pull/31388) | merged | [NPU]revert add scoring func for GLM 4.7 Flash | `python/sglang/srt/models/glm4_moe_lite.py` |
 | 2026-08-03 | [#22801](https://github.com/sgl-project/sglang/pull/22801) | closed | [NPU]add dual-stream and deepep support for GLM-4.7-Flash | `python/sglang/srt/models/glm4_moe_lite.py`, `python/sglang/srt/layers/moe/token_dispatcher/deepep.py` |
-| 2026-08-10 | [#18930](https://github.com/sgl-project/sglang/pull/18930) | closed | [AMD] Unit tests for mtp in GLM-4.7 | `python/sglang/srt/layers/attention/aiter_backend.py`, `test/registered/amd/test_glm4v_fp8_mtp.py` |
 | 2026-08-10 | [#19040](https://github.com/sgl-project/sglang/pull/19040) | closed | feat: add Glm4MoeLiteConfig and fix enable_a2a_moe for GLM-4.7-Flash | `python/sglang/srt/configs/glm4_moe_lite.py`, `python/sglang/srt/configs/__init__.py`, `python/sglang/srt/models/glm4_moe_lite.py` |
+| 2026-08-10 | [#18930](https://github.com/sgl-project/sglang/pull/18930) | closed | [AMD] Unit tests for mtp in GLM-4.7 | `python/sglang/srt/layers/attention/aiter_backend.py`, `test/registered/amd/test_glm4v_fp8_mtp.py` |
 | 2026-08-12 | [#33945](https://github.com/sgl-project/sglang/pull/33945) | merged | feat: support deterministic FA4 for GLM-4.7-Flash | `test/registered/attention/test_glm4_moe_lite_deterministic.py`, `python/sglang/srt/layers/quantization/unquant.py`, `python/sglang/srt/server_args.py` |
 | 2026-08-14 | [#11951](https://github.com/sgl-project/sglang/pull/11951) | closed | WIP: Fix glm-4.6 tool call streaming parse | `sgl-router/src/tool_parser/parsers/glm4_moe_parser.rs`, `python/sglang/srt/function_call/glm4_moe_detector.py`, `sgl-router/tests/tool_parser_glm4_moe.rs` |
 | 2026-08-22 | [#19106](https://github.com/sgl-project/sglang/pull/19106) | closed | Fix GLM4 MoE Lite CompressedTensors serving and transformers version checks | `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/models/glm4_moe_lite.py`, `python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py` |
 | 2026-08-29 | [#23067](https://github.com/sgl-project/sglang/pull/23067) | closed | Fix: forward continue_final_message kwargs in Glm45Detector | `test/registered/unit/parser/test_reasoning_parser.py`, `python/sglang/srt/parser/reasoning_parser.py` |
 | 2026-09-15 | [#38890](https://github.com/sgl-project/sglang/pull/38890) | merged | Support non-strict GLM47 tool calls with EBNF constraints | `python/sglang/srt/function_call/glm4_moe_detector.py`, `python/sglang/srt/function_call/glm47_moe_detector.py` |
+| 2026-11-11 | [#49531](https://github.com/sgl-project/sglang/pull/49531) | merged | [Fix] GLM-4.7-Flash: Load compressed-tensors W4A16 checkpoints | `python/sglang/srt/models/glm4_moe_lite.py` |
+| 2026-11-16 | [#50849](https://github.com/sgl-project/sglang/pull/50849) | merged | [Fix] dcp: Plan DCP attention metadata for GLM-4.7-Flash prefix hits | `python/sglang/srt/models/glm4_moe_lite.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -188,14 +190,35 @@ diff -- python/sglang/srt/models/glm4_moe_nextn.py
   - runtime: `python/sglang/srt/models/glm4_moe.py` modified +74/-19; `python/sglang/srt/models/glm4_moe_nextn.py` modified +4/-0
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/moe/fused_moe_triton/configs/triton_3_4_0/E=161,N=192,device_name=NVIDIA_H200,dtype=fp8_w8a8,per_channel_quant=True.json`, `python/sglang/srt/layers/moe/fused_moe_triton/fused_moe.py`, `python/sglang/srt/layers/moe/fused_moe_triton/fused_moe_triton_config.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
+### PR #14585 - [Glm46v] Bug fix for accuracy drop and unable to launch server
+
+- Link: https://github.com/sgl-project/sglang/pull/14585
+- Status/date: merged / 2025-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/glm4_moe.py`; associated commits `cf0478d602ce`; preserved from an explicit existing history/skill citation
+- Diff scope read: GitHub Pull Request files API returned 12 files, +308/-29, 530 readable patch lines; this card prioritizes model-related and high-change files.
+- Motivation: Title: "[Glm46v] Bug fix for accuracy drop and unable to launch server"; model line: GLM-4.6/4.7; category: bug fix; main diff: `python/sglang/srt/models/glm4_moe.py`; technical summary: Covers "[Glm46v] Bug fix for accuracy drop and unable to launch server"; the main implementation surface is `python/sglang/srt/models/glm4_moe.py`. File-level evidence, code excerpts, and validation risks are preserved below.
+- Key implementation: `python/sglang/srt/models/glm4_moe.py` modified +1/-0 (1 lines); hunks: -361,6 +361,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/glm4_moe.py` modified +1/-0 (1 lines); hunks: -361,6 +361,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/glm4_moe.py
+@@ -361,6 +361,7 @@ def __init__(
+```
+
+- Reviewed files:
+  - runtime: `python/sglang/srt/models/glm4_moe.py` modified +1/-0
+- Risk and verification: Runtime changes concentrate in `python/pyproject.toml`, `python/sglang/srt/configs/qwen3_omni.py`, `python/sglang/srt/configs/qwen3_vl.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
 ### PR #14568 - update custom_logit_processor.py for. GLM-4.5 and GLM-4.6 support
 
 - Link: https://github.com/sgl-project/sglang/pull/14568
 - Status/date: closed / 2025-12-08
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 6 files, +222/-1, 269 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "update custom_logit_processor.py for. GLM-4.5 and GLM-4.6 support"; model line: GLM-4.6/4.7; category: docs/tests/CI; main diff: `python/sglang/srt/models/glm4v_moe.py`, `docs/basic_usage/glmv.md`, `docs/basic_usage/glm45.md`; technical summary: Covers "update custom_logit_processor.py for. GLM-4.5 and GLM-4.6 support"; the main implementation surface is `python/sglang/srt/models/glm4v_moe.py`, `docs/basic_usage/glmv.md`, `docs/basic_usage/glm45.md`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/models/glm4v_moe.py` modified +4/-0 (4 lines); hunks: -7,6 +7,7; -36,7 +37,9 @@ def __init__(; symbols: __init__, touching `__init__`; `docs/basic_usage/glmv.md` added +136/-0 (136 lines); hunks: -0,0 +1,136; `docs/basic_usage/glm45.md` added +70/-0 (70 lines); hunks: -0,0 +1,70; `python/sglang/srt/sampling/custom_logit_processor.py` modified +8/-0 (8 lines); hunks: -112,6 +112,14 @@ def __call__(self, logits, custom_param_list: list[dict[str...; symbols: __call__, Glm4MoeThinkingBudgetLogitProcessor, Qwen3ThinkingBudgetLogitProcessor, touching `__call__, Glm4MoeThinkingBudgetLogitProcessor, Qwen3ThinkingBudgetLogitProcessor`.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +222/-1, 269 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/glm4v_moe.py` modified +4/-0 (4 lines); hunks: -7,6 +7,7; -36,7 +37,9 @@ def __init__(; symbols: __init__, touching `__init__`; `docs/basic_usage/glmv.md` added +136/-0 (136 lines); hunks: -0,0 +1,136; `docs/basic_usage/glm45.md` added +70/-0 (70 lines); hunks: -0,0 +1,70; `python/sglang/srt/sampling/custom_logit_processor.py` modified +8/-0 (8 lines); hunks: -112,6 +112,14 @@ def __call__(self, logits, custom_param_list: list[dict[str...; symbols: __call__, Glm4MoeThinkingBudgetLogitProcessor, Qwen3ThinkingBudgetLogitProcessor, touching `__call__, Glm4MoeThinkingBudgetLogitProcessor, Qwen3ThinkingBudgetLogitProcessor`.
 - Code diff details:
   - `python/sglang/srt/models/glm4v_moe.py` modified +4/-0 (4 lines); hunks: -7,6 +7,7; -36,7 +37,9 @@ def __init__(; symbols: __init__
   - `docs/basic_usage/glmv.md` added +136/-0 (136 lines); hunks: -0,0 +1,136
@@ -225,31 +248,10 @@ diff -- docs/basic_usage/glm45.md
 @@ -0,0 +1,70 @@
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/glm4v_moe.py` modified +4/-0; `python/sglang/srt/sampling/custom_logit_processor.py` modified +8/-0
   - docs: `docs/basic_usage/glmv.md` added +136/-0; `docs/basic_usage/glm45.md` added +70/-0; `docs/basic_usage/popular_model_usage.rst` modified +3/-1; `docs/advanced_features/dp_for_multi_modal_encoder.md` modified +1/-0
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/glm4v_moe.py`, `python/sglang/srt/sampling/custom_logit_processor.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
-
-### PR #14585 - [Glm46v] Bug fix for accuracy drop and unable to launch server
-
-- Link: https://github.com/sgl-project/sglang/pull/14585
-- Status/date: merged / 2025-12-08
-- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/glm4_moe.py`; associated commits `cf0478d602ce`; preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 12 files, +308/-29, 530 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "[Glm46v] Bug fix for accuracy drop and unable to launch server"; model line: GLM-4.6/4.7; category: bug fix; main diff: `python/sglang/srt/models/glm4_moe.py`; technical summary: Covers "[Glm46v] Bug fix for accuracy drop and unable to launch server"; the main implementation surface is `python/sglang/srt/models/glm4_moe.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/models/glm4_moe.py` modified +1/-0 (1 lines); hunks: -361,6 +361,7 @@ def __init__(; symbols: __init__, touching `__init__`.
-- Code diff details:
-  - `python/sglang/srt/models/glm4_moe.py` modified +1/-0 (1 lines); hunks: -361,6 +361,7 @@ def __init__(; symbols: __init__
-- Key code excerpts:
-
-```diff
-diff -- python/sglang/srt/models/glm4_moe.py
-@@ -361,6 +361,7 @@ def __init__(
-```
-
-- Reviewed files:
-  - runtime: `python/sglang/srt/models/glm4_moe.py` modified +1/-0
-- Risk and verification: Runtime changes concentrate in `python/pyproject.toml`, `python/sglang/srt/configs/qwen3_omni.py`, `python/sglang/srt/configs/qwen3_vl.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #13989 - Fix GLM-4.6 tool calls don't support streaming output for arguments i…
 
@@ -1088,47 +1090,6 @@ diff -- test/registered/layers/mamba/test_causal_conv1d.py
   - tests: `test/registered/bench_fn/test_bench_serving_reasoning_stream.py` modified +1/-1; `test/registered/function_call/test_kimik2_detector.py` modified +1/-1; `test/registered/layers/mamba/test_causal_conv1d.py` modified +1/-1; `test/registered/layers/mamba/test_mamba2_mixer.py` modified +1/-1; `test/registered/layers/mamba/test_mamba_ssm.py` modified +1/-1; `test/registered/layers/mamba/test_mamba_ssm_ssd.py` modified +1/-1
 - Risk and verification: The diff ships test coverage in `python/sglang/jit_kernel/tests/deepseek_v4/test_c128_v2.py`, `python/sglang/jit_kernel/tests/deepseek_v4/test_c4_v2.py`, `python/sglang/jit_kernel/tests/test_activation.py`, `python/sglang/jit_kernel/tests/test_add_constant.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
-### PR #17869 - [NPU]Support model GLM-4.7-Flash for npu, accuracy 81%
-
-- Link: https://github.com/sgl-project/sglang/pull/17869
-- Status/date: closed / 2026-05-18
-- Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 4 files, +86/-5, 113 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "[NPU]Support model GLM-4.7-Flash for npu, accuracy 81%"; model line: GLM-4.6/4.7; category: performance/backend optimization; main diff: `test/registered/ascend/llm_models/test_ascend_glm4_7_flash.py`, `python/sglang/srt/hardware_backend/npu/attention/ascend_backend.py`, `python/sglang/srt/hardware_backend/npu/modules/deepseek_v2_attention_mla_npu.py`; technical summary: Covers "[NPU]Support model GLM-4.7-Flash for npu, accuracy 81%"; the main implementation surface is `test/registered/ascend/llm_models/test_ascend_glm4_7_flash.py`, `python/sglang/srt/hardware_backend/npu/attention/ascend_backend.py`, `python/sglang/srt/hardware_backend/npu/modules/deepseek_v2_attention_mla_npu.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `test/registered/ascend/llm_models/test_ascend_glm4_7_flash.py` added +54/-0 (54 lines); hunks: -0,0 +1,54; symbols: TestGLM47Flash, touching `TestGLM47Flash`; `python/sglang/srt/hardware_backend/npu/attention/ascend_backend.py` modified +30/-4 (34 lines); hunks: -1001,10 +1001,36 @@ def forward_extend(; symbols: forward_extend, touching `forward_extend`; `python/sglang/srt/hardware_backend/npu/modules/deepseek_v2_attention_mla_npu.py` modified +1/-1 (2 lines); hunks: -103,7 +103,7 @@ def forward_mha_prepare_npu(; symbols: forward_mha_prepare_npu, touching `forward_mha_prepare_npu`; `python/sglang/test/ascend/test_ascend_utils.py` modified +1/-0 (1 lines); hunks: -110,6 +110,7.
-- Code diff details:
-  - `test/registered/ascend/llm_models/test_ascend_glm4_7_flash.py` added +54/-0 (54 lines); hunks: -0,0 +1,54; symbols: TestGLM47Flash
-  - `python/sglang/srt/hardware_backend/npu/attention/ascend_backend.py` modified +30/-4 (34 lines); hunks: -1001,10 +1001,36 @@ def forward_extend(; symbols: forward_extend
-  - `python/sglang/srt/hardware_backend/npu/modules/deepseek_v2_attention_mla_npu.py` modified +1/-1 (2 lines); hunks: -103,7 +103,7 @@ def forward_mha_prepare_npu(; symbols: forward_mha_prepare_npu
-  - `python/sglang/test/ascend/test_ascend_utils.py` modified +1/-0 (1 lines); hunks: -110,6 +110,7
-- Key code excerpts:
-
-```diff
-diff -- test/registered/ascend/llm_models/test_ascend_glm4_7_flash.py
-@@ -0,0 +1,54 @@
-+import os
-+import unittest
-+from sglang.test.ascend.gsm8k_ascend_mixin import GSM8KAscendMixin
-+from sglang.test.ascend.test_ascend_utils import GLM_4_7_FLASH_WEIGHTS_PATH
-+from sglang.test.ci.ci_register import register_npu_ci
-+from sglang.test.test_utils import CustomTestCase
-diff -- python/sglang/srt/hardware_backend/npu/attention/ascend_backend.py
-@@ -1001,10 +1001,36 @@ def forward_extend(
--            assert (
--                layer.qk_head_dim != layer.v_head_dim
--            ), "FIA only supports qk_head_dim != v_head_dim"
--            if layer.v_head_dim in [256]:
-+            if layer.qk_head_dim == layer.v_head_dim:
-+                """FIA only supports qk_head_dim != v_head_dim"""
-diff -- python/sglang/srt/hardware_backend/npu/modules/deepseek_v2_attention_mla_npu.py
-@@ -103,7 +103,7 @@ def forward_mha_prepare_npu(
-```
-
-- Reviewed files:
-  - tests: `test/registered/ascend/llm_models/test_ascend_glm4_7_flash.py` added +54/-0; `python/sglang/test/ascend/test_ascend_utils.py` modified +1/-0
-  - runtime: `python/sglang/srt/hardware_backend/npu/attention/ascend_backend.py` modified +30/-4; `python/sglang/srt/hardware_backend/npu/modules/deepseek_v2_attention_mla_npu.py` modified +1/-1
-- Risk and verification: The diff ships test coverage in `python/sglang/test/ascend/test_ascend_utils.py`, `test/registered/ascend/llm_models/test_ascend_glm4_7_flash.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #22822 - [Refactor] Refactor DeepEP dispatcher
 
 - Link: https://github.com/sgl-project/sglang/pull/22822
@@ -1169,6 +1130,47 @@ diff -- python/sglang/srt/layers/moe/ep_moe/layer.py
 - Reviewed files:
   - runtime: `python/sglang/srt/layers/moe/token_dispatcher/deepep.py` modified +77/-31; `python/sglang/srt/layers/moe/utils.py` modified +76/-0; `python/sglang/srt/layers/moe/ep_moe/layer.py` modified +6/-21; `python/sglang/srt/models/qwen3_5_mtp.py` modified +0/-15; `python/sglang/srt/models/qwen3_next_mtp.py` modified +0/-15; `python/sglang/srt/layers/quantization/modelslim/schemes/modelslim_w4a4_int4_moe.py` modified +11/-3
 - Risk and verification: The diff ships test coverage in `test/manual/layers/moe/test_moe_runners_4gpu.py`, `test/manual/test_w4a8_deepseek_v3.py`, `test/registered/4-gpu-models/test_deepseek_v3_cutedsl_4gpu.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #17869 - [NPU]Support model GLM-4.7-Flash for npu, accuracy 81%
+
+- Link: https://github.com/sgl-project/sglang/pull/17869
+- Status/date: closed / 2026-05-18
+- Trace source: preserved from an explicit existing history/skill citation
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +86/-5, 113 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/ascend/llm_models/test_ascend_glm4_7_flash.py` added +54/-0 (54 lines); hunks: -0,0 +1,54; symbols: TestGLM47Flash, touching `TestGLM47Flash`; `python/sglang/srt/hardware_backend/npu/attention/ascend_backend.py` modified +30/-4 (34 lines); hunks: -1001,10 +1001,36 @@ def forward_extend(; symbols: forward_extend, touching `forward_extend`; `python/sglang/srt/hardware_backend/npu/modules/deepseek_v2_attention_mla_npu.py` modified +1/-1 (2 lines); hunks: -103,7 +103,7 @@ def forward_mha_prepare_npu(; symbols: forward_mha_prepare_npu, touching `forward_mha_prepare_npu`; `python/sglang/test/ascend/test_ascend_utils.py` modified +1/-0 (1 lines); hunks: -110,6 +110,7.
+- Code diff details:
+  - `test/registered/ascend/llm_models/test_ascend_glm4_7_flash.py` added +54/-0 (54 lines); hunks: -0,0 +1,54; symbols: TestGLM47Flash
+  - `python/sglang/srt/hardware_backend/npu/attention/ascend_backend.py` modified +30/-4 (34 lines); hunks: -1001,10 +1001,36 @@ def forward_extend(; symbols: forward_extend
+  - `python/sglang/srt/hardware_backend/npu/modules/deepseek_v2_attention_mla_npu.py` modified +1/-1 (2 lines); hunks: -103,7 +103,7 @@ def forward_mha_prepare_npu(; symbols: forward_mha_prepare_npu
+  - `python/sglang/test/ascend/test_ascend_utils.py` modified +1/-0 (1 lines); hunks: -110,6 +110,7
+- Key code excerpts:
+
+```diff
+diff -- test/registered/ascend/llm_models/test_ascend_glm4_7_flash.py
+@@ -0,0 +1,54 @@
++import os
++import unittest
++from sglang.test.ascend.gsm8k_ascend_mixin import GSM8KAscendMixin
++from sglang.test.ascend.test_ascend_utils import GLM_4_7_FLASH_WEIGHTS_PATH
++from sglang.test.ci.ci_register import register_npu_ci
++from sglang.test.test_utils import CustomTestCase
+diff -- python/sglang/srt/hardware_backend/npu/attention/ascend_backend.py
+@@ -1001,10 +1001,36 @@ def forward_extend(
+-            assert (
+-                layer.qk_head_dim != layer.v_head_dim
+-            ), "FIA only supports qk_head_dim != v_head_dim"
+-            if layer.v_head_dim in [256]:
++            if layer.qk_head_dim == layer.v_head_dim:
++                """FIA only supports qk_head_dim != v_head_dim"""
+diff -- python/sglang/srt/hardware_backend/npu/modules/deepseek_v2_attention_mla_npu.py
+@@ -103,7 +103,7 @@ def forward_mha_prepare_npu(
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/ascend/llm_models/test_ascend_glm4_7_flash.py` added +54/-0; `python/sglang/test/ascend/test_ascend_utils.py` modified +1/-0
+  - runtime: `python/sglang/srt/hardware_backend/npu/attention/ascend_backend.py` modified +30/-4; `python/sglang/srt/hardware_backend/npu/modules/deepseek_v2_attention_mla_npu.py` modified +1/-1
+- Risk and verification: The selected diff files include tests in `test/registered/ascend/llm_models/test_ascend_glm4_7_flash.py`, `python/sglang/test/ascend/test_ascend_utils.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #25524 - [Bug Fix] Align glm4_moe_nextn NPU MTP loading with qwen3 MTP
 
@@ -1284,9 +1286,9 @@ diff -- python/sglang/srt/models/qwen2.py
 - Link: https://github.com/sgl-project/sglang/pull/22315
 - Status/date: closed / 2026-05-25
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 1 files, +7/-5, 26 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "[Bugfix] Fix GLM-4.7-FP8 EAGLE accept_len=1.00 due to draft model loading with incorrect quant_config"; model line: GLM-4.6/4.7; category: bug fix; main diff: `python/sglang/srt/models/glm4_moe_nextn.py`; technical summary: Covers "[Bugfix] Fix GLM-4.7-FP8 EAGLE accept_len=1.00 due to draft model loading with incorrect quant_config"; the main implementation surface is `python/sglang/srt/models/glm4_moe_nextn.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/models/glm4_moe_nextn.py` modified +7/-5 (12 lines); hunks: -36,7 +36,7; -128,10 +128,12 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +7/-5, 26 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/glm4_moe_nextn.py` modified +7/-5 (12 lines); hunks: -36,7 +36,7; -128,10 +128,12 @@ def __init__(; symbols: __init__, touching `__init__`.
 - Code diff details:
   - `python/sglang/srt/models/glm4_moe_nextn.py` modified +7/-5 (12 lines); hunks: -36,7 +36,7; -128,10 +128,12 @@ def __init__(; symbols: __init__
 - Key code excerpts:
@@ -1302,7 +1304,7 @@ diff -- python/sglang/srt/models/glm4_moe_nextn.py
 -        )
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/glm4_moe_nextn.py` modified +7/-5
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/glm4_moe_nextn.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
@@ -1590,9 +1592,9 @@ diff -- python/sglang/srt/arg_groups/speculative_hook.py
 - Link: https://github.com/sgl-project/sglang/pull/18383
 - Status/date: closed / 2026-06-12
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 1 files, +1/-1, 9 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "[Bug Fix] Add missing use_mla guard in aiter_backend draft_extend CUD…"; model line: GLM-4.6/4.7; category: bug fix; main diff: `python/sglang/srt/layers/attention/aiter_backend.py`; technical summary: Covers "[Bug Fix] Add missing use_mla guard in aiter_backend draft_extend CUD…"; the main implementation surface is `python/sglang/srt/layers/attention/aiter_backend.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/layers/attention/aiter_backend.py` modified +1/-1 (2 lines); hunks: -865,7 +865,7 @@ def init_forward_metadata_capture_cuda_graph(; symbols: init_forward_metadata_capture_cuda_graph, touching `init_forward_metadata_capture_cuda_graph`.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +1/-1, 9 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/attention/aiter_backend.py` modified +1/-1 (2 lines); hunks: -865,7 +865,7 @@ def init_forward_metadata_capture_cuda_graph(; symbols: init_forward_metadata_capture_cuda_graph, touching `init_forward_metadata_capture_cuda_graph`.
 - Code diff details:
   - `python/sglang/srt/layers/attention/aiter_backend.py` modified +1/-1 (2 lines); hunks: -865,7 +865,7 @@ def init_forward_metadata_capture_cuda_graph(; symbols: init_forward_metadata_capture_cuda_graph
 - Key code excerpts:
@@ -1604,7 +1606,7 @@ diff -- python/sglang/srt/layers/attention/aiter_backend.py
 +            if self.use_mla and _use_mla_ps_kernel:
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/layers/attention/aiter_backend.py` modified +1/-1
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/attention/aiter_backend.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
@@ -1759,9 +1761,9 @@ diff -- python/sglang/srt/models/glm4_moe_lite.py
 - Link: https://github.com/sgl-project/sglang/pull/22801
 - Status/date: closed / 2026-08-03
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 2 files, +14/-3, 52 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "[NPU]add dual-stream and deepep support for GLM-4.7-Flash"; model line: GLM-4.6/4.7; category: performance/backend optimization; main diff: `python/sglang/srt/models/glm4_moe_lite.py`, `python/sglang/srt/layers/moe/token_dispatcher/deepep.py`; technical summary: Covers "[NPU]add dual-stream and deepep support for GLM-4.7-Flash"; the main implementation surface is `python/sglang/srt/models/glm4_moe_lite.py`, `python/sglang/srt/layers/moe/token_dispatcher/deepep.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/models/glm4_moe_lite.py` modified +13/-2 (15 lines); hunks: -30,6 +30,7; -58,6 +59,7; symbols: __init__, forward, touching `__init__, forward`; `python/sglang/srt/layers/moe/token_dispatcher/deepep.py` modified +1/-1 (2 lines); hunks: -609,7 +609,7 @@ def _dispatch_core(; symbols: _dispatch_core, touching `_dispatch_core`.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +14/-3, 52 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/glm4_moe_lite.py` modified +13/-2 (15 lines); hunks: -30,6 +30,7; -58,6 +59,7; symbols: __init__, forward, touching `__init__, forward`; `python/sglang/srt/layers/moe/token_dispatcher/deepep.py` modified +1/-1 (2 lines); hunks: -609,7 +609,7 @@ def _dispatch_core(; symbols: _dispatch_core, touching `_dispatch_core`.
 - Code diff details:
   - `python/sglang/srt/models/glm4_moe_lite.py` modified +13/-2 (15 lines); hunks: -30,6 +30,7; -58,6 +59,7; symbols: __init__, forward
   - `python/sglang/srt/layers/moe/token_dispatcher/deepep.py` modified +1/-1 (2 lines); hunks: -609,7 +609,7 @@ def _dispatch_core(; symbols: _dispatch_core
@@ -1782,52 +1784,18 @@ diff -- python/sglang/srt/layers/moe/token_dispatcher/deepep.py
 +        elif not envs.SGLANG_DEEPEP_BF16_DISPATCH.get():
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/glm4_moe_lite.py` modified +13/-2; `python/sglang/srt/layers/moe/token_dispatcher/deepep.py` modified +1/-1
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/moe/token_dispatcher/deepep.py`, `python/sglang/srt/models/glm4_moe_lite.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
-
-### PR #18930 - [AMD] Unit tests for mtp in GLM-4.7
-
-- Link: https://github.com/sgl-project/sglang/pull/18930
-- Status/date: closed / 2026-08-10
-- Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 2 files, +120/-1, 129 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "[AMD] Unit tests for mtp in GLM-4.7"; model line: GLM-4.6/4.7; category: performance/backend optimization; main diff: `python/sglang/srt/layers/attention/aiter_backend.py`, `test/registered/amd/test_glm4v_fp8_mtp.py`; technical summary: Covers "[AMD] Unit tests for mtp in GLM-4.7"; the main implementation surface is `python/sglang/srt/layers/attention/aiter_backend.py`, `test/registered/amd/test_glm4v_fp8_mtp.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/layers/attention/aiter_backend.py` modified +2/-1 (3 lines); hunks: -999,7 +999,8 @@ def init_forward_metadata_capture_cuda_graph(; symbols: init_forward_metadata_capture_cuda_graph, touching `init_forward_metadata_capture_cuda_graph`; `test/registered/amd/test_glm4v_fp8_mtp.py` added +118/-0 (118 lines); hunks: -0,0 +1,118; symbols: TestGLM47FP8TPMTP, setUpClass, tearDownClass, test_a_gsm8k, touching `TestGLM47FP8TPMTP, setUpClass, tearDownClass`.
-- Code diff details:
-  - `python/sglang/srt/layers/attention/aiter_backend.py` modified +2/-1 (3 lines); hunks: -999,7 +999,8 @@ def init_forward_metadata_capture_cuda_graph(; symbols: init_forward_metadata_capture_cuda_graph
-  - `test/registered/amd/test_glm4v_fp8_mtp.py` added +118/-0 (118 lines); hunks: -0,0 +1,118; symbols: TestGLM47FP8TPMTP, setUpClass, tearDownClass, test_a_gsm8k
-- Key code excerpts:
-
-```diff
-diff -- python/sglang/srt/layers/attention/aiter_backend.py
-@@ -999,7 +999,8 @@ def init_forward_metadata_capture_cuda_graph(
--                if _use_mla_ps_kernel:
-+                # https://github.com/sgl-project/sglang/pull/18383/changes
-+                if self.use_mla and _use_mla_ps_kernel:
-diff -- test/registered/amd/test_glm4v_fp8_mtp.py
-@@ -0,0 +1,118 @@
-+import unittest
-+from types import SimpleNamespace
-+import requests
-+from sglang.srt.utils import kill_process_tree
-+from sglang.test.ci.ci_register import register_amd_ci
-+from sglang.test.few_shot_gsm8k import run_eval as run_eval_few_shot_gsm8k
-```
-
-- Reviewed files:
-  - runtime: `python/sglang/srt/layers/attention/aiter_backend.py` modified +2/-1
-  - tests: `test/registered/amd/test_glm4v_fp8_mtp.py` added +118/-0
-- Risk and verification: The diff ships test coverage in `test/registered/amd/test_glm4v_fp8_mtp.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/glm4_moe_lite.py`, `python/sglang/srt/layers/moe/token_dispatcher/deepep.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #19040 - feat: add Glm4MoeLiteConfig and fix enable_a2a_moe for GLM-4.7-Flash
 
 - Link: https://github.com/sgl-project/sglang/pull/19040
 - Status/date: closed / 2026-08-10
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 4 files, +52/-0, 88 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "feat: add Glm4MoeLiteConfig and fix enable_a2a_moe for GLM-4.7-Flash"; model line: GLM-4.6/4.7; category: bug fix; main diff: `python/sglang/srt/configs/glm4_moe_lite.py`, `python/sglang/srt/configs/__init__.py`, `python/sglang/srt/models/glm4_moe_lite.py`; technical summary: Covers "feat: add Glm4MoeLiteConfig and fix enable_a2a_moe for GLM-4.7-Flash"; the main implementation surface is `python/sglang/srt/configs/glm4_moe_lite.py`, `python/sglang/srt/configs/__init__.py`, `python/sglang/srt/models/glm4_moe_lite.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/configs/glm4_moe_lite.py` added +47/-0 (47 lines); hunks: -0,0 +1,47; symbols: Glm4MoeLiteConfig, with, __init__, touching `Glm4MoeLiteConfig, with, __init__`; `python/sglang/srt/configs/__init__.py` modified +2/-0 (2 lines); hunks: -7,6 +7,7; -53,6 +54,7; `python/sglang/srt/models/glm4_moe_lite.py` modified +1/-0 (1 lines); hunks: -435,6 +435,7 @@ def __init__(; symbols: __init__, touching `__init__`; `python/sglang/srt/utils/hf_transformers_utils.py` modified +2/-0 (2 lines); hunks: -53,6 +53,7; -93,6 +94,7.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +52/-0, 88 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/configs/glm4_moe_lite.py` added +47/-0 (47 lines); hunks: -0,0 +1,47; symbols: Glm4MoeLiteConfig, with, __init__, touching `Glm4MoeLiteConfig, with, __init__`; `python/sglang/srt/configs/__init__.py` modified +2/-0 (2 lines); hunks: -7,6 +7,7; -53,6 +54,7; `python/sglang/srt/models/glm4_moe_lite.py` modified +1/-0 (1 lines); hunks: -435,6 +435,7 @@ def __init__(; symbols: __init__, touching `__init__`; `python/sglang/srt/utils/hf_transformers_utils.py` modified +2/-0 (2 lines); hunks: -53,6 +53,7; -93,6 +94,7.
 - Code diff details:
   - `python/sglang/srt/configs/glm4_moe_lite.py` added +47/-0 (47 lines); hunks: -0,0 +1,47; symbols: Glm4MoeLiteConfig, with, __init__
   - `python/sglang/srt/configs/__init__.py` modified +2/-0 (2 lines); hunks: -7,6 +7,7; -53,6 +54,7
@@ -1856,9 +1824,43 @@ diff -- python/sglang/srt/utils/hf_transformers_utils.py
 @@ -53,6 +53,7 @@
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/configs/glm4_moe_lite.py` added +47/-0; `python/sglang/srt/configs/__init__.py` modified +2/-0; `python/sglang/srt/models/glm4_moe_lite.py` modified +1/-0; `python/sglang/srt/utils/hf_transformers_utils.py` modified +2/-0
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/configs/__init__.py`, `python/sglang/srt/configs/glm4_moe_lite.py`, `python/sglang/srt/models/glm4_moe_lite.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/configs/glm4_moe_lite.py`, `python/sglang/srt/configs/__init__.py`, `python/sglang/srt/models/glm4_moe_lite.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #18930 - [AMD] Unit tests for mtp in GLM-4.7
+
+- Link: https://github.com/sgl-project/sglang/pull/18930
+- Status/date: closed / 2026-08-10
+- Trace source: preserved from an explicit existing history/skill citation
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +120/-1, 129 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/attention/aiter_backend.py` modified +2/-1 (3 lines); hunks: -999,7 +999,8 @@ def init_forward_metadata_capture_cuda_graph(; symbols: init_forward_metadata_capture_cuda_graph, touching `init_forward_metadata_capture_cuda_graph`; `test/registered/amd/test_glm4v_fp8_mtp.py` added +118/-0 (118 lines); hunks: -0,0 +1,118; symbols: TestGLM47FP8TPMTP, setUpClass, tearDownClass, test_a_gsm8k, touching `TestGLM47FP8TPMTP, setUpClass, tearDownClass`.
+- Code diff details:
+  - `python/sglang/srt/layers/attention/aiter_backend.py` modified +2/-1 (3 lines); hunks: -999,7 +999,8 @@ def init_forward_metadata_capture_cuda_graph(; symbols: init_forward_metadata_capture_cuda_graph
+  - `test/registered/amd/test_glm4v_fp8_mtp.py` added +118/-0 (118 lines); hunks: -0,0 +1,118; symbols: TestGLM47FP8TPMTP, setUpClass, tearDownClass, test_a_gsm8k
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/layers/attention/aiter_backend.py
+@@ -999,7 +999,8 @@ def init_forward_metadata_capture_cuda_graph(
+-                if _use_mla_ps_kernel:
++                # https://github.com/sgl-project/sglang/pull/18383/changes
++                if self.use_mla and _use_mla_ps_kernel:
+diff -- test/registered/amd/test_glm4v_fp8_mtp.py
+@@ -0,0 +1,118 @@
++import unittest
++from types import SimpleNamespace
++import requests
++from sglang.srt.utils import kill_process_tree
++from sglang.test.ci.ci_register import register_amd_ci
++from sglang.test.few_shot_gsm8k import run_eval as run_eval_few_shot_gsm8k
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/attention/aiter_backend.py` modified +2/-1
+  - tests: `test/registered/amd/test_glm4v_fp8_mtp.py` added +118/-0
+- Risk and verification: The selected diff files include tests in `test/registered/amd/test_glm4v_fp8_mtp.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #33945 - feat: support deterministic FA4 for GLM-4.7-Flash
 
@@ -1906,9 +1908,9 @@ diff -- python/sglang/srt/server_args.py
 - Link: https://github.com/sgl-project/sglang/pull/11951
 - Status/date: closed / 2026-08-14
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 3 files, +450/-105, 660 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "WIP: Fix glm-4.6 tool call streaming parse"; model line: GLM-4.6/4.7; category: bug fix; main diff: `sgl-router/src/tool_parser/parsers/glm4_moe_parser.rs`, `python/sglang/srt/function_call/glm4_moe_detector.py`, `sgl-router/tests/tool_parser_glm4_moe.rs`; technical summary: Covers "WIP: Fix glm-4.6 tool call streaming parse"; the main implementation surface is `sgl-router/src/tool_parser/parsers/glm4_moe_parser.rs`, `python/sglang/srt/function_call/glm4_moe_detector.py`, `sgl-router/tests/tool_parser_glm4_moe.rs`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `sgl-router/src/tool_parser/parsers/glm4_moe_parser.rs` modified +198/-86 (284 lines); hunks: -41,6 +41,9 @@ pub struct Glm4MoeParser {; -67,6 +70,7 @@ impl Glm4MoeParser {; `python/sglang/srt/function_call/glm4_moe_detector.py` modified +180/-19 (199 lines); hunks: -6,7 +6,11; -99,6 +103,7 @@ def parse_streaming_increment(; symbols: parse_streaming_increment, _parse_partial_tool_call, _find_common_prefix, supports_structural_tag, touching `parse_streaming_increment, _parse_partial_tool_call, _find_common_prefix`; `sgl-router/tests/tool_parser_glm4_moe.rs` modified +72/-0 (72 lines); hunks: -167,3 +167,75 @@ async fn test_glm4_nested_json_in_arg_values() {.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +450/-105, 660 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `sgl-router/src/tool_parser/parsers/glm4_moe_parser.rs` modified +198/-86 (284 lines); hunks: -41,6 +41,9 @@ pub struct Glm4MoeParser {; -67,6 +70,7 @@ impl Glm4MoeParser {; `python/sglang/srt/function_call/glm4_moe_detector.py` modified +180/-19 (199 lines); hunks: -6,7 +6,11; -99,6 +103,7 @@ def parse_streaming_increment(; symbols: parse_streaming_increment, _parse_partial_tool_call, _find_common_prefix, supports_structural_tag, touching `parse_streaming_increment, _parse_partial_tool_call, _find_common_prefix`; `sgl-router/tests/tool_parser_glm4_moe.rs` modified +72/-0 (72 lines); hunks: -167,3 +167,75 @@ async fn test_glm4_nested_json_in_arg_values() {.
 - Code diff details:
   - `sgl-router/src/tool_parser/parsers/glm4_moe_parser.rs` modified +198/-86 (284 lines); hunks: -41,6 +41,9 @@ pub struct Glm4MoeParser {; -67,6 +70,7 @@ impl Glm4MoeParser {
   - `python/sglang/srt/function_call/glm4_moe_detector.py` modified +180/-19 (199 lines); hunks: -6,7 +6,11; -99,6 +103,7 @@ def parse_streaming_increment(; symbols: parse_streaming_increment, _parse_partial_tool_call, _find_common_prefix, supports_structural_tag
@@ -1936,19 +1938,19 @@ diff -- sgl-router/tests/tool_parser_glm4_moe.rs
 @@ -167,3 +167,75 @@ async fn test_glm4_nested_json_in_arg_values() {
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `sgl-router/src/tool_parser/parsers/glm4_moe_parser.rs` modified +198/-86; `python/sglang/srt/function_call/glm4_moe_detector.py` modified +180/-19
   - tests: `sgl-router/tests/tool_parser_glm4_moe.rs` modified +72/-0
-- Risk and verification: The diff ships test coverage in `sgl-router/tests/tool_parser_glm4_moe.rs`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+- Risk and verification: The selected diff files include tests in `sgl-router/tests/tool_parser_glm4_moe.rs`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #19106 - Fix GLM4 MoE Lite CompressedTensors serving and transformers version checks
 
 - Link: https://github.com/sgl-project/sglang/pull/19106
 - Status/date: closed / 2026-08-22
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 12 files, +505/-37, 677 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "Fix GLM4 MoE Lite CompressedTensors serving and transformers version checks"; model line: GLM-4.6/4.7; category: bug fix; main diff: `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/models/glm4_moe_lite.py`, `python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py`; technical summary: Covers "Fix GLM4 MoE Lite CompressedTensors serving and transformers version checks"; the main implementation surface is `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/models/glm4_moe_lite.py`, `python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/models/deepseek_v2.py` modified +52/-27 (79 lines); hunks: -1275,40 +1275,66 @@ def __init__(; -2791,8 +2817,18 @@ def forward(; symbols: __init__, forward, DeepseekV2ForCausalLM, touching `__init__, forward, DeepseekV2ForCausalLM`; `python/sglang/srt/models/glm4_moe_lite.py` modified +52/-8 (60 lines); hunks: -132,16 +132,13 @@ def forward(; -467,6 +464,17 @@ def __init__(; symbols: forward, __init__, Glm4MoeLiteForCausalLM, determine_num_fused_shared_experts, touching `forward, __init__, Glm4MoeLiteForCausalLM`; `python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py` modified +54/-0 (54 lines); hunks: -35,6 +35,7; -93,6 +94,55 @@ class DeepseekV2WeightLoaderMixin:; symbols: DeepseekV2WeightLoaderMixin, _dequantize_ct_wna16_weight, do_load_weights, post_load_weights, touching `DeepseekV2WeightLoaderMixin, _dequantize_ct_wna16_weight, do_load_weights`; `python/sglang/srt/models/glm4_moe.py` modified +16/-0 (16 lines); hunks: -1001,6 +1001,13 @@ def forward(; -1047,6 +1054,15 @@ def determine_num_fused_shared_experts(self):; symbols: forward, Glm4MoeForCausalLM, __init__, determine_num_fused_shared_experts, touching `forward, Glm4MoeForCausalLM, __init__`.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 12 files, +505/-37, 677 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/deepseek_v2.py` modified +52/-27 (79 lines); hunks: -1275,40 +1275,66 @@ def __init__(; -2791,8 +2817,18 @@ def forward(; symbols: __init__, forward, DeepseekV2ForCausalLM, touching `__init__, forward, DeepseekV2ForCausalLM`; `python/sglang/srt/models/glm4_moe_lite.py` modified +52/-8 (60 lines); hunks: -132,16 +132,13 @@ def forward(; -467,6 +464,17 @@ def __init__(; symbols: forward, __init__, Glm4MoeLiteForCausalLM, determine_num_fused_shared_experts, touching `forward, __init__, Glm4MoeLiteForCausalLM`; `python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py` modified +54/-0 (54 lines); hunks: -35,6 +35,7; -93,6 +94,55 @@ class DeepseekV2WeightLoaderMixin:; symbols: DeepseekV2WeightLoaderMixin, _dequantize_ct_wna16_weight, do_load_weights, post_load_weights, touching `DeepseekV2WeightLoaderMixin, _dequantize_ct_wna16_weight, do_load_weights`; `python/sglang/srt/models/glm4_moe.py` modified +16/-0 (16 lines); hunks: -1001,6 +1001,13 @@ def forward(; -1047,6 +1054,15 @@ def determine_num_fused_shared_experts(self):; symbols: forward, Glm4MoeForCausalLM, __init__, determine_num_fused_shared_experts, touching `forward, Glm4MoeForCausalLM, __init__`.
 - Code diff details:
   - `python/sglang/srt/models/deepseek_v2.py` modified +52/-27 (79 lines); hunks: -1275,40 +1275,66 @@ def __init__(; -2791,8 +2817,18 @@ def forward(; symbols: __init__, forward, DeepseekV2ForCausalLM
   - `python/sglang/srt/models/glm4_moe_lite.py` modified +52/-8 (60 lines); hunks: -132,16 +132,13 @@ def forward(; -467,6 +464,17 @@ def __init__(; symbols: forward, __init__, Glm4MoeLiteForCausalLM, determine_num_fused_shared_experts
@@ -1978,19 +1980,19 @@ diff -- python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py
 @@ -35,6 +35,7 @@
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/deepseek_v2.py` modified +52/-27; `python/sglang/srt/models/glm4_moe_lite.py` modified +52/-8; `python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py` modified +54/-0; `python/sglang/srt/models/glm4_moe.py` modified +16/-0; `python/sglang/srt/configs/model_config.py` modified +14/-1; `python/sglang/srt/models/deepseek_common/attention_backend_handler.py` modified +6/-1
   - tests: `test/registered/core/test_deepseek_weight_loader.py` added +86/-0; `test/registered/core/test_model_config_transformers_version.py` added +84/-0
-- Risk and verification: The diff ships test coverage in `test/registered/core/test_deepseek_attention_backend_handler.py`, `test/registered/core/test_deepseek_packed_modules_mapping.py`, `test/registered/core/test_deepseek_weight_loader.py`, `test/registered/core/test_glm4_moe_lite_shared_experts_fusion.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+- Risk and verification: The selected diff files include tests in `test/registered/core/test_deepseek_weight_loader.py`, `test/registered/core/test_model_config_transformers_version.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #23067 - Fix: forward continue_final_message kwargs in Glm45Detector
 
 - Link: https://github.com/sgl-project/sglang/pull/23067
 - Status/date: closed / 2026-08-29
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 2 files, +66/-1, 94 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "Fix: forward continue_final_message kwargs in Glm45Detector"; model line: GLM-4.6/4.7; category: bug fix; main diff: `test/registered/unit/parser/test_reasoning_parser.py`, `python/sglang/srt/parser/reasoning_parser.py`; technical summary: Covers "Fix: forward continue_final_message kwargs in Glm45Detector"; the main implementation surface is `test/registered/unit/parser/test_reasoning_parser.py`, `python/sglang/srt/parser/reasoning_parser.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `test/registered/unit/parser/test_reasoning_parser.py` modified +57/-0 (57 lines); hunks: -518,6 +518,39 @@ def test_forced_reasoning_mode(self):; -1248,6 +1281,30 @@ def test_continue_final_message_with_request(self):; symbols: test_forced_reasoning_mode, test_continue_final_message_accepts_kwargs, test_continue_final_message_think_start_in_previous, test_continue_final_message_think_end_in_previous, touching `test_forced_reasoning_mode, test_continue_final_message_accepts_kwargs, test_continue_final_message_think_start_in_previous`; `python/sglang/srt/parser/reasoning_parser.py` modified +9/-1 (10 lines); hunks: -314,13 +314,21 @@ class Glm45Detector(BaseReasoningFormatDetector):; symbols: Glm45Detector, __init__, touching `Glm45Detector, __init__`.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +66/-1, 94 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/parser/test_reasoning_parser.py` modified +57/-0 (57 lines); hunks: -518,6 +518,39 @@ def test_forced_reasoning_mode(self):; -1248,6 +1281,30 @@ def test_continue_final_message_with_request(self):; symbols: test_forced_reasoning_mode, test_continue_final_message_accepts_kwargs, test_continue_final_message_think_start_in_previous, test_continue_final_message_think_end_in_previous, touching `test_forced_reasoning_mode, test_continue_final_message_accepts_kwargs, test_continue_final_message_think_start_in_previous`; `python/sglang/srt/parser/reasoning_parser.py` modified +9/-1 (10 lines); hunks: -314,13 +314,21 @@ class Glm45Detector(BaseReasoningFormatDetector):; symbols: Glm45Detector, __init__, touching `Glm45Detector, __init__`.
 - Code diff details:
   - `test/registered/unit/parser/test_reasoning_parser.py` modified +57/-0 (57 lines); hunks: -518,6 +518,39 @@ def test_forced_reasoning_mode(self):; -1248,6 +1281,30 @@ def test_continue_final_message_with_request(self):; symbols: test_forced_reasoning_mode, test_continue_final_message_accepts_kwargs, test_continue_final_message_think_start_in_previous, test_continue_final_message_think_end_in_previous
   - `python/sglang/srt/parser/reasoning_parser.py` modified +9/-1 (10 lines); hunks: -314,13 +314,21 @@ class Glm45Detector(BaseReasoningFormatDetector):; symbols: Glm45Detector, __init__
@@ -2015,10 +2017,10 @@ diff -- python/sglang/srt/parser/reasoning_parser.py
 +        continue_final_message: bool = False,
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - tests: `test/registered/unit/parser/test_reasoning_parser.py` modified +57/-0
   - runtime: `python/sglang/srt/parser/reasoning_parser.py` modified +9/-1
-- Risk and verification: The diff ships test coverage in `test/registered/unit/parser/test_reasoning_parser.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+- Risk and verification: The selected diff files include tests in `test/registered/unit/parser/test_reasoning_parser.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #38890 - Support non-strict GLM47 tool calls with EBNF constraints
 
@@ -2053,6 +2055,60 @@ diff -- python/sglang/srt/function_call/glm47_moe_detector.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/function_call/glm4_moe_detector.py` modified +495/-1; `python/sglang/srt/function_call/glm47_moe_detector.py` modified +4/-0
 - Risk and verification: The diff ships test coverage in `test/registered/unit/constrained/test_grammar_manager.py`, `test/registered/unit/constrained/test_reasoner_grammar_backend.py`, `test/registered/unit/entrypoints/openai/test_protocol.py`, `test/registered/unit/function_call/test_function_call_parser.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #49531 - [Fix] GLM-4.7-Flash: Load compressed-tensors W4A16 checkpoints
+
+- Link: https://github.com/sgl-project/sglang/pull/49531
+- Status/date: merged / 2026-11-11
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/glm4_moe_lite.py`; associated commits `aef6cf1ab493`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +684/-26, 850 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/glm4_moe_lite.py` modified +25/-7 (32 lines); hunks: -82,7 +82,12; -679,8 +684,12 @@ def forward(; symbols: forward, Glm4MoeLiteForCausalLM, __init__, routed_experts_weights_of_layer, touching `forward, Glm4MoeLiteForCausalLM, __init__`.
+- Code diff details:
+  - `python/sglang/srt/models/glm4_moe_lite.py` modified +25/-7 (32 lines); hunks: -82,7 +82,12; -679,8 +684,12 @@ def forward(; symbols: forward, Glm4MoeLiteForCausalLM, __init__, routed_experts_weights_of_layer
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/glm4_moe_lite.py
+@@ -82,7 +82,12 @@
+-from sglang.srt.models.deepseek_common.utils import _is_cuda, _use_aiter
++from sglang.srt.models.deepseek_common.utils import (
++    _is_cuda,
++    _use_aiter,
++    fuse_qkv_a_proj_tensors,
++    quant_blocks_shared_experts_fusion,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/glm4_moe_lite.py` modified +25/-7
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/glm4_moe_lite.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #50849 - [Fix] dcp: Plan DCP attention metadata for GLM-4.7-Flash prefix hits
+
+- Link: https://github.com/sgl-project/sglang/pull/50849
+- Status/date: merged / 2026-11-16
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/glm4_moe_lite.py`; associated commits `f6de13a0c266`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +31/-0, 45 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/glm4_moe_lite.py` modified +31/-0 (31 lines); hunks: -33,6 +33,7; -845,6 +846,36 @@ def set_dflash_layers_to_capture(self, layer_ids: List[int]):; symbols: set_dflash_layers_to_capture, prepare_context_parallel_metadata_for_dcp, load_weights, touching `set_dflash_layers_to_capture, prepare_context_parallel_metadata_for_dcp, load_weights`.
+- Code diff details:
+  - `python/sglang/srt/models/glm4_moe_lite.py` modified +31/-0 (31 lines); hunks: -33,6 +33,7; -845,6 +846,36 @@ def set_dflash_layers_to_capture(self, layer_ids: List[int]):; symbols: set_dflash_layers_to_capture, prepare_context_parallel_metadata_for_dcp, load_weights
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/glm4_moe_lite.py
+@@ -33,6 +33,7 @@
++from sglang.srt.layers.dcp.planner import prepare_decode_context_parallel_metadata
+@@ -845,6 +846,36 @@ def set_dflash_layers_to_capture(self, layer_ids: List[int]):
++    def prepare_context_parallel_metadata_for_dcp(
++        self,
++        seq_lens: torch.Tensor,
++        extend_prefix_lens: torch.Tensor,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/glm4_moe_lite.py` modified +31/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/glm4_moe_lite.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

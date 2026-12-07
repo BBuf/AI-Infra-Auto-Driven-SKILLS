@@ -4,16 +4,18 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` | no direct PR-number commit |
-| `docs/src/snippets/autoregressive/ling-25-1t-deployment.jsx` | no direct PR-number commit |
+| `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
+| `docs/src/snippets/autoregressive/ling-25-1t-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123) |
+| `python/sglang/srt/models/bailing_moe_linear.py` | [#9744](https://github.com/sgl-project/sglang/pull/9744), [#18598](https://github.com/sgl-project/sglang/pull/18598), [#18793](https://github.com/sgl-project/sglang/pull/18793), [#21126](https://github.com/sgl-project/sglang/pull/21126), [#23732](https://github.com/sgl-project/sglang/pull/23732), [#23748](https://github.com/sgl-project/sglang/pull/23748), [#23837](https://github.com/sgl-project/sglang/pull/23837), [#23906](https://github.com/sgl-project/sglang/pull/23906), [#26474](https://github.com/sgl-project/sglang/pull/26474), [#26623](https://github.com/sgl-project/sglang/pull/26623), [#27116](https://github.com/sgl-project/sglang/pull/27116), [#27120](https://github.com/sgl-project/sglang/pull/27120), ... (67 total) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 0
-- Extra PRs preserved from existing docs: 43
-- Total PRs in this document: 43
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git-traced PRs: 70
+- Extra PRs preserved from existing docs: 30
+- Total PRs in this document: 100
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -62,6 +64,63 @@
 | 2026-06-03 | [#27120](https://github.com/sgl-project/sglang/pull/27120) | merged | Fix hybrid linear attention dispatch by layer id with draft-worker awareness | `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py`, `python/sglang/srt/layers/attention/attention_registry.py`, `python/sglang/srt/models/bailing_moe_linear.py` |
 | 2026-06-10 | [#23906](https://github.com/sgl-project/sglang/pull/23906) | merged | [Refactor] Cuda Graph Runner/Backend Refactor | `python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py`, `python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py`, `python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py` |
 | 2026-06-18 | [#28567](https://github.com/sgl-project/sglang/pull/28567) | merged | Add get_parallel(): a structured accessor for parallel-topology state | `python/sglang/srt/models/apertus.py`, `python/sglang/srt/models/solar.py`, `python/sglang/srt/models/gpt_oss.py` |
+| 2026-07-05 | [#30137](https://github.com/sgl-project/sglang/pull/30137) | merged | [refactor] Config resolution pipeline: full-stack review (10-PR series, review only) | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-08 | [#30346](https://github.com/sgl-project/sglang/pull/30346) | merged | [refactor] Read resolved config from server_args fields; retire the flags mirror tier | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-08 | [#30348](https://github.com/sgl-project/sglang/pull/30348) | merged | [refactor] ctx.resources: named slots, stream leases, and workspace buffer leases | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-09 | [#30493](https://github.com/sgl-project/sglang/pull/30493) | merged | [refactor] Retire the legacy config accessor and the remaining process singletons | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-11 | [#30802](https://github.com/sgl-project/sglang/pull/30802) | merged | [refactor] Move MLP collective flags onto ForwardFlags | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-13 | [#30784](https://github.com/sgl-project/sglang/pull/30784) | merged | [Kernel] Migrate scattered quantization kernels to sglang.kernels (RFC #29630, Phase 2.5, 1/7) | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-15 | [#30795](https://github.com/sgl-project/sglang/pull/30795) | merged | [Kernel] Relocate vendored fla and mamba kernel trees to sglang.kernels (RFC #29630, Phase 2.5, 7/7) | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-22 | [#31814](https://github.com/sgl-project/sglang/pull/31814) | merged | config: read resolved config via namespace accessors | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-22 | [#31816](https://github.com/sgl-project/sglang/pull/31816) | merged | config: read parallel config leaves via get_parallel() | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-22 | [#32100](https://github.com/sgl-project/sglang/pull/32100) | merged | Revert RuntimeContext config-namespace reads/roles (#31813–#31817) | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-07-31 | [#33013](https://github.com/sgl-project/sglang/pull/33013) | merged | config: read resolved config via namespace accessors | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-08-01 | [#33170](https://github.com/sgl-project/sglang/pull/33170) | merged | config: route parallel config-leaf reads through get_parallel() | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-08-03 | [#32123](https://github.com/sgl-project/sglang/pull/32123) | merged | [Docs] Rename docs_new/ to docs/ | `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx`, `docs/src/snippets/autoregressive/ling-25-1t-deployment.jsx`, `python/sglang/lang/api.py` |
+| 2026-08-26 | [#36250](https://github.com/sgl-project/sglang/pull/36250) | merged | config: spell the parallel config tier at the call site | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-08-27 | [#36620](https://github.com/sgl-project/sglang/pull/36620) | merged | config: a parallel leaf with no live counterpart is read bare | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-08-30 | [#37086](https://github.com/sgl-project/sglang/pull/37086) | merged | [Config] Round 5.1: the published-side readers ask the bags, and a platform fact gets one address | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-03 | [#37210](https://github.com/sgl-project/sglang/pull/37210) | merged | [CI][RFC] Replace black-jupyter with ruff-format | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-10 | [#32114](https://github.com/sgl-project/sglang/pull/32114) | merged | Delete cutlass_mla, non-Marlin GPTQ, AWQ AOT kernel, and Dual Chunk Flash Attention | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-19 | [#40068](https://github.com/sgl-project/sglang/pull/40068) | merged | Read process groups through the runtime context | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-23 | [#40868](https://github.com/sgl-project/sglang/pull/40868) | merged | [Fix] Stop deferring the last layer's FFN all-reduce in five models | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-23 | [#40871](https://github.com/sgl-project/sglang/pull/40871) | merged | [Refactor] Move eleven more MoE models to LayerCommunicator.ffn_exit | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-24 | [#41079](https://github.com/sgl-project/sglang/pull/41079) | merged | [Fix] Complete the deferred FFN all-reduce before a pipeline-parallel send | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-24 | [#41081](https://github.com/sgl-project/sglang/pull/41081) | merged | [Refactor] Pass each layer stack's output through a communicator exit | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-24 | [#41097](https://github.com/sgl-project/sglang/pull/41097) | merged | [Refactor] Share the MoE output all-reduce between models | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-25 | [#41194](https://github.com/sgl-project/sglang/pull/41194) | merged | [Fix] Plan NextN / MTP draft layers as one-layer models and fix the Bailing V2 NextN draft | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-25 | [#41199](https://github.com/sgl-project/sglang/pull/41199) | merged | [Refactor] Take a layer's last-layer fact from its scatter-mode plan | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-25 | [#41215](https://github.com/sgl-project/sglang/pull/41215) | merged | [Test] Remove dead eval modules and point GSM8K/MMLU docs to sgl-eval | `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx`, `python/sglang/srt/debug_utils/text_comparator.py` |
+| 2026-09-27 | [#41443](https://github.com/sgl-project/sglang/pull/41443) | merged | [Refactor] Replace LayerScatterModes with LayerFacts and remove ScatterMode | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-29 | [#41548](https://github.com/sgl-project/sglang/pull/41548) | merged | [Refactor] Centralize decoder output access | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-29 | [#41549](https://github.com/sgl-project/sglang/pull/41549) | merged | [Refactor] Carry residual state across stage boundaries | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-29 | [#41551](https://github.com/sgl-project/sglang/pull/41551) | merged | [Refactor] Select reduction fusion at the consumer | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-29 | [#41552](https://github.com/sgl-project/sglang/pull/41552) | merged | [Refactor] Construct independent decoder stage boundaries | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-29 | [#41554](https://github.com/sgl-project/sglang/pull/41554) | merged | [Refactor] Retire the layer facade and simplify boundary internals | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-29 | [#41555](https://github.com/sgl-project/sglang/pull/41555) | merged | [Refactor] Rename the module to layer_boundary | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-29 | [#40980](https://github.com/sgl-project/sglang/pull/40980) | merged | [Fix] MoE: require TopK layer_id to ensure routed expert captures | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-30 | [#41750](https://github.com/sgl-project/sglang/pull/41750) | merged | [Refactor] Rename layer boundary protocols, contracts and helpers | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-30 | [#41812](https://github.com/sgl-project/sglang/pull/41812) | merged | [Refactor] Drop model placement attributes and parameters nothing reads | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-09-30 | [#41816](https://github.com/sgl-project/sglang/pull/41816) | merged | [Refactor] Add make_pp_layers so models stop handing their PP position down | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-03 | [#42301](https://github.com/sgl-project/sglang/pull/42301) | merged | [Refactor] Let stage boundaries complete every stage-output sum | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-03 | [#42312](https://github.com/sgl-project/sglang/pull/42312) | merged | [Refactor] Drop the reduction-skip mechanisms stage boundaries no longer use | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-04 | [#42481](https://github.com/sgl-project/sglang/pull/42481) | merged | [Refactor] Build layer stacks in order with append_stages | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-07 | [#42426](https://github.com/sgl-project/sglang/pull/42426) | merged | [Refactor] Let linear layers select their parallel group | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-07 | [#42589](https://github.com/sgl-project/sglang/pull/42589) | merged | [Refactor] Load auxiliary and expert checkpoints using owner partitions | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-10 | [#43460](https://github.com/sgl-project/sglang/pull/43460) | merged | [Refactor] Declare every model's stages from a shared function and drop the meta-device neighbour build | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-19 | [#44690](https://github.com/sgl-project/sglang/pull/44690) | merged | [Refactor] kernels/diffusion/tests: Prune dead code and fix tests that never ran | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-20 | [#44993](https://github.com/sgl-project/sglang/pull/44993) | merged | [Refactor] moe: Derive layer contracts from the selected quant method | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-21 | [#45662](https://github.com/sgl-project/sglang/pull/45662) | merged | [Fix] bailing: Renormalize top-k routing weights by default for Ling-2.5/2.6 | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-10-23 | [#45917](https://github.com/sgl-project/sglang/pull/45917) | merged | [Fix] moe: Preserve CUTLASS routing metadata and execution budgets | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-11-02 | [#38719](https://github.com/sgl-project/sglang/pull/38719) | merged | [Fix] moe: Preserve FP32 router precision across model gates | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-11-06 | [#48781](https://github.com/sgl-project/sglang/pull/48781) | merged | [Refactor] utils: Split `common.py` into topic modules and owner packages | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-11-06 | [#48399](https://github.com/sgl-project/sglang/pull/48399) | merged | [Refactor] env: Dispatch on the GPU architecture instead of env vars that restate it | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-11-13 | [#48629](https://github.com/sgl-project/sglang/pull/48629) | merged | [Perf] models: use fused apply_qk_norm in Exaone, HunYuan-V3, AfMoE, and BailingMoE | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-11-20 | [#50823](https://github.com/sgl-project/sglang/pull/50823) | merged | [Feat] xpu: Consolidate simple XPU enablements | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-11-25 | [#50804](https://github.com/sgl-project/sglang/pull/50804) | merged | [Refactor] models: Fix silent failures and prune dead code in srt models and layers (2/4) | `python/sglang/srt/models/bailing_moe_linear.py`, `test/registered/unit/models/test_bailing_moe_linear.py` |
+| 2026-11-28 | [#52304](https://github.com/sgl-project/sglang/pull/52304) | merged | [Fix] awq: Match modules_to_not_convert against a fused layer's shards | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` |
+| 2026-12-07 | [#55842](https://github.com/sgl-project/sglang/pull/55842) | merged | [Refactor] layers: Move shared helpers out of model modules to their owners | `python/sglang/srt/models/bailing_moe_linear.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1677,6 +1736,1494 @@ diff -- python/sglang/srt/models/gpt_oss.py
 - Reviewed files:
   - runtime: `python/sglang/srt/models/apertus.py` modified +686/-687; `python/sglang/srt/models/solar.py` modified +28/-27; `python/sglang/srt/models/gpt_oss.py` modified +17/-24; `python/sglang/srt/models/deepseek_v2.py` modified +14/-23; `python/sglang/srt/layers/communicator.py` modified +13/-19; `python/sglang/srt/models/qwen3_moe.py` modified +12/-18
 - Risk and verification: The diff ships test coverage in `python/sglang/test/kits/attention_unittest/attention_methods/dense_attention.py`, `python/sglang/test/kits/attention_unittest/attention_methods/dsa_attention.py`, `python/sglang/test/kits/attention_unittest/attention_methods/dsv4_attention.py`, `python/sglang/test/kits/attention_unittest/attention_methods/dual_chunk_attention.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #30137 - [refactor] Config resolution pipeline: full-stack review (10-PR series, review only)
+
+- Link: https://github.com/sgl-project/sglang/pull/30137
+- Status/date: merged / 2026-07-05
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `8fb99bbaf8dc`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 74 files, +2035/-628, 4159 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -58,7 +58,7; -1089,7 +1089,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -58,7 +58,7; -1089,7 +1089,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -58,7 +58,7 @@
+-from sglang.srt.runtime_context import get_parallel
++from sglang.srt.runtime_context import get_flags, get_parallel
+@@ -1089,7 +1089,7 @@ def __init__(
+-                    use_attn_tp_group=get_global_server_args().enable_dp_lm_head,
++                    use_attn_tp_group=get_flags().enable_dp_lm_head,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #30346 - [refactor] Read resolved config from server_args fields; retire the flags mirror tier
+
+- Link: https://github.com/sgl-project/sglang/pull/30346
+- Status/date: merged / 2026-07-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `be32c575983a`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 60 files, +236/-793, 2167 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -58,7 +58,7; -1089,7 +1089,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -58,7 +58,7; -1089,7 +1089,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -58,7 +58,7 @@
+-from sglang.srt.runtime_context import get_flags, get_parallel
++from sglang.srt.runtime_context import get_parallel, get_server_args
+@@ -1089,7 +1089,7 @@ def __init__(
+-                    use_attn_tp_group=get_flags().enable_dp_lm_head,
++                    use_attn_tp_group=get_server_args().enable_dp_lm_head,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #30348 - [refactor] ctx.resources: named slots, stream leases, and workspace buffer leases
+
+- Link: https://github.com/sgl-project/sglang/pull/30348
+- Status/date: merged / 2026-07-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `7709a1f358d4`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 45 files, +336/-172, 1204 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -58,7 +58,7; -957,7 +957,7 @@ def __init__(; symbols: __init__, layer_fn, touching `__init__, layer_fn`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -58,7 +58,7; -957,7 +957,7 @@ def __init__(; symbols: __init__, layer_fn
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -58,7 +58,7 @@
+-from sglang.srt.runtime_context import get_parallel, get_server_args
++from sglang.srt.runtime_context import get_parallel, get_server_args, get_stream
+@@ -957,7 +957,7 @@ def __init__(
+-        self.alt_stream = torch.cuda.Stream() if _is_cuda else None
++        self.alt_stream = get_stream("alt") if _is_cuda else None
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #30493 - [refactor] Retire the legacy config accessor and the remaining process singletons
+
+- Link: https://github.com/sgl-project/sglang/pull/30493
+- Status/date: merged / 2026-07-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `1f15308dca98`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 158 files, +773/-710, 4840 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3 (5 lines); hunks: -59,7 +59,6; -534,7 +533,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3 (5 lines); hunks: -59,7 +59,6; -534,7 +533,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -59,7 +59,6 @@
+-from sglang.srt.server_args import get_global_server_args
+@@ -534,7 +533,7 @@ def __init__(
+-            device=get_global_server_args().device,
++            device=get_server_args().device,
+@@ -695,7 +694,7 @@ def __init__(
+-            device=get_global_server_args().device,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #30802 - [refactor] Move MLP collective flags onto ForwardFlags
+
+- Link: https://github.com/sgl-project/sglang/pull/30802
+- Status/date: merged / 2026-07-11
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `fc2ef3530886`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 37 files, +469/-546, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +20/-19 (39 lines).
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +20/-19 (39 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +20/-19
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #30784 - [Kernel] Migrate scattered quantization kernels to sglang.kernels (RFC #29630, Phase 2.5, 1/7)
+
+- Link: https://github.com/sgl-project/sglang/pull/30784
+- Status/date: merged / 2026-07-13
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `874fc07d9bbb`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 252 files, +294/-214, 1512 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -9,6 +9,7; -35,7 +36,6.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -9,6 +9,7; -35,7 +36,6
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -9,6 +9,7 @@
++from sglang.kernels.ops.quantization.fp8_kernel import is_fp8_fnuz
+@@ -35,7 +36,6 @@
+-from sglang.srt.layers.quantization.fp8_kernel import is_fp8_fnuz
+@@ -102,7 +102,7 @@
+-    from sglang.srt.layers.quantization.awq.awq_triton import (
++    from sglang.kernels.ops.quantization.awq_triton import (
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #30795 - [Kernel] Relocate vendored fla and mamba kernel trees to sglang.kernels (RFC #29630, Phase 2.5, 7/7)
+
+- Link: https://github.com/sgl-project/sglang/pull/30795
+- Status/date: merged / 2026-07-15
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `4aadf94146b1`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 88 files, +225/-182, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines).
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #31814 - config: read resolved config via namespace accessors
+
+- Link: https://github.com/sgl-project/sglang/pull/31814
+- Status/date: merged / 2026-07-22
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `11a4c2d05771`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 162 files, +1103/-1209, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-9 (14 lines).
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-9 (14 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-9
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #31816 - config: read parallel config leaves via get_parallel()
+
+- Link: https://github.com/sgl-project/sglang/pull/31816
+- Status/date: merged / 2026-07-22
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `745b2ca45c7f`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 61 files, +151/-192, 1504 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-2 (3 lines); hunks: -57,7 +57,6; -1085,7 +1084,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-2 (3 lines); hunks: -57,7 +57,6; -1085,7 +1084,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -57,7 +57,6 @@
+-    get_server_args,
+@@ -1085,7 +1084,7 @@ def __init__(
+-                    use_attn_tp_group=get_server_args().enable_dp_lm_head,
++                    use_attn_tp_group=get_parallel().enable_dp_lm_head,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #32100 - Revert RuntimeContext config-namespace reads/roles (#31813–#31817)
+
+- Link: https://github.com/sgl-project/sglang/pull/32100
+- Status/date: merged / 2026-07-22
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `f5dcbe8f142f`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 187 files, +1432/-1441, 9351 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +11/-6 (17 lines); hunks: -12,12 +12,17; -54,9 +59,9; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +11/-6 (17 lines); hunks: -12,12 +12,17; -54,9 +59,9; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -12,12 +12,17 @@
+-from sglang.srt.distributed import get_pp_group, tensor_model_parallel_all_reduce
++from sglang.srt.distributed import (
++    get_pp_group,
++    tensor_model_parallel_all_reduce,
++)
+-from sglang.srt.layers.dp_attention import is_dp_attention_enabled
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +11/-6
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #33013 - config: read resolved config via namespace accessors
+
+- Link: https://github.com/sgl-project/sglang/pull/33013
+- Status/date: merged / 2026-07-31
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `55b6769b0ede`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 187 files, +1110/-923, 7373 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -59,6 +59,7; -529,7 +530,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -59,6 +59,7; -529,7 +530,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -59,6 +59,7 @@
++    get_device,
+@@ -529,7 +530,7 @@ def __init__(
+-            device=get_server_args().device,
++            device=get_device().device,
+@@ -690,7 +691,7 @@ def __init__(
+-            device=get_server_args().device,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #33170 - config: route parallel config-leaf reads through get_parallel()
+
+- Link: https://github.com/sgl-project/sglang/pull/33170
+- Status/date: merged / 2026-08-01
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `47d8b5b749fd`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 81 files, +344/-405, 2247 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-8 (10 lines); hunks: -58,13 +58,7; -1090,7 +1084,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-8 (10 lines); hunks: -58,13 +58,7; -1090,7 +1084,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -58,13 +58,7 @@
+-from sglang.srt.runtime_context import (
+-    get_device,
+-    get_forward,
+-    get_parallel,
+-    get_server_args,
+-    get_stream,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-8
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #32123 - [Docs] Rename docs_new/ to docs/
+
+- Link: https://github.com/sgl-project/sglang/pull/32123
+- Status/date: merged / 2026-08-03
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx`, `docs/src/snippets/autoregressive/ling-25-1t-deployment.jsx`; associated commits `b819d2fb5bbd`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 491 files, +122/-102, 741 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` renamed +0/-0 (0 lines); `docs/src/snippets/autoregressive/ling-25-1t-deployment.jsx` renamed +0/-0 (0 lines); `python/sglang/lang/api.py` modified +1/-1 (2 lines); hunks: -97,7 +97,7 @@ def gen(; symbols: gen, touching `gen`; `python/sglang/lang/ir.py` modified +1/-1 (2 lines); hunks: -473,7 +473,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` renamed +0/-0 (0 lines)
+  - `docs/src/snippets/autoregressive/ling-25-1t-deployment.jsx` renamed +0/-0 (0 lines)
+  - `python/sglang/lang/api.py` modified +1/-1 (2 lines); hunks: -97,7 +97,7 @@ def gen(; symbols: gen
+  - `python/sglang/lang/ir.py` modified +1/-1 (2 lines); hunks: -473,7 +473,7 @@ def __init__(; symbols: __init__
+  - `python/sglang/srt/disaggregation/ascend/transfer_engine.py` modified +1/-1 (2 lines); hunks: -31,7 +31,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/lang/api.py
+@@ -97,7 +97,7 @@ def gen(
+-    """Call the model to generate. See the meaning of the arguments in docs_new/docs/basic_usage/sampling_params.mdx"""
++    """Call the model to generate. See the meaning of the arguments in docs/docs/basic_usage/sampling_params.mdx"""
+diff -- python/sglang/lang/ir.py
+@@ -473,7 +473,7 @@ def __init__(
+-        """Call the model to generate. See the meaning of the arguments in docs_new/docs/basic_usage/sampling_params.mdx"""
++        """Call the model to generate. See the meaning of the arguments in docs/docs/basic_usage/sampling_params.mdx"""
+diff -- python/sglang/srt/disaggregation/ascend/transfer_engine.py
+@@ -31,7 +31,7 @@ def __init__(
+-                "Please install memfabric_hybrid, for details, see docs_new/docs/advanced_features/pd_disaggregation.mdx"
++                "Please install memfabric_hybrid, for details, see docs/docs/advanced_features/pd_disaggregation.mdx"
+diff -- python/sglang/srt/sampling/sampling_params.py
+@@ -46,7 +46,7 @@ class SamplingParams(msgspec.Struct, kw_only=True, array_like=True):
+-    See docs_new/docs/basic_usage/sampling_params.mdx
++    See docs/docs/basic_usage/sampling_params.mdx
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` renamed +0/-0; `docs/src/snippets/autoregressive/ling-25-1t-deployment.jsx` renamed +0/-0
+  - runtime: `python/sglang/lang/api.py` modified +1/-1; `python/sglang/lang/ir.py` modified +1/-1; `python/sglang/srt/disaggregation/ascend/transfer_engine.py` modified +1/-1; `python/sglang/srt/sampling/sampling_params.py` modified +1/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/lang/api.py`, `python/sglang/lang/ir.py`, `python/sglang/srt/disaggregation/ascend/transfer_engine.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #36250 - config: spell the parallel config tier at the call site
+
+- Link: https://github.com/sgl-project/sglang/pull/36250
+- Status/date: merged / 2026-08-26
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `8005df61d32c`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 136 files, +1037/-799, 4465 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1 (2 lines); hunks: -1084,7 +1084,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1 (2 lines); hunks: -1084,7 +1084,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -1084,7 +1084,7 @@ def __init__(
+-                    use_attn_tp_group=get_parallel().enable_dp_lm_head,
++                    use_attn_tp_group=get_parallel().config.enable_dp_lm_head,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #36620 - config: a parallel leaf with no live counterpart is read bare
+
+- Link: https://github.com/sgl-project/sglang/pull/36620
+- Status/date: merged / 2026-08-27
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `ca1d7ed8e64c`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 125 files, +343/-405, 2510 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1 (2 lines); hunks: -1084,7 +1084,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1 (2 lines); hunks: -1084,7 +1084,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -1084,7 +1084,7 @@ def __init__(
+-                    use_attn_tp_group=get_parallel().config.enable_dp_lm_head,
++                    use_attn_tp_group=get_parallel().enable_dp_lm_head,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #37086 - [Config] Round 5.1: the published-side readers ask the bags, and a platform fact gets one address
+
+- Link: https://github.com/sgl-project/sglang/pull/37086
+- Status/date: merged / 2026-08-30
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `7e751153eb59`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 148 files, +1585/-1114, 7577 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +8/-3 (11 lines); hunks: -58,7 +58,13; -72,7 +78,6; symbols: DsV3MLA, touching `DsV3MLA`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +8/-3 (11 lines); hunks: -58,7 +58,13; -72,7 +78,6; symbols: DsV3MLA
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -58,7 +58,13 @@
+-from sglang.srt.runtime_context import get_device, get_forward, get_parallel, get_stream
++from sglang.srt.runtime_context import (
++    get_device,
++    get_forward,
++    get_parallel,
++    get_platform,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +8/-3
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #37210 - [CI][RFC] Replace black-jupyter with ruff-format
+
+- Link: https://github.com/sgl-project/sglang/pull/37210
+- Status/date: merged / 2026-09-03
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `28262c20df6f`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1411 files, +7767/-8177, 38144 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +12/-19 (31 lines); hunks: -164,7 +164,6 @@ def inner_func(; -233,7 +232,6 @@ def forward(self, hidden_states):; symbols: inner_func, BailingMLP, __init__, forward, touching `inner_func, BailingMLP, __init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +12/-19 (31 lines); hunks: -164,7 +164,6 @@ def inner_func(; -233,7 +232,6 @@ def forward(self, hidden_states):; symbols: inner_func, BailingMLP, __init__, forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -164,7 +164,6 @@ def inner_func(
+@@ -233,7 +232,6 @@ def forward(self, hidden_states):
+@@ -296,7 +294,9 @@ def __init__(
+-            ), "score_function and correction_bias should be in 2 combination (softmax, None) or (sigmoid, not None)"
++            ), (
++                "score_function and correction_bias should be in 2 combination (softmax, None) or (sigmoid, not None)"
++            )
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +12/-19
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #32114 - Delete cutlass_mla, non-Marlin GPTQ, AWQ AOT kernel, and Dual Chunk Flash Attention
+
+- Link: https://github.com/sgl-project/sglang/pull/32114
+- Status/date: merged / 2026-09-10
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `c0b790cf7fe6`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 71 files, +48/-12654, 13321 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1 (2 lines); hunks: -98,7 +98,7.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1 (2 lines); hunks: -98,7 +98,7
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -98,7 +98,7 @@
+-    from sgl_kernel import awq_dequantize
++    from sglang.kernels.ops.quantization.awq_dequantize import awq_dequantize
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #40068 - Read process groups through the runtime context
+
+- Link: https://github.com/sgl-project/sglang/pull/40068
+- Status/date: merged / 2026-09-19
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `afe71f4b9e9c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 165 files, +569/-608, 4904 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3 (5 lines); hunks: -13,7 +13,6; -923,7 +922,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3 (5 lines); hunks: -13,7 +13,6; -923,7 +922,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -13,7 +13,6 @@
+-    get_pp_group,
+@@ -923,7 +922,7 @@ def __init__(
+-        self.pp_group = get_pp_group()
++        self.pp_group = get_parallel().pp_group
+@@ -1069,7 +1068,7 @@ def __init__(
+-        self.pp_group = get_pp_group()
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #40868 - [Fix] Stop deferring the last layer's FFN all-reduce in five models
+
+- Link: https://github.com/sgl-project/sglang/pull/40868
+- Status/date: merged / 2026-09-23
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `e31cbc01a293`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 8 files, +217/-4, 299 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-0 (1 lines); hunks: -835,6 +835,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-0 (1 lines); hunks: -835,6 +835,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -835,6 +835,7 @@ def __init__(
++            is_last_layer=(is_nextn or layer_id == config.num_hidden_layers - 1),
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #40871 - [Refactor] Move eleven more MoE models to LayerCommunicator.ffn_exit
+
+- Link: https://github.com/sgl-project/sglang/pull/40871
+- Status/date: merged / 2026-09-23
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `ab0c31bd94f3`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 11 files, +30/-238, 456 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-19 (21 lines); hunks: -59,7 +59,6; -884,25 +883,9 @@ def forward(; symbols: forward, touching `forward`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-19 (21 lines); hunks: -59,7 +59,6; -884,25 +883,9 @@ def forward(; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -59,7 +59,6 @@
+-    get_forward,
+@@ -884,25 +883,9 @@ def forward(
+-        fuse_mlp_allreduce = (
+-            self.layer_communicator.should_fuse_mlp_allreduce_with_next_layer(
+-                forward_batch
+-            )
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-19
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41079 - [Fix] Complete the deferred FFN all-reduce before a pipeline-parallel send
+
+- Link: https://github.com/sgl-project/sglang/pull/41079
+- Status/date: merged / 2026-09-24
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `928e683f948a`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 23 files, +285/-30, 631 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +6/-1 (7 lines); hunks: -18,7 +18,11; -1008,6 +1012,7 @@ def forward(; symbols: forward, touching `forward`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +6/-1 (7 lines); hunks: -18,7 +18,11; -1008,6 +1012,7 @@ def forward(; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -18,7 +18,11 @@
+-from sglang.srt.layers.communicator import LayerCommunicator, LayerScatterModes
++from sglang.srt.layers.communicator import (
++    LayerCommunicator,
++    LayerScatterModes,
++    complete_deferred_allreduce,
++)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +6/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41081 - [Refactor] Pass each layer stack's output through a communicator exit
+
+- Link: https://github.com/sgl-project/sglang/pull/41081
+- Status/date: merged / 2026-09-24
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `5df1667077ab`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 33 files, +470/-210, 1021 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-2 (6 lines); hunks: -21,7 +21,6; -1011,8 +1010,11 @@ def forward(; symbols: forward, touching `forward`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-2 (6 lines); hunks: -21,7 +21,6; -1011,8 +1010,11 @@ def forward(; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -21,7 +21,6 @@
+-    complete_deferred_allreduce,
+@@ -1011,8 +1010,11 @@ def forward(
++        last_layer = self.layers[self.end_layer - 1]
++        hidden_states, residual = last_layer.layer_communicator.finish_layer_stack(
++            hidden_states, residual, forward_batch
++        )
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41097 - [Refactor] Share the MoE output all-reduce between models
+
+- Link: https://github.com/sgl-project/sglang/pull/41097
+- Status/date: merged / 2026-09-24
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `62ae032c4601`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 21 files, +226/-171, 810 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-8 (10 lines); hunks: -12,9 +12,6; -33,7 +30,7; symbols: forward, touching `forward`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-8 (10 lines); hunks: -12,9 +12,6; -33,7 +30,7; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -12,9 +12,6 @@
+-from sglang.srt.distributed import (
+-    tensor_model_parallel_all_reduce,
+-)
+@@ -33,7 +30,7 @@
+-from sglang.srt.layers.moe import should_skip_post_experts_all_reduce
++from sglang.srt.layers.moe import reduce_moe_output
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-8
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41194 - [Fix] Plan NextN / MTP draft layers as one-layer models and fix the Bailing V2 NextN draft
+
+- Link: https://github.com/sgl-project/sglang/pull/41194
+- Status/date: merged / 2026-09-25
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `1409f469be46`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 6 files, +91/-16, 180 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -781,7 +781,7 @@ def __init__(; -815,7 +815,8 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -781,7 +781,7 @@ def __init__(; -815,7 +815,8 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -781,7 +781,7 @@ def __init__(
+-        is_moe_layer = self._is_layer_sparse(config, self.layer_id)
++        is_moe_layer = self._is_layer_sparse(config, self.layer_id, is_nextn=is_nextn)
+@@ -815,7 +815,8 @@ def __init__(
+-            num_layers=config.num_hidden_layers,
++            # A NextN draft is a one-layer model.
++            num_layers=1 if is_nextn else config.num_hidden_layers,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41199 - [Refactor] Take a layer's last-layer fact from its scatter-mode plan
+
+- Link: https://github.com/sgl-project/sglang/pull/41199
+- Status/date: merged / 2026-09-25
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `26a3214cdae3`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 28 files, +46/-57, 419 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +0/-1 (1 lines); hunks: -832,7 +832,6 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +0/-1 (1 lines); hunks: -832,7 +832,6 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -832,7 +832,6 @@ def __init__(
+-            is_last_layer=(is_nextn or layer_id == config.num_hidden_layers - 1),
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +0/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41215 - [Test] Remove dead eval modules and point GSM8K/MMLU docs to sgl-eval
+
+- Link: https://github.com/sgl-project/sglang/pull/41215
+- Status/date: merged / 2026-09-25
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx`; associated commits `f337f01b80db`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 80 files, +394/-2388, 3592 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` modified +6/-1 (7 lines); hunks: -205,9 +205,14 @@ Output:; `python/sglang/srt/debug_utils/text_comparator.py` modified +1/-1 (2 lines); hunks: -9,7 +9,7.
+- Code diff details:
+  - `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` modified +6/-1 (7 lines); hunks: -205,9 +205,14 @@ Output:
+  - `python/sglang/srt/debug_utils/text_comparator.py` modified +1/-1 (2 lines); hunks: -9,7 +9,7
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx
+@@ -205,9 +205,14 @@ Output:
+-python3 benchmark/gsm8k/bench_sglang.py
++sgl-eval run gsm8k \
++  --base-url http://127.0.0.1:30000/v1 \
++  --num-examples 200 \
++  --num-threads 64
++Historical results below use the removed harness and are not measurements of the sgl-eval command above.
+diff -- python/sglang/srt/debug_utils/text_comparator.py
+@@ -9,7 +9,7 @@
+-* The output from `gsm8k/bench_sglang.py --raw-result-file FILE_NAME` (or mmlu)
++* Legacy benchmark JSONL with prompt_id, prompt, output, and correct fields
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` modified +6/-1
+  - runtime: `python/sglang/srt/debug_utils/text_comparator.py` modified +1/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/debug_utils/text_comparator.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41443 - [Refactor] Replace LayerScatterModes with LayerFacts and remove ScatterMode
+
+- Link: https://github.com/sgl-project/sglang/pull/41443
+- Status/date: merged / 2026-09-27
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `81f27fb3a71d`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 49 files, +294/-471, 2258 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-3 (6 lines); hunks: -17,7 +17,7; -813,7 +813,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-3 (6 lines); hunks: -17,7 +17,7; -813,7 +813,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -17,7 +17,7 @@
+-    LayerScatterModes,
++    LayerFacts,
+@@ -813,7 +813,7 @@ def __init__(
+-        self.layer_scatter_modes = LayerScatterModes.init_new(
++        self.layer_facts = LayerFacts.init_new(
+@@ -828,7 +828,7 @@ def __init__(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-3
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41548 - [Refactor] Centralize decoder output access
+
+- Link: https://github.com/sgl-project/sglang/pull/41548
+- Status/date: merged / 2026-09-29
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `6f72cc3b642c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 52 files, +750/-298, 2013 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -983,8 +983,9 @@ def forward(; symbols: forward, touching `forward`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -983,8 +983,9 @@ def forward(; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -983,8 +983,9 @@ def forward(
+-            hidden_states = pp_proxy_tensors["hidden_states"]
+-            residual = pp_proxy_tensors["residual"]
++            hidden_states, residual = self.layers[
++                self.start_layer
++            ].layer_communicator.from_pp(pp_proxy_tensors)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41549 - [Refactor] Carry residual state across stage boundaries
+
+- Link: https://github.com/sgl-project/sglang/pull/41549
+- Status/date: merged / 2026-09-29
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `42f58b4da700`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 73 files, +1599/-239, 3840 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -19,6 +19,7; -980,12 +981,12 @@ def forward(; symbols: forward, touching `forward`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -19,6 +19,7; -980,12 +981,12 @@ def forward(; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -19,6 +19,7 @@
++from sglang.srt.layers.communicator.residual import batch as residual_batch
+@@ -980,12 +981,12 @@ def forward(
+-            residual = None
++            residual = residual_batch.start(forward_batch)
+-            ].layer_communicator.from_pp(pp_proxy_tensors)
++            ].layer_communicator.from_pp(pp_proxy_tensors, forward_batch)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41551 - [Refactor] Select reduction fusion at the consumer
+
+- Link: https://github.com/sgl-project/sglang/pull/41551
+- Status/date: merged / 2026-09-29
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `acffb0d20d4e`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 44 files, +639/-396, 2029 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-1 (5 lines); hunks: -1008,7 +1008,10 @@ def forward(; symbols: forward, touching `forward`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-1 (5 lines); hunks: -1008,7 +1008,10 @@ def forward(; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -1008,7 +1008,10 @@ def forward(
+-            hidden_states, residual, forward_batch
++            hidden_states,
++            residual,
++            forward_batch,
++            preserve_declared=not self.pp_group.is_last_rank,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41552 - [Refactor] Construct independent decoder stage boundaries
+
+- Link: https://github.com/sgl-project/sglang/pull/41552
+- Status/date: merged / 2026-09-29
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `49b5e76e4504`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 79 files, +5180/-2316, 11521 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +37/-48 (85 lines); hunks: -16,8 +16,9; -814,26 +815,28 @@ def __init__(; symbols: __init__, _is_layer_sparse, forward, shared_moe_coefficient_loader, touching `__init__, _is_layer_sparse, forward`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +37/-48 (85 lines); hunks: -16,8 +16,9; -814,26 +815,28 @@ def __init__(; symbols: __init__, _is_layer_sparse, forward, shared_moe_coefficient_loader
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -16,8 +16,9 @@
+-    LayerCommunicator,
+-    LayerFacts,
++    declare_attn,
++    declare_ffn,
++    make_stages,
+@@ -814,26 +815,28 @@ def __init__(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +37/-48
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41554 - [Refactor] Retire the layer facade and simplify boundary internals
+
+- Link: https://github.com/sgl-project/sglang/pull/41554
+- Status/date: merged / 2026-09-29
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `701213c867a9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 101 files, +3076/-6027, 13073 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -57,7 +57,7; -1007,7 +1007,7 @@ def forward(; symbols: forward, touching `forward`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2 (4 lines); hunks: -57,7 +57,7; -1007,7 +1007,7 @@ def forward(; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -57,7 +57,7 @@
+-from sglang.srt.models.deepseek_v2 import DeepseekV2AttentionMLA, DeepseekV2MLP, _is_hip
++from sglang.srt.models.deepseek_v2 import DeepseekV2AttentionMLA, DeepseekV2MLP
+@@ -1007,7 +1007,7 @@ def forward(
+-            hidden_states = residual_batch.finish(hidden_states, forward_batch)
++            hidden_states = residual_batch.complete_output(hidden_states, forward_batch)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41555 - [Refactor] Rename the module to layer_boundary
+
+- Link: https://github.com/sgl-project/sglang/pull/41555
+- Status/date: merged / 2026-09-29
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `de9f850b36db`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 124 files, +810/-803, 4630 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +11/-11 (22 lines); hunks: -15,15 +15,15; -820,7 +820,7 @@ def __init__(; symbols: __init__, forward, touching `__init__, forward`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +11/-11 (22 lines); hunks: -15,15 +15,15; -820,7 +820,7 @@ def __init__(; symbols: __init__, forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -15,15 +15,15 @@
+-from sglang.srt.layers.communicator import (
++from sglang.srt.layers.dp_attention import (
++    is_dp_attention_enabled,
++)
++from sglang.srt.layers.layer_boundary import (
+-from sglang.srt.layers.communicator.residual import batch as residual_batch
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +11/-11
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #40980 - [Fix] MoE: require TopK layer_id to ensure routed expert captures
+
+- Link: https://github.com/sgl-project/sglang/pull/40980
+- Status/date: merged / 2026-09-29
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `3d4953839c39`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 23 files, +34/-2, 267 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-0 (1 lines); hunks: -298,6 +298,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-0 (1 lines); hunks: -298,6 +298,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -298,6 +298,7 @@ def __init__(
++            layer_id=self.layer_id,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41750 - [Refactor] Rename layer boundary protocols, contracts and helpers
+
+- Link: https://github.com/sgl-project/sglang/pull/41750
+- Status/date: merged / 2026-09-30
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `01b5f572b7b6`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 109 files, +2240/-2243, 11748 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-3 (8 lines); hunks: -830,11 +830,13 @@ def __init__(; -1010,7 +1012,7 @@ def forward(; symbols: __init__, forward, touching `__init__, forward`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-3 (8 lines); hunks: -830,11 +830,13 @@ def __init__(; -1010,7 +1012,7 @@ def forward(; symbols: __init__, forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -830,11 +830,13 @@ def __init__(
+-                    next_sparse=is_next_layer_moe_layer,
++                    next_layer_sparse=is_next_layer_moe_layer,
+-            previous=declare_ffn(sparse=is_previous_moe_layer, next_sparse=is_moe_layer)
++            previous=declare_ffn(
++                sparse=is_previous_moe_layer, next_layer_sparse=is_moe_layer
++            )
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-3
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41812 - [Refactor] Drop model placement attributes and parameters nothing reads
+
+- Link: https://github.com/sgl-project/sglang/pull/41812
+- Status/date: merged / 2026-09-30
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `a09aedf1ca5e`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 56 files, +1/-124, 765 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +0/-1 (1 lines); hunks: -246,7 +246,6 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +0/-1 (1 lines); hunks: -246,7 +246,6 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -246,7 +246,6 @@ def __init__(
+-        self.tp_rank = get_parallel().tp_rank
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +0/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #41816 - [Refactor] Add make_pp_layers so models stop handing their PP position down
+
+- Link: https://github.com/sgl-project/sglang/pull/41816
+- Status/date: merged / 2026-09-30
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `e7f6a9931363`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 50 files, +183/-192, 1334 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-4 (6 lines); hunks: -78,7 +78,7; -951,11 +951,9 @@ def layer_fn(idx, prefix):; symbols: layer_fn, touching `layer_fn`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-4 (6 lines); hunks: -78,7 +78,7; -951,11 +951,9 @@ def layer_fn(idx, prefix):; symbols: layer_fn
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -78,7 +78,7 @@
+-    make_layers,
++    make_pp_layers,
+@@ -951,11 +951,9 @@ def layer_fn(idx, prefix):
+-        self.layers, self.start_layer, self.end_layer = make_layers(
++        self.layers, self.start_layer, self.end_layer = make_pp_layers(
+-            pp_rank=self.pp_group.rank_in_group,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-4
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #42301 - [Refactor] Let stage boundaries complete every stage-output sum
+
+- Link: https://github.com/sgl-project/sglang/pull/42301
+- Status/date: merged / 2026-10-03
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `b157d548bb3a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 63 files, +617/-524, 2868 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -32,7 +32,6; -365,7 +364,6 @@ def forward(; symbols: forward, __init__, touching `forward, __init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -32,7 +32,6; -365,7 +364,6 @@ def forward(; symbols: forward, __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -32,7 +32,6 @@
+-from sglang.srt.layers.moe import reduce_moe_output
+@@ -365,7 +364,6 @@ def forward(
+-        final_hidden_states = reduce_moe_output(final_hidden_states)
+@@ -671,6 +669,7 @@ def __init__(
++            reduce_results=False,
+@@ -792,6 +791,7 @@ def __init__(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #42312 - [Refactor] Drop the reduction-skip mechanisms stage boundaries no longer use
+
+- Link: https://github.com/sgl-project/sglang/pull/42312
+- Status/date: merged / 2026-10-03
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `7be5e3473cdb`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 73 files, +290/-429, 1678 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3 (5 lines); hunks: -883,9 +883,8 @@ def forward(; symbols: forward, touching `forward`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3 (5 lines); hunks: -883,9 +883,8 @@ def forward(; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -883,9 +883,8 @@ def forward(
+-        with self.ffn_boundary.exit(forward_batch) as ffn_exit:
+-            hidden_states = self.mlp(hidden_states)
+-        hidden_states = ffn_exit.finish(hidden_states)
++        hidden_states = self.mlp(hidden_states)
++        hidden_states = self.ffn_boundary.finish(hidden_states, forward_batch)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-3
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #42481 - [Refactor] Build layer stacks in order with append_stages
+
+- Link: https://github.com/sgl-project/sglang/pull/42481
+- Status/date: merged / 2026-10-04
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `1f299e9f2f34`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 96 files, +1848/-1293, 5539 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-9 (11 lines); hunks: -19,9 +19,9; -783,7 +783,6 @@ def __init__(; symbols: __init__, _is_layer_sparse, touching `__init__, _is_layer_sparse`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-9 (11 lines); hunks: -19,9 +19,9; -783,7 +783,6 @@ def __init__(; symbols: __init__, _is_layer_sparse
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -19,9 +19,9 @@
++    append_stages,
+-    make_stages,
+@@ -783,7 +783,6 @@ def __init__(
+-        is_previous_moe_layer = self._is_layer_sparse(config, self.layer_id - 1)
+@@ -821,7 +820,7 @@ def __init__(
+-        self.attn_boundary, self.ffn_boundary = make_stages(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-9
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #42426 - [Refactor] Let linear layers select their parallel group
+
+- Link: https://github.com/sgl-project/sglang/pull/42426
+- Status/date: merged / 2026-10-07
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `4c5130ac5ab9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 28 files, +832/-177, 1816 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-6 (9 lines); hunks: -459,8 +459,7 @@ def __init__(; -473,17 +472,15 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-6 (9 lines); hunks: -459,8 +459,7 @@ def __init__(; -473,17 +472,15 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -459,8 +459,7 @@ def __init__(
+-            tp_rank=self.tp_rank,
+-            tp_size=self.tp_size,
++            parallel_group="attn_tp",
+@@ -473,17 +472,15 @@ def __init__(
+-            tp_rank=self.tp_rank,
+-            tp_size=self.tp_size,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-6
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #42589 - [Refactor] Load auxiliary and expert checkpoints using owner partitions
+
+- Link: https://github.com/sgl-project/sglang/pull/42589
+- Status/date: merged / 2026-10-07
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `5e12831cec1c`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 17 files, +1025/-119, 1445 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-5 (10 lines); hunks: -386,17 +386,17 @@ def __init__(; symbols: __init__, weight_loader, touching `__init__, weight_loader`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-5 (10 lines); hunks: -386,17 +386,17 @@ def __init__(; symbols: __init__, weight_loader
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -386,17 +386,17 @@ def __init__(
++        self.tp_size = get_parallel().attn_tp_size
++        self.tp_rank = get_parallel().attn_tp_rank
+-    @staticmethod
++        self,
+-        tp_size = get_parallel().attn_tp_size
+-        tp_rank = get_parallel().attn_tp_rank
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +5/-5
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #43460 - [Refactor] Declare every model's stages from a shared function and drop the meta-device neighbour build
+
+- Link: https://github.com/sgl-project/sglang/pull/43460
+- Status/date: merged / 2026-10-10
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `234ccba7f625`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 65 files, +1404/-1072, 4300 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +21/-14 (35 lines); hunks: -779,8 +779,7 @@ def __init__(; -818,22 +817,27 @@ def __init__(; symbols: __init__, stage_facts, _is_layer_sparse, layer_fn, touching `__init__, stage_facts, _is_layer_sparse`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +21/-14 (35 lines); hunks: -779,8 +779,7 @@ def __init__(; -818,22 +817,27 @@ def __init__(; symbols: __init__, stage_facts, _is_layer_sparse, layer_fn
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -779,8 +779,7 @@ def __init__(
+-        is_moe_layer = self._is_layer_sparse(config, self.layer_id, is_nextn=is_nextn)
+-        is_next_layer_moe_layer = self._is_layer_sparse(config, self.layer_id + 1)
++        attn, ffn = self.stage_facts(config, self.layer_id, is_nextn=is_nextn)
+@@ -818,22 +817,27 @@ def __init__(
+-            (
+-                declare_attn(),
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +21/-14
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #44690 - [Refactor] kernels/diffusion/tests: Prune dead code and fix tests that never ran
+
+- Link: https://github.com/sgl-project/sglang/pull/44690
+- Status/date: merged / 2026-10-19
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `329072d99a7e`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 414 files, +3701/-26357, 39414 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-1 (3 lines); hunks: -12,6 +12,7; -1159,7 +1160,7 @@ def post_load_weights(self, is_nextn=False, weight_names=N...; symbols: post_load_weights, touching `post_load_weights`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-1 (3 lines); hunks: -12,6 +12,7; -1159,7 +1160,7 @@ def post_load_weights(self, is_nextn=False, weight_names=N...; symbols: post_load_weights
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -12,6 +12,7 @@
++from sglang.srt.environ import envs
+@@ -1159,7 +1160,7 @@ def post_load_weights(self, is_nextn=False, weight_names=None):
+-                            and get_bool_env_var("SGL_USE_DEEPGEMM_BMM", "false")
++                            and envs.SGLANG_USE_DEEPGEMM_BMM.get()
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #44993 - [Refactor] moe: Derive layer contracts from the selected quant method
+
+- Link: https://github.com/sgl-project/sglang/pull/44993
+- Status/date: merged / 2026-10-20
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `4f8f06faf3ac`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 95 files, +2599/-372, 4583 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +17/-11 (28 lines); hunks: -97,17 +97,6; -318,6 +307,10 @@ def __init__(; symbols: __init__, post_load_weights, touching `__init__, post_load_weights`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +17/-11 (28 lines); hunks: -97,17 +97,6; -318,6 +307,10 @@ def __init__(; symbols: __init__, post_load_weights
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -97,17 +97,6 @@
+-if _is_cuda:
+-    from sglang.kernels.ops.quantization.awq_dequantize import awq_dequantize
+-elif _is_cpu and _is_cpu_amx_available:
+-    pass
+-elif _is_hip:
+-    from sglang.kernels.ops.quantization.awq_triton import (
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +17/-11
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #45662 - [Fix] bailing: Renormalize top-k routing weights by default for Ling-2.5/2.6
+
+- Link: https://github.com/sgl-project/sglang/pull/45662
+- Status/date: merged / 2026-10-21
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `aa5880e2b8f7`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 1 files, +3/-1, 11 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-1 (4 lines); hunks: -237,7 +237,9 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-1 (4 lines); hunks: -237,7 +237,9 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -237,7 +237,9 @@ def __init__(
+-        self.norm_expert_prob = getattr(config, "norm_topk_prob", False)
++        # The reference modeling always renormalizes the top-k weights, and the
++        # Ling-2.5/2.6 configs carry no norm_topk_prob key.
++        self.norm_expert_prob = getattr(config, "norm_topk_prob", True)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #45917 - [Fix] moe: Preserve CUTLASS routing metadata and execution budgets
+
+- Link: https://github.com/sgl-project/sglang/pull/45917
+- Status/date: merged / 2026-10-23
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `ac3db731b3f9`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 32 files, +3220/-205, 4184 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-1 (5 lines); hunks: -312,7 +312,10 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-1 (5 lines); hunks: -312,7 +312,10 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -312,7 +312,10 @@ def __init__(
+-        self.topk.bind_runner_backend(self.experts.runner_backend)
++        self.topk.bind_runner_backend(
++            self.experts.runner_backend,
++            routing_method_type=self.experts.routing_method_type,
++        )
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #38719 - [Fix] moe: Preserve FP32 router precision across model gates
+
+- Link: https://github.com/sgl-project/sglang/pull/38719
+- Status/date: merged / 2026-11-02
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `c35f89fc9a26`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 5 files, +8/-22, 73 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-4 (5 lines); hunks: -214,10 +214,7 @@ def __init__(; symbols: __init__, forward, BailingMoE, touching `__init__, forward, BailingMoE`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-4 (5 lines); hunks: -214,10 +214,7 @@ def __init__(; symbols: __init__, forward, BailingMoE
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -214,10 +214,7 @@ def __init__(
+-        logits = F.linear(hidden_states.to(self.weight.dtype), self.weight, None).to(
+-            hidden_states.dtype
+-        )
+-        return logits
++        return F.linear(hidden_states.to(self.weight.dtype), self.weight, None)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +1/-4
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #48781 - [Refactor] utils: Split `common.py` into topic modules and owner packages
+
+- Link: https://github.com/sgl-project/sglang/pull/48781
+- Status/date: merged / 2026-11-06
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `6b13469f91d6`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 586 files, +6036/-5598, 13352 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-5 (9 lines); hunks: -50,6 +50,8; -58,7 +60,7.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-5 (9 lines); hunks: -50,6 +50,8; -58,7 +60,7
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -50,6 +50,8 @@
++from sglang.srt.layers.utils.common import add_prefix
++from sglang.srt.layers.utils.layer_list import make_pp_layers
+@@ -58,7 +60,7 @@
+-from sglang.srt.models.utils import WeightsMapper
++from sglang.srt.models.utils import WeightsMapper, bind_or_assign
+@@ -67,8 +69,6 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +4/-5
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #48399 - [Refactor] env: Dispatch on the GPU architecture instead of env vars that restate it
+
+- Link: https://github.com/sgl-project/sglang/pull/48399
+- Status/date: merged / 2026-11-06
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `27bc1a0615b6`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 111 files, +494/-717, 3440 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-1 (3 lines); hunks: -9,6 +9,7; -1166,7 +1167,7 @@ def post_load_weights(self, is_nextn=False, weight_names=N...; symbols: post_load_weights, touching `post_load_weights`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-1 (3 lines); hunks: -9,6 +9,7; -1166,7 +1167,7 @@ def post_load_weights(self, is_nextn=False, weight_names=N...; symbols: post_load_weights
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -9,6 +9,7 @@
++from sglang.kernels.arch import current_arch
+@@ -1166,7 +1167,7 @@ def post_load_weights(self, is_nextn=False, weight_names=None):
+-                            and not deep_gemm_wrapper.DEEPGEMM_BLACKWELL
++                            and current_arch().is_sm(9)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #48629 - [Perf] models: use fused apply_qk_norm in Exaone, HunYuan-V3, AfMoE, and BailingMoE
+
+- Link: https://github.com/sgl-project/sglang/pull/48629
+- Status/date: merged / 2026-11-13
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `822e3e2dd1bb`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +64/-57, 295 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +12/-13 (25 lines); hunks: -61,7 +61,7; -616,9 +616,11 @@ def __init__(; symbols: __init__, _apply_qk_norm, forward, touching `__init__, _apply_qk_norm, forward`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +12/-13 (25 lines); hunks: -61,7 +61,7; -616,9 +616,11 @@ def __init__(; symbols: __init__, _apply_qk_norm, forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -61,7 +61,7 @@
+-from sglang.srt.models.utils import WeightsMapper, bind_or_assign
++from sglang.srt.models.utils import WeightsMapper, apply_qk_norm, bind_or_assign
+@@ -616,9 +616,11 @@ def __init__(
++        alt_stream: Optional[torch.cuda.Stream] = None,
++        self.alt_stream = alt_stream
+@@ -690,17 +692,6 @@ def __init__(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +12/-13
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #50823 - [Feat] xpu: Consolidate simple XPU enablements
+
+- Link: https://github.com/sgl-project/sglang/pull/50823
+- Status/date: merged / 2026-11-20
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `2510a8b7bc21`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 12 files, +254/-21, 450 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-1 (4 lines); hunks: -79,12 +79,14; -107,7 +109,7; symbols: DsV3MLA, __init__, touching `DsV3MLA, __init__`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-1 (4 lines); hunks: -79,12 +79,14; -107,7 +109,7; symbols: DsV3MLA, __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -79,12 +79,14 @@
++    is_xpu,
++_is_xpu = is_xpu()
+@@ -107,7 +109,7 @@
+-        if kwargs["rope_scaling"]:
++        if kwargs["rope_scaling"] and not _is_xpu:
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #50804 - [Refactor] models: Fix silent failures and prune dead code in srt models and layers (2/4)
+
+- Link: https://github.com/sgl-project/sglang/pull/50804
+- Status/date: merged / 2026-11-25
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `b1ef3a60797a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 311 files, +3324/-5988, 15825 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +23/-116 (139 lines); hunks: -2,7 +2,7; -60,50 +60,30; symbols: DsV3MLA, __init__, is_linear_layer, is_pp_missing_parameter, touching `DsV3MLA, __init__, is_linear_layer`; `test/registered/unit/models/test_bailing_moe_linear.py` added +83/-0 (83 lines); hunks: -0,0 +1,83; symbols: _EmbeddingOnlyModel, __init__, TestBailingMoELinearTiedLMHead, setUp, touching `_EmbeddingOnlyModel, __init__, TestBailingMoELinearTiedLMHead`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +23/-116 (139 lines); hunks: -2,7 +2,7; -60,50 +60,30; symbols: DsV3MLA, __init__, is_linear_layer, is_pp_missing_parameter
+  - `test/registered/unit/models/test_bailing_moe_linear.py` added +83/-0 (83 lines); hunks: -0,0 +1,83; symbols: _EmbeddingOnlyModel, __init__, TestBailingMoELinearTiedLMHead, setUp
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -2,7 +2,7 @@
+-from typing import Callable, Iterable, Optional, Set, Tuple, Union
++from typing import Iterable, Optional, Set, Tuple, Union
+@@ -60,50 +60,30 @@
++from sglang.srt.models.bailing_moe import BailingMoEGate
+-    get_platform,
+-    get_bool_env_var,
+diff -- test/registered/unit/models/test_bailing_moe_linear.py
+@@ -0,0 +1,83 @@
++"""Unit tests for srt/models/bailing_moe_linear.py."""
++import unittest
++from types import SimpleNamespace
++from unittest.mock import patch
++import torch
++from torch import nn
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +23/-116
+  - tests: `test/registered/unit/models/test_bailing_moe_linear.py` added +83/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_bailing_moe_linear.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #52304 - [Fix] awq: Match modules_to_not_convert against a fused layer's shards
+
+- Link: https://github.com/sgl-project/sglang/pull/52304
+- Status/date: merged / 2026-11-28
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `1840464670c9`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 10 files, +580/-19, 760 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-0 (2 lines); hunks: -916,6 +916,8 @@ class BailingMoELinearForCausalLM(nn.Module):; symbols: BailingMoELinearForCausalLM, touching `BailingMoELinearForCausalLM`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-0 (2 lines); hunks: -916,6 +916,8 @@ class BailingMoELinearForCausalLM(nn.Module):; symbols: BailingMoELinearForCausalLM
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -916,6 +916,8 @@ class BailingMoELinearForCausalLM(nn.Module):
++        # Both attention variants load qkv_proj from one query_key_value.
++        "attention.qkv_proj": ["attention.query_key_value"],
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +2/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #54271 - [Doc] cookbook: Browse models by modality and use case from page tags
+
+- Link: https://github.com/sgl-project/sglang/pull/54271
+- Status/date: merged / 2026-12-02
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx`; associated commits `ae39f65932c2`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 210 files, +1404/-215, 3140 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` modified +1/-0 (1 lines); hunks: -2,6 +2,7.
+- Code diff details:
+  - `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` modified +1/-0 (1 lines); hunks: -2,6 +2,7
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx
+@@ -2,6 +2,7 @@
++modalities: [text]
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` modified +1/-0
+- Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #55842 - [Refactor] layers: Move shared helpers out of model modules to their owners
+
+- Link: https://github.com/sgl-project/sglang/pull/55842
+- Status/date: merged / 2026-12-07
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `a64280166190`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 57 files, +854/-1102, 2985 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -37,6 +37,7; -51,7 +52,7.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2 (5 lines); hunks: -37,6 +37,7; -51,7 +52,7
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -37,6 +37,7 @@
++from sglang.srt.layers.qk_norm import apply_qk_norm
+@@ -51,7 +52,7 @@
+-from sglang.srt.layers.utils.common import add_prefix
++from sglang.srt.layers.utils.common import add_prefix, bind_or_assign
+@@ -62,7 +63,7 @@
+-from sglang.srt.models.utils import WeightsMapper, apply_qk_norm, bind_or_assign
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_linear.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

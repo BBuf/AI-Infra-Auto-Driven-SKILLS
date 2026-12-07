@@ -7,15 +7,17 @@
 | `python/sglang/srt/configs/step3p5.py` | [#18084](https://github.com/sgl-project/sglang/pull/18084) |
 | `python/sglang/srt/models/step3p5.py` | [#18084](https://github.com/sgl-project/sglang/pull/18084), [#22076](https://github.com/sgl-project/sglang/pull/22076), [#22773](https://github.com/sgl-project/sglang/pull/22773), [#41082](https://github.com/sgl-project/sglang/pull/41082), [#41198](https://github.com/sgl-project/sglang/pull/41198), [#41437](https://github.com/sgl-project/sglang/pull/41437), [#41754](https://github.com/sgl-project/sglang/pull/41754), [#42302](https://github.com/sgl-project/sglang/pull/42302) |
 | `python/sglang/srt/models/step3p5_mtp.py` | [#18084](https://github.com/sgl-project/sglang/pull/18084) |
-| `test/registered/e2e/models/test_step3p5_flash_chain_mtp.py` | 无直接 PR 号提交 |
+| `rust/sglang-processor/src/render/models/step3p5.rs` | [#49392](https://github.com/sgl-project/sglang/pull/49392) |
+| `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json` | [#49392](https://github.com/sgl-project/sglang/pull/49392) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 8
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- git 追溯 PR 数: 9
 - 原文档显式引用补充 PR 数: 12
-- 当前文档总 PR 数: 20
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 21
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -41,6 +43,7 @@
 | 2026-09-27 | [#41437](https://github.com/sgl-project/sglang/pull/41437) | merged | [Refactor] Step-3.5: complete the dense MLP's sum through ffn_exit | `python/sglang/srt/models/step3p5.py` |
 | 2026-09-30 | [#41754](https://github.com/sgl-project/sglang/pull/41754) | merged | [Fix] Step-3.5: build the shared expert without TP under all-to-all MoE backends | `python/sglang/srt/models/step3p5.py` |
 | 2026-10-03 | [#42302](https://github.com/sgl-project/sglang/pull/42302) | merged | [Fix] Step-3.5 DeepEP routed scaling and Sarvam shared expert under dense TP1 | `python/sglang/srt/models/step3p5.py` |
+| 2026-11-10 | [#49392](https://github.com/sgl-project/sglang/pull/49392) | merged | [Feat] sgl-router: Render StepFun (Step-3.5-Flash, Step-3.7-Flash, Step-5-Preview) through sglang-processor | `rust/sglang-processor/src/render/models/step3p5.rs`, `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json` |
 
 ## 逐 PR diff 审计卡
 
@@ -721,6 +724,28 @@ diff -- python/sglang/srt/models/step3p5.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/step3p5.py` modified +10/-2
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/sarvam_moe.py`, `python/sglang/srt/models/step3p5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #49392 - [Feat] sgl-router: Render StepFun (Step-3.5-Flash, Step-3.7-Flash, Step-5-Preview) through sglang-processor
+
+- 链接: https://github.com/sgl-project/sglang/pull/49392
+- 状态/时间: merged / 2026-11-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `rust/sglang-processor/src/render/models/step3p5.rs`, `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json`；关联提交 `4da93c2318c1`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 25 个文件，+1706/-180，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `rust/sglang-processor/src/render/models/step3p5.rs` added +459/-0 (459 lines)；`rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json` added +268/-0 (268 lines)。
+- 代码 diff 细节:
+  - `rust/sglang-processor/src/render/models/step3p5.rs` added +459/-0 (459 lines)
+  - `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json` added +268/-0 (268 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `rust/sglang-processor/src/render/models/step3p5.rs` added +459/-0
+  - tests: `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json` added +268/-0
+- 验证与风险: 选中的变更文件包含测试 `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

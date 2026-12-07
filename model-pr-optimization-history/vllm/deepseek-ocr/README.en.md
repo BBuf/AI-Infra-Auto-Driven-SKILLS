@@ -4,18 +4,21 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `tests/models/multimodal/processing/test_deepseek_ocr.py` | [#36670](https://github.com/vllm-project/vllm/pull/36670), [#59417](https://github.com/vllm-project/vllm/pull/59417) |
-| `vllm/model_executor/models/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#28617](https://github.com/vllm-project/vllm/pull/28617), [#31569](https://github.com/vllm-project/vllm/pull/31569), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#34085](https://github.com/vllm-project/vllm/pull/34085), [#36670](https://github.com/vllm-project/vllm/pull/36670), [#43586](https://github.com/vllm-project/vllm/pull/43586), [#59417](https://github.com/vllm-project/vllm/pull/59417) |
+| `recipes/models/deepseek-ai/DeepSeek-OCR.yaml` | no retained PR matched this path |
+| `tests/models/multimodal/generation/test_deepseek_ocr.py` | [#64091](https://github.com/vllm-project/vllm/pull/64091) |
+| `tests/models/multimodal/processing/test_deepseek_ocr.py` | [#36670](https://github.com/vllm-project/vllm/pull/36670), [#59417](https://github.com/vllm-project/vllm/pull/59417), [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
+| `vllm/model_executor/models/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#28617](https://github.com/vllm-project/vllm/pull/28617), [#31569](https://github.com/vllm-project/vllm/pull/31569), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#34085](https://github.com/vllm-project/vllm/pull/34085), [#36670](https://github.com/vllm-project/vllm/pull/36670), [#43586](https://github.com/vllm-project/vllm/pull/43586), [#59417](https://github.com/vllm-project/vllm/pull/59417), [#64091](https://github.com/vllm-project/vllm/pull/64091), [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
 | `vllm/transformers_utils/chat_templates/template_deepseek_ocr.jinja` | [#27247](https://github.com/vllm-project/vllm/pull/27247) |
 | `vllm/transformers_utils/processors/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#33909](https://github.com/vllm-project/vllm/pull/33909) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 9
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 12
 - Extra PRs preserved from existing docs: 30
-- Total PRs in this document: 39
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 42
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -60,6 +63,9 @@
 | 2026-06-17 | [#41992](https://github.com/vllm-project/vllm/pull/41992) | merged | [MM][Perf][CG] Support ViT full CUDA graph for Kimi-VL | `vllm/model_executor/models/moonvit.py`, `vllm/model_executor/models/kimi_vl.py`, `tests/models/multimodal/generation/test_vit_cudagraph.py` |
 | 2026-06-22 | [#45993](https://github.com/vllm-project/vllm/pull/45993) | merged | [Model] Remove MiniMaxText01, MiniMaxVL01, MiniMaxForCausalLM | `tests/tool_parsers/test_minimax_tool_parser.py`, `vllm/model_executor/models/minimax_text_01.py`, `vllm/tool_parsers/minimax_tool_parser.py` |
 | 2026-10-02 | [#59417](https://github.com/vllm-project/vllm/pull/59417) | merged | [Security] Accept zero-sum DeepSeek-OCR pixel tensors | `tests/models/multimodal/processing/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py` |
+| 2026-10-28 | [#64091](https://github.com/vllm-project/vllm/pull/64091) | merged | [Bugfix][Multimodal] Fix DeepSeek-OCR zero-sum patch guard in _encode… | `tests/models/multimodal/generation/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py` |
+| 2026-11-19 | [#68127](https://github.com/vllm-project/vllm/pull/68127) | merged | [Bugfix][Multimodal] Size image placeholders from request-level processor kwargs in DeepSeek-OCR/VL2, LightOnOCR and Molmo2 | `tests/models/multimodal/processing/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py` |
+| 2026-11-27 | [#68623](https://github.com/vllm-project/vllm/pull/68623) | merged | [Bugfix][Multimodal] Match multimodal token counts to the processor for Unlimited-OCR, DeepSeek-OCR, MiniCPM-V 4.6 and MiniCPM-OCR | `tests/models/multimodal/processing/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1588,6 +1594,113 @@ diff -- vllm/model_executor/models/deepseek_ocr.py
   - tests: `tests/models/multimodal/processing/test_deepseek_ocr.py` modified +89/-2
   - runtime: `vllm/model_executor/models/deepseek_ocr.py` modified +0/-2
 - Risk and verification: The diff ships test coverage in `tests/models/multimodal/processing/test_deepseek_ocr.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #64091 - [Bugfix][Multimodal] Fix DeepSeek-OCR zero-sum patch guard in _encode…
+
+- Link: https://github.com/vllm-project/vllm/pull/64091
+- Status/date: merged / 2026-10-28
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/generation/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py`; associated commits `76c4ad2f1544`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +60/-2, 77 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/generation/test_deepseek_ocr.py` added +58/-0 (58 lines); hunks: -0,0 +1,58; symbols: TestDeepseekOCREncodeLocalFeaturesGuard, test_ocr2_empty_patches_returns_none, test_ocr2_zero_sum_patches_enters_model_body, test_ocr1_empty_patches_returns_none, touching `TestDeepseekOCREncodeLocalFeaturesGuard, test_ocr2_empty_patches_returns_none, test_ocr2_zero_sum_patches_enters_model_body`; `vllm/model_executor/models/deepseek_ocr.py` modified +1/-1 (2 lines); hunks: -499,7 +499,7 @@ def _encode_global_features(self, image_tensor: torch.Tensor...; symbols: _encode_global_features, _encode_local_features, touching `_encode_global_features, _encode_local_features`.
+- Code diff details:
+  - `tests/models/multimodal/generation/test_deepseek_ocr.py` added +58/-0 (58 lines); hunks: -0,0 +1,58; symbols: TestDeepseekOCREncodeLocalFeaturesGuard, test_ocr2_empty_patches_returns_none, test_ocr2_zero_sum_patches_enters_model_body, test_ocr1_empty_patches_returns_none
+  - `vllm/model_executor/models/deepseek_ocr.py` modified +1/-1 (2 lines); hunks: -499,7 +499,7 @@ def _encode_global_features(self, image_tensor: torch.Tensor...; symbols: _encode_global_features, _encode_local_features
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/generation/test_deepseek_ocr.py
+@@ -0,0 +1,58 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""Guard tests for DeepSeek-OCR _encode_local_features.
++_encode_local_features must skip processing only for an empty-element
++patches tensor, not for a zero-sum one.
++Regression for #64075: the old guard ``torch.sum(patches).item() == 0``
+diff -- vllm/model_executor/models/deepseek_ocr.py
+@@ -499,7 +499,7 @@ def _encode_global_features(self, image_tensor: torch.Tensor) -> torch.Tensor:
+-        if torch.sum(patches).item() == 0:
++        if patches.numel() == 0:
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/generation/test_deepseek_ocr.py` added +58/-0
+  - runtime: `vllm/model_executor/models/deepseek_ocr.py` modified +1/-1
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/generation/test_deepseek_ocr.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #68127 - [Bugfix][Multimodal] Size image placeholders from request-level processor kwargs in DeepSeek-OCR/VL2, LightOnOCR and Molmo2
+
+- Link: https://github.com/vllm-project/vllm/pull/68127
+- Status/date: merged / 2026-11-19
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py`; associated commits `9438027e3b35`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 9 files, +195/-79, 419 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_deepseek_ocr.py` modified +37/-0 (37 lines); hunks: -24,11 +24,14; -242,3 +245,37 @@ def test_image_transform_half_black_half_white_sums_to_zero...; symbols: test_image_transform_half_black_half_white_sums_to_zero, test_crop_kwargs_match_processed_image_tokens, touching `test_image_transform_half_black_half_white_sums_to_zero, test_crop_kwargs_match_processed_image_tokens`; `vllm/model_executor/models/deepseek_ocr.py` modified +4/-8 (12 lines); hunks: -208,6 +208,7 @@ def _get_mm_fields_config(; -235,14 +236,9 @@ def get_replacement_deepseek_vl2(item_idx: int):; symbols: _get_mm_fields_config, get_replacement_deepseek_vl2, touching `_get_mm_fields_config, get_replacement_deepseek_vl2`.
+- Code diff details:
+  - `tests/models/multimodal/processing/test_deepseek_ocr.py` modified +37/-0 (37 lines); hunks: -24,11 +24,14; -242,3 +245,37 @@ def test_image_transform_half_black_half_white_sums_to_zero...; symbols: test_image_transform_half_black_half_white_sums_to_zero, test_crop_kwargs_match_processed_image_tokens
+  - `vllm/model_executor/models/deepseek_ocr.py` modified +4/-8 (12 lines); hunks: -208,6 +208,7 @@ def _get_mm_fields_config(; -235,14 +236,9 @@ def get_replacement_deepseek_vl2(item_idx: int):; symbols: _get_mm_fields_config, get_replacement_deepseek_vl2
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/processing/test_deepseek_ocr.py
+@@ -24,11 +24,14 @@
++from vllm.multimodal import MULTIMODAL_REGISTRY
++from ...utils import build_model_context
+@@ -242,3 +245,37 @@ def test_image_transform_half_black_half_white_sums_to_zero(self):
++@pytest.mark.usefixtures("default_vllm_config")
++@pytest.mark.parametrize("model_id", [MODEL_ID, "deepseek-ai/DeepSeek-OCR-2"])
++@pytest.mark.parametrize("kwargs", [{}, {"crop_mode": False}, {"max_crops": 1}])
+diff -- vllm/model_executor/models/deepseek_ocr.py
+@@ -208,6 +208,7 @@ def _get_mm_fields_config(
++            num_image_tokens=MultiModalFieldConfig.batched("image", keep_on_cpu=True),
+@@ -235,14 +236,9 @@ def get_replacement_deepseek_vl2(item_idx: int):
+-                assert isinstance(images, ImageProcessorItems)
+-                size = images.get_image_size(item_idx)
+-                num_image_tokens = self.info.get_num_image_tokens(
+-                    image_width=size.width,
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/processing/test_deepseek_ocr.py` modified +37/-0
+  - runtime: `vllm/model_executor/models/deepseek_ocr.py` modified +4/-8
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_deepseek_ocr.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #68623 - [Bugfix][Multimodal] Match multimodal token counts to the processor for Unlimited-OCR, DeepSeek-OCR, MiniCPM-V 4.6 and MiniCPM-OCR
+
+- Link: https://github.com/vllm-project/vllm/pull/68623
+- Status/date: merged / 2026-11-27
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py`; associated commits `3fadb96f1cae`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 19 files, +1497/-116, 2093 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_deepseek_ocr.py` modified +29/-0 (29 lines); hunks: -25,9 +25,12; -279,3 +282,29 @@ def test_crop_kwargs_match_processed_image_tokens(model_id,...; symbols: test_crop_kwargs_match_processed_image_tokens, test_image_budget_covers_every_tile_layout, touching `test_crop_kwargs_match_processed_image_tokens, test_image_budget_covers_every_tile_layout`; `vllm/model_executor/models/deepseek_ocr.py` modified +5/-3 (8 lines); hunks: -150,9 +150,11 @@ def get_num_image_tokens(; symbols: get_num_image_tokens, get_image_size_with_most_features, DeepseekOCRDummyInputsBuilder, touching `get_num_image_tokens, get_image_size_with_most_features, DeepseekOCRDummyInputsBuilder`.
+- Code diff details:
+  - `tests/models/multimodal/processing/test_deepseek_ocr.py` modified +29/-0 (29 lines); hunks: -25,9 +25,12; -279,3 +282,29 @@ def test_crop_kwargs_match_processed_image_tokens(model_id,...; symbols: test_crop_kwargs_match_processed_image_tokens, test_image_budget_covers_every_tile_layout
+  - `vllm/model_executor/models/deepseek_ocr.py` modified +5/-3 (8 lines); hunks: -150,9 +150,11 @@ def get_num_image_tokens(; symbols: get_num_image_tokens, get_image_size_with_most_features, DeepseekOCRDummyInputsBuilder
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/processing/test_deepseek_ocr.py
+@@ -25,9 +25,12 @@
++from vllm.multimodal.encoder_budget import get_mm_max_toks_per_item
++    MIN_CROPS,
++    calculate_aspect_ratios,
+@@ -279,3 +282,29 @@ def test_crop_kwargs_match_processed_image_tokens(model_id, kwargs, prompt_as_to
++@pytest.mark.usefixtures("default_vllm_config")
++@pytest.mark.parametrize("model_id", [MODEL_ID, "deepseek-ai/DeepSeek-OCR-2"])
+diff -- vllm/model_executor/models/deepseek_ocr.py
+@@ -150,9 +150,11 @@ def get_num_image_tokens(
+-        if IMAGE_SIZE == 1024 and BASE_SIZE == 1280:
+-            return ImageSize(width=1024 * 2, height=1024 * 2)
+-        return ImageSize(width=640 * 2, height=640 * 2)
++        processor = self.get_hf_processor()
++        return ImageSize(
++            width=processor.image_size,
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/processing/test_deepseek_ocr.py` modified +29/-0
+  - runtime: `vllm/model_executor/models/deepseek_ocr.py` modified +5/-3
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_deepseek_ocr.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

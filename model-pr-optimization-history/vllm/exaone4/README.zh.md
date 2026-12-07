@@ -5,18 +5,19 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `vllm/model_executor/models/exaone4.py` | [#21060](https://github.com/vllm-project/vllm/pull/21060), [#23918](https://github.com/vllm-project/vllm/pull/23918), [#31621](https://github.com/vllm-project/vllm/pull/31621), [#39388](https://github.com/vllm-project/vllm/pull/39388), [#50524](https://github.com/vllm-project/vllm/pull/50524) |
-| `vllm/model_executor/models/exaone4_5.py` | [#39388](https://github.com/vllm-project/vllm/pull/39388), [#42246](https://github.com/vllm-project/vllm/pull/42246), [#45073](https://github.com/vllm-project/vllm/pull/45073) |
-| `vllm/model_executor/models/exaone4_5_mtp.py` | [#39388](https://github.com/vllm-project/vllm/pull/39388), [#39526](https://github.com/vllm-project/vllm/pull/39526), [#42246](https://github.com/vllm-project/vllm/pull/42246) |
-| `vllm/model_executor/models/exaone_moe.py` | [#31621](https://github.com/vllm-project/vllm/pull/31621), [#32196](https://github.com/vllm-project/vllm/pull/32196), [#50524](https://github.com/vllm-project/vllm/pull/50524) |
+| `vllm/model_executor/models/exaone4_5.py` | [#39388](https://github.com/vllm-project/vllm/pull/39388), [#42246](https://github.com/vllm-project/vllm/pull/42246), [#45073](https://github.com/vllm-project/vllm/pull/45073), [#61104](https://github.com/vllm-project/vllm/pull/61104) |
+| `vllm/model_executor/models/exaone4_5_mtp.py` | [#39388](https://github.com/vllm-project/vllm/pull/39388), [#39526](https://github.com/vllm-project/vllm/pull/39526), [#42246](https://github.com/vllm-project/vllm/pull/42246), [#61104](https://github.com/vllm-project/vllm/pull/61104) |
+| `vllm/model_executor/models/exaone_moe.py` | [#31621](https://github.com/vllm-project/vllm/pull/31621), [#32196](https://github.com/vllm-project/vllm/pull/32196), [#50524](https://github.com/vllm-project/vllm/pull/50524), [#60187](https://github.com/vllm-project/vllm/pull/60187) |
 | `vllm/model_executor/models/exaone_moe_mtp.py` | [#31621](https://github.com/vllm-project/vllm/pull/31621), [#39388](https://github.com/vllm-project/vllm/pull/39388), [#50524](https://github.com/vllm-project/vllm/pull/50524) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 9
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 11
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 9
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 11
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -31,6 +32,8 @@
 | 2026-05-11 | [#42246](https://github.com/vllm-project/vllm/pull/42246) | merged | Fix EXAONE-4.5 to align with Transformers update | `vllm/model_executor/models/exaone4_5_mtp.py`, `vllm/model_executor/models/exaone4_5.py` |
 | 2026-06-10 | [#45073](https://github.com/vllm-project/vllm/pull/45073) | merged | [Bugfix] Fix missing sequence_lengths in EXAONE-4.5 vision encoder | `vllm/model_executor/models/exaone4_5.py` |
 | 2026-08-03 | [#50524](https://github.com/vllm-project/vllm/pull/50524) | merged | [Model] Add K-EXAONE-2.0-750B-A37B | `vllm/model_executor/models/exaone_moe.py`, `vllm/model_executor/models/exaone4.py`, `vllm/model_executor/models/exaone_moe_mtp.py` |
+| 2026-10-10 | [#60187](https://github.com/vllm-project/vllm/pull/60187) | merged | [Bugfix][Model] K-EXAONE: restore loading of pre-2.0 configs and apply RoPE to the MTP layer | `vllm/model_executor/models/exaone_moe.py` |
+| 2026-10-13 | [#61104](https://github.com/vllm-project/vllm/pull/61104) | merged | [Bugfix][Model] Fix EXAONE-4.5 image inputs: ViT received un-normalised pixels | `vllm/model_executor/models/exaone4_5.py`, `vllm/model_executor/models/exaone4_5_mtp.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -324,6 +327,64 @@ diff -- vllm/model_executor/models/exaone_moe_mtp.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/exaone_moe.py` modified +152/-5; `vllm/model_executor/models/exaone4.py` modified +5/-2; `vllm/model_executor/models/exaone_moe_mtp.py` modified +1/-1
 - 验证与风险: diff 自带测试面 `tests/models/registry.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #60187 - [Bugfix][Model] K-EXAONE: restore loading of pre-2.0 configs and apply RoPE to the MTP layer
+
+- 链接: https://github.com/vllm-project/vllm/pull/60187
+- 状态/时间: merged / 2026-10-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/exaone_moe.py`；关联提交 `bf16c9c13949`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+28/-16，可读 patch 75 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/exaone_moe.py` modified +23/-16 (39 lines); hunks: -227,24 +227,31 @@ def __init__(; -279,7 +286,7 @@ def forward(; symbols: __init__, forward，涉及 `__init__, forward`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/exaone_moe.py` modified +23/-16 (39 lines); hunks: -227,24 +227,31 @@ def __init__(; -279,7 +286,7 @@ def forward(; symbols: __init__, forward
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/exaone_moe.py
+@@ -227,24 +227,31 @@ def __init__(
+-        if config.sliding_windows is not None:
+-            self.sliding_window_size = config.sliding_windows[layer_idx]
+-        if config.layer_types[layer_idx] == "full_attention":
+-            self.sliding_window_size = None
++        # Configs published before K-EXAONE 2.0 only have the scalar
++        # `sliding_window` and no MTP fields; their MTP layer follows the main
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/exaone_moe.py` modified +23/-16
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/exaone_moe.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #61104 - [Bugfix][Model] Fix EXAONE-4.5 image inputs: ViT received un-normalised pixels
+
+- 链接: https://github.com/vllm-project/vllm/pull/61104
+- 状态/时间: merged / 2026-10-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/exaone4_5.py`, `vllm/model_executor/models/exaone4_5_mtp.py`；关联提交 `5555a2d8f711`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+7/-0，可读 patch 50 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/exaone4_5.py` modified +6/-0 (6 lines); hunks: -36,6 +36,7; -272,13 +273,15 @@ def __init__(; symbols: __init__，涉及 `__init__`；`vllm/model_executor/models/exaone4_5_mtp.py` modified +1/-0 (1 lines); hunks: -75,6 +75,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/exaone4_5.py` modified +6/-0 (6 lines); hunks: -36,6 +36,7; -272,13 +273,15 @@ def __init__(; symbols: __init__
+  - `vllm/model_executor/models/exaone4_5_mtp.py` modified +1/-0 (1 lines); hunks: -75,6 +75,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/exaone4_5.py
+@@ -36,6 +36,7 @@
++from vllm.model_executor.layers.fusion.mm_input_norm import build_mm_input_norm
+@@ -272,13 +273,15 @@ def __init__(
++        input_norm: nn.Module | None = None,
++            input_norm=input_norm,
+@@ -335,7 +338,9 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
++        self.model_config = vllm_config.model_config
+diff -- vllm/model_executor/models/exaone4_5_mtp.py
+@@ -75,6 +75,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
++                cache_config=vllm_config.cache_config,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/exaone4_5.py` modified +6/-0; `vllm/model_executor/models/exaone4_5_mtp.py` modified +1/-0
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/exaone4_5.py`, `vllm/model_executor/models/exaone4_5_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

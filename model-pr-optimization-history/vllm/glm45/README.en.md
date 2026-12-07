@@ -4,20 +4,28 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `tests/reasoning/test_glm4_moe_reasoning_parser.py` | no direct PR-number commit |
+| `recipes/models/zai-org/GLM-4.5.yaml` | no retained PR matched this path |
+| `recipes/models/zai-org/GLM-4.5V.yaml` | no retained PR matched this path |
+| `rust/src/chat/tests/grammar_replay/GLM-4.5.json` | no retained PR matched this path |
+| `rust/src/chat/tests/grammar_replay/GLM-4.5.txt` | no retained PR matched this path |
+| `rust/src/parser/benches/glm45_moe.rs` | no retained PR matched this path |
+| `rust/src/parser/src/reasoning/glm45.rs` | no retained PR matched this path |
+| `rust/src/parser/src/tool/glm_xml/glm45_moe.rs` | no retained PR matched this path |
+| `tests/reasoning/test_glm4_moe_reasoning_parser.py` | no retained PR matched this path |
 | `tests/tool_parsers/test_glm4_moe_tool_parser.py` | [#39601](https://github.com/vllm-project/vllm/pull/39601) |
 | `vllm/model_executor/models/glm4_moe.py` | [#21435](https://github.com/vllm-project/vllm/pull/21435), [#22143](https://github.com/vllm-project/vllm/pull/22143), [#22203](https://github.com/vllm-project/vllm/pull/22203), [#22460](https://github.com/vllm-project/vllm/pull/22460), [#22520](https://github.com/vllm-project/vllm/pull/22520), [#22832](https://github.com/vllm-project/vllm/pull/22832), [#24849](https://github.com/vllm-project/vllm/pull/24849), [#25830](https://github.com/vllm-project/vllm/pull/25830), [#41755](https://github.com/vllm-project/vllm/pull/41755), [#44313](https://github.com/vllm-project/vllm/pull/44313) |
-| `vllm/model_executor/models/glm4_moe_lite.py` | no direct PR-number commit |
-| `vllm/model_executor/models/glm4_moe_lite_mtp.py` | no direct PR-number commit |
-| `vllm/model_executor/models/glm4_moe_mtp.py` | [#27597](https://github.com/vllm-project/vllm/pull/27597), [#28805](https://github.com/vllm-project/vllm/pull/28805), [#44313](https://github.com/vllm-project/vllm/pull/44313) |
+| `vllm/model_executor/models/glm4_moe_lite.py` | no retained PR matched this path |
+| `vllm/model_executor/models/glm4_moe_lite_mtp.py` | [#62234](https://github.com/vllm-project/vllm/pull/62234) |
+| `vllm/model_executor/models/glm4_moe_mtp.py` | [#27597](https://github.com/vllm-project/vllm/pull/27597), [#28805](https://github.com/vllm-project/vllm/pull/28805), [#44313](https://github.com/vllm-project/vllm/pull/44313), [#62234](https://github.com/vllm-project/vllm/pull/62234) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 13
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 14
 - Extra PRs preserved from existing docs: 43
-- Total PRs in this document: 56
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 57
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -79,6 +87,7 @@
 | 2026-06-18 | [#45915](https://github.com/vllm-project/vllm/pull/45915) | merged | [Frontend] Add Streaming Parser Engine and new GLM4.7/GLM5.1/GLM5.2 Parser | `tests/tool_parsers/test_glm4_moe_tool_parser.py`, `vllm/tool_parsers/glm4_moe_tool_parser.py`, `tests/reasoning/test_glm4_moe_reasoning_parser.py` |
 | 2026-06-25 | [#46651](https://github.com/vllm-project/vllm/pull/46651) | merged | [Perf] Remove redundant clone for GLM, Deepseek etc | `vllm/model_executor/models/AXK1.py`, `vllm/model_executor/models/deepseek_v2.py`, `vllm/model_executor/models/glm4_moe_lite.py` |
 | 2026-06-28 | [#44313](https://github.com/vllm-project/vllm/pull/44313) | merged | [ROCm][Perf] Add Fused Shared Expert (FSE) support for GLM-4.5/6/7 | `vllm/model_executor/models/glm4_moe.py`, `vllm/model_executor/models/glm4_moe_mtp.py` |
+| 2026-11-04 | [#62234](https://github.com/vllm-project/vllm/pull/62234) | merged | [Bugfix][Spec Decode] Align speculator hidden norm in GLM-4.5/4.6 MoE and GLM-OCR MTP with GLM5Next to recycle post-final-hidden. | `vllm/model_executor/models/glm4_moe_lite_mtp.py`, `vllm/model_executor/models/glm4_moe_mtp.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2058,6 +2067,42 @@ diff -- vllm/model_executor/models/glm4_moe_mtp.py
 - Reviewed files:
   - runtime: `vllm/model_executor/models/glm4_moe.py` modified +138/-63; `vllm/model_executor/models/glm4_moe_mtp.py` modified +116/-42
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/glm4_moe.py`, `vllm/model_executor/models/glm4_moe_mtp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #62234 - [Bugfix][Spec Decode] Align speculator hidden norm in GLM-4.5/4.6 MoE and GLM-OCR MTP with GLM5Next to recycle post-final-hidden.
+
+- Link: https://github.com/vllm-project/vllm/pull/62234
+- Status/date: merged / 2026-11-04
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/glm4_moe_lite_mtp.py`, `vllm/model_executor/models/glm4_moe_mtp.py`; associated commits `62966a7e00c4`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 9 files, +166/-14, 282 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/glm4_moe_lite_mtp.py` modified +7/-5 (12 lines); hunks: -156,8 +156,12 @@ def forward(; -214,9 +218,7 @@ def compute_logits(; symbols: forward, Glm4MoeLiteMultiTokenPredictor, compute_logits, touching `forward, Glm4MoeLiteMultiTokenPredictor, compute_logits`; `vllm/model_executor/models/glm4_moe_mtp.py` modified +7/-5 (12 lines); hunks: -127,8 +127,12 @@ def forward(; -188,9 +192,7 @@ def compute_logits(; symbols: forward, Glm4MoeMultiTokenPredictor, compute_logits, touching `forward, Glm4MoeMultiTokenPredictor, compute_logits`.
+- Code diff details:
+  - `vllm/model_executor/models/glm4_moe_lite_mtp.py` modified +7/-5 (12 lines); hunks: -156,8 +156,12 @@ def forward(; -214,9 +218,7 @@ def compute_logits(; symbols: forward, Glm4MoeLiteMultiTokenPredictor, compute_logits
+  - `vllm/model_executor/models/glm4_moe_mtp.py` modified +7/-5 (12 lines); hunks: -127,8 +127,12 @@ def forward(; -188,9 +192,7 @@ def compute_logits(; symbols: forward, Glm4MoeMultiTokenPredictor, compute_logits
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/glm4_moe_lite_mtp.py
+@@ -156,8 +156,12 @@ def forward(
+-        hidden_states = residual + hidden_states
+-        return hidden_states
++        # Apply the final norm once (fused add+norm) and recycle the
++        # post-final-norm hidden into the next draft step; compute_logits uses
++        # it directly. Matches the GLM MTP recycle contract from #47448 and
++        # vllm/models/glm5next/common/mtp.py.
+diff -- vllm/model_executor/models/glm4_moe_mtp.py
+@@ -127,8 +127,12 @@ def forward(
+-        hidden_states = residual + hidden_states
+-        return hidden_states
++        # Apply the final norm once (fused add+norm) and recycle the
++        # post-final-norm hidden into the next draft step; compute_logits uses
++        # it directly. Matches the GLM MTP recycle contract from #47448 and
++        # vllm/models/glm5next/common/mtp.py.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/glm4_moe_lite_mtp.py` modified +7/-5; `vllm/model_executor/models/glm4_moe_mtp.py` modified +7/-5
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/glm4_moe_lite_mtp.py`, `vllm/model_executor/models/glm4_moe_mtp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

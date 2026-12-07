@@ -4,18 +4,21 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Meta/Llama3.1.mdx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/llama31-deployment.jsx` | 无直接 PR 号提交 |
+| `docs/cookbook/autoregressive/Meta/Llama3.1.mdx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/llama31-deployment.jsx` | 未匹配到收录的 PR |
 | `examples/chat_template/tool_chat_template_llama3.1_json.jinja` | [#13935](https://github.com/sgl-project/sglang/pull/13935) |
-| `test/manual/quant/kv_cache_scales_llama3_1_8b.json` | 无直接 PR 号提交 |
+| `test/manual/quant/kv_cache_scales_llama3_1_8b.json` | 未匹配到收录的 PR |
+| `test/registered/cpu/test_llama31_8b.py` | 未匹配到收录的 PR |
+| `test/registered/cpu/test_llama31_8b_w8a8.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
 - git 追溯 PR 数: 1
 - 原文档显式引用补充 PR 数: 12
 - 当前文档总 PR 数: 13
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 

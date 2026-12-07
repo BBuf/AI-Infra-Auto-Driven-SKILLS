@@ -4,18 +4,19 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `python/sglang/srt/arg_groups/model_overrides/moss_vl.py` | no direct PR-number commit |
+| `python/sglang/srt/arg_groups/model_overrides/moss_vl.py` | no retained PR matched this path |
 | `python/sglang/srt/models/moss_vl.py` | [#23454](https://github.com/sgl-project/sglang/pull/23454), [#23932](https://github.com/sgl-project/sglang/pull/23932), [#28940](https://github.com/sgl-project/sglang/pull/28940) |
 | `python/sglang/srt/multimodal/processors/moss_vl.py` | [#23454](https://github.com/sgl-project/sglang/pull/23454) |
-| `test/registered/unit/models/test_moss_vl_processor.py` | no direct PR-number commit |
+| `test/registered/unit/models/test_moss_vl_processor.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
 - Git-traced PRs: 3
 - Extra PRs preserved from existing docs: 0
 - Total PRs in this document: 3
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 

@@ -527,6 +527,12 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
         proj("mamba_out_proj", inner, H)
     elif attn in ("gqa", "gqa_qk_norm", "qsa", "hybrid_mamba2_gqa"):
         proj("q_proj", H, nh * dh)
+        # MiniCPM5-MoE packs one gate per query channel into the Q projection.
+        channel_gate = cfg.get("model_type") == "minicpm5_moe" and cfg.get(
+            "use_gated_attention"
+        )
+        if channel_gate:
+            proj("attention_gate_proj", H, nh * dh)
         proj("kv_proj", H, (1 if cfg.get("attention_k_eq_v") else 2) * nk * dh)
         if attn == "gqa_qk_norm":
             add("qk_norm", 6 * T * (nh + nk) * dh, (nh + nk) * dh, (nh + nk) * dh)
@@ -570,6 +576,9 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
             ctx,
             nh * dh,
         )
+        if channel_gate:
+            # Count the elementwise multiply; sigmoid instruction cost is backend specific.
+            add("attention_gate_mul", T * nh * dh, nh * dh, nh * dh, "attention_gate")
         proj("o_proj", nh * dh, H)
         if cfg.get("head_wise_attn_gate"):
             proj("attention_gate", H, nh)
@@ -682,6 +691,20 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
 # ---------------------------------------------------------------------------
 # Simulate
 # ---------------------------------------------------------------------------
+def compression_label(ops, ratio):
+    if any(op.name == "kv_compress" for op in ops):
+        return {0: "SWA_ONLY", 4: "CSA_C4", 128: "HCA_C128"}.get(ratio, "")
+    return ""
+
+
+def representative_layer(layers, layer_id=None, compress_ratio=128):
+    if layer_id is not None:
+        return layers[layer_id]
+    return next(
+        (layer for layer in layers if layer.compress_ratio == compress_ratio), layers[0]
+    )
+
+
 def simulate(
     cfg: dict,
     model_name: str,
@@ -695,6 +718,7 @@ def simulate(
     measured_ms: Optional[float] = None,
     context_len: Optional[int] = None,
     all_token_logits: bool = False,
+    trace_layer_id: Optional[int] = None,
 ) -> SimResult:
     """Run the full simulation."""
     gpu_specs = load_json(GPU_SPECS)
@@ -722,7 +746,7 @@ def simulate(
         lr.compress_ratio = cr
         for op in layer_ops:
             lr.ops.append(op)
-            if op.category == "attention":
+            if op.category in ("attention", "attention_gate"):
                 lr.attention_flops += op.flops
             elif op.category in ("moe", "ffn"):
                 lr.moe_ffn_flops += op.flops
@@ -804,16 +828,9 @@ def simulate(
                 * 100.0
             )
 
-            # Per-operator FLOPs proportion — show a representative HCA_C128 layer if available
-            # otherwise show layer 0
-            repr_layer = None
-            if compress_ratios:
-                for i, cr in enumerate(compress_ratios):
-                    if cr == 128:
-                        repr_layer = layers[i]
-                        break
-            if repr_layer is None and layers:
-                repr_layer = layers[0]
+            repr_layer = (
+                representative_layer(layers, trace_layer_id) if layers else None
+            )
             if repr_layer is not None:
                 l_ops = repr_layer.ops
                 layer_total_flops = sum(op.flops for op in l_ops)
@@ -870,6 +887,7 @@ def simulate(
 # Used to map kernel durations to per-operator MFU.
 
 KERNEL_TO_OP_CATEGORY = {
+    "attention_gate": ["attention_gate"],
     "mla": ["attention"],  # flash_fwd_splitkv_mla
     "moe": ["moe"],  # fused_moe_kernel
     "allreduce": [],  # NCCL — no compute FLOPs
@@ -993,6 +1011,7 @@ KERNEL_DETAIL_DIRECT_MAP = {
     "rmsnorm": ["rmsnorm"],
     "topk": ["topk"],
     "moe_gate": ["router"],
+    "attention_gate": ["attention_gate_mul"],
     # Direct-match operators (have FLOPs in template)
     "hadamard": ["hadamard"],
     "indexer": [],  # trace kernel is fused_store_indexer_cache only; proj compute is in gemm_bf16
@@ -1018,6 +1037,39 @@ KERNEL_DETAIL_DIRECT_MAP = {
 }
 
 
+def identify_attention_gate(detail: dict, ops: list) -> dict:
+    """Separate MiniCPM5's named elementwise kernel from its reported category."""
+    if not any(op.name == "attention_gate_mul" for op in ops):
+        return detail
+    rows = detail.get("kernels", [])
+    gate_rows = [
+        i
+        for i, row in enumerate(rows)
+        if row.get("name", "").split("::")[-1] == "_attention_gate_kernel"
+        and row.get("category", "other") != "attention_gate"
+    ]
+    if not gate_rows:
+        return detail
+    summary = {
+        name: dict(stats) for name, stats in detail.get("category_summary", {}).items()
+    }
+    rows = rows.copy()
+    gate = summary.setdefault("attention_gate", {"dur_us": 0, "count": 0})
+    for i in gate_rows:
+        row = rows[i]
+        duration = row.get("dur_us", 0)
+        prior = summary.get(row.get("category", "other"))
+        if prior is not None:
+            prior["dur_us"] = max(
+                0, prior.get("dur_us", prior.get("dur", 0)) - duration
+            )
+            prior["count"] = max(0, prior.get("count", 1) - 1)
+        gate["dur_us"] = gate.get("dur_us", gate.get("dur", 0)) + duration
+        gate["count"] = gate.get("count", 0) + 1
+        rows[i] = {**row, "category": "attention_gate"}
+    return {**detail, "kernels": rows, "category_summary": summary}
+
+
 def map_kernel_detail_to_ops(kernel_detail: dict, ops: list, tp: int, ep: int) -> dict:
     """Map per-kernel measured durations to per-operator measured durations.
 
@@ -1041,6 +1093,7 @@ def map_kernel_detail_to_ops(kernel_detail: dict, ops: list, tp: int, ep: int) -
           direct_matched: {kernel_category: [op_names]} for info
           gemm_distributed: [op_names] for info
     """
+    kernel_detail = identify_attention_gate(kernel_detail, ops)
     cat_summary = kernel_detail.get("category_summary", {})
 
     # Build op name → list of indices mapping (same name may appear multiple times)
@@ -1209,16 +1262,14 @@ def format_text(result: SimResult, skip_compute_flow: bool = False) -> str:
 
     # Per-layer (skip when kernel-flow mode — redundant with kernel-flow table)
     if result.layers and not skip_compute_flow:
-        # Find the representative layer that per_op_mfu is based on
-        repr_idx = 0
-        for i, lr in enumerate(result.layers):
-            if getattr(lr, "compress_ratio", 0) == 128:
-                repr_idx = i
-                break
-        l0 = result.layers[repr_idx]
+        detail = getattr(result, "kernel_detail", None) or {}
+        l0 = representative_layer(
+            result.layers, detail.get("metadata", {}).get("layer_id")
+        )
+        repr_idx = l0.layer_idx
         cr_val = getattr(l0, "compress_ratio", 0)
         cr_label = f" (compress_ratio={cr_val})" if cr_val else ""
-        type_label = {0: "SWA_ONLY", 4: "CSA_C4", 128: "HCA_C128"}.get(cr_val, "")
+        type_label = compression_label(l0.ops, cr_val)
         layer_type_str = f" [{type_label}]" if type_label else ""
         lines.append(f"\n--- Layer {repr_idx} (detail){layer_type_str}{cr_label} ---")
         attn_pct = (
@@ -1381,6 +1432,7 @@ def format_kernel_flow(
     - shape_in→shape_out: operator tensor dimensions
     """
     lines = []
+    kernel_detail = identify_attention_gate(kernel_detail, ops)
     kernels = kernel_detail.get("kernels", [])
     cat_summary = kernel_detail.get("category_summary", {})
     meta = kernel_detail.get("metadata", {})
@@ -1461,7 +1513,9 @@ def format_kernel_flow(
         ]
         if not eligible_indices:
             eligible_indices = [
-                i for i in range(len(ops)) if i not in assigned_op_indices
+                i
+                for i in range(len(ops))
+                if i not in assigned_op_indices and ops[i].category != "attention_gate"
             ]
         cat_to_op_indices[cat_key] = eligible_indices
         gemm_eligible_indices.extend(eligible_indices)
@@ -1507,7 +1561,7 @@ def format_kernel_flow(
     layer_id = meta.get("layer_id", 0)
     cr = meta.get("compress_ratio", compress_ratio)
     cr_label = f" (compress_ratio={cr})" if cr >= 0 else ""
-    type_label = {0: "SWA_ONLY", 4: "CSA_C4", 128: "HCA_C128"}.get(cr, "")
+    type_label = compression_label(ops, cr)
     type_str = f" [{type_label}]" if type_label else ""
 
     lines.append(f"\n{'=' * 140}")
@@ -1832,6 +1886,13 @@ def main():
     except (OSError, ValueError, json.JSONDecodeError) as exc:
         parser.error(str(exc))
 
+    detail = kernel_flow_detail or kernel_detail or {}
+    trace_layer_id = detail.get("metadata", {}).get("layer_id")
+    if trace_layer_id is not None and (
+        type(trace_layer_id) is not int or not 0 <= trace_layer_id < n_layers
+    ):
+        parser.error(f"trace metadata.layer_id must be an integer in [0, {n_layers})")
+
     result = simulate(
         cfg,
         args.model,
@@ -1845,6 +1906,7 @@ def main():
         measured_ms,
         context_len=args.context_len,
         all_token_logits=args.all_token_logits,
+        trace_layer_id=trace_layer_id,
     )
     # If per-layer-ms was used, show the per-layer measured time in output
     if args.per_layer_ms is not None:
@@ -1857,39 +1919,22 @@ def main():
     elif kernel_detail is not None:
         result.kernel_detail = kernel_detail
         if result.layers and result.per_op_mfu:
-            # Use the same representative layer that per_op_mfu is based on
-            repr_layer = None
-            for lr in result.layers:
-                if getattr(lr, "compress_ratio", 0) == 128:
-                    repr_layer = lr
-                    break
-            if repr_layer is None and result.layers:
-                repr_layer = result.layers[0]
-            if repr_layer is not None:
-                kernel_detail_result = map_kernel_detail_to_ops(
-                    kernel_detail, repr_layer.ops, args.tp, args.ep
-                )
-                for i, measured_us in kernel_detail_result["op_measured_us"].items():
-                    if i < len(result.per_op_mfu):
-                        result.per_op_mfu[i]["measured_us"] = measured_us
-                result._kernel_detail_meta = kernel_detail_result
+            repr_layer = representative_layer(result.layers, trace_layer_id)
+            kernel_detail_result = map_kernel_detail_to_ops(
+                kernel_detail, repr_layer.ops, args.tp, args.ep
+            )
+            for i, measured_us in kernel_detail_result["op_measured_us"].items():
+                result.per_op_mfu[i]["measured_us"] = measured_us
+            result._kernel_detail_meta = kernel_detail_result
     elif kernel_ms is not None:
         result.kernel_ms = kernel_ms
         if result.layers and result.per_op_mfu:
-            repr_layer = None
-            for lr in result.layers:
-                if getattr(lr, "compress_ratio", 0) == 128:
-                    repr_layer = lr
-                    break
-            if repr_layer is None and result.layers:
-                repr_layer = result.layers[0]
-            if repr_layer is not None:
-                op_measured = map_kernel_ms_to_ops(
-                    kernel_ms, repr_layer.ops, args.tp, args.ep
-                )
-                for i, measured_us in op_measured.items():
-                    if i < len(result.per_op_mfu):
-                        result.per_op_mfu[i]["measured_us"] = measured_us
+            repr_layer = representative_layer(result.layers)
+            op_measured = map_kernel_ms_to_ops(
+                kernel_ms, repr_layer.ops, args.tp, args.ep
+            )
+            for i, measured_us in op_measured.items():
+                result.per_op_mfu[i]["measured_us"] = measured_us
 
     if args.fmt == "json":
         print(format_json(result))
@@ -1902,13 +1947,11 @@ def main():
     if kernel_flow_detail is not None:
         # Find the representative layer matching the kernel detail
         cr_meta = kernel_flow_detail.get("metadata", {}).get("compress_ratio", 0)
-        repr_layer = None
-        for lr in result.layers:
-            if getattr(lr, "compress_ratio", 0) == cr_meta:
-                repr_layer = lr
-                break
-        if repr_layer is None and result.layers:
-            repr_layer = result.layers[0]
+        repr_layer = (
+            representative_layer(result.layers, trace_layer_id, cr_meta)
+            if result.layers
+            else None
+        )
 
         if repr_layer is not None:
             gpu_info = resolve_gpu(args.gpu, gpu_specs) if args.gpu else None

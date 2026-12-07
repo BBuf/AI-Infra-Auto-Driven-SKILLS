@@ -4,53 +4,75 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/NVIDIA/Nemotron3-Nano-Omni.mdx` | 无直接 PR 号提交 |
-| `docs/cookbook/autoregressive/NVIDIA/Nemotron3-Nano.mdx` | 无直接 PR 号提交 |
-| `docs/cookbook/autoregressive/NVIDIA/Nemotron3-Super.mdx` | 无直接 PR 号提交 |
-| `docs/cookbook/autoregressive/NVIDIA/Nemotron3-Ultra.mdx` | 无直接 PR 号提交 |
-| `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Lightning.mdx` | [#33481](https://github.com/sgl-project/sglang/pull/33481), [#36186](https://github.com/sgl-project/sglang/pull/36186) |
-| `docs/src/snippets/autoregressive/nemotron3-nano-deployment.jsx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/nemotron3-nano-omni-deployment.jsx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/nemotron3-super-deployment.jsx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/nemotron3-ultra-deployment.jsx` | 无直接 PR 号提交 |
+| `docs/cookbook/autoregressive/NVIDIA/Nemotron3-Nano-Omni.mdx` | [#50815](https://github.com/sgl-project/sglang/pull/50815) |
+| `docs/cookbook/autoregressive/NVIDIA/Nemotron3-Nano.mdx` | 未匹配到收录的 PR |
+| `docs/cookbook/autoregressive/NVIDIA/Nemotron3-Super.mdx` | 未匹配到收录的 PR |
+| `docs/cookbook/autoregressive/NVIDIA/Nemotron3-Ultra.mdx` | 未匹配到收录的 PR |
+| `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Lightning.mdx` | [#33481](https://github.com/sgl-project/sglang/pull/33481), [#36186](https://github.com/sgl-project/sglang/pull/36186), [#44510](https://github.com/sgl-project/sglang/pull/44510) |
+| `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Parse.mdx` | [#47500](https://github.com/sgl-project/sglang/pull/47500) |
+| `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Rerank.mdx` | [#47340](https://github.com/sgl-project/sglang/pull/47340) |
+| `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Super.mdx` | [#44510](https://github.com/sgl-project/sglang/pull/44510) |
+| `docs/src/snippets/autoregressive/nemotron3-nano-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/nemotron3-nano-omni-deployment.jsx` | [#50815](https://github.com/sgl-project/sglang/pull/50815) |
+| `docs/src/snippets/autoregressive/nemotron3-super-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/nemotron3-ultra-deployment.jsx` | 未匹配到收录的 PR |
 | `docs/src/snippets/configs/nvidia/nemotron-3.5-lightning-benchmarks.jsx` | [#33481](https://github.com/sgl-project/sglang/pull/33481) |
 | `docs/src/snippets/configs/nvidia/nemotron-3.5-lightning.jsx` | [#33481](https://github.com/sgl-project/sglang/pull/33481), [#34573](https://github.com/sgl-project/sglang/pull/34573) |
-| `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` | [#35599](https://github.com/sgl-project/sglang/pull/35599) |
+| `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl-benchmarks.jsx` | [#44510](https://github.com/sgl-project/sglang/pull/44510), [#44587](https://github.com/sgl-project/sglang/pull/44587) |
+| `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl.jsx` | [#44510](https://github.com/sgl-project/sglang/pull/44510), [#44587](https://github.com/sgl-project/sglang/pull/44587) |
+| `python/sglang/cli/_commands/nvidia--NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16.json` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/nvidia--NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4.json` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/nvidia--NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16.json` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/nvidia--NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4.json` | 未匹配到收录的 PR |
+| `python/sglang/srt/arg_groups/model_overrides/nemotron35_reranker.py` | [#47340](https://github.com/sgl-project/sglang/pull/47340) |
+| `python/sglang/srt/arg_groups/model_overrides/nemotron3_embedding.py` | [#45885](https://github.com/sgl-project/sglang/pull/45885) |
+| `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` | [#35599](https://github.com/sgl-project/sglang/pull/35599), [#43685](https://github.com/sgl-project/sglang/pull/43685), [#44750](https://github.com/sgl-project/sglang/pull/44750), [#48089](https://github.com/sgl-project/sglang/pull/48089), [#50021](https://github.com/sgl-project/sglang/pull/50021) |
 | `python/sglang/srt/configs/jet_nemotron.py` | [#12448](https://github.com/sgl-project/sglang/pull/12448) |
-| `python/sglang/srt/configs/nano_nemotron_vl.py` | [#12277](https://github.com/sgl-project/sglang/pull/12277), [#23568](https://github.com/sgl-project/sglang/pull/23568), [#23857](https://github.com/sgl-project/sglang/pull/23857), [#25023](https://github.com/sgl-project/sglang/pull/25023), [#35599](https://github.com/sgl-project/sglang/pull/35599) |
-| `python/sglang/srt/configs/nemotron_h.py` | [#10909](https://github.com/sgl-project/sglang/pull/10909), [#12690](https://github.com/sgl-project/sglang/pull/12690), [#16227](https://github.com/sgl-project/sglang/pull/16227), [#19950](https://github.com/sgl-project/sglang/pull/19950), [#20458](https://github.com/sgl-project/sglang/pull/20458), [#24429](https://github.com/sgl-project/sglang/pull/24429) |
+| `python/sglang/srt/configs/nano_nemotron_vl.py` | [#12277](https://github.com/sgl-project/sglang/pull/12277), [#23568](https://github.com/sgl-project/sglang/pull/23568), [#23857](https://github.com/sgl-project/sglang/pull/23857), [#25023](https://github.com/sgl-project/sglang/pull/25023), [#35599](https://github.com/sgl-project/sglang/pull/35599), [#39798](https://github.com/sgl-project/sglang/pull/39798), [#44487](https://github.com/sgl-project/sglang/pull/44487), [#47458](https://github.com/sgl-project/sglang/pull/47458) |
+| `python/sglang/srt/configs/nemotron35_reranker.py` | [#47340](https://github.com/sgl-project/sglang/pull/47340) |
+| `python/sglang/srt/configs/nemotron_h.py` | [#10909](https://github.com/sgl-project/sglang/pull/10909), [#12690](https://github.com/sgl-project/sglang/pull/12690), [#16227](https://github.com/sgl-project/sglang/pull/16227), [#19950](https://github.com/sgl-project/sglang/pull/19950), [#20458](https://github.com/sgl-project/sglang/pull/20458), [#24429](https://github.com/sgl-project/sglang/pull/24429), [#47458](https://github.com/sgl-project/sglang/pull/47458) |
+| `python/sglang/srt/dllm/algorithm/nemotron_fast_diffuser.py` | [#48943](https://github.com/sgl-project/sglang/pull/48943) |
 | `python/sglang/srt/models/jet_nemotron.py` | [#12448](https://github.com/sgl-project/sglang/pull/12448), [#42306](https://github.com/sgl-project/sglang/pull/42306) |
-| `python/sglang/srt/models/nano_nemotron_vl.py` | [#12277](https://github.com/sgl-project/sglang/pull/12277), [#14051](https://github.com/sgl-project/sglang/pull/14051), [#23568](https://github.com/sgl-project/sglang/pull/23568), [#23857](https://github.com/sgl-project/sglang/pull/23857), [#25023](https://github.com/sgl-project/sglang/pull/25023), [#35599](https://github.com/sgl-project/sglang/pull/35599) |
-| `python/sglang/srt/models/nemotron_h.py` | [#10909](https://github.com/sgl-project/sglang/pull/10909), [#11866](https://github.com/sgl-project/sglang/pull/11866), [#12015](https://github.com/sgl-project/sglang/pull/12015), [#12277](https://github.com/sgl-project/sglang/pull/12277), [#12690](https://github.com/sgl-project/sglang/pull/12690), [#16172](https://github.com/sgl-project/sglang/pull/16172), [#16227](https://github.com/sgl-project/sglang/pull/16227), [#16569](https://github.com/sgl-project/sglang/pull/16569), [#17013](https://github.com/sgl-project/sglang/pull/17013), [#18546](https://github.com/sgl-project/sglang/pull/18546), [#19903](https://github.com/sgl-project/sglang/pull/19903), [#20580](https://github.com/sgl-project/sglang/pull/20580), ... (31 total) |
-| `python/sglang/srt/models/nemotron_h_mtp.py` | [#17013](https://github.com/sgl-project/sglang/pull/17013), [#19433](https://github.com/sgl-project/sglang/pull/19433), [#24429](https://github.com/sgl-project/sglang/pull/24429), [#24955](https://github.com/sgl-project/sglang/pull/24955), [#28346](https://github.com/sgl-project/sglang/pull/28346), [#33123](https://github.com/sgl-project/sglang/pull/33123), [#35599](https://github.com/sgl-project/sglang/pull/35599), [#40800](https://github.com/sgl-project/sglang/pull/40800), [#41430](https://github.com/sgl-project/sglang/pull/41430) |
+| `python/sglang/srt/models/nano_nemotron_vl.py` | [#12277](https://github.com/sgl-project/sglang/pull/12277), [#14051](https://github.com/sgl-project/sglang/pull/14051), [#23568](https://github.com/sgl-project/sglang/pull/23568), [#23857](https://github.com/sgl-project/sglang/pull/23857), [#25023](https://github.com/sgl-project/sglang/pull/25023), [#35599](https://github.com/sgl-project/sglang/pull/35599), [#39798](https://github.com/sgl-project/sglang/pull/39798), [#42933](https://github.com/sgl-project/sglang/pull/42933), [#43685](https://github.com/sgl-project/sglang/pull/43685), [#44518](https://github.com/sgl-project/sglang/pull/44518), [#44581](https://github.com/sgl-project/sglang/pull/44581) |
+| `python/sglang/srt/models/nemotron3_embedding.py` | [#45885](https://github.com/sgl-project/sglang/pull/45885) |
+| `python/sglang/srt/models/nemotron_h.py` | [#10909](https://github.com/sgl-project/sglang/pull/10909), [#11866](https://github.com/sgl-project/sglang/pull/11866), [#12015](https://github.com/sgl-project/sglang/pull/12015), [#12277](https://github.com/sgl-project/sglang/pull/12277), [#12690](https://github.com/sgl-project/sglang/pull/12690), [#16172](https://github.com/sgl-project/sglang/pull/16172), [#16227](https://github.com/sgl-project/sglang/pull/16227), [#16569](https://github.com/sgl-project/sglang/pull/16569), [#17013](https://github.com/sgl-project/sglang/pull/17013), [#18546](https://github.com/sgl-project/sglang/pull/18546), [#19903](https://github.com/sgl-project/sglang/pull/19903), [#20580](https://github.com/sgl-project/sglang/pull/20580), ... (36 total) |
+| `python/sglang/srt/models/nemotron_h_mtp.py` | [#17013](https://github.com/sgl-project/sglang/pull/17013), [#19433](https://github.com/sgl-project/sglang/pull/19433), [#24429](https://github.com/sgl-project/sglang/pull/24429), [#24955](https://github.com/sgl-project/sglang/pull/24955), [#28346](https://github.com/sgl-project/sglang/pull/28346), [#33123](https://github.com/sgl-project/sglang/pull/33123), [#35599](https://github.com/sgl-project/sglang/pull/35599), [#40800](https://github.com/sgl-project/sglang/pull/40800), [#41430](https://github.com/sgl-project/sglang/pull/41430), [#43685](https://github.com/sgl-project/sglang/pull/43685), [#49348](https://github.com/sgl-project/sglang/pull/49348) |
+| `python/sglang/srt/models/nemotron_h_nvfp4_layout.py` | [#45082](https://github.com/sgl-project/sglang/pull/45082) |
 | `python/sglang/srt/models/nemotron_h_utils.py` | [#24955](https://github.com/sgl-project/sglang/pull/24955), [#28102](https://github.com/sgl-project/sglang/pull/28102), [#28309](https://github.com/sgl-project/sglang/pull/28309), [#28346](https://github.com/sgl-project/sglang/pull/28346), [#40867](https://github.com/sgl-project/sglang/pull/40867), [#41430](https://github.com/sgl-project/sglang/pull/41430) |
 | `python/sglang/srt/models/nemotron_nas.py` | [#9067](https://github.com/sgl-project/sglang/pull/9067), [#42308](https://github.com/sgl-project/sglang/pull/42308) |
-| `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` | [#12277](https://github.com/sgl-project/sglang/pull/12277), [#14051](https://github.com/sgl-project/sglang/pull/14051), [#23568](https://github.com/sgl-project/sglang/pull/23568), [#23857](https://github.com/sgl-project/sglang/pull/23857), [#35599](https://github.com/sgl-project/sglang/pull/35599) |
-| `test/manual/models/test_nvidia_nemotron_nano_v2.py` | 无直接 PR 号提交 |
-| `test/manual/models/test_nvidia_nemotron_nano_v2_vl.py` | 无直接 PR 号提交 |
-| `test/registered/e2e/models/test_nvidia_nemotron_3_nano.py` | 无直接 PR 号提交 |
-| `test/registered/e2e/models/test_nvidia_nemotron_3_super_bf16_mtp.py` | 无直接 PR 号提交 |
-| `test/registered/e2e/models_large/test_nvidia_nemotron_3_super_nightly.py` | 无直接 PR 号提交 |
-| `test/registered/e2e/models_large/test_nvidia_nemotron_3_super_nvfp4.py` | 无直接 PR 号提交 |
-| `test/registered/lora/test_lora_nemotron_3_super_120b_a12b_logprob_diff.py` | [#23594](https://github.com/sgl-project/sglang/pull/23594) |
-| `test/registered/unit/configs/test_nano_nemotron_vl_config.py` | [#35599](https://github.com/sgl-project/sglang/pull/35599) |
-| `test/registered/unit/layer_boundary/test_nemotron_h_aux_capture.py` | 无直接 PR 号提交 |
-| `test/registered/unit/layer_boundary/test_nemotron_h_mtp_reduction.py` | 无直接 PR 号提交 |
-| `test/registered/unit/layer_boundary/test_nemotron_h_stages.py` | 无直接 PR 号提交 |
-| `test/registered/unit/models/test_nano_nemotron_vl.py` | [#35599](https://github.com/sgl-project/sglang/pull/35599) |
-| `test/registered/unit/models/test_nemotron_h_mtp.py` | [#35599](https://github.com/sgl-project/sglang/pull/35599) |
+| `python/sglang/srt/models/nemotron_parse.py` | [#47500](https://github.com/sgl-project/sglang/pull/47500) |
+| `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` | [#12277](https://github.com/sgl-project/sglang/pull/12277), [#14051](https://github.com/sgl-project/sglang/pull/14051), [#23568](https://github.com/sgl-project/sglang/pull/23568), [#23857](https://github.com/sgl-project/sglang/pull/23857), [#27115](https://github.com/sgl-project/sglang/pull/27115), [#35599](https://github.com/sgl-project/sglang/pull/35599), [#42933](https://github.com/sgl-project/sglang/pull/42933), [#44184](https://github.com/sgl-project/sglang/pull/44184), [#53181](https://github.com/sgl-project/sglang/pull/53181), [#53182](https://github.com/sgl-project/sglang/pull/53182), [#53183](https://github.com/sgl-project/sglang/pull/53183) |
+| `python/sglang/srt/multimodal/processors/nemotron35_reranker.py` | [#47340](https://github.com/sgl-project/sglang/pull/47340) |
+| `python/sglang/srt/multimodal/processors/nemotron_parse.py` | [#47500](https://github.com/sgl-project/sglang/pull/47500) |
+| `python/sglang/srt/parser/nemotron_parse_chat_template.py` | [#47500](https://github.com/sgl-project/sglang/pull/47500) |
+| `test/manual/models/test_nvidia_nemotron_nano_v2.py` | 未匹配到收录的 PR |
+| `test/manual/models/test_nvidia_nemotron_nano_v2_vl.py` | 未匹配到收录的 PR |
+| `test/registered/e2e/models/test_nemotron35_rerank.py` | [#47340](https://github.com/sgl-project/sglang/pull/47340) |
+| `test/registered/e2e/models_large/test_nvidia_nemotron_3_super_nightly.py` | 未匹配到收录的 PR |
+| `test/registered/e2e/models_large/test_nvidia_nemotron_3_super_nvfp4.py` | [#43685](https://github.com/sgl-project/sglang/pull/43685) |
+| `test/registered/prefill_only/test_nemotron3_embedding.py` | [#45885](https://github.com/sgl-project/sglang/pull/45885) |
+| `test/registered/unit/configs/test_nemotron35_reranker.py` | [#47340](https://github.com/sgl-project/sglang/pull/47340) |
+| `test/registered/unit/dllm/test_nemotron_fast_diffuser.py` | [#48943](https://github.com/sgl-project/sglang/pull/48943) |
+| `test/registered/unit/layer_boundary/test_nemotron_h_aux_capture.py` | 未匹配到收录的 PR |
+| `test/registered/unit/models/test_nano_nemotron_vl.py` | [#35599](https://github.com/sgl-project/sglang/pull/35599), [#39798](https://github.com/sgl-project/sglang/pull/39798), [#42933](https://github.com/sgl-project/sglang/pull/42933), [#43685](https://github.com/sgl-project/sglang/pull/43685), [#44581](https://github.com/sgl-project/sglang/pull/44581) |
+| `test/registered/unit/models/test_nemotron_h_mtp.py` | [#35599](https://github.com/sgl-project/sglang/pull/35599), [#49348](https://github.com/sgl-project/sglang/pull/49348) |
 | `test/registered/unit/models/test_nemotron_h_shared_add.py` | [#30430](https://github.com/sgl-project/sglang/pull/30430) |
 | `test/registered/unit/models/test_nemotron_h_weight_loading.py` | [#24434](https://github.com/sgl-project/sglang/pull/24434), [#26522](https://github.com/sgl-project/sglang/pull/26522), [#30456](https://github.com/sgl-project/sglang/pull/30456), [#35599](https://github.com/sgl-project/sglang/pull/35599) |
-| `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` | [#35599](https://github.com/sgl-project/sglang/pull/35599) |
-| `test/registered/xpu/llm_models/test_xpu_nemotron_3_nano_30b_a3b.py` | 无直接 PR 号提交 |
+| `test/registered/unit/models/test_nemotron_parse.py` | [#47500](https://github.com/sgl-project/sglang/pull/47500) |
+| `test/registered/unit/multimodal/processors/test_nano_nemotron_vl.py` | [#27115](https://github.com/sgl-project/sglang/pull/27115) |
+| `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` | [#27115](https://github.com/sgl-project/sglang/pull/27115), [#35599](https://github.com/sgl-project/sglang/pull/35599), [#42933](https://github.com/sgl-project/sglang/pull/42933), [#44184](https://github.com/sgl-project/sglang/pull/44184), [#44581](https://github.com/sgl-project/sglang/pull/44581), [#53181](https://github.com/sgl-project/sglang/pull/53181), [#53182](https://github.com/sgl-project/sglang/pull/53182), [#53183](https://github.com/sgl-project/sglang/pull/53183) |
+| `test/registered/unit/parser/test_nemotron_parse_chat_template.py` | [#47500](https://github.com/sgl-project/sglang/pull/47500) |
+| `test/registered/vlm/test_nemotron_parse_server.py` | [#47500](https://github.com/sgl-project/sglang/pull/47500) |
+| `test/registered/xpu/llm_models/test_xpu_nemotron_3_nano_30b_a3b.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 48
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- git 追溯 PR 数: 74
 - 原文档显式引用补充 PR 数: 39
-- 当前文档总 PR 数: 87
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 113
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -143,6 +165,32 @@
 | 2026-09-27 | [#41430](https://github.com/sgl-project/sglang/pull/41430) | merged | [Refactor] Nemotron-H: build each layer's boundaries from its stage and the previous one | `python/sglang/srt/models/nemotron_h.py`, `python/sglang/srt/models/nemotron_h_utils.py`, `python/sglang/srt/models/nemotron_h_mtp.py` |
 | 2026-10-03 | [#42306](https://github.com/sgl-project/sglang/pull/42306) | merged | [Fix] Jet-Nemotron build and Granite MoE hybrid final norm | `python/sglang/srt/models/jet_nemotron.py` |
 | 2026-10-03 | [#42308](https://github.com/sgl-project/sglang/pull/42308) | merged | [Refactor] Build the Llama and Nemotron-NAS decoders from stage boundaries | `python/sglang/srt/models/nemotron_nas.py` |
+| 2026-10-13 | [#42933](https://github.com/sgl-project/sglang/pull/42933) | merged | Fix EVS for NemotronH_Omni_Reasoning_V3 | `test/registered/unit/models/test_nano_nemotron_vl.py`, `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py`, `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` |
+| 2026-10-13 | [#39798](https://github.com/sgl-project/sglang/pull/39798) | merged | [lora] Support LoRA for the NemotronH_Nano_VL_V2 model family | `test/registered/unit/models/test_nano_nemotron_vl.py`, `python/sglang/srt/models/nano_nemotron_vl.py`, `python/sglang/srt/configs/nano_nemotron_vl.py` |
+| 2026-10-15 | [#43685](https://github.com/sgl-project/sglang/pull/43685) | merged | Support EPLB for Nemotron-H | `python/sglang/srt/models/nemotron_h.py`, `test/registered/unit/models/test_nano_nemotron_vl.py`, `python/sglang/srt/models/nemotron_h_mtp.py` |
+| 2026-10-15 | [#44510](https://github.com/sgl-project/sglang/pull/44510) | merged | [Doc] cookbook: Add Nemotron 3.5 Super VL | `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl.jsx`, `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl-benchmarks.jsx`, `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Super.mdx` |
+| 2026-10-19 | [#44587](https://github.com/sgl-project/sglang/pull/44587) | merged | [Doc] nemotron-3.5-super: update H200 and Spark wizard recipes | `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl-benchmarks.jsx`, `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl.jsx` |
+| 2026-10-19 | [#44518](https://github.com/sgl-project/sglang/pull/44518) | merged | [Feat] nemotron: Port Nemotron 3.5 Super serving changes | `python/sglang/srt/models/nemotron_h.py`, `python/sglang/srt/models/nano_nemotron_vl.py` |
+| 2026-10-21 | [#44184](https://github.com/sgl-project/sglang/pull/44184) | merged | [Fix] nemotron_vl: Preserve tokenized prompts during media expansion | `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`, `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` |
+| 2026-10-21 | [#45082](https://github.com/sgl-project/sglang/pull/45082) | merged | [Fix] nemotron: Correct weight-export failures and GEMV dispatch | `python/sglang/srt/models/nemotron_h_nvfp4_layout.py`, `python/sglang/srt/models/nemotron_h.py` |
+| 2026-10-22 | [#44581](https://github.com/sgl-project/sglang/pull/44581) | merged | [Fix] nemotron_vl: Pad visual spans using processor offsets | `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`, `python/sglang/srt/models/nano_nemotron_vl.py`, `test/registered/unit/models/test_nano_nemotron_vl.py` |
+| 2026-10-26 | [#46551](https://github.com/sgl-project/sglang/pull/46551) | merged | [Refactor] nemotron_h: Read the prefill shared expert's output from the caller's holder | `python/sglang/srt/models/nemotron_h.py` |
+| 2026-10-27 | [#44487](https://github.com/sgl-project/sglang/pull/44487) | merged | [Fix] nemotron: Preserve nested Puzzle configs | `python/sglang/srt/configs/nano_nemotron_vl.py` |
+| 2026-10-30 | [#44750](https://github.com/sgl-project/sglang/pull/44750) | merged | [Fix] nemotron-h: Allow explicit CuTe DSL W4A16 MoE | `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` |
+| 2026-11-04 | [#45885](https://github.com/sgl-project/sglang/pull/45885) | merged | [Feat] nemotron3-embed: Support Nemotron-3-Embed embedding models | `python/sglang/srt/models/nemotron3_embedding.py`, `test/registered/prefill_only/test_nemotron3_embedding.py`, `python/sglang/srt/arg_groups/model_overrides/nemotron3_embedding.py` |
+| 2026-11-06 | [#47458](https://github.com/sgl-project/sglang/pull/47458) | merged | [Fix] nemotron: Accept transformers 5 layer types in NemotronHConfig | `python/sglang/srt/configs/nemotron_h.py`, `python/sglang/srt/configs/nano_nemotron_vl.py` |
+| 2026-11-17 | [#48089](https://github.com/sgl-project/sglang/pull/48089) | merged | [Fix] [AMD] modelopt: Support ModelOpt FP8 Nemotron models on gfx950 | `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` |
+| 2026-11-17 | [#50815](https://github.com/sgl-project/sglang/pull/50815) | merged | [Doc] cookbook: Use the nemotron_3 reasoning parser for Nemotron 3 Nano Omni | `docs/cookbook/autoregressive/NVIDIA/Nemotron3-Nano-Omni.mdx`, `docs/src/snippets/autoregressive/nemotron3-nano-omni-deployment.jsx` |
+| 2026-11-18 | [#49348](https://github.com/sgl-project/sglang/pull/49348) | merged | [Fix] model-loader: Support RunAI for PP Nemotron MTP drafts | `test/registered/unit/models/test_nemotron_h_mtp.py`, `python/sglang/srt/models/nemotron_h_mtp.py` |
+| 2026-11-25 | [#52949](https://github.com/sgl-project/sglang/pull/52949) | merged | [Fix] nemotron_h: Expose the pipeline stage's layer range | `python/sglang/srt/models/nemotron_h.py` |
+| 2026-11-27 | [#50021](https://github.com/sgl-project/sglang/pull/50021) | merged | [Fix] nemotron: Apply the NemotronH defaults to Nemotron 3 Nano Omni | `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` |
+| 2026-12-03 | [#53181](https://github.com/sgl-project/sglang/pull/53181) | merged | [Fix] nano_nemotron_vl: Decode video on the CPU so frames reach PIL | `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`, `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` |
+| 2026-12-03 | [#53182](https://github.com/sgl-project/sglang/pull/53182) | merged | [Fix] nano_nemotron_vl: Size video frames like the checkpoint processor | `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`, `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` |
+| 2026-12-03 | [#53183](https://github.com/sgl-project/sglang/pull/53183) | merged | [Fix] nano_nemotron_vl: Expand each image at its own text placeholder | `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`, `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` |
+| 2026-12-03 | [#48943](https://github.com/sgl-project/sglang/pull/48943) | merged | [Feat] nemotron_labs_diffusion: Add AR and block-diffusion support | `test/registered/unit/dllm/test_nemotron_fast_diffuser.py`, `python/sglang/srt/dllm/algorithm/nemotron_fast_diffuser.py` |
+| 2026-12-04 | [#47500](https://github.com/sgl-project/sglang/pull/47500) | merged | [Feat] nemotron_parse: Support Nemotron 3.5 Parse | `python/sglang/srt/models/nemotron_parse.py`, `test/registered/unit/models/test_nemotron_parse.py`, `python/sglang/srt/multimodal/processors/nemotron_parse.py` |
+| 2026-12-05 | [#47340](https://github.com/sgl-project/sglang/pull/47340) | merged | [Feat] mistral3: Support Nemotron 3.5 Rerank multimodal reranking | `test/registered/e2e/models/test_nemotron35_rerank.py`, `test/registered/unit/configs/test_nemotron35_reranker.py`, `python/sglang/srt/configs/nemotron35_reranker.py` |
+| 2026-12-07 | [#27115](https://github.com/sgl-project/sglang/pull/27115) | merged | [Feat] multimodal: Make Nano-Nemotron VL video sampling configurable | `test/registered/unit/multimodal/processors/test_nano_nemotron_vl.py`, `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py`, `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -151,39 +199,22 @@
 - 链接: https://github.com/sgl-project/sglang/pull/5073
 - 状态/时间: closed / 2025-08-11
 - 反查来源: 保留自原 history/skill 显式引用
-- 代码 diff 已读范围: GitHub Pull Request files API 返回 3 个文件，+898/-1，可读 patch 929 行；本卡优先审计模型相关文件和高变更量文件。
-- 动机: 标题「[Model] Add support for nvidia/Llama-3_3-Nemotron-Super-49B-v1」；模型线: Nemotron Super；类别: 模型支持/运行时入口；主要 diff: `python/sglang/srt/models/nemotron_nas.py`, `python/sglang/srt/configs/model_config.py`, `python/sglang/srt/utils.py`；技术摘要: 覆盖「[Model] Add support for nvidia/Llama-3_3-Nemotron-Super-49B-v1」；主要实现面是 `python/sglang/srt/models/nemotron_nas.py`, `python/sglang/srt/configs/model_config.py`, `python/sglang/srt/utils.py`。下方保留文件级证据、代码摘录和验证风险。
-- 实现要点: `python/sglang/srt/models/nemotron_nas.py` added +516/-0 (516 lines); hunks: -0,0 +1,516; symbols: _ffn_mult_to_intermediate_size, _find_multiple, DeciLMDecoderLayer, __init__，涉及 `_ffn_mult_to_intermediate_size, _find_multiple, DeciLMDecoderLayer`；`python/sglang/srt/configs/model_config.py` modified +8/-0 (8 lines); hunks: -320,6 +320,14 @@ def get_total_num_kv_heads(self) -> int:; symbols: get_total_num_kv_heads，涉及 `get_total_num_kv_heads`；`python/sglang/srt/utils.py` modified +374/-1 (375 lines); hunks: -55,6 +55,8; -439,8 +441,10 @@ def set_cpu_offload_max_bytes(max_bytes: int) -> None:; symbols: set_cpu_offload_max_bytes, maybe_offload_to_cpu, LayerFn, __call__，涉及 `set_cpu_offload_max_bytes, maybe_offload_to_cpu, LayerFn`。
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3 个文件，+898/-1，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/nemotron_nas.py` added +516/-0 (516 lines)；`python/sglang/srt/configs/model_config.py` modified +8/-0 (8 lines)；`python/sglang/srt/utils.py` modified +374/-1 (375 lines)。
 - 代码 diff 细节:
-  - `python/sglang/srt/models/nemotron_nas.py` added +516/-0 (516 lines); hunks: -0,0 +1,516; symbols: _ffn_mult_to_intermediate_size, _find_multiple, DeciLMDecoderLayer, __init__
-  - `python/sglang/srt/configs/model_config.py` modified +8/-0 (8 lines); hunks: -320,6 +320,14 @@ def get_total_num_kv_heads(self) -> int:; symbols: get_total_num_kv_heads
-  - `python/sglang/srt/utils.py` modified +374/-1 (375 lines); hunks: -55,6 +55,8; -439,8 +441,10 @@ def set_cpu_offload_max_bytes(max_bytes: int) -> None:; symbols: set_cpu_offload_max_bytes, maybe_offload_to_cpu, LayerFn, __call__
+  - `python/sglang/srt/models/nemotron_nas.py` added +516/-0 (516 lines)
+  - `python/sglang/srt/configs/model_config.py` modified +8/-0 (8 lines)
+  - `python/sglang/srt/utils.py` modified +374/-1 (375 lines)
 - 关键代码摘录:
 
 ```diff
-diff -- python/sglang/srt/models/nemotron_nas.py
-@@ -0,0 +1,516 @@
-+# Copyright 2023-2025 SGLang Team
-+# Licensed under the Apache License, Version 2.0 (the "License");
-+# you may not use this file except in compliance with the License.
-+# You may obtain a copy of the License at
-+#
-+#     http://www.apache.org/licenses/LICENSE-2.0
-diff -- python/sglang/srt/configs/model_config.py
-@@ -320,6 +320,14 @@ def get_total_num_kv_heads(self) -> int:
-+        if self.hf_config.model_type in ["nemotron-nas"]:
-+            for block in self.hf_config.block_configs:
-+                if not block.attention.no_op:
-+                    return (
-+                        self.hf_config.num_attention_heads
-+                        // block.attention.n_heads_in_group
-diff -- python/sglang/srt/utils.py
-@@ -55,6 +55,8 @@
+No textual patch was returned by GitHub for the selected changed files.
 ```
 
-- 已读文件:
+- 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/nemotron_nas.py` added +516/-0; `python/sglang/srt/configs/model_config.py` modified +8/-0; `python/sglang/srt/utils.py` modified +374/-1
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/configs/model_config.py`, `python/sglang/srt/models/nemotron_nas.py`, `python/sglang/srt/utils.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/nemotron_nas.py`, `python/sglang/srt/configs/model_config.py`, `python/sglang/srt/utils.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #9067 - model: support nvidia/Llama-3_3-Nemotron-Super-49B-v1
 
@@ -3139,6 +3170,789 @@ diff -- python/sglang/srt/models/nemotron_nas.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/nemotron_nas.py` modified +68/-35
 - 验证与风险: diff 自带测试面 `test/registered/unit/layer_boundary/test_declared_decoder_boundary.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #42933 - Fix EVS for NemotronH_Omni_Reasoning_V3
+
+- 链接: https://github.com/sgl-project/sglang/pull/42933
+- 状态/时间: merged / 2026-10-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/nano_nemotron_vl.py`, `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py`, `test/registered/unit/models/test_nano_nemotron_vl.py`, `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`；关联提交 `4b5b7271454f`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 6 个文件，+273/-45，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_nano_nemotron_vl.py` modified +99/-0 (99 lines)；`python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +52/-32 (84 lines)；`test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` added +64/-0 (64 lines)；`python/sglang/srt/models/nano_nemotron_vl.py` modified +14/-10 (24 lines)。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_nano_nemotron_vl.py` modified +99/-0 (99 lines)
+  - `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +52/-32 (84 lines)
+  - `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` added +64/-0 (64 lines)
+  - `python/sglang/srt/models/nano_nemotron_vl.py` modified +14/-10 (24 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_nano_nemotron_vl.py` modified +99/-0; `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` added +64/-0
+  - runtime: `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +52/-32; `python/sglang/srt/models/nano_nemotron_vl.py` modified +14/-10
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_nano_nemotron_vl.py`, `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #39798 - [lora] Support LoRA for the NemotronH_Nano_VL_V2 model family
+
+- 链接: https://github.com/sgl-project/sglang/pull/39798
+- 状态/时间: merged / 2026-10-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/configs/nano_nemotron_vl.py`, `python/sglang/srt/models/nano_nemotron_vl.py`, `test/registered/unit/models/test_nano_nemotron_vl.py`；关联提交 `2a8e9db3b09f`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 10 个文件，+286/-112，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_nano_nemotron_vl.py` modified +30/-0 (30 lines)；`python/sglang/srt/models/nano_nemotron_vl.py` modified +11/-0 (11 lines)；`python/sglang/srt/configs/nano_nemotron_vl.py` modified +5/-2 (7 lines)。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_nano_nemotron_vl.py` modified +30/-0 (30 lines)
+  - `python/sglang/srt/models/nano_nemotron_vl.py` modified +11/-0 (11 lines)
+  - `python/sglang/srt/configs/nano_nemotron_vl.py` modified +5/-2 (7 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_nano_nemotron_vl.py` modified +30/-0
+  - runtime: `python/sglang/srt/models/nano_nemotron_vl.py` modified +11/-0; `python/sglang/srt/configs/nano_nemotron_vl.py` modified +5/-2
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_nano_nemotron_vl.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #43685 - Support EPLB for Nemotron-H
+
+- 链接: https://github.com/sgl-project/sglang/pull/43685
+- 状态/时间: merged / 2026-10-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py`, `python/sglang/srt/models/nano_nemotron_vl.py`, `python/sglang/srt/models/nemotron_h.py`, `python/sglang/srt/models/nemotron_h_mtp.py`, `test/registered/e2e/models_large/test_nvidia_nemotron_3_super_nvfp4.py` 等 6 个文件；关联提交 `6fe5596ebb1b`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 7 个文件，+312/-20，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/nemotron_h.py` modified +87/-9 (96 lines)；`test/registered/unit/models/test_nano_nemotron_vl.py` modified +31/-0 (31 lines)；`python/sglang/srt/models/nemotron_h_mtp.py` modified +9/-6 (15 lines)；`python/sglang/srt/models/nano_nemotron_vl.py` modified +10/-0 (10 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/nemotron_h.py` modified +87/-9 (96 lines)
+  - `test/registered/unit/models/test_nano_nemotron_vl.py` modified +31/-0 (31 lines)
+  - `python/sglang/srt/models/nemotron_h_mtp.py` modified +9/-6 (15 lines)
+  - `python/sglang/srt/models/nano_nemotron_vl.py` modified +10/-0 (10 lines)
+  - `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` modified +51/-0 (51 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/nemotron_h.py` modified +87/-9; `python/sglang/srt/models/nemotron_h_mtp.py` modified +9/-6; `python/sglang/srt/models/nano_nemotron_vl.py` modified +10/-0; `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` modified +51/-0
+  - tests: `test/registered/unit/models/test_nano_nemotron_vl.py` modified +31/-0; `test/registered/e2e/models_large/test_nvidia_nemotron_3_super_nvfp4.py` modified +43/-5
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_nano_nemotron_vl.py`, `test/registered/e2e/models_large/test_nvidia_nemotron_3_super_nvfp4.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #44510 - [Doc] cookbook: Add Nemotron 3.5 Super VL
+
+- 链接: https://github.com/sgl-project/sglang/pull/44510
+- 状态/时间: merged / 2026-10-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Lightning.mdx`, `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Super.mdx`, `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl-benchmarks.jsx`, `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl.jsx`；关联提交 `05cbe241be8b`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 6 个文件，+537/-2，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl.jsx` added +328/-0 (328 lines)；`docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl-benchmarks.jsx` added +113/-0 (113 lines)；`docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Super.mdx` added +94/-0 (94 lines)；`docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Lightning.mdx` modified +0/-1 (1 lines)。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl.jsx` added +328/-0 (328 lines)
+  - `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl-benchmarks.jsx` added +113/-0 (113 lines)
+  - `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Super.mdx` added +94/-0 (94 lines)
+  - `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Lightning.mdx` modified +0/-1 (1 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl.jsx` added +328/-0; `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl-benchmarks.jsx` added +113/-0; `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Super.mdx` added +94/-0; `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Lightning.mdx` modified +0/-1
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl.jsx`, `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl-benchmarks.jsx`, `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Super.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #44587 - [Doc] nemotron-3.5-super: update H200 and Spark wizard recipes
+
+- 链接: https://github.com/sgl-project/sglang/pull/44587
+- 状态/时间: merged / 2026-10-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl-benchmarks.jsx`, `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl.jsx`；关联提交 `0dc6de2e74e9`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+20/-23，可读 patch 110 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl-benchmarks.jsx` modified +14/-14 (28 lines); hunks: -1,6 +1,6; -52,27 +52,27 @@ export const benchmarks = [；`docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl.jsx` modified +6/-9 (15 lines); hunks: -1,6 +1,5; -185,7 +184,6 @@ export const config = {。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl-benchmarks.jsx` modified +14/-14 (28 lines); hunks: -1,6 +1,6; -52,27 +52,27 @@ export const benchmarks = [
+  - `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl.jsx` modified +6/-9 (15 lines); hunks: -1,6 +1,5; -185,7 +184,6 @@ export const config = {
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl-benchmarks.jsx
+@@ -1,6 +1,6 @@
+-// Accuracy verification applies to these NGC-weight source runs, not to the
+-// public Hugging Face checkpoint IDs or the planned cookbook Docker tag.
++// H200 rows use the public BF16 Hugging Face checkpoint and cookbook image.
++// Other rows use NGC checkpoints with the source revision shown below.
+@@ -52,27 +52,27 @@ export const benchmarks = [
+-    sglang_version: "dev @ 2c7511f6f7cf",
+diff -- docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl.jsx
+@@ -1,6 +1,5 @@
+-// Instantiated from the cookbook-add-model config template. The non-Spark
+-// source recipes were exercised on dev @ 2c7511f6f7cf1cdf9ae568ad0fb25f291edb10da.
+-// Public HF IDs and the planned Docker image still need verification.
++// Instantiated from the cookbook-add-model config template. Benchmark entries
++// identify the checkpoint and runtime used for each score.
+@@ -185,7 +184,6 @@ export const config = {
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl-benchmarks.jsx` modified +14/-14; `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl.jsx` modified +6/-9
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl-benchmarks.jsx`, `docs/src/snippets/configs/nvidia/nemotron-3.5-super-vl.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #44518 - [Feat] nemotron: Port Nemotron 3.5 Super serving changes
+
+- 链接: https://github.com/sgl-project/sglang/pull/44518
+- 状态/时间: merged / 2026-10-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/nano_nemotron_vl.py`, `python/sglang/srt/models/nemotron_h.py`；关联提交 `7c9a78efbecf`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 23 个文件，+1825/-58，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/nemotron_h.py` modified +168/-3 (171 lines)；`python/sglang/srt/models/nano_nemotron_vl.py` modified +3/-0 (3 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/nemotron_h.py` modified +168/-3 (171 lines)
+  - `python/sglang/srt/models/nano_nemotron_vl.py` modified +3/-0 (3 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/nemotron_h.py` modified +168/-3; `python/sglang/srt/models/nano_nemotron_vl.py` modified +3/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/nemotron_h.py`, `python/sglang/srt/models/nano_nemotron_vl.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #44184 - [Fix] nemotron_vl: Preserve tokenized prompts during media expansion
+
+- 链接: https://github.com/sgl-project/sglang/pull/44184
+- 状态/时间: merged / 2026-10-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py`, `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`；关联提交 `dbe0a9a7c9c8`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+219/-10，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +119/-0 (119 lines)；`python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +100/-10 (110 lines)。
+- 代码 diff 细节:
+  - `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +119/-0 (119 lines)
+  - `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +100/-10 (110 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +119/-0
+  - runtime: `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +100/-10
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #45082 - [Fix] nemotron: Correct weight-export failures and GEMV dispatch
+
+- 链接: https://github.com/sgl-project/sglang/pull/45082
+- 状态/时间: merged / 2026-10-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/nemotron_h.py`, `python/sglang/srt/models/nemotron_h_nvfp4_layout.py`；关联提交 `5bf10d4c79a5`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 16 个文件，+173/-105，可读 patch 531 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/nemotron_h_nvfp4_layout.py` added +60/-0 (60 lines); hunks: -0,0 +1,60; symbols: Nvfp4LayoutCycle, __init__, prepare_workspace, ensure，涉及 `Nvfp4LayoutCycle, __init__, prepare_workspace`；`python/sglang/srt/models/nemotron_h.py` modified +21/-3 (24 lines); hunks: -89,7 +89,7; -226,6 +226,19 @@ def _latent_proj_fuses_shared_add(projection: nn.Module) ->...; symbols: _latent_proj_fuses_shared_add, _publishes_weight_storage, NemotronHMoE, __init__，涉及 `_latent_proj_fuses_shared_add, _publishes_weight_storage, NemotronHMoE`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/nemotron_h_nvfp4_layout.py` added +60/-0 (60 lines); hunks: -0,0 +1,60; symbols: Nvfp4LayoutCycle, __init__, prepare_workspace, ensure
+  - `python/sglang/srt/models/nemotron_h.py` modified +21/-3 (24 lines); hunks: -89,7 +89,7; -226,6 +226,19 @@ def _latent_proj_fuses_shared_add(projection: nn.Module) ->...; symbols: _latent_proj_fuses_shared_add, _publishes_weight_storage, NemotronHMoE, __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/nemotron_h_nvfp4_layout.py
+@@ -0,0 +1,60 @@
++from __future__ import annotations
++import torch
++from sglang.kernels.ops.gemm.sm120_nvfp4_moe import _transpose_module
++class Nvfp4LayoutCycle:
++    """Own the two views of a fixed, serial set of [512,1024,1344] weights."""
++    def __init__(self, weights):
+diff -- python/sglang/srt/models/nemotron_h.py
+@@ -89,7 +89,7 @@
+-from sglang.srt.runtime_context import get_exec, get_parallel, get_schedule
++from sglang.srt.runtime_context import get_exec, get_model, get_parallel, get_schedule
+@@ -226,6 +226,19 @@ def _latent_proj_fuses_shared_add(projection: nn.Module) -> bool:
++def _publishes_weight_storage() -> bool:
++    # Transfer-engine seeds and ModelExpress instances publish parameter
++    # addresses for remote readers right after weight loading.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/nemotron_h_nvfp4_layout.py` added +60/-0; `python/sglang/srt/models/nemotron_h.py` modified +21/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/nemotron_h_nvfp4_layout.py`, `python/sglang/srt/models/nemotron_h.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #44581 - [Fix] nemotron_vl: Pad visual spans using processor offsets
+
+- 链接: https://github.com/sgl-project/sglang/pull/44581
+- 状态/时间: merged / 2026-10-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/nano_nemotron_vl.py`, `test/registered/unit/models/test_nano_nemotron_vl.py`, `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`；关联提交 `e5db41b329ef`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3 个文件，+53/-8，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +41/-0 (41 lines)；`python/sglang/srt/models/nano_nemotron_vl.py` modified +5/-6 (11 lines)；`test/registered/unit/models/test_nano_nemotron_vl.py` modified +7/-2 (9 lines)。
+- 代码 diff 细节:
+  - `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +41/-0 (41 lines)
+  - `python/sglang/srt/models/nano_nemotron_vl.py` modified +5/-6 (11 lines)
+  - `test/registered/unit/models/test_nano_nemotron_vl.py` modified +7/-2 (9 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +41/-0; `test/registered/unit/models/test_nano_nemotron_vl.py` modified +7/-2
+  - runtime: `python/sglang/srt/models/nano_nemotron_vl.py` modified +5/-6
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`, `test/registered/unit/models/test_nano_nemotron_vl.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #46551 - [Refactor] nemotron_h: Read the prefill shared expert's output from the caller's holder
+
+- 链接: https://github.com/sgl-project/sglang/pull/46551
+- 状态/时间: merged / 2026-10-26
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/nemotron_h.py`；关联提交 `5aeb6dfdb648`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+6/-9，可读 patch 50 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/nemotron_h.py` modified +6/-9 (15 lines); hunks: -178,7 +178,7 @@ def __init__(self, stream):; -189,10 +189,9 @@ def launch(self, module, hidden_states):; symbols: __init__, launch, _capture_prefill_shared_expert，涉及 `__init__, launch, _capture_prefill_shared_expert`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/nemotron_h.py` modified +6/-9 (15 lines); hunks: -178,7 +178,7 @@ def __init__(self, stream):; -189,10 +189,9 @@ def launch(self, module, hidden_states):; symbols: __init__, launch, _capture_prefill_shared_expert
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/nemotron_h.py
+@@ -178,7 +178,7 @@ def __init__(self, stream):
+-    def launch(self, module, hidden_states):
++    def launch(self, module, hidden_states) -> None:
+@@ -189,10 +189,9 @@ def launch(self, module, hidden_states):
+-        return self.output
+-def _capture_prefill_shared_expert(module, hidden_states, call):
++def _capture_prefill_shared_expert(module, hidden_states, call) -> None:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/nemotron_h.py` modified +6/-9
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/nemotron_h.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #44487 - [Fix] nemotron: Preserve nested Puzzle configs
+
+- 链接: https://github.com/sgl-project/sglang/pull/44487
+- 状态/时间: merged / 2026-10-27
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/configs/nano_nemotron_vl.py`；关联提交 `4549937519a5`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+70/-2，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/configs/nano_nemotron_vl.py` modified +8/-2 (10 lines)。
+- 代码 diff 细节:
+  - `python/sglang/srt/configs/nano_nemotron_vl.py` modified +8/-2 (10 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/configs/nano_nemotron_vl.py` modified +8/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/configs/nano_nemotron_vl.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #44750 - [Fix] nemotron-h: Allow explicit CuTe DSL W4A16 MoE
+
+- 链接: https://github.com/sgl-project/sglang/pull/44750
+- 状态/时间: merged / 2026-10-30
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py`；关联提交 `5d4a6f499e02`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+67/-6，可读 patch 103 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` modified +11/-2 (13 lines); hunks: -9,6 +9,7; -74,9 +75,17 @@ def _nemotron_h_overrides(server_args: Any, hf_config: Any) -...; symbols: _nemotron_h_overrides，涉及 `_nemotron_h_overrides`。
+- 代码 diff 细节:
+  - `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` modified +11/-2 (13 lines); hunks: -9,6 +9,7; -74,9 +75,17 @@ def _nemotron_h_overrides(server_args: Any, hf_config: Any) -...; symbols: _nemotron_h_overrides
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/arg_groups/model_overrides/nemotron_h.py
+@@ -9,6 +9,7 @@
++from sglang.srt.environ import envs
+@@ -74,9 +75,17 @@ def _nemotron_h_overrides(server_args: Any, hf_config: Any) -> dict:
+-        if cfg.moe_runner_backend not in ("auto", "marlin"):
++        # CuTe DSL supports BF16 activations with NVFP4 weights when opted in.
++        use_cutedsl_w4a16 = (
++            cfg.moe_runner_backend == "flashinfer_cutedsl"
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` modified +11/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #45885 - [Feat] nemotron3-embed: Support Nemotron-3-Embed embedding models
+
+- 链接: https://github.com/sgl-project/sglang/pull/45885
+- 状态/时间: merged / 2026-11-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/arg_groups/model_overrides/nemotron3_embedding.py`, `python/sglang/srt/models/nemotron3_embedding.py`, `test/registered/prefill_only/test_nemotron3_embedding.py`；关联提交 `c6f1eef4c946`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 11 个文件，+396/-2，可读 patch 553 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/nemotron3_embedding.py` added +65/-0 (65 lines); hunks: -0,0 +1,65; symbols: _FP32Pooler, forward, EmbeddingNemotron3Model, __init__，涉及 `_FP32Pooler, forward, EmbeddingNemotron3Model`；`test/registered/prefill_only/test_nemotron3_embedding.py` added +130/-0 (130 lines); hunks: -0,0 +1,130; symbols: TestNemotron3Embedding, setUpClass, tearDownClass, _check，涉及 `TestNemotron3Embedding, setUpClass, tearDownClass`；`python/sglang/srt/arg_groups/model_overrides/nemotron3_embedding.py` added +19/-0 (19 lines); hunks: -0,0 +1,19; symbols: _embedding_nemotron3_overrides，涉及 `_embedding_nemotron3_overrides`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/nemotron3_embedding.py` added +65/-0 (65 lines); hunks: -0,0 +1,65; symbols: _FP32Pooler, forward, EmbeddingNemotron3Model, __init__
+  - `test/registered/prefill_only/test_nemotron3_embedding.py` added +130/-0 (130 lines); hunks: -0,0 +1,130; symbols: TestNemotron3Embedding, setUpClass, tearDownClass, _check
+  - `python/sglang/srt/arg_groups/model_overrides/nemotron3_embedding.py` added +19/-0 (19 lines); hunks: -0,0 +1,19; symbols: _embedding_nemotron3_overrides
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/nemotron3_embedding.py
+@@ -0,0 +1,65 @@
++"""NVIDIA Nemotron-3-Embed: a bidirectional Ministral3 with normalized mean pooling."""
++from typing import Iterable, Optional, Tuple
++import torch
++from transformers import PretrainedConfig
++from sglang.srt.layers.pooler import Pooler, PoolingType
++from sglang.srt.layers.quantization.base_config import QuantizationConfig
+diff -- test/registered/prefill_only/test_nemotron3_embedding.py
+@@ -0,0 +1,130 @@
++"""End-to-end check of Nemotron-3-Embed support against a Hugging Face reference.
++Builds a tiny random checkpoint with the same config shape as
++nvidia/Nemotron-3-Embed-1B (bare ``Ministral3Model``, ``is_causal=false``,
++``pooling=avg``) so the test does not download the real weights.
++"""
++import os
+diff -- python/sglang/srt/arg_groups/model_overrides/nemotron3_embedding.py
+@@ -0,0 +1,19 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/nemotron3_embedding.py` added +65/-0; `python/sglang/srt/arg_groups/model_overrides/nemotron3_embedding.py` added +19/-0
+  - tests: `test/registered/prefill_only/test_nemotron3_embedding.py` added +130/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/prefill_only/test_nemotron3_embedding.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #47458 - [Fix] nemotron: Accept transformers 5 layer types in NemotronHConfig
+
+- 链接: https://github.com/sgl-project/sglang/pull/47458
+- 状态/时间: merged / 2026-11-06
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/configs/nano_nemotron_vl.py`, `python/sglang/srt/configs/nemotron_h.py`；关联提交 `d93a778ff804`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3 个文件，+71/-31，可读 patch 163 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/configs/nemotron_h.py` modified +20/-1 (21 lines); hunks: -39,6 +39,11; -71,7 +76,9 @@ class NemotronHConfig(PretrainedConfig):; symbols: NemotronHConfig, _validate_layers_block_type, _normalize_layer_type_names, _resolve_layers_block_type，涉及 `NemotronHConfig, _validate_layers_block_type, _normalize_layer_type_names`；`python/sglang/srt/configs/nano_nemotron_vl.py` modified +2/-14 (16 lines); hunks: -30,15 +30,6 @@ def float_triplet(seq: Any):; -190,9 +181,6 @@ class NemotronH_Omni_Reasoning_V3_Config(NemotronH_Nano_Omni...; symbols: float_triplet, _nemotron_h_compatible_config, NemotronH_Nano_VL_V2_Config, NemotronH_Omni_Reasoning_V3_Config，涉及 `float_triplet, _nemotron_h_compatible_config, NemotronH_Nano_VL_V2_Config`。
+- 代码 diff 细节:
+  - `python/sglang/srt/configs/nemotron_h.py` modified +20/-1 (21 lines); hunks: -39,6 +39,11; -71,7 +76,9 @@ class NemotronHConfig(PretrainedConfig):; symbols: NemotronHConfig, _validate_layers_block_type, _normalize_layer_type_names, _resolve_layers_block_type
+  - `python/sglang/srt/configs/nano_nemotron_vl.py` modified +2/-14 (16 lines); hunks: -30,15 +30,6 @@ def float_triplet(seq: Any):; -190,9 +181,6 @@ class NemotronH_Omni_Reasoning_V3_Config(NemotronH_Nano_Omni...; symbols: float_triplet, _nemotron_h_compatible_config, NemotronH_Nano_VL_V2_Config, NemotronH_Omni_Reasoning_V3_Config
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/configs/nemotron_h.py
+@@ -39,6 +39,11 @@
++# transformers >= 5.13 writes these names into config.json.
++TRANSFORMERS_V5_LAYER_TYPE_ALIASES = {
++    "linear_attention": "mamba",
++    "full_attention": "attention",
++}
+@@ -71,7 +76,9 @@ class NemotronHConfig(PretrainedConfig):
+diff -- python/sglang/srt/configs/nano_nemotron_vl.py
+@@ -30,15 +30,6 @@ def float_triplet(seq: Any):
+-def _nemotron_h_compatible_config(config: dict) -> dict:
+-    config = dict(config)
+-    aliases = {"linear_attention": "mamba", "full_attention": "attention"}
+-    for field in ("layers_block_type", "mtp_layers_block_type"):
+-        if config.get(field) is not None:
+-            config[field] = [aliases.get(value, value) for value in config[field]]
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/configs/nemotron_h.py` modified +20/-1; `python/sglang/srt/configs/nano_nemotron_vl.py` modified +2/-14
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/configs/nemotron_h.py`, `python/sglang/srt/configs/nano_nemotron_vl.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #48089 - [Fix] [AMD] modelopt: Support ModelOpt FP8 Nemotron models on gfx950
+
+- 链接: https://github.com/sgl-project/sglang/pull/48089
+- 状态/时间: merged / 2026-11-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py`；关联提交 `4fb20694be14`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+6/-2，可读 patch 29 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` modified +3/-1 (4 lines); hunks: -108,7 +108,9 @@ def _nemotron_h_overrides(server_args: Any, hf_config: Any)...; symbols: _nemotron_h_overrides，涉及 `_nemotron_h_overrides`。
+- 代码 diff 细节:
+  - `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` modified +3/-1 (4 lines); hunks: -108,7 +108,9 @@ def _nemotron_h_overrides(server_args: Any, hf_config: Any)...; symbols: _nemotron_h_overrides
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/arg_groups/model_overrides/nemotron_h.py
+@@ -108,7 +108,9 @@ def _nemotron_h_overrides(server_args: Any, hf_config: Any) -> dict:
+-        if get_platform().is_sm100 and cfg.moe_a2a_backend == "none":
++        if get_platform().is_hip and quantization == "modelopt_fp8":
++            overrides["moe_runner_backend"] = "triton"
++        elif get_platform().is_sm100 and cfg.moe_a2a_backend == "none":
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` modified +3/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #50815 - [Doc] cookbook: Use the nemotron_3 reasoning parser for Nemotron 3 Nano Omni
+
+- 链接: https://github.com/sgl-project/sglang/pull/50815
+- 状态/时间: merged / 2026-11-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/NVIDIA/Nemotron3-Nano-Omni.mdx`, `docs/src/snippets/autoregressive/nemotron3-nano-omni-deployment.jsx`；关联提交 `39af8b121179`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+6/-6，可读 patch 54 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/NVIDIA/Nemotron3-Nano-Omni.mdx` modified +5/-5 (10 lines); hunks: -81,7 +81,7 @@ This section provides a progressive guide from quick deploymen...; -99,7 +99,7 @@ sglang serve \；`docs/src/snippets/autoregressive/nemotron3-nano-omni-deployment.jsx` modified +1/-1 (2 lines); hunks: -51,7 +51,7 @@ export const Nemotron3NanoOmniDeployment = () => {。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/NVIDIA/Nemotron3-Nano-Omni.mdx` modified +5/-5 (10 lines); hunks: -81,7 +81,7 @@ This section provides a progressive guide from quick deploymen...; -99,7 +99,7 @@ sglang serve \
+  - `docs/src/snippets/autoregressive/nemotron3-nano-omni-deployment.jsx` modified +1/-1 (2 lines); hunks: -51,7 +51,7 @@ export const Nemotron3NanoOmniDeployment = () => {
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/NVIDIA/Nemotron3-Nano-Omni.mdx
+@@ -81,7 +81,7 @@ This section provides a progressive guide from quick deployment to performance t
+-    Append `--reasoning-parser deepseek-r1` to enable structured reasoning traces (`reasoning_content` field in the response).
++    Append `--reasoning-parser nemotron_3` to enable structured reasoning traces (`reasoning_content` field in the response). It follows the per-request `enable_thinking` setting,
+@@ -99,7 +99,7 @@ sglang serve \
+-  --reasoning-parser deepseek-r1
++  --reasoning-parser nemotron_3
+@@ -448,7 +448,7 @@ sglang serve \
+diff -- docs/src/snippets/autoregressive/nemotron3-nano-omni-deployment.jsx
+@@ -51,7 +51,7 @@ export const Nemotron3NanoOmniDeployment = () => {
+-      commandRule: (value) => value === 'thinking_on' ? '--reasoning-parser deepseek-r1' : null,
++      commandRule: (value) => value === 'thinking_on' ? '--reasoning-parser nemotron_3' : null,
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/NVIDIA/Nemotron3-Nano-Omni.mdx` modified +5/-5; `docs/src/snippets/autoregressive/nemotron3-nano-omni-deployment.jsx` modified +1/-1
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/NVIDIA/Nemotron3-Nano-Omni.mdx`, `docs/src/snippets/autoregressive/nemotron3-nano-omni-deployment.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #49348 - [Fix] model-loader: Support RunAI for PP Nemotron MTP drafts
+
+- 链接: https://github.com/sgl-project/sglang/pull/49348
+- 状态/时间: merged / 2026-11-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/nemotron_h_mtp.py`, `test/registered/unit/models/test_nemotron_h_mtp.py`；关联提交 `bf5af3dee5ee`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 8 个文件，+195/-10，可读 patch 307 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_nemotron_h_mtp.py` modified +24/-0 (24 lines); hunks: -148,6 +148,30 @@ def test_standalone_mtp_head_survives_both_target_sharing_c...; symbols: test_standalone_mtp_head_survives_both_target_sharing_calls, test_tracks_input_embedding_loaded_from_stream, weights, test_embedded_and_headless_mtp_share_complete_target_head，涉及 `test_standalone_mtp_head_survives_both_target_sharing_calls, test_tracks_input_embedding_loaded_from_stream, weights`；`python/sglang/srt/models/nemotron_h_mtp.py` modified +8/-1 (9 lines); hunks: -330,6 +330,7 @@ def __init__(; -379,13 +380,18 @@ def load_weights(; symbols: __init__, load_weights, normalized_weights，涉及 `__init__, load_weights, normalized_weights`。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_nemotron_h_mtp.py` modified +24/-0 (24 lines); hunks: -148,6 +148,30 @@ def test_standalone_mtp_head_survives_both_target_sharing_c...; symbols: test_standalone_mtp_head_survives_both_target_sharing_calls, test_tracks_input_embedding_loaded_from_stream, weights, test_embedded_and_headless_mtp_share_complete_target_head
+  - `python/sglang/srt/models/nemotron_h_mtp.py` modified +8/-1 (9 lines); hunks: -330,6 +330,7 @@ def __init__(; -379,13 +380,18 @@ def load_weights(; symbols: __init__, load_weights, normalized_weights
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/models/test_nemotron_h_mtp.py
+@@ -148,6 +148,30 @@ def test_standalone_mtp_head_survives_both_target_sharing_calls(self):
++    def test_tracks_input_embedding_loaded_from_stream(self):
++        for prefix in ("", "language_model."):
++            for key in ("backbone.embeddings.weight", "model.embed_tokens.weight"):
++                with self.subTest(prefix=prefix, key=key):
++                    model = self._make_head_model()
++                    expected = torch.arange(8.0).reshape(4, 2)
+diff -- python/sglang/srt/models/nemotron_h_mtp.py
+@@ -330,6 +330,7 @@ def __init__(
++        self.loaded_input_embedding = False
+@@ -379,13 +380,18 @@ def load_weights(
++        has_embedding = False
+-            nonlocal has_mtp_layers, has_target_layers
++            nonlocal has_mtp_layers, has_target_layers, has_embedding
++                has_embedding |= name in (
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_nemotron_h_mtp.py` modified +24/-0
+  - runtime: `python/sglang/srt/models/nemotron_h_mtp.py` modified +8/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_nemotron_h_mtp.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #52949 - [Fix] nemotron_h: Expose the pipeline stage's layer range
+
+- 链接: https://github.com/sgl-project/sglang/pull/52949
+- 状态/时间: merged / 2026-11-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/nemotron_h.py`；关联提交 `9041bbcee896`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+8/-0，可读 patch 15 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/nemotron_h.py` modified +8/-0 (8 lines); hunks: -1037,6 +1037,14 @@ def _init_model(; symbols: _init_model, start_layer, end_layer, get_input_embeddings，涉及 `_init_model, start_layer, end_layer`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/nemotron_h.py` modified +8/-0 (8 lines); hunks: -1037,6 +1037,14 @@ def _init_model(; symbols: _init_model, start_layer, end_layer, get_input_embeddings
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/nemotron_h.py
+@@ -1037,6 +1037,14 @@ def _init_model(
++    @property
++    def start_layer(self) -> int:
++        return self.model.start_layer
++    @property
++    def end_layer(self) -> int:
++        return self.model.end_layer
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/nemotron_h.py` modified +8/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/nemotron_h.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #50021 - [Fix] nemotron: Apply the NemotronH defaults to Nemotron 3 Nano Omni
+
+- 链接: https://github.com/sgl-project/sglang/pull/50021
+- 状态/时间: merged / 2026-11-27
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py`；关联提交 `944feb4ed9f7`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3 个文件，+199/-18，可读 patch 305 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` modified +20/-5 (25 lines); hunks: -15,10 +15,16; -38,9 +44,7 @@ def _nemotron_h_overrides(server_args: Any, hf_config: Any) ->...; symbols: _nemotron_h_overrides，涉及 `_nemotron_h_overrides`。
+- 代码 diff 细节:
+  - `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` modified +20/-5 (25 lines); hunks: -15,10 +15,16; -38,9 +44,7 @@ def _nemotron_h_overrides(server_args: Any, hf_config: Any) ->...; symbols: _nemotron_h_overrides
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/arg_groups/model_overrides/nemotron_h.py
+@@ -15,10 +15,16 @@
++# Omni checkpoints wrap a NemotronH language model: Nemotron 3 Nano Omni ships
++# as NemotronH_Nano_Omni_Reasoning_V3, Nemotron 3.5 Super VL as
++# NemotronH_Omni_Reasoning_V3.
++_OMNI_ARCHS = ("NemotronH_Nano_Omni_Reasoning_V3", "NemotronH_Omni_Reasoning_V3")
+-    "NemotronH_Omni_Reasoning_V3",
++    *_OMNI_ARCHS,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` modified +20/-5
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #53181 - [Fix] nano_nemotron_vl: Decode video on the CPU so frames reach PIL
+
+- 链接: https://github.com/sgl-project/sglang/pull/53181
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py`, `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`；关联提交 `21b713ba6ed7`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+9/-1，可读 patch 31 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +8/-1 (9 lines); hunks: -4,7 +4,7; -148,6 +148,13 @@ def test_visual_offsets_ignore_literal_boundaries_and_prese...; symbols: test_visual_offsets_ignore_literal_boundaries_and_preserve_audio, test_video_decodes_on_cpu，涉及 `test_visual_offsets_ignore_literal_boundaries_and_preserve_audio, test_video_decodes_on_cpu`；`python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +1/-0 (1 lines); hunks: -106,6 +106,7 @@ class NanoNemotronVLImageProcessor(BaseMultimodalProcessor):; symbols: NanoNemotronVLImageProcessor, __init__，涉及 `NanoNemotronVLImageProcessor, __init__`。
+- 代码 diff 细节:
+  - `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +8/-1 (9 lines); hunks: -4,7 +4,7; -148,6 +148,13 @@ def test_visual_offsets_ignore_literal_boundaries_and_prese...; symbols: test_visual_offsets_ignore_literal_boundaries_and_preserve_audio, test_video_decodes_on_cpu
+  - `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +1/-0 (1 lines); hunks: -106,6 +106,7 @@ class NanoNemotronVLImageProcessor(BaseMultimodalProcessor):; symbols: NanoNemotronVLImageProcessor, __init__
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py
+@@ -4,7 +4,7 @@
+-from unittest.mock import AsyncMock, Mock
++from unittest.mock import AsyncMock, Mock, patch
+@@ -148,6 +148,13 @@ def test_visual_offsets_ignore_literal_boundaries_and_preserve_audio(self):
++    def test_video_decodes_on_cpu(self):
++        """Video frames go through PIL.Image.fromarray, which cannot read CUDA tensors."""
++        module = "sglang.srt.multimodal.multimodal_processor_mixin"
+diff -- python/sglang/srt/multimodal/processors/nano_nemotron_vl.py
+@@ -106,6 +106,7 @@ class NanoNemotronVLImageProcessor(BaseMultimodalProcessor):
++    gpu_video_decode = False  # Video frames also go through PIL.Image.fromarray
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +8/-1
+  - runtime: `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +1/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #53182 - [Fix] nano_nemotron_vl: Size video frames like the checkpoint processor
+
+- 链接: https://github.com/sgl-project/sglang/pull/53182
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py`, `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`；关联提交 `d51c5aa9c14c`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3 个文件，+118/-20，可读 patch 199 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +75/-0 (75 lines); hunks: -7,13 +7,16; -148,6 +151,78 @@ def test_visual_offsets_ignore_literal_boundaries_and_prese...; symbols: test_visual_offsets_ignore_literal_boundaries_and_preserve_audio, test_video_size_falls_back_to_preprocessor_config, test_video_frame_size_matches_checkpoint_processor, test_videos_with_different_frame_sizes_are_rejected，涉及 `test_visual_offsets_ignore_literal_boundaries_and_preserve_audio, test_video_size_falls_back_to_preprocessor_config, test_video_frame_size_matches_checkpoint_processor`；`python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +34/-14 (48 lines); hunks: -19,6 +19,7; -57,6 +58,22; symbols: _resolve_video_sizing, _create_visual_items, __init__, process_mm_data_async，涉及 `_resolve_video_sizing, _create_visual_items, __init__`。
+- 代码 diff 细节:
+  - `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +75/-0 (75 lines); hunks: -7,13 +7,16; -148,6 +151,78 @@ def test_visual_offsets_ignore_literal_boundaries_and_prese...; symbols: test_visual_offsets_ignore_literal_boundaries_and_preserve_audio, test_video_size_falls_back_to_preprocessor_config, test_video_frame_size_matches_checkpoint_processor, test_videos_with_different_frame_sizes_are_rejected
+  - `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +34/-14 (48 lines); hunks: -19,6 +19,7; -57,6 +58,22; symbols: _resolve_video_sizing, _create_visual_items, __init__, process_mm_data_async
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py
+@@ -7,13 +7,16 @@
++from transformers import ProcessorMixin
++from sglang.srt.multimodal.internvl_utils import get_video_target_size_and_feature_size
++    _resolve_video_sizing,
+@@ -148,6 +151,78 @@ def test_visual_offsets_ignore_literal_boundaries_and_preserve_audio(self):
++    def test_video_size_falls_back_to_preprocessor_config(self):
++        """A video patch target set only in preprocessor_config.json must be used."""
+diff -- python/sglang/srt/multimodal/processors/nano_nemotron_vl.py
+@@ -19,6 +19,7 @@
++from transformers import ProcessorMixin
+@@ -57,6 +58,22 @@
++def _resolve_video_sizing(*, hf_config, hf_processor) -> tuple[int, bool]:
++    if hf_config.video_target_num_patches > 0 or not isinstance(
++        hf_processor, ProcessorMixin
++    ):
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +75/-0
+  - runtime: `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +34/-14
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #53183 - [Fix] nano_nemotron_vl: Expand each image at its own text placeholder
+
+- 链接: https://github.com/sgl-project/sglang/pull/53183
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py`, `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`；关联提交 `2e0983e10d46`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+42/-2，可读 patch 79 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +31/-0 (31 lines); hunks: -1,6 +1,7; -151,6 +152,36 @@ def test_visual_offsets_ignore_literal_boundaries_and_prese...; symbols: test_visual_offsets_ignore_literal_boundaries_and_preserve_audio, test_text_prompt_expands_each_image_at_its_placeholder, tokenize, test_video_size_falls_back_to_preprocessor_config，涉及 `test_visual_offsets_ignore_literal_boundaries_and_preserve_audio, test_text_prompt_expands_each_image_at_its_placeholder, tokenize`；`python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +11/-2 (13 lines); hunks: -58,6 +58,15; -442,7 +451,7 @@ async def process_mm_data_async(; symbols: _splice_rendered, _resolve_video_sizing, process_mm_data_async，涉及 `_splice_rendered, _resolve_video_sizing, process_mm_data_async`。
+- 代码 diff 细节:
+  - `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +31/-0 (31 lines); hunks: -1,6 +1,7; -151,6 +152,36 @@ def test_visual_offsets_ignore_literal_boundaries_and_prese...; symbols: test_visual_offsets_ignore_literal_boundaries_and_preserve_audio, test_text_prompt_expands_each_image_at_its_placeholder, tokenize, test_video_size_falls_back_to_preprocessor_config
+  - `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +11/-2 (13 lines); hunks: -58,6 +58,15; -442,7 +451,7 @@ async def process_mm_data_async(; symbols: _splice_rendered, _resolve_video_sizing, process_mm_data_async
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py
+@@ -1,6 +1,7 @@
++import re
+@@ -151,6 +152,36 @@ def test_visual_offsets_ignore_literal_boundaries_and_preserve_audio(self):
++    def test_text_prompt_expands_each_image_at_its_placeholder(self):
++        """A text prompt with two images must not leave a bare <image> token behind."""
++        processor = self._tokenized_processor()
++        specials = {"<img>": 19, "<image>": 18, "</img>": 20}
+diff -- python/sglang/srt/multimodal/processors/nano_nemotron_vl.py
+@@ -58,6 +58,15 @@
++def _splice_rendered(prompt: str, placeholder: str, renders: list[str]) -> str:
++    head, *tails = prompt.split(placeholder)
++    if len(tails) != len(renders):
++        # Without one placeholder per item, every item stays at the first one.
++        return prompt.replace(placeholder, "".join(renders), 1)
++    # Split before splicing: each render is itself a run of the placeholder.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +31/-0
+  - runtime: `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +11/-2
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #48943 - [Feat] nemotron_labs_diffusion: Add AR and block-diffusion support
+
+- 链接: https://github.com/sgl-project/sglang/pull/48943
+- 状态/时间: merged / 2026-12-03
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/dllm/algorithm/nemotron_fast_diffuser.py`, `test/registered/unit/dllm/test_nemotron_fast_diffuser.py`；关联提交 `486ba57cee94`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 35 个文件，+5722/-35，可读 patch 6270 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/dllm/test_nemotron_fast_diffuser.py` added +1641/-0 (1641 lines); hunks: -0,0 +1,1641; symbols: _measure_visible_output_ids_peak_bytes, TestNemotronFastDiffuser, _launch_args, _config_args，涉及 `_measure_visible_output_ids_peak_bytes, TestNemotronFastDiffuser, _launch_args`；`python/sglang/srt/dllm/algorithm/nemotron_fast_diffuser.py` added +525/-0 (525 lines); hunks: -0,0 +1,525; symbols: _two_sum_t, _two_prod_t, _dd_add_t, _dd_mul_t，涉及 `_two_sum_t, _two_prod_t, _dd_add_t`。
+- 代码 diff 细节:
+  - `test/registered/unit/dllm/test_nemotron_fast_diffuser.py` added +1641/-0 (1641 lines); hunks: -0,0 +1,1641; symbols: _measure_visible_output_ids_peak_bytes, TestNemotronFastDiffuser, _launch_args, _config_args
+  - `python/sglang/srt/dllm/algorithm/nemotron_fast_diffuser.py` added +525/-0 (525 lines); hunks: -0,0 +1,525; symbols: _two_sum_t, _two_prod_t, _dd_add_t, _dd_mul_t
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/dllm/test_nemotron_fast_diffuser.py
+@@ -0,0 +1,1641 @@
++import tempfile
++import unittest
++from pathlib import Path
++from types import SimpleNamespace
++from unittest.mock import Mock, patch
++import torch
+diff -- python/sglang/srt/dllm/algorithm/nemotron_fast_diffuser.py
+@@ -0,0 +1,525 @@
++# Copyright 2026 SGLang Team
++# Licensed under the Apache License, Version 2.0.
++"""Greedy block diffusion with a causal next-token seed."""
++import math
++from decimal import Decimal, localcontext
++import torch
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/dllm/test_nemotron_fast_diffuser.py` added +1641/-0
+  - runtime: `python/sglang/srt/dllm/algorithm/nemotron_fast_diffuser.py` added +525/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/dllm/test_nemotron_fast_diffuser.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #47500 - [Feat] nemotron_parse: Support Nemotron 3.5 Parse
+
+- 链接: https://github.com/sgl-project/sglang/pull/47500
+- 状态/时间: merged / 2026-12-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Parse.mdx`, `python/sglang/srt/models/nemotron_parse.py`, `python/sglang/srt/multimodal/processors/nemotron_parse.py`, `python/sglang/srt/parser/nemotron_parse_chat_template.py`, `test/registered/unit/models/test_nemotron_parse.py` 等 7 个文件；关联提交 `7369a4be9fc1`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 14 个文件，+1149/-11，可读 patch 1245 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/nemotron_parse.py` added +391/-0 (391 lines); hunks: -0,0 +1,391; symbols: content_normalized_positions, centers, NemotronParseVision, __init__，涉及 `content_normalized_positions, centers, NemotronParseVision`；`test/registered/unit/models/test_nemotron_parse.py` added +201/-0 (201 lines); hunks: -0,0 +1,201; symbols: TestParsePositions, test_partial_patches_and_padding_use_content_coordinates, test_single_patch_axis_uses_area_average, test_complete_grid_keeps_axis_order_and_dtype，涉及 `TestParsePositions, test_partial_patches_and_padding_use_content_coordinates, test_single_patch_axis_uses_area_average`；`python/sglang/srt/multimodal/processors/nemotron_parse.py` added +89/-0 (89 lines); hunks: -0,0 +1,89; symbols: NemotronParseProcessor, process_mm_data_async, preprocess_image，涉及 `NemotronParseProcessor, process_mm_data_async, preprocess_image`；`test/registered/vlm/test_nemotron_parse_server.py` added +144/-0 (144 lines); hunks: -0,0 +1,144; symbols: TestNemotronParseServer, setUpClass, tearDownClass, make_page，涉及 `TestNemotronParseServer, setUpClass, tearDownClass`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/nemotron_parse.py` added +391/-0 (391 lines); hunks: -0,0 +1,391; symbols: content_normalized_positions, centers, NemotronParseVision, __init__
+  - `test/registered/unit/models/test_nemotron_parse.py` added +201/-0 (201 lines); hunks: -0,0 +1,201; symbols: TestParsePositions, test_partial_patches_and_padding_use_content_coordinates, test_single_patch_axis_uses_area_average, test_complete_grid_keeps_axis_order_and_dtype
+  - `python/sglang/srt/multimodal/processors/nemotron_parse.py` added +89/-0 (89 lines); hunks: -0,0 +1,89; symbols: NemotronParseProcessor, process_mm_data_async, preprocess_image
+  - `test/registered/vlm/test_nemotron_parse_server.py` added +144/-0 (144 lines); hunks: -0,0 +1,144; symbols: TestNemotronParseServer, setUpClass, tearDownClass, make_page
+  - `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Parse.mdx` added +133/-0 (133 lines); hunks: -0,0 +1,133; symbols: tokens
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/nemotron_parse.py
+@@ -0,0 +1,391 @@
++# Copyright 2026 SGLang Team
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
++#
++#     http://www.apache.org/licenses/LICENSE-2.0
+diff -- test/registered/unit/models/test_nemotron_parse.py
+@@ -0,0 +1,201 @@
++"""Geometry and visual-prefix regression coverage for Nemotron Parse."""
++import asyncio
++import unittest
++from concurrent.futures import ThreadPoolExecutor
++from contextlib import ExitStack
++from types import SimpleNamespace
+diff -- python/sglang/srt/multimodal/processors/nemotron_parse.py
+@@ -0,0 +1,89 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/nemotron_parse.py` added +391/-0; `python/sglang/srt/multimodal/processors/nemotron_parse.py` added +89/-0; `python/sglang/srt/parser/nemotron_parse_chat_template.py` added +33/-0
+  - tests: `test/registered/unit/models/test_nemotron_parse.py` added +201/-0; `test/registered/vlm/test_nemotron_parse_server.py` added +144/-0; `test/registered/unit/parser/test_nemotron_parse_chat_template.py` added +63/-0
+  - docs: `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Parse.mdx` added +133/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_nemotron_parse.py`, `test/registered/vlm/test_nemotron_parse_server.py`, `test/registered/unit/parser/test_nemotron_parse_chat_template.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #47340 - [Feat] mistral3: Support Nemotron 3.5 Rerank multimodal reranking
+
+- 链接: https://github.com/sgl-project/sglang/pull/47340
+- 状态/时间: merged / 2026-12-05
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Rerank.mdx`, `python/sglang/srt/arg_groups/model_overrides/nemotron35_reranker.py`, `python/sglang/srt/configs/nemotron35_reranker.py`, `python/sglang/srt/multimodal/processors/nemotron35_reranker.py`, `test/registered/e2e/models/test_nemotron35_rerank.py` 等 6 个文件；关联提交 `79969d18d0ea`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 19 个文件，+1026/-4，可读 patch 1232 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/e2e/models/test_nemotron35_rerank.py` added +153/-0 (153 lines); hunks: -0,0 +1,153; symbols: TestNemotron35Rerank, setUpClass, tearDownClass, request，涉及 `TestNemotron35Rerank, setUpClass, tearDownClass`；`test/registered/unit/configs/test_nemotron35_reranker.py` added +124/-0 (124 lines); hunks: -0,0 +1,124; symbols: _NoSerializationConfig, to_dict, TestNemotron35RerankerConfig, test_mistral3_reranker_defaults_require_the_supported_scoring_layout，涉及 `_NoSerializationConfig, to_dict, TestNemotron35RerankerConfig`；`python/sglang/srt/configs/nemotron35_reranker.py` added +38/-0 (38 lines); hunks: -0,0 +1,38; symbols: is_nemotron35_reranker_config，涉及 `is_nemotron35_reranker_config`；`python/sglang/srt/multimodal/processors/nemotron35_reranker.py` added +31/-0 (31 lines); hunks: -0,0 +1,31; symbols: Nemotron35RerankerProcessor, _call_processor，涉及 `Nemotron35RerankerProcessor, _call_processor`。
+- 代码 diff 细节:
+  - `test/registered/e2e/models/test_nemotron35_rerank.py` added +153/-0 (153 lines); hunks: -0,0 +1,153; symbols: TestNemotron35Rerank, setUpClass, tearDownClass, request
+  - `test/registered/unit/configs/test_nemotron35_reranker.py` added +124/-0 (124 lines); hunks: -0,0 +1,124; symbols: _NoSerializationConfig, to_dict, TestNemotron35RerankerConfig, test_mistral3_reranker_defaults_require_the_supported_scoring_layout
+  - `python/sglang/srt/configs/nemotron35_reranker.py` added +38/-0 (38 lines); hunks: -0,0 +1,38; symbols: is_nemotron35_reranker_config
+  - `python/sglang/srt/multimodal/processors/nemotron35_reranker.py` added +31/-0 (31 lines); hunks: -0,0 +1,31; symbols: Nemotron35RerankerProcessor, _call_processor
+  - `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Rerank.mdx` added +105/-0 (105 lines); hunks: -0,0 +1,105
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/e2e/models/test_nemotron35_rerank.py
+@@ -0,0 +1,153 @@
++import base64
++import os
++import unittest
++from concurrent.futures import ThreadPoolExecutor
++import requests
++from sglang.srt.utils import kill_process_tree
+diff -- test/registered/unit/configs/test_nemotron35_reranker.py
+@@ -0,0 +1,124 @@
++import copy
++import unittest
++from transformers import AutoConfig, PretrainedConfig
++from sglang.srt.configs.embedding_model_spec import (
++    AttentionPattern,
++    EmbeddingTask,
+diff -- python/sglang/srt/configs/nemotron35_reranker.py
+@@ -0,0 +1,38 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/e2e/models/test_nemotron35_rerank.py` added +153/-0; `test/registered/unit/configs/test_nemotron35_reranker.py` added +124/-0
+  - runtime: `python/sglang/srt/configs/nemotron35_reranker.py` added +38/-0; `python/sglang/srt/multimodal/processors/nemotron35_reranker.py` added +31/-0; `python/sglang/srt/arg_groups/model_overrides/nemotron35_reranker.py` added +20/-0
+  - docs: `docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Rerank.mdx` added +105/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/e2e/models/test_nemotron35_rerank.py`, `test/registered/unit/configs/test_nemotron35_reranker.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #27115 - [Feat] multimodal: Make Nano-Nemotron VL video sampling configurable
+
+- 链接: https://github.com/sgl-project/sglang/pull/27115
+- 状态/时间: merged / 2026-12-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py`, `test/registered/unit/multimodal/processors/test_nano_nemotron_vl.py`, `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`；关联提交 `ea9480eae519`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3 个文件，+80/-4，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/multimodal/processors/test_nano_nemotron_vl.py` added +58/-0 (58 lines)；`python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +18/-4 (22 lines)；`test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +4/-0 (4 lines)。
+- 代码 diff 细节:
+  - `test/registered/unit/multimodal/processors/test_nano_nemotron_vl.py` added +58/-0 (58 lines)
+  - `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +18/-4 (22 lines)
+  - `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +4/-0 (4 lines)
+- 关键代码摘录:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/multimodal/processors/test_nano_nemotron_vl.py` added +58/-0; `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` modified +4/-0
+  - runtime: `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` modified +18/-4
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/multimodal/processors/test_nano_nemotron_vl.py`, `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

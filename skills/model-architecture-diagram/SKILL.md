@@ -21,7 +21,7 @@ python3 skills/model-architecture-diagram/scripts/model_architecture_diagram.py 
 ## Source Priority
 
 Use `references/diagram-index.json` as the source of truth. It stores raw GitHub image URLs and official vendor/CDN or pinned Hugging Face
-`resolve/<sha>` URLs. Official sources include Qwen and XiaomiMiMo; GitHub sources:
+`resolve/<sha>` URLs. The index also records figures in versioned technical reports. Official sources include Qwen, XiaomiMiMo, OpenBMB and Liquid AI. GitHub sources include:
 
 - `datawhalechina/self-llm`
 - `CalvinXKY/InfraTech`
@@ -48,6 +48,9 @@ For a direct match, show the original image. Good direct matches include:
 - DeepSeek V3/V3.2/V4, GLM-5, Kimi K2/K2.5/K3, MiniMax M2.5, Qwen3.5, Qwen3-VL, and Step 3.5 Flash from InfraTech.
 - Qwen3.8-Flash-Next has an official diagram (also named `qwen4_exp` in runtime code). Plain Qwen3.8 2.4T remains `no_match`; these are different architectures.
 - MiMo V2.6, MiMo V2.5 Pro and GLM-5.2 have indexed originals. GLM-5.3 remains `no_match` because no direct diagram was verified.
+- Granite 4.0 H-Tiny links to IBM’s diagram of the 40-layer hybrid with 64 routed experts.
+- MiniCPM-V 4.5 shows image and video token compression. MiniCPM-o 4.5 shows the full-duplex speech and video pipeline. Include the V or o variant and version in the query.
+- LFM2 links to the dense and MoE language backbone. LFM2-VL links to the official vision and text data flow for the 450M and 1.6B release.
 - Hunyuan-A13B, Kimi-VL, Qwen3, Qwen3-VL detail flows, MiniMax M2, and Llama 4 architecture/module diagrams from self-llm.
 - Z-Image, Wan2.1, Wan2.2, HunyuanVideo, Hunyuan3D 2.0, and FLUX.1 diffusion architecture/module diagrams from public GitHub sources.
 

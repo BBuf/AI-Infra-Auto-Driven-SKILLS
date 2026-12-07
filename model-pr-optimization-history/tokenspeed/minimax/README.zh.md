@@ -4,26 +4,30 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
+| `docs/recipes/minimax-m3-1.md` | 未匹配到收录的 PR |
+| `docs/recipes/minimax-m3.md` | 未匹配到收录的 PR |
 | `python/tokenspeed/runtime/configs/minimax_m3_config.py` | [#733](https://github.com/lightseekorg/tokenspeed/pull/733) |
-| `python/tokenspeed/runtime/models/minimax_m3.py` | [#733](https://github.com/lightseekorg/tokenspeed/pull/733), [#779](https://github.com/lightseekorg/tokenspeed/pull/779), [#781](https://github.com/lightseekorg/tokenspeed/pull/781) |
+| `python/tokenspeed/runtime/models/minimax_m3.py` | [#733](https://github.com/lightseekorg/tokenspeed/pull/733), [#779](https://github.com/lightseekorg/tokenspeed/pull/779), [#781](https://github.com/lightseekorg/tokenspeed/pull/781), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997), [#3022](https://github.com/lightseekorg/tokenspeed/pull/3022), [#3205](https://github.com/lightseekorg/tokenspeed/pull/3205) |
+| `python/tokenspeed/runtime/models/minimax_m3_dspark.py` | [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986) |
 | `test/agentic_benchmark/minimax_m3/tokenspeed/agentic_bench.sh` | [#785](https://github.com/lightseekorg/tokenspeed/pull/785) |
 | `test/agentic_benchmark/minimax_m3/tokenspeed/collect_outputs.py` | [#785](https://github.com/lightseekorg/tokenspeed/pull/785) |
 | `test/agentic_benchmark/minimax_m3/tokenspeed/configs/attn_tp4_moe_ep4.sh` | [#785](https://github.com/lightseekorg/tokenspeed/pull/785) |
 | `test/agentic_benchmark/minimax_m3/tokenspeed/configs/attn_tp4_moe_tp4.sh` | [#785](https://github.com/lightseekorg/tokenspeed/pull/785) |
-| `test/ci/eval/minimax-m3-nvfp4-dspark-evalscope-aime26.yaml` | 无直接 PR 号提交 |
+| `test/ci/eval/minimax-m3-nvfp4-dspark-evalscope-aime26.yaml` | 未匹配到收录的 PR |
 | `test/ci/eval/minimax-m3-nvfp4-evalscope-aime25.yaml` | [#785](https://github.com/lightseekorg/tokenspeed/pull/785) |
-| `test/runtime/models/test_minimax_m3.py` | [#733](https://github.com/lightseekorg/tokenspeed/pull/733), [#781](https://github.com/lightseekorg/tokenspeed/pull/781) |
+| `test/runtime/models/test_minimax_m3.py` | [#733](https://github.com/lightseekorg/tokenspeed/pull/733), [#781](https://github.com/lightseekorg/tokenspeed/pull/781), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#3205](https://github.com/lightseekorg/tokenspeed/pull/3205) |
 | `test/runtime/test_minimax_m3_fused_qkv_indexer.py` | [#781](https://github.com/lightseekorg/tokenspeed/pull/781) |
-| `tokenspeed-kernel/python/tokenspeed_kernel/ops/moe/triton/minimax_topk.py` | 无直接 PR 号提交 |
-| `tokenspeed-kernel/test/ops/moe/test_minimax_biased_grouped_topk.py` | 无直接 PR 号提交 |
+| `tokenspeed-kernel/python/tokenspeed_kernel/ops/moe/_triton/minimax_topk.py` | 未匹配到收录的 PR |
+| `tokenspeed-kernel/test/ops/moe/test_minimax_biased_grouped_topk.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 4
+- Git 时间线核对至 [43493ad44cd7](https://github.com/lightseekorg/tokenspeed/commit/43493ad44cd7ae7246d04e2bff9548f9c23250df)（2026-12-07）
+- git 追溯 PR 数: 8
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 4
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 8
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -33,6 +37,10 @@
 | 2026-07-23 | [#779](https://github.com/lightseekorg/tokenspeed/pull/779) | merged | perf(m3): optimize MiniMax M3 MoE and MSA | `python/tokenspeed/runtime/models/minimax_m3.py` |
 | 2026-07-23 | [#781](https://github.com/lightseekorg/tokenspeed/pull/781) | merged | perf(m3): optimize MiniMax M3 attention module | `python/tokenspeed/runtime/models/minimax_m3.py`, `test/runtime/models/test_minimax_m3.py`, `test/runtime/test_minimax_m3_fused_qkv_indexer.py` |
 | 2026-07-24 | [#785](https://github.com/lightseekorg/tokenspeed/pull/785) | merged | test(m3): enable MiniMax-M3 CI (replacing M2.7) and add agentic benchmark | `test/agentic_benchmark/minimax_m3/tokenspeed/configs/attn_tp4_moe_ep4.sh`, `test/agentic_benchmark/minimax_m3/tokenspeed/configs/attn_tp4_moe_tp4.sh`, `test/agentic_benchmark/minimax_m3/tokenspeed/agentic_bench.sh` |
+| 2026-11-04 | [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986) | merged | refactor(models): move DSV4.1, GLM-5.3-Flash, MiniMax-M3 and Inkling MLPs onto GatedMLP | `python/tokenspeed/runtime/models/minimax_m3.py`, `python/tokenspeed/runtime/models/minimax_m3_dspark.py`, `test/runtime/models/test_minimax_m3.py` |
+| 2026-11-04 | [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997) | merged | refactor(moe): share one MoE block forward across DSV3, GLM-5.3-Flash and MiniMax-M3 | `python/tokenspeed/runtime/models/minimax_m3.py` |
+| 2026-11-05 | [#3022](https://github.com/lightseekorg/tokenspeed/pull/3022) | merged | refactor(models): run MiniMax-M3's final norm on CommManager | `python/tokenspeed/runtime/models/minimax_m3.py` |
+| 2026-11-09 | [#3205](https://github.com/lightseekorg/tokenspeed/pull/3205) | merged | refactor(models): run MiniMax-M3 on the shared decoder layer | `python/tokenspeed/runtime/models/minimax_m3.py`, `test/runtime/models/test_minimax_m3.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -183,6 +191,137 @@ diff -- test/agentic_benchmark/minimax_m3/tokenspeed/agentic_bench.sh
 - 提取文件（未人工审阅）:
   - tests: `test/agentic_benchmark/minimax_m3/tokenspeed/configs/attn_tp4_moe_ep4.sh` added +30/-0; `test/agentic_benchmark/minimax_m3/tokenspeed/configs/attn_tp4_moe_tp4.sh` added +30/-0; `test/agentic_benchmark/minimax_m3/tokenspeed/agentic_bench.sh` added +140/-0; `test/agentic_benchmark/minimax_m3/tokenspeed/collect_outputs.py` added +82/-0; `test/ci/eval/minimax-m3-nvfp4-evalscope-aime25.yaml` renamed +26/-14
 - 验证与风险: diff 自带测试面 `test/agentic_benchmark/minimax_m3/tokenspeed/agentic_bench.sh`, `test/agentic_benchmark/minimax_m3/tokenspeed/collect_outputs.py`, `test/agentic_benchmark/minimax_m3/tokenspeed/configs/attn_tp4_moe_ep4.sh`, `test/agentic_benchmark/minimax_m3/tokenspeed/configs/attn_tp4_moe_tp4.sh`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #2986 - refactor(models): move DSV4.1, GLM-5.3-Flash, MiniMax-M3 and Inkling MLPs onto GatedMLP
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2986
+- 状态/时间: merged / 2026-11-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/minimax_m3.py`, `python/tokenspeed/runtime/models/minimax_m3_dspark.py`, `test/runtime/models/test_minimax_m3.py`；关联提交 `17f57c78a666`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 19 个文件，+197/-270，可读 patch 828 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/minimax_m3.py` modified +19/-70 (89 lines); hunks: -27,7 +27,6; -44,17 +43,18; symbols: MiniMaxM3MLP, __init__, forward, MiniMaxM3SparseMoeBlock，涉及 `MiniMaxM3MLP, __init__, forward`；`python/tokenspeed/runtime/models/minimax_m3_dspark.py` modified +10/-4 (14 lines); hunks: -36,8 +36,10; -47,7 +49,6; symbols: __init__，涉及 `__init__`；`test/runtime/models/test_minimax_m3.py` modified +2/-2 (4 lines); hunks: -14,9 +14,9; -234,7 +234,7 @@ def meta_moe_plan(weight_dtype, **kwargs):; symbols: meta_moe_plan，涉及 `meta_moe_plan`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/minimax_m3.py` modified +19/-70 (89 lines); hunks: -27,7 +27,6; -44,17 +43,18; symbols: MiniMaxM3MLP, __init__, forward, MiniMaxM3SparseMoeBlock
+  - `python/tokenspeed/runtime/models/minimax_m3_dspark.py` modified +10/-4 (14 lines); hunks: -36,8 +36,10; -47,7 +49,6; symbols: __init__
+  - `test/runtime/models/test_minimax_m3.py` modified +2/-2 (4 lines); hunks: -14,9 +14,9; -234,7 +234,7 @@ def meta_moe_plan(weight_dtype, **kwargs):; symbols: meta_moe_plan
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/minimax_m3.py
+@@ -27,7 +27,6 @@
+-from tokenspeed_kernel.ops.activation.triton import swiglu_oai
+@@ -44,17 +43,18 @@
++from tokenspeed.runtime.layers.activation import SwigluOAI
+-    MergedColumnParallelLinear,
++from tokenspeed.runtime.layers.mlp import GatedMLP
+@@ -93,67 +93,6 @@
+diff -- python/tokenspeed/runtime/models/minimax_m3_dspark.py
+@@ -36,8 +36,10 @@
++from tokenspeed.runtime.layers.activation import SwigluOAI
++from tokenspeed.runtime.layers.mlp import GatedMLP
+@@ -47,7 +49,6 @@
+-from tokenspeed.runtime.models.minimax_m3 import MiniMaxM3MLP
+@@ -146,10 +147,15 @@ def __init__(
+-        self.mlp = MiniMaxM3MLP(
+diff -- test/runtime/models/test_minimax_m3.py
+@@ -14,9 +14,9 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/minimax_m3.py` modified +19/-70; `python/tokenspeed/runtime/models/minimax_m3_dspark.py` modified +10/-4
+  - tests: `test/runtime/models/test_minimax_m3.py` modified +2/-2
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/models/test_minimax_m3.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #2997 - refactor(moe): share one MoE block forward across DSV3, GLM-5.3-Flash and MiniMax-M3
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2997
+- 状态/时间: merged / 2026-11-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/minimax_m3.py`；关联提交 `0158b47b8e80`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+381/-185，可读 patch 804 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/minimax_m3.py` modified +32/-76 (108 lines); hunks: -29,7 +29,6; -42,7 +41,6; symbols: MiniMaxM3SparseMoeBlock, __init__，涉及 `MiniMaxM3SparseMoeBlock, __init__`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/minimax_m3.py` modified +32/-76 (108 lines); hunks: -29,7 +29,6; -42,7 +41,6; symbols: MiniMaxM3SparseMoeBlock, __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/minimax_m3.py
+@@ -29,7 +29,6 @@
+-from tokenspeed_kernel.ops.moe.cuda import moe_finalize_fuse_shared
+@@ -42,7 +41,6 @@
+-from tokenspeed.runtime.execution.forward_step import get_is_capture_mode
+@@ -59,6 +57,7 @@
++from tokenspeed.runtime.layers.moe.block import MoEBlock, MoEBlockFusion
+@@ -88,12 +87,11 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/minimax_m3.py` modified +32/-76
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/minimax_m3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #3022 - refactor(models): run MiniMax-M3's final norm on CommManager
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/3022
+- 状态/时间: merged / 2026-11-05
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/minimax_m3.py`；关联提交 `43219f393ee5`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+30/-51，可读 patch 170 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/minimax_m3.py` modified +3/-30 (33 lines); hunks: -75,8 +75,6; -585,7 +583,6 @@ def __init__(; symbols: __init__, forward, MiniMaxM3SparseForCausalLM，涉及 `__init__, forward, MiniMaxM3SparseForCausalLM`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/minimax_m3.py` modified +3/-30 (33 lines); hunks: -75,8 +75,6; -585,7 +583,6 @@ def __init__(; symbols: __init__, forward, MiniMaxM3SparseForCausalLM
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/minimax_m3.py
+@@ -75,8 +75,6 @@
+-from tokenspeed.runtime.models.base.comm_ops import FinalNormOp
+-from tokenspeed.runtime.models.base.placement import ParallelGroup
+@@ -585,7 +583,6 @@ def __init__(
+-        self.is_final_layer = layer_id == config.num_hidden_layers - 1
+@@ -672,18 +669,9 @@ def forward(
+-        # In all-reduce mode the model's FinalNormOp reduces the last layer's
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/minimax_m3.py` modified +3/-30
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/minimax_m3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #3205 - refactor(models): run MiniMax-M3 on the shared decoder layer
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/3205
+- 状态/时间: merged / 2026-11-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/minimax_m3.py`, `test/runtime/models/test_minimax_m3.py`；关联提交 `1d4d48ab4ead`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+74/-86，可读 patch 220 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/minimax_m3.py` modified +50/-85 (135 lines); hunks: -37,7 +37,6; -74,7 +73,11; symbols: forward, MiniMaxM3DecoderLayer, __init__，涉及 `forward, MiniMaxM3DecoderLayer, __init__`；`test/runtime/models/test_minimax_m3.py` modified +24/-1 (25 lines); hunks: -112,6 +112,7 @@ def _build_model(; -124,7 +125,7 @@ def _build_model(; symbols: _build_model, meta_moe_plan, test_minimax_m3_layers_open_on_the_previous_layers_layout, _mixed_precision_config，涉及 `_build_model, meta_moe_plan, test_minimax_m3_layers_open_on_the_previous_layers_layout`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/minimax_m3.py` modified +50/-85 (135 lines); hunks: -37,7 +37,6; -74,7 +73,11; symbols: forward, MiniMaxM3DecoderLayer, __init__
+  - `test/runtime/models/test_minimax_m3.py` modified +24/-1 (25 lines); hunks: -112,6 +112,7 @@ def _build_model(; -124,7 +125,7 @@ def _build_model(; symbols: _build_model, meta_moe_plan, test_minimax_m3_layers_open_on_the_previous_layers_layout, _mixed_precision_config
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/minimax_m3.py
+@@ -37,7 +37,6 @@
+-from tokenspeed.runtime.distributed.comm_manager import CommManager
+@@ -74,7 +73,11 @@
+-from tokenspeed.runtime.models.base import BaseCausalLM, BaseTransformerModel
++from tokenspeed.runtime.models.base import (
++    BaseCausalLM,
++    BaseDecoderLayer,
+diff -- test/runtime/models/test_minimax_m3.py
+@@ -112,6 +112,7 @@ def _build_model(
++    config: MiniMaxM3Config | None = None,
+@@ -124,7 +125,7 @@ def _build_model(
+-                _tiny_config(),
++                _tiny_config() if config is None else config,
+@@ -259,6 +260,28 @@ def meta_moe_plan(weight_dtype, **kwargs):
++def test_minimax_m3_layers_open_on_the_previous_layers_layout(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/minimax_m3.py` modified +50/-85
+  - tests: `test/runtime/models/test_minimax_m3.py` modified +24/-1
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/models/test_minimax_m3.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

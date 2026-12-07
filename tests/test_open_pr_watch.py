@@ -30,10 +30,24 @@ class OpenPrWatchTest(unittest.TestCase):
             [{"number": 1, "title": "unrelated"}],
             [{"number": 2, "title": "MoE fusion", "updated_at": "2026-11-08"}],
         ]
+        pages = [{"data": {"repository": {"pullRequests": {"nodes": page}}}} for page in pages]
         with mock.patch.object(self.mod, "run", return_value=json.dumps(pages)) as run:
             items = self.mod.collect_watch_items({"x": "owner/repo"}, ["MoE"], 1)
         self.assertEqual([item.number for item in items], [2])
         self.assertIn("--paginate", run.call_args.args[0])
+
+    def test_preview_limits_only_displayed_rows_and_escapes_titles(self) -> None:
+        items = [
+            self.mod.WatchItem("x/y", n, "part one\npart | two", f"https://example.com/{n}",
+                               "2026-12-01", ("MoE",))
+            for n in (1, 2, 3)
+        ]
+        text = self.mod.render_markdown(items, generated_on="2026-12-02", preview_per_repo=1)
+        self.assertIn("3 matches", text)
+        self.assertIn("[#3]", text)
+        self.assertNotIn("[#1]", text)
+        self.assertIn(r"part one part \| two", text)
+        self.assertIn("[#1]", self.mod.render_markdown(items, generated_on="2026-12-02"))
 
     def test_anonymous_fallback_reads_until_the_final_page(self) -> None:
         first = mock.MagicMock()

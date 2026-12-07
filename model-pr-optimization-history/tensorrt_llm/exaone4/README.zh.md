@@ -5,20 +5,21 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `tensorrt_llm/_torch/models/checkpoints/hf/exaone4_5_weight_mapper.py` | [#12873](https://github.com/NVIDIA/TensorRT-LLM/pull/12873) |
-| `tensorrt_llm/_torch/models/checkpoints/hf/exaone_moe_weight_mapper.py` | [#10796](https://github.com/NVIDIA/TensorRT-LLM/pull/10796), [#11862](https://github.com/NVIDIA/TensorRT-LLM/pull/11862) |
+| `tensorrt_llm/_torch/models/checkpoints/hf/exaone_moe_weight_mapper.py` | [#10796](https://github.com/NVIDIA/TensorRT-LLM/pull/10796), [#11862](https://github.com/NVIDIA/TensorRT-LLM/pull/11862), [#17067](https://github.com/NVIDIA/TensorRT-LLM/pull/17067) |
 | `tensorrt_llm/_torch/models/modeling_exaone4.py` | [#5696](https://github.com/NVIDIA/TensorRT-LLM/pull/5696), [#6397](https://github.com/NVIDIA/TensorRT-LLM/pull/6397), [#8429](https://github.com/NVIDIA/TensorRT-LLM/pull/8429) |
 | `tensorrt_llm/_torch/models/modeling_exaone4_5.py` | [#12873](https://github.com/NVIDIA/TensorRT-LLM/pull/12873), [#16992](https://github.com/NVIDIA/TensorRT-LLM/pull/16992) |
-| `tensorrt_llm/_torch/models/modeling_exaone_moe.py` | [#10355](https://github.com/NVIDIA/TensorRT-LLM/pull/10355), [#10796](https://github.com/NVIDIA/TensorRT-LLM/pull/10796) |
+| `tensorrt_llm/_torch/models/modeling_exaone_moe.py` | [#10355](https://github.com/NVIDIA/TensorRT-LLM/pull/10355), [#10796](https://github.com/NVIDIA/TensorRT-LLM/pull/10796), [#17067](https://github.com/NVIDIA/TensorRT-LLM/pull/17067) |
 | `tests/unittest/_torch/modeling/test_modeling_exaone4_5.py` | [#12873](https://github.com/NVIDIA/TensorRT-LLM/pull/12873), [#16992](https://github.com/NVIDIA/TensorRT-LLM/pull/16992), [#19246](https://github.com/NVIDIA/TensorRT-LLM/pull/19246) |
-| `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` | [#10355](https://github.com/NVIDIA/TensorRT-LLM/pull/10355) |
+| `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` | [#10355](https://github.com/NVIDIA/TensorRT-LLM/pull/10355), [#17067](https://github.com/NVIDIA/TensorRT-LLM/pull/17067), [#21966](https://github.com/NVIDIA/TensorRT-LLM/pull/21966) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 9
+- Git 时间线核对至 [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d)（2026-12-07）
+- git 追溯 PR 数: 11
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 9
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 11
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -33,6 +34,8 @@
 | 2026-05-21 | [#12873](https://github.com/NVIDIA/TensorRT-LLM/pull/12873) | merged | [None][feat] EXAONE-4.5 Support | `tensorrt_llm/_torch/models/modeling_exaone4_5.py`, `tensorrt_llm/_torch/models/checkpoints/hf/exaone4_5_weight_mapper.py`, `tests/unittest/_torch/modeling/test_modeling_exaone4_5.py` |
 | 2026-08-06 | [#16992](https://github.com/NVIDIA/TensorRT-LLM/pull/16992) | merged | [https://nvbugs/6327149][fix] Handle EXAONE 4.5 33B memory constraints | `tensorrt_llm/_torch/models/modeling_exaone4_5.py`, `tests/unittest/_torch/modeling/test_modeling_exaone4_5.py` |
 | 2026-09-17 | [#19246](https://github.com/NVIDIA/TensorRT-LLM/pull/19246) | merged | [None][test] Add coverage for Exaone4ForCausalLM | `tests/unittest/_torch/modeling/test_modeling_exaone4_5.py` |
+| 2026-10-08 | [#17067](https://github.com/NVIDIA/TensorRT-LLM/pull/17067) | merged | [None][feat] Support K-EXAONE-2 in the PyTorch backend | `tensorrt_llm/_torch/models/checkpoints/hf/exaone_moe_weight_mapper.py`, `tensorrt_llm/_torch/models/modeling_exaone_moe.py`, `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` |
+| 2026-11-18 | [#21966](https://github.com/NVIDIA/TensorRT-LLM/pull/21966) | merged | [https://nvbugs/5882203][test] Cover mixed-window KV reuse and EXAONE prefix logits | `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -336,6 +339,73 @@ diff -- tests/unittest/_torch/modeling/test_modeling_exaone4_5.py
 - 提取文件（未人工审阅）:
   - tests: `tests/unittest/_torch/modeling/test_modeling_exaone4_5.py` modified +97/-0
 - 验证与风险: diff 自带测试面 `tests/integration/test_lists/test-db/l0_h100.yml`, `tests/unittest/_torch/modeling/test_modeling_exaone4_5.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #17067 - [None][feat] Support K-EXAONE-2 in the PyTorch backend
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/17067
+- 状态/时间: merged / 2026-10-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/checkpoints/hf/exaone_moe_weight_mapper.py`, `tensorrt_llm/_torch/models/modeling_exaone_moe.py`, `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py`；关联提交 `ce436a9b4ebc`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 13 个文件，+208/-24，可读 patch 456 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/checkpoints/hf/exaone_moe_weight_mapper.py` modified +58/-7 (65 lines); hunks: -1,11 +1,26; -30,26 +45,51 @@ def __init__(self):; symbols: ExaoneMoeWeightMapper, __init__, preprocess_weights, rename，涉及 `ExaoneMoeWeightMapper, __init__, preprocess_weights`；`tensorrt_llm/_torch/models/modeling_exaone_moe.py` modified +57/-5 (62 lines); hunks: -57,6 +57,52; -93,14 +139,12 @@ def __init__(; symbols: _per_layer_list, get_exaone_swiglu_limit, get_exaone_attention_window, check_is_moe，涉及 `_per_layer_list, get_exaone_swiglu_limit, get_exaone_attention_window`；`tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` modified +58/-2 (60 lines); hunks: -1,3 +1,18; -11,7 +26,12; symbols: __repr__, TestExaoneMoe, test_config_defaults, test_per_layer_config_lists，涉及 `__repr__, TestExaoneMoe, test_config_defaults`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/checkpoints/hf/exaone_moe_weight_mapper.py` modified +58/-7 (65 lines); hunks: -1,11 +1,26; -30,26 +45,51 @@ def __init__(self):; symbols: ExaoneMoeWeightMapper, __init__, preprocess_weights, rename
+  - `tensorrt_llm/_torch/models/modeling_exaone_moe.py` modified +57/-5 (62 lines); hunks: -57,6 +57,52; -93,14 +139,12 @@ def __init__(; symbols: _per_layer_list, get_exaone_swiglu_limit, get_exaone_attention_window, check_is_moe
+  - `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` modified +58/-2 (60 lines); hunks: -1,3 +1,18; -11,7 +26,12; symbols: __repr__, TestExaoneMoe, test_config_defaults, test_per_layer_config_lists
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/checkpoints/hf/exaone_moe_weight_mapper.py
+@@ -1,11 +1,26 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+diff -- tensorrt_llm/_torch/models/modeling_exaone_moe.py
+@@ -57,6 +57,52 @@
++def _per_layer_list(
++    config: ExaoneMoeConfig, name: str, layer_idx: int
++) -> list[int | float | str] | None:
++    """Return `config.<name>` when it is a list long enough to cover `layer_idx`.
++    K-EXAONE2 encodes its per-layer contracts as plain lists in config.json.
++    When such a list is present it is authoritative for every layer it covers;
+diff -- tests/unittest/_torch/modeling/test_modeling_exaone_moe.py
+@@ -1,3 +1,18 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/checkpoints/hf/exaone_moe_weight_mapper.py` modified +58/-7; `tensorrt_llm/_torch/models/modeling_exaone_moe.py` modified +57/-5
+  - tests: `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` modified +58/-2
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #21966 - [https://nvbugs/5882203][test] Cover mixed-window KV reuse and EXAONE prefix logits
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/21966
+- 状态/时间: merged / 2026-11-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py`；关联提交 `76070f82dbdd`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+210/-0，可读 patch 241 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` modified +149/-0 (149 lines); hunks: -22,6 +22,7; -34,9 +35,11; symbols: __repr__, TestExaoneMoe, test_exaone_moe_prefix_reuse_logits, test_config_defaults，涉及 `__repr__, TestExaoneMoe, test_exaone_moe_prefix_reuse_logits`。
+- 代码 diff 细节:
+  - `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` modified +149/-0 (149 lines); hunks: -22,6 +22,7; -34,9 +35,11; symbols: __repr__, TestExaoneMoe, test_exaone_moe_prefix_reuse_logits, test_config_defaults
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_modeling_exaone_moe.py
+@@ -22,6 +22,7 @@
++from tensorrt_llm._torch.attention.backends.interface import AttentionRuntimeFeatures
+@@ -34,9 +35,11 @@
++from tensorrt_llm._torch.pyexecutor.llm_request import LlmRequest, LlmRequestState, SamplingConfig
++from tensorrt_llm.runtime.kv_cache_manager_v2 import BAD_PAGE_INDEX
+@@ -111,6 +114,152 @@ def __repr__(self) -> str:
++    @parameterized.expand([63, 65, 85, 94, 95, 100, 130])
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` modified +149/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

@@ -1,6 +1,10 @@
 {
-  "version": "2026-10-05",
+  "version": "2026-12-07",
   "sources": [
+    {"name": "IBM Granite", "repo": "https://huggingface.co/ibm-granite/granite-4.0-h-tiny", "audited_commit": "791e0d3d28c86e106c9b6e0b4cecdee0375b6124"},
+    {"name": "OpenBMB", "repo": "https://github.com/OpenBMB/MiniCPM-o", "branch": "main", "audited_commit": "c338612890a93889f08be0155c62706c6e4d00ef"},
+    {"name": "Liquid AI LFM2 Technical Report", "repo": "https://arxiv.org/abs/2511.23404v1", "revision": "2511.23404v1"},
+    {"name": "Liquid AI LFM2-VL", "repo": "https://huggingface.co/LiquidAI/LFM2-VL-1.6B", "audited_commit": "2c2e7f9b0f48a478d7d497ef1864519dfd3994cd"},
     {"name": "Qwen official", "repo": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next", "audited_commit": "de4b8e4d43b917e7706784d8bb445c9af86a3540"},
     {"name": "XiaomiMiMo official", "repo": "https://huggingface.co/XiaomiMiMo", "audited_commit": "73875d00b30a89ef8cc353a0b60b0e9f9561952d"},
     {
@@ -53,6 +57,51 @@
     }
   ],
   "diagrams": [
+    {
+      "id": "granite-40-h-tiny-architecture",
+      "title": "Granite 4.0 H Tiny architecture",
+      "aliases": ["Granite-4.0-H-Tiny", "ibm-granite/granite-4.0-h-tiny"],
+      "exact_match": true,
+      "source": "IBM Granite",
+      "path": "Granite 4.0 hybrid Mamba-transformer architecture",
+      "url": "https://assets.ibm.com/is/image/ibm/granite-4-hybrid-architecture?ts=1763589874328&dpr=off"
+    },
+    {
+      "id": "minicpm-v-45-architecture",
+      "title": "MiniCPM-V 4.5 architecture",
+      "aliases": ["MiniCPM-V-4_5", "MiniCPM-V 4.5", "openbmb/MiniCPM-V-4_5", "openbmb/MiniCPM-V-4.5"],
+      "exact_match": true,
+      "source": "OpenBMB",
+      "path": "assets/minicpm-v-4dot5-framework.png",
+      "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/c338612890a93889f08be0155c62706c6e4d00ef/assets/minicpm-v-4dot5-framework.png"
+    },
+    {
+      "id": "minicpm-o-45-architecture",
+      "title": "MiniCPM-o 4.5 architecture",
+      "aliases": ["MiniCPM-o-4_5", "MiniCPM-o 4.5", "openbmb/MiniCPM-o-4_5", "openbmb/MiniCPM-o-4.5"],
+      "exact_match": true,
+      "source": "OpenBMB",
+      "path": "assets/minicpm-o-45-framework.png",
+      "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/c338612890a93889f08be0155c62706c6e4d00ef/assets/minicpm-o-45-framework.png"
+    },
+    {
+      "id": "lfm2-architecture",
+      "title": "LFM2 text model architecture",
+      "aliases": ["LFM2", "LFM2-350M", "LFM2-700M", "LFM2-1.2B", "LFM2-2.6B", "LFM2-8B-A1B", "LiquidAI/LFM2-350M", "LiquidAI/LFM2-700M", "LiquidAI/LFM2-1.2B", "LiquidAI/LFM2-2.6B", "LiquidAI/LFM2-8B-A1B"],
+      "exact_match": true,
+      "source": "Liquid AI LFM2 Technical Report",
+      "path": "2511.23404v1/LFM2_arch.svg",
+      "url": "https://arxiv.org/html/2511.23404v1/LFM2_arch.svg"
+    },
+    {
+      "id": "lfm2-vl-architecture",
+      "title": "LFM2-VL architecture",
+      "aliases": ["LFM2-VL", "LFM2-VL-450M", "LFM2-VL-1.6B", "LiquidAI/LFM2-VL-450M", "LiquidAI/LFM2-VL-1.6B"],
+      "exact_match": true,
+      "source": "Liquid AI LFM2-VL",
+      "path": "LFM2-VL release, Figure 2",
+      "url": "https://aypchzzf9pftwuto.public.blob.vercel-storage.com/689bafd84898860cd0c654db_Architecture-5--5XJunWUmJkQ7I3W6VscLQysXoMOq51.png"
+    },
     {"id": "qwen38-flash-next-architecture", "title": "Qwen3.8 Flash Next architecture", "aliases": ["qwen3.8-flash-next", "qwen/qwen3.8-flash-next", "qwen3.8-flash-next-fp8", "qwen4-exp", "qwen4_exp"], "source": "Qwen official", "path": "Qwen3.8-Flash-Next/architecture.png", "url": "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.8-Flash-Next/architecture.png"},
     {"id": "mimo-v26-architecture", "title": "MiMo V2.6 architecture", "aliases": ["mimo-v2.6", "mimo-v2.6-pro", "mimo-v2.6-flash", "xiaomimimo/mimo-v2.6-pro-rl", "xiaomimimo/mimo-v2.6-flash-rl"], "source": "XiaomiMiMo official", "path": "MiMo-V2.6-Pro-RL/assets/architecture.png", "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/resolve/73875d00b30a89ef8cc353a0b60b0e9f9561952d/assets/architecture.png"},
     {"id": "mimo-v25-pro-architecture", "title": "MiMo V2.5 Pro architecture", "aliases": ["mimo-v2.5-pro", "xiaomimimo/mimo-v2.5-pro"], "source": "XiaomiMiMo official", "path": "MiMo-V2.5-Pro/assets/architecture.png", "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5-Pro/resolve/21d1ecfecd7bd70f31be25ca49d7edd21f003659/assets/architecture.png"},

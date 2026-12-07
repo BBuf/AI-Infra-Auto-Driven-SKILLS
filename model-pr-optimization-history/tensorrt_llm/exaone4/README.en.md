@@ -5,20 +5,21 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `tensorrt_llm/_torch/models/checkpoints/hf/exaone4_5_weight_mapper.py` | [#12873](https://github.com/NVIDIA/TensorRT-LLM/pull/12873) |
-| `tensorrt_llm/_torch/models/checkpoints/hf/exaone_moe_weight_mapper.py` | [#10796](https://github.com/NVIDIA/TensorRT-LLM/pull/10796), [#11862](https://github.com/NVIDIA/TensorRT-LLM/pull/11862) |
+| `tensorrt_llm/_torch/models/checkpoints/hf/exaone_moe_weight_mapper.py` | [#10796](https://github.com/NVIDIA/TensorRT-LLM/pull/10796), [#11862](https://github.com/NVIDIA/TensorRT-LLM/pull/11862), [#17067](https://github.com/NVIDIA/TensorRT-LLM/pull/17067) |
 | `tensorrt_llm/_torch/models/modeling_exaone4.py` | [#5696](https://github.com/NVIDIA/TensorRT-LLM/pull/5696), [#6397](https://github.com/NVIDIA/TensorRT-LLM/pull/6397), [#8429](https://github.com/NVIDIA/TensorRT-LLM/pull/8429) |
 | `tensorrt_llm/_torch/models/modeling_exaone4_5.py` | [#12873](https://github.com/NVIDIA/TensorRT-LLM/pull/12873), [#16992](https://github.com/NVIDIA/TensorRT-LLM/pull/16992) |
-| `tensorrt_llm/_torch/models/modeling_exaone_moe.py` | [#10355](https://github.com/NVIDIA/TensorRT-LLM/pull/10355), [#10796](https://github.com/NVIDIA/TensorRT-LLM/pull/10796) |
+| `tensorrt_llm/_torch/models/modeling_exaone_moe.py` | [#10355](https://github.com/NVIDIA/TensorRT-LLM/pull/10355), [#10796](https://github.com/NVIDIA/TensorRT-LLM/pull/10796), [#17067](https://github.com/NVIDIA/TensorRT-LLM/pull/17067) |
 | `tests/unittest/_torch/modeling/test_modeling_exaone4_5.py` | [#12873](https://github.com/NVIDIA/TensorRT-LLM/pull/12873), [#16992](https://github.com/NVIDIA/TensorRT-LLM/pull/16992), [#19246](https://github.com/NVIDIA/TensorRT-LLM/pull/19246) |
-| `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` | [#10355](https://github.com/NVIDIA/TensorRT-LLM/pull/10355) |
+| `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` | [#10355](https://github.com/NVIDIA/TensorRT-LLM/pull/10355), [#17067](https://github.com/NVIDIA/TensorRT-LLM/pull/17067), [#21966](https://github.com/NVIDIA/TensorRT-LLM/pull/21966) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 9
+- Git timeline checked through [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d) on 2026-12-07
+- Git-traced PRs: 11
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 9
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 11
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -33,6 +34,8 @@
 | 2026-05-21 | [#12873](https://github.com/NVIDIA/TensorRT-LLM/pull/12873) | merged | [None][feat] EXAONE-4.5 Support | `tensorrt_llm/_torch/models/modeling_exaone4_5.py`, `tensorrt_llm/_torch/models/checkpoints/hf/exaone4_5_weight_mapper.py`, `tests/unittest/_torch/modeling/test_modeling_exaone4_5.py` |
 | 2026-08-06 | [#16992](https://github.com/NVIDIA/TensorRT-LLM/pull/16992) | merged | [https://nvbugs/6327149][fix] Handle EXAONE 4.5 33B memory constraints | `tensorrt_llm/_torch/models/modeling_exaone4_5.py`, `tests/unittest/_torch/modeling/test_modeling_exaone4_5.py` |
 | 2026-09-17 | [#19246](https://github.com/NVIDIA/TensorRT-LLM/pull/19246) | merged | [None][test] Add coverage for Exaone4ForCausalLM | `tests/unittest/_torch/modeling/test_modeling_exaone4_5.py` |
+| 2026-10-08 | [#17067](https://github.com/NVIDIA/TensorRT-LLM/pull/17067) | merged | [None][feat] Support K-EXAONE-2 in the PyTorch backend | `tensorrt_llm/_torch/models/checkpoints/hf/exaone_moe_weight_mapper.py`, `tensorrt_llm/_torch/models/modeling_exaone_moe.py`, `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` |
+| 2026-11-18 | [#21966](https://github.com/NVIDIA/TensorRT-LLM/pull/21966) | merged | [https://nvbugs/5882203][test] Cover mixed-window KV reuse and EXAONE prefix logits | `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -336,6 +339,73 @@ diff -- tests/unittest/_torch/modeling/test_modeling_exaone4_5.py
 - Extracted files (not manually reviewed):
   - tests: `tests/unittest/_torch/modeling/test_modeling_exaone4_5.py` modified +97/-0
 - Risk and verification: The diff ships test coverage in `tests/integration/test_lists/test-db/l0_h100.yml`, `tests/unittest/_torch/modeling/test_modeling_exaone4_5.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #17067 - [None][feat] Support K-EXAONE-2 in the PyTorch backend
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/17067
+- Status/date: merged / 2026-10-08
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/checkpoints/hf/exaone_moe_weight_mapper.py`, `tensorrt_llm/_torch/models/modeling_exaone_moe.py`, `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py`; associated commits `ce436a9b4ebc`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 13 files, +208/-24, 456 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/models/checkpoints/hf/exaone_moe_weight_mapper.py` modified +58/-7 (65 lines); hunks: -1,11 +1,26; -30,26 +45,51 @@ def __init__(self):; symbols: ExaoneMoeWeightMapper, __init__, preprocess_weights, rename, touching `ExaoneMoeWeightMapper, __init__, preprocess_weights`; `tensorrt_llm/_torch/models/modeling_exaone_moe.py` modified +57/-5 (62 lines); hunks: -57,6 +57,52; -93,14 +139,12 @@ def __init__(; symbols: _per_layer_list, get_exaone_swiglu_limit, get_exaone_attention_window, check_is_moe, touching `_per_layer_list, get_exaone_swiglu_limit, get_exaone_attention_window`; `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` modified +58/-2 (60 lines); hunks: -1,3 +1,18; -11,7 +26,12; symbols: __repr__, TestExaoneMoe, test_config_defaults, test_per_layer_config_lists, touching `__repr__, TestExaoneMoe, test_config_defaults`.
+- Code diff details:
+  - `tensorrt_llm/_torch/models/checkpoints/hf/exaone_moe_weight_mapper.py` modified +58/-7 (65 lines); hunks: -1,11 +1,26; -30,26 +45,51 @@ def __init__(self):; symbols: ExaoneMoeWeightMapper, __init__, preprocess_weights, rename
+  - `tensorrt_llm/_torch/models/modeling_exaone_moe.py` modified +57/-5 (62 lines); hunks: -57,6 +57,52; -93,14 +139,12 @@ def __init__(; symbols: _per_layer_list, get_exaone_swiglu_limit, get_exaone_attention_window, check_is_moe
+  - `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` modified +58/-2 (60 lines); hunks: -1,3 +1,18; -11,7 +26,12; symbols: __repr__, TestExaoneMoe, test_config_defaults, test_per_layer_config_lists
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/models/checkpoints/hf/exaone_moe_weight_mapper.py
+@@ -1,11 +1,26 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+diff -- tensorrt_llm/_torch/models/modeling_exaone_moe.py
+@@ -57,6 +57,52 @@
++def _per_layer_list(
++    config: ExaoneMoeConfig, name: str, layer_idx: int
++) -> list[int | float | str] | None:
++    """Return `config.<name>` when it is a list long enough to cover `layer_idx`.
++    K-EXAONE2 encodes its per-layer contracts as plain lists in config.json.
++    When such a list is present it is authoritative for every layer it covers;
+diff -- tests/unittest/_torch/modeling/test_modeling_exaone_moe.py
+@@ -1,3 +1,18 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/models/checkpoints/hf/exaone_moe_weight_mapper.py` modified +58/-7; `tensorrt_llm/_torch/models/modeling_exaone_moe.py` modified +57/-5
+  - tests: `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` modified +58/-2
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #21966 - [https://nvbugs/5882203][test] Cover mixed-window KV reuse and EXAONE prefix logits
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/21966
+- Status/date: merged / 2026-11-18
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py`; associated commits `76070f82dbdd`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +210/-0, 241 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` modified +149/-0 (149 lines); hunks: -22,6 +22,7; -34,9 +35,11; symbols: __repr__, TestExaoneMoe, test_exaone_moe_prefix_reuse_logits, test_config_defaults, touching `__repr__, TestExaoneMoe, test_exaone_moe_prefix_reuse_logits`.
+- Code diff details:
+  - `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` modified +149/-0 (149 lines); hunks: -22,6 +22,7; -34,9 +35,11; symbols: __repr__, TestExaoneMoe, test_exaone_moe_prefix_reuse_logits, test_config_defaults
+- Key code excerpts:
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_modeling_exaone_moe.py
+@@ -22,6 +22,7 @@
++from tensorrt_llm._torch.attention.backends.interface import AttentionRuntimeFeatures
+@@ -34,9 +35,11 @@
++from tensorrt_llm._torch.pyexecutor.llm_request import LlmRequest, LlmRequestState, SamplingConfig
++from tensorrt_llm.runtime.kv_cache_manager_v2 import BAD_PAGE_INDEX
+@@ -111,6 +114,152 @@ def __repr__(self) -> str:
++    @parameterized.expand([63, 65, 85, 94, 95, 100, 130])
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py` modified +149/-0
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling/test_modeling_exaone_moe.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

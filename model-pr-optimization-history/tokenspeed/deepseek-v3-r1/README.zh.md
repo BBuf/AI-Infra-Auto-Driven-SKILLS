@@ -4,17 +4,18 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `python/tokenspeed/runtime/models/deepseek_nextn.py` | [#217](https://github.com/lightseekorg/tokenspeed/pull/217), [#544](https://github.com/lightseekorg/tokenspeed/pull/544) |
-| `python/tokenspeed/runtime/models/deepseek_v3.py` | [#217](https://github.com/lightseekorg/tokenspeed/pull/217), [#544](https://github.com/lightseekorg/tokenspeed/pull/544), [#602](https://github.com/lightseekorg/tokenspeed/pull/602), [#840](https://github.com/lightseekorg/tokenspeed/pull/840) |
+| `python/tokenspeed/runtime/models/deepseek_nextn.py` | [#544](https://github.com/lightseekorg/tokenspeed/pull/544) |
+| `python/tokenspeed/runtime/models/deepseek_v3.py` | [#544](https://github.com/lightseekorg/tokenspeed/pull/544), [#602](https://github.com/lightseekorg/tokenspeed/pull/602), [#840](https://github.com/lightseekorg/tokenspeed/pull/840), [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997), [#3226](https://github.com/lightseekorg/tokenspeed/pull/3226) |
 | `test/runtime/models/test_deepseek_v3_loader.py` | [#602](https://github.com/lightseekorg/tokenspeed/pull/602) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 4
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 4
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- Git 时间线核对至 [43493ad44cd7](https://github.com/lightseekorg/tokenspeed/commit/43493ad44cd7ae7246d04e2bff9548f9c23250df)（2026-12-07）
+- git 追溯 PR 数: 5
+- 原文档显式引用补充 PR 数: 1
+- 当前文档总 PR 数: 6
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -24,6 +25,8 @@
 | 2026-07-07 | [#602](https://github.com/lightseekorg/tokenspeed/pull/602) | merged | fix(deepseek-v3): Route DeepSeek merge state through unified backend | `test/runtime/models/test_deepseek_v3_loader.py`, `python/tokenspeed/runtime/models/deepseek_v3.py` |
 | 2026-07-10 | [#544](https://github.com/lightseekorg/tokenspeed/pull/544) | merged | refactor(spec-decode): simplify deepseekV3/GLM attention path for #217 (3/3) | `python/tokenspeed/runtime/models/deepseek_v3.py`, `python/tokenspeed/runtime/models/deepseek_nextn.py` |
 | 2026-07-29 | [#840](https://github.com/lightseekorg/tokenspeed/pull/840) | merged | refactor: backend seq_lens ownership and fix dsv3 | `python/tokenspeed/runtime/models/deepseek_v3.py` |
+| 2026-11-04 | [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997) | merged | refactor(moe): share one MoE block forward across DSV3, GLM-5.3-Flash and MiniMax-M3 | `python/tokenspeed/runtime/models/deepseek_v3.py` |
+| 2026-11-09 | [#3226](https://github.com/lightseekorg/tokenspeed/pull/3226) | merged | refactor(models): build the DeepSeek-V3 decoder layer on BaseDecoderLayer | `python/tokenspeed/runtime/models/deepseek_v3.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -161,6 +164,60 @@ diff -- python/tokenspeed/runtime/models/deepseek_v3.py
 - 提取文件（未人工审阅）:
   - runtime: `python/tokenspeed/runtime/models/deepseek_v3.py` modified +5/-1
 - 验证与风险: diff 自带测试面 `test/runtime/test_draft_advance_seqlens.py`, `test/runtime/test_flat_group_write_locs.py`, `test/runtime/test_hybrid_cudagraph_kwargs.py`, `test/runtime/test_kimi_k3_flat_cudagraph.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #2997 - refactor(moe): share one MoE block forward across DSV3, GLM-5.3-Flash and MiniMax-M3
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2997
+- 状态/时间: merged / 2026-11-04
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v3.py`；关联提交 `0158b47b8e80`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+381/-185，可读 patch 804 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/deepseek_v3.py` modified +26/-92 (118 lines); hunks: -43,7 +43,6; -83,10 +82,6; symbols: forward, DeepseekV3MoE, __init__，涉及 `forward, DeepseekV3MoE, __init__`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/deepseek_v3.py` modified +26/-92 (118 lines); hunks: -43,7 +43,6; -83,10 +82,6; symbols: forward, DeepseekV3MoE, __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v3.py
+@@ -43,7 +43,6 @@
+-from tokenspeed_kernel.ops.moe.cuda import moe_finalize_fuse_shared
+@@ -83,10 +82,6 @@
+-from tokenspeed.runtime.execution.forward_step import (
+-    get_is_capture_mode,
+-    get_is_cuda_graph_phase,
+-)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/deepseek_v3.py` modified +26/-92
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/deepseek_v3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #3226 - refactor(models): build the DeepSeek-V3 decoder layer on BaseDecoderLayer
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/3226
+- 状态/时间: merged / 2026-11-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v3.py`；关联提交 `9373c86b3225`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 7 个文件，+186/-327，可读 patch 711 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/deepseek_v3.py` modified +80/-113 (193 lines); hunks: -122,7 +122,10; -1745,7 +1748,7 @@ def attention_output_rows(; symbols: attention_output_rows, DeepseekV3DecoderLayer, attention_cls, __init__，涉及 `attention_output_rows, DeepseekV3DecoderLayer, attention_cls`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/deepseek_v3.py` modified +80/-113 (193 lines); hunks: -122,7 +122,10; -1745,7 +1748,7 @@ def attention_output_rows(; symbols: attention_output_rows, DeepseekV3DecoderLayer, attention_cls, __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v3.py
+@@ -122,7 +122,10 @@
+-from tokenspeed.runtime.models.base.decoder_layer import capture_layer_input
++from tokenspeed.runtime.models.base.decoder_layer import (
++    BaseDecoderLayer,
++    capture_layer_input,
++)
+@@ -1745,7 +1748,7 @@ def attention_output_rows(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/deepseek_v3.py` modified +80/-113
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/deepseek_v3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

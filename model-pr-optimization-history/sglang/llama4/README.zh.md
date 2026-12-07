@@ -4,26 +4,27 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Meta/Llama4.mdx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/llama4-maverick-deployment.jsx` | 无直接 PR 号提交 |
-| `docs/src/snippets/autoregressive/llama4-scout-deployment.jsx` | 无直接 PR 号提交 |
+| `docs/cookbook/autoregressive/Meta/Llama4.mdx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/llama4-maverick-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/llama4-scout-deployment.jsx` | 未匹配到收录的 PR |
 | `examples/chat_template/tool_chat_template_llama4_pythonic.jinja` | [#6679](https://github.com/sgl-project/sglang/pull/6679) |
-| `python/sglang/srt/arg_groups/model_overrides/llama4.py` | 无直接 PR 号提交 |
+| `python/sglang/srt/arg_groups/model_overrides/llama4.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/models/llama4.py` | [#5092](https://github.com/sgl-project/sglang/pull/5092), [#5127](https://github.com/sgl-project/sglang/pull/5127), [#5128](https://github.com/sgl-project/sglang/pull/5128), [#5144](https://github.com/sgl-project/sglang/pull/5144), [#5159](https://github.com/sgl-project/sglang/pull/5159), [#5194](https://github.com/sgl-project/sglang/pull/5194), [#6752](https://github.com/sgl-project/sglang/pull/6752), [#7729](https://github.com/sgl-project/sglang/pull/7729), [#8512](https://github.com/sgl-project/sglang/pull/8512), [#8683](https://github.com/sgl-project/sglang/pull/8683), [#9101](https://github.com/sgl-project/sglang/pull/9101), [#10047](https://github.com/sgl-project/sglang/pull/10047), ... (17 total) |
 | `python/sglang/srt/models/mllama4.py` | [#5092](https://github.com/sgl-project/sglang/pull/5092), [#5144](https://github.com/sgl-project/sglang/pull/5144), [#5194](https://github.com/sgl-project/sglang/pull/5194), [#6985](https://github.com/sgl-project/sglang/pull/6985), [#7129](https://github.com/sgl-project/sglang/pull/7129), [#8272](https://github.com/sgl-project/sglang/pull/8272), [#8512](https://github.com/sgl-project/sglang/pull/8512), [#10042](https://github.com/sgl-project/sglang/pull/10042), [#10047](https://github.com/sgl-project/sglang/pull/10047), [#10611](https://github.com/sgl-project/sglang/pull/10611), [#11282](https://github.com/sgl-project/sglang/pull/11282) |
 | `python/sglang/srt/multimodal/processors/mllama4.py` | [#7840](https://github.com/sgl-project/sglang/pull/7840), [#8156](https://github.com/sgl-project/sglang/pull/8156) |
-| `test/manual/8-gpu-models/test_llama4.py` | 无直接 PR 号提交 |
-| `test/manual/lora/test_lora_llama4.py` | 无直接 PR 号提交 |
-| `test/manual/models/test_llama4_models.py` | 无直接 PR 号提交 |
-| `test/registered/npu/llm_models/test_npu_llama4_scount_17b_16e.py` | 无直接 PR 号提交 |
+| `test/manual/8-gpu-models/test_llama4.py` | 未匹配到收录的 PR |
+| `test/manual/lora/test_lora_llama4.py` | 未匹配到收录的 PR |
+| `test/manual/models/test_llama4_models.py` | 未匹配到收录的 PR |
+| `test/registered/npu/llm_models/test_npu_llama4_scount_17b_16e.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
+- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
 - git 追溯 PR 数: 26
 - 原文档显式引用补充 PR 数: 8
 - 当前文档总 PR 数: 34
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 

@@ -1,26 +1,35 @@
 # TensorRT-LLM Model PR Optimization History
 
-Refresh: `2026-10-05`. Source head: `NVIDIA/TensorRT-LLM@bb367fc8c1adf6e2c28c88cb1a8b46e1742a9d60`.
+Refresh: `2026-12-07`. Source head: `NVIDIA/TensorRT-LLM@7a6a9d4fb7137f52e61e8f981620b260a0f1281d`.
 
 Current model families:
 
-- `deepseek-v3-r1`
-- `deepseek-v32`
-- `deepseek-v4`
-- `exaone4`
-- `gemma4`
-- `glm5-glm51`
-- `gpt-oss`
-- `kimi`
-- `minimax`
-- `nemotron-super`
-- `qwen3-core`
-- `qwen3-next`
-- `qwen35`
-- `qwen4-exp`
-- `step37`
+- [Reflection Beam](beam/README.en.md) · [中文](beam/README.zh.md)
+- [Cosmos 3](cosmos3/README.en.md) · [中文](cosmos3/README.zh.md)
+- [DeepSeek V3/R1](deepseek-v3-r1/README.en.md) · [中文](deepseek-v3-r1/README.zh.md)
+- [DeepSeek V3.2](deepseek-v32/README.en.md) · [中文](deepseek-v32/README.zh.md)
+- [DeepSeek V4](deepseek-v4/README.en.md) · [中文](deepseek-v4/README.zh.md)
+- [DeepSeek V4.1](deepseek-v41/README.en.md) · [中文](deepseek-v41/README.zh.md)
+- [EXAONE 4/4.5/K-EXAONE](exaone4/README.en.md) · [中文](exaone4/README.zh.md)
+- [Gemma 4](gemma4/README.en.md) · [中文](gemma4/README.zh.md)
+- [GLM-5 Series (5/5.1/5.2/5.3-Flash)](glm5-glm51/README.en.md) · [中文](glm5-glm51/README.zh.md)
+- [GPT-OSS](gpt-oss/README.en.md) · [中文](gpt-oss/README.zh.md)
+- [Inkling](inkling/README.en.md) · [中文](inkling/README.zh.md)
+- [Kimi K2/K2.5/K3/Linear/VL](kimi/README.en.md) · [中文](kimi/README.zh.md)
+- [Laguna](laguna/README.en.md) · [中文](laguna/README.zh.md)
+- [MiniCPM / MiniCPM-V / MiniCPM-o](minicpm/README.en.md) · [中文](minicpm/README.zh.md)
+- [MiniMax M2/M3 Series](minimax/README.en.md) · [中文](minimax/README.zh.md)
+- [Mistral Large 4](mistral-large-4/README.en.md) · [中文](mistral-large-4/README.zh.md)
+- [Muse Spark](muse-spark/README.en.md) · [中文](muse-spark/README.zh.md)
+- [Nemotron Super](nemotron-super/README.en.md) · [中文](nemotron-super/README.zh.md)
+- [Qwen VLM/Omni/ASR](qwen-vlm-omni-asr/README.en.md) · [中文](qwen-vlm-omni-asr/README.zh.md)
+- [Qwen3 Core](qwen3-core/README.en.md) · [中文](qwen3-core/README.zh.md)
+- [Qwen3 Next](qwen3-next/README.en.md) · [中文](qwen3-next/README.zh.md)
+- [Qwen3.5](qwen35/README.en.md) · [中文](qwen35/README.zh.md)
+- [Qwen4-Exp (Qwen3.8-Flash-Next)](qwen4-exp/README.en.md) · [中文](qwen4-exp/README.zh.md)
+- [Step 3.7](step37/README.en.md) · [中文](step37/README.zh.md)
 
-Open and recently landed work is tracked by `tools/check_open_pr_watch.py`; regenerate that report before a long model-history refresh so open PRs are not confused with missing support.
+The [open PR watch](../open-pr-watch.md) lists proposals awaiting merge. Use the timeline in each dossier to find landed changes.
 
 ## Curated Watch / Landed Items (2026-08-23 audit)
 

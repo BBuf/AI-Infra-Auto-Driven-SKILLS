@@ -4,15 +4,17 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
+| `recipes/models/stepfun-ai/Step-3.7-Flash.yaml` | 未匹配到收录的 PR |
 | `vllm/model_executor/models/step3p7.py` | [#43859](https://github.com/vllm-project/vllm/pull/43859) |
 
 ## PR 覆盖总览
 
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
 - git 追溯 PR 数: 1
 - 原文档显式引用补充 PR 数: 0
 - 当前文档总 PR 数: 1
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 

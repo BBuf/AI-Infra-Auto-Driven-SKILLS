@@ -97,3 +97,23 @@ def test_new_diagrams_do_not_alias_nearby_architectures():
     assert MODULE.find_existing("GLM-5.2", 1)[0]["id"] == "glm52-architecture-changes"
     for query in ("Qwen3.8", "GLM-5.3", "Qwen3-VL-Embedding", "Qwen3-VL-Reranker"):
         assert MODULE.find_existing(query, 4) == []
+
+
+def test_official_figures_are_scoped_to_documented_models():
+    cases = {
+        "ibm-granite/granite-4.0-h-tiny": "granite-40-h-tiny-architecture",
+        "openbmb/MiniCPM-V-4_5": "minicpm-v-45-architecture",
+        "MiniCPM-o 4.5 架构图": "minicpm-o-45-architecture",
+        "LiquidAI/LFM2-8B-A1B": "lfm2-architecture",
+        "LFM2-1.2B architecture diagram": "lfm2-architecture",
+        "LiquidAI/LFM2-VL-1.6B": "lfm2-vl-architecture",
+    }
+    for query, expected in cases.items():
+        assert [entry["id"] for entry in MODULE.find_existing(query, 4)] == [expected]
+
+    for query in (
+        "Granite", "Granite-4.0-H-Small", "Granite-4.0-H-Micro",
+        "MiniCPM", "MiniCPM-V", "MiniCPM-V-4_6", "MiniCPM-V-4.7",
+        "LFM2-12B", "LFM2.5", "LFM2-Audio", "LFM2-VL-3B",
+    ):
+        assert MODULE.find_existing(query, 4) == []

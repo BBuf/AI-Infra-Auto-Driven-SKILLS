@@ -4,34 +4,46 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `python/sglang/srt/layers/quantization/quark/__init__.py` | no direct PR-number commit |
-| `python/sglang/srt/layers/quantization/quark/quark.py` | [#10485](https://github.com/sgl-project/sglang/pull/10485), [#13147](https://github.com/sgl-project/sglang/pull/13147), [#18005](https://github.com/sgl-project/sglang/pull/18005), [#18182](https://github.com/sgl-project/sglang/pull/18182), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#25467](https://github.com/sgl-project/sglang/pull/25467), [#25694](https://github.com/sgl-project/sglang/pull/25694), [#27057](https://github.com/sgl-project/sglang/pull/27057), [#27204](https://github.com/sgl-project/sglang/pull/27204), [#28213](https://github.com/sgl-project/sglang/pull/28213), [#28291](https://github.com/sgl-project/sglang/pull/28291), [#35200](https://github.com/sgl-project/sglang/pull/35200), ... (15 total) |
-| `python/sglang/srt/layers/quantization/quark/schemes/__init__.py` | [#10485](https://github.com/sgl-project/sglang/pull/10485), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#27204](https://github.com/sgl-project/sglang/pull/27204) |
+| `python/sglang/cli/_commands/amd--MiniMax-M3.1-Flash-Quark-MXFP4.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/amd--Muse-Spark-Open-816B-A42B-Quark-MXFP4.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/amd--Qwen3.8-Flash-Next-Quark-MXFP4-AttnFP8-PLEFP8.json` | no retained PR matched this path |
+| `python/sglang/srt/layers/quantization/quark/__init__.py` | no retained PR matched this path |
+| `python/sglang/srt/layers/quantization/quark/mxfp8_base.py` | no retained PR matched this path |
+| `python/sglang/srt/layers/quantization/quark/quark.py` | [#10485](https://github.com/sgl-project/sglang/pull/10485), [#13147](https://github.com/sgl-project/sglang/pull/13147), [#18005](https://github.com/sgl-project/sglang/pull/18005), [#18182](https://github.com/sgl-project/sglang/pull/18182), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#25467](https://github.com/sgl-project/sglang/pull/25467), [#25694](https://github.com/sgl-project/sglang/pull/25694), [#27057](https://github.com/sgl-project/sglang/pull/27057), [#27204](https://github.com/sgl-project/sglang/pull/27204), [#28213](https://github.com/sgl-project/sglang/pull/28213), [#28291](https://github.com/sgl-project/sglang/pull/28291), [#31054](https://github.com/sgl-project/sglang/pull/31054), ... (20 total) |
+| `python/sglang/srt/layers/quantization/quark/schemes/__init__.py` | [#10485](https://github.com/sgl-project/sglang/pull/10485), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#27204](https://github.com/sgl-project/sglang/pull/27204), [#47695](https://github.com/sgl-project/sglang/pull/47695) |
 | `python/sglang/srt/layers/quantization/quark/schemes/quark_scheme.py` | [#18252](https://github.com/sgl-project/sglang/pull/18252) |
-| `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4.py` | [#10485](https://github.com/sgl-project/sglang/pull/10485), [#18005](https://github.com/sgl-project/sglang/pull/18005), [#18182](https://github.com/sgl-project/sglang/pull/18182), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#19422](https://github.com/sgl-project/sglang/pull/19422), [#28213](https://github.com/sgl-project/sglang/pull/28213), [#28291](https://github.com/sgl-project/sglang/pull/28291) |
-| `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` | [#18005](https://github.com/sgl-project/sglang/pull/18005), [#18182](https://github.com/sgl-project/sglang/pull/18182), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#18684](https://github.com/sgl-project/sglang/pull/18684), [#21040](https://github.com/sgl-project/sglang/pull/21040), [#21067](https://github.com/sgl-project/sglang/pull/21067), [#21097](https://github.com/sgl-project/sglang/pull/21097), [#23585](https://github.com/sgl-project/sglang/pull/23585), [#23597](https://github.com/sgl-project/sglang/pull/23597), [#23760](https://github.com/sgl-project/sglang/pull/23760), [#28213](https://github.com/sgl-project/sglang/pull/28213), [#28291](https://github.com/sgl-project/sglang/pull/28291), ... (15 total) |
-| `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` | [#27204](https://github.com/sgl-project/sglang/pull/27204) |
-| `python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8.py` | [#10485](https://github.com/sgl-project/sglang/pull/10485), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#28734](https://github.com/sgl-project/sglang/pull/28734), [#37564](https://github.com/sgl-project/sglang/pull/37564), [#40811](https://github.com/sgl-project/sglang/pull/40811) |
+| `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a16_int4.py` | [#47695](https://github.com/sgl-project/sglang/pull/47695) |
+| `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4.py` | [#10485](https://github.com/sgl-project/sglang/pull/10485), [#18005](https://github.com/sgl-project/sglang/pull/18005), [#18182](https://github.com/sgl-project/sglang/pull/18182), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#19422](https://github.com/sgl-project/sglang/pull/19422), [#28213](https://github.com/sgl-project/sglang/pull/28213), [#28291](https://github.com/sgl-project/sglang/pull/28291), [#39598](https://github.com/sgl-project/sglang/pull/39598), [#47908](https://github.com/sgl-project/sglang/pull/47908) |
+| `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` | [#18005](https://github.com/sgl-project/sglang/pull/18005), [#18182](https://github.com/sgl-project/sglang/pull/18182), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#18684](https://github.com/sgl-project/sglang/pull/18684), [#21040](https://github.com/sgl-project/sglang/pull/21040), [#21067](https://github.com/sgl-project/sglang/pull/21067), [#21097](https://github.com/sgl-project/sglang/pull/21097), [#23585](https://github.com/sgl-project/sglang/pull/23585), [#23597](https://github.com/sgl-project/sglang/pull/23597), [#23760](https://github.com/sgl-project/sglang/pull/23760), [#28213](https://github.com/sgl-project/sglang/pull/28213), [#28291](https://github.com/sgl-project/sglang/pull/28291), ... (26 total) |
+| `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` | [#27204](https://github.com/sgl-project/sglang/pull/27204), [#37367](https://github.com/sgl-project/sglang/pull/37367), [#45365](https://github.com/sgl-project/sglang/pull/45365), [#47398](https://github.com/sgl-project/sglang/pull/47398) |
+| `python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8.py` | [#10485](https://github.com/sgl-project/sglang/pull/10485), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#28734](https://github.com/sgl-project/sglang/pull/28734), [#37564](https://github.com/sgl-project/sglang/pull/37564), [#40811](https://github.com/sgl-project/sglang/pull/40811), [#41134](https://github.com/sgl-project/sglang/pull/41134) |
 | `python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8_moe.py` | [#18252](https://github.com/sgl-project/sglang/pull/18252), [#30786](https://github.com/sgl-project/sglang/pull/30786), [#39155](https://github.com/sgl-project/sglang/pull/39155) |
 | `python/sglang/srt/layers/quantization/quark/utils.py` | [#10485](https://github.com/sgl-project/sglang/pull/10485), [#18182](https://github.com/sgl-project/sglang/pull/18182), [#25467](https://github.com/sgl-project/sglang/pull/25467), [#28213](https://github.com/sgl-project/sglang/pull/28213), [#28291](https://github.com/sgl-project/sglang/pull/28291), [#39317](https://github.com/sgl-project/sglang/pull/39317) |
 | `python/sglang/srt/layers/quantization/quark/weights.py` | [#27204](https://github.com/sgl-project/sglang/pull/27204) |
 | `python/sglang/srt/layers/quantization/quark_int4fp8_moe.py` | [#7392](https://github.com/sgl-project/sglang/pull/7392), [#23597](https://github.com/sgl-project/sglang/pull/23597), [#23760](https://github.com/sgl-project/sglang/pull/23760), [#41807](https://github.com/sgl-project/sglang/pull/41807) |
-| `python/sglang/srt/models/mixtral.py` | [#460](https://github.com/sgl-project/sglang/pull/460), [#1081](https://github.com/sgl-project/sglang/pull/1081), [#1290](https://github.com/sgl-project/sglang/pull/1290), [#1418](https://github.com/sgl-project/sglang/pull/1418), [#1835](https://github.com/sgl-project/sglang/pull/1835), [#2156](https://github.com/sgl-project/sglang/pull/2156), [#2163](https://github.com/sgl-project/sglang/pull/2163), [#2300](https://github.com/sgl-project/sglang/pull/2300), [#2371](https://github.com/sgl-project/sglang/pull/2371), [#2563](https://github.com/sgl-project/sglang/pull/2563), [#6223](https://github.com/sgl-project/sglang/pull/6223), [#7966](https://github.com/sgl-project/sglang/pull/7966), ... (18 total) |
+| `python/sglang/srt/models/mixtral.py` | [#460](https://github.com/sgl-project/sglang/pull/460), [#1081](https://github.com/sgl-project/sglang/pull/1081), [#1290](https://github.com/sgl-project/sglang/pull/1290), [#1418](https://github.com/sgl-project/sglang/pull/1418), [#1835](https://github.com/sgl-project/sglang/pull/1835), [#2156](https://github.com/sgl-project/sglang/pull/2156), [#2163](https://github.com/sgl-project/sglang/pull/2163), [#2300](https://github.com/sgl-project/sglang/pull/2300), [#2371](https://github.com/sgl-project/sglang/pull/2371), [#2563](https://github.com/sgl-project/sglang/pull/2563), [#6223](https://github.com/sgl-project/sglang/pull/6223), [#7966](https://github.com/sgl-project/sglang/pull/7966), ... (19 total) |
 | `python/sglang/srt/models/mixtral_quant.py` | [#460](https://github.com/sgl-project/sglang/pull/460), [#1081](https://github.com/sgl-project/sglang/pull/1081) |
+| `test/manual/quantization/test_quark_mxfp4_multi_gpu.py` | no retained PR matched this path |
 | `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py` | [#38546](https://github.com/sgl-project/sglang/pull/38546), [#41464](https://github.com/sgl-project/sglang/pull/41464) |
-| `test/registered/e2e/quantization/test_quark_mxfp4.py` | no direct PR-number commit |
-| `test/registered/unit/layers/quantization/test_quark_config.py` | [#25694](https://github.com/sgl-project/sglang/pull/25694), [#38546](https://github.com/sgl-project/sglang/pull/38546) |
+| `test/registered/e2e/quantization/test_quark_mxfp4.py` | [#41980](https://github.com/sgl-project/sglang/pull/41980) |
+| `test/registered/unit/layers/quantization/test_quark_config.py` | [#25694](https://github.com/sgl-project/sglang/pull/25694), [#31054](https://github.com/sgl-project/sglang/pull/31054), [#38546](https://github.com/sgl-project/sglang/pull/38546), [#41899](https://github.com/sgl-project/sglang/pull/41899), [#45332](https://github.com/sgl-project/sglang/pull/45332), [#46800](https://github.com/sgl-project/sglang/pull/46800) |
+| `test/registered/unit/layers/quantization/test_quark_mxfp4_asm.py` | [#39598](https://github.com/sgl-project/sglang/pull/39598), [#47908](https://github.com/sgl-project/sglang/pull/47908) |
+| `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py` | [#41899](https://github.com/sgl-project/sglang/pull/41899), [#49660](https://github.com/sgl-project/sglang/pull/49660) |
 | `test/registered/unit/layers/quantization/test_quark_utils.py` | [#37254](https://github.com/sgl-project/sglang/pull/37254), [#39317](https://github.com/sgl-project/sglang/pull/39317) |
+| `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py` | [#34540](https://github.com/sgl-project/sglang/pull/34540), [#45802](https://github.com/sgl-project/sglang/pull/45802) |
+| `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` | [#47408](https://github.com/sgl-project/sglang/pull/47408), [#47585](https://github.com/sgl-project/sglang/pull/47585) |
 | `test/registered/unit/layers/quantization/test_quark_w8a8_fp8.py` | [#40811](https://github.com/sgl-project/sglang/pull/40811) |
 | `test/registered/unit/layers/quantization/test_quark_w8a8_fp8_ptpc.py` | [#28734](https://github.com/sgl-project/sglang/pull/28734) |
+| `test/registered/unit/models/test_deepseek_quark_block_fp8_loading.py` | [#40776](https://github.com/sgl-project/sglang/pull/40776) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 52
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git-traced PRs: 73
 - Extra PRs preserved from existing docs: 9
-- Total PRs in this document: 61
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 82
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -92,12 +104,33 @@
 | 2026-09-16 | [#39155](https://github.com/sgl-project/sglang/pull/39155) | merged | [AMD] GLM-5.2 NextN: cast draft fused MoE to per-channel FP8 | `python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8_moe.py` |
 | 2026-09-22 | [#38546](https://github.com/sgl-project/sglang/pull/38546) | merged | [AMD] [GLM-5.3-Flash Day 0] Enable FP8 and Quark MXFP4 MoE on gfx950 | `test/registered/unit/layers/quantization/test_quark_config.py`, `python/sglang/srt/layers/quantization/quark/quark.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` |
 | 2026-09-22 | [#39317](https://github.com/sgl-project/sglang/pull/39317) | merged | [AMD] [GLM-5.3-Flash Day 0] Honor fused and per-expert names in quark `exclude` | `test/registered/unit/layers/quantization/test_quark_utils.py`, `python/sglang/srt/layers/quantization/quark/utils.py` |
-| 2026-09-29 | [#41464](https://github.com/sgl-project/sglang/pull/41464) | merged | [AMD] Fix GLM-5.3 quark MoE MI35x test runner config | `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py` |
 | 2026-09-29 | [#28734](https://github.com/sgl-project/sglang/pull/28734) | merged | [AMD] Fix Load and Inference of MLA models with Quark PTPC FP8 attention on ROCm | `test/registered/unit/layers/quantization/test_quark_w8a8_fp8_ptpc.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8.py` |
 | 2026-09-29 | [#40980](https://github.com/sgl-project/sglang/pull/40980) | merged | [Fix] MoE: require TopK layer_id to ensure routed expert captures | `python/sglang/srt/models/mixtral.py` |
+| 2026-09-29 | [#41464](https://github.com/sgl-project/sglang/pull/41464) | merged | [AMD] Fix GLM-5.3 quark MoE MI35x test runner config | `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py` |
 | 2026-09-30 | [#41807](https://github.com/sgl-project/sglang/pull/41807) | merged | [Fix] Shard MoE WNA16 and Quark INT4-FP8 weights by the MoE placement | `python/sglang/srt/layers/quantization/quark_int4fp8_moe.py` |
 | 2026-10-01 | [#40811](https://github.com/sgl-project/sglang/pull/40811) | merged | [AMD][Quark] Serve the Kimi-K3 MXFP4 checkpoint on ROCm | `test/registered/unit/layers/quantization/test_quark_w8a8_fp8.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8.py` |
 | 2026-10-03 | [#41870](https://github.com/sgl-project/sglang/pull/41870) | merged | [AMD] GLM-5.3-Flash: fuse shared expert and KDA projections on Quark MXFP4 | `python/sglang/srt/layers/quantization/quark/quark.py` |
+| 2026-10-07 | [#34540](https://github.com/sgl-project/sglang/pull/34540) | merged | [AMD] Fix Quark W4A4 MXFP4 MoE clamped-SwiGLU on the AITER path | `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` |
+| 2026-10-08 | [#41134](https://github.com/sgl-project/sglang/pull/41134) | merged | [AMD] Small-M W8A8 FP8 projection GEMM for Qwen3.5 AttnFP8 on gfx950 | `python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8.py` |
+| 2026-10-09 | [#31054](https://github.com/sgl-project/sglang/pull/31054) | merged | [AMD] Support Quark DeepSeek-V4-MXFP4 checkpoints on the DSV4 stack, enabling shared-expert fusion and MTP | `test/registered/unit/layers/quantization/test_quark_config.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `python/sglang/srt/layers/quantization/quark/quark.py` |
+| 2026-10-12 | [#41980](https://github.com/sgl-project/sglang/pull/41980) | merged | [AMD] Recalibrate test_quark_mxfp4 GSM8K thresholds to observed MI355X noise | `test/registered/e2e/quantization/test_quark_mxfp4.py` |
+| 2026-10-20 | [#45365](https://github.com/sgl-project/sglang/pull/45365) | merged | [Fix] [AMD] gpt-oss: support EP for gfx1250 W4A8 MXFP4 MoE | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` |
+| 2026-10-20 | [#44993](https://github.com/sgl-project/sglang/pull/44993) | merged | [Refactor] moe: Derive layer contracts from the selected quant method | `python/sglang/srt/layers/quantization/quark/quark.py`, `python/sglang/srt/models/mixtral.py` |
+| 2026-10-21 | [#39598](https://github.com/sgl-project/sglang/pull/39598) | merged | [Perf] [AMD] quark: Add opt-in AITER ASM FP4 GEMM for Quark dense linear | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4.py`, `test/registered/unit/layers/quantization/test_quark_mxfp4_asm.py` |
+| 2026-10-23 | [#40776](https://github.com/sgl-project/sglang/pull/40776) | merged | [Fix] [AMD] Quark: fix Quark block-FP8 loading in DeepSeek loader | `test/registered/unit/models/test_deepseek_quark_block_fp8_loading.py`, `python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py` |
+| 2026-10-26 | [#41899](https://github.com/sgl-project/sglang/pull/41899) | merged | [Perf] [AMD] quark/Qwen3.8: Quantize the BF16 shared expert of Quark MXFP4 checkpoints to MXFP4 while loading for shared-expert fusion | `test/registered/unit/layers/quantization/test_quark_config.py`, `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py`, `python/sglang/srt/layers/quantization/quark/quark.py` |
+| 2026-10-29 | [#45802](https://github.com/sgl-project/sglang/pull/45802) | merged | [Fix] [AMD] quark: Skip no-copy loads after MXFP4 quantization | `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` |
+| 2026-10-29 | [#41389](https://github.com/sgl-project/sglang/pull/41389) | merged | [Feat] [AMD] Quark: Run Quark MXFP4 MoE as W4A16 via triton_kernels on RDNA (gfx1151) | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` |
+| 2026-10-30 | [#46800](https://github.com/sgl-project/sglang/pull/46800) | merged | [Fix] [AMD] quark: Keep MXFP8 shared experts out of the MXFP4 fused slot on dense-first models | `test/registered/unit/layers/quantization/test_quark_config.py`, `python/sglang/srt/layers/quantization/quark/quark.py` |
+| 2026-10-31 | [#47408](https://github.com/sgl-project/sglang/pull/47408) | merged | [Fix] [AMD] quark: Fix the EP>1 crash in the Quark MXFP4 W4A16 MoE path and restrict it to gfx1151 | `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` |
+| 2026-10-31 | [#37367](https://github.com/sgl-project/sglang/pull/37367) | merged | [Perf] [AMD] moe: Resolve MoRI dispatch from the AITER activation contract | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` |
+| 2026-11-02 | [#45332](https://github.com/sgl-project/sglang/pull/45332) | merged | [Fix] [AMD] quark: Load MXFP4 MoE checkpoints on gfx95 and gfx1250 without SGLANG_USE_AITER | `test/registered/unit/layers/quantization/test_quark_config.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` |
+| 2026-11-02 | [#41639](https://github.com/sgl-project/sglang/pull/41639) | merged | [Feat] [AMD] moe: Add native GLM MXFP4 Triton Gluon backend | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` |
+| 2026-11-07 | [#47695](https://github.com/sgl-project/sglang/pull/47695) | merged | [Feat] [AMD] quark: Quark int4 W4A16 on ROCm, and gfx1151 kernels for Strix Halo decode and prefill | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a16_int4.py`, `python/sglang/srt/layers/quantization/quark/quark.py`, `python/sglang/srt/layers/quantization/quark/schemes/__init__.py` |
+| 2026-11-08 | [#47908](https://github.com/sgl-project/sglang/pull/47908) | merged | [Fix] [AMD] quark: Match aiter's column-major scale layout in the MXFP4 quant fake | `test/registered/unit/layers/quantization/test_quark_mxfp4_asm.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4.py` |
+| 2026-11-09 | [#47585](https://github.com/sgl-project/sglang/pull/47585) | merged | [Fix] [AMD] quark: Widen the Quark MXFP4 W4A16 MoE gate to consumer RDNA and fail clearly without aiter | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` |
+| 2026-11-10 | [#47398](https://github.com/sgl-project/sglang/pull/47398) | merged | [Feat] [AMD] gpt-oss: Mixed W4A8 MoE on gfx1250, Gluon below a token count and FlyDSL above | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` |
+| 2026-11-11 | [#49660](https://github.com/sgl-project/sglang/pull/49660) | merged | [Refactor] moe: Remove the triton_kernel MoE runner backend | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1235,41 +1268,24 @@ diff -- python/sglang/srt/model_executor/model_runner.py
 - Link: https://github.com/sgl-project/sglang/pull/6238
 - Status/date: closed / 2026-06-10
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 10 files, +651/-3, 752 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "[Feature][ROCM] add online int4_fp8_moe quant feature"; model line: Mixtral Quark INT4/FP8 MoE; category: performance/backend optimization; main diff: `python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py`, `python/sglang/srt/layers/quark_utils.py`, `python/sglang/srt/model_executor/model_runner.py`; technical summary: Covers "[Feature][ROCM] add online int4_fp8_moe quant feature"; the main implementation surface is `python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py`, `python/sglang/srt/layers/quark_utils.py`, `python/sglang/srt/model_executor/model_runner.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py` added +524/-0 (524 lines); hunks: -0,0 +1,524; symbols: dummy_func, QuarkInt4Fp8Config, for, __init__, touching `dummy_func, QuarkInt4Fp8Config, for`; `python/sglang/srt/layers/quark_utils.py` added +104/-0 (104 lines); hunks: -0,0 +1,104; symbols: apply_quark_quant_config_to_model, online_quant, quantize_fp8_scale_tensorwise, quantize_int4_scale_columnwise, touching `apply_quark_quant_config_to_model, online_quant, quantize_fp8_scale_tensorwise`; `python/sglang/srt/model_executor/model_runner.py` modified +6/-0 (6 lines); hunks: -49,6 +49,7; -168,6 +169,7 @@ def __init__(; symbols: __init__, initialize, touching `__init__, initialize`; `python/sglang/srt/layers/quantization/__init__.py` modified +2/-0 (2 lines); hunks: -66,6 +66,7 @@ def override_quantization_method(self, *args, **kwargs):; -77,6 +78,7 @@ def override_quantization_method(self, *args, **kwargs):; symbols: override_quantization_method, touching `override_quantization_method`.
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 10 files, +651/-3, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py` added +524/-0 (524 lines); `python/sglang/srt/layers/quark_utils.py` added +104/-0 (104 lines); `python/sglang/srt/model_executor/model_runner.py` modified +6/-0 (6 lines); `python/sglang/srt/layers/quantization/__init__.py` modified +2/-0 (2 lines).
 - Code diff details:
-  - `python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py` added +524/-0 (524 lines); hunks: -0,0 +1,524; symbols: dummy_func, QuarkInt4Fp8Config, for, __init__
-  - `python/sglang/srt/layers/quark_utils.py` added +104/-0 (104 lines); hunks: -0,0 +1,104; symbols: apply_quark_quant_config_to_model, online_quant, quantize_fp8_scale_tensorwise, quantize_int4_scale_columnwise
-  - `python/sglang/srt/model_executor/model_runner.py` modified +6/-0 (6 lines); hunks: -49,6 +49,7; -168,6 +169,7 @@ def __init__(; symbols: __init__, initialize
-  - `python/sglang/srt/layers/quantization/__init__.py` modified +2/-0 (2 lines); hunks: -66,6 +66,7 @@ def override_quantization_method(self, *args, **kwargs):; -77,6 +78,7 @@ def override_quantization_method(self, *args, **kwargs):; symbols: override_quantization_method
-  - `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -317,6 +317,7 @@ def _verify_quantization(self) -> None:; symbols: _verify_quantization
+  - `python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py` added +524/-0 (524 lines)
+  - `python/sglang/srt/layers/quark_utils.py` added +104/-0 (104 lines)
+  - `python/sglang/srt/model_executor/model_runner.py` modified +6/-0 (6 lines)
+  - `python/sglang/srt/layers/quantization/__init__.py` modified +2/-0 (2 lines)
+  - `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines)
 - Key code excerpts:
 
 ```diff
-diff -- python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py
-@@ -0,0 +1,524 @@
-+import logging
-+from typing import Any, Callable, Dict, List, Optional
-+import torch
-+from torch.nn.parameter import Parameter
-+try:
-+    from vllm.model_executor.layers.quantization.utils.marlin_utils_fp8 import (
-diff -- python/sglang/srt/layers/quark_utils.py
-@@ -0,0 +1,104 @@
-+"""
-+Common utilities for quark.
-+"""
-+import logging
-+from tqdm.auto import tqdm
-+import torch
-diff -- python/sglang/srt/model_executor/model_runner.py
-@@ -49,6 +49,7 @@
+No textual patch was returned by GitHub for the selected changed files.
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py` added +524/-0; `python/sglang/srt/layers/quark_utils.py` added +104/-0; `python/sglang/srt/model_executor/model_runner.py` modified +6/-0; `python/sglang/srt/layers/quantization/__init__.py` modified +2/-0; `python/sglang/srt/configs/model_config.py` modified +1/-0; `python/sglang/srt/layers/linear.py` modified +1/-0
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/configs/model_config.py`, `python/sglang/srt/layers/linear.py`, `python/sglang/srt/layers/quantization/__init__.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py`, `python/sglang/srt/layers/quark_utils.py`, `python/sglang/srt/model_executor/model_runner.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #18182 - [AMD][Quantization] Online MXFP4 quantization 2/N - FP8 to MXFP4 requantization on AMD GPUs
 
@@ -1853,29 +1869,6 @@ diff -- python/sglang/srt/layers/quantization/quark/utils.py
   - runtime: `python/sglang/srt/layers/quantization/quark/utils.py` modified +15/-5
 - Risk and verification: The diff ships test coverage in `test/registered/unit/layers/quantization/test_quark_utils.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
-### PR #41464 - [AMD] Fix GLM-5.3 quark MoE MI35x test runner config
-
-- Link: https://github.com/sgl-project/sglang/pull/41464
-- Status/date: merged / 2026-09-29
-- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py`; associated commits `05817a40c98a`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +2/-0, 10 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py` modified +2/-0 (2 lines); hunks: -49,7 +49,9 @@ def setUpClass(cls):; symbols: setUpClass, touching `setUpClass`.
-- Code diff details:
-  - `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py` modified +2/-0 (2 lines); hunks: -49,7 +49,9 @@ def setUpClass(cls):; symbols: setUpClass
-- Key code excerpts:
-
-```diff
-diff -- test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py
-@@ -49,7 +49,9 @@ def setUpClass(cls):
-+                is_gated=True,
-+                gemm1_beta=None,
-```
-
-- Extracted files (not manually reviewed):
-  - tests: `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py` modified +2/-0
-- Risk and verification: The diff ships test coverage in `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #28734 - [AMD] Fix Load and Inference of MLA models with Quark PTPC FP8 attention on ROCm
 
 - Link: https://github.com/sgl-project/sglang/pull/28734
@@ -1934,6 +1927,29 @@ diff -- python/sglang/srt/models/mixtral.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/mixtral.py` modified +1/-0
 - Risk and verification: The diff ships test coverage in `test/registered/moe/test_triton_fused_moe.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #41464 - [AMD] Fix GLM-5.3 quark MoE MI35x test runner config
+
+- Link: https://github.com/sgl-project/sglang/pull/41464
+- Status/date: merged / 2026-09-29
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py`; associated commits `05817a40c98a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +2/-0, 10 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py` modified +2/-0 (2 lines); hunks: -49,7 +49,9 @@ def setUpClass(cls):; symbols: setUpClass, touching `setUpClass`.
+- Code diff details:
+  - `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py` modified +2/-0 (2 lines); hunks: -49,7 +49,9 @@ def setUpClass(cls):; symbols: setUpClass
+- Key code excerpts:
+
+```diff
+diff -- test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py
+@@ -49,7 +49,9 @@ def setUpClass(cls):
++                is_gated=True,
++                gemm1_beta=None,
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py` modified +2/-0
+- Risk and verification: The diff ships test coverage in `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #41807 - [Fix] Shard MoE WNA16 and Quark INT4-FP8 weights by the MoE placement
 
@@ -2028,6 +2044,487 @@ diff -- python/sglang/srt/layers/quantization/quark/quark.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/layers/quantization/quark/quark.py` modified +9/-0
 - Risk and verification: The diff ships test coverage in `test/registered/unit/models/test_glm5_next_bfg_fusion.py`, `test/registered/unit/models/test_shared_experts_fusion_gates.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #34540 - [AMD] Fix Quark W4A4 MXFP4 MoE clamped-SwiGLU on the AITER path
+
+- Link: https://github.com/sgl-project/sglang/pull/34540
+- Status/date: merged / 2026-10-07
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py`; associated commits `c0df52be2d96`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +144/-1, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py` added +138/-0 (138 lines); `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +6/-1 (7 lines).
+- Code diff details:
+  - `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py` added +138/-0 (138 lines)
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +6/-1 (7 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py` added +138/-0
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +6/-1
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #41134 - [AMD] Small-M W8A8 FP8 projection GEMM for Qwen3.5 AttnFP8 on gfx950
+
+- Link: https://github.com/sgl-project/sglang/pull/41134
+- Status/date: merged / 2026-10-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8.py`; associated commits `33883a5fa3c3`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 9 files, +607/-12, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8.py` modified +15/-1 (16 lines).
+- Code diff details:
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8.py` modified +15/-1 (16 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8.py` modified +15/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #31054 - [AMD] Support Quark DeepSeek-V4-MXFP4 checkpoints on the DSV4 stack, enabling shared-expert fusion and MTP
+
+- Link: https://github.com/sgl-project/sglang/pull/31054
+- Status/date: merged / 2026-10-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/quark.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_config.py`; associated commits `3c1703d2ffdd`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +266/-7, 367 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/layers/quantization/test_quark_config.py` modified +149/-0 (149 lines); hunks: -399,6 +399,85 @@ def test_unmatched_layer_still_uses_global_quark_config(self):; -459,5 +538,75 @@ def test_apply_forwards_clamp_separated_layout_and_padding(...; symbols: test_unmatched_layer_still_uses_global_quark_config, TestDeepseekV4QuarkMapping, _config_for, test_only_draft_vetoes_fusion_on_fp8_mtp_shared_experts, touching `test_unmatched_layer_still_uses_global_quark_config, TestDeepseekV4QuarkMapping, _config_for`; `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +40/-0 (40 lines); hunks: -59,6 +59,42; -220,6 +256,10 @@ def create_weights(; symbols: _pad_tp_chunks, _rank_chunk_padding_loader, loader, create_weights, touching `_pad_tp_chunks, _rank_chunk_padding_loader, loader`; `python/sglang/srt/layers/quantization/quark/quark.py` modified +28/-7 (35 lines); hunks: -282,6 +282,10 @@ def _build_excluded_fp8_config(config: Dict[str, Any]) -> O...; -381,9 +385,15 @@ def apply_weight_name_mapper(self, hf_to_sglang_mapper):; symbols: _build_excluded_fp8_config, apply_weight_name_mapper, can_fuse_shared_expert, touching `_build_excluded_fp8_config, apply_weight_name_mapper, can_fuse_shared_expert`.
+- Code diff details:
+  - `test/registered/unit/layers/quantization/test_quark_config.py` modified +149/-0 (149 lines); hunks: -399,6 +399,85 @@ def test_unmatched_layer_still_uses_global_quark_config(self):; -459,5 +538,75 @@ def test_apply_forwards_clamp_separated_layout_and_padding(...; symbols: test_unmatched_layer_still_uses_global_quark_config, TestDeepseekV4QuarkMapping, _config_for, test_only_draft_vetoes_fusion_on_fp8_mtp_shared_experts
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +40/-0 (40 lines); hunks: -59,6 +59,42; -220,6 +256,10 @@ def create_weights(; symbols: _pad_tp_chunks, _rank_chunk_padding_loader, loader, create_weights
+  - `python/sglang/srt/layers/quantization/quark/quark.py` modified +28/-7 (35 lines); hunks: -282,6 +282,10 @@ def _build_excluded_fp8_config(config: Dict[str, Any]) -> O...; -381,9 +385,15 @@ def apply_weight_name_mapper(self, hf_to_sglang_mapper):; symbols: _build_excluded_fp8_config, apply_weight_name_mapper, can_fuse_shared_expert
+- Key code excerpts:
+
+```diff
+diff -- test/registered/unit/layers/quantization/test_quark_config.py
+@@ -399,6 +399,85 @@ def test_unmatched_layer_still_uses_global_quark_config(self):
++class TestDeepseekV4QuarkMapping(CustomTestCase):
++    """amd/DeepSeek-V4-*-MXFP4 layout: MXFP4 experts everywhere, but the MTP
++    block keeps FP8-block shared experts; specs are keyed by checkpoint names."""
++    _HF_CONFIG = SimpleNamespace(quantization_config={"quant_method": "quark"})
++    _FP8 = TestQuarkPerLayerBlockFp8._BLOCK_FP8_CONFIG
++    _MXFP4 = {
+diff -- python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py
+@@ -59,6 +59,42 @@
++def _pad_tp_chunks(
++    loaded_weight: torch.Tensor, *, dim: int, tp_size: int, padded: int
++) -> torch.Tensor:
++    """Zero-pad each of the tp_size equal chunks of loaded_weight along dim to padded."""
++    real = loaded_weight.shape[dim] // tp_size
++    if real == padded:
+diff -- python/sglang/srt/layers/quantization/quark/quark.py
+@@ -282,6 +282,10 @@ def _build_excluded_fp8_config(config: Dict[str, Any]) -> Optional["Fp8Config"]:
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/layers/quantization/test_quark_config.py` modified +149/-0
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +40/-0; `python/sglang/srt/layers/quantization/quark/quark.py` modified +28/-7
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layers/quantization/test_quark_config.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #41980 - [AMD] Recalibrate test_quark_mxfp4 GSM8K thresholds to observed MI355X noise
+
+- Link: https://github.com/sgl-project/sglang/pull/41980
+- Status/date: merged / 2026-10-12
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/quantization/test_quark_mxfp4.py`; associated commits `7224fce1b5e4`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 1 files, +5/-4, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/e2e/quantization/test_quark_mxfp4.py` modified +5/-4 (9 lines).
+- Code diff details:
+  - `test/registered/e2e/quantization/test_quark_mxfp4.py` modified +5/-4 (9 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/e2e/quantization/test_quark_mxfp4.py` modified +5/-4
+- Risk and verification: The selected diff files include tests in `test/registered/e2e/quantization/test_quark_mxfp4.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #45365 - [Fix] [AMD] gpt-oss: support EP for gfx1250 W4A8 MXFP4 MoE
+
+- Link: https://github.com/sgl-project/sglang/pull/45365
+- Status/date: merged / 2026-10-20
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py`; associated commits `89860fbd2e3c`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +123/-8, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` modified +17/-0 (17 lines).
+- Code diff details:
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` modified +17/-0 (17 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` modified +17/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #44993 - [Refactor] moe: Derive layer contracts from the selected quant method
+
+- Link: https://github.com/sgl-project/sglang/pull/44993
+- Status/date: merged / 2026-10-20
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/quark.py`, `python/sglang/srt/models/mixtral.py`; associated commits `4f8f06faf3ac`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 95 files, +2599/-372, 4583 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark/quark.py` modified +3/-0 (3 lines); hunks: -1180,6 +1180,9 @@ def create_moe_runner(; symbols: create_moe_runner, get_moe_runner_backend, apply, touching `create_moe_runner, get_moe_runner_backend, apply`; `python/sglang/srt/models/mixtral.py` modified +1/-0 (1 lines); hunks: -107,6 +107,7 @@ def __init__(; symbols: __init__, forward, touching `__init__, forward`.
+- Code diff details:
+  - `python/sglang/srt/layers/quantization/quark/quark.py` modified +3/-0 (3 lines); hunks: -1180,6 +1180,9 @@ def create_moe_runner(; symbols: create_moe_runner, get_moe_runner_backend, apply
+  - `python/sglang/srt/models/mixtral.py` modified +1/-0 (1 lines); hunks: -107,6 +107,7 @@ def __init__(; symbols: __init__, forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/layers/quantization/quark/quark.py
+@@ -1180,6 +1180,9 @@ def create_moe_runner(
++    def get_moe_runner_backend(self, layer):
++        return layer.scheme.get_moe_runner_backend(layer)
+diff -- python/sglang/srt/models/mixtral.py
+@@ -107,6 +107,7 @@ def __init__(
++        self.topk.bind_runner_backend(self.experts.runner_backend)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/quantization/quark/quark.py` modified +3/-0; `python/sglang/srt/models/mixtral.py` modified +1/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/quantization/quark/quark.py`, `python/sglang/srt/models/mixtral.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #39598 - [Perf] [AMD] quark: Add opt-in AITER ASM FP4 GEMM for Quark dense linear
+
+- Link: https://github.com/sgl-project/sglang/pull/39598
+- Status/date: merged / 2026-10-21
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4.py`, `test/registered/unit/layers/quantization/test_quark_mxfp4_asm.py`; associated commits `6e98c84c601a`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 3 files, +328/-0, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4.py` modified +204/-0 (204 lines); `test/registered/unit/layers/quantization/test_quark_mxfp4_asm.py` added +121/-0 (121 lines).
+- Code diff details:
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4.py` modified +204/-0 (204 lines)
+  - `test/registered/unit/layers/quantization/test_quark_mxfp4_asm.py` added +121/-0 (121 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4.py` modified +204/-0
+  - tests: `test/registered/unit/layers/quantization/test_quark_mxfp4_asm.py` added +121/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layers/quantization/test_quark_mxfp4_asm.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #40776 - [Fix] [AMD] Quark: fix Quark block-FP8 loading in DeepSeek loader
+
+- Link: https://github.com/sgl-project/sglang/pull/40776
+- Status/date: merged / 2026-10-23
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/unit/models/test_deepseek_quark_block_fp8_loading.py`; associated commits `9d7ad308bdbb`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +232/-17, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/models/test_deepseek_quark_block_fp8_loading.py` added +187/-0 (187 lines); `python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py` modified +45/-17 (62 lines).
+- Code diff details:
+  - `test/registered/unit/models/test_deepseek_quark_block_fp8_loading.py` added +187/-0 (187 lines)
+  - `python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py` modified +45/-17 (62 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/models/test_deepseek_quark_block_fp8_loading.py` added +187/-0
+  - runtime: `python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py` modified +45/-17
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_deepseek_quark_block_fp8_loading.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #41899 - [Perf] [AMD] quark/Qwen3.8: Quantize the BF16 shared expert of Quark MXFP4 checkpoints to MXFP4 while loading for shared-expert fusion
+
+- Link: https://github.com/sgl-project/sglang/pull/41899
+- Status/date: merged / 2026-10-26
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/quark.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_config.py`, `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py`; associated commits `0cd2a63b3634`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 9 files, +1470/-19, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/layers/quantization/test_quark_config.py` modified +546/-3 (549 lines); `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py` added +474/-0 (474 lines); `python/sglang/srt/layers/quantization/quark/quark.py` modified +211/-7 (218 lines); `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +52/-0 (52 lines).
+- Code diff details:
+  - `test/registered/unit/layers/quantization/test_quark_config.py` modified +546/-3 (549 lines)
+  - `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py` added +474/-0 (474 lines)
+  - `python/sglang/srt/layers/quantization/quark/quark.py` modified +211/-7 (218 lines)
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +52/-0 (52 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/layers/quantization/test_quark_config.py` modified +546/-3; `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py` added +474/-0
+  - runtime: `python/sglang/srt/layers/quantization/quark/quark.py` modified +211/-7; `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +52/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layers/quantization/test_quark_config.py`, `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #45802 - [Fix] [AMD] quark: Skip no-copy loads after MXFP4 quantization
+
+- Link: https://github.com/sgl-project/sglang/pull/45802
+- Status/date: merged / 2026-10-29
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py`; associated commits `de6c211a4905`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +53/-11, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py` modified +50/-11 (61 lines); `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +3/-0 (3 lines).
+- Code diff details:
+  - `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py` modified +50/-11 (61 lines)
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +3/-0 (3 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py` modified +50/-11
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +3/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #41389 - [Feat] [AMD] Quark: Run Quark MXFP4 MoE as W4A16 via triton_kernels on RDNA (gfx1151)
+
+- Link: https://github.com/sgl-project/sglang/pull/41389
+- Status/date: merged / 2026-10-29
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`; associated commits `2c6b95e035e8`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 1 files, +109/-1, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +109/-1 (110 lines).
+- Code diff details:
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +109/-1 (110 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +109/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #46800 - [Fix] [AMD] quark: Keep MXFP8 shared experts out of the MXFP4 fused slot on dense-first models
+
+- Link: https://github.com/sgl-project/sglang/pull/46800
+- Status/date: merged / 2026-10-30
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/quark.py`, `test/registered/unit/layers/quantization/test_quark_config.py`; associated commits `16a3bf3d9db7`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 5 files, +245/-7, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/layers/quantization/test_quark_config.py` modified +94/-0 (94 lines); `python/sglang/srt/layers/quantization/quark/quark.py` modified +30/-6 (36 lines).
+- Code diff details:
+  - `test/registered/unit/layers/quantization/test_quark_config.py` modified +94/-0 (94 lines)
+  - `python/sglang/srt/layers/quantization/quark/quark.py` modified +30/-6 (36 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/layers/quantization/test_quark_config.py` modified +94/-0
+  - runtime: `python/sglang/srt/layers/quantization/quark/quark.py` modified +30/-6
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layers/quantization/test_quark_config.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #47408 - [Fix] [AMD] quark: Fix the EP>1 crash in the Quark MXFP4 W4A16 MoE path and restrict it to gfx1151
+
+- Link: https://github.com/sgl-project/sglang/pull/47408
+- Status/date: merged / 2026-10-31
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py`; associated commits `fb3396260545`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 3 files, +209/-14, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` added +168/-0 (168 lines); `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +38/-14 (52 lines).
+- Code diff details:
+  - `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` added +168/-0 (168 lines)
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +38/-14 (52 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` added +168/-0
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +38/-14
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #37367 - [Perf] [AMD] moe: Resolve MoRI dispatch from the AITER activation contract
+
+- Link: https://github.com/sgl-project/sglang/pull/37367
+- Status/date: merged / 2026-10-31
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py`; associated commits `ef4f3f1151f1`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 6 files, +252/-17, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +19/-2 (21 lines); `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` modified +10/-1 (11 lines).
+- Code diff details:
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +19/-2 (21 lines)
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` modified +10/-1 (11 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +19/-2; `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` modified +10/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #45332 - [Fix] [AMD] quark: Load MXFP4 MoE checkpoints on gfx95 and gfx1250 without SGLANG_USE_AITER
+
+- Link: https://github.com/sgl-project/sglang/pull/45332
+- Status/date: merged / 2026-11-02
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_config.py`; associated commits `e0c7992d0d48`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +74/-1, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/layers/quantization/test_quark_config.py` modified +69/-0 (69 lines); `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +5/-1 (6 lines).
+- Code diff details:
+  - `test/registered/unit/layers/quantization/test_quark_config.py` modified +69/-0 (69 lines)
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +5/-1 (6 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/layers/quantization/test_quark_config.py` modified +69/-0
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +5/-1
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layers/quantization/test_quark_config.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #41639 - [Feat] [AMD] moe: Add native GLM MXFP4 Triton Gluon backend
+
+- Link: https://github.com/sgl-project/sglang/pull/41639
+- Status/date: merged / 2026-11-02
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`; associated commits `f6127bf96ead`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 26 files, +7546/-14, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +16/-3 (19 lines).
+- Code diff details:
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +16/-3 (19 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +16/-3
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #47695 - [Feat] [AMD] quark: Quark int4 W4A16 on ROCm, and gfx1151 kernels for Strix Halo decode and prefill
+
+- Link: https://github.com/sgl-project/sglang/pull/47695
+- Status/date: merged / 2026-11-07
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/quark.py`, `python/sglang/srt/layers/quantization/quark/schemes/__init__.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a16_int4.py`; associated commits `92b1d7be5fbd`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 20 files, +2320/-33, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a16_int4.py` added +181/-0 (181 lines); `python/sglang/srt/layers/quantization/quark/quark.py` modified +29/-0 (29 lines); `python/sglang/srt/layers/quantization/quark/schemes/__init__.py` modified +2/-0 (2 lines).
+- Code diff details:
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a16_int4.py` added +181/-0 (181 lines)
+  - `python/sglang/srt/layers/quantization/quark/quark.py` modified +29/-0 (29 lines)
+  - `python/sglang/srt/layers/quantization/quark/schemes/__init__.py` modified +2/-0 (2 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a16_int4.py` added +181/-0; `python/sglang/srt/layers/quantization/quark/quark.py` modified +29/-0; `python/sglang/srt/layers/quantization/quark/schemes/__init__.py` modified +2/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a16_int4.py`, `python/sglang/srt/layers/quantization/quark/quark.py`, `python/sglang/srt/layers/quantization/quark/schemes/__init__.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #47908 - [Fix] [AMD] quark: Match aiter's column-major scale layout in the MXFP4 quant fake
+
+- Link: https://github.com/sgl-project/sglang/pull/47908
+- Status/date: merged / 2026-11-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4.py`, `test/registered/unit/layers/quantization/test_quark_mxfp4_asm.py`; associated commits `33db33f2e363`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +23/-4, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/layers/quantization/test_quark_mxfp4_asm.py` modified +20/-2 (22 lines); `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4.py` modified +3/-2 (5 lines).
+- Code diff details:
+  - `test/registered/unit/layers/quantization/test_quark_mxfp4_asm.py` modified +20/-2 (22 lines)
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4.py` modified +3/-2 (5 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/layers/quantization/test_quark_mxfp4_asm.py` modified +20/-2
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4.py` modified +3/-2
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layers/quantization/test_quark_mxfp4_asm.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #47585 - [Fix] [AMD] quark: Widen the Quark MXFP4 W4A16 MoE gate to consumer RDNA and fail clearly without aiter
+
+- Link: https://github.com/sgl-project/sglang/pull/47585
+- Status/date: merged / 2026-11-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py`; associated commits `4a5c6b8f632f`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +27/-12, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +16/-8 (24 lines); `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` modified +11/-4 (15 lines).
+- Code diff details:
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +16/-8 (24 lines)
+  - `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` modified +11/-4 (15 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +16/-8
+  - tests: `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` modified +11/-4
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #47398 - [Feat] [AMD] gpt-oss: Mixed W4A8 MoE on gfx1250, Gluon below a token count and FlyDSL above
+
+- Link: https://github.com/sgl-project/sglang/pull/47398
+- Status/date: merged / 2026-11-10
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py`; associated commits `4e864477f85c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +772/-39, 962 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` modified +126/-32 (158 lines); hunks: -58,6 +58,10; -257,7 +261,9 @@ def _process_weights_gfx1250(self, layer: torch.nn.Module) -...; symbols: QuarkW4A8MXFp4MoE, __init__, _process_weights_gfx1250, apply_weights, touching `QuarkW4A8MXFp4MoE, __init__, _process_weights_gfx1250`.
+- Code diff details:
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` modified +126/-32 (158 lines); hunks: -58,6 +58,10; -257,7 +261,9 @@ def _process_weights_gfx1250(self, layer: torch.nn.Module) -...; symbols: QuarkW4A8MXFp4MoE, __init__, _process_weights_gfx1250, apply_weights
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py
+@@ -58,6 +58,10 @@
++    # gfx1250 routes inside apply_weights from the raw router logits (aiter
++    # routing for gluon/triton, torch top-k for FlyDSL), so the model may bypass TopK.
++    routes_from_router_logits = _use_gfx1250_w4a8
+@@ -257,7 +261,9 @@ def _process_weights_gfx1250(self, layer: torch.nn.Module) -> None:
++            FLYDSL_ENABLED,
++            prepare_w4a8_gfx1250_flydsl_weights,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` modified +126/-32
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #49660 - [Refactor] moe: Remove the triton_kernel MoE runner backend
+
+- Link: https://github.com/sgl-project/sglang/pull/49660
+- Status/date: merged / 2026-11-11
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py`; associated commits `df4ec2e074b3`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 40 files, +90/-1546, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +21/-2 (23 lines); `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py` modified +0/-1 (1 lines).
+- Code diff details:
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +21/-2 (23 lines)
+  - `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py` modified +0/-1 (1 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +21/-2
+  - tests: `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py` modified +0/-1
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

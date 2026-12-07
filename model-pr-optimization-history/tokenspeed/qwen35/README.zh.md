@@ -21,15 +21,15 @@
 | --- | --- |
 | `python/tokenspeed/runtime/configs/qwen3_5_config.py` | [#485](https://github.com/lightseekorg/tokenspeed/pull/485) |
 | `python/tokenspeed/runtime/configs/qwen3_5_text_base_config.py` | [#485](https://github.com/lightseekorg/tokenspeed/pull/485) |
-| `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py` | [#1096](https://github.com/lightseekorg/tokenspeed/pull/1096) |
-| `python/tokenspeed/runtime/models/qwen3_5.py` | [#196](https://github.com/lightseekorg/tokenspeed/pull/196), [#198](https://github.com/lightseekorg/tokenspeed/pull/198), [#217](https://github.com/lightseekorg/tokenspeed/pull/217), [#228](https://github.com/lightseekorg/tokenspeed/pull/228), [#354](https://github.com/lightseekorg/tokenspeed/pull/354), [#429](https://github.com/lightseekorg/tokenspeed/pull/429), [#485](https://github.com/lightseekorg/tokenspeed/pull/485), [#510](https://github.com/lightseekorg/tokenspeed/pull/510), [#766](https://github.com/lightseekorg/tokenspeed/pull/766), [#828](https://github.com/lightseekorg/tokenspeed/pull/828), [#928](https://github.com/lightseekorg/tokenspeed/pull/928), [#1713](https://github.com/lightseekorg/tokenspeed/pull/1713) |
-| `python/tokenspeed/runtime/models/qwen3_5_moe.py` | [#235](https://github.com/lightseekorg/tokenspeed/pull/235), [#433](https://github.com/lightseekorg/tokenspeed/pull/433), [#1713](https://github.com/lightseekorg/tokenspeed/pull/1713) |
-| `python/tokenspeed/runtime/models/qwen3_5_nextn.py` | [#217](https://github.com/lightseekorg/tokenspeed/pull/217), [#429](https://github.com/lightseekorg/tokenspeed/pull/429), [#582](https://github.com/lightseekorg/tokenspeed/pull/582), [#777](https://github.com/lightseekorg/tokenspeed/pull/777), [#828](https://github.com/lightseekorg/tokenspeed/pull/828) |
+| `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py` | [#1096](https://github.com/lightseekorg/tokenspeed/pull/1096), [#2356](https://github.com/lightseekorg/tokenspeed/pull/2356), [#2360](https://github.com/lightseekorg/tokenspeed/pull/2360), [#2385](https://github.com/lightseekorg/tokenspeed/pull/2385) |
+| `python/tokenspeed/runtime/models/qwen3_5.py` | [#32](https://github.com/lightseekorg/tokenspeed/pull/32), [#43](https://github.com/lightseekorg/tokenspeed/pull/43), [#196](https://github.com/lightseekorg/tokenspeed/pull/196), [#198](https://github.com/lightseekorg/tokenspeed/pull/198), [#228](https://github.com/lightseekorg/tokenspeed/pull/228), [#354](https://github.com/lightseekorg/tokenspeed/pull/354), [#429](https://github.com/lightseekorg/tokenspeed/pull/429), [#485](https://github.com/lightseekorg/tokenspeed/pull/485), [#510](https://github.com/lightseekorg/tokenspeed/pull/510), [#766](https://github.com/lightseekorg/tokenspeed/pull/766), [#828](https://github.com/lightseekorg/tokenspeed/pull/828), [#928](https://github.com/lightseekorg/tokenspeed/pull/928), ... (19 total) |
+| `python/tokenspeed/runtime/models/qwen3_5_moe.py` | [#235](https://github.com/lightseekorg/tokenspeed/pull/235), [#433](https://github.com/lightseekorg/tokenspeed/pull/433), [#1713](https://github.com/lightseekorg/tokenspeed/pull/1713), [#2098](https://github.com/lightseekorg/tokenspeed/pull/2098), [#2777](https://github.com/lightseekorg/tokenspeed/pull/2777), [#2825](https://github.com/lightseekorg/tokenspeed/pull/2825) |
+| `python/tokenspeed/runtime/models/qwen3_5_nextn.py` | [#429](https://github.com/lightseekorg/tokenspeed/pull/429), [#582](https://github.com/lightseekorg/tokenspeed/pull/582), [#777](https://github.com/lightseekorg/tokenspeed/pull/777), [#828](https://github.com/lightseekorg/tokenspeed/pull/828), [#2825](https://github.com/lightseekorg/tokenspeed/pull/2825), [#3426](https://github.com/lightseekorg/tokenspeed/pull/3426) |
 | `test/ci/eval/qwen3.5-122b-a10b-nvfp4-epd-1e1p2d-evalscope-ocr-bench.yaml` | [#549](https://github.com/lightseekorg/tokenspeed/pull/549) |
 | `test/ci/eval/qwen3.5-122b-a10b-nvfp4-evalscope-ocr-bench.yaml` | [#549](https://github.com/lightseekorg/tokenspeed/pull/549) |
-| `test/ci/eval/qwen3.5-35b-a3b-fp8-deepep-tp2dp2ep4-evalscope-gsm8k.yaml` | 无直接 PR 号提交 |
+| `test/ci/eval/qwen3.5-35b-a3b-fp8-deepep-tp2dp2ep4-evalscope-gsm8k.yaml` | 未匹配到收录的 PR |
 | `test/ci/eval/qwen3.5-397b-a17b-nvfp4-dp4ep4-evalscope-aime25.yaml` | [#776](https://github.com/lightseekorg/tokenspeed/pull/776) |
-| `test/ci/eval/qwen3.5-397b-a17b-nvfp4-evalscope-aime25.yaml` | [#776](https://github.com/lightseekorg/tokenspeed/pull/776) |
+| `test/ci/eval/qwen3.5-397b-a17b-nvfp4-evalscope-aime25.yaml` | [#43](https://github.com/lightseekorg/tokenspeed/pull/43), [#776](https://github.com/lightseekorg/tokenspeed/pull/776) |
 | `test/ci/eval/qwen3.5-397b-a17b-nvfp4-pd-1p1d-evalscope-aime25.yaml` | [#426](https://github.com/lightseekorg/tokenspeed/pull/426) |
 | `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic-b200-8gpu.yaml` | [#250](https://github.com/lightseekorg/tokenspeed/pull/250) |
 | `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic.yaml` | [#195](https://github.com/lightseekorg/tokenspeed/pull/195), [#229](https://github.com/lightseekorg/tokenspeed/pull/229), [#241](https://github.com/lightseekorg/tokenspeed/pull/241), [#245](https://github.com/lightseekorg/tokenspeed/pull/245), [#257](https://github.com/lightseekorg/tokenspeed/pull/257) |
@@ -39,42 +39,47 @@
 | `test/ci_system/serve_qwen35_122b_nvfp4_epd_1e1p2d.sh` | [#549](https://github.com/lightseekorg/tokenspeed/pull/549) |
 | `test/ci_system/serve_qwen35_397b_nvfp4_pd_1p1d.sh` | [#389](https://github.com/lightseekorg/tokenspeed/pull/389) |
 | `test/runtime/distributed/test_qwen35_epd_1e1p2d.py` | [#549](https://github.com/lightseekorg/tokenspeed/pull/549) |
-| `test/runtime/distributed/test_qwen35_pd_1p1d.py` | [#400](https://github.com/lightseekorg/tokenspeed/pull/400) |
-| `test/runtime/models/test_qwen35_vlm_e2e.py` | 无直接 PR 号提交 |
-| `test/runtime/models/test_qwen3_5_fused_qkvzba.py` | [#928](https://github.com/lightseekorg/tokenspeed/pull/928), [#1043](https://github.com/lightseekorg/tokenspeed/pull/1043) |
+| `test/runtime/models/test_qwen35_vlm_e2e.py` | 未匹配到收录的 PR |
+| `test/runtime/models/test_qwen3_5_ba_overlap.py` | 未匹配到收录的 PR |
+| `test/runtime/models/test_qwen3_5_fused_norm.py` | [#2098](https://github.com/lightseekorg/tokenspeed/pull/2098) |
+| `test/runtime/models/test_qwen3_5_loader.py` | [#3167](https://github.com/lightseekorg/tokenspeed/pull/3167) |
+| `test/runtime/models/test_qwen3_5_mega_moe.py` | [#2825](https://github.com/lightseekorg/tokenspeed/pull/2825) |
 | `test/runtime/models/test_qwen3_5_shared_expert_dp.py` | [#1713](https://github.com/lightseekorg/tokenspeed/pull/1713) |
 | `test/runtime/test_qwen35_gdn_replay.py` | [#1096](https://github.com/lightseekorg/tokenspeed/pull/1096) |
-| `test/runtime/test_qwen35_nextn_quantization.py` | 无直接 PR 号提交 |
+| `test/runtime/test_qwen35_nextn_quantization.py` | [#2825](https://github.com/lightseekorg/tokenspeed/pull/2825) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 30
-- 原文档显式引用补充 PR 数: 5
-- 当前文档总 PR 数: 35
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- Git 时间线核对至 [43493ad44cd7](https://github.com/lightseekorg/tokenspeed/commit/43493ad44cd7ae7246d04e2bff9548f9c23250df)（2026-12-07）
+- git 追溯 PR 数: 42
+- 原文档显式引用补充 PR 数: 7
+- 当前文档总 PR 数: 49
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
 | 日期 | PR | 状态 | 标题 | 主要文件 |
 | --- | --- | --- | --- | --- |
+| 2026-05-09 | [#32](https://github.com/lightseekorg/tokenspeed/pull/32) | merged | perf: optimize qwen3.5 runtime prepare cost | `python/tokenspeed/runtime/models/qwen3_5.py` |
+| 2026-05-10 | [#43](https://github.com/lightseekorg/tokenspeed/pull/43) | merged | eval: add qwen3.5 aime25 eval | `python/tokenspeed/runtime/models/qwen3_5.py`, `test/ci/eval/qwen3.5-397b-a17b-nvfp4-evalscope-aime25.yaml` |
 | 2026-05-19 | [#181](https://github.com/lightseekorg/tokenspeed/pull/181) | merged | feat(qwen3): add Qwen3 MoE causal LM support | `qwen3_moe.py`, `qwen3_moe_config.py`, HF utils, model tests |
 | 2026-05-20 | [#189](https://github.com/lightseekorg/tokenspeed/pull/189) | merged | Fix Qwen3 FP8 MoE activation scale layout | `ops/moe/triton.py`, `test_moe_triton.py` |
 | 2026-05-22 | [#196](https://github.com/lightseekorg/tokenspeed/pull/196) | merged | perf(qwen3.5): fuse q/k GemmaRMSNorm into one triton launch | `runtime/models/qwen3_5.py`, `test_layernorm.py` |
-| 2026-05-23 | [#198](https://github.com/lightseekorg/tokenspeed/pull/198) | merged | perf(qwen3.5): fuse attn_output_gate sigmoid+mul | `qwen3_5.py`, `activation/triton.py`, `test_activation.py` |
 | 2026-05-23 | [#195](https://github.com/lightseekorg/tokenspeed/pull/195) | merged | Add qwen3.5-397b-a17b nvfp4 perf CI task | `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic.yaml` |
+| 2026-05-23 | [#198](https://github.com/lightseekorg/tokenspeed/pull/198) | merged | perf(qwen3.5): fuse attn_output_gate sigmoid+mul | `qwen3_5.py`, `activation/triton.py`, `test_activation.py` |
 | 2026-05-23 | [#228](https://github.com/lightseekorg/tokenspeed/pull/228) | merged | Perf[Qwen3.5]: some kernel fuse optimizations. | `python/tokenspeed/runtime/models/qwen3_5.py` |
-| 2026-05-24 | [#235](https://github.com/lightseekorg/tokenspeed/pull/235) | merged | perf[Qwen3.5]: fuse small kernels in MoE block. | `python/tokenspeed/runtime/models/qwen3_5_moe.py` |
 | 2026-05-24 | [#229](https://github.com/lightseekorg/tokenspeed/pull/229) | merged | perf(qwen3.5): reduce prefill memcpy sync and mamba update overhead | `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic.yaml`, `python/tokenspeed/runtime/layers/attention/backends/hybrid_linear_attn.py`, `python/tokenspeed/runtime/layers/attention/linear/mamba_state_scatter_triton.py` |
+| 2026-05-24 | [#235](https://github.com/lightseekorg/tokenspeed/pull/235) | merged | perf[Qwen3.5]: fuse small kernels in MoE block. | `python/tokenspeed/runtime/models/qwen3_5_moe.py` |
 | 2026-05-24 | [#241](https://github.com/lightseekorg/tokenspeed/pull/241) | merged | chore(qwen3.5): adjust qwen perf tps threshold | `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic.yaml` |
 | 2026-05-25 | [#245](https://github.com/lightseekorg/tokenspeed/pull/245) | merged | ci(perf-qwen3.5-agentic): route to gb200-4gpu-perf runner | `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic.yaml` |
 | 2026-05-25 | [#250](https://github.com/lightseekorg/tokenspeed/pull/250) | merged | ci(perf): add Qwen3.5-NVFP4 agentic perf on b200-8gpu | `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic-b200-8gpu.yaml` |
-| 2026-05-28 | [#264](https://github.com/lightseekorg/tokenspeed/pull/264) | merged | ci(perf): add 1m perf bench for qwen3.5 | `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-longctx.yaml` |
 | 2026-05-28 | [#217](https://github.com/lightseekorg/tokenspeed/pull/217) | merged | perf(Spec Decode): skip dead-position compute in draft catch-up step(decode) | `python/tokenspeed/runtime/models/qwen3_5.py` |
+| 2026-05-28 | [#264](https://github.com/lightseekorg/tokenspeed/pull/264) | merged | ci(perf): add 1m perf bench for qwen3.5 | `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-longctx.yaml` |
 | 2026-05-29 | [#257](https://github.com/lightseekorg/tokenspeed/pull/257) | merged | ci(perf): add qwen3.5 agentic perf ci bs16 case | `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic.yaml` |
 | 2026-06-01 | [#309](https://github.com/lightseekorg/tokenspeed/pull/309) | merged | fix(dp): fix qwen 3.5 data parallel bug | `comm_manager.py`, `vocab_parallel_embedding.py` |
-| 2026-06-09 | [#400](https://github.com/lightseekorg/tokenspeed/pull/400) | merged | ci(qwen3.5): add qwen3.5 397b pd ci (1p1d) | PD YAML, distributed smoke test |
 | 2026-06-09 | [#389](https://github.com/lightseekorg/tokenspeed/pull/389) | merged | Add PD Qwen3.5 HTTP worker | `test/ci_system/serve_qwen35_397b_nvfp4_pd_1p1d.sh` |
+| 2026-06-09 | [#400](https://github.com/lightseekorg/tokenspeed/pull/400) | merged | ci(qwen3.5): add qwen3.5 397b pd ci (1p1d) | PD YAML, distributed smoke test |
 | 2026-06-11 | [#426](https://github.com/lightseekorg/tokenspeed/pull/426) | merged | Add Qwen3.5 PD AIME25 eval CI | `test/ci/eval/qwen3.5-397b-a17b-nvfp4-pd-1p1d-evalscope-aime25.yaml` |
 | 2026-06-13 | [#433](https://github.com/lightseekorg/tokenspeed/pull/433) | merged | perf(qwen3.5): use nvfp4_gemm_swiglu_nvfp4_quant in shared experts | `python/tokenspeed/runtime/models/qwen3_5_moe.py` |
 | 2026-06-17 | [#429](https://github.com/lightseekorg/tokenspeed/pull/429) | merged | refactor(spec-decode): simplify Qwen3.5 NextN attention path for #217 (2/3) | `python/tokenspeed/runtime/models/qwen3_5_nextn.py`, `python/tokenspeed/runtime/models/qwen3_5.py` |
@@ -93,8 +98,81 @@
 | 2026-08-11 | [#1043](https://github.com/lightseekorg/tokenspeed/pull/1043) | merged | [ci][stability] Stabilize Qwen3.5 performance guards | `test/runtime/models/test_qwen3_5_fused_qkvzba.py` |
 | 2026-08-15 | [#1096](https://github.com/lightseekorg/tokenspeed/pull/1096) | merged | feat: add Qwen3.5 GDN ReplaySSM | `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py`, `test/runtime/test_qwen35_gdn_replay.py` |
 | 2026-09-22 | [#1713](https://github.com/lightseekorg/tokenspeed/pull/1713) | merged | fix(qwen3.5 moe): shard Qwen shared experts over the MoE reduction group | `test/runtime/models/test_qwen3_5_shared_expert_dp.py`, `python/tokenspeed/runtime/models/qwen3_5_moe.py`, `python/tokenspeed/runtime/models/qwen3_5.py` |
+| 2026-10-09 | [#2098](https://github.com/lightseekorg/tokenspeed/pull/2098) | merged | perf(qwen3.5): fuse the layer norms with the next projection's FP8/NVFP4 quant | `test/runtime/models/test_qwen3_5_fused_norm.py`, `python/tokenspeed/runtime/models/qwen3_5.py`, `python/tokenspeed/runtime/models/qwen3_5_moe.py` |
+| 2026-10-12 | [#2233](https://github.com/lightseekorg/tokenspeed/pull/2233) | merged | fix(qwen3_omni, qwen3_5): start Qwen3-Omni and add deepstack to the residual | `python/tokenspeed/runtime/models/qwen3_5.py` |
+| 2026-10-13 | [#2303](https://github.com/lightseekorg/tokenspeed/pull/2303) | merged | perf(qwen3.5): hand the GDN backend its projection as row-strided views | `python/tokenspeed/runtime/models/qwen3_5.py` |
+| 2026-10-14 | [#2356](https://github.com/lightseekorg/tokenspeed/pull/2356) | merged | fix(cache): count a wide draft layer's K/V bytes in the Qwen3.5 padding allowance | `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py` |
+| 2026-10-15 | [#2360](https://github.com/lightseekorg/tokenspeed/pull/2360) | merged | perf(cache): give Qwen3.5 GDN state pages only their own planes | `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py` |
+| 2026-10-15 | [#2361](https://github.com/lightseekorg/tokenspeed/pull/2361) | merged | perf(qwen3.5): run the shared expert inline on ROCm | `python/tokenspeed/runtime/models/qwen3_5.py` |
+| 2026-10-16 | [#2385](https://github.com/lightseekorg/tokenspeed/pull/2385) | merged | perf(cache): pack Qwen3.5 conv windows into a free state segment | `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py` |
+| 2026-11-02 | [#2825](https://github.com/lightseekorg/tokenspeed/pull/2825) | merged | feat(moe): support Qwen3.5 NVFP4 MegaMoE | `test/runtime/models/test_qwen3_5_mega_moe.py`, `python/tokenspeed/runtime/models/qwen3_5_moe.py`, `python/tokenspeed/runtime/models/qwen3_5_nextn.py` |
+| 2026-11-07 | [#2777](https://github.com/lightseekorg/tokenspeed/pull/2777) | merged | perf(qwen3.5): fold the routed MoE finalize into the shared-expert gate add | `python/tokenspeed/runtime/models/qwen3_5_moe.py` |
+| 2026-11-08 | [#3167](https://github.com/lightseekorg/tokenspeed/pull/3167) | merged | refactor(models): load Qwen3.5 through the shared causal-LM loader | `python/tokenspeed/runtime/models/qwen3_5.py`, `test/runtime/models/test_qwen3_5_loader.py` |
+| 2026-11-09 | [#3229](https://github.com/lightseekorg/tokenspeed/pull/3229) | merged | refactor(models): share one forward and MLP builder across the Qwen3.5 decoder layers | `python/tokenspeed/runtime/models/qwen3_5.py` |
+| 2026-11-14 | [#3426](https://github.com/lightseekorg/tokenspeed/pull/3426) | merged | perf(spec): split a Qwen3.5 MTP extend round's draft into a K/V writer and decode steps | `python/tokenspeed/runtime/models/qwen3_5_nextn.py` |
 
 ## 逐 PR diff 审计卡
+
+### PR #32 - perf: optimize qwen3.5 runtime prepare cost
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/32
+- 状态/时间: merged / 2026-05-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/qwen3_5.py`；关联提交 `dabe3fbad4a6`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+630/-66，可读 patch 813 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/qwen3_5.py` modified +17/-20 (37 lines); hunks: -826,24 +826,14 @@ def __init__(; -887,10 +877,17 @@ def forward(; symbols: __init__, get_layer, forward，涉及 `__init__, get_layer, forward`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/qwen3_5.py` modified +17/-20 (37 lines); hunks: -826,24 +826,14 @@ def __init__(; -887,10 +877,17 @@ def forward(; symbols: __init__, get_layer, forward
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/qwen3_5.py
+@@ -826,24 +826,14 @@ def __init__(
+-        if self.mapping.attn.has_dp:
+-            self.embed_tokens = VocabParallelEmbedding(
+-                config.vocab_size,
+-                config.hidden_size,
+-                org_num_embeddings=config.vocab_size,
+-                tp_rank=self.mapping.attn.tp_rank,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/qwen3_5.py` modified +17/-20
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #43 - eval: add qwen3.5 aime25 eval
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/43
+- 状态/时间: merged / 2026-05-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/qwen3_5.py`, `test/ci/eval/qwen3.5-397b-a17b-nvfp4-evalscope-aime25.yaml`；关联提交 `268a7d7fbbf4`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+57/-0，可读 patch 72 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/qwen3_5.py` modified +2/-0 (2 lines); hunks: -468,6 +468,7 @@ def __init__(; -672,6 +673,7 @@ def __init__(; symbols: __init__，涉及 `__init__`；`test/ci/eval/qwen3.5-397b-a17b-nvfp4-evalscope-aime25.yaml` added +55/-0 (55 lines); hunks: -0,0 +1,55。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/qwen3_5.py` modified +2/-0 (2 lines); hunks: -468,6 +468,7 @@ def __init__(; -672,6 +673,7 @@ def __init__(; symbols: __init__
+  - `test/ci/eval/qwen3.5-397b-a17b-nvfp4-evalscope-aime25.yaml` added +55/-0 (55 lines); hunks: -0,0 +1,55
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/qwen3_5.py
+@@ -468,6 +468,7 @@ def __init__(
++                prefix=add_prefix("mlp", prefix.replace(".linear_attn", "")),
+@@ -672,6 +673,7 @@ def __init__(
++                prefix=add_prefix("mlp", prefix.replace(".self_attn", "")),
+diff -- test/ci/eval/qwen3.5-397b-a17b-nvfp4-evalscope-aime25.yaml
+@@ -0,0 +1,55 @@
++api_version: ci.tokenspeed.io/v1
++name: eval-qwen3.5-397b-a17b-nvfp4-aime25
++type: eval
++triggers:
++  - per-commit
++  - manual
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/qwen3_5.py` modified +2/-0
+  - tests: `test/ci/eval/qwen3.5-397b-a17b-nvfp4-evalscope-aime25.yaml` added +55/-0
+- 验证与风险: 选中的变更文件包含测试 `test/ci/eval/qwen3.5-397b-a17b-nvfp4-evalscope-aime25.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #181 - feat(qwen3): add Qwen3 MoE causal LM support
 
@@ -158,25 +236,6 @@
 - 已读文件: `python/tokenspeed/runtime/models/qwen3_5.py`, `tokenspeed-kernel/test/ops/test_layernorm.py`
 - 验证与风险: 这是 SGLang Qwen3.5/Gemma-style norm fusion 的直接竞品证据；需要在 SGLang loop 里同时看 launch 数、BF16 rounding 顺序和 q/k stride。
 
-### PR #198 - perf(qwen3.5): fuse attn_output_gate sigmoid+mul
-
-- 链接: https://github.com/lightseekorg/tokenspeed/pull/198
-- 状态/时间: merged / 2026-05-23
-- 反查来源: `git log --name-only -- <model-files>` 与 GitHub Pull Request files API。
-- 代码 diff 已读范围: 3 个文件，+234/-3，本地 patch 323 行。
-- 动机: Qwen3.5 `attn_output_gate` 原路径包含 reshape、sigmoid、mul，decode 阶段会表现成小 kernel 与一次 gate contiguous copy。
-- 实现要点: 新增 Triton `sigmoid_mul`，直接读取 `torch.chunk(q_gate, 2, dim=-1)` 产生的 3D strided gate view，并在 `self_attention` 里原地更新 `attn_output`。
-- 代码 diff 细节: 见上方已读范围和下方摘录，保留本卡审计到的文件级变化。
-- 关键代码摘录:
-
-```diff
--attn_output = attn_output * torch.sigmoid(gate)
-+sigmoid_mul(attn_output, gate)
-```
-
-- 已读文件: `python/tokenspeed/runtime/models/qwen3_5.py`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/activation/triton.py`, `tokenspeed-kernel/test/ops/test_activation.py`
-- 验证与风险: 对 SGLang 的启发是把 gate layout 当成 kernel API 的一部分测试；如果 SGLang profiler 表里出现 sigmoid/mul/copy 簇，这是优先候选融合。
-
 ### PR #195 - Add qwen3.5-397b-a17b nvfp4 perf CI task
 
 - 链接: https://github.com/lightseekorg/tokenspeed/pull/195
@@ -204,6 +263,25 @@ diff -- test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic.yaml
   - tests: `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic.yaml` added +98/-0
 - 验证与风险: diff 自带测试面 `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic.yaml`, `test/ci_system/pipeline.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
+### PR #198 - perf(qwen3.5): fuse attn_output_gate sigmoid+mul
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/198
+- 状态/时间: merged / 2026-05-23
+- 反查来源: `git log --name-only -- <model-files>` 与 GitHub Pull Request files API。
+- 代码 diff 已读范围: 3 个文件，+234/-3，本地 patch 323 行。
+- 动机: Qwen3.5 `attn_output_gate` 原路径包含 reshape、sigmoid、mul，decode 阶段会表现成小 kernel 与一次 gate contiguous copy。
+- 实现要点: 新增 Triton `sigmoid_mul`，直接读取 `torch.chunk(q_gate, 2, dim=-1)` 产生的 3D strided gate view，并在 `self_attention` 里原地更新 `attn_output`。
+- 代码 diff 细节: 见上方已读范围和下方摘录，保留本卡审计到的文件级变化。
+- 关键代码摘录:
+
+```diff
+-attn_output = attn_output * torch.sigmoid(gate)
++sigmoid_mul(attn_output, gate)
+```
+
+- 已读文件: `python/tokenspeed/runtime/models/qwen3_5.py`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/activation/triton.py`, `tokenspeed-kernel/test/ops/test_activation.py`
+- 验证与风险: 对 SGLang 的启发是把 gate layout 当成 kernel API 的一部分测试；如果 SGLang profiler 表里出现 sigmoid/mul/copy 簇，这是优先候选融合。
+
 ### PR #228 - Perf[Qwen3.5]: some kernel fuse optimizations.
 
 - 链接: https://github.com/lightseekorg/tokenspeed/pull/228
@@ -230,33 +308,6 @@ diff -- python/tokenspeed/runtime/models/qwen3_5.py
 - 提取文件（未人工审阅）:
   - runtime: `python/tokenspeed/runtime/models/qwen3_5.py` modified +86/-71
 - 验证与风险: diff 自带测试面 `tokenspeed-kernel/test/ops/test_layernorm.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
-
-### PR #235 - perf[Qwen3.5]: fuse small kernels in MoE block.
-
-- 链接: https://github.com/lightseekorg/tokenspeed/pull/235
-- 状态/时间: merged / 2026-05-24
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/qwen3_5_moe.py`；关联提交 `acf6ba45433b`
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+176/-17，可读 patch 245 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/qwen3_5_moe.py` modified +19/-15 (34 lines); hunks: -24,7 +24,7; -263,14 +263,6 @@ def _forward_tp(; symbols: _forward_tp, _forward_deepep，涉及 `_forward_tp, _forward_deepep`。
-- 代码 diff 细节:
-  - `python/tokenspeed/runtime/models/qwen3_5_moe.py` modified +19/-15 (34 lines); hunks: -24,7 +24,7; -263,14 +263,6 @@ def _forward_tp(; symbols: _forward_tp, _forward_deepep
-- 关键代码摘录:
-
-```diff
-diff -- python/tokenspeed/runtime/models/qwen3_5_moe.py
-@@ -24,7 +24,7 @@
--import torch.nn.functional as F
-+from tokenspeed_kernel.ops.activation.triton import fused_gate_sigmoid_mul_add
-@@ -263,14 +263,6 @@ def _forward_tp(
--                    if (
--                        hidden_states.shape[0] > 0
--                        and self.shared_expert_gate is not None
-```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/tokenspeed/runtime/models/qwen3_5_moe.py` modified +19/-15
-- 验证与风险: diff 自带测试面 `tokenspeed-kernel/test/ops/test_activation.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #229 - perf(qwen3.5): reduce prefill memcpy sync and mamba update overhead
 
@@ -299,6 +350,33 @@ diff -- python/tokenspeed/runtime/layers/attention/linear/mamba_state_scatter_tr
   - tests: `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic.yaml` modified +4/-4
   - runtime: `python/tokenspeed/runtime/layers/attention/backends/hybrid_linear_attn.py` modified +142/-47; `python/tokenspeed/runtime/layers/attention/linear/mamba_state_scatter_triton.py` modified +94/-6; `python/tokenspeed/runtime/layers/attention/backends/trtllm.py` modified +81/-6; `python/tokenspeed/runtime/execution/model_executor.py` modified +49/-20; `python/tokenspeed/runtime/layers/attention/linear/index.py` modified +47/-10; `python/tokenspeed/runtime/layers/attention/linear/causal_conv1d.py` modified +18/-21
 - 验证与风险: diff 自带测试面 `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #235 - perf[Qwen3.5]: fuse small kernels in MoE block.
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/235
+- 状态/时间: merged / 2026-05-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/qwen3_5_moe.py`；关联提交 `acf6ba45433b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+176/-17，可读 patch 245 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/qwen3_5_moe.py` modified +19/-15 (34 lines); hunks: -24,7 +24,7; -263,14 +263,6 @@ def _forward_tp(; symbols: _forward_tp, _forward_deepep，涉及 `_forward_tp, _forward_deepep`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/qwen3_5_moe.py` modified +19/-15 (34 lines); hunks: -24,7 +24,7; -263,14 +263,6 @@ def _forward_tp(; symbols: _forward_tp, _forward_deepep
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/qwen3_5_moe.py
+@@ -24,7 +24,7 @@
+-import torch.nn.functional as F
++from tokenspeed_kernel.ops.activation.triton import fused_gate_sigmoid_mul_add
+@@ -263,14 +263,6 @@ def _forward_tp(
+-                    if (
+-                        hidden_states.shape[0] > 0
+-                        and self.shared_expert_gate is not None
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/qwen3_5_moe.py` modified +19/-15
+- 验证与风险: diff 自带测试面 `tokenspeed-kernel/test/ops/test_activation.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #241 - chore(qwen3.5): adjust qwen perf tps threshold
 
@@ -373,33 +451,6 @@ diff -- test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic-b200-8gpu.yaml
   - tests: `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic-b200-8gpu.yaml` added +93/-0
 - 验证与风险: diff 自带测试面 `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic-b200-8gpu.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
-### PR #264 - ci(perf): add 1m perf bench for qwen3.5
-
-- 链接: https://github.com/lightseekorg/tokenspeed/pull/264
-- 状态/时间: merged / 2026-05-28
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-longctx.yaml`；关联提交 `6b792807c1c9`
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+353/-0，可读 patch 355 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-longctx.yaml` added +87/-0 (87 lines); hunks: -0,0 +1,87。
-- 代码 diff 细节:
-  - `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-longctx.yaml` added +87/-0 (87 lines); hunks: -0,0 +1,87
-- 关键代码摘录:
-
-```diff
-diff -- test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-longctx.yaml
-@@ -0,0 +1,87 @@
-+api_version: ci.tokenspeed.io/v1
-+name: perf-qwen3.5-397b-a17b-nvfp4-longctx
-+type: perf
-+triggers:
-+  - manual
-+runner:
-```
-
-- 提取文件（未人工审阅）:
-  - tests: `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-longctx.yaml` added +87/-0
-- 验证与风险: diff 自带测试面 `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-longctx.yaml`, `test/long_context_benchmark/tokenspeed/collect_outputs.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
-
 ### PR #217 - perf(Spec Decode): skip dead-position compute in draft catch-up step(decode)
 
 - 链接: https://github.com/lightseekorg/tokenspeed/pull/217
@@ -426,6 +477,33 @@ diff -- python/tokenspeed/runtime/models/qwen3_5.py
 - 提取文件（未人工审阅）:
   - runtime: `python/tokenspeed/runtime/models/qwen3_5.py` modified +7/-0
 - 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/distributed/comm_manager.py`, `python/tokenspeed/runtime/execution/context.py`, `python/tokenspeed/runtime/execution/drafter/eagle.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #264 - ci(perf): add 1m perf bench for qwen3.5
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/264
+- 状态/时间: merged / 2026-05-28
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-longctx.yaml`；关联提交 `6b792807c1c9`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+353/-0，可读 patch 355 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-longctx.yaml` added +87/-0 (87 lines); hunks: -0,0 +1,87。
+- 代码 diff 细节:
+  - `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-longctx.yaml` added +87/-0 (87 lines); hunks: -0,0 +1,87
+- 关键代码摘录:
+
+```diff
+diff -- test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-longctx.yaml
+@@ -0,0 +1,87 @@
++api_version: ci.tokenspeed.io/v1
++name: perf-qwen3.5-397b-a17b-nvfp4-longctx
++type: perf
++triggers:
++  - manual
++runner:
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-longctx.yaml` added +87/-0
+- 验证与风险: diff 自带测试面 `test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-longctx.yaml`, `test/long_context_benchmark/tokenspeed/collect_outputs.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #257 - ci(perf): add qwen3.5 agentic perf ci bs16 case
 
@@ -472,25 +550,6 @@ diff -- test/ci/perf/qwen3.5-397b-a17b-nvfp4-evalscope-agentic.yaml
 - 已读文件: `python/tokenspeed/runtime/distributed/comm_manager.py`, `python/tokenspeed/runtime/layers/vocab_parallel_embedding.py`
 - 验证与风险: SGLang 对齐 TokenSpeed DP/EP benchmark 时，应检查 vocab mask、padding token 和 TP/DP rank 对齐，不要只看 kernel profile。
 
-### PR #400 - ci(qwen3.5): add Qwen3.5 397B PD CI (1p1d)
-
-- 链接: https://github.com/lightseekorg/tokenspeed/pull/400
-- 状态/时间: merged / 2026-06-09
-- 反查来源: `git log --name-only -- <model-files>` 与 GitHub Pull Request files API。
-- 代码 diff 已读范围: 2 个文件，+169/-0，本地 patch 345 行。
-- 动机: TokenSpeed 把 `nvidia/Qwen3.5-397B-A17B-NVFP4` 的 prefill/decode disaggregation 变成固定 CI lane，避免 PD 路径只靠人工命令验证。
-- 实现要点: 新增 `test_qwen35_pd_1p1d.py`，启动 PD serve 脚本后通过 OpenAI `/v1/models` 和 `/v1/chat/completions` 做 smoke。
-- 代码 diff 细节: 见上方已读范围和下方摘录，保留本卡审计到的文件级变化。
-- 关键代码摘录:
-
-```diff
-+MODEL = os.environ.get("MODEL", "nvidia/Qwen3.5-397B-A17B-NVFP4")
-+pytest test/runtime/distributed/test_qwen35_pd_1p1d.py -v
-```
-
-- 已读文件: `test/ci/ut/qwen3.5-397b-a17b-nvfp4-pd-1p1d.yaml`, `test/runtime/distributed/test_qwen35_pd_1p1d.py`
-- 验证与风险: SGLang SOTA loop 若比较 PD/disagg 场景，需要把 TokenSpeed 的 1P1D lane 作为独立 workload，不应混到单体 serving 的公平对比里。
-
 ### PR #389 - Add PD Qwen3.5 HTTP worker
 
 - 链接: https://github.com/lightseekorg/tokenspeed/pull/389
@@ -517,6 +576,25 @@ diff -- test/ci_system/serve_qwen35_397b_nvfp4_pd_1p1d.sh
 - 提取文件（未人工审阅）:
   - tests: `test/ci_system/serve_qwen35_397b_nvfp4_pd_1p1d.sh` added +201/-0
 - 验证与风险: diff 自带测试面 `test/ci_system/pd_http_worker.py`, `test/ci_system/serve_qwen35_397b_nvfp4_pd_1p1d.sh`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #400 - ci(qwen3.5): add Qwen3.5 397B PD CI (1p1d)
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/400
+- 状态/时间: merged / 2026-06-09
+- 反查来源: `git log --name-only -- <model-files>` 与 GitHub Pull Request files API。
+- 代码 diff 已读范围: 2 个文件，+169/-0，本地 patch 345 行。
+- 动机: TokenSpeed 把 `nvidia/Qwen3.5-397B-A17B-NVFP4` 的 prefill/decode disaggregation 变成固定 CI lane，避免 PD 路径只靠人工命令验证。
+- 实现要点: 新增 `test_qwen35_pd_1p1d.py`，启动 PD serve 脚本后通过 OpenAI `/v1/models` 和 `/v1/chat/completions` 做 smoke。
+- 代码 diff 细节: 见上方已读范围和下方摘录，保留本卡审计到的文件级变化。
+- 关键代码摘录:
+
+```diff
++MODEL = os.environ.get("MODEL", "nvidia/Qwen3.5-397B-A17B-NVFP4")
++pytest test/runtime/distributed/test_qwen35_pd_1p1d.py -v
+```
+
+- 已读文件: `test/ci/ut/qwen3.5-397b-a17b-nvfp4-pd-1p1d.yaml`, `test/runtime/distributed/test_qwen35_pd_1p1d.py`
+- 验证与风险: SGLang SOTA loop 若比较 PD/disagg 场景，需要把 TokenSpeed 的 1P1D lane 作为独立 workload，不应混到单体 serving 的公平对比里。
 
 ### PR #426 - Add Qwen3.5 PD AIME25 eval CI
 
@@ -687,7 +765,6 @@ diff -- python/tokenspeed/runtime/configs/qwen3_5_text_base_config.py
 
 - 已读文件: `mm_encoder_attention.py`, `runtime/models/qwen3_5.py`, `qkv_rotary.py`, `test_qwen35_vlm_e2e.py`, `trtllm_fp8.py`
 - 验证与风险: 对 SGLang VLM/vision encoder 优化，优先检查 QKV split + rotary + V copy 是否已经融合；如果没有，TokenSpeed 这里是明确的竞品实现证据。
-
 
 ### PR #582 - ci: disable distributed_argmax on qwen3.5 MTP drafter
 
@@ -1039,6 +1116,367 @@ diff -- python/tokenspeed/runtime/models/qwen3_5.py
   - tests: `test/runtime/models/test_qwen3_5_shared_expert_dp.py` modified +71/-0
   - runtime: `python/tokenspeed/runtime/models/qwen3_5_moe.py` modified +13/-1; `python/tokenspeed/runtime/models/qwen3_5.py` modified +2/-0
 - 验证与风险: diff 自带测试面 `test/runtime/models/test_qwen3_5_shared_expert_dp.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #2098 - perf(qwen3.5): fuse the layer norms with the next projection's FP8/NVFP4 quant
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2098
+- 状态/时间: merged / 2026-10-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/qwen3_5.py`, `python/tokenspeed/runtime/models/qwen3_5_moe.py`, `test/runtime/models/test_qwen3_5_fused_norm.py`；关联提交 `908be89d1876`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 13 个文件，+1129/-65，可读 patch 1571 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/runtime/models/test_qwen3_5_fused_norm.py` added +380/-0 (380 lines); hunks: -0,0 +1,380; symbols: _norm_and_rows, _add_norm_against_forward, test_add_norm_with_fp8_matches_forward, test_add_norm_with_fp4_matches_forward，涉及 `_norm_and_rows, _add_norm_against_forward, test_add_norm_with_fp8_matches_forward`；`python/tokenspeed/runtime/models/qwen3_5.py` modified +103/-16 (119 lines); hunks: -170,6 +170,54 @@ def _gdn_in_proj_stacked_mapping(param_names) -> list:; -468,12 +516,20 @@ def fix_query_key_value_ordering(; symbols: _gdn_in_proj_stacked_mapping, _input_norm, _post_attn_norm, Qwen3_5GatedDeltaNet，涉及 `_gdn_in_proj_stacked_mapping, _input_norm, _post_attn_norm`；`python/tokenspeed/runtime/models/qwen3_5_moe.py` modified +19/-4 (23 lines); hunks: -215,13 +215,24 @@ def _uses_deep_gemm_fp8_mlp(self) -> bool:; -233,7 +244,7 @@ def forward(self, x):; symbols: _uses_deep_gemm_fp8_mlp, nvfp4_global_scale, forward, forward_prequantized，涉及 `_uses_deep_gemm_fp8_mlp, nvfp4_global_scale, forward`。
+- 代码 diff 细节:
+  - `test/runtime/models/test_qwen3_5_fused_norm.py` added +380/-0 (380 lines); hunks: -0,0 +1,380; symbols: _norm_and_rows, _add_norm_against_forward, test_add_norm_with_fp8_matches_forward, test_add_norm_with_fp4_matches_forward
+  - `python/tokenspeed/runtime/models/qwen3_5.py` modified +103/-16 (119 lines); hunks: -170,6 +170,54 @@ def _gdn_in_proj_stacked_mapping(param_names) -> list:; -468,12 +516,20 @@ def fix_query_key_value_ordering(; symbols: _gdn_in_proj_stacked_mapping, _input_norm, _post_attn_norm, Qwen3_5GatedDeltaNet
+  - `python/tokenspeed/runtime/models/qwen3_5_moe.py` modified +19/-4 (23 lines); hunks: -215,13 +215,24 @@ def _uses_deep_gemm_fp8_mlp(self) -> bool:; -233,7 +244,7 @@ def forward(self, x):; symbols: _uses_deep_gemm_fp8_mlp, nvfp4_global_scale, forward, forward_prequantized
+- 关键代码摘录:
+
+```diff
+diff -- test/runtime/models/test_qwen3_5_fused_norm.py
+@@ -0,0 +1,380 @@
++# Copyright (c) 2026 LightSeek Foundation
++#
++# Permission is hereby granted, free of charge, to any person obtaining a copy
++# of this software and associated documentation files (the "Software"), to deal
++# in the Software without restriction, including without limitation the rights
++# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+diff -- python/tokenspeed/runtime/models/qwen3_5.py
+@@ -170,6 +170,54 @@ def _gdn_in_proj_stacked_mapping(param_names) -> list:
++def _input_norm(
++    comm_manager: CommManager,
++    norm: GemmaRMSNorm,
++    hidden_states: torch.Tensor,
++    residual: torch.Tensor | None,
++    fp8_scale: torch.Tensor | None,
+diff -- python/tokenspeed/runtime/models/qwen3_5_moe.py
+@@ -215,13 +215,24 @@ def _uses_deep_gemm_fp8_mlp(self) -> bool:
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/runtime/models/test_qwen3_5_fused_norm.py` added +380/-0
+  - runtime: `python/tokenspeed/runtime/models/qwen3_5.py` modified +103/-16; `python/tokenspeed/runtime/models/qwen3_5_moe.py` modified +19/-4
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/models/test_qwen3_5_fused_norm.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #2233 - fix(qwen3_omni, qwen3_5): start Qwen3-Omni and add deepstack to the residual
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2233
+- 状态/时间: merged / 2026-10-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/qwen3_5.py`；关联提交 `86a23fae77a8`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+156/-6，可读 patch 215 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/qwen3_5.py` modified +4/-2 (6 lines); hunks: -1136,8 +1136,10 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/qwen3_5.py` modified +4/-2 (6 lines); hunks: -1136,8 +1136,10 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/qwen3_5.py
+@@ -1136,8 +1136,10 @@ def forward(
+-                hidden_states.add_(
+-                    input_deepstack_embeds[:, sep : sep + self.hidden_size]
++                # Add to the residual: under all-reduce fusion hidden_states is
++                # this rank's partial sum, which the next layer reduces.
++                residual = (
++                    residual + input_deepstack_embeds[:, sep : sep + self.hidden_size]
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/qwen3_5.py` modified +4/-2
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #2303 - perf(qwen3.5): hand the GDN backend its projection as row-strided views
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2303
+- 状态/时间: merged / 2026-10-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/qwen3_5.py`；关联提交 `d55917379e1b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 18 个文件，+393/-315，可读 patch 988 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/qwen3_5.py` modified +9/-139 (148 lines); hunks: -28,7 +28,6; -106,7 +105,6; symbols: __init__, forward, resolve_model, fused_qkvzba_split_reshape_cat_contiguous_kernel，涉及 `__init__, forward, resolve_model`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/qwen3_5.py` modified +9/-139 (148 lines); hunks: -28,7 +28,6; -106,7 +105,6; symbols: __init__, forward, resolve_model, fused_qkvzba_split_reshape_cat_contiguous_kernel
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/qwen3_5.py
+@@ -28,7 +28,6 @@
+-from tokenspeed_kernel.platform import pdl_enabled
+@@ -106,7 +105,6 @@
+-from tokenspeed.runtime.utils.triton import tl, triton
+@@ -377,7 +375,7 @@ def __init__(
+-            group_size=None,
++            group_size=self.head_v_dim,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/qwen3_5.py` modified +9/-139
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #2356 - fix(cache): count a wide draft layer's K/V bytes in the Qwen3.5 padding allowance
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2356
+- 状态/时间: merged / 2026-10-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py`；关联提交 `8f9a0a424ea1`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+97/-2，可读 patch 120 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py` modified +15/-1 (16 lines); hunks: -95,7 +95,21 @@ def max_padding_fraction(self) -> float:; symbols: max_padding_fraction，涉及 `max_padding_fraction`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py` modified +15/-1 (16 lines); hunks: -95,7 +95,21 @@ def max_padding_fraction(self) -> float:; symbols: max_padding_fraction
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py
+@@ -95,7 +95,21 @@ def max_padding_fraction(self) -> float:
+-        return 1.0 + 2.0 * self.num_draft_layers / num_full_attention
++        # A draft layer whose K/V bytes exceed a target attention layer's counts as several.
++        width = 1.0
++        if self.num_draft_layers:
++            target_bytes, draft_bytes = (
++                sum(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py` modified +15/-1
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #2360 - perf(cache): give Qwen3.5 GDN state pages only their own planes
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2360
+- 状态/时间: merged / 2026-10-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py`；关联提交 `c1885c0f0646`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+183/-76，可读 patch 365 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py` modified +61/-16 (77 lines); hunks: -26,18 +26,28; -72,12 +82,41 @@ def layer_types(self) -> tuple[str, ...]:; symbols: QwenGDNRecipe, layer_types, group_ids, _num_state_groups，涉及 `QwenGDNRecipe, layer_types, group_ids`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py` modified +61/-16 (77 lines); hunks: -26,18 +26,28; -72,12 +82,41 @@ def layer_types(self) -> tuple[str, ...]:; symbols: QwenGDNRecipe, layer_types, group_ids, _num_state_groups
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py
+@@ -26,18 +26,28 @@
+-    split_recurrent_state_groups,
+-    """Qwen3.5 full attention interleaved with GDN state.
+-    Draft (MTP) layers are full-attention continuation layers of the one big
+-    model, so they join the target's full-attention group.
++    """Qwen3.5 full attention interleaved with GDN state, sharing one cache arena.
++    Every group's page spans the whole parent block, so a parent is only fully
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py` modified +61/-16
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #2361 - perf(qwen3.5): run the shared expert inline on ROCm
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2361
+- 状态/时间: merged / 2026-10-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/qwen3_5.py`；关联提交 `6ce663a9ad60`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+7/-1，可读 patch 22 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/qwen3_5.py` modified +7/-1 (8 lines); hunks: -28,6 +28,7; -1035,7 +1036,12 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/qwen3_5.py` modified +7/-1 (8 lines); hunks: -28,6 +28,7; -1035,7 +1036,12 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/qwen3_5.py
+@@ -28,6 +28,7 @@
++from tokenspeed_kernel.platform import current_platform
+@@ -1035,7 +1036,12 @@ def __init__(
+-        alt_stream = torch.cuda.Stream()
++        # The shared expert overlaps the routed experts on this stream. In a
++        # ROCm HIP graph, each cross-stream edge costs microseconds of queue
++        # signaling; at decode the join alone idles the GPU for about 15 us
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/qwen3_5.py` modified +7/-1
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #2385 - perf(cache): pack Qwen3.5 conv windows into a free state segment
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2385
+- 状态/时间: merged / 2026-10-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py`；关联提交 `7db845c24842`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+57/-10，可读 patch 106 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py` modified +33/-8 (41 lines); hunks: -41,8 +41,10 @@ class QwenGDNRecipe(CacheRecipe):; -93,15 +95,38 @@ def group_ids(self) -> tuple[str, ...]:; symbols: QwenGDNRecipe, group_ids, _num_state_groups, _num_state_layers，涉及 `QwenGDNRecipe, group_ids, _num_state_groups`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py` modified +33/-8 (41 lines); hunks: -41,8 +41,10 @@ class QwenGDNRecipe(CacheRecipe):; -93,15 +95,38 @@ def group_ids(self) -> tuple[str, ...]:; symbols: QwenGDNRecipe, group_ids, _num_state_groups, _num_state_layers
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py
+@@ -41,8 +41,10 @@ class QwenGDNRecipe(CacheRecipe):
+-    many SSM states each, every conv window in a segment of its own that the
+-    KV group skips, so a state block carries no attention planes.
++    many SSM states each, so a state block carries no attention planes. Their
++    conv windows pack into the segments the states leave free, so a KV page
++    carries no state planes either; only when the states fill every segment
++    does each conv window take a plane of its own, which the KV group skips.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py` modified +33/-8
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #2825 - feat(moe): support Qwen3.5 NVFP4 MegaMoE
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2825
+- 状态/时间: merged / 2026-11-02
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/qwen3_5_moe.py`, `python/tokenspeed/runtime/models/qwen3_5_nextn.py`, `test/runtime/models/test_qwen3_5_mega_moe.py`, `test/runtime/test_qwen35_nextn_quantization.py`；关联提交 `fe58cfcd4b96`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 16 个文件，+1252/-110，可读 patch 1941 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/runtime/models/test_qwen3_5_mega_moe.py` added +209/-0 (209 lines); hunks: -0,0 +1,209; symbols: CPUExperts, __init__, forward, _cpu_topk，涉及 `CPUExperts, __init__, forward`；`python/tokenspeed/runtime/models/qwen3_5_moe.py` modified +86/-3 (89 lines); hunks: -66,7 +66,7; -300,6 +300,31 @@ def __init__(; symbols: __init__, forward，涉及 `__init__, forward`；`python/tokenspeed/runtime/models/qwen3_5_nextn.py` modified +10/-8 (18 lines); hunks: -166,7 +166,7 @@ def __init__(; -179,20 +179,22 @@ def __init__(; symbols: __init__, get_hot_token_id，涉及 `__init__, get_hot_token_id`；`test/runtime/test_qwen35_nextn_quantization.py` modified +134/-8 (142 lines); hunks: -4,8 +4,12; -15,6 +19,7; symbols: test_attention_dp_draft_lm_head_receives_quant_config, _EmbeddingOnlyDraft, __init__, _HeadOnlyTarget，涉及 `test_attention_dp_draft_lm_head_receives_quant_config, _EmbeddingOnlyDraft, __init__`。
+- 代码 diff 细节:
+  - `test/runtime/models/test_qwen3_5_mega_moe.py` added +209/-0 (209 lines); hunks: -0,0 +1,209; symbols: CPUExperts, __init__, forward, _cpu_topk
+  - `python/tokenspeed/runtime/models/qwen3_5_moe.py` modified +86/-3 (89 lines); hunks: -66,7 +66,7; -300,6 +300,31 @@ def __init__(; symbols: __init__, forward
+  - `python/tokenspeed/runtime/models/qwen3_5_nextn.py` modified +10/-8 (18 lines); hunks: -166,7 +166,7 @@ def __init__(; -179,20 +179,22 @@ def __init__(; symbols: __init__, get_hot_token_id
+  - `test/runtime/test_qwen35_nextn_quantization.py` modified +134/-8 (142 lines); hunks: -4,8 +4,12; -15,6 +19,7; symbols: test_attention_dp_draft_lm_head_receives_quant_config, _EmbeddingOnlyDraft, __init__, _HeadOnlyTarget
+- 关键代码摘录:
+
+```diff
+diff -- test/runtime/models/test_qwen3_5_mega_moe.py
+@@ -0,0 +1,209 @@
++# Copyright (c) 2026 LightSeek Foundation
++#
++# Permission is hereby granted, free of charge, to any person obtaining a copy
++# of this software and associated documentation files (the "Software"), to deal
++# in the Software without restriction, including without limitation the rights
++# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+diff -- python/tokenspeed/runtime/models/qwen3_5_moe.py
+@@ -66,7 +66,7 @@
+-from tokenspeed.runtime.utils.env import envs
++from tokenspeed.runtime.utils.env import envs, global_server_args_dict
+@@ -300,6 +300,31 @@ def __init__(
++        self.use_mega_moe = moe_backend.is_mega_moe()
++        if self.use_mega_moe:
++            if mapping.moe.ep_size <= 1:
+diff -- python/tokenspeed/runtime/models/qwen3_5_nextn.py
+@@ -166,7 +166,7 @@ def __init__(
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/runtime/models/test_qwen3_5_mega_moe.py` added +209/-0; `test/runtime/test_qwen35_nextn_quantization.py` modified +134/-8
+  - runtime: `python/tokenspeed/runtime/models/qwen3_5_moe.py` modified +86/-3; `python/tokenspeed/runtime/models/qwen3_5_nextn.py` modified +10/-8
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/models/test_qwen3_5_mega_moe.py`, `test/runtime/test_qwen35_nextn_quantization.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #2777 - perf(qwen3.5): fold the routed MoE finalize into the shared-expert gate add
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/2777
+- 状态/时间: merged / 2026-11-07
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/qwen3_5_moe.py`；关联提交 `8816affd9623`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+364/-2，可读 patch 432 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/qwen3_5_moe.py` modified +36/-2 (38 lines); hunks: -26,7 +26,11; -429,15 +433,45 @@ def _forward_tp(; symbols: _forward_tp，涉及 `_forward_tp`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/qwen3_5_moe.py` modified +36/-2 (38 lines); hunks: -26,7 +26,11; -429,15 +433,45 @@ def _forward_tp(; symbols: _forward_tp
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/qwen3_5_moe.py
+@@ -26,7 +26,11 @@
+-from tokenspeed_kernel.ops.activation.triton import fused_gate_sigmoid_mul_add
++from tokenspeed_kernel.ops.activation.triton import (
++    fused_gate_sigmoid_mul_add,
++    moe_finalize_gate_add,
++)
++from tokenspeed_kernel.platform import current_platform
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/qwen3_5_moe.py` modified +36/-2
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/qwen3_5_moe.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #3167 - refactor(models): load Qwen3.5 through the shared causal-LM loader
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/3167
+- 状态/时间: merged / 2026-11-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/qwen3_5.py`, `test/runtime/models/test_qwen3_5_loader.py`；关联提交 `a34d7aa49b1e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+199/-168，可读 patch 435 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/qwen3_5.py` modified +26/-166 (192 lines); hunks: -23,7 +23,8; -60,6 +61,7; symbols: _is_ignored_checkpoint_param, _gdn_group_unquantized, resolve_model, load_weights，涉及 `_is_ignored_checkpoint_param, _gdn_group_unquantized, resolve_model`；`test/runtime/models/test_qwen3_5_loader.py` added +173/-0 (173 lines); hunks: -0,0 +1,173; symbols: _shard_loader, _expert_loader, _linear, _TextModel，涉及 `_shard_loader, _expert_loader, _linear`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/qwen3_5.py` modified +26/-166 (192 lines); hunks: -23,7 +23,8; -60,6 +61,7; symbols: _is_ignored_checkpoint_param, _gdn_group_unquantized, resolve_model, load_weights
+  - `test/runtime/models/test_qwen3_5_loader.py` added +173/-0 (173 lines); hunks: -0,0 +1,173; symbols: _shard_loader, _expert_loader, _linear, _TextModel
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/qwen3_5.py
+@@ -23,7 +23,8 @@
+-from collections.abc import Iterable
++from collections.abc import Iterable, Iterator
++from typing import Any
+@@ -60,6 +61,7 @@
++    MoECheckpointLoader,
+@@ -72,7 +74,6 @@
+diff -- test/runtime/models/test_qwen3_5_loader.py
+@@ -0,0 +1,173 @@
++# Copyright (c) 2026 LightSeek Foundation
++#
++# Permission is hereby granted, free of charge, to any person obtaining a copy
++# of this software and associated documentation files (the "Software"), to deal
++# in the Software without restriction, including without limitation the rights
++# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/qwen3_5.py` modified +26/-166
+  - tests: `test/runtime/models/test_qwen3_5_loader.py` added +173/-0
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/models/test_qwen3_5_loader.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #3229 - refactor(models): share one forward and MLP builder across the Qwen3.5 decoder layers
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/3229
+- 状态/时间: merged / 2026-11-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/qwen3_5.py`；关联提交 `dfe768b9b088`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+220/-303，可读 patch 680 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/qwen3_5.py` modified +186/-183 (369 lines); hunks: -584,79 +584,96 @@ def forward(; -668,19 +685,14 @@ def forward(; symbols: forward, Qwen3_5LinearDecoderLayer, __init__, _qwen3_5_uses_sparse_moe，涉及 `forward, Qwen3_5LinearDecoderLayer, __init__`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/qwen3_5.py` modified +186/-183 (369 lines); hunks: -584,79 +584,96 @@ def forward(; -668,19 +685,14 @@ def forward(; symbols: forward, Qwen3_5LinearDecoderLayer, __init__, _qwen3_5_uses_sparse_moe
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/qwen3_5.py
+@@ -584,79 +584,96 @@ def forward(
+-class Qwen3_5LinearDecoderLayer(nn.Module):
+-    """Qwen3.5 Decoder Layer with Linear Attention (GatedDeltaNet)."""
+-    def __init__(
+-        self,
+-        config: Qwen3_5TextConfig,
+-        mapping: Mapping,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/qwen3_5.py` modified +186/-183
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #3426 - perf(spec): split a Qwen3.5 MTP extend round's draft into a K/V writer and decode steps
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/3426
+- 状态/时间: merged / 2026-11-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/qwen3_5_nextn.py`；关联提交 `96dcef7095a6`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 10 个文件，+498/-21，可读 patch 805 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/qwen3_5_nextn.py` modified +35/-0 (35 lines); hunks: -40,6 +40,7; -102,6 +103,20 @@ def _maybe_narrow_residual(; symbols: _maybe_narrow_residual, write_kv, Qwen3_5DraftForCausalLM, forward，涉及 `_maybe_narrow_residual, write_kv, Qwen3_5DraftForCausalLM`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/qwen3_5_nextn.py` modified +35/-0 (35 lines); hunks: -40,6 +40,7; -102,6 +103,20 @@ def _maybe_narrow_residual(; symbols: _maybe_narrow_residual, write_kv, Qwen3_5DraftForCausalLM, forward
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/qwen3_5_nextn.py
+@@ -40,6 +40,7 @@
++from tokenspeed.runtime.layers.paged_attention import PagedAttention
+@@ -102,6 +103,20 @@ def _maybe_narrow_residual(
++    def write_kv(
++        self,
++        positions: torch.Tensor,
++        hidden_states: torch.Tensor,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/qwen3_5_nextn.py` modified +35/-0
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/qwen3_5_nextn.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

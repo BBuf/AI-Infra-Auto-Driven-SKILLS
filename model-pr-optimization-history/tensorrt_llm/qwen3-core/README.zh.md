@@ -6,16 +6,18 @@
 | --- | --- |
 | `docs/source/deployment-guide/deployment-guide-for-qwen3-on-trtllm.md` | [#9488](https://github.com/NVIDIA/TensorRT-LLM/pull/9488) |
 | `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_moe_weight_mapper.py` | [#10962](https://github.com/NVIDIA/TensorRT-LLM/pull/10962) |
-| `tensorrt_llm/_torch/models/modeling_qwen3.py` | [#4010](https://github.com/NVIDIA/TensorRT-LLM/pull/4010), [#5879](https://github.com/NVIDIA/TensorRT-LLM/pull/5879), [#6785](https://github.com/NVIDIA/TensorRT-LLM/pull/6785), [#7616](https://github.com/NVIDIA/TensorRT-LLM/pull/7616), [#7618](https://github.com/NVIDIA/TensorRT-LLM/pull/7618), [#7765](https://github.com/NVIDIA/TensorRT-LLM/pull/7765), [#7780](https://github.com/NVIDIA/TensorRT-LLM/pull/7780), [#7892](https://github.com/NVIDIA/TensorRT-LLM/pull/7892), [#8030](https://github.com/NVIDIA/TensorRT-LLM/pull/8030), [#8087](https://github.com/NVIDIA/TensorRT-LLM/pull/8087), [#9060](https://github.com/NVIDIA/TensorRT-LLM/pull/9060), [#9689](https://github.com/NVIDIA/TensorRT-LLM/pull/9689), ... (13 total) |
+| `tensorrt_llm/_torch/models/modeling_qwen3.py` | [#4010](https://github.com/NVIDIA/TensorRT-LLM/pull/4010), [#5879](https://github.com/NVIDIA/TensorRT-LLM/pull/5879), [#6785](https://github.com/NVIDIA/TensorRT-LLM/pull/6785), [#7616](https://github.com/NVIDIA/TensorRT-LLM/pull/7616), [#7618](https://github.com/NVIDIA/TensorRT-LLM/pull/7618), [#7765](https://github.com/NVIDIA/TensorRT-LLM/pull/7765), [#7780](https://github.com/NVIDIA/TensorRT-LLM/pull/7780), [#7892](https://github.com/NVIDIA/TensorRT-LLM/pull/7892), [#8030](https://github.com/NVIDIA/TensorRT-LLM/pull/8030), [#8087](https://github.com/NVIDIA/TensorRT-LLM/pull/8087), [#9060](https://github.com/NVIDIA/TensorRT-LLM/pull/9060), [#9689](https://github.com/NVIDIA/TensorRT-LLM/pull/9689), ... (16 total) |
 | `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` | [#4010](https://github.com/NVIDIA/TensorRT-LLM/pull/4010), [#4058](https://github.com/NVIDIA/TensorRT-LLM/pull/4058), [#4141](https://github.com/NVIDIA/TensorRT-LLM/pull/4141), [#4304](https://github.com/NVIDIA/TensorRT-LLM/pull/4304), [#4530](https://github.com/NVIDIA/TensorRT-LLM/pull/4530), [#4575](https://github.com/NVIDIA/TensorRT-LLM/pull/4575), [#5206](https://github.com/NVIDIA/TensorRT-LLM/pull/5206), [#5369](https://github.com/NVIDIA/TensorRT-LLM/pull/5369), [#5459](https://github.com/NVIDIA/TensorRT-LLM/pull/5459), [#6199](https://github.com/NVIDIA/TensorRT-LLM/pull/6199), [#6235](https://github.com/NVIDIA/TensorRT-LLM/pull/6235), [#7443](https://github.com/NVIDIA/TensorRT-LLM/pull/7443), ... (17 total) |
+| `tests/unittest/_torch/modeling/test_modeling_qwen3.py` | [#20593](https://github.com/NVIDIA/TensorRT-LLM/pull/20593) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 28
+- Git 时间线核对至 [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d)（2026-12-07）
+- git 追溯 PR 数: 32
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 28
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 32
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -25,8 +27,8 @@
 | 2025-05-06 | [#4058](https://github.com/NVIDIA/TensorRT-LLM/pull/4058) | merged | Fix: fix bug of qwen3 moe | `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` |
 | 2025-05-09 | [#4141](https://github.com/NVIDIA/TensorRT-LLM/pull/4141) | merged | [TRTLLM-5147][Qwen3] fix: fix bug of attention dp on qwen3_moe model | `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` |
 | 2025-05-15 | [#4304](https://github.com/NVIDIA/TensorRT-LLM/pull/4304) | merged | Add allreduce and rmsnorm fusion for qwen3 | `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` |
-| 2025-05-23 | [#4575](https://github.com/NVIDIA/TensorRT-LLM/pull/4575) | merged | [Fix][Qwen3] fix bug of qwen3 fp4 workflow with EP | `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` |
 | 2025-05-23 | [#4530](https://github.com/NVIDIA/TensorRT-LLM/pull/4530) | merged | Qwen3 supports TRTLLM FP4 MoE backend | `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` |
+| 2025-05-23 | [#4575](https://github.com/NVIDIA/TensorRT-LLM/pull/4575) | merged | [Fix][Qwen3] fix bug of qwen3 fp4 workflow with EP | `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` |
 | 2025-06-17 | [#5206](https://github.com/NVIDIA/TensorRT-LLM/pull/5206) | merged | [feat] Add EAGLE3 support for Qwen3 | `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` |
 | 2025-06-25 | [#5369](https://github.com/NVIDIA/TensorRT-LLM/pull/5369) | merged | fix: fix bug of qwen3 + eagle3 + finalize_moe_fusion | `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` |
 | 2025-06-30 | [#5459](https://github.com/NVIDIA/TensorRT-LLM/pull/5459) | merged | feat : support duplicate_kv_weight for qwen3 blockwise scale | `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` |
@@ -49,6 +51,10 @@
 | 2025-12-31 | [#9060](https://github.com/NVIDIA/TensorRT-LLM/pull/9060) | merged | [None][feat] support Qwen3-VL dense model in pytorch backend | `tensorrt_llm/_torch/models/modeling_qwen3.py` |
 | 2026-01-28 | [#10962](https://github.com/NVIDIA/TensorRT-LLM/pull/10962) | merged | [https://nvbugs/5835925][fix] Add EPD disagg support for Qwen3 VL MoE | `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_moe_weight_mapper.py` |
 | 2026-04-08 | [#12785](https://github.com/NVIDIA/TensorRT-LLM/pull/12785) | merged | [None][fix] Fix LoRA support for Qwen3 models | `tensorrt_llm/_torch/models/modeling_qwen3_moe.py`, `tensorrt_llm/_torch/models/modeling_qwen3.py` |
+| 2026-10-19 | [#20593](https://github.com/NVIDIA/TensorRT-LLM/pull/20593) | merged | [None][test] Add coverage for Qwen3ForCausalLM | `tests/unittest/_torch/modeling/test_modeling_qwen3.py` |
+| 2026-11-01 | [#20815](https://github.com/NVIDIA/TensorRT-LLM/pull/20815) | merged | [None][perf] Qwen3.5 GB300: upstream the AgentX side-branch optimizations | `tensorrt_llm/_torch/models/modeling_qwen3.py` |
+| 2026-11-14 | [#19550](https://github.com/NVIDIA/TensorRT-LLM/pull/19550) | merged | [#19510][feat] Add native Qwen3 reranking support | `tensorrt_llm/_torch/models/modeling_qwen3.py` |
+| 2026-11-16 | [#21997](https://github.com/NVIDIA/TensorRT-LLM/pull/21997) | merged | [None][feat] Qwen3.5 GB300 round 2: decode/prefill kernels, KVCM2 remote tier, disagg GEN admission | `tensorrt_llm/_torch/models/modeling_qwen3.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -168,33 +174,6 @@ diff -- tensorrt_llm/_torch/models/modeling_qwen3_moe.py
   - runtime: `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` modified +75/-13
 - 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_qwen3_moe.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
-### PR #4575 - [Fix][Qwen3] fix bug of qwen3 fp4 workflow with EP
-
-- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/4575
-- 状态/时间: merged / 2025-05-23
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_qwen3_moe.py`；关联提交 `d69c6622151f`
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+48/-4，可读 patch 98 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` modified +48/-4 (52 lines); hunks: -6,14 +6,18; -32,12 +36,15 @@ def __init__(; symbols: __init__, should_enable_alltoall, forward，涉及 `__init__, should_enable_alltoall, forward`。
-- 代码 diff 细节:
-  - `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` modified +48/-4 (52 lines); hunks: -6,14 +6,18; -32,12 +36,15 @@ def __init__(; symbols: __init__, should_enable_alltoall, forward
-- 关键代码摘录:
-
-```diff
-diff -- tensorrt_llm/_torch/models/modeling_qwen3_moe.py
-@@ -6,14 +6,18 @@
-+from tensorrt_llm._mnnvl_utils import MnnvlMemory
--from ..distributed import AllReduce, AllReduceFusionOp, AllReduceParams
-+from ..distributed import (AllReduce, AllReduceFusionOp, AllReduceParams,
-+                           allgather)
-+from ..utils import disable_fp4_allgather
-@@ -32,12 +36,15 @@ def __init__(
-```
-
-- 提取文件（未人工审阅）:
-  - runtime: `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` modified +48/-4
-- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_qwen3_moe.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
-
 ### PR #4530 - Qwen3 supports TRTLLM FP4 MoE backend
 
 - 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/4530
@@ -221,6 +200,33 @@ diff -- tensorrt_llm/_torch/models/modeling_qwen3_moe.py
 - 提取文件（未人工审阅）:
   - runtime: `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` modified +62/-11
 - 验证与风险: diff 自带测试面 `tests/integration/defs/accuracy/test_llm_api_pytorch.py`, `tests/integration/test_lists/test-db/l0_b200.yml`, `tests/unittest/_torch/thop/test_moe.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #4575 - [Fix][Qwen3] fix bug of qwen3 fp4 workflow with EP
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/4575
+- 状态/时间: merged / 2025-05-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_qwen3_moe.py`；关联提交 `d69c6622151f`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+48/-4，可读 patch 98 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` modified +48/-4 (52 lines); hunks: -6,14 +6,18; -32,12 +36,15 @@ def __init__(; symbols: __init__, should_enable_alltoall, forward，涉及 `__init__, should_enable_alltoall, forward`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` modified +48/-4 (52 lines); hunks: -6,14 +6,18; -32,12 +36,15 @@ def __init__(; symbols: __init__, should_enable_alltoall, forward
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_qwen3_moe.py
+@@ -6,14 +6,18 @@
++from tensorrt_llm._mnnvl_utils import MnnvlMemory
+-from ..distributed import AllReduce, AllReduceFusionOp, AllReduceParams
++from ..distributed import (AllReduce, AllReduceFusionOp, AllReduceParams,
++                           allgather)
++from ..utils import disable_fp4_allgather
+@@ -32,12 +36,15 @@ def __init__(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` modified +48/-4
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_qwen3_moe.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #5206 - [feat] Add EAGLE3 support for Qwen3
 
@@ -826,6 +832,113 @@ diff -- tensorrt_llm/_torch/models/modeling_qwen3.py
 - 提取文件（未人工审阅）:
   - runtime: `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` modified +2/-1; `tensorrt_llm/_torch/models/modeling_qwen3.py` modified +1/-0
 - 验证与风险: diff 自带测试面 `tests/unittest/_torch/modules/tests_lora_modules/test_qwen3_sanity.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #20593 - [None][test] Add coverage for Qwen3ForCausalLM
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/20593
+- 状态/时间: merged / 2026-10-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/_torch/modeling/test_modeling_qwen3.py`；关联提交 `fda7ebd410dd`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+96/-0，可读 patch 97 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/_torch/modeling/test_modeling_qwen3.py` added +96/-0 (96 lines); hunks: -0,0 +1,96; symbols: test_qwen3_for_causal_lm_forward，涉及 `test_qwen3_for_causal_lm_forward`。
+- 代码 diff 细节:
+  - `tests/unittest/_torch/modeling/test_modeling_qwen3.py` added +96/-0 (96 lines); hunks: -0,0 +1,96; symbols: test_qwen3_for_causal_lm_forward
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_modeling_qwen3.py
+@@ -0,0 +1,96 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/_torch/modeling/test_modeling_qwen3.py` added +96/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling/test_modeling_qwen3.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #20815 - [None][perf] Qwen3.5 GB300: upstream the AgentX side-branch optimizations
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/20815
+- 状态/时间: merged / 2026-11-01
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_qwen3.py`；关联提交 `5d86481f60bd`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 223 个文件，+29353/-836，可读 patch 31775 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_qwen3.py` modified +4/-0 (4 lines); hunks: -38,6 +38,8 @@ def __init__(; -83,6 +85,8 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_qwen3.py` modified +4/-0 (4 lines); hunks: -38,6 +38,8 @@ def __init__(; -83,6 +85,8 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_qwen3.py
+@@ -38,6 +38,8 @@ def __init__(
++        use_gqa_decode_fmha: bool = False,
++        cache_context_plan: bool = False,
+@@ -83,6 +85,8 @@ def __init__(
++            use_gqa_decode_fmha=use_gqa_decode_fmha,
++            cache_context_plan=cache_context_plan,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_qwen3.py` modified +4/-0
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_qwen3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #19550 - [#19510][feat] Add native Qwen3 reranking support
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/19550
+- 状态/时间: merged / 2026-11-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_qwen3.py`；关联提交 `8070e5d78aab`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 27 个文件，+2115/-105，可读 patch 2583 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_qwen3.py` modified +121/-1 (122 lines); hunks: -1,4 +1,9; -18,7 +23,7; symbols: forward, Qwen3ForTextReranking, __init__, _load_score_token_ids，涉及 `forward, Qwen3ForTextReranking, __init__`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_qwen3.py` modified +121/-1 (122 lines); hunks: -1,4 +1,9; -18,7 +23,7; symbols: forward, Qwen3ForTextReranking, __init__, _load_score_token_ids
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_qwen3.py
+@@ -1,4 +1,9 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++import json
++from pathlib import Path
+@@ -18,7 +23,7 @@
+-from ..modules.linear import TensorParallelMode
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_qwen3.py` modified +121/-1
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_qwen3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #21997 - [None][feat] Qwen3.5 GB300 round 2: decode/prefill kernels, KVCM2 remote tier, disagg GEN admission
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/21997
+- 状态/时间: merged / 2026-11-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_qwen3.py`；关联提交 `c654904a47d3`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 294 个文件，+45024/-1750，可读 patch 55967 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_qwen3.py` modified +8/-2 (10 lines); hunks: -1,6 +1,5; -45,6 +44,9 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_qwen3.py` modified +8/-2 (10 lines); hunks: -1,6 +1,5; -45,6 +44,9 @@ def __init__(; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_qwen3.py
+@@ -1,6 +1,5 @@
+-# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-FileCopyrightText: Copyright (c) 2025-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+@@ -45,6 +44,9 @@ def __init__(
++        fp8_output_gate: bool = False,
++        context_fmha_head_dim_per_stage_kv: int = 0,
++        context_last_rows_only: bool = False,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_qwen3.py` modified +8/-2
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_qwen3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

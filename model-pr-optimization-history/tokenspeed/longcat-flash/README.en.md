@@ -4,27 +4,55 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `python/tokenspeed/runtime/models/longcat_flash.py` | [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582), [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952), [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973) |
+| `python/tokenspeed/runtime/models/longcat_flash.py` | [#1](https://github.com/lightseekorg/tokenspeed/pull/1), [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582), [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952), [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973) |
 | `test/runtime/models/test_longcat_flash.py` | [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582), [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952), [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973) |
-| `tokenspeed-kernel/test/ops/test_longcat_lsa_topk.py` | no direct PR-number commit |
+| `tokenspeed-kernel/test/ops/test_longcat_lsa_topk.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 3
+- Git timeline checked through [43493ad44cd7](https://github.com/lightseekorg/tokenspeed/commit/43493ad44cd7ae7246d04e2bff9548f9c23250df) on 2026-12-07
+- Git-traced PRs: 4
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 3
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 4
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
 | Date | PR | State | Title | Main files |
 | --- | --- | --- | --- | --- |
+| 2026-05-06 | [#1](https://github.com/lightseekorg/tokenspeed/pull/1) | merged | Use CUDA routing gemm for LongCat | `python/tokenspeed/runtime/models/longcat_flash.py` |
 | 2026-09-19 | [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582) | merged | fix(longcat): select precomputed SwiGLU expert routing | `test/runtime/models/test_longcat_flash.py`, `python/tokenspeed/runtime/models/longcat_flash.py` |
 | 2026-10-04 | [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952) | merged | fix(longcat): keep the attention branches in the dense row layout under attention DP | `test/runtime/models/test_longcat_flash.py`, `python/tokenspeed/runtime/models/longcat_flash.py` |
 | 2026-10-04 | [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973) | merged | fix(longcat): count the identity zero-expert residual once under MoE TP/EP | `test/runtime/models/test_longcat_flash.py`, `python/tokenspeed/runtime/models/longcat_flash.py` |
 
 ## Per-PR Diff Audit Cards
+
+### PR #1 - Use CUDA routing gemm for LongCat
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/1
+- Status/date: merged / 2026-05-06
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/longcat_flash.py`; associated commits `e89cd8a04672`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +2/-2, 25 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/longcat_flash.py` modified +2/-2 (4 lines); hunks: -21,15 +21,14; -82,6 +81,7.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/longcat_flash.py` modified +2/-2 (4 lines); hunks: -21,15 +21,14; -82,6 +81,7
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/longcat_flash.py
+@@ -21,15 +21,14 @@
+-from typing import Any as _Any
+-from tokenspeed_kernel.ops.routing.trtllm import dsv3_router_gemm as _dsv3_router_gemm
++from tokenspeed_kernel.ops.routing.cuda import dsv3_router_gemm as _dsv3_router_gemm
+@@ -82,6 +81,7 @@
++from tokenspeed.runtime.utils.env import global_server_args_dict
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/longcat_flash.py` modified +2/-2
+- Risk and verification: Runtime changes concentrate in `python/tokenspeed/runtime/models/longcat_flash.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #1582 - fix(longcat): select precomputed SwiGLU expert routing
 

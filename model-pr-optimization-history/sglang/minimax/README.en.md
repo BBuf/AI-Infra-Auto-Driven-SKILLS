@@ -4,95 +4,96 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/MiniMax/MiniMax-M2.5.mdx` | no direct PR-number commit |
-| `docs/cookbook/autoregressive/MiniMax/MiniMax-M2.7.mdx` | no direct PR-number commit |
-| `docs/cookbook/autoregressive/MiniMax/MiniMax-M2.mdx` | no direct PR-number commit |
-| `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx` | [#31446](https://github.com/sgl-project/sglang/pull/31446) |
-| `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/minimax_m2_5.mdx` | no direct PR-number commit |
-| `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/minimax_m2_5.mdx` | no direct PR-number commit |
-| `docs/src/snippets/autoregressive/minimax-m2-deployment.jsx` | no direct PR-number commit |
-| `docs/src/snippets/autoregressive/minimax-m25-deployment.jsx` | no direct PR-number commit |
-| `docs/src/snippets/autoregressive/minimax-m27-deployment.jsx` | no direct PR-number commit |
-| `docs/src/snippets/configs/MiniMaxAI/minimax-h3.jsx` | no direct PR-number commit |
-| `docs/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx` | no direct PR-number commit |
-| `docs/src/snippets/configs/MiniMaxAI/minimax-m3.jsx` | no direct PR-number commit |
-| `python/sglang/kernels/jit/csrc/minimax/fused_gemma_qknorm_rope.cuh` | no verified PR-number commit |
-| `python/sglang/kernels/jit/csrc/minimax/fused_store_kv_index.cuh` | no verified PR-number commit |
-| `python/sglang/kernels/jit/csrc/minimax/minimax_decode_topk.cuh` | [#30971](https://github.com/sgl-project/sglang/pull/30971), [#36560](https://github.com/sgl-project/sglang/pull/36560) |
-| `python/sglang/kernels/jit/csrc/minimax/per_token_quant_ue8m0.cuh` | no verified PR-number commit |
-| `python/sglang/kernels/ops/attention/minimax_decode_topk.py` | [#30971](https://github.com/sgl-project/sglang/pull/30971), [#36560](https://github.com/sgl-project/sglang/pull/36560) |
-| `python/sglang/kernels/ops/attention/minimax_m3_qk_norm_rope.py` | [#36549](https://github.com/sgl-project/sglang/pull/36549) |
-| `python/sglang/kernels/ops/attention/minimax_qknorm_rope.py` | no verified PR-number commit |
+| `docs/cookbook/autoregressive/MiniMax/MiniMax-M2.5.mdx` | [#40120](https://github.com/sgl-project/sglang/pull/40120) |
+| `docs/cookbook/autoregressive/MiniMax/MiniMax-M2.7.mdx` | no retained PR matched this path |
+| `docs/cookbook/autoregressive/MiniMax/MiniMax-M2.mdx` | no retained PR matched this path |
+| `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` | [#45924](https://github.com/sgl-project/sglang/pull/45924), [#46506](https://github.com/sgl-project/sglang/pull/46506), [#46546](https://github.com/sgl-project/sglang/pull/46546), [#47844](https://github.com/sgl-project/sglang/pull/47844), [#55451](https://github.com/sgl-project/sglang/pull/55451) |
+| `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx` | [#31446](https://github.com/sgl-project/sglang/pull/31446), [#45924](https://github.com/sgl-project/sglang/pull/45924), [#47187](https://github.com/sgl-project/sglang/pull/47187) |
+| `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/minimax_m2_5.mdx` | no retained PR matched this path |
+| `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/minimax_m2_5.mdx` | no retained PR matched this path |
+| `docs/scripts/tests/minimax-m25-deployment.test.mjs` | [#40120](https://github.com/sgl-project/sglang/pull/40120) |
+| `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` | [#46506](https://github.com/sgl-project/sglang/pull/46506), [#46547](https://github.com/sgl-project/sglang/pull/46547), [#47303](https://github.com/sgl-project/sglang/pull/47303), [#47623](https://github.com/sgl-project/sglang/pull/47623), [#47699](https://github.com/sgl-project/sglang/pull/47699), [#47791](https://github.com/sgl-project/sglang/pull/47791), [#48070](https://github.com/sgl-project/sglang/pull/48070) |
+| `docs/src/snippets/autoregressive/minimax-m2-deployment.jsx` | no retained PR matched this path |
+| `docs/src/snippets/autoregressive/minimax-m25-deployment.jsx` | [#40120](https://github.com/sgl-project/sglang/pull/40120) |
+| `docs/src/snippets/autoregressive/minimax-m27-deployment.jsx` | no retained PR matched this path |
+| `docs/src/snippets/configs/MiniMaxAI/minimax-h3-image.jsx` | [#49552](https://github.com/sgl-project/sglang/pull/49552), [#49707](https://github.com/sgl-project/sglang/pull/49707) |
+| `docs/src/snippets/configs/MiniMaxAI/minimax-h3.jsx` | [#46052](https://github.com/sgl-project/sglang/pull/46052) |
+| `docs/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx` | [#47187](https://github.com/sgl-project/sglang/pull/47187) |
+| `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx` | [#45924](https://github.com/sgl-project/sglang/pull/45924), [#46546](https://github.com/sgl-project/sglang/pull/46546), [#47844](https://github.com/sgl-project/sglang/pull/47844) |
+| `docs/src/snippets/configs/MiniMaxAI/minimax-m3.jsx` | [#47187](https://github.com/sgl-project/sglang/pull/47187) |
+| `python/sglang/cli/_commands/MiniMaxAI--MiniMax-M3-MXFP8.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/MiniMaxAI--MiniMax-M3.1-Flash.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/MiniMaxAI--MiniMax-M3.json` | no retained PR matched this path |
+| `python/sglang/cli/_commands/amd--MiniMax-M3.1-Flash-Quark-MXFP4.json` | no retained PR matched this path |
+| `python/sglang/kernels/jit/csrc/minimax/fused_gemma_qknorm_rope.cuh` | no retained PR matched this path |
+| `python/sglang/kernels/jit/csrc/minimax/fused_store_kv_index.cuh` | [#46135](https://github.com/sgl-project/sglang/pull/46135) |
+| `python/sglang/kernels/jit/csrc/minimax/minimax_decode_topk.cuh` | [#30971](https://github.com/sgl-project/sglang/pull/30971), [#36560](https://github.com/sgl-project/sglang/pull/36560), [#38615](https://github.com/sgl-project/sglang/pull/38615), [#45174](https://github.com/sgl-project/sglang/pull/45174) |
+| `python/sglang/kernels/jit/csrc/minimax/msa_v1/attn/dequant.cuh` | no retained PR matched this path |
+| `python/sglang/kernels/jit/csrc/minimax/nvfp4_store_kv_index.cuh` | no retained PR matched this path |
+| `python/sglang/kernels/jit/csrc/minimax/per_token_quant_ue8m0.cuh` | no retained PR matched this path |
+| `python/sglang/kernels/ops/activation/minimax_m3_swiglu.py` | no retained PR matched this path |
+| `python/sglang/kernels/ops/attention/minimax_decode_topk.py` | [#30971](https://github.com/sgl-project/sglang/pull/30971), [#36560](https://github.com/sgl-project/sglang/pull/36560), [#38615](https://github.com/sgl-project/sglang/pull/38615) |
+| `python/sglang/kernels/ops/attention/minimax_m3_qk_norm_rope.py` | [#36549](https://github.com/sgl-project/sglang/pull/36549), [#46690](https://github.com/sgl-project/sglang/pull/46690) |
+| `python/sglang/kernels/ops/attention/minimax_qknorm_rope.py` | no retained PR matched this path |
 | `python/sglang/kernels/ops/attention/minimax_sparse/__init__.py` | [#30793](https://github.com/sgl-project/sglang/pull/30793) |
 | `python/sglang/kernels/ops/attention/minimax_sparse/common/index.py` | [#30793](https://github.com/sgl-project/sglang/pull/30793) |
-| `python/sglang/kernels/ops/attention/minimax_sparse/common/utils.py` | [#30793](https://github.com/sgl-project/sglang/pull/30793), [#30971](https://github.com/sgl-project/sglang/pull/30971) |
-| `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` | [#30793](https://github.com/sgl-project/sglang/pull/30793), [#30971](https://github.com/sgl-project/sglang/pull/30971), [#36527](https://github.com/sgl-project/sglang/pull/36527), [#36560](https://github.com/sgl-project/sglang/pull/36560) |
-| `python/sglang/kernels/ops/attention/minimax_sparse/decode/indexer_cp.py` | [#41488](https://github.com/sgl-project/sglang/pull/41488) |
-| `python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py` | [#30793](https://github.com/sgl-project/sglang/pull/30793), [#30971](https://github.com/sgl-project/sglang/pull/30971), [#31446](https://github.com/sgl-project/sglang/pull/31446) |
-| `python/sglang/kernels/ops/attention/minimax_sparse/prefill/flash_with_topk_idx.py` | [#30793](https://github.com/sgl-project/sglang/pull/30793), [#30971](https://github.com/sgl-project/sglang/pull/30971), [#36546](https://github.com/sgl-project/sglang/pull/36546) |
-| `python/sglang/kernels/ops/attention/minimax_sparse/prefill/topk_sparse.py` | [#30793](https://github.com/sgl-project/sglang/pull/30793), [#30971](https://github.com/sgl-project/sglang/pull/30971), [#31446](https://github.com/sgl-project/sglang/pull/31446), [#36546](https://github.com/sgl-project/sglang/pull/36546) |
-| `python/sglang/kernels/ops/kvcache/minimax_store_kv_index.py` | no verified PR-number commit |
-| `python/sglang/kernels/ops/layernorm/minimax_m3_rmsnorm.py` | no verified PR-number commit |
-| `python/sglang/kernels/ops/moe/minimax_m3_swiglu.py` | no verified PR-number commit |
-| `python/sglang/kernels/ops/quantization/minimax_quant_ue8m0.py` | no verified PR-number commit |
-| `python/sglang/srt/arg_groups/model_overrides/minimax_m2.py` | no direct PR-number commit |
-| `python/sglang/srt/arg_groups/model_overrides/minimax_m3.py` | no direct PR-number commit |
-| `python/sglang/srt/configs/minimax_vl.py` | [#28715](https://github.com/sgl-project/sglang/pull/28715) |
-| `python/sglang/srt/function_call/minimax_m2.py` | [#12129](https://github.com/sgl-project/sglang/pull/12129), [#15538](https://github.com/sgl-project/sglang/pull/15538) |
-| `python/sglang/srt/function_call/minimax_m3.py` | [#28715](https://github.com/sgl-project/sglang/pull/28715) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/common/nvfp4.py` | [#46690](https://github.com/sgl-project/sglang/pull/46690) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/common/nvfp4_gfx950.py` | [#46690](https://github.com/sgl-project/sglang/pull/46690) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/common/out_quant_gfx950.py` | [#46690](https://github.com/sgl-project/sglang/pull/46690) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/common/tile_ptr.py` | [#46135](https://github.com/sgl-project/sglang/pull/46135) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/common/utils.py` | [#30793](https://github.com/sgl-project/sglang/pull/30793), [#30971](https://github.com/sgl-project/sglang/pull/30971), [#46397](https://github.com/sgl-project/sglang/pull/46397) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` | [#30793](https://github.com/sgl-project/sglang/pull/30793), [#30971](https://github.com/sgl-project/sglang/pull/30971), [#36527](https://github.com/sgl-project/sglang/pull/36527), [#36560](https://github.com/sgl-project/sglang/pull/36560), [#38615](https://github.com/sgl-project/sglang/pull/38615), [#42772](https://github.com/sgl-project/sglang/pull/42772), [#46135](https://github.com/sgl-project/sglang/pull/46135), [#46397](https://github.com/sgl-project/sglang/pull/46397), [#46690](https://github.com/sgl-project/sglang/pull/46690) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/decode/indexer_cp.py` | [#41488](https://github.com/sgl-project/sglang/pull/41488), [#42614](https://github.com/sgl-project/sglang/pull/42614) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/decode/nvfp4_decode_gfx950.py` | [#46690](https://github.com/sgl-project/sglang/pull/46690) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py` | [#30793](https://github.com/sgl-project/sglang/pull/30793), [#30971](https://github.com/sgl-project/sglang/pull/30971), [#31446](https://github.com/sgl-project/sglang/pull/31446), [#38841](https://github.com/sgl-project/sglang/pull/38841), [#46135](https://github.com/sgl-project/sglang/pull/46135), [#46397](https://github.com/sgl-project/sglang/pull/46397), [#46690](https://github.com/sgl-project/sglang/pull/46690) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/decode/verify_topk_gfx950.py` | [#46690](https://github.com/sgl-project/sglang/pull/46690), [#46694](https://github.com/sgl-project/sglang/pull/46694) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/decode/verify_topk_idx.py` | [#46690](https://github.com/sgl-project/sglang/pull/46690) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/prefill/flash_with_topk_idx.py` | [#30793](https://github.com/sgl-project/sglang/pull/30793), [#30971](https://github.com/sgl-project/sglang/pull/30971), [#36546](https://github.com/sgl-project/sglang/pull/36546), [#46135](https://github.com/sgl-project/sglang/pull/46135), [#46690](https://github.com/sgl-project/sglang/pull/46690) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/prefill/gluon_prefill.py` | [#46690](https://github.com/sgl-project/sglang/pull/46690) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/prefill/gluon_prefill_pair_gfx950.py` | [#46690](https://github.com/sgl-project/sglang/pull/46690) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/prefill/index_topk_gfx950.py` | [#46690](https://github.com/sgl-project/sglang/pull/46690) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/prefill/nvfp4_prefill.py` | [#46690](https://github.com/sgl-project/sglang/pull/46690) |
+| `python/sglang/kernels/ops/attention/minimax_sparse/prefill/topk_sparse.py` | [#30793](https://github.com/sgl-project/sglang/pull/30793), [#30971](https://github.com/sgl-project/sglang/pull/30971), [#31446](https://github.com/sgl-project/sglang/pull/31446), [#36546](https://github.com/sgl-project/sglang/pull/36546), [#46135](https://github.com/sgl-project/sglang/pull/46135) |
+| `python/sglang/kernels/ops/gemm/hopper_fp8_block_gemv.py` | [#48531](https://github.com/sgl-project/sglang/pull/48531) |
+| `python/sglang/kernels/ops/kvcache/minimax_store_kv_index.py` | [#46135](https://github.com/sgl-project/sglang/pull/46135) |
+| `python/sglang/kernels/ops/layernorm/minimax_m3_rmsnorm.py` | [#46691](https://github.com/sgl-project/sglang/pull/46691), [#46693](https://github.com/sgl-project/sglang/pull/46693) |
+| `python/sglang/kernels/ops/moe/minimax_quant_ue8m0.py` | no retained PR matched this path |
+| `python/sglang/srt/arg_groups/model_overrides/minimax_m2.py` | no retained PR matched this path |
+| `python/sglang/srt/arg_groups/model_overrides/minimax_m3.py` | [#45925](https://github.com/sgl-project/sglang/pull/45925), [#46693](https://github.com/sgl-project/sglang/pull/46693), [#46868](https://github.com/sgl-project/sglang/pull/46868), [#50338](https://github.com/sgl-project/sglang/pull/50338) |
+| `python/sglang/srt/arg_groups/model_overrides/minimax_m3_hip.py` | [#46693](https://github.com/sgl-project/sglang/pull/46693) |
+| `python/sglang/srt/configs/minimax_vl.py` | [#28715](https://github.com/sgl-project/sglang/pull/28715), [#46140](https://github.com/sgl-project/sglang/pull/46140) |
+| `python/sglang/srt/disaggregation/minimax.py` | [#45925](https://github.com/sgl-project/sglang/pull/45925) |
+| `python/sglang/srt/function_call/minimax_m2.py` | [#12129](https://github.com/sgl-project/sglang/pull/12129), [#15538](https://github.com/sgl-project/sglang/pull/15538), [#36691](https://github.com/sgl-project/sglang/pull/36691) |
+| `python/sglang/srt/function_call/minimax_m3.py` | [#28715](https://github.com/sgl-project/sglang/pull/28715), [#46133](https://github.com/sgl-project/sglang/pull/46133) |
 | `python/sglang/srt/hardware_backend/npu/modules/minimax_m3_processor.py` | [#32941](https://github.com/sgl-project/sglang/pull/32941) |
-| `python/sglang/srt/layers/attention/minimax_sparse_backend.py` | [#28715](https://github.com/sgl-project/sglang/pull/28715), [#30971](https://github.com/sgl-project/sglang/pull/30971), [#31446](https://github.com/sgl-project/sglang/pull/31446), [#32941](https://github.com/sgl-project/sglang/pull/32941), [#36527](https://github.com/sgl-project/sglang/pull/36527), [#36546](https://github.com/sgl-project/sglang/pull/36546), [#41488](https://github.com/sgl-project/sglang/pull/41488), [#41497](https://github.com/sgl-project/sglang/pull/41497) |
-| `python/sglang/srt/layers/attention/minimax_sparse_ops/gluon_prefill.py` | [#36546](https://github.com/sgl-project/sglang/pull/36546) |
-| `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py` | [#41488](https://github.com/sgl-project/sglang/pull/41488) |
-| `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py` | [#28712](https://github.com/sgl-project/sglang/pull/28712), [#29250](https://github.com/sgl-project/sglang/pull/29250), [#30793](https://github.com/sgl-project/sglang/pull/30793), [#30971](https://github.com/sgl-project/sglang/pull/30971), [#31446](https://github.com/sgl-project/sglang/pull/31446), [#36527](https://github.com/sgl-project/sglang/pull/36527), [#36546](https://github.com/sgl-project/sglang/pull/36546), [#41488](https://github.com/sgl-project/sglang/pull/41488) |
+| `python/sglang/srt/layers/attention/minimax_sparse/__init__.py` | [#52870](https://github.com/sgl-project/sglang/pull/52870) |
+| `python/sglang/srt/layers/attention/minimax_sparse/base.py` | [#52870](https://github.com/sgl-project/sglang/pull/52870) |
+| `python/sglang/srt/layers/attention/minimax_sparse/bf16_backend.py` | [#52870](https://github.com/sgl-project/sglang/pull/52870) |
+| `python/sglang/srt/layers/attention/minimax_sparse/hybrid_backend.py` | [#52870](https://github.com/sgl-project/sglang/pull/52870) |
+| `python/sglang/srt/layers/attention/minimax_sparse/metadata.py` | [#52870](https://github.com/sgl-project/sglang/pull/52870) |
+| `python/sglang/srt/layers/attention/minimax_sparse/msa_v1_backend.py` | [#52870](https://github.com/sgl-project/sglang/pull/52870), [#53491](https://github.com/sgl-project/sglang/pull/53491) |
+| `python/sglang/srt/layers/attention/minimax_sparse/npu_backend.py` | [#52870](https://github.com/sgl-project/sglang/pull/52870) |
+| `python/sglang/srt/layers/attention/minimax_sparse/rocm_backend.py` | [#52870](https://github.com/sgl-project/sglang/pull/52870) |
+| `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py` | [#41488](https://github.com/sgl-project/sglang/pull/41488), [#42614](https://github.com/sgl-project/sglang/pull/42614), [#46597](https://github.com/sgl-project/sglang/pull/46597), [#46694](https://github.com/sgl-project/sglang/pull/46694), [#49088](https://github.com/sgl-project/sglang/pull/49088) |
+| `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py` | [#28712](https://github.com/sgl-project/sglang/pull/28712), [#29250](https://github.com/sgl-project/sglang/pull/29250), [#30793](https://github.com/sgl-project/sglang/pull/30793), [#30971](https://github.com/sgl-project/sglang/pull/30971), [#31446](https://github.com/sgl-project/sglang/pull/31446), [#36527](https://github.com/sgl-project/sglang/pull/36527), [#36546](https://github.com/sgl-project/sglang/pull/36546), [#38841](https://github.com/sgl-project/sglang/pull/38841), [#41488](https://github.com/sgl-project/sglang/pull/41488), [#42614](https://github.com/sgl-project/sglang/pull/42614), [#46690](https://github.com/sgl-project/sglang/pull/46690), [#46693](https://github.com/sgl-project/sglang/pull/46693), ... (13 total) |
 | `python/sglang/srt/layers/attention/minimax_sparse_ops/msa.py` | [#28712](https://github.com/sgl-project/sglang/pull/28712), [#29250](https://github.com/sgl-project/sglang/pull/29250), [#30971](https://github.com/sgl-project/sglang/pull/30971) |
-| `python/sglang/srt/layers/attention/minimax_sparse_ops/naive/flash_with_topk_idx.py` | [#28712](https://github.com/sgl-project/sglang/pull/28712) |
-| `python/sglang/srt/layers/attention/minimax_sparse_ops/naive/topk_sparse.py` | [#28712](https://github.com/sgl-project/sglang/pull/28712) |
-| `python/sglang/srt/layers/attention/minimax_sparse_ops/tests/test_flash_with_topk_idx.py` | [#28712](https://github.com/sgl-project/sglang/pull/28712), [#30793](https://github.com/sgl-project/sglang/pull/30793) |
-| `python/sglang/srt/layers/attention/minimax_sparse_ops/tests/test_fp8_attn_gemm.py` | [#30971](https://github.com/sgl-project/sglang/pull/30971) |
-| `python/sglang/srt/layers/attention/minimax_sparse_ops/tests/test_msa_fp8_parity.py` | [#30971](https://github.com/sgl-project/sglang/pull/30971) |
-| `python/sglang/srt/layers/attention/minimax_sparse_ops/tests/test_sparse_gqa.py` | [#28712](https://github.com/sgl-project/sglang/pull/28712), [#30793](https://github.com/sgl-project/sglang/pull/30793) |
+| `python/sglang/srt/layers/attention/minimax_sparse_ops/msa_plan.py` | no retained PR matched this path |
 | `python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/minimax_m3_gfx950_mxfp8_compact_moe.json` | [#28712](https://github.com/sgl-project/sglang/pull/28712) |
-| `python/sglang/srt/models/minimax_m2.py` | [#12129](https://github.com/sgl-project/sglang/pull/12129), [#12798](https://github.com/sgl-project/sglang/pull/12798), [#13297](https://github.com/sgl-project/sglang/pull/13297), [#13659](https://github.com/sgl-project/sglang/pull/13659), [#13892](https://github.com/sgl-project/sglang/pull/13892), [#14047](https://github.com/sgl-project/sglang/pull/14047), [#14416](https://github.com/sgl-project/sglang/pull/14416), [#16483](https://github.com/sgl-project/sglang/pull/16483), [#18217](https://github.com/sgl-project/sglang/pull/18217), [#19577](https://github.com/sgl-project/sglang/pull/19577), [#19995](https://github.com/sgl-project/sglang/pull/19995), [#20067](https://github.com/sgl-project/sglang/pull/20067), ... (24 total) |
-| `python/sglang/srt/models/minimax_m3.py` | [#28715](https://github.com/sgl-project/sglang/pull/28715), [#31989](https://github.com/sgl-project/sglang/pull/31989), [#32099](https://github.com/sgl-project/sglang/pull/32099), [#32941](https://github.com/sgl-project/sglang/pull/32941), [#33962](https://github.com/sgl-project/sglang/pull/33962), [#34542](https://github.com/sgl-project/sglang/pull/34542), [#35357](https://github.com/sgl-project/sglang/pull/35357), [#36557](https://github.com/sgl-project/sglang/pull/36557), [#36576](https://github.com/sgl-project/sglang/pull/36576), [#37254](https://github.com/sgl-project/sglang/pull/37254), [#41198](https://github.com/sgl-project/sglang/pull/41198) |
-| `python/sglang/srt/models/minimax_m3_vl.py` | [#28715](https://github.com/sgl-project/sglang/pull/28715), [#31989](https://github.com/sgl-project/sglang/pull/31989), [#32941](https://github.com/sgl-project/sglang/pull/32941), [#36576](https://github.com/sgl-project/sglang/pull/36576), [#37254](https://github.com/sgl-project/sglang/pull/37254) |
-| `python/sglang/srt/models/minimax_vl_common.py` | [#28715](https://github.com/sgl-project/sglang/pull/28715) |
-| `python/sglang/srt/multimodal/processors/minimax_m3_vl.py` | [#28715](https://github.com/sgl-project/sglang/pull/28715) |
-| `test/manual/minimax_m3/test_npu_memory_pool.py` | [#32941](https://github.com/sgl-project/sglang/pull/32941) |
-| `test/manual/minimax_m3/test_npu_topk.py` | [#32941](https://github.com/sgl-project/sglang/pull/32941) |
-| `test/registered/amd/accuracy/mi30x/test_minimax_m25_eval_amd.py` | [#19443](https://github.com/sgl-project/sglang/pull/19443) |
-| `test/registered/amd/accuracy/mi30x/test_minimax_m27_eval_amd.py` | [#22722](https://github.com/sgl-project/sglang/pull/22722) |
-| `test/registered/amd/accuracy/mi35x/test_minimax_m25_eval_mi35x.py` | [#19443](https://github.com/sgl-project/sglang/pull/19443) |
-| `test/registered/amd/accuracy/mi35x/test_minimax_m25_tp4_eval_mi35x.py` | [#27126](https://github.com/sgl-project/sglang/pull/27126) |
-| `test/registered/amd/accuracy/mi35x/test_minimax_m27_eval_mi35x.py` | [#22722](https://github.com/sgl-project/sglang/pull/22722) |
-| `test/registered/amd/accuracy/mi35x/test_minimax_m3_tp4_eval_mi35x.py` | [#30613](https://github.com/sgl-project/sglang/pull/30613), [#33402](https://github.com/sgl-project/sglang/pull/33402) |
-| `test/registered/amd/perf/mi30x/test_minimax_m25_perf_amd.py` | [#21524](https://github.com/sgl-project/sglang/pull/21524) |
-| `test/registered/amd/perf/mi30x/test_minimax_m27_perf_amd.py` | [#22722](https://github.com/sgl-project/sglang/pull/22722) |
-| `test/registered/amd/perf/mi35x/test_minimax_m25_perf_mi35x.py` | [#21524](https://github.com/sgl-project/sglang/pull/21524) |
-| `test/registered/amd/perf/mi35x/test_minimax_m27_perf_mi35x.py` | [#22722](https://github.com/sgl-project/sglang/pull/22722) |
-| `test/registered/amd/perf/mi35x/test_minimax_m3_perf_mi35x.py` | [#36142](https://github.com/sgl-project/sglang/pull/36142) |
-| `test/registered/amd/test_minimax_hd128_asm_prefill.py` | [#41707](https://github.com/sgl-project/sglang/pull/41707) |
-| `test/registered/amd/test_minimax_indexer_cp.py` | [#41488](https://github.com/sgl-project/sglang/pull/41488) |
-| `test/registered/amd/test_minimax_rocm_verify.py` | [#41497](https://github.com/sgl-project/sglang/pull/41497) |
-| `test/registered/e2e/models/test_minimax_m25_basic.py` | no direct PR-number commit |
-| `test/registered/e2e/models_large/test_minimax_m25.py` | no direct PR-number commit |
-| `test/registered/kernels/benchmark/attention/bench_minimax_decode_topk.py` | no verified PR-number commit |
-| `test/registered/kernels/benchmark/attention/bench_minimax_qknorm_rope.py` | no verified PR-number commit |
-| `test/registered/kernels/benchmark/kvcache/bench_minimax_store_kv_index.py` | no verified PR-number commit |
-| `test/registered/kernels/ops/attention/test_minimax_decode_topk.py` | [#36560](https://github.com/sgl-project/sglang/pull/36560) |
-| `test/registered/kernels/ops/attention/test_minimax_decode_topk_page_table.py` | no verified PR-number commit |
-| `test/registered/kernels/ops/attention/test_minimax_m3_qk_norm_rope.py` | no verified PR-number commit |
-| `test/registered/kernels/ops/attention/test_minimax_qknorm_rope.py` | no verified PR-number commit |
-| `test/registered/kernels/ops/gemm/test_minimax_fused_qkv_index_gemm.py` | no verified PR-number commit |
-| ... | 12 more files omitted from table; all were used for git tracing. |
+| `python/sglang/srt/layers/quantization/minimax_m3_nvfp4.py` | [#46140](https://github.com/sgl-project/sglang/pull/46140), [#46693](https://github.com/sgl-project/sglang/pull/46693) |
+| `python/sglang/srt/layers/quantization/minimax_m3_nvfp4_hip.py` | [#46693](https://github.com/sgl-project/sglang/pull/46693) |
+| `python/sglang/srt/mem_cache/hybrid_cache/linker_pool_assembler.py` | [#48125](https://github.com/sgl-project/sglang/pull/48125) |
+| `python/sglang/srt/mem_cache/minimax_m3_nvfp4_pool.py` | no retained PR matched this path |
+| `python/sglang/srt/mem_cache/pool_host/minimax_m3_nvfp4.py` | [#45925](https://github.com/sgl-project/sglang/pull/45925), [#46693](https://github.com/sgl-project/sglang/pull/46693) |
+| ... | 83 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 55
-- Extra PRs preserved from existing docs: 39
-- Total PRs in this document: 94
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git-traced PRs: 108
+- Extra PRs preserved from existing docs: 40
+- Total PRs in this document: 148
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -143,17 +144,17 @@
 | 2026-06-07 | [#22300](https://github.com/sgl-project/sglang/pull/22300) | merged | [NVIDIA] Fix FP8 gemm performance with fp16 models (MInimax-M2.5) | `python/sglang/srt/layers/quantization/fp8_utils.py`, `python/sglang/srt/layers/quantization/fp8.py`, `python/sglang/srt/model_loader/utils.py` |
 | 2026-06-09 | [#19468](https://github.com/sgl-project/sglang/pull/19468) | closed | fix[minimax]: support deepep with minimax models | `python/sglang/srt/server_args.py`, `docker/Dockerfile`, `scripts/ci/cuda/ci_install_deepep.sh` |
 | 2026-06-10 | [#23906](https://github.com/sgl-project/sglang/pull/23906) | merged | [Refactor] Cuda Graph Runner/Backend Refactor | `python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py`, `python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py`, `python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py` |
-| 2026-06-11 | [#17826](https://github.com/sgl-project/sglang/pull/17826) | closed | Support Pipeline and Data Parallelism for MiniMax-M2 | `python/sglang/srt/models/minimax_m2.py` |
 | 2026-06-11 | [#24465](https://github.com/sgl-project/sglang/pull/24465) | merged | [NVIDIA] Update Minimax-M2.5,M2.7 docs with flags for performance | `docs_new/src/snippets/autoregressive/minimax-m27-deployment.jsx`, `docs_new/src/snippets/autoregressive/minimax-m25-deployment.jsx`, `docs_new/docs/references/environment_variables.mdx` |
+| 2026-06-11 | [#17826](https://github.com/sgl-project/sglang/pull/17826) | closed | Support Pipeline and Data Parallelism for MiniMax-M2 | `python/sglang/srt/models/minimax_m2.py` |
 | 2026-06-12 | [#28060](https://github.com/sgl-project/sglang/pull/28060) | merged | docs | `docs_new/src/snippets/configs/MiniMaxAI/minimax-m3.jsx`, `docs_new/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx`, `docs_new/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx` |
 | 2026-06-12 | [#28062](https://github.com/sgl-project/sglang/pull/28062) | merged | docs(minimax-m3): warm-steady-state benchmark numbers | `docs_new/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx` |
 | 2026-06-13 | [#28150](https://github.com/sgl-project/sglang/pull/28150) | merged | docs(minimax-m3): add high-concurrency throughput tip for H200 bf16 | `docs_new/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx` |
 | 2026-06-15 | [#28207](https://github.com/sgl-project/sglang/pull/28207) | merged | docs(minimax-m3): refresh B200 benchmarks (tp8, piecewise) + add GPQA | `docs_new/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx`, `docs_new/src/snippets/configs/MiniMaxAI/minimax-m3.jsx`, `docs_new/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx` |
-| 2026-06-18 | [#20489](https://github.com/sgl-project/sglang/pull/20489) | closed | fix(dp-attn): fix issues with dp-attention for MiniMax M2 and general… | `python/sglang/srt/models/minimax_m2.py`, `python/sglang/srt/model_executor/model_runner.py`, `python/sglang/srt/layers/rotary_embedding/base.py` |
-| 2026-06-18 | [#20873](https://github.com/sgl-project/sglang/pull/20873) | closed | docs: add MiniMax-M2.7 and M2.7-highspeed model support | `docs/basic_usage/minimax_m2.md`, `docs/supported_models/text_generation/generative_models.md` |
-| 2026-06-18 | [#20975](https://github.com/sgl-project/sglang/pull/20975) | closed | fix(dp-attn): fix issues with dp-attention for MiniMax M2 | `python/sglang/srt/models/minimax_m2.py`, `python/sglang/srt/layers/dp_attention.py`, `python/sglang/srt/model_executor/model_runner.py` |
 | 2026-06-18 | [#28567](https://github.com/sgl-project/sglang/pull/28567) | merged | Add get_parallel(): a structured accessor for parallel-topology state | `python/sglang/srt/models/apertus.py`, `python/sglang/srt/models/solar.py`, `python/sglang/srt/models/gpt_oss.py` |
 | 2026-06-18 | [#28668](https://github.com/sgl-project/sglang/pull/28668) | merged | docs(minimax-m3): add MMMU-Pro accuracy to B200 benchmark card | `docs_new/src/snippets/configs/MiniMaxAI/minimax-m3.jsx`, `docs_new/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx` |
+| 2026-06-18 | [#20489](https://github.com/sgl-project/sglang/pull/20489) | closed | fix(dp-attn): fix issues with dp-attention for MiniMax M2 and general… | `python/sglang/srt/models/minimax_m2.py`, `python/sglang/srt/model_executor/model_runner.py`, `python/sglang/srt/layers/rotary_embedding/base.py` |
+| 2026-06-18 | [#20975](https://github.com/sgl-project/sglang/pull/20975) | closed | fix(dp-attn): fix issues with dp-attention for MiniMax M2 | `python/sglang/srt/models/minimax_m2.py`, `python/sglang/srt/layers/dp_attention.py`, `python/sglang/srt/model_executor/model_runner.py` |
+| 2026-06-18 | [#20873](https://github.com/sgl-project/sglang/pull/20873) | closed | docs: add MiniMax-M2.7 and M2.7-highspeed model support | `docs/basic_usage/minimax_m2.md`, `docs/supported_models/text_generation/generative_models.md` |
 | 2026-06-19 | [#28697](https://github.com/sgl-project/sglang/pull/28697) | merged | [docs] Add B300 cookbook deployment options | `docs_new/src/snippets/autoregressive/intern-s1-deployment.jsx`, `docs_new/src/snippets/autoregressive/deepseek-r1-advanced-deployment.jsx`, `docs_new/src/snippets/autoregressive/glm-5-deployment.jsx` |
 | 2026-06-22 | [#28712](https://github.com/sgl-project/sglang/pull/28712) | merged | [minimax-m3] Split 1/4: sparse attention ops + JIT kernels + config foundation | `python/sglang/srt/layers/attention/minimax_sparse_ops/decode/flash_with_topk_idx.py`, `python/sglang/srt/layers/attention/minimax_sparse_ops/prefill/flash_with_topk_idx.py`, `python/sglang/srt/layers/attention/minimax_sparse_ops/tests/test_flash_with_topk_idx.py` |
 | 2026-06-23 | [#22744](https://github.com/sgl-project/sglang/pull/22744) | merged | [NVIDIA] Support TF32 matmul to improve MiniMax gate gemm performance | `python/sglang/srt/model_executor/model_runner.py`, `python/sglang/srt/server_args.py`, `docs_new/docs/advanced_features/server_arguments.mdx` |
@@ -174,8 +175,8 @@
 | 2026-08-14 | [#34542](https://github.com/sgl-project/sglang/pull/34542) | merged | [MiniMax-M3] Overlap shared and routed experts | `python/sglang/srt/models/minimax_m3.py` |
 | 2026-08-18 | [#32099](https://github.com/sgl-project/sglang/pull/32099) | merged | [AMD] MiniMax-M3 : Fuse QKV+index proj for block-fp8 | `python/sglang/srt/models/minimax_m3.py` |
 | 2026-08-20 | [#18310](https://github.com/sgl-project/sglang/pull/18310) | closed | [Fix] MiniMax-M2.1 CUDA Graph + torch.compile crashes due to outplace_all_reduce being traced by Dynamo | `python/sglang/srt/distributed/parallel_state.py` |
-| 2026-08-25 | [#20031](https://github.com/sgl-project/sglang/pull/20031) | closed | fix(minimax): support loading merged expert weights (w13) for awq | `tests/registered/models/test_minimax_m2_weights.py`, `python/sglang/srt/models/minimax_m2.py` |
 | 2026-08-25 | [#36142](https://github.com/sgl-project/sglang/pull/36142) | merged | [AMD][CI] Add MiniMax-M3-MXFP8 MI35x nightly perf benchmark | `test/registered/amd/perf/mi35x/test_minimax_m3_perf_mi35x.py` |
+| 2026-08-25 | [#20031](https://github.com/sgl-project/sglang/pull/20031) | closed | fix(minimax): support loading merged expert weights (w13) for awq | `tests/registered/models/test_minimax_m2_weights.py`, `python/sglang/srt/models/minimax_m2.py` |
 | 2026-08-28 | [#35290](https://github.com/sgl-project/sglang/pull/35290) | merged | [XPU] Lazily import tvm_ffi-dependent all_reduce kernel in minimax_m2 | `python/sglang/srt/models/minimax_m2.py` |
 | 2026-08-29 | [#22934](https://github.com/sgl-project/sglang/pull/22934) | closed | Minimax eplb bugfix | `python/sglang/srt/models/minimax_m2.py` |
 | 2026-08-29 | [#23301](https://github.com/sgl-project/sglang/pull/23301) | closed | [sgl] Stream MiniMax M2 string parameters token-by-token | `python/sglang/srt/function_call/minimax_m2.py` |
@@ -190,8 +191,62 @@
 | 2026-09-25 | [#41198](https://github.com/sgl-project/sglang/pull/41198) | merged | [Refactor] Move Step-3.5, GLM5-Next, Dots3, MiniMax-M3 and Qwen3.5 onto ffn_exit | `python/sglang/srt/models/minimax_m3.py` |
 | 2026-10-01 | [#41497](https://github.com/sgl-project/sglang/pull/41497) | merged | [AMD] Fix MiniMax-M3 EAGLE3 verification on ROCm | `python/sglang/srt/layers/attention/minimax_sparse_backend.py`, `test/registered/amd/test_minimax_rocm_verify.py` |
 | 2026-10-02 | [#41488](https://github.com/sgl-project/sglang/pull/41488) | merged | [AMD] Add opt-in MiniMax-M3 TP4 indexer context partitioning | `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py`, `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py`, `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py` |
-| 2026-10-04 | [#41707](https://github.com/sgl-project/sglang/pull/41707) | merged | [AMD] Use AITER ASM prefill for MiniMax-M3 HD128 attention | `test/registered/amd/test_minimax_hd128_asm_prefill.py`, `python/sglang/srt/layers/attention/aiter_backend.py`, `python/sglang/srt/environ.py` |
 | 2026-10-04 | [#35357](https://github.com/sgl-project/sglang/pull/35357) | merged | [AMD] MiniMax-M3: fuse sparse QK norm, RoPE and cache writes with AITER | `python/sglang/srt/models/minimax_m3.py` |
+| 2026-10-04 | [#41707](https://github.com/sgl-project/sglang/pull/41707) | merged | [AMD] Use AITER ASM prefill for MiniMax-M3 HD128 attention | `test/registered/amd/test_minimax_hd128_asm_prefill.py`, `python/sglang/srt/layers/attention/aiter_backend.py`, `python/sglang/srt/environ.py` |
+| 2026-10-08 | [#38615](https://github.com/sgl-project/sglang/pull/38615) | merged | [MiniMax-M3] Instantiate the decode block top-k in register buckets | `python/sglang/kernels/jit/csrc/minimax/minimax_decode_topk.cuh`, `test/registered/kernels/ops/attention/test_minimax_decode_topk.py`, `test/registered/kernels/ops/attention/test_minimax_decode_topk_page_table.py` |
+| 2026-10-08 | [#38841](https://github.com/sgl-project/sglang/pull/38841) | merged | [MiniMax-M3] Decode: paged K/V tile loads and a tiny GEMM for the router projection | `python/sglang/srt/models/minimax_m3.py`, `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py`, `test/registered/kernels/ops/attention/test_minimax_sparse_decode_paged_tile.py` |
+| 2026-10-09 | [#42772](https://github.com/sgl-project/sglang/pull/42772) | merged | [AMD] Keep MiniMax decode-score tile at 128 tokens off gfx950 | `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` |
+| 2026-10-09 | [#43259](https://github.com/sgl-project/sglang/pull/43259) | merged | [AMD] Run the MiniMax indexer CP test on MI35X, not MI300 | `test/registered/amd/test_minimax_indexer_cp.py` |
+| 2026-10-09 | [#42614](https://github.com/sgl-project/sglang/pull/42614) | merged | [AMD] MiniMax-M3 indexer CP: packed scoring for EAGLE verify rows | `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py`, `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py`, `python/sglang/kernels/ops/attention/minimax_sparse/decode/indexer_cp.py` |
+| 2026-10-21 | [#40120](https://github.com/sgl-project/sglang/pull/40120) | merged | [Doc] [NPU] cookbook: add tested A2 deployment and A3 reference for MiniMax-M2.5 | `docs/cookbook/autoregressive/MiniMax/MiniMax-M2.5.mdx`, `docs/src/snippets/autoregressive/minimax-m25-deployment.jsx`, `docs/scripts/tests/minimax-m25-deployment.test.mjs` |
+| 2026-10-22 | [#34241](https://github.com/sgl-project/sglang/pull/34241) | merged | [Fix] [AMD] test: Recalibrate MiniMax-M2.7 GSM8K threshold 0.93->0.91 for MI300 runners | `test/registered/amd/accuracy/mi30x/test_minimax_m27_eval_amd.py` |
+| 2026-10-23 | [#45924](https://github.com/sgl-project/sglang/pull/45924) | merged | [Doc] Cookbook: add MiniMax-M3.1 | `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx`, `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx`, `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx` |
+| 2026-10-24 | [#45179](https://github.com/sgl-project/sglang/pull/45179) | merged | [Perf] diffusion/minimax-h3: Batch the video VAE decoder tiles and fuse the output chain | `python/sglang/test/kernels/minimax_h3_vae.py` |
+| 2026-10-24 | [#46133](https://github.com/sgl-project/sglang/pull/46133) | merged | [Fix] minimax-m3: Type nested tool-call arguments and count self-opened reasoning | `test/registered/unit/function_call/test_minimax_m3_detector.py`, `python/sglang/srt/function_call/minimax_m3.py` |
+| 2026-10-25 | [#46135](https://github.com/sgl-project/sglang/pull/46135) | merged | [Perf] minimax-sparse: Speed up MiniMax-M3 sparse attention on Hopper | `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py`, `python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py`, `python/sglang/kernels/ops/attention/minimax_sparse/prefill/flash_with_topk_idx.py` |
+| 2026-10-25 | [#46140](https://github.com/sgl-project/sglang/pull/46140) | merged | [Feat] quantization: Add the MiniMax-M3.1 NVFP4 MoE method | `python/sglang/srt/layers/quantization/minimax_m3_nvfp4.py`, `python/sglang/srt/configs/minimax_vl.py`, `test/registered/kernels/ops/moe/test_minimax_m31_nvfp4_trtllm_moe.py` |
+| 2026-10-26 | [#46506](https://github.com/sgl-project/sglang/pull/46506) | merged | [Doc] cookbook: Add MiniMax-M3.1-Flash AgentX launches and refresh with nine InferenceX PRs | `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx`, `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` |
+| 2026-10-26 | [#46546](https://github.com/sgl-project/sglang/pull/46546) | merged | [Doc] cookbook: MiniMax-M3.1 GB200 recipes and B200 Low-Latency (MonoKernel) | `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx`, `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` |
+| 2026-10-26 | [#46547](https://github.com/sgl-project/sglang/pull/46547) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches with MiniMax-M3.1-Flash B200 / GB200 HiCache points | `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` |
+| 2026-10-26 | [#45925](https://github.com/sgl-project/sglang/pull/45925) | merged | [Feat] minimax: Support MiniMax-M3.1-Flash | `python/sglang/srt/multimodal/processors/minimax_m3_vl.py`, `test/registered/unit/multimodal/test_minimax_m31_processor.py`, `test/registered/unit/models/test_minimax_m31_model.py` |
+| 2026-10-29 | [#46868](https://github.com/sgl-project/sglang/pull/46868) | merged | [Feat] minimax-m3.1: Support DSpark on Hopper | `test/registered/unit/models/test_minimax_m31_model.py`, `python/sglang/srt/arg_groups/model_overrides/minimax_m3.py`, `test/registered/amd/test_minimax_rocm_verify.py` |
+| 2026-10-29 | [#47303](https://github.com/sgl-project/sglang/pull/47303) | merged | [Doc] cookbook: Add MiniMax-M3.1-Flash B300 TP2 SPF AgentX points | `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` |
+| 2026-10-30 | [#46627](https://github.com/sgl-project/sglang/pull/46627) | merged | [Test] minimax-m3.1: Add nightly e2e tests on H200 and B300 | `test/registered/e2e/models_large/test_minimax_m31_flash_gb300.py`, `test/registered/e2e/models_large/test_minimax_m31_flash_h200.py` |
+| 2026-10-31 | [#45174](https://github.com/sgl-project/sglang/pull/45174) | merged | [Fix] Minimax-M3: Deterministic tie-breaking in the CUDA radix decode top-k | `python/sglang/kernels/jit/csrc/minimax/minimax_decode_topk.cuh`, `test/registered/kernels/ops/attention/test_minimax_decode_topk.py` |
+| 2026-10-31 | [#47623](https://github.com/sgl-project/sglang/pull/47623) | merged | [Doc] cookbook: Update MiniMax-M3.1-Flash AgentX launches | `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` |
+| 2026-11-01 | [#47699](https://github.com/sgl-project/sglang/pull/47699) | merged | [Doc] cookbook: Add MiniMax-M3.1-Flash GB300 PD AgentX points | `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` |
+| 2026-11-01 | [#47789](https://github.com/sgl-project/sglang/pull/47789) | merged | [CI] nightly: Disable the MiniMax-M3.1-Flash H200 test while it times out | `test/registered/e2e/models_large/test_minimax_m31_flash_h200.py` |
+| 2026-11-01 | [#46690](https://github.com/sgl-project/sglang/pull/46690) | merged | [Feat] [AMD] minimax: gfx950 sparse attention, NVFP4 KV and DSpark verify kernels | `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py`, `python/sglang/kernels/ops/attention/minimax_m3_qk_norm_rope.py`, `python/sglang/kernels/ops/attention/minimax_sparse/decode/nvfp4_decode_gfx950.py` |
+| 2026-11-01 | [#46691](https://github.com/sgl-project/sglang/pull/46691) | merged | [Feat] [AMD] minimax: gfx950 MoE, router GEMV, block-fp8 GEMM and fp8 producer kernels | `python/sglang/kernels/ops/layernorm/minimax_m3_rmsnorm.py`, `test/registered/kernels/ops/layernorm/test_minimax_m3_rmsnorm.py` |
+| 2026-11-02 | [#47791](https://github.com/sgl-project/sglang/pull/47791) | merged | [Doc] cookbook: Sync MiniMax-M3.1-Flash GB300 AgentX points | `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` |
+| 2026-11-02 | [#47675](https://github.com/sgl-project/sglang/pull/47675) | merged | [Refactor] memory-pool: Build MiniMax K-only index host pools from buffer info | `test/registered/unit/mem_cache/test_minimax_sparse_pool_host_unit.py`, `python/sglang/srt/mem_cache/pool_host/mha.py`, `python/sglang/srt/mem_cache/memory_pool.py` |
+| 2026-11-02 | [#47844](https://github.com/sgl-project/sglang/pull/47844) | merged | [Doc] [AMD] cookbook: Verify MiniMax-M3.1-Flash High-Throughput on MI355X | `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx`, `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` |
+| 2026-11-03 | [#48070](https://github.com/sgl-project/sglang/pull/48070) | merged | [Doc] cookbook: Add MiniMax-M3.1-Flash GB300 MonoKernel and DEP16 AgentX points | `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` |
+| 2026-11-03 | [#47119](https://github.com/sgl-project/sglang/pull/47119) | merged | [Feat] sgl-router: Render MiniMax-M3 and M3.1 through sglang-processor | `rust/sglang-processor/src/render/models/minimax_m3.rs`, `rust/sglang-processor/tests/fixtures/parity/minimax-m3.1-flash.json`, `rust/sglang-processor/tests/fixtures/parity/minimax-m3.json` |
+| 2026-11-03 | [#48125](https://github.com/sgl-project/sglang/pull/48125) | merged | [Feat] unified_cache: Support MiniMax-M3.1 in the direct external linker | `test/registered/unit/mem_cache/test_linker_pool_assembler.py`, `python/sglang/srt/mem_cache/hybrid_cache/linker_pool_assembler.py` |
+| 2026-11-05 | [#47187](https://github.com/sgl-project/sglang/pull/47187) | merged | [Doc] minimax-m3: Route GB300 decode to trtllm_mha in the cookbook recipe (prefill stays fa4) | `docs/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx`, `docs/src/snippets/configs/MiniMaxAI/minimax-m3.jsx`, `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx` |
+| 2026-11-06 | [#46597](https://github.com/sgl-project/sglang/pull/46597) | merged | [Perf] [NVIDIA] minimax-sparse: Run the decode indexer CP on Hopper at TP4 and TP8 | `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py`, `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py`, `test/registered/kernels/ops/attention/test_minimax_indexer_cp.py` |
+| 2026-11-07 | [#48531](https://github.com/sgl-project/sglang/pull/48531) | merged | [Perf] [NVIDIA] fp8: Let the Hopper block GEMV take K=6144 for MiniMax M3.1 | `python/sglang/kernels/ops/gemm/hopper_fp8_block_gemv.py` |
+| 2026-11-08 | [#46693](https://github.com/sgl-project/sglang/pull/46693) | merged | [Feat] [AMD] minimax: Support MiniMax-M3.1-Flash on MI350X / MI355X (gfx950) | `python/sglang/srt/models/minimax_common/amd/minimax_m3_hip.py`, `test/registered/unit/models/test_minimax_m31_model.py`, `python/sglang/srt/layers/quantization/minimax_m3_nvfp4_hip.py` |
+| 2026-11-08 | [#46694](https://github.com/sgl-project/sglang/pull/46694) | merged | [Perf] [AMD] minimax: decode indexer CP for DSpark verify on the NVFP4 index cache | `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py`, `test/registered/unit/models/test_minimax_m31_model.py`, `python/sglang/srt/models/minimax_m3.py` |
+| 2026-11-09 | [#49088](https://github.com/sgl-project/sglang/pull/49088) | merged | [Perf] [NVIDIA] minimax-sparse: Run the decode indexer CP on Hopper at TP8 with attention DP2 | `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py`, `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py` |
+| 2026-11-10 | [#46052](https://github.com/sgl-project/sglang/pull/46052) | merged | [Doc] cookbook: Fix the dead MiniMax-H3 "Learn more" anchors | `docs/src/snippets/configs/MiniMaxAI/minimax-h3.jsx` |
+| 2026-11-10 | [#46944](https://github.com/sgl-project/sglang/pull/46944) | merged | [CI] [AMD] minimax-m3.1: Add a MI35x MXFP4 + DSpark nightly accuracy gate | `test/registered/amd/accuracy/mi35x/test_minimax_m31_flash_mxfp4_eval_mi35x.py` |
+| 2026-11-10 | [#49552](https://github.com/sgl-project/sglang/pull/49552) | merged | [Feat] diffusion/model: Support MiniMaxAI/MiniMax-H3-Image | `docs/src/snippets/configs/MiniMaxAI/minimax-h3-image.jsx` |
+| 2026-11-12 | [#49793](https://github.com/sgl-project/sglang/pull/49793) | merged | [CI] [NPU] accuracy: Add 8-NPU suite for MiniMax-M2.5 W8A8 4p GPQA | `test/registered/npu/accuracy/minimax_m2_5/test_npu_minimax_m2_5_w8a8_4p_in64k_out1k_prefix90_50ms_gpqa.py` |
+| 2026-11-12 | [#49707](https://github.com/sgl-project/sglang/pull/49707) | merged | [Feat] [AMD] diffusion: Run MiniMax-H3-Image on ROCm and add MI300X/MI325X/MI350X/MI355X cookbook recipes | `docs/src/snippets/configs/MiniMaxAI/minimax-h3-image.jsx` |
+| 2026-11-16 | [#50489](https://github.com/sgl-project/sglang/pull/50489) | merged | [CI] [AMD] nightly-benchmark: Run InferenceX's AgentX MiniMax-M3.1-Flash DSpark curve on MI35x | `test/registered/amd/perf/mi35x/test_minimax_m31_flash_agentx_mi35x.py` |
+| 2026-11-19 | [#51382](https://github.com/sgl-project/sglang/pull/51382) | merged | [Perf] MiniMax-M3: overlap the shared expert with MegaMoE under CUDA graph | `python/sglang/srt/models/minimax_m3.py` |
+| 2026-11-24 | [#36691](https://github.com/sgl-project/sglang/pull/36691) | merged | [Fix] function_call: Make MiniMax-M2 streaming match detect_and_parse | `test/registered/unit/function_call/test_minimax_m2_detector.py`, `python/sglang/srt/function_call/minimax_m2.py` |
+| 2026-11-26 | [#47610](https://github.com/sgl-project/sglang/pull/47610) | merged | [Fix] pd: Pair MiniMax sparse state by layer id under PP | `test/registered/unit/disaggregation/test_mooncake_transfer_batching.py`, `python/sglang/srt/mem_cache/static_kv_storage.py`, `python/sglang/srt/mem_cache/memory_pool.py` |
+| 2026-11-27 | [#52870](https://github.com/sgl-project/sglang/pull/52870) | merged | [Refactor] minimax_sparse: Split MiniMax sparse attention into platform/quantization subpackage | `python/sglang/srt/layers/attention/minimax_sparse/npu_backend.py`, `python/sglang/srt/layers/attention/minimax_sparse/bf16_backend.py`, `python/sglang/srt/layers/attention/minimax_sparse/base.py` |
+| 2026-11-27 | [#53491](https://github.com/sgl-project/sglang/pull/53491) | merged | [Fix] minimax: Cap MSA-v1 decode plan pages at the indexer limit | `test/registered/unit/models/test_minimax_m31_model.py`, `python/sglang/srt/layers/attention/minimax_sparse/msa_v1_backend.py` |
+| 2026-11-28 | [#46397](https://github.com/sgl-project/sglang/pull/46397) | merged | [Fix] [AMD] deterministic: Batch-invariant MiniMax sparse-attention decode | `test/registered/amd/test_minimax_sparse_decode_batch_invariant.py`, `python/sglang/kernels/ops/attention/minimax_sparse/common/utils.py`, `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` |
+| 2026-11-28 | [#51623](https://github.com/sgl-project/sglang/pull/51623) | merged | [Fix] minimax-m3: Give the vision tower the `device` the DP encoder reads on an empty rank | `test/registered/unit/models/test_minimax_m31_model.py`, `python/sglang/srt/models/minimax_vl_common.py` |
+| 2026-12-03 | [#50338](https://github.com/sgl-project/sglang/pull/50338) | merged | [Perf] minimax_m3: Default MXFP8 dense GEMMs to prebuilt CUTLASS outside decode servers | `python/sglang/srt/arg_groups/model_overrides/minimax_m3.py` |
+| 2026-12-04 | [#51596](https://github.com/sgl-project/sglang/pull/51596) | merged | [Perf] [NVIDIA] minimax-m3.1: Overlap the routed-input NVFP4 quant with the router GEMM | `test/registered/unit/models/test_minimax_m31_model.py`, `python/sglang/srt/models/minimax_m3.py` |
+| 2026-12-05 | [#51606](https://github.com/sgl-project/sglang/pull/51606) | merged | [Perf] minimax-m3: Leave SMs for the shared experts forked beside MegaMoE | `python/sglang/srt/models/minimax_m3.py` |
+| 2026-12-05 | [#55451](https://github.com/sgl-project/sglang/pull/55451) | merged | [Doc] cookbook: Pin MiniMax-M3.1 MSA install to the Dockerfile's MSA_COMMIT | `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1018,9 +1073,9 @@ diff -- test/registered/amd/accuracy/mi30x/test_minimax_m27_eval_amd.py
 - Link: https://github.com/sgl-project/sglang/pull/22432
 - Status/date: closed / 2026-04-27
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 1 files, +69/-11, 154 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "[NPU] add split_qkv_tp_rmsnorm_rope ops for minimax2"; model line: MiniMax M2/M3 Series; category: model support/runtime entry; main diff: `python/sglang/srt/models/minimax_m2.py`; technical summary: Covers "[NPU] add split_qkv_tp_rmsnorm_rope ops for minimax2"; the main implementation surface is `python/sglang/srt/models/minimax_m2.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/models/minimax_m2.py` modified +69/-11 (80 lines); hunks: -17,7 +17,7; -42,6 +42,7; symbols: forward_prepare, forward_prepare_npu, forward_core, forward, touching `forward_prepare, forward_prepare_npu, forward_core`.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +69/-11, 154 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/minimax_m2.py` modified +69/-11 (80 lines); hunks: -17,7 +17,7; -42,6 +42,7; symbols: forward_prepare, forward_prepare_npu, forward_core, forward, touching `forward_prepare, forward_prepare_npu, forward_core`.
 - Code diff details:
   - `python/sglang/srt/models/minimax_m2.py` modified +69/-11 (80 lines); hunks: -17,7 +17,7; -42,6 +42,7; symbols: forward_prepare, forward_prepare_npu, forward_core, forward
 - Key code excerpts:
@@ -1036,7 +1091,7 @@ diff -- python/sglang/srt/models/minimax_m2.py
 +    is_npu,
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/minimax_m2.py` modified +69/-11
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/minimax_m2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
@@ -1556,9 +1611,9 @@ diff -- python/sglang/srt/model_loader/utils.py
 - Link: https://github.com/sgl-project/sglang/pull/19468
 - Status/date: closed / 2026-06-09
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 3 files, +10/-2, 35 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "fix[minimax]: support deepep with minimax models"; model line: MiniMax M2/M3 Series; category: bug fix; main diff: `python/sglang/srt/server_args.py`, `docker/Dockerfile`, `scripts/ci/cuda/ci_install_deepep.sh`; technical summary: Covers "fix[minimax]: support deepep with minimax models"; the main implementation surface is `python/sglang/srt/server_args.py`, `docker/Dockerfile`, `scripts/ci/cuda/ci_install_deepep.sh`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/server_args.py` modified +6/-0 (6 lines); hunks: -2117,6 +2117,12 @@ def _handle_model_specific_adjustments(self):; symbols: _handle_model_specific_adjustments, touching `_handle_model_specific_adjustments`; `docker/Dockerfile` modified +2/-1 (3 lines); hunks: -9,7 +9,8 @@ ARG HOPPER_SBO=0; `scripts/ci/cuda/ci_install_deepep.sh` modified +2/-1 (3 lines); hunks: -88,9 +88,10 @@ if [ "$GRACE_BLACKWELL" = "1" ]; then.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +10/-2, 35 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/server_args.py` modified +6/-0 (6 lines); hunks: -2117,6 +2117,12 @@ def _handle_model_specific_adjustments(self):; symbols: _handle_model_specific_adjustments, touching `_handle_model_specific_adjustments`; `docker/Dockerfile` modified +2/-1 (3 lines); hunks: -9,7 +9,8 @@ ARG HOPPER_SBO=0; `scripts/ci/cuda/ci_install_deepep.sh` modified +2/-1 (3 lines); hunks: -88,9 +88,10 @@ if [ "$GRACE_BLACKWELL" = "1" ]; then.
 - Code diff details:
   - `python/sglang/srt/server_args.py` modified +6/-0 (6 lines); hunks: -2117,6 +2117,12 @@ def _handle_model_specific_adjustments(self):; symbols: _handle_model_specific_adjustments
   - `docker/Dockerfile` modified +2/-1 (3 lines); hunks: -9,7 +9,8 @@ ARG HOPPER_SBO=0
@@ -1585,7 +1640,7 @@ diff -- scripts/ci/cuda/ci_install_deepep.sh
 +    git checkout ${DEEPEP_COMMIT} && \
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/server_args.py` modified +6/-0
   - other: `docker/Dockerfile` modified +2/-1; `scripts/ci/cuda/ci_install_deepep.sh` modified +2/-1
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/server_args.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
@@ -1631,33 +1686,6 @@ diff -- python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
   - runtime: `python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py` removed +0/-860; `python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py` added +846/-0; `python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py` renamed +294/-463; `python/sglang/srt/model_executor/breakable_cuda_graph_runner.py` removed +0/-541; `python/sglang/srt/model_executor/runner_utils/buffers.py` added +442/-0; `python/sglang/srt/model_executor/runner_backend/tc_piecewise_cuda_graph_backend.py` added +225/-0
 - Risk and verification: The diff ships test coverage in `python/sglang/test/doc_patch.py`, `python/sglang/test/kits/attention_unittest/attention_methods/dense_attention.py`, `python/sglang/test/kits/attention_unittest/attention_methods/dsa_attention.py`, `python/sglang/test/kits/attention_unittest/attention_methods/dsv4_attention.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
-### PR #17826 - Support Pipeline and Data Parallelism for MiniMax-M2
-
-- Link: https://github.com/sgl-project/sglang/pull/17826
-- Status/date: closed / 2026-06-11
-- Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 1 files, +167/-70, 479 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "Support Pipeline and Data Parallelism for MiniMax-M2"; model line: MiniMax M2/M3 Series; category: model support/runtime entry; main diff: `python/sglang/srt/models/minimax_m2.py`; technical summary: Covers "Support Pipeline and Data Parallelism for MiniMax-M2"; the main implementation surface is `python/sglang/srt/models/minimax_m2.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/models/minimax_m2.py` modified +167/-70 (237 lines); hunks: -16,7 +16,8; -28,7 +29,6; symbols: MiniMaxM2RMSNormTP, __init__, weight_loader, ebias_weight_loader, touching `MiniMaxM2RMSNormTP, __init__, weight_loader`.
-- Code diff details:
-  - `python/sglang/srt/models/minimax_m2.py` modified +167/-70 (237 lines); hunks: -16,7 +16,8; -28,7 +29,6; symbols: MiniMaxM2RMSNormTP, __init__, weight_loader, ebias_weight_loader
-- Key code excerpts:
-
-```diff
-diff -- python/sglang/srt/models/minimax_m2.py
-@@ -16,7 +16,8 @@
--from typing import Iterable, Optional, Set, Tuple, Union
-+from contextlib import nullcontext
-+from typing import Iterable, List, Optional, Set, Tuple, Union
-@@ -28,7 +29,6 @@
--    get_tensor_model_parallel_rank,
-@@ -39,6 +39,11 @@
-```
-
-- Reviewed files:
-  - runtime: `python/sglang/srt/models/minimax_m2.py` modified +167/-70
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/minimax_m2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
-
 ### PR #24465 - [NVIDIA] Update Minimax-M2.5,M2.7 docs with flags for performance
 
 - Link: https://github.com/sgl-project/sglang/pull/24465
@@ -1696,6 +1724,33 @@ diff -- docs_new/docs/references/environment_variables.mdx
 - Reviewed files:
   - docs: `docs_new/src/snippets/autoregressive/minimax-m27-deployment.jsx` modified +41/-3; `docs_new/src/snippets/autoregressive/minimax-m25-deployment.jsx` modified +16/-0; `docs_new/docs/references/environment_variables.mdx` modified +5/-0
 - Risk and verification: This is mostly docs/examples in `docs_new/docs/references/environment_variables.mdx`, `docs_new/src/snippets/autoregressive/minimax-m25-deployment.jsx`, `docs_new/src/snippets/autoregressive/minimax-m27-deployment.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #17826 - Support Pipeline and Data Parallelism for MiniMax-M2
+
+- Link: https://github.com/sgl-project/sglang/pull/17826
+- Status/date: closed / 2026-06-11
+- Trace source: preserved from an explicit existing history/skill citation
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +167/-70, 479 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/minimax_m2.py` modified +167/-70 (237 lines); hunks: -16,7 +16,8; -28,7 +29,6; symbols: MiniMaxM2RMSNormTP, __init__, weight_loader, ebias_weight_loader, touching `MiniMaxM2RMSNormTP, __init__, weight_loader`.
+- Code diff details:
+  - `python/sglang/srt/models/minimax_m2.py` modified +167/-70 (237 lines); hunks: -16,7 +16,8; -28,7 +29,6; symbols: MiniMaxM2RMSNormTP, __init__, weight_loader, ebias_weight_loader
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/minimax_m2.py
+@@ -16,7 +16,8 @@
+-from typing import Iterable, Optional, Set, Tuple, Union
++from contextlib import nullcontext
++from typing import Iterable, List, Optional, Set, Tuple, Union
+@@ -28,7 +29,6 @@
+-    get_tensor_model_parallel_rank,
+@@ -39,6 +39,11 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/minimax_m2.py` modified +167/-70
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/minimax_m2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #28060 - docs
 
@@ -1826,122 +1881,6 @@ diff -- docs_new/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx
   - docs: `docs_new/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx` modified +26/-21; `docs_new/src/snippets/configs/MiniMaxAI/minimax-m3.jsx` modified +16/-6; `docs_new/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx` modified +10/-8
 - Risk and verification: This is mostly docs/examples in `docs_new/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx`, `docs_new/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx`, `docs_new/src/snippets/configs/MiniMaxAI/minimax-m3.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
-### PR #20489 - fix(dp-attn): fix issues with dp-attention for MiniMax M2 and general…
-
-- Link: https://github.com/sgl-project/sglang/pull/20489
-- Status/date: closed / 2026-06-18
-- Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 5 files, +118/-20, 247 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "fix(dp-attn): fix issues with dp-attention for MiniMax M2 and general…"; model line: MiniMax M2/M3 Series; category: bug fix; main diff: `python/sglang/srt/models/minimax_m2.py`, `python/sglang/srt/model_executor/model_runner.py`, `python/sglang/srt/layers/rotary_embedding/base.py`; technical summary: Covers "fix(dp-attn): fix issues with dp-attention for MiniMax M2 and general…"; the main implementation surface is `python/sglang/srt/models/minimax_m2.py`, `python/sglang/srt/model_executor/model_runner.py`, `python/sglang/srt/layers/rotary_embedding/base.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/models/minimax_m2.py` modified +33/-16 (49 lines); hunks: -27,10 +27,14; -244,10 +248,16 @@ def rms_apply_serial(; symbols: rms_apply_serial, MiniMaxM2RMSNormTP, __init__, weight_loader, touching `rms_apply_serial, MiniMaxM2RMSNormTP, __init__`; `python/sglang/srt/model_executor/model_runner.py` modified +2/-2 (4 lines); hunks: -1976,14 +1976,14 @@ def _dummy_run(self, batch_size: int, run_ctx=None):; symbols: _dummy_run, touching `_dummy_run`; `python/sglang/srt/layers/rotary_embedding/base.py` modified +2/-0 (2 lines); hunks: -291,6 +291,8 @@ def forward_cuda(; symbols: forward_cuda, touching `forward_cuda`; `PR_DESCRIPTION.md` added +78/-0 (78 lines); hunks: -0,0 +1,78.
-- Code diff details:
-  - `python/sglang/srt/models/minimax_m2.py` modified +33/-16 (49 lines); hunks: -27,10 +27,14; -244,10 +248,16 @@ def rms_apply_serial(; symbols: rms_apply_serial, MiniMaxM2RMSNormTP, __init__, weight_loader
-  - `python/sglang/srt/model_executor/model_runner.py` modified +2/-2 (4 lines); hunks: -1976,14 +1976,14 @@ def _dummy_run(self, batch_size: int, run_ctx=None):; symbols: _dummy_run
-  - `python/sglang/srt/layers/rotary_embedding/base.py` modified +2/-0 (2 lines); hunks: -291,6 +291,8 @@ def forward_cuda(; symbols: forward_cuda
-  - `PR_DESCRIPTION.md` added +78/-0 (78 lines); hunks: -0,0 +1,78
-  - `python/sglang/srt/mem_cache/memory_pool.py` modified +3/-2 (5 lines); hunks: -100,9 +100,10 @@ def _set_kv_buffer_impl(; symbols: _set_kv_buffer_impl
-- Key code excerpts:
-
-```diff
-diff -- python/sglang/srt/models/minimax_m2.py
-@@ -27,10 +27,14 @@
-+    GroupCoordinator,
-+    get_attn_tp_group,
-+    get_attn_tensor_model_parallel_world_size,
-+    get_tp_group,
-@@ -244,10 +248,16 @@ def rms_apply_serial(
--    def __init__(self, hidden_size: int, eps: float = 1e-6) -> None:
-diff -- python/sglang/srt/model_executor/model_runner.py
-@@ -1976,14 +1976,14 @@ def _dummy_run(self, batch_size: int, run_ctx=None):
--                    [num_tokens],
-+                    [num_tokens] * self.server_args.dp_size,
--                    [num_tokens],
-+                    [num_tokens] * self.server_args.dp_size,
-diff -- python/sglang/srt/layers/rotary_embedding/base.py
-@@ -291,6 +291,8 @@ def forward_cuda(
-+            if batch_size == 0:
-+                return query, key
-```
-
-- Reviewed files:
-  - runtime: `python/sglang/srt/models/minimax_m2.py` modified +33/-16; `python/sglang/srt/model_executor/model_runner.py` modified +2/-2; `python/sglang/srt/layers/rotary_embedding/base.py` modified +2/-0; `python/sglang/srt/mem_cache/memory_pool.py` modified +3/-2
-  - other: `PR_DESCRIPTION.md` added +78/-0
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/rotary_embedding/base.py`, `python/sglang/srt/mem_cache/memory_pool.py`, `python/sglang/srt/model_executor/model_runner.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
-
-### PR #20873 - docs: add MiniMax-M2.7 and M2.7-highspeed model support
-
-- Link: https://github.com/sgl-project/sglang/pull/20873
-- Status/date: closed / 2026-06-18
-- Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 2 files, +15/-3, 41 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "docs: add MiniMax-M2.7 and M2.7-highspeed model support"; model line: MiniMax M2/M3 Series; category: docs/tests/CI; main diff: `docs/basic_usage/minimax_m2.md`, `docs/supported_models/text_generation/generative_models.md`; technical summary: Covers "docs: add MiniMax-M2.7 and M2.7-highspeed model support"; the main implementation surface is `docs/basic_usage/minimax_m2.md`, `docs/supported_models/text_generation/generative_models.md`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `docs/basic_usage/minimax_m2.md` modified +14/-2 (16 lines); hunks: -1,13 +1,14; -83,3 +84,14 @@ curl http://localhost:8000/v1/chat/completions \; `docs/supported_models/text_generation/generative_models.md` modified +1/-1 (2 lines); hunks: -37,7 +37,7 @@ in the GitHub search bar..
-- Code diff details:
-  - `docs/basic_usage/minimax_m2.md` modified +14/-2 (16 lines); hunks: -1,13 +1,14; -83,3 +84,14 @@ curl http://localhost:8000/v1/chat/completions \
-  - `docs/supported_models/text_generation/generative_models.md` modified +1/-1 (2 lines); hunks: -37,7 +37,7 @@ in the GitHub search bar.
-- Key code excerpts:
-
-```diff
-diff -- docs/basic_usage/minimax_m2.md
-@@ -1,13 +1,14 @@
--# MiniMax M2.5/M2.1/M2 Usage
-+# MiniMax M2.7/M2.5/M2.1/M2 Usage
--[MiniMax-M2.5](https://huggingface.co/MiniMaxAI/MiniMax-M2.5), [MiniMax-M2.1](https://huggingface.co/MiniMaxAI/MiniMax-M2.1), and [MiniMax-M2](https://huggingface.co/MiniMaxAI/Min
-+[MiniMax-M2.7](https://huggingface.co/MiniMaxAI/MiniMax-M2.7), [MiniMax-M2.5](https://huggingface.co/MiniMaxAI/MiniMax-M2.5), [MiniMax-M2.1](https://huggingface.co/MiniMaxAI/MiniM
-+- [MiniMaxAI/MiniMax-M2.7](https://huggingface.co/MiniMaxAI/MiniMax-M2.7)
-@@ -83,3 +84,14 @@ curl http://localhost:8000/v1/chat/completions \
-diff -- docs/supported_models/text_generation/generative_models.md
-@@ -37,7 +37,7 @@ in the GitHub search bar.
--| **MiniMax-M2** (M2, M2.1, M2.5)               | `MiniMaxAI/MiniMax-M2.5`, `MiniMaxAI/MiniMax-M2.1`, `MiniMaxAI/MiniMax-M2` | MiniMax's SOTA LLM for coding & agentic workflows. |
-+| **MiniMax-M2** (M2, M2.1, M2.5, M2.7)               | `MiniMaxAI/MiniMax-M2.7`, `MiniMaxAI/MiniMax-M2.5`, `MiniMaxAI/MiniMax-M2.1`, `MiniMaxAI/MiniMax-M2` | MiniMax's SOTA LLM f
-```
-
-- Reviewed files:
-  - docs: `docs/basic_usage/minimax_m2.md` modified +14/-2; `docs/supported_models/text_generation/generative_models.md` modified +1/-1
-- Risk and verification: This is mostly docs/examples in `docs/basic_usage/minimax_m2.md`, `docs/supported_models/text_generation/generative_models.md`; validation should confirm the documented command still maps to current CLI flags and model repo names.
-
-### PR #20975 - fix(dp-attn): fix issues with dp-attention for MiniMax M2
-
-- Link: https://github.com/sgl-project/sglang/pull/20975
-- Status/date: closed / 2026-06-18
-- Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 6 files, +122/-20, 258 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "fix(dp-attn): fix issues with dp-attention for MiniMax M2"; model line: MiniMax M2/M3 Series; category: bug fix; main diff: `python/sglang/srt/models/minimax_m2.py`, `python/sglang/srt/layers/dp_attention.py`, `python/sglang/srt/model_executor/model_runner.py`; technical summary: Covers "fix(dp-attn): fix issues with dp-attention for MiniMax M2"; the main implementation surface is `python/sglang/srt/models/minimax_m2.py`, `python/sglang/srt/layers/dp_attention.py`, `python/sglang/srt/model_executor/model_runner.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/models/minimax_m2.py` modified +33/-16 (49 lines); hunks: -28,10 +28,14; -247,10 +251,16 @@ def rms_apply_serial(; symbols: rms_apply_serial, MiniMaxM2RMSNormTP, __init__, weight_loader, touching `rms_apply_serial, MiniMaxM2RMSNormTP, __init__`; `python/sglang/srt/layers/dp_attention.py` modified +4/-0 (4 lines); hunks: -328,6 +328,10 @@ def get_attention_tp_size() -> int:; symbols: get_attention_tp_size, get_attention_tp_world_size, get_attention_cp_group, touching `get_attention_tp_size, get_attention_tp_world_size, get_attention_cp_group`; `python/sglang/srt/model_executor/model_runner.py` modified +2/-2 (4 lines); hunks: -2121,14 +2121,14 @@ def _dummy_run(self, batch_size: int, run_ctx=None):; symbols: _dummy_run, touching `_dummy_run`; `python/sglang/srt/layers/rotary_embedding/base.py` modified +2/-0 (2 lines); hunks: -291,6 +291,8 @@ def forward_cuda(; symbols: forward_cuda, touching `forward_cuda`.
-- Code diff details:
-  - `python/sglang/srt/models/minimax_m2.py` modified +33/-16 (49 lines); hunks: -28,10 +28,14; -247,10 +251,16 @@ def rms_apply_serial(; symbols: rms_apply_serial, MiniMaxM2RMSNormTP, __init__, weight_loader
-  - `python/sglang/srt/layers/dp_attention.py` modified +4/-0 (4 lines); hunks: -328,6 +328,10 @@ def get_attention_tp_size() -> int:; symbols: get_attention_tp_size, get_attention_tp_world_size, get_attention_cp_group
-  - `python/sglang/srt/model_executor/model_runner.py` modified +2/-2 (4 lines); hunks: -2121,14 +2121,14 @@ def _dummy_run(self, batch_size: int, run_ctx=None):; symbols: _dummy_run
-  - `python/sglang/srt/layers/rotary_embedding/base.py` modified +2/-0 (2 lines); hunks: -291,6 +291,8 @@ def forward_cuda(; symbols: forward_cuda
-  - `PR_DESCRIPTION.md` added +78/-0 (78 lines); hunks: -0,0 +1,78
-- Key code excerpts:
-
-```diff
-diff -- python/sglang/srt/models/minimax_m2.py
-@@ -28,10 +28,14 @@
-+    GroupCoordinator,
-+    get_attention_tp_group,
-+    get_attention_tp_world_size,
-+    get_tp_group,
-@@ -247,10 +251,16 @@ def rms_apply_serial(
--    def __init__(self, hidden_size: int, eps: float = 1e-6) -> None:
-diff -- python/sglang/srt/layers/dp_attention.py
-@@ -328,6 +328,10 @@ def get_attention_tp_size() -> int:
-+def get_attention_tp_world_size() -> int:
-+    return get_attn_tensor_model_parallel_world_size()
-diff -- python/sglang/srt/model_executor/model_runner.py
-@@ -2121,14 +2121,14 @@ def _dummy_run(self, batch_size: int, run_ctx=None):
--                    [num_tokens],
-+                    [num_tokens] * self.server_args.dp_size,
--                    [num_tokens],
-+                    [num_tokens] * self.server_args.dp_size,
-```
-
-- Reviewed files:
-  - runtime: `python/sglang/srt/models/minimax_m2.py` modified +33/-16; `python/sglang/srt/layers/dp_attention.py` modified +4/-0; `python/sglang/srt/model_executor/model_runner.py` modified +2/-2; `python/sglang/srt/layers/rotary_embedding/base.py` modified +2/-0; `python/sglang/srt/mem_cache/memory_pool.py` modified +3/-2
-  - other: `PR_DESCRIPTION.md` added +78/-0
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/dp_attention.py`, `python/sglang/srt/layers/rotary_embedding/base.py`, `python/sglang/srt/mem_cache/memory_pool.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
-
 ### PR #28567 - Add get_parallel(): a structured accessor for parallel-topology state
 
 - Link: https://github.com/sgl-project/sglang/pull/28567
@@ -2014,6 +1953,122 @@ diff -- docs_new/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx
 - Reviewed files:
   - docs: `docs_new/src/snippets/configs/MiniMaxAI/minimax-m3.jsx` modified +8/-0; `docs_new/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx` modified +1/-1
 - Risk and verification: This is mostly docs/examples in `docs_new/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx`, `docs_new/src/snippets/configs/MiniMaxAI/minimax-m3.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #20489 - fix(dp-attn): fix issues with dp-attention for MiniMax M2 and general…
+
+- Link: https://github.com/sgl-project/sglang/pull/20489
+- Status/date: closed / 2026-06-18
+- Trace source: preserved from an explicit existing history/skill citation
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +118/-20, 247 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/minimax_m2.py` modified +33/-16 (49 lines); hunks: -27,10 +27,14; -244,10 +248,16 @@ def rms_apply_serial(; symbols: rms_apply_serial, MiniMaxM2RMSNormTP, __init__, weight_loader, touching `rms_apply_serial, MiniMaxM2RMSNormTP, __init__`; `python/sglang/srt/model_executor/model_runner.py` modified +2/-2 (4 lines); hunks: -1976,14 +1976,14 @@ def _dummy_run(self, batch_size: int, run_ctx=None):; symbols: _dummy_run, touching `_dummy_run`; `python/sglang/srt/layers/rotary_embedding/base.py` modified +2/-0 (2 lines); hunks: -291,6 +291,8 @@ def forward_cuda(; symbols: forward_cuda, touching `forward_cuda`; `PR_DESCRIPTION.md` added +78/-0 (78 lines); hunks: -0,0 +1,78.
+- Code diff details:
+  - `python/sglang/srt/models/minimax_m2.py` modified +33/-16 (49 lines); hunks: -27,10 +27,14; -244,10 +248,16 @@ def rms_apply_serial(; symbols: rms_apply_serial, MiniMaxM2RMSNormTP, __init__, weight_loader
+  - `python/sglang/srt/model_executor/model_runner.py` modified +2/-2 (4 lines); hunks: -1976,14 +1976,14 @@ def _dummy_run(self, batch_size: int, run_ctx=None):; symbols: _dummy_run
+  - `python/sglang/srt/layers/rotary_embedding/base.py` modified +2/-0 (2 lines); hunks: -291,6 +291,8 @@ def forward_cuda(; symbols: forward_cuda
+  - `PR_DESCRIPTION.md` added +78/-0 (78 lines); hunks: -0,0 +1,78
+  - `python/sglang/srt/mem_cache/memory_pool.py` modified +3/-2 (5 lines); hunks: -100,9 +100,10 @@ def _set_kv_buffer_impl(; symbols: _set_kv_buffer_impl
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/minimax_m2.py
+@@ -27,10 +27,14 @@
++    GroupCoordinator,
++    get_attn_tp_group,
++    get_attn_tensor_model_parallel_world_size,
++    get_tp_group,
+@@ -244,10 +248,16 @@ def rms_apply_serial(
+-    def __init__(self, hidden_size: int, eps: float = 1e-6) -> None:
+diff -- python/sglang/srt/model_executor/model_runner.py
+@@ -1976,14 +1976,14 @@ def _dummy_run(self, batch_size: int, run_ctx=None):
+-                    [num_tokens],
++                    [num_tokens] * self.server_args.dp_size,
+-                    [num_tokens],
++                    [num_tokens] * self.server_args.dp_size,
+diff -- python/sglang/srt/layers/rotary_embedding/base.py
+@@ -291,6 +291,8 @@ def forward_cuda(
++            if batch_size == 0:
++                return query, key
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/minimax_m2.py` modified +33/-16; `python/sglang/srt/model_executor/model_runner.py` modified +2/-2; `python/sglang/srt/layers/rotary_embedding/base.py` modified +2/-0; `python/sglang/srt/mem_cache/memory_pool.py` modified +3/-2
+  - other: `PR_DESCRIPTION.md` added +78/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/minimax_m2.py`, `python/sglang/srt/model_executor/model_runner.py`, `python/sglang/srt/layers/rotary_embedding/base.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #20975 - fix(dp-attn): fix issues with dp-attention for MiniMax M2
+
+- Link: https://github.com/sgl-project/sglang/pull/20975
+- Status/date: closed / 2026-06-18
+- Trace source: preserved from an explicit existing history/skill citation
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +122/-20, 258 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/minimax_m2.py` modified +33/-16 (49 lines); hunks: -28,10 +28,14; -247,10 +251,16 @@ def rms_apply_serial(; symbols: rms_apply_serial, MiniMaxM2RMSNormTP, __init__, weight_loader, touching `rms_apply_serial, MiniMaxM2RMSNormTP, __init__`; `python/sglang/srt/layers/dp_attention.py` modified +4/-0 (4 lines); hunks: -328,6 +328,10 @@ def get_attention_tp_size() -> int:; symbols: get_attention_tp_size, get_attention_tp_world_size, get_attention_cp_group, touching `get_attention_tp_size, get_attention_tp_world_size, get_attention_cp_group`; `python/sglang/srt/model_executor/model_runner.py` modified +2/-2 (4 lines); hunks: -2121,14 +2121,14 @@ def _dummy_run(self, batch_size: int, run_ctx=None):; symbols: _dummy_run, touching `_dummy_run`; `python/sglang/srt/layers/rotary_embedding/base.py` modified +2/-0 (2 lines); hunks: -291,6 +291,8 @@ def forward_cuda(; symbols: forward_cuda, touching `forward_cuda`.
+- Code diff details:
+  - `python/sglang/srt/models/minimax_m2.py` modified +33/-16 (49 lines); hunks: -28,10 +28,14; -247,10 +251,16 @@ def rms_apply_serial(; symbols: rms_apply_serial, MiniMaxM2RMSNormTP, __init__, weight_loader
+  - `python/sglang/srt/layers/dp_attention.py` modified +4/-0 (4 lines); hunks: -328,6 +328,10 @@ def get_attention_tp_size() -> int:; symbols: get_attention_tp_size, get_attention_tp_world_size, get_attention_cp_group
+  - `python/sglang/srt/model_executor/model_runner.py` modified +2/-2 (4 lines); hunks: -2121,14 +2121,14 @@ def _dummy_run(self, batch_size: int, run_ctx=None):; symbols: _dummy_run
+  - `python/sglang/srt/layers/rotary_embedding/base.py` modified +2/-0 (2 lines); hunks: -291,6 +291,8 @@ def forward_cuda(; symbols: forward_cuda
+  - `PR_DESCRIPTION.md` added +78/-0 (78 lines); hunks: -0,0 +1,78
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/minimax_m2.py
+@@ -28,10 +28,14 @@
++    GroupCoordinator,
++    get_attention_tp_group,
++    get_attention_tp_world_size,
++    get_tp_group,
+@@ -247,10 +251,16 @@ def rms_apply_serial(
+-    def __init__(self, hidden_size: int, eps: float = 1e-6) -> None:
+diff -- python/sglang/srt/layers/dp_attention.py
+@@ -328,6 +328,10 @@ def get_attention_tp_size() -> int:
++def get_attention_tp_world_size() -> int:
++    return get_attn_tensor_model_parallel_world_size()
+diff -- python/sglang/srt/model_executor/model_runner.py
+@@ -2121,14 +2121,14 @@ def _dummy_run(self, batch_size: int, run_ctx=None):
+-                    [num_tokens],
++                    [num_tokens] * self.server_args.dp_size,
+-                    [num_tokens],
++                    [num_tokens] * self.server_args.dp_size,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/minimax_m2.py` modified +33/-16; `python/sglang/srt/layers/dp_attention.py` modified +4/-0; `python/sglang/srt/model_executor/model_runner.py` modified +2/-2; `python/sglang/srt/layers/rotary_embedding/base.py` modified +2/-0; `python/sglang/srt/mem_cache/memory_pool.py` modified +3/-2
+  - other: `PR_DESCRIPTION.md` added +78/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/minimax_m2.py`, `python/sglang/srt/layers/dp_attention.py`, `python/sglang/srt/model_executor/model_runner.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #20873 - docs: add MiniMax-M2.7 and M2.7-highspeed model support
+
+- Link: https://github.com/sgl-project/sglang/pull/20873
+- Status/date: closed / 2026-06-18
+- Trace source: preserved from an explicit existing history/skill citation
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +15/-3, 41 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/basic_usage/minimax_m2.md` modified +14/-2 (16 lines); hunks: -1,13 +1,14; -83,3 +84,14 @@ curl http://localhost:8000/v1/chat/completions \; `docs/supported_models/text_generation/generative_models.md` modified +1/-1 (2 lines); hunks: -37,7 +37,7 @@ in the GitHub search bar..
+- Code diff details:
+  - `docs/basic_usage/minimax_m2.md` modified +14/-2 (16 lines); hunks: -1,13 +1,14; -83,3 +84,14 @@ curl http://localhost:8000/v1/chat/completions \
+  - `docs/supported_models/text_generation/generative_models.md` modified +1/-1 (2 lines); hunks: -37,7 +37,7 @@ in the GitHub search bar.
+- Key code excerpts:
+
+```diff
+diff -- docs/basic_usage/minimax_m2.md
+@@ -1,13 +1,14 @@
+-# MiniMax M2.5/M2.1/M2 Usage
++# MiniMax M2.7/M2.5/M2.1/M2 Usage
+-[MiniMax-M2.5](https://huggingface.co/MiniMaxAI/MiniMax-M2.5), [MiniMax-M2.1](https://huggingface.co/MiniMaxAI/MiniMax-M2.1), and [MiniMax-M2](https://huggingface.co/MiniMaxAI/Min
++[MiniMax-M2.7](https://huggingface.co/MiniMaxAI/MiniMax-M2.7), [MiniMax-M2.5](https://huggingface.co/MiniMaxAI/MiniMax-M2.5), [MiniMax-M2.1](https://huggingface.co/MiniMaxAI/MiniM
++- [MiniMaxAI/MiniMax-M2.7](https://huggingface.co/MiniMaxAI/MiniMax-M2.7)
+@@ -83,3 +84,14 @@ curl http://localhost:8000/v1/chat/completions \
+diff -- docs/supported_models/text_generation/generative_models.md
+@@ -37,7 +37,7 @@ in the GitHub search bar.
+-| **MiniMax-M2** (M2, M2.1, M2.5)               | `MiniMaxAI/MiniMax-M2.5`, `MiniMaxAI/MiniMax-M2.1`, `MiniMaxAI/MiniMax-M2` | MiniMax's SOTA LLM for coding & agentic workflows. |
++| **MiniMax-M2** (M2, M2.1, M2.5, M2.7)               | `MiniMaxAI/MiniMax-M2.7`, `MiniMaxAI/MiniMax-M2.5`, `MiniMaxAI/MiniMax-M2.1`, `MiniMaxAI/MiniMax-M2` | MiniMax's SOTA LLM f
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/basic_usage/minimax_m2.md` modified +14/-2; `docs/supported_models/text_generation/generative_models.md` modified +1/-1
+- Risk and verification: The matched documentation or recipe is in `docs/basic_usage/minimax_m2.md`, `docs/supported_models/text_generation/generative_models.md`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
 ### PR #28697 - [docs] Add B300 cookbook deployment options
 
@@ -2692,9 +2747,9 @@ diff -- python/sglang/srt/models/minimax_m3.py
 - Link: https://github.com/sgl-project/sglang/pull/18310
 - Status/date: closed / 2026-08-20
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 1 files, +8/-0, 15 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "[Fix] MiniMax-M2.1 CUDA Graph + torch.compile crashes due to outplace_all_reduce being traced by Dynamo"; model line: MiniMax M2/M3 Series; category: bug fix; main diff: `python/sglang/srt/distributed/parallel_state.py`; technical summary: Covers "[Fix] MiniMax-M2.1 CUDA Graph + torch.compile crashes due to outplace_all_reduce being traced by Dynamo"; the main implementation surface is `python/sglang/srt/distributed/parallel_state.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/distributed/parallel_state.py` modified +8/-0 (8 lines); hunks: -586,6 +586,14 @@ def all_reduce(self, input_: torch.Tensor) -> torch.Tensor:; symbols: all_reduce, touching `all_reduce`.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +8/-0, 15 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/distributed/parallel_state.py` modified +8/-0 (8 lines); hunks: -586,6 +586,14 @@ def all_reduce(self, input_: torch.Tensor) -> torch.Tensor:; symbols: all_reduce, touching `all_reduce`.
 - Code diff details:
   - `python/sglang/srt/distributed/parallel_state.py` modified +8/-0 (8 lines); hunks: -586,6 +586,14 @@ def all_reduce(self, input_: torch.Tensor) -> torch.Tensor:; symbols: all_reduce
 - Key code excerpts:
@@ -2710,46 +2765,9 @@ diff -- python/sglang/srt/distributed/parallel_state.py
 +            torch.ops.sglang.inplace_all_reduce(input_, group_name=self.unique_name)
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/distributed/parallel_state.py` modified +8/-0
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/distributed/parallel_state.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
-
-### PR #20031 - fix(minimax): support loading merged expert weights (w13) for awq
-
-- Link: https://github.com/sgl-project/sglang/pull/20031
-- Status/date: closed / 2026-08-25
-- Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 2 files, +203/-9, 236 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "fix(minimax): support loading merged expert weights (w13) for awq"; model line: MiniMax M2/M3 Series; category: bug fix; main diff: `tests/registered/models/test_minimax_m2_weights.py`, `python/sglang/srt/models/minimax_m2.py`; technical summary: Covers "fix(minimax): support loading merged expert weights (w13) for awq"; the main implementation surface is `tests/registered/models/test_minimax_m2_weights.py`, `python/sglang/srt/models/minimax_m2.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `tests/registered/models/test_minimax_m2_weights.py` added +145/-0 (145 lines); hunks: -0,0 +1,145; symbols: TestMiniMaxM2WeightLoading, setUp, test_load_weights_merged_w13, touching `TestMiniMaxM2WeightLoading, setUp, test_load_weights_merged_w13`; `python/sglang/srt/models/minimax_m2.py` modified +58/-9 (67 lines); hunks: -1058,6 +1058,14 @@ def load_weights(self, weights: Iterable[Tuple[str, torch...; -1112,7 +1120,9 @@ def load_weights(self, weights: Iterable[Tuple[str, torch....; symbols: load_weights, touching `load_weights`.
-- Code diff details:
-  - `tests/registered/models/test_minimax_m2_weights.py` added +145/-0 (145 lines); hunks: -0,0 +1,145; symbols: TestMiniMaxM2WeightLoading, setUp, test_load_weights_merged_w13
-  - `python/sglang/srt/models/minimax_m2.py` modified +58/-9 (67 lines); hunks: -1058,6 +1058,14 @@ def load_weights(self, weights: Iterable[Tuple[str, torch...; -1112,7 +1120,9 @@ def load_weights(self, weights: Iterable[Tuple[str, torch....; symbols: load_weights
-- Key code excerpts:
-
-```diff
-diff -- tests/registered/models/test_minimax_m2_weights.py
-@@ -0,0 +1,145 @@
-+import unittest
-+from unittest.mock import MagicMock, patch
-+import torch
-+from transformers import PretrainedConfig
-+from sglang.srt.models.minimax_m2 import MiniMaxM2ForCausalLM
-+class TestMiniMaxM2WeightLoading(unittest.TestCase):
-diff -- python/sglang/srt/models/minimax_m2.py
-@@ -1058,6 +1058,14 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.Tensor]]):
-+        expert_params_mapping_fused = FusedMoE.make_expert_params_mapping_fused(
-+            ckpt_gate_up_proj_name="w13",
-+            ckpt_down_proj_name="w2",
-+            ckpt_gate_up_proj_bias_name="w13_bias",
-+            ckpt_down_proj_bias_name="w2_bias",
-+            num_experts=self.config.num_local_experts,
-```
-
-- Reviewed files:
-  - tests: `tests/registered/models/test_minimax_m2_weights.py` added +145/-0
-  - runtime: `python/sglang/srt/models/minimax_m2.py` modified +58/-9
-- Risk and verification: The diff ships test coverage in `tests/registered/models/test_minimax_m2_weights.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #36142 - [AMD][CI] Add MiniMax-M3-MXFP8 MI35x nightly perf benchmark
 
@@ -2777,6 +2795,43 @@ diff -- test/registered/amd/perf/mi35x/test_minimax_m3_perf_mi35x.py
 - Extracted files (not manually reviewed):
   - tests: `test/registered/amd/perf/mi35x/test_minimax_m3_perf_mi35x.py` added +151/-0
 - Risk and verification: The diff ships test coverage in `test/registered/amd/perf/mi35x/test_minimax_m3_perf_mi35x.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #20031 - fix(minimax): support loading merged expert weights (w13) for awq
+
+- Link: https://github.com/sgl-project/sglang/pull/20031
+- Status/date: closed / 2026-08-25
+- Trace source: preserved from an explicit existing history/skill citation
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +203/-9, 236 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/registered/models/test_minimax_m2_weights.py` added +145/-0 (145 lines); hunks: -0,0 +1,145; symbols: TestMiniMaxM2WeightLoading, setUp, test_load_weights_merged_w13, touching `TestMiniMaxM2WeightLoading, setUp, test_load_weights_merged_w13`; `python/sglang/srt/models/minimax_m2.py` modified +58/-9 (67 lines); hunks: -1058,6 +1058,14 @@ def load_weights(self, weights: Iterable[Tuple[str, torch...; -1112,7 +1120,9 @@ def load_weights(self, weights: Iterable[Tuple[str, torch....; symbols: load_weights, touching `load_weights`.
+- Code diff details:
+  - `tests/registered/models/test_minimax_m2_weights.py` added +145/-0 (145 lines); hunks: -0,0 +1,145; symbols: TestMiniMaxM2WeightLoading, setUp, test_load_weights_merged_w13
+  - `python/sglang/srt/models/minimax_m2.py` modified +58/-9 (67 lines); hunks: -1058,6 +1058,14 @@ def load_weights(self, weights: Iterable[Tuple[str, torch...; -1112,7 +1120,9 @@ def load_weights(self, weights: Iterable[Tuple[str, torch....; symbols: load_weights
+- Key code excerpts:
+
+```diff
+diff -- tests/registered/models/test_minimax_m2_weights.py
+@@ -0,0 +1,145 @@
++import unittest
++from unittest.mock import MagicMock, patch
++import torch
++from transformers import PretrainedConfig
++from sglang.srt.models.minimax_m2 import MiniMaxM2ForCausalLM
++class TestMiniMaxM2WeightLoading(unittest.TestCase):
+diff -- python/sglang/srt/models/minimax_m2.py
+@@ -1058,6 +1058,14 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.Tensor]]):
++        expert_params_mapping_fused = FusedMoE.make_expert_params_mapping_fused(
++            ckpt_gate_up_proj_name="w13",
++            ckpt_down_proj_name="w2",
++            ckpt_gate_up_proj_bias_name="w13_bias",
++            ckpt_down_proj_bias_name="w2_bias",
++            num_experts=self.config.num_local_experts,
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/registered/models/test_minimax_m2_weights.py` added +145/-0
+  - runtime: `python/sglang/srt/models/minimax_m2.py` modified +58/-9
+- Risk and verification: The selected diff files include tests in `tests/registered/models/test_minimax_m2_weights.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #35290 - [XPU] Lazily import tvm_ffi-dependent all_reduce kernel in minimax_m2
 
@@ -2810,9 +2865,9 @@ diff -- python/sglang/srt/models/minimax_m2.py
 - Link: https://github.com/sgl-project/sglang/pull/22934
 - Status/date: closed / 2026-08-29
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 1 files, +25/-0, 53 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "Minimax eplb bugfix"; model line: MiniMax M2/M3 Series; category: bug fix; main diff: `python/sglang/srt/models/minimax_m2.py`; technical summary: Covers "Minimax eplb bugfix"; the main implementation surface is `python/sglang/srt/models/minimax_m2.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/models/minimax_m2.py` modified +25/-0 (25 lines); hunks: -66,6 +66,7; -88,6 +89,7; symbols: op_output, get_moe_weights, MiniMaxM2Attention, __init__, touching `op_output, get_moe_weights, MiniMaxM2Attention`.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +25/-0, 53 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/minimax_m2.py` modified +25/-0 (25 lines); hunks: -66,6 +66,7; -88,6 +89,7; symbols: op_output, get_moe_weights, MiniMaxM2Attention, __init__, touching `op_output, get_moe_weights, MiniMaxM2Attention`.
 - Code diff details:
   - `python/sglang/srt/models/minimax_m2.py` modified +25/-0 (25 lines); hunks: -66,6 +66,7; -88,6 +89,7; symbols: op_output, get_moe_weights, MiniMaxM2Attention, __init__
 - Key code excerpts:
@@ -2828,7 +2883,7 @@ diff -- python/sglang/srt/models/minimax_m2.py
 +        return [
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/minimax_m2.py` modified +25/-0
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/minimax_m2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
@@ -2837,9 +2892,9 @@ diff -- python/sglang/srt/models/minimax_m2.py
 - Link: https://github.com/sgl-project/sglang/pull/23301
 - Status/date: closed / 2026-08-29
 - Trace source: preserved from an explicit existing history/skill citation
-- Diff scope read: GitHub Pull Request files API returned 1 files, +332/-280, 742 readable patch lines; this card prioritizes model-related and high-change files.
-- Motivation: Title: "[sgl] Stream MiniMax M2 string parameters token-by-token"; model line: MiniMax M2/M3 Series; category: model implementation change; main diff: `python/sglang/srt/function_call/minimax_m2.py`; technical summary: Covers "[sgl] Stream MiniMax M2 string parameters token-by-token"; the main implementation surface is `python/sglang/srt/function_call/minimax_m2.py`. File-level evidence, code excerpts, and validation risks are preserved below.
-- Key implementation: `python/sglang/srt/function_call/minimax_m2.py` modified +332/-280 (612 lines); hunks: -13,6 +13,11; -24,6 +29,9 @@ class MinimaxM2Detector(BaseFormatDetector):; symbols: MinimaxM2Detector, __init__, touching `MinimaxM2Detector, __init__`.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +332/-280, 742 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/function_call/minimax_m2.py` modified +332/-280 (612 lines); hunks: -13,6 +13,11; -24,6 +29,9 @@ class MinimaxM2Detector(BaseFormatDetector):; symbols: MinimaxM2Detector, __init__, touching `MinimaxM2Detector, __init__`.
 - Code diff details:
   - `python/sglang/srt/function_call/minimax_m2.py` modified +332/-280 (612 lines); hunks: -13,6 +13,11; -24,6 +29,9 @@ class MinimaxM2Detector(BaseFormatDetector):; symbols: MinimaxM2Detector, __init__
 - Key code excerpts:
@@ -2855,7 +2910,7 @@ diff -- python/sglang/srt/function_call/minimax_m2.py
 +    String-typed parameters are streamed token-by-token.
 ```
 
-- Reviewed files:
+- Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/function_call/minimax_m2.py` modified +332/-280
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/function_call/minimax_m2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
@@ -3249,6 +3304,33 @@ diff -- python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py
   - tests: `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py` added +61/-0; `test/registered/amd/test_minimax_indexer_cp.py` added +118/-0
 - Risk and verification: The diff ships test coverage in `test/registered/amd/test_minimax_indexer_cp.py`, `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
+### PR #35357 - [AMD] MiniMax-M3: fuse sparse QK norm, RoPE and cache writes with AITER
+
+- Link: https://github.com/sgl-project/sglang/pull/35357
+- Status/date: merged / 2026-10-04
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/minimax_m3.py`; associated commits `ff219e159e65`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +192/-0, 227 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/minimax_m3.py` modified +188/-0 (188 lines); hunks: -150,6 +150,17; -794,6 +805,23 @@ def __init__(; symbols: __init__, _can_use_rocm_qk_norm_rope, _get_sparse_kv_pool, _get_aiter_cos_sin_cache, touching `__init__, _can_use_rocm_qk_norm_rope, _get_sparse_kv_pool`.
+- Code diff details:
+  - `python/sglang/srt/models/minimax_m3.py` modified +188/-0 (188 lines); hunks: -150,6 +150,17; -794,6 +805,23 @@ def __init__(; symbols: __init__, _can_use_rocm_qk_norm_rope, _get_sparse_kv_pool, _get_aiter_cos_sin_cache
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/minimax_m3.py
+@@ -150,6 +150,17 @@
++_aiter = None
++_has_aiter_fused_qknorm = False
++if _is_hip and envs.SGLANG_USE_AITER.get():
++    try:
++        import aiter as _aiter
++        _has_aiter_fused_qknorm = hasattr(_aiter, "fused_qknorm_idxrqknorm")
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/minimax_m3.py` modified +188/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/environ.py`, `python/sglang/srt/models/minimax_m3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
 ### PR #41707 - [AMD] Use AITER ASM prefill for MiniMax-M3 HD128 attention
 
 - Link: https://github.com/sgl-project/sglang/pull/41707
@@ -3289,32 +3371,1484 @@ diff -- python/sglang/srt/environ.py
   - runtime: `python/sglang/srt/layers/attention/aiter_backend.py` modified +52/-0; `python/sglang/srt/environ.py` modified +2/-0
 - Risk and verification: The diff ships test coverage in `test/registered/amd/test_minimax_hd128_asm_prefill.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
-### PR #35357 - [AMD] MiniMax-M3: fuse sparse QK norm, RoPE and cache writes with AITER
+### PR #38615 - [MiniMax-M3] Instantiate the decode block top-k in register buckets
 
-- Link: https://github.com/sgl-project/sglang/pull/35357
-- Status/date: merged / 2026-10-04
-- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/minimax_m3.py`; associated commits `ff219e159e65`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +192/-0, 227 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/models/minimax_m3.py` modified +188/-0 (188 lines); hunks: -150,6 +150,17; -794,6 +805,23 @@ def __init__(; symbols: __init__, _can_use_rocm_qk_norm_rope, _get_sparse_kv_pool, _get_aiter_cos_sin_cache, touching `__init__, _can_use_rocm_qk_norm_rope, _get_sparse_kv_pool`.
+- Link: https://github.com/sgl-project/sglang/pull/38615
+- Status/date: merged / 2026-10-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/jit/csrc/minimax/minimax_decode_topk.cuh`, `python/sglang/kernels/ops/attention/minimax_decode_topk.py`, `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py`, `test/registered/kernels/ops/attention/test_minimax_decode_topk.py`, `test/registered/kernels/ops/attention/test_minimax_decode_topk_page_table.py`; associated commits `6e6ccb26f265`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +155/-47, 329 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/kernels/jit/csrc/minimax/minimax_decode_topk.cuh` modified +88/-38 (126 lines); hunks: -42,10 +42,11 @@ struct TopKTraitImpl {; -301,6 +302,9 @@ struct TopKTraitImpl {; `test/registered/kernels/ops/attention/test_minimax_decode_topk.py` modified +52/-4 (56 lines); hunks: -9,7 +9,10; -64,9 +67,7 @@ def _check_contract(out, seq_lens, block_size, topk, S):; symbols: _check_contract, test_decode_topk_distinct, test_decode_topk_small_num_blocks, test_decode_topk_register_buckets, touching `_check_contract, test_decode_topk_distinct, test_decode_topk_small_num_blocks`; `test/registered/kernels/ops/attention/test_minimax_decode_topk_page_table.py` modified +11/-2 (13 lines); hunks: -57,7 +57,7 @@ def _effective_kv_from_selection(ti, seq_lens, block):; -119,7 +119,16 @@ def test_fused_page_table_matches_custom(bs, seq_len, nqh):; symbols: _effective_kv_from_selection, test_fused_page_table_matches_custom, test_dp_flattened_page_table, touching `_effective_kv_from_selection, test_fused_page_table_matches_custom, test_dp_flattened_page_table`; `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` modified +3/-2 (5 lines); hunks: -18,8 +18,9; symbols: _prune_decode_configs, touching `_prune_decode_configs`.
 - Code diff details:
-  - `python/sglang/srt/models/minimax_m3.py` modified +188/-0 (188 lines); hunks: -150,6 +150,17; -794,6 +805,23 @@ def __init__(; symbols: __init__, _can_use_rocm_qk_norm_rope, _get_sparse_kv_pool, _get_aiter_cos_sin_cache
+  - `python/sglang/kernels/jit/csrc/minimax/minimax_decode_topk.cuh` modified +88/-38 (126 lines); hunks: -42,10 +42,11 @@ struct TopKTraitImpl {; -301,6 +302,9 @@ struct TopKTraitImpl {
+  - `test/registered/kernels/ops/attention/test_minimax_decode_topk.py` modified +52/-4 (56 lines); hunks: -9,7 +9,10; -64,9 +67,7 @@ def _check_contract(out, seq_lens, block_size, topk, S):; symbols: _check_contract, test_decode_topk_distinct, test_decode_topk_small_num_blocks, test_decode_topk_register_buckets
+  - `test/registered/kernels/ops/attention/test_minimax_decode_topk_page_table.py` modified +11/-2 (13 lines); hunks: -57,7 +57,7 @@ def _effective_kv_from_selection(ti, seq_lens, block):; -119,7 +119,16 @@ def test_fused_page_table_matches_custom(bs, seq_len, nqh):; symbols: _effective_kv_from_selection, test_fused_page_table_matches_custom, test_dp_flattened_page_table
+  - `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` modified +3/-2 (5 lines); hunks: -18,8 +18,9; symbols: _prune_decode_configs
+  - `python/sglang/kernels/ops/attention/minimax_decode_topk.py` modified +1/-1 (2 lines); hunks: -30,7 +30,7
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/kernels/jit/csrc/minimax/minimax_decode_topk.cuh
+@@ -42,10 +42,11 @@ struct TopKTraitImpl {
+-#ifdef USE_ROCM
+-#else
+-  static constexpr uint32_t kMaxNumBlocks = 4096;  // block topk
++#ifndef USE_ROCM
++  // Smallest register bucket for the multi-element radix path; the launchers
++  // instantiate larger ones on demand up to kMaxNumBlocks.
+diff -- test/registered/kernels/ops/attention/test_minimax_decode_topk.py
+@@ -9,7 +9,10 @@
+-from sglang.kernels.ops.attention.minimax_decode_topk import minimax_decode_topk
++from sglang.kernels.ops.attention.minimax_decode_topk import (
++    _jit_module,
++    minimax_decode_topk,
++)
+@@ -64,9 +67,7 @@ def _check_contract(out, seq_lens, block_size, topk, S):
+diff -- test/registered/kernels/ops/attention/test_minimax_decode_topk_page_table.py
+@@ -57,7 +57,7 @@ def _effective_kv_from_selection(ti, seq_lens, block):
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/kernels/jit/csrc/minimax/minimax_decode_topk.cuh` modified +88/-38; `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` modified +3/-2; `python/sglang/kernels/ops/attention/minimax_decode_topk.py` modified +1/-1
+  - tests: `test/registered/kernels/ops/attention/test_minimax_decode_topk.py` modified +52/-4; `test/registered/kernels/ops/attention/test_minimax_decode_topk_page_table.py` modified +11/-2
+- Risk and verification: The selected diff files include tests in `test/registered/kernels/ops/attention/test_minimax_decode_topk.py`, `test/registered/kernels/ops/attention/test_minimax_decode_topk_page_table.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #38841 - [MiniMax-M3] Decode: paged K/V tile loads and a tiny GEMM for the router projection
+
+- Link: https://github.com/sgl-project/sglang/pull/38841
+- Status/date: merged / 2026-10-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py`, `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py`, `python/sglang/srt/models/minimax_m3.py`, `test/registered/kernels/ops/attention/test_minimax_sparse_decode_paged_tile.py`; associated commits `11b1fb21de1c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +168/-1, 253 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/minimax_m3.py` modified +24/-0 (24 lines); hunks: -88,6 +88,7; -117,6 +118,12; symbols: __init__, _compute_router_logits, touching `__init__, _compute_router_logits`; `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py` modified +2/-0 (2 lines); hunks: -428,6 +428,7 @@ def minimax_sparse_decode(; -445,6 +446,7 @@ def minimax_sparse_decode(; symbols: minimax_sparse_decode, touching `minimax_sparse_decode`; `test/registered/kernels/ops/attention/test_minimax_sparse_decode_paged_tile.py` added +126/-0 (126 lines); hunks: -0,0 +1,126; symbols: _inputs, _decode, test_paged_tile_matches_slot_gather, test_hisparse_slots_override_paged_tile, touching `_inputs, _decode, test_paged_tile_matches_slot_gather`; `python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py` modified +16/-1 (17 lines); hunks: -88,6 +88,7 @@ def _gqa_share_sparse_decode_kernel(; -184,13 +185,22 @@ def _gqa_share_sparse_decode_kernel(; symbols: _gqa_share_sparse_decode_kernel, flash_decode_with_gqa_share_sparse, touching `_gqa_share_sparse_decode_kernel, flash_decode_with_gqa_share_sparse`.
+- Code diff details:
+  - `python/sglang/srt/models/minimax_m3.py` modified +24/-0 (24 lines); hunks: -88,6 +88,7; -117,6 +118,12; symbols: __init__, _compute_router_logits
+  - `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py` modified +2/-0 (2 lines); hunks: -428,6 +428,7 @@ def minimax_sparse_decode(; -445,6 +446,7 @@ def minimax_sparse_decode(; symbols: minimax_sparse_decode
+  - `test/registered/kernels/ops/attention/test_minimax_sparse_decode_paged_tile.py` added +126/-0 (126 lines); hunks: -0,0 +1,126; symbols: _inputs, _decode, test_paged_tile_matches_slot_gather, test_hisparse_slots_override_paged_tile
+  - `python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py` modified +16/-1 (17 lines); hunks: -88,6 +88,7 @@ def _gqa_share_sparse_decode_kernel(; -184,13 +185,22 @@ def _gqa_share_sparse_decode_kernel(; symbols: _gqa_share_sparse_decode_kernel, flash_decode_with_gqa_share_sparse
 - Key code excerpts:
 
 ```diff
 diff -- python/sglang/srt/models/minimax_m3.py
-@@ -150,6 +150,17 @@
-+_aiter = None
-+_has_aiter_fused_qknorm = False
-+if _is_hip and envs.SGLANG_USE_AITER.get():
-+    try:
-+        import aiter as _aiter
-+        _has_aiter_fused_qknorm = hasattr(_aiter, "fused_qknorm_idxrqknorm")
+@@ -88,6 +88,7 @@
++from sglang.srt.models.deepseek_common.utils import tiny_router_gemm_max_tokens
+@@ -117,6 +118,12 @@
++# Import-time CUDA kernels would block processor imports on CPU CI.
++if _is_cuda:
++    from sglang.kernels.ops.gemm.tiny_gemm import tiny_gemm_bf16
++else:
+diff -- python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py
+@@ -428,6 +428,7 @@ def minimax_sparse_decode(
++                    page_size=page_size,
+@@ -445,6 +446,7 @@ def minimax_sparse_decode(
++                page_size=page_size,
+diff -- test/registered/kernels/ops/attention/test_minimax_sparse_decode_paged_tile.py
+@@ -0,0 +1,126 @@
++"""MiniMax-M3 sparse decode: a block inside one page loads from its first slot.
++These cases pin that this matches the slot gather on the allocator's page layout,
++that pages smaller than a block keep the gather, and that HiSparse slots win.
 ```
 
 - Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/models/minimax_m3.py` modified +188/-0
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/environ.py`, `python/sglang/srt/models/minimax_m3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+  - runtime: `python/sglang/srt/models/minimax_m3.py` modified +24/-0; `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py` modified +2/-0; `python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py` modified +16/-1
+  - tests: `test/registered/kernels/ops/attention/test_minimax_sparse_decode_paged_tile.py` added +126/-0
+- Risk and verification: The selected diff files include tests in `test/registered/kernels/ops/attention/test_minimax_sparse_decode_paged_tile.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #42772 - [AMD] Keep MiniMax decode-score tile at 128 tokens off gfx950
+
+- Link: https://github.com/sgl-project/sglang/pull/42772
+- Status/date: merged / 2026-10-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py`; associated commits `51f7ea84c794`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +5/-3, 22 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` modified +5/-3 (8 lines); hunks: -7,7 +7,7; -38,8 +38,10 @@ def _prune_decode_configs(configs, named_args, **kwargs):; symbols: _prune_decode_configs, _decode_score_block_n, touching `_prune_decode_configs, _decode_score_block_n`.
+- Code diff details:
+  - `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` modified +5/-3 (8 lines); hunks: -7,7 +7,7; -38,8 +38,10 @@ def _prune_decode_configs(configs, named_args, **kwargs):; symbols: _prune_decode_configs, _decode_score_block_n
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py
+@@ -7,7 +7,7 @@
+-from sglang.srt.utils import is_xpu
++from sglang.srt.utils import is_gfx95_supported, is_xpu
+@@ -38,8 +38,10 @@ def _prune_decode_configs(configs, named_args, **kwargs):
+-    # gfx950 pick: 512 for tiny batches (few CTAs), else 128.
+-    return max(512 if args["batch_size"] <= 4 else 128, args["block_size"])
++    # gfx950 pick: 512 for tiny batches (few CTAs), else 128. A 512-token bf16
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` modified +5/-3
+- Risk and verification: Runtime changes concentrate in `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #43259 - [AMD] Run the MiniMax indexer CP test on MI35X, not MI300
+
+- Link: https://github.com/sgl-project/sglang/pull/43259
+- Status/date: merged / 2026-10-09
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/amd/test_minimax_indexer_cp.py`; associated commits `70e82f7b731f`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +1/-1, 9 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/amd/test_minimax_indexer_cp.py` modified +1/-1 (2 lines); hunks: -6,7 +6,7.
+- Code diff details:
+  - `test/registered/amd/test_minimax_indexer_cp.py` modified +1/-1 (2 lines); hunks: -6,7 +6,7
+- Key code excerpts:
+
+```diff
+diff -- test/registered/amd/test_minimax_indexer_cp.py
+@@ -6,7 +6,7 @@
+-register_amd_ci(est_time=20, suite="stage-b-test-1-gpu-small-amd")
++register_amd_ci(est_time=20, suite="stage-b-test-1-gpu-small-amd-mi35x")
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/amd/test_minimax_indexer_cp.py` modified +1/-1
+- Risk and verification: The selected diff files include tests in `test/registered/amd/test_minimax_indexer_cp.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #42614 - [AMD] MiniMax-M3 indexer CP: packed scoring for EAGLE verify rows
+
+- Link: https://github.com/sgl-project/sglang/pull/42614
+- Status/date: merged / 2026-10-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/attention/minimax_sparse/decode/indexer_cp.py`, `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py`, `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py`, `test/registered/amd/test_minimax_indexer_cp.py`; associated commits `6d8ddaf1d786`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +211/-7, 335 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py` modified +2/-0 (2 lines); hunks: -162,6 +162,7 @@ def __call__(; -189,6 +190,7 @@ def __call__(; symbols: __call__, touching `__call__`; `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py` modified +2/-0 (2 lines); hunks: -327,6 +327,7 @@ def minimax_sparse_decode(; -362,6 +363,7 @@ def minimax_sparse_decode(; symbols: minimax_sparse_decode, touching `minimax_sparse_decode`; `python/sglang/kernels/ops/attention/minimax_sparse/decode/indexer_cp.py` modified +142/-1 (143 lines); hunks: -9,6 +9,9; -92,6 +95,102 @@ def _score_shard(; symbols: _score_shard, _score_shard_packed, _pack, score_local_blocks, touching `_score_shard, _score_shard_packed, _pack`; `test/registered/amd/test_minimax_indexer_cp.py` modified +59/-6 (65 lines); hunks: -4,30 +4,46; -54,7 +70,7 @@ def _native_topk(q_head, cache, table, slots, lengths, max_len...; symbols: _inputs, _verify_rows, _native_topk, _cp_topk, touching `_inputs, _verify_rows, _native_topk`.
+- Code diff details:
+  - `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py` modified +2/-0 (2 lines); hunks: -162,6 +162,7 @@ def __call__(; -189,6 +190,7 @@ def __call__(; symbols: __call__
+  - `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py` modified +2/-0 (2 lines); hunks: -327,6 +327,7 @@ def minimax_sparse_decode(; -362,6 +363,7 @@ def minimax_sparse_decode(; symbols: minimax_sparse_decode
+  - `python/sglang/kernels/ops/attention/minimax_sparse/decode/indexer_cp.py` modified +142/-1 (143 lines); hunks: -9,6 +9,9; -92,6 +95,102 @@ def _score_shard(; symbols: _score_shard, _score_shard_packed, _pack, score_local_blocks
+  - `test/registered/amd/test_minimax_indexer_cp.py` modified +59/-6 (65 lines); hunks: -4,30 +4,46; -54,7 +70,7 @@ def _native_topk(q_head, cache, table, slots, lengths, max_len...; symbols: _inputs, _verify_rows, _native_topk, _cp_topk
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py
+@@ -162,6 +162,7 @@ def __call__(
++        packed_queries=1,
+@@ -189,6 +190,7 @@ def __call__(
++            packed_queries=packed_queries,
+diff -- python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py
+@@ -327,6 +327,7 @@ def minimax_sparse_decode(
++    packed_queries: int = 1,  # consecutive rows sharing one request (EAGLE verify)
+@@ -362,6 +363,7 @@ def minimax_sparse_decode(
++            packed_queries=packed_queries,
+diff -- python/sglang/kernels/ops/attention/minimax_sparse/decode/indexer_cp.py
+@@ -9,6 +9,9 @@
++# Rows per scoring tile; unrelated to the selector's top-k, which is also 16.
++TILE_ROWS = 16
+@@ -92,6 +95,102 @@ def _score_shard(
++@triton.jit
++def _score_shard_packed(
++    Q,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py` modified +2/-0; `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py` modified +2/-0; `python/sglang/kernels/ops/attention/minimax_sparse/decode/indexer_cp.py` modified +142/-1
+  - tests: `test/registered/amd/test_minimax_indexer_cp.py` modified +59/-6
+- Risk and verification: The selected diff files include tests in `test/registered/amd/test_minimax_indexer_cp.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #40120 - [Doc] [NPU] cookbook: add tested A2 deployment and A3 reference for MiniMax-M2.5
+
+- Link: https://github.com/sgl-project/sglang/pull/40120
+- Status/date: merged / 2026-10-21
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/MiniMax/MiniMax-M2.5.mdx`, `docs/scripts/tests/minimax-m25-deployment.test.mjs`, `docs/src/snippets/autoregressive/minimax-m25-deployment.jsx`; associated commits `cdbd47842269`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +967/-116, 1276 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/MiniMax/MiniMax-M2.5.mdx` modified +473/-5 (478 lines); hunks: -1,5 +1,6; -23,7 +24,7 @@ For more details, please refer to the [official MiniMax-M2.5 a...; `docs/src/snippets/autoregressive/minimax-m25-deployment.jsx` modified +336/-101 (437 lines); hunks: -1,5 +1,10; -12,13 +17,22 @@ export const MiniMaxM25Deployment = () => {; `docs/scripts/tests/minimax-m25-deployment.test.mjs` added +156/-0 (156 lines); hunks: -0,0 +1,156.
+- Code diff details:
+  - `docs/cookbook/autoregressive/MiniMax/MiniMax-M2.5.mdx` modified +473/-5 (478 lines); hunks: -1,5 +1,6; -23,7 +24,7 @@ For more details, please refer to the [official MiniMax-M2.5 a...
+  - `docs/src/snippets/autoregressive/minimax-m25-deployment.jsx` modified +336/-101 (437 lines); hunks: -1,5 +1,10; -12,13 +17,22 @@ export const MiniMaxM25Deployment = () => {
+  - `docs/scripts/tests/minimax-m25-deployment.test.mjs` added +156/-0 (156 lines); hunks: -0,0 +1,156
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/MiniMax/MiniMax-M2.5.mdx
+@@ -1,5 +1,6 @@
++description: "Deploy MiniMax-M2.5 with SGLang on NVIDIA, AMD, or Ascend A2, with an Ascend A3 reference configuration."
+@@ -23,7 +24,7 @@ For more details, please refer to the [official MiniMax-M2.5 announcement](https
+-Please refer to the [official SGLang installation guide](../../../docs/get-started/install) for installation instructions.
++Please refer to the [official SGLang installation guide](/docs/get-started/install) for installation instructions.
+@@ -35,19 +36,75 @@ docker pull lmsysorg/sglang:v0.5.9-rocm720-mi30x
++### Ascend A2 prerequisites (smoke tested)
+diff -- docs/src/snippets/autoregressive/minimax-m25-deployment.jsx
+@@ -1,5 +1,10 @@
++  const isAscend = (values) => values.hardware === 'a2' || values.hardware === 'a3';
++  const parserItems = (values) => [
++    { id: 'disabled', label: 'Disabled', default: true, disabled: isAscend(values) },
++    { id: 'enabled', label: 'Enabled', default: false, disabled: isAscend(values) }
++  ];
+@@ -12,13 +17,22 @@ export const MiniMaxM25Deployment = () => {
+diff -- docs/scripts/tests/minimax-m25-deployment.test.mjs
+@@ -0,0 +1,156 @@
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/MiniMax/MiniMax-M2.5.mdx` modified +473/-5; `docs/src/snippets/autoregressive/minimax-m25-deployment.jsx` modified +336/-101
+  - tests: `docs/scripts/tests/minimax-m25-deployment.test.mjs` added +156/-0
+- Risk and verification: The selected diff files include tests in `docs/scripts/tests/minimax-m25-deployment.test.mjs`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #34241 - [Fix] [AMD] test: Recalibrate MiniMax-M2.7 GSM8K threshold 0.93->0.91 for MI300 runners
+
+- Link: https://github.com/sgl-project/sglang/pull/34241
+- Status/date: merged / 2026-10-22
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/amd/accuracy/mi30x/test_minimax_m27_eval_amd.py`; associated commits `1c967f5043e2`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +2/-1, 10 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/amd/accuracy/mi30x/test_minimax_m27_eval_amd.py` modified +2/-1 (3 lines); hunks: -64,7 +64,8 @@ def get_display_name(self) -> str:; symbols: get_display_name, touching `get_display_name`.
+- Code diff details:
+  - `test/registered/amd/accuracy/mi30x/test_minimax_m27_eval_amd.py` modified +2/-1 (3 lines); hunks: -64,7 +64,8 @@ def get_display_name(self) -> str:; symbols: get_display_name
+- Key code excerpts:
+
+```diff
+diff -- test/registered/amd/accuracy/mi30x/test_minimax_m27_eval_amd.py
+@@ -64,7 +64,8 @@ def get_display_name(self) -> str:
+-        accuracy_threshold=0.93,
++        # MI300: mean 0.9216 over 10x full GSM8K (exact CI config); 0.93 never passes.
++        accuracy_threshold=0.91,
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/amd/accuracy/mi30x/test_minimax_m27_eval_amd.py` modified +2/-1
+- Risk and verification: The selected diff files include tests in `test/registered/amd/accuracy/mi30x/test_minimax_m27_eval_amd.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #45924 - [Doc] Cookbook: add MiniMax-M3.1
+
+- Link: https://github.com/sgl-project/sglang/pull/45924
+- Status/date: merged / 2026-10-23
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx`, `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx`, `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx`; associated commits `f36ee5de93e9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +1196/-2, 1235 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx` added +727/-0 (727 lines); hunks: -0,0 +1,727; `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` added +460/-0 (460 lines); hunks: -0,0 +1,460; `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx` modified +0/-1 (1 lines); hunks: -1,7 +1,6.
+- Code diff details:
+  - `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx` added +727/-0 (727 lines); hunks: -0,0 +1,727
+  - `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` added +460/-0 (460 lines); hunks: -0,0 +1,460
+  - `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx` modified +0/-1 (1 lines); hunks: -1,7 +1,6
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx
+@@ -0,0 +1,727 @@
++// MiniMax-M3.1 cookbook config. Consumed by _deployment.jsx + _playground.jsx;
++// see _deployment.jsx header for the field contract.
++export const config = (() => {
++// Shown under every Blackwell command; details in the Configuration Tips section.
++const BLACKWELL_NOTE =
++  "First launch JIT-compiles the MSA kernels (needs `FMHA_SM100_ALLOW_JIT=1`) and expects CUDA toolkit >= 13.4; "
+diff -- docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx
+@@ -0,0 +1,460 @@
++---
++title: MiniMax-M3.1
++description: "Deploy MiniMax-M3.1-Flash with SGLang — the static-NVFP4 build of MiniMax's sparse-attention Mixture-of-Experts reasoning model, with its bundled DSpark draft or Rad
++tag: NEW
++---
++## Deployment
+diff -- docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx
+@@ -1,7 +1,6 @@
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx` added +727/-0; `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` added +460/-0; `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx` modified +0/-1
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx`, `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx`, `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #45179 - [Perf] diffusion/minimax-h3: Batch the video VAE decoder tiles and fuse the output chain
+
+- Link: https://github.com/sgl-project/sglang/pull/45179
+- Status/date: merged / 2026-10-24
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/test/kernels/minimax_h3_vae.py`; associated commits `0498ab7b6ee2`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 24 files, +1807/-121, 2323 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/test/kernels/minimax_h3_vae.py` added +77/-0 (77 lines); hunks: -0,0 +1,77; symbols: _h3_tiny_vae, _h3_install_gate, touching `_h3_tiny_vae, _h3_install_gate`.
+- Code diff details:
+  - `python/sglang/test/kernels/minimax_h3_vae.py` added +77/-0 (77 lines); hunks: -0,0 +1,77; symbols: _h3_tiny_vae, _h3_install_gate
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/test/kernels/minimax_h3_vae.py
+@@ -0,0 +1,77 @@
++# SPDX-License-Identifier: Apache-2.0
++"""Shared MiniMax-H3 VAE fixtures for CPU and CUDA integration tests."""
++from unittest.mock import patch
++import torch
++from sglang.multimodal_gen.runtime.models.vaes.fast_path_gate import (
++    VaeFastPathGate,
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `python/sglang/test/kernels/minimax_h3_vae.py` added +77/-0
+- Risk and verification: The selected diff files include tests in `python/sglang/test/kernels/minimax_h3_vae.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #46133 - [Fix] minimax-m3: Type nested tool-call arguments and count self-opened reasoning
+
+- Link: https://github.com/sgl-project/sglang/pull/46133
+- Status/date: merged / 2026-10-24
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/function_call/minimax_m3.py`, `test/registered/unit/function_call/test_minimax_m3_detector.py`; associated commits `d0f517168dff`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 19 files, +991/-39, 1450 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/function_call/test_minimax_m3_detector.py` modified +312/-0 (312 lines); hunks: -2,6 +2,7; -582,5 +583,316 @@ def test_detect_and_parse(self):; symbols: test_detect_and_parse, TestMinimaxM3SchemaLessContainers, setUp, _fetch, touching `test_detect_and_parse, TestMinimaxM3SchemaLessContainers, setUp`; `python/sglang/srt/function_call/minimax_m3.py` modified +84/-8 (92 lines); hunks: -24,6 +24,7; -84,6 +85,10 @@ def detect_and_parse(self, text: str, tools: List[Tool]) -> S...; symbols: MinimaxM3Detector, detect_and_parse, parses_without_tools, supports_structural_tag, touching `MinimaxM3Detector, detect_and_parse, parses_without_tools`.
+- Code diff details:
+  - `test/registered/unit/function_call/test_minimax_m3_detector.py` modified +312/-0 (312 lines); hunks: -2,6 +2,7; -582,5 +583,316 @@ def test_detect_and_parse(self):; symbols: test_detect_and_parse, TestMinimaxM3SchemaLessContainers, setUp, _fetch
+  - `python/sglang/srt/function_call/minimax_m3.py` modified +84/-8 (92 lines); hunks: -24,6 +24,7; -84,6 +85,10 @@ def detect_and_parse(self, text: str, tools: List[Tool]) -> S...; symbols: MinimaxM3Detector, detect_and_parse, parses_without_tools, supports_structural_tag
+- Key code excerpts:
+
+```diff
+diff -- test/registered/unit/function_call/test_minimax_m3_detector.py
+@@ -2,6 +2,7 @@
++from sglang.srt.function_call.function_call_parser import FunctionCallParser
+@@ -582,5 +583,316 @@ def test_detect_and_parse(self):
++class TestMinimaxM3SchemaLessContainers(CustomTestCase):
++    """Members of a bare {"type": "object"} have no schema to type them by."""
++    def setUp(self):
++        self.tools = [
+diff -- python/sglang/srt/function_call/minimax_m3.py
+@@ -24,6 +24,7 @@
++UNTYPED_LITERALS = {"true": True, "false": False, "null": None}
+@@ -84,6 +85,10 @@ def detect_and_parse(self, text: str, tools: List[Tool]) -> StreamingParseResult
++    @classmethod
++    def parses_without_tools(cls) -> bool:
++        return True
+@@ -136,7 +141,18 @@ def _parse_block(self, block: str, tools: List[Tool]) -> List[ToolCallItem]:
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/function_call/test_minimax_m3_detector.py` modified +312/-0
+  - runtime: `python/sglang/srt/function_call/minimax_m3.py` modified +84/-8
+- Risk and verification: The selected diff files include tests in `test/registered/unit/function_call/test_minimax_m3_detector.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #46135 - [Perf] minimax-sparse: Speed up MiniMax-M3 sparse attention on Hopper
+
+- Link: https://github.com/sgl-project/sglang/pull/46135
+- Status/date: merged / 2026-10-25
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/jit/csrc/minimax/fused_store_kv_index.cuh`, `python/sglang/kernels/ops/attention/minimax_sparse/common/tile_ptr.py`, `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py`, `python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py`, `python/sglang/kernels/ops/attention/minimax_sparse/prefill/flash_with_topk_idx.py` and 7 files; associated commits `db7b66c1b6a7`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 8 files, +685/-281, 1342 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` modified +265/-74 (339 lines); hunks: -7,8 +7,10; -151,24 +153,31 @@ def _decode_score_kernel(; symbols: _decode_score_kernel, _decode_score_paged_kernel, _decode_score_attn_kernel, touching `_decode_score_kernel, _decode_score_paged_kernel, _decode_score_attn_kernel`; `python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py` modified +164/-109 (273 lines); hunks: -6,6 +6,9; -13,29 +16,20; symbols: _gqa_share_sparse_decode_kernel, _gqa_share_sparse_decode_kernel_impl, touching `_gqa_share_sparse_decode_kernel, _gqa_share_sparse_decode_kernel_impl`; `python/sglang/kernels/ops/attention/minimax_sparse/prefill/flash_with_topk_idx.py` modified +58/-33 (91 lines); hunks: -8,6 +8,7; -151,24 +152,31 @@ def _flash_attn_fwd_with_block_score_kernel(; symbols: _flash_attn_fwd_with_block_score_kernel, _index_block_score_only_kernel, touching `_flash_attn_fwd_with_block_score_kernel, _index_block_score_only_kernel`; `python/sglang/kernels/ops/attention/minimax_sparse/common/tile_ptr.py` added +81/-0 (81 lines); hunks: -0,0 +1,81; symbols: tile_ptrs_1d, tile_ptrs_2d, tile_ptrs_3d, touching `tile_ptrs_1d, tile_ptrs_2d, tile_ptrs_3d`.
+- Code diff details:
+  - `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` modified +265/-74 (339 lines); hunks: -7,8 +7,10; -151,24 +153,31 @@ def _decode_score_kernel(; symbols: _decode_score_kernel, _decode_score_paged_kernel, _decode_score_attn_kernel
+  - `python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py` modified +164/-109 (273 lines); hunks: -6,6 +6,9; -13,29 +16,20; symbols: _gqa_share_sparse_decode_kernel, _gqa_share_sparse_decode_kernel_impl
+  - `python/sglang/kernels/ops/attention/minimax_sparse/prefill/flash_with_topk_idx.py` modified +58/-33 (91 lines); hunks: -8,6 +8,7; -151,24 +152,31 @@ def _flash_attn_fwd_with_block_score_kernel(; symbols: _flash_attn_fwd_with_block_score_kernel, _index_block_score_only_kernel
+  - `python/sglang/kernels/ops/attention/minimax_sparse/common/tile_ptr.py` added +81/-0 (81 lines); hunks: -0,0 +1,81; symbols: tile_ptrs_1d, tile_ptrs_2d, tile_ptrs_3d
+  - `python/sglang/kernels/ops/attention/minimax_sparse/prefill/topk_sparse.py` modified +38/-26 (64 lines); hunks: -8,6 +8,7; -156,17 +157,18 @@ def _gqa_share_sparse_fwd_kernel(; symbols: _gqa_share_sparse_fwd_kernel
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py
+@@ -7,8 +7,10 @@
++from sglang.srt.runtime_context import get_platform
++from ..common.tile_ptr import tile_ptrs_1d, tile_ptrs_2d
+@@ -151,24 +153,31 @@ def _decode_score_kernel(
+-    q_ptrs = tl.make_block_ptr(
+-        base=q_ptr + pid_b * stride_q_b + pid_h * stride_q_h,
+-        shape=(gqa_group_size, head_dim),
+diff -- python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py
+@@ -6,6 +6,9 @@
++from sglang.srt.runtime_context import get_platform
++from ..common.tile_ptr import tile_ptrs_1d, tile_ptrs_2d
+@@ -13,29 +16,20 @@
++_SPARSE_DECODE_HEURISTICS = {
++    "BLOCK_SIZE_H": lambda args: max(
++        16, triton.next_power_of_2(args["gqa_group_size"])
+diff -- python/sglang/kernels/ops/attention/minimax_sparse/prefill/flash_with_topk_idx.py
+@@ -8,6 +8,7 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` modified +265/-74; `python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py` modified +164/-109; `python/sglang/kernels/ops/attention/minimax_sparse/prefill/flash_with_topk_idx.py` modified +58/-33; `python/sglang/kernels/ops/attention/minimax_sparse/common/tile_ptr.py` added +81/-0; `python/sglang/kernels/ops/attention/minimax_sparse/prefill/topk_sparse.py` modified +38/-26; `python/sglang/kernels/jit/csrc/minimax/fused_store_kv_index.cuh` modified +38/-14
+- Risk and verification: Runtime changes concentrate in `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py`, `python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py`, `python/sglang/kernels/ops/attention/minimax_sparse/prefill/flash_with_topk_idx.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #46140 - [Feat] quantization: Add the MiniMax-M3.1 NVFP4 MoE method
+
+- Link: https://github.com/sgl-project/sglang/pull/46140
+- Status/date: merged / 2026-10-25
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/configs/minimax_vl.py`, `python/sglang/srt/layers/quantization/minimax_m3_nvfp4.py`, `test/registered/kernels/ops/moe/test_minimax_m31_nvfp4_trtllm_moe.py`; associated commits `a99c7d050fae`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 15 files, +773/-15, 1008 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/minimax_m3_nvfp4.py` added +380/-0 (380 lines); hunks: -0,0 +1,380; symbols: MiniMaxM3Nvfp4Config, __init__, get_min_capability, get_name, touching `MiniMaxM3Nvfp4Config, __init__, get_min_capability`; `python/sglang/srt/configs/minimax_vl.py` modified +51/-0 (51 lines); hunks: -1,5 +1,6; -58,3 +59,53 @@ def __init__(; symbols: __init__, MiniMaxM3VLConfig, configure_minimax_m3_dspark, touching `__init__, MiniMaxM3VLConfig, configure_minimax_m3_dspark`; `test/registered/kernels/ops/moe/test_minimax_m31_nvfp4_trtllm_moe.py` added +236/-0 (236 lines); hunks: -0,0 +1,236; symbols: _quantize, _fake_quant_per_token, _swigluoai, _build_layer, touching `_quantize, _fake_quant_per_token, _swigluoai`.
+- Code diff details:
+  - `python/sglang/srt/layers/quantization/minimax_m3_nvfp4.py` added +380/-0 (380 lines); hunks: -0,0 +1,380; symbols: MiniMaxM3Nvfp4Config, __init__, get_min_capability, get_name
+  - `python/sglang/srt/configs/minimax_vl.py` modified +51/-0 (51 lines); hunks: -1,5 +1,6; -58,3 +59,53 @@ def __init__(; symbols: __init__, MiniMaxM3VLConfig, configure_minimax_m3_dspark
+  - `test/registered/kernels/ops/moe/test_minimax_m31_nvfp4_trtllm_moe.py` added +236/-0 (236 lines); hunks: -0,0 +1,236; symbols: _quantize, _fake_quant_per_token, _swigluoai, _build_layer
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/layers/quantization/minimax_m3_nvfp4.py
+@@ -0,0 +1,380 @@
++# SPDX-License-Identifier: Apache-2.0
++from __future__ import annotations
++import logging
++from typing import Any
++import torch
++from sglang.srt.layers.moe.utils import get_moe_a2a_backend, get_moe_runner_backend
+diff -- python/sglang/srt/configs/minimax_vl.py
+@@ -1,5 +1,6 @@
++import copy
+@@ -58,3 +59,53 @@ def __init__(
++def configure_minimax_m3_dspark(config):
++    """Translate an M3.1 DSpark draft checkpoint to the public draft config contract."""
++    text = copy.deepcopy(getattr(config, "text_config", config))
++    if isinstance(text, dict):
+diff -- test/registered/kernels/ops/moe/test_minimax_m31_nvfp4_trtllm_moe.py
+@@ -0,0 +1,236 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/quantization/minimax_m3_nvfp4.py` added +380/-0; `python/sglang/srt/configs/minimax_vl.py` modified +51/-0
+  - tests: `test/registered/kernels/ops/moe/test_minimax_m31_nvfp4_trtllm_moe.py` added +236/-0
+- Risk and verification: The selected diff files include tests in `test/registered/kernels/ops/moe/test_minimax_m31_nvfp4_trtllm_moe.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #46506 - [Doc] cookbook: Add MiniMax-M3.1-Flash AgentX launches and refresh with nine InferenceX PRs
+
+- Link: https://github.com/sgl-project/sglang/pull/46506
+- Status/date: merged / 2026-10-26
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx`, `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx`; associated commits `3f29ad11451c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +4026/-887, 6689 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` added +2599/-0 (2599 lines); hunks: -0,0 +1,2599; `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` modified +14/-1 (15 lines); hunks: -70,7 +70,7 @@ Pick your hardware + recipe to generate the launch command. Th...; -80,6 +80,19 @@ import { Playground } from "/src/snippets/_playground.jsx";.
+- Code diff details:
+  - `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` added +2599/-0 (2599 lines); hunks: -0,0 +1,2599
+  - `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` modified +14/-1 (15 lines); hunks: -70,7 +70,7 @@ Pick your hardware + recipe to generate the launch command. Th...; -80,6 +80,19 @@ import { Playground } from "/src/snippets/_playground.jsx";
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx
+@@ -0,0 +1,2599 @@
++// GENERATED by the sa-infx-cookbook sync scripts — do not edit by hand.
++// Launch commands mirrored from SemiAnalysis InferenceX AgentX submissions
++// (SemiAnalysisAI/InferenceX main@1c3e892a8493 plus open PRs #4333, #4346, #4417, #4434, #4455, #4490, #4491, #4492, #4524), with SA-specific settings removed.
++export const agentx = {
++ "model": "MiniMax-M3.1-Flash",
++ "generatedOn": "2026-10-25",
+diff -- docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx
+@@ -70,7 +70,7 @@ Pick your hardware + recipe to generate the launch command. The serving strategi
+-<Deployment config={config} />
++<Deployment config={config} agenticLink="agentic-long-context-deployment" />
+@@ -80,6 +80,19 @@ import { Playground } from "/src/snippets/_playground.jsx";
++## Agentic Long-Context Deployment
++Agentic workloads, such as coding agents and other multi-turn, tool-using assistants, send long prompts whose prefixes grow and repeat from turn to turn. Serving them well depends
++- **Router.** Each configuration was submitted behind one front door: Dynamo (`dynamo.frontend` with `dynamo.sglang` workers) or SGLang (`sglang.launch_server`, behind `sglang_rou
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` added +2599/-0; `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` modified +14/-1
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx`, `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #46546 - [Doc] cookbook: MiniMax-M3.1 GB200 recipes and B200 Low-Latency (MonoKernel)
+
+- Link: https://github.com/sgl-project/sglang/pull/46546
+- Status/date: merged / 2026-10-26
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx`, `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx`; associated commits `e1c4b273afd9`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +131/-12, 235 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx` modified +128/-9 (137 lines); hunks: -24,14 +24,15 @@ const DFLASH2_FLAGS = [; -43,7 +44,7 @@ const MONOKERNEL_NOTE =; `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` modified +3/-3 (6 lines); hunks: -63,7 +63,7 @@ For how to launch the image, see [Install → Method 3: Using Do...; -118,7 +118,7 @@ import { agentx } from "/src/snippets/agentx/MiniMaxAI/minim....
+- Code diff details:
+  - `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx` modified +128/-9 (137 lines); hunks: -24,14 +24,15 @@ const DFLASH2_FLAGS = [; -43,7 +44,7 @@ const MONOKERNEL_NOTE =
+  - `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` modified +3/-3 (6 lines); hunks: -63,7 +63,7 @@ For how to launch the image, see [Install → Method 3: Using Do...; -118,7 +118,7 @@ import { agentx } from "/src/snippets/agentx/MiniMaxAI/minim...
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx
+@@ -24,14 +24,15 @@ const DFLASH2_FLAGS = [
+-const BLACKWELL_HW = ["b300", "gb300", "b200"];
++const BLACKWELL_HW = ["b300", "gb300", "b200", "gb200"];
+-// The plugin declares sm_100 and sm_103 at TP4 only;
+-// only B300 has been measured, so GB300 / B200 get no cell yet.
++// The plugin declares sm_100 and sm_103 at TP4 only. B300 is measured; the GB300,
++// B200 and GB200 cells run the same command (final verification of B200 and GB200
+diff -- docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx
+@@ -63,7 +63,7 @@ For how to launch the image, see [Install → Method 3: Using Docker](../../../d
+-- **Low-Latency** — fastest responses with a few users at once. On B300 it serves one request at a time through the MSA-V1 MonoKernel; on AMD it is a TP4 recipe for up to about 32
++- **Low-Latency** — fastest responses with a few users at once. On B300, GB300, B200 and GB200 it serves one request at a time through the MSA-V1 MonoKernel; on AMD it is a TP4 re
+@@ -118,7 +118,7 @@ import { agentx } from "/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx";
+-The B300 **Low-Latency** recipe serves batch-size-1 decode through the MSA-V1 MonoKernel plugin with `--monokernel-backend msa`. The plugin supports Blackwell sm_100 and sm_103 (B
++The B300 **Low-Latency** recipe serves batch-size-1 decode through the MSA-V1 MonoKernel plugin with `--monokernel-backend msa`. The plugin supports Blackwell sm_100 and sm_103 (B
+@@ -129,7 +129,7 @@ The B300 **Low-Latency** recipe serves batch-size-1 decode through the MSA-V1 Mo
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx` modified +128/-9; `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` modified +3/-3
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx`, `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #46547 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches with MiniMax-M3.1-Flash B200 / GB200 HiCache points
+
+- Link: https://github.com/sgl-project/sglang/pull/46547
+- Status/date: merged / 2026-10-26
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx`; associated commits `d42e1ee7e10a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +273/-147, 743 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +197/-40 (237 lines); hunks: -1,31 +1,26; -34,9 +29,9 @@ export const agentx = {.
+- Code diff details:
+  - `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +197/-40 (237 lines); hunks: -1,31 +1,26; -34,9 +29,9 @@ export const agentx = {
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx
+@@ -1,31 +1,26 @@
+-// (SemiAnalysisAI/InferenceX main@1c3e892a8493 plus open PRs #4333, #4346, #4417, #4434, #4455, #4490, #4491, #4492, #4524), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@65a6dd197872 plus open PRs #4333, #4346, #4417, #4434, #4455, #4490, #4491, #4524), with SA-specific settings removed.
+- "generatedOn": "2026-10-25",
++ "generatedOn": "2026-10-26",
+-  "main": "1c3e892a8493ae4bc6b25bc688ccd6d6916742c3",
++  "main": "65a6dd1978720f65099fea8c4d5ac5eddfdfd8d7",
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +197/-40
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #45925 - [Feat] minimax: Support MiniMax-M3.1-Flash
+
+- Link: https://github.com/sgl-project/sglang/pull/45925
+- Status/date: merged / 2026-10-26
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/arg_groups/model_overrides/minimax_m3.py`, `python/sglang/srt/disaggregation/minimax.py`, `python/sglang/srt/mem_cache/pool_host/minimax_m3_nvfp4.py`, `python/sglang/srt/models/dspark_minimax.py`, `python/sglang/srt/models/minimax_m3.py` and 14 files; associated commits `a9bf8c76a011`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 63 files, +6257/-324, 8046 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/multimodal/processors/minimax_m3_vl.py` modified +637/-101 (738 lines); hunks: -2,68 +2,160; -119,6 +211,31 @@ async def get_video_tensor(; symbols: _compute_aligned_size, get_hw_multiple_of, _check_max_long_side_pixel, _check_video_fps, touching `_compute_aligned_size, get_hw_multiple_of, _check_max_long_side_pixel`; `test/registered/unit/multimodal/test_minimax_m31_processor.py` added +557/-0 (557 lines); hunks: -0,0 +1,557; symbols: _image, FakeDecoder, __init__, __len__, touching `_image, FakeDecoder, __init__`; `test/registered/unit/models/test_minimax_m31_model.py` added +484/-0 (484 lines); hunks: -0,0 +1,484; symbols: draft_config, server_args, packed_moe_hf, TestMiniMaxM31ConfigResolution, touching `draft_config, server_args, packed_moe_hf`; `python/sglang/srt/models/dspark_minimax.py` added +326/-0 (326 lines); hunks: -0,0 +1,326; symbols: DSparkMiniMaxAttention, __init__, kv_proj_only, apply_k_norm, touching `DSparkMiniMaxAttention, __init__, kv_proj_only`.
+- Code diff details:
+  - `python/sglang/srt/multimodal/processors/minimax_m3_vl.py` modified +637/-101 (738 lines); hunks: -2,68 +2,160; -119,6 +211,31 @@ async def get_video_tensor(; symbols: _compute_aligned_size, get_hw_multiple_of, _check_max_long_side_pixel, _check_video_fps
+  - `test/registered/unit/multimodal/test_minimax_m31_processor.py` added +557/-0 (557 lines); hunks: -0,0 +1,557; symbols: _image, FakeDecoder, __init__, __len__
+  - `test/registered/unit/models/test_minimax_m31_model.py` added +484/-0 (484 lines); hunks: -0,0 +1,484; symbols: draft_config, server_args, packed_moe_hf, TestMiniMaxM31ConfigResolution
+  - `python/sglang/srt/models/dspark_minimax.py` added +326/-0 (326 lines); hunks: -0,0 +1,326; symbols: DSparkMiniMaxAttention, __init__, kv_proj_only, apply_k_norm
+  - `python/sglang/srt/models/minimax_m3.py` modified +278/-26 (304 lines); hunks: -33,9 +33,11; -50,6 +52,7; symbols: __init__, ebias_weight_loader
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/multimodal/processors/minimax_m3_vl.py
+@@ -2,68 +2,160 @@
++import itertools
+-import re
+-from typing import Dict, List, Optional, Tuple, Union
++from functools import cached_property
++from typing import Any, Dict, List, Optional, Tuple
++import torchvision.transforms.v2.functional as tvF
+diff -- test/registered/unit/multimodal/test_minimax_m31_processor.py
+@@ -0,0 +1,557 @@
++"""M3.1 media resize, per-request limits, and token expansion."""
++import asyncio
++import unittest
++from types import SimpleNamespace
++from unittest.mock import AsyncMock, Mock, patch
++import numpy as np
+diff -- test/registered/unit/models/test_minimax_m31_model.py
+@@ -0,0 +1,484 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/multimodal/processors/minimax_m3_vl.py` modified +637/-101; `python/sglang/srt/models/dspark_minimax.py` added +326/-0; `python/sglang/srt/models/minimax_m3.py` modified +278/-26; `python/sglang/srt/multimodal/processors/minimax_m31_media.py` added +82/-0; `python/sglang/srt/models/minimax_vl_common.py` modified +44/-13; `python/sglang/srt/models/minimax_m3_vl.py` modified +52/-2
+  - tests: `test/registered/unit/multimodal/test_minimax_m31_processor.py` added +557/-0; `test/registered/unit/models/test_minimax_m31_model.py` added +484/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/multimodal/test_minimax_m31_processor.py`, `test/registered/unit/models/test_minimax_m31_model.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #46868 - [Feat] minimax-m3.1: Support DSpark on Hopper
+
+- Link: https://github.com/sgl-project/sglang/pull/46868
+- Status/date: merged / 2026-10-29
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/arg_groups/model_overrides/minimax_m3.py`, `test/registered/amd/test_minimax_rocm_verify.py`, `test/registered/unit/models/test_minimax_m31_model.py`; associated commits `b142fcde837e`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 6 files, +44/-14, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/models/test_minimax_m31_model.py` modified +18/-2 (20 lines); `python/sglang/srt/arg_groups/model_overrides/minimax_m3.py` modified +12/-3 (15 lines); `test/registered/amd/test_minimax_rocm_verify.py` modified +2/-2 (4 lines).
+- Code diff details:
+  - `test/registered/unit/models/test_minimax_m31_model.py` modified +18/-2 (20 lines)
+  - `python/sglang/srt/arg_groups/model_overrides/minimax_m3.py` modified +12/-3 (15 lines)
+  - `test/registered/amd/test_minimax_rocm_verify.py` modified +2/-2 (4 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/models/test_minimax_m31_model.py` modified +18/-2; `test/registered/amd/test_minimax_rocm_verify.py` modified +2/-2
+  - runtime: `python/sglang/srt/arg_groups/model_overrides/minimax_m3.py` modified +12/-3
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_minimax_m31_model.py`, `test/registered/amd/test_minimax_rocm_verify.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #47303 - [Doc] cookbook: Add MiniMax-M3.1-Flash B300 TP2 SPF AgentX points
+
+- Link: https://github.com/sgl-project/sglang/pull/47303
+- Status/date: merged / 2026-10-29
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx`; associated commits `d21312495642`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 1 files, +331/-4, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +331/-4 (335 lines).
+- Code diff details:
+  - `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +331/-4 (335 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +331/-4
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #46627 - [Test] minimax-m3.1: Add nightly e2e tests on H200 and B300
+
+- Link: https://github.com/sgl-project/sglang/pull/46627
+- Status/date: merged / 2026-10-30
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/models_large/test_minimax_m31_flash_gb300.py`, `test/registered/e2e/models_large/test_minimax_m31_flash_h200.py`; associated commits `0d01c3c12976`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 3 files, +219/-0, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/e2e/models_large/test_minimax_m31_flash_gb300.py` added +126/-0 (126 lines); `test/registered/e2e/models_large/test_minimax_m31_flash_h200.py` added +52/-0 (52 lines).
+- Code diff details:
+  - `test/registered/e2e/models_large/test_minimax_m31_flash_gb300.py` added +126/-0 (126 lines)
+  - `test/registered/e2e/models_large/test_minimax_m31_flash_h200.py` added +52/-0 (52 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/e2e/models_large/test_minimax_m31_flash_gb300.py` added +126/-0; `test/registered/e2e/models_large/test_minimax_m31_flash_h200.py` added +52/-0
+- Risk and verification: The selected diff files include tests in `test/registered/e2e/models_large/test_minimax_m31_flash_gb300.py`, `test/registered/e2e/models_large/test_minimax_m31_flash_h200.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #45174 - [Fix] Minimax-M3: Deterministic tie-breaking in the CUDA radix decode top-k
+
+- Link: https://github.com/sgl-project/sglang/pull/45174
+- Status/date: merged / 2026-10-31
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/jit/csrc/minimax/minimax_decode_topk.cuh`, `test/registered/kernels/ops/attention/test_minimax_decode_topk.py`; associated commits `006ad251695d`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +69/-11, 137 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/kernels/jit/csrc/minimax/minimax_decode_topk.cuh` modified +46/-11 (57 lines); hunks: -62,7 +62,6 @@ struct TopKTraitImpl {; -372,6 +371,20 @@ struct TopKTraitImpl {; `test/registered/kernels/ops/attention/test_minimax_decode_topk.py` modified +23/-0 (23 lines); hunks: -118,6 +118,29 @@ def test_decode_topk_adversarial(kind):; symbols: test_decode_topk_adversarial, test_decode_topk_ties_pick_lowest_ids, test_decode_topk_small_num_blocks, touching `test_decode_topk_adversarial, test_decode_topk_ties_pick_lowest_ids, test_decode_topk_small_num_blocks`.
+- Code diff details:
+  - `python/sglang/kernels/jit/csrc/minimax/minimax_decode_topk.cuh` modified +46/-11 (57 lines); hunks: -62,7 +62,6 @@ struct TopKTraitImpl {; -372,6 +371,20 @@ struct TopKTraitImpl {
+  - `test/registered/kernels/ops/attention/test_minimax_decode_topk.py` modified +23/-0 (23 lines); hunks: -118,6 +118,29 @@ def test_decode_topk_adversarial(kind):; symbols: test_decode_topk_adversarial, test_decode_topk_ties_pick_lowest_ids, test_decode_topk_small_num_blocks
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/kernels/jit/csrc/minimax/minimax_decode_topk.cuh
+@@ -62,7 +62,6 @@ struct TopKTraitImpl {
+-    alignas(128) uint32_t counter_final;
+@@ -372,6 +371,20 @@ struct TopKTraitImpl {
++    // Number of threads with a lower tx whose `flag` is set; called by the whole
++    // CTA. Final-round ties are exactly equal scores; ranking them by block id
++    // makes the selection deterministic (lower id wins, as in the small path).
++    const auto block_rank = [&](bool flag) -> uint32_t {
+diff -- test/registered/kernels/ops/attention/test_minimax_decode_topk.py
+@@ -118,6 +118,29 @@ def test_decode_topk_adversarial(kind):
++@pytest.mark.parametrize("nb", [300, 512, 2000, 3000, 9000])
++@pytest.mark.parametrize("levels", [2, 4, 1])
++def test_decode_topk_ties_pick_lowest_ids(nb, levels):
++    """Exactly equal scores are broken by block id (lower id wins), the same rule as
++    the small-row path, so repeated calls select the same blocks: one-element-per-
++    thread rows (nb <= 512) and register-bucket rows (nb > 512)."""
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/kernels/jit/csrc/minimax/minimax_decode_topk.cuh` modified +46/-11
+  - tests: `test/registered/kernels/ops/attention/test_minimax_decode_topk.py` modified +23/-0
+- Risk and verification: The selected diff files include tests in `test/registered/kernels/ops/attention/test_minimax_decode_topk.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #47623 - [Doc] cookbook: Update MiniMax-M3.1-Flash AgentX launches
+
+- Link: https://github.com/sgl-project/sglang/pull/47623
+- Status/date: merged / 2026-10-31
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx`; associated commits `7adb930d630f`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 1 files, +901/-1, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +901/-1 (902 lines).
+- Code diff details:
+  - `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +901/-1 (902 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +901/-1
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #47699 - [Doc] cookbook: Add MiniMax-M3.1-Flash GB300 PD AgentX points
+
+- Link: https://github.com/sgl-project/sglang/pull/47699
+- Status/date: merged / 2026-11-01
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx`; associated commits `592754fc5eb5`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 1 files, +748/-1, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +748/-1 (749 lines).
+- Code diff details:
+  - `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +748/-1 (749 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +748/-1
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #47789 - [CI] nightly: Disable the MiniMax-M3.1-Flash H200 test while it times out
+
+- Link: https://github.com/sgl-project/sglang/pull/47789
+- Status/date: merged / 2026-11-01
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/models_large/test_minimax_m31_flash_h200.py`; associated commits `cdc2f7d1b21d`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 1 files, +6/-1, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/e2e/models_large/test_minimax_m31_flash_h200.py` modified +6/-1 (7 lines).
+- Code diff details:
+  - `test/registered/e2e/models_large/test_minimax_m31_flash_h200.py` modified +6/-1 (7 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/e2e/models_large/test_minimax_m31_flash_h200.py` modified +6/-1
+- Risk and verification: The selected diff files include tests in `test/registered/e2e/models_large/test_minimax_m31_flash_h200.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #46690 - [Feat] [AMD] minimax: gfx950 sparse attention, NVFP4 KV and DSpark verify kernels
+
+- Link: https://github.com/sgl-project/sglang/pull/46690
+- Status/date: merged / 2026-11-01
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/attention/minimax_m3_qk_norm_rope.py`, `python/sglang/kernels/ops/attention/minimax_sparse/common/nvfp4.py`, `python/sglang/kernels/ops/attention/minimax_sparse/common/nvfp4_gfx950.py`, `python/sglang/kernels/ops/attention/minimax_sparse/common/out_quant_gfx950.py`, `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` and 19 files; associated commits `03f90543787c`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 25 files, +6495/-225, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py` modified +2/-0 (2 lines); `python/sglang/kernels/ops/attention/minimax_m3_qk_norm_rope.py` modified +829/-29 (858 lines); `python/sglang/kernels/ops/attention/minimax_sparse/decode/nvfp4_decode_gfx950.py` added +803/-0 (803 lines); `python/sglang/kernels/ops/attention/minimax_sparse/decode/verify_topk_gfx950.py` added +715/-0 (715 lines).
+- Code diff details:
+  - `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py` modified +2/-0 (2 lines)
+  - `python/sglang/kernels/ops/attention/minimax_m3_qk_norm_rope.py` modified +829/-29 (858 lines)
+  - `python/sglang/kernels/ops/attention/minimax_sparse/decode/nvfp4_decode_gfx950.py` added +803/-0 (803 lines)
+  - `python/sglang/kernels/ops/attention/minimax_sparse/decode/verify_topk_gfx950.py` added +715/-0 (715 lines)
+  - `python/sglang/kernels/ops/attention/minimax_sparse/prefill/index_topk_gfx950.py` added +632/-0 (632 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py` modified +2/-0; `python/sglang/kernels/ops/attention/minimax_m3_qk_norm_rope.py` modified +829/-29; `python/sglang/kernels/ops/attention/minimax_sparse/decode/nvfp4_decode_gfx950.py` added +803/-0; `python/sglang/kernels/ops/attention/minimax_sparse/decode/verify_topk_gfx950.py` added +715/-0; `python/sglang/kernels/ops/attention/minimax_sparse/prefill/index_topk_gfx950.py` added +632/-0; `python/sglang/kernels/ops/attention/minimax_sparse/decode/verify_topk_idx.py` added +492/-0
+  - tests: `test/registered/kernels/ops/attention/test_minimax_gfx950_prefill.py` added +526/-0
+- Risk and verification: The selected diff files include tests in `test/registered/kernels/ops/attention/test_minimax_gfx950_prefill.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #46691 - [Feat] [AMD] minimax: gfx950 MoE, router GEMV, block-fp8 GEMM and fp8 producer kernels
+
+- Link: https://github.com/sgl-project/sglang/pull/46691
+- Status/date: merged / 2026-11-01
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/layernorm/minimax_m3_rmsnorm.py`, `test/registered/kernels/ops/layernorm/test_minimax_m3_rmsnorm.py`; associated commits `e37c1fb020ac`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 23 files, +3843/-65, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/kernels/ops/layernorm/minimax_m3_rmsnorm.py` modified +250/-0 (250 lines); `test/registered/kernels/ops/layernorm/test_minimax_m3_rmsnorm.py` modified +144/-1 (145 lines).
+- Code diff details:
+  - `python/sglang/kernels/ops/layernorm/minimax_m3_rmsnorm.py` modified +250/-0 (250 lines)
+  - `test/registered/kernels/ops/layernorm/test_minimax_m3_rmsnorm.py` modified +144/-1 (145 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/kernels/ops/layernorm/minimax_m3_rmsnorm.py` modified +250/-0
+  - tests: `test/registered/kernels/ops/layernorm/test_minimax_m3_rmsnorm.py` modified +144/-1
+- Risk and verification: The selected diff files include tests in `test/registered/kernels/ops/layernorm/test_minimax_m3_rmsnorm.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #47791 - [Doc] cookbook: Sync MiniMax-M3.1-Flash GB300 AgentX points
+
+- Link: https://github.com/sgl-project/sglang/pull/47791
+- Status/date: merged / 2026-11-02
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx`; associated commits `2b38f4a6edc4`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 1 files, +831/-463, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +831/-463 (1294 lines).
+- Code diff details:
+  - `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +831/-463 (1294 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +831/-463
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #47675 - [Refactor] memory-pool: Build MiniMax K-only index host pools from buffer info
+
+- Link: https://github.com/sgl-project/sglang/pull/47675
+- Status/date: merged / 2026-11-02
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/unit/mem_cache/test_minimax_sparse_pool_host_unit.py`; associated commits `a7c9c3cad0e6`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 9 files, +336/-97, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/mem_cache/test_minimax_sparse_pool_host_unit.py` modified +133/-62 (195 lines); `python/sglang/srt/mem_cache/pool_host/mha.py` modified +46/-28 (74 lines); `python/sglang/srt/mem_cache/memory_pool.py` modified +30/-0 (30 lines); `python/sglang/srt/mem_cache/hybrid_cache/hybrid_pool_assembler.py` modified +8/-4 (12 lines).
+- Code diff details:
+  - `test/registered/unit/mem_cache/test_minimax_sparse_pool_host_unit.py` modified +133/-62 (195 lines)
+  - `python/sglang/srt/mem_cache/pool_host/mha.py` modified +46/-28 (74 lines)
+  - `python/sglang/srt/mem_cache/memory_pool.py` modified +30/-0 (30 lines)
+  - `python/sglang/srt/mem_cache/hybrid_cache/hybrid_pool_assembler.py` modified +8/-4 (12 lines)
+  - `python/sglang/srt/hardware_backend/npu/memory_pool_npu.py` modified +3/-0 (3 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/mem_cache/test_minimax_sparse_pool_host_unit.py` modified +133/-62
+  - runtime: `python/sglang/srt/mem_cache/pool_host/mha.py` modified +46/-28; `python/sglang/srt/mem_cache/memory_pool.py` modified +30/-0; `python/sglang/srt/mem_cache/hybrid_cache/hybrid_pool_assembler.py` modified +8/-4; `python/sglang/srt/hardware_backend/npu/memory_pool_npu.py` modified +3/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/mem_cache/test_minimax_sparse_pool_host_unit.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #47844 - [Doc] [AMD] cookbook: Verify MiniMax-M3.1-Flash High-Throughput on MI355X
+
+- Link: https://github.com/sgl-project/sglang/pull/47844
+- Status/date: merged / 2026-11-02
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx`, `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx`; associated commits `3e884832882a`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +8/-4, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx` modified +7/-3 (10 lines); `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` modified +1/-1 (2 lines).
+- Code diff details:
+  - `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx` modified +7/-3 (10 lines)
+  - `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` modified +1/-1 (2 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx` modified +7/-3; `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` modified +1/-1
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/MiniMaxAI/minimax-m3.1.jsx`, `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #48070 - [Doc] cookbook: Add MiniMax-M3.1-Flash GB300 MonoKernel and DEP16 AgentX points
+
+- Link: https://github.com/sgl-project/sglang/pull/48070
+- Status/date: merged / 2026-11-03
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx`; associated commits `c68083d53c54`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 1 files, +127/-14, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +127/-14 (141 lines).
+- Code diff details:
+  - `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +127/-14 (141 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx` modified +127/-14
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #47119 - [Feat] sgl-router: Render MiniMax-M3 and M3.1 through sglang-processor
+
+- Link: https://github.com/sgl-project/sglang/pull/47119
+- Status/date: merged / 2026-11-03
+- Trace source: `git log --name-only -- <model-files>` found it through `rust/sglang-processor/src/render/models/minimax_m3.rs`, `rust/sglang-processor/tests/fixtures/parity/minimax-m3.1-flash.json`, `rust/sglang-processor/tests/fixtures/parity/minimax-m3.json`; associated commits `4387a94cf218`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 57 files, +2376/-157, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `rust/sglang-processor/src/render/models/minimax_m3.rs` added +645/-0 (645 lines); `rust/sglang-processor/tests/fixtures/parity/minimax-m3.1-flash.json` added +242/-0 (242 lines); `rust/sglang-processor/tests/fixtures/parity/minimax-m3.json` added +242/-0 (242 lines).
+- Code diff details:
+  - `rust/sglang-processor/src/render/models/minimax_m3.rs` added +645/-0 (645 lines)
+  - `rust/sglang-processor/tests/fixtures/parity/minimax-m3.1-flash.json` added +242/-0 (242 lines)
+  - `rust/sglang-processor/tests/fixtures/parity/minimax-m3.json` added +242/-0 (242 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `rust/sglang-processor/src/render/models/minimax_m3.rs` added +645/-0
+  - tests: `rust/sglang-processor/tests/fixtures/parity/minimax-m3.1-flash.json` added +242/-0; `rust/sglang-processor/tests/fixtures/parity/minimax-m3.json` added +242/-0
+- Risk and verification: The selected diff files include tests in `rust/sglang-processor/tests/fixtures/parity/minimax-m3.1-flash.json`, `rust/sglang-processor/tests/fixtures/parity/minimax-m3.json`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #48125 - [Feat] unified_cache: Support MiniMax-M3.1 in the direct external linker
+
+- Link: https://github.com/sgl-project/sglang/pull/48125
+- Status/date: merged / 2026-11-03
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/mem_cache/hybrid_cache/linker_pool_assembler.py`; associated commits `1ea5f8c6f7f9`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 3 files, +139/-3, 170 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/mem_cache/test_linker_pool_assembler.py` modified +68/-0 (68 lines); hunks: -917,6 +917,74 @@ def resolve(dcp_size=1):; symbols: resolve, test_minimax_m31_nvfp4_maps_page_rows_and_draft, page_rows, test_unsupported_strategy_fails_with_context, touching `resolve, test_minimax_m31_nvfp4_maps_page_rows_and_draft, page_rows`; `python/sglang/srt/mem_cache/hybrid_cache/linker_pool_assembler.py` modified +64/-3 (67 lines); hunks: -556,6 +556,14 @@ def _build_mamba_device_pool_group(; -570,9 +578,62 @@ def _build_mamba_device_pool_group(; symbols: _build_mamba_device_pool_group, _sidecar_draft_entries, _build_minimax_m3_nvfp4_device_pool_group, resolve_hybrid_device_pool_group, touching `_build_mamba_device_pool_group, _sidecar_draft_entries, _build_minimax_m3_nvfp4_device_pool_group`.
+- Code diff details:
+  - `test/registered/unit/mem_cache/test_linker_pool_assembler.py` modified +68/-0 (68 lines); hunks: -917,6 +917,74 @@ def resolve(dcp_size=1):; symbols: resolve, test_minimax_m31_nvfp4_maps_page_rows_and_draft, page_rows, test_unsupported_strategy_fails_with_context
+  - `python/sglang/srt/mem_cache/hybrid_cache/linker_pool_assembler.py` modified +64/-3 (67 lines); hunks: -556,6 +556,14 @@ def _build_mamba_device_pool_group(; -570,9 +578,62 @@ def _build_mamba_device_pool_group(; symbols: _build_mamba_device_pool_group, _sidecar_draft_entries, _build_minimax_m3_nvfp4_device_pool_group, resolve_hybrid_device_pool_group
+- Key code excerpts:
+
+```diff
+diff -- test/registered/unit/mem_cache/test_linker_pool_assembler.py
+@@ -917,6 +917,74 @@ def resolve(dcp_size=1):
++    def test_minimax_m31_nvfp4_maps_page_rows_and_draft(self):
++        from sglang.srt.mem_cache.memory_pool import MHATokenToKVPool
++        from sglang.srt.mem_cache.minimax_m3_nvfp4_pool import (
++            MiniMaxM3Nvfp4IndexKPool,
++            MiniMaxM3Nvfp4KVPool,
++            MiniMaxM3Nvfp4MainKVPool,
+diff -- python/sglang/srt/mem_cache/hybrid_cache/linker_pool_assembler.py
+@@ -556,6 +556,14 @@ def _build_mamba_device_pool_group(
++    entries.extend(_sidecar_draft_entries(params, page_size))
++    num_layers = max(layer for entry in entries for layer in entry.layer_mapping)
++    # Not rank_replicated: the Mamba state is TP-sharded.
++    return DevicePoolGroup(entries, num_layers + 1, page_size)
++def _sidecar_draft_entries(params: Any, page_size: int) -> list[DevicePoolEntry]:
++    entries = []
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/mem_cache/test_linker_pool_assembler.py` modified +68/-0
+  - runtime: `python/sglang/srt/mem_cache/hybrid_cache/linker_pool_assembler.py` modified +64/-3
+- Risk and verification: The selected diff files include tests in `test/registered/unit/mem_cache/test_linker_pool_assembler.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #47187 - [Doc] minimax-m3: Route GB300 decode to trtllm_mha in the cookbook recipe (prefill stays fa4)
+
+- Link: https://github.com/sgl-project/sglang/pull/47187
+- Status/date: merged / 2026-11-05
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx`, `docs/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx`, `docs/src/snippets/configs/MiniMaxAI/minimax-m3.jsx`; associated commits `77b6e593e40f`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 3 files, +73/-112, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx` modified +40/-50 (90 lines); `docs/src/snippets/configs/MiniMaxAI/minimax-m3.jsx` modified +18/-17 (35 lines); `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx` modified +15/-45 (60 lines).
+- Code diff details:
+  - `docs/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx` modified +40/-50 (90 lines)
+  - `docs/src/snippets/configs/MiniMaxAI/minimax-m3.jsx` modified +18/-17 (35 lines)
+  - `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx` modified +15/-45 (60 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx` modified +40/-50; `docs/src/snippets/configs/MiniMaxAI/minimax-m3.jsx` modified +18/-17; `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx` modified +15/-45
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/MiniMaxAI/minimax-m3-benchmarks.jsx`, `docs/src/snippets/configs/MiniMaxAI/minimax-m3.jsx`, `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #46597 - [Perf] [NVIDIA] minimax-sparse: Run the decode indexer CP on Hopper at TP4 and TP8
+
+- Link: https://github.com/sgl-project/sglang/pull/46597
+- Status/date: merged / 2026-11-06
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py`, `test/registered/kernels/ops/attention/test_minimax_indexer_cp.py`, `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py`; associated commits `2fd45ed82fe0`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 4 files, +246/-19, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py` modified +33/-17 (50 lines); `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py` modified +41/-0 (41 lines); `test/registered/kernels/ops/attention/test_minimax_indexer_cp.py` added +170/-0 (170 lines).
+- Code diff details:
+  - `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py` modified +33/-17 (50 lines)
+  - `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py` modified +41/-0 (41 lines)
+  - `test/registered/kernels/ops/attention/test_minimax_indexer_cp.py` added +170/-0 (170 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py` modified +33/-17
+  - tests: `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py` modified +41/-0; `test/registered/kernels/ops/attention/test_minimax_indexer_cp.py` added +170/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py`, `test/registered/kernels/ops/attention/test_minimax_indexer_cp.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #48531 - [Perf] [NVIDIA] fp8: Let the Hopper block GEMV take K=6144 for MiniMax M3.1
+
+- Link: https://github.com/sgl-project/sglang/pull/48531
+- Status/date: merged / 2026-11-07
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/gemm/hopper_fp8_block_gemv.py`; associated commits `ad951803d69a`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 1 files, +10/-2, 29 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/kernels/ops/gemm/hopper_fp8_block_gemv.py` modified +10/-2 (12 lines); hunks: -12,6 +12,10; -89,11 +93,15 @@ def use_hopper_fp8_block_gemv(; symbols: use_hopper_fp8_block_gemv, touching `use_hopper_fp8_block_gemv`.
+- Code diff details:
+  - `python/sglang/kernels/ops/gemm/hopper_fp8_block_gemv.py` modified +10/-2 (12 lines); hunks: -12,6 +12,10; -89,11 +93,15 @@ def use_hopper_fp8_block_gemv(; symbols: use_hopper_fp8_block_gemv
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/kernels/ops/gemm/hopper_fp8_block_gemv.py
+@@ -12,6 +12,10 @@
++# MiniMax M3.1 projections, M <= 8 only (8 x K bytes of slab). Measured against
++# DeepGEMM on H200: this K pays up to this N, N=9856 is slower.
++_WIDE_K = 6144
++_WIDE_K_MAX_N = 8192
+@@ -89,11 +93,15 @@ def use_hopper_fp8_block_gemv(
+-        and k % 128 == 0
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/kernels/ops/gemm/hopper_fp8_block_gemv.py` modified +10/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/kernels/ops/gemm/hopper_fp8_block_gemv.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #46693 - [Feat] [AMD] minimax: Support MiniMax-M3.1-Flash on MI350X / MI355X (gfx950)
+
+- Link: https://github.com/sgl-project/sglang/pull/46693
+- Status/date: merged / 2026-11-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/layernorm/minimax_m3_rmsnorm.py`, `python/sglang/srt/arg_groups/model_overrides/minimax_m3.py`, `python/sglang/srt/arg_groups/model_overrides/minimax_m3_hip.py`, `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py`, `python/sglang/srt/layers/quantization/minimax_m3_nvfp4.py` and 23 files; associated commits `917c27f1a444`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 56 files, +2305/-1504, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/minimax_common/amd/minimax_m3_hip.py` added +297/-0 (297 lines); `test/registered/unit/models/test_minimax_m31_model.py` modified +205/-7 (212 lines); `python/sglang/srt/layers/quantization/minimax_m3_nvfp4_hip.py` added +182/-0 (182 lines); `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py` modified +71/-6 (77 lines).
+- Code diff details:
+  - `python/sglang/srt/models/minimax_common/amd/minimax_m3_hip.py` added +297/-0 (297 lines)
+  - `test/registered/unit/models/test_minimax_m31_model.py` modified +205/-7 (212 lines)
+  - `python/sglang/srt/layers/quantization/minimax_m3_nvfp4_hip.py` added +182/-0 (182 lines)
+  - `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py` modified +71/-6 (77 lines)
+  - `python/sglang/srt/models/minimax_common/amd/minimax_m3_hip_moe.py` added +73/-0 (73 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/minimax_common/amd/minimax_m3_hip.py` added +297/-0; `python/sglang/srt/layers/quantization/minimax_m3_nvfp4_hip.py` added +182/-0; `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py` modified +71/-6; `python/sglang/srt/models/minimax_common/amd/minimax_m3_hip_moe.py` added +73/-0; `python/sglang/srt/models/minimax_m3.py` modified +47/-7; `python/sglang/srt/models/minimax_common/minimax_weight_loader.py` added +46/-0
+  - tests: `test/registered/unit/models/test_minimax_m31_model.py` modified +205/-7
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_minimax_m31_model.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #46694 - [Perf] [AMD] minimax: decode indexer CP for DSpark verify on the NVFP4 index cache
+
+- Link: https://github.com/sgl-project/sglang/pull/46694
+- Status/date: merged / 2026-11-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/attention/minimax_sparse/decode/verify_topk_gfx950.py`, `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py`, `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py`, `python/sglang/srt/models/minimax_m3.py`, `python/sglang/srt/models/minimax_m3_vl.py` and 8 files; associated commits `3e38c5b77ade`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 10 files, +823/-78, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py` modified +85/-10 (95 lines); `test/registered/unit/models/test_minimax_m31_model.py` modified +20/-3 (23 lines); `python/sglang/srt/models/minimax_m3.py` modified +9/-4 (13 lines); `python/sglang/srt/models/minimax_m3_vl.py` modified +8/-4 (12 lines).
+- Code diff details:
+  - `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py` modified +85/-10 (95 lines)
+  - `test/registered/unit/models/test_minimax_m31_model.py` modified +20/-3 (23 lines)
+  - `python/sglang/srt/models/minimax_m3.py` modified +9/-4 (13 lines)
+  - `python/sglang/srt/models/minimax_m3_vl.py` modified +8/-4 (12 lines)
+  - `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py` modified +10/-1 (11 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py` modified +85/-10; `python/sglang/srt/models/minimax_m3.py` modified +9/-4; `python/sglang/srt/models/minimax_m3_vl.py` modified +8/-4; `python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py` modified +8/-1; `python/sglang/kernels/ops/attention/minimax_sparse/decode/verify_topk_gfx950.py` modified +468/-48
+  - tests: `test/registered/unit/models/test_minimax_m31_model.py` modified +20/-3; `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py` modified +10/-1; `test/registered/amd/test_minimax_indexer_cp_ipc.py` added +201/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_minimax_m31_model.py`, `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py`, `test/registered/amd/test_minimax_indexer_cp_ipc.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #49088 - [Perf] [NVIDIA] minimax-sparse: Run the decode indexer CP on Hopper at TP8 with attention DP2
+
+- Link: https://github.com/sgl-project/sglang/pull/49088
+- Status/date: merged / 2026-11-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py`, `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py`; associated commits `4668f37139dd`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +14/-8, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py` modified +11/-7 (18 lines); `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py` modified +3/-1 (4 lines).
+- Code diff details:
+  - `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py` modified +11/-7 (18 lines)
+  - `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py` modified +3/-1 (4 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/attention/minimax_sparse_ops/indexer_cp.py` modified +11/-7
+  - tests: `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py` modified +3/-1
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #46052 - [Doc] cookbook: Fix the dead MiniMax-H3 "Learn more" anchors
+
+- Link: https://github.com/sgl-project/sglang/pull/46052
+- Status/date: merged / 2026-11-10
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/configs/MiniMaxAI/minimax-h3.jsx`; associated commits `1be97a0a6312`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +5/-5, 45 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/MiniMaxAI/minimax-h3.jsx` modified +5/-5 (10 lines); hunks: -324,7 +324,7 @@ return {; -389,7 +389,7 @@ return {.
+- Code diff details:
+  - `docs/src/snippets/configs/MiniMaxAI/minimax-h3.jsx` modified +5/-5 (10 lines); hunks: -324,7 +324,7 @@ return {; -389,7 +389,7 @@ return {
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/MiniMaxAI/minimax-h3.jsx
+@@ -324,7 +324,7 @@ return {
+-      learnMore: "#7-feature-contracts-and-advanced-recipes",
++      learnMore: "#9-feature-contracts-and-advanced-recipes",
+@@ -389,7 +389,7 @@ return {
+-      learnMore: "#7-feature-contracts-and-advanced-recipes",
++      learnMore: "#9-feature-contracts-and-advanced-recipes",
+@@ -425,7 +425,7 @@ return {
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/MiniMaxAI/minimax-h3.jsx` modified +5/-5
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/MiniMaxAI/minimax-h3.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #46944 - [CI] [AMD] minimax-m3.1: Add a MI35x MXFP4 + DSpark nightly accuracy gate
+
+- Link: https://github.com/sgl-project/sglang/pull/46944
+- Status/date: merged / 2026-11-10
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/amd/accuracy/mi35x/test_minimax_m31_flash_mxfp4_eval_mi35x.py`; associated commits `fa703d685adc`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +84/-12, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/amd/accuracy/mi35x/test_minimax_m31_flash_mxfp4_eval_mi35x.py` added +73/-0 (73 lines).
+- Code diff details:
+  - `test/registered/amd/accuracy/mi35x/test_minimax_m31_flash_mxfp4_eval_mi35x.py` added +73/-0 (73 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/amd/accuracy/mi35x/test_minimax_m31_flash_mxfp4_eval_mi35x.py` added +73/-0
+- Risk and verification: The selected diff files include tests in `test/registered/amd/accuracy/mi35x/test_minimax_m31_flash_mxfp4_eval_mi35x.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #49552 - [Feat] diffusion/model: Support MiniMaxAI/MiniMax-H3-Image
+
+- Link: https://github.com/sgl-project/sglang/pull/49552
+- Status/date: merged / 2026-11-10
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/configs/MiniMaxAI/minimax-h3-image.jsx`; associated commits `170804b40a40`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 89 files, +8509/-331, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/MiniMaxAI/minimax-h3-image.jsx` added +364/-0 (364 lines).
+- Code diff details:
+  - `docs/src/snippets/configs/MiniMaxAI/minimax-h3-image.jsx` added +364/-0 (364 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/MiniMaxAI/minimax-h3-image.jsx` added +364/-0
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/MiniMaxAI/minimax-h3-image.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #49793 - [CI] [NPU] accuracy: Add 8-NPU suite for MiniMax-M2.5 W8A8 4p GPQA
+
+- Link: https://github.com/sgl-project/sglang/pull/49793
+- Status/date: merged / 2026-11-12
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/npu/accuracy/minimax_m2_5/test_npu_minimax_m2_5_w8a8_4p_in64k_out1k_prefix90_50ms_gpqa.py`; associated commits `c4878019d3af`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 3 files, +19/-1, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/npu/accuracy/minimax_m2_5/test_npu_minimax_m2_5_w8a8_4p_in64k_out1k_prefix90_50ms_gpqa.py` modified +1/-1 (2 lines).
+- Code diff details:
+  - `test/registered/npu/accuracy/minimax_m2_5/test_npu_minimax_m2_5_w8a8_4p_in64k_out1k_prefix90_50ms_gpqa.py` modified +1/-1 (2 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/npu/accuracy/minimax_m2_5/test_npu_minimax_m2_5_w8a8_4p_in64k_out1k_prefix90_50ms_gpqa.py` modified +1/-1
+- Risk and verification: The selected diff files include tests in `test/registered/npu/accuracy/minimax_m2_5/test_npu_minimax_m2_5_w8a8_4p_in64k_out1k_prefix90_50ms_gpqa.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #49707 - [Feat] [AMD] diffusion: Run MiniMax-H3-Image on ROCm and add MI300X/MI325X/MI350X/MI355X cookbook recipes
+
+- Link: https://github.com/sgl-project/sglang/pull/49707
+- Status/date: merged / 2026-11-12
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/configs/MiniMaxAI/minimax-h3-image.jsx`; associated commits `0f512dbfc5a8`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 6 files, +240/-27, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/MiniMaxAI/minimax-h3-image.jsx` modified +20/-8 (28 lines).
+- Code diff details:
+  - `docs/src/snippets/configs/MiniMaxAI/minimax-h3-image.jsx` modified +20/-8 (28 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/MiniMaxAI/minimax-h3-image.jsx` modified +20/-8
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/MiniMaxAI/minimax-h3-image.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #50489 - [CI] [AMD] nightly-benchmark: Run InferenceX's AgentX MiniMax-M3.1-Flash DSpark curve on MI35x
+
+- Link: https://github.com/sgl-project/sglang/pull/50489
+- Status/date: merged / 2026-11-16
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/amd/perf/mi35x/test_minimax_m31_flash_agentx_mi35x.py`; associated commits `ddc8a02a384e`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 3 files, +157/-2, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/amd/perf/mi35x/test_minimax_m31_flash_agentx_mi35x.py` added +44/-0 (44 lines).
+- Code diff details:
+  - `test/registered/amd/perf/mi35x/test_minimax_m31_flash_agentx_mi35x.py` added +44/-0 (44 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/amd/perf/mi35x/test_minimax_m31_flash_agentx_mi35x.py` added +44/-0
+- Risk and verification: The selected diff files include tests in `test/registered/amd/perf/mi35x/test_minimax_m31_flash_agentx_mi35x.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #51382 - [Perf] MiniMax-M3: overlap the shared expert with MegaMoE under CUDA graph
+
+- Link: https://github.com/sgl-project/sglang/pull/51382
+- Status/date: merged / 2026-11-19
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/minimax_m3.py`; associated commits `0ab0e9d5d0d7`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 1 files, +25/-2, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/minimax_m3.py` modified +25/-2 (27 lines).
+- Code diff details:
+  - `python/sglang/srt/models/minimax_m3.py` modified +25/-2 (27 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/minimax_m3.py` modified +25/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/minimax_m3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #36691 - [Fix] function_call: Make MiniMax-M2 streaming match detect_and_parse
+
+- Link: https://github.com/sgl-project/sglang/pull/36691
+- Status/date: merged / 2026-11-24
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/function_call/minimax_m2.py`, `test/registered/unit/function_call/test_minimax_m2_detector.py`; associated commits `752473e61b00`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +140/-28, 194 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/function_call/test_minimax_m2_detector.py` added +99/-0 (99 lines); hunks: -0,0 +1,99; symbols: TestMinimaxM2DetectorStreaming, setUp, _stream, assert_stream_matches_final, touching `TestMinimaxM2DetectorStreaming, setUp, _stream`; `python/sglang/srt/function_call/minimax_m2.py` modified +41/-28 (69 lines); hunks: -265,8 +265,11 @@ def parse_streaming_increment(; -304,43 +307,53 @@ def parse_streaming_increment(; symbols: parse_streaming_increment, touching `parse_streaming_increment`.
+- Code diff details:
+  - `test/registered/unit/function_call/test_minimax_m2_detector.py` added +99/-0 (99 lines); hunks: -0,0 +1,99; symbols: TestMinimaxM2DetectorStreaming, setUp, _stream, assert_stream_matches_final
+  - `python/sglang/srt/function_call/minimax_m2.py` modified +41/-28 (69 lines); hunks: -265,8 +265,11 @@ def parse_streaming_increment(; -304,43 +307,53 @@ def parse_streaming_increment(; symbols: parse_streaming_increment
+- Key code excerpts:
+
+```diff
+diff -- test/registered/unit/function_call/test_minimax_m2_detector.py
+@@ -0,0 +1,99 @@
++import json
++import re
++import unittest
++from sglang.srt.entrypoints.openai.protocol import Function, Tool
++from sglang.srt.function_call.minimax_m2 import MinimaxM2Detector
++from sglang.test.ci.ci_register import register_cpu_ci
+diff -- python/sglang/srt/function_call/minimax_m2.py
+@@ -265,8 +265,11 @@ def parse_streaming_increment(
+-                # Look for function name pattern: <invoke name=name>
+-                function_match = re.search(r"<invoke name=\"([^>]+)\">", self._buf)
++                # Look for function name pattern: <invoke name=name>, only before
++                # the section end; the text after it is content.
++                section_end = self._buf.find(self.tool_call_end_token)
++                section = self._buf if section_end == -1 else self._buf[:section_end]
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/function_call/test_minimax_m2_detector.py` added +99/-0
+  - runtime: `python/sglang/srt/function_call/minimax_m2.py` modified +41/-28
+- Risk and verification: The selected diff files include tests in `test/registered/unit/function_call/test_minimax_m2_detector.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #47610 - [Fix] pd: Pair MiniMax sparse state by layer id under PP
+
+- Link: https://github.com/sgl-project/sglang/pull/47610
+- Status/date: merged / 2026-11-26
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/unit/disaggregation/test_mooncake_transfer_batching.py`; associated commits `5ff04f14f46a`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 6 files, +185/-19, 298 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/disaggregation/test_mooncake_transfer_batching.py` modified +95/-0 (95 lines); hunks: -219,6 +219,101 @@ def copy_bytes(session, blocks):; symbols: copy_bytes, _copy_bytes, _pp_stage_manager, test_pp_stage_pairs_compact_entries_with_decode_by_layer_id, touching `copy_bytes, _copy_bytes, _pp_stage_manager`; `python/sglang/srt/mem_cache/static_kv_storage.py` modified +20/-8 (28 lines); hunks: -882,15 +882,13 @@ def _static_owner_region(token_to_kv_pool) -> Region:; -982,16 +980,30 @@ def add(; symbols: _static_owner_region, add, touching `_static_owner_region, add`; `python/sglang/srt/mem_cache/memory_pool.py` modified +14/-0 (14 lines); hunks: -6650,10 +6650,18 @@ def get_sparse_kv_buf_infos(self):; -6664,6 +6672,12 @@ def _get_layer_kv_buf_infos(self, *, layer_ids):; symbols: get_sparse_kv_buf_infos, get_kv_layer_ids, get_dense_kv_state_buf_infos, get_dense_kv_state_layer_ids, touching `get_sparse_kv_buf_infos, get_kv_layer_ids, get_dense_kv_state_buf_infos`; `python/sglang/srt/disaggregation/nixl/conn.py` modified +6/-5 (11 lines); hunks: -3518,11 +3518,8 @@ def maybe_send_extra(; -3541,7 +3538,11 @@ def maybe_send_extra(; symbols: maybe_send_extra, touching `maybe_send_extra`.
+- Code diff details:
+  - `test/registered/unit/disaggregation/test_mooncake_transfer_batching.py` modified +95/-0 (95 lines); hunks: -219,6 +219,101 @@ def copy_bytes(session, blocks):; symbols: copy_bytes, _copy_bytes, _pp_stage_manager, test_pp_stage_pairs_compact_entries_with_decode_by_layer_id
+  - `python/sglang/srt/mem_cache/static_kv_storage.py` modified +20/-8 (28 lines); hunks: -882,15 +882,13 @@ def _static_owner_region(token_to_kv_pool) -> Region:; -982,16 +980,30 @@ def add(; symbols: _static_owner_region, add
+  - `python/sglang/srt/mem_cache/memory_pool.py` modified +14/-0 (14 lines); hunks: -6650,10 +6650,18 @@ def get_sparse_kv_buf_infos(self):; -6664,6 +6672,12 @@ def _get_layer_kv_buf_infos(self, *, layer_ids):; symbols: get_sparse_kv_buf_infos, get_kv_layer_ids, get_dense_kv_state_buf_infos, get_dense_kv_state_layer_ids
+  - `python/sglang/srt/disaggregation/nixl/conn.py` modified +6/-5 (11 lines); hunks: -3518,11 +3518,8 @@ def maybe_send_extra(; -3541,7 +3538,11 @@ def maybe_send_extra(; symbols: maybe_send_extra
+  - `python/sglang/srt/disaggregation/mooncake/conn.py` modified +5/-5 (10 lines); hunks: -3024,11 +3024,8 @@ def maybe_send_extra(; -3067,7 +3064,10 @@ def maybe_send_extra(; symbols: maybe_send_extra
+- Key code excerpts:
+
+```diff
+diff -- test/registered/unit/disaggregation/test_mooncake_transfer_batching.py
+@@ -219,6 +219,101 @@ def copy_bytes(session, blocks):
++    @staticmethod
++    def _copy_bytes(session, blocks):
++        for src, dst, length in blocks:
++            ctypes.memmove(dst, src, length)
++        return 0
++    def _pp_stage_manager(self, state, src_layers, src_layer_ids, dst_layers):
+diff -- python/sglang/srt/mem_cache/static_kv_storage.py
+@@ -882,15 +882,13 @@ def _static_owner_region(token_to_kv_pool) -> Region:
+-    from sglang.srt.mem_cache.minimax_m3_nvfp4_pool import MiniMaxM3Nvfp4KVPool
+-    # A pool wrapping one token KV view (its other layers hold state), or one
+-    # whose main page rows pair by layer id, reports per-entry layer ids for the
+-    # peers to pair by.
++    # A pool wrapping one token KV view (its other layers hold state), or a
++    # MiniMax sparse pool whose main KV holds only its sparse layers, reports
+diff -- python/sglang/srt/mem_cache/memory_pool.py
+@@ -6650,10 +6650,18 @@ def get_sparse_kv_buf_infos(self):
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/disaggregation/test_mooncake_transfer_batching.py` modified +95/-0
+  - runtime: `python/sglang/srt/mem_cache/static_kv_storage.py` modified +20/-8; `python/sglang/srt/mem_cache/memory_pool.py` modified +14/-0; `python/sglang/srt/disaggregation/nixl/conn.py` modified +6/-5; `python/sglang/srt/disaggregation/mooncake/conn.py` modified +5/-5
+- Risk and verification: The selected diff files include tests in `test/registered/unit/disaggregation/test_mooncake_transfer_batching.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #52870 - [Refactor] minimax_sparse: Split MiniMax sparse attention into platform/quantization subpackage
+
+- Link: https://github.com/sgl-project/sglang/pull/52870
+- Status/date: merged / 2026-11-27
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/attention/minimax_sparse/__init__.py`, `python/sglang/srt/layers/attention/minimax_sparse/base.py`, `python/sglang/srt/layers/attention/minimax_sparse/bf16_backend.py`, `python/sglang/srt/layers/attention/minimax_sparse/hybrid_backend.py`, `python/sglang/srt/layers/attention/minimax_sparse/metadata.py` and 12 files; associated commits `b7b58a515355`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 16 files, +2849/-2143, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/attention/minimax_sparse/npu_backend.py` added +1158/-0 (1158 lines); `python/sglang/srt/layers/attention/minimax_sparse/bf16_backend.py` added +630/-0 (630 lines); `python/sglang/srt/layers/attention/minimax_sparse/base.py` added +301/-0 (301 lines); `test/registered/unit/layers/attention/test_minimax_sparse_subpackage.py` added +249/-0 (249 lines).
+- Code diff details:
+  - `python/sglang/srt/layers/attention/minimax_sparse/npu_backend.py` added +1158/-0 (1158 lines)
+  - `python/sglang/srt/layers/attention/minimax_sparse/bf16_backend.py` added +630/-0 (630 lines)
+  - `python/sglang/srt/layers/attention/minimax_sparse/base.py` added +301/-0 (301 lines)
+  - `test/registered/unit/layers/attention/test_minimax_sparse_subpackage.py` added +249/-0 (249 lines)
+  - `python/sglang/srt/layers/attention/minimax_sparse/rocm_backend.py` added +207/-0 (207 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/attention/minimax_sparse/npu_backend.py` added +1158/-0; `python/sglang/srt/layers/attention/minimax_sparse/bf16_backend.py` added +630/-0; `python/sglang/srt/layers/attention/minimax_sparse/base.py` added +301/-0; `python/sglang/srt/layers/attention/minimax_sparse/rocm_backend.py` added +207/-0; `python/sglang/srt/layers/attention/minimax_sparse/hybrid_backend.py` added +153/-0; `python/sglang/srt/layers/attention/minimax_sparse/__init__.py` added +92/-0
+  - tests: `test/registered/unit/layers/attention/test_minimax_sparse_subpackage.py` added +249/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layers/attention/test_minimax_sparse_subpackage.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #53491 - [Fix] minimax: Cap MSA-v1 decode plan pages at the indexer limit
+
+- Link: https://github.com/sgl-project/sglang/pull/53491
+- Status/date: merged / 2026-11-27
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/attention/minimax_sparse/msa_v1_backend.py`, `test/registered/unit/models/test_minimax_m31_model.py`; associated commits `08177d3f96ce`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +46/-1, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/models/test_minimax_m31_model.py` modified +41/-0 (41 lines); `python/sglang/srt/layers/attention/minimax_sparse/msa_v1_backend.py` modified +5/-1 (6 lines).
+- Code diff details:
+  - `test/registered/unit/models/test_minimax_m31_model.py` modified +41/-0 (41 lines)
+  - `python/sglang/srt/layers/attention/minimax_sparse/msa_v1_backend.py` modified +5/-1 (6 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/models/test_minimax_m31_model.py` modified +41/-0
+  - runtime: `python/sglang/srt/layers/attention/minimax_sparse/msa_v1_backend.py` modified +5/-1
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_minimax_m31_model.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #46397 - [Fix] [AMD] deterministic: Batch-invariant MiniMax sparse-attention decode
+
+- Link: https://github.com/sgl-project/sglang/pull/46397
+- Status/date: merged / 2026-11-28
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/attention/minimax_sparse/common/utils.py`, `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py`, `python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py`, `test/registered/amd/test_minimax_sparse_decode_batch_invariant.py`; associated commits `aa165bd3c8a2`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 4 files, +259/-11, 405 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/amd/test_minimax_sparse_decode_batch_invariant.py` added +178/-0 (178 lines); hunks: -0,0 +1,178; symbols: _deterministic_mode, _pool, _batches, _decode_topk, touching `_deterministic_mode, _pool, _batches`; `python/sglang/kernels/ops/attention/minimax_sparse/common/utils.py` modified +50/-2 (52 lines); hunks: -78,6 +78,42 @@ def unit_scale(scale: Optional[float]) -> float:; -235,6 +271,7 @@ def _compare_and_swap(; symbols: unit_scale, _is_deterministic_inference, topk_tie_by_id, grid_batch_size, touching `unit_scale, _is_deterministic_inference, topk_tie_by_id`; `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` modified +27/-8 (35 lines); hunks: -15,8 +15,10; -43,7 +45,7 @@ def _prune_decode_configs(configs, named_args, **kwargs):; symbols: _prune_decode_configs, _decode_score_block_n, _topk_index_partial_kernel, touching `_prune_decode_configs, _decode_score_block_n, _topk_index_partial_kernel`; `python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py` modified +4/-1 (5 lines); hunks: -13,6 +13,7; -477,7 +478,9 @@ def flash_decode_with_gqa_share_sparse(; symbols: flash_decode_with_gqa_share_sparse, touching `flash_decode_with_gqa_share_sparse`.
+- Code diff details:
+  - `test/registered/amd/test_minimax_sparse_decode_batch_invariant.py` added +178/-0 (178 lines); hunks: -0,0 +1,178; symbols: _deterministic_mode, _pool, _batches, _decode_topk
+  - `python/sglang/kernels/ops/attention/minimax_sparse/common/utils.py` modified +50/-2 (52 lines); hunks: -78,6 +78,42 @@ def unit_scale(scale: Optional[float]) -> float:; -235,6 +271,7 @@ def _compare_and_swap(; symbols: unit_scale, _is_deterministic_inference, topk_tie_by_id, grid_batch_size
+  - `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` modified +27/-8 (35 lines); hunks: -15,8 +15,10; -43,7 +45,7 @@ def _prune_decode_configs(configs, named_args, **kwargs):; symbols: _prune_decode_configs, _decode_score_block_n, _topk_index_partial_kernel
+  - `python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py` modified +4/-1 (5 lines); hunks: -13,6 +13,7; -477,7 +478,9 @@ def flash_decode_with_gqa_share_sparse(; symbols: flash_decode_with_gqa_share_sparse
+- Key code excerpts:
+
+```diff
+diff -- test/registered/amd/test_minimax_sparse_decode_batch_invariant.py
+@@ -0,0 +1,178 @@
++"""MiniMax sparse-attention decode sizes its split-K grids (and, on gfx950, the score
++tile) from the batch size. With --enable-deterministic-inference they are sized for a
++fixed batch size instead, so a request's output must not depend on its batch: decode
++one request alone and among other requests, and compare its rows bit for bit.
++"""
++import random
+diff -- python/sglang/kernels/ops/attention/minimax_sparse/common/utils.py
+@@ -78,6 +78,42 @@ def unit_scale(scale: Optional[float]) -> float:
++# The decode kernels size their split-K grids (and the gfx950 score tile) from the
++# batch size, so a request's reduction order depends on how many requests share its
++# batch. --enable-deterministic-inference sizes them for this batch size instead,
++# whatever the real one.
++DETERMINISTIC_GRID_BATCH_SIZE = 16
++_deterministic_inference = None
+diff -- python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py
+@@ -15,8 +15,10 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/amd/test_minimax_sparse_decode_batch_invariant.py` added +178/-0
+  - runtime: `python/sglang/kernels/ops/attention/minimax_sparse/common/utils.py` modified +50/-2; `python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py` modified +27/-8; `python/sglang/kernels/ops/attention/minimax_sparse/decode/topk_sparse.py` modified +4/-1
+- Risk and verification: The selected diff files include tests in `test/registered/amd/test_minimax_sparse_decode_batch_invariant.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #51623 - [Fix] minimax-m3: Give the vision tower the `device` the DP encoder reads on an empty rank
+
+- Link: https://github.com/sgl-project/sglang/pull/51623
+- Status/date: merged / 2026-11-28
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/minimax_vl_common.py`, `test/registered/unit/models/test_minimax_m31_model.py`; associated commits `888fd0801219`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +46/-2, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/models/test_minimax_m31_model.py` modified +42/-2 (44 lines); `python/sglang/srt/models/minimax_vl_common.py` modified +4/-0 (4 lines).
+- Code diff details:
+  - `test/registered/unit/models/test_minimax_m31_model.py` modified +42/-2 (44 lines)
+  - `python/sglang/srt/models/minimax_vl_common.py` modified +4/-0 (4 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/models/test_minimax_m31_model.py` modified +42/-2
+  - runtime: `python/sglang/srt/models/minimax_vl_common.py` modified +4/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_minimax_m31_model.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #50338 - [Perf] minimax_m3: Default MXFP8 dense GEMMs to prebuilt CUTLASS outside decode servers
+
+- Link: https://github.com/sgl-project/sglang/pull/50338
+- Status/date: merged / 2026-12-03
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/arg_groups/model_overrides/minimax_m3.py`; associated commits `4d197bcf860a`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 1 files, +8/-0, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/arg_groups/model_overrides/minimax_m3.py` modified +8/-0 (8 lines).
+- Code diff details:
+  - `python/sglang/srt/arg_groups/model_overrides/minimax_m3.py` modified +8/-0 (8 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/arg_groups/model_overrides/minimax_m3.py` modified +8/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/arg_groups/model_overrides/minimax_m3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #51596 - [Perf] [NVIDIA] minimax-m3.1: Overlap the routed-input NVFP4 quant with the router GEMM
+
+- Link: https://github.com/sgl-project/sglang/pull/51596
+- Status/date: merged / 2026-12-04
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/minimax_m3.py`, `test/registered/unit/models/test_minimax_m31_model.py`; associated commits `f5fc5e26a30b`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 3 files, +192/-33, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/models/test_minimax_m31_model.py` modified +90/-0 (90 lines); `python/sglang/srt/models/minimax_m3.py` modified +37/-4 (41 lines).
+- Code diff details:
+  - `test/registered/unit/models/test_minimax_m31_model.py` modified +90/-0 (90 lines)
+  - `python/sglang/srt/models/minimax_m3.py` modified +37/-4 (41 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/models/test_minimax_m31_model.py` modified +90/-0
+  - runtime: `python/sglang/srt/models/minimax_m3.py` modified +37/-4
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_minimax_m31_model.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #51606 - [Perf] minimax-m3: Leave SMs for the shared experts forked beside MegaMoE
+
+- Link: https://github.com/sgl-project/sglang/pull/51606
+- Status/date: merged / 2026-12-05
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/minimax_m3.py`; associated commits `e6c86665c8ab`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 3 files, +103/-11, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/minimax_m3.py` modified +11/-2 (13 lines).
+- Code diff details:
+  - `python/sglang/srt/models/minimax_m3.py` modified +11/-2 (13 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/minimax_m3.py` modified +11/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/minimax_m3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #55451 - [Doc] cookbook: Pin MiniMax-M3.1 MSA install to the Dockerfile's MSA_COMMIT
+
+- Link: https://github.com/sgl-project/sglang/pull/55451
+- Status/date: merged / 2026-12-05
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx`; associated commits `4769b52701b5`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 1 files, +3/-2, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` modified +3/-2 (5 lines).
+- Code diff details:
+  - `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` modified +3/-2 (5 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` modified +3/-2
+- Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
 ## Gap-Closure Notes
 

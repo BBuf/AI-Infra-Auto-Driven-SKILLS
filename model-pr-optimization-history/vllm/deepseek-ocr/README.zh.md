@@ -4,18 +4,21 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `tests/models/multimodal/processing/test_deepseek_ocr.py` | [#36670](https://github.com/vllm-project/vllm/pull/36670), [#59417](https://github.com/vllm-project/vllm/pull/59417) |
-| `vllm/model_executor/models/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#28617](https://github.com/vllm-project/vllm/pull/28617), [#31569](https://github.com/vllm-project/vllm/pull/31569), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#34085](https://github.com/vllm-project/vllm/pull/34085), [#36670](https://github.com/vllm-project/vllm/pull/36670), [#43586](https://github.com/vllm-project/vllm/pull/43586), [#59417](https://github.com/vllm-project/vllm/pull/59417) |
+| `recipes/models/deepseek-ai/DeepSeek-OCR.yaml` | 未匹配到收录的 PR |
+| `tests/models/multimodal/generation/test_deepseek_ocr.py` | [#64091](https://github.com/vllm-project/vllm/pull/64091) |
+| `tests/models/multimodal/processing/test_deepseek_ocr.py` | [#36670](https://github.com/vllm-project/vllm/pull/36670), [#59417](https://github.com/vllm-project/vllm/pull/59417), [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
+| `vllm/model_executor/models/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#28617](https://github.com/vllm-project/vllm/pull/28617), [#31569](https://github.com/vllm-project/vllm/pull/31569), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#34085](https://github.com/vllm-project/vllm/pull/34085), [#36670](https://github.com/vllm-project/vllm/pull/36670), [#43586](https://github.com/vllm-project/vllm/pull/43586), [#59417](https://github.com/vllm-project/vllm/pull/59417), [#64091](https://github.com/vllm-project/vllm/pull/64091), [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
 | `vllm/transformers_utils/chat_templates/template_deepseek_ocr.jinja` | [#27247](https://github.com/vllm-project/vllm/pull/27247) |
 | `vllm/transformers_utils/processors/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#33909](https://github.com/vllm-project/vllm/pull/33909) |
 
 ## PR 覆盖总览
 
-- git 追溯 PR 数: 9
+- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- git 追溯 PR 数: 12
 - 原文档显式引用补充 PR 数: 30
-- 当前文档总 PR 数: 39
-- 文件追溯命令: `git log --name-only -- <model-files>`
-- diff 审计来源: GitHub Pull Request files API
+- 当前文档总 PR 数: 42
+- 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
 ## 时间线
 
@@ -60,6 +63,9 @@
 | 2026-06-17 | [#41992](https://github.com/vllm-project/vllm/pull/41992) | merged | [MM][Perf][CG] Support ViT full CUDA graph for Kimi-VL | `vllm/model_executor/models/moonvit.py`, `vllm/model_executor/models/kimi_vl.py`, `tests/models/multimodal/generation/test_vit_cudagraph.py` |
 | 2026-06-22 | [#45993](https://github.com/vllm-project/vllm/pull/45993) | merged | [Model] Remove MiniMaxText01, MiniMaxVL01, MiniMaxForCausalLM | `tests/tool_parsers/test_minimax_tool_parser.py`, `vllm/model_executor/models/minimax_text_01.py`, `vllm/tool_parsers/minimax_tool_parser.py` |
 | 2026-10-02 | [#59417](https://github.com/vllm-project/vllm/pull/59417) | merged | [Security] Accept zero-sum DeepSeek-OCR pixel tensors | `tests/models/multimodal/processing/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py` |
+| 2026-10-28 | [#64091](https://github.com/vllm-project/vllm/pull/64091) | merged | [Bugfix][Multimodal] Fix DeepSeek-OCR zero-sum patch guard in _encode… | `tests/models/multimodal/generation/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py` |
+| 2026-11-19 | [#68127](https://github.com/vllm-project/vllm/pull/68127) | merged | [Bugfix][Multimodal] Size image placeholders from request-level processor kwargs in DeepSeek-OCR/VL2, LightOnOCR and Molmo2 | `tests/models/multimodal/processing/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py` |
+| 2026-11-27 | [#68623](https://github.com/vllm-project/vllm/pull/68623) | merged | [Bugfix][Multimodal] Match multimodal token counts to the processor for Unlimited-OCR, DeepSeek-OCR, MiniCPM-V 4.6 and MiniCPM-OCR | `tests/models/multimodal/processing/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1588,6 +1594,113 @@ diff -- vllm/model_executor/models/deepseek_ocr.py
   - tests: `tests/models/multimodal/processing/test_deepseek_ocr.py` modified +89/-2
   - runtime: `vllm/model_executor/models/deepseek_ocr.py` modified +0/-2
 - 验证与风险: diff 自带测试面 `tests/models/multimodal/processing/test_deepseek_ocr.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #64091 - [Bugfix][Multimodal] Fix DeepSeek-OCR zero-sum patch guard in _encode…
+
+- 链接: https://github.com/vllm-project/vllm/pull/64091
+- 状态/时间: merged / 2026-10-28
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/generation/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py`；关联提交 `76c4ad2f1544`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+60/-2，可读 patch 77 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/multimodal/generation/test_deepseek_ocr.py` added +58/-0 (58 lines); hunks: -0,0 +1,58; symbols: TestDeepseekOCREncodeLocalFeaturesGuard, test_ocr2_empty_patches_returns_none, test_ocr2_zero_sum_patches_enters_model_body, test_ocr1_empty_patches_returns_none，涉及 `TestDeepseekOCREncodeLocalFeaturesGuard, test_ocr2_empty_patches_returns_none, test_ocr2_zero_sum_patches_enters_model_body`；`vllm/model_executor/models/deepseek_ocr.py` modified +1/-1 (2 lines); hunks: -499,7 +499,7 @@ def _encode_global_features(self, image_tensor: torch.Tensor...; symbols: _encode_global_features, _encode_local_features，涉及 `_encode_global_features, _encode_local_features`。
+- 代码 diff 细节:
+  - `tests/models/multimodal/generation/test_deepseek_ocr.py` added +58/-0 (58 lines); hunks: -0,0 +1,58; symbols: TestDeepseekOCREncodeLocalFeaturesGuard, test_ocr2_empty_patches_returns_none, test_ocr2_zero_sum_patches_enters_model_body, test_ocr1_empty_patches_returns_none
+  - `vllm/model_executor/models/deepseek_ocr.py` modified +1/-1 (2 lines); hunks: -499,7 +499,7 @@ def _encode_global_features(self, image_tensor: torch.Tensor...; symbols: _encode_global_features, _encode_local_features
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/multimodal/generation/test_deepseek_ocr.py
+@@ -0,0 +1,58 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""Guard tests for DeepSeek-OCR _encode_local_features.
++_encode_local_features must skip processing only for an empty-element
++patches tensor, not for a zero-sum one.
++Regression for #64075: the old guard ``torch.sum(patches).item() == 0``
+diff -- vllm/model_executor/models/deepseek_ocr.py
+@@ -499,7 +499,7 @@ def _encode_global_features(self, image_tensor: torch.Tensor) -> torch.Tensor:
+-        if torch.sum(patches).item() == 0:
++        if patches.numel() == 0:
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/multimodal/generation/test_deepseek_ocr.py` added +58/-0
+  - runtime: `vllm/model_executor/models/deepseek_ocr.py` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/generation/test_deepseek_ocr.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #68127 - [Bugfix][Multimodal] Size image placeholders from request-level processor kwargs in DeepSeek-OCR/VL2, LightOnOCR and Molmo2
+
+- 链接: https://github.com/vllm-project/vllm/pull/68127
+- 状态/时间: merged / 2026-11-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/processing/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py`；关联提交 `9438027e3b35`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 9 个文件，+195/-79，可读 patch 419 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/multimodal/processing/test_deepseek_ocr.py` modified +37/-0 (37 lines); hunks: -24,11 +24,14; -242,3 +245,37 @@ def test_image_transform_half_black_half_white_sums_to_zero...; symbols: test_image_transform_half_black_half_white_sums_to_zero, test_crop_kwargs_match_processed_image_tokens，涉及 `test_image_transform_half_black_half_white_sums_to_zero, test_crop_kwargs_match_processed_image_tokens`；`vllm/model_executor/models/deepseek_ocr.py` modified +4/-8 (12 lines); hunks: -208,6 +208,7 @@ def _get_mm_fields_config(; -235,14 +236,9 @@ def get_replacement_deepseek_vl2(item_idx: int):; symbols: _get_mm_fields_config, get_replacement_deepseek_vl2，涉及 `_get_mm_fields_config, get_replacement_deepseek_vl2`。
+- 代码 diff 细节:
+  - `tests/models/multimodal/processing/test_deepseek_ocr.py` modified +37/-0 (37 lines); hunks: -24,11 +24,14; -242,3 +245,37 @@ def test_image_transform_half_black_half_white_sums_to_zero...; symbols: test_image_transform_half_black_half_white_sums_to_zero, test_crop_kwargs_match_processed_image_tokens
+  - `vllm/model_executor/models/deepseek_ocr.py` modified +4/-8 (12 lines); hunks: -208,6 +208,7 @@ def _get_mm_fields_config(; -235,14 +236,9 @@ def get_replacement_deepseek_vl2(item_idx: int):; symbols: _get_mm_fields_config, get_replacement_deepseek_vl2
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/multimodal/processing/test_deepseek_ocr.py
+@@ -24,11 +24,14 @@
++from vllm.multimodal import MULTIMODAL_REGISTRY
++from ...utils import build_model_context
+@@ -242,3 +245,37 @@ def test_image_transform_half_black_half_white_sums_to_zero(self):
++@pytest.mark.usefixtures("default_vllm_config")
++@pytest.mark.parametrize("model_id", [MODEL_ID, "deepseek-ai/DeepSeek-OCR-2"])
++@pytest.mark.parametrize("kwargs", [{}, {"crop_mode": False}, {"max_crops": 1}])
+diff -- vllm/model_executor/models/deepseek_ocr.py
+@@ -208,6 +208,7 @@ def _get_mm_fields_config(
++            num_image_tokens=MultiModalFieldConfig.batched("image", keep_on_cpu=True),
+@@ -235,14 +236,9 @@ def get_replacement_deepseek_vl2(item_idx: int):
+-                assert isinstance(images, ImageProcessorItems)
+-                size = images.get_image_size(item_idx)
+-                num_image_tokens = self.info.get_num_image_tokens(
+-                    image_width=size.width,
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/multimodal/processing/test_deepseek_ocr.py` modified +37/-0
+  - runtime: `vllm/model_executor/models/deepseek_ocr.py` modified +4/-8
+- 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/processing/test_deepseek_ocr.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #68623 - [Bugfix][Multimodal] Match multimodal token counts to the processor for Unlimited-OCR, DeepSeek-OCR, MiniCPM-V 4.6 and MiniCPM-OCR
+
+- 链接: https://github.com/vllm-project/vllm/pull/68623
+- 状态/时间: merged / 2026-11-27
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/processing/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py`；关联提交 `3fadb96f1cae`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 19 个文件，+1497/-116，可读 patch 2093 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/multimodal/processing/test_deepseek_ocr.py` modified +29/-0 (29 lines); hunks: -25,9 +25,12; -279,3 +282,29 @@ def test_crop_kwargs_match_processed_image_tokens(model_id,...; symbols: test_crop_kwargs_match_processed_image_tokens, test_image_budget_covers_every_tile_layout，涉及 `test_crop_kwargs_match_processed_image_tokens, test_image_budget_covers_every_tile_layout`；`vllm/model_executor/models/deepseek_ocr.py` modified +5/-3 (8 lines); hunks: -150,9 +150,11 @@ def get_num_image_tokens(; symbols: get_num_image_tokens, get_image_size_with_most_features, DeepseekOCRDummyInputsBuilder，涉及 `get_num_image_tokens, get_image_size_with_most_features, DeepseekOCRDummyInputsBuilder`。
+- 代码 diff 细节:
+  - `tests/models/multimodal/processing/test_deepseek_ocr.py` modified +29/-0 (29 lines); hunks: -25,9 +25,12; -279,3 +282,29 @@ def test_crop_kwargs_match_processed_image_tokens(model_id,...; symbols: test_crop_kwargs_match_processed_image_tokens, test_image_budget_covers_every_tile_layout
+  - `vllm/model_executor/models/deepseek_ocr.py` modified +5/-3 (8 lines); hunks: -150,9 +150,11 @@ def get_num_image_tokens(; symbols: get_num_image_tokens, get_image_size_with_most_features, DeepseekOCRDummyInputsBuilder
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/multimodal/processing/test_deepseek_ocr.py
+@@ -25,9 +25,12 @@
++from vllm.multimodal.encoder_budget import get_mm_max_toks_per_item
++    MIN_CROPS,
++    calculate_aspect_ratios,
+@@ -279,3 +282,29 @@ def test_crop_kwargs_match_processed_image_tokens(model_id, kwargs, prompt_as_to
++@pytest.mark.usefixtures("default_vllm_config")
++@pytest.mark.parametrize("model_id", [MODEL_ID, "deepseek-ai/DeepSeek-OCR-2"])
+diff -- vllm/model_executor/models/deepseek_ocr.py
+@@ -150,9 +150,11 @@ def get_num_image_tokens(
+-        if IMAGE_SIZE == 1024 and BASE_SIZE == 1280:
+-            return ImageSize(width=1024 * 2, height=1024 * 2)
+-        return ImageSize(width=640 * 2, height=640 * 2)
++        processor = self.get_hf_processor()
++        return ImageSize(
++            width=processor.image_size,
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/multimodal/processing/test_deepseek_ocr.py` modified +29/-0
+  - runtime: `vllm/model_executor/models/deepseek_ocr.py` modified +5/-3
+- 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/processing/test_deepseek_ocr.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

@@ -9,90 +9,91 @@
 | `docs/source/deployment-guide/deployment-guide-for-gpt-oss-on-trtllm.md` | [#10283](https://github.com/NVIDIA/TensorRT-LLM/pull/10283), [#11074](https://github.com/NVIDIA/TensorRT-LLM/pull/11074) |
 | `examples/configs/curated/gpt-oss-120b-latency.yaml` | [#10283](https://github.com/NVIDIA/TensorRT-LLM/pull/10283) |
 | `examples/configs/curated/gpt-oss-120b-throughput.yaml` | [#10283](https://github.com/NVIDIA/TensorRT-LLM/pull/10283) |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp1_conc256.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp2_conc256.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc128.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc1280.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc1536.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc256.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc8.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc1.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc16.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc1792.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc2.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc2048.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc32.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc384.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc4.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc512.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc64.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc640.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc768.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc896.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp2_conc256.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp2_conc4.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc10.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc128.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc384.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc64.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc640.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc896.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc1.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc1024.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc1280.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc16.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc1792.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc2.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc2048.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc32.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc768.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc8.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc128.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc16.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc256.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc32.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc4.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc64.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc8.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp2_conc1280.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp2_conc768.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc1.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc10.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc1536.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc1792.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc2.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc256.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc32.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc4.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc64.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc128.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc16.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc2048.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc384.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc640.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc8.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp1_conc64.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp1_conc8.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp2_conc32.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp2_conc4.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc1024.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc128.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc16.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc32.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc384.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc4.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc8.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp8_conc16.yaml` | no direct PR-number commit |
-| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp8_conc2048.yaml` | no direct PR-number commit |
-| ... | 67 more files omitted from table; all were used for git tracing. |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp1_conc256.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp2_conc256.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc128.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc1280.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc1536.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc256.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp4_conc8.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc1.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc16.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc1792.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc2.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc2048.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc32.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc384.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc4.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc512.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc64.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc640.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc768.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k1k_tp8_conc896.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp2_conc256.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp2_conc4.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc10.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc128.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc384.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc64.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc640.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp4_conc896.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc1.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc1024.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc1280.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc16.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc1792.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc2.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc2048.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc32.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc768.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/1k8k_tp8_conc8.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc128.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc16.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc256.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc32.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc4.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc64.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp1_conc8.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp2_conc1280.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp2_conc768.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc1.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc10.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc1536.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc1792.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc2.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc256.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc32.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc4.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp4_conc64.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc128.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc16.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc2048.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc384.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc640.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/B200/8k1k_tp8_conc8.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp1_conc64.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp1_conc8.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp2_conc32.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp2_conc4.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc1024.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc128.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc16.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc32.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc384.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc4.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc8.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp8_conc16.yaml` | no retained PR matched this path |
+| `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp8_conc2048.yaml` | no retained PR matched this path |
+| ... | 77 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
+- Git timeline checked through [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d) on 2026-12-07
 - Git-traced PRs: 22
 - Extra PRs preserved from existing docs: 0
 - Total PRs in this document: 22
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 

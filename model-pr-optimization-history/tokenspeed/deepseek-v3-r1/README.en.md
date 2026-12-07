@@ -4,17 +4,18 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `python/tokenspeed/runtime/models/deepseek_nextn.py` | [#217](https://github.com/lightseekorg/tokenspeed/pull/217), [#544](https://github.com/lightseekorg/tokenspeed/pull/544) |
-| `python/tokenspeed/runtime/models/deepseek_v3.py` | [#217](https://github.com/lightseekorg/tokenspeed/pull/217), [#544](https://github.com/lightseekorg/tokenspeed/pull/544), [#602](https://github.com/lightseekorg/tokenspeed/pull/602), [#840](https://github.com/lightseekorg/tokenspeed/pull/840) |
+| `python/tokenspeed/runtime/models/deepseek_nextn.py` | [#544](https://github.com/lightseekorg/tokenspeed/pull/544) |
+| `python/tokenspeed/runtime/models/deepseek_v3.py` | [#544](https://github.com/lightseekorg/tokenspeed/pull/544), [#602](https://github.com/lightseekorg/tokenspeed/pull/602), [#840](https://github.com/lightseekorg/tokenspeed/pull/840), [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997), [#3226](https://github.com/lightseekorg/tokenspeed/pull/3226) |
 | `test/runtime/models/test_deepseek_v3_loader.py` | [#602](https://github.com/lightseekorg/tokenspeed/pull/602) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 4
-- Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 4
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Git timeline checked through [43493ad44cd7](https://github.com/lightseekorg/tokenspeed/commit/43493ad44cd7ae7246d04e2bff9548f9c23250df) on 2026-12-07
+- Git-traced PRs: 5
+- Extra PRs preserved from existing docs: 1
+- Total PRs in this document: 6
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -24,6 +25,8 @@
 | 2026-07-07 | [#602](https://github.com/lightseekorg/tokenspeed/pull/602) | merged | fix(deepseek-v3): Route DeepSeek merge state through unified backend | `test/runtime/models/test_deepseek_v3_loader.py`, `python/tokenspeed/runtime/models/deepseek_v3.py` |
 | 2026-07-10 | [#544](https://github.com/lightseekorg/tokenspeed/pull/544) | merged | refactor(spec-decode): simplify deepseekV3/GLM attention path for #217 (3/3) | `python/tokenspeed/runtime/models/deepseek_v3.py`, `python/tokenspeed/runtime/models/deepseek_nextn.py` |
 | 2026-07-29 | [#840](https://github.com/lightseekorg/tokenspeed/pull/840) | merged | refactor: backend seq_lens ownership and fix dsv3 | `python/tokenspeed/runtime/models/deepseek_v3.py` |
+| 2026-11-04 | [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997) | merged | refactor(moe): share one MoE block forward across DSV3, GLM-5.3-Flash and MiniMax-M3 | `python/tokenspeed/runtime/models/deepseek_v3.py` |
+| 2026-11-09 | [#3226](https://github.com/lightseekorg/tokenspeed/pull/3226) | merged | refactor(models): build the DeepSeek-V3 decoder layer on BaseDecoderLayer | `python/tokenspeed/runtime/models/deepseek_v3.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -161,6 +164,60 @@ diff -- python/tokenspeed/runtime/models/deepseek_v3.py
 - Extracted files (not manually reviewed):
   - runtime: `python/tokenspeed/runtime/models/deepseek_v3.py` modified +5/-1
 - Risk and verification: The diff ships test coverage in `test/runtime/test_draft_advance_seqlens.py`, `test/runtime/test_flat_group_write_locs.py`, `test/runtime/test_hybrid_cudagraph_kwargs.py`, `test/runtime/test_kimi_k3_flat_cudagraph.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #2997 - refactor(moe): share one MoE block forward across DSV3, GLM-5.3-Flash and MiniMax-M3
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/2997
+- Status/date: merged / 2026-11-04
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/deepseek_v3.py`; associated commits `0158b47b8e80`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +381/-185, 804 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/deepseek_v3.py` modified +26/-92 (118 lines); hunks: -43,7 +43,6; -83,10 +82,6; symbols: forward, DeepseekV3MoE, __init__, touching `forward, DeepseekV3MoE, __init__`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/deepseek_v3.py` modified +26/-92 (118 lines); hunks: -43,7 +43,6; -83,10 +82,6; symbols: forward, DeepseekV3MoE, __init__
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v3.py
+@@ -43,7 +43,6 @@
+-from tokenspeed_kernel.ops.moe.cuda import moe_finalize_fuse_shared
+@@ -83,10 +82,6 @@
+-from tokenspeed.runtime.execution.forward_step import (
+-    get_is_capture_mode,
+-    get_is_cuda_graph_phase,
+-)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/deepseek_v3.py` modified +26/-92
+- Risk and verification: Runtime changes concentrate in `python/tokenspeed/runtime/models/deepseek_v3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #3226 - refactor(models): build the DeepSeek-V3 decoder layer on BaseDecoderLayer
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/3226
+- Status/date: merged / 2026-11-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/deepseek_v3.py`; associated commits `9373c86b3225`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +186/-327, 711 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/deepseek_v3.py` modified +80/-113 (193 lines); hunks: -122,7 +122,10; -1745,7 +1748,7 @@ def attention_output_rows(; symbols: attention_output_rows, DeepseekV3DecoderLayer, attention_cls, __init__, touching `attention_output_rows, DeepseekV3DecoderLayer, attention_cls`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/deepseek_v3.py` modified +80/-113 (193 lines); hunks: -122,7 +122,10; -1745,7 +1748,7 @@ def attention_output_rows(; symbols: attention_output_rows, DeepseekV3DecoderLayer, attention_cls, __init__
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v3.py
+@@ -122,7 +122,10 @@
+-from tokenspeed.runtime.models.base.decoder_layer import capture_layer_input
++from tokenspeed.runtime.models.base.decoder_layer import (
++    BaseDecoderLayer,
++    capture_layer_input,
++)
+@@ -1745,7 +1748,7 @@ def attention_output_rows(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/deepseek_v3.py` modified +80/-113
+- Risk and verification: Runtime changes concentrate in `python/tokenspeed/runtime/models/deepseek_v3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

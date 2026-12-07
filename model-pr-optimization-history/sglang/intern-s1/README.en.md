@@ -4,21 +4,22 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/InternLM/Intern-S1.mdx` | no direct PR-number commit |
-| `docs/src/snippets/autoregressive/intern-s1-deployment.jsx` | no direct PR-number commit |
+| `docs/cookbook/autoregressive/InternLM/Intern-S1.mdx` | no retained PR matched this path |
+| `docs/src/snippets/autoregressive/intern-s1-deployment.jsx` | no retained PR matched this path |
 | `python/sglang/srt/function_call/internlm_detector.py` | [#14866](https://github.com/sgl-project/sglang/pull/14866) |
 | `python/sglang/srt/models/interns1.py` | [#8350](https://github.com/sgl-project/sglang/pull/8350), [#9299](https://github.com/sgl-project/sglang/pull/9299), [#12367](https://github.com/sgl-project/sglang/pull/12367), [#28629](https://github.com/sgl-project/sglang/pull/28629) |
 | `python/sglang/srt/models/interns1pro.py` | [#18145](https://github.com/sgl-project/sglang/pull/18145) |
 | `python/sglang/srt/multimodal/processors/interns1pro.py` | [#18145](https://github.com/sgl-project/sglang/pull/18145) |
-| `test/registered/unit/models/test_interns1pro_processor.py` | no direct PR-number commit |
+| `test/registered/unit/models/test_interns1pro_fope_loader_layout.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
+- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
 - Git-traced PRs: 6
 - Extra PRs preserved from existing docs: 7
 - Total PRs in this document: 13
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 

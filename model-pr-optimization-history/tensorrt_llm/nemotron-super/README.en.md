@@ -4,52 +4,63 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/source/deployment-guide/deployment-guide-for-nemotron-3-on-trtllm.md` | [#14964](https://github.com/NVIDIA/TensorRT-LLM/pull/14964) |
+| `docs/source/deployment-guide/deployment-guide-for-nemotron-3-on-trtllm.md` | [#14964](https://github.com/NVIDIA/TensorRT-LLM/pull/14964), [#20525](https://github.com/NVIDIA/TensorRT-LLM/pull/20525) |
 | `examples/configs/curated/nemotron-3-super-throughput.yaml` | [#12129](https://github.com/NVIDIA/TensorRT-LLM/pull/12129) |
 | `examples/configs/curated/nemotron-3-ultra-throughput.yaml` | [#14964](https://github.com/NVIDIA/TensorRT-LLM/pull/14964) |
-| `examples/configs/curated/nemotron-super-marlin.yaml` | no direct PR-number commit |
-| `examples/models/core/nemotron/README_nano-v2-vl.md` | no direct PR-number commit |
+| `examples/configs/curated/nemotron-super-marlin.yaml` | no retained PR matched this path |
+| `examples/models/core/nemotron/README_nano-v2-vl.md` | no retained PR matched this path |
 | `examples/models/core/nemotron/README_nemotron_super_v3.md` | [#12129](https://github.com/NVIDIA/TensorRT-LLM/pull/12129), [#12215](https://github.com/NVIDIA/TensorRT-LLM/pull/12215), [#14964](https://github.com/NVIDIA/TensorRT-LLM/pull/14964) |
 | `examples/models/core/nemotron_nas/README.md` | [#3632](https://github.com/NVIDIA/TensorRT-LLM/pull/3632) |
-| `tensorrt_llm/_torch/models/checkpoints/hf/nemotron_h_weight_mapper.py` | [#7589](https://github.com/NVIDIA/TensorRT-LLM/pull/7589), [#10118](https://github.com/NVIDIA/TensorRT-LLM/pull/10118), [#10347](https://github.com/NVIDIA/TensorRT-LLM/pull/10347), [#10754](https://github.com/NVIDIA/TensorRT-LLM/pull/10754), [#11405](https://github.com/NVIDIA/TensorRT-LLM/pull/11405), [#11601](https://github.com/NVIDIA/TensorRT-LLM/pull/11601), [#15573](https://github.com/NVIDIA/TensorRT-LLM/pull/15573), [#16833](https://github.com/NVIDIA/TensorRT-LLM/pull/16833), [#19597](https://github.com/NVIDIA/TensorRT-LLM/pull/19597) |
+| `tensorrt_llm/_torch/configs/nemotron_h.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/models/checkpoints/hf/nemotron_h_weight_mapper.py` | [#7589](https://github.com/NVIDIA/TensorRT-LLM/pull/7589), [#10118](https://github.com/NVIDIA/TensorRT-LLM/pull/10118), [#10347](https://github.com/NVIDIA/TensorRT-LLM/pull/10347), [#10754](https://github.com/NVIDIA/TensorRT-LLM/pull/10754), [#11405](https://github.com/NVIDIA/TensorRT-LLM/pull/11405), [#11601](https://github.com/NVIDIA/TensorRT-LLM/pull/11601), [#15573](https://github.com/NVIDIA/TensorRT-LLM/pull/15573), [#16833](https://github.com/NVIDIA/TensorRT-LLM/pull/16833), [#19597](https://github.com/NVIDIA/TensorRT-LLM/pull/19597), [#22864](https://github.com/NVIDIA/TensorRT-LLM/pull/22864) |
 | `tensorrt_llm/_torch/models/checkpoints/hf/nemotron_nas_weight_mapper.py` | [#13968](https://github.com/NVIDIA/TensorRT-LLM/pull/13968) |
-| `tensorrt_llm/_torch/models/modeling_nemotron.py` | no direct PR-number commit |
-| `tensorrt_llm/_torch/models/modeling_nemotron_h.py` | [#3430](https://github.com/NVIDIA/TensorRT-LLM/pull/3430), [#3646](https://github.com/NVIDIA/TensorRT-LLM/pull/3646), [#4494](https://github.com/NVIDIA/TensorRT-LLM/pull/4494), [#6334](https://github.com/NVIDIA/TensorRT-LLM/pull/6334), [#6866](https://github.com/NVIDIA/TensorRT-LLM/pull/6866), [#7589](https://github.com/NVIDIA/TensorRT-LLM/pull/7589), [#8697](https://github.com/NVIDIA/TensorRT-LLM/pull/8697), [#10118](https://github.com/NVIDIA/TensorRT-LLM/pull/10118), [#10347](https://github.com/NVIDIA/TensorRT-LLM/pull/10347), [#10754](https://github.com/NVIDIA/TensorRT-LLM/pull/10754), [#11131](https://github.com/NVIDIA/TensorRT-LLM/pull/11131), [#11273](https://github.com/NVIDIA/TensorRT-LLM/pull/11273), ... (26 total) |
+| `tensorrt_llm/_torch/models/modeling_nemotron.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/models/modeling_nemotron_h.py` | [#3430](https://github.com/NVIDIA/TensorRT-LLM/pull/3430), [#3646](https://github.com/NVIDIA/TensorRT-LLM/pull/3646), [#4494](https://github.com/NVIDIA/TensorRT-LLM/pull/4494), [#6334](https://github.com/NVIDIA/TensorRT-LLM/pull/6334), [#6866](https://github.com/NVIDIA/TensorRT-LLM/pull/6866), [#7589](https://github.com/NVIDIA/TensorRT-LLM/pull/7589), [#8697](https://github.com/NVIDIA/TensorRT-LLM/pull/8697), [#10118](https://github.com/NVIDIA/TensorRT-LLM/pull/10118), [#10347](https://github.com/NVIDIA/TensorRT-LLM/pull/10347), [#10754](https://github.com/NVIDIA/TensorRT-LLM/pull/10754), [#11131](https://github.com/NVIDIA/TensorRT-LLM/pull/11131), [#11273](https://github.com/NVIDIA/TensorRT-LLM/pull/11273), ... (27 total) |
 | `tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py` | [#19146](https://github.com/NVIDIA/TensorRT-LLM/pull/19146), [#19151](https://github.com/NVIDIA/TensorRT-LLM/pull/19151), [#19597](https://github.com/NVIDIA/TensorRT-LLM/pull/19597), [#19648](https://github.com/NVIDIA/TensorRT-LLM/pull/19648), [#19702](https://github.com/NVIDIA/TensorRT-LLM/pull/19702) |
 | `tensorrt_llm/_torch/models/modeling_nemotron_nas.py` | [#3447](https://github.com/NVIDIA/TensorRT-LLM/pull/3447), [#4180](https://github.com/NVIDIA/TensorRT-LLM/pull/4180), [#4906](https://github.com/NVIDIA/TensorRT-LLM/pull/4906), [#6455](https://github.com/NVIDIA/TensorRT-LLM/pull/6455), [#8985](https://github.com/NVIDIA/TensorRT-LLM/pull/8985) |
+| `tensorrt_llm/serve/extensions/nemotron.py` | [#20422](https://github.com/NVIDIA/TensorRT-LLM/pull/20422) |
 | `tests/integration/defs/examples/serve/test_configs/Nemotron35_Lightning_30B.yml` | [#19340](https://github.com/NVIDIA/TensorRT-LLM/pull/19340) |
 | `tests/integration/defs/examples/serve/test_configs/Nemotron3_Nano_Omni_30B_NVFP4.yml` | [#13837](https://github.com/NVIDIA/TensorRT-LLM/pull/13837) |
 | `tests/integration/defs/examples/serve/test_configs/Nemotron3_Super_120B_NVFP4.yml` | [#13837](https://github.com/NVIDIA/TensorRT-LLM/pull/13837) |
-| `tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` | [#17609](https://github.com/NVIDIA/TensorRT-LLM/pull/17609) |
+| `tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` | [#17609](https://github.com/NVIDIA/TensorRT-LLM/pull/17609), [#21550](https://github.com/NVIDIA/TensorRT-LLM/pull/21550) |
 | `tests/scripts/perf-sanity/disaggregated/gb300_nemotron-ultra-v3-fp4_50k2k_con1197_ctx16_dep4_gen1_dep8_eplb0_mtp3_ccb-NIXL.yaml` | [#17609](https://github.com/NVIDIA/TensorRT-LLM/pull/17609) |
 | `tests/scripts/perf-sanity/disaggregated/gb300_nemotron-ultra-v3-fp4_50k2k_con12_ctx1_dep4_gen6_tep4_eplb0_mtp6_ccb-NIXL.yaml` | [#17609](https://github.com/NVIDIA/TensorRT-LLM/pull/17609) |
 | `tests/scripts/perf-sanity/disaggregated/gb300_nemotron-ultra-v3-fp4_8k64k_con1_ctx1_dep4_gen1_tep4_eplb0_mtp5_ccb-NIXL.yaml` | [#17609](https://github.com/NVIDIA/TensorRT-LLM/pull/17609) |
 | `tests/scripts/perf-sanity/disaggregated/gb300_nemotron-ultra-v3-fp4_8k64k_con9832_ctx1_dep4_gen8_dep8_eplb0_mtp3_ccb-NIXL.yaml` | [#17609](https://github.com/NVIDIA/TensorRT-LLM/pull/17609) |
-| `tests/scripts/perf-sanity/disaggregated/h200_nemotron-super-fp8_8k1k_con64_ctx1_tp2_gen1_tp2_eplb0_mtp0_ccb-UCX.yaml` | no direct PR-number commit |
-| `tests/scripts/perf/disaggregated/vr200_nemotron-ultra-v3-fp4_50k2k_con12_ctx1_dep4_gen6_tep4_eplb0_mtp6_ccb-NIXL.yaml` | no direct PR-number commit |
-| `tests/scripts/perf/disaggregated/vr200_nemotron-ultra-v3-fp4_50k2k_con178_ctx5_dep4_gen1_dep4_eplb0_mtp6_ccb-NIXL.yaml` | no direct PR-number commit |
-| `tests/scripts/perf/disaggregated/vr200_nemotron-ultra-v3-fp4_8k64k_con1_ctx1_dep4_gen1_tep4_eplb0_mtp5_ccb-NIXL.yaml` | no direct PR-number commit |
-| `tests/scripts/perf/disaggregated/vr200_nemotron-ultra-v3-fp4_8k64k_con64_ctx1_dep4_gen1_tep8_eplb0_mtp3_ccb-NIXL.yaml` | no direct PR-number commit |
-| `tests/unittest/_torch/modeling/test_modeling_nemotron.py` | no direct PR-number commit |
+| `tests/scripts/perf-sanity/disaggregated/h200_nemotron-super-fp8_8k1k_con64_ctx1_tp2_gen1_tp2_eplb0_mtp0_ccb-NIXL.yaml` | [#20046](https://github.com/NVIDIA/TensorRT-LLM/pull/20046) |
+| `tests/scripts/perf/disaggregated/gb300_nemotron-ultra-v3-fp4_50k2k_con1197_ctx16_dep4_gen1_dep8_eplb0_mtp3_ccb-NIXL.yaml` | no retained PR matched this path |
+| `tests/scripts/perf/disaggregated/gb300_nemotron-ultra-v3-fp4_50k2k_con12_ctx1_dep4_gen6_tep4_eplb0_mtp6_ccb-NIXL.yaml` | no retained PR matched this path |
+| `tests/scripts/perf/disaggregated/gb300_nemotron-ultra-v3-fp4_8k64k_con1_ctx1_dep4_gen1_tep4_eplb0_mtp5_ccb-NIXL.yaml` | no retained PR matched this path |
+| `tests/scripts/perf/disaggregated/gb300_nemotron-ultra-v3-fp4_8k64k_con9832_ctx1_dep4_gen8_dep8_eplb0_mtp3_ccb-NIXL.yaml` | no retained PR matched this path |
+| `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` | [#23302](https://github.com/NVIDIA/TensorRT-LLM/pull/23302) |
+| `tests/scripts/perf/disaggregated/vr200_nemotron-ultra-v3-fp4_50k2k_con12_ctx1_dep4_gen6_tep4_eplb0_mtp6_ccb-NIXL.yaml` | no retained PR matched this path |
+| `tests/scripts/perf/disaggregated/vr200_nemotron-ultra-v3-fp4_50k2k_con178_ctx5_dep4_gen1_dep4_eplb0_mtp6_ccb-NIXL.yaml` | no retained PR matched this path |
+| `tests/scripts/perf/disaggregated/vr200_nemotron-ultra-v3-fp4_8k64k_con1_ctx1_dep4_gen1_tep4_eplb0_mtp5_ccb-NIXL.yaml` | no retained PR matched this path |
+| `tests/scripts/perf/disaggregated/vr200_nemotron-ultra-v3-fp4_8k64k_con64_ctx1_dep4_gen1_tep8_eplb0_mtp3_ccb-NIXL.yaml` | no retained PR matched this path |
+| `tests/unittest/_torch/modeling/test_modeling_nemotron.py` | no retained PR matched this path |
 | `tests/unittest/_torch/modeling/test_modeling_nemotron_h.py` | [#3430](https://github.com/NVIDIA/TensorRT-LLM/pull/3430), [#4444](https://github.com/NVIDIA/TensorRT-LLM/pull/4444), [#4954](https://github.com/NVIDIA/TensorRT-LLM/pull/4954), [#5097](https://github.com/NVIDIA/TensorRT-LLM/pull/5097), [#5646](https://github.com/NVIDIA/TensorRT-LLM/pull/5646), [#6334](https://github.com/NVIDIA/TensorRT-LLM/pull/6334), [#6485](https://github.com/NVIDIA/TensorRT-LLM/pull/6485), [#6996](https://github.com/NVIDIA/TensorRT-LLM/pull/6996), [#9993](https://github.com/NVIDIA/TensorRT-LLM/pull/9993), [#12980](https://github.com/NVIDIA/TensorRT-LLM/pull/12980), [#17601](https://github.com/NVIDIA/TensorRT-LLM/pull/17601), [#18888](https://github.com/NVIDIA/TensorRT-LLM/pull/18888), ... (14 total) |
 | `tests/unittest/_torch/modeling/test_modeling_nemotron_h_moe_quant.py` | [#19558](https://github.com/NVIDIA/TensorRT-LLM/pull/19558), [#19597](https://github.com/NVIDIA/TensorRT-LLM/pull/19597) |
-| `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` | [#19146](https://github.com/NVIDIA/TensorRT-LLM/pull/19146), [#19597](https://github.com/NVIDIA/TensorRT-LLM/pull/19597), [#19702](https://github.com/NVIDIA/TensorRT-LLM/pull/19702), [#19741](https://github.com/NVIDIA/TensorRT-LLM/pull/19741) |
+| `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` | [#19146](https://github.com/NVIDIA/TensorRT-LLM/pull/19146), [#19597](https://github.com/NVIDIA/TensorRT-LLM/pull/19597), [#19702](https://github.com/NVIDIA/TensorRT-LLM/pull/19702), [#19741](https://github.com/NVIDIA/TensorRT-LLM/pull/19741), [#20330](https://github.com/NVIDIA/TensorRT-LLM/pull/20330) |
 | `tests/unittest/_torch/modeling/test_modeling_nemotron_nas.py` | [#3447](https://github.com/NVIDIA/TensorRT-LLM/pull/3447), [#5202](https://github.com/NVIDIA/TensorRT-LLM/pull/5202), [#17858](https://github.com/NVIDIA/TensorRT-LLM/pull/17858) |
 | `tests/unittest/_torch/modeling/test_nemotron_h_layer_vocabulary.py` | [#19168](https://github.com/NVIDIA/TensorRT-LLM/pull/19168) |
 | `tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py` | [#19146](https://github.com/NVIDIA/TensorRT-LLM/pull/19146), [#19648](https://github.com/NVIDIA/TensorRT-LLM/pull/19648), [#19702](https://github.com/NVIDIA/TensorRT-LLM/pull/19702) |
-| `tests/unittest/_torch/models/test_nemotron_h_puzzle.py` | no direct PR-number commit |
+| `tests/unittest/_torch/modeling/test_nemotron_h_puzzle_config.py` | [#20285](https://github.com/NVIDIA/TensorRT-LLM/pull/20285) |
+| `tests/unittest/_torch/models/checkpoints/hf/test_nemotron_h_weight_mapper.py` | [#22864](https://github.com/NVIDIA/TensorRT-LLM/pull/22864) |
+| `tests/unittest/_torch/models/test_nemotron_h_puzzle.py` | no retained PR matched this path |
 | `tests/unittest/_torch/modules/tests_lora_modules/nemotron_h_lora_utils.py` | [#19151](https://github.com/NVIDIA/TensorRT-LLM/pull/19151) |
 | `tests/unittest/_torch/modules/tests_lora_modules/test_nemotron35_vl_lora_adapter.py` | [#19151](https://github.com/NVIDIA/TensorRT-LLM/pull/19151) |
 | `tests/unittest/_torch/modules/tests_lora_modules/test_nemotron_h_lora_sanity.py` | [#12154](https://github.com/NVIDIA/TensorRT-LLM/pull/12154), [#19151](https://github.com/NVIDIA/TensorRT-LLM/pull/19151) |
 | `tests/unittest/_torch/multimodal/test_nemotron_h_multimodal_encoder_groups.py` | [#19146](https://github.com/NVIDIA/TensorRT-LLM/pull/19146) |
+| `tests/unittest/llmapi/apps/data/nemotron_super_vl_chat_template.jinja` | [#20422](https://github.com/NVIDIA/TensorRT-LLM/pull/20422) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 60
+- Git timeline checked through [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d) on 2026-12-07
+- Git-traced PRs: 68
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 60
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 68
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -113,8 +124,16 @@
 | 2026-09-26 | [#19558](https://github.com/NVIDIA/TensorRT-LLM/pull/19558) | merged | [None][fix] Fix quantized MTP head loading for Nemotron H | `tensorrt_llm/_torch/models/modeling_nemotron_h.py`, `tests/unittest/_torch/modeling/test_modeling_nemotron_h_moe_quant.py` |
 | 2026-09-29 | [#19648](https://github.com/NVIDIA/TensorRT-LLM/pull/19648) | merged | [TRTLLM-15824][feat] Enable EVS for Nemotron Super 3.5 VL | `tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py`, `tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py` |
 | 2026-10-01 | [#19741](https://github.com/NVIDIA/TensorRT-LLM/pull/19741) | merged | [https://nvbugs/6625695][fix] Compare teacher-forced logits in the Nemotron VL video batch-equivalence test | `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` |
-| 2026-10-02 | [#19702](https://github.com/NVIDIA/TensorRT-LLM/pull/19702) | merged | [TRTLLM-15824][feat] Enable EVS handoff for Nemotron-H in EPD | `tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py`, `tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py`, `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` |
 | 2026-10-02 | [#19597](https://github.com/NVIDIA/TensorRT-LLM/pull/19597) | merged | [None][feat] Load quantized Nemotron-H MTP replacements | `tensorrt_llm/_torch/models/checkpoints/hf/nemotron_h_weight_mapper.py`, `tensorrt_llm/_torch/models/modeling_nemotron_h.py`, `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` |
+| 2026-10-02 | [#19702](https://github.com/NVIDIA/TensorRT-LLM/pull/19702) | merged | [TRTLLM-15824][feat] Enable EVS handoff for Nemotron-H in EPD | `tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py`, `tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py`, `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` |
+| 2026-10-14 | [#20046](https://github.com/NVIDIA/TensorRT-LLM/pull/20046) | merged | [None][test] Migrate Nemotron and Mamba validation to KV cache V2 | `tests/scripts/perf-sanity/disaggregated/h200_nemotron-super-fp8_8k1k_con64_ctx1_tp2_gen1_tp2_eplb0_mtp0_ccb-NIXL.yaml` |
+| 2026-10-20 | [#20525](https://github.com/NVIDIA/TensorRT-LLM/pull/20525) | merged | [None][docs] Explain Nemotron's use of the Qwen3-Coder tool parser | `docs/source/deployment-guide/deployment-guide-for-nemotron-3-on-trtllm.md`, `tensorrt_llm/serve/tool_parser/qwen3_coder_parser.py` |
+| 2026-10-23 | [#20422](https://github.com/NVIDIA/TensorRT-LLM/pull/20422) | merged | [https://nvbugs/6932723][feat] Support required tool choice for Nemotron Super 3.5 VL | `tests/unittest/llmapi/apps/data/nemotron_super_vl_chat_template.jinja`, `tensorrt_llm/serve/extensions/nemotron.py` |
+| 2026-10-29 | [#20330](https://github.com/NVIDIA/TensorRT-LLM/pull/20330) | merged | [https://nvbugs/6758946][fix] Compare teacher-forced logits in the Nemotron VL image batch-equivalence test | `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` |
+| 2026-11-02 | [#20285](https://github.com/NVIDIA/TensorRT-LLM/pull/20285) | merged | [https://nvbugs/6787519][fix] Initialize Nemotron-H-Puzzle configuration correctly | `tensorrt_llm/_torch/models/modeling_nemotron_h.py`, `tests/unittest/_torch/modeling/test_nemotron_h_puzzle_config.py` |
+| 2026-11-03 | [#21550](https://github.com/NVIDIA/TensorRT-LLM/pull/21550) | merged | [https://nvbugs/7013279][fix] Set host_cache_size 0 for the GB300 Nemotron-Ultra-V3 TEP4 MTP6 perf case | `tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` |
+| 2026-11-25 | [#22864](https://github.com/NVIDIA/TensorRT-LLM/pull/22864) | merged | [None][fix] Map the Nemotron-H backbone embedding key to embed_tokens | `tests/unittest/_torch/models/checkpoints/hf/test_nemotron_h_weight_mapper.py`, `tensorrt_llm/_torch/models/checkpoints/hf/nemotron_h_weight_mapper.py` |
+| 2026-12-04 | [#23302](https://github.com/NVIDIA/TensorRT-LLM/pull/23302) | merged | [None][test] Clean up QA multi-node perf configs: remove Kimi-K2.5 and unused configs, add Nemotron-Ultra-V3 | `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1892,46 +1911,6 @@ diff -- tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py
   - tests: `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` modified +89/-54
 - Risk and verification: The diff ships test coverage in `tests/integration/test_lists/waives.txt`, `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
-### PR #19702 - [TRTLLM-15824][feat] Enable EVS handoff for Nemotron-H in EPD
-
-- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/19702
-- Status/date: merged / 2026-10-02
-- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py`, `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py`, `tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py`; associated commits `6096aa814d4a`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +335/-50, 545 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py` modified +166/-1 (167 lines); hunks: -19,6 +19,7; -32,7 +33,7; symbols: test_expansion_length_matches_get_num_tokens_per_video, TestNemotronEpdEvs, _processor, test_handoff_rebuilds_pruned_video_layout, touching `test_expansion_length_matches_get_num_tokens_per_video, TestNemotronEpdEvs, _processor`; `tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py` modified +63/-21 (84 lines); hunks: -1125,7 +1125,20 @@ def _encoder_fn(multimodal_params, modality):; -2519,13 +2532,55 @@ def build_disagg_prefill_multimodal_inputs(; symbols: _encoder_fn, build_disagg_prefill_multimodal_inputs, forward, touching `_encoder_fn, build_disagg_prefill_multimodal_inputs, forward`; `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` modified +1/-24 (25 lines); hunks: -128,6 +128,7 @@ def test_nemotron_nano_epd_handoff_preserves_non_contiguous_...; -198,30 +199,6 @@ def test_nemotron_nano_multimodal_encoder_load_by_worker_ro...; symbols: test_nemotron_nano_epd_handoff_preserves_non_contiguous_video_runs, test_nemotron_nano_multimodal_encoder_load_by_worker_role, test_nemotron_nano_rejects_evs_attached_video_embeddings, _spec_forward_stub, touching `test_nemotron_nano_epd_handoff_preserves_non_contiguous_video_runs, test_nemotron_nano_multimodal_encoder_load_by_worker_role, test_nemotron_nano_rejects_evs_attached_video_embeddings`.
-- Code diff details:
-  - `tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py` modified +166/-1 (167 lines); hunks: -19,6 +19,7; -32,7 +33,7; symbols: test_expansion_length_matches_get_num_tokens_per_video, TestNemotronEpdEvs, _processor, test_handoff_rebuilds_pruned_video_layout
-  - `tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py` modified +63/-21 (84 lines); hunks: -1125,7 +1125,20 @@ def _encoder_fn(multimodal_params, modality):; -2519,13 +2532,55 @@ def build_disagg_prefill_multimodal_inputs(; symbols: _encoder_fn, build_disagg_prefill_multimodal_inputs, forward
-  - `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` modified +1/-24 (25 lines); hunks: -128,6 +128,7 @@ def test_nemotron_nano_epd_handoff_preserves_non_contiguous_...; -198,30 +199,6 @@ def test_nemotron_nano_multimodal_encoder_load_by_worker_ro...; symbols: test_nemotron_nano_epd_handoff_preserves_non_contiguous_video_runs, test_nemotron_nano_multimodal_encoder_load_by_worker_role, test_nemotron_nano_rejects_evs_attached_video_embeddings, _spec_forward_stub
-- Key code excerpts:
-
-```diff
-diff -- tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py
-@@ -19,6 +19,7 @@
-+    NemotronHMultimodalEncoder,
-@@ -32,7 +33,7 @@
--from tensorrt_llm.inputs.multimodal_data import AudioData
-+from tensorrt_llm.inputs.multimodal_data import AudioData, VideoData
-@@ -2472,3 +2473,167 @@ def test_expansion_length_matches_get_num_tokens_per_video(self):
-+class TestNemotronEpdEvs:
-diff -- tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py
-@@ -1125,7 +1125,20 @@ def _encoder_fn(multimodal_params, modality):
--            embeds, _ = super(NemotronHMultimodalEncoder, self).forward(views)
-+            embeds, retained_counts = super(NemotronHMultimodalEncoder, self).forward(views)
-+            if retained_counts is not None:
-+                for param, counts in zip(multimodal_params, retained_counts, strict=True):
-+                    if counts is None:
-+                        continue
-diff -- tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py
-@@ -128,6 +128,7 @@ def test_nemotron_nano_epd_handoff_preserves_non_contiguous_video_runs(
-```
-
-- Extracted files (not manually reviewed):
-  - tests: `tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py` modified +166/-1; `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` modified +1/-24
-  - runtime: `tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py` modified +63/-21
-- Risk and verification: The diff ships test coverage in `tests/unittest/_torch/executor/engine/test_runners.py`, `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py`, `tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #19597 - [None][feat] Load quantized Nemotron-H MTP replacements
 
 - Link: https://github.com/NVIDIA/TensorRT-LLM/pull/19597
@@ -1973,6 +1952,288 @@ diff -- tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py
   - runtime: `tensorrt_llm/_torch/models/checkpoints/hf/nemotron_h_weight_mapper.py` modified +15/-7; `tensorrt_llm/_torch/models/modeling_nemotron_h.py` modified +7/-15; `tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py` modified +14/-0
   - tests: `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` modified +15/-0; `tests/unittest/_torch/modeling/test_modeling_nemotron_h_moe_quant.py` modified +158/-2
 - Risk and verification: The diff ships test coverage in `tests/unittest/_torch/modeling/test_kimi_linear_checkpoint.py`, `tests/unittest/_torch/modeling/test_modeling_nemotron_h_moe_quant.py`, `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py`, `tests/unittest/_torch/modeling/test_modeling_speculative.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #19702 - [TRTLLM-15824][feat] Enable EVS handoff for Nemotron-H in EPD
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/19702
+- Status/date: merged / 2026-10-02
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py`, `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py`, `tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py`; associated commits `6096aa814d4a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +335/-50, 545 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py` modified +166/-1 (167 lines); hunks: -19,6 +19,7; -32,7 +33,7; symbols: test_expansion_length_matches_get_num_tokens_per_video, TestNemotronEpdEvs, _processor, test_handoff_rebuilds_pruned_video_layout, touching `test_expansion_length_matches_get_num_tokens_per_video, TestNemotronEpdEvs, _processor`; `tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py` modified +63/-21 (84 lines); hunks: -1125,7 +1125,20 @@ def _encoder_fn(multimodal_params, modality):; -2519,13 +2532,55 @@ def build_disagg_prefill_multimodal_inputs(; symbols: _encoder_fn, build_disagg_prefill_multimodal_inputs, forward, touching `_encoder_fn, build_disagg_prefill_multimodal_inputs, forward`; `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` modified +1/-24 (25 lines); hunks: -128,6 +128,7 @@ def test_nemotron_nano_epd_handoff_preserves_non_contiguous_...; -198,30 +199,6 @@ def test_nemotron_nano_multimodal_encoder_load_by_worker_ro...; symbols: test_nemotron_nano_epd_handoff_preserves_non_contiguous_video_runs, test_nemotron_nano_multimodal_encoder_load_by_worker_role, test_nemotron_nano_rejects_evs_attached_video_embeddings, _spec_forward_stub, touching `test_nemotron_nano_epd_handoff_preserves_non_contiguous_video_runs, test_nemotron_nano_multimodal_encoder_load_by_worker_role, test_nemotron_nano_rejects_evs_attached_video_embeddings`.
+- Code diff details:
+  - `tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py` modified +166/-1 (167 lines); hunks: -19,6 +19,7; -32,7 +33,7; symbols: test_expansion_length_matches_get_num_tokens_per_video, TestNemotronEpdEvs, _processor, test_handoff_rebuilds_pruned_video_layout
+  - `tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py` modified +63/-21 (84 lines); hunks: -1125,7 +1125,20 @@ def _encoder_fn(multimodal_params, modality):; -2519,13 +2532,55 @@ def build_disagg_prefill_multimodal_inputs(; symbols: _encoder_fn, build_disagg_prefill_multimodal_inputs, forward
+  - `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` modified +1/-24 (25 lines); hunks: -128,6 +128,7 @@ def test_nemotron_nano_epd_handoff_preserves_non_contiguous_...; -198,30 +199,6 @@ def test_nemotron_nano_multimodal_encoder_load_by_worker_ro...; symbols: test_nemotron_nano_epd_handoff_preserves_non_contiguous_video_runs, test_nemotron_nano_multimodal_encoder_load_by_worker_role, test_nemotron_nano_rejects_evs_attached_video_embeddings, _spec_forward_stub
+- Key code excerpts:
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py
+@@ -19,6 +19,7 @@
++    NemotronHMultimodalEncoder,
+@@ -32,7 +33,7 @@
+-from tensorrt_llm.inputs.multimodal_data import AudioData
++from tensorrt_llm.inputs.multimodal_data import AudioData, VideoData
+@@ -2472,3 +2473,167 @@ def test_expansion_length_matches_get_num_tokens_per_video(self):
++class TestNemotronEpdEvs:
+diff -- tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py
+@@ -1125,7 +1125,20 @@ def _encoder_fn(multimodal_params, modality):
+-            embeds, _ = super(NemotronHMultimodalEncoder, self).forward(views)
++            embeds, retained_counts = super(NemotronHMultimodalEncoder, self).forward(views)
++            if retained_counts is not None:
++                for param, counts in zip(multimodal_params, retained_counts, strict=True):
++                    if counts is None:
++                        continue
+diff -- tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py
+@@ -128,6 +128,7 @@ def test_nemotron_nano_epd_handoff_preserves_non_contiguous_video_runs(
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py` modified +166/-1; `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` modified +1/-24
+  - runtime: `tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py` modified +63/-21
+- Risk and verification: The diff ships test coverage in `tests/unittest/_torch/executor/engine/test_runners.py`, `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py`, `tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #20046 - [None][test] Migrate Nemotron and Mamba validation to KV cache V2
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/20046
+- Status/date: merged / 2026-10-14
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/scripts/perf-sanity/disaggregated/h200_nemotron-super-fp8_8k1k_con64_ctx1_tp2_gen1_tp2_eplb0_mtp0_ccb-NIXL.yaml`; associated commits `681cff123b96`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +17/-37, 137 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/scripts/perf-sanity/disaggregated/h200_nemotron-super-fp8_8k1k_con64_ctx1_tp2_gen1_tp2_eplb0_mtp0_ccb-NIXL.yaml` renamed +9/-6 (15 lines); hunks: -1,3 +1,6; -59,13 +62,13 @@ worker_config:.
+- Code diff details:
+  - `tests/scripts/perf-sanity/disaggregated/h200_nemotron-super-fp8_8k1k_con64_ctx1_tp2_gen1_tp2_eplb0_mtp0_ccb-NIXL.yaml` renamed +9/-6 (15 lines); hunks: -1,3 +1,6; -59,13 +62,13 @@ worker_config:
+- Key code excerpts:
+
+```diff
+diff -- tests/scripts/perf-sanity/disaggregated/h200_nemotron-super-fp8_8k1k_con64_ctx1_tp2_gen1_tp2_eplb0_mtp0_ccb-NIXL.yaml
+@@ -1,3 +1,6 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
+@@ -59,13 +62,13 @@ worker_config:
+-      use_kv_cache_manager_v2: false
++      use_kv_cache_manager_v2: true
+-      backend: UCX
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/scripts/perf-sanity/disaggregated/h200_nemotron-super-fp8_8k1k_con64_ctx1_tp2_gen1_tp2_eplb0_mtp0_ccb-NIXL.yaml` renamed +9/-6
+- Risk and verification: The selected diff files include tests in `tests/scripts/perf-sanity/disaggregated/h200_nemotron-super-fp8_8k1k_con64_ctx1_tp2_gen1_tp2_eplb0_mtp0_ccb-NIXL.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #20525 - [None][docs] Explain Nemotron's use of the Qwen3-Coder tool parser
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/20525
+- Status/date: merged / 2026-10-20
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/source/deployment-guide/deployment-guide-for-nemotron-3-on-trtllm.md`; associated commits `75e296f64c90`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +64/-2, 92 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/source/deployment-guide/deployment-guide-for-nemotron-3-on-trtllm.md` modified +2/-0 (2 lines); hunks: -157,6 +157,8 @@ trtllm-serve nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4...; `tensorrt_llm/serve/tool_parser/qwen3_coder_parser.py` modified +22/-2 (24 lines); hunks: -1,3 +1,18; -17,9 +32,14; symbols: Qwen3CoderToolParser, touching `Qwen3CoderToolParser`.
+- Code diff details:
+  - `docs/source/deployment-guide/deployment-guide-for-nemotron-3-on-trtllm.md` modified +2/-0 (2 lines); hunks: -157,6 +157,8 @@ trtllm-serve nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4...
+  - `tensorrt_llm/serve/tool_parser/qwen3_coder_parser.py` modified +22/-2 (24 lines); hunks: -1,3 +1,18; -17,9 +32,14; symbols: Qwen3CoderToolParser
+- Key code excerpts:
+
+```diff
+diff -- docs/source/deployment-guide/deployment-guide-for-nemotron-3-on-trtllm.md
+@@ -157,6 +157,8 @@ trtllm-serve nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4 --host 0.0.0.0 --por
++The `qwen3_coder` tool parser handles the function/parameter format shared by Qwen3-Coder, Nemotron 3 Super, and Nemotron 3 Ultra. See {ref}`tool-parser-selection` for the format
+diff -- tensorrt_llm/serve/tool_parser/qwen3_coder_parser.py
+@@ -1,3 +1,18 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/source/deployment-guide/deployment-guide-for-nemotron-3-on-trtllm.md` modified +2/-0
+  - runtime: `tensorrt_llm/serve/tool_parser/qwen3_coder_parser.py` modified +22/-2
+- Risk and verification: Runtime changes concentrate in `tensorrt_llm/serve/tool_parser/qwen3_coder_parser.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #20422 - [https://nvbugs/6932723][feat] Support required tool choice for Nemotron Super 3.5 VL
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/20422
+- Status/date: merged / 2026-10-23
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/serve/extensions/nemotron.py`, `tests/unittest/llmapi/apps/data/nemotron_super_vl_chat_template.jinja`; associated commits `e9093e83771e`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 18 files, +1820/-141, 2426 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/unittest/llmapi/apps/data/nemotron_super_vl_chat_template.jinja` added +251/-0 (251 lines); hunks: -0,0 +1,251; `tensorrt_llm/serve/extensions/nemotron.py` added +29/-0 (29 lines); hunks: -0,0 +1,29; symbols: NemotronServingExtension, required_tool_choice_mode, touching `NemotronServingExtension, required_tool_choice_mode`.
+- Code diff details:
+  - `tests/unittest/llmapi/apps/data/nemotron_super_vl_chat_template.jinja` added +251/-0 (251 lines); hunks: -0,0 +1,251
+  - `tensorrt_llm/serve/extensions/nemotron.py` added +29/-0 (29 lines); hunks: -0,0 +1,29; symbols: NemotronServingExtension, required_tool_choice_mode
+- Key code excerpts:
+
+```diff
+diff -- tests/unittest/llmapi/apps/data/nemotron_super_vl_chat_template.jinja
+@@ -0,0 +1,251 @@
++{# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++SPDX-License-Identifier: Apache-2.0
++Tool-call layout fixture from NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,
++chat_template.jinja revision 29dc69d.
++#}
++{% macro render_extra_keys(json_dict, handled_keys) %}
+diff -- tensorrt_llm/serve/extensions/nemotron.py
+@@ -0,0 +1,29 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/unittest/llmapi/apps/data/nemotron_super_vl_chat_template.jinja` added +251/-0
+  - runtime: `tensorrt_llm/serve/extensions/nemotron.py` added +29/-0
+- Risk and verification: The selected diff files include tests in `tests/unittest/llmapi/apps/data/nemotron_super_vl_chat_template.jinja`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #20330 - [https://nvbugs/6758946][fix] Compare teacher-forced logits in the Nemotron VL image batch-equivalence test
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/20330
+- Status/date: merged / 2026-10-29
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py`; associated commits `e0892ee7561f`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +43/-97, 178 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` modified +43/-96 (139 lines); hunks: -502,82 +502,6 @@ def test_nemotron_nano_v2_vl_model_sanity_check(; -604,36 +528,27 @@ def __call__(; symbols: test_nemotron_nano_v2_vl_model_sanity_check, test_nemotron_nano_v2_vl_image_batch_equivalence, _build_inputs, _ForceTokenScript, touching `test_nemotron_nano_v2_vl_model_sanity_check, test_nemotron_nano_v2_vl_image_batch_equivalence, _build_inputs`.
+- Code diff details:
+  - `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` modified +43/-96 (139 lines); hunks: -502,82 +502,6 @@ def test_nemotron_nano_v2_vl_model_sanity_check(; -604,36 +528,27 @@ def __call__(; symbols: test_nemotron_nano_v2_vl_model_sanity_check, test_nemotron_nano_v2_vl_image_batch_equivalence, _build_inputs, _ForceTokenScript
+- Key code excerpts:
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py
+@@ -502,82 +502,6 @@ def test_nemotron_nano_v2_vl_model_sanity_check(
+-@pytest.mark.threadleak(enabled=False)
+-def test_nemotron_nano_v2_vl_image_batch_equivalence(nano_llm_model):
+-    """End-to-end equivalence check for cross-request image batching.
+-    Two distinct image+prompt requests are sent (a) together in one
+-    `generate` call so the engine batches them in a single forward step
+-    (and thus a single `_encode_image_group` invocation with two
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` modified +43/-96
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #20285 - [https://nvbugs/6787519][fix] Initialize Nemotron-H-Puzzle configuration correctly
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/20285
+- Status/date: merged / 2026-11-02
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_nemotron_h.py`, `tests/unittest/_torch/modeling/test_nemotron_h_puzzle_config.py`; associated commits `b1b7ff1de5a7`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +105/-1, 114 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/models/modeling_nemotron_h.py` modified +1/-1 (2 lines); hunks: -53,7 +53,7; symbols: NemotronHPuzzleConfig, touching `NemotronHPuzzleConfig`; `tests/unittest/_torch/modeling/test_nemotron_h_puzzle_config.py` added +104/-0 (104 lines); hunks: -0,0 +1,104; symbols: puzzle_fields, _assert_layer_fields, test_autoconfig_derives_puzzle_layer_fields, test_puzzle_config_round_trip, touching `puzzle_fields, _assert_layer_fields, test_autoconfig_derives_puzzle_layer_fields`.
+- Code diff details:
+  - `tensorrt_llm/_torch/models/modeling_nemotron_h.py` modified +1/-1 (2 lines); hunks: -53,7 +53,7; symbols: NemotronHPuzzleConfig
+  - `tests/unittest/_torch/modeling/test_nemotron_h_puzzle_config.py` added +104/-0 (104 lines); hunks: -0,0 +1,104; symbols: puzzle_fields, _assert_layer_fields, test_autoconfig_derives_puzzle_layer_fields, test_puzzle_config_round_trip
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_nemotron_h.py
+@@ -53,7 +53,7 @@
+-class NemotronHPuzzleConfig(PretrainedConfig):
++class NemotronHPuzzleConfig(NemotronHConfig):
+diff -- tests/unittest/_torch/modeling/test_nemotron_h_puzzle_config.py
+@@ -0,0 +1,104 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/models/modeling_nemotron_h.py` modified +1/-1
+  - tests: `tests/unittest/_torch/modeling/test_nemotron_h_puzzle_config.py` added +104/-0
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling/test_nemotron_h_puzzle_config.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #21550 - [https://nvbugs/7013279][fix] Set host_cache_size 0 for the GB300 Nemotron-Ultra-V3 TEP4 MTP6 perf case
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/21550
+- Status/date: merged / 2026-11-03
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml`; associated commits `508f8dddefa8`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +1/-0, 8 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` modified +1/-0 (1 lines); hunks: -53,6 +53,7 @@ server_configs:.
+- Code diff details:
+  - `tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` modified +1/-0 (1 lines); hunks: -53,6 +53,7 @@ server_configs:
+- Key code excerpts:
+
+```diff
+diff -- tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml
+@@ -53,6 +53,7 @@ server_configs:
++      host_cache_size: 0
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` modified +1/-0
+- Risk and verification: The selected diff files include tests in `tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #22864 - [None][fix] Map the Nemotron-H backbone embedding key to embed_tokens
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/22864
+- Status/date: merged / 2026-11-25
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/checkpoints/hf/nemotron_h_weight_mapper.py`, `tests/unittest/_torch/models/checkpoints/hf/test_nemotron_h_weight_mapper.py`; associated commits `b5209bb7d3db`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +63/-3, 74 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/unittest/_torch/models/checkpoints/hf/test_nemotron_h_weight_mapper.py` added +60/-0 (60 lines); hunks: -0,0 +1,60; symbols: _mapper, test_embedding_key_mapping, touching `_mapper, test_embedding_key_mapping`; `tensorrt_llm/_torch/models/checkpoints/hf/nemotron_h_weight_mapper.py` modified +3/-3 (6 lines); hunks: -75,9 +75,9 @@ def _split_mamba2_mixer_in_proj(w: torch.Tensor) -> torch.Tensor:; symbols: _split_mamba2_mixer_in_proj, touching `_split_mamba2_mixer_in_proj`.
+- Code diff details:
+  - `tests/unittest/_torch/models/checkpoints/hf/test_nemotron_h_weight_mapper.py` added +60/-0 (60 lines); hunks: -0,0 +1,60; symbols: _mapper, test_embedding_key_mapping
+  - `tensorrt_llm/_torch/models/checkpoints/hf/nemotron_h_weight_mapper.py` modified +3/-3 (6 lines); hunks: -75,9 +75,9 @@ def _split_mamba2_mixer_in_proj(w: torch.Tensor) -> torch.Tensor:; symbols: _split_mamba2_mixer_in_proj
+- Key code excerpts:
+
+```diff
+diff -- tests/unittest/_torch/models/checkpoints/hf/test_nemotron_h_weight_mapper.py
+@@ -0,0 +1,60 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+diff -- tensorrt_llm/_torch/models/checkpoints/hf/nemotron_h_weight_mapper.py
+@@ -75,9 +75,9 @@ def _split_mamba2_mixer_in_proj(w: torch.Tensor) -> torch.Tensor:
+-            # change embedding layer to embed_token
+-            if "embeddings" in key:
+-                key = key.replace("embeddings", "embed_tokens")
++            # change embedding layer to embed_token. Shipped checkpoints name it
++            # `embeddings`; transformers 5.x save_pretrained writes `embedding`.
++            key = re.sub(r"(^|\.)embeddings?\.", r"\1embed_tokens.", key)
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/unittest/_torch/models/checkpoints/hf/test_nemotron_h_weight_mapper.py` added +60/-0
+  - runtime: `tensorrt_llm/_torch/models/checkpoints/hf/nemotron_h_weight_mapper.py` modified +3/-3
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/models/checkpoints/hf/test_nemotron_h_weight_mapper.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23302 - [None][test] Clean up QA multi-node perf configs: remove Kimi-K2.5 and unused configs, add Nemotron-Ultra-V3
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23302
+- Status/date: merged / 2026-12-04
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml`; associated commits `c574899bdff7`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 23 files, +204/-2400, 2678 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` added +173/-0 (173 lines); hunks: -0,0 +1,173.
+- Code diff details:
+  - `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` added +173/-0 (173 lines); hunks: -0,0 +1,173
+- Key code excerpts:
+
+```diff
+diff -- tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml
+@@ -0,0 +1,173 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` added +173/-0
+- Risk and verification: The selected diff files include tests in `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

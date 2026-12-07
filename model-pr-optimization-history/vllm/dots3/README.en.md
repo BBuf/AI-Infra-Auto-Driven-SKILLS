@@ -4,6 +4,7 @@
 
 | File | Git-traced PRs |
 | --- | --- |
+| `recipes/models/dots-studio/dots3-note-prev.yaml` | no retained PR matched this path |
 | `vllm/models/dots3_note/__init__.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
 | `vllm/models/dots3_note/common/__init__.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
 | `vllm/models/dots3_note/common/processor.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
@@ -15,18 +16,19 @@
 | `vllm/models/dots3_note/nvidia/model.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#52172](https://github.com/vllm-project/vllm/pull/52172), [#53517](https://github.com/vllm-project/vllm/pull/53517) |
 | `vllm/models/dots3_note/nvidia/mtp.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53517](https://github.com/vllm-project/vllm/pull/53517) |
 | `vllm/models/dots3_note/nvidia/multimodal.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53460](https://github.com/vllm-project/vllm/pull/53460) |
-| `vllm/models/dots3_note/nvidia/vision.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53460](https://github.com/vllm-project/vllm/pull/53460), [#53517](https://github.com/vllm-project/vllm/pull/53517) |
-| `vllm/models/dots3_note/nvidia/vision_attention.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53460](https://github.com/vllm-project/vllm/pull/53460), [#53517](https://github.com/vllm-project/vllm/pull/53517) |
+| `vllm/models/dots3_note/nvidia/vision.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53460](https://github.com/vllm-project/vllm/pull/53460), [#53517](https://github.com/vllm-project/vllm/pull/53517), [#66783](https://github.com/vllm-project/vllm/pull/66783) |
+| `vllm/models/dots3_note/nvidia/vision_attention.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53460](https://github.com/vllm-project/vllm/pull/53460), [#53517](https://github.com/vllm-project/vllm/pull/53517), [#66783](https://github.com/vllm-project/vllm/pull/66783) |
 | `vllm/models/dots3_note/nvidia/vision_moe.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
 | `vllm/transformers_utils/configs/dots3_note.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 5
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 6
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 5
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 6
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -37,6 +39,7 @@
 | 2026-08-13 | [#52172](https://github.com/vllm-project/vllm/pull/52172) | merged | [Bugfix] Disable sequence parallelism for Dots3 NOTE | `vllm/models/dots3_note/nvidia/model.py` |
 | 2026-08-23 | [#53460](https://github.com/vllm-project/vllm/pull/53460) | merged | [Model] Fix KV cache layout and optimize Dots3 NOTE Omni encoders | `vllm/models/dots3_note/nvidia/vision.py`, `vllm/models/dots3_note/nvidia/audio.py`, `vllm/models/dots3_note/nvidia/vision_attention.py` |
 | 2026-08-31 | [#53517](https://github.com/vllm-project/vllm/pull/53517) | merged | [Performance] Optimize Dots3 NOTE runtime | `vllm/models/dots3_note/nvidia/mtp.py`, `vllm/models/dots3_note/nvidia/model.py`, `vllm/models/dots3_note/nvidia/vision.py` |
+| 2026-11-18 | [#66783](https://github.com/vllm-project/vllm/pull/66783) | merged | [Bugfix][Model] Avoid host synchronization in the Dots3Note vision tower | `vllm/models/dots3_note/nvidia/vision_attention.py`, `vllm/models/dots3_note/nvidia/vision.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -216,6 +219,42 @@ diff -- vllm/models/dots3_note/nvidia/vision.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/models/dots3_note/nvidia/mtp.py` modified +37/-35; `vllm/models/dots3_note/nvidia/model.py` modified +25/-22; `vllm/models/dots3_note/nvidia/vision.py` modified +7/-21; `vllm/models/dots3_note/nvidia/vision_attention.py` modified +16/-6; `vllm/models/dots3_note/nvidia/attention.py` modified +7/-1
 - Risk and verification: Runtime changes concentrate in `vllm/config/vllm.py`, `vllm/models/dots3_note/nvidia/attention.py`, `vllm/models/dots3_note/nvidia/model.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #66783 - [Bugfix][Model] Avoid host synchronization in the Dots3Note vision tower
+
+- Link: https://github.com/vllm-project/vllm/pull/66783
+- Status/date: merged / 2026-11-18
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/dots3_note/nvidia/vision.py`, `vllm/models/dots3_note/nvidia/vision_attention.py`; associated commits `7c3a9302f5ac`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +23/-22, 96 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/dots3_note/nvidia/vision_attention.py` modified +18/-20 (38 lines); hunks: -165,6 +165,16 @@ def __init__(self, params: VisionAttentionParams) -> None:; -201,18 +211,13 @@ def forward(; symbols: __init__, _segment_ids, _qkv_with_rope, forward, touching `__init__, _segment_ids, _qkv_with_rope`; `vllm/models/dots3_note/nvidia/vision.py` modified +5/-2 (7 lines); hunks: -13,6 +13,7; -584,7 +585,9 @@ def get_pos_ids_by_grid(self, grid_thw_cpu: torch.Tensor):; symbols: get_pos_ids_by_grid, rot_pos_emb, prepare_meta, touching `get_pos_ids_by_grid, rot_pos_emb, prepare_meta`.
+- Code diff details:
+  - `vllm/models/dots3_note/nvidia/vision_attention.py` modified +18/-20 (38 lines); hunks: -165,6 +165,16 @@ def __init__(self, params: VisionAttentionParams) -> None:; -201,18 +211,13 @@ def forward(; symbols: __init__, _segment_ids, _qkv_with_rope, forward
+  - `vllm/models/dots3_note/nvidia/vision.py` modified +5/-2 (7 lines); hunks: -13,6 +13,7; -584,7 +585,9 @@ def get_pos_ids_by_grid(self, grid_thw_cpu: torch.Tensor):; symbols: get_pos_ids_by_grid, rot_pos_emb, prepare_meta
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/dots3_note/nvidia/vision_attention.py
+@@ -165,6 +165,16 @@ def __init__(self, params: VisionAttentionParams) -> None:
++    def _segment_ids(self, cu_seqlens: torch.Tensor, seq_length: int) -> torch.Tensor:
++        """Assign every token position to its varlen segment, on the device.
++        Using the `cu_seqlens` elements as Python slice bounds would copy
++        them back to the host once per segment.
++        """
++        positions = torch.arange(seq_length, device=cu_seqlens.device)
+diff -- vllm/models/dots3_note/nvidia/vision.py
+@@ -13,6 +13,7 @@
++from vllm.utils.torch_utils import async_tensor_h2d
+@@ -584,7 +585,9 @@ def get_pos_ids_by_grid(self, grid_thw_cpu: torch.Tensor):
+-        pos_ids = pos_ids.to(self.device, non_blocking=True)
++        # pos_ids is built on the host; stage it through pinned memory so the
++        # H2D copy stays asynchronous instead of stalling every vision step.
++        pos_ids = async_tensor_h2d(pos_ids, device=self.device)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/dots3_note/nvidia/vision_attention.py` modified +18/-20; `vllm/models/dots3_note/nvidia/vision.py` modified +5/-2
+- Risk and verification: Runtime changes concentrate in `vllm/models/dots3_note/nvidia/vision_attention.py`, `vllm/models/dots3_note/nvidia/vision.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

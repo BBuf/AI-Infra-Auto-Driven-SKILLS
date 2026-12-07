@@ -4,15 +4,16 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| - | No matching implementation file on current main |
+| `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#62245](https://github.com/vllm-project/vllm/pull/62245), [#68680](https://github.com/vllm-project/vllm/pull/68680), [#69605](https://github.com/vllm-project/vllm/pull/69605) |
 
 ## PR Coverage Summary
 
-- Git-traced PRs: 0
+- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git-traced PRs: 4
 - Extra PRs preserved from existing docs: 10
-- Total PRs in this document: 10
-- File trace command: `git log --name-only -- <model-files>`
-- Diff audit source: GitHub Pull Request files API
+- Total PRs in this document: 14
+- File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
+- Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
 ## Timeline
 
@@ -28,6 +29,10 @@
 | 2026-05-15 | [#42607](https://github.com/vllm-project/vllm/pull/42607) | merged | Update Intel Xeon model list and vLLM Benchmark Suite BKMs | `docs/models/hardware_supported_models/cpu.md`, `.buildkite/performance-benchmarks/tests/serving-tests-cpu-text.json` |
 | 2026-06-03 | [#44128](https://github.com/vllm-project/vllm/pull/44128) | merged | [Misc] Remove dead VLLM_RPC_TIMEOUT env var and fix profiling doc that references it | `vllm/envs.py`, `docs/contributing/profiling.md`, `.buildkite/performance-benchmarks/tests/latency-tests-arm64-cpu.json` |
 | 2026-06-16 | [#42726](https://github.com/vllm-project/vllm/pull/42726) | merged | [ZenCPU] Add zencpu Platform Runtime Logging and Docs | `tests/model_executor/test_cpu_unquantized_gemm_dispatch.py`, `vllm/model_executor/layers/utils.py`, `docs/models/hardware_supported_models/cpu.md` |
+| 2026-10-17 | [#61302](https://github.com/vllm-project/vllm/pull/61302) | merged | [Doc] Host model recipes in recipes/ | `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` |
+| 2026-10-18 | [#62245](https://github.com/vllm-project/vllm/pull/62245) | merged | [Doc][Recipe] Fix for redhat fp8 xeon support issue | `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` |
+| 2026-11-25 | [#69605](https://github.com/vllm-project/vllm/pull/69605) | merged | [XPU] Enable XPU graph mode for 6 recipes | `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` |
+| 2026-12-03 | [#68680](https://github.com/vllm-project/vllm/pull/68680) | merged | [ROCm][Recipe] Llama-3.3-70B-Instruct: add AMD FP8 variant (MI300X/MI325X/MI350X/MI355X, TP1) | `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` |
 
 ## Per-PR Diff Audit Cards
 
@@ -429,6 +434,93 @@ diff -- docs/models/hardware_supported_models/cpu.md
   - runtime: `vllm/model_executor/layers/utils.py` modified +11/-0; `vllm/platforms/__init__.py` modified +1/-1
   - docs: `docs/models/hardware_supported_models/cpu.md` modified +3/-0; `docs/getting_started/installation/cpu.x86.inc.md` modified +45/-2; `docs/getting_started/installation/cpu.md` modified +25/-0
 - Risk and verification: The diff ships test coverage in `tests/model_executor/test_cpu_unquantized_gemm_dispatch.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #61302 - [Doc] Host model recipes in recipes/
+
+- Link: https://github.com/vllm-project/vllm/pull/61302
+- Status/date: merged / 2026-10-17
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml`; associated commits `b51564864122`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 193 files, +44859/-6, 45089 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` added +307/-0 (307 lines); hunks: -0,0 +1,307.
+- Code diff details:
+  - `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` added +307/-0 (307 lines); hunks: -0,0 +1,307
+- Key code excerpts:
+
+```diff
+diff -- recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml
+@@ -0,0 +1,307 @@
++meta:
++  title: "Llama-3.3-70B"
++  slug: "llama3.3-70b"
++  provider: "Meta"
++  description: "Llama 3.3 70B dense model with NVIDIA FP8/FP4 quantized variants for Hopper and Blackwell GPUs"
++  date_added: 2025-08-06
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` added +307/-0
+- Risk and verification: The matched documentation or recipe is in `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #62245 - [Doc][Recipe] Fix for redhat fp8 xeon support issue
+
+- Link: https://github.com/vllm-project/vllm/pull/62245
+- Status/date: merged / 2026-10-18
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml`; associated commits `1b2a666391f2`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 5 files, +11/-0, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +3/-0 (3 lines).
+- Code diff details:
+  - `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +3/-0 (3 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +3/-0
+- Risk and verification: The matched documentation or recipe is in `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #69605 - [XPU] Enable XPU graph mode for 6 recipes
+
+- Link: https://github.com/vllm-project/vllm/pull/69605
+- Status/date: merged / 2026-11-25
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml`; associated commits `d51a5147112a`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 6 files, +26/-31, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +1/-3 (4 lines).
+- Code diff details:
+  - `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +1/-3 (4 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +1/-3
+- Risk and verification: The matched documentation or recipe is in `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #68680 - [ROCm][Recipe] Llama-3.3-70B-Instruct: add AMD FP8 variant (MI300X/MI325X/MI350X/MI355X, TP1)
+
+- Link: https://github.com/vllm-project/vllm/pull/68680
+- Status/date: merged / 2026-12-03
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml`; associated commits `fee6e17c7a8e`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 1 files, +62/-2, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +62/-2 (64 lines).
+- Code diff details:
+  - `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +62/-2 (64 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` modified +62/-2
+- Risk and verification: The matched documentation or recipe is in `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
 ## Gap-Closure Notes
 

@@ -42,7 +42,8 @@ python3 scripts/query.py --list
 python3 scripts/query.py --framework sglang --model qwen3-core --paths-only
 python3 scripts/query.py --framework sglang --model qwen3-core "fused qk norm rope"
 python3 scripts/query.py --framework vllm "DeepSeek-V4 fused norm router" --limit 5
-python3 scripts/query.py --framework tokenspeed qwen35 --paths-only
+python3 scripts/query.py --framework tokenspeed --model qwen35 --paths-only
+python3 scripts/query.py --model openbmb/MiniCPM-V-4_6 --paths-only
 ```
 
 Useful options:
@@ -79,37 +80,25 @@ Useful options:
 
 ## Model Slugs
 
-Current frameworks:
+Browse the [SGLang](sglang/README.md), [vLLM](vllm/README.md),
+[TensorRT-LLM](tensorrt_llm/README.md) and [TokenSpeed](tokenspeed/README.md)
+indexes for English and Chinese dossiers. Run `python3 scripts/query.py --list`
+to print the available framework/model combinations. The timeline summary in
+each dossier identifies the exact commit used for file history.
 
-- `sglang` (45 families)
-- `vllm` (44 families)
-- `tensorrt_llm` (15 families)
-- `tokenspeed` (14 families)
-
-Current model-family slugs include:
-
-```text
-deepseek-ocr, deepseek-ocr-2, deepseek-v3-r1, deepseek-v31, deepseek-v32,
-deepseek-v4, deepseek-v41, dots3, ernie45, exaone4, gemma4, glm-vlm-ocr,
-glm45, glm46-glm47, glm5-glm51, gpt-oss, hunyuan3-preview, hunyuan4, inkling,
-intern-s1, internvl35, jina-reranker-m0, kimi, ling25, ling3, llada21,
-llama31, llama33-70b, llama4, longcat-flash, mimo-v2-flash, minimax,
-mistral-small-4, mixtral-quark-int4fp8-moe, moss-vl, nemotron-super,
-qwen-vlm-omni-asr, qwen3-coder, qwen3-core, qwen3-next, qwen35, qwen36,
-qwen38, qwen4-exp, ring25, step35, step37
-```
-
-Availability is framework-specific; `python3 scripts/query.py --list` is the
-authority. Notes on overlapping slugs:
-
-- `deepseek-v4` keeps every V4 PR; `deepseek-v41` is the V4.1 subset of the
-  same files (subject must name V4.1). Read both for DSV4.1 work.
+- `muse-spark` and `muse-glimmer` have separate implementations. `beam` refers to
+  the Reflection model. Its dedicated projection and configuration paths distinguish it
+  from beam-search decoding.
+- `ling25` and `ring25` share the Bailing 2.5 hybrid model. Check the model-specific
+  test or recipe before transferring a checkpoint-level conclusion between them.
+- Read `deepseek-v4` alongside `deepseek-v41` for shared backend changes.
+  V4.1-specific paths can trace a PR even when its title only mentions a backend.
 - `glm5-glm51` covers GLM-5, 5.1, 5.2 and 5.3-Flash (`glm5_next`,
   `glm53_flash`, `GlmMoeDsa`).
 - `qwen4-exp` is the `qwen4_exp` model file used by Qwen3.8-Flash-Next;
   `qwen38` tracks the Qwen3.8 cookbook surface. Public `Qwen/Qwen3.8-27B` is
   `model_type=qwen3_5`, so its loader and kernel history is under `qwen35`
-  (vLLM has no dedicated `qwen38` slug).
+  (vLLM uses the `qwen35` dossier for that checkpoint).
 - `hunyuan4` is Hy4 (`hunyuan_v4` / `hy_v4`); `ling3` is BailingMoeV3;
   `nemotron-super` also covers Nemotron-H; `minimax` covers M2 and M3; `kimi`
   covers K2, K2.5, K3, Linear and VL.
