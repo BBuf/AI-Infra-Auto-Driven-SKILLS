@@ -742,3 +742,75 @@ def test_dsv4_capacity_reports_follow_selected_tp_rank(tmp_path):
     missing = json.loads(subprocess.check_output([*cmd, "--target-rank", "2", "--format", "json"], text=True))
     assert missing["kv_pool"] == {}
     assert missing["memory_breakdown"]["kv_pool_gib"] == 0
+
+
+def test_vllm_profiler_repr_preserves_top_level_cap_and_context_boundary(tmp_path):
+    import subprocess
+
+    log = tmp_path / "startup.log"
+    log.write_text(
+        "vllm non-default args: {'profiler_config': ProfilerConfig(profiler='torch'), "
+        "'nested': {'max_num_seqs': 99}, 'max_num_seqs': 4}\n"
+        "Free memory on device (266.87/267.68 GiB) on startup. Desired GPU memory "
+        "utilization is (0.15, 40.15 GiB). Actual usage is 1.04 GiB for consumed "
+        "memory (weights + non-torch), 0.07 GiB for peak activation, and 0.0 GiB "
+        "for CUDAGraph memory. Current kv cache memory in use is 39.04 GiB.\n"
+        "GPU + host KV cache size: 3,334,144 tokens, "
+        "Maximum concurrency for 512 tokens per request: 6512.00x\n"
+    )
+    cmd = [sys.executable, str(SCRIPT_DIR / "capacity_analyzer.py"),
+           "--log-file", str(log), "--request-tokens", "128,512,513"]
+    result = subprocess.run(cmd + ["--format", "json"], capture_output=True, text=True, check=True)
+    data = json.loads(result.stdout)
+    assert data["gpu_hbm_gib"] == 267.68
+    assert not result.stderr
+    assert data["context_len"] == 512 and data["max_running_requests"] == 4
+    assert data["vllm"]["kv_capacity_scope"] == "GPU + host"
+    assert data["vllm"]["maximum_concurrency"] == 6512
+    assert [row["max_concurrent"] for row in data["concurrency"]] == [4, 4, 0]
+    assert data["concurrency"][-1]["reason"] == "exceeds_context_length"
+    text = subprocess.check_output(cmd, text=True)
+    assert "exceeds context length" in text and "GPU + host" in text
+
+
+def test_scheduler_cap_ignores_nested_and_noninteger_settings():
+    for fields in ["'nested': {'max_num_seqs': 4}", "'max_num_seqs': True",
+                   "'max_num_seqs': '4'", "'max_num_seqs': unknown(4)", "'max_num_seqs': -1"]:
+        parsed = parse_log("vllm non-default args: {" + fields + "}\n" + VLLM_LOG)
+        assert parsed.final_info.max_running_requests is None
+
+
+def test_sglang_total_length_gate_keeps_unknown_context_usable():
+    fi = parse_log(SGLANG_LOG_MFS060).final_info
+    fi.context_len = 2048
+    assert [e.max_concurrent for e in estimate_concurrency(fi, 1, 0, "auto", [2048, 2049])] == [256, 0]
+    fi.context_len = 0
+    assert estimate_concurrency(fi, 1, 0, "auto", [2049])[0].max_concurrent == 256
+
+
+def test_free_memory_alone_cannot_supply_total_hbm(tmp_path):
+    import subprocess
+
+    log = tmp_path / "startup.log"
+    log.write_text("[time TP0] Load weight begin. avail mem=266.90 GB\n")
+    cmd = [sys.executable, str(SCRIPT_DIR / "capacity_analyzer.py"), "--log-file", str(log)]
+    result = subprocess.run(cmd, capture_output=True, text=True, check=True)
+    assert "HBM unknown" in result.stdout and "total or pre-load free memory unknown" in result.stdout
+    assert "Could not determine GPU HBM size" in result.stderr
+    smi = tmp_path / "smi.txt"
+    smi.write_text("0, 1024 MiB, 273088 MiB\n")
+    result = subprocess.run(cmd + ["--nvidia-smi-file", str(smi), "--format", "json"],
+                            capture_output=True, text=True, check=True)
+    assert json.loads(result.stdout)["gpu_hbm_gib"] == (1024 + 273088) / 1024
+    assert not result.stderr
+
+
+def test_vllm_running_admission_limit_with_or_without_explicit_runner_slots():
+    # A trimmed startup fragment may lack the vLLM banner.
+    capacity = "GPU KV cache size: 16,384 tokens, Maximum concurrency for 512 tokens per request: 32.00x"
+    for settings in ["'max_num_active_seqs': 3", "'max_num_active_seqs': 3, 'max_num_seqs': 8"]:
+        parsed = parse_log("non-default args: {" + settings + "}\n" + capacity)
+        assert parsed.framework == "vllm"
+        assert parsed.vllm.max_num_active_seqs == 3
+        assert parsed.final_info.max_running_requests == 3
+        assert estimate_concurrency(parsed.final_info, 0, 0, "auto", [512])[0].max_concurrent == 3

@@ -8,7 +8,7 @@ description: Add verified layer-number guides and compact GPU display lanes to a
 Create a normal Chrome JSON trace with `L0, L1, ...` guides beside at most ten
 synthetic GPU activity lanes per device. Keep the source file. Compaction
 changes event placement, not execution: original kernel names, timestamps,
-durations and `args.stream` remain intact. CPU events stay unchanged. Label
+durations and recorded stream fields remain intact. CPU events stay unchanged. Label
 the output as a **compact view**, not a runtime stream optimization.
 
 First read the [kernel attribution and timing principles](../llm-torch-profiler-analysis/references/heuristics.md#establish-dispatch-and-numerical-contracts).
@@ -79,7 +79,10 @@ python3 scripts/add_layer_track.py \
   to reusable display lanes and remaps matching GPU flow endpoints. It refuses
   selections needing more than ten lanes, rather than hiding concurrent work.
   Other unsupported or ambiguous events also fail with an explanation.
-- Original GPU `pid`/`tid` and source event index are retained in
+- The layer report records the input display track as `anchor_tid` and the
+  resolved source stream as `anchor_stream`. PyTorch can map multiple CUDA
+  streams to one track before this helper runs. See [CUDA graph display lanes](references/navigation.md#pytorch-cuda-graph-display-lanes).
+- Input GPU `pid`/`tid` and source event index are retained in
   `args._compact_gpu_track`; retired stream-name metadata is in the report.
   GPU user scopes are preserved in a separate `GPU scopes` process so they do
   not recreate hundreds of rows beside the kernel lanes. CPU scopes and flows

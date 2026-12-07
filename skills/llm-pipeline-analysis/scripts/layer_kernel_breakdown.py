@@ -37,14 +37,13 @@ from collections import defaultdict
 
 from model_profiles import (
     ModelProfile,
-    checked_anchor_indices,
-    choose_anchor,
-    configure_anchor_profile,
     get_profile,
     infer_profile,
+    last_kernel_end,
     layer_label,
     normalize_compress_ratios,
     normalize_model_config,
+    resolve_layer_trace,
     select_gpu,
 )
 
@@ -117,7 +116,7 @@ def get_layer_kernels(
             args = k.get("args", {})
             result.append(
                 {
-                    "idx": j,
+                    "idx": k.get("_pipeline_kernel_index", j),
                     "half": half_label,
                     "name": k.get("name", ""),
                     "ts": k.get("ts", 0),
@@ -396,7 +395,7 @@ def json_output_payload(
     total_dur = sum(k["dur"] for k in kernels)
     cr = compress_ratios[layer_id] if layer_id < len(compress_ratios) else -1
     wall_start = kernels[0]["ts"] if kernels else 0
-    wall_end = (kernels[-1]["ts"] + kernels[-1]["dur"]) if kernels else 0
+    wall_end = last_kernel_end(kernels) if kernels else 0
 
     # Per-kernel detail, ranked by hotness.
     kernel_list = []
@@ -553,17 +552,20 @@ def main():
     else:
         profile = infer_profile(config)
 
-    # Determine anchor kernel
-    anchor_kernel = args.anchor_kernel or choose_anchor(gpu, profile)
-    profile = configure_anchor_profile(profile, anchor_kernel, args.blocks_per_layer)
     compress_ratios = get_compress_ratios(config)
     num_hash_layers = config.get("num_hash_layers", 0)
     num_layers = args.num_layers or config.get("num_hidden_layers")
     if not num_layers or num_layers < 1:
         raise ValueError("Verified layer count required: pass --num-layers or --config")
 
-    anchor_indices = checked_anchor_indices(
-        gpu, anchor_kernel, num_layers, profile.blocks_per_layer, args.anchor_offset
+    gpu, anchor_indices, profile, anchor_kernel = resolve_layer_trace(
+        gpu,
+        profile,
+        config,
+        num_layers,
+        args.anchor_kernel,
+        args.blocks_per_layer,
+        args.anchor_offset,
     )
 
     cr = compress_ratios[args.layer] if args.layer < len(compress_ratios) else -1

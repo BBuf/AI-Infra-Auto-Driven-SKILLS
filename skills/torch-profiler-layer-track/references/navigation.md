@@ -104,13 +104,10 @@ the helper fails before writing output. It never changes `ts` or `dur` to fit.
 Select a useful smaller time range or retain the original stream view in that
 case; disclose any selection. Preserve concurrent work in the selected range.
 
-One synthetic lane can contain several original streams, and one original
-stream can span several synthetic lanes. Click a kernel and inspect
-`args.stream` or `args._compact_gpu_track.tid` for the original identity.
-The compaction report gives the original stream count (including copy streams)
-and the kernel-only count separately. GPU flow endpoints follow their original
-activity to its new lane; ambiguous endpoints are rejected. CUDA Graph flows
-already lacking a matching CPU launch in the source are not reconstructed.
+One synthetic lane can contain work from several recorded streams, and one
+recorded stream can span several synthetic lanes. Each activity group reports
+`source_tracks` (distinct input TIDs), `original_streams` (including copies)
+and `original_kernel_streams`. These counts refer to the selected PID/device.
 
 `gpu_user_annotation` scopes retain their names/timing/provenance in a separate
 auxiliary process. Expand `GPU scopes (original PID ...)` when needed; these
@@ -140,6 +137,38 @@ source array in order, and non-event top-level metadata must match. When using
 the combined annotation command, first compare to the annotated intermediate;
 its original-event prefix must equal the raw source. This checks preservation
 without asserting that the generated lanes are real CUDA streams.
+
+### PyTorch CUDA graph display lanes
+
+PyTorch's Python exporter can place graphed work on named display lanes before
+this tool reads it. With `graph_lanes="all"`, a moved kernel or copy carries its
+display lane in both `tid` and `args.stream` and its recorded hardware stream in
+`args.original_stream`. With `graph_lanes="none"`, `args.annotated_stream` can
+name a requested lane while the recorded stream stays in `args.stream`. To
+resolve stream identity, the report reads `original_stream`, then `stream`,
+then the input TID for traces lacking stream metadata. The compaction
+provenance records placement in the actual input file. [PyTorch exporter](https://github.com/pytorch/pytorch/blob/5956ee9f0ec33c6a7b63afe13d213437df0444c4/torch/profiler/_chrome_trace_export.py#L373-L404)
+
+Kineto writes a CUDA `ac2g` endpoint at its activity's timestamp and uses the
+CUPTI correlation ID as its flow ID. Compaction first tries to match that ID
+at the endpoint timestamp, then inside an activity already running on the
+same input track. Conflicting IDs and unresolved ties fail before writing a
+trace. Older activities without correlation metadata can still match a unique
+start or enclosing interval. Check imported arrows against
+the recorded correlation on each end. Overlapping slices on a source display
+track can cause Perfetto to attach a flow to another enclosing slice. [Kineto correlation ID](https://github.com/pytorch/kineto/blob/ae1f4eb2db483b0e31952566d6b834f339501dcf/libkineto/src/CuptiActivity.h#L65-L70) · [Kineto flow endpoint](https://github.com/pytorch/kineto/blob/ae1f4eb2db483b0e31952566d6b834f339501dcf/libkineto/src/output_json.cpp#L1025-L1046)
+
+```sql
+SELECT COUNT(*) AS checked, SUM(src.corr != dst.corr) AS mismatched
+FROM flow
+JOIN (SELECT id, EXTRACT_ARG(arg_set_id, 'args.correlation') AS corr
+      FROM slice WHERE category IN ('cuda_runtime', 'cuda_driver')) src
+  ON src.id = flow.slice_out
+JOIN (SELECT id, EXTRACT_ARG(arg_set_id, 'args.correlation') AS corr
+      FROM slice WHERE category IN ('kernel', 'gpu_memcpy', 'gpu_memset')) dst
+  ON dst.id = flow.slice_in
+WHERE src.corr IS NOT NULL AND dst.corr IS NOT NULL;
+```
 
 ## Browser viewing and screenshots
 

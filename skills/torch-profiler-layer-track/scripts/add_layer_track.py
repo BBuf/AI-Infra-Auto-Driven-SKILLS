@@ -36,6 +36,15 @@ def finite_time(value):
     return isinstance(value, (int, float)) and math.isfinite(value)
 
 
+def recorded_stream(event):
+    """Resolve a hardware stream even if PyTorch exported CUDA graph display lanes."""
+    args = event.get("args", {})
+    for field in ("original_stream", "stream"):
+        if args.get(field) is not None:
+            return args[field]
+    return event.get("tid")
+
+
 def annotate(
     document,
     *,
@@ -183,6 +192,7 @@ def annotate(
             "anchor_index": global_index,
             "anchor_name": anchor["name"],
             "anchor_tid": anchor.get("tid"),
+            "anchor_stream": recorded_stream(anchor),
             "start_us": anchor["ts"],
             "end_us": end,
             "guide_start_us": guide_start,

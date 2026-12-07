@@ -57,6 +57,30 @@ The [MiniCPM5-1B B300 run](../skills/llm-serving-auto-benchmark/references/paire
 exercised stage selection on native SGLang exports and records the corresponding
 token comparison, request timings and task scores.
 
+### Layer boundaries and CUDA graph display lanes
+
+In the SGLang Llama path the first input norm starts the residual stream,
+attention and FFN each have a norm boundary, and the model applies a final
+norm after the decoder loop. In the captured unquantized MiniCPM5-1B path
+this yields one plain norm followed by 48 fused add-norms per 24-layer pass.
+Use the last fused norm as the end of the stack. In the B300 EXTEND and
+DECODE files this separates 96 layer intervals across four passes from
+sampling and other model-level work. Compiled or quantized variants need
+their own verified anchor sequence.
+[Decoder stages](https://github.com/sgl-project/sglang/blob/32e022c79f5d6bb8e0267781dd52f13e18b65dd4/python/sglang/srt/models/llama.py#L412-L426),
+[decoder loop and final norm](https://github.com/sgl-project/sglang/blob/32e022c79f5d6bb8e0267781dd52f13e18b65dd4/python/sglang/srt/models/llama.py#L498-L513)
+and [CUDA norm modes](https://github.com/sgl-project/sglang/blob/32e022c79f5d6bb8e0267781dd52f13e18b65dd4/python/sglang/kernels/jit/csrc/elementwise/rmsnorm.cuh#L20-L27).
+
+PyTorch’s `graph_lanes="all"` can place kernels from different hardware
+streams on the same display track. The exporter sets both `tid` and
+`args.stream` to the display lane and records the hardware stream in
+`args.original_stream`. Use that field for stream counts and overlap.
+Kineto CUDA `ac2g` flow IDs are CUPTI correlation IDs. Check the ID on the
+candidate device activity before moving a flow endpoint between tracks.
+[PyTorch graph lane layout](https://github.com/pytorch/pytorch/blob/5956ee9f0ec33c6a7b63afe13d213437df0444c4/torch/profiler/_chrome_trace_export.py#L378-L403),
+[Kineto CUDA activity IDs](https://github.com/pytorch/kineto/blob/ae1f4eb2db483b0e31952566d6b834f339501dcf/libkineto/src/CuptiActivity.h#L65-L70)
+and [flow endpoint writer](https://github.com/pytorch/kineto/blob/ae1f4eb2db483b0e31952566d6b834f339501dcf/libkineto/src/output_json.cpp#L1025-L1046).
+
 ## Profiler control and output
 
 | Framework | Current contract | Capture consequence |
@@ -207,6 +231,20 @@ Use the concrete producer and selector when diagnosing DSA/V4.1 traces:
   latency from the actual accepted-token count.
 
 ## Memory sizing
+
+SGLang logs the scheduler token pool, running-request limit and model context
+length together. vLLM logs non-default CLI arguments as a dictionary that
+can contain config objects. The scheduler sizes its runner with `max_num_seqs`
+and uses that count for admission unless `max_num_active_seqs` lowers it. One full-length request consumes whole blocks
+across device groups. When host groups apply, the smaller pool limit
+determines the reported concurrency and equivalent tokens. Use the scheduler
+limit for resident sequences and the context limit for each request. Retain
+the logged KV ratio as evidence at the configured model length.
+[SGLang scheduler limits](https://github.com/sgl-project/sglang/blob/32e022c79f5d6bb8e0267781dd52f13e18b65dd4/python/sglang/srt/managers/scheduler.py#L1439-L1445),
+[vLLM startup arguments](https://github.com/vllm-project/vllm/blob/d83ffa9bd374e69ce77d5767480d5c2f77085ecb/vllm/entrypoints/common/startup.py#L67-L96),
+[scheduler cap](https://github.com/vllm-project/vllm/blob/d83ffa9bd374e69ce77d5767480d5c2f77085ecb/vllm/v1/core/sched/scheduler.py#L149-L157),
+[KV group limits](https://github.com/vllm-project/vllm/blob/d83ffa9bd374e69ce77d5767480d5c2f77085ecb/vllm/v1/core/kv_cache_utils.py#L1148-L1171)
+and [pool labels](https://github.com/vllm-project/vllm/blob/d83ffa9bd374e69ce77d5767480d5c2f77085ecb/vllm/v1/core/kv_cache_utils.py#L1191-L1225).
 
 [KV sizing](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/mem_cache/kv_cache_configurator.py)
 reserves `pre_model_load_memory * (1 - mem_fraction_static)`, subtracting it

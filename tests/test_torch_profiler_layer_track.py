@@ -130,6 +130,26 @@ def test_requires_rank_selection_and_ignores_other_rank():
     assert kernel("anchor", 100, pid=8) in result["traceEvents"]
 
 
+def test_anchor_report_distinguishes_graph_lane_from_recorded_stream():
+    events = [kernel("anchor", 100, tid=7), kernel("anchor", 200, tid=7)]
+    events[0]["args"] = {"stream": 7, "original_stream": 0}
+    events[1]["args"] = {"stream": 7, "original_stream": None, "annotated_stream": 24}
+    view, report = track.annotate(
+        events,
+        anchor_regex="^anchor$",
+        num_layers=2,
+        anchor_offset=0,
+        passes=1,
+        phase="decode",
+        evidence="two verified per-layer anchors",
+    )
+    assert view[:2] == events
+    assert [(row["anchor_tid"], row["anchor_stream"]) for row in report["layers"]] == [
+        (7, 0),
+        (7, 7),
+    ]
+
+
 def test_multiple_devices_in_one_pid_need_selection():
     original = fixture_trace()
     kernels = [e for e in original["traceEvents"] if e.get("cat") == "kernel"]

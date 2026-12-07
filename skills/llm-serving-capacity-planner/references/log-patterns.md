@@ -93,7 +93,7 @@ Extracts: max_total_num_tokens, chunked_prefill_size, max_prefill_tokens, max_ru
 Key semantics:
 - `max_total_num_tokens`: total token capacity across all requests (determines max concurrency)
 - `max_running_requests`: scheduler limit on concurrent requests
-- Max concurrent requests = `min(max_total_num_tokens / tokens_per_request, max_running_requests)`
+- `context_len` bounds one sequence. Add prompt and requested output tokens. Totals above a known context length yield zero. Within that limit, estimate simultaneous resident requests with `min(max_total_num_tokens // tokens_per_request, max_running_requests)`. A sequence at the boundary can fit this size estimate. Actual input validation and output reservations depend on the runtime.
 
 ## Memory Decomposition Logic
 
@@ -129,7 +129,7 @@ Expected format (from `nvidia-smi --query-gpu=index,memory.used,memory.free --fo
 ...
 ```
 
-This provides per-rank memory comparison, useful for identifying uneven distribution.
+Use the selected rank’s used and free memory to recover its usable total. With an unrecognized GPU and only a pre-load free-memory reading, the total and pre-load framework overhead are unknown.
 
 ## vLLM Patterns
 
@@ -148,8 +148,32 @@ Maximum concurrency for 8,192 tokens per request: 192.00x
 ```
 
 The analyzer records initial/requested memory, model-loading memory, available
-KV-cache memory, CUDA-graph memory, total GPU KV tokens, the model length used
-for vLLM's calculation, and its reported theoretical concurrency.
+KV-cache memory, CUDA-graph memory, the scope of the KV pools, equivalent
+tokens at the configured model length, and vLLM's reported KV concurrency.
+The JSON field `vllm.gpu_kv_cache_tokens` keeps its historical name. Read
+`vllm.kv_capacity_scope` for the device or device-plus-host label. The GiB
+measurements come from the GPU worker.
+
+On a B300 vLLM run with a 512-token context, the cache held 3,334,144
+equivalent tokens and the log printed `6512.00x`. The same startup's
+`non-default args` contained both `max_num_seqs=4` and a `ProfilerConfig(...)`
+object. The scheduler capped the estimate at four sequences. A 513-token
+request exceeds this context.
+
+Newer vLLM can log an explicit `max_num_active_seqs` as well. This sets the
+RUNNING admission cap. Without an override, admission uses the runner's
+`max_num_seqs`. If neither is logged, the report leaves the request limit
+unknown. [Config and slot semantics](https://github.com/vllm-project/vllm/blob/d83ffa9bd374e69ce77d5767480d5c2f77085ecb/vllm/config/scheduler.py#L68-L80)
+and [waiting queue admission](https://github.com/vllm-project/vllm/blob/d83ffa9bd374e69ce77d5767480d5c2f77085ecb/vllm/v1/core/sched/scheduler.py#L1120-L1129).
+
+Current vLLM sums the whole blocks one full-length request needs across
+device groups. If host-resident groups are present, the tighter of the two
+pool limits determines capacity. Multiplying that ratio by the configured
+model length gives the logged equivalent tokens. Dividing by a shorter
+request length extrapolates across different block shapes. Measure the
+actual workload for an attainable concurrency or throughput figure.
+[KV group calculation](https://github.com/vllm-project/vllm/blob/d83ffa9bd374e69ce77d5767480d5c2f77085ecb/vllm/v1/core/kv_cache_utils.py#L1148-L1171)
+and [capacity log](https://github.com/vllm-project/vllm/blob/d83ffa9bd374e69ce77d5767480d5c2f77085ecb/vllm/v1/core/kv_cache_utils.py#L1191-L1225).
 
 vLLM and SGLang do not expose identical checkpoints. A missing vLLM field is
 reported as unknown; the analyzer does not synthesize
@@ -182,7 +206,7 @@ remains unknown rather than being assigned to a fabricated category.
 - Prefix tags are optional, e.g. `[time]` on one GPU or `[time DP0 PP0 ATTN_CP0 MOE_DP0 TP0 EP0]`. Extract TP independently of tag order.
 
 vLLM INFO exposes `Free memory on device (F/T GiB) on startup. Desired GPU memory utilization is (U, R GiB). Actual usage is C GiB for consumed memory (weights + non-torch), P GiB for peak activation, and G GiB for CUDAGraph memory. ... Current kv cache memory in use is K GiB.` Prefer T or measured `nvidia-smi` totals over marketing GB.
-The explicit `kv_cache_memory_bytes` path instead logs reserved KV bytes and skips profiling. The old initial-free line requires DEBUG. `<device> KV cache size` is device-dependent. Its maximum-concurrency figure is capacity at max length, not the scheduler cap: only use logged `non-default args: {'max_num_seqs': N}` as a request limit; otherwise report it unknown.
+The explicit `kv_cache_memory_bytes` path instead logs reserved KV bytes and skips profiling. The old initial-free line requires DEBUG.
 
 MLA stores one latent plus RoPE key: `layers * (kv_lora_rank + qk_rope_head_dim) * dtype_bytes` per GPU, with replicated latent. FP4 payload is 0.5 bytes/element, excluding scales, padding and packing overhead. DSV4 compressed pools require logged sizing, which includes physical page padding (#41091).
 
