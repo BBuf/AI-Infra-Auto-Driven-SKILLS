@@ -237,6 +237,9 @@ def write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
         "total_token_throughput",
         "p50_e2e_ms",
         "p99_e2e_ms",
+        "mean_itl_ms",
+        "p50_itl_ms",
+        "p99_itl_ms",
     )
     fields = [
         "framework",

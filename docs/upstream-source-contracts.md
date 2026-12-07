@@ -102,6 +102,11 @@ separately from the framework that served the requests.
 · [vLLM result export](https://github.com/vllm-project/vllm/blob/4064369ebcca527d8a38bffc38090d50cd81561b/vllm/benchmarks/serve.py#L1392-L1525)
 · [Field mapping and replay command](../skills/llm-serving-auto-benchmark/references/result-schema.md).
 
+Streaming requests can deliver several tokens in a single chunk. Both clients
+emit zeros for an empty inter-token latency distribution. Keep measured ITL
+separate from per-request TPOT; omit an all-zero summary when it gives no
+evidence of a measured interval. [SGLang collection](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/benchmark/serving.py#L1176-L1186) · [vLLM summary](https://github.com/vllm-project/vllm/blob/6c22c50e23c20b2fe80ee912246b2e1a377a91ec/vllm/benchmarks/serve.py#L822-L832).
+
 The December 7 SGLang client reads the first decode worker's acceptance
 length from the final server-info snapshot, or the first worker for a
 colocated server. vLLM reads server counters before and after the run. With
