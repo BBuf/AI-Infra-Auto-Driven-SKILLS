@@ -126,6 +126,7 @@ def main():
         ):
             fid = os.path.basename(p)[:-5]
             mapping[fid] = str(int(fid[:2]) + 1)
+    edits = []
     for fid, n in mapping.items():
         n = int(n)
         if n not in ref or n not in cur:
@@ -146,10 +147,11 @@ def main():
                 count=1,
             )
         else:
-            m = re.search(r"\n([ \t]*)window\.__timelines\[([^\]]+)\]\s*=\s*tl;", s)
+            m = re.search(
+                r"(?m)(?:^|(?<=;))([ \t]*)window\.__timelines\[([^\]]+)\]\s*=\s*tl;", s
+            )
             if not m:
-                print(f"skip {fid}: no `window.__timelines[...] = tl;` registration")
-                continue
+                ap.error(f"{fid}: no `window.__timelines[...] = tl;` registration")
             s = (
                 s[: m.start()]
                 + WRAP.format(ind=m.group(1), warp=json.dumps(warp), key=m.group(2))
@@ -158,9 +160,14 @@ def main():
         s = re.sub(
             r'data-duration="[\d.]+"', f'data-duration="{round(nn + 0.5, 3)}"', s
         )
-        with open(p, "w") as f:
+        edits.append(
+            (p, s, f"✓ {fid}: {ref[n]['duration_s']}s → {nn}s, {len(warp)} anchors")
+        )
+    # Validate every voiced frame before replacing any of the timelines.
+    for p, s, message in edits:
+        with open(p, "w", encoding="utf-8") as f:
             f.write(s)
-        print(f"✓ {fid}: {ref[n]['duration_s']}s → {nn}s, {len(warp)} anchors")
+        print(message)
 
 
 if __name__ == "__main__":

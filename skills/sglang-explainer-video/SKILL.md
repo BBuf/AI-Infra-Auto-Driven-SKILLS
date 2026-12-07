@@ -203,6 +203,8 @@ Print the timings for Step 5:
 python3 -c "import json;[print(v['frame'],v['duration_s'],' | '.join(f\"{w['text']}@{w['start']}\" for w in v['words'])) for v in json.load(open('$P/audio_meta.json'))['voices']]"
 ```
 
+When retiming, check that every voiced storyboard frame is listed in the output. A missing timeline registration reports the frame ID before the tool writes the batch.
+
 **Keep `audio_meta.built.json`.** edge-tts takes are not bit-identical; frames are cued to this take.
 
 ## 5. Visual design (Step 4 of pr-to-video)
