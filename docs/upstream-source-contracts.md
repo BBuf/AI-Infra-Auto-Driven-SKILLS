@@ -323,6 +323,14 @@ GPU events, actual phases, ranks and warmup. Read from a shared mount or copy
 artifacts back explicitly; never substitute an older trace. Keep all ranks
 for collective/skew diagnosis.
 
+Mistral-7B v0.1 has a 4,096-token attention window on every decoder layer.
+In v0.3 the window is null and the model uses a full causal mask. The
+simulator applies that distinction when a decode context or chunked prefill
+crosses the window.
+[v0.1 config](https://huggingface.co/mistralai/Mistral-7B-v0.1/blob/27d67f1b5f57dc0953326b2601d68371d40ea8da/config.json)
+· [v0.3 config](https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/caa1feb0e54d415e2df31207e5f4e273e33509b1/config.json)
+· [Mistral mask selection](https://github.com/huggingface/transformers/blob/b11ef225d51d27a4638f58061ba2c5a26b0a43d2/src/transformers/models/mistral/modeling_mistral.py#L348-L364).
+
 Shape-based FLOPs for ATen matmul use the broadcast output batch and promote
 vector operands to one row or column. For addmm and baddbmm, use the two
 matrix arguments following the bias. Linear stores its weight as output by

@@ -791,6 +791,18 @@ class TestRefreshCorrectness(unittest.TestCase):
         r=sim.simulate(v4,'v4',1,128,1,1,1,'b200','bf16')
         self.assertEqual(r.embed_flops,2*v4['hidden_size']*v4['vocab_size'])
 
+    def test_mistral_window_limits_visible_pairs_in_decode_and_prefill(self):
+        sim = load_simulator()
+        index = sim.load_json(sim.CONFIG_INDEX)
+        for version, window in (("v0.1", 4096), ("v0.3", None)):
+            cfg = sim.resolve_model(f"mistralai/Mistral-7B-{version}", index)
+            for length, prefix in ((1, 8192), (4, 4094)):
+                positions = [prefix] if length == 1 else range(prefix + 1, prefix + length + 1)
+                expected = sum(min(n, window) if window else n for n in positions)
+                ops = {op.name: op for op in sim.build_layer_ops(cfg, 1, length, 1, 1, context_len=prefix)}
+                for name in ("attn_score", "attn_v"):
+                    self.assertEqual(ops[name].flops, 2 * 32 * 128 * expected)
+
     def test_csa2_counts_per_query_groups_and_keeps_owner_roles_separate(self):
         sim = load_simulator()
         cfg = json.loads(CONFIG_INDEX.read_text())["deepseek-v4.1-flash"]

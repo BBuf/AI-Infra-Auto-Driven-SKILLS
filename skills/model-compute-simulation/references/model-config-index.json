@@ -2706,5 +2706,35 @@
     "model_type": "qwen3_5_moe_text",
     "attn_output_gate": true,
     "linear_num_value_heads": 32
+  },
+  "mistral-7b-v0.1": {
+    "display_name": "Mistral-7B-v0.1",
+    "hf_config_source": "mistralai/Mistral-7B-v0.1",
+    "hf_config_revision": "27d67f1b5f57dc0953326b2601d68371d40ea8da",
+    "model_type": "mistral",
+    "num_hidden_layers": 32,
+    "hidden_size": 4096,
+    "num_attention_heads": 32,
+    "num_key_value_heads": 8,
+    "intermediate_size": 14336,
+    "vocab_size": 32000,
+    "sliding_window": 4096,
+    "attention_type": "gqa",
+    "moe": false
+  },
+  "mistral-7b-v0.3": {
+    "display_name": "Mistral-7B-v0.3",
+    "hf_config_source": "mistralai/Mistral-7B-v0.3",
+    "hf_config_revision": "caa1feb0e54d415e2df31207e5f4e273e33509b1",
+    "model_type": "mistral",
+    "num_hidden_layers": 32,
+    "hidden_size": 4096,
+    "num_attention_heads": 32,
+    "num_key_value_heads": 8,
+    "intermediate_size": 14336,
+    "vocab_size": 32768,
+    "sliding_window": null,
+    "attention_type": "gqa",
+    "moe": false
   }
 }

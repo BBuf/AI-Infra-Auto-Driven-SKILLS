@@ -326,7 +326,11 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
     is_moe = _layer_moe(cfg, layer_idx)
     if block:
         is_moe = block == "moe"
-    window = cfg.get("sliding_window") if typ == "sliding_attention" else None
+    # Mistral-7B uses one mask configuration for all decoder layers.
+    sliding = typ == "sliding_attention" or (
+        not lt and cfg.get("model_type") == "mistral"
+    )
+    window = cfg.get("sliding_window") if sliding else None
     if typ == "sliding_attention":
         nh = cfg.get("swa_num_attention_heads", nh)
         nk = cfg.get("swa_num_key_value_heads", nk)
