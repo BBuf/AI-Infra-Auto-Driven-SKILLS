@@ -2,6 +2,8 @@
 
 ## 2026-12-07 人工审阅的服务端改动
 
+对照 GB300 上的 Flash NVFP4 结果时，先看每端 worker 占几个 rank。[ModelingV2 改动](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) 针对各自部署角色，支持 2、8 或 32 个 rank 的特定布局。[跨节点压测](https://github.com/NVIDIA/TensorRT-LLM/pull/22971) 的每端各占四个 rank，检查取消覆盖并在压测后继续跑 GSM8K。下方两张 PR 卡分别列出路由条件和验收口径。
+
 ### 加载时检查 CSA2 候选块的消费端
 
 部分 V4.1 权重由一个索引层先选出候选块，后续索引层只对这些块打分。设备或 DeepGEMM 构建缺少对应实现时，这条执行路径无法运行。[TRT-LLM #23345](https://github.com/NVIDIA/TensorRT-LLM/pull/23345) 同时改了模型支持表和加载逻辑。2026-12-04 10:33 UTC 合并，2 个文件，+23/−34。已读完 105 行 diff，涉及 `modeling_deepseekv41.py` 和 `docs/source/models/supported-models.md`。
@@ -34,46 +36,93 @@ for tactic in {_bf16_tactic(m, n, k) for m in rows if 1 <= m <= max_m}:
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `tensorrt_llm/_torch/configs/deepseek_v41.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22414](https://github.com/NVIDIA/TensorRT-LLM/pull/22414), [#22866](https://github.com/NVIDIA/TensorRT-LLM/pull/22866) |
-| `tensorrt_llm/_torch/models/deepseek_v41_processor.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438) |
-| `tensorrt_llm/_torch/models/deepseek_v41_vision.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21052](https://github.com/NVIDIA/TensorRT-LLM/pull/21052) |
-| `tensorrt_llm/_torch/models/deepseekv41_decoder_graph.py` | [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22866](https://github.com/NVIDIA/TensorRT-LLM/pull/22866) |
-| `tensorrt_llm/_torch/models/modeling_deepseekv41.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22355](https://github.com/NVIDIA/TensorRT-LLM/pull/22355), [#22360](https://github.com/NVIDIA/TensorRT-LLM/pull/22360), [#22363](https://github.com/NVIDIA/TensorRT-LLM/pull/22363), [#22364](https://github.com/NVIDIA/TensorRT-LLM/pull/22364), [#22367](https://github.com/NVIDIA/TensorRT-LLM/pull/22367), [#22368](https://github.com/NVIDIA/TensorRT-LLM/pull/22368), [#22370](https://github.com/NVIDIA/TensorRT-LLM/pull/22370), [#22414](https://github.com/NVIDIA/TensorRT-LLM/pull/22414), [#22694](https://github.com/NVIDIA/TensorRT-LLM/pull/22694), [#22866](https://github.com/NVIDIA/TensorRT-LLM/pull/22866), ... (14 total) |
-| `tensorrt_llm/_torch/models/modeling_deepseekv41_multimodal.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#20802](https://github.com/NVIDIA/TensorRT-LLM/pull/20802), [#21052](https://github.com/NVIDIA/TensorRT-LLM/pull/21052), [#21333](https://github.com/NVIDIA/TensorRT-LLM/pull/21333), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438) |
-| `tensorrt_llm/_torch/models/modeling_dspark_v41.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#20071](https://github.com/NVIDIA/TensorRT-LLM/pull/20071), [#20078](https://github.com/NVIDIA/TensorRT-LLM/pull/20078), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#21778](https://github.com/NVIDIA/TensorRT-LLM/pull/21778), [#21976](https://github.com/NVIDIA/TensorRT-LLM/pull/21976), [#22866](https://github.com/NVIDIA/TensorRT-LLM/pull/22866) |
-| `tensorrt_llm/_torch/speculative/dspark_v41.py` | [#22866](https://github.com/NVIDIA/TensorRT-LLM/pull/22866) |
-| `tensorrt_llm/serve/extensions/deepseek_v41.py` | [#21104](https://github.com/NVIDIA/TensorRT-LLM/pull/21104) |
-| `tensorrt_llm/serve/tool_parser/deepseekv41_parser.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727) |
-| `tensorrt_llm/tokenizer/deepseek_v41/__init__.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727) |
-| `tensorrt_llm/tokenizer/deepseek_v41/tokenizer.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21051](https://github.com/NVIDIA/TensorRT-LLM/pull/21051), [#21053](https://github.com/NVIDIA/TensorRT-LLM/pull/21053), [#21104](https://github.com/NVIDIA/TensorRT-LLM/pull/21104) |
-| `tests/integration/defs/deepseek_v41_gsm8k.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727) |
-| `tests/integration/defs/deepseek_v41_serving.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22336](https://github.com/NVIDIA/TensorRT-LLM/pull/22336) |
-| `tests/integration/defs/test_deepseek_v41_ced.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22336](https://github.com/NVIDIA/TensorRT-LLM/pull/22336) |
-| `tests/scripts/perf-sanity/aggregated/deepseek_v41_flash_grace_blackwell.yaml` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21080](https://github.com/NVIDIA/TensorRT-LLM/pull/21080) |
-| `tests/scripts/perf-sanity/aggregated/gb300_deepseek_v41_flash_nvfp4_grace_blackwell.yaml` | [#20680](https://github.com/NVIDIA/TensorRT-LLM/pull/20680) |
-| `tests/unittest/_torch/modeling/_deepseek_v41_test_utils.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438) |
-| `tests/unittest/_torch/modeling/test_deepseek_v41_ced.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22006](https://github.com/NVIDIA/TensorRT-LLM/pull/22006), [#22656](https://github.com/NVIDIA/TensorRT-LLM/pull/22656) |
-| `tests/unittest/_torch/modeling/test_deepseek_v41_decoder_global.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438) |
-| `tests/unittest/_torch/modeling/test_deepseek_v41_encoder_replay.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22006](https://github.com/NVIDIA/TensorRT-LLM/pull/22006), [#22352](https://github.com/NVIDIA/TensorRT-LLM/pull/22352) |
-| `tests/unittest/_torch/modeling/test_deepseek_v41_multimodal.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#20391](https://github.com/NVIDIA/TensorRT-LLM/pull/20391), [#21052](https://github.com/NVIDIA/TensorRT-LLM/pull/21052), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438) |
-| `tests/unittest/_torch/modeling/test_deepseek_v41_multimodal_backbone.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#22006](https://github.com/NVIDIA/TensorRT-LLM/pull/22006) |
-| `tests/unittest/_torch/modeling/test_deepseek_v41_snapshots.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21088](https://github.com/NVIDIA/TensorRT-LLM/pull/21088), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22006](https://github.com/NVIDIA/TensorRT-LLM/pull/22006), [#22352](https://github.com/NVIDIA/TensorRT-LLM/pull/22352) |
-| `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#20134](https://github.com/NVIDIA/TensorRT-LLM/pull/20134), [#20769](https://github.com/NVIDIA/TensorRT-LLM/pull/20769), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22022](https://github.com/NVIDIA/TensorRT-LLM/pull/22022), [#22355](https://github.com/NVIDIA/TensorRT-LLM/pull/22355), [#22694](https://github.com/NVIDIA/TensorRT-LLM/pull/22694) |
-| `tests/unittest/_torch/modeling/test_modeling_deepseekv41_multimodal.py` | [#21063](https://github.com/NVIDIA/TensorRT-LLM/pull/21063) |
-| `tests/unittest/_torch/moe/test_deepseek_v41_parallel_moe.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438) |
-| `tests/unittest/_torch/moe/test_deepseek_v41_shared_moe.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#20232](https://github.com/NVIDIA/TensorRT-LLM/pull/20232), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#23330](https://github.com/NVIDIA/TensorRT-LLM/pull/23330) |
-| `tests/unittest/_torch/multi_gpu/test_deepseek_v41_attention_dp.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22352](https://github.com/NVIDIA/TensorRT-LLM/pull/22352), [#22364](https://github.com/NVIDIA/TensorRT-LLM/pull/22364), [#22414](https://github.com/NVIDIA/TensorRT-LLM/pull/22414), [#22656](https://github.com/NVIDIA/TensorRT-LLM/pull/22656), [#22866](https://github.com/NVIDIA/TensorRT-LLM/pull/22866) |
-| `tests/unittest/_torch/speculative/hw_agnostic/test_dspark_v41.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#20071](https://github.com/NVIDIA/TensorRT-LLM/pull/20071), [#21067](https://github.com/NVIDIA/TensorRT-LLM/pull/21067), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#21778](https://github.com/NVIDIA/TensorRT-LLM/pull/21778), [#21976](https://github.com/NVIDIA/TensorRT-LLM/pull/21976), [#22656](https://github.com/NVIDIA/TensorRT-LLM/pull/22656), [#22866](https://github.com/NVIDIA/TensorRT-LLM/pull/22866) |
-| `tests/unittest/_torch/speculative/hw_agnostic/test_dspark_v41_pages.py` | [#22866](https://github.com/NVIDIA/TensorRT-LLM/pull/22866) |
-| `tests/unittest/llmapi/apps/test_responses_deepseek_v41_namespaces.py` | [#21104](https://github.com/NVIDIA/TensorRT-LLM/pull/21104) |
-| `tests/unittest/llmapi/test_deepseek_v41_tokenizer.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21051](https://github.com/NVIDIA/TensorRT-LLM/pull/21051), [#21053](https://github.com/NVIDIA/TensorRT-LLM/pull/21053), [#21104](https://github.com/NVIDIA/TensorRT-LLM/pull/21104) |
-| `tests/unittest/others/test_deepseek_v41_gsm8k.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/common.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/engram_hash.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/a2a_experts.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/attention.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/megamoe.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/modeling.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/attention/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/attention/csa2_gen_fmha.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/attention/csa2_rms_norm_mxfp8.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/engram/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/engram/engram_adp_exchange.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/cute_dsl_megamoe_nvfp4.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_expert_slots.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_pack_experts.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_placement.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_shared_expert.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_stage_inputs.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_workspace.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/residual/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/residual/hc_collapse.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/residual/hc_lagged_coefficients.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/weights.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/attention.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/modeling.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/attention/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/attention/csa2_compress_decode.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/engram/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/engram/engram_packed.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/moe/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/moe/cute_dsl_moe_nvfp4.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/prefill_graphs.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/weights.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/attention.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/modeling.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/attention/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/attention/csa2_logits_schedule.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/attention/csa2_q_norm.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/attention/csa2_staged_context.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/engram/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/engram/engram_ll_allgather.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/engram/engram_ll_allgather_pair.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/moe/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/moe/dsv4_route_tables.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/moe/shared_expert_lowm.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/weights.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/image_input.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/limits.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/loaders.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/activation/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/activation/clamped_swiglu.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_bf16_lowm_proj.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_chunk_window.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_compress.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_compressor.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_consumer_schedule.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_decoder_replay.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_indexer.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_indexer_candidates.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_indexer_decode.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_indexer_descriptors.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_indexer_packed.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_indexer_split_row.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_mxfp8_linear.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_o_projection.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_pack_rows.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_query_gemm_rope.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_rope.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_rows_io.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_shared_stage.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| ... | 163 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d)（2026-12-07）
-- git 追溯 PR 数: 39
+- Git 时间线核对至 [ac7dba0aa5d9](https://github.com/NVIDIA/TensorRT-LLM/commit/ac7dba0aa5d926856e19a5d4416b4c116486420f)（2026-12-07）
+- git 追溯 PR 数: 41
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 39
+- 当前文档总 PR 数: 41
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -120,6 +169,8 @@ for tactic in {_bf16_tactic(m, n, k) for m in rows if 1 <= m <= max_m}:
 | 2026-12-04 | [#22880](https://github.com/NVIDIA/TensorRT-LLM/pull/22880) | merged | [https://nvbugs/7144939][fix] DeepSeek-V4.1: compile row-count-specialized kernels during warmup | `tensorrt_llm/_torch/models/modeling_deepseekv41.py` |
 | 2026-12-04 | [#23345](https://github.com/NVIDIA/TensorRT-LLM/pull/23345) | merged | [https://nvbugs/7191154][docs] Clarify support for DS v4.1 Flash | `tensorrt_llm/_torch/models/modeling_deepseekv41.py` |
 | 2026-12-05 | [#23330](https://github.com/NVIDIA/TensorRT-LLM/pull/23330) | merged | [https://nvbugs/7191627][fix] Restrict CuteDSL NVFP4 FC1 output zeroing to dense all-to-all layouts | `tests/unittest/_torch/moe/test_deepseek_v41_shared_moe.py`, `tensorrt_llm/_torch/moe/fused_moe/cutedsl/grouped_gemm/nvfp4.py`, `tensorrt_llm/_torch/moe/fused_moe/communication/deep_ep.py` |
+| 2026-12-07 | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) | merged | [TRTLLM-18168][feat] DeepSeek-V4.1: Flash NVFP4 modeling_v2 targets | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/modeling.py` |
+| 2026-12-07 | [#22971](https://github.com/NVIDIA/TensorRT-LLM/pull/22971) | merged | [TRTLLM-18337][test] Add multi-node DeepSeek V4.1 Flash stress coverage | `tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml`, `tests/integration/defs/deepseek_v41_gsm8k.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1500,6 +1551,48 @@ diff -- tensorrt_llm/_torch/moe/fused_moe/communication/deep_ep.py
   - tests: `tests/unittest/_torch/moe/test_deepseek_v41_shared_moe.py` modified +36/-0
   - runtime: `tensorrt_llm/_torch/moe/fused_moe/cutedsl/grouped_gemm/nvfp4.py` modified +46/-3; `tensorrt_llm/_torch/moe/fused_moe/communication/deep_ep.py` modified +6/-2; `tensorrt_llm/_torch/moe/fused_moe/communication/base.py` modified +4/-0; `tensorrt_llm/_torch/moe/fused_moe/impl_contract.py` modified +3/-0; `tensorrt_llm/_torch/moe/fused_moe/moe_scheduler.py` modified +1/-0
 - 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/moe/test_deepseek_v41_shared_moe.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22792 - [TRTLLM-18168][feat] DeepSeek-V4.1: Flash NVFP4 modeling_v2 targets
+
+- 状态/时间: merged / 2026-12-07T07:53:24Z
+
+这份 [PR](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) 为 GB300 上的 Flash NVFP4 分离式部署增加三个手写 ModelingV2 target。完整 git 补丁共 221 个文件、43,819 行 diff（+42,381/−2）。本卡核对了路由、拒绝条件、权重格式、每步分支及精度测试调用方。其余各算子封装与数值用例仅计入文件清单，本次未复跑 GPU 数值验证。
+
+路由识别文本模型，也能识别关闭视觉编码器后复合 checkpoint 的文本部分。它要求 SM103，核对 Flash 的 40 层、隐藏维度 5,120、384 个路由专家及 query LoRA rank 1,280，并逐层检查专家权重是否为 NVFP4。KV 缓存须为 FP8，稀疏注意力须为 CSA2。拒绝条件还检查每页 128 token 以及 candidate-source 层。auto 模式遇到不支持的设置会回到内置模型；测量特定 target 时用 `modeling_v2="require"`，配置不匹配就能在启动时发现。[路由](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/routing.py#L74-L159) · [拒绝条件](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/limits.py#L100-L160) · [引擎入口](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tensorrt_llm/_torch/modeling_v2/_router_index.py#L382-L419)
+
+| Target | 路由接受的并行布局 |
+|---|---|
+| `dep2` | 上下文端，2 个 rank，attention DP，MoE TP1/EP2。禁止投机解码。 |
+| `dep` | 生成端，8 或 32 个 rank，attention DP，MoE TP1，EP 跨全部 rank。 |
+| `tep8` | 生成端，8 个 rank，attention TP8 并关闭 attention DP，MoE TP4/EP2。 |
+
+引擎启动时选 target。每个 step 还要按实际行数和请求类型选择注意力路径。`dep` 和 `tep8` 对只有生成请求的 eager step，即使各请求行数不同也可以走 paged decode。超过 4,096 行的 eager step 走通用路径；同宽度的生成 CUDA graph 预热与捕获仍走 paged decode。`dep2` 还要求各请求行数一致。`dep` 的判断如下。
+
+```python
+decode = getattr(attn_metadata, "num_contexts", 1) == 0 and (
+    step.n <= _PAGED_MAX_ROWS or graph
+)
+```
+
+[布局选择](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/routing.py#L167-L226) · [逐步分派](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/modeling.py#L1354-L1370) · [分支用例](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tests/unittest/_torch/modeling_v2/models/deepseek_v41/test_modeling_v2_deepseek_v41_target_select.py)
+
+上游精度测试指定 `require`，用聚合式引擎对每种布局跑 GSM8K。以 `2c9473ea8b8` 为基线时，作者报告 8-rank MegaMoE target 与内置模型的真实 DSpark 接受长度分别为 2.880 和 2.882。另行测量的设备步耗时和 AgentX 吞吐使用固定接受长度，其中 c7000 固定为 1.9。使用这些数字时应保留各自的测量口径和代码版本。下文的双节点 DEP4 压测覆盖另一种并行布局。[精度调用方](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tests/integration/defs/accuracy/modeling_v2/deepseek_v41/_common.py#L15-L40) · [PR 测量数据及基线](https://github.com/NVIDIA/TensorRT-LLM/pull/22792)
+
+### PR #22971 - [TRTLLM-18337][test] Add multi-node DeepSeek V4.1 Flash stress coverage
+
+- 状态/时间: merged / 2026-12-07T07:53:24Z
+
+这份 [PR](https://github.com/NVIDIA/TensorRT-LLM/pull/22971) 加入双节点 QA，用持续负载检查跨机 KV 传输，并在压测后检查模型回答。完整 git 补丁共 13 个文件、1,738 行 diff（+1,323/−141）。本卡核对了 QA 注册项、两端 worker 配置、请求计数、节点间等待期限及 GSM8K/DSpark 验收。每个节点运行一组四卡 attention DP/EP worker，两端都启用五个 draft 的 DSpark，保证 KV 传输配置相容。每份模型占四个 rank，超出上一张卡的三种 ModelingV2 target 布局。[两端配置](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml) · [QA 注册](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tests/integration/test_lists/qa/functional/llm_function_multinode.yml)
+
+AIPerf 以并发 512 发起 50,000 次请求，每次输入 8,192 个 token，平均输出 1,024 个 token，取消率设为 10%。先剔除取消请求，计算其余请求的错误率，再从导出记录分别清点取消数和成功数。配置中的下限如下。
+
+```yaml
+  min_cancelled_requests: 2500
+  # Require sustained decoding even if client cancellation behavior changes.
+  min_successful_requests: 40000
+```
+
+大量取消时，即使报错率很低，也可能只剩下少量成功解码。合入的 CPU 测试会拒绝这种结果，还单独验证在 metadata 中标注取消的请求。压测结束后，同一组 worker 继续跑 GSM8K。接受长度取总生成 token 数除以重建的总迭代数，要求至少达到 3.0。作者在早期版本 `16e5ae851b` 测到 44,900 个成功请求、5,100 个取消请求；该次测量发生在两端统一启用 DSpark 之前。合入版本的端到端结果仍需双节点实测。[请求覆盖与压测后检查](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tests/integration/defs/stress_test/disaggregated/test_multinode.py#L395-L464) · [接受长度计算](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tests/integration/defs/deepseek_v41_gsm8k.py#L183-L222) · [CPU 回归用例](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tests/unittest/others/test_multinode_stress_gates.py)
 
 ## 补漏结论
 

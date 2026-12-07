@@ -155,6 +155,12 @@ introduced in [FlashInfer #5894](https://github.com/flashinfer-ai/flashinfer/pul
 
 For standard GQA/MHA, each rank stores `max(1, num_key_value_heads // tp_size)` KV heads. When TP exceeds the head count, each head is replicated across a subgroup of ranks, not the whole head set on every rank. For `kv_heads=4, tp=8`, each rank stores one head; for `kv_heads=1, tp=8`, all eight ranks store that single head. MLA stores a replicated latent plus RoPE key instead. The theoretical calculation assumes all configured layers reside on the rank; use rank-local layer counts for pipeline parallelism.
 
+For Qwen3-Next and Qwen3.5, only the full-attention layers store token-wise
+K/V. Report them separately from the Gated DeltaNet recurrent state. Use the
+rank's allocator dtype when the launch requests `auto`. For example, a TP2
+Qwen3.5-122B-A10B-FP8 run stored BF16 K/V. Use its final scheduler limits
+for admission estimates. See the [worked example](references/log-patterns.md#qwen-hybrid-attention-and-recurrent-state).
+
 ### SWA (Sliding Window Attention) Compression
 
 Models like DeepSeek-V4 use CSA (Compressed Sliding Attention) and HCA

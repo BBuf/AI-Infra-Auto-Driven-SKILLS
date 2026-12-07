@@ -86,6 +86,32 @@ ownership require a run-specific adjustment before interpreting MFU.
 The pinned V4.1 entry is a static target-model template; DSPARK draft, vision,
 Engram/PLE memory traffic and backend dispatch require separate evidence.
 
+For DeepSeek V4.1 CSA2, an extend query at zero-based position `p` can see
+`(p + 1) // ratio` completed groups alongside its local window. Each KV
+source projects an index key for each newly completed group. Layer 20 also
+publishes candidate blocks. Later index sources can score at most 2,048 blocks
+of eight keys per query. The simulator counts valid attention pairs and uses
+this upper bound for candidate scoring. Padding, masked lanes and speculative
+replay can change the work a kernel executes.
+[Window and compressed rows](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_sparse_decode.py#L77-L88)
+· [Index key projection](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_compressor.py#L307-L311)
+· [Publisher and consumer roles](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/attention.py#L562-L576).
+
+For a partial V4.1 config, an omitted or negative candidate source disables
+the candidate bound, following the DeepSeek reference. When a source is
+enabled, supply both candidate block fields from the effective runtime config.
+TensorRT-LLM supplies its own defaults of layer 20, 2,048 blocks and eight
+keys per block.
+[DeepSeek reference defaults](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/314113f8a7dadb388215396ba5fbee2c610a04d6/inference/model.py#L95-L101)
+· [TensorRT-LLM config defaults](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tensorrt_llm/_torch/configs/deepseek_v41.py#L864-L870).
+
+The 1017 checkpoint and both NVIDIA NVFP4 exports resolve to the V4.1 Flash
+target geometry by their full Hugging Face names. Use the deployed weights
+and kernels to determine arithmetic precision for MFU.
+[1017 text config](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/08c8657f02291e11b6f6b63e0e16014f8e748518/config.json)
+· [NVFP4 text config](https://huggingface.co/nvidia/DeepSeek-V4.1-Flash-NVFP4/blob/c48dca0146b56d64c8116dbb6fcace8b7cc835f8/config.json)
+· [1017 NVFP4 text config](https://huggingface.co/nvidia/DeepSeek-V4.1-Flash-1017-NVFP4/blob/3ae9c0d3fbbea5370bd06e679d22044db15883f1/config.json).
+
 Current SGLang `detailed_annotations` can emit `c_` (context) and `g_`
 (generation) aggregates: `sq=ΣNq`, `sk=ΣNkv`, `sqsq=ΣNq²`,
 `sqsk=ΣNq·Nkv`. Verify/draft `Nq` includes speculative width. Mixed batches

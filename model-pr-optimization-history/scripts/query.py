@@ -203,6 +203,20 @@ def _matching_lines(doc: Doc, terms: list[str], limit: int = 6) -> list[str]:
 
 
 def _search(docs: list[Doc], query: str, limit: int, paths_only: bool = False) -> None:
+    if re.fullmatch(r"#[0-9]+", query):
+        card = re.compile(rf"^#{{2,3}} PR {query}\b.*?(?=^#{{1,3}} |\Z)", re.M | re.S)
+        matches = [(doc, match) for doc in docs if (match := card.search(doc.text))]
+        for doc, match in matches[:limit]:
+            path = doc.path.relative_to(ROOT)
+            if paths_only:
+                print(path)
+            else:
+                line = doc.text.count("\n", 0, match.start()) + 1
+                print(f"## {doc.framework}/{doc.model} ({doc.path.name})")
+                print(f"Read: {path}:{line}\n")
+                print(match.group().rstrip(), end="\n\n")
+        return
+
     terms = _tokenize(query)
     if not terms:
         for doc in docs[:limit]:

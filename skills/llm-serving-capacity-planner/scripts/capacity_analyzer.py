@@ -107,6 +107,10 @@ class ServerArgs:
     context_length: Optional[int] = None
     page_size: int = 1
     swa_full_tokens_ratio: Optional[float] = None
+    attn_dp_size: Optional[int] = None
+    attn_cp_size: int = 1
+    dcp_size: int = 1
+    enable_dp_attention: bool = False
 
 
 @dataclass
@@ -213,6 +217,8 @@ class ModelConfig:
     moe: bool = False
     num_experts: int = 0
     num_experts_per_tok: int = 0
+    # Qwen3-Next/3.5 GDN layers keep recurrent state per slot.
+    full_attention_layers: Optional[int] = None
 
 
 # ---------------------------------------------------------------------------
@@ -249,13 +255,17 @@ def parse_server_args(line: str) -> ServerArgs:
         (r"kv_cache_dtype='([^']*)'", "kv_cache_dtype", str),
         (r"cuda_graph_max_bs=(\d+)", "cuda_graph_max_bs", int),
         (r"page_size=(\d+)", "page_size", int),
+        (r"attn_dp_size=(\d+)", "attn_dp_size", int),
+        (r"attn_cp_size=(\d+)", "attn_cp_size", int),
+        (r"dcp_size=(\d+)", "dcp_size", int),
     ]:
-        m = re.search(param, line)
+        m = re.search(r"\b" + param, line)
         if m:
             setattr(args, attr, conv(m.group(1)))
 
     if "disable_radix_cache=True" in line:
         args.disable_radix_cache = True
+    args.enable_dp_attention = "enable_dp_attention=True" in line
 
     m = re.search(r"context_length=(\d+)", line)
     if m and m.group(1) != "None":
@@ -531,7 +541,9 @@ class ParsedLog:
     final_info: Optional[FinalInfo] = None
     weight_allocations: Dict[int, float] = field(default_factory=dict)
     kv_allocations: Dict[int, float] = field(default_factory=dict)
+    kv_storage_dtypes: dict[int, set[str]] = field(default_factory=dict)
     mamba_allocations: Dict[int, float] = field(default_factory=dict)
+    gdn_ring_allocations: Dict[int, float] = field(default_factory=dict)
     post_capture_allocations: Dict[int, float] = field(default_factory=dict)
     kv_va_ranks: set = field(default_factory=set)
     framework: str = "unknown"  # "sglang" or "vllm"
@@ -581,17 +593,35 @@ def parse_log(text: str) -> ParsedLog:
                 ) + float(m[1])
         if "KV Cache is allocated." in line:
             sizes = re.findall(r"(?:KV|K|V) size: ([\d.]+)\s*GB", line)
-            result.kv_allocations[rank] = result.kv_allocations.get(rank, 0) + sum(
-                map(float, sizes)
-            )
+            if sizes:
+                result.kv_allocations[rank] = result.kv_allocations.get(rank, 0) + sum(
+                    map(float, sizes)
+                )
+        if "KV Cache is allocated." in line or "Post-capture KV sizing:" in line:
+            dtype = re.search(r"dtype:\s*(?:torch\.)?([\w]+)", line)
+            if dtype:
+                result.kv_storage_dtypes.setdefault(rank, set()).add(dtype[1])
         if "Mamba Cache is allocated." in line:
             sizes = re.findall(
-                r"(?:conv_state|ssm_state|intermediate_ssm_state_cache|intermediate_conv_window_cache) size: ([\d.]+)\s*GB",
+                r"\b(?:conv_state|ssm_state|intermediate_ssm_state_cache|"
+                r"intermediate_conv_window_cache) size: ([\d.]+)\s*GB",
                 line,
             )
-            result.mamba_allocations[rank] = result.mamba_allocations.get(
-                rank, 0
-            ) + sum(map(float, sizes))
+            if sizes:
+                result.mamba_allocations[rank] = result.mamba_allocations.get(
+                    rank, 0
+                ) + sum(map(float, sizes))
+        if (
+            "GDN ReplaySSM ring buffers allocated" in line
+            or "Lossless GDN tuple cache is on:" in line
+        ):
+            sizes = re.findall(
+                r"(?:\b(?:d|k|g|rawv|rawk|beta)=|\(u, k, g\) ring )([\d.]+)\s*GB", line
+            )
+            if sizes:
+                result.gdn_ring_allocations[rank] = result.gdn_ring_allocations.get(
+                    rank, 0
+                ) + sum(map(float, sizes))
         if "Post-capture KV sizing:" in line:
             m = re.search(r"KV size: ([\d.]+) GB", line)
             if m:
@@ -664,7 +694,8 @@ def load_model_config(config_json_path: str) -> ModelConfig:
     with open(config_json_path) as f:
         cfg = json.load(f)
 
-    cfg = cfg.get("text_config", cfg)
+    outer_model_type = cfg.get("model_type")
+    cfg = cfg.get("text_config") or cfg
     mc = ModelConfig()
     mc.num_hidden_layers = cfg.get("num_hidden_layers", 0)
     mc.hidden_size = cfg.get("hidden_size", 0)
@@ -690,6 +721,18 @@ def load_model_config(config_json_path: str) -> ModelConfig:
     if mc.compress_ratios:
         mc.attention_type = "csa_hca"
     mc.mhc_bottleneck_dim = cfg.get("mhc_bottleneck_dim", 0)
+
+    if cfg.get("model_type", outer_model_type) in {
+        "qwen3_next",
+        "qwen3_5_text",
+        "qwen3_5_moe_text",
+        "qwen3_5",
+        "qwen3_5_moe",
+    }:
+        mc.attention_type = "hybrid_gdn"
+        interval = cfg.get("full_attention_interval")
+        if type(interval) is int and interval > 0:
+            mc.full_attention_layers = mc.num_hidden_layers // interval
 
     return mc
 
@@ -728,6 +771,8 @@ def calc_kv_bytes_per_token(
     Returns bytes per token per GPU.
     """
     L = mc.num_hidden_layers
+    if mc.attention_type == "hybrid_gdn":
+        L = mc.full_attention_layers or 0
 
     if mc.attention_type == "mla":
         # MLA: KV is the compressed latent, replicated when kv_heads < tp
@@ -752,6 +797,43 @@ def calc_kv_bytes_per_token(
     return per_token
 
 
+def hybrid_kv_payload(parsed: ParsedLog, mc: ModelConfig, rank: int) -> Optional[float]:
+    """Size the per-token attention payload when the log identifies its layout."""
+    sa = parsed.server_args
+    if (
+        not sa
+        or sa.pp_size != 1
+        or sa.dcp_size != 1
+        or mc.full_attention_layers is None
+        or min(mc.num_hidden_layers, mc.num_key_value_heads, mc.head_dim) <= 0
+    ):
+        return None
+    dtypes = parsed.kv_storage_dtypes.get(rank) or {sa.kv_cache_dtype}
+    if len(dtypes) != 1:
+        return None
+    dtype = next(iter(dtypes))
+    if dtype not in {
+        "float32",
+        "fp32",
+        "float16",
+        "fp16",
+        "bfloat16",
+        "bf16",
+        "float8_e4m3fn",
+        "float8_e5m2",
+        "fp8_e4m3",
+        "fp8_e5m2",
+    }:
+        return None
+    attn_dp_size = sa.attn_dp_size or (sa.dp_size if sa.enable_dp_attention else 1)
+    attn_tp = sa.tp_size // attn_dp_size // (sa.attn_cp_size or 1)
+    return (
+        calc_kv_bytes_per_token(mc, attn_tp, kv_dtype_bytes(dtype))
+        if attn_tp > 0
+        else None
+    )
+
+
 # ---------------------------------------------------------------------------
 # Memory decomposition
 # ---------------------------------------------------------------------------
@@ -773,6 +855,11 @@ class MemoryBreakdown:
     kv_pool_gib: float = 0.0
     cuda_graph_gib: float = 0.0
     other_gib: float = 0.0
+    attention_kv_gib: Optional[float] = None
+    recurrent_state_gib: Optional[float] = None
+    gdn_ring_gib: Optional[float] = None
+    logged_pool_lower_bound_gib: Optional[float] = None
+    partial_pool_basis: Optional[str] = None
 
     # nvidia-smi actual (MiB)
     smi_used_mib: int = 0
@@ -941,21 +1028,46 @@ def decompose_memory(
     if (
         target_rank in parsed.kv_allocations
         or target_rank in parsed.mamba_allocations
+        or target_rank in parsed.gdn_ring_allocations
         or target_rank in parsed.post_capture_allocations
     ):
-        bd.kv_pool_gib = parsed.kv_allocations.get(
-            target_rank, 0
-        ) + parsed.mamba_allocations.get(target_rank, 0)
+        bd.gdn_ring_gib = parsed.gdn_ring_allocations.get(target_rank)
+        base_state = parsed.mamba_allocations.get(target_rank)
+        if base_state is not None:
+            bd.recurrent_state_gib = base_state + (bd.gdn_ring_gib or 0)
+        bd.attention_kv_gib = parsed.kv_allocations.get(target_rank)
         if target_rank in parsed.post_capture_allocations:
             # VA bounds are reservations, not physical allocations. Regular
             # allocations beside them belong to independently backed pools;
             # target and resize-coupled drafts are in post_capture_allocations.
-            if target_rank not in parsed.kv_va_ranks:
-                bd.kv_pool_gib = parsed.mamba_allocations.get(target_rank, 0)
-            bd.kv_pool_gib += parsed.post_capture_allocations[target_rank]
-        bd.derivation["kv_pool"] = (
-            "sum of logged pool allocations (post-capture replacement when present)"
+            independent = (
+                (bd.attention_kv_gib or 0) if target_rank in parsed.kv_va_ranks else 0
+            )
+            bd.attention_kv_gib = (
+                independent + parsed.post_capture_allocations[target_rank]
+            )
+        logged_pool = (
+            (bd.attention_kv_gib or 0) + (base_state or 0) + (bd.gdn_ring_gib or 0)
         )
+        if bd.gdn_ring_gib is not None and (
+            base_state is None or bd.attention_kv_gib is None
+        ):
+            # A ring is an auxiliary allocation. A clipped log may omit either
+            # backing pool, so the visible allocations give only a lower bound.
+            bd.logged_pool_lower_bound_gib = logged_pool
+            if kv_pool_gb is not None and kv_pool_gb >= logged_pool:
+                bd.partial_pool_basis = "sizing_budget"
+            else:
+                bd.partial_pool_basis = "logged_allocation_lower_bound"
+                bd.kv_pool_gib = logged_pool
+                bd.derivation["kv_pool"] = (
+                    "logged allocation lower bound (incomplete hybrid pool log)"
+                )
+        else:
+            bd.kv_pool_gib = logged_pool
+            bd.derivation["kv_pool"] = (
+                "sum of logged pool allocations (post-capture replacement when present)"
+            )
     if target_rank in parsed.weight_allocations:
         bd.model_weights_gib = parsed.weight_allocations[target_rank]
         bd.derivation["model_weights"] = (
@@ -1286,6 +1398,33 @@ def format_kv_pool_detail(
         lines.append(f"  KV Pool size:       {bd.kv_pool_gib:.2f} GiB (from log)")
         lines.append(f"  KV dtype:           {kv_dtype}")
 
+    if bd.attention_kv_gib is not None and (
+        bd.recurrent_state_gib is not None or bd.gdn_ring_gib is not None
+    ):
+        lines.append(f"  Attention KV allocation: {bd.attention_kv_gib:.2f} GiB")
+    if bd.recurrent_state_gib is not None:
+        lines.append(f"  Recurrent state allocation: {bd.recurrent_state_gib:.2f} GiB")
+    if bd.gdn_ring_gib is not None:
+        lines.append(f"  GDN ring allocation: {bd.gdn_ring_gib:.3f} GiB")
+    if bd.logged_pool_lower_bound_gib is not None:
+        lines.append(
+            f"  Logged pool allocation lower bound: {bd.logged_pool_lower_bound_gib:.3f} GiB (incomplete hybrid pool log)"
+        )
+
+    if mc and mc.attention_type == "hybrid_gdn":
+        if dtypes := parsed.kv_storage_dtypes.get(bd.rank):
+            lines.append(f"  Logged KV storage dtype: {', '.join(sorted(dtypes))}")
+        if mc.full_attention_layers is not None:
+            lines.append(
+                f"  Full-attention KV layers: {mc.full_attention_layers} of {mc.num_hidden_layers}"
+            )
+        payload = hybrid_kv_payload(parsed, mc, bd.rank)
+        if payload is not None:
+            lines.append(
+                f"  Theoretical per-token attention KV: {payload:.0f} bytes per rank"
+            )
+        return "\n".join(lines)
+
     # KV head replication
     if mc and mc.num_key_value_heads > 0:
         lines.append("")
@@ -1365,6 +1504,9 @@ def format_tuning_suggestions(
     if (
         kv_dtype.lower() in {"bf16", "bfloat16", "fp16", "float16"}
         and not parsed.sw_kv_calcs
+        and bd.rank not in parsed.mamba_allocations
+        and bd.gdn_ring_gib is None
+        and not (mc and mc.attention_type == "hybrid_gdn")
     ):
         est_tokens = (
             parsed.final_info.max_total_num_tokens * 2 if parsed.final_info else "N/A"
@@ -1446,7 +1588,13 @@ def generate_report(
         sections.append(format_smi_table(smi_entries))
 
     # Sizing evidence can be present even when the log starts after server_args.
-    if sa or parsed.sw_kv_for_rank(bd.rank) or parsed.memory_profile_for_rank(bd.rank):
+    if (
+        sa
+        or parsed.sw_kv_for_rank(bd.rank)
+        or parsed.memory_profile_for_rank(bd.rank)
+        or bd.recurrent_state_gib is not None
+        or bd.gdn_ring_gib is not None
+    ):
         sections.append(
             format_kv_pool_detail(
                 parsed,
@@ -1560,6 +1708,20 @@ def generate_json_report(
             "rest_memory_gib": mp.rest_memory_gb,
         }
 
+    if bd.recurrent_state_gib is not None:
+        report["kv_pool"]["recurrent_state_gib"] = round(bd.recurrent_state_gib, 2)
+    if bd.attention_kv_gib is not None and (
+        bd.recurrent_state_gib is not None or bd.gdn_ring_gib is not None
+    ):
+        report["kv_pool"]["attention_kv_gib"] = round(bd.attention_kv_gib, 2)
+    if bd.gdn_ring_gib is not None:
+        report["kv_pool"]["gdn_ring_gib"] = round(bd.gdn_ring_gib, 3)
+    if bd.logged_pool_lower_bound_gib is not None:
+        report["kv_pool"]["logged_allocation_lower_bound_gib"] = round(
+            bd.logged_pool_lower_bound_gib, 3
+        )
+        report["kv_pool"]["reported_size_basis"] = bd.partial_pool_basis
+
     if parsed.final_info:
         report["max_total_num_tokens"] = parsed.final_info.max_total_num_tokens
         report["max_running_requests"] = parsed.final_info.max_running_requests
@@ -1582,6 +1744,13 @@ def generate_json_report(
             "head_dim": mc.head_dim,
             "attention_type": mc.attention_type,
         }
+        if mc.attention_type == "hybrid_gdn":
+            report["model_config"]["full_attention_layers"] = mc.full_attention_layers
+            if dtypes := parsed.kv_storage_dtypes.get(bd.rank):
+                report["kv_pool"]["storage_dtypes"] = sorted(dtypes)
+            report["kv_pool"]["theoretical_attention_bytes_per_token"] = (
+                hybrid_kv_payload(parsed, mc, bd.rank)
+            )
 
     return json.dumps(report, indent=2, ensure_ascii=False)
 

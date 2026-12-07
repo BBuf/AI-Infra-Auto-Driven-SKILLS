@@ -814,3 +814,88 @@ def test_vllm_running_admission_limit_with_or_without_explicit_runner_slots():
         assert parsed.vllm.max_num_active_seqs == 3
         assert parsed.final_info.max_running_requests == 3
         assert estimate_concurrency(parsed.final_info, 0, 0, "auto", [512])[0].max_concurrent == 3
+
+
+def test_qwen_hybrid_counts_full_attention_layers_and_separates_recurrent_state(tmp_path):
+    from capacity_analyzer import generate_json_report, generate_report, hybrid_kv_payload, load_model_config
+
+    config = tmp_path / "config.json"
+    config.write_text(json.dumps({"text_config": {
+        "model_type": "qwen3_5_moe_text", "num_hidden_layers": 48,
+        "num_attention_heads": 32, "num_key_value_heads": 2, "head_dim": 256,
+        "full_attention_interval": 4,
+    }}))
+    mc = load_model_config(str(config))
+    log = """server_args={'tp_size': 2, 'kv_cache_dtype': 'auto'}
+[TP0] Mamba Cache is allocated. max_mamba_cache_size: 740, conv_state size: 0.92GB, ssm_state size: 26.05GB
+[TP0] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 2621190, K size: 15.00 GB, V size: 15.00 GB
+[TP1] KV Cache is allocated. dtype: torch.float8_e4m3fn, #tokens: 2621190, K size: 7.50 GB, V size: 7.50 GB
+"""
+    parsed = parse_log(log)
+    bd = decompose_memory(parsed, 140, [], 0)
+    report = json.loads(generate_json_report(parsed, bd, [], mc, [], "h200", 140))
+    assert report["memory_breakdown"]["kv_pool_gib"] == 56.97
+    assert report["kv_pool"] == {
+        "attention_kv_gib": 30.0, "recurrent_state_gib": 26.97,
+        "storage_dtypes": ["bfloat16"],
+        "theoretical_attention_bytes_per_token": 12288,
+    }
+    assert report["model_config"]["full_attention_layers"] == 12
+    text = generate_report(parsed, bd, [], mc, [], "h200", 140)
+    assert "Full-attention KV layers: 12 of 48" in text
+    assert "Theoretical per-token attention KV: 12288 bytes per rank" in text
+
+    assert hybrid_kv_payload(parsed, mc, 1) == 6144
+    assert hybrid_kv_payload(parsed, mc, 2) is None  # Only requested dtype "auto" is known.
+    parsed.server_args = parse_server_args(
+        "server_args=ServerArgs(attn_dp_size=1, dp_size=4, tp_size=4, enable_dp_attention=True)"
+    )
+    assert parsed.server_args.dp_size == 4 and hybrid_kv_payload(parsed, mc, 0) == 12288
+    parsed.server_args.attn_dp_size = None
+    assert hybrid_kv_payload(parsed, mc, 0) == 24576
+    parsed.server_args.pp_size = 2
+    assert hybrid_kv_payload(parsed, mc, 0) is None
+
+
+def test_gdn_ring_buffers_stay_with_recurrent_state_on_their_own_rank():
+    log = """[TP0] Mamba Cache is allocated. max_mamba_cache_size: 256, conv_state size: 0.25GB, ssm_state size: 2.00GB
+[TP0] GDN ReplaySSM ring buffers allocated (record_len=4, fold=2, slots=32, request_ring=True): d=0.010GB, k=0.020GB, g=0.030GB rawv=0.040GB, rawk=0.050GB, beta=0.060GB
+[TP1] Lossless GDN tuple cache is on: (u, k, g) ring 0.125GB for 17 spec slots x 3 draft tokens.
+[TP0] Post-capture KV sizing: KV cache allocated. dtype: torch.bfloat16, #tokens: 512, KV size: 1.00 GB, avail mem=9.00 GB
+"""
+    parsed = parse_log(log)
+    a = decompose_memory(parsed, 10, [], 0)
+    b = decompose_memory(parsed, 10, [], 1)
+    assert (a.attention_kv_gib, a.recurrent_state_gib, a.kv_pool_gib) == (1.0, 2.46, 3.46)
+    assert a.logged_pool_lower_bound_gib is None and a.gdn_ring_gib == .21
+    assert (b.recurrent_state_gib, b.logged_pool_lower_bound_gib, b.gdn_ring_gib) == (None, .125, .125)
+    assert b.kv_pool_gib == .125 and b.partial_pool_basis == "logged_allocation_lower_bound"
+
+
+def test_partial_gdn_pool_evidence_preserves_sizing_budget_and_labels_physical_lower_bound():
+    from capacity_analyzer import generate_json_report, generate_report
+
+    sizing = "[TP0] Memory profiling: available_gpu_memory=57.01 GB, total_gpu_memory=93.58 GB, mem_fraction_static=0.60, rest_memory=19.58 GB"
+    ring = "[TP0] Lossless GDN tuple cache is on: (u, k, g) ring 0.125GB for 17 spec slots x 3 draft tokens."
+    attention = "[TP0] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 128, K size: 2.00 GB, V size: 2.00 GB"
+    mamba = "[TP0] Mamba Cache is allocated. max_mamba_cache_size: 8, conv_state size: 0.25GB, ssm_state size: 2.00GB"
+    for prefix, allocations, reported, lower_bound, basis in [
+        (sizing, [], 19.58, .125, "sizing_budget"),
+        (sizing, [attention], 19.58, 4.125, "sizing_budget"),
+        (sizing, [mamba], 19.58, 2.375, "sizing_budget"),
+        ("", [attention], 4.125, 4.125, "logged_allocation_lower_bound"),
+        (sizing.replace("19.58", "3.00"), [attention], 4.125, 4.125, "logged_allocation_lower_bound"),
+    ]:
+        parsed = parse_log("\n".join([prefix, ring, *allocations]))
+        bd = decompose_memory(parsed, 140, [], 0)
+        report = json.loads(generate_json_report(parsed, bd, [], None, [], "h200", 140))
+        assert report["memory_breakdown"]["kv_pool_gib"] == round(reported, 2)
+        details = report["kv_pool"]
+        assert details["reported_size_basis"] == basis
+        assert details["logged_allocation_lower_bound_gib"] == lower_bound
+        assert details["gdn_ring_gib"] == .125
+        assert ("recurrent_state_gib" in details) == (mamba in allocations)
+        assert ("attention_kv_gib" in details) == (attention in allocations)
+        assert f"Logged pool allocation lower bound: {lower_bound:.3f} GiB" in generate_report(
+            parsed, bd, [], None, [], "h200", 140
+        )

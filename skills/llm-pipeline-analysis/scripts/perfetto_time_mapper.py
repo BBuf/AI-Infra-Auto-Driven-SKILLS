@@ -26,6 +26,7 @@ from model_profiles import (
     normalize_model_config,
     resolve_layer_trace,
     select_gpu,
+    trace_time_bounds,
 )
 
 
@@ -74,13 +75,7 @@ def main():
     events = load_trace(args.trace)
     gpu = select_gpu(events, args.pid, args.device)
 
-    all_ts = [e.get("ts", float("inf")) for e in events if e.get("ts") is not None]
-    trace_start = min(all_ts)
-    trace_end = max(
-        e.get("ts", 0) + e.get("dur", 0)
-        for e in events
-        if e.get("ts") is not None and e.get("dur") is not None
-    )
+    trace_start, trace_end = trace_time_bounds(events)
     trace_dur_s = (trace_end - trace_start) / 1e6
 
     # Resolve profile
@@ -116,7 +111,7 @@ def main():
 
     print(f"Trace: {args.trace}")
     print(f"Profile: {profile.name}, anchor: {anchor_kernel}")
-    print(f"Perfetto 时间范围: 0.000s ~ {trace_dur_s:.3f}s")
+    print(f"Perfetto 时间范围: 0.000s ~ {trace_dur_s:.6f}s")
     print(
         f"GPU kernels: {selected_kernel_count}, anchor blocks: {len(anchor_indices) - 1}"
     )
@@ -138,19 +133,21 @@ def main():
         start_s = (first_k.get("ts", 0) - trace_start) / 1e6
         end_s = (end_us - trace_start) / 1e6
         dur_ms = (end_s - start_s) * 1000
-        print(f"  {p:>3d}  {start_s:>13.3f}s  {end_s:>11.3f}s  {dur_ms:>8.1f}ms")
+        print(f"  {p:>3d}  {start_s:>13.6f}s  {end_s:>11.6f}s  {dur_ms:>8.1f}ms")
 
     # Per-layer detail for chosen forward pass
     if args.fwd_pass is not None:
         p = args.fwd_pass
         base = p * blocks_per_pass
-        if base + blocks_per_pass >= len(anchor_indices):
+        if not 0 <= p < n_passes:
             print(f"ERROR: fwd_pass {p} out of range", file=sys.stderr)
             sys.exit(1)
 
         highlight = set()
         if args.layers:
             highlight = {int(x) for x in args.layers.split(",")}
+            if any(layer < 0 or layer >= num_layers for layer in highlight):
+                ap.error(f"--layers entries must be in [0, {num_layers})")
 
         print(f"\nForward Pass #{p} — Perfetto 相对时间:")
         print(
@@ -186,7 +183,7 @@ def main():
             note += " " + layer_label(layer_id, cr, num_layers, num_hash_layers)
 
             print(
-                f"  {layer_id:>2d}  {cr:>3d}  {start_s:>13.3f}s  {end_s:>11.3f}s  "
+                f"  {layer_id:>2d}  {cr:>3d}  {start_s:>13.6f}s  {end_s:>11.6f}s  "
                 f"{wall_ms:>8.2f}  {sum_ms:>9.2f}  {note}"
             )
 

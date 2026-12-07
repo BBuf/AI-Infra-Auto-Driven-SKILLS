@@ -35,6 +35,7 @@ from model_profiles import (
     normalize_model_config,
     resolve_layer_trace,
     select_gpu,
+    trace_time_bounds,
 )
 
 # ── trace loading ──────────────────────────────────────────────────────────
@@ -130,7 +131,11 @@ def get_layer_info(
     layer_blocks = [base + layer_id * bpl + i for i in range(bpl)]
     next_layer_start = base + (layer_id + 1) * bpl
 
-    if next_layer_start >= len(anchor_indices):
+    if (
+        fwd_pass < 0
+        or not 0 <= layer_id < num_layers
+        or next_layer_start >= len(anchor_indices)
+    ):
         return None
 
     info = defaultdict(float)
@@ -272,7 +277,7 @@ def print_all_passes_summary(
                     notes = f"growing {growth:.1f}x"
 
         print(
-            f"  {p:>3d}  {start_s:>8.3f}s  {end_s:>7.3f}s  {duration_ms:>11.1f}  "
+            f"  {p:>3d}  {start_s:>10.6f}s  {end_s:>10.6f}s  {duration_ms:>11.1f}  "
             f"{avg_layer:>12.2f}  {l0_ms:>10.2f}  {notes}"
         )
 
@@ -454,9 +459,7 @@ def main():
 
     compress_ratios = get_compress_ratios(config)
     num_hash_layers = config.get("num_hash_layers", 0)
-    trace_start = min(
-        e.get("ts", float("inf")) for e in events if e.get("ts") is not None
-    )
+    trace_start, _ = trace_time_bounds(events)
 
     num_layers = args.num_layers or config.get("num_hidden_layers")
     if not num_layers or num_layers < 1:
@@ -499,9 +502,9 @@ def main():
         )
 
     if args.fwd_pass is not None:
-        if args.fwd_pass >= n_passes:
+        if not 0 <= args.fwd_pass < n_passes:
             print(
-                f"ERROR: fwd_pass {args.fwd_pass} exceeds available {n_passes} passes",
+                f"ERROR: fwd_pass {args.fwd_pass} outside available range [0, {n_passes})",
                 file=sys.stderr,
             )
             sys.exit(1)

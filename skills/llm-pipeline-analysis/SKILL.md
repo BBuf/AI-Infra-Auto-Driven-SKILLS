@@ -116,6 +116,15 @@ distinguish prefill, decode and warm-up. The decoder GPU span covers only the
 selected stack, while a step annotation can also cover embedding, logits and
 other work. [MiniCPM5-1B checkpoint config](https://huggingface.co/openbmb/MiniCPM5-1B/blob/ac83f813ba7da263c51a9f3ec37c2072597e54af/config.json).
 
+For a direct Qwen2 text checkpoint with native vLLM CUDA norms, the analyzer
+starts L0 at `vllm::rms_norm_kernel`. Its first `fused_add_rms_norm_kernel`
+starts the FFN. The last fused norm closes the stack before logits and
+sampling. This sequence was checked on a Qwen2.5-0.5B-Instruct eager trace
+from vLLM 0.34.0. Newer versions can route the checkpoint through Transformers.
+Check the observed symbols and cadence for each pass.
+[Qwen2 decoder norms](https://github.com/vllm-project/vllm/blob/62d4bc3c7e33b1b6c906e233e6af2d3506c482ca/vllm/model_executor/models/qwen2.py#L307-L322)
+· [Current registry at inspection](https://github.com/vllm-project/vllm/blob/46996afaef52b75cc74132d197b55ecf4899395b/vllm/model_executor/models/registry.py#L831-L832).
+
 For compiled vLLM traces, norms can lower to Inductor kernels. Capture a short
 mapping trace with explicit norm custom ops or eager execution and verify an
 attention/backend anchor on the actual measured trace. [vLLM Llama residual path](https://github.com/vllm-project/vllm/blob/d83ffa9bd374e69ce77d5767480d5c2f77085ecb/vllm/model_executor/models/llama.py#L319-L330).
@@ -208,7 +217,7 @@ python3 scripts/perfetto_time_mapper.py \
 ```
 
 The script prints:
-- Forward pass time ranges in Perfetto-relative seconds
+- Forward pass time ranges in Perfetto-relative seconds to microsecond precision
 - Per-layer start/end times with compress_ratio labels
 
 ## Workflow

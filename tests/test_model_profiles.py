@@ -775,6 +775,59 @@ class TestRefreshCorrectness(unittest.TestCase):
         r=sim.simulate(v4,'v4',1,128,1,1,1,'b200','bf16')
         self.assertEqual(r.embed_flops,2*v4['hidden_size']*v4['vocab_size'])
 
+    def test_csa2_counts_per_query_groups_and_keeps_owner_roles_separate(self):
+        sim = load_simulator()
+        cfg = json.loads(CONFIG_INDEX.read_text())["deepseek-v4.1-flash"]
+        cfg.update(sliding_window=3, index_topk=2,
+                   candidate_block_size=2, candidate_topk_blocks=2)
+        def ops(layer, seq, context, batch=1):
+            return {op.name: op for op in sim.build_layer_ops(
+                cfg, batch, seq, 1, 1, compress_ratio=cfg["compress_ratios"][layer],
+                layer_idx=layer, context_len=context,
+            )}
+        # A chunk extending prefix 1 ends at lengths 2, 3, 4, 5. Ratio 2
+        # exposes 1, 1, 2, 2 groups and completes two new keys per request.
+        owner = ops(2, 4, 1, batch=2)
+        self.assertEqual(owner["indexer_k_proj"].shape_out, "[2×2×128]")
+        self.assertEqual(owner["indexer_k_proj"].flops, 2 * 2 * 2 * 512 * 128)
+        self.assertEqual(owner["paged_mqa"].flops, 2 * 2 * 32 * 128 * 6)
+        expected = 2 * 2 * 64 * 512 * (2 + 3 + 3 + 3 + 1 + 1 + 2 + 2)
+        self.assertEqual(owner["csa2_attn_score"].flops, expected)
+        self.assertEqual(owner["csa2_attn_v"].flops, expected)
+        follower = ops(3, 4, 1, batch=2)
+        self.assertNotIn("indexer_k_proj", follower)
+        self.assertNotIn("paged_mqa", follower)
+        self.assertEqual(follower["csa2_attn_score"].flops, expected)
+        odd = ops(2, 1, 1)
+        self.assertEqual(odd["indexer_k_proj"].flops, 0)
+        self.assertEqual(odd["paged_mqa"].flops, 0)
+        self.assertEqual(odd["csa2_attn_score"].flops, 2 * 64 * 512)
+        # The publisher scores all eleven keys. A later index source reads
+        # at most four from the published blocks and reuses the owner's keys.
+        publisher, consumer = ops(20, 1, 11), ops(24, 1, 11)
+        self.assertEqual(publisher["paged_mqa"].flops, 2 * 32 * 128 * 11)
+        self.assertEqual(consumer["paged_mqa"].flops, 2 * 32 * 128 * 4)
+        self.assertNotIn("indexer_k_proj", consumer)
+
+        cfg["candidate_topk_blocks"] = 0
+        self.assertEqual(ops(24, 1, 11)["paged_mqa"].flops, 0)
+        cfg.pop("candidate_block_size")
+        with self.assertRaisesRegex(ValueError, "candidate_block_size"):
+            ops(24, 1, 11)
+        cfg.pop("candidate_source_layer_id")
+        self.assertEqual(ops(24, 1, 11)["paged_mqa"].flops, 2 * 32 * 128 * 11)
+
+    def test_attention_pair_closed_form_matches_token_counts(self):
+        sim = load_simulator()
+        for seq in (1, 2, 5, 17):
+            for prefix in (None, 1, 2, 7, 20):
+                end = (prefix or 1) if seq == 1 else (prefix or 0) + seq
+                for group in (1, 2, 3, 8):
+                    counts = [n // group for n in range(end - seq + 1, end + 1)]
+                    for cap in (None, 0, 1, 3, 32):
+                        expected = sum(min(n, cap) if cap else n for n in counts)
+                        self.assertEqual(sim.attention_pairs(seq, prefix, cap, group), expected)
+
     def test_all_indexed_models_build_both_phases_and_unknown_peak_refuses_mfu(self):
         sim=load_simulator();configs=json.loads(CONFIG_INDEX.read_text())
         for name,cfg in configs.items():
@@ -866,6 +919,49 @@ def test_pipeline_tools_refuse_unknown_layer_count(tmp_path):
                                  '--anchor-kernel', 'fused_add_rms_norm', *extra], capture_output=True, text=True)
         assert result.returncode != 0
         assert 'Verified layer count required' in result.stderr, (script, result.stderr)
+
+
+def test_qwen2_native_readout_and_perfetto_ranges(tmp_path):
+    config = tmp_path / "config.json"
+    config.write_text(json.dumps({"model_type": "qwen2", "num_hidden_layers": 1}))
+    plain = "void vllm::rms_norm_kernel<bf16>()"
+    fused = "void vllm::fused_add_rms_norm_kernel<bf16>()"
+    events = [{"ph": "M", "name": "thread_name", "ts": 0},
+              {"ph": "c", "cat": "__metadata", "name": "clock_sync", "ts": 5,
+               "pid": 0, "tid": 7, "args": {"sync_id": "host-worker"}},
+              {"ph": "i", "ts": 1000000, "name": "capture start"}]
+    names = [plain, "attention", fused, "ffn", fused, "sample"]
+    for i, name in enumerate(names * 2):
+        events.append({"ph": "X", "cat": "kernel", "pid": 0, "tid": 7,
+                       "ts": 1000010 + 5 * i, "dur": 2, "name": name})
+    events.append({"ph": "i", "ts": 1000210, "name": "capture end"})
+    trace = tmp_path / "trace.json"
+    trace.write_text(json.dumps(events))
+    base = ["--trace", str(trace), "--config", str(config)]
+    def run(script, *options):
+        return subprocess.run([sys.executable, str(SCRIPT_DIR / script), *base, *options],
+                              capture_output=True, text=True)
+    breakdown = "layer_kernel_breakdown.py"
+    for idx in (0, 1):
+        result = run(breakdown, "--fwd-pass", str(idx), "--layer", "0", "--format", "json")
+        assert result.returncode == 0, result.stderr
+        rows = json.loads(result.stdout)["kernels"]
+        assert [k["name"] for k in rows] == names[:4]
+        assert [k["half"] for k in rows] == ["attn", "attn", "ffn", "ffn"]
+    for options in (["--layer", "1"], ["--layer", "-1"], ["--layer", "0", "--compare-layer", "1"]):
+        assert run(breakdown, "--fwd-pass", "0", *options).returncode != 0
+    for script in (breakdown, "layer_timeline_analyzer.py", "perfetto_time_mapper.py"):
+        options = ["--layer", "0"] if script == breakdown else []
+        assert run(script, "--fwd-pass", "-1", *options).returncode != 0
+    mapped = run("perfetto_time_mapper.py", "--fwd-pass", "0")
+    assert mapped.returncode == 0, mapped.stderr
+    assert "0.000210s" in mapped.stdout
+    assert "0.000010s" in mapped.stdout and "0.000027s" in mapped.stdout
+    # Removing a pass opener leaves two nominal layers' worth of fused
+    # anchors. Those alone would silently attribute sampling to a layer.
+    trace.write_text(json.dumps([e for e in events if e.get("ts") != 1000040]))
+    result = run(breakdown, "--fwd-pass", "0", "--layer", "0")
+    assert result.returncode != 0 and "RMSNorm sequence" in result.stderr
 
 
 def test_kernel_duration_sum_does_not_become_wall_clock():

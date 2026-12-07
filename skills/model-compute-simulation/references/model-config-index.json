@@ -1070,7 +1070,7 @@
   "deepseek-v4.1-flash": {
     "display_name": "DeepSeek-V4.1-Flash",
     "hf_config_source": "deepseek-ai/DeepSeek-V4.1-Flash",
-    "hf_config_revision": "2cba9e42aa026125f3ed06c6d98c1db82f7ca027",
+    "hf_config_revision": "314113f8a7dadb388215396ba5fbee2c610a04d6",
     "num_hidden_layers": 40,
     "hidden_size": 5120,
     "num_attention_heads": 64,

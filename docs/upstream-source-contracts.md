@@ -58,6 +58,13 @@ the projection through the model's decode path.
 [GLM perf-sanity cases](../model-pr-optimization-history/tensorrt_llm/glm5-glm51/README.en.md)
 · [Kimi decode and graph coverage](../model-pr-optimization-history/tokenspeed/kimi/README.en.md).
 
+At the same TensorRT-LLM head, DeepSeek V4.1 Flash NVFP4's ModelingV2
+router selects distinct 2-, 8- and 32-rank GB300 targets. The two-node
+disaggregated stress case uses four ranks per worker and checks native KV
+transfer, cancellation and post-stress GSM8K. Read the worker layout and
+checkpoint alongside any reported acceptance length or accuracy.
+[ModelingV2 targets and two-node QA](../model-pr-optimization-history/tensorrt_llm/deepseek-v41/README.en.md).
+
 ## Comparing serving-client results
 
 Both clients serialize zero milliseconds for an empty TPOT distribution.
@@ -72,6 +79,16 @@ separately from the framework that served the requests.
 · [Field mapping and replay command](../skills/llm-serving-auto-benchmark/references/result-schema.md).
 
 ## Checkpoint identity in model planning
+
+For DeepSeek V4.1 Flash, count the local attention window and the compressed
+rows visible to each query. With ratio two, the first token in a pair has no
+access to that pair's compressed row. The KV source projects an index key
+when the group completes. Indexers downstream of the publisher can score
+up to 2,048 candidate blocks of eight keys. These limits apply to the
+static FLOP estimate for the base, 1017 and corresponding NVFP4 exports.
+[Visible rows](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_sparse_decode.py#L77-L88)
+· [Publisher and consumer](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/attention.py#L562-L576)
+· [Checkpoint revisions and model scope](../skills/model-compute-simulation/SKILL.md).
 
 SGLang's Nemotron 3.5 Decision 8B scores single-token labels after one
 bidirectional prefill. The two decision APIs share the checkpoint encoder.
@@ -128,6 +145,20 @@ exercised stage selection on native SGLang exports and records the corresponding
 token comparison, request timings and task scores.
 
 ### Layer boundaries and CUDA graph display lanes
+
+The vLLM 0.34.0 native Qwen2 decoder opens its first layer with a plain
+input norm, carries a residual into subsequent norms, and finishes with one
+more fused norm after the decoder loop. On the Qwen2.5-0.5B-Instruct B300
+eager trace, treating only fused norms as starts assigned the first
+attention of each pass to the wrong half. All 72 corrected layer ranges
+matched the device slices from Perfetto v59.1 within 0.5 microseconds when
+printed. On the December 7 vLLM main head the registry selects the Transformers
+backend for this checkpoint, so establish the norm sequence from the actual run.
+[Qwen2 decoder](https://github.com/vllm-project/vllm/blob/62d4bc3c7e33b1b6c906e233e6af2d3506c482ca/vllm/model_executor/models/qwen2.py#L304-L324)
+· [Final norm](https://github.com/vllm-project/vllm/blob/62d4bc3c7e33b1b6c906e233e6af2d3506c482ca/vllm/model_executor/models/qwen2.py#L428-L444)
+· [Native CUDA symbols](https://github.com/vllm-project/vllm/blob/62d4bc3c7e33b1b6c906e233e6af2d3506c482ca/csrc/layernorm_kernels.cu#L274-L306)
+· [Inspected main registry](https://github.com/vllm-project/vllm/blob/46996afaef52b75cc74132d197b55ecf4899395b/vllm/model_executor/models/registry.py#L831-L832)
+· [Perfetto JSON metadata handling](https://github.com/google/perfetto/blob/1e9c61e9844affd7dccd3d42d9ea9f3a3d10cf6d/src/trace_processor/importers/json/json_trace_parser.cc#L482-L489).
 
 In the SGLang Llama path the first input norm starts the residual stream,
 attention and FFN each have a norm boundary, and the model applies a final
@@ -301,6 +332,16 @@ Use the concrete producer and selector when diagnosing DSA/V4.1 traces:
   latency from the actual accepted-token count.
 
 ## Memory sizing
+
+On SGLang Qwen3.5-122B-A10B-FP8, 12 of the 48 text layers allocate
+full-attention KV per token. In the H200 TP2 log, BF16 KV consumes 30.00 GiB
+per rank for 2,621,190 tokens, consistent with 12,288 bytes per token.
+The 26.97 GiB recurrent allocation scales separately with slots and state
+shape. Use the logged storage dtype and attention TP to cross-check the
+payload, and the scheduler limits for concurrency.
+[Checkpoint layer interval and KV geometry](https://huggingface.co/Qwen/Qwen3.5-122B-A10B-FP8/blob/a099dee70ccfcd8d5dda56aaa0b60cb8ecadabc9/config.json)
+· [SGLang pool layer selection](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/model_executor/pool_configurator.py#L328-L343)
+· [Per-rank log patterns](../skills/llm-serving-capacity-planner/references/log-patterns.md).
 
 SGLang logs the scheduler token pool, running-request limit and model context
 length together. vLLM logs non-default CLI arguments as a dictionary that

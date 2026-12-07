@@ -152,7 +152,11 @@ def annotate(
             "args": {"sort_index": -1000},
         },
     ]
-    origin = min(e["ts"] for e in events if finite_time(e.get("ts")))
+    origin = min(
+        e["ts"]
+        for e in events
+        if finite_time(e.get("ts")) and e.get("ph") not in ("M", "c", "s", "t", "f")
+    )
     rows = []
     for index, anchor in enumerate(selected):
         pass_id, layer_index = divmod(index, num_layers)

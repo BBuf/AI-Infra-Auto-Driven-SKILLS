@@ -23,6 +23,8 @@ def normalize_model_config(raw: dict) -> dict:
             or config.get("hybrid_override_pattern")
             or []
         )
+    if config.get("model_type") == "deepseek_v41_text":
+        config.setdefault("attention_type", "csa_hca_v41")
     if config.get("model_type") in ("qwen3_5_text", "qwen3_5_moe_text"):
         config.setdefault("attention_type", "hybrid_gated_delta_gqa_qk_norm")
         config.setdefault("attn_output_gate", True)
