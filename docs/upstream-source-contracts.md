@@ -421,6 +421,11 @@ Use the concrete producer and selector when diagnosing DSA/V4.1 traces:
 
 ## Memory sizing
 
+For cold requests in an SGLang paged KV pool, use the page size resolved at
+startup. A page tail belongs to the request that owns the page. Round each
+independent sequence up before dividing the token capacity and applying the
+scheduler cap. [Page allocation](https://github.com/sgl-project/sglang/blob/a4d93b2ee0dbb79705671c45e234af869832b46a/python/sglang/srt/mem_cache/allocator/paged.py#L219-L254) · [Page-count calculation](https://github.com/sgl-project/sglang/blob/a4d93b2ee0dbb79705671c45e234af869832b46a/python/sglang/srt/mem_cache/utils.py#L238-L263).
+
 On SGLang Qwen3.5-122B-A10B-FP8, 12 of the 48 text layers allocate
 full-attention KV per token. In the H200 TP2 log, BF16 KV consumes 30.00 GiB
 per rank for 2,621,190 tokens, consistent with 12,288 bytes per token.
