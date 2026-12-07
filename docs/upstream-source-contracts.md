@@ -135,6 +135,13 @@ scenarios have their own SLAs. Upstream's speed table used 1,024 input and
 
 ## Checkpoint identity in model planning
 
+SGLang's Mistral Large 4 parser and loader both inspect the weight layout.
+The FP8 release has a Transformers config alongside native shards. Its NVFP4
+counterpart has native shards and a per-layer mixed-precision map. Inspect
+the file list at the pinned revision before testing a converted checkpoint.
+[Native parser selection](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/hf_transformers/mistral_utils.py#L746-L781)
+· [Day-0 loading and state checks](../skills/model-optimization/sglang-model-day0-support/references/day0-contract.md#mistral-large-4-native-checkpoint-layout).
+
 When pinning a GitHub-hosted renderer or template, the Contents API can
 return a raw download URL for the same repository, revision and path.
 Compare a pinned `ref` or raw path with the release-lock commit. The
