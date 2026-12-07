@@ -78,7 +78,27 @@ python3 scripts/replay_trusted_request_dump.py \
   --parallel 1
 ```
 
-If that happens, the allowlist is the problem, not the dump.
+For a streaming `/generate` replay, read the full SSE response. The
+tokenizer manager can return a terminal `meta_info.finish_reason` with
+`type=abort`, a message and a status code. The HTTP server can also emit a
+top-level `error` followed by `[DONE]` for an invalid request. An interrupted
+connection can close before `[DONE]`. Each case makes the trusted replay CLI
+exit nonzero, including when HTTP headers have already reported 200.
+[Scheduler abort handling](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/managers/tokenizer_manager.py#L2925-L2948)
+· [Native SSE emitter](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/entrypoints/http_server.py#L1001-L1046).
+
+For multiple prompts or parallel samples, `idx` identifies the replayed
+record and `batch_index` identifies an output within that record. A
+stream can interleave updates from different outputs. The helper checks
+the complete output set against the prompts and their parallel sample count.
+Beam search emits one response row per prompt, with returned sequences inside
+that row. Older unindexed streams can distinguish outputs by request ID.
+Each row's `elapsed_seconds` is the total
+client time for that replayed request, including consumption of the body.
+`--speed` scales the offsets between recorded starts. `--parallel` can
+delay a start while an earlier request occupies a worker.
+[Prompt count and beam fan-out](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/managers/io_struct.py#L574-L645)
+· [Batch collection and streamed indices](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/managers/tokenizer_manager.py#L3268-L3305).
 
 Use replay before profiling when:
 

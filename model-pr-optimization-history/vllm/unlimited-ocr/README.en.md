@@ -13,14 +13,14 @@
 | `vllm/model_executor/models/unlimited_ocr2.py` | [#64016](https://github.com/vllm-project/vllm/pull/64016), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
 | `vllm/renderers/unlimited_ocr2.py` | [#64016](https://github.com/vllm-project/vllm/pull/64016) |
 | `vllm/transformers_utils/configs/unlimited_ocr.py` | [#46564](https://github.com/vllm-project/vllm/pull/46564), [#64016](https://github.com/vllm-project/vllm/pull/64016) |
-| `vllm/transformers_utils/processors/unlimited_ocr.py` | [#46564](https://github.com/vllm-project/vllm/pull/46564), [#64016](https://github.com/vllm-project/vllm/pull/64016), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/transformers_utils/processors/unlimited_ocr.py` | [#46564](https://github.com/vllm-project/vllm/pull/46564), [#64016](https://github.com/vllm-project/vllm/pull/64016), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
-- Git-traced PRs: 25
+- Git timeline checked through [a9e1beb424bd](https://github.com/vllm-project/vllm/commit/a9e1beb424bdec11a37919e108797d0cc01799fb) on 2026-12-07
+- Git-traced PRs: 26
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 25
+- Total PRs in this document: 26
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -53,6 +53,7 @@
 | 2026-11-27 | [#68623](https://github.com/vllm-project/vllm/pull/68623) | merged | [Bugfix][Multimodal] Match multimodal token counts to the processor for Unlimited-OCR, DeepSeek-OCR, MiniCPM-V 4.6 and MiniCPM-OCR | `tests/models/multimodal/processing/test_unlimited_ocr.py`, `vllm/model_executor/models/unlimited_ocr.py` |
 | 2026-12-06 | [#71947](https://github.com/vllm-project/vllm/pull/71947) | merged | [PP] Unify intermediate tensor specs across the model runner and transports | `vllm/model_executor/models/unlimited_ocr.py` |
 | 2026-12-06 | [#72092](https://github.com/vllm-project/vllm/pull/72092) | merged | [Refactor][Models] Remove dead code from modeling files | `vllm/model_executor/models/unlimited_ocr.py` |
+| 2026-12-07 | [#71612](https://github.com/vllm-project/vllm/pull/71612) | merged | [MM] Support mm_device_do_normalize for DeepSeek-OCR | `vllm/transformers_utils/processors/unlimited_ocr.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -894,6 +895,19 @@ diff -- vllm/model_executor/models/unlimited_ocr.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/unlimited_ocr.py` modified +2/-2
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/unlimited_ocr.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #71612 - [MM] Support mm_device_do_normalize for DeepSeek-OCR
+
+- Status/date: merged / 2026-12-07T09:12:42Z
+
+Both Baidu checkpoints use the DeepSeek-OCR vision path. The first Unlimited-OCR processor overrides tokenization to disable cropping for multi-image requests. It now forwards the normalization choice into the shared processor. Unlimited-OCR-2 inherits tokenization and keeps its own aspect-ratio-preserving page preparation. These differences matter when comparing input tensors or timing multiple pages. [Processor overrides](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/transformers_utils/processors/unlimited_ocr.py#L30-L64) · [Model inheritance](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/model_executor/models/unlimited_ocr.py#L399-L406).
+
+```python
+cropping=cropping,
+do_normalize=do_normalize,
+```
+
+The shared model normalizes both global pages and nonempty crop tensors before encoding. The upstream test covers `baidu/Unlimited-OCR` and `baidu/Unlimited-OCR-2`, comparing raw uint8 inputs after the native transform with the host reference. The H200 report gives greedy-token parity for both checkpoints. Its additional encoder-graph result is for DeepSeek-OCR. [Full diff, 295 lines in five files, +87/−10](https://github.com/vllm-project/vllm/pull/71612/files) · [Shared implementation and test details](../deepseek-ocr/README.en.md#pr-71612---mm-support-mm_device_do_normalize-for-deepseek-ocr) · [Upstream runs](https://github.com/vllm-project/vllm/pull/71612).
 
 ## Gap-Closure Notes
 

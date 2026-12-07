@@ -76,10 +76,25 @@ def test_newly_indexed_models_return_public_originals() -> None:
 
 
 def test_unindexed_models_return_no_match() -> None:
-    qwen_image = json.loads(run_script("Qwen-Image", "--format", "json").stdout)
+    qwen_image = json.loads(run_script("Qwen-Image-Edit-2509", "--format", "json").stdout)
 
     assert qwen_image["kind"] == "no_match"
     assert "No public original architecture diagram" in qwen_image["message"]
+
+
+def test_image_generation_and_audio_models_resolve_their_own_variants():
+    cases = {
+        "Qwen/Qwen-Image 模型结构图": "qwen-image-architecture",
+        "Qwen/Qwen-Image-Layered": "qwen-image-layered-architecture",
+        "Qwen Image 2.0 architecture diagram": "qwen-image-20-architecture",
+        "LiquidAI/LFM3-Audio-2B": "lfm3-audio-2b-architecture",
+        "LFM3-Omni-2B的架构图": "lfm3-omni-2b-architecture",
+    }
+    for model, expected in cases.items():
+        assert [entry["id"] for entry in MODULE.find_existing(model, 4)] == [expected]
+    for query in ("Qwen-Image-2.1", "Qwen-Image-2512", "Qwen-Image-Layered-2",
+                  "LFM3", "LFM3-Audio-20B", "LFM3-Omni-2.5B"):
+        assert MODULE.find_existing(query, 4) == []
 
 
 def test_list_known_returns_indexed_originals() -> None:

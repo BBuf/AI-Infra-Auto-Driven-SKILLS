@@ -480,7 +480,11 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
         "mistral-small-4": {"include": ["*mistral*", "*ministral*"], "exclude": []},
         "mixtral-quark-int4fp8-moe": {"include": ["*mixtral*", "*quark*"], "exclude": []},
         "moss-vl": {"include": ["*moss_vl*", "*moss-vl*"], "exclude": []},
-        "nemotron-super": {"include": ["*nemotron*", "*jet_nemotron*"], "exclude": ["*nemotron*decision*"]},
+        "nemotron-super": {"include": [
+            "*nemotron*",
+            "python/sglang/kernels/ops/attention/fla/fused_recurrent.py",
+            "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py",
+        ], "exclude": ["*nemotron*decision*"]},
         "qwen-vlm-omni-asr": {
             "include": [
                 "*qwen2_vl*",
@@ -1261,7 +1265,9 @@ def reused_bundles(
     cards_zh: dict[int, str],
 ) -> list["PRBundle"]:
     bundles: list[PRBundle] = []
-    for number in numbers:
+    for number in cards_en:
+        if number not in numbers:
+            continue
         info = existing_card_info(
             framework, number, cards_en.get(number, ""), cards_zh.get(number, "")
         )
@@ -1512,7 +1518,7 @@ def existing_card_info(
     heading = re.search(rf"(?m)^### PR #{number} - (.+)$", card_text)
     link = re.search(r"(?m)^- (?:Link|链接):\s*(\S+)", card_text)
     status = re.search(
-        r"(?m)^- (?:Status/date|状态/时间):\s*([^/\n]+?)\s*/\s*(\d{4}-\d{2}-\d{2}|unknown)",
+        r"(?m)^- (?:Status/date|状态/时间):\s*([^/\n]+?)\s*/\s*(\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?|unknown)",
         card_text,
     )
     state = status.group(1).strip() if status else "unknown"
@@ -1528,7 +1534,7 @@ def existing_card_info(
         "state": state,
     }
     if when != "unknown":
-        timestamp = f"{when}T00:00:00Z"
+        timestamp = when if "T" in when else f"{when}T00:00:00Z"
         if state == "merged":
             info["merged_at"] = timestamp
         elif state in {"closed", "closed-unmerged"}:
@@ -2204,16 +2210,17 @@ def rebuild(
                     ):
                         bundle.source_tags.add("existing-card-keep")
             bundles = sorted(
-                fetched
-                + reused_bundles(
+                reused_bundles(
                     framework,
                     reuse,
                     traces,
                     source_tags,
                     existing_cards_en,
                     existing_cards_zh,
-                ),
-                key=sort_key,
+                ) + fetched,
+                # Legacy cards often record only a day. A stable sort retains
+                # their published order when no finer timestamp is available.
+                key=lambda bundle: sort_key(bundle)[0],
             )
             print(f"{framework}/{model}: fetched total={len(bundles)}", flush=True)
             # Rejected issue numbers/unavailable entries without historical

@@ -43,6 +43,7 @@ python3 scripts/query.py --framework sglang --model qwen3-core --paths-only
 python3 scripts/query.py --framework sglang --model qwen3-core "fused qk norm rope"
 python3 scripts/query.py --framework vllm "DeepSeek-V4 fused norm router" --limit 5
 python3 scripts/query.py --framework tensorrt_llm --model deepseek-v41 '#22792'
+python3 scripts/query.py --framework vllm --model deepseek-ai/DeepSeek-OCR '#71612'
 python3 scripts/query.py --framework tokenspeed --model qwen35 --paths-only
 python3 scripts/query.py --model openbmb/MiniCPM-V-4_6 --paths-only
 python3 scripts/query.py --framework tokenspeed --paths-only Qwen/Qwen3.6-35B-A3B-FP8

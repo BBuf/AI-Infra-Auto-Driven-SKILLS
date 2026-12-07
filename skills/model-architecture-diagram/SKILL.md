@@ -48,11 +48,13 @@ For a direct match, show the original image. Good direct matches include:
 - DeepSeek V3/V3.2/V4, GLM-5, Kimi K2/K2.5/K3, MiniMax M2.5, Qwen3.5, Qwen3-VL, and Step 3.5 Flash from InfraTech.
 - DeepSeek-OCR and DeepSeek-OCR 2 have separate encoder/decoder diagrams. GLM-OCR shows its layout detector, recognition model and key information extraction path.
 - Qwen3-Omni shows the Thinker, Talker and streaming codec decoder used by the 30B-A3B-Instruct release. Query the family or Instruct checkpoint for that figure. The Thinking and Captioner checkpoints have different outputs.
+- For Qwen-Image, name the release. The original figure shows the double-stream MMDiT, Layered shows RGBA layer decomposition, and 2.0 shows the Qwen3-VL conditioning path.
 - Qwen3.8-Flash-Next has an official diagram (also named `qwen4_exp` in runtime code). Plain Qwen3.8 2.4T remains `no_match`; these are different architectures.
 - MiMo V2.6, MiMo V2.5 Pro and GLM-5.2 have indexed originals. GLM-5.3 remains `no_match` because no direct diagram was verified.
 - Granite 4.0 H-Tiny links to IBM’s diagram of the 40-layer hybrid with 64 routed experts.
 - MiniCPM-V 4.5 shows image and video token compression. MiniCPM-o 4.5 shows the full-duplex speech and video pipeline. Include the V or o variant and version in the query.
 - LFM2 links to the dense and MoE language backbone. LFM2-VL links to the official vision and text data flow for the 450M and 1.6B release.
+- LFM3-Audio-2B and LFM3-Omni-2B have separate author diagrams. The Omni figure includes the vision encoder and connector alongside the speech and text paths.
 - Hunyuan-A13B, Kimi-VL, Qwen3, Qwen3-VL detail flows, MiniMax M2, and Llama 4 architecture/module diagrams from self-llm.
 - Z-Image, Wan2.1, Wan2.2, HunyuanVideo, Hunyuan3D 2.0, and FLUX.1 diffusion architecture/module diagrams from public GitHub sources.
 

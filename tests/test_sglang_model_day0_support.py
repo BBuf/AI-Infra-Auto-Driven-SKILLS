@@ -166,6 +166,58 @@ def test_complete_bundle_passes(tmp_path):
     assert validator.validate_bundle(tmp_path, {"sgl-project/sglang"}, []) == []
 
 
+@pytest.mark.parametrize(
+    "revision",
+    ["main", "`v1.2.0`", "abcdef1", "", "[main](https://github.com/a/b/blob/main/file)",
+     f"https://github.com/a/other/commit/{'a' * 40}"],
+)
+def test_public_release_table_reports_the_unpinned_revision(tmp_path, revision):
+    write_complete_bundle(tmp_path)
+    table = (
+        "| Component | Public source | Immutable revision |\n"
+        "| --- | --- | --- |\n"
+        f"| Model | `https://huggingface.co/Qwen/model` | `{'a' * 40}` |\n"
+        f"| Template | [file](https://github.com/a/b) | {revision} |\n"
+        f"| Tokenizer | https://huggingface.co/Qwen/model | [snapshot](https://huggingface.co/Qwen/model/tree/{'a' * 40}) |\n"
+        "| Wheel | https://pypi.org/project/example | 1.2.3 |\n"
+    )
+    lock = tmp_path / "release-lock.md"
+    text = lock.read_text().replace("All revisions are immutable.", table)
+    lock.write_text(text)
+    [finding] = validator.validate_bundle(tmp_path, {"sgl-project/sglang"}, [])
+    bad_line = next(i for i, row in enumerate(text.splitlines(), 1) if row.startswith("| Template"))
+    assert "release-lock.md" in finding and f"line {bad_line}" in finding
+    template = "| Template | [file](https://github.com/a/b) | "
+    lock.write_text(text.replace(template + revision, template + "b" * 40))
+    assert validator.validate_bundle(tmp_path, {"sgl-project/sglang"}, []) == []
+
+
+@pytest.mark.parametrize(
+    "source,revision,valid",
+    [
+        ("huggingface.co/datasets/org/data", "hf.co/datasets/org/data/tree/REV", True),
+        ("hf.co/spaces/org/app", "huggingface.co/api/spaces/org/app/revision/REV", True),
+        ("huggingface.co/datasets/org/data", "hf.co/datasets/org/other/tree/REV", False),
+        ("huggingface.co/org/app", "hf.co/spaces/org/app/tree/REV", False),
+        ("github.com/org/code", "github.com/org/code/resolve/REV/file.py", False),
+        ("hf.co/org/model", "hf.co/org/model/raw/REV/file.py", True),
+        ("hf.co/org/model", "hf.co/org/model/revision/REV", False),
+        ("github.com/org/code", "github.com/org/code/blob/REV/file.py", True),
+        ("github.com/org/code/blob/" + "b" * 40 + "/config", "github.com/org/code/tree/REV", False),
+        ("hf.co/org/model/resolve/" + "a" * 40 + "/config.json", "hf.co/org/model/tree/REV", True),
+        ("hf.co/legacy", "huggingface.co/legacy/resolve/REV/config.json", True),
+    ],
+)
+def test_release_lock_commit_link_uses_the_source_repository(tmp_path, source, revision, valid):
+    write_complete_bundle(tmp_path)
+    lock = tmp_path / "release-lock.md"
+    table = ("| Public source | Immutable revision |\n|---|---|\n"
+             f"| https://{source} | [snapshot](https://{revision.replace('REV', 'a' * 40)}) |")
+    lock.write_text(lock.read_text().replace("All revisions are immutable.", table))
+    findings = validator.validate_bundle(tmp_path, {"sgl-project/sglang"}, [])
+    assert (findings == []) == valid
+
+
 def test_missing_file_and_placeholder_are_reported_together(tmp_path):
     write_complete_bundle(tmp_path)
     (tmp_path / "release-lock.md").unlink()

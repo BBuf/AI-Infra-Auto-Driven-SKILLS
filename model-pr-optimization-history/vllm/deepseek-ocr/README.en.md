@@ -6,17 +6,17 @@
 | --- | --- |
 | `recipes/models/deepseek-ai/DeepSeek-OCR.yaml` | no retained PR matched this path |
 | `tests/models/multimodal/generation/test_deepseek_ocr.py` | [#64091](https://github.com/vllm-project/vllm/pull/64091) |
-| `tests/models/multimodal/processing/test_deepseek_ocr.py` | [#36670](https://github.com/vllm-project/vllm/pull/36670), [#59417](https://github.com/vllm-project/vllm/pull/59417), [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
-| `vllm/model_executor/models/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#28617](https://github.com/vllm-project/vllm/pull/28617), [#31569](https://github.com/vllm-project/vllm/pull/31569), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#34085](https://github.com/vllm-project/vllm/pull/34085), [#36670](https://github.com/vllm-project/vllm/pull/36670), [#43586](https://github.com/vllm-project/vllm/pull/43586), [#59417](https://github.com/vllm-project/vllm/pull/59417), [#64091](https://github.com/vllm-project/vllm/pull/64091), [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
+| `tests/models/multimodal/processing/test_deepseek_ocr.py` | [#36670](https://github.com/vllm-project/vllm/pull/36670), [#59417](https://github.com/vllm-project/vllm/pull/59417), [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
+| `vllm/model_executor/models/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#28617](https://github.com/vllm-project/vllm/pull/28617), [#31569](https://github.com/vllm-project/vllm/pull/31569), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#34085](https://github.com/vllm-project/vllm/pull/34085), [#36670](https://github.com/vllm-project/vllm/pull/36670), [#43586](https://github.com/vllm-project/vllm/pull/43586), [#59417](https://github.com/vllm-project/vllm/pull/59417), [#64091](https://github.com/vllm-project/vllm/pull/64091), [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623), ... (13 total) |
 | `vllm/transformers_utils/chat_templates/template_deepseek_ocr.jinja` | [#27247](https://github.com/vllm-project/vllm/pull/27247) |
-| `vllm/transformers_utils/processors/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#33909](https://github.com/vllm-project/vllm/pull/33909) |
+| `vllm/transformers_utils/processors/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
-- Git-traced PRs: 12
+- Git timeline checked through [a9e1beb424bd](https://github.com/vllm-project/vllm/commit/a9e1beb424bdec11a37919e108797d0cc01799fb) on 2026-12-07
+- Git-traced PRs: 13
 - Extra PRs preserved from existing docs: 30
-- Total PRs in this document: 42
+- Total PRs in this document: 43
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -66,6 +66,7 @@
 | 2026-10-28 | [#64091](https://github.com/vllm-project/vllm/pull/64091) | merged | [Bugfix][Multimodal] Fix DeepSeek-OCR zero-sum patch guard in _encode… | `tests/models/multimodal/generation/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py` |
 | 2026-11-19 | [#68127](https://github.com/vllm-project/vllm/pull/68127) | merged | [Bugfix][Multimodal] Size image placeholders from request-level processor kwargs in DeepSeek-OCR/VL2, LightOnOCR and Molmo2 | `tests/models/multimodal/processing/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py` |
 | 2026-11-27 | [#68623](https://github.com/vllm-project/vllm/pull/68623) | merged | [Bugfix][Multimodal] Match multimodal token counts to the processor for Unlimited-OCR, DeepSeek-OCR, MiniCPM-V 4.6 and MiniCPM-OCR | `tests/models/multimodal/processing/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py` |
+| 2026-12-07 | [#71612](https://github.com/vllm-project/vllm/pull/71612) | merged | [MM] Support mm_device_do_normalize for DeepSeek-OCR | `tests/models/multimodal/processing/test_deepseek_ocr.py`, `vllm/model_executor/models/deepseek_ocr.py`, `vllm/transformers_utils/processors/deepseek_ocr.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1701,6 +1702,18 @@ diff -- vllm/model_executor/models/deepseek_ocr.py
   - tests: `tests/models/multimodal/processing/test_deepseek_ocr.py` modified +29/-0
   - runtime: `vllm/model_executor/models/deepseek_ocr.py` modified +5/-3
 - Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_deepseek_ocr.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #71612 - [MM] Support mm_device_do_normalize for DeepSeek-OCR
+
+- Status/date: merged / 2026-12-07T09:12:42Z
+
+DeepSeek-OCR can now send uint8 global pages and local crops to the vision tower. Its processor keeps resize, padding and crop selection on the host. With device normalization enabled, the processor skips both rescaling and normalization. Before SAM/CLIP the model applies a BCHW transform with rescale 1/255, mean 0.5 and standard deviation 0.5. Eager and batched encoders both do this. Graph capture builds dummy inputs with the normalizer's input dtype. [Processor](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/transformers_utils/processors/deepseek_ocr.py#L267-L286) · [Vision tower](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/model_executor/models/deepseek_ocr.py#L306-L320) · [Graph inputs](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/model_executor/models/deepseek_ocr.py#L705-L730).
+
+```python
+image_transform = self.image_transform if do_normalize else T.PILToTensor()
+```
+
+The new test uses an 800 × 1,200 RGB image and checks both nonempty tensor collections against the CPU-normalized path. The authors report identical greedy output tokens for three images on H200 and also exercised encoder graphs on DeepSeek-OCR. The diff changes the shared processor, DeepSeek-OCR model, Unlimited-OCR override, test and support table. DeepSeek-OCR-2 has its own model path and was outside this change. [Full diff, 295 lines in five files, +87/−10](https://github.com/vllm-project/vllm/pull/71612/files) · [Reported validation](https://github.com/vllm-project/vllm/pull/71612).
 
 ## Gap-Closure Notes
 

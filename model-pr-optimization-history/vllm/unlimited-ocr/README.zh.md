@@ -13,14 +13,14 @@
 | `vllm/model_executor/models/unlimited_ocr2.py` | [#64016](https://github.com/vllm-project/vllm/pull/64016), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
 | `vllm/renderers/unlimited_ocr2.py` | [#64016](https://github.com/vllm-project/vllm/pull/64016) |
 | `vllm/transformers_utils/configs/unlimited_ocr.py` | [#46564](https://github.com/vllm-project/vllm/pull/46564), [#64016](https://github.com/vllm-project/vllm/pull/64016) |
-| `vllm/transformers_utils/processors/unlimited_ocr.py` | [#46564](https://github.com/vllm-project/vllm/pull/46564), [#64016](https://github.com/vllm-project/vllm/pull/64016), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/transformers_utils/processors/unlimited_ocr.py` | [#46564](https://github.com/vllm-project/vllm/pull/46564), [#64016](https://github.com/vllm-project/vllm/pull/64016), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
-- git 追溯 PR 数: 25
+- Git 时间线核对至 [a9e1beb424bd](https://github.com/vllm-project/vllm/commit/a9e1beb424bdec11a37919e108797d0cc01799fb)（2026-12-07）
+- git 追溯 PR 数: 26
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 25
+- 当前文档总 PR 数: 26
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -53,6 +53,7 @@
 | 2026-11-27 | [#68623](https://github.com/vllm-project/vllm/pull/68623) | merged | [Bugfix][Multimodal] Match multimodal token counts to the processor for Unlimited-OCR, DeepSeek-OCR, MiniCPM-V 4.6 and MiniCPM-OCR | `tests/models/multimodal/processing/test_unlimited_ocr.py`, `vllm/model_executor/models/unlimited_ocr.py` |
 | 2026-12-06 | [#71947](https://github.com/vllm-project/vllm/pull/71947) | merged | [PP] Unify intermediate tensor specs across the model runner and transports | `vllm/model_executor/models/unlimited_ocr.py` |
 | 2026-12-06 | [#72092](https://github.com/vllm-project/vllm/pull/72092) | merged | [Refactor][Models] Remove dead code from modeling files | `vllm/model_executor/models/unlimited_ocr.py` |
+| 2026-12-07 | [#71612](https://github.com/vllm-project/vllm/pull/71612) | merged | [MM] Support mm_device_do_normalize for DeepSeek-OCR | `vllm/transformers_utils/processors/unlimited_ocr.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -894,6 +895,19 @@ diff -- vllm/model_executor/models/unlimited_ocr.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/unlimited_ocr.py` modified +2/-2
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/unlimited_ocr.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #71612 - [MM] Support mm_device_do_normalize for DeepSeek-OCR
+
+- 状态/时间: merged / 2026-12-07T09:12:42Z
+
+百度两个 checkpoint 均使用 DeepSeek-OCR 的视觉编码路径。Unlimited-OCR 一代覆写了分词逻辑，多图请求会禁用裁块，此次改动将归一化开关继续传给共享处理器。Unlimited-OCR-2 继承分词逻辑，保留自己的按宽高比填充整页实现。核对多页输入或计时时要保留这一区别。[两种处理器](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/transformers_utils/processors/unlimited_ocr.py#L30-L64) · [模型继承关系](https://github.com/vllm-project/vllm/blob/c1cfda79fab0edf9994f48a5124dc504430925d8/vllm/model_executor/models/unlimited_ocr.py#L399-L406)。
+
+```python
+cropping=cropping,
+do_normalize=do_normalize,
+```
+
+共享模型在编码前归一化整页和非空裁块。上游测试对 `baidu/Unlimited-OCR` 和 `baidu/Unlimited-OCR-2` 分别比较原始 uint8 经 native 变换后的数值与主机参考。作者报告两个 checkpoint 在 H200 上的贪心输出 token 一致，另行测试 encoder graph 的模型是 DeepSeek-OCR。[完整 diff，共 5 个文件、295 行，+87/−10](https://github.com/vllm-project/vllm/pull/71612/files) · [共享实现及测试](../deepseek-ocr/README.zh.md#pr-71612---mm-support-mm_device_do_normalize-for-deepseek-ocr) · [上游实测](https://github.com/vllm-project/vllm/pull/71612)。
 
 ## 补漏结论
 

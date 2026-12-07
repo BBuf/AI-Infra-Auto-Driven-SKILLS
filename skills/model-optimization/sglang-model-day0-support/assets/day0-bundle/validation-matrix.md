@@ -15,8 +15,8 @@ collectives, role transfer, or parser markers.
 | Gate | Lane | Command or procedure | Expected result | Evidence |
 | --- | --- | --- | --- | --- |
 | Source | Revision lock | `{{SOURCE_CHECK}}` | All revisions immutable | `{{SOURCE_RESULT}}` |
-| Load | Eager short generation | `{{LOAD_COMMAND}}` | Deterministic output | `{{LOAD_RESULT}}` |
-| Protocol | Streaming/tools | `{{PROTOCOL_COMMAND}}` | Reference-equivalent fields | `{{PROTOCOL_RESULT}}` |
+| Load | Eager task request | `{{LOAD_COMMAND}}` | Deterministic task output | `{{LOAD_RESULT}}` |
+| Protocol | `{{PUBLIC_ENDPOINT}}` | `{{PROTOCOL_COMMAND}}` | Reference-equivalent fields | `{{PROTOCOL_RESULT}}` |
 | State | Cache/spec/graph | `{{STATE_COMMAND}}` | No rejected or padded state leaks | `{{STATE_RESULT}}` |
 | Topology | `{{TOPOLOGY}}` | `{{TOPOLOGY_COMMAND}}` | Correct and live on every rank | `{{TOPOLOGY_RESULT}}` |
 | Quality/performance | Accuracy and capacity | `{{QUALITY_COMMAND}}` | `{{QUALITY_THRESHOLD}}` | `{{QUALITY_RESULT}}` |

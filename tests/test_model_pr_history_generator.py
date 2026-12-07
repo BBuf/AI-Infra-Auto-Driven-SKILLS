@@ -600,6 +600,40 @@ Filter used in this pass.
         self.assertIn("Manual addendum.\n\n## Implementation File Coverage", rendered)
         self.assertTrue(rendered.startswith("# SGLang Kimi"))
 
+    def test_rerender_keeps_same_day_merge_order(self):
+        # Older cards retain just the day. Their original order is the only
+        # record of which PR landed first. New cards can store the full time.
+        dates = {21: "2026-01-02", 8: "2026-01-02", 15: "2026-01-02T11:30:00Z"}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            history = root / "history"
+            model = history / "sglang/kimi"
+            model.mkdir(parents=True)
+            for lang, coverage, timeline, status in (
+                ("en", "Implementation File Coverage", "Timeline", "Status/date"),
+                ("zh", "模型实现文件覆盖", "时间线", "状态/时间"),
+            ):
+                rows, cards = [], []
+                for number, date in dates.items():
+                    url = f"https://github.com/sgl-project/sglang/pull/{number}"
+                    rows.append(f"| {date[:10]} | [#{number}]({url}) | merged | Title | file |")
+                    cards.append(f"### PR #{number} - Title\n\n- {status}: merged / {date}")
+                (model / f"README.{lang}.md").write_text(
+                    f"# History\n\n## {coverage}\n\n## {timeline}\n\n" + "\n".join(rows)
+                    + "\n\n" + "\n\n".join(cards) + "\n"
+                )
+            with mock.patch.multiple(self.mod, ROOT=root, HISTORY_ROOT=history,
+                                     CACHE_PATH=root / "cache.json"), \
+                 mock.patch.object(self.mod, "run", return_value=""), \
+                 mock.patch.object(self.mod, "gh_api", side_effect=AssertionError("unexpected fetch")):
+                self.mod.rebuild(frameworks=["sglang"], models=["kimi"])
+                for lang in ("en", "zh"):
+                    self.assertEqual(list(self.mod.extract_existing_timeline_rows("sglang", "kimi", lang)), list(dates))
+                    cards = self.mod.extract_existing_cards("sglang", "kimi", lang)
+                    self.assertEqual(list(cards), list(dates))
+                meta = self.mod.existing_card_info("sglang", 15, cards[15], "")
+                self.assertEqual(meta["merged_at"], dates[15])
+
 
 if __name__ == "__main__":
     unittest.main()

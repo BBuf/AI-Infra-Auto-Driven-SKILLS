@@ -69,6 +69,9 @@ def _tokenize(value: str) -> list[str]:
 def _preferred_model_slugs(query: str) -> tuple[str, ...]:
     normalized = query.lower().replace("_", "-")
     compact = re.sub(r"[^a-z0-9]+", "", normalized)
+    ocr = re.fullmatch(r"(?:deepseekai)?deepseekocr(2)?(?:forcausallm)?", compact)
+    if ocr:
+        return ("deepseek-ocr-2" if ocr[1] else "deepseek-ocr",)
     # Published checkpoint names can have distinct implementation and recipe histories.
     if "qwen38flashnext" in compact:
         return ("qwen4-exp", "qwen38")

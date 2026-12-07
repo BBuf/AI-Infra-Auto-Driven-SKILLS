@@ -21,7 +21,7 @@ from typing import Any, Sequence
 
 import requests
 
-Record = tuple[object, dict[str, Any], float, float]
+Record = tuple[object, dict[str, Any] | list[dict[str, Any]], float, float]
 
 
 def normalize_mm_data_item(item: Any) -> Any:
@@ -84,7 +84,9 @@ def to_plain_dict(obj: Any) -> dict[str, Any]:
 def request_to_json_data(req: Any) -> dict[str, Any]:
     json_data = normalize_request_data(to_plain_dict(req))
     sampling_params = json_data.get("sampling_params")
-    if sampling_params is not None and not isinstance(sampling_params, dict):
+    if isinstance(sampling_params, list):
+        json_data["sampling_params"] = [to_plain_dict(item) for item in sampling_params]
+    elif sampling_params is not None:
         json_data["sampling_params"] = to_plain_dict(sampling_params)
     return json_data
 
@@ -117,6 +119,49 @@ def validate_replay_args(args: argparse.Namespace) -> None:
         raise ValueError("--timeout must be greater than zero")
 
 
+def expected_outputs(request: dict, recorded) -> int | None:
+    """Count native /generate response rows from the wire request."""
+    text = request.get("text")
+    ids = request.get("input_ids")
+    embeds = request.get("input_embeds")
+    if isinstance(text, (list, str)):
+        prompts = len(text) if isinstance(text, list) else 1
+    elif isinstance(ids, list):
+        prompts = len(ids) if ids and isinstance(ids[0], list) else 1
+    elif isinstance(embeds, list) and embeds and embeds[0]:
+        prompts = len(embeds) if isinstance(embeds[0][0], list) else 1
+    else:
+        return len(recorded) if isinstance(recorded, list) else None
+
+    params = request.get("sampling_params") or {}
+    if isinstance(params, list):
+        params = params[0]  # Native batches require the same n for each prompt.
+    width = params.get("beam_width")
+    samples = 1 if isinstance(width, int) and width > 1 else params.get("n", 1)
+    return prompts * samples if type(samples) is int and samples > 0 else None
+
+
+def response_outputs(response: requests.Response, stream: bool):
+    """Yield native /generate outputs with their optional batch index."""
+    if not stream:
+        body = response.json()
+        if isinstance(body, list):
+            yield from enumerate(body)
+        else:
+            yield None, body
+        return
+
+    for line in response.iter_lines():
+        if not line.startswith(b"data:"):
+            continue
+        payload = line[5:].strip()
+        if payload == b"[DONE]":
+            return
+        output = json.loads(payload)
+        yield output.get("index"), output
+    raise ValueError("stream ended before [DONE]")
+
+
 def run_one_request(
     record: Record,
     args: argparse.Namespace,
@@ -126,53 +171,89 @@ def run_one_request(
 ) -> None:
     req, output, start_time, end_time = record
     relative_start = start_time - base_time
-    delay = max(0.0, (relative_start - (time.time() - replay_init_time)) / args.speed)
-    if delay:
+    delay = replay_init_time + relative_start / args.speed - time.monotonic()
+    if delay > 0:
         time.sleep(delay)
 
     json_data = request_to_json_data(req)
     if args.ignore_eos:
-        json_data.setdefault("sampling_params", {})["ignore_eos"] = True
-        completion_tokens = output.get("meta_info", {}).get("completion_tokens")
-        if completion_tokens:
-            json_data["sampling_params"]["max_new_tokens"] = completion_tokens
+        params = json_data.get("sampling_params")
+        if params is None:
+            params = json_data["sampling_params"] = {}
+        groups = params if isinstance(params, list) else [params]
+        recorded = output if isinstance(output, list) else [output]
+        for i, group in enumerate(groups):
+            group["ignore_eos"] = True
+            if len(recorded) == len(groups):
+                completion_tokens = (
+                    recorded[i].get("meta_info", {}).get("completion_tokens")
+                )
+                if completion_tokens:
+                    group["max_new_tokens"] = completion_tokens
 
-    t0 = time.time()
+    expected = expected_outputs(json_data, output)
+    t0 = time.monotonic()
+    stream = bool(json_data.get("stream"))
     response = requests.post(
         f"http://{args.host}:{args.port}/generate",
         json=json_data,
         timeout=args.timeout,
-        stream=bool(json_data.get("stream")),
+        stream=stream,
     )
-    response.raise_for_status()
-    elapsed = time.time() - t0
+    try:
+        response.raise_for_status()
+        outputs = {}
+        for index, output in response_outputs(response, stream):
+            if "error" in output:
+                raise ValueError(f"request {idx} API error: {output['error']}")
+            meta = output["meta_info"]
+            reason = meta.get("finish_reason")
+            if isinstance(reason, dict) and reason.get("type") == "abort":
+                raise ValueError(
+                    f"request {idx} rid={meta.get('id')} aborted: {reason}"
+                )
+            if index is not None:
+                if (
+                    type(index) is not int
+                    or index < 0
+                    or (expected is not None and index >= expected)
+                ):
+                    raise ValueError(f"request {idx} has invalid output index {index}")
+            elif expected is not None and expected > 1:
+                # Older captures can identify interleaved outputs by RID alone.
+                index = meta.get("id")
+                if not isinstance(index, str) or not index:
+                    raise ValueError(f"request {idx} has an unidentified batch output")
+            outputs[index] = meta
+        if any(isinstance(key, str) for key in outputs) and any(
+            isinstance(key, int) for key in outputs
+        ):
+            raise ValueError(f"request {idx} mixes indexed and unindexed batch outputs")
+        if not outputs or any(
+            "finish_reason" in meta and meta["finish_reason"] is None
+            for meta in outputs.values()
+        ):
+            raise ValueError(f"request {idx} has no final generation result")
+        if expected is not None and len(outputs) != expected:
+            raise ValueError(
+                f"request {idx} returned {len(outputs)} of {expected} expected outputs"
+            )
+    finally:
+        response.close()
 
-    if json_data.get("stream"):
-        last = None
-        for chunk in response.iter_lines(decode_unicode=False):
-            decoded = chunk.decode("utf-8")
-            if decoded and decoded.startswith("data:"):
-                if decoded == "data: [DONE]":
-                    break
-                last = json.loads(decoded[5:].strip())
-        result = last or {}
-    else:
-        result = response.json()
-
-    meta = result.get("meta_info", {})
-    print(
-        json.dumps(
-            {
-                "idx": idx,
-                "status_code": response.status_code,
-                "elapsed_seconds": round(elapsed, 3),
-                "prompt_tokens": meta.get("prompt_tokens"),
-                "completion_tokens": meta.get("completion_tokens"),
-                "rid": meta.get("id"),
-            },
-            ensure_ascii=False,
-        )
-    )
+    elapsed = round(time.monotonic() - t0, 3)
+    for index, meta in outputs.items():
+        row = {
+            "idx": idx,
+            "status_code": response.status_code,
+            "elapsed_seconds": elapsed,
+            "prompt_tokens": meta.get("prompt_tokens"),
+            "completion_tokens": meta.get("completion_tokens"),
+            "rid": meta.get("id"),
+        }
+        if isinstance(index, int):
+            row["batch_index"] = index
+        print(json.dumps(row, ensure_ascii=False))
 
 
 def main() -> int:
@@ -203,19 +284,18 @@ def main() -> int:
     for path in files:
         records.extend(load_records(path))
 
-    if not records:
-        print("No requests found.")
-        return 0
-
     records.sort(key=lambda x: x[-2])
     records = records[args.req_start : args.req_start + args.req_number]
     print(f"Replay requests: {len(records)}")
+    if not records:
+        print("No requests found.")
+        return 0
     base_time = records[0][-2]
     print(
         "Base time: " + datetime.fromtimestamp(base_time).strftime("%Y-%m-%d %H:%M:%S")
     )
 
-    replay_init_time = time.time()
+    replay_init_time = time.monotonic()
     with ThreadPoolExecutor(max_workers=args.parallel) as executor:
         futures = []
         for idx, record in enumerate(records):

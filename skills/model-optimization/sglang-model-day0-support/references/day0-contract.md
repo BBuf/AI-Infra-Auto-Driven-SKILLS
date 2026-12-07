@@ -7,6 +7,7 @@
 - [Evidence Classes](#evidence-classes)
 - [Seven Gates](#seven-gates)
 - [MiniCPM-V 4.5 release and repair](#minicpm-v-45-release-and-repair)
+- [Qwen3-VL-Reranker-2B](#qwen3-vl-reranker-2b)
 - [PR DAG Rules](#pr-dag-rules)
 - [Risk-Pair Selection](#risk-pair-selection)
 - [Completion Rules](#completion-rules)
@@ -144,6 +145,12 @@ Assign exactly one class to each item:
 Pin immutable model, configuration, tokenizer/processor, SGLang, dependency,
 and image revisions. Record missing public artifacts as blockers.
 
+In the bundle's Source Revisions table, use full Git commit IDs for
+GitHub and Hugging Face repositories. The offline validator checks that
+column when the public source is a repository URL. Check that each commit
+exists in its repository and that the running server consumed it. Narrative
+locks, package versions and image digests need their own verification.
+
 A separate draft checkpoint has its own release cut. For example, the Muse
 Spark Open cookbook selects the external DFlash2 draft. With a remote draft
 path, SGLang resolves an omitted `--speculative-draft-model-revision` to
@@ -168,12 +175,14 @@ and [SGLang context feature selection](https://github.com/sgl-project/sglang/blo
 ### 2. Load gate
 
 Validate architecture detection, weight mapping, quantization post-processing,
-memory allocation, and deterministic short generation on the eager fallback.
+memory allocation, and the advertised task on the eager fallback. Use short
+generation for a generator or a scored query/document pair for a reranker.
 
 ### 3. Protocol gate
 
-Validate chat encoding, reasoning, tools, structured output, streaming splits,
-stop conditions, invalid inputs, and public API fields.
+Validate the public API fields, invalid inputs and task-specific behavior.
+For chat models, cover encoding, reasoning, tools, structured output,
+streaming splits and stop conditions within the claimed scope.
 
 ### 4. State gate
 
@@ -243,6 +252,34 @@ The PRs and their unit-test definitions above are source evidence.
 
 - Evidence: https://github.com/sgl-project/sglang/pull/9610 | state: merged | head: e88a1a4aaae7a6e74092c84fafd8b0cdb8266bd6 | limitation: model wiring at the February merge; no test artifact in its diff
 - Evidence: https://github.com/sgl-project/sglang/pull/55849 | state: merged | head: 06e85dfb33aa12a453b4888ad39ff92808077bf8 | limitation: December repair and added unit coverage; no independent serving or benchmark rerun in this review
+
+## Qwen3-VL-Reranker-2B
+
+The checkpoint declares `Qwen3VLForConditionalGeneration`. Its public job
+is to score query/document pairs through `/v1/rerank`. Pin the checkpoint,
+tokenizer and the Jinja file passed to the SGLang generation server.
+[Checkpoint config](https://huggingface.co/Qwen/Qwen3-VL-Reranker-2B/blob/4bd860ac4f15ad1897a214615cccc700f8f71818/config.json)
+· [SGLang launch command](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/examples/runtime/qwen3_vl_reranker.py#L7-L16).
+
+- **Prompt parity.** Render one pair with an explicit instruction in each
+  claimed modality. The SGLang example template takes `query`, `document`
+  and `instruct`. The checkpoint's named reranker template reads role-tagged
+  `messages` and `add_generation_prompt`. Passing the latter directly to
+  the former caller silently drops query and document content. Compare token
+  IDs through the assistant prefix, including image/video placeholders.
+  Inspect expanded media inputs separately. [Serving renderer](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/entrypoints/openai/serving_rerank.py#L232-L253)
+  · [Checkpoint role template](https://huggingface.co/Qwen/Qwen3-VL-Reranker-2B/blob/4bd860ac4f15ad1897a214615cccc700f8f71818/additional_chat_templates/reranker.jinja).
+- **Score parity.** The checkpoint projects the last hidden state using the
+  difference of the `yes` and `no` LM-head rows and applies a sigmoid.
+  In this snapshot their token IDs are 9693 and 2152. SGLang requests the
+  first generated token's top 50 logprobs and computes
+  `p(yes) / (p(yes) + p(no))`. If either label is missing, this can give
+  0 or 1 even when the reference score is strictly between them. Keep both
+  label logprobs with the score comparison. Check original document indices
+  after sorting and `top_n` truncation. [Reference projection](https://huggingface.co/Qwen/Qwen3-VL-Reranker-2B/blob/4bd860ac4f15ad1897a214615cccc700f8f71818/scripts/qwen3_vl_reranker.py#L85-L109)
+  · [Label IDs](https://huggingface.co/Qwen/Qwen3-VL-Reranker-2B/blob/4bd860ac4f15ad1897a214615cccc700f8f71818/1_LogitScore/config.json)
+  · [Generation request](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/entrypoints/openai/serving_rerank.py#L525-L552)
+  · [Scoring and ordering](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/srt/entrypoints/openai/serving_rerank.py#L634-L708).
 
 ## PR DAG Rules
 

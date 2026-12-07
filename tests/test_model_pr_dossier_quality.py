@@ -118,6 +118,8 @@ def test_checkpoint_lookup_finds_runtime_and_recipe_from_install(tmp_path) -> No
         ("sglang", "Qwen/Qwen3.8-27B-FP8", ["qwen35", "qwen38"]),
         ("sglang", "Qwen/Qwen3.8-2.4T-A95B-FP8-MXFP4", ["qwen38"]),
         ("vllm", "Qwen/Qwen3-8B", ["qwen3-core"]),
+        ("vllm", "deepseek-ai/DeepSeek-OCR", ["deepseek-ocr"]),
+        ("vllm", "deepseek-ai/DeepSeek-OCR-2", ["deepseek-ocr-2"]),
         ("vllm", "stepfun-ai/Step-3.7-Flash", ["step37"]),
         ("sglang", "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4", ["nemotron-decision"]),
     )

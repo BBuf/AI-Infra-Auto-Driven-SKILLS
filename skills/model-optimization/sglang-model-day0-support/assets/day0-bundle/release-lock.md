@@ -11,6 +11,7 @@
 
 For a speculative lane, add the draft checkpoint and revision to the table.
 For a bundled draft, identify the containing snapshot and its path or weight prefix.
+For an external prompt template, record its repository, path and commit.
 
 ## Artifacts
 
