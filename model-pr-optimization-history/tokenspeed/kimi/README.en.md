@@ -1,5 +1,9 @@
 # TokenSpeed Kimi K2/K2.5/K3/Linear/VL Model PR Optimization History
 
+## 2026-12-07 K3.1 decode and graph capture
+
+For K3.1 FP8 query rounding, follow the shared DSA mixin in `glm5.py`. For memory release, check the capture adapter as well: the K3.1 padded-prefill test runs with memory saving disabled. [Decode projection](https://github.com/lightseekorg/tokenspeed/pull/4314) · [Graph storage](https://github.com/lightseekorg/tokenspeed/pull/3826)
+
 ## 2026-08-23 Source Head Refresh
 
 Rechecked TokenSpeed upstream main at `lightseekorg/tokenspeed@2706143a8669d50a8f56466b9d340b86922b8f2d`.
@@ -113,10 +117,10 @@ Filter used in this pass: merged PRs whose titles or files matched `Kimi`, `kimi
 
 ## PR Coverage Summary
 
-- Git timeline checked through [43493ad44cd7](https://github.com/lightseekorg/tokenspeed/commit/43493ad44cd7ae7246d04e2bff9548f9c23250df) on 2026-12-07
-- Git-traced PRs: 166
-- Extra PRs preserved from existing docs: 30
-- Total PRs in this document: 196
+- Git timeline checked through [e6bbb65f5755](https://github.com/lightseekorg/tokenspeed/commit/e6bbb65f57557b0b456a68c3ff83b449392a1997) on 2026-12-07
+- Git-traced PRs: 167
+- Extra PRs preserved from existing docs: 31
+- Total PRs in this document: 198
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -320,6 +324,8 @@ Filter used in this pass: merged PRs whose titles or files matched `Kimi`, `kimi
 | 2026-12-05 | [#4235](https://github.com/lightseekorg/tokenspeed/pull/4235) | merged | perf(kimi-k3): prefill junctions keep the residual row-owned in one launch | `python/tokenspeed/runtime/models/kimi_k3_comm.py`, `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_sharded_residual.py` |
 | 2026-12-06 | [#4286](https://github.com/lightseekorg/tokenspeed/pull/4286) | merged | fix(kimi-k3): keep row-owned residuals off EP MoE layers | `python/tokenspeed/runtime/models/kimi_k3_comm.py`, `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_sharded_residual.py` |
 | 2026-12-06 | [#4258](https://github.com/lightseekorg/tokenspeed/pull/4258) | merged | perf(kimi-k3): one AttnRes junction for the block-write layers too | `python/tokenspeed/runtime/models/kimi_k3_comm.py`, `test/runtime/test_kimi_k3_attn_res.py`, `test/runtime/test_kimi_k3_comm_arming.py` |
+| 2026-12-07 | [#4314](https://github.com/lightseekorg/tokenspeed/pull/4314) | merged | fix(attention): use direct FP8 query projection in K3.1 decode | `test/runtime/test_kimi_k31.py`, `python/tokenspeed/runtime/models/glm5.py` |
+| 2026-12-07 | [#3826](https://github.com/lightseekorg/tokenspeed/pull/3826) | merged | fix(runtime): manage breakable graph storage across memory release | `python/tokenspeed/runtime/layers/attention/backends/state/prefill_capacity.py`, `python/tokenspeed/runtime/execution/model_executor.py`, `test/runtime/execution/prefill_graph_memory.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -7254,6 +7260,34 @@ diff -- test/runtime/test_kimi_k3_comm_arming.py
   - runtime: `python/tokenspeed/runtime/models/kimi_k3_comm.py` modified +15/-2
   - tests: `test/runtime/test_kimi_k3_attn_res.py` modified +62/-0; `test/runtime/test_kimi_k3_comm_arming.py` modified +50/-8
 - Risk and verification: The selected diff files include tests in `test/runtime/test_kimi_k3_attn_res.py`, `test/runtime/test_kimi_k3_comm_arming.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4314 - fix(attention): use direct FP8 query projection in K3.1 decode
+
+- Status/date: merged / 2026-12-07T09:04:55Z
+- Reviewed all 165 diff lines, +120/−4 across `docs/design/attention-prologue.md`, `runtime/models/glm5.py` and `test/runtime/test_kimi_k31.py`. [TokenSpeed PR #4314](https://github.com/lightseekorg/tokenspeed/pull/4314)
+
+`KimiK31SparseMLAAttention` inherits the DSA mixin from `glm5.py`. Its MXFP4 index-K packing path can combine the NoPE query tail and latent KV write in a decode round with local rows. Previously the FP8 query prefix could be rounded through BF16. With an FP8 latent cache and no explicit absorption plan, `_index_launch_prologue` now looks up a compatible projection using the transposed absorption weights. When selected, the GEMM produces the FP8 prefix directly and the fused index write fills only the tail. Unsupported shapes or kernels follow the existing absorption paths. [Kimi caller](https://github.com/lightseekorg/tokenspeed/blob/e6bbb65f57557b0b456a68c3ff83b449392a1997/python/tokenspeed/runtime/models/kimi_k31.py#L361) · [Decode dispatch](https://github.com/lightseekorg/tokenspeed/blob/e6bbb65f57557b0b456a68c3ff83b449392a1997/python/tokenspeed/runtime/models/glm5.py#L2029-L2057)
+
+```python
+nope_source, rope_out = None, query[..., rank:]
+```
+
+The Blackwell test constructs a dot product of `1.0625 + 2**-10`. Direct FP8 rounding gives 1.125 while an intermediate BF16 cast gives 1.0. After CUDA Graph replay at 5 or 20 tokens and 12 or 96 heads, it checks the 512-wide prefix, the 64-wide unrotated tail, the latent KV bytes and both index-key and packed-query results. These are kernel-path assertions in a K3.1 fixture. [Regression test](https://github.com/lightseekorg/tokenspeed/blob/e6bbb65f57557b0b456a68c3ff83b449392a1997/test/runtime/test_kimi_k31.py#L2552-L2647)
+
+### PR #3826 - fix(runtime): manage breakable graph storage across memory release
+
+- Status/date: merged / 2026-12-07T10:12:17Z
+- Reviewed the complete 40-file diff, +1,313/−168 in 2,609 diff lines. [TokenSpeed PR #3826](https://github.com/lightseekorg/tokenspeed/pull/3826)
+
+Breakable prefill and drafter graphs could retain ordinary CUDA allocator segments when the replica released memory. `BreakableCapture` now takes the executor's allocation owner explicitly. Each segment enters the adapter's discardable `cuda_graph` region. Handoffs, static inputs, outputs and recurrent capacity metadata use CPU-backed named regions so replay can recover their addresses and contents. The host also empties unused eager allocator storage after releasing the requested regions. See `breakable_cuda_graph.py`, `prefill_graph.py`, `torch_memory_saver_adapter.py`, `prefill_capacity.py`, the drafter capture sites and `rust_host.py`. [Pinned segment capture](https://github.com/lightseekorg/tokenspeed/blob/e6bbb65f57557b0b456a68c3ff83b449392a1997/python/tokenspeed/runtime/execution/breakable_cuda_graph.py#L315-L339)
+
+```python
+self._graph_context = self.memory_saver_adapter.capture_segment(
+    graph, pool=self.pool, stream=self._stream, tag="cuda_graph"
+)
+```
+
+The K3.1 padded-prefill fixture and distributed DCP indexer fixture both pass `TorchMemorySaverAdapter.create(False, device="cuda")` to keep ordinary capture behavior. For release/resume use the separate six-case `test_breakable_graph_storage_growth_survives_memory_release` suite. Its enabled adapter and small fixtures check three cycles, ordinary allocator bytes, stable pointers and replay output. The author reports H200/Torch 2.9 results for these lifecycle cases. Full-checkpoint K3.1 inference is outside that evidence. [K3.1 fixture](https://github.com/lightseekorg/tokenspeed/blob/e6bbb65f57557b0b456a68c3ff83b449392a1997/test/runtime/test_kimi_k31.py#L4022-L4032)
 
 ## Gap-Closure Notes
 

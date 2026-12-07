@@ -26,6 +26,7 @@
 | `python/sglang/cli/_commands/LiquidAI--LFM2.5-VL-450M.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106), [#51517](https://github.com/sgl-project/sglang/pull/51517) |
 | `python/sglang/cli/_commands/LiquidAI--LFM3-1.7B.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/LiquidAI--LFM3-VL-2B.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
+| `python/sglang/kernels/ops/mamba/lfm_short_conv.py` | [#37622](https://github.com/sgl-project/sglang/pull/37622), [#54336](https://github.com/sgl-project/sglang/pull/54336) |
 | `python/sglang/srt/arg_groups/model_overrides/lfm2.py` | [#37087](https://github.com/sgl-project/sglang/pull/37087), [#40971](https://github.com/sgl-project/sglang/pull/40971) |
 | `python/sglang/srt/arg_groups/model_overrides/lfm3.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
 | `python/sglang/srt/configs/lfm2.py` | [#16890](https://github.com/sgl-project/sglang/pull/16890), [#17626](https://github.com/sgl-project/sglang/pull/17626), [#17777](https://github.com/sgl-project/sglang/pull/17777), [#18532](https://github.com/sgl-project/sglang/pull/18532), [#30492](https://github.com/sgl-project/sglang/pull/30492), [#50804](https://github.com/sgl-project/sglang/pull/50804) |
@@ -51,13 +52,14 @@
 | `python/sglang/srt/multimodal/processors/lfm3_audio.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
 | `python/sglang/srt/multimodal/processors/lfm3_omni.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
 | `python/sglang/srt/multimodal/processors/lfm3_vl.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
+| `test/registered/kernels/ops/mamba/test_lfm_short_conv.py` | [#37622](https://github.com/sgl-project/sglang/pull/37622), [#54336](https://github.com/sgl-project/sglang/pull/54336) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
-- git 追溯 PR 数: 51
+- Git 时间线核对至 [71f4cf9dd5ab](https://github.com/sgl-project/sglang/commit/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4)（2026-12-07）
+- git 追溯 PR 数: 52
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 51
+- 当前文档总 PR 数: 52
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -116,6 +118,7 @@
 | 2026-11-30 | [#47370](https://github.com/sgl-project/sglang/pull/47370) | merged | [Doc] [XPU] Cookbook: Update to the cookbook for models supported by Intel Arc Pro B-Series GPUs | `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx` |
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx`, `docs/cookbook/autoregressive/LiquidAI/LFM3.mdx` |
 | 2026-12-07 | [#55842](https://github.com/sgl-project/sglang/pull/55842) | merged | [Refactor] layers: Move shared helpers out of model modules to their owners | `python/sglang/srt/models/lfm3.py` |
+| 2026-12-07 | [#54336](https://github.com/sgl-project/sglang/pull/54336) | merged | [Fix] lfm2_moe: Write back ShortConv state in the first prefill tile | `test/registered/kernels/ops/mamba/test_lfm_short_conv.py`, `python/sglang/kernels/ops/mamba/lfm_short_conv.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1738,6 +1741,22 @@ diff -- python/sglang/srt/models/lfm3.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/lfm3.py` modified +1/-1
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/lfm3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #54336 - [Fix] lfm2_moe: Write back ShortConv state in the first prefill tile
+
+- 状态/时间: merged / 2026-12-07T08:18:36Z
+- 已逐行审阅两个变更文件的完整 diff，共 246 行，+183/−21。[SGLang PR #54336](https://github.com/sgl-project/sglang/pull/54336)
+
+续写的 chunk 跨多个 token tile 时，末尾 CTA 可能先覆写缓存的两个门控输入，开头 CTA 随后读到本次 chunk 自己的尾部。即使最后的状态正确，前两个 token 的输出也会随 CTA 调度顺序变化。
+
+在 `kernels/ops/mamba/lfm_short_conv.py` 的 `_lfm_short_conv_prefill_kernel` 中，第零个 token tile 从当前 chunk 最后两行输入计算新状态。单 token 续写直接把最近的历史 BF16 值复制到较旧槽位。CTA 内 barrier 确保先读完历史再写回。`Lfm2MoeShortConv.forward` 在满足 fused prefill 条件且具有前缀元数据时走这条路径。[固定版本调用方](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/python/sglang/srt/models/lfm2_moe.py#L395-L413)
+
+```python
+tl.debug_barrier()
+tl.store(state_ptr + state_base, final_prev, mask=final_mask)
+```
+
+`test/registered/kernels/ops/mamba/test_lfm_short_conv.py` 的 `test_prefill_tail_before_head` 将 65 个 token 按 tile 2、0、1 的顺序执行，同时检查前两个输出 (−23, −1) 和最终状态 (2, 2)。另两项测试比较分块续写与整段卷积，并在更换输入后重放 CUDA Graph，按位检查 BF16 历史状态中的负零。
 
 ## 补漏结论
 

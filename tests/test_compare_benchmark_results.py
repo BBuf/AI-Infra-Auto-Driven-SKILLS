@@ -19,8 +19,8 @@ SCRIPT = (
 )
 
 
-def load_module():
-    spec = importlib.util.spec_from_file_location("compare_benchmark_results", SCRIPT)
+def load_module(script=SCRIPT):
+    spec = importlib.util.spec_from_file_location(script.stem, script)
     assert spec and spec.loader
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
@@ -414,6 +414,100 @@ class CompareBenchmarkResultsTest(unittest.TestCase):
             self.assertEqual(records["a"]["pre_scheduler_ms"], "0")
             self.assertEqual(records["a"]["prefix_cache_hit_rate"], "0")
             self.assertEqual(records["smoke"]["ranking_exclusion"], "measurement_kind=smoke")
+
+    def test_raw_generation_results_use_matching_counts_units_and_scope(self) -> None:
+        normalize = load_module(SCRIPT.with_name("normalize_serving_result.py")).normalize
+        metadata = {
+            "framework": "vllm", "status": "ok", "workload": {"streaming": True},
+            "sla": {"passed": True, "min_success_rate": 0.75, "max_p50_tpot_ms": 6},
+        }
+        common = {
+            "completed": 3, "total_output_tokens": 7, "num_prompts": 1000,
+            "output_throughput": 7, "request_goodput": 999, "max_output_tokens_per_s": 999,
+            "request_throughput": 3, "median_tpot_ms": 5, "median_itl_ms": 1,
+            "p99_tpot_ms": 6, "median_ttft_ms": 4, "ttfts": [0.004] * 4,
+            "probe_median_e2el_ms": 999, "median_e2el_including_client_queue_ms": 999,
+        }
+        for client, fields in [
+            ("sglang", {"total_throughput": 19, "output_lens": [1, 2, 4, 0], "median_e2e_latency_ms": 8}),
+            ("vllm", {"total_token_throughput": 19, "failed": 1, "median_e2el_ms": 8}),
+        ]:
+            with self.subTest(client=client):
+                raw = dict(common, **fields)
+                row = normalize(raw, metadata, client, None)
+                self.assertEqual(row["framework"], "vllm")
+                self.assertEqual(row["benchmark_client"], client)
+                self.assertEqual(row["metrics"], {
+                    "completed_requests": 3, "attempted_requests": 4, "success_rate": 0.75,
+                    "request_throughput": 3, "output_token_throughput": 7, "total_token_throughput": 19,
+                    "p50_e2e_ms": 8, "p50_ttft_ms": 4, "p50_tpot_ms": 5, "p99_tpot_ms": 6,
+                })
+                self.assertEqual(self.mod.best_by_framework_and_scenario([row]), [row])
+                with self.assertRaisesRegex(ValueError, "counts disagree"):
+                    normalize(raw, metadata, client, 1000)
+
+                nonstream = normalize(raw, dict(metadata, workload={"streaming": False}), client, None)
+                self.assertNotIn("p50_ttft_ms", nonstream["metrics"])
+                self.assertNotIn("p50_tpot_ms", nonstream["metrics"])
+                self.assertEqual(nonstream["metrics"]["p50_e2e_ms"], 8)
+                self.assertEqual(self.mod.best_by_framework_and_scenario([nonstream]), [])
+
+    def test_raw_empty_samples_and_unknown_denominators(self) -> None:
+        normalize = load_module(SCRIPT.with_name("normalize_serving_result.py")).normalize
+        metadata = {
+            "framework": "sglang", "workload": {"streaming": True}, "status": "ok",
+            "sla": {"passed": True, "max_p50_tpot_ms": 1},
+        }
+        raw = {"completed": 2, "total_output_tokens": 2, "total_throughput": 10,
+               "output_throughput": 2, "median_tpot_ms": 0, "num_prompts": 10}
+        for details in ({}, {"output_lens": [1, 1]}):
+            row = normalize(dict(raw, **details), metadata, "sglang", None)
+            self.assertNotIn("p50_tpot_ms", row["metrics"])
+            self.assertEqual(self.mod.best_by_framework_and_scenario([row]), [])
+        aggregate = normalize(raw, metadata, "sglang", None)["metrics"]
+        self.assertNotIn("success_rate", aggregate)
+        self.assertNotIn("attempted_requests", aggregate)
+        self.assertEqual(normalize(raw, metadata, "sglang", 4)["metrics"]["success_rate"], 0.5)
+        multi = normalize(dict(raw, output_lens=[2, 0]), metadata, "sglang", None)
+        self.assertEqual(multi["metrics"]["p50_tpot_ms"], 0)
+        failed = normalize(dict(raw, total_output_tokens=0, completed=0), metadata, "sglang", 4)
+        self.assertEqual(failed["status"], "failed")
+        self.assertEqual(self.mod.best_by_framework_and_scenario([failed]), [])
+        self.assertEqual(self.mod.best_by_framework_and_scenario([{
+            "status": "ok", "sla": {"passed": True},
+            "metrics": {"request_throughput": 0, "success_rate": 0},
+        }]), [])
+
+    def test_raw_cli_requires_an_explicit_record_for_appended_runs(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            work = Path(tmp)
+            raw, meta = work / "appended.jsonl", work / "candidate.json"
+            meta.write_text(json.dumps({"workload": {"streaming": True}, "artifacts": {"server_log": "run.log"}}))
+            record = {"completed": 1, "total_output_tokens": 5,
+                      "total_throughput": 30, "output_throughput": 5}
+            raw.write_text(json.dumps(record) + "\n\n" + json.dumps(dict(record, output_throughput=10)) + "\n")
+            cmd = [sys.executable, str(SCRIPT.with_name("normalize_serving_result.py")), "--client",
+                   "sglang", "--raw", str(raw), "--metadata", str(meta)]
+            ambiguous = subprocess.run(cmd, capture_output=True, text=True)
+            self.assertNotEqual(ambiguous.returncode, 0)
+            self.assertEqual(ambiguous.stdout, "")
+            self.assertIn("--record", ambiguous.stderr)
+            row = json.loads(subprocess.check_output(cmd + ["--record", "2"], text=True))
+            self.assertEqual(row["metrics"]["output_token_throughput"], 10)
+            self.assertIn(f"{raw} (record 2)", self.mod._artifact_summary(row))
+            self.assertEqual(row["artifacts"], {
+                "server_log": "run.log", "raw_result": str(raw), "raw_result_record": 2,
+            })
+            missing = subprocess.run(cmd + ["--record", "3"], capture_output=True, text=True)
+            self.assertIn("missing record 3", missing.stderr)
+            self.assertNotEqual(missing.returncode, 0)
+            raw.write_text(json.dumps(record, indent=2))
+            self.assertEqual(json.loads(subprocess.check_output(cmd, text=True))["metrics"]["output_token_throughput"], 5)
+
+    def test_near_perfect_success_rate_keeps_failure_visible(self) -> None:
+        row = {"framework": "sglang", "status": "ok", "sla": {"passed": True},
+               "metrics": {"success_rate": 0.999, "request_throughput": 20}}
+        self.assertIn("| 0.999 |", self.mod.render_markdown([row]))
 
     def test_cli_writes_markdown_and_csv(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

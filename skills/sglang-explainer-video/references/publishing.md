@@ -175,7 +175,9 @@ $SEV_PY -I $SEV_SKILL/scripts/publish_check.py --video ~/Desktop/小红书上传
 $SEV_PY -I $SEV_SKILL/scripts/check_links.py --text desc.txt     # every URL in the 简介 opens
 ```
 
-Fix every ✗ first. Note the duration and both text lengths it prints; the later checks compare against them.
+The file check reads the upload’s audio and video stream headers. A cover image embedded in an audio file
+does not count as the video. Listen to the narration and check the captions against it during render QA.
+Fix every ✗ first. Record the duration and both text lengths for the checks after submission.
 
 **2. B站, before 立即投稿:** run this in the page and compare each field with the draft.
 

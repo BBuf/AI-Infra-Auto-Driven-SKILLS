@@ -44,13 +44,18 @@ python3 scripts/query.py --framework sglang --model qwen3-core "fused qk norm ro
 python3 scripts/query.py --framework vllm "DeepSeek-V4 fused norm router" --limit 5
 python3 scripts/query.py --framework tokenspeed --model qwen35 --paths-only
 python3 scripts/query.py --model openbmb/MiniCPM-V-4_6 --paths-only
+python3 scripts/query.py --framework tokenspeed --paths-only Qwen/Qwen3.6-35B-A3B-FP8
+python3 scripts/query.py --framework sglang --paths-only nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16
 ```
 
 Useful options:
 
 - `--framework sglang|vllm|tensorrt_llm|tokenspeed`: restrict to one serving
   framework.
-- `--model <slug>`: restrict to one model family directory.
+- `--model <slug-or-checkpoint>`: select a family directory or the implementation
+  and recipe histories associated with a known checkpoint. The output lists
+  directories present in the chosen framework. Verify deployment support for
+  the exact checkpoint separately.
 - `--lang en|zh|both`: select English, Chinese, or both docs.
 - `--paths-only`: print the exact docs to read without snippets.
 - `--limit N`: bound search results.
@@ -95,10 +100,17 @@ each dossier identifies the exact commit used for file history.
   V4.1-specific paths can trace a PR even when its title only mentions a backend.
 - `glm5-glm51` covers GLM-5, 5.1, 5.2 and 5.3-Flash (`glm5_next`,
   `glm53_flash`, `GlmMoeDsa`).
-- `qwen4-exp` is the `qwen4_exp` model file used by Qwen3.8-Flash-Next;
-  `qwen38` tracks the Qwen3.8 cookbook surface. Public `Qwen/Qwen3.8-27B` is
-  `model_type=qwen3_5`, so its loader and kernel history is under `qwen35`
-  (vLLM uses the `qwen35` dossier for that checkpoint).
+- Qwen3.6-27B and Qwen3.6-35B-A3B share their implementation classes with
+  Qwen3.5. A checkpoint query returns the `qwen36` recipe and test history
+  where available, then the `qwen35` runtime history. [Dense config](https://huggingface.co/Qwen/Qwen3.6-27B/blob/1cda14dd71a3f47115850eb790f416f165da1cb5/config.json)
+  · [MoE FP8 config](https://huggingface.co/Qwen/Qwen3.6-35B-A3B-FP8/blob/c653bba46dfa06e9658dcc0b0dc87fe4685f14a2/config.json)
+- Qwen3.8-27B resolves to `qwen35`, and Flash-Next resolves to `qwen4-exp`.
+  Both include SGLang's `qwen38` cookbook history as a second lookup.
+  The 2.4T recipe has its own entry in that cookbook. [27B FP8 config](https://huggingface.co/Qwen/Qwen3.8-27B-FP8/blob/c3a462cc3d38cf351f3b26cbd763469eeb74ef81/config.json)
+  · [Flash-Next FP8 config](https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8/blob/7fb48d708ca6cd8eeed8f4db0433be18af96984f/config.json)
+- `nemotron-decision` covers SGLang's Decision 8B endpoints and admission
+  checks. `nemotron-shortcut` covers vLLM's Shortcut expert, sparse-attention
+  and refit paths.
 - `hunyuan4` is Hy4 (`hunyuan_v4` / `hy_v4`); `ling3` is BailingMoeV3;
   `nemotron-super` also covers Nemotron-H; `minimax` covers M2 and M3; `kimi`
   covers K2, K2.5, K3, Linear and VL.

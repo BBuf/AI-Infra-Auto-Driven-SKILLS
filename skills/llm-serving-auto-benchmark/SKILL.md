@@ -115,11 +115,13 @@ This skill is a playbook plus a config+validator toolchain, not a turn-key
 orchestrator. The operator still launches servers, drives workloads, and writes
 one normalized JSONL row per candidate.
 
-The `scripts/` directory contains exactly two tools:
+The `scripts/` directory provides three tools:
 
 - `validate_cookbook_configs.py`: load cookbook YAML, render bounded candidate
   server commands, and check flag names against captured `--help` snapshots
   without launching servers.
+- `normalize_serving_result.py`: convert one SGLang or vLLM generation-client
+  result into a normalized row, preserving the server and workload metadata.
 - `compare_benchmark_results.py`: turn normalized per-candidate JSONL into the
   markdown and optional CSV tables described in the Output Contract.
 
@@ -564,8 +566,10 @@ the user explicitly wants a capacity study.
 Write each candidate’s unprofiled benchmark as a `measurement_kind: "timing"`
 row. If the same file contains follow-up trace or readiness requests, label
 those rows `"profile"` or `"smoke"`. Preserve the measured p50 and success rate
-for each configured SLA limit. See the
-[result schema](references/result-schema.md).
+for each configured SLA limit. For a raw SGLang or vLLM client result, use
+`scripts/normalize_serving_result.py` with the candidate metadata. Select the
+client that wrote the file, including when it benchmarked a different server.
+See the [result schema and commands](references/result-schema.md).
 
 Run the comparator on the normalized JSONL:
 
@@ -578,10 +582,10 @@ python skills/llm-serving-auto-benchmark/scripts/compare_benchmark_results.py \
 Rank candidates in this order:
 
 1. SLA passed
-2. highest request throughput or goodput
+2. highest completed requests per second
 3. highest output token throughput
 4. lower p50 TTFT
-5. lower p50 TPOT/ITL
+5. lower p50 per-request TPOT
 6. lower GPU count or simpler deployment if performance is close
 
 Keep the SLA gate itself unchanged. In the cookbook configs and normalized

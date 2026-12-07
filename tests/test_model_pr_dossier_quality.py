@@ -85,6 +85,7 @@ def test_model_pr_history_is_queryable_knowledge_base() -> None:
     )
     assert model_id_result.stdout.startswith("## sglang/qwen3-core")
 
+
 def test_checkpoint_path_lookup_respects_family_and_framework() -> None:
     def paths(*args):
         return subprocess.check_output(
@@ -95,3 +96,36 @@ def test_checkpoint_path_lookup_respects_family_and_framework() -> None:
     model_id = "LiquidAI/LFM2-8B-A1B"
     assert paths("--framework", "sglang", model_id) == ["sglang/lfm/README.en.md"]
     assert paths("--framework", "tokenspeed", "--model", model_id) == []
+
+
+def test_checkpoint_lookup_finds_runtime_and_recipe_from_install(tmp_path) -> None:
+    # Installed skills expose the bundled knowledge base through a symlink.
+    install = tmp_path / "model-pr-history-knowledge"
+    install.symlink_to(HISTORY_ROOT, target_is_directory=True)
+    script = install / "scripts" / "query.py"
+
+    def search(framework, *args):
+        return subprocess.check_output(
+            [sys.executable, str(script), "--framework", framework, *args],
+            cwd=tmp_path, text=True,
+        ).splitlines()
+
+    cases = (
+        ("sglang", "Qwen/Qwen3.5-397B-A17B-FP8", ["qwen35"]),
+        ("vllm", "Qwen/Qwen3.6-35B-A3B-FP8", ["qwen36", "qwen35"]),
+        ("tokenspeed", "Qwen/Qwen3.6-27B", ["qwen35"]),
+        ("sglang", "Qwen/Qwen3.8-Flash-Next-FP8", ["qwen4-exp", "qwen38"]),
+        ("sglang", "Qwen/Qwen3.8-27B-FP8", ["qwen35", "qwen38"]),
+        ("sglang", "Qwen/Qwen3.8-2.4T-A95B-FP8-MXFP4", ["qwen38"]),
+        ("vllm", "Qwen/Qwen3-8B", ["qwen3-core"]),
+        ("vllm", "stepfun-ai/Step-3.7-Flash", ["step37"]),
+        ("sglang", "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4", ["nemotron-decision"]),
+    )
+    for fw, checkpoint, slugs in cases:
+        expected = [f"{fw}/{slug}/README.en.md" for slug in slugs]
+        assert search(fw, "--model", checkpoint, "--paths-only") == expected
+        assert search(fw, checkpoint, "--paths-only") == expected
+
+    missing = "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+    assert search("vllm", missing, "--paths-only") == []
+    assert search("vllm", missing) == []

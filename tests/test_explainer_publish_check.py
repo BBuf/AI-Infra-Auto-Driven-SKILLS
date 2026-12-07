@@ -1,5 +1,8 @@
 import importlib.util
+import sys
 from pathlib import Path
+
+import pytest
 
 SCRIPTS = Path(__file__).resolve().parents[1] / "skills" / "sglang-explainer-video" / "scripts"
 spec = importlib.util.spec_from_file_location("publish_check", SCRIPTS / "publish_check.py")
@@ -60,3 +63,39 @@ def test_model_name_is_matched_loosely():
     assert C.names_model("glm 5.3 flash 的 KV cache", "GLM-5.3-Flash")
     assert C.names_model("DeepSeek首token延迟降了近一半", "deepseek")
     assert not C.names_model("一半回答满屏感叹号，只因一个NaN", "GLM-5.3")
+
+
+@pytest.mark.parametrize(
+    ("streams", "duration", "error"),
+    [
+        ([{"codec_type": "video"}], "180.166667", "audio stream"),
+        ([{"codec_type": "audio"}], "180.166667", "video stream"),
+        (
+            [{"codec_type": "audio"}, {"codec_type": "video", "disposition": {"attached_pic": 1}}],
+            "180.166667",
+            "video stream",
+        ),
+        ([{"codec_type": "video"}, {"codec_type": "audio"}], None, "duration"),
+        (
+            [
+                {"codec_type": "video", "disposition": {"attached_pic": 1}},
+                {"codec_type": "audio"},
+                {"codec_type": "video", "disposition": {"attached_pic": 0}},
+            ],
+            "180.166667",
+            None,
+        ),
+    ],
+)
+def test_export_requires_picture_audio_and_duration(monkeypatch, capsys, streams, duration, error):
+    monkeypatch.setattr(sys, "argv", ["publish_check.py", "--video", "render.mp4"])
+    metadata = {"streams": streams, "format": {"duration": duration} if duration else {}}
+    monkeypatch.setattr(C, "probe", lambda path: metadata)
+    with pytest.raises(SystemExit) as status:
+        C.main()
+    assert status.value.code == (1 if error else 0)
+    output = capsys.readouterr().out
+    if error:
+        assert any("✗" in line and error in line for line in output.splitlines())
+    else:
+        assert "180.2 s (3:00)" in output
