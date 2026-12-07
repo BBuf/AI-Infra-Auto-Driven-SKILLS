@@ -639,6 +639,22 @@ class TestMeasuredComputeFlow(unittest.TestCase):
             "norm",
         )
 
+    def test_trace_products_follow_aten_broadcast_and_vector_rules(self):
+        mod = load_compute_extractor()
+        for op, shapes, expected in (
+            ("matmul", [[2, 3], [7, 3, 5]], 420),
+            ("matmul", [[2, 1, 3, 4], [5, 4, 6]], 1440),
+            ("matmul", [[0, 2, 3], [1, 3, 5]], 0),
+            ("matmul", [[2, 2, 3], [4, 3, 5]], 0),
+            ("mv", [[2, 3], [3]], 12),
+            ("dot", [[3], [3]], 6),
+            ("linear", [[3], [5, 3], []], 30),
+            ("linear", [[3], [5, 4]], 0),
+            ("baddbmm", [[5], [7, 2, 3], [7, 3, 5]], 420),
+        ):
+            with self.subTest(op=op, shapes=shapes):
+                self.assertEqual(mod.compute_op_flops("aten::" + op, shapes), expected)
+
     def test_positive_min_flops_excludes_unknown_zero_flop_ops(self):
         mod = load_compute_extractor()
         events = [
