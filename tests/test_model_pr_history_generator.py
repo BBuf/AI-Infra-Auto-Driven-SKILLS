@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import importlib.util
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -234,6 +235,7 @@ class TestModelHistoryConfiguration(unittest.TestCase):
     def test_dry_run_preserves_persisted_cache(self):
         with tempfile.TemporaryDirectory() as tmp, \
              mock.patch.object(self.mod, "CACHE_PATH", Path(tmp) / "cache.json"), \
+             mock.patch.object(self.mod, "framework_commit", return_value="upstream-sha"), \
              mock.patch.object(self.mod, "git_files", return_value=[]), \
              mock.patch.object(self.mod, "FRAMEWORK_MODEL_ORDER", {"tokenspeed": []}):
             self.mod.save_cache({"prs": {"open": {"info": {"state": "open"}}}})
@@ -264,6 +266,50 @@ class TestModelHistoryConfiguration(unittest.TestCase):
         ]
         self.assertTrue(any(ref.startswith("HEAD:") for ref in show_refs))
         self.assertTrue(any(ref.startswith("base-sha:") for ref in show_refs))
+
+    def test_rebuild_traces_the_published_commit_when_upstream_moves(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            history = root / "history"
+
+            def git(*args):
+                return subprocess.check_output(
+                    ["git", "-c", "user.name=Test", "-c", "user.email=test@example.com", *args],
+                    cwd=root, text=True,
+                ).strip()
+
+            git("init", "-q")
+            (root / "kimi_model.py").write_text("old = 1")
+            git("add", "kimi_model.py")
+            git("commit", "-qm", "Add Kimi model (#42)")
+            pinned = git("rev-parse", "HEAD")
+            (root / "kimi_model.py").write_text("new = 2")
+            (root / "kimi_later.py").touch()
+            git("add", ".")
+            git("commit", "-qm", "Extend Kimi model (#43)")
+            later = git("rev-parse", "HEAD")
+            git("rm", "--cached", "kimi_model.py")
+            (root / "kimi_staged.py").touch()
+            git("add", "kimi_staged.py")
+
+            # Simulate HEAD advancing immediately after the generator resolves it.
+            info = {"number": 42, "title": "Add Kimi model", "state": "closed",
+                    "merged_at": "2026-01-01T00:00:00Z"}
+            with mock.patch.multiple(self.mod, ROOT=root, HISTORY_ROOT=history,
+                                     CACHE_PATH=root / "cache.json", FRAMEWORK_ROOTS={"sglang": root},
+                                     FRAMEWORK_MODEL_ORDER={"sglang": ["kimi"]}), \
+                 mock.patch.object(self.mod, "framework_commit", side_effect=[pinned, later]), \
+                 mock.patch.object(self.mod, "fetch_pr_bundle", return_value=(info, [])) as fetch:
+                self.mod.rebuild(frameworks=["sglang"])
+
+            self.assertEqual([call.args[1] for call in fetch.call_args_list], [42])
+            for lang in ("en", "zh"):
+                dossier = (history / "sglang/kimi" / f"README.{lang}.md").read_text()
+                self.assertIn(pinned, dossier)
+                self.assertIn("kimi_model.py", dossier)
+                self.assertNotIn("kimi_later.py", dossier)
+                self.assertNotIn("kimi_staged.py", dossier)
+            self.assertIn(pinned, (history / "sglang/README.md").read_text())
 
     def test_git_trace_does_not_promote_issue_or_reverted_numbers_to_prs(self):
         log = (
