@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import importlib.util
 import shlex
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -162,6 +164,33 @@ class LlmServingCookbookConfigsTest(unittest.TestCase):
         self.assertIn("--tensor-parallel-size 8", tokenspeed_command)
         self.assertIn("--max-model-len", tokenspeed_command)
         self.assertNotIn("--tp_size", tokenspeed_command)
+
+    def test_print_complete_bounded_recipe_sweep(self) -> None:
+        recipe = CONFIG_ROOT / "mistral-large-4-fp8.yaml"
+
+        def plan(path, flag):
+            lines = subprocess.check_output([sys.executable, str(VALIDATOR), str(path), flag], text=True).splitlines()
+            return [shlex.split(line) for line in lines if not line.startswith("#")]
+
+        baseline = plan(recipe, "--print-commands")
+        candidates = plan(recipe, "--print-candidates")
+        self.assertEqual(len(baseline), 1)
+        self.assertEqual(baseline[0], candidates[0])
+        self.assertEqual(len(candidates), 2)
+        self.assertEqual(candidates[1][-2:], ["--speculative-algorithm", "DSPARK"])
+        config = self.load_config(recipe)
+        section = config["frameworks"]["sglang"]
+        section["search_space"] = {"trust_remote_code": [False, None, True]}
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "sweep.yaml"
+            path.write_text(yaml.safe_dump(config, sort_keys=False))
+            commands = plan(path, "--print-candidates")
+            self.assertEqual(len(commands), 2)
+            self.assertIn("--trust-remote-code", commands[1])
+            config["search"]["max_candidates_per_framework"] = 1
+            section["search_space"] = {"trust_remote_code": [True]}
+            path.write_text(yaml.safe_dump(config, sort_keys=False))
+            self.assertEqual(plan(path, "--print-candidates"), baseline)
 
     def test_vllm_explicit_false_overrides_server_defaults(self) -> None:
         config = self.load_config(CONFIG_ROOT / "glyph.yaml")
