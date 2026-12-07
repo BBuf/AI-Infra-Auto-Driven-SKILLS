@@ -193,6 +193,13 @@ diagrams for their input and output modalities.
 · [2.0 Figure 8](https://arxiv.org/html/2605.10730v1#S3.F8)
 · [LFM3 Figures 13 and 14](https://arxiv.org/html/2612.00514v1#S9.F13).
 
+Qwen3-ASR-0.6B, ASR-1.7B and ForcedAligner-0.6B all declare the same
+generation class. Inside the thinker, the aligner uses a classifier over
+timestamp bins where the recognizers project to the text vocabulary.
+The requested checkpoint determines which author diagram to return.
+[Head construction](https://github.com/QwenLM/Qwen3-ASR/blob/7c6daf77a2421100f5fb066495372c00129d39ff/qwen_asr/core/transformers_backend/modeling_qwen3_asr.py#L1084-L1089)
+· [Qwen3-ASR architecture figures](../skills/model-architecture-diagram/references/source-notes.md#upstream-diagram-sources).
+
 For Phi-4-Reasoning-Vision-15B, the original diagram follows SigLIP-2 visual
 tokens through an MLP into Phi-4-Reasoning. Microsoft's separate multimodal
 checkpoint adds an audio encoder, an audio projector and modality-specific

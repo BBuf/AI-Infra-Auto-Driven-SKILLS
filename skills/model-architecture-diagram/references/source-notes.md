@@ -1,6 +1,6 @@
 # Model Architecture Diagram Source Notes
 
-The latest source audit was on 2026-12-07. The hosted gallery is the 2026-05-02 snapshot.
+The latest source audit was on 2026-12-08. The hosted gallery is the 2026-05-02 snapshot.
 
 Selection rule added on `2026-05-01`: prefer detailed implementation,
 cookbook, and architecture-card diagrams over direct paper figures whenever the
@@ -9,6 +9,8 @@ when no more detailed public original diagram is indexed for the requested
 model.
 
 ## Upstream Diagram Sources
+
+On December 8, both Qwen3-ASR figures were checked against the versioned report and the released implementation. The project's architecture overview reproduces Figure 2. Its left panel shows AuT encoder training, while the right panel shows the pretrained audio encoder feeding Qwen3 for recognition. Figure 3 shows the aligner's timestamp slots and prediction head. [Project overview](https://github.com/QwenLM/Qwen3-ASR/blob/7c6daf77a2421100f5fb066495372c00129d39ff/README.md#model-architecture) · [Recognition](https://arxiv.org/html/2601.21337v1#S2.F2) · [Alignment](https://arxiv.org/html/2601.21337v1#S3.F3)
 
 The 2026-12-07 audit checked the rendered diagrams, their media types and the model variants identified by the authors.
 
