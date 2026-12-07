@@ -89,6 +89,11 @@ prefill can gather from a dense state row whose start address or stride lacks
 · [Ling-3.2-Flash recipe and measurements](../model-pr-optimization-history/sglang/ling3/README.en.md)
 · [Kimi gather alignment](../model-pr-optimization-history/vllm/kimi/README.en.md).
 
+vLLM Nemotron Shortcut can reuse logical SDSA key positions across MTP draft steps.
+When evaluating reuse, include the draft-key policy, acceptance per position and
+DCP size alongside the speculator settings. The frozen and fresh-key modes have
+different inputs to the next draft. [MTP selection history](../model-pr-optimization-history/vllm/nemotron-shortcut/README.en.md).
+
 ## Comparing serving-client results
 
 Both clients serialize zero milliseconds for an empty TPOT distribution.
