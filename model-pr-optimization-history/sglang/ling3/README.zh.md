@@ -8,7 +8,8 @@
 | `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-flash.mdx` | [#33556](https://github.com/sgl-project/sglang/pull/33556), [#33882](https://github.com/sgl-project/sglang/pull/33882), [#34363](https://github.com/sgl-project/sglang/pull/34363), [#35861](https://github.com/sgl-project/sglang/pull/35861), [#36204](https://github.com/sgl-project/sglang/pull/36204), [#38434](https://github.com/sgl-project/sglang/pull/38434) |
 | `docs/cookbook/autoregressive/InclusionAI/Ling-3.0-tiny.mdx` | [#34283](https://github.com/sgl-project/sglang/pull/34283), [#34395](https://github.com/sgl-project/sglang/pull/34395), [#38434](https://github.com/sgl-project/sglang/pull/38434) |
 | `docs/cookbook/autoregressive/InclusionAI/Ling-3.1-flash.mdx` | [#44301](https://github.com/sgl-project/sglang/pull/44301), [#44307](https://github.com/sgl-project/sglang/pull/44307), [#52598](https://github.com/sgl-project/sglang/pull/52598) |
-| `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx` | [#52598](https://github.com/sgl-project/sglang/pull/52598), [#53082](https://github.com/sgl-project/sglang/pull/53082) |
+| `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx` | [#52598](https://github.com/sgl-project/sglang/pull/52598), [#53082](https://github.com/sgl-project/sglang/pull/53082), [#56003](https://github.com/sgl-project/sglang/pull/56003) |
+| `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-flash.mdx` | [#56003](https://github.com/sgl-project/sglang/pull/56003) |
 | `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-benchmarks.jsx` | [#33556](https://github.com/sgl-project/sglang/pull/33556), [#34363](https://github.com/sgl-project/sglang/pull/34363), [#35861](https://github.com/sgl-project/sglang/pull/35861), [#36204](https://github.com/sgl-project/sglang/pull/36204), [#36364](https://github.com/sgl-project/sglang/pull/36364) |
 | `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-vl-benchmarks.jsx` | [#38434](https://github.com/sgl-project/sglang/pull/38434), [#38527](https://github.com/sgl-project/sglang/pull/38527), [#39419](https://github.com/sgl-project/sglang/pull/39419) |
 | `docs/src/snippets/configs/inclusionAI/ling-3.0-flash-vl.jsx` | [#38434](https://github.com/sgl-project/sglang/pull/38434), [#38527](https://github.com/sgl-project/sglang/pull/38527), [#39419](https://github.com/sgl-project/sglang/pull/39419) |
@@ -19,6 +20,8 @@
 | `docs/src/snippets/configs/inclusionAI/ling-3.1-flash.jsx` | [#44301](https://github.com/sgl-project/sglang/pull/44301), [#44307](https://github.com/sgl-project/sglang/pull/44307) |
 | `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx` | [#52598](https://github.com/sgl-project/sglang/pull/52598), [#53082](https://github.com/sgl-project/sglang/pull/53082) |
 | `docs/src/snippets/configs/inclusionAI/ling-3.2-air.jsx` | [#52598](https://github.com/sgl-project/sglang/pull/52598) |
+| `docs/src/snippets/configs/inclusionAI/ling-3.2-flash-benchmarks.jsx` | [#56003](https://github.com/sgl-project/sglang/pull/56003) |
+| `docs/src/snippets/configs/inclusionAI/ling-3.2-flash.jsx` | [#56003](https://github.com/sgl-project/sglang/pull/56003) |
 | `python/sglang/cli/_commands/inclusionAI--Ling-3.0-flash-VL-FP8.json` | 未匹配到收录的 PR |
 | `python/sglang/cli/_commands/inclusionAI--Ling-3.0-flash-VL-fp4.json` | 未匹配到收录的 PR |
 | `python/sglang/cli/_commands/inclusionAI--Ling-3.0-flash-VL-int4.json` | 未匹配到收录的 PR |
@@ -32,6 +35,7 @@
 | `python/sglang/cli/_commands/inclusionAI--Ling-3.0-tiny.json` | 未匹配到收录的 PR |
 | `python/sglang/cli/_commands/inclusionAI--Ling-3.1-flash.json` | 未匹配到收录的 PR |
 | `python/sglang/cli/_commands/inclusionAI--Ling-3.2-air.json` | [#52598](https://github.com/sgl-project/sglang/pull/52598) |
+| `python/sglang/cli/_commands/inclusionAI--Ling-3.2-flash.json` | [#56003](https://github.com/sgl-project/sglang/pull/56003) |
 | `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py` | [#38526](https://github.com/sgl-project/sglang/pull/38526) |
 | `python/sglang/srt/function_call/ling3_detector.py` | [#33561](https://github.com/sgl-project/sglang/pull/33561) |
 | `python/sglang/srt/models/bailing_mm_v3.py` | [#38526](https://github.com/sgl-project/sglang/pull/38526) |
@@ -40,10 +44,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
-- git 追溯 PR 数: 20
+- Git 时间线核对至 [1a4459760000](https://github.com/sgl-project/sglang/commit/1a4459760000d4858b097537cd64127289f4f25b)（2026-12-07）
+- git 追溯 PR 数: 21
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 20
+- 当前文档总 PR 数: 21
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -71,6 +75,7 @@
 | 2026-11-23 | [#52598](https://github.com/sgl-project/sglang/pull/52598) | merged | [Doc] cookbook: Add Ling-3.2-air | `docs/src/snippets/configs/inclusionAI/ling-3.2-air.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx` |
 | 2026-11-25 | [#53082](https://github.com/sgl-project/sglang/pull/53082) | merged | [Doc] cookbook: Update Ling-3.2-air MTP benchmarks | `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx` |
 | 2026-12-03 | [#48390](https://github.com/sgl-project/sglang/pull/48390) | merged | [Feat] bailing: add TP-only FP8 and native Ling3 serving support | `python/sglang/srt/models/bailing_moe_v3.py` |
+| 2026-12-07 | [#56003](https://github.com/sgl-project/sglang/pull/56003) | merged | [Doc] cookbook: Add Ling-3.2-flash | `docs/src/snippets/configs/inclusionAI/ling-3.2-flash.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.2-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-flash.mdx` |
 
 ## 逐 PR diff 审计卡
 
@@ -806,6 +811,18 @@ diff -- python/sglang/srt/models/bailing_moe_v3.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/bailing_moe_v3.py` modified +853/-13
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_v3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #56003 - [Doc] cookbook: Add Ling-3.2-flash
+
+- 状态/时间:merged / 2026-12-07T14:22:58Z
+
+Ling-3.2-flash cookbook 为采用 KDA/MLA 混合注意力的视觉语言模型补充了部署配方。部署面板支持同一 checkpoint 自带的 NEXTN（3 步、top-k 为 1、4 个 draft token）和外置 DSpark draft。这两个选项在实测配置上都把静态显存比例从 0.85 调到 0.8。CLI JSON 导出了 10 种硬件的默认命令，均关闭推测解码，只有 H200 TP8 与 GB300 TP4 标为验证通过。benchmark 数据则按硬件和解码模式共同索引。[部署选项](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/docs/src/snippets/configs/inclusionAI/ling-3.2-flash.jsx#L16-L44) · [CLI 导出](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/cli/_commands/inclusionAI--Ling-3.2-flash.json)。
+
+```text
+--speculative-draft-model-path inclusionAI/Ling-3.2-flash-dspark
+```
+
+上游实测使用当时仍开放的模型支持与模板改动的源码构建，并显式指定 Triton MoE、关闭 A2A、上下文 131072。发布镜像只做了导入检查。H200 上两次 NEXTN 的全量 GSM8K 各有 1,319 道题，第一次有 2 个请求触及长度上限，第二次全部正常结束；卡片的 100% 正常停止率取自第二次。复现时需要同时记录精度和结束原因，并在相同负载、并发下比较吞吐。cookbook 还记录了 video 使用服务器本地文件路径的条件，以及 HiCache 恢复后与冷前缀生成结果之间的差异。审阅范围包括模型页面、部署与基准配置、CLI 导出和导航改动。[基准输入与记录](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/docs/src/snippets/configs/inclusionAI/ling-3.2-flash-benchmarks.jsx) · [完整审阅的 diff，共 1,163 行、8 个文件、+1,093/−2](https://github.com/sgl-project/sglang/pull/56003/files) · [上游验证与源码版本](https://github.com/sgl-project/sglang/pull/56003)。
 
 ## 补漏结论
 

@@ -100,14 +100,14 @@
 | `python/sglang/kernels/ops/attention/dsv4/compress.py` | [#30315](https://github.com/sgl-project/sglang/pull/30315), [#31563](https://github.com/sgl-project/sglang/pull/31563), [#35314](https://github.com/sgl-project/sglang/pull/35314), [#37353](https://github.com/sgl-project/sglang/pull/37353), [#37413](https://github.com/sgl-project/sglang/pull/37413), [#38163](https://github.com/sgl-project/sglang/pull/38163), [#38192](https://github.com/sgl-project/sglang/pull/38192), [#39652](https://github.com/sgl-project/sglang/pull/39652), [#41019](https://github.com/sgl-project/sglang/pull/41019) |
 | `python/sglang/kernels/ops/attention/dsv4/cute_sparse_mla_h16.py` | [#36059](https://github.com/sgl-project/sglang/pull/36059) |
 | `python/sglang/kernels/ops/attention/dsv4/decode_attention_sm100.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#41020](https://github.com/sgl-project/sglang/pull/41020), [#43838](https://github.com/sgl-project/sglang/pull/43838), [#44632](https://github.com/sgl-project/sglang/pull/44632) |
-| ... | 200 more files omitted from table; all were used for git tracing. |
+| ... | 201 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
-- git 追溯 PR 数: 539
+- Git 时间线核对至 [1a4459760000](https://github.com/sgl-project/sglang/commit/1a4459760000d4858b097537cd64127289f4f25b)（2026-12-07）
+- git 追溯 PR 数: 540
 - 原文档显式引用补充 PR 数: 94
-- 当前文档总 PR 数: 633
+- 当前文档总 PR 数: 634
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -748,6 +748,7 @@
 | 2026-12-07 | [#54082](https://github.com/sgl-project/sglang/pull/54082) | merged | [Fix] multimodal: Preserve narrow images in DeepSeek-V4.1 preprocessing | `test/registered/unit/multimodal/test_deepseek_v41_processor.py`, `python/sglang/srt/multimodal/deepseek_v41_image_processing.py` |
 | 2026-12-07 | [#49500](https://github.com/sgl-project/sglang/pull/49500) | merged | [Fix] [AMD] dsv4: Use the gfx942 FP4 indexer kernels | `python/sglang/srt/layers/attention/dsv4/low_ratio_backend_hip.py`, `python/sglang/kernels/ops/attention/dsv4/fp4_indexer_hip.py` |
 | 2026-12-07 | [#53533](https://github.com/sgl-project/sglang/pull/53533) | merged | [Test] [NPU] deepseek_v4/glm5_3: enable breakable prefill graph in accuracy cases | `test/registered/npu/accuracy/deepseek_v4_flash/test_npu_deepseek_v4_flash_w8a8_8p_gpqa.py`, `test/registered/npu/accuracy/deepseek_v4_flash/test_npu_deepseek_v4_flash_fp8_4p_gpqa_a5.py` |
+| 2026-12-07 | [#52417](https://github.com/sgl-project/sglang/pull/52417) | merged | [Fix] disaggregation: Clear a DeepSeek-V4 decode row's request state after its previous forward | `test/registered/unit/disaggregation/test_decode_request_state_clear_order.py`, `python/sglang/srt/disaggregation/decode.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -21362,6 +21363,19 @@ diff -- test/registered/npu/accuracy/deepseek_v4_flash/test_npu_deepseek_v4_flas
 - 提取文件（未人工审阅）:
   - tests: `test/registered/npu/accuracy/deepseek_v4_flash/test_npu_deepseek_v4_flash_w8a8_8p_gpqa.py` modified +14/-6; `test/registered/npu/accuracy/deepseek_v4_flash/test_npu_deepseek_v4_flash_fp8_4p_gpqa_a5.py` modified +7/-3
 - 验证与风险: 选中的变更文件包含测试 `test/registered/npu/accuracy/deepseek_v4_flash/test_npu_deepseek_v4_flash_w8a8_8p_gpqa.py`, `test/registered/npu/accuracy/deepseek_v4_flash/test_npu_deepseek_v4_flash_fp8_4p_gpqa_a5.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #52417 - [Fix] disaggregation: Clear a DeepSeek-V4 decode row's request state after its previous forward
+
+- 状态/时间:merged / 2026-12-07T12:11:13Z
+
+PD 分离的 decode 端复用请求行时，上一请求在 overlap 调度下多发的一次 forward 可能还在写 C128 环形状态。prefill 端只回填这行的一部分。原先在调度流上清零，旧 forward 晚到的写入可能留下脏值，过早公布目标地址也可能让清零覆盖对端刚写入的数据。`_publish_destination` 在传输 DeepSeek-V4 请求状态时把 `clear_request_scoped_state` 回调交给 `_send_kv_metadata`，覆盖 C128 环和 ratio-2 待配对状态。[发布入口](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/disaggregation/decode.py#L2398-L2420) · [状态池](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/mem_cache/deepseek_v4_memory_pool.py#L2121-L2136)。
+
+```python
+with self.scheduler.device_module.stream(self.scheduler.forward_stream):
+    reset_state()
+```
+
+需要等待在途 forward 时，清零排在同一条 forward 流上，发送等待的事件记录在清零之后。可以直接发送时，先在当前流上清零，再回读页索引。非空设备索引回读本身会等待，主机索引或空索引（例如 1–3 token 的 HiSparse 请求）则显式同步当前流。代码还禁止同时使用该回调和 pinned 非阻塞回读。新增 CUDA 单测用 sleep kernel 错开写入时序，逐元素比较 C128 行并核对对端写入的区间。PR 作者在一张 B300 上报告 2 项测试、6 个子测通过；覆盖范围限于状态顺序，没有 PD 端到端精度和吞吐数据。[流和事件顺序](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/disaggregation/decode.py#L2456-L2553) · [完整审阅的 diff，共 307 行、2 个文件、+223/−16](https://github.com/sgl-project/sglang/pull/52417/files) · [上游验证](https://github.com/sgl-project/sglang/pull/52417)。
 
 ## 补漏结论
 

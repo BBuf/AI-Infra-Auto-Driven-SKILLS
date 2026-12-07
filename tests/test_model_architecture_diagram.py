@@ -97,6 +97,17 @@ def test_image_generation_and_audio_models_resolve_their_own_variants():
         assert MODULE.find_existing(query, 4) == []
 
 
+def test_phi4_vision_and_multimodal_resolve_separate_checkpoint_diagrams():
+    for query, expected in (
+        ("microsoft/Phi-4-reasoning-vision-15B的架构图", "phi4-reasoning-vision-architecture"),
+        ("Phi-4-multimodal-instruct architecture diagram", "phi4-multimodal-architecture"),
+    ):
+        assert [entry["id"] for entry in MODULE.find_existing(query, 4)] == [expected]
+
+    for query in ("Phi-4", "microsoft/Phi-4-reasoning", "Phi-4-mini-instruct"):
+        assert MODULE.find_existing(query, 4) == []
+
+
 def test_list_known_returns_indexed_originals() -> None:
     result = run_script("--list-known").stdout
 

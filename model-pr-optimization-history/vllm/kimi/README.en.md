@@ -84,14 +84,14 @@
 | `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_kda_wide.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030), [#66532](https://github.com/vllm-project/vllm/pull/66532) |
 | `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_linears.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
 | `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_local_topk_cluster.py` | [#66532](https://github.com/vllm-project/vllm/pull/66532), [#69998](https://github.com/vllm-project/vllm/pull/69998) |
-| ... | 270 more files omitted from table; all were used for git tracing. |
+| ... | 271 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
-- Git-traced PRs: 266
+- Git timeline checked through [6c22c50e23c2](https://github.com/vllm-project/vllm/commit/6c22c50e23c20b2fe80ee912246b2e1a377a91ec) on 2026-12-07
+- Git-traced PRs: 267
 - Extra PRs preserved from existing docs: 10
-- Total PRs in this document: 276
+- Total PRs in this document: 277
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -375,6 +375,7 @@
 | 2026-12-04 | [#69623](https://github.com/vllm-project/vllm/pull/69623) | merged | [Bugfix][Kimi-K3] Return 400 instead of 500 when the checkpoint encoder rejects a thinking effort | `tests/renderers/test_kimi_k3.py`, `vllm/renderers/kimi_k3.py` |
 | 2026-12-04 | [#65169](https://github.com/vllm-project/vllm/pull/65169) | merged | [Bugfix][Reasoning] kimi_k3: return the reply as content when the think channel is skipped | `vllm/reasoning/kimi_k3_reasoning_parser.py`, `tests/reasoning/test_kimi_k3_reasoning_parser.py`, `vllm/parser/kimi_k3.py` |
 | 2026-12-05 | [#54347](https://github.com/vllm-project/vllm/pull/54347) | merged | [Kimi K3] Support sequence parallelism with pipeline parallelism | `tests/models/kimi_k3/test_sequence_parallel.py`, `vllm/models/kimi_k3/nvidia/model.py` |
+| 2026-12-07 | [#72413](https://github.com/vllm-project/vllm/pull/72413) | merged | [Bugfix][Mamba] Handle unaligned Kimi K3 state rows in Triton gather | `vllm/model_executor/layers/mamba/ops/gather_initial_states.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -9236,6 +9237,20 @@ diff -- vllm/models/kimi_k3/nvidia/model.py
   - tests: `tests/models/kimi_k3/test_sequence_parallel.py` modified +104/-0
   - runtime: `vllm/models/kimi_k3/nvidia/model.py` modified +51/-20
 - Risk and verification: The selected diff files include tests in `tests/models/kimi_k3/test_sequence_parallel.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #72413 - [Bugfix][Mamba] Handle unaligned Kimi K3 state rows in Triton gather
+
+- Status/date: merged / 2026-12-07T12:39:48Z
+
+Kimi K3's Triton prefill path gathers a recurrent-state row for each sequence before `chunk_kda_with_fused_gate`. A row can be dense even when padding makes its stride an odd number of BF16 elements or the pool starts at a storage offset. The shared gather wrapper previously asserted 16-byte alignment for both the base and byte stride, rejecting these valid pools before launch. It now computes an alignment flag from both values and specializes the kernel on it. Each row must still be contiguous and a sequence without prior state must receive zeros. [Kimi prefill caller](https://github.com/vllm-project/vllm/blob/6c22c50e23c20b2fe80ee912246b2e1a377a91ec/vllm/model_executor/layers/mamba/gdn/kimi_gdn_linear_attn.py#L596-L620) · [Gather wrapper](https://github.com/vllm-project/vllm/blob/6c22c50e23c20b2fe80ee912246b2e1a377a91ec/vllm/model_executor/layers/mamba/ops/gather_initial_states.py#L60-L107).
+
+```python
+state_row = state_ptr + state_idx * stride_state_batch
+if state_rows_aligned:
+    state_row = tl.multiple_of(state_row, 16)
+```
+
+The gather test now compares exact values for an odd stride and a one-element storage offset, using both present and absent state. The Buildkite Kimi K3 job tracks the shared kernel as an input dependency. The author reports that both cases failed on the baseline, both passed on GB200 after the change, and all 43 gather/scatter tests passed there. The gfx950 variants compiled offline; MI355 runtime validation was pending in the PR. [Reviewed full diff, 105 lines in three files, +34/−6](https://github.com/vllm-project/vllm/pull/72413/files) · [Reported baseline and validation](https://github.com/vllm-project/vllm/pull/72413).
 
 ## Gap-Closure Notes
 

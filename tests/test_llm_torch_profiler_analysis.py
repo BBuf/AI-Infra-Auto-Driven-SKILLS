@@ -391,6 +391,45 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
                 self.assertEqual(timing["total_busy_us"], 4)
                 self.assertEqual(timing["total_overlap_us"], expected_overlap)
 
+    def test_merged_ranks_keep_stage_and_source_with_the_selected_gpu(self):
+        events = []
+        for rank, phase in enumerate(("DECODE", "EXTEND")):
+            prefix = f"[TP{rank:02d}-EP00]"
+            annotation = duration_event("gpu_user_annotation", f"step[{phase} bs=1]", 0, 8 + rank)
+            cpu_op = duration_event("cpu_op", f"worker{rank}_op", 1, 2)
+            launch = duration_event("cuda_runtime", "cudaLaunchKernel", 2, 1)
+            kernel = duration_event("kernel", f"worker{rank}_kernel", 4, 3)
+            events.extend([
+                dict(annotation, pid=f"{prefix} 0", args={"External id": 9}),
+                dict(cpu_op, pid=f"{prefix} 100", args={"External id": 9}),
+                dict(launch, pid=f"{prefix} 100", args={"correlation": 42, "External id": 9}),
+                dict(kernel, pid=f"{prefix} 0", args={"correlation": 42}),
+            ])
+        trace = {"traceEvents": events}
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "merged.trace.json"
+            path.write_text(json.dumps(trace))
+            for rank, selector, phase in [(0, None, "decode"), (1, "[TP01-EP00]", "extend")]:
+                with self.subTest(rank=rank):
+                    kernels, ops, _, launches, _, _ = self.mod.kernel_helpers.extract_trace_data(
+                        trace, selector
+                    )
+                    name = f"worker{rank}_kernel"
+                    self.assertEqual([(k.name, k.stage) for k in kernels], [(name, phase)])
+                    self.assertEqual([op.name for op in ops], [f"worker{rank}_op"])
+                    self.assertEqual([launch.pid for launch in launches], [f"[TP{rank:02d}-EP00] 100"])
+                    bundles = self.mod.build_overlap_stage_bundle_map(
+                        [path], label_prefix="formal", server_args=None, pid_substring=selector
+                    )
+                    self.assertEqual(set(bundles), {phase})
+                    self.assertEqual([kernel.name for kernel in bundles[phase].events], [name])
+                    self.assertEqual(
+                        {e["pid"] for e in bundles[phase].raw_events},
+                        {f"[TP{rank:02d}-EP00] 100", f"[TP{rank:02d}-EP00] 0"},
+                    )
+            with self.assertRaisesRegex(ValueError, "TP99"):
+                self.mod.main(["--framework", "sglang", "--input", str(path), "--pid-substring", "TP99"])
+
     def test_annotations_split_real_phases_inside_a_labeled_capture(self):
         names = [
             (
@@ -719,7 +758,7 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
                 return [mapping_trace], None, "sglang"
             return [formal_extend_trace, formal_decode_trace], None, "sglang"
 
-        def fake_extract_trace_data(_trace):
+        def fake_extract_trace_data(_trace, _pid_substring):
             call_index = fake_extract_trace_data.call_count
             fake_extract_trace_data.call_count += 1
             if call_index == 0:

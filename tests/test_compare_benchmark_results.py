@@ -452,6 +452,45 @@ class CompareBenchmarkResultsTest(unittest.TestCase):
                 self.assertEqual(nonstream["metrics"]["p50_e2e_ms"], 8)
                 self.assertEqual(self.mod.best_by_framework_and_scenario([nonstream]), [])
 
+    def test_native_spec_acceptance_keeps_units_and_scope(self) -> None:
+        normalize = load_module(SCRIPT.with_name("normalize_serving_result.py")).normalize
+        metadata = {"workload": {"streaming": True}, "status": "ok", "sla": {"passed": True},
+                    "spec_decode": {"algorithm": "example", "mean_accept_length": None}}
+        common = {"completed": 2, "total_output_tokens": 6, "output_throughput": 30}
+        vllm = dict(common, total_token_throughput=45, spec_decode_acceptance_length=1.5,
+                    spec_decode_acceptance_rate=25, spec_decode_per_position_acceptance_rates=[0.5],
+                    accept_length=99)
+        sglang = dict(common, total_throughput=45, accept_length=2.5, spec_decode_acceptance_rate=25)
+        for client, raw, length, source in (
+            ("vllm", vllm, 1.5, "/metrics delta"), ("sglang", sglang, 2.5, "/server_info snapshot"),
+        ):
+            with self.subTest(client=client):
+                row = normalize(raw, metadata, client, None)
+                spec = row["spec_decode"]
+                self.assertEqual(spec["mean_accept_length"], length)
+                self.assertEqual(spec["mean_accept_length_source"], source)
+                self.assertEqual(spec["algorithm"], "example")
+                self.assertNotIn("enabled", spec)
+                self.assertIsNone(metadata["spec_decode"]["mean_accept_length"])
+                self.assertIn(f"{length:.2f} ({source})", self.mod.render_markdown([row]))
+                with tempfile.TemporaryDirectory() as tmp:
+                    table = Path(tmp) / "candidates.csv"
+                    self.mod.write_csv(table, [row])
+                    with table.open() as stream:
+                        [candidate] = csv.DictReader(stream)
+                self.assertEqual(candidate["mean_accept_length_source"], source)
+                self.assertEqual(candidate["acceptance_rate"], "0.25" if client == "vllm" else "")
+
+        manual = dict(metadata, spec_decode={"mean_accept_length": 2.2, "acceptance_rate": 0.3})
+        self.assertEqual(normalize(vllm, manual, "vllm", None)["spec_decode"], manual["spec_decode"])
+        for length, rate, expected in (
+            (0, 0, {"acceptance_rate": 0.0}), (None, 0.5, {"acceptance_rate": 0.005}),
+            (False, True, {}), (float("inf"), -1, {}), (float("nan"), 101, {}),
+        ):
+            raw = dict(vllm, spec_decode_acceptance_length=length, spec_decode_acceptance_rate=rate)
+            row = normalize(raw, {"workload": {"streaming": True}}, "vllm", None)
+            self.assertEqual(row.get("spec_decode", {}), expected)
+
     def test_raw_empty_samples_and_unknown_denominators(self) -> None:
         normalize = load_module(SCRIPT.with_name("normalize_serving_result.py")).normalize
         metadata = {

@@ -602,14 +602,14 @@ synthetic display tracks, not newly created or removed CUDA streams.
 | `python/sglang/kernels/ops/attention/dsv4/compress.py` | [#30315](https://github.com/sgl-project/sglang/pull/30315), [#31563](https://github.com/sgl-project/sglang/pull/31563), [#35314](https://github.com/sgl-project/sglang/pull/35314), [#37353](https://github.com/sgl-project/sglang/pull/37353), [#37413](https://github.com/sgl-project/sglang/pull/37413), [#38163](https://github.com/sgl-project/sglang/pull/38163), [#38192](https://github.com/sgl-project/sglang/pull/38192), [#39652](https://github.com/sgl-project/sglang/pull/39652), [#41019](https://github.com/sgl-project/sglang/pull/41019) |
 | `python/sglang/kernels/ops/attention/dsv4/cute_sparse_mla_h16.py` | [#36059](https://github.com/sgl-project/sglang/pull/36059) |
 | `python/sglang/kernels/ops/attention/dsv4/decode_attention_sm100.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#41020](https://github.com/sgl-project/sglang/pull/41020), [#43838](https://github.com/sgl-project/sglang/pull/43838), [#44632](https://github.com/sgl-project/sglang/pull/44632) |
-| ... | 200 more files omitted from table; all were used for git tracing. |
+| ... | 201 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
-- Git-traced PRs: 539
+- Git timeline checked through [1a4459760000](https://github.com/sgl-project/sglang/commit/1a4459760000d4858b097537cd64127289f4f25b) on 2026-12-07
+- Git-traced PRs: 540
 - Extra PRs preserved from existing docs: 94
-- Total PRs in this document: 633
+- Total PRs in this document: 634
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -1250,6 +1250,7 @@ synthetic display tracks, not newly created or removed CUDA streams.
 | 2026-12-07 | [#54082](https://github.com/sgl-project/sglang/pull/54082) | merged | [Fix] multimodal: Preserve narrow images in DeepSeek-V4.1 preprocessing | `test/registered/unit/multimodal/test_deepseek_v41_processor.py`, `python/sglang/srt/multimodal/deepseek_v41_image_processing.py` |
 | 2026-12-07 | [#49500](https://github.com/sgl-project/sglang/pull/49500) | merged | [Fix] [AMD] dsv4: Use the gfx942 FP4 indexer kernels | `python/sglang/srt/layers/attention/dsv4/low_ratio_backend_hip.py`, `python/sglang/kernels/ops/attention/dsv4/fp4_indexer_hip.py` |
 | 2026-12-07 | [#53533](https://github.com/sgl-project/sglang/pull/53533) | merged | [Test] [NPU] deepseek_v4/glm5_3: enable breakable prefill graph in accuracy cases | `test/registered/npu/accuracy/deepseek_v4_flash/test_npu_deepseek_v4_flash_w8a8_8p_gpqa.py`, `test/registered/npu/accuracy/deepseek_v4_flash/test_npu_deepseek_v4_flash_fp8_4p_gpqa_a5.py` |
+| 2026-12-07 | [#52417](https://github.com/sgl-project/sglang/pull/52417) | merged | [Fix] disaggregation: Clear a DeepSeek-V4 decode row's request state after its previous forward | `test/registered/unit/disaggregation/test_decode_request_state_clear_order.py`, `python/sglang/srt/disaggregation/decode.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -21864,6 +21865,19 @@ diff -- test/registered/npu/accuracy/deepseek_v4_flash/test_npu_deepseek_v4_flas
 - Extracted files (not manually reviewed):
   - tests: `test/registered/npu/accuracy/deepseek_v4_flash/test_npu_deepseek_v4_flash_w8a8_8p_gpqa.py` modified +14/-6; `test/registered/npu/accuracy/deepseek_v4_flash/test_npu_deepseek_v4_flash_fp8_4p_gpqa_a5.py` modified +7/-3
 - Risk and verification: The selected diff files include tests in `test/registered/npu/accuracy/deepseek_v4_flash/test_npu_deepseek_v4_flash_w8a8_8p_gpqa.py`, `test/registered/npu/accuracy/deepseek_v4_flash/test_npu_deepseek_v4_flash_fp8_4p_gpqa_a5.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #52417 - [Fix] disaggregation: Clear a DeepSeek-V4 decode row's request state after its previous forward
+
+- Status/date: merged / 2026-12-07T12:11:13Z
+
+A disaggregated decode worker can reuse a request row while the previous owner's redundant overlap forward is still writing its C128 ring. The prefill peer subsequently overwrites only part of that row. A clear issued on the schedule stream could therefore leave stale entries, or erase the peer's payload if the destination was published before the clear finished. `_publish_destination` passes the pool's `clear_request_scoped_state` to `_send_kv_metadata` for a DeepSeek-V4 request-state transfer. That reset covers the C128 ring and ratio-2 pending pairs. [Publish caller](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/disaggregation/decode.py#L2398-L2420) · [Pool reset](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/mem_cache/deepseek_v4_memory_pool.py#L2121-L2136).
+
+```python
+with self.scheduler.device_module.stream(self.scheduler.forward_stream):
+    reset_state()
+```
+
+A held send enqueues the clear after the old forward and records the release event on that stream. An unheld send clears on the current stream before reading page indices. Nonempty device indices already fence it through the host readback. Empty indices (including 1–3-token HiSparse requests) or host indices need an explicit stream wait. A pinned nonblocking readback cannot be combined with this reset. In the new CUDA unit test, sleep kernels deliberately delay writes and the final C128 row is compared element by element, including the peer's slice. The author reports two tests and six subtests on one B300. End-to-end PD accuracy and serving throughput were outside this run. [Ordering and event](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/disaggregation/decode.py#L2456-L2553) · [Reviewed full diff, 307 lines in two files, +223/−16](https://github.com/sgl-project/sglang/pull/52417/files) · [Upstream validation](https://github.com/sgl-project/sglang/pull/52417).
 
 ## Gap-Closure Notes
 

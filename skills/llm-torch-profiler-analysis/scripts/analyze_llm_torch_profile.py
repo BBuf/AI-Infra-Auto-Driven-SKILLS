@@ -18,6 +18,7 @@ from profile_common import (
     DEFAULT_WARMUP_STEPS,
     PROFILE_WORKLOAD_CHOICES,
     discover_trace_targets,
+    events_for_rank,
     extract_trace_events,
     framework_display_name,
     load_server_args,
@@ -227,7 +228,7 @@ def build_triage_parser() -> argparse.ArgumentParser:
         "--pid-substring",
         type=str,
         default=None,
-        help="Restrict overlap analysis to PIDs containing this substring.",
+        help="Select a GPU PID for all tables, e.g. '[TP01-EP00]' in a merged SGLang trace.",
     )
     parser.add_argument(
         "--kernel-table-limit",
@@ -335,7 +336,9 @@ def resolve_profile_targets(
     return traces, server_args, framework
 
 
-def build_mapping_kernel_map(trace_paths: Sequence[Path], framework: str) -> dict:
+def build_mapping_kernel_map(
+    trace_paths: Sequence[Path], framework: str, pid_substring: Optional[str] = None
+) -> dict:
     stage_site_stats = defaultdict(
         lambda: defaultdict(lambda: defaultdict(kernel_helpers.MappingSiteAggregate))
     )
@@ -348,7 +351,7 @@ def build_mapping_kernel_map(trace_paths: Sequence[Path], framework: str) -> dic
     for trace_path in trace_paths:
         trace = load_trace_json(trace_path)
         kernels, cpu_ops, python_frames, launch_events, _, _ = (
-            kernel_helpers.extract_trace_data(trace)
+            kernel_helpers.extract_trace_data(trace, pid_substring)
         )
         if not kernels:
             continue
@@ -458,10 +461,10 @@ def build_overlap_stage_bundle_map(
         trace_paths, key=lambda item: (stage_index(parse_stage(item)), item.name)
     ):
         trace_json = load_trace_json(trace_path)
-        raw_events = extract_trace_events(trace_json)
         events, pid = overlap_helpers.extract_kernel_events(trace_json, pid_substring)
         if not events:
             continue
+        raw_events = events_for_rank(extract_trace_events(trace_json), pid)
         default_stage = parse_stage(trace_path)
         stage_groups = overlap_helpers.group_events_by_stage(events, default_stage)
         for stage in render_stages(stage_groups):
@@ -660,7 +663,9 @@ def run_triage(args: argparse.Namespace) -> int:
             args=args,
         )
 
-    mapping_kernel_map = build_mapping_kernel_map(mapping_traces, mapping_framework)
+    mapping_kernel_map = build_mapping_kernel_map(
+        mapping_traces, mapping_framework, args.pid_substring
+    )
 
     kernel_rows_by_stage: Dict[str, List[dict]] = {}
     fuse_rows_by_stage: Dict[str, List[dict]] = {}
@@ -670,7 +675,7 @@ def run_triage(args: argparse.Namespace) -> int:
     for formal_trace in formal_traces:
         trace = load_trace_json(formal_trace)
         kernels, cpu_ops, python_frames, launch_events, _, _ = (
-            kernel_helpers.extract_trace_data(trace)
+            kernel_helpers.extract_trace_data(trace, args.pid_substring)
         )
         if not kernels:
             continue
@@ -840,6 +845,8 @@ def run_triage(args: argparse.Namespace) -> int:
     lines: List[str] = []
     lines.append("Triage View")
     lines.append(f"Mode: {'single-trace' if single_trace_mode else 'mapping-formal'}")
+    if args.pid_substring:
+        lines.append(f"GPU PID filter: {args.pid_substring}")
     if single_trace_mode:
         lines.append(f"Framework: {framework_display_name(formal_framework)}")
         lines.append(f"Input traces: {', '.join(str(path) for path in formal_traces)}")

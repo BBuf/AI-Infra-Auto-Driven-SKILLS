@@ -1,0 +1,76 @@
+schema_version: 1
+source:
+  kind: llm_serving_cookbook
+  source_recipe_file: sglang/python/sglang/cli/_commands/mistralai--Mistral-Large-4-1T-A52B-NVFP4.json
+  recorded_heads:
+    sglang: 1a4459760000d4858b097537cd64127289f4f25b
+    vllm: 6c22c50e23c20b2fe80ee912246b2e1a377a91ec
+    tensorrt_llm: c5035e8197a0a72d61b257915477c64f6a35178a
+    tokenspeed: 80bdd65b929dafd9358847d9149b316284a728e1
+  translation: Pins the checkpoint for the upstream single-node GB300 low-latency
+    command. Uses this cookbook's text workloads and latency targets.
+  required_image: lmsysorg/sglang:mistral-large-4
+model:
+  name: mistralai/Mistral-Large-4-1T-A52B-NVFP4
+  tokenizer: mistralai/Mistral-Large-4-1T-A52B-NVFP4
+  precision: nvfp4
+  quantization: model default
+hardware:
+  accelerator: NVIDIA GB300
+  gpu_count: 4
+  multi_node: false
+dataset:
+  kind: random
+  num_prompts: 80
+  scenario_names: [chat, summarization]
+  input_len: [1000, 8000]
+  output_len: [1000, 1000]
+benchmark:
+  endpoint: /v1/chat/completions
+  backend: openai-compatible
+  tokenizer: ./tokenizers/mistral-large-4-nvfp4-b8897f6fc5e8
+  max_concurrency: [null, 8, 16]
+  extra_request_body:
+    temperature: 0.0
+  qps:
+    lower: 0.25
+    upper: 4.0
+    tolerance: 0.1
+  sla:
+    max_p50_ttft_ms: 1500
+    max_p50_tpot_ms: 30
+    min_success_rate: 0.99
+  output_dir: ./auto_benchmark_results/cookbook-llm/mistral-large-4-nvfp4
+search:
+  tier: 2
+  max_candidates_per_framework: 2
+  candidate_generation: baseline_first_bounded_product
+  resume: true
+frameworks:
+  sglang:
+    enabled: true
+    support_status: verified_at_recorded_head
+    server_command: sglang serve
+    config_source: sglang_mistral_large_4_nvfp4_public_recipe
+    base_server_flags:
+      model_path: mistralai/Mistral-Large-4-1T-A52B-NVFP4
+      revision: b8897f6fc5e86fadd6ebd0bddf08fe99591790db
+      tp_size: 4
+      mem_fraction_static: 0.85
+      speculative_algorithm: DSPARK
+      max_running_requests: 64
+      reasoning_parser: auto
+      tool_call_parser: auto
+      host: 0.0.0.0
+      port: 30000
+    search_space:
+      max_running_requests: [32]
+  vllm:
+    enabled: false
+    support_status: not_verified_at_recorded_head
+  tensorrt_llm:
+    enabled: false
+    support_status: not_verified_at_recorded_head
+  tokenspeed:
+    enabled: false
+    support_status: not_verified_at_recorded_head

@@ -21,6 +21,10 @@ Python frames remain useful evidence, but current bindings are under
 under `python/sglang/kernels/jit` and `python/sglang/kernels/ops` respectively.
 
 SGLang stage capture uses profiler v1 by default; opt-in v2 is stage-auto only.
+The [native merger](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/srt/utils/profile_merger.py#L115-L159)
+prefixes every host and device PID with the rank label. External IDs and CUDA
+correlations retain their worker-local values. Compare ranks using each worker's
+own annotations and launch contexts.
 Current [Rust ingress](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/rust/sglang-server/src/api_server/http/info.rs) supports
 HTTP profile control. The [shared route table](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/utils/auth_levels.json) assigns both profiler routes to `admin_force`. Older builds differ. Canonical offline commands are
 `sglang.benchmark.one_batch` and `sglang.benchmark.offline_throughput`; their
