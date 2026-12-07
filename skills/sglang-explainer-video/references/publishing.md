@@ -75,6 +75,7 @@ such as 「【SGLang PR 讲解】… | PR #N」, makes the videos hard to tell a
   - 小红书 takes them as plain names, for example 「源码：sgl-project/sglang 仓库 python/…/mla_buffer.py」 and
     「Cookbook：SGLang Cookbook · GLM-5.3-Flash」.
 - Numbers and claims come from the video. The AI-voice line stays (§Hard rules).
+- During publishing, `check_links.py --project` reads the ending frame mounted by the assembled `index.html`. A missing mount or missing ending file is an error. For a project without an assembled index it uses the last sorted frame file.
 - `publish_check.py` fails an SGLang text without the source and cookbook / docs links; `check_links.py --text`
   opens the URLs.
 

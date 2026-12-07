@@ -4,8 +4,8 @@
 // the SGLang ending block (assets/brand/follow-strip.html) on the last frame: the links card with this
 // video's source and cookbook / docs links, and the follow strip.
 //   node check_frames.mjs <project-dir>
-import { readFileSync, readdirSync } from "node:fs";
-import { join } from "node:path";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { join, resolve } from "node:path";
 
 const proj = process.argv[2] || ".";
 const { validateFrameHtml } = await import(join(process.env.SKILL_DIR, "scripts/lib/frame-contract.mjs"));
@@ -18,6 +18,23 @@ const LINKS = [
   ["a cookbook or docs page (cookbook.sglang.io, docs.sglang.io/…)", /^(cookbook\.sglang\.io(\/\S*)?|docs\.sglang\.io\/\S+)$/],
 ];
 const frames = readdirSync(dir).filter((n) => n.endsWith(".html")).sort();
+let ending = frames.at(-1);
+const storyboard = join(proj, "STORYBOARD.md");
+if (existsSync(storyboard)) {
+  const { parseStoryboard } = await import(join(process.env.SKILL_DIR, "scripts/lib/storyboard.mjs"));
+  const manifest = parseStoryboard(readFileSync(storyboard, "utf8"));
+  const mounted = manifest.frames.filter((f) => f.src && existsSync(join(proj, f.src)));
+  if (mounted.length === 0) {
+    console.error("No storyboard frames are present on disk");
+    process.exit(1);
+  }
+  const lastSrc = mounted.at(-1).src;
+  ending = frames.find((f) => resolve(dir, f) === resolve(proj, lastSrc));
+  if (!ending) {
+    console.error(`Ending composition is outside the checked frame files: ${lastSrc}`);
+    process.exit(1);
+  }
+}
 let bad = 0;
 for (const f of frames) {
   const html = readFileSync(join(dir, f), "utf8");
@@ -29,7 +46,7 @@ for (const f of frames) {
   }
   if (/src:\s*local\(|PingFang|Songti|Hiragino|Microsoft YaHei/.test(html))
     problems.push('system CJK font (local()/PingFang/Songti) — use the bundled "Noto Sans SC"/"Noto Serif SC"');
-  if (f === frames.at(-1)) {
+  if (f === ending) {
     const missing = FOLLOW.filter((u) => !html.includes(`>${u}<`));
     if (!html.includes('id="fs-follow"') || missing.length)
       problems.push(

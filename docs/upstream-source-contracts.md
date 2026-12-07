@@ -512,6 +512,12 @@ and [decode queue fields](https://github.com/sgl-project/sglang/blob/995f4357f46
 
 ## Verifying an explainer video
 
+HyperFrames assembles available storyboard frames in document order. The
+published index records their paths in `data-composition-src`; later caption
+mounts use a different directory. Use those mounts to locate the closing
+frame for link checks, including when an old cut remains on disk.
+[Assembly loop](https://github.com/heygen-com/hyperframes/blob/d0b551d0330d4d2cd932348a911b5457ed1ed3c8/skills/pr-to-video/scripts/assemble-index.mjs#L250-L283).
+
 An MP4 can report the expected duration and dimensions after losing its
 narration or retaining only cover artwork. Read the streams from the file
 selected for delivery. Check for an audio stream and a video stream without

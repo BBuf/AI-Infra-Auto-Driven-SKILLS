@@ -29,3 +29,22 @@ def test_finds_links_on_the_last_frame():
 def test_finds_links_in_publish_text():
     text = "源码：https://github.com/sgl-project/sglang/tree/main/python/sglang/srt。\nCookbook：https://cookbook.sglang.io，欢迎关注。"
     assert L.find_links(text) == ["github.com/sgl-project/sglang/tree/main/python/sglang/srt", "cookbook.sglang.io"]
+
+
+def test_publish_selects_the_mounted_ending_and_reports_missing_file(tmp_path):
+    import pytest
+
+    directory = tmp_path / "compositions/frames"
+    directory.mkdir(parents=True)
+    for file in ("05-end.html", "12-start.html", "99-stale.html"):
+        (directory / file).touch()
+    assert Path(L.last_frame(tmp_path)).name == "99-stale.html"
+    (tmp_path / "index.html").write_text(
+        '<div data-composition-src="compositions/frames/12-start.html"></div>'
+        "<div data-composition-src='./compositions/frames/05-end.html'></div>"
+        '<div data-composition-src="compositions/captions.html"></div>'
+    )
+    assert Path(L.last_frame(tmp_path)).name == "05-end.html"
+    (directory / "05-end.html").unlink()
+    with pytest.raises(SystemExit, match="05-end"):
+        L.last_frame(tmp_path)
