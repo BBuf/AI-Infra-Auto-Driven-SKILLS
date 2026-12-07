@@ -156,3 +156,5 @@ time units, and the DeepSeek-V4.1 example.
    original stream count, synthetic lane count, numbering convention and
    anchor-boundary limitation. Keep large traces and
    private capture paths out of public skill/PR artifacts.
+
+The CLI writes the mapping or reconstruction report before the output trace. A write error removes files created by that invocation so the same command can be retried.

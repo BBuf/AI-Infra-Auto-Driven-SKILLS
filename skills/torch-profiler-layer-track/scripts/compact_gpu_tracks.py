@@ -315,10 +315,7 @@ def main():
         )
         report["source_file"] = a.trace.name
         report["source_sha256"] = hashlib.sha256(a.trace.read_bytes()).hexdigest()
-        write_trace(a.output, result)
-        with report_path.open("x", encoding="utf-8") as f:
-            json.dump(report, f, ensure_ascii=False, indent=2)
-            f.write("\n")
+        write_trace(a.output, result, report_path=report_path, report=report)
     except (OSError, ValueError, TypeError) as exc:
         p.exit(2, f"error: {exc}\n")
     print(a.output)

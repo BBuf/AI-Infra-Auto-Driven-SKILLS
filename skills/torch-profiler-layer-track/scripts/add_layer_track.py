@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import gzip
 import hashlib
+import io
 import json
 import math
 import re
@@ -250,11 +251,38 @@ def annotate(
     return output, report
 
 
-def write_trace(path, document):
-    # Exclusive creation also prevents replacement through existing symlinks.
-    opener = gzip.open if path.suffix == ".gz" else open
-    with opener(path, "xt", encoding="utf-8") as handle:
-        json.dump(document, handle, ensure_ascii=False, separators=(",", ":"))
+def _write_json(path, document, *, pretty=False):
+    # Exclusive open establishes ownership before the gzip header or JSON is written.
+    raw = path.open("xb")
+    try:
+        with raw:
+            if path.suffix == ".gz":
+                stream = gzip.open(raw, "wt", encoding="utf-8")
+            else:
+                stream = io.TextIOWrapper(raw, encoding="utf-8")
+            with stream:
+                if pretty:
+                    json.dump(document, stream, ensure_ascii=False, indent=2)
+                    stream.write("\n")
+                else:
+                    json.dump(
+                        document, stream, ensure_ascii=False, separators=(",", ":")
+                    )
+    except BaseException:
+        path.unlink(missing_ok=True)
+        raise
+
+
+def write_trace(path, document, *, report_path=None, report=None):
+    # Complete the reconstruction/mapping report before publishing its trace.
+    if report_path is not None:
+        _write_json(report_path, report, pretty=True)
+    try:
+        _write_json(path, document)
+    except BaseException:
+        if report_path is not None:
+            report_path.unlink(missing_ok=True)
+        raise
 
 
 def main():
@@ -323,10 +351,7 @@ def main():
             output, report["compaction"] = compact(
                 output, max_lanes=args.max_gpu_lanes, pid=args.pid
             )
-        write_trace(args.output, output)
-        with report_path.open("x", encoding="utf-8") as handle:
-            json.dump(report, handle, ensure_ascii=False, indent=2)
-            handle.write("\n")
+        write_trace(args.output, output, report_path=report_path, report=report)
     except (OSError, ValueError, TypeError) as exc:
         parser.exit(2, f"error: {exc}\n")
     print(f"Annotated trace: {args.output}")

@@ -257,6 +257,41 @@ def test_cli_round_trip_and_refuses_overwrite(tmp_path, compressed):
         track.write_trace(source, {})
 
 
+def test_gzip_setup_failure_removes_new_trace_and_report(tmp_path, monkeypatch):
+    def fail_header(file, *args, **kwargs):
+        file.write(b"partial header")
+        raise OSError("header write failed")
+
+    monkeypatch.setattr(track.gzip, "open", fail_header)
+    path = tmp_path / "view.json.gz"
+    report = tmp_path / "view.layers.json"
+    with pytest.raises(OSError, match="header write failed"):
+        track.write_trace(path, [], report_path=report, report={})
+    assert not path.exists() and not report.exists()
+
+
+def test_write_failure_rolls_back_only_the_new_trace_pair(tmp_path):
+    path = tmp_path / "view.json.gz"
+    report = tmp_path / "view.layers.json"
+    with pytest.raises(TypeError):
+        track.write_trace(path, [{"bad": object()}], report_path=report, report={})
+    assert not path.exists() and not report.exists()
+
+    path.write_bytes(b"existing output")
+    with pytest.raises(FileExistsError):
+        track.write_trace(path, [], report_path=report, report={})
+    assert path.read_bytes() == b"existing output" and not report.exists()
+    path.unlink()
+
+    report.symlink_to(tmp_path / "absent-report")
+    with pytest.raises(FileExistsError):
+        track.write_trace(path, [], report_path=report, report={})
+    assert report.is_symlink() and not path.exists()
+    report.unlink()
+    track.write_trace(path, [], report_path=report, report={})
+    assert track.read_trace(path) == [] and json.loads(report.read_text()) == {}
+
+
 def test_local_server_only_exposes_viewer_and_exact_trace(tmp_path):
     trace = tmp_path / "trace.json"
     trace.write_bytes(b'{"traceEvents":[]}')
