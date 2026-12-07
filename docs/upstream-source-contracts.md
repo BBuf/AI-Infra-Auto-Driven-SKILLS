@@ -111,6 +111,8 @@ Keep the client and measurement scope with each result, especially on a shared s
 [SGLang snapshot](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/python/sglang/benchmark/serving.py#L1666-L1686)
 · [vLLM counter deltas](https://github.com/vllm-project/vllm/blob/6c22c50e23c20b2fe80ee912246b2e1a377a91ec/vllm/benchmarks/serve.py#L1200-L1245).
 
+The [SGLang Mistral Large 4 history](../model-pr-optimization-history/sglang/mistral-large-4/README.en.md) traces the October cookbook and December mainline support separately. The runtime resolves the checkpoint’s shared latent KV rows before allocating consumer buffers.
+
 For Mistral Large 4, match precision to both the checkpoint and the hardware.
 SGLang publishes the FP8 target-only and DSpark commands for eight B300s.
 The NVFP4 low-latency command uses four GB300s, the bundled draft head and
