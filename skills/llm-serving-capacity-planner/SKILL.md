@@ -155,6 +155,8 @@ introduced in [FlashInfer #5894](https://github.com/flashinfer-ai/flashinfer/pul
 
 For standard GQA/MHA, each rank stores `max(1, num_key_value_heads // tp_size)` KV heads. When TP exceeds the head count, each head is replicated across a subgroup of ranks, not the whole head set on every rank. For `kv_heads=4, tp=8`, each rank stores one head; for `kv_heads=1, tp=8`, all eight ranks store that single head. MLA stores a replicated latent plus RoPE key instead. The theoretical calculation assumes all configured layers reside on the rank; use rank-local layer counts for pipeline parallelism.
 
+For an SGLang cold-request estimate, each request occupies a whole number of KV pages. A 65-token request on a 64-token page allocator reserves 128 token slots. Compare the padded token bound with the scheduler cap. Prefix sharing depends on the actual workload.
+
 For Qwen3-Next and Qwen3.5, only the full-attention layers store token-wise
 K/V. Report them separately from the Gated DeltaNet recurrent state. Use the
 rank's allocator dtype when the launch requests `auto`. For example, a TP2

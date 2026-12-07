@@ -534,6 +534,7 @@ class ParsedLog:
     """All extracted data from a serving log."""
 
     server_args: Optional[ServerArgs] = None
+    kv_page_size: Optional[int] = None
     checkpoints: List[MemCheckpoint] = field(default_factory=list)
     memory_profilings: List[MemoryProfiling] = field(default_factory=list)
     sw_kv_calcs: List[SwKvMemoryCalc] = field(default_factory=list)
@@ -581,6 +582,15 @@ def parse_log(text: str) -> ParsedLog:
         # server_args (only parse once, from the first occurrence)
         if result.server_args is None and "server_args=" in line:
             result.server_args = parse_server_args(line)
+            page_size = result.server_args.page_size
+            if type(page_size) is int and page_size > 0:
+                result.kv_page_size = page_size
+
+        override = re.search(
+            r"changing page_size from (?:None|\d+) to ([1-9]\d*)\b", line
+        )
+        if override:
+            result.kv_page_size = int(override[1])
 
         rank = _tp_rank(line)
         if "KV Cache VA upper bound." in line:
@@ -1120,6 +1130,8 @@ class ConcurrencyEstimate:
     """Max concurrent request estimates under different scenarios."""
 
     request_tokens: int
+    allocated_tokens: int
+    token_limit: int
     max_total_num_tokens: int
     max_running_requests: Optional[int]
     max_concurrent: (
@@ -1137,6 +1149,7 @@ def estimate_concurrency(
     bytes_per_full_token: float,
     kv_dtype: str,
     request_tokens_list: Optional[List[int]] = None,
+    page_size: int = 1,
 ) -> List[ConcurrencyEstimate]:
     """Estimate max concurrent requests for different token lengths."""
     if request_tokens_list is None:
@@ -1144,7 +1157,9 @@ def estimate_concurrency(
 
     results = []
     for rt in request_tokens_list:
-        token_limit = final_info.max_total_num_tokens // rt if rt > 0 else 0
+        # Independent requests cannot share the unused tail of a KV page.
+        allocated = ((rt + page_size - 1) // page_size) * page_size if rt > 0 else 0
+        token_limit = final_info.max_total_num_tokens // allocated if allocated else 0
         exceeds_context = final_info.context_len > 0 and rt > final_info.context_len
         max_conc = (
             min(token_limit, final_info.max_running_requests)
@@ -1154,6 +1169,8 @@ def estimate_concurrency(
         results.append(
             ConcurrencyEstimate(
                 request_tokens=rt,
+                allocated_tokens=allocated,
+                token_limit=token_limit,
                 max_total_num_tokens=final_info.max_total_num_tokens,
                 max_running_requests=final_info.max_running_requests,
                 max_concurrent=0 if exceeds_context else max_conc,
@@ -1320,18 +1337,18 @@ def format_concurrency_table(
     lines.append("-" * 60)
 
     for est in estimates:
-        token_limit = (
-            est.max_total_num_tokens // est.request_tokens
-            if est.request_tokens > 0
-            else 0
-        )
         req_limit = (
             str(est.max_running_requests)
             if est.max_running_requests is not None
             else "unknown"
         )
         lines.append(
-            f"{est.request_tokens:>12}  {token_limit:>12}  {req_limit:>12}  {est.max_concurrent:>15}"
+            f"{est.request_tokens:>12}  {est.token_limit:>12}  {req_limit:>12}  {est.max_concurrent:>15}"
+            + (
+                f"  occupies {est.allocated_tokens} KV slots"
+                if est.allocated_tokens > est.request_tokens
+                else ""
+            )
             + ("  exceeds context length" if est.exceeds_context else "")
         )
 
@@ -1732,6 +1749,9 @@ def generate_json_report(
             "request_tokens": est.request_tokens,
             "max_concurrent": est.max_concurrent,
         }
+        if est.allocated_tokens > est.request_tokens:
+            row["allocated_kv_tokens_per_request"] = est.allocated_tokens
+            row["kv_token_limit"] = est.token_limit
         if est.exceeds_context:
             row["reason"] = "exceeds_context_length"
         report["concurrency"].append(row)
@@ -1868,6 +1888,7 @@ def main():
             bytes_per_full_token,
             kv_dtype,
             request_tokens_list,
+            page_size=parsed.kv_page_size or 1,
         )
 
     # Output

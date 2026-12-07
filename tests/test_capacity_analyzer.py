@@ -899,3 +899,24 @@ def test_partial_gdn_pool_evidence_preserves_sizing_budget_and_labels_physical_l
         assert f"Logged pool allocation lower bound: {lower_bound:.3f} GiB" in generate_report(
             parsed, bd, [], None, [], "h200", 140
         )
+
+
+def test_cold_requests_occupy_integral_kv_pages(tmp_path):
+    import subprocess
+
+    text = (
+        "[test] server_args={'page_size': 16}\n"
+        "[test] backend changing page_size from 16 to 64.\n"
+        "[test] max_total_num_tokens=257, chunked_prefill_size=128, max_prefill_tokens=256, "
+        "max_running_requests=8, context_len=128, available_gpu_mem=1.25 GB\n"
+    )
+    log = tmp_path / "serving.log"
+    log.write_text(text)
+    cmd = [sys.executable, str(SCRIPT_DIR / "capacity_analyzer.py"), "--log-file", str(log),
+           "--request-tokens", "64,65,129", "--gpu", "b300"]
+    rows = json.loads(subprocess.check_output([*cmd, "--format", "json"]))["concurrency"]
+    assert [row["max_concurrent"] for row in rows] == [4, 2, 0]
+    assert rows[1]["allocated_kv_tokens_per_request"] == 128
+    assert rows[1]["kv_token_limit"] == 2
+    assert rows[2]["reason"] == "exceeds_context_length"
+    assert "occupies 128 KV slots" in subprocess.check_output(cmd, text=True)
