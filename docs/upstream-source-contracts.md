@@ -297,6 +297,12 @@ GPU events, actual phases, ranks and warmup. Read from a shared mount or copy
 artifacts back explicitly; never substitute an older trace. Keep all ranks
 for collective/skew diagnosis.
 
+Shape-based FLOPs for ATen matmul use the broadcast output batch and promote
+vector operands to one row or column. For addmm and baddbmm, use the two
+matrix arguments following the bias. Linear stores its weight as output by
+input features. These are arithmetic counts for each recorded operation.
+[ATen matmul dispatch](https://github.com/pytorch/pytorch/blob/d0f2af8b66b20da4baa50644c0cd3f887a2eae2e/aten/src/ATen/native/LinearAlgebra.cpp#L2022-L2192).
+
 ## DS V4.1 dispatch and numerical boundaries
 
 [deepseek_v4_mhc.py](https://github.com/sgl-project/sglang/blob/5bd6a3dd0c7dc0cfe5635fa03a727c4dc6a40f34/python/sglang/srt/models/deepseek_v4_mhc.py)

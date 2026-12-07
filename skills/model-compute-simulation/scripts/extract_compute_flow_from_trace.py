@@ -39,10 +39,12 @@ Usage:
 import argparse
 import gzip
 import json
+import math
 import os
 import re
 import sys
 from collections import defaultdict
+from itertools import zip_longest
 from typing import Dict, List, Optional, Tuple
 
 # ---------------------------------------------------------------------------
@@ -80,6 +82,7 @@ COMPUTE_OPS = frozenset(
         "aten::_scaled_dot_product_flash_attention",
         "aten::_scaled_dot_product_math_attention",
         "aten::mv",
+        "aten::dot",
         # Elementwise / reduce that contribute to FLOPs accounting
         "aten::silu",
         "aten::mul",
@@ -107,6 +110,8 @@ MATMUL_OPS = frozenset(
         "aten::linear",
         "aten::addmm",
         "aten::baddbmm",
+        "aten::mv",
+        "aten::dot",
     }
 )
 
@@ -302,95 +307,50 @@ def compute_op_flops(
 
 
 def _matmul_flops_from_dims(op_name: str, input_dims: List[List[int]]) -> int:
-    """Calculate FLOPs for matmul-like operators from input dimensions.
-
-    For aten::mm / aten::matmul: A[m,k] @ B[k,n] → 2*m*n*k
-    For aten::bmm: A[b,m,k] @ B[b,k,n] → 2*b*m*n*k
-    For aten::linear: A[m,k] @ W[n,k]^T + bias → 2*m*n*k
-    For aten::addmm: bias + A[m,k] @ B[k,n] → 2*m*n*k
-    """
-    if len(input_dims) < 2:
+    """Count the multiply/add work for the recorded ATen operand shapes."""
+    operands = (
+        input_dims[1:3]
+        if op_name in {"aten::addmm", "aten::baddbmm"}
+        else input_dims[:2]
+    )
+    if len(operands) != 2 or not all(
+        isinstance(shape, (list, tuple))
+        and shape
+        and all(type(d) is int and d >= 0 for d in shape)
+        for shape in operands
+    ):
         return 0
-
-    # For addmm, the first input is the bias (1D); mat1/mat2 follow.
-    # We need operator-aware extraction before dimension validation.
-    if op_name == "aten::addmm":
-        # addmm(bias, mat1, mat2)
-        if len(input_dims) < 3:
-            return 0
-        mat1_dims = input_dims[1]
-        mat2_dims = input_dims[2]
-        if len(mat1_dims) < 2 or len(mat2_dims) < 2:
-            return 0
-        m = mat1_dims[0]
-        # Batched addmm
-        if len(mat1_dims) >= 3:
-            m = 1
-            for d in mat1_dims[:-2]:
-                m *= d
-            m *= mat1_dims[-2]
-            k_a = mat1_dims[-1]
-        else:
-            k_a = mat1_dims[1]
-        k_b = mat2_dims[0] if len(mat2_dims) >= 2 else 0
-        n = mat2_dims[1] if len(mat2_dims) >= 2 else 0
-        return matmul_flops(m, n, k_a)
-
-    a_dims = input_dims[0]
-    b_dims = input_dims[1]
-
-    if len(a_dims) < 2 or len(b_dims) < 2:
-        return 0
-
-    # aten::bmm has 3D inputs
-    if op_name == "aten::bmm":
-        if len(a_dims) >= 3 and len(b_dims) >= 3:
-            b_batch = a_dims[0]
-            m = a_dims[1]
-            k_a = a_dims[2]
-            k_b = b_dims[1]
-            n = b_dims[2]
-            if k_a != k_b:
-                return 0
-            return matmul_flops(b_batch * m, n, k_a)
-        return 0
-
-    # aten::linear has W as [out_features, in_features]
-    # and input as [..., in_features]
+    left, right = operands
     if op_name == "aten::linear":
-        m = 1
-        for d in a_dims[:-1]:
-            m *= d
-        k_a = a_dims[-1]
-        n = b_dims[0]
-        k_b = b_dims[1] if len(b_dims) >= 2 else 0
-        if k_a != k_b:
-            # Dimensions may not align; best effort
-            return matmul_flops(m, n, k_a)
-        return matmul_flops(m, n, k_a)
+        if len(right) != 2 or left[-1] != right[-1]:
+            return 0
+        return matmul_flops(math.prod(left[:-1]), right[0], left[-1])
 
-    # aten::mm / aten::matmul: A[m,k] @ B[k,n]
-    m = a_dims[0]
-    # Handle batched matmul in mm (some traces have 3D)
-    if len(a_dims) >= 3:
-        m = 1
-        for d in a_dims[:-2]:
-            m *= d
-        m *= a_dims[-2]
-        k_a = a_dims[-1]
-    else:
-        k_a = a_dims[1]
-
-    if len(b_dims) >= 3:
-        k_b = b_dims[-2]
-        n = b_dims[-1]
-    else:
-        k_b = b_dims[0]
-        n = b_dims[1]
-
-    if k_a != k_b:
+    ranks = {
+        "aten::mm": (2, 2),
+        "aten::addmm": (2, 2),
+        "aten::bmm": (3, 3),
+        "aten::baddbmm": (3, 3),
+        "aten::mv": (2, 1),
+        "aten::dot": (1, 1),
+    }
+    if op_name in ranks and ranks[op_name] != (len(left), len(right)):
         return 0
-    return matmul_flops(m, n, k_a)
+    if op_name in {"aten::bmm", "aten::baddbmm"} and left[0] != right[0]:
+        return 0
+    # matmul promotes vectors to a single row/column and broadcasts batch axes.
+    if len(left) == 1:
+        left = (1, left[0])
+    if len(right) == 1:
+        right = (right[0], 1)
+    if left[-1] != right[-2]:
+        return 0
+    batch = 1
+    for a, b in zip_longest(reversed(left[:-2]), reversed(right[:-2]), fillvalue=1):
+        if a != b and a != 1 and b != 1:
+            return 0
+        batch *= b if a == 1 else a
+    return matmul_flops(batch * left[-2], right[-1], left[-1])
 
 
 # ---------------------------------------------------------------------------
