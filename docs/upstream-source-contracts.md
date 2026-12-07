@@ -316,6 +316,12 @@ candidate device activity before moving a flow endpoint between tracks.
 [Kineto CUDA activity IDs](https://github.com/pytorch/kineto/blob/ae1f4eb2db483b0e31952566d6b834f339501dcf/libkineto/src/CuptiActivity.h#L65-L70)
 and [flow endpoint writer](https://github.com/pytorch/kineto/blob/ae1f4eb2db483b0e31952566d6b834f339501dcf/libkineto/src/output_json.cpp#L1025-L1046).
 
+SGLang's FlashInfer multi-item scoring updates all three rotary axes for text
+requests that consume MRoPE. Check the same item after different preceding
+items, and verify that mixed-batch image coordinates stay intact. The Ascend
+A3 entries in the same [Qwen3.5 history](../model-pr-optimization-history/sglang/qwen35/README.en.md)
+trace deployment choices for three specific model sizes.
+
 ## Profiler control and output
 
 | Framework | Current contract | Capture consequence |

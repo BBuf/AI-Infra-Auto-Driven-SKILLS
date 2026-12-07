@@ -507,7 +507,8 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
         "qwen3-coder": {"include": ["*qwen3_coder*", "*qwen3-coder*", "*qwen3coder*", "rust/*/qwen_coder.rs", "*/models/qwen3_moe.py"], "exclude": []},
         "qwen3-core": {"include": ["*qwen3.py", "*qwen3_moe.py", "*qwen3_moe_mtp.py", "*qwen3-deployment*", "*Qwen3.mdx"], "exclude": ["*qwen3_next*", "*qwen3_5*", "*qwen35*", "*qwen36*", "*qwen38*", "*qwen3.8*", "*qwen3_8*", "*qwen3_vl*", "*qwen3_omni*", "*qwen3_asr*", "*qwen3-coder*", "*qwen-image*", "*diffusion*"]},
         "qwen3-next": {"include": ["*qwen3_next*"], "exclude": []},
-        "qwen35": {"include": ["*qwen3_5*", "*qwen35*", "*qwen3.5*", "*qwen3-5*"], "exclude": ["*qwen38*", "*qwen3.8*"]},
+        "qwen35": {"include": ["*qwen3_5*", "*qwen35*", "*qwen3.5*", "*qwen3-5*",
+            "test/registered/unit/layers/attention/test_flashinfer_multi_item_scoring.py"], "exclude": ["*qwen38*", "*qwen3.8*"]},
         "qwen36": {
             "include": ["*qwen36*", "*qwen3.6*", "*qwen3_6*"],
             "exclude": [],
