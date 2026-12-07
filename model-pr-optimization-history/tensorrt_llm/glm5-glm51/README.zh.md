@@ -1539,7 +1539,9 @@ diff -- tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103
 
 ### PR #23370 - [None][test] Add GLM-5.3-Flash NVFP4 AgentX and FP8 ModelingV2 GB300 perf-sanity cases
 
-2026-12-07 09:23 UTC 合并。沿两个 GLM 性能测试配置的一阶父提交追溯到 `fd110456f13f`。已通读 4 个文件、333 行 diff（+271/−1）。这次改动给两个已有 ModelingV2 目标添加了四卡 GB300 的定期性能回归用例。[PR 完整变更](https://github.com/NVIDIA/TensorRT-LLM/pull/23370/files)
+- 状态/时间: merged / 2026-12-07T09:23:39Z
+
+沿两个 GLM 性能测试配置的一阶父提交追溯到 `fd110456f13f`。已通读 4 个文件、333 行 diff（+271/−1）。这次改动给两个已有 ModelingV2 目标添加了四卡 GB300 的定期性能回归用例。[PR 完整变更](https://github.com/NVIDIA/TensorRT-LLM/pull/23370/files)
 
 | 目标 | 负载与并行方式 |
 | --- | --- |

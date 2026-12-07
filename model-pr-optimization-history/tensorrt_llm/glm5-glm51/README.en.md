@@ -1539,7 +1539,9 @@ diff -- tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103
 
 ### PR #23370 - [None][test] Add GLM-5.3-Flash NVFP4 AgentX and FP8 ModelingV2 GB300 perf-sanity cases
 
-Merged 2026-12-07 at 09:23 UTC. The first-parent trace found `fd110456f13f` through the two GLM perf-sanity recipes. The full diff covers four files and 333 lines (+271/−1). It schedules recurring performance checks for two existing ModelingV2 targets on four GB300 GPUs. [PR and full diff](https://github.com/NVIDIA/TensorRT-LLM/pull/23370/files)
+- Status/date: merged / 2026-12-07T09:23:39Z
+
+The first-parent trace found `fd110456f13f` through the two GLM perf-sanity recipes. The full diff covers four files and 333 lines (+271/−1). It schedules recurring performance checks for two existing ModelingV2 targets on four GB300 GPUs. [PR and full diff](https://github.com/NVIDIA/TensorRT-LLM/pull/23370/files)
 
 | Target | Workload and routing |
 | --- | --- |
