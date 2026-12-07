@@ -630,6 +630,10 @@ across 37 voiced frames. [Retiming workflow](../skills/sglang-explainer-video/SK
 
 ## Maintaining this evidence
 
+The model history generator resolves one commit per framework. Its model file
+inventory, first-parent PR trace, dossier and framework index use that same
+commit, including when the source checkout has staged edits.
+
 A full upstream PR URL identifies the repository as well as the number. Pass it to the [history query](../model-pr-optimization-history/SKILL.md) when retrieving a reviewed change across frameworks.
 
 Read caller and implementation at the same SHA. Keep numerical/performance

@@ -996,8 +996,8 @@ def framework_commit(framework: str) -> str:
     return run(["git", "rev-parse", "HEAD"], FRAMEWORK_ROOTS[framework]).strip()
 
 
-def git_files(framework: str) -> list[str]:
-    out = run(["git", "ls-files"], FRAMEWORK_ROOTS[framework])
+def git_files(framework: str, revision: str = "HEAD") -> list[str]:
+    out = run(["git", "ls-tree", "-r", "--name-only", revision], FRAMEWORK_ROOTS[framework])
     files = [line.strip() for line in out.splitlines() if line.strip()]
     return [f for f in files if not is_global_excluded(f)]
 
@@ -1072,7 +1072,7 @@ def selected_files(framework: str, model: str, all_files: list[str]) -> list[str
 PR_RE = re.compile(r"\(#(\d+)\)\s*$|^Merge pull request #(\d+)\b")
 
 
-def trace_model_prs(framework: str, files: list[str]) -> dict[int, TraceInfo]:
+def trace_model_prs(framework: str, files: list[str], revision: str = "HEAD") -> dict[int, TraceInfo]:
     if not files:
         return {}
     root = FRAMEWORK_ROOTS[framework]
@@ -1090,6 +1090,7 @@ def trace_model_prs(framework: str, files: list[str]) -> dict[int, TraceInfo]:
                 "--date=short",
                 "--format=\x02%H\x01%ad\x01%s",
                 "--name-only",
+                revision,
                 "--",
                 *chunk,
             ],
@@ -2120,7 +2121,8 @@ def index_tail(framework: str) -> str:
 
 
 def update_indexes(
-    dry_run: bool = False, frameworks: list[str] | None = None
+    dry_run: bool = False, frameworks: list[str] | None = None,
+    *, source_heads: dict[str, str] | None = None,
 ) -> None:
     if dry_run:
         print("dry-run: would update framework index READMEs", flush=True)
@@ -2130,7 +2132,7 @@ def update_indexes(
             f"- [{MODEL_TITLES[model]}]({model}/README.en.md) · [中文]({model}/README.zh.md)"
             for model in sorted(FRAMEWORK_MODEL_ORDER[framework])
         )
-        head = framework_commit(framework)
+        head = source_heads[framework] if source_heads is not None else framework_commit(framework)
         tail = index_tail(framework)
         text = (
             f"# {FRAMEWORK_TITLES[framework]} Model PR Optimization History\n\n"
@@ -2153,15 +2155,15 @@ def rebuild(
 ) -> None:
     frameworks = frameworks or list(REPOS)
     cache = {"prs": {}} if refetch_existing else load_cache()
-    all_files = {framework: git_files(framework) for framework in frameworks}
-    for framework in frameworks:
-        head = "" if dry_run else framework_commit(framework)
+    source_heads = {framework: framework_commit(framework) for framework in frameworks}
+    for framework, head in source_heads.items():
+        all_files = git_files(framework, head)
         print(f"== {framework} ==")
         for model in FRAMEWORK_MODEL_ORDER[framework]:
             if models and model not in models:
                 continue
-            files = selected_files(framework, model, all_files[framework])
-            raw_traces = trace_model_prs(framework, files)
+            files = selected_files(framework, model, all_files)
+            raw_traces = trace_model_prs(framework, files, head)
             traces = filter_traces_by_subject(framework, model, raw_traces)
             existing = extract_existing_prs(framework, model)
             existing_cards_zh = extract_existing_cards(framework, model, "zh")
@@ -2272,7 +2274,7 @@ def rebuild(
             )
             save_cache(cache)
         if models is None:
-            update_indexes(dry_run=dry_run, frameworks=[framework])
+            update_indexes(dry_run=dry_run, frameworks=[framework], source_heads=source_heads)
 
 
 def main() -> None:
