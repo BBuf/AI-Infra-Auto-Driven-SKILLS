@@ -667,6 +667,18 @@ class TestMeasuredComputeFlow(unittest.TestCase):
         self.assertEqual(sum(o.get("accounted_flops", o["flops"]) for o in ops), 48)
         self.assertIn("Total FLOPs: " + mod.fmt_flops(48), mod.format_summary(ops))
 
+    def test_extracts_stage_from_enclosing_host_step_on_same_worker_thread(self):
+        mod = load_compute_extractor()
+        def span(label, cat, tid):
+            return {"cat": cat, "ph": "X", "name": f"step[{label} bs=1]", "pid": 1, "tid": tid, "ts": 10, "dur": 8}
+        def op(tid, ts, dur, **args):
+            return {"cat": "cpu_op", "name": "aten::mm", "pid": 1, "tid": tid, "ts": ts, "dur": dur, "args": args}
+        events = [span("DRAFT", "user_annotation", 1), span("VERIFY", "user_annotation", 2),
+                  span("DECODE", "gpu_user_annotation", 3), op(1, 11, 1), op(2, 12, 1), op(3, 13, 1),
+                  op(1, 14, 1, stage="extend"), op(1, 17, 2), op(2, 18, 1)]
+        self.assertEqual([r["stage"] for r in mod.extract_compute_flow(events)],
+                         ["draft", "verify", "", "extend", "", ""])
+
     def test_positive_min_flops_excludes_unknown_zero_flop_ops(self):
         mod = load_compute_extractor()
         events = [
