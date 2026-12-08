@@ -17,12 +17,12 @@
 | `test/registered/e2e/models/test_qwen3_next_models_mtp.py` | 未匹配到收录的 PR |
 | `test/registered/kernels/ops/attention/test_qwen3_next_fused_qk_prologue.py` | [#48044](https://github.com/sgl-project/sglang/pull/48044), [#50696](https://github.com/sgl-project/sglang/pull/50696) |
 | `test/registered/npu/accuracy/qwen3_next_80b_a3b_instruct/test_npu_qwen3_next_80b_w8a8_2p_in6k_out1k5_bs16_aime25.py` | 未匹配到收录的 PR |
-| `test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_deepep_auto_qwen3_next.py` | 未匹配到收录的 PR |
-| `test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_deepep_low_latency_qwen3_next.py` | 未匹配到收录的 PR |
+| `test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_ascend_ops_auto_qwen3_next.py` | 未匹配到收录的 PR |
+| `test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_ascend_ops_low_latency_qwen3_next.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
 - git 追溯 PR 数: 29
 - 原文档显式引用补充 PR 数: 50
 - 当前文档总 PR 数: 79
@@ -515,19 +515,36 @@ diff -- python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
 - 链接: https://github.com/sgl-project/sglang/pull/12892
 - 状态/时间: open / 2025-11-08
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 6 个文件，+172/-241，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+172/-241，可读 patch 840 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/mamba/causal_conv1d_triton.py` modified +53/-126 (179 lines)；`python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +33/-55 (88 lines)；`python/sglang/srt/layers/attention/fla/fused_recurrent.py` modified +28/-22 (50 lines)；`python/sglang/srt/mem_cache/memory_pool.py` modified +55/-35 (90 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/mamba/causal_conv1d_triton.py` modified +53/-126 (179 lines); hunks: -460,14 +460,14 @@ def causal_conv1d_fn(; -576,8 +576,7 @@ def _causal_conv1d_update_kernel(; symbols: causal_conv1d_fn, _causal_conv1d_update_kernel，涉及 `causal_conv1d_fn, _causal_conv1d_update_kernel`；`python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +33/-55 (88 lines); hunks: -36,24 +36,21; -630,50 +627,39 @@ def forward_extend(; symbols: forward_extend, forward, update_mamba_state_after_mtp_verify，涉及 `forward_extend, forward, update_mamba_state_after_mtp_verify`；`python/sglang/srt/layers/attention/fla/fused_recurrent.py` modified +28/-22 (50 lines); hunks: -348,8 +348,7 @@ def fused_recurrent_gated_delta_rule(; -366,9 +365,9 @@ def fused_recurrent_gated_delta_rule_update_fwd_kernel(; symbols: fused_recurrent_gated_delta_rule, fused_recurrent_gated_delta_rule_update_fwd_kernel，涉及 `fused_recurrent_gated_delta_rule, fused_recurrent_gated_delta_rule_update_fwd_kernel`；`python/sglang/srt/mem_cache/memory_pool.py` modified +55/-35 (90 lines); hunks: -140,8 +140,16 @@ def mem_usage_bytes(self):; -171,32 +179,40 @@ def __init__(; symbols: mem_usage_bytes, SpeculativeState, at_layer_idx, __init__，涉及 `mem_usage_bytes, SpeculativeState, at_layer_idx`。
 - 代码 diff 细节:
-  - `python/sglang/srt/layers/attention/mamba/causal_conv1d_triton.py` modified +53/-126 (179 lines)
-  - `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +33/-55 (88 lines)
-  - `python/sglang/srt/layers/attention/fla/fused_recurrent.py` modified +28/-22 (50 lines)
-  - `python/sglang/srt/mem_cache/memory_pool.py` modified +55/-35 (90 lines)
-  - `sgl-kernel/csrc/mamba/causal_conv1d.cu` modified +2/-2 (4 lines)
+  - `python/sglang/srt/layers/attention/mamba/causal_conv1d_triton.py` modified +53/-126 (179 lines); hunks: -460,14 +460,14 @@ def causal_conv1d_fn(; -576,8 +576,7 @@ def _causal_conv1d_update_kernel(; symbols: causal_conv1d_fn, _causal_conv1d_update_kernel
+  - `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +33/-55 (88 lines); hunks: -36,24 +36,21; -630,50 +627,39 @@ def forward_extend(; symbols: forward_extend, forward, update_mamba_state_after_mtp_verify
+  - `python/sglang/srt/layers/attention/fla/fused_recurrent.py` modified +28/-22 (50 lines); hunks: -348,8 +348,7 @@ def fused_recurrent_gated_delta_rule(; -366,9 +365,9 @@ def fused_recurrent_gated_delta_rule_update_fwd_kernel(; symbols: fused_recurrent_gated_delta_rule, fused_recurrent_gated_delta_rule_update_fwd_kernel
+  - `python/sglang/srt/mem_cache/memory_pool.py` modified +55/-35 (90 lines); hunks: -140,8 +140,16 @@ def mem_usage_bytes(self):; -171,32 +179,40 @@ def __init__(; symbols: mem_usage_bytes, SpeculativeState, at_layer_idx, __init__
+  - `sgl-kernel/csrc/mamba/causal_conv1d.cu` modified +2/-2 (4 lines); hunks: -182,8 +182,8 @@ void causal_conv1d_fwd(const at::Tensor &x, const at::Tensor...
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/layers/attention/mamba/causal_conv1d_triton.py
+@@ -460,14 +460,14 @@ def causal_conv1d_fn(
++        stride_istate_seq = conv_states.stride(0)
++        stride_istate_dim = conv_states.stride(-2)
++        stride_istate_token = conv_states.stride(-1)
+-            and dim == conv_states.shape[1]
+-            and width - 1 <= conv_states.shape[2]
++            and dim == conv_states.shape[-2]
+diff -- python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+@@ -36,24 +36,21 @@
+-    from sglang.srt.layers.attention.mamba.causal_conv1d import (
+-        causal_conv1d_fn as causal_conv1d_fn_cuda,
+-    )
++    pass
+-    causal_conv1d_fn = causal_conv1d_fn_cuda
++    # TODO: add this back. This is temporarily commented to wait for sgl-kernel new version release
+diff -- python/sglang/srt/layers/attention/fla/fused_recurrent.py
+@@ -348,8 +348,7 @@ def fused_recurrent_gated_delta_rule(
 ```
 
 - 提取文件（未人工审阅）:
@@ -589,15 +606,22 @@ diff -- python/sglang/srt/models/qwen3_next.py
 - 链接: https://github.com/sgl-project/sglang/pull/13924
 - 状态/时间: closed / 2025-11-26
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+38/-22，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+38/-22，可读 patch 117 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/fla/fused_sigmoid_gating_recurrent.py` modified +38/-22 (60 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/fla/fused_sigmoid_gating_recurrent.py` modified +38/-22 (60 lines); hunks: -13,6 +13,21; -77,6 +92,10 @@ def fused_sigmoid_gating_delta_rule_update_kernel(; symbols: fused_sigmoid_gating_delta_rule_update_kernel, fused_sigmoid_gating_delta_rule_update，涉及 `fused_sigmoid_gating_delta_rule_update_kernel, fused_sigmoid_gating_delta_rule_update`。
 - 代码 diff 细节:
-  - `python/sglang/srt/layers/attention/fla/fused_sigmoid_gating_recurrent.py` modified +38/-22 (60 lines)
+  - `python/sglang/srt/layers/attention/fla/fused_sigmoid_gating_recurrent.py` modified +38/-22 (60 lines); hunks: -13,6 +13,21; -77,6 +92,10 @@ def fused_sigmoid_gating_delta_rule_update_kernel(; symbols: fused_sigmoid_gating_delta_rule_update_kernel, fused_sigmoid_gating_delta_rule_update
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/layers/attention/fla/fused_sigmoid_gating_recurrent.py
+@@ -13,6 +13,21 @@
++@triton.autotune(
++    configs=[
++        triton.Config({}, num_warps=4, num_stages=2),
++        triton.Config({}, num_warps=4, num_stages=3),
++        triton.Config({}, num_warps=2, num_stages=3),
++        triton.Config({}, num_warps=2, num_stages=4),
 ```
 
 - 提取文件（未人工审阅）:
@@ -955,19 +979,36 @@ diff -- python/sglang/srt/configs/qwen3_next.py
 - 链接: https://github.com/sgl-project/sglang/pull/17983
 - 状态/时间: open / 2026-01-30
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 9 个文件，+1248/-97，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 9 个文件，+1248/-97，可读 patch 1469 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/fla/gluon/chunk_delta_h_gluon.py` added +293/-0 (293 lines)；`python/sglang/srt/layers/attention/fla/gluon/wy_fast_gluon.py` added +245/-0 (245 lines)；`python/sglang/srt/layers/attention/fla/gluon/chunk_o_gluon.py` added +210/-0 (210 lines)；`python/sglang/srt/layers/attention/fla/chunk_delta_h.py` modified +178/-29 (207 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/fla/gluon/chunk_delta_h_gluon.py` added +293/-0 (293 lines); hunks: -0,0 +1,293; symbols: chunk_gated_delta_rule_fwd_kernel_h_blockdim64_gluon，涉及 `chunk_gated_delta_rule_fwd_kernel_h_blockdim64_gluon`；`python/sglang/srt/layers/attention/fla/gluon/wy_fast_gluon.py` added +245/-0 (245 lines); hunks: -0,0 +1,245; symbols: recompute_w_u_fwd_kernel_gluon，涉及 `recompute_w_u_fwd_kernel_gluon`；`python/sglang/srt/layers/attention/fla/gluon/chunk_o_gluon.py` added +210/-0 (210 lines); hunks: -0,0 +1,210; symbols: _mask_scalar, _apply_causal_mask, chunk_fwd_kernel_o_gluon，涉及 `_mask_scalar, _apply_causal_mask, chunk_fwd_kernel_o_gluon`；`python/sglang/srt/layers/attention/fla/chunk_delta_h.py` modified +178/-29 (207 lines); hunks: -13,7 +13,14; -55,6 +62,7 @@ def chunk_gated_delta_rule_fwd_kernel_h_blockdim64(; symbols: chunk_gated_delta_rule_fwd_kernel_h_blockdim64, chunk_gated_delta_rule_fwd_h，涉及 `chunk_gated_delta_rule_fwd_kernel_h_blockdim64, chunk_gated_delta_rule_fwd_h`。
 - 代码 diff 细节:
-  - `python/sglang/srt/layers/attention/fla/gluon/chunk_delta_h_gluon.py` added +293/-0 (293 lines)
-  - `python/sglang/srt/layers/attention/fla/gluon/wy_fast_gluon.py` added +245/-0 (245 lines)
-  - `python/sglang/srt/layers/attention/fla/gluon/chunk_o_gluon.py` added +210/-0 (210 lines)
-  - `python/sglang/srt/layers/attention/fla/chunk_delta_h.py` modified +178/-29 (207 lines)
-  - `python/sglang/srt/layers/attention/fla/cumsum.py` modified +106/-18 (124 lines)
+  - `python/sglang/srt/layers/attention/fla/gluon/chunk_delta_h_gluon.py` added +293/-0 (293 lines); hunks: -0,0 +1,293; symbols: chunk_gated_delta_rule_fwd_kernel_h_blockdim64_gluon
+  - `python/sglang/srt/layers/attention/fla/gluon/wy_fast_gluon.py` added +245/-0 (245 lines); hunks: -0,0 +1,245; symbols: recompute_w_u_fwd_kernel_gluon
+  - `python/sglang/srt/layers/attention/fla/gluon/chunk_o_gluon.py` added +210/-0 (210 lines); hunks: -0,0 +1,210; symbols: _mask_scalar, _apply_causal_mask, chunk_fwd_kernel_o_gluon
+  - `python/sglang/srt/layers/attention/fla/chunk_delta_h.py` modified +178/-29 (207 lines); hunks: -13,7 +13,14; -55,6 +62,7 @@ def chunk_gated_delta_rule_fwd_kernel_h_blockdim64(; symbols: chunk_gated_delta_rule_fwd_kernel_h_blockdim64, chunk_gated_delta_rule_fwd_h
+  - `python/sglang/srt/layers/attention/fla/cumsum.py` modified +106/-18 (124 lines); hunks: -9,11 +9,77; -178,23 +244,45 @@ def chunk_local_cumsum_scalar(; symbols: chunk_local_cumsum_scalar_vectorization_kernel, chunk_local_cumsum_scalar
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/layers/attention/fla/gluon/chunk_delta_h_gluon.py
+@@ -0,0 +1,293 @@
++from sglang.srt.layers.attention.fla.gluon import (
++    TensorMemoryLayout,
++    allocate_tensor_memory,
++    fence_async_shared,
++    get_tmem_reg_layout,
++    gl,
+diff -- python/sglang/srt/layers/attention/fla/gluon/wy_fast_gluon.py
+@@ -0,0 +1,245 @@
++from sglang.srt.layers.attention.fla.gluon import (
++    TensorMemoryLayout,
++    allocate_tensor_memory,
++    fence_async_shared,
++    get_tmem_reg_layout,
++    gl,
+diff -- python/sglang/srt/layers/attention/fla/gluon/chunk_o_gluon.py
+@@ -0,0 +1,210 @@
 ```
 
 - 提取文件（未人工审阅）:
@@ -1639,16 +1680,31 @@ diff -- python/sglang/srt/models/qwen3_next.py
 - 链接: https://github.com/sgl-project/sglang/pull/22876
 - 状态/时间: closed / 2026-05-15
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+42/-0，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+42/-0，可读 patch 55 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `test/registered/unit/server_args/test_server_args.py` modified +35/-0 (35 lines)；`python/sglang/srt/server_args.py` modified +7/-0 (7 lines)。
+- 实现变更清单（机器提取）: `test/registered/unit/server_args/test_server_args.py` modified +35/-0 (35 lines); hunks: -477,5 +477,40 @@ def test_external_corpus_max_tokens_must_be_positive(self):; symbols: test_external_corpus_max_tokens_must_be_positive, TestMambaRadixCacheArgs, _make_dummy_mamba_args, test_mamba_extra_buffer_rejects_mixed_chunk_before_cuda_check，涉及 `test_external_corpus_max_tokens_must_be_positive, TestMambaRadixCacheArgs, _make_dummy_mamba_args`；`python/sglang/srt/server_args.py` modified +7/-0 (7 lines); hunks: -2250,6 +2250,13 @@ def _handle_mamba_radix_cache(; symbols: _handle_mamba_radix_cache，涉及 `_handle_mamba_radix_cache`。
 - 代码 diff 细节:
-  - `test/registered/unit/server_args/test_server_args.py` modified +35/-0 (35 lines)
-  - `python/sglang/srt/server_args.py` modified +7/-0 (7 lines)
+  - `test/registered/unit/server_args/test_server_args.py` modified +35/-0 (35 lines); hunks: -477,5 +477,40 @@ def test_external_corpus_max_tokens_must_be_positive(self):; symbols: test_external_corpus_max_tokens_must_be_positive, TestMambaRadixCacheArgs, _make_dummy_mamba_args, test_mamba_extra_buffer_rejects_mixed_chunk_before_cuda_check
+  - `python/sglang/srt/server_args.py` modified +7/-0 (7 lines); hunks: -2250,6 +2250,13 @@ def _handle_mamba_radix_cache(; symbols: _handle_mamba_radix_cache
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- test/registered/unit/server_args/test_server_args.py
+@@ -477,5 +477,40 @@ def test_external_corpus_max_tokens_must_be_positive(self):
++class TestMambaRadixCacheArgs(CustomTestCase):
++    def _make_dummy_mamba_args(self, **overrides) -> ServerArgs:
++        args = ServerArgs(model_path="dummy")
++        args.mamba_scheduler_strategy = "extra_buffer"
++        args.disable_radix_cache = False
++        args.enable_mixed_chunk = False
+diff -- python/sglang/srt/server_args.py
+@@ -2250,6 +2250,13 @@ def _handle_mamba_radix_cache(
++            if self.enable_mixed_chunk:
++                raise ValueError(
++                    "mamba extra_buffer is not compatible with --enable-mixed-chunk "
++                    "because this combination may reduce model accuracy. "
++                    "Please disable --enable-mixed-chunk or use "
++                    "--mamba-scheduler-strategy no_buffer instead."
 ```
 
 - 提取文件（未人工审阅）:
@@ -2123,16 +2179,31 @@ diff -- python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
 - 链接: https://github.com/sgl-project/sglang/pull/10657
 - 状态/时间: closed / 2026-06-10
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+45/-3，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+45/-3，可读 patch 113 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_next.py` modified +38/-3 (41 lines)；`python/sglang/srt/model_executor/model_runner.py` modified +7/-0 (7 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_next.py` modified +38/-3 (41 lines); hunks: -1,6 +1,6; -837,6 +837,9 @@ def get_layer(idx: int, prefix: str):; symbols: get_layer, forward, HybridLayerType，涉及 `get_layer, forward, HybridLayerType`；`python/sglang/srt/model_executor/model_runner.py` modified +7/-0 (7 lines); hunks: -347,6 +347,7 @@ def initialize(self, min_per_gpu_memory: float):; -1743,6 +1744,12 @@ def _get_attention_backend(self):; symbols: initialize, _get_attention_backend，涉及 `initialize, _get_attention_backend`。
 - 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3_next.py` modified +38/-3 (41 lines)
-  - `python/sglang/srt/model_executor/model_runner.py` modified +7/-0 (7 lines)
+  - `python/sglang/srt/models/qwen3_next.py` modified +38/-3 (41 lines); hunks: -1,6 +1,6; -837,6 +837,9 @@ def get_layer(idx: int, prefix: str):; symbols: get_layer, forward, HybridLayerType
+  - `python/sglang/srt/model_executor/model_runner.py` modified +7/-0 (7 lines); hunks: -347,6 +347,7 @@ def initialize(self, min_per_gpu_memory: float):; -1743,6 +1744,12 @@ def _get_attention_backend(self):; symbols: initialize, _get_attention_backend
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/models/qwen3_next.py
+@@ -1,6 +1,6 @@
+-from typing import Any, Dict, Iterable, Optional, Set, Tuple
++from typing import Any, Dict, Iterable, List, Optional, Set, Tuple
+@@ -837,6 +837,9 @@ def get_layer(idx: int, prefix: str):
++        # For EAGLE3 support
++        self.layers_to_capture = []
+@@ -855,9 +858,16 @@ def forward(
+diff -- python/sglang/srt/model_executor/model_runner.py
+@@ -347,6 +347,7 @@ def initialize(self, min_per_gpu_memory: float):
++            self.server_args.full_attention_backend = self.server_args.attention_backend
+@@ -1743,6 +1744,12 @@ def _get_attention_backend(self):
++        elif self.is_draft_worker and hasattr(
++            self.server_args, "full_attention_backend"
++        ):
++            attn_backend = self._get_attention_backend_from_str(
 ```
 
 - 提取文件（未人工审阅）:
@@ -2263,16 +2334,26 @@ diff -- python/sglang/srt/configs/model_config.py
 - 链接: https://github.com/sgl-project/sglang/pull/19812
 - 状态/时间: closed / 2026-06-13
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+26/-0，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+26/-0，可读 patch 47 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +25/-0 (25 lines)；`python/sglang/srt/models/qwen2_moe.py` modified +1/-0 (1 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +25/-0 (25 lines); hunks: -888,6 +888,27 @@ def __init__(; -1200,6 +1221,10 @@ def __init__(; symbols: __init__, routed_experts_weights_of_layer, get_model_config_for_expert_location, load_weights，涉及 `__init__, routed_experts_weights_of_layer, get_model_config_for_expert_location`；`python/sglang/srt/models/qwen2_moe.py` modified +1/-0 (1 lines); hunks: -156,6 +156,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
 - 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3_5.py` modified +25/-0 (25 lines)
-  - `python/sglang/srt/models/qwen2_moe.py` modified +1/-0 (1 lines)
+  - `python/sglang/srt/models/qwen3_5.py` modified +25/-0 (25 lines); hunks: -888,6 +888,27 @@ def __init__(; -1200,6 +1221,10 @@ def __init__(; symbols: __init__, routed_experts_weights_of_layer, get_model_config_for_expert_location, load_weights
+  - `python/sglang/srt/models/qwen2_moe.py` modified +1/-0 (1 lines); hunks: -156,6 +156,7 @@ def __init__(; symbols: __init__
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -888,6 +888,27 @@ def __init__(
++        self._routed_experts_weights_of_layer = LazyValue(
++            lambda: {
++                layer_id: layer.mlp.get_moe_weights()
++                for layer_id, layer in enumerate(self.layers)
++                if isinstance(layer.mlp, Qwen2MoeSparseMoeBlock)
++            }
+diff -- python/sglang/srt/models/qwen2_moe.py
+@@ -156,6 +156,7 @@ def __init__(
++        self.is_nextn = is_nextn
 ```
 
 - 提取文件（未人工审阅）:
@@ -2325,16 +2406,23 @@ diff -- python/sglang/srt/models/gpt_oss.py
 - 链接: https://github.com/sgl-project/sglang/pull/21684
 - 状态/时间: closed / 2026-07-28
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+2/-2，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+2/-2，可读 patch 18 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/mem_cache/allocator.py` modified +1/-1 (2 lines)；`python/sglang/srt/mem_cache/memory_pool.py` modified +1/-1 (2 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/mem_cache/allocator.py` modified +1/-1 (2 lines); hunks: -150,7 +150,7 @@ def alloc(self, need_size: int):; symbols: alloc, free，涉及 `alloc, free`；`python/sglang/srt/mem_cache/memory_pool.py` modified +1/-1 (2 lines); hunks: -356,7 +356,7 @@ def alloc(self, need_size: int) -> Optional[torch.Tensor]:; symbols: alloc, free，涉及 `alloc, free`。
 - 代码 diff 细节:
-  - `python/sglang/srt/mem_cache/allocator.py` modified +1/-1 (2 lines)
-  - `python/sglang/srt/mem_cache/memory_pool.py` modified +1/-1 (2 lines)
+  - `python/sglang/srt/mem_cache/allocator.py` modified +1/-1 (2 lines); hunks: -150,7 +150,7 @@ def alloc(self, need_size: int):; symbols: alloc, free
+  - `python/sglang/srt/mem_cache/memory_pool.py` modified +1/-1 (2 lines); hunks: -356,7 +356,7 @@ def alloc(self, need_size: int) -> Optional[torch.Tensor]:; symbols: alloc, free
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/mem_cache/allocator.py
+@@ -150,7 +150,7 @@ def alloc(self, need_size: int):
+-        return select_index
++        return select_index.clone()
+diff -- python/sglang/srt/mem_cache/memory_pool.py
+@@ -356,7 +356,7 @@ def alloc(self, need_size: int) -> Optional[torch.Tensor]:
+-        return select_index
++        return select_index.clone()
 ```
 
 - 提取文件（未人工审阅）:
@@ -2346,15 +2434,22 @@ No textual patch was returned by GitHub for the selected changed files.
 - 链接: https://github.com/sgl-project/sglang/pull/13964
 - 状态/时间: closed / 2026-08-16
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+34/-24，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+34/-24，可读 patch 121 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/fla/fused_sigmoid_gating_recurrent.py` modified +34/-24 (58 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/fla/fused_sigmoid_gating_recurrent.py` modified +34/-24 (58 lines); hunks: -7,6 +7,17; -71,6 +82,10 @@ def fused_sigmoid_gating_delta_rule_update_kernel(; symbols: fused_sigmoid_gating_delta_rule_update_kernel, fused_sigmoid_gating_delta_rule_update，涉及 `fused_sigmoid_gating_delta_rule_update_kernel, fused_sigmoid_gating_delta_rule_update`。
 - 代码 diff 细节:
-  - `python/sglang/srt/layers/attention/fla/fused_sigmoid_gating_recurrent.py` modified +34/-24 (58 lines)
+  - `python/sglang/srt/layers/attention/fla/fused_sigmoid_gating_recurrent.py` modified +34/-24 (58 lines); hunks: -7,6 +7,17; -71,6 +82,10 @@ def fused_sigmoid_gating_delta_rule_update_kernel(; symbols: fused_sigmoid_gating_delta_rule_update_kernel, fused_sigmoid_gating_delta_rule_update
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/layers/attention/fla/fused_sigmoid_gating_recurrent.py
+@@ -7,6 +7,17 @@
++@triton.autotune(
++    configs=[
++        triton.Config({}, num_warps=4, num_stages=2),
++        triton.Config({}, num_warps=4, num_stages=3),
++        triton.Config({}, num_warps=2, num_stages=3),
++        triton.Config({}, num_warps=2, num_stages=4),
 ```
 
 - 提取文件（未人工审阅）:
@@ -2366,19 +2461,36 @@ No textual patch was returned by GitHub for the selected changed files.
 - 链接: https://github.com/sgl-project/sglang/pull/16488
 - 状态/时间: closed / 2026-08-16
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 6 个文件，+484/-13，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+484/-13，可读 patch 594 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_next.py` modified +293/-11 (304 lines)；`python/sglang/srt/models/qwen2_moe.py` modified +91/-0 (91 lines)；`python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +5/-1 (6 lines)；`python/sglang/srt/batch_overlap/operations_strategy.py` modified +85/-0 (85 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_next.py` modified +293/-11 (304 lines); hunks: -12,7 +12,7; -50,6 +50,8; symbols: _forward, op_prepare, op_core, Qwen3HybridLinearDecoderLayer，涉及 `_forward, op_prepare, op_core`；`python/sglang/srt/models/qwen2_moe.py` modified +91/-0 (91 lines); hunks: -78,6 +78,7; -324,6 +325,96 @@ def forward(; symbols: forward, op_gate, op_shared_experts, op_select_experts，涉及 `forward, op_gate, op_shared_experts`；`python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +5/-1 (6 lines); hunks: -223,6 +223,9 @@ def _forward_metadata(self, forward_batch: ForwardBatch):; -1040,7 +1043,8 @@ def forward_extend(; symbols: _forward_metadata, forward_extend，涉及 `_forward_metadata, forward_extend`；`python/sglang/srt/batch_overlap/operations_strategy.py` modified +85/-0 (85 lines); hunks: -51,6 +51,16 @@ def init_new_tbo(; -209,3 +219,78 @@ def _compute_moe_qwen3_decode(layer):; symbols: init_new_tbo, _compute_moe_qwen3_decode, _compute_moe_qwen3_next_layer_operations_strategy_tbo, _compute_moe_qwen3_next_prefill，涉及 `init_new_tbo, _compute_moe_qwen3_decode, _compute_moe_qwen3_next_layer_operations_strategy_tbo`。
 - 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3_next.py` modified +293/-11 (304 lines)
-  - `python/sglang/srt/models/qwen2_moe.py` modified +91/-0 (91 lines)
-  - `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +5/-1 (6 lines)
-  - `python/sglang/srt/batch_overlap/operations_strategy.py` modified +85/-0 (85 lines)
-  - `python/sglang/srt/batch_overlap/two_batch_overlap.py` modified +9/-0 (9 lines)
+  - `python/sglang/srt/models/qwen3_next.py` modified +293/-11 (304 lines); hunks: -12,7 +12,7; -50,6 +50,8; symbols: _forward, op_prepare, op_core, Qwen3HybridLinearDecoderLayer
+  - `python/sglang/srt/models/qwen2_moe.py` modified +91/-0 (91 lines); hunks: -78,6 +78,7; -324,6 +325,96 @@ def forward(; symbols: forward, op_gate, op_shared_experts, op_select_experts
+  - `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +5/-1 (6 lines); hunks: -223,6 +223,9 @@ def _forward_metadata(self, forward_batch: ForwardBatch):; -1040,7 +1043,8 @@ def forward_extend(; symbols: _forward_metadata, forward_extend
+  - `python/sglang/srt/batch_overlap/operations_strategy.py` modified +85/-0 (85 lines); hunks: -51,6 +51,16 @@ def init_new_tbo(; -209,3 +219,78 @@ def _compute_moe_qwen3_decode(layer):; symbols: init_new_tbo, _compute_moe_qwen3_decode, _compute_moe_qwen3_next_layer_operations_strategy_tbo, _compute_moe_qwen3_next_prefill
+  - `python/sglang/srt/batch_overlap/two_batch_overlap.py` modified +9/-0 (9 lines); hunks: -79,6 +79,15 @@ def compute_split_seq_index(; symbols: compute_split_seq_index
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/models/qwen3_next.py
+@@ -12,7 +12,7 @@
+-from sglang.srt.layers.communicator import LayerCommunicator, LayerScatterModes
++from sglang.srt.layers.communicator import LayerCommunicator, LayerScatterModes, ScatterMode
+@@ -50,6 +50,8 @@
++from sglang.srt.batch_overlap.two_batch_overlap import model_forward_maybe_tbo
+@@ -468,7 +470,100 @@ def _forward(
++    def op_prepare(self, state):
+diff -- python/sglang/srt/models/qwen2_moe.py
+@@ -78,6 +78,7 @@
++    is_non_idle_and_non_empty
+@@ -324,6 +325,96 @@ def forward(
++    def op_gate(self, state):
++        if is_non_idle_and_non_empty(
++            state.forward_batch.forward_mode, state.hidden_states_mlp_input
++        ):
+diff -- python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+@@ -223,6 +223,9 @@ def _forward_metadata(self, forward_batch: ForwardBatch):
 ```
 
 - 提取文件（未人工审阅）:
@@ -2391,19 +2503,36 @@ No textual patch was returned by GitHub for the selected changed files.
 - 链接: https://github.com/sgl-project/sglang/pull/14502
 - 状态/时间: closed / 2026-08-18
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 5 个文件，+248/-123，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+248/-123，可读 patch 498 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +219/-75 (294 lines)；`python/sglang/srt/models/qwen3_next.py` modified +0/-41 (41 lines)；`python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py` modified +12/-4 (16 lines)；`python/sglang/srt/mem_cache/memory_pool.py` modified +16/-2 (18 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +219/-75 (294 lines); hunks: -5,6 +5,7; -37,6 +38,7; symbols: forward_extend, _causal_conv1d_gdn_core，涉及 `forward_extend, _causal_conv1d_gdn_core`；`python/sglang/srt/models/qwen3_next.py` modified +0/-41 (41 lines); hunks: -5,7 +5,6; -49,7 +48,6; symbols: fused_qkvzba_split_reshape_cat_kernel, forward, _forward, get_model_config_for_expert_location，涉及 `fused_qkvzba_split_reshape_cat_kernel, forward, _forward`；`python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py` modified +12/-4 (16 lines); hunks: -330,9 +330,13 @@ def warmup_torch_compile(self, num_tokens: int):; -477,9 +481,13 @@ def capture_one_batch_size(self, num_tokens: int):; symbols: warmup_torch_compile, capture_one_batch_size，涉及 `warmup_torch_compile, capture_one_batch_size`；`python/sglang/srt/mem_cache/memory_pool.py` modified +16/-2 (18 lines); hunks: -131,10 +131,15 @@ class State:; -151,6 +156,15 @@ class SpeculativeState(State):; symbols: State, at_layer_idx, SpeculativeState, __init__，涉及 `State, at_layer_idx, SpeculativeState`。
 - 代码 diff 细节:
-  - `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +219/-75 (294 lines)
-  - `python/sglang/srt/models/qwen3_next.py` modified +0/-41 (41 lines)
-  - `python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py` modified +12/-4 (16 lines)
-  - `python/sglang/srt/mem_cache/memory_pool.py` modified +16/-2 (18 lines)
-  - `python/sglang/srt/compilation/compilation_config.py` modified +1/-1 (2 lines)
+  - `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +219/-75 (294 lines); hunks: -5,6 +5,7; -37,6 +38,7; symbols: forward_extend, _causal_conv1d_gdn_core
+  - `python/sglang/srt/models/qwen3_next.py` modified +0/-41 (41 lines); hunks: -5,7 +5,6; -49,7 +48,6; symbols: fused_qkvzba_split_reshape_cat_kernel, forward, _forward, get_model_config_for_expert_location
+  - `python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py` modified +12/-4 (16 lines); hunks: -330,9 +330,13 @@ def warmup_torch_compile(self, num_tokens: int):; -477,9 +481,13 @@ def capture_one_batch_size(self, num_tokens: int):; symbols: warmup_torch_compile, capture_one_batch_size
+  - `python/sglang/srt/mem_cache/memory_pool.py` modified +16/-2 (18 lines); hunks: -131,10 +131,15 @@ class State:; -151,6 +156,15 @@ class SpeculativeState(State):; symbols: State, at_layer_idx, SpeculativeState, __init__
+  - `python/sglang/srt/compilation/compilation_config.py` modified +1/-1 (2 lines); hunks: -17,7 +17,7 @@ def __init__(; symbols: __init__
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+@@ -5,6 +5,7 @@
++from sglang.srt.compilation.piecewise_context_manager import get_forward_context
+@@ -37,6 +38,7 @@
++from sglang.srt.utils.custom_op import register_custom_op
+@@ -957,6 +959,9 @@ def forward_extend(
++        g, beta = fused_gdn_gating(A_log, a, b, dt_bias)
+@@ -968,13 +973,11 @@ def forward_extend(
+diff -- python/sglang/srt/models/qwen3_next.py
+@@ -5,7 +5,6 @@
+-from sglang.srt.compilation.piecewise_context_manager import get_forward_context
+@@ -49,7 +48,6 @@
+-from sglang.srt.utils.custom_op import register_custom_op
+@@ -59,8 +57,6 @@
+-from sglang.srt.compilation.piecewise_context_manager import get_forward_context
+@@ -373,22 +369,6 @@ def forward(
+diff -- python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py
+@@ -330,9 +330,13 @@ def warmup_torch_compile(self, num_tokens: int):
 ```
 
 - 提取文件（未人工审阅）:
@@ -2415,19 +2544,36 @@ No textual patch was returned by GitHub for the selected changed files.
 - 链接: https://github.com/sgl-project/sglang/pull/20397
 - 状态/时间: closed / 2026-08-23
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 11 个文件，+985/-94，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 11 个文件，+985/-94，可读 patch 1352 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/mamba/mamba_state_scatter_triton.py` modified +537/-0 (537 lines)；`python/sglang/srt/layers/attention/linear/gdn_backend.py` modified +282/-61 (343 lines)；`python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +94/-3 (97 lines)；`python/sglang/srt/models/qwen3_next_mtp.py` modified +9/-3 (12 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/mamba/mamba_state_scatter_triton.py` modified +537/-0 (537 lines); hunks: -188,3 +188,540 @@ def fused_mamba_state_scatter_with_mask(; symbols: fused_mamba_state_scatter_with_mask, fused_qkvzba_split_reshape_cat_kernel, fused_qkvzba_split_reshape_cat_npu, move_cache_dynamic_last_kernel_h_block，涉及 `fused_mamba_state_scatter_with_mask, fused_qkvzba_split_reshape_cat_kernel, fused_qkvzba_split_reshape_cat_npu`；`python/sglang/srt/layers/attention/linear/gdn_backend.py` modified +282/-61 (343 lines); hunks: -1,7 +1,7; -37,9 +37,20; symbols: vllm_causal_conv1d_update, GDNKernelDispatcher, forward_decode, forward_extend，涉及 `vllm_causal_conv1d_update, GDNKernelDispatcher, forward_decode`；`python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +94/-3 (97 lines); hunks: -22,13 +22,16; -142,6 +145,9 @@ def __init__(self, model_runner: ModelRunner):; symbols: __init__, _forward_metadata, prepare_gdn_inputs, init_forward_metadata，涉及 `__init__, _forward_metadata, prepare_gdn_inputs`；`python/sglang/srt/models/qwen3_next_mtp.py` modified +9/-3 (12 lines); hunks: -16,7 +16,7; -46,6 +46,8 @@ def __init__(; symbols: __init__, forward，涉及 `__init__, forward`。
 - 代码 diff 细节:
-  - `python/sglang/srt/layers/attention/mamba/mamba_state_scatter_triton.py` modified +537/-0 (537 lines)
-  - `python/sglang/srt/layers/attention/linear/gdn_backend.py` modified +282/-61 (343 lines)
-  - `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +94/-3 (97 lines)
-  - `python/sglang/srt/models/qwen3_next_mtp.py` modified +9/-3 (12 lines)
-  - `python/sglang/srt/layers/layernorm.py` modified +4/-3 (7 lines)
+  - `python/sglang/srt/layers/attention/mamba/mamba_state_scatter_triton.py` modified +537/-0 (537 lines); hunks: -188,3 +188,540 @@ def fused_mamba_state_scatter_with_mask(; symbols: fused_mamba_state_scatter_with_mask, fused_qkvzba_split_reshape_cat_kernel, fused_qkvzba_split_reshape_cat_npu, move_cache_dynamic_last_kernel_h_block
+  - `python/sglang/srt/layers/attention/linear/gdn_backend.py` modified +282/-61 (343 lines); hunks: -1,7 +1,7; -37,9 +37,20; symbols: vllm_causal_conv1d_update, GDNKernelDispatcher, forward_decode, forward_extend
+  - `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +94/-3 (97 lines); hunks: -22,13 +22,16; -142,6 +145,9 @@ def __init__(self, model_runner: ModelRunner):; symbols: __init__, _forward_metadata, prepare_gdn_inputs, init_forward_metadata
+  - `python/sglang/srt/models/qwen3_next_mtp.py` modified +9/-3 (12 lines); hunks: -16,7 +16,7; -46,6 +46,8 @@ def __init__(; symbols: __init__, forward
+  - `python/sglang/srt/layers/layernorm.py` modified +4/-3 (7 lines); hunks: -84,6 +84,7; -508,11 +509,11 @@ def forward_npu(; symbols: RMSNorm, forward_npu, forward_xpu
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/layers/attention/mamba/mamba_state_scatter_triton.py
+@@ -188,3 +188,540 @@ def fused_mamba_state_scatter_with_mask(
++# todo: move to sgl_kernel_npu
++from sgl_kernel_npu.utils.triton_utils import get_device_properties
++MAX_ROWS_PER_ITER = 64
++@triton.jit(do_not_specialize=["total_rows", "rows_per_vec"])
++def fused_qkvzba_split_reshape_cat_kernel(
++    mixed_qkv,
+diff -- python/sglang/srt/layers/attention/linear/gdn_backend.py
+@@ -1,7 +1,7 @@
+-from typing import Tuple, Union
++from typing import Tuple, Union, Optional
++import torch.nn.functional as F
+@@ -37,9 +37,20 @@
++    from sgl_kernel_npu.fla.fused_gdn_gating import fused_gdn_gating_npu
++    from sglang.srt.layers.attention.fla.l2norm import l2norm_fwd
+diff -- python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+@@ -22,13 +22,16 @@
 ```
 
 - 提取文件（未人工审阅）:
@@ -2439,17 +2585,34 @@ No textual patch was returned by GitHub for the selected changed files.
 - 链接: https://github.com/sgl-project/sglang/pull/23075
 - 状态/时间: closed / 2026-08-29
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3 个文件，+51/-13，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+51/-13，可读 patch 128 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/mamba/mamba2_metadata.py` modified +19/-6 (25 lines)；`python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +21/-2 (23 lines)；`python/sglang/srt/managers/schedule_batch.py` modified +11/-5 (16 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/mamba/mamba2_metadata.py` modified +19/-6 (25 lines); hunks: -195,14 +195,21 @@ def prepare_mixed(; -213,6 +220,12 @@ def prepare_mixed(; symbols: prepare_mixed，涉及 `prepare_mixed`；`python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +21/-2 (23 lines); hunks: -1,4 +1,5; -205,16 +206,34 @@ def _forward_metadata(self, forward_batch: ForwardBatch):; symbols: _forward_metadata，涉及 `_forward_metadata`；`python/sglang/srt/managers/schedule_batch.py` modified +11/-5 (16 lines); hunks: -1946,7 +1946,7 @@ def mix_with_running(self, running_batch: "ScheduleBatch"):; -2341,7 +2341,13 @@ def filter_batch(; symbols: mix_with_running, filter_batch, merge_batch，涉及 `mix_with_running, filter_batch, merge_batch`。
 - 代码 diff 细节:
-  - `python/sglang/srt/layers/attention/mamba/mamba2_metadata.py` modified +19/-6 (25 lines)
-  - `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +21/-2 (23 lines)
-  - `python/sglang/srt/managers/schedule_batch.py` modified +11/-5 (16 lines)
+  - `python/sglang/srt/layers/attention/mamba/mamba2_metadata.py` modified +19/-6 (25 lines); hunks: -195,14 +195,21 @@ def prepare_mixed(; -213,6 +220,12 @@ def prepare_mixed(; symbols: prepare_mixed
+  - `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py` modified +21/-2 (23 lines); hunks: -1,4 +1,5; -205,16 +206,34 @@ def _forward_metadata(self, forward_batch: ForwardBatch):; symbols: _forward_metadata
+  - `python/sglang/srt/managers/schedule_batch.py` modified +11/-5 (16 lines); hunks: -1946,7 +1946,7 @@ def mix_with_running(self, running_batch: "ScheduleBatch"):; -2341,7 +2341,13 @@ def filter_batch(; symbols: mix_with_running, filter_batch, merge_batch
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/layers/attention/mamba/mamba2_metadata.py
+@@ -195,14 +195,21 @@ def prepare_mixed(
+-        num_prefills = len(forward_batch.extend_seq_lens)
+-        num_prefill_tokens = forward_batch.extend_num_tokens
+-        num_decodes = len(forward_batch.seq_lens) - num_prefills
++        # In MIXED mode (enable_mixed_chunk),We derive num_prefills by subtracting the number
++        # of decode requests (= total seq_lens count - extend_seq_lens count) from
++        # the total extend count.  In non-MIXED mode the two counts are equal.
+diff -- python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+@@ -1,4 +1,5 @@
++import types
+@@ -205,16 +206,34 @@ def _forward_metadata(self, forward_batch: ForwardBatch):
++                    # In MIXED mode (enable_mixed_chunk), slice query_start_loc and
++                    # mamba_cache_indices to the prefill-only prefix so that the
++                    # tracking helpers see a consistent, prefill-only view.
++                    if forward_batch.forward_mode.is_mixed():
+diff -- python/sglang/srt/managers/schedule_batch.py
+@@ -1946,7 +1946,7 @@ def mix_with_running(self, running_batch: "ScheduleBatch"):
 ```
 
 - 提取文件（未人工审阅）:
@@ -2461,16 +2624,31 @@ No textual patch was returned by GitHub for the selected changed files.
 - 链接: https://github.com/sgl-project/sglang/pull/23474
 - 状态/时间: closed / 2026-08-31
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+284/-8，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+284/-8，可读 patch 330 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `test/registered/unit/utils/test_offloader_tied_params.py` added +199/-0 (199 lines)；`python/sglang/srt/utils/offloader.py` modified +85/-8 (93 lines)。
+- 实现变更清单（机器提取）: `test/registered/unit/utils/test_offloader_tied_params.py` added +199/-0 (199 lines); hunks: -0,0 +1,199; symbols: _TiedChild, __init__, forward, _TiedParent，涉及 `_TiedChild, __init__, forward`；`python/sglang/srt/utils/offloader.py` modified +85/-8 (93 lines); hunks: -1,7 +1,7; -106,16 +106,52 @@ def maybe_offload_to_cpu(self, module: torch.nn.Module) ->...; symbols: maybe_offload_to_cpu, forward，涉及 `maybe_offload_to_cpu, forward`。
 - 代码 diff 细节:
-  - `test/registered/unit/utils/test_offloader_tied_params.py` added +199/-0 (199 lines)
-  - `python/sglang/srt/utils/offloader.py` modified +85/-8 (93 lines)
+  - `test/registered/unit/utils/test_offloader_tied_params.py` added +199/-0 (199 lines); hunks: -0,0 +1,199; symbols: _TiedChild, __init__, forward, _TiedParent
+  - `python/sglang/srt/utils/offloader.py` modified +85/-8 (93 lines); hunks: -1,7 +1,7; -106,16 +106,52 @@ def maybe_offload_to_cpu(self, module: torch.nn.Module) ->...; symbols: maybe_offload_to_cpu, forward
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- test/registered/unit/utils/test_offloader_tied_params.py
+@@ -0,0 +1,199 @@
++"""Tests for OffloaderV1 with tied parameters and view aliases (see issue #23150).
++Two failure modes caused the Qwen3-Next / Qwen3.5 CPU-offload regression:
++1. **Tied parameters**: a single nn.Parameter is registered under both a parent
++   and a child module (Qwen3GatedDeltaNet + RadixLinearAttention share
++   ``A_log`` / ``dt_bias``). state_dict() then lists the same tensor under
++   multiple keys, and functional_call(..., tie_weights=True) rejects it when
+diff -- python/sglang/srt/utils/offloader.py
+@@ -1,7 +1,7 @@
+-from typing import Callable, Generator, List, Optional
++from typing import Callable, Dict, Generator, List, Optional
+@@ -106,16 +106,52 @@ def maybe_offload_to_cpu(self, module: torch.nn.Module) -> torch.nn.Module:
++        # Record tensor views that alias each parameter's *original* storage
++        # BEFORE we rebind .data to pinned CPU memory. Some hybrid linear-attn
++        # models (e.g. Qwen3-Next) cache such views, which would otherwise point
 ```
 
 - 提取文件（未人工审阅）:
@@ -2567,19 +2745,36 @@ No textual patch was returned by GitHub for the selected changed files.
 - 链接: https://github.com/sgl-project/sglang/pull/17981
 - 状态/时间: closed / 2026-11-27
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 9 个文件，+2128/-88，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 9 个文件，+2128/-88，可读 patch 2504 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/linear/kernels/gdn_cutedsl_transpose.py` added +115/-0 (115 lines)；`python/sglang/srt/layers/attention/fla/chunk_delta_h.py` modified +79/-28 (107 lines)；`python/sglang/srt/layers/attention/linear/gdn_backend.py` modified +23/-1 (24 lines)；`python/sglang/srt/layers/attention/fla/chunk.py` modified +6/-0 (6 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/linear/kernels/gdn_cutedsl_transpose.py` added +115/-0 (115 lines); hunks: -0,0 +1,115; symbols: CuteDSLGDNTransposeKernel, decode, extend, target_verify，涉及 `CuteDSLGDNTransposeKernel, decode, extend`；`python/sglang/srt/layers/attention/fla/chunk_delta_h.py` modified +79/-28 (107 lines); hunks: -55,6 +55,7 @@ def chunk_gated_delta_rule_fwd_kernel_h_blockdim64(; -101,23 +102,47 @@ def chunk_gated_delta_rule_fwd_kernel_h_blockdim64(; symbols: chunk_gated_delta_rule_fwd_kernel_h_blockdim64, chunk_gated_delta_rule_fwd_h，涉及 `chunk_gated_delta_rule_fwd_kernel_h_blockdim64, chunk_gated_delta_rule_fwd_h`；`python/sglang/srt/layers/attention/linear/gdn_backend.py` modified +23/-1 (24 lines); hunks: -4,6 +4,9; -57,6 +60,7 @@ def __init__(; symbols: __init__，涉及 `__init__`；`python/sglang/srt/layers/attention/fla/chunk.py` modified +6/-0 (6 lines); hunks: -33,6 +33,7 @@ def chunk_gated_delta_rule_fwd(; -56,6 +57,7 @@ def chunk_gated_delta_rule_fwd(; symbols: chunk_gated_delta_rule_fwd, forward, chunk_gated_delta_rule，涉及 `chunk_gated_delta_rule_fwd, forward, chunk_gated_delta_rule`。
 - 代码 diff 细节:
-  - `python/sglang/srt/layers/attention/linear/kernels/gdn_cutedsl_transpose.py` added +115/-0 (115 lines)
-  - `python/sglang/srt/layers/attention/fla/chunk_delta_h.py` modified +79/-28 (107 lines)
-  - `python/sglang/srt/layers/attention/linear/gdn_backend.py` modified +23/-1 (24 lines)
-  - `python/sglang/srt/layers/attention/fla/chunk.py` modified +6/-0 (6 lines)
-  - `python/sglang/srt/layers/attention/linear/utils.py` modified +4/-0 (4 lines)
+  - `python/sglang/srt/layers/attention/linear/kernels/gdn_cutedsl_transpose.py` added +115/-0 (115 lines); hunks: -0,0 +1,115; symbols: CuteDSLGDNTransposeKernel, decode, extend, target_verify
+  - `python/sglang/srt/layers/attention/fla/chunk_delta_h.py` modified +79/-28 (107 lines); hunks: -55,6 +55,7 @@ def chunk_gated_delta_rule_fwd_kernel_h_blockdim64(; -101,23 +102,47 @@ def chunk_gated_delta_rule_fwd_kernel_h_blockdim64(; symbols: chunk_gated_delta_rule_fwd_kernel_h_blockdim64, chunk_gated_delta_rule_fwd_h
+  - `python/sglang/srt/layers/attention/linear/gdn_backend.py` modified +23/-1 (24 lines); hunks: -4,6 +4,9; -57,6 +60,7 @@ def __init__(; symbols: __init__
+  - `python/sglang/srt/layers/attention/fla/chunk.py` modified +6/-0 (6 lines); hunks: -33,6 +33,7 @@ def chunk_gated_delta_rule_fwd(; -56,6 +57,7 @@ def chunk_gated_delta_rule_fwd(; symbols: chunk_gated_delta_rule_fwd, forward, chunk_gated_delta_rule
+  - `python/sglang/srt/layers/attention/linear/utils.py` modified +4/-0 (4 lines); hunks: -15,13 +15,17; symbols: LinearAttnKernelBackend, is_triton, is_cutedsl, is_cutedsl_transpose
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/layers/attention/linear/kernels/gdn_cutedsl_transpose.py
+@@ -0,0 +1,115 @@
++import logging
++import torch
++from sglang.jit_kernel.cutedsl_gdn_transpose import (
++    cutedsl_transpose_fused_recurrent_gated_delta_rule_update,
++    cutedsl_transpose_fused_sigmoid_gated_delta_rule_update,
++)
+diff -- python/sglang/srt/layers/attention/fla/chunk_delta_h.py
+@@ -55,6 +55,7 @@ def chunk_gated_delta_rule_fwd_kernel_h_blockdim64(
++    TRANSPOSE_STATE: tl.constexpr,
+@@ -101,23 +102,47 @@ def chunk_gated_delta_rule_fwd_kernel_h_blockdim64(
+-        p_h0_1 = tl.make_block_ptr(h0, (K, V), (V, 1), (0, i_v * BV), (64, BV), (1, 0))
+-        b_h1 += tl.load(p_h0_1, boundary_check=(0, 1)).to(tl.float32)
+-        if K > 64:
+-            p_h0_2 = tl.make_block_ptr(
+diff -- python/sglang/srt/layers/attention/linear/gdn_backend.py
+@@ -4,6 +4,9 @@
 ```
 
 - 提取文件（未人工审阅）:

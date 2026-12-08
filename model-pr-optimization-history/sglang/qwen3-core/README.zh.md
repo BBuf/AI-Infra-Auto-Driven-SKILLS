@@ -4,7 +4,7 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` | [#43551](https://github.com/sgl-project/sglang/pull/43551), [#47785](https://github.com/sgl-project/sglang/pull/47785), [#48051](https://github.com/sgl-project/sglang/pull/48051), [#55347](https://github.com/sgl-project/sglang/pull/55347) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` | [#40677](https://github.com/sgl-project/sglang/pull/40677), [#43551](https://github.com/sgl-project/sglang/pull/43551), [#47785](https://github.com/sgl-project/sglang/pull/47785), [#48051](https://github.com/sgl-project/sglang/pull/48051), [#55347](https://github.com/sgl-project/sglang/pull/55347) |
 | `docs/src/snippets/autoregressive/qwen3-deployment.jsx` | [#43554](https://github.com/sgl-project/sglang/pull/43554), [#55347](https://github.com/sgl-project/sglang/pull/55347) |
 | `python/sglang/srt/arg_groups/model_overrides/qwen3_moe.py` | [#39126](https://github.com/sgl-project/sglang/pull/39126), [#49535](https://github.com/sgl-project/sglang/pull/49535) |
 | `python/sglang/srt/models/qwen3.py` | [#4693](https://github.com/sgl-project/sglang/pull/4693), [#6250](https://github.com/sgl-project/sglang/pull/6250), [#6990](https://github.com/sgl-project/sglang/pull/6990), [#7312](https://github.com/sgl-project/sglang/pull/7312), [#7681](https://github.com/sgl-project/sglang/pull/7681), [#7740](https://github.com/sgl-project/sglang/pull/7740), [#10574](https://github.com/sgl-project/sglang/pull/10574), [#15223](https://github.com/sgl-project/sglang/pull/15223), [#15390](https://github.com/sgl-project/sglang/pull/15390), [#16115](https://github.com/sgl-project/sglang/pull/16115), [#17535](https://github.com/sgl-project/sglang/pull/17535), [#19532](https://github.com/sgl-project/sglang/pull/19532), ... (27 total) |
@@ -16,10 +16,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
-- git 追溯 PR 数: 64
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
+- git 追溯 PR 数: 65
 - 原文档显式引用补充 PR 数: 67
-- 当前文档总 PR 数: 131
+- 当前文档总 PR 数: 132
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -158,6 +158,7 @@
 | 2026-11-17 | [#47052](https://github.com/sgl-project/sglang/pull/47052) | merged | [Perf] [AMD] qwen3: Fuse prefill QK-norm + RoPE on ROCm with the JIT qknorm_rope kernel | `python/sglang/srt/models/qwen3.py` |
 | 2026-11-20 | [#49535](https://github.com/sgl-project/sglang/pull/49535) | merged | [Fix] [NVIDIA] qwen3.5: Give text-only Qwen3.5 checkpoints the Qwen3 MoE family overrides | `python/sglang/srt/arg_groups/model_overrides/qwen3_moe.py` |
 | 2026-12-07 | [#55347](https://github.com/sgl-project/sglang/pull/55347) | merged | [Doc] cookbook: Enable mixed chunking in the Qwen3-32B H200 command | `docs/src/snippets/autoregressive/qwen3-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` |
+| 2026-12-07 | [#40677](https://github.com/sgl-project/sglang/pull/40677) | merged | [Doc] [NPU] cookbook: add Qwen3 Ascend recipes and measured A3/A2 results | `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` |
 
 ## 逐 PR diff 审计卡
 
@@ -1948,19 +1949,36 @@ diff -- python/sglang/srt/models/qwen3_moe.py
 - 链接: https://github.com/sgl-project/sglang/pull/11984
 - 状态/时间: closed / 2025-12-15
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 17 个文件，+834/-95，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 17 个文件，+834/-95，可读 patch 1206 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/layers/quantization/w4a4_int4.py` added +284/-0 (284 lines)；`python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_int8.py` modified +91/-68 (159 lines)；`python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors_moe.py` modified +123/-1 (124 lines)；`python/sglang/srt/layers/quantization/w8a8_int8.py` modified +25/-8 (33 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/quantization/w4a4_int4.py` added +284/-0 (284 lines); hunks: -0,0 +1,284; symbols: W4A4Int4Config, for, __init__, get_supported_act_dtypes，涉及 `W4A4Int4Config, for, __init__`；`python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_int8.py` modified +91/-68 (159 lines); hunks: -7,6 +7,8; -17,8 +19,9; symbols: get_min_capability, process_weights_after_loading, create_weights，涉及 `get_min_capability, process_weights_after_loading, create_weights`；`python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors_moe.py` modified +123/-1 (124 lines); hunks: -11,6 +11,8; -26,7 +28,7; symbols: GPTQMarlinState, get_moe_method, apply, CompressedTensorsW8A8Int8MoEMethod，涉及 `GPTQMarlinState, get_moe_method, apply`；`python/sglang/srt/layers/quantization/w8a8_int8.py` modified +25/-8 (33 lines); hunks: -64,6 +64,7; -730,8 +731,11 @@ def process_weights_after_loading(self, layer):; symbols: process_weights_after_loading, NPU_W8A8LinearMethodMTImpl, NPU_W8A8DynamicLinearMethod，涉及 `process_weights_after_loading, NPU_W8A8LinearMethodMTImpl, NPU_W8A8DynamicLinearMethod`。
 - 代码 diff 细节:
-  - `python/sglang/srt/layers/quantization/w4a4_int4.py` added +284/-0 (284 lines)
-  - `python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_int8.py` modified +91/-68 (159 lines)
-  - `python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors_moe.py` modified +123/-1 (124 lines)
-  - `python/sglang/srt/layers/quantization/w8a8_int8.py` modified +25/-8 (33 lines)
-  - `python/sglang/srt/models/qwen3_moe.py` modified +10/-7 (17 lines)
+  - `python/sglang/srt/layers/quantization/w4a4_int4.py` added +284/-0 (284 lines); hunks: -0,0 +1,284; symbols: W4A4Int4Config, for, __init__, get_supported_act_dtypes
+  - `python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_int8.py` modified +91/-68 (159 lines); hunks: -7,6 +7,8; -17,8 +19,9; symbols: get_min_capability, process_weights_after_loading, create_weights
+  - `python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors_moe.py` modified +123/-1 (124 lines); hunks: -11,6 +11,8; -26,7 +28,7; symbols: GPTQMarlinState, get_moe_method, apply, CompressedTensorsW8A8Int8MoEMethod
+  - `python/sglang/srt/layers/quantization/w8a8_int8.py` modified +25/-8 (33 lines); hunks: -64,6 +64,7; -730,8 +731,11 @@ def process_weights_after_loading(self, layer):; symbols: process_weights_after_loading, NPU_W8A8LinearMethodMTImpl, NPU_W8A8DynamicLinearMethod
+  - `python/sglang/srt/models/qwen3_moe.py` modified +10/-7 (17 lines); hunks: -66,6 +66,7; -947,14 +948,16 @@ def load_weights(self, weights: Iterable[Tuple[str, torch....; symbols: load_weights, get_model_config_for_expert_location
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/layers/quantization/w4a4_int4.py
+@@ -0,0 +1,284 @@
++from __future__ import annotations
++from types import MappingProxyType
++from typing import TYPE_CHECKING, Any, Dict, List, Mapping, Optional, cast
++import torch
++from sglang.srt.layers.parameter import PerTensorScaleParameter
++from sglang.srt.layers.quantization.base_config import (
+diff -- python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_int8.py
+@@ -7,6 +7,8 @@
++# TODO this import is a hotfix to avoid circular import error. revert after quantization refactor
++import sglang.srt.layers.quantization.w8a8_int8 as w8a8_int8_quant
+@@ -17,8 +19,9 @@
+-from sglang.srt.utils import is_cuda
++from sglang.srt.utils import is_cuda, is_npu
++_is_npu = is_npu()
+diff -- python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors_moe.py
+@@ -11,6 +11,8 @@
 ```
 
 - 提取文件（未人工审阅）:
@@ -2764,19 +2782,36 @@ diff -- python/sglang/srt/models/qwen3_moe.py
 - 链接: https://github.com/sgl-project/sglang/pull/23397
 - 状态/时间: open / 2026-04-21
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 83 个文件，+4952/-581，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 83 个文件，+4952/-581，可读 patch 7494 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `test/srt/models/test_params_mapping.py` added +292/-0 (292 lines)；`python/sglang/srt/layers/on_policy_utils.py` added +222/-0 (222 lines)；`python/sglang/srt/model_executor/model_runner.py` modified +166/-7 (173 lines)；`python/sglang/srt/models/qwen3_vl.py` modified +60/-112 (172 lines)。
+- 实现变更清单（机器提取）: `test/srt/models/test_params_mapping.py` added +292/-0 (292 lines); hunks: -0,0 +1,292; symbols: _make_model, _deepseek_mutate, _deepseek_scale_remap, _glm4lite_mutate，涉及 `_make_model, _deepseek_mutate, _deepseek_scale_remap`；`python/sglang/srt/layers/on_policy_utils.py` added +222/-0 (222 lines); hunks: -0,0 +1,222; symbols: _get_server_args, get_rl_on_policy_target, is_true_on_policy_enabled, is_tp_invariant_target，涉及 `_get_server_args, get_rl_on_policy_target, is_true_on_policy_enabled`；`python/sglang/srt/model_executor/model_runner.py` modified +166/-7 (173 lines); hunks: -72,7 +72,10; -112,6 +115,7; symbols: __init__, initialize，涉及 `__init__, initialize`；`python/sglang/srt/models/qwen3_vl.py` modified +60/-112 (172 lines); hunks: -431,75 +431,73 @@ def rot_pos_emb(; -607,61 +605,6 @@ def bucket_flashinfer_max_seqlen(self, real_max_seqlen: int...; symbols: rot_pos_emb, _get_interpolation_indices, fast_pos_embed_interpolate, _calculate_indices_and_weights，涉及 `rot_pos_emb, _get_interpolation_indices, fast_pos_embed_interpolate`。
 - 代码 diff 细节:
-  - `test/srt/models/test_params_mapping.py` added +292/-0 (292 lines)
-  - `python/sglang/srt/layers/on_policy_utils.py` added +222/-0 (222 lines)
-  - `python/sglang/srt/model_executor/model_runner.py` modified +166/-7 (173 lines)
-  - `python/sglang/srt/models/qwen3_vl.py` modified +60/-112 (172 lines)
-  - `python/sglang/srt/models/deepseek_v2.py` modified +100/-9 (109 lines)
+  - `test/srt/models/test_params_mapping.py` added +292/-0 (292 lines); hunks: -0,0 +1,292; symbols: _make_model, _deepseek_mutate, _deepseek_scale_remap, _glm4lite_mutate
+  - `python/sglang/srt/layers/on_policy_utils.py` added +222/-0 (222 lines); hunks: -0,0 +1,222; symbols: _get_server_args, get_rl_on_policy_target, is_true_on_policy_enabled, is_tp_invariant_target
+  - `python/sglang/srt/model_executor/model_runner.py` modified +166/-7 (173 lines); hunks: -72,7 +72,10; -112,6 +115,7; symbols: __init__, initialize
+  - `python/sglang/srt/models/qwen3_vl.py` modified +60/-112 (172 lines); hunks: -431,75 +431,73 @@ def rot_pos_emb(; -607,61 +605,6 @@ def bucket_flashinfer_max_seqlen(self, real_max_seqlen: int...; symbols: rot_pos_emb, _get_interpolation_indices, fast_pos_embed_interpolate, _calculate_indices_and_weights
+  - `python/sglang/srt/models/deepseek_v2.py` modified +100/-9 (109 lines); hunks: -152,6 +152,7; -167,8 +168,6; symbols: forward, __init__, op_prepare
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- test/srt/models/test_params_mapping.py
+@@ -0,0 +1,292 @@
++"""Unit tests for ParameterMapper."""
++from types import SimpleNamespace
++import pytest
++from sglang.srt.layers.moe.fused_moe_triton.layer import FusedMoE
++from sglang.srt.model_loader.parameter_mapper import ParameterMapper
++_DEEPSEEK_N_ROUTED = 4
+diff -- python/sglang/srt/layers/on_policy_utils.py
+@@ -0,0 +1,222 @@
++from __future__ import annotations
++import contextlib
++import os
++from typing import Any, Iterator, Optional
++import torch
++ROW_LINEAR_INV_BLOCK_K = 128
+diff -- python/sglang/srt/model_executor/model_runner.py
+@@ -72,7 +72,10 @@
 ```
 
 - 提取文件（未人工审阅）:
@@ -2925,15 +2960,18 @@ diff -- python/sglang/srt/models/qwen3.py
 - 链接: https://github.com/sgl-project/sglang/pull/22674
 - 状态/时间: closed / 2026-05-07
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+2/-0，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+2/-0，可读 patch 9 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/model_loader/loader.py` modified +2/-0 (2 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/model_loader/loader.py` modified +2/-0 (2 lines); hunks: -215,6 +215,8 @@ def _get_quantization_config(; symbols: _get_quantization_config，涉及 `_get_quantization_config`。
 - 代码 diff 细节:
-  - `python/sglang/srt/model_loader/loader.py` modified +2/-0 (2 lines)
+  - `python/sglang/srt/model_loader/loader.py` modified +2/-0 (2 lines); hunks: -215,6 +215,8 @@ def _get_quantization_config(; symbols: _get_quantization_config
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/model_loader/loader.py
+@@ -215,6 +215,8 @@ def _get_quantization_config(
++                    "in_proj_qkvz": ["in_proj_qkv", "in_proj_z"],
++                    "in_proj_ba": ["in_proj_b", "in_proj_a"],
 ```
 
 - 提取文件（未人工审阅）:
@@ -3330,23 +3368,40 @@ diff -- python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
 - 链接: https://github.com/sgl-project/sglang/pull/9147
 - 状态/时间: closed / 2026-06-10
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 636 个文件，+16172/-71705，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 636 个文件，+14735/-62339，可读 patch 94998 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/phi4mm_utils.py` deleted +0/-1917 (1917 lines)；`python/sglang/srt/layers/attention/dual_chunk_flashattention_backend.py` deleted +0/-1700 (1700 lines)；`python/sglang/srt/entrypoints/openai/serving_responses.py` deleted +0/-1273 (1273 lines)；`python/sglang/srt/models/phi4mm_audio.py` deleted +0/-1260 (1260 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/phi4mm_utils.py` removed +0/-1917 (1917 lines); hunks: -1,1917 +0,0; symbols: BlockBase, __init__, get_activation, adaptive_enc_mask，涉及 `BlockBase, __init__, get_activation`；`python/sglang/srt/layers/attention/dual_chunk_flashattention_backend.py` removed +0/-1700 (1700 lines); hunks: -1,1700 +0,0; symbols: DualChunkFlashAttentionMetadata, DualChunkFlashAttentionBackend, __init__, get_sparse_attention_config，涉及 `DualChunkFlashAttentionMetadata, DualChunkFlashAttentionBackend, __init__`；`python/sglang/srt/entrypoints/openai/serving_responses.py` removed +0/-1273 (1273 lines); hunks: -1,1273 +0,0; symbols: OpenAIServingResponses, __init__, _request_id_prefix, create_responses，涉及 `OpenAIServingResponses, __init__, _request_id_prefix`；`python/sglang/srt/models/phi4mm_audio.py` removed +0/-1260 (1260 lines); hunks: -1,1260 +0,0; symbols: ConformerEncoderLayer, __init__, forward, TransformerEncoderBase，涉及 `ConformerEncoderLayer, __init__, forward`。
 - 代码 diff 细节:
-  - `python/sglang/srt/models/phi4mm_utils.py` deleted +0/-1917 (1917 lines)
-  - `python/sglang/srt/layers/attention/dual_chunk_flashattention_backend.py` deleted +0/-1700 (1700 lines)
-  - `python/sglang/srt/entrypoints/openai/serving_responses.py` deleted +0/-1273 (1273 lines)
-  - `python/sglang/srt/models/phi4mm_audio.py` deleted +0/-1260 (1260 lines)
-  - `python/sglang/srt/models/gpt_oss.py` deleted +0/-1134 (1134 lines)
+  - `python/sglang/srt/models/phi4mm_utils.py` removed +0/-1917 (1917 lines); hunks: -1,1917 +0,0; symbols: BlockBase, __init__, get_activation, adaptive_enc_mask
+  - `python/sglang/srt/layers/attention/dual_chunk_flashattention_backend.py` removed +0/-1700 (1700 lines); hunks: -1,1700 +0,0; symbols: DualChunkFlashAttentionMetadata, DualChunkFlashAttentionBackend, __init__, get_sparse_attention_config
+  - `python/sglang/srt/entrypoints/openai/serving_responses.py` removed +0/-1273 (1273 lines); hunks: -1,1273 +0,0; symbols: OpenAIServingResponses, __init__, _request_id_prefix, create_responses
+  - `python/sglang/srt/models/phi4mm_audio.py` removed +0/-1260 (1260 lines); hunks: -1,1260 +0,0; symbols: ConformerEncoderLayer, __init__, forward, TransformerEncoderBase
+  - `python/sglang/srt/models/gpt_oss.py` removed +0/-1134 (1134 lines); hunks: -1,1134 +0,0; symbols: GptOssConfig, __init__, get_attention_sliding_window_size, GptOssSparseMoeBlock
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/models/phi4mm_utils.py
+@@ -1,1917 +0,0 @@
+-# Copyright 2024 SGLang Team
+-# Licensed under the Apache License, Version 2.0 (the "License");
+-# you may not use this file except in compliance with the License.
+-# You may obtain a copy of the License at
+-#
+-#     http://www.apache.org/licenses/LICENSE-2.0
+diff -- python/sglang/srt/layers/attention/dual_chunk_flashattention_backend.py
+@@ -1,1700 +0,0 @@
+-# SPDX-License-Identifier: Apache-2.0
+-"""Attention layer with Dual chunk flash attention and sparse attention.
+-"""
+-import functools
+-import logging
+-import math
+diff -- python/sglang/srt/entrypoints/openai/serving_responses.py
+@@ -1,1273 +0,0 @@
 ```
 
 - 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/phi4mm_utils.py` deleted +0/-1917; `python/sglang/srt/layers/attention/dual_chunk_flashattention_backend.py` deleted +0/-1700; `python/sglang/srt/entrypoints/openai/serving_responses.py` deleted +0/-1273; `python/sglang/srt/models/phi4mm_audio.py` deleted +0/-1260; `python/sglang/srt/models/gpt_oss.py` deleted +0/-1134; `python/sglang/srt/layers/moe/ep_moe/layer.py` modified +856/-275
+  - runtime: `python/sglang/srt/models/phi4mm_utils.py` removed +0/-1917; `python/sglang/srt/layers/attention/dual_chunk_flashattention_backend.py` removed +0/-1700; `python/sglang/srt/entrypoints/openai/serving_responses.py` removed +0/-1273; `python/sglang/srt/models/phi4mm_audio.py` removed +0/-1260; `python/sglang/srt/models/gpt_oss.py` removed +0/-1134; `python/sglang/srt/layers/moe/ep_moe/layer.py` modified +856/-275
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/phi4mm_utils.py`, `python/sglang/srt/layers/attention/dual_chunk_flashattention_backend.py`, `python/sglang/srt/entrypoints/openai/serving_responses.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #22837 - [Bug] Qwen3 reasoning detector silently swallows tool_call when is missing
@@ -3354,16 +3409,26 @@ No textual patch was returned by GitHub for the selected changed files.
 - 链接: https://github.com/sgl-project/sglang/pull/22837
 - 状态/时间: closed / 2026-06-10
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+43/-0，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+43/-0，可读 patch 57 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `test/registered/unit/parser/test_reasoning_parser.py` modified +42/-0 (42 lines)；`python/sglang/srt/parser/reasoning_parser.py` modified +1/-0 (1 lines)。
+- 实现变更清单（机器提取）: `test/registered/unit/parser/test_reasoning_parser.py` modified +42/-0 (42 lines); hunks: -269,6 +269,48 @@ def test_streaming_qwen3_forced_reasoning_format(self):; symbols: test_streaming_qwen3_forced_reasoning_format, test_detect_and_parse_tool_call_without_think_close, test_streaming_tool_call_without_think_close, TestKimiDetector，涉及 `test_streaming_qwen3_forced_reasoning_format, test_detect_and_parse_tool_call_without_think_close, test_streaming_tool_call_without_think_close`；`python/sglang/srt/parser/reasoning_parser.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
 - 代码 diff 细节:
-  - `test/registered/unit/parser/test_reasoning_parser.py` modified +42/-0 (42 lines)
-  - `python/sglang/srt/parser/reasoning_parser.py` modified +1/-0 (1 lines)
+  - `test/registered/unit/parser/test_reasoning_parser.py` modified +42/-0 (42 lines); hunks: -269,6 +269,48 @@ def test_streaming_qwen3_forced_reasoning_format(self):; symbols: test_streaming_qwen3_forced_reasoning_format, test_detect_and_parse_tool_call_without_think_close, test_streaming_tool_call_without_think_close, TestKimiDetector
+  - `python/sglang/srt/parser/reasoning_parser.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- test/registered/unit/parser/test_reasoning_parser.py
+@@ -269,6 +269,48 @@ def test_streaming_qwen3_forced_reasoning_format(self):
++    def test_detect_and_parse_tool_call_without_think_close(self):
++        """
++        Regression test: when force_reasoning=True and the model emits <tool_call>
++        without first closing </think>, the tool_call must be split into normal_text
++        so the downstream tool-call parser can still see it. Otherwise the entire
++        output is silently swallowed into reasoning_content and the function call
+diff -- python/sglang/srt/parser/reasoning_parser.py
+@@ -242,6 +242,7 @@ def __init__(
++            tool_start_token="<tool_call>",
 ```
 
 - 提取文件（未人工审阅）:
@@ -3592,15 +3657,22 @@ diff -- python/sglang/srt/models/qwen3.py
 - 链接: https://github.com/sgl-project/sglang/pull/22450
 - 状态/时间: closed / 2026-07-06
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+323/-0，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+323/-0，可读 patch 344 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `docs/platforms/ascend/ascend_npu_best_practice.md` modified +323/-0 (323 lines)。
+- 实现变更清单（机器提取）: `docs/platforms/ascend/ascend_npu_best_practice.md` modified +323/-0 (323 lines); hunks: -39,6 +39,9 @@ you encounter issues or have any questions, please [open an is...; -53,6 +56,7 @@ you encounter issues or have any questions, please [open an is...。
 - 代码 diff 细节:
-  - `docs/platforms/ascend/ascend_npu_best_practice.md` modified +323/-0 (323 lines)
+  - `docs/platforms/ascend/ascend_npu_best_practice.md` modified +323/-0 (323 lines); hunks: -39,6 +39,9 @@ you encounter issues or have any questions, please [open an is...; -53,6 +56,7 @@ you encounter issues or have any questions, please [open an is...
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- docs/platforms/ascend/ascend_npu_best_practice.md
+@@ -39,6 +39,9 @@ you encounter issues or have any questions, please [open an issue](https://githu
++| Qwen3-14B       | Atlas 800I A3 | 1     | PD Mixed    | 1K+0.3K | 9ms | W8A8 INT8  | [Optimal Configuration](#qwen3-14b-1k-0_3k-9ms-on-a3-1-card-mixed-mode)      |
++| Qwen3-14B       | Atlas 800I A3 | 1     | PD Mixed    | 6K+1.5K | 11ms | W8A8 INT8 | [Optimal Configuration](#qwen3-14b-6k-1_5k-11ms-on-a3-1-card-mixed-mode)     |
++| Qwen3-14B       | Atlas 800I A3 | 1     | PD Mixed    | 3.5K+1.5K | 8ms | W8A8 INT8 | [Optimal Configuration](#qwen3-14b-3_5k-1_5k-8ms-on-a3-1-card-mixed-mode)    |
+@@ -53,6 +56,7 @@ you encounter issues or have any questions, please [open an issue](https://githu
++| Qwen3-14B                      | Atlas 800I A3 | 1     | PD Mixed          | 3.5K+1.5K | 50ms  | W8A8 INT8    | [Optimal Configuration](#qwen3-14b-3_5k-1_5k-50ms-on-a3-1-card-mi
+@@ -1864,6 +1868,325 @@ We tested it based on the `RANDOM` dataset.
 ```
 
 - 提取文件（未人工审阅）:
@@ -3701,19 +3773,36 @@ diff -- python/sglang/srt/models/qwen3_moe.py
 - 链接: https://github.com/sgl-project/sglang/pull/20474
 - 状态/时间: closed / 2026-08-10
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 6 个文件，+159/-7，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+159/-7，可读 patch 221 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/layers/rotary_embedding/mrope.py` modified +9/-0 (9 lines)；`python/sglang/srt/layers/attention/fla/layernorm_gated.py` modified +4/-0 (4 lines)；`test/srt/xpu/test_qwen3.py` added +133/-0 (133 lines)；`docker/xpu.Dockerfile` modified +11/-6 (17 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/rotary_embedding/mrope.py` modified +9/-0 (9 lines); hunks: -243,6 +243,15 @@ def forward_npu(; symbols: forward_npu, forward_xpu, get_rope_index，涉及 `forward_npu, forward_xpu, get_rope_index`；`python/sglang/srt/layers/attention/fla/layernorm_gated.py` modified +4/-0 (4 lines); hunks: -21,11 +21,13; -172,6 +174,8 @@ def _layer_norm_fwd_1pass_kernel(; symbols: _layer_norm_fwd_1pass_kernel, _get_sm_count，涉及 `_layer_norm_fwd_1pass_kernel, _get_sm_count`；`test/srt/xpu/test_qwen3.py` added +133/-0 (133 lines); hunks: -0,0 +1,133; symbols: TestQwen3, setUpClass, tearDownClass, get_request_json，涉及 `TestQwen3, setUpClass, tearDownClass`；`docker/xpu.Dockerfile` modified +11/-6 (17 lines); hunks: -20,6 +20,17 @@ ARG SG_LANG_KERNEL_BRANCH=main; -38,12 +49,6 @@ RUN curl -fsSL -v -o miniforge.sh -O https://github.com/conda...。
 - 代码 diff 细节:
-  - `python/sglang/srt/layers/rotary_embedding/mrope.py` modified +9/-0 (9 lines)
-  - `python/sglang/srt/layers/attention/fla/layernorm_gated.py` modified +4/-0 (4 lines)
-  - `test/srt/xpu/test_qwen3.py` added +133/-0 (133 lines)
-  - `docker/xpu.Dockerfile` modified +11/-6 (17 lines)
-  - `.github/workflows/pr-test-xpu.yml` modified +1/-1 (2 lines)
+  - `python/sglang/srt/layers/rotary_embedding/mrope.py` modified +9/-0 (9 lines); hunks: -243,6 +243,15 @@ def forward_npu(; symbols: forward_npu, forward_xpu, get_rope_index
+  - `python/sglang/srt/layers/attention/fla/layernorm_gated.py` modified +4/-0 (4 lines); hunks: -21,11 +21,13; -172,6 +174,8 @@ def _layer_norm_fwd_1pass_kernel(; symbols: _layer_norm_fwd_1pass_kernel, _get_sm_count
+  - `test/srt/xpu/test_qwen3.py` added +133/-0 (133 lines); hunks: -0,0 +1,133; symbols: TestQwen3, setUpClass, tearDownClass, get_request_json
+  - `docker/xpu.Dockerfile` modified +11/-6 (17 lines); hunks: -20,6 +20,17 @@ ARG SG_LANG_KERNEL_BRANCH=main; -38,12 +49,6 @@ RUN curl -fsSL -v -o miniforge.sh -O https://github.com/conda...
+  - `.github/workflows/pr-test-xpu.yml` modified +1/-1 (2 lines); hunks: -120,7 +120,7 @@ jobs:
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/layers/rotary_embedding/mrope.py
+@@ -243,6 +243,15 @@ def forward_npu(
++    def forward_xpu(
++        self,
++        positions: torch.Tensor,
++        query: torch.Tensor,
++        key: torch.Tensor,
++        fused_set_kv_buffer_arg=None,
+diff -- python/sglang/srt/layers/attention/fla/layernorm_gated.py
+@@ -21,11 +21,13 @@
++    is_xpu,
++_is_xpu = is_xpu()
+@@ -172,6 +174,8 @@ def _layer_norm_fwd_1pass_kernel(
++    if _is_xpu:
++        return torch.xpu.get_device_properties(device).gpu_eu_count
+diff -- test/srt/xpu/test_qwen3.py
+@@ -0,0 +1,133 @@
++"""
 ```
 
 - 提取文件（未人工审阅）:
@@ -3728,15 +3817,21 @@ No textual patch was returned by GitHub for the selected changed files.
 - 链接: https://github.com/sgl-project/sglang/pull/21412
 - 状态/时间: closed / 2026-08-10
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+2/-2，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+2/-2，可读 patch 18 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3.py` modified +2/-2 (4 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3.py` modified +2/-2 (4 lines); hunks: -31,6 +31,7; -216,8 +217,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
 - 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3.py` modified +2/-2 (4 lines)
+  - `python/sglang/srt/models/qwen3.py` modified +2/-2 (4 lines); hunks: -31,6 +31,7; -216,8 +217,7 @@ def __init__(; symbols: __init__
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/models/qwen3.py
+@@ -31,6 +31,7 @@
++from sglang.srt.utils.hf_transformers_utils import get_rope_config
+@@ -216,8 +217,7 @@ def __init__(
+-        rope_theta = config.rope_parameters["rope_theta"]
+-        rope_scaling = config.rope_parameters
++        rope_theta, rope_scaling = get_rope_config(config)
 ```
 
 - 提取文件（未人工审阅）:
@@ -3748,16 +3843,31 @@ No textual patch was returned by GitHub for the selected changed files.
 - 链接: https://github.com/sgl-project/sglang/pull/21770
 - 状态/时间: closed / 2026-08-11
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+159/-0，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+159/-0，可读 patch 161 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `test/registered/models/test_qwen3_mlx_correctness.py` added +89/-0 (89 lines)；`test/registered/models/test_qwen3_mlx_accuracy.py` added +70/-0 (70 lines)。
+- 实现变更清单（机器提取）: `test/registered/models/test_qwen3_mlx_correctness.py` added +89/-0 (89 lines); hunks: -0,0 +1,89; symbols: TestQwen3MlxCorrectness, setUpClass, tearDownClass, _chat，涉及 `TestQwen3MlxCorrectness, setUpClass, tearDownClass`；`test/registered/models/test_qwen3_mlx_accuracy.py` added +70/-0 (70 lines); hunks: -0,0 +1,70; symbols: TestQwen3MlxAccuracy, setUpClass, tearDownClass, test_gsm8k_accuracy，涉及 `TestQwen3MlxAccuracy, setUpClass, tearDownClass`。
 - 代码 diff 细节:
-  - `test/registered/models/test_qwen3_mlx_correctness.py` added +89/-0 (89 lines)
-  - `test/registered/models/test_qwen3_mlx_accuracy.py` added +70/-0 (70 lines)
+  - `test/registered/models/test_qwen3_mlx_correctness.py` added +89/-0 (89 lines); hunks: -0,0 +1,89; symbols: TestQwen3MlxCorrectness, setUpClass, tearDownClass, _chat
+  - `test/registered/models/test_qwen3_mlx_accuracy.py` added +70/-0 (70 lines); hunks: -0,0 +1,70; symbols: TestQwen3MlxAccuracy, setUpClass, tearDownClass, test_gsm8k_accuracy
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- test/registered/models/test_qwen3_mlx_correctness.py
+@@ -0,0 +1,89 @@
++import os
++import unittest
++import requests
++from sglang.srt.utils import kill_process_tree
++from sglang.test.test_utils import (
++    DEFAULT_TIMEOUT_FOR_SERVER_LAUNCH,
+diff -- test/registered/models/test_qwen3_mlx_accuracy.py
+@@ -0,0 +1,70 @@
++import os
++import unittest
++from types import SimpleNamespace
++from sglang.srt.utils import kill_process_tree
++from sglang.test.few_shot_gsm8k import run_eval
++from sglang.test.test_utils import (
 ```
 
 - 提取文件（未人工审阅）:
@@ -3796,19 +3906,36 @@ diff -- python/sglang/srt/models/qwen3_moe.py
 - 链接: https://github.com/sgl-project/sglang/pull/23372
 - 状态/时间: closed / 2026-08-18
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 7 个文件，+759/-14，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 7 个文件，+759/-14，可读 patch 829 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_attention_mode.py` added +193/-0 (193 lines)；`test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_multi_npu.py` added +164/-0 (164 lines)；`test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_token_map.py` added +161/-0 (161 lines)；`test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_draft_attention_backend.py` added +110/-0 (110 lines)。
+- 实现变更清单（机器提取）: `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_attention_mode.py` added +193/-0 (193 lines); hunks: -0,0 +1,193; symbols: TestAscendSpeculativeAttentionMode, setUpClass, start_prefill, start_decode，涉及 `TestAscendSpeculativeAttentionMode, setUpClass, start_prefill`；`test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_multi_npu.py` added +164/-0 (164 lines); hunks: -0,0 +1,164; symbols: TestNpuSpeculativeDraftParams, setUpClass, tearDownClass, test_draft_params_via_server_info，涉及 `TestNpuSpeculativeDraftParams, setUpClass, tearDownClass`；`test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_token_map.py` added +161/-0 (161 lines); hunks: -0,0 +1,161; symbols: TestNpuSpeculativeTokenMap, test_eagle3_ignores_token_map_gsm8k, test_eagle_with_valid_token_map_gsm8k，涉及 `TestNpuSpeculativeTokenMap, test_eagle3_ignores_token_map_gsm8k, test_eagle_with_valid_token_map_gsm8k`；`test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_draft_attention_backend.py` added +110/-0 (110 lines); hunks: -0,0 +1,110; symbols: TestAscendSpeculativeDraftAttentionAndMoeRunner, setUpClass, tearDownClass, test_a_gsm8k，涉及 `TestAscendSpeculativeDraftAttentionAndMoeRunner, setUpClass, tearDownClass`。
 - 代码 diff 细节:
-  - `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_attention_mode.py` added +193/-0 (193 lines)
-  - `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_multi_npu.py` added +164/-0 (164 lines)
-  - `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_token_map.py` added +161/-0 (161 lines)
-  - `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_draft_attention_backend.py` added +110/-0 (110 lines)
-  - `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_moe_a2a_backend.py` added +104/-0 (104 lines)
+  - `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_attention_mode.py` added +193/-0 (193 lines); hunks: -0,0 +1,193; symbols: TestAscendSpeculativeAttentionMode, setUpClass, start_prefill, start_decode
+  - `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_multi_npu.py` added +164/-0 (164 lines); hunks: -0,0 +1,164; symbols: TestNpuSpeculativeDraftParams, setUpClass, tearDownClass, test_draft_params_via_server_info
+  - `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_token_map.py` added +161/-0 (161 lines); hunks: -0,0 +1,161; symbols: TestNpuSpeculativeTokenMap, test_eagle3_ignores_token_map_gsm8k, test_eagle_with_valid_token_map_gsm8k
+  - `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_draft_attention_backend.py` added +110/-0 (110 lines); hunks: -0,0 +1,110; symbols: TestAscendSpeculativeDraftAttentionAndMoeRunner, setUpClass, tearDownClass, test_a_gsm8k
+  - `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_moe_a2a_backend.py` added +104/-0 (104 lines); hunks: -0,0 +1,104; symbols: TestAscendSpeculativeMoeA2ABackend, setUpClass, test_a_gsm8k
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_attention_mode.py
+@@ -0,0 +1,193 @@
++import logging
++import os
++import socket
++import unittest
++from types import SimpleNamespace
++from urllib.parse import urlparse
+diff -- test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_multi_npu.py
+@@ -0,0 +1,164 @@
++import logging
++import os
++import unittest
++import requests
++from sglang.srt.utils import kill_process_tree
++from sglang.test.ascend.test_ascend_utils import (
+diff -- test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_token_map.py
+@@ -0,0 +1,161 @@
 ```
 
 - 提取文件（未人工审阅）:
@@ -3820,17 +3947,34 @@ No textual patch was returned by GitHub for the selected changed files.
 - 链接: https://github.com/sgl-project/sglang/pull/20127
 - 状态/时间: closed / 2026-08-26
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3 个文件，+66/-25，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+66/-25，可读 patch 148 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_moe.py` modified +25/-8 (33 lines)；`python/sglang/srt/models/qwen2_moe.py` modified +24/-7 (31 lines)；`python/sglang/srt/models/qwen3_next.py` modified +17/-10 (27 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_moe.py` modified +25/-8 (33 lines); hunks: -62,7 +62,7; -947,13 +947,20 @@ def __init__(; symbols: __init__, load_weights，涉及 `__init__, load_weights`；`python/sglang/srt/models/qwen2_moe.py` modified +24/-7 (31 lines); hunks: -743,13 +743,20 @@ def __init__(; -850,6 +857,16 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.T...; symbols: __init__, load_weights，涉及 `__init__, load_weights`；`python/sglang/srt/models/qwen3_next.py` modified +17/-10 (27 lines); hunks: -888,14 +888,17 @@ def __init__(; -936,9 +939,11 @@ def get_embed_and_head(self):; symbols: __init__, get_embed_and_head, set_embed_and_head, load_weights，涉及 `__init__, get_embed_and_head, set_embed_and_head`。
 - 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3_moe.py` modified +25/-8 (33 lines)
-  - `python/sglang/srt/models/qwen2_moe.py` modified +24/-7 (31 lines)
-  - `python/sglang/srt/models/qwen3_next.py` modified +17/-10 (27 lines)
+  - `python/sglang/srt/models/qwen3_moe.py` modified +25/-8 (33 lines); hunks: -62,7 +62,7; -947,13 +947,20 @@ def __init__(; symbols: __init__, load_weights
+  - `python/sglang/srt/models/qwen2_moe.py` modified +24/-7 (31 lines); hunks: -743,13 +743,20 @@ def __init__(; -850,6 +857,16 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.T...; symbols: __init__, load_weights
+  - `python/sglang/srt/models/qwen3_next.py` modified +17/-10 (27 lines); hunks: -888,14 +888,17 @@ def __init__(; -936,9 +939,11 @@ def get_embed_and_head(self):; symbols: __init__, get_embed_and_head, set_embed_and_head, load_weights
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/models/qwen3_moe.py
+@@ -62,7 +62,7 @@
+-from sglang.srt.layers.utils import get_layer_id
++from sglang.srt.layers.utils import PPMissingLayer, get_layer_id
+@@ -947,13 +947,20 @@ def __init__(
+-        self.lm_head = ParallelLMHead(
+-            config.vocab_size,
+-            config.hidden_size,
+diff -- python/sglang/srt/models/qwen2_moe.py
+@@ -743,13 +743,20 @@ def __init__(
+-        self.lm_head = ParallelLMHead(
+-            config.vocab_size,
+-            config.hidden_size,
+-            quant_config=quant_config,
+-            prefix=add_prefix("lm_head", prefix),
+-            use_attn_tp_group=get_global_server_args().enable_dp_lm_head,
+diff -- python/sglang/srt/models/qwen3_next.py
+@@ -888,14 +888,17 @@ def __init__(
 ```
 
 - 提取文件（未人工审阅）:
@@ -3842,15 +3986,22 @@ No textual patch was returned by GitHub for the selected changed files.
 - 链接: https://github.com/sgl-project/sglang/pull/22529
 - 状态/时间: closed / 2026-08-28
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+29/-0，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+29/-0，可读 patch 71 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3.py` modified +29/-0 (29 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3.py` modified +29/-0 (29 lines); hunks: -36,6 +36,17; -71,6 +82,7 @@ def __init__(; symbols: get_attention_sliding_window_size, __init__，涉及 `get_attention_sliding_window_size, __init__`。
 - 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3.py` modified +29/-0 (29 lines)
+  - `python/sglang/srt/models/qwen3.py` modified +29/-0 (29 lines); hunks: -36,6 +36,17; -71,6 +82,7 @@ def __init__(; symbols: get_attention_sliding_window_size, __init__
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/models/qwen3.py
+@@ -36,6 +36,17 @@
++# Aligned with HF's implementation, using sliding window inclusive with the last token
++# SGLang assumes exclusive
++def get_attention_sliding_window_size(config):
++    if getattr(config, "sliding_window", None) is not None:
++        return config.sliding_window - 1
++    else:
 ```
 
 - 提取文件（未人工审阅）:
@@ -4260,6 +4411,14 @@ No textual patch was returned by GitHub for the selected changed files.
 - 提取文件（未人工审阅）:
   - docs: `docs/src/snippets/autoregressive/qwen3-deployment.jsx` modified +4/-0; `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` modified +1/-0
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/autoregressive/qwen3-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #40677 - [Doc] [NPU] cookbook: add Qwen3 Ascend recipes and measured A3/A2 results
+
+- 状态/时间: merged / 2026-12-07T08:20:05Z
+
+Qwen3 昇腾手册增加 A3/A2 的启动命令与实测记录，按硬件和模型规格区分场景。脚本校验输出的 TP 与精度；其中一条来源标为两卡、命令却为 TP4，这组结果需标注歧义。复现吞吐量应采用能确认的真实拓扑。
+
+`assert.match(command, /--dtype bfloat16/);` · [改动源码: `docs/scripts/tests/qwen3-ascend.test.mjs`](https://github.com/sgl-project/sglang/blob/32e022c79f5d6bb8e0267781dd52f13e18b65dd4/docs/scripts/tests/qwen3-ascend.test.mjs) · [完整补丁 1,200 行，5 个文件，+1153/−1](https://github.com/sgl-project/sglang/pull/40677/files)
 
 ## 补漏结论
 

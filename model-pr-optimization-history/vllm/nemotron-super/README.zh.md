@@ -42,11 +42,11 @@
 | `tests/models/multimodal/processing/test_nemotron_parse.py` | [#60500](https://github.com/vllm-project/vllm/pull/60500) |
 | `tests/models/multimodal/processing/test_nemotron_parse_35.py` | [#61651](https://github.com/vllm-project/vllm/pull/61651) |
 | `tests/models/multimodal/processing/test_nemotron_vl.py` | [#20349](https://github.com/vllm-project/vllm/pull/20349), [#22739](https://github.com/vllm-project/vllm/pull/22739) |
-| `tests/models/multimodal/test_nano_nemotron_vl.py` | [#41205](https://github.com/vllm-project/vllm/pull/41205), [#42244](https://github.com/vllm-project/vllm/pull/42244), [#50221](https://github.com/vllm-project/vllm/pull/50221), [#56398](https://github.com/vllm-project/vllm/pull/56398), [#56401](https://github.com/vllm-project/vllm/pull/56401), [#57924](https://github.com/vllm-project/vllm/pull/57924), [#61401](https://github.com/vllm-project/vllm/pull/61401), [#63218](https://github.com/vllm-project/vllm/pull/63218), [#65941](https://github.com/vllm-project/vllm/pull/65941), [#68776](https://github.com/vllm-project/vllm/pull/68776), [#68808](https://github.com/vllm-project/vllm/pull/68808) |
+| `tests/models/multimodal/test_nano_nemotron_vl.py` | [#41205](https://github.com/vllm-project/vllm/pull/41205), [#42244](https://github.com/vllm-project/vllm/pull/42244), [#50221](https://github.com/vllm-project/vllm/pull/50221), [#56398](https://github.com/vllm-project/vllm/pull/56398), [#56401](https://github.com/vllm-project/vllm/pull/56401), [#57924](https://github.com/vllm-project/vllm/pull/57924), [#61401](https://github.com/vllm-project/vllm/pull/61401), [#63218](https://github.com/vllm-project/vllm/pull/63218), [#65941](https://github.com/vllm-project/vllm/pull/65941), [#68776](https://github.com/vllm-project/vllm/pull/68776), [#68808](https://github.com/vllm-project/vllm/pull/68808), [#72008](https://github.com/vllm-project/vllm/pull/72008) |
 | `tests/parser/engine/test_nemotron_v3.py` | [#45755](https://github.com/vllm-project/vllm/pull/45755) |
 | `tests/reasoning/test_nemotron_v3_reasoning_parser.py` | [#36393](https://github.com/vllm-project/vllm/pull/36393), [#36635](https://github.com/vllm-project/vllm/pull/36635), [#39091](https://github.com/vllm-project/vllm/pull/39091), [#45755](https://github.com/vllm-project/vllm/pull/45755) |
 | `tests/v1/worker/test_gpu_nemotron_dllm_sampler.py` | [#68376](https://github.com/vllm-project/vllm/pull/68376) |
-| `vllm/model_executor/models/nano_nemotron_vl.py` | [#23644](https://github.com/vllm-project/vllm/pull/23644), [#25708](https://github.com/vllm-project/vllm/pull/25708), [#26186](https://github.com/vllm-project/vllm/pull/26186), [#26269](https://github.com/vllm-project/vllm/pull/26269), [#27107](https://github.com/vllm-project/vllm/pull/27107), [#30864](https://github.com/vllm-project/vllm/pull/30864), [#32121](https://github.com/vllm-project/vllm/pull/32121), [#32682](https://github.com/vllm-project/vllm/pull/32682), [#35100](https://github.com/vllm-project/vllm/pull/35100), [#35539](https://github.com/vllm-project/vllm/pull/35539), [#35657](https://github.com/vllm-project/vllm/pull/35657), [#36808](https://github.com/vllm-project/vllm/pull/36808), ... (31 total) |
+| `vllm/model_executor/models/nano_nemotron_vl.py` | [#23644](https://github.com/vllm-project/vllm/pull/23644), [#25708](https://github.com/vllm-project/vllm/pull/25708), [#26186](https://github.com/vllm-project/vllm/pull/26186), [#26269](https://github.com/vllm-project/vllm/pull/26269), [#27107](https://github.com/vllm-project/vllm/pull/27107), [#30864](https://github.com/vllm-project/vllm/pull/30864), [#32121](https://github.com/vllm-project/vllm/pull/32121), [#32682](https://github.com/vllm-project/vllm/pull/32682), [#35100](https://github.com/vllm-project/vllm/pull/35100), [#35539](https://github.com/vllm-project/vllm/pull/35539), [#35657](https://github.com/vllm-project/vllm/pull/35657), [#36808](https://github.com/vllm-project/vllm/pull/36808), ... (32 total) |
 | `vllm/model_executor/models/nemotron.py` | [#6611](https://github.com/vllm-project/vllm/pull/6611), [#7611](https://github.com/vllm-project/vllm/pull/7611), [#46495](https://github.com/vllm-project/vllm/pull/46495) |
 | `vllm/model_executor/models/nemotron3_5_transcribe.py` | [#64282](https://github.com/vllm-project/vllm/pull/64282), [#65520](https://github.com/vllm-project/vllm/pull/65520) |
 | `vllm/model_executor/models/nemotron3_5_transcribe_audio.py` | [#64282](https://github.com/vllm-project/vllm/pull/64282), [#64944](https://github.com/vllm-project/vllm/pull/64944) |
@@ -66,10 +66,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
-- git 追溯 PR 数: 104
+- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
+- git 追溯 PR 数: 105
 - 原文档显式引用补充 PR 数: 9
-- 当前文档总 PR 数: 113
+- 当前文档总 PR 数: 114
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -190,6 +190,7 @@
 | 2026-11-25 | [#69726](https://github.com/vllm-project/vllm/pull/69726) | merged | [Model] Decouple `nemotron_nas` from llama | `vllm/model_executor/models/nemotron_nas.py` |
 | 2026-11-28 | [#69143](https://github.com/vllm-project/vllm/pull/69143) | merged | [Bugfix] Defer Nemotron diffusion prompt logprobs until first token output | `tests/models/language/generation/test_nemotron_dllm.py`, `vllm/model_executor/models/config.py` |
 | 2026-12-05 | [#65520](https://github.com/vllm-project/vllm/pull/65520) | merged | [Model] Nemotron-3.5-Transcribe: support ReplaySSM | `vllm/model_executor/models/nemotron3_5_transcribe.py` |
+| 2026-12-07 | [#72008](https://github.com/vllm-project/vllm/pull/72008) | merged | [Bugfix] Nemotron VL: build the vision final LayerNorm when the config enables it | `tests/models/multimodal/test_nano_nemotron_vl.py`, `vllm/model_executor/models/nano_nemotron_vl.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -3874,6 +3875,14 @@ diff -- vllm/model_executor/models/nemotron3_5_transcribe.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/nemotron3_5_transcribe.py` modified +2/-0
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/nemotron3_5_transcribe.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #72008 - [Bugfix] Nemotron VL: build the vision final LayerNorm when the config enables it
+
+- 状态/时间: merged / 2026-12-07T23:42:35Z
+
+视觉投影器即使没有 MTP 层也可能需要最后的 LayerNorm。Nano Nemotron VL 同时读取检查点的显式开关和文本侧下一词预测层数。参数化测试分别检查双条件都缺失、只有 MTP 和只有配置标志；应在进入语言模型前对比视觉投影结果。
+
+`return bool(getattr(config, "vision_final_layernorm", False)) or (` · [改动源码: `vllm/model_executor/models/nano_nemotron_vl.py`](https://github.com/vllm-project/vllm/blob/24571a06873150cf15750fc1f50d6c919691c82c/vllm/model_executor/models/nano_nemotron_vl.py) · [完整补丁 79 行，2 个文件，+28/−3](https://github.com/vllm-project/vllm/pull/72008/files)
 
 ## 补漏结论
 

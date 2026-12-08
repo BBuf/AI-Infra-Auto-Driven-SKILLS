@@ -242,3 +242,32 @@ Evidence: [pool configurator](https://github.com/sgl-project/sglang/blob/b1bbd74
 [vLLM memory logs](https://github.com/vllm-project/vllm/blob/0c16eee3f1ff777298cc894c3eeb85f3880c6d6a/vllm/v1/worker/gpu_worker.py).
 
 November resize evidence: [target/draft physical pool summaries](https://github.com/sgl-project/sglang/blob/c24285bde97c3e6424cd5d8cb35788889034d8ea/python/sglang/srt/model_executor/model_runner_components/kv_pool_runtime.py); [current vLLM GPU runner](https://github.com/vllm-project/vllm/blob/b022bb7a4873a47cdcdf474edf3bd499c221f40d/vllm/v1/worker/gpu/model_runner.py).
+
+### Multiplexed SGLang workers
+
+The scheduler logger includes active DP, PP, ATTN_CP, MOE_DP, TP and EP
+coordinates and can end in a process ID. Several stages can each print
+`Load weight end` with TP0. Each line measures its own worker. Select all
+coordinates shown inside the brackets with `--sglang-worker`, excluding the
+timestamp and PID. The scheduler emits `max_total_num_tokens` at TP0. Use
+the same DP replica and pipeline stage for the group limit.
+[Worker prefix](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/managers/scheduler.py#L7938-L7965) ·
+[Scheduler capacity log](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/managers/scheduler.py#L1433-L1447)
+
+### Qwen4 GDN and QSA pools
+
+The released Qwen4-35B-A3B-FP8 config lists 30 GDN and 10 QSA target layers.
+Use the explicit `layer_types` sequence when present. The QSA indexer budget
+is 2048 tokens, or 512 complete blocks at a compression ratio of four. This
+limits the selection width. The model still stores full K/V for those ten
+layers and separate state for the GDN layers. [Checkpoint config](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/blob/aeea6b313e3ce2b4df043194bcb0aa3a5a25ec9c/config.json) · [Layer mapping](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/configs/qwen4_exp.py#L87-L99) · [QSA profile](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/layers/attention/qsa/config.py)
+
+One B300 eager run reported 100.18 GiB of packed main K/V and 95.17 GiB
+of recurrent state. The later QSA line identified FP8 compressed index keys
+and a BF16 pending ring. The 195.35 GiB sum is a lower bound on pool memory.
+The log permits up to 18,676,160 pooled tokens, four concurrent requests,
+and 4,096 tokens per request. A later NEXTN run on the same GPU answered
+`MARIGOLD` for a 2,454-token prompt and a 2,451-token follow-up sharing its
+prefix. Both prompts exceeded the 2,048-token indexer budget. The follow-up
+prefill logged 2,432 cached tokens and 19 new tokens. These measurements cover
+response correctness and prefix reuse for this pair. [QSA index allocation and accounting](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/mem_cache/qsa_kv_pool.py)

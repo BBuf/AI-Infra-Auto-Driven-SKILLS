@@ -38,7 +38,7 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
 - Git-traced PRs: 73
 - Extra PRs preserved from existing docs: 9
 - Total PRs in this document: 82
@@ -1268,19 +1268,36 @@ diff -- python/sglang/srt/model_executor/model_runner.py
 - Link: https://github.com/sgl-project/sglang/pull/6238
 - Status/date: closed / 2026-06-10
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 10 files, +651/-3, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +651/-3, 752 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
 - Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py` added +524/-0 (524 lines); `python/sglang/srt/layers/quark_utils.py` added +104/-0 (104 lines); `python/sglang/srt/model_executor/model_runner.py` modified +6/-0 (6 lines); `python/sglang/srt/layers/quantization/__init__.py` modified +2/-0 (2 lines).
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py` added +524/-0 (524 lines); hunks: -0,0 +1,524; symbols: dummy_func, QuarkInt4Fp8Config, for, __init__, touching `dummy_func, QuarkInt4Fp8Config, for`; `python/sglang/srt/layers/quark_utils.py` added +104/-0 (104 lines); hunks: -0,0 +1,104; symbols: apply_quark_quant_config_to_model, online_quant, quantize_fp8_scale_tensorwise, quantize_int4_scale_columnwise, touching `apply_quark_quant_config_to_model, online_quant, quantize_fp8_scale_tensorwise`; `python/sglang/srt/model_executor/model_runner.py` modified +6/-0 (6 lines); hunks: -49,6 +49,7; -168,6 +169,7 @@ def __init__(; symbols: __init__, initialize, touching `__init__, initialize`; `python/sglang/srt/layers/quantization/__init__.py` modified +2/-0 (2 lines); hunks: -66,6 +66,7 @@ def override_quantization_method(self, *args, **kwargs):; -77,6 +78,7 @@ def override_quantization_method(self, *args, **kwargs):; symbols: override_quantization_method, touching `override_quantization_method`.
 - Code diff details:
-  - `python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py` added +524/-0 (524 lines)
-  - `python/sglang/srt/layers/quark_utils.py` added +104/-0 (104 lines)
-  - `python/sglang/srt/model_executor/model_runner.py` modified +6/-0 (6 lines)
-  - `python/sglang/srt/layers/quantization/__init__.py` modified +2/-0 (2 lines)
-  - `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines)
+  - `python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py` added +524/-0 (524 lines); hunks: -0,0 +1,524; symbols: dummy_func, QuarkInt4Fp8Config, for, __init__
+  - `python/sglang/srt/layers/quark_utils.py` added +104/-0 (104 lines); hunks: -0,0 +1,104; symbols: apply_quark_quant_config_to_model, online_quant, quantize_fp8_scale_tensorwise, quantize_int4_scale_columnwise
+  - `python/sglang/srt/model_executor/model_runner.py` modified +6/-0 (6 lines); hunks: -49,6 +49,7; -168,6 +169,7 @@ def __init__(; symbols: __init__, initialize
+  - `python/sglang/srt/layers/quantization/__init__.py` modified +2/-0 (2 lines); hunks: -66,6 +66,7 @@ def override_quantization_method(self, *args, **kwargs):; -77,6 +78,7 @@ def override_quantization_method(self, *args, **kwargs):; symbols: override_quantization_method
+  - `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -317,6 +317,7 @@ def _verify_quantization(self) -> None:; symbols: _verify_quantization
 - Key code excerpts:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py
+@@ -0,0 +1,524 @@
++import logging
++from typing import Any, Callable, Dict, List, Optional
++import torch
++from torch.nn.parameter import Parameter
++try:
++    from vllm.model_executor.layers.quantization.utils.marlin_utils_fp8 import (
+diff -- python/sglang/srt/layers/quark_utils.py
+@@ -0,0 +1,104 @@
++"""
++Common utilities for quark.
++"""
++import logging
++from tqdm.auto import tqdm
++import torch
+diff -- python/sglang/srt/model_executor/model_runner.py
+@@ -49,6 +49,7 @@
 ```
 
 - Extracted files (not manually reviewed):

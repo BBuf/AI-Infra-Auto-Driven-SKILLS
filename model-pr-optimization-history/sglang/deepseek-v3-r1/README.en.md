@@ -4,15 +4,16 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/DeepSeek/DeepSeek-R1.mdx` | no retained PR matched this path |
+| `docs/cookbook/autoregressive/DeepSeek/DeepSeek-R1.mdx` | [#46271](https://github.com/sgl-project/sglang/pull/46271) |
 | `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3.mdx` | no retained PR matched this path |
 | `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_1.mdx` | no retained PR matched this path |
 | `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_2.mdx` | no retained PR matched this path |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/deepseek_r1.mdx` | no retained PR matched this path |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_r1.mdx` | no retained PR matched this path |
 | `docs/docs/references/multi_node_deployment/rbg_pd/deepseekv32_pd.mdx` | no retained PR matched this path |
+| `docs/scripts/tests/deepseek-r1-ascend.test.mjs` | [#46271](https://github.com/sgl-project/sglang/pull/46271) |
 | `docs/src/snippets/autoregressive/deepseek-r1-advanced-deployment.jsx` | no retained PR matched this path |
-| `docs/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx` | no retained PR matched this path |
+| `docs/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx` | [#46271](https://github.com/sgl-project/sglang/pull/46271) |
 | `docs/src/snippets/autoregressive/deepseek-v3-deployment.jsx` | no retained PR matched this path |
 | `docs/src/snippets/autoregressive/deepseek-v31-deployment.jsx` | no retained PR matched this path |
 | `docs/src/snippets/autoregressive/deepseek-v32-deployment.jsx` | no retained PR matched this path |
@@ -67,10 +68,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
-- Git-traced PRs: 112
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
+- Git-traced PRs: 113
 - Extra PRs preserved from existing docs: 224
-- Total PRs in this document: 336
+- Total PRs in this document: 337
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -414,6 +415,7 @@
 | 2026-09-22 | [#7005](https://github.com/sgl-project/sglang/pull/7005) | closed | FlowMLA: zero-overhead DP MLA throughput boost via memory optimization | `python/sglang/srt/layers/linear.py`, `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/model_executor/cuda_graph_runner.py` |
 | 2026-11-17 | [#49384](https://github.com/sgl-project/sglang/pull/49384) | merged | [CI] [AMD] deepseek-r1: Align the MI35x MXFP4 TP4 MTP GSM8K gate with the non-MTP test | `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_tp4_mtp_mi35x.py` |
 | 2026-11-24 | [#43544](https://github.com/sgl-project/sglang/pull/43544) | merged | [Fix] function_call: Match the first buffered call in DeepSeek V3/V3.1 streaming | `python/sglang/srt/function_call/deepseekv31_detector.py`, `python/sglang/srt/function_call/deepseekv3_detector.py` |
+| 2026-12-07 | [#46271](https://github.com/sgl-project/sglang/pull/46271) | merged | [Doc] [NPU] cookbook: Add Ascend A3 deployment scenarios for DeepSeek-R1 (W4A8) | `docs/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx`, `docs/scripts/tests/deepseek-r1-ascend.test.mjs`, `docs/cookbook/autoregressive/DeepSeek/DeepSeek-R1.mdx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -11751,6 +11753,14 @@ diff -- python/sglang/srt/function_call/deepseekv3_detector.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/function_call/deepseekv31_detector.py` modified +2/-1; `python/sglang/srt/function_call/deepseekv3_detector.py` modified +2/-1
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/function_call/deepseekv31_detector.py`, `python/sglang/srt/function_call/deepseekv3_detector.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #46271 - [Doc] [NPU] cookbook: Add Ascend A3 deployment scenarios for DeepSeek-R1 (W4A8)
+
+- Status/date: merged / 2026-12-07T13:09:05Z
+
+The DeepSeek-R1 cookbook adds Ascend A3 W4A8 launch scenarios. The recipe tests distinguish a single TP16 deployment from disaggregated prefill/decode with the Ascend transfer backend, checking generated flags and device counts. Validate CANN/image and both endpoints for the selected topology.
+
+`"--disaggregation-transfer-backend ascend",` · [Changed source: `docs/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx`](https://github.com/sgl-project/sglang/blob/bdb329b616c55f12c455258b1f37ec7363e6c1dc/docs/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx) · [Full patch, 672 lines, 4 files, +499/−39](https://github.com/sgl-project/sglang/pull/46271/files)
 
 ## Gap-Closure Notes
 

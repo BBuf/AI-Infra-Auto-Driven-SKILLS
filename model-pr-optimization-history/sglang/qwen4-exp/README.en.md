@@ -4,11 +4,10 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py` | [#39614](https://github.com/sgl-project/sglang/pull/39614) |
-| `python/sglang/srt/configs/qwen4_exp.py` | no retained PR matched this path |
+| `python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py` | [#39614](https://github.com/sgl-project/sglang/pull/39614), [#55674](https://github.com/sgl-project/sglang/pull/55674) |
+| `python/sglang/srt/configs/qwen4_exp.py` | [#55674](https://github.com/sgl-project/sglang/pull/55674) |
 | `python/sglang/srt/models/qwen4_exp.py` | [#37570](https://github.com/sgl-project/sglang/pull/37570), [#38878](https://github.com/sgl-project/sglang/pull/38878), [#38900](https://github.com/sgl-project/sglang/pull/38900), [#39928](https://github.com/sgl-project/sglang/pull/39928), [#40501](https://github.com/sgl-project/sglang/pull/40501), [#42175](https://github.com/sgl-project/sglang/pull/42175), [#42478](https://github.com/sgl-project/sglang/pull/42478), [#43032](https://github.com/sgl-project/sglang/pull/43032), [#43048](https://github.com/sgl-project/sglang/pull/43048), [#46248](https://github.com/sgl-project/sglang/pull/46248), [#46543](https://github.com/sgl-project/sglang/pull/46543), [#48648](https://github.com/sgl-project/sglang/pull/48648), ... (15 total) |
 | `python/sglang/srt/models/qwen4_exp_mtp.py` | no retained PR matched this path |
-| `python/sglang/srt/models/qwen4_exp_ple_table.py` | [#48249](https://github.com/sgl-project/sglang/pull/48249), [#48689](https://github.com/sgl-project/sglang/pull/48689), [#50318](https://github.com/sgl-project/sglang/pull/50318) |
 | `test/registered/e2e/disaggregation/test_qwen4_exp_pd_kv_cache_sharding.py` | [#44447](https://github.com/sgl-project/sglang/pull/44447) |
 | `test/registered/e2e/disaggregation/test_qwen4_exp_pd_kv_cache_sharding_nixl.py` | [#44447](https://github.com/sgl-project/sglang/pull/44447) |
 | `test/registered/e2e/disaggregation/test_qwen4_exp_pd_prefill_cp.py` | no retained PR matched this path |
@@ -17,10 +16,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
-- Git-traced PRs: 20
-- Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 20
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
+- Git-traced PRs: 19
+- Extra PRs preserved from existing docs: 2
+- Total PRs in this document: 21
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -48,6 +47,7 @@
 | 2026-11-28 | [#48648](https://github.com/sgl-project/sglang/pull/48648) | merged | [Perf] [AMD] Qwen4-Exp/HC: Fuse decode-sized hyper-connection norm and inject into FlyDSL mix | `python/sglang/srt/models/qwen4_exp.py` |
 | 2026-11-30 | [#51216](https://github.com/sgl-project/sglang/pull/51216) | merged | [Fix] qwen4: Align fused verify state rows with PP commit | `python/sglang/srt/models/qwen4_exp.py` |
 | 2026-12-03 | [#50024](https://github.com/sgl-project/sglang/pull/50024) | merged | [Perf] [AMD] Qwen3.8-Flash-Next: Pack the FP8 GDN input projections on ROCm | `python/sglang/srt/models/qwen4_exp.py` |
+| 2026-12-07 | [#55674](https://github.com/sgl-project/sglang/pull/55674) | merged | [Feat] config: Load qwen4 and qwen4_moe checkpoints as Qwen4-Exp | `python/sglang/srt/configs/qwen4_exp.py`, `python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -510,6 +510,14 @@ No textual patch was returned by GitHub for the selected changed files.
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/qwen4_exp.py` modified +5/-0
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/qwen4_exp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #55674 - [Feat] config: Load qwen4 and qwen4_moe checkpoints as Qwen4-Exp
+
+- Status/date: merged / 2026-12-07T22:34:16Z
+
+Public dense and MoE checkpoint types use different architecture names from the experimental runtime. Normalize architecture and nested text/vision configuration on a copy, retain the source model type, and clear absent experts for dense checkpoints. The config regression checks both aliases; layernorm sequence parallelism is rejected for dense variants.
+
+`normalized = copy.deepcopy(config_dict)` · [Changed source: `python/sglang/srt/configs/qwen4_exp.py`](https://github.com/sgl-project/sglang/blob/16f6c2486550c81cb373efd13c5e02c74035cb1f/python/sglang/srt/configs/qwen4_exp.py) · [Full patch, 383 lines, 6 files, +232/−10](https://github.com/sgl-project/sglang/pull/55674/files)
 
 ## Gap-Closure Notes
 

@@ -67,7 +67,7 @@
 | `python/sglang/srt/function_call/kimik3_structural_tag.py` | [#33025](https://github.com/sgl-project/sglang/pull/33025), [#34778](https://github.com/sgl-project/sglang/pull/34778), [#48357](https://github.com/sgl-project/sglang/pull/48357), [#48480](https://github.com/sgl-project/sglang/pull/48480) |
 | `python/sglang/srt/kernel_plugins/nvidia/binding.py` | [#48414](https://github.com/sgl-project/sglang/pull/48414), [#49376](https://github.com/sgl-project/sglang/pull/49376), [#51977](https://github.com/sgl-project/sglang/pull/51977) |
 | `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_decode_binding.py` | [#48414](https://github.com/sgl-project/sglang/pull/48414) |
-| `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py` | [#56126](https://github.com/sgl-project/sglang/pull/56126) |
 | `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_gb_runtime_optimization.py` | [#48414](https://github.com/sgl-project/sglang/pull/48414) |
 | `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_verify_binding.py` | [#48414](https://github.com/sgl-project/sglang/pull/48414), [#51983](https://github.com/sgl-project/sglang/pull/51983), [#53970](https://github.com/sgl-project/sglang/pull/53970) |
 | `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_verify_dsa_binding.py` | [#48414](https://github.com/sgl-project/sglang/pull/48414), [#53421](https://github.com/sgl-project/sglang/pull/53421) |
@@ -79,7 +79,7 @@
 | `python/sglang/srt/model_loader/kimi_k3_gguf.py` | [#35314](https://github.com/sgl-project/sglang/pull/35314) |
 | `python/sglang/srt/models/kimi_k25.py` | [#17789](https://github.com/sgl-project/sglang/pull/17789), [#18370](https://github.com/sgl-project/sglang/pull/18370), [#18434](https://github.com/sgl-project/sglang/pull/18434), [#18440](https://github.com/sgl-project/sglang/pull/18440), [#18689](https://github.com/sgl-project/sglang/pull/18689), [#19331](https://github.com/sgl-project/sglang/pull/19331), [#19689](https://github.com/sgl-project/sglang/pull/19689), [#19959](https://github.com/sgl-project/sglang/pull/19959), [#20747](https://github.com/sgl-project/sglang/pull/20747), [#21004](https://github.com/sgl-project/sglang/pull/21004), [#22269](https://github.com/sgl-project/sglang/pull/22269), [#22858](https://github.com/sgl-project/sglang/pull/22858), ... (21 total) |
 | `python/sglang/srt/models/kimi_k25_eagle3.py` | [#24826](https://github.com/sgl-project/sglang/pull/24826), [#25033](https://github.com/sgl-project/sglang/pull/25033), [#26506](https://github.com/sgl-project/sglang/pull/26506), [#27647](https://github.com/sgl-project/sglang/pull/27647), [#29223](https://github.com/sgl-project/sglang/pull/29223) |
-| `python/sglang/srt/models/kimi_k3.py` | [#32541](https://github.com/sgl-project/sglang/pull/32541), [#33465](https://github.com/sgl-project/sglang/pull/33465), [#33623](https://github.com/sgl-project/sglang/pull/33623), [#33764](https://github.com/sgl-project/sglang/pull/33764), [#33916](https://github.com/sgl-project/sglang/pull/33916), [#33921](https://github.com/sgl-project/sglang/pull/33921), [#34198](https://github.com/sgl-project/sglang/pull/34198), [#34404](https://github.com/sgl-project/sglang/pull/34404), [#34642](https://github.com/sgl-project/sglang/pull/34642), [#34766](https://github.com/sgl-project/sglang/pull/34766), [#34883](https://github.com/sgl-project/sglang/pull/34883), [#35077](https://github.com/sgl-project/sglang/pull/35077), ... (80 total) |
+| `python/sglang/srt/models/kimi_k3.py` | [#32541](https://github.com/sgl-project/sglang/pull/32541), [#33465](https://github.com/sgl-project/sglang/pull/33465), [#33623](https://github.com/sgl-project/sglang/pull/33623), [#33764](https://github.com/sgl-project/sglang/pull/33764), [#33916](https://github.com/sgl-project/sglang/pull/33916), [#33921](https://github.com/sgl-project/sglang/pull/33921), [#34198](https://github.com/sgl-project/sglang/pull/34198), [#34404](https://github.com/sgl-project/sglang/pull/34404), [#34642](https://github.com/sgl-project/sglang/pull/34642), [#34766](https://github.com/sgl-project/sglang/pull/34766), [#34883](https://github.com/sgl-project/sglang/pull/34883), [#35077](https://github.com/sgl-project/sglang/pull/35077), ... (81 total) |
 | `python/sglang/srt/models/kimi_k3_amd/env_defaults.py` | [#51000](https://github.com/sgl-project/sglang/pull/51000), [#51666](https://github.com/sgl-project/sglang/pull/51666) |
 | `python/sglang/srt/models/kimi_k3_amd/kimi_k31_bf16_tuned_gemm.csv` | [#51000](https://github.com/sgl-project/sglang/pull/51000) |
 | `python/sglang/srt/models/kimi_k3_amd/kimi_k3_hip.py` | [#51000](https://github.com/sgl-project/sglang/pull/51000) |
@@ -88,10 +88,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [cb342085b159](https://github.com/sgl-project/sglang/commit/cb342085b159fc20efd112958d7a9728c3c84db2)（2026-12-08）
-- git 追溯 PR 数: 243
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
+- git 追溯 PR 数: 245
 - 原文档显式引用补充 PR 数: 83
-- 当前文档总 PR 数: 326
+- 当前文档总 PR 数: 328
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -425,6 +425,8 @@
 | 2026-12-04 | [#54542](https://github.com/sgl-project/sglang/pull/54542) | merged | [Perf] kimi_k3: Fused cluster-per-token Lamport AR + residual + attn_res + RMSNorm | `python/sglang/srt/models/kimi_k3.py`, `python/sglang/kernels/jit/csrc/kimi_k3/attn_res/fused_tma.cuh` |
 | 2026-12-07 | [#40450](https://github.com/sgl-project/sglang/pull/40450) | merged | [Doc] [NPU] cookbook: add A3 deployment scenarios to Kimi-K2.6 | `docs/src/snippets/autoregressive/kimi-k26-deployment.jsx`, `docs/cookbook/autoregressive/Moonshotai/Kimi-K2.6.mdx` |
 | 2026-12-07 | [#55535](https://github.com/sgl-project/sglang/pull/55535) | merged | [Fix] mm: Make Kimi-K2.5/K3 image preprocessing bit-exact with the checkpoint processors | `python/sglang/srt/multimodal/processors/kimi_k25.py`, `test/registered/unit/multimodal/test_kimi_k3_gpu_preprocess.py`, `test/registered/unit/models/test_kimi_k25.py` |
+| 2026-12-07 | [#55423](https://github.com/sgl-project/sglang/pull/55423) | merged | [Perf] [NVIDIA] megamoe: Bump sgl-deep-gemm to 0.3.0 and fuse MegaMoE RMSNorm for K3.1 & M3.1 | `python/sglang/srt/models/kimi_k3.py` |
+| 2026-12-08 | [#56126](https://github.com/sgl-project/sglang/pull/56126) | merged | [Refactor] kernel_plugins: Give the Kimi K3.1 DFlash runtime round methods in its binding | `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -11245,6 +11247,22 @@ values *= 1.0 / np.asarray(image_std, dtype=np.float64)
 ```
 
 已审阅 uint8 图像算子、K2.5/K3 处理器、部分缓存命中后的编码器归属，以及与 checkpoint 的对照用例。应先检查缩放后的像素和归一化 patch，覆盖透明图与调色板等模式，再比较生成结果。上游 H200 用 188 组用例对照 checkpoint 处理器；CUDA 执行已验证的图像内核，ROCm 的编码器归属 rank 走 checkpoint CPU 处理器，视频分块仍在主机处理。[完整 diff，共 2,410 行，16 个文件，+869/−879](https://github.com/sgl-project/sglang/pull/55535/files) · [K3 图像与透明通道处理](https://github.com/sgl-project/sglang/blob/cb342085b159fc20efd112958d7a9728c3c84db2/python/sglang/srt/multimodal/kimi_k3_image_processing.py) · [上游验证矩阵](https://github.com/sgl-project/sglang/pull/55535)。
+
+### PR #55423 - [Perf] [NVIDIA] megamoe: Bump sgl-deep-gemm to 0.3.0 and fuse MegaMoE RMSNorm for K3.1 & M3.1
+
+- 状态/时间: merged / 2026-12-07T19:42:27Z
+
+新 DeepGEMM 接口允许兼容的 Kimi K3.1 与 MiniMax M3.1 将路由专家归一化并入 MegaMoE combine 尾部。融合条件及输出类型取决于下游和 FP8 combine 配置。API 测试覆盖 BF16、FP8 和空 token，比较性能前要核实实际 dispatch。
+
+`def _can_fuse_mega_moe_norm(self) -> bool:` · [改动源码: `python/sglang/srt/models/kimi_k3.py`](https://github.com/sgl-project/sglang/blob/5966359b2deb7ed894268e7ca440a5d2c8bd4421/python/sglang/srt/models/kimi_k3.py) · [完整补丁 741 行，8 个文件，+428/−42](https://github.com/sgl-project/sglang/pull/55423/files)
+
+### PR #56126 - [Refactor] kernel_plugins: Give the Kimi K3.1 DFlash runtime round methods in its binding
+
+- 状态/时间: merged / 2026-12-08T02:19:04Z
+
+Kimi K3.1 DFlash 插件原先要通过 worker 内部对象组装每轮推理。现在绑定直接暴露采样状态和验证适配器，logit 调整与接受仍由 worker 实现。修改绑定时应检查普通及确定性验证路径和批次采样参数。
+
+`class RoundVerify:` · [改动源码: `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py`](https://github.com/sgl-project/sglang/blob/6759201afabb3058e04619bb1601736c09fddf56/python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py) · [完整补丁 399 行，2 个文件，+319/−12](https://github.com/sgl-project/sglang/pull/56126/files)
 
 ## 补漏结论
 

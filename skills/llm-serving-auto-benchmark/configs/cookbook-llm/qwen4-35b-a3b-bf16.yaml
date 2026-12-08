@@ -1,0 +1,104 @@
+schema_version: 1
+source:
+  kind: llm_serving_cookbook
+  source_recipe_file: sglang/python/sglang/cli/_commands/Qwen--Qwen4-35B-A3B.json
+  recorded_heads:
+    sglang: 1e14b05c174142c087e2c88ffc2545c8e673112c
+    vllm: b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9
+    tensorrt_llm: a08399bed39147c05f87b7aefe81bf9f8ecc6ecc
+    tokenspeed: 8573652c428e41d8c5c735fe502534092c20108c
+  translation: Upstream verified single-node command with a pinned checkpoint. Benchmark uses text-only
+    chat and summarization.
+  required_image: lmsysorg/sglang:qwen4
+  cookbook_cell: https://docs.sglang.io/cookbook/autoregressive/Qwen/Qwen4-35B-A3B#hw=b300&variant=35b-a3b&quant=bf16&strategy=mtp
+model:
+  name: Qwen/Qwen4-35B-A3B
+  tokenizer: Qwen/Qwen4-35B-A3B
+  precision: bf16
+  quantization: model default
+  context_length: 1048576
+hardware:
+  accelerator: NVIDIA B300
+  gpu_count: 1
+  multi_node: false
+dataset:
+  kind: random
+  num_prompts: 80
+  scenario_names:
+  - chat
+  - summarization
+  input_len:
+  - 1000
+  - 8000
+  output_len:
+  - 1000
+  - 1000
+benchmark:
+  endpoint: /v1/chat/completions
+  backend: openai-compatible
+  tokenizer: ./tokenizers/qwen4-35b-a3b-bf16-e45bb9529f2e
+  max_concurrency:
+  - null
+  - 8
+  - 16
+  extra_request_body:
+    temperature: 0.0
+  qps:
+    lower: 0.25
+    upper: 4.0
+    tolerance: 0.1
+  sla:
+    max_p50_ttft_ms: 1500
+    max_p50_tpot_ms: 30
+    min_success_rate: 0.99
+  output_dir: ./auto_benchmark_results/cookbook-llm/qwen4-35b-a3b-bf16
+search:
+  tier: 1
+  max_candidates_per_framework: 1
+  candidate_generation: baseline_first_bounded_product
+  resume: true
+frameworks:
+  sglang:
+    enabled: true
+    support_status: verified_at_recorded_head
+    server_command: sglang serve
+    config_source: sglang_native_cookbook
+    base_server_flags:
+      model_path: Qwen/Qwen4-35B-A3B
+      trust_remote_code: true
+      tp: 1
+      qsa_indexer_dtype: fp8_e4m3
+      linear_attn_prefill_backend: flashinfer
+      linear_attn_decode_backend: flashinfer
+      mamba_ssm_dtype: bfloat16
+      speculative_algorithm: NEXTN
+      speculative_num_steps: 3
+      speculative_eagle_topk: 1
+      speculative_num_draft_tokens: 4
+      reasoning_parser: auto
+      tool_call_parser: auto
+      host: 0.0.0.0
+      port: 30000
+      revision: e45bb9529f2e6c3f4c2c91984926a3e1619f296d
+    search_space: {}
+  vllm:
+    enabled: false
+    support_status: not_verified_at_recorded_head
+  tensorrt_llm:
+    enabled: false
+    support_status: not_verified_at_recorded_head
+  tokenspeed:
+    enabled: true
+    support_status: upstream_recipe_at_recorded_head
+    server_command: tokenspeed serve
+    config_source: https://github.com/lightseekorg/tokenspeed/blob/8573652c428e41d8c5c735fe502534092c20108c/docs/.vitepress/theme/recipes.ts#L1205-L1246
+    base_server_flags:
+      trust_remote_code: true
+      tensor_parallel_size: 1
+      moe_backend: flashinfer_cutlass
+      kv_cache_dtype: nvfp4
+      speculative_algorithm: MTP
+      speculative_num_steps: 3
+      revision: e45bb9529f2e6c3f4c2c91984926a3e1619f296d
+      tokenizer: ./tokenizers/qwen4-35b-a3b-bf16-e45bb9529f2e
+    search_space: {}

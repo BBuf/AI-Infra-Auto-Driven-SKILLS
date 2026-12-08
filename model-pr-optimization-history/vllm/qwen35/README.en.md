@@ -32,6 +32,7 @@
 | `tests/evals/gsm8k/configs/humming/Qwen3.5-35B-A3B-experts-int8-humming.yaml` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/humming/Qwen3.5-35B-A3B-int6wc-hadamard-humming-act-int8.yaml` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/humming/Qwen3.5-35B-A3B-int6wc-hadamard-humming.yaml` | no retained PR matched this path |
+| `tests/evals/gsm8k/configs/humming/Qwen3.5-4B-quantized.w4a16-ROCm.yaml` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/humming/Qwen3.5-4B-quantized.w4a16-humming-act-fp8.yaml` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/humming/Qwen3.5-4B-quantized.w4a16-humming-act-int8.yaml` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/humming/Qwen3.5-4B-quantized.w4a16-humming.yaml` | no retained PR matched this path |
@@ -83,12 +84,11 @@
 | `vllm/models/qwen3_5/xpu/specialized_decode/__init__.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
 | `vllm/models/qwen3_5/xpu/specialized_decode/config.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
 | `vllm/models/qwen3_5/xpu/specialized_decode/hooks.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
-| `vllm/models/qwen3_5/xpu/specialized_decode/model_state.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
-| ... | 3 more files omitted from table; all were used for git tracing. |
+| ... | 4 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
 - Git-traced PRs: 68
 - Extra PRs preserved from existing docs: 10
 - Total PRs in this document: 78

@@ -66,6 +66,10 @@ ALIAS_MAP = {
     "qwen3.8-27b-fp8": "qwen3.8-27b",
     "qwen/qwen3.8-27b": "qwen3.8-27b",
     "qwen/qwen3.8-27b-fp8": "qwen3.8-27b",
+    "qwen4-35b-a3b-fp8": "qwen4-35b-a3b",
+    "qwen4-35b-a3b-nvfp4": "qwen4-35b-a3b",
+    "qwen/qwen4-35b-a3b-fp8": "qwen4-35b-a3b",
+    "qwen/qwen4-35b-a3b-nvfp4": "qwen4-35b-a3b",
     "glm-5": "glm-5",
 }
 
@@ -132,6 +136,7 @@ class SimResult:
     dtype: str
     context_len: Optional[int] = None
     all_token_logits: bool = False
+    ple_input_flops: int = 0
     epilogue_flops: int = 0
     trace_layer_id: Optional[int] = None
     layers: List[LayerResult] = field(default_factory=list)
@@ -265,9 +270,11 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
     architectural estimate, not an instruction count or benchmark result.
     """
     cfg = normalize_model_config(cfg)
-    if min(B, S, tp, ep) < 1 or (context_len is not None and context_len < 1):
+    if min(B, S, tp, ep) < 1:
+        raise ValueError("Batch, sequence, and parallelism must be positive")
+    if context_len is not None and context_len < (1 if S == 1 else 0):
         raise ValueError(
-            "Batch, sequence, parallelism and provided context must be positive"
+            "Decode requires a positive KV length; extend requires a nonnegative prefix length"
         )
     H, T = cfg["hidden_size"], B * S
     nh = cfg["num_attention_heads"]
@@ -278,6 +285,7 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
     if lt and len(lt) not in (n, n + cfg.get("num_nextn_predict_layers", 0)):
         raise ValueError("layer_types length mismatch")
     typ = lt[layer_idx] if lt else ""
+    gemma4 = cfg.get("model_type") in ("gemma4_text", "gemma4_unified_text")
     profile = profile_name(cfg)
     family = cfg.get("attention_type") or "gqa"
     if not cfg.get("attention_type"):
@@ -338,7 +346,18 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
         dh = cfg.get("swa_head_dim", dh)
     elif cfg.get("global_head_dim"):
         dh = cfg["global_head_dim"]
-        nk = cfg.get("num_global_key_value_heads", nk)
+        if not gemma4 or cfg.get(
+            "attention_k_eq_v", cfg.get("model_type") == "gemma4_unified_text"
+        ):
+            nk = cfg.get("num_global_key_value_heads") or nk
+    if gemma4 and cfg.get("per_layer_config") is not None:
+        # Serialized Transformers per-layer overrides supersede the legacy
+        # full-attention dimensions (including for layers without an override).
+        overrides = cfg["per_layer_config"].get(
+            str(layer_idx), cfg["per_layer_config"].get(layer_idx, {})
+        )
+        dh = overrides.get("head_dim", cfg["head_dim"])
+        nk = overrides.get("num_key_value_heads", cfg["num_key_value_heads"])
     pairs = attention_pairs(S, context_len, window)
     ctx = (context_len or 1) if S == 1 else (context_len or 0) + S
     ops = []
@@ -357,7 +376,65 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
     def proj(name, din, output_dim, category="attention", rows=T):
         add(name, matmul_flops(rows, output_dim, din), din, output_dim, category)
 
-    add("rmsnorm", 6 * T * H, H, H, "norm")
+    if gemma4:
+        # Logical text-decoder projections. SGLang may run a wider fused QKV
+        # GEMM, including duplicated K=V weights or unused shared-layer outputs.
+        if typ not in ("sliding_attention", "full_attention"):
+            raise ValueError("Gemma 4 needs an attention type for each decoder layer")
+        reuse = layer_idx >= n - cfg.get("num_kv_shared_layers", 0)
+        tied_kv = typ == "full_attention" and cfg.get("attention_k_eq_v")
+        q_width, kv_width = nh * dh, nk * dh
+        add("rmsnorm", 6 * T * H, H, H, "norm")
+        proj("q_proj", H, q_width)
+        if not reuse:
+            proj("kv_proj", H, (1 if tied_kv else 2) * kv_width)
+        norm_width = q_width if reuse else q_width + 2 * kv_width
+        add(
+            "qkv_norm" if not reuse else "q_norm",
+            6 * T * norm_width,
+            norm_width,
+            norm_width,
+            "norm",
+        )
+        add("attn_score", 2 * B * nh * pairs * dh, q_width, ctx)
+        add("attn_v", 2 * B * nh * pairs * dh, ctx, q_width)
+        proj("o_proj", q_width, H)
+        add("post_attention_norm", 6 * T * H, H, H, "norm")
+        add("residual_add", T * H, H, H, "residual")
+        add("pre_ffn_norm", 6 * T * H, H, H, "norm")
+        intermediate = cfg["intermediate_size"] * (
+            2 if reuse and cfg.get("use_double_wide_mlp") else 1
+        )
+        add("ffn_geglu", 6 * T * H * intermediate, H, H, "ffn")
+        if cfg.get("enable_moe_block"):
+            experts, k = cfg["num_experts"], cfg["num_experts_per_tok"]
+            proj("router", H, experts, "moe")
+            add("topk", 4 * T * experts, experts, k, "moe")
+            add(
+                "routed_experts_geglu",
+                6 * T * H * k * cfg["routed_expert_intermediate_size"],
+                H,
+                H,
+                "moe",
+            )
+            # Normalize the router input, expert input and both branch outputs.
+            add("moe_branch_norms", 24 * T * H, H, H, "norm")
+            add("moe_branch_add", T * H, H, H, "residual")
+        add("post_ffn_norm", 6 * T * H, H, H, "norm")
+        add("residual_add", T * H, H, H, "residual")
+        ple = cfg.get("hidden_size_per_layer_input") or 0
+        if ple:
+            proj("ple_input_gate", H, ple, "ffn")
+            add("ple_gate_mul", T * ple, ple, ple, "ffn")
+            proj("ple_projection", ple, H, "ffn")
+            add("ple_norm", 6 * T * H, H, H, "norm")
+            add("residual_add", T * H, H, H, "residual")
+        add("layer_scalar", T * H, H, H, "residual")
+        return ops
+
+    qwen_hc = profile == "qwen4_exp" and cfg.get("hc_count") and cfg.get("hc_lowrank")
+    if not qwen_hc:
+        add("rmsnorm", 6 * T * H, H, H, "norm")
     if attn in ("mla", "mla_dsa", "dsa"):
         qr = cfg.get("q_lora_rank", 0)
         kr = (
@@ -587,9 +664,13 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
         # Both families pack a second head-width of gate channels alongside Q.
         model_type = cfg.get("model_type")
         channel_gate = (
-            model_type in ("qwen3_5_text", "qwen3_5_moe_text")
-            and cfg["attn_output_gate"]
-        ) or (model_type == "minicpm5_moe" and cfg.get("use_gated_attention"))
+            (
+                model_type in ("qwen3_5_text", "qwen3_5_moe_text")
+                and cfg["attn_output_gate"]
+            )
+            or profile == "qwen4_exp"
+            or (model_type == "minicpm5_moe" and cfg.get("use_gated_attention"))
+        )
         if channel_gate:
             proj("attention_gate_proj", H, nh * dh)
         proj("kv_proj", H, (1 if cfg.get("attention_k_eq_v") else 2) * nk * dh)
@@ -597,7 +678,27 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
             add("qk_norm", 6 * T * (nh + nk) * dh, (nh + nk) * dh, (nh + nk) * dh)
         sparse = cfg.get("sparse_attention_freq")
         is_sparse = bool(sparse and sparse[layer_idx]) or attn == "qsa"
-        if is_sparse:
+        if attn == "qsa":
+            ratio, budget = cfg["indexer_compress_ratio"], cfg["indexer_budget"]
+            if ratio < 2 or budget < ratio or budget % ratio:
+                raise ValueError(
+                    "QSA needs a positive token budget divisible by its compression ratio"
+                )
+            ih, idim = cfg["indexer_n_heads"], cfg["indexer_head_dim"]
+            proj("sparse_index_qk_proj", H, (ih + cfg["indexer_kv_heads"]) * idim)
+            groups = attention_pairs(S, context_len, group_size=ratio)
+            add(
+                "sparse_index_scores",
+                2 * B * ih * groups * idim,
+                ih * idim,
+                ctx // ratio,
+            )
+            # Full selected blocks plus the query's uncompressed tail.
+            tail = attention_pairs(S, context_len) - ratio * groups
+            pairs = (
+                ratio * attention_pairs(S, context_len, budget // ratio, ratio) + tail
+            )
+        elif is_sparse:
             ih = cfg.get(
                 "sparse_num_index_heads",
                 cfg.get("indexer_n_heads", cfg.get("index_n_heads", 4)),
@@ -650,7 +751,7 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
             )
     elif attn != "none":
         raise ValueError(f"Unknown attention_type: {attn}")
-    if block not in ("mamba", "attention", "moe", "mlp"):
+    if not qwen_hc and block not in ("mamba", "attention", "moe", "mlp"):
         add("rmsnorm", 6 * T * H, H, H, "norm")
         add("residual_add", T * H, H, H, "residual")
     if block not in ("mamba", "attention"):
@@ -697,7 +798,10 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
                     H,
                     "moe",
                 )
-                if cfg.get("model_type") == "qwen3_5_moe_text":
+                if (
+                    cfg.get("model_type") == "qwen3_5_moe_text"
+                    or profile == "qwen4_exp"
+                ):
                     proj("shared_expert_gate_proj", H, 1, "moe")
                     add("shared_expert_gate_mul", T * H, H, H, "moe")
             if cfg.get("parallel_dense_mlp"):
@@ -712,9 +816,20 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
                 H,
                 "ffn",
             )
-    add("residual_add", T * H, H, H, "residual")
+    if not qwen_hc:
+        add("residual_add", T * H, H, H, "residual")
     hc = cfg.get("hc_mult", cfg.get("hc_count", 0))
-    if hc:
+    if qwen_hc:
+        # Two GatedResidual sites, each reading and injecting all HC streams.
+        # Count the same logical weights even if the backend fuses norm and mix.
+        channels, rank = hc * H, cfg["hc_lowrank"]
+        add("hc_grouped_norm", 2 * 6 * T * channels, channels, channels, "norm")
+        add("hc_mix_down", 2 * matmul_flops(T, rank, channels), channels, rank, "mhc")
+        add("hc_mix_up", 2 * matmul_flops(T, channels, rank), rank, channels, "mhc")
+        add("hc_mix_reduce", 2 * 2 * T * channels, channels, H, "mhc")
+        add("hc_inject_proj", 2 * matmul_flops(T, hc, channels), channels, hc, "mhc")
+        add("hc_inject_add", 2 * 2 * T * channels, H, channels, "mhc")
+    elif hc:
         if cfg.get("hc_lowrank"):
             rank = cfg["hc_lowrank"]
             add(
@@ -740,6 +855,19 @@ def build_layer_ops(cfg, B, S, tp, ep, compress_ratio=0, layer_idx=0, context_le
     if cfg.get("attn_res_block_size"):
         bank = min(8, 2 + 2 * layer_idx // cfg["attn_res_block_size"])
         add("attn_res", 8 * T * bank * H + 12 * T * H, bank * H, H, "mhc")
+    if profile == "qwen4_exp" and layer_idx + 1 in (cfg.get("ple_layer_ids") or []):
+        ple, channels = cfg["ple_embed_dim"], cfg["hc_count"] * H
+        proj("ple_key_proj", ple, channels, "ple")
+        proj("ple_value_proj", ple, H, "ple")
+        add("ple_gate_reduce", 2 * T * channels, channels, cfg["hc_count"], "ple")
+        add("ple_value_gate", T * channels, H, channels, "ple")
+        add(
+            "ple_short_conv",
+            2 * T * channels * cfg["ple_conv_kernel_size"],
+            channels,
+            channels,
+            "ple",
+        )
     if cfg.get("use_sconv"):
         add("short_conv", 4 * T * H * cfg.get("sconv_kernel_size", 4), H, H)
     if cfg.get("sublayers_per_layer"):
@@ -825,13 +953,25 @@ def simulate(
     # Final norm/HC head and attention-residual output are pass-level work.
     epilogue = 6 * B * S * H
     hc = cfg.get("hc_mult", cfg.get("hc_count", 0))
-    if hc:
+    if profile_name(cfg) == "qwen4_exp" and hc and cfg.get("hc_lowrank"):
+        # The post-stack mixer only reads the streams. There is no inject.
+        channels = hc * H
+        epilogue = (
+            B * S * (6 * channels + 4 * channels * cfg["hc_lowrank"] + 2 * channels)
+        )
+    elif hc:
         epilogue += 2 * B * S * hc * H * hc + 2 * B * S * hc * H
     if cfg.get("attn_res_block_size"):
         epilogue += (
             4 * B * S * min(8, 2 + 2 * n_layers // cfg["attn_res_block_size"]) * H
         )
-    total_flops = embed_flops + total_layer_flops + epilogue
+    # PLE projects each input embedding to all decoder layers in one matrix
+    # multiply before layer 0. The token-ID embedding lookup has no matmul.
+    ple_input_flops = 0
+    if cfg.get("model_type") in ("gemma4_text", "gemma4_unified_text"):
+        ple = cfg.get("hidden_size_per_layer_input") or 0
+        ple_input_flops = matmul_flops(B * S, n_layers * ple, H)
+    total_flops = ple_input_flops + embed_flops + total_layer_flops + epilogue
 
     # Model architecture summary
     model_arch = {
@@ -880,7 +1020,7 @@ def simulate(
             # Overall MFU: measured_ms = total forward pass
             embed_per_gpu = embed_flops / tp if tp > 0 else embed_flops
             # Weight each layer's FLOPs by its compress_ratio
-            total_per_gpu = embed_per_gpu + epilogue / tp
+            total_per_gpu = embed_per_gpu + (ple_input_flops + epilogue) / tp
             for lr in layers:
                 total_per_gpu += flops_per_gpu_for_ops(lr.ops)
             theoretical_time_s = total_per_gpu / (peak_tflops * 1e12)
@@ -935,6 +1075,7 @@ def simulate(
         dtype=dtype,
         context_len=context_len,
         all_token_logits=all_token_logits,
+        ple_input_flops=ple_input_flops,
         epilogue_flops=epilogue,
         trace_layer_id=trace_layer_id,
         layers=layers,
@@ -1050,20 +1191,39 @@ KERNEL_DETAIL_DIRECT_MAP = {
     "moe": [
         "routed_experts_swiglu",
         "routed_experts_relu2",
+        "routed_experts_geglu",
     ],  # fused MoE: gate+up+silu+down
     "mhc_post": ["mhc_post_tilelang"],
-    "mhc_pre_gemm": ["mhc_pre_gemm", "hc_lowrank_mix", "ihc_pre"],
+    "mhc_pre_gemm": [
+        "mhc_pre_gemm",
+        "hc_lowrank_mix",
+        "hc_mix_down",
+        "hc_mix_up",
+        "ihc_pre",
+    ],
     "mhc_pre_fuse": ["mhc_sinkhorn"],
     "mhc": [
         "mhc_post_tilelang",
         "mhc_pre_gemm",
         "mhc_sinkhorn",
         "hc_lowrank_mix",
+        "hc_mix_down",
+        "hc_mix_up",
+        "hc_mix_reduce",
+        "hc_inject_proj",
+        "hc_inject_add",
         "ihc_pre",
         "attn_res",
     ],  # fallback
     "mhc_fused": ["mhc_pre_gemm", "mhc_sinkhorn", "mhc_post_tilelang"],
-    "mhc_combine": ["mhc_post_tilelang", "ihc_pre", "hc_lowrank_mix", "attn_res"],
+    "mhc_combine": [
+        "mhc_post_tilelang",
+        "ihc_pre",
+        "hc_lowrank_mix",
+        "hc_inject_proj",
+        "hc_inject_add",
+        "attn_res",
+    ],
     "hybrid_linear": [
         "kda_attention",
         "gated_delta_attention",
@@ -1071,11 +1231,12 @@ KERNEL_DETAIL_DIRECT_MAP = {
         "mamba_ssd_scan",
         "mamba_conv1d",
     ],
-    "rmsnorm": ["rmsnorm"],
+    "rmsnorm": ["rmsnorm", "hc_grouped_norm"],
     "topk": ["topk"],
     "moe_gate": ["router"],
     "attention_gate": ["attention_gate_mul"],
-    "attention": ["attn_score", "attn_v"],
+    "attention": ["attn_score", "attn_v", "sparse_attn_score", "sparse_attn_v"],
+    "qsa_index_prepare": [],  # cache preparation and block expansion, separate from QK score GEMM
     # Direct-match operators (have FLOPs in template)
     "hadamard": ["hadamard"],
     "indexer": [],  # trace kernel is fused_store_indexer_cache only; proj compute is in gemm_bf16
@@ -1318,7 +1479,14 @@ def format_text(result: SimResult, skip_compute_flow: bool = False) -> str:
     lines.append(
         "  Parallelism: uniform TP/EP estimate; replicated/backend-specific ownership is not modeled"
     )
-    layer_total = result.total_flops - result.embed_flops - result.epilogue_flops
+    if result.ple_input_flops:
+        lines.append(f"  PLE input projection:  {fmt_flops(result.ple_input_flops)}")
+    layer_total = (
+        result.total_flops
+        - result.embed_flops
+        - result.epilogue_flops
+        - result.ple_input_flops
+    )
     lines.append(f"  Transformer layers:    {fmt_flops(layer_total)}")
 
     # MFU
@@ -1584,6 +1752,11 @@ def format_json(result: SimResult) -> str:
         "seq_len": result.seq_len,
         "context_len": result.context_len,
         "all_token_logits": result.all_token_logits,
+        **(
+            {"ple_input_projection_flops": result.ple_input_flops}
+            if result.ple_input_flops
+            else {}
+        ),
         "epilogue_flops": result.epilogue_flops,
         "tp": result.tp,
         "dp": result.dp,
@@ -1637,6 +1810,11 @@ def main():
         "--seq-len", type=int, default=1, help="Sequence length (1 for decode)"
     )
     parser.add_argument("--config", type=Path, help="Public or local model config.json")
+    parser.add_argument(
+        "--layer",
+        type=int,
+        help="Zero-based decoder layer to report; total FLOPs still cover the entire stack",
+    )
     parser.add_argument(
         "--context-len",
         type=int,
@@ -1730,8 +1908,12 @@ def main():
         f"Assumptions: B={args.batch_size}, S={args.seq_len}, KV/prefix={args.context_len}, TP={args.tp}, DP={args.dp}, EP={args.ep}, GPU={args.gpu}, dtype={args.dtype}. Sparse/SSM work and zero-expert top-k are estimates; LM head uses last-token logits unless --all-token-logits.",
         file=sys.stderr,
     )
-    if args.context_len is not None and args.context_len < 1:
-        parser.error("--context-len must be positive")
+    if args.context_len is not None and args.context_len < (
+        1 if args.seq_len == 1 else 0
+    ):
+        parser.error(
+            "Decode requires a positive KV length; extend requires a nonnegative prefix length"
+        )
     if cfg is None:
         print(
             f"Error: model '{args.model}' not found in config index.", file=sys.stderr
@@ -1796,6 +1978,13 @@ def main():
     ):
         parser.error(f"trace metadata.layer_id must be an integer in [0, {n_layers})")
 
+    if args.layer is not None:
+        if not 0 <= args.layer < n_layers:
+            parser.error(f"--layer must be in [0, {n_layers})")
+        if trace_layer_id is not None and trace_layer_id != args.layer:
+            parser.error("--layer disagrees with trace metadata.layer_id")
+        trace_layer_id = args.layer
+
     # Legacy flow reports sometimes supply only a compression ratio. Resolve it
     # once so the JSON, per-op estimates and text kernel table use the same layer.
     if trace_layer_id is None and kernel_flow_detail is not None:
@@ -1841,7 +2030,7 @@ def main():
     elif kernel_ms is not None:
         result.kernel_ms = kernel_ms
         if result.layers and result.per_op_mfu:
-            repr_layer = representative_layer(result.layers)
+            repr_layer = representative_layer(result.layers, trace_layer_id)
             op_measured = map_kernel_ms_to_ops(
                 kernel_ms, repr_layer.ops, args.tp, args.ep
             )

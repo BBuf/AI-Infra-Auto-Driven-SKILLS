@@ -21,7 +21,7 @@ On December 7, 2026, we used one NVIDIA B300 SXM6 AC and PyTorch 2.14.1+cu130 to
 
 ## PR Coverage Summary
 
-- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
 - Git-traced PRs: 26
 - Extra PRs preserved from existing docs: 0
 - Total PRs in this document: 26
@@ -788,30 +788,6 @@ grid_height, grid_width = grid_width, grid_height
 ```
 
 The patch changes muse_glimmer.py and tests/models/multimodal/generation/test_muse_vision_encoders.py. Its CUDA test compares a random float64 table sampled by the layout against grid_sample with align_corners=False. Retain rectangular grid cases to expose transposed coordinates.
-
-## PR #68021 - [Bugfix] Muse Glimmer: fix vision embedding order
-
-- Link: https://github.com/vllm-project/vllm/pull/68021
-- Status/date: merged / 2026-11-17
-- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/muse_glimmer.py`; associated commits `88456c78cedb`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +7/-4, 32 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `vllm/model_executor/models/muse_glimmer.py` modified +3/-0 (3 lines); hunks: -556,6 +556,9 @@ def _make_2d_rope(; symbols: _make_2d_rope, _get_pos_emb_layout, touching `_make_2d_rope, _get_pos_emb_layout`.
-- Code diff details:
-  - `vllm/model_executor/models/muse_glimmer.py` modified +3/-0 (3 lines); hunks: -556,6 +556,9 @@ def _make_2d_rope(; symbols: _make_2d_rope, _get_pos_emb_layout
-- Key code excerpts:
-
-```diff
-diff -- vllm/model_executor/models/muse_glimmer.py
-@@ -556,6 +556,9 @@ def _make_2d_rope(
-+        # Matches the trainer reference, which samples the position grid with
-+        # `meshgrid(pos_h, pos_w, indexing="xy")`: height and width swap roles.
-+        grid_height, grid_width = grid_width, grid_height
-```
-
-- Extracted files (not manually reviewed):
-  - runtime: `vllm/model_executor/models/muse_glimmer.py` modified +3/-0
-- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/muse_glimmer.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #67972 - [Bugfix][Tool Parser][Rust Frontend] Muse: map ` . ` back to a registered bare tool
 

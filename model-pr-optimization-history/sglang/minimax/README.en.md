@@ -84,14 +84,14 @@
 | `python/sglang/srt/mem_cache/hybrid_cache/linker_pool_assembler.py` | [#48125](https://github.com/sgl-project/sglang/pull/48125) |
 | `python/sglang/srt/mem_cache/minimax_m3_nvfp4_pool.py` | no retained PR matched this path |
 | `python/sglang/srt/mem_cache/pool_host/minimax_m3_nvfp4.py` | [#45925](https://github.com/sgl-project/sglang/pull/45925), [#46693](https://github.com/sgl-project/sglang/pull/46693) |
-| ... | 83 more files omitted from table; all were used for git tracing. |
+| ... | 85 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
-- Git-traced PRs: 108
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
+- Git-traced PRs: 109
 - Extra PRs preserved from existing docs: 40
-- Total PRs in this document: 148
+- Total PRs in this document: 149
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -247,6 +247,7 @@
 | 2026-12-04 | [#51596](https://github.com/sgl-project/sglang/pull/51596) | merged | [Perf] [NVIDIA] minimax-m3.1: Overlap the routed-input NVFP4 quant with the router GEMM | `test/registered/unit/models/test_minimax_m31_model.py`, `python/sglang/srt/models/minimax_m3.py` |
 | 2026-12-05 | [#51606](https://github.com/sgl-project/sglang/pull/51606) | merged | [Perf] minimax-m3: Leave SMs for the shared experts forked beside MegaMoE | `python/sglang/srt/models/minimax_m3.py` |
 | 2026-12-05 | [#55451](https://github.com/sgl-project/sglang/pull/55451) | merged | [Doc] cookbook: Pin MiniMax-M3.1 MSA install to the Dockerfile's MSA_COMMIT | `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` |
+| 2026-12-08 | [#55633](https://github.com/sgl-project/sglang/pull/55633) | merged | [CI] [AMD] nightly-benchmark: Add MiniMax-M3 to the fixed-length bench on MI35x | `test/registered/amd/perf/mi35x/test_minimax_m3_mxfp8_fixed_length_bench_mi35x.py`, `test/registered/amd/perf/mi35x/test_minimax_m3_mxfp4_fixed_length_bench_mi35x.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -4849,6 +4850,14 @@ No textual patch was returned by GitHub for the selected changed files.
 - Extracted files (not manually reviewed):
   - docs: `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` modified +3/-2
 - Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #55633 - [CI] [AMD] nightly-benchmark: Add MiniMax-M3 to the fixed-length bench on MI35x
+
+- Status/date: merged / 2026-12-08T00:52:17Z
+
+AMD nightly now schedules separate fixed-length MiniMax-M3 MXFP4 and MXFP8 benchmarks at TP4 on MI35x. These exercise model-specific launch flags and the benchmark harness. Keep input/output lengths, KV dtype, precision and TP constant when comparing subsequent nightly runs.
+
+`suite="nightly-perf-test-8-gpu-amd-mi35x-fixed-length-bench",` · [Changed source: `test/registered/amd/perf/mi35x/test_minimax_m3_mxfp4_fixed_length_bench_mi35x.py`](https://github.com/sgl-project/sglang/blob/9241f85d054f83213046343b2f7510ec5165ff1f/test/registered/amd/perf/mi35x/test_minimax_m3_mxfp4_fixed_length_bench_mi35x.py) · [Full patch, 230 lines, 3 files, +196/−3](https://github.com/sgl-project/sglang/pull/55633/files)
 
 ## Gap-Closure Notes
 

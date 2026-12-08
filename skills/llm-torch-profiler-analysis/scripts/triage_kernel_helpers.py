@@ -24,9 +24,20 @@ from profile_common import (
 )
 
 CATEGORY_PATTERNS: List[Tuple[str, Tuple[str, ...]]] = [
+    ("norm", ("grouped_gemma_rmsnorm_kernel",)),
+    ("attention", ("_sparse_gqa_chunk_prefill",)),
+    ("router", ("routingcustom::routingindices",)),
     (
         "hyperconnection",
-        ("_hc_mix_", "_hc_combine", "mhc_post", "mhc_pre", "hc_post", "hc_head"),
+        (
+            "_hc_mix_",
+            "_hc_combine",
+            "::hc_combine_kernel<",
+            "mhc_post",
+            "mhc_pre",
+            "hc_post",
+            "hc_head",
+        ),
     ),
     ("router", ("_router_triton_kernel", "moe_fused_gate")),
     ("attention_projection", ("wo_a_",)),
@@ -161,6 +172,7 @@ MEMORY_WEAK_KEYWORDS = (
 )
 
 COMPUTE_HINT_KEYWORDS = (
+    "_sparse_gqa_chunk_prefill",
     "gemm",
     "gemv",
     "matmul",

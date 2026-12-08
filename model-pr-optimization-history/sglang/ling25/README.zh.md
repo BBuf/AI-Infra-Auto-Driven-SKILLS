@@ -6,14 +6,14 @@
 | --- | --- |
 | `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
 | `docs/src/snippets/autoregressive/ling-25-1t-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123) |
-| `python/sglang/srt/models/bailing_moe_linear.py` | [#9744](https://github.com/sgl-project/sglang/pull/9744), [#18598](https://github.com/sgl-project/sglang/pull/18598), [#18793](https://github.com/sgl-project/sglang/pull/18793), [#21126](https://github.com/sgl-project/sglang/pull/21126), [#23732](https://github.com/sgl-project/sglang/pull/23732), [#23748](https://github.com/sgl-project/sglang/pull/23748), [#23837](https://github.com/sgl-project/sglang/pull/23837), [#23906](https://github.com/sgl-project/sglang/pull/23906), [#26474](https://github.com/sgl-project/sglang/pull/26474), [#26623](https://github.com/sgl-project/sglang/pull/26623), [#27116](https://github.com/sgl-project/sglang/pull/27116), [#27120](https://github.com/sgl-project/sglang/pull/27120), ... (67 total) |
+| `python/sglang/srt/models/bailing_moe_linear.py` | [#9744](https://github.com/sgl-project/sglang/pull/9744), [#18598](https://github.com/sgl-project/sglang/pull/18598), [#18793](https://github.com/sgl-project/sglang/pull/18793), [#21126](https://github.com/sgl-project/sglang/pull/21126), [#23732](https://github.com/sgl-project/sglang/pull/23732), [#23748](https://github.com/sgl-project/sglang/pull/23748), [#23837](https://github.com/sgl-project/sglang/pull/23837), [#23906](https://github.com/sgl-project/sglang/pull/23906), [#26474](https://github.com/sgl-project/sglang/pull/26474), [#26623](https://github.com/sgl-project/sglang/pull/26623), [#27116](https://github.com/sgl-project/sglang/pull/27116), [#27120](https://github.com/sgl-project/sglang/pull/27120), ... (68 total) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
-- git 追溯 PR 数: 70
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
+- git 追溯 PR 数: 71
 - 原文档显式引用补充 PR 数: 30
-- 当前文档总 PR 数: 100
+- 当前文档总 PR 数: 101
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -121,6 +121,7 @@
 | 2026-11-28 | [#52304](https://github.com/sgl-project/sglang/pull/52304) | merged | [Fix] awq: Match modules_to_not_convert against a fused layer's shards | `python/sglang/srt/models/bailing_moe_linear.py` |
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` |
 | 2026-12-07 | [#55842](https://github.com/sgl-project/sglang/pull/55842) | merged | [Refactor] layers: Move shared helpers out of model modules to their owners | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/bailing_moe_linear.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -3224,6 +3225,14 @@ diff -- python/sglang/srt/models/bailing_moe_linear.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/bailing_moe_linear.py` modified +3/-2
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #56084 - [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py
+
+- 状态/时间: merged / 2026-12-07T22:50:30Z
+
+加载器与模型实现以前通过 models 包取得权重名映射和自动加载器，现在统一从 model_loader.auto_loader 引入。应同时检查模块导入与使用重映射名称的权重加载。此次迁移本身不能用来估计服务速度变化。
+
+`from sglang.srt.model_loader.auto_loader import WeightsMapper` · [改动源码: `python/sglang/srt/layers/quantization/base_config.py`](https://github.com/sgl-project/sglang/blob/ff9b508f36b3d6ab5a26ec63e902e2a2389325a5/python/sglang/srt/layers/quantization/base_config.py) · [完整补丁 1,231 行，42 个文件，+290/−286](https://github.com/sgl-project/sglang/pull/56084/files)
 
 ## 补漏结论
 

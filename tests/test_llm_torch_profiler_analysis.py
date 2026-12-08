@@ -219,6 +219,23 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
             for all_traces in (False, True):
                 self.assertEqual(common.discover_trace_targets(root, all_traces)[0], [worker.resolve()])
 
+    def test_worker_and_merge_selection_is_per_stage_and_selected_pid(self):
+        common = sys.modules["profile_common"]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp).resolve()
+            original = root / "run-TP-0-EXTEND.trace.json"
+            original.write_text(json.dumps(kernel_trace()))
+            merges = []
+            for stage in ("EXTEND", "DECODE"):
+                path = root / f"merged-run-{stage}.trace.json"
+                event = {**duration_event("kernel", "compute", 10, 5), "pid": "[TP01] 1"}
+                path.write_text(json.dumps({"traceEvents": [event]}))
+                merges.append(path)
+            self.assertEqual(set(common.discover_trace_targets(root, False)[0]), {original, merges[1]})
+            self.assertEqual(set(common.discover_trace_targets(root, False, "[TP01]")[0]), set(merges))
+            with self.assertRaisesRegex(ValueError, "pid-substring"):
+                common.discover_trace_targets(root, False, "[TP09]")
+
     def test_nested_worker_in_latest_capture_is_selected_despite_frontend_exports(self):
         common = sys.modules["profile_common"]
         with tempfile.TemporaryDirectory() as tmp:
@@ -1370,3 +1387,18 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_qwen_kineto_framework_range_and_model_kernels():
+    module = load_module()
+    import profile_common
+    events = [{"cat":"cpu_op","name":"aten::slice"}] * 400
+    events += [{"cat":"user_annotation","name":"sglang.vlm.language_model_prefill"}]
+    assert profile_common.detect_framework_from_trace({"traceEvents":events}) == "sglang"
+    for name, category in [
+        ("void sglang::grouped_gemma_rmsnorm_kernel<2048l, true>", "norm"),
+        ("void sglang::hc_combine_kernel<4l, 2048l>", "hyperconnection"),
+        ("void moe::dev::routing::routingCustom::routingIndicesClusterKernel<x>", "router"),
+        ("_sparse_gqa_chunk_prefill", "attention"),
+    ]:
+        assert module.kernel_helpers.classify_kernel(name) == category

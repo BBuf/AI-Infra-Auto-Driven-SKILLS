@@ -361,3 +361,28 @@ def test_evidence_record_requires_the_pr_url_itself(tmp_path):
         handle.write(f'\n- Evidence: {PR_PAYLOAD["html_url"]}/files | state: merged | head: {"a" * 40} | limitation: example\n')
     findings = validator.validate_bundle(tmp_path, {"sgl-project/sglang"}, [])
     assert any("malformed evidence record" in message for message in findings)
+
+
+@pytest.mark.parametrize(("identifier", "verified", "valid"), [
+    ("registry.example:5000/sglang:release@sha256:" + "a" * 64, "yes (amd64)", True),
+    ("org/runtime@sha512:" + "b" * 128, "verified", True),
+    ("[2001:db8::1]:5000/infra/sglang_cuda:RC1@sha256:" + "a" * 64, "yes", True),
+    (":latest@sha256:" + "a" * 64, "yes", False),
+    ("/:@sha256:" + "b" * 64, "yes", False),
+    ("org/runtime:release", "pending", True),
+    ("org/runtime:release", "yes", False),
+    ("org/runtime@sha256:abcd", "passed", False),
+    ("sha256:" + "a" * 64, "true", False),
+])
+def test_release_lock_checks_identity_of_verified_images(tmp_path, identifier, verified, valid):
+    write_complete_bundle(tmp_path)
+    lock = tmp_path / "release-lock.md"
+    table = ("| Verified | Build/source relation | Artifact | Public identifier |\n"
+             "| --- | --- | --- | --- |\n"
+             f"| {verified} | Built from `{'a' * 40}` | Container image | `{identifier}` |\n"
+             "| yes | release | Weights | repository/model |\n")
+    lock.write_text(lock.read_text().replace("## Artifacts", "## Artifacts\n\n" + table))
+    findings = validator.validate_bundle(tmp_path, {"sgl-project/sglang"}, [])
+    assert (findings == []) == valid
+    if not valid:
+        assert len(findings) == 1 and "manifest digest" in findings[0]

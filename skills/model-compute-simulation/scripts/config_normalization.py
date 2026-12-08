@@ -23,6 +23,21 @@ def normalize_model_config(raw: dict) -> dict:
             or config.get("hybrid_override_pattern")
             or []
         )
+    if config.get("model_type") in ("gemma4_text", "gemma4_unified_text"):
+        config.setdefault("attention_type", "hybrid_swa_gqa")
+    if config.get("model_type") in ("qwen4_moe_text", "qwen4_text", "qwen4_exp_text"):
+        compressed = config.get("indexer_n_heads") is not None
+        config.setdefault(
+            "attention_type",
+            (
+                "hybrid_gated_delta_qsa"
+                if compressed
+                else "hybrid_gated_delta_gqa_qk_norm"
+            ),
+        )
+        config.setdefault("attn_output_gate", True)
+        if config.get("shared_expert_intermediate_size"):
+            config.setdefault("num_shared_experts", 1)
     if config.get("model_type") == "deepseek_v41_text":
         config.setdefault("attention_type", "csa_hca_v41")
     if config.get("model_type") in ("qwen3_5_text", "qwen3_5_moe_text"):
@@ -109,6 +124,10 @@ def profile_name(raw):
         "glm5_next_text": "glm5_next",
         "hy_v4": "hy_v4",
         "nemotron_h": "nemotron_h",
+        "qwen4_moe_text": "qwen4_exp",
+        "qwen4_text": "qwen4_exp",
+        "qwen4_moe": "qwen4_exp",
+        "qwen4": "qwen4_exp",
         "qwen4_exp": "qwen4_exp",
         "qwen4_exp_text": "qwen4_exp",
         "glm_moe_dsa": "mla_dsa",

@@ -8,7 +8,7 @@
 | `recipes/models/MiniMaxAI/MiniMax-M2.5.yaml` | 未匹配到收录的 PR |
 | `recipes/models/MiniMaxAI/MiniMax-M2.7.yaml` | 未匹配到收录的 PR |
 | `recipes/models/MiniMaxAI/MiniMax-M2.yaml` | 未匹配到收录的 PR |
-| `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml` | [#63236](https://github.com/vllm-project/vllm/pull/63236), [#63244](https://github.com/vllm-project/vllm/pull/63244), [#63257](https://github.com/vllm-project/vllm/pull/63257), [#63428](https://github.com/vllm-project/vllm/pull/63428), [#64108](https://github.com/vllm-project/vllm/pull/64108), [#64283](https://github.com/vllm-project/vllm/pull/64283), [#64284](https://github.com/vllm-project/vllm/pull/64284), [#64805](https://github.com/vllm-project/vllm/pull/64805), [#64821](https://github.com/vllm-project/vllm/pull/64821), [#64909](https://github.com/vllm-project/vllm/pull/64909), [#64910](https://github.com/vllm-project/vllm/pull/64910), [#65258](https://github.com/vllm-project/vllm/pull/65258), ... (25 total) |
+| `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml` | [#63236](https://github.com/vllm-project/vllm/pull/63236), [#63244](https://github.com/vllm-project/vllm/pull/63244), [#63257](https://github.com/vllm-project/vllm/pull/63257), [#63428](https://github.com/vllm-project/vllm/pull/63428), [#64108](https://github.com/vllm-project/vllm/pull/64108), [#64283](https://github.com/vllm-project/vllm/pull/64283), [#64284](https://github.com/vllm-project/vllm/pull/64284), [#64805](https://github.com/vllm-project/vllm/pull/64805), [#64821](https://github.com/vllm-project/vllm/pull/64821), [#64909](https://github.com/vllm-project/vllm/pull/64909), [#64910](https://github.com/vllm-project/vllm/pull/64910), [#65258](https://github.com/vllm-project/vllm/pull/65258), ... (26 total) |
 | `recipes/models/MiniMaxAI/MiniMax-M3.yaml` | [#62543](https://github.com/vllm-project/vllm/pull/62543), [#63163](https://github.com/vllm-project/vllm/pull/63163), [#63391](https://github.com/vllm-project/vllm/pull/63391), [#63394](https://github.com/vllm-project/vllm/pull/63394), [#63395](https://github.com/vllm-project/vllm/pull/63395), [#63407](https://github.com/vllm-project/vllm/pull/63407), [#63534](https://github.com/vllm-project/vllm/pull/63534), [#63868](https://github.com/vllm-project/vllm/pull/63868), [#64114](https://github.com/vllm-project/vllm/pull/64114) |
 | `rust/src/chat/tests/grammar_replay/MiniMax-M2.5.json` | 未匹配到收录的 PR |
 | `rust/src/chat/tests/grammar_replay/MiniMax-M2.5.txt` | 未匹配到收录的 PR |
@@ -72,14 +72,14 @@
 | `vllm/models/minimax_m3/amd/glue/carry.py` | 未匹配到收录的 PR |
 | `vllm/models/minimax_m3/amd/glue/decode.py` | 未匹配到收录的 PR |
 | `vllm/models/minimax_m3/amd/glue/kernel.py` | 未匹配到收录的 PR |
-| `vllm/models/minimax_m3/amd/glue/runtime.py` | [#67039](https://github.com/vllm-project/vllm/pull/67039) |
+| `vllm/models/minimax_m3/amd/glue/runtime.py` | [#67039](https://github.com/vllm-project/vllm/pull/67039), [#72521](https://github.com/vllm-project/vllm/pull/72521) |
 | `vllm/models/minimax_m3/amd/glue/shared.py` | [#68454](https://github.com/vllm-project/vllm/pull/68454) |
 | `vllm/models/minimax_m3/amd/glue/sp.py` | [#67039](https://github.com/vllm-project/vllm/pull/67039) |
 | `vllm/models/minimax_m3/amd/indexer_context_parallel.py` | [#57832](https://github.com/vllm-project/vllm/pull/57832), [#61813](https://github.com/vllm-project/vllm/pull/61813) |
 | `vllm/models/minimax_m3/amd/indexer_cp.py` | [#57909](https://github.com/vllm-project/vllm/pull/57909) |
 | `vllm/models/minimax_m3/amd/indexer_msa.py` | [#57909](https://github.com/vllm-project/vllm/pull/57909), [#61813](https://github.com/vllm-project/vllm/pull/61813), [#64448](https://github.com/vllm-project/vllm/pull/64448), [#66934](https://github.com/vllm-project/vllm/pull/66934) |
 | `vllm/models/minimax_m3/amd/indexer_nvfp4.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111), [#64448](https://github.com/vllm-project/vllm/pull/64448), [#65432](https://github.com/vllm-project/vllm/pull/65432), [#66934](https://github.com/vllm-project/vllm/pull/66934) |
-| `vllm/models/minimax_m3/amd/model.py` | [#45381](https://github.com/vllm-project/vllm/pull/45381), [#45810](https://github.com/vllm-project/vllm/pull/45810), [#45892](https://github.com/vllm-project/vllm/pull/45892), [#45896](https://github.com/vllm-project/vllm/pull/45896), [#46419](https://github.com/vllm-project/vllm/pull/46419), [#46474](https://github.com/vllm-project/vllm/pull/46474), [#46545](https://github.com/vllm-project/vllm/pull/46545), [#47269](https://github.com/vllm-project/vllm/pull/47269), [#47287](https://github.com/vllm-project/vllm/pull/47287), [#52664](https://github.com/vllm-project/vllm/pull/52664), [#52849](https://github.com/vllm-project/vllm/pull/52849), [#54535](https://github.com/vllm-project/vllm/pull/54535), ... (30 total) |
+| `vllm/models/minimax_m3/amd/model.py` | [#45381](https://github.com/vllm-project/vllm/pull/45381), [#45810](https://github.com/vllm-project/vllm/pull/45810), [#45892](https://github.com/vllm-project/vllm/pull/45892), [#45896](https://github.com/vllm-project/vllm/pull/45896), [#46419](https://github.com/vllm-project/vllm/pull/46419), [#46474](https://github.com/vllm-project/vllm/pull/46474), [#46545](https://github.com/vllm-project/vllm/pull/46545), [#47269](https://github.com/vllm-project/vllm/pull/47269), [#47287](https://github.com/vllm-project/vllm/pull/47287), [#52664](https://github.com/vllm-project/vllm/pull/52664), [#52849](https://github.com/vllm-project/vllm/pull/52849), [#54535](https://github.com/vllm-project/vllm/pull/54535), ... (31 total) |
 | `vllm/models/minimax_m3/amd/model_state.py` | [#62712](https://github.com/vllm-project/vllm/pull/62712) |
 | `vllm/models/minimax_m3/amd/mono/__init__.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111), [#66184](https://github.com/vllm-project/vllm/pull/66184) |
 | `vllm/models/minimax_m3/amd/mono/config.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111), [#69734](https://github.com/vllm-project/vllm/pull/69734) |
@@ -88,10 +88,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
-- git 追溯 PR 数: 161
+- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
+- git 追溯 PR 数: 164
 - 原文档显式引用补充 PR 数: 23
-- 当前文档总 PR 数: 184
+- 当前文档总 PR 数: 187
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -283,6 +283,9 @@
 | 2026-12-04 | [#69734](https://github.com/vllm-project/vllm/pull/69734) | merged | [ROCm][Perf][MiniMax-M3.1] Mono decode over the NVFP4 K/V and index caches | `vllm/models/minimax_m3/amd/mono/kernels/nvfp4.py`, `vllm/models/minimax_m3/amd/mono/kernels/pre_attn.py`, `vllm/models/minimax_m3/amd/mono/runner.py` |
 | 2026-12-05 | [#71959](https://github.com/vllm-project/vllm/pull/71959) | merged | [Bugfix] Honor --disable-custom-all-reduce in MiniMax fused MoE finalize | `tests/models/minimax_m3/test_finalize_allreduce_norm.py`, `vllm/models/minimax_m3/nvidia/ops/finalize_allreduce_norm.py` |
 | 2026-12-06 | [#71808](https://github.com/vllm-project/vllm/pull/71808) | merged | [Recipe][ROCm] MiniMax-M3.1-Flash: MI355X PD with native NVFP4 MoE decode | `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml` |
+| 2026-12-07 | [#72521](https://github.com/vllm-project/vllm/pull/72521) | merged | [Bugfix][ROCm][MiniMax-M3] Turn the glue paths off for packed MXFP4 shared experts | `vllm/models/minimax_m3/amd/glue/runtime.py` |
+| 2026-12-08 | [#70882](https://github.com/vllm-project/vllm/pull/70882) | merged | [ROCm] Support `nvfp4_per_token` quantization on MI350, used by default for `MiniMaxAI/MiniMaxM3.1-Flash` | `vllm/models/minimax_m3/amd/model.py`, `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml` |
+| 2026-12-08 | [#72131](https://github.com/vllm-project/vllm/pull/72131) | merged | [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5 | `vllm/models/minimax_m3/nvidia/model.py`, `vllm/models/step5/nvidia/model.py`, `vllm/models/deepseek_v32/nvidia/model.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -6493,38 +6496,6 @@ or vllm_config.parallel_config.disable_custom_all_reduce
 
 第三个文件 tests/models/minimax_m3/test_finalize_allreduce_norm.py 模拟支持 multicast 的 GPU 和 TP=4，检查显式关闭自定义 all-reduce 后会跳过融合实现。在真实设备上验证暂停与恢复需要相应的多卡环境。
 
-## PR #71959 - [Bugfix] Honor --disable-custom-all-reduce in MiniMax fused MoE finalize
-
-- 链接: https://github.com/vllm-project/vllm/pull/71959
-- 状态/时间: merged / 2026-12-05
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/minimax_m3/test_finalize_allreduce_norm.py`, `vllm/models/minimax_m3/nvidia/ops/finalize_allreduce_norm.py`；关联提交 `f5a4f7dd22f8`
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+43/-1，可读 patch 59 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `tests/models/minimax_m3/test_finalize_allreduce_norm.py` added +39/-0 (39 lines); hunks: -0,0 +1,39; symbols: test_disabled_custom_all_reduce_skips_fused_finalize，涉及 `test_disabled_custom_all_reduce_skips_fused_finalize`；`vllm/models/minimax_m3/nvidia/ops/finalize_allreduce_norm.py` modified +1/-0 (1 lines); hunks: -736,6 +736,7 @@ def supports_fused_moe_finalize(vllm_config: VllmConfig) ->...; symbols: supports_fused_moe_finalize，涉及 `supports_fused_moe_finalize`。
-- 代码 diff 细节:
-  - `tests/models/minimax_m3/test_finalize_allreduce_norm.py` added +39/-0 (39 lines); hunks: -0,0 +1,39; symbols: test_disabled_custom_all_reduce_skips_fused_finalize
-  - `vllm/models/minimax_m3/nvidia/ops/finalize_allreduce_norm.py` modified +1/-0 (1 lines); hunks: -736,6 +736,7 @@ def supports_fused_moe_finalize(vllm_config: VllmConfig) ->...; symbols: supports_fused_moe_finalize
-- 关键代码摘录:
-
-```diff
-diff -- tests/models/minimax_m3/test_finalize_allreduce_norm.py
-@@ -0,0 +1,39 @@
-+# SPDX-License-Identifier: Apache-2.0
-+# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
-+import pytest
-+import torch
-+from transformers import LlamaConfig
-+from tests.single_rank_group import SingleRankGroup
-diff -- vllm/models/minimax_m3/nvidia/ops/finalize_allreduce_norm.py
-@@ -736,6 +736,7 @@ def supports_fused_moe_finalize(vllm_config: VllmConfig) -> bool:
-+        or vllm_config.parallel_config.disable_custom_all_reduce
-```
-
-- 提取文件（未人工审阅）:
-  - tests: `tests/models/minimax_m3/test_finalize_allreduce_norm.py` added +39/-0
-  - runtime: `vllm/models/minimax_m3/nvidia/ops/finalize_allreduce_norm.py` modified +1/-0
-- 验证与风险: 选中的变更文件包含测试 `tests/models/minimax_m3/test_finalize_allreduce_norm.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
-
 ### PR #71808 - [Recipe][ROCm] MiniMax-M3.1-Flash: MI355X PD with native NVFP4 MoE decode
 
 - 链接: https://github.com/vllm-project/vllm/pull/71808
@@ -6544,6 +6515,30 @@ No textual patch was returned by GitHub for the selected changed files.
 - 提取文件（未人工审阅）:
   - docs: `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml` modified +62/-3
 - 验证与风险: 该 PR 主要落在文档/示例 `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #72521 - [Bugfix][ROCm][MiniMax-M3] Turn the glue paths off for packed MXFP4 shared experts
+
+- 状态/时间: merged / 2026-12-07T21:23:16Z
+
+AMD 共享专家快速路径原来仅看单元素所占字节，打包的 MXFP4 每字节含两个逻辑输入。现在还校验权重末维等于分片输入宽度，打包权重走回退。用相同路由输入分别核验打包权重与常规单字节权重的输出。
+
+`or lin.weight.shape[-1] != lin.input_size_per_partition` · [改动源码: `vllm/models/minimax_m3/amd/glue/runtime.py`](https://github.com/vllm-project/vllm/blob/33b69769d0bdad2d5204432302725057734842c6/vllm/models/minimax_m3/amd/glue/runtime.py) · [完整补丁 18 行，1 个文件，+5/−2](https://github.com/vllm-project/vllm/pull/72521/files)
+
+### PR #70882 - [ROCm] Support `nvfp4_per_token` quantization on MI350, used by default for `MiniMaxAI/MiniMaxM3.1-Flash`
+
+- 状态/时间: merged / 2026-12-08T00:02:17Z
+
+MiniMax M3.1-Flash 在 MI350 可选择逐 token NVFP4。ROCm 路径包含量化/反量化模拟并配置专门的 MoE 参数，测试涉及空行与比例张量的形状。应核查打包权重、scale 广播和稠密/共享/路由专家输出，性能数据需对应实际后端和硬件。
+
+`return ref_nvfp4_quant_dequant(x, global_scale, block_size=16)` · [改动源码: `vllm/model_executor/layers/quantization/utils/nvfp4_emulation_utils.py`](https://github.com/vllm-project/vllm/blob/353cd1da892febb63331415c4c1f1acc1e4aa654/vllm/model_executor/layers/quantization/utils/nvfp4_emulation_utils.py) · [完整补丁 2,202 行，19 个文件，+1423/−220](https://github.com/vllm-project/vllm/pull/70882/files)
+
+### PR #72131 - [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5
+
+- 状态/时间: merged / 2026-12-08T01:25:01Z
+
+PP 与序列并行同时启用时，后续流水级可能按错误的 token 行归属处理残差。多种 NVIDIA 模型实现调整分片位置与中间缓冲大小，在最终边界合并，辅助 hidden tap 也按此处理。应在 token 数需要填充并启用推测 tap 时对齐 PP/TP 输出。
+
+`packed = sp_all_gather(torch.cat(aux_hidden_states, dim=-1))` · [改动源码: `vllm/models/minimax_m3/nvidia/model.py`](https://github.com/vllm-project/vllm/blob/52c991bb36283d6303f00d8cbea034c57d0eb0ab/vllm/models/minimax_m3/nvidia/model.py) · [完整补丁 382 行，6 个文件，+73/−54](https://github.com/vllm-project/vllm/pull/72131/files)
 
 ## 补漏结论
 

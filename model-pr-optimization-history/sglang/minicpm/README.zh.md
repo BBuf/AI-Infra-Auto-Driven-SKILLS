@@ -51,7 +51,7 @@
 | `python/sglang/srt/models/minicpm3.py` | [#1305](https://github.com/sgl-project/sglang/pull/1305), [#1371](https://github.com/sgl-project/sglang/pull/1371), [#1392](https://github.com/sgl-project/sglang/pull/1392), [#1420](https://github.com/sgl-project/sglang/pull/1420), [#1447](https://github.com/sgl-project/sglang/pull/1447), [#1543](https://github.com/sgl-project/sglang/pull/1543), [#1596](https://github.com/sgl-project/sglang/pull/1596), [#1658](https://github.com/sgl-project/sglang/pull/1658), [#1856](https://github.com/sgl-project/sglang/pull/1856), [#2077](https://github.com/sgl-project/sglang/pull/2077), [#2215](https://github.com/sgl-project/sglang/pull/2215), [#2285](https://github.com/sgl-project/sglang/pull/2285), ... (34 total) |
 | `python/sglang/srt/models/minicpm5.py` | [#52071](https://github.com/sgl-project/sglang/pull/52071), [#55847](https://github.com/sgl-project/sglang/pull/55847) |
 | `python/sglang/srt/models/minicpmo.py` | [#3023](https://github.com/sgl-project/sglang/pull/3023), [#4754](https://github.com/sgl-project/sglang/pull/4754), [#4859](https://github.com/sgl-project/sglang/pull/4859), [#5349](https://github.com/sgl-project/sglang/pull/5349), [#5888](https://github.com/sgl-project/sglang/pull/5888), [#6187](https://github.com/sgl-project/sglang/pull/6187), [#6355](https://github.com/sgl-project/sglang/pull/6355), [#6603](https://github.com/sgl-project/sglang/pull/6603), [#7612](https://github.com/sgl-project/sglang/pull/7612), [#8075](https://github.com/sgl-project/sglang/pull/8075), [#8416](https://github.com/sgl-project/sglang/pull/8416), [#11479](https://github.com/sgl-project/sglang/pull/11479), ... (25 total) |
-| `python/sglang/srt/models/minicpmv.py` | [#2785](https://github.com/sgl-project/sglang/pull/2785), [#2975](https://github.com/sgl-project/sglang/pull/2975), [#2977](https://github.com/sgl-project/sglang/pull/2977), [#3023](https://github.com/sgl-project/sglang/pull/3023), [#3790](https://github.com/sgl-project/sglang/pull/3790), [#4229](https://github.com/sgl-project/sglang/pull/4229), [#4466](https://github.com/sgl-project/sglang/pull/4466), [#4661](https://github.com/sgl-project/sglang/pull/4661), [#4754](https://github.com/sgl-project/sglang/pull/4754), [#5764](https://github.com/sgl-project/sglang/pull/5764), [#5888](https://github.com/sgl-project/sglang/pull/5888), [#6494](https://github.com/sgl-project/sglang/pull/6494), ... (35 total) |
+| `python/sglang/srt/models/minicpmv.py` | [#2785](https://github.com/sgl-project/sglang/pull/2785), [#2975](https://github.com/sgl-project/sglang/pull/2975), [#2977](https://github.com/sgl-project/sglang/pull/2977), [#3023](https://github.com/sgl-project/sglang/pull/3023), [#3790](https://github.com/sgl-project/sglang/pull/3790), [#4229](https://github.com/sgl-project/sglang/pull/4229), [#4466](https://github.com/sgl-project/sglang/pull/4466), [#4661](https://github.com/sgl-project/sglang/pull/4661), [#4754](https://github.com/sgl-project/sglang/pull/4754), [#5764](https://github.com/sgl-project/sglang/pull/5764), [#5888](https://github.com/sgl-project/sglang/pull/5888), [#6494](https://github.com/sgl-project/sglang/pull/6494), ... (36 total) |
 | `python/sglang/srt/models/minicpmv_vit.py` | [#24013](https://github.com/sgl-project/sglang/pull/24013), [#24855](https://github.com/sgl-project/sglang/pull/24855), [#48781](https://github.com/sgl-project/sglang/pull/48781) |
 | `python/sglang/srt/multimodal/processors/minicpm.py` | [#5888](https://github.com/sgl-project/sglang/pull/5888), [#6003](https://github.com/sgl-project/sglang/pull/6003), [#7581](https://github.com/sgl-project/sglang/pull/7581), [#7629](https://github.com/sgl-project/sglang/pull/7629), [#7924](https://github.com/sgl-project/sglang/pull/7924), [#8075](https://github.com/sgl-project/sglang/pull/8075), [#8107](https://github.com/sgl-project/sglang/pull/8107), [#14644](https://github.com/sgl-project/sglang/pull/14644), [#15911](https://github.com/sgl-project/sglang/pull/15911), [#16152](https://github.com/sgl-project/sglang/pull/16152), [#19614](https://github.com/sgl-project/sglang/pull/19614), [#19749](https://github.com/sgl-project/sglang/pull/19749), ... (18 total) |
 | `python/sglang/srt/multimodal/processors/minicpmv4_6.py` | [#24751](https://github.com/sgl-project/sglang/pull/24751), [#24855](https://github.com/sgl-project/sglang/pull/24855), [#41993](https://github.com/sgl-project/sglang/pull/41993), [#47731](https://github.com/sgl-project/sglang/pull/47731) |
@@ -66,10 +66,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
-- git 追溯 PR 数: 166
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 166
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
+- git 追溯 PR 数: 167
+- 原文档显式引用补充 PR 数: 1
+- 当前文档总 PR 数: 168
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -147,6 +147,7 @@
 | 2026-02-01 | [#9610](https://github.com/sgl-project/sglang/pull/9610) | merged | [model] Support MiniCPM-V 4.5 | `python/sglang/srt/models/minicpmv.py` |
 | 2026-03-02 | [#16331](https://github.com/sgl-project/sglang/pull/16331) | merged | Piecewise Cuda Graph set default | `python/sglang/srt/models/minicpm3.py` |
 | 2026-03-04 | [#19614](https://github.com/sgl-project/sglang/pull/19614) | merged | [vlm][minicpm] support input formats of processor output and embedding | `python/sglang/srt/multimodal/processors/minicpm.py`, `python/sglang/srt/models/minicpmv.py`, `python/sglang/srt/models/minicpmo.py` |
+| 2026-03-13 | [#20476](https://github.com/sgl-project/sglang/pull/20476) | merged | Fix chunked prefill and KV cache leaks for streaming sessions | `test/registered/sessions/test_streaming_session_leak.py`, `python/sglang/srt/mem_cache/session_aware_cache.py`, `python/sglang/srt/mem_cache/memory_pool.py` |
 | 2026-03-18 | [#17784](https://github.com/sgl-project/sglang/pull/17784) | merged | Upgrade transformers==5.3.0 | `python/sglang/srt/models/minicpm.py`, `python/sglang/srt/models/minicpm3.py` |
 | 2026-03-26 | [#21135](https://github.com/sgl-project/sglang/pull/21135) | merged | fix: use get_rope_config() to support models without rope_parameters | `python/sglang/srt/models/minicpm.py`, `python/sglang/srt/models/minicpm3.py` |
 | 2026-03-29 | [#19749](https://github.com/sgl-project/sglang/pull/19749) | merged | [Feature] Optimizations for JPEG input on NVIDIA GPU | `python/sglang/srt/multimodal/processors/minicpm.py` |
@@ -243,6 +244,7 @@
 | 2026-12-06 | [#55790](https://github.com/sgl-project/sglang/pull/55790) | merged | [Refactor] qwen: Decide shared-expert fusion once per model | `python/sglang/srt/models/minicpmv.py` |
 | 2026-12-07 | [#55847](https://github.com/sgl-project/sglang/pull/55847) | merged | [Refactor] aiter: Decide whether AITER is on in one use_aiter() helper | `python/sglang/srt/models/minicpm5.py` |
 | 2026-12-07 | [#55849](https://github.com/sgl-project/sglang/pull/55849) | merged | [Fix] minicpmv: Fix MiniCPM-V 4.5 Resampler4_5 2D pos_embed swap and chat template enable_thinking handling | `test/registered/unit/models/test_minicpmv_resampler.py`, `python/sglang/srt/models/minicpmv.py` |
+| 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/minicpmv.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2259,6 +2261,14 @@ diff -- python/sglang/srt/models/minicpmo.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/multimodal/processors/minicpm.py` modified +147/-1; `python/sglang/srt/models/minicpmv.py` modified +17/-1; `python/sglang/srt/models/minicpmo.py` modified +5/-0
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/multimodal/processors/minicpm.py`, `python/sglang/srt/models/minicpmv.py`, `python/sglang/srt/models/minicpmo.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #20476 - Fix chunked prefill and KV cache leaks for streaming sessions
+
+- 状态/时间: merged / 2026-03-13T09:36:55Z
+
+分块 prefill 重试可能重复恢复流式会话前缀。补丁复制 KV 索引，并区分首轮的锁管理和已经占有槽位的后续轮次。内存池和泄漏测试覆盖中断、重试及后续轮次。这条历史关联来自共享会话管理。
+
+`req.prefix_indices = kv_indices.to(dtype=torch.int64, copy=True)` · [改动源码: `python/sglang/srt/mem_cache/session_aware_cache.py`](https://github.com/sgl-project/sglang/blob/b1246c50f8873bc1bd5fd4ad57dcabd707692795/python/sglang/srt/mem_cache/session_aware_cache.py) · [完整补丁 241 行，3 个文件，+198/−8](https://github.com/sgl-project/sglang/pull/20476/files)
 
 ### PR #17784 - Upgrade transformers==5.3.0
 
@@ -5620,6 +5630,14 @@ diff -- python/sglang/srt/models/minicpmv.py
   - tests: `test/registered/unit/models/test_minicpmv_resampler.py` added +84/-0
   - runtime: `python/sglang/srt/models/minicpmv.py` modified +2/-2
 - 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_minicpmv_resampler.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #56084 - [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py
+
+- 状态/时间: merged / 2026-12-07T22:50:30Z
+
+加载器与模型实现以前通过 models 包取得权重名映射和自动加载器，现在统一从 model_loader.auto_loader 引入。应同时检查模块导入与使用重映射名称的权重加载。此次迁移本身不能用来估计服务速度变化。
+
+`from sglang.srt.model_loader.auto_loader import WeightsMapper` · [改动源码: `python/sglang/srt/layers/quantization/base_config.py`](https://github.com/sgl-project/sglang/blob/ff9b508f36b3d6ab5a26ec63e902e2a2389325a5/python/sglang/srt/layers/quantization/base_config.py) · [完整补丁 1,231 行，42 个文件，+290/−286](https://github.com/sgl-project/sglang/pull/56084/files)
 
 ## 补漏结论
 

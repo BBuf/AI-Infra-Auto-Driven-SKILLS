@@ -108,16 +108,16 @@ Filter used in this pass: merged PRs whose titles or files matched `Kimi`, `kimi
 | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/gvr_topk_decode_regclus.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
 | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/paged_mqa_schedule.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
 | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/rubin_dsa_kernels.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
-| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/rubin_fp8_paged_mqa_logits.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
+| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/rubin_fp8_paged_mqa_logits.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660), [#23209](https://github.com/NVIDIA/TensorRT-LLM/pull/23209) |
 | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/rubin_idx_weights.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
 | ... | 1430 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d) on 2026-12-07
-- Git-traced PRs: 124
+- Git timeline checked through [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc) on 2026-12-08
+- Git-traced PRs: 126
 - Extra PRs preserved from existing docs: 8
-- Total PRs in this document: 132
+- Total PRs in this document: 134
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -257,6 +257,8 @@ Filter used in this pass: merged PRs whose titles or files matched `Kimi`, `kimi
 | 2026-12-04 | [#23350](https://github.com/NVIDIA/TensorRT-LLM/pull/23350) | merged | [None][test] Remove hard-coded Kimi K3 DSpark pytest timeout | `tests/integration/defs/accuracy/test_kimi3.py` |
 | 2026-12-04 | [#23243](https://github.com/NVIDIA/TensorRT-LLM/pull/23243) | merged | [None][perf] Make Kimi K3.1 large-bucket MegaMoE tactics opt-in | `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/ops/moe/test_modeling_v2_rubin_megamoe.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/ops/moe/rubin_megamoe.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/kernels/moe/rubin_megamoe.py` |
 | 2026-12-04 | [#23309](https://github.com/NVIDIA/TensorRT-LLM/pull/23309) | merged | [None][test] Replace Kimi K3 SM107 GSM8K entries with VR200 8k1k QA perf configs | `tests/unittest/_torch/modeling_v2/models/kimi_k3_vl/test_k3_sm107_routing.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/README.md`, `tests/scripts/perf/disaggregated/vr200_kimi-k3-nvfp4-dspark_accuracy_gsm8k_ctx16_dwdp16_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml` |
+| 2026-12-07 | [#23209](https://github.com/NVIDIA/TensorRT-LLM/pull/23209) | merged | [None][fix] Order all math warps' TMEM loads before the dealloc in the Kimi K3.1 Rubin paged MQA-logits kernel | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/rubin_fp8_paged_mqa_logits.py` |
+| 2026-12-07 | [#23210](https://github.com/NVIDIA/TensorRT-LLM/pull/23210) | merged | [None][fix] Acquire at cluster scope on the DSMEM mailbox waits of the Kimi K3.1 Rubin router and push GEMMs | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/moe/rubin_router_exact.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__tep8/kernels/spec/rubin_draft_gemm_push.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__tep8/kernels/moe/rubin_ull_push_gemm.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -4672,6 +4674,22 @@ diff -- tests/scripts/perf/disaggregated/vr200_kimi-k3-nvfp4-dspark_accuracy_gsm
   - tests: `tests/unittest/_torch/modeling_v2/models/kimi_k3_vl/test_k3_sm107_routing.py` modified +22/-13; `tests/scripts/perf/disaggregated/vr200_kimi-k3-nvfp4-dspark_accuracy_gsm8k_ctx16_dwdp16_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml` added +181/-0; `tests/scripts/perf/disaggregated/vr200_kimi-k3-nvfp4-dspark_8k1k_con256_ctx16_dwdp16_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml` renamed +46/-31; `tests/scripts/perf/disaggregated/vr200_kimi-k3-nvfp4-dspark_8k1k_con8_ctx16_dwdp16_gen1_helix8_moeep8_eplb0_dspark7_ccb-NIXL.yaml` renamed +46/-30; `tests/scripts/perf/disaggregated/vr200_kimi-k3-nvfp4-dspark_8k1k_con20_ctx16_dwdp16_gen1_helix8_moetp2ep4_eplb0_dspark5_ccb-NIXL.yaml` renamed +46/-29; `tests/scripts/perf/disaggregated/gb300_kimi-k3-fp4-nvfp4kv_8k1k_con512_ctx1_dep16_gen1_dep16_eplb0_mtp0_ccb-NIXL.yaml` modified +6/-0
   - runtime: `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/README.md` modified +11/-4
 - Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling_v2/models/kimi_k3_vl/test_k3_sm107_routing.py`, `tests/scripts/perf/disaggregated/vr200_kimi-k3-nvfp4-dspark_accuracy_gsm8k_ctx16_dwdp16_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml`, `tests/scripts/perf/disaggregated/vr200_kimi-k3-nvfp4-dspark_8k1k_con256_ctx16_dwdp16_gen1_dep16_eplb0_dspark5_ccb-NIXL.yaml`, `tests/scripts/perf/disaggregated/vr200_kimi-k3-nvfp4-dspark_8k1k_con8_ctx16_dwdp16_gen1_helix8_moeep8_eplb0_dspark7_ccb-NIXL.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23209 - [None][fix] Order all math warps' TMEM loads before the dealloc in the Kimi K3.1 Rubin paged MQA-logits kernel
+
+- Status/date: merged / 2026-12-07T17:03:39Z
+
+The Kimi K3.1 Rubin FP8 paged MQA-logits kernel let math warp zero release tensor memory while other math warps could still be loading its columns. Each math thread fences its asynchronous TMEM loads, then all 256 math threads rendezvous before deallocation. Validate repeated page shapes and logits on the SM107 specialization.
+
+`tmem_dealloc_barrier.arrive_and_wait()` · [Changed source: `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/rubin_fp8_paged_mqa_logits.py`](https://github.com/NVIDIA/TensorRT-LLM/blob/446547a9fb598edd1e16907cefb4a0fc888ac155/tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/rubin_fp8_paged_mqa_logits.py) · [Full patch, 32 lines, 1 files, +13/−1](https://github.com/NVIDIA/TensorRT-LLM/pull/23209/files)
+
+### PR #23210 - [None][fix] Acquire at cluster scope on the DSMEM mailbox waits of the Kimi K3.1 Rubin router and push GEMMs
+
+- Status/date: merged / 2026-12-07T17:03:39Z
+
+A router or push GEMM waiting on a DSMEM mailbox must acquire the payload at the scope used by the peer CTA's release. The Kimi Rubin router, target push GEMM and draft push GEMM poll cluster-scoped parity and acquire-fence shared cluster memory before consuming it. Stress both target and draft and compare repeated expert outputs.
+
+`prims.fence_sync_restrict(prims.MemOrder.ACQUIRE)` · [Changed source: `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/moe/rubin_router_exact.py`](https://github.com/NVIDIA/TensorRT-LLM/blob/1630830bc18bf952a77743fbdc3358b31adeb128/tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/moe/rubin_router_exact.py) · [Full patch, 114 lines, 3 files, +43/−3](https://github.com/NVIDIA/TensorRT-LLM/pull/23210/files)
 
 ## Gap-Closure Notes
 

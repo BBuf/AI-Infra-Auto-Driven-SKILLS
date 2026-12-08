@@ -24,7 +24,7 @@ executes the candidate before treating end-to-end tests as coverage.
    [MiniCPM-V 4.5 example](references/day0-contract.md#minicpm-v-45-release-and-repair)
    to separate visual-token parity from chat-template parity. For a release
    with consolidated Mistral shards, check both the parser and the loader
-   against the [native checkpoint inventory](references/day0-contract.md#mistral-large-4-native-checkpoint-layout).
+   against the [native checkpoint inventory](references/day0-contract.md#mistral-large-4-native-checkpoint-layout). For Qwen4-35B-A3B compare native prompt IDs, tool arguments, media placeholders and the selected speculative mode against the [Qwen4 release gates](references/day0-contract.md#qwen4-35b-a3b-release-gates).
 4. Read [evidence-audit.md](references/evidence-audit.md) before citing PRs.
 5. If any input is non-public, read
    [sanitization.md](references/sanitization.md) before writing public output.

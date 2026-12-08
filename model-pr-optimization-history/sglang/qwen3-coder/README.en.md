@@ -19,7 +19,7 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
 - Git-traced PRs: 32
 - Extra PRs preserved from existing docs: 30
 - Total PRs in this document: 62
@@ -395,17 +395,34 @@ diff -- test/srt/function_call/test_json_schema_constraint.py
 - Link: https://github.com/sgl-project/sglang/pull/13979
 - Status/date: open / 2025-11-26
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 3 files, +288/-171, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +288/-171, 521 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
 - Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `.github/workflows/nightly-test-nvidia.yml` modified +232/-170 (402 lines); `test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0 (53 lines); `test/nightly/nightly_utils.py` modified +3/-1 (4 lines).
+- Key implementation inventory (machine-extracted): `.github/workflows/nightly-test-nvidia.yml` modified +232/-170 (402 lines); hunks: -72,89 +72,118 @@ jobs:; -370,119 +399,152 @@ jobs:; `test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0 (53 lines); hunks: -0,0 +1,53; symbols: TestNightlyQwen3Coder480BPerformance, setUpClass, test_bench_one_batch, touching `TestNightlyQwen3Coder480BPerformance, setUpClass, test_bench_one_batch`; `test/nightly/nightly_utils.py` modified +3/-1 (4 lines); hunks: -211,6 +211,7 @@ def run_benchmark_for_model(; -228,6 +229,7 @@ def run_benchmark_for_model(; symbols: run_benchmark_for_model, touching `run_benchmark_for_model`.
 - Code diff details:
-  - `.github/workflows/nightly-test-nvidia.yml` modified +232/-170 (402 lines)
-  - `test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0 (53 lines)
-  - `test/nightly/nightly_utils.py` modified +3/-1 (4 lines)
+  - `.github/workflows/nightly-test-nvidia.yml` modified +232/-170 (402 lines); hunks: -72,89 +72,118 @@ jobs:; -370,119 +399,152 @@ jobs:
+  - `test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0 (53 lines); hunks: -0,0 +1,53; symbols: TestNightlyQwen3Coder480BPerformance, setUpClass, test_bench_one_batch
+  - `test/nightly/nightly_utils.py` modified +3/-1 (4 lines); hunks: -211,6 +211,7 @@ def run_benchmark_for_model(; -228,6 +229,7 @@ def run_benchmark_for_model(; symbols: run_benchmark_for_model
 - Key code excerpts:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- .github/workflows/nightly-test-nvidia.yml
+@@ -72,89 +72,118 @@ jobs:
+-      - name: Run test
+-        timeout-minutes: 30
+-        env:
+-          GPU_CONFIG: "8-gpu-h200"
+-        run: |
+-          cd test
+diff -- test/nightly/test_qwen3_coder_480b_perf.py
+@@ -0,0 +1,53 @@
++import unittest
++from nightly_utils import NightlyBenchmarkRunner
++from sglang.test.test_utils import DEFAULT_URL_FOR_TEST, _parse_int_list_env
++QWEN3_CODER_480B_MODEL_PATH = "Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8"
++PROFILE_DIR = "performance_profiles_qwen3_coder_480b"
++class TestNightlyQwen3Coder480BPerformance(unittest.TestCase):
+diff -- test/nightly/nightly_utils.py
+@@ -211,6 +211,7 @@ def run_benchmark_for_model(
 ```
 
 - Extracted files (not manually reviewed):
@@ -1388,16 +1405,31 @@ diff -- python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
 - Link: https://github.com/sgl-project/sglang/pull/13411
 - Status/date: closed / 2026-06-11
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 2 files, +155/-10, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +155/-10, 222 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
 - Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10 (145 lines); `test/per_commit/function_call/test_function_call_parser.py` modified +20/-0 (20 lines).
+- Key implementation inventory (machine-extracted): `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10 (145 lines); hunks: -17,15 +17,118; -84,6 +187,14 @@ def parse_streaming_increment(; symbols: _safe_val, _convert_param_value, Qwen3CoderDetector, parse_streaming_increment, touching `_safe_val, _convert_param_value, Qwen3CoderDetector`; `test/per_commit/function_call/test_function_call_parser.py` modified +20/-0 (20 lines); hunks: -1422,6 +1422,10 @@ def test_extract_tool_calls_type_conversion(self):; -1444,6 +1448,18 @@ def test_extract_tool_calls_type_conversion(self):; symbols: test_extract_tool_calls_type_conversion, test_parse_streaming_incremental, touching `test_extract_tool_calls_type_conversion, test_parse_streaming_incremental`.
 - Code diff details:
-  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10 (145 lines)
-  - `test/per_commit/function_call/test_function_call_parser.py` modified +20/-0 (20 lines)
+  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10 (145 lines); hunks: -17,15 +17,118; -84,6 +187,14 @@ def parse_streaming_increment(; symbols: _safe_val, _convert_param_value, Qwen3CoderDetector, parse_streaming_increment
+  - `test/per_commit/function_call/test_function_call_parser.py` modified +20/-0 (20 lines); hunks: -1422,6 +1422,10 @@ def test_extract_tool_calls_type_conversion(self):; -1444,6 +1448,18 @@ def test_extract_tool_calls_type_conversion(self):; symbols: test_extract_tool_calls_type_conversion, test_parse_streaming_incremental
 - Key code excerpts:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/function_call/qwen3_coder_detector.py
+@@ -17,15 +17,118 @@
+-def _safe_val(raw: str) -> Any:
+-    raw = html.unescape(raw.strip())
+-    try:
+-        return json.loads(raw)
+-    except Exception:
++def _convert_param_value(
+diff -- test/per_commit/function_call/test_function_call_parser.py
+@@ -1422,6 +1422,10 @@ def test_extract_tool_calls_type_conversion(self):
++                        "str_param_int_content": {"type": "string"},
++                        "str_param_float_content": {"type": "string"},
++                        "str_param_bool_content": {"type": "string"},
++                        "str_param_obj_content": {"type": "string"},
+@@ -1444,6 +1448,18 @@ def test_extract_tool_calls_type_conversion(self):
++<parameter=str_param_int_content>
 ```
 
 - Extracted files (not manually reviewed):
@@ -1713,15 +1745,22 @@ diff -- python/sglang/srt/function_call/qwen3_coder_detector.py
 - Link: https://github.com/sgl-project/sglang/pull/21829
 - Status/date: closed / 2026-09-02
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 1 files, +143/-0, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +143/-0, 171 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
 - Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0 (143 lines).
+- Key implementation inventory (machine-extracted): `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0 (143 lines); hunks: -54,6 +54,13 @@ def __init__(self):; -169,6 +176,54 @@ def _convert_param_value(; symbols: __init__, has_tool_call, _convert_param_value, _should_stream_param, touching `__init__, has_tool_call, _convert_param_value`.
 - Code diff details:
-  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0 (143 lines)
+  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0 (143 lines); hunks: -54,6 +54,13 @@ def __init__(self):; -169,6 +176,54 @@ def _convert_param_value(; symbols: __init__, has_tool_call, _convert_param_value, _should_stream_param
 - Key code excerpts:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/function_call/qwen3_coder_detector.py
+@@ -54,6 +54,13 @@ def __init__(self):
++        # Incremental parameter streaming state
++        # When a string parameter value is very long (e.g. code), we stream it
++        # incrementally instead of waiting for the complete </parameter> tag.
++        self._streaming_param_active: bool = False
++        self._streaming_param_emitted: int = 0  # chars processed in rest_of_slice
++        self._streaming_param_leading_checked: bool = False
 ```
 
 - Extracted files (not manually reviewed):

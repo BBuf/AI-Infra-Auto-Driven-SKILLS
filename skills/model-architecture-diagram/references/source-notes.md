@@ -66,3 +66,19 @@ DeepSeek V4.1, Hy4, GLM-5.3-Flash, Inkling, Step-3.7, dots3, MiniMax-M3,
 Ling3 and GigaChat3.5 remain unindexed: inspected public images were
 benchmarks/training figures or absent. A runtime family alias is not enough to
 reuse a nearby architecture image.
+
+
+## Multimodal checkpoint figures
+
+The [Qwen4 release guide](https://github.com/huggingface/blog/blob/fd5da82198e2367fbc1e8173683aeb6e2478ac7b/qwen4.md) publishes the 35B-A3B figure. The [released config](https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/e45bb9529f2e6c3f4c2c91984926a3e1619f296d/config.json) confirms the 40 decoder layers, attention interval four, and top-eight routing across 256 experts. The Hub bucket asset is mutable. Its checked PNG was 2945 × 2319, SHA-256 `b59dc4a0c1352f408f3fc14014648a2791bfce58dbcf14081614a48255c4e594`. The experimental Flash-Next entry keeps its own diagram.
+
+| Model | What to check in the original |
+| --- | --- |
+| Janus | Janus semantic and image-token encoders. [Figure 2](https://arxiv.org/abs/2410.13848v1) |
+| Janus-Pro | Janus-Pro understanding and generation paths. [Figure 3](https://arxiv.org/abs/2501.17811v1) |
+| JanusFlow | JanusFlow autoregressive understanding and rectified-flow generation. [Figure 2](https://arxiv.org/abs/2411.07975v1) |
+| DeepSeek-VL2 | DeepSeek-VL2 dynamic image tiling and MoE language decoder. [Figure 2](https://arxiv.org/abs/2412.10302v1) |
+| Qwen2.5-VL | Qwen2.5-VL vision encoder and language decoder. [Figure 1](https://arxiv.org/abs/2502.13923v1) |
+| Qwen2.5-Omni | Qwen2.5-Omni Thinker, Talker and streaming speech decoder. [Figure 2](https://arxiv.org/abs/2503.20215v1) |
+| Nemotron 3 Nano Omni | Nemotron 3 Nano Omni audio and video paths into the hybrid MoE decoder. [Figure 1](https://arxiv.org/abs/2604.24954v1) |
+| DeepSeek-V2 | DeepSeek-V2 MLA and DeepSeekMoE decoder. [Official repository](https://github.com/deepseek-ai/DeepSeek-V2/tree/ec98ee3cbffc32104cd55dba8af884b3d772602a) |

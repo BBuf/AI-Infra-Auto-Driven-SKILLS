@@ -117,7 +117,7 @@ Filter used in this pass: merged PRs whose titles or files matched `Kimi`, `kimi
 
 ## PR Coverage Summary
 
-- Git timeline checked through [e6bbb65f5755](https://github.com/lightseekorg/tokenspeed/commit/e6bbb65f57557b0b456a68c3ff83b449392a1997) on 2026-12-07
+- Git timeline checked through [8573652c428e](https://github.com/lightseekorg/tokenspeed/commit/8573652c428e41d8c5c735fe502534092c20108c) on 2026-12-08
 - Git-traced PRs: 167
 - Extra PRs preserved from existing docs: 31
 - Total PRs in this document: 198

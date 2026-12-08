@@ -44,14 +44,14 @@
 | `vllm/models/nemotron_shortcut/nvidia/sdsa/kv_cache_grouping.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
 | `vllm/models/nemotron_shortcut/nvidia/sdsa/mask.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
 | `vllm/models/nemotron_shortcut/nvidia/sdsa/prefill.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#69738](https://github.com/vllm-project/vllm/pull/69738), [#71276](https://github.com/vllm-project/vllm/pull/71276), [#72213](https://github.com/vllm-project/vllm/pull/72213) |
-| `vllm/models/nemotron_shortcut/nvidia/vision.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#69642](https://github.com/vllm-project/vllm/pull/69642), [#71333](https://github.com/vllm-project/vllm/pull/71333) |
+| `vllm/models/nemotron_shortcut/nvidia/vision.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#69642](https://github.com/vllm-project/vllm/pull/69642), [#71333](https://github.com/vllm-project/vllm/pull/71333), [#71846](https://github.com/vllm-project/vllm/pull/71846) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea1e6f65f2fe](https://github.com/vllm-project/vllm/commit/ea1e6f65f2fec8acafa150f4bea697fbee75bb61)（2026-12-08）
-- git 追溯 PR 数: 13
+- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
+- git 追溯 PR 数: 14
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 13
+- 当前文档总 PR 数: 14
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -72,6 +72,7 @@
 | 2026-12-07 | [#71540](https://github.com/vllm-project/vllm/pull/71540) | merged | [Bugfix][Model] Track Nemotron Shortcut expert refits | `tests/models/nemotron_shortcut/moe/test_moe.py`, `vllm/models/nemotron_shortcut/nvidia/moe/layer.py` |
 | 2026-12-07 | [#71541](https://github.com/vllm-project/vllm/pull/71541) | merged | [Bugfix][Model] Preserve Nemotron Shortcut MXFP8 scale addresses | `tests/models/nemotron_shortcut/moe/test_kernels.py`, `vllm/models/nemotron_shortcut/nvidia/moe/flashinfer.py` |
 | 2026-12-07 | [#72213](https://github.com/vllm-project/vllm/pull/72213) | merged | [Spec Decode][Nemotron Shortcut] Reuse SDSA indices across MTP drafts | `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py`, `vllm/models/nemotron_shortcut/nvidia/sdsa/attention.py`, `tests/models/nemotron_shortcut/test_sdsa_engine.py` |
+| 2026-12-08 | [#71846](https://github.com/vllm-project/vllm/pull/71846) | merged | [Misc] Raise the minimum Transformers version to 5.18.0 | `vllm/models/nemotron_shortcut/nvidia/vision.py`, `vllm/model_executor/models/llava_onevision.py`, `tests/models/multimodal/processing/test_llava_onevision.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -429,6 +430,14 @@ tl.store(indices + slot, position)
 ```
 
 启用补入草稿键后，新因果位置优先填入 −1 空位，满时替换最小逻辑位置；已存在的键保留原位。已审阅 model.py 的投影分支、MTP 配置、prefill.py 的逻辑 top-k 保存，以及 attention.py 的更新。后端测试覆盖融合与非融合 prefill 及不等长 query，整模测试比较关闭共享、冻结选择、补入新键三种模式。上游 SPEED Bench 按数据子集报告接受长度，条件为 DL7、k=2048、温度 1、并发 32。CPU 配置测试与前序 PR 的 GPU 数据来自不同修订。[完整 diff，共 752 行，七个文件，+463/−18](https://github.com/vllm-project/vllm/pull/72213/files) · [选择与 KV 更新](https://github.com/vllm-project/vllm/blob/ea1e6f65f2fec8acafa150f4bea697fbee75bb61/vllm/models/nemotron_shortcut/nvidia/sdsa/attention.py#L83-L191) · [上游测量](https://github.com/vllm-project/vllm/pull/72213)。
+
+### PR #71846 - [Misc] Raise the minimum Transformers version to 5.18.0
+
+- 状态/时间: merged / 2026-12-08T01:03:45Z
+
+Transformers 最低版本升至 5.18，模型配置约定随之调整，其中包括 indexed_attention 层类型。启动行为变更时，先在实际安装版本与检查点上验证稀疏层及 MTP 配置解析，再检查内核。该依赖变化影响多个家族。
+
+`SPARSE_ATTENTION = "indexed_attention"` · [改动源码: `vllm/models/hy_v4_flash/configs.py`](https://github.com/vllm-project/vllm/blob/bc6b89ad68217d7efa9e9a59631aebc1a04464a5/vllm/models/hy_v4_flash/configs.py) · [完整补丁 647 行，28 个文件，+38/−148](https://github.com/vllm-project/vllm/pull/71846/files)
 
 ## 补漏结论
 

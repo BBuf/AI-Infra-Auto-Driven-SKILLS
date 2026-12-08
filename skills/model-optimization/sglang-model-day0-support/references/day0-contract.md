@@ -6,6 +6,8 @@
 - [Capability Taxonomy](#capability-taxonomy)
 - [Evidence Classes](#evidence-classes)
 - [Seven Gates](#seven-gates)
+- [Qwen4-35B-A3B release gates](#qwen4-35b-a3b-release-gates)
+- [Container artifacts](#container-artifacts)
 - [MiniCPM-V 4.5 release and repair](#minicpm-v-45-release-and-repair)
 - [Qwen3-VL-Reranker-2B](#qwen3-vl-reranker-2b)
 - [PR DAG Rules](#pr-dag-rules)
@@ -149,7 +151,7 @@ In the bundle's Source Revisions table, use full Git commit IDs for
 GitHub and Hugging Face repositories. The offline validator checks that
 column for repository URLs, GitHub raw file downloads and GitHub Contents API URLs. A file link with a pinned commit must agree with the revision column. Check that each commit
 exists in its repository and that the running server consumed it. Narrative
-locks, package versions and image digests need their own verification.
+locks and package versions need their own verification. For a verified image row, supply the named manifest digest and record the platform selected by your runtime. See [container evidence](#container-artifacts).
 
 A separate draft checkpoint has its own release cut. For example, the Muse
 Spark Open cookbook selects the external DFlash2 draft. With a remote draft
@@ -230,6 +232,29 @@ results bound to their exact revision, hardware, and workload.
 Lock public source, images, dependencies, cookbook, CI, limitations, support
 owners, and the post-Day-0 ledger. Re-run the public-evidence and sanitization
 checks on the final diff.
+
+## Qwen4-35B-A3B release gates
+
+Use the checkpoint's native config, tokenizer and media processor for this lane. The 35B BF16 and FP8 releases have a vision encoder, 40 decoder layers, PLE on layer 2 and ten sparse-attention layers. SGLang normalizes `qwen4_moe` to `qwen4_exp` and preserves `source_model_type` in the text config. Check the routed expert count and per-token top-k (256 and 8), vision config, and attention schedule after normalization. A plain `qwen4` dense config takes the same runtime architecture name. [BF16 checkpoint](https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/e45bb9529f2e6c3f4c2c91984926a3e1619f296d/config.json) · [FP8 checkpoint](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/blob/aeea6b313e3ce2b4df043194bcb0aa3a5a25ec9c/config.json) · [SGLang config conversion](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/configs/qwen4_exp.py#L204-L230).
+
+| Boundary | Release check |
+| --- | --- |
+| Prompt tokens | Replay the vendor's documented user prompt containing the literal text `<think>`. Its 36 prompt IDs at high reasoning effort end in one control ID 248068. The user-typed spelling is ordinary BPE text. With effort off the assistant prefix ends in 248068, 248069. Retain and compare token IDs across the actual client and server path. |
+| Generated output | Submit a plain answer, a typed tool argument, and a response ending in a partial tool block. Compare reasoning, visible content and parsed arguments independently in streaming and buffered mode. Include tool-result ordering and image placeholders when using the compatibility Jinja route. |
+| Speculation | Start with the published base decode recipe for the chosen GPU and precision. Record NEXTN and external DFlash2 as separate lanes. The cookbook documents a hidden-state capture requirement for DFlash2 and a BF16 target KV cache for that draft. |
+| Multimodal | Keep the structured media items until the native processor creates placeholders. Compare an actual image/text request with the text-only lane and with the published processor's media-token positions. |
+
+[Vendor token oracle, examples and compatibility limits](https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/e45bb9529f2e6c3f4c2c91984926a3e1619f296d/README-tokenizer.md) · [Reasoning parser](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/parser/reasoning_parser.py#L630-L660) · [Tool handling](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/function_call/qwen4_detector.py) · [Serving recipes](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/docs/src/snippets/configs/Qwen/qwen4.jsx).
+
+## Container artifacts
+
+Resolve the exact image tag at the time of validation. Record the registry digest of the returned manifest or multi-platform index; for an index, also identify the selected OS/architecture and its child manifest. For example, the public `lmsysorg/sglang:qwen4` index inspected on 2026-12-08 had digest `sha256:a574b8c4d271459718a64f9dacd5ba373fcd4e75ee99770abeab4203557eccbd`; the Linux/amd64 child was `sha256:1a2931d9cb1e2815cc08b05b9c92a83a0e319ccf9519514dc31ccb2affc8165f`. Keep the image ID from the machine that actually ran the test as separate evidence. A later tag lookup cannot establish which image an older run used.
+
+```bash
+docker buildx imagetools inspect lmsysorg/sglang:qwen4
+```
+
+The offline bundle validator checks the digest format in verified image rows. A fresh registry lookup and a digest match on the running workload establish provenance. [OCI descriptors](https://github.com/opencontainers/image-spec/blob/4feed4a6674e59d301b9294f187ac46acb2de99f/descriptor.md) · [Distribution manifest API](https://github.com/opencontainers/distribution-spec/blob/97274622c11112caa21efb8c52acca3c6b8fa7f1/spec.md#pulling-manifests).
 
 ## MiniCPM-V 4.5 release and repair
 

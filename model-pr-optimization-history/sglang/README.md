@@ -1,6 +1,6 @@
 # SGLang Model PR Optimization History
 
-Refresh: `2026-12-07`. Source head: `sgl-project/sglang@ea9480eae519053b52b1182932544ef16e4d2a56`.
+Refresh: `2026-12-08`. Source head: `sgl-project/sglang@1e14b05c174142c087e2c88ffc2545c8e673112c`.
 
 Current model families:
 
@@ -60,6 +60,7 @@ Current model families:
 - [Qwen3.5](qwen35/README.en.md) · [中文](qwen35/README.zh.md)
 - [Qwen3.6](qwen36/README.en.md) · [中文](qwen36/README.zh.md)
 - [Qwen3.8](qwen38/README.en.md) · [中文](qwen38/README.zh.md)
+- [Qwen4-35B-A3B release and serving protocols](qwen4/README.en.md) · [中文](qwen4/README.zh.md)
 - [Qwen4-Exp (Qwen3.8-Flash-Next)](qwen4-exp/README.en.md) · [中文](qwen4-exp/README.zh.md)
 - [Ring 2.5](ring25/README.en.md) · [中文](ring25/README.zh.md)
 - [Step 3.5](step35/README.en.md) · [中文](step35/README.zh.md)

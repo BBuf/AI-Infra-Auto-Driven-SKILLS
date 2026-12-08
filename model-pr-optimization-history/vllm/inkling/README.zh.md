@@ -88,7 +88,7 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
 - git 追溯 PR 数: 51
 - 原文档显式引用补充 PR 数: 1
 - 当前文档总 PR 数: 52
@@ -1940,43 +1940,6 @@ if config.loop_share_cache and config.num_loop_passes > 1:
 ```
 
 另一份改动是 tests/models/inkling2/test_model.py。test_loop_shared_cache_warning 覆盖切块预算、关闭 chunked prefill、单轮及独立缓存等组合。对照 trace 时，应记录 loop_num_passes、loop_share_cache、切块方式和缓存命中情况。
-
-## PR #71190 - [Inkling2] Warn when sharing KV across loop passes
-
-- 链接: https://github.com/vllm-project/vllm/pull/71190
-- 状态/时间: merged / 2026-12-03
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/inkling2/test_model.py`, `vllm/models/inkling2/nvidia/loop.py`；关联提交 `1d25624707da`
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+94/-7，可读 patch 224 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `tests/models/inkling2/test_model.py` modified +81/-5 (86 lines); hunks: -4,6 +4,7; -20,12 +21,14; symbols: _tiny_looped_llm, _prompt_logprobs，涉及 `_tiny_looped_llm, _prompt_logprobs`；`vllm/models/inkling2/nvidia/loop.py` modified +13/-2 (15 lines); hunks: -4,8 +4,9; -18,6 +19,7; symbols: __init__，涉及 `__init__`。
-- 代码 diff 细节:
-  - `tests/models/inkling2/test_model.py` modified +81/-5 (86 lines); hunks: -4,6 +4,7; -20,12 +21,14; symbols: _tiny_looped_llm, _prompt_logprobs
-  - `vllm/models/inkling2/nvidia/loop.py` modified +13/-2 (15 lines); hunks: -4,8 +4,9; -18,6 +19,7; symbols: __init__
-- 关键代码摘录:
-
-```diff
-diff -- tests/models/inkling2/test_model.py
-@@ -4,6 +4,7 @@
-+import logging
-@@ -20,12 +21,14 @@
--if not (
-+_HOPPER_OR_BLACKWELL = (
--):
--    pytest.skip("Inkling2 requires Hopper or Blackwell", allow_module_level=True)
-diff -- vllm/models/inkling2/nvidia/loop.py
-@@ -4,8 +4,9 @@
--the last pass's state. Each pass of a core layer has its own KV and
--conv-state caches. In passes after the first, every core sublayer input
-+the last pass's state. By default, each pass has its own KV and conv-state
-+caches. With `loop_share_cache=True`, chunked prefill and prefix-cache hits
-+can affect logprobs. In passes after the first, each core sublayer input
-@@ -18,6 +19,7 @@
-```
-
-- 提取文件（未人工审阅）:
-  - tests: `tests/models/inkling2/test_model.py` modified +81/-5
-  - runtime: `vllm/models/inkling2/nvidia/loop.py` modified +13/-2
-- 验证与风险: 选中的变更文件包含测试 `tests/models/inkling2/test_model.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #67685 - [ROCm][Model] Add Inkling 2 Small support on ROCm
 

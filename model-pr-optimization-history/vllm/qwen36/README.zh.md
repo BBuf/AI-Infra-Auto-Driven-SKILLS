@@ -6,15 +6,15 @@
 | --- | --- |
 | `recipes/models/Qwen/Qwen3.6-27B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#63830](https://github.com/vllm-project/vllm/pull/63830), [#65044](https://github.com/vllm-project/vllm/pull/65044), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#68110](https://github.com/vllm-project/vllm/pull/68110), [#68901](https://github.com/vllm-project/vllm/pull/68901) |
 | `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#63830](https://github.com/vllm-project/vllm/pull/63830), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#68901](https://github.com/vllm-project/vllm/pull/68901) |
-| `tests/evals/gsm8k/configs/humming/Qwen3.6-35B-A3B-NVFP4-humming.yaml` | [#41652](https://github.com/vllm-project/vllm/pull/41652) |
+| `tests/evals/gsm8k/configs/humming/Qwen3.6-35B-A3B-NVFP4-humming.yaml` | [#41652](https://github.com/vllm-project/vllm/pull/41652), [#71856](https://github.com/vllm-project/vllm/pull/71856) |
 | `tests/lora/test_qwen36_moe_lora.py` | [#42242](https://github.com/vllm-project/vllm/pull/42242), [#67964](https://github.com/vllm-project/vllm/pull/67964), [#68884](https://github.com/vllm-project/vllm/pull/68884) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
-- git 追溯 PR 数: 10
+- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
+- git 追溯 PR 数: 11
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 10
+- 当前文档总 PR 数: 11
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -32,6 +32,7 @@
 | 2026-11-20 | [#63830](https://github.com/vllm-project/vllm/pull/63830) | merged | [Core][Mamba] Remove mamba_cache_mode | `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml`, `vllm/model_executor/models/config.py` |
 | 2026-11-23 | [#68884](https://github.com/vllm-project/vllm/pull/68884) | merged | [CI] Use test runner for sampling and LoRA tests | `tests/lora/test_qwen36_moe_lora.py` |
 | 2026-11-24 | [#68901](https://github.com/vllm-project/vllm/pull/68901) | merged | [Recipes][XPU] Add validated 8192-token context defaults for some Qwen, Nemotron-3-Nano, and GPT-OSS models on Arc Pro B60/B70 | `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` |
+| 2026-12-07 | [#71856](https://github.com/vllm-project/vllm/pull/71856) | merged | [CI] Fix silently skipped Buildkite jobs and right-size mithril-h100-pool steps | `tests/evals/gsm8k/configs/humming/Qwen3.6-35B-A3B-NVFP4-humming.yaml`, `.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8-rocm.yaml`, `vllm/model_executor/layers/attention/mla_attention.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -360,6 +361,14 @@ No textual patch was returned by GitHub for the selected changed files.
 - 提取文件（未人工审阅）:
   - docs: `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +8/-0; `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` modified +8/-0
 - 验证与风险: 该 PR 主要落在文档/示例 `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #71856 - [CI] Fix silently skipped Buildkite jobs and right-size mithril-h100-pool steps
+
+- 状态/时间: merged / 2026-12-07T20:47:58Z
+
+Buildkite 修改路径过滤以恢复漏跑任务，并调整部分评测所用 H100 worker 资源。矩阵里的模型配置包含 few-shot 数和长度等评测输入。应先核对作业选择规则和实际运行结果，再引用这次更新作为精度依据。
+
+`num_fewshot: 5` · [改动源码: `.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8-rocm.yaml`](https://github.com/vllm-project/vllm/blob/ad1d7b40531aad1947864300a96edcfa13918985/.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8-rocm.yaml) · [完整补丁 2,472 行，59 个文件，+1034/−176](https://github.com/vllm-project/vllm/pull/71856/files)
 
 ## 补漏结论
 

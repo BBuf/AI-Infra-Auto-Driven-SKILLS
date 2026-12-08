@@ -20,7 +20,7 @@ The checkpoint can use ModelOpt NVFP4 for the experts while the router still rea
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
 - Git-traced PRs: 12
 - Extra PRs preserved from existing docs: 0
 - Total PRs in this document: 12

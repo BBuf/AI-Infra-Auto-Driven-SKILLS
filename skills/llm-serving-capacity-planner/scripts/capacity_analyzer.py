@@ -207,7 +207,7 @@ class ModelConfig:
     num_attention_heads: int = 0
     num_key_value_heads: int = 0
     head_dim: int = 0
-    attention_type: str = "gqa"  # "gqa", "mla", "csa_hca"
+    attention_type: str = "gqa"
     # MLA specific
     kv_lora_rank: int = 0  # compressed KV latent (distinct from query LoRA)
     qk_rope_head_dim: int = 0
@@ -218,8 +218,10 @@ class ModelConfig:
     moe: bool = False
     num_experts: int = 0
     num_experts_per_tok: int = 0
-    # Qwen3-Next/3.5 GDN layers keep recurrent state per slot.
+    # Hybrid GDN layers keep recurrent state per slot.
     full_attention_layers: Optional[int] = None
+    qsa_indexer_budget: Optional[int] = None
+    qsa_compress_ratio: Optional[int] = None
 
 
 # ---------------------------------------------------------------------------
@@ -540,6 +542,7 @@ class ParsedLog:
     """All extracted data from a serving log."""
 
     server_args: Optional[ServerArgs] = None
+    sglang_worker: Optional[str] = None
     kv_page_size: Optional[int] = None
     checkpoints: List[MemCheckpoint] = field(default_factory=list)
     memory_profilings: List[MemoryProfiling] = field(default_factory=list)
@@ -549,6 +552,7 @@ class ParsedLog:
     weight_allocations: Dict[int, float] = field(default_factory=dict)
     kv_allocations: Dict[int, float] = field(default_factory=dict)
     kv_storage_dtypes: dict[int, set[str]] = field(default_factory=dict)
+    qsa_indexer_dtypes: dict[int, tuple[str, str]] = field(default_factory=dict)
     mamba_allocations: Dict[int, float] = field(default_factory=dict)
     gdn_ring_allocations: Dict[int, float] = field(default_factory=dict)
     post_capture_allocations: Dict[int, float] = field(default_factory=dict)
@@ -573,8 +577,23 @@ def vllm_worker_tp(worker: str) -> int:
     return int(match[1]) if match else 0
 
 
+# The scheduler prints the parallel coordinates at the end of its logger prefix.
+SGLANG_COORD = r"(?:DP|PP|ATTN_CP|MOE_DP|TP|EP)\d+"
+SGLANG_WORKER = re.compile(
+    rf"(?:\[|[ \t])({SGLANG_COORD}(?:[ \t]+{SGLANG_COORD})*)(?:[ \t]+PID\d+)?\]"
+)
+
+
+def sglang_capacity_group(worker: str) -> tuple[str, ...]:
+    # The scheduler logs capacity on TP0 of each pipeline stage and replica.
+    return tuple(axis for axis in worker.split() if axis.startswith(("DP", "PP")))
+
+
 def parse_log(
-    text: str, target_rank: int = 0, vllm_worker: Optional[str] = None
+    text: str,
+    target_rank: int = 0,
+    vllm_worker: Optional[str] = None,
+    sglang_worker: Optional[str] = None,
 ) -> ParsedLog:
     """Parse an entire serving log and extract all memory-related data points."""
     result = ParsedLog()
@@ -589,7 +608,39 @@ def parse_log(
     if selected:
         result.vllm.worker = selected[0]
 
+    coordinates = {" ".join(match[1].split()) for match in SGLANG_WORKER.finditer(text)}
+    matching = [name for name in coordinates if _tp_rank(name) == target_rank]
+    if sglang_worker:
+        matching = [sglang_worker] if sglang_worker in coordinates else []
+    has_parallel_coordinates = any(
+        axis.startswith(("DP", "PP", "MOE_DP", "ATTN_CP", "EP"))
+        for worker in coordinates
+        for axis in worker.split()
+    )
+    scoped = bool(sglang_worker or has_parallel_coordinates)
+    if len(matching) > 1 or (scoped and not matching):
+        raise ValueError(
+            "Select one SGLang worker with --sglang-worker. Recorded prefixes: "
+            + (", ".join(sorted(coordinates)) or "none")
+        )
+    if scoped:
+        result.sglang_worker = matching[0]
+
     for line in text.splitlines():
+        tag = SGLANG_WORKER.search(line) if result.sglang_worker else None
+        if tag:
+            source = " ".join(tag[1].split())
+            if source != result.sglang_worker:
+                if (
+                    _tp_rank(source) == 0
+                    and sglang_capacity_group(source)
+                    == sglang_capacity_group(result.sglang_worker)
+                    and "max_total_num_tokens=" in line
+                ):
+                    fi = parse_max_total_tokens(line)
+                    if fi:
+                        result.final_info = fi
+                continue
         # Detect framework
         if result.framework == "unknown":
             if (
@@ -624,6 +675,8 @@ def parse_log(
         if override:
             result.kv_page_size = int(override[1])
 
+        if result.sglang_worker and not tag:
+            continue  # Untagged allocations cannot identify a device in a multiplexed log.
         rank = _tp_rank(line)
         if "KV Cache VA upper bound." in line:
             result.kv_va_ranks.add(rank)
@@ -633,6 +686,13 @@ def parse_log(
                 result.weight_allocations[rank] = result.weight_allocations.get(
                     rank, 0
                 ) + float(m[1])
+        if "QSA compressed indexer cache dtype:" in line:
+            indexer = re.search(
+                r"QSA compressed indexer cache dtype: torch\.(\w+) \(pending ring torch\.(\w+)\)",
+                line,
+            )
+            if indexer:
+                result.qsa_indexer_dtypes[rank] = (indexer[1], indexer[2])
         if "KV Cache is allocated." in line:
             sizes = re.findall(r"(?:KV|K|V) size: ([\d.]+)\s*GB", line)
             if sizes:
@@ -764,7 +824,16 @@ def load_model_config(config_json_path: str) -> ModelConfig:
         mc.attention_type = "csa_hca"
     mc.mhc_bottleneck_dim = cfg.get("mhc_bottleneck_dim", 0)
 
-    if cfg.get("model_type", outer_model_type) in {
+    model_type = cfg.get("model_type", outer_model_type)
+    qwen4_types = {
+        "qwen4",
+        "qwen4_moe",
+        "qwen4_exp",
+        "qwen4_text",
+        "qwen4_moe_text",
+        "qwen4_exp_text",
+    }
+    if model_type in qwen4_types or model_type in {
         "qwen3_next",
         "qwen3_5_text",
         "qwen3_5_moe_text",
@@ -772,9 +841,27 @@ def load_model_config(config_json_path: str) -> ModelConfig:
         "qwen3_5_moe",
     }:
         mc.attention_type = "hybrid_gdn"
-        interval = cfg.get("full_attention_interval")
-        if type(interval) is int and interval > 0:
-            mc.full_attention_layers = mc.num_hidden_layers // interval
+        if model_type in qwen4_types and cfg.get("indexer_n_heads") is not None:
+            mc.attention_type = "hybrid_gdn_qsa"
+            mc.qsa_indexer_budget = cfg.get("indexer_budget")
+            mc.qsa_compress_ratio = cfg.get("indexer_compress_ratio")
+        layer_types = cfg.get("layer_types") if model_type in qwen4_types else None
+        if layer_types is None:
+            interval = cfg.get("full_attention_interval")
+            if type(interval) is int and interval > 0:
+                mc.full_attention_layers = mc.num_hidden_layers // interval
+        elif isinstance(layer_types, list) and len(layer_types) == mc.num_hidden_layers:
+            full = {
+                "attention",
+                "full_attention",
+                "qwen_sparse_attention",
+                "indexed_attention",
+            }
+            if all(
+                isinstance(layer, str) and layer in full | {"linear_attention"}
+                for layer in layer_types
+            ):
+                mc.full_attention_layers = sum(layer in full for layer in layer_types)
 
     return mc
 
@@ -822,6 +909,9 @@ def calc_kv_bytes_per_token(
         per_token = L * (mc.kv_lora_rank + mc.qk_rope_head_dim) * kv_dtype_bytes
         return per_token  # MLA latent is replicated, no TP division
 
+    if mc.attention_type == "hybrid_gdn_qsa":
+        # Full KV, block scales, compressed index keys and per-slot state use different layouts.
+        return 0.0
     if mc.attention_type == "csa_hca":
         # SWA/CSA/HCA: the actual per-token bytes are calculated by the framework
         # with SWA compression ratios. We cannot accurately compute this without
@@ -843,7 +933,8 @@ def hybrid_kv_payload(parsed: ParsedLog, mc: ModelConfig, rank: int) -> Optional
     """Size the per-token attention payload when the log identifies its layout."""
     sa = parsed.server_args
     if (
-        not sa
+        mc.attention_type != "hybrid_gdn"
+        or not sa
         or sa.pp_size != 1
         or sa.dcp_size != 1
         or mc.full_attention_layers is None
@@ -924,6 +1015,7 @@ def decompose_memory(
     gpu_hbm_gib: float,
     smi_entries: Optional[List[NvidiaSmiEntry]] = None,
     target_rank: int = 0,
+    gpu_index: Optional[int] = None,
 ) -> MemoryBreakdown:
     """Decompose GPU memory into categories for a target rank.
 
@@ -931,10 +1023,14 @@ def decompose_memory(
     """
     bd = MemoryBreakdown()
     bd.rank = target_rank
+    # TP alone does not identify a physical GPU in a colocated PP/DP launch.
+    if gpu_index is None and not parsed.sglang_worker:
+        gpu_index = target_rank
+
     if parsed.vllm.total_memory_gib is not None:
         gpu_hbm_gib = parsed.vllm.total_memory_gib
     elif smi_entries:
-        card = next((e for e in smi_entries if e.index == target_rank), None)
+        card = next((e for e in smi_entries if e.index == gpu_index), None)
         if card:
             gpu_hbm_gib = (card.memory_used_mib + card.memory_free_mib) / 1024
     bd.gpu_hbm_gib = gpu_hbm_gib
@@ -943,7 +1039,7 @@ def decompose_memory(
     # Find nvidia-smi data for this rank
     if smi_entries:
         for e in smi_entries:
-            if e.index == target_rank:
+            if e.index == gpu_index:
                 bd.smi_used_mib = e.memory_used_mib
                 bd.smi_free_mib = e.memory_free_mib
                 break
@@ -1091,11 +1187,12 @@ def decompose_memory(
         logged_pool = (
             (bd.attention_kv_gib or 0) + (base_state or 0) + (bd.gdn_ring_gib or 0)
         )
-        if bd.gdn_ring_gib is not None and (
+        missing_hybrid_pool = bd.gdn_ring_gib is not None and (
             base_state is None or bd.attention_kv_gib is None
-        ):
-            # A ring is an auxiliary allocation. A clipped log may omit either
-            # backing pool, so the visible allocations give only a lower bound.
+        )
+        if missing_hybrid_pool or target_rank in parsed.qsa_indexer_dtypes:
+            # QSA emits the full K/V allocation before allocating index keys and
+            # pending rings. Its dtype line carries no allocation size.
             bd.logged_pool_lower_bound_gib = logged_pool
             if kv_pool_gb is not None and kv_pool_gb >= logged_pool:
                 bd.partial_pool_basis = "sizing_budget"
@@ -1462,6 +1559,24 @@ def format_kv_pool_detail(
             f"  Logged pool allocation lower bound: {bd.logged_pool_lower_bound_gib:.3f} GiB (incomplete hybrid pool log)"
         )
 
+    if indexer_dtypes := parsed.qsa_indexer_dtypes.get(bd.rank):
+        lines.append(
+            f"  Compressed QSA index keys: {indexer_dtypes[0]}, pending ring: {indexer_dtypes[1]}"
+        )
+    if mc and mc.attention_type == "hybrid_gdn_qsa":
+        if mc.full_attention_layers is not None:
+            lines.append(
+                f"  Target backbone: {mc.num_hidden_layers - mc.full_attention_layers} GDN layers, "
+                f"{mc.full_attention_layers} QSA layers"
+            )
+        if mc.qsa_indexer_budget is not None:
+            lines.append(f"  QSA indexer token budget: {mc.qsa_indexer_budget}")
+        if mc.qsa_compress_ratio is not None:
+            lines.append(f"  QSA indexer compression ratio: {mc.qsa_compress_ratio}")
+        lines.append(
+            "  Use the logged token capacity. A per-token GQA formula omits index and slot state."
+        )
+        return "\n".join(lines)
     if mc and mc.attention_type == "hybrid_gdn":
         if dtypes := parsed.kv_storage_dtypes.get(bd.rank):
             lines.append(f"  Logged KV storage dtype: {', '.join(sorted(dtypes))}")
@@ -1557,7 +1672,7 @@ def format_tuning_suggestions(
         and not parsed.sw_kv_calcs
         and bd.rank not in parsed.mamba_allocations
         and bd.gdn_ring_gib is None
-        and not (mc and mc.attention_type == "hybrid_gdn")
+        and not (mc and mc.attention_type in ("hybrid_gdn", "hybrid_gdn_qsa"))
     ):
         est_tokens = (
             parsed.final_info.max_total_num_tokens * 2 if parsed.final_info else "N/A"
@@ -1613,6 +1728,8 @@ def generate_report(
     header.append("=" * 80)
     header.append("")
     header.append(f"  Framework:          {parsed.framework}")
+    if parsed.sglang_worker:
+        header.append(f"  Scheduler worker:   {parsed.sglang_worker}")
     header.append(f"  Model:              {sa.model_path if sa else 'N/A'}")
     hbm = f"{gpu_hbm_gib:.2f} GiB HBM" if gpu_hbm_gib else "HBM unknown"
     header.append(f"  GPU:                {gpu_key} ({hbm})")
@@ -1742,6 +1859,8 @@ def generate_json_report(
         },
     }
 
+    if parsed.sglang_worker:
+        report["sglang_worker"] = parsed.sglang_worker
     if parsed.vllm.worker:
         report["vllm"]["worker"] = parsed.vllm.worker
 
@@ -1793,6 +1912,12 @@ def generate_json_report(
             row["reason"] = "exceeds_context_length"
         report["concurrency"].append(row)
 
+    if indexer_dtypes := parsed.qsa_indexer_dtypes.get(bd.rank):
+        (
+            report["kv_pool"]["qsa_indexer_dtype"],
+            report["kv_pool"]["qsa_pending_ring_dtype"],
+        ) = indexer_dtypes
+
     if mc:
         report["model_config"] = {
             "num_hidden_layers": mc.num_hidden_layers,
@@ -1801,6 +1926,19 @@ def generate_json_report(
             "head_dim": mc.head_dim,
             "attention_type": mc.attention_type,
         }
+        if mc.attention_type == "hybrid_gdn_qsa":
+            report["model_config"].update(
+                qsa_layers=mc.full_attention_layers,
+                gdn_layers=(
+                    mc.num_hidden_layers - mc.full_attention_layers
+                    if mc.full_attention_layers is not None
+                    else None
+                ),
+                indexer_budget=mc.qsa_indexer_budget,
+                indexer_compress_ratio=mc.qsa_compress_ratio,
+            )
+            if dtypes := parsed.kv_storage_dtypes.get(bd.rank):
+                report["kv_pool"]["storage_dtypes"] = sorted(dtypes)
         if mc.attention_type == "hybrid_gdn":
             report["model_config"]["full_attention_layers"] = mc.full_attention_layers
             if dtypes := parsed.kv_storage_dtypes.get(bd.rank):
@@ -1850,7 +1988,15 @@ def main():
         default="text",
         help="Output format (default: text)",
     )
+    parser.add_argument(
+        "--gpu-index",
+        type=int,
+        help="Physical nvidia-smi index for the selected worker",
+    )
     selection = parser.add_mutually_exclusive_group()
+    selection.add_argument(
+        "--sglang-worker", help="Exact scheduler coordinates, e.g. 'PP1 TP0'"
+    )
     selection.add_argument(
         "--vllm-worker", help="Exact decorated worker such as Worker_DP1_TP0"
     )
@@ -1874,8 +2020,12 @@ def main():
     # Parse log
     if args.vllm_worker:
         args.target_rank = vllm_worker_tp(args.vllm_worker)
+    if args.sglang_worker:
+        args.target_rank = _tp_rank(args.sglang_worker)
     try:
-        parsed = parse_log(log_text, args.target_rank, args.vllm_worker)
+        parsed = parse_log(
+            log_text, args.target_rank, args.vllm_worker, args.sglang_worker
+        )
     except ValueError as exc:
         parser.error(str(exc))
 
@@ -1905,7 +2055,9 @@ def main():
         mc = load_model_config(args.config_json)
 
     # Decompose memory
-    bd = decompose_memory(parsed, gpu_hbm_gib, smi_entries, args.target_rank)
+    bd = decompose_memory(
+        parsed, gpu_hbm_gib, smi_entries, args.target_rank, args.gpu_index
+    )
     gpu_hbm_gib = bd.gpu_hbm_gib  # use the measured/logged total in every report
     if gpu_hbm_gib == 0:
         print(

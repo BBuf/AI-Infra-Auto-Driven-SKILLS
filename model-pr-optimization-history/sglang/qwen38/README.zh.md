@@ -52,7 +52,7 @@ serving 方案。
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
 - git 追溯 PR 数: 37
 - 原文档显式引用补充 PR 数: 1
 - 当前文档总 PR 数: 38
@@ -796,19 +796,36 @@ diff -- docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx
 - 链接: https://github.com/sgl-project/sglang/pull/36497
 - 状态/时间: closed / 2026-09-08
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 115 个文件，+20609/-116，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 115 个文件，+20609/-116，可读 patch 22023 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen4_exp.py` added +2182/-0 (2182 lines)；`python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0 (1883 lines)；`python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0 (652 lines)；`python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0 (483 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen4_exp.py` added +2182/-0 (2182 lines); hunks: -0,0 +1,2182; symbols: _ple_table_is_fp8, _get_ple_forward_mode, _get_processed_token_count, _PLEBatch，涉及 `_ple_table_is_fp8, _get_ple_forward_mode, _get_processed_token_count`；`python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0 (1883 lines); hunks: -0,0 +1,1883; symbols: _resolve_trtllm_sparse_decode, _resolve_flash_attn_varlen_func, flash_attn_varlen_func, QwenSparseAttnMetadata，涉及 `_resolve_trtllm_sparse_decode, _resolve_flash_attn_varlen_func, flash_attn_varlen_func`；`python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0 (652 lines); hunks: -0,0 +1,652; symbols: _qsa_prefill_row_chunk_size, QSAIndexer, __init__, _validate_config，涉及 `_qsa_prefill_row_chunk_size, QSAIndexer, __init__`；`python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0 (483 lines); hunks: -0,0 +1,483; symbols: PleFilePrefetcher, __init__, pages_for_rows, _advise，涉及 `PleFilePrefetcher, __init__, pages_for_rows`。
 - 代码 diff 细节:
-  - `python/sglang/srt/models/qwen4_exp.py` added +2182/-0 (2182 lines)
-  - `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0 (1883 lines)
-  - `python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0 (652 lines)
-  - `python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0 (483 lines)
-  - `python/sglang/srt/layers/attention/qsa/sparse_attn.py` added +456/-0 (456 lines)
+  - `python/sglang/srt/models/qwen4_exp.py` added +2182/-0 (2182 lines); hunks: -0,0 +1,2182; symbols: _ple_table_is_fp8, _get_ple_forward_mode, _get_processed_token_count, _PLEBatch
+  - `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0 (1883 lines); hunks: -0,0 +1,1883; symbols: _resolve_trtllm_sparse_decode, _resolve_flash_attn_varlen_func, flash_attn_varlen_func, QwenSparseAttnMetadata
+  - `python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0 (652 lines); hunks: -0,0 +1,652; symbols: _qsa_prefill_row_chunk_size, QSAIndexer, __init__, _validate_config
+  - `python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0 (483 lines); hunks: -0,0 +1,483; symbols: PleFilePrefetcher, __init__, pages_for_rows, _advise
+  - `python/sglang/srt/layers/attention/qsa/sparse_attn.py` added +456/-0 (456 lines); hunks: -0,0 +1,456; symbols: _get_best_config, _sparse_gqa_prefill, sparse_gqa_fwd_interface_triton, _sparse_gqa_chunk_prefill
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -0,0 +1,2182 @@
++"""Inference-only Qwen4-Exp (text + VL) on the Qwen3.5 backbone."""
++import math
++from contextlib import nullcontext
++from typing import Any, Iterable, Optional, Set, Tuple
++import msgspec
++import sympy
+diff -- python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
+@@ -0,0 +1,1883 @@
++"""Sparse-attention backend for Qwen4-Exp models with an indexer.
++The backend is installed as the full-attention side of Qwen4-Exp's hybrid backend;
++linear-attention layers continue to use GDN.
++"""
++from __future__ import annotations
++import logging
+diff -- python/sglang/srt/layers/attention/qsa/qsa_indexer.py
+@@ -0,0 +1,652 @@
 ```
 
 - 提取文件（未人工审阅）:

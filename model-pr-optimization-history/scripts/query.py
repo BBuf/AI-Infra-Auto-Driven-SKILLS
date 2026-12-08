@@ -35,6 +35,8 @@ CHECKPOINT_ALIASES = {
     "interns2": "intern-s2",
     "loopcoder": "iquest",
     "iquest": "iquest",
+    "phi4reasoningvision15b": "phi4-reasoning-vision",
+    "phi4forcausallmv": "phi4-reasoning-vision",
     "liquidailfm": "lfm",
     "lfm2": "lfm",
     "lfm3": "lfm",
@@ -85,6 +87,8 @@ def _preferred_model_slugs(query: str) -> tuple[str, ...]:
         return ("qwen35", "qwen38")
     if "qwen3627b" in compact or "qwen3635ba3b" in compact:
         return ("qwen36", "qwen35")
+    if re.search(r"(?:^|/)qwen4(?:-35b-a3b(?:-[a-z0-9.]+)*)?$", normalized):
+        return ("qwen4", "qwen4-exp")
     if "qwen4exp" in compact:
         return ("qwen4-exp",)
     if re.search(r"(?:^|[/\s])ling-?3[.-]\d+\b", normalized):
@@ -131,6 +135,8 @@ def _model_dirs(framework: str, selected: str | None) -> list[Path]:
             return [target]
         preferred = _preferred_model_slugs(selected)
         if preferred:
+            if preferred[0] == "qwen4" and not (root / "qwen4").is_dir():
+                return []
             return [root / slug for slug in preferred if (root / slug).is_dir()]
         tokens = _tokenize(selected)
         return [

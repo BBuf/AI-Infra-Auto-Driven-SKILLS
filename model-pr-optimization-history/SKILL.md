@@ -111,6 +111,11 @@ each dossier identifies the exact commit used for file history.
   Qwen3.5. A checkpoint query returns the `qwen36` recipe and test history
   where available, then the `qwen35` runtime history. [Dense config](https://huggingface.co/Qwen/Qwen3.6-27B/blob/1cda14dd71a3f47115850eb790f416f165da1cb5/config.json)
   · [MoE FP8 config](https://huggingface.co/Qwen/Qwen3.6-35B-A3B-FP8/blob/c653bba46dfa06e9658dcc0b0dc87fe4685f14a2/config.json)
+- For `Qwen/Qwen4-35B-A3B`, read `qwen4` for release recipes, checkpoint
+  configuration and chat protocol, and `qwen4-exp` for the shared runtime.
+  In SGLang and vLLM the release history includes parsing. TokenSpeed records
+  checkpoint admission, its QSA cache and hardware-specific launch recipes.
+  Query TensorRT-LLM `qwen4-exp` separately for the experimental architecture.
 - Qwen3.8-27B resolves to `qwen35`, and Flash-Next resolves to `qwen4-exp`.
   Both include SGLang's `qwen38` cookbook history as a second lookup.
   The 2.4T recipe has its own entry in that cookbook. [27B FP8 config](https://huggingface.co/Qwen/Qwen3.8-27B-FP8/blob/c3a462cc3d38cf351f3b26cbd763469eeb74ef81/config.json)

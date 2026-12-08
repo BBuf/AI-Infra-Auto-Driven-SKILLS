@@ -38,7 +38,7 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
 - git 追溯 PR 数: 73
 - 原文档显式引用补充 PR 数: 9
 - 当前文档总 PR 数: 82
@@ -1268,19 +1268,36 @@ diff -- python/sglang/srt/model_executor/model_runner.py
 - 链接: https://github.com/sgl-project/sglang/pull/6238
 - 状态/时间: closed / 2026-06-10
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 10 个文件，+651/-3，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 10 个文件，+651/-3，可读 patch 752 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py` added +524/-0 (524 lines)；`python/sglang/srt/layers/quark_utils.py` added +104/-0 (104 lines)；`python/sglang/srt/model_executor/model_runner.py` modified +6/-0 (6 lines)；`python/sglang/srt/layers/quantization/__init__.py` modified +2/-0 (2 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py` added +524/-0 (524 lines); hunks: -0,0 +1,524; symbols: dummy_func, QuarkInt4Fp8Config, for, __init__，涉及 `dummy_func, QuarkInt4Fp8Config, for`；`python/sglang/srt/layers/quark_utils.py` added +104/-0 (104 lines); hunks: -0,0 +1,104; symbols: apply_quark_quant_config_to_model, online_quant, quantize_fp8_scale_tensorwise, quantize_int4_scale_columnwise，涉及 `apply_quark_quant_config_to_model, online_quant, quantize_fp8_scale_tensorwise`；`python/sglang/srt/model_executor/model_runner.py` modified +6/-0 (6 lines); hunks: -49,6 +49,7; -168,6 +169,7 @@ def __init__(; symbols: __init__, initialize，涉及 `__init__, initialize`；`python/sglang/srt/layers/quantization/__init__.py` modified +2/-0 (2 lines); hunks: -66,6 +66,7 @@ def override_quantization_method(self, *args, **kwargs):; -77,6 +78,7 @@ def override_quantization_method(self, *args, **kwargs):; symbols: override_quantization_method，涉及 `override_quantization_method`。
 - 代码 diff 细节:
-  - `python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py` added +524/-0 (524 lines)
-  - `python/sglang/srt/layers/quark_utils.py` added +104/-0 (104 lines)
-  - `python/sglang/srt/model_executor/model_runner.py` modified +6/-0 (6 lines)
-  - `python/sglang/srt/layers/quantization/__init__.py` modified +2/-0 (2 lines)
-  - `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines)
+  - `python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py` added +524/-0 (524 lines); hunks: -0,0 +1,524; symbols: dummy_func, QuarkInt4Fp8Config, for, __init__
+  - `python/sglang/srt/layers/quark_utils.py` added +104/-0 (104 lines); hunks: -0,0 +1,104; symbols: apply_quark_quant_config_to_model, online_quant, quantize_fp8_scale_tensorwise, quantize_int4_scale_columnwise
+  - `python/sglang/srt/model_executor/model_runner.py` modified +6/-0 (6 lines); hunks: -49,6 +49,7; -168,6 +169,7 @@ def __init__(; symbols: __init__, initialize
+  - `python/sglang/srt/layers/quantization/__init__.py` modified +2/-0 (2 lines); hunks: -66,6 +66,7 @@ def override_quantization_method(self, *args, **kwargs):; -77,6 +78,7 @@ def override_quantization_method(self, *args, **kwargs):; symbols: override_quantization_method
+  - `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -317,6 +317,7 @@ def _verify_quantization(self) -> None:; symbols: _verify_quantization
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/layers/quantization/quark_w4a8_int4fp8.py
+@@ -0,0 +1,524 @@
++import logging
++from typing import Any, Callable, Dict, List, Optional
++import torch
++from torch.nn.parameter import Parameter
++try:
++    from vllm.model_executor.layers.quantization.utils.marlin_utils_fp8 import (
+diff -- python/sglang/srt/layers/quark_utils.py
+@@ -0,0 +1,104 @@
++"""
++Common utilities for quark.
++"""
++import logging
++from tqdm.auto import tqdm
++import torch
+diff -- python/sglang/srt/model_executor/model_runner.py
+@@ -49,6 +49,7 @@
 ```
 
 - 提取文件（未人工审阅）:

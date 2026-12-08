@@ -10,17 +10,17 @@
 | `python/sglang/srt/arg_groups/model_overrides/nemotron_decision.py` | [#51364](https://github.com/sgl-project/sglang/pull/51364) |
 | `python/sglang/srt/configs/nemotron_decision.py` | [#51364](https://github.com/sgl-project/sglang/pull/51364) |
 | `python/sglang/srt/entrypoints/systemone/nemotron_decision.py` | [#51364](https://github.com/sgl-project/sglang/pull/51364) |
-| `python/sglang/srt/models/nemotron_decision.py` | [#51364](https://github.com/sgl-project/sglang/pull/51364) |
+| `python/sglang/srt/models/nemotron_decision.py` | [#51364](https://github.com/sgl-project/sglang/pull/51364), [#56084](https://github.com/sgl-project/sglang/pull/56084) |
 | `test/manual/prefill_only/test_nemotron_decision.py` | [#51364](https://github.com/sgl-project/sglang/pull/51364) |
 | `test/registered/unit/entrypoints/systemone/test_nemotron_decision.py` | [#51364](https://github.com/sgl-project/sglang/pull/51364) |
 | `test/registered/unit/managers/test_nemotron_decision_admission.py` | [#51364](https://github.com/sgl-project/sglang/pull/51364) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [71f4cf9dd5ab](https://github.com/sgl-project/sglang/commit/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4)（2026-12-07）
-- git 追溯 PR 数: 1
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
+- git 追溯 PR 数: 2
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 1
+- 当前文档总 PR 数: 2
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -29,6 +29,7 @@
 | 日期 | PR | 状态 | 标题 | 主要文件 |
 | --- | --- | --- | --- | --- |
 | 2026-12-07 | [#51364](https://github.com/sgl-project/sglang/pull/51364) | merged | [Feat] nemotron-decision: Add Nemotron Decision 8B support | `test/registered/unit/entrypoints/systemone/test_nemotron_decision.py`, `python/sglang/srt/entrypoints/systemone/nemotron_decision.py`, `python/sglang/srt/configs/nemotron_decision.py` |
+| 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/nemotron_decision.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -48,6 +49,14 @@ layer.self_attn.attn.attn_type = AttentionType.ENCODER_ONLY
 每道题需要在一次 prefill 中看完整个输入，因此模型配置会关闭分块 prefill 和 radix 缓存复用。自动估算显存且设备容量至少 60 GiB 时，默认 prefill 上限为 131,072 个 token。显存较小、容量未知或显式设置了静态显存比例时，默认值为 16,384。实际可用长度还受 checkpoint、服务配置和调度容量约束。这个版本会拒绝共享状态打包。`TokenizerManager` 在截断前检查输入，也检查直接传 embedding 和复用 session 的请求。[显存与预算](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/python/sglang/srt/arg_groups/model_overrides/nemotron_decision.py) · [请求准入](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/python/sglang/srt/managers/tokenizer_manager.py)
 
 上游手动服务测试以 16,384 个 token 的上限启动，覆盖并发请求、多候选选项，以及拒绝非法请求后继续处理正常题目。单测分别核对校准概率和 label mass，加载器测试核对融合权重的 dtype 与打包后的宽度。PR 作者另行验证了特定配置能接收 131,072 个 token。在长上下文标记题上，模型和 Transformers 参考实现都只答中三个预期答案中的一个，因此这组数据仅能证明输入容量。[服务用例](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/test/manual/prefill_only/test_nemotron_decision.py) · [编码与校准测试](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/test/registered/unit/entrypoints/systemone/test_nemotron_decision.py) · [混合量化加载测试](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/test/registered/unit/model_loader/test_modelopt_loader.py)
+
+### PR #56084 - [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py
+
+- 状态/时间: merged / 2026-12-07T22:50:30Z
+
+加载器与模型实现以前通过 models 包取得权重名映射和自动加载器，现在统一从 model_loader.auto_loader 引入。应同时检查模块导入与使用重映射名称的权重加载。此次迁移本身不能用来估计服务速度变化。
+
+`from sglang.srt.model_loader.auto_loader import WeightsMapper` · [改动源码: `python/sglang/srt/layers/quantization/base_config.py`](https://github.com/sgl-project/sglang/blob/ff9b508f36b3d6ab5a26ec63e902e2a2389325a5/python/sglang/srt/layers/quantization/base_config.py) · [完整补丁 1,231 行，42 个文件，+290/−286](https://github.com/sgl-project/sglang/pull/56084/files)
 
 ## 补漏结论
 

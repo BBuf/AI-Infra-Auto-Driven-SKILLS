@@ -84,14 +84,14 @@
 | `tests/models/deepseek_v41/test_quant_config.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
 | `tests/models/multimodal/processing/test_deepseek_v4_vl.py` | [#57985](https://github.com/vllm-project/vllm/pull/57985), [#59373](https://github.com/vllm-project/vllm/pull/59373), [#61392](https://github.com/vllm-project/vllm/pull/61392), [#62802](https://github.com/vllm-project/vllm/pull/62802) |
 | `tests/models/test_deepseek_v41_amd_replay_forward.py` | [#59039](https://github.com/vllm-project/vllm/pull/59039), [#62384](https://github.com/vllm-project/vllm/pull/62384), [#66644](https://github.com/vllm-project/vllm/pull/66644) |
-| ... | 307 more files omitted from table; all were used for git tracing. |
+| ... | 308 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
-- Git-traced PRs: 394
+- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
+- Git-traced PRs: 397
 - Extra PRs preserved from existing docs: 42
-- Total PRs in this document: 436
+- Total PRs in this document: 439
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -278,8 +278,8 @@
 | 2026-09-15 | [#56893](https://github.com/vllm-project/vllm/pull/56893) | merged | [Model][DSv4.1] Store the whole KV in MXFP8 (FlashMLA V4.1 record) | `vllm/models/deepseek_v41/common/ops/cache_utils.py`, `vllm/models/deepseek_v41/common/ops/fused_compress_quant_cache.py`, `vllm/models/deepseek_v4/nvidia/ops/dequant_gather_k_cutedsl.py` |
 | 2026-09-15 | [#56903](https://github.com/vllm-project/vllm/pull/56903) | merged | [Perf][DSpark] Collapse DeepSeek-V4.1 draft states before SP all-gather | `vllm/models/deepseek_v41/nvidia/dspark.py` |
 | 2026-09-15 | [#56962](https://github.com/vllm-project/vllm/pull/56962) | merged | [Perf][Kernel] Integrate Mega-mHC from DeepGEMM for DeepSeek V4.1 (reopen of #56255) | `vllm/models/deepseek_v41/nvidia/ops/mega_mhc.py`, `vllm/models/deepseek_v41/nvidia/model.py`, `vllm/models/deepseek_v41/nvidia/ops/__init__.py` |
-| 2026-09-15 | [#56255](https://github.com/vllm-project/vllm/pull/56255) | closed | [DSv4.1] Integrate Mega-mHC from DeepGEMM | `vllm/models/deepseek_v4_1/nvidia/ops/mega_mhc.py`, `vllm/models/deepseek_v4_1/nvidia/model.py`, `vllm/models/deepseek_v4_1/nvidia/ops/__init__.py` |
 | 2026-09-15 | [#56593](https://github.com/vllm-project/vllm/pull/56593) | merged | [Bugfix][Rust Frontend] Honor `add_generation_prompt` in DeepSeek V3.2/V4/V4.1 renderers | `rust/src/chat/src/renderer/deepseek_v4/tests.rs`, `rust/src/chat/src/renderer/deepseek_v41/tests.rs`, `rust/src/chat/src/renderer/deepseek_v32/tests.rs` |
+| 2026-09-15 | [#56255](https://github.com/vllm-project/vllm/pull/56255) | closed | [DSv4.1] Integrate Mega-mHC from DeepGEMM | `vllm/models/deepseek_v4_1/nvidia/ops/mega_mhc.py`, `vllm/models/deepseek_v4_1/nvidia/model.py`, `vllm/models/deepseek_v4_1/nvidia/ops/__init__.py` |
 | 2026-09-16 | [#56441](https://github.com/vllm-project/vllm/pull/56441) | merged | [Perf][DSpark] Add KV-only context insertion across V4.1 cache formats | `vllm/models/deepseek_v41/nvidia/dspark.py` |
 | 2026-09-16 | [#56568](https://github.com/vllm-project/vllm/pull/56568) | merged | [Perf][DSV4.1] Pad shared experts for native MegaMoE fusion | `tests/models/test_deepseek_v4_mega_moe.py`, `vllm/models/deepseek_v4/nvidia/model.py` |
 | 2026-09-16 | [#56935](https://github.com/vllm-project/vllm/pull/56935) | merged | [Model][DSv4.1] FlashMLA mega attention and the NVFP4 compressed KV cache | `vllm/models/deepseek_v41/nvidia/flash_mla_mega_attn.py`, `vllm/models/deepseek_v41/attention.py`, `vllm/models/deepseek_v41/common/ops/cache_utils.py` |
@@ -535,6 +535,9 @@
 | 2026-12-06 | [#67560](https://github.com/vllm-project/vllm/pull/67560) | merged | [ROCm][DSv4.1] Enable Tensor scale FP8 KV Cache for Sparse MLA of Mono Kernel | `vllm/models/deepseek_v41/amd/mono/attention/back.py`, `vllm/models/deepseek_v41/amd/mono/attention/front.py`, `vllm/models/deepseek_v41/amd/mono_decode.py` |
 | 2026-12-07 | [#69415](https://github.com/vllm-project/vllm/pull/69415) | merged | [ROCm][Feat] Initial support for amd-kernels integration and add routes for DeepSeek-V4.1-Flash DEP8 path | `vllm/models/deepseek_v41/amd/akr_mhc.py`, `tests/models/deepseek_v41/amd/test_amd_kernels_routes_gpu.py`, `vllm/models/deepseek_v41/amd/akr_attn.py` |
 | 2026-12-07 | [#71504](https://github.com/vllm-project/vllm/pull/71504) | merged | [CI] Fix B200 nightly MoE evals: NVSHMEM env for DeepEP-LL and DeepSeek-V4-Flash startup wait | `tests/evals/gsm8k/configs/moe-refactor/DeepSeek-V4-Flash-deepgemm-mega-moe.yaml` |
+| 2026-12-07 | [#72441](https://github.com/vllm-project/vllm/pull/72441) | merged | [ROCm][DSv4.1] Import amd_kernels in akr_experts.post_load only when a layer needs it | `vllm/models/deepseek_v41/amd/akr_experts.py` |
+| 2026-12-07 | [#72065](https://github.com/vllm-project/vllm/pull/72065) | merged | [ROCm][DSv4.1] Cache compiled launchers in gfx942 large-step MoE | `vllm/models/deepseek_v41/amd/largestep/moe.py`, `tests/kernels/models/amd/test_dsv41_largestep_moe.py` |
+| 2026-12-08 | [#72131](https://github.com/vllm-project/vllm/pull/72131) | merged | [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5 | `vllm/models/minimax_m3/nvidia/model.py`, `vllm/models/step5/nvidia/model.py`, `vllm/models/deepseek_v32/nvidia/model.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -6644,6 +6647,45 @@ diff -- vllm/models/deepseek_v41/nvidia/ops/__init__.py
   - runtime: `vllm/models/deepseek_v41/nvidia/ops/mega_mhc.py` added +156/-0; `vllm/models/deepseek_v41/nvidia/model.py` modified +34/-38; `vllm/models/deepseek_v41/nvidia/ops/__init__.py` added +2/-0
 - Risk and verification: The diff ships test coverage in `tests/kernels/quantization/test_block_fp8.py`, `tests/kernels/test_mhc_kernels.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
+### PR #56593 - [Bugfix][Rust Frontend] Honor `add_generation_prompt` in DeepSeek V3.2/V4/V4.1 renderers
+
+- Link: https://github.com/vllm-project/vllm/pull/56593
+- Status/date: merged / 2026-09-15
+- Trace source: `git log --name-only -- <model-files>` found it through `rust/src/chat/src/renderer/deepseek_v4/tests.rs`, `rust/src/chat/src/renderer/deepseek_v41/tests.rs`; associated commits `142020c6c2c0`
+- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 5 files, +217/-24, 362 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `rust/src/chat/src/renderer/deepseek_v4/tests.rs` modified +91/-0 (91 lines); hunks: -633,3 +633,94 @@ fn continue_final_assistant_omits_final_eos() {; `rust/src/chat/src/renderer/deepseek_v41/tests.rs` modified +46/-1 (47 lines); hunks: -10,7 +10,9 @@ use super::DeepSeekV41ChatRenderer;; -281,6 +283,49 @@ fn mid_system_advances_last_user_boundary_and_drops_old_rea...; `rust/src/chat/src/renderer/deepseek_v32/tests.rs` modified +38/-0 (38 lines); hunks: -281,6 +281,44 @@ fn assistant_after_last_user_requires_reasoning_or_tool_cal....
+- Code diff details:
+  - `rust/src/chat/src/renderer/deepseek_v4/tests.rs` modified +91/-0 (91 lines); hunks: -633,3 +633,94 @@ fn continue_final_assistant_omits_final_eos() {
+  - `rust/src/chat/src/renderer/deepseek_v41/tests.rs` modified +46/-1 (47 lines); hunks: -10,7 +10,9 @@ use super::DeepSeekV41ChatRenderer;; -281,6 +283,49 @@ fn mid_system_advances_last_user_boundary_and_drops_old_rea...
+  - `rust/src/chat/src/renderer/deepseek_v32/tests.rs` modified +38/-0 (38 lines); hunks: -281,6 +281,44 @@ fn assistant_after_last_user_requires_reasoning_or_tool_cal...
+- Key code excerpts:
+
+```diff
+diff -- rust/src/chat/src/renderer/deepseek_v4/tests.rs
+@@ -633,3 +633,94 @@ fn continue_final_assistant_omits_final_eos() {
++#[test]
++fn last_user_turn_appends_generation_prompt_by_default() {
++    let request = thinking_request(vec![ChatMessage::user("Hello")]);
++    let rendered = render_request(&request);
++    assert!(rendered.ends_with("<｜User｜>Hello<｜Assistant｜><think>"));
++}
+diff -- rust/src/chat/src/renderer/deepseek_v41/tests.rs
+@@ -10,7 +10,9 @@ use super::DeepSeekV41ChatRenderer;
+-use crate::request::{ChatContent, ChatContentPart, ChatMessage, ChatRequest, ReasoningEffort};
++use crate::request::{
++    ChatContent, ChatContentPart, ChatMessage, ChatRequest, GenerationPromptMode, ReasoningEffort,
++};
+@@ -281,6 +283,49 @@ fn mid_system_advances_last_user_boundary_and_drops_old_reasoning() {
++#[test]
+diff -- rust/src/chat/src/renderer/deepseek_v32/tests.rs
+@@ -281,6 +281,44 @@ fn assistant_after_last_user_requires_reasoning_or_tool_calls() {
+```
+
+- Extracted files (not manually reviewed):
+  - other: `rust/src/chat/src/renderer/deepseek_v4/tests.rs` modified +91/-0; `rust/src/chat/src/renderer/deepseek_v41/tests.rs` modified +46/-1; `rust/src/chat/src/renderer/deepseek_v32/tests.rs` modified +38/-0
+- Risk and verification: No explicit test appears among the selected files; future edits should add or run model loading, short generation, and parser/multimodal regression checks.
+
 ### PR #56255 - [DSv4.1] Integrate Mega-mHC from DeepGEMM
 
 - Link: https://github.com/vllm-project/vllm/pull/56255
@@ -6686,45 +6728,6 @@ diff -- vllm/models/deepseek_v4_1/nvidia/ops/__init__.py
   - tests: `tests/kernels/test_mhc_kernels.py` modified +88/-0; `tests/kernels/quantization/test_block_fp8.py` modified +6/-1
   - other: `cmake/external_projects/deepgemm.cmake` modified +14/-13
 - Risk and verification: The selected diff files include tests in `tests/kernels/test_mhc_kernels.py`, `tests/kernels/quantization/test_block_fp8.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
-### PR #56593 - [Bugfix][Rust Frontend] Honor `add_generation_prompt` in DeepSeek V3.2/V4/V4.1 renderers
-
-- Link: https://github.com/vllm-project/vllm/pull/56593
-- Status/date: merged / 2026-09-15
-- Trace source: `git log --name-only -- <model-files>` found it through `rust/src/chat/src/renderer/deepseek_v4/tests.rs`, `rust/src/chat/src/renderer/deepseek_v41/tests.rs`; associated commits `142020c6c2c0`
-- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 5 files, +217/-24, 362 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `rust/src/chat/src/renderer/deepseek_v4/tests.rs` modified +91/-0 (91 lines); hunks: -633,3 +633,94 @@ fn continue_final_assistant_omits_final_eos() {; `rust/src/chat/src/renderer/deepseek_v41/tests.rs` modified +46/-1 (47 lines); hunks: -10,7 +10,9 @@ use super::DeepSeekV41ChatRenderer;; -281,6 +283,49 @@ fn mid_system_advances_last_user_boundary_and_drops_old_rea...; `rust/src/chat/src/renderer/deepseek_v32/tests.rs` modified +38/-0 (38 lines); hunks: -281,6 +281,44 @@ fn assistant_after_last_user_requires_reasoning_or_tool_cal....
-- Code diff details:
-  - `rust/src/chat/src/renderer/deepseek_v4/tests.rs` modified +91/-0 (91 lines); hunks: -633,3 +633,94 @@ fn continue_final_assistant_omits_final_eos() {
-  - `rust/src/chat/src/renderer/deepseek_v41/tests.rs` modified +46/-1 (47 lines); hunks: -10,7 +10,9 @@ use super::DeepSeekV41ChatRenderer;; -281,6 +283,49 @@ fn mid_system_advances_last_user_boundary_and_drops_old_rea...
-  - `rust/src/chat/src/renderer/deepseek_v32/tests.rs` modified +38/-0 (38 lines); hunks: -281,6 +281,44 @@ fn assistant_after_last_user_requires_reasoning_or_tool_cal...
-- Key code excerpts:
-
-```diff
-diff -- rust/src/chat/src/renderer/deepseek_v4/tests.rs
-@@ -633,3 +633,94 @@ fn continue_final_assistant_omits_final_eos() {
-+#[test]
-+fn last_user_turn_appends_generation_prompt_by_default() {
-+    let request = thinking_request(vec![ChatMessage::user("Hello")]);
-+    let rendered = render_request(&request);
-+    assert!(rendered.ends_with("<｜User｜>Hello<｜Assistant｜><think>"));
-+}
-diff -- rust/src/chat/src/renderer/deepseek_v41/tests.rs
-@@ -10,7 +10,9 @@ use super::DeepSeekV41ChatRenderer;
--use crate::request::{ChatContent, ChatContentPart, ChatMessage, ChatRequest, ReasoningEffort};
-+use crate::request::{
-+    ChatContent, ChatContentPart, ChatMessage, ChatRequest, GenerationPromptMode, ReasoningEffort,
-+};
-@@ -281,6 +283,49 @@ fn mid_system_advances_last_user_boundary_and_drops_old_reasoning() {
-+#[test]
-diff -- rust/src/chat/src/renderer/deepseek_v32/tests.rs
-@@ -281,6 +281,44 @@ fn assistant_after_last_user_requires_reasoning_or_tool_calls() {
-```
-
-- Extracted files (not manually reviewed):
-  - other: `rust/src/chat/src/renderer/deepseek_v4/tests.rs` modified +91/-0; `rust/src/chat/src/renderer/deepseek_v41/tests.rs` modified +46/-1; `rust/src/chat/src/renderer/deepseek_v32/tests.rs` modified +38/-0
-- Risk and verification: No explicit test appears among the selected files; future edits should add or run model loading, short generation, and parser/multimodal regression checks.
 
 ### PR #56441 - [Perf][DSpark] Add KV-only context insertion across V4.1 cache formats
 
@@ -15563,6 +15566,34 @@ diff -- tests/evals/gsm8k/configs/moe-refactor/DeepSeek-V4-Flash-deepgemm-mega-m
 - Extracted files (not manually reviewed):
   - tests: `tests/evals/gsm8k/configs/moe-refactor/DeepSeek-V4-Flash-deepgemm-mega-moe.yaml` modified +2/-0
 - Risk and verification: The selected diff files include tests in `tests/evals/gsm8k/configs/moe-refactor/DeepSeek-V4-Flash-deepgemm-mega-moe.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #72441 - [ROCm][DSv4.1] Import amd_kernels in akr_experts.post_load only when a layer needs it
+
+- Status/date: merged / 2026-12-07T12:32:11Z
+
+On ROCm, calling the V4.1 expert post-load hook for a draft without an eligible MegaMoE layer could import the optional AMD kernel package before finding there was no work. This broke a draft route regression in a test image without that package. The one-file patch moves the import past the eligibility scan and empty-list return.
+
+```python
+from amd_kernels.moe import fused_ep_expert_weights, prepare_expert_parallel
+```
+
+A target with no eligible layer still marks the fused_ep8 route unavailable. An empty draft leaves the target route intact. Eligible layers still need the package, prepared weights and an expert-parallel context keyed by the first layer's geometry. Verify all three paths when interpreting a startup failure. This changes optional dependency loading; the expert kernel and collective ordering are unchanged. [Full diff, 22 lines in akr_experts.py, +2/−2](https://github.com/vllm-project/vllm/pull/72441/files) · [Eligibility and context setup](https://github.com/vllm-project/vllm/blob/ea1e6f65f2fec8acafa150f4bea697fbee75bb61/vllm/models/deepseek_v41/amd/akr_experts.py#L68-L119).
+
+### PR #72065 - [ROCm][DSv4.1] Cache compiled launchers in gfx942 large-step MoE
+
+- Status/date: merged / 2026-12-07T19:06:46Z
+
+The gfx942 large-step MoE eager path repeatedly compiled its FlyDSL launchers. Route sorting, input quantization, up/gate, hidden quantization, down and combination through the compiled-call cache. The kernel test checks all six launcher objects have a cached callable after running. Compare first-step compile time and later eager steps separately.
+
+`_run_compiled(self.sort, ids.data_ptr(), p, tab, cnt, st)` · [Changed source: `vllm/models/deepseek_v41/amd/largestep/moe.py`](https://github.com/vllm-project/vllm/blob/8c6e63b067f247263b97460e6f39be51e8b44d78/vllm/models/deepseek_v41/amd/largestep/moe.py) · [Full patch, 65 lines, 2 files, +15/−6](https://github.com/vllm-project/vllm/pull/72065/files)
+
+### PR #72131 - [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5
+
+- Status/date: merged / 2026-12-08T01:25:01Z
+
+With pipeline and sequence parallelism together, later PP stages could process residuals with the wrong row ownership. The NVIDIA implementations now handle shard creation at the appropriate stages, size intermediates accordingly and gather at final boundaries, including auxiliary hidden taps. Compare PP/TP output on padded token counts and with speculative taps enabled.
+
+`packed = sp_all_gather(torch.cat(aux_hidden_states, dim=-1))` · [Changed source: `vllm/models/minimax_m3/nvidia/model.py`](https://github.com/vllm-project/vllm/blob/52c991bb36283d6303f00d8cbea034c57d0eb0ab/vllm/models/minimax_m3/nvidia/model.py) · [Full patch, 382 lines, 6 files, +73/−54](https://github.com/vllm-project/vllm/pull/72131/files)
 
 ## Gap-Closure Notes
 

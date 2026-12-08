@@ -5,8 +5,8 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `recipes/models/zai-org/GLM-OCR.yaml` | no retained PR matched this path |
-| `tests/models/multimodal/processing/test_glm4_1v.py` | [#48729](https://github.com/vllm-project/vllm/pull/48729) |
-| `vllm/model_executor/models/glm4_1v.py` | [#21678](https://github.com/vllm-project/vllm/pull/21678), [#22751](https://github.com/vllm-project/vllm/pull/22751), [#33005](https://github.com/vllm-project/vllm/pull/33005), [#34483](https://github.com/vllm-project/vllm/pull/34483), [#37962](https://github.com/vllm-project/vllm/pull/37962), [#47155](https://github.com/vllm-project/vllm/pull/47155), [#48729](https://github.com/vllm-project/vllm/pull/48729), [#55389](https://github.com/vllm-project/vllm/pull/55389), [#65778](https://github.com/vllm-project/vllm/pull/65778) |
+| `tests/models/multimodal/processing/test_glm4_1v.py` | [#48729](https://github.com/vllm-project/vllm/pull/48729), [#49484](https://github.com/vllm-project/vllm/pull/49484), [#68583](https://github.com/vllm-project/vllm/pull/68583) |
+| `vllm/model_executor/models/glm4_1v.py` | [#21678](https://github.com/vllm-project/vllm/pull/21678), [#22000](https://github.com/vllm-project/vllm/pull/22000), [#22751](https://github.com/vllm-project/vllm/pull/22751), [#22949](https://github.com/vllm-project/vllm/pull/22949), [#23168](https://github.com/vllm-project/vllm/pull/23168), [#24332](https://github.com/vllm-project/vllm/pull/24332), [#24733](https://github.com/vllm-project/vllm/pull/24733), [#27860](https://github.com/vllm-project/vllm/pull/27860), [#33005](https://github.com/vllm-project/vllm/pull/33005), [#34483](https://github.com/vllm-project/vllm/pull/34483), [#37962](https://github.com/vllm-project/vllm/pull/37962), [#47155](https://github.com/vllm-project/vllm/pull/47155), ... (17 total) |
 | `vllm/model_executor/models/glm4v.py` | no retained PR matched this path |
 | `vllm/model_executor/models/glm_ocr.py` | [#33005](https://github.com/vllm-project/vllm/pull/33005), [#33350](https://github.com/vllm-project/vllm/pull/33350), [#37962](https://github.com/vllm-project/vllm/pull/37962), [#55389](https://github.com/vllm-project/vllm/pull/55389), [#65778](https://github.com/vllm-project/vllm/pull/65778) |
 | `vllm/model_executor/models/glm_ocr_mtp.py` | [#33005](https://github.com/vllm-project/vllm/pull/33005), [#56447](https://github.com/vllm-project/vllm/pull/56447), [#62234](https://github.com/vllm-project/vllm/pull/62234) |
@@ -14,10 +14,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
-- Git-traced PRs: 12
-- Extra PRs preserved from existing docs: 10
-- Total PRs in this document: 22
+- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
+- Git-traced PRs: 20
+- Extra PRs preserved from existing docs: 9
+- Total PRs in this document: 29
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -28,7 +28,12 @@
 | 2024-10-11 | [#9242](https://github.com/vllm-project/vllm/pull/9242) | merged | [Model] Add GLM-4v support and meet vllm==0.6.2 | `vllm/model_executor/models/chatglm.py`, `vllm/model_executor/models/glm4_vision_encoder.py`, `tests/models/decoder_only/vision_language/test_glm4.py` |
 | 2025-07-01 | [#19331](https://github.com/vllm-project/vllm/pull/19331) | merged | Add GLM-4.1V model | `vllm/model_executor/models/glm4_1v.py`, `vllm/model_executor/layers/rotary_embedding.py`, `vllm/multimodal/parse.py` |
 | 2025-07-28 | [#21678](https://github.com/vllm-project/vllm/pull/21678) | merged | Migrate Glm4vImageInputs, Glm4vVideoInputs to TensorSchema | `vllm/model_executor/models/glm4_1v.py` |
+| 2025-08-02 | [#22000](https://github.com/vllm-project/vllm/pull/22000) | merged | for glm-4.1V update | `vllm/model_executor/models/glm4_1v.py` |
 | 2025-08-13 | [#22751](https://github.com/vllm-project/vllm/pull/22751) | merged | [Model] Decouple glm4v | `vllm/model_executor/models/glm4_1v.py` |
+| 2025-08-19 | [#22949](https://github.com/vllm-project/vllm/pull/22949) | merged | Fix GLM-4.5V-FP8 numerical issue | `vllm/model_executor/models/glm4_1v.py` |
+| 2025-09-02 | [#23168](https://github.com/vllm-project/vllm/pull/23168) | merged | [Model] Support dp on ViT on GLM-4.5V | `vllm/model_executor/models/glm4_1v.py` |
+| 2025-09-08 | [#24332](https://github.com/vllm-project/vllm/pull/24332) | merged | [Model] Remove unnecessary CUDA sync of GLM-4.1V image and video preprocess | `vllm/model_executor/models/glm4_1v.py` |
+| 2025-09-12 | [#24733](https://github.com/vllm-project/vllm/pull/24733) | merged | [Model] Switch to Fused RMSNorm in GLM-4.1V model | `vllm/model_executor/models/glm4_1v.py` |
 | 2025-10-31 | [#27860](https://github.com/vllm-project/vllm/pull/27860) | merged | [Bugfix] Fix broken MRoPE for GLM-4.1V/GLM-4.5V | `vllm/model_executor/models/glm4_1v.py` |
 | 2026-01-26 | [#33005](https://github.com/vllm-project/vllm/pull/33005) | merged | [GLM-OCR] GLM-OCR with MTP Support | `vllm/model_executor/models/glm_ocr.py`, `vllm/model_executor/models/glm_ocr_mtp.py`, `vllm/model_executor/models/glm4_1v.py` |
 | 2026-01-29 | [#33350](https://github.com/vllm-project/vllm/pull/33350) | merged | [Bugfix] Fix broken GLM-OCR initialization | `vllm/model_executor/models/glm_ocr.py` |
@@ -43,10 +48,12 @@
 | 2026-06-16 | [#43586](https://github.com/vllm-project/vllm/pull/43586) | merged | [MM][Perf][CG] Support dual-path ViT full CUDA graph for DeepSeek-OCR | `vllm/model_executor/models/deepseek_ocr.py`, `docs/design/cuda_graphs_multimodal.md`, `tests/models/multimodal/generation/test_vit_cudagraph.py` |
 | 2026-07-03 | [#47155](https://github.com/vllm-project/vllm/pull/47155) | merged | [GLM4V] Avoid GLM4V processor init during startup metadata reads | `vllm/model_executor/models/glm4_1v.py` |
 | 2026-07-17 | [#48729](https://github.com/vllm-project/vllm/pull/48729) | merged | [Bugfix][GLM4V] Fix video dummy profiling and memory usage | `vllm/model_executor/models/glm4_1v.py`, `tests/models/multimodal/processing/test_glm4_1v.py` |
+| 2026-07-24 | [#49484](https://github.com/vllm-project/vllm/pull/49484) | merged | Fix GLM-4.1V video placeholder token ID handling. | `vllm/model_executor/models/glm4_1v.py`, `tests/models/multimodal/processing/test_glm4_1v.py` |
 | 2026-09-11 | [#56447](https://github.com/vllm-project/vllm/pull/56447) | merged | [Bugfix] Fix GLM-OCR MTP position masking during CUDA graph capture | `vllm/model_executor/models/glm_ocr_mtp.py` |
 | 2026-09-30 | [#55389](https://github.com/vllm-project/vllm/pull/55389) | merged | [Model] Extend device-side mm normalization to GLM4V/GLM5Next | `vllm/model_executor/models/glm4_1v.py`, `vllm/model_executor/models/glm_ocr.py` |
 | 2026-11-04 | [#62234](https://github.com/vllm-project/vllm/pull/62234) | merged | [Bugfix][Spec Decode] Align speculator hidden norm in GLM-4.5/4.6 MoE and GLM-OCR MTP with GLM5Next to recycle post-final-hidden. | `vllm/model_executor/models/glm_ocr_mtp.py` |
 | 2026-11-06 | [#65778](https://github.com/vllm-project/vllm/pull/65778) | merged | [Bugfix][Multimodal] Fix FlashInfer ViT attention for GLM-4.1V, GLM-OCR and GLM-5.3-Flash | `vllm/model_executor/models/glm_ocr.py`, `vllm/model_executor/models/glm4_1v.py` |
+| 2026-11-27 | [#68583](https://github.com/vllm-project/vllm/pull/68583) | merged | [Bugfix][Multimodal] Size video placeholders from the processor's sampled output in LLaVA, Qwen3-VL, Molmo2 and GLM-4.1V | `tests/models/multimodal/processing/test_glm4_1v.py`, `vllm/model_executor/models/glm4_1v.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -162,6 +169,14 @@ diff -- vllm/model_executor/models/glm4_1v.py
   - runtime: `vllm/model_executor/models/glm4_1v.py` modified +46/-65
 - Risk and verification: The diff ships test coverage in `tests/standalone_tests/test_tensor_schema.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
+### PR #22000 - for glm-4.1V update
+
+- Status/date: merged / 2025-08-02T08:46:57Z
+
+GLM vision models can share the same ViT and still require different language backbones. The model constructor chooses the dense GLM4 or the GLM4-MoE architecture from the checkpoint type rather than hard-wiring one LM. Check image feature insertion and language-model loading for both registered checkpoint classes.
+
+`architectures = ["Glm4MoeForCausalLM"]` · [Changed source: `vllm/model_executor/models/glm4_1v.py`](https://github.com/vllm-project/vllm/blob/25373b6c6cc2068e3914fa906d3240088f7af157/vllm/model_executor/models/glm4_1v.py) · [Full patch, 136 lines, 6 files, +24/−16](https://github.com/vllm-project/vllm/pull/22000/files)
+
 ### PR #22751 - [Model] Decouple glm4v
 
 - Link: https://github.com/vllm-project/vllm/pull/22751
@@ -188,6 +203,38 @@ diff -- vllm/model_executor/models/glm4_1v.py
 - Reviewed files:
   - runtime: `vllm/model_executor/models/glm4_1v.py` modified +21/-5
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/glm4_1v.py`, `vllm/model_executor/models/registry.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #22949 - Fix GLM-4.5V-FP8 numerical issue
+
+- Status/date: merged / 2025-08-19T07:56:32Z
+
+The GLM-4.5V FP8 checkpoint's quantization configuration names the vision QKV projection differently from the unquantized module. The constructor uses the quantized name when selecting its linear method. Compare vision embeddings and generation with the FP8 reference and retain the original BF16 loading case.
+
+`prefix=f"{prefix}.qkv_proj" if quant_config else f"{prefix}.qkv",` · [Changed source: `vllm/model_executor/models/glm4_1v.py`](https://github.com/vllm-project/vllm/blob/4efd43e9b45cec5a77c92bce3721774e8e51f533/vllm/model_executor/models/glm4_1v.py) · [Full patch, 227 lines, 3 files, +154/−5](https://github.com/vllm-project/vllm/pull/22949/files)
+
+### PR #23168 - [Model] Support dp on ViT on GLM-4.5V
+
+- Status/date: merged / 2025-09-02T10:48:19Z
+
+The vision encoder can operate in data parallel while the language model remains tensor parallel. The GLM constructor uses replicated projection layers for that selection and passes the choice through encoder execution. Compare multiple images across ranks in both encoder modes and verify each embedding returns to its original request.
+
+`self.use_data_parallel = multimodal_config.mm_encoder_tp_mode == "data"` · [Changed source: `vllm/model_executor/models/glm4_1v.py`](https://github.com/vllm-project/vllm/blob/2f0bab3f26678ebaacdbdd61e0bec581fa7e30b9/vllm/model_executor/models/glm4_1v.py) · [Full patch, 396 lines, 2 files, +145/−59](https://github.com/vllm-project/vllm/pull/23168/files)
+
+### PR #24332 - [Model] Remove unnecessary CUDA sync of GLM-4.1V image and video preprocess
+
+- Status/date: merged / 2025-09-08T06:10:55Z
+
+Image and video preprocessing converted GPU grid dimensions to host sizes more than once. Materialize the grid list once, reuse it for the vision call and compute split sizes from host data. Verify per-item embedding lengths for heterogeneously sized images and videos and profile the host synchronization.
+
+`grid_thw_list = grid_thw.tolist()` · [Changed source: `vllm/model_executor/models/glm4_1v.py`](https://github.com/vllm-project/vllm/blob/8a4660260624eb34c365da34e4962e6ed15bbc0b/vllm/model_executor/models/glm4_1v.py) · [Full patch, 42 lines, 1 files, +8/−4](https://github.com/vllm-project/vllm/pull/24332/files)
+
+### PR #24733 - [Model] Switch to Fused RMSNorm in GLM-4.1V model
+
+- Status/date: merged / 2025-09-12T16:12:23Z
+
+The GLM-4.1V vision block previously applied attention residual addition and the second RMSNorm separately. It now uses RMSNorm's residual interface and feeds the returned normalized tensor and residual to the MLP path. Compare block output and inspect whether the expected fused kernel actually ran.
+
+`x_fused_norm, residual = self.norm2(x, residual=x_attn)` · [Changed source: `vllm/model_executor/models/glm4_1v.py`](https://github.com/vllm-project/vllm/blob/f17c075884009a3bfb7c66cb0897719b8e18f196/vllm/model_executor/models/glm4_1v.py) · [Full patch, 23 lines, 1 files, +3/−2](https://github.com/vllm-project/vllm/pull/24733/files)
 
 ### PR #27860 - [Bugfix] Fix broken MRoPE for GLM-4.1V/GLM-4.5V
 
@@ -696,6 +743,14 @@ diff -- tests/models/multimodal/processing/test_glm4_1v.py
   - tests: `tests/models/multimodal/processing/test_glm4_1v.py` modified +52/-0
 - Risk and verification: The diff ships test coverage in `tests/models/multimodal/processing/test_glm4_1v.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
+### PR #49484 - Fix GLM-4.1V video placeholder token ID handling.
+
+- Status/date: merged / 2026-07-24T19:35:16Z
+
+The GLM-4.1V reference processor uses the image placeholder token for individual video frames under the supported processor/version combination. Obtain that ID from the processor and retain the legacy video ID fallback. Check the expanded prompt's frame token count against the reference, including encodings with different image and video IDs.
+
+`return hf_processor.image_token_id` · [Changed source: `vllm/model_executor/models/glm4_1v.py`](https://github.com/vllm-project/vllm/blob/c064fa52b6425b17dbc51fea2eaf4aac0f30863f/vllm/model_executor/models/glm4_1v.py) · [Full patch, 169 lines, 2 files, +24/−43](https://github.com/vllm-project/vllm/pull/49484/files)
+
 ### PR #56447 - [Bugfix] Fix GLM-OCR MTP position masking during CUDA graph capture
 
 - Link: https://github.com/vllm-project/vllm/pull/56447
@@ -818,6 +873,14 @@ diff -- vllm/model_executor/models/glm4_1v.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/glm_ocr.py` modified +29/-5; `vllm/model_executor/models/glm4_1v.py` modified +8/-1
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/glm_ocr.py`, `vllm/model_executor/models/glm4_1v.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #68583 - [Bugfix][Multimodal] Size video placeholders from the processor's sampled output in LLaVA, Qwen3-VL, Molmo2 and GLM-4.1V
+
+- Status/date: merged / 2026-11-27T11:13:11Z
+
+Video sampling overrides can change how many frames the processor supplies, leaving raw-input placeholder counts inconsistent. The affected multimodal processors use the effective sampled count/metadata when constructing placeholders. For GLM-4.1V and the other listed models, vary requested FPS and frame limits and compare prompt slots with returned video embeddings.
+
+`sampled_num_frames=frame_count,` · [Changed source: `vllm/model_executor/models/qwen3_vl.py`](https://github.com/vllm-project/vllm/blob/d83003b72257f7ae09e41530990eafdf62ff278f/vllm/model_executor/models/qwen3_vl.py) · [Full patch, 1,228 lines, 11 files, +543/−333](https://github.com/vllm-project/vllm/pull/68583/files)
 
 ## Gap-Closure Notes
 

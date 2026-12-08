@@ -16,6 +16,7 @@
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-mxfp8-cutlass.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-humming-mxfp4-mxfp8.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-marlin.yaml` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-aiter-triton-w4a16.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-baseline.yaml` | [#36179](https://github.com/vllm-project/vllm/pull/36179) |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-aiter.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-triton.yaml` | no retained PR matched this path |
@@ -46,7 +47,7 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
 - Git-traced PRs: 52
 - Extra PRs preserved from existing docs: 22
 - Total PRs in this document: 74

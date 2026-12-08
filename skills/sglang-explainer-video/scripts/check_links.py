@@ -59,7 +59,14 @@ def last_frame(project):
         if not ending.is_file():
             sys.exit(f"missing ending frame mounted by {index}: {ending}")
         return str(ending)
-    frames = sorted((root / "compositions/frames").glob("*.html"))
+    # A pre-assembly export may have numbered files of different widths.
+    frames = sorted(
+        (root / "compositions/frames").glob("*.html"),
+        key=lambda path: [
+            (0, int(part)) if part.isdigit() else (1, part.casefold())
+            for part in re.split(r"(\d+)", path.name)
+        ],
+    )
     if not frames:
         sys.exit(f"no frames under {project}/compositions/frames")
     return str(frames[-1])

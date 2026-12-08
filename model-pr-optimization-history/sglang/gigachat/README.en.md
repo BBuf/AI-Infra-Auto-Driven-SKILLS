@@ -23,7 +23,7 @@
 | `python/sglang/srt/function_call/gigachat35_detector.py` | [#29189](https://github.com/sgl-project/sglang/pull/29189) |
 | `python/sglang/srt/function_call/gigachat3_detector.py` | [#14765](https://github.com/sgl-project/sglang/pull/14765), [#19886](https://github.com/sgl-project/sglang/pull/19886) |
 | `python/sglang/srt/function_call/gigachat4_detector.py` | [#50613](https://github.com/sgl-project/sglang/pull/50613) |
-| `python/sglang/srt/models/gigachat35.py` | [#29189](https://github.com/sgl-project/sglang/pull/29189), [#40342](https://github.com/sgl-project/sglang/pull/40342), [#41252](https://github.com/sgl-project/sglang/pull/41252), [#41254](https://github.com/sgl-project/sglang/pull/41254), [#41438](https://github.com/sgl-project/sglang/pull/41438), [#41548](https://github.com/sgl-project/sglang/pull/41548), [#41549](https://github.com/sgl-project/sglang/pull/41549), [#41551](https://github.com/sgl-project/sglang/pull/41551), [#41553](https://github.com/sgl-project/sglang/pull/41553), [#41554](https://github.com/sgl-project/sglang/pull/41554), [#41555](https://github.com/sgl-project/sglang/pull/41555), [#41557](https://github.com/sgl-project/sglang/pull/41557), ... (23 total) |
+| `python/sglang/srt/models/gigachat35.py` | [#29189](https://github.com/sgl-project/sglang/pull/29189), [#40342](https://github.com/sgl-project/sglang/pull/40342), [#41252](https://github.com/sgl-project/sglang/pull/41252), [#41254](https://github.com/sgl-project/sglang/pull/41254), [#41438](https://github.com/sgl-project/sglang/pull/41438), [#41548](https://github.com/sgl-project/sglang/pull/41548), [#41549](https://github.com/sgl-project/sglang/pull/41549), [#41551](https://github.com/sgl-project/sglang/pull/41551), [#41553](https://github.com/sgl-project/sglang/pull/41553), [#41554](https://github.com/sgl-project/sglang/pull/41554), [#41555](https://github.com/sgl-project/sglang/pull/41555), [#41557](https://github.com/sgl-project/sglang/pull/41557), ... (24 total) |
 | `python/sglang/srt/models/gigachat35_mtp.py` | [#29189](https://github.com/sgl-project/sglang/pull/29189), [#40342](https://github.com/sgl-project/sglang/pull/40342), [#41548](https://github.com/sgl-project/sglang/pull/41548), [#41549](https://github.com/sgl-project/sglang/pull/41549), [#41553](https://github.com/sgl-project/sglang/pull/41553), [#41554](https://github.com/sgl-project/sglang/pull/41554), [#41555](https://github.com/sgl-project/sglang/pull/41555), [#41750](https://github.com/sgl-project/sglang/pull/41750), [#41812](https://github.com/sgl-project/sglang/pull/41812), [#42481](https://github.com/sgl-project/sglang/pull/42481), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#48781](https://github.com/sgl-project/sglang/pull/48781), ... (13 total) |
 | `python/sglang/srt/models/gigachat4.py` | [#50613](https://github.com/sgl-project/sglang/pull/50613) |
 | `python/sglang/srt/models/gigachat4_dflash2.py` | [#50613](https://github.com/sgl-project/sglang/pull/50613) |
@@ -32,10 +32,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
-- Git-traced PRs: 31
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
+- Git-traced PRs: 32
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 31
+- Total PRs in this document: 32
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -74,6 +74,7 @@
 | 2026-11-25 | [#50804](https://github.com/sgl-project/sglang/pull/50804) | merged | [Refactor] models: Fix silent failures and prune dead code in srt models and layers (2/4) | `python/sglang/srt/models/gigachat35.py` |
 | 2026-11-26 | [#50613](https://github.com/sgl-project/sglang/pull/50613) | merged | [Feat] gigachat4: Add GigaChat 4 support | `docs/src/snippets/configs/ai-sage/gigachat4.jsx`, `python/sglang/srt/models/gigachat4.py`, `python/sglang/srt/models/gigachat4_dflash2.py` |
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/GigaChat/GigaChat3.5-Reasoning.mdx`, `docs/cookbook/autoregressive/GigaChat/GigaChat3.5.mdx`, `docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx` |
+| 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/gigachat35.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1009,6 +1010,14 @@ diff -- docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx
 - Extracted files (not manually reviewed):
   - docs: `docs/cookbook/autoregressive/GigaChat/GigaChat3.5-Reasoning.mdx` modified +1/-0; `docs/cookbook/autoregressive/GigaChat/GigaChat3.5.mdx` modified +1/-0; `docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx` modified +1/-0
 - Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/GigaChat/GigaChat3.5-Reasoning.mdx`, `docs/cookbook/autoregressive/GigaChat/GigaChat3.5.mdx`, `docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #56084 - [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py
+
+- Status/date: merged / 2026-12-07T22:50:30Z
+
+Weight-name mapping and automatic loading were imported from the models package by loaders and model implementations. Their common home is now model_loader.auto_loader; the changed checkpoint classes import the shared implementation there. Check importability and a load with remapped names. This refactor alone establishes no change in serving speed.
+
+`from sglang.srt.model_loader.auto_loader import WeightsMapper` · [Changed source: `python/sglang/srt/layers/quantization/base_config.py`](https://github.com/sgl-project/sglang/blob/ff9b508f36b3d6ab5a26ec63e902e2a2389325a5/python/sglang/srt/layers/quantization/base_config.py) · [Full patch, 1,231 lines, 42 files, +290/−286](https://github.com/sgl-project/sglang/pull/56084/files)
 
 ## Gap-Closure Notes
 

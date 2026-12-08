@@ -88,7 +88,7 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [a61f5877417d](https://github.com/NVIDIA/TensorRT-LLM/commit/a61f5877417d18c0eb4f71e7f85a2fb98b256486) on 2026-12-08
+- Git timeline checked through [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc) on 2026-12-08
 - Git-traced PRs: 13
 - Extra PRs preserved from existing docs: 0
 - Total PRs in this document: 13

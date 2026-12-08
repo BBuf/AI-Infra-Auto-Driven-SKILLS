@@ -31,6 +31,7 @@ def test_pr_status_is_flagged():
 
 def test_ai_voice_line():
     assert C.AI_VOICE.search("中文讲解 + 中英双语字幕；配音为 AI 语音合成。")
+    assert C.AI_VOICE.search("配音是AI合成的，带中英字幕。")
     assert not C.AI_VOICE.search("SGLang PR 47683 讲解，约 13 分钟。")
 
 
@@ -99,3 +100,32 @@ def test_export_requires_picture_audio_and_duration(monkeypatch, capsys, streams
         assert any("✗" in line and error in line for line in output.splitlines())
     else:
         assert "180.2 s (3:00)" in output
+
+
+def test_project_checks_default_tracks_against_the_mounted_voice_interval(tmp_path):
+    (tmp_path / "index.html").write_text(
+        '<div data-composition-id="main" data-start="0" data-duration="120"></div>'
+        '<audio id="el-01-voice" data-start="4" data-duration="10"></audio>'
+        '<audio id="el-02-voice" data-start="90" data-duration="12"></audio>'
+        '<audio id="bgm" data-start="0" data-duration="120"></audio>'
+    )
+    picture = {"codec_type": "video", "start_time": "2", "duration": "120"}
+    other_audio = {"codec_type": "audio", "start_time": "2", "duration": "120"}
+    primary = {
+        "codec_type": "audio", "start_time": "6", "duration": "98",
+        "disposition": {"default": 1},
+    }
+    metadata = {"format": {"start_time": "2"}, "streams": [picture, other_audio, primary]}
+
+    def results():
+        checks = []
+        C.check_project(tmp_path, metadata, lambda ok, msg: checks.append(ok))
+        return checks
+
+    assert results() == [True, True]
+    for duration in ("18", "inf", "NaN", "N/A"):
+        primary["duration"] = duration
+        assert results() == [True, False], duration
+    primary["start_time"], primary["duration"] = "20", "110"
+    picture["duration"] = "110"
+    assert results() == [False, False]

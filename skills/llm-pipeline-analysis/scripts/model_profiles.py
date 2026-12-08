@@ -19,6 +19,7 @@ Profiles can be auto-inferred from a model's config.json via
 from __future__ import annotations
 
 import re
+from bisect import bisect_left
 from dataclasses import dataclass, replace
 from typing import Callable, Dict, List, Optional, Tuple
 
@@ -55,6 +56,12 @@ class ModelProfile:
     category_rules: list  # List[Tuple[str, str, Callable[[str], bool]]]
     simplify_rules: List[Tuple[str, str]]
     default_num_layers: int = 1
+    layer_roles: Tuple[str, ...] = ()
+
+    def role(self, layer_id):
+        return (
+            self.layer_roles[layer_id] if 0 <= layer_id < len(self.layer_roles) else ""
+        )
 
 
 # ---------------------------------------------------------------------------
@@ -389,7 +396,17 @@ def infer_profile(config: dict) -> ModelProfile:
         (("kimi_k3",), "kimi_k3"),
         (("glm5_next", "glm5_next_text"), "glm5_next"),
         (("hy_v4",), "hy_v4"),
-        (("qwen4_exp", "qwen4_exp_text"), "qwen4_exp"),
+        (
+            (
+                "qwen4_exp",
+                "qwen4_exp_text",
+                "qwen4_moe",
+                "qwen4_moe_text",
+                "qwen4",
+                "qwen4_text",
+            ),
+            "qwen4_exp",
+        ),
         (("nemotron_h",), "nemotron_h"),
         (("gemma4", "gemma4_text", "gemma4_unified", "gemma4_unified_text"), "gemma4"),
         (("glm_moe_dsa", "deepseek_v32"), "mla_dsa"),
@@ -468,11 +485,55 @@ for _name, _anchor, _bpl in [
         _NEW_CATEGORY_RULES + _DSV4_CATEGORY_RULES + _UNIVERSAL_CATEGORY_RULES,
         _UNIVERSAL_SIMPLIFY_RULES,
     )
+_qwen = BUILTIN_PROFILES["qwen4_exp"]
+_qwen.category_rules = [
+    ("  HC injection", "mhc_combine", _sub("sglang::hc_combine_kernel<")),
+    ("  HC/PLE grouped norm", "rmsnorm", _sub("sglang::grouped_gemma_rmsnorm_kernel<")),
+    (
+        "  QSA index preparation",
+        "qsa_index_prepare",
+        _any_sub(
+            "qsa_index_k_compress",
+            "qsa_index_q_prep",
+            "_expand_qsa_block_indices",
+            "_gather_qsa_compressed_keys",
+            "_pack_qsa_prefill_kv",
+        ),
+    ),
+    (
+        "  Paged attention",
+        "attention",
+        _any_sub("_sparse_gqa_chunk_prefill", "fmhaSm103aKernel_QE4m3KvE2m1"),
+    ),
+    ("  MoE router", "moe_gate", _sub("routingCustom::routingIndices")),
+    ("  Gated delta", "hybrid_linear", _any_sub("gdn_decode", "flashinfergdn_kernels")),
+] + _qwen.category_rules
 for _profile in (PROFILE_DSV4_CSA_HCA, PROFILE_DSV41):
     _profile.category_rules = _NEW_CATEGORY_RULES + _profile.category_rules
 
 
-def layer_label(layer_id, compress_ratio, num_layers, num_hash_layers=0):
+def configured_layer_roles(profile, config, num_layers):
+    """Report the declared decoder schedule after matching its length to the trace."""
+    types = config.get("layer_types") or ()
+    if len(types) != num_layers:
+        return ()
+    if profile.name == "qwen4_exp":
+        full = "QSA" if config.get("indexer_n_heads") is not None else "GQA"
+        roles = {"linear_attention": "GDN", "full_attention": full}
+        ple = config.get("ple_layer_ids") or ()
+        suffix = ["+PLE" if i + 1 in ple else "" for i in range(num_layers)]
+    elif profile.name == "gemma4":
+        roles = {"sliding_attention": "SWA", "full_attention": "GLOBAL"}
+        first_shared = num_layers - (config.get("num_kv_shared_layers") or 0)
+        suffix = ["+KV_REUSE" if i >= first_shared else "" for i in range(num_layers)]
+    else:
+        return ()
+    if any(kind not in roles for kind in types):
+        return ()
+    return tuple(roles[kind] + flag for kind, flag in zip(types, suffix))
+
+
+def layer_label(layer_id, compress_ratio, num_layers, num_hash_layers=0, role=""):
     """Composable work/routing flags; hash routing belongs to the prefix."""
     flags = []
     if layer_id == 0:
@@ -480,7 +541,8 @@ def layer_label(layer_id, compress_ratio, num_layers, num_hash_layers=0):
     if layer_id == num_layers - 1:
         flags.append("FINAL")
     flags.append(
-        {0: "SWA_ONLY", 4: "CSA_C4", 128: "HCA_C128", 2: "V41_C2", 1: "V41_C1"}.get(
+        role
+        or {0: "SWA_ONLY", 4: "CSA_C4", 128: "HCA_C128", 2: "V41_C2", 1: "V41_C1"}.get(
             compress_ratio, "GENERIC"
         )
     )
@@ -521,10 +583,14 @@ def select_gpu(events, pid=None, device=None):
 
 
 def configure_anchor_profile(profile, anchor, blocks_per_layer=None):
-    bpl = blocks_per_layer or (
-        2
-        if any(x.lower() in anchor.lower() for x in RESIDUAL_ANCHORS)
-        else profile.blocks_per_layer
+    bpl = (
+        blocks_per_layer
+        if blocks_per_layer is not None
+        else (
+            2
+            if any(x.lower() in anchor.lower() for x in RESIDUAL_ANCHORS)
+            else profile.blocks_per_layer
+        )
     )
     if bpl < 1:
         raise ValueError("--blocks-per-layer must be positive")
@@ -578,10 +644,113 @@ _LLAMA_KERNEL_RULES = [
 ]
 
 
+def _qwen_hc_boundaries(gpu, profile, blocks_per_layer, offset):
+    """Slice verified SGLang HC branches, keeping PLE inside its own layer."""
+    names = [event.get("name", "") for event in gpu]
+    combines = [
+        i for i, name in enumerate(names) if "sglang::hc_combine_kernel<" in name
+    ]
+    norms = [
+        i
+        for i, name in enumerate(names)
+        if "sglang::grouped_gemma_rmsnorm_kernel<" in name
+    ]
+    if not combines or not norms:
+        return None
+    count = 2 * len(profile.layer_roles)
+    error = "Incompatible Qwen HC schedule; check phase, PLE config and rank or supply a verified --anchor-kernel"
+    if len(combines) % count or blocks_per_layer not in (None, 2) or offset:
+        raise ValueError(error)
+    # The first grouped norm is the first layer's HC read. On a PLE layer
+    # three additional grouped norms run before its attention combine.
+    if "+PLE" in profile.layer_roles[0]:
+        raise ValueError(error)
+    layer_gpu, blocks = [], []
+    norm_start = 0
+    for block, end in enumerate(combines):
+        pos = block % count
+        role = profile.layer_roles[pos // 2]
+        norm_stop = bisect_left(norms, end, lo=norm_start)
+        expected = 1 + (3 if pos % 2 == 0 and "+PLE" in role else 0)
+        if pos == 0 and block:
+            expected += 1  # previous pass's output mixer
+        if norm_stop - norm_start != expected:
+            raise ValueError(error)
+        start = norms[norm_stop - 1] if pos == 0 else combines[block - 1] + 1
+        if pos % 2 == 0:
+            # A plausible total can still hide an unrelated or shifted stack.
+            # Check the active branch of every hybrid layer before labeling it.
+            markers = (
+                ("qsa_index_q_prep_kernel",)
+                if role.startswith("QSA")
+                else ("gdn_decode", "flashinfergdn_kernels")
+            )
+            if not any(
+                any(marker in name for marker in markers) for name in names[start:end]
+            ):
+                raise ValueError(error)
+        blocks.append(len(layer_gpu))
+        layer_gpu.extend(
+            {**gpu[i], "_pipeline_kernel_index": i} for i in range(start, end + 1)
+        )
+        norm_start = norm_stop
+    if len(norms) - norm_start != 1:
+        raise ValueError(error)
+    label = "SGLang Qwen HC read and attention/FFN combine"
+    return (
+        layer_gpu,
+        blocks + [len(layer_gpu)],
+        configure_anchor_profile(profile, label, 2),
+        label,
+    )
+
+
 def resolve_layer_trace(
-    gpu, profile, config, num_layers, anchor, blocks_per_layer, offset
+    gpu,
+    profile,
+    config,
+    num_layers,
+    anchor,
+    blocks_per_layer,
+    offset,
+    extra_anchors_per_pass=0,
 ):
     """Return the kernel view, block starts, effective profile and anchor description."""
+    roles = configured_layer_roles(profile, config, num_layers)
+    if roles:
+        profile = replace(profile, layer_roles=roles)
+    if extra_anchors_per_pass < 0 or (extra_anchors_per_pass and not anchor):
+        raise ValueError(
+            "Extra pass anchors need a nonnegative count and an explicit --anchor-kernel"
+        )
+    if extra_anchors_per_pass:
+        profile = configure_anchor_profile(profile, anchor, blocks_per_layer)
+        blocks = num_layers * profile.blocks_per_layer
+        cadence = blocks + extra_anchors_per_pass
+        # The first post-stack boundary closes the final layer. Keep no
+        # post-stack or inter-pass GPU work in any decoder layer report.
+        matches = checked_anchor_indices(gpu, anchor, 1, cadence, offset)[:-1]
+        layer_gpu, indices = [], []
+        for start in range(0, len(matches), cadence):
+            first, stop = matches[start], matches[start + blocks]
+            indices.extend(
+                len(layer_gpu) + i - first for i in matches[start : start + blocks]
+            )
+            layer_gpu.extend(
+                {**gpu[i], "_pipeline_kernel_index": i} for i in range(first, stop)
+            )
+        return layer_gpu, indices + [len(layer_gpu)], profile, anchor
+
+    if (
+        not anchor
+        and profile.name == "qwen4_exp"
+        and roles
+        and all(role.startswith(("QSA", "GDN")) for role in roles)
+    ):
+        resolved = _qwen_hc_boundaries(gpu, profile, blocks_per_layer, offset)
+        if resolved:
+            return resolved
+
     native_norms = {
         "llama": (_SGLANG_RMSNORM_MODE, "0", "1", "SGLang Llama"),
         "qwen2": (_VLLM_RMSNORM_MODE, None, "fused_add_", "vLLM Qwen2"),

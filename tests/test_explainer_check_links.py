@@ -48,3 +48,11 @@ def test_publish_selects_the_mounted_ending_and_reports_missing_file(tmp_path):
     (directory / "05-end.html").unlink()
     with pytest.raises(SystemExit, match="05-end"):
         L.last_frame(tmp_path)
+
+
+def test_frame_only_project_orders_numeric_labels(tmp_path):
+    directory = tmp_path / "compositions/frames"
+    directory.mkdir(parents=True)
+    for name in ("99-end-of-first-cut.html", "100b-ending.html", "100a-takeaway.html"):
+        (directory / name).touch()
+    assert Path(L.last_frame(tmp_path)).name == "100b-ending.html"

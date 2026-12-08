@@ -119,7 +119,7 @@ The upstream SM100 test for a 4608 × 5120 weight records JIT cache misses, exec
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ac7dba0aa5d9](https://github.com/NVIDIA/TensorRT-LLM/commit/ac7dba0aa5d926856e19a5d4416b4c116486420f) on 2026-12-07
+- Git timeline checked through [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc) on 2026-12-08
 - Git-traced PRs: 41
 - Extra PRs preserved from existing docs: 0
 - Total PRs in this document: 41

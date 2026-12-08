@@ -1,0 +1,98 @@
+schema_version: 1
+source:
+  kind: llm_serving_cookbook
+  source_recipe_file: sglang/python/sglang/cli/_commands/poolside--Laguna-S-2.1.json
+  recorded_heads:
+    sglang: 1e14b05c174142c087e2c88ffc2545c8e673112c
+    vllm: b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9
+    tensorrt_llm: a08399bed39147c05f87b7aefe81bf9f8ecc6ecc
+    tokenspeed: 8573652c428e41d8c5c735fe502534092c20108c
+    vllm_recipes: 068d1ea14ddb63cd7ba1852702e1beef0ea74e13
+  translation: Upstream verified single-node command with a pinned checkpoint. Benchmark uses text-only
+    chat and summarization.
+  required_image: lmsysorg/sglang:latest
+  cookbook_cell: https://docs.sglang.io/cookbook/autoregressive/Poolside/Laguna-S-2.1#hw=h200&variant=default&quant=bf16&strategy=high-throughput&nodes=single
+model:
+  name: poolside/Laguna-S-2.1
+  tokenizer: poolside/Laguna-S-2.1
+  precision: bf16
+  quantization: model default
+hardware:
+  accelerator: NVIDIA H200
+  gpu_count: 8
+  multi_node: false
+dataset:
+  kind: random
+  num_prompts: 80
+  scenario_names:
+  - chat
+  - summarization
+  input_len:
+  - 1000
+  - 8000
+  output_len:
+  - 1000
+  - 1000
+benchmark:
+  endpoint: /v1/chat/completions
+  backend: openai-compatible
+  tokenizer: ./tokenizers/laguna-s-2.1-0f573140834b
+  max_concurrency:
+  - null
+  - 8
+  - 16
+  extra_request_body:
+    temperature: 0.0
+  qps:
+    lower: 0.25
+    upper: 4.0
+    tolerance: 0.1
+  sla:
+    max_p50_ttft_ms: 1500
+    max_p50_tpot_ms: 30
+    min_success_rate: 0.99
+  output_dir: ./auto_benchmark_results/cookbook-llm/laguna-s-2.1
+search:
+  tier: 1
+  max_candidates_per_framework: 1
+  candidate_generation: baseline_first_bounded_product
+  resume: true
+frameworks:
+  sglang:
+    enabled: true
+    support_status: verified_at_recorded_head
+    server_command: sglang serve
+    config_source: sglang_native_cookbook
+    base_server_flags:
+      model_path: poolside/Laguna-S-2.1
+      trust_remote_code: true
+      reasoning_parser: poolside_v1
+      tool_call_parser: poolside_v1
+      tp: 8
+      mem_fraction_static: '0.80'
+      host: 0.0.0.0
+      port: 30000
+      revision: 0f573140834b11cfac0c2af97a101a7a69a13e22
+    search_space: {}
+  vllm:
+    enabled: true
+    support_status: upstream_recipe_at_recorded_head
+    server_command: vllm serve
+    config_source: https://github.com/vllm-project/recipes/blob/068d1ea14ddb63cd7ba1852702e1beef0ea74e13/models/poolside/Laguna-S-2.1.yaml
+    minimum_version: 0.25.0
+    base_server_flags:
+      trust_remote_code: true
+      tensor_parallel_size: 8
+      max_model_len: 262144
+      enable_auto_tool_choice: true
+      tool_call_parser: poolside_v1
+      reasoning_parser: poolside_v1
+      revision: 0f573140834b11cfac0c2af97a101a7a69a13e22
+      tokenizer_revision: 0f573140834b11cfac0c2af97a101a7a69a13e22
+    search_space: {}
+  tensorrt_llm:
+    enabled: false
+    support_status: not_verified_at_recorded_head
+  tokenspeed:
+    enabled: false
+    support_status: not_verified_at_recorded_head

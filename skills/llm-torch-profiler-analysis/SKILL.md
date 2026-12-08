@@ -55,6 +55,19 @@ input, the CLI reports that it found no timed GPU compute kernels and renders
 the available tables. Live capture waits for GPU work because a CPU frontend
 export can finish before the worker export.
 
+Directory lookup honors `--pid-substring` while selecting the GPU trace for
+each stage. For example, `--pid-substring "[TP01-EP00]"` selects an actual
+matching GPU process in a merged capture even when the directory also holds
+native worker files with numeric PIDs. Each stage prefers a usable original
+worker and can fall back to its own merged export. Compare the same rank in
+both mapping and formal traces. [SGLang ProfileMerger](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/utils/profile_merger.py).
+
+Kineto traces containing SGLang's `sglang.vlm.*` user ranges can identify the
+framework even without Python stacks or an accompanying server-args file.
+On B300 Qwen4-35B-A3B-FP8 eager traces, distinguish HC combine, grouped Gemma
+norm, MoE router, GDN and paged attention in the kernel table. The grouped
+norm also occurs inside PLE. See the [Qwen4 layer boundaries](../llm-pipeline-analysis/SKILL.md#layer-type-classification).
+
 For rank skew or collective waits, analyze each worker file separately. For an
 SGLang merged file, pass its path explicitly with e.g. `--pid-substring '[TP01-EP00]'`.
 Use the full label visible on that worker's GPU PID. The filter applies to the

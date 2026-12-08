@@ -44,14 +44,14 @@
 | `vllm/models/nemotron_shortcut/nvidia/sdsa/kv_cache_grouping.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
 | `vllm/models/nemotron_shortcut/nvidia/sdsa/mask.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198) |
 | `vllm/models/nemotron_shortcut/nvidia/sdsa/prefill.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#69738](https://github.com/vllm-project/vllm/pull/69738), [#71276](https://github.com/vllm-project/vllm/pull/71276), [#72213](https://github.com/vllm-project/vllm/pull/72213) |
-| `vllm/models/nemotron_shortcut/nvidia/vision.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#69642](https://github.com/vllm-project/vllm/pull/69642), [#71333](https://github.com/vllm-project/vllm/pull/71333) |
+| `vllm/models/nemotron_shortcut/nvidia/vision.py` | [#68198](https://github.com/vllm-project/vllm/pull/68198), [#69642](https://github.com/vllm-project/vllm/pull/69642), [#71333](https://github.com/vllm-project/vllm/pull/71333), [#71846](https://github.com/vllm-project/vllm/pull/71846) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea1e6f65f2fe](https://github.com/vllm-project/vllm/commit/ea1e6f65f2fec8acafa150f4bea697fbee75bb61) on 2026-12-08
-- Git-traced PRs: 13
+- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
+- Git-traced PRs: 14
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 13
+- Total PRs in this document: 14
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -72,6 +72,7 @@
 | 2026-12-07 | [#71540](https://github.com/vllm-project/vllm/pull/71540) | merged | [Bugfix][Model] Track Nemotron Shortcut expert refits | `tests/models/nemotron_shortcut/moe/test_moe.py`, `vllm/models/nemotron_shortcut/nvidia/moe/layer.py` |
 | 2026-12-07 | [#71541](https://github.com/vllm-project/vllm/pull/71541) | merged | [Bugfix][Model] Preserve Nemotron Shortcut MXFP8 scale addresses | `tests/models/nemotron_shortcut/moe/test_kernels.py`, `vllm/models/nemotron_shortcut/nvidia/moe/flashinfer.py` |
 | 2026-12-07 | [#72213](https://github.com/vllm-project/vllm/pull/72213) | merged | [Spec Decode][Nemotron Shortcut] Reuse SDSA indices across MTP drafts | `tests/models/nemotron_shortcut/sdsa/test_sdsa_backend.py`, `vllm/models/nemotron_shortcut/nvidia/sdsa/attention.py`, `tests/models/nemotron_shortcut/test_sdsa_engine.py` |
+| 2026-12-08 | [#71846](https://github.com/vllm-project/vllm/pull/71846) | merged | [Misc] Raise the minimum Transformers version to 5.18.0 | `vllm/models/nemotron_shortcut/nvidia/vision.py`, `vllm/model_executor/models/llava_onevision.py`, `tests/models/multimodal/processing/test_llava_onevision.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -429,6 +430,14 @@ tl.store(indices + slot, position)
 ```
 
 With draft-key inclusion enabled, a missing causal key fills a −1 slot or replaces the smallest logical position. An existing key stays in place. Review the projection bypass in model.py, the MTP configuration, logical top-k storage in prefill.py and the update in attention.py. Backend tests exercise fused/unfused prefill and unequal query lengths. The engine test compares sharing off, frozen selection and fresh draft keys. Upstream reports acceptance by SPEED Bench split at DL7, k=2048, temperature 1 and concurrency 32. Its CPU config test and predecessor GPU results have distinct revisions. [Full diff, 752 lines across seven files, +463/−18](https://github.com/vllm-project/vllm/pull/72213/files) · [Selection and KV update](https://github.com/vllm-project/vllm/blob/ea1e6f65f2fec8acafa150f4bea697fbee75bb61/vllm/models/nemotron_shortcut/nvidia/sdsa/attention.py#L83-L191) · [Reported measurements](https://github.com/vllm-project/vllm/pull/72213).
+
+### PR #71846 - [Misc] Raise the minimum Transformers version to 5.18.0
+
+- Status/date: merged / 2026-12-08T01:03:45Z
+
+Raising the Transformers floor to 5.18 also updates model configuration conventions, including the indexed-attention layer type. Check parsing of sparse-layer and MTP configuration on actual installed Transformers and checkpoint files before attributing a startup change to the kernel. This dependency change affects several model families.
+
+`SPARSE_ATTENTION = "indexed_attention"` · [Changed source: `vllm/models/hy_v4_flash/configs.py`](https://github.com/vllm-project/vllm/blob/bc6b89ad68217d7efa9e9a59631aebc1a04464a5/vllm/models/hy_v4_flash/configs.py) · [Full patch, 647 lines, 28 files, +38/−148](https://github.com/vllm-project/vllm/pull/71846/files)
 
 ## Gap-Closure Notes
 

@@ -24,7 +24,7 @@
 | `python/sglang/srt/configs/unlimited_ocr.py` | [#29186](https://github.com/sgl-project/sglang/pull/29186), [#42725](https://github.com/sgl-project/sglang/pull/42725), [#47196](https://github.com/sgl-project/sglang/pull/47196), [#49189](https://github.com/sgl-project/sglang/pull/49189), [#53454](https://github.com/sgl-project/sglang/pull/53454) |
 | `python/sglang/srt/configs/unlimited_ocr_v2.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196) |
 | `python/sglang/srt/entrypoints/warmups/unlimited_ocr_v2.py` | [#48932](https://github.com/sgl-project/sglang/pull/48932) |
-| `python/sglang/srt/layers/attention/unlimited_ocr_v2_backend.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47921](https://github.com/sgl-project/sglang/pull/47921), [#53249](https://github.com/sgl-project/sglang/pull/53249) |
+| `python/sglang/srt/layers/attention/unlimited_ocr_v2_backend.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47921](https://github.com/sgl-project/sglang/pull/47921), [#53249](https://github.com/sgl-project/sglang/pull/53249), [#55873](https://github.com/sgl-project/sglang/pull/55873) |
 | `python/sglang/srt/models/unlimited_ocr.py` | [#29186](https://github.com/sgl-project/sglang/pull/29186), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#40357](https://github.com/sgl-project/sglang/pull/40357), [#44845](https://github.com/sgl-project/sglang/pull/44845), [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#50804](https://github.com/sgl-project/sglang/pull/50804) |
 | `python/sglang/srt/models/unlimited_ocr_v2.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#47921](https://github.com/sgl-project/sglang/pull/47921), [#48781](https://github.com/sgl-project/sglang/pull/48781) |
 | `python/sglang/srt/models/unlimited_ocr_v2_support/__init__.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196) |
@@ -62,10 +62,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
-- git 追溯 PR 数: 60
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
+- git 追溯 PR 数: 61
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 60
+- 当前文档总 PR 数: 61
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -133,6 +133,7 @@
 | 2026-12-03 | [#54331](https://github.com/sgl-project/sglang/pull/54331) | merged | [Refactor] cleanup: Remove dead code left by recent refactors, with no behavior change | `python/sglang/srt/models/unlimited_ocr_v2_support/crop_transfer.py`, `python/sglang/srt/models/unlimited_ocr_v2_support/async_shm.py`, `python/sglang/srt/models/unlimited_ocr_v2_support/scheduler_runtime.py` |
 | 2026-12-03 | [#54834](https://github.com/sgl-project/sglang/pull/54834) | merged | [Refactor] scheduler: Sample non-speculative overlap steps behind the sampling barrier | `python/sglang/srt/models/unlimited_ocr_v2_support/scheduler_runtime.py` |
 | 2026-12-05 | [#53957](https://github.com/sgl-project/sglang/pull/53957) | merged | [Chore] ci: Update test est_time values | `test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py`, `test/registered/unit/models/unlimited_ocr_v2/test_document_split.py`, `test/registered/vlm/test_unlimited_ocr_server.py` |
+| 2026-12-07 | [#55873](https://github.com/sgl-project/sglang/pull/55873) | merged | [Refactor] layers: Move code that layers import out of model modules | `python/sglang/srt/layers/attention/unlimited_ocr_v2_backend.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2124,6 +2125,14 @@ diff -- test/registered/vlm/test_unlimited_ocr_server.py
 - 提取文件（未人工审阅）:
   - tests: `test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py` modified +1/-1; `test/registered/unit/models/unlimited_ocr_v2/test_document_split.py` modified +1/-1; `test/registered/vlm/test_unlimited_ocr_server.py` modified +1/-1
 - 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py`, `test/registered/unit/models/unlimited_ocr_v2/test_document_split.py`, `test/registered/vlm/test_unlimited_ocr_server.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #55873 - [Refactor] layers: Move code that layers import out of model modules
+
+- 状态/时间: merged / 2026-12-07T20:22:48Z
+
+通用注意力组件对模型模块的反向导入造成耦合。重构后根据当前 forward 模式递归解析组合后端，ShortConv 共享实现也移入内核层。更改导入后应对照完整与混合包装器的实际后端，并运行 QSA 与 ShortConv 的基准测试用例。
+
+`return self.full_attn_backend.resolve(forward_mode)` · [改动源码: `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py`](https://github.com/sgl-project/sglang/blob/7623e374c41fda7de826adc57b8f5ae558e262c4/python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py) · [完整补丁 775 行，31 个文件，+110/−165](https://github.com/sgl-project/sglang/pull/55873/files)
 
 ## 补漏结论
 

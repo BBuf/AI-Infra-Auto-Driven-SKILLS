@@ -60,5 +60,5 @@ hf check 2>&1 | tail -1
 [ "$STOP" = check ] && exit 0
 
 hf render --skill=pr-to-video --quality high --output renders/video_revoiced.mp4 2>&1 | tail -2
-"$SEV_PY" -I "$SEV_SKILL/scripts/publish_check.py" --video renders/video_revoiced.mp4
+"$SEV_PY" -I "$SEV_SKILL/scripts/publish_check.py" --project "$P" --video renders/video_revoiced.mp4
 echo REVOICE_DONE
