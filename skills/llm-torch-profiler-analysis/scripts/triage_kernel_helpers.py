@@ -1321,30 +1321,47 @@ def canonicalize_name(name: str) -> str:
     return text
 
 
+QUANT_DTYPE_TOKEN = r"(?:mxfp[48]|nvfp4|fp[48]|float8)"
 NEGATED_QUANT_RE = re.compile(
-    r"(?<![0-9a-z])(?:quantization[\\/])?(?:un|non)[_-]?quant(?:ized)?",
-    re.IGNORECASE,
+    r"(?:(?<![a-zA-Z0-9])|(?=Un|Non))(?i:(?:un|non)[_-]?quant(?:ized?|ization)?)"
+    rf"(?:[_-](?i:{QUANT_DTYPE_TOKEN}))?(?=$|[^a-zA-Z0-9]|[A-Z])"
 )
-QUANT_DTYPE_NEEDLES = frozenset({"fp8", "fp4", "mxfp", "mxfp4", "nvfp4", "float8"})
+QUANT_PACKAGE_RE = re.compile(r"(?<![a-zA-Z0-9_])quantization(?=[.\\/])", re.I)
+DTYPE_COPY_RE = re.compile(
+    rf"(?<![a-z0-9])(?:copy[_-]{QUANT_DTYPE_TOKEN}|{QUANT_DTYPE_TOKEN}[_-]copy)(?![a-z0-9])",
+    re.I,
+)
+FP8_CACHE_TYPE_RE = re.compile(
+    r"\(\s*(?:::)?(?:\w+::)*Fp8KVCacheDataType\s*\)\s*(\d+)\b|\bFp8KVCacheDataType\b",
+    re.I,
+)
+QUANT_DTYPE_NEEDLES = frozenset(
+    {"fp8", "fp4", "mxfp", "mxfp4", "mxfp8", "nvfp4", "float8"}
+)
 MOE_EVIDENCE_KEYWORDS = (
-    "fused_moe",
     "moe",
     "expert",
     "deepep",
     "moonep",
+    "fused_topk_deepseek",
+    "aiter_fused_topk",
+    "_append_shared_to_topk_output",
     "grouped_topk",
-    "biased_grouped_topk",
     "topk_gating",
-    "topkgating",
-    "routed_",
     "routed scaling",
-    "router",
+    "router_gemm",
 )
-MOE_MODEL_HINTS = ("moe", "mixtral")
+MOE_MODEL_NAME = re.compile(r"(?:^|[-_.])(?:moe|mixtral)(?:$|[-_.])", re.I)
 
 
-def strip_negated_quant_terms(text: str) -> str:
-    return NEGATED_QUANT_RE.sub(" ", text)
+@lru_cache(maxsize=32768)
+def quant_evidence_text(text: str) -> str:
+    # vLLM demangles kAuto, kFp8E4M3 and kFp8E5M2 as enum casts 0, 1 and 2.
+    # Named FP8 enumerators retain their own dtype after removing the type name.
+    text = FP8_CACHE_TYPE_RE.sub(lambda m: " fp8 " if m[1] in {"1", "2"} else " ", text)
+    text = QUANT_PACKAGE_RE.sub(" ", text)
+    text = NEGATED_QUANT_RE.sub(" ", text)
+    return DTYPE_COPY_RE.sub(" ", text).lower()
 
 
 def is_quant_evidence_needle(needle_compact: str) -> bool:
@@ -1371,12 +1388,9 @@ def classify_kernel(name: str) -> str:
     if contains_any_keyword(lowered, MEMORY_WEAK_KEYWORDS) and not looks_compute_like:
         return "memory"
     for category, keywords in CATEGORY_PATTERNS:
-        if category == "quantize":
-            candidate_text = strip_negated_quant_terms(lowered)
-            if candidate_text != lowered and "quant" not in candidate_text:
-                continue
-        else:
-            candidate_text = lowered
+        candidate_text = (
+            quant_evidence_text(name) if category == "quantize" else lowered
+        )
         if contains_any_keyword(candidate_text, keywords):
             return category
     if (
@@ -2556,54 +2570,46 @@ def alias_kernel_entry_lookup(
 def row_matches(row: KernelRow, *needles: str) -> bool:
     lowered = " ".join([row.name, row.location, row.cpu_op]).lower()
     lowered_compact = normalize_match_text(lowered)
-    quant_safe_lowered: Optional[str] = None
-    quant_safe_compact: Optional[str] = None
+    quant_fields = None
     for needle in needles:
         needle_lowered = needle.lower()
         needle_compact = normalize_match_text(needle)
         if is_quant_evidence_needle(needle_compact):
-            if quant_safe_lowered is None:
-                quant_safe_lowered = strip_negated_quant_terms(lowered)
-                quant_safe_compact = normalize_match_text(quant_safe_lowered)
-            if (
-                needle_compact in QUANT_DTYPE_NEEDLES
-                and quant_safe_lowered != lowered
-                and "quant" not in quant_safe_lowered
+            if quant_fields is None:
+                fields = map(quant_evidence_text, (row.name, row.location, row.cpu_op))
+                quant_fields = [
+                    (field, normalize_match_text(field)) for field in fields
+                ]
+            if any(
+                needle_lowered in field or needle_compact in compact
+                for field, compact in quant_fields
             ):
-                continue
-            target_lowered = quant_safe_lowered
-            target_compact = quant_safe_compact or ""
-        else:
-            target_lowered = lowered
-            target_compact = lowered_compact
-        if needle_lowered in target_lowered or (
-            needle_compact and needle_compact in target_compact
+                return True
+        elif needle_lowered in lowered or (
+            needle_compact and needle_compact in lowered_compact
         ):
             return True
     return False
 
 
 def row_has_moe_evidence(row: KernelRow) -> bool:
-    if row.category == "router":
-        return True
-    cleaned_location = row.location.replace("sglang_omni_router", "sglang_omni")
-    if cleaned_location != row.location:
-        row = KernelRow(
-            row.name,
-            row.category,
-            row.aggregate,
-            cleaned_location,
-            row.cpu_op,
-            row.entry,
-        )
-    return row_matches(row, *MOE_EVIDENCE_KEYWORDS)
+    return row.category == "router" or row_matches(row, *MOE_EVIDENCE_KEYWORDS)
+
+
+def checkpoint_model_name(model_path: str) -> str:
+    model = Path(model_path.replace("\\", "/"))
+    # A Hub cache snapshot stores the model ID above snapshots/<revision>.
+    if model.parent.name == "snapshots" and model.parent.parent.name.startswith(
+        "models--"
+    ):
+        return model.parent.parent.name.rsplit("--", 1)[-1]
+    return model.name
 
 
 def trace_has_moe_evidence(
     kernel_rows: Sequence[KernelRow], model_path: str = ""
 ) -> bool:
-    lowered_model = model_path.lower()
-    return any(h in lowered_model for h in MOE_MODEL_HINTS) or any(
+    return bool(MOE_MODEL_NAME.search(checkpoint_model_name(model_path))) or any(
         row_has_moe_evidence(r) for r in kernel_rows
     )
 
@@ -2697,11 +2703,12 @@ def merge_kernel_rows(*groups: Sequence[KernelRow]) -> List[KernelRow]:
 
 
 def pattern_model_matches(spec: FusionPatternSpec, model_path: str) -> bool:
+    model_name = checkpoint_model_name(model_path)
     if spec.model_include and not any(
-        token in model_path for token in spec.model_include
+        token in model_name for token in spec.model_include
     ):
         return False
-    if spec.model_exclude and any(token in model_path for token in spec.model_exclude):
+    if spec.model_exclude and any(token in model_name for token in spec.model_exclude):
         return False
     return True
 

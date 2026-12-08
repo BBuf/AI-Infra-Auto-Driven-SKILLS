@@ -1131,7 +1131,6 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
         self.assertIn(best, chain)
         self.assertGreater(overlap.source_scope_priority(best), 0)
 
-
     def make_kernel_row(
         self,
         name: str,
@@ -1273,6 +1272,58 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
                 }
                 self.assertEqual(found, expected)
 
+    def test_cache_dtype_enum_value_controls_quantization_evidence(self) -> None:
+        kernel = self.mod.kernel_helpers
+        norm = self.make_kernel_row("rmsnorm_kernel", 20)
+        for suffix, is_fp8 in (
+            ("(vllm::Fp8KVCacheDataType)0", False),
+            ("vllm::Fp8KVCacheDataType::kAuto", False),
+            ("(vllm::Fp8KVCacheDataType)1", True),
+            ("(vllm::Fp8KVCacheDataType)2", True),
+            ("vllm::Fp8KVCacheDataType::kFp8E4M3", True),
+            ("vllm::Fp8KVCacheDataType::kFp8E5M2", True),
+        ):
+            with self.subTest(suffix=suffix):
+                name = f"vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, {suffix}>"
+                row = self.make_kernel_row(name, 100)
+                self.assertEqual(row.category == "quantize", is_fp8)
+                self.assertEqual(kernel.row_matches(row, "fp8"), is_fp8)
+                found = kernel.detect_fusion_opportunities(
+                    [norm, row], 120, None, "vllm"
+                )
+                self.assertEqual(
+                    "vLLM-origin RMSNorm + Quantization"
+                    in {item.pattern for item in found},
+                    is_fp8,
+                )
+
+    def test_negated_method_does_not_hide_independent_quantization(self) -> None:
+        kernel = self.mod.kernel_helpers
+        source = "sglang/srt/layers/quantization/unquant.py:1096 UnquantizedLinearMethod.apply"
+        for symbol, op, needle in (
+            ("vllm::convert_fp8_kernel", "aten::_to_copy", "fp8"),
+            ("elementwise_kernel", "vllm::scaled_fp8", "fp8"),
+            ("dequantize_kernel", "aten::mul", "quant"),
+            ("requantize_kernel", "aten::mul", "quant"),
+        ):
+            with self.subTest(symbol=symbol, op=op):
+                row = self.make_kernel_row(symbol, 50, source, op)
+                self.assertTrue(kernel.row_matches(row, needle))
+        for site in (
+            "sglang/srt/hardware_backend/npu/quantization/moe_methods.py:1240 NPUUnquantMoEMethod.apply",
+            "sglang.srt.layers.quantization.unquant.UnquantizedLinearMethod.apply",
+        ):
+            with self.subTest(site=site):
+                self.assertFalse(
+                    kernel.row_matches(
+                        self.make_kernel_row("grouped_mm", 40, site), "quant"
+                    )
+                )
+        for symbol in ("runQuant", "RUNQUANT_KERNEL"):
+            self.assertTrue(
+                kernel.row_matches(self.make_kernel_row(symbol, 20), "quant")
+            )
+
     def test_moe_fusion_rules_require_moe_evidence_without_blocking_sibling_moe_rules(
         self,
     ) -> None:
@@ -1383,6 +1434,63 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
         self.assertAlmostEqual(
             moe_opps["Fused MoE activation + quant / re-quant"].related_us, 45.0
         )
+
+    def test_known_moe_router_dispatch_is_sufficient_in_a_short_capture(self) -> None:
+        kernel = self.mod.kernel_helpers
+        for symbol in ("fused_topk_deepseek", "aiter_fused_topk"):
+            with self.subTest(symbol=symbol):
+                rows = [self.make_kernel_row(symbol, 20.0)]
+                matches = kernel.detect_fusion_opportunities(rows, 20.0, None, "sglang")
+                self.assertTrue(
+                    any(
+                        item.pattern == "Fused MoE grouped-topk / gate kernels"
+                        and item.has_active_match
+                        for item in matches
+                    )
+                )
+
+    def test_model_specific_router_rule_checks_the_checkpoint_name(self) -> None:
+        kernel = self.mod.kernel_helpers
+        rows = [
+            self.make_kernel_row("dense_gate", 10),
+            self.make_kernel_row("cutlass_gemm", 10),
+        ]
+        for model, expected in (
+            ("/mnt/gpt-oss-bench/Qwen2.5-7B", False),
+            ("/cache/models--openai--gpt-oss-20b/snapshots/abc123", True),
+        ):
+            with self.subTest(model=model):
+                matches = kernel.detect_fusion_opportunities(
+                    rows, 20, {"model_path": model}, "vllm"
+                )
+                patterns = {match.pattern for match in matches}
+                self.assertEqual("vLLM-origin GPT-OSS router GEMM" in patterns, expected)
+
+    def test_moe_model_hint_uses_the_checkpoint_name(self) -> None:
+        kernel = self.mod.kernel_helpers
+        rows = [
+            self.make_kernel_row("swiglu_quant", 20.0),
+            self.make_kernel_row("residual_gate_add", 20.0),
+            self.make_kernel_row("sampling_topk_softmax", 20.0),
+            self.make_kernel_row("fuse_sum_all_reduce", 20.0),
+        ]
+        for model, expect_moe in (
+            ("/mnt/moe-bench/Qwen3-8B", False),
+            ("Mixtral-Lab/Qwen3-8B", False),
+            ("/cache/models--MoE-Lab--Qwen3-8B/snapshots/abc123", False),
+            ("mistralai/Mixtral-8x7B-Instruct-v0.1", True),
+            ("/cache/models--vendor--Text-MoE/snapshots/abc123", True),
+        ):
+            with self.subTest(model=model):
+                matches = kernel.detect_fusion_opportunities(
+                    rows, 80.0, {"model_path": model, "tp_size": 2}, "sglang"
+                )
+                moe = {item.pattern for item in matches if "MoE" in item.pattern}
+                if expect_moe:
+                    self.assertIn("Fused MoE activation + quant / re-quant", moe)
+                    self.assertIn("Fused MoE sum + all-reduce", moe)
+                else:
+                    self.assertEqual(moe, set())
 
 
 if __name__ == "__main__":
