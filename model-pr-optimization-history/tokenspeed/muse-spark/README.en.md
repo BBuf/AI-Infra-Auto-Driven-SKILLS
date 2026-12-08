@@ -19,7 +19,7 @@ The upstream CPU test uses Gloo with two DP ranks, attention TP 1, LM-head TP 2 
 | --- | --- |
 | `docs/recipes/muse-spark-open.md` | [#4278](https://github.com/lightseekorg/tokenspeed/pull/4278), [#4298](https://github.com/lightseekorg/tokenspeed/pull/4298) |
 | `python/tokenspeed/runtime/configs/muse_spark_config.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `python/tokenspeed/runtime/models/muse_spark.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2487](https://github.com/lightseekorg/tokenspeed/pull/2487), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2567](https://github.com/lightseekorg/tokenspeed/pull/2567), [#2570](https://github.com/lightseekorg/tokenspeed/pull/2570), [#2572](https://github.com/lightseekorg/tokenspeed/pull/2572), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2634](https://github.com/lightseekorg/tokenspeed/pull/2634), [#2635](https://github.com/lightseekorg/tokenspeed/pull/2635), [#2637](https://github.com/lightseekorg/tokenspeed/pull/2637), ... (51 total) |
+| `python/tokenspeed/runtime/models/muse_spark.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2487](https://github.com/lightseekorg/tokenspeed/pull/2487), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2567](https://github.com/lightseekorg/tokenspeed/pull/2567), [#2570](https://github.com/lightseekorg/tokenspeed/pull/2570), [#2572](https://github.com/lightseekorg/tokenspeed/pull/2572), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2634](https://github.com/lightseekorg/tokenspeed/pull/2634), [#2635](https://github.com/lightseekorg/tokenspeed/pull/2635), [#2637](https://github.com/lightseekorg/tokenspeed/pull/2637), ... (52 total) |
 | `python/tokenspeed/runtime/models/muse_spark_audio.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388) |
 | `python/tokenspeed/runtime/models/muse_spark_dflash2_monokernel.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
 | `python/tokenspeed/runtime/models/muse_spark_monokernel.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3712](https://github.com/lightseekorg/tokenspeed/pull/3712) |
@@ -28,12 +28,12 @@ The upstream CPU test uses Gloo with two DP ranks, attention TP 1, LM-head TP 2 
 | `test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml` | [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2685](https://github.com/lightseekorg/tokenspeed/pull/2685), [#2959](https://github.com/lightseekorg/tokenspeed/pull/2959), [#3209](https://github.com/lightseekorg/tokenspeed/pull/3209), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704) |
 | `test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml` | [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704) |
 | `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704), [#3940](https://github.com/lightseekorg/tokenspeed/pull/3940), [#4264](https://github.com/lightseekorg/tokenspeed/pull/4264) |
-| `test/runtime/distributed/test_muse_owned_projections.py` | [#3651](https://github.com/lightseekorg/tokenspeed/pull/3651), [#3694](https://github.com/lightseekorg/tokenspeed/pull/3694), [#3751](https://github.com/lightseekorg/tokenspeed/pull/3751) |
-| `test/runtime/models/test_muse_spark.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2419](https://github.com/lightseekorg/tokenspeed/pull/2419), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2487](https://github.com/lightseekorg/tokenspeed/pull/2487), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2567](https://github.com/lightseekorg/tokenspeed/pull/2567), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2891](https://github.com/lightseekorg/tokenspeed/pull/2891), [#2897](https://github.com/lightseekorg/tokenspeed/pull/2897), [#2900](https://github.com/lightseekorg/tokenspeed/pull/2900), [#2902](https://github.com/lightseekorg/tokenspeed/pull/2902), ... (30 total) |
-| `test/runtime/models/test_muse_spark_attention_dp.py` | [#3404](https://github.com/lightseekorg/tokenspeed/pull/3404) |
+| `test/runtime/distributed/test_muse_owned_projections.py` | [#3651](https://github.com/lightseekorg/tokenspeed/pull/3651), [#3694](https://github.com/lightseekorg/tokenspeed/pull/3694), [#3751](https://github.com/lightseekorg/tokenspeed/pull/3751), [#4334](https://github.com/lightseekorg/tokenspeed/pull/4334) |
+| `test/runtime/models/test_muse_spark.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2419](https://github.com/lightseekorg/tokenspeed/pull/2419), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2487](https://github.com/lightseekorg/tokenspeed/pull/2487), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2567](https://github.com/lightseekorg/tokenspeed/pull/2567), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2891](https://github.com/lightseekorg/tokenspeed/pull/2891), [#2897](https://github.com/lightseekorg/tokenspeed/pull/2897), [#2900](https://github.com/lightseekorg/tokenspeed/pull/2900), [#2902](https://github.com/lightseekorg/tokenspeed/pull/2902), ... (31 total) |
+| `test/runtime/models/test_muse_spark_attention_dp.py` | [#3404](https://github.com/lightseekorg/tokenspeed/pull/3404), [#4334](https://github.com/lightseekorg/tokenspeed/pull/4334) |
 | `test/runtime/models/test_muse_spark_audio.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
 | `test/runtime/models/test_muse_spark_checkpoint.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#3085](https://github.com/lightseekorg/tokenspeed/pull/3085) |
-| `test/runtime/models/test_muse_spark_iris.py` | [#3193](https://github.com/lightseekorg/tokenspeed/pull/3193), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3278](https://github.com/lightseekorg/tokenspeed/pull/3278), [#3286](https://github.com/lightseekorg/tokenspeed/pull/3286), [#3338](https://github.com/lightseekorg/tokenspeed/pull/3338), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3644](https://github.com/lightseekorg/tokenspeed/pull/3644), [#3651](https://github.com/lightseekorg/tokenspeed/pull/3651), [#3675](https://github.com/lightseekorg/tokenspeed/pull/3675), [#3683](https://github.com/lightseekorg/tokenspeed/pull/3683), [#3685](https://github.com/lightseekorg/tokenspeed/pull/3685), [#3686](https://github.com/lightseekorg/tokenspeed/pull/3686), ... (14 total) |
+| `test/runtime/models/test_muse_spark_iris.py` | [#3193](https://github.com/lightseekorg/tokenspeed/pull/3193), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3278](https://github.com/lightseekorg/tokenspeed/pull/3278), [#3286](https://github.com/lightseekorg/tokenspeed/pull/3286), [#3338](https://github.com/lightseekorg/tokenspeed/pull/3338), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3644](https://github.com/lightseekorg/tokenspeed/pull/3644), [#3651](https://github.com/lightseekorg/tokenspeed/pull/3651), [#3675](https://github.com/lightseekorg/tokenspeed/pull/3675), [#3683](https://github.com/lightseekorg/tokenspeed/pull/3683), [#3685](https://github.com/lightseekorg/tokenspeed/pull/3685), [#3686](https://github.com/lightseekorg/tokenspeed/pull/3686), ... (15 total) |
 | `test/runtime/test_muse_spark_dflash2_monokernel_seam.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3362](https://github.com/lightseekorg/tokenspeed/pull/3362) |
 | `test/runtime/test_muse_spark_monokernel_seam.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3712](https://github.com/lightseekorg/tokenspeed/pull/3712) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/README.md` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
@@ -100,10 +100,10 @@ The upstream CPU test uses Gloo with two DP ranks, attention TP 1, LM-head TP 2 
 
 ## PR Coverage Summary
 
-- Git timeline checked through [43493ad44cd7](https://github.com/lightseekorg/tokenspeed/commit/43493ad44cd7ae7246d04e2bff9548f9c23250df) on 2026-12-07
-- Git-traced PRs: 91
+- Git timeline checked through [8573652c428e](https://github.com/lightseekorg/tokenspeed/commit/8573652c428e41d8c5c735fe502534092c20108c) on 2026-12-08
+- Git-traced PRs: 93
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 91
+- Total PRs in this document: 93
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -202,6 +202,8 @@ The upstream CPU test uses Gloo with two DP ranks, attention TP 1, LM-head TP 2 
 | 2026-12-06 | [#4264](https://github.com/lightseekorg/tokenspeed/pull/4264) | merged | ci: move Muse Spark benchmark to the MI350 8-GPU bench runner | `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml` |
 | 2026-12-06 | [#4278](https://github.com/lightseekorg/tokenspeed/pull/4278) | merged | docs: refactor user guides and navigation | `docs/recipes/muse-spark-open.md` |
 | 2026-12-07 | [#4298](https://github.com/lightseekorg/tokenspeed/pull/4298) | merged | docs: select hardware in each model recipe to generate its launch command | `docs/recipes/muse-spark-open.md` |
+| 2026-12-07 | [#4071](https://github.com/lightseekorg/tokenspeed/pull/4071) | merged | perf(amd): size Gluon Petit's per-rank token capacity from the server | `python/tokenspeed/runtime/models/muse_spark.py` |
+| 2026-12-07 | [#4334](https://github.com/lightseekorg/tokenspeed/pull/4334) | merged | ci: run multi-process runtime tests one at a time | `test/runtime/models/test_muse_spark.py`, `test/runtime/models/test_muse_spark_attention_dp.py`, `test/runtime/models/test_muse_spark_iris.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -3474,6 +3476,22 @@ diff -- docs/recipes/muse-spark-open.md
 - Extracted files (not manually reviewed):
   - docs: `docs/recipes/muse-spark-open.md` modified +19/-81
 - Risk and verification: The matched documentation or recipe is in `docs/recipes/muse-spark-open.md`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #4071 - perf(amd): size Gluon Petit's per-rank token capacity from the server
+
+- Status/date: merged / 2026-12-07T20:06:24Z
+
+The AMD Gluon Petit MoE buffer is sized per rank, while the server previously chose chunked prefill independently. Default chunk sizing now respects the model/backend capacity and explicit oversized prefill or decode limits are rejected. Verify attention-DP and EP settings and the effective per-rank token cap on the intended GPU.
+
+`else min(DEFAULT_CHUNKED_PREFILL_SIZE, capacity.max_tokens_per_rank)` · [Changed source: `python/tokenspeed/runtime/engine/rank_setup.py`](https://github.com/lightseekorg/tokenspeed/blob/a04b90128124e148a9db1896fa934c53bc62090b/python/tokenspeed/runtime/engine/rank_setup.py) · [Full patch, 1,858 lines, 34 files, +864/−167](https://github.com/lightseekorg/tokenspeed/pull/4071/files)
+
+### PR #4334 - ci: run multi-process runtime tests one at a time
+
+- Status/date: merged / 2026-12-07T21:12:38Z
+
+Concurrent multi-process tests could share GPUs and collide on rendezvous or collectives. Runtime suites now register an exclusive group so the scheduler runs those tests one at a time, and a pre-commit check enforces registration. Validate grouped tests and independent tests in the same suite; this change affects CI scheduling.
+
+`exclusive_group="process-groups"` · [Changed source: `test/runtime/distributed/test_block_draft_shared_head.py`](https://github.com/lightseekorg/tokenspeed/blob/c06b55c91c9871b48557f4f83e9d776066ba3c2a/test/runtime/distributed/test_block_draft_shared_head.py) · [Full patch, 908 lines, 56 files, +142/−59](https://github.com/lightseekorg/tokenspeed/pull/4334/files)
 
 ## Gap-Closure Notes
 

@@ -119,7 +119,7 @@ for tactic in {_bf16_tactic(m, n, k) for m in rows if 1 <= m <= max_m}:
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ac7dba0aa5d9](https://github.com/NVIDIA/TensorRT-LLM/commit/ac7dba0aa5d926856e19a5d4416b4c116486420f)（2026-12-07）
+- Git 时间线核对至 [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc)（2026-12-08）
 - git 追溯 PR 数: 41
 - 原文档显式引用补充 PR 数: 0
 - 当前文档总 PR 数: 41

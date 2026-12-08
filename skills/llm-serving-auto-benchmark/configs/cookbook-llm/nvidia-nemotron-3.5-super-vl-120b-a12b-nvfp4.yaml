@@ -1,0 +1,88 @@
+schema_version: 1
+source:
+  kind: llm_serving_cookbook
+  source_recipe_file: sglang/python/sglang/cli/_commands/nvidia--NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4.json
+  recorded_heads:
+    sglang: 1e14b05c174142c087e2c88ffc2545c8e673112c
+    vllm: b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9
+    tensorrt_llm: a08399bed39147c05f87b7aefe81bf9f8ecc6ecc
+    tokenspeed: 8573652c428e41d8c5c735fe502534092c20108c
+  translation: Upstream verified single-node command with a pinned checkpoint. Benchmark uses text-only
+    chat and summarization.
+  required_image: lmsysorg/sglang:nemotron3-5-super
+  cookbook_cell: https://docs.sglang.io/cookbook/autoregressive/NVIDIA/Nemotron3.5-Super#hw=b200&variant=default&quant=nvfp4&strategy=high-throughput&nodes=single&mambaDtype=bfloat16
+model:
+  name: nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4
+  tokenizer: nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4
+  precision: nvfp4
+  quantization: model default
+hardware:
+  accelerator: NVIDIA B200
+  gpu_count: 8
+  multi_node: false
+dataset:
+  kind: random
+  num_prompts: 80
+  scenario_names:
+  - chat
+  - summarization
+  input_len:
+  - 1000
+  - 8000
+  output_len:
+  - 1000
+  - 1000
+benchmark:
+  endpoint: /v1/chat/completions
+  backend: openai-compatible
+  tokenizer: ./tokenizers/nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4-ae1368329b1f
+  max_concurrency:
+  - null
+  - 8
+  - 16
+  extra_request_body:
+    temperature: 0.0
+  qps:
+    lower: 0.25
+    upper: 4.0
+    tolerance: 0.1
+  sla:
+    max_p50_ttft_ms: 1500
+    max_p50_tpot_ms: 30
+    min_success_rate: 0.99
+  output_dir: ./auto_benchmark_results/cookbook-llm/nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4
+search:
+  tier: 1
+  max_candidates_per_framework: 1
+  candidate_generation: baseline_first_bounded_product
+  resume: true
+frameworks:
+  sglang:
+    enabled: true
+    support_status: verified_at_recorded_head
+    server_command: sglang serve
+    config_source: sglang_native_cookbook
+    base_server_flags:
+      trust_remote_code: true
+      model_path: nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4
+      tp_size: 8
+      context_length: 16384
+      kv_cache_dtype: fp8_e4m3
+      mamba_ssm_dtype: bfloat16
+      chunked_prefill_size: 1024
+      max_prefill_tokens: 8192
+      reasoning_parser: nemotron_3
+      tool_call_parser: qwen3_coder
+      host: 0.0.0.0
+      port: 30000
+      revision: ae1368329b1fc76b71534c5d04b87b35d9cc6e15
+    search_space: {}
+  vllm:
+    enabled: false
+    support_status: not_verified_at_recorded_head
+  tensorrt_llm:
+    enabled: false
+    support_status: not_verified_at_recorded_head
+  tokenspeed:
+    enabled: false
+    support_status: not_verified_at_recorded_head

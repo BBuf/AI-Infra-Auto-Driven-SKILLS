@@ -47,6 +47,25 @@ DEPRECATED_SLA_KEYS = {
 
 STATIC_SERVER_FLAGS = {
     "sglang": {
+        "bf16_gemm_backend",
+        "cuda_graph_backend_prefill",
+        "cuda_graph_max_bs_decode",
+        "enable_dp_lm_head",
+        "enable_multi_layer_eagle",
+        "enable_unified_memory",
+        "ep",
+        "flashinfer_allreduce_fusion_backend",
+        "grammar_backend",
+        "language_model_only",
+        "mamba_radix_cache_strategy",
+        "qsa_indexer_dtype",
+        "served_model_name",
+        "speculative_eagle_topk",
+        "speculative_num_draft_tokens",
+        "speculative_num_steps",
+        "swa_full_tokens_ratio",
+        "tokenizer_worker_num",
+        "tp",
         "attn_dp_size",
         "moe_a2a_backend",
         "dsa_prefill_backend",
@@ -88,6 +107,16 @@ STATIC_SERVER_FLAGS = {
         "trust_remote_code",
     },
     "vllm": {
+        "data_parallel_backend",
+        "disable_custom_all_reduce",
+        "distributed_executor_backend",
+        "enable_auto_tool_choice",
+        "reasoning_parser",
+        "revision",
+        "spec_method",
+        "spec_tokens",
+        "tokenizer_revision",
+        "tool_call_parser",
         "block_size",
         "dtype",
         "enable_chunked_prefill",
@@ -147,6 +176,8 @@ STATIC_SERVER_FLAGS = {
         "port",
         "quantization",
         "reasoning_parser",
+        "revision",
+        "tokenizer",
         "speculative_algorithm",
         "speculative_config",
         "speculative_draft_model_path",
@@ -270,6 +301,44 @@ def render_command(
     framework: str, config: dict[str, Any], flags: dict[str, Any]
 ) -> str:
     return shlex.join(_command_tokens(framework, config, flags))
+
+
+def tokenizer_command(config: dict[str, Any]) -> str | None:
+    """Prepare a plan's separately pinned client tokenizer without the model weights."""
+    dest = config.get("benchmark", {}).get("tokenizer", "")
+    flags = config["frameworks"].get("sglang", {}).get("base_server_flags", {})
+    revision = flags.get("revision", "")
+    model = config["model"]
+    if not (
+        isinstance(dest, str)
+        and dest.startswith("./tokenizers/")
+        and isinstance(revision, str)
+        and re.fullmatch(r"[0-9a-f]{40}", revision)
+        and model.get("tokenizer") == flags.get("model_path")
+        and model.get("tokenizer")
+    ):
+        return None
+    return shlex.join(
+        [
+            "hf",
+            "download",
+            model["tokenizer"],
+            "--revision",
+            revision,
+            "--local-dir",
+            dest,
+            "--include",
+            "*.json",
+            "*.jinja",
+            "*.jinja2",
+            "*.model",
+            "*.tiktoken",
+            "*.py",
+            "*.txt",
+            "*.vocab",
+            "*.bpe",
+        ]
+    )
 
 
 def _extract_help_flags(text: str) -> set[str]:
@@ -443,6 +512,10 @@ def validate_config(
         try:
             if framework == "sglang":
                 base_value = int(base_flags.get(key, required_sequence))
+            elif framework == "tokenspeed":
+                # Unset --max-model-len reads the checkpoint's context length.
+                model_limit = config.get("model", {}).get("context_length", 0)
+                base_value = int(base_flags.get(key, model_limit))
             else:
                 base_value = int(base_flags.get(key, 0))
         except (TypeError, ValueError):
@@ -512,6 +585,11 @@ def main() -> None:
         action="store_true",
         help="Print every distinct candidate command in the bounded sweep",
     )
+    parser.add_argument(
+        "--print-tokenizer-commands",
+        action="store_true",
+        help="Print downloads for plans with a separate, revision-pinned client tokenizer",
+    )
     args = parser.parse_args()
 
     help_flags = load_help_flags(args.help_dir) if args.help_dir else None
@@ -524,8 +602,16 @@ def main() -> None:
                 print(f"{path}: {error}")
             continue
 
-        if args.print_commands or args.print_candidates:
+        if (
+            args.print_tokenizer_commands
+            or args.print_commands
+            or args.print_candidates
+        ):
             config = load_yaml(path)
+            if args.print_tokenizer_commands and (command := tokenizer_command(config)):
+                print(f"# {path.name} client tokenizer")
+                print(command)
+        if args.print_commands or args.print_candidates:
             limit = int(config["search"].get("max_candidates_per_framework", 1))
             for framework in FRAMEWORKS:
                 if not _enabled(config, framework):

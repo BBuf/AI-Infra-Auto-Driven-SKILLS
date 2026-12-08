@@ -45,7 +45,7 @@ via `--profile`:
 | `kimi_k3` | explicit `attn_res_fused` (SGLang) / `attn_res_fwd_online_v2_kernel` (vLLM) | 2 + one output aggregation/pass | K3 / Kimi linear with attention residual |
 | `glm5_next` | `mhc_pre_big_fuse` | 2 | GLM-5.3-Flash |
 | `hy_v4` | explicit `ihc_pre_stage2` on Triton fallback | 2 | Hy4 (hpc symbol requires trace check) |
-| `qwen4_exp` | explicit `grouped_gemma_rmsnorm` | 2 | Qwen3.8-Flash-Next (vLLM may fuse norm) |
+| `qwen4_exp` | SGLang grouped HC read and two HC combines on the verified eager path | 2 | Qwen4-35B-A3B or Qwen3.8-Flash-Next. Other layouts need an explicit boundary |
 | `nemotron_h` | explicit residual norm | 1 | one Mamba/attention/MoE block per config layer |
 | `longcat_flash` | explicit residual boundary | 4 | LongCat-Flash architecture |
 | `gemma4` | explicit `_gemma_qkv_rmsnorm_kernel` (SGLang CUDA) | 1 | Gemma4 text/wrapper identity |
@@ -93,9 +93,14 @@ All scripts accept `--blocks-per-layer K --anchor-offset I --pid PID --device D`
 `I` is a verified first-layer anchor in the selected GPU, not inferred from
 counts. Mixed ranks/devices and a count residue modulo `N*K` are rejected.
 A divisible count is necessary but insufficient: separate target/draft phases,
-MTP/DSPARK passes and TBO microbatches first. K3's extra output aggregation
-requires a phase-filtered trace for these timing analyzers; the layer-track
-helper supports the extra anchor explicitly. For substring anchors, the final interval reaches the end of the selected GPU kernels. Verify that the resulting interval covers the intended layer. Each wall span runs from the first included GPU launch to the latest completion among its kernels. Concurrent streams can overlap adjacent spans.
+MTP/DSPARK passes and TBO microbatches first. For a phase-filtered K3 worker with a verified repeated post-stack boundary,
+supply the observed `--anchor-kernel`, `--blocks-per-layer 2` and
+`--extra-anchors-per-pass 1`. The first extra match ends the final decoder
+layer. All three analyzers preserve the original kernel indices and exclude
+logits, sampling and inter-pass work. One H200 CUDA Graph norm
+signature occurred 187 times per DECODE step for a 93-layer target. Recheck
+the symbol and its cadence on the actual backend.
+[SGLang K3 layer and output aggregation](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/models/kimi_k3.py). For substring anchors, the final interval reaches the end of the selected GPU kernels. Verify that the resulting interval covers the intended layer. Each wall span runs from the first included GPU launch to the latest completion among its kernels. Concurrent streams can overlap adjacent spans.
 
 For a direct Llama checkpoint, all three scripts recognize the SGLang
 `sglang::rmsnorm_kernel` mode sequence. The first input norm is plain (0), then
@@ -288,6 +293,12 @@ Use the printed time ranges to navigate directly in Perfetto.
 
 ## Layer Type Classification
 
+With a complete matching text config, Qwen4 tables identify GDN, QSA or GQA and
+add PLE on the configured layers. Gemma 4 tables identify sliding/global
+attention and the suffix that reuses earlier KV. The JSON breakdown exposes
+these architecture labels as `metadata.config_layer_role`. Verify the actual
+kernel backend and layer boundaries against the trace.
+
 The scripts classify layers based on `config.json` fields:
 
 | Config field | Value | Layer Type | Description |
@@ -304,6 +315,16 @@ are `[2,8,14,20]`, index sources `[2,8,14,20,24,28,32,36]`, candidate source
 20, and Engram layers `[1,14]`. Use these role fields when choosing representative
 layers. Pro starts with ratio-128 layers; do not assume its first two are SWA.
 K3's KDA layer ids are 1-indexed, whereas GLM-5 Next uses 0-indexed KDA ids.
+
+The B300 SGLang Qwen4-35B-A3B-FP8 eager path starts at the first HC grouped
+norm, after the input streams are widened. Each attention and FFN half ends
+with its HC combine. The script checks GDN/QSA dispatch per layer, three
+additional grouped norms in the PLE attention half, and a final post-stack
+reader before accepting a pass. One 32-token extend and two single-token
+decode passes each yielded 40 layers, 80 combines, and 84 grouped norms.
+Use the raw checkpoint config with the three pipeline scripts. A changed
+kernel layout requires an independently verified anchor.
+[Qwen4 layer boundaries](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/models/qwen4_exp.py)
 
 ## Kernel Categories
 

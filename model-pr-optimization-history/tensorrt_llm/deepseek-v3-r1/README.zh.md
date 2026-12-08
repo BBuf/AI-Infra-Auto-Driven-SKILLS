@@ -88,10 +88,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [7a6a9d4fb713](https://github.com/NVIDIA/TensorRT-LLM/commit/7a6a9d4fb7137f52e61e8f981620b260a0f1281d)（2026-12-07）
-- git 追溯 PR 数: 45
+- Git 时间线核对至 [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc)（2026-12-08）
+- git 追溯 PR 数: 46
 - 原文档显式引用补充 PR 数: 1
-- 当前文档总 PR 数: 46
+- 当前文档总 PR 数: 47
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -145,6 +145,7 @@
 | 2026-11-25 | [#22282](https://github.com/NVIDIA/TensorRT-LLM/pull/22282) | merged | [TRTLLM-17824][feat] Static EPLB for the DeepSeek-R1 modeling_v2 target | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py` |
 | 2026-12-02 | [#22797](https://github.com/NVIDIA/TensorRT-LLM/pull/22797) | merged | [TRTLLM-17824][fix] Release checkpoint keys as the DeepSeek-R1 Modeling V2 target loads | `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` |
 | 2026-12-03 | [#23178](https://github.com/NVIDIA/TensorRT-LLM/pull/23178) | merged | [https://nvbugs/7045027][test] Fix VR200 startup timeout for DeepSeek-V3-Lite disagg tests | `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml` |
+| 2026-12-07 | [#23375](https://github.com/NVIDIA/TensorRT-LLM/pull/23375) | merged | [https://nvbugs/7088440][test] Fix SM107 startup timeout for the DeepSeek-V3-Lite FP8 NIXL disagg test | `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_nixl.yaml` |
 
 ## 逐 PR diff 审计卡
 
@@ -1557,6 +1558,14 @@ diff -- tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_g
 - 提取文件（未人工审阅）:
   - tests: `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml` modified +2/-0
 - 验证与风险: 选中的变更文件包含测试 `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #23375 - [https://nvbugs/7088440][test] Fix SM107 startup timeout for the DeepSeek-V3-Lite FP8 NIXL disagg test
+
+- 状态/时间: merged / 2026-12-07T07:23:40Z
+
+SM107 首次编译 PrimTS dense MLA 容易使 NIXL 分离部署测试在等待服务就绪时超时。DeepSeek V3-Lite 测试将两端 batch 上限都设为 8，并为 SM107 延长启动等待。复现时单独记录服务就绪时间和实际生成阶段。
+
+`server_start_timeout = 1200 if sm_version in (100, 103, 107) else 300` · [改动源码: `tests/integration/defs/disaggregated/test_disaggregated.py`](https://github.com/NVIDIA/TensorRT-LLM/blob/385f4e762e7f6dd8125679c25bbe0568d8f16984/tests/integration/defs/disaggregated/test_disaggregated.py) · [完整补丁 50 行，2 个文件，+12/−4](https://github.com/NVIDIA/TensorRT-LLM/pull/23375/files)
 
 ## 补漏结论
 

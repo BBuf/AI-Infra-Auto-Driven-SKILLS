@@ -68,6 +68,12 @@ def main():
     )
     ap.add_argument("--blocks-per-layer", type=int, default=None)
     ap.add_argument("--anchor-offset", type=int, default=0)
+    ap.add_argument(
+        "--extra-anchors-per-pass",
+        type=int,
+        default=0,
+        help="Verified post-stack matches per pass; the first closes the last layer",
+    )
     ap.add_argument("--pid", default=None)
     ap.add_argument("--device", default=None)
     args = ap.parse_args()
@@ -103,6 +109,7 @@ def main():
         args.anchor_kernel,
         args.blocks_per_layer,
         args.anchor_offset,
+        args.extra_anchors_per_pass,
     )
 
     bpl = profile.blocks_per_layer
@@ -180,7 +187,9 @@ def main():
             note = ""
             if layer_id in highlight:
                 note = "◀"
-            note += " " + layer_label(layer_id, cr, num_layers, num_hash_layers)
+            note += " " + layer_label(
+                layer_id, cr, num_layers, num_hash_layers, profile.role(layer_id)
+            )
 
             print(
                 f"  {layer_id:>2d}  {cr:>3d}  {start_s:>13.6f}s  {end_s:>11.6f}s  "

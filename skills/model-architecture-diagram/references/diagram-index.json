@@ -1,6 +1,15 @@
 {
   "version": "2026-12-08",
   "sources": [
+    {"name": "Hugging Face Qwen4 release guide", "repo": "https://github.com/huggingface/blog", "audited_commit": "fd5da82198e2367fbc1e8173683aeb6e2478ac7b"},
+    {"name": "Janus Technical Report", "repo": "https://arxiv.org/abs/2410.13848v1", "revision": "2410.13848v1"},
+    {"name": "Janus-Pro Technical Report", "repo": "https://arxiv.org/abs/2501.17811v1", "revision": "2501.17811v1"},
+    {"name": "JanusFlow Technical Report", "repo": "https://arxiv.org/abs/2411.07975v1", "revision": "2411.07975v1"},
+    {"name": "DeepSeek-VL2 Technical Report", "repo": "https://arxiv.org/abs/2412.10302v1", "revision": "2412.10302v1"},
+    {"name": "Qwen2.5-VL Technical Report", "repo": "https://arxiv.org/abs/2502.13923v1", "revision": "2502.13923v1"},
+    {"name": "Qwen2.5-Omni Technical Report", "repo": "https://arxiv.org/abs/2503.20215v1", "revision": "2503.20215v1"},
+    {"name": "Nemotron 3 Nano Omni Technical Report", "repo": "https://arxiv.org/abs/2604.24954v1", "revision": "2604.24954v1"},
+    {"name": "deepseek-ai/DeepSeek-V2", "repo": "https://github.com/deepseek-ai/DeepSeek-V2", "audited_commit": "ec98ee3cbffc32104cd55dba8af884b3d772602a"},
     {"name": "Gemma visual guides by Maarten Grootendorst", "repo": "https://github.com/google-gemma/docs", "audited_commit": "2b27d3d74ca5db8e2bb57a3dac3e395573c9d23e"},
     {"name": "Qwen3-ASR Technical Report", "repo": "https://arxiv.org/abs/2601.21337v1", "revision": "2601.21337v1"},
     {"name": "Phi-4-Reasoning-Vision Technical Report", "repo": "https://arxiv.org/abs/2603.03975v1", "revision": "2603.03975v1"},
@@ -70,6 +79,87 @@
     }
   ],
   "diagrams": [
+    {
+      "id": "qwen4-35b-a3b-architecture",
+      "title": "Qwen4-35B-A3B multimodal decoder, sparse attention and MoE",
+      "aliases": ["Qwen4-35B-A3B", "Qwen4-35B-A3B-FP8", "Qwen4-35B-A3B-NVFP4", "Qwen/Qwen4-35B-A3B", "Qwen/Qwen4-35B-A3B-FP8", "RadixArk/Qwen4-35B-A3B-NVFP4"],
+      "source": "Hugging Face Qwen4 release guide",
+      "path": "qwen4.md / qwen4-arch.png",
+      "url": "https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/qwen4-arch.png",
+      "exact_match": true
+    },
+    {
+      "id": "janus-architecture",
+      "title": "Janus semantic and image-token encoders",
+      "aliases": ["Janus", "Janus-1.3B", "deepseek-ai/Janus-1.3B"],
+      "source": "Janus Technical Report",
+      "path": "2410.13848v1, Figure 2",
+      "url": "https://arxiv.org/html/2410.13848v1/Janus.png",
+      "exact_match": true
+    },
+    {
+      "id": "janus-pro-architecture",
+      "title": "Janus-Pro understanding and generation paths",
+      "aliases": ["Janus-Pro", "Janus-Pro-1B", "Janus-Pro-7B", "deepseek-ai/Janus-Pro-1B", "deepseek-ai/Janus-Pro-7B"],
+      "source": "Janus-Pro Technical Report",
+      "path": "2501.17811v1, Figure 3",
+      "url": "https://arxiv.org/html/2501.17811v1/Janus.png",
+      "exact_match": true
+    },
+    {
+      "id": "janusflow-architecture",
+      "title": "JanusFlow autoregressive understanding and rectified-flow generation",
+      "aliases": ["JanusFlow", "JanusFlow-1.3B", "deepseek-ai/JanusFlow-1.3B"],
+      "source": "JanusFlow Technical Report",
+      "path": "2411.07975v1, Figure 2",
+      "url": "https://arxiv.org/html/2411.07975v1/architecture_v2.png",
+      "exact_match": true
+    },
+    {
+      "id": "deepseek-vl2-architecture",
+      "title": "DeepSeek-VL2 dynamic image tiling and MoE language decoder",
+      "aliases": ["DeepSeek-VL2", "deepseek-vl2", "deepseek-vl2-small", "deepseek-vl2-tiny", "deepseek-ai/deepseek-vl2", "deepseek-ai/deepseek-vl2-small", "deepseek-ai/deepseek-vl2-tiny"],
+      "source": "DeepSeek-VL2 Technical Report",
+      "path": "2412.10302v1, Figure 2",
+      "url": "https://arxiv.org/html/2412.10302v1/main_framework_v2.png",
+      "exact_match": true
+    },
+    {
+      "id": "qwen2.5-vl-architecture",
+      "title": "Qwen2.5-VL vision encoder and language decoder",
+      "aliases": ["Qwen2.5-VL", "Qwen2.5-VL-3B-Instruct", "Qwen2.5-VL-7B-Instruct", "Qwen2.5-VL-72B-Instruct", "Qwen/Qwen2.5-VL-3B-Instruct", "Qwen/Qwen2.5-VL-7B-Instruct", "Qwen/Qwen2.5-VL-72B-Instruct"],
+      "source": "Qwen2.5-VL Technical Report",
+      "path": "2502.13923v1, Figure 1",
+      "url": "https://arxiv.org/html/2502.13923v1/figures/qwen2.5vl_arc.jpeg",
+      "exact_match": true
+    },
+    {
+      "id": "qwen2.5-omni-architecture",
+      "title": "Qwen2.5-Omni Thinker, Talker and streaming speech decoder",
+      "aliases": ["Qwen2.5-Omni", "Qwen2.5-Omni-7B", "Qwen2.5-Omni-3B", "Qwen/Qwen2.5-Omni-7B", "Qwen/Qwen2.5-Omni-3B"],
+      "source": "Qwen2.5-Omni Technical Report",
+      "path": "2503.20215v1, Figure 2",
+      "url": "https://arxiv.org/html/2503.20215v1/figures/overview.png",
+      "exact_match": true
+    },
+    {
+      "id": "nemotron-3-nano-omni-architecture",
+      "title": "Nemotron 3 Nano Omni audio and video paths into the hybrid MoE decoder",
+      "aliases": ["Nemotron 3 Nano Omni", "Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16", "Nemotron-3-Nano-Omni-30B-A3B-Reasoning-FP8", "Nemotron-3-Nano-Omni-30B-A3B-Reasoning-NVFP4", "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16", "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-FP8", "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-NVFP4"],
+      "source": "Nemotron 3 Nano Omni Technical Report",
+      "path": "2604.24954v1, Figure 1",
+      "url": "https://arxiv.org/html/2604.24954v1/Nemotron_arch_v3_reduced.png",
+      "exact_match": true
+    },
+    {
+      "id": "deepseek-v2-architecture",
+      "title": "DeepSeek-V2 MLA and DeepSeekMoE decoder",
+      "aliases": ["DeepSeek-V2", "DeepSeek-V2-Chat", "deepseek-ai/DeepSeek-V2", "deepseek-ai/DeepSeek-V2-Chat"],
+      "source": "deepseek-ai/DeepSeek-V2",
+      "path": "figures/architecture.png",
+      "url": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-V2/ec98ee3cbffc32104cd55dba8af884b3d772602a/figures/architecture.png",
+      "exact_match": true
+    },
     {
       "id": "gemma-4-moe",
       "title": "Gemma 4 26B-A4B shared and routed experts",

@@ -21,7 +21,7 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
 - git 追溯 PR 数: 26
 - 原文档显式引用补充 PR 数: 0
 - 当前文档总 PR 数: 26
@@ -788,30 +788,6 @@ grid_height, grid_width = grid_width, grid_height
 ```
 
 改动涉及 muse_glimmer.py 和 tests/models/multimodal/generation/test_muse_vision_encoders.py。CUDA 测试用随机 float64 位置表与 align_corners=False 的 grid_sample 逐值对照。矩形网格可暴露横纵坐标转置。
-
-## PR #68021 - [Bugfix] Muse Glimmer: fix vision embedding order
-
-- 链接: https://github.com/vllm-project/vllm/pull/68021
-- 状态/时间: merged / 2026-11-17
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/muse_glimmer.py`；关联提交 `88456c78cedb`
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+7/-4，可读 patch 32 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `vllm/model_executor/models/muse_glimmer.py` modified +3/-0 (3 lines); hunks: -556,6 +556,9 @@ def _make_2d_rope(; symbols: _make_2d_rope, _get_pos_emb_layout，涉及 `_make_2d_rope, _get_pos_emb_layout`。
-- 代码 diff 细节:
-  - `vllm/model_executor/models/muse_glimmer.py` modified +3/-0 (3 lines); hunks: -556,6 +556,9 @@ def _make_2d_rope(; symbols: _make_2d_rope, _get_pos_emb_layout
-- 关键代码摘录:
-
-```diff
-diff -- vllm/model_executor/models/muse_glimmer.py
-@@ -556,6 +556,9 @@ def _make_2d_rope(
-+        # Matches the trainer reference, which samples the position grid with
-+        # `meshgrid(pos_h, pos_w, indexing="xy")`: height and width swap roles.
-+        grid_height, grid_width = grid_width, grid_height
-```
-
-- 提取文件（未人工审阅）:
-  - runtime: `vllm/model_executor/models/muse_glimmer.py` modified +3/-0
-- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/muse_glimmer.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #67972 - [Bugfix][Tool Parser][Rust Frontend] Muse: map ` . ` back to a registered bare tool
 

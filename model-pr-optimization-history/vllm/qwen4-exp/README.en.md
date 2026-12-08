@@ -88,7 +88,7 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
 - Git-traced PRs: 103
 - Extra PRs preserved from existing docs: 0
 - Total PRs in this document: 103
@@ -191,10 +191,10 @@
 | 2026-12-04 | [#71659](https://github.com/vllm-project/vllm/pull/71659) | merged | [Model] Add Qwen4 MoE | `tests/models/qwen4_exp/test_qsa_reference.py`, `vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4.py`, `vllm/models/qwen4_exp/nvidia/qsa.py` |
 | 2026-12-04 | [#71783](https://github.com/vllm-project/vllm/pull/71783) | merged | [Perf][Qwen4Exp] Use the small-M HC up/gate/mix kernel on SM120 | `vllm/models/qwen4_exp/nvidia/hyperconnection.py` |
 | 2026-12-05 | [#71974](https://github.com/vllm-project/vllm/pull/71974) | merged | [Perf][Qwen4Exp] Add SM121 TP=1 and TP=2 skinny GEMM plans for Qwen4-35B-A3B | `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` |
-| 2026-12-05 | [#71999](https://github.com/vllm-project/vllm/pull/71999) | merged | [Bugfix][Qwen4Exp] Pass quant_config to the MTP lm_head | `vllm/models/qwen4_exp/amd/model.py`, `vllm/models/qwen4_exp/amd/mtp.py`, `vllm/models/qwen4_exp/nvidia/mtp.py` |
 | 2026-12-05 | [#71906](https://github.com/vllm-project/vllm/pull/71906) | merged | [Perf][Qwen4Exp] Use the Triton HC up+gate-mix kernel on SM8x from 32 tokens | `vllm/models/qwen4_exp/nvidia/hyperconnection.py` |
 | 2026-12-05 | [#72079](https://github.com/vllm-project/vllm/pull/72079) | merged | [Perf][Qwen4Exp] One tile per stream and scalar injection in hc_combine_norm | `tests/models/qwen4_exp/test_hc_ops.py`, `vllm/models/qwen4_exp/nvidia/ops/hc.py` |
 | 2026-12-05 | [#71866](https://github.com/vllm-project/vllm/pull/71866) | merged | [Qwen4][XPU] Enable Qwen4 MoE | `vllm/models/qwen4_exp/xpu/model.py`, `vllm/models/qwen4_exp/xpu/ops/qsa.py`, `vllm/models/qwen4_exp/xpu/ngram_embedding.py` |
+| 2026-12-05 | [#71999](https://github.com/vllm-project/vllm/pull/71999) | merged | [Bugfix][Qwen4Exp] Pass quant_config to the MTP lm_head | `vllm/models/qwen4_exp/amd/model.py`, `vllm/models/qwen4_exp/amd/mtp.py`, `vllm/models/qwen4_exp/nvidia/mtp.py` |
 | 2026-12-06 | [#71869](https://github.com/vllm-project/vllm/pull/71869) | merged | [Perf][Qwen4Exp] Add SM120 low-latency skinny GEMM plans and lm_head padding | `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` |
 | 2026-12-06 | [#72087](https://github.com/vllm-project/vllm/pull/72087) | merged | [Qwen4Exp] Support the NVFP4 KV cache for QSA on SM11x-12x | `vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4_triton.py`, `tests/models/qwen4_exp/test_qsa_reference.py`, `vllm/model_executor/warmup/qwen4_exp_qsa_warmup.py` |
 | 2026-12-06 | [#71992](https://github.com/vllm-project/vllm/pull/71992) | merged | [Perf][ROCm][Qwen4Exp][3/N] No Triton JIT during serving for GDN state gather/scatter and QSA index expand | `vllm/models/qwen4_exp/amd/ops/qsa.py` |
@@ -3546,51 +3546,6 @@ diff -- vllm/models/qwen4_exp/nvidia/low_latency_gemm.py
   - runtime: `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` modified +225/-0
 - Risk and verification: Runtime changes concentrate in `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
-### PR #71999 - [Bugfix][Qwen4Exp] Pass quant_config to the MTP lm_head
-
-- Status/date: merged / 2026-12-05T02:46:28Z
-- Manual diff review of all 3 changed files, +3/−0, 36 diff lines. [Upstream PR](https://github.com/vllm-project/vllm/pull/71999)
-
-When the output projection is targeted by quantization, constructing its head without the quantization config can give the target and MTP drafter different projection behavior.
-
-The change passes self.quant_config to ParallelLMHead at three sites: the AMD target model, AMD MTP and NVIDIA MTP. The NVIDIA target already supplied it. The quantization configuration decides whether the head is quantized. [Source at the reviewed revision](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/models/qwen4_exp/nvidia/mtp.py#L467)
-
-```python
-quant_config=self.quant_config,
-```
-
-The three runtime files are qwen4_exp/amd/model.py, amd/mtp.py and nvidia/mtp.py. The patch includes no regression test. Compare target and MTP head methods and logits on each platform with an lm_head-targeted config, and repeat with the head excluded.
-
-## PR #71999 - [Bugfix][Qwen4Exp] Pass quant_config to the MTP lm_head
-
-- Link: https://github.com/vllm-project/vllm/pull/71999
-- Status/date: merged / 2026-12-05
-- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/qwen4_exp/amd/model.py`, `vllm/models/qwen4_exp/amd/mtp.py`, `vllm/models/qwen4_exp/nvidia/mtp.py`; associated commits `f10d8e4c45d2`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +3/-0, 24 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `vllm/models/qwen4_exp/amd/model.py` modified +1/-0 (1 lines); hunks: -705,6 +705,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__, touching `__init__`; `vllm/models/qwen4_exp/amd/mtp.py` modified +1/-0 (1 lines); hunks: -422,6 +422,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__, touching `__init__`; `vllm/models/qwen4_exp/nvidia/mtp.py` modified +1/-0 (1 lines); hunks: -464,6 +464,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__, touching `__init__`.
-- Code diff details:
-  - `vllm/models/qwen4_exp/amd/model.py` modified +1/-0 (1 lines); hunks: -705,6 +705,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
-  - `vllm/models/qwen4_exp/amd/mtp.py` modified +1/-0 (1 lines); hunks: -422,6 +422,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
-  - `vllm/models/qwen4_exp/nvidia/mtp.py` modified +1/-0 (1 lines); hunks: -464,6 +464,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
-- Key code excerpts:
-
-```diff
-diff -- vllm/models/qwen4_exp/amd/model.py
-@@ -705,6 +705,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "") -> None:
-+                quant_config=self.quant_config,
-diff -- vllm/models/qwen4_exp/amd/mtp.py
-@@ -422,6 +422,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "") -> None:
-+                quant_config=self.quant_config,
-diff -- vllm/models/qwen4_exp/nvidia/mtp.py
-@@ -464,6 +464,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "") -> None:
-+                quant_config=self.quant_config,
-```
-
-- Extracted files (not manually reviewed):
-  - runtime: `vllm/models/qwen4_exp/amd/model.py` modified +1/-0; `vllm/models/qwen4_exp/amd/mtp.py` modified +1/-0; `vllm/models/qwen4_exp/nvidia/mtp.py` modified +1/-0
-- Risk and verification: Runtime changes concentrate in `vllm/models/qwen4_exp/amd/model.py`, `vllm/models/qwen4_exp/amd/mtp.py`, `vllm/models/qwen4_exp/nvidia/mtp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
-
 ### PR #71906 - [Perf][Qwen4Exp] Use the Triton HC up+gate-mix kernel on SM8x from 32 tokens
 
 - Link: https://github.com/vllm-project/vllm/pull/71906
@@ -3693,6 +3648,21 @@ diff -- vllm/models/qwen4_exp/xpu/ngram_embedding.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/models/qwen4_exp/xpu/model.py` added +1270/-0; `vllm/models/qwen4_exp/xpu/ops/qsa.py` added +1090/-0; `vllm/models/qwen4_exp/xpu/ngram_embedding.py` added +789/-0; `vllm/models/qwen4_exp/xpu/qsa.py` added +687/-0; `vllm/models/qwen4_exp/xpu/ops/qsa_indexer.py` added +637/-0; `vllm/models/qwen4_exp/xpu/mtp.py` added +519/-0
 - Risk and verification: Runtime changes concentrate in `vllm/models/qwen4_exp/xpu/model.py`, `vllm/models/qwen4_exp/xpu/ops/qsa.py`, `vllm/models/qwen4_exp/xpu/ngram_embedding.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #71999 - [Bugfix][Qwen4Exp] Pass quant_config to the MTP lm_head
+
+- Status/date: merged / 2026-12-05T02:46:28Z
+- Manual diff review of all 3 changed files, +3/−0, 36 diff lines. [Upstream PR](https://github.com/vllm-project/vllm/pull/71999)
+
+When the output projection is targeted by quantization, constructing its head without the quantization config can give the target and MTP drafter different projection behavior.
+
+The change passes self.quant_config to ParallelLMHead at three sites: the AMD target model, AMD MTP and NVIDIA MTP. The NVIDIA target already supplied it. The quantization configuration decides whether the head is quantized. [Source at the reviewed revision](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/models/qwen4_exp/nvidia/mtp.py#L467)
+
+```python
+quant_config=self.quant_config,
+```
+
+The three runtime files are qwen4_exp/amd/model.py, amd/mtp.py and nvidia/mtp.py. The patch includes no regression test. Compare target and MTP head methods and logits on each platform with an lm_head-targeted config, and repeat with the head excluded.
 
 ### PR #71869 - [Perf][Qwen4Exp] Add SM120 low-latency skinny GEMM plans and lm_head padding
 

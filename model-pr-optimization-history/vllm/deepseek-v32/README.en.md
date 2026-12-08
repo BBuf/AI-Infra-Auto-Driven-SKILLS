@@ -46,7 +46,7 @@
 | `vllm/models/deepseek_v32/common/kernels.py` | [#47207](https://github.com/vllm-project/vllm/pull/47207), [#50005](https://github.com/vllm-project/vllm/pull/50005), [#51915](https://github.com/vllm-project/vllm/pull/51915), [#52046](https://github.com/vllm-project/vllm/pull/52046), [#52381](https://github.com/vllm-project/vllm/pull/52381) |
 | `vllm/models/deepseek_v32/nvidia/__init__.py` | [#46808](https://github.com/vllm-project/vllm/pull/46808) |
 | `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` | no retained PR matched this path |
-| `vllm/models/deepseek_v32/nvidia/model.py` | [#46808](https://github.com/vllm-project/vllm/pull/46808), [#46876](https://github.com/vllm-project/vllm/pull/46876), [#47207](https://github.com/vllm-project/vllm/pull/47207), [#51434](https://github.com/vllm-project/vllm/pull/51434), [#59961](https://github.com/vllm-project/vllm/pull/59961), [#65947](https://github.com/vllm-project/vllm/pull/65947), [#68074](https://github.com/vllm-project/vllm/pull/68074) |
+| `vllm/models/deepseek_v32/nvidia/model.py` | [#46808](https://github.com/vllm-project/vllm/pull/46808), [#46876](https://github.com/vllm-project/vllm/pull/46876), [#47207](https://github.com/vllm-project/vllm/pull/47207), [#51434](https://github.com/vllm-project/vllm/pull/51434), [#59961](https://github.com/vllm-project/vllm/pull/59961), [#65947](https://github.com/vllm-project/vllm/pull/65947), [#68074](https://github.com/vllm-project/vllm/pull/68074), [#72131](https://github.com/vllm-project/vllm/pull/72131) |
 | `vllm/models/deepseek_v32/nvidia/mtp.py` | [#46808](https://github.com/vllm-project/vllm/pull/46808), [#46876](https://github.com/vllm-project/vllm/pull/46876), [#47207](https://github.com/vllm-project/vllm/pull/47207), [#48036](https://github.com/vllm-project/vllm/pull/48036), [#51434](https://github.com/vllm-project/vllm/pull/51434), [#68632](https://github.com/vllm-project/vllm/pull/68632) |
 | `vllm/models/deepseek_v32/nvidia/ops/__init__.py` | no retained PR matched this path |
 | `vllm/models/deepseek_v32/nvidia/ops/fused_q_cutedsl.py` | no retained PR matched this path |
@@ -58,10 +58,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
-- Git-traced PRs: 63
+- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
+- Git-traced PRs: 64
 - Extra PRs preserved from existing docs: 15
-- Total PRs in this document: 78
+- Total PRs in this document: 79
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -147,6 +147,7 @@
 | 2026-12-01 | [#68632](https://github.com/vllm-project/vllm/pull/68632) | merged | [Bugfix][Quantization][Model] Apply the quantization checkpoint mapper in the DeepSeek-V3.2 MTP loaders | `vllm/models/deepseek_v32/amd/mtp.py`, `vllm/models/deepseek_v32/nvidia/mtp.py` |
 | 2026-12-02 | [#67704](https://github.com/vllm-project/vllm/pull/67704) | merged | [ROCm][Spec Decode] Add get_top_tokens to the GLM-5.2 / DeepSeek-V3.2 AMD MTP drafter | `vllm/models/deepseek_v32/amd/mtp.py` |
 | 2026-12-03 | [#71597](https://github.com/vllm-project/vllm/pull/71597) | merged | [Bugfix][Rust Frontend] Keep the continued DeepSeek V3.2 assistant turn's reasoning | `rust/src/chat/src/renderer/deepseek_v32/tests.rs`, `rust/src/chat/src/renderer/deepseek_v32/encoding.rs` |
+| 2026-12-08 | [#72131](https://github.com/vllm-project/vllm/pull/72131) | merged | [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5 | `vllm/models/minimax_m3/nvidia/model.py`, `vllm/models/step5/nvidia/model.py`, `vllm/models/deepseek_v32/nvidia/model.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2700,6 +2701,14 @@ diff -- rust/src/chat/src/renderer/deepseek_v32/encoding.rs
 - Extracted files (not manually reviewed):
   - other: `rust/src/chat/src/renderer/deepseek_v32/tests.rs` modified +49/-0; `rust/src/chat/src/renderer/deepseek_v32/encoding.rs` modified +14/-8
 - Risk and verification: No explicit test appears among the selected files; future edits should add or run model loading, short generation, and parser/multimodal regression checks.
+
+### PR #72131 - [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5
+
+- Status/date: merged / 2026-12-08T01:25:01Z
+
+With pipeline and sequence parallelism together, later PP stages could process residuals with the wrong row ownership. The NVIDIA implementations now handle shard creation at the appropriate stages, size intermediates accordingly and gather at final boundaries, including auxiliary hidden taps. Compare PP/TP output on padded token counts and with speculative taps enabled.
+
+`packed = sp_all_gather(torch.cat(aux_hidden_states, dim=-1))` · [Changed source: `vllm/models/minimax_m3/nvidia/model.py`](https://github.com/vllm-project/vllm/blob/52c991bb36283d6303f00d8cbea034c57d0eb0ab/vllm/models/minimax_m3/nvidia/model.py) · [Full patch, 382 lines, 6 files, +73/−54](https://github.com/vllm-project/vllm/pull/72131/files)
 
 ## Gap-Closure Notes
 

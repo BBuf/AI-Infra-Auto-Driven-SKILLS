@@ -266,6 +266,73 @@ def metric_sum(metrics: Dict[str, list[dict[str, Any]]], name: str) -> Optional[
     return total if math.isfinite(total) else None
 
 
+def compare_scrapes(before_path: Path, after_path: Path) -> dict[str, Any]:
+    """Compare monotonic counters from the same target over a capture window."""
+
+    def samples(path: Path) -> dict[str, list[dict[str, Any]]]:
+        return parse_metrics(path.read_text(encoding="utf-8"))
+
+    before, after = samples(before_path), samples(after_path)
+    unavailable = {}
+
+    def indexed(source, name):
+        rows = source.get(name, [])
+        values = {tuple(sorted(row["labels"].items())): row["value"] for row in rows}
+        if len(values) != len(rows) or any(
+            not math.isfinite(v) for v in values.values()
+        ):
+            raise ValueError("duplicate or nonfinite sample")
+        return values
+
+    def delta(name, family):
+        try:
+            first, last = indexed(before, name), indexed(after, name)
+            if not first or first.keys() != last.keys():
+                raise ValueError("missing or changed time series")
+            for marker in ("process_start_time_seconds", family + "_created"):
+                if indexed(before, marker) != indexed(after, marker):
+                    raise ValueError("process or metric creation time changed")
+            if any(last[key] < start for key, start in first.items()):
+                raise ValueError("counter decreased")
+            return {key: last[key] - start for key, start in first.items()}
+        except ValueError as exc:
+            unavailable[name] = str(exc)
+            return {}
+
+    result = {}
+    for field, family in (
+        ("requests", "num_requests"),
+        ("prompt_tokens", "prompt_tokens"),
+        ("generation_tokens", "generation_tokens"),
+    ):
+        family = "sglang:" + family
+        values = delta(family + "_total", family)
+        result[field] = sum(values.values()) if values else None
+
+    for field, family in (
+        ("ttft", "time_to_first_token_seconds"),
+        ("e2e", "e2e_request_latency_seconds"),
+        ("queue", "queue_time_seconds"),
+    ):
+        family = "sglang:" + family
+        totals, counts = delta(family + "_sum", family), delta(
+            family + "_count", family
+        )
+        if totals and counts and totals.keys() != counts.keys():
+            unavailable[family] = "histogram sum/count labels disagree"
+        result["avg_" + field + "_seconds"] = (
+            safe_div(sum(totals.values()), sum(counts.values()))
+            if totals and totals.keys() == counts.keys()
+            else None
+        )
+    return {
+        "before": str(before_path),
+        "after": str(after_path),
+        "interval": result,
+        "unavailable": unavailable,
+    }
+
+
 def safe_div(
     numerator: Optional[float], denominator: Optional[float]
 ) -> Optional[float]:
@@ -854,6 +921,13 @@ def main() -> int:
     bundle_parser.add_argument("--json-out", default=None)
     bundle_parser.add_argument("--stdout-json", action="store_true")
 
+    compare_parser = subparsers.add_parser(
+        "compare-scrapes",
+        help="Measure requests, tokens and mean latencies between two Prometheus scrapes",
+    )
+    compare_parser.add_argument("before", type=Path)
+    compare_parser.add_argument("after", type=Path)
+
     dump_parser = subparsers.add_parser(
         "summarize-dump", help="Summarize a trusted request dump or crash dump"
     )
@@ -863,6 +937,14 @@ def main() -> int:
     dump_parser.add_argument("--preview-chars", type=int, default=160)
 
     args = parser.parse_args()
+
+    if args.command == "compare-scrapes":
+        try:
+            result = compare_scrapes(args.before, args.after)
+        except (OSError, UnicodeError) as exc:
+            parser.exit(2, f"{parser.prog}: {exc}\n")
+        print(json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False))
+        return 0
 
     if args.command == "collect-bundle":
         bundle_dir = collect_bundle(

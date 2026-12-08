@@ -186,9 +186,9 @@ def get_compress_ratios(config):
     return normalize_compress_ratios(config)
 
 
-def layer_type_label(layer_id, compress_ratios, num_layers, num_hash_layers):
+def layer_type_label(layer_id, compress_ratios, num_layers, num_hash_layers, role=""):
     cr = compress_ratios[layer_id] if layer_id < len(compress_ratios) else -1
-    return layer_label(layer_id, cr, num_layers, num_hash_layers), cr
+    return layer_label(layer_id, cr, num_layers, num_hash_layers, role), cr
 
 
 def select_steady_state_pass(
@@ -317,7 +317,11 @@ def print_layer_detail(
             break
 
         ltype, cr = layer_type_label(
-            layer_id, compress_ratios, num_layers, num_hash_layers
+            layer_id,
+            compress_ratios,
+            num_layers,
+            num_hash_layers,
+            profile.role(layer_id),
         )
         gemm = (
             info.get("gemm_fp8", 0) + info.get("gemm_bf16", 0) + info.get("gemm_f32", 0)
@@ -358,7 +362,11 @@ def print_cluster_stats(
         if info is None:
             break
         ltype, _ = layer_type_label(
-            layer_id, compress_ratios, num_layers, num_hash_layers
+            layer_id,
+            compress_ratios,
+            num_layers,
+            num_hash_layers,
+            profile.role(layer_id),
         )
         clusters[ltype].append(info)
 
@@ -442,6 +450,12 @@ def main():
     )
     ap.add_argument("--blocks-per-layer", type=int, default=None)
     ap.add_argument("--anchor-offset", type=int, default=0)
+    ap.add_argument(
+        "--extra-anchors-per-pass",
+        type=int,
+        default=0,
+        help="Verified post-stack matches per pass; the first closes the last layer",
+    )
     ap.add_argument("--pid", default=None)
     ap.add_argument("--device", default=None)
     args = ap.parse_args()
@@ -474,6 +488,7 @@ def main():
         args.anchor_kernel,
         args.blocks_per_layer,
         args.anchor_offset,
+        args.extra_anchors_per_pass,
     )
     bpl = profile.blocks_per_layer
     blocks_per_pass = num_layers * bpl

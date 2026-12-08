@@ -1,0 +1,119 @@
+schema_version: 1
+source:
+  kind: llm_serving_cookbook
+  source_recipe_file: sglang/python/sglang/cli/_commands/stepfun-ai--Step-5-Preview.json
+  recorded_heads:
+    sglang: 1e14b05c174142c087e2c88ffc2545c8e673112c
+    vllm: b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9
+    tensorrt_llm: a08399bed39147c05f87b7aefe81bf9f8ecc6ecc
+    tokenspeed: 8573652c428e41d8c5c735fe502534092c20108c
+    vllm_recipes: 068d1ea14ddb63cd7ba1852702e1beef0ea74e13
+  translation: Upstream verified single-node command with a pinned checkpoint. Benchmark uses text-only
+    chat and summarization.
+  required_image: lmsysorg/sglang:step-5-preview
+  cookbook_cell: https://docs.sglang.io/cookbook/autoregressive/StepFun/Step-5-Preview#hw=b300&parallel=tp4&quant=fp8&moe=trtllm&hicache=off&kvDtype=bf16&spec=mtp
+model:
+  name: stepfun-ai/Step-5-Preview
+  tokenizer: stepfun-ai/Step-5-Preview
+  precision: fp8
+  quantization: model default
+hardware:
+  accelerator: NVIDIA B300
+  gpu_count: 4
+  multi_node: false
+dataset:
+  kind: random
+  num_prompts: 80
+  scenario_names:
+  - chat
+  - summarization
+  input_len:
+  - 1000
+  - 8000
+  output_len:
+  - 1000
+  - 1000
+benchmark:
+  endpoint: /v1/chat/completions
+  backend: openai-compatible
+  tokenizer: ./tokenizers/step-5-preview-364b3b03fed2
+  max_concurrency:
+  - null
+  - 8
+  - 16
+  extra_request_body:
+    temperature: 0.0
+  qps:
+    lower: 0.25
+    upper: 4.0
+    tolerance: 0.1
+  sla:
+    max_p50_ttft_ms: 1500
+    max_p50_tpot_ms: 30
+    min_success_rate: 0.99
+  output_dir: ./auto_benchmark_results/cookbook-llm/step-5-preview
+search:
+  tier: 1
+  max_candidates_per_framework: 1
+  candidate_generation: baseline_first_bounded_product
+  resume: true
+frameworks:
+  sglang:
+    enabled: true
+    support_status: verified_at_recorded_head
+    server_command: sglang serve
+    config_source: sglang_native_cookbook
+    base_server_flags:
+      trust_remote_code: true
+      model_path: stepfun-ai/Step-5-Preview
+      tp: 4
+      moe_runner_backend: flashinfer_trtllm
+      attention_backend: fa4
+      page_size: 64
+      kv_cache_dtype: bfloat16
+      mem_fraction_static: 0.9
+      swa_full_tokens_ratio: 0.03
+      chunked_prefill_size: 16384
+      max_running_requests: 64
+      flashinfer_allreduce_fusion_backend: trtllm
+      speculative_algorithm: EAGLE
+      speculative_num_steps: 3
+      speculative_eagle_topk: 1
+      speculative_num_draft_tokens: 4
+      enable_multi_layer_eagle: true
+      reasoning_parser: step5
+      tool_call_parser: step5
+      host: 0.0.0.0
+      port: 30000
+      revision: 364b3b03fed2477aa0953fe855a2c4c8c48ee3cc
+    search_space: {}
+  vllm:
+    enabled: true
+    support_status: upstream_recipe_at_recorded_head
+    server_command: vllm serve
+    config_source: https://github.com/vllm-project/recipes/blob/068d1ea14ddb63cd7ba1852702e1beef0ea74e13/models/stepfun-ai/Step-5-Preview.yaml
+    required_image: vllm/vllm-openai:step-5-preview
+    base_server_flags:
+      tensor_parallel_size: 4
+      data_parallel_backend: mp
+      distributed_executor_backend: mp
+      disable_custom_all_reduce: true
+      max_model_len: 1048576
+      max_num_batched_tokens: 16384
+      max_num_seqs: 64
+      gpu_memory_utilization: '0.85'
+      enable_prefix_caching: true
+      enable_auto_tool_choice: true
+      tool_call_parser: step5
+      reasoning_parser: step5
+      spec_method: mtp
+      spec_tokens: 3
+      revision: 364b3b03fed2477aa0953fe855a2c4c8c48ee3cc
+      tokenizer_revision: 364b3b03fed2477aa0953fe855a2c4c8c48ee3cc
+    search_space: {}
+  tensorrt_llm:
+    enabled: false
+    support_status: not_verified_at_recorded_head
+  tokenspeed:
+    enabled: false
+    support_status: not_verified_at_recorded_head

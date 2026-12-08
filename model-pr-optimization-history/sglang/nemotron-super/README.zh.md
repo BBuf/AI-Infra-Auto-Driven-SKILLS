@@ -69,7 +69,7 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [4ff96cbf372c](https://github.com/sgl-project/sglang/commit/4ff96cbf372c0fcb12aa08acde5f11eee5926dff)（2026-12-07）
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
 - git 追溯 PR 数: 75
 - 原文档显式引用补充 PR 数: 39
 - 当前文档总 PR 数: 114

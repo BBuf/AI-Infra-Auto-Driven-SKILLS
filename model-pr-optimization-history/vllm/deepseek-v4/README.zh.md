@@ -84,14 +84,14 @@
 | `tests/models/deepseek_v41/test_quant_config.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
 | `tests/models/multimodal/processing/test_deepseek_v4_vl.py` | [#57985](https://github.com/vllm-project/vllm/pull/57985), [#59373](https://github.com/vllm-project/vllm/pull/59373), [#61392](https://github.com/vllm-project/vllm/pull/61392), [#62802](https://github.com/vllm-project/vllm/pull/62802) |
 | `tests/models/test_deepseek_v41_amd_replay_forward.py` | [#59039](https://github.com/vllm-project/vllm/pull/59039), [#62384](https://github.com/vllm-project/vllm/pull/62384), [#66644](https://github.com/vllm-project/vllm/pull/66644) |
-| ... | 307 more files omitted from table; all were used for git tracing. |
+| ... | 308 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
-- git 追溯 PR 数: 394
+- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
+- git 追溯 PR 数: 397
 - 原文档显式引用补充 PR 数: 42
-- 当前文档总 PR 数: 436
+- 当前文档总 PR 数: 439
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -278,8 +278,8 @@
 | 2026-09-15 | [#56893](https://github.com/vllm-project/vllm/pull/56893) | merged | [Model][DSv4.1] Store the whole KV in MXFP8 (FlashMLA V4.1 record) | `vllm/models/deepseek_v41/common/ops/cache_utils.py`, `vllm/models/deepseek_v41/common/ops/fused_compress_quant_cache.py`, `vllm/models/deepseek_v4/nvidia/ops/dequant_gather_k_cutedsl.py` |
 | 2026-09-15 | [#56903](https://github.com/vllm-project/vllm/pull/56903) | merged | [Perf][DSpark] Collapse DeepSeek-V4.1 draft states before SP all-gather | `vllm/models/deepseek_v41/nvidia/dspark.py` |
 | 2026-09-15 | [#56962](https://github.com/vllm-project/vllm/pull/56962) | merged | [Perf][Kernel] Integrate Mega-mHC from DeepGEMM for DeepSeek V4.1 (reopen of #56255) | `vllm/models/deepseek_v41/nvidia/ops/mega_mhc.py`, `vllm/models/deepseek_v41/nvidia/model.py`, `vllm/models/deepseek_v41/nvidia/ops/__init__.py` |
-| 2026-09-15 | [#56255](https://github.com/vllm-project/vllm/pull/56255) | closed | [DSv4.1] Integrate Mega-mHC from DeepGEMM | `vllm/models/deepseek_v4_1/nvidia/ops/mega_mhc.py`, `vllm/models/deepseek_v4_1/nvidia/model.py`, `vllm/models/deepseek_v4_1/nvidia/ops/__init__.py` |
 | 2026-09-15 | [#56593](https://github.com/vllm-project/vllm/pull/56593) | merged | [Bugfix][Rust Frontend] Honor `add_generation_prompt` in DeepSeek V3.2/V4/V4.1 renderers | `rust/src/chat/src/renderer/deepseek_v4/tests.rs`, `rust/src/chat/src/renderer/deepseek_v41/tests.rs`, `rust/src/chat/src/renderer/deepseek_v32/tests.rs` |
+| 2026-09-15 | [#56255](https://github.com/vllm-project/vllm/pull/56255) | closed | [DSv4.1] Integrate Mega-mHC from DeepGEMM | `vllm/models/deepseek_v4_1/nvidia/ops/mega_mhc.py`, `vllm/models/deepseek_v4_1/nvidia/model.py`, `vllm/models/deepseek_v4_1/nvidia/ops/__init__.py` |
 | 2026-09-16 | [#56441](https://github.com/vllm-project/vllm/pull/56441) | merged | [Perf][DSpark] Add KV-only context insertion across V4.1 cache formats | `vllm/models/deepseek_v41/nvidia/dspark.py` |
 | 2026-09-16 | [#56568](https://github.com/vllm-project/vllm/pull/56568) | merged | [Perf][DSV4.1] Pad shared experts for native MegaMoE fusion | `tests/models/test_deepseek_v4_mega_moe.py`, `vllm/models/deepseek_v4/nvidia/model.py` |
 | 2026-09-16 | [#56935](https://github.com/vllm-project/vllm/pull/56935) | merged | [Model][DSv4.1] FlashMLA mega attention and the NVFP4 compressed KV cache | `vllm/models/deepseek_v41/nvidia/flash_mla_mega_attn.py`, `vllm/models/deepseek_v41/attention.py`, `vllm/models/deepseek_v41/common/ops/cache_utils.py` |
@@ -535,6 +535,9 @@
 | 2026-12-06 | [#67560](https://github.com/vllm-project/vllm/pull/67560) | merged | [ROCm][DSv4.1] Enable Tensor scale FP8 KV Cache for Sparse MLA of Mono Kernel | `vllm/models/deepseek_v41/amd/mono/attention/back.py`, `vllm/models/deepseek_v41/amd/mono/attention/front.py`, `vllm/models/deepseek_v41/amd/mono_decode.py` |
 | 2026-12-07 | [#69415](https://github.com/vllm-project/vllm/pull/69415) | merged | [ROCm][Feat] Initial support for amd-kernels integration and add routes for DeepSeek-V4.1-Flash DEP8 path | `vllm/models/deepseek_v41/amd/akr_mhc.py`, `tests/models/deepseek_v41/amd/test_amd_kernels_routes_gpu.py`, `vllm/models/deepseek_v41/amd/akr_attn.py` |
 | 2026-12-07 | [#71504](https://github.com/vllm-project/vllm/pull/71504) | merged | [CI] Fix B200 nightly MoE evals: NVSHMEM env for DeepEP-LL and DeepSeek-V4-Flash startup wait | `tests/evals/gsm8k/configs/moe-refactor/DeepSeek-V4-Flash-deepgemm-mega-moe.yaml` |
+| 2026-12-07 | [#72441](https://github.com/vllm-project/vllm/pull/72441) | merged | [ROCm][DSv4.1] Import amd_kernels in akr_experts.post_load only when a layer needs it | `vllm/models/deepseek_v41/amd/akr_experts.py` |
+| 2026-12-07 | [#72065](https://github.com/vllm-project/vllm/pull/72065) | merged | [ROCm][DSv4.1] Cache compiled launchers in gfx942 large-step MoE | `vllm/models/deepseek_v41/amd/largestep/moe.py`, `tests/kernels/models/amd/test_dsv41_largestep_moe.py` |
+| 2026-12-08 | [#72131](https://github.com/vllm-project/vllm/pull/72131) | merged | [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5 | `vllm/models/minimax_m3/nvidia/model.py`, `vllm/models/step5/nvidia/model.py`, `vllm/models/deepseek_v32/nvidia/model.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -6644,6 +6647,45 @@ diff -- vllm/models/deepseek_v41/nvidia/ops/__init__.py
   - runtime: `vllm/models/deepseek_v41/nvidia/ops/mega_mhc.py` added +156/-0; `vllm/models/deepseek_v41/nvidia/model.py` modified +34/-38; `vllm/models/deepseek_v41/nvidia/ops/__init__.py` added +2/-0
 - 验证与风险: diff 自带测试面 `tests/kernels/quantization/test_block_fp8.py`, `tests/kernels/test_mhc_kernels.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
+### PR #56593 - [Bugfix][Rust Frontend] Honor `add_generation_prompt` in DeepSeek V3.2/V4/V4.1 renderers
+
+- 链接: https://github.com/vllm-project/vllm/pull/56593
+- 状态/时间: merged / 2026-09-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `rust/src/chat/src/renderer/deepseek_v4/tests.rs`, `rust/src/chat/src/renderer/deepseek_v41/tests.rs`；关联提交 `142020c6c2c0`
+- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 5 个文件，+217/-24，可读 patch 362 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `rust/src/chat/src/renderer/deepseek_v4/tests.rs` modified +91/-0 (91 lines); hunks: -633,3 +633,94 @@ fn continue_final_assistant_omits_final_eos() {；`rust/src/chat/src/renderer/deepseek_v41/tests.rs` modified +46/-1 (47 lines); hunks: -10,7 +10,9 @@ use super::DeepSeekV41ChatRenderer;; -281,6 +283,49 @@ fn mid_system_advances_last_user_boundary_and_drops_old_rea...；`rust/src/chat/src/renderer/deepseek_v32/tests.rs` modified +38/-0 (38 lines); hunks: -281,6 +281,44 @@ fn assistant_after_last_user_requires_reasoning_or_tool_cal...。
+- 代码 diff 细节:
+  - `rust/src/chat/src/renderer/deepseek_v4/tests.rs` modified +91/-0 (91 lines); hunks: -633,3 +633,94 @@ fn continue_final_assistant_omits_final_eos() {
+  - `rust/src/chat/src/renderer/deepseek_v41/tests.rs` modified +46/-1 (47 lines); hunks: -10,7 +10,9 @@ use super::DeepSeekV41ChatRenderer;; -281,6 +283,49 @@ fn mid_system_advances_last_user_boundary_and_drops_old_rea...
+  - `rust/src/chat/src/renderer/deepseek_v32/tests.rs` modified +38/-0 (38 lines); hunks: -281,6 +281,44 @@ fn assistant_after_last_user_requires_reasoning_or_tool_cal...
+- 关键代码摘录:
+
+```diff
+diff -- rust/src/chat/src/renderer/deepseek_v4/tests.rs
+@@ -633,3 +633,94 @@ fn continue_final_assistant_omits_final_eos() {
++#[test]
++fn last_user_turn_appends_generation_prompt_by_default() {
++    let request = thinking_request(vec![ChatMessage::user("Hello")]);
++    let rendered = render_request(&request);
++    assert!(rendered.ends_with("<｜User｜>Hello<｜Assistant｜><think>"));
++}
+diff -- rust/src/chat/src/renderer/deepseek_v41/tests.rs
+@@ -10,7 +10,9 @@ use super::DeepSeekV41ChatRenderer;
+-use crate::request::{ChatContent, ChatContentPart, ChatMessage, ChatRequest, ReasoningEffort};
++use crate::request::{
++    ChatContent, ChatContentPart, ChatMessage, ChatRequest, GenerationPromptMode, ReasoningEffort,
++};
+@@ -281,6 +283,49 @@ fn mid_system_advances_last_user_boundary_and_drops_old_reasoning() {
++#[test]
+diff -- rust/src/chat/src/renderer/deepseek_v32/tests.rs
+@@ -281,6 +281,44 @@ fn assistant_after_last_user_requires_reasoning_or_tool_calls() {
+```
+
+- 提取文件（未人工审阅）:
+  - other: `rust/src/chat/src/renderer/deepseek_v4/tests.rs` modified +91/-0; `rust/src/chat/src/renderer/deepseek_v41/tests.rs` modified +46/-1; `rust/src/chat/src/renderer/deepseek_v32/tests.rs` modified +38/-0
+- 验证与风险: 未看到显式测试文件；下一次修改同一区域时需要补足模型加载、短文本生成和 parser/多模态输入的回归验证。
+
 ### PR #56255 - [DSv4.1] Integrate Mega-mHC from DeepGEMM
 
 - 链接: https://github.com/vllm-project/vllm/pull/56255
@@ -6686,45 +6728,6 @@ diff -- vllm/models/deepseek_v4_1/nvidia/ops/__init__.py
   - tests: `tests/kernels/test_mhc_kernels.py` modified +88/-0; `tests/kernels/quantization/test_block_fp8.py` modified +6/-1
   - other: `cmake/external_projects/deepgemm.cmake` modified +14/-13
 - 验证与风险: 选中的变更文件包含测试 `tests/kernels/test_mhc_kernels.py`, `tests/kernels/quantization/test_block_fp8.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
-
-### PR #56593 - [Bugfix][Rust Frontend] Honor `add_generation_prompt` in DeepSeek V3.2/V4/V4.1 renderers
-
-- 链接: https://github.com/vllm-project/vllm/pull/56593
-- 状态/时间: merged / 2026-09-15
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `rust/src/chat/src/renderer/deepseek_v4/tests.rs`, `rust/src/chat/src/renderer/deepseek_v41/tests.rs`；关联提交 `142020c6c2c0`
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 5 个文件，+217/-24，可读 patch 362 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `rust/src/chat/src/renderer/deepseek_v4/tests.rs` modified +91/-0 (91 lines); hunks: -633,3 +633,94 @@ fn continue_final_assistant_omits_final_eos() {；`rust/src/chat/src/renderer/deepseek_v41/tests.rs` modified +46/-1 (47 lines); hunks: -10,7 +10,9 @@ use super::DeepSeekV41ChatRenderer;; -281,6 +283,49 @@ fn mid_system_advances_last_user_boundary_and_drops_old_rea...；`rust/src/chat/src/renderer/deepseek_v32/tests.rs` modified +38/-0 (38 lines); hunks: -281,6 +281,44 @@ fn assistant_after_last_user_requires_reasoning_or_tool_cal...。
-- 代码 diff 细节:
-  - `rust/src/chat/src/renderer/deepseek_v4/tests.rs` modified +91/-0 (91 lines); hunks: -633,3 +633,94 @@ fn continue_final_assistant_omits_final_eos() {
-  - `rust/src/chat/src/renderer/deepseek_v41/tests.rs` modified +46/-1 (47 lines); hunks: -10,7 +10,9 @@ use super::DeepSeekV41ChatRenderer;; -281,6 +283,49 @@ fn mid_system_advances_last_user_boundary_and_drops_old_rea...
-  - `rust/src/chat/src/renderer/deepseek_v32/tests.rs` modified +38/-0 (38 lines); hunks: -281,6 +281,44 @@ fn assistant_after_last_user_requires_reasoning_or_tool_cal...
-- 关键代码摘录:
-
-```diff
-diff -- rust/src/chat/src/renderer/deepseek_v4/tests.rs
-@@ -633,3 +633,94 @@ fn continue_final_assistant_omits_final_eos() {
-+#[test]
-+fn last_user_turn_appends_generation_prompt_by_default() {
-+    let request = thinking_request(vec![ChatMessage::user("Hello")]);
-+    let rendered = render_request(&request);
-+    assert!(rendered.ends_with("<｜User｜>Hello<｜Assistant｜><think>"));
-+}
-diff -- rust/src/chat/src/renderer/deepseek_v41/tests.rs
-@@ -10,7 +10,9 @@ use super::DeepSeekV41ChatRenderer;
--use crate::request::{ChatContent, ChatContentPart, ChatMessage, ChatRequest, ReasoningEffort};
-+use crate::request::{
-+    ChatContent, ChatContentPart, ChatMessage, ChatRequest, GenerationPromptMode, ReasoningEffort,
-+};
-@@ -281,6 +283,49 @@ fn mid_system_advances_last_user_boundary_and_drops_old_reasoning() {
-+#[test]
-diff -- rust/src/chat/src/renderer/deepseek_v32/tests.rs
-@@ -281,6 +281,44 @@ fn assistant_after_last_user_requires_reasoning_or_tool_calls() {
-```
-
-- 提取文件（未人工审阅）:
-  - other: `rust/src/chat/src/renderer/deepseek_v4/tests.rs` modified +91/-0; `rust/src/chat/src/renderer/deepseek_v41/tests.rs` modified +46/-1; `rust/src/chat/src/renderer/deepseek_v32/tests.rs` modified +38/-0
-- 验证与风险: 未看到显式测试文件；下一次修改同一区域时需要补足模型加载、短文本生成和 parser/多模态输入的回归验证。
 
 ### PR #56441 - [Perf][DSpark] Add KV-only context insertion across V4.1 cache formats
 
@@ -15563,6 +15566,34 @@ diff -- tests/evals/gsm8k/configs/moe-refactor/DeepSeek-V4-Flash-deepgemm-mega-m
 - 提取文件（未人工审阅）:
   - tests: `tests/evals/gsm8k/configs/moe-refactor/DeepSeek-V4-Flash-deepgemm-mega-moe.yaml` modified +2/-0
 - 验证与风险: 选中的变更文件包含测试 `tests/evals/gsm8k/configs/moe-refactor/DeepSeek-V4-Flash-deepgemm-mega-moe.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #72441 - [ROCm][DSv4.1] Import amd_kernels in akr_experts.post_load only when a layer needs it
+
+- 状态/时间: merged / 2026-12-07T12:32:11Z
+
+ROCm 上的 V4.1 草稿模型可能没有符合条件的 MegaMoE 层，原来专家层加载钩子会在检查前导入 AMD 可选内核包，导致未装该包的测试镜像无法运行草稿路由回归。此次单文件修改把导入移动到遍历层并处理空列表之后。
+
+```python
+from amd_kernels.moe import fused_ep_expert_weights, prepare_expert_parallel
+```
+
+目标模型没有合格层时仍会把 fused_ep8 路由标记为不可用。空草稿直接返回并保留目标路由。有合格层时仍需要内核包、预处理权重和按首层形状建立的专家并行上下文。排查启动失败时应分别验证三条路径；这次修改的是可选依赖加载时机，专家计算及集合通信顺序沿用原实现。[完整 diff，akr_experts.py 共 22 行，+2/−2](https://github.com/vllm-project/vllm/pull/72441/files) · [层筛选与上下文建立](https://github.com/vllm-project/vllm/blob/ea1e6f65f2fec8acafa150f4bea697fbee75bb61/vllm/models/deepseek_v41/amd/akr_experts.py#L68-L119)。
+
+### PR #72065 - [ROCm][DSv4.1] Cache compiled launchers in gfx942 large-step MoE
+
+- 状态/时间: merged / 2026-12-07T19:06:46Z
+
+gfx942 的 large-step MoE 在 eager 模式逐步重复编译。排序、输入量化、up/gate、隐层量化、down 与合并六个阶段改用已编译的 callable。内核测试运行后逐个检查六个缓存；重放时分别记录首步编译和后续步的延时。
+
+`_run_compiled(self.sort, ids.data_ptr(), p, tab, cnt, st)` · [改动源码: `vllm/models/deepseek_v41/amd/largestep/moe.py`](https://github.com/vllm-project/vllm/blob/8c6e63b067f247263b97460e6f39be51e8b44d78/vllm/models/deepseek_v41/amd/largestep/moe.py) · [完整补丁 65 行，2 个文件，+15/−6](https://github.com/vllm-project/vllm/pull/72065/files)
+
+### PR #72131 - [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5
+
+- 状态/时间: merged / 2026-12-08T01:25:01Z
+
+PP 与序列并行同时启用时，后续流水级可能按错误的 token 行归属处理残差。多种 NVIDIA 模型实现调整分片位置与中间缓冲大小，在最终边界合并，辅助 hidden tap 也按此处理。应在 token 数需要填充并启用推测 tap 时对齐 PP/TP 输出。
+
+`packed = sp_all_gather(torch.cat(aux_hidden_states, dim=-1))` · [改动源码: `vllm/models/minimax_m3/nvidia/model.py`](https://github.com/vllm-project/vllm/blob/52c991bb36283d6303f00d8cbea034c57d0eb0ab/vllm/models/minimax_m3/nvidia/model.py) · [完整补丁 382 行，6 个文件，+73/−54](https://github.com/vllm-project/vllm/pull/72131/files)
 
 ## 补漏结论
 

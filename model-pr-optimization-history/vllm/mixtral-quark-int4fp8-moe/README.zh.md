@@ -17,7 +17,7 @@
 | `tests/quantization/test_quark.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#12612](https://github.com/vllm-project/vllm/pull/12612), [#16236](https://github.com/vllm-project/vllm/pull/16236), [#17888](https://github.com/vllm-project/vllm/pull/17888), [#24649](https://github.com/vllm-project/vllm/pull/24649), [#26364](https://github.com/vllm-project/vllm/pull/26364), [#35658](https://github.com/vllm-project/vllm/pull/35658), [#35859](https://github.com/vllm-project/vllm/pull/35859), [#36320](https://github.com/vllm-project/vllm/pull/36320), [#41184](https://github.com/vllm-project/vllm/pull/41184), [#46142](https://github.com/vllm-project/vllm/pull/46142), [#46765](https://github.com/vllm-project/vllm/pull/46765), ... (34 total) |
 | `vllm/model_executor/layers/quantization/quark/__init__.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765) |
 | `vllm/model_executor/layers/quantization/quark/quark.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#15734](https://github.com/vllm-project/vllm/pull/15734), [#16943](https://github.com/vllm-project/vllm/pull/16943), [#17215](https://github.com/vllm-project/vllm/pull/17215), [#17888](https://github.com/vllm-project/vllm/pull/17888), [#20251](https://github.com/vllm-project/vllm/pull/20251), [#24239](https://github.com/vllm-project/vllm/pull/24239), [#28275](https://github.com/vllm-project/vllm/pull/28275), [#28638](https://github.com/vllm-project/vllm/pull/28638), [#29008](https://github.com/vllm-project/vllm/pull/29008), [#30071](https://github.com/vllm-project/vllm/pull/30071), [#32779](https://github.com/vllm-project/vllm/pull/32779), ... (27 total) |
-| `vllm/model_executor/layers/quantization/quark/quark_moe.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#11528](https://github.com/vllm-project/vllm/pull/11528), [#13784](https://github.com/vllm-project/vllm/pull/13784), [#14245](https://github.com/vllm-project/vllm/pull/14245), [#17888](https://github.com/vllm-project/vllm/pull/17888), [#22035](https://github.com/vllm-project/vllm/pull/22035), [#22537](https://github.com/vllm-project/vllm/pull/22537), [#23123](https://github.com/vllm-project/vllm/pull/23123), [#24649](https://github.com/vllm-project/vllm/pull/24649), [#26545](https://github.com/vllm-project/vllm/pull/26545), [#26739](https://github.com/vllm-project/vllm/pull/26739), [#27029](https://github.com/vllm-project/vllm/pull/27029), ... (91 total) |
+| `vllm/model_executor/layers/quantization/quark/quark_moe.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#11528](https://github.com/vllm-project/vllm/pull/11528), [#13784](https://github.com/vllm-project/vllm/pull/13784), [#14245](https://github.com/vllm-project/vllm/pull/14245), [#17888](https://github.com/vllm-project/vllm/pull/17888), [#22035](https://github.com/vllm-project/vllm/pull/22035), [#22537](https://github.com/vllm-project/vllm/pull/22537), [#23123](https://github.com/vllm-project/vllm/pull/23123), [#24649](https://github.com/vllm-project/vllm/pull/24649), [#26545](https://github.com/vllm-project/vllm/pull/26545), [#26739](https://github.com/vllm-project/vllm/pull/26739), [#27029](https://github.com/vllm-project/vllm/pull/27029), ... (92 total) |
 | `vllm/model_executor/layers/quantization/quark/schemes/__init__.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#16943](https://github.com/vllm-project/vllm/pull/16943), [#35316](https://github.com/vllm-project/vllm/pull/35316), [#35859](https://github.com/vllm-project/vllm/pull/35859), [#47972](https://github.com/vllm-project/vllm/pull/47972), [#48606](https://github.com/vllm-project/vllm/pull/48606) |
 | `vllm/model_executor/layers/quantization/quark/schemes/quark_nvfp4.py` | [#35859](https://github.com/vllm-project/vllm/pull/35859), [#52958](https://github.com/vllm-project/vllm/pull/52958) |
 | `vllm/model_executor/layers/quantization/quark/schemes/quark_ocp_mx.py` | [#36100](https://github.com/vllm-project/vllm/pull/36100), [#36232](https://github.com/vllm-project/vllm/pull/36232), [#48015](https://github.com/vllm-project/vllm/pull/48015), [#48949](https://github.com/vllm-project/vllm/pull/48949), [#49348](https://github.com/vllm-project/vllm/pull/49348), [#51800](https://github.com/vllm-project/vllm/pull/51800), [#52958](https://github.com/vllm-project/vllm/pull/52958), [#57071](https://github.com/vllm-project/vllm/pull/57071), [#63637](https://github.com/vllm-project/vllm/pull/63637) |
@@ -31,10 +31,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
-- git 追溯 PR 数: 183
+- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
+- git 追溯 PR 数: 184
 - 原文档显式引用补充 PR 数: 22
-- 当前文档总 PR 数: 205
+- 当前文档总 PR 数: 206
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -247,6 +247,7 @@
 | 2026-11-30 | [#69826](https://github.com/vllm-project/vllm/pull/69826) | merged | [XPU][MoE][GDN] bump up kernel to 0.1.18 and change API interface | `vllm/model_executor/layers/quantization/quark/quark_moe.py` |
 | 2026-12-01 | [#70295](https://github.com/vllm-project/vllm/pull/70295) | merged | [MoE oracle][1/N] Move weight conversion onto the experts classes for the FP8 oracle | `vllm/model_executor/layers/quantization/quark/quark_moe.py` |
 | 2026-12-04 | [#61962](https://github.com/vllm-project/vllm/pull/61962) | merged | [AMD][DSV4.1Flash] Quantize MoE activations to MXFP8 before the MoRI dispatch | `vllm/model_executor/layers/quantization/quark/quark_moe.py` |
+| 2026-12-07 | [#68160](https://github.com/vllm-project/vllm/pull/68160) | merged | [Quantization][ROCm] Remove `AITER_BF16_FP8_MOE_BOUND` patching in vLLM following AITER 0.1.29 bump | `vllm/model_executor/layers/quantization/quark/quark_moe.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -6552,6 +6553,14 @@ diff -- vllm/model_executor/layers/quantization/quark/quark_moe.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/layers/quantization/quark/quark_moe.py` modified +2/-0
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/layers/quantization/quark/quark_moe.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #68160 - [Quantization][ROCm] Remove `AITER_BF16_FP8_MOE_BOUND` patching in vLLM following AITER 0.1.29 bump
+
+- 状态/时间: merged / 2026-12-07T16:27:11Z
+
+AITER 升级后，ROCm MXFP4 专家路径不再修改进程级 BF16/FP8 开关，改为由专家与激活类型显式选择 BF16 或 MXFP8。应分别检查在线量化、预量化权重和共享专家分支，防止重复量化或误用后端。
+
+`backend = "AITER_MXFP4_BF16" if a4w4 else "AITER_MXFP4_MXFP8"` · [改动源码: `tests/kernels/moe/test_mori_mxfp8_dispatch.py`](https://github.com/vllm-project/vllm/blob/5cc33cdaa757c1911cc0b53569f723b9586cb452/tests/kernels/moe/test_mori_mxfp8_dispatch.py) · [完整补丁 980 行，21 个文件，+255/−157](https://github.com/vllm-project/vllm/pull/68160/files)
 
 ## 补漏结论
 

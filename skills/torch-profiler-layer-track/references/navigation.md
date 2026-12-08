@@ -206,11 +206,17 @@ Official references:
 | K3 | `attn_res_fused` SGLang; `attn_res_fwd_online_v2_kernel` vLLM | 2 | one output aggregation/pass: extra=1; fallback has different symbols |
 | GLM-5 Next | `mhc_pre_big_fuse` | 2 | KDA/DSA layers share mHC family |
 | Hy4 | `_hy4_ihc_pre_stage2` / `_ihc_pre_stage2` | 2 | Triton fallback only; hpc wheel names need a trace |
-| Qwen4-exp | `grouped_gemma_rmsnorm` | 2 | vLLM can fuse combine/norm and reduce this count |
+| Qwen4-exp | verify HC read and layer start separately | verify per backend | A PLE layer adds its embedding before the attention read. Grouped norm can fuse with the preceding combine or occur inside PLE. The final mixer reads all streams once after the stack. [Model](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/models/qwen4_exp.py) |
 | Add-norm / MLA-DSA | fused-add RMSNorm / AR fusion | 2 | first plain input norm and last fused norm shift phase; verify L0 |
 | Nemotron-H | residual norm | 1 | one Mamba/MoE/attention block per layer |
 | LongCat-Flash | residual boundary | 4 | two attentions, two dense MLPs, shortcut MoE branch |
 | Gemma4 | `_gemma_qkv_rmsnorm_kernel` | 1 | SGLang CUDA dispatch only; vLLM may use unfused norms |
+
+For the B300 SGLang Qwen4-35B-A3B-FP8 eager captures, one
+`routingCustom::routingIndices(Block|Cluster)Kernel<` ran in every layer.
+With stride one, its 40 occurrences per pass provide MoE navigation marks
+inside the layers. The [pipeline tool](../../llm-pipeline-analysis/SKILL.md#layer-type-classification)
+can derive attention/FFN boundaries from the same trace and checkpoint config.
 
 Source call sites: [V4](https://github.com/sgl-project/sglang/blob/b1bbd74f287f13ed1276b0403a01ebb55c597e93/python/sglang/srt/models/deepseek_v4.py),
 [K3](https://github.com/sgl-project/sglang/blob/b1bbd74f287f13ed1276b0403a01ebb55c597e93/python/sglang/srt/models/kimi_k3.py),

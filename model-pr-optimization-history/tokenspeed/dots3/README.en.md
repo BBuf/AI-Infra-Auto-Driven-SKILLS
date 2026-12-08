@@ -18,7 +18,7 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [43493ad44cd7](https://github.com/lightseekorg/tokenspeed/commit/43493ad44cd7ae7246d04e2bff9548f9c23250df) on 2026-12-07
+- Git timeline checked through [8573652c428e](https://github.com/lightseekorg/tokenspeed/commit/8573652c428e41d8c5c735fe502534092c20108c) on 2026-12-08
 - Git-traced PRs: 16
 - Extra PRs preserved from existing docs: 0
 - Total PRs in this document: 16

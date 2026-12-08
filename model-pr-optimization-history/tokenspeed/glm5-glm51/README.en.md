@@ -30,7 +30,7 @@
 | `test/ci/eval/glm-5.3-flash-fp8-mtp-evalscope-aime26.yaml` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1581](https://github.com/lightseekorg/tokenspeed/pull/1581) |
 | `test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml` | [#4154](https://github.com/lightseekorg/tokenspeed/pull/4154) |
 | `test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml` | [#4154](https://github.com/lightseekorg/tokenspeed/pull/4154) |
-| `test/runtime/models/test_glm53_flash_models.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1429](https://github.com/lightseekorg/tokenspeed/pull/1429), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774), [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069), [#4094](https://github.com/lightseekorg/tokenspeed/pull/4094) |
+| `test/runtime/models/test_glm53_flash_models.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1429](https://github.com/lightseekorg/tokenspeed/pull/1429), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774), [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069), [#4094](https://github.com/lightseekorg/tokenspeed/pull/4094), [#4345](https://github.com/lightseekorg/tokenspeed/pull/4345) |
 | `test/runtime/test_glm53_flash_cache_pool.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
 | `test/runtime/test_glm53_flash_cache_spec.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
 | `test/runtime/test_glm53_flash_config.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774) |
@@ -48,10 +48,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [43493ad44cd7](https://github.com/lightseekorg/tokenspeed/commit/43493ad44cd7ae7246d04e2bff9548f9c23250df) on 2026-12-07
-- Git-traced PRs: 32
+- Git timeline checked through [8573652c428e](https://github.com/lightseekorg/tokenspeed/commit/8573652c428e41d8c5c735fe502534092c20108c) on 2026-12-08
+- Git-traced PRs: 33
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 32
+- Total PRs in this document: 33
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -91,6 +91,7 @@
 | 2026-12-05 | [#4255](https://github.com/lightseekorg/tokenspeed/pull/4255) | merged | feat(glm5): padded prefill replay graphs for GLM-MoE-DSA | `python/tokenspeed/runtime/models/glm5.py` |
 | 2026-12-05 | [#4245](https://github.com/lightseekorg/tokenspeed/pull/4245) | merged | perf(gfx950): faster GLM-5.3 DSA indexer decode and prefill | `python/tokenspeed/runtime/models/glm5.py`, `test/runtime/test_glm5_decode_prologue.py` |
 | 2026-12-06 | [#4259](https://github.com/lightseekorg/tokenspeed/pull/4259) | merged | perf(glm5): faster MTP draft step; fix the NextN draft embedding under TP | `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` |
+| 2026-12-08 | [#4345](https://github.com/lightseekorg/tokenspeed/pull/4345) | merged | perf(dsa): split GLM-5.3-Flash KPool selection over attention-TP ranks | `test/runtime/models/test_glm53_flash_models.py`, `python/tokenspeed/runtime/layers/attention/kpool.py`, `python/tokenspeed/runtime/layers/attention/backends/paged/dsa.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1092,6 +1093,14 @@ diff -- python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py
 - Extracted files (not manually reviewed):
   - runtime: `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` modified +10/-12
 - Risk and verification: Runtime changes concentrate in `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #4345 - perf(dsa): split GLM-5.3-Flash KPool selection over attention-TP ranks
+
+- Status/date: merged / 2026-12-08T02:19:13Z
+
+Every attention-TP rank previously repeated KPool selection over the whole index cache. Large prefills distribute rows and gather selected pool IDs; split decode combines scored candidates across ranks. Single-rank and small-prefill paths retain local selection. Compare global selections with the replicated oracle and include boundary shapes and ties.
+
+`_PREFILL_ROW_SPLIT_MIN_ROWS = 1024` · [Changed source: `python/tokenspeed/runtime/layers/attention/kpool.py`](https://github.com/lightseekorg/tokenspeed/blob/84d05a71a67bb6da43cef39655caddddddf1a7b2/python/tokenspeed/runtime/layers/attention/kpool.py) · [Full patch, 925 lines, 6 files, +757/−23](https://github.com/lightseekorg/tokenspeed/pull/4345/files)
 
 ## Gap-Closure Notes
 

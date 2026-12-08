@@ -5,14 +5,14 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx` | [#45612](https://github.com/sgl-project/sglang/pull/45612) |
-| `docs/cookbook/autoregressive/Xiaomi/MiMo-V2.5.mdx` | [#40622](https://github.com/sgl-project/sglang/pull/40622) |
+| `docs/cookbook/autoregressive/Xiaomi/MiMo-V2.5.mdx` | [#40622](https://github.com/sgl-project/sglang/pull/40622), [#55977](https://github.com/sgl-project/sglang/pull/55977) |
 | `docs/cookbook/autoregressive/Xiaomi/MiMo-V2.6.mdx` | [#40622](https://github.com/sgl-project/sglang/pull/40622), [#40969](https://github.com/sgl-project/sglang/pull/40969) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/mimo_v2_5_pro.mdx` | [#40577](https://github.com/sgl-project/sglang/pull/40577) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/mimo_v2_flash.mdx` | no retained PR matched this path |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/mimo_v2_5_pro.mdx` | no retained PR matched this path |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/mimo_v2_flash.mdx` | no retained PR matched this path |
 | `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx` | [#45612](https://github.com/sgl-project/sglang/pull/45612) |
-| `docs/src/snippets/autoregressive/mimo-v25-deployment.jsx` | no retained PR matched this path |
+| `docs/src/snippets/autoregressive/mimo-v25-deployment.jsx` | [#55977](https://github.com/sgl-project/sglang/pull/55977) |
 | `docs/src/snippets/configs/XiaomiMiMo/mimo-v2.6.jsx` | [#40622](https://github.com/sgl-project/sglang/pull/40622), [#40969](https://github.com/sgl-project/sglang/pull/40969) |
 | `python/sglang/kernels/ops/attention/mimo_local_attention.py` | [#42101](https://github.com/sgl-project/sglang/pull/42101) |
 | `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py` | [#41668](https://github.com/sgl-project/sglang/pull/41668), [#41886](https://github.com/sgl-project/sglang/pull/41886), [#42172](https://github.com/sgl-project/sglang/pull/42172) |
@@ -40,10 +40,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
-- Git-traced PRs: 31
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
+- Git-traced PRs: 32
 - Extra PRs preserved from existing docs: 23
-- Total PRs in this document: 54
+- Total PRs in this document: 55
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -105,6 +105,7 @@
 | 2026-11-05 | [#41108](https://github.com/sgl-project/sglang/pull/41108) | merged | [Perf] mimo-v2: Optimize router GEMM with the HPC-Ops bf16xfp32 kernel | `python/sglang/srt/models/mimo_v2.py` |
 | 2026-12-03 | [#54224](https://github.com/sgl-project/sglang/pull/54224) | merged | [Fix] multimodal: Preserve token IDs in MiMo-ASR audio prompts | `python/sglang/srt/multimodal/processors/mimo_v2_asr.py` |
 | 2026-12-07 | [#45612](https://github.com/sgl-project/sglang/pull/45612) | merged | [Doc] [NPU] cookbook: add A3 deployment scenarios to MiMo-V2-Flash | `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx`, `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx` |
+| 2026-12-07 | [#55977](https://github.com/sgl-project/sglang/pull/55977) | merged | [Doc] [NPU] docs: pdate npu cookbook about qwen3.5 and mimo v2.5 pro | `docs/src/snippets/autoregressive/mimo-v25-deployment.jsx`, `docs/cookbook/autoregressive/Xiaomi/MiMo-V2.5.mdx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1884,6 +1885,18 @@ diff -- docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx
 - Extracted files (not manually reviewed):
   - docs: `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx` modified +149/-4; `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx` modified +25/-0
 - Risk and verification: The matched documentation or recipe is in `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx`, `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #55977 - [Doc] [NPU] docs: pdate npu cookbook about qwen3.5 and mimo v2.5 pro
+
+- Status/date: merged / 2026-12-07T12:22:58Z
+
+The Qwen3.5 Ascend A3 selector previously offered the 397B-A17B quantized command. It now also selects BF16 122B-A10B and 35B-A3B commands. The 397B setup still uses W4A8 with eight physical cards and 16 visible dies at TP16. Both smaller recipes use four cards with eight visible dies at TP8; 122B is text-only and 35B enables multimodal serving. These A3 recipes colocate prefill and decode.
+
+```text
+--attention-backend ascend
+```
+
+Match checkpoint precision, card-to-die mapping, CANN image, and multimodal setting before exercising the generated command. The patch updates the Qwen3.5 and MiMo-V2.5 pages and both deployment selectors. MiMo's separate A5 PD and DFlash settings belong to that model. The PR reports documentation changes with no new accuracy or speed results. [Full diff, 579 lines across four files, +361/−40](https://github.com/sgl-project/sglang/pull/55977/files) · [Qwen A3 selector](https://github.com/sgl-project/sglang/blob/cb342085b159fc20efd112958d7a9728c3c84db2/docs/src/snippets/autoregressive/qwen35-deployment.jsx#L515-L530).
 
 ## Gap-Closure Notes
 

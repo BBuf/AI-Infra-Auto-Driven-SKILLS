@@ -317,7 +317,11 @@ def resolve_profile_targets(
             decode_input_len=args.decode_input_len,
             decode_output_len=args.decode_output_len,
         )
-        traces, server_args = discover_trace_targets(target_dir, all_traces=False)
+        traces, server_args = discover_trace_targets(
+            target_dir,
+            all_traces=False,
+            pid_substring=getattr(args, "pid_substring", None),
+        )
         resolved_framework = resolve_framework(
             args.framework,
             input_path=target_dir,
@@ -327,7 +331,9 @@ def resolve_profile_targets(
         return traces, server_args, resolved_framework
 
     resolved = Path(input_path).resolve()
-    traces, server_args = discover_trace_targets(resolved, all_traces=False)
+    traces, server_args = discover_trace_targets(
+        resolved, all_traces=False, pid_substring=getattr(args, "pid_substring", None)
+    )
     if server_args is None:
         server_args = load_server_args(resolved)
     framework = resolve_framework(

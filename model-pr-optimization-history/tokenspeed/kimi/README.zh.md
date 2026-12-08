@@ -117,7 +117,7 @@ collective-size hang、Kimi incremental DFlash capture，以及 Kimi-K2.7 EAGLE3
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [e6bbb65f5755](https://github.com/lightseekorg/tokenspeed/commit/e6bbb65f57557b0b456a68c3ff83b449392a1997)（2026-12-07）
+- Git 时间线核对至 [8573652c428e](https://github.com/lightseekorg/tokenspeed/commit/8573652c428e41d8c5c735fe502534092c20108c)（2026-12-08）
 - git 追溯 PR 数: 167
 - 原文档显式引用补充 PR 数: 31
 - 当前文档总 PR 数: 198

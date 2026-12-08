@@ -9,14 +9,14 @@
 | `python/sglang/cli/_commands/RecursiveSI--flint.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/srt/arg_groups/model_overrides/flint.py` | [#45624](https://github.com/sgl-project/sglang/pull/45624) |
 | `python/sglang/srt/configs/flint.py` | [#45624](https://github.com/sgl-project/sglang/pull/45624) |
-| `python/sglang/srt/models/flint.py` | [#45624](https://github.com/sgl-project/sglang/pull/45624), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#55842](https://github.com/sgl-project/sglang/pull/55842) |
+| `python/sglang/srt/models/flint.py` | [#45624](https://github.com/sgl-project/sglang/pull/45624), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#55842](https://github.com/sgl-project/sglang/pull/55842), [#55863](https://github.com/sgl-project/sglang/pull/55863) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
-- Git-traced PRs: 6
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
+- Git-traced PRs: 7
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 6
+- Total PRs in this document: 7
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -30,6 +30,7 @@
 | 2026-11-19 | [#50106](https://github.com/sgl-project/sglang/pull/50106) | merged | [Feat] cli: Export Cookbook commands for every config-driven LLM/VLM page | `python/sglang/cli/_commands/RecursiveSI--flint.json` |
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/Recursive/Flint.mdx` |
 | 2026-12-07 | [#55842](https://github.com/sgl-project/sglang/pull/55842) | merged | [Refactor] layers: Move shared helpers out of model modules to their owners | `python/sglang/srt/models/flint.py` |
+| 2026-12-07 | [#55863](https://github.com/sgl-project/sglang/pull/55863) | merged | [Refactor] attention: Let RadixAttention apply RoPE and decide the fused KV store | `python/sglang/srt/models/flint.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -205,6 +206,14 @@ diff -- python/sglang/srt/models/flint.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/flint.py` modified +2/-1
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/flint.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #55863 - [Refactor] attention: Let RadixAttention apply RoPE and decide the fused KV store
+
+- Status/date: merged / 2026-12-07T07:39:41Z
+
+Flint and other attention callers can delegate rotary embedding and the decision to write K/V during RoPE to RadixAttention. The layer keeps an explicit opt-out and output-dtype choice for callers whose cache layout does not allow the fused path. Compare cached K/V and subsequent decode results for fused and separate stores.
+
+`allow_fused_kv_store: bool = True,` · [Changed source: `python/sglang/srt/layers/radix_attention.py`](https://github.com/sgl-project/sglang/blob/9c0721f5391b96f5ae4849c8d71902eeac58f257/python/sglang/srt/layers/radix_attention.py) · [Full patch, 794 lines, 15 files, +164/−222](https://github.com/sgl-project/sglang/pull/55863/files)
 
 ## Gap-Closure Notes
 

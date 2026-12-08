@@ -88,7 +88,7 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
+- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
 - Git-traced PRs: 51
 - Extra PRs preserved from existing docs: 1
 - Total PRs in this document: 52
@@ -1940,43 +1940,6 @@ if config.loop_share_cache and config.num_loop_passes > 1:
 ```
 
 The second changed file is tests/models/inkling2/test_model.py. test_loop_shared_cache_warning checks the warning with separate scheduler budgets and with chunked prefill disabled, plus the single-pass and separate-cache controls. Trace comparison should record loop_num_passes, loop_share_cache, chunking and cache hits.
-
-## PR #71190 - [Inkling2] Warn when sharing KV across loop passes
-
-- Link: https://github.com/vllm-project/vllm/pull/71190
-- Status/date: merged / 2026-12-03
-- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/inkling2/test_model.py`, `vllm/models/inkling2/nvidia/loop.py`; associated commits `1d25624707da`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +94/-7, 224 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `tests/models/inkling2/test_model.py` modified +81/-5 (86 lines); hunks: -4,6 +4,7; -20,12 +21,14; symbols: _tiny_looped_llm, _prompt_logprobs, touching `_tiny_looped_llm, _prompt_logprobs`; `vllm/models/inkling2/nvidia/loop.py` modified +13/-2 (15 lines); hunks: -4,8 +4,9; -18,6 +19,7; symbols: __init__, touching `__init__`.
-- Code diff details:
-  - `tests/models/inkling2/test_model.py` modified +81/-5 (86 lines); hunks: -4,6 +4,7; -20,12 +21,14; symbols: _tiny_looped_llm, _prompt_logprobs
-  - `vllm/models/inkling2/nvidia/loop.py` modified +13/-2 (15 lines); hunks: -4,8 +4,9; -18,6 +19,7; symbols: __init__
-- Key code excerpts:
-
-```diff
-diff -- tests/models/inkling2/test_model.py
-@@ -4,6 +4,7 @@
-+import logging
-@@ -20,12 +21,14 @@
--if not (
-+_HOPPER_OR_BLACKWELL = (
--):
--    pytest.skip("Inkling2 requires Hopper or Blackwell", allow_module_level=True)
-diff -- vllm/models/inkling2/nvidia/loop.py
-@@ -4,8 +4,9 @@
--the last pass's state. Each pass of a core layer has its own KV and
--conv-state caches. In passes after the first, every core sublayer input
-+the last pass's state. By default, each pass has its own KV and conv-state
-+caches. With `loop_share_cache=True`, chunked prefill and prefix-cache hits
-+can affect logprobs. In passes after the first, each core sublayer input
-@@ -18,6 +19,7 @@
-```
-
-- Extracted files (not manually reviewed):
-  - tests: `tests/models/inkling2/test_model.py` modified +81/-5
-  - runtime: `vllm/models/inkling2/nvidia/loop.py` modified +13/-2
-- Risk and verification: The selected diff files include tests in `tests/models/inkling2/test_model.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #67685 - [ROCm][Model] Add Inkling 2 Small support on ROCm
 

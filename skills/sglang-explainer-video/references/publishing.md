@@ -169,14 +169,14 @@ said plainly.
 **1. Before opening the upload pages,** write the B站 简介 and the 小红书 body to files and run:
 
 ```bash
-$SEV_PY -I $SEV_SKILL/scripts/publish_check.py --video ~/Desktop/小红书上传/NN_<slug>.mp4 \
+$SEV_PY -I $SEV_SKILL/scripts/publish_check.py --project "$P" --video ~/Desktop/小红书上传/NN_<slug>.mp4 \
     --render $P/renders/video.mp4 --cover ~/Desktop/小红书上传/NN_<slug>_封面_B站.png \
     --bili-title "<B站标题>" --xhs-title "<小红书标题>" --bili-desc desc.txt --xhs-body body.txt \
     --model "<the model the PR involves, as the titles write it>"
 $SEV_PY -I $SEV_SKILL/scripts/check_links.py --text desc.txt     # every URL in the 简介 opens
 ```
 
-The file check reads the upload’s audio and video stream headers. A cover image embedded in an audio file
+With `--project`, the file check reads the main composition and voice mounts in the assembled `index.html`. The default picture track must cover the composition, and the default audio track must span the first through last scheduled voice clip. Intentional silent intros and outros are supported. The file check also reads the upload’s audio and video stream headers. A cover image embedded in an audio file
 does not count as the video. Listen to the narration and check the captions against it during render QA.
 Fix every ✗ first. Record the duration and both text lengths for the checks after submission.
 

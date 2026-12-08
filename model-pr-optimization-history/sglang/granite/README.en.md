@@ -15,7 +15,7 @@
 | `python/sglang/srt/entrypoints/openai/transcription_adapters/granite_speech.py` | [#32611](https://github.com/sgl-project/sglang/pull/32611) |
 | `python/sglang/srt/function_call/granite_toolcall_detector.py` | [#49600](https://github.com/sgl-project/sglang/pull/49600) |
 | `python/sglang/srt/models/granite.py` | [#2437](https://github.com/sgl-project/sglang/pull/2437), [#2907](https://github.com/sgl-project/sglang/pull/2907), [#2964](https://github.com/sgl-project/sglang/pull/2964), [#3790](https://github.com/sgl-project/sglang/pull/3790), [#4686](https://github.com/sgl-project/sglang/pull/4686), [#8987](https://github.com/sgl-project/sglang/pull/8987), [#17784](https://github.com/sgl-project/sglang/pull/17784), [#25182](https://github.com/sgl-project/sglang/pull/25182), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#35794](https://github.com/sgl-project/sglang/pull/35794), [#35921](https://github.com/sgl-project/sglang/pull/35921), [#37210](https://github.com/sgl-project/sglang/pull/37210), ... (16 total) |
-| `python/sglang/srt/models/granitemoe.py` | [#7959](https://github.com/sgl-project/sglang/pull/7959), [#7966](https://github.com/sgl-project/sglang/pull/7966), [#8448](https://github.com/sgl-project/sglang/pull/8448), [#8849](https://github.com/sgl-project/sglang/pull/8849), [#17784](https://github.com/sgl-project/sglang/pull/17784), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#35794](https://github.com/sgl-project/sglang/pull/35794), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#37679](https://github.com/sgl-project/sglang/pull/37679), [#40638](https://github.com/sgl-project/sglang/pull/40638), [#40980](https://github.com/sgl-project/sglang/pull/40980), [#41289](https://github.com/sgl-project/sglang/pull/41289), ... (16 total) |
+| `python/sglang/srt/models/granitemoe.py` | [#7959](https://github.com/sgl-project/sglang/pull/7959), [#7966](https://github.com/sgl-project/sglang/pull/7966), [#8448](https://github.com/sgl-project/sglang/pull/8448), [#8849](https://github.com/sgl-project/sglang/pull/8849), [#17784](https://github.com/sgl-project/sglang/pull/17784), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#35794](https://github.com/sgl-project/sglang/pull/35794), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#37679](https://github.com/sgl-project/sglang/pull/37679), [#40638](https://github.com/sgl-project/sglang/pull/40638), [#40980](https://github.com/sgl-project/sglang/pull/40980), [#41289](https://github.com/sgl-project/sglang/pull/41289), ... (17 total) |
 | `python/sglang/srt/models/granitemoehybrid.py` | [#15829](https://github.com/sgl-project/sglang/pull/15829), [#18040](https://github.com/sgl-project/sglang/pull/18040), [#25983](https://github.com/sgl-project/sglang/pull/25983), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#35794](https://github.com/sgl-project/sglang/pull/35794), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#40068](https://github.com/sgl-project/sglang/pull/40068), [#40638](https://github.com/sgl-project/sglang/pull/40638), [#41816](https://github.com/sgl-project/sglang/pull/41816), [#42306](https://github.com/sgl-project/sglang/pull/42306), [#42309](https://github.com/sgl-project/sglang/pull/42309), [#42312](https://github.com/sgl-project/sglang/pull/42312), ... (16 total) |
 | `test/manual/models/test_granite_moe_hybrid.py` | [#15829](https://github.com/sgl-project/sglang/pull/15829), [#38375](https://github.com/sgl-project/sglang/pull/38375) |
 | `test/registered/unit/function_call/test_granite_toolcall_detector.py` | [#49600](https://github.com/sgl-project/sglang/pull/49600), [#53957](https://github.com/sgl-project/sglang/pull/53957) |
@@ -23,10 +23,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
-- Git-traced PRs: 51
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
+- Git-traced PRs: 52
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 51
+- Total PRs in this document: 52
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -85,6 +85,7 @@
 | 2026-11-30 | [#47370](https://github.com/sgl-project/sglang/pull/47370) | merged | [Doc] [XPU] Cookbook: Update to the cookbook for models supported by Intel Arc Pro B-Series GPUs | `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` |
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/IBM/Granite-4.2.mdx` |
 | 2026-12-05 | [#53957](https://github.com/sgl-project/sglang/pull/53957) | merged | [Chore] ci: Update test est_time values | `test/registered/unit/function_call/test_granite_toolcall_detector.py`, `test/registered/unit/models/test_granitemoe_split_expert_loading.py` |
+| 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/granitemoe.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1561,6 +1562,14 @@ diff -- test/registered/unit/models/test_granitemoe_split_expert_loading.py
 - Extracted files (not manually reviewed):
   - tests: `test/registered/unit/function_call/test_granite_toolcall_detector.py` modified +1/-1; `test/registered/unit/models/test_granitemoe_split_expert_loading.py` modified +1/-1
 - Risk and verification: The selected diff files include tests in `test/registered/unit/function_call/test_granite_toolcall_detector.py`, `test/registered/unit/models/test_granitemoe_split_expert_loading.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #56084 - [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py
+
+- Status/date: merged / 2026-12-07T22:50:30Z
+
+Weight-name mapping and automatic loading were imported from the models package by loaders and model implementations. Their common home is now model_loader.auto_loader; the changed checkpoint classes import the shared implementation there. Check importability and a load with remapped names. This refactor alone establishes no change in serving speed.
+
+`from sglang.srt.model_loader.auto_loader import WeightsMapper` · [Changed source: `python/sglang/srt/layers/quantization/base_config.py`](https://github.com/sgl-project/sglang/blob/ff9b508f36b3d6ab5a26ec63e902e2a2389325a5/python/sglang/srt/layers/quantization/base_config.py) · [Full patch, 1,231 lines, 42 files, +290/−286](https://github.com/sgl-project/sglang/pull/56084/files)
 
 ## Gap-Closure Notes
 

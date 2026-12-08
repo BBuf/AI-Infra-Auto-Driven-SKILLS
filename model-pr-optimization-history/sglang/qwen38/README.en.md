@@ -53,7 +53,7 @@ the `qwen4-exp` slug, while its cookbook pages remain here.
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
 - Git-traced PRs: 37
 - Extra PRs preserved from existing docs: 1
 - Total PRs in this document: 38
@@ -797,19 +797,36 @@ diff -- docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx
 - Link: https://github.com/sgl-project/sglang/pull/36497
 - Status/date: closed / 2026-09-08
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 115 files, +20609/-116, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 115 files, +20609/-116, 22023 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
 - Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/models/qwen4_exp.py` added +2182/-0 (2182 lines); `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0 (1883 lines); `python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0 (652 lines); `python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0 (483 lines).
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/qwen4_exp.py` added +2182/-0 (2182 lines); hunks: -0,0 +1,2182; symbols: _ple_table_is_fp8, _get_ple_forward_mode, _get_processed_token_count, _PLEBatch, touching `_ple_table_is_fp8, _get_ple_forward_mode, _get_processed_token_count`; `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0 (1883 lines); hunks: -0,0 +1,1883; symbols: _resolve_trtllm_sparse_decode, _resolve_flash_attn_varlen_func, flash_attn_varlen_func, QwenSparseAttnMetadata, touching `_resolve_trtllm_sparse_decode, _resolve_flash_attn_varlen_func, flash_attn_varlen_func`; `python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0 (652 lines); hunks: -0,0 +1,652; symbols: _qsa_prefill_row_chunk_size, QSAIndexer, __init__, _validate_config, touching `_qsa_prefill_row_chunk_size, QSAIndexer, __init__`; `python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0 (483 lines); hunks: -0,0 +1,483; symbols: PleFilePrefetcher, __init__, pages_for_rows, _advise, touching `PleFilePrefetcher, __init__, pages_for_rows`.
 - Code diff details:
-  - `python/sglang/srt/models/qwen4_exp.py` added +2182/-0 (2182 lines)
-  - `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0 (1883 lines)
-  - `python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0 (652 lines)
-  - `python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0 (483 lines)
-  - `python/sglang/srt/layers/attention/qsa/sparse_attn.py` added +456/-0 (456 lines)
+  - `python/sglang/srt/models/qwen4_exp.py` added +2182/-0 (2182 lines); hunks: -0,0 +1,2182; symbols: _ple_table_is_fp8, _get_ple_forward_mode, _get_processed_token_count, _PLEBatch
+  - `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0 (1883 lines); hunks: -0,0 +1,1883; symbols: _resolve_trtllm_sparse_decode, _resolve_flash_attn_varlen_func, flash_attn_varlen_func, QwenSparseAttnMetadata
+  - `python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0 (652 lines); hunks: -0,0 +1,652; symbols: _qsa_prefill_row_chunk_size, QSAIndexer, __init__, _validate_config
+  - `python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0 (483 lines); hunks: -0,0 +1,483; symbols: PleFilePrefetcher, __init__, pages_for_rows, _advise
+  - `python/sglang/srt/layers/attention/qsa/sparse_attn.py` added +456/-0 (456 lines); hunks: -0,0 +1,456; symbols: _get_best_config, _sparse_gqa_prefill, sparse_gqa_fwd_interface_triton, _sparse_gqa_chunk_prefill
 - Key code excerpts:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -0,0 +1,2182 @@
++"""Inference-only Qwen4-Exp (text + VL) on the Qwen3.5 backbone."""
++import math
++from contextlib import nullcontext
++from typing import Any, Iterable, Optional, Set, Tuple
++import msgspec
++import sympy
+diff -- python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
+@@ -0,0 +1,1883 @@
++"""Sparse-attention backend for Qwen4-Exp models with an indexer.
++The backend is installed as the full-attention side of Qwen4-Exp's hybrid backend;
++linear-attention layers continue to use GDN.
++"""
++from __future__ import annotations
++import logging
+diff -- python/sglang/srt/layers/attention/qsa/qsa_indexer.py
+@@ -0,0 +1,652 @@
 ```
 
 - Extracted files (not manually reviewed):

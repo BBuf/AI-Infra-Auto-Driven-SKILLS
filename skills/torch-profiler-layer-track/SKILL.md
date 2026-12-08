@@ -33,7 +33,7 @@ iteration, not a transformer layer.
 Choose a GPU kernel with a **verified cadence per layer in the selected
 phase**. For two sublayer anchors use `--anchor-stride 2`; LongCat residual
 boundaries can need stride 4. Use `--extra-anchors-per-pass 1` for a verified
-K3 output aggregation after the final layer. Verify its call site and cross-check the count with another landmark
+K3 output aggregation after the final layer. Add `--end-at-extra-anchor` when the first extra match is the verified end of decoder work. Verify its call site and cross-check the count with another landmark
 or CPU module scopes. Record this evidence and code revision. Names, stream
 numbers and layer counts depend on the model/build; do not count all Top-K
 calls or blindly reuse a previous model's anchor. Inspect all GPU streams in
@@ -44,6 +44,11 @@ The helper does not guess L0 from counts alone. `--anchor-offset` must identify
 a verified first layer in timestamp-sorted matching events. Divisibility does
 not rule out a partial first pass or mixed draft/target anchors. If evidence
 is insufficient, explain the ambiguity instead of publishing confident labels.
+
+For a merged SGLang capture, use the full GPU PID such as `--pid "[TP01-EP00] 1"`.
+To guide several workers, pass the previous output trace as input and name a
+new output for each additional GPU PID. Each sidecar describes the worker
+added in that pass. Existing guides and the original trace events are preserved.
 
 ## Add the auxiliary track
 

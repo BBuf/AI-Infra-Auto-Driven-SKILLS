@@ -49,7 +49,7 @@
 | `tests/kernels/models/amd/test_dsv41_gfx942_fused_markov.py` | [#60731](https://github.com/vllm-project/vllm/pull/60731), [#63891](https://github.com/vllm-project/vllm/pull/63891) |
 | `tests/kernels/models/amd/test_dsv41_gfx942_sparse_indexer.py` | [#60731](https://github.com/vllm-project/vllm/pull/60731) |
 | `tests/kernels/models/amd/test_dsv41_gfx942_topk.py` | [#60731](https://github.com/vllm-project/vllm/pull/60731), [#67936](https://github.com/vllm-project/vllm/pull/67936) |
-| `tests/kernels/models/amd/test_dsv41_largestep_moe.py` | [#68033](https://github.com/vllm-project/vllm/pull/68033) |
+| `tests/kernels/models/amd/test_dsv41_largestep_moe.py` | [#68033](https://github.com/vllm-project/vllm/pull/68033), [#72065](https://github.com/vllm-project/vllm/pull/72065) |
 | `tests/kernels/models/amd/test_dsv41_mono_gfx942.py` | [#60731](https://github.com/vllm-project/vllm/pull/60731), [#63816](https://github.com/vllm-project/vllm/pull/63816), [#67540](https://github.com/vllm-project/vllm/pull/67540) |
 | `tests/kernels/models/amd/test_dsv41_mxfp8_input_fusion.py` | [#67906](https://github.com/vllm-project/vllm/pull/67906) |
 | `tests/kernels/test_deepseek_v4_cpu_kernels.py` | no retained PR matched this path |
@@ -84,14 +84,14 @@
 | `tests/models/deepseek_v41/nvidia/specialized_decode/test_all_gather.py` | [#63921](https://github.com/vllm-project/vllm/pull/63921) |
 | `tests/models/deepseek_v41/nvidia/specialized_decode/test_decode_topk.py` | [#63921](https://github.com/vllm-project/vllm/pull/63921) |
 | `tests/models/deepseek_v41/nvidia/specialized_decode/test_kernels.py` | [#61868](https://github.com/vllm-project/vllm/pull/61868), [#61869](https://github.com/vllm-project/vllm/pull/61869), [#63914](https://github.com/vllm-project/vllm/pull/63914), [#63921](https://github.com/vllm-project/vllm/pull/63921), [#65552](https://github.com/vllm-project/vllm/pull/65552) |
-| ... | 323 more files omitted from table; all were used for git tracing. |
+| ... | 324 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea1e6f65f2fe](https://github.com/vllm-project/vllm/commit/ea1e6f65f2fec8acafa150f4bea697fbee75bb61) on 2026-12-08
-- Git-traced PRs: 216
+- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
+- Git-traced PRs: 218
 - Extra PRs preserved from existing docs: 1
-- Total PRs in this document: 217
+- Total PRs in this document: 219
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -316,6 +316,8 @@
 | 2026-12-06 | [#67560](https://github.com/vllm-project/vllm/pull/67560) | merged | [ROCm][DSv4.1] Enable Tensor scale FP8 KV Cache for Sparse MLA of Mono Kernel | `vllm/models/deepseek_v41/amd/mono/attention/back.py`, `vllm/models/deepseek_v41/amd/mono/attention/front.py`, `tests/models/test_dsv41_mono_numerics.py` |
 | 2026-12-07 | [#69415](https://github.com/vllm-project/vllm/pull/69415) | merged | [ROCm][Feat] Initial support for amd-kernels integration and add routes for DeepSeek-V4.1-Flash DEP8 path | `vllm/models/deepseek_v41/amd/akr_mhc.py`, `tests/models/deepseek_v41/amd/test_amd_kernels_routes_gpu.py`, `vllm/models/deepseek_v41/amd/akr_attn.py` |
 | 2026-12-07 | [#72441](https://github.com/vllm-project/vllm/pull/72441) | merged | [ROCm][DSv4.1] Import amd_kernels in akr_experts.post_load only when a layer needs it | `vllm/models/deepseek_v41/amd/akr_experts.py` |
+| 2026-12-07 | [#72065](https://github.com/vllm-project/vllm/pull/72065) | merged | [ROCm][DSv4.1] Cache compiled launchers in gfx942 large-step MoE | `vllm/models/deepseek_v41/amd/largestep/moe.py`, `tests/kernels/models/amd/test_dsv41_largestep_moe.py` |
+| 2026-12-08 | [#72131](https://github.com/vllm-project/vllm/pull/72131) | merged | [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5 | `vllm/models/minimax_m3/nvidia/model.py`, `vllm/models/step5/nvidia/model.py`, `vllm/models/deepseek_v32/nvidia/model.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -7966,6 +7968,22 @@ from amd_kernels.moe import fused_ep_expert_weights, prepare_expert_parallel
 ```
 
 A target with no eligible layer still marks the fused_ep8 route unavailable. An empty draft leaves the target route intact. Eligible layers still need the package, prepared weights and an expert-parallel context keyed by the first layer's geometry. Verify all three paths when interpreting a startup failure. This changes optional dependency loading; the expert kernel and collective ordering are unchanged. [Full diff, 22 lines in akr_experts.py, +2/−2](https://github.com/vllm-project/vllm/pull/72441/files) · [Eligibility and context setup](https://github.com/vllm-project/vllm/blob/ea1e6f65f2fec8acafa150f4bea697fbee75bb61/vllm/models/deepseek_v41/amd/akr_experts.py#L68-L119).
+
+### PR #72065 - [ROCm][DSv4.1] Cache compiled launchers in gfx942 large-step MoE
+
+- Status/date: merged / 2026-12-07T19:06:46Z
+
+The gfx942 large-step MoE eager path repeatedly compiled its FlyDSL launchers. Route sorting, input quantization, up/gate, hidden quantization, down and combination through the compiled-call cache. The kernel test checks all six launcher objects have a cached callable after running. Compare first-step compile time and later eager steps separately.
+
+`_run_compiled(self.sort, ids.data_ptr(), p, tab, cnt, st)` · [Changed source: `vllm/models/deepseek_v41/amd/largestep/moe.py`](https://github.com/vllm-project/vllm/blob/8c6e63b067f247263b97460e6f39be51e8b44d78/vllm/models/deepseek_v41/amd/largestep/moe.py) · [Full patch, 65 lines, 2 files, +15/−6](https://github.com/vllm-project/vllm/pull/72065/files)
+
+### PR #72131 - [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5
+
+- Status/date: merged / 2026-12-08T01:25:01Z
+
+With pipeline and sequence parallelism together, later PP stages could process residuals with the wrong row ownership. The NVIDIA implementations now handle shard creation at the appropriate stages, size intermediates accordingly and gather at final boundaries, including auxiliary hidden taps. Compare PP/TP output on padded token counts and with speculative taps enabled.
+
+`packed = sp_all_gather(torch.cat(aux_hidden_states, dim=-1))` · [Changed source: `vllm/models/minimax_m3/nvidia/model.py`](https://github.com/vllm-project/vllm/blob/52c991bb36283d6303f00d8cbea034c57d0eb0ab/vllm/models/minimax_m3/nvidia/model.py) · [Full patch, 382 lines, 6 files, +73/−54](https://github.com/vllm-project/vllm/pull/72131/files)
 
 ## Gap-Closure Notes
 
