@@ -6,17 +6,17 @@
 | --- | --- |
 | `examples/tool_chat_template_qwen3coder.jinja` | [#23099](https://github.com/vllm-project/vllm/pull/23099) |
 | `recipes/models/Qwen/Qwen3-Coder-480B-A35B-Instruct.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `rust/src/parser/benches/qwen3_coder.rs` | [#46583](https://github.com/vllm-project/vllm/pull/46583), [#48472](https://github.com/vllm-project/vllm/pull/48472), [#62874](https://github.com/vllm-project/vllm/pull/62874), [#71578](https://github.com/vllm-project/vllm/pull/71578) |
-| `rust/src/parser/src/tool/qwen_coder.rs` | [#46512](https://github.com/vllm-project/vllm/pull/46512), [#46583](https://github.com/vllm-project/vllm/pull/46583), [#46584](https://github.com/vllm-project/vllm/pull/46584), [#47741](https://github.com/vllm-project/vllm/pull/47741), [#48472](https://github.com/vllm-project/vllm/pull/48472), [#49161](https://github.com/vllm-project/vllm/pull/49161), [#55417](https://github.com/vllm-project/vllm/pull/55417), [#57933](https://github.com/vllm-project/vllm/pull/57933), [#59408](https://github.com/vllm-project/vllm/pull/59408), [#62874](https://github.com/vllm-project/vllm/pull/62874), [#65375](https://github.com/vllm-project/vllm/pull/65375), [#66528](https://github.com/vllm-project/vllm/pull/66528), ... (15 total) |
+| `rust/src/parser/benches/qwen3_coder.rs` | [#46583](https://github.com/vllm-project/vllm/pull/46583), [#48472](https://github.com/vllm-project/vllm/pull/48472), [#62874](https://github.com/vllm-project/vllm/pull/62874), [#71578](https://github.com/vllm-project/vllm/pull/71578), [#72172](https://github.com/vllm-project/vllm/pull/72172), [#72173](https://github.com/vllm-project/vllm/pull/72173) |
+| `rust/src/parser/src/tool/qwen_coder.rs` | [#46512](https://github.com/vllm-project/vllm/pull/46512), [#46583](https://github.com/vllm-project/vllm/pull/46583), [#46584](https://github.com/vllm-project/vllm/pull/46584), [#47741](https://github.com/vllm-project/vllm/pull/47741), [#48472](https://github.com/vllm-project/vllm/pull/48472), [#49161](https://github.com/vllm-project/vllm/pull/49161), [#55417](https://github.com/vllm-project/vllm/pull/55417), [#57933](https://github.com/vllm-project/vllm/pull/57933), [#59408](https://github.com/vllm-project/vllm/pull/59408), [#62874](https://github.com/vllm-project/vllm/pull/62874), [#65375](https://github.com/vllm-project/vllm/pull/65375), [#66528](https://github.com/vllm-project/vllm/pull/66528), ... (16 total) |
 | `tests/tool_parsers/test_qwen3coder_tool_parser.py` | [#30693](https://github.com/vllm-project/vllm/pull/30693), [#32240](https://github.com/vllm-project/vllm/pull/32240), [#37831](https://github.com/vllm-project/vllm/pull/37831), [#38172](https://github.com/vllm-project/vllm/pull/38172), [#38189](https://github.com/vllm-project/vllm/pull/38189), [#38751](https://github.com/vllm-project/vllm/pull/38751), [#38848](https://github.com/vllm-project/vllm/pull/38848), [#38973](https://github.com/vllm-project/vllm/pull/38973), [#40894](https://github.com/vllm-project/vllm/pull/40894), [#43243](https://github.com/vllm-project/vllm/pull/43243), [#45003](https://github.com/vllm-project/vllm/pull/45003), [#45413](https://github.com/vllm-project/vllm/pull/45413), ... (20 total) |
 | `vllm/model_executor/models/qwen3_moe.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
-- Git-traced PRs: 38
+- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
+- Git-traced PRs: 40
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 38
+- Total PRs in this document: 40
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -62,6 +62,8 @@
 | 2026-12-03 | [#71578](https://github.com/vllm-project/vllm/pull/71578) | merged | [Rust Frontend] Match Qwen3 Coder tool-call wrappers by token identity | `rust/src/parser/src/tool/qwen_coder.rs`, `rust/src/parser/benches/qwen3_coder.rs` |
 | 2026-12-04 | [#71798](https://github.com/vllm-project/vllm/pull/71798) | merged | [Rust Frontend] Force Qwen Coder family tool-call markers as tokens in the output grammar | `rust/src/parser/src/tool/qwen_coder.rs` |
 | 2026-12-04 | [#71659](https://github.com/vllm-project/vllm/pull/71659) | merged | [Model] Add Qwen4 MoE | `rust/src/parser/src/tool/qwen_coder.rs`, `vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4.py`, `vllm/models/qwen4_exp/nvidia/qsa.py` |
+| 2026-12-07 | [#72173](https://github.com/vllm-project/vllm/pull/72173) | merged | [Rust Frontend] Select parsers through a `ModelRegistry` | `rust/src/parser/src/tool/qwen_coder.rs`, `rust/src/parser/benches/qwen3_coder.rs`, `rust/src/chat/src/parser/reasoning/mod.rs` |
+| 2026-12-07 | [#72172](https://github.com/vllm-project/vllm/pull/72172) | merged | [Rust Frontend] Drop the smg parser comparison from the `vllm-parser` benches | `rust/src/parser/benches/qwen3_coder.rs` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1165,6 +1167,22 @@ diff -- vllm/models/qwen4_exp/nvidia/qsa.py
   - other: `rust/src/parser/src/tool/qwen_coder.rs` modified +24/-0
   - runtime: `vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4.py` added +561/-0; `vllm/models/qwen4_exp/nvidia/qsa.py` modified +240/-192; `vllm/model_executor/layers/mamba/gdn/qwen_gdn_linear_attn.py` modified +357/-33; `vllm/models/qwen4_exp/nvidia/qsa_hisparse.py` added +303/-0; `vllm/models/qwen4_exp/amd/ops/qsa.py` modified +176/-12; `vllm/models/qwen4_exp/nvidia/ops/qsa_indexer.py` modified +76/-85
 - Risk and verification: Runtime changes concentrate in `vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4.py`, `vllm/models/qwen4_exp/nvidia/qsa.py`, `vllm/model_executor/layers/mamba/gdn/qwen_gdn_linear_attn.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #72173 - [Rust Frontend] Select parsers through a `ModelRegistry`
+
+- Status/date: merged / 2026-12-07T11:10:20Z
+
+The Rust frontend resolves the model's parser selection through a shared registry instead of duplicating model-to-parser decisions at the call sites. Check explicit overrides, default resolution and the exposed support of each API route. A family listed inside a registry test is not itself a new model implementation.
+
+`use crate::registry::ModelRegistry;` · [Changed source: `rust/src/chat/src/backend/hf.rs`](https://github.com/vllm-project/vllm/blob/515a23cd7596df71dd6549451fc83a01e0dd39f3/rust/src/chat/src/backend/hf.rs) · [Full patch, 6,560 lines, 92 files, +1882/−1357](https://github.com/vllm-project/vllm/pull/72173/files)
+
+### PR #72172 - [Rust Frontend] Drop the smg parser comparison from the `vllm-parser` benches
+
+- Status/date: merged / 2026-12-07T12:49:30Z
+
+The Rust parser microbenchmarks drop the external SMG comparison and retain the local parser/tokenizer harness. This changes what a benchmark table compares, not the production protocol for the referenced model. Run the same harness revision on both sides of any timing comparison.
+
+`use utils::{feed_parser, test_tokenizer};` · [Changed source: `rust/src/parser/benches/deepseek_v3.rs`](https://github.com/vllm-project/vllm/blob/ce248ab7797df100d6208b0f72c4b8649c63b63b/rust/src/parser/benches/deepseek_v3.rs) · [Full patch, 1,116 lines, 12 files, +9/−665](https://github.com/vllm-project/vllm/pull/72172/files)
 
 ## Gap-Closure Notes
 

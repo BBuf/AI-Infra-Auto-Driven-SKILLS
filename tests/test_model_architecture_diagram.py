@@ -208,3 +208,23 @@ def test_hub_model_urls_resolve_only_the_indexed_repository():
         "https://huggingface.co@elsewhere.example/moonshotai/Kimi-K3",
     ):
         assert MODULE.find_existing(url, 4) == []
+
+
+def test_named_checkpoints_return_their_release_figure():
+    expected = {
+        "Qwen/Qwen4-35B-A3B": "qwen4-35b-a3b-architecture",
+        "RadixArk/Qwen4-35B-A3B-NVFP4": "qwen4-35b-a3b-architecture",
+        "deepseek-ai/JanusFlow-1.3B": "janusflow-architecture",
+        "deepseek-ai/Janus-Pro-7B": "janus-pro-architecture",
+        "deepseek-ai/Janus-1.3B": "janus-architecture",
+        "Qwen/Qwen2.5-VL-7B-Instruct": "qwen2.5-vl-architecture",
+        "Qwen/Qwen2.5-Omni-7B": "qwen2.5-omni-architecture",
+        "deepseek-ai/deepseek-vl2-small": "deepseek-vl2-architecture",
+        "deepseek-ai/DeepSeek-V2": "deepseek-v2-architecture",
+        "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16": "nemotron-3-nano-omni-architecture",
+    }
+    for checkpoint, diagram in expected.items():
+        for query in (checkpoint, "https://huggingface.co/" + checkpoint):
+            assert [entry["id"] for entry in MODULE.find_existing(query, 4)] == [diagram]
+    for unknown in ("Qwen4-Max", "Janus-Pro-70B", "DeepSeek-V2.5", "Nemotron-3-Nano-30B-A3B"):
+        assert not MODULE.find_existing(unknown, 4)

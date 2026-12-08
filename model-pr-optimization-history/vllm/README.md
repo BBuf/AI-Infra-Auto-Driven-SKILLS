@@ -1,6 +1,6 @@
 # vLLM Model PR Optimization History
 
-Refresh: `2026-12-07`. Source head: `vllm-project/vllm@486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e`.
+Refresh: `2026-12-08`. Source head: `vllm-project/vllm@b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9`.
 
 Current model families:
 
@@ -53,12 +53,14 @@ Current model families:
 - [Nemotron Shortcut](nemotron-shortcut/README.en.md) · [中文](nemotron-shortcut/README.zh.md)
 - [Nemotron Super](nemotron-super/README.en.md) · [中文](nemotron-super/README.zh.md)
 - [PaddleOCR-VL](paddleocr-vl/README.en.md) · [中文](paddleocr-vl/README.zh.md)
+- [Phi-4-reasoning-vision-15B](phi4-reasoning-vision/README.en.md) · [中文](phi4-reasoning-vision/README.zh.md)
 - [Qwen VLM/Omni/ASR](qwen-vlm-omni-asr/README.en.md) · [中文](qwen-vlm-omni-asr/README.zh.md)
 - [Qwen3 Coder](qwen3-coder/README.en.md) · [中文](qwen3-coder/README.zh.md)
 - [Qwen3 Core](qwen3-core/README.en.md) · [中文](qwen3-core/README.zh.md)
 - [Qwen3 Next](qwen3-next/README.en.md) · [中文](qwen3-next/README.zh.md)
 - [Qwen3.5](qwen35/README.en.md) · [中文](qwen35/README.zh.md)
 - [Qwen3.6](qwen36/README.en.md) · [中文](qwen36/README.zh.md)
+- [Qwen4-35B-A3B release and serving protocols](qwen4/README.en.md) · [中文](qwen4/README.zh.md)
 - [Qwen4-Exp (Qwen3.8-Flash-Next)](qwen4-exp/README.en.md) · [中文](qwen4-exp/README.zh.md)
 - [Ring 2.5](ring25/README.en.md) · [中文](ring25/README.zh.md)
 - [ShieldGemma 2](shieldgemma2/README.en.md) · [中文](shieldgemma2/README.zh.md)

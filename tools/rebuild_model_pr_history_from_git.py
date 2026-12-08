@@ -4,7 +4,7 @@
 Covers SGLang, vLLM, TensorRT-LLM and TokenSpeed. The script uses current
 framework worktrees as the source of truth:
 
-* `git ls-files` + per-model path filters select implementation-related files.
+* `git ls-tree` at the frozen revision + per-model path filters select implementation-related files.
 * `git log --name-only` on those files finds merged PR numbers that actually
   modified the model surface.
 * GitHub's PR and files APIs provide the final diff metadata and short patch
@@ -147,6 +147,8 @@ MODEL_TITLES = {
     "qwen35": "Qwen3.5",
     "qwen36": "Qwen3.6",
     "qwen38": "Qwen3.8",
+    "phi4-reasoning-vision": "Phi-4-reasoning-vision-15B",
+    "qwen4": "Qwen4-35B-A3B release and serving protocols",
     "qwen4-exp": "Qwen4-Exp (Qwen3.8-Flash-Next)",
     "ring25": "Ring 2.5",
     "step35": "Step 3.5",
@@ -213,6 +215,7 @@ FRAMEWORK_MODEL_ORDER = {
         "qwen35",
         "qwen36",
         "qwen38",
+        "qwen4",
         "qwen4-exp",
         "ring25",
         "step35",
@@ -277,6 +280,8 @@ FRAMEWORK_MODEL_ORDER = {
         "qwen3-next",
         "qwen35",
         "qwen36",
+        "phi4-reasoning-vision",
+        "qwen4",
         "qwen4-exp",
         "ring25",
         "step35",
@@ -327,6 +332,7 @@ FRAMEWORK_MODEL_ORDER = {
         "qwen-vlm-omni-asr",
         "qwen3-core",
         "qwen35",
+        "qwen4",
         "qwen4-exp",
     ],
 }
@@ -429,6 +435,7 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
             "*glm-5.1*",
             "*glm53*",
             "*glm-5.3*",
+            "python/sglang/srt/multimodal/exact_gpu_image_preprocess.py",
             "python/sglang/kernels/ops/gemm/dsv3_fused_a_gemm.py",
             "python/sglang/srt/hf_transformers/common.py",
         ], "exclude": []},
@@ -516,6 +523,15 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
         "qwen38": {
             "include": ["*qwen38*", "*qwen3.8*", "*qwen3_8*", "*Qwen3.8*"],
             "exclude": ["*qwen3-8b*", "*qwen3_8b*", "*qwen3.8b*"],
+        },
+        "qwen4": {
+            "include": [
+                "docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx",
+                "docs/src/snippets/configs/Qwen/qwen4.jsx",
+                "test/registered/unit/configs/test_qwen4_config.py",
+                "test/registered/unit/parser/test_qwen4_content_format.py",
+                "python/sglang/srt/function_call/qwen4_detector.py",
+            ],
         },
         "qwen4-exp": {"include": ["*qwen4_exp*", "*qwen4-exp*", "*qwen4exp*"], "exclude": []},
         "ring25": {
@@ -638,6 +654,15 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
             "include": ["*qwen38*", "*qwen3.8*", "*qwen3_8*", "*Qwen3.8*"],
             "exclude": ["*qwen3-8b*", "*qwen3_8b*", "*qwen3.8b*"],
         },
+        "phi4-reasoning-vision": {"include": ["vllm/model_executor/models/phi4siglip.py"], "exclude": []},
+        "qwen4": {
+            "include": [
+                "recipes/models/Qwen/Qwen4-35B-A3B.yaml",
+                "vllm/parser/qwen4.py",
+                "vllm/renderers/qwen4.py",
+                "tests/renderers/test_qwen4.py",
+            ],
+        },
         "qwen4-exp": {"include": ["*qwen4_exp*", "*qwen4-exp*", "*qwen4exp*"], "exclude": []},
         "ring25": {
             "include": ["*ring-2.5*", "*ring_2_5*", "*ring-25*", "*ring25*", "*bailing_moe_linear.py", "*bailing_linear_attn.py"],
@@ -739,6 +764,7 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
             "exclude": ["*qwen3_5*", "*qwen3_next*", "*qwen3_omni*", "*qwen3_asr*", "*qwen3_vision*"],
         },
         "qwen35": {"include": ["*qwen3_5*", "*qwen35*", "*qwen3.5*", "*qwen3-5*"], "exclude": []},
+        "qwen4": {"include": ["docs/recipes/qwen4.md", "test/runtime/test_qwen4_moe.py"], "exclude": []},
         "qwen4-exp": {"include": ["*qwen4_exp*", "*qwen4-exp*", "*qwen4exp*"], "exclude": []},
     },
 }
@@ -780,7 +806,7 @@ SUBJECT_HINTS = {
     "ernie45": ["ernie45", "ernie-4.5", "ernie 4.5", "ernie4", "ernie"],
     "exaone4": ["exaone", "k-exaone"],
     "gemma4": ["gemma4", "gemma-4", "gemma 4"],
-    "glm-vlm-ocr": ["glm-ocr", "glm ocr", "glm4v", "glm-vlm", "glm vlm"],
+    "glm-vlm-ocr": ["glm-ocr", "glm ocr", "glm4v", "glm-vlm", "glm vlm", "glm-4.1v", "glm-4.5v", "glm-4.6v"],
     "glm45": ["glm-4.5", "glm 4.5", "glm45", "glm4-moe"],
     "glm46-glm47": ["glm-4.6", "glm 4.6", "glm-4.7", "glm 4.7", "glm46", "glm47"],
     "glm5-glm51": ["glm-5", "glm 5", "glm5", "glm-5.1", "glm 5.1", "glm51", "glm53", "glmmoedsa", "glm-moe-dsa"],
@@ -812,6 +838,8 @@ SUBJECT_HINTS = {
     "qwen35": ["qwen3.5", "qwen35", "qwen3-5"],
     "qwen36": ["qwen3.6", "qwen36", "qwen3_6"],
     "qwen38": ["qwen3.8", "qwen38", "qwen3_8"],
+    "phi4-reasoning-vision": ["phi4forcausallmv", "phi-4-reasoning-vision"],
+    "qwen4": ["qwen4", "qwen 4"],
     "qwen4-exp": ["qwen4", "qwen-4", "qwen 4", "qwen3.8 flash next", "qwen3.8-flash-next"],
     "ring25": ["ring-2.5", "ring 2.5", "ring25"],
     "step35": ["step3.5", "step-3.5", "step35", "step3p5"],
@@ -897,6 +925,7 @@ PATH_IDENTITY_HINTS = {
     ("vllm", "step5"): ["step5", "step-5"],
     ("vllm", "unlimited-ocr"): ["unlimited_ocr", "unlimited-ocr"],
     ("vllm", "qwen36"): ["qwen3.6", "qwen36", "qwen3_6"],
+    ("tokenspeed", "qwen4"): ["docs/recipes/qwen4.md"],
 }
 
 

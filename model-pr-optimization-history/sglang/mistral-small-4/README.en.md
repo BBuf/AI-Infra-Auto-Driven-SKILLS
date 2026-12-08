@@ -6,18 +6,13 @@
 | --- | --- |
 | `docs/cookbook/autoregressive/Mistral/Devstral-2.mdx` | no retained PR matched this path |
 | `docs/cookbook/autoregressive/Mistral/Ministral-3.mdx` | no retained PR matched this path |
-| `docs/cookbook/autoregressive/Mistral/Mistral-Large-4.mdx` | no retained PR matched this path |
 | `docs/cookbook/autoregressive/Mistral/Mistral-Medium-3.5.mdx` | no retained PR matched this path |
 | `docs/cookbook/autoregressive/Mistral/Mistral-Small-4.mdx` | no retained PR matched this path |
 | `docs/src/snippets/autoregressive/ministral-3-deployment.jsx` | no retained PR matched this path |
 | `docs/src/snippets/autoregressive/mistral-medium-3-5-deployment.jsx` | no retained PR matched this path |
 | `docs/src/snippets/autoregressive/mistral-small-4-deployment.jsx` | no retained PR matched this path |
-| `docs/src/snippets/configs/mistralai/mistral-large-4-benchmarks.jsx` | no retained PR matched this path |
-| `docs/src/snippets/configs/mistralai/mistral-large-4.jsx` | no retained PR matched this path |
-| `python/sglang/cli/_commands/mistralai--Mistral-Large-4-1T-A52B-NVFP4.json` | no retained PR matched this path |
-| `python/sglang/cli/_commands/mistralai--Mistral-Large-4-1T-A52B.json` | no retained PR matched this path |
-| `python/sglang/srt/function_call/mistral_detector.py` | [#6597](https://github.com/sgl-project/sglang/pull/6597), [#14921](https://github.com/sgl-project/sglang/pull/14921), [#20708](https://github.com/sgl-project/sglang/pull/20708) |
-| `python/sglang/srt/hf_transformers/mistral_utils.py` | no retained PR matched this path |
+| `python/sglang/srt/function_call/mistral_detector.py` | [#6597](https://github.com/sgl-project/sglang/pull/6597), [#14921](https://github.com/sgl-project/sglang/pull/14921), [#20708](https://github.com/sgl-project/sglang/pull/20708), [#47271](https://github.com/sgl-project/sglang/pull/47271) |
+| `python/sglang/srt/hf_transformers/mistral_utils.py` | [#47271](https://github.com/sgl-project/sglang/pull/47271) |
 | `python/sglang/srt/models/ministral3.py` | [#14251](https://github.com/sgl-project/sglang/pull/14251), [#29111](https://github.com/sgl-project/sglang/pull/29111) |
 | `python/sglang/srt/models/mistral.py` | [#108](https://github.com/sgl-project/sglang/pull/108), [#5099](https://github.com/sgl-project/sglang/pull/5099), [#39185](https://github.com/sgl-project/sglang/pull/39185), [#45656](https://github.com/sgl-project/sglang/pull/45656) |
 | `python/sglang/srt/models/mistral3_reranker.py` | no retained PR matched this path |
@@ -28,7 +23,7 @@
 | `test/registered/e2e/models_large/test_mistral_large3.py` | no retained PR matched this path |
 | `test/registered/npu/vlm_models/test_npu_mistral_small_3_1_24b_instruct_2503.py` | no retained PR matched this path |
 | `test/registered/unit/constrained/test_mistral_common_xgrammar.py` | [#35215](https://github.com/sgl-project/sglang/pull/35215) |
-| `test/registered/unit/function_call/test_mistral_detector.py` | [#21399](https://github.com/sgl-project/sglang/pull/21399) |
+| `test/registered/unit/function_call/test_mistral_detector.py` | [#21399](https://github.com/sgl-project/sglang/pull/21399), [#47271](https://github.com/sgl-project/sglang/pull/47271) |
 | `test/registered/unit/models/test_mistral3_reranker.py` | no retained PR matched this path |
 | `test/registered/unit/models/test_mistral3_vision_feature.py` | [#39185](https://github.com/sgl-project/sglang/pull/39185), [#45656](https://github.com/sgl-project/sglang/pull/45656) |
 | `test/registered/unit/models/test_mistral_eagle_mm_embed.py` | [#49680](https://github.com/sgl-project/sglang/pull/49680) |
@@ -36,10 +31,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
-- Git-traced PRs: 17
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
+- Git-traced PRs: 18
 - Extra PRs preserved from existing docs: 13
-- Total PRs in this document: 30
+- Total PRs in this document: 31
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -77,6 +72,7 @@
 | 2026-09-18 | [#39185](https://github.com/sgl-project/sglang/pull/39185) | merged | Fix Mistral3 retaining every vision-tower layer to read one | `test/registered/unit/models/test_mistral3_vision_feature.py`, `python/sglang/srt/models/mistral.py` |
 | 2026-10-23 | [#45656](https://github.com/sgl-project/sglang/pull/45656) | merged | [Fix] mistral3: Subclass LlavaForConditionalGeneration instead of wrapping it | `test/registered/unit/models/test_mistral3_vision_feature.py`, `python/sglang/srt/models/mistral.py` |
 | 2026-12-02 | [#49680](https://github.com/sgl-project/sglang/pull/49680) | merged | [Fix] mistral_eagle: Use mm_input_embeds in the draft's prefill for multimodal requests | `test/registered/unit/models/test_mistral_eagle_mm_embed.py`, `python/sglang/srt/models/mistral_eagle.py`, `python/sglang/srt/models/mistral_large_3_eagle.py` |
+| 2026-12-07 | [#47271](https://github.com/sgl-project/sglang/pull/47271) | merged | [Feat] Mistral-Large-4: add model support | `test/registered/unit/function_call/test_mistral_detector.py`, `python/sglang/srt/function_call/mistral_detector.py`, `python/sglang/srt/hf_transformers/mistral_utils.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1044,6 +1040,19 @@ No textual patch was returned by GitHub for the selected changed files.
   - tests: `test/registered/unit/models/test_mistral_eagle_mm_embed.py` added +153/-0
   - runtime: `python/sglang/srt/models/mistral_eagle.py` modified +14/-1; `python/sglang/srt/models/mistral_large_3_eagle.py` modified +13/-1
 - Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_mistral_eagle_mm_embed.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #47271 - [Feat] Mistral-Large-4: add model support
+
+- Status/date: merged / 2026-12-07T14:36:49Z
+
+The release has a Pixtral vision host, sparse MLA and a bundled DSpark head. SGLang must load Mistral-native consolidated shards and keep a single writer for each shared latent KV row. Layer 35 supplies nine later layers, 39 through 71 in steps of four. A consumer still computes its own query and attends to the provider's row. Its local latent placeholder must never overwrite that row. The allocator and the memory-size calculation use the same layer flags.
+
+```python
+if self.save_kv_cache:
+    latent_cache = self.kv_a_proj_with_mqa(hidden_states)[0]
+```
+
+Reviewed the native checkpoint/tokenizer selection, Pixtral processor, model and draft loaders, DSA attention, KV-pool sizing, backend checks and regression tests. Exercise cold prompts and cache hits with the same answers and keep providers with consumers when partitioning layers. The upstream NVFP4 TP4 run used BF16 KV and reported two full GSM8K seeds with 96.89% and 97.04% accuracy. The PR identifies AMD serving and FP8-KV Mistral shared-KV ragged prefill as separate validation work. [Full diff, 6,219 lines in 66 files, +3,867/−267](https://github.com/sgl-project/sglang/pull/47271/files) · [Attention and loader](https://github.com/sgl-project/sglang/blob/cb342085b159fc20efd112958d7a9728c3c84db2/python/sglang/srt/models/mistral_large_4.py) · [Upstream test conditions](https://github.com/sgl-project/sglang/pull/47271).
 
 ## Gap-Closure Notes
 

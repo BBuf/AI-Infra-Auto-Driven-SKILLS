@@ -88,7 +88,7 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [a61f5877417d](https://github.com/NVIDIA/TensorRT-LLM/commit/a61f5877417d18c0eb4f71e7f85a2fb98b256486)（2026-12-08）
+- Git 时间线核对至 [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc)（2026-12-08）
 - git 追溯 PR 数: 13
 - 原文档显式引用补充 PR 数: 0
 - 当前文档总 PR 数: 13

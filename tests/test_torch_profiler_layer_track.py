@@ -339,3 +339,14 @@ def test_stride_terminal_spans_skipped_sublayer_anchor():
     with pytest.raises(ValueError,match='Need 4 anchors'):
         track.annotate(events[:3],anchor_regex='anchor',num_layers=2,anchor_offset=0,
                        passes=1,phase='target',evidence='fixture',anchor_stride=2)
+
+
+def test_each_worker_can_get_independent_post_stack_boundaries():
+    events = [kernel("norm", ts, pid=rank) for rank in (7, 8) for ts in (1, 4, 7, 20, 24, 28)]
+    args = dict(anchor_regex="norm", num_layers=1, anchor_stride=2, passes=2, anchor_offset=0, extra_anchors_per_pass=1, end_at_extra_anchor=True, phase="decode", evidence="output norm")
+    first, _ = track.annotate(events, pid=7, **args)
+    both, report = track.annotate(first, pid=8, **args)
+    assert both[:len(first)] == first
+    assert [(row["end_us"], row["boundary_kind"]) for row in report["layers"]] == [(7, "post_stack_anchor"), (28, "post_stack_anchor")]
+    with pytest.raises(ValueError, match="already has a layer guide"):
+        track.annotate(both, pid=7, **args)

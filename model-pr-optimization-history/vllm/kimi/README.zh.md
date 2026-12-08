@@ -88,7 +88,7 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [6c22c50e23c2](https://github.com/vllm-project/vllm/commit/6c22c50e23c20b2fe80ee912246b2e1a377a91ec)（2026-12-07）
+- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
 - git 追溯 PR 数: 267
 - 原文档显式引用补充 PR 数: 10
 - 当前文档总 PR 数: 277

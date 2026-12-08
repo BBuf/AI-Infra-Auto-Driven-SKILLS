@@ -36,6 +36,12 @@ Each enabled framework starts with its baseline, followed by distinct commands
 up to the recipe’s `search.max_candidates_per_framework` limit. To print just
 the baseline for each framework, use `--print-commands`.
 
+For a plan with a revision-pinned client tokenizer, pass `--print-tokenizer-commands`
+and run the printed download in the benchmark working directory. The server and
+benchmark client resolve their tokenizers independently. For an upstream model
+or hardware combination outside the shipped plans, query the
+[native SGLang cookbook](configs/cookbook-llm/README.md#native-sglang-cookbook) before selecting a GPU.
+
 If you have captured target-environment `--help` files, add
 `--help-dir <artifact-help-dir>`. That check only loads configs, verifies the
 server flag names, and renders candidate commands; it does not launch model
@@ -120,11 +126,12 @@ This skill is a playbook plus a config+validator toolchain, not a turn-key
 orchestrator. The operator still launches servers, drives workloads, and writes
 one normalized JSONL row per candidate.
 
-The `scripts/` directory provides three tools:
+The `scripts/` directory provides these tools:
 
 - `validate_cookbook_configs.py`: load cookbook YAML, render bounded candidate
   server commands, and check flag names against captured `--help` snapshots
   without launching servers.
+- `inspect_sglang_recipes.py`: read native launch cells from an SGLang Git revision by model, hardware, GPU count, and cookbook selectors. Use the returned upstream URL, environment, command, and verification status to plan a run.
 - `normalize_serving_result.py`: convert one SGLang or vLLM generation-client
   result into a normalized row, preserving the server and workload metadata.
 - `compare_benchmark_results.py`: turn normalized per-candidate JSONL into the

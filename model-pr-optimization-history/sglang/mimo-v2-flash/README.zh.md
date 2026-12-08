@@ -5,14 +5,14 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx` | [#45612](https://github.com/sgl-project/sglang/pull/45612) |
-| `docs/cookbook/autoregressive/Xiaomi/MiMo-V2.5.mdx` | [#40622](https://github.com/sgl-project/sglang/pull/40622) |
+| `docs/cookbook/autoregressive/Xiaomi/MiMo-V2.5.mdx` | [#40622](https://github.com/sgl-project/sglang/pull/40622), [#55977](https://github.com/sgl-project/sglang/pull/55977) |
 | `docs/cookbook/autoregressive/Xiaomi/MiMo-V2.6.mdx` | [#40622](https://github.com/sgl-project/sglang/pull/40622), [#40969](https://github.com/sgl-project/sglang/pull/40969) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/mimo_v2_5_pro.mdx` | [#40577](https://github.com/sgl-project/sglang/pull/40577) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/mimo_v2_flash.mdx` | 未匹配到收录的 PR |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/mimo_v2_5_pro.mdx` | 未匹配到收录的 PR |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/mimo_v2_flash.mdx` | 未匹配到收录的 PR |
 | `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx` | [#45612](https://github.com/sgl-project/sglang/pull/45612) |
-| `docs/src/snippets/autoregressive/mimo-v25-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/mimo-v25-deployment.jsx` | [#55977](https://github.com/sgl-project/sglang/pull/55977) |
 | `docs/src/snippets/configs/XiaomiMiMo/mimo-v2.6.jsx` | [#40622](https://github.com/sgl-project/sglang/pull/40622), [#40969](https://github.com/sgl-project/sglang/pull/40969) |
 | `python/sglang/kernels/ops/attention/mimo_local_attention.py` | [#42101](https://github.com/sgl-project/sglang/pull/42101) |
 | `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py` | [#41668](https://github.com/sgl-project/sglang/pull/41668), [#41886](https://github.com/sgl-project/sglang/pull/41886), [#42172](https://github.com/sgl-project/sglang/pull/42172) |
@@ -40,10 +40,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
-- git 追溯 PR 数: 31
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
+- git 追溯 PR 数: 32
 - 原文档显式引用补充 PR 数: 23
-- 当前文档总 PR 数: 54
+- 当前文档总 PR 数: 55
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -105,6 +105,7 @@
 | 2026-11-05 | [#41108](https://github.com/sgl-project/sglang/pull/41108) | merged | [Perf] mimo-v2: Optimize router GEMM with the HPC-Ops bf16xfp32 kernel | `python/sglang/srt/models/mimo_v2.py` |
 | 2026-12-03 | [#54224](https://github.com/sgl-project/sglang/pull/54224) | merged | [Fix] multimodal: Preserve token IDs in MiMo-ASR audio prompts | `python/sglang/srt/multimodal/processors/mimo_v2_asr.py` |
 | 2026-12-07 | [#45612](https://github.com/sgl-project/sglang/pull/45612) | merged | [Doc] [NPU] cookbook: add A3 deployment scenarios to MiMo-V2-Flash | `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx`, `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx` |
+| 2026-12-07 | [#55977](https://github.com/sgl-project/sglang/pull/55977) | merged | [Doc] [NPU] docs: pdate npu cookbook about qwen3.5 and mimo v2.5 pro | `docs/src/snippets/autoregressive/mimo-v25-deployment.jsx`, `docs/cookbook/autoregressive/Xiaomi/MiMo-V2.5.mdx` |
 
 ## 逐 PR diff 审计卡
 
@@ -1884,6 +1885,18 @@ diff -- docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx
 - 提取文件（未人工审阅）:
   - docs: `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx` modified +149/-4; `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx` modified +25/-0
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx`, `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #55977 - [Doc] [NPU] docs: pdate npu cookbook about qwen3.5 and mimo v2.5 pro
+
+- 状态/时间: merged / 2026-12-07T12:22:58Z
+
+原 Qwen3.5 Ascend A3 配置选择器提供 397B-A17B 的量化启动命令。这次新增 BF16 的 122B-A10B 和 35B-A3B 配方。397B 仍为 W4A8，八张物理卡提供十六个可见 die，TP16。两个较小模型均用四张卡、八个可见 die、TP8；122B 是纯文本配置，35B 打开多模态。这些 A3 配方在同一实例执行 prefill 和 decode。
+
+```text
+--attention-backend ascend
+```
+
+运行命令前应核对 checkpoint 精度、卡与 die 的对应关系、CANN 镜像和多模态开关。补丁涉及 Qwen3.5、MiMo-V2.5 两份文档与两个部署选择器，其中 A5 的 PD 分离及 DFlash 选项属于 MiMo。上游 PR 没有新增准确率或速度测量。[完整 diff，共 579 行，四个文件，+361/−40](https://github.com/sgl-project/sglang/pull/55977/files) · [Qwen A3 选择器](https://github.com/sgl-project/sglang/blob/cb342085b159fc20efd112958d7a9728c3c84db2/docs/src/snippets/autoregressive/qwen35-deployment.jsx#L515-L530)。
 
 ## 补漏结论
 

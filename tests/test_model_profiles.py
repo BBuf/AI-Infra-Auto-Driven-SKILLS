@@ -1246,3 +1246,90 @@ def test_zero_duration_does_not_claim_a_direct_operator():
     assert mapping["category_op_us"] == {"gemm_bf16": {0: 3}}
     assert sim.map_kernel_ms_to_ops({"attention": 0, "gemm_bf16": .003}, ops, 1, 1) == {0: 3}
     assert sim.map_kernel_ms_to_ops({"attention": 0}, ops, 1, 1) == {}
+
+
+def test_gemma4_shared_kv_and_input_projection():
+    sim = load_simulator()
+    models = json.loads(CONFIG_INDEX.read_text())
+    cfg = models["gemma-4-e2b"]
+    shared = cfg["num_hidden_layers"] - cfg["num_kv_shared_layers"]
+    def ops(layer):
+        return {op.name: op.flops for op in sim.build_layer_ops(cfg, 1, 1, 1, 1, layer_idx=layer)}
+    prefix, consumer = ops(shared - 1), ops(shared)
+    assert "kv_proj" in prefix and "kv_proj" not in consumer
+    assert consumer["ffn_geglu"] == 2 * prefix["ffn_geglu"]
+    assert consumer["ple_input_gate"] == consumer["ple_projection"] == 2 * cfg["hidden_size"] * cfg["hidden_size_per_layer_input"]
+    dense = models["gemma-4-31b"]
+    result = [dict((op.name, op.flops) for op in sim.build_layer_ops(dense, 1, 1, 1, 1, layer_idx=i)) for i in (0,5)]
+    assert result[0]["kv_proj"] == 4 * dense["hidden_size"] * dense["num_key_value_heads"] * dense["head_dim"]
+    assert result[1]["kv_proj"] == 2 * dense["hidden_size"] * dense["num_global_key_value_heads"] * dense["global_head_dim"]
+
+
+def test_qwen4_compressed_attention_and_one_based_ple():
+    models = json.loads(CONFIG_INDEX.read_text())
+    sim = load_simulator()
+    cfg = models["qwen4-35b-a3b"]
+    def ops(layer):
+        return {op.name: op.flops for op in sim.build_layer_ops(cfg, 1, 1, 1, 1, layer_idx=layer, context_len=8195)}
+    assert load_profiles().infer_profile({"text_config": cfg}).name == "qwen4_exp"
+    assert "ple_key_proj" not in ops(0) and "ple_key_proj" in ops(1)
+    qsa = ops(3)
+    assert "shared_experts_swiglu" in qsa and "attention_gate_proj" in qsa
+    assert qsa["hc_mix_up"] == qsa["hc_mix_down"] == 4 * (4 * 2048) * 256
+    assert qsa["hc_inject_proj"] == 4 * (4 * 2048) * 4
+    assert "mhc_post_tilelang" not in qsa
+    assert sim.build_layer_ops(cfg, 1, 32, 1, 1, layer_idx=3, context_len=0) == sim.build_layer_ops(cfg, 1, 32, 1, 1, layer_idx=3)
+    assert qsa["sparse_index_qk_proj"] == 2 * 2048 * (4 + 1) * 128
+    assert qsa["sparse_index_scores"] == 2 * 4 * (8195 // 4) * 128
+    assert qsa["sparse_attn_score"] == 2 * 16 * (2048 + 3) * 256
+    base = [sys.executable, str(SIM_SCRIPT_DIR / "model_compute_simulator.py"), "Qwen/Qwen4-35B-A3B-FP8", "--format", "json"]
+    results = [json.loads(subprocess.check_output(base + ["--layer", str(i)])) for i in (1, 3)]
+    assert [r["layer_template_id"] for r in results] == [1, 3]
+    assert results[0]["total_flops"] == results[1]["total_flops"]
+    conflict = subprocess.run(base + ["--layer", "3", "--measured-ms", "4", "--kernel-detail", '{"metadata":{"layer_id":1},"kernels":[]}'], capture_output=True, text=True)
+    assert conflict.returncode and "disagrees with trace" in conflict.stderr
+
+
+def test_post_stack_anchors_exclude_output_and_idle_kernels_from_each_pass():
+    profiles = load_profiles()
+    one = ["norm", "attention", "norm", "ffn", "norm", "logits", "sample"]
+    gpu = [{"name": n, "ts": i, "dur": 1} for i, n in enumerate(one * 2)]
+    data, indices, _, _ = profiles.resolve_layer_trace(gpu, profiles.get_profile("kimi_k3"), {}, 1, "norm", 2, 0, 1)
+    assert indices == [0,2,4,6,8]
+    assert [e["_pipeline_kernel_index"] for e in data] == [0,1,2,3,7,8,9,10]
+    with unittest.TestCase().assertRaisesRegex(ValueError,"residue"):
+        profiles.resolve_layer_trace(gpu[:-3], profiles.get_profile("kimi_k3"), {}, 1, "norm", 2, 0, 1)
+
+
+def test_hybrid_layer_roles_follow_full_config_and_survive_anchor_override():
+    p = load_profiles()
+    configs = json.loads(CONFIG_INDEX.read_text())
+    for model, profile, expected in [
+        ("qwen4-35b-a3b", "qwen4_exp", {0: "GDN", 1: "GDN+PLE", 3: "QSA"}),
+        ("gemma-4-e2b", "gemma4", {4: "GLOBAL", 15: "SWA+KV_REUSE"}),
+    ]:
+        cfg = configs[model]
+        n = cfg["num_hidden_layers"]
+        gpu = [{"name": "boundary", "ts": i, "dur": 1} for i in range(n)]
+        _, _, effective, _ = p.resolve_layer_trace(gpu, p.get_profile(profile), cfg, n, "boundary", 1, 0)
+        assert {i: effective.role(i) for i in expected} == expected
+        assert p.configured_layer_roles(effective, cfg, n - 1) == ()
+
+
+def test_qwen_hc_boundaries_keep_ple_and_exclude_post_stack_mixer():
+    p = load_profiles()
+    cfg = {"model_type": "qwen4_moe_text", "layer_types": ["linear_attention", "full_attention"], "ple_layer_ids": [2], "indexer_n_heads": 4}
+    norm = "sglang::grouped_gemma_rmsnorm_kernel<2048, true>"
+    combine = "sglang::hc_combine_kernel<4, 2048, true>"
+    names = ["pre", norm, "gdn_decode", combine, norm, "moe", combine,
+             "ple_start", norm, norm, norm, norm, "qsa_index_q_prep_kernel", combine,
+             norm, "moe", combine, norm, "logits"]
+    gpu = [{"name": x} for x in names * 2]
+    args = (p.infer_profile(cfg), cfg, 2, None, None, 0)
+    data, spans, profile, _ = p.resolve_layer_trace(gpu, *args)
+    assert [k["name"] for k in data[spans[2]:spans[3]]] == names[7:14]
+    assert len(spans) == 9 and profile.role(1) == "QSA+PLE"
+    assert all(k["name"] not in ("pre", "logits") for k in data)
+    gpu[12] = {"name": "gdn_decode"}
+    with unittest.TestCase().assertRaisesRegex(ValueError, "Incompatible Qwen HC"):
+        p.resolve_layer_trace(gpu, *args)

@@ -168,6 +168,8 @@ def print_layer_breakdown(
     cr = compress_ratios[layer_id] if layer_id < len(compress_ratios) else -1
 
     header = label or f"Layer {layer_id} (c_ratio={cr})"
+    if role := profile.role(layer_id):
+        header += f" [{role}]"
     print(f"\n{'='*95}")
     print(f"  {header}  —  {total:.0f}us ({total/1000:.2f}ms), {len(kernels)} kernels")
     print(f"{'='*95}")
@@ -343,7 +345,9 @@ def print_compute_flow(
 
     total = sum(k["dur"] for k in kernels)
     cr = compress_ratios[layer_id] if layer_id < len(compress_ratios) else -1
-    type_label = _layer_type_label(cr, layer_id, num_layers, num_hash_layers)
+    type_label = layer_label(
+        layer_id, cr, num_layers, num_hash_layers, profile.role(layer_id)
+    )
     cr_label = f" (compress_ratio={cr})" if cr >= 0 else ""
 
     # Layer time offset relative to trace start
@@ -438,6 +442,8 @@ def json_output_payload(
         "category_summary": dict(cat_summary),
         "kernels": kernel_list,
     }
+    if role := profile.role(layer_id):
+        result["metadata"]["config_layer_role"] = role
     return result
 
 
@@ -538,6 +544,12 @@ def main():
     )
     ap.add_argument("--blocks-per-layer", type=int, default=None)
     ap.add_argument("--anchor-offset", type=int, default=0)
+    ap.add_argument(
+        "--extra-anchors-per-pass",
+        type=int,
+        default=0,
+        help="Verified post-stack matches per pass; the first closes the last layer",
+    )
     ap.add_argument("--pid", default=None)
     ap.add_argument("--device", default=None)
     args = ap.parse_args()
@@ -568,6 +580,7 @@ def main():
         args.anchor_kernel,
         args.blocks_per_layer,
         args.anchor_offset,
+        args.extra_anchors_per_pass,
     )
 
     for layer in (args.layer, args.compare_layer):

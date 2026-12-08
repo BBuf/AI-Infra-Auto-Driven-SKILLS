@@ -280,3 +280,17 @@ Read:
 Do not jump to kernel profiling until config drift is ruled out.
 
 Source audit 2026-10-05: [HTTP routes](https://github.com/sgl-project/sglang/blob/b1bbd74f287f13ed1276b0403a01ebb55c597e93/python/sglang/srt/entrypoints/http_server.py), [authorization](https://github.com/sgl-project/sglang/blob/b1bbd74f287f13ed1276b0403a01ebb55c597e93/python/sglang/srt/utils/auth.py), [load response](https://github.com/sgl-project/sglang/blob/b1bbd74f287f13ed1276b0403a01ebb55c597e93/python/sglang/srt/entrypoints/v1_loads.py), [metrics](https://github.com/sgl-project/sglang/blob/b1bbd74f287f13ed1276b0403a01ebb55c597e93/python/sglang/srt/observability/metrics_collector.py).
+
+### Reading two scrapes from one incident
+
+Use `compare-scrapes BEFORE AFTER` on two plain Prometheus text files from the
+same server and model, ordered by acquisition time. Request and token totals
+are monotonic counter deltas. Mean latency is the increase in the histogram
+sum divided by the increase in its observation count. A window with zero
+observations has no mean. Queue histograms can have one series per worker.
+The tool pairs exact label sets before aggregation and reports counter resets,
+changed `_created` or process-start markers, and incomplete sets as unavailable.
+A restart that overtakes the previous counters between scrapes and supplies
+no creation-time marker is indistinguishable from continuous service. Confirm
+the process lifetime in the bundle or launch logs.
+[Prometheus histogram sums and counts](https://prometheus.io/docs/practices/histograms/)

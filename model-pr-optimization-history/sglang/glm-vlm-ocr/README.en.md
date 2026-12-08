@@ -6,19 +6,19 @@
 | --- | --- |
 | `docs/cookbook/autoregressive/GLM/GLM-OCR.mdx` | no retained PR matched this path |
 | `docs/src/snippets/autoregressive/glm-ocr-deployment.jsx` | no retained PR matched this path |
-| `python/sglang/srt/models/glm4v.py` | [#9884](https://github.com/sgl-project/sglang/pull/9884), [#10147](https://github.com/sgl-project/sglang/pull/10147), [#17582](https://github.com/sgl-project/sglang/pull/17582), [#20033](https://github.com/sgl-project/sglang/pull/20033), [#39088](https://github.com/sgl-project/sglang/pull/39088) |
-| `python/sglang/srt/models/glm4v_moe.py` | [#20463](https://github.com/sgl-project/sglang/pull/20463), [#20740](https://github.com/sgl-project/sglang/pull/20740), [#21134](https://github.com/sgl-project/sglang/pull/21134) |
+| `python/sglang/srt/models/glm4v.py` | [#9884](https://github.com/sgl-project/sglang/pull/9884), [#10147](https://github.com/sgl-project/sglang/pull/10147), [#12117](https://github.com/sgl-project/sglang/pull/12117), [#14720](https://github.com/sgl-project/sglang/pull/14720), [#15205](https://github.com/sgl-project/sglang/pull/15205), [#17582](https://github.com/sgl-project/sglang/pull/17582), [#20033](https://github.com/sgl-project/sglang/pull/20033), [#39088](https://github.com/sgl-project/sglang/pull/39088), [#44442](https://github.com/sgl-project/sglang/pull/44442) |
+| `python/sglang/srt/models/glm4v_moe.py` | [#10228](https://github.com/sgl-project/sglang/pull/10228), [#11800](https://github.com/sgl-project/sglang/pull/11800), [#12117](https://github.com/sgl-project/sglang/pull/12117), [#20463](https://github.com/sgl-project/sglang/pull/20463), [#20740](https://github.com/sgl-project/sglang/pull/20740), [#21134](https://github.com/sgl-project/sglang/pull/21134) |
 | `python/sglang/srt/models/glm_ocr.py` | [#17582](https://github.com/sgl-project/sglang/pull/17582), [#20463](https://github.com/sgl-project/sglang/pull/20463), [#20740](https://github.com/sgl-project/sglang/pull/20740), [#21134](https://github.com/sgl-project/sglang/pull/21134), [#37597](https://github.com/sgl-project/sglang/pull/37597) |
 | `python/sglang/srt/models/glm_ocr_nextn.py` | [#17582](https://github.com/sgl-project/sglang/pull/17582), [#39088](https://github.com/sgl-project/sglang/pull/39088) |
-| `python/sglang/srt/multimodal/processors/glm4v.py` | [#17582](https://github.com/sgl-project/sglang/pull/17582), [#18885](https://github.com/sgl-project/sglang/pull/18885), [#37971](https://github.com/sgl-project/sglang/pull/37971), [#43871](https://github.com/sgl-project/sglang/pull/43871) |
+| `python/sglang/srt/multimodal/processors/glm4v.py` | [#11800](https://github.com/sgl-project/sglang/pull/11800), [#17582](https://github.com/sgl-project/sglang/pull/17582), [#18885](https://github.com/sgl-project/sglang/pull/18885), [#37971](https://github.com/sgl-project/sglang/pull/37971), [#43871](https://github.com/sgl-project/sglang/pull/43871), [#55648](https://github.com/sgl-project/sglang/pull/55648) |
 | `test/registered/unit/multimodal/test_glm4v_mixed_offsets.py` | [#37971](https://github.com/sgl-project/sglang/pull/37971), [#43871](https://github.com/sgl-project/sglang/pull/43871) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
-- Git-traced PRs: 12
-- Extra PRs preserved from existing docs: 30
-- Total PRs in this document: 42
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
+- Git-traced PRs: 19
+- Extra PRs preserved from existing docs: 26
+- Total PRs in this document: 45
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -37,6 +37,7 @@
 | 2025-10-03 | [#11166](https://github.com/sgl-project/sglang/pull/11166) | merged | Tiny move files to utils folder | `test/srt/test_tokenizer_manager.py`, `python/sglang/srt/managers/tokenizer_manager.py`, `python/sglang/srt/configs/model_config.py` |
 | 2025-10-10 | [#11388](https://github.com/sgl-project/sglang/pull/11388) | merged | Replace pad with cat for better performance | `python/sglang/srt/models/dots_vlm_vit.py`, `python/sglang/srt/models/glm4v.py`, `python/sglang/srt/models/qwen2_5_vl.py` |
 | 2025-10-22 | [#11922](https://github.com/sgl-project/sglang/pull/11922) | merged | [lint] improve ruff check | `python/sglang/srt/layers/moe/fused_moe_triton/triton_kernels_moe.py`, `python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors.py`, `python/sglang/srt/layers/attention/flashinfer_mla_backend.py` |
+| 2025-10-24 | [#11800](https://github.com/sgl-project/sglang/pull/11800) | merged | Refactoring GLM-4.5 and GLM-4.5V related implementations | `python/sglang/srt/models/glm4v_moe.py`, `python/sglang/srt/multimodal/processors/glm4v.py` |
 | 2025-10-27 | [#12117](https://github.com/sgl-project/sglang/pull/12117) | merged | GLM-4-0414 and GLM-4.1V Code Refactor | `python/sglang/srt/models/glm4.py`, `python/sglang/srt/models/glm4v.py`, `python/sglang/srt/layers/rotary_embedding.py` |
 | 2025-11-16 | [#13228](https://github.com/sgl-project/sglang/pull/13228) | merged | Cleanup vision attention related codes | `python/sglang/srt/models/glm4v.py`, `python/sglang/srt/models/qwen2_5_vl.py`, `python/sglang/srt/models/qwen3_vl.py` |
 | 2025-11-18 | [#13126](https://github.com/sgl-project/sglang/pull/13126) | merged | [VLM][feat] Support encoder DP for Qwen2.5-VL | `python/sglang/srt/multimodal/mm_utils.py`, `python/sglang/srt/models/qwen2_5_vl.py`, `python/sglang/srt/layers/attention/vision.py` |
@@ -67,7 +68,9 @@
 | 2026-09-05 | [#37971](https://github.com/sgl-project/sglang/pull/37971) | merged | fix(glm4v): disambiguate mixed image video offsets | `test/registered/unit/multimodal/test_glm4v_mixed_offsets.py`, `python/sglang/srt/multimodal/processors/glm4v.py` |
 | 2026-09-19 | [#39088](https://github.com/sgl-project/sglang/pull/39088) | merged | Fix GLM-OCR MTP multimodal embeddings and positions | `python/sglang/srt/models/glm_ocr_nextn.py`, `python/sglang/srt/models/glm4v.py` |
 | 2026-10-18 | [#43871](https://github.com/sgl-project/sglang/pull/43871) | merged | [Fix] glm4v: Clamp request video budgets to the deployment limit | `test/registered/unit/multimodal/test_glm4v_mixed_offsets.py`, `python/sglang/srt/multimodal/processors/glm4v.py` |
+| 2026-10-31 | [#44442](https://github.com/sgl-project/sglang/pull/44442) | merged | [Feat] [NPU] GLM-4.1V: Add ModelSlim W8A8S support with multimodal serving optimizations | `python/sglang/srt/models/glm4v.py` |
 | 2026-11-05 | [#37597](https://github.com/sgl-project/sglang/pull/37597) | merged | [Feat] [CPU] glm_ocr: Add model support | `python/sglang/srt/models/glm_ocr.py` |
+| 2026-12-07 | [#55648](https://github.com/sgl-project/sglang/pull/55648) | merged | [Fix] mm: Make GLM-4.1V/4.5V/4.6V and GLM-5.3-Flash GPU image preprocessing bit-exact | `python/sglang/srt/multimodal/processors/glm4v.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -434,6 +437,14 @@ diff -- python/sglang/srt/layers/attention/flashinfer_mla_backend.py
 - Reviewed files:
   - runtime: `python/sglang/srt/layers/moe/fused_moe_triton/triton_kernels_moe.py` modified +20/-19; `python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors.py` modified +7/-0; `python/sglang/srt/layers/attention/flashinfer_mla_backend.py` modified +4/-1; `python/sglang/srt/models/opt.py` modified +4/-0; `python/sglang/srt/entrypoints/openai/serving_responses.py` modified +2/-1; `python/sglang/srt/models/deepseek_v2.py` modified +2/-1
 - Risk and verification: The diff ships test coverage in `python/sglang/test/few_shot_gsm8k_engine.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #11800 - Refactoring GLM-4.5 and GLM-4.5V related implementations
+
+- Status/date: merged / 2025-10-24T08:22:36Z
+
+The historical GLM-4.5/4.5V implementation refactors the MoE gate, routed/shared experts and DeepEP dispatch rather than inheriting conflicting DeepSeek-V2 behavior. Inspect both the language and vision model's decoder path with ordinary expert dispatch and with DeepEP. Re-evaluate on today's implementation before transferring the old benchmark.
+
+`return self.forward_deepep(hidden_states, forward_batch)` · [Changed source: `python/sglang/srt/models/glm4_moe.py`](https://github.com/sgl-project/sglang/blob/4060ed37cb67262b0cc7af2bcbbdf37ba12d3501/python/sglang/srt/models/glm4_moe.py) · [Full patch, 1,386 lines, 4 files, +356/−565](https://github.com/sgl-project/sglang/pull/11800/files)
 
 ### PR #12117 - GLM-4-0414 and GLM-4.1V Code Refactor
 
@@ -1509,6 +1520,14 @@ diff -- python/sglang/srt/multimodal/processors/glm4v.py
   - runtime: `python/sglang/srt/multimodal/processors/glm4v.py` modified +74/-5
 - Risk and verification: The selected diff files include tests in `test/registered/unit/multimodal/test_glm4v_mixed_offsets.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
+### PR #44442 - [Feat] [NPU] GLM-4.1V: Add ModelSlim W8A8S support with multimodal serving optimizations
+
+- Status/date: merged / 2026-10-31T03:27:18Z
+
+The Ascend GLM-4.1V port accepts ModelSlim W8A8S weight layouts and avoids fetching cumulative lengths from device for every vision block. The CPU sequence lengths travel once with forward metadata. Check checkpoint scale variants and image-prefill logits and measure the host/device synchronization separately on the NPU.
+
+`actual_seq_lengths_cpu: Optional[list[int]] = None` · [Changed source: `python/sglang/srt/layers/attention/vision.py`](https://github.com/sgl-project/sglang/blob/9d33af853b21ad7080e9e9abac78315ca52a30b5/python/sglang/srt/layers/attention/vision.py) · [Full patch, 264 lines, 5 files, +96/−25](https://github.com/sgl-project/sglang/pull/44442/files)
+
 ### PR #37597 - [Feat] [CPU] glm_ocr: Add model support
 
 - Link: https://github.com/sgl-project/sglang/pull/37597
@@ -1530,6 +1549,14 @@ diff -- python/sglang/srt/models/glm_ocr.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/glm_ocr.py` modified +1/-0
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/glm_ocr.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #55648 - [Fix] mm: Make GLM-4.1V/4.5V/4.6V and GLM-5.3-Flash GPU image preprocessing bit-exact
+
+- Status/date: merged / 2026-12-07T18:50:09Z
+
+GLM and Qwen vision processing now share the exact CUDA image preprocessing path. It reproduces CPU uint8 resize and looks up normalized pixels with a table built by the reference processor. Unsupported image dtypes, resampling modes and other uncovered inputs retain the CPU path. Compare the actual patch tensors before testing full model output.
+
+`reason = _cpu_fallback_reason(images, kwargs, reads_size=reads_size)` · [Changed source: `python/sglang/srt/multimodal/exact_gpu_image_preprocess.py`](https://github.com/sgl-project/sglang/blob/91c1c89e03141d602cc0e50a66d7857b4ed410d3/python/sglang/srt/multimodal/exact_gpu_image_preprocess.py) · [Full patch, 3,214 lines, 22 files, +1282/−1110](https://github.com/sgl-project/sglang/pull/55648/files)
 
 ## Gap-Closure Notes
 

@@ -30,7 +30,7 @@ CUDA 版 FlashMLA 移出原来的包后，ERNIE 在两个延迟导入点仍会�
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
 - git 追溯 PR 数: 15
 - 原文档显式引用补充 PR 数: 0
 - 当前文档总 PR 数: 15

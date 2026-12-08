@@ -208,3 +208,27 @@ def test_timestamped_scrape_preserves_stage_labels_and_missing_totals(tmp_path):
     assert summary["metrics"]["prompt_tokens_total"] is None
     assert summary["metrics"]["stage_avg_seconds_max_tp_rank"] == {'预填}|"hot"\\cold\nend': .25}
     json.dumps(summary, allow_nan=False)
+
+
+def test_scrape_interval_respects_labels_histogram_counts_and_counter_reset(tmp_path):
+    first, last = tmp_path / "before.prom", tmp_path / "after.prom"
+    def scrape(tokens, duration, count, workers):
+        return (f'sglang:prompt_tokens_total{{model="x"}} {tokens}\n'
+                f'sglang:time_to_first_token_seconds_sum{{model="x"}} {duration}\n'
+                f'sglang:time_to_first_token_seconds_count{{model="x"}} {count}\n'
+                + ''.join(f'sglang:num_requests_total{{worker="{w}"}} 2\n' for w in workers))
+    first.write_text(scrape(1200, 10, 4, [0, 1]))
+    last.write_text(scrape(1300, 14, 6, [0]))
+    result = MODULE.compare_scrapes(first, last)
+    assert result["interval"]["prompt_tokens"] == 100
+    assert result["interval"]["avg_ttft_seconds"] == 2
+    assert result["interval"]["requests"] is None
+    assert "changed" in result["unavailable"]["sglang:num_requests_total"]
+    last.write_text(scrape(100, 10, 4, [0, 1]))
+    result = MODULE.compare_scrapes(first, last)
+    assert result["interval"]["prompt_tokens"] is None
+    assert result["interval"]["avg_ttft_seconds"] is None
+    assert result["interval"]["requests"] == 0
+    first.write_text(first.read_text() + 'process_start_time_seconds 1\n')
+    last.write_text(last.read_text() + 'process_start_time_seconds 2\n')
+    assert MODULE.compare_scrapes(first, last)["interval"]["requests"] is None

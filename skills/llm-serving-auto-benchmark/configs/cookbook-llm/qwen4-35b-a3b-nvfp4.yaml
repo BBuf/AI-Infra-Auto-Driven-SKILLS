@@ -1,0 +1,91 @@
+schema_version: 1
+source:
+  kind: llm_serving_cookbook
+  source_recipe_file: sglang/python/sglang/cli/_commands/RadixArk--Qwen4-35B-A3B-NVFP4.json
+  recorded_heads:
+    sglang: 1e14b05c174142c087e2c88ffc2545c8e673112c
+    vllm: b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9
+    tensorrt_llm: a08399bed39147c05f87b7aefe81bf9f8ecc6ecc
+    tokenspeed: 8573652c428e41d8c5c735fe502534092c20108c
+  translation: Upstream verified single-node command with a pinned checkpoint. Benchmark uses text-only
+    chat and summarization.
+  required_image: lmsysorg/sglang:qwen4
+  cookbook_cell: https://docs.sglang.io/cookbook/autoregressive/Qwen/Qwen4-35B-A3B#hw=gb300&variant=35b-a3b&quant=nvfp4&strategy=mtp
+model:
+  name: RadixArk/Qwen4-35B-A3B-NVFP4
+  tokenizer: RadixArk/Qwen4-35B-A3B-NVFP4
+  precision: nvfp4
+  quantization: model default
+hardware:
+  accelerator: NVIDIA GB300
+  gpu_count: 1
+  multi_node: false
+dataset:
+  kind: random
+  num_prompts: 80
+  scenario_names:
+  - chat
+  - summarization
+  input_len:
+  - 1000
+  - 8000
+  output_len:
+  - 1000
+  - 1000
+benchmark:
+  endpoint: /v1/chat/completions
+  backend: openai-compatible
+  tokenizer: ./tokenizers/qwen4-35b-a3b-nvfp4-b5e5f103d041
+  max_concurrency:
+  - null
+  - 8
+  - 16
+  extra_request_body:
+    temperature: 0.0
+  qps:
+    lower: 0.25
+    upper: 4.0
+    tolerance: 0.1
+  sla:
+    max_p50_ttft_ms: 1500
+    max_p50_tpot_ms: 30
+    min_success_rate: 0.99
+  output_dir: ./auto_benchmark_results/cookbook-llm/qwen4-35b-a3b-nvfp4
+search:
+  tier: 1
+  max_candidates_per_framework: 1
+  candidate_generation: baseline_first_bounded_product
+  resume: true
+frameworks:
+  sglang:
+    enabled: true
+    support_status: verified_at_recorded_head
+    server_command: sglang serve
+    config_source: sglang_native_cookbook
+    base_server_flags:
+      model_path: RadixArk/Qwen4-35B-A3B-NVFP4
+      trust_remote_code: true
+      tp: 1
+      qsa_indexer_dtype: fp8_e4m3
+      linear_attn_prefill_backend: flashinfer
+      linear_attn_decode_backend: flashinfer
+      mamba_ssm_dtype: bfloat16
+      speculative_algorithm: NEXTN
+      speculative_num_steps: 3
+      speculative_eagle_topk: 1
+      speculative_num_draft_tokens: 4
+      reasoning_parser: auto
+      tool_call_parser: auto
+      host: 0.0.0.0
+      port: 30000
+      revision: b5e5f103d0413640b83981af5b9cb932fd0e6d53
+    search_space: {}
+  vllm:
+    enabled: false
+    support_status: not_verified_at_recorded_head
+  tensorrt_llm:
+    enabled: false
+    support_status: not_verified_at_recorded_head
+  tokenspeed:
+    enabled: false
+    support_status: not_verified_at_recorded_head

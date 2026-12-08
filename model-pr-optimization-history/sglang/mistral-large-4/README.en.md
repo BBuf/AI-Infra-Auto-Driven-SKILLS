@@ -13,7 +13,7 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [cb342085b159](https://github.com/sgl-project/sglang/commit/cb342085b159fc20efd112958d7a9728c3c84db2) on 2026-12-08
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
 - Git-traced PRs: 2
 - Extra PRs preserved from existing docs: 0
 - Total PRs in this document: 2

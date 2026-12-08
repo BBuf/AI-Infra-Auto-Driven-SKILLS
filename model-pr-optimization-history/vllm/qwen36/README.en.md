@@ -6,15 +6,15 @@
 | --- | --- |
 | `recipes/models/Qwen/Qwen3.6-27B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#63830](https://github.com/vllm-project/vllm/pull/63830), [#65044](https://github.com/vllm-project/vllm/pull/65044), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#68110](https://github.com/vllm-project/vllm/pull/68110), [#68901](https://github.com/vllm-project/vllm/pull/68901) |
 | `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#63830](https://github.com/vllm-project/vllm/pull/63830), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#68901](https://github.com/vllm-project/vllm/pull/68901) |
-| `tests/evals/gsm8k/configs/humming/Qwen3.6-35B-A3B-NVFP4-humming.yaml` | [#41652](https://github.com/vllm-project/vllm/pull/41652) |
+| `tests/evals/gsm8k/configs/humming/Qwen3.6-35B-A3B-NVFP4-humming.yaml` | [#41652](https://github.com/vllm-project/vllm/pull/41652), [#71856](https://github.com/vllm-project/vllm/pull/71856) |
 | `tests/lora/test_qwen36_moe_lora.py` | [#42242](https://github.com/vllm-project/vllm/pull/42242), [#67964](https://github.com/vllm-project/vllm/pull/67964), [#68884](https://github.com/vllm-project/vllm/pull/68884) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
-- Git-traced PRs: 10
+- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
+- Git-traced PRs: 11
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 10
+- Total PRs in this document: 11
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -32,6 +32,7 @@
 | 2026-11-20 | [#63830](https://github.com/vllm-project/vllm/pull/63830) | merged | [Core][Mamba] Remove mamba_cache_mode | `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml`, `vllm/model_executor/models/config.py` |
 | 2026-11-23 | [#68884](https://github.com/vllm-project/vllm/pull/68884) | merged | [CI] Use test runner for sampling and LoRA tests | `tests/lora/test_qwen36_moe_lora.py` |
 | 2026-11-24 | [#68901](https://github.com/vllm-project/vllm/pull/68901) | merged | [Recipes][XPU] Add validated 8192-token context defaults for some Qwen, Nemotron-3-Nano, and GPT-OSS models on Arc Pro B60/B70 | `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` |
+| 2026-12-07 | [#71856](https://github.com/vllm-project/vllm/pull/71856) | merged | [CI] Fix silently skipped Buildkite jobs and right-size mithril-h100-pool steps | `tests/evals/gsm8k/configs/humming/Qwen3.6-35B-A3B-NVFP4-humming.yaml`, `.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8-rocm.yaml`, `vllm/model_executor/layers/attention/mla_attention.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -360,6 +361,14 @@ No textual patch was returned by GitHub for the selected changed files.
 - Extracted files (not manually reviewed):
   - docs: `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +8/-0; `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` modified +8/-0
 - Risk and verification: The matched documentation or recipe is in `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #71856 - [CI] Fix silently skipped Buildkite jobs and right-size mithril-h100-pool steps
+
+- Status/date: merged / 2026-12-07T20:47:58Z
+
+The Buildkite change restores jobs missed by path filters and moves selected evaluations to appropriately sized H100 workers. Model entries in the CI matrix are evaluation inputs, including explicit few-shot and length settings. Check the job-selection rules and actual job result before using this revision as accuracy evidence.
+
+`num_fewshot: 5` · [Changed source: `.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8-rocm.yaml`](https://github.com/vllm-project/vllm/blob/ad1d7b40531aad1947864300a96edcfa13918985/.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8-rocm.yaml) · [Full patch, 2,472 lines, 59 files, +1034/−176](https://github.com/vllm-project/vllm/pull/71856/files)
 
 ## Gap-Closure Notes
 

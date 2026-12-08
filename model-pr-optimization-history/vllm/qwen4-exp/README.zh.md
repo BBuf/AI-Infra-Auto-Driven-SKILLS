@@ -88,7 +88,7 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
 - git 追溯 PR 数: 103
 - 原文档显式引用补充 PR 数: 0
 - 当前文档总 PR 数: 103
@@ -191,10 +191,10 @@
 | 2026-12-04 | [#71659](https://github.com/vllm-project/vllm/pull/71659) | merged | [Model] Add Qwen4 MoE | `tests/models/qwen4_exp/test_qsa_reference.py`, `vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4.py`, `vllm/models/qwen4_exp/nvidia/qsa.py` |
 | 2026-12-04 | [#71783](https://github.com/vllm-project/vllm/pull/71783) | merged | [Perf][Qwen4Exp] Use the small-M HC up/gate/mix kernel on SM120 | `vllm/models/qwen4_exp/nvidia/hyperconnection.py` |
 | 2026-12-05 | [#71974](https://github.com/vllm-project/vllm/pull/71974) | merged | [Perf][Qwen4Exp] Add SM121 TP=1 and TP=2 skinny GEMM plans for Qwen4-35B-A3B | `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` |
-| 2026-12-05 | [#71999](https://github.com/vllm-project/vllm/pull/71999) | merged | [Bugfix][Qwen4Exp] Pass quant_config to the MTP lm_head | `vllm/models/qwen4_exp/amd/model.py`, `vllm/models/qwen4_exp/amd/mtp.py`, `vllm/models/qwen4_exp/nvidia/mtp.py` |
 | 2026-12-05 | [#71906](https://github.com/vllm-project/vllm/pull/71906) | merged | [Perf][Qwen4Exp] Use the Triton HC up+gate-mix kernel on SM8x from 32 tokens | `vllm/models/qwen4_exp/nvidia/hyperconnection.py` |
 | 2026-12-05 | [#72079](https://github.com/vllm-project/vllm/pull/72079) | merged | [Perf][Qwen4Exp] One tile per stream and scalar injection in hc_combine_norm | `tests/models/qwen4_exp/test_hc_ops.py`, `vllm/models/qwen4_exp/nvidia/ops/hc.py` |
 | 2026-12-05 | [#71866](https://github.com/vllm-project/vllm/pull/71866) | merged | [Qwen4][XPU] Enable Qwen4 MoE | `vllm/models/qwen4_exp/xpu/model.py`, `vllm/models/qwen4_exp/xpu/ops/qsa.py`, `vllm/models/qwen4_exp/xpu/ngram_embedding.py` |
+| 2026-12-05 | [#71999](https://github.com/vllm-project/vllm/pull/71999) | merged | [Bugfix][Qwen4Exp] Pass quant_config to the MTP lm_head | `vllm/models/qwen4_exp/amd/model.py`, `vllm/models/qwen4_exp/amd/mtp.py`, `vllm/models/qwen4_exp/nvidia/mtp.py` |
 | 2026-12-06 | [#71869](https://github.com/vllm-project/vllm/pull/71869) | merged | [Perf][Qwen4Exp] Add SM120 low-latency skinny GEMM plans and lm_head padding | `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` |
 | 2026-12-06 | [#72087](https://github.com/vllm-project/vllm/pull/72087) | merged | [Qwen4Exp] Support the NVFP4 KV cache for QSA on SM11x-12x | `vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4_triton.py`, `tests/models/qwen4_exp/test_qsa_reference.py`, `vllm/model_executor/warmup/qwen4_exp_qsa_warmup.py` |
 | 2026-12-06 | [#71992](https://github.com/vllm-project/vllm/pull/71992) | merged | [Perf][ROCm][Qwen4Exp][3/N] No Triton JIT during serving for GDN state gather/scatter and QSA index expand | `vllm/models/qwen4_exp/amd/ops/qsa.py` |
@@ -3546,51 +3546,6 @@ diff -- vllm/models/qwen4_exp/nvidia/low_latency_gemm.py
   - runtime: `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` modified +225/-0
 - 验证与风险: runtime 路径改动集中在 `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
-### PR #71999 - [Bugfix][Qwen4Exp] Pass quant_config to the MTP lm_head
-
-- 状态/时间: merged / 2026-12-05T02:46:28Z
-- 人工通读全部 3 个文件的改动，+3/−0，完整 diff 共 36 行。[上游 PR](https://github.com/vllm-project/vllm/pull/71999)
-
-当量化规则覆盖输出投影时，构造 lm_head 若遗漏量化配置，目标模型和 MTP 草稿模型的输出投影可能采用不同的方法。
-
-补丁在 AMD 目标模型、AMD MTP、NVIDIA MTP 三处构造 ParallelLMHead 时传入 self.quant_config。NVIDIA 目标模型原本已传入该参数，最后是否量化输出头仍取决于配置。 [固定版本源码](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/models/qwen4_exp/nvidia/mtp.py#L467)
-
-```python
-quant_config=self.quant_config,
-```
-
-三个运行时文件是 qwen4_exp/amd/model.py、amd/mtp.py 和 nvidia/mtp.py。该 PR 没有新增测试。可分别使用包含及排除 lm_head 的量化规则，对照两种平台上目标与 MTP 输出头所选方法及 logits。
-
-## PR #71999 - [Bugfix][Qwen4Exp] Pass quant_config to the MTP lm_head
-
-- 链接: https://github.com/vllm-project/vllm/pull/71999
-- 状态/时间: merged / 2026-12-05
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/models/qwen4_exp/amd/model.py`, `vllm/models/qwen4_exp/amd/mtp.py`, `vllm/models/qwen4_exp/nvidia/mtp.py`；关联提交 `f10d8e4c45d2`
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+3/-0，可读 patch 24 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `vllm/models/qwen4_exp/amd/model.py` modified +1/-0 (1 lines); hunks: -705,6 +705,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__，涉及 `__init__`；`vllm/models/qwen4_exp/amd/mtp.py` modified +1/-0 (1 lines); hunks: -422,6 +422,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__，涉及 `__init__`；`vllm/models/qwen4_exp/nvidia/mtp.py` modified +1/-0 (1 lines); hunks: -464,6 +464,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__，涉及 `__init__`。
-- 代码 diff 细节:
-  - `vllm/models/qwen4_exp/amd/model.py` modified +1/-0 (1 lines); hunks: -705,6 +705,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
-  - `vllm/models/qwen4_exp/amd/mtp.py` modified +1/-0 (1 lines); hunks: -422,6 +422,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
-  - `vllm/models/qwen4_exp/nvidia/mtp.py` modified +1/-0 (1 lines); hunks: -464,6 +464,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
-- 关键代码摘录:
-
-```diff
-diff -- vllm/models/qwen4_exp/amd/model.py
-@@ -705,6 +705,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "") -> None:
-+                quant_config=self.quant_config,
-diff -- vllm/models/qwen4_exp/amd/mtp.py
-@@ -422,6 +422,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "") -> None:
-+                quant_config=self.quant_config,
-diff -- vllm/models/qwen4_exp/nvidia/mtp.py
-@@ -464,6 +464,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "") -> None:
-+                quant_config=self.quant_config,
-```
-
-- 提取文件（未人工审阅）:
-  - runtime: `vllm/models/qwen4_exp/amd/model.py` modified +1/-0; `vllm/models/qwen4_exp/amd/mtp.py` modified +1/-0; `vllm/models/qwen4_exp/nvidia/mtp.py` modified +1/-0
-- 验证与风险: runtime 路径改动集中在 `vllm/models/qwen4_exp/amd/model.py`, `vllm/models/qwen4_exp/amd/mtp.py`, `vllm/models/qwen4_exp/nvidia/mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
-
 ### PR #71906 - [Perf][Qwen4Exp] Use the Triton HC up+gate-mix kernel on SM8x from 32 tokens
 
 - 链接: https://github.com/vllm-project/vllm/pull/71906
@@ -3693,6 +3648,21 @@ diff -- vllm/models/qwen4_exp/xpu/ngram_embedding.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/models/qwen4_exp/xpu/model.py` added +1270/-0; `vllm/models/qwen4_exp/xpu/ops/qsa.py` added +1090/-0; `vllm/models/qwen4_exp/xpu/ngram_embedding.py` added +789/-0; `vllm/models/qwen4_exp/xpu/qsa.py` added +687/-0; `vllm/models/qwen4_exp/xpu/ops/qsa_indexer.py` added +637/-0; `vllm/models/qwen4_exp/xpu/mtp.py` added +519/-0
 - 验证与风险: runtime 路径改动集中在 `vllm/models/qwen4_exp/xpu/model.py`, `vllm/models/qwen4_exp/xpu/ops/qsa.py`, `vllm/models/qwen4_exp/xpu/ngram_embedding.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #71999 - [Bugfix][Qwen4Exp] Pass quant_config to the MTP lm_head
+
+- 状态/时间: merged / 2026-12-05T02:46:28Z
+- 人工通读全部 3 个文件的改动，+3/−0，完整 diff 共 36 行。[上游 PR](https://github.com/vllm-project/vllm/pull/71999)
+
+当量化规则覆盖输出投影时，构造 lm_head 若遗漏量化配置，目标模型和 MTP 草稿模型的输出投影可能采用不同的方法。
+
+补丁在 AMD 目标模型、AMD MTP、NVIDIA MTP 三处构造 ParallelLMHead 时传入 self.quant_config。NVIDIA 目标模型原本已传入该参数，最后是否量化输出头仍取决于配置。 [固定版本源码](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/models/qwen4_exp/nvidia/mtp.py#L467)
+
+```python
+quant_config=self.quant_config,
+```
+
+三个运行时文件是 qwen4_exp/amd/model.py、amd/mtp.py 和 nvidia/mtp.py。该 PR 没有新增测试。可分别使用包含及排除 lm_head 的量化规则，对照两种平台上目标与 MTP 输出头所选方法及 logits。
 
 ### PR #71869 - [Perf][Qwen4Exp] Add SM120 low-latency skinny GEMM plans and lm_head padding
 

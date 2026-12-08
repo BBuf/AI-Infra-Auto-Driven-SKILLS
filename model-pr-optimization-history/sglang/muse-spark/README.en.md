@@ -10,7 +10,7 @@ During TP4 disaggregated prefill warmup, language sequence parallelism caused th
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` | [#44527](https://github.com/sgl-project/sglang/pull/44527), [#44654](https://github.com/sgl-project/sglang/pull/44654), [#44687](https://github.com/sgl-project/sglang/pull/44687), [#44947](https://github.com/sgl-project/sglang/pull/44947), [#45360](https://github.com/sgl-project/sglang/pull/45360), [#45629](https://github.com/sgl-project/sglang/pull/45629), [#45683](https://github.com/sgl-project/sglang/pull/45683), [#45689](https://github.com/sgl-project/sglang/pull/45689), [#47394](https://github.com/sgl-project/sglang/pull/47394), [#47422](https://github.com/sgl-project/sglang/pull/47422), [#47539](https://github.com/sgl-project/sglang/pull/47539), [#48277](https://github.com/sgl-project/sglang/pull/48277), ... (20 total) |
+| `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` | [#44527](https://github.com/sgl-project/sglang/pull/44527), [#44654](https://github.com/sgl-project/sglang/pull/44654), [#44687](https://github.com/sgl-project/sglang/pull/44687), [#44947](https://github.com/sgl-project/sglang/pull/44947), [#45360](https://github.com/sgl-project/sglang/pull/45360), [#45629](https://github.com/sgl-project/sglang/pull/45629), [#45683](https://github.com/sgl-project/sglang/pull/45683), [#45689](https://github.com/sgl-project/sglang/pull/45689), [#47394](https://github.com/sgl-project/sglang/pull/47394), [#47422](https://github.com/sgl-project/sglang/pull/47422), [#47539](https://github.com/sgl-project/sglang/pull/47539), [#48277](https://github.com/sgl-project/sglang/pull/48277), ... (21 total) |
 | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` | [#44654](https://github.com/sgl-project/sglang/pull/44654), [#44712](https://github.com/sgl-project/sglang/pull/44712), [#45111](https://github.com/sgl-project/sglang/pull/45111), [#45311](https://github.com/sgl-project/sglang/pull/45311), [#45513](https://github.com/sgl-project/sglang/pull/45513), [#45749](https://github.com/sgl-project/sglang/pull/45749), [#46005](https://github.com/sgl-project/sglang/pull/46005), [#46388](https://github.com/sgl-project/sglang/pull/46388), [#46506](https://github.com/sgl-project/sglang/pull/46506), [#46547](https://github.com/sgl-project/sglang/pull/46547), [#46807](https://github.com/sgl-project/sglang/pull/46807), [#46948](https://github.com/sgl-project/sglang/pull/46948), ... (33 total) |
 | `docs/src/snippets/configs/meta-models/muse-spark.jsx` | [#44527](https://github.com/sgl-project/sglang/pull/44527), [#45360](https://github.com/sgl-project/sglang/pull/45360), [#45422](https://github.com/sgl-project/sglang/pull/45422), [#45429](https://github.com/sgl-project/sglang/pull/45429), [#45683](https://github.com/sgl-project/sglang/pull/45683), [#47539](https://github.com/sgl-project/sglang/pull/47539), [#48277](https://github.com/sgl-project/sglang/pull/48277), [#50671](https://github.com/sgl-project/sglang/pull/50671), [#52182](https://github.com/sgl-project/sglang/pull/52182) |
 | `python/sglang/cli/_commands/amd--Muse-Spark-Open-816B-A42B-Quark-MXFP4.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
@@ -84,7 +84,7 @@ During TP4 disaggregated prefill warmup, language sequence parallelism caused th
 | `python/sglang/srt/rocm_muse_spark/fused_op_tuning.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#50707](https://github.com/sgl-project/sglang/pull/50707) |
 | `python/sglang/srt/rocm_muse_spark/fused_post_expert_norm_weighted_sum_trtllm.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371) |
 | `python/sglang/srt/rocm_muse_spark/layers.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#54331](https://github.com/sgl-project/sglang/pull/54331) |
-| `python/sglang/srt/rocm_muse_spark/model.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704), [#50354](https://github.com/sgl-project/sglang/pull/50354), [#50707](https://github.com/sgl-project/sglang/pull/50707), [#52743](https://github.com/sgl-project/sglang/pull/52743) |
+| `python/sglang/srt/rocm_muse_spark/model.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704), [#50354](https://github.com/sgl-project/sglang/pull/50354), [#50707](https://github.com/sgl-project/sglang/pull/50707), [#52743](https://github.com/sgl-project/sglang/pull/52743), [#56102](https://github.com/sgl-project/sglang/pull/56102) |
 | `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704) |
 | `python/sglang/srt/rocm_muse_spark/muse_moe_triton.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#50707](https://github.com/sgl-project/sglang/pull/50707) |
 | `python/sglang/srt/rocm_muse_spark/muse_qk_norm.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#50707](https://github.com/sgl-project/sglang/pull/50707) |
@@ -94,10 +94,10 @@ During TP4 disaggregated prefill warmup, language sequence parallelism caused th
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
-- Git-traced PRs: 111
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
+- Git-traced PRs: 113
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 111
+- Total PRs in this document: 113
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -216,6 +216,8 @@ During TP4 disaggregated prefill warmup, language sequence parallelism caused th
 | 2026-12-04 | [#55336](https://github.com/sgl-project/sglang/pull/55336) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3 H200, DSV4.1 B300, Kimi-K3.1-Pro GB300) | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
 | 2026-12-05 | [#53957](https://github.com/sgl-project/sglang/pull/53957) | merged | [Chore] ci: Update test est_time values | `test/registered/e2e/models/test_muse_spark_12_b300_pd.py`, `test/registered/unit/layers/muse_spark/test_muse_spark_projection_support.py` |
 | 2026-12-07 | [#54533](https://github.com/sgl-project/sglang/pull/54533) | merged | [Perf] dflash: Optimize the DFlash draft step by fusing small kernels | `test/registered/unit/layers/muse_spark/test_muse_spark_projection_support.py`, `python/sglang/srt/models/muse_spark.py`, `python/sglang/kernels/ops/communication/muse_spark_all_gather.py` |
+| 2026-12-08 | [#56104](https://github.com/sgl-project/sglang/pull/56104) | merged | [Doc] [AMD] cookbook: Update Muse Spark Open MI355X AgentX recipe to the 1205 image | `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` |
+| 2026-12-08 | [#56102](https://github.com/sgl-project/sglang/pull/56102) | merged | [Chore] srt: Remove unread module variables and fix test patches that reach nothing | `python/sglang/srt/rocm_muse_spark/model.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -3715,6 +3717,22 @@ diff -- python/sglang/kernels/ops/communication/muse_spark_all_gather.py
   - tests: `test/registered/unit/layers/muse_spark/test_muse_spark_projection_support.py` modified +17/-0
   - runtime: `python/sglang/srt/models/muse_spark.py` modified +9/-0; `python/sglang/kernels/ops/communication/muse_spark_all_gather.py` modified +14/-0
 - Risk and verification: The selected diff files include tests in `test/registered/unit/layers/muse_spark/test_muse_spark_projection_support.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #56104 - [Doc] [AMD] cookbook: Update Muse Spark Open MI355X AgentX recipe to the 1205 image
+
+- Status/date: merged / 2026-12-08T00:02:43Z
+
+The MI355X Muse Spark Open AgentX recipe changes its ROCm image. Reproduce the recipe with the recorded December 5 build and its command, and keep comparisons with older images separate. This is a cookbook revision.
+
+`lmsysorg/sglang-rocm:v1.0.0-rocm10-mi35x-20261205` · [Changed source: `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx`](https://github.com/sgl-project/sglang/blob/51d9f3de389d77052ddfd6640dfb0b36e3b12fe7/docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx) · [Full patch, 77 lines, 1 files, +27/−8](https://github.com/sgl-project/sglang/pull/56104/files)
+
+### PR #56102 - [Chore] srt: Remove unread module variables and fix test patches that reach nothing
+
+- Status/date: merged / 2026-12-08T00:19:49Z
+
+This cleanup removes unread module flags (including in the ROCm Muse Spark implementation) and corrects tests that patched names no runtime path consumed. FCFS eviction now exercises admission followed by a later prefix touch. Re-run the affected tests for their observable behavior; their earlier successful mocks did not establish those paths were covered.
+
+`def test_a_prefix_touched_after_admission_outlives_the_admitted_one(self):` · [Changed source: `test/registered/unit/mem_cache/test_fcfs_waiting_prefix_refresh.py`](https://github.com/sgl-project/sglang/blob/da2ffad9445918c1eb549fcd4bf1b08cbcd13607/test/registered/unit/mem_cache/test_fcfs_waiting_prefix_refresh.py) · [Full patch, 744 lines, 35 files, +23/−115](https://github.com/sgl-project/sglang/pull/56102/files)
 
 ## Gap-Closure Notes
 

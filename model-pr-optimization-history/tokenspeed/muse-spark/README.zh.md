@@ -19,7 +19,7 @@ head = mapping.lm_head if dp_lm_head_tp else mapping.attn
 | --- | --- |
 | `docs/recipes/muse-spark-open.md` | [#4278](https://github.com/lightseekorg/tokenspeed/pull/4278), [#4298](https://github.com/lightseekorg/tokenspeed/pull/4298) |
 | `python/tokenspeed/runtime/configs/muse_spark_config.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `python/tokenspeed/runtime/models/muse_spark.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2487](https://github.com/lightseekorg/tokenspeed/pull/2487), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2567](https://github.com/lightseekorg/tokenspeed/pull/2567), [#2570](https://github.com/lightseekorg/tokenspeed/pull/2570), [#2572](https://github.com/lightseekorg/tokenspeed/pull/2572), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2634](https://github.com/lightseekorg/tokenspeed/pull/2634), [#2635](https://github.com/lightseekorg/tokenspeed/pull/2635), [#2637](https://github.com/lightseekorg/tokenspeed/pull/2637), ... (51 total) |
+| `python/tokenspeed/runtime/models/muse_spark.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2487](https://github.com/lightseekorg/tokenspeed/pull/2487), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2567](https://github.com/lightseekorg/tokenspeed/pull/2567), [#2570](https://github.com/lightseekorg/tokenspeed/pull/2570), [#2572](https://github.com/lightseekorg/tokenspeed/pull/2572), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2634](https://github.com/lightseekorg/tokenspeed/pull/2634), [#2635](https://github.com/lightseekorg/tokenspeed/pull/2635), [#2637](https://github.com/lightseekorg/tokenspeed/pull/2637), ... (52 total) |
 | `python/tokenspeed/runtime/models/muse_spark_audio.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388) |
 | `python/tokenspeed/runtime/models/muse_spark_dflash2_monokernel.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
 | `python/tokenspeed/runtime/models/muse_spark_monokernel.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3712](https://github.com/lightseekorg/tokenspeed/pull/3712) |
@@ -28,12 +28,12 @@ head = mapping.lm_head if dp_lm_head_tp else mapping.attn
 | `test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml` | [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2685](https://github.com/lightseekorg/tokenspeed/pull/2685), [#2959](https://github.com/lightseekorg/tokenspeed/pull/2959), [#3209](https://github.com/lightseekorg/tokenspeed/pull/3209), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704) |
 | `test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml` | [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704) |
 | `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704), [#3940](https://github.com/lightseekorg/tokenspeed/pull/3940), [#4264](https://github.com/lightseekorg/tokenspeed/pull/4264) |
-| `test/runtime/distributed/test_muse_owned_projections.py` | [#3651](https://github.com/lightseekorg/tokenspeed/pull/3651), [#3694](https://github.com/lightseekorg/tokenspeed/pull/3694), [#3751](https://github.com/lightseekorg/tokenspeed/pull/3751) |
-| `test/runtime/models/test_muse_spark.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2419](https://github.com/lightseekorg/tokenspeed/pull/2419), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2487](https://github.com/lightseekorg/tokenspeed/pull/2487), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2567](https://github.com/lightseekorg/tokenspeed/pull/2567), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2891](https://github.com/lightseekorg/tokenspeed/pull/2891), [#2897](https://github.com/lightseekorg/tokenspeed/pull/2897), [#2900](https://github.com/lightseekorg/tokenspeed/pull/2900), [#2902](https://github.com/lightseekorg/tokenspeed/pull/2902), ... (30 total) |
-| `test/runtime/models/test_muse_spark_attention_dp.py` | [#3404](https://github.com/lightseekorg/tokenspeed/pull/3404) |
+| `test/runtime/distributed/test_muse_owned_projections.py` | [#3651](https://github.com/lightseekorg/tokenspeed/pull/3651), [#3694](https://github.com/lightseekorg/tokenspeed/pull/3694), [#3751](https://github.com/lightseekorg/tokenspeed/pull/3751), [#4334](https://github.com/lightseekorg/tokenspeed/pull/4334) |
+| `test/runtime/models/test_muse_spark.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2419](https://github.com/lightseekorg/tokenspeed/pull/2419), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2487](https://github.com/lightseekorg/tokenspeed/pull/2487), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2567](https://github.com/lightseekorg/tokenspeed/pull/2567), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2891](https://github.com/lightseekorg/tokenspeed/pull/2891), [#2897](https://github.com/lightseekorg/tokenspeed/pull/2897), [#2900](https://github.com/lightseekorg/tokenspeed/pull/2900), [#2902](https://github.com/lightseekorg/tokenspeed/pull/2902), ... (31 total) |
+| `test/runtime/models/test_muse_spark_attention_dp.py` | [#3404](https://github.com/lightseekorg/tokenspeed/pull/3404), [#4334](https://github.com/lightseekorg/tokenspeed/pull/4334) |
 | `test/runtime/models/test_muse_spark_audio.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
 | `test/runtime/models/test_muse_spark_checkpoint.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#3085](https://github.com/lightseekorg/tokenspeed/pull/3085) |
-| `test/runtime/models/test_muse_spark_iris.py` | [#3193](https://github.com/lightseekorg/tokenspeed/pull/3193), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3278](https://github.com/lightseekorg/tokenspeed/pull/3278), [#3286](https://github.com/lightseekorg/tokenspeed/pull/3286), [#3338](https://github.com/lightseekorg/tokenspeed/pull/3338), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3644](https://github.com/lightseekorg/tokenspeed/pull/3644), [#3651](https://github.com/lightseekorg/tokenspeed/pull/3651), [#3675](https://github.com/lightseekorg/tokenspeed/pull/3675), [#3683](https://github.com/lightseekorg/tokenspeed/pull/3683), [#3685](https://github.com/lightseekorg/tokenspeed/pull/3685), [#3686](https://github.com/lightseekorg/tokenspeed/pull/3686), ... (14 total) |
+| `test/runtime/models/test_muse_spark_iris.py` | [#3193](https://github.com/lightseekorg/tokenspeed/pull/3193), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3278](https://github.com/lightseekorg/tokenspeed/pull/3278), [#3286](https://github.com/lightseekorg/tokenspeed/pull/3286), [#3338](https://github.com/lightseekorg/tokenspeed/pull/3338), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3644](https://github.com/lightseekorg/tokenspeed/pull/3644), [#3651](https://github.com/lightseekorg/tokenspeed/pull/3651), [#3675](https://github.com/lightseekorg/tokenspeed/pull/3675), [#3683](https://github.com/lightseekorg/tokenspeed/pull/3683), [#3685](https://github.com/lightseekorg/tokenspeed/pull/3685), [#3686](https://github.com/lightseekorg/tokenspeed/pull/3686), ... (15 total) |
 | `test/runtime/test_muse_spark_dflash2_monokernel_seam.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3362](https://github.com/lightseekorg/tokenspeed/pull/3362) |
 | `test/runtime/test_muse_spark_monokernel_seam.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3712](https://github.com/lightseekorg/tokenspeed/pull/3712) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/README.md` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
@@ -100,10 +100,10 @@ head = mapping.lm_head if dp_lm_head_tp else mapping.attn
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [43493ad44cd7](https://github.com/lightseekorg/tokenspeed/commit/43493ad44cd7ae7246d04e2bff9548f9c23250df)（2026-12-07）
-- git 追溯 PR 数: 91
+- Git 时间线核对至 [8573652c428e](https://github.com/lightseekorg/tokenspeed/commit/8573652c428e41d8c5c735fe502534092c20108c)（2026-12-08）
+- git 追溯 PR 数: 93
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 91
+- 当前文档总 PR 数: 93
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -202,6 +202,8 @@ head = mapping.lm_head if dp_lm_head_tp else mapping.attn
 | 2026-12-06 | [#4264](https://github.com/lightseekorg/tokenspeed/pull/4264) | merged | ci: move Muse Spark benchmark to the MI350 8-GPU bench runner | `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml` |
 | 2026-12-06 | [#4278](https://github.com/lightseekorg/tokenspeed/pull/4278) | merged | docs: refactor user guides and navigation | `docs/recipes/muse-spark-open.md` |
 | 2026-12-07 | [#4298](https://github.com/lightseekorg/tokenspeed/pull/4298) | merged | docs: select hardware in each model recipe to generate its launch command | `docs/recipes/muse-spark-open.md` |
+| 2026-12-07 | [#4071](https://github.com/lightseekorg/tokenspeed/pull/4071) | merged | perf(amd): size Gluon Petit's per-rank token capacity from the server | `python/tokenspeed/runtime/models/muse_spark.py` |
+| 2026-12-07 | [#4334](https://github.com/lightseekorg/tokenspeed/pull/4334) | merged | ci: run multi-process runtime tests one at a time | `test/runtime/models/test_muse_spark.py`, `test/runtime/models/test_muse_spark_attention_dp.py`, `test/runtime/models/test_muse_spark_iris.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -3474,6 +3476,22 @@ diff -- docs/recipes/muse-spark-open.md
 - 提取文件（未人工审阅）:
   - docs: `docs/recipes/muse-spark-open.md` modified +19/-81
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/recipes/muse-spark-open.md`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #4071 - perf(amd): size Gluon Petit's per-rank token capacity from the server
+
+- 状态/时间: merged / 2026-12-07T20:06:24Z
+
+AMD Gluon Petit MoE 缓冲按 rank 分配，而服务端原先独立决定 prefill 分块大小。新默认值受模型/后端容量限制，显式超额 prefill 或 decode 上限会被拒绝。验证时核查 attention-DP、EP 及目的设备上的逐 rank token 上限。
+
+`else min(DEFAULT_CHUNKED_PREFILL_SIZE, capacity.max_tokens_per_rank)` · [改动源码: `python/tokenspeed/runtime/engine/rank_setup.py`](https://github.com/lightseekorg/tokenspeed/blob/a04b90128124e148a9db1896fa934c53bc62090b/python/tokenspeed/runtime/engine/rank_setup.py) · [完整补丁 1,858 行，34 个文件，+864/−167](https://github.com/lightseekorg/tokenspeed/pull/4071/files)
+
+### PR #4334 - ci: run multi-process runtime tests one at a time
+
+- 状态/时间: merged / 2026-12-07T21:12:38Z
+
+多进程测试并发时可能共享 GPU，在进程汇合或集合通信处互相干扰。runtime 套件登记互斥组后由调度器串行运行这些用例，并用 pre-commit 核查登记。验证应同时涵盖组内测试和独立测试；这里修改的是 CI 调度。
+
+`exclusive_group="process-groups"` · [改动源码: `test/runtime/distributed/test_block_draft_shared_head.py`](https://github.com/lightseekorg/tokenspeed/blob/c06b55c91c9871b48557f4f83e9d776066ba3c2a/test/runtime/distributed/test_block_draft_shared_head.py) · [完整补丁 908 行，56 个文件，+142/−59](https://github.com/lightseekorg/tokenspeed/pull/4334/files)
 
 ## 补漏结论
 

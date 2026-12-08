@@ -327,6 +327,45 @@ Emit JSON for automation:
 python3 skills/model-compute-simulation/scripts/model_compute_simulator.py "GLM-5" --format json
 ```
 
+## Hybrid decoder layers
+
+Use `--layer N` to inspect a zero-based decoder layer. The template, kernel
+mapping and per-operator estimates follow that layer. Whole-model FLOPs still
+cover all target layers. A trace that supplies a different layer ID is rejected.
+
+```bash
+python3 skills/model-compute-simulation/scripts/model_compute_simulator.py Qwen/Qwen4-35B-A3B --layer 3 --context-len 8195 --format json
+python3 skills/model-compute-simulation/scripts/model_compute_simulator.py google/gemma-4-E2B-it --layer 15 --context-len 8192 --format json
+```
+
+Qwen4-35B-A3B, FP8 and NVFP4 share a 40-layer target architecture. L1 has
+the n-gram per-layer embedding (PLE) projections and depthwise convolution.
+Every fourth layer, starting at L3, uses a gated attention output and a QSA
+indexer. Its query and key projection scores completed four-token groups.
+Attention reads up to 512 selected groups plus the current partial group.
+At both the attention and FFN boundaries, the HC reader projects all streams
+down to rank 256 and back to their full width. Each writer projects all
+streams to four injection gates. The final HC reader has no writer.
+The reported score FLOPs are a logical upper bound. The CUDA fast top-k path
+can skip scoring short rows. Target estimates exclude draft execution, vision
+and quantization-specific overhead. [Checkpoint](https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/e45bb9529f2e6c3f4c2c91984926a3e1619f296d/config.json)
+· [SGLang PLE and layer dispatch](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/models/qwen4_exp.py)
+· [HC reads and writes](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/layers/hyperconnection.py)
+· [QSA indexer](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/layers/attention/qsa/qsa_indexer.py).
+
+Gemma 4 E2B, E4B, 26B-A4B, 31B and unified 12B support both checkpoint IDs
+and raw configs. The estimate follows the logical text decoder. Sliding layers
+have distinct K and V projections; eligible full-attention layers tie them.
+E2B and E4B reuse KV in the last 20 and 18 layers, respectively. E2B doubles
+the MLP width in its reuse segment. The separate PLE input projection covers
+the full stack once per input batch. 26B-A4B runs a dense gated-GELU branch
+alongside its routed experts. Counts assume all supplied text rows traverse
+the full stack. A serving backend can execute a wider fused projection: SGLang
+packs QKV and can duplicate K into its V shard. Check the actual GEMM before
+mapping architecture FLOPs to kernel MFU. [Gemma 4 text model](https://github.com/huggingface/transformers/blob/4d3c8dcf9064055d92f5ff36b6b5e25706cb79c0/src/transformers/models/gemma4/modeling_gemma4.py)
+· [Unified 12B text model](https://github.com/huggingface/transformers/blob/4d3c8dcf9064055d92f5ff36b6b5e25706cb79c0/src/transformers/models/gemma4_unified/modeling_gemma4_unified.py)
+· [SGLang packed projections](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/models/gemma4_causal.py).
+
 ## Reporting Checklist
 
 Include:

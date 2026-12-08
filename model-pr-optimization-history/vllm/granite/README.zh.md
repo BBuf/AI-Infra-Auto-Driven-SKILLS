@@ -8,9 +8,10 @@
 | `examples/tool_chat_template_granite.jinja` | [#9027](https://github.com/vllm-project/vllm/pull/9027), [#10452](https://github.com/vllm-project/vllm/pull/10452), [#43017](https://github.com/vllm-project/vllm/pull/43017) |
 | `examples/tool_chat_template_granite_20b_fc.jinja` | [#8339](https://github.com/vllm-project/vllm/pull/8339), [#66348](https://github.com/vllm-project/vllm/pull/66348) |
 | `recipes/models/ibm-granite/granite-3.2-2b-instruct.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302) |
-| `rust/src/parser/benches/granite4.rs` | [#46507](https://github.com/vllm-project/vllm/pull/46507), [#48472](https://github.com/vllm-project/vllm/pull/48472), [#62874](https://github.com/vllm-project/vllm/pull/62874) |
-| `rust/src/parser/src/tool/json/granite4.rs` | [#46507](https://github.com/vllm-project/vllm/pull/46507), [#46512](https://github.com/vllm-project/vllm/pull/46512), [#46583](https://github.com/vllm-project/vllm/pull/46583), [#46584](https://github.com/vllm-project/vllm/pull/46584), [#48472](https://github.com/vllm-project/vllm/pull/48472), [#55417](https://github.com/vllm-project/vllm/pull/55417), [#62874](https://github.com/vllm-project/vllm/pull/62874), [#65375](https://github.com/vllm-project/vllm/pull/65375) |
+| `rust/src/parser/benches/granite4.rs` | [#46507](https://github.com/vllm-project/vllm/pull/46507), [#48472](https://github.com/vllm-project/vllm/pull/48472), [#62874](https://github.com/vllm-project/vllm/pull/62874), [#72173](https://github.com/vllm-project/vllm/pull/72173) |
+| `rust/src/parser/src/tool/json/granite4.rs` | [#46507](https://github.com/vllm-project/vllm/pull/46507), [#46512](https://github.com/vllm-project/vllm/pull/46512), [#46583](https://github.com/vllm-project/vllm/pull/46583), [#46584](https://github.com/vllm-project/vllm/pull/46584), [#48472](https://github.com/vllm-project/vllm/pull/48472), [#55417](https://github.com/vllm-project/vllm/pull/55417), [#62874](https://github.com/vllm-project/vllm/pull/62874), [#65375](https://github.com/vllm-project/vllm/pull/65375), [#72173](https://github.com/vllm-project/vllm/pull/72173) |
 | `tests/entrypoints/tool_parsers/test_granite4_tool_parser.py` | [#44947](https://github.com/vllm-project/vllm/pull/44947), [#57329](https://github.com/vllm-project/vllm/pull/57329) |
+| `tests/evals/gsm8k/configs/humming/granite-3.1-3b-a800m-instruct-experts-int8-ROCm.yaml` | [#71856](https://github.com/vllm-project/vllm/pull/71856) |
 | `tests/models/language/generation/test_granite.py` | [#17459](https://github.com/vllm-project/vllm/pull/17459), [#17521](https://github.com/vllm-project/vllm/pull/17521), [#19100](https://github.com/vllm-project/vllm/pull/19100), [#26247](https://github.com/vllm-project/vllm/pull/26247), [#39966](https://github.com/vllm-project/vllm/pull/39966), [#52706](https://github.com/vllm-project/vllm/pull/52706), [#59762](https://github.com/vllm-project/vllm/pull/59762) |
 | `tests/models/multimodal/generation/test_granite4_vision.py` | [#65412](https://github.com/vllm-project/vllm/pull/65412), [#66029](https://github.com/vllm-project/vllm/pull/66029) |
 | `tests/models/multimodal/generation/test_granite_speech.py` | [#17459](https://github.com/vllm-project/vllm/pull/17459), [#17575](https://github.com/vllm-project/vllm/pull/17575), [#18678](https://github.com/vllm-project/vllm/pull/18678), [#19100](https://github.com/vllm-project/vllm/pull/19100), [#21470](https://github.com/vllm-project/vllm/pull/21470), [#25332](https://github.com/vllm-project/vllm/pull/25332), [#26247](https://github.com/vllm-project/vllm/pull/26247), [#26633](https://github.com/vllm-project/vllm/pull/26633), [#30013](https://github.com/vllm-project/vllm/pull/30013), [#30270](https://github.com/vllm-project/vllm/pull/30270), [#30563](https://github.com/vllm-project/vllm/pull/30563), [#37611](https://github.com/vllm-project/vllm/pull/37611), ... (15 total) |
@@ -40,10 +41,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
-- git 追溯 PR 数: 209
+- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
+- git 追溯 PR 数: 211
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 209
+- 当前文档总 PR 数: 211
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -260,6 +261,8 @@
 | 2026-11-24 | [#66581](https://github.com/vllm-project/vllm/pull/66581) | merged | [Model] Add Granite Docling | `examples/generate/multimodal/granite_docling_density_router_online.py`, `vllm/model_executor/models/transformers/mtp.py`, `vllm/model_executor/models/registry.py` |
 | 2026-12-03 | [#70858](https://github.com/vllm-project/vllm/pull/70858) | merged | [CI] Add pre-commit dead code check using unref | `vllm/model_executor/models/granite4_vision.py` |
 | 2026-12-06 | [#72092](https://github.com/vllm-project/vllm/pull/72092) | merged | [Refactor][Models] Remove dead code from modeling files | `vllm/model_executor/models/granite_speech.py` |
+| 2026-12-07 | [#72173](https://github.com/vllm-project/vllm/pull/72173) | merged | [Rust Frontend] Select parsers through a `ModelRegistry` | `rust/src/parser/src/tool/json/granite4.rs`, `rust/src/parser/benches/granite4.rs`, `rust/src/chat/src/parser/reasoning/mod.rs` |
+| 2026-12-07 | [#71856](https://github.com/vllm-project/vllm/pull/71856) | merged | [CI] Fix silently skipped Buildkite jobs and right-size mithril-h100-pool steps | `tests/evals/gsm8k/configs/humming/granite-3.1-3b-a800m-instruct-experts-int8-ROCm.yaml`, `.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8-rocm.yaml`, `vllm/model_executor/layers/attention/mla_attention.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -6670,6 +6673,22 @@ diff -- vllm/model_executor/models/granite_speech.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/granite_speech.py` modified +1/-6
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/granite_speech.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #72173 - [Rust Frontend] Select parsers through a `ModelRegistry`
+
+- 状态/时间: merged / 2026-12-07T11:10:20Z
+
+Rust 前端通过共享 ModelRegistry 解析模型所需的 parser，减少各调用处重复的模型映射。应核验显式覆盖、默认解析以及各 API 路由的选择。出现在注册表测试中的模型不因此获得新的执行实现。
+
+`use crate::registry::ModelRegistry;` · [改动源码: `rust/src/chat/src/backend/hf.rs`](https://github.com/vllm-project/vllm/blob/515a23cd7596df71dd6549451fc83a01e0dd39f3/rust/src/chat/src/backend/hf.rs) · [完整补丁 6,560 行，92 个文件，+1882/−1357](https://github.com/vllm-project/vllm/pull/72173/files)
+
+### PR #71856 - [CI] Fix silently skipped Buildkite jobs and right-size mithril-h100-pool steps
+
+- 状态/时间: merged / 2026-12-07T20:47:58Z
+
+Buildkite 修改路径过滤以恢复漏跑任务，并调整部分评测所用 H100 worker 资源。矩阵里的模型配置包含 few-shot 数和长度等评测输入。应先核对作业选择规则和实际运行结果，再引用这次更新作为精度依据。
+
+`num_fewshot: 5` · [改动源码: `.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8-rocm.yaml`](https://github.com/vllm-project/vllm/blob/ad1d7b40531aad1947864300a96edcfa13918985/.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8-rocm.yaml) · [完整补丁 2,472 行，59 个文件，+1034/−176](https://github.com/vllm-project/vllm/pull/71856/files)
 
 ## 补漏结论
 

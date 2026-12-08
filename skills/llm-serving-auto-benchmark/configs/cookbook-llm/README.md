@@ -16,8 +16,8 @@ Historical recipe additions (original source and GPU evidence retained):
 - `Qwen/Qwen3.6-35B-A3B-FP8`: the enabled SGLang recipe follows its current B200 single-GPU cookbook entry at the same recorded head. The other recorded heads do not expose this exact FP8 checkpoint contract, so those sections stay disabled.
 - `Qwen/Qwen3.8-27B-FP8`: the enabled SGLang section copies the public H200 single-GPU cookbook cell (`flashinfer`, FP8 KV, 0.85 static-memory fraction, 32768 prefill chunk). vLLM lists `Qwen/Qwen3.8-27B` through the existing `qwen3_5` loader, TensorRT-LLM has same-day Qwen3.8 wave-2 merges, and TokenSpeed now ships a trtllm-attention recipe, whose H200 dispatch was not verified; those sections stay disabled because this refresh did not GPU-verify a matching four-framework contract.
 
-Inkling, Unlimited OCR, Kimi K3, and DeepSeek V4 are intentionally excluded
-from the cross-framework cookbook in this refresh because their current
+The original cross-framework survey excluded Inkling, Unlimited OCR, Kimi K3,
+and DeepSeek V4 because their
 endpoint, checkpoint, or four-framework comparison contracts are not uniform
 enough for a defensible recipe. Kimi K3 is no longer an unmerged Day-0
 branch: SGLang `v0.5.17` and vLLM `v0.27.0` both shipped it, but the 2.8T
@@ -32,6 +32,89 @@ python skills/llm-serving-auto-benchmark/scripts/validate_cookbook_configs.py   
 ```
 
 With captured help files, add `--help-dir <artifact-help-dir>` to check the concrete flag names against that environment. This check only loads configs and renders candidate commands; it does not launch model servers.
+
+## Native SGLang cookbook
+
+Inspect the upstream command before allocating hardware. The reader resolves a Git
+revision once and reads the committed native JSON files. The December 8 snapshot
+has 155 checkpoint IDs and 967 deployment cells. SGLang marks 578 cells verified.
+The JSON output retains the source model, device, GPU count, environment,
+command, and exact cookbook link with its selectors.
+
+```bash
+REPO=/path/to/sglang
+REV=1e14b05c174142c087e2c88ffc2545c8e673112c
+TOOLS=skills/llm-serving-auto-benchmark/scripts
+python "$TOOLS/inspect_sglang_recipes.py" --sglang-repo "$REPO" --revision "$REV" --list-models
+python "$TOOLS/inspect_sglang_recipes.py" --sglang-repo "$REPO" --revision "$REV" \
+  --model Qwen/Qwen4-35B-A3B-FP8 --hw b300 --gpus 1 --selector strategy=mtp
+```
+
+Each result includes both `env` and `command`. A missing selection returns an
+empty cell list. By default only upstream-verified cells appear. Use
+`--status all` to inspect in-progress and unverified options such as Kimi K3.1
+on B300. Some pages label a strategy in the URL and leave the native `mode`
+field empty. Filter those with `--selector`. In the installed SGLang image,
+`sglang serve OWNER/MODEL --dry-run` performs the corresponding selection for
+the visible GPUs. Check the selected cell and environment again on that image.
+[Native CLI selection](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/cli/interactive.py)
+
+The following standalone YAML plans each select one published single-node cell.
+Their input and output lengths, concurrency points and SLA targets belong to
+this benchmark. The model's `source.cookbook_cell` records upstream verification.
+For VLMs these plans exercise the text path. Match the hardware and image to
+the cell and record the actual image digest before running.
+
+| Checkpoint family | Shipped plans |
+|---|---|
+| Qwen4 | [Qwen4-35B-A3B](qwen4-35b-a3b-bf16.yaml) · [Qwen4-35B-A3B-FP8](qwen4-35b-a3b-fp8.yaml) · [Qwen4-35B-A3B-NVFP4](qwen4-35b-a3b-nvfp4.yaml) |
+| Jais 3 | [Jais-3-7B](jais-3-7b.yaml) · [Jais-3-MoVA-36B-A4B](jais-3-mova-36b-a4b.yaml) |
+| LFM3 | [LFM3-1.7B](lfm3-1.7b.yaml) · [LFM3-VL-2B](lfm3-vl-2b.yaml) |
+| Ling 3.2 | [Ling-3.2-air](ling-3.2-air.yaml) · [Ling-3.2-flash](ling-3.2-flash.yaml) |
+| Nemotron 3.5 | [NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4](nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4.yaml) |
+| MiniMax | [MiniMax-M3.1-Flash](minimax-m3.1-flash.yaml) |
+| MiniCPM-V | [MiniCPM-V-4.7-1B](minicpm-v-4.7-1b.yaml) |
+| DeepSeek | [DeepSeek-V4.1-Flash](deepseek-v4.1-flash.yaml) |
+| Laguna | [Laguna-S-2.1](laguna-s-2.1.yaml) · [Laguna-XS-2.1](laguna-xs-2.1.yaml) |
+| Beam | [Beam-1.0-501B-A23B-FP8](beam-1.0-501b-a23b-fp8.yaml) |
+| Hy4 | [Hy4-flash-FP8](hy4-flash-fp8.yaml) · [Hy4-FP8](hy4-fp8.yaml) |
+| GLM | [GLM-5.2-FP8](glm-5.2-fp8.yaml) |
+| Step | [Step-5-Preview](step-5-preview.yaml) |
+| Muse | [Muse-Glimmer-30B](muse-glimmer-30b.yaml) |
+| Inkling | [Inkling-2-Mini](inkling-2-mini.yaml) · [Inkling-2-Small](inkling-2-small.yaml) |
+| Granite | [granite-4.2-8b](granite-4.2-8b.yaml) |
+| LongCat | [LongCat-2.0-FP8](longcat-2.0-fp8.yaml) |
+
+Print the two commands separately. First run the tokenizer download from the
+working directory used by the benchmark client. Then start the model server
+with the printed launch command. Use `benchmark.tokenizer` as the client's
+`--tokenizer` and, when present, `benchmark.served_model_name` as the request
+model ID. For Qwen4, install `tiktoken`, `blobfile` and `xgrammar` in the
+benchmark client's Python environment. Transformers loads the checkpoint's
+Python tokenizer and chat encoding. All three Qwen4 plans use the root text
+tokenizer. [Checkpoint tokenizer](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/tree/aeea6b313e3ce2b4df043194bcb0aa3a5a25ec9c)
+
+On one B300 the BF16 and FP8 plans also render TokenSpeed's published NVFP4
+KV-cache/MTP commands. Stage the tokenizer directory on the server as well
+as the client. TokenSpeed forwards the explicit engine tokenizer path to its
+gateway. Its default port is 8000. SGLang uses port 30000 and leaves KV cache
+dtype at the upstream default. Record the resolved KV formats alongside each
+result. `source.required_image` identifies the SGLang setup. For TokenSpeed
+use a build with Qwen4 and NVFP4 KV support.
+[TokenSpeed recipe](https://github.com/lightseekorg/tokenspeed/blob/8573652c428e41d8c5c735fe502534092c20108c/docs/recipes/qwen4.md) · [Tokenizer forwarding](https://github.com/lightseekorg/tokenspeed/blob/8573652c428e41d8c5c735fe502534092c20108c/python/tokenspeed/cli/serve_smg.py#L424-L443)
+
+Two plans also include a vLLM deployment on the same devices. Laguna-S-2.1
+uses TP8 on eight H200s with the Poolside parsers. Step-5-Preview uses TP4 on
+four B300s with three-token MTP and the dedicated vLLM Step-5 image. Both
+plans pin the model and tokenizer revisions. The guide's explicit four-B300
+TP layout is the basis for the Step-5 comparison.
+[Laguna-S-2.1 recipe](https://github.com/vllm-project/recipes/blob/068d1ea14ddb63cd7ba1852702e1beef0ea74e13/models/poolside/Laguna-S-2.1.yaml) · [Step-5-Preview recipe](https://github.com/vllm-project/recipes/blob/068d1ea14ddb63cd7ba1852702e1beef0ea74e13/models/stepfun-ai/Step-5-Preview.yaml)
+
+```bash
+CFG=skills/llm-serving-auto-benchmark/configs/cookbook-llm/qwen4-35b-a3b-fp8.yaml
+python "$TOOLS/validate_cookbook_configs.py" "$CFG" --print-tokenizer-commands
+python "$TOOLS/validate_cookbook_configs.py" "$CFG" --print-commands
+```
 
 ## Mistral Large 4
 

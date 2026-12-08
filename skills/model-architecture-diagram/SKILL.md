@@ -46,6 +46,9 @@ Do not copy remote image binaries into the skill. Return the indexed original UR
 For a direct match, show the original image. Good direct matches include:
 
 - DeepSeek V3/V3.2/V4, GLM-5, Kimi K2/K2.5/K3, MiniMax M2.5, Qwen3.5, Qwen3-VL, and Step 3.5 Flash from InfraTech.
+- Qwen4-35B-A3B shows ten groups of three Gated DeltaNet blocks plus sparse attention, four residual streams, and the expert router. Use the full release name for the 35B checkpoints. Qwen2.5-VL and Qwen2.5-Omni have separate vision and speech diagrams.
+- Janus and Janus-Pro have separate understanding and generation encoders. JanusFlow uses a rectified-flow image decoder. DeepSeek-VL2 shows dynamic tiling into a vision adaptor, while DeepSeek-V2 shows MLA and DeepSeekMoE.
+- Nemotron 3 Nano Omni shows audio and visual projectors feeding the hybrid MoE decoder. Specify Omni for multimodal checkpoints.
 - DeepSeek-OCR and DeepSeek-OCR 2 have separate encoder/decoder diagrams. GLM-OCR shows its layout detector, recognition model and key information extraction path.
 - Qwen3-ASR-0.6B and 1.7B share the speech recognition diagram. For word or character timestamps, query Qwen3-ForcedAligner-0.6B to see the alignment head.
 - Qwen3-Omni shows the Thinker, Talker and streaming codec decoder used by the 30B-A3B-Instruct release. Query the family or Instruct checkpoint for that figure. The Thinking and Captioner checkpoints have different outputs.

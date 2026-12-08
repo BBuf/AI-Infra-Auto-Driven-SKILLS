@@ -602,11 +602,11 @@ synthetic display tracks, not newly created or removed CUDA streams.
 | `python/sglang/kernels/ops/attention/dsv4/compress.py` | [#30315](https://github.com/sgl-project/sglang/pull/30315), [#31563](https://github.com/sgl-project/sglang/pull/31563), [#35314](https://github.com/sgl-project/sglang/pull/35314), [#37353](https://github.com/sgl-project/sglang/pull/37353), [#37413](https://github.com/sgl-project/sglang/pull/37413), [#38163](https://github.com/sgl-project/sglang/pull/38163), [#38192](https://github.com/sgl-project/sglang/pull/38192), [#39652](https://github.com/sgl-project/sglang/pull/39652), [#41019](https://github.com/sgl-project/sglang/pull/41019) |
 | `python/sglang/kernels/ops/attention/dsv4/cute_sparse_mla_h16.py` | [#36059](https://github.com/sgl-project/sglang/pull/36059) |
 | `python/sglang/kernels/ops/attention/dsv4/decode_attention_sm100.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#41020](https://github.com/sgl-project/sglang/pull/41020), [#43838](https://github.com/sgl-project/sglang/pull/43838), [#44632](https://github.com/sgl-project/sglang/pull/44632) |
-| ... | 201 more files omitted from table; all were used for git tracing. |
+| ... | 202 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1a4459760000](https://github.com/sgl-project/sglang/commit/1a4459760000d4858b097537cd64127289f4f25b) on 2026-12-07
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
 - Git-traced PRs: 540
 - Extra PRs preserved from existing docs: 94
 - Total PRs in this document: 634

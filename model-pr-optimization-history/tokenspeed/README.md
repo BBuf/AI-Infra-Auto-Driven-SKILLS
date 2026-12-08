@@ -1,6 +1,6 @@
 # TokenSpeed Model PR Optimization History
 
-Refresh: `2026-12-07`. Source head: `lightseekorg/tokenspeed@43493ad44cd7ae7246d04e2bff9548f9c23250df`.
+Refresh: `2026-12-08`. Source head: `lightseekorg/tokenspeed@8573652c428e41d8c5c735fe502534092c20108c`.
 
 Current model families:
 
@@ -22,6 +22,7 @@ Current model families:
 - [Qwen VLM/Omni/ASR](qwen-vlm-omni-asr/README.en.md) · [中文](qwen-vlm-omni-asr/README.zh.md)
 - [Qwen3 Core](qwen3-core/README.en.md) · [中文](qwen3-core/README.zh.md)
 - [Qwen3.5](qwen35/README.en.md) · [中文](qwen35/README.zh.md)
+- [Qwen4-35B-A3B release and serving protocols](qwen4/README.en.md) · [中文](qwen4/README.zh.md)
 - [Qwen4-Exp (Qwen3.8-Flash-Next)](qwen4-exp/README.en.md) · [中文](qwen4-exp/README.zh.md)
 
 The [open PR watch](../open-pr-watch.md) lists proposals awaiting merge. Use the timeline in each dossier to find landed changes.

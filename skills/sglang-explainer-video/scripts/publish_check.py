@@ -33,12 +33,14 @@ import math
 import re
 import subprocess
 import sys
+from html.parser import HTMLParser
+from pathlib import Path
 
 STATUS = re.compile(
     r"\b(OPEN|MERGED|DRAFT)\b|已合并|未合并|待合并|已合入|还没合|review 中|待 review"
 )
 HASH_DIGIT = re.compile(r"#\s*\d")
-AI_VOICE = re.compile(r"AI\s*语音合成|AI\s*配音")
+AI_VOICE = re.compile(r"AI\s*语音合成|AI\s*配音|配音是\s*AI\s*合成的")
 SOURCE_LINK = re.compile(r"github\.com/sgl-project/[\w.-]+/(blob|tree)/\S+")
 DOCS_LINK = re.compile(r"cookbook\.sglang\.io|docs\.sglang\.io/\S+")
 
@@ -91,6 +93,83 @@ def names_model(text, model):
     return squash(model) in squash(text)
 
 
+class ProjectTiming(HTMLParser):
+    """Read the declared runtime and voice mounts from an assembled HyperFrames index."""
+
+    def __init__(self):
+        super().__init__()
+        self.picture = None
+        self.voices = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        main = attrs.get("data-composition-id") == "main"
+        voice = tag == "audio" and (attrs.get("id") or "").endswith("-voice")
+        if not (main or voice):
+            return
+        start = float(attrs.get("data-start", "0"))
+        duration = float(attrs["data-duration"])
+        if not (math.isfinite(start) and math.isfinite(duration) and duration > 0):
+            raise ValueError("invalid timing in the project index")
+        span = (start, start + duration)
+        if main:
+            self.picture = span
+        else:
+            self.voices.append(span)
+
+
+def stream_covers(stream, span, origin):
+    """MP4 track bounds can differ from the duration of the container."""
+    try:
+        start = float(stream["start_time"]) - origin
+        end = start + float(stream["duration"])
+    except (KeyError, TypeError, ValueError):
+        return False
+    # Allow one frame of timestamp rounding on a 24 fps export.
+    return (
+        math.isfinite(start)
+        and math.isfinite(end)
+        and end > start
+        and start <= span[0] + 1 / 24
+        and end >= span[1] - 1 / 24
+    )
+
+
+def check_project(project, metadata, check):
+    plan = ProjectTiming()
+    try:
+        plan.feed((Path(project) / "index.html").read_text(encoding="utf-8"))
+        plan.close()
+        origin = float(metadata["format"].get("start_time", 0))
+        if not plan.picture:
+            raise ValueError("missing timed main composition")
+    except (OSError, KeyError, TypeError, ValueError) as exc:
+        check(False, f"cannot check rendered project timing: {exc}")
+        return
+    required = {"video": plan.picture}
+    if plan.voices:
+        required["audio"] = (
+            min(a for a, _ in plan.voices),
+            max(b for _, b in plan.voices),
+        )
+    for kind, span in required.items():
+        candidates = [
+            stream
+            for stream in metadata.get("streams", [])
+            if stream.get("codec_type") == kind
+            and not stream.get("disposition", {}).get("attached_pic")
+        ]
+        if candidates:
+            playback = next(
+                (s for s in candidates if s.get("disposition", {}).get("default")),
+                candidates[0],
+            )
+            check(
+                stream_covers(playback, span, origin),
+                f"default {kind} track covers the project interval {span[0]:.3f}–{span[1]:.3f} s",
+            )
+
+
 def probe(path):
     """Read container duration and the streams actually muxed into this file."""
     result = subprocess.run(
@@ -99,7 +178,7 @@ def probe(path):
             "-v",
             "error",
             "-show_entries",
-            "format=duration:stream=codec_type,width,height:stream_disposition=attached_pic",
+            "format=duration,start_time:stream=codec_type,width,height,start_time,duration:stream_disposition=attached_pic,default",
             "-of",
             "json",
             "-i",
@@ -117,6 +196,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument(
         "--video", required=True, help="the file you will pick in the dialog"
+    )
+    ap.add_argument(
+        "--project",
+        help="check picture and narration track coverage against this assembled index",
     )
     ap.add_argument("--render", help="the render you mean to publish")
     ap.add_argument("--cover", help="the 4:3 cover for both sites")
@@ -147,13 +230,18 @@ def main():
         any(s["codec_type"] == "audio" for s in streams),
         "export contains an audio stream",
     )
-    dur = float(video.get("format", {}).get("duration", 0))
+    try:
+        dur = float(video.get("format", {}).get("duration", 0))
+    except (TypeError, ValueError):
+        dur = 0
     if math.isfinite(dur) and dur > 0:
         print(
             f"  · video {a.video}: {dur:.1f} s ({int(dur // 60)}:{int(dur % 60):02d})"
         )
     else:
         check(False, f"missing or invalid video duration in {a.video}")
+    if a.project:
+        check_project(a.project, video, check)
     if a.render:
         check(
             filecmp.cmp(a.video, a.render, shallow=False), f"same bytes as {a.render}"

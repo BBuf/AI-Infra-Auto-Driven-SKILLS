@@ -80,15 +80,15 @@
 | `python/sglang/kernels/ops/layernorm/inkling2_rms_norm.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524) |
 | `python/sglang/kernels/ops/mamba/inkling2_sconv.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524), [#52728](https://github.com/sgl-project/sglang/pull/52728), [#53369](https://github.com/sgl-project/sglang/pull/53369) |
 | `python/sglang/kernels/ops/mamba/inkling_sconv.py` | no retained PR matched this path |
+| `python/sglang/kernels/ops/mamba/inkling_sconv_triton.py` | no retained PR matched this path |
 | `python/sglang/kernels/ops/moe/inkling2_experts_gluon.py` | [#52727](https://github.com/sgl-project/sglang/pull/52727) |
 | `python/sglang/kernels/ops/moe/inkling2_experts_hip.py` | [#52727](https://github.com/sgl-project/sglang/pull/52727), [#52751](https://github.com/sgl-project/sglang/pull/52751), [#54044](https://github.com/sgl-project/sglang/pull/54044) |
 | `python/sglang/kernels/ops/moe/inkling2_experts_sm120.py` | [#51926](https://github.com/sgl-project/sglang/pull/51926) |
-| `python/sglang/kernels/ops/moe/inkling2_experts_sm90.py` | [#51302](https://github.com/sgl-project/sglang/pull/51302), [#52727](https://github.com/sgl-project/sglang/pull/52727) |
 | ... | 110 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56) on 2026-12-07
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
 - Git-traced PRs: 71
 - Extra PRs preserved from existing docs: 1
 - Total PRs in this document: 72

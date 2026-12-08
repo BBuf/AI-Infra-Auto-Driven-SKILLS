@@ -38,8 +38,9 @@
 | `python/sglang/srt/configs/glm5_next.py` | [#36507](https://github.com/sgl-project/sglang/pull/36507), [#42044](https://github.com/sgl-project/sglang/pull/42044), [#44093](https://github.com/sgl-project/sglang/pull/44093), [#44098](https://github.com/sgl-project/sglang/pull/44098) |
 | `python/sglang/srt/hardware_backend/npu/modules/glm5_next_processor.py` | [#43305](https://github.com/sgl-project/sglang/pull/43305) |
 | `python/sglang/srt/hf_transformers/common.py` | [#53518](https://github.com/sgl-project/sglang/pull/53518) |
-| `python/sglang/srt/models/glm5_next.py` | [#36507](https://github.com/sgl-project/sglang/pull/36507), [#38546](https://github.com/sgl-project/sglang/pull/38546), [#38621](https://github.com/sgl-project/sglang/pull/38621), [#39200](https://github.com/sgl-project/sglang/pull/39200), [#39273](https://github.com/sgl-project/sglang/pull/39273), [#39688](https://github.com/sgl-project/sglang/pull/39688), [#39720](https://github.com/sgl-project/sglang/pull/39720), [#40466](https://github.com/sgl-project/sglang/pull/40466), [#41161](https://github.com/sgl-project/sglang/pull/41161), [#41198](https://github.com/sgl-project/sglang/pull/41198), [#41870](https://github.com/sgl-project/sglang/pull/41870), [#42044](https://github.com/sgl-project/sglang/pull/42044), ... (19 total) |
+| `python/sglang/srt/models/glm5_next.py` | [#36507](https://github.com/sgl-project/sglang/pull/36507), [#38546](https://github.com/sgl-project/sglang/pull/38546), [#38621](https://github.com/sgl-project/sglang/pull/38621), [#39200](https://github.com/sgl-project/sglang/pull/39200), [#39273](https://github.com/sgl-project/sglang/pull/39273), [#39688](https://github.com/sgl-project/sglang/pull/39688), [#39720](https://github.com/sgl-project/sglang/pull/39720), [#40466](https://github.com/sgl-project/sglang/pull/40466), [#41161](https://github.com/sgl-project/sglang/pull/41161), [#41198](https://github.com/sgl-project/sglang/pull/41198), [#41870](https://github.com/sgl-project/sglang/pull/41870), [#42044](https://github.com/sgl-project/sglang/pull/42044), ... (20 total) |
 | `python/sglang/srt/models/glm5_next_nextn.py` | [#36507](https://github.com/sgl-project/sglang/pull/36507), [#39779](https://github.com/sgl-project/sglang/pull/39779), [#42044](https://github.com/sgl-project/sglang/pull/42044), [#43305](https://github.com/sgl-project/sglang/pull/43305) |
+| `python/sglang/srt/multimodal/exact_gpu_image_preprocess.py` | [#55648](https://github.com/sgl-project/sglang/pull/55648) |
 | `python/sglang/srt/parser/glm53_chat_template.py` | [#45154](https://github.com/sgl-project/sglang/pull/45154) |
 | `python/sglang/test/glm53_flash_common.py` | [#44892](https://github.com/sgl-project/sglang/pull/44892) |
 | `rust/sglang-processor/src/render/models/glm53.rs` | [#43625](https://github.com/sgl-project/sglang/pull/43625) |
@@ -83,15 +84,14 @@
 | `test/registered/e2e/models/test_glm53_cp_moe_fp8_transport.py` | 未匹配到收录的 PR |
 | `test/registered/e2e/models/test_glm53_flash_b200.py` | [#40862](https://github.com/sgl-project/sglang/pull/40862), [#42845](https://github.com/sgl-project/sglang/pull/42845), [#43774](https://github.com/sgl-project/sglang/pull/43774), [#43975](https://github.com/sgl-project/sglang/pull/43975) |
 | `test/registered/e2e/models/test_glm53_flash_b200_high_throughput.py` | 未匹配到收录的 PR |
-| `test/registered/e2e/models/test_glm53_flash_h200_high_throughput.py` | [#44892](https://github.com/sgl-project/sglang/pull/44892) |
-| ... | 23 more files omitted from table; all were used for git tracing. |
+| ... | 25 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
-- git 追溯 PR 数: 124
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
+- git 追溯 PR 数: 126
 - 原文档显式引用补充 PR 数: 56
-- 当前文档总 PR 数: 180
+- 当前文档总 PR 数: 182
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -279,6 +279,8 @@
 | 2026-12-07 | [#45862](https://github.com/sgl-project/sglang/pull/45862) | merged | [Perf] [NVIDIA] gemm: Add W8A16 small-M GEMM for GLM-5.2 block-FP8 decode projections | `test/registered/kernels/ops/gemm/test_dsv3_fused_a_gemm.py`, `test/registered/kernels/benchmark/gemm/bench_dsv3_fused_a_gemm.py`, `python/sglang/kernels/ops/gemm/dsv3_fused_a_gemm.py` |
 | 2026-12-07 | [#53533](https://github.com/sgl-project/sglang/pull/53533) | merged | [Test] [NPU] deepseek_v4/glm5_3: enable breakable prefill graph in accuracy cases | `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_16p_gpqa.py` |
 | 2026-12-07 | [#55321](https://github.com/sgl-project/sglang/pull/55321) | merged | [Test] [NPU] glm5.3-flash: add the W8A8 1P1D 16P perf and accuracy cases | `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py`, `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py` |
+| 2026-12-07 | [#46426](https://github.com/sgl-project/sglang/pull/46426) | merged | [Perf] [NVIDIA] GLM-5.3-Flash: Add opt-in FP8 for the BF16 KDA projections | `python/sglang/srt/models/glm5_next.py`, `test/registered/unit/models/test_glm5_next_bfg_fusion.py`, `test/registered/kernels/ops/gemm/test_glm53_kda_fp8_projection.py` |
+| 2026-12-07 | [#55648](https://github.com/sgl-project/sglang/pull/55648) | merged | [Fix] mm: Make GLM-4.1V/4.5V/4.6V and GLM-5.3-Flash GPU image preprocessing bit-exact | `python/sglang/srt/multimodal/exact_gpu_image_preprocess.py`, `test/registered/unit/multimodal/test_exact_gpu_image_preprocess.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -6259,6 +6261,22 @@ diff -- test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_
 - 提取文件（未人工审阅）:
   - tests: `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py` added +312/-0; `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py` added +252/-0
 - 验证与风险: 选中的变更文件包含测试 `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py`, `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #46426 - [Perf] [NVIDIA] GLM-5.3-Flash: Add opt-in FP8 for the BF16 KDA projections
+
+- 状态/时间: merged / 2026-12-07T08:19:10Z
+
+GLM-5.3-Flash 检查点中的 KDA 投影原为 BF16。新的可选路径加载时量化指定权重、逐 token 量化激活，并分别检查融合输入投影与输出投影的适用性。应结合启用模块列表、量化比例和实际 GEMM 形状，对照原 BF16 logits。
+
+`_KdaFp8Config(is_checkpoint_fp8_serialized=False) if fp8_modules else None` · [改动源码: `python/sglang/srt/models/glm5_next.py`](https://github.com/sgl-project/sglang/blob/70a4db899aa7dd9293146cb6898aaddfee0b6db4/python/sglang/srt/models/glm5_next.py) · [完整补丁 2,157 行，17 个文件，+1954/−2](https://github.com/sgl-project/sglang/pull/46426/files)
+
+### PR #55648 - [Fix] mm: Make GLM-4.1V/4.5V/4.6V and GLM-5.3-Flash GPU image preprocessing bit-exact
+
+- 状态/时间: merged / 2026-12-07T18:50:09Z
+
+GLM 与 Qwen 视觉处理器改用共用的 CUDA 图像处理路径，复现 CPU 的 uint8 缩放并利用基准处理器生成的表输出归一化像素。未覆盖的格式和采样模式会回落 CPU。先逐元素对齐图像 patch 张量，再测完整模型输出。
+
+`reason = _cpu_fallback_reason(images, kwargs, reads_size=reads_size)` · [改动源码: `python/sglang/srt/multimodal/exact_gpu_image_preprocess.py`](https://github.com/sgl-project/sglang/blob/91c1c89e03141d602cc0e50a66d7857b4ed410d3/python/sglang/srt/multimodal/exact_gpu_image_preprocess.py) · [完整补丁 3,214 行，22 个文件，+1282/−1110](https://github.com/sgl-project/sglang/pull/55648/files)
 
 ## 补漏结论
 

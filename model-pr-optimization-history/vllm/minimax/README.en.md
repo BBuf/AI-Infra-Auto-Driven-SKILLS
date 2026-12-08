@@ -8,7 +8,7 @@
 | `recipes/models/MiniMaxAI/MiniMax-M2.5.yaml` | no retained PR matched this path |
 | `recipes/models/MiniMaxAI/MiniMax-M2.7.yaml` | no retained PR matched this path |
 | `recipes/models/MiniMaxAI/MiniMax-M2.yaml` | no retained PR matched this path |
-| `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml` | [#63236](https://github.com/vllm-project/vllm/pull/63236), [#63244](https://github.com/vllm-project/vllm/pull/63244), [#63257](https://github.com/vllm-project/vllm/pull/63257), [#63428](https://github.com/vllm-project/vllm/pull/63428), [#64108](https://github.com/vllm-project/vllm/pull/64108), [#64283](https://github.com/vllm-project/vllm/pull/64283), [#64284](https://github.com/vllm-project/vllm/pull/64284), [#64805](https://github.com/vllm-project/vllm/pull/64805), [#64821](https://github.com/vllm-project/vllm/pull/64821), [#64909](https://github.com/vllm-project/vllm/pull/64909), [#64910](https://github.com/vllm-project/vllm/pull/64910), [#65258](https://github.com/vllm-project/vllm/pull/65258), ... (25 total) |
+| `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml` | [#63236](https://github.com/vllm-project/vllm/pull/63236), [#63244](https://github.com/vllm-project/vllm/pull/63244), [#63257](https://github.com/vllm-project/vllm/pull/63257), [#63428](https://github.com/vllm-project/vllm/pull/63428), [#64108](https://github.com/vllm-project/vllm/pull/64108), [#64283](https://github.com/vllm-project/vllm/pull/64283), [#64284](https://github.com/vllm-project/vllm/pull/64284), [#64805](https://github.com/vllm-project/vllm/pull/64805), [#64821](https://github.com/vllm-project/vllm/pull/64821), [#64909](https://github.com/vllm-project/vllm/pull/64909), [#64910](https://github.com/vllm-project/vllm/pull/64910), [#65258](https://github.com/vllm-project/vllm/pull/65258), ... (26 total) |
 | `recipes/models/MiniMaxAI/MiniMax-M3.yaml` | [#62543](https://github.com/vllm-project/vllm/pull/62543), [#63163](https://github.com/vllm-project/vllm/pull/63163), [#63391](https://github.com/vllm-project/vllm/pull/63391), [#63394](https://github.com/vllm-project/vllm/pull/63394), [#63395](https://github.com/vllm-project/vllm/pull/63395), [#63407](https://github.com/vllm-project/vllm/pull/63407), [#63534](https://github.com/vllm-project/vllm/pull/63534), [#63868](https://github.com/vllm-project/vllm/pull/63868), [#64114](https://github.com/vllm-project/vllm/pull/64114) |
 | `rust/src/chat/tests/grammar_replay/MiniMax-M2.5.json` | no retained PR matched this path |
 | `rust/src/chat/tests/grammar_replay/MiniMax-M2.5.txt` | no retained PR matched this path |
@@ -72,14 +72,14 @@
 | `vllm/models/minimax_m3/amd/glue/carry.py` | no retained PR matched this path |
 | `vllm/models/minimax_m3/amd/glue/decode.py` | no retained PR matched this path |
 | `vllm/models/minimax_m3/amd/glue/kernel.py` | no retained PR matched this path |
-| `vllm/models/minimax_m3/amd/glue/runtime.py` | [#67039](https://github.com/vllm-project/vllm/pull/67039) |
+| `vllm/models/minimax_m3/amd/glue/runtime.py` | [#67039](https://github.com/vllm-project/vllm/pull/67039), [#72521](https://github.com/vllm-project/vllm/pull/72521) |
 | `vllm/models/minimax_m3/amd/glue/shared.py` | [#68454](https://github.com/vllm-project/vllm/pull/68454) |
 | `vllm/models/minimax_m3/amd/glue/sp.py` | [#67039](https://github.com/vllm-project/vllm/pull/67039) |
 | `vllm/models/minimax_m3/amd/indexer_context_parallel.py` | [#57832](https://github.com/vllm-project/vllm/pull/57832), [#61813](https://github.com/vllm-project/vllm/pull/61813) |
 | `vllm/models/minimax_m3/amd/indexer_cp.py` | [#57909](https://github.com/vllm-project/vllm/pull/57909) |
 | `vllm/models/minimax_m3/amd/indexer_msa.py` | [#57909](https://github.com/vllm-project/vllm/pull/57909), [#61813](https://github.com/vllm-project/vllm/pull/61813), [#64448](https://github.com/vllm-project/vllm/pull/64448), [#66934](https://github.com/vllm-project/vllm/pull/66934) |
 | `vllm/models/minimax_m3/amd/indexer_nvfp4.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111), [#64448](https://github.com/vllm-project/vllm/pull/64448), [#65432](https://github.com/vllm-project/vllm/pull/65432), [#66934](https://github.com/vllm-project/vllm/pull/66934) |
-| `vllm/models/minimax_m3/amd/model.py` | [#45381](https://github.com/vllm-project/vllm/pull/45381), [#45810](https://github.com/vllm-project/vllm/pull/45810), [#45892](https://github.com/vllm-project/vllm/pull/45892), [#45896](https://github.com/vllm-project/vllm/pull/45896), [#46419](https://github.com/vllm-project/vllm/pull/46419), [#46474](https://github.com/vllm-project/vllm/pull/46474), [#46545](https://github.com/vllm-project/vllm/pull/46545), [#47269](https://github.com/vllm-project/vllm/pull/47269), [#47287](https://github.com/vllm-project/vllm/pull/47287), [#52664](https://github.com/vllm-project/vllm/pull/52664), [#52849](https://github.com/vllm-project/vllm/pull/52849), [#54535](https://github.com/vllm-project/vllm/pull/54535), ... (30 total) |
+| `vllm/models/minimax_m3/amd/model.py` | [#45381](https://github.com/vllm-project/vllm/pull/45381), [#45810](https://github.com/vllm-project/vllm/pull/45810), [#45892](https://github.com/vllm-project/vllm/pull/45892), [#45896](https://github.com/vllm-project/vllm/pull/45896), [#46419](https://github.com/vllm-project/vllm/pull/46419), [#46474](https://github.com/vllm-project/vllm/pull/46474), [#46545](https://github.com/vllm-project/vllm/pull/46545), [#47269](https://github.com/vllm-project/vllm/pull/47269), [#47287](https://github.com/vllm-project/vllm/pull/47287), [#52664](https://github.com/vllm-project/vllm/pull/52664), [#52849](https://github.com/vllm-project/vllm/pull/52849), [#54535](https://github.com/vllm-project/vllm/pull/54535), ... (31 total) |
 | `vllm/models/minimax_m3/amd/model_state.py` | [#62712](https://github.com/vllm-project/vllm/pull/62712) |
 | `vllm/models/minimax_m3/amd/mono/__init__.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111), [#66184](https://github.com/vllm-project/vllm/pull/66184) |
 | `vllm/models/minimax_m3/amd/mono/config.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111), [#69734](https://github.com/vllm-project/vllm/pull/69734) |
@@ -88,10 +88,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
-- Git-traced PRs: 161
+- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
+- Git-traced PRs: 164
 - Extra PRs preserved from existing docs: 23
-- Total PRs in this document: 184
+- Total PRs in this document: 187
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -283,6 +283,9 @@
 | 2026-12-04 | [#69734](https://github.com/vllm-project/vllm/pull/69734) | merged | [ROCm][Perf][MiniMax-M3.1] Mono decode over the NVFP4 K/V and index caches | `vllm/models/minimax_m3/amd/mono/kernels/nvfp4.py`, `vllm/models/minimax_m3/amd/mono/kernels/pre_attn.py`, `vllm/models/minimax_m3/amd/mono/runner.py` |
 | 2026-12-05 | [#71959](https://github.com/vllm-project/vllm/pull/71959) | merged | [Bugfix] Honor --disable-custom-all-reduce in MiniMax fused MoE finalize | `tests/models/minimax_m3/test_finalize_allreduce_norm.py`, `vllm/models/minimax_m3/nvidia/ops/finalize_allreduce_norm.py` |
 | 2026-12-06 | [#71808](https://github.com/vllm-project/vllm/pull/71808) | merged | [Recipe][ROCm] MiniMax-M3.1-Flash: MI355X PD with native NVFP4 MoE decode | `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml` |
+| 2026-12-07 | [#72521](https://github.com/vllm-project/vllm/pull/72521) | merged | [Bugfix][ROCm][MiniMax-M3] Turn the glue paths off for packed MXFP4 shared experts | `vllm/models/minimax_m3/amd/glue/runtime.py` |
+| 2026-12-08 | [#70882](https://github.com/vllm-project/vllm/pull/70882) | merged | [ROCm] Support `nvfp4_per_token` quantization on MI350, used by default for `MiniMaxAI/MiniMaxM3.1-Flash` | `vllm/models/minimax_m3/amd/model.py`, `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml` |
+| 2026-12-08 | [#72131](https://github.com/vllm-project/vllm/pull/72131) | merged | [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5 | `vllm/models/minimax_m3/nvidia/model.py`, `vllm/models/step5/nvidia/model.py`, `vllm/models/deepseek_v32/nvidia/model.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -6493,38 +6496,6 @@ or vllm_config.parallel_config.disable_custom_all_reduce
 
 The third file is tests/models/minimax_m3/test_finalize_allreduce_norm.py. It mocks multicast availability, TP=4 and a supported GPU, then asserts that explicitly disabling custom all-reduce rejects the fused path. A live suspend/resume test needs a supported multi-GPU deployment.
 
-## PR #71959 - [Bugfix] Honor --disable-custom-all-reduce in MiniMax fused MoE finalize
-
-- Link: https://github.com/vllm-project/vllm/pull/71959
-- Status/date: merged / 2026-12-05
-- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/minimax_m3/test_finalize_allreduce_norm.py`, `vllm/models/minimax_m3/nvidia/ops/finalize_allreduce_norm.py`; associated commits `f5a4f7dd22f8`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +43/-1, 59 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `tests/models/minimax_m3/test_finalize_allreduce_norm.py` added +39/-0 (39 lines); hunks: -0,0 +1,39; symbols: test_disabled_custom_all_reduce_skips_fused_finalize, touching `test_disabled_custom_all_reduce_skips_fused_finalize`; `vllm/models/minimax_m3/nvidia/ops/finalize_allreduce_norm.py` modified +1/-0 (1 lines); hunks: -736,6 +736,7 @@ def supports_fused_moe_finalize(vllm_config: VllmConfig) ->...; symbols: supports_fused_moe_finalize, touching `supports_fused_moe_finalize`.
-- Code diff details:
-  - `tests/models/minimax_m3/test_finalize_allreduce_norm.py` added +39/-0 (39 lines); hunks: -0,0 +1,39; symbols: test_disabled_custom_all_reduce_skips_fused_finalize
-  - `vllm/models/minimax_m3/nvidia/ops/finalize_allreduce_norm.py` modified +1/-0 (1 lines); hunks: -736,6 +736,7 @@ def supports_fused_moe_finalize(vllm_config: VllmConfig) ->...; symbols: supports_fused_moe_finalize
-- Key code excerpts:
-
-```diff
-diff -- tests/models/minimax_m3/test_finalize_allreduce_norm.py
-@@ -0,0 +1,39 @@
-+# SPDX-License-Identifier: Apache-2.0
-+# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
-+import pytest
-+import torch
-+from transformers import LlamaConfig
-+from tests.single_rank_group import SingleRankGroup
-diff -- vllm/models/minimax_m3/nvidia/ops/finalize_allreduce_norm.py
-@@ -736,6 +736,7 @@ def supports_fused_moe_finalize(vllm_config: VllmConfig) -> bool:
-+        or vllm_config.parallel_config.disable_custom_all_reduce
-```
-
-- Extracted files (not manually reviewed):
-  - tests: `tests/models/minimax_m3/test_finalize_allreduce_norm.py` added +39/-0
-  - runtime: `vllm/models/minimax_m3/nvidia/ops/finalize_allreduce_norm.py` modified +1/-0
-- Risk and verification: The selected diff files include tests in `tests/models/minimax_m3/test_finalize_allreduce_norm.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #71808 - [Recipe][ROCm] MiniMax-M3.1-Flash: MI355X PD with native NVFP4 MoE decode
 
 - Link: https://github.com/vllm-project/vllm/pull/71808
@@ -6544,6 +6515,30 @@ No textual patch was returned by GitHub for the selected changed files.
 - Extracted files (not manually reviewed):
   - docs: `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml` modified +62/-3
 - Risk and verification: The matched documentation or recipe is in `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #72521 - [Bugfix][ROCm][MiniMax-M3] Turn the glue paths off for packed MXFP4 shared experts
+
+- Status/date: merged / 2026-12-07T21:23:16Z
+
+The AMD shared-expert fast path treated a one-byte weight tensor as one byte per logical input. MXFP4 packs two values into each byte. Check the physical last dimension against the partition input width as well as element size and scale, then fall back for packed weights. Exercise packed MXFP4 and ordinary byte-width shared experts with the same routed input.
+
+`or lin.weight.shape[-1] != lin.input_size_per_partition` · [Changed source: `vllm/models/minimax_m3/amd/glue/runtime.py`](https://github.com/vllm-project/vllm/blob/33b69769d0bdad2d5204432302725057734842c6/vllm/models/minimax_m3/amd/glue/runtime.py) · [Full patch, 18 lines, 1 files, +5/−2](https://github.com/vllm-project/vllm/pull/72521/files)
+
+### PR #70882 - [ROCm] Support `nvfp4_per_token` quantization on MI350, used by default for `MiniMaxAI/MiniMaxM3.1-Flash`
+
+- Status/date: merged / 2026-12-08T00:02:17Z
+
+MiniMax M3.1-Flash can request per-token NVFP4 on MI350. The ROCm path includes quantize/dequantize emulation and separately tuned MoE configurations, with coverage for zero rows and scale shapes. Check packed weights, scale broadcasting and dense/shared/routed expert output. Emulation throughput is specific to this backend and hardware.
+
+`return ref_nvfp4_quant_dequant(x, global_scale, block_size=16)` · [Changed source: `vllm/model_executor/layers/quantization/utils/nvfp4_emulation_utils.py`](https://github.com/vllm-project/vllm/blob/353cd1da892febb63331415c4c1f1acc1e4aa654/vllm/model_executor/layers/quantization/utils/nvfp4_emulation_utils.py) · [Full patch, 2,202 lines, 19 files, +1423/−220](https://github.com/vllm-project/vllm/pull/70882/files)
+
+### PR #72131 - [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5
+
+- Status/date: merged / 2026-12-08T01:25:01Z
+
+With pipeline and sequence parallelism together, later PP stages could process residuals with the wrong row ownership. The NVIDIA implementations now handle shard creation at the appropriate stages, size intermediates accordingly and gather at final boundaries, including auxiliary hidden taps. Compare PP/TP output on padded token counts and with speculative taps enabled.
+
+`packed = sp_all_gather(torch.cat(aux_hidden_states, dim=-1))` · [Changed source: `vllm/models/minimax_m3/nvidia/model.py`](https://github.com/vllm-project/vllm/blob/52c991bb36283d6303f00d8cbea034c57d0eb0ab/vllm/models/minimax_m3/nvidia/model.py) · [Full patch, 382 lines, 6 files, +73/−54](https://github.com/vllm-project/vllm/pull/72131/files)
 
 ## Gap-Closure Notes
 

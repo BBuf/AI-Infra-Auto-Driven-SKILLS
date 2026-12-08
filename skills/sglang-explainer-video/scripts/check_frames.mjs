@@ -17,7 +17,13 @@ const LINKS = [
   ["a source link (github.com/sgl-project/<repo>/blob|tree/…)", /^github\.com\/sgl-project\/[\w.-]+\/(blob|tree)\/\S+$/],
   ["a cookbook or docs page (cookbook.sglang.io, docs.sglang.io/…)", /^(cookbook\.sglang\.io(\/\S*)?|docs\.sglang\.io\/\S+)$/],
 ];
-const frames = readdirSync(dir).filter((n) => n.endsWith(".html")).sort();
+const frames = readdirSync(dir)
+  .filter((n) => n.endsWith(".html"))
+  .sort((a, b) => a.localeCompare(b, "en", { numeric: true }));
+if (!frames.length) {
+  console.error(`No frames under ${dir}`);
+  process.exit(1);
+}
 let ending = frames.at(-1);
 const storyboard = join(proj, "STORYBOARD.md");
 if (existsSync(storyboard)) {

@@ -21,6 +21,8 @@ For an external prompt template, record its repository, path and commit.
 | Weights | `{{PUBLIC_WEIGHT_ID}}` | Revision `{{MODEL_REVISION}}` | `{{WEIGHT_STATUS}}` |
 | Cookbook | `{{PUBLIC_COOKBOOK_URL}}` | Commands target `{{SGLANG_SHA}}` | `{{COOKBOOK_STATUS}}` |
 
+For a verified container, enter the pull reference as `registry/repository[:tag]@sha256:…` and set Verified to `yes`. Record the tested OS/architecture for a multi-platform index. Use `pending` for a published tag whose digest or run still needs verification.
+
 ## Limitations
 
 - Supported hardware: `{{SUPPORTED_HARDWARE}}`

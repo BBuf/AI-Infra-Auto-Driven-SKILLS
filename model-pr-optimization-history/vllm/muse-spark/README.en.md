@@ -6,7 +6,7 @@
 | --- | --- |
 | `benchmarks/kernels/benchmark_muse_spark_qknorm_rope_kv_insert.py` | [#61879](https://github.com/vllm-project/vllm/pull/61879), [#62132](https://github.com/vllm-project/vllm/pull/62132), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
 | `recipes/models/meta-models/Muse-Spark-Open-816B-A42B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#63440](https://github.com/vllm-project/vllm/pull/63440), [#66203](https://github.com/vllm-project/vllm/pull/66203), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#67269](https://github.com/vllm-project/vllm/pull/67269), [#68110](https://github.com/vllm-project/vllm/pull/68110) |
-| `rust/src/chat/src/multimodal/models/muse_spark.rs` | [#59854](https://github.com/vllm-project/vllm/pull/59854), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#63651](https://github.com/vllm-project/vllm/pull/63651), [#63661](https://github.com/vllm-project/vllm/pull/63661), [#66334](https://github.com/vllm-project/vllm/pull/66334), [#67670](https://github.com/vllm-project/vllm/pull/67670) |
+| `rust/src/chat/src/multimodal/models/muse_spark.rs` | [#59854](https://github.com/vllm-project/vllm/pull/59854), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#63651](https://github.com/vllm-project/vllm/pull/63651), [#63661](https://github.com/vllm-project/vllm/pull/63661), [#66334](https://github.com/vllm-project/vllm/pull/66334), [#67670](https://github.com/vllm-project/vllm/pull/67670), [#72174](https://github.com/vllm-project/vllm/pull/72174) |
 | `rust/src/chat/src/multimodal/models/muse_spark/audio.rs` | [#59854](https://github.com/vllm-project/vllm/pull/59854), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#66334](https://github.com/vllm-project/vllm/pull/66334) |
 | `rust/src/chat/src/multimodal/models/muse_spark/processor.rs` | [#59854](https://github.com/vllm-project/vllm/pull/59854), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#66334](https://github.com/vllm-project/vllm/pull/66334), [#67670](https://github.com/vllm-project/vllm/pull/67670) |
 | `rust/src/chat/src/multimodal/models/muse_spark/resample.rs` | [#62622](https://github.com/vllm-project/vllm/pull/62622) |
@@ -23,8 +23,8 @@
 | `tests/kernels/moe/test_muse_spark_moe_finalize.py` | [#61879](https://github.com/vllm-project/vllm/pull/61879), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#66334](https://github.com/vllm-project/vllm/pull/66334), [#71117](https://github.com/vllm-project/vllm/pull/71117) |
 | `tests/kernels/moe/test_muse_spark_rocm_bf16_moe.py` | [#61879](https://github.com/vllm-project/vllm/pull/61879), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#63085](https://github.com/vllm-project/vllm/pull/63085), [#63204](https://github.com/vllm-project/vllm/pull/63204), [#63729](https://github.com/vllm-project/vllm/pull/63729), [#65517](https://github.com/vllm-project/vllm/pull/65517), [#66334](https://github.com/vllm-project/vllm/pull/66334), [#67191](https://github.com/vllm-project/vllm/pull/67191), [#67380](https://github.com/vllm-project/vllm/pull/67380), [#67392](https://github.com/vllm-project/vllm/pull/67392) |
 | `tests/kernels/moe/test_muse_spark_router.py` | [#61879](https://github.com/vllm-project/vllm/pull/61879), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#64553](https://github.com/vllm-project/vllm/pull/64553), [#64955](https://github.com/vllm-project/vllm/pull/64955), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#66334](https://github.com/vllm-project/vllm/pull/66334), [#67380](https://github.com/vllm-project/vllm/pull/67380) |
-| `tests/kernels/moe/test_muse_spark_trtllm_moe.py` | [#61879](https://github.com/vllm-project/vllm/pull/61879), [#64525](https://github.com/vllm-project/vllm/pull/64525), [#64552](https://github.com/vllm-project/vllm/pull/64552), [#64638](https://github.com/vllm-project/vllm/pull/64638), [#64692](https://github.com/vllm-project/vllm/pull/64692), [#66334](https://github.com/vllm-project/vllm/pull/66334) |
-| `tests/kernels/test_fused_muse_spark_qknorm_rope_kv_insert.py` | [#61879](https://github.com/vllm-project/vllm/pull/61879), [#62132](https://github.com/vllm-project/vllm/pull/62132), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `tests/kernels/moe/test_muse_spark_trtllm_moe.py` | [#61879](https://github.com/vllm-project/vllm/pull/61879), [#64525](https://github.com/vllm-project/vllm/pull/64525), [#64552](https://github.com/vllm-project/vllm/pull/64552), [#64638](https://github.com/vllm-project/vllm/pull/64638), [#64692](https://github.com/vllm-project/vllm/pull/64692), [#66334](https://github.com/vllm-project/vllm/pull/66334), [#69187](https://github.com/vllm-project/vllm/pull/69187) |
+| `tests/kernels/test_fused_muse_spark_qknorm_rope_kv_insert.py` | [#61879](https://github.com/vllm-project/vllm/pull/61879), [#62132](https://github.com/vllm-project/vllm/pull/62132), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#62951](https://github.com/vllm-project/vllm/pull/62951), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
 | `tests/kernels/test_muse_spark_fp8_kv_decode.py` | [#67067](https://github.com/vllm-project/vllm/pull/67067) |
 | `tests/kernels/test_muse_spark_markov.py` | [#66764](https://github.com/vllm-project/vllm/pull/66764) |
 | `tests/kernels/test_muse_spark_rocm_decode_moe.py` | [#67306](https://github.com/vllm-project/vllm/pull/67306), [#67380](https://github.com/vllm-project/vllm/pull/67380), [#67392](https://github.com/vllm-project/vllm/pull/67392) |
@@ -41,12 +41,13 @@
 | `tests/models/test_muse_spark_rocm_shared_rope.py` | [#62757](https://github.com/vllm-project/vllm/pull/62757), [#62891](https://github.com/vllm-project/vllm/pull/62891), [#65140](https://github.com/vllm-project/vllm/pull/65140), [#66334](https://github.com/vllm-project/vllm/pull/66334) |
 | `tests/models/test_muse_spark_rocm_ulysses_sp.py` | [#67380](https://github.com/vllm-project/vllm/pull/67380), [#67381](https://github.com/vllm-project/vllm/pull/67381), [#70963](https://github.com/vllm-project/vllm/pull/70963) |
 | `tests/transformers_utils/test_muse_spark_config.py` | [#62622](https://github.com/vllm-project/vllm/pull/62622), [#63373](https://github.com/vllm-project/vllm/pull/63373), [#65125](https://github.com/vllm-project/vllm/pull/65125), [#66334](https://github.com/vllm-project/vllm/pull/66334), [#66764](https://github.com/vllm-project/vllm/pull/66764) |
+| `vllm/model_executor/layers/fused_moe/router/muse_spark_routing.py` | [#71718](https://github.com/vllm-project/vllm/pull/71718) |
 | `vllm/models/muse_spark/__init__.py` | [#61879](https://github.com/vllm-project/vllm/pull/61879), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#66334](https://github.com/vllm-project/vllm/pull/66334), [#66764](https://github.com/vllm-project/vllm/pull/66764), [#67691](https://github.com/vllm-project/vllm/pull/67691) |
 | `vllm/models/muse_spark/amd/__init__.py` | [#62622](https://github.com/vllm-project/vllm/pull/62622), [#66334](https://github.com/vllm-project/vllm/pull/66334) |
 | `vllm/models/muse_spark/amd/decode_moe.py` | [#67306](https://github.com/vllm-project/vllm/pull/67306), [#67380](https://github.com/vllm-project/vllm/pull/67380), [#67381](https://github.com/vllm-project/vllm/pull/67381), [#67392](https://github.com/vllm-project/vllm/pull/67392), [#71117](https://github.com/vllm-project/vllm/pull/71117) |
 | `vllm/models/muse_spark/amd/dspark.py` | [#63078](https://github.com/vllm-project/vllm/pull/63078), [#65985](https://github.com/vllm-project/vllm/pull/65985), [#66051](https://github.com/vllm-project/vllm/pull/66051), [#66764](https://github.com/vllm-project/vllm/pull/66764), [#67315](https://github.com/vllm-project/vllm/pull/67315), [#67340](https://github.com/vllm-project/vllm/pull/67340), [#67382](https://github.com/vllm-project/vllm/pull/67382), [#72092](https://github.com/vllm-project/vllm/pull/72092) |
 | `vllm/models/muse_spark/amd/fp8_dense.py` | [#67381](https://github.com/vllm-project/vllm/pull/67381) |
-| `vllm/models/muse_spark/amd/model.py` | [#61879](https://github.com/vllm-project/vllm/pull/61879), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#62756](https://github.com/vllm-project/vllm/pull/62756), [#62757](https://github.com/vllm-project/vllm/pull/62757), [#63085](https://github.com/vllm-project/vllm/pull/63085), [#63440](https://github.com/vllm-project/vllm/pull/63440), [#63724](https://github.com/vllm-project/vllm/pull/63724), [#63725](https://github.com/vllm-project/vllm/pull/63725), [#63729](https://github.com/vllm-project/vllm/pull/63729), [#64357](https://github.com/vllm-project/vllm/pull/64357), [#65080](https://github.com/vllm-project/vllm/pull/65080), [#65158](https://github.com/vllm-project/vllm/pull/65158), ... (19 total) |
+| `vllm/models/muse_spark/amd/model.py` | [#61879](https://github.com/vllm-project/vllm/pull/61879), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#62756](https://github.com/vllm-project/vllm/pull/62756), [#62757](https://github.com/vllm-project/vllm/pull/62757), [#63085](https://github.com/vllm-project/vllm/pull/63085), [#63440](https://github.com/vllm-project/vllm/pull/63440), [#63724](https://github.com/vllm-project/vllm/pull/63724), [#63725](https://github.com/vllm-project/vllm/pull/63725), [#63729](https://github.com/vllm-project/vllm/pull/63729), [#64357](https://github.com/vllm-project/vllm/pull/64357), [#65080](https://github.com/vllm-project/vllm/pull/65080), [#65158](https://github.com/vllm-project/vllm/pull/65158), ... (20 total) |
 | `vllm/models/muse_spark/amd/mono/README.md` | [#63440](https://github.com/vllm-project/vllm/pull/63440), [#66334](https://github.com/vllm-project/vllm/pull/66334) |
 | `vllm/models/muse_spark/amd/mono/__init__.py` | [#63440](https://github.com/vllm-project/vllm/pull/63440), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#66334](https://github.com/vllm-project/vllm/pull/66334) |
 | `vllm/models/muse_spark/amd/mono/decoder.py` | [#63440](https://github.com/vllm-project/vllm/pull/63440), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#65985](https://github.com/vllm-project/vllm/pull/65985), [#66334](https://github.com/vllm-project/vllm/pull/66334), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
@@ -79,19 +80,18 @@
 | `vllm/models/muse_spark/common/ops/__init__.py` | [#62622](https://github.com/vllm-project/vllm/pull/62622), [#66334](https://github.com/vllm-project/vllm/pull/66334) |
 | `vllm/models/muse_spark/common/ops/fused_qk_norm_rope_kv.py` | [#61879](https://github.com/vllm-project/vllm/pull/61879), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#66334](https://github.com/vllm-project/vllm/pull/66334) |
 | `vllm/models/muse_spark/common/ops/fused_rmsnorm.py` | [#61879](https://github.com/vllm-project/vllm/pull/61879), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#66334](https://github.com/vllm-project/vllm/pull/66334), [#66986](https://github.com/vllm-project/vllm/pull/66986), [#67381](https://github.com/vllm-project/vllm/pull/67381) |
-| `vllm/models/muse_spark/common/ops/fused_routing.py` | [#61879](https://github.com/vllm-project/vllm/pull/61879), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#64553](https://github.com/vllm-project/vllm/pull/64553), [#64955](https://github.com/vllm-project/vllm/pull/64955), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#66334](https://github.com/vllm-project/vllm/pull/66334) |
+| `vllm/models/muse_spark/common/ops/fused_routing.py` | [#61879](https://github.com/vllm-project/vllm/pull/61879), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#64553](https://github.com/vllm-project/vllm/pull/64553), [#64955](https://github.com/vllm-project/vllm/pull/64955), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#66334](https://github.com/vllm-project/vllm/pull/66334), [#71718](https://github.com/vllm-project/vllm/pull/71718) |
 | `vllm/models/muse_spark/common/processor.py` | [#62622](https://github.com/vllm-project/vllm/pull/62622), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#66334](https://github.com/vllm-project/vllm/pull/66334), [#67297](https://github.com/vllm-project/vllm/pull/67297), [#69099](https://github.com/vllm-project/vllm/pull/69099) |
 | `vllm/models/muse_spark/common/vision.py` | [#62622](https://github.com/vllm-project/vllm/pull/62622), [#64822](https://github.com/vllm-project/vllm/pull/64822) |
 | `vllm/models/muse_spark/nvidia/__init__.py` | [#61879](https://github.com/vllm-project/vllm/pull/61879) |
-| `vllm/models/muse_spark/nvidia/dspark.py` | [#63078](https://github.com/vllm-project/vllm/pull/63078), [#66764](https://github.com/vllm-project/vllm/pull/66764), [#72092](https://github.com/vllm-project/vllm/pull/72092) |
-| ... | 58 more files omitted from table; all were used for git tracing. |
+| ... | 59 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
-- Git-traced PRs: 83
+- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
+- Git-traced PRs: 88
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 83
+- Total PRs in this document: 88
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -166,8 +166,8 @@
 | 2026-11-25 | [#67382](https://github.com/vllm-project/vllm/pull/67382) | merged | [ROCm][Spec Decode][Muse Spark] Fuse the DSpark Markov sampling steps | `tests/models/test_muse_spark_rocm_fused_markov_sampling.py`, `vllm/models/muse_spark/amd/ops/fused_markov_sampling.py`, `vllm/models/muse_spark/amd/dspark.py` |
 | 2026-11-25 | [#67306](https://github.com/vllm-project/vllm/pull/67306) | merged | [ROCm][Muse Spark] Decode MoE on native routes | `vllm/models/muse_spark/amd/decode_moe.py`, `vllm/models/muse_spark/amd/ops/compact_moe.py`, `vllm/models/muse_spark/amd/ops/decode_moe.py` |
 | 2026-11-25 | [#67340](https://github.com/vllm-project/vllm/pull/67340) | merged | [Spec Decode][ROCm][Muse Spark] FP8 DSpark draft through the speculative config | `tests/models/test_muse_spark_rocm_draft_fp8.py`, `vllm/models/muse_spark/amd/dspark.py`, `vllm/models/muse_spark/common/layers.py` |
-| 2026-11-26 | [#63078](https://github.com/vllm-project/vllm/pull/63078) | merged | [Bugfix][Muse Spark] Keep the FP32 RoPE tables in FP32 | `tests/models/test_muse_spark_fp32_rope.py`, `vllm/models/muse_spark/amd/dspark.py`, `vllm/models/muse_spark/nvidia/dspark.py` |
 | 2026-11-26 | [#69975](https://github.com/vllm-project/vllm/pull/69975) | merged | [Refactor] Remove dead code in models | `vllm/models/muse_spark/nvidia/specialized_decode/runtime/providers.py` |
+| 2026-11-26 | [#63078](https://github.com/vllm-project/vllm/pull/63078) | merged | [Bugfix][Muse Spark] Keep the FP32 RoPE tables in FP32 | `tests/models/test_muse_spark_fp32_rope.py`, `vllm/models/muse_spark/amd/dspark.py`, `vllm/models/muse_spark/nvidia/dspark.py` |
 | 2026-11-30 | [#62891](https://github.com/vllm-project/vllm/pull/62891) | merged | [MyPy][9/N] Parent rollups and enable `tests/` | `tests/models/test_muse_spark_rocm_loading.py`, `tests/models/test_muse_spark_rocm_mono.py`, `tests/models/test_muse_spark_rocm_drafter.py` |
 | 2026-12-01 | [#67380](https://github.com/vllm-project/vllm/pull/67380) | merged | [ROCm][Muse Spark] Ulysses sequence parallelism for TEP prefill | `tests/models/test_muse_spark_rocm_ulysses_sp.py`, `vllm/models/muse_spark/amd/ulysses_sp.py`, `vllm/models/muse_spark/amd/model.py` |
 | 2026-12-01 | [#70963](https://github.com/vllm-project/vllm/pull/70963) | merged | [CI][ROCm] Fix mypy in Muse Spark Ulysses tests | `tests/models/test_muse_spark_rocm_ulysses_sp.py` |
@@ -182,6 +182,11 @@
 | 2026-12-05 | [#67381](https://github.com/vllm-project/vllm/pull/67381) | merged | [ROCm][Muse Spark] Online fp8_per_channel dense linears on gfx950 | `tests/models/test_muse_spark_rocm_fp8_dense.py`, `vllm/models/muse_spark/amd/model.py`, `vllm/models/muse_spark/amd/fp8_dense.py` |
 | 2026-12-05 | [#71884](https://github.com/vllm-project/vllm/pull/71884) | merged | [Refactor] Remove dead code in models | `vllm/models/muse_spark/nvidia/specialized_decode/runtime/draft.py` |
 | 2026-12-06 | [#72092](https://github.com/vllm-project/vllm/pull/72092) | merged | [Refactor][Models] Remove dead code from modeling files | `vllm/model_executor/models/phimoe.py`, `vllm/model_executor/models/phi4mm_audio.py`, `vllm/models/hy_v4/nvidia/moe.py` |
+| 2026-12-07 | [#72174](https://github.com/vllm-project/vllm/pull/72174) | merged | [Rust Frontend] Replace the multimodal model tables with a `MultimodalRegistry` | `rust/src/chat/src/multimodal/models/muse_spark.rs` |
+| 2026-12-07 | [#62951](https://github.com/vllm-project/vllm/pull/62951) | merged | [Cleanup][Attention] Remove unused slot_mapping from 4 backend metadata classes | `tests/kernels/test_fused_muse_spark_qknorm_rope_kv_insert.py`, `vllm/model_executor/models/whisper_causal.py`, `vllm/v1/attention/backends/flashinfer.py` |
+| 2026-12-07 | [#69187](https://github.com/vllm-project/vllm/pull/69187) | merged | [Test] Run the TRTLLM-Gen MoE tests only on SM10x | `tests/kernels/moe/test_muse_spark_trtllm_moe.py` |
+| 2026-12-07 | [#71718](https://github.com/vllm-project/vllm/pull/71718) | merged | [Perf][MoE] Route 256-expert top-8 biased sigmoid with muse_spark_routing | `vllm/model_executor/layers/fused_moe/router/muse_spark_routing.py`, `vllm/models/muse_spark/common/ops/fused_routing.py` |
+| 2026-12-07 | [#71024](https://github.com/vllm-project/vllm/pull/71024) | merged | [Spec Decode][PP] Let models declare the dtype of their aux hidden states | `vllm/models/muse_spark/nvidia/model.py`, `vllm/models/muse_spark/amd/model.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2576,61 +2581,6 @@ diff -- vllm/models/muse_spark/common/layers.py
   - runtime: `vllm/models/muse_spark/amd/dspark.py` modified +49/-4; `vllm/models/muse_spark/common/layers.py` modified +5/-1; `vllm/model_executor/models/qwen3_dspark.py` modified +3/-0
 - Risk and verification: The selected diff files include tests in `tests/models/test_muse_spark_rocm_draft_fp8.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
-### PR #63078 - [Bugfix][Muse Spark] Keep the FP32 RoPE tables in FP32
-
-- Status/date: merged / 2026-11-26T01:54:37Z
-- Manual diff review of all 10 changed files, +382/−10, 534 diff lines. [Upstream PR](https://github.com/vllm-project/vllm/pull/63078)
-
-The DSpark drafter shares its RoPE table with layer 0. With custom RoPE disabled, calling the module while preparing the context KV could replace the FP32 table with a BF16 copy. Reusing the rounded table changes subsequent rotations.
-
-Both NVIDIA and AMD call forward_cuda explicitly in MuseSparkDSparkModel.precompute_and_store_context_kv. RotaryEmbedding.forward_cuda passes a same-device table through in its own dtype. The vLLM C++ provider now accepts a 2-D FP32 table with BF16 Q/K. A provider that computes in model dtype can still round the selected rows during the rotation. [Source at the reviewed revision](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/models/muse_spark/nvidia/dspark.py#L399)
-
-```python
-all_k_flat, _ = self._rotary_emb.forward_cuda(
-```
-
-The patch covers both dspark.py implementations, rotary_embedding/base.py, kernels/vllm_c.py, two Buildkite manifests and four test files. tests/models/test_muse_spark_fp32_rope.py tests the context keys and unfused Q/K against an FP64 reference when a kernel provider is selected. The compile test checks that the buffer retains its identity and contents. Run CUDA and ROCm provider cases separately.
-
-## PR #63078 - [Bugfix][Muse Spark] Keep the FP32 RoPE tables in FP32
-
-- Link: https://github.com/vllm-project/vllm/pull/63078
-- Status/date: merged / 2026-11-26
-- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/test_muse_spark_fp32_rope.py`, `vllm/models/muse_spark/amd/dspark.py`, `vllm/models/muse_spark/nvidia/dspark.py`; associated commits `04ffa45884dc`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +382/-10, 493 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `tests/models/test_muse_spark_fp32_rope.py` added +215/-0 (215 lines); hunks: -0,0 +1,215; symbols: drafter, _rotates_off_the_table, _assert_rotated, test_dspark_context_keys_use_the_fp32_rope_table, touching `drafter, _rotates_off_the_table, _assert_rotated`; `vllm/models/muse_spark/amd/dspark.py` modified +4/-1 (5 lines); hunks: -284,7 +284,10 @@ def precompute_and_store_context_kv(; symbols: precompute_and_store_context_kv, touching `precompute_and_store_context_kv`; `vllm/models/muse_spark/nvidia/dspark.py` modified +4/-1 (5 lines); hunks: -393,7 +393,10 @@ def precompute_and_store_context_kv(; symbols: precompute_and_store_context_kv, touching `precompute_and_store_context_kv`.
-- Code diff details:
-  - `tests/models/test_muse_spark_fp32_rope.py` added +215/-0 (215 lines); hunks: -0,0 +1,215; symbols: drafter, _rotates_off_the_table, _assert_rotated, test_dspark_context_keys_use_the_fp32_rope_table
-  - `vllm/models/muse_spark/amd/dspark.py` modified +4/-1 (5 lines); hunks: -284,7 +284,10 @@ def precompute_and_store_context_kv(; symbols: precompute_and_store_context_kv
-  - `vllm/models/muse_spark/nvidia/dspark.py` modified +4/-1 (5 lines); hunks: -393,7 +393,10 @@ def precompute_and_store_context_kv(; symbols: precompute_and_store_context_kv
-- Key code excerpts:
-
-```diff
-diff -- tests/models/test_muse_spark_fp32_rope.py
-@@ -0,0 +1,215 @@
-+# SPDX-License-Identifier: Apache-2.0
-+# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
-+"""Muse Spark rotates keys and queries with its FP32 RoPE tables.
-+Neither the DSpark drafter's context K/V precompute nor the unfused attention
-+path may replace a table with a lower-precision copy. With a RoPE kernel
-+provider (vLLM IR `vllm_c` / `aiter`) the rotation is not rounded to one
-diff -- vllm/models/muse_spark/amd/dspark.py
-@@ -284,7 +284,10 @@ def precompute_and_store_context_kv(
--            all_k_flat, _ = self._rotary_emb(
-+            # With the RoPE custom op disabled, calling the module dispatches to
-+            # forward_native, which replaces the FP32 table (shared with draft
-+            # layer 0) with a BF16 copy.
-+            all_k_flat, _ = self._rotary_emb.forward_cuda(
-diff -- vllm/models/muse_spark/nvidia/dspark.py
-@@ -393,7 +393,10 @@ def precompute_and_store_context_kv(
--            all_k_flat, _ = self._rotary_emb(
-```
-
-- Extracted files (not manually reviewed):
-  - tests: `tests/models/test_muse_spark_fp32_rope.py` added +215/-0
-  - runtime: `vllm/models/muse_spark/amd/dspark.py` modified +4/-1; `vllm/models/muse_spark/nvidia/dspark.py` modified +4/-1
-- Risk and verification: The selected diff files include tests in `tests/models/test_muse_spark_fp32_rope.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #69975 - [Refactor] Remove dead code in models
 
 - Link: https://github.com/vllm-project/vllm/pull/69975
@@ -2657,6 +2607,21 @@ diff -- vllm/models/muse_spark/nvidia/specialized_decode/runtime/providers.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/models/muse_spark/nvidia/specialized_decode/runtime/providers.py` modified +0/-20
 - Risk and verification: Runtime changes concentrate in `vllm/models/muse_spark/nvidia/specialized_decode/runtime/providers.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #63078 - [Bugfix][Muse Spark] Keep the FP32 RoPE tables in FP32
+
+- Status/date: merged / 2026-11-26T01:54:37Z
+- Manual diff review of all 10 changed files, +382/−10, 534 diff lines. [Upstream PR](https://github.com/vllm-project/vllm/pull/63078)
+
+The DSpark drafter shares its RoPE table with layer 0. With custom RoPE disabled, calling the module while preparing the context KV could replace the FP32 table with a BF16 copy. Reusing the rounded table changes subsequent rotations.
+
+Both NVIDIA and AMD call forward_cuda explicitly in MuseSparkDSparkModel.precompute_and_store_context_kv. RotaryEmbedding.forward_cuda passes a same-device table through in its own dtype. The vLLM C++ provider now accepts a 2-D FP32 table with BF16 Q/K. A provider that computes in model dtype can still round the selected rows during the rotation. [Source at the reviewed revision](https://github.com/vllm-project/vllm/blob/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e/vllm/models/muse_spark/nvidia/dspark.py#L399)
+
+```python
+all_k_flat, _ = self._rotary_emb.forward_cuda(
+```
+
+The patch covers both dspark.py implementations, rotary_embedding/base.py, kernels/vllm_c.py, two Buildkite manifests and four test files. tests/models/test_muse_spark_fp32_rope.py tests the context keys and unfused Q/K against an FP64 reference when a kernel provider is selected. The compile test checks that the buffer retains its identity and contents. Run CUDA and ROCm provider cases separately.
 
 ### PR #62891 - [MyPy][9/N] Parent rollups and enable `tests/`
 
@@ -3156,6 +3121,46 @@ diff -- vllm/models/hy_v4/nvidia/moe.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/phimoe.py` modified +1/-75; `vllm/model_executor/models/phi4mm_audio.py` modified +0/-22; `vllm/models/hy_v4/nvidia/moe.py` modified +1/-9; `vllm/models/muse_spark/amd/dspark.py` modified +0/-9; `vllm/models/muse_spark/nvidia/ops/all_reduce_dual_norm.py` modified +0/-9; `vllm/model_executor/models/mimo_audio.py` modified +0/-5
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/phimoe.py`, `vllm/model_executor/models/phi4mm_audio.py`, `vllm/models/hy_v4/nvidia/moe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #72174 - [Rust Frontend] Replace the multimodal model tables with a `MultimodalRegistry`
+
+- Status/date: merged / 2026-12-07T11:10:22Z
+
+The Rust chat frontend collects model-specific multimedia handling behind a MultimodalRegistry. Built-ins register their accepted modalities and handlers centrally. Verify image/audio input conversion and an unsupported modality through the same HTTP/gRPC route used by the deployment.
+
+`pub use self::registry::MultimodalRegistry;` · [Changed source: `rust/src/chat/src/multimodal.rs`](https://github.com/vllm-project/vllm/blob/46996afaef52b75cc74132d197b55ecf4899395b/rust/src/chat/src/multimodal.rs) · [Full patch, 694 lines, 12 files, +311/−96](https://github.com/vllm-project/vllm/pull/72174/files)
+
+### PR #62951 - [Cleanup][Attention] Remove unused slot_mapping from 4 backend metadata classes
+
+- Status/date: merged / 2026-12-07T13:27:54Z
+
+Several attention backends unnecessarily duplicated slot_mapping in their metadata. The common metadata and forward context now own the mapping in the paths that need it. Inspect the pooling/expanded-token and realtime tests when changing this interface; a shared backend cleanup does not imply a model-specific change to KV addresses.
+
+`context.slot_mapping = {model.layer_name: common.slot_mapping}` · [Changed source: `tests/compile/passes/test_rocm_aiter_qk_norm_rope_kvcache_fusion.py`](https://github.com/vllm-project/vllm/blob/26fef55e2ad5c8a8e68af1221535e7ea14d1c54d/tests/compile/passes/test_rocm_aiter_qk_norm_rope_kvcache_fusion.py) · [Full patch, 401 lines, 12 files, +60/−54](https://github.com/vllm-project/vllm/pull/62951/files)
+
+### PR #69187 - [Test] Run the TRTLLM-Gen MoE tests only on SM10x
+
+- Status/date: merged / 2026-12-07T16:40:22Z
+
+A numeric SM lower bound admitted newer, incompatible GPU families to the TRTLLM-Gen FP8 MoE tests. Both the generic FlashInfer test and Muse Spark fused-MoE test now select the SM10x family, and the latter also checks the fused operator is installed. This changes test eligibility; a skipped test provides no kernel result.
+
+`current_platform.is_device_capability_family(100)` · [Changed source: `tests/kernels/moe/test_flashinfer.py`](https://github.com/vllm-project/vllm/blob/72e544e17c2521c74cf77c5cbe19ef5f27b1f6d2/tests/kernels/moe/test_flashinfer.py) · [Full patch, 42 lines, 2 files, +7/−4](https://github.com/vllm-project/vllm/pull/69187/files)
+
+### PR #71718 - [Perf][MoE] Route 256-expert top-8 biased sigmoid with muse_spark_routing
+
+- Status/date: merged / 2026-12-07T19:11:22Z
+
+The generic biased-sigmoid top-k router can share the Muse Spark kernel when the shape is 256 experts, top eight, and logits, correction bias, index dtype and renormalization are compatible. Check both IDs and weights against topk_sigmoid, including padding, and exercise a nonmatching shape to verify fallback.
+
+`and gating_output.dtype == torch.float32` · [Changed source: `vllm/model_executor/layers/fused_moe/router/muse_spark_routing.py`](https://github.com/vllm-project/vllm/blob/066f907cfc8427682f34bbc970616e02df6bb75d/vllm/model_executor/layers/fused_moe/router/muse_spark_routing.py) · [Full patch, 271 lines, 4 files, +202/−5](https://github.com/vllm-project/vllm/pull/71718/files)
+
+### PR #71024 - [Spec Decode][PP] Let models declare the dtype of their aux hidden states
+
+- Status/date: merged / 2026-12-07T21:42:52Z
+
+EAGLE pipeline receive buffers used the ordinary model dtype even when the tapped residual stream was FP32. Muse Spark declares FP32 taps in its AMD and NVIDIA decoders; PPHandler uses that declaration only for auxiliary tensors. The CPU regression checks each tap's shape and dtype and preserves the model dtype of the ordinary hidden state.
+
+`dtype=decoder.aux_hidden_state_dtype or dtype,` · [Changed source: `vllm/v1/worker/gpu/pp_utils.py`](https://github.com/vllm-project/vllm/blob/b0cc85e6a8ac3b587820db833822003a97ee9613/vllm/v1/worker/gpu/pp_utils.py) · [Full patch, 105 lines, 5 files, +42/−1](https://github.com/vllm-project/vllm/pull/71024/files)
 
 ## Gap-Closure Notes
 

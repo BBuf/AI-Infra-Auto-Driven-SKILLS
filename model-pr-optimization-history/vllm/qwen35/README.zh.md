@@ -32,6 +32,7 @@
 | `tests/evals/gsm8k/configs/humming/Qwen3.5-35B-A3B-experts-int8-humming.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/humming/Qwen3.5-35B-A3B-int6wc-hadamard-humming-act-int8.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/humming/Qwen3.5-35B-A3B-int6wc-hadamard-humming.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/humming/Qwen3.5-4B-quantized.w4a16-ROCm.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/humming/Qwen3.5-4B-quantized.w4a16-humming-act-fp8.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/humming/Qwen3.5-4B-quantized.w4a16-humming-act-int8.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/humming/Qwen3.5-4B-quantized.w4a16-humming.yaml` | 未匹配到收录的 PR |
@@ -83,12 +84,11 @@
 | `vllm/models/qwen3_5/xpu/specialized_decode/__init__.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
 | `vllm/models/qwen3_5/xpu/specialized_decode/config.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
 | `vllm/models/qwen3_5/xpu/specialized_decode/hooks.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
-| `vllm/models/qwen3_5/xpu/specialized_decode/model_state.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
-| ... | 3 more files omitted from table; all were used for git tracing. |
+| ... | 4 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
+- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
 - git 追溯 PR 数: 68
 - 原文档显式引用补充 PR 数: 10
 - 当前文档总 PR 数: 78

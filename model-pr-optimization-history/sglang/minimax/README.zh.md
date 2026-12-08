@@ -84,14 +84,14 @@
 | `python/sglang/srt/mem_cache/hybrid_cache/linker_pool_assembler.py` | [#48125](https://github.com/sgl-project/sglang/pull/48125) |
 | `python/sglang/srt/mem_cache/minimax_m3_nvfp4_pool.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/mem_cache/pool_host/minimax_m3_nvfp4.py` | [#45925](https://github.com/sgl-project/sglang/pull/45925), [#46693](https://github.com/sgl-project/sglang/pull/46693) |
-| ... | 83 more files omitted from table; all were used for git tracing. |
+| ... | 85 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
-- git 追溯 PR 数: 108
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
+- git 追溯 PR 数: 109
 - 原文档显式引用补充 PR 数: 40
-- 当前文档总 PR 数: 148
+- 当前文档总 PR 数: 149
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -247,6 +247,7 @@
 | 2026-12-04 | [#51596](https://github.com/sgl-project/sglang/pull/51596) | merged | [Perf] [NVIDIA] minimax-m3.1: Overlap the routed-input NVFP4 quant with the router GEMM | `test/registered/unit/models/test_minimax_m31_model.py`, `python/sglang/srt/models/minimax_m3.py` |
 | 2026-12-05 | [#51606](https://github.com/sgl-project/sglang/pull/51606) | merged | [Perf] minimax-m3: Leave SMs for the shared experts forked beside MegaMoE | `python/sglang/srt/models/minimax_m3.py` |
 | 2026-12-05 | [#55451](https://github.com/sgl-project/sglang/pull/55451) | merged | [Doc] cookbook: Pin MiniMax-M3.1 MSA install to the Dockerfile's MSA_COMMIT | `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` |
+| 2026-12-08 | [#55633](https://github.com/sgl-project/sglang/pull/55633) | merged | [CI] [AMD] nightly-benchmark: Add MiniMax-M3 to the fixed-length bench on MI35x | `test/registered/amd/perf/mi35x/test_minimax_m3_mxfp8_fixed_length_bench_mi35x.py`, `test/registered/amd/perf/mi35x/test_minimax_m3_mxfp4_fixed_length_bench_mi35x.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -4849,6 +4850,14 @@ No textual patch was returned by GitHub for the selected changed files.
 - 提取文件（未人工审阅）:
   - docs: `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx` modified +3/-2
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #55633 - [CI] [AMD] nightly-benchmark: Add MiniMax-M3 to the fixed-length bench on MI35x
+
+- 状态/时间: merged / 2026-12-08T00:52:17Z
+
+AMD nightly 增加 MI35x 上 TP4 的 MiniMax-M3 定长测试，分别运行 MXFP4 和 MXFP8。两条任务使用各自服务启动参数并接入性能测试框架。对照不同 nightly 时应固定输入输出长度、KV dtype、模型精度及 TP。
+
+`suite="nightly-perf-test-8-gpu-amd-mi35x-fixed-length-bench",` · [改动源码: `test/registered/amd/perf/mi35x/test_minimax_m3_mxfp4_fixed_length_bench_mi35x.py`](https://github.com/sgl-project/sglang/blob/9241f85d054f83213046343b2f7510ec5165ff1f/test/registered/amd/perf/mi35x/test_minimax_m3_mxfp4_fixed_length_bench_mi35x.py) · [完整补丁 230 行，3 个文件，+196/−3](https://github.com/sgl-project/sglang/pull/55633/files)
 
 ## 补漏结论
 

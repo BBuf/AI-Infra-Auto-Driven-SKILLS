@@ -165,6 +165,26 @@ class LlmServingCookbookConfigsTest(unittest.TestCase):
         self.assertIn("--max-model-len", tokenspeed_command)
         self.assertNotIn("--tp_size", tokenspeed_command)
 
+    def test_qwen4_tokenspeed_uses_pinned_tokenizer_and_checkpoint_context(self) -> None:
+        for precision in ("bf16", "fp8"):
+            cfg = self.load_config(CONFIG_ROOT / f"qwen4-35b-a3b-{precision}.yaml")
+            flags = cfg["frameworks"]["tokenspeed"]["base_server_flags"]
+            self.assertEqual(flags["tokenizer"], cfg["benchmark"]["tokenizer"])
+            self.assertEqual(flags["revision"], cfg["frameworks"]["sglang"]["base_server_flags"]["revision"])
+            self.assertEqual(flags["kv_cache_dtype"], "nvfp4")
+            self.assertNotIn("max_model_len", flags)
+            for override in (False, True):
+                with self.subTest(precision=precision, override=override), tempfile.TemporaryDirectory() as tmp:
+                    if override:
+                        flags["max_model_len"] = 1024
+                        cfg["model"]["context_length"] = 1048576
+                    else:
+                        cfg["model"]["context_length"] = 1024
+                    path = Path(tmp) / "plan.yaml"
+                    path.write_text(yaml.safe_dump(cfg), encoding="utf-8")
+                    errors = self.mod.validate_config(path)
+                    self.assertTrue(any("tokenspeed: base max_model_len (1024)" in error for error in errors), errors)
+
     def test_print_complete_bounded_recipe_sweep(self) -> None:
         recipe = CONFIG_ROOT / "mistral-large-4-fp8.yaml"
 
@@ -328,3 +348,18 @@ class LlmServingCookbookConfigsTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_tokenizer_download_matches_pinned_server_and_quoted_destination():
+    mod = load_validator()
+    sha = "b" * 40
+    config = {
+        "model": {"tokenizer": "owner/model"},
+        "benchmark": {"tokenizer": "./tokenizers/path with spaces"},
+        "frameworks": {"sglang": {"base_server_flags": {"model_path": "owner/model", "revision": sha}}},
+    }
+    tokens = shlex.split(mod.tokenizer_command(config))
+    assert tokens[:7] == ["hf", "download", "owner/model", "--revision", sha, "--local-dir", "./tokenizers/path with spaces"]
+    assert "*.model" in tokens and "*.py" in tokens
+    config["model"]["tokenizer"] = "different/tokenizer"
+    assert mod.tokenizer_command(config) is None

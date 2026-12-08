@@ -942,3 +942,80 @@ def test_vllm_worker_capacity_isolated_and_engine_report_kept():
     with pytest.raises(ValueError, match="--vllm-worker"):
         parse_log(text, target_rank=1)
     assert parse_log(text, vllm_worker="Worker_DP1_TP1").vllm.model_loading_gib == 9
+
+
+def test_pipeline_workers_do_not_share_allocations_or_another_stages_capacity():
+    import pytest
+
+    log = "server_args={'pp_size': 2, 'tp_size': 2}\n"
+    for pp, tp, weight in [(0, 0, 8.0), (1, 0, 12.0), (1, 1, 11.0)]:
+        log += f"[2026-12-08 10:30:00 PP{pp} TP{tp} PID32] Load weight end. mem usage={weight} GB\n"
+    log += "Load weight end. mem usage=9.00 GB\n"
+    for pp, tokens in [(1, 384), (0, 256)]:
+        log += (f"[PP{pp} TP0] max_total_num_tokens={tokens}, chunked_prefill_size=128, "
+                "max_prefill_tokens=256, max_running_requests=8, context_len=128, available_gpu_mem=1.25 GB\n")
+    with pytest.raises(ValueError, match="PP0 TP0, PP1 TP0"):
+        parse_log(log)
+    selected = parse_log(log, sglang_worker="PP1 TP0")
+    assert selected.weight_allocations == {0: 12}
+    assert selected.final_info.max_total_num_tokens == 384
+    tp1 = parse_log(log, target_rank=1)
+    assert tp1.sglang_worker == "PP1 TP1"
+    assert tp1.weight_allocations == {1: 11}
+    assert tp1.final_info.max_total_num_tokens == 384
+    with pytest.raises(ValueError, match="Recorded prefixes"):
+        parse_log(log, sglang_worker="PP2 TP0")
+
+
+def test_missing_tp_rank_in_multi_replica_log_rejects_other_workers_capacity():
+    import pytest
+
+    info = ("chunked_prefill_size=1024, max_prefill_tokens=8192, "
+            "max_running_requests=16, context_len=8192, available_gpu_mem=40.0 GB")
+    log = f"[DP0 TP0] max_total_num_tokens=1000, {info}\n[DP1 TP0] max_total_num_tokens=2000, {info}"
+    with pytest.raises(ValueError, match="DP0 TP0, DP1 TP0"):
+        parse_log(log, target_rank=7)
+    assert parse_log(log, sglang_worker="DP0 TP0").final_info.max_total_num_tokens == 1000
+    assert parse_log(log, sglang_worker="DP1 TP0").final_info.max_total_num_tokens == 2000
+
+def test_qwen4_sparse_backbone_keeps_logged_capacity_and_distinct_pool_dtypes(tmp_path):
+    from capacity_analyzer import generate_json_report, generate_report, load_model_config
+
+    cfg = {"model_type": "qwen4_moe_text", "num_hidden_layers": 40, "num_attention_heads": 16,
+           "num_key_value_heads": 2, "head_dim": 256, "full_attention_interval": 4,
+           "layer_types": ["linear_attention"] * 30 + ["full_attention"] * 10,
+           "indexer_n_heads": 4, "indexer_budget": 2048, "indexer_compress_ratio": 4}
+    path = tmp_path / "config.json"
+
+    def load():
+        path.write_text(json.dumps({"model_type": "qwen4_moe", "text_config": cfg}))
+        return load_model_config(str(path))
+
+    mc = load()
+    parsed = parse_log("""server_args={'tp_size': 1, 'kv_cache_dtype': 'fp4_e4m3_block16'}
+[PID3016] Mamba Cache is allocated. max_mamba_cache_size: 3102, conv_state size: 4.26GB, ssm_state size: 90.91GB
+[PID3016] KV Cache is allocated. dtype: torch.float4_e2m1fn_x2, #tokens: 18676160, K size: 50.09 GB, V size: 50.09 GB
+[PID3016] QSA compressed indexer cache dtype: torch.float8_e4m3fn (pending ring torch.bfloat16)
+[PID3016] max_total_num_tokens=18676160, chunked_prefill_size=512, max_prefill_tokens=16384, max_running_requests=4, context_len=4096, available_gpu_mem=26.56 GB""")
+    bd = decompose_memory(parsed, 268, [], 0)
+    j = json.loads(generate_json_report(parsed, bd, [], mc, [], "b300", 268))
+    assert (j["model_config"]["attention_type"], j["model_config"]["qsa_layers"], j["model_config"]["gdn_layers"]) == ("hybrid_gdn_qsa", 10, 30)
+    assert (j["max_total_num_tokens"], j["max_running_requests"], j["context_len"]) == (18676160, 4, 4096)
+    assert j["kv_pool"]["qsa_indexer_dtype"] == "float8_e4m3fn"
+    assert j["kv_pool"]["qsa_pending_ring_dtype"] == "bfloat16"
+    assert j["kv_pool"]["logged_allocation_lower_bound_gib"] == 195.35
+    assert calc_kv_bytes_per_token(mc, 1, 2) == 0
+    text = generate_report(parsed, bd, [], mc, [], "b300", 268)
+    assert "30 GDN layers, 10 QSA layers" in text and "Theoretical per-token KV:" not in text
+
+    # Explicit scheduler aliases can differ from the periodic default.
+    cfg["layer_types"][:2] = ["qwen_sparse_attention", "indexed_attention"]
+    assert load().full_attention_layers == 12
+    cfg["layer_types"].pop()
+    assert load().full_attention_layers is None
+    del cfg["layer_types"]
+    assert load().full_attention_layers == 10
+    cfg["model_type"] = "llama"
+    plain = load()
+    assert plain.attention_type == "gqa"
+    assert calc_kv_bytes_per_token(plain, 1, 2) == 81920

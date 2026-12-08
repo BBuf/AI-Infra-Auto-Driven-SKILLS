@@ -18,6 +18,11 @@ before using 528 B/288 B in an estimate. These are per-stored-token payload and
 scale sizes, not allocation after page padding or total model KV bytes. Verify
 actual pool layout, compression ratios and sharing from the pinned source and logs.
 
+For Qwen4, supply the checkpoint config to count target QSA and GDN layers.
+Report the main K/V allocation, compressed indexer dtype, pending-ring dtype
+and recurrent state separately. Use the scheduler's resolved token and request
+limits for admission. See the [Qwen4 pool example](references/log-patterns.md#qwen4-gdn-and-qsa-pools).
+
 ## Inputs
 
 Before running analysis, collect or verify these inputs:
@@ -157,6 +162,14 @@ For standard GQA/MHA, each rank stores `max(1, num_key_value_heads // tp_size)` 
 
 For an SGLang cold-request estimate, each request occupies a whole number of KV pages. A 65-token request on a 64-token page allocator reserves 128 token slots. Compare the padded token bound with the scheduler cap. Prefix sharing depends on the actual workload.
 
+For an interleaved SGLang launch, use `--sglang-worker 'PP1 TP0'` or the
+complete printed coordinates (for example `'DP1 PP0 TP2 EP2'`). The tool
+lists candidates if the same TP number appears in more than one worker.
+Scheduler capacity comes from TP0 of the selected pipeline stage and replica.
+Pass `--gpu-index` with the physical index from your placement map when
+joining this worker to an `nvidia-smi` snapshot. Analyze each launch separately
+if the same coordinates are reused after a restart.
+
 For multiplexed vLLM logs, use `--target-rank` to select the tensor-parallel worker. If several workers share a TP rank, pass its complete prefix with `--vllm-worker Worker_DP1_TP0`. The engine reports scheduler capacity for the group.
 
 For Qwen3-Next and Qwen3.5, only the full-attention layers store token-wise
@@ -202,7 +215,7 @@ weight footprint.
 | Framework-specific checkpoints | SGLang and vLLM expose different memory checkpoints, so some fields are not comparable one-to-one | Report unknown fields and compare only shared, explicit evidence |
 | SWA compression models | Per-token KV bytes cannot be independently calculated from model config for CSA/HCA attention — the framework's internal SWA window parameters are needed | Use `bytes_per_full_token` from the log directly |
 | DeepGEMM JIT memory | The analyzer categorizes DeepGEMM JIT compilation memory as "other" because it is not explicitly reported in the log | Compare with nvidia-smi total for accurate accounting |
-| PP (Pipeline Parallelism) | Memory decomposition is per-rank; PP configurations may have uneven memory across stages | Separate logs by PP stage first, then use `--target-rank` for the TP rank in that stage |
+| PP (Pipeline Parallelism) | Memory decomposition is per-rank; PP configurations may have uneven memory across stages | Select the full worker coordinates or separate logs by stage before calculating a breakdown |
 | MoE expert buffer | Some frameworks allocate additional buffers for expert routing that are not separately reported | Included in "model weights" or "other" depending on when allocated |
 
 ## References

@@ -15,7 +15,7 @@ CATEGORY = "layer_guide"
 NOTICE = (
     "Anchor-to-anchor navigation guides, not full layer spans or exclusive "
     "kernel ownership. The last layer ends at a verified terminal kernel, "
-    "or is a point marker without a terminal. Chrome timestamps are us."
+    "at an explicitly selected post-stack boundary, or is a point marker. Chrome timestamps are us."
     " Only guide endpoints are rounded to the nearest us to avoid floating-point overlap."
 )
 
@@ -61,6 +61,7 @@ def annotate(
     end_anchor_regex=None,
     anchor_stride=1,
     extra_anchors_per_pass=0,
+    end_at_extra_anchor=False,
 ):
     if num_layers < 1 or passes < 1 or anchor_offset < 0 or first_layer < 0:
         raise ValueError(
@@ -72,11 +73,11 @@ def annotate(
         )
     if anchor_stride < 1 or extra_anchors_per_pass < 0:
         raise ValueError("Anchor stride must be positive; extra count nonnegative")
-    events = event_list(document)
-    if any(e.get("cat") == CATEGORY for e in events):
+    if end_at_extra_anchor and (not extra_anchors_per_pass or end_anchor_regex):
         raise ValueError(
-            "Trace already has a layer guide; start from the original trace"
+            "Ending at the first extra anchor needs extra anchors and no end-anchor regex"
         )
+    events = event_list(document)
     pattern = re.compile(anchor_regex)
     kernels = [
         e
@@ -96,6 +97,11 @@ def annotate(
             f"Expected one anchor PID, found {sorted(map(str, pids))}; use --pid"
         )
     selected_pid = next(iter(pids))
+    if any(e.get("cat") == CATEGORY and e.get("pid") == selected_pid for e in events):
+        raise ValueError(
+            "Selected GPU PID already has a layer guide; start from the original trace"
+        )
+
     kernels = [e for e in kernels if e.get("pid") == selected_pid]
     devices = {e.get("args", {}).get("device") for e in anchors}
     if len(devices) > 1:
@@ -183,6 +189,10 @@ def annotate(
                 )
         if layer_index < num_layers - 1:
             end, boundary = selected[index + 1]["ts"], "next_layer_anchor"
+        elif end_at_extra_anchor:
+            end, boundary = next_anchor["ts"], "post_stack_anchor"
+            if end <= anchor["ts"]:
+                raise ValueError("Post-stack anchor must follow the last layer")
         elif terminal:
             end, boundary = terminal["ts"] + terminal["dur"], "terminal_kernel_end"
         else:
@@ -239,6 +249,7 @@ def annotate(
         "anchor_offset": anchor_offset,
         "anchor_stride": anchor_stride,
         "extra_anchors_per_pass": extra_anchors_per_pass,
+        "end_at_extra_anchor": end_at_extra_anchor,
         "matching_anchor_count": len(anchors),
         "num_layers": num_layers,
         "first_layer": first_layer,
@@ -299,6 +310,11 @@ def main():
     )
     parser.add_argument("--anchor-stride", type=int, default=1)
     parser.add_argument("--extra-anchors-per-pass", type=int, default=0)
+    parser.add_argument(
+        "--end-at-extra-anchor",
+        action="store_true",
+        help="End the last layer at the first verified post-stack anchor",
+    )
     parser.add_argument("--passes", type=int, default=1)
     parser.add_argument("--first-layer", type=int, default=0)
     parser.add_argument("--phase", required=True)
@@ -338,6 +354,7 @@ def main():
             end_anchor_regex=args.end_anchor_regex,
             anchor_stride=args.anchor_stride,
             extra_anchors_per_pass=args.extra_anchors_per_pass,
+            end_at_extra_anchor=args.end_at_extra_anchor,
         )
         with args.trace.open("rb") as source:
             digest = hashlib.sha256()

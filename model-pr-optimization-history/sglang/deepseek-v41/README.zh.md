@@ -88,11 +88,11 @@
 | `python/sglang/srt/mem_cache/deepseek_v4_compress_state.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798) |
 | `python/sglang/srt/mem_cache/deepseek_v4_memory_pool.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#38947](https://github.com/sgl-project/sglang/pull/38947), [#41308](https://github.com/sgl-project/sglang/pull/41308), [#41337](https://github.com/sgl-project/sglang/pull/41337), [#41345](https://github.com/sgl-project/sglang/pull/41345), [#41603](https://github.com/sgl-project/sglang/pull/41603), [#41658](https://github.com/sgl-project/sglang/pull/41658), [#42128](https://github.com/sgl-project/sglang/pull/42128), [#43165](https://github.com/sgl-project/sglang/pull/43165), [#43922](https://github.com/sgl-project/sglang/pull/43922), [#44673](https://github.com/sgl-project/sglang/pull/44673), [#44930](https://github.com/sgl-project/sglang/pull/44930), ... (21 total) |
 | `python/sglang/srt/mem_cache/dsv41_request_window.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#44555](https://github.com/sgl-project/sglang/pull/44555), [#44783](https://github.com/sgl-project/sglang/pull/44783), [#44930](https://github.com/sgl-project/sglang/pull/44930), [#44952](https://github.com/sgl-project/sglang/pull/44952), [#45112](https://github.com/sgl-project/sglang/pull/45112), [#45223](https://github.com/sgl-project/sglang/pull/45223), [#45247](https://github.com/sgl-project/sglang/pull/45247), [#45276](https://github.com/sgl-project/sglang/pull/45276), [#45465](https://github.com/sgl-project/sglang/pull/45465), [#45579](https://github.com/sgl-project/sglang/pull/45579), [#45586](https://github.com/sgl-project/sglang/pull/45586), ... (16 total) |
-| ... | 114 more files omitted from table; all were used for git tracing. |
+| ... | 115 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
 - git 追溯 PR 数: 219
 - 原文档显式引用补充 PR 数: 0
 - 当前文档总 PR 数: 219

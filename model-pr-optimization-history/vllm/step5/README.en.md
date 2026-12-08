@@ -8,7 +8,7 @@
 | `rust/src/chat/tests/grammar_replay/Step-5-Preview.json` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#71798](https://github.com/vllm-project/vllm/pull/71798), [#71799](https://github.com/vllm-project/vllm/pull/71799) |
 | `rust/src/chat/tests/grammar_replay/Step-5-Preview.txt` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#71798](https://github.com/vllm-project/vllm/pull/71798), [#71799](https://github.com/vllm-project/vllm/pull/71799) |
 | `rust/src/chat/tests/templates/step5_vl.jinja` | [#61727](https://github.com/vllm-project/vllm/pull/61727) |
-| `rust/src/parser/src/tool/step5.rs` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#62874](https://github.com/vllm-project/vllm/pull/62874), [#71578](https://github.com/vllm-project/vllm/pull/71578), [#71798](https://github.com/vllm-project/vllm/pull/71798) |
+| `rust/src/parser/src/tool/step5.rs` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#62874](https://github.com/vllm-project/vllm/pull/62874), [#71578](https://github.com/vllm-project/vllm/pull/71578), [#71798](https://github.com/vllm-project/vllm/pull/71798), [#72173](https://github.com/vllm-project/vllm/pull/72173) |
 | `tests/config/test_step5_mtp_config.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837) |
 | `tests/models/step5/__init__.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727) |
 | `tests/models/step5/test_amd_csa_metadata.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837) |
@@ -47,7 +47,7 @@
 | `vllm/models/step5/nvidia/flashinfer_sparse.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#61837](https://github.com/vllm-project/vllm/pull/61837), [#62550](https://github.com/vllm-project/vllm/pull/62550), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
 | `vllm/models/step5/nvidia/layernorm.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727) |
 | `vllm/models/step5/nvidia/mega_moe.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#65504](https://github.com/vllm-project/vllm/pull/65504) |
-| `vllm/models/step5/nvidia/model.py` | [#49459](https://github.com/vllm-project/vllm/pull/49459), [#61727](https://github.com/vllm-project/vllm/pull/61727), [#61837](https://github.com/vllm-project/vllm/pull/61837), [#62498](https://github.com/vllm-project/vllm/pull/62498), [#62550](https://github.com/vllm-project/vllm/pull/62550), [#63147](https://github.com/vllm-project/vllm/pull/63147), [#63496](https://github.com/vllm-project/vllm/pull/63496), [#63752](https://github.com/vllm-project/vllm/pull/63752), [#65504](https://github.com/vllm-project/vllm/pull/65504), [#65755](https://github.com/vllm-project/vllm/pull/65755), [#67533](https://github.com/vllm-project/vllm/pull/67533), [#68006](https://github.com/vllm-project/vllm/pull/68006), ... (13 total) |
+| `vllm/models/step5/nvidia/model.py` | [#49459](https://github.com/vllm-project/vllm/pull/49459), [#61727](https://github.com/vllm-project/vllm/pull/61727), [#61837](https://github.com/vllm-project/vllm/pull/61837), [#62498](https://github.com/vllm-project/vllm/pull/62498), [#62550](https://github.com/vllm-project/vllm/pull/62550), [#63147](https://github.com/vllm-project/vllm/pull/63147), [#63496](https://github.com/vllm-project/vllm/pull/63496), [#63752](https://github.com/vllm-project/vllm/pull/63752), [#65504](https://github.com/vllm-project/vllm/pull/65504), [#65755](https://github.com/vllm-project/vllm/pull/65755), [#67533](https://github.com/vllm-project/vllm/pull/67533), [#68006](https://github.com/vllm-project/vllm/pull/68006), ... (14 total) |
 | `vllm/models/step5/nvidia/mtp.py` | [#49459](https://github.com/vllm-project/vllm/pull/49459), [#61727](https://github.com/vllm-project/vllm/pull/61727), [#66000](https://github.com/vllm-project/vllm/pull/66000) |
 | `vllm/models/step5/nvidia/ops/__init__.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727) |
 | `vllm/models/step5/nvidia/ops/add.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727) |
@@ -66,10 +66,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e) on 2026-12-07
-- Git-traced PRs: 33
+- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
+- Git-traced PRs: 35
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 33
+- Total PRs in this document: 35
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -110,6 +110,8 @@
 | 2026-12-04 | [#71798](https://github.com/vllm-project/vllm/pull/71798) | merged | [Rust Frontend] Force Qwen Coder family tool-call markers as tokens in the output grammar | `rust/src/chat/tests/grammar_replay/Step-5-Preview.json`, `rust/src/chat/tests/grammar_replay/Step-5-Preview.txt`, `rust/src/parser/src/tool/step5.rs` |
 | 2026-12-04 | [#71799](https://github.com/vllm-project/vllm/pull/71799) | merged | [Rust Frontend] Match delimited reasoning delimiters as tokens in the output grammar | `rust/src/chat/tests/grammar_replay/Step-5-Preview.json`, `rust/src/chat/tests/grammar_replay/Step-5-Preview.txt`, `rust/src/parser/src/reasoning/delimited.rs` |
 | 2026-12-06 | [#72092](https://github.com/vllm-project/vllm/pull/72092) | merged | [Refactor][Models] Remove dead code from modeling files | `vllm/models/deepseek_v4/cpu/model.py`, `vllm/models/inkling/amd/model.py`, `vllm/models/inkling/nvidia/model.py` |
+| 2026-12-07 | [#72173](https://github.com/vllm-project/vllm/pull/72173) | merged | [Rust Frontend] Select parsers through a `ModelRegistry` | `rust/src/parser/src/tool/step5.rs`, `rust/src/chat/src/parser/reasoning/mod.rs`, `rust/src/chat/src/parser/reasoning/tests.rs` |
+| 2026-12-08 | [#72131](https://github.com/vllm-project/vllm/pull/72131) | merged | [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5 | `vllm/models/minimax_m3/nvidia/model.py`, `vllm/models/step5/nvidia/model.py`, `vllm/models/deepseek_v32/nvidia/model.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1001,46 +1003,6 @@ decode = n == requests * qlen and qlen <= self.max_decode_query_len
 
 The third changed file, tests/models/step5/test_prims_ts_attention.py, uses seven live rows plus one padded row, four drafts, and BF16 or FP8. It checks live outputs against a sliding-window reference, inspects the wrapper type, then changes sequence lengths and replays a captured CUDA graph. Measure serving latency separately on the selected backend.
 
-## PR #68129 - [Perf][Step5] Keep PrimTS SWA verify batches on the decode plan
-
-- Link: https://github.com/vllm-project/vllm/pull/68129
-- Status/date: merged / 2026-11-19
-- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/step5/test_prims_ts_attention.py`, `vllm/models/step5/nvidia/prims_ts.py`, `vllm/models/step5/nvidia/sparse_attention.py`; associated commits `0aecc818a9bf`
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +82/-2, 124 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `tests/models/step5/test_prims_ts_attention.py` modified +72/-0 (72 lines); hunks: -9,6 +9,7; -288,3 +289,74 @@ def check():; symbols: check, _swa_reference, test_prims_ts_swa_verify_beyond_four_tokens_uses_decode_plan, run, touching `check, _swa_reference, test_prims_ts_swa_verify_beyond_four_tokens_uses_decode_plan`; `vllm/models/step5/nvidia/prims_ts.py` modified +9/-2 (11 lines); hunks: -11,6 +11,8; -335,8 +337,13 @@ def finish(self, query, cache, out):; symbols: uses_prims_ts_attention, finish, Step5PrimsTSSWA, __init__, touching `uses_prims_ts_attention, finish, Step5PrimsTSSWA`; `vllm/models/step5/nvidia/sparse_attention.py` modified +1/-0 (1 lines); hunks: -129,6 +129,7 @@ def __init__(; symbols: __init__, touching `__init__`.
-- Code diff details:
-  - `tests/models/step5/test_prims_ts_attention.py` modified +72/-0 (72 lines); hunks: -9,6 +9,7; -288,3 +289,74 @@ def check():; symbols: check, _swa_reference, test_prims_ts_swa_verify_beyond_four_tokens_uses_decode_plan, run
-  - `vllm/models/step5/nvidia/prims_ts.py` modified +9/-2 (11 lines); hunks: -11,6 +11,8; -335,8 +337,13 @@ def finish(self, query, cache, out):; symbols: uses_prims_ts_attention, finish, Step5PrimsTSSWA, __init__
-  - `vllm/models/step5/nvidia/sparse_attention.py` modified +1/-0 (1 lines); hunks: -129,6 +129,7 @@ def __init__(; symbols: __init__
-- Key code excerpts:
-
-```diff
-diff -- tests/models/step5/test_prims_ts_attention.py
-@@ -9,6 +9,7 @@
-+    Step5PrimsTSSWA,
-@@ -288,3 +289,74 @@ def check():
-+def _swa_reference(query, cache, table, seq_lens, query_len, window):
-+    output = torch.zeros_like(query, dtype=torch.float32)
-+    groups, page_size = cache.shape[1:3]
-+    heads = query.shape[1] // groups
-diff -- vllm/models/step5/nvidia/prims_ts.py
-@@ -11,6 +11,8 @@
-+# Uniform batches up to this query length use the paged decode plan.
-+_MIN_SWA_DECODE_QUERY_LEN = 4
-@@ -335,8 +337,13 @@ def finish(self, query, cache, out):
--    def __init__(self, model_len, window):
-+    def __init__(self, model_len, window, num_speculative_tokens=0):
-+        # The decode plan is several times faster on uniform batches; keep
-diff -- vllm/models/step5/nvidia/sparse_attention.py
-@@ -129,6 +129,7 @@ def __init__(
-```
-
-- Extracted files (not manually reviewed):
-  - tests: `tests/models/step5/test_prims_ts_attention.py` modified +72/-0
-  - runtime: `vllm/models/step5/nvidia/prims_ts.py` modified +9/-2; `vllm/models/step5/nvidia/sparse_attention.py` modified +1/-0
-- Risk and verification: The selected diff files include tests in `tests/models/step5/test_prims_ts_attention.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #68006 - [Refactor] Use `FULL` instead of `NONE` during MR V2 full-graph capture
 
 - Link: https://github.com/vllm-project/vllm/pull/68006
@@ -1239,6 +1201,22 @@ diff -- vllm/models/inkling/nvidia/model.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/models/deepseek_v4/cpu/model.py` modified +0/-6; `vllm/models/inkling/amd/model.py` modified +0/-6; `vllm/models/inkling/nvidia/model.py` modified +0/-6; `vllm/models/kimi_k3/amd/model.py` modified +0/-6; `vllm/models/kimi_k3/nvidia/model.py` modified +0/-6; `vllm/models/deepseek_v4/amd/model.py` modified +0/-5
 - Risk and verification: Runtime changes concentrate in `vllm/models/deepseek_v4/cpu/model.py`, `vllm/models/inkling/amd/model.py`, `vllm/models/inkling/nvidia/model.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #72173 - [Rust Frontend] Select parsers through a `ModelRegistry`
+
+- Status/date: merged / 2026-12-07T11:10:20Z
+
+The Rust frontend resolves the model's parser selection through a shared registry instead of duplicating model-to-parser decisions at the call sites. Check explicit overrides, default resolution and the exposed support of each API route. A family listed inside a registry test is not itself a new model implementation.
+
+`use crate::registry::ModelRegistry;` · [Changed source: `rust/src/chat/src/backend/hf.rs`](https://github.com/vllm-project/vllm/blob/515a23cd7596df71dd6549451fc83a01e0dd39f3/rust/src/chat/src/backend/hf.rs) · [Full patch, 6,560 lines, 92 files, +1882/−1357](https://github.com/vllm-project/vllm/pull/72173/files)
+
+### PR #72131 - [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5
+
+- Status/date: merged / 2026-12-08T01:25:01Z
+
+With pipeline and sequence parallelism together, later PP stages could process residuals with the wrong row ownership. The NVIDIA implementations now handle shard creation at the appropriate stages, size intermediates accordingly and gather at final boundaries, including auxiliary hidden taps. Compare PP/TP output on padded token counts and with speculative taps enabled.
+
+`packed = sp_all_gather(torch.cat(aux_hidden_states, dim=-1))` · [Changed source: `vllm/models/minimax_m3/nvidia/model.py`](https://github.com/vllm-project/vllm/blob/52c991bb36283d6303f00d8cbea034c57d0eb0ab/vllm/models/minimax_m3/nvidia/model.py) · [Full patch, 382 lines, 6 files, +73/−54](https://github.com/vllm-project/vllm/pull/72131/files)
 
 ## Gap-Closure Notes
 

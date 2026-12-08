@@ -7,7 +7,7 @@ import argparse
 import json
 import re
 from pathlib import Path
-from typing import Sequence
+from typing import Iterator, Sequence
 from urllib.parse import parse_qs, urlsplit
 
 REQUIRED_FILES = {
@@ -92,6 +92,18 @@ GIT_URL = re.compile(
     re.I,
 )
 COMMIT_SHA = re.compile(r"[0-9a-fA-F]{40}")
+# Docker Distribution pull references. The last path component is always a
+# repository name; a registry host, port and image tag are optional.
+REGISTRY_LABEL = r"[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?"
+REGISTRY_HOST = (
+    rf"(?:{REGISTRY_LABEL}(?:\.{REGISTRY_LABEL})*|\[[0-9A-Fa-f:]+\])(?::[0-9]+)?"
+)
+IMAGE_COMPONENT = r"[a-z0-9]+(?:(?:[._]|__|-+)[a-z0-9]+)*"
+IMAGE_DIGEST_REF = re.compile(
+    rf"(?:{REGISTRY_HOST}/)?{IMAGE_COMPONENT}(?:/{IMAGE_COMPONENT})*"
+    r"(?::[A-Za-z0-9_][A-Za-z0-9_.-]{0,127})?"
+    r"@(?:sha256:[0-9a-f]{64}|sha384:[0-9a-f]{96}|sha512:[0-9a-f]{128})"
+)
 
 
 def _finding(filename: str, message: str) -> str:
@@ -216,31 +228,37 @@ def _validate_evidence(
     return findings
 
 
-def _validate_release_revisions(text: str) -> list[str]:
-    """Check Git snapshots in the Source Revisions table supplied with the skill."""
-    findings = []
-    section = False
-    columns = {}
+def _lock_rows(
+    text: str, heading: str, required: set[str]
+) -> Iterator[tuple[int, dict[str, str]]]:
+    """Read the keyed rows of a release-lock table, including reordered columns."""
+    active = False
+    columns = []
     for line_no, raw in enumerate(text.splitlines(), 1):
         line = raw.strip()
         if line.startswith("## "):
-            section = line == "## Source Revisions"
-        if not section or "|" not in line:
-            columns = {}
+            active = line == heading
+        if not active or "|" not in line:
+            columns = []
             continue
         cells = [cell.strip() for cell in re.split(r"(?<!\\)\|", line.strip("|"))]
         headers = [cell.lower() for cell in cells]
-        if "public source" in headers and "immutable revision" in headers:
-            columns = {name: i for i, name in enumerate(headers)}
-            continue
-        if not columns or columns["public source"] >= len(cells):
-            continue
-        source = GIT_URL.search(cells[columns["public source"]])
+        if required.issubset(headers):
+            columns = headers
+        elif columns:
+            yield line_no, dict(zip(columns, cells))
+
+
+def _validate_release_revisions(text: str) -> list[str]:
+    """Check Git snapshots and verified container references in the bundled tables."""
+    findings = []
+    for line_no, row in _lock_rows(
+        text, "## Source Revisions", {"public source", "immutable revision"}
+    ):
+        source = GIT_URL.search(row.get("public source", ""))
         if source is None:
             continue
-        idx = columns["immutable revision"]
-        revision = cells[idx] if idx < len(cells) else ""
-        ref = revision.strip("`")
+        ref = row.get("immutable revision", "").strip("`")
         # Accept a Markdown commit link as well as a literal full revision.
         if match := re.fullmatch(r"\[[^\]]+\]\((https://[^\s)]+)\)", ref):
             ref = match[1]
@@ -257,6 +275,25 @@ def _validate_release_revisions(text: str) -> list[str]:
                 f"line {line_no} requires an immutable Git commit matching the public source",
             )
         )
+    for line_no, row in _lock_rows(
+        text, "## Artifacts", {"artifact", "public identifier", "verified"}
+    ):
+        kind = row.get("artifact", "").strip("`").casefold()
+        status = row.get("verified", "").strip("`").casefold()
+        if kind not in {"image", "container image", "runtime image"} or not re.match(
+            r"^(?:yes|true|verified|passed)\b", status
+        ):
+            continue
+        identifier = row.get("public identifier", "").strip("`")
+        # The digest qualifies the same pull reference, including an optional
+        # registry port or tag. A Git SHA in the build column pins only source.
+        if not IMAGE_DIGEST_REF.fullmatch(identifier):
+            findings.append(
+                _finding(
+                    "release-lock.md",
+                    f"line {line_no} requires a verified image pull reference with its manifest digest",
+                )
+            )
     return findings
 
 

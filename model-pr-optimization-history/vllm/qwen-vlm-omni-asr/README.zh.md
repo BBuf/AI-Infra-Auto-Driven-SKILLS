@@ -45,7 +45,7 @@
 | `vllm/model_executor/models/qwen2_vl.py` | [#7905](https://github.com/vllm-project/vllm/pull/7905), [#8442](https://github.com/vllm-project/vllm/pull/8442), [#8696](https://github.com/vllm-project/vllm/pull/8696), [#8770](https://github.com/vllm-project/vllm/pull/8770), [#8837](https://github.com/vllm-project/vllm/pull/8837), [#9250](https://github.com/vllm-project/vllm/pull/9250), [#10112](https://github.com/vllm-project/vllm/pull/10112), [#10169](https://github.com/vllm-project/vllm/pull/10169), [#10221](https://github.com/vllm-project/vllm/pull/10221), [#11258](https://github.com/vllm-project/vllm/pull/11258), [#11430](https://github.com/vllm-project/vllm/pull/11430), [#11663](https://github.com/vllm-project/vllm/pull/11663), ... (32 total) |
 | `vllm/model_executor/models/qwen3_asr.py` | [#33312](https://github.com/vllm-project/vllm/pull/33312), [#33410](https://github.com/vllm-project/vllm/pull/33410), [#33644](https://github.com/vllm-project/vllm/pull/33644), [#35415](https://github.com/vllm-project/vllm/pull/35415), [#37247](https://github.com/vllm-project/vllm/pull/37247), [#42478](https://github.com/vllm-project/vllm/pull/42478), [#52824](https://github.com/vllm-project/vllm/pull/52824), [#57146](https://github.com/vllm-project/vllm/pull/57146), [#60979](https://github.com/vllm-project/vllm/pull/60979), [#66097](https://github.com/vllm-project/vllm/pull/66097), [#68099](https://github.com/vllm-project/vllm/pull/68099), [#68831](https://github.com/vllm-project/vllm/pull/68831) |
 | `vllm/model_executor/models/qwen3_asr_forced_aligner.py` | [#63274](https://github.com/vllm-project/vllm/pull/63274), [#66097](https://github.com/vllm-project/vllm/pull/66097) |
-| `vllm/model_executor/models/qwen3_asr_realtime.py` | [#34613](https://github.com/vllm-project/vllm/pull/34613), [#35869](https://github.com/vllm-project/vllm/pull/35869) |
+| `vllm/model_executor/models/qwen3_asr_realtime.py` | [#34613](https://github.com/vllm-project/vllm/pull/34613), [#35869](https://github.com/vllm-project/vllm/pull/35869), [#61031](https://github.com/vllm-project/vllm/pull/61031) |
 | `vllm/model_executor/models/qwen3_omni_moe_thinker.py` | [#25550](https://github.com/vllm-project/vllm/pull/25550), [#26608](https://github.com/vllm-project/vllm/pull/26608), [#26815](https://github.com/vllm-project/vllm/pull/26815), [#27705](https://github.com/vllm-project/vllm/pull/27705), [#27721](https://github.com/vllm-project/vllm/pull/27721), [#27920](https://github.com/vllm-project/vllm/pull/27920), [#29255](https://github.com/vllm-project/vllm/pull/29255), [#29828](https://github.com/vllm-project/vllm/pull/29828), [#29896](https://github.com/vllm-project/vllm/pull/29896), [#29974](https://github.com/vllm-project/vllm/pull/29974), [#31007](https://github.com/vllm-project/vllm/pull/31007), [#31790](https://github.com/vllm-project/vllm/pull/31790), ... (45 total) |
 | `vllm/model_executor/models/qwen3_vl.py` | [#24727](https://github.com/vllm-project/vllm/pull/24727), [#24955](https://github.com/vllm-project/vllm/pull/24955), [#25337](https://github.com/vllm-project/vllm/pull/25337), [#25347](https://github.com/vllm-project/vllm/pull/25347), [#25557](https://github.com/vllm-project/vllm/pull/25557), [#25646](https://github.com/vllm-project/vllm/pull/25646), [#25648](https://github.com/vllm-project/vllm/pull/25648), [#25788](https://github.com/vllm-project/vllm/pull/25788), [#26000](https://github.com/vllm-project/vllm/pull/26000), [#27104](https://github.com/vllm-project/vllm/pull/27104), [#27705](https://github.com/vllm-project/vllm/pull/27705), [#28663](https://github.com/vllm-project/vllm/pull/28663), ... (37 total) |
 | `vllm/model_executor/models/qwen3_vl_moe.py` | [#24727](https://github.com/vllm-project/vllm/pull/24727), [#24955](https://github.com/vllm-project/vllm/pull/24955), [#25300](https://github.com/vllm-project/vllm/pull/25300), [#26000](https://github.com/vllm-project/vllm/pull/26000), [#42394](https://github.com/vllm-project/vllm/pull/42394), [#42716](https://github.com/vllm-project/vllm/pull/42716), [#43272](https://github.com/vllm-project/vllm/pull/43272), [#44863](https://github.com/vllm-project/vllm/pull/44863), [#59853](https://github.com/vllm-project/vllm/pull/59853), [#68314](https://github.com/vllm-project/vllm/pull/68314) |
@@ -58,10 +58,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
-- git 追溯 PR 数: 163
+- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
+- git 追溯 PR 数: 164
 - 原文档显式引用补充 PR 数: 16
-- 当前文档总 PR 数: 179
+- 当前文档总 PR 数: 180
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -248,6 +248,7 @@
 | 2026-11-30 | [#70521](https://github.com/vllm-project/vllm/pull/70521) | merged | [Bugfix] Qwen3-VL video: replace the placeholder transformers replaces (huggingface/transformers#51229) | `vllm/model_executor/models/qwen3_vl.py`, `vllm/model_executor/models/lfm3_omni.py` |
 | 2026-12-03 | [#68083](https://github.com/vllm-project/vllm/pull/68083) | merged | [Bugfix][Multimodal] Pass FlashInfer metadata in the Qwen3-Omni audio encoder | `tests/models/multimodal/generation/test_qwen3_asr.py`, `vllm/model_executor/models/qwen3_omni_moe_thinker.py` |
 | 2026-12-07 | [#71298](https://github.com/vllm-project/vllm/pull/71298) | merged | [Perf] Packed varlen audio encoder for fixed-window transformer encoder (GLM-ASR) | `vllm/model_executor/models/glmasr.py`, `vllm/model_executor/models/glmasr_utils.py` |
+| 2026-12-07 | [#61031](https://github.com/vllm-project/vllm/pull/61031) | merged | [Bugfix] Apply session.update language and prompt to Qwen3-ASR realtime | `vllm/model_executor/models/qwen3_asr_realtime.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -6119,6 +6120,14 @@ diff -- vllm/model_executor/models/glmasr_utils.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/glmasr.py` modified +140/-100; `vllm/model_executor/models/glmasr_utils.py` modified +0/-69
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/glmasr.py`, `vllm/model_executor/models/glmasr_utils.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #61031 - [Bugfix] Apply session.update language and prompt to Qwen3-ASR realtime
+
+- 状态/时间: merged / 2026-12-07T20:08:18Z
+
+Qwen3-ASR 实时会话以前忽略客户端更新的语言及提示。连接现在保存这些字段，由模型使用与 REST 相同的转写配置构建生成提示。应比较默认与更新会话的提示 token 数及转写行为，并回归其他实时后端。
+
+`stt_config = cls.get_speech_to_text_config(model_config, "transcribe")` · [改动源码: `vllm/model_executor/models/qwen3_asr_realtime.py`](https://github.com/vllm-project/vllm/blob/54d590dfea08569e5b366ac52fa78aea37015697/vllm/model_executor/models/qwen3_asr_realtime.py) · [完整补丁 381 行，8 个文件，+146/−28](https://github.com/vllm-project/vllm/pull/61031/files)
 
 ## 补漏结论
 

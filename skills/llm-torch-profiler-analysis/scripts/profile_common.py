@@ -234,7 +234,11 @@ def load_trace_json(path: Path) -> dict:
 
 @lru_cache(maxsize=256)
 def trace_kind(
-    path: Path, signature: Tuple[int, int], *, explicit_file: bool = False
+    path: Path,
+    signature: Tuple[int, int],
+    *,
+    explicit_file: bool = False,
+    pid_substring: Optional[str] = None,
 ) -> Optional[str]:
     # A fixed profiler filename may be rewritten. Cache only the verdict for this
     # file version, never the (potentially multi-GB) decoded event list.
@@ -252,6 +256,7 @@ def trace_kind(
             return None
         has_kernel = any(
             isinstance(event, dict)
+            and (not pid_substring or pid_substring in str(event.get("pid", "")))
             and event.get("cat") not in ("gpu_memcpy", "gpu_memset")
             and is_gpu_kernel_event(event)
             for event in events
@@ -444,8 +449,17 @@ def detect_framework_from_server_args(server_args: Optional[dict]) -> Optional[s
 
 
 def detect_framework_from_trace(trace: object) -> Optional[str]:
+    events = extract_trace_events(trace)
+    # Framework-owned user ranges can occur after thousands of Kineto CPU
+    # ops. GPU library names alone can also occur under another serving engine.
+    if any(
+        event.get("cat") in ("user_annotation", "gpu_user_annotation")
+        and str(event.get("name", "")).startswith("sglang.vlm.")
+        for event in events
+    ):
+        return "sglang"
     text_samples: List[str] = []
-    for event in extract_trace_events(trace)[:256]:
+    for event in events[:256]:
         text_samples.extend(
             [
                 str(event.get("name", "")),
@@ -623,7 +637,7 @@ def discover_trace_files(
 
 
 def discover_trace_targets(
-    path: Path, all_traces: bool
+    path: Path, all_traces: bool, pid_substring: Optional[str] = None
 ) -> Tuple[List[Path], Optional[dict]]:
     if path.is_file():
         kind = trace_kind(path, trace_signature(path), explicit_file=True)
@@ -671,22 +685,33 @@ def discover_trace_targets(
     # Try original workers first. A CPU-only or incomplete original must
     # not hide the merged GPU export of the same capture.
     selected = []
+    original_stages = set()
     for merged in (False, True):
         stages = set()
         for trace in sorted(traces, key=priority):
             if trace.name.startswith("merged-") != merged:
                 continue
             stage = parse_stage(trace)
+            if merged and (
+                stage in original_stages or (stage == "all" and original_stages)
+            ):
+                continue
             if not all_traces and stage in stages:
                 continue
-            if trace_kind(trace, trace_signature(trace)) == "gpu":
+            if (
+                trace_kind(trace, trace_signature(trace), pid_substring=pid_substring)
+                == "gpu"
+            ):
                 selected.append(trace)
                 stages.add(stage)
-        if selected:
-            break
+        if not merged:
+            original_stages = stages
     if not selected:
+        selector = (
+            f" matching --pid-substring {pid_substring!r}" if pid_substring else ""
+        )
         raise ValueError(
-            f"No timed GPU kernels under {trace_dir}. Select a worker GPU trace."
+            f"No timed GPU kernels{selector} under {trace_dir}. Select a worker GPU trace."
         )
 
     selected.sort(key=lambda item: (STAGE_ORDER.get(parse_stage(item), 99), item.name))

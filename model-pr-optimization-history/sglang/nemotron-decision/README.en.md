@@ -10,17 +10,17 @@
 | `python/sglang/srt/arg_groups/model_overrides/nemotron_decision.py` | [#51364](https://github.com/sgl-project/sglang/pull/51364) |
 | `python/sglang/srt/configs/nemotron_decision.py` | [#51364](https://github.com/sgl-project/sglang/pull/51364) |
 | `python/sglang/srt/entrypoints/systemone/nemotron_decision.py` | [#51364](https://github.com/sgl-project/sglang/pull/51364) |
-| `python/sglang/srt/models/nemotron_decision.py` | [#51364](https://github.com/sgl-project/sglang/pull/51364) |
+| `python/sglang/srt/models/nemotron_decision.py` | [#51364](https://github.com/sgl-project/sglang/pull/51364), [#56084](https://github.com/sgl-project/sglang/pull/56084) |
 | `test/manual/prefill_only/test_nemotron_decision.py` | [#51364](https://github.com/sgl-project/sglang/pull/51364) |
 | `test/registered/unit/entrypoints/systemone/test_nemotron_decision.py` | [#51364](https://github.com/sgl-project/sglang/pull/51364) |
 | `test/registered/unit/managers/test_nemotron_decision_admission.py` | [#51364](https://github.com/sgl-project/sglang/pull/51364) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [71f4cf9dd5ab](https://github.com/sgl-project/sglang/commit/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4) on 2026-12-07
-- Git-traced PRs: 1
+- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
+- Git-traced PRs: 2
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 1
+- Total PRs in this document: 2
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -29,6 +29,7 @@
 | Date | PR | State | Title | Main files |
 | --- | --- | --- | --- | --- |
 | 2026-12-07 | [#51364](https://github.com/sgl-project/sglang/pull/51364) | merged | [Feat] nemotron-decision: Add Nemotron Decision 8B support | `test/registered/unit/entrypoints/systemone/test_nemotron_decision.py`, `python/sglang/srt/entrypoints/systemone/nemotron_decision.py`, `python/sglang/srt/configs/nemotron_decision.py` |
+| 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/nemotron_decision.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -48,6 +49,14 @@ Both `/v1/systemone` and `/v1/decisions` use the same checkpoint encoder. It loa
 Each question needs its entire prompt in one prefill. SGLang disables chunking and radix reuse. With automatic memory sizing, GPUs with at least 60 GiB get a default ceiling of 131,072 tokens. Smaller or unknown devices and an explicit static memory fraction default to 16,384. The checkpoint, server and scheduler may impose a lower limit. On this revision shared-state packing is rejected. The tokenizer manager checks admission before truncation, including direct embedding inputs and session requests. [Budget and overrides](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/python/sglang/srt/arg_groups/model_overrides/nemotron_decision.py) · [Request admission](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/python/sglang/srt/managers/tokenizer_manager.py)
 
 The upstream manual serving test launches with a 16,384-token limit and exercises concurrent requests, a wide candidate set and invalid requests followed by a valid read. Unit tests cover calibration independently of label mass, and the loader test inspects the fused weight dtype and packed width. The PR author's separate 131,072-token runs establish admission at those configurations. The long-context marker check returned one of three expected answers, including on the Transformers reference. [Serving cases](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/test/manual/prefill_only/test_nemotron_decision.py) · [Encoder tests](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/test/registered/unit/entrypoints/systemone/test_nemotron_decision.py) · [Mixed-precision loader test](https://github.com/sgl-project/sglang/blob/71f4cf9dd5ab17dc7ea796b7740bf803cfe2efd4/test/registered/unit/model_loader/test_modelopt_loader.py)
+
+### PR #56084 - [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py
+
+- Status/date: merged / 2026-12-07T22:50:30Z
+
+Weight-name mapping and automatic loading were imported from the models package by loaders and model implementations. Their common home is now model_loader.auto_loader; the changed checkpoint classes import the shared implementation there. Check importability and a load with remapped names. This refactor alone establishes no change in serving speed.
+
+`from sglang.srt.model_loader.auto_loader import WeightsMapper` · [Changed source: `python/sglang/srt/layers/quantization/base_config.py`](https://github.com/sgl-project/sglang/blob/ff9b508f36b3d6ab5a26ec63e902e2a2389325a5/python/sglang/srt/layers/quantization/base_config.py) · [Full patch, 1,231 lines, 42 files, +290/−286](https://github.com/sgl-project/sglang/pull/56084/files)
 
 ## Gap-Closure Notes
 

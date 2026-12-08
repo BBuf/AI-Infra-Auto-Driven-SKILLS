@@ -4,15 +4,15 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` | [#43556](https://github.com/vllm-project/vllm/pull/43556), [#44880](https://github.com/vllm-project/vllm/pull/44880), [#48500](https://github.com/vllm-project/vllm/pull/48500), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#53306](https://github.com/vllm-project/vllm/pull/53306), [#58550](https://github.com/vllm-project/vllm/pull/58550), [#67533](https://github.com/vllm-project/vllm/pull/67533), [#68510](https://github.com/vllm-project/vllm/pull/68510), [#69244](https://github.com/vllm-project/vllm/pull/69244), [#70362](https://github.com/vllm-project/vllm/pull/70362) |
+| `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` | [#30960](https://github.com/vllm-project/vllm/pull/30960), [#43556](https://github.com/vllm-project/vllm/pull/43556), [#44880](https://github.com/vllm-project/vllm/pull/44880), [#48500](https://github.com/vllm-project/vllm/pull/48500), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#53306](https://github.com/vllm-project/vllm/pull/53306), [#58550](https://github.com/vllm-project/vllm/pull/58550), [#67533](https://github.com/vllm-project/vllm/pull/67533), [#68510](https://github.com/vllm-project/vllm/pull/68510), [#69244](https://github.com/vllm-project/vllm/pull/69244), [#70362](https://github.com/vllm-project/vllm/pull/70362) |
 | `vllm/model_executor/models/bailing_moe_linear.py` | [#35102](https://github.com/vllm-project/vllm/pull/35102), [#35782](https://github.com/vllm-project/vllm/pull/35782), [#35949](https://github.com/vllm-project/vllm/pull/35949), [#37195](https://github.com/vllm-project/vllm/pull/37195), [#37487](https://github.com/vllm-project/vllm/pull/37487), [#40671](https://github.com/vllm-project/vllm/pull/40671), [#40859](https://github.com/vllm-project/vllm/pull/40859), [#41184](https://github.com/vllm-project/vllm/pull/41184), [#41185](https://github.com/vllm-project/vllm/pull/41185), [#41188](https://github.com/vllm-project/vllm/pull/41188), [#43410](https://github.com/vllm-project/vllm/pull/43410), [#43556](https://github.com/vllm-project/vllm/pull/43556), ... (21 total) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [486a9b171d0e](https://github.com/vllm-project/vllm/commit/486a9b171d0e956e25d4883b3dcd9e4a6f92fa1e)（2026-12-07）
-- git 追溯 PR 数: 26
+- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
+- git 追溯 PR 数: 27
 - 原文档显式引用补充 PR 数: 26
-- 当前文档总 PR 数: 52
+- 当前文档总 PR 数: 53
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -72,6 +72,7 @@
 | 2026-11-28 | [#69244](https://github.com/vllm-project/vllm/pull/69244) | merged | [Perf][Model] Export Bailing V2.5 linear attention prefill checkpoints | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
 | 2026-11-30 | [#70362](https://github.com/vllm-project/vllm/pull/70362) | merged | [Cleanup] Remove unused MiniMaxText01 linear attention code | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
 | 2026-12-03 | [#70858](https://github.com/vllm-project/vllm/pull/70858) | merged | [CI] Add pre-commit dead code check using unref | `vllm/model_executor/models/bailing_moe_linear.py` |
+| 2026-12-07 | [#30960](https://github.com/vllm-project/vllm/pull/30960) | merged | Migrate from `mypy` to `ty` | `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1918,6 +1919,14 @@ diff -- vllm/model_executor/models/bailing_moe_linear.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/bailing_moe_linear.py` modified +0/-3
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/bailing_moe_linear.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #30960 - Migrate from `mypy` to `ty`
+
+- 状态/时间: merged / 2026-12-07T12:32:18Z
+
+仓库从 mypy 迁移至 ty，将已有诊断写入 baseline，覆盖相关模型和测试模块。修改接口时应查看类型检查配置并用新检查器重跑该模块。此条出现在文件历史中，不能作为模型数值或吞吐验证结果。
+
+`baseline = "tools/pre_commit/ty-baseline.json"` · [改动源码: `pyproject.toml`](https://github.com/vllm-project/vllm/blob/e07cf4be9f4f1954597f6ec854f293f73e172d3a/pyproject.toml) · [完整补丁 18,520 行，120 个文件，+16364/−290](https://github.com/vllm-project/vllm/pull/30960/files)
 
 ## 补漏结论
 

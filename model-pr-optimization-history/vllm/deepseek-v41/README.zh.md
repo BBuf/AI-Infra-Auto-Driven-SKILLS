@@ -49,7 +49,7 @@
 | `tests/kernels/models/amd/test_dsv41_gfx942_fused_markov.py` | [#60731](https://github.com/vllm-project/vllm/pull/60731), [#63891](https://github.com/vllm-project/vllm/pull/63891) |
 | `tests/kernels/models/amd/test_dsv41_gfx942_sparse_indexer.py` | [#60731](https://github.com/vllm-project/vllm/pull/60731) |
 | `tests/kernels/models/amd/test_dsv41_gfx942_topk.py` | [#60731](https://github.com/vllm-project/vllm/pull/60731), [#67936](https://github.com/vllm-project/vllm/pull/67936) |
-| `tests/kernels/models/amd/test_dsv41_largestep_moe.py` | [#68033](https://github.com/vllm-project/vllm/pull/68033) |
+| `tests/kernels/models/amd/test_dsv41_largestep_moe.py` | [#68033](https://github.com/vllm-project/vllm/pull/68033), [#72065](https://github.com/vllm-project/vllm/pull/72065) |
 | `tests/kernels/models/amd/test_dsv41_mono_gfx942.py` | [#60731](https://github.com/vllm-project/vllm/pull/60731), [#63816](https://github.com/vllm-project/vllm/pull/63816), [#67540](https://github.com/vllm-project/vllm/pull/67540) |
 | `tests/kernels/models/amd/test_dsv41_mxfp8_input_fusion.py` | [#67906](https://github.com/vllm-project/vllm/pull/67906) |
 | `tests/kernels/test_deepseek_v4_cpu_kernels.py` | 未匹配到收录的 PR |
@@ -84,14 +84,14 @@
 | `tests/models/deepseek_v41/nvidia/specialized_decode/test_all_gather.py` | [#63921](https://github.com/vllm-project/vllm/pull/63921) |
 | `tests/models/deepseek_v41/nvidia/specialized_decode/test_decode_topk.py` | [#63921](https://github.com/vllm-project/vllm/pull/63921) |
 | `tests/models/deepseek_v41/nvidia/specialized_decode/test_kernels.py` | [#61868](https://github.com/vllm-project/vllm/pull/61868), [#61869](https://github.com/vllm-project/vllm/pull/61869), [#63914](https://github.com/vllm-project/vllm/pull/63914), [#63921](https://github.com/vllm-project/vllm/pull/63921), [#65552](https://github.com/vllm-project/vllm/pull/65552) |
-| ... | 323 more files omitted from table; all were used for git tracing. |
+| ... | 324 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea1e6f65f2fe](https://github.com/vllm-project/vllm/commit/ea1e6f65f2fec8acafa150f4bea697fbee75bb61)（2026-12-08）
-- git 追溯 PR 数: 216
+- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
+- git 追溯 PR 数: 218
 - 原文档显式引用补充 PR 数: 1
-- 当前文档总 PR 数: 217
+- 当前文档总 PR 数: 219
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -316,6 +316,8 @@
 | 2026-12-06 | [#67560](https://github.com/vllm-project/vllm/pull/67560) | merged | [ROCm][DSv4.1] Enable Tensor scale FP8 KV Cache for Sparse MLA of Mono Kernel | `vllm/models/deepseek_v41/amd/mono/attention/back.py`, `vllm/models/deepseek_v41/amd/mono/attention/front.py`, `tests/models/test_dsv41_mono_numerics.py` |
 | 2026-12-07 | [#69415](https://github.com/vllm-project/vllm/pull/69415) | merged | [ROCm][Feat] Initial support for amd-kernels integration and add routes for DeepSeek-V4.1-Flash DEP8 path | `vllm/models/deepseek_v41/amd/akr_mhc.py`, `tests/models/deepseek_v41/amd/test_amd_kernels_routes_gpu.py`, `vllm/models/deepseek_v41/amd/akr_attn.py` |
 | 2026-12-07 | [#72441](https://github.com/vllm-project/vllm/pull/72441) | merged | [ROCm][DSv4.1] Import amd_kernels in akr_experts.post_load only when a layer needs it | `vllm/models/deepseek_v41/amd/akr_experts.py` |
+| 2026-12-07 | [#72065](https://github.com/vllm-project/vllm/pull/72065) | merged | [ROCm][DSv4.1] Cache compiled launchers in gfx942 large-step MoE | `vllm/models/deepseek_v41/amd/largestep/moe.py`, `tests/kernels/models/amd/test_dsv41_largestep_moe.py` |
+| 2026-12-08 | [#72131](https://github.com/vllm-project/vllm/pull/72131) | merged | [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5 | `vllm/models/minimax_m3/nvidia/model.py`, `vllm/models/step5/nvidia/model.py`, `vllm/models/deepseek_v32/nvidia/model.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -7966,6 +7968,22 @@ from amd_kernels.moe import fused_ep_expert_weights, prepare_expert_parallel
 ```
 
 目标模型没有合格层时仍会把 fused_ep8 路由标记为不可用。空草稿直接返回并保留目标路由。有合格层时仍需要内核包、预处理权重和按首层形状建立的专家并行上下文。排查启动失败时应分别验证三条路径；这次修改的是可选依赖加载时机，专家计算及集合通信顺序沿用原实现。[完整 diff，akr_experts.py 共 22 行，+2/−2](https://github.com/vllm-project/vllm/pull/72441/files) · [层筛选与上下文建立](https://github.com/vllm-project/vllm/blob/ea1e6f65f2fec8acafa150f4bea697fbee75bb61/vllm/models/deepseek_v41/amd/akr_experts.py#L68-L119)。
+
+### PR #72065 - [ROCm][DSv4.1] Cache compiled launchers in gfx942 large-step MoE
+
+- 状态/时间: merged / 2026-12-07T19:06:46Z
+
+gfx942 的 large-step MoE 在 eager 模式逐步重复编译。排序、输入量化、up/gate、隐层量化、down 与合并六个阶段改用已编译的 callable。内核测试运行后逐个检查六个缓存；重放时分别记录首步编译和后续步的延时。
+
+`_run_compiled(self.sort, ids.data_ptr(), p, tab, cnt, st)` · [改动源码: `vllm/models/deepseek_v41/amd/largestep/moe.py`](https://github.com/vllm-project/vllm/blob/8c6e63b067f247263b97460e6f39be51e8b44d78/vllm/models/deepseek_v41/amd/largestep/moe.py) · [完整补丁 65 行，2 个文件，+15/−6](https://github.com/vllm-project/vllm/pull/72065/files)
+
+### PR #72131 - [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5
+
+- 状态/时间: merged / 2026-12-08T01:25:01Z
+
+PP 与序列并行同时启用时，后续流水级可能按错误的 token 行归属处理残差。多种 NVIDIA 模型实现调整分片位置与中间缓冲大小，在最终边界合并，辅助 hidden tap 也按此处理。应在 token 数需要填充并启用推测 tap 时对齐 PP/TP 输出。
+
+`packed = sp_all_gather(torch.cat(aux_hidden_states, dim=-1))` · [改动源码: `vllm/models/minimax_m3/nvidia/model.py`](https://github.com/vllm-project/vllm/blob/52c991bb36283d6303f00d8cbea034c57d0eb0ab/vllm/models/minimax_m3/nvidia/model.py) · [完整补丁 382 行，6 个文件，+73/−54](https://github.com/vllm-project/vllm/pull/72131/files)
 
 ## 补漏结论
 

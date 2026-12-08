@@ -4,15 +4,16 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/DeepSeek/DeepSeek-R1.mdx` | 未匹配到收录的 PR |
+| `docs/cookbook/autoregressive/DeepSeek/DeepSeek-R1.mdx` | [#46271](https://github.com/sgl-project/sglang/pull/46271) |
 | `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3.mdx` | 未匹配到收录的 PR |
 | `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_1.mdx` | 未匹配到收录的 PR |
 | `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_2.mdx` | 未匹配到收录的 PR |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/deepseek_r1.mdx` | 未匹配到收录的 PR |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_r1.mdx` | 未匹配到收录的 PR |
 | `docs/docs/references/multi_node_deployment/rbg_pd/deepseekv32_pd.mdx` | 未匹配到收录的 PR |
+| `docs/scripts/tests/deepseek-r1-ascend.test.mjs` | [#46271](https://github.com/sgl-project/sglang/pull/46271) |
 | `docs/src/snippets/autoregressive/deepseek-r1-advanced-deployment.jsx` | 未匹配到收录的 PR |
-| `docs/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx` | [#46271](https://github.com/sgl-project/sglang/pull/46271) |
 | `docs/src/snippets/autoregressive/deepseek-v3-deployment.jsx` | 未匹配到收录的 PR |
 | `docs/src/snippets/autoregressive/deepseek-v31-deployment.jsx` | 未匹配到收录的 PR |
 | `docs/src/snippets/autoregressive/deepseek-v32-deployment.jsx` | 未匹配到收录的 PR |
@@ -67,10 +68,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
-- git 追溯 PR 数: 112
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
+- git 追溯 PR 数: 113
 - 原文档显式引用补充 PR 数: 224
-- 当前文档总 PR 数: 336
+- 当前文档总 PR 数: 337
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -414,6 +415,7 @@
 | 2026-09-22 | [#7005](https://github.com/sgl-project/sglang/pull/7005) | closed | FlowMLA: zero-overhead DP MLA throughput boost via memory optimization | `python/sglang/srt/layers/linear.py`, `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/model_executor/cuda_graph_runner.py` |
 | 2026-11-17 | [#49384](https://github.com/sgl-project/sglang/pull/49384) | merged | [CI] [AMD] deepseek-r1: Align the MI35x MXFP4 TP4 MTP GSM8K gate with the non-MTP test | `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_tp4_mtp_mi35x.py` |
 | 2026-11-24 | [#43544](https://github.com/sgl-project/sglang/pull/43544) | merged | [Fix] function_call: Match the first buffered call in DeepSeek V3/V3.1 streaming | `python/sglang/srt/function_call/deepseekv31_detector.py`, `python/sglang/srt/function_call/deepseekv3_detector.py` |
+| 2026-12-07 | [#46271](https://github.com/sgl-project/sglang/pull/46271) | merged | [Doc] [NPU] cookbook: Add Ascend A3 deployment scenarios for DeepSeek-R1 (W4A8) | `docs/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx`, `docs/scripts/tests/deepseek-r1-ascend.test.mjs`, `docs/cookbook/autoregressive/DeepSeek/DeepSeek-R1.mdx` |
 
 ## 逐 PR diff 审计卡
 
@@ -11751,6 +11753,14 @@ diff -- python/sglang/srt/function_call/deepseekv3_detector.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/function_call/deepseekv31_detector.py` modified +2/-1; `python/sglang/srt/function_call/deepseekv3_detector.py` modified +2/-1
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/deepseekv31_detector.py`, `python/sglang/srt/function_call/deepseekv3_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #46271 - [Doc] [NPU] cookbook: Add Ascend A3 deployment scenarios for DeepSeek-R1 (W4A8)
+
+- 状态/时间: merged / 2026-12-07T13:09:05Z
+
+DeepSeek-R1 手册增加 Ascend A3 的 W4A8 场景。测试区分单机 TP16 和指定昇腾传输后端的 PD 分离，检查生成参数及设备数。复现时固定 CANN 与镜像，在所选拓扑上同时核对两端。
+
+`"--disaggregation-transfer-backend ascend",` · [改动源码: `docs/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx`](https://github.com/sgl-project/sglang/blob/bdb329b616c55f12c455258b1f37ec7363e6c1dc/docs/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx) · [完整补丁 672 行，4 个文件，+499/−39](https://github.com/sgl-project/sglang/pull/46271/files)
 
 ## 补漏结论
 

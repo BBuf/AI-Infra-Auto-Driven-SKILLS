@@ -293,6 +293,18 @@ harness before doing deeper manual debugging:
 Prefer replay-backed bisect when the regression depends on request shape or
 long-running serving state.
 
+For a throughput drop or queue spike, save `metrics.txt` immediately before
+and after the affected interval on the same endpoint. A lifetime mean in one
+bundle can hide a short incident. Compare the two raw scrapes using:
+
+```bash
+python3 scripts/incident_artifact_tool.py compare-scrapes before/metrics.txt after/metrics.txt
+```
+
+The JSON reports request and token increments and observation-weighted TTFT,
+end-to-end and queue means for the interval. Inspect `unavailable` for missing
+series, counter resets and changed labels before interpreting an empty metric.
+
 ### 5. Switch tools when the boundary is clear
 
 Switch tools once the fault class is clear:

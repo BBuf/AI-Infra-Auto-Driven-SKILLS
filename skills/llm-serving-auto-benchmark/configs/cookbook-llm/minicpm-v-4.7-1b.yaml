@@ -1,0 +1,82 @@
+schema_version: 1
+source:
+  kind: llm_serving_cookbook
+  source_recipe_file: sglang/python/sglang/cli/_commands/openbmb--MiniCPM-V-4.7-1B.json
+  recorded_heads:
+    sglang: 1e14b05c174142c087e2c88ffc2545c8e673112c
+    vllm: b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9
+    tensorrt_llm: a08399bed39147c05f87b7aefe81bf9f8ecc6ecc
+    tokenspeed: 8573652c428e41d8c5c735fe502534092c20108c
+  translation: Upstream verified single-node command with a pinned checkpoint. Benchmark uses text-only
+    chat and summarization.
+  required_image: lmsysorg/sglang:dev-minicpm-v-4.7
+  cookbook_cell: https://docs.sglang.io/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_7#hw=gb300&variant=1b&quant=bf16&nodes=single&spec=none
+model:
+  name: openbmb/MiniCPM-V-4.7-1B
+  tokenizer: openbmb/MiniCPM-V-4.7-1B
+  precision: bf16
+  quantization: model default
+hardware:
+  accelerator: NVIDIA GB300
+  gpu_count: 1
+  multi_node: false
+dataset:
+  kind: random
+  num_prompts: 80
+  scenario_names:
+  - chat
+  - summarization
+  input_len:
+  - 1000
+  - 8000
+  output_len:
+  - 1000
+  - 1000
+benchmark:
+  endpoint: /v1/chat/completions
+  backend: openai-compatible
+  tokenizer: ./tokenizers/minicpm-v-4.7-1b-ad9bf379feb7
+  max_concurrency:
+  - null
+  - 8
+  - 16
+  extra_request_body:
+    temperature: 0.0
+  qps:
+    lower: 0.25
+    upper: 4.0
+    tolerance: 0.1
+  sla:
+    max_p50_ttft_ms: 1500
+    max_p50_tpot_ms: 30
+    min_success_rate: 0.99
+  output_dir: ./auto_benchmark_results/cookbook-llm/minicpm-v-4.7-1b
+search:
+  tier: 1
+  max_candidates_per_framework: 1
+  candidate_generation: baseline_first_bounded_product
+  resume: true
+frameworks:
+  sglang:
+    enabled: true
+    support_status: verified_at_recorded_head
+    server_command: sglang serve
+    config_source: sglang_native_cookbook
+    base_server_flags:
+      model_path: openbmb/MiniCPM-V-4.7-1B
+      mamba_radix_cache_strategy: extra_buffer
+      reasoning_parser: auto
+      tool_call_parser: auto
+      host: 0.0.0.0
+      port: 30000
+      revision: ad9bf379feb71204c888b22923d63322452407f9
+    search_space: {}
+  vllm:
+    enabled: false
+    support_status: not_verified_at_recorded_head
+  tensorrt_llm:
+    enabled: false
+    support_status: not_verified_at_recorded_head
+  tokenspeed:
+    enabled: false
+    support_status: not_verified_at_recorded_head

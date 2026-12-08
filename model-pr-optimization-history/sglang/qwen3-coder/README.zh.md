@@ -19,7 +19,7 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [ea9480eae519](https://github.com/sgl-project/sglang/commit/ea9480eae519053b52b1182932544ef16e4d2a56)（2026-12-07）
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
 - git 追溯 PR 数: 32
 - 原文档显式引用补充 PR 数: 30
 - 当前文档总 PR 数: 62
@@ -395,17 +395,34 @@ diff -- test/srt/function_call/test_json_schema_constraint.py
 - 链接: https://github.com/sgl-project/sglang/pull/13979
 - 状态/时间: open / 2025-11-26
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 3 个文件，+288/-171，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+288/-171，可读 patch 521 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `.github/workflows/nightly-test-nvidia.yml` modified +232/-170 (402 lines)；`test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0 (53 lines)；`test/nightly/nightly_utils.py` modified +3/-1 (4 lines)。
+- 实现变更清单（机器提取）: `.github/workflows/nightly-test-nvidia.yml` modified +232/-170 (402 lines); hunks: -72,89 +72,118 @@ jobs:; -370,119 +399,152 @@ jobs:；`test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0 (53 lines); hunks: -0,0 +1,53; symbols: TestNightlyQwen3Coder480BPerformance, setUpClass, test_bench_one_batch，涉及 `TestNightlyQwen3Coder480BPerformance, setUpClass, test_bench_one_batch`；`test/nightly/nightly_utils.py` modified +3/-1 (4 lines); hunks: -211,6 +211,7 @@ def run_benchmark_for_model(; -228,6 +229,7 @@ def run_benchmark_for_model(; symbols: run_benchmark_for_model，涉及 `run_benchmark_for_model`。
 - 代码 diff 细节:
-  - `.github/workflows/nightly-test-nvidia.yml` modified +232/-170 (402 lines)
-  - `test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0 (53 lines)
-  - `test/nightly/nightly_utils.py` modified +3/-1 (4 lines)
+  - `.github/workflows/nightly-test-nvidia.yml` modified +232/-170 (402 lines); hunks: -72,89 +72,118 @@ jobs:; -370,119 +399,152 @@ jobs:
+  - `test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0 (53 lines); hunks: -0,0 +1,53; symbols: TestNightlyQwen3Coder480BPerformance, setUpClass, test_bench_one_batch
+  - `test/nightly/nightly_utils.py` modified +3/-1 (4 lines); hunks: -211,6 +211,7 @@ def run_benchmark_for_model(; -228,6 +229,7 @@ def run_benchmark_for_model(; symbols: run_benchmark_for_model
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- .github/workflows/nightly-test-nvidia.yml
+@@ -72,89 +72,118 @@ jobs:
+-      - name: Run test
+-        timeout-minutes: 30
+-        env:
+-          GPU_CONFIG: "8-gpu-h200"
+-        run: |
+-          cd test
+diff -- test/nightly/test_qwen3_coder_480b_perf.py
+@@ -0,0 +1,53 @@
++import unittest
++from nightly_utils import NightlyBenchmarkRunner
++from sglang.test.test_utils import DEFAULT_URL_FOR_TEST, _parse_int_list_env
++QWEN3_CODER_480B_MODEL_PATH = "Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8"
++PROFILE_DIR = "performance_profiles_qwen3_coder_480b"
++class TestNightlyQwen3Coder480BPerformance(unittest.TestCase):
+diff -- test/nightly/nightly_utils.py
+@@ -211,6 +211,7 @@ def run_benchmark_for_model(
 ```
 
 - 提取文件（未人工审阅）:
@@ -1388,16 +1405,31 @@ diff -- python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
 - 链接: https://github.com/sgl-project/sglang/pull/13411
 - 状态/时间: closed / 2026-06-11
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 2 个文件，+155/-10，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+155/-10，可读 patch 222 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10 (145 lines)；`test/per_commit/function_call/test_function_call_parser.py` modified +20/-0 (20 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10 (145 lines); hunks: -17,15 +17,118; -84,6 +187,14 @@ def parse_streaming_increment(; symbols: _safe_val, _convert_param_value, Qwen3CoderDetector, parse_streaming_increment，涉及 `_safe_val, _convert_param_value, Qwen3CoderDetector`；`test/per_commit/function_call/test_function_call_parser.py` modified +20/-0 (20 lines); hunks: -1422,6 +1422,10 @@ def test_extract_tool_calls_type_conversion(self):; -1444,6 +1448,18 @@ def test_extract_tool_calls_type_conversion(self):; symbols: test_extract_tool_calls_type_conversion, test_parse_streaming_incremental，涉及 `test_extract_tool_calls_type_conversion, test_parse_streaming_incremental`。
 - 代码 diff 细节:
-  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10 (145 lines)
-  - `test/per_commit/function_call/test_function_call_parser.py` modified +20/-0 (20 lines)
+  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10 (145 lines); hunks: -17,15 +17,118; -84,6 +187,14 @@ def parse_streaming_increment(; symbols: _safe_val, _convert_param_value, Qwen3CoderDetector, parse_streaming_increment
+  - `test/per_commit/function_call/test_function_call_parser.py` modified +20/-0 (20 lines); hunks: -1422,6 +1422,10 @@ def test_extract_tool_calls_type_conversion(self):; -1444,6 +1448,18 @@ def test_extract_tool_calls_type_conversion(self):; symbols: test_extract_tool_calls_type_conversion, test_parse_streaming_incremental
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/function_call/qwen3_coder_detector.py
+@@ -17,15 +17,118 @@
+-def _safe_val(raw: str) -> Any:
+-    raw = html.unescape(raw.strip())
+-    try:
+-        return json.loads(raw)
+-    except Exception:
++def _convert_param_value(
+diff -- test/per_commit/function_call/test_function_call_parser.py
+@@ -1422,6 +1422,10 @@ def test_extract_tool_calls_type_conversion(self):
++                        "str_param_int_content": {"type": "string"},
++                        "str_param_float_content": {"type": "string"},
++                        "str_param_bool_content": {"type": "string"},
++                        "str_param_obj_content": {"type": "string"},
+@@ -1444,6 +1448,18 @@ def test_extract_tool_calls_type_conversion(self):
++<parameter=str_param_int_content>
 ```
 
 - 提取文件（未人工审阅）:
@@ -1713,15 +1745,22 @@ diff -- python/sglang/srt/function_call/qwen3_coder_detector.py
 - 链接: https://github.com/sgl-project/sglang/pull/21829
 - 状态/时间: closed / 2026-09-02
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 1 个文件，+143/-0，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+143/-0，可读 patch 171 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
 - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0 (143 lines)。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0 (143 lines); hunks: -54,6 +54,13 @@ def __init__(self):; -169,6 +176,54 @@ def _convert_param_value(; symbols: __init__, has_tool_call, _convert_param_value, _should_stream_param，涉及 `__init__, has_tool_call, _convert_param_value`。
 - 代码 diff 细节:
-  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0 (143 lines)
+  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0 (143 lines); hunks: -54,6 +54,13 @@ def __init__(self):; -169,6 +176,54 @@ def _convert_param_value(; symbols: __init__, has_tool_call, _convert_param_value, _should_stream_param
 - 关键代码摘录:
 
 ```diff
-No textual patch was returned by GitHub for the selected changed files.
+diff -- python/sglang/srt/function_call/qwen3_coder_detector.py
+@@ -54,6 +54,13 @@ def __init__(self):
++        # Incremental parameter streaming state
++        # When a string parameter value is very long (e.g. code), we stream it
++        # incrementally instead of waiting for the complete </parameter> tag.
++        self._streaming_param_active: bool = False
++        self._streaming_param_emitted: int = 0  # chars processed in rest_of_slice
++        self._streaming_param_leading_checked: bool = False
 ```
 
 - 提取文件（未人工审阅）:

@@ -100,11 +100,11 @@
 | `python/sglang/kernels/ops/attention/dsv4/compress.py` | [#30315](https://github.com/sgl-project/sglang/pull/30315), [#31563](https://github.com/sgl-project/sglang/pull/31563), [#35314](https://github.com/sgl-project/sglang/pull/35314), [#37353](https://github.com/sgl-project/sglang/pull/37353), [#37413](https://github.com/sgl-project/sglang/pull/37413), [#38163](https://github.com/sgl-project/sglang/pull/38163), [#38192](https://github.com/sgl-project/sglang/pull/38192), [#39652](https://github.com/sgl-project/sglang/pull/39652), [#41019](https://github.com/sgl-project/sglang/pull/41019) |
 | `python/sglang/kernels/ops/attention/dsv4/cute_sparse_mla_h16.py` | [#36059](https://github.com/sgl-project/sglang/pull/36059) |
 | `python/sglang/kernels/ops/attention/dsv4/decode_attention_sm100.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#41020](https://github.com/sgl-project/sglang/pull/41020), [#43838](https://github.com/sgl-project/sglang/pull/43838), [#44632](https://github.com/sgl-project/sglang/pull/44632) |
-| ... | 201 more files omitted from table; all were used for git tracing. |
+| ... | 202 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1a4459760000](https://github.com/sgl-project/sglang/commit/1a4459760000d4858b097537cd64127289f4f25b)（2026-12-07）
+- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
 - git 追溯 PR 数: 540
 - 原文档显式引用补充 PR 数: 94
 - 当前文档总 PR 数: 634
