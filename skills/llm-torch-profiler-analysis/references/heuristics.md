@@ -50,6 +50,21 @@ scale bytes, padded page strides, compression ratios, source-layer sharing and
 auxiliary state. The catalog's [paged format contract](fuse-overlap-catalog.md#paged-kv-storage-contract)
 shows why bytes per stored token alone cannot determine whole-model capacity.
 
+### Reading quantization and MoE fusion evidence
+
+For a vLLM cache write, read the instantiated template value and the cache
+dtype from the serving log. In vLLM 0.34, `(Fp8KVCacheDataType)0` means
+`kAuto` and also occurs in BF16-to-BF16 writes. A `convert_fp8_kernel`
+GPU symbol identifies a conversion even when its Python caller is labeled
+`apply_unquantized_linear`.
+Check the conversion's inputs and outputs before combining its time with a
+separate RMSNorm. [vLLM cache dtype dispatch](https://github.com/vllm-project/vllm/blob/62d4bc3c7e33b1b6c906e233e6af2d3506c482ca/csrc/core/vec_dtypes/dtype_fp8.cuh#L16-L28)
+
+In a short capture, `fused_topk_deepseek` alone identifies an expert routing
+operator. For generic gate, SiLU, quantization or sampling top-k rows, check
+the model identity and look for expert dispatch in the selected stage and
+rank before attributing time to MoE. [SGLang expert router](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/srt/layers/moe/topk.py#L229-L248)
+
 ## What Comes From Which Trace
 
 ### Mapping trace
