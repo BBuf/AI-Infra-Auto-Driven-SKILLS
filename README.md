@@ -2,35 +2,44 @@
 
 # AI-Infra-Auto-Driven-SKILLS
 
-**Agent-ready skills for LLM serving benchmarks, profiler triage, capacity
-planning, model Day-0 support, incident triage, and model PR
-history across SGLang, vLLM, TensorRT-LLM, and TokenSpeed — plus SGLang PR
-and article explainer videos.**
+**Benchmark LLM serving, read a GPU trace, or plan support for a new model with a coding agent.**
 
-[![GitHub stars](https://img.shields.io/github/stars/BBuf/AI-Infra-Auto-Driven-SKILLS?style=social)](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/BBuf/AI-Infra-Auto-Driven-SKILLS?style=flat-square)](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/commits/main)
-[![Skills](https://img.shields.io/badge/skills-11-2f80ed?style=flat-square)](#skills)
-[![PR histories](https://img.shields.io/badge/pr_histories-171-2ea44f?style=flat-square)](#model-pr-history)
-[![KDA-Pilot](https://img.shields.io/badge/sibling-KDA--Pilot-ff7b72?style=flat-square)](https://github.com/BBuf/KDA-Pilot)
+[Install](#install) · [Explore the 11 skills](#skills) · [Search model PR history](#model-pr-history)
 
 </div>
 
-Plain `SKILL.md` directories that give a coding agent the operational memory
-for real AI-infra work: fair cross-framework benchmarks, kernel-level profiler
-reads, operator FLOPs, model support plans, and the upstream PRs that already
-solved a similar problem. Kernel campaigns live in the sibling
-**[KDA-Pilot](https://github.com/BBuf/KDA-Pilot)**; per-model diffusion runs
-live in [`sglang-diffusion-optimization-flows/`](sglang-diffusion-optimization-flows/).
+**What does a skill produce?**
 
-## Releases
+| Task | Input | What you can inspect |
+| --- | --- | --- |
+| Read a Torch Profiler trace | Eight single-GPU Qwen-Image-2.1-Turbo traces across BF16 and MXFP8 | A contributor found five false MoE matches on this dense model. Checking for MoE evidence removed all five while retaining the QK RMSNorm + RoPE match. [Trace findings and regression tests](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/pull/204) |
+| Plan model support | A [worked example](docs/assets/sglang-model-day0-support-demo/scope-contract.md) for a fictional vision-language checkpoint with speculative decoding | The [validation matrix](docs/assets/sglang-model-day0-support-demo/validation-matrix.md) specifies what to check when draft tokens are rejected, how to test state transfer, and which results would pass. |
 
-The [plugin manifest](.claude-plugin/plugin.json) gives the version in this checkout. Tagged release notes follow below.
+## Install
 
-**[v0.1.6](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/releases/tag/v0.1.6)**
-— [Release notes (中文)](release-notes/v0.1.6.md), covering the new explainer-video skill.
-Previous releases: [v0.1.5](release-notes/v0.1.5.md), [v0.1.0](release-notes/v0.1.0.md).
+In Claude Code, run both commands.
+
+```text
+/plugin marketplace add BBuf/AI-Infra-Auto-Driven-SKILLS
+/plugin install ai-infra-auto-driven-skills@ai-infra-auto-driven-skills
+```
+
+For Codex, Kimi, or another skill runtime, link the skill directories into the directory your client reads.
+
+```bash
+git clone https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS.git
+cd AI-Infra-Auto-Driven-SKILLS
+SKILL_DIR=~/.claude/skills   # or ${CODEX_HOME:-~/.codex}/skills
+mkdir -p "$SKILL_DIR"
+for d in skills/*/ skills/model-optimization/*/; do
+  [ -f "$d/SKILL.md" ] && ln -sfn "$PWD/${d%/}" "$SKILL_DIR/$(basename "$d")"
+done
+ln -sfn "$PWD/model-pr-optimization-history" "$SKILL_DIR/model-pr-history-knowledge"
+```
 
 ## Skills
+
+The playbooks cover SGLang, vLLM, TensorRT-LLM, and TokenSpeed. Per-model diffusion runs live in [the optimization flows](sglang-diffusion-optimization-flows/).
 
 | Skill | Use it when |
 | --- | --- |
@@ -69,28 +78,13 @@ Dossiers are regenerated from upstream git history with
 [`docs/upstream-source-contracts.md`](docs/upstream-source-contracts.md) for
 the inspected source revisions.
 
-## Install
+## Releases
 
-Claude Code plugin:
+The default branch declares plugin version [0.12.0](.claude-plugin/plugin.json). The latest [tagged release](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/releases/latest) is v0.1.6.
 
-```text
-/plugin marketplace add BBuf/AI-Infra-Auto-Driven-SKILLS
-/plugin install ai-infra-auto-driven-skills@ai-infra-auto-driven-skills
-```
-
-Any skill runtime (Claude Code, Codex, Kimi, ...): link or copy the skill
-directories into its skill directory.
-
-```bash
-git clone https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS.git
-cd AI-Infra-Auto-Driven-SKILLS
-SKILL_DIR=~/.claude/skills   # or ${CODEX_HOME:-~/.codex}/skills
-mkdir -p "$SKILL_DIR"
-for d in skills/*/ skills/model-optimization/*/; do
-  [ -f "$d/SKILL.md" ] && ln -sfn "$PWD/${d%/}" "$SKILL_DIR/$(basename "$d")"
-done
-ln -sfn "$PWD/model-pr-optimization-history" "$SKILL_DIR/model-pr-history-knowledge"
-```
+**[v0.1.6](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/releases/tag/v0.1.6)**
+— [Release notes (中文)](release-notes/v0.1.6.md), covering the new explainer-video skill.
+Previous releases: [v0.1.5](release-notes/v0.1.5.md), [v0.1.0](release-notes/v0.1.0.md).
 
 ## Evidence Rules
 
