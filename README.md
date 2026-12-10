@@ -80,11 +80,9 @@ the inspected source revisions.
 
 ## Releases
 
-The default branch declares plugin version [0.12.0](.claude-plugin/plugin.json). The latest [tagged release](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/releases/latest) is v0.1.6.
+**[v0.12.1](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/releases/tag/v0.12.1)** · [Release notes](release-notes/v0.12.1.md) · [Plugin manifest](.claude-plugin/plugin.json)
 
-**[v0.1.6](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/releases/tag/v0.1.6)**
-— [Release notes (中文)](release-notes/v0.1.6.md), covering the new explainer-video skill.
-Previous releases: [v0.1.5](release-notes/v0.1.5.md), [v0.1.0](release-notes/v0.1.0.md).
+Previous releases: [v0.1.6](release-notes/v0.1.6.md), [v0.1.5](release-notes/v0.1.5.md), [v0.1.0](release-notes/v0.1.0.md).
 
 ## Evidence Rules
 
