@@ -1,5 +1,7 @@
 # SGLang Qwen4-35B-A3B release and serving protocols 模型 PR 优化历史
 
+[H200 实测示例](../../../skills/llm-torch-profiler-analysis/examples/qwen4-ple/README.md)用正式发布的 FP8 权重，对照了 prefill 和 decode 阶段的 PLE 短卷积调用。
+
 ## 模型实现文件覆盖
 
 | 文件 | git 追溯到的 PR |

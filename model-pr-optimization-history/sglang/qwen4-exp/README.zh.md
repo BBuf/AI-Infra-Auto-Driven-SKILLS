@@ -303,23 +303,12 @@ No textual patch was returned by GitHub for the selected changed files.
 
 ### PR #43032 - [Feat] Qwen3.8-Flash-Next: Avoid padded PLE prefill activations
 
-- 链接: https://github.com/sgl-project/sglang/pull/43032
-- 状态/时间: merged / 2026-11-10
-- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen4_exp.py`；关联提交 `626b95d50332`
-- 提取的 diff 范围（不是人工审计）: GitHub GraphQL 文件列表与上游统一 diff 返回 5 个文件，+719/-4，可读 patch 0 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen4_exp.py` modified +77/-0 (77 lines)。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/qwen4_exp.py` modified +77/-0 (77 lines)
-- 关键代码摘录:
+2026-11-10 合并于 [626b95d5](https://github.com/sgl-project/sglang/commit/626b95d503321e01bd145b12b2f82aac43d78fc0)。已逐文件检查[完整的 824 行 diff](https://github.com/sgl-project/sglang/pull/43032/files)，共 5 个文件，+719/−4。
 
-```diff
-No textual patch was returned by GitHub for the selected changed files.
-```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/qwen4_exp.py` modified +77/-0
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen4_exp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+- **动机。** 同一个 batch 的请求长度不等时，原先的 PLE（per-layer embedding）prefill 短卷积会将每行补齐到最长请求。新路径直接消费紧凑排列的 token，通过前缀和定位请求边界。
+- **模型入口。** `qwen4_exp.py` 中的 `_prepare_ple_batch` 为 EXTEND 和 MIXED 保留前缀和。`_use_qwen4_varlen_prefill` 检查开关、平台、执行阶段和张量条件。`_short_conv` 调用新算子后仍执行 `return F.silu(conv_output)`。
+- **计算与状态。** `kernels/ops/mamba/__init__.py` 注册了算子。`qwen4_short_conv.py` 的卷积从请求已有状态和当前输入读取对应时间步，另一个 kernel 写回新状态以及可选的 radix 快照，并跳过 0 号槽位。
+- **回归覆盖。** `test_qwen4_short_conv.py` 使用分组卷积参考实现比对输出与状态，覆盖空请求、跟踪位置和分块输入。`test_prefill_cuda_graph_runner_helpers.py` 验证图重放能读取变化后的长度和空行。[实测示例](../../../skills/llm-torch-profiler-analysis/examples/qwen4-ple/README.md)给出后续 Qwen4 权重上的 trace 对照。
 
 ### PR #50318 - [Perf] qwen4-exp: gather prefill PLE rows on the host for the file-backed table
 

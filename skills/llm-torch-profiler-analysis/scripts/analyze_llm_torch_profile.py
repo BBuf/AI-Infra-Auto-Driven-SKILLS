@@ -242,12 +242,20 @@ def build_triage_parser() -> argparse.ArgumentParser:
         default=0,
         help="How many overlap rows to print per stage. Use 0 for all kernels.",
     )
+    parser.add_argument(
+        "--min-fusion-share-pct",
+        type=float,
+        default=MIN_RENDER_SHARE_PCT,
+        help="Minimum percent of stage kernel time for a fusion-table row. Use 0 to inspect rare launches.",
+    )
     return parser
 
 
 def parse_triage_args(argv: Sequence[str]) -> argparse.Namespace:
     parser = build_triage_parser()
     args = parser.parse_args(argv)
+    if not 0 <= args.min_fusion_share_pct <= 100:
+        parser.error("--min-fusion-share-pct must be between 0 and 100")
 
     single_trace_mode = bool(args.input) or bool(args.url)
     dual_trace_mode = any(
@@ -612,11 +620,15 @@ def render_fuse_table_for_stage(rows: Sequence[dict]) -> List[str]:
         return lines
     for row in rows:
         lines.append(
-            "| {pattern} | {confidence} | {gpu_time} | {share:.1f}% | {evidence} | {current_locations} | {candidate_path} | {rationale} |".format(
+            "| {pattern} | {confidence} | {gpu_time} | {share} | {evidence} | {current_locations} | {candidate_path} | {rationale} |".format(
                 pattern=kernel_helpers.escape_md_cell(row["pattern"]),
                 confidence=kernel_helpers.escape_md_cell(row["confidence"]),
-                gpu_time=kernel_helpers.format_ms(row["related_us"]),
-                share=row["share_pct"],
+                gpu_time=(
+                    f"{row['related_us']:.3f} us"
+                    if row["related_us"] < 10
+                    else kernel_helpers.format_ms(row["related_us"])
+                ),
+                share=kernel_helpers.format_fusion_share(row["share_pct"]),
                 evidence=kernel_helpers.escape_md_cell(row["evidence"]),
                 current_locations=kernel_helpers.escape_md_cell(
                     row["current_locations"]
@@ -636,6 +648,7 @@ def render_fuse_tables(rows: Sequence[dict]) -> List[str]:
 
 
 def run_triage(args: argparse.Namespace) -> int:
+    min_fusion_share_pct = getattr(args, "min_fusion_share_pct", MIN_RENDER_SHARE_PCT)
     single_trace_mode = bool(args.input) or bool(args.url)
     if single_trace_mode:
         formal_traces, formal_server_args, formal_framework = resolve_profile_targets(
@@ -762,9 +775,10 @@ def run_triage(args: argparse.Namespace) -> int:
                 total_us=total_us,
                 server_args=formal_server_args or mapping_server_args,
                 framework=formal_framework,
+                min_evidence_share_pct=min(MIN_RENDER_SHARE_PCT, min_fusion_share_pct),
             ):
                 share_pct = kernel_helpers.pct(item.related_us, total_us)
-                if share_pct < MIN_RENDER_SHARE_PCT:
+                if share_pct < min_fusion_share_pct:
                     continue
                 fuse_rows_by_stage[stage].append(
                     {

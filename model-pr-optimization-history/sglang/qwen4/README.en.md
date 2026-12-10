@@ -1,5 +1,7 @@
 # SGLang Qwen4-35B-A3B release and serving protocols Model PR Optimization History
 
+A [worked H200 profiler example](../../../skills/llm-torch-profiler-analysis/examples/qwen4-ple/README.md) checks how the released FP8 checkpoint dispatches the packed per-layer embedding convolution in prefill and decode.
+
 ## Implementation File Coverage
 
 | File | Git-traced PRs |

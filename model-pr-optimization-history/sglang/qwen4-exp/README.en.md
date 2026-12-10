@@ -303,23 +303,12 @@ No textual patch was returned by GitHub for the selected changed files.
 
 ### PR #43032 - [Feat] Qwen3.8-Flash-Next: Avoid padded PLE prefill activations
 
-- Link: https://github.com/sgl-project/sglang/pull/43032
-- Status/date: merged / 2026-11-10
-- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/qwen4_exp.py`; associated commits `626b95d50332`
-- Extracted diff scope (not a manual audit): GitHub GraphQL file inventory and upstream unified diff returned 5 files, +719/-4, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/models/qwen4_exp.py` modified +77/-0 (77 lines).
-- Code diff details:
-  - `python/sglang/srt/models/qwen4_exp.py` modified +77/-0 (77 lines)
-- Key code excerpts:
+Merged on 2026-11-10 as [626b95d5](https://github.com/sgl-project/sglang/commit/626b95d503321e01bd145b12b2f82aac43d78fc0). Reviewed the full [824-line diff across five files](https://github.com/sgl-project/sglang/pull/43032/files) (+719/−4).
 
-```diff
-No textual patch was returned by GitHub for the selected changed files.
-```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/models/qwen4_exp.py` modified +77/-0
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/qwen4_exp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+- **Motivation.** In a batch of unequal-length requests, the previous per-layer embedding (PLE) prefill convolution padded each row to the longest request. The new path consumes the packed activations and records each request’s start and length.
+- **Model dispatch.** In `qwen4_exp.py`, `_prepare_ple_batch` carries the packed prefix sums for EXTEND and MIXED. `_use_qwen4_varlen_prefill` checks the fusion switch, platform, mode and tensor metadata. `_short_conv` calls the new op and then executes `return F.silu(conv_output)`.
+- **Kernels and state.** `kernels/ops/mamba/__init__.py` registers the op. In `qwen4_short_conv.py`, the convolution reads earlier taps from the request’s saved state or the current packed input. A separate kernel writes the next state and optional radix snapshot, skipping slot zero.
+- **Regression coverage.** `test_qwen4_short_conv.py` compares outputs and mutable state with a grouped-convolution reference, including empty requests, tracked offsets and chunking. `test_prefill_cuda_graph_runner_helpers.py` exercises replay with changed request lengths and an empty middle row. The [worked trace](../../../skills/llm-torch-profiler-analysis/examples/qwen4-ple/README.md) follows this PR into the later Qwen4 checkpoint.
 
 ### PR #50318 - [Perf] qwen4-exp: gather prefill PLE rows on the host for the file-backed table
 

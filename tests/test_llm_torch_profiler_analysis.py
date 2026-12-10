@@ -1324,6 +1324,42 @@ class LlmTorchProfilerAnalysisTest(unittest.TestCase):
                 kernel.row_matches(self.make_kernel_row(symbol, 20), "quant")
             )
 
+    def test_fusion_share_threshold_can_show_a_rare_verified_launch(self):
+        events = [
+            duration_event("kernel", "gemm", 0, 999),
+            duration_event("kernel", "_qwen4_varlen_conv_kernel", 1000, 1),
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "rare-EXTEND.trace.json"
+            path.write_text(json.dumps({"traceEvents": events}))
+            for extra, matched in [([], False), (["--min-fusion-share-pct", "0"], True)]:
+                with self.subTest(extra=extra), contextlib.redirect_stdout(io.StringIO()) as out:
+                    self.assertEqual(self.mod.main(["--framework", "sglang", "--input", str(path), *extra]), 0)
+                    self.assertEqual("Qwen4 packed PLE prefill convolution" in out.getvalue(), matched)
+                    if matched:
+                        self.assertIn("_qwen4_varlen_conv_kernel (0.1%)", out.getvalue())
+
+    def test_qwen4_packed_prefill_requires_the_convolution_launch(self):
+        detect = self.mod.kernel_helpers.detect_fusion_opportunities
+        pattern = "Qwen4 packed PLE prefill convolution"
+        launch = self.make_kernel_row("_qwen4_varlen_conv_kernel", 10)
+        # A host stack may name a different fusion. The actual GPU launch wins
+        # even when the matching generic rule is registered first.
+        overlap = self.make_kernel_row(
+            launch.name, 10, "model.py:123 fused_add_rmsnorm"
+        )
+        result = detect([overlap], 10, None, framework="sglang")
+        self.assertNotIn("Fused residual add + RMSNorm", [r.pattern for r in result])
+        self.assertEqual([r.status for r in result if r.pattern == pattern], ["mainline direct"])
+        for row in [
+            self.make_kernel_row("_qwen4_varlen_state_writeback_kernel", 10),
+            self.make_kernel_row("_qwen4_varlen_conv_kernel_wrapper", 10),
+            self.make_kernel_row("aten::silu", 10, "qwen4_exp.py:50 _qwen4_varlen_conv_kernel"),
+        ]:
+            with self.subTest(name=row.name):
+                self.assertNotIn(pattern, [r.pattern for r in detect([row], 10, None, framework="sglang")])
+        self.assertNotIn(pattern, [r.pattern for r in detect([launch], 10, None, framework="vllm")])
+
     def test_moe_fusion_rules_require_moe_evidence_without_blocking_sibling_moe_rules(
         self,
     ) -> None:

@@ -1,0 +1,608 @@
+{
+  "fusion-0": {
+    "input_ids": [
+      [
+        760,
+        6511,
+        314,
+        9338,
+        369
+      ],
+      [
+        5423,
+        1132,
+        279,
+        1727,
+        7308,
+        303,
+        411,
+        1103,
+        25,
+        220,
+        17,
+        11,
+        220,
+        19,
+        11,
+        220,
+        21,
+        11,
+        220,
+        23,
+        11,
+        220,
+        16,
+        15,
+        11
+      ]
+    ],
+    "responses": [
+      [
+        {
+          "prompt_tokens": 5,
+          "output_ids": [
+            11751,
+            13,
+            561,
+            6511,
+            314,
+            9564,
+            369,
+            19241
+          ]
+        },
+        {
+          "prompt_tokens": 25,
+          "output_ids": [
+            220,
+            16,
+            17,
+            11,
+            220,
+            16,
+            19,
+            11
+          ]
+        }
+      ],
+      [
+        {
+          "prompt_tokens": 5,
+          "output_ids": [
+            11751,
+            13,
+            561,
+            6511,
+            314,
+            9564,
+            369,
+            19241
+          ]
+        },
+        {
+          "prompt_tokens": 25,
+          "output_ids": [
+            220,
+            16,
+            17,
+            11,
+            220,
+            16,
+            19,
+            11
+          ]
+        }
+      ],
+      [
+        {
+          "prompt_tokens": 5,
+          "output_ids": [
+            11751,
+            13,
+            561,
+            6511,
+            314,
+            9338,
+            369,
+            524
+          ]
+        },
+        {
+          "prompt_tokens": 25,
+          "output_ids": [
+            220,
+            16,
+            17,
+            11,
+            220,
+            16,
+            19,
+            11
+          ]
+        }
+      ],
+      [
+        {
+          "prompt_tokens": 5,
+          "output_ids": [
+            11751,
+            13,
+            561,
+            6511,
+            314,
+            9564,
+            369,
+            19241
+          ]
+        },
+        {
+          "prompt_tokens": 25,
+          "output_ids": [
+            220,
+            16,
+            17,
+            11,
+            220,
+            16,
+            19,
+            11
+          ]
+        }
+      ],
+      [
+        {
+          "prompt_tokens": 5,
+          "output_ids": [
+            11751,
+            13,
+            561,
+            6511,
+            314,
+            9338,
+            369,
+            524
+          ]
+        },
+        {
+          "prompt_tokens": 25,
+          "output_ids": [
+            220,
+            16,
+            17,
+            11,
+            220,
+            16,
+            19,
+            11
+          ]
+        }
+      ],
+      [
+        {
+          "prompt_tokens": 5,
+          "output_ids": [
+            11751,
+            13,
+            561,
+            6511,
+            314,
+            9338,
+            369,
+            524
+          ]
+        },
+        {
+          "prompt_tokens": 25,
+          "output_ids": [
+            220,
+            16,
+            17,
+            11,
+            220,
+            16,
+            19,
+            11
+          ]
+        }
+      ],
+      [
+        {
+          "prompt_tokens": 5,
+          "output_ids": [
+            11751,
+            13,
+            561,
+            6511,
+            314,
+            9564,
+            369,
+            19241
+          ]
+        },
+        {
+          "prompt_tokens": 25,
+          "output_ids": [
+            220,
+            16,
+            17,
+            11,
+            220,
+            16,
+            19,
+            11
+          ]
+        }
+      ]
+    ],
+    "profiled_responses": [
+      {
+        "prompt_tokens": 5,
+        "output_ids": [
+          11751,
+          13,
+          561,
+          6511,
+          314,
+          9338,
+          369,
+          524
+        ]
+      },
+      {
+        "prompt_tokens": 25,
+        "output_ids": [
+          220,
+          16,
+          17,
+          11,
+          220,
+          16,
+          19,
+          11
+        ]
+      }
+    ],
+    "unprofiled_batch_wall_ms": [
+      610.913,
+      612.276,
+      611.305,
+      609.576,
+      610.704,
+      609.047,
+      610.03
+    ],
+    "EXTEND": {
+      "original_sha256": "ef65068a65ad1cfb0f7cadf8c31e8c98be5664ab5fbfbff472479830d5ee0a62",
+      "gpu_excerpt": "fusion-0-EXTEND.trace.json.gz",
+      "original_step_labels": [
+        "step[EXTEND bs=2 toks=30]"
+      ],
+      "timed_kernels": 2345,
+      "convolution_launches": 0,
+      "writeback_launches": 0,
+      "writeback_sum_us": 0,
+      "convolution_sum_us": 0
+    },
+    "DECODE": {
+      "original_sha256": "6f44a56b333950b7c3ba488b3cb377cc77d2ae93d756048ec87311e3f98c0263",
+      "gpu_excerpt": "fusion-0-DECODE.trace.json.gz",
+      "original_step_labels": [
+        "step[DECODE bs=2]"
+      ],
+      "timed_kernels": 1294,
+      "convolution_launches": 0,
+      "writeback_launches": 0,
+      "writeback_sum_us": 0,
+      "convolution_sum_us": 0
+    }
+  },
+  "fusion-1": {
+    "input_ids": [
+      [
+        760,
+        6511,
+        314,
+        9338,
+        369
+      ],
+      [
+        5423,
+        1132,
+        279,
+        1727,
+        7308,
+        303,
+        411,
+        1103,
+        25,
+        220,
+        17,
+        11,
+        220,
+        19,
+        11,
+        220,
+        21,
+        11,
+        220,
+        23,
+        11,
+        220,
+        16,
+        15,
+        11
+      ]
+    ],
+    "responses": [
+      [
+        {
+          "prompt_tokens": 5,
+          "output_ids": [
+            11751,
+            13,
+            561,
+            6511,
+            314,
+            9338,
+            369,
+            524
+          ]
+        },
+        {
+          "prompt_tokens": 25,
+          "output_ids": [
+            220,
+            16,
+            17,
+            11,
+            220,
+            16,
+            19,
+            11
+          ]
+        }
+      ],
+      [
+        {
+          "prompt_tokens": 5,
+          "output_ids": [
+            11751,
+            13,
+            561,
+            6511,
+            314,
+            9338,
+            369,
+            524
+          ]
+        },
+        {
+          "prompt_tokens": 25,
+          "output_ids": [
+            220,
+            16,
+            17,
+            11,
+            220,
+            16,
+            19,
+            11
+          ]
+        }
+      ],
+      [
+        {
+          "prompt_tokens": 5,
+          "output_ids": [
+            11751,
+            13,
+            561,
+            6511,
+            314,
+            9338,
+            369,
+            524
+          ]
+        },
+        {
+          "prompt_tokens": 25,
+          "output_ids": [
+            220,
+            16,
+            17,
+            11,
+            220,
+            16,
+            19,
+            11
+          ]
+        }
+      ],
+      [
+        {
+          "prompt_tokens": 5,
+          "output_ids": [
+            11751,
+            13,
+            561,
+            6511,
+            314,
+            9338,
+            369,
+            524
+          ]
+        },
+        {
+          "prompt_tokens": 25,
+          "output_ids": [
+            220,
+            16,
+            17,
+            11,
+            220,
+            16,
+            19,
+            11
+          ]
+        }
+      ],
+      [
+        {
+          "prompt_tokens": 5,
+          "output_ids": [
+            11751,
+            13,
+            561,
+            6511,
+            314,
+            9338,
+            369,
+            524
+          ]
+        },
+        {
+          "prompt_tokens": 25,
+          "output_ids": [
+            220,
+            16,
+            17,
+            11,
+            220,
+            16,
+            19,
+            11
+          ]
+        }
+      ],
+      [
+        {
+          "prompt_tokens": 5,
+          "output_ids": [
+            11751,
+            13,
+            561,
+            6511,
+            314,
+            9338,
+            369,
+            524
+          ]
+        },
+        {
+          "prompt_tokens": 25,
+          "output_ids": [
+            220,
+            16,
+            17,
+            11,
+            220,
+            16,
+            19,
+            11
+          ]
+        }
+      ],
+      [
+        {
+          "prompt_tokens": 5,
+          "output_ids": [
+            11751,
+            13,
+            561,
+            6511,
+            314,
+            9338,
+            369,
+            524
+          ]
+        },
+        {
+          "prompt_tokens": 25,
+          "output_ids": [
+            220,
+            16,
+            17,
+            11,
+            220,
+            16,
+            19,
+            11
+          ]
+        }
+      ]
+    ],
+    "profiled_responses": [
+      {
+        "prompt_tokens": 5,
+        "output_ids": [
+          11751,
+          13,
+          561,
+          6511,
+          314,
+          9564,
+          369,
+          19241
+        ]
+      },
+      {
+        "prompt_tokens": 25,
+        "output_ids": [
+          220,
+          16,
+          17,
+          11,
+          220,
+          16,
+          19,
+          11
+        ]
+      }
+    ],
+    "unprofiled_batch_wall_ms": [
+      608.657,
+      607.497,
+      608.116,
+      612.248,
+      614.3,
+      614.742,
+      610.227
+    ],
+    "EXTEND": {
+      "original_sha256": "1e5c0b5e9c159ddf659ca4928ce19fbeb313e404112b58b78dd7efb1c761df5b",
+      "gpu_excerpt": "fusion-1-EXTEND.trace.json.gz",
+      "original_step_labels": [
+        "step[EXTEND bs=2 toks=30]"
+      ],
+      "timed_kernels": 2337,
+      "convolution_launches": 1,
+      "writeback_launches": 1,
+      "writeback_sum_us": 8.352,
+      "convolution_sum_us": 3.104
+    },
+    "DECODE": {
+      "original_sha256": "4a22e71578813088f851bbe406599304dc156bb7aae8e4aa5dda201862cbb92d",
+      "gpu_excerpt": "fusion-1-DECODE.trace.json.gz",
+      "original_step_labels": [
+        "step[DECODE bs=2]"
+      ],
+      "timed_kernels": 1230,
+      "convolution_launches": 0,
+      "writeback_launches": 0,
+      "writeback_sum_us": 0,
+      "convolution_sum_us": 0
+    }
+  },
+  "token_agreement_by_prompt": [
+    {
+      "paired_responses": 8,
+      "matching_first_token": 8,
+      "identical_full_output": 3
+    },
+    {
+      "paired_responses": 8,
+      "matching_first_token": 8,
+      "identical_full_output": 8
+    }
+  ]
+}

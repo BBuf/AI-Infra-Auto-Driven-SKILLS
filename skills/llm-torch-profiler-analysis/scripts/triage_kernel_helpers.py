@@ -358,6 +358,7 @@ class FusionOpportunity:
     )
     pattern_span: int = field(default=1, repr=False)
     has_active_match: bool = field(default=False, repr=False)
+    has_exact_kernel_match: bool = field(default=False, repr=False)
     priority: int = field(default=0, repr=False)
     subsumes: Tuple[str, ...] = field(default_factory=tuple, repr=False)
 
@@ -367,6 +368,7 @@ class FusionPatternSpec:
     pattern: str
     candidate_path: str
     active_keywords: Tuple[str, ...] = ()
+    active_kernel_names: Tuple[str, ...] = ()
     split_groups: Tuple[Tuple[str, ...], ...] = ()
     rationale_hint: str = ""
     origin: str = "mainline"
@@ -400,6 +402,17 @@ FUSION_PATTERN_REGISTRY: Tuple[FusionPatternSpec, ...] = (
         ),
         min_share=0.1,
         likely_share=1.0,
+    ),
+    FusionPatternSpec(
+        pattern="Qwen4 packed PLE prefill convolution",
+        candidate_path=(
+            "python/sglang/srt/models/qwen4_exp.py"
+            "<br>python/sglang/kernels/ops/mamba/qwen4_short_conv.py"
+        ),
+        active_kernel_names=("_qwen4_varlen_conv_kernel",),
+        rationale_hint=(
+            "The packed convolution ran. Inspect state writeback and SiLU separately."
+        ),
     ),
     FusionPatternSpec(
         pattern="FlashInfer unified allreduce_fusion",
@@ -1594,6 +1607,10 @@ def pct(part: float, whole: float) -> float:
     return 100.0 * part / whole if whole else 0.0
 
 
+def format_fusion_share(percent: float) -> str:
+    return f"{percent:.3g}%" if 0 < percent < 0.1 else f"{percent:.1f}%"
+
+
 def format_ms(value_us: float) -> str:
     return f"{value_us / 1000.0:.2f} ms"
 
@@ -2638,7 +2655,7 @@ def summarize_evidence(
         share = pct(row.total_us, total_us)
         if share < min_share_pct:
             continue
-        items.append(f"{row.name} ({share:.1f}%)")
+        items.append(f"{row.name} ({format_fusion_share(share)})")
         if len(items) >= limit:
             break
     return "<br>".join(items) if items else "-"
@@ -2727,34 +2744,38 @@ def build_pattern_rationale(
     related_us: float,
     total_us: float,
 ) -> str:
-    share = pct(related_us, total_us)
+    share = format_fusion_share(pct(related_us, total_us))
     if spec.origin == "mainline":
         if has_active_match:
             return (
-                f"`{spec.pattern}` is present in this trace ({share:.1f}% related GPU time). "
+                f"`{spec.pattern}` is present in this trace ({share} related GPU time). "
                 f"{spec.rationale_hint}"
             )
         return (
-            f"Split kernels in this family take {share:.1f}% of GPU time. "
+            f"Split kernels in this family take {share} of GPU time. "
             f"This tree already has a matching path. {spec.rationale_hint}"
         )
     if spec.origin == "upstream":
         return (
-            f"Matches an upstream path ({share:.1f}% related GPU time). "
+            f"Matches an upstream path ({share} related GPU time). "
             f"{spec.rationale_hint}"
         )
     return (
-        f"Matches an open upstream path ({share:.1f}% related GPU time). "
+        f"Matches an open upstream path ({share} related GPU time). "
         f"{spec.rationale_hint}"
     )
 
 
 def pattern_span(spec: FusionPatternSpec) -> int:
-    return max(len(spec.split_groups), 1 if spec.active_keywords else 0)
+    return max(
+        len(spec.split_groups),
+        int(bool(spec.active_keywords or spec.active_kernel_names)),
+    )
 
 
-def fusion_priority_key(item: FusionOpportunity) -> Tuple[int, int, int, float]:
+def fusion_priority_key(item: FusionOpportunity) -> Tuple[bool, int, int, int, float]:
     return (
+        item.has_exact_kernel_match,
         item.priority,
         item.pattern_span,
         len(item.covered_row_keys),
@@ -2770,6 +2791,7 @@ def detect_pattern_match(
     tp_size: int,
     framework: Optional[str],
     has_moe_evidence: Optional[bool] = None,
+    min_evidence_share_pct: float = 1.0,
 ) -> Optional[FusionOpportunity]:
     if total_us <= 0:
         return None
@@ -2786,6 +2808,12 @@ def detect_pattern_match(
             return None
 
     active_rows = matching_rows_for_keywords(kernel_rows, spec.active_keywords)
+    exact_rows = []
+    if spec.active_kernel_names:
+        exact_rows = [
+            row for row in kernel_rows if row.name in spec.active_kernel_names
+        ]
+        active_rows = merge_kernel_rows(exact_rows, active_rows)
     split_groups = [
         matching_rows_for_keywords(kernel_rows, keywords)
         for keywords in spec.split_groups
@@ -2811,7 +2839,9 @@ def detect_pattern_match(
             else "Candidate"
         ),
         related_us=related_us,
-        evidence=summarize_evidence(related_rows, total_us),
+        evidence=summarize_evidence(
+            related_rows, total_us, min_share_pct=min_evidence_share_pct
+        ),
         current_locations=summarize_locations(
             location for row in related_rows for location in kernel_row_locations(row)
         ),
@@ -2825,6 +2855,7 @@ def detect_pattern_match(
         covered_row_keys=tuple(row_identity(row) for row in related_rows),
         pattern_span=pattern_span(spec),
         has_active_match=has_active_match,
+        has_exact_kernel_match=bool(exact_rows),
         priority=spec.priority,
         subsumes=spec.subsumes,
     )
@@ -2835,6 +2866,7 @@ def detect_fusion_opportunities(
     total_us: float,
     server_args: Optional[dict],
     framework: Optional[str] = None,
+    min_evidence_share_pct: float = 1.0,
 ) -> List[FusionOpportunity]:
     opportunities: List[FusionOpportunity] = []
     if total_us <= 0:
@@ -2856,6 +2888,7 @@ def detect_fusion_opportunities(
             tp_size=tp_size,
             framework=framework,
             has_moe_evidence=has_moe_evidence,
+            min_evidence_share_pct=min_evidence_share_pct,
         )
         if opportunity is not None:
             raw_matches.append(opportunity)
