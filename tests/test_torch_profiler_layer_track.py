@@ -6,6 +6,7 @@ import json
 import subprocess
 import sys
 import threading
+from email.message import Message
 from http.server import ThreadingHTTPServer
 from pathlib import Path
 from urllib.error import HTTPError
@@ -290,6 +291,25 @@ def test_write_failure_rolls_back_only_the_new_trace_pair(tmp_path):
     report.unlink()
     track.write_trace(path, [], report_path=report, report={})
     assert track.read_trace(path) == [] and json.loads(report.read_text()) == {}
+
+
+@pytest.mark.parametrize(("hosts", "origins", "allowed"), [
+    (["localhost:8765"], [], True),
+    (["127.0.0.1:8765"], ["http://127.0.0.1:8765"], True),
+    (["localhost:8750"], [], False),
+    (["viewer.example:8765"], [], False),
+    (["localhost:8765"], ["https://other.example"], False),
+    ([], [], False),
+    (["localhost:8765", "localhost:8765"], [], False),
+    (["localhost:8765"], ["null", "http://localhost:8765"], False),
+])
+def test_viewer_local_authority(hosts, origins, allowed):
+    headers = Message()
+    for host in hosts:
+        headers["Host"] = host
+    for origin in origins:
+        headers["Origin"] = origin
+    assert viewer.local_request_allowed(headers, 8765) is allowed
 
 
 def test_local_server_only_exposes_viewer_and_exact_trace(tmp_path):

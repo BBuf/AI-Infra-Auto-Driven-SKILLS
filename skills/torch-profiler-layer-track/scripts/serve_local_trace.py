@@ -48,11 +48,25 @@ window.addEventListener('message', async event => {{
 """
 
 
+def local_request_allowed(headers, port):
+    hosts = headers.get_all("Host", [])
+    origins = headers.get_all("Origin", [])
+    allowed_hosts = {f"127.0.0.1:{port}", f"localhost:{port}"}
+    if port == 80:
+        allowed_hosts.update({"127.0.0.1", "localhost"})
+    if len(hosts) != 1 or hosts[0].lower() not in allowed_hosts:
+        return False
+    return not origins or origins == [f"http://{hosts[0].lower()}"]
+
+
 def make_handler(trace):
     page = viewer_html(trace.name).encode("utf-8")
 
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
+            if not local_request_allowed(self.headers, self.server.server_port):
+                self.send_error(403, "Use the local viewer URL")
+                return
             if self.path == "/":
                 self.send_response(200)
                 self.send_header("Content-Type", "text/html; charset=utf-8")
