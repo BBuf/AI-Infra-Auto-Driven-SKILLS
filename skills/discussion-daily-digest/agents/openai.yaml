@@ -1,0 +1,4 @@
+interface:
+  display_name: "技术讨论日报"
+  short_description: "将指定日期的讨论整理为可搜索的匿名中文日报，保留证据与公开资料"
+  default_prompt: "用 $discussion-daily-digest 把我指定日期的讨论整理成匿名技术日报 PDF。"

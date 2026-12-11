@@ -1,8 +1,8 @@
 {
   "name": "ai-infra-auto-driven-skills",
-  "version": "0.13.0",
+  "version": "0.14.0",
   "skills": ["./skills/model-optimization/", "./model-pr-optimization-history/"],
-  "description": "Agent-ready playbooks for LLM serving benchmarks, SGLang model Day-0 support, capacity planning, profiling, code review, incidents, PR-history dossiers, SGLang PR/article explainer videos, and local WeChat technical reports.",
+  "description": "Agent-ready playbooks for LLM serving benchmarks, SGLang model Day-0 support, capacity planning, profiling, code review, incidents, PR-history dossiers, SGLang PR/article explainer videos, local WeChat technical reports, and anonymous discussion digests.",
   "author": {
     "name": "BBuf",
     "url": "https://github.com/BBuf"

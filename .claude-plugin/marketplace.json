@@ -9,8 +9,8 @@
     {
       "name": "ai-infra-auto-driven-skills",
       "source": "./",
-      "description": "LLM serving benchmarks, SGLang model Day-0 support, profiling, code review, prod incident triage, PR-history dossiers, SGLang explainer videos, and local WeChat technical reports.",
-      "version": "0.13.0",
+      "description": "LLM serving benchmarks, SGLang model Day-0 support, profiling, code review, prod incident triage, PR-history dossiers, SGLang explainer videos, local WeChat technical reports, and anonymous discussion digests.",
+      "version": "0.14.0",
       "category": "ai-infra",
       "tags": ["sglang", "day0", "vllm", "tensorrt-llm", "benchmarks", "profiler", "kernel", "moe", "llm-serving", "video"]
     }
