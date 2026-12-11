@@ -1,0 +1,29 @@
+# 阅读版私有输入
+
+`source.json` 至少包含 `rows`。每条有唯一字符串 `id` 与 `text`，可有 `date`、`time`、`sender` 和 `images`。`report_workflow.py prepare` 会写入本次采集来源绑定，可据此解封对应的临时图片。手工或旧版源可阅读、编书及核验；无完整运行绑定时保留采集文件。
+
+图片、卡片或转发里能逐字符核实的额外网址可在来源顶层的 `verified_chat_links` 中补录，格式为完整 URL 字符串数组。将截图或卡片与上下文的核对依据留在私有工作区。省略号截断的地址保留可见标题及缺失说明。渲染和核验用同一份含补录的来源。
+
+若已知某项资源受限，在私有来源的 `reader_excluded_links` 字符串数组中列入完整 URL 或 Git 克隆地址。例如，使用公开托管域名的私有仓库也可以这样标记。
+
+已核实的文字粘连或 OCR 网址边界可保存在来源的 `verified_url_boundaries` 数组，绑定 `id`、`fingerprint`、解析到的 `extracted` 和核对依据 `evidence`，记录 `target` 或 `targets`。原文与系统补上的 URL scheme 不同时可用 `literal` 标示可见原串。按月或年选材时只沿用该期消息可复核的修正。
+
+## 书稿
+
+`book.json` 含 `title`、`subtitle`、`group`、`period` 与 `chapters`。`group` 和 `period` 写封面上要显示的群名、实际时间范围。每章含 `id`、`title`、`lead`、`blocks`、`evidence`；`evidence` 是可追溯的原消息 ID。可带 `question`（目录导读）、`covers`（私有术语）、`sources`（`title` 与公共 `url`）。章末 `sources` 用于编者的延伸阅读。渲染时通过 `--source` 传入完整聊天来源，生成可单独查阅的群聊原始链接索引。
+
+正文块支持 `{"type":"p","text":"…"}`、`h2`、`code`、`{"type":"box","title":"…","text":"…"}` 和 `{"type":"table","headers":["情形","后果"],"rows":[["…","…"]]}`。表格的列数要一致。每块可附自制的向量时间轴 `timeline`，其字段为 `title`、`unit`、`end`、`ticks`、`lanes`。每条泳道含 `name` 和若干 `segments`，每段含 `start`、`end`、`label`。正文中新制图的标签、数据和单位应逐项核对。封面可用 `cover_lines`、`cover_note`、`cover_stages`，`provenance` 可说明材料范围。分编可用 `parts:[{title,chapters:[章节 ID]}]`，问题索引用 `index:[{terms,chapters:[章节 ID]}]`。
+
+## 知识点与覆盖边界
+
+`concepts.json` 是数组，每项形如 `{"id":"K01","title":"线程与地址的对应","refs":["M000120"],"heading":"从线程索引推导地址","chapter":"layout"}`。`heading` 填书内准确的章名、小标题、框题或章节 ID。`chapter` 用于去除同名标题的歧义。每章及每个知识点均需有真实证据。多个问题可共用证据。来源只提供问题、具体答案来自独立资料时在章内区分出处。
+
+`inventory.json` 是旧来源 `topics` 到新知识点的清单，每项形如 `{"title":"来源中的完整标题","concepts":["K01"]}`。同名条目保留原次数。原归档的目录适合逐项追踪，扫描完整消息还能发现此前没有列入的讨论。有复合主题时逐项列出相关概念。
+
+可选 `mapping.jsonl` 每条源消息一行。示例 `{"id":"M000120","disposition":"covered","concepts":["K01"]}`。`covered` 和 `supporting` 至少映射一个知识点。`nontechnical`、`unreadable`、`unclassified` 加入简短 `reason`。`unclassified` 表示未从这条消息单独提炼出新知识。未提供此表时，审计把逐条分类计数记为空。核验报告的计数说明证据和映射的范围；仍需逐项判断正文是否把问题讲对、讲全。
+
+如使用独立图像渲染器插入新制位图，提供 `--illustrations` JSON 数组，每项含 `path`、`sha256`、`purpose`，路径相对于图像清单。脚本同时比对文件摘要、像素及原媒体清单。向量图和字形不需要位图登记。已有归档审计可通过 `--source-audit` 提供原图像像素摘要，尤其适用于历史图片已清理的情况。
+
+## 新采集图片审阅
+
+`review` 为 `--run` 已登记的图片及其绑定记录生成草稿。逐屏核对采集过程并在 `source_review_note` 写明覆盖和检查的依据，完成后将 `frames_reviewed` 置为 `true`。`media` 各行的 `path`、`sha256`、`source_records` 保持原值。确认技术图的内容在书中已有解释时填 `disposition:"explained"`，与文字重复时填 `duplicates-text`，两类都须列出有共同证据消息的 `concepts`。与技术内容无关的图片填 `nontechnical`。每项均需具体 `note`。仅原生记录已证实所有相关消息在区间之外时可用 `outside-scope`。保留未能辨认或尚无归属证据的媒体并继续核对。只有所有问题解决、输出 PDF 与审阅文件吻合时才可清理整次运行。

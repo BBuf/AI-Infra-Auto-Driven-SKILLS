@@ -4,7 +4,7 @@
 
 **Benchmark LLM serving, read a GPU trace, or plan support for a new model with a coding agent.**
 
-[Install](#install) · [Explore the 11 skills](#skills) · [Search model PR history](#model-pr-history)
+[Install](#install) · [Explore the 12 skills](#skills) · [Search model PR history](#model-pr-history)
 
 </div>
 
@@ -53,6 +53,7 @@ The playbooks cover SGLang, vLLM, TensorRT-LLM, and TokenSpeed. Per-model diffus
 | [`sglang-prod-incident-triage`](skills/sglang-prod-incident-triage/) | Turn queue growth, timeouts, wrong outputs, crashes, or stalls into a replay and the next debug step. |
 | [`model-architecture-diagram`](skills/model-architecture-diagram/) | Return original public architecture diagrams for popular LLM, VLM, MoE, OCR, and diffusion families. |
 | [`sglang-explainer-video`](skills/sglang-explainer-video/) | Turn an SGLang PR number or a technical article into a Chinese explainer video that fully explains its algorithms and code (length follows the material), with edge-tts narration, word-synced bilingual captions, a cover designed for each video, and ending links to the source and the cookbook, rendered with HyperFrames. |
+| [`wechat-scroll-ocr`](skills/wechat-scroll-ocr/) | Export a named macOS WeChat group or reuse its local archive to create a Chinese technical PDF, monthly report, or annual review with repository guides and resource links. |
 | [`model-pr-history-knowledge`](model-pr-optimization-history/) | Look up a checkpoint's implementation history and read the reviewed upstream changes before planning an optimization. |
 
 ## Model PR History
