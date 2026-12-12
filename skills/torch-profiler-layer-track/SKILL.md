@@ -109,6 +109,25 @@ it from the original trace with `add_layer_track.py` first. Never treat the
 number of synthetic lanes as the number of real CUDA streams. The original
 trace remains necessary for stream scheduling and synchronization analysis.
 
+### Restore the original display tracks
+
+Keep the matching sidecar with a **standalone** compact view. To reverse that
+step, supply a new output path.
+
+```bash
+python3 scripts/compact_gpu_tracks.py \
+  --trace /path/to/TP-0.compact-layers.trace.json \
+  --restore-from /path/to/TP-0.compact-layers.trace.json.compact.json \
+  --output /path/to/TP-0.restored.json.gz
+```
+
+The command reinserts retired metadata at its original indices and restores
+event order, process and track IDs, flows and the presence of event arguments.
+It verifies a SHA-256 of the reconstructed JSON before writing. Gzip bytes,
+whitespace and key order can change. A source that already had layer guides
+will still have them. Earlier sidecars without `source_json_sha256` and combined
+`.layers.json` reports cannot verify this operation. Keep the original capture.
+
 Every interval is a **guide**, from this layer's anchor to the next layer's
 anchor. Work before the anchor is outside its guide. The last interval, when
 supplied, ends at a terminal kernel's completion. These are not full layer

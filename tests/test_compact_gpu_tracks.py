@@ -291,3 +291,38 @@ def test_annotation_cli_combines_flat_layers_and_compact_lanes(tmp_path):
     guides = [e for e in module.read_trace(output) if e.get("cat") == "layer_guide"]
     assert [e["name"] for e in guides] == ["L0", "L1", "L2"]
     assert all(e["pid"] == 0 for e in guides)
+
+
+@pytest.mark.parametrize("wrapped", [False, True])
+def test_restore_cli_verifies_original_order_and_metadata(tmp_path, wrapped):
+    events = [{"name": "thread_name", "ph": "M", "pid": 0, "tid": 1, "args": {"name": "original"}},
+              kernel(100, 1), {"ph": "X", "cat": "cpu_op", "pid": 7, "tid": 3}, kernel(200, 2)]
+    del events[-1]["args"]
+    original = {"traceEvents": events, "displayTimeUnit": "ns"} if wrapped else events
+    src, compacted, recovered = (tmp_path / n for n in ("in.json", "view.json.gz", "restored.json"))
+    module.write_trace(src, original)
+    cmd = [sys.executable, str(SCRIPTS / "compact_gpu_tracks.py")]
+    subprocess.run([*cmd, "--trace", src, "--output", compacted], check=True)
+    report = Path(str(compacted) + ".compact.json")
+    restore_cmd = [*cmd, "--trace", compacted, "--output", recovered, "--restore-from", report]
+    subprocess.run(restore_cmd, check=True)
+    assert module.read_trace(recovered) == original
+    assert subprocess.run(restore_cmd).returncode == 2
+    recovered.unlink()
+    data = json.loads(report.read_text())
+    assert len(data["retired_track_metadata"]) == 1
+    for mutation in ("duplicate", "legacy", "wrong"):
+        bad = copy.deepcopy(data)
+        if mutation == "duplicate":
+            bad["retired_track_metadata"] *= 2
+        elif mutation == "legacy":
+            del bad["source_json_sha256"]
+        else:
+            bad["source_json_sha256"] = "0" * 64
+        report.write_text(json.dumps(bad))
+        assert subprocess.run(restore_cmd).returncode == 2
+        assert not recovered.exists()
+    document = module.read_trace(compacted)
+    module.event_list(document)[0]["dur"] += 1
+    with pytest.raises(ValueError, match="source digest"):
+        module.restore(document, data)
