@@ -1,12 +1,30 @@
 # Model Architecture Diagram Source Notes
 
-The latest source audit was on 2026-12-08. The hosted gallery is the 2026-05-02 snapshot.
+Speech sources were checked on 2026-12-12. The preceding audit was on 2026-12-08. The hosted gallery is the 2026-05-02 snapshot.
 
 Selection rule added on `2026-05-01`: prefer detailed implementation,
 cookbook, and architecture-card diagrams over direct paper figures whenever the
 public sources provide both. Paper figures are acceptable fallback evidence only
 when no more detailed public original diagram is indexed for the requested
 model.
+
+## Speech input and output
+
+Trace what crosses the boundary between the audio network and the language
+model. The same word, *audio*, can describe the input or the generated output.
+
+| Ask for | Follow these arrows in the original | What the comparison establishes |
+| --- | --- | --- |
+| [Whisper](https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md) | Log-Mel spectrogram → convolutional frontend → Transformer encoder → decoder cross-attention | The decoder sees audio through cross-attention. Task, language and timestamp tokens control what the decoder emits. |
+| [Qwen-Audio](https://github.com/QwenLM/Qwen-Audio/blob/b50fb958438081d36e1a14e93dbbc2f329c7f10e/README.md) | Audio encoder → Qwen language model, alongside hierarchical tags | Read the task, language and timestamp selections together. They describe how the training target is specified. |
+| [Qwen2-Audio-7B](https://github.com/QwenLM/Qwen2-Audio/blob/595360e82b5839c1507492ec83cae5bda6d5c7d4/README.md) | Audio encoder and a natural-language instruction → Qwen language model | Compare the prompt with Qwen-Audio’s tags. Pretraining, supervised fine-tuning and preference optimization are training stages, so do not count them as successive serving calls. |
+| [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS/blob/022e286b98fbec7e1e916cb940cdf532cd9f488e/README.md) | Text and conditioning → language model → codebook 0 → multi-token prediction for codebooks 1–15 → streaming audio decoder | The extra codebook predictions refine an audio frame. Counting each as its own time step would overstate the number of frames. |
+
+The Whisper diagram is a family overview. It does not establish a checkpoint's
+layer count. For Qwen3-TTS, check which conditioning inputs the specific variant
+accepts before proposing a voice-cloning or voice-design workflow. The release
+README is pinned, but its overview PNG is hosted at a mutable external URL.
+A request for the standalone tokenizer does not match the full TTS architecture.
 
 ## Upstream Diagram Sources
 

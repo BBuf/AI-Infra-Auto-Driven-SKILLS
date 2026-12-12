@@ -50,6 +50,7 @@ For a direct match, show the original image. Good direct matches include:
 - Janus and Janus-Pro have separate understanding and generation encoders. JanusFlow uses a rectified-flow image decoder. DeepSeek-VL2 shows dynamic tiling into a vision adaptor, while DeepSeek-V2 shows MLA and DeepSeekMoE.
 - Nemotron 3 Nano Omni shows audio and visual projectors feeding the hybrid MoE decoder. Specify Omni for multimodal checkpoints.
 - DeepSeek-OCR and DeepSeek-OCR 2 have separate encoder/decoder diagrams. GLM-OCR shows its layout detector, recognition model and key information extraction path.
+- For speech input, distinguish Whisper’s encoder-decoder from the Qwen-Audio and Qwen2-Audio language-model paths. For speech output, Qwen3-TTS shows how the first codebook conditions the remaining codebooks. The standalone tokenizer is a separate query. See [the diagram reading guide](references/source-notes.md#speech-input-and-output).
 - Qwen3-ASR-0.6B and 1.7B share the speech recognition diagram. For word or character timestamps, query Qwen3-ForcedAligner-0.6B to see the alignment head.
 - Qwen3-Omni shows the Thinker, Talker and streaming codec decoder used by the 30B-A3B-Instruct release. Query the family or Instruct checkpoint for that figure. The Thinking and Captioner checkpoints have different outputs.
 - Phi-4-Reasoning-Vision-15B shows the image and text paths into Phi-4-Reasoning. Phi-4-Multimodal-Instruct has its own diagram with a speech path and modality-specific LoRAs.

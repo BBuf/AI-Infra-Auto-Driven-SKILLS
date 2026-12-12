@@ -228,3 +228,26 @@ def test_named_checkpoints_return_their_release_figure():
             assert [entry["id"] for entry in MODULE.find_existing(query, 4)] == [diagram]
     for unknown in ("Qwen4-Max", "Janus-Pro-70B", "DeepSeek-V2.5", "Nemotron-3-Nano-30B-A3B"):
         assert not MODULE.find_existing(unknown, 4)
+
+
+def test_speech_models_resolve_to_their_own_release_diagrams() -> None:
+    for query, expected, repo in [
+        ("Qwen/Qwen-Audio-Chat", "qwen-audio", "QwenLM/Qwen-Audio"),
+        ("https://huggingface.co/Qwen/Qwen2-Audio-7B-Instruct", "qwen2-audio", "QwenLM/Qwen2-Audio"),
+        ("Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", "qwen3-tts", "QwenLM/Qwen3-TTS"),
+        ("Qwen3-TTS-12Hz-0.6B-Base", "qwen3-tts", "QwenLM/Qwen3-TTS"),
+        ("openai/whisper-small", "whisper", "openai/whisper"),
+    ]:
+        matches = MODULE.find_existing(query, 4)
+        assert [(m["id"], m["source"]) for m in matches] == [(expected + "-architecture", repo)]
+
+
+def test_speech_models_do_not_claim_unverified_siblings() -> None:
+    for query in [
+        "Qwen/Qwen3-TTS-Tokenizer-12Hz",
+        "Qwen3-TTS-12Hz-0.6B-VoiceDesign",
+        "Qwen2-Audio-72B",
+        "openai/whisper-large-v4",
+        "other/Qwen2-Audio-7B",
+    ]:
+        assert MODULE.find_existing(query, 4) == []
