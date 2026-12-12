@@ -380,3 +380,12 @@ lexicon, and only then render. A batch of 13 published videos (132 min) took abo
 - `references/publishing.md` — publishing to Bilibili and 小红书 (always 标记 SGLang on 小红书, never @), and the
   checks every publish must pass (`publish_check.py` plus what each site stored), and replacing the video of a
   published post.
+
+### Check narration against the picture
+
+Pass the assembled project directory to `publish_check.py --project` alongside
+`--video`. Check every mounted `*-voice` interval against the single main
+composition, then check the default playback streams. A long music bed can hide
+a late final sentence in the container duration. Fix the mount or extend the
+picture and render again. The timing check allows 1/24 s of rounding. Listen
+to the opening and final sentences separately to catch silence or a wrong mix.

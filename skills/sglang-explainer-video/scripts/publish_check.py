@@ -102,17 +102,26 @@ class ProjectTiming(HTMLParser):
         self.voices = []
 
     def handle_starttag(self, tag, attrs):
-        attrs = dict(attrs)
+        fields = dict(attrs)
+        if any(
+            key in ("data-start", "data-duration", "id", "data-composition-id")
+            and sum(other == key for other, _ in attrs) > 1
+            for key in fields
+        ):
+            raise ValueError("duplicate timing or identity attribute")
+        attrs = fields
         main = attrs.get("data-composition-id") == "main"
         voice = tag == "audio" and (attrs.get("id") or "").endswith("-voice")
         if not (main or voice):
             return
         start = float(attrs.get("data-start", "0"))
         duration = float(attrs["data-duration"])
-        if not (math.isfinite(start) and math.isfinite(duration) and duration > 0):
+        if not (0 <= start < start + duration and math.isfinite(start + duration)):
             raise ValueError("invalid timing in the project index")
         span = (start, start + duration)
         if main:
+            if self.picture is not None or voice:
+                raise ValueError("ambiguous main composition")
             self.picture = span
         else:
             self.voices.append(span)
@@ -143,6 +152,13 @@ def check_project(project, metadata, check):
         origin = float(metadata["format"].get("start_time", 0))
         if not plan.picture:
             raise ValueError("missing timed main composition")
+        if not math.isfinite(origin):
+            raise ValueError("invalid export start time")
+        for start, end in plan.voices:
+            if start < plan.picture[0] - 1 / 24 or end > plan.picture[1] + 1 / 24:
+                raise ValueError(
+                    f"narration outside the main composition at {start:.3f}–{end:.3f} s"
+                )
     except (OSError, KeyError, TypeError, ValueError) as exc:
         check(False, f"cannot check rendered project timing: {exc}")
         return
@@ -159,15 +175,17 @@ def check_project(project, metadata, check):
             if stream.get("codec_type") == kind
             and not stream.get("disposition", {}).get("attached_pic")
         ]
-        if candidates:
-            playback = next(
-                (s for s in candidates if s.get("disposition", {}).get("default")),
-                candidates[0],
-            )
-            check(
-                stream_covers(playback, span, origin),
-                f"default {kind} track covers the project interval {span[0]:.3f}–{span[1]:.3f} s",
-            )
+        if not candidates:
+            check(False, f"missing playable {kind} track")
+            continue
+        playback = next(
+            (s for s in candidates if s.get("disposition", {}).get("default")),
+            candidates[0],
+        )
+        check(
+            stream_covers(playback, span, origin),
+            f"default {kind} track covers the project interval {span[0]:.3f}–{span[1]:.3f} s",
+        )
 
 
 def probe(path):
