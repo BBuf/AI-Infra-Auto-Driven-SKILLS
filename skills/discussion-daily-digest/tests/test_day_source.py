@@ -1,3 +1,5 @@
+import hashlib
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -46,6 +48,50 @@ class DailySourceTests(unittest.TestCase):
         self.draft["topics"][0]["evidence"] = ["r0001"]
         with self.assertRaises(ValueError):
             check(self.day, self.draft)
+
+    def test_capture_digest_covers_the_full_source(self):
+        data = json.dumps(
+            self.archive["rows"],
+            ensure_ascii=False,
+            sort_keys=True,
+            separators=(",", ":"),
+        )
+        self.archive["capture"] = {
+            "rowsDigest": hashlib.sha256(data.encode()).hexdigest()
+        }
+        self.assertEqual(select(self.archive, "2031-02-08", None), self.day)
+        self.archive["rows"][-1]["text"] = "changed outside the selected day"
+        with self.assertRaisesRegex(ValueError, "digest"):
+            select(self.archive, "2031-02-08", None)
+
+    def test_metadata_must_preserve_restrictions(self):
+        for key, bad in [
+            ("capture", {"group": "another"}),
+            ("capture", []),
+            ("private_terms", "term"),
+            ("reader_excluded_links", [""]),
+        ]:
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                select({**self.archive, key: bad}, "2031-02-08", None)
+
+    def test_unavailable_replies_do_not_import_off_day_text(self):
+        self.archive["rows"].append({"id": "unknown", "text": "no date"})
+        for parent in ["c", "unknown", "lost", "self", "a", "b"]:
+            self.archive["rows"].append(
+                {
+                    "date": "2031-02-08",
+                    "reply_to": parent,
+                    "id": "self" if parent == "self" else "reply-" + parent,
+                }
+            )
+        day = select(self.archive, "2031-02-08", None)
+        self.assertEqual(day["context_rows"], 1)
+        self.assertEqual(
+            day["unavailable_replies"],
+            {"missing": 1, "later_day": 1, "undated": 1, "self": 1},
+        )
+        self.assertEqual(len(day["items"]), 8)
+        self.assertEqual(sum("reply_to" in item for item in day["items"]), 3)
 
     def test_privacy(self):
         for bad in (
