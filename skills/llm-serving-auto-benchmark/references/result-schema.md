@@ -121,7 +121,7 @@ values; this schema is not tied to H100.
     "notes": ""
   },
   "server_command": "python -m sglang.launch_server ...",
-  "benchmark_command": "python -m sglang.benchmark.serving ...",
+  "benchmark_command": "python -m sglang.benchmark.server_traffic ...",
   "validated_cli_flags": {
     "server": ["tp_size", "attention_backend"],
     "benchmark": ["dataset_name", "request_rate", "max_concurrency"]
@@ -130,7 +130,7 @@ values; this schema is not tied to H100.
     "server_log": "/bench/sglang/server.log",
     "raw_result": "/bench/sglang/results.jsonl",
     "server_help": "/bench/sglang/help_launch_server.txt",
-    "benchmark_help": "/bench/sglang/help_benchmark_serving.txt"
+    "benchmark_help": "/bench/sglang/help_server_traffic.txt"
   }
 }
 ```
@@ -160,8 +160,18 @@ Optional blocks:
 
 ## Import a raw serving-client result
 
+The current SGLang client [appends one JSON object per invocation](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/benchmark/server_traffic.py#L811-L834).
+Give each trial a fresh JSONL path or specify a one-based `--record`. With
+`--output-details` the raw file includes generated text and per-request
+intervals. Keep it private. When normalized streaming ITL is present,
+`sglang_itl_inputs` records the client backend and the exported acceptance
+length if available. Both can affect the [ITL sample set](framework-reference.md#serving-cli-compatibility).
+Confirm the client revision before pooling results. Older records without
+these fields cannot establish the adjustment mode.
+
+
 Use `scripts/normalize_serving_result.py` for generation results written by
-`python -m sglang.benchmark.serving` or `vllm bench serve`. The client can
+`python -m sglang.benchmark.server_traffic` or `vllm bench serve`. The client can
 target any compatible server. Start with a JSON metadata file for the actual
 candidate. Include its identity, workload, hardware, commands, measurement
 kind, status and reported SLA decision. Leave the `metrics` block out.

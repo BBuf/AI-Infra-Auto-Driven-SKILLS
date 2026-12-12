@@ -19,7 +19,7 @@ version_manifest:
     package_version: null
     git_commit: null
     server_help: artifacts/help/sglang_launch_server.txt
-    benchmark_help: artifacts/help/sglang_benchmark_serving.txt
+    benchmark_help: artifacts/help/sglang_server_traffic.txt
   vllm:
     container_image: vllm/vllm-openai:latest
     package_version: null

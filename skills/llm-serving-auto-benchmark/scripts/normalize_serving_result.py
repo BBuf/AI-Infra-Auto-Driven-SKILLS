@@ -148,6 +148,17 @@ def normalize(
     row = dict(metadata, metrics=metrics, benchmark_client=client)
     if completed:
         add_spec_decode(row, raw, client)
+    if client == "sglang" and any(key.endswith("_itl_ms") for key in metrics):
+        # Preserve the client inputs, without inferring behavior for older wheels.
+        backend = raw.get("backend")
+        length = raw.get("accept_length")
+        inputs = {}
+        if isinstance(backend, str) and backend.strip():
+            inputs["backend"] = backend
+        if type(length) in (float, int) and math.isfinite(length) and length >= 0:
+            inputs["accept_length"] = length
+        if inputs:
+            row["sglang_itl_inputs"] = inputs
     if completed == 0 and row.get("status") == "ok":
         row.update(status="failed", failure_reason="No successful requests")
     return row

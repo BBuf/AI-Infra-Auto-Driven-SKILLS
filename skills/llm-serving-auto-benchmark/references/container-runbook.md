@@ -80,7 +80,7 @@ Before launching a server, save the help output:
 
 ```bash
 python -m sglang.launch_server --help > artifacts/help/sglang_launch_server.txt
-python -m sglang.benchmark.serving --help > artifacts/help/sglang_benchmark_serving.txt
+python -m sglang.benchmark.server_traffic --help > artifacts/help/sglang_server_traffic.txt
 vllm serve --help=all > artifacts/help/vllm_serve_all.txt
 vllm bench serve --help=all > artifacts/help/vllm_bench_serve_all.txt
 vllm bench sweep serve --help=all > artifacts/help/vllm_bench_sweep_serve_all.txt
@@ -143,7 +143,7 @@ Run a tiny OpenAI-compatible smoke benchmark:
 
 
 ```bash
-python -m sglang.benchmark.serving \
+python -m sglang.benchmark.server_traffic \
   --backend sglang-oai \
   --host 127.0.0.1 \
   --port "$PORT" \
@@ -153,7 +153,7 @@ python -m sglang.benchmark.serving \
   --num-prompts 4 \
   --request-rate 1 \
   --max-concurrency 2 \
-  --output-file "$RUN_DIR/sglang/results.json" \
+  --output-file "$RUN_DIR/sglang/results.jsonl" \
   --output-details
 ```
 
