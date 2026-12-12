@@ -38,6 +38,9 @@ def normalize_model_config(raw: dict) -> dict:
         config.setdefault("attn_output_gate", True)
         if config.get("shared_expert_intermediate_size"):
             config.setdefault("num_shared_experts", 1)
+    if config.get("model_type") in ("qwen3", "qwen3_moe"):
+        # Qwen3 normalizes each Q and K head even without a qk_norm config flag.
+        config.setdefault("attention_type", "gqa_qk_norm")
     if config.get("model_type") == "deepseek_v41_text":
         config.setdefault("attention_type", "csa_hca_v41")
     if config.get("model_type") in ("qwen3_5_text", "qwen3_5_moe_text"):

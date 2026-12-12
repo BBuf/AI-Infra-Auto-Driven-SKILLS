@@ -72,6 +72,35 @@ text decoder and omit sigmoid instruction cost, vision and MTP work.
 [shared-expert fusion](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/models/qwen2_moe.py#L413-L454)
 and [reference MoE forward](https://github.com/huggingface/transformers/blob/e42188fddd16a63b62cf5c9b35aa1d3aa1f95f64/src/transformers/models/qwen3_5_moe/modeling_qwen3_5_moe.py#L994-L1012).
 
+## Qwen3 projection and routing checks
+
+For a prefill or decode step with `T = batch × new_tokens`, compute the
+unsharded widths first. Q has `num_attention_heads × head_dim` columns.
+K and V each have `num_key_value_heads × head_dim`. Use the explicit head
+dimension even when Q is wider than the residual stream.
+
+| Checkpoint | Hidden | Q | K or V | Packed QKV | FFN width per branch |
+| --- | ---: | ---: | ---: | ---: | --- |
+| [Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B/blob/c1899de289a04d12100db370d81485cdf75e47ca/config.json) | 1024 | 2048 | 1024 | 4096 | 3072 |
+| [Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B/blob/b968826d9c46dd6066d109eabc6255188de91218/config.json) | 4096 | 4096 | 1024 | 6144 | 12288 |
+| [Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B/blob/ad44e777bcd18fa416d9da3bd8f70d33ebb85d39/config.json) | 2048 | 4096 | 512 | 5120 | 768 per routed expert |
+
+For the 8B model a packed gate/up weight has 24576 output rows. On the
+30B-A3B model the router scores 128 experts and selects 8 per token. Estimate
+the three routed linear projections at `6 × T × 8 × 2048 × 768` FLOPs.
+Using the dense width 6144 here overcounts those projections by 8×.
+Keep the original and Instruct-2507 snapshots separate even when their
+per-token projection costs match. Their configured context limits differ.
+
+Both [dense](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/srt/models/qwen3.py#L229-L245)
+and [MoE](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/srt/models/qwen3_moe.py#L599-L600)
+normalize Q and K. The simulator counts this work even when a runtime fuses
+it into RoPE. A separate kernel is not required. For custom configurations
+the simulator follows the [Transformers decoder schedule](https://github.com/huggingface/transformers/blob/v4.51.3/src/transformers/models/qwen3_moe/modeling_qwen3_moe.py#L322-L327).
+With step 2, zero-based layers 1, 3, ... route unless listed in
+`mlp_only_layers`. Verify runtime support separately. Both indexed 30B
+checkpoints route in every layer.
+
 ## Shape and timing limits for speculative MoE
 
 For DSV4.1, obtain actual target/draft row counts from the trace: request BS=1
