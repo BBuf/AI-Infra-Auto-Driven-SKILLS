@@ -13,6 +13,8 @@ must agree.
 | `max_p50_ttft_ms` | both | float, milliseconds, p50 |
 | `max_p50_tpot_ms` | both | float, milliseconds, p50 |
 | `max_p50_e2e_ms` | both | float, milliseconds, median whole-request latency |
+| `max_p50_itl_ms` | both | float, median observed streaming interval in ms |
+| `max_p99_itl_ms` | both | float, 99th percentile observed streaming interval in ms |
 | `min_success_rate` | both | float in [0, 1] |
 | `passed` | result only | bool; recomputed after the run |
 
@@ -205,7 +207,7 @@ per output token within each request after its first token. Both clients
 serialize a zero TPOT summary for an empty sample. The importer omits TPOT
 when detailed lengths contain no multi-token request. For summary-only
 results it omits an ambiguous zero unless total output tokens exceed completed
-requests. Set `workload.streaming` from the actual run. Non-streaming runs
+requests. Set `workload.streaming` from the actual run. ITL limits require the JSON boolean `true`. Non-streaming runs
 can supply whole-request timing and throughput. Peak tokens/s, goodput under
 per-request SLOs, queue-inclusive E2E, and probe measurements each have their
 own scope and stay in the raw artifact.

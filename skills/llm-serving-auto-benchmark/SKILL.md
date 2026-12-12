@@ -585,6 +585,12 @@ For speculative runs, check whether the imported accept length came from the
 final SGLang server snapshot or the vLLM server counter delta. See the
 [result schema and commands](references/result-schema.md).
 
+For a streaming smoothness target, set `max_p99_itl_ms` or `max_p50_itl_ms`
+and retain the corresponding measured interval percentile. For example, a
+candidate with a 6 ms median TPOT and an 80 ms p99 ITL misses a 50 ms tail
+interval limit. A one-chunk response supplies no interval evidence. The
+comparator keeps such a run out of the winners when an ITL limit is set.
+
 Run the comparator on the normalized JSONL:
 
 ```bash
