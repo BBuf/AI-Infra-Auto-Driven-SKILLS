@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import json
 import subprocess
+from collections import Counter
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
@@ -21,6 +22,8 @@ def inspect(
     mode: str | None,
     status: str,
     selectors: tuple[tuple[str, str], ...] = (),
+    *,
+    summary: bool = False,
 ) -> dict:
     def git(*args: str) -> str:
         return subprocess.run(
@@ -38,6 +41,31 @@ def inspect(
     }
     if not files:
         raise ValueError(f"{sha} has no JSON recipes under {CATALOG}")
+    if summary:
+        statuses = Counter()
+        devices = {}
+        for path in sorted(files.values()):
+            cells = json.loads(git("show", f"{sha}:{path}"))
+            if not isinstance(cells, list):
+                raise ValueError(f"{path}: expected a list of deployment cells")
+            for cell in cells:
+                if not isinstance(cell, dict) or any(
+                    not isinstance(cell.get(k), str) or not cell[k].strip()
+                    for k in ("hw", "verified")
+                ):
+                    raise ValueError(f"{path}: missing hardware or verification label")
+                statuses[cell["verified"]] += 1
+                devices.setdefault(cell["hw"], Counter())[cell["verified"]] += 1
+        return {
+            "sglang_commit": sha,
+            "checkpoint_count": len(files),
+            "cell_count": sum(statuses.values()),
+            "by_status": dict(sorted(statuses.items())),
+            "by_hardware": {
+                key: dict(sorted(values.items()))
+                for key, values in sorted(devices.items())
+            },
+        }
     if model is None:
         return {"sglang_commit": sha, "models": sorted(files)}
     if model not in files:
@@ -72,6 +100,11 @@ def main() -> None:
     )
     group = parser.add_mutually_exclusive_group(required=True)
     group.add_argument("--list-models", action="store_true")
+    group.add_argument(
+        "--summary",
+        action="store_true",
+        help="Count all committed cells by verification label and hardware",
+    )
     group.add_argument("--model", help="Exact Hub owner/model from --list-models")
     parser.add_argument("--hw", help="Hardware key from the native recipe, e.g. gb300")
     parser.add_argument("--gpus", type=int)
@@ -95,7 +128,7 @@ def main() -> None:
         if not sep or not key or not value:
             parser.error("--selector expects KEY=VALUE")
         selectors.append((key, value))
-    if args.list_models and (
+    if args.model is None and (
         args.hw
         or args.gpus is not None
         or args.mode
@@ -113,6 +146,7 @@ def main() -> None:
             args.mode,
             args.status,
             tuple(selectors),
+            summary=args.summary,
         )
     except subprocess.CalledProcessError as exc:
         parser.exit(2, exc.stderr.strip() + "\n")

@@ -36,15 +36,21 @@ With captured help files, add `--help-dir <artifact-help-dir>` to check the conc
 ## Native SGLang cookbook
 
 Inspect the upstream command before allocating hardware. The reader resolves a Git
-revision once and reads the committed native JSON files. The December 8 snapshot
-has 155 checkpoint IDs and 967 deployment cells. SGLang marks 578 cells verified.
+revision once and reads the committed native JSON files. The December 12 snapshot
+has 155 checkpoint IDs and 961 deployment cells. SGLang marks 576 verified,
+56 in progress and 329 unverified. This is six fewer cells than December 8
+despite an unchanged checkpoint count. Count cells per hardware target with
+`--summary` before comparing snapshots. A cell represents a deployment recipe.
+Multiple cells can refer to the same model. These labels come from upstream
+and provide no local accuracy or throughput measurements.
 The JSON output retains the source model, device, GPU count, environment,
 command, and exact cookbook link with its selectors.
 
 ```bash
 REPO=/path/to/sglang
-REV=1e14b05c174142c087e2c88ffc2545c8e673112c
+REV=c062b3f132ff57d21990a5b62f0f9f336ebe11a2
 TOOLS=skills/llm-serving-auto-benchmark/scripts
+python "$TOOLS/inspect_sglang_recipes.py" --sglang-repo "$REPO" --revision "$REV" --summary
 python "$TOOLS/inspect_sglang_recipes.py" --sglang-repo "$REPO" --revision "$REV" --list-models
 python "$TOOLS/inspect_sglang_recipes.py" --sglang-repo "$REPO" --revision "$REV" \
   --model Qwen/Qwen4-35B-A3B-FP8 --hw b300 --gpus 1 --selector strategy=mtp
@@ -57,7 +63,7 @@ on B300. Some pages label a strategy in the URL and leave the native `mode`
 field empty. Filter those with `--selector`. In the installed SGLang image,
 `sglang serve OWNER/MODEL --dry-run` performs the corresponding selection for
 the visible GPUs. Check the selected cell and environment again on that image.
-[Native CLI selection](https://github.com/sgl-project/sglang/blob/1e14b05c174142c087e2c88ffc2545c8e673112c/python/sglang/cli/interactive.py)
+[Native CLI selection](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/cli/interactive.py)
 
 The following standalone YAML plans each select one published single-node cell.
 Their input and output lengths, concurrency points and SLA targets belong to
