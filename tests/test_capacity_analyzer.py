@@ -916,6 +916,13 @@ def test_cold_requests_occupy_integral_kv_pages(tmp_path):
            "--request-tokens", "64,65,129", "--gpu", "b300"]
     rows = json.loads(subprocess.check_output([*cmd, "--format", "json"]))["concurrency"]
     assert [row["max_concurrent"] for row in rows] == [4, 2, 0]
+    assert [r["binding_constraint"] for r in rows] == ["kv_limit", "kv_limit", "context_length"]
+    assert [r["padding_slots"] for r in rows] == [0, 126, 0]
+    assert [r["unallocated_slots"] for r in rows] == [1, 1, 257]
+    assert "padding=126, unallocated=1" in subprocess.check_output(cmd, text=True)
+    for lengths in ("0", "-3", "5,x", "42,"):
+        bad = subprocess.run([*cmd, "--request-tokens", lengths], capture_output=True, text=True)
+        assert bad.returncode == 2 and "positive integers" in bad.stderr
     assert rows[1]["allocated_kv_tokens_per_request"] == 128
     assert rows[1]["kv_token_limit"] == 2
     assert rows[2]["reason"] == "exceeds_context_length"
@@ -1019,3 +1026,14 @@ def test_qwen4_sparse_backbone_keeps_logged_capacity_and_distinct_pool_dtypes(tm
     plain = load()
     assert plain.attention_type == "gqa"
     assert calc_kv_bytes_per_token(plain, 1, 2) == 81920
+
+
+def test_scheduler_cap_and_unknown_request_limit():
+    for cap, label, remaining in [(2, "request_limit", 129), (4, "kv_and_request_limit", 1),
+                                  (None, "kv_upper_bound", 1)]:
+        fi = FinalInfo(max_total_num_tokens=257, max_running_requests=cap)
+        short, long = estimate_concurrency(fi, 1, 0, "auto", [64, 65], page_size=64)
+        assert short.binding_constraint == label
+        assert short.unallocated_slots == remaining
+        for row in [short, long]:
+            assert row.request_tokens * row.max_concurrent + row.padding_slots + row.unallocated_slots == 257
