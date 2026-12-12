@@ -358,3 +358,13 @@ not GPU-tested. A configured pipe can also capture a wedged kernel.
 
 Source: [crash dump hook](https://github.com/sgl-project/sglang/blob/b1bbd74f287f13ed1276b0403a01ebb55c597e93/python/sglang/srt/arg_groups/serving_hook.py),
 [Rust ingress](https://github.com/sgl-project/sglang/blob/b1bbd74f287f13ed1276b0403a01ebb55c597e93/rust/sglang-server/src/api_server/native_api.rs).
+
+### Locate a skewed queue in a scrape interval
+
+Read the `series.queue` label sets from `compare-scrapes` alongside the
+aggregate. For example, one observation totaling 5 s on rank 0 and three
+totaling 3 s on rank 1 give an overall 2 s mean. The per-rank means are
+5 s and 1 s. A rank with zero observations has a null mean. Compare the
+affected rank with the corresponding scheduler snapshot before attributing a
+global backlog. Missing series, resets or inconsistent sum/count increments
+appear under `unavailable`. Keep label values private when sharing reports.

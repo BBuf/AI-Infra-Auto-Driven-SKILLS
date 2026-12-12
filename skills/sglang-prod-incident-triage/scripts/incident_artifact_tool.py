@@ -300,6 +300,7 @@ def compare_scrapes(before_path: Path, after_path: Path) -> dict[str, Any]:
             return {}
 
     result = {}
+    series_deltas = {}
     for field, family in (
         ("requests", "num_requests"),
         ("prompt_tokens", "prompt_tokens"),
@@ -308,6 +309,10 @@ def compare_scrapes(before_path: Path, after_path: Path) -> dict[str, Any]:
         family = "sglang:" + family
         values = delta(family + "_total", family)
         result[field] = sum(values.values()) if values else None
+        series_deltas[field] = [
+            {"labels": dict(labels), "delta": value}
+            for labels, value in sorted(values.items())
+        ]
 
     for field, family in (
         ("ttft", "time_to_first_token_seconds"),
@@ -320,6 +325,22 @@ def compare_scrapes(before_path: Path, after_path: Path) -> dict[str, Any]:
         )
         if totals and counts and totals.keys() != counts.keys():
             unavailable[family] = "histogram sum/count labels disagree"
+        # A sum increase with no corresponding observation makes the pair
+        # inconsistent, even if another worker has a positive count.
+        if totals and totals.keys() == counts.keys():
+            if any(counts[key] == 0 and totals[key] > 0 for key in counts):
+                unavailable[family] = "histogram sum increased without observations"
+                totals = {}
+        series_deltas[field] = [
+            {
+                "labels": dict(labels),
+                "count": counts[labels],
+                "sum_seconds": totals[labels],
+                "average_seconds": safe_div(totals[labels], counts[labels]),
+            }
+            for labels in sorted(totals)
+            if totals.keys() == counts.keys()
+        ]
         result["avg_" + field + "_seconds"] = (
             safe_div(sum(totals.values()), sum(counts.values()))
             if totals and totals.keys() == counts.keys()
@@ -329,6 +350,7 @@ def compare_scrapes(before_path: Path, after_path: Path) -> dict[str, Any]:
         "before": str(before_path),
         "after": str(after_path),
         "interval": result,
+        "series": series_deltas,
         "unavailable": unavailable,
     }
 

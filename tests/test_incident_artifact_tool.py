@@ -232,3 +232,27 @@ def test_scrape_interval_respects_labels_histogram_counts_and_counter_reset(tmp_
     first.write_text(first.read_text() + 'process_start_time_seconds 1\n')
     last.write_text(last.read_text() + 'process_start_time_seconds 2\n')
     assert MODULE.compare_scrapes(first, last)["interval"]["requests"] is None
+
+
+def test_scrapes_preserve_idle_and_busy_ranks_and_weight_histograms(tmp_path):
+    before, after = tmp_path / "a", tmp_path / "b"
+    def scrape(rows):
+        return "".join(
+            f'sglang:{name}{{rank="{rank}"}} {value}\n'
+            for rank, count, elapsed in rows
+            for name, value in [
+                ("num_requests_total", count),
+                ("queue_time_seconds_count", count),
+                ("queue_time_seconds_sum", elapsed),
+            ])
+    before.write_text(scrape([(0, 1, 1), (1, 1, 2), (2, 1, 1)]))
+    after.write_text(scrape([(2, 1, 1), (1, 4, 5), (0, 2, 6)]))
+    report = MODULE.compare_scrapes(before, after)
+    assert report["interval"]["avg_queue_seconds"] == 2
+    assert [x["delta"] for x in report["series"]["requests"]] == [1, 3, 0]
+    assert [x["average_seconds"] for x in report["series"]["queue"]] == [5, 1, None]
+    after.write_text(scrape([(0, 2, 6), (1, 4, 5), (2, 1, 3)]))
+    report = MODULE.compare_scrapes(before, after)
+    assert report["interval"]["avg_queue_seconds"] is None
+    assert "sglang:queue_time_seconds" in report["unavailable"]
+    assert report["interval"]["requests"] == 4
