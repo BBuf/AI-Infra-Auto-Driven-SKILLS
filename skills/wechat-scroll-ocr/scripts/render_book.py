@@ -417,7 +417,16 @@ def elements(chapter, index):
             raise ValueError(kind)
         illustration = b.get("timeline")
         if illustration:
-            elems.append(timeline(illustration))
+            chart = timeline(illustration)
+            if kind == "table":
+                # Include the preceding heading or chapter lead in the fit check.
+                height = elems[-1].height + chart.height
+                for preceding in reversed(elems[:-1]):
+                    if not preceding.keep:
+                        break
+                    height += preceding.height
+                elems[-1].keep = height <= H - 104
+            elems.append(chart)
     if chapter.get("sources"):
         elems.extend(refs(chapter["sources"]))
     return elems

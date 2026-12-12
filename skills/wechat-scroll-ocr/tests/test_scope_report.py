@@ -48,6 +48,40 @@ def source():
 
 
 class ScopeTests(unittest.TestCase):
+    def test_inclusive_cutoff_filters_later_material_in_the_same_minute(self):
+        s = source()
+        s["rows"][2]["time"] = "12:00"
+        s["rows"].insert(
+            3,
+            {
+                "id": "later",
+                "date": "2024-02-29",
+                "time": "12:00",
+                "text": "See https://example.org/late",
+                "screen_items_after": [{"url": "https://example.org/card"}],
+            },
+        )
+        s["topics"].append({"title": "Follow-up", "refs": ["leap", "later"]})
+        s["capture"]["rowsDigest"] = json_hash(s["rows"])
+        day = date(2024, 2, 29)
+        filtered = scope(s, s["group"], day, day, through_id="leap")
+        self.assertEqual(filtered["rows"], [s["rows"][2]])
+        self.assertEqual(filtered["topics"], s["topics"][:1])
+        self.assertEqual(filtered["period_scope"]["through_id"], "leap")
+        self.assertNotIn("example.org", json.dumps(filtered))
+        self.assertEqual(len(scope(s, s["group"], day, day)["rows"]), 2)
+
+    def test_uncertain_cutoff_never_falls_back_to_a_full_day(self):
+        s = source()
+        first, end = date(2024, 2, 1), date(2024, 2, 29)
+        for rid in ("absent", "first", "unknown"):
+            with self.subTest(rid=rid), self.assertRaisesRegex(ValueError, "cutoff"):
+                scope(s, s["group"], first, end, through_id=rid)
+        s["rows"].reverse()
+        s["capture"]["rowsDigest"] = json_hash(s["rows"])
+        with self.assertRaisesRegex(ValueError, "chronological"):
+            scope(s, s["group"], first, end, through_id="leap")
+
     def test_month_and_year(self):
         s = source()
         feb = period_bounds(Namespace(month="2024-02", year=None))
