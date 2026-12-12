@@ -291,11 +291,88 @@ def compact(document, *, max_lanes=10, pid=None):
     return result, report
 
 
+def logical_digest(document):
+    """Hash the decoded document independently of gzip, spacing or object key order."""
+    digest = hashlib.sha256()
+    encoder = json.JSONEncoder(sort_keys=True, separators=(",", ":"))
+    for piece in encoder.iterencode(document):
+        digest.update(piece.encode("utf-8"))
+    return digest.hexdigest()
+
+
+def restore(document, report):
+    """Reconstruct the input to standalone compaction in original event order."""
+    if (
+        not isinstance(report, dict)
+        or report.get("schema_version") != 1
+        or not report.get("source_json_sha256")
+    ):
+        raise ValueError("Need a standalone compact report with a source JSON digest")
+    events = event_list(document)
+    original = report["original_event_count"]
+    added = report["new_metadata_count"]
+    if (
+        len(events) != report["output_event_count"]
+        or type(added) is not int
+        or type(original) is not int
+        or not 0 <= added <= len(events)
+    ):
+        raise ValueError("Inconsistent event counts")
+    retired = {}
+    for item in report["retired_track_metadata"]:
+        index = item["source_event_index"]
+        if type(index) is not int or not 0 <= index < original or index in retired:
+            raise ValueError("Invalid retired metadata index")
+        retired[index] = item["event"]
+    if original != len(events) - added + len(retired):
+        raise ValueError("Missing original events")
+    restored = []
+    cursor = moved = 0
+    for index in range(original):
+        if index in retired:
+            restored.append(retired[index])
+            continue
+        event = events[cursor]
+        cursor += 1
+        if PROVENANCE in event.get("args", {}):
+            args = event["args"].copy()
+            info = args.pop(PROVENANCE)
+            if info["source_event_index"] != index:
+                raise ValueError("Relocated event order changed")
+            event = {**event, "pid": info["pid"], "tid": info["tid"], "args": args}
+            if not info["had_args"]:
+                if args:
+                    raise ValueError(
+                        "New arguments on an originally argument-free event"
+                    )
+                del event["args"]
+            moved += 1
+        restored.append(event)
+    result = (
+        restored
+        if isinstance(document, list)
+        else {**document, "traceEvents": restored}
+    )
+    if (
+        moved != report["relocated_events"]
+        or logical_digest(result) != report["source_json_sha256"]
+    ):
+        raise ValueError(
+            "Restored JSON does not match the source digest or event mapping"
+        )
+    return result
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--trace", type=Path, required=True)
     p.add_argument("--output", type=Path, required=True)
-    p.add_argument("--max-gpu-lanes", type=int, default=10)
+    p.add_argument(
+        "--restore-from",
+        type=Path,
+        help="Restore from a standalone .compact.json sidecar",
+    )
+    p.add_argument("--max-gpu-lanes", type=int)
     p.add_argument(
         "--pid", help="Only compact this GPU PID; keep other processes intact"
     )
@@ -310,13 +387,26 @@ def main():
             raise ValueError(
                 "Choose a new output path; never overwrite source/output/report"
             )
+        document = read_trace(a.trace)
+        if a.restore_from:
+            if a.pid is not None or a.max_gpu_lanes is not None:
+                raise ValueError("Do not combine restoration with compaction options")
+            result = restore(
+                document, json.loads(a.restore_from.read_text(encoding="utf-8"))
+            )
+            write_trace(a.output, result)
+            print(f"Verified restored JSON: {a.output}")
+            return
         result, report = compact(
-            read_trace(a.trace), max_lanes=a.max_gpu_lanes, pid=a.pid
+            document,
+            max_lanes=10 if a.max_gpu_lanes is None else a.max_gpu_lanes,
+            pid=a.pid,
         )
+        report["source_json_sha256"] = logical_digest(document)
         report["source_file"] = a.trace.name
         report["source_sha256"] = hashlib.sha256(a.trace.read_bytes()).hexdigest()
         write_trace(a.output, result, report_path=report_path, report=report)
-    except (OSError, ValueError, TypeError) as exc:
+    except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
         p.exit(2, f"error: {exc}\n")
     print(a.output)
     print(json.dumps(report["groups"]))
