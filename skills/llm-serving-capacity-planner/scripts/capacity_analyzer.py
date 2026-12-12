@@ -1271,6 +1271,28 @@ class ConcurrencyEstimate:
     kv_dtype: str
     exceeds_context: bool = False
 
+    @property
+    def binding_constraint(self) -> str:
+        if self.exceeds_context:
+            return "context_length"
+        if self.max_running_requests is None:
+            return "kv_upper_bound"
+        if self.max_running_requests == self.token_limit:
+            return "kv_and_request_limit"
+        return (
+            "request_limit"
+            if self.max_running_requests < self.token_limit
+            else "kv_limit"
+        )
+
+    @property
+    def padding_slots(self) -> int:
+        return self.max_concurrent * (self.allocated_tokens - self.request_tokens)
+
+    @property
+    def unallocated_slots(self) -> int:
+        return self.max_total_num_tokens - self.max_concurrent * self.allocated_tokens
+
 
 def estimate_concurrency(
     final_info: FinalInfo,
@@ -1284,11 +1306,13 @@ def estimate_concurrency(
     if request_tokens_list is None:
         request_tokens_list = [4096, 6144, 8192]
 
+    if page_size < 1 or any(rt <= 0 for rt in request_tokens_list):
+        raise ValueError("page size and request lengths must be positive")
     results = []
     for rt in request_tokens_list:
         # Independent requests cannot share the unused tail of a KV page.
-        allocated = ((rt + page_size - 1) // page_size) * page_size if rt > 0 else 0
-        token_limit = final_info.max_total_num_tokens // allocated if allocated else 0
+        allocated = ((rt + page_size - 1) // page_size) * page_size
+        token_limit = final_info.max_total_num_tokens // allocated
         exceeds_context = final_info.context_len > 0 and rt > final_info.context_len
         max_conc = (
             min(token_limit, final_info.max_running_requests)
@@ -1481,6 +1505,7 @@ def format_concurrency_table(
                 else ""
             )
             + ("  exceeds context length" if est.exceeds_context else "")
+            + f"  [{est.binding_constraint}] padding={est.padding_slots}, unallocated={est.unallocated_slots} slots"
         )
 
     lines.append("")
@@ -1904,10 +1929,12 @@ def generate_json_report(
         row = {
             "request_tokens": est.request_tokens,
             "max_concurrent": est.max_concurrent,
+            "allocated_kv_tokens_per_request": est.allocated_tokens,
+            "kv_token_limit": est.token_limit,
+            "binding_constraint": est.binding_constraint,
+            "padding_slots": est.padding_slots,
+            "unallocated_slots": est.unallocated_slots,
         }
-        if est.allocated_tokens > est.request_tokens:
-            row["allocated_kv_tokens_per_request"] = est.allocated_tokens
-            row["kv_token_limit"] = est.token_limit
         if est.exceeds_context:
             row["reason"] = "exceeds_context_length"
         report["concurrency"].append(row)
@@ -2008,6 +2035,14 @@ def main():
     )
 
     args = parser.parse_args()
+    request_tokens_list = None
+    if args.request_tokens is not None:
+        try:
+            request_tokens_list = [int(x) for x in args.request_tokens.split(",")]
+            if any(x <= 0 for x in request_tokens_list):
+                raise ValueError
+        except ValueError:
+            parser.error("--request-tokens expects comma-separated positive integers")
 
     # Read log file
     if not os.path.exists(args.log_file):
@@ -2073,12 +2108,6 @@ def main():
         bytes_per_full_token = calc.bytes_per_full_token if calc else 0.0
 
         kv_dtype = parsed.server_args.kv_cache_dtype if parsed.server_args else "bf16"
-
-        request_tokens_list = [4096, 6144, 8192]
-        if args.request_tokens:
-            request_tokens_list = [
-                int(x.strip()) for x in args.request_tokens.split(",")
-            ]
 
         concurrency = estimate_concurrency(
             parsed.final_info,
