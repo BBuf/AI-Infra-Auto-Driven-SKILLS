@@ -4,9 +4,9 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `recipes/models/mistralai/Mistral-Large-4-1T-A52B.yaml` | [#64527](https://github.com/vllm-project/vllm/pull/64527), [#64544](https://github.com/vllm-project/vllm/pull/64544), [#64792](https://github.com/vllm-project/vllm/pull/64792), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#68126](https://github.com/vllm-project/vllm/pull/68126), [#68666](https://github.com/vllm-project/vllm/pull/68666) |
-| `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.json` | [#69601](https://github.com/vllm-project/vllm/pull/69601) |
-| `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.txt` | [#69601](https://github.com/vllm-project/vllm/pull/69601) |
+| `recipes/models/mistralai/Mistral-Large-4-1T-A52B.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#68126](https://github.com/vllm-project/vllm/pull/68126), [#68666](https://github.com/vllm-project/vllm/pull/68666) |
+| `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.json` | [#69601](https://github.com/vllm-project/vllm/pull/69601), [#73313](https://github.com/vllm-project/vllm/pull/73313) |
+| `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.txt` | [#69601](https://github.com/vllm-project/vllm/pull/69601), [#73313](https://github.com/vllm-project/vllm/pull/73313) |
 | `tests/models/mistral/mistral_large4/amd_specialized_decode/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `tests/models/mistral/mistral_large4/amd_specialized_decode/test_fp8_kv_cache.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `tests/models/mistral/mistral_large4/amd_specialized_decode/test_runtime.py` | [#62891](https://github.com/vllm-project/vllm/pull/62891), [#64534](https://github.com/vllm-project/vllm/pull/64534) |
@@ -41,7 +41,7 @@
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/geometry.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/geometry_config.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/kernel.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#71884](https://github.com/vllm-project/vllm/pull/71884) |
-| `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/layout.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/layout.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#72653](https://github.com/vllm-project/vllm/pull/72653) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/op.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/variant.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/runtime/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
@@ -53,14 +53,14 @@
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/runtime/weights.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#68171](https://github.com/vllm-project/vllm/pull/68171) |
 | `vllm/models/mistral/mistral_large4/nvidia/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/mistral_large4/nvidia/dspark.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `vllm/models/mistral/mistral_large4/nvidia/model.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#71088](https://github.com/vllm-project/vllm/pull/71088) |
+| `vllm/models/mistral/mistral_large4/nvidia/model.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#71088](https://github.com/vllm-project/vllm/pull/71088), [#71719](https://github.com/vllm-project/vllm/pull/71719) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 13
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 13
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 14
+- 原文档显式引用补充 PR 数: 3
+- 当前文档总 PR 数: 17
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -71,6 +71,7 @@
 | 2026-10-29 | [#64527](https://github.com/vllm-project/vllm/pull/64527) | merged | [Docs] Add Mistral-Large-4-1T-A52B recipe | `recipes/models/mistralai/Mistral-Large-4-1T-A52B.yaml` |
 | 2026-10-29 | [#64544](https://github.com/vllm-project/vllm/pull/64544) | merged | [Docs][ROCm] Mistral Large 4 recipe: ROCm image tag, MI355X, TP4 replica launch | `recipes/models/mistralai/Mistral-Large-4-1T-A52B.yaml` |
 | 2026-10-31 | [#64792](https://github.com/vllm-project/vllm/pull/64792) | merged | [Docs][ROCm] Mistral Large 4 recipe: adds TP4 and lowest-latency presets | `recipes/models/mistralai/Mistral-Large-4-1T-A52B.yaml` |
+| 2026-11-09 | [#65576](https://github.com/vllm-project/vllm/pull/65576) | merged | [docker] Install AWS EFA in the main image; build DeepEP-EFA separately | `docker/Dockerfile.efa`, `docker/Dockerfile`, `docs/contributing/dockerfile/dockerfile.md` |
 | 2026-11-12 | [#67071](https://github.com/vllm-project/vllm/pull/67071) | merged | [Doc][Tests] Stop setting `gpu_memory_utilization` in most extensible KV cache cases | `recipes/models/mistralai/Mistral-Large-4-1T-A52B.yaml`, `vllm/entrypoints/llm.py`, `vllm/config/cache.py` |
 | 2026-11-13 | [#64534](https://github.com/vllm-project/vllm/pull/64534) | merged | [Model] Add Mistral Large 4 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/kernel.py`, `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/op.py`, `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/device/ops.py` |
 | 2026-11-17 | [#68126](https://github.com/vllm-project/vllm/pull/68126) | merged | [Misc] Update ML4 recipe | `recipes/models/mistralai/Mistral-Large-4-1T-A52B.yaml` |
@@ -81,6 +82,9 @@
 | 2026-11-30 | [#62891](https://github.com/vllm-project/vllm/pull/62891) | merged | [MyPy][9/N] Parent rollups and enable `tests/` | `tests/models/mistral/mistral_large4/amd_specialized_decode/test_runtime.py` |
 | 2026-12-02 | [#71088](https://github.com/vllm-project/vllm/pull/71088) | merged | [Bugfix][Mistral] Skip KV-cache quantization params in the Mistral Large 4 loader check | `vllm/models/mistral/mistral_large4/nvidia/model.py` |
 | 2026-12-05 | [#71884](https://github.com/vllm-project/vllm/pull/71884) | merged | [Refactor] Remove dead code in models | `vllm/models/minimax_m3/nvidia/specialized_decode/kernels/o_proj/kernel.py`, `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/runtime/consensus.py`, `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/kernel.py` |
+| 2026-12-08 | [#72653](https://github.com/vllm-project/vllm/pull/72653) | merged | [Chore] Burn down the ty baseline: Phase 1, PR 1 (Cleanups) | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/layout.py`, `vllm/distributed/kv_transfer/kv_connector/v1/moriio/moriio_layout.py` |
+| 2026-12-10 | [#73313](https://github.com/vllm-project/vllm/pull/73313) | merged | [Rust Frontend] Refuse an answer constraint that needs calls without a tool grammar | `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.json`, `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.txt` |
+| 2026-12-12 | [#71719](https://github.com/vllm-project/vllm/pull/71719) | merged | [Bugfix][Spec Decode][PP] Keep the target input embedding on the last PP stage for drafters | `vllm/models/minicpm5_moe/nvidia/model.py`, `vllm/models/qwen3_5/amd/model.py`, `vllm/models/qwen3_5/nvidia/model.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -164,6 +168,49 @@ diff -- recipes/models/mistralai/Mistral-Large-4-1T-A52B.yaml
 - 提取文件（未人工审阅）:
   - docs: `recipes/models/mistralai/Mistral-Large-4-1T-A52B.yaml` modified +87/-13
 - 验证与风险: 该 PR 主要落在文档/示例 `recipes/models/mistralai/Mistral-Large-4-1T-A52B.yaml`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #65576 - [docker] Install AWS EFA in the main image; build DeepEP-EFA separately
+
+- 链接: https://github.com/vllm-project/vllm/pull/65576
+- 状态/时间: merged / 2026-11-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/mistralai/Mistral-Large-4-1T-A52B.yaml`；关联提交 `1bd28e713bb9`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+78/-100，可读 patch 268 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \；`docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm；`docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:；`requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \。
+- 代码 diff 细节:
+  - `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \
+  - `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm
+  - `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:
+  - `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \
+  - `docker/versions.json` modified +6/-0 (6 lines); hunks: -16,6 +16,12
+- 关键代码摘录:
+
+```diff
+diff -- docker/Dockerfile.efa
+@@ -1,100 +1,33 @@
+-# AWS EFA variant of a vllm-openai image. Adds the EFA userspace stack
+-# (libfabric, aws-ofi-nccl, hwloc), the EFA Mooncake wheel (x86_64 only),
+-# and DeepEP rebuilt from the amazon-contributing fork for NCCL GIN over EFA.
++# DeepEP for AWS EFA on top of a vllm-openai image: rebuilds DeepEP from the
++# amazon-contributing fork, whose deepep_v2 backend carries EP traffic over EFA
++# through NCCL GIN, and routes NCCL over aws-ofi-nccl. Published as *-efa.
+diff -- docker/Dockerfile
+@@ -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=
++# AWS EFA userspace (libfabric, aws-ofi-nccl), installed with the KV connectors.
++ARG EFA_INSTALLER_VERSION=1.51.0
++ARG EFA_INSTALLER_SHA256=83993044fa4df3dc2f8b5c2f7051d61b9689441be023a2c92ea51d3f53f2465c
+@@ -1210,6 +1213,8 @@ RUN mv vllm src/vllm
++ARG EFA_INSTALLER_VERSION
++ARG EFA_INSTALLER_SHA256
+diff -- docs/contributing/dockerfile/dockerfile.md
+@@ -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional source-built Triton
+```
+
+- 提取文件（未人工审阅）:
+  - other: `docker/Dockerfile.efa` modified +10/-77; `docker/Dockerfile` modified +36/-0; `docker/versions.json` modified +6/-0; `requirements/kv_connectors.txt` modified +1/-1; `requirements/kv_connectors_cu12.txt` modified +1/-1
+  - docs: `docs/contributing/dockerfile/dockerfile.md` modified +12/-11
+  - tests: `requirements/test/kv_connectors_cuda.txt` modified +11/-9; `requirements/test/kv_connectors_cuda.in` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `requirements/test/kv_connectors_cuda.txt`, `requirements/test/kv_connectors_cuda.in`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #67071 - [Doc][Tests] Stop setting `gpu_memory_utilization` in most extensible KV cache cases
 
@@ -489,6 +536,109 @@ diff -- vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/kernel.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/models/minimax_m3/nvidia/specialized_decode/kernels/o_proj/kernel.py` modified +0/-56; `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/runtime/consensus.py` modified +0/-48; `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/kernel.py` modified +0/-23; `vllm/models/minimax_m3/nvidia/specialized_decode/kernels/sparse_decode_kernel.py` modified +0/-7
 - 验证与风险: runtime 路径改动集中在 `vllm/models/minimax_m3/nvidia/specialized_decode/kernels/o_proj/kernel.py`, `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/runtime/consensus.py`, `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/kernel.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #72653 - [Chore] Burn down the ty baseline: Phase 1, PR 1 (Cleanups)
+
+- 链接: https://github.com/vllm-project/vllm/pull/72653
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/layout.py`；关联提交 `0b7e4fefc40b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 54 个文件，+142/-850，可读 patch 2098 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/layout.py` modified +1/-1 (2 lines); hunks: -125,7 +125,7 @@ def paged_row_contract(; symbols: paged_row_contract，涉及 `paged_row_contract`；`vllm/distributed/kv_transfer/kv_connector/v1/moriio/moriio_layout.py` modified +7/-19 (26 lines); hunks: -3,7 +3,7; -395,10 +395,7 @@ def iter_layer_registration_regions(; symbols: iter_layer_registration_regions, compute_block_transfer_offsets, get_token_run_table, compute_token_run_offsets，涉及 `iter_layer_registration_regions, compute_block_transfer_offsets, get_token_run_table`。
+- 代码 diff 细节:
+  - `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/layout.py` modified +1/-1 (2 lines); hunks: -125,7 +125,7 @@ def paged_row_contract(; symbols: paged_row_contract
+  - `vllm/distributed/kv_transfer/kv_connector/v1/moriio/moriio_layout.py` modified +7/-19 (26 lines); hunks: -3,7 +3,7; -395,10 +395,7 @@ def iter_layer_registration_regions(; symbols: iter_layer_registration_regions, compute_block_transfer_offsets, get_token_run_table, compute_token_run_offsets
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/layout.py
+@@ -125,7 +125,7 @@ def paged_row_contract(
+-        "safe_row": rows[0] if active else 0,  # type: ignore[misc]
++        "safe_row": next(iter(rows), 0),
+diff -- vllm/distributed/kv_transfer/kv_connector/v1/moriio/moriio_layout.py
+@@ -3,7 +3,7 @@
+-from typing import NamedTuple, cast
++from typing import NamedTuple
+@@ -395,10 +395,7 @@ def iter_layer_registration_regions(
+-    geometry = cast(
+-        LayerTransferGeometry,
+-        get_layer_transfer_geometry(layer_name, kv_cache, layer_to_spec),
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/layout.py` modified +1/-1; `vllm/distributed/kv_transfer/kv_connector/v1/moriio/moriio_layout.py` modified +7/-19
+- 验证与风险: runtime 路径改动集中在 `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/layout.py`, `vllm/distributed/kv_transfer/kv_connector/v1/moriio/moriio_layout.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #73313 - [Rust Frontend] Refuse an answer constraint that needs calls without a tool grammar
+
+- 链接: https://github.com/vllm-project/vllm/pull/73313
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.json`, `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.txt`；关联提交 `ff4ddcac3df2`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 15 个文件，+277/-91，可读 patch 599 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.json` modified +0/-4 (4 lines); hunks: -29,10 +29,6；`rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.txt` modified +1/-1 (2 lines); hunks: -1,2 +1,2。
+- 代码 diff 细节:
+  - `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.json` modified +0/-4 (4 lines); hunks: -29,10 +29,6
+  - `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.txt` modified +1/-1 (2 lines); hunks: -1,2 +1,2
+- 关键代码摘录:
+
+```diff
+diff -- rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.json
+@@ -29,10 +29,6 @@
+-        },
+-        "auto_schema_content": {
+-          "completion": "[THINK]Need call the weather and add tools.[/THINK]{\"answer\":\"sunny\"}",
+-          "generation_token_ids": [34, 60332, 4811, 1327, 29317, 1413, 2867, 12017, 1046, 35, 3745, 29916, 1951, 44915, 7167, 23665, 2]
+diff -- rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.txt
+@@ -1,2 +1,2 @@
+-# none_schema, auto_schema_content (final_output_only)
++# none_schema (final_output_only)
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.json` modified +0/-4; `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.txt` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.json`, `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.txt`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #71719 - [Bugfix][Spec Decode][PP] Keep the target input embedding on the last PP stage for drafters
+
+- 链接: https://github.com/vllm-project/vllm/pull/71719
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/models/mistral/mistral_large4/nvidia/model.py`；关联提交 `6bd44f0c26e7`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 36 个文件，+167/-203，可读 patch 901 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/minicpm5_moe/nvidia/model.py` modified +2/-5 (7 lines); hunks: -50,7 +50,6; -194,10 +193,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__，涉及 `__init__`；`vllm/models/qwen3_5/amd/model.py` modified +2/-5 (7 lines); hunks: -116,7 +116,6; -396,10 +395,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__，涉及 `__init__`；`vllm/models/qwen3_5/nvidia/model.py` modified +2/-5 (7 lines); hunks: -122,7 +122,6; -514,10 +513,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__，涉及 `__init__`；`vllm/models/mistral/mistral_large4/nvidia/model.py` modified +1/-3 (4 lines); hunks: -40,7 +40,6; -163,8 +162,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `vllm/models/minicpm5_moe/nvidia/model.py` modified +2/-5 (7 lines); hunks: -50,7 +50,6; -194,10 +193,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__
+  - `vllm/models/qwen3_5/amd/model.py` modified +2/-5 (7 lines); hunks: -116,7 +116,6; -396,10 +395,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__
+  - `vllm/models/qwen3_5/nvidia/model.py` modified +2/-5 (7 lines); hunks: -122,7 +122,6; -514,10 +513,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__
+  - `vllm/models/mistral/mistral_large4/nvidia/model.py` modified +1/-3 (4 lines); hunks: -40,7 +40,6; -163,8 +162,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
+  - `vllm/models/deepseek_v4/nvidia/model.py` modified +1/-2 (3 lines); hunks: -66,7 +66,6; -890,7 +889,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/minicpm5_moe/nvidia/model.py
+@@ -50,7 +50,6 @@
+-    spec_decode_needs_target_embed,
+@@ -194,10 +193,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "") -> None:
+-        if (
+-            pp_group.is_first_rank
+-            or (config.tie_word_embeddings and pp_group.is_last_rank)
+-            or spec_decode_needs_target_embed(vllm_config)
+diff -- vllm/models/qwen3_5/amd/model.py
+@@ -116,7 +116,6 @@
+-    spec_decode_needs_target_embed,
+@@ -396,10 +395,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
+-        if (
+-            get_pp_group().is_first_rank
+-            or (config.tie_word_embeddings and get_pp_group().is_last_rank)
+-            or spec_decode_needs_target_embed(vllm_config)
+diff -- vllm/models/qwen3_5/nvidia/model.py
+@@ -122,7 +122,6 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/minicpm5_moe/nvidia/model.py` modified +2/-5; `vllm/models/qwen3_5/amd/model.py` modified +2/-5; `vllm/models/qwen3_5/nvidia/model.py` modified +2/-5; `vllm/models/mistral/mistral_large4/nvidia/model.py` modified +1/-3; `vllm/models/deepseek_v4/nvidia/model.py` modified +1/-2; `vllm/models/kimi_k3/nvidia/model.py` modified +1/-2
+- 验证与风险: runtime 路径改动集中在 `vllm/models/minicpm5_moe/nvidia/model.py`, `vllm/models/qwen3_5/amd/model.py`, `vllm/models/qwen3_5/nvidia/model.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

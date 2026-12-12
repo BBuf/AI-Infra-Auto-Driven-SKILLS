@@ -29,7 +29,7 @@
 | `tensorrt_llm/_torch/models/checkpoints/hf/cosmos3_edge_weight_mapper.py` | [#20307](https://github.com/NVIDIA/TensorRT-LLM/pull/20307) |
 | `tensorrt_llm/_torch/models/checkpoints/hf/cosmos3_weight_mapper.py` | [#15117](https://github.com/NVIDIA/TensorRT-LLM/pull/15117), [#20703](https://github.com/NVIDIA/TensorRT-LLM/pull/20703) |
 | `tensorrt_llm/_torch/models/modeling_cosmos3.py` | [#15117](https://github.com/NVIDIA/TensorRT-LLM/pull/15117), [#18464](https://github.com/NVIDIA/TensorRT-LLM/pull/18464), [#20802](https://github.com/NVIDIA/TensorRT-LLM/pull/20802), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334) |
-| `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py` | [#20307](https://github.com/NVIDIA/TensorRT-LLM/pull/20307), [#20802](https://github.com/NVIDIA/TensorRT-LLM/pull/20802), [#20932](https://github.com/NVIDIA/TensorRT-LLM/pull/20932), [#21052](https://github.com/NVIDIA/TensorRT-LLM/pull/21052), [#21333](https://github.com/NVIDIA/TensorRT-LLM/pull/21333), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334) |
+| `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py` | [#20307](https://github.com/NVIDIA/TensorRT-LLM/pull/20307), [#20802](https://github.com/NVIDIA/TensorRT-LLM/pull/20802), [#20932](https://github.com/NVIDIA/TensorRT-LLM/pull/20932), [#21052](https://github.com/NVIDIA/TensorRT-LLM/pull/21052), [#21333](https://github.com/NVIDIA/TensorRT-LLM/pull/21333), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334), [#22635](https://github.com/NVIDIA/TensorRT-LLM/pull/22635) |
 | `tensorrt_llm/_torch/visual_gen/models/cosmos3/__init__.py` | [#14012](https://github.com/NVIDIA/TensorRT-LLM/pull/14012) |
 | `tensorrt_llm/_torch/visual_gen/models/cosmos3/action.py` | [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368) |
 | `tensorrt_llm/_torch/visual_gen/models/cosmos3/checkpoint_keys.py` | [#21572](https://github.com/NVIDIA/TensorRT-LLM/pull/21572) |
@@ -57,8 +57,9 @@
 | `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/visual_gen_lpips_golden_media_cosmos3.zip` | [#19237](https://github.com/NVIDIA/TensorRT-LLM/pull/19237), [#22526](https://github.com/NVIDIA/TensorRT-LLM/pull/22526) |
 | `tests/integration/defs/examples/visual_gen/test_data/cosmos3_v2v_lpips_reference.mp4` | [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155) |
 | `tests/integration/defs/examples/visual_gen/test_visual_gen_cosmos3.py` | [#16683](https://github.com/NVIDIA/TensorRT-LLM/pull/16683), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476), [#17780](https://github.com/NVIDIA/TensorRT-LLM/pull/17780), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#18550](https://github.com/NVIDIA/TensorRT-LLM/pull/18550), [#18745](https://github.com/NVIDIA/TensorRT-LLM/pull/18745), [#19054](https://github.com/NVIDIA/TensorRT-LLM/pull/19054), [#19259](https://github.com/NVIDIA/TensorRT-LLM/pull/19259), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#21572](https://github.com/NVIDIA/TensorRT-LLM/pull/21572), [#22120](https://github.com/NVIDIA/TensorRT-LLM/pull/22120), ... (13 total) |
-| `tests/unittest/_torch/modeling/test_modeling_cosmos3.py` | [#15117](https://github.com/NVIDIA/TensorRT-LLM/pull/15117), [#18464](https://github.com/NVIDIA/TensorRT-LLM/pull/18464), [#22026](https://github.com/NVIDIA/TensorRT-LLM/pull/22026), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334) |
-| `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py` | [#19694](https://github.com/NVIDIA/TensorRT-LLM/pull/19694), [#20307](https://github.com/NVIDIA/TensorRT-LLM/pull/20307), [#20391](https://github.com/NVIDIA/TensorRT-LLM/pull/20391), [#21333](https://github.com/NVIDIA/TensorRT-LLM/pull/21333) |
+| `tests/unittest/_torch/modeling/_cosmos3_test_utils.py` | [#23666](https://github.com/NVIDIA/TensorRT-LLM/pull/23666) |
+| `tests/unittest/_torch/modeling/test_modeling_cosmos3.py` | [#15117](https://github.com/NVIDIA/TensorRT-LLM/pull/15117), [#18464](https://github.com/NVIDIA/TensorRT-LLM/pull/18464), [#22026](https://github.com/NVIDIA/TensorRT-LLM/pull/22026), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334), [#23666](https://github.com/NVIDIA/TensorRT-LLM/pull/23666) |
+| `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py` | [#19694](https://github.com/NVIDIA/TensorRT-LLM/pull/19694), [#20307](https://github.com/NVIDIA/TensorRT-LLM/pull/20307), [#20391](https://github.com/NVIDIA/TensorRT-LLM/pull/20391), [#21333](https://github.com/NVIDIA/TensorRT-LLM/pull/21333), [#23666](https://github.com/NVIDIA/TensorRT-LLM/pull/23666) |
 | `tests/unittest/_torch/visual_gen/cosmos3_edge_diffusers_parity.py` | [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#19097](https://github.com/NVIDIA/TensorRT-LLM/pull/19097) |
 | `tests/unittest/_torch/visual_gen/cosmos3_fixtures.py` | [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368) |
 | `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py` | [#14824](https://github.com/NVIDIA/TensorRT-LLM/pull/14824), [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#14961](https://github.com/NVIDIA/TensorRT-LLM/pull/14961), [#15417](https://github.com/NVIDIA/TensorRT-LLM/pull/15417), [#15786](https://github.com/NVIDIA/TensorRT-LLM/pull/15786), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#17884](https://github.com/NVIDIA/TensorRT-LLM/pull/17884), [#18705](https://github.com/NVIDIA/TensorRT-LLM/pull/18705), [#19054](https://github.com/NVIDIA/TensorRT-LLM/pull/19054), [#20007](https://github.com/NVIDIA/TensorRT-LLM/pull/20007), [#20203](https://github.com/NVIDIA/TensorRT-LLM/pull/20203), ... (14 total) |
@@ -86,10 +87,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc)（2026-12-08）
-- git 追溯 PR 数: 74
+- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
+- git 追溯 PR 数: 76
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 74
+- 当前文档总 PR 数: 76
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -171,6 +172,8 @@
 | 2026-12-01 | [#21052](https://github.com/NVIDIA/TensorRT-LLM/pull/21052) | merged | [TRTLLM-13419][perf] Batch multimodal encoder inputs across requests | `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py` |
 | 2026-12-04 | [#19694](https://github.com/NVIDIA/TensorRT-LLM/pull/19694) | merged | [None][perf] Skip MoE padding in breakable prefill graphs | `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py`, `tensorrt_llm/_torch/moe/fused_moe/moe_scheduler.py`, `tensorrt_llm/_torch/pyexecutor/engine/runners/decoder/inputs.py` |
 | 2026-12-04 | [#22526](https://github.com/NVIDIA/TensorRT-LLM/pull/22526) | merged | [None][test] Refresh NVFP4 goldens and unwaive tests | `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_nano_nvfp4_lpips_golden.json`, `tests/integration/defs/examples/visual_gen/test_visual_gen_cosmos3.py`, `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/visual_gen_lpips_golden_media_cosmos3.zip` |
+| 2026-12-09 | [#22635](https://github.com/NVIDIA/TensorRT-LLM/pull/22635) | merged | [TRTLLM-18000][feat] Accept precomputed prompt_embeds on the PyTorch backend | `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py` |
+| 2026-12-12 | [#23666](https://github.com/NVIDIA/TensorRT-LLM/pull/23666) | merged | [None][test] Remove outdated and orphaned PyTorch modeling unit tests | `tests/unittest/_torch/modeling/_cosmos3_test_utils.py`, `tests/unittest/_torch/modeling/test_modeling_cosmos3.py`, `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2836,6 +2839,67 @@ diff -- tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/visua
 - 提取文件（未人工审阅）:
   - tests: `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_nano_nvfp4_lpips_golden.json` modified +8/-10; `tests/integration/defs/examples/visual_gen/test_visual_gen_cosmos3.py` modified +6/-1; `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/visual_gen_lpips_golden_media_cosmos3.zip` modified +2/-2
 - 验证与风险: 选中的变更文件包含测试 `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_nano_nvfp4_lpips_golden.json`, `tests/integration/defs/examples/visual_gen/test_visual_gen_cosmos3.py`, `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/visual_gen_lpips_golden_media_cosmos3.zip`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22635 - [TRTLLM-18000][feat] Accept precomputed prompt_embeds on the PyTorch backend
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22635
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py`；关联提交 `e64b2cf2ce54`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 95 个文件，+3671/-114，可读 patch 5051 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py` modified +2/-0 (2 lines); hunks: -642,6 +642,8 @@ def forward(; symbols: forward, Cosmos3EdgeForCausalLM, __init__，涉及 `forward, Cosmos3EdgeForCausalLM, __init__`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py` modified +2/-0 (2 lines); hunks: -642,6 +642,8 @@ def forward(; symbols: forward, Cosmos3EdgeForCausalLM, __init__
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_cosmos3_edge.py
+@@ -642,6 +642,8 @@ def forward(
++    supports_prompt_embeds = True
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py` modified +2/-0
+- 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #23666 - [None][test] Remove outdated and orphaned PyTorch modeling unit tests
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23666
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/_torch/modeling/_cosmos3_test_utils.py`, `tests/unittest/_torch/modeling/test_modeling_cosmos3.py`, `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py`；关联提交 `ef3df2571107`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 47 个文件，+471/-10865，可读 patch 6638 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/_torch/modeling/_cosmos3_test_utils.py` added +181/-0 (181 lines); hunks: -0,0 +1,181; symbols: Cosmos3Scenario, __repr__, Cosmos3MropeTestBase, get_trtllm_inputs，涉及 `Cosmos3Scenario, __repr__, Cosmos3MropeTestBase`；`tests/unittest/_torch/modeling/test_modeling_cosmos3.py` modified +32/-20 (52 lines); hunks: -6,17 +6,17; -41,14 +41,8 @@ def cosmos3_nano_checkpoint(root=None) -> str:; symbols: cosmos3_nano_checkpoint, _FakeVideoCapture, test_cosmos3_preserves_prepared_video_frame_count, TestCosmos3，涉及 `cosmos3_nano_checkpoint, _FakeVideoCapture, test_cosmos3_preserves_prepared_video_frame_count`；`tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py` modified +12/-11 (23 lines); hunks: -6,9 +6,9; -30,6 +30,7; symbols: test_edge_to_device_keeps_grids_on_cpu, test_patch_merger_intermediate_width_is_optional, TestCosmos3Edge, setUp，涉及 `test_edge_to_device_keeps_grids_on_cpu, test_patch_merger_intermediate_width_is_optional, TestCosmos3Edge`。
+- 代码 diff 细节:
+  - `tests/unittest/_torch/modeling/_cosmos3_test_utils.py` added +181/-0 (181 lines); hunks: -0,0 +1,181; symbols: Cosmos3Scenario, __repr__, Cosmos3MropeTestBase, get_trtllm_inputs
+  - `tests/unittest/_torch/modeling/test_modeling_cosmos3.py` modified +32/-20 (52 lines); hunks: -6,17 +6,17; -41,14 +41,8 @@ def cosmos3_nano_checkpoint(root=None) -> str:; symbols: cosmos3_nano_checkpoint, _FakeVideoCapture, test_cosmos3_preserves_prepared_video_frame_count, TestCosmos3
+  - `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py` modified +12/-11 (23 lines); hunks: -6,9 +6,9; -30,6 +30,7; symbols: test_edge_to_device_keeps_grids_on_cpu, test_patch_merger_intermediate_width_is_optional, TestCosmos3Edge, setUp
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/_torch/modeling/_cosmos3_test_utils.py
+@@ -0,0 +1,181 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+diff -- tests/unittest/_torch/modeling/test_modeling_cosmos3.py
+@@ -6,17 +6,17 @@
+-import test_modeling_qwen3vl as _qwen3vl
+-from test_modeling_qwen3vl import QWEN3_VL_8B_CONFIG
+-from test_modeling_qwen3vl import TestQwen3VLScenario as _TestQwen3VLScenario
++from _cosmos3_test_utils import COSMOS3_BASE_CONFIG, Cosmos3MropeTestBase, Cosmos3Scenario
++from test_modeling_multimodal import MultimodalForwardInputs
++from tensorrt_llm._utils import get_sm_version
+diff -- tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py
+@@ -6,9 +6,9 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/_torch/modeling/_cosmos3_test_utils.py` added +181/-0; `tests/unittest/_torch/modeling/test_modeling_cosmos3.py` modified +32/-20; `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py` modified +12/-11
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling/_cosmos3_test_utils.py`, `tests/unittest/_torch/modeling/test_modeling_cosmos3.py`, `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

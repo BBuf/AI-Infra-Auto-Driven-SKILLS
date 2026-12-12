@@ -4,12 +4,12 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx` | [#38678](https://github.com/sgl-project/sglang/pull/38678), [#44707](https://github.com/sgl-project/sglang/pull/44707) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx` | [#38678](https://github.com/sgl-project/sglang/pull/38678), [#44707](https://github.com/sgl-project/sglang/pull/44707), [#54858](https://github.com/sgl-project/sglang/pull/54858) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_6_27b.mdx` | 未匹配到收录的 PR |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_6_35b_a3b.mdx` | 未匹配到收录的 PR |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_6_27b.mdx` | [#50267](https://github.com/sgl-project/sglang/pull/50267) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_6_35b_a3b.mdx` | 未匹配到收录的 PR |
-| `docs/src/snippets/autoregressive/qwen36-deployment.jsx` | [#38678](https://github.com/sgl-project/sglang/pull/38678), [#44707](https://github.com/sgl-project/sglang/pull/44707) |
+| `docs/src/snippets/autoregressive/qwen36-deployment.jsx` | [#38678](https://github.com/sgl-project/sglang/pull/38678), [#44707](https://github.com/sgl-project/sglang/pull/44707), [#54858](https://github.com/sgl-project/sglang/pull/54858) |
 | `test/manual/ascend/llm_models/test_npu_qwen3_6_27b_modelslim_mxfp8_kv_gpqa.py` | 未匹配到收录的 PR |
 | `test/registered/accuracy/models/test_npu_qwen36_block_fp8_gsm8k.py` | [#46212](https://github.com/sgl-project/sglang/pull/46212) |
 | `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_1p_gpqa.py` | [#39813](https://github.com/sgl-project/sglang/pull/39813), [#40889](https://github.com/sgl-project/sglang/pull/40889) |
@@ -31,10 +31,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 10
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 11
 - 原文档显式引用补充 PR 数: 4
-- 当前文档总 PR 数: 14
+- 当前文档总 PR 数: 15
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -56,6 +56,7 @@
 | 2026-11-13 | [#50267](https://github.com/sgl-project/sglang/pull/50267) | merged | [Doc] [NPU] tutorials: Add deployment scripts for dsv4-flash，glm5.2-w4a8，qwen3.6-27b | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_6_27b.mdx` |
 | 2026-11-28 | [#53543](https://github.com/sgl-project/sglang/pull/53543) | merged | [Test] [NPU] qwen3.6-27b: fix the 16k perf OOM and the GPQA W8A8 accuracy drift | `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_1p_in3k5_out1k5_50ms_gpqa.py`, `test/registered/npu/performance/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_2p_in16k_out1k_50ms.py` |
 | 2026-11-30 | [#54020](https://github.com/sgl-project/sglang/pull/54020) | merged | [Test] [NPU] qwen3.6-27b: restore eval batch 16 and trim decode graph sizes | `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_1p_in3k5_out1k5_50ms_gpqa.py` |
+| 2026-12-10 | [#54858](https://github.com/sgl-project/sglang/pull/54858) | merged | [Doc] cookbook: Use marlin MoE runner for Qwen3.6-35B-A3B NVFP4 on RTX Spark | `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx`, `docs/src/snippets/autoregressive/qwen36-deployment.jsx` |
 
 ## 逐 PR diff 审计卡
 
@@ -418,6 +419,42 @@ No textual patch was returned by GitHub for the selected changed files.
 - 提取文件（未人工审阅）:
   - tests: `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_1p_in3k5_out1k5_50ms_gpqa.py` modified +2/-7
 - 验证与风险: 选中的变更文件包含测试 `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_1p_in3k5_out1k5_50ms_gpqa.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #54858 - [Doc] cookbook: Use marlin MoE runner for Qwen3.6-35B-A3B NVFP4 on RTX Spark
+
+- 链接: https://github.com/sgl-project/sglang/pull/54858
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx`, `docs/src/snippets/autoregressive/qwen36-deployment.jsx`；关联提交 `99b6dbf498d4`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+14/-14，可读 patch 49 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx` modified +10/-11 (21 lines); hunks: -110,17 +110,16 @@ Select **RTX Spark** in the generator above to use the sin...；`docs/src/snippets/autoregressive/qwen36-deployment.jsx` modified +4/-3 (7 lines); hunks: -250,8 +250,9 @@ export const Qwen36Deployment = () => {; -260,7 +261,7 @@ export const Qwen36Deployment = () => {。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx` modified +10/-11 (21 lines); hunks: -110,17 +110,16 @@ Select **RTX Spark** in the generator above to use the sin...
+  - `docs/src/snippets/autoregressive/qwen36-deployment.jsx` modified +4/-3 (7 lines); hunks: -250,8 +250,9 @@ export const Qwen36Deployment = () => {; -260,7 +261,7 @@ export const Qwen36Deployment = () => {
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx
+@@ -110,17 +110,16 @@ Select **RTX Spark** in the generator above to use the single-node, single-GPU r
+-memory. The contributor tested this command on SGLang `main`. The recipe uses
+-the FlashInfer CUTLASS MoE runner,
+-`extra_buffer` Mamba radix caching, and a static memory fraction of `0.8`.
+-Speculative decoding is not enabled.
+-The contributor reported **75 output tokens/s for a single request** on SGLang
+-`main`. The exact commit, OS/runtime, memory configuration, input/output lengths,
+diff -- docs/src/snippets/autoregressive/qwen36-deployment.jsx
+@@ -250,8 +250,9 @@ export const Qwen36Deployment = () => {
+-    // RTX Spark (35B-A3B NVFP4 only): user-tested recipe; single GPU, no --attention-backend,
+-    // flashinfer_cutlass MoE runner, --mem-fraction-static 0.8, no speculative decoding.
++    // RTX Spark (35B-A3B NVFP4 only): single GPU, no --attention-backend,
++    // marlin MoE runner (keeps 16-bit activations for W4A16_NVFP4 MoE layers),
++    // --mem-fraction-static 0.8, no speculative decoding.
+@@ -260,7 +261,7 @@ export const Qwen36Deployment = () => {
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx` modified +10/-11; `docs/src/snippets/autoregressive/qwen36-deployment.jsx` modified +4/-3
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx`, `docs/src/snippets/autoregressive/qwen36-deployment.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
 ## 补漏结论
 

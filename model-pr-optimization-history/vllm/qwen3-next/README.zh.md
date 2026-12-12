@@ -4,14 +4,14 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `vllm/model_executor/models/qwen3_next.py` | [#24526](https://github.com/vllm-project/vllm/pull/24526), [#24709](https://github.com/vllm-project/vllm/pull/24709), [#24957](https://github.com/vllm-project/vllm/pull/24957), [#24960](https://github.com/vllm-project/vllm/pull/24960), [#25079](https://github.com/vllm-project/vllm/pull/25079), [#25243](https://github.com/vllm-project/vllm/pull/25243), [#25268](https://github.com/vllm-project/vllm/pull/25268), [#26437](https://github.com/vllm-project/vllm/pull/26437), [#27030](https://github.com/vllm-project/vllm/pull/27030), [#27578](https://github.com/vllm-project/vllm/pull/27578), [#28202](https://github.com/vllm-project/vllm/pull/28202), [#28267](https://github.com/vllm-project/vllm/pull/28267), ... (24 total) |
-| `vllm/model_executor/models/qwen3_next_mtp.py` | [#24526](https://github.com/vllm-project/vllm/pull/24526), [#25079](https://github.com/vllm-project/vllm/pull/25079), [#39280](https://github.com/vllm-project/vllm/pull/39280), [#62111](https://github.com/vllm-project/vllm/pull/62111) |
+| `vllm/model_executor/models/qwen3_next.py` | [#66866](https://github.com/vllm-project/vllm/pull/66866), [#68120](https://github.com/vllm-project/vllm/pull/68120) |
+| `vllm/model_executor/models/qwen3_next_mtp.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 25
-- 原文档显式引用补充 PR 数: 7
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 2
+- 原文档显式引用补充 PR 数: 30
 - 当前文档总 PR 数: 32
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

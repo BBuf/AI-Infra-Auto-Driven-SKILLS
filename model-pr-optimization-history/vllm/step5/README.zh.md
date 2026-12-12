@@ -4,72 +4,74 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `recipes/models/stepfun-ai/Step-5-Preview.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#67443](https://github.com/vllm-project/vllm/pull/67443) |
-| `rust/src/chat/tests/grammar_replay/Step-5-Preview.json` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#71798](https://github.com/vllm-project/vllm/pull/71798), [#71799](https://github.com/vllm-project/vllm/pull/71799) |
-| `rust/src/chat/tests/grammar_replay/Step-5-Preview.txt` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#71798](https://github.com/vllm-project/vllm/pull/71798), [#71799](https://github.com/vllm-project/vllm/pull/71799) |
-| `rust/src/chat/tests/templates/step5_vl.jinja` | [#61727](https://github.com/vllm-project/vllm/pull/61727) |
-| `rust/src/parser/src/tool/step5.rs` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#62874](https://github.com/vllm-project/vllm/pull/62874), [#71578](https://github.com/vllm-project/vllm/pull/71578), [#71798](https://github.com/vllm-project/vllm/pull/71798), [#72173](https://github.com/vllm-project/vllm/pull/72173) |
-| `tests/config/test_step5_mtp_config.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `tests/models/step5/__init__.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727) |
-| `tests/models/step5/test_amd_csa_metadata.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `tests/models/step5/test_amd_csa_paged.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837), [#64836](https://github.com/vllm-project/vllm/pull/64836), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `tests/models/step5/test_amd_csa_warmup.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `tests/models/step5/test_amd_model.py` | [#64836](https://github.com/vllm-project/vllm/pull/64836) |
-| `tests/models/step5/test_csa_tail_ring_block_size.py` | [#61452](https://github.com/vllm-project/vllm/pull/61452), [#65153](https://github.com/vllm-project/vllm/pull/65153), [#65910](https://github.com/vllm-project/vllm/pull/65910) |
-| `tests/models/step5/test_mtp_config.py` | [#66000](https://github.com/vllm-project/vllm/pull/66000) |
+| `recipes/models/stepfun-ai/Step-5-Preview.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#67443](https://github.com/vllm-project/vllm/pull/67443) |
+| `rust/src/chat/tests/grammar_replay/Step-5-Preview.json` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#71798](https://github.com/vllm-project/vllm/pull/71798), [#71799](https://github.com/vllm-project/vllm/pull/71799) |
+| `rust/src/chat/tests/grammar_replay/Step-5-Preview.txt` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#71798](https://github.com/vllm-project/vllm/pull/71798), [#71799](https://github.com/vllm-project/vllm/pull/71799) |
+| `rust/src/chat/tests/templates/step5_vl.jinja` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `rust/src/parser/src/tool/step5.rs` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#71578](https://github.com/vllm-project/vllm/pull/71578), [#71798](https://github.com/vllm-project/vllm/pull/71798), [#72173](https://github.com/vllm-project/vllm/pull/72173) |
+| `tests/config/test_step5_mtp_config.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/step5/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/step5/test_amd_csa_indexer_scores.py` | [#65410](https://github.com/vllm-project/vllm/pull/65410) |
+| `tests/models/step5/test_amd_csa_metadata.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/step5/test_amd_csa_paged.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/step5/test_amd_csa_warmup.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/step5/test_amd_model.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/step5/test_csa_tail_ring_block_size.py` | [#61452](https://github.com/vllm-project/vllm/pull/61452), [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/step5/test_mtp_config.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
 | `tests/models/step5/test_prims_ts_attention.py` | [#62550](https://github.com/vllm-project/vllm/pull/62550), [#68129](https://github.com/vllm-project/vllm/pull/68129) |
-| `tests/models/step5/test_strided_summary_cache.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `tests/models/step5/test_warmup_dispatch.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `vllm/model_executor/warmup/step5_dsa_warmup.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#61837](https://github.com/vllm-project/vllm/pull/61837), [#63373](https://github.com/vllm-project/vllm/pull/63373), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#65270](https://github.com/vllm-project/vllm/pull/65270) |
-| `vllm/models/step5/__init__.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `vllm/models/step5/amd/__init__.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `vllm/models/step5/amd/checks.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `vllm/models/step5/amd/csa_attention.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `vllm/models/step5/amd/csa_cache.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `vllm/models/step5/amd/model.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837), [#64833](https://github.com/vllm-project/vllm/pull/64833), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#67533](https://github.com/vllm-project/vllm/pull/67533) |
-| `vllm/models/step5/amd/mtp.py` | [#49459](https://github.com/vllm-project/vllm/pull/49459), [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `vllm/models/step5/amd/ops/__init__.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `vllm/models/step5/amd/ops/csa_paged.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#65599](https://github.com/vllm-project/vllm/pull/65599) |
-| `vllm/models/step5/amd/vl.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `vllm/models/step5/amd/warmup.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `vllm/models/step5/common/__init__.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `vllm/models/step5/common/config.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
-| `vllm/models/step5/common/csa_tail_ring.py` | [#61452](https://github.com/vllm-project/vllm/pull/61452), [#61837](https://github.com/vllm-project/vllm/pull/61837), [#65153](https://github.com/vllm-project/vllm/pull/65153), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/step5/common/ops/__init__.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `vllm/models/step5/common/ops/indexer_norm_rope.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837) |
-| `vllm/models/step5/common/ops/prefill_indexer_metadata.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837), [#62550](https://github.com/vllm-project/vllm/pull/62550) |
-| `vllm/models/step5/common/ops/sparse_decode_attention.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/step5/common/ops/sparse_indexer.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837), [#62550](https://github.com/vllm-project/vllm/pull/62550), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/step5/common/ops/sparse_indexer_scores.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/step5/common/ops/summary_update.py` | [#61837](https://github.com/vllm-project/vllm/pull/61837), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/step5/common/sparse_summary_cache.py` | [#61452](https://github.com/vllm-project/vllm/pull/61452), [#61837](https://github.com/vllm-project/vllm/pull/61837), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/step5/nvidia/__init__.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727) |
-| `vllm/models/step5/nvidia/flashinfer_sparse.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#61837](https://github.com/vllm-project/vllm/pull/61837), [#62550](https://github.com/vllm-project/vllm/pull/62550), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/step5/nvidia/layernorm.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727) |
-| `vllm/models/step5/nvidia/mega_moe.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#65504](https://github.com/vllm-project/vllm/pull/65504) |
-| `vllm/models/step5/nvidia/model.py` | [#49459](https://github.com/vllm-project/vllm/pull/49459), [#61727](https://github.com/vllm-project/vllm/pull/61727), [#61837](https://github.com/vllm-project/vllm/pull/61837), [#62498](https://github.com/vllm-project/vllm/pull/62498), [#62550](https://github.com/vllm-project/vllm/pull/62550), [#63147](https://github.com/vllm-project/vllm/pull/63147), [#63496](https://github.com/vllm-project/vllm/pull/63496), [#63752](https://github.com/vllm-project/vllm/pull/63752), [#65504](https://github.com/vllm-project/vllm/pull/65504), [#65755](https://github.com/vllm-project/vllm/pull/65755), [#67533](https://github.com/vllm-project/vllm/pull/67533), [#68006](https://github.com/vllm-project/vllm/pull/68006), ... (14 total) |
-| `vllm/models/step5/nvidia/mtp.py` | [#49459](https://github.com/vllm-project/vllm/pull/49459), [#61727](https://github.com/vllm-project/vllm/pull/61727), [#66000](https://github.com/vllm-project/vllm/pull/66000) |
-| `vllm/models/step5/nvidia/ops/__init__.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727) |
-| `vllm/models/step5/nvidia/ops/add.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727) |
-| `vllm/models/step5/nvidia/ops/attention_gate.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#62550](https://github.com/vllm-project/vllm/pull/62550) |
-| `vllm/models/step5/nvidia/ops/mtp_norm.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727) |
-| `vllm/models/step5/nvidia/ops/qkv_indexer_norm_rope.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#61837](https://github.com/vllm-project/vllm/pull/61837), [#62550](https://github.com/vllm-project/vllm/pull/62550) |
-| `vllm/models/step5/nvidia/ops/rms_norm.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727) |
-| `vllm/models/step5/nvidia/ops/sparse_prefill.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727) |
-| `vllm/models/step5/nvidia/ops/sparse_prefill_pages.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#61837](https://github.com/vllm-project/vllm/pull/61837), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/step5/nvidia/ops/swa_decode.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#61837](https://github.com/vllm-project/vllm/pull/61837), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `tests/models/step5/test_strided_summary_cache.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/step5/test_warmup_dispatch.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/model_executor/warmup/step5_dsa_warmup.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/amd/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/amd/checks.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/amd/csa_attention.py` | [#65410](https://github.com/vllm-project/vllm/pull/65410), [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/amd/csa_cache.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/amd/model.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67533](https://github.com/vllm-project/vllm/pull/67533) |
+| `vllm/models/step5/amd/mtp.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/amd/ops/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/amd/ops/csa_paged.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/amd/ops/indexer_scores.py` | [#65410](https://github.com/vllm-project/vllm/pull/65410) |
+| `vllm/models/step5/amd/vl.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/amd/warmup.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/common/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/common/config.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
+| `vllm/models/step5/common/csa_tail_ring.py` | [#61452](https://github.com/vllm-project/vllm/pull/61452), [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/common/ops/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/common/ops/indexer_norm_rope.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/common/ops/prefill_indexer_metadata.py` | [#62550](https://github.com/vllm-project/vllm/pull/62550), [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/common/ops/sparse_decode_attention.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/common/ops/sparse_indexer.py` | [#62550](https://github.com/vllm-project/vllm/pull/62550), [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/common/ops/sparse_indexer_scores.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/common/ops/summary_update.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/common/sparse_summary_cache.py` | [#61452](https://github.com/vllm-project/vllm/pull/61452), [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/nvidia/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/nvidia/flashinfer_sparse.py` | [#62550](https://github.com/vllm-project/vllm/pull/62550), [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/nvidia/layernorm.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/nvidia/mega_moe.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/nvidia/model.py` | [#62550](https://github.com/vllm-project/vllm/pull/62550), [#65576](https://github.com/vllm-project/vllm/pull/65576), [#65755](https://github.com/vllm-project/vllm/pull/65755), [#67533](https://github.com/vllm-project/vllm/pull/67533), [#68006](https://github.com/vllm-project/vllm/pull/68006), [#72092](https://github.com/vllm-project/vllm/pull/72092), [#72131](https://github.com/vllm-project/vllm/pull/72131) |
+| `vllm/models/step5/nvidia/mtp.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/nvidia/ops/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/nvidia/ops/add.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/nvidia/ops/attention_gate.py` | [#62550](https://github.com/vllm-project/vllm/pull/62550), [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/nvidia/ops/mtp_norm.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/nvidia/ops/qkv_indexer_norm_rope.py` | [#62550](https://github.com/vllm-project/vllm/pull/62550), [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/nvidia/ops/rms_norm.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/nvidia/ops/sparse_prefill.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/nvidia/ops/sparse_prefill_pages.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/step5/nvidia/ops/swa_decode.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
 | `vllm/models/step5/nvidia/prims_ts.py` | [#62550](https://github.com/vllm-project/vllm/pull/62550), [#68129](https://github.com/vllm-project/vllm/pull/68129) |
-| `vllm/models/step5/nvidia/sparse_attention.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#61837](https://github.com/vllm-project/vllm/pull/61837), [#62550](https://github.com/vllm-project/vllm/pull/62550), [#62593](https://github.com/vllm-project/vllm/pull/62593), [#63147](https://github.com/vllm-project/vllm/pull/63147), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#68129](https://github.com/vllm-project/vllm/pull/68129) |
-| `vllm/models/step5/nvidia/vl.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#62498](https://github.com/vllm-project/vllm/pull/62498) |
-| `vllm/tool_parsers/step5_tool_parser.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727) |
-| `vllm/transformers_utils/configs/step5.py` | [#61727](https://github.com/vllm-project/vllm/pull/61727), [#67533](https://github.com/vllm-project/vllm/pull/67533) |
+| `vllm/models/step5/nvidia/sparse_attention.py` | [#62550](https://github.com/vllm-project/vllm/pull/62550), [#65576](https://github.com/vllm-project/vllm/pull/65576), [#68129](https://github.com/vllm-project/vllm/pull/68129) |
+| `vllm/models/step5/nvidia/vl.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/tool_parsers/step5_tool_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/transformers_utils/configs/step5.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67533](https://github.com/vllm-project/vllm/pull/67533) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 35
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 35
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 17
+- 原文档显式引用补充 PR 数: 20
+- 当前文档总 PR 数: 37
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -97,6 +99,7 @@
 | 2026-11-07 | [#66000](https://github.com/vllm-project/vllm/pull/66000) | merged | [Bugfix][Step5][Spec Decode] Skip VllmConfig re-validation for the MTP draft config | `tests/models/step5/test_mtp_config.py`, `vllm/models/step5/nvidia/mtp.py` |
 | 2026-11-07 | [#63373](https://github.com/vllm-project/vllm/pull/63373) | merged | [Core] Remove Model Runner V1 | `vllm/model_executor/warmup/step5_dsa_warmup.py` |
 | 2026-11-08 | [#65158](https://github.com/vllm-project/vllm/pull/65158) | merged | [CI] Add check-docstring-style pre-commit hook and use single backticks in docstrings | `vllm/models/minimax_m3/amd/model.py`, `vllm/models/kimi_k3/nvidia/specialized_decode/drafter/model.py`, `vllm/models/minimax_m3/nvidia/model.py` |
+| 2026-11-09 | [#65576](https://github.com/vllm-project/vllm/pull/65576) | merged | [docker] Install AWS EFA in the main image; build DeepEP-EFA separately | `docker/Dockerfile.efa`, `docker/Dockerfile`, `docs/contributing/dockerfile/dockerfile.md` |
 | 2026-11-11 | [#65755](https://github.com/vllm-project/vllm/pull/65755) | merged | [Bugfix][Step5] Fix FP32 residual truncation at pipeline boundaries | `vllm/models/step5/nvidia/model.py` |
 | 2026-11-12 | [#67071](https://github.com/vllm-project/vllm/pull/67071) | merged | [Doc][Tests] Stop setting `gpu_memory_utilization` in most extensible KV cache cases | `recipes/models/stepfun-ai/Step-5-Preview.yaml`, `vllm/entrypoints/llm.py`, `vllm/config/cache.py` |
 | 2026-11-13 | [#61452](https://github.com/vllm-project/vllm/pull/61452) | merged | [Core][KV Cache] Move KV cache allocation policy out of KVCacheSpecs (RFC #42449 part 2) | `tests/models/step5/test_csa_tail_ring_block_size.py`, `vllm/models/step5/common/csa_tail_ring.py`, `vllm/models/step5/common/sparse_summary_cache.py` |
@@ -112,6 +115,7 @@
 | 2026-12-06 | [#72092](https://github.com/vllm-project/vllm/pull/72092) | merged | [Refactor][Models] Remove dead code from modeling files | `vllm/models/deepseek_v4/cpu/model.py`, `vllm/models/inkling/amd/model.py`, `vllm/models/inkling/nvidia/model.py` |
 | 2026-12-07 | [#72173](https://github.com/vllm-project/vllm/pull/72173) | merged | [Rust Frontend] Select parsers through a `ModelRegistry` | `rust/src/parser/src/tool/step5.rs`, `rust/src/chat/src/parser/reasoning/mod.rs`, `rust/src/chat/src/parser/reasoning/tests.rs` |
 | 2026-12-08 | [#72131](https://github.com/vllm-project/vllm/pull/72131) | merged | [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5 | `vllm/models/minimax_m3/nvidia/model.py`, `vllm/models/step5/nvidia/model.py`, `vllm/models/deepseek_v32/nvidia/model.py` |
+| 2026-12-08 | [#65410](https://github.com/vllm-project/vllm/pull/65410) | merged | [ROCm][Step5] Give the CSA prefill indexer its own ROCm kernel, with native fnuz FP8 MFMA on gfx942 | `vllm/models/step5/amd/ops/indexer_scores.py`, `tests/models/step5/test_amd_csa_indexer_scores.py`, `vllm/models/step5/amd/csa_attention.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -756,6 +760,49 @@ diff -- vllm/models/minimax_m3/nvidia/model.py
   - runtime: `vllm/models/minimax_m3/amd/model.py` modified +41/-41; `vllm/models/kimi_k3/nvidia/specialized_decode/drafter/model.py` modified +31/-31; `vllm/models/minimax_m3/nvidia/model.py` modified +20/-20; `vllm/models/deepseek_v41/amd/vl_model.py` modified +17/-17; `vllm/models/deepseek_v41/nvidia/vl_model.py` modified +17/-17; `vllm/models/minimax_m3/common/sparse_attention.py` modified +17/-17
 - 验证与风险: runtime 路径改动集中在 `vllm/models/minimax_m3/amd/model.py`, `vllm/models/kimi_k3/nvidia/specialized_decode/drafter/model.py`, `vllm/models/minimax_m3/nvidia/model.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
+### PR #65576 - [docker] Install AWS EFA in the main image; build DeepEP-EFA separately
+
+- 链接: https://github.com/vllm-project/vllm/pull/65576
+- 状态/时间: merged / 2026-11-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/stepfun-ai/Step-5-Preview.yaml`, `rust/src/chat/tests/grammar_replay/Step-5-Preview.json`, `rust/src/chat/tests/grammar_replay/Step-5-Preview.txt`, `rust/src/chat/tests/templates/step5_vl.jinja`, `rust/src/parser/src/tool/step5.rs` 等 57 个文件；关联提交 `1bd28e713bb9`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+78/-100，可读 patch 268 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \；`docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm；`docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:；`requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \。
+- 代码 diff 细节:
+  - `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \
+  - `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm
+  - `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:
+  - `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \
+  - `docker/versions.json` modified +6/-0 (6 lines); hunks: -16,6 +16,12
+- 关键代码摘录:
+
+```diff
+diff -- docker/Dockerfile.efa
+@@ -1,100 +1,33 @@
+-# AWS EFA variant of a vllm-openai image. Adds the EFA userspace stack
+-# (libfabric, aws-ofi-nccl, hwloc), the EFA Mooncake wheel (x86_64 only),
+-# and DeepEP rebuilt from the amazon-contributing fork for NCCL GIN over EFA.
++# DeepEP for AWS EFA on top of a vllm-openai image: rebuilds DeepEP from the
++# amazon-contributing fork, whose deepep_v2 backend carries EP traffic over EFA
++# through NCCL GIN, and routes NCCL over aws-ofi-nccl. Published as *-efa.
+diff -- docker/Dockerfile
+@@ -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=
++# AWS EFA userspace (libfabric, aws-ofi-nccl), installed with the KV connectors.
++ARG EFA_INSTALLER_VERSION=1.51.0
++ARG EFA_INSTALLER_SHA256=83993044fa4df3dc2f8b5c2f7051d61b9689441be023a2c92ea51d3f53f2465c
+@@ -1210,6 +1213,8 @@ RUN mv vllm src/vllm
++ARG EFA_INSTALLER_VERSION
++ARG EFA_INSTALLER_SHA256
+diff -- docs/contributing/dockerfile/dockerfile.md
+@@ -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional source-built Triton
+```
+
+- 提取文件（未人工审阅）:
+  - other: `docker/Dockerfile.efa` modified +10/-77; `docker/Dockerfile` modified +36/-0; `docker/versions.json` modified +6/-0; `requirements/kv_connectors.txt` modified +1/-1; `requirements/kv_connectors_cu12.txt` modified +1/-1
+  - docs: `docs/contributing/dockerfile/dockerfile.md` modified +12/-11
+  - tests: `requirements/test/kv_connectors_cuda.txt` modified +11/-9; `requirements/test/kv_connectors_cuda.in` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `requirements/test/kv_connectors_cuda.txt`, `requirements/test/kv_connectors_cuda.in`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
 ### PR #65755 - [Bugfix][Step5] Fix FP32 residual truncation at pipeline boundaries
 
 - 链接: https://github.com/vllm-project/vllm/pull/65755
@@ -1217,6 +1264,46 @@ Rust 前端通过共享 ModelRegistry 解析模型所需的 parser，减少各�
 PP 与序列并行同时启用时，后续流水级可能按错误的 token 行归属处理残差。多种 NVIDIA 模型实现调整分片位置与中间缓冲大小，在最终边界合并，辅助 hidden tap 也按此处理。应在 token 数需要填充并启用推测 tap 时对齐 PP/TP 输出。
 
 `packed = sp_all_gather(torch.cat(aux_hidden_states, dim=-1))` · [改动源码: `vllm/models/minimax_m3/nvidia/model.py`](https://github.com/vllm-project/vllm/blob/52c991bb36283d6303f00d8cbea034c57d0eb0ab/vllm/models/minimax_m3/nvidia/model.py) · [完整补丁 382 行，6 个文件，+73/−54](https://github.com/vllm-project/vllm/pull/72131/files)
+
+### PR #65410 - [ROCm][Step5] Give the CSA prefill indexer its own ROCm kernel, with native fnuz FP8 MFMA on gfx942
+
+- 链接: https://github.com/vllm-project/vllm/pull/65410
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/step5/test_amd_csa_indexer_scores.py`, `vllm/models/step5/amd/csa_attention.py`, `vllm/models/step5/amd/ops/indexer_scores.py`；关联提交 `05574f85bfc3`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+289/-5，可读 patch 331 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/step5/amd/ops/indexer_scores.py` added +141/-0 (141 lines); hunks: -0,0 +1,141; symbols: _paged_scores_kernel, paged_mqa_logits，涉及 `_paged_scores_kernel, paged_mqa_logits`；`tests/models/step5/test_amd_csa_indexer_scores.py` added +112/-0 (112 lines); hunks: -0,0 +1,112; symbols: _fp8_bytes, _reference, test_scores_match_float64_on_scrambled_pages, test_scores_exact_on_every_fp8_byte_pair，涉及 `_fp8_bytes, _reference, test_scores_match_float64_on_scrambled_pages`；`vllm/models/step5/amd/csa_attention.py` modified +3/-5 (8 lines); hunks: -11,6 +11,7; -20,10 +21,7; symbols: step5_csa_attention，涉及 `step5_csa_attention`。
+- 代码 diff 细节:
+  - `vllm/models/step5/amd/ops/indexer_scores.py` added +141/-0 (141 lines); hunks: -0,0 +1,141; symbols: _paged_scores_kernel, paged_mqa_logits
+  - `tests/models/step5/test_amd_csa_indexer_scores.py` added +112/-0 (112 lines); hunks: -0,0 +1,112; symbols: _fp8_bytes, _reference, test_scores_match_float64_on_scrambled_pages, test_scores_exact_on_every_fp8_byte_pair
+  - `vllm/models/step5/amd/csa_attention.py` modified +3/-5 (8 lines); hunks: -11,6 +11,7; -20,10 +21,7; symbols: step5_csa_attention
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/step5/amd/ops/indexer_scores.py
+@@ -0,0 +1,141 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""Step-5 CSA prefill indexer scores from packed FP8 summary pages on ROCm."""
++import torch
++from vllm.platforms import current_platform
++from vllm.triton_utils import tl, triton
+diff -- tests/models/step5/test_amd_csa_indexer_scores.py
+@@ -0,0 +1,112 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""ROCm Step-5 CSA prefill indexer scores vs a float64 reference."""
++import pytest
++import torch
++from vllm.models.step5.amd.ops.indexer_scores import paged_mqa_logits
+diff -- vllm/models/step5/amd/csa_attention.py
+@@ -11,6 +11,7 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/step5/amd/ops/indexer_scores.py` added +141/-0; `vllm/models/step5/amd/csa_attention.py` modified +3/-5
+  - tests: `tests/models/step5/test_amd_csa_indexer_scores.py` added +112/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/models/step5/test_amd_csa_indexer_scores.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

@@ -5,13 +5,13 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `docs/cookbook/autoregressive/Google/Gemma4.mdx` | [#44851](https://github.com/sgl-project/sglang/pull/44851), [#46816](https://github.com/sgl-project/sglang/pull/46816), [#49511](https://github.com/sgl-project/sglang/pull/49511) |
-| `docs/src/snippets/autoregressive/gemma4-deployment.jsx` | [#44851](https://github.com/sgl-project/sglang/pull/44851) |
+| `docs/src/snippets/autoregressive/gemma4-deployment.jsx` | [#44851](https://github.com/sgl-project/sglang/pull/44851), [#56377](https://github.com/sgl-project/sglang/pull/56377) |
 | `python/sglang/kernels/aot/csrc/cpu/model/gemma4.cpp` | [#53022](https://github.com/sgl-project/sglang/pull/53022) |
 | `python/sglang/kernels/ops/layernorm/gemma4_fused_ops.py` | no retained PR matched this path |
 | `python/sglang/kernels/ops/moe/gemma4_routing.py` | no retained PR matched this path |
 | `python/sglang/srt/arg_groups/model_overrides/gemma4.py` | [#41293](https://github.com/sgl-project/sglang/pull/41293) |
 | `python/sglang/srt/dllm/algorithm/gemma4_renoise.py` | [#49782](https://github.com/sgl-project/sglang/pull/49782) |
-| `python/sglang/srt/function_call/gemma4_detector.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#48034](https://github.com/sgl-project/sglang/pull/48034), [#51592](https://github.com/sgl-project/sglang/pull/51592), [#51616](https://github.com/sgl-project/sglang/pull/51616) |
+| `python/sglang/srt/function_call/gemma4_detector.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#48034](https://github.com/sgl-project/sglang/pull/48034), [#51592](https://github.com/sgl-project/sglang/pull/51592), [#51616](https://github.com/sgl-project/sglang/pull/51616), [#52648](https://github.com/sgl-project/sglang/pull/52648), [#55284](https://github.com/sgl-project/sglang/pull/55284) |
 | `python/sglang/srt/layers/communication/gemma4_ar_fusion.py` | [#48563](https://github.com/sgl-project/sglang/pull/48563), [#50002](https://github.com/sgl-project/sglang/pull/50002), [#50228](https://github.com/sgl-project/sglang/pull/50228) |
 | `python/sglang/srt/models/gemma4_audio.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952) |
 | `python/sglang/srt/models/gemma4_causal.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#22498](https://github.com/sgl-project/sglang/pull/22498), [#23280](https://github.com/sgl-project/sglang/pull/23280), [#24048](https://github.com/sgl-project/sglang/pull/24048), [#24436](https://github.com/sgl-project/sglang/pull/24436), [#24696](https://github.com/sgl-project/sglang/pull/24696), [#25054](https://github.com/sgl-project/sglang/pull/25054), [#25284](https://github.com/sgl-project/sglang/pull/25284), [#26026](https://github.com/sgl-project/sglang/pull/26026), [#26147](https://github.com/sgl-project/sglang/pull/26147), [#26502](https://github.com/sgl-project/sglang/pull/26502), [#27471](https://github.com/sgl-project/sglang/pull/27471), ... (21 total) |
@@ -41,10 +41,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 47
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 50
 - Extra PRs preserved from existing docs: 21
-- Total PRs in this document: 68
+- Total PRs in this document: 71
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -120,6 +120,9 @@
 | 2026-12-03 | [#53022](https://github.com/sgl-project/sglang/pull/53022) | merged | [Perf] [CPU] gemma4: Fuse attention, FFN, and MoE routing operators | `python/sglang/srt/models/gemma4_causal.py`, `python/sglang/kernels/aot/csrc/cpu/model/gemma4.cpp` |
 | 2026-12-03 | [#52081](https://github.com/sgl-project/sglang/pull/52081) | merged | [Fix] gemma4: Make DFlash drafts work on a Gemma-4 target | `python/sglang/srt/models/gemma4_causal.py`, `python/sglang/srt/models/gemma4_mm.py` |
 | 2026-12-05 | [#55519](https://github.com/sgl-project/sglang/pull/55519) | merged | [Test] gemma4: Give the AR fusion final-site check the ld_reduce rounding bound | `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` |
+| 2026-12-10 | [#56377](https://github.com/sgl-project/sglang/pull/56377) | merged | [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for Llama-3.1, Gemma-4, EmbeddingGemma2, and Ornith-1.0 | `docs/src/snippets/autoregressive/gemma4-deployment.jsx` |
+| 2026-12-11 | [#55284](https://github.com/sgl-project/sglang/pull/55284) | merged | [Fix] function_call: Flush Gemma 4 text held for a partial tool marker | `python/sglang/srt/function_call/gemma4_detector.py` |
+| 2026-12-11 | [#52648](https://github.com/sgl-project/sglang/pull/52648) | merged | [Fix] function_call: Drop Gemma 4 tool calls cut off by max_tokens | `python/sglang/srt/function_call/gemma4_detector.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2275,6 +2278,86 @@ diff -- test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py
 - Extracted files (not manually reviewed):
   - tests: `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +3/-1
 - Risk and verification: The selected diff files include tests in `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #56377 - [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for Llama-3.1, Gemma-4, EmbeddingGemma2, and Ornith-1.0
+
+- Link: https://github.com/sgl-project/sglang/pull/56377
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/autoregressive/gemma4-deployment.jsx`; associated commits `00c7f4363f01`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +39/-9, 117 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/autoregressive/gemma4-deployment.jsx` modified +9/-3 (12 lines); hunks: -256,8 +256,13 @@ export const Gemma4Deployment = () => {; -449,7 +454,8 @@ export const Gemma4Deployment = () => {.
+- Code diff details:
+  - `docs/src/snippets/autoregressive/gemma4-deployment.jsx` modified +9/-3 (12 lines); hunks: -256,8 +256,13 @@ export const Gemma4Deployment = () => {; -449,7 +454,8 @@ export const Gemma4Deployment = () => {
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/autoregressive/gemma4-deployment.jsx
+@@ -256,8 +256,13 @@ export const Gemma4Deployment = () => {
+-      if (optionName === 'hardware' && value === 'xeon') {
+-        next.checkpoint = 'standard';
++      if (
++        (optionName === 'hardware' && value === 'xeon') ||
++        (next.hardware === 'xeon' && optionName === 'modelSize')
++      ) {
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/autoregressive/gemma4-deployment.jsx` modified +9/-3
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/autoregressive/gemma4-deployment.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #55284 - [Fix] function_call: Flush Gemma 4 text held for a partial tool marker
+
+- Link: https://github.com/sgl-project/sglang/pull/55284
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/function_call/gemma4_detector.py`; associated commits `aaeeb3bf65a4`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +25/-0, 39 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/function_call/gemma4_detector.py` modified +6/-0 (6 lines); hunks: -436,6 +436,12 @@ def parse_streaming_increment(; symbols: parse_streaming_increment, finish, supports_structural_tag, touching `parse_streaming_increment, finish, supports_structural_tag`.
+- Code diff details:
+  - `python/sglang/srt/function_call/gemma4_detector.py` modified +6/-0 (6 lines); hunks: -436,6 +436,12 @@ def parse_streaming_increment(; symbols: parse_streaming_increment, finish, supports_structural_tag
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/function_call/gemma4_detector.py
+@@ -436,6 +436,12 @@ def parse_streaming_increment(
++    def finish(self, tools: List[Tool]) -> StreamingParseResult:
++        """Release text held while waiting for a possible opening marker."""
++        text = "" if self.is_inside_tool_call else self._buffer
++        self._buffer = ""
++        return StreamingParseResult(normal_text=text)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/function_call/gemma4_detector.py` modified +6/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/function_call/gemma4_detector.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #52648 - [Fix] function_call: Drop Gemma 4 tool calls cut off by max_tokens
+
+- Link: https://github.com/sgl-project/sglang/pull/52648
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/function_call/gemma4_detector.py`; associated commits `e30a82e1b3c1`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +41/-8, 76 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/function_call/gemma4_detector.py` modified +12/-8 (20 lines); hunks: -264,19 +264,23 @@ def _extract_tool_calls(text: str) -> tuple[str, list[tupl...; -291,7 +295,7 @@ def detect_and_parse(self, text: str, tools: List[Tool]) ->...; symbols: _extract_tool_calls, detect_and_parse, touching `_extract_tool_calls, detect_and_parse`.
+- Code diff details:
+  - `python/sglang/srt/function_call/gemma4_detector.py` modified +12/-8 (20 lines); hunks: -264,19 +264,23 @@ def _extract_tool_calls(text: str) -> tuple[str, list[tupl...; -291,7 +295,7 @@ def detect_and_parse(self, text: str, tools: List[Tool]) ->...; symbols: _extract_tool_calls, detect_and_parse
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/function_call/gemma4_detector.py
+@@ -264,19 +264,23 @@ def _extract_tool_calls(text: str) -> tuple[str, list[tuple[str, str]]]:
+-            if end == -1:
+-                break
+-            inner = text[start + len(TOOL_CALL_START) : end]
++            inner = text[
++                start + len(TOOL_CALL_START) : end if end != -1 else None
++            ].lstrip(" \n\t")
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/function_call/gemma4_detector.py` modified +12/-8
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/function_call/gemma4_detector.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

@@ -4,8 +4,9 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx` | no retained PR matched this path |
-| `docs/src/snippets/autoregressive/llada-21-deployment.jsx` | no retained PR matched this path |
+| `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx` | [#56374](https://github.com/sgl-project/sglang/pull/56374) |
+| `docs/src/snippets/autoregressive/llada-21-deployment.jsx` | [#56374](https://github.com/sgl-project/sglang/pull/56374) |
+| `python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py` | [#51069](https://github.com/sgl-project/sglang/pull/51069) |
 | `python/sglang/srt/layers/attention/llada2_cfg_flashinfer_backend.py` | no retained PR matched this path |
 | `python/sglang/srt/models/llada2.py` | [#18485](https://github.com/sgl-project/sglang/pull/18485), [#27127](https://github.com/sgl-project/sglang/pull/27127), [#31768](https://github.com/sgl-project/sglang/pull/31768), [#31772](https://github.com/sgl-project/sglang/pull/31772), [#43654](https://github.com/sgl-project/sglang/pull/43654) |
 | `test/registered/dllm/test_llada2_mini_amd.py` | no retained PR matched this path |
@@ -14,10 +15,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 7
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 9
 - Extra PRs preserved from existing docs: 34
-- Total PRs in this document: 41
+- Total PRs in this document: 43
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -66,6 +67,8 @@
 | 2026-10-19 | [#45153](https://github.com/sgl-project/sglang/pull/45153) | merged | [CI] npu: Move llada2-mini FDFO test to full test | `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py` |
 | 2026-11-16 | [#50105](https://github.com/sgl-project/sglang/pull/50105) | merged | [Test] [NPU] llada2-mini: Run FDFO performance case with 32 prompts at 6K/3K | `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py` |
 | 2026-11-29 | [#43654](https://github.com/sgl-project/sglang/pull/43654) | merged | [Feat] diffusion: Serve the LLaDA-Image Turbo FP8 checkpoint on one GPU | `test/registered/unit/models/test_llada2.py`, `python/sglang/srt/models/llada2.py` |
+| 2026-12-08 | [#51069](https://github.com/sgl-project/sglang/pull/51069) | merged | [Fix] [NPU] multimodal_gen: Fix LLaDA-Image support for NPU backend | `python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py` |
+| 2026-12-10 | [#56374](https://github.com/sgl-project/sglang/pull/56374) | merged | [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for LLaDA-2.1, Intern-S2-Mobius, MiniCPM5-2B, and LFM3 | `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx`, `docs/src/snippets/autoregressive/llada-21-deployment.jsx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1659,6 +1662,69 @@ diff -- python/sglang/srt/models/llada2.py
   - tests: `test/registered/unit/models/test_llada2.py` modified +10/-1
   - runtime: `python/sglang/srt/models/llada2.py` modified +6/-1
 - Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_llada2.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #51069 - [Fix] [NPU] multimodal_gen: Fix LLaDA-Image support for NPU backend
+
+- Link: https://github.com/sgl-project/sglang/pull/51069
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py`; associated commits `536dd58d5d60`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +217/-12, 325 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py` added +121/-0 (121 lines); hunks: -0,0 +1,121; symbols: AscendLLaDA2CFGAttnBackend, __init__, conditioning_mask_active, init_forward_metadata, touching `AscendLLaDA2CFGAttnBackend, __init__, conditioning_mask_active`.
+- Code diff details:
+  - `python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py` added +121/-0 (121 lines); hunks: -0,0 +1,121; symbols: AscendLLaDA2CFGAttnBackend, __init__, conditioning_mask_active, init_forward_metadata
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py
+@@ -0,0 +1,121 @@
++# SPDX-License-Identifier: Apache-2.0
++"""Ascend backend for LLaDA-Image conditioning masks.
++Mirrors ``LLaDA2CFGFlashInferAttnBackend`` but computes the custom text/query
++block mask with the NPU-native SDPA path instead of a FlashInfer ragged wrapper.
++"""
++from __future__ import annotations
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py` added +121/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #56374 - [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for LLaDA-2.1, Intern-S2-Mobius, MiniCPM5-2B, and LFM3
+
+- Link: https://github.com/sgl-project/sglang/pull/56374
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx`, `docs/src/snippets/autoregressive/llada-21-deployment.jsx`; associated commits `3cb2ac5a0e30`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +115/-10, 275 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx` modified +18/-2 (20 lines); hunks: -72,7 +72,7 @@ This section provides deployment configurations optimized for...; -156,7 +156,7 @@ This section provides deployment configurations optimized fo...; `docs/src/snippets/autoregressive/llada-21-deployment.jsx` modified +9/-2 (11 lines); hunks: -12,7 +12,8 @@ export const LLaDA21Deployment = () => {; -32,7 +33,9 @@ export const LLaDA21Deployment = () => {.
+- Code diff details:
+  - `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx` modified +18/-2 (20 lines); hunks: -72,7 +72,7 @@ This section provides deployment configurations optimized for...; -156,7 +156,7 @@ This section provides deployment configurations optimized fo...
+  - `docs/src/snippets/autoregressive/llada-21-deployment.jsx` modified +9/-2 (11 lines); hunks: -12,7 +12,8 @@ export const LLaDA21Deployment = () => {; -32,7 +33,9 @@ export const LLaDA21Deployment = () => {
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx
+@@ -72,7 +72,7 @@ This section provides deployment configurations optimized for different hardware
+-**Interactive Command Generator**: Use the configuration selector below to automatically generate the appropriate deployment command for your hardware platform, model size, and de
++**Interactive Command Generator**: Use the configuration selector below to automatically generate the appropriate deployment command for your hardware platform, model size, and de
+@@ -156,7 +156,7 @@ This section provides deployment configurations optimized for different hardware
+-Start the server using the command generated above, for example:
++Start the server using the command generated above, for example on NVIDIA GPUs:
+@@ -171,6 +171,22 @@ python -m sglang.launch_server \
+diff -- docs/src/snippets/autoregressive/llada-21-deployment.jsx
+@@ -12,7 +12,8 @@ export const LLaDA21Deployment = () => {
+-        { id: 'mi355x', label: 'MI355X', default: false }
++        { id: 'mi355x', label: 'MI355X', default: false },
++        { id: 'xeon', label: 'XEON', default: false }
+@@ -32,7 +33,9 @@ export const LLaDA21Deployment = () => {
+-    if (modelsize === 'mini') {
++    if (hardware === 'xeon') {
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx` modified +18/-2; `docs/src/snippets/autoregressive/llada-21-deployment.jsx` modified +9/-2
+- Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx`, `docs/src/snippets/autoregressive/llada-21-deployment.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
 ## Gap-Closure Notes
 

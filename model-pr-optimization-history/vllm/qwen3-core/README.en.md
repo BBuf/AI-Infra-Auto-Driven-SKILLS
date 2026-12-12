@@ -4,21 +4,21 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `tests/models/multimodal/pooling/test_colqwen3.py` | [#34398](https://github.com/vllm-project/vllm/pull/34398), [#34574](https://github.com/vllm-project/vllm/pull/34574), [#55588](https://github.com/vllm-project/vllm/pull/55588), [#55878](https://github.com/vllm-project/vllm/pull/55878), [#55889](https://github.com/vllm-project/vllm/pull/55889) |
-| `tests/parser/engine/test_qwen3.py` | [#45413](https://github.com/vllm-project/vllm/pull/45413), [#46047](https://github.com/vllm-project/vllm/pull/46047), [#46351](https://github.com/vllm-project/vllm/pull/46351), [#48846](https://github.com/vllm-project/vllm/pull/48846), [#59928](https://github.com/vllm-project/vllm/pull/59928), [#62027](https://github.com/vllm-project/vllm/pull/62027), [#64675](https://github.com/vllm-project/vllm/pull/64675) |
-| `vllm/model_executor/models/colqwen3.py` | [#34398](https://github.com/vllm-project/vllm/pull/34398), [#34574](https://github.com/vllm-project/vllm/pull/34574), [#51289](https://github.com/vllm-project/vllm/pull/51289), [#71390](https://github.com/vllm-project/vllm/pull/71390) |
-| `vllm/model_executor/models/qwen3.py` | [#15289](https://github.com/vllm-project/vllm/pull/15289), [#17735](https://github.com/vllm-project/vllm/pull/17735), [#19260](https://github.com/vllm-project/vllm/pull/19260), [#21924](https://github.com/vllm-project/vllm/pull/21924), [#29816](https://github.com/vllm-project/vllm/pull/29816), [#59853](https://github.com/vllm-project/vllm/pull/59853) |
-| `vllm/model_executor/models/qwen3_dflash.py` | [#52560](https://github.com/vllm-project/vllm/pull/52560) |
-| `vllm/model_executor/models/qwen3_moe.py` | [#15289](https://github.com/vllm-project/vllm/pull/15289), [#16203](https://github.com/vllm-project/vllm/pull/16203), [#17735](https://github.com/vllm-project/vllm/pull/17735), [#18118](https://github.com/vllm-project/vllm/pull/18118), [#19598](https://github.com/vllm-project/vllm/pull/19598), [#19860](https://github.com/vllm-project/vllm/pull/19860), [#20101](https://github.com/vllm-project/vllm/pull/20101), [#20815](https://github.com/vllm-project/vllm/pull/20815), [#21924](https://github.com/vllm-project/vllm/pull/21924), [#22017](https://github.com/vllm-project/vllm/pull/22017), [#22785](https://github.com/vllm-project/vllm/pull/22785), [#23169](https://github.com/vllm-project/vllm/pull/23169), ... (24 total) |
-| `vllm/parser/qwen3.py` | [#45413](https://github.com/vllm-project/vllm/pull/45413), [#45763](https://github.com/vllm-project/vllm/pull/45763), [#46047](https://github.com/vllm-project/vllm/pull/46047), [#46314](https://github.com/vllm-project/vllm/pull/46314), [#46351](https://github.com/vllm-project/vllm/pull/46351), [#48846](https://github.com/vllm-project/vllm/pull/48846), [#59928](https://github.com/vllm-project/vllm/pull/59928), [#62027](https://github.com/vllm-project/vllm/pull/62027), [#64675](https://github.com/vllm-project/vllm/pull/64675) |
-| `vllm/transformers_utils/configs/colqwen3.py` | [#34398](https://github.com/vllm-project/vllm/pull/34398) |
+| `tests/models/multimodal/pooling/test_colqwen3.py` | no retained PR matched this path |
+| `tests/parser/engine/test_qwen3.py` | no retained PR matched this path |
+| `vllm/model_executor/models/colqwen3.py` | [#71390](https://github.com/vllm-project/vllm/pull/71390) |
+| `vllm/model_executor/models/qwen3.py` | no retained PR matched this path |
+| `vllm/model_executor/models/qwen3_dflash.py` | [#72349](https://github.com/vllm-project/vllm/pull/72349) |
+| `vllm/model_executor/models/qwen3_moe.py` | no retained PR matched this path |
+| `vllm/parser/qwen3.py` | no retained PR matched this path |
+| `vllm/transformers_utils/configs/colqwen3.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 42
-- Extra PRs preserved from existing docs: 5
-- Total PRs in this document: 47
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 2
+- Extra PRs preserved from existing docs: 46
+- Total PRs in this document: 48
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -73,6 +73,7 @@
 | 2026-10-17 | [#62027](https://github.com/vllm-project/vllm/pull/62027) | merged | [Perf][Parser] Stream Qwen3 tool argument values incrementally (12 KB call: 2.1 s to 11 ms) | `tests/parser/engine/test_qwen3.py`, `vllm/parser/qwen3.py` |
 | 2026-10-31 | [#64675](https://github.com/vllm-project/vllm/pull/64675) | merged | [Bugfix][Parser] Parse closed Qwen3 tool parameters once while streaming | `tests/parser/engine/test_qwen3.py`, `vllm/parser/qwen3.py` |
 | 2026-12-07 | [#71390](https://github.com/vllm-project/vllm/pull/71390) | merged | [MM] Support mm_device_do_normalize for ColQwen3 | `vllm/model_executor/models/colqwen3.py` |
+| 2026-12-11 | [#72349](https://github.com/vllm-project/vllm/pull/72349) | merged | [Perf][Spec Decode] Qwen3 DFlash/DSpark draft: fuse QK-norm/RoPE/KV writes | `vllm/model_executor/models/qwen3_dflash.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1528,6 +1529,33 @@ diff -- vllm/model_executor/models/colqwen3.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/colqwen3.py` modified +0/-2
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/colqwen3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #72349 - [Perf][Spec Decode] Qwen3 DFlash/DSpark draft: fuse QK-norm/RoPE/KV writes
+
+- Link: https://github.com/vllm-project/vllm/pull/72349
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/qwen3_dflash.py`; associated commits `a4eb68bdcf3a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +263/-87, 468 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/qwen3_dflash.py` modified +160/-1 (161 lines); hunks: -18,6 +18,7; -28,7 +29,7; symbols: _resolve_layer_attention, dflash_qknorm_rope_kv_insert, dflash_qknorm_rope_kv_insert_fake, DFlashQwen3Attention, touching `_resolve_layer_attention, dflash_qknorm_rope_kv_insert, dflash_qknorm_rope_kv_insert_fake`.
+- Code diff details:
+  - `vllm/model_executor/models/qwen3_dflash.py` modified +160/-1 (161 lines); hunks: -18,6 +18,7; -28,7 +29,7; symbols: _resolve_layer_attention, dflash_qknorm_rope_kv_insert, dflash_qknorm_rope_kv_insert_fake, DFlashQwen3Attention
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_dflash.py
+@@ -18,6 +18,7 @@
++from vllm.model_executor.layers.attention.attention import get_attention_context
+@@ -28,7 +29,7 @@
+-from vllm.model_executor.layers.rotary_embedding import get_rope
++from vllm.model_executor.layers.rotary_embedding import RotaryEmbedding, get_rope
+@@ -38,10 +39,20 @@
++from vllm.models.common.ops.draft_context_kv import (
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/qwen3_dflash.py` modified +160/-1
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/qwen3_dflash.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

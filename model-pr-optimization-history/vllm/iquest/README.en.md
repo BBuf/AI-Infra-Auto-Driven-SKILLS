@@ -4,14 +4,14 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `vllm/model_executor/models/iquest_loopcoder.py` | [#31575](https://github.com/vllm-project/vllm/pull/31575), [#31916](https://github.com/vllm-project/vllm/pull/31916), [#32064](https://github.com/vllm-project/vllm/pull/32064), [#33063](https://github.com/vllm-project/vllm/pull/33063), [#43167](https://github.com/vllm-project/vllm/pull/43167), [#51665](https://github.com/vllm-project/vllm/pull/51665), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#52147](https://github.com/vllm-project/vllm/pull/52147), [#54079](https://github.com/vllm-project/vllm/pull/54079), [#58550](https://github.com/vllm-project/vllm/pull/58550), [#64528](https://github.com/vllm-project/vllm/pull/64528), [#66834](https://github.com/vllm-project/vllm/pull/66834), ... (13 total) |
+| `vllm/model_executor/models/iquest_loopcoder.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66834](https://github.com/vllm-project/vllm/pull/66834), [#69703](https://github.com/vllm-project/vllm/pull/69703) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 13
-- Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 13
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 3
+- Extra PRs preserved from existing docs: 11
+- Total PRs in this document: 14
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -30,6 +30,7 @@
 | 2026-09-16 | [#52136](https://github.com/vllm-project/vllm/pull/52136) | merged | [Docs] Add `pydocstyle` to the `ruff` rules | `vllm/model_executor/models/iquest_loopcoder.py` |
 | 2026-09-24 | [#58550](https://github.com/vllm-project/vllm/pull/58550) | merged | [Chore] Use Transformers v5 names and drop redundant processor `use_fast` | `vllm/model_executor/models/iquest_loopcoder.py` |
 | 2026-11-07 | [#64528](https://github.com/vllm-project/vllm/pull/64528) | merged | [Misc] Bump ruff to v0.17.2 and enable UP032, UP042, B007, F403 and F405 | `vllm/model_executor/models/iquest_loopcoder.py` |
+| 2026-11-09 | [#65576](https://github.com/vllm-project/vllm/pull/65576) | merged | [docker] Install AWS EFA in the main image; build DeepEP-EFA separately | `docker/Dockerfile.efa`, `docker/Dockerfile`, `docs/contributing/dockerfile/dockerfile.md` |
 | 2026-11-11 | [#66834](https://github.com/vllm-project/vllm/pull/66834) | merged | [Chore] Remove the dual-chunk attention leftovers | `vllm/model_executor/models/iquest_loopcoder.py` |
 | 2026-11-24 | [#69703](https://github.com/vllm-project/vllm/pull/69703) | merged | [Model] Decouple Afmoe, Jamba and IQuestLoopCoder from llama.py | `vllm/model_executor/models/iquest_loopcoder.py` |
 
@@ -316,6 +317,49 @@ diff -- vllm/model_executor/models/iquest_loopcoder.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/iquest_loopcoder.py` modified +4/-6
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/iquest_loopcoder.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #65576 - [docker] Install AWS EFA in the main image; build DeepEP-EFA separately
+
+- Link: https://github.com/vllm-project/vllm/pull/65576
+- Status/date: merged / 2026-11-09
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/iquest_loopcoder.py`; associated commits `1bd28e713bb9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +78/-100, 268 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \; `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm; `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:; `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \.
+- Code diff details:
+  - `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \
+  - `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm
+  - `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:
+  - `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \
+  - `docker/versions.json` modified +6/-0 (6 lines); hunks: -16,6 +16,12
+- Key code excerpts:
+
+```diff
+diff -- docker/Dockerfile.efa
+@@ -1,100 +1,33 @@
+-# AWS EFA variant of a vllm-openai image. Adds the EFA userspace stack
+-# (libfabric, aws-ofi-nccl, hwloc), the EFA Mooncake wheel (x86_64 only),
+-# and DeepEP rebuilt from the amazon-contributing fork for NCCL GIN over EFA.
++# DeepEP for AWS EFA on top of a vllm-openai image: rebuilds DeepEP from the
++# amazon-contributing fork, whose deepep_v2 backend carries EP traffic over EFA
++# through NCCL GIN, and routes NCCL over aws-ofi-nccl. Published as *-efa.
+diff -- docker/Dockerfile
+@@ -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=
++# AWS EFA userspace (libfabric, aws-ofi-nccl), installed with the KV connectors.
++ARG EFA_INSTALLER_VERSION=1.51.0
++ARG EFA_INSTALLER_SHA256=83993044fa4df3dc2f8b5c2f7051d61b9689441be023a2c92ea51d3f53f2465c
+@@ -1210,6 +1213,8 @@ RUN mv vllm src/vllm
++ARG EFA_INSTALLER_VERSION
++ARG EFA_INSTALLER_SHA256
+diff -- docs/contributing/dockerfile/dockerfile.md
+@@ -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional source-built Triton
+```
+
+- Extracted files (not manually reviewed):
+  - other: `docker/Dockerfile.efa` modified +10/-77; `docker/Dockerfile` modified +36/-0; `docker/versions.json` modified +6/-0; `requirements/kv_connectors.txt` modified +1/-1; `requirements/kv_connectors_cu12.txt` modified +1/-1
+  - docs: `docs/contributing/dockerfile/dockerfile.md` modified +12/-11
+  - tests: `requirements/test/kv_connectors_cuda.txt` modified +11/-9; `requirements/test/kv_connectors_cuda.in` modified +1/-1
+- Risk and verification: The selected diff files include tests in `requirements/test/kv_connectors_cuda.txt`, `requirements/test/kv_connectors_cuda.in`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #66834 - [Chore] Remove the dual-chunk attention leftovers
 

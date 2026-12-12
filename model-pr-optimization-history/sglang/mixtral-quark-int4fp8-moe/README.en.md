@@ -14,7 +14,7 @@
 | `python/sglang/srt/layers/quantization/quark/schemes/quark_scheme.py` | [#18252](https://github.com/sgl-project/sglang/pull/18252) |
 | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a16_int4.py` | [#47695](https://github.com/sgl-project/sglang/pull/47695) |
 | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4.py` | [#10485](https://github.com/sgl-project/sglang/pull/10485), [#18005](https://github.com/sgl-project/sglang/pull/18005), [#18182](https://github.com/sgl-project/sglang/pull/18182), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#19422](https://github.com/sgl-project/sglang/pull/19422), [#28213](https://github.com/sgl-project/sglang/pull/28213), [#28291](https://github.com/sgl-project/sglang/pull/28291), [#39598](https://github.com/sgl-project/sglang/pull/39598), [#47908](https://github.com/sgl-project/sglang/pull/47908) |
-| `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` | [#18005](https://github.com/sgl-project/sglang/pull/18005), [#18182](https://github.com/sgl-project/sglang/pull/18182), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#18684](https://github.com/sgl-project/sglang/pull/18684), [#21040](https://github.com/sgl-project/sglang/pull/21040), [#21067](https://github.com/sgl-project/sglang/pull/21067), [#21097](https://github.com/sgl-project/sglang/pull/21097), [#23585](https://github.com/sgl-project/sglang/pull/23585), [#23597](https://github.com/sgl-project/sglang/pull/23597), [#23760](https://github.com/sgl-project/sglang/pull/23760), [#28213](https://github.com/sgl-project/sglang/pull/28213), [#28291](https://github.com/sgl-project/sglang/pull/28291), ... (26 total) |
+| `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` | [#18005](https://github.com/sgl-project/sglang/pull/18005), [#18182](https://github.com/sgl-project/sglang/pull/18182), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#18684](https://github.com/sgl-project/sglang/pull/18684), [#21040](https://github.com/sgl-project/sglang/pull/21040), [#21067](https://github.com/sgl-project/sglang/pull/21067), [#21097](https://github.com/sgl-project/sglang/pull/21097), [#23585](https://github.com/sgl-project/sglang/pull/23585), [#23597](https://github.com/sgl-project/sglang/pull/23597), [#23760](https://github.com/sgl-project/sglang/pull/23760), [#28213](https://github.com/sgl-project/sglang/pull/28213), [#28291](https://github.com/sgl-project/sglang/pull/28291), ... (28 total) |
 | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` | [#27204](https://github.com/sgl-project/sglang/pull/27204), [#37367](https://github.com/sgl-project/sglang/pull/37367), [#45365](https://github.com/sgl-project/sglang/pull/45365), [#47398](https://github.com/sgl-project/sglang/pull/47398) |
 | `python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8.py` | [#10485](https://github.com/sgl-project/sglang/pull/10485), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#28734](https://github.com/sgl-project/sglang/pull/28734), [#37564](https://github.com/sgl-project/sglang/pull/37564), [#40811](https://github.com/sgl-project/sglang/pull/40811), [#41134](https://github.com/sgl-project/sglang/pull/41134) |
 | `python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8_moe.py` | [#18252](https://github.com/sgl-project/sglang/pull/18252), [#30786](https://github.com/sgl-project/sglang/pull/30786), [#39155](https://github.com/sgl-project/sglang/pull/39155) |
@@ -27,21 +27,23 @@
 | `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py` | [#38546](https://github.com/sgl-project/sglang/pull/38546), [#41464](https://github.com/sgl-project/sglang/pull/41464) |
 | `test/registered/e2e/quantization/test_quark_mxfp4.py` | [#41980](https://github.com/sgl-project/sglang/pull/41980) |
 | `test/registered/unit/layers/quantization/test_quark_config.py` | [#25694](https://github.com/sgl-project/sglang/pull/25694), [#31054](https://github.com/sgl-project/sglang/pull/31054), [#38546](https://github.com/sgl-project/sglang/pull/38546), [#41899](https://github.com/sgl-project/sglang/pull/41899), [#45332](https://github.com/sgl-project/sglang/pull/45332), [#46800](https://github.com/sgl-project/sglang/pull/46800) |
+| `test/registered/unit/layers/quantization/test_quark_mla_absorb_bf16.py` | no retained PR matched this path |
 | `test/registered/unit/layers/quantization/test_quark_mxfp4_asm.py` | [#39598](https://github.com/sgl-project/sglang/pull/39598), [#47908](https://github.com/sgl-project/sglang/pull/47908) |
+| `test/registered/unit/layers/quantization/test_quark_mxfp4_w4a16_swiglu.py` | [#50797](https://github.com/sgl-project/sglang/pull/50797) |
 | `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py` | [#41899](https://github.com/sgl-project/sglang/pull/41899), [#49660](https://github.com/sgl-project/sglang/pull/49660) |
 | `test/registered/unit/layers/quantization/test_quark_utils.py` | [#37254](https://github.com/sgl-project/sglang/pull/37254), [#39317](https://github.com/sgl-project/sglang/pull/39317) |
 | `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py` | [#34540](https://github.com/sgl-project/sglang/pull/34540), [#45802](https://github.com/sgl-project/sglang/pull/45802) |
-| `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` | [#47408](https://github.com/sgl-project/sglang/pull/47408), [#47585](https://github.com/sgl-project/sglang/pull/47585) |
+| `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` | [#47408](https://github.com/sgl-project/sglang/pull/47408), [#47585](https://github.com/sgl-project/sglang/pull/47585), [#50797](https://github.com/sgl-project/sglang/pull/50797) |
 | `test/registered/unit/layers/quantization/test_quark_w8a8_fp8.py` | [#40811](https://github.com/sgl-project/sglang/pull/40811) |
 | `test/registered/unit/layers/quantization/test_quark_w8a8_fp8_ptpc.py` | [#28734](https://github.com/sgl-project/sglang/pull/28734) |
 | `test/registered/unit/models/test_deepseek_quark_block_fp8_loading.py` | [#40776](https://github.com/sgl-project/sglang/pull/40776) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 73
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 75
 - Extra PRs preserved from existing docs: 9
-- Total PRs in this document: 82
+- Total PRs in this document: 84
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -131,6 +133,8 @@
 | 2026-11-09 | [#47585](https://github.com/sgl-project/sglang/pull/47585) | merged | [Fix] [AMD] quark: Widen the Quark MXFP4 W4A16 MoE gate to consumer RDNA and fail clearly without aiter | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` |
 | 2026-11-10 | [#47398](https://github.com/sgl-project/sglang/pull/47398) | merged | [Feat] [AMD] gpt-oss: Mixed W4A8 MoE on gfx1250, Gluon below a token count and FlyDSL above | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` |
 | 2026-11-11 | [#49660](https://github.com/sgl-project/sglang/pull/49660) | merged | [Refactor] moe: Remove the triton_kernel MoE runner backend | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py` |
+| 2026-12-09 | [#49286](https://github.com/sgl-project/sglang/pull/49286) | merged | [Fix] [AMD] quark: do not declare the MiniMax-M3 TP8 MoE pad to CK-Tile | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` |
+| 2026-12-12 | [#50797](https://github.com/sgl-project/sglang/pull/50797) | merged | [Fix] [AMD] quark: enable MiniMax-M3.1-Flash-Quark-MXFP4 on gfx942 | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_mxfp4_w4a16_swiglu.py`, `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2542,6 +2546,73 @@ No textual patch was returned by GitHub for the selected changed files.
   - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +21/-2
   - tests: `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py` modified +0/-1
 - Risk and verification: The selected diff files include tests in `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #49286 - [Fix] [AMD] quark: do not declare the MiniMax-M3 TP8 MoE pad to CK-Tile
+
+- Link: https://github.com/sgl-project/sglang/pull/49286
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`; associated commits `ab364a0258ca`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +10/-4, 29 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +10/-4 (14 lines); hunks: -1168,6 +1168,14 @@ def apply_weights(; -1176,11 +1184,9 @@ def apply_weights(; symbols: apply_weights, touching `apply_weights`.
+- Code diff details:
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +10/-4 (14 lines); hunks: -1168,6 +1168,14 @@ def apply_weights(; -1176,11 +1184,9 @@ def apply_weights(; symbols: apply_weights
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py
+@@ -1168,6 +1168,14 @@ def apply_weights(
++        swiglu_oai_limit = aiter_swiglu_oai_limit(self.moe_runner_config)
++        # The pad rows are zero-filled, so computing them is exact; declaring them
++        # makes AITER's CK-Tile SwiGLU-OAI stage 1 wrong on the separated gate/up
++        # layout (ROCm/aiter#3862).
++        intermediate_pad = (
++            0 if swiglu_oai_limit is not None else getattr(layer, "intermediate_pad", 0)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +10/-4
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #50797 - [Fix] [AMD] quark: enable MiniMax-M3.1-Flash-Quark-MXFP4 on gfx942
+
+- Link: https://github.com/sgl-project/sglang/pull/50797
+- Status/date: merged / 2026-12-12
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_mxfp4_w4a16_swiglu.py`, `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py`; associated commits `3224819f6dd0`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +128/-23, 211 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +61/-18 (79 lines); hunks: -120,10 +120,23 @@ def loader(param, loaded_weight, weight_name, shard_id, ex...; -1206,23 +1219,37 @@ def _process_weights_triton_w4a16(self, layer: torch.nn....; symbols: loader, _clamped_swiglu_oai, _swizzle_mxfp4, _process_weights_triton_w4a16, touching `loader, _clamped_swiglu_oai, _swizzle_mxfp4`; `test/registered/unit/layers/quantization/test_quark_mxfp4_w4a16_swiglu.py` added +49/-0 (49 lines); hunks: -0,0 +1,49; symbols: _reference, test_clamped_swiglu_matches_reference, test_clamped_swiglu_clamps_gate_and_up, touching `_reference, test_clamped_swiglu_matches_reference, test_clamped_swiglu_clamps_gate_and_up`; `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` modified +18/-5 (23 lines); hunks: -1,7 +1,7; -98,8 +98,9 @@ def setUp(self):; symbols: setUp, test_gfx942_keeps_the_aiter_path, test_gfx942_uses_the_w4a16_path, test_gfx1250_keeps_the_aiter_path, touching `setUp, test_gfx942_keeps_the_aiter_path, test_gfx942_uses_the_w4a16_path`.
+- Code diff details:
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +61/-18 (79 lines); hunks: -120,10 +120,23 @@ def loader(param, loaded_weight, weight_name, shard_id, ex...; -1206,23 +1219,37 @@ def _process_weights_triton_w4a16(self, layer: torch.nn....; symbols: loader, _clamped_swiglu_oai, _swizzle_mxfp4, _process_weights_triton_w4a16
+  - `test/registered/unit/layers/quantization/test_quark_mxfp4_w4a16_swiglu.py` added +49/-0 (49 lines); hunks: -0,0 +1,49; symbols: _reference, test_clamped_swiglu_matches_reference, test_clamped_swiglu_clamps_gate_and_up
+  - `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` modified +18/-5 (23 lines); hunks: -1,7 +1,7; -98,8 +98,9 @@ def setUp(self):; symbols: setUp, test_gfx942_keeps_the_aiter_path, test_gfx942_uses_the_w4a16_path, test_gfx1250_keeps_the_aiter_path
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py
+@@ -120,10 +120,23 @@ def loader(param, loaded_weight, weight_name, shard_id, expert_id, *args, **kw):
+-_use_triton_w4a16 = _is_consumer_rdna
++# gfx942 (CDNA3) has no FP4 MoE kernel (FP4 instances are gfx950-only), so it
++# runs the MXFP4 MoE through the same W4A16 upcast path as consumer RDNA.
++_use_triton_w4a16 = _is_consumer_rdna or _arch == "gfx942"
++def _clamped_swiglu_oai(
++    gate_up: torch.Tensor, intermediate_size: int, alpha: float, limit: float
+diff -- test/registered/unit/layers/quantization/test_quark_mxfp4_w4a16_swiglu.py
+@@ -0,0 +1,49 @@
++"""Unit tests for the gfx942 W4A16 clamped SwiGLU-OAI helper.
++Covers the activation added for MiniMax-M3 / gpt-oss MXFP4 MoE on the W4A16 path.
++Fails on base (the helper does not exist there).
++"""
++from sglang.test.ci.ci_register import register_cpu_ci
++register_cpu_ci(est_time=5, suite="base-a-test-cpu")
+diff -- test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py
+@@ -1,7 +1,7 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +61/-18
+  - tests: `test/registered/unit/layers/quantization/test_quark_mxfp4_w4a16_swiglu.py` added +49/-0; `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` modified +18/-5
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layers/quantization/test_quark_mxfp4_w4a16_swiglu.py`, `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

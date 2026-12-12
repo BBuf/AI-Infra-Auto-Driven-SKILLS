@@ -5,37 +5,37 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `recipes/models/XiaomiMiMo/MiMo-V2-Flash.yaml` | no retained PR matched this path |
-| `recipes/models/XiaomiMiMo/MiMo-V2.5-Pro.yaml` | [#64588](https://github.com/vllm-project/vllm/pull/64588) |
+| `recipes/models/XiaomiMiMo/MiMo-V2.5-Pro.yaml` | no retained PR matched this path |
 | `recipes/models/XiaomiMiMo/MiMo-V2.5.yaml` | no retained PR matched this path |
 | `recipes/models/XiaomiMiMo/MiMo-V2.6-Flash-RL.yaml` | [#67050](https://github.com/vllm-project/vllm/pull/67050) |
 | `recipes/models/XiaomiMiMo/MiMo-V2.6-Pro-RL.yaml` | [#67050](https://github.com/vllm-project/vllm/pull/67050) |
 | `rust/src/chat/tests/grammar_replay/MiMo-V2.6-Flash-RL.json` | no retained PR matched this path |
 | `rust/src/chat/tests/grammar_replay/MiMo-V2.6-Flash-RL.txt` | no retained PR matched this path |
-| `rust/src/parser/src/tool/mimo.rs` | [#57933](https://github.com/vllm-project/vllm/pull/57933), [#59148](https://github.com/vllm-project/vllm/pull/59148) |
+| `rust/src/parser/src/tool/mimo.rs` | no retained PR matched this path |
 | `tests/models/multimodal/processing/test_mimo_v2_omni.py` | [#66201](https://github.com/vllm-project/vllm/pull/66201) |
-| `tests/models/multimodal/test_mimo_v2_omni.py` | [#49815](https://github.com/vllm-project/vllm/pull/49815), [#58900](https://github.com/vllm-project/vllm/pull/58900), [#64179](https://github.com/vllm-project/vllm/pull/64179), [#69436](https://github.com/vllm-project/vllm/pull/69436) |
-| `tests/models/quantization/test_mimo_v2_qkv_shard.py` | [#57508](https://github.com/vllm-project/vllm/pull/57508), [#58184](https://github.com/vllm-project/vllm/pull/58184), [#59053](https://github.com/vllm-project/vllm/pull/59053) |
-| `tests/models/quantization/test_mimo_v2_w4a16_routing.py` | [#58262](https://github.com/vllm-project/vllm/pull/58262) |
-| `tests/models/test_mimo_v2_attention_backend.py` | [#64064](https://github.com/vllm-project/vllm/pull/64064) |
+| `tests/models/multimodal/test_mimo_v2_omni.py` | [#69436](https://github.com/vllm-project/vllm/pull/69436) |
+| `tests/models/quantization/test_mimo_v2_qkv_shard.py` | no retained PR matched this path |
+| `tests/models/quantization/test_mimo_v2_w4a16_routing.py` | no retained PR matched this path |
+| `tests/models/test_mimo_v2_attention_backend.py` | no retained PR matched this path |
 | `tests/v1/e2e/spec_decode/mtp/mimo/__init__.py` | no retained PR matched this path |
 | `tests/v1/e2e/spec_decode/mtp/mimo/test_mtp.py` | no retained PR matched this path |
-| `vllm/model_executor/models/mimo.py` | [#17433](https://github.com/vllm-project/vllm/pull/17433) |
-| `vllm/model_executor/models/mimo_audio.py` | [#40967](https://github.com/vllm-project/vllm/pull/40967) |
-| `vllm/model_executor/models/mimo_mtp.py` | [#17433](https://github.com/vllm-project/vllm/pull/17433), [#25136](https://github.com/vllm-project/vllm/pull/25136) |
-| `vllm/model_executor/models/mimo_v2.py` | [#40967](https://github.com/vllm-project/vllm/pull/40967), [#41029](https://github.com/vllm-project/vllm/pull/41029), [#41797](https://github.com/vllm-project/vllm/pull/41797), [#45200](https://github.com/vllm-project/vllm/pull/45200), [#46104](https://github.com/vllm-project/vllm/pull/46104), [#57508](https://github.com/vllm-project/vllm/pull/57508), [#57784](https://github.com/vllm-project/vllm/pull/57784), [#58128](https://github.com/vllm-project/vllm/pull/58128), [#58142](https://github.com/vllm-project/vllm/pull/58142), [#58184](https://github.com/vllm-project/vllm/pull/58184), [#59053](https://github.com/vllm-project/vllm/pull/59053), [#64064](https://github.com/vllm-project/vllm/pull/64064) |
-| `vllm/model_executor/models/mimo_v2_mtp.py` | [#40967](https://github.com/vllm-project/vllm/pull/40967), [#41905](https://github.com/vllm-project/vllm/pull/41905), [#57508](https://github.com/vllm-project/vllm/pull/57508), [#58128](https://github.com/vllm-project/vllm/pull/58128), [#58142](https://github.com/vllm-project/vllm/pull/58142) |
-| `vllm/model_executor/models/mimo_v2_omni.py` | [#40967](https://github.com/vllm-project/vllm/pull/40967), [#49815](https://github.com/vllm-project/vllm/pull/49815), [#57784](https://github.com/vllm-project/vllm/pull/57784), [#58938](https://github.com/vllm-project/vllm/pull/58938), [#64179](https://github.com/vllm-project/vllm/pull/64179), [#66201](https://github.com/vllm-project/vllm/pull/66201), [#69436](https://github.com/vllm-project/vllm/pull/69436) |
-| `vllm/parser/mimo.py` | [#58019](https://github.com/vllm-project/vllm/pull/58019) |
-| `vllm/reasoning/mimo_engine_reasoning_parser.py` | [#58019](https://github.com/vllm-project/vllm/pull/58019) |
-| `vllm/tool_parsers/mimo_tool_parser.py` | [#58019](https://github.com/vllm-project/vllm/pull/58019) |
-| `vllm/transformers_utils/configs/mimo_v2_omni.py` | [#40967](https://github.com/vllm-project/vllm/pull/40967) |
-| `vllm/transformers_utils/processors/mimo_v2_omni.py` | [#40967](https://github.com/vllm-project/vllm/pull/40967), [#43117](https://github.com/vllm-project/vllm/pull/43117) |
+| `vllm/model_executor/models/mimo.py` | no retained PR matched this path |
+| `vllm/model_executor/models/mimo_audio.py` | no retained PR matched this path |
+| `vllm/model_executor/models/mimo_mtp.py` | no retained PR matched this path |
+| `vllm/model_executor/models/mimo_v2.py` | no retained PR matched this path |
+| `vllm/model_executor/models/mimo_v2_mtp.py` | no retained PR matched this path |
+| `vllm/model_executor/models/mimo_v2_omni.py` | [#66201](https://github.com/vllm-project/vllm/pull/66201), [#69436](https://github.com/vllm-project/vllm/pull/69436) |
+| `vllm/parser/mimo.py` | no retained PR matched this path |
+| `vllm/reasoning/mimo_engine_reasoning_parser.py` | no retained PR matched this path |
+| `vllm/tool_parsers/mimo_tool_parser.py` | no retained PR matched this path |
+| `vllm/transformers_utils/configs/mimo_v2_omni.py` | no retained PR matched this path |
+| `vllm/transformers_utils/processors/mimo_v2_omni.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 28
-- Extra PRs preserved from existing docs: 4
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 3
+- Extra PRs preserved from existing docs: 29
 - Total PRs in this document: 32
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

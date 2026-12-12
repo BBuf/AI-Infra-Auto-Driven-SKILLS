@@ -1,6 +1,6 @@
 # SGLang Model PR Optimization History
 
-Refresh: `2026-12-08`. Source head: `sgl-project/sglang@1e14b05c174142c087e2c88ffc2545c8e673112c`.
+Refresh: `2026-12-12`. Source head: `sgl-project/sglang@c062b3f132ff57d21990a5b62f0f9f336ebe11a2`.
 
 Current model families:
 

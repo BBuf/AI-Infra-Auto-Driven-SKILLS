@@ -5,27 +5,27 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `recipes/models/dots-studio/dots3-note-prev.yaml` | no retained PR matched this path |
-| `vllm/models/dots3_note/__init__.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
-| `vllm/models/dots3_note/common/__init__.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
-| `vllm/models/dots3_note/common/processor.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
-| `vllm/models/dots3_note/common/video.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
-| `vllm/models/dots3_note/nvidia/__init__.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
-| `vllm/models/dots3_note/nvidia/attention.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53460](https://github.com/vllm-project/vllm/pull/53460), [#53517](https://github.com/vllm-project/vllm/pull/53517) |
-| `vllm/models/dots3_note/nvidia/audio.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53460](https://github.com/vllm-project/vllm/pull/53460) |
-| `vllm/models/dots3_note/nvidia/audio_encoder.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#52134](https://github.com/vllm-project/vllm/pull/52134) |
-| `vllm/models/dots3_note/nvidia/model.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#52172](https://github.com/vllm-project/vllm/pull/52172), [#53517](https://github.com/vllm-project/vllm/pull/53517) |
-| `vllm/models/dots3_note/nvidia/mtp.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53517](https://github.com/vllm-project/vllm/pull/53517) |
-| `vllm/models/dots3_note/nvidia/multimodal.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53460](https://github.com/vllm-project/vllm/pull/53460) |
-| `vllm/models/dots3_note/nvidia/vision.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53460](https://github.com/vllm-project/vllm/pull/53460), [#53517](https://github.com/vllm-project/vllm/pull/53517), [#66783](https://github.com/vllm-project/vllm/pull/66783) |
-| `vllm/models/dots3_note/nvidia/vision_attention.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255), [#53460](https://github.com/vllm-project/vllm/pull/53460), [#53517](https://github.com/vllm-project/vllm/pull/53517), [#66783](https://github.com/vllm-project/vllm/pull/66783) |
-| `vllm/models/dots3_note/nvidia/vision_moe.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
-| `vllm/transformers_utils/configs/dots3_note.py` | [#51255](https://github.com/vllm-project/vllm/pull/51255) |
+| `vllm/models/dots3_note/__init__.py` | no retained PR matched this path |
+| `vllm/models/dots3_note/common/__init__.py` | no retained PR matched this path |
+| `vllm/models/dots3_note/common/processor.py` | no retained PR matched this path |
+| `vllm/models/dots3_note/common/video.py` | no retained PR matched this path |
+| `vllm/models/dots3_note/nvidia/__init__.py` | no retained PR matched this path |
+| `vllm/models/dots3_note/nvidia/attention.py` | no retained PR matched this path |
+| `vllm/models/dots3_note/nvidia/audio.py` | no retained PR matched this path |
+| `vllm/models/dots3_note/nvidia/audio_encoder.py` | no retained PR matched this path |
+| `vllm/models/dots3_note/nvidia/model.py` | no retained PR matched this path |
+| `vllm/models/dots3_note/nvidia/mtp.py` | no retained PR matched this path |
+| `vllm/models/dots3_note/nvidia/multimodal.py` | no retained PR matched this path |
+| `vllm/models/dots3_note/nvidia/vision.py` | [#66783](https://github.com/vllm-project/vllm/pull/66783) |
+| `vllm/models/dots3_note/nvidia/vision_attention.py` | [#66783](https://github.com/vllm-project/vllm/pull/66783) |
+| `vllm/models/dots3_note/nvidia/vision_moe.py` | no retained PR matched this path |
+| `vllm/transformers_utils/configs/dots3_note.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 6
-- Extra PRs preserved from existing docs: 0
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 1
+- Extra PRs preserved from existing docs: 5
 - Total PRs in this document: 6
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

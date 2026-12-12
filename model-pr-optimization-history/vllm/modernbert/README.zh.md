@@ -4,15 +4,15 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `tests/models/language/pooling_mteb_test/test_modernbert_fp8.py` | [#53101](https://github.com/vllm-project/vllm/pull/53101), [#53589](https://github.com/vllm-project/vllm/pull/53589), [#57364](https://github.com/vllm-project/vllm/pull/57364), [#63281](https://github.com/vllm-project/vllm/pull/63281), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/model_executor/models/modernbert.py` | [#16188](https://github.com/vllm-project/vllm/pull/16188), [#16229](https://github.com/vllm-project/vllm/pull/16229), [#16648](https://github.com/vllm-project/vllm/pull/16648), [#17986](https://github.com/vllm-project/vllm/pull/17986), [#18132](https://github.com/vllm-project/vllm/pull/18132), [#18838](https://github.com/vllm-project/vllm/pull/18838), [#19100](https://github.com/vllm-project/vllm/pull/19100), [#20067](https://github.com/vllm-project/vllm/pull/20067), [#20927](https://github.com/vllm-project/vllm/pull/20927), [#20930](https://github.com/vllm-project/vllm/pull/20930), [#21058](https://github.com/vllm-project/vllm/pull/21058), [#21128](https://github.com/vllm-project/vllm/pull/21128), ... (49 total) |
+| `tests/models/language/pooling_mteb_test/test_modernbert_fp8.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#68505](https://github.com/vllm-project/vllm/pull/68505) |
+| `vllm/model_executor/models/modernbert.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 53
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 53
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 2
+- 原文档显式引用补充 PR 数: 53
+- 当前文档总 PR 数: 55
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -73,6 +73,8 @@
 | 2026-10-23 | [#63281](https://github.com/vllm-project/vllm/pull/63281) | merged | [XPU][UT] Use W8A8 FP8 linear kernel instead of W8A16 on XPU in modernbert_fp8 unit test | `tests/models/language/pooling_mteb_test/test_modernbert_fp8.py` |
 | 2026-11-07 | [#64528](https://github.com/vllm-project/vllm/pull/64528) | merged | [Misc] Bump ruff to v0.17.2 and enable UP032, UP042, B007, F403 and F405 | `vllm/model_executor/models/modernbert.py` |
 | 2026-11-08 | [#65158](https://github.com/vllm-project/vllm/pull/65158) | merged | [CI] Add check-docstring-style pre-commit hook and use single backticks in docstrings | `tests/models/language/pooling_mteb_test/test_modernbert_fp8.py`, `vllm/entrypoints/cohere/serving.py`, `vllm/models/deepseek_v41/amd/mono/stages/moe.py` |
+| 2026-11-09 | [#65576](https://github.com/vllm-project/vllm/pull/65576) | merged | [docker] Install AWS EFA in the main image; build DeepEP-EFA separately | `docker/Dockerfile.efa`, `docker/Dockerfile`, `docs/contributing/dockerfile/dockerfile.md` |
+| 2026-12-08 | [#68505](https://github.com/vllm-project/vllm/pull/68505) | merged | [Refactor][Quantization] Split FP8 and int8 linear kernels into fp8/ and int8/, drop ScaledMM names | `tests/models/language/pooling_mteb_test/test_modernbert_fp8.py`, `vllm/model_executor/kernels/linear/__init__.py`, `vllm/model_executor/kernels/linear/scaled_mm/triton.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1478,6 +1480,91 @@ diff -- vllm/models/deepseek_v41/amd/mono/stages/moe.py
 - 提取文件（未人工审阅）:
   - tests: `tests/models/language/pooling_mteb_test/test_modernbert_fp8.py` modified +1/-1
   - runtime: `vllm/entrypoints/cohere/serving.py` modified +176/-176; `vllm/models/deepseek_v41/amd/mono/stages/moe.py` modified +142/-142; `vllm/models/deepseek_v4/amd/mono/stages/moe.py` modified +84/-84; `vllm/models/kimi_k3/nvidia/specialized_decode/cutedsl/dsa/indexer.py` modified +82/-82; `vllm/models/kimi_k3/nvidia/ops/dcp_topk_merge/kernels.py` modified +80/-80; `vllm/models/muse_spark/nvidia/specialized_decode/cutedsl/draft/markov.py` modified +74/-74
+- 验证与风险: 选中的变更文件包含测试 `tests/models/language/pooling_mteb_test/test_modernbert_fp8.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #65576 - [docker] Install AWS EFA in the main image; build DeepEP-EFA separately
+
+- 链接: https://github.com/vllm-project/vllm/pull/65576
+- 状态/时间: merged / 2026-11-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/language/pooling_mteb_test/test_modernbert_fp8.py`, `vllm/model_executor/models/modernbert.py`；关联提交 `1bd28e713bb9`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+78/-100，可读 patch 268 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \；`docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm；`docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:；`requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \。
+- 代码 diff 细节:
+  - `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \
+  - `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm
+  - `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:
+  - `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \
+  - `docker/versions.json` modified +6/-0 (6 lines); hunks: -16,6 +16,12
+- 关键代码摘录:
+
+```diff
+diff -- docker/Dockerfile.efa
+@@ -1,100 +1,33 @@
+-# AWS EFA variant of a vllm-openai image. Adds the EFA userspace stack
+-# (libfabric, aws-ofi-nccl, hwloc), the EFA Mooncake wheel (x86_64 only),
+-# and DeepEP rebuilt from the amazon-contributing fork for NCCL GIN over EFA.
++# DeepEP for AWS EFA on top of a vllm-openai image: rebuilds DeepEP from the
++# amazon-contributing fork, whose deepep_v2 backend carries EP traffic over EFA
++# through NCCL GIN, and routes NCCL over aws-ofi-nccl. Published as *-efa.
+diff -- docker/Dockerfile
+@@ -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=
++# AWS EFA userspace (libfabric, aws-ofi-nccl), installed with the KV connectors.
++ARG EFA_INSTALLER_VERSION=1.51.0
++ARG EFA_INSTALLER_SHA256=83993044fa4df3dc2f8b5c2f7051d61b9689441be023a2c92ea51d3f53f2465c
+@@ -1210,6 +1213,8 @@ RUN mv vllm src/vllm
++ARG EFA_INSTALLER_VERSION
++ARG EFA_INSTALLER_SHA256
+diff -- docs/contributing/dockerfile/dockerfile.md
+@@ -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional source-built Triton
+```
+
+- 提取文件（未人工审阅）:
+  - other: `docker/Dockerfile.efa` modified +10/-77; `docker/Dockerfile` modified +36/-0; `docker/versions.json` modified +6/-0; `requirements/kv_connectors.txt` modified +1/-1; `requirements/kv_connectors_cu12.txt` modified +1/-1
+  - docs: `docs/contributing/dockerfile/dockerfile.md` modified +12/-11
+  - tests: `requirements/test/kv_connectors_cuda.txt` modified +11/-9; `requirements/test/kv_connectors_cuda.in` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `requirements/test/kv_connectors_cuda.txt`, `requirements/test/kv_connectors_cuda.in`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #68505 - [Refactor][Quantization] Split FP8 and int8 linear kernels into fp8/ and int8/, drop ScaledMM names
+
+- 链接: https://github.com/vllm-project/vllm/pull/68505
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/language/pooling_mteb_test/test_modernbert_fp8.py`；关联提交 `70d00f8b312e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 77 个文件，+1950/-1962，可读 patch 6628 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/language/pooling_mteb_test/test_modernbert_fp8.py` modified +4/-4 (8 lines); hunks: -55,17 +55,17 @@ def _assert_modernbert_online_fp8(model) -> None:; symbols: _assert_modernbert_online_fp8, test_modernbert_online_fp8_mteb，涉及 `_assert_modernbert_online_fp8, test_modernbert_online_fp8_mteb`；`vllm/model_executor/kernels/linear/__init__.py` modified +207/-208 (415 lines); hunks: -1,15 +1,9; -22,9 +16,90; symbols: _batch_invariant_fp8_kernel, _resolve_backend_kernels，涉及 `_batch_invariant_fp8_kernel, _resolve_backend_kernels`；`vllm/model_executor/kernels/linear/scaled_mm/triton.py` removed +0/-283 (283 lines); hunks: -1,283 +0,0; symbols: TritonInt8ScaledMMLinearKernel, is_supported, can_implement, process_weights_after_loading，涉及 `TritonInt8ScaledMMLinearKernel, is_supported, can_implement`；`vllm/model_executor/kernels/linear/fp8/cpu.py` renamed +25/-237 (262 lines); hunks: -13,18 +13,14; -40,207 +36,7 @@ def _convert_bias_to_fp32(layer: torch.nn.Module) -> None:; symbols: _convert_bias_to_fp32, CPUInt8ScaledMMLinearKernel, is_supported, can_implement，涉及 `_convert_bias_to_fp32, CPUInt8ScaledMMLinearKernel, is_supported`。
+- 代码 diff 细节:
+  - `tests/models/language/pooling_mteb_test/test_modernbert_fp8.py` modified +4/-4 (8 lines); hunks: -55,17 +55,17 @@ def _assert_modernbert_online_fp8(model) -> None:; symbols: _assert_modernbert_online_fp8, test_modernbert_online_fp8_mteb
+  - `vllm/model_executor/kernels/linear/__init__.py` modified +207/-208 (415 lines); hunks: -1,15 +1,9; -22,9 +16,90; symbols: _batch_invariant_fp8_kernel, _resolve_backend_kernels
+  - `vllm/model_executor/kernels/linear/scaled_mm/triton.py` removed +0/-283 (283 lines); hunks: -1,283 +0,0; symbols: TritonInt8ScaledMMLinearKernel, is_supported, can_implement, process_weights_after_loading
+  - `vllm/model_executor/kernels/linear/fp8/cpu.py` renamed +25/-237 (262 lines); hunks: -13,18 +13,14; -40,207 +36,7 @@ def _convert_bias_to_fp32(layer: torch.nn.Module) -> None:; symbols: _convert_bias_to_fp32, CPUInt8ScaledMMLinearKernel, is_supported, can_implement
+  - `vllm/model_executor/kernels/linear/int8/cpu.py` added +219/-0 (219 lines); hunks: -0,0 +1,219; symbols: CPUInt8LinearKernel, is_supported, can_implement, process_weights_after_loading
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/language/pooling_mteb_test/test_modernbert_fp8.py
+@@ -55,17 +55,17 @@ def _assert_modernbert_online_fp8(model) -> None:
+-            from vllm.model_executor.kernels.linear.scaled_mm.xpu import (
+-                XPUW8A8FP8LinearKernel,
++            from vllm.model_executor.kernels.linear.fp8.xpu import (
++                XPUW8A8Fp8LinearKernel,
+-            assert isinstance(linear.quant_method.fp8_linear, XPUW8A8FP8LinearKernel)
++            assert isinstance(linear.quant_method.fp8_linear, XPUW8A8Fp8LinearKernel)
+diff -- vllm/model_executor/kernels/linear/__init__.py
+@@ -1,15 +1,9 @@
+-"""This module re-exports linear kernel implementations to provide a
+-stable import interface during an ongoing reorganization. Upcoming
+-PRs will remove the scaled_mm and mixed_precision subdirectories
+-and reorganize kernels by provider (aiter, cutlass, flashinfer, etc.)
+-rather than by precision type. By centralizing exports here, we
+-minimize the need to update imports across other modules when the
+diff -- vllm/model_executor/kernels/linear/scaled_mm/triton.py
+@@ -1,283 +0,0 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/language/pooling_mteb_test/test_modernbert_fp8.py` modified +4/-4
+  - runtime: `vllm/model_executor/kernels/linear/__init__.py` modified +207/-208; `vllm/model_executor/kernels/linear/scaled_mm/triton.py` removed +0/-283; `vllm/model_executor/kernels/linear/fp8/cpu.py` renamed +25/-237; `vllm/model_executor/kernels/linear/int8/cpu.py` added +219/-0; `vllm/model_executor/kernels/linear/fp8/aiter.py` renamed +25/-123; `vllm/model_executor/kernels/linear/fp8/cutlass.py` renamed +10/-133
 - 验证与风险: 选中的变更文件包含测试 `tests/models/language/pooling_mteb_test/test_modernbert_fp8.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论

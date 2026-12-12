@@ -4,11 +4,11 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx` | [#36823](https://github.com/sgl-project/sglang/pull/36823) |
+| `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx` | [#36823](https://github.com/sgl-project/sglang/pull/36823), [#56350](https://github.com/sgl-project/sglang/pull/56350) |
 | `docs/cookbook/autoregressive/Tencent/Hy3.mdx` | [#38691](https://github.com/sgl-project/sglang/pull/38691) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/hy3.mdx` | [#30223](https://github.com/sgl-project/sglang/pull/30223) |
-| `docs/src/snippets/autoregressive/hunyuan3-preview-deployment.jsx` | 未匹配到收录的 PR |
 | `docs/src/snippets/configs/tencent/hy3-benchmarks.jsx` | [#38691](https://github.com/sgl-project/sglang/pull/38691) |
+| `docs/src/snippets/configs/tencent/hy3-preview.jsx` | [#56350](https://github.com/sgl-project/sglang/pull/56350) |
 | `docs/src/snippets/configs/tencent/hy3.jsx` | [#38691](https://github.com/sgl-project/sglang/pull/38691) |
 | `python/sglang/cli/_commands/tencent--Hy3-FP8.json` | 未匹配到收录的 PR |
 | `python/sglang/cli/_commands/tencent--Hy3.json` | 未匹配到收录的 PR |
@@ -17,10 +17,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 4
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 5
 - 原文档显式引用补充 PR 数: 2
-- 当前文档总 PR 数: 6
+- 当前文档总 PR 数: 7
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -34,6 +34,7 @@
 | 2026-08-11 | [#30223](https://github.com/sgl-project/sglang/pull/30223) | merged | Add Hunyuan3 On Ascend Doc | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/hy3.mdx` |
 | 2026-08-28 | [#36823](https://github.com/sgl-project/sglang/pull/36823) | merged | [Docs] Rename Tencent cookbook page titles to "Hy4 preview" / "Hy3 preview" | `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx` |
 | 2026-12-07 | [#38691](https://github.com/sgl-project/sglang/pull/38691) | merged | [Doc] [NPU] hy3: Add Ascend A3 deployment to the cookbook | `docs/src/snippets/configs/tencent/hy3.jsx`, `docs/src/snippets/configs/tencent/hy3-benchmarks.jsx`, `docs/cookbook/autoregressive/Tencent/Hy3.mdx` |
+| 2026-12-09 | [#56350](https://github.com/sgl-project/sglang/pull/56350) | merged | [Doc] [NPU] Cookbook: Add Ascend recipes for Hy3 Preview and Qwen3 BF16 | `docs/src/snippets/configs/tencent/hy3-preview.jsx`, `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx` |
 
 ## 逐 PR diff 审计卡
 
@@ -246,6 +247,42 @@ diff -- docs/cookbook/autoregressive/Tencent/Hy3.mdx
 - 提取文件（未人工审阅）:
   - docs: `docs/src/snippets/configs/tencent/hy3.jsx` modified +72/-14; `docs/src/snippets/configs/tencent/hy3-benchmarks.jsx` modified +1/-0; `docs/cookbook/autoregressive/Tencent/Hy3.mdx` modified +216/-12
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/configs/tencent/hy3.jsx`, `docs/src/snippets/configs/tencent/hy3-benchmarks.jsx`, `docs/cookbook/autoregressive/Tencent/Hy3.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #56350 - [Doc] [NPU] Cookbook: Add Ascend recipes for Hy3 Preview and Qwen3 BF16
+
+- 链接: https://github.com/sgl-project/sglang/pull/56350
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx`, `docs/src/snippets/configs/tencent/hy3-preview.jsx`；关联提交 `28b19e6e9c34`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+265/-205，可读 patch 558 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/tencent/hy3-preview.jsx` added +141/-0 (141 lines); hunks: -0,0 +1,141；`docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx` modified +52/-2 (54 lines); hunks: -84,9 +84,59 @@ This section provides deployment configurations optimized for...。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/tencent/hy3-preview.jsx` added +141/-0 (141 lines); hunks: -0,0 +1,141
+  - `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx` modified +52/-2 (54 lines); hunks: -84,9 +84,59 @@ This section provides deployment configurations optimized for...
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/configs/tencent/hy3-preview.jsx
+@@ -0,0 +1,141 @@
++const model = "tencent/Hy3-preview";
++const nvidia = [
++  { hw: "h200", tp: 8 },
++  { hw: "b200", tp: 8, blackwell: true },
++  { hw: "b300", tp: 4, blackwell: true },
++  { hw: "gb300", tp: 4, blackwell: true },
+diff -- docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx
+@@ -84,9 +84,59 @@ This section provides deployment configurations optimized for different hardware
+-import { Hunyuan3PreviewDeployment } from '/src/snippets/autoregressive/hunyuan3-preview-deployment.jsx'
++import { Deployment } from "/src/snippets/_deployment.jsx";
++import { config as previewConfig } from "/src/snippets/configs/tencent/hy3-preview.jsx";
+-<Hunyuan3PreviewDeployment />
++<Deployment config={previewConfig} />
++<a id="ascend-setup" />
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/tencent/hy3-preview.jsx` added +141/-0; `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx` modified +52/-2
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/configs/tencent/hy3-preview.jsx`, `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
 ## 补漏结论
 

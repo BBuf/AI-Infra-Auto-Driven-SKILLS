@@ -4,31 +4,32 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/source/deployment-guide/deployment-guide-for-musespark-open-on-trtllm.md` | [#22166](https://github.com/NVIDIA/TensorRT-LLM/pull/22166), [#22498](https://github.com/NVIDIA/TensorRT-LLM/pull/22498), [#23239](https://github.com/NVIDIA/TensorRT-LLM/pull/23239), [#23278](https://github.com/NVIDIA/TensorRT-LLM/pull/23278) |
+| `docs/source/deployment-guide/deployment-guide-for-musespark-open-on-trtllm.md` | [#22166](https://github.com/NVIDIA/TensorRT-LLM/pull/22166), [#22498](https://github.com/NVIDIA/TensorRT-LLM/pull/22498), [#23239](https://github.com/NVIDIA/TensorRT-LLM/pull/23239), [#23278](https://github.com/NVIDIA/TensorRT-LLM/pull/23278), [#23544](https://github.com/NVIDIA/TensorRT-LLM/pull/23544) |
 | `docs/source/deployment-guide/deployment-guide-for-musespark-open-speculative-decoding-on-trtllm.md` | [#22166](https://github.com/NVIDIA/TensorRT-LLM/pull/22166) |
 | `examples/configs/curated/musespark-open-agentic-balanced.yaml` | [#22498](https://github.com/NVIDIA/TensorRT-LLM/pull/22498) |
 | `examples/configs/curated/musespark-open-agentic-max-throughput.yaml` | [#22498](https://github.com/NVIDIA/TensorRT-LLM/pull/22498) |
 | `examples/configs/curated/musespark-open.yaml` | [#22166](https://github.com/NVIDIA/TensorRT-LLM/pull/22166), [#22498](https://github.com/NVIDIA/TensorRT-LLM/pull/22498) |
 | `examples/musespark_open/README.md` | [#22166](https://github.com/NVIDIA/TensorRT-LLM/pull/22166), [#22498](https://github.com/NVIDIA/TensorRT-LLM/pull/22498) |
-| `examples/musespark_open/spec_dflash.yaml` | [#22166](https://github.com/NVIDIA/TensorRT-LLM/pull/22166) |
+| `examples/musespark_open/spec_dflash.yaml` | [#22166](https://github.com/NVIDIA/TensorRT-LLM/pull/22166), [#23544](https://github.com/NVIDIA/TensorRT-LLM/pull/23544) |
 | `tensorrt_llm/_torch/configs/musespark_open.py` | [#20643](https://github.com/NVIDIA/TensorRT-LLM/pull/20643) |
 | `tensorrt_llm/_torch/models/checkpoints/hf/musespark_open_format.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042) |
 | `tensorrt_llm/_torch/models/checkpoints/hf/musespark_open_weight_mapper.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042) |
 | `tensorrt_llm/_torch/models/modeling_musespark_open.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042), [#21356](https://github.com/NVIDIA/TensorRT-LLM/pull/21356), [#21778](https://github.com/NVIDIA/TensorRT-LLM/pull/21778) |
-| `tensorrt_llm/_torch/models/modeling_musespark_open_omni.py` | [#20802](https://github.com/NVIDIA/TensorRT-LLM/pull/20802), [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334) |
+| `tensorrt_llm/_torch/models/modeling_musespark_open_omni.py` | [#20802](https://github.com/NVIDIA/TensorRT-LLM/pull/20802), [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334), [#23544](https://github.com/NVIDIA/TensorRT-LLM/pull/23544) |
 | `tensorrt_llm/_torch/models/musespark_open_audio.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042) |
 | `tensorrt_llm/_torch/models/musespark_open_boundary.py` | [#21356](https://github.com/NVIDIA/TensorRT-LLM/pull/21356) |
 | `tensorrt_llm/_torch/models/musespark_open_finalize_ar.py` | [#21356](https://github.com/NVIDIA/TensorRT-LLM/pull/21356) |
 | `tensorrt_llm/_torch/models/musespark_open_kernels.py` | [#21356](https://github.com/NVIDIA/TensorRT-LLM/pull/21356) |
-| `tensorrt_llm/_torch/models/musespark_open_vision.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042) |
+| `tensorrt_llm/_torch/models/musespark_open_vision.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042), [#23544](https://github.com/NVIDIA/TensorRT-LLM/pull/23544) |
 | `tensorrt_llm/_torch/models/musespark_open_vision_processing.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042) |
 | `tensorrt_llm/llmapi/reasoning/musespark.py` | [#21049](https://github.com/NVIDIA/TensorRT-LLM/pull/21049) |
-| `tensorrt_llm/serve/extensions/musespark.py` | [#21049](https://github.com/NVIDIA/TensorRT-LLM/pull/21049) |
+| `tensorrt_llm/serve/extensions/musespark.py` | [#21049](https://github.com/NVIDIA/TensorRT-LLM/pull/21049), [#22954](https://github.com/NVIDIA/TensorRT-LLM/pull/22954) |
 | `tensorrt_llm/serve/tool_parser/musespark_parser.py` | [#21049](https://github.com/NVIDIA/TensorRT-LLM/pull/21049), [#22711](https://github.com/NVIDIA/TensorRT-LLM/pull/22711) |
 | `tests/integration/defs/accuracy/test_musespark_open.py` | [#22167](https://github.com/NVIDIA/TensorRT-LLM/pull/22167), [#23239](https://github.com/NVIDIA/TensorRT-LLM/pull/23239) |
+| `tests/integration/defs/stress_test/disaggregated/configs/muse_spark_open_1p1d_tp4_ep4.yaml` | [#23635](https://github.com/NVIDIA/TensorRT-LLM/pull/23635) |
 | `tests/unittest/_torch/modeling/test_modeling_musespark_open.py` | [#20711](https://github.com/NVIDIA/TensorRT-LLM/pull/20711), [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042), [#21356](https://github.com/NVIDIA/TensorRT-LLM/pull/21356) |
 | `tests/unittest/_torch/modeling/test_modeling_musespark_open_preprocess.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042), [#22167](https://github.com/NVIDIA/TensorRT-LLM/pull/22167) |
-| `tests/unittest/_torch/modeling/test_modeling_musespark_open_vision.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042) |
+| `tests/unittest/_torch/modeling/test_modeling_musespark_open_vision.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042), [#23544](https://github.com/NVIDIA/TensorRT-LLM/pull/23544) |
 | `tests/unittest/_torch/modeling/test_musespark_open_allreduce_strategy.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042) |
 | `tests/unittest/_torch/modeling/test_musespark_open_boundary_fusion.py` | [#21356](https://github.com/NVIDIA/TensorRT-LLM/pull/21356) |
 | `tests/unittest/_torch/modeling/test_musespark_open_cluster_boundary.py` | [#21356](https://github.com/NVIDIA/TensorRT-LLM/pull/21356) |
@@ -49,7 +50,7 @@
 | `tests/unittest/_torch/modeling/test_musespark_open_nvtx_ranges.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042) |
 | `tests/unittest/_torch/modeling/test_musespark_open_omni_audio.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042), [#22167](https://github.com/NVIDIA/TensorRT-LLM/pull/22167) |
 | `tests/unittest/_torch/modeling/test_musespark_open_omni_merge.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042), [#22167](https://github.com/NVIDIA/TensorRT-LLM/pull/22167) |
-| `tests/unittest/_torch/modeling/test_musespark_open_omni_textpath.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042), [#22167](https://github.com/NVIDIA/TensorRT-LLM/pull/22167), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334) |
+| `tests/unittest/_torch/modeling/test_musespark_open_omni_textpath.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042), [#22167](https://github.com/NVIDIA/TensorRT-LLM/pull/22167), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334), [#23544](https://github.com/NVIDIA/TensorRT-LLM/pull/23544) |
 | `tests/unittest/_torch/modeling/test_musespark_open_omni_weights.py` | [#21042](https://github.com/NVIDIA/TensorRT-LLM/pull/21042) |
 | `tests/unittest/_torch/modeling/test_musespark_open_pre_expert_quant.py` | [#21356](https://github.com/NVIDIA/TensorRT-LLM/pull/21356) |
 | `tests/unittest/_torch/modeling/test_musespark_open_router_projection.py` | [#21356](https://github.com/NVIDIA/TensorRT-LLM/pull/21356) |
@@ -63,10 +64,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc) on 2026-12-08
-- Git-traced PRs: 17
+- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
+- Git-traced PRs: 20
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 17
+- Total PRs in this document: 20
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -91,6 +92,9 @@
 | 2026-12-01 | [#22167](https://github.com/NVIDIA/TensorRT-LLM/pull/22167) | merged | [TRTLLM-17160][test] Run Muse Spark Open's accuracy gate and four-rank MoE tests on GB300 | `tests/unittest/_torch/modeling/test_musespark_open_omni_audio.py`, `tests/integration/defs/accuracy/test_musespark_open.py`, `tests/unittest/_torch/modeling/test_musespark_open_moe_tp.py` |
 | 2026-12-04 | [#23278](https://github.com/NVIDIA/TensorRT-LLM/pull/23278) | merged | [https://nvbugs/7185580][fix] Keep default NCCL graphUsageMode in getComm to allow graph/eager mixing | `docs/source/deployment-guide/deployment-guide-for-musespark-open-on-trtllm.md`, `cpp/tensorrt_llm/common/ncclCommUtils.cpp` |
 | 2026-12-04 | [#23239](https://github.com/NVIDIA/TensorRT-LLM/pull/23239) | merged | [TRTLLM-17165][doc] Muse Spark Open: B200 (SM100) results and limits | `docs/source/deployment-guide/deployment-guide-for-musespark-open-on-trtllm.md`, `tests/integration/defs/accuracy/test_musespark_open.py` |
+| 2026-12-11 | [#22954](https://github.com/NVIDIA/TensorRT-LLM/pull/22954) | merged | [TRTLLM-18260][feat] Serve the System One and OpenAI Decisions text APIs | `tensorrt_llm/serve/extensions/musespark.py` |
+| 2026-12-11 | [#23635](https://github.com/NVIDIA/TensorRT-LLM/pull/23635) | merged | [TRTLLM-18344][test] Add Muse Spark Open two-node stress coverage | `tests/integration/defs/stress_test/disaggregated/configs/muse_spark_open_1p1d_tp4_ep4.yaml` |
+| 2026-12-11 | [#23544](https://github.com/NVIDIA/TensorRT-LLM/pull/23544) | merged | [TRTLLM-17994][fix] Muse Spark Open: pass the drafter's inputs through the multimodal wrapper and opt into breakable prefill graphs | `tensorrt_llm/_torch/models/modeling_musespark_open_omni.py`, `tensorrt_llm/_torch/models/musespark_open_vision.py`, `tests/unittest/_torch/modeling/test_musespark_open_omni_textpath.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -748,6 +752,100 @@ diff -- tests/integration/defs/accuracy/test_musespark_open.py
   - docs: `docs/source/deployment-guide/deployment-guide-for-musespark-open-on-trtllm.md` modified +12/-7
   - tests: `tests/integration/defs/accuracy/test_musespark_open.py` modified +5/-3
 - Risk and verification: The selected diff files include tests in `tests/integration/defs/accuracy/test_musespark_open.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #22954 - [TRTLLM-18260][feat] Serve the System One and OpenAI Decisions text APIs
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/22954
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/serve/extensions/musespark.py`; associated commits `c5cb2c5b2ebb`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 30 files, +5774/-29, 6107 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/serve/extensions/musespark.py` modified +4/-0 (4 lines); hunks: -70,6 +70,10 @@ class MuseSparkServingExtension(ServingExtension):; symbols: MuseSparkServingExtension, normalize_reasoning_effort, decision_unavailable_reason, apply_chat_extensions, touching `MuseSparkServingExtension, normalize_reasoning_effort, decision_unavailable_reason`.
+- Code diff details:
+  - `tensorrt_llm/serve/extensions/musespark.py` modified +4/-0 (4 lines); hunks: -70,6 +70,10 @@ class MuseSparkServingExtension(ServingExtension):; symbols: MuseSparkServingExtension, normalize_reasoning_effort, decision_unavailable_reason, apply_chat_extensions
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/serve/extensions/musespark.py
+@@ -70,6 +70,10 @@ class MuseSparkServingExtension(ServingExtension):
++    def decision_unavailable_reason(self) -> Optional[str]:
++        """Muse Spark always opens a recipient/reasoning header before the answer."""
++        return "Muse Spark emits reasoning and recipient headers before the answer token"
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/serve/extensions/musespark.py` modified +4/-0
+- Risk and verification: Runtime changes concentrate in `tensorrt_llm/serve/extensions/musespark.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #23635 - [TRTLLM-18344][test] Add Muse Spark Open two-node stress coverage
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23635
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/integration/defs/stress_test/disaggregated/configs/muse_spark_open_1p1d_tp4_ep4.yaml`; associated commits `24bc9de94656`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +149/-16, 258 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/integration/defs/stress_test/disaggregated/configs/muse_spark_open_1p1d_tp4_ep4.yaml` added +86/-0 (86 lines); hunks: -0,0 +1,86.
+- Code diff details:
+  - `tests/integration/defs/stress_test/disaggregated/configs/muse_spark_open_1p1d_tp4_ep4.yaml` added +86/-0 (86 lines); hunks: -0,0 +1,86
+- Key code excerpts:
+
+```diff
+diff -- tests/integration/defs/stress_test/disaggregated/configs/muse_spark_open_1p1d_tp4_ep4.yaml
+@@ -0,0 +1,86 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++model: Muse-Spark-Open-816B-A42B-NVFP4
++timeouts:
++  case: 21600
++  cleanup: 600
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/integration/defs/stress_test/disaggregated/configs/muse_spark_open_1p1d_tp4_ep4.yaml` added +86/-0
+- Risk and verification: The selected diff files include tests in `tests/integration/defs/stress_test/disaggregated/configs/muse_spark_open_1p1d_tp4_ep4.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23544 - [TRTLLM-17994][fix] Muse Spark Open: pass the drafter's inputs through the multimodal wrapper and opt into breakable prefill graphs
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23544
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/source/deployment-guide/deployment-guide-for-musespark-open-on-trtllm.md`, `examples/musespark_open/spec_dflash.yaml`, `tensorrt_llm/_torch/models/modeling_musespark_open_omni.py`, `tensorrt_llm/_torch/models/musespark_open_vision.py`, `tests/unittest/_torch/modeling/test_modeling_musespark_open_vision.py` and 6 files; associated commits `6ff49592bb16`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +215/-17, 373 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/models/modeling_musespark_open_omni.py` modified +25/-7 (32 lines); hunks: -1135,8 +1135,17 @@ class MuseSparkForConditionalGeneration(MultimodalModelMi...; -1298,16 +1307,25 @@ def get_language_model_extra_forward_kwargs(; symbols: MuseSparkForConditionalGeneration, get_language_model_extra_forward_kwargs, load_weights, touching `MuseSparkForConditionalGeneration, get_language_model_extra_forward_kwargs, load_weights`; `tensorrt_llm/_torch/models/musespark_open_vision.py` modified +4/-0 (4 lines); hunks: -357,6 +357,10 @@ def __init__(; symbols: __init__, forward, touching `__init__, forward`; `tests/unittest/_torch/modeling/test_musespark_open_omni_textpath.py` modified +94/-6 (100 lines); hunks: -1340,39 +1340,89 @@ def test_the_merge_hooks_are_the_raw_embedding_and_the_e...; -1391,6 +1441,44 @@ def test_the_mixins_opt_in_features_stay_off():; symbols: test_the_merge_hooks_are_the_raw_embedding_and_the_embed_carrying_ids, test_spec_metadata_and_lora_params_reach_the_decoder, test_speculative_decoding_and_lora_arguments_reach_the_decoder, test_a_media_step_passes_the_prompt_ids_beside_the_merged_embeddings, touching `test_the_merge_hooks_are_the_raw_embedding_and_the_embed_carrying_ids, test_spec_metadata_and_lora_params_reach_the_decoder, test_speculative_decoding_and_lora_arguments_reach_the_decoder`; `docs/source/deployment-guide/deployment-guide-for-musespark-open-on-trtllm.md` modified +43/-3 (46 lines); hunks: -196,9 +196,22 @@ speculative_config:; -244,7 +257,7 @@ Compared with the recommended settings above:.
+- Code diff details:
+  - `tensorrt_llm/_torch/models/modeling_musespark_open_omni.py` modified +25/-7 (32 lines); hunks: -1135,8 +1135,17 @@ class MuseSparkForConditionalGeneration(MultimodalModelMi...; -1298,16 +1307,25 @@ def get_language_model_extra_forward_kwargs(; symbols: MuseSparkForConditionalGeneration, get_language_model_extra_forward_kwargs, load_weights
+  - `tensorrt_llm/_torch/models/musespark_open_vision.py` modified +4/-0 (4 lines); hunks: -357,6 +357,10 @@ def __init__(; symbols: __init__, forward
+  - `tests/unittest/_torch/modeling/test_musespark_open_omni_textpath.py` modified +94/-6 (100 lines); hunks: -1340,39 +1340,89 @@ def test_the_merge_hooks_are_the_raw_embedding_and_the_e...; -1391,6 +1441,44 @@ def test_the_mixins_opt_in_features_stay_off():; symbols: test_the_merge_hooks_are_the_raw_embedding_and_the_embed_carrying_ids, test_spec_metadata_and_lora_params_reach_the_decoder, test_speculative_decoding_and_lora_arguments_reach_the_decoder, test_a_media_step_passes_the_prompt_ids_beside_the_merged_embeddings
+  - `docs/source/deployment-guide/deployment-guide-for-musespark-open-on-trtllm.md` modified +43/-3 (46 lines); hunks: -196,9 +196,22 @@ speculative_config:; -244,7 +257,7 @@ Compared with the recommended settings above:
+  - `tests/unittest/_torch/modeling/test_modeling_musespark_open_vision.py` modified +37/-0 (37 lines); hunks: -22,6 +22,7; -952,3 +953,39 @@ def recording_create(backend_name, *args, **kwargs):; symbols: recording_create, TestLayerRegistry, test_the_breakable_prefill_registry_check_accepts_the_tower
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_musespark_open_omni.py
+@@ -1135,8 +1135,17 @@ class MuseSparkForConditionalGeneration(MultimodalModelMixin, PreTrainedModel):
++    Breakable prefill CUDA graphs replay text and media steps through one
++    captured decoder body: the mixin's default
++    `prepare_breakable_cuda_graph_inputs` stages `inputs_embeds`, which is
++    the only per-step body input the decoder reads (no M-RoPE). The towers
++    run outside the graph with their own attention metadata, so their
++    attention layers stay out of the decoder's layer registry.
+diff -- tensorrt_llm/_torch/models/musespark_open_vision.py
+@@ -357,6 +357,10 @@ def __init__(
++            # The tower runs with its own metadata. A registered layer would
++            # take the custom-op path under torch.compile or a breakable CUDA
++            # graph, which runs it with the decoder's metadata.
++            register_to_config=False,
+diff -- tests/unittest/_torch/modeling/test_musespark_open_omni_textpath.py
+@@ -1340,39 +1340,89 @@ def test_the_merge_hooks_are_the_raw_embedding_and_the_embed_carrying_ids():
+-def test_spec_metadata_and_lora_params_reach_the_decoder():
++def test_speculative_decoding_and_lora_arguments_reach_the_decoder():
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/models/modeling_musespark_open_omni.py` modified +25/-7; `tensorrt_llm/_torch/models/musespark_open_vision.py` modified +4/-0
+  - tests: `tests/unittest/_torch/modeling/test_musespark_open_omni_textpath.py` modified +94/-6; `tests/unittest/_torch/modeling/test_modeling_musespark_open_vision.py` modified +37/-0
+  - docs: `docs/source/deployment-guide/deployment-guide-for-musespark-open-on-trtllm.md` modified +43/-3; `examples/musespark_open/spec_dflash.yaml` modified +6/-0
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling/test_musespark_open_omni_textpath.py`, `tests/unittest/_torch/modeling/test_modeling_musespark_open_vision.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

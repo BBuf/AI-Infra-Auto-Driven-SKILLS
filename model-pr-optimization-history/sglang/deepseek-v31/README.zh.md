@@ -37,11 +37,12 @@
 | `test/manual/test_deepseek_v31.py` | 未匹配到收录的 PR |
 | `test/registered/amd/accuracy/mi30x/test_deepseek_v31_eval_amd.py` | 未匹配到收录的 PR |
 | `test/registered/amd/perf/mi30x/test_deepseek_v31_perf.py` | 未匹配到收录的 PR |
+| `test/registered/unit/npu/modules/test_npu_deepseek_v2_attention_mla.py` | 未匹配到收录的 PR |
 | `test/registered/xpu/llm_models/test_xpu_deepseek_v2_lite_chat_fp8_gsm8k_eval.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
 - git 追溯 PR 数: 7
 - 原文档显式引用补充 PR 数: 100
 - 当前文档总 PR 数: 107

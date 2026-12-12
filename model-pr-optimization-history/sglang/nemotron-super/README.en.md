@@ -28,11 +28,14 @@
 | `python/sglang/srt/arg_groups/model_overrides/nemotron35_reranker.py` | [#47340](https://github.com/sgl-project/sglang/pull/47340) |
 | `python/sglang/srt/arg_groups/model_overrides/nemotron3_embedding.py` | [#45885](https://github.com/sgl-project/sglang/pull/45885) |
 | `python/sglang/srt/arg_groups/model_overrides/nemotron_h.py` | [#35599](https://github.com/sgl-project/sglang/pull/35599), [#43685](https://github.com/sgl-project/sglang/pull/43685), [#44750](https://github.com/sgl-project/sglang/pull/44750), [#48089](https://github.com/sgl-project/sglang/pull/48089), [#50021](https://github.com/sgl-project/sglang/pull/50021) |
+| `python/sglang/srt/arg_groups/nemotron_shortcut_hook.py` | [#52276](https://github.com/sgl-project/sglang/pull/52276) |
 | `python/sglang/srt/configs/jet_nemotron.py` | [#12448](https://github.com/sgl-project/sglang/pull/12448) |
 | `python/sglang/srt/configs/nano_nemotron_vl.py` | [#12277](https://github.com/sgl-project/sglang/pull/12277), [#23568](https://github.com/sgl-project/sglang/pull/23568), [#23857](https://github.com/sgl-project/sglang/pull/23857), [#25023](https://github.com/sgl-project/sglang/pull/25023), [#35599](https://github.com/sgl-project/sglang/pull/35599), [#39798](https://github.com/sgl-project/sglang/pull/39798), [#44487](https://github.com/sgl-project/sglang/pull/44487), [#47458](https://github.com/sgl-project/sglang/pull/47458) |
 | `python/sglang/srt/configs/nemotron35_reranker.py` | [#47340](https://github.com/sgl-project/sglang/pull/47340) |
-| `python/sglang/srt/configs/nemotron_h.py` | [#10909](https://github.com/sgl-project/sglang/pull/10909), [#12690](https://github.com/sgl-project/sglang/pull/12690), [#16227](https://github.com/sgl-project/sglang/pull/16227), [#19950](https://github.com/sgl-project/sglang/pull/19950), [#20458](https://github.com/sgl-project/sglang/pull/20458), [#24429](https://github.com/sgl-project/sglang/pull/24429), [#47458](https://github.com/sgl-project/sglang/pull/47458) |
+| `python/sglang/srt/configs/nemotron_h.py` | [#10909](https://github.com/sgl-project/sglang/pull/10909), [#12690](https://github.com/sgl-project/sglang/pull/12690), [#16227](https://github.com/sgl-project/sglang/pull/16227), [#19950](https://github.com/sgl-project/sglang/pull/19950), [#20458](https://github.com/sgl-project/sglang/pull/20458), [#24429](https://github.com/sgl-project/sglang/pull/24429), [#47458](https://github.com/sgl-project/sglang/pull/47458), [#53205](https://github.com/sgl-project/sglang/pull/53205) |
+| `python/sglang/srt/configs/nemotron_shortcut.py` | [#52276](https://github.com/sgl-project/sglang/pull/52276) |
 | `python/sglang/srt/dllm/algorithm/nemotron_fast_diffuser.py` | [#48943](https://github.com/sgl-project/sglang/pull/48943) |
+| `python/sglang/srt/entrypoints/systemone/nemotron_packing.py` | [#51732](https://github.com/sgl-project/sglang/pull/51732) |
 | `python/sglang/srt/models/jet_nemotron.py` | [#12448](https://github.com/sgl-project/sglang/pull/12448), [#42306](https://github.com/sgl-project/sglang/pull/42306) |
 | `python/sglang/srt/models/nano_nemotron_vl.py` | [#12277](https://github.com/sgl-project/sglang/pull/12277), [#14051](https://github.com/sgl-project/sglang/pull/14051), [#23568](https://github.com/sgl-project/sglang/pull/23568), [#23857](https://github.com/sgl-project/sglang/pull/23857), [#25023](https://github.com/sgl-project/sglang/pull/25023), [#35599](https://github.com/sgl-project/sglang/pull/35599), [#39798](https://github.com/sgl-project/sglang/pull/39798), [#42933](https://github.com/sgl-project/sglang/pull/42933), [#43685](https://github.com/sgl-project/sglang/pull/43685), [#44518](https://github.com/sgl-project/sglang/pull/44518), [#44581](https://github.com/sgl-project/sglang/pull/44581) |
 | `python/sglang/srt/models/nemotron3_embedding.py` | [#45885](https://github.com/sgl-project/sglang/pull/45885) |
@@ -42,9 +45,13 @@
 | `python/sglang/srt/models/nemotron_h_utils.py` | [#24955](https://github.com/sgl-project/sglang/pull/24955), [#28102](https://github.com/sgl-project/sglang/pull/28102), [#28309](https://github.com/sgl-project/sglang/pull/28309), [#28346](https://github.com/sgl-project/sglang/pull/28346), [#40867](https://github.com/sgl-project/sglang/pull/40867), [#41430](https://github.com/sgl-project/sglang/pull/41430) |
 | `python/sglang/srt/models/nemotron_nas.py` | [#9067](https://github.com/sgl-project/sglang/pull/9067), [#42308](https://github.com/sgl-project/sglang/pull/42308) |
 | `python/sglang/srt/models/nemotron_parse.py` | [#47500](https://github.com/sgl-project/sglang/pull/47500) |
+| `python/sglang/srt/models/nemotron_shortcut.py` | [#52276](https://github.com/sgl-project/sglang/pull/52276) |
+| `python/sglang/srt/models/nemotron_shortcut_mtp.py` | [#52276](https://github.com/sgl-project/sglang/pull/52276) |
+| `python/sglang/srt/models/nemotron_shortcut_vision.py` | [#52276](https://github.com/sgl-project/sglang/pull/52276) |
 | `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py` | [#12277](https://github.com/sgl-project/sglang/pull/12277), [#14051](https://github.com/sgl-project/sglang/pull/14051), [#23568](https://github.com/sgl-project/sglang/pull/23568), [#23857](https://github.com/sgl-project/sglang/pull/23857), [#27115](https://github.com/sgl-project/sglang/pull/27115), [#35599](https://github.com/sgl-project/sglang/pull/35599), [#42933](https://github.com/sgl-project/sglang/pull/42933), [#44184](https://github.com/sgl-project/sglang/pull/44184), [#53181](https://github.com/sgl-project/sglang/pull/53181), [#53182](https://github.com/sgl-project/sglang/pull/53182), [#53183](https://github.com/sgl-project/sglang/pull/53183) |
 | `python/sglang/srt/multimodal/processors/nemotron35_reranker.py` | [#47340](https://github.com/sgl-project/sglang/pull/47340) |
 | `python/sglang/srt/multimodal/processors/nemotron_parse.py` | [#47500](https://github.com/sgl-project/sglang/pull/47500) |
+| `python/sglang/srt/multimodal/processors/nemotron_shortcut.py` | [#52276](https://github.com/sgl-project/sglang/pull/52276) |
 | `python/sglang/srt/parser/nemotron_parse_chat_template.py` | [#47500](https://github.com/sgl-project/sglang/pull/47500) |
 | `test/manual/models/test_nvidia_nemotron_nano_v2.py` | no retained PR matched this path |
 | `test/manual/models/test_nvidia_nemotron_nano_v2_vl.py` | no retained PR matched this path |
@@ -61,6 +68,11 @@
 | `test/registered/unit/models/test_nemotron_h_shared_add.py` | [#30430](https://github.com/sgl-project/sglang/pull/30430) |
 | `test/registered/unit/models/test_nemotron_h_weight_loading.py` | [#24434](https://github.com/sgl-project/sglang/pull/24434), [#26522](https://github.com/sgl-project/sglang/pull/26522), [#30456](https://github.com/sgl-project/sglang/pull/30456), [#35599](https://github.com/sgl-project/sglang/pull/35599) |
 | `test/registered/unit/models/test_nemotron_parse.py` | [#47500](https://github.com/sgl-project/sglang/pull/47500) |
+| `test/registered/unit/models/test_nemotron_shortcut_backends.py` | [#52276](https://github.com/sgl-project/sglang/pull/52276) |
+| `test/registered/unit/models/test_nemotron_shortcut_gdp_kernels.py` | [#52276](https://github.com/sgl-project/sglang/pull/52276) |
+| `test/registered/unit/models/test_nemotron_shortcut_model.py` | [#52276](https://github.com/sgl-project/sglang/pull/52276) |
+| `test/registered/unit/models/test_nemotron_shortcut_mxfp8_moe.py` | [#52276](https://github.com/sgl-project/sglang/pull/52276) |
+| `test/registered/unit/models/test_nemotron_shortcut_sdsa_kernels.py` | [#52276](https://github.com/sgl-project/sglang/pull/52276) |
 | `test/registered/unit/multimodal/processors/test_nano_nemotron_vl.py` | [#27115](https://github.com/sgl-project/sglang/pull/27115) |
 | `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` | [#27115](https://github.com/sgl-project/sglang/pull/27115), [#35599](https://github.com/sgl-project/sglang/pull/35599), [#42933](https://github.com/sgl-project/sglang/pull/42933), [#44184](https://github.com/sgl-project/sglang/pull/44184), [#44581](https://github.com/sgl-project/sglang/pull/44581), [#53181](https://github.com/sgl-project/sglang/pull/53181), [#53182](https://github.com/sgl-project/sglang/pull/53182), [#53183](https://github.com/sgl-project/sglang/pull/53183) |
 | `test/registered/unit/parser/test_nemotron_parse_chat_template.py` | [#47500](https://github.com/sgl-project/sglang/pull/47500) |
@@ -69,10 +81,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 75
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 78
 - Extra PRs preserved from existing docs: 39
-- Total PRs in this document: 114
+- Total PRs in this document: 117
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -194,6 +206,9 @@
 | 2026-12-05 | [#47340](https://github.com/sgl-project/sglang/pull/47340) | merged | [Feat] mistral3: Support Nemotron 3.5 Rerank multimodal reranking | `test/registered/e2e/models/test_nemotron35_rerank.py`, `test/registered/unit/configs/test_nemotron35_reranker.py`, `python/sglang/srt/configs/nemotron35_reranker.py` |
 | 2026-12-07 | [#27115](https://github.com/sgl-project/sglang/pull/27115) | merged | [Feat] multimodal: Make Nano-Nemotron VL video sampling configurable | `test/registered/unit/multimodal/processors/test_nano_nemotron_vl.py`, `python/sglang/srt/multimodal/processors/nano_nemotron_vl.py`, `test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py` |
 | 2026-12-07 | [#53630](https://github.com/sgl-project/sglang/pull/53630) | merged | [Fix] jet-nemotron: Update the linear-attention state in place under unified memory | `test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py`, `python/sglang/kernels/ops/attention/fla/fused_recurrent.py` |
+| 2026-12-08 | [#53205](https://github.com/sgl-project/sglang/pull/53205) | merged | [Feat] nemotron_h: Add ReplaySSM spec verify for Mamba2 layers on FlashInfer | `python/sglang/srt/configs/nemotron_h.py` |
+| 2026-12-12 | [#52276](https://github.com/sgl-project/sglang/pull/52276) | merged | [Feat] nemotron_shortcut: Support Nemotron Shortcut models | `python/sglang/srt/models/nemotron_shortcut.py`, `test/registered/unit/models/test_nemotron_shortcut_model.py`, `test/registered/unit/models/test_nemotron_shortcut_backends.py` |
+| 2026-12-12 | [#51732](https://github.com/sgl-project/sglang/pull/51732) | merged | [Feat] nemotron-decision: Add shared-state packing | `python/sglang/srt/entrypoints/systemone/nemotron_packing.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -3985,6 +4000,101 @@ Jet-Nemotron's linear attention passes its recurrent pool and batch slot indices
 ```
 
 The fused update preserves the slot stride. Its wrapper rejects an unpacked slot when the pool will be written and allows a contiguous copy for read-only use. The scratch buffer must be contiguous. The chunked and recurrent paths share the packed-slot predicate. Upstream tested unequal-length prefill followed by single-token decode in three sparse slots. It compared outputs and states with a contiguous pool and checked every byte outside the written rows. The authors report 18 passes and 34 skips for the fused test file on B300. They did not run end-to-end generation in both memory modes. [Layout guard](https://github.com/sgl-project/sglang/blob/52dd39189390e7ec1ea0cef229a1eac27e11fe31/python/sglang/kernels/ops/attention/fla/fused_recurrent.py#L1279-L1298) · [Full diff, 258 lines in four files, +176/−11](https://github.com/sgl-project/sglang/pull/53630/files) · [Upstream test scope](https://github.com/sgl-project/sglang/pull/53630).
+
+### PR #53205 - [Feat] nemotron_h: Add ReplaySSM spec verify for Mamba2 layers on FlashInfer
+
+- Link: https://github.com/sgl-project/sglang/pull/53205
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/configs/nemotron_h.py`; associated commits `c9ea3c90a74a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 23 files, +876/-41, 1248 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/configs/nemotron_h.py` modified +4/-1 (5 lines); hunks: -454,7 +454,10 @@ def mamba2_cache_params(self) -> Mamba2CacheParams:; symbols: mamba2_cache_params, touching `mamba2_cache_params`.
+- Code diff details:
+  - `python/sglang/srt/configs/nemotron_h.py` modified +4/-1 (5 lines); hunks: -454,7 +454,10 @@ def mamba2_cache_params(self) -> Mamba2CacheParams:; symbols: mamba2_cache_params
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/configs/nemotron_h.py
+@@ -454,7 +454,10 @@ def mamba2_cache_params(self) -> Mamba2CacheParams:
+-            shape=shape, layers=self.mamba_layer_ids, dtype=mamba2_state_dtype(self)
++            shape=shape,
++            layers=self.mamba_layer_ids,
++            dtype=mamba2_state_dtype(self),
++            is_mamba2_ssd=True,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/configs/nemotron_h.py` modified +4/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/configs/nemotron_h.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #52276 - [Feat] nemotron_shortcut: Support Nemotron Shortcut models
+
+- Link: https://github.com/sgl-project/sglang/pull/52276
+- Status/date: merged / 2026-12-12
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/arg_groups/nemotron_shortcut_hook.py`, `python/sglang/srt/configs/nemotron_shortcut.py`, `python/sglang/srt/models/nemotron_shortcut.py`, `python/sglang/srt/models/nemotron_shortcut_mtp.py`, `python/sglang/srt/models/nemotron_shortcut_vision.py` and 11 files; associated commits `f74f942098d8`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 31 files, +4233/-20, 4510 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/nemotron_shortcut.py` added +1055/-0 (1055 lines); hunks: -0,0 +1,1055; symbols: clamped_relu2, _split_streams, NemotronShortcutWideResidualRead, __init__, touching `clamped_relu2, _split_streams, NemotronShortcutWideResidualRead`; `test/registered/unit/models/test_nemotron_shortcut_model.py` added +450/-0 (450 lines); hunks: -0,0 +1,450; symbols: _TextConfig, _Config, _text_config, _config, touching `_TextConfig, _Config, _text_config`; `test/registered/unit/models/test_nemotron_shortcut_backends.py` added +322/-0 (322 lines); hunks: -0,0 +1,322; symbols: _check_backend, TestExpertActivation, test_clamp_limit_selects_clamped_relu2, test_only_runners_with_the_soft_clamp_are_accepted, touching `_check_backend, TestExpertActivation, test_clamp_limit_selects_clamped_relu2`; `python/sglang/srt/configs/nemotron_shortcut.py` added +201/-0 (201 lines); hunks: -0,0 +1,201; symbols: check_supported_text_config, is_nemotron_shortcut_text_config, gdp_value_dim, gdp_key_dim, touching `check_supported_text_config, is_nemotron_shortcut_text_config, gdp_value_dim`.
+- Code diff details:
+  - `python/sglang/srt/models/nemotron_shortcut.py` added +1055/-0 (1055 lines); hunks: -0,0 +1,1055; symbols: clamped_relu2, _split_streams, NemotronShortcutWideResidualRead, __init__
+  - `test/registered/unit/models/test_nemotron_shortcut_model.py` added +450/-0 (450 lines); hunks: -0,0 +1,450; symbols: _TextConfig, _Config, _text_config, _config
+  - `test/registered/unit/models/test_nemotron_shortcut_backends.py` added +322/-0 (322 lines); hunks: -0,0 +1,322; symbols: _check_backend, TestExpertActivation, test_clamp_limit_selects_clamped_relu2, test_only_runners_with_the_soft_clamp_are_accepted
+  - `python/sglang/srt/configs/nemotron_shortcut.py` added +201/-0 (201 lines); hunks: -0,0 +1,201; symbols: check_supported_text_config, is_nemotron_shortcut_text_config, gdp_value_dim, gdp_key_dim
+  - `python/sglang/srt/models/nemotron_shortcut_mtp.py` added +195/-0 (195 lines); hunks: -0,0 +1,195; symbols: NemotronShortcutMTPLayer, __init__, forward, NemotronShortcutForCausalLMMTP
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/nemotron_shortcut.py
+@@ -0,0 +1,1055 @@
++# Copyright 2026 SGLang Team
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
++#
++#     http://www.apache.org/licenses/LICENSE-2.0
+diff -- test/registered/unit/models/test_nemotron_shortcut_model.py
+@@ -0,0 +1,450 @@
++"""Nemotron Shortcut's model setup on CPU: the hybrid layout and supported
++settings read from the checkpoint's config, tensor-parallel GDP sharding, GDP
++state snapshots for the radix cache, and the processor's image-token rows."""
++import unittest
++from types import SimpleNamespace
++from unittest.mock import patch
+diff -- test/registered/unit/models/test_nemotron_shortcut_backends.py
+@@ -0,0 +1,322 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/nemotron_shortcut.py` added +1055/-0; `python/sglang/srt/configs/nemotron_shortcut.py` added +201/-0; `python/sglang/srt/models/nemotron_shortcut_mtp.py` added +195/-0
+  - tests: `test/registered/unit/models/test_nemotron_shortcut_model.py` added +450/-0; `test/registered/unit/models/test_nemotron_shortcut_backends.py` added +322/-0; `test/registered/unit/models/test_nemotron_shortcut_gdp_kernels.py` added +191/-0; `test/registered/unit/models/test_nemotron_shortcut_sdsa_kernels.py` added +135/-0; `test/registered/unit/models/test_nemotron_shortcut_mxfp8_moe.py` added +118/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_nemotron_shortcut_model.py`, `test/registered/unit/models/test_nemotron_shortcut_backends.py`, `test/registered/unit/models/test_nemotron_shortcut_gdp_kernels.py`, `test/registered/unit/models/test_nemotron_shortcut_sdsa_kernels.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #51732 - [Feat] nemotron-decision: Add shared-state packing
+
+- Link: https://github.com/sgl-project/sglang/pull/51732
+- Status/date: merged / 2026-12-12
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/entrypoints/systemone/nemotron_packing.py`; associated commits `9583316f64cd`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 26 files, +1969/-68, 2483 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/entrypoints/systemone/nemotron_packing.py` added +87/-0 (87 lines); hunks: -0,0 +1,87; symbols: pack_decision_prompts, score_packed_decisions, touching `pack_decision_prompts, score_packed_decisions`.
+- Code diff details:
+  - `python/sglang/srt/entrypoints/systemone/nemotron_packing.py` added +87/-0 (87 lines); hunks: -0,0 +1,87; symbols: pack_decision_prompts, score_packed_decisions
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/entrypoints/systemone/nemotron_packing.py
+@@ -0,0 +1,87 @@
++# Copyright 2026 SGLang Team
++# Licensed under the Apache License, Version 2.0.
++"""Shared-state scoring for Nemotron Decision requests."""
++import math
++from sglang.srt.layers.joint_schema_head import max_joint_prompt_tokens
++from sglang.srt.managers.io_struct import GenerateReqInput
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/entrypoints/systemone/nemotron_packing.py` added +87/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/entrypoints/systemone/nemotron_packing.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

@@ -13,7 +13,7 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [8573652c428e](https://github.com/lightseekorg/tokenspeed/commit/8573652c428e41d8c5c735fe502534092c20108c)（2026-12-08）
+- Git 时间线核对至 [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c)（2026-12-12）
 - git 追溯 PR 数: 9
 - 原文档显式引用补充 PR 数: 2
 - 当前文档总 PR 数: 11

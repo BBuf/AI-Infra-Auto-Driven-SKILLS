@@ -36,18 +36,18 @@
 | `python/sglang/cli/_commands/inclusionAI--Ling-3.1-flash.json` | no retained PR matched this path |
 | `python/sglang/cli/_commands/inclusionAI--Ling-3.2-air.json` | [#52598](https://github.com/sgl-project/sglang/pull/52598) |
 | `python/sglang/cli/_commands/inclusionAI--Ling-3.2-flash.json` | [#56003](https://github.com/sgl-project/sglang/pull/56003) |
-| `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py` | [#38526](https://github.com/sgl-project/sglang/pull/38526) |
-| `python/sglang/srt/function_call/ling3_detector.py` | [#33561](https://github.com/sgl-project/sglang/pull/33561) |
-| `python/sglang/srt/models/bailing_mm_v3.py` | [#38526](https://github.com/sgl-project/sglang/pull/38526) |
-| `python/sglang/srt/models/bailing_moe_v3.py` | [#33561](https://github.com/sgl-project/sglang/pull/33561), [#36584](https://github.com/sgl-project/sglang/pull/36584), [#38526](https://github.com/sgl-project/sglang/pull/38526), [#48390](https://github.com/sgl-project/sglang/pull/48390) |
+| `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py` | [#38526](https://github.com/sgl-project/sglang/pull/38526), [#52593](https://github.com/sgl-project/sglang/pull/52593) |
+| `python/sglang/srt/function_call/ling3_detector.py` | [#33561](https://github.com/sgl-project/sglang/pull/33561), [#56021](https://github.com/sgl-project/sglang/pull/56021) |
+| `python/sglang/srt/models/bailing_mm_v3.py` | [#38526](https://github.com/sgl-project/sglang/pull/38526), [#52593](https://github.com/sgl-project/sglang/pull/52593) |
+| `python/sglang/srt/models/bailing_moe_v3.py` | [#33561](https://github.com/sgl-project/sglang/pull/33561), [#36584](https://github.com/sgl-project/sglang/pull/36584), [#38526](https://github.com/sgl-project/sglang/pull/38526), [#48390](https://github.com/sgl-project/sglang/pull/48390), [#52593](https://github.com/sgl-project/sglang/pull/52593) |
 | `test/registered/unit/models/test_bailing_moe_v3_shared_expert_fusion_layout.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 21
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 23
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 21
+- Total PRs in this document: 23
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -76,6 +76,8 @@
 | 2026-11-25 | [#53082](https://github.com/sgl-project/sglang/pull/53082) | merged | [Doc] cookbook: Update Ling-3.2-air MTP benchmarks | `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx` |
 | 2026-12-03 | [#48390](https://github.com/sgl-project/sglang/pull/48390) | merged | [Feat] bailing: add TP-only FP8 and native Ling3 serving support | `python/sglang/srt/models/bailing_moe_v3.py` |
 | 2026-12-07 | [#56003](https://github.com/sgl-project/sglang/pull/56003) | merged | [Doc] cookbook: Add Ling-3.2-flash | `docs/src/snippets/configs/inclusionAI/ling-3.2-flash.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.2-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-flash.mdx` |
+| 2026-12-08 | [#56021](https://github.com/sgl-project/sglang/pull/56021) | merged | [Fix] function_call: Preserve text around streamed Ling3 tool calls | `python/sglang/srt/function_call/ling3_detector.py` |
+| 2026-12-10 | [#52593](https://github.com/sgl-project/sglang/pull/52593) | merged | [Feat] models: Support Ling-3.2 VLM with native MTP and DSpark | `python/sglang/srt/models/bailing_moe_v3.py`, `python/sglang/srt/models/bailing_mm_v3.py`, `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -823,6 +825,72 @@ The Ling-3.2-flash cookbook adds reproducible launch choices for the hybrid KDA/
 ```
 
 The benchmark ran source builds of the still-open model-support and template changes, with explicit Triton MoE, A2A disabled and 131072-token context. The release image had import checks only. For example, on H200 the first NEXTN GSM8K run had two length finishes among 1,319 requests, the second had none. A displayed 100% stop rate refers to the second run. Track these finishes alongside accuracy and compare throughput at the same prompt mix and concurrency. The cookbook also distinguishes server-local video input and its tested transports, and reports cached versus cold output differences in its HiCache trials. Reviewed the page, deployment and benchmark snippets, CLI export and navigation changes. [Benchmark inputs and measured runs](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/docs/src/snippets/configs/inclusionAI/ling-3.2-flash-benchmarks.jsx) · [Reviewed full diff, 1,163 lines in eight files, +1,093/−2](https://github.com/sgl-project/sglang/pull/56003/files) · [Upstream validation and source revisions](https://github.com/sgl-project/sglang/pull/56003).
+
+### PR #56021 - [Fix] function_call: Preserve text around streamed Ling3 tool calls
+
+- Link: https://github.com/sgl-project/sglang/pull/56021
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/function_call/ling3_detector.py`; associated commits `d89ff3ccd009`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +209/-0, 238 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/function_call/ling3_detector.py` modified +52/-0 (52 lines); hunks: -1,5 +1,7; -23,8 +25,58 @@ class Ling3Detector(Glm4MoeDetector):; symbols: Ling3Detector, __init__, parse_streaming_increment, finish, touching `Ling3Detector, __init__, parse_streaming_increment`.
+- Code diff details:
+  - `python/sglang/srt/function_call/ling3_detector.py` modified +52/-0 (52 lines); hunks: -1,5 +1,7; -23,8 +25,58 @@ class Ling3Detector(Glm4MoeDetector):; symbols: Ling3Detector, __init__, parse_streaming_increment, finish
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/function_call/ling3_detector.py
+@@ -1,5 +1,7 @@
++from sglang.srt.entrypoints.openai.protocol import Tool
++from sglang.srt.function_call.core_types import StreamingParseResult
+@@ -23,8 +25,58 @@ class Ling3Detector(Glm4MoeDetector):
++        self._pending_whitespace = ""
++        self._after_tool_call = False
++    def parse_streaming_increment(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/function_call/ling3_detector.py` modified +52/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/function_call/ling3_detector.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #52593 - [Feat] models: Support Ling-3.2 VLM with native MTP and DSpark
+
+- Link: https://github.com/sgl-project/sglang/pull/52593
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py`, `python/sglang/srt/models/bailing_mm_v3.py`, `python/sglang/srt/models/bailing_moe_v3.py`; associated commits `3051a62e879b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 70 files, +5174/-276, 7360 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/bailing_moe_v3.py` modified +164/-15 (179 lines); hunks: -28,6 +28,7; -42,6 +43,7; symbols: _get_awq_dequantize, resolve_bailing_mla_rope, isolate_bailing_video_rope, DsV3MLA, touching `_get_awq_dequantize, resolve_bailing_mla_rope, isolate_bailing_video_rope`; `python/sglang/srt/models/bailing_mm_v3.py` modified +46/-0 (46 lines); hunks: -59,6 +59,13; -135,6 +142,45 @@ def __init__(; symbols: BailingMoeV3VLForConditionalGeneration, lm_head, set_dspark_layers_to_capture, shared_experts_fusion_disable_reason, touching `BailingMoeV3VLForConditionalGeneration, lm_head, set_dspark_layers_to_capture`; `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py` modified +29/-0 (29 lines); hunks: -6,12 +6,20; -42,3 +50,24 @@ def _bailing_moe_v3_overrides(server_args: Any, hf_config: An...; symbols: _bailing_moe_v3_overrides, _bailing_moe_v3_vl_nextn_overrides, touching `_bailing_moe_v3_overrides, _bailing_moe_v3_vl_nextn_overrides`.
+- Code diff details:
+  - `python/sglang/srt/models/bailing_moe_v3.py` modified +164/-15 (179 lines); hunks: -28,6 +28,7; -42,6 +43,7; symbols: _get_awq_dequantize, resolve_bailing_mla_rope, isolate_bailing_video_rope, DsV3MLA
+  - `python/sglang/srt/models/bailing_mm_v3.py` modified +46/-0 (46 lines); hunks: -59,6 +59,13; -135,6 +142,45 @@ def __init__(; symbols: BailingMoeV3VLForConditionalGeneration, lm_head, set_dspark_layers_to_capture, shared_experts_fusion_disable_reason
+  - `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py` modified +29/-0 (29 lines); hunks: -6,12 +6,20; -42,3 +50,24 @@ def _bailing_moe_v3_overrides(server_args: Any, hf_config: An...; symbols: _bailing_moe_v3_overrides, _bailing_moe_v3_vl_nextn_overrides
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_v3.py
+@@ -28,6 +28,7 @@
++from sglang.srt.layers.dcp.planner import prepare_decode_context_parallel_metadata
+@@ -42,6 +43,7 @@
++    ReplicatedLinear,
+@@ -81,6 +83,7 @@
++from sglang.srt.layers.rotary_embedding.bailing_mrope import BailingMRotaryEmbedding
+@@ -89,6 +92,7 @@
+diff -- python/sglang/srt/models/bailing_mm_v3.py
+@@ -59,6 +59,13 @@
++    @property
++    def lm_head(self):
++        return self.model.lm_head
++    def set_dspark_layers_to_capture(self, layer_ids: List[int]) -> None:
++        self.model.set_dspark_layers_to_capture(layer_ids)
+@@ -135,6 +142,45 @@ def __init__(
+diff -- python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py
+@@ -6,12 +6,20 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/bailing_moe_v3.py` modified +164/-15; `python/sglang/srt/models/bailing_mm_v3.py` modified +46/-0; `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py` modified +29/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/bailing_moe_v3.py`, `python/sglang/srt/models/bailing_mm_v3.py`, `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

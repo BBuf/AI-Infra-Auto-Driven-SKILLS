@@ -4,7 +4,7 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `benchmarks/kernels/benchmark_inkling_qkvr_prep.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
+| `benchmarks/kernels/benchmark_inkling_qkvr_prep.py` | no retained PR matched this path |
 | `recipes/models/thinkingmachines/Inkling-2-Mini.yaml` | [#69027](https://github.com/vllm-project/vllm/pull/69027), [#69039](https://github.com/vllm-project/vllm/pull/69039), [#69165](https://github.com/vllm-project/vllm/pull/69165), [#69296](https://github.com/vllm-project/vllm/pull/69296), [#70581](https://github.com/vllm-project/vllm/pull/70581) |
 | `recipes/models/thinkingmachines/Inkling-2-Small-MXFP8.yaml` | [#67685](https://github.com/vllm-project/vllm/pull/67685), [#68864](https://github.com/vllm-project/vllm/pull/68864) |
 | `recipes/models/thinkingmachines/Inkling-2-Small.yaml` | [#67319](https://github.com/vllm-project/vllm/pull/67319), [#67322](https://github.com/vllm-project/vllm/pull/67322), [#68864](https://github.com/vllm-project/vllm/pull/68864), [#70342](https://github.com/vllm-project/vllm/pull/70342) |
@@ -12,86 +12,86 @@
 | `recipes/models/thinkingmachines/Inkling.yaml` | no retained PR matched this path |
 | `rust/src/chat/src/multimodal/models/inkling2.rs` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#69028](https://github.com/vllm-project/vllm/pull/69028) |
 | `rust/src/chat/src/multimodal/models/inkling2/tests.rs` | [#67325](https://github.com/vllm-project/vllm/pull/67325) |
-| `rust/src/chat/src/renderer/inkling/fixtures/text_audio_input.json` | [#48799](https://github.com/vllm-project/vllm/pull/48799) |
-| `rust/src/chat/src/renderer/inkling/fixtures/text_audio_output.txt` | [#48799](https://github.com/vllm-project/vllm/pull/48799) |
-| `rust/src/chat/src/renderer/inkling/fixtures/text_image_input.json` | [#48799](https://github.com/vllm-project/vllm/pull/48799) |
-| `rust/src/chat/src/renderer/inkling/fixtures/text_image_output.txt` | [#48799](https://github.com/vllm-project/vllm/pull/48799) |
-| `rust/src/chat/src/renderer/inkling/fixtures/tool_declare_input.json` | [#48799](https://github.com/vllm-project/vllm/pull/48799) |
-| `rust/src/chat/src/renderer/inkling/fixtures/tool_declare_output.txt` | [#48799](https://github.com/vllm-project/vllm/pull/48799) |
+| `rust/src/chat/src/renderer/inkling/fixtures/text_audio_input.json` | no retained PR matched this path |
+| `rust/src/chat/src/renderer/inkling/fixtures/text_audio_output.txt` | [#73038](https://github.com/vllm-project/vllm/pull/73038) |
+| `rust/src/chat/src/renderer/inkling/fixtures/text_image_input.json` | no retained PR matched this path |
+| `rust/src/chat/src/renderer/inkling/fixtures/text_image_output.txt` | [#73038](https://github.com/vllm-project/vllm/pull/73038) |
+| `rust/src/chat/src/renderer/inkling/fixtures/tool_declare_input.json` | no retained PR matched this path |
+| `rust/src/chat/src/renderer/inkling/fixtures/tool_declare_output.txt` | no retained PR matched this path |
 | `rust/src/chat/src/renderer/inkling/fixtures/tool_media_input.json` | [#67398](https://github.com/vllm-project/vllm/pull/67398) |
-| `rust/src/chat/src/renderer/inkling/fixtures/tool_media_output.txt` | [#67398](https://github.com/vllm-project/vllm/pull/67398) |
-| `rust/src/chat/src/renderer/inkling/fixtures/tool_round_trip_input.json` | [#48799](https://github.com/vllm-project/vllm/pull/48799) |
-| `rust/src/chat/src/renderer/inkling/fixtures/tool_round_trip_output.txt` | [#48799](https://github.com/vllm-project/vllm/pull/48799) |
+| `rust/src/chat/src/renderer/inkling/fixtures/tool_media_output.txt` | [#67398](https://github.com/vllm-project/vllm/pull/67398), [#73038](https://github.com/vllm-project/vllm/pull/73038) |
+| `rust/src/chat/src/renderer/inkling/fixtures/tool_round_trip_input.json` | no retained PR matched this path |
+| `rust/src/chat/src/renderer/inkling/fixtures/tool_round_trip_output.txt` | no retained PR matched this path |
 | `rust/src/chat/src/renderer/inkling/inkling2.rs` | [#67325](https://github.com/vllm-project/vllm/pull/67325) |
 | `rust/src/chat/src/renderer/inkling/inkling2/tests.rs` | [#67325](https://github.com/vllm-project/vllm/pull/67325) |
-| `rust/src/chat/src/renderer/inkling/mod.rs` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67398](https://github.com/vllm-project/vllm/pull/67398) |
-| `rust/src/chat/src/renderer/inkling/tests.rs` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67398](https://github.com/vllm-project/vllm/pull/67398) |
-| `rust/src/parser/src/unified/inkling.rs` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#50403](https://github.com/vllm-project/vllm/pull/50403), [#67325](https://github.com/vllm-project/vllm/pull/67325) |
-| `tests/models/inkling/rocm/conftest.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `tests/models/inkling/rocm/test_model_alignment.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `tests/models/inkling/rocm/test_mxfp4_load.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `tests/models/inkling/rocm/test_rel_attention.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `tests/models/inkling/rocm/test_rocm_mtp_input_fusion.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `tests/models/inkling/rocm/test_sconv_cache_layout.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `tests/models/inkling/test_contract_validation.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#48822](https://github.com/vllm-project/vllm/pull/48822), [#48869](https://github.com/vllm-project/vllm/pull/48869), [#49485](https://github.com/vllm-project/vllm/pull/49485), [#68975](https://github.com/vllm-project/vllm/pull/68975) |
-| `tests/models/inkling/test_fa4_rel_attention.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#48858](https://github.com/vllm-project/vllm/pull/48858), [#49315](https://github.com/vllm-project/vllm/pull/49315), [#69960](https://github.com/vllm-project/vllm/pull/69960) |
-| `tests/models/inkling/test_fa4_warmup.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#49315](https://github.com/vllm-project/vllm/pull/49315), [#68975](https://github.com/vllm-project/vllm/pull/68975) |
-| `tests/models/inkling/test_mm_towers.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799) |
-| `tests/models/inkling/test_moe_weight_layout.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#48876](https://github.com/vllm-project/vllm/pull/48876), [#48884](https://github.com/vllm-project/vllm/pull/48884), [#48990](https://github.com/vllm-project/vllm/pull/48990), [#49258](https://github.com/vllm-project/vllm/pull/49258) |
-| `tests/models/inkling/test_mtp_input_fusion.py` | [#48869](https://github.com/vllm-project/vllm/pull/48869) |
-| `tests/models/inkling/test_qkvr_prep.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#51951](https://github.com/vllm-project/vllm/pull/51951) |
-| `tests/models/inkling/test_sconv_metadata.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799) |
+| `rust/src/chat/src/renderer/inkling/mod.rs` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67398](https://github.com/vllm-project/vllm/pull/67398), [#73038](https://github.com/vllm-project/vllm/pull/73038) |
+| `rust/src/chat/src/renderer/inkling/tests.rs` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67398](https://github.com/vllm-project/vllm/pull/67398), [#73038](https://github.com/vllm-project/vllm/pull/73038) |
+| `rust/src/parser/src/unified/inkling.rs` | [#67325](https://github.com/vllm-project/vllm/pull/67325) |
+| `tests/models/inkling/rocm/conftest.py` | no retained PR matched this path |
+| `tests/models/inkling/rocm/test_model_alignment.py` | no retained PR matched this path |
+| `tests/models/inkling/rocm/test_mxfp4_load.py` | no retained PR matched this path |
+| `tests/models/inkling/rocm/test_rel_attention.py` | no retained PR matched this path |
+| `tests/models/inkling/rocm/test_rocm_mtp_input_fusion.py` | no retained PR matched this path |
+| `tests/models/inkling/rocm/test_sconv_cache_layout.py` | no retained PR matched this path |
+| `tests/models/inkling/test_contract_validation.py` | [#68975](https://github.com/vllm-project/vllm/pull/68975) |
+| `tests/models/inkling/test_fa4_rel_attention.py` | [#69960](https://github.com/vllm-project/vllm/pull/69960) |
+| `tests/models/inkling/test_fa4_warmup.py` | [#68975](https://github.com/vllm-project/vllm/pull/68975) |
+| `tests/models/inkling/test_mm_towers.py` | no retained PR matched this path |
+| `tests/models/inkling/test_moe_weight_layout.py` | no retained PR matched this path |
+| `tests/models/inkling/test_mtp_input_fusion.py` | no retained PR matched this path |
+| `tests/models/inkling/test_qkvr_prep.py` | no retained PR matched this path |
+| `tests/models/inkling/test_sconv_metadata.py` | no retained PR matched this path |
 | `tests/models/inkling2/test_allreduce.py` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67685](https://github.com/vllm-project/vllm/pull/67685), [#69028](https://github.com/vllm-project/vllm/pull/69028), [#71266](https://github.com/vllm-project/vllm/pull/71266) |
-| `tests/models/inkling2/test_attention.py` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67685](https://github.com/vllm-project/vllm/pull/67685), [#67880](https://github.com/vllm-project/vllm/pull/67880), [#69028](https://github.com/vllm-project/vllm/pull/69028), [#70581](https://github.com/vllm-project/vllm/pull/70581) |
-| `tests/models/inkling2/test_core_ops.py` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67685](https://github.com/vllm-project/vllm/pull/67685), [#69028](https://github.com/vllm-project/vllm/pull/69028), [#69168](https://github.com/vllm-project/vllm/pull/69168), [#70246](https://github.com/vllm-project/vllm/pull/70246), [#70581](https://github.com/vllm-project/vllm/pull/70581) |
-| `tests/models/inkling2/test_dspark.py` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67685](https://github.com/vllm-project/vllm/pull/67685), [#67880](https://github.com/vllm-project/vllm/pull/67880), [#69028](https://github.com/vllm-project/vllm/pull/69028) |
-| `tests/models/inkling2/test_model.py` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67685](https://github.com/vllm-project/vllm/pull/67685), [#67880](https://github.com/vllm-project/vllm/pull/67880), [#69028](https://github.com/vllm-project/vllm/pull/69028), [#71190](https://github.com/vllm-project/vllm/pull/71190) |
-| `tests/models/inkling2/test_moe.py` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67685](https://github.com/vllm-project/vllm/pull/67685), [#67880](https://github.com/vllm-project/vllm/pull/67880), [#68761](https://github.com/vllm-project/vllm/pull/68761), [#69028](https://github.com/vllm-project/vllm/pull/69028) |
+| `tests/models/inkling2/test_attention.py` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67685](https://github.com/vllm-project/vllm/pull/67685), [#67880](https://github.com/vllm-project/vllm/pull/67880), [#69028](https://github.com/vllm-project/vllm/pull/69028), [#70581](https://github.com/vllm-project/vllm/pull/70581), [#70848](https://github.com/vllm-project/vllm/pull/70848) |
+| `tests/models/inkling2/test_core_ops.py` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67685](https://github.com/vllm-project/vllm/pull/67685), [#69028](https://github.com/vllm-project/vllm/pull/69028), [#69168](https://github.com/vllm-project/vllm/pull/69168), [#70246](https://github.com/vllm-project/vllm/pull/70246), [#70581](https://github.com/vllm-project/vllm/pull/70581), [#70848](https://github.com/vllm-project/vllm/pull/70848) |
+| `tests/models/inkling2/test_dspark.py` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67685](https://github.com/vllm-project/vllm/pull/67685), [#67880](https://github.com/vllm-project/vllm/pull/67880), [#69028](https://github.com/vllm-project/vllm/pull/69028), [#70848](https://github.com/vllm-project/vllm/pull/70848) |
+| `tests/models/inkling2/test_model.py` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67685](https://github.com/vllm-project/vllm/pull/67685), [#67880](https://github.com/vllm-project/vllm/pull/67880), [#69028](https://github.com/vllm-project/vllm/pull/69028), [#70848](https://github.com/vllm-project/vllm/pull/70848), [#71190](https://github.com/vllm-project/vllm/pull/71190) |
+| `tests/models/inkling2/test_moe.py` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67685](https://github.com/vllm-project/vllm/pull/67685), [#67880](https://github.com/vllm-project/vllm/pull/67880), [#68761](https://github.com/vllm-project/vllm/pull/68761), [#69028](https://github.com/vllm-project/vllm/pull/69028), [#70848](https://github.com/vllm-project/vllm/pull/70848), [#73186](https://github.com/vllm-project/vllm/pull/73186) |
 | `tests/models/inkling2/test_processing.py` | [#67325](https://github.com/vllm-project/vllm/pull/67325) |
-| `tests/models/inkling2/test_vision.py` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67685](https://github.com/vllm-project/vllm/pull/67685), [#67880](https://github.com/vllm-project/vllm/pull/67880), [#69028](https://github.com/vllm-project/vllm/pull/69028) |
-| `tests/parser/engine/test_inkling.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#49876](https://github.com/vllm-project/vllm/pull/49876), [#50403](https://github.com/vllm-project/vllm/pull/50403), [#50528](https://github.com/vllm-project/vllm/pull/50528), [#51391](https://github.com/vllm-project/vllm/pull/51391), [#58792](https://github.com/vllm-project/vllm/pull/58792), [#67325](https://github.com/vllm-project/vllm/pull/67325), [#69297](https://github.com/vllm-project/vllm/pull/69297) |
-| `tests/renderers/test_inkling.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#66891](https://github.com/vllm-project/vllm/pull/66891), [#67325](https://github.com/vllm-project/vllm/pull/67325), [#70511](https://github.com/vllm-project/vllm/pull/70511) |
-| `vllm/models/inkling/__init__.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#48841](https://github.com/vllm-project/vllm/pull/48841), [#48869](https://github.com/vllm-project/vllm/pull/48869) |
-| `vllm/models/inkling/amd/__init__.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/attention.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841), [#68975](https://github.com/vllm-project/vllm/pull/68975) |
-| `vllm/models/inkling/amd/layernorm.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/logits_processor.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/mlp.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/model.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841), [#68975](https://github.com/vllm-project/vllm/pull/68975) |
-| `vllm/models/inkling/amd/moe.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841), [#68975](https://github.com/vllm-project/vllm/pull/68975) |
-| `vllm/models/inkling/amd/mtp.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841), [#50806](https://github.com/vllm-project/vllm/pull/50806), [#61921](https://github.com/vllm-project/vllm/pull/61921), [#68975](https://github.com/vllm-project/vllm/pull/68975) |
-| `vllm/models/inkling/amd/ops/__init__.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/ops/fa4_rel_attention.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/ops/fa4_warmup.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/ops/gluon/__init__.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/ops/gluon/rel_mha_decode_gfx950.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/ops/gluon/rel_mha_extend_gfx950.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/ops/gluon/utils.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/ops/norm.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/ops/qkvr_prep.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/ops/rel_attention_decode.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/ops/sconv.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/ops/silu_and_mul.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/sconv_swa_attn.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/amd/short_conv.py` | [#48841](https://github.com/vllm-project/vllm/pull/48841) |
-| `vllm/models/inkling/common/__init__.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799) |
-| `vllm/models/inkling/common/mm_preprocess.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#61883](https://github.com/vllm-project/vllm/pull/61883), [#68975](https://github.com/vllm-project/vllm/pull/68975) |
-| `vllm/models/inkling/common/towers.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#49485](https://github.com/vllm-project/vllm/pull/49485), [#68975](https://github.com/vllm-project/vllm/pull/68975) |
-| `vllm/models/inkling/nvidia/__init__.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799) |
-| `vllm/models/inkling/nvidia/attention.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#48822](https://github.com/vllm-project/vllm/pull/48822), [#49315](https://github.com/vllm-project/vllm/pull/49315), [#51951](https://github.com/vllm-project/vllm/pull/51951), [#68975](https://github.com/vllm-project/vllm/pull/68975), [#69960](https://github.com/vllm-project/vllm/pull/69960) |
-| `vllm/models/inkling/nvidia/layernorm.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799) |
-| `vllm/models/inkling/nvidia/logits_processor.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#48884](https://github.com/vllm-project/vllm/pull/48884) |
-| `vllm/models/inkling/nvidia/mlp.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#49487](https://github.com/vllm-project/vllm/pull/49487) |
-| `vllm/models/inkling/nvidia/model.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#48869](https://github.com/vllm-project/vllm/pull/48869), [#48884](https://github.com/vllm-project/vllm/pull/48884), [#48990](https://github.com/vllm-project/vllm/pull/48990), [#49258](https://github.com/vllm-project/vllm/pull/49258), [#50697](https://github.com/vllm-project/vllm/pull/50697), [#51951](https://github.com/vllm-project/vllm/pull/51951), [#68975](https://github.com/vllm-project/vllm/pull/68975) |
-| `vllm/models/inkling/nvidia/moe.py` | [#48799](https://github.com/vllm-project/vllm/pull/48799), [#48876](https://github.com/vllm-project/vllm/pull/48876), [#48884](https://github.com/vllm-project/vllm/pull/48884), [#48990](https://github.com/vllm-project/vllm/pull/48990), [#49258](https://github.com/vllm-project/vllm/pull/49258), [#49487](https://github.com/vllm-project/vllm/pull/49487), [#50697](https://github.com/vllm-project/vllm/pull/50697), [#68975](https://github.com/vllm-project/vllm/pull/68975) |
-| ... | 75 more files omitted from table; all were used for git tracing. |
+| `tests/models/inkling2/test_vision.py` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#67685](https://github.com/vllm-project/vllm/pull/67685), [#67880](https://github.com/vllm-project/vllm/pull/67880), [#69028](https://github.com/vllm-project/vllm/pull/69028), [#70848](https://github.com/vllm-project/vllm/pull/70848) |
+| `tests/parser/engine/test_inkling.py` | [#67325](https://github.com/vllm-project/vllm/pull/67325), [#69297](https://github.com/vllm-project/vllm/pull/69297) |
+| `tests/renderers/test_inkling.py` | [#66891](https://github.com/vllm-project/vllm/pull/66891), [#67325](https://github.com/vllm-project/vllm/pull/67325), [#70511](https://github.com/vllm-project/vllm/pull/70511) |
+| `vllm/models/inkling/__init__.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/__init__.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/attention.py` | [#68975](https://github.com/vllm-project/vllm/pull/68975) |
+| `vllm/models/inkling/amd/layernorm.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/logits_processor.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/mlp.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/model.py` | [#68975](https://github.com/vllm-project/vllm/pull/68975) |
+| `vllm/models/inkling/amd/moe.py` | [#68975](https://github.com/vllm-project/vllm/pull/68975) |
+| `vllm/models/inkling/amd/mtp.py` | [#68975](https://github.com/vllm-project/vllm/pull/68975) |
+| `vllm/models/inkling/amd/ops/__init__.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/ops/fa4_rel_attention.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/ops/fa4_warmup.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/ops/gluon/__init__.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/ops/gluon/rel_mha_decode_gfx950.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/ops/gluon/rel_mha_extend_gfx950.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/ops/gluon/utils.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/ops/norm.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/ops/qkvr_prep.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/ops/rel_attention_decode.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/ops/sconv.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/ops/silu_and_mul.py` | no retained PR matched this path |
+| `vllm/models/inkling/amd/sconv_swa_attn.py` | [#70473](https://github.com/vllm-project/vllm/pull/70473) |
+| `vllm/models/inkling/amd/short_conv.py` | no retained PR matched this path |
+| `vllm/models/inkling/common/__init__.py` | no retained PR matched this path |
+| `vllm/models/inkling/common/mm_preprocess.py` | [#68975](https://github.com/vllm-project/vllm/pull/68975) |
+| `vllm/models/inkling/common/towers.py` | [#68975](https://github.com/vllm-project/vllm/pull/68975) |
+| `vllm/models/inkling/nvidia/__init__.py` | no retained PR matched this path |
+| `vllm/models/inkling/nvidia/attention.py` | [#68975](https://github.com/vllm-project/vllm/pull/68975), [#69960](https://github.com/vllm-project/vllm/pull/69960) |
+| `vllm/models/inkling/nvidia/layernorm.py` | no retained PR matched this path |
+| `vllm/models/inkling/nvidia/logits_processor.py` | no retained PR matched this path |
+| `vllm/models/inkling/nvidia/mlp.py` | no retained PR matched this path |
+| `vllm/models/inkling/nvidia/model.py` | [#68975](https://github.com/vllm-project/vllm/pull/68975) |
+| `vllm/models/inkling/nvidia/moe.py` | [#68975](https://github.com/vllm-project/vllm/pull/68975) |
+| ... | 79 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 51
-- Extra PRs preserved from existing docs: 1
-- Total PRs in this document: 52
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 34
+- Extra PRs preserved from existing docs: 23
+- Total PRs in this document: 57
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -151,6 +151,11 @@
 | 2026-12-03 | [#71266](https://github.com/vllm-project/vllm/pull/71266) | merged | [XPU][UT] Skip CUDA-only Inkling2 MNNVL allreduce tests on non-CUDA platforms | `tests/models/inkling2/test_allreduce.py` |
 | 2026-12-03 | [#71190](https://github.com/vllm-project/vllm/pull/71190) | merged | [Inkling2] Warn when sharing KV across loop passes | `tests/models/inkling2/test_model.py`, `vllm/models/inkling2/nvidia/loop.py` |
 | 2026-12-04 | [#67685](https://github.com/vllm-project/vllm/pull/67685) | merged | [ROCm][Model] Add Inkling 2 Small support on ROCm | `vllm/models/inkling2/amd/ops/sconv.py`, `vllm/models/inkling2/amd/ops/moe.py`, `vllm/models/inkling2/amd/ops/attention.py` |
+| 2026-12-08 | [#71920](https://github.com/vllm-project/vllm/pull/71920) | merged | [Perf][Inkling2] Use head-tail block distribution and _tanh_approx in _blend_rms_norm_kernel (2-3% E2E gains on Inkling2 Mini on B200) | `vllm/models/inkling2/nvidia/ops/loop.py` |
+| 2026-12-09 | [#73038](https://github.com/vllm-project/vllm/pull/73038) | merged | [Rust Frontend] Write the Inkling soft media placeholders in the native renderer | `rust/src/chat/src/renderer/inkling/mod.rs`, `rust/src/chat/src/renderer/inkling/tests.rs`, `rust/src/chat/src/renderer/inkling/fixtures/text_audio_output.txt` |
+| 2026-12-10 | [#73186](https://github.com/vllm-project/vllm/pull/73186) | merged | [Model] Inkling 2: make weight updates reload directly | `tests/models/inkling2/test_moe.py`, `vllm/models/inkling2/nvidia/moe.py`, `vllm/models/inkling2/amd/model.py` |
+| 2026-12-10 | [#70473](https://github.com/vllm-project/vllm/pull/70473) | merged | [Bugfix][Inkling2] Defer same-step prefix hits on short-conv state | `vllm/models/inkling/amd/sconv_swa_attn.py`, `vllm/models/inkling/nvidia/sconv_swa_attn.py` |
+| 2026-12-11 | [#70848](https://github.com/vllm-project/vllm/pull/70848) | merged | [ROCm][Model] Inkling 2 mini | `vllm/models/inkling2/amd/ops/nvfp4_bmm.py`, `tests/models/inkling2/test_moe.py`, `vllm/models/inkling2/amd/loop.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1982,6 +1987,193 @@ diff -- vllm/models/inkling2/amd/ops/attention.py
   - runtime: `vllm/models/inkling2/amd/ops/sconv.py` added +889/-0; `vllm/models/inkling2/amd/ops/moe.py` added +771/-0; `vllm/models/inkling2/amd/ops/attention.py` added +716/-0; `vllm/models/inkling2/amd/model.py` added +593/-0; `vllm/models/inkling2/amd/dspark.py` added +546/-0; `vllm/models/inkling2/amd/attention.py` added +467/-0
   - tests: `tests/models/inkling2/test_attention.py` modified +413/-23
 - Risk and verification: The selected diff files include tests in `tests/models/inkling2/test_attention.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #71920 - [Perf][Inkling2] Use head-tail block distribution and _tanh_approx in _blend_rms_norm_kernel (2-3% E2E gains on Inkling2 Mini on B200)
+
+- Link: https://github.com/vllm-project/vllm/pull/71920
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/inkling2/nvidia/ops/loop.py`; associated commits `f07ca06331e1`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +40/-16, 88 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/inkling2/nvidia/ops/loop.py` modified +40/-16 (56 lines); hunks: -10,6 +10,7; -62,6 +63,15 @@ def pair_rms_norm(dest: torch.Tensor, message: torch.Tensor)...; symbols: pair_rms_norm, _blend, _blend_rms_norm_kernel, blend_rms_norm, touching `pair_rms_norm, _blend, _blend_rms_norm_kernel`.
+- Code diff details:
+  - `vllm/models/inkling2/nvidia/ops/loop.py` modified +40/-16 (56 lines); hunks: -10,6 +10,7; -62,6 +63,15 @@ def pair_rms_norm(dest: torch.Tensor, message: torch.Tensor)...; symbols: pair_rms_norm, _blend, _blend_rms_norm_kernel, blend_rms_norm
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/inkling2/nvidia/ops/loop.py
+@@ -10,6 +10,7 @@
++import vllm.envs as envs
+@@ -62,6 +63,15 @@ def pair_rms_norm(dest: torch.Tensor, message: torch.Tensor) -> torch.Tensor:
++@triton.jit
++def _blend(Dest, Message, GainForget, cols, D: tl.constexpr):
++    mask = cols < D
++    gain = tldevice.tanh(tl.load(GainForget + cols, mask, other=0))
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/inkling2/nvidia/ops/loop.py` modified +40/-16
+- Risk and verification: Runtime changes concentrate in `vllm/models/inkling2/nvidia/ops/loop.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #73038 - [Rust Frontend] Write the Inkling soft media placeholders in the native renderer
+
+- Link: https://github.com/vllm-project/vllm/pull/73038
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `rust/src/chat/src/renderer/inkling/fixtures/text_audio_output.txt`, `rust/src/chat/src/renderer/inkling/fixtures/text_image_output.txt`, `rust/src/chat/src/renderer/inkling/fixtures/tool_media_output.txt`, `rust/src/chat/src/renderer/inkling/mod.rs`, `rust/src/chat/src/renderer/inkling/tests.rs`; associated commits `292b0be48cbe`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +152/-28, 303 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `rust/src/chat/src/renderer/inkling/mod.rs` modified +33/-11 (44 lines); hunks: -38,6 +38,11 @@ const CONTENT_XML: &str = " ";; -65,6 +70,8 @@ struct InklingSpecialTokenIds {; `rust/src/chat/src/renderer/inkling/tests.rs` modified +12/-5 (17 lines); hunks: -13,9 +13,10 @@ use crate::EffortValue;; -59,6 +60,8 @@ impl Tokenizer for FixtureTokenizer {; `rust/src/chat/src/renderer/inkling/fixtures/text_audio_output.txt` modified +1/-1 (2 lines); hunks: -1 +1; `rust/src/chat/src/renderer/inkling/fixtures/text_image_output.txt` modified +1/-1 (2 lines); hunks: -1 +1.
+- Code diff details:
+  - `rust/src/chat/src/renderer/inkling/mod.rs` modified +33/-11 (44 lines); hunks: -38,6 +38,11 @@ const CONTENT_XML: &str = " ";; -65,6 +70,8 @@ struct InklingSpecialTokenIds {
+  - `rust/src/chat/src/renderer/inkling/tests.rs` modified +12/-5 (17 lines); hunks: -13,9 +13,10 @@ use crate::EffortValue;; -59,6 +60,8 @@ impl Tokenizer for FixtureTokenizer {
+  - `rust/src/chat/src/renderer/inkling/fixtures/text_audio_output.txt` modified +1/-1 (2 lines); hunks: -1 +1
+  - `rust/src/chat/src/renderer/inkling/fixtures/text_image_output.txt` modified +1/-1 (2 lines); hunks: -1 +1
+  - `rust/src/chat/src/renderer/inkling/fixtures/tool_media_output.txt` modified +1/-1 (2 lines); hunks: -1 +1
+- Key code excerpts:
+
+```diff
+diff -- rust/src/chat/src/renderer/inkling/mod.rs
+@@ -38,6 +38,11 @@ const CONTENT_XML: &str = "<|content_xml|>";
++/// Soft placeholders the Inkling checkpoint template writes after the image
++/// and audio markers. The Inkling multimodal spec expands them, keeping the
++/// marker as a structural prefix.
++const IMAGE_SOFT_PLACEHOLDER: &str = "<|unused_200054|>";
++const AUDIO_SOFT_PLACEHOLDER: &str = "<|unused_200053|>";
+@@ -65,6 +70,8 @@ struct InklingSpecialTokenIds {
+diff -- rust/src/chat/src/renderer/inkling/tests.rs
+@@ -13,9 +13,10 @@ use crate::EffortValue;
+-    AUDIO_END, CONTENT_AUDIO_INPUT, CONTENT_IMAGE, CONTENT_INVOKE_TOOL_JSON, CONTENT_TEXT,
+-    CONTENT_THINKING, CONTENT_XML, END_MESSAGE, InklingChatRenderer, MESSAGE_MODEL, MESSAGE_SYSTEM,
+-    MESSAGE_TOOL, MESSAGE_USER,
++    AUDIO_END, AUDIO_SOFT_PLACEHOLDER, CONTENT_AUDIO_INPUT, CONTENT_IMAGE,
++    CONTENT_INVOKE_TOOL_JSON, CONTENT_TEXT, CONTENT_THINKING, CONTENT_XML, END_MESSAGE,
++    IMAGE_SOFT_PLACEHOLDER, InklingChatRenderer, MESSAGE_MODEL, MESSAGE_SYSTEM, MESSAGE_TOOL,
+diff -- rust/src/chat/src/renderer/inkling/fixtures/text_audio_output.txt
+@@ -1 +1 @@
+```
+
+- Extracted files (not manually reviewed):
+  - other: `rust/src/chat/src/renderer/inkling/mod.rs` modified +33/-11; `rust/src/chat/src/renderer/inkling/tests.rs` modified +12/-5; `rust/src/chat/src/renderer/inkling/fixtures/text_audio_output.txt` modified +1/-1; `rust/src/chat/src/renderer/inkling/fixtures/text_image_output.txt` modified +1/-1; `rust/src/chat/src/renderer/inkling/fixtures/tool_media_output.txt` modified +1/-1
+  - runtime: `rust/src/chat/src/multimodal/audio.rs` modified +104/-9
+- Risk and verification: Runtime changes concentrate in `rust/src/chat/src/multimodal/audio.rs`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #73186 - [Model] Inkling 2: make weight updates reload directly
+
+- Link: https://github.com/vllm-project/vllm/pull/73186
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/inkling2/test_moe.py`, `vllm/models/inkling2/amd/model.py`, `vllm/models/inkling2/amd/vision.py`, `vllm/models/inkling2/nvidia/attention.py`, `vllm/models/inkling2/nvidia/model.py` and 7 files; associated commits `a234281b5030`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +84/-45, 282 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/inkling2/test_moe.py` modified +51/-3 (54 lines); hunks: -656,12 +656,58 @@ def test_moe_layer_matches_reference(dist_init, fmt: str,...; -677,8 +723,10 @@ def test_humming_nvfp4_preserves_quantized_experts(dist_ini...; symbols: test_moe_layer_matches_reference, test_humming_experts_reload_in_place, kernel_tensors, test_humming_nvfp4_preserves_quantized_experts, touching `test_moe_layer_matches_reference, test_humming_experts_reload_in_place, kernel_tensors`; `vllm/models/inkling2/nvidia/moe.py` modified +21/-8 (29 lines); hunks: -22,7 +22,11; -210,23 +214,32 @@ def process_weights_after_loading(self) -> None:; symbols: process_weights_after_loading, plan, touching `process_weights_after_loading, plan`; `vllm/models/inkling2/amd/model.py` modified +1/-11 (12 lines); hunks: -8,7 +8,6; -537,7 +536,6 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Te...; symbols: load_weights, touching `load_weights`; `vllm/models/inkling2/nvidia/model.py` modified +1/-11 (12 lines); hunks: -10,7 +10,6; -765,7 +764,6 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Te...; symbols: load_weights, touching `load_weights`.
+- Code diff details:
+  - `tests/models/inkling2/test_moe.py` modified +51/-3 (54 lines); hunks: -656,12 +656,58 @@ def test_moe_layer_matches_reference(dist_init, fmt: str,...; -677,8 +723,10 @@ def test_humming_nvfp4_preserves_quantized_experts(dist_ini...; symbols: test_moe_layer_matches_reference, test_humming_experts_reload_in_place, kernel_tensors, test_humming_nvfp4_preserves_quantized_experts
+  - `vllm/models/inkling2/nvidia/moe.py` modified +21/-8 (29 lines); hunks: -22,7 +22,11; -210,23 +214,32 @@ def process_weights_after_loading(self) -> None:; symbols: process_weights_after_loading, plan
+  - `vllm/models/inkling2/amd/model.py` modified +1/-11 (12 lines); hunks: -8,7 +8,6; -537,7 +536,6 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Te...; symbols: load_weights
+  - `vllm/models/inkling2/nvidia/model.py` modified +1/-11 (12 lines); hunks: -10,7 +10,6; -765,7 +764,6 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Te...; symbols: load_weights
+  - `vllm/models/inkling2/nvidia/attention.py` modified +6/-2 (8 lines); hunks: -23,7 +23,7; -310,7 +310,11 @@ def __init__(; symbols: __init__, process_weights_after_loading, get_attn_backend
+- Key code excerpts:
+
+```diff
+diff -- tests/models/inkling2/test_moe.py
+@@ -656,12 +656,58 @@ def test_moe_layer_matches_reference(dist_init, fmt: str, tokens: int):
++@pytest.mark.skipif(
++    _is_rocm or current_platform.is_device_capability_family(120),
++    reason="Hopper Humming experts",
++)
++@pytest.mark.parametrize("fmt", FORMATS)
++def test_humming_experts_reload_in_place(dist_init, monkeypatch, fmt: str):
+diff -- vllm/models/inkling2/nvidia/moe.py
+@@ -22,7 +22,11 @@
+-from vllm.model_executor.utils import set_weight_attrs
++from vllm.model_executor.utils import (
++    refill_derived,
++    replace_parameter,
++    set_weight_attrs,
++)
+diff -- vllm/models/inkling2/amd/model.py
+@@ -8,7 +8,6 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/inkling2/test_moe.py` modified +51/-3
+  - runtime: `vllm/models/inkling2/nvidia/moe.py` modified +21/-8; `vllm/models/inkling2/amd/model.py` modified +1/-11; `vllm/models/inkling2/nvidia/model.py` modified +1/-11; `vllm/models/inkling2/nvidia/attention.py` modified +6/-2; `vllm/models/inkling2/amd/vision.py` modified +2/-5; `vllm/models/inkling2/nvidia/vision.py` modified +2/-5
+- Risk and verification: The selected diff files include tests in `tests/models/inkling2/test_moe.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #70473 - [Bugfix][Inkling2] Defer same-step prefix hits on short-conv state
+
+- Link: https://github.com/vllm-project/vllm/pull/70473
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/inkling/amd/sconv_swa_attn.py`, `vllm/models/inkling/nvidia/sconv_swa_attn.py`; associated commits `974bded893a9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +379/-3, 462 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/inkling/amd/sconv_swa_attn.py` modified +4/-1 (5 lines); hunks: -198,6 +198,9 @@ def get_kv_cache_config(self, vllm_config: VllmConfig) -> KV...; symbols: get_kv_cache_config, touching `get_kv_cache_config`; `vllm/models/inkling/nvidia/sconv_swa_attn.py` modified +4/-1 (5 lines); hunks: -203,6 +203,9 @@ def get_kv_cache_config(self, vllm_config: VllmConfig) -> KV...; symbols: get_kv_cache_config, touching `get_kv_cache_config`.
+- Code diff details:
+  - `vllm/models/inkling/amd/sconv_swa_attn.py` modified +4/-1 (5 lines); hunks: -198,6 +198,9 @@ def get_kv_cache_config(self, vllm_config: VllmConfig) -> KV...; symbols: get_kv_cache_config
+  - `vllm/models/inkling/nvidia/sconv_swa_attn.py` modified +4/-1 (5 lines); hunks: -203,6 +203,9 @@ def get_kv_cache_config(self, vllm_config: VllmConfig) -> KV...; symbols: get_kv_cache_config
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/inkling/amd/sconv_swa_attn.py
+@@ -198,6 +198,9 @@ def get_kv_cache_config(self, vllm_config: VllmConfig) -> KVCacheLayerConfig:
++        # One launch writes the current tokens' conv inputs and reads the
++        # earlier ones (see `ops/sconv.py`): no hits on blocks other requests
++        # fill in the same step.
+-            spec, sliding_window=self.sliding_window
++            spec, sliding_window=self.sliding_window, same_step_hits=False
+diff -- vllm/models/inkling/nvidia/sconv_swa_attn.py
+@@ -203,6 +203,9 @@ def get_kv_cache_config(self, vllm_config: VllmConfig) -> KVCacheLayerConfig:
++        # One launch writes the current tokens' conv inputs and reads the
++        # earlier ones (see `ops/sconv.py`): no hits on blocks other requests
++        # fill in the same step.
+-            spec, sliding_window=self.sliding_window
++            spec, sliding_window=self.sliding_window, same_step_hits=False
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/inkling/amd/sconv_swa_attn.py` modified +4/-1; `vllm/models/inkling/nvidia/sconv_swa_attn.py` modified +4/-1
+- Risk and verification: Runtime changes concentrate in `vllm/models/inkling/amd/sconv_swa_attn.py`, `vllm/models/inkling/nvidia/sconv_swa_attn.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #70848 - [ROCm][Model] Inkling 2 mini
+
+- Link: https://github.com/vllm-project/vllm/pull/70848
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/inkling2/test_attention.py`, `tests/models/inkling2/test_core_ops.py`, `tests/models/inkling2/test_dspark.py`, `tests/models/inkling2/test_model.py`, `tests/models/inkling2/test_moe.py` and 20 files; associated commits `0b77a0f7d29c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 22 files, +2324/-318, 3693 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/inkling2/amd/ops/nvfp4_bmm.py` added +462/-0 (462 lines); hunks: -0,0 +1,462; symbols: _e2m1_to_fp16, _e2m1_to_fp32_scaled, _dequant, _dequant_mxfp8, touching `_e2m1_to_fp16, _e2m1_to_fp32_scaled, _dequant`; `tests/models/inkling2/test_moe.py` modified +341/-91 (432 lines); hunks: -11,15 +11,19; -33,7 +37,6; symbols: random_mxfp8, test_nvfp4_quantize_picks_better_of_four_and_six, _unswizzled_scales, test_situ_quantize_matches_separate_quantization, touching `random_mxfp8, test_nvfp4_quantize_picks_better_of_four_and_six, _unswizzled_scales`; `vllm/models/inkling2/amd/loop.py` added +363/-0 (363 lines); hunks: -0,0 +1,363; symbols: Inkling2MessageController, __init__, forward, Inkling2LoopDecoderLayer, touching `Inkling2MessageController, __init__, forward`; `vllm/models/inkling2/amd/moe.py` modified +224/-14 (238 lines); hunks: -1,29 +1,146; -49,8 +166,12 @@ def __init__(self, config) -> None:; symbols: _expert_quant_spec, _bf16_activations, Inkling2Gate, __init__, touching `_expert_quant_spec, _bf16_activations, Inkling2Gate`.
+- Code diff details:
+  - `vllm/models/inkling2/amd/ops/nvfp4_bmm.py` added +462/-0 (462 lines); hunks: -0,0 +1,462; symbols: _e2m1_to_fp16, _e2m1_to_fp32_scaled, _dequant, _dequant_mxfp8
+  - `tests/models/inkling2/test_moe.py` modified +341/-91 (432 lines); hunks: -11,15 +11,19; -33,7 +37,6; symbols: random_mxfp8, test_nvfp4_quantize_picks_better_of_four_and_six, _unswizzled_scales, test_situ_quantize_matches_separate_quantization
+  - `vllm/models/inkling2/amd/loop.py` added +363/-0 (363 lines); hunks: -0,0 +1,363; symbols: Inkling2MessageController, __init__, forward, Inkling2LoopDecoderLayer
+  - `vllm/models/inkling2/amd/moe.py` modified +224/-14 (238 lines); hunks: -1,29 +1,146; -49,8 +166,12 @@ def __init__(self, config) -> None:; symbols: _expert_quant_spec, _bf16_activations, Inkling2Gate, __init__
+  - `tests/models/inkling2/test_model.py` modified +172/-33 (205 lines); hunks: -21,15 +21,19; -72,28 +76,35; symbols: _mixed_quant_config, _write_model, _tiny_looped_llm, _prompt_logprobs
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/inkling2/amd/ops/nvfp4_bmm.py
+@@ -0,0 +1,462 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""NVFP4 expert GEMMs for GPUs without NVFP4 MMA (RDNA4), and expert GEMMs
++of bf16 activations (W4A16 / W8A16).
++The NVFP4 values of both operands (e2m1, with an e4m3 scale per 16 values)
++are decoded to fp16 and multiplied with fp32 accumulation, then each output
+diff -- tests/models/inkling2/test_moe.py
+@@ -11,15 +11,19 @@
++_cuda_sm12x = (
++    current_platform.is_cuda() and current_platform.is_device_capability_family(120)
++)
+-    or current_platform.is_device_capability_family(120)
++    or _cuda_sm12x
+-        "Inkling2 MoE requires Hopper, Blackwell, gfx942 or gfx950",
+diff -- vllm/models/inkling2/amd/loop.py
+@@ -0,0 +1,363 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/inkling2/amd/ops/nvfp4_bmm.py` added +462/-0; `vllm/models/inkling2/amd/loop.py` added +363/-0; `vllm/models/inkling2/amd/moe.py` modified +224/-14; `vllm/models/inkling2/amd/ops/nvfp4.py` added +193/-0; `vllm/models/inkling2/amd/ops/activation.py` modified +126/-27; `vllm/models/inkling2/amd/attention.py` modified +104/-26
+  - tests: `tests/models/inkling2/test_moe.py` modified +341/-91; `tests/models/inkling2/test_model.py` modified +172/-33
+- Risk and verification: The selected diff files include tests in `tests/models/inkling2/test_moe.py`, `tests/models/inkling2/test_model.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

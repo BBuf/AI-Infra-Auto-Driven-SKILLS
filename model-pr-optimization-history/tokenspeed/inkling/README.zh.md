@@ -28,7 +28,7 @@
 | `test/agentic_benchmark/inkling/tokenspeed/collect_outputs.py` | 未匹配到收录的 PR |
 | `test/agentic_benchmark/inkling/tokenspeed/configs/attn_tp4_moe_ep4.sh` | 未匹配到收录的 PR |
 | `test/agentic_benchmark/inkling/tokenspeed/configs/attn_tp4_moe_tp4.sh` | 未匹配到收录的 PR |
-| `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` | [#1150](https://github.com/lightseekorg/tokenspeed/pull/1150), [#1960](https://github.com/lightseekorg/tokenspeed/pull/1960), [#2232](https://github.com/lightseekorg/tokenspeed/pull/2232) |
+| `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` | [#1150](https://github.com/lightseekorg/tokenspeed/pull/1150), [#1960](https://github.com/lightseekorg/tokenspeed/pull/1960), [#2232](https://github.com/lightseekorg/tokenspeed/pull/2232), [#4552](https://github.com/lightseekorg/tokenspeed/pull/4552) |
 | `test/ci/eval/inkling-nvfp4-mtp-evalscope-aime25.yaml` | [#1150](https://github.com/lightseekorg/tokenspeed/pull/1150), [#2665](https://github.com/lightseekorg/tokenspeed/pull/2665) |
 | `test/runtime/layers/test_inkling2_moe.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3398](https://github.com/lightseekorg/tokenspeed/pull/3398) |
 | `test/runtime/models/inkling_fixtures.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827) |
@@ -86,10 +86,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [8573652c428e](https://github.com/lightseekorg/tokenspeed/commit/8573652c428e41d8c5c735fe502534092c20108c)（2026-12-08）
-- git 追溯 PR 数: 17
+- Git 时间线核对至 [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c)（2026-12-12）
+- git 追溯 PR 数: 18
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 17
+- 当前文档总 PR 数: 18
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -114,6 +114,7 @@
 | 2026-11-13 | [#3398](https://github.com/lightseekorg/tokenspeed/pull/3398) | merged | fix(inkling2): minor fixes | `test/runtime/models/test_inkling2_config.py`, `python/tokenspeed/runtime/models/inkling2.py`, `python/tokenspeed/runtime/configs/inkling2.py` |
 | 2026-11-21 | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) | merged | feat(model): day 0 support for Inkling 2 Mini | `test/runtime/models/test_inkling2_loop.py`, `python/tokenspeed/runtime/models/inkling2_monokernel.py`, `python/tokenspeed/runtime/models/inkling2.py` |
 | 2026-11-24 | [#3714](https://github.com/lightseekorg/tokenspeed/pull/3714) | merged | fix(inkling2): guard Iris imports on Ascend | `python/tokenspeed/runtime/models/inkling2_monokernel.py` |
+| 2026-12-11 | [#4552](https://github.com/lightseekorg/tokenspeed/pull/4552) | merged | ci(amd): disable the post-submit Inkling AIME25 eval on MI350 | `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` |
 
 ## 逐 PR diff 审计卡
 
@@ -731,6 +732,29 @@ diff -- python/tokenspeed/runtime/models/inkling2_monokernel.py
 - 提取文件（未人工审阅）:
   - runtime: `python/tokenspeed/runtime/models/inkling2_monokernel.py` modified +11/-6
 - 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/inkling2_monokernel.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #4552 - ci(amd): disable the post-submit Inkling AIME25 eval on MI350
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4552
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml`；关联提交 `0a35bfd17ef0`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+1/-1，可读 patch 10 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` modified +1/-1 (2 lines); hunks: -2,8 +2,8 @@ api_version: ci.tokenspeed.io/v1。
+- 代码 diff 细节:
+  - `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` modified +1/-1 (2 lines); hunks: -2,8 +2,8 @@ api_version: ci.tokenspeed.io/v1
+- 关键代码摘录:
+
+```diff
+diff -- test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml
+@@ -2,8 +2,8 @@ api_version: ci.tokenspeed.io/v1
++# Manual only for now: post-submit runs on MI350 are disabled.
+-  - post-submit
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

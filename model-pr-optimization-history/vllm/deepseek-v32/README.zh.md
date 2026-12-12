@@ -7,7 +7,7 @@
 | `examples/ray_serving/elastic_ep/serve_deepseek_v2.sh` | 未匹配到收录的 PR |
 | `recipes/models/deepseek-ai/DeepSeek-V3.2-Exp.yaml` | 未匹配到收录的 PR |
 | `recipes/models/deepseek-ai/DeepSeek-V3.2.yaml` | 未匹配到收录的 PR |
-| `rust/src/chat/src/renderer/deepseek_v32/encoding.rs` | [#45155](https://github.com/vllm-project/vllm/pull/45155), [#56593](https://github.com/vllm-project/vllm/pull/56593), [#66103](https://github.com/vllm-project/vllm/pull/66103), [#71597](https://github.com/vllm-project/vllm/pull/71597) |
+| `rust/src/chat/src/renderer/deepseek_v32/encoding.rs` | [#71597](https://github.com/vllm-project/vllm/pull/71597) |
 | `rust/src/chat/src/renderer/deepseek_v32/fixtures/test_input.json` | 未匹配到收录的 PR |
 | `rust/src/chat/src/renderer/deepseek_v32/fixtures/test_input_developer_tools.json` | 未匹配到收录的 PR |
 | `rust/src/chat/src/renderer/deepseek_v32/fixtures/test_input_search_w_date.json` | 未匹配到收录的 PR |
@@ -17,50 +17,50 @@
 | `rust/src/chat/src/renderer/deepseek_v32/fixtures/test_output_search_wo_date.txt` | 未匹配到收录的 PR |
 | `rust/src/chat/src/renderer/deepseek_v32/fixtures/test_output_vllm_parity.txt` | 未匹配到收录的 PR |
 | `rust/src/chat/src/renderer/deepseek_v32/mod.rs` | 未匹配到收录的 PR |
-| `rust/src/chat/src/renderer/deepseek_v32/tests.rs` | [#45155](https://github.com/vllm-project/vllm/pull/45155), [#56593](https://github.com/vllm-project/vllm/pull/56593), [#66103](https://github.com/vllm-project/vllm/pull/66103), [#71597](https://github.com/vllm-project/vllm/pull/71597) |
+| `rust/src/chat/src/renderer/deepseek_v32/tests.rs` | [#71597](https://github.com/vllm-project/vllm/pull/71597) |
 | `rust/src/chat/tests/grammar_replay/DeepSeek-V3.2-Exp.json` | 未匹配到收录的 PR |
 | `rust/src/chat/tests/grammar_replay/DeepSeek-V3.2-Exp.txt` | 未匹配到收录的 PR |
 | `rust/src/parser/benches/deepseek_v32.rs` | 未匹配到收录的 PR |
 | `rust/src/parser/src/tool/deepseek_dsml/deepseek_v32.rs` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/DeepSeek-V3.2-DP.yaml` | [#33566](https://github.com/vllm-project/vllm/pull/33566) |
-| `tests/evals/gsm8k/configs/DeepSeek-V3.2-DP_MI355.yaml` | [#64734](https://github.com/vllm-project/vllm/pull/64734) |
-| `tests/evals/gsm8k/configs/DeepSeek-V3.2-TP.yaml` | [#33566](https://github.com/vllm-project/vllm/pull/33566) |
-| `tests/evals/gsm8k/configs/DeepSeek-V3.2-TP_MI355.yaml` | [#64734](https://github.com/vllm-project/vllm/pull/64734) |
-| `tests/kernels/test_fused_deepseek_v32_norm_rope.py` | [#46876](https://github.com/vllm-project/vllm/pull/46876), [#47207](https://github.com/vllm-project/vllm/pull/47207), [#50005](https://github.com/vllm-project/vllm/pull/50005), [#51915](https://github.com/vllm-project/vllm/pull/51915), [#52046](https://github.com/vllm-project/vllm/pull/52046), [#52381](https://github.com/vllm-project/vllm/pull/52381) |
+| `tests/evals/gsm8k/configs/DeepSeek-V3.2-DP.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/DeepSeek-V3.2-DP_MI355.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/DeepSeek-V3.2-TP.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/DeepSeek-V3.2-TP_MI355.yaml` | 未匹配到收录的 PR |
+| `tests/kernels/test_fused_deepseek_v32_norm_rope.py` | 未匹配到收录的 PR |
 | `tests/model_executor/test_deepseek_v2_sequence_parallel.py` | 未匹配到收录的 PR |
-| `tests/models/deepseek_v32/test_pp_topk.py` | [#59961](https://github.com/vllm-project/vllm/pull/59961), [#68074](https://github.com/vllm-project/vllm/pull/68074) |
-| `tests/models/deepseek_v32/test_sequence_parallel.py` | [#51434](https://github.com/vllm-project/vllm/pull/51434), [#59961](https://github.com/vllm-project/vllm/pull/59961), [#68074](https://github.com/vllm-project/vllm/pull/68074) |
+| `tests/models/deepseek_v32/test_pp_topk.py` | [#68074](https://github.com/vllm-project/vllm/pull/68074) |
+| `tests/models/deepseek_v32/test_sequence_parallel.py` | [#68074](https://github.com/vllm-project/vllm/pull/68074) |
 | `tests/models/deepseek_v32/test_shardq_sequence_parallel.py` | [#68074](https://github.com/vllm-project/vllm/pull/68074) |
 | `tests/parser/engine/test_deepseek_v32.py` | 未匹配到收录的 PR |
 | `tests/renderers/test_deepseek_v32.py` | [#64493](https://github.com/vllm-project/vllm/pull/64493) |
-| `tests/tool_parsers/test_deepseekv32_tool_parser.py` | [#33703](https://github.com/vllm-project/vllm/pull/33703), [#36056](https://github.com/vllm-project/vllm/pull/36056), [#41198](https://github.com/vllm-project/vllm/pull/41198), [#41801](https://github.com/vllm-project/vllm/pull/41801), [#43019](https://github.com/vllm-project/vllm/pull/43019), [#43255](https://github.com/vllm-project/vllm/pull/43255), [#58780](https://github.com/vllm-project/vllm/pull/58780) |
-| `vllm/model_executor/models/deepseek_mtp.py` | [#25896](https://github.com/vllm-project/vllm/pull/25896), [#38684](https://github.com/vllm-project/vllm/pull/38684), [#38870](https://github.com/vllm-project/vllm/pull/38870), [#48036](https://github.com/vllm-project/vllm/pull/48036) |
-| `vllm/model_executor/models/deepseek_v2.py` | [#25896](https://github.com/vllm-project/vllm/pull/25896), [#25999](https://github.com/vllm-project/vllm/pull/25999), [#26456](https://github.com/vllm-project/vllm/pull/26456), [#26465](https://github.com/vllm-project/vllm/pull/26465), [#26670](https://github.com/vllm-project/vllm/pull/26670), [#26763](https://github.com/vllm-project/vllm/pull/26763), [#27532](https://github.com/vllm-project/vllm/pull/27532), [#27568](https://github.com/vllm-project/vllm/pull/27568), [#28968](https://github.com/vllm-project/vllm/pull/28968), [#29287](https://github.com/vllm-project/vllm/pull/29287), [#30841](https://github.com/vllm-project/vllm/pull/30841), [#31046](https://github.com/vllm-project/vllm/pull/31046), ... (25 total) |
-| `vllm/models/deepseek_v32/__init__.py` | [#46808](https://github.com/vllm-project/vllm/pull/46808), [#47207](https://github.com/vllm-project/vllm/pull/47207), [#51915](https://github.com/vllm-project/vllm/pull/51915) |
-| `vllm/models/deepseek_v32/amd/__init__.py` | [#47207](https://github.com/vllm-project/vllm/pull/47207) |
-| `vllm/models/deepseek_v32/amd/model.py` | [#47207](https://github.com/vllm-project/vllm/pull/47207), [#59961](https://github.com/vllm-project/vllm/pull/59961) |
-| `vllm/models/deepseek_v32/amd/mtp.py` | [#47207](https://github.com/vllm-project/vllm/pull/47207), [#67704](https://github.com/vllm-project/vllm/pull/67704), [#68632](https://github.com/vllm-project/vllm/pull/68632) |
-| `vllm/models/deepseek_v32/amd/rocm.py` | [#47207](https://github.com/vllm-project/vllm/pull/47207), [#50904](https://github.com/vllm-project/vllm/pull/50904), [#51425](https://github.com/vllm-project/vllm/pull/51425), [#51915](https://github.com/vllm-project/vllm/pull/51915) |
-| `vllm/models/deepseek_v32/attention.py` | [#47207](https://github.com/vllm-project/vllm/pull/47207), [#50005](https://github.com/vllm-project/vllm/pull/50005), [#50904](https://github.com/vllm-project/vllm/pull/50904), [#51298](https://github.com/vllm-project/vllm/pull/51298), [#51425](https://github.com/vllm-project/vllm/pull/51425), [#51915](https://github.com/vllm-project/vllm/pull/51915), [#52046](https://github.com/vllm-project/vllm/pull/52046), [#53021](https://github.com/vllm-project/vllm/pull/53021), [#59961](https://github.com/vllm-project/vllm/pull/59961), [#65947](https://github.com/vllm-project/vllm/pull/65947) |
-| `vllm/models/deepseek_v32/common/__init__.py` | [#47207](https://github.com/vllm-project/vllm/pull/47207) |
-| `vllm/models/deepseek_v32/common/kernels.py` | [#47207](https://github.com/vllm-project/vllm/pull/47207), [#50005](https://github.com/vllm-project/vllm/pull/50005), [#51915](https://github.com/vllm-project/vllm/pull/51915), [#52046](https://github.com/vllm-project/vllm/pull/52046), [#52381](https://github.com/vllm-project/vllm/pull/52381) |
-| `vllm/models/deepseek_v32/nvidia/__init__.py` | [#46808](https://github.com/vllm-project/vllm/pull/46808) |
+| `tests/tool_parsers/test_deepseekv32_tool_parser.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/deepseek_mtp.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/deepseek_v2.py` | [#65842](https://github.com/vllm-project/vllm/pull/65842), [#68948](https://github.com/vllm-project/vllm/pull/68948) |
+| `vllm/models/deepseek_v32/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/deepseek_v32/amd/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/deepseek_v32/amd/model.py` | 未匹配到收录的 PR |
+| `vllm/models/deepseek_v32/amd/mtp.py` | [#67704](https://github.com/vllm-project/vllm/pull/67704), [#68632](https://github.com/vllm-project/vllm/pull/68632) |
+| `vllm/models/deepseek_v32/amd/rocm.py` | 未匹配到收录的 PR |
+| `vllm/models/deepseek_v32/attention.py` | [#65947](https://github.com/vllm-project/vllm/pull/65947) |
+| `vllm/models/deepseek_v32/common/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/deepseek_v32/common/kernels.py` | 未匹配到收录的 PR |
+| `vllm/models/deepseek_v32/nvidia/__init__.py` | 未匹配到收录的 PR |
 | `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` | 未匹配到收录的 PR |
-| `vllm/models/deepseek_v32/nvidia/model.py` | [#46808](https://github.com/vllm-project/vllm/pull/46808), [#46876](https://github.com/vllm-project/vllm/pull/46876), [#47207](https://github.com/vllm-project/vllm/pull/47207), [#51434](https://github.com/vllm-project/vllm/pull/51434), [#59961](https://github.com/vllm-project/vllm/pull/59961), [#65947](https://github.com/vllm-project/vllm/pull/65947), [#68074](https://github.com/vllm-project/vllm/pull/68074), [#72131](https://github.com/vllm-project/vllm/pull/72131) |
-| `vllm/models/deepseek_v32/nvidia/mtp.py` | [#46808](https://github.com/vllm-project/vllm/pull/46808), [#46876](https://github.com/vllm-project/vllm/pull/46876), [#47207](https://github.com/vllm-project/vllm/pull/47207), [#48036](https://github.com/vllm-project/vllm/pull/48036), [#51434](https://github.com/vllm-project/vllm/pull/51434), [#68632](https://github.com/vllm-project/vllm/pull/68632) |
+| `vllm/models/deepseek_v32/nvidia/model.py` | [#65947](https://github.com/vllm-project/vllm/pull/65947), [#68074](https://github.com/vllm-project/vllm/pull/68074), [#72131](https://github.com/vllm-project/vllm/pull/72131) |
+| `vllm/models/deepseek_v32/nvidia/mtp.py` | [#68632](https://github.com/vllm-project/vllm/pull/68632) |
 | `vllm/models/deepseek_v32/nvidia/ops/__init__.py` | 未匹配到收录的 PR |
 | `vllm/models/deepseek_v32/nvidia/ops/fused_q_cutedsl.py` | 未匹配到收录的 PR |
-| `vllm/parser/deepseek_v32.py` | [#58780](https://github.com/vllm-project/vllm/pull/58780) |
-| `vllm/renderers/deepseek_v32.py` | [#33855](https://github.com/vllm-project/vllm/pull/33855) |
-| `vllm/tokenizers/deepseek_v32.py` | [#30658](https://github.com/vllm-project/vllm/pull/30658), [#33855](https://github.com/vllm-project/vllm/pull/33855), [#37004](https://github.com/vllm-project/vllm/pull/37004), [#64493](https://github.com/vllm-project/vllm/pull/64493) |
-| `vllm/tokenizers/deepseek_v32_encoding.py` | [#29837](https://github.com/vllm-project/vllm/pull/29837), [#30025](https://github.com/vllm-project/vllm/pull/30025), [#31147](https://github.com/vllm-project/vllm/pull/31147), [#32884](https://github.com/vllm-project/vllm/pull/32884), [#64493](https://github.com/vllm-project/vllm/pull/64493) |
+| `vllm/parser/deepseek_v32.py` | 未匹配到收录的 PR |
+| `vllm/renderers/deepseek_v32.py` | 未匹配到收录的 PR |
+| `vllm/tokenizers/deepseek_v32.py` | [#64493](https://github.com/vllm-project/vllm/pull/64493) |
+| `vllm/tokenizers/deepseek_v32_encoding.py` | [#64493](https://github.com/vllm-project/vllm/pull/64493) |
 | `vllm/tool_parsers/deepseekv32_engine_tool_parser.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 64
-- 原文档显式引用补充 PR 数: 15
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 9
+- 原文档显式引用补充 PR 数: 70
 - 当前文档总 PR 数: 79
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

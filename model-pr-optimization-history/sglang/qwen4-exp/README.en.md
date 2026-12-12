@@ -6,20 +6,21 @@
 | --- | --- |
 | `python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py` | [#39614](https://github.com/sgl-project/sglang/pull/39614), [#55674](https://github.com/sgl-project/sglang/pull/55674) |
 | `python/sglang/srt/configs/qwen4_exp.py` | [#55674](https://github.com/sgl-project/sglang/pull/55674) |
-| `python/sglang/srt/models/qwen4_exp.py` | [#37570](https://github.com/sgl-project/sglang/pull/37570), [#38878](https://github.com/sgl-project/sglang/pull/38878), [#38900](https://github.com/sgl-project/sglang/pull/38900), [#39928](https://github.com/sgl-project/sglang/pull/39928), [#40501](https://github.com/sgl-project/sglang/pull/40501), [#42175](https://github.com/sgl-project/sglang/pull/42175), [#42478](https://github.com/sgl-project/sglang/pull/42478), [#43032](https://github.com/sgl-project/sglang/pull/43032), [#43048](https://github.com/sgl-project/sglang/pull/43048), [#46248](https://github.com/sgl-project/sglang/pull/46248), [#46543](https://github.com/sgl-project/sglang/pull/46543), [#48648](https://github.com/sgl-project/sglang/pull/48648), ... (15 total) |
-| `python/sglang/srt/models/qwen4_exp_mtp.py` | no retained PR matched this path |
+| `python/sglang/srt/models/qwen4_exp.py` | [#37570](https://github.com/sgl-project/sglang/pull/37570), [#38878](https://github.com/sgl-project/sglang/pull/38878), [#38900](https://github.com/sgl-project/sglang/pull/38900), [#39928](https://github.com/sgl-project/sglang/pull/39928), [#40501](https://github.com/sgl-project/sglang/pull/40501), [#42175](https://github.com/sgl-project/sglang/pull/42175), [#42478](https://github.com/sgl-project/sglang/pull/42478), [#43032](https://github.com/sgl-project/sglang/pull/43032), [#43048](https://github.com/sgl-project/sglang/pull/43048), [#46248](https://github.com/sgl-project/sglang/pull/46248), [#46543](https://github.com/sgl-project/sglang/pull/46543), [#48648](https://github.com/sgl-project/sglang/pull/48648), ... (20 total) |
+| `python/sglang/srt/models/qwen4_exp_mtp.py` | [#55681](https://github.com/sgl-project/sglang/pull/55681) |
 | `test/registered/e2e/disaggregation/test_qwen4_exp_pd_kv_cache_sharding.py` | [#44447](https://github.com/sgl-project/sglang/pull/44447) |
 | `test/registered/e2e/disaggregation/test_qwen4_exp_pd_kv_cache_sharding_nixl.py` | [#44447](https://github.com/sgl-project/sglang/pull/44447) |
 | `test/registered/e2e/disaggregation/test_qwen4_exp_pd_prefill_cp.py` | no retained PR matched this path |
 | `test/registered/e2e/models/test_qwen4_exp_models.py` | [#39662](https://github.com/sgl-project/sglang/pull/39662) |
 | `test/registered/unit/layer_boundary/test_qwen4_exp_ple_rows.py` | [#42478](https://github.com/sgl-project/sglang/pull/42478), [#43048](https://github.com/sgl-project/sglang/pull/43048) |
+| `test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py` | [#55193](https://github.com/sgl-project/sglang/pull/55193) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 19
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 24
 - Extra PRs preserved from existing docs: 2
-- Total PRs in this document: 21
+- Total PRs in this document: 26
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -48,6 +49,11 @@
 | 2026-11-30 | [#51216](https://github.com/sgl-project/sglang/pull/51216) | merged | [Fix] qwen4: Align fused verify state rows with PP commit | `python/sglang/srt/models/qwen4_exp.py` |
 | 2026-12-03 | [#50024](https://github.com/sgl-project/sglang/pull/50024) | merged | [Perf] [AMD] Qwen3.8-Flash-Next: Pack the FP8 GDN input projections on ROCm | `python/sglang/srt/models/qwen4_exp.py` |
 | 2026-12-07 | [#55674](https://github.com/sgl-project/sglang/pull/55674) | merged | [Feat] config: Load qwen4 and qwen4_moe checkpoints as Qwen4-Exp | `python/sglang/srt/configs/qwen4_exp.py`, `python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py` |
+| 2026-12-09 | [#54948](https://github.com/sgl-project/sglang/pull/54948) | merged | [Fix] qwen4_exp: Drop pending PLE prefetches when a forward aborts | `python/sglang/srt/models/qwen4_exp.py` |
+| 2026-12-09 | [#55193](https://github.com/sgl-project/sglang/pull/55193) | merged | [Perf] [AMD] qwen4-exp: Qwen4 Day0-4 Pack the BF16 GDN input projections and take tuned row-major small-M GEMMs on gfx950 | `test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py`, `python/sglang/srt/models/qwen4_exp.py` |
+| 2026-12-09 | [#56689](https://github.com/sgl-project/sglang/pull/56689) | merged | [Fix] qwen4_exp: Read the AITER switch through use_aiter() | `python/sglang/srt/models/qwen4_exp.py` |
+| 2026-12-09 | [#55681](https://github.com/sgl-project/sglang/pull/55681) | merged | [Feat] qwen4: Capture aux hidden states for EAGLE3 and DFlash drafts | `python/sglang/srt/models/qwen4_exp.py`, `python/sglang/srt/models/qwen4_exp_mtp.py` |
+| 2026-12-12 | [#55888](https://github.com/sgl-project/sglang/pull/55888) | merged | [Perf] startup: Read the checkpoint into the page cache during startup and slim the Qwen4 weight load | `python/sglang/srt/models/qwen4_exp.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -303,12 +309,30 @@ No textual patch was returned by GitHub for the selected changed files.
 
 ### PR #43032 - [Feat] Qwen3.8-Flash-Next: Avoid padded PLE prefill activations
 
-Merged on 2026-11-10 as [626b95d5](https://github.com/sgl-project/sglang/commit/626b95d503321e01bd145b12b2f82aac43d78fc0). Reviewed the full [824-line diff across five files](https://github.com/sgl-project/sglang/pull/43032/files) (+719/−4).
+- Link: https://github.com/sgl-project/sglang/pull/43032
+- Status/date: merged / 2026-11-10
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/qwen4_exp.py`; associated commits `626b95d50332`; preserved from an explicit existing history/skill citation
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +719/-4, 803 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/qwen4_exp.py` modified +77/-0 (77 lines); hunks: -182,6 +182,7 @@ class _PLEBatch(msgspec.Struct, frozen=True):; -285,6 +286,7 @@ def _prepare_ple_batch(; symbols: _PLEBatch, _prepare_ple_batch, _pad_token_rows, touching `_PLEBatch, _prepare_ple_batch, _pad_token_rows`.
+- Code diff details:
+  - `python/sglang/srt/models/qwen4_exp.py` modified +77/-0 (77 lines); hunks: -182,6 +182,7 @@ class _PLEBatch(msgspec.Struct, frozen=True):; -285,6 +286,7 @@ def _prepare_ple_batch(; symbols: _PLEBatch, _prepare_ple_batch, _pad_token_rows
+- Key code excerpts:
 
-- **Motivation.** In a batch of unequal-length requests, the previous per-layer embedding (PLE) prefill convolution padded each row to the longest request. The new path consumes the packed activations and records each request’s start and length.
-- **Model dispatch.** In `qwen4_exp.py`, `_prepare_ple_batch` carries the packed prefix sums for EXTEND and MIXED. `_use_qwen4_varlen_prefill` checks the fusion switch, platform, mode and tensor metadata. `_short_conv` calls the new op and then executes `return F.silu(conv_output)`.
-- **Kernels and state.** `kernels/ops/mamba/__init__.py` registers the op. In `qwen4_short_conv.py`, the convolution reads earlier taps from the request’s saved state or the current packed input. A separate kernel writes the next state and optional radix snapshot, skipping slot zero.
-- **Regression coverage.** `test_qwen4_short_conv.py` compares outputs and mutable state with a grouped-convolution reference, including empty requests, tracked offsets and chunking. `test_prefill_cuda_graph_runner_helpers.py` exercises replay with changed request lengths and an empty middle row. The [worked trace](../../../skills/llm-torch-profiler-analysis/examples/qwen4-ple/README.md) follows this PR into the later Qwen4 checkpoint.
+```diff
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -182,6 +182,7 @@ class _PLEBatch(msgspec.Struct, frozen=True):
++    query_start_loc: torch.Tensor | None
+@@ -285,6 +286,7 @@ def _prepare_ple_batch(
++    packed_query_start_loc = None
+@@ -333,6 +335,11 @@ def _prepare_ple_batch(
++        if mode in (
++            ForwardMode.EXTEND,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/qwen4_exp.py` modified +77/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/qwen4_exp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #50318 - [Perf] qwen4-exp: gather prefill PLE rows on the host for the file-backed table
 
@@ -507,6 +531,159 @@ No textual patch was returned by GitHub for the selected changed files.
 Public dense and MoE checkpoint types use different architecture names from the experimental runtime. Normalize architecture and nested text/vision configuration on a copy, retain the source model type, and clear absent experts for dense checkpoints. The config regression checks both aliases; layernorm sequence parallelism is rejected for dense variants.
 
 `normalized = copy.deepcopy(config_dict)` · [Changed source: `python/sglang/srt/configs/qwen4_exp.py`](https://github.com/sgl-project/sglang/blob/16f6c2486550c81cb373efd13c5e02c74035cb1f/python/sglang/srt/configs/qwen4_exp.py) · [Full patch, 383 lines, 6 files, +232/−10](https://github.com/sgl-project/sglang/pull/55674/files)
+
+### PR #54948 - [Fix] qwen4_exp: Drop pending PLE prefetches when a forward aborts
+
+- Link: https://github.com/sgl-project/sglang/pull/54948
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/qwen4_exp.py`; associated commits `b9903537f848`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +107/-35, 167 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/qwen4_exp.py` modified +49/-34 (83 lines); hunks: -1531,6 +1531,13 @@ def _consume_prefetched_embeddings(; -2382,41 +2389,49 @@ def forward(; symbols: _consume_prefetched_embeddings, drop_prefetch, forward, touching `_consume_prefetched_embeddings, drop_prefetch, forward`.
+- Code diff details:
+  - `python/sglang/srt/models/qwen4_exp.py` modified +49/-34 (83 lines); hunks: -1531,6 +1531,13 @@ def _consume_prefetched_embeddings(; -2382,41 +2389,49 @@ def forward(; symbols: _consume_prefetched_embeddings, drop_prefetch, forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -1531,6 +1531,13 @@ def _consume_prefetched_embeddings(
++    def drop_prefetch(self) -> None:
++        if self._prefetch_state is not None:
++            torch.get_device_module().current_stream().wait_stream(
++                self._prefetch_stream
++            )
++            self._prefetch_state = None
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/qwen4_exp.py` modified +49/-34
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/qwen4_exp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #55193 - [Perf] [AMD] qwen4-exp: Qwen4 Day0-4 Pack the BF16 GDN input projections and take tuned row-major small-M GEMMs on gfx950
+
+- Link: https://github.com/sgl-project/sglang/pull/55193
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/qwen4_exp.py`, `test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py`; associated commits `8e172904b779`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +103/-11, 181 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py` added +50/-0 (50 lines); hunks: -0,0 +1,50; symbols: TestQwen4ExpPackedInProjGfx950, test_qwen4_exp_text_is_in_rocm_packed_fp8_types, test_rowmajor_table_covers_qwen4_35b_shapes, test_conditional_generation_forwards_prepare_before_cuda_graph_capture, touching `TestQwen4ExpPackedInProjGfx950, test_qwen4_exp_text_is_in_rocm_packed_fp8_types, test_rowmajor_table_covers_qwen4_35b_shapes`; `python/sglang/srt/models/qwen4_exp.py` modified +22/-2 (24 lines); hunks: -66,7 +66,10; -113,10 +116,18; symbols: _ple_table_is_fp8, __init__, touching `_ple_table_is_fp8, __init__`.
+- Code diff details:
+  - `test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py` added +50/-0 (50 lines); hunks: -0,0 +1,50; symbols: TestQwen4ExpPackedInProjGfx950, test_qwen4_exp_text_is_in_rocm_packed_fp8_types, test_rowmajor_table_covers_qwen4_35b_shapes, test_conditional_generation_forwards_prepare_before_cuda_graph_capture
+  - `python/sglang/srt/models/qwen4_exp.py` modified +22/-2 (24 lines); hunks: -66,7 +66,10; -113,10 +116,18; symbols: _ple_table_is_fp8, __init__
+- Key code excerpts:
+
+```diff
+diff -- test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py
+@@ -0,0 +1,50 @@
++"""Qwen4-Exp BF16 packed GDN in_proj + gfx950 row-major shape registration."""
++import unittest
++from unittest.mock import MagicMock
++from sglang.kernels.ops.gemm import bf16_tiled_small_m_gemm as gemm
++from sglang.srt.models import qwen3_5 as q35
++from sglang.srt.models.qwen4_exp import (
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -66,7 +66,10 @@
+-from sglang.srt.layers.quantization.unquant import UnquantizedEmbeddingMethod
++from sglang.srt.layers.quantization.unquant import (
++    UnquantizedEmbeddingMethod,
++    register_gfx950_unquantized_gemm_shapes,
++)
+@@ -113,10 +116,18 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py` added +50/-0
+  - runtime: `python/sglang/srt/models/qwen4_exp.py` modified +22/-2
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #56689 - [Fix] qwen4_exp: Read the AITER switch through use_aiter()
+
+- Link: https://github.com/sgl-project/sglang/pull/56689
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/qwen4_exp.py`; associated commits `2814608a6cf9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +2/-3, 20 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/qwen4_exp.py` modified +2/-3 (5 lines); hunks: -117,17 +117,16.
+- Code diff details:
+  - `python/sglang/srt/models/qwen4_exp.py` modified +2/-3 (5 lines); hunks: -117,17 +117,16
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -117,17 +117,16 @@
+-    get_bool_env_var,
+-    is_hip,
++from sglang.srt.utils.aiter import use_aiter
+-_use_aiter = get_bool_env_var("SGLANG_USE_AITER") and is_hip()
++_use_aiter = use_aiter()
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/qwen4_exp.py` modified +2/-3
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/qwen4_exp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #55681 - [Feat] qwen4: Capture aux hidden states for EAGLE3 and DFlash drafts
+
+- Link: https://github.com/sgl-project/sglang/pull/55681
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/qwen4_exp.py`, `python/sglang/srt/models/qwen4_exp_mtp.py`; associated commits `0f853ba6428b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +30/-25, 120 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/qwen4_exp.py` modified +29/-18 (47 lines); hunks: -1936,16 +1936,18 @@ def _prepare_attn_stage(; -2034,7 +2036,10 @@ def forward(; symbols: _prepare_attn_stage, _run_ffn_stage, forward, touching `_prepare_attn_stage, _run_ffn_stage, forward`; `python/sglang/srt/models/qwen4_exp_mtp.py` modified +1/-7 (8 lines); hunks: -206,19 +206,13 @@ def forward(; symbols: forward, touching `forward`.
+- Code diff details:
+  - `python/sglang/srt/models/qwen4_exp.py` modified +29/-18 (47 lines); hunks: -1936,16 +1936,18 @@ def _prepare_attn_stage(; -2034,7 +2036,10 @@ def forward(; symbols: _prepare_attn_stage, _run_ffn_stage, forward
+  - `python/sglang/srt/models/qwen4_exp_mtp.py` modified +1/-7 (8 lines); hunks: -206,19 +206,13 @@ def forward(; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -1936,16 +1936,18 @@ def _prepare_attn_stage(
++        captured: Optional[AuxHiddenStateList] = None,
+-        if self.ple is None:
+-            return self.attn_boundary.prepare(hidden_states, forward_batch)
+-            return self.attn_boundary.prepare(hidden_states, forward_batch)
++            hidden_states = self.attn_boundary.prepare(hidden_states, forward_batch)
++        if captured is not None:
+diff -- python/sglang/srt/models/qwen4_exp_mtp.py
+@@ -206,19 +206,13 @@ def forward(
+-                model_output = self.model(
++                hidden_states, hc_hidden_states, _ = self.model(
+-            hc_hidden_states = None
+-            if isinstance(model_output, tuple):
+-                hidden_states, hc_hidden_states = model_output
+-            else:
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/qwen4_exp.py` modified +29/-18; `python/sglang/srt/models/qwen4_exp_mtp.py` modified +1/-7
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/qwen4_exp.py`, `python/sglang/srt/models/qwen4_exp_mtp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #55888 - [Perf] startup: Read the checkpoint into the page cache during startup and slim the Qwen4 weight load
+
+- Link: https://github.com/sgl-project/sglang/pull/55888
+- Status/date: merged / 2026-12-12
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/qwen4_exp.py`; associated commits `6c6657e6858d`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +523/-6, 600 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/qwen4_exp.py` modified +29/-1 (30 lines); hunks: -2,6 +2,7; -2552,6 +2553,32 @@ def forward(; symbols: forward, _expert_mapping_matcher, match, Qwen4ExpForConditionalGeneration, touching `forward, _expert_mapping_matcher, match`.
+- Code diff details:
+  - `python/sglang/srt/models/qwen4_exp.py` modified +29/-1 (30 lines); hunks: -2,6 +2,7; -2552,6 +2553,32 @@ def forward(; symbols: forward, _expert_mapping_matcher, match, Qwen4ExpForConditionalGeneration
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -2,6 +2,7 @@
++import re
+@@ -2552,6 +2553,32 @@ def forward(
++def _expert_mapping_matcher(expert_params_mapping):
++    """The entries of ``expert_params_mapping`` whose weight name occurs in a
++    checkpoint name, in mapping order: what a scan of the whole mapping visits,
++    without testing every expert of every projection for each name."""
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/qwen4_exp.py` modified +29/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/qwen4_exp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

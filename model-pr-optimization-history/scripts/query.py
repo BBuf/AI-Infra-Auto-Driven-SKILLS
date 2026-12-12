@@ -219,19 +219,42 @@ def _matching_lines(doc: Doc, terms: list[str], limit: int = 6) -> list[str]:
     return fallback
 
 
+def _review_note(doc: Doc, query: str) -> re.Match[str] | None:
+    """Find a dated preamble dedicated to this PR, excluding incidental mentions."""
+    repo = next(repo for repo, framework in REPO_TO_FRAMEWORK.items() if framework == doc.framework)
+    link = re.escape(f"https://github.com/{repo}/pull/{query[1:]}")
+    review = re.compile(
+        rf"^## \d{{4}}-\d{{2}}-\d{{2}} [^\n]+\n\n"
+        rf"\[PR {query}\]\({link}\).*?(?=^#{{1,3}} |\Z)",
+        re.M | re.S | re.I,
+    )
+    boundary = re.search(r"^## (?:Implementation File Coverage|模型实现文件覆盖)$", doc.text, re.M)
+    return review.search(doc.text, 0, boundary.start() if boundary else len(doc.text))
+
+
 def _search(docs: list[Doc], query: str, limit: int, paths_only: bool = False) -> None:
     if re.fullmatch(r"#[0-9]+", query):
         card = re.compile(rf"^#{{2,3}} PR {query}\b.*?(?=^#{{1,3}} |\Z)", re.M | re.S)
-        matches = [(doc, match) for doc in docs if (match := card.search(doc.text))]
-        for doc, match in matches[:limit]:
+        matches = [
+            (doc, match, _review_note(doc, query))
+            for doc in docs
+            if (match := card.search(doc.text))
+        ]
+        # The same PR can occur under several model families. Show the one
+        # carrying the dedicated review first, even when --limit is 1.
+        matches.sort(key=lambda item: item[2] is None)
+        for doc, match, review in matches[:limit]:
             path = doc.path.relative_to(ROOT)
             if paths_only:
                 print(path)
             else:
-                line = doc.text.count("\n", 0, match.start()) + 1
                 print(f"## {doc.framework}/{doc.model} ({doc.path.name})")
-                print(f"Read: {path}:{line}\n")
-                print(match.group().rstrip(), end="\n\n")
+                for section in (review, match):
+                    if section is None:
+                        continue
+                    line = doc.text.count("\n", 0, section.start()) + 1
+                    print(f"Read: {path}:{line}\n")
+                    print(section.group().rstrip(), end="\n\n")
         return
 
     terms = _tokenize(query)

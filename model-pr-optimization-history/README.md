@@ -33,6 +33,10 @@ open/closed/error cache entries expire between runs; `--refetch-existing` also
 bypasses the merged cache. Hand-written dated notes (a source-head
 refresh, a backfill audit, or a reviewed kernel addendum) sit between the title
 and `Implementation File Coverage` and survive regeneration. Read them first.
+For a review dedicated to one PR, start its section with `## YYYY-MM-DD Title`,
+a blank line and a canonical `[PR #123](https://github.com/owner/repo/pull/123)`
+link. Exact-number and URL queries then return the review alongside its card.
+A passing mention elsewhere does not qualify.
 
 Previously cited open and closed PRs retain a state-labelled timeline row when
 the upstream reference resolves. Before a long refresh, scan all open PR pages. Publish the compact watch view

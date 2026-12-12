@@ -84,14 +84,14 @@
 | `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc64.yaml` | 未匹配到收录的 PR |
 | `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc8.yaml` | 未匹配到收录的 PR |
 | `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/8k1k_tp8_conc1.yaml` | 未匹配到收录的 PR |
-| ... | 167 more files omitted from table; all were used for git tracing. |
+| ... | 165 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc)（2026-12-08）
+- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
 - git 追溯 PR 数: 46
-- 原文档显式引用补充 PR 数: 1
-- 当前文档总 PR 数: 47
+- 原文档显式引用补充 PR 数: 2
+- 当前文档总 PR 数: 48
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -146,6 +146,7 @@
 | 2026-12-02 | [#22797](https://github.com/NVIDIA/TensorRT-LLM/pull/22797) | merged | [TRTLLM-17824][fix] Release checkpoint keys as the DeepSeek-R1 Modeling V2 target loads | `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` |
 | 2026-12-03 | [#23178](https://github.com/NVIDIA/TensorRT-LLM/pull/23178) | merged | [https://nvbugs/7045027][test] Fix VR200 startup timeout for DeepSeek-V3-Lite disagg tests | `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml` |
 | 2026-12-07 | [#23375](https://github.com/NVIDIA/TensorRT-LLM/pull/23375) | merged | [https://nvbugs/7088440][test] Fix SM107 startup timeout for the DeepSeek-V3-Lite FP8 NIXL disagg test | `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_nixl.yaml` |
+| 2026-12-08 | [#22285](https://github.com/NVIDIA/TensorRT-LLM/pull/22285) | merged | [TRTLLM-17824][feat] Online EPLB for the DeepSeek-R1 modeling_v2 target | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1566,6 +1567,48 @@ diff -- tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_g
 SM107 首次编译 PrimTS dense MLA 容易使 NIXL 分离部署测试在等待服务就绪时超时。DeepSeek V3-Lite 测试将两端 batch 上限都设为 8，并为 SM107 延长启动等待。复现时单独记录服务就绪时间和实际生成阶段。
 
 `server_start_timeout = 1200 if sm_version in (100, 103, 107) else 300` · [改动源码: `tests/integration/defs/disaggregated/test_disaggregated.py`](https://github.com/NVIDIA/TensorRT-LLM/blob/385f4e762e7f6dd8125679c25bbe0568d8f16984/tests/integration/defs/disaggregated/test_disaggregated.py) · [完整补丁 50 行，2 个文件，+12/−4](https://github.com/NVIDIA/TensorRT-LLM/pull/23375/files)
+
+### PR #22285 - [TRTLLM-17824][feat] Online EPLB for the DeepSeek-R1 modeling_v2 target
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22285
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/routing.py`, `tests/integration/defs/accuracy/modeling_v2/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_accuracy.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` 等 8 个文件；关联提交 `9af90299692d`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 23 个文件，+2231/-258，可读 patch 3390 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py` modified +184/-95 (279 lines); hunks: -26,10 +26,17; -80,7 +87,13; symbols: __init__, post_load_weights, forward, _dp_pad_rows，涉及 `__init__, post_load_weights, forward`；`tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py` modified +247/-12 (259 lines); hunks: -7,7 +7,8; -20,6 +21,7; symbols: _placement, _eplb_core, test_eplb_load_fills_every_slot_with_its_expert，涉及 `_placement, _eplb_core, test_eplb_load_fills_every_slot_with_its_expert`；`tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +185/-32 (217 lines); hunks: -23,7 +23,10; -66,19 +69,25; symbols: _mtp_fc1, _out1_gate_scale, _out1_scale, _out2_scale，涉及 `_mtp_fc1, _out1_gate_scale, _out1_scale`；`tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py` modified +36/-10 (46 lines); hunks: -1,22 +1,24; -83,11 +85,28 @@ def _placement(layer: int) -> list:; symbols: _placement, test_static_eplb_registers_every_routed_layer, test_eplb_registers_every_routed_layer，涉及 `_placement, test_static_eplb_registers_every_routed_layer, test_eplb_registers_every_routed_layer`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py` modified +184/-95 (279 lines); hunks: -26,10 +26,17; -80,7 +87,13; symbols: __init__, post_load_weights, forward, _dp_pad_rows
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py` modified +247/-12 (259 lines); hunks: -7,7 +7,8; -20,6 +21,7; symbols: _placement, _eplb_core, test_eplb_load_fills_every_slot_with_its_expert
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +185/-32 (217 lines); hunks: -23,7 +23,10; -66,19 +69,25; symbols: _mtp_fc1, _out1_gate_scale, _out1_scale, _out2_scale
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py` modified +36/-10 (46 lines); hunks: -1,22 +1,24; -83,11 +85,28 @@ def _placement(layer: int) -> list:; symbols: _placement, test_static_eplb_registers_every_routed_layer, test_eplb_registers_every_routed_layer
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` modified +16/-1 (17 lines); hunks: -121,7 +121,8 @@ def _default_core(layout, rank: int, cfg, mtp: bool = False)...; -768,6 +769,7 @@ def test_load_reads_only_the_rank_share(layout, mtp, monkeyp...; symbols: _default_core, test_load_reads_only_the_rank_share, _assert_slot_scales_are_the_expert_products
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py
+@@ -26,10 +26,17 @@
+-Under static EPLB (`moe_config.load_balancer`, attention DP at dep4 and dep8) every routed
+-MoE layer registers with the engine's load balancer, its experts are loaded by slot rather than
+-by a contiguous expert window (weights.py), and `_experts` routes the router's expert ids to
+-slot ids before the runner, which then works in slots. See `catalog/moe/eplb.py`.
++Under EPLB (`moe_config.load_balancer`, attention DP at dep4 and dep8) every routed MoE layer
++registers with the engine's load balancer, its experts are loaded by slot rather than by a
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py
+@@ -7,7 +7,8 @@
+-each expert once per slot that holds it.
++each expert once per slot that holds it. Under online EPLB ``load`` also hands each layer's
++balancer handle this rank's share of the experts.
+@@ -20,6 +21,7 @@
++    _assert_slot_scales_are_the_expert_products,
+@@ -28,10 +30,15 @@
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py
+@@ -23,7 +23,10 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py` modified +184/-95; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +185/-32; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/routing.py` modified +1/-1
+  - tests: `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py` modified +247/-12; `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py` modified +36/-10; `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` modified +16/-1; `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_weight_table.py` modified +6/-1; `tests/integration/defs/accuracy/modeling_v2/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_accuracy.py` modified +48/-22
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_weight_table.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

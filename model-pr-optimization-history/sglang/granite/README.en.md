@@ -6,7 +6,7 @@
 | --- | --- |
 | `docs/cookbook/autoregressive/IBM/Granite-4.2.mdx` | [#36286](https://github.com/sgl-project/sglang/pull/36286), [#36342](https://github.com/sgl-project/sglang/pull/36342), [#49600](https://github.com/sgl-project/sglang/pull/49600), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
 | `docs/src/snippets/configs/ibm-granite/granite-4.2-benchmarks.jsx` | [#36286](https://github.com/sgl-project/sglang/pull/36286) |
-| `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` | [#36286](https://github.com/sgl-project/sglang/pull/36286), [#36342](https://github.com/sgl-project/sglang/pull/36342), [#47370](https://github.com/sgl-project/sglang/pull/47370), [#50798](https://github.com/sgl-project/sglang/pull/50798) |
+| `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` | [#36286](https://github.com/sgl-project/sglang/pull/36286), [#36342](https://github.com/sgl-project/sglang/pull/36342), [#47370](https://github.com/sgl-project/sglang/pull/47370), [#50798](https://github.com/sgl-project/sglang/pull/50798), [#54980](https://github.com/sgl-project/sglang/pull/54980), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
 | `python/sglang/cli/_commands/ibm-granite--granite-4.2-30b.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/ibm-granite--granite-4.2-3b.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/ibm-granite--granite-4.2-8b.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
@@ -23,10 +23,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 52
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 54
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 52
+- Total PRs in this document: 54
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -86,6 +86,8 @@
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/IBM/Granite-4.2.mdx` |
 | 2026-12-05 | [#53957](https://github.com/sgl-project/sglang/pull/53957) | merged | [Chore] ci: Update test est_time values | `test/registered/unit/function_call/test_granite_toolcall_detector.py`, `test/registered/unit/models/test_granitemoe_split_expert_loading.py` |
 | 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/granitemoe.py` |
+| 2026-12-09 | [#54980](https://github.com/sgl-project/sglang/pull/54980) | merged | [Doc] [Intel] cookbook: add validated Xeon recipes for 10 autoregressive and VLA models | `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` |
+| 2026-12-12 | [#57391](https://github.com/sgl-project/sglang/pull/57391) | merged | [Refactor] benchmark: Rename the three entries and remove `offline_throughput` | `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx`, `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1570,6 +1572,70 @@ diff -- test/registered/unit/models/test_granitemoe_split_expert_loading.py
 Weight-name mapping and automatic loading were imported from the models package by loaders and model implementations. Their common home is now model_loader.auto_loader; the changed checkpoint classes import the shared implementation there. Check importability and a load with remapped names. This refactor alone establishes no change in serving speed.
 
 `from sglang.srt.model_loader.auto_loader import WeightsMapper` · [Changed source: `python/sglang/srt/layers/quantization/base_config.py`](https://github.com/sgl-project/sglang/blob/ff9b508f36b3d6ab5a26ec63e902e2a2389325a5/python/sglang/srt/layers/quantization/base_config.py) · [Full patch, 1,231 lines, 42 files, +290/−286](https://github.com/sgl-project/sglang/pull/56084/files)
+
+### PR #54980 - [Doc] [Intel] cookbook: add validated Xeon recipes for 10 autoregressive and VLA models
+
+- Link: https://github.com/sgl-project/sglang/pull/54980
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx`; associated commits `f35b8b9cd24d`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 13 files, +181/-26, 421 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` modified +0/-1 (1 lines); hunks: -68,7 +68,6 @@ export const config = {.
+- Code diff details:
+  - `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` modified +0/-1 (1 lines); hunks: -68,7 +68,6 @@ export const config = {
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/ibm-granite/granite-4.2.jsx
+@@ -68,7 +68,6 @@ export const config = {
+-    normalizeDeltas: (deltas, derived, base) => base.hw === "xeon" ? {} : deltas,
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` modified +0/-1
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #57391 - [Refactor] benchmark: Rename the three entries and remove `offline_throughput`
+
+- Link: https://github.com/sgl-project/sglang/pull/57391
+- Status/date: merged / 2026-12-12
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx`; associated commits `c1e8dcc57aa1`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 352 files, +8440/-8966, 17764 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` modified +1/-1 (2 lines); hunks: -44,7 +44,7 @@ export const config = {; `python/sglang/srt/models/torch_native_llama.py` modified +2/-2 (4 lines); hunks: -30,10 +30,10; `python/sglang/srt/models/zaya.py` modified +1/-1 (2 lines); hunks: -497,7 +497,7 @@ def __init__(; symbols: __init__, touching `__init__`; `python/sglang/benchmark/serving.py` modified +13/-2915 (2928 lines).
+- Code diff details:
+  - `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` modified +1/-1 (2 lines); hunks: -44,7 +44,7 @@ export const config = {
+  - `python/sglang/srt/models/torch_native_llama.py` modified +2/-2 (4 lines); hunks: -30,10 +30,10
+  - `python/sglang/srt/models/zaya.py` modified +1/-1 (2 lines); hunks: -497,7 +497,7 @@ def __init__(; symbols: __init__
+  - `python/sglang/benchmark/serving.py` modified +13/-2915 (2928 lines)
+  - `python/sglang/benchmark/server_traffic.py` added +2923/-0 (2923 lines)
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/ibm-granite/granite-4.2.jsx
+@@ -44,7 +44,7 @@ export const config = {
+-`python -m sglang.benchmark.serving \\
++`python -m sglang.benchmark.server_traffic \\
+diff -- python/sglang/srt/models/torch_native_llama.py
+@@ -30,10 +30,10 @@
+-An end-to-end example can be found in `python/sglang/benchmark/one_batch.py`.
++An end-to-end example can be found in `python/sglang/benchmark/model_batch.py`.
+-$ python3 -m sglang.benchmark.one_batch --correct \
++$ python3 -m sglang.benchmark.model_batch --correct \
+diff -- python/sglang/srt/models/zaya.py
+@@ -497,7 +497,7 @@ def __init__(
+-        # (1.6-2.25x slower than ReplicatedLinear in bench_one_batch), so the
++        # (1.6-2.25x slower than ReplicatedLinear in model_batch), so the
+diff -- python/sglang/benchmark/one_batch_server.py
+@@ -1,1845 +1,21 @@
+-"""
+-Benchmark the latency of running a single batch with a server.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` modified +1/-1
+  - runtime: `python/sglang/srt/models/torch_native_llama.py` modified +2/-2; `python/sglang/srt/models/zaya.py` modified +1/-1; `python/sglang/benchmark/serving.py` modified +13/-2915; `python/sglang/benchmark/server_traffic.py` added +2923/-0; `python/sglang/benchmark/one_batch_server.py` modified +15/-1839; `python/sglang/benchmark/server_batch.py` added +1845/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py`, `python/sglang/benchmark/serving.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

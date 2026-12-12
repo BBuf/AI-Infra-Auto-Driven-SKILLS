@@ -8,7 +8,7 @@
 | `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#33820](https://github.com/sgl-project/sglang/pull/33820), [#35920](https://github.com/sgl-project/sglang/pull/35920), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
 | `docs/src/snippets/autoregressive/intern-s2-preview-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#50798](https://github.com/sgl-project/sglang/pull/50798) |
 | `docs/src/snippets/configs/internlm/intern-s2-mobius-benchmarks.jsx` | [#33820](https://github.com/sgl-project/sglang/pull/33820) |
-| `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` | [#33820](https://github.com/sgl-project/sglang/pull/33820), [#34908](https://github.com/sgl-project/sglang/pull/34908), [#37504](https://github.com/sgl-project/sglang/pull/37504), [#47990](https://github.com/sgl-project/sglang/pull/47990) |
+| `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` | [#33820](https://github.com/sgl-project/sglang/pull/33820), [#34908](https://github.com/sgl-project/sglang/pull/34908), [#37504](https://github.com/sgl-project/sglang/pull/37504), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#56374](https://github.com/sgl-project/sglang/pull/56374), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
 | `python/sglang/cli/_commands/internlm--Intern-S2-Mobius-FP8.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/internlm--Intern-S2-Mobius.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/srt/configs/interns2_mobius.py` | [#33691](https://github.com/sgl-project/sglang/pull/33691) |
@@ -18,10 +18,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 33
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 35
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 33
+- 当前文档总 PR 数: 35
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -62,6 +62,8 @@
 | 2026-11-19 | [#50106](https://github.com/sgl-project/sglang/pull/50106) | merged | [Feat] cli: Export Cookbook commands for every config-driven LLM/VLM page | `python/sglang/cli/_commands/internlm--Intern-S2-Mobius-FP8.json`, `python/sglang/cli/_commands/internlm--Intern-S2-Mobius.json` |
 | 2026-11-30 | [#50798](https://github.com/sgl-project/sglang/pull/50798) | merged | [Doc] [Intel] cookbook: add validated Xeon recipes for 21 autoregressive models | `docs/src/snippets/autoregressive/intern-s2-preview-deployment.jsx` |
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx`, `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx` |
+| 2026-12-10 | [#56374](https://github.com/sgl-project/sglang/pull/56374) | merged | [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for LLaDA-2.1, Intern-S2-Mobius, MiniCPM5-2B, and LFM3 | `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` |
+| 2026-12-12 | [#57391](https://github.com/sgl-project/sglang/pull/57391) | merged | [Refactor] benchmark: Rename the three entries and remove `offline_throughput` | `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx`, `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1016,6 +1018,75 @@ diff -- docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx
 - 提取文件（未人工审阅）:
   - docs: `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx` modified +1/-0; `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx` modified +1/-0
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx`, `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #56374 - [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for LLaDA-2.1, Intern-S2-Mobius, MiniCPM5-2B, and LFM3
+
+- 链接: https://github.com/sgl-project/sglang/pull/56374
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx`；关联提交 `3cb2ac5a0e30`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+115/-10，可读 patch 275 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` modified +25/-1 (26 lines); hunks: -4,7 +4,11; -93,8 +97,11 @@ sgl-eval run gpqa \\。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` modified +25/-1 (26 lines); hunks: -4,7 +4,11; -93,8 +97,11 @@ sgl-eval run gpqa \\
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/configs/internlm/intern-s2-mobius.jsx
+@@ -4,7 +4,11 @@
+-  supportedHardware: ["h200", "b200"],
++  supportedHardware: ["h200", "b200", "xeon"],
++  hardware: [
++    { id: "xeon", label: "XEON", vram: "CPU", vendor: "intel" },
++  ],
++  runModes: (s) => s.hw === "xeon" ? ["python"] : ["python", "docker"],
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` modified +25/-1
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #57391 - [Refactor] benchmark: Rename the three entries and remove `offline_throughput`
+
+- 链接: https://github.com/sgl-project/sglang/pull/57391
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx`；关联提交 `c1e8dcc57aa1`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 352 个文件，+8440/-8966，可读 patch 17764 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` modified +1/-1 (2 lines); hunks: -44,7 +44,7 @@ export const config = {；`python/sglang/srt/models/torch_native_llama.py` modified +2/-2 (4 lines); hunks: -30,10 +30,10；`python/sglang/srt/models/zaya.py` modified +1/-1 (2 lines); hunks: -497,7 +497,7 @@ def __init__(; symbols: __init__，涉及 `__init__`；`python/sglang/benchmark/serving.py` modified +13/-2915 (2928 lines)。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` modified +1/-1 (2 lines); hunks: -44,7 +44,7 @@ export const config = {
+  - `python/sglang/srt/models/torch_native_llama.py` modified +2/-2 (4 lines); hunks: -30,10 +30,10
+  - `python/sglang/srt/models/zaya.py` modified +1/-1 (2 lines); hunks: -497,7 +497,7 @@ def __init__(; symbols: __init__
+  - `python/sglang/benchmark/serving.py` modified +13/-2915 (2928 lines)
+  - `python/sglang/benchmark/server_traffic.py` added +2923/-0 (2923 lines)
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/configs/internlm/intern-s2-mobius.jsx
+@@ -44,7 +44,7 @@ export const config = {
+-`python3 -m sglang.benchmark.serving \\
++`python3 -m sglang.benchmark.server_traffic \\
+diff -- python/sglang/srt/models/torch_native_llama.py
+@@ -30,10 +30,10 @@
+-An end-to-end example can be found in `python/sglang/benchmark/one_batch.py`.
++An end-to-end example can be found in `python/sglang/benchmark/model_batch.py`.
+-$ python3 -m sglang.benchmark.one_batch --correct \
++$ python3 -m sglang.benchmark.model_batch --correct \
+diff -- python/sglang/srt/models/zaya.py
+@@ -497,7 +497,7 @@ def __init__(
+-        # (1.6-2.25x slower than ReplicatedLinear in bench_one_batch), so the
++        # (1.6-2.25x slower than ReplicatedLinear in model_batch), so the
+diff -- python/sglang/benchmark/one_batch_server.py
+@@ -1,1845 +1,21 @@
+-"""
+-Benchmark the latency of running a single batch with a server.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` modified +1/-1
+  - runtime: `python/sglang/srt/models/torch_native_llama.py` modified +2/-2; `python/sglang/srt/models/zaya.py` modified +1/-1; `python/sglang/benchmark/serving.py` modified +13/-2915; `python/sglang/benchmark/server_traffic.py` added +2923/-0; `python/sglang/benchmark/one_batch_server.py` modified +15/-1839; `python/sglang/benchmark/server_batch.py` added +1845/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py`, `python/sglang/benchmark/serving.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

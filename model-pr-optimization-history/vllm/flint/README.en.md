@@ -4,35 +4,35 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `recipes/models/RecursiveSI/flint.yaml` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#68110](https://github.com/vllm-project/vllm/pull/68110) |
-| `tests/models/flint/test_decode_attention.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `tests/models/flint/test_flint_moe.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938) |
-| `tests/models/flint/test_flint_ops.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `tests/models/flint/test_gguf_nvfp4.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938) |
-| `tests/models/flint/test_qk_norm_rope.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938) |
-| `tests/models/flint/test_qkv_fused.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/flint/__init__.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938) |
-| `vllm/models/flint/configs.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/flint/gguf_nvfp4.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/flint/model.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/flint/ops/__init__.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938) |
-| `vllm/models/flint/ops/cute_primitives.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/flint/ops/decode_attention.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/flint/ops/linear.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/flint/ops/moe.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
-| `vllm/models/flint/ops/moe_cute.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/flint/ops/moe_gemv.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/flint/ops/norm.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/flint/ops/nvfp4_gemv.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
-| `vllm/models/flint/ops/qk_norm_rope.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/flint/ops/qkv_fused.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `recipes/models/RecursiveSI/flint.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#68110](https://github.com/vllm-project/vllm/pull/68110), [#73336](https://github.com/vllm-project/vllm/pull/73336) |
+| `tests/models/flint/test_decode_attention.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/flint/test_flint_moe.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/flint/test_flint_ops.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/flint/test_gguf_nvfp4.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/flint/test_qk_norm_rope.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/flint/test_qkv_fused.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/flint/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/flint/configs.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/flint/gguf_nvfp4.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/flint/model.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/flint/ops/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/flint/ops/cute_primitives.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/flint/ops/decode_attention.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/flint/ops/linear.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/flint/ops/moe.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
+| `vllm/models/flint/ops/moe_cute.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/flint/ops/moe_gemv.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/flint/ops/norm.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/flint/ops/nvfp4_gemv.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
+| `vllm/models/flint/ops/qk_norm_rope.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/flint/ops/qkv_fused.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
 - Git-traced PRs: 4
-- Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 4
+- Extra PRs preserved from existing docs: 2
+- Total PRs in this document: 6
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -42,8 +42,10 @@
 | --- | --- | --- | --- | --- |
 | 2026-10-22 | [#62938](https://github.com/vllm-project/vllm/pull/62938) | merged | [Model] Add Flint (RecursiveSI/flint) | `vllm/models/flint/ops/decode_attention.py`, `vllm/models/flint/ops/moe.py`, `vllm/models/flint/model.py` |
 | 2026-11-08 | [#65158](https://github.com/vllm-project/vllm/pull/65158) | merged | [CI] Add check-docstring-style pre-commit hook and use single backticks in docstrings | `vllm/models/deepseek_v41/amd/mono/stages/moe.py`, `vllm/models/deepseek_v4/amd/mono/stages/moe.py`, `vllm/models/kimi_k3/amd/specialized_decode/mono/stages/moe.py` |
+| 2026-11-09 | [#65576](https://github.com/vllm-project/vllm/pull/65576) | merged | [docker] Install AWS EFA in the main image; build DeepEP-EFA separately | `docker/Dockerfile.efa`, `docker/Dockerfile`, `docs/contributing/dockerfile/dockerfile.md` |
 | 2026-11-14 | [#67297](https://github.com/vllm-project/vllm/pull/67297) | merged | [Perf] Use `slots=True` on all internal dataclasses | `vllm/model_executor/layers/fused_moe/deep_gemm_mega_moe.py`, `vllm/models/flint/ops/moe.py`, `vllm/model_executor/models/cohere2_moe.py` |
 | 2026-11-17 | [#68110](https://github.com/vllm-project/vllm/pull/68110) | merged | [Recipe] Refresh nightly requirements after v0.34.0 | `recipes/models/RecursiveSI/flint.yaml` |
+| 2026-12-10 | [#73336](https://github.com/vllm-project/vllm/pull/73336) | merged | [Recipe] Drop `rust_frontend: unsupported` from Flint and ERNIE-5.5-Flash | `recipes/models/RecursiveSI/flint.yaml` |
 
 ## Per-PR Diff Audit Cards
 
@@ -130,6 +132,49 @@ diff -- vllm/models/kimi_k3/amd/specialized_decode/mono/stages/moe.py
   - runtime: `vllm/models/deepseek_v41/amd/mono/stages/moe.py` modified +142/-142; `vllm/models/deepseek_v4/amd/mono/stages/moe.py` modified +84/-84; `vllm/models/kimi_k3/amd/specialized_decode/mono/stages/moe.py` modified +44/-44; `vllm/models/minimax_m3/amd/model.py` modified +41/-41; `vllm/models/muse_spark/nvidia/specialized_decode/cutedsl/boundary/all_gather_dual_norm.py` modified +35/-35; `vllm/model_executor/layers/fusion/mm_input_norm.py` modified +33/-33
 - Risk and verification: Runtime changes concentrate in `vllm/models/deepseek_v41/amd/mono/stages/moe.py`, `vllm/models/deepseek_v4/amd/mono/stages/moe.py`, `vllm/models/kimi_k3/amd/specialized_decode/mono/stages/moe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
+### PR #65576 - [docker] Install AWS EFA in the main image; build DeepEP-EFA separately
+
+- Link: https://github.com/vllm-project/vllm/pull/65576
+- Status/date: merged / 2026-11-09
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/RecursiveSI/flint.yaml`, `tests/models/flint/test_decode_attention.py`, `tests/models/flint/test_flint_moe.py`, `tests/models/flint/test_flint_ops.py`, `tests/models/flint/test_gguf_nvfp4.py` and 22 files; associated commits `1bd28e713bb9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +78/-100, 268 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \; `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm; `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:; `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \.
+- Code diff details:
+  - `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \
+  - `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm
+  - `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:
+  - `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \
+  - `docker/versions.json` modified +6/-0 (6 lines); hunks: -16,6 +16,12
+- Key code excerpts:
+
+```diff
+diff -- docker/Dockerfile.efa
+@@ -1,100 +1,33 @@
+-# AWS EFA variant of a vllm-openai image. Adds the EFA userspace stack
+-# (libfabric, aws-ofi-nccl, hwloc), the EFA Mooncake wheel (x86_64 only),
+-# and DeepEP rebuilt from the amazon-contributing fork for NCCL GIN over EFA.
++# DeepEP for AWS EFA on top of a vllm-openai image: rebuilds DeepEP from the
++# amazon-contributing fork, whose deepep_v2 backend carries EP traffic over EFA
++# through NCCL GIN, and routes NCCL over aws-ofi-nccl. Published as *-efa.
+diff -- docker/Dockerfile
+@@ -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=
++# AWS EFA userspace (libfabric, aws-ofi-nccl), installed with the KV connectors.
++ARG EFA_INSTALLER_VERSION=1.51.0
++ARG EFA_INSTALLER_SHA256=83993044fa4df3dc2f8b5c2f7051d61b9689441be023a2c92ea51d3f53f2465c
+@@ -1210,6 +1213,8 @@ RUN mv vllm src/vllm
++ARG EFA_INSTALLER_VERSION
++ARG EFA_INSTALLER_SHA256
+diff -- docs/contributing/dockerfile/dockerfile.md
+@@ -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional source-built Triton
+```
+
+- Extracted files (not manually reviewed):
+  - other: `docker/Dockerfile.efa` modified +10/-77; `docker/Dockerfile` modified +36/-0; `docker/versions.json` modified +6/-0; `requirements/kv_connectors.txt` modified +1/-1; `requirements/kv_connectors_cu12.txt` modified +1/-1
+  - docs: `docs/contributing/dockerfile/dockerfile.md` modified +12/-11
+  - tests: `requirements/test/kv_connectors_cuda.txt` modified +11/-9; `requirements/test/kv_connectors_cuda.in` modified +1/-1
+- Risk and verification: The selected diff files include tests in `requirements/test/kv_connectors_cuda.txt`, `requirements/test/kv_connectors_cuda.in`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
 ### PR #67297 - [Perf] Use `slots=True` on all internal dataclasses
 
 - Link: https://github.com/vllm-project/vllm/pull/67297
@@ -197,6 +242,31 @@ diff -- recipes/models/RecursiveSI/flint.yaml
 
 - Extracted files (not manually reviewed):
   - docs: `recipes/models/RecursiveSI/flint.yaml` modified +3/-5
+- Risk and verification: The matched documentation or recipe is in `recipes/models/RecursiveSI/flint.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #73336 - [Recipe] Drop `rust_frontend: unsupported` from Flint and ERNIE-5.5-Flash
+
+- Link: https://github.com/vllm-project/vllm/pull/73336
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/RecursiveSI/flint.yaml`; associated commits `22e5fa613420`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +2/-10, 54 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `recipes/models/RecursiveSI/flint.yaml` modified +0/-3 (3 lines); hunks: -27,7 +27,6 @@ model:; -135,8 +134,6 @@ guide: |.
+- Code diff details:
+  - `recipes/models/RecursiveSI/flint.yaml` modified +0/-3 (3 lines); hunks: -27,7 +27,6 @@ model:; -135,8 +134,6 @@ guide: |
+- Key code excerpts:
+
+```diff
+diff -- recipes/models/RecursiveSI/flint.yaml
+@@ -27,7 +27,6 @@ model:
+-  rust_frontend: unsupported
+@@ -135,8 +134,6 @@ guide: |
+-  - Rust frontend: not supported for this recipe. It rejects `--exclude-tools-when-tool-choice-none`,
+-    and for NVFP4 also `--hf-config-path` / `--tokenizer`; keep the default Python frontend.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `recipes/models/RecursiveSI/flint.yaml` modified +0/-3
 - Risk and verification: The matched documentation or recipe is in `recipes/models/RecursiveSI/flint.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
 ## Gap-Closure Notes

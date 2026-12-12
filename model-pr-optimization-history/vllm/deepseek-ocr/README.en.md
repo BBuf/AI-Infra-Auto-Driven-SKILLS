@@ -5,17 +5,17 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `recipes/models/deepseek-ai/DeepSeek-OCR.yaml` | no retained PR matched this path |
-| `tests/models/multimodal/generation/test_deepseek_ocr.py` | [#64091](https://github.com/vllm-project/vllm/pull/64091) |
-| `tests/models/multimodal/processing/test_deepseek_ocr.py` | [#36670](https://github.com/vllm-project/vllm/pull/36670), [#59417](https://github.com/vllm-project/vllm/pull/59417), [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
-| `vllm/model_executor/models/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#28617](https://github.com/vllm-project/vllm/pull/28617), [#31569](https://github.com/vllm-project/vllm/pull/31569), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#34085](https://github.com/vllm-project/vllm/pull/34085), [#36670](https://github.com/vllm-project/vllm/pull/36670), [#43586](https://github.com/vllm-project/vllm/pull/43586), [#59417](https://github.com/vllm-project/vllm/pull/59417), [#64091](https://github.com/vllm-project/vllm/pull/64091), [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623), ... (13 total) |
-| `vllm/transformers_utils/chat_templates/template_deepseek_ocr.jinja` | [#27247](https://github.com/vllm-project/vllm/pull/27247) |
-| `vllm/transformers_utils/processors/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
+| `tests/models/multimodal/generation/test_deepseek_ocr.py` | no retained PR matched this path |
+| `tests/models/multimodal/processing/test_deepseek_ocr.py` | [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
+| `vllm/model_executor/models/deepseek_ocr.py` | [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
+| `vllm/transformers_utils/chat_templates/template_deepseek_ocr.jinja` | no retained PR matched this path |
+| `vllm/transformers_utils/processors/deepseek_ocr.py` | [#71612](https://github.com/vllm-project/vllm/pull/71612) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 13
-- Extra PRs preserved from existing docs: 30
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 3
+- Extra PRs preserved from existing docs: 40
 - Total PRs in this document: 43
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

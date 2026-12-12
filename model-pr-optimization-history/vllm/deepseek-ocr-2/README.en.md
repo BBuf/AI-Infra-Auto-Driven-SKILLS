@@ -5,13 +5,13 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `recipes/models/deepseek-ai/DeepSeek-OCR-2.yaml` | no retained PR matched this path |
-| `vllm/model_executor/models/deepseek_ocr2.py` | [#33165](https://github.com/vllm-project/vllm/pull/33165), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#64311](https://github.com/vllm-project/vllm/pull/64311) |
+| `vllm/model_executor/models/deepseek_ocr2.py` | [#64311](https://github.com/vllm-project/vllm/pull/64311) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 3
-- Extra PRs preserved from existing docs: 37
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 1
+- Extra PRs preserved from existing docs: 39
 - Total PRs in this document: 40
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

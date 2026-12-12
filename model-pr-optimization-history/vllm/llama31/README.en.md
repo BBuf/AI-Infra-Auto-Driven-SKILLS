@@ -4,15 +4,15 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `examples/tool_chat_template_llama3.1_json.jinja` | [#8343](https://github.com/vllm-project/vllm/pull/8343) |
+| `examples/tool_chat_template_llama3.1_json.jinja` | no retained PR matched this path |
 | `recipes/models/meta-llama/Llama-3.1-8B-Instruct.yaml` | no retained PR matched this path |
 | `recipes/models/meta-llama/Llama-3.1-8B.yaml` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 1
-- Extra PRs preserved from existing docs: 18
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 0
+- Extra PRs preserved from existing docs: 19
 - Total PRs in this document: 19
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

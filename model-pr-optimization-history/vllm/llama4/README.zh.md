@@ -4,23 +4,23 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `examples/tool_chat_template_llama4_json.jinja` | [#16428](https://github.com/vllm-project/vllm/pull/16428) |
-| `examples/tool_chat_template_llama4_pythonic.jinja` | [#16463](https://github.com/vllm-project/vllm/pull/16463), [#17917](https://github.com/vllm-project/vllm/pull/17917) |
-| `tests/models/multimodal/processing/test_llama4.py` | [#16113](https://github.com/vllm-project/vllm/pull/16113) |
+| `examples/tool_chat_template_llama4_json.jinja` | 未匹配到收录的 PR |
+| `examples/tool_chat_template_llama4_pythonic.jinja` | 未匹配到收录的 PR |
+| `tests/models/multimodal/processing/test_llama4.py` | [#71322](https://github.com/vllm-project/vllm/pull/71322) |
 | `tests/models/multimodal/processing/test_mllama4.py` | [#67813](https://github.com/vllm-project/vllm/pull/67813) |
 | `tests/tool_parsers/test_llama4_pythonic_tool_parser.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/layers/rotary_embedding/llama4_vision_rope.py` | [#25145](https://github.com/vllm-project/vllm/pull/25145), [#25889](https://github.com/vllm-project/vllm/pull/25889), [#26790](https://github.com/vllm-project/vllm/pull/26790), [#30709](https://github.com/vllm-project/vllm/pull/30709) |
-| `vllm/model_executor/models/llama4.py` | [#16113](https://github.com/vllm-project/vllm/pull/16113), [#16311](https://github.com/vllm-project/vllm/pull/16311), [#16439](https://github.com/vllm-project/vllm/pull/16439), [#16512](https://github.com/vllm-project/vllm/pull/16512), [#16801](https://github.com/vllm-project/vllm/pull/16801), [#17315](https://github.com/vllm-project/vllm/pull/17315), [#19997](https://github.com/vllm-project/vllm/pull/19997), [#20419](https://github.com/vllm-project/vllm/pull/20419), [#20788](https://github.com/vllm-project/vllm/pull/20788), [#21499](https://github.com/vllm-project/vllm/pull/21499), [#22691](https://github.com/vllm-project/vllm/pull/22691), [#22701](https://github.com/vllm-project/vllm/pull/22701), ... (21 total) |
-| `vllm/model_executor/models/llama4_eagle.py` | [#20591](https://github.com/vllm-project/vllm/pull/20591), [#20788](https://github.com/vllm-project/vllm/pull/20788), [#27136](https://github.com/vllm-project/vllm/pull/27136), [#29926](https://github.com/vllm-project/vllm/pull/29926), [#57633](https://github.com/vllm-project/vllm/pull/57633) |
-| `vllm/model_executor/models/mllama4.py` | [#16113](https://github.com/vllm-project/vllm/pull/16113), [#16201](https://github.com/vllm-project/vllm/pull/16201), [#16365](https://github.com/vllm-project/vllm/pull/16365), [#16746](https://github.com/vllm-project/vllm/pull/16746), [#18368](https://github.com/vllm-project/vllm/pull/18368), [#20419](https://github.com/vllm-project/vllm/pull/20419), [#22021](https://github.com/vllm-project/vllm/pull/22021), [#22107](https://github.com/vllm-project/vllm/pull/22107), [#25961](https://github.com/vllm-project/vllm/pull/25961), [#28602](https://github.com/vllm-project/vllm/pull/28602), [#30709](https://github.com/vllm-project/vllm/pull/30709), [#35147](https://github.com/vllm-project/vllm/pull/35147), ... (16 total) |
+| `vllm/model_executor/layers/rotary_embedding/llama4_vision_rope.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/llama4.py` | [#65987](https://github.com/vllm-project/vllm/pull/65987) |
+| `vllm/model_executor/models/llama4_eagle.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/mllama4.py` | [#67813](https://github.com/vllm-project/vllm/pull/67813), [#71322](https://github.com/vllm-project/vllm/pull/71322) |
 | `vllm/tool_parsers/llama4_pythonic_tool_parser.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 43
-- 原文档显式引用补充 PR 数: 20
-- 当前文档总 PR 数: 63
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 3
+- 原文档显式引用补充 PR 数: 61
+- 当前文档总 PR 数: 64
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -91,6 +91,7 @@
 | 2026-10-09 | [#57633](https://github.com/vllm-project/vllm/pull/57633) | merged | [Bugfix][Spec Decode] Fix multimodal embedding merge in Llama 4 and Mistral Large 3 EAGLE drafters | `vllm/model_executor/models/llama4_eagle.py` |
 | 2026-11-10 | [#65987](https://github.com/vllm-project/vllm/pull/65987) | merged | [Bugfix] Make fused MoE expert weights contiguous before GPU copy in Llama-4 | `vllm/model_executor/models/llama4.py` |
 | 2026-11-16 | [#67813](https://github.com/vllm-project/vllm/pull/67813) | merged | [Bugfix][Multimodal] Llama 4: honor per-request max_patches | `tests/models/multimodal/processing/test_mllama4.py`, `vllm/model_executor/models/mllama4.py` |
+| 2026-12-10 | [#71322](https://github.com/vllm-project/vllm/pull/71322) | merged | [EPD] Support Llama 4 image metadata-only inputs | `tests/models/multimodal/processing/test_llama4.py`, `vllm/model_executor/models/mllama4.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2203,6 +2204,43 @@ diff -- vllm/model_executor/models/mllama4.py
   - tests: `tests/models/multimodal/processing/test_mllama4.py` modified +47/-0
   - runtime: `vllm/model_executor/models/mllama4.py` modified +18/-6
 - 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/processing/test_mllama4.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #71322 - [EPD] Support Llama 4 image metadata-only inputs
+
+- 链接: https://github.com/vllm-project/vllm/pull/71322
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/processing/test_llama4.py`, `vllm/model_executor/models/mllama4.py`；关联提交 `61b20482d41d`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+272/-20，可读 patch 364 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/multimodal/processing/test_llama4.py` modified +162/-0 (162 lines); hunks: -2,15 +2,25; -91,3 +101,155 @@ def test_processor_override(; symbols: test_processor_override, test_image_metadata_only_roundtrip, test_image_metadata_only_rejects_invalid_aspect_ratios, test_image_metadata_only_rejects_overflowing_aspect_ratios，涉及 `test_processor_override, test_image_metadata_only_roundtrip, test_image_metadata_only_rejects_invalid_aspect_ratios`；`vllm/model_executor/models/mllama4.py` modified +110/-20 (130 lines); hunks: -61,7 +61,13; -531,6 +537,73 @@ def forward(; symbols: forward, _get_patches_per_image, _get_image_fields, Mllama4MultiModalDataParser，涉及 `forward, _get_patches_per_image, _get_image_fields`。
+- 代码 diff 细节:
+  - `tests/models/multimodal/processing/test_llama4.py` modified +162/-0 (162 lines); hunks: -2,15 +2,25; -91,3 +101,155 @@ def test_processor_override(; symbols: test_processor_override, test_image_metadata_only_roundtrip, test_image_metadata_only_rejects_invalid_aspect_ratios, test_image_metadata_only_rejects_overflowing_aspect_ratios
+  - `vllm/model_executor/models/mllama4.py` modified +110/-20 (130 lines); hunks: -61,7 +61,13; -531,6 +537,73 @@ def forward(; symbols: forward, _get_patches_per_image, _get_image_fields, Mllama4MultiModalDataParser
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/multimodal/processing/test_llama4.py
+@@ -2,15 +2,25 @@
++import json
++from vllm.distributed.ec_transfer.ec_connector.utils import (
++    PlaceholderMetadataResolver,
++    collect_ec_item_metadata,
++)
++from vllm.multimodal.inputs import MultiModalFeatureSpec
+diff -- vllm/model_executor/models/mllama4.py
+@@ -61,7 +61,13 @@
+-from vllm.multimodal.parse import ImageProcessorItems, ImageSize, MultiModalDataItems
++from vllm.multimodal.parse import (
++    DictEmbeddingItems,
++    ImageProcessorItems,
++    ImageSize,
++    MultiModalDataItems,
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/multimodal/processing/test_llama4.py` modified +162/-0
+  - runtime: `vllm/model_executor/models/mllama4.py` modified +110/-20
+- 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/processing/test_llama4.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

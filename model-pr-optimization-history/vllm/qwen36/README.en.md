@@ -4,17 +4,18 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `recipes/models/Qwen/Qwen3.6-27B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#63830](https://github.com/vllm-project/vllm/pull/63830), [#65044](https://github.com/vllm-project/vllm/pull/65044), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#68110](https://github.com/vllm-project/vllm/pull/68110), [#68901](https://github.com/vllm-project/vllm/pull/68901) |
-| `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#63830](https://github.com/vllm-project/vllm/pull/63830), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#68901](https://github.com/vllm-project/vllm/pull/68901) |
-| `tests/evals/gsm8k/configs/humming/Qwen3.6-35B-A3B-NVFP4-humming.yaml` | [#41652](https://github.com/vllm-project/vllm/pull/41652), [#71856](https://github.com/vllm-project/vllm/pull/71856) |
-| `tests/lora/test_qwen36_moe_lora.py` | [#42242](https://github.com/vllm-project/vllm/pull/42242), [#67964](https://github.com/vllm-project/vllm/pull/67964), [#68884](https://github.com/vllm-project/vllm/pull/68884) |
+| `recipes/models/Qwen/Qwen3.6-27B.yaml` | [#63830](https://github.com/vllm-project/vllm/pull/63830), [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#68110](https://github.com/vllm-project/vllm/pull/68110), [#68901](https://github.com/vllm-project/vllm/pull/68901) |
+| `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` | [#63830](https://github.com/vllm-project/vllm/pull/63830), [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#68901](https://github.com/vllm-project/vllm/pull/68901), [#72834](https://github.com/vllm-project/vllm/pull/72834) |
+| `tests/evals/gsm8k/configs/Qwen3.6-35B-A3B-NVFP4-MTP-dgx-spark.yaml` | [#68805](https://github.com/vllm-project/vllm/pull/68805) |
+| `tests/evals/gsm8k/configs/humming/Qwen3.6-35B-A3B-NVFP4-humming.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#71856](https://github.com/vllm-project/vllm/pull/71856) |
+| `tests/lora/test_qwen36_moe_lora.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67964](https://github.com/vllm-project/vllm/pull/67964), [#68884](https://github.com/vllm-project/vllm/pull/68884) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 11
-- Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 11
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 10
+- Extra PRs preserved from existing docs: 4
+- Total PRs in this document: 14
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -26,6 +27,7 @@
 | 2026-07-06 | [#41652](https://github.com/vllm-project/vllm/pull/41652) | merged | [Quantization] add humming moe backend to all dense/moe oracles | `tests/evals/gsm8k/configs/humming/Qwen3.6-35B-A3B-NVFP4-humming.yaml`, `vllm/model_executor/kernels/linear/scaled_mm/humming.py`, `vllm/model_executor/layers/fused_moe/oracle/int_wna16.py` |
 | 2026-10-17 | [#61302](https://github.com/vllm-project/vllm/pull/61302) | merged | [Doc] Host model recipes in recipes/ | `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` |
 | 2026-11-02 | [#65044](https://github.com/vllm-project/vllm/pull/65044) | merged | [Doc] Move the Ascend content of the recipes to vllm-ascend overlays | `recipes/models/Qwen/Qwen3.6-27B.yaml` |
+| 2026-11-09 | [#65576](https://github.com/vllm-project/vllm/pull/65576) | merged | [docker] Install AWS EFA in the main image; build DeepEP-EFA separately | `docker/Dockerfile.efa`, `docker/Dockerfile`, `docs/contributing/dockerfile/dockerfile.md` |
 | 2026-11-12 | [#67071](https://github.com/vllm-project/vllm/pull/67071) | merged | [Doc][Tests] Stop setting `gpu_memory_utilization` in most extensible KV cache cases | `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml`, `vllm/entrypoints/llm.py` |
 | 2026-11-17 | [#68110](https://github.com/vllm-project/vllm/pull/68110) | merged | [Recipe] Refresh nightly requirements after v0.34.0 | `recipes/models/Qwen/Qwen3.6-27B.yaml` |
 | 2026-11-17 | [#67964](https://github.com/vllm-project/vllm/pull/67964) | merged | [CI] Only use trust_remote_code for checkpoints that need it | `tests/lora/test_qwen36_moe_lora.py`, `.buildkite/lm-eval-harness/configs/DeepSeek-V2-Lite-Chat.yaml`, `.buildkite/lm-eval-harness/configs/DeepSeek-V4-Flash-MXFP4.yaml` |
@@ -33,6 +35,8 @@
 | 2026-11-23 | [#68884](https://github.com/vllm-project/vllm/pull/68884) | merged | [CI] Use test runner for sampling and LoRA tests | `tests/lora/test_qwen36_moe_lora.py` |
 | 2026-11-24 | [#68901](https://github.com/vllm-project/vllm/pull/68901) | merged | [Recipes][XPU] Add validated 8192-token context defaults for some Qwen, Nemotron-3-Nano, and GPT-OSS models on Arc Pro B60/B70 | `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` |
 | 2026-12-07 | [#71856](https://github.com/vllm-project/vllm/pull/71856) | merged | [CI] Fix silently skipped Buildkite jobs and right-size mithril-h100-pool steps | `tests/evals/gsm8k/configs/humming/Qwen3.6-35B-A3B-NVFP4-humming.yaml`, `.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8-rocm.yaml`, `vllm/model_executor/layers/attention/mla_attention.py` |
+| 2026-12-09 | [#68805](https://github.com/vllm-project/vllm/pull/68805) | merged | [CI] Add nightly DGX Spark smoke, NVFP4 kernel, GSM8K and MTP steps | `tests/evals/gsm8k/configs/Qwen3.6-35B-A3B-NVFP4-MTP-dgx-spark.yaml` |
+| 2026-12-09 | [#72834](https://github.com/vllm-project/vllm/pull/72834) | merged | Enable KV offloading for Qwen3.6-35B-A3B | `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` |
 
 ## Per-PR Diff Audit Cards
 
@@ -177,6 +181,49 @@ No textual patch was returned by GitHub for the selected changed files.
 - Extracted files (not manually reviewed):
   - docs: `recipes/models/Qwen/Qwen3.6-27B.yaml` modified +0/-114
 - Risk and verification: The matched documentation or recipe is in `recipes/models/Qwen/Qwen3.6-27B.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #65576 - [docker] Install AWS EFA in the main image; build DeepEP-EFA separately
+
+- Link: https://github.com/vllm-project/vllm/pull/65576
+- Status/date: merged / 2026-11-09
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/Qwen/Qwen3.6-27B.yaml`, `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml`, `tests/evals/gsm8k/configs/humming/Qwen3.6-35B-A3B-NVFP4-humming.yaml`, `tests/lora/test_qwen36_moe_lora.py`; associated commits `1bd28e713bb9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +78/-100, 268 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \; `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm; `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:; `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \.
+- Code diff details:
+  - `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \
+  - `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm
+  - `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:
+  - `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \
+  - `docker/versions.json` modified +6/-0 (6 lines); hunks: -16,6 +16,12
+- Key code excerpts:
+
+```diff
+diff -- docker/Dockerfile.efa
+@@ -1,100 +1,33 @@
+-# AWS EFA variant of a vllm-openai image. Adds the EFA userspace stack
+-# (libfabric, aws-ofi-nccl, hwloc), the EFA Mooncake wheel (x86_64 only),
+-# and DeepEP rebuilt from the amazon-contributing fork for NCCL GIN over EFA.
++# DeepEP for AWS EFA on top of a vllm-openai image: rebuilds DeepEP from the
++# amazon-contributing fork, whose deepep_v2 backend carries EP traffic over EFA
++# through NCCL GIN, and routes NCCL over aws-ofi-nccl. Published as *-efa.
+diff -- docker/Dockerfile
+@@ -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=
++# AWS EFA userspace (libfabric, aws-ofi-nccl), installed with the KV connectors.
++ARG EFA_INSTALLER_VERSION=1.51.0
++ARG EFA_INSTALLER_SHA256=83993044fa4df3dc2f8b5c2f7051d61b9689441be023a2c92ea51d3f53f2465c
+@@ -1210,6 +1213,8 @@ RUN mv vllm src/vllm
++ARG EFA_INSTALLER_VERSION
++ARG EFA_INSTALLER_SHA256
+diff -- docs/contributing/dockerfile/dockerfile.md
+@@ -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional source-built Triton
+```
+
+- Extracted files (not manually reviewed):
+  - other: `docker/Dockerfile.efa` modified +10/-77; `docker/Dockerfile` modified +36/-0; `docker/versions.json` modified +6/-0; `requirements/kv_connectors.txt` modified +1/-1; `requirements/kv_connectors_cu12.txt` modified +1/-1
+  - docs: `docs/contributing/dockerfile/dockerfile.md` modified +12/-11
+  - tests: `requirements/test/kv_connectors_cuda.txt` modified +11/-9; `requirements/test/kv_connectors_cuda.in` modified +1/-1
+- Risk and verification: The selected diff files include tests in `requirements/test/kv_connectors_cuda.txt`, `requirements/test/kv_connectors_cuda.in`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #67071 - [Doc][Tests] Stop setting `gpu_memory_utilization` in most extensible KV cache cases
 
@@ -369,6 +416,60 @@ No textual patch was returned by GitHub for the selected changed files.
 The Buildkite change restores jobs missed by path filters and moves selected evaluations to appropriately sized H100 workers. Model entries in the CI matrix are evaluation inputs, including explicit few-shot and length settings. Check the job-selection rules and actual job result before using this revision as accuracy evidence.
 
 `num_fewshot: 5` · [Changed source: `.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8-rocm.yaml`](https://github.com/vllm-project/vllm/blob/ad1d7b40531aad1947864300a96edcfa13918985/.buildkite/lm-eval-harness/configs/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8-rocm.yaml) · [Full patch, 2,472 lines, 59 files, +1034/−176](https://github.com/vllm-project/vllm/pull/71856/files)
+
+### PR #68805 - [CI] Add nightly DGX Spark smoke, NVFP4 kernel, GSM8K and MTP steps
+
+- Link: https://github.com/vllm-project/vllm/pull/68805
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/evals/gsm8k/configs/Qwen3.6-35B-A3B-NVFP4-MTP-dgx-spark.yaml`; associated commits `4145bc3e2051`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +169/-2, 220 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/evals/gsm8k/configs/Qwen3.6-35B-A3B-NVFP4-MTP-dgx-spark.yaml` added +21/-0 (21 lines); hunks: -0,0 +1,21.
+- Code diff details:
+  - `tests/evals/gsm8k/configs/Qwen3.6-35B-A3B-NVFP4-MTP-dgx-spark.yaml` added +21/-0 (21 lines); hunks: -0,0 +1,21
+- Key code excerpts:
+
+```diff
+diff -- tests/evals/gsm8k/configs/Qwen3.6-35B-A3B-NVFP4-MTP-dgx-spark.yaml
+@@ -0,0 +1,21 @@
++# Kernel flags and the 3-token MTP draft follow the dgx_spark_gb10 override of
++# the nvfp4 variant in recipes/models/Qwen/Qwen3.6-35B-A3B.yaml. The mtp.*
++# layers are BF16 (quantization_config.ignore), so the draft MoE is pinned to
++# Triton; --moe-backend marlin only applies to the NVFP4 target.
++model_name: "nvidia/Qwen3.6-35B-A3B-NVFP4"
++accuracy_threshold: 0.918
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/evals/gsm8k/configs/Qwen3.6-35B-A3B-NVFP4-MTP-dgx-spark.yaml` added +21/-0
+- Risk and verification: The selected diff files include tests in `tests/evals/gsm8k/configs/Qwen3.6-35B-A3B-NVFP4-MTP-dgx-spark.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #72834 - Enable KV offloading for Qwen3.6-35B-A3B
+
+- Link: https://github.com/vllm-project/vllm/pull/72834
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml`; associated commits `e49b97a31895`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +47/-1, 69 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` modified +47/-1 (48 lines); hunks: -4,7 +4,7 @@ meta:; -256,6 +256,10 @@ variants:.
+- Code diff details:
+  - `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` modified +47/-1 (48 lines); hunks: -4,7 +4,7 @@ meta:; -256,6 +256,10 @@ variants:
+- Key code excerpts:
+
+```diff
+diff -- recipes/models/Qwen/Qwen3.6-35B-A3B.yaml
+@@ -4,7 +4,7 @@ meta:
+-  date_updated: 2026-09-14
++  date_updated: 2026-12-08
+@@ -256,6 +256,10 @@ variants:
++kv_offload_support:
++  offloading_cpu: verified
++  offloading_fs: verified
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml` modified +47/-1
+- Risk and verification: The matched documentation or recipe is in `recipes/models/Qwen/Qwen3.6-35B-A3B.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
 ## Gap-Closure Notes
 

@@ -112,11 +112,11 @@ PR，并采用 SGLang 风格的模型实现覆盖、PR 时间线和逐 PR diff �
 | `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/gemm/__init__.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/gemm/_nvfp4_gemm_runner.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/gemm/_small_n_gemv.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| ... | 86 more files omitted from table; all were used for git tracing. |
+| ... | 85 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc)（2026-12-08）
+- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
 - git 追溯 PR 数: 29
 - 原文档显式引用补充 PR 数: 14
 - 当前文档总 PR 数: 43

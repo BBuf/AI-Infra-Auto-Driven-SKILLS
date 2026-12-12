@@ -4,21 +4,21 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `tests/models/multimodal/pooling/test_colqwen3.py` | [#34398](https://github.com/vllm-project/vllm/pull/34398), [#34574](https://github.com/vllm-project/vllm/pull/34574), [#55588](https://github.com/vllm-project/vllm/pull/55588), [#55878](https://github.com/vllm-project/vllm/pull/55878), [#55889](https://github.com/vllm-project/vllm/pull/55889) |
-| `tests/parser/engine/test_qwen3.py` | [#45413](https://github.com/vllm-project/vllm/pull/45413), [#46047](https://github.com/vllm-project/vllm/pull/46047), [#46351](https://github.com/vllm-project/vllm/pull/46351), [#48846](https://github.com/vllm-project/vllm/pull/48846), [#59928](https://github.com/vllm-project/vllm/pull/59928), [#62027](https://github.com/vllm-project/vllm/pull/62027), [#64675](https://github.com/vllm-project/vllm/pull/64675) |
-| `vllm/model_executor/models/colqwen3.py` | [#34398](https://github.com/vllm-project/vllm/pull/34398), [#34574](https://github.com/vllm-project/vllm/pull/34574), [#51289](https://github.com/vllm-project/vllm/pull/51289), [#71390](https://github.com/vllm-project/vllm/pull/71390) |
-| `vllm/model_executor/models/qwen3.py` | [#15289](https://github.com/vllm-project/vllm/pull/15289), [#17735](https://github.com/vllm-project/vllm/pull/17735), [#19260](https://github.com/vllm-project/vllm/pull/19260), [#21924](https://github.com/vllm-project/vllm/pull/21924), [#29816](https://github.com/vllm-project/vllm/pull/29816), [#59853](https://github.com/vllm-project/vllm/pull/59853) |
-| `vllm/model_executor/models/qwen3_dflash.py` | [#52560](https://github.com/vllm-project/vllm/pull/52560) |
-| `vllm/model_executor/models/qwen3_moe.py` | [#15289](https://github.com/vllm-project/vllm/pull/15289), [#16203](https://github.com/vllm-project/vllm/pull/16203), [#17735](https://github.com/vllm-project/vllm/pull/17735), [#18118](https://github.com/vllm-project/vllm/pull/18118), [#19598](https://github.com/vllm-project/vllm/pull/19598), [#19860](https://github.com/vllm-project/vllm/pull/19860), [#20101](https://github.com/vllm-project/vllm/pull/20101), [#20815](https://github.com/vllm-project/vllm/pull/20815), [#21924](https://github.com/vllm-project/vllm/pull/21924), [#22017](https://github.com/vllm-project/vllm/pull/22017), [#22785](https://github.com/vllm-project/vllm/pull/22785), [#23169](https://github.com/vllm-project/vllm/pull/23169), ... (24 total) |
-| `vllm/parser/qwen3.py` | [#45413](https://github.com/vllm-project/vllm/pull/45413), [#45763](https://github.com/vllm-project/vllm/pull/45763), [#46047](https://github.com/vllm-project/vllm/pull/46047), [#46314](https://github.com/vllm-project/vllm/pull/46314), [#46351](https://github.com/vllm-project/vllm/pull/46351), [#48846](https://github.com/vllm-project/vllm/pull/48846), [#59928](https://github.com/vllm-project/vllm/pull/59928), [#62027](https://github.com/vllm-project/vllm/pull/62027), [#64675](https://github.com/vllm-project/vllm/pull/64675) |
-| `vllm/transformers_utils/configs/colqwen3.py` | [#34398](https://github.com/vllm-project/vllm/pull/34398) |
+| `tests/models/multimodal/pooling/test_colqwen3.py` | 未匹配到收录的 PR |
+| `tests/parser/engine/test_qwen3.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/colqwen3.py` | [#71390](https://github.com/vllm-project/vllm/pull/71390) |
+| `vllm/model_executor/models/qwen3.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/qwen3_dflash.py` | [#72349](https://github.com/vllm-project/vllm/pull/72349) |
+| `vllm/model_executor/models/qwen3_moe.py` | 未匹配到收录的 PR |
+| `vllm/parser/qwen3.py` | 未匹配到收录的 PR |
+| `vllm/transformers_utils/configs/colqwen3.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 42
-- 原文档显式引用补充 PR 数: 5
-- 当前文档总 PR 数: 47
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 2
+- 原文档显式引用补充 PR 数: 46
+- 当前文档总 PR 数: 48
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -73,6 +73,7 @@
 | 2026-10-17 | [#62027](https://github.com/vllm-project/vllm/pull/62027) | merged | [Perf][Parser] Stream Qwen3 tool argument values incrementally (12 KB call: 2.1 s to 11 ms) | `tests/parser/engine/test_qwen3.py`, `vllm/parser/qwen3.py` |
 | 2026-10-31 | [#64675](https://github.com/vllm-project/vllm/pull/64675) | merged | [Bugfix][Parser] Parse closed Qwen3 tool parameters once while streaming | `tests/parser/engine/test_qwen3.py`, `vllm/parser/qwen3.py` |
 | 2026-12-07 | [#71390](https://github.com/vllm-project/vllm/pull/71390) | merged | [MM] Support mm_device_do_normalize for ColQwen3 | `vllm/model_executor/models/colqwen3.py` |
+| 2026-12-11 | [#72349](https://github.com/vllm-project/vllm/pull/72349) | merged | [Perf][Spec Decode] Qwen3 DFlash/DSpark draft: fuse QK-norm/RoPE/KV writes | `vllm/model_executor/models/qwen3_dflash.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1528,6 +1529,33 @@ diff -- vllm/model_executor/models/colqwen3.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/colqwen3.py` modified +0/-2
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/colqwen3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #72349 - [Perf][Spec Decode] Qwen3 DFlash/DSpark draft: fuse QK-norm/RoPE/KV writes
+
+- 链接: https://github.com/vllm-project/vllm/pull/72349
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/qwen3_dflash.py`；关联提交 `a4eb68bdcf3a`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+263/-87，可读 patch 468 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/qwen3_dflash.py` modified +160/-1 (161 lines); hunks: -18,6 +18,7; -28,7 +29,7; symbols: _resolve_layer_attention, dflash_qknorm_rope_kv_insert, dflash_qknorm_rope_kv_insert_fake, DFlashQwen3Attention，涉及 `_resolve_layer_attention, dflash_qknorm_rope_kv_insert, dflash_qknorm_rope_kv_insert_fake`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/qwen3_dflash.py` modified +160/-1 (161 lines); hunks: -18,6 +18,7; -28,7 +29,7; symbols: _resolve_layer_attention, dflash_qknorm_rope_kv_insert, dflash_qknorm_rope_kv_insert_fake, DFlashQwen3Attention
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/qwen3_dflash.py
+@@ -18,6 +18,7 @@
++from vllm.model_executor.layers.attention.attention import get_attention_context
+@@ -28,7 +29,7 @@
+-from vllm.model_executor.layers.rotary_embedding import get_rope
++from vllm.model_executor.layers.rotary_embedding import RotaryEmbedding, get_rope
+@@ -38,10 +39,20 @@
++from vllm.models.common.ops.draft_context_kv import (
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/qwen3_dflash.py` modified +160/-1
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/qwen3_dflash.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

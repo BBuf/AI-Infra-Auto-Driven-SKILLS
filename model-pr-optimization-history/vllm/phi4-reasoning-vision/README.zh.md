@@ -4,13 +4,13 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `vllm/model_executor/models/phi4siglip.py` | [#38306](https://github.com/vllm-project/vllm/pull/38306), [#69223](https://github.com/vllm-project/vllm/pull/69223) |
+| `vllm/model_executor/models/phi4siglip.py` | [#69223](https://github.com/vllm-project/vllm/pull/69223) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 2
-- 原文档显式引用补充 PR 数: 0
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 1
+- 原文档显式引用补充 PR 数: 1
 - 当前文档总 PR 数: 2
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

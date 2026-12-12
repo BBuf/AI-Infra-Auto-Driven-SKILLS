@@ -36,18 +36,18 @@
 | `python/sglang/cli/_commands/inclusionAI--Ling-3.1-flash.json` | 未匹配到收录的 PR |
 | `python/sglang/cli/_commands/inclusionAI--Ling-3.2-air.json` | [#52598](https://github.com/sgl-project/sglang/pull/52598) |
 | `python/sglang/cli/_commands/inclusionAI--Ling-3.2-flash.json` | [#56003](https://github.com/sgl-project/sglang/pull/56003) |
-| `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py` | [#38526](https://github.com/sgl-project/sglang/pull/38526) |
-| `python/sglang/srt/function_call/ling3_detector.py` | [#33561](https://github.com/sgl-project/sglang/pull/33561) |
-| `python/sglang/srt/models/bailing_mm_v3.py` | [#38526](https://github.com/sgl-project/sglang/pull/38526) |
-| `python/sglang/srt/models/bailing_moe_v3.py` | [#33561](https://github.com/sgl-project/sglang/pull/33561), [#36584](https://github.com/sgl-project/sglang/pull/36584), [#38526](https://github.com/sgl-project/sglang/pull/38526), [#48390](https://github.com/sgl-project/sglang/pull/48390) |
+| `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py` | [#38526](https://github.com/sgl-project/sglang/pull/38526), [#52593](https://github.com/sgl-project/sglang/pull/52593) |
+| `python/sglang/srt/function_call/ling3_detector.py` | [#33561](https://github.com/sgl-project/sglang/pull/33561), [#56021](https://github.com/sgl-project/sglang/pull/56021) |
+| `python/sglang/srt/models/bailing_mm_v3.py` | [#38526](https://github.com/sgl-project/sglang/pull/38526), [#52593](https://github.com/sgl-project/sglang/pull/52593) |
+| `python/sglang/srt/models/bailing_moe_v3.py` | [#33561](https://github.com/sgl-project/sglang/pull/33561), [#36584](https://github.com/sgl-project/sglang/pull/36584), [#38526](https://github.com/sgl-project/sglang/pull/38526), [#48390](https://github.com/sgl-project/sglang/pull/48390), [#52593](https://github.com/sgl-project/sglang/pull/52593) |
 | `test/registered/unit/models/test_bailing_moe_v3_shared_expert_fusion_layout.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 21
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 23
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 21
+- 当前文档总 PR 数: 23
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -76,6 +76,8 @@
 | 2026-11-25 | [#53082](https://github.com/sgl-project/sglang/pull/53082) | merged | [Doc] cookbook: Update Ling-3.2-air MTP benchmarks | `docs/src/snippets/configs/inclusionAI/ling-3.2-air-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-air.mdx` |
 | 2026-12-03 | [#48390](https://github.com/sgl-project/sglang/pull/48390) | merged | [Feat] bailing: add TP-only FP8 and native Ling3 serving support | `python/sglang/srt/models/bailing_moe_v3.py` |
 | 2026-12-07 | [#56003](https://github.com/sgl-project/sglang/pull/56003) | merged | [Doc] cookbook: Add Ling-3.2-flash | `docs/src/snippets/configs/inclusionAI/ling-3.2-flash.jsx`, `docs/src/snippets/configs/inclusionAI/ling-3.2-flash-benchmarks.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-3.2-flash.mdx` |
+| 2026-12-08 | [#56021](https://github.com/sgl-project/sglang/pull/56021) | merged | [Fix] function_call: Preserve text around streamed Ling3 tool calls | `python/sglang/srt/function_call/ling3_detector.py` |
+| 2026-12-10 | [#52593](https://github.com/sgl-project/sglang/pull/52593) | merged | [Feat] models: Support Ling-3.2 VLM with native MTP and DSpark | `python/sglang/srt/models/bailing_moe_v3.py`, `python/sglang/srt/models/bailing_mm_v3.py`, `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -823,6 +825,72 @@ Ling-3.2-flash cookbook 为采用 KDA/MLA 混合注意力的视觉语言模型�
 ```
 
 上游实测使用当时仍开放的模型支持与模板改动的源码构建，并显式指定 Triton MoE、关闭 A2A、上下文 131072。发布镜像只做了导入检查。H200 上两次 NEXTN 的全量 GSM8K 各有 1,319 道题，第一次有 2 个请求触及长度上限，第二次全部正常结束；卡片的 100% 正常停止率取自第二次。复现时需要同时记录精度和结束原因，并在相同负载、并发下比较吞吐。cookbook 还记录了 video 使用服务器本地文件路径的条件，以及 HiCache 恢复后与冷前缀生成结果之间的差异。审阅范围包括模型页面、部署与基准配置、CLI 导出和导航改动。[基准输入与记录](https://github.com/sgl-project/sglang/blob/1a4459760000d4858b097537cd64127289f4f25b/docs/src/snippets/configs/inclusionAI/ling-3.2-flash-benchmarks.jsx) · [完整审阅的 diff，共 1,163 行、8 个文件、+1,093/−2](https://github.com/sgl-project/sglang/pull/56003/files) · [上游验证与源码版本](https://github.com/sgl-project/sglang/pull/56003)。
+
+### PR #56021 - [Fix] function_call: Preserve text around streamed Ling3 tool calls
+
+- 链接: https://github.com/sgl-project/sglang/pull/56021
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/function_call/ling3_detector.py`；关联提交 `d89ff3ccd009`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+209/-0，可读 patch 238 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/ling3_detector.py` modified +52/-0 (52 lines); hunks: -1,5 +1,7; -23,8 +25,58 @@ class Ling3Detector(Glm4MoeDetector):; symbols: Ling3Detector, __init__, parse_streaming_increment, finish，涉及 `Ling3Detector, __init__, parse_streaming_increment`。
+- 代码 diff 细节:
+  - `python/sglang/srt/function_call/ling3_detector.py` modified +52/-0 (52 lines); hunks: -1,5 +1,7; -23,8 +25,58 @@ class Ling3Detector(Glm4MoeDetector):; symbols: Ling3Detector, __init__, parse_streaming_increment, finish
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/function_call/ling3_detector.py
+@@ -1,5 +1,7 @@
++from sglang.srt.entrypoints.openai.protocol import Tool
++from sglang.srt.function_call.core_types import StreamingParseResult
+@@ -23,8 +25,58 @@ class Ling3Detector(Glm4MoeDetector):
++        self._pending_whitespace = ""
++        self._after_tool_call = False
++    def parse_streaming_increment(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/function_call/ling3_detector.py` modified +52/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/ling3_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #52593 - [Feat] models: Support Ling-3.2 VLM with native MTP and DSpark
+
+- 链接: https://github.com/sgl-project/sglang/pull/52593
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py`, `python/sglang/srt/models/bailing_mm_v3.py`, `python/sglang/srt/models/bailing_moe_v3.py`；关联提交 `3051a62e879b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 70 个文件，+5174/-276，可读 patch 7360 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/bailing_moe_v3.py` modified +164/-15 (179 lines); hunks: -28,6 +28,7; -42,6 +43,7; symbols: _get_awq_dequantize, resolve_bailing_mla_rope, isolate_bailing_video_rope, DsV3MLA，涉及 `_get_awq_dequantize, resolve_bailing_mla_rope, isolate_bailing_video_rope`；`python/sglang/srt/models/bailing_mm_v3.py` modified +46/-0 (46 lines); hunks: -59,6 +59,13; -135,6 +142,45 @@ def __init__(; symbols: BailingMoeV3VLForConditionalGeneration, lm_head, set_dspark_layers_to_capture, shared_experts_fusion_disable_reason，涉及 `BailingMoeV3VLForConditionalGeneration, lm_head, set_dspark_layers_to_capture`；`python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py` modified +29/-0 (29 lines); hunks: -6,12 +6,20; -42,3 +50,24 @@ def _bailing_moe_v3_overrides(server_args: Any, hf_config: An...; symbols: _bailing_moe_v3_overrides, _bailing_moe_v3_vl_nextn_overrides，涉及 `_bailing_moe_v3_overrides, _bailing_moe_v3_vl_nextn_overrides`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/bailing_moe_v3.py` modified +164/-15 (179 lines); hunks: -28,6 +28,7; -42,6 +43,7; symbols: _get_awq_dequantize, resolve_bailing_mla_rope, isolate_bailing_video_rope, DsV3MLA
+  - `python/sglang/srt/models/bailing_mm_v3.py` modified +46/-0 (46 lines); hunks: -59,6 +59,13; -135,6 +142,45 @@ def __init__(; symbols: BailingMoeV3VLForConditionalGeneration, lm_head, set_dspark_layers_to_capture, shared_experts_fusion_disable_reason
+  - `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py` modified +29/-0 (29 lines); hunks: -6,12 +6,20; -42,3 +50,24 @@ def _bailing_moe_v3_overrides(server_args: Any, hf_config: An...; symbols: _bailing_moe_v3_overrides, _bailing_moe_v3_vl_nextn_overrides
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_v3.py
+@@ -28,6 +28,7 @@
++from sglang.srt.layers.dcp.planner import prepare_decode_context_parallel_metadata
+@@ -42,6 +43,7 @@
++    ReplicatedLinear,
+@@ -81,6 +83,7 @@
++from sglang.srt.layers.rotary_embedding.bailing_mrope import BailingMRotaryEmbedding
+@@ -89,6 +92,7 @@
+diff -- python/sglang/srt/models/bailing_mm_v3.py
+@@ -59,6 +59,13 @@
++    @property
++    def lm_head(self):
++        return self.model.lm_head
++    def set_dspark_layers_to_capture(self, layer_ids: List[int]) -> None:
++        self.model.set_dspark_layers_to_capture(layer_ids)
+@@ -135,6 +142,45 @@ def __init__(
+diff -- python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py
+@@ -6,12 +6,20 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/bailing_moe_v3.py` modified +164/-15; `python/sglang/srt/models/bailing_mm_v3.py` modified +46/-0; `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py` modified +29/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/bailing_moe_v3.py`, `python/sglang/srt/models/bailing_mm_v3.py`, `python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

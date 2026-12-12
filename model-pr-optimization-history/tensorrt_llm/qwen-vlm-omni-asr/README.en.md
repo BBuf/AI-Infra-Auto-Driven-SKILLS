@@ -7,23 +7,20 @@
 | `tensorrt_llm/_torch/models/checkpoints/hf/qwen2vl_weight_mapper.py` | [#7250](https://github.com/NVIDIA/TensorRT-LLM/pull/7250), [#8680](https://github.com/NVIDIA/TensorRT-LLM/pull/8680), [#20703](https://github.com/NVIDIA/TensorRT-LLM/pull/20703) |
 | `tensorrt_llm/_torch/models/checkpoints/hf/qwen3vl_moe_weight_mapper.py` | [#9689](https://github.com/NVIDIA/TensorRT-LLM/pull/9689), [#10962](https://github.com/NVIDIA/TensorRT-LLM/pull/10962), [#12829](https://github.com/NVIDIA/TensorRT-LLM/pull/12829), [#17777](https://github.com/NVIDIA/TensorRT-LLM/pull/17777), [#17952](https://github.com/NVIDIA/TensorRT-LLM/pull/17952), [#20703](https://github.com/NVIDIA/TensorRT-LLM/pull/20703) |
 | `tensorrt_llm/_torch/models/checkpoints/hf/qwen3vl_weight_mapper.py` | [#9060](https://github.com/NVIDIA/TensorRT-LLM/pull/9060), [#10470](https://github.com/NVIDIA/TensorRT-LLM/pull/10470), [#20703](https://github.com/NVIDIA/TensorRT-LLM/pull/20703), [#21339](https://github.com/NVIDIA/TensorRT-LLM/pull/21339) |
-| `tensorrt_llm/_torch/models/modeling_qwen2vl.py` | [#2978](https://github.com/NVIDIA/TensorRT-LLM/pull/2978), [#3156](https://github.com/NVIDIA/TensorRT-LLM/pull/3156), [#3383](https://github.com/NVIDIA/TensorRT-LLM/pull/3383), [#3490](https://github.com/NVIDIA/TensorRT-LLM/pull/3490), [#3590](https://github.com/NVIDIA/TensorRT-LLM/pull/3590), [#3757](https://github.com/NVIDIA/TensorRT-LLM/pull/3757), [#3855](https://github.com/NVIDIA/TensorRT-LLM/pull/3855), [#4145](https://github.com/NVIDIA/TensorRT-LLM/pull/4145), [#4506](https://github.com/NVIDIA/TensorRT-LLM/pull/4506), [#4632](https://github.com/NVIDIA/TensorRT-LLM/pull/4632), [#4799](https://github.com/NVIDIA/TensorRT-LLM/pull/4799), [#5029](https://github.com/NVIDIA/TensorRT-LLM/pull/5029), ... (74 total) |
-| `tensorrt_llm/_torch/models/modeling_qwen3vl.py` | [#9060](https://github.com/NVIDIA/TensorRT-LLM/pull/9060), [#9689](https://github.com/NVIDIA/TensorRT-LLM/pull/9689), [#10435](https://github.com/NVIDIA/TensorRT-LLM/pull/10435), [#10470](https://github.com/NVIDIA/TensorRT-LLM/pull/10470), [#11065](https://github.com/NVIDIA/TensorRT-LLM/pull/11065), [#11134](https://github.com/NVIDIA/TensorRT-LLM/pull/11134), [#11264](https://github.com/NVIDIA/TensorRT-LLM/pull/11264), [#11573](https://github.com/NVIDIA/TensorRT-LLM/pull/11573), [#11805](https://github.com/NVIDIA/TensorRT-LLM/pull/11805), [#11943](https://github.com/NVIDIA/TensorRT-LLM/pull/11943), [#12284](https://github.com/NVIDIA/TensorRT-LLM/pull/12284), [#12336](https://github.com/NVIDIA/TensorRT-LLM/pull/12336), ... (57 total) |
+| `tensorrt_llm/_torch/models/modeling_qwen2vl.py` | [#2978](https://github.com/NVIDIA/TensorRT-LLM/pull/2978), [#3156](https://github.com/NVIDIA/TensorRT-LLM/pull/3156), [#3383](https://github.com/NVIDIA/TensorRT-LLM/pull/3383), [#3490](https://github.com/NVIDIA/TensorRT-LLM/pull/3490), [#3590](https://github.com/NVIDIA/TensorRT-LLM/pull/3590), [#3757](https://github.com/NVIDIA/TensorRT-LLM/pull/3757), [#3855](https://github.com/NVIDIA/TensorRT-LLM/pull/3855), [#4145](https://github.com/NVIDIA/TensorRT-LLM/pull/4145), [#4506](https://github.com/NVIDIA/TensorRT-LLM/pull/4506), [#4632](https://github.com/NVIDIA/TensorRT-LLM/pull/4632), [#4799](https://github.com/NVIDIA/TensorRT-LLM/pull/4799), [#5029](https://github.com/NVIDIA/TensorRT-LLM/pull/5029), ... (77 total) |
+| `tensorrt_llm/_torch/models/modeling_qwen3vl.py` | [#9060](https://github.com/NVIDIA/TensorRT-LLM/pull/9060), [#9689](https://github.com/NVIDIA/TensorRT-LLM/pull/9689), [#10435](https://github.com/NVIDIA/TensorRT-LLM/pull/10435), [#10470](https://github.com/NVIDIA/TensorRT-LLM/pull/10470), [#11065](https://github.com/NVIDIA/TensorRT-LLM/pull/11065), [#11134](https://github.com/NVIDIA/TensorRT-LLM/pull/11134), [#11264](https://github.com/NVIDIA/TensorRT-LLM/pull/11264), [#11573](https://github.com/NVIDIA/TensorRT-LLM/pull/11573), [#11805](https://github.com/NVIDIA/TensorRT-LLM/pull/11805), [#11943](https://github.com/NVIDIA/TensorRT-LLM/pull/11943), [#12284](https://github.com/NVIDIA/TensorRT-LLM/pull/12284), [#12336](https://github.com/NVIDIA/TensorRT-LLM/pull/12336), ... (59 total) |
 | `tensorrt_llm/_torch/models/modeling_qwen3vl_moe.py` | [#9689](https://github.com/NVIDIA/TensorRT-LLM/pull/9689), [#10962](https://github.com/NVIDIA/TensorRT-LLM/pull/10962), [#11134](https://github.com/NVIDIA/TensorRT-LLM/pull/11134), [#11943](https://github.com/NVIDIA/TensorRT-LLM/pull/11943), [#12336](https://github.com/NVIDIA/TensorRT-LLM/pull/12336), [#13864](https://github.com/NVIDIA/TensorRT-LLM/pull/13864), [#16662](https://github.com/NVIDIA/TensorRT-LLM/pull/16662), [#20802](https://github.com/NVIDIA/TensorRT-LLM/pull/20802), [#21333](https://github.com/NVIDIA/TensorRT-LLM/pull/21333) |
-| `tests/unittest/_torch/modeling/test_modeling_qwen2vl.py` | [#19797](https://github.com/NVIDIA/TensorRT-LLM/pull/19797), [#20932](https://github.com/NVIDIA/TensorRT-LLM/pull/20932), [#22646](https://github.com/NVIDIA/TensorRT-LLM/pull/22646) |
-| `tests/unittest/_torch/modeling/test_modeling_qwen3vl.py` | [#9060](https://github.com/NVIDIA/TensorRT-LLM/pull/9060), [#10435](https://github.com/NVIDIA/TensorRT-LLM/pull/10435), [#11943](https://github.com/NVIDIA/TensorRT-LLM/pull/11943), [#12829](https://github.com/NVIDIA/TensorRT-LLM/pull/12829), [#12873](https://github.com/NVIDIA/TensorRT-LLM/pull/12873), [#12944](https://github.com/NVIDIA/TensorRT-LLM/pull/12944), [#13994](https://github.com/NVIDIA/TensorRT-LLM/pull/13994), [#14766](https://github.com/NVIDIA/TensorRT-LLM/pull/14766), [#16568](https://github.com/NVIDIA/TensorRT-LLM/pull/16568), [#16662](https://github.com/NVIDIA/TensorRT-LLM/pull/16662), [#17290](https://github.com/NVIDIA/TensorRT-LLM/pull/17290), [#17330](https://github.com/NVIDIA/TensorRT-LLM/pull/17330), ... (28 total) |
-| `tests/unittest/_torch/modeling/test_modeling_qwen3vl_moe.py` | [#9689](https://github.com/NVIDIA/TensorRT-LLM/pull/9689), [#11943](https://github.com/NVIDIA/TensorRT-LLM/pull/11943), [#12873](https://github.com/NVIDIA/TensorRT-LLM/pull/12873), [#12944](https://github.com/NVIDIA/TensorRT-LLM/pull/12944), [#13994](https://github.com/NVIDIA/TensorRT-LLM/pull/13994), [#19867](https://github.com/NVIDIA/TensorRT-LLM/pull/19867), [#20253](https://github.com/NVIDIA/TensorRT-LLM/pull/20253), [#20996](https://github.com/NVIDIA/TensorRT-LLM/pull/20996) |
-| `tests/unittest/_torch/modeling/test_modeling_qwen3vl_preprocess.py` | [#14702](https://github.com/NVIDIA/TensorRT-LLM/pull/14702), [#15598](https://github.com/NVIDIA/TensorRT-LLM/pull/15598), [#17290](https://github.com/NVIDIA/TensorRT-LLM/pull/17290), [#20973](https://github.com/NVIDIA/TensorRT-LLM/pull/20973) |
+| `tests/unittest/_torch/modeling/test_modeling_qwen3vl.py` | [#9060](https://github.com/NVIDIA/TensorRT-LLM/pull/9060), [#10435](https://github.com/NVIDIA/TensorRT-LLM/pull/10435), [#11943](https://github.com/NVIDIA/TensorRT-LLM/pull/11943), [#12829](https://github.com/NVIDIA/TensorRT-LLM/pull/12829), [#12873](https://github.com/NVIDIA/TensorRT-LLM/pull/12873), [#12944](https://github.com/NVIDIA/TensorRT-LLM/pull/12944), [#13994](https://github.com/NVIDIA/TensorRT-LLM/pull/13994), [#14766](https://github.com/NVIDIA/TensorRT-LLM/pull/14766), [#16568](https://github.com/NVIDIA/TensorRT-LLM/pull/16568), [#16662](https://github.com/NVIDIA/TensorRT-LLM/pull/16662), [#17290](https://github.com/NVIDIA/TensorRT-LLM/pull/17290), [#17330](https://github.com/NVIDIA/TensorRT-LLM/pull/17330), ... (29 total) |
 | `tests/unittest/_torch/multimodal/test_qwen3vl_disagg_prompt.py` | [#13864](https://github.com/NVIDIA/TensorRT-LLM/pull/13864), [#14384](https://github.com/NVIDIA/TensorRT-LLM/pull/14384), [#17290](https://github.com/NVIDIA/TensorRT-LLM/pull/17290), [#20391](https://github.com/NVIDIA/TensorRT-LLM/pull/20391), [#20497](https://github.com/NVIDIA/TensorRT-LLM/pull/20497), [#22328](https://github.com/NVIDIA/TensorRT-LLM/pull/22328), [#22561](https://github.com/NVIDIA/TensorRT-LLM/pull/22561), [#22847](https://github.com/NVIDIA/TensorRT-LLM/pull/22847) |
 | `tests/unittest/_torch/multimodal/test_qwen3vl_mixed_modality_encoder.py` | [#15852](https://github.com/NVIDIA/TensorRT-LLM/pull/15852), [#16337](https://github.com/NVIDIA/TensorRT-LLM/pull/16337), [#20391](https://github.com/NVIDIA/TensorRT-LLM/pull/20391), [#22442](https://github.com/NVIDIA/TensorRT-LLM/pull/22442) |
 | `tests/unittest/_torch/multimodal/test_qwen3vl_text_only_prompt.py` | [#17827](https://github.com/NVIDIA/TensorRT-LLM/pull/17827), [#22442](https://github.com/NVIDIA/TensorRT-LLM/pull/22442) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc) on 2026-12-08
-- Git-traced PRs: 111
+- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
+- Git-traced PRs: 115
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 111
+- Total PRs in this document: 115
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -142,6 +139,10 @@
 | 2026-11-30 | [#17330](https://github.com/NVIDIA/TensorRT-LLM/pull/17330) | merged | [TRTLLM-8312][feat] Add multimodal encoder DP | `tensorrt_llm/_torch/models/modeling_qwen2vl.py`, `tensorrt_llm/_torch/models/modeling_qwen3vl.py`, `tests/unittest/_torch/modeling/test_modeling_qwen3vl.py` |
 | 2026-12-01 | [#21052](https://github.com/NVIDIA/TensorRT-LLM/pull/21052) | merged | [TRTLLM-13419][perf] Batch multimodal encoder inputs across requests | `tensorrt_llm/_torch/models/modeling_qwen2vl.py`, `tensorrt_llm/_torch/models/modeling_qwen3vl.py`, `tests/unittest/_torch/modeling/test_modeling_qwen3vl.py` |
 | 2026-12-04 | [#22847](https://github.com/NVIDIA/TensorRT-LLM/pull/22847) | merged | [TRTLLM-17998][feat] Precomputed Qwen-VL video embeddings | `tensorrt_llm/_torch/models/modeling_qwen2vl.py`, `tensorrt_llm/_torch/models/modeling_qwen3vl.py`, `tests/unittest/_torch/multimodal/test_qwen3vl_disagg_prompt.py` |
+| 2026-12-09 | [#22635](https://github.com/NVIDIA/TensorRT-LLM/pull/22635) | merged | [TRTLLM-18000][feat] Accept precomputed prompt_embeds on the PyTorch backend | `tensorrt_llm/_torch/models/modeling_qwen2vl.py`, `tensorrt_llm/_torch/models/modeling_qwen3vl.py` |
+| 2026-12-09 | [#23476](https://github.com/NVIDIA/TensorRT-LLM/pull/23476) | merged | [None][feat] Add Qwen4-35B-A3B model support and RTX PRO 6000 recipes | `tensorrt_llm/_torch/models/modeling_qwen2vl.py` |
+| 2026-12-11 | [#23620](https://github.com/NVIDIA/TensorRT-LLM/pull/23620) | merged | [None][fix] Preserve Qwen4 structured content parts and native token-ID multimodal expansion | `tensorrt_llm/_torch/models/modeling_qwen3vl.py`, `tensorrt_llm/_torch/models/modeling_qwen2vl.py` |
+| 2026-12-12 | [#23666](https://github.com/NVIDIA/TensorRT-LLM/pull/23666) | merged | [None][test] Remove outdated and orphaned PyTorch modeling unit tests | `tests/unittest/_torch/modeling/test_modeling_qwen3vl.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -3707,6 +3708,128 @@ diff -- tests/unittest/_torch/multimodal/test_qwen3vl_disagg_prompt.py
   - runtime: `tensorrt_llm/_torch/models/modeling_qwen2vl.py` modified +412/-65; `tensorrt_llm/_torch/models/modeling_qwen3vl.py` modified +113/-6
   - tests: `tests/unittest/_torch/multimodal/test_qwen3vl_disagg_prompt.py` modified +22/-6; `tests/unittest/_torch/modeling/test_modeling_qwen3vl.py` modified +94/-14
 - Risk and verification: The selected diff files include tests in `tests/unittest/_torch/multimodal/test_qwen3vl_disagg_prompt.py`, `tests/unittest/_torch/modeling/test_modeling_qwen3vl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #22635 - [TRTLLM-18000][feat] Accept precomputed prompt_embeds on the PyTorch backend
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/22635
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_qwen2vl.py`, `tensorrt_llm/_torch/models/modeling_qwen3vl.py`; associated commits `e64b2cf2ce54`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 95 files, +3671/-114, 5051 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/models/modeling_qwen2vl.py` modified +19/-4 (23 lines); hunks: -83,11 +83,11; -2732,6 +2732,14 @@ def _check_prompt_mrope_positions_fit_table(request: "Llm...; symbols: _check_prompt_mrope_positions_fit_table, Qwen2VLModelBase, prompt_embeds_config_unsupported_reason, forward, touching `_check_prompt_mrope_positions_fit_table, Qwen2VLModelBase, prompt_embeds_config_unsupported_reason`; `tensorrt_llm/_torch/models/modeling_qwen3vl.py` modified +8/-0 (8 lines); hunks: -89,6 +89,7; -1629,6 +1630,13 @@ def forward(self, multimodal_params: List[MultimodalParam...; symbols: forward, Qwen3VLModelBase, prompt_embeds_config_unsupported_reason, touching `forward, Qwen3VLModelBase, prompt_embeds_config_unsupported_reason`.
+- Code diff details:
+  - `tensorrt_llm/_torch/models/modeling_qwen2vl.py` modified +19/-4 (23 lines); hunks: -83,11 +83,11; -2732,6 +2732,14 @@ def _check_prompt_mrope_positions_fit_table(request: "Llm...; symbols: _check_prompt_mrope_positions_fit_table, Qwen2VLModelBase, prompt_embeds_config_unsupported_reason, forward
+  - `tensorrt_llm/_torch/models/modeling_qwen3vl.py` modified +8/-0 (8 lines); hunks: -89,6 +89,7; -1629,6 +1630,13 @@ def forward(self, multimodal_params: List[MultimodalParam...; symbols: forward, Qwen3VLModelBase, prompt_embeds_config_unsupported_reason
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_qwen2vl.py
+@@ -83,11 +83,11 @@
+-    _install_processor_output_validation_filter, find_input_mm_embeds,
+-    fuse_input_embeds, get_attached_multimodal_embeddings)
++    _install_processor_output_validation_filter, apply_prompt_embeds_overlay,
++    find_input_mm_embeds, fuse_input_embeds, get_attached_multimodal_embeddings)
+-                             filter_weights, register_auto_model,
+-                             register_vision_encoder)
+diff -- tensorrt_llm/_torch/models/modeling_qwen3vl.py
+@@ -89,6 +89,7 @@
++    prompt_embeds_unsupported_reason,
+@@ -1629,6 +1630,13 @@ def forward(self, multimodal_params: List[MultimodalParams]) -> List[torch.Tenso
++    # mRoPE positions of prompt-embedding rows are text positions.
++    supports_prompt_embeds = True
++    def prompt_embeds_config_unsupported_reason(self) -> Optional[str]:
++        """Refuse what the language model refuses."""
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/models/modeling_qwen2vl.py` modified +19/-4; `tensorrt_llm/_torch/models/modeling_qwen3vl.py` modified +8/-0
+- Risk and verification: Runtime changes concentrate in `tensorrt_llm/_torch/models/modeling_qwen2vl.py`, `tensorrt_llm/_torch/models/modeling_qwen3vl.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #23476 - [None][feat] Add Qwen4-35B-A3B model support and RTX PRO 6000 recipes
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23476
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_qwen2vl.py`; associated commits `8629ecdf7d6b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 17 files, +268/-20, 451 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/models/modeling_qwen2vl.py` modified +1/-1 (2 lines); hunks: -445,7 +445,7 @@ def __init__(self,; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `tensorrt_llm/_torch/models/modeling_qwen2vl.py` modified +1/-1 (2 lines); hunks: -445,7 +445,7 @@ def __init__(self,; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_qwen2vl.py
+@@ -445,7 +445,7 @@ def __init__(self,
+-            model_path)
++            model_path, trust_remote_code=trust_remote_code)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/models/modeling_qwen2vl.py` modified +1/-1
+- Risk and verification: Runtime changes concentrate in `tensorrt_llm/_torch/models/modeling_qwen2vl.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #23620 - [None][fix] Preserve Qwen4 structured content parts and native token-ID multimodal expansion
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23620
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_qwen2vl.py`, `tensorrt_llm/_torch/models/modeling_qwen3vl.py`; associated commits `b4030109e4b9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 12 files, +759/-58, 1162 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/models/modeling_qwen3vl.py` modified +11/-2 (13 lines); hunks: -465,9 +465,11 @@ def get_rope_index(; -477,6 +479,10 @@ def _preprocess(; symbols: get_rope_index, _preprocess, touching `get_rope_index, _preprocess`; `tensorrt_llm/_torch/models/modeling_qwen2vl.py` modified +7/-4 (11 lines); hunks: -1781,7 +1781,12 @@ def call_with_text_prompt(; -1809,7 +1814,7 @@ def call_with_text_prompt(; symbols: call_with_text_prompt, _package_processed_inputs, touching `call_with_text_prompt, _package_processed_inputs`.
+- Code diff details:
+  - `tensorrt_llm/_torch/models/modeling_qwen3vl.py` modified +11/-2 (13 lines); hunks: -465,9 +465,11 @@ def get_rope_index(; -477,6 +479,10 @@ def _preprocess(; symbols: get_rope_index, _preprocess
+  - `tensorrt_llm/_torch/models/modeling_qwen2vl.py` modified +7/-4 (11 lines); hunks: -1781,7 +1781,12 @@ def call_with_text_prompt(; -1809,7 +1814,7 @@ def call_with_text_prompt(; symbols: call_with_text_prompt, _package_processed_inputs
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_qwen3vl.py
+@@ -465,9 +465,11 @@ def get_rope_index(
+-        text: Dict[str, Any],
++        text: Optional[Any],
++        *,
++        input_ids: Optional[List[int]] = None,
+@@ -477,6 +479,10 @@ def _preprocess(
++        reserved = {"text", "input_ids"} & mm_processor_kwargs.keys()
+diff -- tensorrt_llm/_torch/models/modeling_qwen2vl.py
+@@ -1781,7 +1781,12 @@ def call_with_text_prompt(
++        return self._package_processed_inputs(processed_inputs)
++    def _package_processed_inputs(
++        self,
++        processed_inputs: Dict[str, Any],
++    ) -> Tuple[List[int], Optional[ExtraProcessedInputs]]:
+@@ -1809,7 +1814,7 @@ def call_with_text_prompt(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/models/modeling_qwen3vl.py` modified +11/-2; `tensorrt_llm/_torch/models/modeling_qwen2vl.py` modified +7/-4
+- Risk and verification: Runtime changes concentrate in `tensorrt_llm/_torch/models/modeling_qwen3vl.py`, `tensorrt_llm/_torch/models/modeling_qwen2vl.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #23666 - [None][test] Remove outdated and orphaned PyTorch modeling unit tests
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23666
+- Status/date: merged / 2026-12-12
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/unittest/_torch/modeling/test_modeling_qwen3vl.py`; associated commits `ef3df2571107`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 47 files, +471/-10865, 6638 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/unittest/_torch/modeling/test_modeling_qwen3vl.py` modified +24/-1 (25 lines); hunks: -17,7 +17,6; -1248,6 +1247,30 @@ def fail_eager_fallback(*args: object, **kwargs: object)...; symbols: fail_eager_fallback, _make_vision_attention, forward_impl, touching `fail_eager_fallback, _make_vision_attention, forward_impl`.
+- Code diff details:
+  - `tests/unittest/_torch/modeling/test_modeling_qwen3vl.py` modified +24/-1 (25 lines); hunks: -17,7 +17,6; -1248,6 +1247,30 @@ def fail_eager_fallback(*args: object, **kwargs: object)...; symbols: fail_eager_fallback, _make_vision_attention, forward_impl
+- Key code excerpts:
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_modeling_qwen3vl.py
+@@ -17,7 +17,6 @@
+-from test_modeling_qwen2vl import _make_vision_attention
+@@ -1248,6 +1247,30 @@ def fail_eager_fallback(*args: object, **kwargs: object) -> None:
++def _make_vision_attention(
++    fused_qkv: torch.Tensor, *, head_dim: int, support_fused_qkv: bool
++) -> tuple[modeling_qwen2vl.Qwen2_5_VLVisionAttention, dict[str, object]]:
++    attention = modeling_qwen2vl.Qwen2_5_VLVisionAttention.__new__(
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/unittest/_torch/modeling/test_modeling_qwen3vl.py` modified +24/-1
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling/test_modeling_qwen3vl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

@@ -4,26 +4,26 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `benchmarks/kernels/benchmark_hy_v4_ihc.py` | [#58509](https://github.com/vllm-project/vllm/pull/58509) |
+| `benchmarks/kernels/benchmark_hy_v4_ihc.py` | no retained PR matched this path |
 | `recipes/models/tencent/Hy4-flash.yaml` | [#68295](https://github.com/vllm-project/vllm/pull/68295), [#68839](https://github.com/vllm-project/vllm/pull/68839), [#70004](https://github.com/vllm-project/vllm/pull/70004) |
 | `recipes/models/tencent/Hy4-preview.yaml` | no retained PR matched this path |
 | `recipes/models/tencent/Hy4.yaml` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#68844](https://github.com/vllm-project/vllm/pull/68844), [#70004](https://github.com/vllm-project/vllm/pull/70004), [#71822](https://github.com/vllm-project/vllm/pull/71822) |
 | `rust/src/chat/src/multimodal/models/hy_v4_vl.rs` | [#68296](https://github.com/vllm-project/vllm/pull/68296), [#68839](https://github.com/vllm-project/vllm/pull/68839) |
 | `rust/src/chat/src/multimodal/models/hy_v4_vl/processor.rs` | [#68296](https://github.com/vllm-project/vllm/pull/68296), [#68839](https://github.com/vllm-project/vllm/pull/68839) |
 | `rust/src/chat/src/multimodal/models/hy_v4_vl/sampling.rs` | [#68296](https://github.com/vllm-project/vllm/pull/68296) |
-| `rust/src/parser/src/unified/hy/hy_v4.rs` | [#54160](https://github.com/vllm-project/vllm/pull/54160) |
+| `rust/src/parser/src/unified/hy/hy_v4.rs` | no retained PR matched this path |
 | `tests/kernels/test_hy_v4_flash_kernels.py` | [#68770](https://github.com/vllm-project/vllm/pull/68770), [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69404](https://github.com/vllm-project/vllm/pull/69404), [#69573](https://github.com/vllm-project/vllm/pull/69573) |
 | `tests/kernels/test_hy_v4_ihc_boundary.py` | [#68770](https://github.com/vllm-project/vllm/pull/68770), [#69780](https://github.com/vllm-project/vllm/pull/69780) |
 | `tests/kernels/test_hy_v4_sparse_decode.py` | [#68770](https://github.com/vllm-project/vllm/pull/68770) |
 | `tests/models/hy_v4/test_dfly_config.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#70004](https://github.com/vllm-project/vllm/pull/70004) |
 | `tests/models/hy_v4/test_flash_decode_bench_config.py` | [#68651](https://github.com/vllm-project/vllm/pull/68651), [#68839](https://github.com/vllm-project/vllm/pull/68839), [#70300](https://github.com/vllm-project/vllm/pull/70300) |
 | `tests/models/hy_v4/test_flash_dp_config.py` | [#68661](https://github.com/vllm-project/vllm/pull/68661) |
-| `tests/models/hy_v4/test_flash_swa_kv_cache_dtype.py` | [#68365](https://github.com/vllm-project/vllm/pull/68365) |
+| `tests/models/hy_v4/test_flash_swa_kv_cache_dtype.py` | [#68365](https://github.com/vllm-project/vllm/pull/68365), [#71530](https://github.com/vllm-project/vllm/pull/71530) |
 | `tests/models/hy_v4/test_hy_v4_mrope.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#70926](https://github.com/vllm-project/vllm/pull/70926) |
 | `tests/models/hy_v4/test_rocm_aiter_mla_sparse.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69573](https://github.com/vllm-project/vllm/pull/69573), [#70004](https://github.com/vllm-project/vllm/pull/70004) |
 | `tests/models/hy_v4/test_sequence_parallel.py` | [#67659](https://github.com/vllm-project/vllm/pull/67659), [#69780](https://github.com/vllm-project/vllm/pull/69780), [#70004](https://github.com/vllm-project/vllm/pull/70004), [#70305](https://github.com/vllm-project/vllm/pull/70305) |
 | `tests/models/hy_v4/test_shardq_sinks.py` | [#67490](https://github.com/vllm-project/vllm/pull/67490), [#70004](https://github.com/vllm-project/vllm/pull/70004) |
-| `tests/models/hy_v4/test_triton_ihc.py` | [#58509](https://github.com/vllm-project/vllm/pull/58509) |
+| `tests/models/hy_v4/test_triton_ihc.py` | no retained PR matched this path |
 | `tests/models/hy_v4_flash/__init__.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839) |
 | `tests/models/hy_v4_flash/test_rocm_modules.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69573](https://github.com/vllm-project/vllm/pull/69573) |
 | `tests/models/hy_v4_flash/test_rocm_sparse_indices.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69573](https://github.com/vllm-project/vllm/pull/69573) |
@@ -31,15 +31,15 @@
 | `tests/models/hy_v4_flash/test_sm120_sink_gpu.py` | [#68387](https://github.com/vllm-project/vllm/pull/68387) |
 | `tests/models/multimodal/processing/test_hy_v4.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69426](https://github.com/vllm-project/vllm/pull/69426) |
 | `tests/tool_parsers/test_hy_v4_tool_parser.py` | no retained PR matched this path |
-| `vllm/models/hy_v4/__init__.py` | [#54160](https://github.com/vllm-project/vllm/pull/54160), [#54405](https://github.com/vllm-project/vllm/pull/54405), [#57526](https://github.com/vllm-project/vllm/pull/57526), [#68296](https://github.com/vllm-project/vllm/pull/68296), [#68839](https://github.com/vllm-project/vllm/pull/68839) |
-| `vllm/models/hy_v4/amd/__init__.py` | [#57526](https://github.com/vllm-project/vllm/pull/57526) |
+| `vllm/models/hy_v4/__init__.py` | [#68296](https://github.com/vllm-project/vllm/pull/68296), [#68839](https://github.com/vllm-project/vllm/pull/68839) |
+| `vllm/models/hy_v4/amd/__init__.py` | no retained PR matched this path |
 | `vllm/models/hy_v4/amd/aiter_mla_sparse.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#70004](https://github.com/vllm-project/vllm/pull/70004) |
 | `vllm/models/hy_v4/amd/attention.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#70004](https://github.com/vllm-project/vllm/pull/70004) |
 | `vllm/models/hy_v4/amd/dfly.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#70004](https://github.com/vllm-project/vllm/pull/70004), [#71212](https://github.com/vllm-project/vllm/pull/71212) |
 | `vllm/models/hy_v4/amd/dfly_speculator.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839) |
-| `vllm/models/hy_v4/amd/hc.py` | [#58509](https://github.com/vllm-project/vllm/pull/58509) |
-| `vllm/models/hy_v4/amd/model.py` | [#57526](https://github.com/vllm-project/vllm/pull/57526), [#58509](https://github.com/vllm-project/vllm/pull/58509), [#64763](https://github.com/vllm-project/vllm/pull/64763), [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69013](https://github.com/vllm-project/vllm/pull/69013), [#70004](https://github.com/vllm-project/vllm/pull/70004), [#71212](https://github.com/vllm-project/vllm/pull/71212) |
-| `vllm/models/hy_v4/amd/triton_ihc.py` | [#58509](https://github.com/vllm-project/vllm/pull/58509) |
+| `vllm/models/hy_v4/amd/hc.py` | no retained PR matched this path |
+| `vllm/models/hy_v4/amd/model.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69013](https://github.com/vllm-project/vllm/pull/69013), [#70004](https://github.com/vllm-project/vllm/pull/70004), [#71212](https://github.com/vllm-project/vllm/pull/71212), [#71603](https://github.com/vllm-project/vllm/pull/71603) |
+| `vllm/models/hy_v4/amd/triton_ihc.py` | no retained PR matched this path |
 | `vllm/models/hy_v4/common/__init__.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839) |
 | `vllm/models/hy_v4/common/dfly_inputs.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839) |
 | `vllm/models/hy_v4/common/dfly_speculator.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#70300](https://github.com/vllm-project/vllm/pull/70300), [#71287](https://github.com/vllm-project/vllm/pull/71287) |
@@ -52,16 +52,16 @@
 | `vllm/models/hy_v4/common/vl_cudagraph.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69573](https://github.com/vllm-project/vllm/pull/69573) |
 | `vllm/models/hy_v4/common/vl_model.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69676](https://github.com/vllm-project/vllm/pull/69676) |
 | `vllm/models/hy_v4/dfly_config.py` | [#68296](https://github.com/vllm-project/vllm/pull/68296), [#68387](https://github.com/vllm-project/vllm/pull/68387), [#68689](https://github.com/vllm-project/vllm/pull/68689), [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69274](https://github.com/vllm-project/vllm/pull/69274), [#70004](https://github.com/vllm-project/vllm/pull/70004) |
-| `vllm/models/hy_v4/nvidia/__init__.py` | [#54160](https://github.com/vllm-project/vllm/pull/54160) |
-| `vllm/models/hy_v4/nvidia/attention.py` | [#54160](https://github.com/vllm-project/vllm/pull/54160), [#57811](https://github.com/vllm-project/vllm/pull/57811), [#67490](https://github.com/vllm-project/vllm/pull/67490), [#67659](https://github.com/vllm-project/vllm/pull/67659), [#68296](https://github.com/vllm-project/vllm/pull/68296), [#68387](https://github.com/vllm-project/vllm/pull/68387), [#68770](https://github.com/vllm-project/vllm/pull/68770), [#68839](https://github.com/vllm-project/vllm/pull/68839), [#71212](https://github.com/vllm-project/vllm/pull/71212) |
+| `vllm/models/hy_v4/nvidia/__init__.py` | no retained PR matched this path |
+| `vllm/models/hy_v4/nvidia/attention.py` | [#67490](https://github.com/vllm-project/vllm/pull/67490), [#67659](https://github.com/vllm-project/vllm/pull/67659), [#68296](https://github.com/vllm-project/vllm/pull/68296), [#68387](https://github.com/vllm-project/vllm/pull/68387), [#68770](https://github.com/vllm-project/vllm/pull/68770), [#68839](https://github.com/vllm-project/vllm/pull/68839), [#71212](https://github.com/vllm-project/vllm/pull/71212) |
 | `vllm/models/hy_v4/nvidia/dfly.py` | [#68296](https://github.com/vllm-project/vllm/pull/68296), [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69274](https://github.com/vllm-project/vllm/pull/69274), [#71212](https://github.com/vllm-project/vllm/pull/71212) |
 | `vllm/models/hy_v4/nvidia/dfly_speculator.py` | [#68296](https://github.com/vllm-project/vllm/pull/68296), [#68651](https://github.com/vllm-project/vllm/pull/68651), [#68839](https://github.com/vllm-project/vllm/pull/68839) |
-| `vllm/models/hy_v4/nvidia/flashmla_sparse.py` | [#54160](https://github.com/vllm-project/vllm/pull/54160), [#67490](https://github.com/vllm-project/vllm/pull/67490), [#68770](https://github.com/vllm-project/vllm/pull/68770), [#70004](https://github.com/vllm-project/vllm/pull/70004) |
-| `vllm/models/hy_v4/nvidia/hc.py` | [#54160](https://github.com/vllm-project/vllm/pull/54160), [#68770](https://github.com/vllm-project/vllm/pull/68770), [#69780](https://github.com/vllm-project/vllm/pull/69780) |
+| `vllm/models/hy_v4/nvidia/flashmla_sparse.py` | [#67490](https://github.com/vllm-project/vllm/pull/67490), [#68770](https://github.com/vllm-project/vllm/pull/68770), [#70004](https://github.com/vllm-project/vllm/pull/70004) |
+| `vllm/models/hy_v4/nvidia/hc.py` | [#68770](https://github.com/vllm-project/vllm/pull/68770), [#69780](https://github.com/vllm-project/vllm/pull/69780) |
 | `vllm/models/hy_v4/nvidia/indexer_fusion.py` | [#68296](https://github.com/vllm-project/vllm/pull/68296) |
-| `vllm/models/hy_v4/nvidia/model.py` | [#54160](https://github.com/vllm-project/vllm/pull/54160), [#67659](https://github.com/vllm-project/vllm/pull/67659), [#68296](https://github.com/vllm-project/vllm/pull/68296), [#68770](https://github.com/vllm-project/vllm/pull/68770), [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69013](https://github.com/vllm-project/vllm/pull/69013), [#69780](https://github.com/vllm-project/vllm/pull/69780), [#70004](https://github.com/vllm-project/vllm/pull/70004), [#70300](https://github.com/vllm-project/vllm/pull/70300), [#71212](https://github.com/vllm-project/vllm/pull/71212) |
-| `vllm/models/hy_v4/nvidia/moe.py` | [#54160](https://github.com/vllm-project/vllm/pull/54160), [#67659](https://github.com/vllm-project/vllm/pull/67659), [#68296](https://github.com/vllm-project/vllm/pull/68296), [#68770](https://github.com/vllm-project/vllm/pull/68770) |
-| `vllm/models/hy_v4/nvidia/mtp.py` | [#54160](https://github.com/vllm-project/vllm/pull/54160), [#68296](https://github.com/vllm-project/vllm/pull/68296) |
+| `vllm/models/hy_v4/nvidia/model.py` | [#67659](https://github.com/vllm-project/vllm/pull/67659), [#68296](https://github.com/vllm-project/vllm/pull/68296), [#68770](https://github.com/vllm-project/vllm/pull/68770), [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69013](https://github.com/vllm-project/vllm/pull/69013), [#69780](https://github.com/vllm-project/vllm/pull/69780), [#70004](https://github.com/vllm-project/vllm/pull/70004), [#70300](https://github.com/vllm-project/vllm/pull/70300), [#71212](https://github.com/vllm-project/vllm/pull/71212), [#71603](https://github.com/vllm-project/vllm/pull/71603) |
+| `vllm/models/hy_v4/nvidia/moe.py` | [#67659](https://github.com/vllm-project/vllm/pull/67659), [#68296](https://github.com/vllm-project/vllm/pull/68296), [#68770](https://github.com/vllm-project/vllm/pull/68770) |
+| `vllm/models/hy_v4/nvidia/mtp.py` | [#68296](https://github.com/vllm-project/vllm/pull/68296) |
 | `vllm/models/hy_v4/nvidia/triton_ihc.py` | no retained PR matched this path |
 | `vllm/models/hy_v4/vl_stub.py` | [#68296](https://github.com/vllm-project/vllm/pull/68296) |
 | `vllm/models/hy_v4/weight_utils.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69013](https://github.com/vllm-project/vllm/pull/69013) |
@@ -75,10 +75,10 @@
 | `vllm/models/hy_v4_flash/amd/moe.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839) |
 | `vllm/models/hy_v4_flash/amd/swa.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839) |
 | `vllm/models/hy_v4_flash/common/__init__.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839) |
-| `vllm/models/hy_v4_flash/common/engram.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69404](https://github.com/vllm-project/vllm/pull/69404), [#70300](https://github.com/vllm-project/vllm/pull/70300) |
-| `vllm/models/hy_v4_flash/common/engram_ops.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839) |
+| `vllm/models/hy_v4_flash/common/engram.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69404](https://github.com/vllm-project/vllm/pull/69404), [#70039](https://github.com/vllm-project/vllm/pull/70039), [#70300](https://github.com/vllm-project/vllm/pull/70300) |
+| `vllm/models/hy_v4_flash/common/engram_ops.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#70039](https://github.com/vllm-project/vllm/pull/70039) |
 | `vllm/models/hy_v4_flash/common/indexpool_cache.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839) |
-| `vllm/models/hy_v4_flash/common/model.py` | [#68387](https://github.com/vllm-project/vllm/pull/68387), [#68839](https://github.com/vllm-project/vllm/pull/68839), [#70300](https://github.com/vllm-project/vllm/pull/70300) |
+| `vllm/models/hy_v4_flash/common/model.py` | [#68387](https://github.com/vllm-project/vllm/pull/68387), [#68839](https://github.com/vllm-project/vllm/pull/68839), [#69861](https://github.com/vllm-project/vllm/pull/69861), [#70039](https://github.com/vllm-project/vllm/pull/70039), [#70300](https://github.com/vllm-project/vllm/pull/70300) |
 | `vllm/models/hy_v4_flash/common/vl_model.py` | [#68839](https://github.com/vllm-project/vllm/pull/68839), [#70300](https://github.com/vllm-project/vllm/pull/70300) |
 | `vllm/models/hy_v4_flash/configs.py` | [#68296](https://github.com/vllm-project/vllm/pull/68296), [#68661](https://github.com/vllm-project/vllm/pull/68661), [#69013](https://github.com/vllm-project/vllm/pull/69013), [#70300](https://github.com/vllm-project/vllm/pull/70300) |
 | `vllm/models/hy_v4_flash/dfly_config.py` | [#68296](https://github.com/vllm-project/vllm/pull/68296), [#71287](https://github.com/vllm-project/vllm/pull/71287) |
@@ -88,10 +88,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 35
-- Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 35
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 33
+- Extra PRs preserved from existing docs: 6
+- Total PRs in this document: 39
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -134,6 +134,10 @@
 | 2026-12-05 | [#71822](https://github.com/vllm-project/vllm/pull/71822) | merged | [Recipe] Add HY4 MXFP4 deployment recipe | `recipes/models/tencent/Hy4.yaml` |
 | 2026-12-05 | [#68387](https://github.com/vllm-project/vllm/pull/68387) | merged | [HY4 Flash] Capability 12 (DGX Spark) attention and ModelOpt NVFP4 experts | `tests/models/hy_v4_flash/test_sm120_sink_gpu.py`, `vllm/models/hy_v4_flash/nvidia/sm120.py`, `tests/models/hy_v4_flash/test_sm120_sink.py` |
 | 2026-12-05 | [#70926](https://github.com/vllm-project/vllm/pull/70926) | merged | [Bugfix][Hy4] Fix out-of-bounds M-RoPE read while capturing breakable CUDA graphs | `tests/models/hy_v4/test_hy_v4_mrope.py`, `vllm/models/hy_v4/common/mrope.py` |
+| 2026-12-09 | [#69861](https://github.com/vllm-project/vllm/pull/69861) | merged | [Model][HY4 Flash] Load compressed-tensors W4A16 expert shape metadata | `vllm/models/hy_v4_flash/common/model.py` |
+| 2026-12-11 | [#71603](https://github.com/vllm-project/vllm/pull/71603) | merged | [Bugfix][Hy4] Fix PP buffer slicing for M-RoPE positions | `vllm/models/hy_v4/amd/model.py`, `vllm/models/hy_v4/nvidia/model.py` |
+| 2026-12-11 | [#70039](https://github.com/vllm-project/vllm/pull/70039) | merged | [Perf][HY4 Flash] Support asynchronous prefetch for Engram lookups | `vllm/models/hy_v4_flash/common/engram.py`, `vllm/models/hy_v4_flash/common/model.py`, `vllm/models/hy_v4_flash/common/engram_ops.py` |
+| 2026-12-12 | [#71530](https://github.com/vllm-project/vllm/pull/71530) | merged | [HiSparse][HY4 Flash] Fix fp8_ds_mla KV cache with HiSparse | `tests/models/hy_v4/test_flash_swa_kv_cache_dtype.py`, `vllm/models/hy_v4_flash/nvidia/swa.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1371,6 +1375,138 @@ diff -- vllm/models/hy_v4/common/mrope.py
   - tests: `tests/models/hy_v4/test_hy_v4_mrope.py` modified +38/-0
   - runtime: `vllm/models/hy_v4/common/mrope.py` modified +11/-1
 - Risk and verification: The selected diff files include tests in `tests/models/hy_v4/test_hy_v4_mrope.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #69861 - [Model][HY4 Flash] Load compressed-tensors W4A16 expert shape metadata
+
+- Link: https://github.com/vllm-project/vllm/pull/69861
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/hy_v4_flash/common/model.py`; associated commits `862adb7bb29e`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +15/-3, 41 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/hy_v4_flash/common/model.py` modified +15/-3 (18 lines); hunks: -24,7 +24,7; -104,6 +104,17 @@ def load_weights(self, weights: Iterable[tuple[str, torch.T...; symbols: load_weights, touching `load_weights`.
+- Code diff details:
+  - `vllm/models/hy_v4_flash/common/model.py` modified +15/-3 (18 lines); hunks: -24,7 +24,7; -104,6 +104,17 @@ def load_weights(self, weights: Iterable[tuple[str, torch.T...; symbols: load_weights
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/hy_v4_flash/common/model.py
+@@ -24,7 +24,7 @@
+-    r"(\.weight(?:_packed|_scale(?:_inv|_2)?)?|\.input_scale|_scale(?:_inv)?)?"
++    r"(\.weight(?:_packed|_scale(?:_inv|_2)?|_shape)?|\.input_scale|_scale(?:_inv)?)?"
+@@ -104,6 +104,17 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Tensor]]) -> set[str]:
++                is_shape = suffix == "_shape"
++                if is_shape and (
++                    expert_id is None
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/hy_v4_flash/common/model.py` modified +15/-3
+- Risk and verification: Runtime changes concentrate in `vllm/models/hy_v4_flash/common/model.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #71603 - [Bugfix][Hy4] Fix PP buffer slicing for M-RoPE positions
+
+- Link: https://github.com/vllm-project/vllm/pull/71603
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/hy_v4/amd/model.py`, `vllm/models/hy_v4/nvidia/model.py`; associated commits `407a5016b16c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +2/-2, 18 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/hy_v4/amd/model.py` modified +1/-1 (2 lines); hunks: -478,7 +478,7 @@ def forward(; symbols: forward, touching `forward`; `vllm/models/hy_v4/nvidia/model.py` modified +1/-1 (2 lines); hunks: -536,7 +536,7 @@ def forward(; symbols: forward, touching `forward`.
+- Code diff details:
+  - `vllm/models/hy_v4/amd/model.py` modified +1/-1 (2 lines); hunks: -478,7 +478,7 @@ def forward(; symbols: forward
+  - `vllm/models/hy_v4/nvidia/model.py` modified +1/-1 (2 lines); hunks: -536,7 +536,7 @@ def forward(; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/hy_v4/amd/model.py
+@@ -478,7 +478,7 @@ def forward(
+-            buffers = {k: v[: positions.shape[0]] for k, v in self.pp_buffers.items()}
++            buffers = {k: v[: positions.shape[-1]] for k, v in self.pp_buffers.items()}
+diff -- vllm/models/hy_v4/nvidia/model.py
+@@ -536,7 +536,7 @@ def forward(
+-            buffers = {k: v[: positions.shape[0]] for k, v in self.pp_buffers.items()}
++            buffers = {k: v[: positions.shape[-1]] for k, v in self.pp_buffers.items()}
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/hy_v4/amd/model.py` modified +1/-1; `vllm/models/hy_v4/nvidia/model.py` modified +1/-1
+- Risk and verification: Runtime changes concentrate in `vllm/models/hy_v4/amd/model.py`, `vllm/models/hy_v4/nvidia/model.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #70039 - [Perf][HY4 Flash] Support asynchronous prefetch for Engram lookups
+
+- Link: https://github.com/vllm-project/vllm/pull/70039
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/hy_v4_flash/common/engram.py`, `vllm/models/hy_v4_flash/common/engram_ops.py`, `vllm/models/hy_v4_flash/common/model.py`, `vllm/models/hy_v4_flash/nvidia/model.py`; associated commits `4b924cae38be`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +114/-13, 217 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/hy_v4_flash/common/engram.py` modified +76/-11 (87 lines); hunks: -330,7 +330,14 @@ class FlashEngram(nn.Module):; -360,6 +367,19 @@ def __init__(self, vllm_config, layout, layer_id, prefix):; symbols: FlashEngram, __init__, load_weight, touching `FlashEngram, __init__, load_weight`; `vllm/models/hy_v4_flash/common/model.py` modified +27/-1 (28 lines); hunks: -10,6 +10,7; -42,26 +43,51 @@ class HYV4FlashModelMixin(nn.Module):; symbols: HYV4FlashModelMixin, init_engram, prepare_engram_lookups, _record_part, touching `HYV4FlashModelMixin, init_engram, prepare_engram_lookups`; `vllm/models/hy_v4_flash/common/engram_ops.py` modified +8/-1 (9 lines); hunks: -56,6 +56,7 @@ def lookup_norm(; -71,6 +72,7 @@ def lookup_norm(; symbols: lookup_norm, touching `lookup_norm`; `vllm/models/hy_v4_flash/nvidia/model.py` modified +3/-0 (3 lines); hunks: -142,12 +142,15 @@ def forward(; symbols: forward, touching `forward`.
+- Code diff details:
+  - `vllm/models/hy_v4_flash/common/engram.py` modified +76/-11 (87 lines); hunks: -330,7 +330,14 @@ class FlashEngram(nn.Module):; -360,6 +367,19 @@ def __init__(self, vllm_config, layout, layer_id, prefix):; symbols: FlashEngram, __init__, load_weight
+  - `vllm/models/hy_v4_flash/common/model.py` modified +27/-1 (28 lines); hunks: -10,6 +10,7; -42,26 +43,51 @@ class HYV4FlashModelMixin(nn.Module):; symbols: HYV4FlashModelMixin, init_engram, prepare_engram_lookups, _record_part
+  - `vllm/models/hy_v4_flash/common/engram_ops.py` modified +8/-1 (9 lines); hunks: -56,6 +56,7 @@ def lookup_norm(; -71,6 +72,7 @@ def lookup_norm(; symbols: lookup_norm
+  - `vllm/models/hy_v4_flash/nvidia/model.py` modified +3/-0 (3 lines); hunks: -142,12 +142,15 @@ def forward(; symbols: forward
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/hy_v4_flash/common/engram.py
+@@ -330,7 +330,14 @@ class FlashEngram(nn.Module):
+-    def __init__(self, vllm_config, layout, layer_id, prefix):
++    def __init__(
++        self,
++        vllm_config,
++        layout,
++        layer_id,
+diff -- vllm/models/hy_v4_flash/common/model.py
+@@ -10,6 +10,7 @@
++from vllm.compilation.breakable_cudagraph import eager_break_during_capture
+@@ -42,26 +43,51 @@ class HYV4FlashModelMixin(nn.Module):
++        self.engram_prefetch_stream: torch.cuda.Stream | None = None
++            engram_config = vllm_config.engram_config
++            if engram_config is None:
++                raise ValueError("HYV4 Flash Engram requires an EngramConfig")
+diff -- vllm/models/hy_v4_flash/common/engram_ops.py
+@@ -56,6 +56,7 @@ def lookup_norm(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/hy_v4_flash/common/engram.py` modified +76/-11; `vllm/models/hy_v4_flash/common/model.py` modified +27/-1; `vllm/models/hy_v4_flash/common/engram_ops.py` modified +8/-1; `vllm/models/hy_v4_flash/nvidia/model.py` modified +3/-0
+- Risk and verification: Runtime changes concentrate in `vllm/models/hy_v4_flash/common/engram.py`, `vllm/models/hy_v4_flash/common/model.py`, `vllm/models/hy_v4_flash/common/engram_ops.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #71530 - [HiSparse][HY4 Flash] Fix fp8_ds_mla KV cache with HiSparse
+
+- Link: https://github.com/vllm-project/vllm/pull/71530
+- Status/date: merged / 2026-12-12
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/hy_v4/test_flash_swa_kv_cache_dtype.py`, `vllm/models/hy_v4_flash/nvidia/swa.py`; associated commits `096b1262a8ac`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +183/-21, 350 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/hy_v4/test_flash_swa_kv_cache_dtype.py` modified +76/-2 (78 lines); hunks: -1,16 +1,31; -84,3 +99,62 @@ def test_flash_swa_layer_rejects_nvfp4_ds_mla(dist_init, defa...; symbols: test_flash_swa_layer_rejects_nvfp4_ds_mla, _hisparse_config, test_flash_fp8_route, test_flash_hisparse_fp8_rejects_spec_decode, touching `test_flash_swa_layer_rejects_nvfp4_ds_mla, _hisparse_config, test_flash_fp8_route`; `vllm/models/hy_v4_flash/nvidia/swa.py` modified +44/-4 (48 lines); hunks: -6,15 +6,40; -24,16 +49,31 @@ def get_varlen_cudagraph_max_query_len(cls, vllm_config, kv_...; symbols: FlashSparseImpl, _compute_fp8_mixed_batch, FlashSparseMetadataBuilder, get_varlen_cudagraph_max_query_len, touching `FlashSparseImpl, _compute_fp8_mixed_batch, FlashSparseMetadataBuilder`.
+- Code diff details:
+  - `tests/models/hy_v4/test_flash_swa_kv_cache_dtype.py` modified +76/-2 (78 lines); hunks: -1,16 +1,31; -84,3 +99,62 @@ def test_flash_swa_layer_rejects_nvfp4_ds_mla(dist_init, defa...; symbols: test_flash_swa_layer_rejects_nvfp4_ds_mla, _hisparse_config, test_flash_fp8_route, test_flash_hisparse_fp8_rejects_spec_decode
+  - `vllm/models/hy_v4_flash/nvidia/swa.py` modified +44/-4 (48 lines); hunks: -6,15 +6,40; -24,16 +49,31 @@ def get_varlen_cudagraph_max_query_len(cls, vllm_config, kv_...; symbols: FlashSparseImpl, _compute_fp8_mixed_batch, FlashSparseMetadataBuilder, get_varlen_cudagraph_max_query_len
+- Key code excerpts:
+
+```diff
+diff -- tests/models/hy_v4/test_flash_swa_kv_cache_dtype.py
+@@ -1,16 +1,31 @@
++from types import SimpleNamespace
+-from vllm.config import CacheConfig, ModelConfig, VllmConfig, set_current_vllm_config
++from vllm.config import (
++    CacheConfig,
++    HiSparseConfig,
++    ModelConfig,
+diff -- vllm/models/hy_v4_flash/nvidia/swa.py
+@@ -6,15 +6,40 @@
++from vllm.config import VllmConfig
+-from vllm.models.hy_v4.nvidia.flashmla_sparse import HYV4FlashMLASparseBackend
++from vllm.models.hy_v4.nvidia.flashmla_sparse import (
++    HYV4FlashMLASparseBackend,
++    HYV4FlashMLASparseImpl,
++)
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/hy_v4/test_flash_swa_kv_cache_dtype.py` modified +76/-2
+  - runtime: `vllm/models/hy_v4_flash/nvidia/swa.py` modified +44/-4
+- Risk and verification: The selected diff files include tests in `tests/models/hy_v4/test_flash_swa_kv_cache_dtype.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

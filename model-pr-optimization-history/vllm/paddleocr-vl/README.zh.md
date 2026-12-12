@@ -4,18 +4,18 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `recipes/models/PaddlePaddle/PaddleOCR-VL-1.5.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302) |
-| `recipes/models/PaddlePaddle/PaddleOCR-VL-1.6.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302) |
-| `recipes/models/PaddlePaddle/PaddleOCR-VL.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#65894](https://github.com/vllm-project/vllm/pull/65894) |
-| `tests/model_executor/test_paddleocr_vl_mrope.py` | [#39888](https://github.com/vllm-project/vllm/pull/39888), [#55485](https://github.com/vllm-project/vllm/pull/55485), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
-| `vllm/model_executor/models/paddleocr_vl.py` | [#24794](https://github.com/vllm-project/vllm/pull/24794), [#27583](https://github.com/vllm-project/vllm/pull/27583), [#27758](https://github.com/vllm-project/vllm/pull/27758), [#28395](https://github.com/vllm-project/vllm/pull/28395), [#28399](https://github.com/vllm-project/vllm/pull/28399), [#28442](https://github.com/vllm-project/vllm/pull/28442), [#28711](https://github.com/vllm-project/vllm/pull/28711), [#28842](https://github.com/vllm-project/vllm/pull/28842), [#29262](https://github.com/vllm-project/vllm/pull/29262), [#29471](https://github.com/vllm-project/vllm/pull/29471), [#29873](https://github.com/vllm-project/vllm/pull/29873), [#30035](https://github.com/vllm-project/vllm/pull/30035), ... (56 total) |
+| `recipes/models/PaddlePaddle/PaddleOCR-VL-1.5.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `recipes/models/PaddlePaddle/PaddleOCR-VL-1.6.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `recipes/models/PaddlePaddle/PaddleOCR-VL.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#65894](https://github.com/vllm-project/vllm/pull/65894) |
+| `tests/model_executor/test_paddleocr_vl_mrope.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
+| `vllm/model_executor/models/paddleocr_vl.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#69087](https://github.com/vllm-project/vllm/pull/69087), [#69975](https://github.com/vllm-project/vllm/pull/69975), [#70955](https://github.com/vllm-project/vllm/pull/70955), [#72092](https://github.com/vllm-project/vllm/pull/72092) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 60
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 60
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 7
+- 原文档显式引用补充 PR 数: 54
+- 当前文档总 PR 数: 61
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -77,6 +77,7 @@
 | 2026-10-17 | [#61302](https://github.com/vllm-project/vllm/pull/61302) | merged | [Doc] Host model recipes in recipes/ | `recipes/models/PaddlePaddle/PaddleOCR-VL-1.5.yaml`, `recipes/models/PaddlePaddle/PaddleOCR-VL.yaml`, `recipes/models/PaddlePaddle/PaddleOCR-VL-1.6.yaml` |
 | 2026-10-20 | [#55485](https://github.com/vllm-project/vllm/pull/55485) | merged | [MyPy][4/N] Fix mypy errors in medium-hard tests/ dirs | `tests/model_executor/test_paddleocr_vl_mrope.py`, `vllm/model_executor/warmup/jit_warmup_triton_helper.py`, `vllm/renderers/params.py` |
 | 2026-10-20 | [#61838](https://github.com/vllm-project/vllm/pull/61838) | merged | [Perf][Model] Support torch.compile for the PaddleOCR-VL vision encoder | `vllm/model_executor/models/paddleocr_vl.py` |
+| 2026-11-09 | [#65576](https://github.com/vllm-project/vllm/pull/65576) | merged | [docker] Install AWS EFA in the main image; build DeepEP-EFA separately | `docker/Dockerfile.efa`, `docker/Dockerfile`, `docs/contributing/dockerfile/dockerfile.md` |
 | 2026-11-14 | [#67297](https://github.com/vllm-project/vllm/pull/67297) | merged | [Perf] Use `slots=True` on all internal dataclasses | `tests/model_executor/test_paddleocr_vl_mrope.py`, `vllm/entrypoints/pooling/types.py`, `vllm/multimodal/processing/processor.py` |
 | 2026-11-23 | [#69087](https://github.com/vllm-project/vllm/pull/69087) | merged | [Model] Migrate ERNIE 4.5 to Transformers backend | `vllm/model_executor/models/paddleocr_vl.py` |
 | 2026-11-26 | [#69975](https://github.com/vllm-project/vllm/pull/69975) | merged | [Refactor] Remove dead code in models | `vllm/model_executor/models/paddleocr_vl.py` |
@@ -1523,6 +1524,49 @@ diff -- vllm/model_executor/models/paddleocr_vl.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/paddleocr_vl.py` modified +13/-0
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/paddleocr_vl.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #65576 - [docker] Install AWS EFA in the main image; build DeepEP-EFA separately
+
+- 链接: https://github.com/vllm-project/vllm/pull/65576
+- 状态/时间: merged / 2026-11-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/PaddlePaddle/PaddleOCR-VL-1.5.yaml`, `recipes/models/PaddlePaddle/PaddleOCR-VL-1.6.yaml`, `recipes/models/PaddlePaddle/PaddleOCR-VL.yaml`, `tests/model_executor/test_paddleocr_vl_mrope.py`, `vllm/model_executor/models/paddleocr_vl.py`；关联提交 `1bd28e713bb9`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+78/-100，可读 patch 268 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \；`docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm；`docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:；`requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \。
+- 代码 diff 细节:
+  - `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \
+  - `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm
+  - `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:
+  - `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \
+  - `docker/versions.json` modified +6/-0 (6 lines); hunks: -16,6 +16,12
+- 关键代码摘录:
+
+```diff
+diff -- docker/Dockerfile.efa
+@@ -1,100 +1,33 @@
+-# AWS EFA variant of a vllm-openai image. Adds the EFA userspace stack
+-# (libfabric, aws-ofi-nccl, hwloc), the EFA Mooncake wheel (x86_64 only),
+-# and DeepEP rebuilt from the amazon-contributing fork for NCCL GIN over EFA.
++# DeepEP for AWS EFA on top of a vllm-openai image: rebuilds DeepEP from the
++# amazon-contributing fork, whose deepep_v2 backend carries EP traffic over EFA
++# through NCCL GIN, and routes NCCL over aws-ofi-nccl. Published as *-efa.
+diff -- docker/Dockerfile
+@@ -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=
++# AWS EFA userspace (libfabric, aws-ofi-nccl), installed with the KV connectors.
++ARG EFA_INSTALLER_VERSION=1.51.0
++ARG EFA_INSTALLER_SHA256=83993044fa4df3dc2f8b5c2f7051d61b9689441be023a2c92ea51d3f53f2465c
+@@ -1210,6 +1213,8 @@ RUN mv vllm src/vllm
++ARG EFA_INSTALLER_VERSION
++ARG EFA_INSTALLER_SHA256
+diff -- docs/contributing/dockerfile/dockerfile.md
+@@ -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional source-built Triton
+```
+
+- 提取文件（未人工审阅）:
+  - other: `docker/Dockerfile.efa` modified +10/-77; `docker/Dockerfile` modified +36/-0; `docker/versions.json` modified +6/-0; `requirements/kv_connectors.txt` modified +1/-1; `requirements/kv_connectors_cu12.txt` modified +1/-1
+  - docs: `docs/contributing/dockerfile/dockerfile.md` modified +12/-11
+  - tests: `requirements/test/kv_connectors_cuda.txt` modified +11/-9; `requirements/test/kv_connectors_cuda.in` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `requirements/test/kv_connectors_cuda.txt`, `requirements/test/kv_connectors_cuda.in`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #67297 - [Perf] Use `slots=True` on all internal dataclasses
 

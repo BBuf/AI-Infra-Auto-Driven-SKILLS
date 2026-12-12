@@ -4,44 +4,44 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `recipes/models/LiquidAI/LFM2.5-1.2B-Base.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302) |
-| `recipes/models/LiquidAI/LFM2.5-1.2B-Instruct.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `recipes/models/LiquidAI/LFM2.5-1.2B-JP-202606.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `recipes/models/LiquidAI/LFM2.5-1.2B-JP.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `recipes/models/LiquidAI/LFM2.5-1.2B-Thinking.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `recipes/models/LiquidAI/LFM2.5-230M.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `recipes/models/LiquidAI/LFM2.5-350M.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `recipes/models/LiquidAI/LFM2.5-8B-A1B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `recipes/models/LiquidAI/LFM2.5-VL-1.6B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `recipes/models/LiquidAI/LFM2.5-VL-450M.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302) |
-| `tests/model_executor/test_lfm3.py` | [#65826](https://github.com/vllm-project/vllm/pull/65826) |
+| `recipes/models/LiquidAI/LFM2.5-1.2B-Base.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `recipes/models/LiquidAI/LFM2.5-1.2B-Instruct.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
+| `recipes/models/LiquidAI/LFM2.5-1.2B-JP-202606.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
+| `recipes/models/LiquidAI/LFM2.5-1.2B-JP.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
+| `recipes/models/LiquidAI/LFM2.5-1.2B-Thinking.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
+| `recipes/models/LiquidAI/LFM2.5-230M.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
+| `recipes/models/LiquidAI/LFM2.5-350M.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
+| `recipes/models/LiquidAI/LFM2.5-8B-A1B.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
+| `recipes/models/LiquidAI/LFM2.5-VL-1.6B.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
+| `recipes/models/LiquidAI/LFM2.5-VL-450M.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/model_executor/test_lfm3.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#72798](https://github.com/vllm-project/vllm/pull/72798) |
 | `tests/models/multimodal/processing/test_lfm2_vl.py` | [#68055](https://github.com/vllm-project/vllm/pull/68055) |
-| `tests/models/multimodal/processing/test_lfm3_audio.py` | [#65828](https://github.com/vllm-project/vllm/pull/65828) |
+| `tests/models/multimodal/processing/test_lfm3_audio.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
 | `tests/models/multimodal/processing/test_lfm3_omni.py` | [#65829](https://github.com/vllm-project/vllm/pull/65829) |
-| `tests/tool_parsers/test_lfm2_tool_parser.py` | [#39243](https://github.com/vllm-project/vllm/pull/39243), [#48171](https://github.com/vllm-project/vllm/pull/48171), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#54492](https://github.com/vllm-project/vllm/pull/54492), [#57212](https://github.com/vllm-project/vllm/pull/57212), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#64528](https://github.com/vllm-project/vllm/pull/64528), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/model_executor/models/lfm2.py` | [#16229](https://github.com/vllm-project/vllm/pull/16229), [#19497](https://github.com/vllm-project/vllm/pull/19497), [#22845](https://github.com/vllm-project/vllm/pull/22845), [#25345](https://github.com/vllm-project/vllm/pull/25345), [#25400](https://github.com/vllm-project/vllm/pull/25400), [#26247](https://github.com/vllm-project/vllm/pull/26247), [#26344](https://github.com/vllm-project/vllm/pull/26344), [#26633](https://github.com/vllm-project/vllm/pull/26633), [#27583](https://github.com/vllm-project/vllm/pull/27583), [#28382](https://github.com/vllm-project/vllm/pull/28382), [#28542](https://github.com/vllm-project/vllm/pull/28542), [#29063](https://github.com/vllm-project/vllm/pull/29063), ... (28 total) |
-| `vllm/model_executor/models/lfm2_moe.py` | [#25311](https://github.com/vllm-project/vllm/pull/25311), [#26344](https://github.com/vllm-project/vllm/pull/26344), [#26425](https://github.com/vllm-project/vllm/pull/26425), [#26633](https://github.com/vllm-project/vllm/pull/26633), [#27583](https://github.com/vllm-project/vllm/pull/27583), [#28382](https://github.com/vllm-project/vllm/pull/28382), [#28542](https://github.com/vllm-project/vllm/pull/28542), [#29063](https://github.com/vllm-project/vllm/pull/29063), [#29342](https://github.com/vllm-project/vllm/pull/29342), [#29611](https://github.com/vllm-project/vllm/pull/29611), [#30389](https://github.com/vllm-project/vllm/pull/30389), [#30877](https://github.com/vllm-project/vllm/pull/30877), ... (33 total) |
-| `vllm/model_executor/models/lfm2_siglip2.py` | [#31972](https://github.com/vllm-project/vllm/pull/31972), [#32064](https://github.com/vllm-project/vllm/pull/32064), [#32815](https://github.com/vllm-project/vllm/pull/32815), [#33370](https://github.com/vllm-project/vllm/pull/33370), [#36281](https://github.com/vllm-project/vllm/pull/36281), [#37345](https://github.com/vllm-project/vllm/pull/37345), [#42280](https://github.com/vllm-project/vllm/pull/42280), [#47058](https://github.com/vllm-project/vllm/pull/47058), [#51498](https://github.com/vllm-project/vllm/pull/51498), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#53106](https://github.com/vllm-project/vllm/pull/53106), [#57212](https://github.com/vllm-project/vllm/pull/57212), ... (14 total) |
-| `vllm/model_executor/models/lfm2_vl.py` | [#31758](https://github.com/vllm-project/vllm/pull/31758), [#31972](https://github.com/vllm-project/vllm/pull/31972), [#32327](https://github.com/vllm-project/vllm/pull/32327), [#32650](https://github.com/vllm-project/vllm/pull/32650), [#32815](https://github.com/vllm-project/vllm/pull/32815), [#33063](https://github.com/vllm-project/vllm/pull/33063), [#33260](https://github.com/vllm-project/vllm/pull/33260), [#33310](https://github.com/vllm-project/vllm/pull/33310), [#33376](https://github.com/vllm-project/vllm/pull/33376), [#33408](https://github.com/vllm-project/vllm/pull/33408), [#34330](https://github.com/vllm-project/vllm/pull/34330), [#34334](https://github.com/vllm-project/vllm/pull/34334), ... (34 total) |
-| `vllm/model_executor/models/lfm3.py` | [#65826](https://github.com/vllm-project/vllm/pull/65826), [#66323](https://github.com/vllm-project/vllm/pull/66323) |
-| `vllm/model_executor/models/lfm3_audio.py` | [#65828](https://github.com/vllm-project/vllm/pull/65828), [#67295](https://github.com/vllm-project/vllm/pull/67295) |
+| `tests/tool_parsers/test_lfm2_tool_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/model_executor/models/lfm2.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/model_executor/models/lfm2_moe.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/model_executor/models/lfm2_siglip2.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#69223](https://github.com/vllm-project/vllm/pull/69223) |
+| `vllm/model_executor/models/lfm2_vl.py` | [#65453](https://github.com/vllm-project/vllm/pull/65453), [#65576](https://github.com/vllm-project/vllm/pull/65576), [#68055](https://github.com/vllm-project/vllm/pull/68055), [#72092](https://github.com/vllm-project/vllm/pull/72092) |
+| `vllm/model_executor/models/lfm3.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66323](https://github.com/vllm-project/vllm/pull/66323), [#72798](https://github.com/vllm-project/vllm/pull/72798) |
+| `vllm/model_executor/models/lfm3_audio.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67295](https://github.com/vllm-project/vllm/pull/67295) |
 | `vllm/model_executor/models/lfm3_omni.py` | [#65829](https://github.com/vllm-project/vllm/pull/65829), [#68099](https://github.com/vllm-project/vllm/pull/68099), [#68200](https://github.com/vllm-project/vllm/pull/68200), [#70521](https://github.com/vllm-project/vllm/pull/70521) |
-| `vllm/model_executor/models/lfm3_vl.py` | [#65827](https://github.com/vllm-project/vllm/pull/65827), [#67976](https://github.com/vllm-project/vllm/pull/67976), [#70521](https://github.com/vllm-project/vllm/pull/70521), [#71736](https://github.com/vllm-project/vllm/pull/71736) |
-| `vllm/tool_parsers/lfm2_tool_parser.py` | [#30960](https://github.com/vllm-project/vllm/pull/30960), [#39243](https://github.com/vllm-project/vllm/pull/39243), [#48171](https://github.com/vllm-project/vllm/pull/48171), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#54492](https://github.com/vllm-project/vllm/pull/54492), [#57212](https://github.com/vllm-project/vllm/pull/57212), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/transformers_utils/configs/lfm3.py` | [#65826](https://github.com/vllm-project/vllm/pull/65826) |
-| `vllm/transformers_utils/configs/lfm3_audio.py` | [#65828](https://github.com/vllm-project/vllm/pull/65828) |
+| `vllm/model_executor/models/lfm3_vl.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67976](https://github.com/vllm-project/vllm/pull/67976), [#70521](https://github.com/vllm-project/vllm/pull/70521), [#71637](https://github.com/vllm-project/vllm/pull/71637), [#71736](https://github.com/vllm-project/vllm/pull/71736) |
+| `vllm/tool_parsers/lfm2_tool_parser.py` | [#30960](https://github.com/vllm-project/vllm/pull/30960), [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/transformers_utils/configs/lfm3.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/transformers_utils/configs/lfm3_audio.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
 | `vllm/transformers_utils/configs/lfm3_omni.py` | [#65829](https://github.com/vllm-project/vllm/pull/65829) |
-| `vllm/transformers_utils/configs/lfm3_vl.py` | [#65827](https://github.com/vllm-project/vllm/pull/65827) |
-| `vllm/transformers_utils/processors/lfm3_audio.py` | [#65828](https://github.com/vllm-project/vllm/pull/65828) |
+| `vllm/transformers_utils/configs/lfm3_vl.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/transformers_utils/processors/lfm3_audio.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
 | `vllm/transformers_utils/processors/lfm3_omni.py` | [#65829](https://github.com/vllm-project/vllm/pull/65829) |
-| `vllm/transformers_utils/processors/lfm3_vl.py` | [#65827](https://github.com/vllm-project/vllm/pull/65827), [#70521](https://github.com/vllm-project/vllm/pull/70521) |
+| `vllm/transformers_utils/processors/lfm3_vl.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#70521](https://github.com/vllm-project/vllm/pull/70521) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 100
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 100
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 17
+- 原文档显式引用补充 PR 数: 86
+- 当前文档总 PR 数: 103
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -135,6 +135,7 @@
 | 2026-11-06 | [#65828](https://github.com/vllm-project/vllm/pull/65828) | merged | [Model] Add LFM3-Audio | `vllm/model_executor/models/lfm3_audio.py`, `vllm/transformers_utils/processors/lfm3_audio.py`, `tests/models/multimodal/processing/test_lfm3_audio.py` |
 | 2026-11-07 | [#64528](https://github.com/vllm-project/vllm/pull/64528) | merged | [Misc] Bump ruff to v0.17.2 and enable UP032, UP042, B007, F403 and F405 | `tests/tool_parsers/test_lfm2_tool_parser.py`, `vllm/model_executor/layers/quantization/utils/config_utils.py`, `vllm/model_executor/kernels/linear/scaled_mm/aiter.py` |
 | 2026-11-08 | [#65158](https://github.com/vllm-project/vllm/pull/65158) | merged | [CI] Add check-docstring-style pre-commit hook and use single backticks in docstrings | `tests/tool_parsers/test_lfm2_tool_parser.py`, `vllm/tool_parsers/lfm2_tool_parser.py` |
+| 2026-11-09 | [#65576](https://github.com/vllm-project/vllm/pull/65576) | merged | [docker] Install AWS EFA in the main image; build DeepEP-EFA separately | `docker/Dockerfile.efa`, `docker/Dockerfile`, `docs/contributing/dockerfile/dockerfile.md` |
 | 2026-11-12 | [#67071](https://github.com/vllm-project/vllm/pull/67071) | merged | [Doc][Tests] Stop setting `gpu_memory_utilization` in most extensible KV cache cases | `recipes/models/LiquidAI/LFM2.5-1.2B-Instruct.yaml`, `recipes/models/LiquidAI/LFM2.5-1.2B-JP-202606.yaml`, `recipes/models/LiquidAI/LFM2.5-1.2B-JP.yaml` |
 | 2026-11-13 | [#67295](https://github.com/vllm-project/vllm/pull/67295) | merged | [Misc] Fix override and context manager type annotations | `vllm/model_executor/models/lfm3_audio.py` |
 | 2026-11-14 | [#65453](https://github.com/vllm-project/vllm/pull/65453) | merged | [Bugfix][Multimodal] Repeat-last default padding for `cu_seqlens` in multimodal CG | `vllm/model_executor/models/lfm2_vl.py` |
@@ -149,6 +150,8 @@
 | 2026-12-06 | [#72092](https://github.com/vllm-project/vllm/pull/72092) | merged | [Refactor][Models] Remove dead code from modeling files | `vllm/model_executor/models/lfm2_vl.py` |
 | 2026-12-07 | [#69223](https://github.com/vllm-project/vllm/pull/69223) | merged | [MM][CG] Add encoder CUDA graph support for Phi-4-reasoning-vision | `vllm/model_executor/models/lfm2_siglip2.py` |
 | 2026-12-07 | [#30960](https://github.com/vllm-project/vllm/pull/30960) | merged | Migrate from `mypy` to `ty` | `vllm/tool_parsers/lfm2_tool_parser.py` |
+| 2026-12-11 | [#71637](https://github.com/vllm-project/vllm/pull/71637) | merged | [MM] Support mm_device_do_normalize for the rest of the Qwen-VL family | `vllm/model_executor/models/lfm3_vl.py` |
+| 2026-12-11 | [#72798](https://github.com/vllm-project/vllm/pull/72798) | merged | [Model] Enable manual activation quantization fusion for LFM3 | `tests/model_executor/test_lfm3.py`, `vllm/model_executor/models/lfm3.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2726,6 +2729,49 @@ diff -- vllm/tool_parsers/lfm2_tool_parser.py
   - runtime: `vllm/tool_parsers/lfm2_tool_parser.py` modified +1/-1
 - 验证与风险: 选中的变更文件包含测试 `tests/tool_parsers/test_lfm2_tool_parser.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
+### PR #65576 - [docker] Install AWS EFA in the main image; build DeepEP-EFA separately
+
+- 链接: https://github.com/vllm-project/vllm/pull/65576
+- 状态/时间: merged / 2026-11-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/LiquidAI/LFM2.5-1.2B-Base.yaml`, `recipes/models/LiquidAI/LFM2.5-1.2B-Instruct.yaml`, `recipes/models/LiquidAI/LFM2.5-1.2B-JP-202606.yaml`, `recipes/models/LiquidAI/LFM2.5-1.2B-JP.yaml`, `recipes/models/LiquidAI/LFM2.5-1.2B-Thinking.yaml` 等 26 个文件；关联提交 `1bd28e713bb9`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+78/-100，可读 patch 268 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \；`docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm；`docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:；`requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \。
+- 代码 diff 细节:
+  - `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \
+  - `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm
+  - `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:
+  - `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \
+  - `docker/versions.json` modified +6/-0 (6 lines); hunks: -16,6 +16,12
+- 关键代码摘录:
+
+```diff
+diff -- docker/Dockerfile.efa
+@@ -1,100 +1,33 @@
+-# AWS EFA variant of a vllm-openai image. Adds the EFA userspace stack
+-# (libfabric, aws-ofi-nccl, hwloc), the EFA Mooncake wheel (x86_64 only),
+-# and DeepEP rebuilt from the amazon-contributing fork for NCCL GIN over EFA.
++# DeepEP for AWS EFA on top of a vllm-openai image: rebuilds DeepEP from the
++# amazon-contributing fork, whose deepep_v2 backend carries EP traffic over EFA
++# through NCCL GIN, and routes NCCL over aws-ofi-nccl. Published as *-efa.
+diff -- docker/Dockerfile
+@@ -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=
++# AWS EFA userspace (libfabric, aws-ofi-nccl), installed with the KV connectors.
++ARG EFA_INSTALLER_VERSION=1.51.0
++ARG EFA_INSTALLER_SHA256=83993044fa4df3dc2f8b5c2f7051d61b9689441be023a2c92ea51d3f53f2465c
+@@ -1210,6 +1213,8 @@ RUN mv vllm src/vllm
++ARG EFA_INSTALLER_VERSION
++ARG EFA_INSTALLER_SHA256
+diff -- docs/contributing/dockerfile/dockerfile.md
+@@ -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional source-built Triton
+```
+
+- 提取文件（未人工审阅）:
+  - other: `docker/Dockerfile.efa` modified +10/-77; `docker/Dockerfile` modified +36/-0; `docker/versions.json` modified +6/-0; `requirements/kv_connectors.txt` modified +1/-1; `requirements/kv_connectors_cu12.txt` modified +1/-1
+  - docs: `docs/contributing/dockerfile/dockerfile.md` modified +12/-11
+  - tests: `requirements/test/kv_connectors_cuda.txt` modified +11/-9; `requirements/test/kv_connectors_cuda.in` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `requirements/test/kv_connectors_cuda.txt`, `requirements/test/kv_connectors_cuda.in`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
 ### PR #67071 - [Doc][Tests] Stop setting `gpu_memory_utilization` in most extensible KV cache cases
 
 - 链接: https://github.com/vllm-project/vllm/pull/67071
@@ -3111,6 +3157,68 @@ Phi4ForCausalLMV 新增视觉编码器图捕获预算与逐项规格，捕获前
 仓库从 mypy 迁移至 ty，将已有诊断写入 baseline，覆盖相关模型和测试模块。修改接口时应查看类型检查配置并用新检查器重跑该模块。此条出现在文件历史中，不能作为模型数值或吞吐验证结果。
 
 `baseline = "tools/pre_commit/ty-baseline.json"` · [改动源码: `pyproject.toml`](https://github.com/vllm-project/vllm/blob/e07cf4be9f4f1954597f6ec854f293f73e172d3a/pyproject.toml) · [完整补丁 18,520 行，120 个文件，+16364/−290](https://github.com/vllm-project/vllm/pull/30960/files)
+
+### PR #71637 - [MM] Support mm_device_do_normalize for the rest of the Qwen-VL family
+
+- 链接: https://github.com/vllm-project/vllm/pull/71637
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/lfm3_vl.py`；关联提交 `6442f9db30c9`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+70/-10，可读 patch 273 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/lfm3_vl.py` modified +12/-2 (14 lines); hunks: -15,6 +15,10; -461,9 +465,11 @@ def __init__(; symbols: __init__, forward, Lfm3VlForConditionalGeneration, prepare_encoder_cudagraph_capture_inputs，涉及 `__init__, forward, Lfm3VlForConditionalGeneration`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/lfm3_vl.py` modified +12/-2 (14 lines); hunks: -15,6 +15,10; -461,9 +465,11 @@ def __init__(; symbols: __init__, forward, Lfm3VlForConditionalGeneration, prepare_encoder_cudagraph_capture_inputs
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/lfm3_vl.py
+@@ -15,6 +15,10 @@
++from vllm.model_executor.layers.fusion.mm_input_norm import (
++    IdentityInputNorm,
++    build_mm_input_norm,
++)
+@@ -461,9 +465,11 @@ def __init__(
++        input_norm: nn.Module | None = None,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/lfm3_vl.py` modified +12/-2
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/lfm3_vl.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #72798 - [Model] Enable manual activation quantization fusion for LFM3
+
+- 链接: https://github.com/vllm-project/vllm/pull/72798
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/model_executor/test_lfm3.py`, `vllm/model_executor/models/lfm3.py`；关联提交 `51df69b7fac7`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+67/-3，可读 patch 95 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/model_executor/test_lfm3.py` modified +65/-2 (67 lines); hunks: -3,8 +3,19; -87,3 +98,55 @@ def test_rotary_embedding_matches_hub(cpu_vllm_config, layer_...; symbols: test_rotary_embedding_matches_hub, test_mlp_manual_fusion，涉及 `test_rotary_embedding_matches_hub, test_mlp_manual_fusion`；`vllm/model_executor/models/lfm3.py` modified +2/-1 (3 lines); hunks: -13,6 +13,7; -106,7 +107,7 @@ def __init__(; symbols: __init__, forward，涉及 `__init__, forward`。
+- 代码 diff 细节:
+  - `tests/model_executor/test_lfm3.py` modified +65/-2 (67 lines); hunks: -3,8 +3,19; -87,3 +98,55 @@ def test_rotary_embedding_matches_hub(cpu_vllm_config, layer_...; symbols: test_rotary_embedding_matches_hub, test_mlp_manual_fusion
+  - `vllm/model_executor/models/lfm3.py` modified +2/-1 (3 lines); hunks: -13,6 +13,7; -106,7 +107,7 @@ def __init__(; symbols: __init__, forward
+- 关键代码摘录:
+
+```diff
+diff -- tests/model_executor/test_lfm3.py
+@@ -3,8 +3,19 @@
+-from vllm.config import DeviceConfig, VllmConfig, set_current_vllm_config
+-from vllm.model_executor.models.lfm3 import get_rotary_embedding
++from vllm.config import (
++    CompilationConfig,
++    DeviceConfig,
++    KernelConfig,
+diff -- vllm/model_executor/models/lfm3.py
+@@ -13,6 +13,7 @@
++from vllm.model_executor.layers.fusion.fused_act_quant import maybe_fused_act_quant
+@@ -106,7 +107,7 @@ def __init__(
+-        x = self.act_fn(gate_up)
++        x = maybe_fused_act_quant(self.act_fn, gate_up, self.w2)
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/model_executor/test_lfm3.py` modified +65/-2
+  - runtime: `vllm/model_executor/models/lfm3.py` modified +2/-1
+- 验证与风险: 选中的变更文件包含测试 `tests/model_executor/test_lfm3.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

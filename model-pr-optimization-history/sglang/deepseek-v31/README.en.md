@@ -37,11 +37,12 @@
 | `test/manual/test_deepseek_v31.py` | no retained PR matched this path |
 | `test/registered/amd/accuracy/mi30x/test_deepseek_v31_eval_amd.py` | no retained PR matched this path |
 | `test/registered/amd/perf/mi30x/test_deepseek_v31_perf.py` | no retained PR matched this path |
+| `test/registered/unit/npu/modules/test_npu_deepseek_v2_attention_mla.py` | no retained PR matched this path |
 | `test/registered/xpu/llm_models/test_xpu_deepseek_v2_lite_chat_fp8_gsm8k_eval.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
 - Git-traced PRs: 7
 - Extra PRs preserved from existing docs: 100
 - Total PRs in this document: 107

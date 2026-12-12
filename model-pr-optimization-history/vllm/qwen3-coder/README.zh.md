@@ -4,19 +4,19 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `examples/tool_chat_template_qwen3coder.jinja` | [#23099](https://github.com/vllm-project/vllm/pull/23099) |
-| `recipes/models/Qwen/Qwen3-Coder-480B-A35B-Instruct.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `rust/src/parser/benches/qwen3_coder.rs` | [#46583](https://github.com/vllm-project/vllm/pull/46583), [#48472](https://github.com/vllm-project/vllm/pull/48472), [#62874](https://github.com/vllm-project/vllm/pull/62874), [#71578](https://github.com/vllm-project/vllm/pull/71578), [#72172](https://github.com/vllm-project/vllm/pull/72172), [#72173](https://github.com/vllm-project/vllm/pull/72173) |
-| `rust/src/parser/src/tool/qwen_coder.rs` | [#46512](https://github.com/vllm-project/vllm/pull/46512), [#46583](https://github.com/vllm-project/vllm/pull/46583), [#46584](https://github.com/vllm-project/vllm/pull/46584), [#47741](https://github.com/vllm-project/vllm/pull/47741), [#48472](https://github.com/vllm-project/vllm/pull/48472), [#49161](https://github.com/vllm-project/vllm/pull/49161), [#55417](https://github.com/vllm-project/vllm/pull/55417), [#57933](https://github.com/vllm-project/vllm/pull/57933), [#59408](https://github.com/vllm-project/vllm/pull/59408), [#62874](https://github.com/vllm-project/vllm/pull/62874), [#65375](https://github.com/vllm-project/vllm/pull/65375), [#66528](https://github.com/vllm-project/vllm/pull/66528), ... (16 total) |
-| `tests/tool_parsers/test_qwen3coder_tool_parser.py` | [#30693](https://github.com/vllm-project/vllm/pull/30693), [#32240](https://github.com/vllm-project/vllm/pull/32240), [#37831](https://github.com/vllm-project/vllm/pull/37831), [#38172](https://github.com/vllm-project/vllm/pull/38172), [#38189](https://github.com/vllm-project/vllm/pull/38189), [#38751](https://github.com/vllm-project/vllm/pull/38751), [#38848](https://github.com/vllm-project/vllm/pull/38848), [#38973](https://github.com/vllm-project/vllm/pull/38973), [#40894](https://github.com/vllm-project/vllm/pull/40894), [#43243](https://github.com/vllm-project/vllm/pull/43243), [#45003](https://github.com/vllm-project/vllm/pull/45003), [#45413](https://github.com/vllm-project/vllm/pull/45413), ... (20 total) |
-| `vllm/model_executor/models/qwen3_moe.py` | 未匹配到收录的 PR |
+| `examples/tool_chat_template_qwen3coder.jinja` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `recipes/models/Qwen/Qwen3-Coder-480B-A35B-Instruct.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
+| `rust/src/parser/benches/qwen3_coder.rs` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#71578](https://github.com/vllm-project/vllm/pull/71578), [#72172](https://github.com/vllm-project/vllm/pull/72172), [#72173](https://github.com/vllm-project/vllm/pull/72173) |
+| `rust/src/parser/src/tool/qwen_coder.rs` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66528](https://github.com/vllm-project/vllm/pull/66528), [#71578](https://github.com/vllm-project/vllm/pull/71578), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#71798](https://github.com/vllm-project/vllm/pull/71798), [#72173](https://github.com/vllm-project/vllm/pull/72173) |
+| `tests/tool_parsers/test_qwen3coder_tool_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/model_executor/models/qwen3_moe.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 40
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 40
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 8
+- 原文档显式引用补充 PR 数: 33
+- 当前文档总 PR 数: 41
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -57,6 +57,7 @@
 | 2026-10-22 | [#62874](https://github.com/vllm-project/vllm/pull/62874) | merged | [Rust Frontend] Pass attributed deltas and the tokenizer to tool parsers | `rust/src/parser/src/tool/qwen_coder.rs`, `rust/src/parser/benches/qwen3_coder.rs` |
 | 2026-11-04 | [#65375](https://github.com/vllm-project/vllm/pull/65375) | merged | [Rust Frontend] Drop incomplete tool-call markup at the end of output like Python | `rust/src/parser/src/tool/qwen_coder.rs` |
 | 2026-11-07 | [#64528](https://github.com/vllm-project/vllm/pull/64528) | merged | [Misc] Bump ruff to v0.17.2 and enable UP032, UP042, B007, F403 and F405 | `tests/tool_parsers/test_qwen3coder_tool_parser.py`, `vllm/model_executor/layers/quantization/utils/config_utils.py`, `vllm/model_executor/kernels/linear/scaled_mm/aiter.py` |
+| 2026-11-09 | [#65576](https://github.com/vllm-project/vllm/pull/65576) | merged | [docker] Install AWS EFA in the main image; build DeepEP-EFA separately | `docker/Dockerfile.efa`, `docker/Dockerfile`, `docs/contributing/dockerfile/dockerfile.md` |
 | 2026-11-10 | [#66528](https://github.com/vllm-project/vllm/pull/66528) | merged | [Rust Frontend] Write tool-call arguments in the template's JSON style | `rust/src/parser/src/tool/qwen_coder.rs` |
 | 2026-11-12 | [#67071](https://github.com/vllm-project/vllm/pull/67071) | merged | [Doc][Tests] Stop setting `gpu_memory_utilization` in most extensible KV cache cases | `recipes/models/Qwen/Qwen3-Coder-480B-A35B-Instruct.yaml`, `vllm/entrypoints/llm.py`, `vllm/config/cache.py` |
 | 2026-12-03 | [#71578](https://github.com/vllm-project/vllm/pull/71578) | merged | [Rust Frontend] Match Qwen3 Coder tool-call wrappers by token identity | `rust/src/parser/src/tool/qwen_coder.rs`, `rust/src/parser/benches/qwen3_coder.rs` |
@@ -1000,6 +1001,49 @@ diff -- vllm/model_executor/kernels/linear/scaled_mm/aiter.py
   - tests: `tests/tool_parsers/test_qwen3coder_tool_parser.py` modified +5/-3
   - runtime: `vllm/model_executor/layers/quantization/utils/config_utils.py` modified +39/-21; `vllm/model_executor/kernels/linear/scaled_mm/aiter.py` modified +35/-19; `vllm/models/kimi_k3/nvidia/ops/cute_dsl/latent_moe_tail/allreduce_rmsnorm_reduce_scatter_early_exit.py` modified +27/-15; `vllm/model_executor/kernels/mhc/__init__.py` modified +16/-17; `vllm/model_executor/kernels/linear/mixed_precision/exllama.py` modified +19/-11; `vllm/model_executor/kernels/linear/mixed_precision/cpu.py` modified +17/-9
 - 验证与风险: 选中的变更文件包含测试 `tests/tool_parsers/test_qwen3coder_tool_parser.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #65576 - [docker] Install AWS EFA in the main image; build DeepEP-EFA separately
+
+- 链接: https://github.com/vllm-project/vllm/pull/65576
+- 状态/时间: merged / 2026-11-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `examples/tool_chat_template_qwen3coder.jinja`, `recipes/models/Qwen/Qwen3-Coder-480B-A35B-Instruct.yaml`, `rust/src/parser/benches/qwen3_coder.rs`, `rust/src/parser/src/tool/qwen_coder.rs`, `tests/tool_parsers/test_qwen3coder_tool_parser.py` 等 6 个文件；关联提交 `1bd28e713bb9`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+78/-100，可读 patch 268 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \；`docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm；`docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:；`requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \。
+- 代码 diff 细节:
+  - `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \
+  - `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm
+  - `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:
+  - `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \
+  - `docker/versions.json` modified +6/-0 (6 lines); hunks: -16,6 +16,12
+- 关键代码摘录:
+
+```diff
+diff -- docker/Dockerfile.efa
+@@ -1,100 +1,33 @@
+-# AWS EFA variant of a vllm-openai image. Adds the EFA userspace stack
+-# (libfabric, aws-ofi-nccl, hwloc), the EFA Mooncake wheel (x86_64 only),
+-# and DeepEP rebuilt from the amazon-contributing fork for NCCL GIN over EFA.
++# DeepEP for AWS EFA on top of a vllm-openai image: rebuilds DeepEP from the
++# amazon-contributing fork, whose deepep_v2 backend carries EP traffic over EFA
++# through NCCL GIN, and routes NCCL over aws-ofi-nccl. Published as *-efa.
+diff -- docker/Dockerfile
+@@ -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=
++# AWS EFA userspace (libfabric, aws-ofi-nccl), installed with the KV connectors.
++ARG EFA_INSTALLER_VERSION=1.51.0
++ARG EFA_INSTALLER_SHA256=83993044fa4df3dc2f8b5c2f7051d61b9689441be023a2c92ea51d3f53f2465c
+@@ -1210,6 +1213,8 @@ RUN mv vllm src/vllm
++ARG EFA_INSTALLER_VERSION
++ARG EFA_INSTALLER_SHA256
+diff -- docs/contributing/dockerfile/dockerfile.md
+@@ -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional source-built Triton
+```
+
+- 提取文件（未人工审阅）:
+  - other: `docker/Dockerfile.efa` modified +10/-77; `docker/Dockerfile` modified +36/-0; `docker/versions.json` modified +6/-0; `requirements/kv_connectors.txt` modified +1/-1; `requirements/kv_connectors_cu12.txt` modified +1/-1
+  - docs: `docs/contributing/dockerfile/dockerfile.md` modified +12/-11
+  - tests: `requirements/test/kv_connectors_cuda.txt` modified +11/-9; `requirements/test/kv_connectors_cuda.in` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `requirements/test/kv_connectors_cuda.txt`, `requirements/test/kv_connectors_cuda.in`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #66528 - [Rust Frontend] Write tool-call arguments in the template's JSON style
 

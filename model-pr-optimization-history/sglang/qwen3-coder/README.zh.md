@@ -4,8 +4,8 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#41818](https://github.com/sgl-project/sglang/pull/41818), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#41818](https://github.com/sgl-project/sglang/pull/41818), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
 | `docs/src/snippets/autoregressive/qwen3-coder-480b-a35b-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123) |
 | `docs/src/snippets/autoregressive/qwen3-coder-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41818](https://github.com/sgl-project/sglang/pull/41818) |
 | `docs/src/snippets/autoregressive/qwen3-coder-next-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123) |
@@ -19,10 +19,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 32
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 33
 - 原文档显式引用补充 PR 数: 30
-- 当前文档总 PR 数: 62
+- 当前文档总 PR 数: 63
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -92,6 +92,7 @@
 | 2026-11-17 | [#50874](https://github.com/sgl-project/sglang/pull/50874) | merged | [CI] suites: Unify CI suite and command names, skip instead of fail without run-ci, and share one finish-job check | `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py`, `test/registered/amd/test_qwen3_coder_next_8gpu.py`, `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` |
 | 2026-11-18 | [#51074](https://github.com/sgl-project/sglang/pull/51074) | merged | [Refactor] server_args: Remove deprecated flags, choice values and environment variables | `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py`, `python/sglang/srt/entrypoints/http_server.py`, `python/sglang/srt/layers/attention/attention_registry.py` |
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` |
+| 2026-12-12 | [#57391](https://github.com/sgl-project/sglang/pull/57391) | merged | [Refactor] benchmark: Rename the three entries and remove `offline_throughput` | `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`, `python/sglang/srt/models/torch_native_llama.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2194,6 +2195,48 @@ diff -- docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx
 - 提取文件（未人工审阅）:
   - docs: `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +1/-0; `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +1/-0
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #57391 - [Refactor] benchmark: Rename the three entries and remove `offline_throughput`
+
+- 链接: https://github.com/sgl-project/sglang/pull/57391
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`；关联提交 `c1e8dcc57aa1`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 352 个文件，+8440/-8966，可读 patch 17764 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +9/-9 (18 lines); hunks: -282,7 +282,7 @@ python -m sglang.launch_server \; -339,7 +339,7 @@ Max ITL (ms): 13.45；`docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +3/-3 (6 lines); hunks: -317,7 +317,7 @@ SGLANG_USE_AITER=0 python -m sglang.launch_server \; -374,7 +374,7 @@ Max ITL (ms): 18.53；`python/sglang/srt/models/torch_native_llama.py` modified +2/-2 (4 lines); hunks: -30,10 +30,10；`python/sglang/srt/models/zaya.py` modified +1/-1 (2 lines); hunks: -497,7 +497,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +9/-9 (18 lines); hunks: -282,7 +282,7 @@ python -m sglang.launch_server \; -339,7 +339,7 @@ Max ITL (ms): 13.45
+  - `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +3/-3 (6 lines); hunks: -317,7 +317,7 @@ SGLANG_USE_AITER=0 python -m sglang.launch_server \; -374,7 +374,7 @@ Max ITL (ms): 18.53
+  - `python/sglang/srt/models/torch_native_llama.py` modified +2/-2 (4 lines); hunks: -30,10 +30,10
+  - `python/sglang/srt/models/zaya.py` modified +1/-1 (2 lines); hunks: -497,7 +497,7 @@ def __init__(; symbols: __init__
+  - `python/sglang/benchmark/serving.py` modified +13/-2915 (2928 lines)
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx
+@@ -282,7 +282,7 @@ python -m sglang.launch_server \
+-python3 -m sglang.benchmark.serving \
++python3 -m sglang.benchmark.server_traffic \
+@@ -339,7 +339,7 @@ Max ITL (ms):                            13.45
+-python3 -m sglang.benchmark.serving \
++python3 -m sglang.benchmark.server_traffic \
+@@ -396,7 +396,7 @@ Max ITL (ms):                            394.39
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx
+@@ -317,7 +317,7 @@ SGLANG_USE_AITER=0 python -m sglang.launch_server \
+-python3 -m sglang.benchmark.serving \
++python3 -m sglang.benchmark.server_traffic \
+@@ -374,7 +374,7 @@ Max ITL (ms):                            18.53
+-python3 -m sglang.benchmark.serving \
++python3 -m sglang.benchmark.server_traffic \
+@@ -431,7 +431,7 @@ Max ITL (ms):                            995.11
+diff -- python/sglang/srt/models/torch_native_llama.py
+@@ -30,10 +30,10 @@
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +9/-9; `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +3/-3
+  - runtime: `python/sglang/srt/models/torch_native_llama.py` modified +2/-2; `python/sglang/srt/models/zaya.py` modified +1/-1; `python/sglang/benchmark/serving.py` modified +13/-2915; `python/sglang/benchmark/server_traffic.py` added +2923/-0; `python/sglang/benchmark/one_batch_server.py` modified +15/-1839; `python/sglang/benchmark/server_batch.py` added +1845/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py`, `python/sglang/benchmark/serving.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

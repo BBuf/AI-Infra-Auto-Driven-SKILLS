@@ -35,7 +35,7 @@ Filter used in this pass: merged PRs whose titles or files matched `Kimi`, `kimi
 | --- | --- |
 | `docs/guides/kimi-k3-hopper-pd.md` | [#1634](https://github.com/lightseekorg/tokenspeed/pull/1634) |
 | `docs/recipes/kimi-k2-5-k2-6.md` | no retained PR matched this path |
-| `docs/recipes/kimi-k3-1-pro.md` | no retained PR matched this path |
+| `docs/recipes/kimi-k3-1-pro.md` | [#4347](https://github.com/lightseekorg/tokenspeed/pull/4347), [#4400](https://github.com/lightseekorg/tokenspeed/pull/4400), [#4427](https://github.com/lightseekorg/tokenspeed/pull/4427) |
 | `docs/recipes/kimi-k3.md` | no retained PR matched this path |
 | `python/tokenspeed/runtime/configs/kimi_k25_config.py` | no retained PR matched this path |
 | `python/tokenspeed/runtime/configs/kimi_k2_config.py` | no retained PR matched this path |
@@ -43,10 +43,10 @@ Filter used in this pass: merged PRs whose titles or files matched `Kimi`, `kimi
 | `python/tokenspeed/runtime/configs/kimi_k3_dspark_config.py` | [#924](https://github.com/lightseekorg/tokenspeed/pull/924), [#1031](https://github.com/lightseekorg/tokenspeed/pull/1031), [#3015](https://github.com/lightseekorg/tokenspeed/pull/3015) |
 | `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/kimi_k3.py` | [#995](https://github.com/lightseekorg/tokenspeed/pull/995), [#1147](https://github.com/lightseekorg/tokenspeed/pull/1147), [#1152](https://github.com/lightseekorg/tokenspeed/pull/1152), [#1634](https://github.com/lightseekorg/tokenspeed/pull/1634), [#3015](https://github.com/lightseekorg/tokenspeed/pull/3015), [#3082](https://github.com/lightseekorg/tokenspeed/pull/3082), [#3545](https://github.com/lightseekorg/tokenspeed/pull/3545), [#3691](https://github.com/lightseekorg/tokenspeed/pull/3691), [#4203](https://github.com/lightseekorg/tokenspeed/pull/4203) |
 | `python/tokenspeed/runtime/models/kimi_k25.py` | [#477](https://github.com/lightseekorg/tokenspeed/pull/477), [#797](https://github.com/lightseekorg/tokenspeed/pull/797), [#822](https://github.com/lightseekorg/tokenspeed/pull/822), [#3130](https://github.com/lightseekorg/tokenspeed/pull/3130), [#3378](https://github.com/lightseekorg/tokenspeed/pull/3378) |
-| `python/tokenspeed/runtime/models/kimi_k3.py` | [#822](https://github.com/lightseekorg/tokenspeed/pull/822), [#852](https://github.com/lightseekorg/tokenspeed/pull/852), [#878](https://github.com/lightseekorg/tokenspeed/pull/878), [#906](https://github.com/lightseekorg/tokenspeed/pull/906), [#919](https://github.com/lightseekorg/tokenspeed/pull/919), [#924](https://github.com/lightseekorg/tokenspeed/pull/924), [#926](https://github.com/lightseekorg/tokenspeed/pull/926), [#957](https://github.com/lightseekorg/tokenspeed/pull/957), [#958](https://github.com/lightseekorg/tokenspeed/pull/958), [#959](https://github.com/lightseekorg/tokenspeed/pull/959), [#995](https://github.com/lightseekorg/tokenspeed/pull/995), [#1031](https://github.com/lightseekorg/tokenspeed/pull/1031), ... (85 total) |
-| `python/tokenspeed/runtime/models/kimi_k31.py` | [#3015](https://github.com/lightseekorg/tokenspeed/pull/3015), [#3082](https://github.com/lightseekorg/tokenspeed/pull/3082), [#3083](https://github.com/lightseekorg/tokenspeed/pull/3083), [#3184](https://github.com/lightseekorg/tokenspeed/pull/3184), [#3199](https://github.com/lightseekorg/tokenspeed/pull/3199), [#3206](https://github.com/lightseekorg/tokenspeed/pull/3206), [#3238](https://github.com/lightseekorg/tokenspeed/pull/3238), [#3269](https://github.com/lightseekorg/tokenspeed/pull/3269), [#3327](https://github.com/lightseekorg/tokenspeed/pull/3327), [#3494](https://github.com/lightseekorg/tokenspeed/pull/3494), [#3527](https://github.com/lightseekorg/tokenspeed/pull/3527), [#3645](https://github.com/lightseekorg/tokenspeed/pull/3645), ... (17 total) |
-| `python/tokenspeed/runtime/models/kimi_k3_comm.py` | [#1062](https://github.com/lightseekorg/tokenspeed/pull/1062), [#1128](https://github.com/lightseekorg/tokenspeed/pull/1128), [#1174](https://github.com/lightseekorg/tokenspeed/pull/1174), [#1300](https://github.com/lightseekorg/tokenspeed/pull/1300), [#1318](https://github.com/lightseekorg/tokenspeed/pull/1318), [#1330](https://github.com/lightseekorg/tokenspeed/pull/1330), [#1358](https://github.com/lightseekorg/tokenspeed/pull/1358), [#1383](https://github.com/lightseekorg/tokenspeed/pull/1383), [#1457](https://github.com/lightseekorg/tokenspeed/pull/1457), [#1471](https://github.com/lightseekorg/tokenspeed/pull/1471), [#1489](https://github.com/lightseekorg/tokenspeed/pull/1489), [#1539](https://github.com/lightseekorg/tokenspeed/pull/1539), ... (32 total) |
-| `python/tokenspeed/runtime/models/kimi_k3_deepep.py` | [#1634](https://github.com/lightseekorg/tokenspeed/pull/1634), [#1790](https://github.com/lightseekorg/tokenspeed/pull/1790) |
+| `python/tokenspeed/runtime/models/kimi_k3.py` | [#822](https://github.com/lightseekorg/tokenspeed/pull/822), [#852](https://github.com/lightseekorg/tokenspeed/pull/852), [#878](https://github.com/lightseekorg/tokenspeed/pull/878), [#906](https://github.com/lightseekorg/tokenspeed/pull/906), [#919](https://github.com/lightseekorg/tokenspeed/pull/919), [#924](https://github.com/lightseekorg/tokenspeed/pull/924), [#926](https://github.com/lightseekorg/tokenspeed/pull/926), [#957](https://github.com/lightseekorg/tokenspeed/pull/957), [#958](https://github.com/lightseekorg/tokenspeed/pull/958), [#959](https://github.com/lightseekorg/tokenspeed/pull/959), [#995](https://github.com/lightseekorg/tokenspeed/pull/995), [#1031](https://github.com/lightseekorg/tokenspeed/pull/1031), ... (89 total) |
+| `python/tokenspeed/runtime/models/kimi_k31.py` | [#3015](https://github.com/lightseekorg/tokenspeed/pull/3015), [#3082](https://github.com/lightseekorg/tokenspeed/pull/3082), [#3083](https://github.com/lightseekorg/tokenspeed/pull/3083), [#3184](https://github.com/lightseekorg/tokenspeed/pull/3184), [#3199](https://github.com/lightseekorg/tokenspeed/pull/3199), [#3206](https://github.com/lightseekorg/tokenspeed/pull/3206), [#3238](https://github.com/lightseekorg/tokenspeed/pull/3238), [#3269](https://github.com/lightseekorg/tokenspeed/pull/3269), [#3327](https://github.com/lightseekorg/tokenspeed/pull/3327), [#3494](https://github.com/lightseekorg/tokenspeed/pull/3494), [#3527](https://github.com/lightseekorg/tokenspeed/pull/3527), [#3645](https://github.com/lightseekorg/tokenspeed/pull/3645), ... (18 total) |
+| `python/tokenspeed/runtime/models/kimi_k3_comm.py` | [#1062](https://github.com/lightseekorg/tokenspeed/pull/1062), [#1128](https://github.com/lightseekorg/tokenspeed/pull/1128), [#1174](https://github.com/lightseekorg/tokenspeed/pull/1174), [#1300](https://github.com/lightseekorg/tokenspeed/pull/1300), [#1318](https://github.com/lightseekorg/tokenspeed/pull/1318), [#1330](https://github.com/lightseekorg/tokenspeed/pull/1330), [#1358](https://github.com/lightseekorg/tokenspeed/pull/1358), [#1383](https://github.com/lightseekorg/tokenspeed/pull/1383), [#1457](https://github.com/lightseekorg/tokenspeed/pull/1457), [#1471](https://github.com/lightseekorg/tokenspeed/pull/1471), [#1489](https://github.com/lightseekorg/tokenspeed/pull/1489), [#1539](https://github.com/lightseekorg/tokenspeed/pull/1539), ... (34 total) |
+| `python/tokenspeed/runtime/models/kimi_k3_deepep.py` | [#1634](https://github.com/lightseekorg/tokenspeed/pull/1634), [#1790](https://github.com/lightseekorg/tokenspeed/pull/1790), [#4347](https://github.com/lightseekorg/tokenspeed/pull/4347) |
 | `python/tokenspeed/runtime/models/kimi_k3_dspark.py` | [#924](https://github.com/lightseekorg/tokenspeed/pull/924), [#995](https://github.com/lightseekorg/tokenspeed/pull/995), [#1031](https://github.com/lightseekorg/tokenspeed/pull/1031), [#1060](https://github.com/lightseekorg/tokenspeed/pull/1060), [#1634](https://github.com/lightseekorg/tokenspeed/pull/1634), [#3239](https://github.com/lightseekorg/tokenspeed/pull/3239), [#3276](https://github.com/lightseekorg/tokenspeed/pull/3276), [#3297](https://github.com/lightseekorg/tokenspeed/pull/3297), [#3494](https://github.com/lightseekorg/tokenspeed/pull/3494), [#3545](https://github.com/lightseekorg/tokenspeed/pull/3545), [#3719](https://github.com/lightseekorg/tokenspeed/pull/3719) |
 | `python/tokenspeed/runtime/models/kimi_k3_nextn.py` | [#822](https://github.com/lightseekorg/tokenspeed/pull/822), [#919](https://github.com/lightseekorg/tokenspeed/pull/919), [#1060](https://github.com/lightseekorg/tokenspeed/pull/1060), [#1102](https://github.com/lightseekorg/tokenspeed/pull/1102), [#1383](https://github.com/lightseekorg/tokenspeed/pull/1383), [#1634](https://github.com/lightseekorg/tokenspeed/pull/1634), [#1790](https://github.com/lightseekorg/tokenspeed/pull/1790), [#2115](https://github.com/lightseekorg/tokenspeed/pull/2115), [#3613](https://github.com/lightseekorg/tokenspeed/pull/3613) |
 | `python/tokenspeed/runtime/models/kimi_k3_projection.py` | [#2115](https://github.com/lightseekorg/tokenspeed/pull/2115), [#3527](https://github.com/lightseekorg/tokenspeed/pull/3527) |
@@ -113,14 +113,14 @@ Filter used in this pass: merged PRs whose titles or files matched `Kimi`, `kimi
 | `test/ci/eval/kimi-k3-mxfp4-tp8-two-node-evalscope-aime26-gb300-slurm.yaml` | [#1131](https://github.com/lightseekorg/tokenspeed/pull/1131), [#1155](https://github.com/lightseekorg/tokenspeed/pull/1155), [#1225](https://github.com/lightseekorg/tokenspeed/pull/1225), [#1726](https://github.com/lightseekorg/tokenspeed/pull/1726) |
 | `test/ci/eval/kimi-k3-nvfp4-dflash2-tp8-two-node-evalscope-aime26-gb300-slurm.yaml` | no retained PR matched this path |
 | `test/ci/eval/kimi-k3-nvfp4-dp16-four-node-evalscope-aime26-gb300-slurm.yaml` | [#1635](https://github.com/lightseekorg/tokenspeed/pull/1635) |
-| ... | 107 more files omitted from table; all were used for git tracing. |
+| ... | 109 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [8573652c428e](https://github.com/lightseekorg/tokenspeed/commit/8573652c428e41d8c5c735fe502534092c20108c) on 2026-12-08
-- Git-traced PRs: 167
+- Git timeline checked through [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c) on 2026-12-12
+- Git-traced PRs: 175
 - Extra PRs preserved from existing docs: 31
-- Total PRs in this document: 198
+- Total PRs in this document: 206
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -326,6 +326,14 @@ Filter used in this pass: merged PRs whose titles or files matched `Kimi`, `kimi
 | 2026-12-06 | [#4258](https://github.com/lightseekorg/tokenspeed/pull/4258) | merged | perf(kimi-k3): one AttnRes junction for the block-write layers too | `python/tokenspeed/runtime/models/kimi_k3_comm.py`, `test/runtime/test_kimi_k3_attn_res.py`, `test/runtime/test_kimi_k3_comm_arming.py` |
 | 2026-12-07 | [#4314](https://github.com/lightseekorg/tokenspeed/pull/4314) | merged | fix(attention): use direct FP8 query projection in K3.1 decode | `test/runtime/test_kimi_k31.py`, `python/tokenspeed/runtime/models/glm5.py` |
 | 2026-12-07 | [#3826](https://github.com/lightseekorg/tokenspeed/pull/3826) | merged | fix(runtime): manage breakable graph storage across memory release | `python/tokenspeed/runtime/layers/attention/backends/state/prefill_capacity.py`, `python/tokenspeed/runtime/execution/model_executor.py`, `test/runtime/execution/prefill_graph_memory.py` |
+| 2026-12-08 | [#4390](https://github.com/lightseekorg/tokenspeed/pull/4390) | merged | ci(k3.1): raise the MI350 agentic perf reference | `test/ci/perf/kimi-k3.1-pro-dspark-mxfp4-tp8-kvp8-evalscope-agentic-mi35x.yaml` |
+| 2026-12-08 | [#4343](https://github.com/lightseekorg/tokenspeed/pull/4343) | merged | perf(k3.1): pad eager prefill to whole Iris row tiles and raise the row caps to 16384 on gfx950 | `python/tokenspeed/runtime/models/kimi_k3.py`, `python/tokenspeed/runtime/models/kimi_k3_comm.py`, `test/runtime/test_kimi_k3_sharded_residual.py` |
+| 2026-12-08 | [#4347](https://github.com/lightseekorg/tokenspeed/pull/4347) | merged | perf(kimi-k3): no experts for padded rows, chain at every row count, shared down rows on spare SMs | `python/tokenspeed/runtime/models/kimi_k3.py`, `python/tokenspeed/runtime/models/kimi_k3_deepep.py`, `test/runtime/test_kimi_k3_decode_chain.py` |
+| 2026-12-08 | [#4400](https://github.com/lightseekorg/tokenspeed/pull/4400) | merged | docs(kimi-k3.1): capture a decode graph per request count up to 16 on Vera Rubin | `docs/recipes/kimi-k3-1-pro.md` |
+| 2026-12-09 | [#4427](https://github.com/lightseekorg/tokenspeed/pull/4427) | merged | docs(kimi-k3.1): offer 16k prefill chunks on Vera Rubin | `docs/recipes/kimi-k3-1-pro.md` |
+| 2026-12-10 | [#4415](https://github.com/lightseekorg/tokenspeed/pull/4415) | merged | perf(dsa): optimize Kimi-K3.1 MXFP4 DSA decode front, query packing, and prefill gather | `python/tokenspeed/runtime/models/kimi_k31.py`, `test/runtime/test_kimi_k31.py` |
+| 2026-12-10 | [#4439](https://github.com/lightseekorg/tokenspeed/pull/4439) | merged | perf(kimi-k3): column-split MoE router on wide prefill chunks | `python/tokenspeed/runtime/models/kimi_k3.py`, `tokenspeed-kernel/test/nvidia/ops/gemm/test_kimi3_router_blocks.py`, `test/runtime/test_kimi_k3_moe_fork_warmup.py` |
+| 2026-12-11 | [#4495](https://github.com/lightseekorg/tokenspeed/pull/4495) | merged | perf(kimi-k3): overlap the prefill row junction with its projection GEMM in row windows | `python/tokenspeed/runtime/models/kimi_k3_comm.py`, `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_row_windows.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -7288,6 +7296,288 @@ self._graph_context = self.memory_saver_adapter.capture_segment(
 ```
 
 The K3.1 padded-prefill fixture and distributed DCP indexer fixture both pass `TorchMemorySaverAdapter.create(False, device="cuda")` to keep ordinary capture behavior. For release/resume use the separate six-case `test_breakable_graph_storage_growth_survives_memory_release` suite. Its enabled adapter and small fixtures check three cycles, ordinary allocator bytes, stable pointers and replay output. The author reports H200/Torch 2.9 results for these lifecycle cases. Full-checkpoint K3.1 inference is outside that evidence. [K3.1 fixture](https://github.com/lightseekorg/tokenspeed/blob/e6bbb65f57557b0b456a68c3ff83b449392a1997/test/runtime/test_kimi_k31.py#L4022-L4032)
+
+### PR #4390 - ci(k3.1): raise the MI350 agentic perf reference
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4390
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `test/ci/perf/kimi-k3.1-pro-dspark-mxfp4-tp8-kvp8-evalscope-agentic-mi35x.yaml`; associated commits `f8cb3699eb2f`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +2/-2, 15 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/ci/perf/kimi-k3.1-pro-dspark-mxfp4-tp8-kvp8-evalscope-agentic-mi35x.yaml` modified +1/-1 (2 lines); hunks: -94,4 +94,4 @@ perf_threshold: 0.95.
+- Code diff details:
+  - `test/ci/perf/kimi-k3.1-pro-dspark-mxfp4-tp8-kvp8-evalscope-agentic-mi35x.yaml` modified +1/-1 (2 lines); hunks: -94,4 +94,4 @@ perf_threshold: 0.95
+- Key code excerpts:
+
+```diff
+diff -- test/ci/perf/kimi-k3.1-pro-dspark-mxfp4-tp8-kvp8-evalscope-agentic-mi35x.yaml
+@@ -94,4 +94,4 @@ perf_threshold: 0.95
+-  32: [32.0, 11750]
++  32: [38.0, 13900]
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/ci/perf/kimi-k3.1-pro-dspark-mxfp4-tp8-kvp8-evalscope-agentic-mi35x.yaml` modified +1/-1
+- Risk and verification: The selected diff files include tests in `test/ci/perf/kimi-k3.1-pro-dspark-mxfp4-tp8-kvp8-evalscope-agentic-mi35x.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4343 - perf(k3.1): pad eager prefill to whole Iris row tiles and raise the row caps to 16384 on gfx950
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4343
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/kimi_k3.py`, `python/tokenspeed/runtime/models/kimi_k3_comm.py`, `test/runtime/test_kimi_k3_comm_arming.py`, `test/runtime/test_kimi_k3_dspark_capture.py`, `test/runtime/test_kimi_k3_moe_fork_warmup.py` and 7 files; associated commits `8b74d4083f67`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 17 files, +820/-35, 1199 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/kimi_k3.py` modified +31/-6 (37 lines); hunks: -2304,7 +2304,7 @@ def _attnres_scratch(; -4686,8 +4686,15 @@ def pre_attention_mix(; symbols: _attnres_scratch, pre_attention_mix, _sharded_residual_stream, prefill_row_tile, touching `_attnres_scratch, pre_attention_mix, _sharded_residual_stream`; `python/tokenspeed/runtime/models/kimi_k3_comm.py` modified +1/-1 (2 lines); hunks: -83,7 +83,7; `test/runtime/test_kimi_k3_sharded_residual.py` modified +36/-4 (40 lines); hunks: -512,25 +512,57 @@ def stream(rows, junction_rows=8192, **changes):; symbols: stream, test_prefill_pads_to_whole_kda_projection_tiles_only_on_the_iris_tail, row_tile, test_only_a_tp8_moe_takes_the_rows_the_attention_junction_keeps, touching `stream, test_prefill_pads_to_whole_kda_projection_tiles_only_on_the_iris_tail, row_tile`; `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/kimi_k3/allreduce_sharded.py` modified +28/-8 (36 lines); hunks: -503,7 +503,7 @@ def iris_k3attn_pull_scatter(; -524,6 +524,10 @@ def iris_k3attn_pull_scatter_published(; symbols: iris_k3attn_pull_scatter, iris_k3attn_pull_scatter_published, touching `iris_k3attn_pull_scatter, iris_k3attn_pull_scatter_published`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/kimi_k3.py` modified +31/-6 (37 lines); hunks: -2304,7 +2304,7 @@ def _attnres_scratch(; -4686,8 +4686,15 @@ def pre_attention_mix(; symbols: _attnres_scratch, pre_attention_mix, _sharded_residual_stream, prefill_row_tile
+  - `python/tokenspeed/runtime/models/kimi_k3_comm.py` modified +1/-1 (2 lines); hunks: -83,7 +83,7
+  - `test/runtime/test_kimi_k3_sharded_residual.py` modified +36/-4 (40 lines); hunks: -512,25 +512,57 @@ def stream(rows, junction_rows=8192, **changes):; symbols: stream, test_prefill_pads_to_whole_kda_projection_tiles_only_on_the_iris_tail, row_tile, test_only_a_tp8_moe_takes_the_rows_the_attention_junction_keeps
+  - `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/kimi_k3/allreduce_sharded.py` modified +28/-8 (36 lines); hunks: -503,7 +503,7 @@ def iris_k3attn_pull_scatter(; -524,6 +524,10 @@ def iris_k3attn_pull_scatter_published(; symbols: iris_k3attn_pull_scatter, iris_k3attn_pull_scatter_published
+  - `test/runtime/test_kimi_k3_dspark_capture.py` modified +29/-0 (29 lines); hunks: -244,3 +244,32 @@ def no_decode_window():; symbols: no_decode_window, test_a_padded_prefill_writes_the_context_of_its_real_rows
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/kimi_k3.py
+@@ -2304,7 +2304,7 @@ def _attnres_scratch(
+-_IRIS_MAX_TOKENS = 8192
++_IRIS_MAX_TOKENS = 16384
+@@ -4686,8 +4686,15 @@ def pre_attention_mix(
+-        elif isinstance(self.self_attn, KimiLinearKDA) and rows % 2048 == 0:
+-            next_weight = self.self_attn.precomputable_projection_weight()
++        elif isinstance(self.self_attn, KimiLinearKDA):
+diff -- python/tokenspeed/runtime/models/kimi_k3_comm.py
+@@ -83,7 +83,7 @@
+-_IRIS_MAX_TOKENS = 8192
++_IRIS_MAX_TOKENS = 16384
+diff -- test/runtime/test_kimi_k3_sharded_residual.py
+@@ -512,25 +512,57 @@ def stream(rows, junction_rows=8192, **changes):
+-        stream(8200),
+-        # The Iris mix takes 1024 rows and needs equal shares.
++        # The Iris mix takes 1024 to 16384 rows and needs equal shares.
+-        rejected.append(stream(2052))
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/kimi_k3.py` modified +31/-6; `python/tokenspeed/runtime/models/kimi_k3_comm.py` modified +1/-1; `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/kimi_k3/allreduce_sharded.py` modified +28/-8
+  - tests: `test/runtime/test_kimi_k3_sharded_residual.py` modified +36/-4; `test/runtime/test_kimi_k3_dspark_capture.py` modified +29/-0; `test/runtime/test_kimi_k3_comm_arming.py` modified +14/-6; `test/runtime/test_kimi_k3_moe_fork_warmup.py` modified +2/-1
+- Risk and verification: The selected diff files include tests in `test/runtime/test_kimi_k3_sharded_residual.py`, `test/runtime/test_kimi_k3_dspark_capture.py`, `test/runtime/test_kimi_k3_comm_arming.py`, `test/runtime/test_kimi_k3_moe_fork_warmup.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4347 - perf(kimi-k3): no experts for padded rows, chain at every row count, shared down rows on spare SMs
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4347
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/recipes/kimi-k3-1-pro.md`, `python/tokenspeed/runtime/models/kimi_k3.py`, `python/tokenspeed/runtime/models/kimi_k3_deepep.py`, `test/runtime/test_kimi_k3_attn_res.py`, `test/runtime/test_kimi_k3_decode_chain.py` and 9 files; associated commits `ad077f004e3d`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 29 files, +677/-176, 1973 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/kimi_k3.py` modified +25/-5 (30 lines); hunks: -1195,6 +1195,18 @@ def _decode_graph_rows() -> set[int]:; -4072,6 +4084,7 @@ def forward(; symbols: _decode_graph_rows, _decode_live_rows, _moe_tail_shape, forward, touching `_decode_graph_rows, _decode_live_rows, _moe_tail_shape`; `python/tokenspeed/runtime/models/kimi_k3_deepep.py` modified +2/-0 (2 lines); hunks: -191,7 +191,9 @@ def forward(; symbols: forward, touching `forward`; `test/runtime/test_kimi_k3_decode_chain.py` modified +58/-22 (80 lines); hunks: -77,7 +77,7 @@ def _moe(batches=(1, 8)):; -88,14 +88,37 @@ def _forward(moe, mode, rows, *, sharded=False, ctx=True):; symbols: _moe, _forward, _decode_ctx, touching `_moe, _forward, _decode_ctx`; `test/runtime/test_kimi_k3_attn_res.py` modified +11/-2 (13 lines); hunks: -702,7 +702,12 @@ def test_mixer_passes_an_explicit_residual_shard_to_moe(sel...; -731,6 +736,7 @@ def test_mixer_passes_an_explicit_residual_shard_to_moe(self...; symbols: test_mixer_passes_an_explicit_residual_shard_to_moe, scope, branch, touching `test_mixer_passes_an_explicit_residual_shard_to_moe, scope, branch`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/kimi_k3.py` modified +25/-5 (30 lines); hunks: -1195,6 +1195,18 @@ def _decode_graph_rows() -> set[int]:; -4072,6 +4084,7 @@ def forward(; symbols: _decode_graph_rows, _decode_live_rows, _moe_tail_shape, forward
+  - `python/tokenspeed/runtime/models/kimi_k3_deepep.py` modified +2/-0 (2 lines); hunks: -191,7 +191,9 @@ def forward(; symbols: forward
+  - `test/runtime/test_kimi_k3_decode_chain.py` modified +58/-22 (80 lines); hunks: -77,7 +77,7 @@ def _moe(batches=(1, 8)):; -88,14 +88,37 @@ def _forward(moe, mode, rows, *, sharded=False, ctx=True):; symbols: _moe, _forward, _decode_ctx
+  - `test/runtime/test_kimi_k3_attn_res.py` modified +11/-2 (13 lines); hunks: -702,7 +702,12 @@ def test_mixer_passes_an_explicit_residual_shard_to_moe(sel...; -731,6 +736,7 @@ def test_mixer_passes_an_explicit_residual_shard_to_moe(self...; symbols: test_mixer_passes_an_explicit_residual_shard_to_moe, scope, branch
+  - `test/runtime/test_kimi_k3_sharded_residual.py` modified +9/-4 (13 lines); hunks: -35,12 +35,17; -177,7 +182,7 @@ def test_premixed_layer_skips_its_input_mix_and_passes_the_n...; symbols: _extend_ctx, _peer_rows, test_premixed_layer_skips_its_input_mix_and_passes_the_next_one, test_declined_sharded_mix_gathers_before_the_ordinary_reduce
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/kimi_k3.py
+@@ -1195,6 +1195,18 @@ def _decode_graph_rows() -> set[int]:
++def _decode_live_rows(ctx: ForwardContext) -> torch.Tensor | None:
++    """A decode forward's live token rows as a [1] INT32 device count, else None.
++    It is the KDA layers' last query offset, which every decode metadata refresh
++    rewrites in place (a padded graph replay counts only its live requests), so a
++    captured graph reads each replay's count.
++    """
+diff -- python/tokenspeed/runtime/models/kimi_k3_deepep.py
+@@ -191,7 +191,9 @@ def forward(
++        live_rows: torch.Tensor | None = None,
++        del live_rows  # The decode window mask below gives the filler rows no expert.
+diff -- test/runtime/test_kimi_k3_decode_chain.py
+@@ -77,7 +77,7 @@ def _moe(batches=(1, 8)):
+-def _forward(moe, mode, rows, *, sharded=False, ctx=True):
++def _forward(moe, mode, rows, *, sharded=False, ctx=True, live_rows=None):
+@@ -88,14 +88,37 @@ def _forward(moe, mode, rows, *, sharded=False, ctx=True):
++        live_rows=live_rows,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/kimi_k3.py` modified +25/-5; `python/tokenspeed/runtime/models/kimi_k3_deepep.py` modified +2/-0; `tokenspeed-kernel/python/tokenspeed_kernel/ops/moe/_triton/kimi3_sigmoid_topk.py` modified +12/-0
+  - tests: `test/runtime/test_kimi_k3_decode_chain.py` modified +58/-22; `test/runtime/test_kimi_k3_attn_res.py` modified +11/-2; `test/runtime/test_kimi_k3_sharded_residual.py` modified +9/-4; `test/runtime/test_kimi_k3_moe_fork_warmup.py` modified +1/-1
+  - docs: `docs/recipes/kimi-k3-1-pro.md` modified +5/-1
+- Risk and verification: The selected diff files include tests in `test/runtime/test_kimi_k3_decode_chain.py`, `test/runtime/test_kimi_k3_attn_res.py`, `test/runtime/test_kimi_k3_sharded_residual.py`, `test/runtime/test_kimi_k3_moe_fork_warmup.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4400 - docs(kimi-k3.1): capture a decode graph per request count up to 16 on Vera Rubin
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4400
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/recipes/kimi-k3-1-pro.md`; associated commits `b229116e4370`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +6/-5, 25 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/recipes/kimi-k3-1-pro.md` modified +5/-4 (9 lines); hunks: -51,10 +51,11 @@ distributed-launch flags `--nnodes`, `--node-rank`, and `--d....
+- Code diff details:
+  - `docs/recipes/kimi-k3-1-pro.md` modified +5/-4 (9 lines); hunks: -51,10 +51,11 @@ distributed-launch flags `--nnodes`, `--node-rank`, and `--d...
+- Key code excerpts:
+
+```diff
+diff -- docs/recipes/kimi-k3-1-pro.md
+@@ -51,10 +51,11 @@ distributed-launch flags `--nnodes`, `--node-rank`, and `--dist-init-addr`.
+-`--cudagraph-capture-sizes 1 2 3 4 5 6 7 8 16 24 32 40 48 56 64` captures a
+-decode graph for each of 1 to 8 requests, so the Kimi-K3 decode chain runs 3
+-and 5 to 7 concurrent requests at their own 24 to 56 verify rows instead of
+-padding them to a larger graph.
++`--cudagraph-capture-sizes 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 24 32 40 48 56 64`
++captures a decode graph for each of 1 to 16 requests, so the Kimi-K3 decode
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/recipes/kimi-k3-1-pro.md` modified +5/-4
+- Risk and verification: The matched documentation or recipe is in `docs/recipes/kimi-k3-1-pro.md`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #4427 - docs(kimi-k3.1): offer 16k prefill chunks on Vera Rubin
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4427
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/recipes/kimi-k3-1-pro.md`; associated commits `e85aabba6525`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +24/-0, 38 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/recipes/kimi-k3-1-pro.md` modified +17/-0 (17 lines); hunks: -84,6 +84,23 @@ token of 8k- and 16k-token prompts by about 3.5%. However, th....
+- Code diff details:
+  - `docs/recipes/kimi-k3-1-pro.md` modified +17/-0 (17 lines); hunks: -84,6 +84,23 @@ token of 8k- and 16k-token prompts by about 3.5%. However, th...
+- Key code excerpts:
+
+```diff
+diff -- docs/recipes/kimi-k3-1-pro.md
+@@ -84,6 +84,23 @@ token of 8k- and 16k-token prompts by about 3.5%. However, this layout turns
++### Optional: Prefill up to 16k tokens per forward
++On 2 nodes of 4 Vera Rubin (SM107) GPUs, the **16k prefill chunks** option in
++the builder adds `--chunked-prefill-size 16384 --max-prefill-tokens 16384`. It
++prefills up to 16,384 tokens per forward instead of the default 8,192, so a
++16k-token prompt runs as one forward instead of two. This cut the time to
++first token of 16k- and 32k-token prompts by about 8%, and the decode stall
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/recipes/kimi-k3-1-pro.md` modified +17/-0
+- Risk and verification: The matched documentation or recipe is in `docs/recipes/kimi-k3-1-pro.md`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #4415 - perf(dsa): optimize Kimi-K3.1 MXFP4 DSA decode front, query packing, and prefill gather
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4415
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/kimi_k31.py`, `test/runtime/test_kimi_k31.py`; associated commits `2d9915da10d1`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 15 files, +1405/-278, 2694 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/kimi_k31.py` modified +30/-15 (45 lines); hunks: -323,14 +323,16 @@ def _fused_decode_topk_solution(; -343,7 +345,7 @@ def _decode_front_kernel(; symbols: _fused_decode_topk_solution, _decode_front_kernel, __init__, _takes_decode_front, touching `_fused_decode_topk_solution, _decode_front_kernel, __init__`; `test/runtime/test_kimi_k31.py` modified +238/-23 (261 lines); hunks: -2384,6 +2384,7 @@ def _k31_attention_stack(; -2419,7 +2420,9 @@ def _k31_attention_stack(; symbols: _k31_attention_stack, test_only_a_decode_chain_round_takes_the_decode_front, test_dsa_core_refuses_a_written_index_query_it_cannot_take, touching `_k31_attention_stack, test_only_a_decode_chain_round_takes_the_decode_front, test_dsa_core_refuses_a_written_index_query_it_cannot_take`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/kimi_k31.py` modified +30/-15 (45 lines); hunks: -323,14 +323,16 @@ def _fused_decode_topk_solution(; -343,7 +345,7 @@ def _decode_front_kernel(; symbols: _fused_decode_topk_solution, _decode_front_kernel, __init__, _takes_decode_front
+  - `test/runtime/test_kimi_k31.py` modified +238/-23 (261 lines); hunks: -2384,6 +2384,7 @@ def _k31_attention_stack(; -2419,7 +2420,9 @@ def _k31_attention_stack(; symbols: _k31_attention_stack, test_only_a_decode_chain_round_takes_the_decode_front, test_dsa_core_refuses_a_written_index_query_it_cannot_take
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/kimi_k31.py
+@@ -323,14 +323,16 @@ def _fused_decode_topk_solution(
+-    indexer: KimiK31Indexer, q_lora_rank: int, kv_lora_rank: int, q_b_rows: int
++    indexer: KimiK31Indexer,
++    q_lora_rank: int,
++    kv_lora_rank: int,
++    q_b_rows: int,
++    index_k_format: str,
+diff -- test/runtime/test_kimi_k31.py
+@@ -2384,6 +2384,7 @@ def _k31_attention_stack(
++    dsa_index_k_format: str = "fp8_scaled",
+@@ -2419,7 +2420,9 @@ def _k31_attention_stack(
+-    recipe = kimi_recipe(dsa_index_k_format="fp8_scaled", kv_cache_dtype=kv_cache_dtype)
++    recipe = kimi_recipe(
++        dsa_index_k_format=dsa_index_k_format, kv_cache_dtype=kv_cache_dtype
++    )
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/kimi_k31.py` modified +30/-15
+  - tests: `test/runtime/test_kimi_k31.py` modified +238/-23
+- Risk and verification: The selected diff files include tests in `test/runtime/test_kimi_k31.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4439 - perf(kimi-k3): column-split MoE router on wide prefill chunks
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4439
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_moe_fork_warmup.py`, `tokenspeed-kernel/test/nvidia/ops/gemm/test_kimi3_router_blocks.py`, `tokenspeed-kernel/test/test_kimi_prefill_ops.py`; associated commits `d16345c370e7`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +381/-13, 539 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/kimi_k3.py` modified +39/-0 (39 lines); hunks: -2263,6 +2263,27 @@ def forward(self, hidden_states: torch.Tensor) -> torch.T...; -2276,6 +2297,8 @@ def forward(self, hidden_states: torch.Tensor) -> torch.Te...; symbols: forward, project_columns, gather_columns, _attnres_mlp_slot, touching `forward, project_columns, gather_columns`; `tokenspeed-kernel/test/nvidia/ops/gemm/test_kimi3_router_blocks.py` added +91/-0 (91 lines); hunks: -0,0 +1,91; symbols: _inputs, _blocks, test_router_blocks_match_the_whole_router, test_router_block_bits_do_not_depend_on_the_weight_view, touching `_inputs, _blocks, test_router_blocks_match_the_whole_router`; `test/runtime/test_kimi_k3_moe_fork_warmup.py` modified +74/-2 (76 lines); hunks: -39,6 +39,7; -160,7 +161,9 @@ def router(hs):; symbols: router, test_one_rank_moe_adds_the_residual_after_the_join, test_column_router_projects_on_main_and_gathers_on_the_branch, project_columns, touching `router, test_one_rank_moe_adds_the_residual_after_the_join, test_column_router_projects_on_main_and_gathers_on_the_branch`; `tokenspeed-kernel/test/test_kimi_prefill_ops.py` modified +31/-0 (31 lines); hunks: -97,6 +97,37 @@ def solution_for(m: int) -> str:; symbols: solution_for, test_kimi3_router_projection_sends_expert_blocks_to_cublas, takes_cublas, test_kimi3_router_projection_cublas_requires_out_dtype_support, touching `solution_for, test_kimi3_router_projection_sends_expert_blocks_to_cublas, takes_cublas`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/kimi_k3.py` modified +39/-0 (39 lines); hunks: -2263,6 +2263,27 @@ def forward(self, hidden_states: torch.Tensor) -> torch.T...; -2276,6 +2297,8 @@ def forward(self, hidden_states: torch.Tensor) -> torch.Te...; symbols: forward, project_columns, gather_columns, _attnres_mlp_slot
+  - `tokenspeed-kernel/test/nvidia/ops/gemm/test_kimi3_router_blocks.py` added +91/-0 (91 lines); hunks: -0,0 +1,91; symbols: _inputs, _blocks, test_router_blocks_match_the_whole_router, test_router_block_bits_do_not_depend_on_the_weight_view
+  - `test/runtime/test_kimi_k3_moe_fork_warmup.py` modified +74/-2 (76 lines); hunks: -39,6 +39,7; -160,7 +161,9 @@ def router(hs):; symbols: router, test_one_rank_moe_adds_the_residual_after_the_join, test_column_router_projects_on_main_and_gathers_on_the_branch, project_columns
+  - `tokenspeed-kernel/test/test_kimi_prefill_ops.py` modified +31/-0 (31 lines); hunks: -97,6 +97,37 @@ def solution_for(m: int) -> str:; symbols: solution_for, test_kimi3_router_projection_sends_expert_blocks_to_cublas, takes_cublas, test_kimi3_router_projection_cublas_requires_out_dtype_support
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/kimi_k3.py
+@@ -2263,6 +2263,27 @@ def forward(self, hidden_states: torch.Tensor) -> torch.Tensor:
++    def project_columns(
++        self, hidden_states: torch.Tensor, rank: int, ranks: int
++    ) -> torch.Tensor:
++        """This rank's block of the logits, one of ``ranks`` equal expert blocks."""
++        width = self.weight.shape[0] // ranks
++        return kimi3_router_projection(
+diff -- tokenspeed-kernel/test/nvidia/ops/gemm/test_kimi3_router_blocks.py
+@@ -0,0 +1,91 @@
++# Copyright (c) 2026 LightSeek Foundation
++#
++# Permission is hereby granted, free of charge, to any person obtaining a copy
++# of this software and associated documentation files (the "Software"), to deal
++# in the Software without restriction, including without limitation the rights
++# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+diff -- test/runtime/test_kimi_k3_moe_fork_warmup.py
+@@ -39,6 +39,7 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/kimi_k3.py` modified +39/-0
+  - tests: `tokenspeed-kernel/test/nvidia/ops/gemm/test_kimi3_router_blocks.py` added +91/-0; `test/runtime/test_kimi_k3_moe_fork_warmup.py` modified +74/-2; `tokenspeed-kernel/test/test_kimi_prefill_ops.py` modified +31/-0
+- Risk and verification: The selected diff files include tests in `tokenspeed-kernel/test/nvidia/ops/gemm/test_kimi3_router_blocks.py`, `test/runtime/test_kimi_k3_moe_fork_warmup.py`, `tokenspeed-kernel/test/test_kimi_prefill_ops.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4495 - perf(kimi-k3): overlap the prefill row junction with its projection GEMM in row windows
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4495
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/kimi_k3.py`, `python/tokenspeed/runtime/models/kimi_k3_comm.py`, `test/runtime/test_kimi_k3_attn_res.py`, `test/runtime/test_kimi_k3_comm_arming.py`, `test/runtime/test_kimi_k3_row_windows.py` and 6 files; associated commits `1247eaa82d8b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 17 files, +1711/-57, 2396 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/kimi_k3_comm.py` modified +203/-6 (209 lines); hunks: -29,6 +29,7; -57,6 +58,7; symbols: moe_takes_owned_rows, _share_windows, RowWindows, project, touching `moe_takes_owned_rows, _share_windows, RowWindows`; `python/tokenspeed/runtime/models/kimi_k3.py` modified +37/-18 (55 lines); hunks: -212,6 +212,8; -801,8 +803,8 @@ def forward(; symbols: forward, _gate_project_output, _output_norm, _o_proj_applies_output_norm, touching `forward, _gate_project_output, _output_norm`; `test/runtime/test_kimi_k3_row_windows.py` added +637/-0 (637 lines); hunks: -0,0 +1,637; symbols: test_window_rule_at_its_edges, _SignalSlots, window_open, window_ready, touching `test_window_rule_at_its_edges, _SignalSlots, window_open`; `test/runtime/test_kimi_k3_comm_arming.py` modified +48/-7 (55 lines); hunks: -672,6 +672,7 @@ def test_attention_mix_window(monkeypatch, rows, is_cdna4, e...; -1003,8 +1004,8 @@ def __init__(self):; symbols: test_attention_mix_window, __init__, __call__, test_the_row_junction_keeps_this_rank_rows, touching `test_attention_mix_window, __init__, __call__`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/kimi_k3_comm.py` modified +203/-6 (209 lines); hunks: -29,6 +29,7; -57,6 +58,7; symbols: moe_takes_owned_rows, _share_windows, RowWindows, project
+  - `python/tokenspeed/runtime/models/kimi_k3.py` modified +37/-18 (55 lines); hunks: -212,6 +212,8; -801,8 +803,8 @@ def forward(; symbols: forward, _gate_project_output, _output_norm, _o_proj_applies_output_norm
+  - `test/runtime/test_kimi_k3_row_windows.py` added +637/-0 (637 lines); hunks: -0,0 +1,637; symbols: test_window_rule_at_its_edges, _SignalSlots, window_open, window_ready
+  - `test/runtime/test_kimi_k3_comm_arming.py` modified +48/-7 (55 lines); hunks: -672,6 +672,7 @@ def test_attention_mix_window(monkeypatch, rows, is_cdna4, e...; -1003,8 +1004,8 @@ def __init__(self):; symbols: test_attention_mix_window, __init__, __call__, test_the_row_junction_keeps_this_rank_rows
+  - `test/runtime/test_kimi_k3_sharded_residual.py` modified +5/-1 (6 lines); hunks: -163,6 +163,7 @@ def test_premixed_layer_skips_its_input_mix_and_passes_the_n...; -214,6 +215,7 @@ def test_declined_sharded_mix_gathers_before_the_ordinary_re...; symbols: test_premixed_layer_skips_its_input_mix_and_passes_the_next_one, test_declined_sharded_mix_gathers_before_the_ordinary_reduce, RecordingRowJunction, __init__
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/kimi_k3_comm.py
+@@ -29,6 +29,7 @@
++from dataclasses import dataclass
+@@ -57,6 +58,7 @@
++    RowWindowRound,
+@@ -67,8 +69,10 @@
++from tokenspeed.runtime.distributed.utils import in_kernel_wait_timeout_ns
++from tokenspeed.runtime.utils.torch_memory_saver_adapter import TorchMemorySaverAdapter
+diff -- python/tokenspeed/runtime/models/kimi_k3.py
+@@ -212,6 +212,8 @@
++    ProjectedWindows,
++    RowWindows,
+@@ -801,8 +803,8 @@ def forward(
+-        projection_out: torch.Tensor | None,
+-    ) -> torch.Tensor:
++        projection_out: torch.Tensor | RowWindows | None,
+diff -- test/runtime/test_kimi_k3_row_windows.py
+@@ -0,0 +1,637 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/kimi_k3_comm.py` modified +203/-6; `python/tokenspeed/runtime/models/kimi_k3.py` modified +37/-18
+  - tests: `test/runtime/test_kimi_k3_row_windows.py` added +637/-0; `test/runtime/test_kimi_k3_comm_arming.py` modified +48/-7; `test/runtime/test_kimi_k3_sharded_residual.py` modified +5/-1; `test/runtime/test_kimi_k3_attn_res.py` modified +1/-0
+- Risk and verification: The selected diff files include tests in `test/runtime/test_kimi_k3_row_windows.py`, `test/runtime/test_kimi_k3_comm_arming.py`, `test/runtime/test_kimi_k3_sharded_residual.py`, `test/runtime/test_kimi_k3_attn_res.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

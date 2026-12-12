@@ -5,15 +5,15 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `examples/ray_serving/elastic_ep/serve_deepseek_v2.sh` | no retained PR matched this path |
-| `examples/tool_chat_template_deepseekv3.jinja` | [#17784](https://github.com/vllm-project/vllm/pull/17784) |
-| `examples/tool_chat_template_deepseekv31.jinja` | [#23454](https://github.com/vllm-project/vllm/pull/23454) |
+| `examples/tool_chat_template_deepseekv3.jinja` | no retained PR matched this path |
+| `examples/tool_chat_template_deepseekv31.jinja` | no retained PR matched this path |
 | `recipes/models/deepseek-ai/DeepSeek-R1.yaml` | no retained PR matched this path |
 | `recipes/models/deepseek-ai/DeepSeek-V3.yaml` | no retained PR matched this path |
 | `rust/src/parser/src/reasoning/deepseek_r1.rs` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/DeepSeek-R1-DP.yaml` | [#30356](https://github.com/vllm-project/vllm/pull/30356) |
-| `tests/evals/gsm8k/configs/DeepSeek-R1-DP_MI355.yaml` | [#59666](https://github.com/vllm-project/vllm/pull/59666) |
-| `tests/evals/gsm8k/configs/DeepSeek-R1-TP.yaml` | [#30356](https://github.com/vllm-project/vllm/pull/30356) |
-| `tests/evals/gsm8k/configs/DeepSeek-R1-TP_MI355.yaml` | [#59666](https://github.com/vllm-project/vllm/pull/59666) |
+| `tests/evals/gsm8k/configs/DeepSeek-R1-DP.yaml` | no retained PR matched this path |
+| `tests/evals/gsm8k/configs/DeepSeek-R1-DP_MI355.yaml` | no retained PR matched this path |
+| `tests/evals/gsm8k/configs/DeepSeek-R1-TP.yaml` | no retained PR matched this path |
+| `tests/evals/gsm8k/configs/DeepSeek-R1-TP_MI355.yaml` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/models-h200-deepseek-r1-dp.txt` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/models-h200-deepseek-r1-tp.txt` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/models-h200-deepseek-v32-dp.txt` | no retained PR matched this path |
@@ -23,23 +23,23 @@
 | `tests/evals/gsm8k/configs/models-mi355-deepseek-v32-dp.txt` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/models-mi355-deepseek-v32-tp.txt` | no retained PR matched this path |
 | `tests/model_executor/test_deepseek_v2_sequence_parallel.py` | no retained PR matched this path |
-| `tests/reasoning/test_deepseekv3_reasoning_parser.py` | [#25589](https://github.com/vllm-project/vllm/pull/25589), [#58626](https://github.com/vllm-project/vllm/pull/58626) |
-| `tests/tool_parsers/test_deepseekv31_tool_parser.py` | [#60362](https://github.com/vllm-project/vllm/pull/60362) |
-| `tests/tool_parsers/test_deepseekv32_tool_parser.py` | [#33703](https://github.com/vllm-project/vllm/pull/33703), [#36056](https://github.com/vllm-project/vllm/pull/36056), [#41198](https://github.com/vllm-project/vllm/pull/41198), [#41801](https://github.com/vllm-project/vllm/pull/41801), [#43019](https://github.com/vllm-project/vllm/pull/43019), [#43255](https://github.com/vllm-project/vllm/pull/43255) |
-| `tests/tool_parsers/test_deepseekv3_tool_parser.py` | [#60362](https://github.com/vllm-project/vllm/pull/60362) |
-| `vllm/model_executor/models/deepseek_mtp.py` | [#25896](https://github.com/vllm-project/vllm/pull/25896), [#29545](https://github.com/vllm-project/vllm/pull/29545), [#38684](https://github.com/vllm-project/vllm/pull/38684), [#38870](https://github.com/vllm-project/vllm/pull/38870), [#48036](https://github.com/vllm-project/vllm/pull/48036) |
-| `vllm/model_executor/models/deepseek_v2.py` | [#13833](https://github.com/vllm-project/vllm/pull/13833), [#23971](https://github.com/vllm-project/vllm/pull/23971), [#24119](https://github.com/vllm-project/vllm/pull/24119), [#25896](https://github.com/vllm-project/vllm/pull/25896), [#25999](https://github.com/vllm-project/vllm/pull/25999), [#26456](https://github.com/vllm-project/vllm/pull/26456), [#26465](https://github.com/vllm-project/vllm/pull/26465), [#26670](https://github.com/vllm-project/vllm/pull/26670), [#26763](https://github.com/vllm-project/vllm/pull/26763), [#27532](https://github.com/vllm-project/vllm/pull/27532), [#27568](https://github.com/vllm-project/vllm/pull/27568), [#28968](https://github.com/vllm-project/vllm/pull/28968), ... (31 total) |
+| `tests/reasoning/test_deepseekv3_reasoning_parser.py` | no retained PR matched this path |
+| `tests/tool_parsers/test_deepseekv31_tool_parser.py` | no retained PR matched this path |
+| `tests/tool_parsers/test_deepseekv32_tool_parser.py` | no retained PR matched this path |
+| `tests/tool_parsers/test_deepseekv3_tool_parser.py` | [#48367](https://github.com/vllm-project/vllm/pull/48367) |
+| `vllm/model_executor/models/deepseek_mtp.py` | no retained PR matched this path |
+| `vllm/model_executor/models/deepseek_v2.py` | [#68948](https://github.com/vllm-project/vllm/pull/68948) |
 | `vllm/reasoning/deepseek_r1_reasoning_parser.py` | no retained PR matched this path |
-| `vllm/tool_parsers/deepseekv31_tool_parser.py` | [#60362](https://github.com/vllm-project/vllm/pull/60362) |
+| `vllm/tool_parsers/deepseekv31_tool_parser.py` | no retained PR matched this path |
 | `vllm/tool_parsers/deepseekv32_engine_tool_parser.py` | no retained PR matched this path |
-| `vllm/tool_parsers/deepseekv3_tool_parser.py` | [#60362](https://github.com/vllm-project/vllm/pull/60362) |
+| `vllm/tool_parsers/deepseekv3_tool_parser.py` | [#48367](https://github.com/vllm-project/vllm/pull/48367) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 46
-- Extra PRs preserved from existing docs: 15
-- Total PRs in this document: 61
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 2
+- Extra PRs preserved from existing docs: 60
+- Total PRs in this document: 62
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -108,6 +108,7 @@
 | 2026-10-01 | [#59666](https://github.com/vllm-project/vllm/pull/59666) | merged | [ROCm][CI] Raise the MI355 DeepSeek-R1 GSM8K startup wait to 1800s | `tests/evals/gsm8k/configs/DeepSeek-R1-DP_MI355.yaml`, `tests/evals/gsm8k/configs/DeepSeek-R1-TP_MI355.yaml` |
 | 2026-10-19 | [#60362](https://github.com/vllm-project/vllm/pull/60362) | merged | [Bugfix][Tool Parser] Parse multi-line JSON arguments in the DeepSeek V3 and V3.1 parsers | `tests/tool_parsers/test_deepseekv3_tool_parser.py`, `tests/tool_parsers/test_deepseekv31_tool_parser.py`, `vllm/tool_parsers/deepseekv31_tool_parser.py` |
 | 2026-11-20 | [#68948](https://github.com/vllm-project/vllm/pull/68948) | merged | [Model] Use upstream DeepseekV32Config and fix DeepSeek-V3.2 NVFP4 loading | `vllm/model_executor/models/deepseek_v2.py` |
+| 2026-12-09 | [#48367](https://github.com/vllm-project/vllm/pull/48367) | merged | [Bugfix][Tool Parser] Keep unparsed DeepSeek V3 tool calls as content | `tests/tool_parsers/test_deepseekv3_tool_parser.py`, `vllm/tool_parsers/deepseekv3_tool_parser.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2059,6 +2060,43 @@ diff -- vllm/model_executor/models/deepseek_v2.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/deepseek_v2.py` modified +9/-4
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/deepseek_v2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #48367 - [Bugfix][Tool Parser] Keep unparsed DeepSeek V3 tool calls as content
+
+- Link: https://github.com/vllm-project/vllm/pull/48367
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/tool_parsers/test_deepseekv3_tool_parser.py`, `vllm/tool_parsers/deepseekv3_tool_parser.py`; associated commits `2da238d170c2`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +22/-7, 54 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/tool_parsers/test_deepseekv3_tool_parser.py` modified +16/-7 (23 lines); hunks: -9,7 +9,10; -85,12 +88,7 @@ def test_config(self) -> ToolParserTestConfig:; symbols: test_config, test_multiline_json_arguments, test_preserves_text_after_tool_call, test_malformed_input_preserves_content, touching `test_config, test_multiline_json_arguments, test_preserves_text_after_tool_call`; `vllm/tool_parsers/deepseekv3_tool_parser.py` modified +6/-0 (6 lines); hunks: -97,6 +97,12 @@ def extract_tool_calls(; symbols: extract_tool_calls, touching `extract_tool_calls`.
+- Code diff details:
+  - `tests/tool_parsers/test_deepseekv3_tool_parser.py` modified +16/-7 (23 lines); hunks: -9,7 +9,10; -85,12 +88,7 @@ def test_config(self) -> ToolParserTestConfig:; symbols: test_config, test_multiline_json_arguments, test_preserves_text_after_tool_call, test_malformed_input_preserves_content
+  - `vllm/tool_parsers/deepseekv3_tool_parser.py` modified +6/-0 (6 lines); hunks: -97,6 +97,12 @@ def extract_tool_calls(; symbols: extract_tool_calls
+- Key code excerpts:
+
+```diff
+diff -- tests/tool_parsers/test_deepseekv3_tool_parser.py
+@@ -9,7 +9,10 @@
+-from tests.tool_parsers.utils import run_tool_extraction
++from tests.tool_parsers.utils import (
++    run_tool_extraction,
++    run_tool_extraction_nonstreaming,
++)
+@@ -85,12 +88,7 @@ def test_config(self) -> ToolParserTestConfig:
+diff -- vllm/tool_parsers/deepseekv3_tool_parser.py
+@@ -97,6 +97,12 @@ def extract_tool_calls(
++                if not function_call_tuples:
++                    return ExtractedToolCallInformation(
++                        tools_called=False,
++                        tool_calls=[],
++                        content=model_output,
++                    )
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/tool_parsers/test_deepseekv3_tool_parser.py` modified +16/-7
+  - runtime: `vllm/tool_parsers/deepseekv3_tool_parser.py` modified +6/-0
+- Risk and verification: The selected diff files include tests in `tests/tool_parsers/test_deepseekv3_tool_parser.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

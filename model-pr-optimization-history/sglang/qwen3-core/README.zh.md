@@ -4,7 +4,7 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` | [#40677](https://github.com/sgl-project/sglang/pull/40677), [#43551](https://github.com/sgl-project/sglang/pull/43551), [#47785](https://github.com/sgl-project/sglang/pull/47785), [#48051](https://github.com/sgl-project/sglang/pull/48051), [#55347](https://github.com/sgl-project/sglang/pull/55347) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` | [#40677](https://github.com/sgl-project/sglang/pull/40677), [#43551](https://github.com/sgl-project/sglang/pull/43551), [#47785](https://github.com/sgl-project/sglang/pull/47785), [#48051](https://github.com/sgl-project/sglang/pull/48051), [#55347](https://github.com/sgl-project/sglang/pull/55347), [#56350](https://github.com/sgl-project/sglang/pull/56350) |
 | `docs/src/snippets/autoregressive/qwen3-deployment.jsx` | [#43554](https://github.com/sgl-project/sglang/pull/43554), [#55347](https://github.com/sgl-project/sglang/pull/55347) |
 | `python/sglang/srt/arg_groups/model_overrides/qwen3_moe.py` | [#39126](https://github.com/sgl-project/sglang/pull/39126), [#49535](https://github.com/sgl-project/sglang/pull/49535) |
 | `python/sglang/srt/models/qwen3.py` | [#4693](https://github.com/sgl-project/sglang/pull/4693), [#6250](https://github.com/sgl-project/sglang/pull/6250), [#6990](https://github.com/sgl-project/sglang/pull/6990), [#7312](https://github.com/sgl-project/sglang/pull/7312), [#7681](https://github.com/sgl-project/sglang/pull/7681), [#7740](https://github.com/sgl-project/sglang/pull/7740), [#10574](https://github.com/sgl-project/sglang/pull/10574), [#15223](https://github.com/sgl-project/sglang/pull/15223), [#15390](https://github.com/sgl-project/sglang/pull/15390), [#16115](https://github.com/sgl-project/sglang/pull/16115), [#17535](https://github.com/sgl-project/sglang/pull/17535), [#19532](https://github.com/sgl-project/sglang/pull/19532), ... (27 total) |
@@ -16,10 +16,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 65
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 66
 - 原文档显式引用补充 PR 数: 67
-- 当前文档总 PR 数: 132
+- 当前文档总 PR 数: 133
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -159,6 +159,7 @@
 | 2026-11-20 | [#49535](https://github.com/sgl-project/sglang/pull/49535) | merged | [Fix] [NVIDIA] qwen3.5: Give text-only Qwen3.5 checkpoints the Qwen3 MoE family overrides | `python/sglang/srt/arg_groups/model_overrides/qwen3_moe.py` |
 | 2026-12-07 | [#55347](https://github.com/sgl-project/sglang/pull/55347) | merged | [Doc] cookbook: Enable mixed chunking in the Qwen3-32B H200 command | `docs/src/snippets/autoregressive/qwen3-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` |
 | 2026-12-07 | [#40677](https://github.com/sgl-project/sglang/pull/40677) | merged | [Doc] [NPU] cookbook: add Qwen3 Ascend recipes and measured A3/A2 results | `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` |
+| 2026-12-09 | [#56350](https://github.com/sgl-project/sglang/pull/56350) | merged | [Doc] [NPU] Cookbook: Add Ascend recipes for Hy3 Preview and Qwen3 BF16 | `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` |
 
 ## 逐 PR diff 审计卡
 
@@ -4419,6 +4420,33 @@ No textual patch was returned by GitHub for the selected changed files.
 Qwen3 昇腾手册增加 A3/A2 的启动命令与实测记录，按硬件和模型规格区分场景。脚本校验输出的 TP 与精度；其中一条来源标为两卡、命令却为 TP4，这组结果需标注歧义。复现吞吐量应采用能确认的真实拓扑。
 
 `assert.match(command, /--dtype bfloat16/);` · [改动源码: `docs/scripts/tests/qwen3-ascend.test.mjs`](https://github.com/sgl-project/sglang/blob/32e022c79f5d6bb8e0267781dd52f13e18b65dd4/docs/scripts/tests/qwen3-ascend.test.mjs) · [完整补丁 1,200 行，5 个文件，+1153/−1](https://github.com/sgl-project/sglang/pull/40677/files)
+
+### PR #56350 - [Doc] [NPU] Cookbook: Add Ascend recipes for Hy3 Preview and Qwen3 BF16
+
+- 链接: https://github.com/sgl-project/sglang/pull/56350
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.mdx`；关联提交 `28b19e6e9c34`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+265/-205，可读 patch 558 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` modified +7/-5 (12 lines); hunks: -74,7 +74,7 @@ export const AscendTable = ({ headers, children, minWidth = 60...; -87,6 +87,9 @@ See the [Ascend hardware reference](/docs/hardware-platforms/a...。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` modified +7/-5 (12 lines); hunks: -74,7 +74,7 @@ export const AscendTable = ({ headers, children, minWidth = 60...; -87,6 +87,9 @@ See the [Ascend hardware reference](/docs/hardware-platforms/a...
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.mdx
+@@ -74,7 +74,7 @@ export const AscendTable = ({ headers, children, minWidth = 600 }) => (
+-SGLang service handles prefill and decode. Select **A3** for the measured 8B and
++SGLang service handles prefill and decode. Select **A3** for the 0.6B, 8B, and
+@@ -87,6 +87,9 @@ See the [Ascend hardware reference](/docs/hardware-platforms/ascend-npus/referen
++  <tr><td>Qwen3-0.6B</td><td>BF16</td><td>Balanced</td><td>A3 / 1 allocated</td><td>1</td><td>Verified</td></tr>
++  <tr><td>Qwen3-8B</td><td>BF16</td><td>Balanced</td><td>A3 / 1</td><td>2</td><td>Verified</td></tr>
++  <tr><td>Qwen3-30B-A3B (Instruct-2507)</td><td>BF16</td><td>Balanced</td><td>A3 / 1</td><td>2</td><td>Verified</td></tr>
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` modified +7/-5
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/Qwen/Qwen3.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
 ## 补漏结论
 

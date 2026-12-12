@@ -5,21 +5,21 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `examples/ray_serving/elastic_ep/serve_deepseek_v2.sh` | no retained PR matched this path |
-| `examples/tool_chat_template_deepseekv31.jinja` | [#23454](https://github.com/vllm-project/vllm/pull/23454) |
+| `examples/tool_chat_template_deepseekv31.jinja` | no retained PR matched this path |
 | `recipes/models/deepseek-ai/DeepSeek-V3.1.yaml` | no retained PR matched this path |
 | `rust/src/parser/benches/deepseek_v31.rs` | no retained PR matched this path |
 | `rust/src/parser/src/tool/deepseek_json/deepseek_v31.rs` | no retained PR matched this path |
 | `tests/model_executor/test_deepseek_v2_sequence_parallel.py` | no retained PR matched this path |
-| `tests/tool_parsers/test_deepseekv31_tool_parser.py` | [#60362](https://github.com/vllm-project/vllm/pull/60362) |
+| `tests/tool_parsers/test_deepseekv31_tool_parser.py` | no retained PR matched this path |
 | `vllm/model_executor/models/deepseek_mtp.py` | no retained PR matched this path |
 | `vllm/model_executor/models/deepseek_v2.py` | no retained PR matched this path |
-| `vllm/tool_parsers/deepseekv31_tool_parser.py` | [#60362](https://github.com/vllm-project/vllm/pull/60362) |
+| `vllm/tool_parsers/deepseekv31_tool_parser.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 2
-- Extra PRs preserved from existing docs: 52
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 0
+- Extra PRs preserved from existing docs: 54
 - Total PRs in this document: 54
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

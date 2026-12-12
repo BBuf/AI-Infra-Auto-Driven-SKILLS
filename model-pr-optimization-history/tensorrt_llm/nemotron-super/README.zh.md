@@ -12,53 +12,86 @@
 | `examples/models/core/nemotron/README_nemotron_super_v3.md` | [#12129](https://github.com/NVIDIA/TensorRT-LLM/pull/12129), [#12215](https://github.com/NVIDIA/TensorRT-LLM/pull/12215), [#14964](https://github.com/NVIDIA/TensorRT-LLM/pull/14964) |
 | `examples/models/core/nemotron_nas/README.md` | [#3632](https://github.com/NVIDIA/TensorRT-LLM/pull/3632) |
 | `tensorrt_llm/_torch/configs/nemotron_h.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/configs/nemotron_shortcut.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/attention_metadata.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_103__default/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_103__default/modeling.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_103__default/multimodal.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_103__default/weights.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/deployment.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/expert_placement.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/gdp.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/indexer.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/input_processor.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/gdp_decode.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/lora.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/manifest.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/moe.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mtp.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/multimodal.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/modeling.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/multimodal.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/ops.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/weights.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/modeling.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/multimodal.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/ops.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/weights.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/index_key_store.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/index_pool_rows.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/index_scores.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/index_topk_rows.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_kv_store_nvfp4.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_sparse_gqa_nvfp4.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/gemm/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/gemm/block_scaled.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/gemm/fp8.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/gemm/mxfp8.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/gemm/nvfp4.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/ssm/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/ssm/causal_conv.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/ssm/gdp.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/routing.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/vision.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
 | `tensorrt_llm/_torch/models/checkpoints/hf/nemotron_h_weight_mapper.py` | [#7589](https://github.com/NVIDIA/TensorRT-LLM/pull/7589), [#10118](https://github.com/NVIDIA/TensorRT-LLM/pull/10118), [#10347](https://github.com/NVIDIA/TensorRT-LLM/pull/10347), [#10754](https://github.com/NVIDIA/TensorRT-LLM/pull/10754), [#11405](https://github.com/NVIDIA/TensorRT-LLM/pull/11405), [#11601](https://github.com/NVIDIA/TensorRT-LLM/pull/11601), [#15573](https://github.com/NVIDIA/TensorRT-LLM/pull/15573), [#16833](https://github.com/NVIDIA/TensorRT-LLM/pull/16833), [#19597](https://github.com/NVIDIA/TensorRT-LLM/pull/19597), [#22864](https://github.com/NVIDIA/TensorRT-LLM/pull/22864) |
 | `tensorrt_llm/_torch/models/checkpoints/hf/nemotron_nas_weight_mapper.py` | [#13968](https://github.com/NVIDIA/TensorRT-LLM/pull/13968) |
 | `tensorrt_llm/_torch/models/modeling_nemotron.py` | 未匹配到收录的 PR |
 | `tensorrt_llm/_torch/models/modeling_nemotron_h.py` | [#3430](https://github.com/NVIDIA/TensorRT-LLM/pull/3430), [#3646](https://github.com/NVIDIA/TensorRT-LLM/pull/3646), [#4494](https://github.com/NVIDIA/TensorRT-LLM/pull/4494), [#6334](https://github.com/NVIDIA/TensorRT-LLM/pull/6334), [#6866](https://github.com/NVIDIA/TensorRT-LLM/pull/6866), [#7589](https://github.com/NVIDIA/TensorRT-LLM/pull/7589), [#8697](https://github.com/NVIDIA/TensorRT-LLM/pull/8697), [#10118](https://github.com/NVIDIA/TensorRT-LLM/pull/10118), [#10347](https://github.com/NVIDIA/TensorRT-LLM/pull/10347), [#10754](https://github.com/NVIDIA/TensorRT-LLM/pull/10754), [#11131](https://github.com/NVIDIA/TensorRT-LLM/pull/11131), [#11273](https://github.com/NVIDIA/TensorRT-LLM/pull/11273), ... (27 total) |
 | `tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py` | [#19146](https://github.com/NVIDIA/TensorRT-LLM/pull/19146), [#19151](https://github.com/NVIDIA/TensorRT-LLM/pull/19151), [#19597](https://github.com/NVIDIA/TensorRT-LLM/pull/19597), [#19648](https://github.com/NVIDIA/TensorRT-LLM/pull/19648), [#19702](https://github.com/NVIDIA/TensorRT-LLM/pull/19702) |
 | `tensorrt_llm/_torch/models/modeling_nemotron_nas.py` | [#3447](https://github.com/NVIDIA/TensorRT-LLM/pull/3447), [#4180](https://github.com/NVIDIA/TensorRT-LLM/pull/4180), [#4906](https://github.com/NVIDIA/TensorRT-LLM/pull/4906), [#6455](https://github.com/NVIDIA/TensorRT-LLM/pull/6455), [#8985](https://github.com/NVIDIA/TensorRT-LLM/pull/8985) |
-| `tensorrt_llm/serve/extensions/nemotron.py` | [#20422](https://github.com/NVIDIA/TensorRT-LLM/pull/20422) |
-| `tests/integration/defs/examples/serve/test_configs/Nemotron35_Lightning_30B.yml` | [#19340](https://github.com/NVIDIA/TensorRT-LLM/pull/19340) |
-| `tests/integration/defs/examples/serve/test_configs/Nemotron3_Nano_Omni_30B_NVFP4.yml` | [#13837](https://github.com/NVIDIA/TensorRT-LLM/pull/13837) |
-| `tests/integration/defs/examples/serve/test_configs/Nemotron3_Super_120B_NVFP4.yml` | [#13837](https://github.com/NVIDIA/TensorRT-LLM/pull/13837) |
-| `tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` | [#17609](https://github.com/NVIDIA/TensorRT-LLM/pull/17609), [#21550](https://github.com/NVIDIA/TensorRT-LLM/pull/21550) |
-| `tests/scripts/perf-sanity/disaggregated/gb300_nemotron-ultra-v3-fp4_50k2k_con1197_ctx16_dep4_gen1_dep8_eplb0_mtp3_ccb-NIXL.yaml` | [#17609](https://github.com/NVIDIA/TensorRT-LLM/pull/17609) |
-| `tests/scripts/perf-sanity/disaggregated/gb300_nemotron-ultra-v3-fp4_50k2k_con12_ctx1_dep4_gen6_tep4_eplb0_mtp6_ccb-NIXL.yaml` | [#17609](https://github.com/NVIDIA/TensorRT-LLM/pull/17609) |
-| `tests/scripts/perf-sanity/disaggregated/gb300_nemotron-ultra-v3-fp4_8k64k_con1_ctx1_dep4_gen1_tep4_eplb0_mtp5_ccb-NIXL.yaml` | [#17609](https://github.com/NVIDIA/TensorRT-LLM/pull/17609) |
-| `tests/scripts/perf-sanity/disaggregated/gb300_nemotron-ultra-v3-fp4_8k64k_con9832_ctx1_dep4_gen8_dep8_eplb0_mtp3_ccb-NIXL.yaml` | [#17609](https://github.com/NVIDIA/TensorRT-LLM/pull/17609) |
-| `tests/scripts/perf-sanity/disaggregated/h200_nemotron-super-fp8_8k1k_con64_ctx1_tp2_gen1_tp2_eplb0_mtp0_ccb-NIXL.yaml` | [#20046](https://github.com/NVIDIA/TensorRT-LLM/pull/20046) |
-| `tests/scripts/perf/disaggregated/gb300_nemotron-ultra-v3-fp4_50k2k_con1197_ctx16_dep4_gen1_dep8_eplb0_mtp3_ccb-NIXL.yaml` | 未匹配到收录的 PR |
-| `tests/scripts/perf/disaggregated/gb300_nemotron-ultra-v3-fp4_50k2k_con12_ctx1_dep4_gen6_tep4_eplb0_mtp6_ccb-NIXL.yaml` | 未匹配到收录的 PR |
-| `tests/scripts/perf/disaggregated/gb300_nemotron-ultra-v3-fp4_8k64k_con1_ctx1_dep4_gen1_tep4_eplb0_mtp5_ccb-NIXL.yaml` | 未匹配到收录的 PR |
-| `tests/scripts/perf/disaggregated/gb300_nemotron-ultra-v3-fp4_8k64k_con9832_ctx1_dep4_gen8_dep8_eplb0_mtp3_ccb-NIXL.yaml` | 未匹配到收录的 PR |
-| `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` | [#23302](https://github.com/NVIDIA/TensorRT-LLM/pull/23302) |
-| `tests/scripts/perf/disaggregated/vr200_nemotron-ultra-v3-fp4_50k2k_con12_ctx1_dep4_gen6_tep4_eplb0_mtp6_ccb-NIXL.yaml` | 未匹配到收录的 PR |
-| `tests/scripts/perf/disaggregated/vr200_nemotron-ultra-v3-fp4_50k2k_con178_ctx5_dep4_gen1_dep4_eplb0_mtp6_ccb-NIXL.yaml` | 未匹配到收录的 PR |
-| `tests/scripts/perf/disaggregated/vr200_nemotron-ultra-v3-fp4_8k64k_con1_ctx1_dep4_gen1_tep4_eplb0_mtp5_ccb-NIXL.yaml` | 未匹配到收录的 PR |
-| `tests/scripts/perf/disaggregated/vr200_nemotron-ultra-v3-fp4_8k64k_con64_ctx1_dep4_gen1_tep8_eplb0_mtp3_ccb-NIXL.yaml` | 未匹配到收录的 PR |
-| `tests/unittest/_torch/modeling/test_modeling_nemotron.py` | 未匹配到收录的 PR |
-| `tests/unittest/_torch/modeling/test_modeling_nemotron_h.py` | [#3430](https://github.com/NVIDIA/TensorRT-LLM/pull/3430), [#4444](https://github.com/NVIDIA/TensorRT-LLM/pull/4444), [#4954](https://github.com/NVIDIA/TensorRT-LLM/pull/4954), [#5097](https://github.com/NVIDIA/TensorRT-LLM/pull/5097), [#5646](https://github.com/NVIDIA/TensorRT-LLM/pull/5646), [#6334](https://github.com/NVIDIA/TensorRT-LLM/pull/6334), [#6485](https://github.com/NVIDIA/TensorRT-LLM/pull/6485), [#6996](https://github.com/NVIDIA/TensorRT-LLM/pull/6996), [#9993](https://github.com/NVIDIA/TensorRT-LLM/pull/9993), [#12980](https://github.com/NVIDIA/TensorRT-LLM/pull/12980), [#17601](https://github.com/NVIDIA/TensorRT-LLM/pull/17601), [#18888](https://github.com/NVIDIA/TensorRT-LLM/pull/18888), ... (14 total) |
-| `tests/unittest/_torch/modeling/test_modeling_nemotron_h_moe_quant.py` | [#19558](https://github.com/NVIDIA/TensorRT-LLM/pull/19558), [#19597](https://github.com/NVIDIA/TensorRT-LLM/pull/19597) |
-| `tests/unittest/_torch/modeling/test_modeling_nemotron_h_multimodal.py` | [#19146](https://github.com/NVIDIA/TensorRT-LLM/pull/19146), [#19597](https://github.com/NVIDIA/TensorRT-LLM/pull/19597), [#19702](https://github.com/NVIDIA/TensorRT-LLM/pull/19702), [#19741](https://github.com/NVIDIA/TensorRT-LLM/pull/19741), [#20330](https://github.com/NVIDIA/TensorRT-LLM/pull/20330) |
-| `tests/unittest/_torch/modeling/test_modeling_nemotron_nas.py` | [#3447](https://github.com/NVIDIA/TensorRT-LLM/pull/3447), [#5202](https://github.com/NVIDIA/TensorRT-LLM/pull/5202), [#17858](https://github.com/NVIDIA/TensorRT-LLM/pull/17858) |
-| `tests/unittest/_torch/modeling/test_nemotron_h_layer_vocabulary.py` | [#19168](https://github.com/NVIDIA/TensorRT-LLM/pull/19168) |
-| `tests/unittest/_torch/modeling/test_nemotron_h_multimodal_preprocessing.py` | [#19146](https://github.com/NVIDIA/TensorRT-LLM/pull/19146), [#19648](https://github.com/NVIDIA/TensorRT-LLM/pull/19648), [#19702](https://github.com/NVIDIA/TensorRT-LLM/pull/19702) |
-| `tests/unittest/_torch/modeling/test_nemotron_h_puzzle_config.py` | [#20285](https://github.com/NVIDIA/TensorRT-LLM/pull/20285) |
-| `tests/unittest/_torch/models/checkpoints/hf/test_nemotron_h_weight_mapper.py` | [#22864](https://github.com/NVIDIA/TensorRT-LLM/pull/22864) |
-| `tests/unittest/_torch/models/test_nemotron_h_puzzle.py` | 未匹配到收录的 PR |
-| `tests/unittest/_torch/modules/tests_lora_modules/nemotron_h_lora_utils.py` | [#19151](https://github.com/NVIDIA/TensorRT-LLM/pull/19151) |
-| `tests/unittest/_torch/modules/tests_lora_modules/test_nemotron35_vl_lora_adapter.py` | [#19151](https://github.com/NVIDIA/TensorRT-LLM/pull/19151) |
-| `tests/unittest/_torch/modules/tests_lora_modules/test_nemotron_h_lora_sanity.py` | [#12154](https://github.com/NVIDIA/TensorRT-LLM/pull/12154), [#19151](https://github.com/NVIDIA/TensorRT-LLM/pull/19151) |
-| `tests/unittest/_torch/multimodal/test_nemotron_h_multimodal_encoder_groups.py` | [#19146](https://github.com/NVIDIA/TensorRT-LLM/pull/19146) |
-| `tests/unittest/llmapi/apps/data/nemotron_super_vl_chat_template.jinja` | [#20422](https://github.com/NVIDIA/TensorRT-LLM/pull/20422) |
+| `tensorrt_llm/_torch/modules/nemotron_shortcut/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modules/nemotron_shortcut/cache_manager.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/serve/extensions/nemotron.py` | [#20422](https://github.com/NVIDIA/TensorRT-LLM/pull/20422), [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/_common.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/_engine.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/bf16__sm_103__default/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/bf16__sm_103__default/test_accuracy.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/conftest.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/mxfp8__sm_10x__default/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/mxfp8__sm_10x__default/test_accuracy.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/nvfp4__sm_10x__default/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/nvfp4__sm_10x__default/test_accuracy.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/test_batch_invariance.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/test_expert_placement.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/test_graph.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/test_long_context.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| ... | 32 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc)（2026-12-08）
-- git 追溯 PR 数: 68
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 68
+- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
+- git 追溯 PR 数: 64
+- 原文档显式引用补充 PR 数: 6
+- 当前文档总 PR 数: 70
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -134,6 +167,8 @@
 | 2026-11-03 | [#21550](https://github.com/NVIDIA/TensorRT-LLM/pull/21550) | merged | [https://nvbugs/7013279][fix] Set host_cache_size 0 for the GB300 Nemotron-Ultra-V3 TEP4 MTP6 perf case | `tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` |
 | 2026-11-25 | [#22864](https://github.com/NVIDIA/TensorRT-LLM/pull/22864) | merged | [None][fix] Map the Nemotron-H backbone embedding key to embed_tokens | `tests/unittest/_torch/models/checkpoints/hf/test_nemotron_h_weight_mapper.py`, `tensorrt_llm/_torch/models/checkpoints/hf/nemotron_h_weight_mapper.py` |
 | 2026-12-04 | [#23302](https://github.com/NVIDIA/TensorRT-LLM/pull/23302) | merged | [None][test] Clean up QA multi-node perf configs: remove Kimi-K2.5 and unused configs, add Nemotron-Ultra-V3 | `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` |
+| 2026-12-09 | [#23552](https://github.com/NVIDIA/TensorRT-LLM/pull/23552) | merged | [None][test] Prune Nemotron CI tests and tier the remaining coverage | `tests/unittest/_torch/modeling/test_modeling_nemotron_h.py`, `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml`, `tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` |
+| 2026-12-10 | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) | merged | [None][feat] Add Nemotron shortcut model support to Modeling V2 | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_sparse_gqa_nvfp4.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_kv_store_nvfp4.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2234,6 +2269,88 @@ diff -- tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_black
 - 提取文件（未人工审阅）:
   - tests: `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` added +173/-0
 - 验证与风险: 选中的变更文件包含测试 `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #23552 - [None][test] Prune Nemotron CI tests and tier the remaining coverage
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23552
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml`, `tests/unittest/_torch/modeling/test_modeling_nemotron_h.py`, `tests/unittest/_torch/modules/tests_lora_modules/test_nemotron_h_lora_sanity.py`；关联提交 `4734fd2e3836`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 64 个文件，+170/-5332，可读 patch 6423 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/_torch/modeling/test_modeling_nemotron_h.py` removed +0/-434 (434 lines); hunks: -1,434 +0,0; symbols: get_logprobs, extract_decode_logprobs, create_nemotron_h_llm, test_nemotron_h_sanity，涉及 `get_logprobs, extract_decode_logprobs, create_nemotron_h_llm`；`tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` removed +0/-173 (173 lines); hunks: -1,173 +0,0；`tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` modified +1/-104 (105 lines); hunks: -1,23 +1,4; -28,50 +9,6 @@ metadata:；`tests/unittest/_torch/modules/tests_lora_modules/test_nemotron_h_lora_sanity.py` modified +4/-77 (81 lines); hunks: -12,87 +12,11; -110,6 +34,7 @@ def _make_model_config(n_lora_layers):; symbols: _get_lora_config, TestNemotronHLoRA, setup, _run_generate，涉及 `_get_lora_config, TestNemotronHLoRA, setup`。
+- 代码 diff 细节:
+  - `tests/unittest/_torch/modeling/test_modeling_nemotron_h.py` removed +0/-434 (434 lines); hunks: -1,434 +0,0; symbols: get_logprobs, extract_decode_logprobs, create_nemotron_h_llm, test_nemotron_h_sanity
+  - `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` removed +0/-173 (173 lines); hunks: -1,173 +0,0
+  - `tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` modified +1/-104 (105 lines); hunks: -1,23 +1,4; -28,50 +9,6 @@ metadata:
+  - `tests/unittest/_torch/modules/tests_lora_modules/test_nemotron_h_lora_sanity.py` modified +4/-77 (81 lines); hunks: -12,87 +12,11; -110,6 +34,7 @@ def _make_model_config(n_lora_layers):; symbols: _get_lora_config, TestNemotronHLoRA, setup, _run_generate
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_modeling_nemotron_h.py
+@@ -1,434 +0,0 @@
+-# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+-# SPDX-License-Identifier: Apache-2.0
+-import pytest
+-import torch
+-from utils.llm_data import llm_models_root
+-from utils.util import (skip_fp8_pre_ada, skip_gpu_memory_less_than,
+diff -- tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml
+@@ -1,173 +0,0 @@
+-# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+-# SPDX-License-Identifier: Apache-2.0
+-#
+-# Licensed under the Apache License, Version 2.0 (the "License");
+-# you may not use this file except in compliance with the License.
+-# You may obtain a copy of the License at
+diff -- tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml
+@@ -1,23 +1,4 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/_torch/modeling/test_modeling_nemotron_h.py` removed +0/-434; `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` removed +0/-173; `tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` modified +1/-104; `tests/unittest/_torch/modules/tests_lora_modules/test_nemotron_h_lora_sanity.py` modified +4/-77
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling/test_modeling_nemotron_h.py`, `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml`, `tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml`, `tests/unittest/_torch/modules/tests_lora_modules/test_nemotron_h_lora_sanity.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22978 - [None][feat] Add Nemotron shortcut model support to Modeling V2
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22978
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/configs/nemotron_shortcut.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/__init__.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/attention_metadata.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_103__default/__init__.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_103__default/modeling.py` 等 84 个文件；关联提交 `39e9d4534b69`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 126 个文件，+12997/-100，可读 patch 13916 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_sparse_gqa_nvfp4.py` added +1218/-0 (1218 lines); hunks: -0,0 +1,1218; symbols: _spec, _decode, _tp4_context, _dep4_context，涉及 `_spec, _decode, _tp4_context`；`tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py` added +964/-0 (964 lines); hunks: -0,0 +1,964; symbols: rms_norm, _apply_candidate_rows, _quantized_projection, _segmented_projection，涉及 `rms_norm, _apply_candidate_rows, _quantized_projection`；`tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_kv_store_nvfp4.py` added +592/-0 (592 lines); hunks: -0,0 +1,592; symbols: _spec, _rcp_approx, _e2m1x2, _quantize_row，涉及 `_spec, _rcp_approx, _e2m1x2`；`tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/input_processor.py` added +465/-0 (465 lines); hunks: -0,0 +1,465; symbols: _size, _unit_rgb, ShortcutInputProcessor, __init__，涉及 `_size, _unit_rgb, ShortcutInputProcessor`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_sparse_gqa_nvfp4.py` added +1218/-0 (1218 lines); hunks: -0,0 +1,1218; symbols: _spec, _decode, _tp4_context, _dep4_context
+  - `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py` added +964/-0 (964 lines); hunks: -0,0 +1,964; symbols: rms_norm, _apply_candidate_rows, _quantized_projection, _segmented_projection
+  - `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_kv_store_nvfp4.py` added +592/-0 (592 lines); hunks: -0,0 +1,592; symbols: _spec, _rcp_approx, _e2m1x2, _quantize_row
+  - `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/input_processor.py` added +465/-0 (465 lines); hunks: -0,0 +1,465; symbols: _size, _unit_rgb, ShortcutInputProcessor, __init__
+  - `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/indexer.py` added +444/-0 (444 lines); hunks: -0,0 +1,444; symbols: _Layout, __init__, _Pass, _DecodeBuffers
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_sparse_gqa_nvfp4.py
+@@ -0,0 +1,1218 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""QSA sparse GQA over an NVFP4 paged pool: attention over explicitly selected tokens."""
++from __future__ import annotations
++from typing import Optional
++import torch
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py
+@@ -0,0 +1,964 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""Packed text decoder with wide residual connections, GDP and shortcut MoE."""
++from __future__ import annotations
++import os
++from collections.abc import Callable, Mapping, Sequence
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_kv_store_nvfp4.py
+@@ -0,0 +1,592 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_sparse_gqa_nvfp4.py` added +1218/-0; `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py` added +964/-0; `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_kv_store_nvfp4.py` added +592/-0; `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/input_processor.py` added +465/-0; `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/indexer.py` added +444/-0; `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/manifest.py` added +383/-0
+  - tests: `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/test_modeling_v2_qsa_paged_kv_store_nvfp4.py` added +399/-0; `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py` added +379/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/test_modeling_v2_qsa_paged_kv_store_nvfp4.py`, `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

@@ -4,42 +4,41 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `recipes/models/reflection/Beam-1.0-501B-A23B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#62057](https://github.com/vllm-project/vllm/pull/62057), [#70814](https://github.com/vllm-project/vllm/pull/70814) |
-| `vllm/models/beam/__init__.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057), [#62074](https://github.com/vllm-project/vllm/pull/62074) |
-| `vllm/models/beam/amd/__init__.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057) |
-| `vllm/models/beam/amd/activation.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057) |
-| `vllm/models/beam/amd/attention.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057) |
-| `vllm/models/beam/amd/attention_ops.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057) |
-| `vllm/models/beam/amd/dflash2.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057) |
-| `vllm/models/beam/amd/dflash2_context_ops.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057) |
-| `vllm/models/beam/amd/dflash2_conv_ops.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057) |
-| `vllm/models/beam/amd/layernorm.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057) |
-| `vllm/models/beam/amd/model.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057), [#65764](https://github.com/vllm-project/vllm/pull/65764) |
-| `vllm/models/beam/amd/moe.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#66859](https://github.com/vllm-project/vllm/pull/66859) |
-| `vllm/models/beam/nvidia/__init__.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074) |
-| `vllm/models/beam/nvidia/activation.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074) |
-| `vllm/models/beam/nvidia/allreduce.py` | [#62366](https://github.com/vllm-project/vllm/pull/62366) |
-| `vllm/models/beam/nvidia/attention.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074), [#62366](https://github.com/vllm-project/vllm/pull/62366), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#65764](https://github.com/vllm-project/vllm/pull/65764) |
-| `vllm/models/beam/nvidia/attention_ops.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/beam/nvidia/attention_ops_cutedsl.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074) |
-| `vllm/models/beam/nvidia/dflash2.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074), [#63205](https://github.com/vllm-project/vllm/pull/63205), [#64357](https://github.com/vllm-project/vllm/pull/64357), [#64692](https://github.com/vllm-project/vllm/pull/64692), [#64916](https://github.com/vllm-project/vllm/pull/64916) |
-| `vllm/models/beam/nvidia/dflash2_context_ops.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074) |
-| `vllm/models/beam/nvidia/dflash2_conv_ops.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074) |
-| `vllm/models/beam/nvidia/layernorm.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074), [#62366](https://github.com/vllm-project/vllm/pull/62366), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/models/beam/nvidia/model.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074), [#62366](https://github.com/vllm-project/vllm/pull/62366), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#65764](https://github.com/vllm-project/vllm/pull/65764) |
-| `vllm/models/beam/nvidia/moe.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074), [#62366](https://github.com/vllm-project/vllm/pull/62366), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#66859](https://github.com/vllm-project/vllm/pull/66859) |
-| `vllm/models/beam/nvidia/projection.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074) |
-| `vllm/parser/beam.py` | [#62052](https://github.com/vllm-project/vllm/pull/62052), [#66156](https://github.com/vllm-project/vllm/pull/66156) |
-| `vllm/reasoning/beam_reasoning_parser.py` | [#62052](https://github.com/vllm-project/vllm/pull/62052) |
-| `vllm/tool_parsers/beam_tool_parser.py` | [#62052](https://github.com/vllm-project/vllm/pull/62052) |
-| `vllm/transformers_utils/configs/beam.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `recipes/models/reflection/Beam-1.0-501B-A23B.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#70814](https://github.com/vllm-project/vllm/pull/70814) |
+| `vllm/models/beam/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/beam/amd/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/beam/amd/activation.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/beam/amd/attention.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/beam/amd/attention_ops.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/beam/amd/dflash2.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/beam/amd/dflash2_context_ops.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/beam/amd/dflash2_conv_ops.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/beam/amd/layernorm.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/beam/amd/model.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#65764](https://github.com/vllm-project/vllm/pull/65764) |
+| `vllm/models/beam/amd/moe.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66859](https://github.com/vllm-project/vllm/pull/66859) |
+| `vllm/models/beam/nvidia/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/beam/nvidia/activation.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/beam/nvidia/allreduce.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/beam/nvidia/attention.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#65764](https://github.com/vllm-project/vllm/pull/65764) |
+| `vllm/models/beam/nvidia/attention_ops.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/beam/nvidia/attention_ops_cutedsl.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/beam/nvidia/dflash2.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#72349](https://github.com/vllm-project/vllm/pull/72349) |
+| `vllm/models/beam/nvidia/dflash2_conv_ops.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/beam/nvidia/layernorm.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/models/beam/nvidia/model.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#65764](https://github.com/vllm-project/vllm/pull/65764) |
+| `vllm/models/beam/nvidia/moe.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66859](https://github.com/vllm-project/vllm/pull/66859) |
+| `vllm/models/beam/nvidia/projection.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/parser/beam.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66156](https://github.com/vllm-project/vllm/pull/66156) |
+| `vllm/reasoning/beam_reasoning_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/tool_parsers/beam_tool_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/transformers_utils/configs/beam.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 14
-- Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 14
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 6
+- Extra PRs preserved from existing docs: 10
+- Total PRs in this document: 16
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -57,10 +56,12 @@
 | 2026-11-03 | [#64916](https://github.com/vllm-project/vllm/pull/64916) | merged | [Spec Decode][Perf] Fuse DFlash2 candidate edge scoring into a Triton kernel | `vllm/model_executor/models/qwen3_dflash2.py`, `vllm/models/beam/nvidia/dflash2.py`, `tests/v1/spec_decode/test_dflash2.py` |
 | 2026-11-04 | [#62057](https://github.com/vllm-project/vllm/pull/62057) | merged | [ROCm][Model] Add Beam 1.0 support on ROCm | `vllm/models/beam/amd/dflash2.py`, `vllm/models/beam/amd/model.py`, `vllm/models/beam/amd/attention_ops.py` |
 | 2026-11-08 | [#65158](https://github.com/vllm-project/vllm/pull/65158) | merged | [CI] Add check-docstring-style pre-commit hook and use single backticks in docstrings | `vllm/models/deepseek_v41/amd/mono/stages/moe.py`, `vllm/models/deepseek_v4/amd/mono/stages/moe.py`, `vllm/models/kimi_k3/nvidia/specialized_decode/drafter/attention.py` |
+| 2026-11-09 | [#65576](https://github.com/vllm-project/vllm/pull/65576) | merged | [docker] Install AWS EFA in the main image; build DeepEP-EFA separately | `docker/Dockerfile.efa`, `docker/Dockerfile`, `docs/contributing/dockerfile/dockerfile.md` |
 | 2026-11-12 | [#66859](https://github.com/vllm-project/vllm/pull/66859) | merged | [MoE] Replace routed-scale bool flags with a RoutedScaleMode enum | `vllm/model_executor/models/transformers/moe.py`, `vllm/models/beam/amd/moe.py`, `vllm/models/beam/nvidia/moe.py` |
 | 2026-11-24 | [#66156](https://github.com/vllm-project/vllm/pull/66156) | merged | [Frontend] Accept `reasoning_content` and `join` in response templates | `vllm/parser/beam.py` |
 | 2026-11-30 | [#70814](https://github.com/vllm-project/vllm/pull/70814) | merged | [Recipe] Beam 1.0: add Iris Cyber Probe and Content Guard | `recipes/models/reflection/Beam-1.0-501B-A23B.yaml` |
 | 2026-12-02 | [#65764](https://github.com/vllm-project/vllm/pull/65764) | merged | [Model] Add LoRA support for Reflection Beam | `vllm/models/beam/nvidia/attention.py`, `vllm/models/beam/nvidia/model.py`, `vllm/models/beam/amd/model.py` |
+| 2026-12-11 | [#72349](https://github.com/vllm-project/vllm/pull/72349) | merged | [Perf][Spec Decode] Qwen3 DFlash/DSpark draft: fuse QK-norm/RoPE/KV writes | `vllm/models/beam/nvidia/dflash2.py`, `tests/v1/spec_decode/test_dflash2.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -425,6 +426,49 @@ diff -- vllm/models/kimi_k3/nvidia/specialized_decode/drafter/attention.py
   - runtime: `vllm/models/deepseek_v41/amd/mono/stages/moe.py` modified +142/-142; `vllm/models/deepseek_v4/amd/mono/stages/moe.py` modified +84/-84; `vllm/models/kimi_k3/nvidia/specialized_decode/drafter/attention.py` modified +53/-53; `vllm/models/kimi_k3/amd/specialized_decode/mono/stages/moe.py` modified +44/-44; `vllm/models/deepseek_v41/attention.py` modified +42/-42; `vllm/models/minimax_m3/amd/model.py` modified +41/-41
 - Risk and verification: Runtime changes concentrate in `vllm/models/deepseek_v41/amd/mono/stages/moe.py`, `vllm/models/deepseek_v4/amd/mono/stages/moe.py`, `vllm/models/kimi_k3/nvidia/specialized_decode/drafter/attention.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
+### PR #65576 - [docker] Install AWS EFA in the main image; build DeepEP-EFA separately
+
+- Link: https://github.com/vllm-project/vllm/pull/65576
+- Status/date: merged / 2026-11-09
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/reflection/Beam-1.0-501B-A23B.yaml`, `vllm/models/beam/__init__.py`, `vllm/models/beam/amd/__init__.py`, `vllm/models/beam/amd/activation.py`, `vllm/models/beam/amd/attention.py` and 28 files; associated commits `1bd28e713bb9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +78/-100, 268 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \; `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm; `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:; `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \.
+- Code diff details:
+  - `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \
+  - `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm
+  - `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:
+  - `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \
+  - `docker/versions.json` modified +6/-0 (6 lines); hunks: -16,6 +16,12
+- Key code excerpts:
+
+```diff
+diff -- docker/Dockerfile.efa
+@@ -1,100 +1,33 @@
+-# AWS EFA variant of a vllm-openai image. Adds the EFA userspace stack
+-# (libfabric, aws-ofi-nccl, hwloc), the EFA Mooncake wheel (x86_64 only),
+-# and DeepEP rebuilt from the amazon-contributing fork for NCCL GIN over EFA.
++# DeepEP for AWS EFA on top of a vllm-openai image: rebuilds DeepEP from the
++# amazon-contributing fork, whose deepep_v2 backend carries EP traffic over EFA
++# through NCCL GIN, and routes NCCL over aws-ofi-nccl. Published as *-efa.
+diff -- docker/Dockerfile
+@@ -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=
++# AWS EFA userspace (libfabric, aws-ofi-nccl), installed with the KV connectors.
++ARG EFA_INSTALLER_VERSION=1.51.0
++ARG EFA_INSTALLER_SHA256=83993044fa4df3dc2f8b5c2f7051d61b9689441be023a2c92ea51d3f53f2465c
+@@ -1210,6 +1213,8 @@ RUN mv vllm src/vllm
++ARG EFA_INSTALLER_VERSION
++ARG EFA_INSTALLER_SHA256
+diff -- docs/contributing/dockerfile/dockerfile.md
+@@ -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional source-built Triton
+```
+
+- Extracted files (not manually reviewed):
+  - other: `docker/Dockerfile.efa` modified +10/-77; `docker/Dockerfile` modified +36/-0; `docker/versions.json` modified +6/-0; `requirements/kv_connectors.txt` modified +1/-1; `requirements/kv_connectors_cu12.txt` modified +1/-1
+  - docs: `docs/contributing/dockerfile/dockerfile.md` modified +12/-11
+  - tests: `requirements/test/kv_connectors_cuda.txt` modified +11/-9; `requirements/test/kv_connectors_cuda.in` modified +1/-1
+- Risk and verification: The selected diff files include tests in `requirements/test/kv_connectors_cuda.txt`, `requirements/test/kv_connectors_cuda.in`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
 ### PR #66859 - [MoE] Replace routed-scale bool flags with a RoutedScaleMode enum
 
 - Link: https://github.com/vllm-project/vllm/pull/66859
@@ -557,6 +601,42 @@ diff -- vllm/models/beam/amd/model.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/models/beam/nvidia/attention.py` modified +12/-2; `vllm/models/beam/nvidia/model.py` modified +4/-6; `vllm/models/beam/amd/model.py` modified +3/-1
 - Risk and verification: Runtime changes concentrate in `vllm/models/beam/nvidia/attention.py`, `vllm/models/beam/nvidia/model.py`, `vllm/models/beam/amd/model.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #72349 - [Perf][Spec Decode] Qwen3 DFlash/DSpark draft: fuse QK-norm/RoPE/KV writes
+
+- Link: https://github.com/vllm-project/vllm/pull/72349
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/beam/nvidia/dflash2.py`; associated commits `a4eb68bdcf3a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +263/-87, 468 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/beam/nvidia/dflash2.py` modified +8/-84 (92 lines); hunks: -45,6 +45,7; -363,9 +364,7 @@ def __init__(; symbols: __init__, precompute_and_store_context_kv, _store_fused_context_kv, forward, touching `__init__, precompute_and_store_context_kv, _store_fused_context_kv`; `tests/v1/spec_decode/test_dflash2.py` modified +2/-2 (4 lines); hunks: -142,7 +142,7 @@ def test_grouped_conv_triton_matches_reference(; -189,7 +189,7 @@ def test_beam_fused_context_kv(rows, heads):; symbols: test_grouped_conv_triton_matches_reference, test_beam_fused_context_kv, test_beam_fp8_context_cache_matches_backend_and_replays, touching `test_grouped_conv_triton_matches_reference, test_beam_fused_context_kv, test_beam_fp8_context_cache_matches_backend_and_replays`.
+- Code diff details:
+  - `vllm/models/beam/nvidia/dflash2.py` modified +8/-84 (92 lines); hunks: -45,6 +45,7; -363,9 +364,7 @@ def __init__(; symbols: __init__, precompute_and_store_context_kv, _store_fused_context_kv, forward
+  - `tests/v1/spec_decode/test_dflash2.py` modified +2/-2 (4 lines); hunks: -142,7 +142,7 @@ def test_grouped_conv_triton_matches_reference(; -189,7 +189,7 @@ def test_beam_fused_context_kv(rows, heads):; symbols: test_grouped_conv_triton_matches_reference, test_beam_fused_context_kv, test_beam_fp8_context_cache_matches_backend_and_replays
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/beam/nvidia/dflash2.py
+@@ -45,6 +45,7 @@
++from vllm.models.common.ops.draft_context_kv import ContextKVWriter
+@@ -363,9 +364,7 @@ def __init__(
+-        self._context_cache_ptrs: torch.Tensor | None = None
+-        self._context_scale_ptrs: torch.Tensor | None = None
+-        self._context_cache_addresses: tuple[int, ...] | None = None
++        self._context_kv_writer = ContextKVWriter()
+diff -- tests/v1/spec_decode/test_dflash2.py
+@@ -142,7 +142,7 @@ def test_grouped_conv_triton_matches_reference(
+-    from vllm.models.beam.nvidia.dflash2_context_ops import store_context_kv
++    from vllm.models.common.ops.draft_context_kv import store_context_kv
+@@ -189,7 +189,7 @@ def test_beam_fused_context_kv(rows, heads):
+-    from vllm.models.beam.nvidia.dflash2_context_ops import store_context_kv
++    from vllm.models.common.ops.draft_context_kv import store_context_kv
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/beam/nvidia/dflash2.py` modified +8/-84
+  - tests: `tests/v1/spec_decode/test_dflash2.py` modified +2/-2
+- Risk and verification: The selected diff files include tests in `tests/v1/spec_decode/test_dflash2.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

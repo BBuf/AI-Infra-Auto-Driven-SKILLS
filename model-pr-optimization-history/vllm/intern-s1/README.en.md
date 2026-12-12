@@ -11,16 +11,16 @@
 | `rust/src/parser/src/tool/json/internlm2.rs` | no retained PR matched this path |
 | `tests/tool_parsers/test_internlm2_tool_parser.py` | no retained PR matched this path |
 | `vllm/model_executor/models/internlm2.py` | no retained PR matched this path |
-| `vllm/model_executor/models/interns1.py` | [#21628](https://github.com/vllm-project/vllm/pull/21628), [#21671](https://github.com/vllm-project/vllm/pull/21671), [#22417](https://github.com/vllm-project/vllm/pull/22417), [#23510](https://github.com/vllm-project/vllm/pull/23510), [#25644](https://github.com/vllm-project/vllm/pull/25644) |
-| `vllm/model_executor/models/interns1_pro.py` | [#33636](https://github.com/vllm-project/vllm/pull/33636), [#33793](https://github.com/vllm-project/vllm/pull/33793) |
-| `vllm/model_executor/models/interns1_vit.py` | [#21628](https://github.com/vllm-project/vllm/pull/21628), [#27480](https://github.com/vllm-project/vllm/pull/27480) |
+| `vllm/model_executor/models/interns1.py` | no retained PR matched this path |
+| `vllm/model_executor/models/interns1_pro.py` | no retained PR matched this path |
+| `vllm/model_executor/models/interns1_vit.py` | no retained PR matched this path |
 | `vllm/tool_parsers/internlm2_tool_parser.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 8
-- Extra PRs preserved from existing docs: 16
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 0
+- Extra PRs preserved from existing docs: 24
 - Total PRs in this document: 24
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

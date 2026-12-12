@@ -19,21 +19,24 @@ Moving FlashMLA out of the vendored CUDA package left two lazy imports pointing 
 | `python/sglang/srt/configs/ernie55.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#51236](https://github.com/sgl-project/sglang/pull/51236) |
 | `python/sglang/srt/entrypoints/openai/serving_ernie55.py` | [#51236](https://github.com/sgl-project/sglang/pull/51236) |
 | `python/sglang/srt/function_call/ernie55_detector.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#54032](https://github.com/sgl-project/sglang/pull/54032) |
-| `python/sglang/srt/layers/attention/ernie55_backend.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#48891](https://github.com/sgl-project/sglang/pull/48891), [#49399](https://github.com/sgl-project/sglang/pull/49399) |
+| `python/sglang/srt/kernel_plugins/nvidia/ernie55_low_latency_binding.py` | [#56208](https://github.com/sgl-project/sglang/pull/56208) |
+| `python/sglang/srt/layers/attention/ernie55_backend.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#48891](https://github.com/sgl-project/sglang/pull/48891), [#49399](https://github.com/sgl-project/sglang/pull/49399), [#52590](https://github.com/sgl-project/sglang/pull/52590) |
 | `python/sglang/srt/mem_cache/ernie55_memory_pool.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547) |
-| `python/sglang/srt/models/ernie55.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#48947](https://github.com/sgl-project/sglang/pull/48947), [#49093](https://github.com/sgl-project/sglang/pull/49093), [#51236](https://github.com/sgl-project/sglang/pull/51236), [#55054](https://github.com/sgl-project/sglang/pull/55054) |
-| `python/sglang/srt/models/ernie55_dspark.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#49093](https://github.com/sgl-project/sglang/pull/49093), [#51236](https://github.com/sgl-project/sglang/pull/51236) |
+| `python/sglang/srt/models/ernie55.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#48947](https://github.com/sgl-project/sglang/pull/48947), [#49093](https://github.com/sgl-project/sglang/pull/49093), [#51236](https://github.com/sgl-project/sglang/pull/51236), [#52590](https://github.com/sgl-project/sglang/pull/52590), [#55054](https://github.com/sgl-project/sglang/pull/55054), [#56208](https://github.com/sgl-project/sglang/pull/56208), [#57103](https://github.com/sgl-project/sglang/pull/57103) |
+| `python/sglang/srt/models/ernie55_dspark.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#49093](https://github.com/sgl-project/sglang/pull/49093), [#51236](https://github.com/sgl-project/sglang/pull/51236), [#52593](https://github.com/sgl-project/sglang/pull/52593), [#56208](https://github.com/sgl-project/sglang/pull/56208), [#57103](https://github.com/sgl-project/sglang/pull/57103) |
 | `python/sglang/srt/models/ernie55_nextn.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#49093](https://github.com/sgl-project/sglang/pull/49093) |
 | `test/registered/e2e/models/test_ernie55_flash.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547) |
 | `test/registered/unit/function_call/test_ernie55_detector.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#53957](https://github.com/sgl-project/sglang/pull/53957), [#53964](https://github.com/sgl-project/sglang/pull/53964) |
+| `test/registered/unit/layers/attention/test_ernie55_indexer_k_range.py` | [#52590](https://github.com/sgl-project/sglang/pull/52590) |
 | `test/registered/unit/mem_cache/test_ernie55_memory_pool.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#53957](https://github.com/sgl-project/sglang/pull/53957), [#53964](https://github.com/sgl-project/sglang/pull/53964) |
+| `test/registered/unit/models/test_ernie55_low_latency_binding.py` | [#56208](https://github.com/sgl-project/sglang/pull/56208) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 15
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 19
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 15
+- Total PRs in this document: 19
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -56,6 +59,10 @@ Moving FlashMLA out of the vendored CUDA package left two lazy imports pointing 
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/Baidu/ERNIE-5.5-Flash.mdx` |
 | 2026-12-03 | [#55054](https://github.com/sgl-project/sglang/pull/55054) | merged | [Refactor] moe: Retire the draft MoE swap contexts and read per-model values in a model scope | `python/sglang/srt/models/ernie55.py` |
 | 2026-12-05 | [#53957](https://github.com/sgl-project/sglang/pull/53957) | merged | [Chore] ci: Update test est_time values | `test/registered/unit/function_call/test_ernie55_detector.py`, `test/registered/unit/mem_cache/test_ernie55_memory_pool.py` |
+| 2026-12-10 | [#52593](https://github.com/sgl-project/sglang/pull/52593) | merged | [Feat] models: Support Ling-3.2 VLM with native MTP and DSpark | `python/sglang/srt/models/ernie55_dspark.py` |
+| 2026-12-10 | [#52590](https://github.com/sgl-project/sglang/pull/52590) | merged | [Feat] ernie55: Add FlashIndexer head selection and a HALOps prefill indexer top-k | `test/registered/unit/layers/attention/test_ernie55_indexer_k_range.py`, `python/sglang/srt/models/ernie55.py`, `python/sglang/srt/layers/attention/ernie55_backend.py` |
+| 2026-12-10 | [#57103](https://github.com/sgl-project/sglang/pull/57103) | merged | [Perf] dsa: Build the FlashIndexer gate at construction so HALOps warms up once | `python/sglang/srt/models/ernie55.py`, `python/sglang/srt/models/ernie55_dspark.py` |
+| 2026-12-11 | [#56208](https://github.com/sgl-project/sglang/pull/56208) | merged | [Feat] ernie55: Add NVIDIA megakernel low-latency decode binding | `test/registered/unit/models/test_ernie55_low_latency_binding.py`, `python/sglang/srt/models/ernie55_dspark.py`, `python/sglang/srt/models/ernie55.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -554,6 +561,148 @@ diff -- test/registered/unit/mem_cache/test_ernie55_memory_pool.py
 - Extracted files (not manually reviewed):
   - tests: `test/registered/unit/function_call/test_ernie55_detector.py` modified +1/-1; `test/registered/unit/mem_cache/test_ernie55_memory_pool.py` modified +1/-1
 - Risk and verification: The selected diff files include tests in `test/registered/unit/function_call/test_ernie55_detector.py`, `test/registered/unit/mem_cache/test_ernie55_memory_pool.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #52593 - [Feat] models: Support Ling-3.2 VLM with native MTP and DSpark
+
+- Link: https://github.com/sgl-project/sglang/pull/52593
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/ernie55_dspark.py`; associated commits `3051a62e879b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 70 files, +5174/-276, 7360 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/ernie55_dspark.py` modified +4/-0 (4 lines); hunks: -32,6 +32,7; -177,6 +178,9 @@ def _build_self_attn(config, layer_id, quant_config, prefix,...; symbols: _build_self_attn, Ernie5_5_MoeForCausalLMDSpark, touching `_build_self_attn, Ernie5_5_MoeForCausalLMDSpark`.
+- Code diff details:
+  - `python/sglang/srt/models/ernie55_dspark.py` modified +4/-0 (4 lines); hunks: -32,6 +32,7; -177,6 +178,9 @@ def _build_self_attn(config, layer_id, quant_config, prefix,...; symbols: _build_self_attn, Ernie5_5_MoeForCausalLMDSpark
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/ernie55_dspark.py
+@@ -32,6 +32,7 @@
++from sglang.srt.configs.draft_parallel import DraftParallelSpec, DraftTPExecution
+@@ -177,6 +178,9 @@ def _build_self_attn(config, layer_id, quant_config, prefix, alt_streams):
++    draft_parallel_spec = DraftParallelSpec(
++        tp_execution=DraftTPExecution.TARGET_LAYOUT, dp_deepep=True
++    )
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/ernie55_dspark.py` modified +4/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/ernie55_dspark.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #52590 - [Feat] ernie55: Add FlashIndexer head selection and a HALOps prefill indexer top-k
+
+- Link: https://github.com/sgl-project/sglang/pull/52590
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/attention/ernie55_backend.py`, `python/sglang/srt/models/ernie55.py`, `test/registered/unit/layers/attention/test_ernie55_indexer_k_range.py`; associated commits `a67e24ca8ef2`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 28 files, +995/-76, 1481 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/layers/attention/test_ernie55_indexer_k_range.py` added +68/-0 (68 lines); hunks: -0,0 +1,68; symbols: _AttnMetadata, _IndexerMetadata, _dsa_indexer_metadata, TestErnieIndexerKeyRange, touching `_AttnMetadata, _IndexerMetadata, _dsa_indexer_metadata`; `python/sglang/srt/models/ernie55.py` modified +19/-1 (20 lines); hunks: -96,6 +96,7; -112,7 +113,7; symbols: __init__, forward, touching `__init__, forward`; `python/sglang/srt/layers/attention/ernie55_backend.py` modified +5/-0 (5 lines); hunks: -136,6 +136,11 @@ def get_indexer_metadata(self, layer_id: int, forward_batch...; symbols: get_indexer_metadata, touching `get_indexer_metadata`.
+- Code diff details:
+  - `test/registered/unit/layers/attention/test_ernie55_indexer_k_range.py` added +68/-0 (68 lines); hunks: -0,0 +1,68; symbols: _AttnMetadata, _IndexerMetadata, _dsa_indexer_metadata, TestErnieIndexerKeyRange
+  - `python/sglang/srt/models/ernie55.py` modified +19/-1 (20 lines); hunks: -96,6 +96,7; -112,7 +113,7; symbols: __init__, forward
+  - `python/sglang/srt/layers/attention/ernie55_backend.py` modified +5/-0 (5 lines); hunks: -136,6 +136,11 @@ def get_indexer_metadata(self, layer_id: int, forward_batch...; symbols: get_indexer_metadata
+- Key code excerpts:
+
+```diff
+diff -- test/registered/unit/layers/attention/test_ernie55_indexer_k_range.py
+@@ -0,0 +1,68 @@
++import dataclasses
++import unittest
++from types import SimpleNamespace
++from typing import Optional, Tuple
++from unittest import mock
++import torch
+diff -- python/sglang/srt/models/ernie55.py
+@@ -96,6 +96,7 @@
++from sglang.srt.model_loader.loader import DefaultModelLoader
+@@ -112,7 +113,7 @@
+-from sglang.srt.runtime_context import get_parallel
++from sglang.srt.runtime_context import get_exec, get_model, get_parallel
+@@ -929,6 +930,11 @@ def __init__(
++        # FlashIndexer gates only the target's MLA indexers; the MTP draft keeps all heads.
+diff -- python/sglang/srt/layers/attention/ernie55_backend.py
+@@ -136,6 +136,11 @@ def get_indexer_metadata(self, layer_id: int, forward_batch: ForwardBatch):
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/layers/attention/test_ernie55_indexer_k_range.py` added +68/-0
+  - runtime: `python/sglang/srt/models/ernie55.py` modified +19/-1; `python/sglang/srt/layers/attention/ernie55_backend.py` modified +5/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/layers/attention/test_ernie55_indexer_k_range.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #57103 - [Perf] dsa: Build the FlashIndexer gate at construction so HALOps warms up once
+
+- Link: https://github.com/sgl-project/sglang/pull/57103
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/ernie55.py`, `python/sglang/srt/models/ernie55_dspark.py`; associated commits `29781401fcfb`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +62/-41, 232 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/ernie55.py` modified +27/-9 (36 lines); hunks: -362,6 +362,7 @@ def __init__(; -382,6 +383,7 @@ def __init__(; symbols: __init__, _build_self_attn, touching `__init__, _build_self_attn`; `python/sglang/srt/models/ernie55_dspark.py` modified +4/-1 (5 lines); hunks: -171,7 +171,10 @@ def __init__(; symbols: __init__, _build_self_attn, touching `__init__, _build_self_attn`.
+- Code diff details:
+  - `python/sglang/srt/models/ernie55.py` modified +27/-9 (36 lines); hunks: -362,6 +362,7 @@ def __init__(; -382,6 +383,7 @@ def __init__(; symbols: __init__, _build_self_attn
+  - `python/sglang/srt/models/ernie55_dspark.py` modified +4/-1 (5 lines); hunks: -171,7 +171,10 @@ def __init__(; symbols: __init__, _build_self_attn
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/ernie55.py
+@@ -362,6 +362,7 @@ def __init__(
++        enable_flashindexer: bool = False,
+@@ -382,6 +383,7 @@ def __init__(
++            enable_flashindexer=enable_flashindexer,
+@@ -704,12 +706,18 @@ def __init__(
++        enable_flashindexer: bool = False,
+-            config, layer_id, quant_config, add_prefix("self_attn", prefix), alt_streams
+diff -- python/sglang/srt/models/ernie55_dspark.py
+@@ -171,7 +171,10 @@ def __init__(
+-    def _build_self_attn(config, layer_id, quant_config, prefix, alt_streams):
++    def _build_self_attn(
++        config, layer_id, quant_config, prefix, alt_streams, *, enable_flashindexer
++    ):
++        # The draft has no DSA indexer, so there is no FlashIndexer gate to build.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/ernie55.py` modified +27/-9; `python/sglang/srt/models/ernie55_dspark.py` modified +4/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/ernie55.py`, `python/sglang/srt/models/ernie55_dspark.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #56208 - [Feat] ernie55: Add NVIDIA megakernel low-latency decode binding
+
+- Link: https://github.com/sgl-project/sglang/pull/56208
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/kernel_plugins/nvidia/ernie55_low_latency_binding.py`, `python/sglang/srt/models/ernie55.py`, `python/sglang/srt/models/ernie55_dspark.py`, `test/registered/unit/models/test_ernie55_low_latency_binding.py`; associated commits `24102da57920`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +341/-33, 565 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/unit/models/test_ernie55_low_latency_binding.py` added +128/-0 (128 lines); hunks: -0,0 +1,128; symbols: TestErnie55LowLatencyBinding, test_disabled_path_needs_no_mega, without_mega, test_attention_conversion_runs_after_quantization, touching `TestErnie55LowLatencyBinding, test_disabled_path_needs_no_mega, without_mega`; `python/sglang/srt/models/ernie55_dspark.py` modified +39/-8 (47 lines); hunks: -36,6 +36,11; -53,6 +58,7; symbols: _compute_q, forward, Ernie5_5DSparkStage, touching `_compute_q, forward, Ernie5_5DSparkStage`; `python/sglang/srt/models/ernie55.py` modified +42/-4 (46 lines); hunks: -46,6 +46,14; -504,6 +512,8 @@ def __init__(; symbols: __init__, _route, forward, touching `__init__, _route, forward`; `python/sglang/srt/kernel_plugins/nvidia/ernie55_low_latency_binding.py` added +84/-0 (84 lines); hunks: -0,0 +1,84; symbols: register_linear_hooks, has_low_latency_gemm_plan, low_latency_moe_enabled, bind_low_latency_moe, touching `register_linear_hooks, has_low_latency_gemm_plan, low_latency_moe_enabled`.
+- Code diff details:
+  - `test/registered/unit/models/test_ernie55_low_latency_binding.py` added +128/-0 (128 lines); hunks: -0,0 +1,128; symbols: TestErnie55LowLatencyBinding, test_disabled_path_needs_no_mega, without_mega, test_attention_conversion_runs_after_quantization
+  - `python/sglang/srt/models/ernie55_dspark.py` modified +39/-8 (47 lines); hunks: -36,6 +36,11; -53,6 +58,7; symbols: _compute_q, forward, Ernie5_5DSparkStage
+  - `python/sglang/srt/models/ernie55.py` modified +42/-4 (46 lines); hunks: -46,6 +46,14; -504,6 +512,8 @@ def __init__(; symbols: __init__, _route, forward
+  - `python/sglang/srt/kernel_plugins/nvidia/ernie55_low_latency_binding.py` added +84/-0 (84 lines); hunks: -0,0 +1,84; symbols: register_linear_hooks, has_low_latency_gemm_plan, low_latency_moe_enabled, bind_low_latency_moe
+- Key code excerpts:
+
+```diff
+diff -- test/registered/unit/models/test_ernie55_low_latency_binding.py
+@@ -0,0 +1,128 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright 2026 Baidu ERNIE Team and The SGLang Team. All rights reserved.
++import builtins
++import unittest
++from types import SimpleNamespace
++from unittest.mock import Mock, patch
+diff -- python/sglang/srt/models/ernie55_dspark.py
+@@ -36,6 +36,11 @@
++from sglang.srt.kernel_plugins.nvidia.binding import megakernel_enabled
++from sglang.srt.kernel_plugins.nvidia.ernie55_low_latency_binding import (
++    bind_low_latency_mhc,
++    has_low_latency_gemm_plan,
++)
+@@ -53,6 +58,7 @@
+diff -- python/sglang/srt/models/ernie55.py
+@@ -46,6 +46,14 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/unit/models/test_ernie55_low_latency_binding.py` added +128/-0
+  - runtime: `python/sglang/srt/models/ernie55_dspark.py` modified +39/-8; `python/sglang/srt/models/ernie55.py` modified +42/-4; `python/sglang/srt/kernel_plugins/nvidia/ernie55_low_latency_binding.py` added +84/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_ernie55_low_latency_binding.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

@@ -9,47 +9,49 @@
 | `rust/src/chat/tests/grammar_replay/gpt-oss-20b.json` | [#71095](https://github.com/vllm-project/vllm/pull/71095) |
 | `rust/src/chat/tests/grammar_replay/gpt-oss-20b.txt` | [#71095](https://github.com/vllm-project/vllm/pull/71095) |
 | `tests/evals/gpt_oss/README.md` | no retained PR matched this path |
-| `tests/evals/gpt_oss/__init__.py` | [#24920](https://github.com/vllm-project/vllm/pull/24920) |
+| `tests/evals/gpt_oss/__init__.py` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-baseline.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-bf16-cutlass.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-bf16-trtllm.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-mxfp8-cutlass.yaml` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-gfx1201.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-humming-mxfp4-mxfp8.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-marlin.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-aiter-triton-w4a16.yaml` | no retained PR matched this path |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-baseline.yaml` | [#36179](https://github.com/vllm-project/vllm/pull/36179) |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-baseline.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-aiter.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-triton.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-fp8-triton.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-sm100-fi-mxfp4-mxfp8-trtllm-deepep-v2.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-sm100-fi-mxfp4-mxfp8-trtllm.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-sm120.yaml` | no retained PR matched this path |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-xpu-baseline.yaml` | [#48703](https://github.com/vllm-project/vllm/pull/48703) |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-xpu-triton-attn.yaml` | [#48703](https://github.com/vllm-project/vllm/pull/48703) |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-xpu-baseline.yaml` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-xpu-triton-attn.yaml` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/models-b200-deepep-v2.txt` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/models-b200.txt` | no retained PR matched this path |
-| `tests/evals/gpt_oss/configs/models-gfx942.txt` | [#36179](https://github.com/vllm-project/vllm/pull/36179) |
-| `tests/evals/gpt_oss/configs/models-gfx950.txt` | [#36179](https://github.com/vllm-project/vllm/pull/36179), [#38292](https://github.com/vllm-project/vllm/pull/38292) |
+| `tests/evals/gpt_oss/configs/models-gfx1201.txt` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/models-gfx942.txt` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/models-gfx950.txt` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/models-h100.txt` | no retained PR matched this path |
 | `tests/evals/gpt_oss/configs/models-spark.txt` | no retained PR matched this path |
-| `tests/evals/gpt_oss/configs/models-xpu.txt` | [#48703](https://github.com/vllm-project/vllm/pull/48703) |
-| `tests/evals/gpt_oss/conftest.py` | [#24920](https://github.com/vllm-project/vllm/pull/24920) |
+| `tests/evals/gpt_oss/configs/models-xpu.txt` | no retained PR matched this path |
+| `tests/evals/gpt_oss/conftest.py` | no retained PR matched this path |
 | `tests/evals/gpt_oss/run_gpqa_eval.py` | no retained PR matched this path |
-| `tests/evals/gpt_oss/test_gpqa_correctness.py` | [#24920](https://github.com/vllm-project/vllm/pull/24920), [#26030](https://github.com/vllm-project/vllm/pull/26030) |
+| `tests/evals/gpt_oss/test_gpqa_correctness.py` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/gpt-oss-20b-AITER-W4A16-DEP2-ROCm.yaml` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/humming/gpt-oss-20b-humming-act-fp8.yaml` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/humming/gpt-oss-20b-humming.yaml` | no retained PR matched this path |
-| `tests/kernels/moe/test_gpt_oss_triton_kernels.py` | [#22421](https://github.com/vllm-project/vllm/pull/22421), [#29008](https://github.com/vllm-project/vllm/pull/29008), [#37683](https://github.com/vllm-project/vllm/pull/37683), [#39007](https://github.com/vllm-project/vllm/pull/39007), [#45457](https://github.com/vllm-project/vllm/pull/45457), [#55934](https://github.com/vllm-project/vllm/pull/55934) |
-| `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` | [#52209](https://github.com/vllm-project/vllm/pull/52209), [#65353](https://github.com/vllm-project/vllm/pull/65353) |
-| `tests/models/quantization/test_gpt_oss.py` | [#29008](https://github.com/vllm-project/vllm/pull/29008), [#35806](https://github.com/vllm-project/vllm/pull/35806), [#35887](https://github.com/vllm-project/vllm/pull/35887), [#36174](https://github.com/vllm-project/vllm/pull/36174), [#43571](https://github.com/vllm-project/vllm/pull/43571) |
-| `vllm/model_executor/layers/fused_moe/experts/gpt_oss_triton_kernels_moe.py` | [#39007](https://github.com/vllm-project/vllm/pull/39007), [#43135](https://github.com/vllm-project/vllm/pull/43135), [#45457](https://github.com/vllm-project/vllm/pull/45457), [#55934](https://github.com/vllm-project/vllm/pull/55934) |
-| `vllm/model_executor/models/gpt_oss.py` | [#22327](https://github.com/vllm-project/vllm/pull/22327), [#22401](https://github.com/vllm-project/vllm/pull/22401), [#22446](https://github.com/vllm-project/vllm/pull/22446), [#22508](https://github.com/vllm-project/vllm/pull/22508), [#22538](https://github.com/vllm-project/vllm/pull/22538), [#22678](https://github.com/vllm-project/vllm/pull/22678), [#22948](https://github.com/vllm-project/vllm/pull/22948), [#22951](https://github.com/vllm-project/vllm/pull/22951), [#23613](https://github.com/vllm-project/vllm/pull/23613), [#23680](https://github.com/vllm-project/vllm/pull/23680), [#23807](https://github.com/vllm-project/vllm/pull/23807), [#23815](https://github.com/vllm-project/vllm/pull/23815), ... (34 total) |
+| `tests/kernels/moe/test_gpt_oss_triton_kernels.py` | no retained PR matched this path |
+| `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` | [#65353](https://github.com/vllm-project/vllm/pull/65353) |
+| `tests/models/quantization/test_gpt_oss.py` | no retained PR matched this path |
+| `vllm/model_executor/layers/fused_moe/experts/gpt_oss_triton_kernels_moe.py` | no retained PR matched this path |
+| `vllm/model_executor/models/gpt_oss.py` | [#65353](https://github.com/vllm-project/vllm/pull/65353) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 52
-- Extra PRs preserved from existing docs: 22
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 4
+- Extra PRs preserved from existing docs: 70
 - Total PRs in this document: 74
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
