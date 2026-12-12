@@ -16,14 +16,14 @@ Identical weights and inputs on the parent of #55849 produced maximum errors bet
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#38295](https://github.com/sgl-project/sglang/pull/38295), [#38404](https://github.com/sgl-project/sglang/pull/38404), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#51074](https://github.com/sgl-project/sglang/pull/51074), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
+| `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#38295](https://github.com/sgl-project/sglang/pull/38295), [#38404](https://github.com/sgl-project/sglang/pull/38404), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#51074](https://github.com/sgl-project/sglang/pull/51074), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
 | `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_7.mdx` | [#43829](https://github.com/sgl-project/sglang/pull/43829), [#44310](https://github.com/sgl-project/sglang/pull/44310), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
 | `docs/cookbook/autoregressive/OpenBMB/MiniCPM5-2B.mdx` | [#38295](https://github.com/sgl-project/sglang/pull/38295), [#43829](https://github.com/sgl-project/sglang/pull/43829), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
 | `docs/src/snippets/autoregressive/minicpm-v-4_6-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123) |
-| `docs/src/snippets/configs/openbmb/minicpm-v-4.7-benchmarks.jsx` | [#43829](https://github.com/sgl-project/sglang/pull/43829), [#44310](https://github.com/sgl-project/sglang/pull/44310), [#47990](https://github.com/sgl-project/sglang/pull/47990) |
+| `docs/src/snippets/configs/openbmb/minicpm-v-4.7-benchmarks.jsx` | [#43829](https://github.com/sgl-project/sglang/pull/43829), [#44310](https://github.com/sgl-project/sglang/pull/44310), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
 | `docs/src/snippets/configs/openbmb/minicpm-v-4.7.jsx` | [#43829](https://github.com/sgl-project/sglang/pull/43829) |
-| `docs/src/snippets/configs/openbmb/minicpm5-2b-benchmarks.jsx` | [#38295](https://github.com/sgl-project/sglang/pull/38295), [#38375](https://github.com/sgl-project/sglang/pull/38375), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#51951](https://github.com/sgl-project/sglang/pull/51951) |
-| `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` | [#38295](https://github.com/sgl-project/sglang/pull/38295), [#38375](https://github.com/sgl-project/sglang/pull/38375), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#51951](https://github.com/sgl-project/sglang/pull/51951) |
+| `docs/src/snippets/configs/openbmb/minicpm5-2b-benchmarks.jsx` | [#38295](https://github.com/sgl-project/sglang/pull/38295), [#38375](https://github.com/sgl-project/sglang/pull/38375), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#51951](https://github.com/sgl-project/sglang/pull/51951), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
+| `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` | [#38295](https://github.com/sgl-project/sglang/pull/38295), [#38375](https://github.com/sgl-project/sglang/pull/38375), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#51951](https://github.com/sgl-project/sglang/pull/51951), [#56374](https://github.com/sgl-project/sglang/pull/56374), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
 | `python/sglang/cli/_commands/openbmb--MiniCPM-V-4.7-1B.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/openbmb--MiniCPM-V-4.7-35B-A3B-FP8.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/openbmb--MiniCPM-V-4.7-35B-A3B-int4.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
@@ -66,10 +66,10 @@ Identical weights and inputs on the parent of #55849 produced maximum errors bet
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 167
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 169
 - Extra PRs preserved from existing docs: 1
-- Total PRs in this document: 168
+- Total PRs in this document: 170
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -245,6 +245,8 @@ Identical weights and inputs on the parent of #55849 produced maximum errors bet
 | 2026-12-07 | [#55847](https://github.com/sgl-project/sglang/pull/55847) | merged | [Refactor] aiter: Decide whether AITER is on in one use_aiter() helper | `python/sglang/srt/models/minicpm5.py` |
 | 2026-12-07 | [#55849](https://github.com/sgl-project/sglang/pull/55849) | merged | [Fix] minicpmv: Fix MiniCPM-V 4.5 Resampler4_5 2D pos_embed swap and chat template enable_thinking handling | `test/registered/unit/models/test_minicpmv_resampler.py`, `python/sglang/srt/models/minicpmv.py` |
 | 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/minicpmv.py` |
+| 2026-12-10 | [#56374](https://github.com/sgl-project/sglang/pull/56374) | merged | [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for LLaDA-2.1, Intern-S2-Mobius, MiniCPM5-2B, and LFM3 | `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` |
+| 2026-12-12 | [#57391](https://github.com/sgl-project/sglang/pull/57391) | merged | [Refactor] benchmark: Rename the three entries and remove `offline_throughput` | `docs/src/snippets/configs/openbmb/minicpm-v-4.7-benchmarks.jsx`, `docs/src/snippets/configs/openbmb/minicpm5-2b-benchmarks.jsx`, `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -5638,6 +5640,75 @@ diff -- python/sglang/srt/models/minicpmv.py
 Weight-name mapping and automatic loading were imported from the models package by loaders and model implementations. Their common home is now model_loader.auto_loader; the changed checkpoint classes import the shared implementation there. Check importability and a load with remapped names. This refactor alone establishes no change in serving speed.
 
 `from sglang.srt.model_loader.auto_loader import WeightsMapper` · [Changed source: `python/sglang/srt/layers/quantization/base_config.py`](https://github.com/sgl-project/sglang/blob/ff9b508f36b3d6ab5a26ec63e902e2a2389325a5/python/sglang/srt/layers/quantization/base_config.py) · [Full patch, 1,231 lines, 42 files, +290/−286](https://github.com/sgl-project/sglang/pull/56084/files)
+
+### PR #56374 - [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for LLaDA-2.1, Intern-S2-Mobius, MiniCPM5-2B, and LFM3
+
+- Link: https://github.com/sgl-project/sglang/pull/56374
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx`; associated commits `3cb2ac5a0e30`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +115/-10, 275 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` modified +23/-1 (24 lines); hunks: -28,15 +28,17; -59,6 +61,7 @@ export const config = {.
+- Code diff details:
+  - `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` modified +23/-1 (24 lines); hunks: -28,15 +28,17; -59,6 +61,7 @@ export const config = {
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/openbmb/minicpm5-2b.jsx
+@@ -28,15 +28,17 @@
+-  supportedHardware: ["h200", "rtxpro6000", "rtx5090", "dgx-spark"],
++  supportedHardware: ["h200", "rtxpro6000", "rtx5090", "dgx-spark", "xeon"],
++    { id: "xeon", label: "XEON", vram: "CPU", vendor: "intel" },
++  runModes: (s) => s.hw === "xeon" ? ["python"] : ["python", "docker"],
+@@ -59,6 +61,7 @@ export const config = {
++          disabled: (sel) => sel.hw === "xeon",
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` modified +23/-1
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #57391 - [Refactor] benchmark: Rename the three entries and remove `offline_throughput`
+
+- Link: https://github.com/sgl-project/sglang/pull/57391
+- Status/date: merged / 2026-12-12
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx`, `docs/src/snippets/configs/openbmb/minicpm-v-4.7-benchmarks.jsx`, `docs/src/snippets/configs/openbmb/minicpm5-2b-benchmarks.jsx`, `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx`; associated commits `c1e8dcc57aa1`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 352 files, +8440/-8966, 17764 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/openbmb/minicpm-v-4.7-benchmarks.jsx` modified +18/-18 (36 lines); hunks: -1,8 +1,8; -22,7 +22,7 @@ export const benchmarks = [; `docs/src/snippets/configs/openbmb/minicpm5-2b-benchmarks.jsx` modified +2/-2 (4 lines); hunks: -2,7 +2,7; -15,7 +15,7; `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` modified +1/-1 (2 lines); hunks: -97,7 +97,7 @@ export const config = {; `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx` modified +6/-6 (12 lines); hunks: -371,12 +371,12 @@ Overall accuracy: 0.527; -430,7 +430,7 @@ Max ITL (ms): 5.79.
+- Code diff details:
+  - `docs/src/snippets/configs/openbmb/minicpm-v-4.7-benchmarks.jsx` modified +18/-18 (36 lines); hunks: -1,8 +1,8; -22,7 +22,7 @@ export const benchmarks = [
+  - `docs/src/snippets/configs/openbmb/minicpm5-2b-benchmarks.jsx` modified +2/-2 (4 lines); hunks: -2,7 +2,7; -15,7 +15,7
+  - `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` modified +1/-1 (2 lines); hunks: -97,7 +97,7 @@ export const config = {
+  - `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx` modified +6/-6 (12 lines); hunks: -371,12 +371,12 @@ Overall accuracy: 0.527; -430,7 +430,7 @@ Max ITL (ms): 5.79
+  - `python/sglang/srt/models/torch_native_llama.py` modified +2/-2 (4 lines); hunks: -30,10 +30,10
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/openbmb/minicpm-v-4.7-benchmarks.jsx
+@@ -1,8 +1,8 @@
+-// Speed: `python3 -m sglang.benchmark.serving --flush-cache` against the exact cell
++// Speed: `python3 -m sglang.benchmark.server_traffic --flush-cache` against the exact cell
+-// tokens_per_sec_per_gpu is bench_serving's total (input+output) throughput;
++// tokens_per_sec_per_gpu is server_traffic's total (input+output) throughput;
+@@ -22,7 +22,7 @@ export const benchmarks = [
+-    notes: "1×GB300, TP=1. Speed: bench_serving random 8192/1024, --flush-cache. GSM8K stop rate 100%.",
+diff -- docs/src/snippets/configs/openbmb/minicpm5-2b-benchmarks.jsx
+@@ -2,7 +2,7 @@
+-// `python3 -m sglang.benchmark.serving`, random 1024/1024, against the exact cell
++// `python3 -m sglang.benchmark.server_traffic`, random 1024/1024, against the exact cell
+@@ -15,7 +15,7 @@
+-// Mean (bench_serving's headline lines) rather than claimed as P50 — same
++// Mean (server_traffic's headline lines) rather than claimed as P50 — same
+diff -- docs/src/snippets/configs/openbmb/minicpm5-2b.jsx
+@@ -97,7 +97,7 @@ export const config = {
+-`python3 -m sglang.benchmark.serving \\
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/openbmb/minicpm-v-4.7-benchmarks.jsx` modified +18/-18; `docs/src/snippets/configs/openbmb/minicpm5-2b-benchmarks.jsx` modified +2/-2; `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` modified +1/-1; `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx` modified +6/-6
+  - runtime: `python/sglang/srt/models/torch_native_llama.py` modified +2/-2; `python/sglang/srt/models/zaya.py` modified +1/-1; `python/sglang/benchmark/serving.py` modified +13/-2915; `python/sglang/benchmark/server_traffic.py` added +2923/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py`, `python/sglang/benchmark/serving.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

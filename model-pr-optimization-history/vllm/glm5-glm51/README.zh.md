@@ -4,41 +4,42 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `benchmarks/attention_benchmarks/configs/mla_sparse_masked_mha_vs_mqa_glm5.yaml` | [#53785](https://github.com/vllm-project/vllm/pull/53785) |
+| `benchmarks/attention_benchmarks/configs/mla_sparse_masked_mha_vs_mqa_glm5.yaml` | 未匹配到收录的 PR |
 | `benchmarks/kernels/benchmark_glm5next_kda_prefill_conv.py` | [#66884](https://github.com/vllm-project/vllm/pull/66884) |
-| `recipes/models/zai-org/GLM-5.1.yaml` | [#65968](https://github.com/vllm-project/vllm/pull/65968) |
+| `recipes/models/zai-org/GLM-5.1.yaml` | 未匹配到收录的 PR |
 | `recipes/models/zai-org/GLM-5.2.yaml` | 未匹配到收录的 PR |
-| `recipes/models/zai-org/GLM-5.3-Flash.yaml` | [#62424](https://github.com/vllm-project/vllm/pull/62424), [#63102](https://github.com/vllm-project/vllm/pull/63102), [#66812](https://github.com/vllm-project/vllm/pull/66812), [#66884](https://github.com/vllm-project/vllm/pull/66884) |
-| `recipes/models/zai-org/GLM-5.3.yaml` | [#62424](https://github.com/vllm-project/vllm/pull/62424) |
-| `recipes/models/zai-org/GLM-5.yaml` | [#65968](https://github.com/vllm-project/vllm/pull/65968) |
-| `rust/src/chat/src/renderer/glm5_next/encoding.rs` | [#62424](https://github.com/vllm-project/vllm/pull/62424), [#68922](https://github.com/vllm-project/vllm/pull/68922), [#70796](https://github.com/vllm-project/vllm/pull/70796) |
-| `rust/src/chat/src/renderer/glm5_next/fixtures/glm_5_3.jinja` | [#62424](https://github.com/vllm-project/vllm/pull/62424) |
-| `rust/src/chat/src/renderer/glm5_next/fixtures/glm_5_3_flash.jinja` | [#62424](https://github.com/vllm-project/vllm/pull/62424) |
-| `rust/src/chat/src/renderer/glm5_next/fixtures/test_cases.json` | [#62424](https://github.com/vllm-project/vllm/pull/62424) |
-| `rust/src/chat/src/renderer/glm5_next/mod.rs` | [#62424](https://github.com/vllm-project/vllm/pull/62424), [#70796](https://github.com/vllm-project/vllm/pull/70796) |
-| `rust/src/chat/src/renderer/glm5_next/tests.rs` | [#62424](https://github.com/vllm-project/vllm/pull/62424), [#68922](https://github.com/vllm-project/vllm/pull/68922), [#70796](https://github.com/vllm-project/vllm/pull/70796) |
+| `recipes/models/zai-org/GLM-5.3-Flash.yaml` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#66812](https://github.com/vllm-project/vllm/pull/66812), [#66884](https://github.com/vllm-project/vllm/pull/66884) |
+| `recipes/models/zai-org/GLM-5.3.yaml` | 未匹配到收录的 PR |
+| `recipes/models/zai-org/GLM-5.yaml` | 未匹配到收录的 PR |
+| `rust/src/chat/src/renderer/glm5_next/encoding.rs` | [#68922](https://github.com/vllm-project/vllm/pull/68922), [#70796](https://github.com/vllm-project/vllm/pull/70796) |
+| `rust/src/chat/src/renderer/glm5_next/fixtures/glm_5_3.jinja` | 未匹配到收录的 PR |
+| `rust/src/chat/src/renderer/glm5_next/fixtures/glm_5_3_flash.jinja` | 未匹配到收录的 PR |
+| `rust/src/chat/src/renderer/glm5_next/fixtures/test_cases.json` | 未匹配到收录的 PR |
+| `rust/src/chat/src/renderer/glm5_next/mod.rs` | [#70796](https://github.com/vllm-project/vllm/pull/70796) |
+| `rust/src/chat/src/renderer/glm5_next/tests.rs` | [#68922](https://github.com/vllm-project/vllm/pull/68922), [#70796](https://github.com/vllm-project/vllm/pull/70796) |
 | `rust/src/chat/tests/grammar_replay/GLM-5.2-FP8.json` | 未匹配到收录的 PR |
 | `rust/src/chat/tests/grammar_replay/GLM-5.2-FP8.txt` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP1-PCP4-DCP4-EP-ROCm.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP1-PCP4-EP-ROCm.yaml` | [#66321](https://github.com/vllm-project/vllm/pull/66321) |
 | `tests/evals/gsm8k/configs/GLM-5.2-MXFP4-TP2-PCP2-EP-ROCm.yaml` | [#66321](https://github.com/vllm-project/vllm/pull/66321) |
 | `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-HiSparse.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP1-PCP4-DCP4-EP.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP1-PCP4-EP.yaml` | [#51015](https://github.com/vllm-project/vllm/pull/51015), [#66616](https://github.com/vllm-project/vllm/pull/66616) |
+| `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP1-PCP4-EP.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/GLM-5.2-NVFP4-TP2-PCP2-EP.yaml` | 未匹配到收录的 PR |
-| `tests/models/glm5next/__init__.py` | [#55736](https://github.com/vllm-project/vllm/pull/55736) |
-| `tests/models/glm5next/test_epd_metadata.py` | [#64071](https://github.com/vllm-project/vllm/pull/64071), [#67237](https://github.com/vllm-project/vllm/pull/67237) |
-| `tests/models/glm5next/test_kda_conv_weight_refit.py` | [#56327](https://github.com/vllm-project/vllm/pull/56327), [#60991](https://github.com/vllm-project/vllm/pull/60991), [#63544](https://github.com/vllm-project/vllm/pull/63544) |
+| `tests/models/glm5next/__init__.py` | 未匹配到收录的 PR |
+| `tests/models/glm5next/test_epd_metadata.py` | [#67237](https://github.com/vllm-project/vllm/pull/67237) |
+| `tests/models/glm5next/test_kda_conv_weight_refit.py` | [#56327](https://github.com/vllm-project/vllm/pull/56327), [#63544](https://github.com/vllm-project/vllm/pull/63544) |
 | `tests/models/glm5next/test_kda_flashinfer.py` | [#63544](https://github.com/vllm-project/vllm/pull/63544) |
 | `tests/models/glm5next/test_kda_o_norm.py` | [#66219](https://github.com/vllm-project/vllm/pull/66219) |
 | `tests/models/glm5next/test_kda_prefill_conv.py` | [#66884](https://github.com/vllm-project/vllm/pull/66884) |
-| `tests/models/glm5next/test_kda_recurrent.py` | [#55736](https://github.com/vllm-project/vllm/pull/55736), [#56960](https://github.com/vllm-project/vllm/pull/56960), [#56974](https://github.com/vllm-project/vllm/pull/56974), [#57979](https://github.com/vllm-project/vllm/pull/57979), [#60991](https://github.com/vllm-project/vllm/pull/60991), [#63544](https://github.com/vllm-project/vllm/pull/63544), [#66884](https://github.com/vllm-project/vllm/pull/66884) |
-| `tests/models/glm5next/test_kda_state_dtype.py` | [#59147](https://github.com/vllm-project/vllm/pull/59147) |
-| `tests/models/glm5next/test_mega_moe.py` | [#60895](https://github.com/vllm-project/vllm/pull/60895), [#66812](https://github.com/vllm-project/vllm/pull/66812), [#67040](https://github.com/vllm-project/vllm/pull/67040) |
+| `tests/models/glm5next/test_kda_recurrent.py` | [#63544](https://github.com/vllm-project/vllm/pull/63544), [#66884](https://github.com/vllm-project/vllm/pull/66884) |
+| `tests/models/glm5next/test_kda_state_dtype.py` | 未匹配到收录的 PR |
+| `tests/models/glm5next/test_mega_moe.py` | [#66812](https://github.com/vllm-project/vllm/pull/66812), [#67040](https://github.com/vllm-project/vllm/pull/67040) |
 | `tests/models/glm5next/test_online_quantization.py` | [#64373](https://github.com/vllm-project/vllm/pull/64373) |
-| `tests/models/glm5next/test_sequence_parallel.py` | [#57387](https://github.com/vllm-project/vllm/pull/57387), [#58061](https://github.com/vllm-project/vllm/pull/58061) |
-| `tests/models/glm5next/test_sparse_indexer_topk_dispatch.py` | [#57327](https://github.com/vllm-project/vllm/pull/57327), [#57546](https://github.com/vllm-project/vllm/pull/57546), [#58167](https://github.com/vllm-project/vllm/pull/58167) |
+| `tests/models/glm5next/test_sequence_parallel.py` | 未匹配到收录的 PR |
+| `tests/models/glm5next/test_sparse_indexer_topk_dispatch.py` | 未匹配到收录的 PR |
 | `tests/models/glm5next/test_specialized_decode_all_reduce_norm.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
-| `tests/models/glm5next/test_specialized_decode_ar_mhc.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#69001](https://github.com/vllm-project/vllm/pull/69001), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
+| `tests/models/glm5next/test_specialized_decode_ar_mhc.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#69001](https://github.com/vllm-project/vllm/pull/69001), [#70003](https://github.com/vllm-project/vllm/pull/70003), [#72496](https://github.com/vllm-project/vllm/pull/72496), [#73101](https://github.com/vllm-project/vllm/pull/73101) |
 | `tests/models/glm5next/test_specialized_decode_dense_mlp.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
 | `tests/models/glm5next/test_specialized_decode_dsa_attention.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
 | `tests/models/glm5next/test_specialized_decode_indexer.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
@@ -48,50 +49,49 @@
 | `tests/models/glm5next/test_specialized_decode_mega_moe.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102) |
 | `tests/models/glm5next/test_specialized_decode_shared_expert.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
 | `tests/models/glm5next/tp4.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102) |
-| `tests/models/multimodal/processing/test_glm5next.py` | [#55389](https://github.com/vllm-project/vllm/pull/55389), [#55647](https://github.com/vllm-project/vllm/pull/55647), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#59565](https://github.com/vllm-project/vllm/pull/59565), [#64071](https://github.com/vllm-project/vllm/pull/64071), [#64644](https://github.com/vllm-project/vllm/pull/64644), [#67237](https://github.com/vllm-project/vllm/pull/67237) |
-| `tests/v1/attention/test_glm5next_indexer_block_sizes.py` | [#57169](https://github.com/vllm-project/vllm/pull/57169) |
-| `tests/v1/attention/test_rocm_glm5next_sparse.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#55239](https://github.com/vllm-project/vllm/pull/55239), [#57169](https://github.com/vllm-project/vllm/pull/57169), [#58008](https://github.com/vllm-project/vllm/pull/58008) |
-| `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` | [#49791](https://github.com/vllm-project/vllm/pull/49791), [#62843](https://github.com/vllm-project/vllm/pull/62843), [#64481](https://github.com/vllm-project/vllm/pull/64481), [#65706](https://github.com/vllm-project/vllm/pull/65706) |
-| `vllm/models/glm5next/__init__.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#56176](https://github.com/vllm-project/vllm/pull/56176) |
-| `vllm/models/glm5next/amd/__init__.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906) |
-| `vllm/models/glm5next/amd/ops/__init__.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906) |
-| `vllm/models/glm5next/amd/ops/kpool_compress.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#55214](https://github.com/vllm-project/vllm/pull/55214), [#58454](https://github.com/vllm-project/vllm/pull/58454), [#60919](https://github.com/vllm-project/vllm/pull/60919), [#61243](https://github.com/vllm-project/vllm/pull/61243), [#63910](https://github.com/vllm-project/vllm/pull/63910) |
-| `vllm/models/glm5next/amd/ops/third_party/__init__.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906) |
-| `vllm/models/glm5next/amd/ops/third_party/kda/__init__.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906) |
-| `vllm/models/glm5next/amd/ops/third_party/kda/fused_recurrent.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#57979](https://github.com/vllm-project/vllm/pull/57979) |
-| `vllm/models/glm5next/amd/ops/third_party/kda/kernels.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#57979](https://github.com/vllm-project/vllm/pull/57979) |
-| `vllm/models/glm5next/amd/sparse_indexer.py` | [#55358](https://github.com/vllm-project/vllm/pull/55358), [#57425](https://github.com/vllm-project/vllm/pull/57425), [#57701](https://github.com/vllm-project/vllm/pull/57701), [#58167](https://github.com/vllm-project/vllm/pull/58167), [#59211](https://github.com/vllm-project/vllm/pull/59211), [#60753](https://github.com/vllm-project/vllm/pull/60753), [#60919](https://github.com/vllm-project/vllm/pull/60919), [#63910](https://github.com/vllm-project/vllm/pull/63910) |
-| `vllm/models/glm5next/common/__init__.py` | [#56176](https://github.com/vllm-project/vllm/pull/56176) |
-| `vllm/models/glm5next/common/attention.py` | [#55222](https://github.com/vllm-project/vllm/pull/55222), [#55358](https://github.com/vllm-project/vllm/pull/55358), [#56176](https://github.com/vllm-project/vllm/pull/56176), [#56327](https://github.com/vllm-project/vllm/pull/56327), [#57169](https://github.com/vllm-project/vllm/pull/57169), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#57701](https://github.com/vllm-project/vllm/pull/57701), [#58454](https://github.com/vllm-project/vllm/pull/58454), [#59211](https://github.com/vllm-project/vllm/pull/59211) |
-| `vllm/models/glm5next/common/kda.py` | [#56176](https://github.com/vllm-project/vllm/pull/56176), [#56960](https://github.com/vllm-project/vllm/pull/56960), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#59147](https://github.com/vllm-project/vllm/pull/59147), [#60919](https://github.com/vllm-project/vllm/pull/60919), [#60991](https://github.com/vllm-project/vllm/pull/60991), [#61614](https://github.com/vllm-project/vllm/pull/61614), [#63544](https://github.com/vllm-project/vllm/pull/63544), [#64373](https://github.com/vllm-project/vllm/pull/64373), [#66219](https://github.com/vllm-project/vllm/pull/66219), [#66884](https://github.com/vllm-project/vllm/pull/66884) |
-| `vllm/models/glm5next/common/model.py` | [#55389](https://github.com/vllm-project/vllm/pull/55389), [#56176](https://github.com/vllm-project/vllm/pull/56176), [#56327](https://github.com/vllm-project/vllm/pull/56327), [#56983](https://github.com/vllm-project/vllm/pull/56983), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#58061](https://github.com/vllm-project/vllm/pull/58061), [#59147](https://github.com/vllm-project/vllm/pull/59147), [#59221](https://github.com/vllm-project/vllm/pull/59221), [#60763](https://github.com/vllm-project/vllm/pull/60763), [#60895](https://github.com/vllm-project/vllm/pull/60895), [#60991](https://github.com/vllm-project/vllm/pull/60991), [#63102](https://github.com/vllm-project/vllm/pull/63102), ... (17 total) |
-| `vllm/models/glm5next/common/mtp.py` | [#56176](https://github.com/vllm-project/vllm/pull/56176), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#59221](https://github.com/vllm-project/vllm/pull/59221), [#60895](https://github.com/vllm-project/vllm/pull/60895), [#63102](https://github.com/vllm-project/vllm/pull/63102), [#69001](https://github.com/vllm-project/vllm/pull/69001), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
-| `vllm/models/glm5next/common/multimodal.py` | [#55389](https://github.com/vllm-project/vllm/pull/55389), [#55647](https://github.com/vllm-project/vllm/pull/55647), [#56176](https://github.com/vllm-project/vllm/pull/56176), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#59126](https://github.com/vllm-project/vllm/pull/59126), [#59565](https://github.com/vllm-project/vllm/pull/59565), [#64071](https://github.com/vllm-project/vllm/pull/64071), [#65778](https://github.com/vllm-project/vllm/pull/65778), [#67194](https://github.com/vllm-project/vllm/pull/67194), [#67235](https://github.com/vllm-project/vllm/pull/67235), [#67237](https://github.com/vllm-project/vllm/pull/67237) |
-| `vllm/models/glm5next/common/sparse_indexer.py` | [#55358](https://github.com/vllm-project/vllm/pull/55358), [#60229](https://github.com/vllm-project/vllm/pull/60229) |
-| `vllm/models/glm5next/nvidia/__init__.py` | [#55214](https://github.com/vllm-project/vllm/pull/55214) |
-| `vllm/models/glm5next/nvidia/mega_moe.py` | [#60895](https://github.com/vllm-project/vllm/pull/60895), [#66812](https://github.com/vllm-project/vllm/pull/66812), [#67040](https://github.com/vllm-project/vllm/pull/67040) |
+| `tests/models/multimodal/processing/test_glm5next.py` | [#67237](https://github.com/vllm-project/vllm/pull/67237) |
+| `tests/v1/attention/test_glm5next_indexer_block_sizes.py` | 未匹配到收录的 PR |
+| `tests/v1/attention/test_rocm_glm5next_sparse.py` | 未匹配到收录的 PR |
+| `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` | [#65706](https://github.com/vllm-project/vllm/pull/65706) |
+| `vllm/models/glm5next/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/glm5next/amd/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/glm5next/amd/ops/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/glm5next/amd/ops/kpool_compress.py` | [#61243](https://github.com/vllm-project/vllm/pull/61243), [#63910](https://github.com/vllm-project/vllm/pull/63910) |
+| `vllm/models/glm5next/amd/ops/third_party/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/glm5next/amd/ops/third_party/kda/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/glm5next/amd/ops/third_party/kda/fused_recurrent.py` | 未匹配到收录的 PR |
+| `vllm/models/glm5next/amd/ops/third_party/kda/kernels.py` | 未匹配到收录的 PR |
+| `vllm/models/glm5next/amd/sparse_indexer.py` | [#63910](https://github.com/vllm-project/vllm/pull/63910) |
+| `vllm/models/glm5next/common/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/glm5next/common/attention.py` | [#56327](https://github.com/vllm-project/vllm/pull/56327) |
+| `vllm/models/glm5next/common/kda.py` | [#63544](https://github.com/vllm-project/vllm/pull/63544), [#64373](https://github.com/vllm-project/vllm/pull/64373), [#66219](https://github.com/vllm-project/vllm/pull/66219), [#66884](https://github.com/vllm-project/vllm/pull/66884) |
+| `vllm/models/glm5next/common/model.py` | [#56327](https://github.com/vllm-project/vllm/pull/56327), [#63102](https://github.com/vllm-project/vllm/pull/63102), [#64373](https://github.com/vllm-project/vllm/pull/64373), [#65521](https://github.com/vllm-project/vllm/pull/65521), [#66812](https://github.com/vllm-project/vllm/pull/66812), [#67040](https://github.com/vllm-project/vllm/pull/67040), [#67237](https://github.com/vllm-project/vllm/pull/67237) |
+| `vllm/models/glm5next/common/mtp.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#69001](https://github.com/vllm-project/vllm/pull/69001), [#70003](https://github.com/vllm-project/vllm/pull/70003) |
+| `vllm/models/glm5next/common/multimodal.py` | [#67194](https://github.com/vllm-project/vllm/pull/67194), [#67235](https://github.com/vllm-project/vllm/pull/67235), [#67237](https://github.com/vllm-project/vllm/pull/67237) |
+| `vllm/models/glm5next/common/sparse_indexer.py` | 未匹配到收录的 PR |
+| `vllm/models/glm5next/nvidia/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/glm5next/nvidia/mega_moe.py` | [#66812](https://github.com/vllm-project/vllm/pull/66812), [#67040](https://github.com/vllm-project/vllm/pull/67040) |
 | `vllm/models/glm5next/nvidia/model_state.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102) |
-| `vllm/models/glm5next/nvidia/ops/__init__.py` | [#55214](https://github.com/vllm-project/vllm/pull/55214) |
-| `vllm/models/glm5next/nvidia/ops/fused_eh_norm.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906) |
+| `vllm/models/glm5next/nvidia/ops/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/glm5next/nvidia/ops/fused_eh_norm.py` | 未匹配到收录的 PR |
 | `vllm/models/glm5next/nvidia/ops/kda_prefill_conv.py` | [#66884](https://github.com/vllm-project/vllm/pull/66884) |
-| `vllm/models/glm5next/nvidia/ops/kpool_compress.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#55214](https://github.com/vllm-project/vllm/pull/55214), [#57169](https://github.com/vllm-project/vllm/pull/57169), [#57477](https://github.com/vllm-project/vllm/pull/57477), [#58454](https://github.com/vllm-project/vllm/pull/58454), [#61243](https://github.com/vllm-project/vllm/pull/61243), [#63102](https://github.com/vllm-project/vllm/pull/63102) |
-| `vllm/models/glm5next/nvidia/ops/third_party/__init__.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906) |
-| `vllm/models/glm5next/nvidia/ops/third_party/kda/__init__.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906) |
-| `vllm/models/glm5next/nvidia/ops/third_party/kda/fused_recurrent.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#55736](https://github.com/vllm-project/vllm/pull/55736), [#56974](https://github.com/vllm-project/vllm/pull/56974) |
-| `vllm/models/glm5next/nvidia/ops/third_party/kda/kernels.py` | [#53906](https://github.com/vllm-project/vllm/pull/53906), [#55736](https://github.com/vllm-project/vllm/pull/55736), [#56974](https://github.com/vllm-project/vllm/pull/56974) |
-| `vllm/models/glm5next/nvidia/sparse_indexer.py` | [#54951](https://github.com/vllm-project/vllm/pull/54951), [#55270](https://github.com/vllm-project/vllm/pull/55270), [#55358](https://github.com/vllm-project/vllm/pull/55358), [#57327](https://github.com/vllm-project/vllm/pull/57327), [#57546](https://github.com/vllm-project/vllm/pull/57546), [#57701](https://github.com/vllm-project/vllm/pull/57701), [#59211](https://github.com/vllm-project/vllm/pull/59211), [#60032](https://github.com/vllm-project/vllm/pull/60032), [#63102](https://github.com/vllm-project/vllm/pull/63102) |
+| `vllm/models/glm5next/nvidia/ops/kpool_compress.py` | [#61243](https://github.com/vllm-project/vllm/pull/61243), [#63102](https://github.com/vllm-project/vllm/pull/63102) |
+| `vllm/models/glm5next/nvidia/ops/third_party/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/glm5next/nvidia/ops/third_party/kda/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/glm5next/nvidia/ops/third_party/kda/fused_recurrent.py` | 未匹配到收录的 PR |
+| `vllm/models/glm5next/nvidia/ops/third_party/kda/kernels.py` | 未匹配到收录的 PR |
+| `vllm/models/glm5next/nvidia/sparse_indexer.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102) |
 | `vllm/models/glm5next/nvidia/specialized_decode/__init__.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102) |
-| `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#69001](https://github.com/vllm-project/vllm/pull/69001) |
+| `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102), [#69001](https://github.com/vllm-project/vllm/pull/69001), [#72496](https://github.com/vllm-project/vllm/pull/72496) |
 | `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_norm.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102) |
-| `vllm/models/glm5next/nvidia/specialized_decode/cutedsl/__init__.py` | [#63102](https://github.com/vllm-project/vllm/pull/63102) |
-| ... | 25 more files omitted from table; all were used for git tracing. |
+| ... | 27 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 72
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 72
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 24
+- 原文档显式引用补充 PR 数: 50
+- 当前文档总 PR 数: 74
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -171,6 +171,8 @@
 | 2026-11-25 | [#66884](https://github.com/vllm-project/vllm/pull/66884) | merged | [Perf][GLM-5.3-Flash] KDA: planar short conv for chunked prefill on SM10x | `vllm/models/glm5next/nvidia/ops/kda_prefill_conv.py`, `tests/models/glm5next/test_kda_prefill_conv.py`, `vllm/models/glm5next/common/kda.py` |
 | 2026-12-01 | [#70796](https://github.com/vllm-project/vllm/pull/70796) | merged | [Rust Frontend] Share one special-token prompt writer between GLM-5 and DeepSeek | `rust/src/chat/src/renderer/glm5_next/encoding.rs`, `rust/src/chat/src/renderer/glm5_next/mod.rs`, `rust/src/chat/src/renderer/glm5_next/tests.rs` |
 | 2026-12-02 | [#70003](https://github.com/vllm-project/vllm/pull/70003) | merged | [Perf][GLM-5.3-Flash] Enable full specialized decode on Hopper, 11.8%~12.0% E2E Throughput Improvement | `tests/models/glm5next/test_specialized_decode_ar_mhc.py`, `vllm/models/glm5next/nvidia/specialized_decode/policy.py`, `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` |
+| 2026-12-08 | [#72496](https://github.com/vllm-project/vllm/pull/72496) | merged | [GLM 5.3 Flash Perf] Support hopper tp8 latency specialized kernel, 30% E2E Throughput Improvement | `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py`, `tests/models/glm5next/test_specialized_decode_ar_mhc.py`, `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` |
+| 2026-12-12 | [#73101](https://github.com/vllm-project/vllm/pull/73101) | merged | [Perf][GLM-5.3-Flash] Use grouped CuTeDSL MoE for Hopper specialized decode, 4.2% E2E Throughput Improvement | `vllm/models/glm5next/nvidia/specialized_decode/cutedsl/hopper_grouped_moe.py`, `vllm/models/glm5next/nvidia/specialized_decode/moe.py`, `vllm/models/glm5next/nvidia/specialized_decode/triton_moe.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2618,6 +2620,88 @@ diff -- vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py
   - tests: `tests/models/glm5next/test_specialized_decode_ar_mhc.py` modified +91/-31; `tests/models/glm5next/test_specialized_decode_dsa_attention.py` modified +21/-12
   - runtime: `vllm/models/glm5next/nvidia/specialized_decode/policy.py` modified +110/-3; `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` modified +18/-85; `vllm/models/glm5next/nvidia/specialized_decode/triton_moe.py` added +101/-0; `vllm/models/glm5next/nvidia/specialized_decode/runtime/decode.py` modified +44/-27; `vllm/models/glm5next/nvidia/specialized_decode/dsa_attention.py` modified +40/-20; `vllm/model_executor/layers/fused_moe/experts/triton_moe.py` modified +19/-12
 - 验证与风险: 选中的变更文件包含测试 `tests/models/glm5next/test_specialized_decode_ar_mhc.py`, `tests/models/glm5next/test_specialized_decode_dsa_attention.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #72496 - [GLM 5.3 Flash Perf] Support hopper tp8 latency specialized kernel, 30% E2E Throughput Improvement
+
+- 链接: https://github.com/vllm-project/vllm/pull/72496
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/glm5next/test_specialized_decode_ar_mhc.py`, `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py`, `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py`；关联提交 `61d671c25690`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+66/-33，可读 patch 205 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py` modified +60/-30 (90 lines); hunks: -7,7 +7,7; -162,13 +162,15 @@ def __init__(; symbols: __init__, _block_reduce_to_cluster, _load_partials, _reset_partials，涉及 `__init__, _block_reduce_to_cluster, _load_partials`；`tests/models/glm5next/test_specialized_decode_ar_mhc.py` modified +3/-2 (5 lines); hunks: -275,7 +275,8 @@ def hopper_model_config(tmp_path):; -292,7 +293,7 @@ def test_hopper_default_dispatch(hopper_model_config, mode):; symbols: hopper_model_config, test_hopper_default_dispatch，涉及 `hopper_model_config, test_hopper_default_dispatch`；`vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` modified +3/-1 (4 lines); hunks: -87,6 +87,7 @@ def _unsupported_deployment(vllm_config) -> list[str]:; -100,6 +101,7 @@ def _unsupported_deployment(vllm_config) -> list[str]:; symbols: _unsupported_deployment，涉及 `_unsupported_deployment`。
+- 代码 diff 细节:
+  - `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py` modified +60/-30 (90 lines); hunks: -7,7 +7,7; -162,13 +162,15 @@ def __init__(; symbols: __init__, _block_reduce_to_cluster, _load_partials, _reset_partials
+  - `tests/models/glm5next/test_specialized_decode_ar_mhc.py` modified +3/-2 (5 lines); hunks: -275,7 +275,8 @@ def hopper_model_config(tmp_path):; -292,7 +293,7 @@ def test_hopper_default_dispatch(hopper_model_config, mode):; symbols: hopper_model_config, test_hopper_default_dispatch
+  - `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` modified +3/-1 (4 lines); hunks: -87,6 +87,7 @@ def _unsupported_deployment(vllm_config) -> list[str]:; -100,6 +101,7 @@ def _unsupported_deployment(vllm_config) -> list[str]:; symbols: _unsupported_deployment
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py
+@@ -7,7 +7,7 @@
+-   four-lane group reads rank `r`) and sums them,
++   four-lane group reads ranks `r, r + 4, ...`) and sums them,
+@@ -162,13 +162,15 @@ def __init__(
+-        if tp != HC:
+-            raise ValueError("one rank lane per hc stream: tp must be 4")
++        if tp not in (HC, 2 * HC):
+diff -- tests/models/glm5next/test_specialized_decode_ar_mhc.py
+@@ -275,7 +275,8 @@ def hopper_model_config(tmp_path):
+-def test_hopper_default_dispatch(hopper_model_config, mode):
++@pytest.mark.parametrize("tp", [4, 8])
++def test_hopper_default_dispatch(hopper_model_config, mode, tp):
+@@ -292,7 +293,7 @@ def test_hopper_default_dispatch(hopper_model_config, mode):
+-        tensor_parallel_size=4,
++        tensor_parallel_size=tp,
+diff -- vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py
+@@ -87,6 +87,7 @@ def _unsupported_deployment(vllm_config) -> list[str]:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/glm5next/nvidia/specialized_decode/all_reduce_mhc.py` modified +60/-30; `vllm/models/glm5next/nvidia/specialized_decode/runtime/__init__.py` modified +3/-1
+  - tests: `tests/models/glm5next/test_specialized_decode_ar_mhc.py` modified +3/-2
+- 验证与风险: 选中的变更文件包含测试 `tests/models/glm5next/test_specialized_decode_ar_mhc.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #73101 - [Perf][GLM-5.3-Flash] Use grouped CuTeDSL MoE for Hopper specialized decode, 4.2% E2E Throughput Improvement
+
+- 链接: https://github.com/vllm-project/vllm/pull/73101
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/glm5next/test_specialized_decode_ar_mhc.py`, `vllm/models/glm5next/nvidia/specialized_decode/cutedsl/hopper_grouped_moe.py`, `vllm/models/glm5next/nvidia/specialized_decode/cutedsl/host.py`, `vllm/models/glm5next/nvidia/specialized_decode/grouped_moe.py`, `vllm/models/glm5next/nvidia/specialized_decode/moe.py` 等 8 个文件；关联提交 `192e23a6ce8e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 11 个文件，+705/-143，可读 patch 994 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/glm5next/nvidia/specialized_decode/cutedsl/hopper_grouped_moe.py` added +522/-0 (522 lines); hunks: -0,0 +1,522; symbols: _load_weight, _stage_weights, _quantize_row, _GroupedMoe，涉及 `_load_weight, _stage_weights, _quantize_row`；`vllm/models/glm5next/nvidia/specialized_decode/moe.py` added +115/-0 (115 lines); hunks: -0,0 +1,115; symbols: build_moe, _weights_supported, _build_layer, run，涉及 `build_moe, _weights_supported, _build_layer`；`vllm/models/glm5next/nvidia/specialized_decode/triton_moe.py` removed +0/-101 (101 lines); hunks: -1,101 +0,0; symbols: build_triton_moe, _build_layer, run，涉及 `build_triton_moe, _build_layer, run`；`vllm/models/glm5next/nvidia/specialized_decode/runtime/decode.py` modified +16/-11 (27 lines); hunks: -106,14 +106,16 @@ class LayerStages:; -336,11 +338,14 @@ def mlp(self, layer, x, moe_policy_tokens: int | None = No...; symbols: LayerStages, _build_moe, _prepare_router, mlp，涉及 `LayerStages, _build_moe, _prepare_router`。
+- 代码 diff 细节:
+  - `vllm/models/glm5next/nvidia/specialized_decode/cutedsl/hopper_grouped_moe.py` added +522/-0 (522 lines); hunks: -0,0 +1,522; symbols: _load_weight, _stage_weights, _quantize_row, _GroupedMoe
+  - `vllm/models/glm5next/nvidia/specialized_decode/moe.py` added +115/-0 (115 lines); hunks: -0,0 +1,115; symbols: build_moe, _weights_supported, _build_layer, run
+  - `vllm/models/glm5next/nvidia/specialized_decode/triton_moe.py` removed +0/-101 (101 lines); hunks: -1,101 +0,0; symbols: build_triton_moe, _build_layer, run
+  - `vllm/models/glm5next/nvidia/specialized_decode/runtime/decode.py` modified +16/-11 (27 lines); hunks: -106,14 +106,16 @@ class LayerStages:; -336,11 +338,14 @@ def mlp(self, layer, x, moe_policy_tokens: int | None = No...; symbols: LayerStages, _build_moe, _prepare_router, mlp
+  - `tests/models/glm5next/test_specialized_decode_ar_mhc.py` modified +15/-3 (18 lines); hunks: -273,7 +273,15 @@ def hopper_model_config(tmp_path):; -289,7 +297,9 @@ def test_hopper_default_dispatch(hopper_model_config, mode,...; symbols: hopper_model_config, test_hopper_default_dispatch
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/glm5next/nvidia/specialized_decode/cutedsl/hopper_grouped_moe.py
+@@ -0,0 +1,522 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""SM90 block-FP8 expert groups, including the shared expert."""
++from functools import cache
++import cuda.bindings.driver as cuda
++import cutlass
+diff -- vllm/models/glm5next/nvidia/specialized_decode/moe.py
+@@ -0,0 +1,115 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""Block-FP8 MoE stages with finalize fused into the decode boundary."""
++import torch
++from vllm.logger import init_logger
++from vllm.model_executor.layers.fused_moe.activation import MoEActivation
+diff -- vllm/models/glm5next/nvidia/specialized_decode/triton_moe.py
+@@ -1,101 +0,0 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/glm5next/nvidia/specialized_decode/cutedsl/hopper_grouped_moe.py` added +522/-0; `vllm/models/glm5next/nvidia/specialized_decode/moe.py` added +115/-0; `vllm/models/glm5next/nvidia/specialized_decode/triton_moe.py` removed +0/-101; `vllm/models/glm5next/nvidia/specialized_decode/runtime/decode.py` modified +16/-11; `vllm/models/glm5next/nvidia/specialized_decode/cutedsl/host.py` modified +10/-4; `vllm/models/glm5next/nvidia/specialized_decode/policy.py` modified +8/-5
+  - tests: `tests/models/glm5next/test_specialized_decode_ar_mhc.py` modified +15/-3
+- 验证与风险: 选中的变更文件包含测试 `tests/models/glm5next/test_specialized_decode_ar_mhc.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

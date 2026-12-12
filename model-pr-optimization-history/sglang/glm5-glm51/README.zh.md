@@ -5,13 +5,13 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `docs/cookbook/autoregressive/GLM/GLM-5.1.mdx` | [#45655](https://github.com/sgl-project/sglang/pull/45655) |
-| `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` | [#31554](https://github.com/sgl-project/sglang/pull/31554), [#34379](https://github.com/sgl-project/sglang/pull/34379), [#35368](https://github.com/sgl-project/sglang/pull/35368), [#36440](https://github.com/sgl-project/sglang/pull/36440), [#39106](https://github.com/sgl-project/sglang/pull/39106), [#39230](https://github.com/sgl-project/sglang/pull/39230), [#39406](https://github.com/sgl-project/sglang/pull/39406), [#40148](https://github.com/sgl-project/sglang/pull/40148), [#40570](https://github.com/sgl-project/sglang/pull/40570), [#41597](https://github.com/sgl-project/sglang/pull/41597), [#42167](https://github.com/sgl-project/sglang/pull/42167), [#42278](https://github.com/sgl-project/sglang/pull/42278), ... (20 total) |
+| `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` | [#31554](https://github.com/sgl-project/sglang/pull/31554), [#34379](https://github.com/sgl-project/sglang/pull/34379), [#35368](https://github.com/sgl-project/sglang/pull/35368), [#36440](https://github.com/sgl-project/sglang/pull/36440), [#39106](https://github.com/sgl-project/sglang/pull/39106), [#39230](https://github.com/sgl-project/sglang/pull/39230), [#39406](https://github.com/sgl-project/sglang/pull/39406), [#40148](https://github.com/sgl-project/sglang/pull/40148), [#40570](https://github.com/sgl-project/sglang/pull/40570), [#41597](https://github.com/sgl-project/sglang/pull/41597), [#42167](https://github.com/sgl-project/sglang/pull/42167), [#42278](https://github.com/sgl-project/sglang/pull/42278), ... (21 total) |
 | `docs/cookbook/autoregressive/GLM/GLM-5.3-Flash.mdx` | [#36440](https://github.com/sgl-project/sglang/pull/36440), [#36519](https://github.com/sgl-project/sglang/pull/36519), [#36544](https://github.com/sgl-project/sglang/pull/36544), [#36608](https://github.com/sgl-project/sglang/pull/36608), [#36660](https://github.com/sgl-project/sglang/pull/36660), [#36719](https://github.com/sgl-project/sglang/pull/36719), [#36740](https://github.com/sgl-project/sglang/pull/36740), [#37109](https://github.com/sgl-project/sglang/pull/37109), [#37380](https://github.com/sgl-project/sglang/pull/37380), [#38522](https://github.com/sgl-project/sglang/pull/38522), [#39213](https://github.com/sgl-project/sglang/pull/39213), [#39273](https://github.com/sgl-project/sglang/pull/39273), ... (24 total) |
 | `docs/cookbook/autoregressive/GLM/GLM-5.3.mdx` | [#36827](https://github.com/sgl-project/sglang/pull/36827), [#37392](https://github.com/sgl-project/sglang/pull/37392), [#40497](https://github.com/sgl-project/sglang/pull/40497), [#45513](https://github.com/sgl-project/sglang/pull/45513), [#46662](https://github.com/sgl-project/sglang/pull/46662), [#46825](https://github.com/sgl-project/sglang/pull/46825), [#50678](https://github.com/sgl-project/sglang/pull/50678), [#53486](https://github.com/sgl-project/sglang/pull/53486), [#54225](https://github.com/sgl-project/sglang/pull/54225), [#54483](https://github.com/sgl-project/sglang/pull/54483) |
 | `docs/cookbook/autoregressive/GLM/GLM-5.mdx` | 未匹配到收录的 PR |
-| `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` | [#42726](https://github.com/sgl-project/sglang/pull/42726), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#43799](https://github.com/sgl-project/sglang/pull/43799), [#43983](https://github.com/sgl-project/sglang/pull/43983), [#44065](https://github.com/sgl-project/sglang/pull/44065), [#45513](https://github.com/sgl-project/sglang/pull/45513), [#55065](https://github.com/sgl-project/sglang/pull/55065), [#55336](https://github.com/sgl-project/sglang/pull/55336) |
-| `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx` | [#55065](https://github.com/sgl-project/sglang/pull/55065), [#55336](https://github.com/sgl-project/sglang/pull/55336) |
-| `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` | [#45513](https://github.com/sgl-project/sglang/pull/45513), [#55065](https://github.com/sgl-project/sglang/pull/55065), [#55336](https://github.com/sgl-project/sglang/pull/55336) |
+| `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` | [#42726](https://github.com/sgl-project/sglang/pull/42726), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#43799](https://github.com/sgl-project/sglang/pull/43799), [#43983](https://github.com/sgl-project/sglang/pull/43983), [#44065](https://github.com/sgl-project/sglang/pull/44065), [#45513](https://github.com/sgl-project/sglang/pull/45513), [#55065](https://github.com/sgl-project/sglang/pull/55065), [#55336](https://github.com/sgl-project/sglang/pull/55336), [#56356](https://github.com/sgl-project/sglang/pull/56356), [#57304](https://github.com/sgl-project/sglang/pull/57304) |
+| `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx` | [#55065](https://github.com/sgl-project/sglang/pull/55065), [#55336](https://github.com/sgl-project/sglang/pull/55336), [#56356](https://github.com/sgl-project/sglang/pull/56356), [#57304](https://github.com/sgl-project/sglang/pull/57304) |
+| `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` | [#45513](https://github.com/sgl-project/sglang/pull/45513), [#55065](https://github.com/sgl-project/sglang/pull/55065), [#55336](https://github.com/sgl-project/sglang/pull/55336), [#56356](https://github.com/sgl-project/sglang/pull/56356), [#57304](https://github.com/sgl-project/sglang/pull/57304) |
 | `docs/src/snippets/autoregressive/glm-5-deployment.jsx` | 未匹配到收录的 PR |
 | `docs/src/snippets/autoregressive/glm-51-deployment.jsx` | 未匹配到收录的 PR |
 | `docs/src/snippets/configs/zai-org/glm-5.1-ascend.jsx` | [#45655](https://github.com/sgl-project/sglang/pull/45655) |
@@ -38,7 +38,7 @@
 | `python/sglang/srt/configs/glm5_next.py` | [#36507](https://github.com/sgl-project/sglang/pull/36507), [#42044](https://github.com/sgl-project/sglang/pull/42044), [#44093](https://github.com/sgl-project/sglang/pull/44093), [#44098](https://github.com/sgl-project/sglang/pull/44098) |
 | `python/sglang/srt/hardware_backend/npu/modules/glm5_next_processor.py` | [#43305](https://github.com/sgl-project/sglang/pull/43305) |
 | `python/sglang/srt/hf_transformers/common.py` | [#53518](https://github.com/sgl-project/sglang/pull/53518) |
-| `python/sglang/srt/models/glm5_next.py` | [#36507](https://github.com/sgl-project/sglang/pull/36507), [#38546](https://github.com/sgl-project/sglang/pull/38546), [#38621](https://github.com/sgl-project/sglang/pull/38621), [#39200](https://github.com/sgl-project/sglang/pull/39200), [#39273](https://github.com/sgl-project/sglang/pull/39273), [#39688](https://github.com/sgl-project/sglang/pull/39688), [#39720](https://github.com/sgl-project/sglang/pull/39720), [#40466](https://github.com/sgl-project/sglang/pull/40466), [#41161](https://github.com/sgl-project/sglang/pull/41161), [#41198](https://github.com/sgl-project/sglang/pull/41198), [#41870](https://github.com/sgl-project/sglang/pull/41870), [#42044](https://github.com/sgl-project/sglang/pull/42044), ... (20 total) |
+| `python/sglang/srt/models/glm5_next.py` | [#36507](https://github.com/sgl-project/sglang/pull/36507), [#38546](https://github.com/sgl-project/sglang/pull/38546), [#38621](https://github.com/sgl-project/sglang/pull/38621), [#39200](https://github.com/sgl-project/sglang/pull/39200), [#39273](https://github.com/sgl-project/sglang/pull/39273), [#39688](https://github.com/sgl-project/sglang/pull/39688), [#39720](https://github.com/sgl-project/sglang/pull/39720), [#40466](https://github.com/sgl-project/sglang/pull/40466), [#41161](https://github.com/sgl-project/sglang/pull/41161), [#41198](https://github.com/sgl-project/sglang/pull/41198), [#41870](https://github.com/sgl-project/sglang/pull/41870), [#42044](https://github.com/sgl-project/sglang/pull/42044), ... (21 total) |
 | `python/sglang/srt/models/glm5_next_nextn.py` | [#36507](https://github.com/sgl-project/sglang/pull/36507), [#39779](https://github.com/sgl-project/sglang/pull/39779), [#42044](https://github.com/sgl-project/sglang/pull/42044), [#43305](https://github.com/sgl-project/sglang/pull/43305) |
 | `python/sglang/srt/multimodal/exact_gpu_image_preprocess.py` | [#55648](https://github.com/sgl-project/sglang/pull/55648) |
 | `python/sglang/srt/parser/glm53_chat_template.py` | [#45154](https://github.com/sgl-project/sglang/pull/45154) |
@@ -84,14 +84,14 @@
 | `test/registered/e2e/models/test_glm53_cp_moe_fp8_transport.py` | 未匹配到收录的 PR |
 | `test/registered/e2e/models/test_glm53_flash_b200.py` | [#40862](https://github.com/sgl-project/sglang/pull/40862), [#42845](https://github.com/sgl-project/sglang/pull/42845), [#43774](https://github.com/sgl-project/sglang/pull/43774), [#43975](https://github.com/sgl-project/sglang/pull/43975) |
 | `test/registered/e2e/models/test_glm53_flash_b200_high_throughput.py` | 未匹配到收录的 PR |
-| ... | 25 more files omitted from table; all were used for git tracing. |
+| ... | 26 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 126
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 132
 - 原文档显式引用补充 PR 数: 56
-- 当前文档总 PR 数: 182
+- 当前文档总 PR 数: 188
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -281,6 +281,12 @@
 | 2026-12-07 | [#55321](https://github.com/sgl-project/sglang/pull/55321) | merged | [Test] [NPU] glm5.3-flash: add the W8A8 1P1D 16P perf and accuracy cases | `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py`, `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py` |
 | 2026-12-07 | [#46426](https://github.com/sgl-project/sglang/pull/46426) | merged | [Perf] [NVIDIA] GLM-5.3-Flash: Add opt-in FP8 for the BF16 KDA projections | `python/sglang/srt/models/glm5_next.py`, `test/registered/unit/models/test_glm5_next_bfg_fusion.py`, `test/registered/kernels/ops/gemm/test_glm53_kda_fp8_projection.py` |
 | 2026-12-07 | [#55648](https://github.com/sgl-project/sglang/pull/55648) | merged | [Fix] mm: Make GLM-4.1V/4.5V/4.6V and GLM-5.3-Flash GPU image preprocessing bit-exact | `python/sglang/srt/multimodal/exact_gpu_image_preprocess.py`, `test/registered/unit/multimodal/test_exact_gpu_image_preprocess.py` |
+| 2026-12-08 | [#56151](https://github.com/sgl-project/sglang/pull/56151) | merged | [CI] [NPU] npu-nightly: Fix GLM-5.3-Flash router policy and Kimi-K3 32P warmup timeout | `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py`, `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py` |
+| 2026-12-08 | [#56356](https://github.com/sgl-project/sglang/pull/56356) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 RTX PRO 6000, GLM-5.3 B300 / H200) | `docs/src/snippets/agentx/zai-org/glm-5.3.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` |
+| 2026-12-09 | [#56770](https://github.com/sgl-project/sglang/pull/56770) | merged | [Doc] [AMD] cookbook: Move the GLM-5.2 MI355X AgentX recipe to the rocm724-mi35x-20261202 and put DCP4 on HiCache | `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` |
+| 2026-12-10 | [#56929](https://github.com/sgl-project/sglang/pull/56929) | merged | [Test] [NPU] glm5.3: add HiCache L3 Mooncake storage to DCP and PCP accuracy cases | `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py`, `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py` |
+| 2026-12-11 | [#55224](https://github.com/sgl-project/sglang/pull/55224) | merged | [Fix] GLM-5.3-Flash: Relay image embeddings across MTP prefill stages | `python/sglang/srt/models/glm5_next.py` |
+| 2026-12-11 | [#57304](https://github.com/sgl-project/sglang/pull/57304) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3-Flash GB300 megakernel, MiniMax-M3.1-Flash GB300 Dynamo, Qwen3.8 B200 Dynamo agg) | `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` |
 
 ## 逐 PR diff 审计卡
 
@@ -6277,6 +6283,202 @@ GLM-5.3-Flash 检查点中的 KDA 投影原为 BF16。新的可选路径加载�
 GLM 与 Qwen 视觉处理器改用共用的 CUDA 图像处理路径，复现 CPU 的 uint8 缩放并利用基准处理器生成的表输出归一化像素。未覆盖的格式和采样模式会回落 CPU。先逐元素对齐图像 patch 张量，再测完整模型输出。
 
 `reason = _cpu_fallback_reason(images, kwargs, reads_size=reads_size)` · [改动源码: `python/sglang/srt/multimodal/exact_gpu_image_preprocess.py`](https://github.com/sgl-project/sglang/blob/91c1c89e03141d602cc0e50a66d7857b4ed410d3/python/sglang/srt/multimodal/exact_gpu_image_preprocess.py) · [完整补丁 3,214 行，22 个文件，+1282/−1110](https://github.com/sgl-project/sglang/pull/55648/files)
+
+### PR #56151 - [CI] [NPU] npu-nightly: Fix GLM-5.3-Flash router policy and Kimi-K3 32P warmup timeout
+
+- 链接: https://github.com/sgl-project/sglang/pull/56151
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py`, `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py`；关联提交 `ced7b28436cd`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+4/-5，可读 patch 30 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py` modified +0/-2 (2 lines); hunks: -293,8 +293,6 @@ def setUpClass(cls):; symbols: setUpClass，涉及 `setUpClass`；`test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py` modified +0/-2 (2 lines); hunks: -188,8 +188,6。
+- 代码 diff 细节:
+  - `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py` modified +0/-2 (2 lines); hunks: -293,8 +293,6 @@ def setUpClass(cls):; symbols: setUpClass
+  - `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py` modified +0/-2 (2 lines); hunks: -188,8 +188,6
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py
+@@ -293,8 +293,6 @@ def setUpClass(cls):
+-                "--policy",
+-                "round_robin",
+diff -- test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py
+@@ -188,8 +188,6 @@
+-        "--policy",
+-        "round_robin",
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py` modified +0/-2; `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py` modified +0/-2
+- 验证与风险: 选中的变更文件包含测试 `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_gpqa.py`, `test/registered/npu/performance/glm5_3/test_npu_glm_5_3_flash_w8a8_1p1d_16p_in128k_out1k_prefix100_20ms.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #56356 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 RTX PRO 6000, GLM-5.3 B300 / H200)
+
+- 链接: https://github.com/sgl-project/sglang/pull/56356
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3.jsx`；关联提交 `7f61bb6e6291`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+2258/-389，可读 patch 3761 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` modified +1269/-86 (1355 lines); hunks: -1,36 +1,36; -39,8 +39,8 @@ export const agentx = {；`docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx` modified +37/-35 (72 lines); hunks: -1,36 +1,36; -39,8 +39,8 @@ export const agentx = {；`docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +21/-21 (42 lines); hunks: -1,36 +1,36; -39,8 +39,8 @@ export const agentx = {。
+- 代码 diff 细节:
+  - `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` modified +1269/-86 (1355 lines); hunks: -1,36 +1,36; -39,8 +39,8 @@ export const agentx = {
+  - `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx` modified +37/-35 (72 lines); hunks: -1,36 +1,36; -39,8 +39,8 @@ export const agentx = {
+  - `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +21/-21 (42 lines); hunks: -1,36 +1,36; -39,8 +39,8 @@ export const agentx = {
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/agentx/zai-org/glm-5.3.jsx
+@@ -1,36 +1,36 @@
+-// (SemiAnalysisAI/InferenceX main@e2bd14eadc46 plus open PRs #5063, #5312, #5346, #5364, #5366, #5371, #5380), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@7e5bf5b5a26f plus open PRs #5063, #5312, #5346, #5371, #5417, #5418, #5419), with SA-specific settings removed.
+- "generatedOn": "2026-12-04",
++ "generatedOn": "2026-12-08",
+-  "main": "e2bd14eadc46b0fc2456680cb79b127331d06635",
++  "main": "7e5bf5b5a26f021510ce2c0a824852c99e141402",
+diff -- docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx
+@@ -1,36 +1,36 @@
+-// (SemiAnalysisAI/InferenceX main@e2bd14eadc46 plus open PRs #5063, #5312, #5346, #5364, #5366, #5371, #5380), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@7e5bf5b5a26f plus open PRs #5063, #5312, #5346, #5371, #5417, #5418, #5419), with SA-specific settings removed.
+- "generatedOn": "2026-12-04",
++ "generatedOn": "2026-12-08",
+-  "main": "e2bd14eadc46b0fc2456680cb79b127331d06635",
++  "main": "7e5bf5b5a26f021510ce2c0a824852c99e141402",
+diff -- docs/src/snippets/agentx/zai-org/glm-5.2.jsx
+@@ -1,36 +1,36 @@
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` modified +1269/-86; `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx` modified +37/-35; `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +21/-21
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/agentx/zai-org/glm-5.3.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #56770 - [Doc] [AMD] cookbook: Move the GLM-5.2 MI355X AgentX recipe to the rocm724-mi35x-20261202 and put DCP4 on HiCache
+
+- 链接: https://github.com/sgl-project/sglang/pull/56770
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`；关联提交 `eb0cca77ce14`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+9/-6，可读 patch 56 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +9/-6 (15 lines); hunks: -132,9 +132,9 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.2...; -166,7 +166,7 @@ sglang serve \。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +9/-6 (15 lines); hunks: -132,9 +132,9 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.2...; -166,7 +166,7 @@ sglang serve \
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/GLM/GLM-5.2.mdx
+@@ -132,9 +132,9 @@ import { agentx } from "/src/snippets/agentx/zai-org/glm-5.2.jsx";
+-MXFP4 checkpoint with EAGLE MTP on MI355X, benchmarked in [SemiAnalysis InferenceX](https://inferencex.semianalysis.com/) ([InferenceX #4748](https://github.com/SemiAnalysisAI/Inf
++MXFP4 checkpoint with EAGLE MTP on MI355X, benchmarked in [SemiAnalysis InferenceX](https://inferencex.semianalysis.com/) ([InferenceX #5128](https://github.com/SemiAnalysisAI/Inf
+-Image: `lmsysorg/sglang-rocm:v0.5.23-rocm720-mi35x-20261113` (`sha256:d4bb5c35e50960e209341f5f9b5e01564f31c9dbfc86a499bfba0c6e8664fd26`). Set `--max-running-requests` to twice the
++Image: `lmsysorg/sglang-rocm:v1.0.0-rocm724-mi35x-20261202` (`sha256:f5ef55e362aea027d6fca7a8ac119430f45e2bf0a5b5d0eb47d3cbd4f0bdbdd4`), the first tag used here that carries [sgl-
+@@ -166,7 +166,7 @@ sglang serve \
+-'''bash TP4·EP4 HiCache (concurrency 4–16)
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx` modified +9/-6
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/GLM/GLM-5.2.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #56929 - [Test] [NPU] glm5.3: add HiCache L3 Mooncake storage to DCP and PCP accuracy cases
+
+- 链接: https://github.com/sgl-project/sglang/pull/56929
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py`, `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py`；关联提交 `14ed0673867b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+67/-8，可读 patch 144 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py` modified +58/-2 (60 lines); hunks: -1,3 +1,4; -6,12 +7,17; symbols: TestNPUGLM5_3_W8A8_1P1D_DCP_GPQA, setUpClass，涉及 `TestNPUGLM5_3_W8A8_1P1D_DCP_GPQA, setUpClass`；`test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py` modified +9/-6 (15 lines); hunks: -141,13 +141,13; -279,13 +279,16 @@ def setUpClass(cls):; symbols: setUpClass，涉及 `setUpClass`。
+- 代码 diff 细节:
+  - `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py` modified +58/-2 (60 lines); hunks: -1,3 +1,4; -6,12 +7,17; symbols: TestNPUGLM5_3_W8A8_1P1D_DCP_GPQA, setUpClass
+  - `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py` modified +9/-6 (15 lines); hunks: -141,13 +141,13; -279,13 +279,16 @@ def setUpClass(cls):; symbols: setUpClass
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py
+@@ -1,3 +1,4 @@
++import json
+@@ -6,12 +7,17 @@
+-from sglang.test.ascend.e2e.test_npu_multi_node_utils import NIC_NAME, check_role
++from sglang.test.ascend.e2e.test_npu_multi_node_utils import (
++    NIC_NAME,
++    check_role,
+diff -- test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py
+@@ -141,13 +141,13 @@
+-    # A fixed --hicache-size 80 allocated ~88 GB per PP2 rank, which exhausted
+-    # the host huge pages and made the Mooncake store's HalMemCreate fall back
+-    # to 2MB pages (12+ minutes per rank, or a hard hang).
++    # A fixed --hicache-size 80 allocated ~88 GB of host pool per rank, which
++    # exhausted the host huge pages and made the Mooncake store's HalMemCreate
++    # fall back to 2MB pages (12+ minutes per rank, or a hard hang).
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py` modified +58/-2; `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py` modified +9/-6
+- 验证与风险: 选中的变更文件包含测试 `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_dcp_gpqa.py`, `test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #55224 - [Fix] GLM-5.3-Flash: Relay image embeddings across MTP prefill stages
+
+- 链接: https://github.com/sgl-project/sglang/pull/55224
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/glm5_next.py`；关联提交 `70bc9b16ffea`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+20/-0，可读 patch 34 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/glm5_next.py` modified +20/-0 (20 lines); hunks: -2110,6 +2110,13 @@ def forward(; -2140,6 +2147,19 @@ def forward(; symbols: forward, load_weights，涉及 `forward, load_weights`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/glm5_next.py` modified +20/-0 (20 lines); hunks: -2110,6 +2110,13 @@ def forward(; -2140,6 +2147,19 @@ def forward(; symbols: forward, load_weights
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/glm5_next.py
+@@ -2110,6 +2110,13 @@ def forward(
++        # Only the first stage embeds multimodal inputs, but the MTP draft
++        # prefill on the last stage needs the vision-injected embeddings.
++        if pp_proxy_tensors is not None:
++            mm_input_embeds = pp_proxy_tensors.tensors.get("mm_input_embeds")
++            if mm_input_embeds is not None:
++                forward_batch.mm_input_embeds = mm_input_embeds
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/glm5_next.py` modified +20/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/glm5_next.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #57304 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3-Flash GB300 megakernel, MiniMax-M3.1-Flash GB300 Dynamo, Qwen3.8 B200 Dynamo agg)
+
+- 链接: https://github.com/sgl-project/sglang/pull/57304
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3.jsx`；关联提交 `ddaf8161086f`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+2442/-1012，可读 patch 5107 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx` modified +343/-331 (674 lines); hunks: -1,16 +1,31; -28,15 +43,10 @@ export const agentx = {；`docs/src/snippets/agentx/zai-org/glm-5.3.jsx` modified +127/-40 (167 lines); hunks: -1,16 +1,31; -28,15 +43,10 @@ export const agentx = {；`docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +22/-12 (34 lines); hunks: -1,16 +1,31; -28,15 +43,10 @@ export const agentx = {。
+- 代码 diff 细节:
+  - `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx` modified +343/-331 (674 lines); hunks: -1,16 +1,31; -28,15 +43,10 @@ export const agentx = {
+  - `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` modified +127/-40 (167 lines); hunks: -1,16 +1,31; -28,15 +43,10 @@ export const agentx = {
+  - `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +22/-12 (34 lines); hunks: -1,16 +1,31; -28,15 +43,10 @@ export const agentx = {
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx
+@@ -1,16 +1,31 @@
+-// (SemiAnalysisAI/InferenceX main@303f14b87bbe plus open PRs #5312, #5346, #5371, #5417, #5418, #5419, #5460), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@ccea2e536c2d plus open PRs #5312, #5346, #5417, #5418, #5419, #5488, #5490, #5506, #5516), with SA-specific settings removed.
+- "generatedOn": "2026-12-09",
++ "generatedOn": "2026-12-11",
+-  "main": "303f14b87bbea23e4d04e1846bc8b862f36e50c7",
++  "main": "ccea2e536c2daeef06647ab8626ca0f4975c4470",
+diff -- docs/src/snippets/agentx/zai-org/glm-5.3.jsx
+@@ -1,16 +1,31 @@
+-// (SemiAnalysisAI/InferenceX main@303f14b87bbe plus open PRs #5312, #5346, #5371, #5417, #5418, #5419, #5460), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@ccea2e536c2d plus open PRs #5312, #5346, #5417, #5418, #5419, #5488, #5490, #5506, #5516), with SA-specific settings removed.
+- "generatedOn": "2026-12-09",
++ "generatedOn": "2026-12-11",
+-  "main": "303f14b87bbea23e4d04e1846bc8b862f36e50c7",
++  "main": "ccea2e536c2daeef06647ab8626ca0f4975c4470",
+diff -- docs/src/snippets/agentx/zai-org/glm-5.2.jsx
+@@ -1,16 +1,31 @@
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx` modified +343/-331; `docs/src/snippets/agentx/zai-org/glm-5.3.jsx` modified +127/-40; `docs/src/snippets/agentx/zai-org/glm-5.2.jsx` modified +22/-12
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.3.jsx`, `docs/src/snippets/agentx/zai-org/glm-5.2.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
 ## 补漏结论
 

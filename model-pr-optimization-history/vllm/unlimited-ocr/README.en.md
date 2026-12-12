@@ -4,23 +4,23 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `recipes/models/baidu/Unlimited-OCR.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302) |
-| `tests/models/multimodal/generation/test_unlimited_ocr.py` | [#63373](https://github.com/vllm-project/vllm/pull/63373), [#64016](https://github.com/vllm-project/vllm/pull/64016), [#66031](https://github.com/vllm-project/vllm/pull/66031), [#66046](https://github.com/vllm-project/vllm/pull/66046), [#66495](https://github.com/vllm-project/vllm/pull/66495), [#66982](https://github.com/vllm-project/vllm/pull/66982), [#66994](https://github.com/vllm-project/vllm/pull/66994), [#68254](https://github.com/vllm-project/vllm/pull/68254) |
-| `tests/models/multimodal/processing/test_unlimited_ocr.py` | [#61946](https://github.com/vllm-project/vllm/pull/61946), [#63120](https://github.com/vllm-project/vllm/pull/63120), [#63373](https://github.com/vllm-project/vllm/pull/63373), [#64016](https://github.com/vllm-project/vllm/pull/64016), [#64342](https://github.com/vllm-project/vllm/pull/64342), [#66031](https://github.com/vllm-project/vllm/pull/66031), [#66473](https://github.com/vllm-project/vllm/pull/66473), [#66638](https://github.com/vllm-project/vllm/pull/66638), [#68254](https://github.com/vllm-project/vllm/pull/68254), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
-| `tests/v1/attention/test_unlimited_ocr2.py` | [#61452](https://github.com/vllm-project/vllm/pull/61452), [#64016](https://github.com/vllm-project/vllm/pull/64016), [#66031](https://github.com/vllm-project/vllm/pull/66031), [#66046](https://github.com/vllm-project/vllm/pull/66046), [#66982](https://github.com/vllm-project/vllm/pull/66982) |
-| `tests/v1/logits_processors/test_unlimited_ocr2_page_guard.py` | [#64016](https://github.com/vllm-project/vllm/pull/64016) |
-| `vllm/model_executor/models/unlimited_ocr.py` | [#46564](https://github.com/vllm-project/vllm/pull/46564), [#47102](https://github.com/vllm-project/vllm/pull/47102), [#53275](https://github.com/vllm-project/vllm/pull/53275), [#53610](https://github.com/vllm-project/vllm/pull/53610), [#58239](https://github.com/vllm-project/vllm/pull/58239), [#61946](https://github.com/vllm-project/vllm/pull/61946), [#63120](https://github.com/vllm-project/vllm/pull/63120), [#63373](https://github.com/vllm-project/vllm/pull/63373), [#64016](https://github.com/vllm-project/vllm/pull/64016), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#66638](https://github.com/vllm-project/vllm/pull/66638), [#66859](https://github.com/vllm-project/vllm/pull/66859), ... (15 total) |
-| `vllm/model_executor/models/unlimited_ocr2.py` | [#64016](https://github.com/vllm-project/vllm/pull/64016), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/renderers/unlimited_ocr2.py` | [#64016](https://github.com/vllm-project/vllm/pull/64016) |
-| `vllm/transformers_utils/configs/unlimited_ocr.py` | [#46564](https://github.com/vllm-project/vllm/pull/46564), [#64016](https://github.com/vllm-project/vllm/pull/64016) |
-| `vllm/transformers_utils/processors/unlimited_ocr.py` | [#46564](https://github.com/vllm-project/vllm/pull/46564), [#64016](https://github.com/vllm-project/vllm/pull/64016), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
+| `recipes/models/baidu/Unlimited-OCR.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/multimodal/generation/test_unlimited_ocr.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66031](https://github.com/vllm-project/vllm/pull/66031), [#66495](https://github.com/vllm-project/vllm/pull/66495), [#66982](https://github.com/vllm-project/vllm/pull/66982), [#66994](https://github.com/vllm-project/vllm/pull/66994), [#68254](https://github.com/vllm-project/vllm/pull/68254) |
+| `tests/models/multimodal/processing/test_unlimited_ocr.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66031](https://github.com/vllm-project/vllm/pull/66031), [#66473](https://github.com/vllm-project/vllm/pull/66473), [#66638](https://github.com/vllm-project/vllm/pull/66638), [#68254](https://github.com/vllm-project/vllm/pull/68254), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
+| `tests/v1/attention/test_unlimited_ocr2.py` | [#61452](https://github.com/vllm-project/vllm/pull/61452), [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66031](https://github.com/vllm-project/vllm/pull/66031), [#66982](https://github.com/vllm-project/vllm/pull/66982) |
+| `tests/v1/logits_processors/test_unlimited_ocr2_page_guard.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/model_executor/models/unlimited_ocr.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66638](https://github.com/vllm-project/vllm/pull/66638), [#66859](https://github.com/vllm-project/vllm/pull/66859), [#68623](https://github.com/vllm-project/vllm/pull/68623), [#71947](https://github.com/vllm-project/vllm/pull/71947), [#72092](https://github.com/vllm-project/vllm/pull/72092) |
+| `vllm/model_executor/models/unlimited_ocr2.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/renderers/unlimited_ocr2.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/transformers_utils/configs/unlimited_ocr.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/transformers_utils/processors/unlimited_ocr.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 26
-- Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 26
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 14
+- Extra PRs preserved from existing docs: 13
+- Total PRs in this document: 27
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -41,6 +41,7 @@
 | 2026-11-06 | [#66046](https://github.com/vllm-project/vllm/pull/66046) | merged | [ROCm][CI] Skip the unlimited OCR tests until the ROCm CK OCR2 DASH updates land | `tests/models/multimodal/generation/test_unlimited_ocr.py`, `tests/v1/attention/test_unlimited_ocr2.py` |
 | 2026-11-07 | [#63373](https://github.com/vllm-project/vllm/pull/63373) | merged | [Core] Remove Model Runner V1 | `tests/models/multimodal/processing/test_unlimited_ocr.py`, `vllm/model_executor/models/unlimited_ocr.py`, `tests/models/multimodal/generation/test_unlimited_ocr.py` |
 | 2026-11-08 | [#65158](https://github.com/vllm-project/vllm/pull/65158) | merged | [CI] Add check-docstring-style pre-commit hook and use single backticks in docstrings | `vllm/model_executor/models/unlimited_ocr.py`, `vllm/model_executor/models/unlimited_ocr2.py`, `vllm/transformers_utils/processors/unlimited_ocr.py` |
+| 2026-11-09 | [#65576](https://github.com/vllm-project/vllm/pull/65576) | merged | [docker] Install AWS EFA in the main image; build DeepEP-EFA separately | `docker/Dockerfile.efa`, `docker/Dockerfile`, `docs/contributing/dockerfile/dockerfile.md` |
 | 2026-11-11 | [#66994](https://github.com/vllm-project/vllm/pull/66994) | merged | [CI][Multimodal] Run the Unlimited-OCR-2 preemption test batch-invariant | `tests/models/multimodal/generation/test_unlimited_ocr.py` |
 | 2026-11-12 | [#66495](https://github.com/vllm-project/vllm/pull/66495) | merged | [Bugfix][XPU] Remove CUDA-only dependencies from Unlimited-OCR-2 DASH attention | `tests/models/multimodal/generation/test_unlimited_ocr.py`, `.buildkite/intel_jobs/models_multimodal_intel.yaml`, `vllm/v1/attention/ops/dash_attention.py` |
 | 2026-11-12 | [#66859](https://github.com/vllm-project/vllm/pull/66859) | merged | [MoE] Replace routed-scale bool flags with a RoutedScaleMode enum | `vllm/model_executor/models/unlimited_ocr.py` |
@@ -491,6 +492,49 @@ diff -- vllm/transformers_utils/processors/unlimited_ocr.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/unlimited_ocr.py` modified +16/-16; `vllm/model_executor/models/unlimited_ocr2.py` modified +12/-12; `vllm/transformers_utils/processors/unlimited_ocr.py` modified +3/-3
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/unlimited_ocr.py`, `vllm/model_executor/models/unlimited_ocr2.py`, `vllm/transformers_utils/processors/unlimited_ocr.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #65576 - [docker] Install AWS EFA in the main image; build DeepEP-EFA separately
+
+- Link: https://github.com/vllm-project/vllm/pull/65576
+- Status/date: merged / 2026-11-09
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/baidu/Unlimited-OCR.yaml`, `tests/models/multimodal/generation/test_unlimited_ocr.py`, `tests/models/multimodal/processing/test_unlimited_ocr.py`, `tests/v1/attention/test_unlimited_ocr2.py`, `tests/v1/logits_processors/test_unlimited_ocr2_page_guard.py` and 10 files; associated commits `1bd28e713bb9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +78/-100, 268 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \; `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm; `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:; `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \.
+- Code diff details:
+  - `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \
+  - `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm
+  - `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:
+  - `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \
+  - `docker/versions.json` modified +6/-0 (6 lines); hunks: -16,6 +16,12
+- Key code excerpts:
+
+```diff
+diff -- docker/Dockerfile.efa
+@@ -1,100 +1,33 @@
+-# AWS EFA variant of a vllm-openai image. Adds the EFA userspace stack
+-# (libfabric, aws-ofi-nccl, hwloc), the EFA Mooncake wheel (x86_64 only),
+-# and DeepEP rebuilt from the amazon-contributing fork for NCCL GIN over EFA.
++# DeepEP for AWS EFA on top of a vllm-openai image: rebuilds DeepEP from the
++# amazon-contributing fork, whose deepep_v2 backend carries EP traffic over EFA
++# through NCCL GIN, and routes NCCL over aws-ofi-nccl. Published as *-efa.
+diff -- docker/Dockerfile
+@@ -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=
++# AWS EFA userspace (libfabric, aws-ofi-nccl), installed with the KV connectors.
++ARG EFA_INSTALLER_VERSION=1.51.0
++ARG EFA_INSTALLER_SHA256=83993044fa4df3dc2f8b5c2f7051d61b9689441be023a2c92ea51d3f53f2465c
+@@ -1210,6 +1213,8 @@ RUN mv vllm src/vllm
++ARG EFA_INSTALLER_VERSION
++ARG EFA_INSTALLER_SHA256
+diff -- docs/contributing/dockerfile/dockerfile.md
+@@ -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional source-built Triton
+```
+
+- Extracted files (not manually reviewed):
+  - other: `docker/Dockerfile.efa` modified +10/-77; `docker/Dockerfile` modified +36/-0; `docker/versions.json` modified +6/-0; `requirements/kv_connectors.txt` modified +1/-1; `requirements/kv_connectors_cu12.txt` modified +1/-1
+  - docs: `docs/contributing/dockerfile/dockerfile.md` modified +12/-11
+  - tests: `requirements/test/kv_connectors_cuda.txt` modified +11/-9; `requirements/test/kv_connectors_cuda.in` modified +1/-1
+- Risk and verification: The selected diff files include tests in `requirements/test/kv_connectors_cuda.txt`, `requirements/test/kv_connectors_cuda.in`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #66994 - [CI][Multimodal] Run the Unlimited-OCR-2 preemption test batch-invariant
 

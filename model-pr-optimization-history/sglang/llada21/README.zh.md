@@ -4,8 +4,9 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx` | 未匹配到收录的 PR |
-| `docs/src/snippets/autoregressive/llada-21-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx` | [#56374](https://github.com/sgl-project/sglang/pull/56374) |
+| `docs/src/snippets/autoregressive/llada-21-deployment.jsx` | [#56374](https://github.com/sgl-project/sglang/pull/56374) |
+| `python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py` | [#51069](https://github.com/sgl-project/sglang/pull/51069) |
 | `python/sglang/srt/layers/attention/llada2_cfg_flashinfer_backend.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/models/llada2.py` | [#18485](https://github.com/sgl-project/sglang/pull/18485), [#27127](https://github.com/sgl-project/sglang/pull/27127), [#31768](https://github.com/sgl-project/sglang/pull/31768), [#31772](https://github.com/sgl-project/sglang/pull/31772), [#43654](https://github.com/sgl-project/sglang/pull/43654) |
 | `test/registered/dllm/test_llada2_mini_amd.py` | 未匹配到收录的 PR |
@@ -14,10 +15,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 7
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 9
 - 原文档显式引用补充 PR 数: 34
-- 当前文档总 PR 数: 41
+- 当前文档总 PR 数: 43
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -66,6 +67,8 @@
 | 2026-10-19 | [#45153](https://github.com/sgl-project/sglang/pull/45153) | merged | [CI] npu: Move llada2-mini FDFO test to full test | `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py` |
 | 2026-11-16 | [#50105](https://github.com/sgl-project/sglang/pull/50105) | merged | [Test] [NPU] llada2-mini: Run FDFO performance case with 32 prompts at 6K/3K | `test/registered/npu/basic_function/dllm/test_npu_llada2_mini_fdfo.py` |
 | 2026-11-29 | [#43654](https://github.com/sgl-project/sglang/pull/43654) | merged | [Feat] diffusion: Serve the LLaDA-Image Turbo FP8 checkpoint on one GPU | `test/registered/unit/models/test_llada2.py`, `python/sglang/srt/models/llada2.py` |
+| 2026-12-08 | [#51069](https://github.com/sgl-project/sglang/pull/51069) | merged | [Fix] [NPU] multimodal_gen: Fix LLaDA-Image support for NPU backend | `python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py` |
+| 2026-12-10 | [#56374](https://github.com/sgl-project/sglang/pull/56374) | merged | [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for LLaDA-2.1, Intern-S2-Mobius, MiniCPM5-2B, and LFM3 | `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx`, `docs/src/snippets/autoregressive/llada-21-deployment.jsx` |
 
 ## 逐 PR diff 审计卡
 
@@ -1659,6 +1662,69 @@ diff -- python/sglang/srt/models/llada2.py
   - tests: `test/registered/unit/models/test_llada2.py` modified +10/-1
   - runtime: `python/sglang/srt/models/llada2.py` modified +6/-1
 - 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_llada2.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #51069 - [Fix] [NPU] multimodal_gen: Fix LLaDA-Image support for NPU backend
+
+- 链接: https://github.com/sgl-project/sglang/pull/51069
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py`；关联提交 `536dd58d5d60`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+217/-12，可读 patch 325 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py` added +121/-0 (121 lines); hunks: -0,0 +1,121; symbols: AscendLLaDA2CFGAttnBackend, __init__, conditioning_mask_active, init_forward_metadata，涉及 `AscendLLaDA2CFGAttnBackend, __init__, conditioning_mask_active`。
+- 代码 diff 细节:
+  - `python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py` added +121/-0 (121 lines); hunks: -0,0 +1,121; symbols: AscendLLaDA2CFGAttnBackend, __init__, conditioning_mask_active, init_forward_metadata
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py
+@@ -0,0 +1,121 @@
++# SPDX-License-Identifier: Apache-2.0
++"""Ascend backend for LLaDA-Image conditioning masks.
++Mirrors ``LLaDA2CFGFlashInferAttnBackend`` but computes the custom text/query
++block mask with the NPU-native SDPA path instead of a FlashInfer ragged wrapper.
++"""
++from __future__ import annotations
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py` added +121/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #56374 - [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for LLaDA-2.1, Intern-S2-Mobius, MiniCPM5-2B, and LFM3
+
+- 链接: https://github.com/sgl-project/sglang/pull/56374
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx`, `docs/src/snippets/autoregressive/llada-21-deployment.jsx`；关联提交 `3cb2ac5a0e30`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+115/-10，可读 patch 275 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx` modified +18/-2 (20 lines); hunks: -72,7 +72,7 @@ This section provides deployment configurations optimized for...; -156,7 +156,7 @@ This section provides deployment configurations optimized fo...；`docs/src/snippets/autoregressive/llada-21-deployment.jsx` modified +9/-2 (11 lines); hunks: -12,7 +12,8 @@ export const LLaDA21Deployment = () => {; -32,7 +33,9 @@ export const LLaDA21Deployment = () => {。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx` modified +18/-2 (20 lines); hunks: -72,7 +72,7 @@ This section provides deployment configurations optimized for...; -156,7 +156,7 @@ This section provides deployment configurations optimized fo...
+  - `docs/src/snippets/autoregressive/llada-21-deployment.jsx` modified +9/-2 (11 lines); hunks: -12,7 +12,8 @@ export const LLaDA21Deployment = () => {; -32,7 +33,9 @@ export const LLaDA21Deployment = () => {
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx
+@@ -72,7 +72,7 @@ This section provides deployment configurations optimized for different hardware
+-**Interactive Command Generator**: Use the configuration selector below to automatically generate the appropriate deployment command for your hardware platform, model size, and de
++**Interactive Command Generator**: Use the configuration selector below to automatically generate the appropriate deployment command for your hardware platform, model size, and de
+@@ -156,7 +156,7 @@ This section provides deployment configurations optimized for different hardware
+-Start the server using the command generated above, for example:
++Start the server using the command generated above, for example on NVIDIA GPUs:
+@@ -171,6 +171,22 @@ python -m sglang.launch_server \
+diff -- docs/src/snippets/autoregressive/llada-21-deployment.jsx
+@@ -12,7 +12,8 @@ export const LLaDA21Deployment = () => {
+-        { id: 'mi355x', label: 'MI355X', default: false }
++        { id: 'mi355x', label: 'MI355X', default: false },
++        { id: 'xeon', label: 'XEON', default: false }
+@@ -32,7 +33,9 @@ export const LLaDA21Deployment = () => {
+-    if (modelsize === 'mini') {
++    if (hardware === 'xeon') {
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx` modified +18/-2; `docs/src/snippets/autoregressive/llada-21-deployment.jsx` modified +9/-2
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx`, `docs/src/snippets/autoregressive/llada-21-deployment.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
 ## 补漏结论
 

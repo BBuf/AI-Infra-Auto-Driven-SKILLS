@@ -5,18 +5,18 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `recipes/models/zai-org/GLM-OCR.yaml` | 未匹配到收录的 PR |
-| `tests/models/multimodal/processing/test_glm4_1v.py` | [#48729](https://github.com/vllm-project/vllm/pull/48729), [#49484](https://github.com/vllm-project/vllm/pull/49484), [#68583](https://github.com/vllm-project/vllm/pull/68583) |
-| `vllm/model_executor/models/glm4_1v.py` | [#21678](https://github.com/vllm-project/vllm/pull/21678), [#22000](https://github.com/vllm-project/vllm/pull/22000), [#22751](https://github.com/vllm-project/vllm/pull/22751), [#22949](https://github.com/vllm-project/vllm/pull/22949), [#23168](https://github.com/vllm-project/vllm/pull/23168), [#24332](https://github.com/vllm-project/vllm/pull/24332), [#24733](https://github.com/vllm-project/vllm/pull/24733), [#27860](https://github.com/vllm-project/vllm/pull/27860), [#33005](https://github.com/vllm-project/vllm/pull/33005), [#34483](https://github.com/vllm-project/vllm/pull/34483), [#37962](https://github.com/vllm-project/vllm/pull/37962), [#47155](https://github.com/vllm-project/vllm/pull/47155), ... (17 total) |
+| `tests/models/multimodal/processing/test_glm4_1v.py` | [#68583](https://github.com/vllm-project/vllm/pull/68583) |
+| `vllm/model_executor/models/glm4_1v.py` | [#68583](https://github.com/vllm-project/vllm/pull/68583) |
 | `vllm/model_executor/models/glm4v.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/glm_ocr.py` | [#33005](https://github.com/vllm-project/vllm/pull/33005), [#33350](https://github.com/vllm-project/vllm/pull/33350), [#37962](https://github.com/vllm-project/vllm/pull/37962), [#55389](https://github.com/vllm-project/vllm/pull/55389), [#65778](https://github.com/vllm-project/vllm/pull/65778) |
-| `vllm/model_executor/models/glm_ocr_mtp.py` | [#33005](https://github.com/vllm-project/vllm/pull/33005), [#56447](https://github.com/vllm-project/vllm/pull/56447), [#62234](https://github.com/vllm-project/vllm/pull/62234) |
+| `vllm/model_executor/models/glm_ocr.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/glm_ocr_mtp.py` | 未匹配到收录的 PR |
 | `vllm/transformers_utils/processors/glm4v.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 20
-- 原文档显式引用补充 PR 数: 9
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 1
+- 原文档显式引用补充 PR 数: 28
 - 当前文档总 PR 数: 29
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

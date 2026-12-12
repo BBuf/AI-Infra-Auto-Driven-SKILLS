@@ -4,37 +4,37 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/features/quantization/quark.md` | [#17888](https://github.com/vllm-project/vllm/pull/17888), [#24239](https://github.com/vllm-project/vllm/pull/24239), [#52736](https://github.com/vllm-project/vllm/pull/52736), [#65288](https://github.com/vllm-project/vllm/pull/65288) |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-aiter.yaml` | [#38504](https://github.com/vllm-project/vllm/pull/38504), [#38774](https://github.com/vllm-project/vllm/pull/38774) |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-triton.yaml` | [#38504](https://github.com/vllm-project/vllm/pull/38504), [#38774](https://github.com/vllm-project/vllm/pull/38774) |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-fp8-triton.yaml` | [#38504](https://github.com/vllm-project/vllm/pull/38504), [#38774](https://github.com/vllm-project/vllm/pull/38774) |
+| `docs/features/quantization/quark.md` | [#65288](https://github.com/vllm-project/vllm/pull/65288) |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-aiter.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-triton.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-fp8-triton.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/Qwen3-30B-A3B-NVFP4-quark.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/moe-refactor/Mixtral-8x7B-BF16-fi-cutlass.yaml` | [#31827](https://github.com/vllm-project/vllm/pull/31827), [#33715](https://github.com/vllm-project/vllm/pull/33715), [#33807](https://github.com/vllm-project/vllm/pull/33807) |
-| `tests/evals/gsm8k/configs/moe-refactor/Mixtral-8x7B-BF16-triton.yaml` | [#31827](https://github.com/vllm-project/vllm/pull/31827) |
-| `tests/evals/gsm8k/configs/moe-refactor/Mixtral-8x7B-Fp8-AutoFp8-fi-cutlass.yaml` | [#31759](https://github.com/vllm-project/vllm/pull/31759), [#33807](https://github.com/vllm-project/vllm/pull/33807) |
-| `tests/evals/gsm8k/configs/moe-refactor/Mixtral-8x7B-Fp8-AutoFp8-triton.yaml` | [#31759](https://github.com/vllm-project/vllm/pull/31759) |
-| `tests/lora/test_mixtral.py` | [#2831](https://github.com/vllm-project/vllm/pull/2831), [#9008](https://github.com/vllm-project/vllm/pull/9008), [#11390](https://github.com/vllm-project/vllm/pull/11390), [#28322](https://github.com/vllm-project/vllm/pull/28322), [#70327](https://github.com/vllm-project/vllm/pull/70327) |
-| `tests/quantization/test_quark.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#12612](https://github.com/vllm-project/vllm/pull/12612), [#16236](https://github.com/vllm-project/vllm/pull/16236), [#17888](https://github.com/vllm-project/vllm/pull/17888), [#24649](https://github.com/vllm-project/vllm/pull/24649), [#26364](https://github.com/vllm-project/vllm/pull/26364), [#35658](https://github.com/vllm-project/vllm/pull/35658), [#35859](https://github.com/vllm-project/vllm/pull/35859), [#36320](https://github.com/vllm-project/vllm/pull/36320), [#41184](https://github.com/vllm-project/vllm/pull/41184), [#46142](https://github.com/vllm-project/vllm/pull/46142), [#46765](https://github.com/vllm-project/vllm/pull/46765), ... (34 total) |
-| `vllm/model_executor/layers/quantization/quark/__init__.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765) |
-| `vllm/model_executor/layers/quantization/quark/quark.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#15734](https://github.com/vllm-project/vllm/pull/15734), [#16943](https://github.com/vllm-project/vllm/pull/16943), [#17215](https://github.com/vllm-project/vllm/pull/17215), [#17888](https://github.com/vllm-project/vllm/pull/17888), [#20251](https://github.com/vllm-project/vllm/pull/20251), [#24239](https://github.com/vllm-project/vllm/pull/24239), [#28275](https://github.com/vllm-project/vllm/pull/28275), [#28638](https://github.com/vllm-project/vllm/pull/28638), [#29008](https://github.com/vllm-project/vllm/pull/29008), [#30071](https://github.com/vllm-project/vllm/pull/30071), [#32779](https://github.com/vllm-project/vllm/pull/32779), ... (27 total) |
-| `vllm/model_executor/layers/quantization/quark/quark_moe.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#11528](https://github.com/vllm-project/vllm/pull/11528), [#13784](https://github.com/vllm-project/vllm/pull/13784), [#14245](https://github.com/vllm-project/vllm/pull/14245), [#17888](https://github.com/vllm-project/vllm/pull/17888), [#22035](https://github.com/vllm-project/vllm/pull/22035), [#22537](https://github.com/vllm-project/vllm/pull/22537), [#23123](https://github.com/vllm-project/vllm/pull/23123), [#24649](https://github.com/vllm-project/vllm/pull/24649), [#26545](https://github.com/vllm-project/vllm/pull/26545), [#26739](https://github.com/vllm-project/vllm/pull/26739), [#27029](https://github.com/vllm-project/vllm/pull/27029), ... (92 total) |
-| `vllm/model_executor/layers/quantization/quark/schemes/__init__.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#16943](https://github.com/vllm-project/vllm/pull/16943), [#35316](https://github.com/vllm-project/vllm/pull/35316), [#35859](https://github.com/vllm-project/vllm/pull/35859), [#47972](https://github.com/vllm-project/vllm/pull/47972), [#48606](https://github.com/vllm-project/vllm/pull/48606) |
-| `vllm/model_executor/layers/quantization/quark/schemes/quark_nvfp4.py` | [#35859](https://github.com/vllm-project/vllm/pull/35859), [#52958](https://github.com/vllm-project/vllm/pull/52958) |
-| `vllm/model_executor/layers/quantization/quark/schemes/quark_ocp_mx.py` | [#36100](https://github.com/vllm-project/vllm/pull/36100), [#36232](https://github.com/vllm-project/vllm/pull/36232), [#48015](https://github.com/vllm-project/vllm/pull/48015), [#48949](https://github.com/vllm-project/vllm/pull/48949), [#49348](https://github.com/vllm-project/vllm/pull/49348), [#51800](https://github.com/vllm-project/vllm/pull/51800), [#52958](https://github.com/vllm-project/vllm/pull/52958), [#57071](https://github.com/vllm-project/vllm/pull/57071), [#63637](https://github.com/vllm-project/vllm/pull/63637) |
-| `vllm/model_executor/layers/quantization/quark/schemes/quark_scheme.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#52958](https://github.com/vllm-project/vllm/pull/52958) |
-| `vllm/model_executor/layers/quantization/quark/schemes/quark_w4a16_int4.py` | [#48606](https://github.com/vllm-project/vllm/pull/48606) |
-| `vllm/model_executor/layers/quantization/quark/schemes/quark_w4a8_mxfp4_fp8.py` | [#35316](https://github.com/vllm-project/vllm/pull/35316), [#52958](https://github.com/vllm-project/vllm/pull/52958) |
-| `vllm/model_executor/layers/quantization/quark/schemes/quark_w8a8_fp8.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#12612](https://github.com/vllm-project/vllm/pull/12612), [#14245](https://github.com/vllm-project/vllm/pull/14245), [#14390](https://github.com/vllm-project/vllm/pull/14390), [#14578](https://github.com/vllm-project/vllm/pull/14578), [#16236](https://github.com/vllm-project/vllm/pull/16236), [#19830](https://github.com/vllm-project/vllm/pull/19830), [#20251](https://github.com/vllm-project/vllm/pull/20251), [#27814](https://github.com/vllm-project/vllm/pull/27814), [#33892](https://github.com/vllm-project/vllm/pull/33892), [#44626](https://github.com/vllm-project/vllm/pull/44626), [#47972](https://github.com/vllm-project/vllm/pull/47972), ... (15 total) |
-| `vllm/model_executor/layers/quantization/quark/schemes/quark_w8a8_int8.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#16236](https://github.com/vllm-project/vllm/pull/16236), [#27814](https://github.com/vllm-project/vllm/pull/27814), [#41892](https://github.com/vllm-project/vllm/pull/41892), [#52958](https://github.com/vllm-project/vllm/pull/52958) |
-| `vllm/model_executor/layers/quantization/quark/utils.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#35859](https://github.com/vllm-project/vllm/pull/35859), [#46757](https://github.com/vllm-project/vllm/pull/46757), [#48606](https://github.com/vllm-project/vllm/pull/48606), [#52958](https://github.com/vllm-project/vllm/pull/52958) |
-| `vllm/model_executor/models/mixtral.py` | [#2011](https://github.com/vllm-project/vllm/pull/2011), [#2015](https://github.com/vllm-project/vllm/pull/2015), [#2036](https://github.com/vllm-project/vllm/pull/2036), [#2090](https://github.com/vllm-project/vllm/pull/2090), [#2208](https://github.com/vllm-project/vllm/pull/2208), [#2542](https://github.com/vllm-project/vllm/pull/2542), [#2677](https://github.com/vllm-project/vllm/pull/2677), [#2769](https://github.com/vllm-project/vllm/pull/2769), [#2831](https://github.com/vllm-project/vllm/pull/2831), [#2880](https://github.com/vllm-project/vllm/pull/2880), [#3597](https://github.com/vllm-project/vllm/pull/3597), [#4244](https://github.com/vllm-project/vllm/pull/4244), ... (43 total) |
+| `tests/evals/gsm8k/configs/moe-refactor/Mixtral-8x7B-BF16-fi-cutlass.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/moe-refactor/Mixtral-8x7B-BF16-triton.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/moe-refactor/Mixtral-8x7B-Fp8-AutoFp8-fi-cutlass.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/moe-refactor/Mixtral-8x7B-Fp8-AutoFp8-triton.yaml` | 未匹配到收录的 PR |
+| `tests/lora/test_mixtral.py` | [#70327](https://github.com/vllm-project/vllm/pull/70327) |
+| `tests/quantization/test_quark.py` | [#56523](https://github.com/vllm-project/vllm/pull/56523), [#58672](https://github.com/vllm-project/vllm/pull/58672), [#65177](https://github.com/vllm-project/vllm/pull/65177), [#65951](https://github.com/vllm-project/vllm/pull/65951), [#66118](https://github.com/vllm-project/vllm/pull/66118), [#67549](https://github.com/vllm-project/vllm/pull/67549), [#67938](https://github.com/vllm-project/vllm/pull/67938), [#68505](https://github.com/vllm-project/vllm/pull/68505), [#71619](https://github.com/vllm-project/vllm/pull/71619) |
+| `vllm/model_executor/layers/quantization/quark/__init__.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/layers/quantization/quark/quark.py` | [#65951](https://github.com/vllm-project/vllm/pull/65951) |
+| `vllm/model_executor/layers/quantization/quark/quark_moe.py` | [#56523](https://github.com/vllm-project/vllm/pull/56523), [#58672](https://github.com/vllm-project/vllm/pull/58672), [#61962](https://github.com/vllm-project/vllm/pull/61962), [#62603](https://github.com/vllm-project/vllm/pull/62603), [#65177](https://github.com/vllm-project/vllm/pull/65177), [#68160](https://github.com/vllm-project/vllm/pull/68160), [#68171](https://github.com/vllm-project/vllm/pull/68171), [#68968](https://github.com/vllm-project/vllm/pull/68968), [#69826](https://github.com/vllm-project/vllm/pull/69826), [#70295](https://github.com/vllm-project/vllm/pull/70295), [#71619](https://github.com/vllm-project/vllm/pull/71619) |
+| `vllm/model_executor/layers/quantization/quark/schemes/__init__.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/layers/quantization/quark/schemes/quark_nvfp4.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/layers/quantization/quark/schemes/quark_ocp_mx.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/layers/quantization/quark/schemes/quark_scheme.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/layers/quantization/quark/schemes/quark_w4a16_int4.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/layers/quantization/quark/schemes/quark_w4a8_mxfp4_fp8.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/layers/quantization/quark/schemes/quark_w8a8_fp8.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/layers/quantization/quark/schemes/quark_w8a8_int8.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/layers/quantization/quark/utils.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/mixtral.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 184
-- 原文档显式引用补充 PR 数: 22
-- 当前文档总 PR 数: 206
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 18
+- 原文档显式引用补充 PR 数: 191
+- 当前文档总 PR 数: 209
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -248,6 +248,9 @@
 | 2026-12-01 | [#70295](https://github.com/vllm-project/vllm/pull/70295) | merged | [MoE oracle][1/N] Move weight conversion onto the experts classes for the FP8 oracle | `vllm/model_executor/layers/quantization/quark/quark_moe.py` |
 | 2026-12-04 | [#61962](https://github.com/vllm-project/vllm/pull/61962) | merged | [AMD][DSV4.1Flash] Quantize MoE activations to MXFP8 before the MoRI dispatch | `vllm/model_executor/layers/quantization/quark/quark_moe.py` |
 | 2026-12-07 | [#68160](https://github.com/vllm-project/vllm/pull/68160) | merged | [Quantization][ROCm] Remove `AITER_BF16_FP8_MOE_BOUND` patching in vLLM following AITER 0.1.29 bump | `vllm/model_executor/layers/quantization/quark/quark_moe.py` |
+| 2026-12-08 | [#68505](https://github.com/vllm-project/vllm/pull/68505) | merged | [Refactor][Quantization] Split FP8 and int8 linear kernels into fp8/ and int8/, drop ScaledMM names | `tests/quantization/test_quark.py`, `vllm/model_executor/kernels/linear/__init__.py`, `vllm/model_executor/kernels/linear/scaled_mm/triton.py` |
+| 2026-12-09 | [#56523](https://github.com/vllm-project/vllm/pull/56523) | merged | [MoE] Complete transition of packed mxfp4 quantization methods to the mxfp4 oracle | `vllm/model_executor/layers/quantization/quark/quark_moe.py`, `tests/quantization/test_quark.py` |
+| 2026-12-10 | [#71619](https://github.com/vllm-project/vllm/pull/71619) | merged | [MoE oracle][2/N] Move generic MXFP4 weight conversion onto the experts classes | `vllm/model_executor/layers/quantization/quark/quark_moe.py`, `tests/quantization/test_quark.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -6561,6 +6564,108 @@ diff -- vllm/model_executor/layers/quantization/quark/quark_moe.py
 AITER 升级后，ROCm MXFP4 专家路径不再修改进程级 BF16/FP8 开关，改为由专家与激活类型显式选择 BF16 或 MXFP8。应分别检查在线量化、预量化权重和共享专家分支，防止重复量化或误用后端。
 
 `backend = "AITER_MXFP4_BF16" if a4w4 else "AITER_MXFP4_MXFP8"` · [改动源码: `tests/kernels/moe/test_mori_mxfp8_dispatch.py`](https://github.com/vllm-project/vllm/blob/5cc33cdaa757c1911cc0b53569f723b9586cb452/tests/kernels/moe/test_mori_mxfp8_dispatch.py) · [完整补丁 980 行，21 个文件，+255/−157](https://github.com/vllm-project/vllm/pull/68160/files)
+
+### PR #68505 - [Refactor][Quantization] Split FP8 and int8 linear kernels into fp8/ and int8/, drop ScaledMM names
+
+- 链接: https://github.com/vllm-project/vllm/pull/68505
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/quantization/test_quark.py`；关联提交 `70d00f8b312e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 77 个文件，+1950/-1962，可读 patch 6628 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/quantization/test_quark.py` modified +13/-13 (26 lines); hunks: -26,13 +26,13; -141,9 +141,9 @@ def on_gfx950() -> bool:; symbols: on_gfx950, test_quark_fp8_ptpc_exposes_kernel_input_quant_key, test_quark_static_int8_moe_compilation, check_model，涉及 `on_gfx950, test_quark_fp8_ptpc_exposes_kernel_input_quant_key, test_quark_static_int8_moe_compilation`；`vllm/model_executor/kernels/linear/__init__.py` modified +207/-208 (415 lines); hunks: -1,15 +1,9; -22,9 +16,90; symbols: _batch_invariant_fp8_kernel, _resolve_backend_kernels，涉及 `_batch_invariant_fp8_kernel, _resolve_backend_kernels`；`vllm/model_executor/kernels/linear/scaled_mm/triton.py` removed +0/-283 (283 lines); hunks: -1,283 +0,0; symbols: TritonInt8ScaledMMLinearKernel, is_supported, can_implement, process_weights_after_loading，涉及 `TritonInt8ScaledMMLinearKernel, is_supported, can_implement`；`vllm/model_executor/kernels/linear/fp8/cpu.py` renamed +25/-237 (262 lines); hunks: -13,18 +13,14; -40,207 +36,7 @@ def _convert_bias_to_fp32(layer: torch.nn.Module) -> None:; symbols: _convert_bias_to_fp32, CPUInt8ScaledMMLinearKernel, is_supported, can_implement，涉及 `_convert_bias_to_fp32, CPUInt8ScaledMMLinearKernel, is_supported`。
+- 代码 diff 细节:
+  - `tests/quantization/test_quark.py` modified +13/-13 (26 lines); hunks: -26,13 +26,13; -141,9 +141,9 @@ def on_gfx950() -> bool:; symbols: on_gfx950, test_quark_fp8_ptpc_exposes_kernel_input_quant_key, test_quark_static_int8_moe_compilation, check_model
+  - `vllm/model_executor/kernels/linear/__init__.py` modified +207/-208 (415 lines); hunks: -1,15 +1,9; -22,9 +16,90; symbols: _batch_invariant_fp8_kernel, _resolve_backend_kernels
+  - `vllm/model_executor/kernels/linear/scaled_mm/triton.py` removed +0/-283 (283 lines); hunks: -1,283 +0,0; symbols: TritonInt8ScaledMMLinearKernel, is_supported, can_implement, process_weights_after_loading
+  - `vllm/model_executor/kernels/linear/fp8/cpu.py` renamed +25/-237 (262 lines); hunks: -13,18 +13,14; -40,207 +36,7 @@ def _convert_bias_to_fp32(layer: torch.nn.Module) -> None:; symbols: _convert_bias_to_fp32, CPUInt8ScaledMMLinearKernel, is_supported, can_implement
+  - `vllm/model_executor/kernels/linear/int8/cpu.py` added +219/-0 (219 lines); hunks: -0,0 +1,219; symbols: CPUInt8LinearKernel, is_supported, can_implement, process_weights_after_loading
+- 关键代码摘录:
+
+```diff
+diff -- tests/quantization/test_quark.py
+@@ -26,13 +26,13 @@
+-from vllm.model_executor.kernels.linear.scaled_mm.aiter import (
+-    AiterHipbMMPerTokenFp8ScaledMMLinearKernel,
+-    AiterPerTokenFp8ScaledMMLinearKernel,
+-    AiterPreshuffledPerTokenFp8ScaledMMLinearKernel,
++from vllm.model_executor.kernels.linear.fp8.aiter import (
++    AiterHipbMMPerTokenFp8LinearKernel,
+diff -- vllm/model_executor/kernels/linear/__init__.py
+@@ -1,15 +1,9 @@
+-"""This module re-exports linear kernel implementations to provide a
+-stable import interface during an ongoing reorganization. Upcoming
+-PRs will remove the scaled_mm and mixed_precision subdirectories
+-and reorganize kernels by provider (aiter, cutlass, flashinfer, etc.)
+-rather than by precision type. By centralizing exports here, we
+-minimize the need to update imports across other modules when the
+diff -- vllm/model_executor/kernels/linear/scaled_mm/triton.py
+@@ -1,283 +0,0 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/quantization/test_quark.py` modified +13/-13
+  - runtime: `vllm/model_executor/kernels/linear/__init__.py` modified +207/-208; `vllm/model_executor/kernels/linear/scaled_mm/triton.py` removed +0/-283; `vllm/model_executor/kernels/linear/fp8/cpu.py` renamed +25/-237; `vllm/model_executor/kernels/linear/int8/cpu.py` added +219/-0; `vllm/model_executor/kernels/linear/fp8/aiter.py` renamed +25/-123; `vllm/model_executor/kernels/linear/fp8/cutlass.py` renamed +10/-133
+- 验证与风险: 选中的变更文件包含测试 `tests/quantization/test_quark.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #56523 - [MoE] Complete transition of packed mxfp4 quantization methods to the mxfp4 oracle
+
+- 链接: https://github.com/vllm-project/vllm/pull/56523
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/quantization/test_quark.py`, `vllm/model_executor/layers/quantization/quark/quark_moe.py`；关联提交 `7db633e13724`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 29 个文件，+1526/-922，可读 patch 3324 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/layers/quantization/quark/quark_moe.py` modified +7/-3 (10 lines); hunks: -48,6 +48,7; -279,10 +280,10 @@ def get_moe_method(; symbols: get_moe_method, __init__, _setup_kernel，涉及 `get_moe_method, __init__, _setup_kernel`；`tests/quantization/test_quark.py` modified +1/-0 (1 lines); hunks: -1236,6 +1236,7 @@ def test_quark_mxfp4_non_gpt_oss_uses_standard_weight_layo...; symbols: test_quark_mxfp4_non_gpt_oss_uses_standard_weight_layout，涉及 `test_quark_mxfp4_non_gpt_oss_uses_standard_weight_layout`。
+- 代码 diff 细节:
+  - `vllm/model_executor/layers/quantization/quark/quark_moe.py` modified +7/-3 (10 lines); hunks: -48,6 +48,7; -279,10 +280,10 @@ def get_moe_method(; symbols: get_moe_method, __init__, _setup_kernel
+  - `tests/quantization/test_quark.py` modified +1/-0 (1 lines); hunks: -1236,6 +1236,7 @@ def test_quark_mxfp4_non_gpt_oss_uses_standard_weight_layo...; symbols: test_quark_mxfp4_non_gpt_oss_uses_standard_weight_layout
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/layers/quantization/quark/quark_moe.py
+@@ -48,6 +48,7 @@
++    _user_moe_activation_override,
+@@ -279,10 +280,10 @@ def get_moe_method(
+-            # All OCP MX schemes (W4A16, W4A8, etc.) handled by QuarkOCP_MX_MoEMethod
+-            # Backend selection happens inside via oracle
+-                module.moe_config, weight_quant_key, activation_quant_key
++                module.moe_config,
+diff -- tests/quantization/test_quark.py
+@@ -1236,6 +1236,7 @@ def test_quark_mxfp4_non_gpt_oss_uses_standard_weight_layout():
++    method.moe_activation_override = None
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/layers/quantization/quark/quark_moe.py` modified +7/-3
+  - tests: `tests/quantization/test_quark.py` modified +1/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/quantization/test_quark.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #71619 - [MoE oracle][2/N] Move generic MXFP4 weight conversion onto the experts classes
+
+- 链接: https://github.com/vllm-project/vllm/pull/71619
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/quantization/test_quark.py`, `vllm/model_executor/layers/quantization/quark/quark_moe.py`；关联提交 `4cdfa607fed7`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 34 个文件，+942/-633，可读 patch 2137 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/layers/quantization/quark/quark_moe.py` modified +1/-1 (2 lines); hunks: -1829,14 +1829,14 @@ def _setup_kernel(self, layer: RoutedExperts):; symbols: _setup_kernel，涉及 `_setup_kernel`；`tests/quantization/test_quark.py` modified +0/-1 (1 lines); hunks: -1288,7 +1288,6 @@ def test_quark_mxfp4_non_gpt_oss_uses_standard_weight_layo...; symbols: test_quark_mxfp4_non_gpt_oss_uses_standard_weight_layout，涉及 `test_quark_mxfp4_non_gpt_oss_uses_standard_weight_layout`。
+- 代码 diff 细节:
+  - `vllm/model_executor/layers/quantization/quark/quark_moe.py` modified +1/-1 (2 lines); hunks: -1829,14 +1829,14 @@ def _setup_kernel(self, layer: RoutedExperts):; symbols: _setup_kernel
+  - `tests/quantization/test_quark.py` modified +0/-1 (1 lines); hunks: -1288,7 +1288,6 @@ def test_quark_mxfp4_non_gpt_oss_uses_standard_weight_layo...; symbols: test_quark_mxfp4_non_gpt_oss_uses_standard_weight_layout
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/layers/quantization/quark/quark_moe.py
+@@ -1829,14 +1829,14 @@ def _setup_kernel(self, layer: RoutedExperts):
++                experts_cls=self.experts_cls,
+-                activation=self.moe.activation,
+diff -- tests/quantization/test_quark.py
+@@ -1288,7 +1288,6 @@ def test_quark_mxfp4_non_gpt_oss_uses_standard_weight_layout():
+-    assert standard_converter.call_args.kwargs["activation"] == MoEActivation.SILU
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/layers/quantization/quark/quark_moe.py` modified +1/-1
+  - tests: `tests/quantization/test_quark.py` modified +0/-1
+- 验证与风险: 选中的变更文件包含测试 `tests/quantization/test_quark.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

@@ -6,23 +6,23 @@
 | --- | --- |
 | `recipes/models/baidu/ERNIE-4.5-21B-A3B-PT.yaml` | 未匹配到收录的 PR |
 | `recipes/models/baidu/ERNIE-4.5-VL-28B-A3B-PT.yaml` | 未匹配到收录的 PR |
-| `tests/model_executor/test_ernie45_vl_mrope.py` | [#39753](https://github.com/vllm-project/vllm/pull/39753) |
+| `tests/model_executor/test_ernie45_vl_mrope.py` | 未匹配到收录的 PR |
 | `tests/models/multimodal/processing/test_ernie45_vl.py` | [#68122](https://github.com/vllm-project/vllm/pull/68122) |
-| `tests/reasoning/test_ernie45_reasoning_parser.py` | [#25027](https://github.com/vllm-project/vllm/pull/25027) |
+| `tests/reasoning/test_ernie45_reasoning_parser.py` | 未匹配到收录的 PR |
 | `tests/tool_parsers/test_ernie45_moe_tool_parser.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/layers/rotary_embedding/ernie45_vl_rope.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#55942](https://github.com/vllm-project/vllm/pull/55942) |
-| `vllm/model_executor/models/ernie45_moe.py` | [#20220](https://github.com/vllm-project/vllm/pull/20220), [#21586](https://github.com/vllm-project/vllm/pull/21586), [#21717](https://github.com/vllm-project/vllm/pull/21717), [#22100](https://github.com/vllm-project/vllm/pull/22100), [#25936](https://github.com/vllm-project/vllm/pull/25936), [#26684](https://github.com/vllm-project/vllm/pull/26684), [#27316](https://github.com/vllm-project/vllm/pull/27316), [#65983](https://github.com/vllm-project/vllm/pull/65983) |
-| `vllm/model_executor/models/ernie45_vl.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#24074](https://github.com/vllm-project/vllm/pull/24074), [#31274](https://github.com/vllm-project/vllm/pull/31274), [#39753](https://github.com/vllm-project/vllm/pull/39753), [#45254](https://github.com/vllm-project/vllm/pull/45254), [#51461](https://github.com/vllm-project/vllm/pull/51461), [#66937](https://github.com/vllm-project/vllm/pull/66937), [#68122](https://github.com/vllm-project/vllm/pull/68122) |
-| `vllm/model_executor/models/ernie45_vl_moe.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#24074](https://github.com/vllm-project/vllm/pull/24074), [#25936](https://github.com/vllm-project/vllm/pull/25936), [#26885](https://github.com/vllm-project/vllm/pull/26885) |
-| `vllm/model_executor/models/ernie_mtp.py` | [#22169](https://github.com/vllm-project/vllm/pull/22169), [#69087](https://github.com/vllm-project/vllm/pull/69087) |
-| `vllm/reasoning/ernie45_reasoning_parser.py` | [#25027](https://github.com/vllm-project/vllm/pull/25027), [#27973](https://github.com/vllm-project/vllm/pull/27973), [#46255](https://github.com/vllm-project/vllm/pull/46255) |
+| `vllm/model_executor/layers/rotary_embedding/ernie45_vl_rope.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/ernie45_moe.py` | [#65983](https://github.com/vllm-project/vllm/pull/65983) |
+| `vllm/model_executor/models/ernie45_vl.py` | [#66937](https://github.com/vllm-project/vllm/pull/66937), [#68122](https://github.com/vllm-project/vllm/pull/68122) |
+| `vllm/model_executor/models/ernie45_vl_moe.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/ernie_mtp.py` | [#69087](https://github.com/vllm-project/vllm/pull/69087) |
+| `vllm/reasoning/ernie45_reasoning_parser.py` | 未匹配到收录的 PR |
 | `vllm/tool_parsers/ernie45_tool_parser.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 23
-- 原文档显式引用补充 PR 数: 8
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 4
+- 原文档显式引用补充 PR 数: 27
 - 当前文档总 PR 数: 31
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

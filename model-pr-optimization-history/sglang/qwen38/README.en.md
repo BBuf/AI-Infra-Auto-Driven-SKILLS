@@ -16,11 +16,12 @@ the `qwen4-exp` slug, while its cookbook pages remain here.
 | File | Git-traced PRs |
 | --- | --- |
 | `docs/cookbook/autoregressive/Qwen/Qwen3.8-27B.mdx` | [#34860](https://github.com/sgl-project/sglang/pull/34860), [#34863](https://github.com/sgl-project/sglang/pull/34863), [#35064](https://github.com/sgl-project/sglang/pull/35064), [#35065](https://github.com/sgl-project/sglang/pull/35065), [#35121](https://github.com/sgl-project/sglang/pull/35121), [#35663](https://github.com/sgl-project/sglang/pull/35663), [#35753](https://github.com/sgl-project/sglang/pull/35753), [#35767](https://github.com/sgl-project/sglang/pull/35767), [#35786](https://github.com/sgl-project/sglang/pull/35786), [#35825](https://github.com/sgl-project/sglang/pull/35825), [#36020](https://github.com/sgl-project/sglang/pull/36020), [#36496](https://github.com/sgl-project/sglang/pull/36496), ... (13 total) |
-| `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` | [#36496](https://github.com/sgl-project/sglang/pull/36496), [#36499](https://github.com/sgl-project/sglang/pull/36499), [#37995](https://github.com/sgl-project/sglang/pull/37995), [#41046](https://github.com/sgl-project/sglang/pull/41046), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#43159](https://github.com/sgl-project/sglang/pull/43159), [#45245](https://github.com/sgl-project/sglang/pull/45245), [#47520](https://github.com/sgl-project/sglang/pull/47520), [#47560](https://github.com/sgl-project/sglang/pull/47560), [#47951](https://github.com/sgl-project/sglang/pull/47951), [#48432](https://github.com/sgl-project/sglang/pull/48432), [#48879](https://github.com/sgl-project/sglang/pull/48879), ... (13 total) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` | [#36496](https://github.com/sgl-project/sglang/pull/36496), [#36499](https://github.com/sgl-project/sglang/pull/36499), [#37995](https://github.com/sgl-project/sglang/pull/37995), [#41046](https://github.com/sgl-project/sglang/pull/41046), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#43159](https://github.com/sgl-project/sglang/pull/43159), [#45245](https://github.com/sgl-project/sglang/pull/45245), [#47520](https://github.com/sgl-project/sglang/pull/47520), [#47560](https://github.com/sgl-project/sglang/pull/47560), [#47951](https://github.com/sgl-project/sglang/pull/47951), [#48432](https://github.com/sgl-project/sglang/pull/48432), [#48879](https://github.com/sgl-project/sglang/pull/48879), ... (14 total) |
 | `docs/cookbook/autoregressive/Qwen/Qwen3.8.mdx` | [#34587](https://github.com/sgl-project/sglang/pull/34587), [#34590](https://github.com/sgl-project/sglang/pull/34590), [#34601](https://github.com/sgl-project/sglang/pull/34601), [#34860](https://github.com/sgl-project/sglang/pull/34860), [#45594](https://github.com/sgl-project/sglang/pull/45594) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_8_max.mdx` | [#34836](https://github.com/sgl-project/sglang/pull/34836), [#45574](https://github.com/sgl-project/sglang/pull/45574) |
 | `docs/src/snippets/_qwen38_mamba_ratio_calculator.jsx` | [#34860](https://github.com/sgl-project/sglang/pull/34860), [#35064](https://github.com/sgl-project/sglang/pull/35064), [#36020](https://github.com/sgl-project/sglang/pull/36020), [#38611](https://github.com/sgl-project/sglang/pull/38611) |
-| `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` | [#43083](https://github.com/sgl-project/sglang/pull/43083), [#45039](https://github.com/sgl-project/sglang/pull/45039) |
+| `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx` | [#56171](https://github.com/sgl-project/sglang/pull/56171), [#56364](https://github.com/sgl-project/sglang/pull/56364) |
+| `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` | [#43083](https://github.com/sgl-project/sglang/pull/43083), [#45039](https://github.com/sgl-project/sglang/pull/45039), [#56356](https://github.com/sgl-project/sglang/pull/56356), [#56672](https://github.com/sgl-project/sglang/pull/56672), [#57304](https://github.com/sgl-project/sglang/pull/57304) |
 | `docs/src/snippets/configs/Qwen/qwen3.8-27b-benchmarks.jsx` | [#34863](https://github.com/sgl-project/sglang/pull/34863), [#35065](https://github.com/sgl-project/sglang/pull/35065), [#36020](https://github.com/sgl-project/sglang/pull/36020) |
 | `docs/src/snippets/configs/Qwen/qwen3.8-27b.jsx` | [#34860](https://github.com/sgl-project/sglang/pull/34860), [#34863](https://github.com/sgl-project/sglang/pull/34863), [#35065](https://github.com/sgl-project/sglang/pull/35065), [#35121](https://github.com/sgl-project/sglang/pull/35121), [#35663](https://github.com/sgl-project/sglang/pull/35663), [#35753](https://github.com/sgl-project/sglang/pull/35753), [#35786](https://github.com/sgl-project/sglang/pull/35786), [#35825](https://github.com/sgl-project/sglang/pull/35825), [#36020](https://github.com/sgl-project/sglang/pull/36020), [#38611](https://github.com/sgl-project/sglang/pull/38611) |
 | `docs/src/snippets/configs/Qwen/qwen3.8-benchmarks.jsx` | [#34587](https://github.com/sgl-project/sglang/pull/34587) |
@@ -43,6 +44,7 @@ the `qwen4-exp` slug, while its cookbook pages remain here.
 | `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/__init__.py` | no retained PR matched this path |
 | `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/kernel.py` | no retained PR matched this path |
 | `rust/sglang-processor/src/render/models/qwen38.rs` | [#43689](https://github.com/sgl-project/sglang/pull/43689) |
+| `rust/sglang-processor/tests/fixtures/openai_parity/qwen3.8-27b-json-tool-calls.json` | no retained PR matched this path |
 | `rust/sglang-processor/tests/fixtures/openai_parity/qwen3.8-27b.json` | [#43689](https://github.com/sgl-project/sglang/pull/43689) |
 | `rust/sglang-processor/tests/fixtures/parity/qwen3.8-2.4t-a95b.json` | [#43689](https://github.com/sgl-project/sglang/pull/43689) |
 | `rust/sglang-processor/tests/fixtures/parity/qwen3.8-27b.json` | [#43689](https://github.com/sgl-project/sglang/pull/43689) |
@@ -53,10 +55,10 @@ the `qwen4-exp` slug, while its cookbook pages remain here.
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 37
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 42
 - Extra PRs preserved from existing docs: 1
-- Total PRs in this document: 38
+- Total PRs in this document: 43
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -102,6 +104,11 @@ the `qwen4-exp` slug, while its cookbook pages remain here.
 | 2026-11-09 | [#48879](https://github.com/sgl-project/sglang/pull/48879) | merged | [Doc] cookbook: Fix Qwen3.8-Flash-Next thinking-mode description | `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` |
 | 2026-12-06 | [#55406](https://github.com/sgl-project/sglang/pull/55406) | merged | [Doc] [AMD] cookbook: Qwen3.8-Flash-Next, add the MXFP4 option on MI355X with the v1.0.0 image recipe | `docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx`, `docs/src/snippets/configs/Qwen/qwen3.8-flash-next-benchmarks.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` |
 | 2026-12-07 | [#45594](https://github.com/sgl-project/sglang/pull/45594) | merged | [Doc] [NPU] cookbook: add A3 deployment scenario to Qwen3.8 | `docs/src/snippets/configs/Qwen/qwen3.8.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.8.mdx` |
+| 2026-12-08 | [#56171](https://github.com/sgl-project/sglang/pull/56171) | merged | [Doc] [AMD] cookbook: Add single-GPU Qwen3.8-Flash-Next FP8 AgentX recipe on MI355X | `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` |
+| 2026-12-08 | [#56356](https://github.com/sgl-project/sglang/pull/56356) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 RTX PRO 6000, GLM-5.3 B300 / H200) | `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` |
+| 2026-12-09 | [#56364](https://github.com/sgl-project/sglang/pull/56364) | merged | [Doc] cookbook: Restore the Qwen3.8-Flash-Next Mintlify preview | `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx` |
+| 2026-12-09 | [#56672](https://github.com/sgl-project/sglang/pull/56672) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 H200 concurrency points, Muse Spark GB300 on main) | `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` |
+| 2026-12-11 | [#57304](https://github.com/sgl-project/sglang/pull/57304) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3-Flash GB300 megakernel, MiniMax-M3.1-Flash GB300 Dynamo, Qwen3.8 B200 Dynamo agg) | `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1250,6 +1257,150 @@ No textual patch was returned by GitHub for the selected changed files.
 - Extracted files (not manually reviewed):
   - docs: `docs/src/snippets/configs/Qwen/qwen3.8.jsx` modified +112/-24; `docs/cookbook/autoregressive/Qwen/Qwen3.8.mdx` modified +26/-1
 - Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/Qwen/qwen3.8.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.8.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #56171 - [Doc] [AMD] cookbook: Add single-GPU Qwen3.8-Flash-Next FP8 AgentX recipe on MI355X
+
+- Link: https://github.com/sgl-project/sglang/pull/56171
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`, `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx`; associated commits `83f2bd6a5428`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +265/-185, 469 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx` added +242/-0 (242 lines); hunks: -0,0 +1,242; `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +23/-185 (208 lines); hunks: -71,202 +71,40 @@ import { Playground } from "/src/snippets/_playground.jsx";.
+- Code diff details:
+  - `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx` added +242/-0 (242 lines); hunks: -0,0 +1,242
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +23/-185 (208 lines); hunks: -71,202 +71,40 @@ import { Playground } from "/src/snippets/_playground.jsx";
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx
+@@ -0,0 +1,242 @@
++const checkpoint = "Qwen/Qwen3.8-Flash-Next-FP8";
++const configKey = "qwen3.8next-fp8-mi355x-sglang-agentic-mtp";
++const mxfp4Checkpoint = "amd/Qwen3.8-Flash-Next-Quark-MXFP4-AttnFP8-PLEFP8";
++const mxfp4ConfigKey = "qwen3.8next-fp4-mi355x-sglang-agentic-mtp";
++const hiCache = {
++  "--enable-hierarchical-cache": [],
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx
+@@ -71,202 +71,40 @@ import { Playground } from "/src/snippets/_playground.jsx";
+-Agentic workloads, such as coding agents and other multi-turn, tool-using assistants, send long prompts whose prefixes grow and repeat from turn to turn. Serving them well depends
++Agentic workloads reuse long prompt prefixes across turns. Select hardware, checkpoint, deployment shape, and concurrency to see the linked [InferenceX](https://inferencex.semiana
+-- **Router.** Each configuration was submitted behind one front door: Dynamo (`dynamo.frontend` with `dynamo.sglang` workers) or SGLang (`sglang.launch_server`, behind a router wh
+-- **KV offload.** Choose among these KV cache offloading mechanisms: none (GPU KV only), HiCache (host DRAM), or a Mooncake store attached through the external linker. The Mooncak
+-- **Container image.** Run the commands inside the image listed for each configuration. Several are SGLang nightly images, so flag names follow that image.
++- **Router.** Choose SGLang or Dynamo where available.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx` added +242/-0; `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +23/-185
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #56356 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 RTX PRO 6000, GLM-5.3 B300 / H200)
+
+- Link: https://github.com/sgl-project/sglang/pull/56356
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx`; associated commits `7f61bb6e6291`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +2258/-389, 3761 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` modified +542/-33 (575 lines); hunks: -1,36 +1,36; -39,8 +39,8 @@ export const agentx = {.
+- Code diff details:
+  - `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` modified +542/-33 (575 lines); hunks: -1,36 +1,36; -39,8 +39,8 @@ export const agentx = {
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx
+@@ -1,36 +1,36 @@
+-// (SemiAnalysisAI/InferenceX main@e2bd14eadc46 plus open PRs #5063, #5312, #5346, #5364, #5366, #5371, #5380), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@7e5bf5b5a26f plus open PRs #5063, #5312, #5346, #5371, #5417, #5418, #5419), with SA-specific settings removed.
+- "generatedOn": "2026-12-04",
++ "generatedOn": "2026-12-08",
+-  "main": "e2bd14eadc46b0fc2456680cb79b127331d06635",
++  "main": "7e5bf5b5a26f021510ce2c0a824852c99e141402",
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` modified +542/-33
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #56364 - [Doc] cookbook: Restore the Qwen3.8-Flash-Next Mintlify preview
+
+- Link: https://github.com/sgl-project/sglang/pull/56364
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx`; associated commits `93b812f0dff2`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +224/-108, 392 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx` modified +224/-108 (332 lines); hunks: -1,116 +1,31; -120,7 +35,88 @@ export const agentxMi355x = {.
+- Code diff details:
+  - `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx` modified +224/-108 (332 lines); hunks: -1,116 +1,31; -120,7 +35,88 @@ export const agentxMi355x = {
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx
+@@ -1,116 +1,31 @@
+-const checkpoint = "Qwen/Qwen3.8-Flash-Next-FP8";
+-const configKey = "qwen3.8next-fp8-mi355x-sglang-agentic-mtp";
+-const mxfp4Checkpoint = "amd/Qwen3.8-Flash-Next-Quark-MXFP4-AttnFP8-PLEFP8";
+-const mxfp4ConfigKey = "qwen3.8next-fp4-mi355x-sglang-agentic-mtp";
+-const hiCache = {
+-  "--enable-hierarchical-cache": [],
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx` modified +224/-108
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #56672 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 H200 concurrency points, Muse Spark GB300 on main)
+
+- Link: https://github.com/sgl-project/sglang/pull/56672
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx`; associated commits `3d3b1897043c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +678/-130, 1294 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` modified +571/-36 (607 lines); hunks: -1,13 +1,18; -20,7 +25,7 @@ export const agentx = {.
+- Code diff details:
+  - `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` modified +571/-36 (607 lines); hunks: -1,13 +1,18; -20,7 +25,7 @@ export const agentx = {
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx
+@@ -1,13 +1,18 @@
+-// (SemiAnalysisAI/InferenceX main@7e5bf5b5a26f plus open PRs #5063, #5312, #5346, #5371, #5417, #5418, #5419), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@303f14b87bbe plus open PRs #5312, #5346, #5371, #5417, #5418, #5419, #5460), with SA-specific settings removed.
+- "generatedOn": "2026-12-08",
++ "generatedOn": "2026-12-09",
+-  "main": "7e5bf5b5a26f021510ce2c0a824852c99e141402",
++  "main": "303f14b87bbea23e4d04e1846bc8b862f36e50c7",
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` modified +571/-36
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #57304 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3-Flash GB300 megakernel, MiniMax-M3.1-Flash GB300 Dynamo, Qwen3.8 B200 Dynamo agg)
+
+- Link: https://github.com/sgl-project/sglang/pull/57304
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx`; associated commits `ddaf8161086f`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +2442/-1012, 5107 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` modified +1217/-60 (1277 lines); hunks: -1,16 +1,31; -28,15 +43,10 @@ export const agentx = {.
+- Code diff details:
+  - `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` modified +1217/-60 (1277 lines); hunks: -1,16 +1,31; -28,15 +43,10 @@ export const agentx = {
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx
+@@ -1,16 +1,31 @@
+-// (SemiAnalysisAI/InferenceX main@303f14b87bbe plus open PRs #5312, #5346, #5371, #5417, #5418, #5419, #5460), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@ccea2e536c2d plus open PRs #5312, #5346, #5417, #5418, #5419, #5488, #5490, #5506, #5516), with SA-specific settings removed.
+- "generatedOn": "2026-12-09",
++ "generatedOn": "2026-12-11",
+-  "main": "303f14b87bbea23e4d04e1846bc8b862f36e50c7",
++  "main": "ccea2e536c2daeef06647ab8626ca0f4975c4470",
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` modified +1217/-60
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
 ## Gap-Closure Notes
 

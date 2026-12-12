@@ -4,7 +4,7 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` | [#32945](https://github.com/sgl-project/sglang/pull/32945), [#34357](https://github.com/sgl-project/sglang/pull/34357), [#35194](https://github.com/sgl-project/sglang/pull/35194), [#36245](https://github.com/sgl-project/sglang/pull/36245), [#38374](https://github.com/sgl-project/sglang/pull/38374), [#39104](https://github.com/sgl-project/sglang/pull/39104), [#39358](https://github.com/sgl-project/sglang/pull/39358), [#39572](https://github.com/sgl-project/sglang/pull/39572), [#41849](https://github.com/sgl-project/sglang/pull/41849), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#46017](https://github.com/sgl-project/sglang/pull/46017), [#46032](https://github.com/sgl-project/sglang/pull/46032), ... (19 total) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` | [#32945](https://github.com/sgl-project/sglang/pull/32945), [#34357](https://github.com/sgl-project/sglang/pull/34357), [#35194](https://github.com/sgl-project/sglang/pull/35194), [#36245](https://github.com/sgl-project/sglang/pull/36245), [#38374](https://github.com/sgl-project/sglang/pull/38374), [#39104](https://github.com/sgl-project/sglang/pull/39104), [#39358](https://github.com/sgl-project/sglang/pull/39358), [#39572](https://github.com/sgl-project/sglang/pull/39572), [#41849](https://github.com/sgl-project/sglang/pull/41849), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#46017](https://github.com/sgl-project/sglang/pull/46017), [#46032](https://github.com/sgl-project/sglang/pull/46032), ... (20 total) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_122b.mdx` | no retained PR matched this path |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_35b_a3b.mdx` | no retained PR matched this path |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_397b.mdx` | [#47990](https://github.com/sgl-project/sglang/pull/47990) |
@@ -12,12 +12,12 @@
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_5_35b_a3b.mdx` | no retained PR matched this path |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_5_397b.mdx` | no retained PR matched this path |
 | `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` | [#43083](https://github.com/sgl-project/sglang/pull/43083), [#44712](https://github.com/sgl-project/sglang/pull/44712), [#53253](https://github.com/sgl-project/sglang/pull/53253), [#53280](https://github.com/sgl-project/sglang/pull/53280) |
-| `docs/src/snippets/autoregressive/qwen35-deployment.jsx` | [#32945](https://github.com/sgl-project/sglang/pull/32945), [#34357](https://github.com/sgl-project/sglang/pull/34357), [#35445](https://github.com/sgl-project/sglang/pull/35445), [#36245](https://github.com/sgl-project/sglang/pull/36245), [#37360](https://github.com/sgl-project/sglang/pull/37360), [#38374](https://github.com/sgl-project/sglang/pull/38374), [#39104](https://github.com/sgl-project/sglang/pull/39104), [#39358](https://github.com/sgl-project/sglang/pull/39358), [#39572](https://github.com/sgl-project/sglang/pull/39572), [#40770](https://github.com/sgl-project/sglang/pull/40770), [#41849](https://github.com/sgl-project/sglang/pull/41849), [#46017](https://github.com/sgl-project/sglang/pull/46017), ... (16 total) |
+| `docs/src/snippets/autoregressive/qwen35-deployment.jsx` | [#32945](https://github.com/sgl-project/sglang/pull/32945), [#34357](https://github.com/sgl-project/sglang/pull/34357), [#35445](https://github.com/sgl-project/sglang/pull/35445), [#36245](https://github.com/sgl-project/sglang/pull/36245), [#37360](https://github.com/sgl-project/sglang/pull/37360), [#38374](https://github.com/sgl-project/sglang/pull/38374), [#39104](https://github.com/sgl-project/sglang/pull/39104), [#39358](https://github.com/sgl-project/sglang/pull/39358), [#39572](https://github.com/sgl-project/sglang/pull/39572), [#40770](https://github.com/sgl-project/sglang/pull/40770), [#41849](https://github.com/sgl-project/sglang/pull/41849), [#46017](https://github.com/sgl-project/sglang/pull/46017), ... (17 total) |
 | `python/sglang/srt/arg_groups/model_overrides/qwen3_5.py` | no retained PR matched this path |
 | `python/sglang/srt/configs/qwen3_5.py` | [#18489](https://github.com/sgl-project/sglang/pull/18489) |
-| `python/sglang/srt/models/qwen3_5.py` | [#17784](https://github.com/sgl-project/sglang/pull/17784), [#18489](https://github.com/sgl-project/sglang/pull/18489), [#18538](https://github.com/sgl-project/sglang/pull/18538), [#18544](https://github.com/sgl-project/sglang/pull/18544), [#18860](https://github.com/sgl-project/sglang/pull/18860), [#18937](https://github.com/sgl-project/sglang/pull/18937), [#19070](https://github.com/sgl-project/sglang/pull/19070), [#19220](https://github.com/sgl-project/sglang/pull/19220), [#19411](https://github.com/sgl-project/sglang/pull/19411), [#19484](https://github.com/sgl-project/sglang/pull/19484), [#19670](https://github.com/sgl-project/sglang/pull/19670), [#19767](https://github.com/sgl-project/sglang/pull/19767), ... (146 total) |
-| `python/sglang/srt/models/qwen3_5_mtp.py` | [#18489](https://github.com/sgl-project/sglang/pull/18489), [#18538](https://github.com/sgl-project/sglang/pull/18538), [#18860](https://github.com/sgl-project/sglang/pull/18860), [#18926](https://github.com/sgl-project/sglang/pull/18926), [#18937](https://github.com/sgl-project/sglang/pull/18937), [#19391](https://github.com/sgl-project/sglang/pull/19391), [#19767](https://github.com/sgl-project/sglang/pull/19767), [#20918](https://github.com/sgl-project/sglang/pull/20918), [#23146](https://github.com/sgl-project/sglang/pull/23146), [#23331](https://github.com/sgl-project/sglang/pull/23331), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#30137](https://github.com/sgl-project/sglang/pull/30137), ... (29 total) |
-| `python/sglang/srt/models/qwen3_5_text.py` | [#32401](https://github.com/sgl-project/sglang/pull/32401), [#33889](https://github.com/sgl-project/sglang/pull/33889), [#34771](https://github.com/sgl-project/sglang/pull/34771), [#35758](https://github.com/sgl-project/sglang/pull/35758), [#40068](https://github.com/sgl-project/sglang/pull/40068), [#42002](https://github.com/sgl-project/sglang/pull/42002), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#55790](https://github.com/sgl-project/sglang/pull/55790) |
+| `python/sglang/srt/models/qwen3_5.py` | [#17784](https://github.com/sgl-project/sglang/pull/17784), [#18489](https://github.com/sgl-project/sglang/pull/18489), [#18538](https://github.com/sgl-project/sglang/pull/18538), [#18544](https://github.com/sgl-project/sglang/pull/18544), [#18860](https://github.com/sgl-project/sglang/pull/18860), [#18937](https://github.com/sgl-project/sglang/pull/18937), [#19070](https://github.com/sgl-project/sglang/pull/19070), [#19220](https://github.com/sgl-project/sglang/pull/19220), [#19411](https://github.com/sgl-project/sglang/pull/19411), [#19484](https://github.com/sgl-project/sglang/pull/19484), [#19670](https://github.com/sgl-project/sglang/pull/19670), [#19767](https://github.com/sgl-project/sglang/pull/19767), ... (149 total) |
+| `python/sglang/srt/models/qwen3_5_mtp.py` | [#18489](https://github.com/sgl-project/sglang/pull/18489), [#18538](https://github.com/sgl-project/sglang/pull/18538), [#18860](https://github.com/sgl-project/sglang/pull/18860), [#18926](https://github.com/sgl-project/sglang/pull/18926), [#18937](https://github.com/sgl-project/sglang/pull/18937), [#19391](https://github.com/sgl-project/sglang/pull/19391), [#19767](https://github.com/sgl-project/sglang/pull/19767), [#20918](https://github.com/sgl-project/sglang/pull/20918), [#23146](https://github.com/sgl-project/sglang/pull/23146), [#23331](https://github.com/sgl-project/sglang/pull/23331), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#30137](https://github.com/sgl-project/sglang/pull/30137), ... (30 total) |
+| `python/sglang/srt/models/qwen3_5_text.py` | [#32401](https://github.com/sgl-project/sglang/pull/32401), [#33889](https://github.com/sgl-project/sglang/pull/33889), [#34771](https://github.com/sgl-project/sglang/pull/34771), [#35758](https://github.com/sgl-project/sglang/pull/35758), [#40068](https://github.com/sgl-project/sglang/pull/40068), [#42002](https://github.com/sgl-project/sglang/pull/42002), [#44702](https://github.com/sgl-project/sglang/pull/44702), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#55790](https://github.com/sgl-project/sglang/pull/55790) |
 | `rust/sglang-processor/tests/fixtures/mm_parity/qwen3.5-0.8b.json` | no retained PR matched this path |
 | `test/lm_eval_configs/Qwen3.5-397B-A17B.yaml` | no retained PR matched this path |
 | `test/manual/4-gpu-models/test_qwen35_fp4_triton.py` | no retained PR matched this path |
@@ -29,12 +29,12 @@
 | `test/registered/amd/perf/mi30x/test_qwen35_fp8_perf_amd.py` | [#21669](https://github.com/sgl-project/sglang/pull/21669) |
 | `test/registered/amd/perf/mi35x/test_qwen35_fp8_ar_fusion_mi35x.py` | [#24651](https://github.com/sgl-project/sglang/pull/24651) |
 | `test/registered/amd/perf/mi35x/test_qwen35_fp8_fixed_length_bench_mi35x.py` | [#54380](https://github.com/sgl-project/sglang/pull/54380) |
-| `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py` | [#21669](https://github.com/sgl-project/sglang/pull/21669) |
+| `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py` | [#21669](https://github.com/sgl-project/sglang/pull/21669), [#55848](https://github.com/sgl-project/sglang/pull/55848) |
 | `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_agentx_mi35x.py` | [#49534](https://github.com/sgl-project/sglang/pull/49534) |
 | `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_fixed_length_bench_mi35x.py` | [#54380](https://github.com/sgl-project/sglang/pull/54380) |
 | `test/registered/amd/test_qwen35_gdn_online_mxfp4.py` | [#43839](https://github.com/sgl-project/sglang/pull/43839) |
 | `test/registered/amd/test_qwen35_gdn_packed_fp8_in_proj.py` | [#39902](https://github.com/sgl-project/sglang/pull/39902), [#50024](https://github.com/sgl-project/sglang/pull/50024) |
-| `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` | [#39902](https://github.com/sgl-project/sglang/pull/39902), [#47899](https://github.com/sgl-project/sglang/pull/47899), [#50024](https://github.com/sgl-project/sglang/pull/50024) |
+| `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` | [#39902](https://github.com/sgl-project/sglang/pull/39902), [#47899](https://github.com/sgl-project/sglang/pull/47899), [#50024](https://github.com/sgl-project/sglang/pull/50024), [#56813](https://github.com/sgl-project/sglang/pull/56813) |
 | `test/registered/amd/test_qwen35_moe_softmax_topk.py` | [#39986](https://github.com/sgl-project/sglang/pull/39986) |
 | `test/registered/attention/test_qwen35_deterministic.py` | [#27869](https://github.com/sgl-project/sglang/pull/27869) |
 | `test/registered/cpu/test_qwen35_35b_a3b_gptq_int4.py` | no retained PR matched this path |
@@ -50,7 +50,7 @@
 | `test/registered/npu/accuracy/qwen3_5_9b/test_npu_qwen3_5_9b_bf16_1p_gsm8k.py` | no retained PR matched this path |
 | `test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py` | [#39047](https://github.com/sgl-project/sglang/pull/39047) |
 | `test/registered/unit/layers/attention/test_flashinfer_multi_item_scoring.py` | [#46755](https://github.com/sgl-project/sglang/pull/46755) |
-| `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` | [#39741](https://github.com/sgl-project/sglang/pull/39741), [#56084](https://github.com/sgl-project/sglang/pull/56084) |
+| `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` | [#39741](https://github.com/sgl-project/sglang/pull/39741), [#44702](https://github.com/sgl-project/sglang/pull/44702), [#56084](https://github.com/sgl-project/sglang/pull/56084) |
 | `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py` | [#31220](https://github.com/sgl-project/sglang/pull/31220), [#44491](https://github.com/sgl-project/sglang/pull/44491), [#55842](https://github.com/sgl-project/sglang/pull/55842) |
 | `test/registered/unit/models/test_qwen3_5_mtp_quant_config.py` | [#39064](https://github.com/sgl-project/sglang/pull/39064) |
 | `test/registered/unit/models/test_qwen3_5_packed_weight_loader.py` | [#23062](https://github.com/sgl-project/sglang/pull/23062), [#51579](https://github.com/sgl-project/sglang/pull/51579) |
@@ -61,10 +61,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 194
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 200
 - Extra PRs preserved from existing docs: 45
-- Total PRs in this document: 239
+- Total PRs in this document: 245
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -311,6 +311,12 @@
 | 2026-12-07 | [#46755](https://github.com/sgl-project/sglang/pull/46755) | merged | [Fix] attention: Synchronize Qwen3.5 text MIS MRoPE positions | `test/registered/unit/layers/attention/test_flashinfer_multi_item_scoring.py`, `python/sglang/srt/layers/attention/flashinfer_backend.py` |
 | 2026-12-07 | [#55674](https://github.com/sgl-project/sglang/pull/55674) | merged | [Feat] config: Load qwen4 and qwen4_moe checkpoints as Qwen4-Exp | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/qwen3_5.py`, `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` |
+| 2026-12-08 | [#56161](https://github.com/sgl-project/sglang/pull/56161) | merged | [Doc] [NPU] cookbook: add Qwen3.5 dense Atlas A3 recipes | `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
+| 2026-12-09 | [#55848](https://github.com/sgl-project/sglang/pull/55848) | merged | [CI] [AMD] nightly: Drop the MI35x Qwen3.5 FP8 perf step covered by the fixed-length bench | `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py` |
+| 2026-12-09 | [#55193](https://github.com/sgl-project/sglang/pull/55193) | merged | [Perf] [AMD] qwen4-exp: Qwen4 Day0-4 Pack the BF16 GDN input projections and take tuned row-major small-M GEMMs on gfx950 | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-12-09 | [#55785](https://github.com/sgl-project/sglang/pull/55785) | merged | [Chore] model-execution: Trim redundant comments and tests | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-12-11 | [#44702](https://github.com/sgl-project/sglang/pull/44702) | merged | [Feat] model-loader: Add model-aware checkpoint shard selection for Qwen MTP | `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`, `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` |
+| 2026-12-11 | [#56813](https://github.com/sgl-project/sglang/pull/56813) | merged | [CI] [AMD] qwen3.5: Expect BF16 GDN in_proj packing for qwen4_exp on ROCm | `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -7384,6 +7390,187 @@ Public dense and MoE checkpoint types use different architecture names from the 
 Weight-name mapping and automatic loading were imported from the models package by loaders and model implementations. Their common home is now model_loader.auto_loader; the changed checkpoint classes import the shared implementation there. Check importability and a load with remapped names. This refactor alone establishes no change in serving speed.
 
 `from sglang.srt.model_loader.auto_loader import WeightsMapper` · [Changed source: `python/sglang/srt/layers/quantization/base_config.py`](https://github.com/sgl-project/sglang/blob/ff9b508f36b3d6ab5a26ec63e902e2a2389325a5/python/sglang/srt/layers/quantization/base_config.py) · [Full patch, 1,231 lines, 42 files, +290/−286](https://github.com/sgl-project/sglang/pull/56084/files)
+
+### PR #56161 - [Doc] [NPU] cookbook: add Qwen3.5 dense Atlas A3 recipes
+
+- Link: https://github.com/sgl-project/sglang/pull/56161
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx`; associated commits `214cdae83982`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +134/-15, 219 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +126/-14 (140 lines); hunks: -4,7 +4,7 @@ export const Qwen35Deployment = () => {; -21,6 +21,10 @@ export const Qwen35Deployment = () => {; `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +8/-1 (9 lines); hunks: -389,8 +389,15 @@ The Atlas A3 recipes use `swr.cn-southwest-2.myhuaweicloud.....
+- Code diff details:
+  - `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +126/-14 (140 lines); hunks: -4,7 +4,7 @@ export const Qwen35Deployment = () => {; -21,6 +21,10 @@ export const Qwen35Deployment = () => {
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +8/-1 (9 lines); hunks: -389,8 +389,15 @@ The Atlas A3 recipes use `swr.cn-southwest-2.myhuaweicloud....
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/autoregressive/qwen35-deployment.jsx
+@@ -4,7 +4,7 @@ export const Qwen35Deployment = () => {
+-  // Dense models (standard transformer):
++  // Dense models (Gated Delta Networks + full attention, hybrid architecture):
+@@ -21,6 +21,10 @@ export const Qwen35Deployment = () => {
++  //
++  // Ascend A3 requirements (each card exposes two dies):
++  //   397B-A17B: 8 cards / 16 dies, W4A8, TP16; 122B-A10B / 35B-A3B: 4 cards / 8 dies, BF16, TP8;
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
+@@ -389,8 +389,15 @@ The Atlas A3 recipes use `swr.cn-southwest-2.myhuaweicloud.com/base_image/docker
++- **27B**: 1 card / 2 dies, BF16, TP2. Weights: [Qwen/Qwen3.5-27B](https://www.modelscope.cn/models/Qwen/Qwen3.5-27B).
++- **9B**: 1 card / 2 dies, BF16, TP2. Weights: [Qwen/Qwen3.5-9B](https://www.modelscope.cn/models/Qwen/Qwen3.5-9B).
++- **4B**: 1 card (single die), BF16, TP1. Weights: [Qwen/Qwen3.5-4B](https://www.modelscope.cn/models/Qwen/Qwen3.5-4B).
++- **2B**: 1 card (single die), BF16, TP1. Weights: [Qwen/Qwen3.5-2B](https://www.modelscope.cn/models/Qwen/Qwen3.5-2B).
++- **0.8B**: 1 card (single die), BF16, TP1. Weights: [Qwen/Qwen3.5-0.8B](https://www.modelscope.cn/models/Qwen/Qwen3.5-0.8B).
+-Select the size and **Atlas A3** in the [command generator](#3-1-basic-configuration), set `MODEL_PATH`, and run the generated command inside that image. Host setup and verificati
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +126/-14; `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +8/-1
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #55848 - [CI] [AMD] nightly: Drop the MI35x Qwen3.5 FP8 perf step covered by the fixed-length bench
+
+- Link: https://github.com/sgl-project/sglang/pull/55848
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py`; associated commits `9936ae103f7b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +4/-15, 33 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py` modified +4/-1 (5 lines); hunks: -16,7 +16,10.
+- Code diff details:
+  - `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py` modified +4/-1 (5 lines); hunks: -16,7 +16,10
+- Key code excerpts:
+
+```diff
+diff -- test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py
+@@ -16,7 +16,10 @@
+-    est_time=5400, suite="nightly-perf-test-8-gpu-amd-mi35x-qwen35-fp8", nightly=True
++    est_time=5400,
++    suite="nightly-perf-test-8-gpu-amd-mi35x-qwen35-fp8",
++    nightly=True,
++    disabled="Covered by the MI35x fixed-length bench in nightly-benchmark-amd.yml",
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py` modified +4/-1
+- Risk and verification: The selected diff files include tests in `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #55193 - [Perf] [AMD] qwen4-exp: Qwen4 Day0-4 Pack the BF16 GDN input projections and take tuned row-major small-M GEMMs on gfx950
+
+- Link: https://github.com/sgl-project/sglang/pull/55193
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/qwen3_5.py`; associated commits `8e172904b779`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +103/-11, 181 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/qwen3_5.py` modified +13/-9 (22 lines); hunks: -166,7 +166,7; -176,6 +176,10; symbols: finalize_fused_in_proj, _forward_input_proj, touching `finalize_fused_in_proj, _forward_input_proj`.
+- Code diff details:
+  - `python/sglang/srt/models/qwen3_5.py` modified +13/-9 (22 lines); hunks: -166,7 +166,7; -176,6 +176,10; symbols: finalize_fused_in_proj, _forward_input_proj
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -166,7 +166,7 @@
+-# qwen4_exp shares these classes; on ROCm it packs only the Quark FP8 projections.
++# qwen4_exp shares these classes; on ROCm the FP8 allowlist also covers BF16 in_proj packing.
+@@ -176,6 +176,10 @@
++    from sglang.kernels.ops.gemm.bf16_tiled_small_m_gemm import (
++        rowmajor_gemm,
++        rowmajor_gemm_applies,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +13/-9
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/qwen3_5.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #55785 - [Chore] model-execution: Trim redundant comments and tests
+
+- Link: https://github.com/sgl-project/sglang/pull/55785
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/qwen3_5.py`; associated commits `c8a0c0108df4`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 17 files, +21/-178, 329 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/qwen3_5.py` modified +1/-2 (3 lines); hunks: -3004,8 +3004,7 @@ def get_model_config_for_expert_location(cls, config):; symbols: get_model_config_for_expert_location, _qwen3_5_shared_experts_fusion_disable_reason, touching `get_model_config_for_expert_location, _qwen3_5_shared_experts_fusion_disable_reason`.
+- Code diff details:
+  - `python/sglang/srt/models/qwen3_5.py` modified +1/-2 (3 lines); hunks: -3004,8 +3004,7 @@ def get_model_config_for_expert_location(cls, config):; symbols: get_model_config_for_expert_location, _qwen3_5_shared_experts_fusion_disable_reason
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -3004,8 +3004,7 @@ def get_model_config_for_expert_location(cls, config):
+-    """Why this Qwen3.5 checkpoint cannot fuse its shared expert, or None.
+-    ROCm MXFP4 and CuTe DSL all-reduce fusion need a standalone shared expert.
++    """ROCm MXFP4 and CuTe DSL all-reduce fusion need a standalone shared expert.
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +1/-2
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/qwen3_5.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #44702 - [Feat] model-loader: Add model-aware checkpoint shard selection for Qwen MTP
+
+- Link: https://github.com/sgl-project/sglang/pull/44702
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5_text.py`, `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py`; associated commits `b98ec870b89d`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 15 files, +454/-40, 750 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/qwen3_5.py` modified +14/-12 (26 lines); hunks: -1713,6 +1713,10 @@ def forward(; -2023,9 +2027,7 @@ def load_weights(self, weights: Iterable[Tuple[str, torch....; symbols: forward, Qwen3_5ForCausalLM, is_unused_checkpoint_weight, load_weights, touching `forward, Qwen3_5ForCausalLM, is_unused_checkpoint_weight`; `python/sglang/srt/models/qwen3_5_mtp.py` modified +14/-9 (23 lines); hunks: -112,7 +112,19 @@ def _mtp_quant_config(quant_config):; -380,10 +392,7 @@ def load_fused_expert_weights(; symbols: _mtp_quant_config, Qwen3_5ForCausalLMMTP, is_unused_checkpoint_weight, and, touching `_mtp_quant_config, Qwen3_5ForCausalLMMTP, is_unused_checkpoint_weight`; `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` modified +8/-0 (8 lines); hunks: -71,6 +71,14 @@ def _make_dummy_loader_module(; symbols: _make_dummy_loader_module, _DummyModel, __init__, touching `_make_dummy_loader_module, _DummyModel, __init__`; `python/sglang/srt/models/qwen3_5_text.py` modified +3/-0 (3 lines); hunks: -49,6 +49,9; symbols: Qwen3_5ForCausalLM, is_unused_checkpoint_weight, touching `Qwen3_5ForCausalLM, is_unused_checkpoint_weight`.
+- Code diff details:
+  - `python/sglang/srt/models/qwen3_5.py` modified +14/-12 (26 lines); hunks: -1713,6 +1713,10 @@ def forward(; -2023,9 +2027,7 @@ def load_weights(self, weights: Iterable[Tuple[str, torch....; symbols: forward, Qwen3_5ForCausalLM, is_unused_checkpoint_weight, load_weights
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +14/-9 (23 lines); hunks: -112,7 +112,19 @@ def _mtp_quant_config(quant_config):; -380,10 +392,7 @@ def load_fused_expert_weights(; symbols: _mtp_quant_config, Qwen3_5ForCausalLMMTP, is_unused_checkpoint_weight, and
+  - `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` modified +8/-0 (8 lines); hunks: -71,6 +71,14 @@ def _make_dummy_loader_module(; symbols: _make_dummy_loader_module, _DummyModel, __init__
+  - `python/sglang/srt/models/qwen3_5_text.py` modified +3/-0 (3 lines); hunks: -49,6 +49,9; symbols: Qwen3_5ForCausalLM, is_unused_checkpoint_weight
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -1713,6 +1713,10 @@ def forward(
++    @staticmethod
++    def is_unused_checkpoint_weight(name: str) -> bool:
++        return "rotary_emb.inv_freq" in name or "mtp" in name
+@@ -2023,9 +2027,7 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.Tensor]]):
+-            if "rotary_emb.inv_freq" in name:
+-                continue
+diff -- python/sglang/srt/models/qwen3_5_mtp.py
+@@ -112,7 +112,19 @@ def _mtp_quant_config(quant_config):
++_EMBEDDING_WEIGHT_NAMES = (
++    "model.embed_tokens.weight",
++    "model.language_model.embed_tokens.weight",
++)
++    @staticmethod
++    def is_unused_checkpoint_weight(name: str) -> bool:
+diff -- test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py
+@@ -71,6 +71,14 @@ def _make_dummy_loader_module(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +14/-12; `python/sglang/srt/models/qwen3_5_mtp.py` modified +14/-9; `python/sglang/srt/models/qwen3_5_text.py` modified +3/-0
+  - tests: `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` modified +8/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #56813 - [CI] [AMD] qwen3.5: Expect BF16 GDN in_proj packing for qwen4_exp on ROCm
+
+- Link: https://github.com/sgl-project/sglang/pull/56813
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/amd/test_qwen35_gdn_packed_in_proj.py`; associated commits `9f2ac72f7e33`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +3/-3, 23 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` modified +3/-3 (6 lines); hunks: -115,11 +115,11 @@ def linear(rows):; -146,7 +146,7 @@ def test_cuda_packing_keeps_qwen4_support(self):; symbols: linear, test_rocm_packing_is_limited_to_qwen35, test_rocm_packing_is_limited_to_allowlist, test_cuda_packing_keeps_qwen4_support, touching `linear, test_rocm_packing_is_limited_to_qwen35, test_rocm_packing_is_limited_to_allowlist`.
+- Code diff details:
+  - `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` modified +3/-3 (6 lines); hunks: -115,11 +115,11 @@ def linear(rows):; -146,7 +146,7 @@ def test_cuda_packing_keeps_qwen4_support(self):; symbols: linear, test_rocm_packing_is_limited_to_qwen35, test_rocm_packing_is_limited_to_allowlist, test_cuda_packing_keeps_qwen4_support
+- Key code excerpts:
+
+```diff
+diff -- test/registered/amd/test_qwen35_gdn_packed_in_proj.py
+@@ -115,11 +115,11 @@ def linear(rows):
+-    def test_rocm_packing_is_limited_to_qwen35(self):
++    def test_rocm_packing_is_limited_to_allowlist(self):
+-            ("qwen4_exp_text", False),
++            ("qwen4_exp_text", True),
+@@ -146,7 +146,7 @@ def test_cuda_packing_keeps_qwen4_support(self):
+-        # qwen4_exp runs the hook for FP8 packing; finalize keeps its BF16 path off.
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` modified +3/-3
+- Risk and verification: The selected diff files include tests in `test/registered/amd/test_qwen35_gdn_packed_in_proj.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

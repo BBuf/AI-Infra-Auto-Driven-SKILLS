@@ -8,7 +8,7 @@
 | `docs/src/snippets/autoregressive/gpt-oss-deployment.jsx` | 未匹配到收录的 PR |
 | `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` | [#54712](https://github.com/sgl-project/sglang/pull/54712) |
 | `python/sglang/srt/function_call/gpt_oss_detector.py` | [#9043](https://github.com/sgl-project/sglang/pull/9043), [#9190](https://github.com/sgl-project/sglang/pull/9190), [#9657](https://github.com/sgl-project/sglang/pull/9657) |
-| `python/sglang/srt/models/gpt_oss.py` | [#8824](https://github.com/sgl-project/sglang/pull/8824), [#8843](https://github.com/sgl-project/sglang/pull/8843), [#8944](https://github.com/sgl-project/sglang/pull/8944), [#9028](https://github.com/sgl-project/sglang/pull/9028), [#9146](https://github.com/sgl-project/sglang/pull/9146), [#9161](https://github.com/sgl-project/sglang/pull/9161), [#9359](https://github.com/sgl-project/sglang/pull/9359), [#9433](https://github.com/sgl-project/sglang/pull/9433), [#9469](https://github.com/sgl-project/sglang/pull/9469), [#9783](https://github.com/sgl-project/sglang/pull/9783), [#14197](https://github.com/sgl-project/sglang/pull/14197), [#16775](https://github.com/sgl-project/sglang/pull/16775), ... (26 total) |
+| `python/sglang/srt/models/gpt_oss.py` | [#8824](https://github.com/sgl-project/sglang/pull/8824), [#8843](https://github.com/sgl-project/sglang/pull/8843), [#8944](https://github.com/sgl-project/sglang/pull/8944), [#9028](https://github.com/sgl-project/sglang/pull/9028), [#9146](https://github.com/sgl-project/sglang/pull/9146), [#9161](https://github.com/sgl-project/sglang/pull/9161), [#9359](https://github.com/sgl-project/sglang/pull/9359), [#9433](https://github.com/sgl-project/sglang/pull/9433), [#9469](https://github.com/sgl-project/sglang/pull/9469), [#9783](https://github.com/sgl-project/sglang/pull/9783), [#14197](https://github.com/sgl-project/sglang/pull/14197), [#16775](https://github.com/sgl-project/sglang/pull/16775), ... (27 total) |
 | `python/sglang/test/gpt_oss_common.py` | [#16426](https://github.com/sgl-project/sglang/pull/16426) |
 | `test/registered/amd/accuracy/mi30x/test_gpt_oss_eval_amd.py` | 未匹配到收录的 PR |
 | `test/registered/amd/accuracy/mi35x/test_gpt_oss_eval_mi35x.py` | [#26884](https://github.com/sgl-project/sglang/pull/26884) |
@@ -26,14 +26,15 @@
 | `test/registered/mlx/models_e2e/test_gpt_oss_mlx_correctness.py` | [#30050](https://github.com/sgl-project/sglang/pull/30050) |
 | `test/registered/page_major/test_page_major_gpt_oss.py` | 未匹配到收录的 PR |
 | `test/registered/unit/models/test_gpt_oss_expert_loader_layout.py` | 未匹配到收录的 PR |
+| `test/registered/unit/models/test_gpt_oss_pp_loader.py` | [#55649](https://github.com/sgl-project/sglang/pull/55649) |
 | `test/registered/unit/models/test_gpt_oss_runai_ownership.py` | [#38908](https://github.com/sgl-project/sglang/pull/38908) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 36
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 37
 - 原文档显式引用补充 PR 数: 21
-- 当前文档总 PR 数: 57
+- 当前文档总 PR 数: 58
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -98,6 +99,7 @@
 | 2026-10-11 | [#43624](https://github.com/sgl-project/sglang/pull/43624) | merged | [Model] Keep gpt-oss router logits batch-invariant under deterministic inference | `python/sglang/srt/models/gpt_oss.py` |
 | 2026-11-10 | [#47398](https://github.com/sgl-project/sglang/pull/47398) | merged | [Feat] [AMD] gpt-oss: Mixed W4A8 MoE on gfx1250, Gluon below a token count and FlyDSL above | `python/sglang/srt/models/gpt_oss.py`, `test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py` |
 | 2026-12-05 | [#54712](https://github.com/sgl-project/sglang/pull/54712) | merged | [Perf] [SM90] gpt_oss: Use Marlin MXFP4 MoE runner and support block-sharded TP | `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` |
+| 2026-12-08 | [#55649](https://github.com/sgl-project/sglang/pull/55649) | merged | [Fix] gpt-oss: Fix expert weight loading with pipeline parallelism | `test/registered/unit/models/test_gpt_oss_pp_loader.py`, `python/sglang/srt/models/gpt_oss.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1881,6 +1883,43 @@ diff -- python/sglang/srt/arg_groups/model_overrides/gpt_oss.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` modified +2/-2
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #55649 - [Fix] gpt-oss: Fix expert weight loading with pipeline parallelism
+
+- 链接: https://github.com/sgl-project/sglang/pull/55649
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/gpt_oss.py`, `test/registered/unit/models/test_gpt_oss_pp_loader.py`；关联提交 `e35602d73444`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+118/-11，可读 patch 164 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_gpt_oss_pp_loader.py` added +94/-0 (94 lines); hunks: -0,0 +1,94; symbols: build_middle_stage_model, weight_loader, gate_up_weights, TestGptOssPipelineParallelLoader，涉及 `build_middle_stage_model, weight_loader, gate_up_weights`；`python/sglang/srt/models/gpt_oss.py` modified +22/-11 (33 lines); hunks: -930,6 +930,20 @@ def load_weights(; -975,6 +989,8 @@ def _load_mxfp4_experts_weights(self, weights):; symbols: load_weights, _is_on_this_pp_rank, _load_weights_mxfp4, _load_mxfp4_experts_weights，涉及 `load_weights, _is_on_this_pp_rank, _load_weights_mxfp4`。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_gpt_oss_pp_loader.py` added +94/-0 (94 lines); hunks: -0,0 +1,94; symbols: build_middle_stage_model, weight_loader, gate_up_weights, TestGptOssPipelineParallelLoader
+  - `python/sglang/srt/models/gpt_oss.py` modified +22/-11 (33 lines); hunks: -930,6 +930,20 @@ def load_weights(; -975,6 +989,8 @@ def _load_mxfp4_experts_weights(self, weights):; symbols: load_weights, _is_on_this_pp_rank, _load_weights_mxfp4, _load_mxfp4_experts_weights
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/models/test_gpt_oss_pp_loader.py
+@@ -0,0 +1,94 @@
++"""GPT-OSS expert loaders skip weights owned by other PP stages."""
++from sglang.test.ci.ci_register import register_cpu_ci
++from sglang.test.test_utils import maybe_stub_sgl_kernel
++register_cpu_ci(est_time=5, suite="base-a-test-cpu")
++maybe_stub_sgl_kernel()
++import unittest
+diff -- python/sglang/srt/models/gpt_oss.py
+@@ -930,6 +930,20 @@ def load_weights(
++    def _is_on_this_pp_rank(self, name: str) -> bool:
++        """Whether this PP rank owns the layer of a weight name.
++        Every PP rank reads the whole checkpoint, and layers owned by other
++        ranks are PPMissingLayer placeholders. Every loader calls this with
++        the name it is about to resolve, before touching that layer's modules.
++        """
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_gpt_oss_pp_loader.py` added +94/-0
+  - runtime: `python/sglang/srt/models/gpt_oss.py` modified +22/-11
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_gpt_oss_pp_loader.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

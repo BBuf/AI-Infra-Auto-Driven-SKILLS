@@ -1,6 +1,6 @@
 # TokenSpeed Model PR Optimization History
 
-Refresh: `2026-12-08`. Source head: `lightseekorg/tokenspeed@8573652c428e41d8c5c735fe502534092c20108c`.
+Refresh: `2026-12-12`. Source head: `lightseekorg/tokenspeed@d7261b01b9626ac04e12c3f8becded104a4cf68c`.
 
 Current model families:
 

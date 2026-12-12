@@ -5,13 +5,13 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `docs/cookbook/autoregressive/Google/Gemma4.mdx` | [#44851](https://github.com/sgl-project/sglang/pull/44851), [#46816](https://github.com/sgl-project/sglang/pull/46816), [#49511](https://github.com/sgl-project/sglang/pull/49511) |
-| `docs/src/snippets/autoregressive/gemma4-deployment.jsx` | [#44851](https://github.com/sgl-project/sglang/pull/44851) |
+| `docs/src/snippets/autoregressive/gemma4-deployment.jsx` | [#44851](https://github.com/sgl-project/sglang/pull/44851), [#56377](https://github.com/sgl-project/sglang/pull/56377) |
 | `python/sglang/kernels/aot/csrc/cpu/model/gemma4.cpp` | [#53022](https://github.com/sgl-project/sglang/pull/53022) |
 | `python/sglang/kernels/ops/layernorm/gemma4_fused_ops.py` | 未匹配到收录的 PR |
 | `python/sglang/kernels/ops/moe/gemma4_routing.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/arg_groups/model_overrides/gemma4.py` | [#41293](https://github.com/sgl-project/sglang/pull/41293) |
 | `python/sglang/srt/dllm/algorithm/gemma4_renoise.py` | [#49782](https://github.com/sgl-project/sglang/pull/49782) |
-| `python/sglang/srt/function_call/gemma4_detector.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#48034](https://github.com/sgl-project/sglang/pull/48034), [#51592](https://github.com/sgl-project/sglang/pull/51592), [#51616](https://github.com/sgl-project/sglang/pull/51616) |
+| `python/sglang/srt/function_call/gemma4_detector.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#48034](https://github.com/sgl-project/sglang/pull/48034), [#51592](https://github.com/sgl-project/sglang/pull/51592), [#51616](https://github.com/sgl-project/sglang/pull/51616), [#52648](https://github.com/sgl-project/sglang/pull/52648), [#55284](https://github.com/sgl-project/sglang/pull/55284) |
 | `python/sglang/srt/layers/communication/gemma4_ar_fusion.py` | [#48563](https://github.com/sgl-project/sglang/pull/48563), [#50002](https://github.com/sgl-project/sglang/pull/50002), [#50228](https://github.com/sgl-project/sglang/pull/50228) |
 | `python/sglang/srt/models/gemma4_audio.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952) |
 | `python/sglang/srt/models/gemma4_causal.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#22498](https://github.com/sgl-project/sglang/pull/22498), [#23280](https://github.com/sgl-project/sglang/pull/23280), [#24048](https://github.com/sgl-project/sglang/pull/24048), [#24436](https://github.com/sgl-project/sglang/pull/24436), [#24696](https://github.com/sgl-project/sglang/pull/24696), [#25054](https://github.com/sgl-project/sglang/pull/25054), [#25284](https://github.com/sgl-project/sglang/pull/25284), [#26026](https://github.com/sgl-project/sglang/pull/26026), [#26147](https://github.com/sgl-project/sglang/pull/26147), [#26502](https://github.com/sgl-project/sglang/pull/26502), [#27471](https://github.com/sgl-project/sglang/pull/27471), ... (21 total) |
@@ -41,10 +41,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 47
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 50
 - 原文档显式引用补充 PR 数: 21
-- 当前文档总 PR 数: 68
+- 当前文档总 PR 数: 71
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -120,6 +120,9 @@
 | 2026-12-03 | [#53022](https://github.com/sgl-project/sglang/pull/53022) | merged | [Perf] [CPU] gemma4: Fuse attention, FFN, and MoE routing operators | `python/sglang/srt/models/gemma4_causal.py`, `python/sglang/kernels/aot/csrc/cpu/model/gemma4.cpp` |
 | 2026-12-03 | [#52081](https://github.com/sgl-project/sglang/pull/52081) | merged | [Fix] gemma4: Make DFlash drafts work on a Gemma-4 target | `python/sglang/srt/models/gemma4_causal.py`, `python/sglang/srt/models/gemma4_mm.py` |
 | 2026-12-05 | [#55519](https://github.com/sgl-project/sglang/pull/55519) | merged | [Test] gemma4: Give the AR fusion final-site check the ld_reduce rounding bound | `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` |
+| 2026-12-10 | [#56377](https://github.com/sgl-project/sglang/pull/56377) | merged | [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for Llama-3.1, Gemma-4, EmbeddingGemma2, and Ornith-1.0 | `docs/src/snippets/autoregressive/gemma4-deployment.jsx` |
+| 2026-12-11 | [#55284](https://github.com/sgl-project/sglang/pull/55284) | merged | [Fix] function_call: Flush Gemma 4 text held for a partial tool marker | `python/sglang/srt/function_call/gemma4_detector.py` |
+| 2026-12-11 | [#52648](https://github.com/sgl-project/sglang/pull/52648) | merged | [Fix] function_call: Drop Gemma 4 tool calls cut off by max_tokens | `python/sglang/srt/function_call/gemma4_detector.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2275,6 +2278,86 @@ diff -- test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py
 - 提取文件（未人工审阅）:
   - tests: `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py` modified +3/-1
 - 验证与风险: 选中的变更文件包含测试 `test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #56377 - [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for Llama-3.1, Gemma-4, EmbeddingGemma2, and Ornith-1.0
+
+- 链接: https://github.com/sgl-project/sglang/pull/56377
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/autoregressive/gemma4-deployment.jsx`；关联提交 `00c7f4363f01`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+39/-9，可读 patch 117 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/autoregressive/gemma4-deployment.jsx` modified +9/-3 (12 lines); hunks: -256,8 +256,13 @@ export const Gemma4Deployment = () => {; -449,7 +454,8 @@ export const Gemma4Deployment = () => {。
+- 代码 diff 细节:
+  - `docs/src/snippets/autoregressive/gemma4-deployment.jsx` modified +9/-3 (12 lines); hunks: -256,8 +256,13 @@ export const Gemma4Deployment = () => {; -449,7 +454,8 @@ export const Gemma4Deployment = () => {
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/autoregressive/gemma4-deployment.jsx
+@@ -256,8 +256,13 @@ export const Gemma4Deployment = () => {
+-      if (optionName === 'hardware' && value === 'xeon') {
+-        next.checkpoint = 'standard';
++      if (
++        (optionName === 'hardware' && value === 'xeon') ||
++        (next.hardware === 'xeon' && optionName === 'modelSize')
++      ) {
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/autoregressive/gemma4-deployment.jsx` modified +9/-3
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/autoregressive/gemma4-deployment.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #55284 - [Fix] function_call: Flush Gemma 4 text held for a partial tool marker
+
+- 链接: https://github.com/sgl-project/sglang/pull/55284
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/function_call/gemma4_detector.py`；关联提交 `aaeeb3bf65a4`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+25/-0，可读 patch 39 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/gemma4_detector.py` modified +6/-0 (6 lines); hunks: -436,6 +436,12 @@ def parse_streaming_increment(; symbols: parse_streaming_increment, finish, supports_structural_tag，涉及 `parse_streaming_increment, finish, supports_structural_tag`。
+- 代码 diff 细节:
+  - `python/sglang/srt/function_call/gemma4_detector.py` modified +6/-0 (6 lines); hunks: -436,6 +436,12 @@ def parse_streaming_increment(; symbols: parse_streaming_increment, finish, supports_structural_tag
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/function_call/gemma4_detector.py
+@@ -436,6 +436,12 @@ def parse_streaming_increment(
++    def finish(self, tools: List[Tool]) -> StreamingParseResult:
++        """Release text held while waiting for a possible opening marker."""
++        text = "" if self.is_inside_tool_call else self._buffer
++        self._buffer = ""
++        return StreamingParseResult(normal_text=text)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/function_call/gemma4_detector.py` modified +6/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/gemma4_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #52648 - [Fix] function_call: Drop Gemma 4 tool calls cut off by max_tokens
+
+- 链接: https://github.com/sgl-project/sglang/pull/52648
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/function_call/gemma4_detector.py`；关联提交 `e30a82e1b3c1`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+41/-8，可读 patch 76 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/gemma4_detector.py` modified +12/-8 (20 lines); hunks: -264,19 +264,23 @@ def _extract_tool_calls(text: str) -> tuple[str, list[tupl...; -291,7 +295,7 @@ def detect_and_parse(self, text: str, tools: List[Tool]) ->...; symbols: _extract_tool_calls, detect_and_parse，涉及 `_extract_tool_calls, detect_and_parse`。
+- 代码 diff 细节:
+  - `python/sglang/srt/function_call/gemma4_detector.py` modified +12/-8 (20 lines); hunks: -264,19 +264,23 @@ def _extract_tool_calls(text: str) -> tuple[str, list[tupl...; -291,7 +295,7 @@ def detect_and_parse(self, text: str, tools: List[Tool]) ->...; symbols: _extract_tool_calls, detect_and_parse
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/function_call/gemma4_detector.py
+@@ -264,19 +264,23 @@ def _extract_tool_calls(text: str) -> tuple[str, list[tuple[str, str]]]:
+-            if end == -1:
+-                break
+-            inner = text[start + len(TOOL_CALL_START) : end]
++            inner = text[
++                start + len(TOOL_CALL_START) : end if end != -1 else None
++            ].lstrip(" \n\t")
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/function_call/gemma4_detector.py` modified +12/-8
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/gemma4_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

@@ -1,51 +1,68 @@
 # vLLM Qwen4-Exp (Qwen3.8-Flash-Next) 模型 PR 优化历史
 
+## 2026-12-12 · Qwen4Exp 超连接在第 32 行选哪条路径
+
+[PR #73348](https://github.com/vllm-project/vllm/pull/73348) 于 2026-12-10 14:45:37 UTC 合入。
+完整阅读了 `1880c74db67125a5ae452a493806bee73babc2f2` 的 21 行 diff，唯一改动是 [vllm/models/qwen4_exp/nvidia/hyperconnection.py](https://github.com/vllm-project/vllm/blob/5f121cffb49909094ea8bc34ed6523656296afb0/vllm/models/qwen4_exp/nvidia/hyperconnection.py#L236-L281)（+6/−3）。
+
+`mix` 和 `combine_and_mix` 都把低秩激活及归一化后的各路输入交给 `_up_gate_mix`。
+选择分支时读取本次调用的 `xn.shape[0]`。长提示词可能被分成多次调用。旧的大行数路径需要先写出门控投影，再读回来计算加权平均。SM120 系列新增 `if self._use_hc_up_gate_mix_triton and num_tokens > 32:`，满足条件时可以融合投影与混合。
+
+| 本次调用行数 | SM120 系列 | SM80 系列 |
+| --- | --- | --- |
+| 32 | CuTe small-M | Triton |
+| 33 | Triton | Triton |
+
+表中假设两种内核都可用、关闭批次不变性、投影层未被包装。[初始化](https://github.com/vllm-project/vllm/blob/5f121cffb49909094ea8bc34ed6523656296afb0/vllm/models/qwen4_exp/nvidia/hyperconnection.py#L163-L171)还检查权重形状与残差流是否适用。LoRA 包装后必须调用模块本身以保留增量。
+
+**验证。** 本地在 CPU 上提取分支，替换平台和内核为测试桩。验证 SM120 的 32、33 行和 SM80 的 32 行，以及包装投影层或禁用内核后的回退路径。上游作者使用 RTX PRO 6000 Blackwell 和 Qwen4-35B-A3B-FP8，在 8192 token 预填充下各跑四次，报告 TTFT 中位数从 348.9 降至 339.2 毫秒。此处未复测 GPU 性能。在其他卡上要先确认行数、实际内核和数值一致性。
+
 ## 模型实现文件覆盖
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `tests/evals/qwen4_exp/README.md` | [#53896](https://github.com/vllm-project/vllm/pull/53896) |
-| `tests/evals/qwen4_exp/__init__.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896) |
+| `tests/evals/qwen4_exp/README.md` | 未匹配到收录的 PR |
+| `tests/evals/qwen4_exp/__init__.py` | 未匹配到收录的 PR |
 | `tests/evals/qwen4_exp/configs/Qwen3.8-Flash-Next-FP8-rocm.yaml` | 未匹配到收录的 PR |
-| `tests/evals/qwen4_exp/configs/Qwen3.8-Flash-Next-FP8.yaml` | [#53896](https://github.com/vllm-project/vllm/pull/53896) |
-| `tests/evals/qwen4_exp/configs/models-b200.txt` | [#53896](https://github.com/vllm-project/vllm/pull/53896) |
-| `tests/evals/qwen4_exp/configs/models-h200.txt` | [#53896](https://github.com/vllm-project/vllm/pull/53896) |
+| `tests/evals/qwen4_exp/configs/Qwen3.8-Flash-Next-FP8.yaml` | 未匹配到收录的 PR |
+| `tests/evals/qwen4_exp/configs/models-b200.txt` | 未匹配到收录的 PR |
+| `tests/evals/qwen4_exp/configs/models-h200.txt` | 未匹配到收录的 PR |
 | `tests/evals/qwen4_exp/configs/models-rocm.txt` | 未匹配到收录的 PR |
-| `tests/evals/qwen4_exp/conftest.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896) |
-| `tests/evals/qwen4_exp/test_accuracy.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896) |
-| `tests/models/qwen4_exp/__init__.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896) |
+| `tests/evals/qwen4_exp/conftest.py` | 未匹配到收录的 PR |
+| `tests/evals/qwen4_exp/test_accuracy.py` | 未匹配到收录的 PR |
+| `tests/models/qwen4_exp/__init__.py` | 未匹配到收录的 PR |
 | `tests/models/qwen4_exp/amd_specialized_decode/test_mono_forward_dispatch.py` | [#71973](https://github.com/vllm-project/vllm/pull/71973) |
 | `tests/models/qwen4_exp/amd_specialized_decode/test_mono_full.py` | [#71973](https://github.com/vllm-project/vllm/pull/71973) |
-| `tests/models/qwen4_exp/amd_specialized_decode/test_mono_gdn.py` | [#71973](https://github.com/vllm-project/vllm/pull/71973) |
-| `tests/models/qwen4_exp/test_config.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#55272](https://github.com/vllm-project/vllm/pull/55272), [#56322](https://github.com/vllm-project/vllm/pull/56322), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#59958](https://github.com/vllm-project/vllm/pull/59958), [#60234](https://github.com/vllm-project/vllm/pull/60234), [#61471](https://github.com/vllm-project/vllm/pull/61471), [#61770](https://github.com/vllm-project/vllm/pull/61770), [#62318](https://github.com/vllm-project/vllm/pull/62318), [#62675](https://github.com/vllm-project/vllm/pull/62675), [#62847](https://github.com/vllm-project/vllm/pull/62847), [#67725](https://github.com/vllm-project/vllm/pull/67725), ... (13 total) |
-| `tests/models/qwen4_exp/test_hc_ops.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#54687](https://github.com/vllm-project/vllm/pull/54687), [#58957](https://github.com/vllm-project/vllm/pull/58957), [#64898](https://github.com/vllm-project/vllm/pull/64898), [#66461](https://github.com/vllm-project/vllm/pull/66461), [#66784](https://github.com/vllm-project/vllm/pull/66784), [#66791](https://github.com/vllm-project/vllm/pull/66791), [#68154](https://github.com/vllm-project/vllm/pull/68154), [#70160](https://github.com/vllm-project/vllm/pull/70160), [#70750](https://github.com/vllm-project/vllm/pull/70750), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#71876](https://github.com/vllm-project/vllm/pull/71876), ... (13 total) |
-| `tests/models/qwen4_exp/test_hc_ops_amd.py` | [#59442](https://github.com/vllm-project/vllm/pull/59442), [#66307](https://github.com/vllm-project/vllm/pull/66307), [#71659](https://github.com/vllm-project/vllm/pull/71659) |
-| `tests/models/qwen4_exp/test_mega_moe.py` | [#64315](https://github.com/vllm-project/vllm/pull/64315) |
-| `tests/models/qwen4_exp/test_model_xpu.py` | [#71866](https://github.com/vllm-project/vllm/pull/71866) |
-| `tests/models/qwen4_exp/test_ple.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#54371](https://github.com/vllm-project/vllm/pull/54371), [#54517](https://github.com/vllm-project/vllm/pull/54517), [#54722](https://github.com/vllm-project/vllm/pull/54722), [#55272](https://github.com/vllm-project/vllm/pull/55272), [#55309](https://github.com/vllm-project/vllm/pull/55309), [#55375](https://github.com/vllm-project/vllm/pull/55375), [#56273](https://github.com/vllm-project/vllm/pull/56273), [#56322](https://github.com/vllm-project/vllm/pull/56322), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#57497](https://github.com/vllm-project/vllm/pull/57497), [#58489](https://github.com/vllm-project/vllm/pull/58489), ... (22 total) |
-| `tests/models/qwen4_exp/test_qsa_amd.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#60650](https://github.com/vllm-project/vllm/pull/60650), [#61529](https://github.com/vllm-project/vllm/pull/61529), [#62589](https://github.com/vllm-project/vllm/pull/62589), [#62590](https://github.com/vllm-project/vllm/pull/62590), [#64110](https://github.com/vllm-project/vllm/pull/64110), [#65474](https://github.com/vllm-project/vllm/pull/65474), [#71659](https://github.com/vllm-project/vllm/pull/71659) |
-| `tests/models/qwen4_exp/test_qsa_prepare.py` | [#57097](https://github.com/vllm-project/vllm/pull/57097), [#59533](https://github.com/vllm-project/vllm/pull/59533), [#64110](https://github.com/vllm-project/vllm/pull/64110), [#70349](https://github.com/vllm-project/vllm/pull/70349), [#71659](https://github.com/vllm-project/vllm/pull/71659) |
-| `tests/models/qwen4_exp/test_qsa_prepare_amd.py` | [#61529](https://github.com/vllm-project/vllm/pull/61529), [#64110](https://github.com/vllm-project/vllm/pull/64110) |
-| `tests/models/qwen4_exp/test_qsa_reference.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#54513](https://github.com/vllm-project/vllm/pull/54513), [#54873](https://github.com/vllm-project/vllm/pull/54873), [#54890](https://github.com/vllm-project/vllm/pull/54890), [#54915](https://github.com/vllm-project/vllm/pull/54915), [#55272](https://github.com/vllm-project/vllm/pull/55272), [#55309](https://github.com/vllm-project/vllm/pull/55309), [#55557](https://github.com/vllm-project/vllm/pull/55557), [#57097](https://github.com/vllm-project/vllm/pull/57097), [#58961](https://github.com/vllm-project/vllm/pull/58961), [#59528](https://github.com/vllm-project/vllm/pull/59528), [#60023](https://github.com/vllm-project/vllm/pull/60023), ... (24 total) |
-| `tests/models/qwen4_exp/test_qsa_xpu.py` | [#71866](https://github.com/vllm-project/vllm/pull/71866) |
-| `tests/models/qwen4_exp/test_tpsp.py` | [#56322](https://github.com/vllm-project/vllm/pull/56322), [#61471](https://github.com/vllm-project/vllm/pull/61471) |
-| `vllm/model_executor/warmup/qwen4_exp_qsa_warmup.py` | [#54513](https://github.com/vllm-project/vllm/pull/54513), [#54873](https://github.com/vllm-project/vllm/pull/54873), [#64110](https://github.com/vllm-project/vllm/pull/64110), [#67741](https://github.com/vllm-project/vllm/pull/67741), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#72087](https://github.com/vllm-project/vllm/pull/72087) |
-| `vllm/models/qwen4_exp/__init__.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#71866](https://github.com/vllm-project/vllm/pull/71866) |
-| `vllm/models/qwen4_exp/amd/__init__.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896) |
-| `vllm/models/qwen4_exp/amd/hyperconnection.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#59442](https://github.com/vllm-project/vllm/pull/59442), [#61454](https://github.com/vllm-project/vllm/pull/61454), [#66784](https://github.com/vllm-project/vllm/pull/66784) |
-| `vllm/models/qwen4_exp/amd/low_latency_gemm.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896) |
-| `vllm/models/qwen4_exp/amd/model.py` | [#51289](https://github.com/vllm-project/vllm/pull/51289), [#53896](https://github.com/vllm-project/vllm/pull/53896), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#60021](https://github.com/vllm-project/vllm/pull/60021), [#60234](https://github.com/vllm-project/vllm/pull/60234), [#60650](https://github.com/vllm-project/vllm/pull/60650), [#61471](https://github.com/vllm-project/vllm/pull/61471), [#71973](https://github.com/vllm-project/vllm/pull/71973), [#71999](https://github.com/vllm-project/vllm/pull/71999) |
-| `vllm/models/qwen4_exp/amd/model_state.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#60234](https://github.com/vllm-project/vllm/pull/60234), [#62675](https://github.com/vllm-project/vllm/pull/62675) |
-| `vllm/models/qwen4_exp/amd/mtp.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#60021](https://github.com/vllm-project/vllm/pull/60021), [#60234](https://github.com/vllm-project/vllm/pull/60234), [#60650](https://github.com/vllm-project/vllm/pull/60650), [#61471](https://github.com/vllm-project/vllm/pull/61471), [#61770](https://github.com/vllm-project/vllm/pull/61770), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#71973](https://github.com/vllm-project/vllm/pull/71973), [#71999](https://github.com/vllm-project/vllm/pull/71999) |
-| `vllm/models/qwen4_exp/amd/ops/__init__.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896) |
-| `vllm/models/qwen4_exp/amd/ops/hc.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#64820](https://github.com/vllm-project/vllm/pull/64820) |
-| `vllm/models/qwen4_exp/amd/ops/qsa.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#60650](https://github.com/vllm-project/vllm/pull/60650), [#61529](https://github.com/vllm-project/vllm/pull/61529), [#62589](https://github.com/vllm-project/vllm/pull/62589), [#62590](https://github.com/vllm-project/vllm/pull/62590), [#65474](https://github.com/vllm-project/vllm/pull/65474), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#71992](https://github.com/vllm-project/vllm/pull/71992) |
-| `vllm/models/qwen4_exp/amd/ops/qsa_prepare.py` | [#61529](https://github.com/vllm-project/vllm/pull/61529) |
-| `vllm/models/qwen4_exp/amd/ops/sequence_parallel.py` | [#61471](https://github.com/vllm-project/vllm/pull/61471) |
-| `vllm/models/qwen4_exp/amd/ple_layer.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#56273](https://github.com/vllm-project/vllm/pull/56273), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#57497](https://github.com/vllm-project/vllm/pull/57497), [#60021](https://github.com/vllm-project/vllm/pull/60021), [#61454](https://github.com/vllm-project/vllm/pull/61454), [#61471](https://github.com/vllm-project/vllm/pull/61471), [#68574](https://github.com/vllm-project/vllm/pull/68574) |
-| `vllm/models/qwen4_exp/amd/qsa.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#59945](https://github.com/vllm-project/vllm/pull/59945), [#60650](https://github.com/vllm-project/vllm/pull/60650), [#61529](https://github.com/vllm-project/vllm/pull/61529), [#64110](https://github.com/vllm-project/vllm/pull/64110), [#65812](https://github.com/vllm-project/vllm/pull/65812), [#70114](https://github.com/vllm-project/vllm/pull/70114), [#71973](https://github.com/vllm-project/vllm/pull/71973) |
-| `vllm/models/qwen4_exp/amd/qsa_indexer.py` | [#60650](https://github.com/vllm-project/vllm/pull/60650), [#62589](https://github.com/vllm-project/vllm/pull/62589), [#64110](https://github.com/vllm-project/vllm/pull/64110), [#65474](https://github.com/vllm-project/vllm/pull/65474), [#71659](https://github.com/vllm-project/vllm/pull/71659) |
-| `vllm/models/qwen4_exp/amd/specialized_decode/README.md` | [#71973](https://github.com/vllm-project/vllm/pull/71973) |
+| `tests/models/qwen4_exp/amd_specialized_decode/test_mono_gdn.py` | [#71973](https://github.com/vllm-project/vllm/pull/71973), [#72507](https://github.com/vllm-project/vllm/pull/72507) |
+| `tests/models/qwen4_exp/test_config.py` | [#62847](https://github.com/vllm-project/vllm/pull/62847), [#67725](https://github.com/vllm-project/vllm/pull/67725), [#71659](https://github.com/vllm-project/vllm/pull/71659) |
+| `tests/models/qwen4_exp/test_hc_ops.py` | [#66784](https://github.com/vllm-project/vllm/pull/66784), [#66791](https://github.com/vllm-project/vllm/pull/66791), [#68154](https://github.com/vllm-project/vllm/pull/68154), [#70160](https://github.com/vllm-project/vllm/pull/70160), [#70750](https://github.com/vllm-project/vllm/pull/70750), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#71876](https://github.com/vllm-project/vllm/pull/71876), [#72079](https://github.com/vllm-project/vllm/pull/72079), [#72080](https://github.com/vllm-project/vllm/pull/72080), [#72560](https://github.com/vllm-project/vllm/pull/72560) |
+| `tests/models/qwen4_exp/test_hc_ops_amd.py` | [#59442](https://github.com/vllm-project/vllm/pull/59442), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#73162](https://github.com/vllm-project/vllm/pull/73162) |
+| `tests/models/qwen4_exp/test_mega_moe.py` | 未匹配到收录的 PR |
+| `tests/models/qwen4_exp/test_model_xpu.py` | [#71866](https://github.com/vllm-project/vllm/pull/71866), [#71939](https://github.com/vllm-project/vllm/pull/71939) |
+| `tests/models/qwen4_exp/test_ple.py` | [#59848](https://github.com/vllm-project/vllm/pull/59848), [#62847](https://github.com/vllm-project/vllm/pull/62847), [#68574](https://github.com/vllm-project/vllm/pull/68574), [#68684](https://github.com/vllm-project/vllm/pull/68684), [#71939](https://github.com/vllm-project/vllm/pull/71939), [#73162](https://github.com/vllm-project/vllm/pull/73162) |
+| `tests/models/qwen4_exp/test_ple_xpu.py` | [#71939](https://github.com/vllm-project/vllm/pull/71939) |
+| `tests/models/qwen4_exp/test_qsa_amd.py` | [#60650](https://github.com/vllm-project/vllm/pull/60650), [#62589](https://github.com/vllm-project/vllm/pull/62589), [#62590](https://github.com/vllm-project/vllm/pull/62590), [#65474](https://github.com/vllm-project/vllm/pull/65474), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#73162](https://github.com/vllm-project/vllm/pull/73162) |
+| `tests/models/qwen4_exp/test_qsa_prepare.py` | [#70349](https://github.com/vllm-project/vllm/pull/70349), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#73459](https://github.com/vllm-project/vllm/pull/73459) |
+| `tests/models/qwen4_exp/test_qsa_prepare_amd.py` | 未匹配到收录的 PR |
+| `tests/models/qwen4_exp/test_qsa_reference.py` | [#66512](https://github.com/vllm-project/vllm/pull/66512), [#67728](https://github.com/vllm-project/vllm/pull/67728), [#67741](https://github.com/vllm-project/vllm/pull/67741), [#69735](https://github.com/vllm-project/vllm/pull/69735), [#69882](https://github.com/vllm-project/vllm/pull/69882), [#70187](https://github.com/vllm-project/vllm/pull/70187), [#70349](https://github.com/vllm-project/vllm/pull/70349), [#71242](https://github.com/vllm-project/vllm/pull/71242), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#72087](https://github.com/vllm-project/vllm/pull/72087), [#73459](https://github.com/vllm-project/vllm/pull/73459) |
+| `tests/models/qwen4_exp/test_qsa_xpu.py` | [#71866](https://github.com/vllm-project/vllm/pull/71866), [#71939](https://github.com/vllm-project/vllm/pull/71939) |
+| `tests/models/qwen4_exp/test_tpsp.py` | [#73162](https://github.com/vllm-project/vllm/pull/73162) |
+| `vllm/model_executor/warmup/qwen4_exp_qsa_warmup.py` | [#67741](https://github.com/vllm-project/vllm/pull/67741), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#72087](https://github.com/vllm-project/vllm/pull/72087) |
+| `vllm/models/qwen4_exp/__init__.py` | [#71866](https://github.com/vllm-project/vllm/pull/71866) |
+| `vllm/models/qwen4_exp/amd/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/qwen4_exp/amd/hyperconnection.py` | [#59442](https://github.com/vllm-project/vllm/pull/59442), [#66784](https://github.com/vllm-project/vllm/pull/66784), [#73162](https://github.com/vllm-project/vllm/pull/73162) |
+| `vllm/models/qwen4_exp/amd/low_latency_gemm.py` | 未匹配到收录的 PR |
+| `vllm/models/qwen4_exp/amd/model.py` | [#60650](https://github.com/vllm-project/vllm/pull/60650), [#71973](https://github.com/vllm-project/vllm/pull/71973), [#71999](https://github.com/vllm-project/vllm/pull/71999), [#72846](https://github.com/vllm-project/vllm/pull/72846), [#73121](https://github.com/vllm-project/vllm/pull/73121), [#73162](https://github.com/vllm-project/vllm/pull/73162) |
+| `vllm/models/qwen4_exp/amd/model_state.py` | 未匹配到收录的 PR |
+| `vllm/models/qwen4_exp/amd/mtp.py` | [#60650](https://github.com/vllm-project/vllm/pull/60650), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#71973](https://github.com/vllm-project/vllm/pull/71973), [#71999](https://github.com/vllm-project/vllm/pull/71999), [#72846](https://github.com/vllm-project/vllm/pull/72846), [#73162](https://github.com/vllm-project/vllm/pull/73162) |
+| `vllm/models/qwen4_exp/amd/ops/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/qwen4_exp/amd/ops/hc.py` | [#73162](https://github.com/vllm-project/vllm/pull/73162) |
+| `vllm/models/qwen4_exp/amd/ops/qsa.py` | [#60650](https://github.com/vllm-project/vllm/pull/60650), [#62589](https://github.com/vllm-project/vllm/pull/62589), [#62590](https://github.com/vllm-project/vllm/pull/62590), [#65474](https://github.com/vllm-project/vllm/pull/65474), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#71992](https://github.com/vllm-project/vllm/pull/71992) |
+| `vllm/models/qwen4_exp/amd/ops/qsa_prepare.py` | 未匹配到收录的 PR |
+| `vllm/models/qwen4_exp/amd/ple_layer.py` | [#68574](https://github.com/vllm-project/vllm/pull/68574), [#73162](https://github.com/vllm-project/vllm/pull/73162) |
+| `vllm/models/qwen4_exp/amd/qsa.py` | [#60650](https://github.com/vllm-project/vllm/pull/60650), [#70114](https://github.com/vllm-project/vllm/pull/70114), [#71973](https://github.com/vllm-project/vllm/pull/71973), [#73162](https://github.com/vllm-project/vllm/pull/73162) |
+| `vllm/models/qwen4_exp/amd/qsa_indexer.py` | [#60650](https://github.com/vllm-project/vllm/pull/60650), [#62589](https://github.com/vllm-project/vllm/pull/62589), [#65474](https://github.com/vllm-project/vllm/pull/65474), [#71659](https://github.com/vllm-project/vllm/pull/71659) |
+| `vllm/models/qwen4_exp/amd/specialized_decode/README.md` | [#71973](https://github.com/vllm-project/vllm/pull/71973), [#72507](https://github.com/vllm-project/vllm/pull/72507), [#73162](https://github.com/vllm-project/vllm/pull/73162) |
 | `vllm/models/qwen4_exp/amd/specialized_decode/__init__.py` | [#71973](https://github.com/vllm-project/vllm/pull/71973) |
 | `vllm/models/qwen4_exp/amd/specialized_decode/mono/__init__.py` | [#71973](https://github.com/vllm-project/vllm/pull/71973) |
 | `vllm/models/qwen4_exp/amd/specialized_decode/mono/common/__init__.py` | [#71973](https://github.com/vllm-project/vllm/pull/71973) |
@@ -59,39 +76,39 @@
 | `vllm/models/qwen4_exp/amd/specialized_decode/mono/kernel.py` | [#71973](https://github.com/vllm-project/vllm/pull/71973) |
 | `vllm/models/qwen4_exp/amd/specialized_decode/mono/layout.py` | [#71973](https://github.com/vllm-project/vllm/pull/71973) |
 | `vllm/models/qwen4_exp/amd/specialized_decode/mono/packing.py` | [#71973](https://github.com/vllm-project/vllm/pull/71973) |
-| `vllm/models/qwen4_exp/amd/specialized_decode/mono/runner.py` | [#71973](https://github.com/vllm-project/vllm/pull/71973) |
-| `vllm/models/qwen4_exp/amd/specialized_decode/runtime.py` | [#71973](https://github.com/vllm-project/vllm/pull/71973) |
-| `vllm/models/qwen4_exp/common/__init__.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896) |
-| `vllm/models/qwen4_exp/common/hyperconnection.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#61471](https://github.com/vllm-project/vllm/pull/61471) |
-| `vllm/models/qwen4_exp/common/ngram_embedding.py` | [#56273](https://github.com/vllm-project/vllm/pull/56273), [#56322](https://github.com/vllm-project/vllm/pull/56322), [#57497](https://github.com/vllm-project/vllm/pull/57497), [#59443](https://github.com/vllm-project/vllm/pull/59443), [#59958](https://github.com/vllm-project/vllm/pull/59958), [#59990](https://github.com/vllm-project/vllm/pull/59990), [#60142](https://github.com/vllm-project/vllm/pull/60142), [#60390](https://github.com/vllm-project/vllm/pull/60390), [#61454](https://github.com/vllm-project/vllm/pull/61454), [#61471](https://github.com/vllm-project/vllm/pull/61471), [#62847](https://github.com/vllm-project/vllm/pull/62847), [#70786](https://github.com/vllm-project/vllm/pull/70786) |
-| `vllm/models/qwen4_exp/common/ops/__init__.py` | [#60021](https://github.com/vllm-project/vllm/pull/60021) |
-| `vllm/models/qwen4_exp/common/ops/ple.py` | [#56322](https://github.com/vllm-project/vllm/pull/56322), [#60021](https://github.com/vllm-project/vllm/pull/60021), [#61454](https://github.com/vllm-project/vllm/pull/61454), [#64820](https://github.com/vllm-project/vllm/pull/64820) |
-| `vllm/models/qwen4_exp/common/ple.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#61454](https://github.com/vllm-project/vllm/pull/61454), [#65692](https://github.com/vllm-project/vllm/pull/65692), [#70786](https://github.com/vllm-project/vllm/pull/70786) |
-| `vllm/models/qwen4_exp/common/qsa.py` | [#64110](https://github.com/vllm-project/vllm/pull/64110) |
-| `vllm/models/qwen4_exp/common/qsa_indexer.py` | [#60650](https://github.com/vllm-project/vllm/pull/60650), [#64110](https://github.com/vllm-project/vllm/pull/64110), [#71242](https://github.com/vllm-project/vllm/pull/71242) |
-| `vllm/models/qwen4_exp/nvidia/__init__.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896) |
+| `vllm/models/qwen4_exp/amd/specialized_decode/mono/runner.py` | [#71973](https://github.com/vllm-project/vllm/pull/71973), [#72507](https://github.com/vllm-project/vllm/pull/72507) |
+| `vllm/models/qwen4_exp/amd/specialized_decode/runtime.py` | [#71973](https://github.com/vllm-project/vllm/pull/71973), [#72507](https://github.com/vllm-project/vllm/pull/72507), [#73162](https://github.com/vllm-project/vllm/pull/73162) |
+| `vllm/models/qwen4_exp/common/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/qwen4_exp/common/hyperconnection.py` | 未匹配到收录的 PR |
+| `vllm/models/qwen4_exp/common/ngram_embedding.py` | [#59848](https://github.com/vllm-project/vllm/pull/59848), [#62847](https://github.com/vllm-project/vllm/pull/62847), [#70786](https://github.com/vllm-project/vllm/pull/70786) |
+| `vllm/models/qwen4_exp/common/ops/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/qwen4_exp/common/ops/ple.py` | 未匹配到收录的 PR |
+| `vllm/models/qwen4_exp/common/ple.py` | [#70786](https://github.com/vllm-project/vllm/pull/70786) |
+| `vllm/models/qwen4_exp/common/qsa.py` | 未匹配到收录的 PR |
+| `vllm/models/qwen4_exp/common/qsa_indexer.py` | [#60650](https://github.com/vllm-project/vllm/pull/60650), [#71242](https://github.com/vllm-project/vllm/pull/71242) |
+| `vllm/models/qwen4_exp/nvidia/__init__.py` | 未匹配到收录的 PR |
 | `vllm/models/qwen4_exp/nvidia/host_staged_embedding.py` | [#62847](https://github.com/vllm-project/vllm/pull/62847) |
-| `vllm/models/qwen4_exp/nvidia/hyperconnection.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#54687](https://github.com/vllm-project/vllm/pull/54687), [#58957](https://github.com/vllm-project/vllm/pull/58957), [#61454](https://github.com/vllm-project/vllm/pull/61454), [#64898](https://github.com/vllm-project/vllm/pull/64898), [#66461](https://github.com/vllm-project/vllm/pull/66461), [#66784](https://github.com/vllm-project/vllm/pull/66784), [#70160](https://github.com/vllm-project/vllm/pull/70160), [#70329](https://github.com/vllm-project/vllm/pull/70329), [#70750](https://github.com/vllm-project/vllm/pull/70750), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#71783](https://github.com/vllm-project/vllm/pull/71783), ... (13 total) |
-| `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#54560](https://github.com/vllm-project/vllm/pull/54560), [#59214](https://github.com/vllm-project/vllm/pull/59214), [#59533](https://github.com/vllm-project/vllm/pull/59533), [#59753](https://github.com/vllm-project/vllm/pull/59753), [#60027](https://github.com/vllm-project/vllm/pull/60027), [#60776](https://github.com/vllm-project/vllm/pull/60776), [#61437](https://github.com/vllm-project/vllm/pull/61437), [#69529](https://github.com/vllm-project/vllm/pull/69529), [#70214](https://github.com/vllm-project/vllm/pull/70214), [#71869](https://github.com/vllm-project/vllm/pull/71869), [#71974](https://github.com/vllm-project/vllm/pull/71974), ... (13 total) |
-| `vllm/models/qwen4_exp/nvidia/mega_moe.py` | [#64315](https://github.com/vllm-project/vllm/pull/64315) |
-| `vllm/models/qwen4_exp/nvidia/model.py` | [#51289](https://github.com/vllm-project/vllm/pull/51289), [#53896](https://github.com/vllm-project/vllm/pull/53896), [#54371](https://github.com/vllm-project/vllm/pull/54371), [#54517](https://github.com/vllm-project/vllm/pull/54517), [#54687](https://github.com/vllm-project/vllm/pull/54687), [#55272](https://github.com/vllm-project/vllm/pull/55272), [#55309](https://github.com/vllm-project/vllm/pull/55309), [#56322](https://github.com/vllm-project/vllm/pull/56322), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#58957](https://github.com/vllm-project/vllm/pull/58957), [#59533](https://github.com/vllm-project/vllm/pull/59533), [#60234](https://github.com/vllm-project/vllm/pull/60234), ... (19 total) |
-| `vllm/models/qwen4_exp/nvidia/model_state.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#55272](https://github.com/vllm-project/vllm/pull/55272), [#59958](https://github.com/vllm-project/vllm/pull/59958), [#60234](https://github.com/vllm-project/vllm/pull/60234), [#62847](https://github.com/vllm-project/vllm/pull/62847) |
-| `vllm/models/qwen4_exp/nvidia/mtp.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896), [#54517](https://github.com/vllm-project/vllm/pull/54517), [#54687](https://github.com/vllm-project/vllm/pull/54687), [#55272](https://github.com/vllm-project/vllm/pull/55272), [#56322](https://github.com/vllm-project/vllm/pull/56322), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#60234](https://github.com/vllm-project/vllm/pull/60234), [#61471](https://github.com/vllm-project/vllm/pull/61471), [#61770](https://github.com/vllm-project/vllm/pull/61770), [#65619](https://github.com/vllm-project/vllm/pull/65619), [#67725](https://github.com/vllm-project/vllm/pull/67725), [#71659](https://github.com/vllm-project/vllm/pull/71659), ... (13 total) |
-| `vllm/models/qwen4_exp/nvidia/ngram_embedding.py` | [#54371](https://github.com/vllm-project/vllm/pull/54371), [#56273](https://github.com/vllm-project/vllm/pull/56273), [#56322](https://github.com/vllm-project/vllm/pull/56322), [#57387](https://github.com/vllm-project/vllm/pull/57387), [#57497](https://github.com/vllm-project/vllm/pull/57497), [#58489](https://github.com/vllm-project/vllm/pull/58489), [#59958](https://github.com/vllm-project/vllm/pull/59958), [#60021](https://github.com/vllm-project/vllm/pull/60021), [#60390](https://github.com/vllm-project/vllm/pull/60390), [#61454](https://github.com/vllm-project/vllm/pull/61454), [#62847](https://github.com/vllm-project/vllm/pull/62847), [#68684](https://github.com/vllm-project/vllm/pull/68684), ... (13 total) |
-| `vllm/models/qwen4_exp/nvidia/ops/__init__.py` | [#53896](https://github.com/vllm-project/vllm/pull/53896) |
-| `vllm/models/qwen4_exp/nvidia/ops/cute_dsl/__init__.py` | [#58957](https://github.com/vllm-project/vllm/pull/58957) |
-| `vllm/models/qwen4_exp/nvidia/ops/cute_dsl/_hc_down_silu_fma.py` | [#58957](https://github.com/vllm-project/vllm/pull/58957) |
-| `vllm/models/qwen4_exp/nvidia/ops/cute_dsl/_hc_down_silu_mma.py` | [#58957](https://github.com/vllm-project/vllm/pull/58957) |
-| `vllm/models/qwen4_exp/nvidia/ops/cute_dsl/hc_down_silu.py` | [#58957](https://github.com/vllm-project/vllm/pull/58957), [#70160](https://github.com/vllm-project/vllm/pull/70160), [#71876](https://github.com/vllm-project/vllm/pull/71876) |
+| `vllm/models/qwen4_exp/nvidia/hyperconnection.py` | [#66784](https://github.com/vllm-project/vllm/pull/66784), [#70160](https://github.com/vllm-project/vllm/pull/70160), [#70329](https://github.com/vllm-project/vllm/pull/70329), [#70750](https://github.com/vllm-project/vllm/pull/70750), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#71783](https://github.com/vllm-project/vllm/pull/71783), [#71906](https://github.com/vllm-project/vllm/pull/71906), [#72080](https://github.com/vllm-project/vllm/pull/72080), [#72822](https://github.com/vllm-project/vllm/pull/72822), [#73348](https://github.com/vllm-project/vllm/pull/73348) |
+| `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` | [#69529](https://github.com/vllm-project/vllm/pull/69529), [#70214](https://github.com/vllm-project/vllm/pull/70214), [#71869](https://github.com/vllm-project/vllm/pull/71869), [#71974](https://github.com/vllm-project/vllm/pull/71974), [#72187](https://github.com/vllm-project/vllm/pull/72187), [#73057](https://github.com/vllm-project/vllm/pull/73057), [#73269](https://github.com/vllm-project/vllm/pull/73269) |
+| `vllm/models/qwen4_exp/nvidia/mega_moe.py` | 未匹配到收录的 PR |
+| `vllm/models/qwen4_exp/nvidia/model.py` | [#69122](https://github.com/vllm-project/vllm/pull/69122), [#70214](https://github.com/vllm-project/vllm/pull/70214), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#72846](https://github.com/vllm-project/vllm/pull/72846), [#73121](https://github.com/vllm-project/vllm/pull/73121) |
+| `vllm/models/qwen4_exp/nvidia/model_state.py` | [#62847](https://github.com/vllm-project/vllm/pull/62847) |
+| `vllm/models/qwen4_exp/nvidia/mtp.py` | [#67725](https://github.com/vllm-project/vllm/pull/67725), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#71999](https://github.com/vllm-project/vllm/pull/71999), [#72846](https://github.com/vllm-project/vllm/pull/72846) |
+| `vllm/models/qwen4_exp/nvidia/ngram_embedding.py` | [#62847](https://github.com/vllm-project/vllm/pull/62847), [#68684](https://github.com/vllm-project/vllm/pull/68684), [#70786](https://github.com/vllm-project/vllm/pull/70786) |
+| `vllm/models/qwen4_exp/nvidia/ops/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/qwen4_exp/nvidia/ops/cute_dsl/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/qwen4_exp/nvidia/ops/cute_dsl/_hc_down_silu_fma.py` | 未匹配到收录的 PR |
+| `vllm/models/qwen4_exp/nvidia/ops/cute_dsl/_hc_down_silu_mma.py` | 未匹配到收录的 PR |
+| `vllm/models/qwen4_exp/nvidia/ops/cute_dsl/hc_down_silu.py` | [#70160](https://github.com/vllm-project/vllm/pull/70160), [#71876](https://github.com/vllm-project/vllm/pull/71876), [#72560](https://github.com/vllm-project/vllm/pull/72560) |
 | `vllm/models/qwen4_exp/nvidia/ops/cute_dsl/hc_up_gate_mix_small_m.py` | [#70750](https://github.com/vllm-project/vllm/pull/70750) |
-| ... | 26 more files omitted from table; all were used for git tracing. |
+| ... | 27 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 103
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 103
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 56
+- 原文档显式引用补充 PR 数: 60
+- 当前文档总 PR 数: 116
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -202,6 +219,19 @@
 | 2026-12-06 | [#60650](https://github.com/vllm-project/vllm/pull/60650) | merged | [ROCm][Model] Qwen4Exp: serve the AMD path in fp16 | `vllm/models/qwen4_exp/amd/qsa.py`, `tests/models/qwen4_exp/test_qsa_amd.py`, `vllm/models/qwen4_exp/amd/qsa_indexer.py` |
 | 2026-12-06 | [#71876](https://github.com/vllm-project/vllm/pull/71876) | merged | [Perf][Qwen4Exp] Optimize SM100 decode hc_down_silu PDL prefetch and H=2048 skinny GEMM plans | `vllm/models/qwen4_exp/nvidia/ops/cute_dsl/hc_down_silu.py`, `tests/models/qwen4_exp/test_hc_ops.py` |
 | 2026-12-06 | [#72187](https://github.com/vllm-project/vllm/pull/72187) | merged | [Perf][Qwen4Exp] Add SM90 TP=1 skinny GEMM plans for Qwen4-35B-A3B | `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` |
+| 2026-12-08 | [#72080](https://github.com/vllm-project/vllm/pull/72080) | merged | [Perf][Qwen4Exp] Split-K Triton HC down+SiLU for decode batches on SM8x | `vllm/models/qwen4_exp/nvidia/ops/hc.py`, `vllm/models/qwen4_exp/nvidia/hyperconnection.py`, `tests/models/qwen4_exp/test_hc_ops.py` |
+| 2026-12-08 | [#72560](https://github.com/vllm-project/vllm/pull/72560) | merged | [Perf][Qwen4Exp] SM120 split-K plans for the fused HC down+SiLU kernel | `vllm/models/qwen4_exp/nvidia/ops/cute_dsl/hc_down_silu.py`, `tests/models/qwen4_exp/test_hc_ops.py` |
+| 2026-12-08 | [#71939](https://github.com/vllm-project/vllm/pull/71939) | merged | [XPU][Qwen4] NVFP4 KV cache, BLOCK_N 8 QSA launch config, pinned PLE and bf16 KV fixes, kernel tests | `tests/models/qwen4_exp/test_qsa_xpu.py`, `vllm/models/qwen4_exp/xpu/ops/qsa.py`, `tests/models/qwen4_exp/test_ple_xpu.py` |
+| 2026-12-09 | [#72846](https://github.com/vllm-project/vllm/pull/72846) | merged | [Bugfix][Spec Decode][Qwen4Exp] Avoid temporary MTP vocab allocations | `vllm/models/qwen4_exp/amd/mtp.py`, `vllm/models/qwen4_exp/nvidia/mtp.py`, `vllm/models/qwen4_exp/xpu/mtp.py` |
+| 2026-12-09 | [#72822](https://github.com/vllm-project/vllm/pull/72822) | merged | [Perf][Qwen4Exp] Enable fused hc_up_gate_mix_small_m on SM80 | `vllm/models/qwen4_exp/nvidia/hyperconnection.py` |
+| 2026-12-09 | [#72507](https://github.com/vllm-project/vllm/pull/72507) | merged | [ROCm][CI] Run the Qwen4Exp monokernel tests on a whole MI355 GPU | `tests/models/qwen4_exp/amd_specialized_decode/test_mono_gdn.py`, `vllm/models/qwen4_exp/amd/specialized_decode/mono/runner.py`, `vllm/models/qwen4_exp/amd/specialized_decode/runtime.py` |
+| 2026-12-10 | [#73162](https://github.com/vllm-project/vllm/pull/73162) | merged | [Qwen4][ROCm] Remove torch.compile | `vllm/models/qwen4_exp/amd/ple_layer.py`, `vllm/models/qwen4_exp/amd/qsa.py`, `vllm/models/qwen4_exp/amd/ops/hc.py` |
+| 2026-12-10 | [#73057](https://github.com/vllm-project/vllm/pull/73057) | merged | [Perf][Qwen4Exp] Enable CuTe-DSL skinny GEMM on SM80 and add Qwen4-35B-A3B plans | `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` |
+| 2026-12-10 | [#73269](https://github.com/vllm-project/vllm/pull/73269) | merged | [Perf][Qwen4Exp] Add SM89 TP=1 skinny GEMM plans for Qwen4-35B-A3B | `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` |
+| 2026-12-10 | [#59848](https://github.com/vllm-project/vllm/pull/59848) | merged | [Bugfix][Qwen4Exp] Pin the offloaded PLE table at its exact size | `vllm/models/qwen4_exp/common/ngram_embedding.py`, `tests/models/qwen4_exp/test_ple.py` |
+| 2026-12-10 | [#73348](https://github.com/vllm-project/vllm/pull/73348) | merged | [Perf][Qwen4Exp] Use the Triton HC up+gate-mix kernel on SM120 above 32 tokens | `vllm/models/qwen4_exp/nvidia/hyperconnection.py` |
+| 2026-12-11 | [#73459](https://github.com/vllm-project/vllm/pull/73459) | merged | [Model][Hardware] Qwen4Exp: enable the NVFP4 KV cache on SM80/SM86 | `vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4.py`, `vllm/models/qwen4_exp/nvidia/ops/qsa_prepare.py`, `tests/models/qwen4_exp/test_qsa_reference.py` |
+| 2026-12-11 | [#73121](https://github.com/vllm-project/vllm/pull/73121) | merged | [Bugfix][LoRA] Fix lm_head-only LoRA warmup and enable lm_head LoRA on Qwen4Exp | `vllm/models/qwen4_exp/amd/model.py`, `vllm/models/qwen4_exp/nvidia/model.py`, `vllm/models/qwen4_exp/xpu/model.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -3902,6 +3932,471 @@ diff -- vllm/models/qwen4_exp/nvidia/low_latency_gemm.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` modified +87/-0
 - 验证与风险: runtime 路径改动集中在 `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #72080 - [Perf][Qwen4Exp] Split-K Triton HC down+SiLU for decode batches on SM8x
+
+- 链接: https://github.com/vllm-project/vllm/pull/72080
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/qwen4_exp/test_hc_ops.py`, `vllm/models/qwen4_exp/nvidia/hyperconnection.py`, `vllm/models/qwen4_exp/nvidia/ops/hc.py`；关联提交 `88d02a4aaace`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+160/-0，可读 patch 209 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/qwen4_exp/nvidia/ops/hc.py` modified +122/-0 (122 lines); hunks: -10,6 +10,7; -241,6 +242,127 @@ def hc_down_silu_sm100(; symbols: hc_down_silu_sm100, _hc_down_config, _hc_down_partial_kernel, _hc_down_silu_epilogue_kernel，涉及 `hc_down_silu_sm100, _hc_down_config, _hc_down_partial_kernel`；`vllm/models/qwen4_exp/nvidia/hyperconnection.py` modified +20/-0 (20 lines); hunks: -47,6 +47,7; -128,6 +129,15 @@ def __init__(; symbols: __init__, _down_and_inject，涉及 `__init__, _down_and_inject`；`tests/models/qwen4_exp/test_hc_ops.py` modified +18/-0 (18 lines); hunks: -15,6 +15,7; -261,6 +262,23 @@ def test_hc_down_silu_sm100(hidden: int, rank: int, num_tok...; symbols: test_hc_down_silu_sm100, test_hc_down_silu_triton，涉及 `test_hc_down_silu_sm100, test_hc_down_silu_triton`。
+- 代码 diff 细节:
+  - `vllm/models/qwen4_exp/nvidia/ops/hc.py` modified +122/-0 (122 lines); hunks: -10,6 +10,7; -241,6 +242,127 @@ def hc_down_silu_sm100(; symbols: hc_down_silu_sm100, _hc_down_config, _hc_down_partial_kernel, _hc_down_silu_epilogue_kernel
+  - `vllm/models/qwen4_exp/nvidia/hyperconnection.py` modified +20/-0 (20 lines); hunks: -47,6 +47,7; -128,6 +129,15 @@ def __init__(; symbols: __init__, _down_and_inject
+  - `tests/models/qwen4_exp/test_hc_ops.py` modified +18/-0 (18 lines); hunks: -15,6 +15,7; -261,6 +262,23 @@ def test_hc_down_silu_sm100(hidden: int, rank: int, num_tok...; symbols: test_hc_down_silu_sm100, test_hc_down_silu_triton
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/qwen4_exp/nvidia/ops/hc.py
+@@ -10,6 +10,7 @@
++from vllm.utils.platform_utils import num_compute_units
+@@ -241,6 +242,127 @@ def hc_down_silu_sm100(
++def _hc_down_config(num_tokens: int, n: int, k: int, num_sms: int) -> tuple[int, ...]:
++    """(SPLIT_K, BLOCK_M, BLOCK_N, BLOCK_K, num_warps, num_stages).
++    Tiles by M bucket (RTX 3080 sweep); SPLIT_K is the smallest power of two
++    that gives at least 2 programs per SM, so the weight read uses every SM.
+diff -- vllm/models/qwen4_exp/nvidia/hyperconnection.py
+@@ -47,6 +47,7 @@
++    hc_down_silu_triton,
+@@ -128,6 +129,15 @@ def __init__(
++            self._use_hc_down_silu_triton = (
++                not envs.VLLM_BATCH_INVARIANT
++                and current_platform.is_device_capability_family(80)
++                and weight.shape[1] % 1024 == 0  # BLOCK_K 128 x split-K 8
+diff -- tests/models/qwen4_exp/test_hc_ops.py
+@@ -15,6 +15,7 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/qwen4_exp/nvidia/ops/hc.py` modified +122/-0; `vllm/models/qwen4_exp/nvidia/hyperconnection.py` modified +20/-0
+  - tests: `tests/models/qwen4_exp/test_hc_ops.py` modified +18/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/models/qwen4_exp/test_hc_ops.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #72560 - [Perf][Qwen4Exp] SM120 split-K plans for the fused HC down+SiLU kernel
+
+- 链接: https://github.com/vllm-project/vllm/pull/72560
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/qwen4_exp/test_hc_ops.py`, `vllm/models/qwen4_exp/nvidia/ops/cute_dsl/hc_down_silu.py`；关联提交 `f3f8f016d7b1`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+13/-2，可读 patch 43 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/qwen4_exp/nvidia/ops/cute_dsl/hc_down_silu.py` modified +12/-1 (13 lines); hunks: -34,6 +34,12; -48,14 +54,19 @@ def __init__(; symbols: __init__, dispatch, compile，涉及 `__init__, dispatch, compile`；`tests/models/qwen4_exp/test_hc_ops.py` modified +1/-1 (2 lines); hunks: -211,7 +211,7 @@ def test_hc_combine_gated_shared(; symbols: test_hc_combine_gated_shared, test_hc_down_silu_fused，涉及 `test_hc_combine_gated_shared, test_hc_down_silu_fused`。
+- 代码 diff 细节:
+  - `vllm/models/qwen4_exp/nvidia/ops/cute_dsl/hc_down_silu.py` modified +12/-1 (13 lines); hunks: -34,6 +34,12; -48,14 +54,19 @@ def __init__(; symbols: __init__, dispatch, compile
+  - `tests/models/qwen4_exp/test_hc_ops.py` modified +1/-1 (2 lines); hunks: -211,7 +211,7 @@ def test_hc_combine_gated_shared(; symbols: test_hc_combine_gated_shared, test_hc_down_silu_fused
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/qwen4_exp/nvidia/ops/cute_dsl/hc_down_silu.py
+@@ -34,6 +34,12 @@
++# Split-K configs for SM12x, measured on SM120 and SM121 (K = 8192, 10240).
++_SM120F_TUNED_SPLITK: dict[int, tuple[int, int, int]] = {
++    **{m: (2, 5, 8) for m in range(5, 17)},
++    **{m: (2, 4, 16) for m in range(17, MAX_FUSED_M + 1)},
++}
+@@ -48,14 +54,19 @@ def __init__(
+diff -- tests/models/qwen4_exp/test_hc_ops.py
+@@ -211,7 +211,7 @@ def test_hc_combine_gated_shared(
+-@pytest.mark.parametrize("num_tokens", [1, 2, 3, 4, 5, 17, 48])
++@pytest.mark.parametrize("num_tokens", [1, 2, 3, 4, 5, 16, 17, 32, 33, 48])
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/qwen4_exp/nvidia/ops/cute_dsl/hc_down_silu.py` modified +12/-1
+  - tests: `tests/models/qwen4_exp/test_hc_ops.py` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `tests/models/qwen4_exp/test_hc_ops.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #71939 - [XPU][Qwen4] NVFP4 KV cache, BLOCK_N 8 QSA launch config, pinned PLE and bf16 KV fixes, kernel tests
+
+- 链接: https://github.com/vllm-project/vllm/pull/71939
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/qwen4_exp/test_model_xpu.py`, `tests/models/qwen4_exp/test_ple.py`, `tests/models/qwen4_exp/test_ple_xpu.py`, `tests/models/qwen4_exp/test_qsa_xpu.py`, `vllm/models/qwen4_exp/xpu/ngram_embedding.py` 等 8 个文件；关联提交 `eb9504410e3e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 11 个文件，+996/-121，可读 patch 1556 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/qwen4_exp/test_qsa_xpu.py` modified +344/-1 (345 lines); hunks: -1,15 +1,358; symbols: _nvfp4_quantize_reference, _nvfp4_dequant_reference, _attention_metadata, test_qsa_sparse_paged_attention_correctness，涉及 `_nvfp4_quantize_reference, _nvfp4_dequant_reference, _attention_metadata`；`vllm/models/qwen4_exp/xpu/ops/qsa.py` modified +260/-77 (337 lines); hunks: -2,13 +2,16; -25,6 +28,68 @@ def _maybe_dequant(tile):; symbols: _maybe_dequant, _e2m1_to_f32, _e4m3fn_to_f32, _nvfp4_rows，涉及 `_maybe_dequant, _e2m1_to_f32, _e4m3fn_to_f32`；`tests/models/qwen4_exp/test_ple_xpu.py` added +129/-0 (129 lines); hunks: -0,0 +1,129; symbols: _build_ngram_embedding, test_ngram_embedding_returns_loaded_rows, _build_host_table_and_check_allocator_settings, test_host_table_allocates_pinned_blocks_at_exact_size，涉及 `_build_ngram_embedding, test_ngram_embedding_returns_loaded_rows, _build_host_table_and_check_allocator_settings`；`vllm/models/qwen4_exp/xpu/ops/qsa_nvfp4.py` added +97/-0 (97 lines); hunks: -0,0 +1,97; symbols: _store_qat_row, _store_nvfp4_kernel, qsa_store_nvfp4_cache，涉及 `_store_qat_row, _store_nvfp4_kernel, qsa_store_nvfp4_cache`。
+- 代码 diff 细节:
+  - `tests/models/qwen4_exp/test_qsa_xpu.py` modified +344/-1 (345 lines); hunks: -1,15 +1,358; symbols: _nvfp4_quantize_reference, _nvfp4_dequant_reference, _attention_metadata, test_qsa_sparse_paged_attention_correctness
+  - `vllm/models/qwen4_exp/xpu/ops/qsa.py` modified +260/-77 (337 lines); hunks: -2,13 +2,16; -25,6 +28,68 @@ def _maybe_dequant(tile):; symbols: _maybe_dequant, _e2m1_to_f32, _e4m3fn_to_f32, _nvfp4_rows
+  - `tests/models/qwen4_exp/test_ple_xpu.py` added +129/-0 (129 lines); hunks: -0,0 +1,129; symbols: _build_ngram_embedding, test_ngram_embedding_returns_loaded_rows, _build_host_table_and_check_allocator_settings, test_host_table_allocates_pinned_blocks_at_exact_size
+  - `vllm/models/qwen4_exp/xpu/ops/qsa_nvfp4.py` added +97/-0 (97 lines); hunks: -0,0 +1,97; symbols: _store_qat_row, _store_nvfp4_kernel, qsa_store_nvfp4_cache
+  - `vllm/models/qwen4_exp/xpu/qsa.py` modified +65/-19 (84 lines); hunks: -38,7 +38,10; -54,11 +57,13; symbols: Qwen4ExpQSABackend, __init__, do_kv_cache_update, forward
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/qwen4_exp/test_qsa_xpu.py
+@@ -1,15 +1,358 @@
++"""Correctness tests for the XPU Qwen4Exp QSA kernels.
++The dense references come from `test_qsa_reference.py`.
++"""
++import math
++from tests.models.qwen4_exp.test_qsa_reference import (
++    _expand_qsa_indices_reference,
+diff -- vllm/models/qwen4_exp/xpu/ops/qsa.py
+@@ -2,13 +2,16 @@
++import math
++from vllm.utils.torch_utils import nvfp4_kv_cache_full_dim
+@@ -25,6 +28,68 @@ def _maybe_dequant(tile):
++@triton.jit
++def _e2m1_to_f32(code):
++    """E2M1 code (bit 3 = sign) to fp32, built from the IEEE bits.
+diff -- tests/models/qwen4_exp/test_ple_xpu.py
+@@ -0,0 +1,129 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/qwen4_exp/test_qsa_xpu.py` modified +344/-1; `tests/models/qwen4_exp/test_ple_xpu.py` added +129/-0; `tests/models/qwen4_exp/test_model_xpu.py` modified +38/-4; `tests/models/qwen4_exp/test_ple.py` modified +5/-2
+  - runtime: `vllm/models/qwen4_exp/xpu/ops/qsa.py` modified +260/-77; `vllm/models/qwen4_exp/xpu/ops/qsa_nvfp4.py` added +97/-0; `vllm/models/qwen4_exp/xpu/qsa.py` modified +65/-19; `vllm/models/qwen4_exp/xpu/ngram_embedding.py` modified +40/-13
+- 验证与风险: 选中的变更文件包含测试 `tests/models/qwen4_exp/test_qsa_xpu.py`, `tests/models/qwen4_exp/test_ple_xpu.py`, `tests/models/qwen4_exp/test_model_xpu.py`, `tests/models/qwen4_exp/test_ple.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #72846 - [Bugfix][Spec Decode][Qwen4Exp] Avoid temporary MTP vocab allocations
+
+- 链接: https://github.com/vllm-project/vllm/pull/72846
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/models/qwen4_exp/amd/model.py`, `vllm/models/qwen4_exp/amd/mtp.py`, `vllm/models/qwen4_exp/nvidia/model.py`, `vllm/models/qwen4_exp/nvidia/mtp.py`, `vllm/models/qwen4_exp/xpu/model.py` 等 6 个文件；关联提交 `2ef14f90f01f`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+54/-36，可读 patch 255 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/qwen4_exp/amd/mtp.py` modified +16/-11 (27 lines); hunks: -207,7 +207,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; -298,6 +299,9 @@ def compact_topk_indices(self, row_indices: torch.Tensor) ->...; symbols: __init__, compact_topk_indices, embed_input_ids, forward，涉及 `__init__, compact_topk_indices, embed_input_ids`；`vllm/models/qwen4_exp/nvidia/mtp.py` modified +16/-11 (27 lines); hunks: -200,7 +200,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; -327,6 +328,9 @@ def process_weights_after_loading(self) -> None:; symbols: __init__, process_weights_after_loading, embed_input_ids, forward，涉及 `__init__, process_weights_after_loading, embed_input_ids`；`vllm/models/qwen4_exp/xpu/mtp.py` modified +16/-11 (27 lines); hunks: -199,7 +199,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; -326,6 +327,9 @@ def process_weights_after_loading(self) -> None:; symbols: __init__, process_weights_after_loading, embed_input_ids, forward，涉及 `__init__, process_weights_after_loading, embed_input_ids`；`vllm/models/qwen4_exp/amd/model.py` modified +2/-1 (3 lines); hunks: -68,6 +68,7; -425,7 +426,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `vllm/models/qwen4_exp/amd/mtp.py` modified +16/-11 (27 lines); hunks: -207,7 +207,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; -298,6 +299,9 @@ def compact_topk_indices(self, row_indices: torch.Tensor) ->...; symbols: __init__, compact_topk_indices, embed_input_ids, forward
+  - `vllm/models/qwen4_exp/nvidia/mtp.py` modified +16/-11 (27 lines); hunks: -200,7 +200,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; -327,6 +328,9 @@ def process_weights_after_loading(self) -> None:; symbols: __init__, process_weights_after_loading, embed_input_ids, forward
+  - `vllm/models/qwen4_exp/xpu/mtp.py` modified +16/-11 (27 lines); hunks: -199,7 +199,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; -326,6 +327,9 @@ def process_weights_after_loading(self) -> None:; symbols: __init__, process_weights_after_loading, embed_input_ids, forward
+  - `vllm/models/qwen4_exp/amd/model.py` modified +2/-1 (3 lines); hunks: -68,6 +68,7; -425,7 +426,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
+  - `vllm/models/qwen4_exp/nvidia/model.py` modified +2/-1 (3 lines); hunks: -71,6 +71,7; -521,7 +522,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/qwen4_exp/amd/mtp.py
+@@ -207,7 +207,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "") -> None:
+-        self.embed_tokens = VocabParallelEmbedding(self.vocab_size, self.hidden_size)
++        # Installed from the target by `load_eagle_model`.
++        self.embed_tokens: VocabParallelEmbedding | None = None
+@@ -298,6 +299,9 @@ def compact_topk_indices(self, row_indices: torch.Tensor) -> None:
++        assert self.embed_tokens is not None, (
++            "embed_tokens must be shared from the target model before inference"
+diff -- vllm/models/qwen4_exp/nvidia/mtp.py
+@@ -200,7 +200,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "") -> None:
+-        self.embed_tokens = VocabParallelEmbedding(self.vocab_size, self.hidden_size)
++        # Installed from the target by `load_eagle_model`.
++        self.embed_tokens: VocabParallelEmbedding | None = None
+@@ -327,6 +328,9 @@ def process_weights_after_loading(self) -> None:
++        assert self.embed_tokens is not None, (
++            "embed_tokens must be shared from the target model before inference"
+diff -- vllm/models/qwen4_exp/xpu/mtp.py
+@@ -199,7 +199,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "") -> None:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/qwen4_exp/amd/mtp.py` modified +16/-11; `vllm/models/qwen4_exp/nvidia/mtp.py` modified +16/-11; `vllm/models/qwen4_exp/xpu/mtp.py` modified +16/-11; `vllm/models/qwen4_exp/amd/model.py` modified +2/-1; `vllm/models/qwen4_exp/nvidia/model.py` modified +2/-1; `vllm/models/qwen4_exp/xpu/model.py` modified +2/-1
+- 验证与风险: runtime 路径改动集中在 `vllm/models/qwen4_exp/amd/mtp.py`, `vllm/models/qwen4_exp/nvidia/mtp.py`, `vllm/models/qwen4_exp/xpu/mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #72822 - [Perf][Qwen4Exp] Enable fused hc_up_gate_mix_small_m on SM80
+
+- 链接: https://github.com/vllm-project/vllm/pull/72822
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/models/qwen4_exp/nvidia/hyperconnection.py`；关联提交 `a1f96766bec3`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+8/-2，可读 patch 24 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/qwen4_exp/nvidia/hyperconnection.py` modified +8/-2 (10 lines); hunks: -176,6 +176,7 @@ def __init__(; -264,8 +265,13 @@ def _up_gate_mix(self, lowrank: torch.Tensor, xn: torch.Ten...; symbols: __init__, _up_gate_mix，涉及 `__init__, _up_gate_mix`。
+- 代码 diff 细节:
+  - `vllm/models/qwen4_exp/nvidia/hyperconnection.py` modified +8/-2 (10 lines); hunks: -176,6 +176,7 @@ def __init__(; -264,8 +265,13 @@ def _up_gate_mix(self, lowrank: torch.Tensor, xn: torch.Ten...; symbols: __init__, _up_gate_mix
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/qwen4_exp/nvidia/hyperconnection.py
+@@ -176,6 +176,7 @@ def __init__(
++            or current_platform.is_device_capability_family(80)
+@@ -264,8 +265,13 @@ def _up_gate_mix(self, lowrank: torch.Tensor, xn: torch.Tensor) -> torch.Tensor:
+-        if not lora and sm80 and self._use_hc_up_gate_mix_triton and num_tokens >= 32:
+-            return hc_up_gate_mix_triton(lowrank, xn, w_up)
++        if not lora and sm80:
++            if self._use_hc_up_gate_mix_small_m and num_tokens < 32:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/qwen4_exp/nvidia/hyperconnection.py` modified +8/-2
+- 验证与风险: runtime 路径改动集中在 `vllm/models/qwen4_exp/nvidia/hyperconnection.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #72507 - [ROCm][CI] Run the Qwen4Exp monokernel tests on a whole MI355 GPU
+
+- 链接: https://github.com/vllm-project/vllm/pull/72507
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/qwen4_exp/amd_specialized_decode/test_mono_gdn.py`, `vllm/models/qwen4_exp/amd/specialized_decode/README.md`, `vllm/models/qwen4_exp/amd/specialized_decode/mono/runner.py`, `vllm/models/qwen4_exp/amd/specialized_decode/runtime.py`；关联提交 `4e02c02907d1`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+48/-3，可读 patch 107 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/qwen4_exp/amd_specialized_decode/test_mono_gdn.py` modified +8/-0 (8 lines); hunks: -17,6 +17,14；`vllm/models/qwen4_exp/amd/specialized_decode/mono/runner.py` modified +8/-0 (8 lines); hunks: -14,6 +14,7; -80,6 +81,13 @@ def __init__(; symbols: __init__，涉及 `__init__`；`vllm/models/qwen4_exp/amd/specialized_decode/runtime.py` modified +4/-0 (4 lines); hunks: -86,6 +86,7 @@ def unsupported(vllm_config: VllmConfig) -> list[str]:; -99,6 +100,9 @@ def unsupported(vllm_config: VllmConfig) -> list[str]:; symbols: unsupported，涉及 `unsupported`；`vllm/models/qwen4_exp/amd/specialized_decode/README.md` modified +2/-1 (3 lines); hunks: -46,7 +46,8 @@ Unsupported deployments fail at startup and list every reason...。
+- 代码 diff 细节:
+  - `tests/models/qwen4_exp/amd_specialized_decode/test_mono_gdn.py` modified +8/-0 (8 lines); hunks: -17,6 +17,14
+  - `vllm/models/qwen4_exp/amd/specialized_decode/mono/runner.py` modified +8/-0 (8 lines); hunks: -14,6 +14,7; -80,6 +81,13 @@ def __init__(; symbols: __init__
+  - `vllm/models/qwen4_exp/amd/specialized_decode/runtime.py` modified +4/-0 (4 lines); hunks: -86,6 +86,7 @@ def unsupported(vllm_config: VllmConfig) -> list[str]:; -99,6 +100,9 @@ def unsupported(vllm_config: VllmConfig) -> list[str]:; symbols: unsupported
+  - `vllm/models/qwen4_exp/amd/specialized_decode/README.md` modified +2/-1 (3 lines); hunks: -46,7 +46,8 @@ Unsupported deployments fail at startup and list every reason...
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/qwen4_exp/amd_specialized_decode/test_mono_gdn.py
+@@ -17,6 +17,14 @@
++from vllm.models.qwen4_exp.amd.specialized_decode.mono.common.plan import (  # noqa: E402
++    BLOCKS,
++)
++_cus = torch.cuda.get_device_properties(0).multi_processor_count
++if _cus < BLOCKS:
++    pytest.fail(f"{_cus} CUs (a launch needs {BLOCKS}, a whole GPU)", pytrace=False)
+diff -- vllm/models/qwen4_exp/amd/specialized_decode/mono/runner.py
+@@ -14,6 +14,7 @@
++from .common.plan import BLOCKS
+@@ -80,6 +81,13 @@ def __init__(
++        # every workgroup of a launch waits on the others, so all BLOCKS must be
++        # resident (one a CU); with fewer CUs a launch would only end at its deadline
++        cus = torch.cuda.get_device_properties(self.device).multi_processor_count
++        if cus < BLOCKS:
+diff -- vllm/models/qwen4_exp/amd/specialized_decode/runtime.py
+@@ -86,6 +86,7 @@ def unsupported(vllm_config: VllmConfig) -> list[str]:
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/qwen4_exp/amd_specialized_decode/test_mono_gdn.py` modified +8/-0
+  - runtime: `vllm/models/qwen4_exp/amd/specialized_decode/mono/runner.py` modified +8/-0; `vllm/models/qwen4_exp/amd/specialized_decode/runtime.py` modified +4/-0; `vllm/models/qwen4_exp/amd/specialized_decode/README.md` modified +2/-1
+- 验证与风险: 选中的变更文件包含测试 `tests/models/qwen4_exp/amd_specialized_decode/test_mono_gdn.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #73162 - [Qwen4][ROCm] Remove torch.compile
+
+- 链接: https://github.com/vllm-project/vllm/pull/73162
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/qwen4_exp/test_hc_ops_amd.py`, `tests/models/qwen4_exp/test_ple.py`, `tests/models/qwen4_exp/test_qsa_amd.py`, `tests/models/qwen4_exp/test_tpsp.py`, `vllm/models/qwen4_exp/amd/hyperconnection.py` 等 12 个文件；关联提交 `e3fd93ca1731`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 16 个文件，+82/-658，可读 patch 1203 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/qwen4_exp/amd/ple_layer.py` modified +19/-169 (188 lines); hunks: -8,6 +8,7; -33,7 +34,6; symbols: __init__, forward, _short_conv_dilated_dispatch，涉及 `__init__, forward, _short_conv_dilated_dispatch`；`vllm/models/qwen4_exp/amd/qsa.py` modified +14/-110 (124 lines); hunks: -11,6 +11,7; -27,11 +28,7; symbols: get_kv_cache_config, _run_qsa, attend_gated, forward，涉及 `get_kv_cache_config, _run_qsa, attend_gated`；`vllm/models/qwen4_exp/amd/ops/hc.py` modified +5/-109 (114 lines); hunks: -6,7 +6,6; -52,7 +51,7 @@ def _grouped_gemma_rmsnorm_kernel(; symbols: _grouped_gemma_rmsnorm_kernel, _grouped_gemma_rmsnorm, grouped_gemma_rmsnorm, _hc_silu_kernel，涉及 `_grouped_gemma_rmsnorm_kernel, _grouped_gemma_rmsnorm, grouped_gemma_rmsnorm`；`tests/models/qwen4_exp/test_ple.py` modified +7/-63 (70 lines); hunks: -2938,23 +2938,11 @@ def _build_amd_ngram_embedding(; -3025,7 +3013,7 @@ def test_amd_pinned_embedding_prefetch_machinery_is_lazy(; symbols: _build_amd_ngram_embedding, test_amd_pinned_embedding_prefetch_machinery_is_lazy, test_amd_pinned_embedding_output_written_under_compile, lookup，涉及 `_build_amd_ngram_embedding, test_amd_pinned_embedding_prefetch_machinery_is_lazy, test_amd_pinned_embedding_output_written_under_compile`。
+- 代码 diff 细节:
+  - `vllm/models/qwen4_exp/amd/ple_layer.py` modified +19/-169 (188 lines); hunks: -8,6 +8,7; -33,7 +34,6; symbols: __init__, forward, _short_conv_dilated_dispatch
+  - `vllm/models/qwen4_exp/amd/qsa.py` modified +14/-110 (124 lines); hunks: -11,6 +11,7; -27,11 +28,7; symbols: get_kv_cache_config, _run_qsa, attend_gated, forward
+  - `vllm/models/qwen4_exp/amd/ops/hc.py` modified +5/-109 (114 lines); hunks: -6,7 +6,6; -52,7 +51,7 @@ def _grouped_gemma_rmsnorm_kernel(; symbols: _grouped_gemma_rmsnorm_kernel, _grouped_gemma_rmsnorm, grouped_gemma_rmsnorm, _hc_silu_kernel
+  - `tests/models/qwen4_exp/test_ple.py` modified +7/-63 (70 lines); hunks: -2938,23 +2938,11 @@ def _build_amd_ngram_embedding(; -3025,7 +3013,7 @@ def test_amd_pinned_embedding_prefetch_machinery_is_lazy(; symbols: _build_amd_ngram_embedding, test_amd_pinned_embedding_prefetch_machinery_is_lazy, test_amd_pinned_embedding_output_written_under_compile, lookup
+  - `vllm/models/qwen4_exp/amd/hyperconnection.py` modified +4/-41 (45 lines); hunks: -35,16 +35,12; -68,8 +64,6 @@ def _hc_two_stage_combine_and_mix(; symbols: _hc_two_stage_combine_and_mix, _hc_two_stage_combine_and_mix_fake, combine_and_mix
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/qwen4_exp/amd/ple_layer.py
+@@ -8,6 +8,7 @@
++from vllm.compilation.breakable_cudagraph import eager_break_during_capture
+@@ -33,7 +34,6 @@
+-from vllm.utils.torch_utils import direct_register_custom_op
+@@ -188,7 +188,6 @@ def __init__(
+-        layer_name: str,
+@@ -198,7 +197,6 @@ def __init__(
+diff -- vllm/models/qwen4_exp/amd/qsa.py
+@@ -11,6 +11,7 @@
++from vllm.compilation.breakable_cudagraph import eager_break_during_capture
+@@ -27,11 +28,7 @@
+-    LayerNameType,
+-    _encode_layer_name,
+-    _resolve_layer_name,
+-    direct_register_custom_op,
+diff -- vllm/models/qwen4_exp/amd/ops/hc.py
+@@ -6,7 +6,6 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/qwen4_exp/amd/ple_layer.py` modified +19/-169; `vllm/models/qwen4_exp/amd/qsa.py` modified +14/-110; `vllm/models/qwen4_exp/amd/ops/hc.py` modified +5/-109; `vllm/models/qwen4_exp/amd/hyperconnection.py` modified +4/-41; `vllm/models/qwen4_exp/amd/mtp.py` modified +6/-25
+  - tests: `tests/models/qwen4_exp/test_ple.py` modified +7/-63; `tests/models/qwen4_exp/test_tpsp.py` modified +1/-37; `tests/models/qwen4_exp/test_qsa_amd.py` modified +0/-24
+- 验证与风险: 选中的变更文件包含测试 `tests/models/qwen4_exp/test_ple.py`, `tests/models/qwen4_exp/test_tpsp.py`, `tests/models/qwen4_exp/test_qsa_amd.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #73057 - [Perf][Qwen4Exp] Enable CuTe-DSL skinny GEMM on SM80 and add Qwen4-35B-A3B plans
+
+- 链接: https://github.com/vllm-project/vllm/pull/73057
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py`；关联提交 `a7969e711d0c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+164/-6，可读 patch 252 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` modified +96/-1 (97 lines); hunks: -1,6 +1,6; -869,12 +869,107。
+- 代码 diff 细节:
+  - `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` modified +96/-1 (97 lines); hunks: -1,6 +1,6; -869,12 +869,107
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/qwen4_exp/nvidia/low_latency_gemm.py
+@@ -1,6 +1,6 @@
+-"""Qwen4Exp decode GEMM selection on Hopper and Blackwell.
++"""Qwen4Exp decode GEMM selection on Ampere, Hopper, and Blackwell.
+@@ -869,12 +869,107 @@
++# A800 (SM80) plans for Qwen4-35B-A3B TP=1, selected by CUDA graph replay
++# measurements over M={1, 2, 3, 4, 6, 8, 12, 16}. Only points that beat
++# F.linear in both hot-cache and L2-flush measurements without aux-stream
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` modified +96/-1
+- 验证与风险: runtime 路径改动集中在 `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #73269 - [Perf][Qwen4Exp] Add SM89 TP=1 skinny GEMM plans for Qwen4-35B-A3B
+
+- 链接: https://github.com/vllm-project/vllm/pull/73269
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py`；关联提交 `28197184769b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+132/-2，可读 patch 182 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` modified +79/-1 (80 lines); hunks: -1,6 +1,6; -963,12 +963,90。
+- 代码 diff 细节:
+  - `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` modified +79/-1 (80 lines); hunks: -1,6 +1,6; -963,12 +963,90
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/qwen4_exp/nvidia/low_latency_gemm.py
+@@ -1,6 +1,6 @@
+-"""Qwen4Exp decode GEMM selection on Ampere, Hopper, and Blackwell.
++"""Qwen4Exp decode GEMM selection on Ampere, Ada, Hopper, and Blackwell.
+@@ -963,12 +963,90 @@
++# Ada (RTX 4090 / SM89) plans for Qwen4-35B-A3B TP=1. Shared-expert GEMMs
++# overlap routed MoE on the aux stream and are omitted based on E2E ablation.
++QWEN4_EXP_SM89_GEMM_PLANS: dict[tuple[int, int], dict[int, SkinnyGemmConfig]] = {
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py` modified +79/-1
+- 验证与风险: runtime 路径改动集中在 `vllm/models/qwen4_exp/nvidia/low_latency_gemm.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #59848 - [Bugfix][Qwen4Exp] Pin the offloaded PLE table at its exact size
+
+- 链接: https://github.com/vllm-project/vllm/pull/59848
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/qwen4_exp/test_ple.py`, `vllm/models/qwen4_exp/common/ngram_embedding.py`；关联提交 `5518b85794cd`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+66/-0，可读 patch 126 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/qwen4_exp/common/ngram_embedding.py` modified +59/-0 (59 lines); hunks: -7,10 +7,13; -22,6 +25,7; symbols: _lookup_ple_embedding_from_pinned_kernel, _unregister_host_table, _registered_host_table, Qwen4ExpPLEPinnedHostEmbedding，涉及 `_lookup_ple_embedding_from_pinned_kernel, _unregister_host_table, _registered_host_table`；`tests/models/qwen4_exp/test_ple.py` modified +7/-0 (7 lines); hunks: -1058,6 +1058,9 @@ def test_ple_pinned_embedding_loads_on_cpu_and_looks_up_th...; -1072,6 +1075,7 @@ def test_ple_pinned_embedding_loads_on_cpu_and_looks_up_th...; symbols: test_ple_pinned_embedding_loads_on_cpu_and_looks_up_through_uva，涉及 `test_ple_pinned_embedding_loads_on_cpu_and_looks_up_through_uva`。
+- 代码 diff 细节:
+  - `vllm/models/qwen4_exp/common/ngram_embedding.py` modified +59/-0 (59 lines); hunks: -7,10 +7,13; -22,6 +25,7; symbols: _lookup_ple_embedding_from_pinned_kernel, _unregister_host_table, _registered_host_table, Qwen4ExpPLEPinnedHostEmbedding
+  - `tests/models/qwen4_exp/test_ple.py` modified +7/-0 (7 lines); hunks: -1058,6 +1058,9 @@ def test_ple_pinned_embedding_loads_on_cpu_and_looks_up_th...; -1072,6 +1075,7 @@ def test_ple_pinned_embedding_loads_on_cpu_and_looks_up_th...; symbols: test_ple_pinned_embedding_loads_on_cpu_and_looks_up_through_uva
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/qwen4_exp/common/ngram_embedding.py
+@@ -7,10 +7,13 @@
++import mmap
++import weakref
++import numpy as np
+@@ -22,6 +25,7 @@
++from vllm.distributed.device_communicators.cuda_wrapper import CudaRTLibrary
+@@ -55,6 +59,7 @@
+diff -- tests/models/qwen4_exp/test_ple.py
+@@ -1058,6 +1058,9 @@ def test_ple_pinned_embedding_loads_on_cpu_and_looks_up_through_uva(
++    torch.cuda.init()  # host_memory_stats() is empty before CUDA init
++    # Requests torch's pinned allocator has served, cache hits included.
++    pinned_before = torch.cuda.host_memory_stats().get("active_requests.allocated", 0)
+@@ -1072,6 +1075,7 @@ def test_ple_pinned_embedding_loads_on_cpu_and_looks_up_through_uva(
++    pinned_after = torch.cuda.host_memory_stats().get("active_requests.allocated", 0)
+@@ -1094,6 +1098,9 @@ def test_ple_pinned_embedding_loads_on_cpu_and_looks_up_through_uva(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/qwen4_exp/common/ngram_embedding.py` modified +59/-0
+  - tests: `tests/models/qwen4_exp/test_ple.py` modified +7/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/models/qwen4_exp/test_ple.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #73348 - [Perf][Qwen4Exp] Use the Triton HC up+gate-mix kernel on SM120 above 32 tokens
+
+- 链接: https://github.com/vllm-project/vllm/pull/73348
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/models/qwen4_exp/nvidia/hyperconnection.py`；关联提交 `4d8cfab15c5c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+6/-3，可读 patch 17 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/qwen4_exp/nvidia/hyperconnection.py` modified +6/-3 (9 lines); hunks: -251,10 +251,13 @@ def _up_gate_mix(self, lowrank: torch.Tensor, xn: torch.Te...; symbols: _up_gate_mix，涉及 `_up_gate_mix`。
+- 代码 diff 细节:
+  - `vllm/models/qwen4_exp/nvidia/hyperconnection.py` modified +6/-3 (9 lines); hunks: -251,10 +251,13 @@ def _up_gate_mix(self, lowrank: torch.Tensor, xn: torch.Te...; symbols: _up_gate_mix
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/qwen4_exp/nvidia/hyperconnection.py
+@@ -251,10 +251,13 @@ def _up_gate_mix(self, lowrank: torch.Tensor, xn: torch.Tensor) -> torch.Tensor:
+-        if not lora and sm120 and self._use_hc_up_gate_mix_small_m and num_tokens <= 32:
+-            from .ops.cute_dsl.hc_up_gate_mix_small_m import hc_up_gate_mix_small_m
++        if not lora and sm120:
++            if self._use_hc_up_gate_mix_small_m and num_tokens <= 32:
++                from .ops.cute_dsl.hc_up_gate_mix_small_m import hc_up_gate_mix_small_m
+-            return hc_up_gate_mix_small_m(lowrank, xn, w_up)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/qwen4_exp/nvidia/hyperconnection.py` modified +6/-3
+- 验证与风险: runtime 路径改动集中在 `vllm/models/qwen4_exp/nvidia/hyperconnection.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #73459 - [Model][Hardware] Qwen4Exp: enable the NVFP4 KV cache on SM80/SM86
+
+- 链接: https://github.com/vllm-project/vllm/pull/73459
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/qwen4_exp/test_qsa_prepare.py`, `tests/models/qwen4_exp/test_qsa_reference.py`, `vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4.py`, `vllm/models/qwen4_exp/nvidia/ops/qsa_prepare.py`, `vllm/models/qwen4_exp/nvidia/qsa.py`；关联提交 `479741e5b406`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+47/-30，可读 patch 214 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4.py` modified +25/-8 (33 lines); hunks: -20,17 +20,32; -60,6 +75,7 @@ def _store_nvfp4_kernel(; symbols: _store_qat_row, _store_nvfp4_kernel, qsa_store_nvfp4_cache，涉及 `_store_qat_row, _store_nvfp4_kernel, qsa_store_nvfp4_cache`；`vllm/models/qwen4_exp/nvidia/ops/qsa_prepare.py` modified +12/-2 (14 lines); hunks: -177,6 +177,7 @@ def _qsa_prepare_kernel(; -246,9 +247,17 @@ def _qsa_prepare_kernel(; symbols: _qsa_prepare_kernel, qsa_prepare，涉及 `_qsa_prepare_kernel, qsa_prepare`；`tests/models/qwen4_exp/test_qsa_reference.py` modified +5/-8 (13 lines); hunks: -46,10 +46,6; -447,7 +443,6 @@ def _qsa_sparse_paged_attention_reference(; symbols: _qsa_sparse_paged_attention_reference, test_qsa_nvfp4_paged_cache_matches_reference, nvfp4_reader_inputs, position_row，涉及 `_qsa_sparse_paged_attention_reference, test_qsa_nvfp4_paged_cache_matches_reference, nvfp4_reader_inputs`；`vllm/models/qwen4_exp/nvidia/qsa.py` modified +5/-6 (11 lines); hunks: -299,7 +299,7 @@ def build(; -449,7 +449,7 @@ def __init__(; symbols: build, __init__，涉及 `build, __init__`。
+- 代码 diff 细节:
+  - `vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4.py` modified +25/-8 (33 lines); hunks: -20,17 +20,32; -60,6 +75,7 @@ def _store_nvfp4_kernel(; symbols: _store_qat_row, _store_nvfp4_kernel, qsa_store_nvfp4_cache
+  - `vllm/models/qwen4_exp/nvidia/ops/qsa_prepare.py` modified +12/-2 (14 lines); hunks: -177,6 +177,7 @@ def _qsa_prepare_kernel(; -246,9 +247,17 @@ def _qsa_prepare_kernel(; symbols: _qsa_prepare_kernel, qsa_prepare
+  - `tests/models/qwen4_exp/test_qsa_reference.py` modified +5/-8 (13 lines); hunks: -46,10 +46,6; -447,7 +443,6 @@ def _qsa_sparse_paged_attention_reference(; symbols: _qsa_sparse_paged_attention_reference, test_qsa_nvfp4_paged_cache_matches_reference, nvfp4_reader_inputs, position_row
+  - `vllm/models/qwen4_exp/nvidia/qsa.py` modified +5/-6 (11 lines); hunks: -299,7 +299,7 @@ def build(; -449,7 +449,7 @@ def __init__(; symbols: build, __init__
+  - `tests/models/qwen4_exp/test_qsa_prepare.py` modified +0/-6 (6 lines); hunks: -36,10 +36,6; -195,7 +191,6 @@ def _check_main_outputs(main: dict, q_out, gate_out, rope, p...; symbols: _make_block_table, _check_main_outputs
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4.py
+@@ -20,17 +20,32 @@
+-def _store_qat_row(dst, x, HEAD_DIM: tl.constexpr):
++def _store_qat_row(dst, x, HEAD_DIM: tl.constexpr, NATIVE_E4M3: tl.constexpr):
+-    scale = tl.clamp(amax * (1.0 / 6.0), 2.0**-9, 448.0).to(tl.float8e4nv)
+-    scale_bytes = tl.where(
+-        amax < float("inf"), scale.to(tl.uint8, bitcast=True), 0x7F
+-    ).to(tl.uint8)
+diff -- vllm/models/qwen4_exp/nvidia/ops/qsa_prepare.py
+@@ -177,6 +177,7 @@ def _qsa_prepare_kernel(
++    NATIVE_E4M3: tl.constexpr,
+@@ -246,9 +247,17 @@ def _qsa_prepare_kernel(
+-                    _store_qat_row(dst, key.to(tl.bfloat16).to(tl.float32), MAIN_D)
+-                        dst + MAIN_D // 2 + MAIN_D // 16, v.to(tl.float32), MAIN_D
++                        dst,
++                        key.to(tl.bfloat16).to(tl.float32),
+diff -- tests/models/qwen4_exp/test_qsa_reference.py
+@@ -46,10 +46,6 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4.py` modified +25/-8; `vllm/models/qwen4_exp/nvidia/ops/qsa_prepare.py` modified +12/-2; `vllm/models/qwen4_exp/nvidia/qsa.py` modified +5/-6
+  - tests: `tests/models/qwen4_exp/test_qsa_reference.py` modified +5/-8; `tests/models/qwen4_exp/test_qsa_prepare.py` modified +0/-6
+- 验证与风险: 选中的变更文件包含测试 `tests/models/qwen4_exp/test_qsa_reference.py`, `tests/models/qwen4_exp/test_qsa_prepare.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #73121 - [Bugfix][LoRA] Fix lm_head-only LoRA warmup and enable lm_head LoRA on Qwen4Exp
+
+- 链接: https://github.com/vllm-project/vllm/pull/73121
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/models/qwen4_exp/amd/model.py`, `vllm/models/qwen4_exp/nvidia/model.py`, `vllm/models/qwen4_exp/xpu/model.py`；关联提交 `c9f30c6ebcc0`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+66/-15，可读 patch 123 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/models/qwen4_exp/amd/model.py` modified +5/-0 (5 lines); hunks: -694,6 +694,11 @@ class Qwen4ExpForCausalLM(; symbols: Qwen4ExpForCausalLM，涉及 `Qwen4ExpForCausalLM`；`vllm/models/qwen4_exp/nvidia/model.py` modified +5/-0 (5 lines); hunks: -811,6 +811,11 @@ class Qwen4ExpForCausalLM(; symbols: Qwen4ExpForCausalLM，涉及 `Qwen4ExpForCausalLM`；`vllm/models/qwen4_exp/xpu/model.py` modified +5/-0 (5 lines); hunks: -795,6 +795,11 @@ class Qwen4ExpForCausalLM(; symbols: Qwen4ExpForCausalLM，涉及 `Qwen4ExpForCausalLM`。
+- 代码 diff 细节:
+  - `vllm/models/qwen4_exp/amd/model.py` modified +5/-0 (5 lines); hunks: -694,6 +694,11 @@ class Qwen4ExpForCausalLM(; symbols: Qwen4ExpForCausalLM
+  - `vllm/models/qwen4_exp/nvidia/model.py` modified +5/-0 (5 lines); hunks: -811,6 +811,11 @@ class Qwen4ExpForCausalLM(; symbols: Qwen4ExpForCausalLM
+  - `vllm/models/qwen4_exp/xpu/model.py` modified +5/-0 (5 lines); hunks: -795,6 +795,11 @@ class Qwen4ExpForCausalLM(; symbols: Qwen4ExpForCausalLM
+- 关键代码摘录:
+
+```diff
+diff -- vllm/models/qwen4_exp/amd/model.py
+@@ -694,6 +694,11 @@ class Qwen4ExpForCausalLM(
++    # Maps PEFT lm_head LoRA targets onto vLLM embedding wrappers.
++    embedding_modules = {
++        "embed_tokens": "input_embeddings",
++        "lm_head": "output_embeddings",
++    }
+diff -- vllm/models/qwen4_exp/nvidia/model.py
+@@ -811,6 +811,11 @@ class Qwen4ExpForCausalLM(
++    # Maps PEFT lm_head LoRA targets onto vLLM embedding wrappers.
++    embedding_modules = {
++        "embed_tokens": "input_embeddings",
++        "lm_head": "output_embeddings",
++    }
+diff -- vllm/models/qwen4_exp/xpu/model.py
+@@ -795,6 +795,11 @@ class Qwen4ExpForCausalLM(
++    # Maps PEFT lm_head LoRA targets onto vLLM embedding wrappers.
++    embedding_modules = {
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/models/qwen4_exp/amd/model.py` modified +5/-0; `vllm/models/qwen4_exp/nvidia/model.py` modified +5/-0; `vllm/models/qwen4_exp/xpu/model.py` modified +5/-0
+- 验证与风险: runtime 路径改动集中在 `vllm/models/qwen4_exp/amd/model.py`, `vllm/models/qwen4_exp/nvidia/model.py`, `vllm/models/qwen4_exp/xpu/model.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

@@ -4,7 +4,7 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` | [#32945](https://github.com/sgl-project/sglang/pull/32945), [#34357](https://github.com/sgl-project/sglang/pull/34357), [#35194](https://github.com/sgl-project/sglang/pull/35194), [#36245](https://github.com/sgl-project/sglang/pull/36245), [#38374](https://github.com/sgl-project/sglang/pull/38374), [#39104](https://github.com/sgl-project/sglang/pull/39104), [#39358](https://github.com/sgl-project/sglang/pull/39358), [#39572](https://github.com/sgl-project/sglang/pull/39572), [#41849](https://github.com/sgl-project/sglang/pull/41849), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#46017](https://github.com/sgl-project/sglang/pull/46017), [#46032](https://github.com/sgl-project/sglang/pull/46032), ... (19 total) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` | [#32945](https://github.com/sgl-project/sglang/pull/32945), [#34357](https://github.com/sgl-project/sglang/pull/34357), [#35194](https://github.com/sgl-project/sglang/pull/35194), [#36245](https://github.com/sgl-project/sglang/pull/36245), [#38374](https://github.com/sgl-project/sglang/pull/38374), [#39104](https://github.com/sgl-project/sglang/pull/39104), [#39358](https://github.com/sgl-project/sglang/pull/39358), [#39572](https://github.com/sgl-project/sglang/pull/39572), [#41849](https://github.com/sgl-project/sglang/pull/41849), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#46017](https://github.com/sgl-project/sglang/pull/46017), [#46032](https://github.com/sgl-project/sglang/pull/46032), ... (20 total) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_122b.mdx` | 未匹配到收录的 PR |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_35b_a3b.mdx` | 未匹配到收录的 PR |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_5_397b.mdx` | [#47990](https://github.com/sgl-project/sglang/pull/47990) |
@@ -12,12 +12,12 @@
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_5_35b_a3b.mdx` | 未匹配到收录的 PR |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_5_397b.mdx` | 未匹配到收录的 PR |
 | `docs/src/snippets/agentx/Qwen/qwen3.5.jsx` | [#43083](https://github.com/sgl-project/sglang/pull/43083), [#44712](https://github.com/sgl-project/sglang/pull/44712), [#53253](https://github.com/sgl-project/sglang/pull/53253), [#53280](https://github.com/sgl-project/sglang/pull/53280) |
-| `docs/src/snippets/autoregressive/qwen35-deployment.jsx` | [#32945](https://github.com/sgl-project/sglang/pull/32945), [#34357](https://github.com/sgl-project/sglang/pull/34357), [#35445](https://github.com/sgl-project/sglang/pull/35445), [#36245](https://github.com/sgl-project/sglang/pull/36245), [#37360](https://github.com/sgl-project/sglang/pull/37360), [#38374](https://github.com/sgl-project/sglang/pull/38374), [#39104](https://github.com/sgl-project/sglang/pull/39104), [#39358](https://github.com/sgl-project/sglang/pull/39358), [#39572](https://github.com/sgl-project/sglang/pull/39572), [#40770](https://github.com/sgl-project/sglang/pull/40770), [#41849](https://github.com/sgl-project/sglang/pull/41849), [#46017](https://github.com/sgl-project/sglang/pull/46017), ... (16 total) |
+| `docs/src/snippets/autoregressive/qwen35-deployment.jsx` | [#32945](https://github.com/sgl-project/sglang/pull/32945), [#34357](https://github.com/sgl-project/sglang/pull/34357), [#35445](https://github.com/sgl-project/sglang/pull/35445), [#36245](https://github.com/sgl-project/sglang/pull/36245), [#37360](https://github.com/sgl-project/sglang/pull/37360), [#38374](https://github.com/sgl-project/sglang/pull/38374), [#39104](https://github.com/sgl-project/sglang/pull/39104), [#39358](https://github.com/sgl-project/sglang/pull/39358), [#39572](https://github.com/sgl-project/sglang/pull/39572), [#40770](https://github.com/sgl-project/sglang/pull/40770), [#41849](https://github.com/sgl-project/sglang/pull/41849), [#46017](https://github.com/sgl-project/sglang/pull/46017), ... (17 total) |
 | `python/sglang/srt/arg_groups/model_overrides/qwen3_5.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/configs/qwen3_5.py` | [#18489](https://github.com/sgl-project/sglang/pull/18489) |
-| `python/sglang/srt/models/qwen3_5.py` | [#17784](https://github.com/sgl-project/sglang/pull/17784), [#18489](https://github.com/sgl-project/sglang/pull/18489), [#18538](https://github.com/sgl-project/sglang/pull/18538), [#18544](https://github.com/sgl-project/sglang/pull/18544), [#18860](https://github.com/sgl-project/sglang/pull/18860), [#18937](https://github.com/sgl-project/sglang/pull/18937), [#19070](https://github.com/sgl-project/sglang/pull/19070), [#19220](https://github.com/sgl-project/sglang/pull/19220), [#19411](https://github.com/sgl-project/sglang/pull/19411), [#19484](https://github.com/sgl-project/sglang/pull/19484), [#19670](https://github.com/sgl-project/sglang/pull/19670), [#19767](https://github.com/sgl-project/sglang/pull/19767), ... (146 total) |
-| `python/sglang/srt/models/qwen3_5_mtp.py` | [#18489](https://github.com/sgl-project/sglang/pull/18489), [#18538](https://github.com/sgl-project/sglang/pull/18538), [#18860](https://github.com/sgl-project/sglang/pull/18860), [#18926](https://github.com/sgl-project/sglang/pull/18926), [#18937](https://github.com/sgl-project/sglang/pull/18937), [#19391](https://github.com/sgl-project/sglang/pull/19391), [#19767](https://github.com/sgl-project/sglang/pull/19767), [#20918](https://github.com/sgl-project/sglang/pull/20918), [#23146](https://github.com/sgl-project/sglang/pull/23146), [#23331](https://github.com/sgl-project/sglang/pull/23331), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#30137](https://github.com/sgl-project/sglang/pull/30137), ... (29 total) |
-| `python/sglang/srt/models/qwen3_5_text.py` | [#32401](https://github.com/sgl-project/sglang/pull/32401), [#33889](https://github.com/sgl-project/sglang/pull/33889), [#34771](https://github.com/sgl-project/sglang/pull/34771), [#35758](https://github.com/sgl-project/sglang/pull/35758), [#40068](https://github.com/sgl-project/sglang/pull/40068), [#42002](https://github.com/sgl-project/sglang/pull/42002), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#55790](https://github.com/sgl-project/sglang/pull/55790) |
+| `python/sglang/srt/models/qwen3_5.py` | [#17784](https://github.com/sgl-project/sglang/pull/17784), [#18489](https://github.com/sgl-project/sglang/pull/18489), [#18538](https://github.com/sgl-project/sglang/pull/18538), [#18544](https://github.com/sgl-project/sglang/pull/18544), [#18860](https://github.com/sgl-project/sglang/pull/18860), [#18937](https://github.com/sgl-project/sglang/pull/18937), [#19070](https://github.com/sgl-project/sglang/pull/19070), [#19220](https://github.com/sgl-project/sglang/pull/19220), [#19411](https://github.com/sgl-project/sglang/pull/19411), [#19484](https://github.com/sgl-project/sglang/pull/19484), [#19670](https://github.com/sgl-project/sglang/pull/19670), [#19767](https://github.com/sgl-project/sglang/pull/19767), ... (149 total) |
+| `python/sglang/srt/models/qwen3_5_mtp.py` | [#18489](https://github.com/sgl-project/sglang/pull/18489), [#18538](https://github.com/sgl-project/sglang/pull/18538), [#18860](https://github.com/sgl-project/sglang/pull/18860), [#18926](https://github.com/sgl-project/sglang/pull/18926), [#18937](https://github.com/sgl-project/sglang/pull/18937), [#19391](https://github.com/sgl-project/sglang/pull/19391), [#19767](https://github.com/sgl-project/sglang/pull/19767), [#20918](https://github.com/sgl-project/sglang/pull/20918), [#23146](https://github.com/sgl-project/sglang/pull/23146), [#23331](https://github.com/sgl-project/sglang/pull/23331), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#30137](https://github.com/sgl-project/sglang/pull/30137), ... (30 total) |
+| `python/sglang/srt/models/qwen3_5_text.py` | [#32401](https://github.com/sgl-project/sglang/pull/32401), [#33889](https://github.com/sgl-project/sglang/pull/33889), [#34771](https://github.com/sgl-project/sglang/pull/34771), [#35758](https://github.com/sgl-project/sglang/pull/35758), [#40068](https://github.com/sgl-project/sglang/pull/40068), [#42002](https://github.com/sgl-project/sglang/pull/42002), [#44702](https://github.com/sgl-project/sglang/pull/44702), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#55790](https://github.com/sgl-project/sglang/pull/55790) |
 | `rust/sglang-processor/tests/fixtures/mm_parity/qwen3.5-0.8b.json` | 未匹配到收录的 PR |
 | `test/lm_eval_configs/Qwen3.5-397B-A17B.yaml` | 未匹配到收录的 PR |
 | `test/manual/4-gpu-models/test_qwen35_fp4_triton.py` | 未匹配到收录的 PR |
@@ -29,12 +29,12 @@
 | `test/registered/amd/perf/mi30x/test_qwen35_fp8_perf_amd.py` | [#21669](https://github.com/sgl-project/sglang/pull/21669) |
 | `test/registered/amd/perf/mi35x/test_qwen35_fp8_ar_fusion_mi35x.py` | [#24651](https://github.com/sgl-project/sglang/pull/24651) |
 | `test/registered/amd/perf/mi35x/test_qwen35_fp8_fixed_length_bench_mi35x.py` | [#54380](https://github.com/sgl-project/sglang/pull/54380) |
-| `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py` | [#21669](https://github.com/sgl-project/sglang/pull/21669) |
+| `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py` | [#21669](https://github.com/sgl-project/sglang/pull/21669), [#55848](https://github.com/sgl-project/sglang/pull/55848) |
 | `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_agentx_mi35x.py` | [#49534](https://github.com/sgl-project/sglang/pull/49534) |
 | `test/registered/amd/perf/mi35x/test_qwen35_mxfp4_fixed_length_bench_mi35x.py` | [#54380](https://github.com/sgl-project/sglang/pull/54380) |
 | `test/registered/amd/test_qwen35_gdn_online_mxfp4.py` | [#43839](https://github.com/sgl-project/sglang/pull/43839) |
 | `test/registered/amd/test_qwen35_gdn_packed_fp8_in_proj.py` | [#39902](https://github.com/sgl-project/sglang/pull/39902), [#50024](https://github.com/sgl-project/sglang/pull/50024) |
-| `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` | [#39902](https://github.com/sgl-project/sglang/pull/39902), [#47899](https://github.com/sgl-project/sglang/pull/47899), [#50024](https://github.com/sgl-project/sglang/pull/50024) |
+| `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` | [#39902](https://github.com/sgl-project/sglang/pull/39902), [#47899](https://github.com/sgl-project/sglang/pull/47899), [#50024](https://github.com/sgl-project/sglang/pull/50024), [#56813](https://github.com/sgl-project/sglang/pull/56813) |
 | `test/registered/amd/test_qwen35_moe_softmax_topk.py` | [#39986](https://github.com/sgl-project/sglang/pull/39986) |
 | `test/registered/attention/test_qwen35_deterministic.py` | [#27869](https://github.com/sgl-project/sglang/pull/27869) |
 | `test/registered/cpu/test_qwen35_35b_a3b_gptq_int4.py` | 未匹配到收录的 PR |
@@ -50,7 +50,7 @@
 | `test/registered/npu/accuracy/qwen3_5_9b/test_npu_qwen3_5_9b_bf16_1p_gsm8k.py` | 未匹配到收录的 PR |
 | `test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py` | [#39047](https://github.com/sgl-project/sglang/pull/39047) |
 | `test/registered/unit/layers/attention/test_flashinfer_multi_item_scoring.py` | [#46755](https://github.com/sgl-project/sglang/pull/46755) |
-| `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` | [#39741](https://github.com/sgl-project/sglang/pull/39741), [#56084](https://github.com/sgl-project/sglang/pull/56084) |
+| `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` | [#39741](https://github.com/sgl-project/sglang/pull/39741), [#44702](https://github.com/sgl-project/sglang/pull/44702), [#56084](https://github.com/sgl-project/sglang/pull/56084) |
 | `test/registered/unit/models/test_qwen3_5_modelopt_fp4.py` | [#31220](https://github.com/sgl-project/sglang/pull/31220), [#44491](https://github.com/sgl-project/sglang/pull/44491), [#55842](https://github.com/sgl-project/sglang/pull/55842) |
 | `test/registered/unit/models/test_qwen3_5_mtp_quant_config.py` | [#39064](https://github.com/sgl-project/sglang/pull/39064) |
 | `test/registered/unit/models/test_qwen3_5_packed_weight_loader.py` | [#23062](https://github.com/sgl-project/sglang/pull/23062), [#51579](https://github.com/sgl-project/sglang/pull/51579) |
@@ -61,10 +61,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 194
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 200
 - 原文档显式引用补充 PR 数: 45
-- 当前文档总 PR 数: 239
+- 当前文档总 PR 数: 245
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -311,6 +311,12 @@
 | 2026-12-07 | [#46755](https://github.com/sgl-project/sglang/pull/46755) | merged | [Fix] attention: Synchronize Qwen3.5 text MIS MRoPE positions | `test/registered/unit/layers/attention/test_flashinfer_multi_item_scoring.py`, `python/sglang/srt/layers/attention/flashinfer_backend.py` |
 | 2026-12-07 | [#55674](https://github.com/sgl-project/sglang/pull/55674) | merged | [Feat] config: Load qwen4 and qwen4_moe checkpoints as Qwen4-Exp | `python/sglang/srt/models/qwen3_5.py` |
 | 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/qwen3_5.py`, `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` |
+| 2026-12-08 | [#56161](https://github.com/sgl-project/sglang/pull/56161) | merged | [Doc] [NPU] cookbook: add Qwen3.5 dense Atlas A3 recipes | `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` |
+| 2026-12-09 | [#55848](https://github.com/sgl-project/sglang/pull/55848) | merged | [CI] [AMD] nightly: Drop the MI35x Qwen3.5 FP8 perf step covered by the fixed-length bench | `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py` |
+| 2026-12-09 | [#55193](https://github.com/sgl-project/sglang/pull/55193) | merged | [Perf] [AMD] qwen4-exp: Qwen4 Day0-4 Pack the BF16 GDN input projections and take tuned row-major small-M GEMMs on gfx950 | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-12-09 | [#55785](https://github.com/sgl-project/sglang/pull/55785) | merged | [Chore] model-execution: Trim redundant comments and tests | `python/sglang/srt/models/qwen3_5.py` |
+| 2026-12-11 | [#44702](https://github.com/sgl-project/sglang/pull/44702) | merged | [Feat] model-loader: Add model-aware checkpoint shard selection for Qwen MTP | `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`, `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` |
+| 2026-12-11 | [#56813](https://github.com/sgl-project/sglang/pull/56813) | merged | [CI] [AMD] qwen3.5: Expect BF16 GDN in_proj packing for qwen4_exp on ROCm | `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -7384,6 +7390,187 @@ forward_batch.mrope_positions[:, token_slice] = forward_batch.positions[
 加载器与模型实现以前通过 models 包取得权重名映射和自动加载器，现在统一从 model_loader.auto_loader 引入。应同时检查模块导入与使用重映射名称的权重加载。此次迁移本身不能用来估计服务速度变化。
 
 `from sglang.srt.model_loader.auto_loader import WeightsMapper` · [改动源码: `python/sglang/srt/layers/quantization/base_config.py`](https://github.com/sgl-project/sglang/blob/ff9b508f36b3d6ab5a26ec63e902e2a2389325a5/python/sglang/srt/layers/quantization/base_config.py) · [完整补丁 1,231 行，42 个文件，+290/−286](https://github.com/sgl-project/sglang/pull/56084/files)
+
+### PR #56161 - [Doc] [NPU] cookbook: add Qwen3.5 dense Atlas A3 recipes
+
+- 链接: https://github.com/sgl-project/sglang/pull/56161
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`, `docs/src/snippets/autoregressive/qwen35-deployment.jsx`；关联提交 `214cdae83982`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+134/-15，可读 patch 219 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +126/-14 (140 lines); hunks: -4,7 +4,7 @@ export const Qwen35Deployment = () => {; -21,6 +21,10 @@ export const Qwen35Deployment = () => {；`docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +8/-1 (9 lines); hunks: -389,8 +389,15 @@ The Atlas A3 recipes use `swr.cn-southwest-2.myhuaweicloud....。
+- 代码 diff 细节:
+  - `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +126/-14 (140 lines); hunks: -4,7 +4,7 @@ export const Qwen35Deployment = () => {; -21,6 +21,10 @@ export const Qwen35Deployment = () => {
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +8/-1 (9 lines); hunks: -389,8 +389,15 @@ The Atlas A3 recipes use `swr.cn-southwest-2.myhuaweicloud....
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/autoregressive/qwen35-deployment.jsx
+@@ -4,7 +4,7 @@ export const Qwen35Deployment = () => {
+-  // Dense models (standard transformer):
++  // Dense models (Gated Delta Networks + full attention, hybrid architecture):
+@@ -21,6 +21,10 @@ export const Qwen35Deployment = () => {
++  //
++  // Ascend A3 requirements (each card exposes two dies):
++  //   397B-A17B: 8 cards / 16 dies, W4A8, TP16; 122B-A10B / 35B-A3B: 4 cards / 8 dies, BF16, TP8;
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx
+@@ -389,8 +389,15 @@ The Atlas A3 recipes use `swr.cn-southwest-2.myhuaweicloud.com/base_image/docker
++- **27B**: 1 card / 2 dies, BF16, TP2. Weights: [Qwen/Qwen3.5-27B](https://www.modelscope.cn/models/Qwen/Qwen3.5-27B).
++- **9B**: 1 card / 2 dies, BF16, TP2. Weights: [Qwen/Qwen3.5-9B](https://www.modelscope.cn/models/Qwen/Qwen3.5-9B).
++- **4B**: 1 card (single die), BF16, TP1. Weights: [Qwen/Qwen3.5-4B](https://www.modelscope.cn/models/Qwen/Qwen3.5-4B).
++- **2B**: 1 card (single die), BF16, TP1. Weights: [Qwen/Qwen3.5-2B](https://www.modelscope.cn/models/Qwen/Qwen3.5-2B).
++- **0.8B**: 1 card (single die), BF16, TP1. Weights: [Qwen/Qwen3.5-0.8B](https://www.modelscope.cn/models/Qwen/Qwen3.5-0.8B).
+-Select the size and **Atlas A3** in the [command generator](#3-1-basic-configuration), set `MODEL_PATH`, and run the generated command inside that image. Host setup and verificati
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/autoregressive/qwen35-deployment.jsx` modified +126/-14; `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx` modified +8/-1
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/autoregressive/qwen35-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #55848 - [CI] [AMD] nightly: Drop the MI35x Qwen3.5 FP8 perf step covered by the fixed-length bench
+
+- 链接: https://github.com/sgl-project/sglang/pull/55848
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py`；关联提交 `9936ae103f7b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+4/-15，可读 patch 33 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py` modified +4/-1 (5 lines); hunks: -16,7 +16,10。
+- 代码 diff 细节:
+  - `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py` modified +4/-1 (5 lines); hunks: -16,7 +16,10
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py
+@@ -16,7 +16,10 @@
+-    est_time=5400, suite="nightly-perf-test-8-gpu-amd-mi35x-qwen35-fp8", nightly=True
++    est_time=5400,
++    suite="nightly-perf-test-8-gpu-amd-mi35x-qwen35-fp8",
++    nightly=True,
++    disabled="Covered by the MI35x fixed-length bench in nightly-benchmark-amd.yml",
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py` modified +4/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #55193 - [Perf] [AMD] qwen4-exp: Qwen4 Day0-4 Pack the BF16 GDN input projections and take tuned row-major small-M GEMMs on gfx950
+
+- 链接: https://github.com/sgl-project/sglang/pull/55193
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `8e172904b779`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+103/-11，可读 patch 181 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +13/-9 (22 lines); hunks: -166,7 +166,7; -176,6 +176,10; symbols: finalize_fused_in_proj, _forward_input_proj，涉及 `finalize_fused_in_proj, _forward_input_proj`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +13/-9 (22 lines); hunks: -166,7 +166,7; -176,6 +176,10; symbols: finalize_fused_in_proj, _forward_input_proj
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -166,7 +166,7 @@
+-# qwen4_exp shares these classes; on ROCm it packs only the Quark FP8 projections.
++# qwen4_exp shares these classes; on ROCm the FP8 allowlist also covers BF16 in_proj packing.
+@@ -176,6 +176,10 @@
++    from sglang.kernels.ops.gemm.bf16_tiled_small_m_gemm import (
++        rowmajor_gemm,
++        rowmajor_gemm_applies,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +13/-9
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #55785 - [Chore] model-execution: Trim redundant comments and tests
+
+- 链接: https://github.com/sgl-project/sglang/pull/55785
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`；关联提交 `c8a0c0108df4`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 17 个文件，+21/-178，可读 patch 329 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +1/-2 (3 lines); hunks: -3004,8 +3004,7 @@ def get_model_config_for_expert_location(cls, config):; symbols: get_model_config_for_expert_location, _qwen3_5_shared_experts_fusion_disable_reason，涉及 `get_model_config_for_expert_location, _qwen3_5_shared_experts_fusion_disable_reason`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +1/-2 (3 lines); hunks: -3004,8 +3004,7 @@ def get_model_config_for_expert_location(cls, config):; symbols: get_model_config_for_expert_location, _qwen3_5_shared_experts_fusion_disable_reason
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -3004,8 +3004,7 @@ def get_model_config_for_expert_location(cls, config):
+-    """Why this Qwen3.5 checkpoint cannot fuse its shared expert, or None.
+-    ROCm MXFP4 and CuTe DSL all-reduce fusion need a standalone shared expert.
++    """ROCm MXFP4 and CuTe DSL all-reduce fusion need a standalone shared expert.
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +1/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_5.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #44702 - [Feat] model-loader: Add model-aware checkpoint shard selection for Qwen MTP
+
+- 链接: https://github.com/sgl-project/sglang/pull/44702
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_5.py`, `python/sglang/srt/models/qwen3_5_mtp.py`, `python/sglang/srt/models/qwen3_5_text.py`, `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py`；关联提交 `b98ec870b89d`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 15 个文件，+454/-40，可读 patch 750 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_5.py` modified +14/-12 (26 lines); hunks: -1713,6 +1713,10 @@ def forward(; -2023,9 +2027,7 @@ def load_weights(self, weights: Iterable[Tuple[str, torch....; symbols: forward, Qwen3_5ForCausalLM, is_unused_checkpoint_weight, load_weights，涉及 `forward, Qwen3_5ForCausalLM, is_unused_checkpoint_weight`；`python/sglang/srt/models/qwen3_5_mtp.py` modified +14/-9 (23 lines); hunks: -112,7 +112,19 @@ def _mtp_quant_config(quant_config):; -380,10 +392,7 @@ def load_fused_expert_weights(; symbols: _mtp_quant_config, Qwen3_5ForCausalLMMTP, is_unused_checkpoint_weight, and，涉及 `_mtp_quant_config, Qwen3_5ForCausalLMMTP, is_unused_checkpoint_weight`；`test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` modified +8/-0 (8 lines); hunks: -71,6 +71,14 @@ def _make_dummy_loader_module(; symbols: _make_dummy_loader_module, _DummyModel, __init__，涉及 `_make_dummy_loader_module, _DummyModel, __init__`；`python/sglang/srt/models/qwen3_5_text.py` modified +3/-0 (3 lines); hunks: -49,6 +49,9; symbols: Qwen3_5ForCausalLM, is_unused_checkpoint_weight，涉及 `Qwen3_5ForCausalLM, is_unused_checkpoint_weight`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen3_5.py` modified +14/-12 (26 lines); hunks: -1713,6 +1713,10 @@ def forward(; -2023,9 +2027,7 @@ def load_weights(self, weights: Iterable[Tuple[str, torch....; symbols: forward, Qwen3_5ForCausalLM, is_unused_checkpoint_weight, load_weights
+  - `python/sglang/srt/models/qwen3_5_mtp.py` modified +14/-9 (23 lines); hunks: -112,7 +112,19 @@ def _mtp_quant_config(quant_config):; -380,10 +392,7 @@ def load_fused_expert_weights(; symbols: _mtp_quant_config, Qwen3_5ForCausalLMMTP, is_unused_checkpoint_weight, and
+  - `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` modified +8/-0 (8 lines); hunks: -71,6 +71,14 @@ def _make_dummy_loader_module(; symbols: _make_dummy_loader_module, _DummyModel, __init__
+  - `python/sglang/srt/models/qwen3_5_text.py` modified +3/-0 (3 lines); hunks: -49,6 +49,9; symbols: Qwen3_5ForCausalLM, is_unused_checkpoint_weight
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen3_5.py
+@@ -1713,6 +1713,10 @@ def forward(
++    @staticmethod
++    def is_unused_checkpoint_weight(name: str) -> bool:
++        return "rotary_emb.inv_freq" in name or "mtp" in name
+@@ -2023,9 +2027,7 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.Tensor]]):
+-            if "rotary_emb.inv_freq" in name:
+-                continue
+diff -- python/sglang/srt/models/qwen3_5_mtp.py
+@@ -112,7 +112,19 @@ def _mtp_quant_config(quant_config):
++_EMBEDDING_WEIGHT_NAMES = (
++    "model.embed_tokens.weight",
++    "model.language_model.embed_tokens.weight",
++)
++    @staticmethod
++    def is_unused_checkpoint_weight(name: str) -> bool:
+diff -- test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py
+@@ -71,6 +71,14 @@ def _make_dummy_loader_module(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen3_5.py` modified +14/-12; `python/sglang/srt/models/qwen3_5_mtp.py` modified +14/-9; `python/sglang/srt/models/qwen3_5_text.py` modified +3/-0
+  - tests: `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py` modified +8/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #56813 - [CI] [AMD] qwen3.5: Expect BF16 GDN in_proj packing for qwen4_exp on ROCm
+
+- 链接: https://github.com/sgl-project/sglang/pull/56813
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/amd/test_qwen35_gdn_packed_in_proj.py`；关联提交 `9f2ac72f7e33`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+3/-3，可读 patch 23 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` modified +3/-3 (6 lines); hunks: -115,11 +115,11 @@ def linear(rows):; -146,7 +146,7 @@ def test_cuda_packing_keeps_qwen4_support(self):; symbols: linear, test_rocm_packing_is_limited_to_qwen35, test_rocm_packing_is_limited_to_allowlist, test_cuda_packing_keeps_qwen4_support，涉及 `linear, test_rocm_packing_is_limited_to_qwen35, test_rocm_packing_is_limited_to_allowlist`。
+- 代码 diff 细节:
+  - `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` modified +3/-3 (6 lines); hunks: -115,11 +115,11 @@ def linear(rows):; -146,7 +146,7 @@ def test_cuda_packing_keeps_qwen4_support(self):; symbols: linear, test_rocm_packing_is_limited_to_qwen35, test_rocm_packing_is_limited_to_allowlist, test_cuda_packing_keeps_qwen4_support
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/amd/test_qwen35_gdn_packed_in_proj.py
+@@ -115,11 +115,11 @@ def linear(rows):
+-    def test_rocm_packing_is_limited_to_qwen35(self):
++    def test_rocm_packing_is_limited_to_allowlist(self):
+-            ("qwen4_exp_text", False),
++            ("qwen4_exp_text", True),
+@@ -146,7 +146,7 @@ def test_cuda_packing_keeps_qwen4_support(self):
+-        # qwen4_exp runs the hook for FP8 packing; finalize keeps its BF16 path off.
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/amd/test_qwen35_gdn_packed_in_proj.py` modified +3/-3
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/test_qwen35_gdn_packed_in_proj.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

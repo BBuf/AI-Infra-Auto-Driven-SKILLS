@@ -8,23 +8,23 @@ On December 7, 2026, we used one NVIDIA B300 SXM6 AC and PyTorch 2.14.1+cu130 to
 
 | File | Git-traced PRs |
 | --- | --- |
-| `examples/tool_chat_template_muse_glimmer.jinja` | [#51655](https://github.com/vllm-project/vllm/pull/51655) |
-| `recipes/models/meta-models/Muse-Glimmer-30B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302) |
-| `tests/compile/passes/test_muse_glimmer_sandwich_norm_fusion.py` | [#61448](https://github.com/vllm-project/vllm/pull/61448) |
-| `tests/tool_use/test_muse_glimmer.py` | [#51043](https://github.com/vllm-project/vllm/pull/51043), [#51655](https://github.com/vllm-project/vllm/pull/51655), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#57212](https://github.com/vllm-project/vllm/pull/57212), [#57322](https://github.com/vllm-project/vllm/pull/57322), [#62207](https://github.com/vllm-project/vllm/pull/62207), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#67972](https://github.com/vllm-project/vllm/pull/67972) |
-| `tests/tool_use/test_muse_glimmer_parse_delta.py` | [#51655](https://github.com/vllm-project/vllm/pull/51655), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/compilation/passes/fusion/muse_glimmer_qk_rope_cache_fusion.py` | [#61448](https://github.com/vllm-project/vllm/pull/61448) |
-| `vllm/compilation/passes/fusion/muse_glimmer_sandwich_norm_fusion.py` | [#61448](https://github.com/vllm-project/vllm/pull/61448) |
-| `vllm/model_executor/models/muse_glimmer.py` | [#51655](https://github.com/vllm-project/vllm/pull/51655), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#52827](https://github.com/vllm-project/vllm/pull/52827), [#53093](https://github.com/vllm-project/vllm/pull/53093), [#53275](https://github.com/vllm-project/vllm/pull/53275), [#53372](https://github.com/vllm-project/vllm/pull/53372), [#53513](https://github.com/vllm-project/vllm/pull/53513), [#53610](https://github.com/vllm-project/vllm/pull/53610), [#54262](https://github.com/vllm-project/vllm/pull/54262), [#57212](https://github.com/vllm-project/vllm/pull/57212), [#57576](https://github.com/vllm-project/vllm/pull/57576), [#60823](https://github.com/vllm-project/vllm/pull/60823), ... (18 total) |
-| `vllm/reasoning/muse_glimmer_reasoning_parser.py` | [#51655](https://github.com/vllm-project/vllm/pull/51655), [#54492](https://github.com/vllm-project/vllm/pull/54492), [#62207](https://github.com/vllm-project/vllm/pull/62207) |
-| `vllm/tool_parsers/muse_glimmer_tool_parser.py` | [#51655](https://github.com/vllm-project/vllm/pull/51655), [#54492](https://github.com/vllm-project/vllm/pull/54492), [#57322](https://github.com/vllm-project/vllm/pull/57322), [#60522](https://github.com/vllm-project/vllm/pull/60522), [#62207](https://github.com/vllm-project/vllm/pull/62207) |
+| `examples/tool_chat_template_muse_glimmer.jinja` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `recipes/models/meta-models/Muse-Glimmer-30B.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/compile/passes/test_muse_glimmer_sandwich_norm_fusion.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer.py` | [#73017](https://github.com/vllm-project/vllm/pull/73017) |
+| `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer_parse_delta.py` | [#73017](https://github.com/vllm-project/vllm/pull/73017) |
+| `vllm/compilation/passes/fusion/muse_glimmer_qk_rope_cache_fusion.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/compilation/passes/fusion/muse_glimmer_sandwich_norm_fusion.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/model_executor/models/muse_glimmer.py` | [#64822](https://github.com/vllm-project/vllm/pull/64822), [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66608](https://github.com/vllm-project/vllm/pull/66608), [#68021](https://github.com/vllm-project/vllm/pull/68021), [#70858](https://github.com/vllm-project/vllm/pull/70858) |
+| `vllm/reasoning/muse_glimmer_reasoning_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/tool_parsers/muse_glimmer_tool_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 26
-- Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 26
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 6
+- Extra PRs preserved from existing docs: 22
+- Total PRs in this document: 28
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -53,11 +53,13 @@ On December 7, 2026, we used one NVIDIA B300 SXM6 AC and PyTorch 2.14.1+cu130 to
 | 2026-11-02 | [#64920](https://github.com/vllm-project/vllm/pull/64920) | merged | [Model] Muse Glimmer: reuse in-tree RMSNorm / GemmaRMSNorm | `vllm/model_executor/models/muse_glimmer.py` |
 | 2026-11-06 | [#61448](https://github.com/vllm-project/vllm/pull/61448) | merged | [ROCm][Model] Add fusions for Muse Glimmer for AMD backend | `vllm/compilation/passes/fusion/muse_glimmer_qk_rope_cache_fusion.py`, `tests/compile/passes/test_muse_glimmer_sandwich_norm_fusion.py`, `vllm/compilation/passes/fusion/muse_glimmer_sandwich_norm_fusion.py` |
 | 2026-11-08 | [#65158](https://github.com/vllm-project/vllm/pull/65158) | merged | [CI] Add check-docstring-style pre-commit hook and use single backticks in docstrings | `vllm/model_executor/models/muse_glimmer.py`, `tests/tool_use/test_muse_glimmer.py`, `tests/tool_use/test_muse_glimmer_parse_delta.py` |
+| 2026-11-09 | [#65576](https://github.com/vllm-project/vllm/pull/65576) | merged | [docker] Install AWS EFA in the main image; build DeepEP-EFA separately | `docker/Dockerfile.efa`, `docker/Dockerfile`, `docs/contributing/dockerfile/dockerfile.md` |
 | 2026-11-12 | [#66608](https://github.com/vllm-project/vllm/pull/66608) | merged | [Bugfix][Multimodal] Pass only the video count to get_num_frames_with_most_features | `vllm/model_executor/models/muse_glimmer.py` |
 | 2026-11-13 | [#64822](https://github.com/vllm-project/vllm/pull/64822) | merged | [Perf][Model] Muse vision encoders: no GPU CPU syncs, build Glimmer's vision prep once per call | `vllm/model_executor/models/muse_glimmer.py` |
 | 2026-11-17 | [#68021](https://github.com/vllm-project/vllm/pull/68021) | merged | [Bugfix] Muse Glimmer: fix vision embedding order | `vllm/model_executor/models/muse_glimmer.py` |
 | 2026-11-26 | [#67972](https://github.com/vllm-project/vllm/pull/67972) | merged | [Bugfix][Tool Parser][Rust Frontend] Muse: map ` . ` back to a registered bare tool | `tests/tool_use/test_muse_glimmer.py`, `vllm/tool_parsers/muse_tool_parser.py` |
 | 2026-12-03 | [#70858](https://github.com/vllm-project/vllm/pull/70858) | merged | [CI] Add pre-commit dead code check using unref | `vllm/model_executor/models/muse_glimmer.py` |
+| 2026-12-11 | [#73017](https://github.com/vllm-project/vllm/pull/73017) | merged | [CI] Run the API server tests on both frontends from `tests/entrypoints/e2e` | `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer.py`, `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer_parse_delta.py`, `.buildkite/test_areas/entrypoints.yaml` |
 
 ## Per-PR Diff Audit Cards
 
@@ -720,6 +722,49 @@ diff -- tests/tool_use/test_muse_glimmer_parse_delta.py
   - tests: `tests/tool_use/test_muse_glimmer.py` modified +7/-7; `tests/tool_use/test_muse_glimmer_parse_delta.py` modified +4/-4
 - Risk and verification: The selected diff files include tests in `tests/tool_use/test_muse_glimmer.py`, `tests/tool_use/test_muse_glimmer_parse_delta.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
+### PR #65576 - [docker] Install AWS EFA in the main image; build DeepEP-EFA separately
+
+- Link: https://github.com/vllm-project/vllm/pull/65576
+- Status/date: merged / 2026-11-09
+- Trace source: `git log --name-only -- <model-files>` found it through `examples/tool_chat_template_muse_glimmer.jinja`, `recipes/models/meta-models/Muse-Glimmer-30B.yaml`, `tests/compile/passes/test_muse_glimmer_sandwich_norm_fusion.py`, `vllm/compilation/passes/fusion/muse_glimmer_qk_rope_cache_fusion.py`, `vllm/compilation/passes/fusion/muse_glimmer_sandwich_norm_fusion.py` and 8 files; associated commits `1bd28e713bb9`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +78/-100, 268 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \; `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm; `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:; `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \.
+- Code diff details:
+  - `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \
+  - `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm
+  - `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:
+  - `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \
+  - `docker/versions.json` modified +6/-0 (6 lines); hunks: -16,6 +16,12
+- Key code excerpts:
+
+```diff
+diff -- docker/Dockerfile.efa
+@@ -1,100 +1,33 @@
+-# AWS EFA variant of a vllm-openai image. Adds the EFA userspace stack
+-# (libfabric, aws-ofi-nccl, hwloc), the EFA Mooncake wheel (x86_64 only),
+-# and DeepEP rebuilt from the amazon-contributing fork for NCCL GIN over EFA.
++# DeepEP for AWS EFA on top of a vllm-openai image: rebuilds DeepEP from the
++# amazon-contributing fork, whose deepep_v2 backend carries EP traffic over EFA
++# through NCCL GIN, and routes NCCL over aws-ofi-nccl. Published as *-efa.
+diff -- docker/Dockerfile
+@@ -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=
++# AWS EFA userspace (libfabric, aws-ofi-nccl), installed with the KV connectors.
++ARG EFA_INSTALLER_VERSION=1.51.0
++ARG EFA_INSTALLER_SHA256=83993044fa4df3dc2f8b5c2f7051d61b9689441be023a2c92ea51d3f53f2465c
+@@ -1210,6 +1213,8 @@ RUN mv vllm src/vllm
++ARG EFA_INSTALLER_VERSION
++ARG EFA_INSTALLER_SHA256
+diff -- docs/contributing/dockerfile/dockerfile.md
+@@ -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional source-built Triton
+```
+
+- Extracted files (not manually reviewed):
+  - other: `docker/Dockerfile.efa` modified +10/-77; `docker/Dockerfile` modified +36/-0; `docker/versions.json` modified +6/-0; `requirements/kv_connectors.txt` modified +1/-1; `requirements/kv_connectors_cu12.txt` modified +1/-1
+  - docs: `docs/contributing/dockerfile/dockerfile.md` modified +12/-11
+  - tests: `requirements/test/kv_connectors_cuda.txt` modified +11/-9; `requirements/test/kv_connectors_cuda.in` modified +1/-1
+- Risk and verification: The selected diff files include tests in `requirements/test/kv_connectors_cuda.txt`, `requirements/test/kv_connectors_cuda.in`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
 ### PR #66608 - [Bugfix][Multimodal] Pass only the video count to get_num_frames_with_most_features
 
 - Link: https://github.com/vllm-project/vllm/pull/66608
@@ -848,6 +893,48 @@ diff -- vllm/model_executor/models/muse_glimmer.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/muse_glimmer.py` modified +0/-3
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/muse_glimmer.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #73017 - [CI] Run the API server tests on both frontends from `tests/entrypoints/e2e`
+
+- Link: https://github.com/vllm-project/vllm/pull/73017
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer.py`, `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer_parse_delta.py`; associated commits `d7530769bbcf`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 435 files, +5228/-4497, 11981 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer.py` renamed +0/-0 (0 lines); `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer_parse_delta.py` renamed +0/-0 (0 lines); `.buildkite/test_areas/entrypoints.yaml` modified +176/-90 (266 lines); hunks: -33,13 +33,15 @@ steps:; -52,6 +54,46 @@ steps:; `.buildkite/intel_jobs/entrypoints_intel.yaml` modified +84/-58 (142 lines); hunks: -18,16 +18,15 @@ steps:; -43,16 +42,16 @@ steps:.
+- Code diff details:
+  - `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer.py` renamed +0/-0 (0 lines)
+  - `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer_parse_delta.py` renamed +0/-0 (0 lines)
+  - `.buildkite/test_areas/entrypoints.yaml` modified +176/-90 (266 lines); hunks: -33,13 +33,15 @@ steps:; -52,6 +54,46 @@ steps:
+  - `.buildkite/intel_jobs/entrypoints_intel.yaml` modified +84/-58 (142 lines); hunks: -18,16 +18,15 @@ steps:; -43,16 +42,16 @@ steps:
+  - `.buildkite/test_areas/model_executor.yaml` modified +6/-6 (12 lines); hunks: -17,7 +17,7 @@ steps:; -29,7 +29,7 @@ steps:
+- Key code excerpts:
+
+```diff
+diff -- .buildkite/test_areas/entrypoints.yaml
+@@ -33,13 +33,15 @@ steps:
+-  - tests/entrypoints/unit_tests
+-  - tests/entrypoints/launchers
+-  - tests/entrypoints/common
++  - tests/entrypoints/unit_tests/misc
++  - tests/entrypoints/unit_tests/cli
++  - tests/entrypoints/unit_tests/launchers
+diff -- .buildkite/intel_jobs/entrypoints_intel.yaml
+@@ -18,16 +18,15 @@ steps:
+-  - tests/entrypoints/unit_tests
+-  - tests/entrypoints/launchers
+-  - tests/entrypoints/common
+-  - tests/entrypoints/rl/weight_transfer
++  - tests/entrypoints/unit_tests/misc
++  - tests/entrypoints/unit_tests/common
+diff -- .buildkite/test_areas/model_executor.yaml
+@@ -17,7 +17,7 @@ steps:
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer.py` renamed +0/-0; `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer_parse_delta.py` renamed +0/-0
+  - runtime: `.buildkite/test_areas/entrypoints.yaml` modified +176/-90; `.buildkite/intel_jobs/entrypoints_intel.yaml` modified +84/-58; `.buildkite/test_areas/model_executor.yaml` modified +6/-6
+- Risk and verification: The selected diff files include tests in `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer.py`, `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer_parse_delta.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

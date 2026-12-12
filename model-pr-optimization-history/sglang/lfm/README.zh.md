@@ -12,10 +12,10 @@
 | --- | --- |
 | `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#35920](https://github.com/sgl-project/sglang/pull/35920), [#46859](https://github.com/sgl-project/sglang/pull/46859), [#51074](https://github.com/sgl-project/sglang/pull/51074), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
 | `docs/cookbook/autoregressive/LiquidAI/LFM3.mdx` | [#46859](https://github.com/sgl-project/sglang/pull/46859), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/src/snippets/configs/LiquidAI/lfm2.5-benchmarks.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#47990](https://github.com/sgl-project/sglang/pull/47990) |
-| `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#37504](https://github.com/sgl-project/sglang/pull/37504), [#47370](https://github.com/sgl-project/sglang/pull/47370), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#51074](https://github.com/sgl-project/sglang/pull/51074) |
+| `docs/src/snippets/configs/LiquidAI/lfm2.5-benchmarks.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
+| `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#37504](https://github.com/sgl-project/sglang/pull/37504), [#47370](https://github.com/sgl-project/sglang/pull/47370), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#51074](https://github.com/sgl-project/sglang/pull/51074), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
 | `docs/src/snippets/configs/LiquidAI/lfm3-benchmarks.jsx` | [#46859](https://github.com/sgl-project/sglang/pull/46859) |
-| `docs/src/snippets/configs/LiquidAI/lfm3.jsx` | [#46859](https://github.com/sgl-project/sglang/pull/46859), [#50671](https://github.com/sgl-project/sglang/pull/50671) |
+| `docs/src/snippets/configs/LiquidAI/lfm3.jsx` | [#46859](https://github.com/sgl-project/sglang/pull/46859), [#50671](https://github.com/sgl-project/sglang/pull/50671), [#56374](https://github.com/sgl-project/sglang/pull/56374) |
 | `python/sglang/cli/_commands/LiquidAI--LFM2.5-1.2B-Instruct.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/LiquidAI--LFM2.5-1.2B-JP-202606.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/LiquidAI--LFM2.5-1.2B-Thinking.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
@@ -38,7 +38,7 @@
 | `python/sglang/srt/configs/lfm3_vl.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
 | `python/sglang/srt/entrypoints/openai/transcription_adapters/lfm3_audio.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
 | `python/sglang/srt/function_call/lfm2_detector.py` | [#16890](https://github.com/sgl-project/sglang/pull/16890), [#27614](https://github.com/sgl-project/sglang/pull/27614), [#28370](https://github.com/sgl-project/sglang/pull/28370), [#34237](https://github.com/sgl-project/sglang/pull/34237), [#50804](https://github.com/sgl-project/sglang/pull/50804) |
-| `python/sglang/srt/models/lfm2.py` | [#16890](https://github.com/sgl-project/sglang/pull/16890), [#17777](https://github.com/sgl-project/sglang/pull/17777), [#17784](https://github.com/sgl-project/sglang/pull/17784), [#21230](https://github.com/sgl-project/sglang/pull/21230), [#23975](https://github.com/sgl-project/sglang/pull/23975), [#24717](https://github.com/sgl-project/sglang/pull/24717), [#25983](https://github.com/sgl-project/sglang/pull/25983), [#26187](https://github.com/sgl-project/sglang/pull/26187), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#28691](https://github.com/sgl-project/sglang/pull/28691), [#29867](https://github.com/sgl-project/sglang/pull/29867), [#31041](https://github.com/sgl-project/sglang/pull/31041), ... (15 total) |
+| `python/sglang/srt/models/lfm2.py` | [#16890](https://github.com/sgl-project/sglang/pull/16890), [#17777](https://github.com/sgl-project/sglang/pull/17777), [#17784](https://github.com/sgl-project/sglang/pull/17784), [#21230](https://github.com/sgl-project/sglang/pull/21230), [#23975](https://github.com/sgl-project/sglang/pull/23975), [#24717](https://github.com/sgl-project/sglang/pull/24717), [#25983](https://github.com/sgl-project/sglang/pull/25983), [#26187](https://github.com/sgl-project/sglang/pull/26187), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#28691](https://github.com/sgl-project/sglang/pull/28691), [#29867](https://github.com/sgl-project/sglang/pull/29867), [#31041](https://github.com/sgl-project/sglang/pull/31041), ... (16 total) |
 | `python/sglang/srt/models/lfm2_dspark.py` | [#31041](https://github.com/sgl-project/sglang/pull/31041) |
 | `python/sglang/srt/models/lfm2_moe.py` | [#17997](https://github.com/sgl-project/sglang/pull/17997), [#23975](https://github.com/sgl-project/sglang/pull/23975), [#24717](https://github.com/sgl-project/sglang/pull/24717), [#25983](https://github.com/sgl-project/sglang/pull/25983), [#26187](https://github.com/sgl-project/sglang/pull/26187), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#29659](https://github.com/sgl-project/sglang/pull/29659), [#29867](https://github.com/sgl-project/sglang/pull/29867), [#31041](https://github.com/sgl-project/sglang/pull/31041), [#37622](https://github.com/sgl-project/sglang/pull/37622), [#40068](https://github.com/sgl-project/sglang/pull/40068), [#42588](https://github.com/sgl-project/sglang/pull/42588), ... (16 total) |
 | `python/sglang/srt/models/lfm2_vl.py` | [#21230](https://github.com/sgl-project/sglang/pull/21230), [#22448](https://github.com/sgl-project/sglang/pull/22448), [#40357](https://github.com/sgl-project/sglang/pull/40357), [#40651](https://github.com/sgl-project/sglang/pull/40651), [#44845](https://github.com/sgl-project/sglang/pull/44845), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#48781](https://github.com/sgl-project/sglang/pull/48781) |
@@ -56,10 +56,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 53
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 56
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 53
+- 当前文档总 PR 数: 56
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -120,6 +120,9 @@
 | 2026-12-07 | [#55842](https://github.com/sgl-project/sglang/pull/55842) | merged | [Refactor] layers: Move shared helpers out of model modules to their owners | `python/sglang/srt/models/lfm3.py` |
 | 2026-12-07 | [#54336](https://github.com/sgl-project/sglang/pull/54336) | merged | [Fix] lfm2_moe: Write back ShortConv state in the first prefill tile | `test/registered/kernels/ops/mamba/test_lfm_short_conv.py`, `python/sglang/kernels/ops/mamba/lfm_short_conv.py` |
 | 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/lfm2_moe.py` |
+| 2026-12-09 | [#56623](https://github.com/sgl-project/sglang/pull/56623) | merged | [Fix] linear-attn: Write verify scratch at PP-stable rows in Mamba2, LFM2 and Lightning | `python/sglang/srt/models/lfm2.py` |
+| 2026-12-10 | [#56374](https://github.com/sgl-project/sglang/pull/56374) | merged | [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for LLaDA-2.1, Intern-S2-Mobius, MiniCPM5-2B, and LFM3 | `docs/src/snippets/configs/LiquidAI/lfm3.jsx` |
+| 2026-12-12 | [#57391](https://github.com/sgl-project/sglang/pull/57391) | merged | [Refactor] benchmark: Rename the three entries and remove `offline_throughput` | `docs/src/snippets/configs/LiquidAI/lfm2.5-benchmarks.jsx`, `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx`, `python/sglang/srt/models/torch_native_llama.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1766,6 +1769,102 @@ tl.store(state_ptr + state_base, final_prev, mask=final_mask)
 加载器与模型实现以前通过 models 包取得权重名映射和自动加载器，现在统一从 model_loader.auto_loader 引入。应同时检查模块导入与使用重映射名称的权重加载。此次迁移本身不能用来估计服务速度变化。
 
 `from sglang.srt.model_loader.auto_loader import WeightsMapper` · [改动源码: `python/sglang/srt/layers/quantization/base_config.py`](https://github.com/sgl-project/sglang/blob/ff9b508f36b3d6ab5a26ec63e902e2a2389325a5/python/sglang/srt/layers/quantization/base_config.py) · [完整补丁 1,231 行，42 个文件，+290/−286](https://github.com/sgl-project/sglang/pull/56084/files)
+
+### PR #56623 - [Fix] linear-attn: Write verify scratch at PP-stable rows in Mamba2, LFM2 and Lightning
+
+- 链接: https://github.com/sgl-project/sglang/pull/56623
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/lfm2.py`；关联提交 `d6d3bbaa4125`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+427/-18，可读 patch 553 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/lfm2.py` modified +8/-5 (13 lines); hunks: -240,10 +240,13 @@ def shortconv_target_verify(; -252,7 +255,7 @@ def shortconv_target_verify(; symbols: shortconv_target_verify，涉及 `shortconv_target_verify`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/lfm2.py` modified +8/-5 (13 lines); hunks: -240,10 +240,13 @@ def shortconv_target_verify(; -252,7 +255,7 @@ def shortconv_target_verify(; symbols: shortconv_target_verify
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/lfm2.py
+@@ -240,10 +240,13 @@ def shortconv_target_verify(
+-    if conv._intermediate_state_indices.shape[0] < bs:
+-        conv._intermediate_state_indices = torch.arange(
+-            bs, dtype=torch.int32, device=Bx.device
+-        )
++    scratch_rows = meta.verify_scratch_rows
++    if scratch_rows is None:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/lfm2.py` modified +8/-5
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/lfm2.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #56374 - [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for LLaDA-2.1, Intern-S2-Mobius, MiniCPM5-2B, and LFM3
+
+- 链接: https://github.com/sgl-project/sglang/pull/56374
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/configs/LiquidAI/lfm3.jsx`；关联提交 `3cb2ac5a0e30`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+115/-10，可读 patch 275 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/LiquidAI/lfm3.jsx` modified +40/-4 (44 lines); hunks: -15,7 +15,11 @@ export const config = {; -82,7 +86,7 @@ sgl-eval run gsm8k \\。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/LiquidAI/lfm3.jsx` modified +40/-4 (44 lines); hunks: -15,7 +15,11 @@ export const config = {; -82,7 +86,7 @@ sgl-eval run gsm8k \\
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/configs/LiquidAI/lfm3.jsx
+@@ -15,7 +15,11 @@ export const config = {
+-    "mi300x", "mi325x", "mi350x", "mi355x",
++    "mi300x", "mi325x", "mi350x", "mi355x", "xeon",
++  ],
++  hardware: [
++    { id: "xeon", label: "XEON", vram: "CPU", vendor: "intel" },
+@@ -82,7 +86,7 @@ sgl-eval run gsm8k \\
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/LiquidAI/lfm3.jsx` modified +40/-4
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/configs/LiquidAI/lfm3.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #57391 - [Refactor] benchmark: Rename the three entries and remove `offline_throughput`
+
+- 链接: https://github.com/sgl-project/sglang/pull/57391
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/configs/LiquidAI/lfm2.5-benchmarks.jsx`, `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx`；关联提交 `c1e8dcc57aa1`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 352 个文件，+8440/-8966，可读 patch 17764 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/LiquidAI/lfm2.5-benchmarks.jsx` modified +1/-1 (2 lines); hunks: -1,5 +1,5；`docs/src/snippets/configs/LiquidAI/lfm2.5.jsx` modified +1/-1 (2 lines); hunks: -64,7 +64,7 @@ export const config = {；`python/sglang/srt/models/torch_native_llama.py` modified +2/-2 (4 lines); hunks: -30,10 +30,10；`python/sglang/srt/models/zaya.py` modified +1/-1 (2 lines); hunks: -497,7 +497,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/LiquidAI/lfm2.5-benchmarks.jsx` modified +1/-1 (2 lines); hunks: -1,5 +1,5
+  - `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx` modified +1/-1 (2 lines); hunks: -64,7 +64,7 @@ export const config = {
+  - `python/sglang/srt/models/torch_native_llama.py` modified +2/-2 (4 lines); hunks: -30,10 +30,10
+  - `python/sglang/srt/models/zaya.py` modified +1/-1 (2 lines); hunks: -497,7 +497,7 @@ def __init__(; symbols: __init__
+  - `python/sglang/benchmark/serving.py` modified +13/-2915 (2928 lines)
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/configs/LiquidAI/lfm2.5-benchmarks.jsx
+@@ -1,5 +1,5 @@
+-// measured with python3 -m sglang.benchmark.serving on Modal cloud GPUs (one GPU,
++// measured with python3 -m sglang.benchmark.server_traffic on Modal cloud GPUs (one GPU,
+diff -- docs/src/snippets/configs/LiquidAI/lfm2.5.jsx
+@@ -64,7 +64,7 @@ export const config = {
+-`python3 -m sglang.benchmark.serving \\
++`python3 -m sglang.benchmark.server_traffic \\
+diff -- python/sglang/srt/models/torch_native_llama.py
+@@ -30,10 +30,10 @@
+-An end-to-end example can be found in `python/sglang/benchmark/one_batch.py`.
++An end-to-end example can be found in `python/sglang/benchmark/model_batch.py`.
+-$ python3 -m sglang.benchmark.one_batch --correct \
++$ python3 -m sglang.benchmark.model_batch --correct \
+diff -- python/sglang/srt/models/zaya.py
+@@ -497,7 +497,7 @@ def __init__(
+-        # (1.6-2.25x slower than ReplicatedLinear in bench_one_batch), so the
++        # (1.6-2.25x slower than ReplicatedLinear in model_batch), so the
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/LiquidAI/lfm2.5-benchmarks.jsx` modified +1/-1; `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx` modified +1/-1
+  - runtime: `python/sglang/srt/models/torch_native_llama.py` modified +2/-2; `python/sglang/srt/models/zaya.py` modified +1/-1; `python/sglang/benchmark/serving.py` modified +13/-2915; `python/sglang/benchmark/server_traffic.py` added +2923/-0; `python/sglang/benchmark/one_batch_server.py` modified +15/-1839; `python/sglang/benchmark/server_batch.py` added +1845/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py`, `python/sglang/benchmark/serving.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

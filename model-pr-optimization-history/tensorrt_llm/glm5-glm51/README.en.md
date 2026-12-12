@@ -84,14 +84,14 @@
 | `tensorrt_llm/_torch/modeling_v2/models/glm5_next/glm_5_3_flash_nvfp4__sm_10x__tp4/csrc/gemm.cpp` | [#21019](https://github.com/NVIDIA/TensorRT-LLM/pull/21019) |
 | `tensorrt_llm/_torch/modeling_v2/models/glm5_next/glm_5_3_flash_nvfp4__sm_10x__tp4/csrc/gemm.h` | [#21019](https://github.com/NVIDIA/TensorRT-LLM/pull/21019) |
 | `tensorrt_llm/_torch/modeling_v2/models/glm5_next/glm_5_3_flash_nvfp4__sm_10x__tp4/csrc/kernels/allreduce.cu` | [#21019](https://github.com/NVIDIA/TensorRT-LLM/pull/21019) |
-| ... | 886 more files omitted from table; all were used for git tracing. |
+| ... | 887 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc) on 2026-12-08
-- Git-traced PRs: 39
+- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
+- Git-traced PRs: 41
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 39
+- Total PRs in this document: 41
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -138,6 +138,8 @@
 | 2026-11-30 | [#21846](https://github.com/NVIDIA/TensorRT-LLM/pull/21846) | merged | [None][fix] Fix TMEM release ordering and cluster-scope mailbox waits in GLM-5.2 TEP4 kernels | `tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/gemm/test_modeling_v2_cute_dsl_tgv_gemm_sync.py`, `tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/ops/moe/test_modeling_v2_cute_dsl_moe_prefill_gg1_sync.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/kernels/gemm/tgv_gemm_dsl.py` |
 | 2026-11-30 | [#22713](https://github.com/NVIDIA/TensorRT-LLM/pull/22713) | merged | [None][fix] Acquire the cluster-scope split-K mailbox barrier in the GLM-5.2 TEP4 MXF8 projection GEMM | `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/kernels/gemm/_projection_tcgen05_mxf8_template.py` |
 | 2026-12-07 | [#23370](https://github.com/NVIDIA/TensorRT-LLM/pull/23370) | merged | [None][test] Add GLM-5.3-Flash NVFP4 AgentX and FP8 ModelingV2 GB300 perf-sanity cases | `tests/scripts/perf-sanity/aggregated/gb300_glm53_flash_nvfp4_agentx_grace_blackwell.yaml`, `tests/scripts/perf-sanity/aggregated/gb300_glm53_flash_fp8_grace_blackwell.yaml` |
+| 2026-12-10 | [#22499](https://github.com/NVIDIA/TensorRT-LLM/pull/22499) | merged | [TRTLLM-14889][feat] Qualify GLM-5 (DSA + FP8 block-scale MoE) on SM90 for MX | `tests/unittest/_torch/pyexecutor/test_model_loader_mx_glm5.py`, `tensorrt_llm/_torch/models/checkpoints/mx/model_loading.py`, `tensorrt_llm/_torch/weight_sharing/post_transform_profiles.py` |
+| 2026-12-11 | [#23608](https://github.com/NVIDIA/TensorRT-LLM/pull/23608) | merged | [TRTLLM-18573][fix] Restore GLM-5.2 NVFP4 high-throughput warmup | `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/attention/backend.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/moe/megamoe.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1557,6 +1559,85 @@ All four server configurations require ModelingV2 and set `TLLM_SPEC_DECODE_FORC
 ```
 
 The test list sends FP8 to both `test_e2e` and `test_warmup`. Jenkins schedules three AgentX shards so each long replay runs separately once per four post-merge builds. The FP8 target admits MoE TP4 with FP8 KV, while the NVFP4 TP4 target admits both expert layouts with BF16 KV. The performance harness permits missing acceptance-length telemetry for AgentX when the server forces the accepted count. These jobs track performance under controlled speculation. Claims about natural MTP acceptance or speedup need a separate run. [Test list](https://github.com/NVIDIA/TensorRT-LLM/blob/fd110456f13f93283ba25a3d2d2b230487562249/tests/integration/test_lists/test-db/l0_gb300_multi_gpus_perf_sanity.yml) · [Jenkins scheduling](https://github.com/NVIDIA/TensorRT-LLM/blob/fd110456f13f93283ba25a3d2d2b230487562249/jenkins/L0_Test.groovy) · [Routing predicates](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tensorrt_llm/_torch/modeling_v2/models/glm5_next/routing.py) · [Performance harness](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tests/integration/defs/perf/test_perf_sanity.py#L6211-L6244)
+
+### PR #22499 - [TRTLLM-14889][feat] Qualify GLM-5 (DSA + FP8 block-scale MoE) on SM90 for MX
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/22499
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/unittest/_torch/pyexecutor/test_model_loader_mx_glm5.py`; associated commits `da86c41fbb0b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 14 files, +2028/-95, 2620 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/unittest/_torch/pyexecutor/test_model_loader_mx_glm5.py` added +1212/-0 (1212 lines); hunks: -0,0 +1,1212; symbols: _UnqualifiedGlmMoeDsaForCausalLM, _hf_config, _quant_config, _sparse_attention_config, touching `_UnqualifiedGlmMoeDsaForCausalLM, _hf_config, _quant_config`; `tensorrt_llm/_torch/models/checkpoints/mx/model_loading.py` modified +41/-9 (50 lines); hunks: -29,6 +29,7; -160,21 +161,23 @@ def _with_fp8_block_scale_weights(; symbols: _with_fp8_block_scale_weights, name, touching `_with_fp8_block_scale_weights, name`; `tensorrt_llm/_torch/weight_sharing/post_transform_profiles.py` modified +88/-0 (88 lines); hunks: -101,6 +101,31; -163,6 +188,52 @@ def _realized_sliding_window(model: nn.Module) -> str | None:; symbols: _realized_sliding_window, _realized_dsa_indexers, _realized_dsa_indexer_sharing, _realized_dsa_indexer_projection_dtype, touching `_realized_sliding_window, _realized_dsa_indexers, _realized_dsa_indexer_sharing`; `tensorrt_llm/_torch/weight_sharing/__init__.py` modified +2/-0 (2 lines); hunks: -20,6 +20,7; -75,6 +76,7.
+- Code diff details:
+  - `tests/unittest/_torch/pyexecutor/test_model_loader_mx_glm5.py` added +1212/-0 (1212 lines); hunks: -0,0 +1,1212; symbols: _UnqualifiedGlmMoeDsaForCausalLM, _hf_config, _quant_config, _sparse_attention_config
+  - `tensorrt_llm/_torch/models/checkpoints/mx/model_loading.py` modified +41/-9 (50 lines); hunks: -29,6 +29,7; -160,21 +161,23 @@ def _with_fp8_block_scale_weights(; symbols: _with_fp8_block_scale_weights, name
+  - `tensorrt_llm/_torch/weight_sharing/post_transform_profiles.py` modified +88/-0 (88 lines); hunks: -101,6 +101,31; -163,6 +188,52 @@ def _realized_sliding_window(model: nn.Module) -> str | None:; symbols: _realized_sliding_window, _realized_dsa_indexers, _realized_dsa_indexer_sharing, _realized_dsa_indexer_projection_dtype
+  - `tensorrt_llm/_torch/weight_sharing/__init__.py` modified +2/-0 (2 lines); hunks: -20,6 +20,7; -75,6 +76,7
+- Key code excerpts:
+
+```diff
+diff -- tests/unittest/_torch/pyexecutor/test_model_loader_mx_glm5.py
+@@ -0,0 +1,1212 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+diff -- tensorrt_llm/_torch/models/checkpoints/mx/model_loading.py
+@@ -29,6 +29,7 @@
++    GLM5_DSA_FP8_BLOCK_SM90_POST_TRANSFORM_LAYOUT_ABI_V1,
+@@ -160,21 +161,23 @@ def _with_fp8_block_scale_weights(
+-    """Admit FP8 block-scale (128x128) weights to an unquantized dense row.
++    """Admit FP8 block-scale (128x128) weights to an unquantized row.
+-    repack the scales in transform_weights(). Each FP8 row therefore pins the
+-    SM versions whose layout its transform-layout ABI describes. It also
+diff -- tensorrt_llm/_torch/weight_sharing/post_transform_profiles.py
+@@ -101,6 +101,31 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/unittest/_torch/pyexecutor/test_model_loader_mx_glm5.py` added +1212/-0
+  - runtime: `tensorrt_llm/_torch/models/checkpoints/mx/model_loading.py` modified +41/-9; `tensorrt_llm/_torch/weight_sharing/post_transform_profiles.py` modified +88/-0; `tensorrt_llm/_torch/weight_sharing/__init__.py` modified +2/-0
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/pyexecutor/test_model_loader_mx_glm5.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23608 - [TRTLLM-18573][fix] Restore GLM-5.2 NVFP4 high-throughput warmup
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23608
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/attention/backend.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/moe/megamoe.py`; associated commits `220e99dd9a2c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +98/-35, 349 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/attention/backend.py` modified +16/-6 (22 lines); hunks: -12,6 +12,9; -246,8 +249,14 @@ def sparse_attn_predict(; symbols: sparse_attn_predict, touching `sparse_attn_predict`; `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/modeling.py` modified +2/-0 (2 lines); hunks: -134,6 +134,8 @@ class ModelingV2Glm52Nvfp4Sm107HighThroughput(; symbols: ModelingV2Glm52Nvfp4Sm107HighThroughput, touching `ModelingV2Glm52Nvfp4Sm107HighThroughput`; `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/moe/megamoe.py` modified +2/-0 (2 lines); hunks: -16,6 +16,7; -322,6 +323,7 @@ def _run_moe(self, **kwargs):; symbols: _run_moe, touching `_run_moe`.
+- Code diff details:
+  - `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/attention/backend.py` modified +16/-6 (22 lines); hunks: -12,6 +12,9; -246,8 +249,14 @@ def sparse_attn_predict(; symbols: sparse_attn_predict
+  - `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/modeling.py` modified +2/-0 (2 lines); hunks: -134,6 +134,8 @@ class ModelingV2Glm52Nvfp4Sm107HighThroughput(; symbols: ModelingV2Glm52Nvfp4Sm107HighThroughput
+  - `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/moe/megamoe.py` modified +2/-0 (2 lines); hunks: -16,6 +16,7; -322,6 +323,7 @@ def _run_moe(self, **kwargs):; symbols: _run_moe
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/attention/backend.py
+@@ -12,6 +12,9 @@
++from tensorrt_llm._torch.attention.backends.fmha.prims_ts_dsa_sparse_mla import (
++    prims_ts_reads_nvfp4_mla_records,
++)
+@@ -246,8 +249,14 @@ def sparse_attn_predict(
++        gather_nvfp4 = (
++            kv_cache_dtype == tensorrt_llm.bindings.DataType.NVFP4
+diff -- tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/modeling.py
+@@ -134,6 +134,8 @@ class ModelingV2Glm52Nvfp4Sm107HighThroughput(
++    # The owner-worklist gather consumes 320-byte residual KV rows.
++    prefers_nvfp4_mla_residual_layout = True
+diff -- tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/moe/megamoe.py
+@@ -16,6 +16,7 @@
++    _MEGAMOE_PRIMED_LADDERS,
+@@ -322,6 +323,7 @@ def _run_moe(self, **kwargs):
++                    primed_ladders=_MEGAMOE_PRIMED_LADDERS,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/attention/backend.py` modified +16/-6; `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/modeling.py` modified +2/-0; `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/moe/megamoe.py` modified +2/-0
+- Risk and verification: Runtime changes concentrate in `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/attention/backend.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/moe/megamoe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

@@ -8,7 +8,7 @@
 | `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#33820](https://github.com/sgl-project/sglang/pull/33820), [#35920](https://github.com/sgl-project/sglang/pull/35920), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
 | `docs/src/snippets/autoregressive/intern-s2-preview-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#50798](https://github.com/sgl-project/sglang/pull/50798) |
 | `docs/src/snippets/configs/internlm/intern-s2-mobius-benchmarks.jsx` | [#33820](https://github.com/sgl-project/sglang/pull/33820) |
-| `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` | [#33820](https://github.com/sgl-project/sglang/pull/33820), [#34908](https://github.com/sgl-project/sglang/pull/34908), [#37504](https://github.com/sgl-project/sglang/pull/37504), [#47990](https://github.com/sgl-project/sglang/pull/47990) |
+| `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` | [#33820](https://github.com/sgl-project/sglang/pull/33820), [#34908](https://github.com/sgl-project/sglang/pull/34908), [#37504](https://github.com/sgl-project/sglang/pull/37504), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#56374](https://github.com/sgl-project/sglang/pull/56374), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
 | `python/sglang/cli/_commands/internlm--Intern-S2-Mobius-FP8.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/internlm--Intern-S2-Mobius.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/srt/configs/interns2_mobius.py` | [#33691](https://github.com/sgl-project/sglang/pull/33691) |
@@ -18,10 +18,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 33
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 35
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 33
+- Total PRs in this document: 35
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -62,6 +62,8 @@
 | 2026-11-19 | [#50106](https://github.com/sgl-project/sglang/pull/50106) | merged | [Feat] cli: Export Cookbook commands for every config-driven LLM/VLM page | `python/sglang/cli/_commands/internlm--Intern-S2-Mobius-FP8.json`, `python/sglang/cli/_commands/internlm--Intern-S2-Mobius.json` |
 | 2026-11-30 | [#50798](https://github.com/sgl-project/sglang/pull/50798) | merged | [Doc] [Intel] cookbook: add validated Xeon recipes for 21 autoregressive models | `docs/src/snippets/autoregressive/intern-s2-preview-deployment.jsx` |
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx`, `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx` |
+| 2026-12-10 | [#56374](https://github.com/sgl-project/sglang/pull/56374) | merged | [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for LLaDA-2.1, Intern-S2-Mobius, MiniCPM5-2B, and LFM3 | `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` |
+| 2026-12-12 | [#57391](https://github.com/sgl-project/sglang/pull/57391) | merged | [Refactor] benchmark: Rename the three entries and remove `offline_throughput` | `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx`, `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1016,6 +1018,75 @@ diff -- docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx
 - Extracted files (not manually reviewed):
   - docs: `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx` modified +1/-0; `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx` modified +1/-0
 - Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx`, `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #56374 - [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for LLaDA-2.1, Intern-S2-Mobius, MiniCPM5-2B, and LFM3
+
+- Link: https://github.com/sgl-project/sglang/pull/56374
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx`; associated commits `3cb2ac5a0e30`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +115/-10, 275 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` modified +25/-1 (26 lines); hunks: -4,7 +4,11; -93,8 +97,11 @@ sgl-eval run gpqa \\.
+- Code diff details:
+  - `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` modified +25/-1 (26 lines); hunks: -4,7 +4,11; -93,8 +97,11 @@ sgl-eval run gpqa \\
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/internlm/intern-s2-mobius.jsx
+@@ -4,7 +4,11 @@
+-  supportedHardware: ["h200", "b200"],
++  supportedHardware: ["h200", "b200", "xeon"],
++  hardware: [
++    { id: "xeon", label: "XEON", vram: "CPU", vendor: "intel" },
++  ],
++  runModes: (s) => s.hw === "xeon" ? ["python"] : ["python", "docker"],
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` modified +25/-1
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #57391 - [Refactor] benchmark: Rename the three entries and remove `offline_throughput`
+
+- Link: https://github.com/sgl-project/sglang/pull/57391
+- Status/date: merged / 2026-12-12
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx`; associated commits `c1e8dcc57aa1`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 352 files, +8440/-8966, 17764 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` modified +1/-1 (2 lines); hunks: -44,7 +44,7 @@ export const config = {; `python/sglang/srt/models/torch_native_llama.py` modified +2/-2 (4 lines); hunks: -30,10 +30,10; `python/sglang/srt/models/zaya.py` modified +1/-1 (2 lines); hunks: -497,7 +497,7 @@ def __init__(; symbols: __init__, touching `__init__`; `python/sglang/benchmark/serving.py` modified +13/-2915 (2928 lines).
+- Code diff details:
+  - `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` modified +1/-1 (2 lines); hunks: -44,7 +44,7 @@ export const config = {
+  - `python/sglang/srt/models/torch_native_llama.py` modified +2/-2 (4 lines); hunks: -30,10 +30,10
+  - `python/sglang/srt/models/zaya.py` modified +1/-1 (2 lines); hunks: -497,7 +497,7 @@ def __init__(; symbols: __init__
+  - `python/sglang/benchmark/serving.py` modified +13/-2915 (2928 lines)
+  - `python/sglang/benchmark/server_traffic.py` added +2923/-0 (2923 lines)
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/internlm/intern-s2-mobius.jsx
+@@ -44,7 +44,7 @@ export const config = {
+-`python3 -m sglang.benchmark.serving \\
++`python3 -m sglang.benchmark.server_traffic \\
+diff -- python/sglang/srt/models/torch_native_llama.py
+@@ -30,10 +30,10 @@
+-An end-to-end example can be found in `python/sglang/benchmark/one_batch.py`.
++An end-to-end example can be found in `python/sglang/benchmark/model_batch.py`.
+-$ python3 -m sglang.benchmark.one_batch --correct \
++$ python3 -m sglang.benchmark.model_batch --correct \
+diff -- python/sglang/srt/models/zaya.py
+@@ -497,7 +497,7 @@ def __init__(
+-        # (1.6-2.25x slower than ReplicatedLinear in bench_one_batch), so the
++        # (1.6-2.25x slower than ReplicatedLinear in model_batch), so the
+diff -- python/sglang/benchmark/one_batch_server.py
+@@ -1,1845 +1,21 @@
+-"""
+-Benchmark the latency of running a single batch with a server.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` modified +1/-1
+  - runtime: `python/sglang/srt/models/torch_native_llama.py` modified +2/-2; `python/sglang/srt/models/zaya.py` modified +1/-1; `python/sglang/benchmark/serving.py` modified +13/-2915; `python/sglang/benchmark/server_traffic.py` added +2923/-0; `python/sglang/benchmark/one_batch_server.py` modified +15/-1839; `python/sglang/benchmark/server_batch.py` added +1845/-0
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py`, `python/sglang/benchmark/serving.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

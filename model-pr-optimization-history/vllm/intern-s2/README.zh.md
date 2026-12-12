@@ -4,17 +4,17 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `recipes/models/internlm/Intern-S2-397B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `recipes/models/internlm/Intern-S2-Preview.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `vllm/model_executor/models/interns2_mobius.py` | [#50685](https://github.com/vllm-project/vllm/pull/50685), [#51149](https://github.com/vllm-project/vllm/pull/51149), [#51289](https://github.com/vllm-project/vllm/pull/51289), [#51838](https://github.com/vllm-project/vllm/pull/51838), [#52147](https://github.com/vllm-project/vllm/pull/52147), [#54079](https://github.com/vllm-project/vllm/pull/54079), [#58234](https://github.com/vllm-project/vllm/pull/58234), [#58997](https://github.com/vllm-project/vllm/pull/58997), [#66827](https://github.com/vllm-project/vllm/pull/66827), [#70784](https://github.com/vllm-project/vllm/pull/70784) |
-| `vllm/model_executor/models/interns2_preview.py` | [#42705](https://github.com/vllm-project/vllm/pull/42705), [#53106](https://github.com/vllm-project/vllm/pull/53106) |
+| `recipes/models/internlm/Intern-S2-397B.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
+| `recipes/models/internlm/Intern-S2-Preview.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
+| `vllm/model_executor/models/interns2_mobius.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66827](https://github.com/vllm-project/vllm/pull/66827), [#70784](https://github.com/vllm-project/vllm/pull/70784) |
+| `vllm/model_executor/models/interns2_preview.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 14
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 14
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 4
+- 原文档显式引用补充 PR 数: 11
+- 当前文档总 PR 数: 15
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -33,6 +33,7 @@
 | 2026-09-29 | [#51289](https://github.com/vllm-project/vllm/pull/51289) | merged | [Model] Extend device-side mm normalization to Qwen3VL/Qwen3.5/Qwen4Next | `vllm/model_executor/models/interns2_mobius.py` |
 | 2026-10-01 | [#58997](https://github.com/vllm-project/vllm/pull/58997) | merged | [Core] Remove deprecated mamba_cache_mode "all" | `vllm/model_executor/models/interns2_mobius.py` |
 | 2026-10-17 | [#61302](https://github.com/vllm-project/vllm/pull/61302) | merged | [Doc] Host model recipes in recipes/ | `recipes/models/internlm/Intern-S2-397B.yaml`, `recipes/models/internlm/Intern-S2-Preview.yaml` |
+| 2026-11-09 | [#65576](https://github.com/vllm-project/vllm/pull/65576) | merged | [docker] Install AWS EFA in the main image; build DeepEP-EFA separately | `docker/Dockerfile.efa`, `docker/Dockerfile`, `docs/contributing/dockerfile/dockerfile.md` |
 | 2026-11-11 | [#66827](https://github.com/vllm-project/vllm/pull/66827) | merged | [Transformers backend] Serve Qwen2-MoE with the Transformers modeling backend | `vllm/model_executor/models/interns2_mobius.py` |
 | 2026-11-12 | [#67071](https://github.com/vllm-project/vllm/pull/67071) | merged | [Doc][Tests] Stop setting `gpu_memory_utilization` in most extensible KV cache cases | `recipes/models/internlm/Intern-S2-397B.yaml`, `recipes/models/internlm/Intern-S2-Preview.yaml`, `vllm/entrypoints/llm.py` |
 | 2026-12-01 | [#70784](https://github.com/vllm-project/vllm/pull/70784) | merged | [Bugfix][Model] Initialize video pruning state for Qwen3.5 | `vllm/model_executor/models/interns2_mobius.py` |
@@ -336,6 +337,49 @@ diff -- recipes/models/internlm/Intern-S2-Preview.yaml
 - 提取文件（未人工审阅）:
   - docs: `recipes/models/internlm/Intern-S2-397B.yaml` added +253/-0; `recipes/models/internlm/Intern-S2-Preview.yaml` added +206/-0
 - 验证与风险: 该 PR 主要落在文档/示例 `recipes/models/internlm/Intern-S2-397B.yaml`, `recipes/models/internlm/Intern-S2-Preview.yaml`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #65576 - [docker] Install AWS EFA in the main image; build DeepEP-EFA separately
+
+- 链接: https://github.com/vllm-project/vllm/pull/65576
+- 状态/时间: merged / 2026-11-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/internlm/Intern-S2-397B.yaml`, `recipes/models/internlm/Intern-S2-Preview.yaml`, `vllm/model_executor/models/interns2_mobius.py`, `vllm/model_executor/models/interns2_preview.py`；关联提交 `1bd28e713bb9`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+78/-100，可读 patch 268 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \；`docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm；`docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:；`requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \。
+- 代码 diff 细节:
+  - `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \
+  - `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm
+  - `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:
+  - `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \
+  - `docker/versions.json` modified +6/-0 (6 lines); hunks: -16,6 +16,12
+- 关键代码摘录:
+
+```diff
+diff -- docker/Dockerfile.efa
+@@ -1,100 +1,33 @@
+-# AWS EFA variant of a vllm-openai image. Adds the EFA userspace stack
+-# (libfabric, aws-ofi-nccl, hwloc), the EFA Mooncake wheel (x86_64 only),
+-# and DeepEP rebuilt from the amazon-contributing fork for NCCL GIN over EFA.
++# DeepEP for AWS EFA on top of a vllm-openai image: rebuilds DeepEP from the
++# amazon-contributing fork, whose deepep_v2 backend carries EP traffic over EFA
++# through NCCL GIN, and routes NCCL over aws-ofi-nccl. Published as *-efa.
+diff -- docker/Dockerfile
+@@ -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=
++# AWS EFA userspace (libfabric, aws-ofi-nccl), installed with the KV connectors.
++ARG EFA_INSTALLER_VERSION=1.51.0
++ARG EFA_INSTALLER_SHA256=83993044fa4df3dc2f8b5c2f7051d61b9689441be023a2c92ea51d3f53f2465c
+@@ -1210,6 +1213,8 @@ RUN mv vllm src/vllm
++ARG EFA_INSTALLER_VERSION
++ARG EFA_INSTALLER_SHA256
+diff -- docs/contributing/dockerfile/dockerfile.md
+@@ -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional source-built Triton
+```
+
+- 提取文件（未人工审阅）:
+  - other: `docker/Dockerfile.efa` modified +10/-77; `docker/Dockerfile` modified +36/-0; `docker/versions.json` modified +6/-0; `requirements/kv_connectors.txt` modified +1/-1; `requirements/kv_connectors_cu12.txt` modified +1/-1
+  - docs: `docs/contributing/dockerfile/dockerfile.md` modified +12/-11
+  - tests: `requirements/test/kv_connectors_cuda.txt` modified +11/-9; `requirements/test/kv_connectors_cuda.in` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `requirements/test/kv_connectors_cuda.txt`, `requirements/test/kv_connectors_cuda.in`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #66827 - [Transformers backend] Serve Qwen2-MoE with the Transformers modeling backend
 

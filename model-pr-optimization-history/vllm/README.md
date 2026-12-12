@@ -1,6 +1,6 @@
 # vLLM Model PR Optimization History
 
-Refresh: `2026-12-08`. Source head: `vllm-project/vllm@b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9`.
+Refresh: `2026-12-12`. Source head: `vllm-project/vllm@5f121cffb49909094ea8bc34ed6523656296afb0`.
 
 Current model families:
 

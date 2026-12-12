@@ -28,13 +28,13 @@
 | `python/sglang/srt/models/unlimited_ocr.py` | [#29186](https://github.com/sgl-project/sglang/pull/29186), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#40357](https://github.com/sgl-project/sglang/pull/40357), [#44845](https://github.com/sgl-project/sglang/pull/44845), [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#50804](https://github.com/sgl-project/sglang/pull/50804) |
 | `python/sglang/srt/models/unlimited_ocr_v2.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#47921](https://github.com/sgl-project/sglang/pull/47921), [#48781](https://github.com/sgl-project/sglang/pull/48781) |
 | `python/sglang/srt/models/unlimited_ocr_v2_support/__init__.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196) |
-| `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py` | [#47735](https://github.com/sgl-project/sglang/pull/47735) |
+| `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py` | [#47735](https://github.com/sgl-project/sglang/pull/47735), [#51667](https://github.com/sgl-project/sglang/pull/51667) |
 | `python/sglang/srt/models/unlimited_ocr_v2_support/async_shm.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#54331](https://github.com/sgl-project/sglang/pull/54331) |
 | `python/sglang/srt/models/unlimited_ocr_v2_support/chat.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#50576](https://github.com/sgl-project/sglang/pull/50576), [#53454](https://github.com/sgl-project/sglang/pull/53454) |
 | `python/sglang/srt/models/unlimited_ocr_v2_support/crop_transfer.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#47921](https://github.com/sgl-project/sglang/pull/47921), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#54331](https://github.com/sgl-project/sglang/pull/54331) |
 | `python/sglang/srt/models/unlimited_ocr_v2_support/decode_graph_io.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47735](https://github.com/sgl-project/sglang/pull/47735), [#51719](https://github.com/sgl-project/sglang/pull/51719), [#52035](https://github.com/sgl-project/sglang/pull/52035), [#52192](https://github.com/sgl-project/sglang/pull/52192), [#53649](https://github.com/sgl-project/sglang/pull/53649), [#53655](https://github.com/sgl-project/sglang/pull/53655), [#54508](https://github.com/sgl-project/sglang/pull/54508) |
 | `python/sglang/srt/models/unlimited_ocr_v2_support/document_prefetch.py` | [#43901](https://github.com/sgl-project/sglang/pull/43901), [#43908](https://github.com/sgl-project/sglang/pull/43908), [#43910](https://github.com/sgl-project/sglang/pull/43910), [#47120](https://github.com/sgl-project/sglang/pull/47120), [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#47921](https://github.com/sgl-project/sglang/pull/47921), [#49496](https://github.com/sgl-project/sglang/pull/49496), [#49623](https://github.com/sgl-project/sglang/pull/49623), [#49677](https://github.com/sgl-project/sglang/pull/49677), [#54065](https://github.com/sgl-project/sglang/pull/54065) |
-| `python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#48010](https://github.com/sgl-project/sglang/pull/48010), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#48491](https://github.com/sgl-project/sglang/pull/48491), [#52035](https://github.com/sgl-project/sglang/pull/52035), [#54065](https://github.com/sgl-project/sglang/pull/54065) |
+| `python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#48010](https://github.com/sgl-project/sglang/pull/48010), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#48491](https://github.com/sgl-project/sglang/pull/48491), [#51667](https://github.com/sgl-project/sglang/pull/51667), [#52035](https://github.com/sgl-project/sglang/pull/52035), [#54065](https://github.com/sgl-project/sglang/pull/54065) |
 | `python/sglang/srt/models/unlimited_ocr_v2_support/document_split.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196) |
 | `python/sglang/srt/models/unlimited_ocr_v2_support/greedy_graph.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47735](https://github.com/sgl-project/sglang/pull/47735), [#50804](https://github.com/sgl-project/sglang/pull/50804), [#51719](https://github.com/sgl-project/sglang/pull/51719), [#52035](https://github.com/sgl-project/sglang/pull/52035), [#52185](https://github.com/sgl-project/sglang/pull/52185), [#52192](https://github.com/sgl-project/sglang/pull/52192), [#53649](https://github.com/sgl-project/sglang/pull/53649), [#53655](https://github.com/sgl-project/sglang/pull/53655) |
 | `python/sglang/srt/models/unlimited_ocr_v2_support/overlap_release.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196) |
@@ -62,10 +62,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 61
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 62
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 61
+- Total PRs in this document: 62
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -134,6 +134,7 @@
 | 2026-12-03 | [#54834](https://github.com/sgl-project/sglang/pull/54834) | merged | [Refactor] scheduler: Sample non-speculative overlap steps behind the sampling barrier | `python/sglang/srt/models/unlimited_ocr_v2_support/scheduler_runtime.py` |
 | 2026-12-05 | [#53957](https://github.com/sgl-project/sglang/pull/53957) | merged | [Chore] ci: Update test est_time values | `test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py`, `test/registered/unit/models/unlimited_ocr_v2/test_document_split.py`, `test/registered/vlm/test_unlimited_ocr_server.py` |
 | 2026-12-07 | [#55873](https://github.com/sgl-project/sglang/pull/55873) | merged | [Refactor] layers: Move code that layers import out of model modules | `python/sglang/srt/layers/attention/unlimited_ocr_v2_backend.py` |
+| 2026-12-10 | [#51667](https://github.com/sgl-project/sglang/pull/51667) | merged | [Refactor] scheduler: Split SchedulePolicy into per-policy rankers and SchedulePlanner | `python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py`, `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py`, `python/sglang/srt/managers/scheduler_components/prefill_admission.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2133,6 +2134,47 @@ diff -- test/registered/vlm/test_unlimited_ocr_server.py
 Model-layer imports made generic attention depend on specific model modules. Resolution now descends through composite backend wrappers for the active forward mode; shared ShortConv helpers also move to a common kernel layer. Check full and hybrid wrappers, real backend selection, and the existing QSA/ShortConv reference tests after moving imports.
 
 `return self.full_attn_backend.resolve(forward_mode)` · [Changed source: `python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py`](https://github.com/sgl-project/sglang/blob/7623e374c41fda7de826adc57b8f5ae558e262c4/python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py) · [Full patch, 775 lines, 31 files, +110/−165](https://github.com/sgl-project/sglang/pull/55873/files)
+
+### PR #51667 - [Refactor] scheduler: Split SchedulePolicy into per-policy rankers and SchedulePlanner
+
+- Link: https://github.com/sgl-project/sglang/pull/51667
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py`, `python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py`; associated commits `6be859d32c14`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 47 files, +1956/-2158, 5127 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py` modified +4/-2 (6 lines); hunks: -43,7 +43,7; -1015,7 +1015,9 @@ def free_for_admission(self, waiting: List[Req]) -> bool:; symbols: free_for_admission, _admission_need, touching `free_for_admission, _admission_need`; `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py` modified +1/-1 (2 lines); hunks: -1,6 +1,6; symbols: UocrPrefillAdder, touching `UocrPrefillAdder`; `python/sglang/srt/managers/scheduler_components/prefill_admission.py` renamed +5/-863 (868 lines); hunks: -1,7 +1,6; -11,17 +10,15; symbols: _use_exact_chunk_fill, _ceil_div, estimate_prefill_extend_tile_metrics, CacheAwarePolicy, touching `_use_exact_chunk_fill, _ceil_div, estimate_prefill_extend_tile_metrics`; `test/registered/unit/managers/test_scheduler_held_row_admission.py` modified +7/-4 (11 lines); hunks: -13,8 +13,11; -109,12 +112,12 @@ def _scheduler(self, running, final_chunk, waiting, adder_...; symbols: _scheduler, touching `_scheduler`.
+- Code diff details:
+  - `python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py` modified +4/-2 (6 lines); hunks: -43,7 +43,7; -1015,7 +1015,9 @@ def free_for_admission(self, waiting: List[Req]) -> bool:; symbols: free_for_admission, _admission_need
+  - `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py` modified +1/-1 (2 lines); hunks: -1,6 +1,6; symbols: UocrPrefillAdder
+  - `python/sglang/srt/managers/scheduler_components/prefill_admission.py` renamed +5/-863 (868 lines); hunks: -1,7 +1,6; -11,17 +10,15; symbols: _use_exact_chunk_fill, _ceil_div, estimate_prefill_extend_tile_metrics, CacheAwarePolicy
+  - `test/registered/unit/managers/test_scheduler_held_row_admission.py` modified +7/-4 (11 lines); hunks: -13,8 +13,11; -109,12 +112,12 @@ def _scheduler(self, running, final_chunk, waiting, adder_...; symbols: _scheduler
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py
+@@ -43,7 +43,7 @@
+-    from sglang.srt.managers.schedule_policy import PrefillAdder
++    from sglang.srt.managers.scheduler_components.prefill_admission import PrefillAdder
+@@ -1015,7 +1015,9 @@ def free_for_admission(self, waiting: List[Req]) -> bool:
+-        from sglang.srt.managers.schedule_policy import CLIP_MAX_NEW_TOKENS
++        from sglang.srt.managers.scheduler_components.prefill_admission import (
++            CLIP_MAX_NEW_TOKENS,
+diff -- python/sglang/srt/models/unlimited_ocr_v2_support/admission.py
+@@ -1,6 +1,6 @@
+-from sglang.srt.managers.schedule_policy import PrefillAdder
++from sglang.srt.managers.scheduler_components.prefill_admission import PrefillAdder
+diff -- python/sglang/srt/managers/scheduler_components/prefill_admission.py
+@@ -1,7 +1,6 @@
+-import math
+@@ -11,17 +10,15 @@
+-    get_disagg,
+-from sglang.srt.utils import get_bool_env_var, is_gfx95_supported, is_hip
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py` modified +4/-2; `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py` modified +1/-1; `python/sglang/srt/managers/scheduler_components/prefill_admission.py` renamed +5/-863
+  - tests: `test/registered/unit/managers/test_scheduler_held_row_admission.py` modified +7/-4
+- Risk and verification: The selected diff files include tests in `test/registered/unit/managers/test_scheduler_held_row_admission.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

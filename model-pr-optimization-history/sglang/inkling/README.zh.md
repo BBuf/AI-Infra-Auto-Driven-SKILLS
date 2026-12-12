@@ -5,13 +5,13 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `docs/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini.mdx` | [#51926](https://github.com/sgl-project/sglang/pull/51926), [#51927](https://github.com/sgl-project/sglang/pull/51927), [#51930](https://github.com/sgl-project/sglang/pull/51930), [#52042](https://github.com/sgl-project/sglang/pull/52042) |
-| `docs/cookbook/autoregressive/ThinkingMachines/Inkling-2-Small.mdx` | [#50185](https://github.com/sgl-project/sglang/pull/50185), [#50186](https://github.com/sgl-project/sglang/pull/50186), [#51927](https://github.com/sgl-project/sglang/pull/51927), [#52042](https://github.com/sgl-project/sglang/pull/52042) |
+| `docs/cookbook/autoregressive/ThinkingMachines/Inkling-2-Small.mdx` | [#50185](https://github.com/sgl-project/sglang/pull/50185), [#50186](https://github.com/sgl-project/sglang/pull/50186), [#51927](https://github.com/sgl-project/sglang/pull/51927), [#52042](https://github.com/sgl-project/sglang/pull/52042), [#57461](https://github.com/sgl-project/sglang/pull/57461) |
 | `docs/cookbook/autoregressive/ThinkingMachines/Inkling-Small.mdx` | [#34250](https://github.com/sgl-project/sglang/pull/34250), [#50185](https://github.com/sgl-project/sglang/pull/50185) |
 | `docs/cookbook/autoregressive/ThinkingMachines/Inkling.mdx` | [#50185](https://github.com/sgl-project/sglang/pull/50185) |
 | `docs/src/snippets/configs/thinkingmachines/inkling-2-mini-benchmarks.jsx` | [#51927](https://github.com/sgl-project/sglang/pull/51927), [#51953](https://github.com/sgl-project/sglang/pull/51953) |
 | `docs/src/snippets/configs/thinkingmachines/inkling-2-mini.jsx` | [#51926](https://github.com/sgl-project/sglang/pull/51926), [#51927](https://github.com/sgl-project/sglang/pull/51927), [#51953](https://github.com/sgl-project/sglang/pull/51953), [#52042](https://github.com/sgl-project/sglang/pull/52042) |
 | `docs/src/snippets/configs/thinkingmachines/inkling-2-small-benchmarks.jsx` | [#50185](https://github.com/sgl-project/sglang/pull/50185) |
-| `docs/src/snippets/configs/thinkingmachines/inkling-2-small.jsx` | [#50185](https://github.com/sgl-project/sglang/pull/50185), [#50187](https://github.com/sgl-project/sglang/pull/50187), [#53306](https://github.com/sgl-project/sglang/pull/53306) |
+| `docs/src/snippets/configs/thinkingmachines/inkling-2-small.jsx` | [#50185](https://github.com/sgl-project/sglang/pull/50185), [#50187](https://github.com/sgl-project/sglang/pull/50187), [#53306](https://github.com/sgl-project/sglang/pull/53306), [#57461](https://github.com/sgl-project/sglang/pull/57461) |
 | `docs/src/snippets/configs/thinkingmachines/inkling-benchmarks.jsx` | 未匹配到收录的 PR |
 | `docs/src/snippets/configs/thinkingmachines/inkling-small-benchmarks.jsx` | 未匹配到收录的 PR |
 | `docs/src/snippets/configs/thinkingmachines/inkling-small.jsx` | [#34250](https://github.com/sgl-project/sglang/pull/34250) |
@@ -29,9 +29,9 @@
 | `python/sglang/kernels/jit/csrc/inkling/gather_scatter_sconv.cuh` | 未匹配到收录的 PR |
 | `python/sglang/kernels/jit/csrc/inkling/inkling_all_reduce.cuh` | [#50526](https://github.com/sgl-project/sglang/pull/50526), [#51926](https://github.com/sgl-project/sglang/pull/51926) |
 | `python/sglang/kernels/jit/csrc/inkling/inkling_ar_barrier.cuh` | 未匹配到收录的 PR |
-| `python/sglang/kernels/jit/csrc/inkling/inkling_ar_fused_decode.cuh` | 未匹配到收录的 PR |
+| `python/sglang/kernels/jit/csrc/inkling/inkling_ar_fused_decode.cuh` | [#57181](https://github.com/sgl-project/sglang/pull/57181) |
 | `python/sglang/kernels/jit/csrc/inkling/inkling_ar_scattered_sconv.cuh` | 未匹配到收录的 PR |
-| `python/sglang/kernels/jit/csrc/inkling/inkling_attn_prologue_fused.cuh` | [#46577](https://github.com/sgl-project/sglang/pull/46577) |
+| `python/sglang/kernels/jit/csrc/inkling/inkling_attn_prologue_fused.cuh` | [#46577](https://github.com/sgl-project/sglang/pull/46577), [#57181](https://github.com/sgl-project/sglang/pull/57181) |
 | `python/sglang/kernels/jit/csrc/inkling/inkling_rel_proj.cuh` | 未匹配到收录的 PR |
 | `python/sglang/kernels/jit/csrc/inkling/inkling_row_scale.cuh` | 未匹配到收录的 PR |
 | `python/sglang/kernels/jit/csrc/inkling/update_sconv_cache.cuh` | 未匹配到收录的 PR |
@@ -41,57 +41,57 @@
 | `python/sglang/kernels/jit/csrc/inkling2/moe_nvfp4_quant_lowm_sm120.cuh` | [#53370](https://github.com/sgl-project/sglang/pull/53370) |
 | `python/sglang/kernels/jit/csrc/inkling2/moe_route_lowm_sm120.cuh` | [#53368](https://github.com/sgl-project/sglang/pull/53368) |
 | `python/sglang/kernels/jit/csrc/inkling2/norm_ctrl_sm120.cuh` | [#53299](https://github.com/sgl-project/sglang/pull/53299) |
-| `python/sglang/kernels/jit/csrc/inkling2/prologue.cuh` | [#50524](https://github.com/sgl-project/sglang/pull/50524) |
+| `python/sglang/kernels/jit/csrc/inkling2/prologue.cuh` | [#50524](https://github.com/sgl-project/sglang/pull/50524), [#57181](https://github.com/sgl-project/sglang/pull/57181) |
 | `python/sglang/kernels/jit/csrc/inkling2/rel_verify_mxfp8_sm120.cuh` | [#53301](https://github.com/sgl-project/sglang/pull/53301) |
 | `python/sglang/kernels/jit/csrc/inkling2/route.cuh` | [#50525](https://github.com/sgl-project/sglang/pull/50525) |
 | `python/sglang/kernels/jit/csrc/inkling2/routed_quant.cuh` | [#50525](https://github.com/sgl-project/sglang/pull/50525), [#52630](https://github.com/sgl-project/sglang/pull/52630) |
 | `python/sglang/kernels/jit/csrc/inkling2/routed_quant_sm120.cuh` | [#51926](https://github.com/sgl-project/sglang/pull/51926) |
 | `python/sglang/kernels/jit/csrc/inkling2/routed_rows.cuh` | [#50525](https://github.com/sgl-project/sglang/pull/50525) |
-| `python/sglang/kernels/jit/csrc/inkling2/sconv.cuh` | [#50524](https://github.com/sgl-project/sglang/pull/50524), [#53369](https://github.com/sgl-project/sglang/pull/53369) |
+| `python/sglang/kernels/jit/csrc/inkling2/sconv.cuh` | [#50524](https://github.com/sgl-project/sglang/pull/50524), [#53369](https://github.com/sgl-project/sglang/pull/53369), [#57181](https://github.com/sgl-project/sglang/pull/57181) |
 | `python/sglang/kernels/jit/csrc/moe/inkling_gate_topk_renorm.cuh` | 未匹配到收录的 PR |
 | `python/sglang/kernels/ops/activation/inkling2_swiglu_quant_lowm_sm120.py` | [#53370](https://github.com/sgl-project/sglang/pull/53370) |
 | `python/sglang/kernels/ops/attention/inkling2_attn.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524), [#51926](https://github.com/sgl-project/sglang/pull/51926), [#52726](https://github.com/sgl-project/sglang/pull/52726), [#53301](https://github.com/sgl-project/sglang/pull/53301) |
 | `python/sglang/kernels/ops/attention/inkling2_attn_hip.py` | [#52726](https://github.com/sgl-project/sglang/pull/52726) |
-| `python/sglang/kernels/ops/attention/inkling2_attn_prologue.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524), [#52726](https://github.com/sgl-project/sglang/pull/52726) |
+| `python/sglang/kernels/ops/attention/inkling2_attn_prologue.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524), [#52726](https://github.com/sgl-project/sglang/pull/52726), [#57181](https://github.com/sgl-project/sglang/pull/57181) |
 | `python/sglang/kernels/ops/attention/inkling2_attn_res.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524) |
-| `python/sglang/kernels/ops/attention/inkling2_decode_attention_sm90.py` | [#51926](https://github.com/sgl-project/sglang/pull/51926), [#53096](https://github.com/sgl-project/sglang/pull/53096), [#53302](https://github.com/sgl-project/sglang/pull/53302) |
+| `python/sglang/kernels/ops/attention/inkling2_decode_attention_sm90.py` | [#51926](https://github.com/sgl-project/sglang/pull/51926), [#53096](https://github.com/sgl-project/sglang/pull/53096), [#53302](https://github.com/sgl-project/sglang/pull/53302), [#54660](https://github.com/sgl-project/sglang/pull/54660) |
 | `python/sglang/kernels/ops/attention/inkling2_rel_verify_mxfp8_sm120.py` | [#53301](https://github.com/sgl-project/sglang/pull/53301) |
 | `python/sglang/kernels/ops/attention/inkling2_vision_rope.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524) |
-| `python/sglang/kernels/ops/attention/inkling_attn_prologue.py` | 未匹配到收录的 PR |
+| `python/sglang/kernels/ops/attention/inkling_attn_prologue.py` | [#57181](https://github.com/sgl-project/sglang/pull/57181) |
 | `python/sglang/kernels/ops/communication/inkling2_comm.py` | [#50526](https://github.com/sgl-project/sglang/pull/50526), [#51926](https://github.com/sgl-project/sglang/pull/51926) |
 | `python/sglang/kernels/ops/communication/inkling_all_reduce.py` | [#50526](https://github.com/sgl-project/sglang/pull/50526), [#51926](https://github.com/sgl-project/sglang/pull/51926) |
-| `python/sglang/kernels/ops/communication/inkling_ar_fused.py` | 未匹配到收录的 PR |
+| `python/sglang/kernels/ops/communication/inkling_ar_fused.py` | [#57181](https://github.com/sgl-project/sglang/pull/57181) |
 | `python/sglang/kernels/ops/communication/inkling_ar_scattered_sconv.py` | 未匹配到收录的 PR |
 | `python/sglang/kernels/ops/elementwise/inkling2_loop.py` | [#51926](https://github.com/sgl-project/sglang/pull/51926), [#52751](https://github.com/sgl-project/sglang/pull/52751) |
 | `python/sglang/kernels/ops/elementwise/inkling2_residual_add.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524) |
 | `python/sglang/kernels/ops/embeddings/inkling2_bilinear_interpolate.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524) |
-| `python/sglang/kernels/ops/gemm/inkling2_cute_grouped_nvfp4.py` | [#50525](https://github.com/sgl-project/sglang/pull/50525), [#51048](https://github.com/sgl-project/sglang/pull/51048) |
+| `python/sglang/kernels/ops/gemm/inkling2_cute_grouped_nvfp4.py` | [#50525](https://github.com/sgl-project/sglang/pull/50525), [#51048](https://github.com/sgl-project/sglang/pull/51048), [#51888](https://github.com/sgl-project/sglang/pull/51888) |
 | `python/sglang/kernels/ops/gemm/inkling2_grouped_sm120.py` | [#51926](https://github.com/sgl-project/sglang/pull/51926) |
 | `python/sglang/kernels/ops/gemm/inkling2_linear.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524), [#51926](https://github.com/sgl-project/sglang/pull/51926), [#52727](https://github.com/sgl-project/sglang/pull/52727), [#54044](https://github.com/sgl-project/sglang/pull/54044) |
-| `python/sglang/kernels/ops/gemm/inkling2_marlin_sm90.py` | [#51302](https://github.com/sgl-project/sglang/pull/51302), [#51926](https://github.com/sgl-project/sglang/pull/51926), [#52727](https://github.com/sgl-project/sglang/pull/52727), [#52751](https://github.com/sgl-project/sglang/pull/52751) |
+| `python/sglang/kernels/ops/gemm/inkling2_marlin_sm90.py` | [#51302](https://github.com/sgl-project/sglang/pull/51302), [#51926](https://github.com/sgl-project/sglang/pull/51926), [#52727](https://github.com/sgl-project/sglang/pull/52727), [#52751](https://github.com/sgl-project/sglang/pull/52751), [#55606](https://github.com/sgl-project/sglang/pull/55606) |
 | `python/sglang/kernels/ops/gemm/inkling2_moe_gemm_lowm_sm120.py` | [#53369](https://github.com/sgl-project/sglang/pull/53369), [#53370](https://github.com/sgl-project/sglang/pull/53370) |
 | `python/sglang/kernels/ops/gemm/inkling2_mxfp8.py` | [#50525](https://github.com/sgl-project/sglang/pull/50525), [#51048](https://github.com/sgl-project/sglang/pull/51048) |
-| `python/sglang/kernels/ops/gemm/inkling2_nvfp4.py` | [#50525](https://github.com/sgl-project/sglang/pull/50525), [#51048](https://github.com/sgl-project/sglang/pull/51048), [#52727](https://github.com/sgl-project/sglang/pull/52727) |
+| `python/sglang/kernels/ops/gemm/inkling2_nvfp4.py` | [#50525](https://github.com/sgl-project/sglang/pull/50525), [#51048](https://github.com/sgl-project/sglang/pull/51048), [#51888](https://github.com/sgl-project/sglang/pull/51888), [#52727](https://github.com/sgl-project/sglang/pull/52727) |
 | `python/sglang/kernels/ops/gemm/inkling_rel_proj.py` | 未匹配到收录的 PR |
 | `python/sglang/kernels/ops/layernorm/inkling2_cute_utils.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524) |
 | `python/sglang/kernels/ops/layernorm/inkling2_norm_ctrl_sm120.py` | [#53299](https://github.com/sgl-project/sglang/pull/53299) |
 | `python/sglang/kernels/ops/layernorm/inkling2_norm_hip.py` | [#52728](https://github.com/sgl-project/sglang/pull/52728), [#54044](https://github.com/sgl-project/sglang/pull/54044) |
 | `python/sglang/kernels/ops/layernorm/inkling2_qk_l2_clip.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524) |
 | `python/sglang/kernels/ops/layernorm/inkling2_rms_norm.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524) |
-| `python/sglang/kernels/ops/mamba/inkling2_sconv.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524), [#52728](https://github.com/sgl-project/sglang/pull/52728), [#53369](https://github.com/sgl-project/sglang/pull/53369) |
+| `python/sglang/kernels/ops/mamba/inkling2_sconv.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524), [#52728](https://github.com/sgl-project/sglang/pull/52728), [#53369](https://github.com/sgl-project/sglang/pull/53369), [#57181](https://github.com/sgl-project/sglang/pull/57181) |
 | `python/sglang/kernels/ops/mamba/inkling_sconv.py` | 未匹配到收录的 PR |
-| `python/sglang/kernels/ops/mamba/inkling_sconv_triton.py` | 未匹配到收录的 PR |
+| `python/sglang/kernels/ops/mamba/inkling_sconv_triton.py` | [#57181](https://github.com/sgl-project/sglang/pull/57181) |
 | `python/sglang/kernels/ops/moe/inkling2_experts_gluon.py` | [#52727](https://github.com/sgl-project/sglang/pull/52727) |
 | `python/sglang/kernels/ops/moe/inkling2_experts_hip.py` | [#52727](https://github.com/sgl-project/sglang/pull/52727), [#52751](https://github.com/sgl-project/sglang/pull/52751), [#54044](https://github.com/sgl-project/sglang/pull/54044) |
 | `python/sglang/kernels/ops/moe/inkling2_experts_sm120.py` | [#51926](https://github.com/sgl-project/sglang/pull/51926) |
-| ... | 110 more files omitted from table; all were used for git tracing. |
+| ... | 112 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 71
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 76
 - 原文档显式引用补充 PR 数: 1
-- 当前文档总 PR 数: 72
+- 当前文档总 PR 数: 77
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -171,6 +171,11 @@
 | 2026-12-03 | [#53372](https://github.com/sgl-project/sglang/pull/53372) | merged | [Perf] [NVIDIA] inkling2: Source-group qkvr weights to avoid 3x-FLOP prefill | `test/registered/unit/models/test_inkling2.py`, `python/sglang/srt/models/inkling_common/inkling2_attn.py`, `python/sglang/srt/models/inkling2.py` |
 | 2026-12-04 | [#55109](https://github.com/sgl-project/sglang/pull/55109) | merged | [Fix] tests: Initialize device capability in the inkling2 anchored attention fixture | `test/registered/unit/models/test_inkling2_attention_kernels.py` |
 | 2026-12-04 | [#52630](https://github.com/sgl-project/sglang/pull/52630) | merged | [Perf] kernels: add device::math::rcp_nr_ftz and use in inkling2 routed_quant | `python/sglang/kernels/jit/csrc/inkling2/routed_quant.cuh` |
+| 2026-12-08 | [#51888](https://github.com/sgl-project/sglang/pull/51888) | merged | [Perf] Inkling2: add small tiles for routed NVFP4 GEMMs | `test/registered/unit/models/test_inkling2_moe_kernels.py`, `python/sglang/srt/models/inkling_common/inkling2_moe.py`, `python/sglang/kernels/ops/gemm/inkling2_nvfp4.py` |
+| 2026-12-09 | [#54660](https://github.com/sgl-project/sglang/pull/54660) | merged | [Perf] [NVIDIA] inkling2: Run far keys unmasked and prefetch the bias in Hopper DSpark verify on an MXFP8 KV cache | `test/registered/unit/models/test_inkling2_sm90.py`, `python/sglang/kernels/ops/attention/inkling2_decode_attention_sm90.py`, `test/registered/kernels/ops/attention/test_inkling2_decode_partials_sm90.py` |
+| 2026-12-11 | [#55606](https://github.com/sgl-project/sglang/pull/55606) | merged | [Perf] [NVIDIA] inkling2: Add SM90 grouped prefill and compact decode MoE kernels | `test/registered/unit/models/test_inkling2_sm90.py`, `python/sglang/srt/models/inkling_common/inkling2_moe.py`, `python/sglang/kernels/ops/gemm/inkling2_marlin_sm90.py` |
+| 2026-12-11 | [#57181](https://github.com/sgl-project/sglang/pull/57181) | merged | [Refactor] inkling: Write and commit verify conv windows at request-unit scratch rows | `python/sglang/srt/layers/attention/linear/inkling_sconv_backend.py`, `python/sglang/srt/models/inkling_common/attn.py`, `python/sglang/srt/models/inkling_common/sconv.py` |
+| 2026-12-12 | [#57461](https://github.com/sgl-project/sglang/pull/57461) | merged | [Doc] [TPU] cookbook: Match the Inkling-2-Small TPU7x recipe to sglang-torchtpu main | `docs/src/snippets/configs/thinkingmachines/inkling-2-small.jsx`, `docs/cookbook/autoregressive/ThinkingMachines/Inkling-2-Small.mdx` |
 
 ## 逐 PR diff 审计卡
 
@@ -2678,6 +2683,206 @@ diff -- python/sglang/kernels/jit/csrc/inkling2/routed_quant.cuh
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/kernels/jit/csrc/inkling2/routed_quant.cuh` modified +6/-3
 - 验证与风险: runtime 路径改动集中在 `python/sglang/kernels/jit/csrc/inkling2/routed_quant.cuh`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #51888 - [Perf] Inkling2: add small tiles for routed NVFP4 GEMMs
+
+- 链接: https://github.com/sgl-project/sglang/pull/51888
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/kernels/ops/gemm/inkling2_cute_grouped_nvfp4.py`, `python/sglang/kernels/ops/gemm/inkling2_nvfp4.py`, `python/sglang/srt/models/inkling_common/inkling2_moe.py`, `test/registered/unit/models/test_inkling2_moe_kernels.py`；关联提交 `03f22dbf07b4`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+136/-20，可读 patch 290 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_inkling2_moe_kernels.py` modified +33/-6 (39 lines); hunks: -104,14 +104,22 @@ def test_route_metadata_cuda_matches_triton(monkeypatch, t...; -124,10 +132,18 @@ def test_cute_routed_gemm_matches_reference(tokens, skewed...; symbols: test_route_metadata_cuda_matches_triton, test_cute_routed_gemm_matches_reference，涉及 `test_route_metadata_cuda_matches_triton, test_cute_routed_gemm_matches_reference`；`python/sglang/srt/models/inkling_common/inkling2_moe.py` modified +2/-0 (2 lines); hunks: -746,6 +746,7 @@ def _nvfp4_routed(self, x, dst2src, top_k, gammas, counts, o...; -761,6 +762,7 @@ def _nvfp4_routed(self, x, dst2src, top_k, gammas, counts, o...; symbols: _nvfp4_routed，涉及 `_nvfp4_routed`；`python/sglang/kernels/ops/gemm/inkling2_nvfp4.py` modified +62/-6 (68 lines); hunks: -3,7 +3,18; -19,20 +30,55 @@ def _routed_gemm(device, rows, weight, scales, counts, offse...; symbols: _routed_gemm, routed_expert_matmul，涉及 `_routed_gemm, routed_expert_matmul`；`python/sglang/kernels/ops/gemm/inkling2_cute_grouped_nvfp4.py` modified +39/-8 (47 lines); hunks: -874,7 +874,9 @@ def kernel(; -1775,11 +1777,15 @@ def _compute_grid(; symbols: kernel, _compute_grid, _RoutedSwapGemm, __init__，涉及 `kernel, _compute_grid, _RoutedSwapGemm`。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_inkling2_moe_kernels.py` modified +33/-6 (39 lines); hunks: -104,14 +104,22 @@ def test_route_metadata_cuda_matches_triton(monkeypatch, t...; -124,10 +132,18 @@ def test_cute_routed_gemm_matches_reference(tokens, skewed...; symbols: test_route_metadata_cuda_matches_triton, test_cute_routed_gemm_matches_reference
+  - `python/sglang/srt/models/inkling_common/inkling2_moe.py` modified +2/-0 (2 lines); hunks: -746,6 +746,7 @@ def _nvfp4_routed(self, x, dst2src, top_k, gammas, counts, o...; -761,6 +762,7 @@ def _nvfp4_routed(self, x, dst2src, top_k, gammas, counts, o...; symbols: _nvfp4_routed
+  - `python/sglang/kernels/ops/gemm/inkling2_nvfp4.py` modified +62/-6 (68 lines); hunks: -3,7 +3,18; -19,20 +30,55 @@ def _routed_gemm(device, rows, weight, scales, counts, offse...; symbols: _routed_gemm, routed_expert_matmul
+  - `python/sglang/kernels/ops/gemm/inkling2_cute_grouped_nvfp4.py` modified +39/-8 (47 lines); hunks: -874,7 +874,9 @@ def kernel(; -1775,11 +1777,15 @@ def _compute_grid(; symbols: kernel, _compute_grid, _RoutedSwapGemm, __init__
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/models/test_inkling2_moe_kernels.py
+@@ -104,14 +104,22 @@ def test_route_metadata_cuda_matches_triton(monkeypatch, tokens, skewed):
+-    "tokens,skewed,width",
+-    [(1, False, 4608), (16, False, 4608), (256, False, 4608), (512, True, 4608)]
+-    + [(64, False, 2304), (512, True, 2304)],
++    "tokens,skewed,width,max_expert_rows",
++    [(1, False, 4608, None), (16, False, 4608, None)]
++    + [(256, False, 4608, None), (512, True, 4608, None)]
+diff -- python/sglang/srt/models/inkling_common/inkling2_moe.py
+@@ -746,6 +746,7 @@ def _nvfp4_routed(self, x, dst2src, top_k, gammas, counts, offsets, schedule):
++            max_expert_rows=x.shape[0],
+@@ -761,6 +762,7 @@ def _nvfp4_routed(self, x, dst2src, top_k, gammas, counts, offsets, schedule):
++            max_expert_rows=x.shape[0],
+diff -- python/sglang/kernels/ops/gemm/inkling2_nvfp4.py
+@@ -3,7 +3,18 @@
+-def _routed_gemm(device, rows, weight, scales, counts, offsets, schedule, quantize):
++def _routed_gemm(
++    device,
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_inkling2_moe_kernels.py` modified +33/-6
+  - runtime: `python/sglang/srt/models/inkling_common/inkling2_moe.py` modified +2/-0; `python/sglang/kernels/ops/gemm/inkling2_nvfp4.py` modified +62/-6; `python/sglang/kernels/ops/gemm/inkling2_cute_grouped_nvfp4.py` modified +39/-8
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_inkling2_moe_kernels.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #54660 - [Perf] [NVIDIA] inkling2: Run far keys unmasked and prefetch the bias in Hopper DSpark verify on an MXFP8 KV cache
+
+- 链接: https://github.com/sgl-project/sglang/pull/54660
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/kernels/ops/attention/inkling2_decode_attention_sm90.py`, `test/registered/kernels/ops/attention/test_inkling2_decode_partials_sm90.py`, `test/registered/kernels/ops/attention/test_inkling2_rel_verify_mxfp8_sm120.py`, `test/registered/unit/models/test_inkling2_sm90.py`；关联提交 `5efb435ac575`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+139/-37，可读 patch 312 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_inkling2_sm90.py` modified +3/-3 (6 lines); hunks: -89,9 +89,9 @@ def test_decode_partials_reads_mxfp8_cache_as_its_bf16_dequant...; symbols: test_decode_partials_reads_mxfp8_cache_as_its_bf16_dequant，涉及 `test_decode_partials_reads_mxfp8_cache_as_its_bf16_dequant`；`python/sglang/kernels/ops/attention/inkling2_decode_attention_sm90.py` modified +61/-25 (86 lines); hunks: -2,10 +2,10; -70,13 +70,19 @@ def _interior_tile(; symbols: _interior_tile, _decode_partials，涉及 `_interior_tile, _decode_partials`；`test/registered/kernels/ops/attention/test_inkling2_decode_partials_sm90.py` modified +74/-9 (83 lines); hunks: -115,6 +115,40 @@ def _check_partials(partials, inputs, window):; -138,6 +172,34 @@ def test_decode_partials_matches_reference(heads_q, heads_k...; symbols: _check_partials, _mxfp8_cache, test_decode_partials_matches_reference, test_mxfp8_verify_matches_reference，涉及 `_check_partials, _mxfp8_cache, test_decode_partials_matches_reference`；`test/registered/kernels/ops/attention/test_inkling2_rel_verify_mxfp8_sm120.py` modified +1/-0 (1 lines); hunks: -399,6 +399,7 @@ def _run_forced_splits(; symbols: _run_forced_splits，涉及 `_run_forced_splits`。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_inkling2_sm90.py` modified +3/-3 (6 lines); hunks: -89,9 +89,9 @@ def test_decode_partials_reads_mxfp8_cache_as_its_bf16_dequant...; symbols: test_decode_partials_reads_mxfp8_cache_as_its_bf16_dequant
+  - `python/sglang/kernels/ops/attention/inkling2_decode_attention_sm90.py` modified +61/-25 (86 lines); hunks: -2,10 +2,10; -70,13 +70,19 @@ def _interior_tile(; symbols: _interior_tile, _decode_partials
+  - `test/registered/kernels/ops/attention/test_inkling2_decode_partials_sm90.py` modified +74/-9 (83 lines); hunks: -115,6 +115,40 @@ def _check_partials(partials, inputs, window):; -138,6 +172,34 @@ def test_decode_partials_matches_reference(heads_q, heads_k...; symbols: _check_partials, _mxfp8_cache, test_decode_partials_matches_reference, test_mxfp8_verify_matches_reference
+  - `test/registered/kernels/ops/attention/test_inkling2_rel_verify_mxfp8_sm120.py` modified +1/-0 (1 lines); hunks: -399,6 +399,7 @@ def _run_forced_splits(; symbols: _run_forced_splits
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/models/test_inkling2_sm90.py
+@@ -89,9 +89,9 @@ def test_decode_partials_reads_mxfp8_cache_as_its_bf16_dequant(qlen, monkeypatch
+-    # A BF16 verify of 16 to 64 rows splits its keys into unmasked interior tiles,
+-    # so its partials differ from the MXFP8 cache's; keep both on the masked tiles.
+-    monkeypatch.setattr(sm90_attn, "_verify_path", lambda *_: (0, False))
++    # On 33 to 64 rows an MXFP8 cache can take 128-key interior tiles where BF16
++    # takes 64-key ones, so the partials would differ; keep both on the masked tiles.
++    monkeypatch.setattr(sm90_attn, "_verify_path", lambda *_: (0, 0, False))
+diff -- python/sglang/kernels/ops/attention/inkling2_decode_attention_sm90.py
+@@ -2,10 +2,10 @@
+-On Hopper with a 16-bit cache, a global layer's verify of a block that pads to 32 or
+-64 rows gathers each masked tile's bias a tile ahead; at 64 rows the keys at least
+-the bias extent behind every query row also run as larger unmasked tiles, and a
+-split takes an equal share of the tiles."""
++On Hopper, a global layer's verify of a block that pads to 32 or 64 rows gathers each
++masked tile's bias a tile ahead; at 64 rows the keys at least the bias extent behind
+diff -- test/registered/kernels/ops/attention/test_inkling2_decode_partials_sm90.py
+@@ -115,6 +115,40 @@ def _check_partials(partials, inputs, window):
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_inkling2_sm90.py` modified +3/-3; `test/registered/kernels/ops/attention/test_inkling2_decode_partials_sm90.py` modified +74/-9; `test/registered/kernels/ops/attention/test_inkling2_rel_verify_mxfp8_sm120.py` modified +1/-0
+  - runtime: `python/sglang/kernels/ops/attention/inkling2_decode_attention_sm90.py` modified +61/-25
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_inkling2_sm90.py`, `test/registered/kernels/ops/attention/test_inkling2_decode_partials_sm90.py`, `test/registered/kernels/ops/attention/test_inkling2_rel_verify_mxfp8_sm120.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #55606 - [Perf] [NVIDIA] inkling2: Add SM90 grouped prefill and compact decode MoE kernels
+
+- 链接: https://github.com/sgl-project/sglang/pull/55606
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/kernels/ops/gemm/inkling2_marlin_sm90.py`, `python/sglang/srt/models/inkling_common/inkling2_moe.py`, `test/registered/unit/models/test_inkling2_sm90.py`；关联提交 `721fa4c20061`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+3696/-40，可读 patch 3825 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_inkling2_sm90.py` modified +867/-1 (868 lines); hunks: -12,7 +12,7; -138,5 +138,871 @@ def test_decode_partials_reads_mxfp8_cache_as_its_bf16_deq...; symbols: test_decode_partials_reads_mxfp8_cache_as_its_bf16_dequant, _make_raw_weights, _make_marlin_moe_weights, _make_routing_ids，涉及 `test_decode_partials_reads_mxfp8_cache_as_its_bf16_dequant, _make_raw_weights, _make_marlin_moe_weights`；`python/sglang/srt/models/inkling_common/inkling2_moe.py` modified +278/-38 (316 lines); hunks: -44,7 +44,6; -69,6 +68,7; symbols: _forward_prefill, _combine_marlin_partials, _forward_source_grouped, _forward_source_decode_compact，涉及 `_forward_prefill, _combine_marlin_partials, _forward_source_grouped`；`python/sglang/kernels/ops/gemm/inkling2_marlin_sm90.py` modified +535/-1 (536 lines); hunks: -10,12 +10,18; -45,6 +51,22; symbols: repack, swiglu_fake_quantize_mxfp8, _is_sm90_device, uses_grouped_gemm，涉及 `repack, swiglu_fake_quantize_mxfp8, _is_sm90_device`。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_inkling2_sm90.py` modified +867/-1 (868 lines); hunks: -12,7 +12,7; -138,5 +138,871 @@ def test_decode_partials_reads_mxfp8_cache_as_its_bf16_deq...; symbols: test_decode_partials_reads_mxfp8_cache_as_its_bf16_dequant, _make_raw_weights, _make_marlin_moe_weights, _make_routing_ids
+  - `python/sglang/srt/models/inkling_common/inkling2_moe.py` modified +278/-38 (316 lines); hunks: -44,7 +44,6; -69,6 +68,7; symbols: _forward_prefill, _combine_marlin_partials, _forward_source_grouped, _forward_source_decode_compact
+  - `python/sglang/kernels/ops/gemm/inkling2_marlin_sm90.py` modified +535/-1 (536 lines); hunks: -10,12 +10,18; -45,6 +51,22; symbols: repack, swiglu_fake_quantize_mxfp8, _is_sm90_device, uses_grouped_gemm
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/models/test_inkling2_sm90.py
+@@ -12,7 +12,7 @@
+-register_cuda_ci(est_time=65, stage="base-b-kernel-unit", runner_config="1-gpu-large")
++register_cuda_ci(est_time=180, stage="base-b-kernel-unit", runner_config="1-gpu-large")
+@@ -138,5 +138,871 @@ def test_decode_partials_reads_mxfp8_cache_as_its_bf16_dequant(qlen, monkeypatch
++_E2M1_TABLE = [
++    0.0,
++    0.5,
+diff -- python/sglang/srt/models/inkling_common/inkling2_moe.py
+@@ -44,7 +44,6 @@
+-from sglang.kernels.ops.moe import inkling2_experts_sm90 as experts_sm90
+@@ -69,6 +68,7 @@
++from sglang.srt.batch_invariant_ops import is_batch_invariant_mode_enabled
+@@ -806,15 +806,278 @@ def _forward_prefill(self, x, weights, ids, exchange):
++    def _combine_marlin_partials(self, partial_fn, tokens, width, out_dtype, combine):
++        group = get_parallel().moe_ep_group
+diff -- python/sglang/kernels/ops/gemm/inkling2_marlin_sm90.py
+@@ -10,12 +10,18 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_inkling2_sm90.py` modified +867/-1
+  - runtime: `python/sglang/srt/models/inkling_common/inkling2_moe.py` modified +278/-38; `python/sglang/kernels/ops/gemm/inkling2_marlin_sm90.py` modified +535/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_inkling2_sm90.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #57181 - [Refactor] inkling: Write and commit verify conv windows at request-unit scratch rows
+
+- 链接: https://github.com/sgl-project/sglang/pull/57181
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/kernels/jit/csrc/inkling/inkling_ar_fused_decode.cuh`, `python/sglang/kernels/jit/csrc/inkling/inkling_attn_prologue_fused.cuh`, `python/sglang/kernels/jit/csrc/inkling2/prologue.cuh`, `python/sglang/kernels/jit/csrc/inkling2/sconv.cuh`, `python/sglang/kernels/ops/attention/inkling2_attn_prologue.py` 等 18 个文件；关联提交 `01cd8bc72e28`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 18 个文件，+906/-27，可读 patch 1528 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/linear/inkling_sconv_backend.py` modified +96/-3 (99 lines); hunks: -67,6 +67,10; -98,6 +102,9 @@ class InklingShortConvMetadata(msgspec.Struct):; symbols: InklingShortConvMetadata, InklingShortConvAttnBackend, __init__, _alloc_graph_buffers，涉及 `InklingShortConvMetadata, InklingShortConvAttnBackend, __init__`；`python/sglang/srt/models/inkling_common/attn.py` modified +8/-0 (8 lines); hunks: -23,6 +23,7; -519,6 +520,7 @@ def _fused_attn_prologue_verify(self, q, k, v, forward_batch...; symbols: _fused_attn_prologue_verify, forward，涉及 `_fused_attn_prologue_verify, forward`；`python/sglang/srt/models/inkling_common/sconv.py` modified +6/-0 (6 lines); hunks: -131,6 +131,11 @@ def _intermediate_window(self) -> torch.Tensor:; -232,6 +237,7 @@ def _save_intermediate_conv_windows(; symbols: _intermediate_window, verify_scratch_rows, _weight_2d, _save_intermediate_conv_windows，涉及 `_intermediate_window, verify_scratch_rows, _weight_2d`；`python/sglang/srt/models/inkling_common/kernels/comm.py` modified +5/-0 (5 lines); hunks: -7,6 +7,7; -266,6 +267,9 @@ def ar_sconv_norm_fusable(; symbols: ar_sconv_norm_fusable, ar_sconv_norm_fused，涉及 `ar_sconv_norm_fusable, ar_sconv_norm_fused`。
+- 代码 diff 细节:
+  - `python/sglang/srt/layers/attention/linear/inkling_sconv_backend.py` modified +96/-3 (99 lines); hunks: -67,6 +67,10; -98,6 +102,9 @@ class InklingShortConvMetadata(msgspec.Struct):; symbols: InklingShortConvMetadata, InklingShortConvAttnBackend, __init__, _alloc_graph_buffers
+  - `python/sglang/srt/models/inkling_common/attn.py` modified +8/-0 (8 lines); hunks: -23,6 +23,7; -519,6 +520,7 @@ def _fused_attn_prologue_verify(self, q, k, v, forward_batch...; symbols: _fused_attn_prologue_verify, forward
+  - `python/sglang/srt/models/inkling_common/sconv.py` modified +6/-0 (6 lines); hunks: -131,6 +131,11 @@ def _intermediate_window(self) -> torch.Tensor:; -232,6 +237,7 @@ def _save_intermediate_conv_windows(; symbols: _intermediate_window, verify_scratch_rows, _weight_2d, _save_intermediate_conv_windows
+  - `python/sglang/srt/models/inkling_common/kernels/comm.py` modified +5/-0 (5 lines); hunks: -7,6 +7,7; -266,6 +267,9 @@ def ar_sconv_norm_fusable(; symbols: ar_sconv_norm_fusable, ar_sconv_norm_fused
+  - `python/sglang/srt/models/inkling_common/inkling2_attn.py` modified +3/-0 (3 lines); hunks: -505,6 +505,9 @@ def _decode_prologue(; symbols: _decode_prologue
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/layers/attention/linear/inkling_sconv_backend.py
+@@ -67,6 +67,10 @@
++from sglang.srt.layers.attention.linear.utils import (
++    select_verify_intermediate_state_indices,
++    verify_scratch_source_rows,
++)
+@@ -98,6 +102,9 @@ class InklingShortConvMetadata(msgspec.Struct):
++    # Target verify: each request's verify scratch row (int32) for the conv-window
+diff -- python/sglang/srt/models/inkling_common/attn.py
+@@ -23,6 +23,7 @@
++from sglang.srt.model_executor.forward_context import get_attn_backend
+@@ -519,6 +520,7 @@ def _fused_attn_prologue_verify(self, q, k, v, forward_batch, log_scaling_tau=No
++            inter_rows=self.k_sconv.verify_scratch_rows(forward_batch),
+@@ -772,6 +774,12 @@ def forward(
++            # Verify window saves are 16-byte stores; the unfused convs write any
++            # layout.
+diff -- python/sglang/srt/models/inkling_common/sconv.py
+@@ -131,6 +131,11 @@ def _intermediate_window(self) -> torch.Tensor:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/layers/attention/linear/inkling_sconv_backend.py` modified +96/-3; `python/sglang/srt/models/inkling_common/attn.py` modified +8/-0; `python/sglang/srt/models/inkling_common/sconv.py` modified +6/-0; `python/sglang/srt/models/inkling_common/kernels/comm.py` modified +5/-0; `python/sglang/srt/models/inkling_common/inkling2_attn.py` modified +3/-0; `python/sglang/srt/models/inkling_common/inkling2_sconv.py` modified +2/-0
+  - tests: `test/registered/kernels/ops/attention/test_inkling_verify_scratch_rows.py` added +375/-0; `test/registered/kernels/ops/attention/test_inkling_checkpoint_indices.py` modified +152/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/kernels/ops/attention/test_inkling_verify_scratch_rows.py`, `test/registered/kernels/ops/attention/test_inkling_checkpoint_indices.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #57461 - [Doc] [TPU] cookbook: Match the Inkling-2-Small TPU7x recipe to sglang-torchtpu main
+
+- 链接: https://github.com/sgl-project/sglang/pull/57461
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/ThinkingMachines/Inkling-2-Small.mdx`, `docs/src/snippets/configs/thinkingmachines/inkling-2-small.jsx`；关联提交 `948588f773cf`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+17/-77，可读 patch 162 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/thinkingmachines/inkling-2-small.jsx` modified +12/-72 (84 lines); hunks: -147,7 +147,7 @@ export const config = {; -185,23 +185,15 @@ export const config = {；`docs/cookbook/autoregressive/ThinkingMachines/Inkling-2-Small.mdx` modified +5/-5 (10 lines); hunks: -57,9 +57,9 @@ For how to launch the image, see [Install → Method 3: Using Do...; -95,7 +95,7 @@ import { Playground } from "/src/snippets/_playground.jsx";。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/thinkingmachines/inkling-2-small.jsx` modified +12/-72 (84 lines); hunks: -147,7 +147,7 @@ export const config = {; -185,23 +185,15 @@ export const config = {
+  - `docs/cookbook/autoregressive/ThinkingMachines/Inkling-2-Small.mdx` modified +5/-5 (10 lines); hunks: -57,9 +57,9 @@ For how to launch the image, see [Install → Method 3: Using Do...; -95,7 +95,7 @@ import { Playground } from "/src/snippets/_playground.jsx";
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/configs/thinkingmachines/inkling-2-small.jsx
+@@ -147,7 +147,7 @@ export const config = {
+-            disableReason: "sglang-torchtpu does not support the unified memory pool.",
++            disableReason: "Not validated with Inkling-2-Small on TPU7x; its recipe uses the static KV pool.",
+@@ -185,23 +185,15 @@ export const config = {
+-    // TPU7x offloads the host tier through the raiden DMA engine (fused page
+-    // layout); it has no storage tier, so only the host tier is offered there.
++    // Hidden on TPU7x: its DSpark recipe runs without the prefix cache, which
+diff -- docs/cookbook/autoregressive/ThinkingMachines/Inkling-2-Small.mdx
+@@ -57,9 +57,9 @@ For how to launch the image, see [Install → Method 3: Using Docker](../../../d
+-Pick your hardware to generate the launch command. Each platform ships a **Balanced** recipe (plain decode) and a **DSpark** recipe (speculative decoding on the bundled MTP draft
++Pick your hardware to generate the launch command. Each GPU platform ships a **Balanced** recipe (plain decode) and a **DSpark** recipe (speculative decoding on the bundled MTP dr
+-Every recipe enables the `inkling` reasoning parser and the Inkling-2-Small tool-call parser, which is named `inkling2` in SGLang and `inkling` in sglang-torchtpu.
++Every recipe enables the `inkling` reasoning parser and the `inkling2` tool-call parser.
+@@ -95,7 +95,7 @@ import { Playground } from "/src/snippets/_playground.jsx";
+-**Multimodal.** The recipes pass `--enable-multimodal` so the server accepts image inputs; drop it for text-only serving.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/thinkingmachines/inkling-2-small.jsx` modified +12/-72; `docs/cookbook/autoregressive/ThinkingMachines/Inkling-2-Small.mdx` modified +5/-5
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/configs/thinkingmachines/inkling-2-small.jsx`, `docs/cookbook/autoregressive/ThinkingMachines/Inkling-2-Small.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
 ## 补漏结论
 

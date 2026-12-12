@@ -5,9 +5,9 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `examples/generate/multimodal/mistral-small_offline.py` | no retained PR matched this path |
-| `examples/tool_chat_template_mistral.jinja` | [#5649](https://github.com/vllm-project/vllm/pull/5649) |
-| `examples/tool_chat_template_mistral3.jinja` | [#17195](https://github.com/vllm-project/vllm/pull/17195), [#17644](https://github.com/vllm-project/vllm/pull/17644) |
-| `examples/tool_chat_template_mistral_parallel.jinja` | [#5649](https://github.com/vllm-project/vllm/pull/5649) |
+| `examples/tool_chat_template_mistral.jinja` | no retained PR matched this path |
+| `examples/tool_chat_template_mistral3.jinja` | no retained PR matched this path |
+| `examples/tool_chat_template_mistral_parallel.jinja` | no retained PR matched this path |
 | `recipes/models/mistralai/Ministral-3-14B-Instruct-2512.yaml` | no retained PR matched this path |
 | `recipes/models/mistralai/Ministral-3-8B-Reasoning-2512.yaml` | no retained PR matched this path |
 | `recipes/models/mistralai/Mistral-Large-3-675B-Instruct-2512.yaml` | no retained PR matched this path |
@@ -15,30 +15,30 @@
 | `recipes/models/mistralai/Mistral-Small-4-119B-2603.yaml` | no retained PR matched this path |
 | `recipes/models/mistralai/Voxtral-Mini-4B-Realtime-2602.yaml` | no retained PR matched this path |
 | `rust/src/parser/src/reasoning/mistral.rs` | [#48013](https://github.com/vllm-project/vllm/pull/48013) |
-| `rust/src/parser/src/tool/json/mistral.rs` | [#69601](https://github.com/vllm-project/vllm/pull/69601) |
-| `rust/src/parser/src/tool/mistral.rs` | [#69601](https://github.com/vllm-project/vllm/pull/69601) |
-| `tests/model_executor/test_mistral_large_3_eagle.py` | [#45217](https://github.com/vllm-project/vllm/pull/45217), [#65449](https://github.com/vllm-project/vllm/pull/65449), [#67515](https://github.com/vllm-project/vllm/pull/67515) |
+| `rust/src/parser/src/tool/json/mistral.rs` | [#69601](https://github.com/vllm-project/vllm/pull/69601), [#72919](https://github.com/vllm-project/vllm/pull/72919) |
+| `rust/src/parser/src/tool/mistral.rs` | [#69601](https://github.com/vllm-project/vllm/pull/69601), [#72919](https://github.com/vllm-project/vllm/pull/72919) |
+| `tests/entrypoints/e2e/tool_use/mistral/__init__.py` | no retained PR matched this path |
+| `tests/entrypoints/e2e/tool_use/mistral/conftest.py` | no retained PR matched this path |
+| `tests/entrypoints/e2e/tool_use/mistral/test_mistral_tool_calls.py` | no retained PR matched this path |
+| `tests/entrypoints/e2e/tool_use/mistral/utils.py` | no retained PR matched this path |
+| `tests/model_executor/test_mistral_large_3_eagle.py` | [#67515](https://github.com/vllm-project/vllm/pull/67515) |
 | `tests/models/fixtures/ministral_3b_chat.json` | no retained PR matched this path |
-| `tests/models/fixtures/mistral_small_3_chat.json` | [#14977](https://github.com/vllm-project/vllm/pull/14977) |
-| `tests/models/language/generation/test_mistral.py` | [#20093](https://github.com/vllm-project/vllm/pull/20093), [#28659](https://github.com/vllm-project/vllm/pull/28659), [#29918](https://github.com/vllm-project/vllm/pull/29918), [#48947](https://github.com/vllm-project/vllm/pull/48947) |
+| `tests/models/fixtures/mistral_small_3_chat.json` | no retained PR matched this path |
+| `tests/models/language/generation/test_mistral.py` | no retained PR matched this path |
 | `tests/models/mistral/test_fused_ops.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#67984](https://github.com/vllm-project/vllm/pull/67984), [#68103](https://github.com/vllm-project/vllm/pull/68103) |
 | `tests/models/mistral/test_ml4_compressed_tensors.py` | [#71088](https://github.com/vllm-project/vllm/pull/71088) |
 | `tests/models/mistral/test_ml4_dspark.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `tests/models/multimodal/processing/test_mistral3.py` | [#52874](https://github.com/vllm-project/vllm/pull/52874), [#53758](https://github.com/vllm-project/vllm/pull/53758), [#57531](https://github.com/vllm-project/vllm/pull/57531) |
-| `tests/parser/mistral/__init__.py` | [#48947](https://github.com/vllm-project/vllm/pull/48947) |
-| `tests/parser/mistral/test_reasoning.py` | [#48947](https://github.com/vllm-project/vllm/pull/48947) |
-| `tests/parser/mistral/test_tool_calls.py` | [#48947](https://github.com/vllm-project/vllm/pull/48947), [#54844](https://github.com/vllm-project/vllm/pull/54844), [#64169](https://github.com/vllm-project/vllm/pull/64169), [#65118](https://github.com/vllm-project/vllm/pull/65118) |
-| `tests/renderers/test_mistral.py` | [#63812](https://github.com/vllm-project/vllm/pull/63812), [#70646](https://github.com/vllm-project/vllm/pull/70646) |
-| `tests/tokenizers_/test_mistral.py` | [#29757](https://github.com/vllm-project/vllm/pull/29757), [#38150](https://github.com/vllm-project/vllm/pull/38150), [#41658](https://github.com/vllm-project/vllm/pull/41658), [#44622](https://github.com/vllm-project/vllm/pull/44622), [#48947](https://github.com/vllm-project/vllm/pull/48947), [#55735](https://github.com/vllm-project/vllm/pull/55735), [#63812](https://github.com/vllm-project/vllm/pull/63812), [#64169](https://github.com/vllm-project/vllm/pull/64169) |
-| `tests/tool_use/mistral/__init__.py` | no retained PR matched this path |
-| `tests/tool_use/mistral/conftest.py` | no retained PR matched this path |
-| `tests/tool_use/mistral/test_mistral_tool_calls.py` | [#39217](https://github.com/vllm-project/vllm/pull/39217), [#48947](https://github.com/vllm-project/vllm/pull/48947), [#62638](https://github.com/vllm-project/vllm/pull/62638) |
-| `tests/tool_use/mistral/utils.py` | [#39217](https://github.com/vllm-project/vllm/pull/39217) |
-| `vllm/model_executor/models/mistral.py` | [#1196](https://github.com/vllm-project/vllm/pull/1196), [#1220](https://github.com/vllm-project/vllm/pull/1220), [#1254](https://github.com/vllm-project/vllm/pull/1254), [#1303](https://github.com/vllm-project/vllm/pull/1303), [#2868](https://github.com/vllm-project/vllm/pull/2868), [#32780](https://github.com/vllm-project/vllm/pull/32780), [#33095](https://github.com/vllm-project/vllm/pull/33095) |
-| `vllm/model_executor/models/mistral3.py` | [#15505](https://github.com/vllm-project/vllm/pull/15505), [#15950](https://github.com/vllm-project/vllm/pull/15950), [#17270](https://github.com/vllm-project/vllm/pull/17270), [#17428](https://github.com/vllm-project/vllm/pull/17428), [#21945](https://github.com/vllm-project/vllm/pull/21945), [#33939](https://github.com/vllm-project/vllm/pull/33939), [#36928](https://github.com/vllm-project/vllm/pull/36928), [#52874](https://github.com/vllm-project/vllm/pull/52874), [#53758](https://github.com/vllm-project/vllm/pull/53758), [#56277](https://github.com/vllm-project/vllm/pull/56277), [#57531](https://github.com/vllm-project/vllm/pull/57531) |
-| `vllm/model_executor/models/mistral_eagle.py` | [#41024](https://github.com/vllm-project/vllm/pull/41024) |
-| `vllm/model_executor/models/mistral_large_3.py` | [#29757](https://github.com/vllm-project/vllm/pull/29757), [#48153](https://github.com/vllm-project/vllm/pull/48153) |
-| `vllm/model_executor/models/mistral_large_3_eagle.py` | [#29757](https://github.com/vllm-project/vllm/pull/29757), [#36163](https://github.com/vllm-project/vllm/pull/36163), [#37232](https://github.com/vllm-project/vllm/pull/37232), [#45217](https://github.com/vllm-project/vllm/pull/45217), [#48153](https://github.com/vllm-project/vllm/pull/48153), [#57633](https://github.com/vllm-project/vllm/pull/57633), [#65449](https://github.com/vllm-project/vllm/pull/65449), [#67515](https://github.com/vllm-project/vllm/pull/67515) |
+| `tests/models/multimodal/processing/test_mistral3.py` | no retained PR matched this path |
+| `tests/parser/mistral/__init__.py` | no retained PR matched this path |
+| `tests/parser/mistral/test_reasoning.py` | no retained PR matched this path |
+| `tests/parser/mistral/test_tool_calls.py` | no retained PR matched this path |
+| `tests/renderers/test_mistral.py` | [#70646](https://github.com/vllm-project/vllm/pull/70646) |
+| `tests/tokenizers_/test_mistral.py` | no retained PR matched this path |
+| `vllm/model_executor/models/mistral.py` | no retained PR matched this path |
+| `vllm/model_executor/models/mistral3.py` | [#72726](https://github.com/vllm-project/vllm/pull/72726) |
+| `vllm/model_executor/models/mistral_eagle.py` | no retained PR matched this path |
+| `vllm/model_executor/models/mistral_large_3.py` | no retained PR matched this path |
+| `vllm/model_executor/models/mistral_large_3_eagle.py` | [#67515](https://github.com/vllm-project/vllm/pull/67515) |
 | `vllm/models/mistral/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/amd/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/amd/attention.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
@@ -63,20 +63,20 @@
 | `vllm/models/mistral/nvidia/ops/layernorm.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/nvidia/ops/ssmax.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/nvidia/ssmax.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `vllm/parser/mistral.py` | [#44596](https://github.com/vllm-project/vllm/pull/44596), [#48947](https://github.com/vllm-project/vllm/pull/48947), [#50515](https://github.com/vllm-project/vllm/pull/50515), [#54844](https://github.com/vllm-project/vllm/pull/54844), [#64169](https://github.com/vllm-project/vllm/pull/64169), [#65118](https://github.com/vllm-project/vllm/pull/65118) |
-| `vllm/reasoning/mistral_reasoning_parser.py` | [#30391](https://github.com/vllm-project/vllm/pull/30391), [#44596](https://github.com/vllm-project/vllm/pull/44596), [#48947](https://github.com/vllm-project/vllm/pull/48947) |
-| `vllm/renderers/mistral.py` | [#63812](https://github.com/vllm-project/vllm/pull/63812) |
-| `vllm/tokenizers/mistral.py` | [#29757](https://github.com/vllm-project/vllm/pull/29757), [#31138](https://github.com/vllm-project/vllm/pull/31138), [#34651](https://github.com/vllm-project/vllm/pull/34651), [#36971](https://github.com/vllm-project/vllm/pull/36971), [#37209](https://github.com/vllm-project/vllm/pull/37209), [#38150](https://github.com/vllm-project/vllm/pull/38150), [#39217](https://github.com/vllm-project/vllm/pull/39217), [#41658](https://github.com/vllm-project/vllm/pull/41658), [#48947](https://github.com/vllm-project/vllm/pull/48947), [#55735](https://github.com/vllm-project/vllm/pull/55735), [#56325](https://github.com/vllm-project/vllm/pull/56325), [#63812](https://github.com/vllm-project/vllm/pull/63812), ... (13 total) |
-| `vllm/tool_parsers/mistral_tool_parser.py` | [#30724](https://github.com/vllm-project/vllm/pull/30724), [#34651](https://github.com/vllm-project/vllm/pull/34651), [#37209](https://github.com/vllm-project/vllm/pull/37209), [#38150](https://github.com/vllm-project/vllm/pull/38150), [#39217](https://github.com/vllm-project/vllm/pull/39217), [#39294](https://github.com/vllm-project/vllm/pull/39294), [#40043](https://github.com/vllm-project/vllm/pull/40043), [#40531](https://github.com/vllm-project/vllm/pull/40531), [#41658](https://github.com/vllm-project/vllm/pull/41658), [#41730](https://github.com/vllm-project/vllm/pull/41730), [#44596](https://github.com/vllm-project/vllm/pull/44596), [#47550](https://github.com/vllm-project/vllm/pull/47550), ... (14 total) |
-| `vllm/transformers_utils/configs/mistral.py` | [#1196](https://github.com/vllm-project/vllm/pull/1196), [#1254](https://github.com/vllm-project/vllm/pull/1254), [#20570](https://github.com/vllm-project/vllm/pull/20570), [#28659](https://github.com/vllm-project/vllm/pull/28659), [#29172](https://github.com/vllm-project/vllm/pull/29172), [#29239](https://github.com/vllm-project/vllm/pull/29239), [#29757](https://github.com/vllm-project/vllm/pull/29757), [#33521](https://github.com/vllm-project/vllm/pull/33521), [#34104](https://github.com/vllm-project/vllm/pull/34104), [#36163](https://github.com/vllm-project/vllm/pull/36163), [#37104](https://github.com/vllm-project/vllm/pull/37104), [#37292](https://github.com/vllm-project/vllm/pull/37292), ... (13 total) |
-| `vllm/utils/mistral.py` | [#34651](https://github.com/vllm-project/vllm/pull/34651), [#40043](https://github.com/vllm-project/vllm/pull/40043), [#48947](https://github.com/vllm-project/vllm/pull/48947) |
+| `vllm/parser/mistral.py` | no retained PR matched this path |
+| `vllm/reasoning/mistral_reasoning_parser.py` | no retained PR matched this path |
+| `vllm/renderers/mistral.py` | no retained PR matched this path |
+| `vllm/tokenizers/mistral.py` | [#70646](https://github.com/vllm-project/vllm/pull/70646) |
+| `vllm/tool_parsers/mistral_tool_parser.py` | no retained PR matched this path |
+| `vllm/transformers_utils/configs/mistral.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/utils/mistral.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 73
-- Extra PRs preserved from existing docs: 14
-- Total PRs in this document: 87
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 10
+- Extra PRs preserved from existing docs: 79
+- Total PRs in this document: 89
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -171,6 +171,8 @@
 | 2026-11-30 | [#70646](https://github.com/vllm-project/vllm/pull/70646) | merged | [Bugfix][Frontend] Support image_pil chat content in MistralTokenizer | `vllm/tokenizers/mistral.py`, `tests/renderers/test_mistral.py` |
 | 2026-11-30 | [#67515](https://github.com/vllm-project/vllm/pull/67515) | merged | [Bugfix][Spec Decode] Isolate Mistral EAGLE draft configuration | `tests/model_executor/test_mistral_large_3_eagle.py`, `vllm/model_executor/models/mistral_large_3_eagle.py` |
 | 2026-12-02 | [#71088](https://github.com/vllm-project/vllm/pull/71088) | merged | [Bugfix][Mistral] Skip KV-cache quantization params in the Mistral Large 4 loader check | `tests/models/mistral/test_ml4_compressed_tensors.py`, `vllm/models/mistral/mistral_large4/nvidia/model.py` |
+| 2026-12-09 | [#72726](https://github.com/vllm-project/vllm/pull/72726) | merged | [MM][LoRA] Support tower and connector LoRA for Mistral3 | `vllm/model_executor/models/mistral3.py` |
+| 2026-12-10 | [#72919](https://github.com/vllm-project/vllm/pull/72919) | merged | [Rust Frontend] Support pre-v11 Mistral tool calling with Python parity | `rust/src/parser/src/tool/json/mistral.rs`, `rust/src/parser/src/tool/mistral.rs` |
 
 ## Per-PR Diff Audit Cards
 
@@ -3101,6 +3103,69 @@ diff -- vllm/models/mistral/mistral_large4/nvidia/model.py
   - tests: `tests/models/mistral/test_ml4_compressed_tensors.py` added +255/-0
   - runtime: `vllm/models/mistral/mistral_large4/nvidia/model.py` modified +11/-1
 - Risk and verification: The selected diff files include tests in `tests/models/mistral/test_ml4_compressed_tensors.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #72726 - [MM][LoRA] Support tower and connector LoRA for Mistral3
+
+- Link: https://github.com/vllm-project/vllm/pull/72726
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/mistral3.py`; associated commits `34eee532af29`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +19/-2, 61 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/mistral3.py` modified +18/-2 (20 lines); hunks: -16,12 +16,17; -105,10 +110,11 @@ def __init__(; symbols: __init__, forward, Mistral3ForConditionalGeneration, get_mm_mapping, touching `__init__, forward, Mistral3ForConditionalGeneration`.
+- Code diff details:
+  - `vllm/model_executor/models/mistral3.py` modified +18/-2 (20 lines); hunks: -16,12 +16,17; -105,10 +110,11 @@ def __init__(; symbols: __init__, forward, Mistral3ForConditionalGeneration, get_mm_mapping
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/mistral3.py
+@@ -16,12 +16,17 @@
+-from vllm.model_executor.layers.linear import ColumnParallelLinear, RowParallelLinear
++from vllm.model_executor.layers.linear import (
++    ColumnParallelLinear,
++    ReplicatedLinear,
++    RowParallelLinear,
++)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/mistral3.py` modified +18/-2
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/mistral3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #72919 - [Rust Frontend] Support pre-v11 Mistral tool calling with Python parity
+
+- Link: https://github.com/vllm-project/vllm/pull/72919
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `rust/src/parser/src/tool/json/mistral.rs`, `rust/src/parser/src/tool/mistral.rs`; associated commits `e6cb0014d5d6`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +587/-40, 796 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `rust/src/parser/src/tool/json/mistral.rs` modified +574/-27 (601 lines); hunks: -1,14 +1,39; -17,55 +42,362 @@ const MISTRAL_CONFIG: JsonToolCallConfig = JsonToolCallConf...; `rust/src/parser/src/tool/mistral.rs` modified +4/-9 (13 lines); hunks: -466,20 +466,15 @@ mod tests {.
+- Code diff details:
+  - `rust/src/parser/src/tool/json/mistral.rs` modified +574/-27 (601 lines); hunks: -1,14 +1,39; -17,55 +42,362 @@ const MISTRAL_CONFIG: JsonToolCallConfig = JsonToolCallConf...
+  - `rust/src/parser/src/tool/mistral.rs` modified +4/-9 (13 lines); hunks: -466,20 +466,15 @@ mod tests {
+- Key code excerpts:
+
+```diff
+diff -- rust/src/parser/src/tool/json/mistral.rs
+@@ -1,14 +1,39 @@
+-use vllm_tokenizer::DecodedText;
++use rand::distr::{Alphanumeric, SampleString as _};
++use vllm_tokenizer::{DecodedText, Tokenizer};
++use winnow::ascii::multispace0 as ws0;
++use winnow::combinator::{alt, opt, repeat, seq};
++use winnow::error::ModalResult;
+diff -- rust/src/parser/src/tool/mistral.rs
+@@ -466,20 +466,15 @@ mod tests {
+-        let tokenizer = TestTokenizer::new().with_special_token(TOOL_CALLS, 256);
++        let tokenizer = Arc::new(TestTokenizer::new().with_special_token(TOOL_CALLS, 256));
+-            tokenizer: Arc::new(tokenizer),
++            tokenizer: tokenizer.clone(),
+-        let mut output = ToolParserOutput::default();
+-        parser
+```
+
+- Extracted files (not manually reviewed):
+  - other: `rust/src/parser/src/tool/json/mistral.rs` modified +574/-27; `rust/src/parser/src/tool/mistral.rs` modified +4/-9
+- Risk and verification: No explicit test appears among the selected files; future edits should add or run model loading, short generation, and parser/multimodal regression checks.
 
 ## Gap-Closure Notes
 

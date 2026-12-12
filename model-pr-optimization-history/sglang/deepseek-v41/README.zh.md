@@ -1,5 +1,20 @@
 # SGLang DeepSeek V4.1 模型 PR 优化历史
 
+## 2026-12-12 · mHC 层间引用为什么会让下一次权重更新找不到参数
+
+[PR #55930](https://github.com/sgl-project/sglang/pull/55930) 于 2026-12-11 10:46:28 UTC 合入。
+完整阅读了 `377d9dd8a0b892da24b8db79ee8c4b3ad761a90f` 的 73 行 diff，2 个文件，+41/−3。
+这个问题发生在非 CUDA 的解码器路径。首次加载成功，下一次更新权重时仍可能失败。
+
+[加载逻辑](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/srt/models/deepseek_v4.py#L5594-L5599)刷新 mHC 归一化权重缓存后，按顺序连接相邻的平台层。前一层在边界处需要读取后一层的归一化和注意力状态。直接赋值会触发 `nn.Module` 的子模块注册。随后 PyTorch 先经第 0 层访问第 1 层，参数去重后，原来的 `1.weight` 就从名称字典中消失了。
+
+- [deepseek_v4_platform_stage.py](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/srt/models/deepseek_v4_platform_stage.py#L117-L127)（+8/−3）用 `object.__setattr__(self, "_next_layer", next_layer)` 保存普通引用。关闭跨子层处理时仍提前返回。后继类型不匹配或启用 Engram 时会清空引用。
+- [test_deepseek_v4_platform_dispatch.py](https://github.com/sgl-project/sglang/blob/377d9dd8a0b892da24b8db79ee8c4b3ad761a90f/test/registered/unit/models/test_deepseek_v4_platform_dispatch.py)（+33）连续绑定三层两次，同时核对名称和参数对象，并验证断开链接。
+
+**本地 CPU 复现。** 在 PyTorch 2.15.0 中提取两版 `bind_next`，分别连接三个各含一个参数的模块。
+[32e022c79f](https://github.com/sgl-project/sglang/commit/32e022c79f5d6bb8e0267781dd52f13e18b65dd4) 的第二个键为 `0._next_layer.weight`。
+`c062b3f132ff` 两轮均得到 `0.weight`、`1.weight`、`2.weight`，对应参数对象保持不变。验证范围是模块注册机制，未执行完整模型的重载或设备推理。
+
 ## 12 月 6 日 dispatch 核对
 
 本次审阅的 [PR #48456](https://github.com/sgl-project/sglang/pull/48456) 详见下方对应的 PR 卡片。
@@ -9,18 +24,19 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4.mdx` | [#38802](https://github.com/sgl-project/sglang/pull/38802), [#42726](https://github.com/sgl-project/sglang/pull/42726), [#51074](https://github.com/sgl-project/sglang/pull/51074) |
-| `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx` | [#38802](https://github.com/sgl-project/sglang/pull/38802), [#38839](https://github.com/sgl-project/sglang/pull/38839), [#38844](https://github.com/sgl-project/sglang/pull/38844), [#39929](https://github.com/sgl-project/sglang/pull/39929), [#41308](https://github.com/sgl-project/sglang/pull/41308), [#42726](https://github.com/sgl-project/sglang/pull/42726), [#42847](https://github.com/sgl-project/sglang/pull/42847), [#44368](https://github.com/sgl-project/sglang/pull/44368), [#44403](https://github.com/sgl-project/sglang/pull/44403), [#44848](https://github.com/sgl-project/sglang/pull/44848), [#44850](https://github.com/sgl-project/sglang/pull/44850), [#44903](https://github.com/sgl-project/sglang/pull/44903), ... (21 total) |
+| `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx` | [#38802](https://github.com/sgl-project/sglang/pull/38802), [#38839](https://github.com/sgl-project/sglang/pull/38839), [#38844](https://github.com/sgl-project/sglang/pull/38844), [#39929](https://github.com/sgl-project/sglang/pull/39929), [#41308](https://github.com/sgl-project/sglang/pull/41308), [#42726](https://github.com/sgl-project/sglang/pull/42726), [#42847](https://github.com/sgl-project/sglang/pull/42847), [#44368](https://github.com/sgl-project/sglang/pull/44368), [#44403](https://github.com/sgl-project/sglang/pull/44403), [#44848](https://github.com/sgl-project/sglang/pull/44848), [#44850](https://github.com/sgl-project/sglang/pull/44850), [#44903](https://github.com/sgl-project/sglang/pull/44903), ... (24 total) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/deepseek_v4_flash.mdx` | [#51074](https://github.com/sgl-project/sglang/pull/51074) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/deepseek_v4_pro.mdx` | 未匹配到收录的 PR |
-| `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_v4.1_flash.mdx` | 未匹配到收录的 PR |
+| `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_v4.1_flash.mdx` | [#54661](https://github.com/sgl-project/sglang/pull/54661) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_v4_flash.mdx` | [#51074](https://github.com/sgl-project/sglang/pull/51074) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_v4_pro.mdx` | 未匹配到收录的 PR |
-| `docs/scripts/tests/deepseek-v4_1-playground.test.mjs` | 未匹配到收录的 PR |
+| `docs/scripts/tests/deepseek-v4_1-playground.test.mjs` | [#56062](https://github.com/sgl-project/sglang/pull/56062) |
 | `docs/src/snippets/agentx/deepseek-ai/deepseek-v4.jsx` | [#42726](https://github.com/sgl-project/sglang/pull/42726), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#43799](https://github.com/sgl-project/sglang/pull/43799), [#43983](https://github.com/sgl-project/sglang/pull/43983), [#44654](https://github.com/sgl-project/sglang/pull/44654), [#44712](https://github.com/sgl-project/sglang/pull/44712) |
+| `docs/src/snippets/agentx/deepseek-ai/deepseek-v4_1-mi355x.jsx` | [#56967](https://github.com/sgl-project/sglang/pull/56967) |
 | `docs/src/snippets/agentx/deepseek-ai/deepseek-v4_1.jsx` | [#42726](https://github.com/sgl-project/sglang/pull/42726), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#43799](https://github.com/sgl-project/sglang/pull/43799), [#43983](https://github.com/sgl-project/sglang/pull/43983), [#44654](https://github.com/sgl-project/sglang/pull/44654), [#44712](https://github.com/sgl-project/sglang/pull/44712), [#45495](https://github.com/sgl-project/sglang/pull/45495), [#55336](https://github.com/sgl-project/sglang/pull/55336) |
 | `docs/src/snippets/configs/deepseek-ai/deepseek-v4-benchmarks.jsx` | 未匹配到收录的 PR |
 | `docs/src/snippets/configs/deepseek-ai/deepseek-v4.jsx` | [#51074](https://github.com/sgl-project/sglang/pull/51074) |
-| `docs/src/snippets/configs/deepseek-ai/deepseek-v4_1.jsx` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#38802](https://github.com/sgl-project/sglang/pull/38802), [#38839](https://github.com/sgl-project/sglang/pull/38839), [#38844](https://github.com/sgl-project/sglang/pull/38844), [#38861](https://github.com/sgl-project/sglang/pull/38861), [#41308](https://github.com/sgl-project/sglang/pull/41308), [#42847](https://github.com/sgl-project/sglang/pull/42847), [#44368](https://github.com/sgl-project/sglang/pull/44368), [#44403](https://github.com/sgl-project/sglang/pull/44403), [#44848](https://github.com/sgl-project/sglang/pull/44848), [#44903](https://github.com/sgl-project/sglang/pull/44903), [#44937](https://github.com/sgl-project/sglang/pull/44937), ... (16 total) |
+| `docs/src/snippets/configs/deepseek-ai/deepseek-v4_1.jsx` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#38802](https://github.com/sgl-project/sglang/pull/38802), [#38839](https://github.com/sgl-project/sglang/pull/38839), [#38844](https://github.com/sgl-project/sglang/pull/38844), [#38861](https://github.com/sgl-project/sglang/pull/38861), [#41308](https://github.com/sgl-project/sglang/pull/41308), [#42847](https://github.com/sgl-project/sglang/pull/42847), [#44368](https://github.com/sgl-project/sglang/pull/44368), [#44403](https://github.com/sgl-project/sglang/pull/44403), [#44848](https://github.com/sgl-project/sglang/pull/44848), [#44903](https://github.com/sgl-project/sglang/pull/44903), [#44937](https://github.com/sgl-project/sglang/pull/44937), ... (17 total) |
 | `examples/runtime/deepseek_v4/benchmark_deepseek_5090.py` | 未匹配到收录的 PR |
 | `python/sglang/cli/_commands/deepseek-ai--DeepSeek-V4-Flash-0731.json` | 未匹配到收录的 PR |
 | `python/sglang/cli/_commands/deepseek-ai--DeepSeek-V4-Flash-Vision-Exp.json` | 未匹配到收录的 PR |
@@ -74,28 +90,27 @@
 | `python/sglang/kernels/jit/include/sgl_kernel/deepseek_v4/kvcacheio.cuh` | 未匹配到收录的 PR |
 | `python/sglang/kernels/jit/include/sgl_kernel/deepseek_v4/topk_impl.cuh` | [#39648](https://github.com/sgl-project/sglang/pull/39648) |
 | `python/sglang/kernels/ops/kvcache/dsv41_window_layout.py` | [#45726](https://github.com/sgl-project/sglang/pull/45726) |
-| `python/sglang/srt/arg_groups/deepseek_v4_hook.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#40177](https://github.com/sgl-project/sglang/pull/40177), [#40323](https://github.com/sgl-project/sglang/pull/40323), [#41308](https://github.com/sgl-project/sglang/pull/41308), [#41603](https://github.com/sgl-project/sglang/pull/41603), [#42457](https://github.com/sgl-project/sglang/pull/42457), [#43077](https://github.com/sgl-project/sglang/pull/43077), [#43733](https://github.com/sgl-project/sglang/pull/43733), [#43734](https://github.com/sgl-project/sglang/pull/43734), [#43736](https://github.com/sgl-project/sglang/pull/43736), [#43812](https://github.com/sgl-project/sglang/pull/43812), [#43813](https://github.com/sgl-project/sglang/pull/43813), ... (35 total) |
-| `python/sglang/srt/arg_groups/model_overrides/deepseek_v4.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798) |
+| `python/sglang/srt/arg_groups/deepseek_v4_hook.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#40177](https://github.com/sgl-project/sglang/pull/40177), [#40323](https://github.com/sgl-project/sglang/pull/40323), [#41308](https://github.com/sgl-project/sglang/pull/41308), [#41603](https://github.com/sgl-project/sglang/pull/41603), [#42457](https://github.com/sgl-project/sglang/pull/42457), [#43077](https://github.com/sgl-project/sglang/pull/43077), [#43733](https://github.com/sgl-project/sglang/pull/43733), [#43734](https://github.com/sgl-project/sglang/pull/43734), [#43736](https://github.com/sgl-project/sglang/pull/43736), [#43812](https://github.com/sgl-project/sglang/pull/43812), [#43813](https://github.com/sgl-project/sglang/pull/43813), ... (37 total) |
+| `python/sglang/srt/arg_groups/model_overrides/deepseek_v4.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#52593](https://github.com/sgl-project/sglang/pull/52593) |
 | `python/sglang/srt/configs/deepseek_v4.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798) |
 | `python/sglang/srt/configs/deepseek_v41.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798) |
 | `python/sglang/srt/function_call/deepseekv41_detector.py` | [#39026](https://github.com/sgl-project/sglang/pull/39026), [#39665](https://github.com/sgl-project/sglang/pull/39665), [#46219](https://github.com/sgl-project/sglang/pull/46219) |
 | `python/sglang/srt/layers/attention/deepseek_v4_backend.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#38947](https://github.com/sgl-project/sglang/pull/38947), [#39704](https://github.com/sgl-project/sglang/pull/39704), [#40217](https://github.com/sgl-project/sglang/pull/40217), [#40323](https://github.com/sgl-project/sglang/pull/40323), [#40333](https://github.com/sgl-project/sglang/pull/40333), [#40352](https://github.com/sgl-project/sglang/pull/40352), [#40421](https://github.com/sgl-project/sglang/pull/40421), [#40637](https://github.com/sgl-project/sglang/pull/40637), [#41125](https://github.com/sgl-project/sglang/pull/41125), [#41291](https://github.com/sgl-project/sglang/pull/41291), [#41303](https://github.com/sgl-project/sglang/pull/41303), ... (65 total) |
-| `python/sglang/srt/layers/attention/deepseek_v4_backend_hip_radix.py` | [#38947](https://github.com/sgl-project/sglang/pull/38947), [#41303](https://github.com/sgl-project/sglang/pull/41303), [#41308](https://github.com/sgl-project/sglang/pull/41308), [#42014](https://github.com/sgl-project/sglang/pull/42014), [#42017](https://github.com/sgl-project/sglang/pull/42017), [#42570](https://github.com/sgl-project/sglang/pull/42570), [#42901](https://github.com/sgl-project/sglang/pull/42901), [#43733](https://github.com/sgl-project/sglang/pull/43733), [#43921](https://github.com/sgl-project/sglang/pull/43921), [#44850](https://github.com/sgl-project/sglang/pull/44850), [#44948](https://github.com/sgl-project/sglang/pull/44948), [#45112](https://github.com/sgl-project/sglang/pull/45112), ... (23 total) |
+| `python/sglang/srt/layers/attention/deepseek_v4_backend_hip_radix.py` | [#38947](https://github.com/sgl-project/sglang/pull/38947), [#41303](https://github.com/sgl-project/sglang/pull/41303), [#41308](https://github.com/sgl-project/sglang/pull/41308), [#42014](https://github.com/sgl-project/sglang/pull/42014), [#42017](https://github.com/sgl-project/sglang/pull/42017), [#42570](https://github.com/sgl-project/sglang/pull/42570), [#42901](https://github.com/sgl-project/sglang/pull/42901), [#43733](https://github.com/sgl-project/sglang/pull/43733), [#43921](https://github.com/sgl-project/sglang/pull/43921), [#44850](https://github.com/sgl-project/sglang/pull/44850), [#44948](https://github.com/sgl-project/sglang/pull/44948), [#45112](https://github.com/sgl-project/sglang/pull/45112), ... (25 total) |
 | `python/sglang/srt/layers/attention/deepseek_v4_mega_backend.py` | [#43922](https://github.com/sgl-project/sglang/pull/43922), [#45893](https://github.com/sgl-project/sglang/pull/45893), [#46062](https://github.com/sgl-project/sglang/pull/46062) |
 | `python/sglang/srt/layers/attention/deepseek_v4_trtllm_backend.py` | [#41603](https://github.com/sgl-project/sglang/pull/41603), [#43922](https://github.com/sgl-project/sglang/pull/43922), [#44326](https://github.com/sgl-project/sglang/pull/44326) |
-| `python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#41243](https://github.com/sgl-project/sglang/pull/41243), [#41294](https://github.com/sgl-project/sglang/pull/41294), [#41308](https://github.com/sgl-project/sglang/pull/41308), [#42718](https://github.com/sgl-project/sglang/pull/42718), [#45112](https://github.com/sgl-project/sglang/pull/45112), [#45807](https://github.com/sgl-project/sglang/pull/45807), [#47683](https://github.com/sgl-project/sglang/pull/47683), [#48781](https://github.com/sgl-project/sglang/pull/48781) |
+| `python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#41243](https://github.com/sgl-project/sglang/pull/41243), [#41294](https://github.com/sgl-project/sglang/pull/41294), [#41308](https://github.com/sgl-project/sglang/pull/41308), [#42718](https://github.com/sgl-project/sglang/pull/42718), [#45112](https://github.com/sgl-project/sglang/pull/45112), [#45807](https://github.com/sgl-project/sglang/pull/45807), [#47683](https://github.com/sgl-project/sglang/pull/47683), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#49784](https://github.com/sgl-project/sglang/pull/49784), [#54322](https://github.com/sgl-project/sglang/pull/54322) |
 | `python/sglang/srt/mem_cache/deepseek_v4_buffer_info.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/mem_cache/deepseek_v4_compress_state.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798) |
-| `python/sglang/srt/mem_cache/deepseek_v4_memory_pool.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#38947](https://github.com/sgl-project/sglang/pull/38947), [#41308](https://github.com/sgl-project/sglang/pull/41308), [#41337](https://github.com/sgl-project/sglang/pull/41337), [#41345](https://github.com/sgl-project/sglang/pull/41345), [#41603](https://github.com/sgl-project/sglang/pull/41603), [#41658](https://github.com/sgl-project/sglang/pull/41658), [#42128](https://github.com/sgl-project/sglang/pull/42128), [#43165](https://github.com/sgl-project/sglang/pull/43165), [#43922](https://github.com/sgl-project/sglang/pull/43922), [#44673](https://github.com/sgl-project/sglang/pull/44673), [#44930](https://github.com/sgl-project/sglang/pull/44930), ... (21 total) |
-| `python/sglang/srt/mem_cache/dsv41_request_window.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#44555](https://github.com/sgl-project/sglang/pull/44555), [#44783](https://github.com/sgl-project/sglang/pull/44783), [#44930](https://github.com/sgl-project/sglang/pull/44930), [#44952](https://github.com/sgl-project/sglang/pull/44952), [#45112](https://github.com/sgl-project/sglang/pull/45112), [#45223](https://github.com/sgl-project/sglang/pull/45223), [#45247](https://github.com/sgl-project/sglang/pull/45247), [#45276](https://github.com/sgl-project/sglang/pull/45276), [#45465](https://github.com/sgl-project/sglang/pull/45465), [#45579](https://github.com/sgl-project/sglang/pull/45579), [#45586](https://github.com/sgl-project/sglang/pull/45586), ... (16 total) |
-| ... | 115 more files omitted from table; all were used for git tracing. |
+| `python/sglang/srt/mem_cache/deepseek_v4_memory_pool.py` | [#38798](https://github.com/sgl-project/sglang/pull/38798), [#38947](https://github.com/sgl-project/sglang/pull/38947), [#41308](https://github.com/sgl-project/sglang/pull/41308), [#41337](https://github.com/sgl-project/sglang/pull/41337), [#41345](https://github.com/sgl-project/sglang/pull/41345), [#41603](https://github.com/sgl-project/sglang/pull/41603), [#41658](https://github.com/sgl-project/sglang/pull/41658), [#42128](https://github.com/sgl-project/sglang/pull/42128), [#43165](https://github.com/sgl-project/sglang/pull/43165), [#43922](https://github.com/sgl-project/sglang/pull/43922), [#44673](https://github.com/sgl-project/sglang/pull/44673), [#44930](https://github.com/sgl-project/sglang/pull/44930), ... (22 total) |
+| ... | 113 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 219
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 233
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 219
+- 当前文档总 PR 数: 233
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -322,6 +337,20 @@
 | 2026-12-07 | [#54082](https://github.com/sgl-project/sglang/pull/54082) | merged | [Fix] multimodal: Preserve narrow images in DeepSeek-V4.1 preprocessing | `test/registered/unit/multimodal/test_deepseek_v41_processor.py`, `python/sglang/srt/multimodal/deepseek_v41_image_processing.py` |
 | 2026-12-07 | [#54096](https://github.com/sgl-project/sglang/pull/54096) | merged | [Test] dsv41: Pin a quoted image placeholder rendering as text | `test/registered/unit/entrypoints/openai/test_serving_deepseek_recipe.py` |
 | 2026-12-07 | [#54072](https://github.com/sgl-project/sglang/pull/54072) | merged | [Fix] function_call: Localize root $ref in model structural tags for DeepSeek V4.1 | `test/registered/unit/function_call/test_deepseekv41_detector.py`, `python/sglang/srt/function_call/utils.py`, `python/sglang/srt/function_call/kimik3_structural_tag.py` |
+| 2026-12-08 | [#51267](https://github.com/sgl-project/sglang/pull/51267) | merged | [Perf] [AMD] dsv41: Run the gfx950 mHC boundary as one aiter FlyDSL mega-mHC launch (3/5) | `python/sglang/srt/models/deepseek_common/amd/deepseek_v4_fused_mhc.py`, `python/sglang/srt/models/deepseek_v4_platform_stage.py` |
+| 2026-12-08 | [#51268](https://github.com/sgl-project/sglang/pull/51268) | merged | [Perf] [AMD] dsv41: Sparse attention on aiter opus for the V41_NEW KV layout (4/5) | `python/sglang/srt/models/deepseek_common/amd/deepseek_v4_hip.py`, `python/sglang/srt/layers/attention/deepseek_v4_backend_hip_radix.py`, `python/sglang/srt/models/deepseek_v4.py` |
+| 2026-12-08 | [#49563](https://github.com/sgl-project/sglang/pull/49563) | merged | [Perf] [AMD] dsv4: Decoder tail graphs and any-context breakable prefill graph for V4.1 on HIP | `test/registered/unit/layers/test_dsv41_hip_prefill_graph_tail.py`, `python/sglang/srt/layers/attention/deepseek_v4_backend_hip_radix.py`, `python/sglang/srt/models/deepseek_v4_replay_tail.py` |
+| 2026-12-08 | [#54322](https://github.com/sgl-project/sglang/pull/54322) | merged | [Perf] [SM80] deepseek_v4: Fuse the indexer head scores into one kernel on SM80 | `python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py` |
+| 2026-12-08 | [#56062](https://github.com/sgl-project/sglang/pull/56062) | merged | [Doc] [NVIDIA] cookbook: Add Vera Rubin recipe for DeepSeek-V4.1-Flash-1017 | `docs/src/snippets/configs/deepseek-ai/deepseek-v4_1.jsx`, `docs/scripts/tests/deepseek-v4_1-playground.test.mjs`, `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx` |
+| 2026-12-09 | [#55088](https://github.com/sgl-project/sglang/pull/55088) | merged | [Perf] [AMD] deepseek-v4.1: Default decoder SWA bounded replay on for PD prefill on ROCm | `python/sglang/srt/arg_groups/deepseek_v4_hook.py`, `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx` |
+| 2026-12-10 | [#55257](https://github.com/sgl-project/sglang/pull/55257) | merged | [Feat] [NPU] engram: Support host offload for DeepSeek-V4.1 INT8 tables | `python/sglang/srt/arg_groups/deepseek_v4_hook.py` |
+| 2026-12-10 | [#54661](https://github.com/sgl-project/sglang/pull/54661) | merged | [Doc] [Ascend] DeepSeek-V4.1: Update Mooncake PD tutorial and add HiCache setup | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_v4.1_flash.mdx` |
+| 2026-12-10 | [#56967](https://github.com/sgl-project/sglang/pull/56967) | merged | [Doc] [AMD] cookbook: Align DeepSeek-V4.1-Flash MI355X AgentX with InferenceX #5503 | `docs/src/snippets/agentx/deepseek-ai/deepseek-v4_1-mi355x.jsx`, `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx` |
+| 2026-12-10 | [#52593](https://github.com/sgl-project/sglang/pull/52593) | merged | [Feat] models: Support Ling-3.2 VLM with native MTP and DSpark | `test/registered/unit/model_executor/runner/test_dsv41_draft_metadata_glue.py`, `test/registered/e2e/models/test_deepseek_v41_flash_gb300_dp2ep2.py`, `python/sglang/srt/arg_groups/model_overrides/deepseek_v4.py` |
+| 2026-12-11 | [#52849](https://github.com/sgl-project/sglang/pull/52849) | merged | [Feat] [NPU] DSpark: Enable DeepSeek V4.1 compact verify on Ascend A3 and A5 | `test/registered/unit/npu/attention/test_npu_dsv41_low_ratio_backend.py`, `python/sglang/srt/hardware_backend/npu/attention/ascend_dsv4_backend.py`, `python/sglang/kernels/ops/speculative/dspark/dspark_verify_window.py` |
+| 2026-12-11 | [#56203](https://github.com/sgl-project/sglang/pull/56203) | merged | [Test] deepseek-v4.1: Cover per-request SWA replay in the DP graph vote | `test/registered/unit/layers/test_dsv41_late_layer_tail_readers.py` |
+| 2026-12-11 | [#55930](https://github.com/sgl-project/sglang/pull/55930) | merged | [Fix] deepseek-v4.1: Preserve parameter names after linking mHC layers | `test/registered/unit/models/test_deepseek_v4_platform_dispatch.py`, `python/sglang/srt/models/deepseek_v4_platform_stage.py` |
+| 2026-12-11 | [#49784](https://github.com/sgl-project/sglang/pull/49784) | merged | [Fix] dsv4: Turn the V4.1 candidate scheme off when candidate_topk_blocks is 0 | `test/registered/unit/layers/test_dsv41_candidate_blocks.py`, `python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py`, `test/registered/unit/npu/attention/test_npu_dsv41_low_ratio_backend.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -7694,6 +7723,494 @@ No textual patch was returned by GitHub for the selected changed files.
   - tests: `test/registered/unit/function_call/test_deepseekv41_detector.py` modified +182/-0
   - runtime: `python/sglang/srt/function_call/utils.py` modified +97/-0; `python/sglang/srt/function_call/kimik3_structural_tag.py` modified +2/-71; `python/sglang/srt/function_call/base_format_detector.py` modified +11/-1
 - 验证与风险: 选中的变更文件包含测试 `test/registered/unit/function_call/test_deepseekv41_detector.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #51267 - [Perf] [AMD] dsv41: Run the gfx950 mHC boundary as one aiter FlyDSL mega-mHC launch (3/5)
+
+- 链接: https://github.com/sgl-project/sglang/pull/51267
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/deepseek_common/amd/deepseek_v4_fused_mhc.py`, `python/sglang/srt/models/deepseek_v4_platform_stage.py`；关联提交 `220ab4cbb3c6`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+186/-14，可读 patch 255 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/deepseek_common/amd/deepseek_v4_fused_mhc.py` modified +148/-0 (148 lines); hunks: -36,7 +36,13; -507,6 +513,148 @@ def hc_boundary(; symbols: hc_boundary, HcMixes, __init__, materialize，涉及 `hc_boundary, HcMixes, __init__`；`python/sglang/srt/models/deepseek_v4_platform_stage.py` modified +33/-14 (47 lines); hunks: -21,11 +21,14; -695,18 +698,28 @@ def forward_hc_pre_from_prev_fused_boundary(; symbols: forward_hc_pre_from_prev_fused_boundary，涉及 `forward_hc_pre_from_prev_fused_boundary`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/deepseek_common/amd/deepseek_v4_fused_mhc.py` modified +148/-0 (148 lines); hunks: -36,7 +36,13; -507,6 +513,148 @@ def hc_boundary(; symbols: hc_boundary, HcMixes, __init__, materialize
+  - `python/sglang/srt/models/deepseek_v4_platform_stage.py` modified +33/-14 (47 lines); hunks: -21,11 +21,14; -695,18 +698,28 @@ def forward_hc_pre_from_prev_fused_boundary(; symbols: forward_hc_pre_from_prev_fused_boundary
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/deepseek_common/amd/deepseek_v4_fused_mhc.py
+@@ -36,7 +36,13 @@
++    from sglang.kernels.ops.quantization.mxfp8_amd_gfx95 import (
++        Fp8GridActivation,
++        Mxfp8Activation,
++    )
++        _ffn_norm_emits_mxfp8,
++        _mxfp8_consumer,
+diff -- python/sglang/srt/models/deepseek_v4_platform_stage.py
+@@ -21,11 +21,14 @@
++    can_use_mega_mhc,
++    mega_hc_boundary_input_norm,
++    mega_hc_boundary_post_attention_norm,
+@@ -695,18 +698,28 @@ def forward_hc_pre_from_prev_fused_boundary(
+-    residual, x, attn_coefficients = make_amd_hc_boundary(
+-        layer,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/deepseek_common/amd/deepseek_v4_fused_mhc.py` modified +148/-0; `python/sglang/srt/models/deepseek_v4_platform_stage.py` modified +33/-14
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/deepseek_common/amd/deepseek_v4_fused_mhc.py`, `python/sglang/srt/models/deepseek_v4_platform_stage.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #51268 - [Perf] [AMD] dsv41: Sparse attention on aiter opus for the V41_NEW KV layout (4/5)
+
+- 链接: https://github.com/sgl-project/sglang/pull/51268
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/layers/attention/deepseek_v4_backend_hip_radix.py`, `python/sglang/srt/mem_cache/deepseek_v4_memory_pool.py`, `python/sglang/srt/models/deepseek_common/amd/deepseek_v4_hip.py`, `python/sglang/srt/models/deepseek_v4.py`；关联提交 `eca8f5490d60`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+510/-14，可读 patch 673 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/deepseek_common/amd/deepseek_v4_hip.py` modified +29/-7 (36 lines); hunks: -14,6 +14,7; -117,6 +118,22 @@ def wq_b_unroped(attn, q) -> torch.Tensor:; symbols: wq_b_unroped, rope_q_in_attention, compute_q_b, skip_head_pad，涉及 `wq_b_unroped, rope_q_in_attention, compute_q_b`；`python/sglang/srt/layers/attention/deepseek_v4_backend_hip_radix.py` modified +25/-1 (26 lines); hunks: -56,6 +56,7; -101,6 +102,7; symbols: _forward_attention，涉及 `_forward_attention`；`python/sglang/srt/models/deepseek_v4.py` modified +15/-2 (17 lines); hunks: -2593,8 +2593,15 @@ def _forward_prepare(; -2914,6 +2921,7 @@ def forward(; symbols: _forward_prepare, forward，涉及 `_forward_prepare, forward`；`python/sglang/srt/mem_cache/deepseek_v4_memory_pool.py` modified +11/-3 (14 lines); hunks: -242,11 +242,19 @@ def select_dsv4_kv_layout() -> Tuple[KVLayout, Optional[st...; symbols: select_dsv4_kv_layout，涉及 `select_dsv4_kv_layout`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/deepseek_common/amd/deepseek_v4_hip.py` modified +29/-7 (36 lines); hunks: -14,6 +14,7; -117,6 +118,22 @@ def wq_b_unroped(attn, q) -> torch.Tensor:; symbols: wq_b_unroped, rope_q_in_attention, compute_q_b, skip_head_pad
+  - `python/sglang/srt/layers/attention/deepseek_v4_backend_hip_radix.py` modified +25/-1 (26 lines); hunks: -56,6 +56,7; -101,6 +102,7; symbols: _forward_attention
+  - `python/sglang/srt/models/deepseek_v4.py` modified +15/-2 (17 lines); hunks: -2593,8 +2593,15 @@ def _forward_prepare(; -2914,6 +2921,7 @@ def forward(; symbols: _forward_prepare, forward
+  - `python/sglang/srt/mem_cache/deepseek_v4_memory_pool.py` modified +11/-3 (14 lines); hunks: -242,11 +242,19 @@ def select_dsv4_kv_layout() -> Tuple[KVLayout, Optional[st...; symbols: select_dsv4_kv_layout
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/deepseek_common/amd/deepseek_v4_hip.py
+@@ -14,6 +14,7 @@
++    hip_kv_layout_interleaved,
+@@ -117,6 +118,22 @@ def wq_b_unroped(attn, q) -> torch.Tensor:
++def rope_q_in_attention(num_tokens: int, forward_batch) -> bool:
++    """Whether the query RoPE the K store launch would apply moves into the attention's q
++    MXFP8 quant instead (SGLANG_HIP_DSV41_Q_ROPE_QUANT): the V4.1 interleaved aiter_sparse
++    route, which takes q_rope_freqs, from MIN_TOKENS rows (below that the K launch ropes q
+diff -- python/sglang/srt/layers/attention/deepseek_v4_backend_hip_radix.py
+@@ -56,6 +56,7 @@
++from sglang.kernels.ops.attention.dsv4.q_rope_quant_hip import rope_q_inplace
+@@ -101,6 +102,7 @@
++    hip_kv_layout_interleaved,
+@@ -3318,10 +3320,13 @@ def _forward_attention(
++        q_rope_freqs: Optional[Tuple[torch.Tensor, torch.Tensor]] = None,
+-        to the last freqs_real.shape[-1] dims of every output head."""
+diff -- python/sglang/srt/models/deepseek_v4.py
+@@ -2593,8 +2593,15 @@ def _forward_prepare(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/deepseek_common/amd/deepseek_v4_hip.py` modified +29/-7; `python/sglang/srt/layers/attention/deepseek_v4_backend_hip_radix.py` modified +25/-1; `python/sglang/srt/models/deepseek_v4.py` modified +15/-2; `python/sglang/srt/mem_cache/deepseek_v4_memory_pool.py` modified +11/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/deepseek_common/amd/deepseek_v4_hip.py`, `python/sglang/srt/layers/attention/deepseek_v4_backend_hip_radix.py`, `python/sglang/srt/models/deepseek_v4.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #49563 - [Perf] [AMD] dsv4: Decoder tail graphs and any-context breakable prefill graph for V4.1 on HIP
+
+- 链接: https://github.com/sgl-project/sglang/pull/49563
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/layers/attention/deepseek_v4_backend_hip_radix.py`, `python/sglang/srt/models/deepseek_v4.py`, `python/sglang/srt/models/deepseek_v4_replay_tail.py`, `test/registered/attention/unittests/dsv4/test_dsv41_bcg_hip.py`, `test/registered/unit/layers/test_dsv41_hip_prefill_graph_tail.py`；关联提交 `f83de775b3c0`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+811/-55，可读 patch 1114 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/layers/test_dsv41_hip_prefill_graph_tail.py` added +426/-0 (426 lines); hunks: -0,0 +1,426; symbols: _backend, init_forward_metadata_prefill, _batches, batch，涉及 `_backend, init_forward_metadata_prefill, _batches`；`python/sglang/srt/layers/attention/deepseek_v4_backend_hip_radix.py` modified +272/-33 (305 lines); hunks: -163,9 +163,6 @@ def _pad_last_dim(x: T, multiples_of: int = PAGE_INDEX_ALIGN...; -719,6 +716,9 @@ class DSV4Metadata:; symbols: _pad_last_dim, DSV4Metadata, core_metadata, copy_，涉及 `_pad_last_dim, DSV4Metadata, core_metadata`；`python/sglang/srt/models/deepseek_v4_replay_tail.py` modified +99/-7 (106 lines); hunks: -62,16 +62,19; -129,13 +132,30 @@ def _flatten_state(state: HcState):; symbols: _flatten_state, rebuild, maybe_create，涉及 `_flatten_state, rebuild, maybe_create`；`python/sglang/srt/models/deepseek_v4.py` modified +3/-1 (4 lines); hunks: -2649,7 +2649,9 @@ def _forward_prepare(; symbols: _forward_prepare，涉及 `_forward_prepare`。
+- 代码 diff 细节:
+  - `test/registered/unit/layers/test_dsv41_hip_prefill_graph_tail.py` added +426/-0 (426 lines); hunks: -0,0 +1,426; symbols: _backend, init_forward_metadata_prefill, _batches, batch
+  - `python/sglang/srt/layers/attention/deepseek_v4_backend_hip_radix.py` modified +272/-33 (305 lines); hunks: -163,9 +163,6 @@ def _pad_last_dim(x: T, multiples_of: int = PAGE_INDEX_ALIGN...; -719,6 +716,9 @@ class DSV4Metadata:; symbols: _pad_last_dim, DSV4Metadata, core_metadata, copy_
+  - `python/sglang/srt/models/deepseek_v4_replay_tail.py` modified +99/-7 (106 lines); hunks: -62,16 +62,19; -129,13 +132,30 @@ def _flatten_state(state: HcState):; symbols: _flatten_state, rebuild, maybe_create
+  - `python/sglang/srt/models/deepseek_v4.py` modified +3/-1 (4 lines); hunks: -2649,7 +2649,9 @@ def _forward_prepare(; symbols: _forward_prepare
+  - `test/registered/attention/unittests/dsv4/test_dsv41_bcg_hip.py` modified +11/-14 (25 lines); hunks: -190,8 +190,12 @@ def attention(forward_batch):; -209,7 +213,7 @@ def attention(forward_batch):; symbols: attention
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/layers/test_dsv41_hip_prefill_graph_tail.py
+@@ -0,0 +1,426 @@
++"""Decoder SWA bounded replay inside the HIP breakable prefill CUDA graph: the
++late-layer tail block's persistent buffers, its padding rows, and the tail switch."""
++import unittest
++from types import SimpleNamespace
++from unittest.mock import MagicMock, patch
++import torch
+diff -- python/sglang/srt/layers/attention/deepseek_v4_backend_hip_radix.py
+@@ -163,9 +163,6 @@ def _pad_last_dim(x: T, multiples_of: int = PAGE_INDEX_ALIGNED_SIZE) -> T:
+-# DeepSeek-V4.1's prefill graph metadata width when the user sets no
+-# cuda_graph_config[prefill].max_seq_len; longer contexts run eager.
+-_PREFILL_GRAPH_DEFAULT_MAX_SEQ_LEN = 16 * 1024
+@@ -719,6 +716,9 @@ class DSV4Metadata:
++    # Captured with the late layers on a tail block (decoder SWA bounded replay
++    # inside the prefill CUDA graph); replay rebuilds the tail metadata iff set.
+diff -- python/sglang/srt/models/deepseek_v4_replay_tail.py
+@@ -62,16 +62,19 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/layers/test_dsv41_hip_prefill_graph_tail.py` added +426/-0; `test/registered/attention/unittests/dsv4/test_dsv41_bcg_hip.py` modified +11/-14
+  - runtime: `python/sglang/srt/layers/attention/deepseek_v4_backend_hip_radix.py` modified +272/-33; `python/sglang/srt/models/deepseek_v4_replay_tail.py` modified +99/-7; `python/sglang/srt/models/deepseek_v4.py` modified +3/-1
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/layers/test_dsv41_hip_prefill_graph_tail.py`, `test/registered/attention/unittests/dsv4/test_dsv41_bcg_hip.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #54322 - [Perf] [SM80] deepseek_v4: Fuse the indexer head scores into one kernel on SM80
+
+- 链接: https://github.com/sgl-project/sglang/pull/54322
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py`；关联提交 `11239168397e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+258/-1，可读 patch 309 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py` modified +9/-1 (10 lines); hunks: -11,7 +11,10; -23,6 +26,7; symbols: scores，涉及 `scores`。
+- 代码 diff 细节:
+  - `python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py` modified +9/-1 (10 lines); hunks: -11,7 +11,10; -23,6 +26,7; symbols: scores
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py
+@@ -11,7 +11,10 @@
+-from sglang.kernels.ops.attention.dsv4.index_score_reduce import reduce_head_scores
++from sglang.kernels.ops.attention.dsv4.index_score_reduce import (
++    fused_head_scores,
++    reduce_head_scores,
++)
+@@ -23,6 +26,7 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py` modified +9/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #56062 - [Doc] [NVIDIA] cookbook: Add Vera Rubin recipe for DeepSeek-V4.1-Flash-1017
+
+- 链接: https://github.com/sgl-project/sglang/pull/56062
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx`, `docs/scripts/tests/deepseek-v4_1-playground.test.mjs`, `docs/src/snippets/configs/deepseek-ai/deepseek-v4_1.jsx`；关联提交 `371a13af3d9b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+55/-5，可读 patch 105 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/deepseek-ai/deepseek-v4_1.jsx` modified +21/-3 (24 lines); hunks: -17,10 +17,10 @@ export const config = {; -70,11 +70,14 @@ export const config = {；`docs/scripts/tests/deepseek-v4_1-playground.test.mjs` modified +32/-0 (32 lines); hunks: -155,3 +155,35 @@ test("A5 Cookbook exposes only Python mode and has no A5 Do...；`docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx` modified +1/-1 (2 lines); hunks: -1,6 +1,6。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/deepseek-ai/deepseek-v4_1.jsx` modified +21/-3 (24 lines); hunks: -17,10 +17,10 @@ export const config = {; -70,11 +70,14 @@ export const config = {
+  - `docs/scripts/tests/deepseek-v4_1-playground.test.mjs` modified +32/-0 (32 lines); hunks: -155,3 +155,35 @@ test("A5 Cookbook exposes only Python mode and has no A5 Do...
+  - `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx` modified +1/-1 (2 lines); hunks: -1,6 +1,6
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/configs/deepseek-ai/deepseek-v4_1.jsx
+@@ -17,10 +17,10 @@ export const config = {
+-  supportedHardware: ["h200", "b200", "b300", "gb300", "mi355x", "rtxpro6000", "a3", "a5"],
++  supportedHardware: ["h200", "b200", "b300", "gb300", "vera-rubin", "mi355x", "rtxpro6000", "a3", "a5"],
+-  // RTX PRO 6000 (SM120, Blackwell workstation) is not in the shared catalog.
++    { id: "vera-rubin", label: "Vera Rubin", vram: "288GB", vendor: "rubin" },
+@@ -70,11 +70,14 @@ export const config = {
++    "vera-rubin": "nvcr.io/nvidia/sglang:26.11-py3",
+diff -- docs/scripts/tests/deepseek-v4_1-playground.test.mjs
+@@ -155,3 +155,35 @@ test("A5 Cookbook exposes only Python mode and has no A5 Docker recipe", () => {
++test("Vera Rubin recipe uses the Hugging Face checkpoint and model context default", () => {
++  const selection = { hw: "vera-rubin", variant: "flash-1017", quant: "fp4", strategy: "balanced", nodes: "single" };
++  const source = readFileSync(new URL("src/snippets/_deployment.jsx", root), "utf8");
++  const start = source.indexOf("// ==== COMMAND ENGINE ====");
++  const end = source.indexOf("// ==== end COMMAND ENGINE ====");
++  assert.ok(start >= 0 && end > start);
+diff -- docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx
+@@ -1,6 +1,6 @@
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/deepseek-ai/deepseek-v4_1.jsx` modified +21/-3; `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx` modified +1/-1
+  - tests: `docs/scripts/tests/deepseek-v4_1-playground.test.mjs` modified +32/-0
+- 验证与风险: 选中的变更文件包含测试 `docs/scripts/tests/deepseek-v4_1-playground.test.mjs`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #55088 - [Perf] [AMD] deepseek-v4.1: Default decoder SWA bounded replay on for PD prefill on ROCm
+
+- 链接: https://github.com/sgl-project/sglang/pull/55088
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx`, `python/sglang/srt/arg_groups/deepseek_v4_hook.py`；关联提交 `a7771e894d8b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+3/-3，可读 patch 20 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/arg_groups/deepseek_v4_hook.py` modified +2/-2 (4 lines); hunks: -468,8 +468,8 @@ def validate_deepseek_v41_features(server_args: ServerArgs)...; symbols: validate_deepseek_v41_features，涉及 `validate_deepseek_v41_features`；`docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx` modified +1/-1 (2 lines); hunks: -106,7 +106,7 @@ import { agentx } from "/src/snippets/agentx/deepseek-ai/dee...。
+- 代码 diff 细节:
+  - `python/sglang/srt/arg_groups/deepseek_v4_hook.py` modified +2/-2 (4 lines); hunks: -468,8 +468,8 @@ def validate_deepseek_v41_features(server_args: ServerArgs)...; symbols: validate_deepseek_v41_features
+  - `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx` modified +1/-1 (2 lines); hunks: -106,7 +106,7 @@ import { agentx } from "/src/snippets/agentx/deepseek-ai/dee...
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/arg_groups/deepseek_v4_hook.py
+@@ -468,8 +468,8 @@ def validate_deepseek_v41_features(server_args: ServerArgs) -> None:
+-        # Both PD roles run it on CUDA; PD on ROCm has not been run with it.
+-        and (cfg.disaggregation_mode == "null" or get_platform().is_cuda)
++        # Both PD roles run it on CUDA; ROCm PD decode has not been validated with it.
++        and (cfg.disaggregation_mode != "decode" or get_platform().is_cuda)
+diff -- docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx
+@@ -106,7 +106,7 @@ import { agentx } from "/src/snippets/agentx/deepseek-ai/deepseek-v4_1.jsx";
+-**SWA bounded replay.** Decoder SWA bounded replay runs the early layers over the whole extend and the late layers over only each request’s last 128 tokens, sharing late-layer KV
++**SWA bounded replay.** Decoder SWA bounded replay runs the early layers over the whole extend and the late layers over only each request’s last 128 tokens, sharing late-layer KV
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/arg_groups/deepseek_v4_hook.py` modified +2/-2
+  - docs: `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx` modified +1/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/arg_groups/deepseek_v4_hook.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #55257 - [Feat] [NPU] engram: Support host offload for DeepSeek-V4.1 INT8 tables
+
+- 链接: https://github.com/sgl-project/sglang/pull/55257
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/arg_groups/deepseek_v4_hook.py`；关联提交 `b3975ef8a920`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 15 个文件，+731/-119，可读 patch 1115 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/arg_groups/deepseek_v4_hook.py` modified +6/-2 (8 lines); hunks: -7,7 +7,6; -80,9 +79,14 @@ def _resolve_engram_config(server_args: ServerArgs) -> None:; symbols: _resolve_engram_config，涉及 `_resolve_engram_config`。
+- 代码 diff 细节:
+  - `python/sglang/srt/arg_groups/deepseek_v4_hook.py` modified +6/-2 (8 lines); hunks: -7,7 +7,6; -80,9 +79,14 @@ def _resolve_engram_config(server_args: ServerArgs) -> None:; symbols: _resolve_engram_config
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/arg_groups/deepseek_v4_hook.py
+@@ -7,7 +7,6 @@
+-    EngramPlacement,
+@@ -80,9 +79,14 @@ def _resolve_engram_config(server_args: ServerArgs) -> None:
++    if config.host_uva and (
++        cfg.load_format == "remote_instance"
++        or cfg.remote_instance_weight_loader_start_seed_via_transfer_engine
++    ):
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/arg_groups/deepseek_v4_hook.py` modified +6/-2
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/arg_groups/deepseek_v4_hook.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #54661 - [Doc] [Ascend] DeepSeek-V4.1: Update Mooncake PD tutorial and add HiCache setup
+
+- 链接: https://github.com/sgl-project/sglang/pull/54661
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_v4.1_flash.mdx`；关联提交 `6e79c062efa2`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+461/-9，可读 patch 510 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_v4.1_flash.mdx` modified +461/-9 (470 lines); hunks: -1,7 +1,7; -14,7 +14,7 @@ so image inputs are not enabled. For more model details, see the。
+- 代码 diff 细节:
+  - `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_v4.1_flash.mdx` modified +461/-9 (470 lines); hunks: -1,7 +1,7; -14,7 +14,7 @@ so image inputs are not enabled. For more model details, see the
+- 关键代码摘录:
+
+```diff
+diff -- docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_v4.1_flash.mdx
+@@ -1,7 +1,7 @@
+-  description: "Deploy DeepSeek-V4.1-Flash on Ascend A3 Series and 950PR/DT Series NPUs with SGLang using a unified, non-PD service."
++  description: "Deploy DeepSeek-V4.1-Flash on Ascend A3 Series and 950PR/DT Series NPUs with SGLang."
+@@ -14,7 +14,7 @@ so image inputs are not enabled. For more model details, see the
+-Prefill and decode run in one service; Prefill-Decode (PD) disaggregation is not configured.
++This guide includes a unified service setup and an optional Mooncake Prefill-Decode (PD) setup.
+@@ -119,6 +119,8 @@ docker exec -it "$NAME" bash
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_v4.1_flash.mdx` modified +461/-9
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_v4.1_flash.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #56967 - [Doc] [AMD] cookbook: Align DeepSeek-V4.1-Flash MI355X AgentX with InferenceX #5503
+
+- 链接: https://github.com/sgl-project/sglang/pull/56967
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx`, `docs/src/snippets/agentx/deepseek-ai/deepseek-v4_1-mi355x.jsx`；关联提交 `57ef52f8e435`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+570/-140，可读 patch 729 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/agentx/deepseek-ai/deepseek-v4_1-mi355x.jsx` added +566/-0 (566 lines); hunks: -0,0 +1,566；`docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx` modified +4/-140 (144 lines); hunks: -93,8 +93,9 @@ Agentic workloads, such as coding agents and other multi-turn,...; -229,148 +230,11 @@ To enable HiCache, open the **HiCache** card in the [Play...。
+- 代码 diff 细节:
+  - `docs/src/snippets/agentx/deepseek-ai/deepseek-v4_1-mi355x.jsx` added +566/-0 (566 lines); hunks: -0,0 +1,566
+  - `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx` modified +4/-140 (144 lines); hunks: -93,8 +93,9 @@ Agentic workloads, such as coding agents and other multi-turn,...; -229,148 +230,11 @@ To enable HiCache, open the **HiCache** card in the [Play...
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/agentx/deepseek-ai/deepseek-v4_1-mi355x.jsx
+@@ -0,0 +1,566 @@
++// Hand-maintained: MI355X AgentX launches of DeepSeek-V4.1-Flash (SGLang only), rendered with the
++// NVIDIA snapshot in one explorer. Same encoding as the generated agentx/ files (see _agentx.jsx).
++// The commands are SemiAnalysisAI/InferenceX#5503's MI355X recipe: TP2 c1-c32, TP4 c1-c16, DP2 c32-c64 and
++// DEP2 (HiCache) c128-c256, each point as srt-slurm resolves it, minus --served-model-name (the
++// model path) and the Python launcher variables.
++export const agentxMi355x = {
+diff -- docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx
+@@ -93,8 +93,9 @@ Agentic workloads, such as coding agents and other multi-turn, tool-using assist
++import { agentxMi355x } from "/src/snippets/agentx/deepseek-ai/deepseek-v4_1-mi355x.jsx";
+-<AgentX data={agentx} />
++<AgentX data={[agentx, agentxMi355x]} />
+@@ -229,148 +230,11 @@ To enable HiCache, open the **HiCache** card in the [Playground above](#playgrou
+-The card is not offered on MI355X: hierarchical cache has not been validated on ROCm for this model yet.
++The Playground card is not offered on MI355X: hierarchical cache has not been validated on ROCm for this model yet.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/agentx/deepseek-ai/deepseek-v4_1-mi355x.jsx` added +566/-0; `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx` modified +4/-140
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/agentx/deepseek-ai/deepseek-v4_1-mi355x.jsx`, `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #52593 - [Feat] models: Support Ling-3.2 VLM with native MTP and DSpark
+
+- 链接: https://github.com/sgl-project/sglang/pull/52593
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/arg_groups/model_overrides/deepseek_v4.py`, `test/registered/e2e/models/test_deepseek_v41_flash_gb300_dp2ep2.py`, `test/registered/unit/model_executor/runner/test_dsv41_draft_metadata_glue.py`；关联提交 `3051a62e879b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 70 个文件，+5174/-276，可读 patch 7360 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/model_executor/runner/test_dsv41_draft_metadata_glue.py` modified +2/-1 (3 lines); hunks: -70,13 +70,14 @@ def test_glued_refuses_a_new_constant_inside_a_capture(self):; symbols: test_glued_refuses_a_new_constant_inside_a_capture, TestGlueCaptureFailure, _run_through_capture, test_strict_raises，涉及 `test_glued_refuses_a_new_constant_inside_a_capture, TestGlueCaptureFailure, _run_through_capture`；`test/registered/e2e/models/test_deepseek_v41_flash_gb300_dp2ep2.py` modified +1/-1 (2 lines); hunks: -16,7 +16,7; symbols: TestDSV41FlashDP2EP2DSpark，涉及 `TestDSV41FlashDP2EP2DSpark`；`python/sglang/srt/arg_groups/model_overrides/deepseek_v4.py` modified +5/-0 (5 lines); hunks: -6,6 +6,7; -14,6 +15,10。
+- 代码 diff 细节:
+  - `test/registered/unit/model_executor/runner/test_dsv41_draft_metadata_glue.py` modified +2/-1 (3 lines); hunks: -70,13 +70,14 @@ def test_glued_refuses_a_new_constant_inside_a_capture(self):; symbols: test_glued_refuses_a_new_constant_inside_a_capture, TestGlueCaptureFailure, _run_through_capture, test_strict_raises
+  - `test/registered/e2e/models/test_deepseek_v41_flash_gb300_dp2ep2.py` modified +1/-1 (2 lines); hunks: -16,7 +16,7; symbols: TestDSV41FlashDP2EP2DSpark
+  - `python/sglang/srt/arg_groups/model_overrides/deepseek_v4.py` modified +5/-0 (5 lines); hunks: -6,6 +6,7; -14,6 +15,10
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/model_executor/runner/test_dsv41_draft_metadata_glue.py
+@@ -70,13 +70,14 @@ def test_glued_refuses_a_new_constant_inside_a_capture(self):
++        backend.requires_eager_metadata_for.return_value = False
+-                glue.run(backend, fb_view=None, key=1)
++                glue.run(backend, fb_view=SimpleNamespace(forward_mode=None), key=1)
+diff -- test/registered/e2e/models/test_deepseek_v41_flash_gb300_dp2ep2.py
+@@ -16,7 +16,7 @@
+-    DSPARK with DP attention does not support the DeepEP backend.
++    This recipe intentionally uses A2A none; CUDA DeepEP requires STATIC verify.
+diff -- python/sglang/srt/arg_groups/model_overrides/deepseek_v4.py
+@@ -6,6 +6,7 @@
++    register_dspark_dp_a2a_backends,
+@@ -14,6 +15,10 @@
++register_dspark_dp_a2a_backends(
++    "DeepseekV4ForCausalLM", ("none", "megamoe", "mori", "deepep")
++)
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/model_executor/runner/test_dsv41_draft_metadata_glue.py` modified +2/-1; `test/registered/e2e/models/test_deepseek_v41_flash_gb300_dp2ep2.py` modified +1/-1
+  - runtime: `python/sglang/srt/arg_groups/model_overrides/deepseek_v4.py` modified +5/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/model_executor/runner/test_dsv41_draft_metadata_glue.py`, `test/registered/e2e/models/test_deepseek_v41_flash_gb300_dp2ep2.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #52849 - [Feat] [NPU] DSpark: Enable DeepSeek V4.1 compact verify on Ascend A3 and A5
+
+- 链接: https://github.com/sgl-project/sglang/pull/52849
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/unit/npu/attention/test_npu_dsv41_low_ratio_backend.py`；关联提交 `69a52d5723f0`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+274/-97，可读 patch 740 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/npu/attention/test_npu_dsv41_low_ratio_backend.py` modified +92/-37 (129 lines); hunks: -155,11 +155,12 @@ def _replay_decode_rows(batch, live):; -727,11 +728,14 @@ def test_index_page_table_expands_to_the_index_pool_page(s...; symbols: _replay_decode_rows, test_index_page_table_expands_to_the_index_pool_page, TestGraphBuffers, test_init_allocates_stable_buffers_and_dispatch_tables，涉及 `_replay_decode_rows, test_index_page_table_expands_to_the_index_pool_page, TestGraphBuffers`；`python/sglang/srt/hardware_backend/npu/attention/ascend_dsv4_backend.py` modified +135/-53 (188 lines); hunks: -40,6 +40,7; -1959,7 +1960,41 @@ def keep(key: str, metadata: torch.Tensor) -> None:; symbols: keep, _dsv41_ragged_live_mask, _dsv41_live_row_mask, _dsv41_a3_query_tokens，涉及 `keep, _dsv41_ragged_live_mask, _dsv41_live_row_mask`；`python/sglang/kernels/ops/speculative/dspark/dspark_verify_window.py` modified +25/-0 (25 lines); hunks: -72,6 +72,31 @@ def triton(; symbols: triton，涉及 `triton`。
+- 代码 diff 细节:
+  - `test/registered/unit/npu/attention/test_npu_dsv41_low_ratio_backend.py` modified +92/-37 (129 lines); hunks: -155,11 +155,12 @@ def _replay_decode_rows(batch, live):; -727,11 +728,14 @@ def test_index_page_table_expands_to_the_index_pool_page(s...; symbols: _replay_decode_rows, test_index_page_table_expands_to_the_index_pool_page, TestGraphBuffers, test_init_allocates_stable_buffers_and_dispatch_tables
+  - `python/sglang/srt/hardware_backend/npu/attention/ascend_dsv4_backend.py` modified +135/-53 (188 lines); hunks: -40,6 +40,7; -1959,7 +1960,41 @@ def keep(key: str, metadata: torch.Tensor) -> None:; symbols: keep, _dsv41_ragged_live_mask, _dsv41_live_row_mask, _dsv41_a3_query_tokens
+  - `python/sglang/kernels/ops/speculative/dspark/dspark_verify_window.py` modified +25/-0 (25 lines); hunks: -72,6 +72,31 @@ def triton(; symbols: triton
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/npu/attention/test_npu_dsv41_low_ratio_backend.py
+@@ -155,11 +155,12 @@ def _replay_decode_rows(batch, live):
++        actual_seq_lengths_q_pa=torch.arange(len(live) + 1, dtype=torch.int32),
+-        metadata, bs=len(live), tokens_per_req=1, device="cpu"
++        metadata, bs=len(live), tokens_per_req=1, device="cpu", num_tokens=len(live)
+@@ -727,11 +728,14 @@ def test_index_page_table_expands_to_the_index_pool_page(self):
+-        metadata = SimpleNamespace(block_tables=torch.zeros((4, 2), dtype=torch.int32))
++        metadata = SimpleNamespace(
+diff -- python/sglang/srt/hardware_backend/npu/attention/ascend_dsv4_backend.py
+@@ -40,6 +40,7 @@
++    ragged_verify_token_rows,
+@@ -1959,7 +1960,41 @@ def keep(key: str, metadata: torch.Tensor) -> None:
++    def _dsv41_ragged_live_mask(
++        layout,
++        *,
++        num_tokens: int,
+diff -- python/sglang/kernels/ops/speculative/dspark/dspark_verify_window.py
+@@ -72,6 +72,31 @@ def triton(
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/npu/attention/test_npu_dsv41_low_ratio_backend.py` modified +92/-37
+  - runtime: `python/sglang/srt/hardware_backend/npu/attention/ascend_dsv4_backend.py` modified +135/-53; `python/sglang/kernels/ops/speculative/dspark/dspark_verify_window.py` modified +25/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/npu/attention/test_npu_dsv41_low_ratio_backend.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #56203 - [Test] deepseek-v4.1: Cover per-request SWA replay in the DP graph vote
+
+- 链接: https://github.com/sgl-project/sglang/pull/56203
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/unit/layers/test_dsv41_late_layer_tail_readers.py`；关联提交 `f707b83d49d6`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+7/-0，可读 patch 14 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/layers/test_dsv41_late_layer_tail_readers.py` modified +7/-0 (7 lines); hunks: -169,6 +169,13 @@ def test_folded_replay_rows_count_against_the_tail_block(se...; symbols: test_folded_replay_rows_count_against_the_tail_block, test_graph_vote_keeps_replay_with_its_request, TestTailReadersCheck, _check，涉及 `test_folded_replay_rows_count_against_the_tail_block, test_graph_vote_keeps_replay_with_its_request, TestTailReadersCheck`。
+- 代码 diff 细节:
+  - `test/registered/unit/layers/test_dsv41_late_layer_tail_readers.py` modified +7/-0 (7 lines); hunks: -169,6 +169,13 @@ def test_folded_replay_rows_count_against_the_tail_block(se...; symbols: test_folded_replay_rows_count_against_the_tail_block, test_graph_vote_keeps_replay_with_its_request, TestTailReadersCheck, _check
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/layers/test_dsv41_late_layer_tail_readers.py
+@@ -169,6 +169,13 @@ def test_folded_replay_rows_count_against_the_tail_block(self):
++    def test_graph_vote_keeps_replay_with_its_request(self):
++        # Only the first request needs its whole extend for prompt logprobs.
++        # Replay on the second request still leaves just one SWA window there.
++        batch = dict(starts=[0, 250], prefix=[1024, 1024])
++        self.assertTrue(self._both([250, 250], 384, resets=[False, True], **batch))
++        self.assertFalse(self._both([250, 250], 384, resets=[True, False], **batch))
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/layers/test_dsv41_late_layer_tail_readers.py` modified +7/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/layers/test_dsv41_late_layer_tail_readers.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #55930 - [Fix] deepseek-v4.1: Preserve parameter names after linking mHC layers
+
+- 链接: https://github.com/sgl-project/sglang/pull/55930
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/deepseek_v4_platform_stage.py`, `test/registered/unit/models/test_deepseek_v4_platform_dispatch.py`；关联提交 `ed5df8d80c95`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+41/-3，可读 patch 65 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_deepseek_v4_platform_dispatch.py` modified +33/-0 (33 lines); hunks: -9,7 +9,9; -111,5 +113,36 @@ def fail(**kwargs):; symbols: fail, _LinkedLayer, __init__, TestBindNext，涉及 `fail, _LinkedLayer, __init__`；`python/sglang/srt/models/deepseek_v4_platform_stage.py` modified +8/-3 (11 lines); hunks: -117,9 +117,14 @@ def __init__(self, *args, **kwargs):; symbols: __init__, bind_next, refresh_mhc_norm_weight_cache，涉及 `__init__, bind_next, refresh_mhc_norm_weight_cache`。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_deepseek_v4_platform_dispatch.py` modified +33/-0 (33 lines); hunks: -9,7 +9,9; -111,5 +113,36 @@ def fail(**kwargs):; symbols: fail, _LinkedLayer, __init__, TestBindNext
+  - `python/sglang/srt/models/deepseek_v4_platform_stage.py` modified +8/-3 (11 lines); hunks: -117,9 +117,14 @@ def __init__(self, *args, **kwargs):; symbols: __init__, bind_next, refresh_mhc_norm_weight_cache
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/models/test_deepseek_v4_platform_dispatch.py
+@@ -9,7 +9,9 @@
++from sglang.srt.models.deepseek_v4_platform_stage import NonCudaDecoderMixin
++from sglang.test.test_utils import CustomTestCase
+@@ -111,5 +113,36 @@ def fail(**kwargs):
++class _LinkedLayer(NonCudaDecoderMixin, torch.nn.Module):
++    def __init__(self):
++        super().__init__()
+diff -- python/sglang/srt/models/deepseek_v4_platform_stage.py
+@@ -117,9 +117,14 @@ def __init__(self, *args, **kwargs):
+-        self._next_layer = None
+-        if isinstance(next_layer, NonCudaDecoderMixin) and next_layer.engram is None:
+-            self._next_layer = next_layer
++        if (
++            not isinstance(next_layer, NonCudaDecoderMixin)
++            or next_layer.engram is not None
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_deepseek_v4_platform_dispatch.py` modified +33/-0
+  - runtime: `python/sglang/srt/models/deepseek_v4_platform_stage.py` modified +8/-3
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_deepseek_v4_platform_dispatch.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #49784 - [Fix] dsv4: Turn the V4.1 candidate scheme off when candidate_topk_blocks is 0
+
+- 链接: https://github.com/sgl-project/sglang/pull/49784
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py`, `test/registered/unit/layers/test_dsv41_candidate_blocks.py`, `test/registered/unit/npu/attention/test_npu_dsv41_low_ratio_backend.py`；关联提交 `dc4c38dbd2ff`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+93/-4，可读 patch 151 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/layers/test_dsv41_candidate_blocks.py` modified +50/-0 (50 lines); hunks: -1,11 +1,13; -84,6 +86,54 @@ def test_no_candidate_selects_nothing(self):; symbols: test_no_candidate_selects_nothing, candidate_roles, TestCandidateRoles, test_source_publishes_for_later_index_layers，涉及 `test_no_candidate_selects_nothing, candidate_roles, TestCandidateRoles`；`python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py` modified +8/-2 (10 lines); hunks: -222,8 +222,14 @@ def __init__(; symbols: __init__，涉及 `__init__`；`test/registered/unit/npu/attention/test_npu_dsv41_low_ratio_backend.py` modified +30/-0 (30 lines); hunks: -1938,6 +1938,36 @@ def test_qli_metadata_is_skipped_until_the_query_metadata...; symbols: test_qli_metadata_is_skipped_until_the_query_metadata_exists, test_zero_candidate_blocks_build_no_candidate_tables, _Mode，涉及 `test_qli_metadata_is_skipped_until_the_query_metadata_exists, test_zero_candidate_blocks_build_no_candidate_tables, _Mode`。
+- 代码 diff 细节:
+  - `test/registered/unit/layers/test_dsv41_candidate_blocks.py` modified +50/-0 (50 lines); hunks: -1,11 +1,13; -84,6 +86,54 @@ def test_no_candidate_selects_nothing(self):; symbols: test_no_candidate_selects_nothing, candidate_roles, TestCandidateRoles, test_source_publishes_for_later_index_layers
+  - `python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py` modified +8/-2 (10 lines); hunks: -222,8 +222,14 @@ def __init__(; symbols: __init__
+  - `test/registered/unit/npu/attention/test_npu_dsv41_low_ratio_backend.py` modified +30/-0 (30 lines); hunks: -1938,6 +1938,36 @@ def test_qli_metadata_is_skipped_until_the_query_metadata...; symbols: test_qli_metadata_is_skipped_until_the_query_metadata_exists, test_zero_candidate_blocks_build_no_candidate_tables, _Mode
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/layers/test_dsv41_candidate_blocks.py
+@@ -1,11 +1,13 @@
++from types import SimpleNamespace
++from sglang.srt.layers.attention.dsv4.dsv41_sparse import DeepseekV41Indexer
+@@ -84,6 +86,54 @@ def test_no_candidate_selects_nothing(self):
++def candidate_roles(candidate_topk_blocks: int) -> dict:
++    """(is_candidate_source, uses_candidates) of index layers 16, 20, 24 and 36."""
++    config = SimpleNamespace(
+diff -- python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py
+@@ -222,8 +222,14 @@ def __init__(
+-        self.is_candidate_source = layer_id == config.candidate_source_layer_id
+-        self.uses_candidates = 0 <= config.candidate_source_layer_id < layer_id
++        # No candidate blocks means no candidate scheme (make_candidate_indexer):
++        # a source would publish nothing and its consumers would select nothing,
++        # so every index layer takes the full top-k.
++        source = config.candidate_source_layer_id
+diff -- test/registered/unit/npu/attention/test_npu_dsv41_low_ratio_backend.py
+@@ -1938,6 +1938,36 @@ def test_qli_metadata_is_skipped_until_the_query_metadata_exists(self):
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/layers/test_dsv41_candidate_blocks.py` modified +50/-0; `test/registered/unit/npu/attention/test_npu_dsv41_low_ratio_backend.py` modified +30/-0
+  - runtime: `python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py` modified +8/-2
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/layers/test_dsv41_candidate_blocks.py`, `test/registered/unit/npu/attention/test_npu_dsv41_low_ratio_backend.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

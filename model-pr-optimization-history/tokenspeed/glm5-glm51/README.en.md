@@ -11,7 +11,7 @@
 | `python/tokenspeed/runtime/layers/attention/kv_cache/hybrid_glm53_flash.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
 | `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/glm53_flash.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
 | `python/tokenspeed/runtime/models/glm5.py` | [#348](https://github.com/lightseekorg/tokenspeed/pull/348), [#509](https://github.com/lightseekorg/tokenspeed/pull/509), [#528](https://github.com/lightseekorg/tokenspeed/pull/528), [#533](https://github.com/lightseekorg/tokenspeed/pull/533), [#554](https://github.com/lightseekorg/tokenspeed/pull/554), [#586](https://github.com/lightseekorg/tokenspeed/pull/586), [#590](https://github.com/lightseekorg/tokenspeed/pull/590), [#599](https://github.com/lightseekorg/tokenspeed/pull/599), [#835](https://github.com/lightseekorg/tokenspeed/pull/835), [#1240](https://github.com/lightseekorg/tokenspeed/pull/1240), [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1840](https://github.com/lightseekorg/tokenspeed/pull/1840), ... (18 total) |
-| `python/tokenspeed/runtime/models/glm53_flash.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1429](https://github.com/lightseekorg/tokenspeed/pull/1429), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997), [#3018](https://github.com/lightseekorg/tokenspeed/pull/3018), [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069), [#4094](https://github.com/lightseekorg/tokenspeed/pull/4094) |
+| `python/tokenspeed/runtime/models/glm53_flash.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1429](https://github.com/lightseekorg/tokenspeed/pull/1429), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997), [#3018](https://github.com/lightseekorg/tokenspeed/pull/3018), [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069), [#4094](https://github.com/lightseekorg/tokenspeed/pull/4094), [#4348](https://github.com/lightseekorg/tokenspeed/pull/4348), [#4349](https://github.com/lightseekorg/tokenspeed/pull/4349) |
 | `python/tokenspeed/runtime/models/glm53_flash_nextn.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774), [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069) |
 | `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#3018](https://github.com/lightseekorg/tokenspeed/pull/3018), [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069), [#4259](https://github.com/lightseekorg/tokenspeed/pull/4259) |
 | `test/agentic_benchmark/glm5.2/tokenspeed/agentic_bench.sh` | [#532](https://github.com/lightseekorg/tokenspeed/pull/532) |
@@ -30,17 +30,17 @@
 | `test/ci/eval/glm-5.3-flash-fp8-mtp-evalscope-aime26.yaml` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1581](https://github.com/lightseekorg/tokenspeed/pull/1581) |
 | `test/ci/eval/glm-5.3-flash-mxfp4-mtp-evalscope-aime26-amd.yaml` | [#4154](https://github.com/lightseekorg/tokenspeed/pull/4154) |
 | `test/ci/eval/glm-5.3-mxfp4-mtp-evalscope-gsm8k-amd.yaml` | [#4154](https://github.com/lightseekorg/tokenspeed/pull/4154) |
-| `test/runtime/models/test_glm53_flash_models.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1429](https://github.com/lightseekorg/tokenspeed/pull/1429), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774), [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069), [#4094](https://github.com/lightseekorg/tokenspeed/pull/4094), [#4345](https://github.com/lightseekorg/tokenspeed/pull/4345) |
+| `test/runtime/models/test_glm53_flash_models.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#1429](https://github.com/lightseekorg/tokenspeed/pull/1429), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774), [#4069](https://github.com/lightseekorg/tokenspeed/pull/4069), [#4094](https://github.com/lightseekorg/tokenspeed/pull/4094), [#4345](https://github.com/lightseekorg/tokenspeed/pull/4345), [#4348](https://github.com/lightseekorg/tokenspeed/pull/4348) |
 | `test/runtime/test_glm53_flash_cache_pool.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
 | `test/runtime/test_glm53_flash_cache_spec.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
 | `test/runtime/test_glm53_flash_config.py` | [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259), [#2774](https://github.com/lightseekorg/tokenspeed/pull/2774) |
 | `test/runtime/test_glm53_flash_indexer_wk_loading.py` | [#3018](https://github.com/lightseekorg/tokenspeed/pull/3018) |
 | `test/runtime/test_glm5_decode_prologue.py` | [#4094](https://github.com/lightseekorg/tokenspeed/pull/4094), [#4245](https://github.com/lightseekorg/tokenspeed/pull/4245) |
-| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md` | [#4123](https://github.com/lightseekorg/tokenspeed/pull/4123) |
-| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json` | [#4123](https://github.com/lightseekorg/tokenspeed/pull/4123) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md` | [#4123](https://github.com/lightseekorg/tokenspeed/pull/4123), [#4394](https://github.com/lightseekorg/tokenspeed/pull/4394) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json` | [#4123](https://github.com/lightseekorg/tokenspeed/pull/4123), [#4394](https://github.com/lightseekorg/tokenspeed/pull/4394) |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/gemm.json` | [#4123](https://github.com/lightseekorg/tokenspeed/pull/4123) |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/moe.json` | [#4123](https://github.com/lightseekorg/tokenspeed/pull/4123) |
-| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/dsa.json` | [#1721](https://github.com/lightseekorg/tokenspeed/pull/1721) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/dsa.json` | [#1721](https://github.com/lightseekorg/tokenspeed/pull/1721), [#4394](https://github.com/lightseekorg/tokenspeed/pull/4394) |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/gemm.json` | no retained PR matched this path |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/kda.json` | [#1721](https://github.com/lightseekorg/tokenspeed/pull/1721) |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/moe.json` | [#1723](https://github.com/lightseekorg/tokenspeed/pull/1723) |
@@ -48,10 +48,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [8573652c428e](https://github.com/lightseekorg/tokenspeed/commit/8573652c428e41d8c5c735fe502534092c20108c) on 2026-12-08
-- Git-traced PRs: 33
+- Git timeline checked through [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c) on 2026-12-12
+- Git-traced PRs: 36
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 33
+- Total PRs in this document: 36
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -92,6 +92,9 @@
 | 2026-12-05 | [#4245](https://github.com/lightseekorg/tokenspeed/pull/4245) | merged | perf(gfx950): faster GLM-5.3 DSA indexer decode and prefill | `python/tokenspeed/runtime/models/glm5.py`, `test/runtime/test_glm5_decode_prologue.py` |
 | 2026-12-06 | [#4259](https://github.com/lightseekorg/tokenspeed/pull/4259) | merged | perf(glm5): faster MTP draft step; fix the NextN draft embedding under TP | `python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py` |
 | 2026-12-08 | [#4345](https://github.com/lightseekorg/tokenspeed/pull/4345) | merged | perf(dsa): split GLM-5.3-Flash KPool selection over attention-TP ranks | `test/runtime/models/test_glm53_flash_models.py`, `python/tokenspeed/runtime/layers/attention/kpool.py`, `python/tokenspeed/runtime/layers/attention/backends/paged/dsa.py` |
+| 2026-12-08 | [#4349](https://github.com/lightseekorg/tokenspeed/pull/4349) | merged | perf(glm53-flash): capture more of the prefill forward in the graph | `python/tokenspeed/runtime/models/glm53_flash.py` |
+| 2026-12-08 | [#4348](https://github.com/lightseekorg/tokenspeed/pull/4348) | merged | perf(glm53-flash): fuse the decode mHC boundaries on gfx950 | `python/tokenspeed/runtime/models/glm53_flash.py`, `test/runtime/models/test_glm53_flash_models.py` |
+| 2026-12-08 | [#4394](https://github.com/lightseekorg/tokenspeed/pull/4394) | merged | ci(amd-kernel): Benchmark GLM-5.3 sparse prefill over overlapping selections | `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/dsa.json` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1101,6 +1104,106 @@ diff -- python/tokenspeed/runtime/models/glm_moe_dsa_nextn.py
 Every attention-TP rank previously repeated KPool selection over the whole index cache. Large prefills distribute rows and gather selected pool IDs; split decode combines scored candidates across ranks. Single-rank and small-prefill paths retain local selection. Compare global selections with the replicated oracle and include boundary shapes and ties.
 
 `_PREFILL_ROW_SPLIT_MIN_ROWS = 1024` · [Changed source: `python/tokenspeed/runtime/layers/attention/kpool.py`](https://github.com/lightseekorg/tokenspeed/blob/84d05a71a67bb6da43cef39655caddddddf1a7b2/python/tokenspeed/runtime/layers/attention/kpool.py) · [Full patch, 925 lines, 6 files, +757/−23](https://github.com/lightseekorg/tokenspeed/pull/4345/files)
+
+### PR #4349 - perf(glm53-flash): capture more of the prefill forward in the graph
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4349
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/glm53_flash.py`; associated commits `a78d90a5e452`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 22 files, +1318/-350, 2573 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/glm53_flash.py` modified +82/-32 (114 lines); hunks: -389,7 +389,7 @@ def embed_media(self, items: list[MultimodalDataItem]) -> to...; -673,8 +673,8 @@ def forward(; symbols: embed_media, Glm53FlashIndexerOutput, forward, _prepare_absorbed_mla_weights, touching `embed_media, Glm53FlashIndexerOutput, forward`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/glm53_flash.py` modified +82/-32 (114 lines); hunks: -389,7 +389,7 @@ def embed_media(self, items: list[MultimodalDataItem]) -> to...; -673,8 +673,8 @@ def forward(; symbols: embed_media, Glm53FlashIndexerOutput, forward, _prepare_absorbed_mla_weights
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm53_flash.py
+@@ -389,7 +389,7 @@ def embed_media(self, items: list[MultimodalDataItem]) -> torch.Tensor:
+-@dataclass
++@dataclass(frozen=True)
+@@ -673,8 +673,8 @@ def forward(
+-        if not ctx.forward_mode.is_decode():
+-            mixed_qkv = mixed_qkv.contiguous()
++        # The KDA backend reads q, k and v as strided views of the projection
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/glm53_flash.py` modified +82/-32
+- Risk and verification: Runtime changes concentrate in `python/tokenspeed/runtime/models/glm53_flash.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #4348 - perf(glm53-flash): fuse the decode mHC boundaries on gfx950
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4348
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/glm53_flash.py`, `test/runtime/models/test_glm53_flash_models.py`; associated commits `a292181981f8`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 23 files, +1507/-296, 2287 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/glm53_flash.py` modified +212/-46 (258 lines); hunks: -38,7 +38,11; -49,7 +53,13; symbols: forward, Glm53FlashIndexer, touching `forward, Glm53FlashIndexer`; `test/runtime/models/test_glm53_flash_models.py` modified +2/-0 (2 lines); hunks: -574,6 +574,8 @@ def sparse_attention(_positions, _q, _latent, _ctx, _slots,...; symbols: sparse_attention, touching `sparse_attention`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/glm53_flash.py` modified +212/-46 (258 lines); hunks: -38,7 +38,11; -49,7 +53,13; symbols: forward, Glm53FlashIndexer
+  - `test/runtime/models/test_glm53_flash_models.py` modified +2/-0 (2 lines); hunks: -574,6 +574,8 @@ def sparse_attention(_positions, _q, _latent, _ctx, _slots,...; symbols: sparse_attention
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/glm53_flash.py
+@@ -38,7 +38,11 @@
+-from tokenspeed_kernel.ops.residual import mhc_post, mhc_pre
++from tokenspeed_kernel.ops.residual import (
++    mhc_post,
++    mhc_pre,
++    try_mhc_pre_quantize_fp8,
++)
+diff -- test/runtime/models/test_glm53_flash_models.py
+@@ -574,6 +574,8 @@ def sparse_attention(_positions, _q, _latent, _ctx, _slots, out, **kwargs):
++            hidden_fp8=None,
++            out=None,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/glm53_flash.py` modified +212/-46
+  - tests: `test/runtime/models/test_glm53_flash_models.py` modified +2/-0
+- Risk and verification: The selected diff files include tests in `test/runtime/models/test_glm53_flash_models.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4394 - ci(amd-kernel): Benchmark GLM-5.3 sparse prefill over overlapping selections
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4394
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/dsa.json`; associated commits `ffa70194212e`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +550/-32, 771 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json` modified +98/-7 (105 lines); hunks: -84,35 +84,60; -124,7 +149,7; `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md` modified +25/-0 (25 lines); hunks: -25,6 +25,31 @@ the corpus's median turn of about 1,600 tokens. Decode contex...; `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/dsa.json` modified +10/-5 (15 lines); hunks: -165,7 +165,8; -186,7 +187,8; `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/README.md` modified +1/-1 (2 lines); hunks: -1582,7 +1582,7 @@ row), and walks the union of their selections in 128-key t....
+- Code diff details:
+  - `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json` modified +98/-7 (105 lines); hunks: -84,35 +84,60; -124,7 +149,7
+  - `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md` modified +25/-0 (25 lines); hunks: -25,6 +25,31 @@ the corpus's median turn of about 1,600 tokens. Decode contex...
+  - `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/dsa.json` modified +10/-5 (15 lines); hunks: -165,7 +165,8; -186,7 +187,8
+  - `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/README.md` modified +1/-1 (2 lines); hunks: -1582,7 +1582,7 @@ row), and walks the union of their selections in 128-key t...
+- Key code excerpts:
+
+```diff
+diff -- tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json
+@@ -84,35 +84,60 @@
+-      "comparison_epoch": 1,
++      "comparison_epoch": 2,
+-          "query_tokens_per_sequence": 8192
++          "query_tokens_per_sequence": 8192,
++          "selection": "overlapping"
+-        "max_regression_absolute_us": 50.0
+diff -- tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md
+@@ -25,6 +25,31 @@ the corpus's median turn of about 1,600 tokens. Decode contexts use the
++## Sparse prefill attention
++The `dsa_prefill` cases follow AgentX's prefill forwards at TP4 and TP8:
++cold 8192-token chunks (a first turn), extends of 2048 and 8192 tokens over a
++cached prefix (almost every turn extends one, and most prefill tokens run in
++full chunks), and appended turns of 64 and 256 tokens (about one forward in
++seven is under 512 tokens). The sparse cores read only the selected keys, so
+diff -- tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/dsa.json
+@@ -165,7 +165,8 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json` modified +98/-7; `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md` modified +25/-0; `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/dsa.json` modified +10/-5; `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/README.md` modified +1/-1
+- Risk and verification: Runtime changes concentrate in `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/dsa.json`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53/README.md`, `tokenspeed-kernel/benchmarks/amd/gfx950/glm53_flash/dsa.json`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

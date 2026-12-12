@@ -5,16 +5,16 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `tensorrt_llm/_torch/configs/laguna.py` | [#13559](https://github.com/NVIDIA/TensorRT-LLM/pull/13559) |
-| `tensorrt_llm/_torch/models/modeling_laguna.py` | [#13559](https://github.com/NVIDIA/TensorRT-LLM/pull/13559), [#14580](https://github.com/NVIDIA/TensorRT-LLM/pull/14580), [#15110](https://github.com/NVIDIA/TensorRT-LLM/pull/15110), [#15666](https://github.com/NVIDIA/TensorRT-LLM/pull/15666), [#16379](https://github.com/NVIDIA/TensorRT-LLM/pull/16379), [#17532](https://github.com/NVIDIA/TensorRT-LLM/pull/17532), [#17918](https://github.com/NVIDIA/TensorRT-LLM/pull/17918), [#17952](https://github.com/NVIDIA/TensorRT-LLM/pull/17952), [#17968](https://github.com/NVIDIA/TensorRT-LLM/pull/17968), [#18018](https://github.com/NVIDIA/TensorRT-LLM/pull/18018), [#20694](https://github.com/NVIDIA/TensorRT-LLM/pull/20694), [#20703](https://github.com/NVIDIA/TensorRT-LLM/pull/20703), ... (13 total) |
+| `tensorrt_llm/_torch/models/modeling_laguna.py` | [#13559](https://github.com/NVIDIA/TensorRT-LLM/pull/13559), [#14580](https://github.com/NVIDIA/TensorRT-LLM/pull/14580), [#15110](https://github.com/NVIDIA/TensorRT-LLM/pull/15110), [#15666](https://github.com/NVIDIA/TensorRT-LLM/pull/15666), [#16379](https://github.com/NVIDIA/TensorRT-LLM/pull/16379), [#17532](https://github.com/NVIDIA/TensorRT-LLM/pull/17532), [#17918](https://github.com/NVIDIA/TensorRT-LLM/pull/17918), [#17952](https://github.com/NVIDIA/TensorRT-LLM/pull/17952), [#17968](https://github.com/NVIDIA/TensorRT-LLM/pull/17968), [#18018](https://github.com/NVIDIA/TensorRT-LLM/pull/18018), [#20694](https://github.com/NVIDIA/TensorRT-LLM/pull/20694), [#20703](https://github.com/NVIDIA/TensorRT-LLM/pull/20703), ... (14 total) |
 | `tests/unittest/_torch/models/checkpoints/laguna/__init__.py` | [#17290](https://github.com/NVIDIA/TensorRT-LLM/pull/17290) |
 | `tests/unittest/_torch/models/checkpoints/laguna/test_laguna_weight_mapper.py` | [#15368](https://github.com/NVIDIA/TensorRT-LLM/pull/15368), [#17290](https://github.com/NVIDIA/TensorRT-LLM/pull/17290), [#17532](https://github.com/NVIDIA/TensorRT-LLM/pull/17532), [#17952](https://github.com/NVIDIA/TensorRT-LLM/pull/17952), [#18018](https://github.com/NVIDIA/TensorRT-LLM/pull/18018) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc) on 2026-12-08
-- Git-traced PRs: 15
+- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
+- Git-traced PRs: 16
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 15
+- Total PRs in this document: 16
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -37,6 +37,7 @@
 | 2026-10-23 | [#20741](https://github.com/NVIDIA/TensorRT-LLM/pull/20741) | merged | [TRTLLM-14960][refactor] Give the CUTLASS MoE implementations canonical identities | `tensorrt_llm/_torch/models/modeling_laguna.py` |
 | 2026-10-28 | [#20694](https://github.com/NVIDIA/TensorRT-LLM/pull/20694) | merged | [None][fix] Load compressed-tensors NVFP4 weights in MiniMax-M3 | `tensorrt_llm/_torch/models/modeling_laguna.py` |
 | 2026-11-06 | [#20703](https://github.com/NVIDIA/TensorRT-LLM/pull/20703) | merged | [TRTLLM-16725][refactor] BREAKING: Use a string enum for checkpoint formats and simplify checkpoint I/O helpers | `tensorrt_llm/_torch/models/modeling_laguna.py` |
+| 2026-12-09 | [#22635](https://github.com/NVIDIA/TensorRT-LLM/pull/22635) | merged | [TRTLLM-18000][feat] Accept precomputed prompt_embeds on the PyTorch backend | `tensorrt_llm/_torch/models/modeling_laguna.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -475,6 +476,28 @@ diff -- tensorrt_llm/_torch/models/modeling_laguna.py
 
 - Extracted files (not manually reviewed):
   - runtime: `tensorrt_llm/_torch/models/modeling_laguna.py` modified +3/-2
+- Risk and verification: Runtime changes concentrate in `tensorrt_llm/_torch/models/modeling_laguna.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #22635 - [TRTLLM-18000][feat] Accept precomputed prompt_embeds on the PyTorch backend
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/22635
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_laguna.py`; associated commits `e64b2cf2ce54`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 95 files, +3671/-114, 5051 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/models/modeling_laguna.py` modified +2/-0 (2 lines); hunks: -602,6 +602,8 @@ def forward(; symbols: forward, LagunaForCausalLM, __init__, touching `forward, LagunaForCausalLM, __init__`.
+- Code diff details:
+  - `tensorrt_llm/_torch/models/modeling_laguna.py` modified +2/-0 (2 lines); hunks: -602,6 +602,8 @@ def forward(; symbols: forward, LagunaForCausalLM, __init__
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_laguna.py
+@@ -602,6 +602,8 @@ def forward(
++    supports_prompt_embeds = True
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/models/modeling_laguna.py` modified +2/-0
 - Risk and verification: Runtime changes concentrate in `tensorrt_llm/_torch/models/modeling_laguna.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes

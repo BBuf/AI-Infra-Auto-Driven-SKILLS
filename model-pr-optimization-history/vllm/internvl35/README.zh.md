@@ -5,19 +5,19 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `recipes/models/OpenGVLab/InternVL3_5-8B.yaml` | 未匹配到收录的 PR |
-| `tests/models/multimodal/generation_ppl_test/test_internvl.py` | [#71335](https://github.com/vllm-project/vllm/pull/71335) |
+| `tests/models/multimodal/generation_ppl_test/test_internvl.py` | [#71335](https://github.com/vllm-project/vllm/pull/71335), [#72703](https://github.com/vllm-project/vllm/pull/72703) |
 | `tests/models/multimodal/pooling/test_intern_vit.py` | 未匹配到收录的 PR |
-| `tests/models/multimodal/processing/test_internvl.py` | [#12553](https://github.com/vllm-project/vllm/pull/12553), [#37260](https://github.com/vllm-project/vllm/pull/37260), [#68076](https://github.com/vllm-project/vllm/pull/68076), [#71335](https://github.com/vllm-project/vllm/pull/71335) |
-| `vllm/model_executor/models/intern_vit.py` | [#6514](https://github.com/vllm-project/vllm/pull/6514), [#7067](https://github.com/vllm-project/vllm/pull/7067), [#9528](https://github.com/vllm-project/vllm/pull/9528), [#23909](https://github.com/vllm-project/vllm/pull/23909), [#38049](https://github.com/vllm-project/vllm/pull/38049) |
-| `vllm/model_executor/models/internvl.py` | [#6514](https://github.com/vllm-project/vllm/pull/6514), [#7067](https://github.com/vllm-project/vllm/pull/7067), [#7164](https://github.com/vllm-project/vllm/pull/7164), [#7860](https://github.com/vllm-project/vllm/pull/7860), [#8201](https://github.com/vllm-project/vllm/pull/8201), [#8250](https://github.com/vllm-project/vllm/pull/8250), [#8299](https://github.com/vllm-project/vllm/pull/8299), [#8375](https://github.com/vllm-project/vllm/pull/8375), [#8614](https://github.com/vllm-project/vllm/pull/8614), [#8946](https://github.com/vllm-project/vllm/pull/8946), [#9351](https://github.com/vllm-project/vllm/pull/9351), [#9528](https://github.com/vllm-project/vllm/pull/9528), ... (32 total) |
-| `vllm/transformers_utils/processors/internvl.py` | [#37260](https://github.com/vllm-project/vllm/pull/37260), [#37324](https://github.com/vllm-project/vllm/pull/37324), [#71335](https://github.com/vllm-project/vllm/pull/71335) |
+| `tests/models/multimodal/processing/test_internvl.py` | [#68076](https://github.com/vllm-project/vllm/pull/68076), [#71335](https://github.com/vllm-project/vllm/pull/71335) |
+| `vllm/model_executor/models/intern_vit.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/internvl.py` | [#68076](https://github.com/vllm-project/vllm/pull/68076), [#71335](https://github.com/vllm-project/vllm/pull/71335) |
+| `vllm/transformers_utils/processors/internvl.py` | [#71335](https://github.com/vllm-project/vllm/pull/71335), [#72703](https://github.com/vllm-project/vllm/pull/72703) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 33
-- 原文档显式引用补充 PR 数: 7
-- 当前文档总 PR 数: 40
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 3
+- 原文档显式引用补充 PR 数: 38
+- 当前文档总 PR 数: 41
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -65,6 +65,7 @@
 | 2026-09-08 | [#55779](https://github.com/vllm-project/vllm/pull/55779) | merged | [Bugfix][InternVL] Stop the video parser consuming image_embeds | `vllm/model_executor/models/internvl.py` |
 | 2026-11-17 | [#68076](https://github.com/vllm-project/vllm/pull/68076) | merged | [Bugfix][Multimodal] Don't forward image crop kwargs to the InternVL video processor | `vllm/model_executor/models/internvl.py`, `tests/models/multimodal/processing/test_internvl.py` |
 | 2026-12-04 | [#71335](https://github.com/vllm-project/vllm/pull/71335) | merged | [MM] Support mm_device_do_normalize for InternVL | `tests/models/multimodal/generation_ppl_test/test_internvl.py`, `tests/models/multimodal/processing/test_internvl.py`, `vllm/model_executor/models/internvl.py` |
+| 2026-12-10 | [#72703](https://github.com/vllm-project/vllm/pull/72703) | merged | [MM] Support mm_device_do_normalize for the InternVL family | `tests/models/multimodal/generation_ppl_test/test_internvl.py`, `vllm/transformers_utils/processors/internvl.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1374,6 +1375,43 @@ diff -- vllm/model_executor/models/internvl.py
   - tests: `tests/models/multimodal/generation_ppl_test/test_internvl.py` added +54/-0; `tests/models/multimodal/processing/test_internvl.py` modified +44/-0
   - runtime: `vllm/model_executor/models/internvl.py` modified +28/-3; `vllm/transformers_utils/processors/internvl.py` modified +21/-5
 - 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/generation_ppl_test/test_internvl.py`, `tests/models/multimodal/processing/test_internvl.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #72703 - [MM] Support mm_device_do_normalize for the InternVL family
+
+- 链接: https://github.com/vllm-project/vllm/pull/72703
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/generation_ppl_test/test_internvl.py`, `vllm/transformers_utils/processors/internvl.py`；关联提交 `f1e010219a6e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 10 个文件，+116/-16，可读 patch 404 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/multimodal/generation_ppl_test/test_internvl.py` modified +28/-0 (28 lines); hunks: -10,12 +10,40；`vllm/transformers_utils/processors/internvl.py` modified +21/-4 (25 lines); hunks: -30,16 +30,20; -183,10 +187,17 @@ def image_to_pixel_values_internvl(; symbols: build_transform, image_to_pixel_values_internvl, __init__，涉及 `build_transform, image_to_pixel_values_internvl, __init__`。
+- 代码 diff 细节:
+  - `tests/models/multimodal/generation_ppl_test/test_internvl.py` modified +28/-0 (28 lines); hunks: -10,12 +10,40
+  - `vllm/transformers_utils/processors/internvl.py` modified +21/-4 (25 lines); hunks: -30,16 +30,20; -183,10 +187,17 @@ def image_to_pixel_values_internvl(; symbols: build_transform, image_to_pixel_values_internvl, __init__
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/multimodal/generation_ppl_test/test_internvl.py
+@@ -10,12 +10,40 @@
++# The other checkpoints need remote code that Transformers cannot load, so their
++# prompts come from the tokenizer, and hf_ppl from the remote-code model on the
++# inputs vLLM processes. <img> and </img> are image layout tokens.
++    GenerateModelInfo(
++        "h2oai/h2ovl-mississippi-800m",
++        trust_remote_code=True,
+diff -- vllm/transformers_utils/processors/internvl.py
+@@ -30,16 +30,20 @@
+-def build_transform(input_size: int, do_normalize: bool = True):
+-    MEAN, STD = IMAGENET_MEAN, IMAGENET_STD
++def build_transform(
++    input_size: int,
++    do_normalize: bool = True,
++    image_mean: tuple[float, float, float] = IMAGENET_MEAN,
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/multimodal/generation_ppl_test/test_internvl.py` modified +28/-0
+  - runtime: `vllm/transformers_utils/processors/internvl.py` modified +21/-4
+- 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/generation_ppl_test/test_internvl.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

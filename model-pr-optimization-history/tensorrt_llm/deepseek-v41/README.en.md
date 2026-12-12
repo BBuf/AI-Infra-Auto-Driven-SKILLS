@@ -37,34 +37,28 @@ The upstream SM100 test for a 4608 × 5120 weight records JIT cache misses, exec
 | --- | --- |
 | `tensorrt_llm/_torch/configs/deepseek_v41.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22414](https://github.com/NVIDIA/TensorRT-LLM/pull/22414), [#22866](https://github.com/NVIDIA/TensorRT-LLM/pull/22866) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/a2a_experts.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/common.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/engram_hash.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/__init__.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/__init__.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/attention.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/core.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/megamoe.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/weights.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/__init__.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/attention.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/core.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/weights.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/modeling.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/a2a_experts.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/attention.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/megamoe.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/modeling.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/attention/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/attention/csa2_gen_fmha.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/attention/csa2_rms_norm_mxfp8.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/engram/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/engram/engram_adp_exchange.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/cute_dsl_megamoe_nvfp4.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_expert_slots.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_pack_experts.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_placement.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_shared_expert.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_stage_inputs.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_workspace.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/residual/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/residual/hc_collapse.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/residual/hc_lagged_coefficients.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/weights.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/attention.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500), [#23592](https://github.com/NVIDIA/TensorRT-LLM/pull/23592) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/megamoe.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/modeling.py` | [#22291](https://github.com/NVIDIA/TensorRT-LLM/pull/22291), [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/weights.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/attention.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/modeling.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/attention.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23592](https://github.com/NVIDIA/TensorRT-LLM/pull/23592) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/modeling.py` | [#22291](https://github.com/NVIDIA/TensorRT-LLM/pull/22291), [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/attention/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/attention/csa2_compress_decode.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
@@ -73,25 +67,14 @@ The upstream SM100 test for a 4608 × 5120 weight records JIT cache misses, exec
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/moe/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/moe/cute_dsl_moe_nvfp4.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/prefill_graphs.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/weights.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/weights.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/attention.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/modeling.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/attention/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/attention/csa2_logits_schedule.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/attention/csa2_q_norm.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/attention/csa2_staged_context.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/engram/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/engram/engram_ll_allgather.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/engram/engram_ll_allgather_pair.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/moe/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/moe/dsv4_route_tables.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/ops/moe/shared_expert_lowm.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/weights.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/image_input.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/limits.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/loaders.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/attention.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/modeling.py` | [#22291](https://github.com/NVIDIA/TensorRT-LLM/pull/22291), [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/weights.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/image_input.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/limits.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/loaders.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/activation/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/activation/clamped_swiglu.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
@@ -101,28 +84,45 @@ The upstream SM100 test for a 4608 × 5120 weight records JIT cache misses, exec
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_compress.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_compressor.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_consumer_schedule.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_decoder_replay.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_decoder_replay.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_gen_fmha.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_indexer.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_indexer_candidates.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_indexer_decode.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_indexer_descriptors.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_indexer_packed.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_indexer_split_row.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_logits_schedule.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_mxfp8_linear.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_o_projection.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_pack_rows.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_query_gemm_rope.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_q_norm.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_query_gemm_rope.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23592](https://github.com/NVIDIA/TensorRT-LLM/pull/23592) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_remote_tail.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_rms_norm_mxfp8.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_rope.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_rows_io.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_shared_stage.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| ... | 163 more files omitted from table; all were used for git tracing. |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_sparse_attn.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_sparse_context.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_sparse_decode.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_staged_context.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_store_rows.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_swa_slots.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/comm/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/comm/engine_comm.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/embedding/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/embedding/token_embedding.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/engram/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/engram/engram_adp_exchange.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| ... | 191 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc) on 2026-12-08
-- Git-traced PRs: 41
+- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
+- Git-traced PRs: 52
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 41
+- Total PRs in this document: 52
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -171,6 +171,17 @@ The upstream SM100 test for a 4608 × 5120 weight records JIT cache misses, exec
 | 2026-12-05 | [#23330](https://github.com/NVIDIA/TensorRT-LLM/pull/23330) | merged | [https://nvbugs/7191627][fix] Restrict CuteDSL NVFP4 FC1 output zeroing to dense all-to-all layouts | `tests/unittest/_torch/moe/test_deepseek_v41_shared_moe.py`, `tensorrt_llm/_torch/moe/fused_moe/cutedsl/grouped_gemm/nvfp4.py`, `tensorrt_llm/_torch/moe/fused_moe/communication/deep_ep.py` |
 | 2026-12-07 | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) | merged | [TRTLLM-18168][feat] DeepSeek-V4.1: Flash NVFP4 modeling_v2 targets | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/modeling.py` |
 | 2026-12-07 | [#22971](https://github.com/NVIDIA/TensorRT-LLM/pull/22971) | merged | [TRTLLM-18337][test] Add multi-node DeepSeek V4.1 Flash stress coverage | `tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml`, `tests/integration/defs/deepseek_v41_gsm8k.py` |
+| 2026-12-08 | [#22291](https://github.com/NVIDIA/TensorRT-LLM/pull/22291) | merged | [None][feat] Refuse modeling_v2 step targets for engine features they do not declare | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_fp8__sm_10x__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/modeling.py` |
+| 2026-12-08 | [#23187](https://github.com/NVIDIA/TensorRT-LLM/pull/23187) | merged | [None][perf] mHC: fuse lossless MoeSharedAdd and BF16 MoeCombinePlane into post-collapse norm | `tensorrt_llm/_torch/models/modeling_deepseekv41.py` |
+| 2026-12-09 | [#23592](https://github.com/NVIDIA/TensorRT-LLM/pull/23592) | merged | [https://nvbugs/7125228][fix] Prewarm CSA2 query_gemm_rope and FP8 fixup kernels during decoder warmup | `tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/test_modeling_v2_dep2_attention_layer.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/test_modeling_v2_dep_attention.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/attention.py` |
+| 2026-12-09 | [#23296](https://github.com/NVIDIA/TensorRT-LLM/pull/23296) | merged | [None][perf] SM103 mHC/Norm: integrate deduplicated 256-bit Q-Norm 80T, TopkReduce, mHC Coef and Cluster PostCollapseNorm | `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py` |
+| 2026-12-10 | [#23124](https://github.com/NVIDIA/TensorRT-LLM/pull/23124) | merged | [None][perf] Shorten decode CUDA graph capture at startup | `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/residual/test_modeling_v2_hc_boundary.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/residual/hc_mega_boundary.py`, `tensorrt_llm/_torch/models/modeling_deepseekv41.py` |
+| 2026-12-10 | [#23591](https://github.com/NVIDIA/TensorRT-LLM/pull/23591) | merged | [TRTLLM-18601][fix] Fix GB300 post-merge MPI root launch and _precision import in DeepSeek-V4.1 tests | `tests/unittest/_torch/modeling_v2/models/deepseek_v41/test_modeling_v2_deepseek_v41_launch.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/moe/_moe_a2a_op_matrix.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_placement_invariance.py` |
+| 2026-12-10 | [#23481](https://github.com/NVIDIA/TensorRT-LLM/pull/23481) | merged | [TRTLLM-18336][test] Add GLM-5.3-Flash multinode stress coverage | `tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml` |
+| 2026-12-10 | [#22371](https://github.com/NVIDIA/TensorRT-LLM/pull/22371) | merged | [TRTLLM-16622][perf] DeepSeek-V4.1: DSpark draft with a vocabulary-split head, stage-0 token table, Markov chain and draft MoE | `tensorrt_llm/_torch/models/modeling_dspark_v41.py`, `tests/unittest/_torch/speculative/hw_agnostic/test_dspark_v41.py`, `tensorrt_llm/_torch/speculative/dspark_v41.py` |
+| 2026-12-10 | [#23299](https://github.com/NVIDIA/TensorRT-LLM/pull/23299) | merged | [None][perf] Blackwell MoE: integrate SM103 Low-M tcgen05 FC1/FC2 kernels and M-way parallel Split-K route-quant | `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tests/unittest/_torch/moe/test_deepseek_v41_shared_moe.py` |
+| 2026-12-11 | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) | merged | [TRTLLM-18168][feat] DeepSeek-V4.1 modeling_v2: multimodal, bounded replay on generation, and default target | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/core.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/core.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/attention.py` |
+| 2026-12-11 | [#23635](https://github.com/NVIDIA/TensorRT-LLM/pull/23635) | merged | [TRTLLM-18344][test] Add Muse Spark Open two-node stress coverage | `tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1593,6 +1604,405 @@ AIPerf attempts 50,000 requests at concurrency 512, with 8,192 input tokens, mea
 ```
 
 An export dominated by cancellations can show a low error rate while doing very little successful decoding. The landed CPU tests reject that case and count metadata-marked cancellations separately. After the load, the live workers must still answer GSM8K. The acceptance gate divides total completion tokens by total reconstructed iterations and requires at least 3.0. In the PR author's earlier build `16e5ae851b`, 44,900 requests completed and 5,100 were cancelled. The authors identify that run as predating DSpark on both roles. A result for the merged configuration requires a fresh two-node run. [Coverage and post-stress caller](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tests/integration/defs/stress_test/disaggregated/test_multinode.py#L395-L464) · [Acceptance calculation](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tests/integration/defs/deepseek_v41_gsm8k.py#L183-L222) · [CPU regression tests](https://github.com/NVIDIA/TensorRT-LLM/blob/ac7dba0aa5d926856e19a5d4416b4c116486420f/tests/unittest/others/test_multinode_stress_gates.py)
+
+### PR #22291 - [None][feat] Refuse modeling_v2 step targets for engine features they do not declare
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/22291
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/modeling.py`; associated commits `ec2bca8d523b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 43 files, +1427/-130, 2549 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/modeling.py` modified +24/-14 (38 lines); hunks: -155,6 +155,7; -433,6 +434,7; symbols: _PrefillStep, _prefill_cuda_graph_supported, PrefillTarget, mtp_forward, touching `_PrefillStep, _prefill_cuda_graph_supported, PrefillTarget`; `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_fp8__sm_10x__default/modeling.py` modified +24/-13 (37 lines); hunks: -104,6 +104,7; -256,6 +257,7; symbols: _PrefillStep, _prefill_cuda_graph_supported, PrefillTarget, _on_decode_stream, touching `_PrefillStep, _prefill_cuda_graph_supported, PrefillTarget`; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/modeling.py` modified +14/-4 (18 lines); hunks: -77,6 +77,7; -1674,6 +1675,15 @@ def _context_spans(step: "_Step", attn_metadata) -> list:; symbols: _context_spans, _static_eplb, PrefillTarget, forward, touching `_context_spans, _static_eplb, PrefillTarget`; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/modeling.py` modified +17/-0 (17 lines); hunks: -64,6 +64,7; -150,6 +151,7; symbols: _Step, _breakable_prefill_cuda_graph, PrefillTarget, forward, touching `_Step, _breakable_prefill_cuda_graph, PrefillTarget`.
+- Code diff details:
+  - `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/modeling.py` modified +24/-14 (38 lines); hunks: -155,6 +155,7; -433,6 +434,7; symbols: _PrefillStep, _prefill_cuda_graph_supported, PrefillTarget, mtp_forward
+  - `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_fp8__sm_10x__default/modeling.py` modified +24/-13 (37 lines); hunks: -104,6 +104,7; -256,6 +257,7; symbols: _PrefillStep, _prefill_cuda_graph_supported, PrefillTarget, _on_decode_stream
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/modeling.py` modified +14/-4 (18 lines); hunks: -77,6 +77,7; -1674,6 +1675,15 @@ def _context_spans(step: "_Step", attn_metadata) -> list:; symbols: _context_spans, _static_eplb, PrefillTarget, forward
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/modeling.py` modified +17/-0 (17 lines); hunks: -64,6 +64,7; -150,6 +151,7; symbols: _Step, _breakable_prefill_cuda_graph, PrefillTarget, forward
+  - `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/modeling.py` modified +16/-0 (16 lines); hunks: -12,14 +12,22; -46,6 +54,12 @@ def forward(; symbols: _breakable_prefill_cuda_graph, PrefillTarget, forward, _decode_left_uncompiled
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/modeling.py
+@@ -155,6 +155,7 @@
++from tensorrt_llm._torch.modeling_v2._features import PrefillCudaGraph
+@@ -433,6 +434,7 @@
++from tensorrt_llm.llmapi.llm_args import PrefillCudaGraphBackend
+@@ -3826,6 +3828,18 @@ class _PrefillStep(NamedTuple):
++def _prefill_cuda_graph_supported(feature: PrefillCudaGraph) -> bool:
++    """The breakable prefill graph under attention TP.
+diff -- tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_fp8__sm_10x__default/modeling.py
+@@ -104,6 +104,7 @@
++from tensorrt_llm._torch.modeling_v2._features import PrefillCudaGraph
+@@ -256,6 +257,7 @@
++from tensorrt_llm.llmapi.llm_args import PrefillCudaGraphBackend
+@@ -4163,6 +4165,18 @@ class _PrefillStep(NamedTuple):
++def _prefill_cuda_graph_supported(feature: PrefillCudaGraph) -> bool:
++    """The breakable prefill graph under attention TP.
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/modeling.py
+@@ -77,6 +77,7 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/modeling.py` modified +24/-14; `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_fp8__sm_10x__default/modeling.py` modified +24/-13; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/modeling.py` modified +14/-4; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/modeling.py` modified +17/-0; `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/modeling.py` modified +16/-0; `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_107__tp2/modeling.py` modified +16/-0
+- Risk and verification: Runtime changes concentrate in `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_fp8__sm_10x__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/modeling.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #23187 - [None][perf] mHC: fuse lossless MoeSharedAdd and BF16 MoeCombinePlane into post-collapse norm
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23187
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_deepseekv41.py`; associated commits `b85fe6dd3bfc`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 11 files, +1864/-73, 2439 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +31/-0 (31 lines); hunks: -69,6 +69,8; -1156,6 +1158,10 @@ def __init__(self, *args, **kwargs):; symbols: __init__, forward, post_load_weights, touching `__init__, forward, post_load_weights`.
+- Code diff details:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +31/-0 (31 lines); hunks: -69,6 +69,8; -1156,6 +1158,10 @@ def __init__(self, *args, **kwargs):; symbols: __init__, forward, post_load_weights
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -69,6 +69,8 @@
++    MoeCombinePlane,
++    MoeSharedAdd,
+@@ -1156,6 +1158,10 @@ def __init__(self, *args, **kwargs):
++        # Whether the immediate consumer of this layer's deferred MoE output can fold a
++        # lossless MoeCombinePlane / MoeSharedAdd directly into its split boundary.
++        self._v41_next_consumes_folded_moe = False
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +31/-0
+- Risk and verification: Runtime changes concentrate in `tensorrt_llm/_torch/models/modeling_deepseekv41.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #23592 - [https://nvbugs/7125228][fix] Prewarm CSA2 query_gemm_rope and FP8 fixup kernels during decoder warmup
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23592
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/attention.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/attention.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_query_gemm_rope.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/test_modeling_v2_dep_attention.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/test_modeling_v2_dep2_attention_layer.py`; associated commits `3ed35a44490c`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +424/-40, 587 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/test_modeling_v2_dep2_attention_layer.py` modified +66/-0 (66 lines); hunks: -486,3 +486,69 @@ def inputs(seed):; symbols: inputs, test_query_gemm_rope_prewarm_avoids_non_shared_compile, spy_cute_compile, run_decode_prewarm, touching `inputs, test_query_gemm_rope_prewarm_avoids_non_shared_compile, spy_cute_compile`; `tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/test_modeling_v2_dep_attention.py` modified +61/-0 (61 lines); hunks: -462,3 +462,64 @@ def inputs(seed):; symbols: inputs, test_query_gemm_rope_prewarm_avoids_mixed_compile, spy_cute_compile, run_decode_prewarm, touching `inputs, test_query_gemm_rope_prewarm_avoids_mixed_compile, spy_cute_compile`; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/attention.py` modified +11/-0 (11 lines); hunks: -67,6 +67,7; -703,6 +704,16 @@ def _prep_projections(self, dev):; symbols: _prep_projections, prewarm_decode_kernels, _index_desc, touching `_prep_projections, prewarm_decode_kernels, _index_desc`; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/attention.py` modified +11/-0 (11 lines); hunks: -50,6 +50,7; -466,6 +467,16 @@ def prep_projections(self, dev):; symbols: prep_projections, prewarm_decode_kernels, _index_desc, touching `prep_projections, prewarm_decode_kernels, _index_desc`.
+- Code diff details:
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/test_modeling_v2_dep2_attention_layer.py` modified +66/-0 (66 lines); hunks: -486,3 +486,69 @@ def inputs(seed):; symbols: inputs, test_query_gemm_rope_prewarm_avoids_non_shared_compile, spy_cute_compile, run_decode_prewarm
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/test_modeling_v2_dep_attention.py` modified +61/-0 (61 lines); hunks: -462,3 +462,64 @@ def inputs(seed):; symbols: inputs, test_query_gemm_rope_prewarm_avoids_mixed_compile, spy_cute_compile, run_decode_prewarm
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/attention.py` modified +11/-0 (11 lines); hunks: -67,6 +67,7; -703,6 +704,16 @@ def _prep_projections(self, dev):; symbols: _prep_projections, prewarm_decode_kernels, _index_desc
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/attention.py` modified +11/-0 (11 lines); hunks: -50,6 +50,7; -466,6 +467,16 @@ def prep_projections(self, dev):; symbols: prep_projections, prewarm_decode_kernels, _index_desc
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_query_gemm_rope.py` modified +9/-0 (9 lines); hunks: -111,6 +111,15 @@ def is_valid(self, x, norm, weight, weight_sw, alpha, pos,...; symbols: is_valid, csa2_query_gemm_rope_prewarm, Csa2QueryGemmFp8
+- Key code excerpts:
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/test_modeling_v2_dep2_attention_layer.py
+@@ -486,3 +486,69 @@ def inputs(seed):
++def test_query_gemm_rope_prewarm_avoids_non_shared_compile(
++    monkeypatch: pytest.MonkeyPatch,
++) -> None:
++    """DecoderWarmup's decode-kernel prewarm compiles dep2's BF16 query_gemm_rope variant so a
++    1024-row context step whose history naturally exceeds the shared-bank limit hits the cache."""
++    from typing import Any
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/test_modeling_v2_dep_attention.py
+@@ -462,3 +462,64 @@ def inputs(seed):
++def test_query_gemm_rope_prewarm_avoids_mixed_compile(monkeypatch: pytest.MonkeyPatch) -> None:
++    """DecoderWarmup's decode-kernel prewarm compiles dep's BF16 query_gemm_rope variant so a
++    legal 1025-row mixed step (1024 context + 1 generation, shared=False) hits the cache."""
++    from typing import Any
++    import cutlass.cute as cute
++    from _torch.pyexecutor.engine.runners.decoder.utils import decoder_config, decoder_warmup
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/attention.py
+@@ -67,6 +67,7 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/test_modeling_v2_dep2_attention_layer.py` modified +66/-0; `tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/test_modeling_v2_dep_attention.py` modified +61/-0
+  - runtime: `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/attention.py` modified +11/-0; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/attention.py` modified +11/-0; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/attention/csa2_query_gemm_rope.py` modified +9/-0
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/test_modeling_v2_dep2_attention_layer.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/test_modeling_v2_dep_attention.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23296 - [None][perf] SM103 mHC/Norm: integrate deduplicated 256-bit Q-Norm 80T, TopkReduce, mHC Coef and Cluster PostCollapseNorm
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23296
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py`; associated commits `192bfdcfc3c5`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 19 files, +5162/-40, 5625 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +20/-0 (20 lines); hunks: -1212,6 +1212,16 @@ def apply(states: torch.Tensor) -> None:; -1410,6 +1420,7 @@ def forward(; symbols: apply, _can_skip_attn_bf16, _mhc_split, forward, touching `apply, _can_skip_attn_bf16, _mhc_split`; `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py` modified +61/-0 (61 lines); hunks: -3705,3 +3705,64 @@ def test_hf_draft_loader_without_target_body_keeps_existi...; symbols: test_hf_draft_loader_without_target_body_keeps_existing_weight_path, test_decoder_skip_bf16_gated_to_decode_only_swa_reuse, fake_split, fake_fused, touching `test_hf_draft_loader_without_target_body_keeps_existing_weight_path, test_decoder_skip_bf16_gated_to_decode_only_swa_reuse, fake_split`.
+- Code diff details:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +20/-0 (20 lines); hunks: -1212,6 +1212,16 @@ def apply(states: torch.Tensor) -> None:; -1410,6 +1420,7 @@ def forward(; symbols: apply, _can_skip_attn_bf16, _mhc_split, forward
+  - `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py` modified +61/-0 (61 lines); hunks: -3705,3 +3705,64 @@ def test_hf_draft_loader_without_target_body_keeps_existi...; symbols: test_hf_draft_loader_without_target_body_keeps_existing_weight_path, test_decoder_skip_bf16_gated_to_decode_only_swa_reuse, fake_split, fake_fused
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -1212,6 +1212,16 @@ def apply(states: torch.Tensor) -> None:
++    def _can_skip_attn_bf16(self, attn_metadata, kwargs: dict) -> bool:
++        """Whether SWA/REUSE attention consumes only ``hidden_states_mxfp8`` (safe to omit BF16)."""
++        return (
++            getattr(attn_metadata, "num_ctx_tokens", None) == 0
++            and kwargs.get("row_split") is None
++            and kwargs.get("live_rows") is None
+diff -- tests/unittest/_torch/modeling/test_modeling_deepseekv41.py
+@@ -3705,3 +3705,64 @@ def test_hf_draft_loader_without_target_body_keeps_existing_weight_path(monkeypa
++@pytest.mark.cpu_only
++@pytest.mark.parametrize(
++    "path,mode_name,num_ctx_tokens,extra_kw,breakable_cg,expected_skip",
++    [
++        ("split", "SWA", 0, {}, False, True),
++        ("deferred", "REUSE", 0, {}, False, True),
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +20/-0
+  - tests: `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py` modified +61/-0
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling/test_modeling_deepseekv41.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23124 - [None][perf] Shorten decode CUDA graph capture at startup
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23124
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/residual/hc_mega_boundary.py`, `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tests/scripts/perf-sanity/aggregated/deepseek_v41_flash_grace_blackwell.yaml`, `tests/scripts/perf-sanity/aggregated/gb300_deepseek_v41_flash_nvfp4_grace_blackwell.yaml`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/residual/test_modeling_v2_hc_boundary.py`; associated commits `ef6f0449afa5`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 86 files, +2174/-195, 3601 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/residual/test_modeling_v2_hc_boundary.py` modified +22/-0 (22 lines); hunks: -21,6 +21,8; -184,6 +186,26 @@ def test_mega_boundary_cells(cell, certifying): # noqa: F811; symbols: mixes, test_mega_boundary_cells, test_mega_boundary_capture_after_eager_launches_before_any_graph, _post_collapse_args, touching `mixes, test_mega_boundary_cells, test_mega_boundary_capture_after_eager_launches_before_any_graph`; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/residual/hc_mega_boundary.py` modified +10/-5 (15 lines); hunks: -75,10 +75,11 @@ class HcMegaBoundary(OpWrapper):; -150,8 +151,12 @@ def launch():; symbols: HcMegaBoundary, launch, touching `HcMegaBoundary, launch`; `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +1/-0 (1 lines); hunks: -2039,6 +2039,7 @@ def _compute_engram_hashes(; symbols: _compute_engram_hashes, touching `_compute_engram_hashes`; `tests/scripts/perf-sanity/aggregated/deepseek_v41_flash_grace_blackwell.yaml` modified +3/-1 (4 lines); hunks: -35,6 +35,7 @@ hardware:; -64,6 +65,7 @@ server_configs:.
+- Code diff details:
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/residual/test_modeling_v2_hc_boundary.py` modified +22/-0 (22 lines); hunks: -21,6 +21,8; -184,6 +186,26 @@ def test_mega_boundary_cells(cell, certifying): # noqa: F811; symbols: mixes, test_mega_boundary_cells, test_mega_boundary_capture_after_eager_launches_before_any_graph, _post_collapse_args
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/residual/hc_mega_boundary.py` modified +10/-5 (15 lines); hunks: -75,10 +75,11 @@ class HcMegaBoundary(OpWrapper):; -150,8 +151,12 @@ def launch():; symbols: HcMegaBoundary, launch
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +1/-0 (1 lines); hunks: -2039,6 +2039,7 @@ def _compute_engram_hashes(; symbols: _compute_engram_hashes
+  - `tests/scripts/perf-sanity/aggregated/deepseek_v41_flash_grace_blackwell.yaml` modified +3/-1 (4 lines); hunks: -35,6 +35,7 @@ hardware:; -64,6 +65,7 @@ server_configs:
+  - `tests/scripts/perf-sanity/aggregated/gb300_deepseek_v41_flash_nvfp4_grace_blackwell.yaml` modified +2/-2 (4 lines); hunks: -19,7 +19,7 @@ hardware:; -59,7 +59,7 @@ server_configs:
+- Key code excerpts:
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/residual/test_modeling_v2_hc_boundary.py
+@@ -21,6 +21,8 @@
++import importlib
+@@ -184,6 +186,26 @@ def test_mega_boundary_cells(cell, certifying):  # noqa: F811
++@_SM103
++def test_mega_boundary_capture_after_eager_launches_before_any_graph(monkeypatch):
++    """A capture whose eager launches all ran before any CUDA graph existed takes the kernel: the first eager launch
++    also runs on `torch.cuda.graph`'s default capture stream, creating that stream."""
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/residual/hc_mega_boundary.py
+@@ -75,10 +75,11 @@ class HcMegaBoundary(OpWrapper):
+-    stream the kernel has not run on eagerly, and an eager launch also runs once on `torch.cuda.graph`'s default
+-    capture stream (as stock does), so later captures there can take it. With `mxfp8` the same launch also writes `h`
+-    in MXFP8 as `mxfp8_quantize(h, True)` gives it (E4M3 values, swizzled UE8M0 scales; the padding rows of the last
+-    128-row scale tile are zeroed, as stock's fused lagged boundary leaves them), the q_a | kv GEMM's input.
++    stream the kernel has not run on eagerly, and the first eager launch also runs once on `torch.cuda.graph`'s
++    default capture stream, creating that stream when no graph has yet (as stock does), so captures there can take
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -2039,6 +2039,7 @@ def _compute_engram_hashes(
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/residual/test_modeling_v2_hc_boundary.py` modified +22/-0; `tests/scripts/perf-sanity/aggregated/deepseek_v41_flash_grace_blackwell.yaml` modified +3/-1; `tests/scripts/perf-sanity/aggregated/gb300_deepseek_v41_flash_nvfp4_grace_blackwell.yaml` modified +2/-2
+  - runtime: `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/residual/hc_mega_boundary.py` modified +10/-5; `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +1/-0
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/residual/test_modeling_v2_hc_boundary.py`, `tests/scripts/perf-sanity/aggregated/deepseek_v41_flash_grace_blackwell.yaml`, `tests/scripts/perf-sanity/aggregated/gb300_deepseek_v41_flash_nvfp4_grace_blackwell.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23591 - [TRTLLM-18601][fix] Fix GB300 post-merge MPI root launch and _precision import in DeepSeek-V4.1 tests
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23591
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_placement_invariance.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_target_layer_matrix.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/moe/_moe_a2a_op_matrix.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/test_modeling_v2_deepseek_v41_launch.py`; associated commits `84c1da9754ba`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +34/-8, 81 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/unittest/_torch/modeling_v2/models/deepseek_v41/test_modeling_v2_deepseek_v41_launch.py` modified +26/-0 (26 lines); hunks: -63,3 +63,29 @@ def test_deadlines_end_before_the_ci_timeouts(launcher, entry):; symbols: test_deadlines_end_before_the_ci_timeouts, test_mpirun_launchers_allow_root_containers, test_moe_a2a_worker_adds_modeling_v2_root_for_fp4_helpers, touching `test_deadlines_end_before_the_ci_timeouts, test_mpirun_launchers_allow_root_containers, test_moe_a2a_worker_adds_modeling_v2_root_for_fp4_helpers`; `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/moe/_moe_a2a_op_matrix.py` modified +5/-2 (7 lines); hunks: -428,8 +428,11 @@ def check_trtllm_composition(M) -> None:; symbols: check_trtllm_composition, touching `check_trtllm_composition`; `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_placement_invariance.py` modified +1/-0 (1 lines); hunks: -245,6 +245,7 @@ def _spawn_ranks() -> None:; symbols: _spawn_ranks, touching `_spawn_ranks`; `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_target_layer_matrix.py` modified +1/-0 (1 lines); hunks: -302,6 +302,7 @@ def _spawn_ranks() -> None:; symbols: _spawn_ranks, touching `_spawn_ranks`.
+- Code diff details:
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v41/test_modeling_v2_deepseek_v41_launch.py` modified +26/-0 (26 lines); hunks: -63,3 +63,29 @@ def test_deadlines_end_before_the_ci_timeouts(launcher, entry):; symbols: test_deadlines_end_before_the_ci_timeouts, test_mpirun_launchers_allow_root_containers, test_moe_a2a_worker_adds_modeling_v2_root_for_fp4_helpers
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/moe/_moe_a2a_op_matrix.py` modified +5/-2 (7 lines); hunks: -428,8 +428,11 @@ def check_trtllm_composition(M) -> None:; symbols: check_trtllm_composition
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_placement_invariance.py` modified +1/-0 (1 lines); hunks: -245,6 +245,7 @@ def _spawn_ranks() -> None:; symbols: _spawn_ranks
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_target_layer_matrix.py` modified +1/-0 (1 lines); hunks: -302,6 +302,7 @@ def _spawn_ranks() -> None:; symbols: _spawn_ranks
+- Key code excerpts:
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v41/test_modeling_v2_deepseek_v41_launch.py
+@@ -63,3 +63,29 @@ def test_deadlines_end_before_the_ci_timeouts(launcher, entry):
++@pytest.mark.parametrize(
++    "launcher",
++    [
++        "flash_nvfp4__sm_103__dep/ops/moe/_cute_dsl_megamoe_nvfp4_op_matrix.py",
++        "ops/moe/_moe_a2a_op_matrix.py",
++        "ops/moe/_moe_a2a_vs_stock.py",
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/moe/_moe_a2a_op_matrix.py
+@@ -428,8 +428,11 @@ def check_trtllm_composition(M) -> None:
+-    # the MoE tests' helpers (`tests/unittest/_torch/modeling_v2/moe`)
+-    sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "moe"))
++    # the modeling_v2 test root (`_precision`, `_validating`) and MoE helpers (`_fp4_moe_test_utils`)
++    mv2_tests = Path(__file__).resolve().parents[4]
++    for helper_dir in (mv2_tests, mv2_tests / "moe"):
++        if str(helper_dir) not in sys.path:
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_placement_invariance.py
+@@ -245,6 +245,7 @@ def _spawn_ranks() -> None:
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/unittest/_torch/modeling_v2/models/deepseek_v41/test_modeling_v2_deepseek_v41_launch.py` modified +26/-0; `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/moe/_moe_a2a_op_matrix.py` modified +5/-2; `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_placement_invariance.py` modified +1/-0; `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_target_layer_matrix.py` modified +1/-0
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling_v2/models/deepseek_v41/test_modeling_v2_deepseek_v41_launch.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/moe/_moe_a2a_op_matrix.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_placement_invariance.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_target_layer_matrix.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23481 - [TRTLLM-18336][test] Add GLM-5.3-Flash multinode stress coverage
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23481
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml`; associated commits `fd0b410c7a6a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +523/-268, 1009 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml` modified +10/-5 (15 lines); hunks: -4,22 +4,22; -29,6 +29,7 @@ worker_config:.
+- Code diff details:
+  - `tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml` modified +10/-5 (15 lines); hunks: -4,22 +4,22; -29,6 +29,7 @@ worker_config:
+- Key code excerpts:
+
+```diff
+diff -- tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml
+@@ -4,22 +4,22 @@
+-# cleanup. The pytest safety limit leaves 30 minutes before the 4-hour job limit.
++# cleanup. CI controls the outer allocation timeout.
+-  pytest: 12600
+-  accuracy: 7200
++  accuracy: 1200
+-# Overrides of deepseek_v41_serving.model_kwargs(attention_dp=True).
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml` modified +10/-5
+- Risk and verification: The selected diff files include tests in `tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #22371 - [TRTLLM-16622][perf] DeepSeek-V4.1: DSpark draft with a vocabulary-split head, stage-0 token table, Markov chain and draft MoE
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/22371
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_dspark_v41.py`, `tensorrt_llm/_torch/speculative/dspark_v41.py`, `tests/unittest/_torch/speculative/hw_agnostic/test_dspark_v41.py`; associated commits `6f690de0e3bc`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 42 files, +4638/-394, 7084 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/models/modeling_dspark_v41.py` modified +32/-1 (33 lines); hunks: -38,8 +38,10; -292,11 +294,40 @@ def remap_dspark_v41_draft_keys(; symbols: remap_dspark_v41_draft_keys, _enable_dspark_draft_moe, DSv41DSparkBlock, __init__, touching `remap_dspark_v41_draft_keys, _enable_dspark_draft_moe, DSv41DSparkBlock`; `tests/unittest/_torch/speculative/hw_agnostic/test_dspark_v41.py` modified +296/-1 (297 lines); hunks: -35,6 +35,7; -52,6 +53,238 @@ def test_embedded_dspark_metadata_requires_resolved_capture_...; symbols: test_embedded_dspark_metadata_requires_resolved_capture_layers, test_split_head_requires_agreed_group_counts_within_capacity, test_stage0_table_allocation_requires_eligible_capture, test_v41_draft_stage_opts_into_mx_cute_fc2, touching `test_embedded_dspark_metadata_requires_resolved_capture_layers, test_split_head_requires_agreed_group_counts_within_capacity, test_stage0_table_allocation_requires_eligible_capture`; `tensorrt_llm/_torch/speculative/dspark_v41.py` modified +6/-2 (8 lines); hunks: -173,18 +173,20 @@ def _prewarm_draft_pages(self, draft_model, manager) -> None:; -641,6 +643,7 @@ def _draft_gen_block_batched(; symbols: _prewarm_draft_pages, _page_indices, _draft_gen_block_batched, write_backfill, touching `_prewarm_draft_pages, _page_indices, _draft_gen_block_batched`.
+- Code diff details:
+  - `tensorrt_llm/_torch/models/modeling_dspark_v41.py` modified +32/-1 (33 lines); hunks: -38,8 +38,10; -292,11 +294,40 @@ def remap_dspark_v41_draft_keys(; symbols: remap_dspark_v41_draft_keys, _enable_dspark_draft_moe, DSv41DSparkBlock, __init__
+  - `tests/unittest/_torch/speculative/hw_agnostic/test_dspark_v41.py` modified +296/-1 (297 lines); hunks: -35,6 +35,7; -52,6 +53,238 @@ def test_embedded_dspark_metadata_requires_resolved_capture_...; symbols: test_embedded_dspark_metadata_requires_resolved_capture_layers, test_split_head_requires_agreed_group_counts_within_capacity, test_stage0_table_allocation_requires_eligible_capture, test_v41_draft_stage_opts_into_mx_cute_fc2
+  - `tensorrt_llm/_torch/speculative/dspark_v41.py` modified +6/-2 (8 lines); hunks: -173,18 +173,20 @@ def _prewarm_draft_pages(self, draft_model, manager) -> None:; -641,6 +643,7 @@ def _draft_gen_block_batched(; symbols: _prewarm_draft_pages, _page_indices, _draft_gen_block_batched, write_backfill
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_dspark_v41.py
+@@ -38,8 +38,10 @@
++from ..moe.fused_moe.trtllm_gen.trtllm_w4a8_mxfp4_mxfp8 import TrtllmTrtllmGenW4a8Mxfp4Mxfp8Impl
++    _MOE_CUTE_FC2_ROWS,
+@@ -292,11 +294,40 @@ def remap_dspark_v41_draft_keys(
++def _enable_dspark_draft_moe(experts: nn.Module) -> None:
++    backend = getattr(experts, "backend", experts)
++    if isinstance(backend, TrtllmTrtllmGenW4a8Mxfp4Mxfp8Impl):
+diff -- tests/unittest/_torch/speculative/hw_agnostic/test_dspark_v41.py
+@@ -35,6 +35,7 @@
++from tensorrt_llm._torch.speculative.group_sharded_draft_head import GroupShardedDraftHead
+@@ -52,6 +53,238 @@ def test_embedded_dspark_metadata_requires_resolved_capture_layers(layer_ids):
++@pytest.mark.cpu_only
++@pytest.mark.parametrize(
++    "rows, counts, supported",
++    [
+diff -- tensorrt_llm/_torch/speculative/dspark_v41.py
+@@ -173,18 +173,20 @@ def _prewarm_draft_pages(self, draft_model, manager) -> None:
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/models/modeling_dspark_v41.py` modified +32/-1; `tensorrt_llm/_torch/speculative/dspark_v41.py` modified +6/-2
+  - tests: `tests/unittest/_torch/speculative/hw_agnostic/test_dspark_v41.py` modified +296/-1
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/speculative/hw_agnostic/test_dspark_v41.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23299 - [None][perf] Blackwell MoE: integrate SM103 Low-M tcgen05 FC1/FC2 kernels and M-way parallel Split-K route-quant
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23299
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tests/unittest/_torch/moe/test_deepseek_v41_shared_moe.py`; associated commits `9622db89d1be`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 28 files, +5460/-82, 6055 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +6/-0 (6 lines); hunks: -382,6 +382,9 @@ class _AttentionDPEngramEmbeddings:; -1695,6 +1698,9 @@ def __init__(self, model_config: ModelConfig[PretrainedCon...; symbols: _AttentionDPEngramEmbeddings, __init__, touching `_AttentionDPEngramEmbeddings, __init__`; `tests/unittest/_torch/moe/test_deepseek_v41_shared_moe.py` modified +9/-2 (11 lines); hunks: -402,16 +402,23 @@ def _run_shared_moe(; symbols: _run_shared_moe, run_piece, touching `_run_shared_moe, run_piece`.
+- Code diff details:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +6/-0 (6 lines); hunks: -382,6 +382,9 @@ class _AttentionDPEngramEmbeddings:; -1695,6 +1698,9 @@ def __init__(self, model_config: ModelConfig[PretrainedCon...; symbols: _AttentionDPEngramEmbeddings, __init__
+  - `tests/unittest/_torch/moe/test_deepseek_v41_shared_moe.py` modified +9/-2 (11 lines); hunks: -402,16 +402,23 @@ def _run_shared_moe(; symbols: _run_shared_moe, run_piece
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -382,6 +382,9 @@ class _AttentionDPEngramEmbeddings:
++# On SM103, native low-M tcgen05 FC1/FC2 kernels serve un-finalized attention-TP MoE calls up to this many rows
++# (MoEDecodeOptions.sm103_lowm_moe_rows).
++_MOE_SM103_LOWM_ROWS = 48
+@@ -1695,6 +1698,9 @@ def __init__(self, model_config: ModelConfig[PretrainedConfig], *args, **kwargs)
++            sm103_lowm_moe_rows=_MOE_SM103_LOWM_ROWS,
++            sm103_lowm_route_quant=True,
+diff -- tests/unittest/_torch/moe/test_deepseek_v41_shared_moe.py
+@@ -402,16 +402,23 @@ def _run_shared_moe(
+-                def run_piece(*args):
++                piece_kwargs = []
++                def run_piece(*args, **kwargs):
+-                    return full_tp_shared_expert_forward(*args)
++                    piece_kwargs.append(kwargs)
++                    return full_tp_shared_expert_forward(*args, **kwargs)
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +6/-0
+  - tests: `tests/unittest/_torch/moe/test_deepseek_v41_shared_moe.py` modified +9/-2
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/moe/test_deepseek_v41_shared_moe.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23500 - [TRTLLM-18168][feat] DeepSeek-V4.1 modeling_v2: multimodal, bounded replay on generation, and default target
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23500
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/a2a_experts.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/__init__.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/__init__.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/attention.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/core.py` and 112 files; associated commits `ddf97848ee65`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 121 files, +11928/-417, 14107 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/core.py` added +1886/-0 (1886 lines); hunks: -0,0 +1,1886; symbols: _Engram, __init__, load, _lookup, touching `_Engram, __init__, load`; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/core.py` added +1668/-0 (1668 lines); hunks: -0,0 +1,1668; symbols: _Engram, __init__, load, _lookup, touching `_Engram, __init__, load`; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/attention.py` added +1326/-0 (1326 lines); hunks: -0,0 +1,1326; symbols: _note, _sparse_workspace, StepCtx, _unpublished_history, touching `_note, _sparse_workspace, StepCtx`; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/attention.py` added +1109/-0 (1109 lines); hunks: -0,0 +1,1109; symbols: _note, StepCtx, _unpublished_history, _swa_plan, touching `_note, StepCtx, _unpublished_history`.
+- Code diff details:
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/core.py` added +1886/-0 (1886 lines); hunks: -0,0 +1,1886; symbols: _Engram, __init__, load, _lookup
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/core.py` added +1668/-0 (1668 lines); hunks: -0,0 +1,1668; symbols: _Engram, __init__, load, _lookup
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/attention.py` added +1326/-0 (1326 lines); hunks: -0,0 +1,1326; symbols: _note, _sparse_workspace, StepCtx, _unpublished_history
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/attention.py` added +1109/-0 (1109 lines); hunks: -0,0 +1,1109; symbols: _note, StepCtx, _unpublished_history, _swa_plan
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/megamoe.py` added +404/-0 (404 lines); hunks: -0,0 +1,404; symbols: MegaMoeConfig, local_slots, resolve_megamoe_config, layer_assignments
+- Key code excerpts:
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/core.py
+@@ -0,0 +1,1886 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""ModelingV2 target: deepseek-v4.1-flash-nvfp4 / sm_103 / default (attention-TP path).
++DeepSeek-V4.1-Flash, modelopt MIXED_PRECISION export: 40 layers, hidden 5120,
++64 query heads of dim 512 (one shared KV head), q-LoRA 1280, 384 routed experts
++at top-6 plus one shared expert (intermediate 2304). Routed experts are NVFP4
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/core.py
+@@ -0,0 +1,1668 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""ModelingV2 target: deepseek-v4.1-flash-nvfp4 / sm_103 / dep (the generation role at 8 or 32 ranks).
++DeepSeek-V4.1-Flash, modelopt MIXED_PRECISION export: 40 layers, hidden 5120,
++64 query heads of dim 512 (one shared KV head), q-LoRA 1280, 384 routed experts
++at top-6 plus one shared expert (intermediate 2304). Routed experts are NVFP4
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/attention.py
+@@ -0,0 +1,1326 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/core.py` added +1886/-0; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/core.py` added +1668/-0; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/attention.py` added +1326/-0; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/attention.py` added +1109/-0; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/megamoe.py` added +404/-0; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/attention.py` modified +270/-31
+  - tests: `tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/test_modeling_v2_dep2_remote_tail.py` added +356/-0
+- Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/test_modeling_v2_dep2_remote_tail.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23635 - [TRTLLM-18344][test] Add Muse Spark Open two-node stress coverage
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23635
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml`; associated commits `24bc9de94656`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +149/-16, 258 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml` modified +2/-1 (3 lines); hunks: -79,6 +79,7 @@ stress:.
+- Code diff details:
+  - `tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml` modified +2/-1 (3 lines); hunks: -79,6 +79,7 @@ stress:
+- Key code excerpts:
+
+```diff
+diff -- tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml
+@@ -79,6 +79,7 @@ stress:
+-  quant_algo: MIXED_PRECISION
++  ref_accuracy: 91.96
++  threshold: 90.05
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml` modified +2/-1
+- Risk and verification: The selected diff files include tests in `tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

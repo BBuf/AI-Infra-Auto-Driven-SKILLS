@@ -58,7 +58,7 @@
 | `python/sglang/srt/configs/kimi_linear.py` | [#12469](https://github.com/sgl-project/sglang/pull/12469), [#32541](https://github.com/sgl-project/sglang/pull/32541), [#40700](https://github.com/sgl-project/sglang/pull/40700), [#48415](https://github.com/sgl-project/sglang/pull/48415), [#48709](https://github.com/sgl-project/sglang/pull/48709) |
 | `python/sglang/srt/configs/kimi_vl.py` | [#5383](https://github.com/sgl-project/sglang/pull/5383) |
 | `python/sglang/srt/configs/kimi_vl_moonvit.py` | [#5383](https://github.com/sgl-project/sglang/pull/5383) |
-| `python/sglang/srt/entrypoints/openai/kimi_k3_wire.py` | [#48777](https://github.com/sgl-project/sglang/pull/48777) |
+| `python/sglang/srt/entrypoints/openai/kimi_k3_wire.py` | [#48765](https://github.com/sgl-project/sglang/pull/48765), [#48777](https://github.com/sgl-project/sglang/pull/48777) |
 | `python/sglang/srt/entrypoints/openai/kimi_token_provenance.py` | [#48777](https://github.com/sgl-project/sglang/pull/48777) |
 | `python/sglang/srt/entrypoints/openai/serving_kimi_k3.py` | [#48777](https://github.com/sgl-project/sglang/pull/48777), [#49458](https://github.com/sgl-project/sglang/pull/49458) |
 | `python/sglang/srt/function_call/kimik2_detector.py` | [#7940](https://github.com/sgl-project/sglang/pull/7940), [#8043](https://github.com/sgl-project/sglang/pull/8043), [#8968](https://github.com/sgl-project/sglang/pull/8968), [#10972](https://github.com/sgl-project/sglang/pull/10972), [#19120](https://github.com/sgl-project/sglang/pull/19120), [#19552](https://github.com/sgl-project/sglang/pull/19552), [#23950](https://github.com/sgl-project/sglang/pull/23950), [#25071](https://github.com/sgl-project/sglang/pull/25071), [#33025](https://github.com/sgl-project/sglang/pull/33025) |
@@ -67,9 +67,9 @@
 | `python/sglang/srt/function_call/kimik3_structural_tag.py` | [#33025](https://github.com/sgl-project/sglang/pull/33025), [#34778](https://github.com/sgl-project/sglang/pull/34778), [#48357](https://github.com/sgl-project/sglang/pull/48357), [#48480](https://github.com/sgl-project/sglang/pull/48480) |
 | `python/sglang/srt/kernel_plugins/nvidia/binding.py` | [#48414](https://github.com/sgl-project/sglang/pull/48414), [#49376](https://github.com/sgl-project/sglang/pull/49376), [#51977](https://github.com/sgl-project/sglang/pull/51977) |
 | `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_decode_binding.py` | [#48414](https://github.com/sgl-project/sglang/pull/48414) |
-| `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py` | [#56126](https://github.com/sgl-project/sglang/pull/56126) |
+| `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py` | [#53971](https://github.com/sgl-project/sglang/pull/53971), [#56126](https://github.com/sgl-project/sglang/pull/56126) |
 | `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_gb_runtime_optimization.py` | [#48414](https://github.com/sgl-project/sglang/pull/48414) |
-| `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_verify_binding.py` | [#48414](https://github.com/sgl-project/sglang/pull/48414), [#51983](https://github.com/sgl-project/sglang/pull/51983), [#53970](https://github.com/sgl-project/sglang/pull/53970) |
+| `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_verify_binding.py` | [#48414](https://github.com/sgl-project/sglang/pull/48414), [#51983](https://github.com/sgl-project/sglang/pull/51983), [#53968](https://github.com/sgl-project/sglang/pull/53968), [#53970](https://github.com/sgl-project/sglang/pull/53970) |
 | `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_verify_dsa_binding.py` | [#48414](https://github.com/sgl-project/sglang/pull/48414), [#53421](https://github.com/sgl-project/sglang/pull/53421) |
 | `python/sglang/srt/layers/attention/dsa/dsa_indexer_hip.py` | [#51000](https://github.com/sgl-project/sglang/pull/51000), [#51250](https://github.com/sgl-project/sglang/pull/51250) |
 | `python/sglang/srt/model_executor/model_runner.py` | [#12469](https://github.com/sgl-project/sglang/pull/12469), [#12759](https://github.com/sgl-project/sglang/pull/12759), [#29218](https://github.com/sgl-project/sglang/pull/29218), [#30869](https://github.com/sgl-project/sglang/pull/30869), [#32541](https://github.com/sgl-project/sglang/pull/32541), [#36890](https://github.com/sgl-project/sglang/pull/36890), [#40045](https://github.com/sgl-project/sglang/pull/40045), [#40159](https://github.com/sgl-project/sglang/pull/40159), [#48414](https://github.com/sgl-project/sglang/pull/48414), [#54955](https://github.com/sgl-project/sglang/pull/54955) |
@@ -79,7 +79,7 @@
 | `python/sglang/srt/model_loader/kimi_k3_gguf.py` | [#35314](https://github.com/sgl-project/sglang/pull/35314) |
 | `python/sglang/srt/models/kimi_k25.py` | [#17789](https://github.com/sgl-project/sglang/pull/17789), [#18370](https://github.com/sgl-project/sglang/pull/18370), [#18434](https://github.com/sgl-project/sglang/pull/18434), [#18440](https://github.com/sgl-project/sglang/pull/18440), [#18689](https://github.com/sgl-project/sglang/pull/18689), [#19331](https://github.com/sgl-project/sglang/pull/19331), [#19689](https://github.com/sgl-project/sglang/pull/19689), [#19959](https://github.com/sgl-project/sglang/pull/19959), [#20747](https://github.com/sgl-project/sglang/pull/20747), [#21004](https://github.com/sgl-project/sglang/pull/21004), [#22269](https://github.com/sgl-project/sglang/pull/22269), [#22858](https://github.com/sgl-project/sglang/pull/22858), ... (21 total) |
 | `python/sglang/srt/models/kimi_k25_eagle3.py` | [#24826](https://github.com/sgl-project/sglang/pull/24826), [#25033](https://github.com/sgl-project/sglang/pull/25033), [#26506](https://github.com/sgl-project/sglang/pull/26506), [#27647](https://github.com/sgl-project/sglang/pull/27647), [#29223](https://github.com/sgl-project/sglang/pull/29223) |
-| `python/sglang/srt/models/kimi_k3.py` | [#32541](https://github.com/sgl-project/sglang/pull/32541), [#33465](https://github.com/sgl-project/sglang/pull/33465), [#33623](https://github.com/sgl-project/sglang/pull/33623), [#33764](https://github.com/sgl-project/sglang/pull/33764), [#33916](https://github.com/sgl-project/sglang/pull/33916), [#33921](https://github.com/sgl-project/sglang/pull/33921), [#34198](https://github.com/sgl-project/sglang/pull/34198), [#34404](https://github.com/sgl-project/sglang/pull/34404), [#34642](https://github.com/sgl-project/sglang/pull/34642), [#34766](https://github.com/sgl-project/sglang/pull/34766), [#34883](https://github.com/sgl-project/sglang/pull/34883), [#35077](https://github.com/sgl-project/sglang/pull/35077), ... (81 total) |
+| `python/sglang/srt/models/kimi_k3.py` | [#32541](https://github.com/sgl-project/sglang/pull/32541), [#33465](https://github.com/sgl-project/sglang/pull/33465), [#33623](https://github.com/sgl-project/sglang/pull/33623), [#33764](https://github.com/sgl-project/sglang/pull/33764), [#33916](https://github.com/sgl-project/sglang/pull/33916), [#33921](https://github.com/sgl-project/sglang/pull/33921), [#34198](https://github.com/sgl-project/sglang/pull/34198), [#34404](https://github.com/sgl-project/sglang/pull/34404), [#34642](https://github.com/sgl-project/sglang/pull/34642), [#34766](https://github.com/sgl-project/sglang/pull/34766), [#34883](https://github.com/sgl-project/sglang/pull/34883), [#35077](https://github.com/sgl-project/sglang/pull/35077), ... (85 total) |
 | `python/sglang/srt/models/kimi_k3_amd/env_defaults.py` | [#51000](https://github.com/sgl-project/sglang/pull/51000), [#51666](https://github.com/sgl-project/sglang/pull/51666) |
 | `python/sglang/srt/models/kimi_k3_amd/kimi_k31_bf16_tuned_gemm.csv` | [#51000](https://github.com/sgl-project/sglang/pull/51000) |
 | `python/sglang/srt/models/kimi_k3_amd/kimi_k3_hip.py` | [#51000](https://github.com/sgl-project/sglang/pull/51000) |
@@ -88,10 +88,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 245
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 254
 - Extra PRs preserved from existing docs: 83
-- Total PRs in this document: 328
+- Total PRs in this document: 337
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -427,6 +427,15 @@
 | 2026-12-07 | [#55535](https://github.com/sgl-project/sglang/pull/55535) | merged | [Fix] mm: Make Kimi-K2.5/K3 image preprocessing bit-exact with the checkpoint processors | `python/sglang/srt/multimodal/processors/kimi_k25.py`, `test/registered/unit/multimodal/test_kimi_k3_gpu_preprocess.py`, `test/registered/unit/models/test_kimi_k25.py` |
 | 2026-12-07 | [#55423](https://github.com/sgl-project/sglang/pull/55423) | merged | [Perf] [NVIDIA] megamoe: Bump sgl-deep-gemm to 0.3.0 and fuse MegaMoE RMSNorm for K3.1 & M3.1 | `python/sglang/srt/models/kimi_k3.py` |
 | 2026-12-08 | [#56126](https://github.com/sgl-project/sglang/pull/56126) | merged | [Refactor] kernel_plugins: Give the Kimi K3.1 DFlash runtime round methods in its binding | `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py` |
+| 2026-12-08 | [#56151](https://github.com/sgl-project/sglang/pull/56151) | merged | [CI] [NPU] npu-nightly: Fix GLM-5.3-Flash router policy and Kimi-K3 32P warmup timeout | `test/registered/npu/accuracy/kimi_k3/test_npu_kimi_k3_w4a8_32p_gpqa.py` |
+| 2026-12-08 | [#55249](https://github.com/sgl-project/sglang/pull/55249) | merged | [Perf] kimi_k3: Overlap attention-TP shared-expert collectives on a side stream | `python/sglang/srt/models/kimi_k3.py` |
+| 2026-12-08 | [#48765](https://github.com/sgl-project/sglang/pull/48765) | merged | [Fix] anthropic: Preserve Kimi Messages stream usage | `python/sglang/srt/entrypoints/openai/kimi_k3_wire.py` |
+| 2026-12-09 | [#54827](https://github.com/sgl-project/sglang/pull/54827) | merged | [Perf] kda-dwdp: Shard Kimi-K3 MLA, latent projections, and MoE gate | `python/sglang/srt/models/kimi_k3.py`, `test/registered/unit/models/test_kimi_k3_bfa_overlap.py` |
+| 2026-12-10 | [#53968](https://github.com/sgl-project/sglang/pull/53968) | merged | [Feat] kernel_plugins: K3.1 sparse-verify binding and topk_v2 PDL entry trigger | `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_verify_binding.py` |
+| 2026-12-10 | [#56850](https://github.com/sgl-project/sglang/pull/56850) | merged | [Fix] kimi-k3: Bind LayerNorm-SP symmetric buffers at load and fall back to NCCL | `python/sglang/srt/models/kimi_k3.py`, `test/registered/unit/models/test_kimi_k3_bfa_overlap.py` |
+| 2026-12-11 | [#57195](https://github.com/sgl-project/sglang/pull/57195) | merged | [Feat] kimi_k3: Support EPLB redundant experts | `python/sglang/srt/models/kimi_k3.py` |
+| 2026-12-12 | [#53971](https://github.com/sgl-project/sglang/pull/53971) | merged | [Feat] kernel_plugins: K3.1 DFlash binding entry points for corrector rounds | `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py` |
+| 2026-12-12 | [#57234](https://github.com/sgl-project/sglang/pull/57234) | merged | [Test] [NPU] kimi_k3: retune 128k decode prefix case to C4 | `test/registered/npu/performance/kimi_k3/test_npu_kimi_k3_w4a8_32p_mix_in128k_out1k_decode_prefix.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -11263,6 +11272,260 @@ The new DeepGEMM interface allows compatible Kimi K3.1 and MiniMax M3.1 routed e
 The Kimi K3.1 DFlash plugin previously reached into the worker to construct its round. The binding exposes sampling state and a verification adapter that delegates logit adjustment and acceptance to the worker. Exercise the normal and deterministic verification branches and the batched sampling parameters when changing the binding.
 
 `class RoundVerify:` · [Changed source: `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py`](https://github.com/sgl-project/sglang/blob/6759201afabb3058e04619bb1601736c09fddf56/python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py) · [Full patch, 399 lines, 2 files, +319/−12](https://github.com/sgl-project/sglang/pull/56126/files)
+
+### PR #56151 - [CI] [NPU] npu-nightly: Fix GLM-5.3-Flash router policy and Kimi-K3 32P warmup timeout
+
+- Link: https://github.com/sgl-project/sglang/pull/56151
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/npu/accuracy/kimi_k3/test_npu_kimi_k3_w4a8_32p_gpqa.py`; associated commits `ced7b28436cd`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +4/-5, 30 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/npu/accuracy/kimi_k3/test_npu_kimi_k3_w4a8_32p_gpqa.py` modified +4/-1 (5 lines); hunks: -39,7 +39,10.
+- Code diff details:
+  - `test/registered/npu/accuracy/kimi_k3/test_npu_kimi_k3_w4a8_32p_gpqa.py` modified +4/-1 (5 lines); hunks: -39,7 +39,10
+- Key code excerpts:
+
+```diff
+diff -- test/registered/npu/accuracy/kimi_k3/test_npu_kimi_k3_w4a8_32p_gpqa.py
+@@ -39,7 +39,10 @@
+-    "SGLANG_WARMUP_TIMEOUT": "1200",
++    # L3 MemFabric host-memory allocation (halMemCreate) can stall engine
++    # startup for many minutes on a degraded node; keep headroom above the
++    # warmup POST timeout the HTTP server uses before the engine is ready.
++    "SGLANG_WARMUP_TIMEOUT": "1800",
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/npu/accuracy/kimi_k3/test_npu_kimi_k3_w4a8_32p_gpqa.py` modified +4/-1
+- Risk and verification: The selected diff files include tests in `test/registered/npu/accuracy/kimi_k3/test_npu_kimi_k3_w4a8_32p_gpqa.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #55249 - [Perf] kimi_k3: Overlap attention-TP shared-expert collectives on a side stream
+
+- Link: https://github.com/sgl-project/sglang/pull/55249
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/kimi_k3.py`; associated commits `291657290bf5`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +86/-6, 176 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/kimi_k3.py` modified +61/-6 (67 lines); hunks: -617,6 +617,7 @@ def __init__(; -832,6 +833,14 @@ def __init__(; symbols: __init__, _forward_unfused, issue_shared, touching `__init__, _forward_unfused, issue_shared`.
+- Code diff details:
+  - `python/sglang/srt/models/kimi_k3.py` modified +61/-6 (67 lines); hunks: -617,6 +617,7 @@ def __init__(; -832,6 +833,14 @@ def __init__(; symbols: __init__, _forward_unfused, issue_shared
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/kimi_k3.py
+@@ -617,6 +617,7 @@ def __init__(
++        shared_experts_stream: Optional[torch.cuda.Stream] = None,
+@@ -832,6 +833,14 @@ def __init__(
++        # MegaMoE: the attention-TP shared experts' AG and RS also leave the main stream.
++        self._shared_experts_stream = (
++            shared_experts_stream
++            if self._sbo_shared_overlap
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/kimi_k3.py` modified +61/-6
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/kimi_k3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #48765 - [Fix] anthropic: Preserve Kimi Messages stream usage
+
+- Link: https://github.com/sgl-project/sglang/pull/48765
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/entrypoints/openai/kimi_k3_wire.py`; associated commits `6486898fe965`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +167/-65, 529 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/entrypoints/openai/kimi_k3_wire.py` modified +26/-15 (41 lines); hunks: -7,7 +7,10; -40,13 +43,33 @@ def _wants_internal_content(request: ChatCompletionRequest)...; symbols: _wants_internal_content, _KimiK3StreamWire, check_abort, KimiK3ChatWire, touching `_wants_internal_content, _KimiK3StreamWire, check_abort`.
+- Code diff details:
+  - `python/sglang/srt/entrypoints/openai/kimi_k3_wire.py` modified +26/-15 (41 lines); hunks: -7,7 +7,10; -40,13 +43,33 @@ def _wants_internal_content(request: ChatCompletionRequest)...; symbols: _wants_internal_content, _KimiK3StreamWire, check_abort, KimiK3ChatWire
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/entrypoints/openai/kimi_k3_wire.py
+@@ -7,7 +7,10 @@
+-from sglang.srt.entrypoints.openai.chat_encoding_adapters import reported_prompt_tokens
++from sglang.srt.entrypoints.openai.chat_encoding_adapters import (
++    OpenAIChatWire,
++    reported_prompt_tokens,
++)
+@@ -40,13 +43,33 @@ def _wants_internal_content(request: ChatCompletionRequest) -> bool:
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/entrypoints/openai/kimi_k3_wire.py` modified +26/-15
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/entrypoints/openai/kimi_k3_wire.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #54827 - [Perf] kda-dwdp: Shard Kimi-K3 MLA, latent projections, and MoE gate
+
+- Link: https://github.com/sgl-project/sglang/pull/54827
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/kimi_k3.py`, `test/registered/unit/models/test_kimi_k3_bfa_overlap.py`; associated commits `da36edc74a58`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +317/-45, 533 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/kimi_k3.py` modified +53/-7 (60 lines); hunks: -875,6 +875,31 @@ def __init__(; -923,7 +948,7 @@ def _merge_front_weights(self) -> None:; symbols: __init__, _merge_front_weights, _gated_o_proj_forward, _split_kv_b_weight_loader, touching `__init__, _merge_front_weights, _gated_o_proj_forward`; `test/registered/unit/models/test_kimi_k3_bfa_overlap.py` modified +1/-0 (1 lines); hunks: -239,6 +239,7 @@ def module(rows):; symbols: module, update, touching `module, update`.
+- Code diff details:
+  - `python/sglang/srt/models/kimi_k3.py` modified +53/-7 (60 lines); hunks: -875,6 +875,31 @@ def __init__(; -923,7 +948,7 @@ def _merge_front_weights(self) -> None:; symbols: __init__, _merge_front_weights, _gated_o_proj_forward, _split_kv_b_weight_loader
+  - `test/registered/unit/models/test_kimi_k3_bfa_overlap.py` modified +1/-0 (1 lines); hunks: -239,6 +239,7 @@ def module(rows):; symbols: module, update
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/kimi_k3.py
+@@ -875,6 +875,31 @@ def __init__(
++        self._latent_dwdp = False
++        # TODO: rename kda_dwdp to dense_dwdp once all dense families are unified.
++        if self.use_latent_moe and kda_dwdp is not None and kda_dwdp.latent is not None:
++            kda_dwdp.latent.register(
++                layer_idx,
++                owner=self,
+diff -- test/registered/unit/models/test_kimi_k3_bfa_overlap.py
+@@ -239,6 +239,7 @@ def module(rows):
++            _latent_dwdp=False,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/kimi_k3.py` modified +53/-7
+  - tests: `test/registered/unit/models/test_kimi_k3_bfa_overlap.py` modified +1/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_kimi_k3_bfa_overlap.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #53968 - [Feat] kernel_plugins: K3.1 sparse-verify binding and topk_v2 PDL entry trigger
+
+- Link: https://github.com/sgl-project/sglang/pull/53968
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_verify_binding.py`; associated commits `d800c3c2e501`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +163/-9, 301 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_verify_binding.py` modified +33/-1 (34 lines); hunks: -24,6 +24,23; -71,7 +88,14 @@ def weights_view(self, context_length, *, query_width=8):; symbols: check_mla_parts, covers_short_verify, weights_view, scalar, touching `check_mla_parts, covers_short_verify, weights_view`.
+- Code diff details:
+  - `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_verify_binding.py` modified +33/-1 (34 lines); hunks: -24,6 +24,23; -71,7 +88,14 @@ def weights_view(self, context_length, *, query_width=8):; symbols: check_mla_parts, covers_short_verify, weights_view, scalar
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/kernel_plugins/nvidia/kimi_k31_verify_binding.py
+@@ -24,6 +24,23 @@
++# wk and weights_proj rows the plugin's query front reads (sgl_nvidia_mega kimi_k31 projection_storage.qf_columns).
++_INDEXER_ROWS = (128, 32)
++def check_mla_parts(parts):
++    if any(p.dtype != torch.bfloat16 or p.shape[1] != 7168 for p in parts):
++        raise ValueError(
++            "K31 verify packs BF16 [rows, 7168] MLA and indexer projections, got "
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_verify_binding.py` modified +33/-1
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_verify_binding.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #56850 - [Fix] kimi-k3: Bind LayerNorm-SP symmetric buffers at load and fall back to NCCL
+
+- Link: https://github.com/sgl-project/sglang/pull/56850
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/kimi_k3.py`, `test/registered/unit/models/test_kimi_k3_bfa_overlap.py`; associated commits `8f566304961b`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +263/-108, 615 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/kimi_k3.py` modified +43/-43 (86 lines); hunks: -42,6 +42,7; -561,14 +562,6 @@ def _sp_o_proj_forward(x, *args, **kwargs):; symbols: _sp_o_proj_forward, _k3_symm_o_proj_out, _uses_latent_moe, __init__, touching `_sp_o_proj_forward, _k3_symm_o_proj_out, _uses_latent_moe`; `test/registered/unit/models/test_kimi_k3_bfa_overlap.py` modified +4/-0 (4 lines); hunks: -228,6 +228,10 @@ class UnshardedFront(SimpleNamespace):; symbols: UnshardedFront, _front_shard, _eligible_for_fused_front, module, touching `UnshardedFront, _front_shard, _eligible_for_fused_front`.
+- Code diff details:
+  - `python/sglang/srt/models/kimi_k3.py` modified +43/-43 (86 lines); hunks: -42,6 +42,7; -561,14 +562,6 @@ def _sp_o_proj_forward(x, *args, **kwargs):; symbols: _sp_o_proj_forward, _k3_symm_o_proj_out, _uses_latent_moe, __init__
+  - `test/registered/unit/models/test_kimi_k3_bfa_overlap.py` modified +4/-0 (4 lines); hunks: -228,6 +228,10 @@ class UnshardedFront(SimpleNamespace):; symbols: UnshardedFront, _front_shard, _eligible_for_fused_front, module
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/kimi_k3.py
+@@ -42,6 +42,7 @@
++from sglang.srt.layers.communication.k3_moe_front_partials import MoeFrontPartials
+@@ -561,14 +562,6 @@ def _sp_o_proj_forward(x, *args, **kwargs):
+-def _k3_symm_o_proj_out(o_proj: RowParallelLinear, x: torch.Tensor) -> torch.Tensor:
+-    """Symmetric storage for o_proj's TP-partial output; the fused attention
+-    all-reduce reduces it in place."""
+-    return k3_ar_fusion.symm_buffer(
+diff -- test/registered/unit/models/test_kimi_k3_bfa_overlap.py
+@@ -228,6 +228,10 @@ class UnshardedFront(SimpleNamespace):
++            @property
++            def _eligible_for_fused_front(self):
++                return False
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/kimi_k3.py` modified +43/-43
+  - tests: `test/registered/unit/models/test_kimi_k3_bfa_overlap.py` modified +4/-0
+- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_kimi_k3_bfa_overlap.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #57195 - [Feat] kimi_k3: Support EPLB redundant experts
+
+- Link: https://github.com/sgl-project/sglang/pull/57195
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/kimi_k3.py`; associated commits `c77a83724234`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +5/-9, 31 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/models/kimi_k3.py` modified +5/-9 (14 lines); hunks: -614,17 +614,13 @@ def __init__(; -673,7 +669,7 @@ def __init__(; symbols: __init__, touching `__init__`.
+- Code diff details:
+  - `python/sglang/srt/models/kimi_k3.py` modified +5/-9 (14 lines); hunks: -614,17 +614,13 @@ def __init__(; -673,7 +669,7 @@ def __init__(; symbols: __init__
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/models/kimi_k3.py
+@@ -614,17 +614,13 @@ def __init__(
+-        # K3 allocates one weight slot per logical expert, so EPLB relocates
+-        # experts but cannot add replicas.
+-        if get_exec().moe.ep_num_redundant_experts:
+-            raise ValueError("Kimi-K3 does not support redundant experts.")
++        num_physical_experts = (
++            config.num_experts + get_exec().moe.ep_num_redundant_experts
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/models/kimi_k3.py` modified +5/-9
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/kimi_k3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #53971 - [Feat] kernel_plugins: K3.1 DFlash binding entry points for corrector rounds
+
+- Link: https://github.com/sgl-project/sglang/pull/53971
+- Status/date: merged / 2026-12-12
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py`; associated commits `dcdf5f2cdaf8`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +48/-19, 162 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py` modified +12/-3 (15 lines); hunks: -171,6 +171,8 @@ class WorkerMember(msgspec.Struct, frozen=True):; -237,6 +239,10 @@ def __init__(self, worker: DFlashWorkerV2, names: frozenset...; symbols: WorkerMember, __init__, names, pull, touching `WorkerMember, __init__, names`.
+- Code diff details:
+  - `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py` modified +12/-3 (15 lines); hunks: -171,6 +171,8 @@ class WorkerMember(msgspec.Struct, frozen=True):; -237,6 +239,10 @@ def __init__(self, worker: DFlashWorkerV2, names: frozenset...; symbols: WorkerMember, __init__, names, pull
+- Key code excerpts:
+
+```diff
+diff -- python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py
+@@ -171,6 +171,8 @@ class WorkerMember(msgspec.Struct, frozen=True):
++# The corrector's state; a runtime that binds both serves corrector drafts.
++CORRECTOR_BINDINGS = frozenset({"corrector", "corrector_context"})
+@@ -237,6 +239,10 @@ def __init__(self, worker: DFlashWorkerV2, names: frozenset[str]) -> None:
++    @property
++    def names(self) -> frozenset[str]:
++        return self._names
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py` modified +12/-3
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/kernel_plugins/nvidia/kimi_k31_dflash_binding.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #57234 - [Test] [NPU] kimi_k3: retune 128k decode prefix case to C4
+
+- Link: https://github.com/sgl-project/sglang/pull/57234
+- Status/date: merged / 2026-12-12
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/npu/performance/kimi_k3/test_npu_kimi_k3_w4a8_32p_mix_in128k_out1k_decode_prefix.py`; associated commits `4472e27a4b2a`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +6/-5, 36 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/registered/npu/performance/kimi_k3/test_npu_kimi_k3_w4a8_32p_mix_in128k_out1k_decode_prefix.py` modified +6/-5 (11 lines); hunks: -29,6 +29,7; -126,22 +127,22; symbols: TestNPUKimiK3W4A832PMixIn128kOut1kDecodePrefix, test_npu_kimi_k3_w4a8_32p_mix_in128k_out1k_decode_prefix, touching `TestNPUKimiK3W4A832PMixIn128kOut1kDecodePrefix, test_npu_kimi_k3_w4a8_32p_mix_in128k_out1k_decode_prefix`.
+- Code diff details:
+  - `test/registered/npu/performance/kimi_k3/test_npu_kimi_k3_w4a8_32p_mix_in128k_out1k_decode_prefix.py` modified +6/-5 (11 lines); hunks: -29,6 +29,7; -126,22 +127,22; symbols: TestNPUKimiK3W4A832PMixIn128kOut1kDecodePrefix, test_npu_kimi_k3_w4a8_32p_mix_in128k_out1k_decode_prefix
+- Key code excerpts:
+
+```diff
+diff -- test/registered/npu/performance/kimi_k3/test_npu_kimi_k3_w4a8_32p_mix_in128k_out1k_decode_prefix.py
+@@ -29,6 +29,7 @@
++    "SGLANG_DSPARK_FOLDED_SAMPLING": "0",
+@@ -126,22 +127,22 @@
+-    """128k-in / 1k-out pure decode at C6 over a 99% shared prefix; gate:
+-    mean TPOT <= 30 ms (+1 ms tolerance) and output throughput >= 140 token/s."""
++    """128k-in / 1k-out pure decode at C4 over a 99% shared prefix; gate:
++    mean TPOT <= 30 ms (+1 ms tolerance) and output throughput >= 100 token/s."""
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/registered/npu/performance/kimi_k3/test_npu_kimi_k3_w4a8_32p_mix_in128k_out1k_decode_prefix.py` modified +6/-5
+- Risk and verification: The selected diff files include tests in `test/registered/npu/performance/kimi_k3/test_npu_kimi_k3_w4a8_32p_mix_in128k_out1k_decode_prefix.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

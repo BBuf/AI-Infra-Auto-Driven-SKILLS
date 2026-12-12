@@ -6,14 +6,14 @@
 | --- | --- |
 | `docs/cookbook/autoregressive/Meta/MuseGlimmer.mdx` | [#34271](https://github.com/sgl-project/sglang/pull/34271), [#34278](https://github.com/sgl-project/sglang/pull/34278), [#34281](https://github.com/sgl-project/sglang/pull/34281), [#35920](https://github.com/sgl-project/sglang/pull/35920), [#44527](https://github.com/sgl-project/sglang/pull/44527), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
 | `docs/src/snippets/configs/meta-models/muse-glimmer-benchmarks.jsx` | [#34271](https://github.com/sgl-project/sglang/pull/34271), [#51951](https://github.com/sgl-project/sglang/pull/51951) |
-| `docs/src/snippets/configs/meta-models/muse-glimmer.jsx` | [#34271](https://github.com/sgl-project/sglang/pull/34271), [#34323](https://github.com/sgl-project/sglang/pull/34323), [#34626](https://github.com/sgl-project/sglang/pull/34626), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#50798](https://github.com/sgl-project/sglang/pull/50798), [#51951](https://github.com/sgl-project/sglang/pull/51951) |
+| `docs/src/snippets/configs/meta-models/muse-glimmer.jsx` | [#34271](https://github.com/sgl-project/sglang/pull/34271), [#34323](https://github.com/sgl-project/sglang/pull/34323), [#34626](https://github.com/sgl-project/sglang/pull/34626), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#50798](https://github.com/sgl-project/sglang/pull/50798), [#51951](https://github.com/sgl-project/sglang/pull/51951), [#54980](https://github.com/sgl-project/sglang/pull/54980), [#56375](https://github.com/sgl-project/sglang/pull/56375), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
 | `python/sglang/cli/_commands/RadixArk--Muse-Glimmer-NVFP4.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106), [#51951](https://github.com/sgl-project/sglang/pull/51951) |
 | `python/sglang/cli/_commands/meta-models--Muse-Glimmer-30B.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106), [#51951](https://github.com/sgl-project/sglang/pull/51951) |
 | `python/sglang/srt/arg_groups/model_overrides/muse_glimmer.py` | [#37087](https://github.com/sgl-project/sglang/pull/37087), [#40971](https://github.com/sgl-project/sglang/pull/40971) |
 | `python/sglang/srt/configs/muse_glimmer.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262), [#34524](https://github.com/sgl-project/sglang/pull/34524), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#44624](https://github.com/sgl-project/sglang/pull/44624) |
 | `python/sglang/srt/configs/muse_glimmer_processing.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262) |
 | `python/sglang/srt/function_call/muse_glimmer_detector.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262), [#34781](https://github.com/sgl-project/sglang/pull/34781), [#44666](https://github.com/sgl-project/sglang/pull/44666) |
-| `python/sglang/srt/function_call/muse_glimmer_format.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262) |
+| `python/sglang/srt/function_call/muse_glimmer_format.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262), [#51173](https://github.com/sgl-project/sglang/pull/51173) |
 | `python/sglang/srt/hardware_backend/mlx/models/muse_glimmer_mlx.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262), [#37210](https://github.com/sgl-project/sglang/pull/37210) |
 | `python/sglang/srt/models/muse_glimmer.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#37510](https://github.com/sgl-project/sglang/pull/37510), [#39538](https://github.com/sgl-project/sglang/pull/39538), [#40357](https://github.com/sgl-project/sglang/pull/40357), [#44624](https://github.com/sgl-project/sglang/pull/44624), [#44845](https://github.com/sgl-project/sglang/pull/44845), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#50855](https://github.com/sgl-project/sglang/pull/50855), [#55842](https://github.com/sgl-project/sglang/pull/55842), ... (13 total) |
 | `python/sglang/srt/multimodal/processors/muse_glimmer.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262), [#47731](https://github.com/sgl-project/sglang/pull/47731) |
@@ -24,10 +24,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 38
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 42
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 38
+- 当前文档总 PR 数: 42
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -73,6 +73,10 @@
 | 2026-12-05 | [#53957](https://github.com/sgl-project/sglang/pull/53957) | merged | [Chore] ci: Update test est_time values | `test/registered/unit/function_call/test_muse_glimmer_detector.py`, `test/registered/unit/function_call/test_muse_glimmer_format.py` |
 | 2026-12-07 | [#55842](https://github.com/sgl-project/sglang/pull/55842) | merged | [Refactor] layers: Move shared helpers out of model modules to their owners | `python/sglang/srt/models/muse_glimmer.py` |
 | 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/muse_glimmer.py` |
+| 2026-12-09 | [#54980](https://github.com/sgl-project/sglang/pull/54980) | merged | [Doc] [Intel] cookbook: add validated Xeon recipes for 10 autoregressive and VLA models | `docs/src/snippets/configs/meta-models/muse-glimmer.jsx` |
+| 2026-12-10 | [#56375](https://github.com/sgl-project/sglang/pull/56375) | merged | [Doc] [CPU] cookbook: Add Intel Xeon CPU recipes for FireRed-Image-Edit and Hunyuan3D-2 | `docs/src/snippets/configs/meta-models/muse-glimmer.jsx` |
+| 2026-12-10 | [#51173](https://github.com/sgl-project/sglang/pull/51173) | merged | [Fix] parser: Muse structured output frames the constrained answer (Muse Glimmer, Muse Spark Open) | `python/sglang/srt/function_call/muse_glimmer_format.py` |
+| 2026-12-12 | [#57391](https://github.com/sgl-project/sglang/pull/57391) | merged | [Refactor] benchmark: Rename the three entries and remove `offline_throughput` | `docs/src/snippets/configs/meta-models/muse-glimmer.jsx`, `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1156,6 +1160,120 @@ diff -- python/sglang/srt/models/muse_glimmer.py
 加载器与模型实现以前通过 models 包取得权重名映射和自动加载器，现在统一从 model_loader.auto_loader 引入。应同时检查模块导入与使用重映射名称的权重加载。此次迁移本身不能用来估计服务速度变化。
 
 `from sglang.srt.model_loader.auto_loader import WeightsMapper` · [改动源码: `python/sglang/srt/layers/quantization/base_config.py`](https://github.com/sgl-project/sglang/blob/ff9b508f36b3d6ab5a26ec63e902e2a2389325a5/python/sglang/srt/layers/quantization/base_config.py) · [完整补丁 1,231 行，42 个文件，+290/−286](https://github.com/sgl-project/sglang/pull/56084/files)
+
+### PR #54980 - [Doc] [Intel] cookbook: add validated Xeon recipes for 10 autoregressive and VLA models
+
+- 链接: https://github.com/sgl-project/sglang/pull/54980
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/configs/meta-models/muse-glimmer.jsx`；关联提交 `f35b8b9cd24d`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 13 个文件，+181/-26，可读 patch 421 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/meta-models/muse-glimmer.jsx` modified +0/-1 (1 lines); hunks: -116,7 +116,6 @@ export const config = {。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/meta-models/muse-glimmer.jsx` modified +0/-1 (1 lines); hunks: -116,7 +116,6 @@ export const config = {
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/configs/meta-models/muse-glimmer.jsx
+@@ -116,7 +116,6 @@ export const config = {
+-    normalizeDeltas: (deltas, derived, base) => base.hw === "xeon" ? {} : deltas,
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/meta-models/muse-glimmer.jsx` modified +0/-1
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/configs/meta-models/muse-glimmer.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #56375 - [Doc] [CPU] cookbook: Add Intel Xeon CPU recipes for FireRed-Image-Edit and Hunyuan3D-2
+
+- 链接: https://github.com/sgl-project/sglang/pull/56375
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/configs/meta-models/muse-glimmer.jsx`；关联提交 `85cd04fee136`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 11 个文件，+39/-22，可读 patch 223 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/meta-models/muse-glimmer.jsx` modified +1/-1 (2 lines); hunks: -4,7 +4,7 @@ export const config = {。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/meta-models/muse-glimmer.jsx` modified +1/-1 (2 lines); hunks: -4,7 +4,7 @@ export const config = {
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/configs/meta-models/muse-glimmer.jsx
+@@ -4,7 +4,7 @@ export const config = {
+-    { id: "xeon", label: "XEON", vram: "CPU", vendor: "cpu" },
++    { id: "xeon", label: "XEON", vram: "CPU", vendor: "intel" },
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/meta-models/muse-glimmer.jsx` modified +1/-1
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/configs/meta-models/muse-glimmer.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #51173 - [Fix] parser: Muse structured output frames the constrained answer (Muse Glimmer, Muse Spark Open)
+
+- 链接: https://github.com/sgl-project/sglang/pull/51173
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/function_call/muse_glimmer_format.py`；关联提交 `cec3a490e1fc`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 15 个文件，+718/-53，可读 patch 1146 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/function_call/muse_glimmer_format.py` modified +16/-0 (16 lines); hunks: -8,6 +8,22。
+- 代码 diff 细节:
+  - `python/sglang/srt/function_call/muse_glimmer_format.py` modified +16/-0 (16 lines); hunks: -8,6 +8,22
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/function_call/muse_glimmer_format.py
+@@ -8,6 +8,22 @@
++END_OF_TEXT = "<|end_of_text|>"
++# IDs from the Muse checkpoints' tokenizer_config.json (Glimmer and Spark Open
++# share the tokenizer).
++MUSE_SPECIAL_TOKEN_IDS = {
++    END_OF_TEXT: 200001,
++    EOM: 200007,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/function_call/muse_glimmer_format.py` modified +16/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/muse_glimmer_format.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #57391 - [Refactor] benchmark: Rename the three entries and remove `offline_throughput`
+
+- 链接: https://github.com/sgl-project/sglang/pull/57391
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/configs/meta-models/muse-glimmer.jsx`；关联提交 `c1e8dcc57aa1`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 352 个文件，+8440/-8966，可读 patch 17764 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/meta-models/muse-glimmer.jsx` modified +1/-1 (2 lines); hunks: -87,7 +87,7 @@ export const config = {；`python/sglang/srt/models/torch_native_llama.py` modified +2/-2 (4 lines); hunks: -30,10 +30,10；`python/sglang/srt/models/zaya.py` modified +1/-1 (2 lines); hunks: -497,7 +497,7 @@ def __init__(; symbols: __init__，涉及 `__init__`；`python/sglang/benchmark/serving.py` modified +13/-2915 (2928 lines)。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/meta-models/muse-glimmer.jsx` modified +1/-1 (2 lines); hunks: -87,7 +87,7 @@ export const config = {
+  - `python/sglang/srt/models/torch_native_llama.py` modified +2/-2 (4 lines); hunks: -30,10 +30,10
+  - `python/sglang/srt/models/zaya.py` modified +1/-1 (2 lines); hunks: -497,7 +497,7 @@ def __init__(; symbols: __init__
+  - `python/sglang/benchmark/serving.py` modified +13/-2915 (2928 lines)
+  - `python/sglang/benchmark/server_traffic.py` added +2923/-0 (2923 lines)
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/configs/meta-models/muse-glimmer.jsx
+@@ -87,7 +87,7 @@ export const config = {
+-`python3 -m sglang.benchmark.serving \\
++`python3 -m sglang.benchmark.server_traffic \\
+diff -- python/sglang/srt/models/torch_native_llama.py
+@@ -30,10 +30,10 @@
+-An end-to-end example can be found in `python/sglang/benchmark/one_batch.py`.
++An end-to-end example can be found in `python/sglang/benchmark/model_batch.py`.
+-$ python3 -m sglang.benchmark.one_batch --correct \
++$ python3 -m sglang.benchmark.model_batch --correct \
+diff -- python/sglang/srt/models/zaya.py
+@@ -497,7 +497,7 @@ def __init__(
+-        # (1.6-2.25x slower than ReplicatedLinear in bench_one_batch), so the
++        # (1.6-2.25x slower than ReplicatedLinear in model_batch), so the
+diff -- python/sglang/benchmark/one_batch_server.py
+@@ -1,1845 +1,21 @@
+-"""
+-Benchmark the latency of running a single batch with a server.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/meta-models/muse-glimmer.jsx` modified +1/-1
+  - runtime: `python/sglang/srt/models/torch_native_llama.py` modified +2/-2; `python/sglang/srt/models/zaya.py` modified +1/-1; `python/sglang/benchmark/serving.py` modified +13/-2915; `python/sglang/benchmark/server_traffic.py` added +2923/-0; `python/sglang/benchmark/one_batch_server.py` modified +15/-1839; `python/sglang/benchmark/server_batch.py` added +1845/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py`, `python/sglang/benchmark/serving.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

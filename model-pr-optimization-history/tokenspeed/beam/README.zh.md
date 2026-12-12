@@ -18,8 +18,8 @@ qkv, gate = out.split([self.q_size + 2 * self.kv_size, self.q_size], -1)
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `docs/recipes/beam.md` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#2433](https://github.com/lightseekorg/tokenspeed/pull/2433), [#4278](https://github.com/lightseekorg/tokenspeed/pull/4278), [#4298](https://github.com/lightseekorg/tokenspeed/pull/4298) |
-| `python/tokenspeed/runtime/configs/beam_config.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418) |
-| `python/tokenspeed/runtime/models/beam.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#2446](https://github.com/lightseekorg/tokenspeed/pull/2446), [#2470](https://github.com/lightseekorg/tokenspeed/pull/2470), [#2543](https://github.com/lightseekorg/tokenspeed/pull/2543), [#2581](https://github.com/lightseekorg/tokenspeed/pull/2581), [#2840](https://github.com/lightseekorg/tokenspeed/pull/2840), [#2958](https://github.com/lightseekorg/tokenspeed/pull/2958), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#3022](https://github.com/lightseekorg/tokenspeed/pull/3022), [#3098](https://github.com/lightseekorg/tokenspeed/pull/3098), [#3151](https://github.com/lightseekorg/tokenspeed/pull/3151), [#3158](https://github.com/lightseekorg/tokenspeed/pull/3158), ... (16 total) |
+| `python/tokenspeed/runtime/configs/beam_config.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#4450](https://github.com/lightseekorg/tokenspeed/pull/4450) |
+| `python/tokenspeed/runtime/models/beam.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#2446](https://github.com/lightseekorg/tokenspeed/pull/2446), [#2470](https://github.com/lightseekorg/tokenspeed/pull/2470), [#2543](https://github.com/lightseekorg/tokenspeed/pull/2543), [#2581](https://github.com/lightseekorg/tokenspeed/pull/2581), [#2840](https://github.com/lightseekorg/tokenspeed/pull/2840), [#2958](https://github.com/lightseekorg/tokenspeed/pull/2958), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#3022](https://github.com/lightseekorg/tokenspeed/pull/3022), [#3098](https://github.com/lightseekorg/tokenspeed/pull/3098), [#3151](https://github.com/lightseekorg/tokenspeed/pull/3151), [#3158](https://github.com/lightseekorg/tokenspeed/pull/3158), ... (17 total) |
 | `python/tokenspeed/runtime/models/beam_dflash2.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418) |
 | `python/tokenspeed/runtime/models/beam_quant.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#2446](https://github.com/lightseekorg/tokenspeed/pull/2446) |
 | `python/tokenspeed/runtime/models/beam_sandwich_fusion.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#2446](https://github.com/lightseekorg/tokenspeed/pull/2446), [#2543](https://github.com/lightseekorg/tokenspeed/pull/2543), [#3466](https://github.com/lightseekorg/tokenspeed/pull/3466) |
@@ -28,7 +28,7 @@ qkv, gate = out.split([self.q_size + 2 * self.kv_size, self.q_size], -1)
 | `test/runtime/models/test_beam_constrained_decoding_launch.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418) |
 | `test/runtime/models/test_beam_hopper_fp8.py` | [#2581](https://github.com/lightseekorg/tokenspeed/pull/2581) |
 | `test/runtime/models/test_beam_launch.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#2544](https://github.com/lightseekorg/tokenspeed/pull/2544) |
-| `test/runtime/models/test_beam_moe_quant.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#2446](https://github.com/lightseekorg/tokenspeed/pull/2446), [#2543](https://github.com/lightseekorg/tokenspeed/pull/2543) |
+| `test/runtime/models/test_beam_moe_quant.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#2446](https://github.com/lightseekorg/tokenspeed/pull/2446), [#2543](https://github.com/lightseekorg/tokenspeed/pull/2543), [#3894](https://github.com/lightseekorg/tokenspeed/pull/3894) |
 | `test/runtime/models/test_beam_mxfp4.py` | [#2446](https://github.com/lightseekorg/tokenspeed/pull/2446) |
 | `test/runtime/models/test_beam_numerics.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#2470](https://github.com/lightseekorg/tokenspeed/pull/2470), [#3158](https://github.com/lightseekorg/tokenspeed/pull/3158), [#3228](https://github.com/lightseekorg/tokenspeed/pull/3228), [#3486](https://github.com/lightseekorg/tokenspeed/pull/3486) |
 | `test/runtime/test_beam_triton_attention.py` | [#2446](https://github.com/lightseekorg/tokenspeed/pull/2446) |
@@ -39,10 +39,10 @@ qkv, gate = out.split([self.q_size + 2 * self.kv_size, self.q_size], -1)
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [8573652c428e](https://github.com/lightseekorg/tokenspeed/commit/8573652c428e41d8c5c735fe502534092c20108c)（2026-12-08）
-- git 追溯 PR 数: 22
+- Git 时间线核对至 [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c)（2026-12-12）
+- git 追溯 PR 数: 24
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 22
+- 当前文档总 PR 数: 24
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -72,6 +72,8 @@ qkv, gate = out.split([self.q_size + 2 * self.kv_size, self.q_size], -1)
 | 2026-12-04 | [#4158](https://github.com/lightseekorg/tokenspeed/pull/4158) | merged | feat(moe): fuse the router and the shared expert into MoEBlock | `python/tokenspeed/runtime/models/beam.py` |
 | 2026-12-06 | [#4278](https://github.com/lightseekorg/tokenspeed/pull/4278) | merged | docs: refactor user guides and navigation | `docs/recipes/beam.md` |
 | 2026-12-07 | [#4298](https://github.com/lightseekorg/tokenspeed/pull/4298) | merged | docs: select hardware in each model recipe to generate its launch command | `docs/recipes/beam.md` |
+| 2026-12-09 | [#3894](https://github.com/lightseekorg/tokenspeed/pull/3894) | merged | perf(dsv41,moe): add gated BF16 MegaGate routing, MegaMHC staging, and Triton expert load recording | `test/runtime/models/test_beam_moe_quant.py`, `python/tokenspeed/runtime/models/beam.py` |
+| 2026-12-12 | [#4450](https://github.com/lightseekorg/tokenspeed/pull/4450) | merged | feat(model): serve Amazon Ergo MXFP4, BF16, and DSpark | `python/tokenspeed/runtime/configs/beam_config.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -758,6 +760,65 @@ diff -- docs/recipes/beam.md
 - 提取文件（未人工审阅）:
   - docs: `docs/recipes/beam.md` modified +39/-75
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/recipes/beam.md`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #3894 - perf(dsv41,moe): add gated BF16 MegaGate routing, MegaMHC staging, and Triton expert load recording
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/3894
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/beam.py`, `test/runtime/models/test_beam_moe_quant.py`；关联提交 `a6e01eda441d`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 87 个文件，+4525/-283，可读 patch 6994 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/runtime/models/test_beam_moe_quant.py` modified +10/-1 (11 lines); hunks: -313,7 +313,16 @@ def test_ep8_rank_hands_global_routes_and_its_expert_offset...; symbols: test_ep8_rank_hands_global_routes_and_its_expert_offset_to_the_kernel，涉及 `test_ep8_rank_hands_global_routes_and_its_expert_offset_to_the_kernel`；`python/tokenspeed/runtime/models/beam.py` modified +1/-0 (1 lines); hunks: -1086,6 +1086,7 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `test/runtime/models/test_beam_moe_quant.py` modified +10/-1 (11 lines); hunks: -313,7 +313,16 @@ def test_ep8_rank_hands_global_routes_and_its_expert_offset...; symbols: test_ep8_rank_hands_global_routes_and_its_expert_offset_to_the_kernel
+  - `python/tokenspeed/runtime/models/beam.py` modified +1/-0 (1 lines); hunks: -1086,6 +1086,7 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- test/runtime/models/test_beam_moe_quant.py
+@@ -313,7 +313,16 @@ def test_ep8_rank_hands_global_routes_and_its_expert_offset_to_the_kernel(
+-    assert layer(hidden, routes, num_global_tokens=3, max_num_tokens_per_gpu=3) is out
++    assert (
++        layer(
++            hidden,
++            routes,
++            num_global_tokens=3,
+diff -- python/tokenspeed/runtime/models/beam.py
+@@ -1086,6 +1086,7 @@ def forward(
++            routing_staged=False,
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/runtime/models/test_beam_moe_quant.py` modified +10/-1
+  - runtime: `python/tokenspeed/runtime/models/beam.py` modified +1/-0
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/models/test_beam_moe_quant.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #4450 - feat(model): serve Amazon Ergo MXFP4, BF16, and DSpark
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4450
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/configs/beam_config.py`；关联提交 `d0301812a2ea`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 48 个文件，+3244/-181，可读 patch 4117 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/configs/beam_config.py` modified +3/-14 (17 lines); hunks: -28,6 +28,8; -180,20 +182,7 @@ def cache_layer_types(self) -> list[str]:; symbols: cache_layer_types, mlp_only_layers，涉及 `cache_layer_types, mlp_only_layers`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/configs/beam_config.py` modified +3/-14 (17 lines); hunks: -28,6 +28,8; -180,20 +182,7 @@ def cache_layer_types(self) -> list[str]:; symbols: cache_layer_types, mlp_only_layers
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/configs/beam_config.py
+@@ -28,6 +28,8 @@
++from tokenspeed.runtime.configs.attention import balanced_sliding_cache_groups
+@@ -180,20 +182,7 @@ def cache_layer_types(self) -> list[str]:
+-        sliding = self.layer_types.count("sliding_attention")
+-        full = len(self.layer_types) - sliding
+-        subgroups = -(-sliding // full) if full else 1
+-        if subgroups <= 1:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/configs/beam_config.py` modified +3/-14
+- 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/configs/beam_config.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

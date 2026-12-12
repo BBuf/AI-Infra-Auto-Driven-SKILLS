@@ -10,15 +10,16 @@
 | `python/tokenspeed/runtime/layers/attention/kv_cache/qwen4_exp.py` | [#1257](https://github.com/lightseekorg/tokenspeed/pull/1257), [#1278](https://github.com/lightseekorg/tokenspeed/pull/1278) |
 | `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen4_exp.py` | [#1257](https://github.com/lightseekorg/tokenspeed/pull/1257), [#1278](https://github.com/lightseekorg/tokenspeed/pull/1278), [#1416](https://github.com/lightseekorg/tokenspeed/pull/1416), [#1797](https://github.com/lightseekorg/tokenspeed/pull/1797), [#2726](https://github.com/lightseekorg/tokenspeed/pull/2726), [#3389](https://github.com/lightseekorg/tokenspeed/pull/3389), [#3564](https://github.com/lightseekorg/tokenspeed/pull/3564), [#4147](https://github.com/lightseekorg/tokenspeed/pull/4147) |
 | `python/tokenspeed/runtime/layers/qwen4_exp_ple.py` | [#1361](https://github.com/lightseekorg/tokenspeed/pull/1361), [#1362](https://github.com/lightseekorg/tokenspeed/pull/1362), [#1416](https://github.com/lightseekorg/tokenspeed/pull/1416), [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3176](https://github.com/lightseekorg/tokenspeed/pull/3176), [#3575](https://github.com/lightseekorg/tokenspeed/pull/3575), [#3656](https://github.com/lightseekorg/tokenspeed/pull/3656) |
-| `python/tokenspeed/runtime/models/qwen4_exp.py` | [#1257](https://github.com/lightseekorg/tokenspeed/pull/1257), [#1361](https://github.com/lightseekorg/tokenspeed/pull/1361), [#1362](https://github.com/lightseekorg/tokenspeed/pull/1362), [#1416](https://github.com/lightseekorg/tokenspeed/pull/1416), [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3004](https://github.com/lightseekorg/tokenspeed/pull/3004), [#3208](https://github.com/lightseekorg/tokenspeed/pull/3208), [#3575](https://github.com/lightseekorg/tokenspeed/pull/3575), [#3656](https://github.com/lightseekorg/tokenspeed/pull/3656), [#4147](https://github.com/lightseekorg/tokenspeed/pull/4147), [#4244](https://github.com/lightseekorg/tokenspeed/pull/4244) |
-| `python/tokenspeed/runtime/models/qwen4_exp_monokernel.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957) |
+| `python/tokenspeed/runtime/models/qwen4_exp.py` | [#1257](https://github.com/lightseekorg/tokenspeed/pull/1257), [#1361](https://github.com/lightseekorg/tokenspeed/pull/1361), [#1362](https://github.com/lightseekorg/tokenspeed/pull/1362), [#1416](https://github.com/lightseekorg/tokenspeed/pull/1416), [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3004](https://github.com/lightseekorg/tokenspeed/pull/3004), [#3208](https://github.com/lightseekorg/tokenspeed/pull/3208), [#3575](https://github.com/lightseekorg/tokenspeed/pull/3575), [#3656](https://github.com/lightseekorg/tokenspeed/pull/3656), [#4147](https://github.com/lightseekorg/tokenspeed/pull/4147), [#4244](https://github.com/lightseekorg/tokenspeed/pull/4244), [#4315](https://github.com/lightseekorg/tokenspeed/pull/4315) |
+| `python/tokenspeed/runtime/models/qwen4_exp_monokernel.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4315](https://github.com/lightseekorg/tokenspeed/pull/4315) |
 | `python/tokenspeed/runtime/models/qwen4_exp_nextn.py` | [#1257](https://github.com/lightseekorg/tokenspeed/pull/1257), [#1416](https://github.com/lightseekorg/tokenspeed/pull/1416), [#2223](https://github.com/lightseekorg/tokenspeed/pull/2223), [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3001](https://github.com/lightseekorg/tokenspeed/pull/3001), [#3009](https://github.com/lightseekorg/tokenspeed/pull/3009), [#3208](https://github.com/lightseekorg/tokenspeed/pull/3208), [#3437](https://github.com/lightseekorg/tokenspeed/pull/3437), [#3575](https://github.com/lightseekorg/tokenspeed/pull/3575) |
 | `test/runtime/execution/test_qwen4_exp_prefill_graph.py` | [#1783](https://github.com/lightseekorg/tokenspeed/pull/1783), [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662) |
 | `test/runtime/models/test_qwen4_exp_draft_quantization.py` | [#4193](https://github.com/lightseekorg/tokenspeed/pull/4193) |
 | `test/runtime/test_qwen4_exp.py` | [#1257](https://github.com/lightseekorg/tokenspeed/pull/1257), [#1278](https://github.com/lightseekorg/tokenspeed/pull/1278), [#1323](https://github.com/lightseekorg/tokenspeed/pull/1323), [#1361](https://github.com/lightseekorg/tokenspeed/pull/1361), [#1362](https://github.com/lightseekorg/tokenspeed/pull/1362), [#1416](https://github.com/lightseekorg/tokenspeed/pull/1416), [#1783](https://github.com/lightseekorg/tokenspeed/pull/1783), [#2223](https://github.com/lightseekorg/tokenspeed/pull/2223), [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#2726](https://github.com/lightseekorg/tokenspeed/pull/2726), [#3001](https://github.com/lightseekorg/tokenspeed/pull/3001), [#3004](https://github.com/lightseekorg/tokenspeed/pull/3004), ... (19 total) |
+| `test/runtime/test_qwen4_exp_aux_capture.py` | [#4315](https://github.com/lightseekorg/tokenspeed/pull/4315) |
 | `test/runtime/test_qwen4_exp_cache_without_gdn.py` | [#1416](https://github.com/lightseekorg/tokenspeed/pull/1416), [#3389](https://github.com/lightseekorg/tokenspeed/pull/3389), [#3564](https://github.com/lightseekorg/tokenspeed/pull/3564) |
 | `test/runtime/test_qwen4_exp_fp4_kv.py` | [#4147](https://github.com/lightseekorg/tokenspeed/pull/4147) |
-| `test/runtime/test_qwen4_exp_monokernel_seam.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957) |
+| `test/runtime/test_qwen4_exp_monokernel_seam.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4315](https://github.com/lightseekorg/tokenspeed/pull/4315) |
 | `test/runtime/test_qwen4_exp_ple_backend.py` | [#1416](https://github.com/lightseekorg/tokenspeed/pull/1416), [#1797](https://github.com/lightseekorg/tokenspeed/pull/1797) |
 | `test/runtime/test_qwen4_exp_ple_prefetch_timing.py` | [#1362](https://github.com/lightseekorg/tokenspeed/pull/1362), [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/README.md` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957) |
@@ -51,10 +52,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [8573652c428e](https://github.com/lightseekorg/tokenspeed/commit/8573652c428e41d8c5c735fe502534092c20108c)（2026-12-08）
-- git 追溯 PR 数: 28
+- Git 时间线核对至 [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c)（2026-12-12）
+- git 追溯 PR 数: 29
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 28
+- 当前文档总 PR 数: 29
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -90,6 +91,7 @@
 | 2026-12-04 | [#4147](https://github.com/lightseekorg/tokenspeed/pull/4147) | merged | feat(qwen4): support NVFP4 QSA KV cache and MoE checkpoints | `python/tokenspeed/runtime/configs/qwen4_exp_config.py`, `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen4_exp.py`, `python/tokenspeed/runtime/models/qwen4_exp.py` |
 | 2026-12-04 | [#4193](https://github.com/lightseekorg/tokenspeed/pull/4193) | merged | perf(qwen4): serve Qwen4-35B-A3B on gfx950 with existing kernels | `test/runtime/models/test_qwen4_exp_draft_quantization.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/README.md`, `python/tokenspeed/runtime/utils/server_args.py` |
 | 2026-12-06 | [#4244](https://github.com/lightseekorg/tokenspeed/pull/4244) | merged | perf(kernel): fuse Qwen4-Exp gated residual mixing in prefill | `python/tokenspeed/runtime/models/qwen4_exp.py` |
+| 2026-12-10 | [#4315](https://github.com/lightseekorg/tokenspeed/pull/4315) | merged | feat(spec): support DFlash2 drafts for Qwen4-35B-A3B | `python/tokenspeed/runtime/models/qwen4_exp.py`, `python/tokenspeed/runtime/models/qwen4_exp_monokernel.py`, `test/runtime/test_qwen4_exp_aux_capture.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1164,6 +1166,47 @@ diff -- python/tokenspeed/runtime/models/qwen4_exp.py
 - 提取文件（未人工审阅）:
   - runtime: `python/tokenspeed/runtime/models/qwen4_exp.py` modified +26/-10
 - 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/qwen4_exp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #4315 - feat(spec): support DFlash2 drafts for Qwen4-35B-A3B
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4315
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/qwen4_exp.py`, `python/tokenspeed/runtime/models/qwen4_exp_monokernel.py`, `test/runtime/test_qwen4_exp_aux_capture.py`, `test/runtime/test_qwen4_exp_monokernel_seam.py`；关联提交 `97dc011d845e`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+642/-12，可读 patch 850 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/tokenspeed/runtime/models/qwen4_exp.py` modified +78/-4 (82 lines); hunks: -67,6 +67,7; -268,6 +269,22 @@ def _run_mlp(self, mixed: torch.Tensor, residuals, ctx: For...; symbols: _run_mlp, _capture_attention_input, Qwen4ExpLinearDecoderLayer, forward，涉及 `_run_mlp, _capture_attention_input, Qwen4ExpLinearDecoderLayer`；`python/tokenspeed/runtime/models/qwen4_exp_monokernel.py` modified +17/-0 (17 lines); hunks: -492,6 +492,7 @@ def _decode(; -501,6 +502,7 @@ def _decode(; symbols: _decode, _draft_prefix，涉及 `_decode, _draft_prefix`；`test/runtime/test_qwen4_exp_aux_capture.py` added +442/-0 (442 lines); hunks: -0,0 +1,442; symbols: _text_config, _model_dtype, _load_hc, _Mixer，涉及 `_text_config, _model_dtype, _load_hc`；`test/runtime/test_qwen4_exp_monokernel_seam.py` modified +66/-1 (67 lines); hunks: -212,15 +212,23 @@ def __init__(self) -> None:; -329,6 +337,63 @@ def test_a_launch_refuses_a_pending_residual() -> None:; symbols: __init__, forward, _MonokernelLayer, _DeltaMonokernelLayer，涉及 `__init__, forward, _MonokernelLayer`。
+- 代码 diff 细节:
+  - `python/tokenspeed/runtime/models/qwen4_exp.py` modified +78/-4 (82 lines); hunks: -67,6 +67,7; -268,6 +269,22 @@ def _run_mlp(self, mixed: torch.Tensor, residuals, ctx: For...; symbols: _run_mlp, _capture_attention_input, Qwen4ExpLinearDecoderLayer, forward
+  - `python/tokenspeed/runtime/models/qwen4_exp_monokernel.py` modified +17/-0 (17 lines); hunks: -492,6 +492,7 @@ def _decode(; -501,6 +502,7 @@ def _decode(; symbols: _decode, _draft_prefix
+  - `test/runtime/test_qwen4_exp_aux_capture.py` added +442/-0 (442 lines); hunks: -0,0 +1,442; symbols: _text_config, _model_dtype, _load_hc, _Mixer
+  - `test/runtime/test_qwen4_exp_monokernel_seam.py` modified +66/-1 (67 lines); hunks: -212,15 +212,23 @@ def __init__(self) -> None:; -329,6 +337,63 @@ def test_a_launch_refuses_a_pending_residual() -> None:; symbols: __init__, forward, _MonokernelLayer, _DeltaMonokernelLayer
+- 关键代码摘录:
+
+```diff
+diff -- python/tokenspeed/runtime/models/qwen4_exp.py
+@@ -67,6 +67,7 @@
++from tokenspeed.runtime.models.base.transformer_model import notify_target_capture
+@@ -268,6 +269,22 @@ def _run_mlp(self, mixed: torch.Tensor, residuals, ctx: ForwardContext):
++def _capture_attention_input(
++    mixed: torch.Tensor, aux_hidden_states: list[torch.Tensor] | None
++) -> None:
++    """Append a capture layer's attention input to ``aux_hidden_states``.
+diff -- python/tokenspeed/runtime/models/qwen4_exp_monokernel.py
+@@ -492,6 +492,7 @@ def _decode(
++        aux_hidden_states: list[torch.Tensor] | None = None,
+@@ -501,6 +502,7 @@ def _decode(
++        _refuse_aux_capture(aux_hidden_states)
+@@ -619,6 +621,7 @@ def _decode(
++        aux_hidden_states: list[torch.Tensor] | None = None,
+@@ -629,6 +632,7 @@ def _decode(
+diff -- test/runtime/test_qwen4_exp_aux_capture.py
+@@ -0,0 +1,442 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/tokenspeed/runtime/models/qwen4_exp.py` modified +78/-4; `python/tokenspeed/runtime/models/qwen4_exp_monokernel.py` modified +17/-0
+  - tests: `test/runtime/test_qwen4_exp_aux_capture.py` added +442/-0; `test/runtime/test_qwen4_exp_monokernel_seam.py` modified +66/-1
+- 验证与风险: 选中的变更文件包含测试 `test/runtime/test_qwen4_exp_aux_capture.py`, `test/runtime/test_qwen4_exp_monokernel_seam.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

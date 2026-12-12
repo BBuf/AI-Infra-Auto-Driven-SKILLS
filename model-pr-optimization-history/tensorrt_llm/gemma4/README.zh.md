@@ -17,20 +17,15 @@
 | `tensorrt_llm/serve/tool_parser/gemma4_parser.py` | [#12932](https://github.com/NVIDIA/TensorRT-LLM/pull/12932), [#13248](https://github.com/NVIDIA/TensorRT-LLM/pull/13248) |
 | `tests/scripts/perf-sanity/aggregated/gemma4_26b_a4b_nvfp4_blackwell.yaml` | 未匹配到收录的 PR |
 | `tests/scripts/perf/disaggregated/gemma4_26b_a4b_nvfp4_blackwell.yaml` | 未匹配到收录的 PR |
-| `tests/unittest/_torch/modeling/test_gemma4_assistant.py` | [#20671](https://github.com/NVIDIA/TensorRT-LLM/pull/20671) |
 | `tests/unittest/_torch/modeling/test_gemma4_e2e_dummy.py` | [#12932](https://github.com/NVIDIA/TensorRT-LLM/pull/12932), [#16099](https://github.com/NVIDIA/TensorRT-LLM/pull/16099), [#21993](https://github.com/NVIDIA/TensorRT-LLM/pull/21993) |
-| `tests/unittest/_torch/modeling/test_gemma4_fused_ops.py` | [#22497](https://github.com/NVIDIA/TensorRT-LLM/pull/22497) |
 | `tests/unittest/_torch/modeling/test_gemma4_multimodal.py` | [#12932](https://github.com/NVIDIA/TensorRT-LLM/pull/12932), [#14300](https://github.com/NVIDIA/TensorRT-LLM/pull/14300), [#15848](https://github.com/NVIDIA/TensorRT-LLM/pull/15848), [#16662](https://github.com/NVIDIA/TensorRT-LLM/pull/16662), [#17231](https://github.com/NVIDIA/TensorRT-LLM/pull/17231), [#18274](https://github.com/NVIDIA/TensorRT-LLM/pull/18274), [#18912](https://github.com/NVIDIA/TensorRT-LLM/pull/18912), [#20663](https://github.com/NVIDIA/TensorRT-LLM/pull/20663) |
-| `tests/unittest/_torch/modeling/test_gemma4_unified.py` | [#21255](https://github.com/NVIDIA/TensorRT-LLM/pull/21255) |
-| `tests/unittest/_torch/modeling/test_modeling_gemma4.py` | [#12932](https://github.com/NVIDIA/TensorRT-LLM/pull/12932), [#14082](https://github.com/NVIDIA/TensorRT-LLM/pull/14082), [#14300](https://github.com/NVIDIA/TensorRT-LLM/pull/14300), [#15833](https://github.com/NVIDIA/TensorRT-LLM/pull/15833), [#15848](https://github.com/NVIDIA/TensorRT-LLM/pull/15848), [#16108](https://github.com/NVIDIA/TensorRT-LLM/pull/16108), [#16509](https://github.com/NVIDIA/TensorRT-LLM/pull/16509), [#16797](https://github.com/NVIDIA/TensorRT-LLM/pull/16797), [#17557](https://github.com/NVIDIA/TensorRT-LLM/pull/17557), [#18002](https://github.com/NVIDIA/TensorRT-LLM/pull/18002), [#18547](https://github.com/NVIDIA/TensorRT-LLM/pull/18547), [#18912](https://github.com/NVIDIA/TensorRT-LLM/pull/18912), ... (14 total) |
-| `tests/unittest/_torch/modeling/test_modeling_gemma4_unified.py` | [#15768](https://github.com/NVIDIA/TensorRT-LLM/pull/15768), [#16662](https://github.com/NVIDIA/TensorRT-LLM/pull/16662) |
 | `tests/unittest/_torch/modules/test_gemma4_fused_qkv_prep.py` | [#16074](https://github.com/NVIDIA/TensorRT-LLM/pull/16074) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc)（2026-12-08）
-- git 追溯 PR 数: 29
-- 原文档显式引用补充 PR 数: 0
+- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
+- git 追溯 PR 数: 26
+- 原文档显式引用补充 PR 数: 3
 - 当前文档总 PR 数: 29
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

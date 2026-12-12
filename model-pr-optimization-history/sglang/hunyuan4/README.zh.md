@@ -20,7 +20,8 @@
 | `python/sglang/cli/_commands/tencent--Hy4-preview.json` | 未匹配到收录的 PR |
 | `python/sglang/kernels/ops/attention/dsa/hy4_flash_indexpool.py` | [#51646](https://github.com/sgl-project/sglang/pull/51646), [#52400](https://github.com/sgl-project/sglang/pull/52400), [#52692](https://github.com/sgl-project/sglang/pull/52692), [#52747](https://github.com/sgl-project/sglang/pull/52747) |
 | `python/sglang/kernels/ops/embeddings/hy4_flash_engram.py` | [#51646](https://github.com/sgl-project/sglang/pull/51646) |
-| `python/sglang/kernels/ops/layernorm/hy4_ihc.py` | [#36805](https://github.com/sgl-project/sglang/pull/36805), [#51646](https://github.com/sgl-project/sglang/pull/51646), [#53156](https://github.com/sgl-project/sglang/pull/53156) |
+| `python/sglang/kernels/ops/layernorm/hy4_ihc.py` | [#36805](https://github.com/sgl-project/sglang/pull/36805), [#51646](https://github.com/sgl-project/sglang/pull/51646), [#53156](https://github.com/sgl-project/sglang/pull/53156), [#53685](https://github.com/sgl-project/sglang/pull/53685) |
+| `python/sglang/kernels/ops/layernorm/hy4_ihc_cluster.py` | [#53685](https://github.com/sgl-project/sglang/pull/53685) |
 | `python/sglang/kernels/ops/layernorm/hy4_ihc_single_pass.py` | [#53156](https://github.com/sgl-project/sglang/pull/53156) |
 | `python/sglang/srt/configs/hy_v4.py` | [#36805](https://github.com/sgl-project/sglang/pull/36805) |
 | `python/sglang/srt/configs/hy_v4_flash.py` | 未匹配到收录的 PR |
@@ -28,25 +29,27 @@
 | `python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=512,N=384,device_name=NVIDIA_H200,dtype=fp8_w8a8,block_shape=[128, 128].json` | [#53699](https://github.com/sgl-project/sglang/pull/53699) |
 | `python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=512,N=384,device_name=NVIDIA_H200,dtype=fp8_w8a8,block_shape=[128, 128]_down.json` | [#53699](https://github.com/sgl-project/sglang/pull/53699) |
 | `python/sglang/srt/models/hunyuan_v4.py` | [#36805](https://github.com/sgl-project/sglang/pull/36805), [#42477](https://github.com/sgl-project/sglang/pull/42477) |
-| `python/sglang/srt/models/hunyuan_v4_flash.py` | [#51969](https://github.com/sgl-project/sglang/pull/51969), [#52400](https://github.com/sgl-project/sglang/pull/52400), [#52692](https://github.com/sgl-project/sglang/pull/52692), [#53156](https://github.com/sgl-project/sglang/pull/53156) |
+| `python/sglang/srt/models/hunyuan_v4_flash.py` | [#51969](https://github.com/sgl-project/sglang/pull/51969), [#52400](https://github.com/sgl-project/sglang/pull/52400), [#52692](https://github.com/sgl-project/sglang/pull/52692), [#53156](https://github.com/sgl-project/sglang/pull/53156), [#53685](https://github.com/sgl-project/sglang/pull/53685) |
 | `python/sglang/srt/models/hunyuan_v4_flash_dfly.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/models/hunyuan_v4_nextn.py` | [#36805](https://github.com/sgl-project/sglang/pull/36805), [#42477](https://github.com/sgl-project/sglang/pull/42477) |
 | `python/sglang/srt/models/hunyuan_v4_vl.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/multimodal/processors/hy_v4_vl.py` | 未匹配到收录的 PR |
+| `test/registered/kernels/benchmark/layernorm/bench_hy4_ihc_cluster.py` | [#53685](https://github.com/sgl-project/sglang/pull/53685) |
 | `test/registered/kernels/ops/attention/test_hy4_flash_indexpool_topk.py` | [#52400](https://github.com/sgl-project/sglang/pull/52400) |
 | `test/registered/kernels/ops/attention/test_hy4_flash_indexpool_verify.py` | [#52692](https://github.com/sgl-project/sglang/pull/52692) |
 | `test/registered/kernels/ops/attention/test_hy4_hpc_gated_mla.py` | [#36805](https://github.com/sgl-project/sglang/pull/36805) |
 | `test/registered/kernels/ops/layernorm/test_hy4_decode_kernels.py` | [#36805](https://github.com/sgl-project/sglang/pull/36805), [#51646](https://github.com/sgl-project/sglang/pull/51646) |
 | `test/registered/kernels/ops/layernorm/test_hy4_hpc_ihc.py` | [#36805](https://github.com/sgl-project/sglang/pull/36805) |
+| `test/registered/kernels/ops/layernorm/test_hy4_ihc_cluster.py` | [#53685](https://github.com/sgl-project/sglang/pull/53685) |
 | `test/registered/kernels/ops/layernorm/test_hy4_ihc_single_pass.py` | [#53156](https://github.com/sgl-project/sglang/pull/53156) |
 | `test/registered/unit/models/test_hunyuan_v4.py` | [#36805](https://github.com/sgl-project/sglang/pull/36805) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 16
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 17
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 16
+- 当前文档总 PR 数: 17
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -70,6 +73,7 @@
 | 2026-11-30 | [#52692](https://github.com/sgl-project/sglang/pull/52692) | merged | [Perf] hunyuan_v4_flash: Fuse the IndexPool target-verify cache update into one kernel | `python/sglang/srt/models/hunyuan_v4_flash.py`, `python/sglang/kernels/ops/attention/dsa/hy4_flash_indexpool.py`, `test/registered/kernels/ops/attention/test_hy4_flash_indexpool_verify.py` |
 | 2026-12-06 | [#52950](https://github.com/sgl-project/sglang/pull/52950) | merged | [Doc] cookbook: Enable the Hunyuan reasoning and tool-call parsers for Hy4-flash | `docs/src/snippets/configs/tencent/hy4-flash.jsx`, `python/sglang/cli/_commands/tencent--Hy4-flash-FP8.json`, `python/sglang/cli/_commands/tencent--Hy4-flash.json` |
 | 2026-12-07 | [#53699](https://github.com/sgl-project/sglang/pull/53699) | merged | [Perf] fused_moe: Add H200 Triton 3.8.0 configs for Hy4-Flash FP8 at TP4 | `python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=512,N=384,device_name=NVIDIA_H200,dtype=fp8_w8a8,block_shape=[128, 128].json`, `python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=512,N=384,device_name=NVIDIA_H200,dtype=fp8_w8a8,block_shape=[128, 128]_down.json` |
+| 2026-12-09 | [#53685](https://github.com/sgl-project/sglang/pull/53685) | merged | [Perf] [NVIDIA] hunyuan_v4_flash: Run small-batch iHC post + pre + RMSNorm in a cluster CUDA kernel on SM90 | `python/sglang/srt/models/hunyuan_v4_flash.py`, `test/registered/kernels/ops/layernorm/test_hy4_ihc_cluster.py`, `python/sglang/kernels/ops/layernorm/hy4_ihc_cluster.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -653,6 +657,48 @@ No textual patch was returned by GitHub for the selected changed files.
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=512,N=384,device_name=NVIDIA_H200,dtype=fp8_w8a8,block_shape=[128, 128].json` added +200/-0; `python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=512,N=384,device_name=NVIDIA_H200,dtype=fp8_w8a8,block_shape=[128, 128]_down.json` added +200/-0
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=512,N=384,device_name=NVIDIA_H200,dtype=fp8_w8a8,block_shape=[128, 128].json`, `python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=512,N=384,device_name=NVIDIA_H200,dtype=fp8_w8a8,block_shape=[128, 128]_down.json`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #53685 - [Perf] [NVIDIA] hunyuan_v4_flash: Run small-batch iHC post + pre + RMSNorm in a cluster CUDA kernel on SM90
+
+- 链接: https://github.com/sgl-project/sglang/pull/53685
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/kernels/ops/layernorm/hy4_ihc.py`, `python/sglang/kernels/ops/layernorm/hy4_ihc_cluster.py`, `python/sglang/srt/models/hunyuan_v4_flash.py`, `test/registered/kernels/benchmark/layernorm/bench_hy4_ihc_cluster.py`, `test/registered/kernels/ops/layernorm/test_hy4_ihc_cluster.py`；关联提交 `3796891e0b40`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 7 个文件，+1556/-7，可读 patch 1746 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/hunyuan_v4_flash.py` modified +99/-4 (103 lines); hunks: -31,6 +31,10; -42,6 +46,8; symbols: _combine_eager, _takes_fp8_group_pair, HYV4FlashAttention, __init__，涉及 `_combine_eager, _takes_fp8_group_pair, HYV4FlashAttention`；`test/registered/kernels/ops/layernorm/test_hy4_ihc_cluster.py` added +326/-0 (326 lines); hunks: -0,0 +1,326; symbols: _inputs, randn, rand, _rms，涉及 `_inputs, randn, rand`；`python/sglang/kernels/ops/layernorm/hy4_ihc_cluster.py` added +271/-0 (271 lines); hunks: -0,0 +1,271; symbols: ClusterConfig, _Variant, _round_up, _static_smem_bytes，涉及 `ClusterConfig, _Variant, _round_up`；`test/registered/kernels/benchmark/layernorm/bench_hy4_ihc_cluster.py` added +120/-0 (120 lines); hunks: -0,0 +1,120; symbols: _inputs, randn, _cluster, run，涉及 `_inputs, randn, _cluster`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/hunyuan_v4_flash.py` modified +99/-4 (103 lines); hunks: -31,6 +31,10; -42,6 +46,8; symbols: _combine_eager, _takes_fp8_group_pair, HYV4FlashAttention, __init__
+  - `test/registered/kernels/ops/layernorm/test_hy4_ihc_cluster.py` added +326/-0 (326 lines); hunks: -0,0 +1,326; symbols: _inputs, randn, rand, _rms
+  - `python/sglang/kernels/ops/layernorm/hy4_ihc_cluster.py` added +271/-0 (271 lines); hunks: -0,0 +1,271; symbols: ClusterConfig, _Variant, _round_up, _static_smem_bytes
+  - `test/registered/kernels/benchmark/layernorm/bench_hy4_ihc_cluster.py` added +120/-0 (120 lines); hunks: -0,0 +1,120; symbols: _inputs, randn, _cluster, run
+  - `python/sglang/kernels/ops/layernorm/hy4_ihc.py` modified +76/-1 (77 lines); hunks: -7,6 +7,10; -761,7 +765,9 @@ def hy4_ihc_post_pre_norm(; symbols: hy4_ihc_post_pre_norm, _hy4_ihc_post_pre_norm_triton
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/hunyuan_v4_flash.py
+@@ -31,6 +31,10 @@
++from sglang.kernels.ops.layernorm.hy4_ihc_cluster import (
++    hy4_ihc_cluster_supported,
++    prepare_hy4_ihc_cluster,
++)
+@@ -42,6 +46,8 @@
++from sglang.srt.environ import envs
+diff -- test/registered/kernels/ops/layernorm/test_hy4_ihc_cluster.py
+@@ -0,0 +1,326 @@
++"""Thread-block-cluster Hy4 iHC post + pre + RMSNorm against an fp32 reference,
++the single-pass Triton kernels and the fp8 group quant op."""
++import functools
++import sys
++import pytest
++import torch
+diff -- python/sglang/kernels/ops/layernorm/hy4_ihc_cluster.py
+@@ -0,0 +1,271 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/hunyuan_v4_flash.py` modified +99/-4; `python/sglang/kernels/ops/layernorm/hy4_ihc_cluster.py` added +271/-0; `python/sglang/kernels/ops/layernorm/hy4_ihc.py` modified +76/-1
+  - tests: `test/registered/kernels/ops/layernorm/test_hy4_ihc_cluster.py` added +326/-0; `test/registered/kernels/benchmark/layernorm/bench_hy4_ihc_cluster.py` added +120/-0
+- 验证与风险: 选中的变更文件包含测试 `test/registered/kernels/ops/layernorm/test_hy4_ihc_cluster.py`, `test/registered/kernels/benchmark/layernorm/bench_hy4_ihc_cluster.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

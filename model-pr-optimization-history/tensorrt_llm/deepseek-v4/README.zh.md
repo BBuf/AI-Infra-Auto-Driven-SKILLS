@@ -45,34 +45,28 @@
 | `tensorrt_llm/_torch/configs/deepseek_v41.py` | [#19727](https://github.com/NVIDIA/TensorRT-LLM/pull/19727), [#21438](https://github.com/NVIDIA/TensorRT-LLM/pull/21438), [#22414](https://github.com/NVIDIA/TensorRT-LLM/pull/22414), [#22866](https://github.com/NVIDIA/TensorRT-LLM/pull/22866) |
 | `tensorrt_llm/_torch/configs/deepseekv4.py` | [#15414](https://github.com/NVIDIA/TensorRT-LLM/pull/15414) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/a2a_experts.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/common.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/engram_hash.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/__init__.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/__init__.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/attention.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/core.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/megamoe.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/weights.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/__init__.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/attention.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/core.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/weights.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/modeling.py` | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/a2a_experts.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/attention.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/megamoe.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/modeling.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/attention/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/attention/csa2_gen_fmha.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/attention/csa2_rms_norm_mxfp8.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/engram/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/engram/engram_adp_exchange.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/cute_dsl_megamoe_nvfp4.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_expert_slots.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_pack_experts.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_placement.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_shared_expert.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_stage_inputs.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/moe/megamoe_workspace.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/residual/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/residual/hc_collapse.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/ops/residual/hc_lagged_coefficients.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/weights.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/attention.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/megamoe.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/modeling.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/weights.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/attention.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/modeling.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/modeling.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/attention/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/attention/csa2_compress_decode.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
@@ -81,17 +75,23 @@
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/moe/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/ops/moe/cute_dsl_moe_nvfp4.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/prefill_graphs.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/weights.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/weights.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/attention.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
-| ... | 266 more files omitted from table; all were used for git tracing. |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/attention.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/modeling.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/weights.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/image_input.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/limits.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/loaders.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792), [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) |
+| `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/ops/__init__.py` | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) |
+| ... | 297 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc)（2026-12-08）
-- git 追溯 PR 数: 76
+- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
+- git 追溯 PR 数: 82
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 76
+- 当前文档总 PR 数: 82
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -175,6 +175,12 @@
 | 2026-12-07 | [#22792](https://github.com/NVIDIA/TensorRT-LLM/pull/22792) | merged | [TRTLLM-18168][feat] DeepSeek-V4.1: Flash NVFP4 modeling_v2 targets | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__tep8_moe_tp4_ep2/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/modeling.py` |
 | 2026-12-07 | [#22971](https://github.com/NVIDIA/TensorRT-LLM/pull/22971) | merged | [TRTLLM-18337][test] Add multi-node DeepSeek V4.1 Flash stress coverage | `tests/integration/defs/stress_test/disaggregated/configs/deepseek_v41_flash_1p1d_dep4.yaml`, `tests/integration/defs/deepseek_v41_gsm8k.py` |
 | 2026-12-07 | [#23184](https://github.com/NVIDIA/TensorRT-LLM/pull/23184) | merged | [None][perf] Blackwell MoE: add CuTe-DSL FusedRouterV4 with TMEM/PDL deadlock fix | `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_fused_router_quant.py`, `tests/unittest/_torch/moe/test_dsv4_fused_router_quant.py` |
+| 2026-12-09 | [#18345](https://github.com/NVIDIA/TensorRT-LLM/pull/18345) | merged | [None][fix] two silent DeepSeek-V4 defects: prompt handoff and withheld stream text | `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py`, `tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py` |
+| 2026-12-10 | [#23591](https://github.com/NVIDIA/TensorRT-LLM/pull/23591) | merged | [TRTLLM-18601][fix] Fix GB300 post-merge MPI root launch and _precision import in DeepSeek-V4.1 tests | `tests/unittest/_torch/modeling_v2/models/deepseek_v41/test_modeling_v2_deepseek_v41_launch.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/moe/_moe_a2a_op_matrix.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_placement_invariance.py` |
+| 2026-12-10 | [#23299](https://github.com/NVIDIA/TensorRT-LLM/pull/23299) | merged | [None][perf] Blackwell MoE: integrate SM103 Low-M tcgen05 FC1/FC2 kernels and M-way parallel Split-K route-quant | `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tests/unittest/_torch/moe/test_dsv4_route_quant.py` |
+| 2026-12-11 | [#23500](https://github.com/NVIDIA/TensorRT-LLM/pull/23500) | merged | [TRTLLM-18168][feat] DeepSeek-V4.1 modeling_v2: multimodal, bounded replay on generation, and default target | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/core.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/core.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/attention.py` |
+| 2026-12-11 | [#23732](https://github.com/NVIDIA/TensorRT-LLM/pull/23732) | merged | [None][test] Add DeepSeek-V4.1-Flash NVFP4 AgentX Pareto perf-sanity cases | `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con7000_ctx5_dep2_gen1_dep8_eplb384_dspark3_ccb-NIXL.yaml`, `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con7600_ctx7_dep2_gen1_dep32_eplb416_dspark5_ccb-NIXL.yaml`, `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con84_ctx1_dep2_gen4_tep8_eplb0_dspark5_ccb-NIXL.yaml` |
+| 2026-12-12 | [#22100](https://github.com/NVIDIA/TensorRT-LLM/pull/22100) | merged | [None][feat] Adaptive EPLB: replicate hot experts and re-route tokens while decoding, with DSv4 + Kimi K3.1 on MegaMoE | `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py`, `tests/unittest/_torch/moe/test_dsv4_route_quant.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2841,6 +2847,235 @@ AIPerf 以并发 512 发起 50,000 次请求，每次输入 8,192 个 token，�
 Blackwell 上 DeepSeek 的 CuTe-DSL 路由与量化路径复用同一份 BF16 隐状态，使用 TMEM 执行路由，并通过支持条件筛选形状。启用 PDL 时须特别核验同步与存储生命周期。应分别运行有无 PDL 的配置，对齐参考专家编号和权重。
 
 `if supports_fused_router_quant(hidden_states, self.weight):` · [改动源码: `tensorrt_llm/_torch/models/modeling_deepseekv4.py`](https://github.com/NVIDIA/TensorRT-LLM/blob/1056875fdec76c1b264e05e45d7058d354ce8a31/tensorrt_llm/_torch/models/modeling_deepseekv4.py) · [完整补丁 3,537 行，6 个文件，+3378/−17](https://github.com/NVIDIA/TensorRT-LLM/pull/23184/files)
+
+### PR #18345 - [None][fix] two silent DeepSeek-V4 defects: prompt handoff and withheld stream text
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/18345
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py`, `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py`；关联提交 `d33ea2ec1ced`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+191/-5，可读 patch 247 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py` modified +76/-0 (76 lines); hunks: -288,6 +288,82 @@ def test_deepseek_v4_chat_template_renders_developer_tools_...; symbols: test_deepseek_v4_chat_template_renders_developer_tools_and_latest_reminder, test_deepseek_v4_chat_template_ends_on_handoff_after_trailing_reminder, test_deepseek_v4_chat_template_defers_handoff_past_every_trailing_reminder, test_deepseek_v4_chat_template_keeps_handoff_before_mid_conversation_reminder，涉及 `test_deepseek_v4_chat_template_renders_developer_tools_and_latest_reminder, test_deepseek_v4_chat_template_ends_on_handoff_after_trailing_reminder, test_deepseek_v4_chat_template_defers_handoff_past_every_trailing_reminder`；`tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py` modified +55/-5 (60 lines); hunks: -277,6 +277,20 @@ def _render_user_content(message: dict[str, Any]) -> str:; -369,16 +383,55 @@ def _render_message(; symbols: _render_user_content, _only_reminders_follow, _render_message, _map_trailing_system_to_reminder，涉及 `_render_user_content, _only_reminders_follow, _render_message`。
+- 代码 diff 细节:
+  - `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py` modified +76/-0 (76 lines); hunks: -288,6 +288,82 @@ def test_deepseek_v4_chat_template_renders_developer_tools_...; symbols: test_deepseek_v4_chat_template_renders_developer_tools_and_latest_reminder, test_deepseek_v4_chat_template_ends_on_handoff_after_trailing_reminder, test_deepseek_v4_chat_template_defers_handoff_past_every_trailing_reminder, test_deepseek_v4_chat_template_keeps_handoff_before_mid_conversation_reminder
+  - `tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py` modified +55/-5 (60 lines); hunks: -277,6 +277,20 @@ def _render_user_content(message: dict[str, Any]) -> str:; -369,16 +383,55 @@ def _render_message(; symbols: _render_user_content, _only_reminders_follow, _render_message, _map_trailing_system_to_reminder
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/llmapi/test_deepseek_v4_tokenizer.py
+@@ -288,6 +288,82 @@ def test_deepseek_v4_chat_template_renders_developer_tools_and_latest_reminder()
++def test_deepseek_v4_chat_template_ends_on_handoff_after_trailing_reminder():
++    """A trailing reminder must not swallow the generation prompt.
++    Clients append transient system messages (task nags, background-task
++    notifications) after the last user turn; those are re-roled to
++    `latest_reminder`. The reminder itself never emits a turn boundary, so
++    without deferring the handoff the prompt ends inside the reminder text with
+diff -- tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py
+@@ -277,6 +277,20 @@ def _render_user_content(message: dict[str, Any]) -> str:
++def _only_reminders_follow(index: int, messages: list[dict[str, Any]]) -> bool:
++    """True when every message after `index` is a ``latest_reminder``.
++    A reminder carries its own token but never emits a turn boundary, so when
++    reminders are all that remains there is no assistant message for the
++    preceding user turn to hand the floor to. Deferring the handoff past them
++    keeps the prompt ending on it; emitting it early leaves the prompt ending
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py` modified +76/-0
+  - runtime: `tensorrt_llm/tokenizer/deepseek_v4/tokenizer.py` modified +55/-5
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/llmapi/test_deepseek_v4_tokenizer.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #23591 - [TRTLLM-18601][fix] Fix GB300 post-merge MPI root launch and _precision import in DeepSeek-V4.1 tests
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23591
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_placement_invariance.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_target_layer_matrix.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/moe/_moe_a2a_op_matrix.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/test_modeling_v2_deepseek_v41_launch.py`；关联提交 `84c1da9754ba`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+34/-8，可读 patch 81 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/unittest/_torch/modeling_v2/models/deepseek_v41/test_modeling_v2_deepseek_v41_launch.py` modified +26/-0 (26 lines); hunks: -63,3 +63,29 @@ def test_deadlines_end_before_the_ci_timeouts(launcher, entry):; symbols: test_deadlines_end_before_the_ci_timeouts, test_mpirun_launchers_allow_root_containers, test_moe_a2a_worker_adds_modeling_v2_root_for_fp4_helpers，涉及 `test_deadlines_end_before_the_ci_timeouts, test_mpirun_launchers_allow_root_containers, test_moe_a2a_worker_adds_modeling_v2_root_for_fp4_helpers`；`tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/moe/_moe_a2a_op_matrix.py` modified +5/-2 (7 lines); hunks: -428,8 +428,11 @@ def check_trtllm_composition(M) -> None:; symbols: check_trtllm_composition，涉及 `check_trtllm_composition`；`tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_placement_invariance.py` modified +1/-0 (1 lines); hunks: -245,6 +245,7 @@ def _spawn_ranks() -> None:; symbols: _spawn_ranks，涉及 `_spawn_ranks`；`tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_target_layer_matrix.py` modified +1/-0 (1 lines); hunks: -302,6 +302,7 @@ def _spawn_ranks() -> None:; symbols: _spawn_ranks，涉及 `_spawn_ranks`。
+- 代码 diff 细节:
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v41/test_modeling_v2_deepseek_v41_launch.py` modified +26/-0 (26 lines); hunks: -63,3 +63,29 @@ def test_deadlines_end_before_the_ci_timeouts(launcher, entry):; symbols: test_deadlines_end_before_the_ci_timeouts, test_mpirun_launchers_allow_root_containers, test_moe_a2a_worker_adds_modeling_v2_root_for_fp4_helpers
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/moe/_moe_a2a_op_matrix.py` modified +5/-2 (7 lines); hunks: -428,8 +428,11 @@ def check_trtllm_composition(M) -> None:; symbols: check_trtllm_composition
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_placement_invariance.py` modified +1/-0 (1 lines); hunks: -245,6 +245,7 @@ def _spawn_ranks() -> None:; symbols: _spawn_ranks
+  - `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_target_layer_matrix.py` modified +1/-0 (1 lines); hunks: -302,6 +302,7 @@ def _spawn_ranks() -> None:; symbols: _spawn_ranks
+- 关键代码摘录:
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v41/test_modeling_v2_deepseek_v41_launch.py
+@@ -63,3 +63,29 @@ def test_deadlines_end_before_the_ci_timeouts(launcher, entry):
++@pytest.mark.parametrize(
++    "launcher",
++    [
++        "flash_nvfp4__sm_103__dep/ops/moe/_cute_dsl_megamoe_nvfp4_op_matrix.py",
++        "ops/moe/_moe_a2a_op_matrix.py",
++        "ops/moe/_moe_a2a_vs_stock.py",
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/moe/_moe_a2a_op_matrix.py
+@@ -428,8 +428,11 @@ def check_trtllm_composition(M) -> None:
+-    # the MoE tests' helpers (`tests/unittest/_torch/modeling_v2/moe`)
+-    sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "moe"))
++    # the modeling_v2 test root (`_precision`, `_validating`) and MoE helpers (`_fp4_moe_test_utils`)
++    mv2_tests = Path(__file__).resolve().parents[4]
++    for helper_dir in (mv2_tests, mv2_tests / "moe"):
++        if str(helper_dir) not in sys.path:
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_placement_invariance.py
+@@ -245,6 +245,7 @@ def _spawn_ranks() -> None:
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/unittest/_torch/modeling_v2/models/deepseek_v41/test_modeling_v2_deepseek_v41_launch.py` modified +26/-0; `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/moe/_moe_a2a_op_matrix.py` modified +5/-2; `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_placement_invariance.py` modified +1/-0; `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_target_layer_matrix.py` modified +1/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling_v2/models/deepseek_v41/test_modeling_v2_deepseek_v41_launch.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/ops/moe/_moe_a2a_op_matrix.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_placement_invariance.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v41/_megamoe_target_layer_matrix.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #23299 - [None][perf] Blackwell MoE: integrate SM103 Low-M tcgen05 FC1/FC2 kernels and M-way parallel Split-K route-quant
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23299
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_deepseekv4.py`, `tensorrt_llm/_torch/models/modeling_deepseekv41.py`, `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py`, `tests/unittest/_torch/moe/test_deepseek_v41_shared_moe.py`, `tests/unittest/_torch/moe/test_dsv4_route_quant.py`；关联提交 `9622db89d1be`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 28 个文件，+5460/-82，可读 patch 6055 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +46/-2 (48 lines); hunks: -1741,11 +1741,17 @@ def full_tp_shared_expert_weights(shared_experts: GatedM...; -1758,6 +1764,36 @@ def full_tp_shared_expert_forward(; symbols: full_tp_shared_expert_weights, full_tp_shared_expert_forward, __init__, _compute_shared_output，涉及 `full_tp_shared_expert_weights, full_tp_shared_expert_forward, __init__`；`tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +6/-0 (6 lines); hunks: -382,6 +382,9 @@ class _AttentionDPEngramEmbeddings:; -1695,6 +1698,9 @@ def __init__(self, model_config: ModelConfig[PretrainedCon...; symbols: _AttentionDPEngramEmbeddings, __init__，涉及 `_AttentionDPEngramEmbeddings, __init__`；`tests/unittest/_torch/moe/test_dsv4_route_quant.py` modified +327/-0 (327 lines); hunks: -300,3 +300,330 @@ def run(one_cluster, route_only, weights_dtype):; symbols: run, test_sm103_splitk_route_quant_is_bitwise_and_cuda_graph_safe, _spy_rq，涉及 `run, test_sm103_splitk_route_quant_is_bitwise_and_cuda_graph_safe, _spy_rq`；`tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py` modified +69/-0 (69 lines); hunks: -1336,6 +1336,7 @@ def dsv4_route_nvfp4_quant(; -1546,6 +1547,74 @@ def dsv4_route_nvfp4_quant(; symbols: dsv4_route_nvfp4_quant，涉及 `dsv4_route_nvfp4_quant`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +46/-2 (48 lines); hunks: -1741,11 +1741,17 @@ def full_tp_shared_expert_weights(shared_experts: GatedM...; -1758,6 +1764,36 @@ def full_tp_shared_expert_forward(; symbols: full_tp_shared_expert_weights, full_tp_shared_expert_forward, __init__, _compute_shared_output
+  - `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +6/-0 (6 lines); hunks: -382,6 +382,9 @@ class _AttentionDPEngramEmbeddings:; -1695,6 +1698,9 @@ def __init__(self, model_config: ModelConfig[PretrainedCon...; symbols: _AttentionDPEngramEmbeddings, __init__
+  - `tests/unittest/_torch/moe/test_dsv4_route_quant.py` modified +327/-0 (327 lines); hunks: -300,3 +300,330 @@ def run(one_cluster, route_only, weights_dtype):; symbols: run, test_sm103_splitk_route_quant_is_bitwise_and_cuda_graph_safe, _spy_rq
+  - `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py` modified +69/-0 (69 lines); hunks: -1336,6 +1336,7 @@ def dsv4_route_nvfp4_quant(; -1546,6 +1547,74 @@ def dsv4_route_nvfp4_quant(; symbols: dsv4_route_nvfp4_quant
+  - `tests/unittest/_torch/moe/test_deepseek_v41_shared_moe.py` modified +9/-2 (11 lines); hunks: -402,16 +402,23 @@ def _run_shared_moe(; symbols: _run_shared_moe, run_piece
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv4.py
+@@ -1741,11 +1741,17 @@ def full_tp_shared_expert_weights(shared_experts: GatedMLP, piece: int, pieces:
+-    x: torch.Tensor, weights, swiglu_limit: Optional[float]
++    x: torch.Tensor,
++    weights,
++    swiglu_limit: Optional[float],
++    *,
++    use_sm103_fast_fc1: bool = False,
+diff -- tensorrt_llm/_torch/models/modeling_deepseekv41.py
+@@ -382,6 +382,9 @@ class _AttentionDPEngramEmbeddings:
++# On SM103, native low-M tcgen05 FC1/FC2 kernels serve un-finalized attention-TP MoE calls up to this many rows
++# (MoEDecodeOptions.sm103_lowm_moe_rows).
++_MOE_SM103_LOWM_ROWS = 48
+@@ -1695,6 +1698,9 @@ def __init__(self, model_config: ModelConfig[PretrainedConfig], *args, **kwargs)
++            sm103_lowm_moe_rows=_MOE_SM103_LOWM_ROWS,
++            sm103_lowm_route_quant=True,
+diff -- tests/unittest/_torch/moe/test_dsv4_route_quant.py
+@@ -300,3 +300,330 @@ def run(one_cluster, route_only, weights_dtype):
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/models/modeling_deepseekv4.py` modified +46/-2; `tensorrt_llm/_torch/models/modeling_deepseekv41.py` modified +6/-0; `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py` modified +69/-0
+  - tests: `tests/unittest/_torch/moe/test_dsv4_route_quant.py` modified +327/-0; `tests/unittest/_torch/moe/test_deepseek_v41_shared_moe.py` modified +9/-2
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/moe/test_dsv4_route_quant.py`, `tests/unittest/_torch/moe/test_deepseek_v41_shared_moe.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #23500 - [TRTLLM-18168][feat] DeepSeek-V4.1 modeling_v2: multimodal, bounded replay on generation, and default target
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23500
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/a2a_experts.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/__init__.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/__init__.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/attention.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/core.py` 等 112 个文件；关联提交 `ddf97848ee65`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 121 个文件，+11928/-417，可读 patch 14107 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/core.py` added +1886/-0 (1886 lines); hunks: -0,0 +1,1886; symbols: _Engram, __init__, load, _lookup，涉及 `_Engram, __init__, load`；`tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/core.py` added +1668/-0 (1668 lines); hunks: -0,0 +1,1668; symbols: _Engram, __init__, load, _lookup，涉及 `_Engram, __init__, load`；`tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/attention.py` added +1326/-0 (1326 lines); hunks: -0,0 +1,1326; symbols: _note, _sparse_workspace, StepCtx, _unpublished_history，涉及 `_note, _sparse_workspace, StepCtx`；`tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/attention.py` added +1109/-0 (1109 lines); hunks: -0,0 +1,1109; symbols: _note, StepCtx, _unpublished_history, _swa_plan，涉及 `_note, StepCtx, _unpublished_history`。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/core.py` added +1886/-0 (1886 lines); hunks: -0,0 +1,1886; symbols: _Engram, __init__, load, _lookup
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/core.py` added +1668/-0 (1668 lines); hunks: -0,0 +1,1668; symbols: _Engram, __init__, load, _lookup
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/attention.py` added +1326/-0 (1326 lines); hunks: -0,0 +1,1326; symbols: _note, _sparse_workspace, StepCtx, _unpublished_history
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/attention.py` added +1109/-0 (1109 lines); hunks: -0,0 +1,1109; symbols: _note, StepCtx, _unpublished_history, _swa_plan
+  - `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/megamoe.py` added +404/-0 (404 lines); hunks: -0,0 +1,404; symbols: MegaMoeConfig, local_slots, resolve_megamoe_config, layer_assignments
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/core.py
+@@ -0,0 +1,1886 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""ModelingV2 target: deepseek-v4.1-flash-nvfp4 / sm_103 / default (attention-TP path).
++DeepSeek-V4.1-Flash, modelopt MIXED_PRECISION export: 40 layers, hidden 5120,
++64 query heads of dim 512 (one shared KV head), q-LoRA 1280, 384 routed experts
++at top-6 plus one shared expert (intermediate 2304). Routed experts are NVFP4
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/core.py
+@@ -0,0 +1,1668 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""ModelingV2 target: deepseek-v4.1-flash-nvfp4 / sm_103 / dep (the generation role at 8 or 32 ranks).
++DeepSeek-V4.1-Flash, modelopt MIXED_PRECISION export: 40 layers, hidden 5120,
++64 query heads of dim 512 (one shared KV head), q-LoRA 1280, 384 routed experts
++at top-6 plus one shared expert (intermediate 2304). Routed experts are NVFP4
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/attention.py
+@@ -0,0 +1,1326 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/core.py` added +1886/-0; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/core.py` added +1668/-0; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/attention.py` added +1326/-0; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_tp/attention.py` added +1109/-0; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__default/attention_dp/megamoe.py` added +404/-0; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep/attention.py` modified +270/-31
+  - tests: `tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/test_modeling_v2_dep2_remote_tail.py` added +356/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling_v2/models/deepseek_v41/flash_nvfp4__sm_103__dep2/test_modeling_v2_dep2_remote_tail.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #23732 - [None][test] Add DeepSeek-V4.1-Flash NVFP4 AgentX Pareto perf-sanity cases
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23732
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con7000_ctx5_dep2_gen1_dep8_eplb384_dspark3_ccb-NIXL.yaml`, `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con7600_ctx7_dep2_gen1_dep32_eplb416_dspark5_ccb-NIXL.yaml`, `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con84_ctx1_dep2_gen4_tep8_eplb0_dspark5_ccb-NIXL.yaml`；关联提交 `093d544f0bf4`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+714/-37，可读 patch 862 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con7000_ctx5_dep2_gen1_dep8_eplb384_dspark3_ccb-NIXL.yaml` added +199/-0 (199 lines); hunks: -0,0 +1,199；`tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con7600_ctx7_dep2_gen1_dep32_eplb416_dspark5_ccb-NIXL.yaml` added +195/-0 (195 lines); hunks: -0,0 +1,195；`tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con84_ctx1_dep2_gen4_tep8_eplb0_dspark5_ccb-NIXL.yaml` added +156/-0 (156 lines); hunks: -0,0 +1,156。
+- 代码 diff 细节:
+  - `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con7000_ctx5_dep2_gen1_dep8_eplb384_dspark3_ccb-NIXL.yaml` added +199/-0 (199 lines); hunks: -0,0 +1,199
+  - `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con7600_ctx7_dep2_gen1_dep32_eplb416_dspark5_ccb-NIXL.yaml` added +195/-0 (195 lines); hunks: -0,0 +1,195
+  - `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con84_ctx1_dep2_gen4_tep8_eplb0_dspark5_ccb-NIXL.yaml` added +156/-0 (156 lines); hunks: -0,0 +1,156
+- 关键代码摘录:
+
+```diff
+diff -- tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con7000_ctx5_dep2_gen1_dep8_eplb384_dspark3_ccb-NIXL.yaml
+@@ -0,0 +1,199 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# DeepSeek-V4.1-Flash NVFP4, AgentX agentic trace replay, disaggregated (GB300).
++# The high-throughput point of the AgentX Pareto:
++#   5 x DEP2 ctx + 1 x DEP8 gen (batch 320, DSpark k=3, MegaMoE CuTe DSL with
+diff -- tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con7600_ctx7_dep2_gen1_dep32_eplb416_dspark5_ccb-NIXL.yaml
+@@ -0,0 +1,195 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# DeepSeek-V4.1-Flash NVFP4, AgentX agentic trace replay, disaggregated (GB300).
++# The middle point of the AgentX Pareto:
++#   7 x DEP2 ctx + 1 x DEP32 gen (batch 25, DSpark k=5, MegaMoE CuTe DSL with
+diff -- tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con84_ctx1_dep2_gen4_tep8_eplb0_dspark5_ccb-NIXL.yaml
+@@ -0,0 +1,156 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con7000_ctx5_dep2_gen1_dep8_eplb384_dspark3_ccb-NIXL.yaml` added +199/-0; `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con7600_ctx7_dep2_gen1_dep32_eplb416_dspark5_ccb-NIXL.yaml` added +195/-0; `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con84_ctx1_dep2_gen4_tep8_eplb0_dspark5_ccb-NIXL.yaml` added +156/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con7000_ctx5_dep2_gen1_dep8_eplb384_dspark3_ccb-NIXL.yaml`, `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con7600_ctx7_dep2_gen1_dep32_eplb416_dspark5_ccb-NIXL.yaml`, `tests/scripts/perf-sanity/disaggregated/gb300_deepseek-v41-flash-fp4-dspark_agentx_con84_ctx1_dep2_gen4_tep8_eplb0_dspark5_ccb-NIXL.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22100 - [None][feat] Adaptive EPLB: replicate hot experts and re-route tokens while decoding, with DSv4 + Kimi K3.1 on MegaMoE
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22100
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py`, `tests/unittest/_torch/moe/test_dsv4_route_quant.py`；关联提交 `ce45a0387fa4`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 127 个文件，+21803/-539，可读 patch 23889 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py` modified +44/-18 (62 lines); hunks: -1317,6 +1317,22 @@ def _is_same_tensor_view(a: torch.Tensor, b: torch.Tensor...; -1509,18 +1525,7 @@ def dsv4_route_nvfp4_quant(; symbols: _is_same_tensor_view, _deferred_router_logits, dsv4_route_nvfp4_quant，涉及 `_is_same_tensor_view, _deferred_router_logits, dsv4_route_nvfp4_quant`；`tests/unittest/_torch/moe/test_dsv4_route_quant.py` modified +0/-0 (0 lines)。
+- 代码 diff 细节:
+  - `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py` modified +44/-18 (62 lines); hunks: -1317,6 +1317,22 @@ def _is_same_tensor_view(a: torch.Tensor, b: torch.Tensor...; -1509,18 +1525,7 @@ def dsv4_route_nvfp4_quant(; symbols: _is_same_tensor_view, _deferred_router_logits, dsv4_route_nvfp4_quant
+  - `tests/unittest/_torch/moe/test_dsv4_route_quant.py` modified +0/-0 (0 lines)
+- 关键代码摘录:
+
+```diff
+diff -- tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py
+@@ -1317,6 +1317,22 @@ def _is_same_tensor_view(a: torch.Tensor, b: torch.Tensor) -> bool:
++def _deferred_router_logits(deferred_router) -> torch.Tensor:
++    """The FP32 ``[tokens, experts]`` logits of a ``DeferredRouterGemm``: its router GEMM, run apart
++    (as dsv4_route_nvfp4_quant does when it cannot fuse it)."""
++    router_x, weight = deferred_router.x, deferred_router.weight
++    if router_x.shape[0] == 0:
++        return router_x.new_empty((0, weight.shape[0]), dtype=torch.float32)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `tensorrt_llm/_torch/moe/kernels/blackwell/dsv4_route_quant.py` modified +44/-18
+  - tests: `tests/unittest/_torch/moe/test_dsv4_route_quant.py` modified +0/-0
+- 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/moe/test_dsv4_route_quant.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

@@ -4,11 +4,11 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx` | [#36823](https://github.com/sgl-project/sglang/pull/36823) |
+| `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx` | [#36823](https://github.com/sgl-project/sglang/pull/36823), [#56350](https://github.com/sgl-project/sglang/pull/56350) |
 | `docs/cookbook/autoregressive/Tencent/Hy3.mdx` | [#38691](https://github.com/sgl-project/sglang/pull/38691) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/hy3.mdx` | [#30223](https://github.com/sgl-project/sglang/pull/30223) |
-| `docs/src/snippets/autoregressive/hunyuan3-preview-deployment.jsx` | no retained PR matched this path |
 | `docs/src/snippets/configs/tencent/hy3-benchmarks.jsx` | [#38691](https://github.com/sgl-project/sglang/pull/38691) |
+| `docs/src/snippets/configs/tencent/hy3-preview.jsx` | [#56350](https://github.com/sgl-project/sglang/pull/56350) |
 | `docs/src/snippets/configs/tencent/hy3.jsx` | [#38691](https://github.com/sgl-project/sglang/pull/38691) |
 | `python/sglang/cli/_commands/tencent--Hy3-FP8.json` | no retained PR matched this path |
 | `python/sglang/cli/_commands/tencent--Hy3.json` | no retained PR matched this path |
@@ -17,10 +17,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 4
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 5
 - Extra PRs preserved from existing docs: 2
-- Total PRs in this document: 6
+- Total PRs in this document: 7
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -34,6 +34,7 @@
 | 2026-08-11 | [#30223](https://github.com/sgl-project/sglang/pull/30223) | merged | Add Hunyuan3 On Ascend Doc | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/hy3.mdx` |
 | 2026-08-28 | [#36823](https://github.com/sgl-project/sglang/pull/36823) | merged | [Docs] Rename Tencent cookbook page titles to "Hy4 preview" / "Hy3 preview" | `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx` |
 | 2026-12-07 | [#38691](https://github.com/sgl-project/sglang/pull/38691) | merged | [Doc] [NPU] hy3: Add Ascend A3 deployment to the cookbook | `docs/src/snippets/configs/tencent/hy3.jsx`, `docs/src/snippets/configs/tencent/hy3-benchmarks.jsx`, `docs/cookbook/autoregressive/Tencent/Hy3.mdx` |
+| 2026-12-09 | [#56350](https://github.com/sgl-project/sglang/pull/56350) | merged | [Doc] [NPU] Cookbook: Add Ascend recipes for Hy3 Preview and Qwen3 BF16 | `docs/src/snippets/configs/tencent/hy3-preview.jsx`, `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -246,6 +247,42 @@ diff -- docs/cookbook/autoregressive/Tencent/Hy3.mdx
 - Extracted files (not manually reviewed):
   - docs: `docs/src/snippets/configs/tencent/hy3.jsx` modified +72/-14; `docs/src/snippets/configs/tencent/hy3-benchmarks.jsx` modified +1/-0; `docs/cookbook/autoregressive/Tencent/Hy3.mdx` modified +216/-12
 - Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/tencent/hy3.jsx`, `docs/src/snippets/configs/tencent/hy3-benchmarks.jsx`, `docs/cookbook/autoregressive/Tencent/Hy3.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #56350 - [Doc] [NPU] Cookbook: Add Ascend recipes for Hy3 Preview and Qwen3 BF16
+
+- Link: https://github.com/sgl-project/sglang/pull/56350
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx`, `docs/src/snippets/configs/tencent/hy3-preview.jsx`; associated commits `28b19e6e9c34`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +265/-205, 558 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/tencent/hy3-preview.jsx` added +141/-0 (141 lines); hunks: -0,0 +1,141; `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx` modified +52/-2 (54 lines); hunks: -84,9 +84,59 @@ This section provides deployment configurations optimized for....
+- Code diff details:
+  - `docs/src/snippets/configs/tencent/hy3-preview.jsx` added +141/-0 (141 lines); hunks: -0,0 +1,141
+  - `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx` modified +52/-2 (54 lines); hunks: -84,9 +84,59 @@ This section provides deployment configurations optimized for...
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/tencent/hy3-preview.jsx
+@@ -0,0 +1,141 @@
++const model = "tencent/Hy3-preview";
++const nvidia = [
++  { hw: "h200", tp: 8 },
++  { hw: "b200", tp: 8, blackwell: true },
++  { hw: "b300", tp: 4, blackwell: true },
++  { hw: "gb300", tp: 4, blackwell: true },
+diff -- docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx
+@@ -84,9 +84,59 @@ This section provides deployment configurations optimized for different hardware
+-import { Hunyuan3PreviewDeployment } from '/src/snippets/autoregressive/hunyuan3-preview-deployment.jsx'
++import { Deployment } from "/src/snippets/_deployment.jsx";
++import { config as previewConfig } from "/src/snippets/configs/tencent/hy3-preview.jsx";
+-<Hunyuan3PreviewDeployment />
++<Deployment config={previewConfig} />
++<a id="ascend-setup" />
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/tencent/hy3-preview.jsx` added +141/-0; `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx` modified +52/-2
+- Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/tencent/hy3-preview.jsx`, `docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
 ## Gap-Closure Notes
 

@@ -9,24 +9,24 @@
 | `rust/src/chat/src/multimodal/models/step3_vl/processor.rs` | no retained PR matched this path |
 | `rust/src/parser/src/reasoning/step3p5.rs` | no retained PR matched this path |
 | `tests/models/multimodal/processing/test_step3_vl_image_embeds.py` | no retained PR matched this path |
-| `tests/parser/engine/test_step3p5.py` | [#59321](https://github.com/vllm-project/vllm/pull/59321) |
-| `tests/reasoning/test_step3p5_reasoning_parser.py` | [#34211](https://github.com/vllm-project/vllm/pull/34211), [#53174](https://github.com/vllm-project/vllm/pull/53174), [#59321](https://github.com/vllm-project/vllm/pull/59321) |
-| `tests/tool_parsers/test_step3p5_tool_parser.py` | [#33690](https://github.com/vllm-project/vllm/pull/33690), [#51810](https://github.com/vllm-project/vllm/pull/51810), [#59321](https://github.com/vllm-project/vllm/pull/59321) |
+| `tests/parser/engine/test_step3p5.py` | no retained PR matched this path |
+| `tests/reasoning/test_step3p5_reasoning_parser.py` | no retained PR matched this path |
+| `tests/tool_parsers/test_step3p5_tool_parser.py` | no retained PR matched this path |
 | `vllm/model_executor/models/step3_text.py` | no retained PR matched this path |
 | `vllm/model_executor/models/step3_vl.py` | no retained PR matched this path |
-| `vllm/model_executor/models/step3p5.py` | [#33523](https://github.com/vllm-project/vllm/pull/33523), [#33755](https://github.com/vllm-project/vllm/pull/33755), [#34478](https://github.com/vllm-project/vllm/pull/34478), [#41892](https://github.com/vllm-project/vllm/pull/41892) |
-| `vllm/model_executor/models/step3p5_mtp.py` | [#33523](https://github.com/vllm-project/vllm/pull/33523), [#48883](https://github.com/vllm-project/vllm/pull/48883) |
-| `vllm/parser/step3p5.py` | [#59321](https://github.com/vllm-project/vllm/pull/59321) |
-| `vllm/reasoning/step3p5_engine_reasoning_parser.py` | [#59321](https://github.com/vllm-project/vllm/pull/59321) |
-| `vllm/tool_parsers/step3p5_tool_parser.py` | [#33523](https://github.com/vllm-project/vllm/pull/33523), [#33690](https://github.com/vllm-project/vllm/pull/33690), [#51810](https://github.com/vllm-project/vllm/pull/51810), [#59321](https://github.com/vllm-project/vllm/pull/59321) |
+| `vllm/model_executor/models/step3p5.py` | no retained PR matched this path |
+| `vllm/model_executor/models/step3p5_mtp.py` | no retained PR matched this path |
+| `vllm/parser/step3p5.py` | no retained PR matched this path |
+| `vllm/reasoning/step3p5_engine_reasoning_parser.py` | no retained PR matched this path |
+| `vllm/tool_parsers/step3p5_tool_parser.py` | no retained PR matched this path |
 | `vllm/transformers_utils/configs/step3_vl.py` | no retained PR matched this path |
 | `vllm/transformers_utils/processors/step3_vl.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 10
-- Extra PRs preserved from existing docs: 4
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 0
+- Extra PRs preserved from existing docs: 14
 - Total PRs in this document: 14
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

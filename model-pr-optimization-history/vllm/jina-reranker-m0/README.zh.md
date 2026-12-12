@@ -5,27 +5,27 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `examples/pooling/embed/embed_jina_embeddings_v3_offline.py` | 未匹配到收录的 PR |
-| `examples/pooling/score/template/qwen3_vl_reranker.jinja` | [#31890](https://github.com/vllm-project/vllm/pull/31890), [#42412](https://github.com/vllm-project/vllm/pull/42412) |
+| `examples/pooling/score/template/qwen3_vl_reranker.jinja` | 未匹配到收录的 PR |
 | `examples/pooling/score/vision_reranker_offline.py` | 未匹配到收录的 PR |
 | `examples/pooling/token_embed/jina_embeddings_v4_offline.py` | 未匹配到收录的 PR |
-| `examples/pooling/token_embed/jina_reranker_v3_offline.py` | [#38800](https://github.com/vllm-project/vllm/pull/38800) |
-| `examples/pooling/token_embed/jina_reranker_v3_online.py` | [#47590](https://github.com/vllm-project/vllm/pull/47590) |
+| `examples/pooling/token_embed/jina_reranker_v3_offline.py` | 未匹配到收录的 PR |
+| `examples/pooling/token_embed/jina_reranker_v3_online.py` | 未匹配到收录的 PR |
 | `recipes/models/jinaai/jina-embeddings-v5-text-small.yaml` | [#70800](https://github.com/vllm-project/vllm/pull/70800) |
 | `recipes/models/jinaai/jina-reranker-m0.yaml` | 未匹配到收录的 PR |
-| `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py` | [#49963](https://github.com/vllm-project/vllm/pull/49963), [#55200](https://github.com/vllm-project/vllm/pull/55200), [#56415](https://github.com/vllm-project/vllm/pull/56415), [#69967](https://github.com/vllm-project/vllm/pull/69967) |
-| `tests/models/language/pooling/test_jina_reranker_v3.py` | [#38800](https://github.com/vllm-project/vllm/pull/38800), [#47590](https://github.com/vllm-project/vllm/pull/47590), [#55200](https://github.com/vllm-project/vllm/pull/55200) |
+| `tests/entrypoints/unit_tests/pooling/scoring/test_jina_ranking_io_processor_unit.py` | 未匹配到收录的 PR |
+| `tests/models/language/pooling/test_jina_reranker_v3.py` | 未匹配到收录的 PR |
 | `tests/models/language/pooling_mteb_test/test_bge_reranker_v2_gemma.py` | 未匹配到收录的 PR |
-| `tests/models/language/pooling_mteb_test/test_jina.py` | [#26687](https://github.com/vllm-project/vllm/pull/26687), [#39575](https://github.com/vllm-project/vllm/pull/39575), [#50688](https://github.com/vllm-project/vllm/pull/50688), [#50917](https://github.com/vllm-project/vllm/pull/50917), [#70800](https://github.com/vllm-project/vllm/pull/70800) |
-| `tests/models/multimodal/pooling/test_jinavl_reranker.py` | [#20260](https://github.com/vllm-project/vllm/pull/20260), [#20907](https://github.com/vllm-project/vllm/pull/20907), [#31445](https://github.com/vllm-project/vllm/pull/31445), [#57347](https://github.com/vllm-project/vllm/pull/57347) |
-| `vllm/model_executor/models/jina.py` | [#38800](https://github.com/vllm-project/vllm/pull/38800), [#39575](https://github.com/vllm-project/vllm/pull/39575), [#50688](https://github.com/vllm-project/vllm/pull/50688), [#52037](https://github.com/vllm-project/vllm/pull/52037), [#70800](https://github.com/vllm-project/vllm/pull/70800) |
-| `vllm/model_executor/models/jina_vl.py` | [#20260](https://github.com/vllm-project/vllm/pull/20260), [#53553](https://github.com/vllm-project/vllm/pull/53553) |
+| `tests/models/language/pooling_mteb_test/test_jina.py` | [#70800](https://github.com/vllm-project/vllm/pull/70800), [#71035](https://github.com/vllm-project/vllm/pull/71035) |
+| `tests/models/multimodal/pooling/test_jinavl_reranker.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/jina.py` | [#70800](https://github.com/vllm-project/vllm/pull/70800) |
+| `vllm/model_executor/models/jina_vl.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 19
-- 原文档显式引用补充 PR 数: 36
-- 当前文档总 PR 数: 55
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 2
+- 原文档显式引用补充 PR 数: 54
+- 当前文档总 PR 数: 56
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -88,6 +88,7 @@
 | 2026-10-28 | [#55200](https://github.com/vllm-project/vllm/pull/55200) | merged | [Bugfix][Pooling] Reject prompt-wide truncation for Jina ranking | `tests/models/language/pooling/test_jina_reranker_v3.py`, `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py`, `vllm/entrypoints/pooling/scoring/io_processor.py` |
 | 2026-11-26 | [#69967](https://github.com/vllm-project/vllm/pull/69967) | merged | [Security] Bound Jina ranking prompt preprocessing | `tests/entrypoints/pooling/scoring/test_jina_ranking_io_processor_unit.py`, `vllm/entrypoints/pooling/scoring/io_processor.py` |
 | 2026-11-30 | [#70800](https://github.com/vllm-project/vllm/pull/70800) | merged | [Model] Remove `JinaEmbeddingsV5Model` and the `jina_task` override | `vllm/model_executor/models/jina.py`, `recipes/models/jinaai/jina-embeddings-v5-text-small.yaml`, `tests/models/language/pooling_mteb_test/test_jina.py` |
+| 2026-12-09 | [#71035](https://github.com/vllm-project/vllm/pull/71035) | merged | [Model] Run Jina Embeddings v3 and GTE on the Transformers modeling backend | `tests/models/language/pooling_mteb_test/test_jina.py`, `vllm/model_executor/models/config.py`, `vllm/model_executor/models/bert_with_rope.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2248,6 +2249,48 @@ diff -- tests/models/language/pooling_mteb_test/test_jina.py
   - runtime: `vllm/model_executor/models/jina.py` modified +2/-225
   - docs: `recipes/models/jinaai/jina-embeddings-v5-text-small.yaml` modified +16/-15
   - tests: `tests/models/language/pooling_mteb_test/test_jina.py` modified +10/-11
+- 验证与风险: 选中的变更文件包含测试 `tests/models/language/pooling_mteb_test/test_jina.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #71035 - [Model] Run Jina Embeddings v3 and GTE on the Transformers modeling backend
+
+- 链接: https://github.com/vllm-project/vllm/pull/71035
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/language/pooling_mteb_test/test_jina.py`；关联提交 `32f238dfd7a7`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+26/-71，可读 patch 240 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/language/pooling_mteb_test/test_jina.py` modified +7/-24 (31 lines); hunks: -21,11 +21,12; -77,8 +78,6 @@ def test_embed_models_mteb(hf_runner, vllm_runner, model_info:...; symbols: test_embed_models_mteb, hf_model_callback, test_embed_models_correctness，涉及 `test_embed_models_mteb, hf_model_callback, test_embed_models_correctness`；`vllm/model_executor/models/config.py` modified +0/-21 (21 lines); hunks: -2046,26 +2046,6 @@ def verify_and_update_config(vllm_config: "VllmConfig") -...; -2114,7 +2094,6 @@ def verify_and_update_config(vllm_config: "VllmConfig") ->...; symbols: verify_and_update_config, SnowflakeGteNewModelConfig, verify_and_update_model_config, VoyageQwen3BidirectionalEmbedModelConfig，涉及 `verify_and_update_config, SnowflakeGteNewModelConfig, verify_and_update_model_config`；`vllm/model_executor/models/bert_with_rope.py` modified +0/-12 (12 lines); hunks: -643,18 +643,6 @@ def load_weights(self, weights: Iterable[tuple[str, torch.T...; symbols: load_weights, SnowflakeGteNewModel, JinaRobertaModel，涉及 `load_weights, SnowflakeGteNewModel, JinaRobertaModel`；`vllm/model_executor/models/registry.py` modified +2/-1 (3 lines); hunks: -227,7 +227,6; -841,6 +840,8。
+- 代码 diff 细节:
+  - `tests/models/language/pooling_mteb_test/test_jina.py` modified +7/-24 (31 lines); hunks: -21,11 +21,12; -77,8 +78,6 @@ def test_embed_models_mteb(hf_runner, vllm_runner, model_info:...; symbols: test_embed_models_mteb, hf_model_callback, test_embed_models_correctness
+  - `vllm/model_executor/models/config.py` modified +0/-21 (21 lines); hunks: -2046,26 +2046,6 @@ def verify_and_update_config(vllm_config: "VllmConfig") -...; -2114,7 +2094,6 @@ def verify_and_update_config(vllm_config: "VllmConfig") ->...; symbols: verify_and_update_config, SnowflakeGteNewModelConfig, verify_and_update_model_config, VoyageQwen3BidirectionalEmbedModelConfig
+  - `vllm/model_executor/models/bert_with_rope.py` modified +0/-12 (12 lines); hunks: -643,18 +643,6 @@ def load_weights(self, weights: Iterable[tuple[str, torch.T...; symbols: load_weights, SnowflakeGteNewModel, JinaRobertaModel
+  - `vllm/model_executor/models/registry.py` modified +2/-1 (3 lines); hunks: -227,7 +227,6; -841,6 +840,8
+  - `vllm/model_executor/models/transformers/pooling.py` modified +2/-0 (2 lines); hunks: -60,6 +60,8 @@ def __init__(self, *, vllm_config: "VllmConfig", prefix: str =...; symbols: __init__, SequenceClassificationMixin
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/language/pooling_mteb_test/test_jina.py
+@@ -21,11 +21,12 @@
+-        "jinaai/jina-embeddings-v3",
++        "jinaai/jina-embeddings-v3-hf",
++        # For Sentence Transformers' `custom_st.py`, the model itself is in Transformers
+-        mteb_score=0.824413164,
++        mteb_score=0.783338816,
+-        architecture="XLMRobertaModel",
+diff -- vllm/model_executor/models/config.py
+@@ -2046,26 +2046,6 @@ def verify_and_update_config(vllm_config: "VllmConfig") -> None:
+-class SnowflakeGteNewModelConfig(VerifyAndUpdateConfig):
+-    @staticmethod
+-    def verify_and_update_model_config(model_config: "ModelConfig") -> None:
+-        config = model_config.hf_config
+-        assert config.__class__.__name__ == "GteConfig"
+-        assert config.hidden_act == "gelu"
+diff -- vllm/model_executor/models/bert_with_rope.py
+@@ -643,18 +643,6 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Tensor]]) -> set[str]:
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/language/pooling_mteb_test/test_jina.py` modified +7/-24
+  - runtime: `vllm/model_executor/models/config.py` modified +0/-21; `vllm/model_executor/models/bert_with_rope.py` modified +0/-12; `vllm/model_executor/models/registry.py` modified +2/-1; `vllm/model_executor/models/transformers/pooling.py` modified +2/-0
 - 验证与风险: 选中的变更文件包含测试 `tests/models/language/pooling_mteb_test/test_jina.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论

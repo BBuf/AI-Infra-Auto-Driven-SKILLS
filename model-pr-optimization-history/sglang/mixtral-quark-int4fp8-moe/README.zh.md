@@ -14,7 +14,7 @@
 | `python/sglang/srt/layers/quantization/quark/schemes/quark_scheme.py` | [#18252](https://github.com/sgl-project/sglang/pull/18252) |
 | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a16_int4.py` | [#47695](https://github.com/sgl-project/sglang/pull/47695) |
 | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4.py` | [#10485](https://github.com/sgl-project/sglang/pull/10485), [#18005](https://github.com/sgl-project/sglang/pull/18005), [#18182](https://github.com/sgl-project/sglang/pull/18182), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#19422](https://github.com/sgl-project/sglang/pull/19422), [#28213](https://github.com/sgl-project/sglang/pull/28213), [#28291](https://github.com/sgl-project/sglang/pull/28291), [#39598](https://github.com/sgl-project/sglang/pull/39598), [#47908](https://github.com/sgl-project/sglang/pull/47908) |
-| `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` | [#18005](https://github.com/sgl-project/sglang/pull/18005), [#18182](https://github.com/sgl-project/sglang/pull/18182), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#18684](https://github.com/sgl-project/sglang/pull/18684), [#21040](https://github.com/sgl-project/sglang/pull/21040), [#21067](https://github.com/sgl-project/sglang/pull/21067), [#21097](https://github.com/sgl-project/sglang/pull/21097), [#23585](https://github.com/sgl-project/sglang/pull/23585), [#23597](https://github.com/sgl-project/sglang/pull/23597), [#23760](https://github.com/sgl-project/sglang/pull/23760), [#28213](https://github.com/sgl-project/sglang/pull/28213), [#28291](https://github.com/sgl-project/sglang/pull/28291), ... (26 total) |
+| `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` | [#18005](https://github.com/sgl-project/sglang/pull/18005), [#18182](https://github.com/sgl-project/sglang/pull/18182), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#18684](https://github.com/sgl-project/sglang/pull/18684), [#21040](https://github.com/sgl-project/sglang/pull/21040), [#21067](https://github.com/sgl-project/sglang/pull/21067), [#21097](https://github.com/sgl-project/sglang/pull/21097), [#23585](https://github.com/sgl-project/sglang/pull/23585), [#23597](https://github.com/sgl-project/sglang/pull/23597), [#23760](https://github.com/sgl-project/sglang/pull/23760), [#28213](https://github.com/sgl-project/sglang/pull/28213), [#28291](https://github.com/sgl-project/sglang/pull/28291), ... (28 total) |
 | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` | [#27204](https://github.com/sgl-project/sglang/pull/27204), [#37367](https://github.com/sgl-project/sglang/pull/37367), [#45365](https://github.com/sgl-project/sglang/pull/45365), [#47398](https://github.com/sgl-project/sglang/pull/47398) |
 | `python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8.py` | [#10485](https://github.com/sgl-project/sglang/pull/10485), [#18252](https://github.com/sgl-project/sglang/pull/18252), [#28734](https://github.com/sgl-project/sglang/pull/28734), [#37564](https://github.com/sgl-project/sglang/pull/37564), [#40811](https://github.com/sgl-project/sglang/pull/40811), [#41134](https://github.com/sgl-project/sglang/pull/41134) |
 | `python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8_moe.py` | [#18252](https://github.com/sgl-project/sglang/pull/18252), [#30786](https://github.com/sgl-project/sglang/pull/30786), [#39155](https://github.com/sgl-project/sglang/pull/39155) |
@@ -27,21 +27,23 @@
 | `test/registered/e2e/moe/test_glm53_flash_quark_moe_mi35x.py` | [#38546](https://github.com/sgl-project/sglang/pull/38546), [#41464](https://github.com/sgl-project/sglang/pull/41464) |
 | `test/registered/e2e/quantization/test_quark_mxfp4.py` | [#41980](https://github.com/sgl-project/sglang/pull/41980) |
 | `test/registered/unit/layers/quantization/test_quark_config.py` | [#25694](https://github.com/sgl-project/sglang/pull/25694), [#31054](https://github.com/sgl-project/sglang/pull/31054), [#38546](https://github.com/sgl-project/sglang/pull/38546), [#41899](https://github.com/sgl-project/sglang/pull/41899), [#45332](https://github.com/sgl-project/sglang/pull/45332), [#46800](https://github.com/sgl-project/sglang/pull/46800) |
+| `test/registered/unit/layers/quantization/test_quark_mla_absorb_bf16.py` | 未匹配到收录的 PR |
 | `test/registered/unit/layers/quantization/test_quark_mxfp4_asm.py` | [#39598](https://github.com/sgl-project/sglang/pull/39598), [#47908](https://github.com/sgl-project/sglang/pull/47908) |
+| `test/registered/unit/layers/quantization/test_quark_mxfp4_w4a16_swiglu.py` | [#50797](https://github.com/sgl-project/sglang/pull/50797) |
 | `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py` | [#41899](https://github.com/sgl-project/sglang/pull/41899), [#49660](https://github.com/sgl-project/sglang/pull/49660) |
 | `test/registered/unit/layers/quantization/test_quark_utils.py` | [#37254](https://github.com/sgl-project/sglang/pull/37254), [#39317](https://github.com/sgl-project/sglang/pull/39317) |
 | `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py` | [#34540](https://github.com/sgl-project/sglang/pull/34540), [#45802](https://github.com/sgl-project/sglang/pull/45802) |
-| `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` | [#47408](https://github.com/sgl-project/sglang/pull/47408), [#47585](https://github.com/sgl-project/sglang/pull/47585) |
+| `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` | [#47408](https://github.com/sgl-project/sglang/pull/47408), [#47585](https://github.com/sgl-project/sglang/pull/47585), [#50797](https://github.com/sgl-project/sglang/pull/50797) |
 | `test/registered/unit/layers/quantization/test_quark_w8a8_fp8.py` | [#40811](https://github.com/sgl-project/sglang/pull/40811) |
 | `test/registered/unit/layers/quantization/test_quark_w8a8_fp8_ptpc.py` | [#28734](https://github.com/sgl-project/sglang/pull/28734) |
 | `test/registered/unit/models/test_deepseek_quark_block_fp8_loading.py` | [#40776](https://github.com/sgl-project/sglang/pull/40776) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 73
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 75
 - 原文档显式引用补充 PR 数: 9
-- 当前文档总 PR 数: 82
+- 当前文档总 PR 数: 84
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -131,6 +133,8 @@
 | 2026-11-09 | [#47585](https://github.com/sgl-project/sglang/pull/47585) | merged | [Fix] [AMD] quark: Widen the Quark MXFP4 W4A16 MoE gate to consumer RDNA and fail clearly without aiter | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` |
 | 2026-11-10 | [#47398](https://github.com/sgl-project/sglang/pull/47398) | merged | [Feat] [AMD] gpt-oss: Mixed W4A8 MoE on gfx1250, Gluon below a token count and FlyDSL above | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py` |
 | 2026-11-11 | [#49660](https://github.com/sgl-project/sglang/pull/49660) | merged | [Refactor] moe: Remove the triton_kernel MoE runner backend | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py` |
+| 2026-12-09 | [#49286](https://github.com/sgl-project/sglang/pull/49286) | merged | [Fix] [AMD] quark: do not declare the MiniMax-M3 TP8 MoE pad to CK-Tile | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` |
+| 2026-12-12 | [#50797](https://github.com/sgl-project/sglang/pull/50797) | merged | [Fix] [AMD] quark: enable MiniMax-M3.1-Flash-Quark-MXFP4 on gfx942 | `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_mxfp4_w4a16_swiglu.py`, `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2542,6 +2546,73 @@ No textual patch was returned by GitHub for the selected changed files.
   - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +21/-2
   - tests: `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py` modified +0/-1
 - 验证与风险: 选中的变更文件包含测试 `test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #49286 - [Fix] [AMD] quark: do not declare the MiniMax-M3 TP8 MoE pad to CK-Tile
+
+- 链接: https://github.com/sgl-project/sglang/pull/49286
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`；关联提交 `ab364a0258ca`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+10/-4，可读 patch 29 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +10/-4 (14 lines); hunks: -1168,6 +1168,14 @@ def apply_weights(; -1176,11 +1184,9 @@ def apply_weights(; symbols: apply_weights，涉及 `apply_weights`。
+- 代码 diff 细节:
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +10/-4 (14 lines); hunks: -1168,6 +1168,14 @@ def apply_weights(; -1176,11 +1184,9 @@ def apply_weights(; symbols: apply_weights
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py
+@@ -1168,6 +1168,14 @@ def apply_weights(
++        swiglu_oai_limit = aiter_swiglu_oai_limit(self.moe_runner_config)
++        # The pad rows are zero-filled, so computing them is exact; declaring them
++        # makes AITER's CK-Tile SwiGLU-OAI stage 1 wrong on the separated gate/up
++        # layout (ROCm/aiter#3862).
++        intermediate_pad = (
++            0 if swiglu_oai_limit is not None else getattr(layer, "intermediate_pad", 0)
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +10/-4
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #50797 - [Fix] [AMD] quark: enable MiniMax-M3.1-Flash-Quark-MXFP4 on gfx942
+
+- 链接: https://github.com/sgl-project/sglang/pull/50797
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `test/registered/unit/layers/quantization/test_quark_mxfp4_w4a16_swiglu.py`, `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py`；关联提交 `3224819f6dd0`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+128/-23，可读 patch 211 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +61/-18 (79 lines); hunks: -120,10 +120,23 @@ def loader(param, loaded_weight, weight_name, shard_id, ex...; -1206,23 +1219,37 @@ def _process_weights_triton_w4a16(self, layer: torch.nn....; symbols: loader, _clamped_swiglu_oai, _swizzle_mxfp4, _process_weights_triton_w4a16，涉及 `loader, _clamped_swiglu_oai, _swizzle_mxfp4`；`test/registered/unit/layers/quantization/test_quark_mxfp4_w4a16_swiglu.py` added +49/-0 (49 lines); hunks: -0,0 +1,49; symbols: _reference, test_clamped_swiglu_matches_reference, test_clamped_swiglu_clamps_gate_and_up，涉及 `_reference, test_clamped_swiglu_matches_reference, test_clamped_swiglu_clamps_gate_and_up`；`test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` modified +18/-5 (23 lines); hunks: -1,7 +1,7; -98,8 +98,9 @@ def setUp(self):; symbols: setUp, test_gfx942_keeps_the_aiter_path, test_gfx942_uses_the_w4a16_path, test_gfx1250_keeps_the_aiter_path，涉及 `setUp, test_gfx942_keeps_the_aiter_path, test_gfx942_uses_the_w4a16_path`。
+- 代码 diff 细节:
+  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +61/-18 (79 lines); hunks: -120,10 +120,23 @@ def loader(param, loaded_weight, weight_name, shard_id, ex...; -1206,23 +1219,37 @@ def _process_weights_triton_w4a16(self, layer: torch.nn....; symbols: loader, _clamped_swiglu_oai, _swizzle_mxfp4, _process_weights_triton_w4a16
+  - `test/registered/unit/layers/quantization/test_quark_mxfp4_w4a16_swiglu.py` added +49/-0 (49 lines); hunks: -0,0 +1,49; symbols: _reference, test_clamped_swiglu_matches_reference, test_clamped_swiglu_clamps_gate_and_up
+  - `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` modified +18/-5 (23 lines); hunks: -1,7 +1,7; -98,8 +98,9 @@ def setUp(self):; symbols: setUp, test_gfx942_keeps_the_aiter_path, test_gfx942_uses_the_w4a16_path, test_gfx1250_keeps_the_aiter_path
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py
+@@ -120,10 +120,23 @@ def loader(param, loaded_weight, weight_name, shard_id, expert_id, *args, **kw):
+-_use_triton_w4a16 = _is_consumer_rdna
++# gfx942 (CDNA3) has no FP4 MoE kernel (FP4 instances are gfx950-only), so it
++# runs the MXFP4 MoE through the same W4A16 upcast path as consumer RDNA.
++_use_triton_w4a16 = _is_consumer_rdna or _arch == "gfx942"
++def _clamped_swiglu_oai(
++    gate_up: torch.Tensor, intermediate_size: int, alpha: float, limit: float
+diff -- test/registered/unit/layers/quantization/test_quark_mxfp4_w4a16_swiglu.py
+@@ -0,0 +1,49 @@
++"""Unit tests for the gfx942 W4A16 clamped SwiGLU-OAI helper.
++Covers the activation added for MiniMax-M3 / gpt-oss MXFP4 MoE on the W4A16 path.
++Fails on base (the helper does not exist there).
++"""
++from sglang.test.ci.ci_register import register_cpu_ci
++register_cpu_ci(est_time=5, suite="base-a-test-cpu")
+diff -- test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py
+@@ -1,7 +1,7 @@
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +61/-18
+  - tests: `test/registered/unit/layers/quantization/test_quark_mxfp4_w4a16_swiglu.py` added +49/-0; `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py` modified +18/-5
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/layers/quantization/test_quark_mxfp4_w4a16_swiglu.py`, `test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe_w4a16.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

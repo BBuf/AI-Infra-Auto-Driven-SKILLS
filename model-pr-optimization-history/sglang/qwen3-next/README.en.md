@@ -22,7 +22,7 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
 - Git-traced PRs: 29
 - Extra PRs preserved from existing docs: 50
 - Total PRs in this document: 79
@@ -111,7 +111,7 @@
 | 2026-11-07 | [#48044](https://github.com/sgl-project/sglang/pull/48044) | merged | [Perf] [AMD] qwen3-next: Fuse the full-attention Q/K GemmaRMSNorm and partial RoPE into one Triton kernel on gfx950 | `python/sglang/srt/models/qwen3_next.py`, `test/registered/kernels/ops/attention/test_qwen3_next_fused_qk_prologue.py` |
 | 2026-11-10 | [#44566](https://github.com/sgl-project/sglang/pull/44566) | merged | [Perf] [AMD] Qwen3-Next: consume the fused AR+norm+quant output | `python/sglang/srt/models/qwen3_next.py` |
 | 2026-11-16 | [#50696](https://github.com/sgl-project/sglang/pull/50696) | merged | [Perf] qwen3-next: Use fused_sigmoid_mul for the attention output gate | `python/sglang/srt/models/qwen3_next.py`, `test/registered/kernels/ops/attention/test_qwen3_next_fused_qk_prologue.py` |
-| 2026-11-27 | [#17981](https://github.com/sgl-project/sglang/pull/17981) | closed | [Qwen3-Next] Add cutedsl decode/mtp kernel with transposed ssm_state and prefill gluon kernel for blackwell. | `python/sglang/srt/layers/attention/linear/kernels/gdn_cutedsl_transpose.py`, `python/sglang/srt/layers/attention/fla/chunk_delta_h.py`, `python/sglang/srt/layers/attention/linear/gdn_backend.py` |
+| 2026-11-27 | [#17981](https://github.com/sgl-project/sglang/pull/17981) | closed | [Qwen3-Next] Add cutedsl decode/mtp kernel with transposed ssm_state and prefill gluon kernel. | `python/sglang/srt/layers/attention/linear/kernels/gdn_cutedsl_transpose.py`, `python/sglang/srt/layers/attention/fla/chunk_delta_h.py`, `python/sglang/srt/layers/attention/linear/gdn_backend.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2740,7 +2740,7 @@ No textual patch was returned by GitHub for the selected changed files.
   - tests: `test/registered/kernels/ops/attention/test_qwen3_next_fused_qk_prologue.py` modified +3/-1
 - Risk and verification: The selected diff files include tests in `test/registered/kernels/ops/attention/test_qwen3_next_fused_qk_prologue.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
-### PR #17981 - [Qwen3-Next] Add cutedsl decode/mtp kernel with transposed ssm_state and prefill gluon kernel for blackwell.
+### PR #17981 - [Qwen3-Next] Add cutedsl decode/mtp kernel with transposed ssm_state and prefill gluon kernel.
 
 - Link: https://github.com/sgl-project/sglang/pull/17981
 - Status/date: closed / 2026-11-27

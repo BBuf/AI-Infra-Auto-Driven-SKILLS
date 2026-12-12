@@ -4,45 +4,45 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `examples/tool_chat_template_gemma4.jinja` | [#39027](https://github.com/vllm-project/vllm/pull/39027), [#39570](https://github.com/vllm-project/vllm/pull/39570), [#41459](https://github.com/vllm-project/vllm/pull/41459), [#42188](https://github.com/vllm-project/vllm/pull/42188), [#45553](https://github.com/vllm-project/vllm/pull/45553), [#45867](https://github.com/vllm-project/vllm/pull/45867) |
-| `rust/src/parser/benches/gemma4.rs` | [#46602](https://github.com/vllm-project/vllm/pull/46602) |
-| `rust/src/parser/src/unified/gemma4.rs` | [#46602](https://github.com/vllm-project/vllm/pull/46602), [#63059](https://github.com/vllm-project/vllm/pull/63059), [#63768](https://github.com/vllm-project/vllm/pull/63768) |
+| `examples/tool_chat_template_gemma4.jinja` | 未匹配到收录的 PR |
+| `rust/src/parser/benches/gemma4.rs` | 未匹配到收录的 PR |
+| `rust/src/parser/src/unified/gemma4.rs` | 未匹配到收录的 PR |
+| `tests/entrypoints/unit_tests/tool_use/test_gemma4_responses_adjust_request.py` | 未匹配到收录的 PR |
 | `tests/kernels/core/test_gemma4_vision_rope.py` | [#60478](https://github.com/vllm-project/vllm/pull/60478) |
-| `tests/kernels/moe/test_gemma4router.py` | [#39083](https://github.com/vllm-project/vllm/pull/39083), [#62525](https://github.com/vllm-project/vllm/pull/62525) |
-| `tests/lora/test_gemma4_tp.py` | [#42662](https://github.com/vllm-project/vllm/pull/42662), [#65008](https://github.com/vllm-project/vllm/pull/65008) |
-| `tests/models/multimodal/processing/test_gemma4.py` | [#38826](https://github.com/vllm-project/vllm/pull/38826), [#40796](https://github.com/vllm-project/vllm/pull/40796), [#41799](https://github.com/vllm-project/vllm/pull/41799), [#41837](https://github.com/vllm-project/vllm/pull/41837), [#42217](https://github.com/vllm-project/vllm/pull/42217), [#43296](https://github.com/vllm-project/vllm/pull/43296), [#56652](https://github.com/vllm-project/vllm/pull/56652), [#60687](https://github.com/vllm-project/vllm/pull/60687), [#61196](https://github.com/vllm-project/vllm/pull/61196), [#61365](https://github.com/vllm-project/vllm/pull/61365), [#62659](https://github.com/vllm-project/vllm/pull/62659), [#64168](https://github.com/vllm-project/vllm/pull/64168), ... (16 total) |
-| `tests/models/multimodal/processing/test_gemma4_mm_optimizations.py` | [#60478](https://github.com/vllm-project/vllm/pull/60478) |
-| `tests/models/multimodal/processing/test_gemma4_unified.py` | [#44429](https://github.com/vllm-project/vllm/pull/44429), [#56721](https://github.com/vllm-project/vllm/pull/56721), [#60643](https://github.com/vllm-project/vllm/pull/60643), [#65724](https://github.com/vllm-project/vllm/pull/65724), [#67112](https://github.com/vllm-project/vllm/pull/67112) |
+| `tests/kernels/moe/test_gemma4router.py` | 未匹配到收录的 PR |
+| `tests/lora/test_gemma4_tp.py` | 未匹配到收录的 PR |
+| `tests/models/multimodal/processing/test_gemma4.py` | [#62659](https://github.com/vllm-project/vllm/pull/62659), [#65724](https://github.com/vllm-project/vllm/pull/65724), [#65835](https://github.com/vllm-project/vllm/pull/65835), [#67112](https://github.com/vllm-project/vllm/pull/67112), [#67168](https://github.com/vllm-project/vllm/pull/67168), [#71351](https://github.com/vllm-project/vllm/pull/71351) |
+| `tests/models/multimodal/processing/test_gemma4_mm_optimizations.py` | [#60478](https://github.com/vllm-project/vllm/pull/60478), [#71351](https://github.com/vllm-project/vllm/pull/71351) |
+| `tests/models/multimodal/processing/test_gemma4_unified.py` | [#65724](https://github.com/vllm-project/vllm/pull/65724), [#67112](https://github.com/vllm-project/vllm/pull/67112) |
 | `tests/models/test_gemma4_slot.py` | [#69478](https://github.com/vllm-project/vllm/pull/69478) |
-| `tests/parser/engine/test_gemma4_streaming_reasoning.py` | [#45588](https://github.com/vllm-project/vllm/pull/45588), [#45852](https://github.com/vllm-project/vllm/pull/45852), [#48262](https://github.com/vllm-project/vllm/pull/48262), [#52430](https://github.com/vllm-project/vllm/pull/52430), [#61494](https://github.com/vllm-project/vllm/pull/61494) |
-| `tests/reasoning/test_gemma4_reasoning_parser.py` | [#38826](https://github.com/vllm-project/vllm/pull/38826), [#39027](https://github.com/vllm-project/vllm/pull/39027), [#45553](https://github.com/vllm-project/vllm/pull/45553), [#45588](https://github.com/vllm-project/vllm/pull/45588), [#52430](https://github.com/vllm-project/vllm/pull/52430) |
-| `tests/renderers/test_gemma4_chat_template.py` | [#39027](https://github.com/vllm-project/vllm/pull/39027), [#41459](https://github.com/vllm-project/vllm/pull/41459), [#45553](https://github.com/vllm-project/vllm/pull/45553) |
-| `tests/tool_parsers/test_gemma4_tool_parser.py` | [#38826](https://github.com/vllm-project/vllm/pull/38826), [#38909](https://github.com/vllm-project/vllm/pull/38909), [#38992](https://github.com/vllm-project/vllm/pull/38992), [#39027](https://github.com/vllm-project/vllm/pull/39027), [#39114](https://github.com/vllm-project/vllm/pull/39114), [#39679](https://github.com/vllm-project/vllm/pull/39679), [#41991](https://github.com/vllm-project/vllm/pull/41991), [#42128](https://github.com/vllm-project/vllm/pull/42128), [#45588](https://github.com/vllm-project/vllm/pull/45588), [#53444](https://github.com/vllm-project/vllm/pull/53444) |
-| `tests/tool_use/test_gemma4_responses_adjust_request.py` | [#45588](https://github.com/vllm-project/vllm/pull/45588), [#45795](https://github.com/vllm-project/vllm/pull/45795), [#45832](https://github.com/vllm-project/vllm/pull/45832) |
+| `tests/parser/engine/test_gemma4_streaming_reasoning.py` | 未匹配到收录的 PR |
+| `tests/reasoning/test_gemma4_reasoning_parser.py` | 未匹配到收录的 PR |
+| `tests/renderers/test_gemma4_chat_template.py` | 未匹配到收录的 PR |
+| `tests/tool_parsers/test_gemma4_tool_parser.py` | 未匹配到收录的 PR |
 | `tests/v1/e2e/spec_decode/mtp/gemma4/__init__.py` | 未匹配到收录的 PR |
 | `tests/v1/e2e/spec_decode/mtp/gemma4/test_mtp.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/layers/rotary_embedding/gemma4_rope.py` | [#38826](https://github.com/vllm-project/vllm/pull/38826) |
-| `vllm/model_executor/models/gemma4.py` | [#38826](https://github.com/vllm-project/vllm/pull/38826), [#38844](https://github.com/vllm-project/vllm/pull/38844), [#38879](https://github.com/vllm-project/vllm/pull/38879), [#39045](https://github.com/vllm-project/vllm/pull/39045), [#39083](https://github.com/vllm-project/vllm/pull/39083), [#39450](https://github.com/vllm-project/vllm/pull/39450), [#40588](https://github.com/vllm-project/vllm/pull/40588), [#40708](https://github.com/vllm-project/vllm/pull/40708), [#40786](https://github.com/vllm-project/vllm/pull/40786), [#41206](https://github.com/vllm-project/vllm/pull/41206), [#41574](https://github.com/vllm-project/vllm/pull/41574), [#42250](https://github.com/vllm-project/vllm/pull/42250), ... (24 total) |
-| `vllm/model_executor/models/gemma4_dspark.py` | [#47216](https://github.com/vllm-project/vllm/pull/47216), [#49797](https://github.com/vllm-project/vllm/pull/49797), [#57263](https://github.com/vllm-project/vllm/pull/57263) |
-| `vllm/model_executor/models/gemma4_mm.py` | [#38826](https://github.com/vllm-project/vllm/pull/38826), [#38872](https://github.com/vllm-project/vllm/pull/38872), [#39234](https://github.com/vllm-project/vllm/pull/39234), [#39291](https://github.com/vllm-project/vllm/pull/39291), [#39450](https://github.com/vllm-project/vllm/pull/39450), [#39842](https://github.com/vllm-project/vllm/pull/39842), [#40411](https://github.com/vllm-project/vllm/pull/40411), [#40534](https://github.com/vllm-project/vllm/pull/40534), [#40796](https://github.com/vllm-project/vllm/pull/40796), [#41799](https://github.com/vllm-project/vllm/pull/41799), [#41837](https://github.com/vllm-project/vllm/pull/41837), [#42217](https://github.com/vllm-project/vllm/pull/42217), ... (40 total) |
-| `vllm/model_executor/models/gemma4_mtp.py` | [#41745](https://github.com/vllm-project/vllm/pull/41745), [#43909](https://github.com/vllm-project/vllm/pull/43909), [#44429](https://github.com/vllm-project/vllm/pull/44429), [#47091](https://github.com/vllm-project/vllm/pull/47091), [#49797](https://github.com/vllm-project/vllm/pull/49797), [#53273](https://github.com/vllm-project/vllm/pull/53273), [#53884](https://github.com/vllm-project/vllm/pull/53884), [#71205](https://github.com/vllm-project/vllm/pull/71205) |
-| `vllm/model_executor/models/gemma4_slot.py` | [#69478](https://github.com/vllm-project/vllm/pull/69478) |
-| `vllm/model_executor/models/gemma4_unified.py` | [#44429](https://github.com/vllm-project/vllm/pull/44429), [#44571](https://github.com/vllm-project/vllm/pull/44571), [#50958](https://github.com/vllm-project/vllm/pull/50958), [#60643](https://github.com/vllm-project/vllm/pull/60643), [#65577](https://github.com/vllm-project/vllm/pull/65577), [#65724](https://github.com/vllm-project/vllm/pull/65724), [#67112](https://github.com/vllm-project/vllm/pull/67112), [#67168](https://github.com/vllm-project/vllm/pull/67168) |
-| `vllm/parser/gemma4.py` | [#45553](https://github.com/vllm-project/vllm/pull/45553), [#45588](https://github.com/vllm-project/vllm/pull/45588), [#45832](https://github.com/vllm-project/vllm/pull/45832), [#45852](https://github.com/vllm-project/vllm/pull/45852), [#48262](https://github.com/vllm-project/vllm/pull/48262), [#52430](https://github.com/vllm-project/vllm/pull/52430), [#53444](https://github.com/vllm-project/vllm/pull/53444), [#53657](https://github.com/vllm-project/vllm/pull/53657), [#61494](https://github.com/vllm-project/vllm/pull/61494) |
-| `vllm/reasoning/gemma4_engine_reasoning_parser.py` | [#45588](https://github.com/vllm-project/vllm/pull/45588) |
-| `vllm/reasoning/gemma4_utils.py` | [#38826](https://github.com/vllm-project/vllm/pull/38826) |
-| `vllm/tool_parsers/gemma4_engine_tool_parser.py` | [#45588](https://github.com/vllm-project/vllm/pull/45588), [#45795](https://github.com/vllm-project/vllm/pull/45795) |
-| `vllm/tool_parsers/gemma4_utils.py` | [#38826](https://github.com/vllm-project/vllm/pull/38826), [#45553](https://github.com/vllm-project/vllm/pull/45553) |
-| `vllm/v1/worker/gpu/spec_decode/gemma4/__init__.py` | [#43241](https://github.com/vllm-project/vllm/pull/43241) |
+| `vllm/model_executor/layers/rotary_embedding/gemma4_rope.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/gemma4.py` | [#53273](https://github.com/vllm-project/vllm/pull/53273), [#63330](https://github.com/vllm-project/vllm/pull/63330), [#69422](https://github.com/vllm-project/vllm/pull/69422), [#71351](https://github.com/vllm-project/vllm/pull/71351) |
+| `vllm/model_executor/models/gemma4_dspark.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/gemma4_mm.py` | [#60478](https://github.com/vllm-project/vllm/pull/60478), [#62659](https://github.com/vllm-project/vllm/pull/62659), [#65724](https://github.com/vllm-project/vllm/pull/65724), [#67112](https://github.com/vllm-project/vllm/pull/67112), [#67168](https://github.com/vllm-project/vllm/pull/67168), [#71170](https://github.com/vllm-project/vllm/pull/71170), [#71351](https://github.com/vllm-project/vllm/pull/71351) |
+| `vllm/model_executor/models/gemma4_mtp.py` | [#53273](https://github.com/vllm-project/vllm/pull/53273), [#71205](https://github.com/vllm-project/vllm/pull/71205) |
+| `vllm/model_executor/models/gemma4_slot.py` | [#69478](https://github.com/vllm-project/vllm/pull/69478), [#71351](https://github.com/vllm-project/vllm/pull/71351) |
+| `vllm/model_executor/models/gemma4_unified.py` | [#65724](https://github.com/vllm-project/vllm/pull/65724), [#67112](https://github.com/vllm-project/vllm/pull/67112), [#67168](https://github.com/vllm-project/vllm/pull/67168), [#71351](https://github.com/vllm-project/vllm/pull/71351) |
+| `vllm/parser/gemma4.py` | 未匹配到收录的 PR |
+| `vllm/reasoning/gemma4_engine_reasoning_parser.py` | 未匹配到收录的 PR |
+| `vllm/reasoning/gemma4_utils.py` | 未匹配到收录的 PR |
+| `vllm/tool_parsers/gemma4_engine_tool_parser.py` | 未匹配到收录的 PR |
+| `vllm/tool_parsers/gemma4_utils.py` | 未匹配到收录的 PR |
+| `vllm/v1/worker/gpu/spec_decode/gemma4/__init__.py` | 未匹配到收录的 PR |
 | `vllm/v1/worker/gpu/spec_decode/gemma4/config.py` | 未匹配到收录的 PR |
-| `vllm/v1/worker/gpu/spec_decode/gemma4/speculator.py` | [#43241](https://github.com/vllm-project/vllm/pull/43241), [#48666](https://github.com/vllm-project/vllm/pull/48666), [#52987](https://github.com/vllm-project/vllm/pull/52987), [#53175](https://github.com/vllm-project/vllm/pull/53175), [#71205](https://github.com/vllm-project/vllm/pull/71205) |
+| `vllm/v1/worker/gpu/spec_decode/gemma4/speculator.py` | [#71205](https://github.com/vllm-project/vllm/pull/71205) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 96
-- 原文档显式引用补充 PR 数: 7
-- 当前文档总 PR 数: 103
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 13
+- 原文档显式引用补充 PR 数: 93
+- 当前文档总 PR 数: 106
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -153,6 +153,9 @@
 | 2026-12-04 | [#69478](https://github.com/vllm-project/vllm/pull/69478) | merged | [Model] Gemma 4 slot decision models (bison-1, groundhog-1) | `tests/models/test_gemma4_slot.py`, `vllm/model_executor/models/gemma4_slot.py` |
 | 2026-12-04 | [#71205](https://github.com/vllm-project/vllm/pull/71205) | merged | [Spec Decode] Pick Gemma4 MTP KV-sharing targets at model construction | `vllm/model_executor/models/gemma4_mtp.py`, `vllm/v1/worker/gpu/spec_decode/gemma4/speculator.py` |
 | 2026-12-07 | [#60478](https://github.com/vllm-project/vllm/pull/60478) | merged | [Perf][Model][Multimodal] Batch Gemma 4 vision pooler and fuse vision/audio RMSNorm and 2D RoPE | `tests/models/multimodal/processing/test_gemma4_mm_optimizations.py`, `vllm/model_executor/models/gemma4_mm.py`, `tests/kernels/core/test_gemma4_vision_rope.py` |
+| 2026-12-09 | [#65835](https://github.com/vllm-project/vllm/pull/65835) | merged | [Model] Gemma 4: clear error for checkpoints without a vision tower | `tests/models/multimodal/processing/test_gemma4.py`, `vllm/model_executor/models/config.py` |
+| 2026-12-09 | [#71170](https://github.com/vllm-project/vllm/pull/71170) | merged | [Bugfix][Multimodal] Gemma 4: accept torch.Tensor videos | `vllm/model_executor/models/gemma4_mm.py` |
+| 2026-12-10 | [#71351](https://github.com/vllm-project/vllm/pull/71351) | merged | [Model] Gemma4: choose per-layer multimodal-prefix attention at construction | `vllm/model_executor/models/gemma4_mm.py`, `tests/models/multimodal/processing/test_gemma4_mm_optimizations.py`, `vllm/model_executor/models/gemma4.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -3475,6 +3478,108 @@ diff -- vllm/v1/worker/gpu/spec_decode/gemma4/speculator.py
 Gemma 4 视觉池化按兼容长度成批执行，避免逐图调度；多模态前端还调整了 RMS 归一化与二维旋转编码。测试对照参考实现检查不同布局的旋转结果及多模态处理。应同时覆盖多种图像尺寸、CPU 回退与融合路径。
 
 `if len(length_groups) == 1:` · [改动源码: `vllm/model_executor/models/gemma4_mm.py`](https://github.com/vllm-project/vllm/blob/06ff18d69e2b295b140984d8410810d168cf3a13/vllm/model_executor/models/gemma4_mm.py) · [完整补丁 1,767 行，3 个文件，+1516/−79](https://github.com/vllm-project/vllm/pull/60478/files)
+
+### PR #65835 - [Model] Gemma 4: clear error for checkpoints without a vision tower
+
+- 链接: https://github.com/vllm-project/vllm/pull/65835
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/processing/test_gemma4.py`；关联提交 `492afd7bd254`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+40/-2，可读 patch 77 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `tests/models/multimodal/processing/test_gemma4.py` modified +22/-0 (22 lines); hunks: -635,6 +635,28 @@ def test_limit_mm_per_prompt(; symbols: test_limit_mm_per_prompt, test_checkpoint_without_vision_config，涉及 `test_limit_mm_per_prompt, test_checkpoint_without_vision_config`；`vllm/model_executor/models/config.py` modified +15/-2 (17 lines); hunks: -632,7 +632,8 @@ def verify_and_update_config(vllm_config: "VllmConfig") -> N...; -644,6 +645,18 @@ def verify_and_update_config(vllm_config: "VllmConfig") ->...; symbols: verify_and_update_config, Gemma4ForConditionalGenerationConfig, verify_and_update_model_config, EmbeddingGemma2ModelConfig，涉及 `verify_and_update_config, Gemma4ForConditionalGenerationConfig, verify_and_update_model_config`。
+- 代码 diff 细节:
+  - `tests/models/multimodal/processing/test_gemma4.py` modified +22/-0 (22 lines); hunks: -635,6 +635,28 @@ def test_limit_mm_per_prompt(; symbols: test_limit_mm_per_prompt, test_checkpoint_without_vision_config
+  - `vllm/model_executor/models/config.py` modified +15/-2 (17 lines); hunks: -632,7 +632,8 @@ def verify_and_update_config(vllm_config: "VllmConfig") -> N...; -644,6 +645,18 @@ def verify_and_update_config(vllm_config: "VllmConfig") ->...; symbols: verify_and_update_config, Gemma4ForConditionalGenerationConfig, verify_and_update_model_config, EmbeddingGemma2ModelConfig
+- 关键代码摘录:
+
+```diff
+diff -- tests/models/multimodal/processing/test_gemma4.py
+@@ -635,6 +635,28 @@ def test_limit_mm_per_prompt(
++@pytest.mark.parametrize(
++    ("architectures", "error"),
++    [
++        (None, "Gemma4ForCausalLM"),
++        (["Gemma4ForCausalLM"], None),
++    ],
+diff -- vllm/model_executor/models/config.py
+@@ -632,7 +632,8 @@ def verify_and_update_config(vllm_config: "VllmConfig") -> None:
+-                and MODELS_CONFIG_MAP.get(model_config.architecture) is Gemma4Config
++                and MODELS_CONFIG_MAP.get(model_config.architecture)
++                in (Gemma4Config, Gemma4ForConditionalGenerationConfig)
+@@ -644,6 +645,18 @@ def verify_and_update_config(vllm_config: "VllmConfig") -> None:
++class Gemma4ForConditionalGenerationConfig(Gemma4Config):
++    @staticmethod
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `tests/models/multimodal/processing/test_gemma4.py` modified +22/-0
+  - runtime: `vllm/model_executor/models/config.py` modified +15/-2
+- 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/processing/test_gemma4.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #71170 - [Bugfix][Multimodal] Gemma 4: accept torch.Tensor videos
+
+- 链接: https://github.com/vllm-project/vllm/pull/71170
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/gemma4_mm.py`；关联提交 `2d3688ecc8c8`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+2/-0，可读 patch 9 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/gemma4_mm.py` modified +2/-0 (2 lines); hunks: -827,6 +827,8 @@ def _apply_hf_processor_main(; symbols: _apply_hf_processor_main，涉及 `_apply_hf_processor_main`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/gemma4_mm.py` modified +2/-0 (2 lines); hunks: -827,6 +827,8 @@ def _apply_hf_processor_main(; symbols: _apply_hf_processor_main
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/gemma4_mm.py
+@@ -827,6 +827,8 @@ def _apply_hf_processor_main(
++                if isinstance(video_array, torch.Tensor):
++                    video_array = video_array.cpu().numpy()
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/gemma4_mm.py` modified +2/-0
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/gemma4_mm.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #71351 - [Model] Gemma4: choose per-layer multimodal-prefix attention at construction
+
+- 链接: https://github.com/vllm-project/vllm/pull/71351
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/processing/test_gemma4.py`, `tests/models/multimodal/processing/test_gemma4_mm_optimizations.py`, `vllm/model_executor/models/gemma4.py`, `vllm/model_executor/models/gemma4_mm.py`, `vllm/model_executor/models/gemma4_slot.py` 等 6 个文件；关联提交 `1167eee0190d`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 15 个文件，+43/-162，可读 patch 405 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/gemma4_mm.py` modified +0/-79 (79 lines); hunks: -1741,17 +1741,6 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: st...; -2934,12 +2923,6 @@ def forward( # type: ignore[override]; symbols: __init__, forward, compute_logits, _clear_mm_prefix_for_full_attn_layers，涉及 `__init__, forward, compute_logits`；`tests/models/multimodal/processing/test_gemma4_mm_optimizations.py` modified +0/-58 (58 lines); hunks: -8,7 +8,6; -209,63 +208,6 @@ def test_vision_attention_component_swap(default_vllm_config):; symbols: test_vision_attention_component_swap, test_clear_mm_prefix_for_full_attn_layers_memoization, DummyModel, __init__，涉及 `test_vision_attention_component_swap, test_clear_mm_prefix_for_full_attn_layers_memoization, DummyModel`；`vllm/model_executor/models/gemma4.py` modified +12/-1 (13 lines); hunks: -463,6 +463,7 @@ def __init__(; -607,6 +608,7 @@ def __init__(; symbols: __init__, _get_kv_reader，涉及 `__init__, _get_kv_reader`；`vllm/model_executor/models/gemma4_unified.py` modified +0/-10 (10 lines); hunks: -336,16 +336,6 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__，涉及 `__init__`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/gemma4_mm.py` modified +0/-79 (79 lines); hunks: -1741,17 +1741,6 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: st...; -2934,12 +2923,6 @@ def forward( # type: ignore[override]; symbols: __init__, forward, compute_logits, _clear_mm_prefix_for_full_attn_layers
+  - `tests/models/multimodal/processing/test_gemma4_mm_optimizations.py` modified +0/-58 (58 lines); hunks: -8,7 +8,6; -209,63 +208,6 @@ def test_vision_attention_component_swap(default_vllm_config):; symbols: test_vision_attention_component_swap, test_clear_mm_prefix_for_full_attn_layers_memoization, DummyModel, __init__
+  - `vllm/model_executor/models/gemma4.py` modified +12/-1 (13 lines); hunks: -463,6 +463,7 @@ def __init__(; -607,6 +608,7 @@ def __init__(; symbols: __init__, _get_kv_reader
+  - `vllm/model_executor/models/gemma4_unified.py` modified +0/-10 (10 lines); hunks: -336,16 +336,6 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__
+  - `vllm/model_executor/models/gemma4_slot.py` modified +1/-3 (4 lines); hunks: -18,10 +18,8 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__, get_model_state_cls, _clear_mm_prefix_for_full_attn_layers
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/gemma4_mm.py
+@@ -1741,17 +1741,6 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
+-        # --- Precompute full-attention layer indices for bidi clearing ---
+-        self._full_attn_layer_idxs: frozenset[int] = frozenset()
+-        self._cached_full_attn_layer_names: dict[tuple[str, ...], list[str]] = {}
+-        text_config = config.text_config
+-        if getattr(text_config, "use_bidirectional_attention", None) == "vision":
+-            layer_types = getattr(text_config, "layer_types", None)
+diff -- tests/models/multimodal/processing/test_gemma4_mm_optimizations.py
+@@ -8,7 +8,6 @@
+-- _clear_mm_prefix_for_full_attn_layers memoization and clearing logic
+@@ -209,63 +208,6 @@ def test_vision_attention_component_swap(default_vllm_config):
+-def test_clear_mm_prefix_for_full_attn_layers_memoization():
+-    """Verify _clear_mm_prefix_for_full_attn_layers correctly filters full attention
+-    layers, memoizes lookup keys, and handles cache eviction."""
+-    class DummyModel:
+diff -- vllm/model_executor/models/gemma4.py
+@@ -463,6 +463,7 @@ def __init__(
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/gemma4_mm.py` modified +0/-79; `vllm/model_executor/models/gemma4.py` modified +12/-1; `vllm/model_executor/models/gemma4_unified.py` modified +0/-10; `vllm/model_executor/models/gemma4_slot.py` modified +1/-3
+  - tests: `tests/models/multimodal/processing/test_gemma4_mm_optimizations.py` modified +0/-58; `tests/models/multimodal/processing/test_gemma4.py` modified +0/-1
+- 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/processing/test_gemma4_mm_optimizations.py`, `tests/models/multimodal/processing/test_gemma4.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ## 补漏结论
 

@@ -112,11 +112,11 @@ Filter used in this pass: merged PRs whose titles or files matched `Qwen3.5`, `Q
 | `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/gemm/__init__.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/gemm/_nvfp4_gemm_runner.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/gemm/_small_n_gemv.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| ... | 86 more files omitted from table; all were used for git tracing. |
+| ... | 85 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc) on 2026-12-08
+- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
 - Git-traced PRs: 29
 - Extra PRs preserved from existing docs: 14
 - Total PRs in this document: 43

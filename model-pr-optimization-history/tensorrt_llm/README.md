@@ -1,6 +1,6 @@
 # TensorRT-LLM Model PR Optimization History
 
-Refresh: `2026-12-08`. Source head: `NVIDIA/TensorRT-LLM@a08399bed39147c05f87b7aefe81bf9f8ecc6ecc`.
+Refresh: `2026-12-12`. Source head: `NVIDIA/TensorRT-LLM@5ca4b6f8579528218bab3286deb1a70df9c33de8`.
 
 Current model families:
 

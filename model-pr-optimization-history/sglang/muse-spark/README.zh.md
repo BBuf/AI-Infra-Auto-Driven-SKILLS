@@ -10,8 +10,8 @@ TP4 的分离式 prefill 在多模态预热时，视觉 patch 投影继承了语
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` | [#44527](https://github.com/sgl-project/sglang/pull/44527), [#44654](https://github.com/sgl-project/sglang/pull/44654), [#44687](https://github.com/sgl-project/sglang/pull/44687), [#44947](https://github.com/sgl-project/sglang/pull/44947), [#45360](https://github.com/sgl-project/sglang/pull/45360), [#45629](https://github.com/sgl-project/sglang/pull/45629), [#45683](https://github.com/sgl-project/sglang/pull/45683), [#45689](https://github.com/sgl-project/sglang/pull/45689), [#47394](https://github.com/sgl-project/sglang/pull/47394), [#47422](https://github.com/sgl-project/sglang/pull/47422), [#47539](https://github.com/sgl-project/sglang/pull/47539), [#48277](https://github.com/sgl-project/sglang/pull/48277), ... (21 total) |
-| `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` | [#44654](https://github.com/sgl-project/sglang/pull/44654), [#44712](https://github.com/sgl-project/sglang/pull/44712), [#45111](https://github.com/sgl-project/sglang/pull/45111), [#45311](https://github.com/sgl-project/sglang/pull/45311), [#45513](https://github.com/sgl-project/sglang/pull/45513), [#45749](https://github.com/sgl-project/sglang/pull/45749), [#46005](https://github.com/sgl-project/sglang/pull/46005), [#46388](https://github.com/sgl-project/sglang/pull/46388), [#46506](https://github.com/sgl-project/sglang/pull/46506), [#46547](https://github.com/sgl-project/sglang/pull/46547), [#46807](https://github.com/sgl-project/sglang/pull/46807), [#46948](https://github.com/sgl-project/sglang/pull/46948), ... (33 total) |
+| `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` | [#44527](https://github.com/sgl-project/sglang/pull/44527), [#44654](https://github.com/sgl-project/sglang/pull/44654), [#44687](https://github.com/sgl-project/sglang/pull/44687), [#44947](https://github.com/sgl-project/sglang/pull/44947), [#45360](https://github.com/sgl-project/sglang/pull/45360), [#45629](https://github.com/sgl-project/sglang/pull/45629), [#45683](https://github.com/sgl-project/sglang/pull/45683), [#45689](https://github.com/sgl-project/sglang/pull/45689), [#47394](https://github.com/sgl-project/sglang/pull/47394), [#47422](https://github.com/sgl-project/sglang/pull/47422), [#47539](https://github.com/sgl-project/sglang/pull/47539), [#48277](https://github.com/sgl-project/sglang/pull/48277), ... (22 total) |
+| `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` | [#44654](https://github.com/sgl-project/sglang/pull/44654), [#44712](https://github.com/sgl-project/sglang/pull/44712), [#45111](https://github.com/sgl-project/sglang/pull/45111), [#45311](https://github.com/sgl-project/sglang/pull/45311), [#45513](https://github.com/sgl-project/sglang/pull/45513), [#45749](https://github.com/sgl-project/sglang/pull/45749), [#46005](https://github.com/sgl-project/sglang/pull/46005), [#46388](https://github.com/sgl-project/sglang/pull/46388), [#46506](https://github.com/sgl-project/sglang/pull/46506), [#46547](https://github.com/sgl-project/sglang/pull/46547), [#46807](https://github.com/sgl-project/sglang/pull/46807), [#46948](https://github.com/sgl-project/sglang/pull/46948), ... (36 total) |
 | `docs/src/snippets/configs/meta-models/muse-spark.jsx` | [#44527](https://github.com/sgl-project/sglang/pull/44527), [#45360](https://github.com/sgl-project/sglang/pull/45360), [#45422](https://github.com/sgl-project/sglang/pull/45422), [#45429](https://github.com/sgl-project/sglang/pull/45429), [#45683](https://github.com/sgl-project/sglang/pull/45683), [#47539](https://github.com/sgl-project/sglang/pull/47539), [#48277](https://github.com/sgl-project/sglang/pull/48277), [#50671](https://github.com/sgl-project/sglang/pull/50671), [#52182](https://github.com/sgl-project/sglang/pull/52182) |
 | `python/sglang/cli/_commands/amd--Muse-Spark-Open-816B-A42B-Quark-MXFP4.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/meta-models--Muse-Spark-Open-816B-A42B-NVFP4.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
@@ -68,7 +68,7 @@ TP4 的分离式 prefill 在多模态预热时，视觉 patch 投影继承了语
 | `python/sglang/srt/layers/muse_spark/muse_spark_sp_experts.py` | [#52182](https://github.com/sgl-project/sglang/pull/52182) |
 | `python/sglang/srt/models/muse_spark.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#45112](https://github.com/sgl-project/sglang/pull/45112), [#45356](https://github.com/sgl-project/sglang/pull/45356), [#45508](https://github.com/sgl-project/sglang/pull/45508), [#45631](https://github.com/sgl-project/sglang/pull/45631), [#46990](https://github.com/sgl-project/sglang/pull/46990), [#47129](https://github.com/sgl-project/sglang/pull/47129), [#47371](https://github.com/sgl-project/sglang/pull/47371), [#48366](https://github.com/sgl-project/sglang/pull/48366), [#48399](https://github.com/sgl-project/sglang/pull/48399), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#48947](https://github.com/sgl-project/sglang/pull/48947), ... (18 total) |
 | `python/sglang/srt/models/muse_spark_omni.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#47371](https://github.com/sgl-project/sglang/pull/47371), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#52182](https://github.com/sgl-project/sglang/pull/52182), [#53890](https://github.com/sgl-project/sglang/pull/53890) |
-| `python/sglang/srt/multimodal/processors/muse_spark_omni.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#47120](https://github.com/sgl-project/sglang/pull/47120), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#48758](https://github.com/sgl-project/sglang/pull/48758), [#51074](https://github.com/sgl-project/sglang/pull/51074), [#54331](https://github.com/sgl-project/sglang/pull/54331) |
+| `python/sglang/srt/multimodal/processors/muse_spark_omni.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#47120](https://github.com/sgl-project/sglang/pull/47120), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#48758](https://github.com/sgl-project/sglang/pull/48758), [#51074](https://github.com/sgl-project/sglang/pull/51074), [#54331](https://github.com/sgl-project/sglang/pull/54331), [#55538](https://github.com/sgl-project/sglang/pull/55538) |
 | `python/sglang/srt/rocm_muse_spark/__init__.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371) |
 | `python/sglang/srt/rocm_muse_spark/attention_kv_write.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704) |
 | `python/sglang/srt/rocm_muse_spark/base_fused_op.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#51116](https://github.com/sgl-project/sglang/pull/51116) |
@@ -85,7 +85,7 @@ TP4 的分离式 prefill 在多模态预热时，视觉 patch 投影继承了语
 | `python/sglang/srt/rocm_muse_spark/fused_post_expert_norm_weighted_sum_trtllm.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371) |
 | `python/sglang/srt/rocm_muse_spark/layers.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#54331](https://github.com/sgl-project/sglang/pull/54331) |
 | `python/sglang/srt/rocm_muse_spark/model.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704), [#50354](https://github.com/sgl-project/sglang/pull/50354), [#50707](https://github.com/sgl-project/sglang/pull/50707), [#52743](https://github.com/sgl-project/sglang/pull/52743), [#56102](https://github.com/sgl-project/sglang/pull/56102) |
-| `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704) |
+| `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704), [#54921](https://github.com/sgl-project/sglang/pull/54921), [#55133](https://github.com/sgl-project/sglang/pull/55133) |
 | `python/sglang/srt/rocm_muse_spark/muse_moe_triton.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#50707](https://github.com/sgl-project/sglang/pull/50707) |
 | `python/sglang/srt/rocm_muse_spark/muse_qk_norm.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#50707](https://github.com/sgl-project/sglang/pull/50707) |
 | `python/sglang/srt/rocm_muse_spark/mxfp4_moe.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704), [#50707](https://github.com/sgl-project/sglang/pull/50707) |
@@ -94,10 +94,10 @@ TP4 的分离式 prefill 在多模态预热时，视觉 patch 投影继承了语
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 113
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 121
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 113
+- 当前文档总 PR 数: 121
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -218,6 +218,14 @@ TP4 的分离式 prefill 在多模态预热时，视觉 patch 投影继承了语
 | 2026-12-07 | [#54533](https://github.com/sgl-project/sglang/pull/54533) | merged | [Perf] dflash: Optimize the DFlash draft step by fusing small kernels | `test/registered/unit/layers/muse_spark/test_muse_spark_projection_support.py`, `python/sglang/srt/models/muse_spark.py`, `python/sglang/kernels/ops/communication/muse_spark_all_gather.py` |
 | 2026-12-08 | [#56104](https://github.com/sgl-project/sglang/pull/56104) | merged | [Doc] [AMD] cookbook: Update Muse Spark Open MI355X AgentX recipe to the 1205 image | `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` |
 | 2026-12-08 | [#56102](https://github.com/sgl-project/sglang/pull/56102) | merged | [Chore] srt: Remove unread module variables and fix test patches that reach nothing | `python/sglang/srt/rocm_muse_spark/model.py` |
+| 2026-12-08 | [#54921](https://github.com/sgl-project/sglang/pull/54921) | merged | [Perf] [AMD] muse-spark/moe: Pick faster routed-expert MoE tiles for EP4 verify and BF16 prefill on gfx950 (Hyperloom) | `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` |
+| 2026-12-08 | [#56356](https://github.com/sgl-project/sglang/pull/56356) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 RTX PRO 6000, GLM-5.3 B300 / H200) | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
+| 2026-12-08 | [#55538](https://github.com/sgl-project/sglang/pull/55538) | merged | [Perf] multimodal: Cast pixel values to the model dtype before transport | `python/sglang/srt/multimodal/processors/muse_spark_omni.py` |
+| 2026-12-09 | [#55133](https://github.com/sgl-project/sglang/pull/55133) | merged | [Perf] [AMD] muse-spark: Use the BM32 BN64 verify tile for the BF16 MoE layers up to 320 rows | `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` |
+| 2026-12-09 | [#56672](https://github.com/sgl-project/sglang/pull/56672) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 H200 concurrency points, Muse Spark GB300 on main) | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
+| 2026-12-10 | [#56564](https://github.com/sgl-project/sglang/pull/56564) | merged | [Fix] [AMD] muse-spark: Serve Muse Spark on MI455X (gfx1250) without launch-script environment | `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx`, `python/sglang/srt/layers/attention/aiter_backend.py`, `python/sglang/srt/environ.py` |
+| 2026-12-11 | [#57025](https://github.com/sgl-project/sglang/pull/57025) | merged | [CI] [AMD] agentx: Sync nightly recipes with InferenceX main | `test/registered/amd/perf/mi35x/test_muse_spark_agentx_mi35x.py` |
+| 2026-12-11 | [#57304](https://github.com/sgl-project/sglang/pull/57304) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3-Flash GB300 megakernel, MiniMax-M3.1-Flash GB300 Dynamo, Qwen3.8 B200 Dynamo agg) | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
 
 ## 逐 PR diff 审计卡
 
@@ -3733,6 +3741,235 @@ MI355X 上 Muse Spark Open 的 AgentX 配方切换了 ROCm 镜像。复现时把
 本次清理删除未被读取的模块变量，其中包含 ROCm Muse Spark 模型，并修复 mock 了无调用对象的测试。FCFS 驱逐测试直接执行准入后再次访问前缀的场景。应按实际行为重跑测试，旧 mock 通过不能证明相应代码曾被执行。
 
 `def test_a_prefix_touched_after_admission_outlives_the_admitted_one(self):` · [改动源码: `test/registered/unit/mem_cache/test_fcfs_waiting_prefix_refresh.py`](https://github.com/sgl-project/sglang/blob/da2ffad9445918c1eb549fcd4bf1b08cbcd13607/test/registered/unit/mem_cache/test_fcfs_waiting_prefix_refresh.py) · [完整补丁 744 行，35 个文件，+23/−115](https://github.com/sgl-project/sglang/pull/56102/files)
+
+### PR #54921 - [Perf] [AMD] muse-spark/moe: Pick faster routed-expert MoE tiles for EP4 verify and BF16 prefill on gfx950 (Hyperloom)
+
+- 链接: https://github.com/sgl-project/sglang/pull/54921
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py`；关联提交 `878e6f1f4366`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+76/-27，可读 patch 136 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` modified +23/-22 (45 lines); hunks: -50,6 +50,11 @@ def _require_flydsl():; -88,32 +93,28 @@ def _pick_flydsl_config(M: int, topk: int, E: int, mxfp4: bo...; symbols: _require_flydsl, _pick_flydsl_config，涉及 `_require_flydsl, _pick_flydsl_config`。
+- 代码 diff 细节:
+  - `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` modified +23/-22 (45 lines); hunks: -50,6 +50,11 @@ def _require_flydsl():; -88,32 +93,28 @@ def _pick_flydsl_config(M: int, topk: int, E: int, mxfp4: bo...; symbols: _require_flydsl, _pick_flydsl_config
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py
+@@ -50,6 +50,11 @@ def _require_flydsl():
++# Widest BF16 batch that keeps the verify tile. Above it the prefill tile stays: at 136-512 rows the verify tile is
++# 1.04-2.05x slower when routing concentrates on 0-20 experts per EP4 rank (MI355X), though faster on spread routing.
++_BF16_VERIFY_MAX_M = 128
+@@ -88,32 +93,28 @@ def _pick_flydsl_config(M: int, topk: int, E: int, mxfp4: bool) -> dict:
+-    if not mxfp4 and 32 < M <= 128:
+-        # Verify widths at EP4 (64 local experts), six routings each: 33..64 rows -9% mean / never slower than the
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` modified +23/-22
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #56356 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 RTX PRO 6000, GLM-5.3 B300 / H200)
+
+- 链接: https://github.com/sgl-project/sglang/pull/56356
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；关联提交 `7f61bb6e6291`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+2258/-389，可读 patch 3761 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +285/-119 (404 lines); hunks: -1,36 +1,36; -39,8 +39,8 @@ export const agentx = {。
+- 代码 diff 细节:
+  - `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +285/-119 (404 lines); hunks: -1,36 +1,36; -39,8 +39,8 @@ export const agentx = {
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/agentx/meta-models/muse-spark-open.jsx
+@@ -1,36 +1,36 @@
+-// (SemiAnalysisAI/InferenceX main@e2bd14eadc46 plus open PRs #5063, #5312, #5346, #5364, #5366, #5371, #5380), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@7e5bf5b5a26f plus open PRs #5063, #5312, #5346, #5371, #5417, #5418, #5419), with SA-specific settings removed.
+- "generatedOn": "2026-12-04",
++ "generatedOn": "2026-12-08",
+-  "main": "e2bd14eadc46b0fc2456680cb79b127331d06635",
++  "main": "7e5bf5b5a26f021510ce2c0a824852c99e141402",
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +285/-119
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #55538 - [Perf] multimodal: Cast pixel values to the model dtype before transport
+
+- 链接: https://github.com/sgl-project/sglang/pull/55538
+- 状态/时间: merged / 2026-12-08
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/multimodal/processors/muse_spark_omni.py`；关联提交 `d78464bf61bc`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 10 个文件，+331/-11，可读 patch 525 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/multimodal/processors/muse_spark_omni.py` modified +12/-4 (16 lines); hunks: -684,6 +684,7 @@ class MuseSpark1xOmniMultimodalProcessor(; -768,6 +769,7 @@ def prepare_artifact_batch(self, entries: list[MediaArtifact...; symbols: MuseSpark1xOmniMultimodalProcessor, prepare_artifact_batch, _preprocess_media，涉及 `MuseSpark1xOmniMultimodalProcessor, prepare_artifact_batch, _preprocess_media`。
+- 代码 diff 细节:
+  - `python/sglang/srt/multimodal/processors/muse_spark_omni.py` modified +12/-4 (16 lines); hunks: -684,6 +684,7 @@ class MuseSpark1xOmniMultimodalProcessor(; -768,6 +769,7 @@ def prepare_artifact_batch(self, entries: list[MediaArtifact...; symbols: MuseSpark1xOmniMultimodalProcessor, prepare_artifact_batch, _preprocess_media
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/multimodal/processors/muse_spark_omni.py
+@@ -684,6 +684,7 @@ class MuseSpark1xOmniMultimodalProcessor(
++    pixel_values_in_model_dtype = True
+@@ -768,6 +769,7 @@ def prepare_artifact_batch(self, entries: list[MediaArtifactInput]):
++                feature = self._cast_pixel_values(feature)
+@@ -1077,12 +1079,18 @@ def _preprocess_media(self, loaded):
+-                preprocess_image(value, self.preprocess_config)
+-                for value in (loaded.images or [])
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/multimodal/processors/muse_spark_omni.py` modified +12/-4
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/multimodal/processors/muse_spark_omni.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #55133 - [Perf] [AMD] muse-spark: Use the BM32 BN64 verify tile for the BF16 MoE layers up to 320 rows
+
+- 链接: https://github.com/sgl-project/sglang/pull/55133
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py`；关联提交 `5e2f86e1805f`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+68/-7，可读 patch 99 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` modified +3/-3 (6 lines); hunks: -50,9 +50,9 @@ def _require_flydsl():; symbols: _require_flydsl, _pick_flydsl_config，涉及 `_require_flydsl, _pick_flydsl_config`。
+- 代码 diff 细节:
+  - `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` modified +3/-3 (6 lines); hunks: -50,9 +50,9 @@ def _require_flydsl():; symbols: _require_flydsl, _pick_flydsl_config
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py
+@@ -50,9 +50,9 @@ def _require_flydsl():
+-# Widest BF16 batch that keeps the verify tile. Above it the prefill tile stays: at 136-512 rows the verify tile is
+-# 1.04-2.05x slower when routing concentrates on 0-20 experts per EP4 rank (MI355X), though faster on spread routing.
+-_BF16_VERIFY_MAX_M = 128
++# Widest BF16 batch that keeps the verify tile: the most rows a verify step reached in an hour of AgentX TP4 c40 on
++# MI355X, where routing hit a median 42-54 of 64 experts per EP4 rank and the verify tile took 0.68-0.86x the time.
++_BF16_VERIFY_MAX_M = 320
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` modified +3/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #56672 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 H200 concurrency points, Muse Spark GB300 on main)
+
+- 链接: https://github.com/sgl-project/sglang/pull/56672
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；关联提交 `3d3b1897043c`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+678/-130，可读 patch 1294 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +32/-32 (64 lines); hunks: -1,13 +1,18; -20,7 +25,7 @@ export const agentx = {。
+- 代码 diff 细节:
+  - `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +32/-32 (64 lines); hunks: -1,13 +1,18; -20,7 +25,7 @@ export const agentx = {
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/agentx/meta-models/muse-spark-open.jsx
+@@ -1,13 +1,18 @@
+-// (SemiAnalysisAI/InferenceX main@7e5bf5b5a26f plus open PRs #5063, #5312, #5346, #5371, #5417, #5418, #5419), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@303f14b87bbe plus open PRs #5312, #5346, #5371, #5417, #5418, #5419, #5460), with SA-specific settings removed.
+- "generatedOn": "2026-12-08",
++ "generatedOn": "2026-12-09",
+-  "main": "7e5bf5b5a26f021510ce2c0a824852c99e141402",
++  "main": "303f14b87bbea23e4d04e1846bc8b862f36e50c7",
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +32/-32
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #56564 - [Fix] [AMD] muse-spark: Serve Muse Spark on MI455X (gfx1250) without launch-script environment
+
+- 链接: https://github.com/sgl-project/sglang/pull/56564
+- 状态/时间: merged / 2026-12-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx`；关联提交 `1238600b4dd2`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+72/-17，可读 patch 156 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` modified +53/-1 (54 lines); hunks: -1,6 +1,6; -540,6 +540,58 @@ SGLANG_USE_AITER_AG=0 \；`python/sglang/srt/layers/attention/aiter_backend.py` modified +10/-7 (17 lines); hunks: -1138,7 +1138,7 @@ def __init__(; -1147,14 +1147,12 @@ def __init__(; symbols: __init__，涉及 `__init__`；`python/sglang/srt/environ.py` modified +3/-0 (3 lines); hunks: -2662,6 +2662,9 @@ class Envs:; symbols: Envs，涉及 `Envs`。
+- 代码 diff 细节:
+  - `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` modified +53/-1 (54 lines); hunks: -1,6 +1,6; -540,6 +540,58 @@ SGLANG_USE_AITER_AG=0 \
+  - `python/sglang/srt/layers/attention/aiter_backend.py` modified +10/-7 (17 lines); hunks: -1138,7 +1138,7 @@ def __init__(; -1147,14 +1147,12 @@ def __init__(; symbols: __init__
+  - `python/sglang/srt/environ.py` modified +3/-0 (3 lines); hunks: -2662,6 +2662,9 @@ class Envs:; symbols: Envs
+- 关键代码摘录:
+
+```diff
+diff -- docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx
+@@ -1,6 +1,6 @@
+-description: "Deploy Muse Spark Open with SGLang — launch recipes, feature compatibility, and tuning notes for GB300, B300, B200, H200, MI355X, Intel Xeon"
++description: "Deploy Muse Spark Open with SGLang — launch recipes, feature compatibility, and tuning notes for GB300, B300, B200, H200, MI355X, MI455X, Intel Xeon"
+@@ -540,6 +540,58 @@ SGLANG_USE_AITER_AG=0 \
++### MI455X deployment
++DFlash V2 on MI455X (gfx1250) with the A8W4 TDM MoE, the gfx1250 extend and verify attention kernels, and sequence-parallel prefill. A node with four MI455X GPUs runs TP4·EP4 with
++- **Container image.** `lmsysorg/sglang-rocm:v1.0.0-rocm101-mi45x-20261208`. It already sets `SGLANG_USE_AITER=1` and `HIP_FORCE_DEV_KERNARG=1`, so TP4 needs no other environment.
+diff -- python/sglang/srt/layers/attention/aiter_backend.py
+@@ -1138,7 +1138,7 @@ def __init__(
+-            and _muse_gfx95_like()
++            and is_gfx95_supported()
+@@ -1147,14 +1147,12 @@ def __init__(
+-        # gfx1250: Triton port of the Gluon extend for full and sliding layers
+-        # (SGLANG_ROCM_MUSE_GFX1250_EXTEND=1).
++        # gfx1250: Triton port of the Gluon extend for full and sliding layers.
+diff -- python/sglang/srt/environ.py
+@@ -2662,6 +2662,9 @@ class Envs:
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` modified +53/-1
+  - runtime: `python/sglang/srt/layers/attention/aiter_backend.py` modified +10/-7; `python/sglang/srt/environ.py` modified +3/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/attention/aiter_backend.py`, `python/sglang/srt/environ.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #57025 - [CI] [AMD] agentx: Sync nightly recipes with InferenceX main
+
+- 链接: https://github.com/sgl-project/sglang/pull/57025
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/amd/perf/mi35x/test_muse_spark_agentx_mi35x.py`；关联提交 `23288252ab85`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+31/-32，可读 patch 197 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/amd/perf/mi35x/test_muse_spark_agentx_mi35x.py` modified +3/-7 (10 lines); hunks: -1,10 +1,10; -21,9 +21,6; symbols: test_agentx_point，涉及 `test_agentx_point`。
+- 代码 diff 细节:
+  - `test/registered/amd/perf/mi35x/test_muse_spark_agentx_mi35x.py` modified +3/-7 (10 lines); hunks: -1,10 +1,10; -21,9 +21,6; symbols: test_agentx_point
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/amd/perf/mi35x/test_muse_spark_agentx_mi35x.py
+@@ -1,10 +1,10 @@
+-Runs the point AGENTX_POINT (``tp8-c6``, ``tp4-c28``, ...) of InferenceX's
++Runs the point AGENTX_POINT (``tp8-c1``, ``tp4-c28``, ...) of InferenceX's
+-``sglang.test.agentx_common``. The row has two arms: TP8/EP8 on GPU KV (c6 and
+-c10 with the AMD monokernel) and TP4/EP4 with HiCache host-DRAM offload. Both
++``sglang.test.agentx_common``. The row has two arms: TP8/EP8 on GPU KV (c1 to
++c17 with the AMD monokernel) and TP4/EP4 with HiCache host-DRAM offload. Both
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/amd/perf/mi35x/test_muse_spark_agentx_mi35x.py` modified +3/-7
+- 验证与风险: 选中的变更文件包含测试 `test/registered/amd/perf/mi35x/test_muse_spark_agentx_mi35x.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #57304 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3-Flash GB300 megakernel, MiniMax-M3.1-Flash GB300 Dynamo, Qwen3.8 B200 Dynamo agg)
+
+- 链接: https://github.com/sgl-project/sglang/pull/57304
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；关联提交 `ddaf8161086f`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+2442/-1012，可读 patch 5107 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +29/-20 (49 lines); hunks: -1,16 +1,31; -28,15 +43,10 @@ export const agentx = {。
+- 代码 diff 细节:
+  - `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +29/-20 (49 lines); hunks: -1,16 +1,31; -28,15 +43,10 @@ export const agentx = {
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/agentx/meta-models/muse-spark-open.jsx
+@@ -1,16 +1,31 @@
+-// (SemiAnalysisAI/InferenceX main@303f14b87bbe plus open PRs #5312, #5346, #5371, #5417, #5418, #5419, #5460), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@ccea2e536c2d plus open PRs #5312, #5346, #5417, #5418, #5419, #5488, #5490, #5506, #5516), with SA-specific settings removed.
+- "generatedOn": "2026-12-09",
++ "generatedOn": "2026-12-11",
+-  "main": "303f14b87bbea23e4d04e1846bc8b862f36e50c7",
++  "main": "ccea2e536c2daeef06647ab8626ca0f4975c4470",
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +29/-20
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
 ## 补漏结论
 

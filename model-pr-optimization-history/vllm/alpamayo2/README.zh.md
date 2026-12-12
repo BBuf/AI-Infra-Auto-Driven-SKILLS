@@ -5,19 +5,19 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `tests/models/multimodal/processing/test_alpamayo2_edge.py` | [#67585](https://github.com/vllm-project/vllm/pull/67585) |
-| `tests/models/multimodal/processing/test_alpamayo2_super.py` | [#62957](https://github.com/vllm-project/vllm/pull/62957) |
-| `vllm/model_executor/models/alpamayo2_edge.py` | [#67585](https://github.com/vllm-project/vllm/pull/67585) |
-| `vllm/model_executor/models/alpamayo2_super.py` | [#62957](https://github.com/vllm-project/vllm/pull/62957), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
-| `vllm/tokenizers/alpamayo2_super.py` | [#62957](https://github.com/vllm-project/vllm/pull/62957), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `tests/models/multimodal/processing/test_alpamayo2_super.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/model_executor/models/alpamayo2_edge.py` | [#67585](https://github.com/vllm-project/vllm/pull/67585), [#73561](https://github.com/vllm-project/vllm/pull/73561) |
+| `vllm/model_executor/models/alpamayo2_super.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/tokenizers/alpamayo2_super.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
 | `vllm/transformers_utils/configs/alpamayo2_edge.py` | [#67585](https://github.com/vllm-project/vllm/pull/67585) |
-| `vllm/transformers_utils/configs/alpamayo2_super.py` | [#62957](https://github.com/vllm-project/vllm/pull/62957), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/transformers_utils/configs/alpamayo2_super.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
 - git 追溯 PR 数: 3
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 3
+- 原文档显式引用补充 PR 数: 2
+- 当前文档总 PR 数: 5
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -27,7 +27,9 @@
 | --- | --- | --- | --- | --- |
 | 2026-10-22 | [#62957](https://github.com/vllm-project/vllm/pull/62957) | merged | [Model] Add Alpamayo 2 Super (reasoning model) | `vllm/tokenizers/alpamayo2_super.py`, `vllm/model_executor/models/alpamayo2_super.py`, `tests/models/multimodal/processing/test_alpamayo2_super.py` |
 | 2026-11-08 | [#65158](https://github.com/vllm-project/vllm/pull/65158) | merged | [CI] Add check-docstring-style pre-commit hook and use single backticks in docstrings | `vllm/tokenizers/alpamayo2_super.py`, `vllm/model_executor/models/alpamayo2_super.py`, `vllm/transformers_utils/configs/alpamayo2_super.py` |
+| 2026-11-09 | [#65576](https://github.com/vllm-project/vllm/pull/65576) | merged | [docker] Install AWS EFA in the main image; build DeepEP-EFA separately | `docker/Dockerfile.efa`, `docker/Dockerfile`, `docs/contributing/dockerfile/dockerfile.md` |
 | 2026-12-03 | [#67585](https://github.com/vllm-project/vllm/pull/67585) | merged | [Model] Add Alpamayo 2 Edge (reasoning model) | `vllm/model_executor/models/alpamayo2_edge.py`, `tests/models/multimodal/processing/test_alpamayo2_edge.py`, `vllm/transformers_utils/configs/alpamayo2_edge.py` |
+| 2026-12-11 | [#73561](https://github.com/vllm-project/vllm/pull/73561) | merged | [MM] Support mm_device_do_normalize for Cosmos3-Edge | `vllm/model_executor/models/alpamayo2_edge.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -111,6 +113,49 @@ diff -- vllm/transformers_utils/configs/alpamayo2_super.py
   - runtime: `vllm/tokenizers/alpamayo2_super.py` modified +3/-3; `vllm/model_executor/models/alpamayo2_super.py` modified +2/-2; `vllm/transformers_utils/configs/alpamayo2_super.py` modified +2/-2
 - 验证与风险: runtime 路径改动集中在 `vllm/tokenizers/alpamayo2_super.py`, `vllm/model_executor/models/alpamayo2_super.py`, `vllm/transformers_utils/configs/alpamayo2_super.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
+### PR #65576 - [docker] Install AWS EFA in the main image; build DeepEP-EFA separately
+
+- 链接: https://github.com/vllm-project/vllm/pull/65576
+- 状态/时间: merged / 2026-11-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/processing/test_alpamayo2_super.py`, `vllm/model_executor/models/alpamayo2_super.py`, `vllm/tokenizers/alpamayo2_super.py`, `vllm/transformers_utils/configs/alpamayo2_super.py`；关联提交 `1bd28e713bb9`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 8 个文件，+78/-100，可读 patch 268 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \；`docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm；`docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:；`requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \。
+- 代码 diff 细节:
+  - `docker/Dockerfile.efa` modified +10/-77 (87 lines); hunks: -1,100 +1,33; -153,4 +86,4 @@ LABEL org.opencontainers.image.revision="${VLLM_BUILD_COMMIT}" \
+  - `docker/Dockerfile` modified +36/-0 (36 lines); hunks: -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=; -1210,6 +1213,8 @@ RUN mv vllm src/vllm
+  - `docs/contributing/dockerfile/dockerfile.md` modified +12/-11 (23 lines); hunks: -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional so...; -51,7 +45,14 @@ EFA, set it per connector:
+  - `requirements/test/kv_connectors_cuda.txt` modified +11/-9 (20 lines); hunks: -1328,15 +1328,17 @@ mdurl==0.1.2 \
+  - `docker/versions.json` modified +6/-0 (6 lines); hunks: -16,6 +16,12
+- 关键代码摘录:
+
+```diff
+diff -- docker/Dockerfile.efa
+@@ -1,100 +1,33 @@
+-# AWS EFA variant of a vllm-openai image. Adds the EFA userspace stack
+-# (libfabric, aws-ofi-nccl, hwloc), the EFA Mooncake wheel (x86_64 only),
+-# and DeepEP rebuilt from the amazon-contributing fork for NCCL GIN over EFA.
++# DeepEP for AWS EFA on top of a vllm-openai image: rebuilds DeepEP from the
++# amazon-contributing fork, whose deepep_v2 backend carries EP traffic over EFA
++# through NCCL GIN, and routes NCCL over aws-ofi-nccl. Published as *-efa.
+diff -- docker/Dockerfile
+@@ -33,6 +33,9 @@ ARG TRITON_INSTALL_FROM_SOURCE_REVISION=
++# AWS EFA userspace (libfabric, aws-ofi-nccl), installed with the KV connectors.
++ARG EFA_INSTALLER_VERSION=1.51.0
++ARG EFA_INSTALLER_SHA256=83993044fa4df3dc2f8b5c2f7051d61b9689441be023a2c92ea51d3f53f2465c
+@@ -1210,6 +1213,8 @@ RUN mv vllm src/vllm
++ARG EFA_INSTALLER_VERSION
++ARG EFA_INSTALLER_SHA256
+diff -- docs/contributing/dockerfile/dockerfile.md
+@@ -29,16 +29,10 @@ The `extensions-build` stage can also produce an optional source-built Triton
+```
+
+- 提取文件（未人工审阅）:
+  - other: `docker/Dockerfile.efa` modified +10/-77; `docker/Dockerfile` modified +36/-0; `docker/versions.json` modified +6/-0; `requirements/kv_connectors.txt` modified +1/-1; `requirements/kv_connectors_cu12.txt` modified +1/-1
+  - docs: `docs/contributing/dockerfile/dockerfile.md` modified +12/-11
+  - tests: `requirements/test/kv_connectors_cuda.txt` modified +11/-9; `requirements/test/kv_connectors_cuda.in` modified +1/-1
+- 验证与风险: 选中的变更文件包含测试 `requirements/test/kv_connectors_cuda.txt`, `requirements/test/kv_connectors_cuda.in`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
 ### PR #67585 - [Model] Add Alpamayo 2 Edge (reasoning model)
 
 - 链接: https://github.com/vllm-project/vllm/pull/67585
@@ -150,6 +195,29 @@ diff -- vllm/transformers_utils/configs/alpamayo2_edge.py
   - runtime: `vllm/model_executor/models/alpamayo2_edge.py` added +102/-0; `vllm/transformers_utils/configs/alpamayo2_edge.py` added +53/-0
   - tests: `tests/models/multimodal/processing/test_alpamayo2_edge.py` added +85/-0
 - 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/processing/test_alpamayo2_edge.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #73561 - [MM] Support mm_device_do_normalize for Cosmos3-Edge
+
+- 链接: https://github.com/vllm-project/vllm/pull/73561
+- 状态/时间: merged / 2026-12-11
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/alpamayo2_edge.py`；关联提交 `e0a4fb81bee6`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+59/-3，可读 patch 136 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `vllm/model_executor/models/alpamayo2_edge.py` modified +3/-0 (3 lines); hunks: -54,6 +54,9 @@ def get_supported_mm_processor_kwargs(self) -> dict[str, set[s...; symbols: get_supported_mm_processor_kwargs, Alpamayo2EdgeForConditionalGeneration，涉及 `get_supported_mm_processor_kwargs, Alpamayo2EdgeForConditionalGeneration`。
+- 代码 diff 细节:
+  - `vllm/model_executor/models/alpamayo2_edge.py` modified +3/-0 (3 lines); hunks: -54,6 +54,9 @@ def get_supported_mm_processor_kwargs(self) -> dict[str, set[s...; symbols: get_supported_mm_processor_kwargs, Alpamayo2EdgeForConditionalGeneration
+- 关键代码摘录:
+
+```diff
+diff -- vllm/model_executor/models/alpamayo2_edge.py
+@@ -54,6 +54,9 @@ def get_supported_mm_processor_kwargs(self) -> dict[str, set[str]]:
++    # Not validated for Alpamayo2-Edge; keep CPU-side normalization.
++    supports_mm_device_do_normalize = False
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `vllm/model_executor/models/alpamayo2_edge.py` modified +3/-0
+- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/alpamayo2_edge.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

@@ -7,12 +7,12 @@
 | `docs/cookbook/autoregressive/GigaChat/GigaChat3.5-Reasoning.mdx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#50613](https://github.com/sgl-project/sglang/pull/50613), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
 | `docs/cookbook/autoregressive/GigaChat/GigaChat3.5.mdx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#50613](https://github.com/sgl-project/sglang/pull/50613), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
 | `docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx` | [#50613](https://github.com/sgl-project/sglang/pull/50613), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/src/snippets/configs/ai-sage/gigachat3.5-benchmarks.jsx` | [#41118](https://github.com/sgl-project/sglang/pull/41118) |
-| `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning-benchmarks.jsx` | [#41118](https://github.com/sgl-project/sglang/pull/41118) |
-| `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning.jsx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#47990](https://github.com/sgl-project/sglang/pull/47990) |
-| `docs/src/snippets/configs/ai-sage/gigachat3.5.jsx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#47990](https://github.com/sgl-project/sglang/pull/47990) |
+| `docs/src/snippets/configs/ai-sage/gigachat3.5-benchmarks.jsx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
+| `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning-benchmarks.jsx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
+| `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning.jsx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
+| `docs/src/snippets/configs/ai-sage/gigachat3.5.jsx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
 | `docs/src/snippets/configs/ai-sage/gigachat4-benchmarks.jsx` | [#50613](https://github.com/sgl-project/sglang/pull/50613) |
-| `docs/src/snippets/configs/ai-sage/gigachat4.jsx` | [#50613](https://github.com/sgl-project/sglang/pull/50613) |
+| `docs/src/snippets/configs/ai-sage/gigachat4.jsx` | [#50613](https://github.com/sgl-project/sglang/pull/50613), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
 | `python/sglang/cli/_commands/ai-sage--GigaChat3.5-432B-A28B-Reasoning.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/ai-sage--GigaChat3.5-432B-A28B.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/ai-sage--GigaChat4-708B-A41B.json` | [#50613](https://github.com/sgl-project/sglang/pull/50613) |
@@ -32,10 +32,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 32
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 33
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 32
+- Total PRs in this document: 33
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -75,6 +75,7 @@
 | 2026-11-26 | [#50613](https://github.com/sgl-project/sglang/pull/50613) | merged | [Feat] gigachat4: Add GigaChat 4 support | `docs/src/snippets/configs/ai-sage/gigachat4.jsx`, `python/sglang/srt/models/gigachat4.py`, `python/sglang/srt/models/gigachat4_dflash2.py` |
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/GigaChat/GigaChat3.5-Reasoning.mdx`, `docs/cookbook/autoregressive/GigaChat/GigaChat3.5.mdx`, `docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx` |
 | 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/gigachat35.py` |
+| 2026-12-12 | [#57391](https://github.com/sgl-project/sglang/pull/57391) | merged | [Refactor] benchmark: Rename the three entries and remove `offline_throughput` | `docs/src/snippets/configs/ai-sage/gigachat3.5-benchmarks.jsx`, `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning-benchmarks.jsx`, `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning.jsx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1018,6 +1019,48 @@ diff -- docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx
 Weight-name mapping and automatic loading were imported from the models package by loaders and model implementations. Their common home is now model_loader.auto_loader; the changed checkpoint classes import the shared implementation there. Check importability and a load with remapped names. This refactor alone establishes no change in serving speed.
 
 `from sglang.srt.model_loader.auto_loader import WeightsMapper` · [Changed source: `python/sglang/srt/layers/quantization/base_config.py`](https://github.com/sgl-project/sglang/blob/ff9b508f36b3d6ab5a26ec63e902e2a2389325a5/python/sglang/srt/layers/quantization/base_config.py) · [Full patch, 1,231 lines, 42 files, +290/−286](https://github.com/sgl-project/sglang/pull/56084/files)
+
+### PR #57391 - [Refactor] benchmark: Rename the three entries and remove `offline_throughput`
+
+- Link: https://github.com/sgl-project/sglang/pull/57391
+- Status/date: merged / 2026-12-12
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/configs/ai-sage/gigachat3.5-benchmarks.jsx`, `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning-benchmarks.jsx`, `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning.jsx`, `docs/src/snippets/configs/ai-sage/gigachat3.5.jsx`, `docs/src/snippets/configs/ai-sage/gigachat4.jsx`; associated commits `c1e8dcc57aa1`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 352 files, +8440/-8966, 17764 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/src/snippets/configs/ai-sage/gigachat3.5-benchmarks.jsx` modified +2/-2 (4 lines); hunks: -9,7 +9,7 @@ export const benchmarks = [; -24,7 +24,7 @@ export const benchmarks = [; `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning-benchmarks.jsx` modified +1/-1 (2 lines); hunks: -11,7 +11,7 @@ export const benchmarks = [; `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning.jsx` modified +1/-1 (2 lines); hunks: -50,7 +50,7 @@ export const config = {; `docs/src/snippets/configs/ai-sage/gigachat3.5.jsx` modified +1/-1 (2 lines); hunks: -50,7 +50,7 @@ export const config = {.
+- Code diff details:
+  - `docs/src/snippets/configs/ai-sage/gigachat3.5-benchmarks.jsx` modified +2/-2 (4 lines); hunks: -9,7 +9,7 @@ export const benchmarks = [; -24,7 +24,7 @@ export const benchmarks = [
+  - `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning-benchmarks.jsx` modified +1/-1 (2 lines); hunks: -11,7 +11,7 @@ export const benchmarks = [
+  - `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning.jsx` modified +1/-1 (2 lines); hunks: -50,7 +50,7 @@ export const config = {
+  - `docs/src/snippets/configs/ai-sage/gigachat3.5.jsx` modified +1/-1 (2 lines); hunks: -50,7 +50,7 @@ export const config = {
+  - `docs/src/snippets/configs/ai-sage/gigachat4.jsx` modified +1/-1 (2 lines); hunks: -21,7 +21,7 @@ export const config = {
+- Key code excerpts:
+
+```diff
+diff -- docs/src/snippets/configs/ai-sage/gigachat3.5-benchmarks.jsx
+@@ -9,7 +9,7 @@ export const benchmarks = [
+-    // different number until the cell is re-measured with it — 0.959. Speed: bench_serving random
++    // different number until the cell is re-measured with it — 0.959. Speed: server_traffic random
+@@ -24,7 +24,7 @@ export const benchmarks = [
+-    // identical to the non-speculative cell. Speed: bench_serving random ISL 8192 / OSL 1024,
++    // identical to the non-speculative cell. Speed: server_traffic random ISL 8192 / OSL 1024,
+diff -- docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning-benchmarks.jsx
+@@ -11,7 +11,7 @@ export const benchmarks = [
+-    // different number until the cell is re-measured with it — 0.963. Speed: bench_serving random
++    // different number until the cell is re-measured with it — 0.963. Speed: server_traffic random
+diff -- docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning.jsx
+@@ -50,7 +50,7 @@ export const config = {
+-`python3 -m sglang.benchmark.serving \\
++`python3 -m sglang.benchmark.server_traffic \\
+diff -- docs/src/snippets/configs/ai-sage/gigachat3.5.jsx
+@@ -50,7 +50,7 @@ export const config = {
+-`python3 -m sglang.benchmark.serving \\
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/src/snippets/configs/ai-sage/gigachat3.5-benchmarks.jsx` modified +2/-2; `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning-benchmarks.jsx` modified +1/-1; `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning.jsx` modified +1/-1; `docs/src/snippets/configs/ai-sage/gigachat3.5.jsx` modified +1/-1; `docs/src/snippets/configs/ai-sage/gigachat4.jsx` modified +1/-1
+  - runtime: `python/sglang/srt/models/torch_native_llama.py` modified +2/-2; `python/sglang/srt/models/zaya.py` modified +1/-1; `python/sglang/benchmark/serving.py` modified +13/-2915
+- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py`, `python/sglang/benchmark/serving.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ## Gap-Closure Notes
 

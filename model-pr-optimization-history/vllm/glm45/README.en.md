@@ -12,17 +12,17 @@
 | `rust/src/parser/src/reasoning/glm45.rs` | no retained PR matched this path |
 | `rust/src/parser/src/tool/glm_xml/glm45_moe.rs` | no retained PR matched this path |
 | `tests/reasoning/test_glm4_moe_reasoning_parser.py` | no retained PR matched this path |
-| `tests/tool_parsers/test_glm4_moe_tool_parser.py` | [#39601](https://github.com/vllm-project/vllm/pull/39601) |
-| `vllm/model_executor/models/glm4_moe.py` | [#21435](https://github.com/vllm-project/vllm/pull/21435), [#22143](https://github.com/vllm-project/vllm/pull/22143), [#22203](https://github.com/vllm-project/vllm/pull/22203), [#22460](https://github.com/vllm-project/vllm/pull/22460), [#22520](https://github.com/vllm-project/vllm/pull/22520), [#22832](https://github.com/vllm-project/vllm/pull/22832), [#24849](https://github.com/vllm-project/vllm/pull/24849), [#25830](https://github.com/vllm-project/vllm/pull/25830), [#41755](https://github.com/vllm-project/vllm/pull/41755), [#44313](https://github.com/vllm-project/vllm/pull/44313) |
+| `tests/tool_parsers/test_glm4_moe_tool_parser.py` | no retained PR matched this path |
+| `vllm/model_executor/models/glm4_moe.py` | no retained PR matched this path |
 | `vllm/model_executor/models/glm4_moe_lite.py` | no retained PR matched this path |
-| `vllm/model_executor/models/glm4_moe_lite_mtp.py` | [#62234](https://github.com/vllm-project/vllm/pull/62234) |
-| `vllm/model_executor/models/glm4_moe_mtp.py` | [#27597](https://github.com/vllm-project/vllm/pull/27597), [#28805](https://github.com/vllm-project/vllm/pull/28805), [#44313](https://github.com/vllm-project/vllm/pull/44313), [#62234](https://github.com/vllm-project/vllm/pull/62234) |
+| `vllm/model_executor/models/glm4_moe_lite_mtp.py` | no retained PR matched this path |
+| `vllm/model_executor/models/glm4_moe_mtp.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 14
-- Extra PRs preserved from existing docs: 43
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 0
+- Extra PRs preserved from existing docs: 57
 - Total PRs in this document: 57
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

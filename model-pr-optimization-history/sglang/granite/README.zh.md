@@ -6,7 +6,7 @@
 | --- | --- |
 | `docs/cookbook/autoregressive/IBM/Granite-4.2.mdx` | [#36286](https://github.com/sgl-project/sglang/pull/36286), [#36342](https://github.com/sgl-project/sglang/pull/36342), [#49600](https://github.com/sgl-project/sglang/pull/49600), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
 | `docs/src/snippets/configs/ibm-granite/granite-4.2-benchmarks.jsx` | [#36286](https://github.com/sgl-project/sglang/pull/36286) |
-| `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` | [#36286](https://github.com/sgl-project/sglang/pull/36286), [#36342](https://github.com/sgl-project/sglang/pull/36342), [#47370](https://github.com/sgl-project/sglang/pull/47370), [#50798](https://github.com/sgl-project/sglang/pull/50798) |
+| `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` | [#36286](https://github.com/sgl-project/sglang/pull/36286), [#36342](https://github.com/sgl-project/sglang/pull/36342), [#47370](https://github.com/sgl-project/sglang/pull/47370), [#50798](https://github.com/sgl-project/sglang/pull/50798), [#54980](https://github.com/sgl-project/sglang/pull/54980), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
 | `python/sglang/cli/_commands/ibm-granite--granite-4.2-30b.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/ibm-granite--granite-4.2-3b.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/ibm-granite--granite-4.2-8b.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
@@ -23,10 +23,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 52
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 54
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 52
+- 当前文档总 PR 数: 54
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -86,6 +86,8 @@
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/IBM/Granite-4.2.mdx` |
 | 2026-12-05 | [#53957](https://github.com/sgl-project/sglang/pull/53957) | merged | [Chore] ci: Update test est_time values | `test/registered/unit/function_call/test_granite_toolcall_detector.py`, `test/registered/unit/models/test_granitemoe_split_expert_loading.py` |
 | 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/granitemoe.py` |
+| 2026-12-09 | [#54980](https://github.com/sgl-project/sglang/pull/54980) | merged | [Doc] [Intel] cookbook: add validated Xeon recipes for 10 autoregressive and VLA models | `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` |
+| 2026-12-12 | [#57391](https://github.com/sgl-project/sglang/pull/57391) | merged | [Refactor] benchmark: Rename the three entries and remove `offline_throughput` | `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx`, `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1570,6 +1572,70 @@ diff -- test/registered/unit/models/test_granitemoe_split_expert_loading.py
 加载器与模型实现以前通过 models 包取得权重名映射和自动加载器，现在统一从 model_loader.auto_loader 引入。应同时检查模块导入与使用重映射名称的权重加载。此次迁移本身不能用来估计服务速度变化。
 
 `from sglang.srt.model_loader.auto_loader import WeightsMapper` · [改动源码: `python/sglang/srt/layers/quantization/base_config.py`](https://github.com/sgl-project/sglang/blob/ff9b508f36b3d6ab5a26ec63e902e2a2389325a5/python/sglang/srt/layers/quantization/base_config.py) · [完整补丁 1,231 行，42 个文件，+290/−286](https://github.com/sgl-project/sglang/pull/56084/files)
+
+### PR #54980 - [Doc] [Intel] cookbook: add validated Xeon recipes for 10 autoregressive and VLA models
+
+- 链接: https://github.com/sgl-project/sglang/pull/54980
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx`；关联提交 `f35b8b9cd24d`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 13 个文件，+181/-26，可读 patch 421 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` modified +0/-1 (1 lines); hunks: -68,7 +68,6 @@ export const config = {。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` modified +0/-1 (1 lines); hunks: -68,7 +68,6 @@ export const config = {
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/configs/ibm-granite/granite-4.2.jsx
+@@ -68,7 +68,6 @@ export const config = {
+-    normalizeDeltas: (deltas, derived, base) => base.hw === "xeon" ? {} : deltas,
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` modified +0/-1
+- 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #57391 - [Refactor] benchmark: Rename the three entries and remove `offline_throughput`
+
+- 链接: https://github.com/sgl-project/sglang/pull/57391
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx`；关联提交 `c1e8dcc57aa1`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 352 个文件，+8440/-8966，可读 patch 17764 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` modified +1/-1 (2 lines); hunks: -44,7 +44,7 @@ export const config = {；`python/sglang/srt/models/torch_native_llama.py` modified +2/-2 (4 lines); hunks: -30,10 +30,10；`python/sglang/srt/models/zaya.py` modified +1/-1 (2 lines); hunks: -497,7 +497,7 @@ def __init__(; symbols: __init__，涉及 `__init__`；`python/sglang/benchmark/serving.py` modified +13/-2915 (2928 lines)。
+- 代码 diff 细节:
+  - `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` modified +1/-1 (2 lines); hunks: -44,7 +44,7 @@ export const config = {
+  - `python/sglang/srt/models/torch_native_llama.py` modified +2/-2 (4 lines); hunks: -30,10 +30,10
+  - `python/sglang/srt/models/zaya.py` modified +1/-1 (2 lines); hunks: -497,7 +497,7 @@ def __init__(; symbols: __init__
+  - `python/sglang/benchmark/serving.py` modified +13/-2915 (2928 lines)
+  - `python/sglang/benchmark/server_traffic.py` added +2923/-0 (2923 lines)
+- 关键代码摘录:
+
+```diff
+diff -- docs/src/snippets/configs/ibm-granite/granite-4.2.jsx
+@@ -44,7 +44,7 @@ export const config = {
+-`python -m sglang.benchmark.serving \\
++`python -m sglang.benchmark.server_traffic \\
+diff -- python/sglang/srt/models/torch_native_llama.py
+@@ -30,10 +30,10 @@
+-An end-to-end example can be found in `python/sglang/benchmark/one_batch.py`.
++An end-to-end example can be found in `python/sglang/benchmark/model_batch.py`.
+-$ python3 -m sglang.benchmark.one_batch --correct \
++$ python3 -m sglang.benchmark.model_batch --correct \
+diff -- python/sglang/srt/models/zaya.py
+@@ -497,7 +497,7 @@ def __init__(
+-        # (1.6-2.25x slower than ReplicatedLinear in bench_one_batch), so the
++        # (1.6-2.25x slower than ReplicatedLinear in model_batch), so the
+diff -- python/sglang/benchmark/one_batch_server.py
+@@ -1,1845 +1,21 @@
+-"""
+-Benchmark the latency of running a single batch with a server.
+```
+
+- 提取文件（未人工审阅）:
+  - docs: `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` modified +1/-1
+  - runtime: `python/sglang/srt/models/torch_native_llama.py` modified +2/-2; `python/sglang/srt/models/zaya.py` modified +1/-1; `python/sglang/benchmark/serving.py` modified +13/-2915; `python/sglang/benchmark/server_traffic.py` added +2923/-0; `python/sglang/benchmark/one_batch_server.py` modified +15/-1839; `python/sglang/benchmark/server_batch.py` added +1845/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py`, `python/sglang/benchmark/serving.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

@@ -84,13 +84,13 @@
 | `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc8.yaml` | no retained PR matched this path |
 | `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp8_conc16.yaml` | no retained PR matched this path |
 | `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp8_conc2048.yaml` | no retained PR matched this path |
-| ... | 77 more files omitted from table; all were used for git tracing. |
+| ... | 76 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc) on 2026-12-08
-- Git-traced PRs: 22
-- Extra PRs preserved from existing docs: 0
+- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
+- Git-traced PRs: 20
+- Extra PRs preserved from existing docs: 2
 - Total PRs in this document: 22
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

@@ -179,3 +179,35 @@ def test_exact_pr_lookup_reads_only_its_card(tmp_path):
     assert search("--paths-only", url).strip() == "vllm/model/README.en.md"
     assert search("--framework", "sglang", url) == ""
     assert search("https://github.com/somewhere/else/pull/42") == ""
+
+
+def test_pr_lookup_prioritizes_the_review_for_the_correct_repository(tmp_path):
+    cli = tmp_path / "scripts" / "query.py"
+    cli.parent.mkdir()
+    cli.write_bytes((HISTORY_ROOT / "scripts" / "query.py").read_bytes())
+    url = "https://github.com/sgl-project/sglang/pull/42"
+    for family, link in [
+        ("a", "https://github.com/vllm-project/vllm/pull/42"),
+        ("b", url + "0"),
+        ("c", url),
+    ]:
+        folder = tmp_path / "sglang" / family
+        folder.mkdir(parents=True)
+        (folder / "README.zh.md").write_text(
+            f"# Model\n\n## 2026-01-01 Review\n\n[PR #42]({link})\nReview for {family}\n\n"
+            "## Other section\n\nSkip this.\n\n## 模型实现文件覆盖\n\n"
+            f"## 2026-01-01 Other\n\n[PR #42]({url})\nLater section.\n\n"
+            "### PR #42 - Reload\n\nCard body.\n"
+        )
+
+    def search(*args):
+        return subprocess.check_output([sys.executable, cli, "--lang", "zh", url, *args], text=True)
+
+    output = search("--limit", "1")
+    assert "sglang/c/README.zh.md:3" in output
+    assert output.index("Review for c") < output.index("Card body.")
+    assert "Skip this" not in output and "Later section" not in output
+    assert search("--paths-only").splitlines() == [
+        f"sglang/{family}/README.zh.md" for family in ("c", "a", "b")
+    ]
+    assert search().count("Review for") == 1

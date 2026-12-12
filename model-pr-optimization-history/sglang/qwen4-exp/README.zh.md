@@ -6,20 +6,21 @@
 | --- | --- |
 | `python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py` | [#39614](https://github.com/sgl-project/sglang/pull/39614), [#55674](https://github.com/sgl-project/sglang/pull/55674) |
 | `python/sglang/srt/configs/qwen4_exp.py` | [#55674](https://github.com/sgl-project/sglang/pull/55674) |
-| `python/sglang/srt/models/qwen4_exp.py` | [#37570](https://github.com/sgl-project/sglang/pull/37570), [#38878](https://github.com/sgl-project/sglang/pull/38878), [#38900](https://github.com/sgl-project/sglang/pull/38900), [#39928](https://github.com/sgl-project/sglang/pull/39928), [#40501](https://github.com/sgl-project/sglang/pull/40501), [#42175](https://github.com/sgl-project/sglang/pull/42175), [#42478](https://github.com/sgl-project/sglang/pull/42478), [#43032](https://github.com/sgl-project/sglang/pull/43032), [#43048](https://github.com/sgl-project/sglang/pull/43048), [#46248](https://github.com/sgl-project/sglang/pull/46248), [#46543](https://github.com/sgl-project/sglang/pull/46543), [#48648](https://github.com/sgl-project/sglang/pull/48648), ... (15 total) |
-| `python/sglang/srt/models/qwen4_exp_mtp.py` | 未匹配到收录的 PR |
+| `python/sglang/srt/models/qwen4_exp.py` | [#37570](https://github.com/sgl-project/sglang/pull/37570), [#38878](https://github.com/sgl-project/sglang/pull/38878), [#38900](https://github.com/sgl-project/sglang/pull/38900), [#39928](https://github.com/sgl-project/sglang/pull/39928), [#40501](https://github.com/sgl-project/sglang/pull/40501), [#42175](https://github.com/sgl-project/sglang/pull/42175), [#42478](https://github.com/sgl-project/sglang/pull/42478), [#43032](https://github.com/sgl-project/sglang/pull/43032), [#43048](https://github.com/sgl-project/sglang/pull/43048), [#46248](https://github.com/sgl-project/sglang/pull/46248), [#46543](https://github.com/sgl-project/sglang/pull/46543), [#48648](https://github.com/sgl-project/sglang/pull/48648), ... (20 total) |
+| `python/sglang/srt/models/qwen4_exp_mtp.py` | [#55681](https://github.com/sgl-project/sglang/pull/55681) |
 | `test/registered/e2e/disaggregation/test_qwen4_exp_pd_kv_cache_sharding.py` | [#44447](https://github.com/sgl-project/sglang/pull/44447) |
 | `test/registered/e2e/disaggregation/test_qwen4_exp_pd_kv_cache_sharding_nixl.py` | [#44447](https://github.com/sgl-project/sglang/pull/44447) |
 | `test/registered/e2e/disaggregation/test_qwen4_exp_pd_prefill_cp.py` | 未匹配到收录的 PR |
 | `test/registered/e2e/models/test_qwen4_exp_models.py` | [#39662](https://github.com/sgl-project/sglang/pull/39662) |
 | `test/registered/unit/layer_boundary/test_qwen4_exp_ple_rows.py` | [#42478](https://github.com/sgl-project/sglang/pull/42478), [#43048](https://github.com/sgl-project/sglang/pull/43048) |
+| `test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py` | [#55193](https://github.com/sgl-project/sglang/pull/55193) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c)（2026-12-08）
-- git 追溯 PR 数: 19
+- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- git 追溯 PR 数: 24
 - 原文档显式引用补充 PR 数: 2
-- 当前文档总 PR 数: 21
+- 当前文档总 PR 数: 26
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -48,6 +49,11 @@
 | 2026-11-30 | [#51216](https://github.com/sgl-project/sglang/pull/51216) | merged | [Fix] qwen4: Align fused verify state rows with PP commit | `python/sglang/srt/models/qwen4_exp.py` |
 | 2026-12-03 | [#50024](https://github.com/sgl-project/sglang/pull/50024) | merged | [Perf] [AMD] Qwen3.8-Flash-Next: Pack the FP8 GDN input projections on ROCm | `python/sglang/srt/models/qwen4_exp.py` |
 | 2026-12-07 | [#55674](https://github.com/sgl-project/sglang/pull/55674) | merged | [Feat] config: Load qwen4 and qwen4_moe checkpoints as Qwen4-Exp | `python/sglang/srt/configs/qwen4_exp.py`, `python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py` |
+| 2026-12-09 | [#54948](https://github.com/sgl-project/sglang/pull/54948) | merged | [Fix] qwen4_exp: Drop pending PLE prefetches when a forward aborts | `python/sglang/srt/models/qwen4_exp.py` |
+| 2026-12-09 | [#55193](https://github.com/sgl-project/sglang/pull/55193) | merged | [Perf] [AMD] qwen4-exp: Qwen4 Day0-4 Pack the BF16 GDN input projections and take tuned row-major small-M GEMMs on gfx950 | `test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py`, `python/sglang/srt/models/qwen4_exp.py` |
+| 2026-12-09 | [#56689](https://github.com/sgl-project/sglang/pull/56689) | merged | [Fix] qwen4_exp: Read the AITER switch through use_aiter() | `python/sglang/srt/models/qwen4_exp.py` |
+| 2026-12-09 | [#55681](https://github.com/sgl-project/sglang/pull/55681) | merged | [Feat] qwen4: Capture aux hidden states for EAGLE3 and DFlash drafts | `python/sglang/srt/models/qwen4_exp.py`, `python/sglang/srt/models/qwen4_exp_mtp.py` |
+| 2026-12-12 | [#55888](https://github.com/sgl-project/sglang/pull/55888) | merged | [Perf] startup: Read the checkpoint into the page cache during startup and slim the Qwen4 weight load | `python/sglang/srt/models/qwen4_exp.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -303,12 +309,30 @@ No textual patch was returned by GitHub for the selected changed files.
 
 ### PR #43032 - [Feat] Qwen3.8-Flash-Next: Avoid padded PLE prefill activations
 
-2026-11-10 合并于 [626b95d5](https://github.com/sgl-project/sglang/commit/626b95d503321e01bd145b12b2f82aac43d78fc0)。已逐文件检查[完整的 824 行 diff](https://github.com/sgl-project/sglang/pull/43032/files)，共 5 个文件，+719/−4。
+- 链接: https://github.com/sgl-project/sglang/pull/43032
+- 状态/时间: merged / 2026-11-10
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen4_exp.py`；关联提交 `626b95d50332`；保留自原 history/skill 显式引用
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+719/-4，可读 patch 803 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen4_exp.py` modified +77/-0 (77 lines); hunks: -182,6 +182,7 @@ class _PLEBatch(msgspec.Struct, frozen=True):; -285,6 +286,7 @@ def _prepare_ple_batch(; symbols: _PLEBatch, _prepare_ple_batch, _pad_token_rows，涉及 `_PLEBatch, _prepare_ple_batch, _pad_token_rows`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen4_exp.py` modified +77/-0 (77 lines); hunks: -182,6 +182,7 @@ class _PLEBatch(msgspec.Struct, frozen=True):; -285,6 +286,7 @@ def _prepare_ple_batch(; symbols: _PLEBatch, _prepare_ple_batch, _pad_token_rows
+- 关键代码摘录:
 
-- **动机。** 同一个 batch 的请求长度不等时，原先的 PLE（per-layer embedding）prefill 短卷积会将每行补齐到最长请求。新路径直接消费紧凑排列的 token，通过前缀和定位请求边界。
-- **模型入口。** `qwen4_exp.py` 中的 `_prepare_ple_batch` 为 EXTEND 和 MIXED 保留前缀和。`_use_qwen4_varlen_prefill` 检查开关、平台、执行阶段和张量条件。`_short_conv` 调用新算子后仍执行 `return F.silu(conv_output)`。
-- **计算与状态。** `kernels/ops/mamba/__init__.py` 注册了算子。`qwen4_short_conv.py` 的卷积从请求已有状态和当前输入读取对应时间步，另一个 kernel 写回新状态以及可选的 radix 快照，并跳过 0 号槽位。
-- **回归覆盖。** `test_qwen4_short_conv.py` 使用分组卷积参考实现比对输出与状态，覆盖空请求、跟踪位置和分块输入。`test_prefill_cuda_graph_runner_helpers.py` 验证图重放能读取变化后的长度和空行。[实测示例](../../../skills/llm-torch-profiler-analysis/examples/qwen4-ple/README.md)给出后续 Qwen4 权重上的 trace 对照。
+```diff
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -182,6 +182,7 @@ class _PLEBatch(msgspec.Struct, frozen=True):
++    query_start_loc: torch.Tensor | None
+@@ -285,6 +286,7 @@ def _prepare_ple_batch(
++    packed_query_start_loc = None
+@@ -333,6 +335,11 @@ def _prepare_ple_batch(
++        if mode in (
++            ForwardMode.EXTEND,
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen4_exp.py` modified +77/-0
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen4_exp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #50318 - [Perf] qwen4-exp: gather prefill PLE rows on the host for the file-backed table
 
@@ -507,6 +531,159 @@ No textual patch was returned by GitHub for the selected changed files.
 公开的稠密与 MoE 检查点类别不同于实验版运行时名称。加载器复制配置后转换架构和嵌套文本、视觉配置，并保留来源类型，稠密模型没有专家时清空相应字段。配置测试覆盖两个别名，稠密模型还会拒绝 layernorm 序列并行。
 
 `normalized = copy.deepcopy(config_dict)` · [改动源码: `python/sglang/srt/configs/qwen4_exp.py`](https://github.com/sgl-project/sglang/blob/16f6c2486550c81cb373efd13c5e02c74035cb1f/python/sglang/srt/configs/qwen4_exp.py) · [完整补丁 383 行，6 个文件，+232/−10](https://github.com/sgl-project/sglang/pull/55674/files)
+
+### PR #54948 - [Fix] qwen4_exp: Drop pending PLE prefetches when a forward aborts
+
+- 链接: https://github.com/sgl-project/sglang/pull/54948
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen4_exp.py`；关联提交 `b9903537f848`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+107/-35，可读 patch 167 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen4_exp.py` modified +49/-34 (83 lines); hunks: -1531,6 +1531,13 @@ def _consume_prefetched_embeddings(; -2382,41 +2389,49 @@ def forward(; symbols: _consume_prefetched_embeddings, drop_prefetch, forward，涉及 `_consume_prefetched_embeddings, drop_prefetch, forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen4_exp.py` modified +49/-34 (83 lines); hunks: -1531,6 +1531,13 @@ def _consume_prefetched_embeddings(; -2382,41 +2389,49 @@ def forward(; symbols: _consume_prefetched_embeddings, drop_prefetch, forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -1531,6 +1531,13 @@ def _consume_prefetched_embeddings(
++    def drop_prefetch(self) -> None:
++        if self._prefetch_state is not None:
++            torch.get_device_module().current_stream().wait_stream(
++                self._prefetch_stream
++            )
++            self._prefetch_state = None
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen4_exp.py` modified +49/-34
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen4_exp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #55193 - [Perf] [AMD] qwen4-exp: Qwen4 Day0-4 Pack the BF16 GDN input projections and take tuned row-major small-M GEMMs on gfx950
+
+- 链接: https://github.com/sgl-project/sglang/pull/55193
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen4_exp.py`, `test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py`；关联提交 `8e172904b779`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 4 个文件，+103/-11，可读 patch 181 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py` added +50/-0 (50 lines); hunks: -0,0 +1,50; symbols: TestQwen4ExpPackedInProjGfx950, test_qwen4_exp_text_is_in_rocm_packed_fp8_types, test_rowmajor_table_covers_qwen4_35b_shapes, test_conditional_generation_forwards_prepare_before_cuda_graph_capture，涉及 `TestQwen4ExpPackedInProjGfx950, test_qwen4_exp_text_is_in_rocm_packed_fp8_types, test_rowmajor_table_covers_qwen4_35b_shapes`；`python/sglang/srt/models/qwen4_exp.py` modified +22/-2 (24 lines); hunks: -66,7 +66,10; -113,10 +116,18; symbols: _ple_table_is_fp8, __init__，涉及 `_ple_table_is_fp8, __init__`。
+- 代码 diff 细节:
+  - `test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py` added +50/-0 (50 lines); hunks: -0,0 +1,50; symbols: TestQwen4ExpPackedInProjGfx950, test_qwen4_exp_text_is_in_rocm_packed_fp8_types, test_rowmajor_table_covers_qwen4_35b_shapes, test_conditional_generation_forwards_prepare_before_cuda_graph_capture
+  - `python/sglang/srt/models/qwen4_exp.py` modified +22/-2 (24 lines); hunks: -66,7 +66,10; -113,10 +116,18; symbols: _ple_table_is_fp8, __init__
+- 关键代码摘录:
+
+```diff
+diff -- test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py
+@@ -0,0 +1,50 @@
++"""Qwen4-Exp BF16 packed GDN in_proj + gfx950 row-major shape registration."""
++import unittest
++from unittest.mock import MagicMock
++from sglang.kernels.ops.gemm import bf16_tiled_small_m_gemm as gemm
++from sglang.srt.models import qwen3_5 as q35
++from sglang.srt.models.qwen4_exp import (
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -66,7 +66,10 @@
+-from sglang.srt.layers.quantization.unquant import UnquantizedEmbeddingMethod
++from sglang.srt.layers.quantization.unquant import (
++    UnquantizedEmbeddingMethod,
++    register_gfx950_unquantized_gemm_shapes,
++)
+@@ -113,10 +116,18 @@
+```
+
+- 提取文件（未人工审阅）:
+  - tests: `test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py` added +50/-0
+  - runtime: `python/sglang/srt/models/qwen4_exp.py` modified +22/-2
+- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #56689 - [Fix] qwen4_exp: Read the AITER switch through use_aiter()
+
+- 链接: https://github.com/sgl-project/sglang/pull/56689
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen4_exp.py`；关联提交 `2814608a6cf9`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+2/-3，可读 patch 20 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen4_exp.py` modified +2/-3 (5 lines); hunks: -117,17 +117,16。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen4_exp.py` modified +2/-3 (5 lines); hunks: -117,17 +117,16
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -117,17 +117,16 @@
+-    get_bool_env_var,
+-    is_hip,
++from sglang.srt.utils.aiter import use_aiter
+-_use_aiter = get_bool_env_var("SGLANG_USE_AITER") and is_hip()
++_use_aiter = use_aiter()
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen4_exp.py` modified +2/-3
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen4_exp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #55681 - [Feat] qwen4: Capture aux hidden states for EAGLE3 and DFlash drafts
+
+- 链接: https://github.com/sgl-project/sglang/pull/55681
+- 状态/时间: merged / 2026-12-09
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen4_exp.py`, `python/sglang/srt/models/qwen4_exp_mtp.py`；关联提交 `0f853ba6428b`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+30/-25，可读 patch 120 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen4_exp.py` modified +29/-18 (47 lines); hunks: -1936,16 +1936,18 @@ def _prepare_attn_stage(; -2034,7 +2036,10 @@ def forward(; symbols: _prepare_attn_stage, _run_ffn_stage, forward，涉及 `_prepare_attn_stage, _run_ffn_stage, forward`；`python/sglang/srt/models/qwen4_exp_mtp.py` modified +1/-7 (8 lines); hunks: -206,19 +206,13 @@ def forward(; symbols: forward，涉及 `forward`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen4_exp.py` modified +29/-18 (47 lines); hunks: -1936,16 +1936,18 @@ def _prepare_attn_stage(; -2034,7 +2036,10 @@ def forward(; symbols: _prepare_attn_stage, _run_ffn_stage, forward
+  - `python/sglang/srt/models/qwen4_exp_mtp.py` modified +1/-7 (8 lines); hunks: -206,19 +206,13 @@ def forward(; symbols: forward
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -1936,16 +1936,18 @@ def _prepare_attn_stage(
++        captured: Optional[AuxHiddenStateList] = None,
+-        if self.ple is None:
+-            return self.attn_boundary.prepare(hidden_states, forward_batch)
+-            return self.attn_boundary.prepare(hidden_states, forward_batch)
++            hidden_states = self.attn_boundary.prepare(hidden_states, forward_batch)
++        if captured is not None:
+diff -- python/sglang/srt/models/qwen4_exp_mtp.py
+@@ -206,19 +206,13 @@ def forward(
+-                model_output = self.model(
++                hidden_states, hc_hidden_states, _ = self.model(
+-            hc_hidden_states = None
+-            if isinstance(model_output, tuple):
+-                hidden_states, hc_hidden_states = model_output
+-            else:
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen4_exp.py` modified +29/-18; `python/sglang/srt/models/qwen4_exp_mtp.py` modified +1/-7
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen4_exp.py`, `python/sglang/srt/models/qwen4_exp_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #55888 - [Perf] startup: Read the checkpoint into the page cache during startup and slim the Qwen4 weight load
+
+- 链接: https://github.com/sgl-project/sglang/pull/55888
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen4_exp.py`；关联提交 `6c6657e6858d`
+- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+523/-6，可读 patch 600 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
+- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
+- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen4_exp.py` modified +29/-1 (30 lines); hunks: -2,6 +2,7; -2552,6 +2553,32 @@ def forward(; symbols: forward, _expert_mapping_matcher, match, Qwen4ExpForConditionalGeneration，涉及 `forward, _expert_mapping_matcher, match`。
+- 代码 diff 细节:
+  - `python/sglang/srt/models/qwen4_exp.py` modified +29/-1 (30 lines); hunks: -2,6 +2,7; -2552,6 +2553,32 @@ def forward(; symbols: forward, _expert_mapping_matcher, match, Qwen4ExpForConditionalGeneration
+- 关键代码摘录:
+
+```diff
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -2,6 +2,7 @@
++import re
+@@ -2552,6 +2553,32 @@ def forward(
++def _expert_mapping_matcher(expert_params_mapping):
++    """The entries of ``expert_params_mapping`` whose weight name occurs in a
++    checkpoint name, in mapping order: what a scan of the whole mapping visits,
++    without testing every expert of every projection for each name."""
+```
+
+- 提取文件（未人工审阅）:
+  - runtime: `python/sglang/srt/models/qwen4_exp.py` modified +29/-1
+- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen4_exp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ## 补漏结论
 

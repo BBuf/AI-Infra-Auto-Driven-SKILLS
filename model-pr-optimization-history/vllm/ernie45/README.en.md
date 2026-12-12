@@ -6,23 +6,23 @@
 | --- | --- |
 | `recipes/models/baidu/ERNIE-4.5-21B-A3B-PT.yaml` | no retained PR matched this path |
 | `recipes/models/baidu/ERNIE-4.5-VL-28B-A3B-PT.yaml` | no retained PR matched this path |
-| `tests/model_executor/test_ernie45_vl_mrope.py` | [#39753](https://github.com/vllm-project/vllm/pull/39753) |
+| `tests/model_executor/test_ernie45_vl_mrope.py` | no retained PR matched this path |
 | `tests/models/multimodal/processing/test_ernie45_vl.py` | [#68122](https://github.com/vllm-project/vllm/pull/68122) |
-| `tests/reasoning/test_ernie45_reasoning_parser.py` | [#25027](https://github.com/vllm-project/vllm/pull/25027) |
+| `tests/reasoning/test_ernie45_reasoning_parser.py` | no retained PR matched this path |
 | `tests/tool_parsers/test_ernie45_moe_tool_parser.py` | no retained PR matched this path |
-| `vllm/model_executor/layers/rotary_embedding/ernie45_vl_rope.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#55942](https://github.com/vllm-project/vllm/pull/55942) |
-| `vllm/model_executor/models/ernie45_moe.py` | [#20220](https://github.com/vllm-project/vllm/pull/20220), [#21586](https://github.com/vllm-project/vllm/pull/21586), [#21717](https://github.com/vllm-project/vllm/pull/21717), [#22100](https://github.com/vllm-project/vllm/pull/22100), [#25936](https://github.com/vllm-project/vllm/pull/25936), [#26684](https://github.com/vllm-project/vllm/pull/26684), [#27316](https://github.com/vllm-project/vllm/pull/27316), [#65983](https://github.com/vllm-project/vllm/pull/65983) |
-| `vllm/model_executor/models/ernie45_vl.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#24074](https://github.com/vllm-project/vllm/pull/24074), [#31274](https://github.com/vllm-project/vllm/pull/31274), [#39753](https://github.com/vllm-project/vllm/pull/39753), [#45254](https://github.com/vllm-project/vllm/pull/45254), [#51461](https://github.com/vllm-project/vllm/pull/51461), [#66937](https://github.com/vllm-project/vllm/pull/66937), [#68122](https://github.com/vllm-project/vllm/pull/68122) |
-| `vllm/model_executor/models/ernie45_vl_moe.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#24074](https://github.com/vllm-project/vllm/pull/24074), [#25936](https://github.com/vllm-project/vllm/pull/25936), [#26885](https://github.com/vllm-project/vllm/pull/26885) |
-| `vllm/model_executor/models/ernie_mtp.py` | [#22169](https://github.com/vllm-project/vllm/pull/22169), [#69087](https://github.com/vllm-project/vllm/pull/69087) |
-| `vllm/reasoning/ernie45_reasoning_parser.py` | [#25027](https://github.com/vllm-project/vllm/pull/25027), [#27973](https://github.com/vllm-project/vllm/pull/27973), [#46255](https://github.com/vllm-project/vllm/pull/46255) |
+| `vllm/model_executor/layers/rotary_embedding/ernie45_vl_rope.py` | no retained PR matched this path |
+| `vllm/model_executor/models/ernie45_moe.py` | [#65983](https://github.com/vllm-project/vllm/pull/65983) |
+| `vllm/model_executor/models/ernie45_vl.py` | [#66937](https://github.com/vllm-project/vllm/pull/66937), [#68122](https://github.com/vllm-project/vllm/pull/68122) |
+| `vllm/model_executor/models/ernie45_vl_moe.py` | no retained PR matched this path |
+| `vllm/model_executor/models/ernie_mtp.py` | [#69087](https://github.com/vllm-project/vllm/pull/69087) |
+| `vllm/reasoning/ernie45_reasoning_parser.py` | no retained PR matched this path |
 | `vllm/tool_parsers/ernie45_tool_parser.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 23
-- Extra PRs preserved from existing docs: 8
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 4
+- Extra PRs preserved from existing docs: 27
 - Total PRs in this document: 31
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

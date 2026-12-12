@@ -10,21 +10,21 @@
 | `recipes/models/inclusionAI/Ling-3.1-flash.yaml` | 未匹配到收录的 PR |
 | `tests/models/multimodal/generation/test_bailing_moe_v3_vl.py` | 未匹配到收录的 PR |
 | `tests/models/multimodal/processing/test_bailing_moe_v3_vl.py` | 未匹配到收录的 PR |
-| `tests/parser/engine/test_ling3.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
+| `tests/parser/engine/test_ling3.py` | 未匹配到收录的 PR |
 | `tests/transformers_utils/test_bailing_moe_v3_vl_config.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/bailing_moe_v3.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045), [#51265](https://github.com/vllm-project/vllm/pull/51265), [#53593](https://github.com/vllm-project/vllm/pull/53593), [#61642](https://github.com/vllm-project/vllm/pull/61642), [#65088](https://github.com/vllm-project/vllm/pull/65088) |
-| `vllm/model_executor/models/bailing_moe_v3_mtp.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045), [#51265](https://github.com/vllm-project/vllm/pull/51265) |
+| `vllm/model_executor/models/bailing_moe_v3.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/bailing_moe_v3_mtp.py` | 未匹配到收录的 PR |
 | `vllm/model_executor/models/bailing_moe_v3_vl.py` | 未匹配到收录的 PR |
-| `vllm/parser/ling3.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
-| `vllm/reasoning/ling3_reasoning_parser.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
-| `vllm/tool_parsers/ling3_tool_parser.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
+| `vllm/parser/ling3.py` | 未匹配到收录的 PR |
+| `vllm/reasoning/ling3_reasoning_parser.py` | 未匹配到收录的 PR |
+| `vllm/tool_parsers/ling3_tool_parser.py` | 未匹配到收录的 PR |
 | `vllm/transformers_utils/configs/bailing_moe_v3_vl.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 5
-- 原文档显式引用补充 PR 数: 0
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 0
+- 原文档显式引用补充 PR 数: 5
 - 当前文档总 PR 数: 5
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

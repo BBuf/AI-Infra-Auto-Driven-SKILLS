@@ -33,12 +33,27 @@ V4.1 work, follow `deepseek_v4_mhc.py` and `deepseek_v4_boundary.py` as well as
 the historical monolithic model path; a subject-filtered V4.1 inventory can
 miss generic refactors that changed its dispatch.
 
+## What to verify in a trace or reproduction
+
+These four December 12 reviews combine full diffs with current callers.
+The checks use CPU fixtures or dispatch stubs. Timing reported by an upstream
+author is labeled separately.
+
+| Symptom | Start here | Decisive observation |
+| --- | --- | --- |
+| Reload cannot find a successor weight | [SGLang DeepSeek V4.1](sglang/deepseek-v41/README.en.md) | Compare parameter names and identities before and after linking the layers twice. |
+| The same 32-row request uses different HC kernels | [vLLM Qwen4Exp](vllm/qwen4-exp/README.en.md) | Record actual rows at the call site, GPU family, LoRA wrapping and batch-invariance settings. |
+| Draft validation reports missing pages | [TensorRT-LLM Kimi K3.1](tensorrt_llm/kimi/README.en.md) | Compute the first required ledger block from both committed and published positions. |
+| Indexer sharding is enabled but absent in traces | [TokenSpeed DeepSeek V4.1](tokenspeed/deepseek-v41/README.en.md) | Check the row threshold and the compressed visible history separately. |
+
 ## Query
 
 Run commands from this directory:
 
 ```bash
 python3 scripts/query.py --list
+python3 scripts/query.py --limit 1 https://github.com/sgl-project/sglang/pull/55930
+python3 scripts/query.py --lang zh --limit 1 https://github.com/lightseekorg/tokenspeed/pull/4474
 python3 scripts/query.py --framework sglang --model qwen3-core --paths-only
 python3 scripts/query.py --framework sglang --model qwen3-core "fused qk norm rope"
 python3 scripts/query.py --framework vllm "DeepSeek-V4 fused norm router" --limit 5
@@ -54,7 +69,8 @@ Useful options:
 
 - Quote an exact PR number such as `'#22792'` to read its full card. Combine
   it with `--framework` to disambiguate numbers across repositories. A GitHub
-  pull request URL selects its repository and exact card automatically. For file
+  pull request URL selects its repository and exact card automatically. Dedicated
+  dated reviews are printed ahead of their cards and ranked first. For file
   coverage or other mentions, use ordinary search terms.
 
 - `--framework sglang|vllm|tensorrt_llm|tokenspeed`: restrict to one serving

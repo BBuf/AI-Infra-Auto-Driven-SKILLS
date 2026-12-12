@@ -84,13 +84,13 @@
 | `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc8.yaml` | 未匹配到收录的 PR |
 | `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp8_conc16.yaml` | 未匹配到收录的 PR |
 | `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp8_conc2048.yaml` | 未匹配到收录的 PR |
-| ... | 77 more files omitted from table; all were used for git tracing. |
+| ... | 76 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [a08399bed391](https://github.com/NVIDIA/TensorRT-LLM/commit/a08399bed39147c05f87b7aefe81bf9f8ecc6ecc)（2026-12-08）
-- git 追溯 PR 数: 22
-- 原文档显式引用补充 PR 数: 0
+- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
+- git 追溯 PR 数: 20
+- 原文档显式引用补充 PR 数: 2
 - 当前文档总 PR 数: 22
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

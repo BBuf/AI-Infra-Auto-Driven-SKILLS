@@ -5,17 +5,17 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `recipes/models/deepseek-ai/DeepSeek-OCR.yaml` | 未匹配到收录的 PR |
-| `tests/models/multimodal/generation/test_deepseek_ocr.py` | [#64091](https://github.com/vllm-project/vllm/pull/64091) |
-| `tests/models/multimodal/processing/test_deepseek_ocr.py` | [#36670](https://github.com/vllm-project/vllm/pull/36670), [#59417](https://github.com/vllm-project/vllm/pull/59417), [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
-| `vllm/model_executor/models/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#28617](https://github.com/vllm-project/vllm/pull/28617), [#31569](https://github.com/vllm-project/vllm/pull/31569), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#34085](https://github.com/vllm-project/vllm/pull/34085), [#36670](https://github.com/vllm-project/vllm/pull/36670), [#43586](https://github.com/vllm-project/vllm/pull/43586), [#59417](https://github.com/vllm-project/vllm/pull/59417), [#64091](https://github.com/vllm-project/vllm/pull/64091), [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623), ... (13 total) |
-| `vllm/transformers_utils/chat_templates/template_deepseek_ocr.jinja` | [#27247](https://github.com/vllm-project/vllm/pull/27247) |
-| `vllm/transformers_utils/processors/deepseek_ocr.py` | [#27247](https://github.com/vllm-project/vllm/pull/27247), [#27361](https://github.com/vllm-project/vllm/pull/27361), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
+| `tests/models/multimodal/generation/test_deepseek_ocr.py` | 未匹配到收录的 PR |
+| `tests/models/multimodal/processing/test_deepseek_ocr.py` | [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
+| `vllm/model_executor/models/deepseek_ocr.py` | [#68127](https://github.com/vllm-project/vllm/pull/68127), [#68623](https://github.com/vllm-project/vllm/pull/68623), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
+| `vllm/transformers_utils/chat_templates/template_deepseek_ocr.jinja` | 未匹配到收录的 PR |
+| `vllm/transformers_utils/processors/deepseek_ocr.py` | [#71612](https://github.com/vllm-project/vllm/pull/71612) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 13
-- 原文档显式引用补充 PR 数: 30
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 3
+- 原文档显式引用补充 PR 数: 40
 - 当前文档总 PR 数: 43
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

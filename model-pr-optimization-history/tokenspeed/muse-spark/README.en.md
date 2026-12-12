@@ -19,7 +19,7 @@ The upstream CPU test uses Gloo with two DP ranks, attention TP 1, LM-head TP 2 
 | --- | --- |
 | `docs/recipes/muse-spark-open.md` | [#4278](https://github.com/lightseekorg/tokenspeed/pull/4278), [#4298](https://github.com/lightseekorg/tokenspeed/pull/4298) |
 | `python/tokenspeed/runtime/configs/muse_spark_config.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `python/tokenspeed/runtime/models/muse_spark.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2487](https://github.com/lightseekorg/tokenspeed/pull/2487), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2567](https://github.com/lightseekorg/tokenspeed/pull/2567), [#2570](https://github.com/lightseekorg/tokenspeed/pull/2570), [#2572](https://github.com/lightseekorg/tokenspeed/pull/2572), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2634](https://github.com/lightseekorg/tokenspeed/pull/2634), [#2635](https://github.com/lightseekorg/tokenspeed/pull/2635), [#2637](https://github.com/lightseekorg/tokenspeed/pull/2637), ... (52 total) |
+| `python/tokenspeed/runtime/models/muse_spark.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2487](https://github.com/lightseekorg/tokenspeed/pull/2487), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2567](https://github.com/lightseekorg/tokenspeed/pull/2567), [#2570](https://github.com/lightseekorg/tokenspeed/pull/2570), [#2572](https://github.com/lightseekorg/tokenspeed/pull/2572), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2634](https://github.com/lightseekorg/tokenspeed/pull/2634), [#2635](https://github.com/lightseekorg/tokenspeed/pull/2635), [#2637](https://github.com/lightseekorg/tokenspeed/pull/2637), ... (54 total) |
 | `python/tokenspeed/runtime/models/muse_spark_audio.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388) |
 | `python/tokenspeed/runtime/models/muse_spark_dflash2_monokernel.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
 | `python/tokenspeed/runtime/models/muse_spark_monokernel.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3712](https://github.com/lightseekorg/tokenspeed/pull/3712) |
@@ -27,18 +27,18 @@ The upstream CPU test uses Gloo with two DP ranks, attention TP 1, LM-head TP 2 
 | `test/ci/eval/muse-spark-mxfp4-tp4ep4-evalscope-aime26-amd.yaml` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704) |
 | `test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml` | [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2685](https://github.com/lightseekorg/tokenspeed/pull/2685), [#2959](https://github.com/lightseekorg/tokenspeed/pull/2959), [#3209](https://github.com/lightseekorg/tokenspeed/pull/3209), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704) |
 | `test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml` | [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704) |
-| `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704), [#3940](https://github.com/lightseekorg/tokenspeed/pull/3940), [#4264](https://github.com/lightseekorg/tokenspeed/pull/4264) |
-| `test/runtime/distributed/test_muse_owned_projections.py` | [#3651](https://github.com/lightseekorg/tokenspeed/pull/3651), [#3694](https://github.com/lightseekorg/tokenspeed/pull/3694), [#3751](https://github.com/lightseekorg/tokenspeed/pull/3751), [#4334](https://github.com/lightseekorg/tokenspeed/pull/4334) |
-| `test/runtime/models/test_muse_spark.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2419](https://github.com/lightseekorg/tokenspeed/pull/2419), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2487](https://github.com/lightseekorg/tokenspeed/pull/2487), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2567](https://github.com/lightseekorg/tokenspeed/pull/2567), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2891](https://github.com/lightseekorg/tokenspeed/pull/2891), [#2897](https://github.com/lightseekorg/tokenspeed/pull/2897), [#2900](https://github.com/lightseekorg/tokenspeed/pull/2900), [#2902](https://github.com/lightseekorg/tokenspeed/pull/2902), ... (31 total) |
+| `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704), [#3940](https://github.com/lightseekorg/tokenspeed/pull/3940), [#4264](https://github.com/lightseekorg/tokenspeed/pull/4264), [#4507](https://github.com/lightseekorg/tokenspeed/pull/4507) |
+| `test/runtime/distributed/test_muse_owned_projections.py` | [#3651](https://github.com/lightseekorg/tokenspeed/pull/3651), [#3694](https://github.com/lightseekorg/tokenspeed/pull/3694), [#3751](https://github.com/lightseekorg/tokenspeed/pull/3751), [#4334](https://github.com/lightseekorg/tokenspeed/pull/4334), [#4450](https://github.com/lightseekorg/tokenspeed/pull/4450) |
+| `test/runtime/models/test_muse_spark.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2419](https://github.com/lightseekorg/tokenspeed/pull/2419), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2487](https://github.com/lightseekorg/tokenspeed/pull/2487), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2567](https://github.com/lightseekorg/tokenspeed/pull/2567), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2891](https://github.com/lightseekorg/tokenspeed/pull/2891), [#2897](https://github.com/lightseekorg/tokenspeed/pull/2897), [#2900](https://github.com/lightseekorg/tokenspeed/pull/2900), [#2902](https://github.com/lightseekorg/tokenspeed/pull/2902), ... (33 total) |
 | `test/runtime/models/test_muse_spark_attention_dp.py` | [#3404](https://github.com/lightseekorg/tokenspeed/pull/3404), [#4334](https://github.com/lightseekorg/tokenspeed/pull/4334) |
 | `test/runtime/models/test_muse_spark_audio.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
 | `test/runtime/models/test_muse_spark_checkpoint.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#3085](https://github.com/lightseekorg/tokenspeed/pull/3085) |
-| `test/runtime/models/test_muse_spark_iris.py` | [#3193](https://github.com/lightseekorg/tokenspeed/pull/3193), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3278](https://github.com/lightseekorg/tokenspeed/pull/3278), [#3286](https://github.com/lightseekorg/tokenspeed/pull/3286), [#3338](https://github.com/lightseekorg/tokenspeed/pull/3338), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3644](https://github.com/lightseekorg/tokenspeed/pull/3644), [#3651](https://github.com/lightseekorg/tokenspeed/pull/3651), [#3675](https://github.com/lightseekorg/tokenspeed/pull/3675), [#3683](https://github.com/lightseekorg/tokenspeed/pull/3683), [#3685](https://github.com/lightseekorg/tokenspeed/pull/3685), [#3686](https://github.com/lightseekorg/tokenspeed/pull/3686), ... (15 total) |
+| `test/runtime/models/test_muse_spark_iris.py` | [#3193](https://github.com/lightseekorg/tokenspeed/pull/3193), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3278](https://github.com/lightseekorg/tokenspeed/pull/3278), [#3286](https://github.com/lightseekorg/tokenspeed/pull/3286), [#3338](https://github.com/lightseekorg/tokenspeed/pull/3338), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3644](https://github.com/lightseekorg/tokenspeed/pull/3644), [#3651](https://github.com/lightseekorg/tokenspeed/pull/3651), [#3675](https://github.com/lightseekorg/tokenspeed/pull/3675), [#3683](https://github.com/lightseekorg/tokenspeed/pull/3683), [#3685](https://github.com/lightseekorg/tokenspeed/pull/3685), [#3686](https://github.com/lightseekorg/tokenspeed/pull/3686), ... (16 total) |
 | `test/runtime/test_muse_spark_dflash2_monokernel_seam.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3362](https://github.com/lightseekorg/tokenspeed/pull/3362) |
 | `test/runtime/test_muse_spark_monokernel_seam.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3712](https://github.com/lightseekorg/tokenspeed/pull/3712) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/README.md` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/__init__.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attention.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3986](https://github.com/lightseekorg/tokenspeed/pull/3986) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attention.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3986](https://github.com/lightseekorg/tokenspeed/pull/3986), [#4539](https://github.com/lightseekorg/tokenspeed/pull/4539) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attn_tail.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/dims.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_attn.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
@@ -47,7 +47,7 @@ The upstream CPU test uses Gloo with two DP ranks, attention TP 1, LM-head TP 2 
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_layer.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_mlp.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/layer.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3986](https://github.com/lightseekorg/tokenspeed/pull/3986) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#4539](https://github.com/lightseekorg/tokenspeed/pull/4539) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_pool.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_route.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_tail.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
@@ -100,10 +100,10 @@ The upstream CPU test uses Gloo with two DP ranks, attention TP 1, LM-head TP 2 
 
 ## PR Coverage Summary
 
-- Git timeline checked through [8573652c428e](https://github.com/lightseekorg/tokenspeed/commit/8573652c428e41d8c5c735fe502534092c20108c) on 2026-12-08
-- Git-traced PRs: 93
+- Git timeline checked through [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c) on 2026-12-12
+- Git-traced PRs: 100
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 93
+- Total PRs in this document: 100
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -204,6 +204,13 @@ The upstream CPU test uses Gloo with two DP ranks, attention TP 1, LM-head TP 2 
 | 2026-12-07 | [#4298](https://github.com/lightseekorg/tokenspeed/pull/4298) | merged | docs: select hardware in each model recipe to generate its launch command | `docs/recipes/muse-spark-open.md` |
 | 2026-12-07 | [#4071](https://github.com/lightseekorg/tokenspeed/pull/4071) | merged | perf(amd): size Gluon Petit's per-rank token capacity from the server | `python/tokenspeed/runtime/models/muse_spark.py` |
 | 2026-12-07 | [#4334](https://github.com/lightseekorg/tokenspeed/pull/4334) | merged | ci: run multi-process runtime tests one at a time | `test/runtime/models/test_muse_spark.py`, `test/runtime/models/test_muse_spark_attention_dp.py`, `test/runtime/models/test_muse_spark_iris.py` |
+| 2026-12-09 | [#3894](https://github.com/lightseekorg/tokenspeed/pull/3894) | merged | perf(dsv41,moe): add gated BF16 MegaGate routing, MegaMHC staging, and Triton expert load recording | `python/tokenspeed/runtime/models/muse_spark.py` |
+| 2026-12-09 | [#4411](https://github.com/lightseekorg/tokenspeed/pull/4411) | merged | feat(cache): a sliding block draft keeps its window in a group of its own | `test/runtime/models/test_muse_spark.py`, `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/ordinary.py`, `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/kimi_k3.py` |
+| 2026-12-09 | [#4303](https://github.com/lightseekorg/tokenspeed/pull/4303) | merged | feat(moe): add an opt-in SM107 NVFP4 CuTe FC1 | `python/tokenspeed/runtime/models/muse_spark.py`, `test/runtime/models/test_muse_spark.py` |
+| 2026-12-10 | [#4507](https://github.com/lightseekorg/tokenspeed/pull/4507) | merged | ci: run the AMD MI350 model performance tests in a perf-test stage | `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml` |
+| 2026-12-11 | [#4519](https://github.com/lightseekorg/tokenspeed/pull/4519) | merged | fix: preserve batch invariance in speculative sampling | `test/runtime/models/test_muse_spark_iris.py`, `python/tokenspeed/runtime/layers/paged_attention.py`, `python/tokenspeed/runtime/models/inkling2_mtp.py` |
+| 2026-12-11 | [#4539](https://github.com/lightseekorg/tokenspeed/pull/4539) | merged | refactor(kernel): use gl.amd.cdna4.async_copy directly | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/attention.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attention.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py` |
+| 2026-12-12 | [#4450](https://github.com/lightseekorg/tokenspeed/pull/4450) | merged | feat(model): serve Amazon Ergo MXFP4, BF16, and DSpark | `test/runtime/distributed/test_muse_owned_projections.py`, `python/tokenspeed/runtime/models/ergo.py`, `python/tokenspeed/runtime/models/ergo_moe.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -3492,6 +3499,257 @@ The AMD Gluon Petit MoE buffer is sized per rank, while the server previously ch
 Concurrent multi-process tests could share GPUs and collide on rendezvous or collectives. Runtime suites now register an exclusive group so the scheduler runs those tests one at a time, and a pre-commit check enforces registration. Validate grouped tests and independent tests in the same suite; this change affects CI scheduling.
 
 `exclusive_group="process-groups"` · [Changed source: `test/runtime/distributed/test_block_draft_shared_head.py`](https://github.com/lightseekorg/tokenspeed/blob/c06b55c91c9871b48557f4f83e9d776066ba3c2a/test/runtime/distributed/test_block_draft_shared_head.py) · [Full patch, 908 lines, 56 files, +142/−59](https://github.com/lightseekorg/tokenspeed/pull/4334/files)
+
+### PR #3894 - perf(dsv41,moe): add gated BF16 MegaGate routing, MegaMHC staging, and Triton expert load recording
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/3894
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/muse_spark.py`; associated commits `a6e01eda441d`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 87 files, +4525/-283, 6994 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/muse_spark.py` modified +3/-0 (3 lines); hunks: -2202,6 +2202,7 @@ def _experts_combined(; -2715,6 +2716,7 @@ def _gathered_expert_partial(; symbols: _experts_combined, _gathered_expert_partial, forward_rank_local, touching `_experts_combined, _gathered_expert_partial, forward_rank_local`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/muse_spark.py` modified +3/-0 (3 lines); hunks: -2202,6 +2202,7 @@ def _experts_combined(; -2715,6 +2716,7 @@ def _gathered_expert_partial(; symbols: _experts_combined, _gathered_expert_partial, forward_rank_local
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/muse_spark.py
+@@ -2202,6 +2202,7 @@ def _experts_combined(
++            routing_staged=False,
+@@ -2715,6 +2716,7 @@ def _gathered_expert_partial(
++            routing_staged=False,
+@@ -2777,6 +2779,7 @@ def forward_rank_local(
++                routing_staged=False,
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/muse_spark.py` modified +3/-0
+- Risk and verification: Runtime changes concentrate in `python/tokenspeed/runtime/models/muse_spark.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #4411 - feat(cache): a sliding block draft keeps its window in a group of its own
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4411
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `test/runtime/models/test_muse_spark.py`; associated commits `8548452e08b5`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +311/-38, 500 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/runtime/models/test_muse_spark.py` modified +228/-0 (228 lines); hunks: -25,6 +25,7; -33,6 +34,7; symbols: test_muse_spark_config_groups_the_attention_pattern_into_caches, _ModelMetadata, _LaunchMetadata, _mha_attn_config, touching `test_muse_spark_config_groups_the_attention_pattern_into_caches, _ModelMetadata, _LaunchMetadata`; `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/ordinary.py` modified +38/-5 (43 lines); hunks: -55,8 +55,10; -88,6 +90,8 @@ def group_ids(self) -> tuple[str, ...]:; symbols: group_ids, layer_types, sliding_window_tokens, groups, touching `group_ids, layer_types, sliding_window_tokens`; `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/kimi_k3.py` modified +3/-30 (33 lines); hunks: -79,14 +79,14; -195,33 +195,6 @@ def target_group_ids(self) -> tuple[str, ...]:; symbols: target_group_ids, num_target_layers, draft_window_tokens, group_ids, touching `target_group_ids, num_target_layers, draft_window_tokens`; `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/base.py` modified +29/-0 (29 lines); hunks: -31,6 +31,9; -340,6 +343,32 @@ def num_draft_layers(self) -> int:; symbols: num_draft_layers, draft_window_tokens, layer_kv_head_counts, touching `num_draft_layers, draft_window_tokens, layer_kv_head_counts`.
+- Code diff details:
+  - `test/runtime/models/test_muse_spark.py` modified +228/-0 (228 lines); hunks: -25,6 +25,7; -33,6 +34,7; symbols: test_muse_spark_config_groups_the_attention_pattern_into_caches, _ModelMetadata, _LaunchMetadata, _mha_attn_config
+  - `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/ordinary.py` modified +38/-5 (43 lines); hunks: -55,8 +55,10; -88,6 +90,8 @@ def group_ids(self) -> tuple[str, ...]:; symbols: group_ids, layer_types, sliding_window_tokens, groups
+  - `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/kimi_k3.py` modified +3/-30 (33 lines); hunks: -79,14 +79,14; -195,33 +195,6 @@ def target_group_ids(self) -> tuple[str, ...]:; symbols: target_group_ids, num_target_layers, draft_window_tokens, group_ids
+  - `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/base.py` modified +29/-0 (29 lines); hunks: -31,6 +31,9; -340,6 +343,32 @@ def num_draft_layers(self) -> int:; symbols: num_draft_layers, draft_window_tokens, layer_kv_head_counts
+  - `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/spec.py` modified +7/-1 (8 lines); hunks: -199,12 +199,18 @@ def _ceil_div(dividend: int, divisor: int) -> int:; symbols: _ceil_div
+- Key code excerpts:
+
+```diff
+diff -- test/runtime/models/test_muse_spark.py
+@@ -25,6 +25,7 @@
++from dataclasses import dataclass
+@@ -33,6 +34,7 @@
++from transformers import PretrainedConfig
+@@ -53,7 +55,12 @@
++from tokenspeed.runtime.layers.attention.configs.base import AttnConfig
++from tokenspeed.runtime.layers.attention.configs.mha import MHAConfig
+diff -- python/tokenspeed/runtime/layers/attention/kv_cache/recipes/ordinary.py
+@@ -55,8 +55,10 @@
++    DRAFT_SLIDING_ATTENTION,
++    SLIDING_ATTENTION,
+@@ -88,6 +90,8 @@ def group_ids(self) -> tuple[str, ...]:
++        if self.draft_window_tokens is not None:
++            return ids + (DRAFT_SLIDING_ATTENTION,) * self.num_draft_layers
+@@ -105,6 +109,8 @@ def layer_types(self) -> tuple[str, ...]:
+diff -- python/tokenspeed/runtime/layers/attention/kv_cache/recipes/kimi_k3.py
+@@ -79,14 +79,14 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/runtime/models/test_muse_spark.py` modified +228/-0
+  - runtime: `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/ordinary.py` modified +38/-5; `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/kimi_k3.py` modified +3/-30; `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/base.py` modified +29/-0; `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/spec.py` modified +7/-1; `python/tokenspeed/runtime/layers/attention/configs/base.py` modified +3/-1
+- Risk and verification: The selected diff files include tests in `test/runtime/models/test_muse_spark.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4303 - feat(moe): add an opt-in SM107 NVFP4 CuTe FC1
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4303
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/muse_spark.py`, `test/runtime/models/test_muse_spark.py`; associated commits `1dc6f27113d8`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 14 files, +1986/-73, 2323 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `python/tokenspeed/runtime/models/muse_spark.py` modified +25/-14 (39 lines); hunks: -26,7 +26,7; -51,7 +51,6; symbols: __init__, _PreparedExpertRouting, routing, MuseSparkMoE, touching `__init__, _PreparedExpertRouting, routing`; `test/runtime/models/test_muse_spark.py` modified +19/-6 (25 lines); hunks: -1783,10 +1783,11 @@ def test_reloaded_gates_refresh_the_cached_coefficients_...; -1799,18 +1800,30 @@ def test_experts_combined_prepares_routing_once_per_toke...; symbols: test_reloaded_gates_refresh_the_cached_coefficients_in_place, test_experts_combined_prepares_routing_once_per_token_count, experts, experts_forward, touching `test_reloaded_gates_refresh_the_cached_coefficients_in_place, test_experts_combined_prepares_routing_once_per_token_count, experts`.
+- Code diff details:
+  - `python/tokenspeed/runtime/models/muse_spark.py` modified +25/-14 (39 lines); hunks: -26,7 +26,7; -51,7 +51,6; symbols: __init__, _PreparedExpertRouting, routing, MuseSparkMoE
+  - `test/runtime/models/test_muse_spark.py` modified +19/-6 (25 lines); hunks: -1783,10 +1783,11 @@ def test_reloaded_gates_refresh_the_cached_coefficients_...; -1799,18 +1800,30 @@ def test_experts_combined_prepares_routing_once_per_toke...; symbols: test_reloaded_gates_refresh_the_cached_coefficients_in_place, test_experts_combined_prepares_routing_once_per_token_count, experts, experts_forward
+- Key code excerpts:
+
+```diff
+diff -- python/tokenspeed/runtime/models/muse_spark.py
+@@ -26,7 +26,7 @@
+-from typing import TYPE_CHECKING
++from typing import TYPE_CHECKING, Protocol, cast
+@@ -51,7 +51,6 @@
+-    PreparedNvfp4Routing,
+@@ -1754,6 +1753,13 @@ def __init__(
++class _PreparedExpertRouting(Protocol):
+diff -- test/runtime/models/test_muse_spark.py
+@@ -1783,10 +1783,11 @@ def test_reloaded_gates_refresh_the_cached_coefficients_in_place() -> None:
++@pytest.mark.parametrize("use_generic_prepare", [False, True])
+-    monkeypatch: pytest.MonkeyPatch,
++    monkeypatch: pytest.MonkeyPatch, use_generic_prepare: bool
+-    """The experts get the prepared routing when it exists; otherwise one is prepared for next time."""
++    """A selected generic hook replaces the native prepare without changing caching."""
+@@ -1799,18 +1800,30 @@ def test_experts_combined_prepares_routing_once_per_token_count(
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `python/tokenspeed/runtime/models/muse_spark.py` modified +25/-14
+  - tests: `test/runtime/models/test_muse_spark.py` modified +19/-6
+- Risk and verification: The selected diff files include tests in `test/runtime/models/test_muse_spark.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4507 - ci: run the AMD MI350 model performance tests in a perf-test stage
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4507
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml`; associated commits `90ba7cfb9066`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +105/-30, 325 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml` modified +1/-1 (2 lines); hunks: -18,7 +18,7 @@ api_version: ci.tokenspeed.io/v1.
+- Code diff details:
+  - `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml` modified +1/-1 (2 lines); hunks: -18,7 +18,7 @@ api_version: ci.tokenspeed.io/v1
+- Key code excerpts:
+
+```diff
+diff -- test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml
+@@ -18,7 +18,7 @@ api_version: ci.tokenspeed.io/v1
+-workflow_stage: model-test
++workflow_stage: perf-test
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml` modified +1/-1
+- Risk and verification: The selected diff files include tests in `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4519 - fix: preserve batch invariance in speculative sampling
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4519
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `test/runtime/models/test_muse_spark_iris.py`; associated commits `17827c10441e`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 25 files, +246/-53, 580 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/runtime/models/test_muse_spark_iris.py` modified +1/-0 (1 lines); hunks: -284,6 +284,7 @@ def _muse_owned_qkvg_worker(rank, world_size, device):; symbols: _muse_owned_qkvg_worker, make_inputs, touching `_muse_owned_qkvg_worker, make_inputs`; `python/tokenspeed/runtime/layers/paged_attention.py` modified +3/-0 (3 lines); hunks: -52,6 +52,7; -65,6 +66,7; symbols: head_norm, touching `head_norm`; `python/tokenspeed/runtime/models/inkling2_mtp.py` modified +1/-0 (1 lines); hunks: -194,6 +194,7 @@ def __init__(; symbols: __init__, touching `__init__`; `tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/cuda/flashinfer_softmax.py` modified +20/-18 (38 lines); hunks: -103,31 +103,33 @@ def softmax(; symbols: softmax, softmax_independent_steps, softmax_batch_invariant, touching `softmax, softmax_independent_steps, softmax_batch_invariant`.
+- Code diff details:
+  - `test/runtime/models/test_muse_spark_iris.py` modified +1/-0 (1 lines); hunks: -284,6 +284,7 @@ def _muse_owned_qkvg_worker(rank, world_size, device):; symbols: _muse_owned_qkvg_worker, make_inputs
+  - `python/tokenspeed/runtime/layers/paged_attention.py` modified +3/-0 (3 lines); hunks: -52,6 +52,7; -65,6 +66,7; symbols: head_norm
+  - `python/tokenspeed/runtime/models/inkling2_mtp.py` modified +1/-0 (1 lines); hunks: -194,6 +194,7 @@ def __init__(; symbols: __init__
+  - `tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/cuda/flashinfer_softmax.py` modified +20/-18 (38 lines); hunks: -103,31 +103,33 @@ def softmax(; symbols: softmax, softmax_independent_steps, softmax_batch_invariant
+  - `tokenspeed-scheduler/csrc/scheduler/capacity_model.cpp` modified +18/-2 (20 lines); hunks: -124,9 +124,15 @@ std::int64_t CapacityModel::copyInReserveBlocks(std::size_t...; -270,11 +276,21 @@ std::int32_t CapacityModel::MaxRequestTokenLimit(const Sch...
+- Key code excerpts:
+
+```diff
+diff -- test/runtime/models/test_muse_spark_iris.py
+@@ -284,6 +284,7 @@ def _muse_owned_qkvg_worker(rank, world_size, device):
++        batch_invariant=False,
+diff -- python/tokenspeed/runtime/layers/paged_attention.py
+@@ -52,6 +52,7 @@
++from tokenspeed.runtime.configs.numerics import BITWISE_ENVELOPES
+@@ -65,6 +66,7 @@
++from tokenspeed.runtime.utils.env import global_server_args_dict
+@@ -146,6 +148,7 @@ def head_norm(q_norm: HeadRMSNorm, k_norm: HeadRMSNorm) -> HeadNorm:
++        batch_invariant=global_server_args_dict["numerics"] in BITWISE_ENVELOPES,
+diff -- python/tokenspeed/runtime/models/inkling2_mtp.py
+@@ -194,6 +194,7 @@ def __init__(
++                batch_invariant=False,
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/cuda/flashinfer_softmax.py
+@@ -103,31 +103,33 @@ def softmax(
+-def softmax_independent_steps(
++def softmax_batch_invariant(
+-    temperature: torch.Tensor,
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/runtime/models/test_muse_spark_iris.py` modified +1/-0
+  - runtime: `python/tokenspeed/runtime/layers/paged_attention.py` modified +3/-0; `python/tokenspeed/runtime/models/inkling2_mtp.py` modified +1/-0; `tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/cuda/flashinfer_softmax.py` modified +20/-18; `tokenspeed-scheduler/csrc/scheduler/capacity_model.cpp` modified +18/-2; `python/tokenspeed/runtime/sampling/backends/flashinfer.py` modified +12/-1; `tokenspeed-scheduler/csrc/scheduler/operations/forward.cpp` modified +5/-6
+- Risk and verification: The selected diff files include tests in `test/runtime/models/test_muse_spark_iris.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4539 - refactor(kernel): use gl.amd.cdna4.async_copy directly
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4539
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attention.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py`; associated commits `17fa3c618dab`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 20 files, +308/-270, 1809 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/attention.py` modified +34/-26 (60 lines); hunks: -74,9 +74,7; -218,9 +216,13 @@ def _issue_split(cache, k_buf, v_buf, task, CHAIN: gl.const...; symbols: _issue_split, _attention_task, attention_stage, _full_issue, touching `_issue_split, _attention_task, attention_stage`; `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attention.py` modified +10/-10 (20 lines); hunks: -65,7 +65,7; -317,9 +317,9 @@ def _issue_kv(; symbols: _issue_kv, _issue_chunk, _group_keys, _ring_keys, touching `_issue_kv, _issue_chunk, _group_keys`; `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py` modified +5/-5 (10 lines); hunks: -94,7 +94,7; -928,15 +928,15 @@ def ex1_prefetch(PLAN: gl.constexpr, task, active, table,...; symbols: ex1_prefetch, ex1_finish, touching `ex1_prefetch, ex1_finish`.
+- Code diff details:
+  - `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/attention.py` modified +34/-26 (60 lines); hunks: -74,9 +74,7; -218,9 +216,13 @@ def _issue_split(cache, k_buf, v_buf, task, CHAIN: gl.const...; symbols: _issue_split, _attention_task, attention_stage, _full_issue
+  - `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attention.py` modified +10/-10 (20 lines); hunks: -65,7 +65,7; -317,9 +317,9 @@ def _issue_kv(; symbols: _issue_kv, _issue_chunk, _group_keys, _ring_keys
+  - `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py` modified +5/-5 (10 lines); hunks: -94,7 +94,7; -928,15 +928,15 @@ def ex1_prefetch(PLAN: gl.constexpr, task, active, table,...; symbols: ex1_prefetch, ex1_finish
+- Key code excerpts:
+
+```diff
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/attention.py
+@@ -74,9 +74,7 @@
+-from tokenspeed_kernel_amd._triton import aggregate
+-from tokenspeed_kernel_amd._triton import cdna4_async_copy as async_copy
+-from tokenspeed_kernel_amd._triton import gl, gluon, triton
++from tokenspeed_kernel_amd._triton import aggregate, gl, gluon, triton
+@@ -218,9 +216,13 @@ def _issue_split(cache, k_buf, v_buf, task, CHAIN: gl.constexpr, plan: gl.conste
+-    async_copy.global_load_to_shared(k_buf, cache.k_cache + at_kv, mask=cached[:, None])
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attention.py
+@@ -65,7 +65,7 @@
+-from tokenspeed_kernel_amd._triton import cdna4_async_copy, gl, gluon, triton
++from tokenspeed_kernel_amd._triton import gl, gluon, triton
+@@ -317,9 +317,9 @@ def _issue_kv(
+-    cdna4_async_copy.global_load_to_shared(k_ring.index(slot), k_cache + at)
+-    cdna4_async_copy.global_load_to_shared(v_ring.index(slot), v_cache + at)
+-    cdna4_async_copy.commit_group()
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py
+@@ -94,7 +94,7 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/attention.py` modified +34/-26; `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attention.py` modified +10/-10; `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py` modified +5/-5
+- Risk and verification: Runtime changes concentrate in `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/attention.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attention.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #4450 - feat(model): serve Amazon Ergo MXFP4, BF16, and DSpark
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4450
+- Status/date: merged / 2026-12-12
+- Trace source: `git log --name-only -- <model-files>` found it through `test/runtime/distributed/test_muse_owned_projections.py`; associated commits `d0301812a2ea`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 48 files, +3244/-181, 4117 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/runtime/distributed/test_muse_owned_projections.py` modified +18/-22 (40 lines); hunks: -20,18 +20,17; -75,7 +74,7 @@ def _project(x, weight):; symbols: _project, _run_worker, expected, _worker, touching `_project, _run_worker, expected`; `python/tokenspeed/runtime/models/ergo.py` added +518/-0 (518 lines); hunks: -0,0 +1,518; symbols: ErgoRMSNorm, __init__, forward, ErgoResidualGate, touching `ErgoRMSNorm, __init__, forward`; `python/tokenspeed/runtime/models/ergo_moe.py` added +236/-0 (236 lines); hunks: -0,0 +1,236; symbols: _load_gate, ErgoExpertNorm, __init__, ErgoRoutedExperts, touching `_load_gate, ErgoExpertNorm, __init__`; `python/tokenspeed/runtime/configs/ergo_config.py` added +82/-0 (82 lines); hunks: -0,0 +1,82; symbols: ErgoConfig, __init__, sliding_window, layer_types, touching `ErgoConfig, __init__, sliding_window`.
+- Code diff details:
+  - `test/runtime/distributed/test_muse_owned_projections.py` modified +18/-22 (40 lines); hunks: -20,18 +20,17; -75,7 +74,7 @@ def _project(x, weight):; symbols: _project, _run_worker, expected, _worker
+  - `python/tokenspeed/runtime/models/ergo.py` added +518/-0 (518 lines); hunks: -0,0 +1,518; symbols: ErgoRMSNorm, __init__, forward, ErgoResidualGate
+  - `python/tokenspeed/runtime/models/ergo_moe.py` added +236/-0 (236 lines); hunks: -0,0 +1,236; symbols: _load_gate, ErgoExpertNorm, __init__, ErgoRoutedExperts
+  - `python/tokenspeed/runtime/configs/ergo_config.py` added +82/-0 (82 lines); hunks: -0,0 +1,82; symbols: ErgoConfig, __init__, sliding_window, layer_types
+  - `python/tokenspeed/runtime/layers/attention/backends/paged/trtllm.py` modified +25/-34 (59 lines); hunks: -121,13 +121,10 @@ def __init__(self, config: AttnConfig, spec: MHAConfig, *,...; -274,26 +271,22 @@ def _uniform_cu_seqlens(self, bs: int, stride: int) -> tor...; symbols: __init__, _uniform_cu_seqlens, block_decode_expansion, _decode_views
+- Key code excerpts:
+
+```diff
+diff -- test/runtime/distributed/test_muse_owned_projections.py
+@@ -20,18 +20,17 @@
+-Workers record rank/PID/phase logs and Python stack snapshots every five minutes.
+-Failures retain these under .ci-artifacts for the existing upload. The suite
+-timeout is unchanged. Like serving, workers bind the NCCL group to their CUDA
+-device during initialization, before preparing symmetric-memory buffers.
++Workers use a fresh, node-local rendezvous file and record rank/PID/phase logs
++and Python stack snapshots every five minutes. Failures retain the logs under
+diff -- python/tokenspeed/runtime/models/ergo.py
+@@ -0,0 +1,518 @@
++# Copyright (c) 2026 LightSeek Foundation
++#
++# Permission is hereby granted, free of charge, to any person obtaining a copy
++# of this software and associated documentation files (the "Software"), to deal
++# in the Software without restriction, including without limitation the rights
++# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+diff -- python/tokenspeed/runtime/models/ergo_moe.py
+@@ -0,0 +1,236 @@
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/runtime/distributed/test_muse_owned_projections.py` modified +18/-22
+  - runtime: `python/tokenspeed/runtime/models/ergo.py` added +518/-0; `python/tokenspeed/runtime/models/ergo_moe.py` added +236/-0; `python/tokenspeed/runtime/configs/ergo_config.py` added +82/-0; `python/tokenspeed/runtime/layers/attention/backends/paged/trtllm.py` modified +25/-34; `python/tokenspeed/runtime/grammar/reasoning_structural_tag.py` modified +25/-18; `python/tokenspeed/runtime/models/dflash.py` modified +29/-9
+- Risk and verification: The selected diff files include tests in `test/runtime/distributed/test_muse_owned_projections.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 

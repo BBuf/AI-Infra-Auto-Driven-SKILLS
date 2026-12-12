@@ -4,12 +4,12 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx` | [#38678](https://github.com/sgl-project/sglang/pull/38678), [#44707](https://github.com/sgl-project/sglang/pull/44707) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx` | [#38678](https://github.com/sgl-project/sglang/pull/38678), [#44707](https://github.com/sgl-project/sglang/pull/44707), [#54858](https://github.com/sgl-project/sglang/pull/54858) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_6_27b.mdx` | no retained PR matched this path |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_6_35b_a3b.mdx` | no retained PR matched this path |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_6_27b.mdx` | [#50267](https://github.com/sgl-project/sglang/pull/50267) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_6_35b_a3b.mdx` | no retained PR matched this path |
-| `docs/src/snippets/autoregressive/qwen36-deployment.jsx` | [#38678](https://github.com/sgl-project/sglang/pull/38678), [#44707](https://github.com/sgl-project/sglang/pull/44707) |
+| `docs/src/snippets/autoregressive/qwen36-deployment.jsx` | [#38678](https://github.com/sgl-project/sglang/pull/38678), [#44707](https://github.com/sgl-project/sglang/pull/44707), [#54858](https://github.com/sgl-project/sglang/pull/54858) |
 | `test/manual/ascend/llm_models/test_npu_qwen3_6_27b_modelslim_mxfp8_kv_gpqa.py` | no retained PR matched this path |
 | `test/registered/accuracy/models/test_npu_qwen36_block_fp8_gsm8k.py` | [#46212](https://github.com/sgl-project/sglang/pull/46212) |
 | `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_1p_gpqa.py` | [#39813](https://github.com/sgl-project/sglang/pull/39813), [#40889](https://github.com/sgl-project/sglang/pull/40889) |
@@ -31,10 +31,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [1e14b05c1741](https://github.com/sgl-project/sglang/commit/1e14b05c174142c087e2c88ffc2545c8e673112c) on 2026-12-08
-- Git-traced PRs: 10
+- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git-traced PRs: 11
 - Extra PRs preserved from existing docs: 4
-- Total PRs in this document: 14
+- Total PRs in this document: 15
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -56,6 +56,7 @@
 | 2026-11-13 | [#50267](https://github.com/sgl-project/sglang/pull/50267) | merged | [Doc] [NPU] tutorials: Add deployment scripts for dsv4-flash，glm5.2-w4a8，qwen3.6-27b | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_6_27b.mdx` |
 | 2026-11-28 | [#53543](https://github.com/sgl-project/sglang/pull/53543) | merged | [Test] [NPU] qwen3.6-27b: fix the 16k perf OOM and the GPQA W8A8 accuracy drift | `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_1p_in3k5_out1k5_50ms_gpqa.py`, `test/registered/npu/performance/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_2p_in16k_out1k_50ms.py` |
 | 2026-11-30 | [#54020](https://github.com/sgl-project/sglang/pull/54020) | merged | [Test] [NPU] qwen3.6-27b: restore eval batch 16 and trim decode graph sizes | `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_1p_in3k5_out1k5_50ms_gpqa.py` |
+| 2026-12-10 | [#54858](https://github.com/sgl-project/sglang/pull/54858) | merged | [Doc] cookbook: Use marlin MoE runner for Qwen3.6-35B-A3B NVFP4 on RTX Spark | `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx`, `docs/src/snippets/autoregressive/qwen36-deployment.jsx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -418,6 +419,42 @@ No textual patch was returned by GitHub for the selected changed files.
 - Extracted files (not manually reviewed):
   - tests: `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_1p_in3k5_out1k5_50ms_gpqa.py` modified +2/-7
 - Risk and verification: The selected diff files include tests in `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_1p_in3k5_out1k5_50ms_gpqa.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #54858 - [Doc] cookbook: Use marlin MoE runner for Qwen3.6-35B-A3B NVFP4 on RTX Spark
+
+- Link: https://github.com/sgl-project/sglang/pull/54858
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx`, `docs/src/snippets/autoregressive/qwen36-deployment.jsx`; associated commits `99b6dbf498d4`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +14/-14, 49 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx` modified +10/-11 (21 lines); hunks: -110,17 +110,16 @@ Select **RTX Spark** in the generator above to use the sin...; `docs/src/snippets/autoregressive/qwen36-deployment.jsx` modified +4/-3 (7 lines); hunks: -250,8 +250,9 @@ export const Qwen36Deployment = () => {; -260,7 +261,7 @@ export const Qwen36Deployment = () => {.
+- Code diff details:
+  - `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx` modified +10/-11 (21 lines); hunks: -110,17 +110,16 @@ Select **RTX Spark** in the generator above to use the sin...
+  - `docs/src/snippets/autoregressive/qwen36-deployment.jsx` modified +4/-3 (7 lines); hunks: -250,8 +250,9 @@ export const Qwen36Deployment = () => {; -260,7 +261,7 @@ export const Qwen36Deployment = () => {
+- Key code excerpts:
+
+```diff
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx
+@@ -110,17 +110,16 @@ Select **RTX Spark** in the generator above to use the single-node, single-GPU r
+-memory. The contributor tested this command on SGLang `main`. The recipe uses
+-the FlashInfer CUTLASS MoE runner,
+-`extra_buffer` Mamba radix caching, and a static memory fraction of `0.8`.
+-Speculative decoding is not enabled.
+-The contributor reported **75 output tokens/s for a single request** on SGLang
+-`main`. The exact commit, OS/runtime, memory configuration, input/output lengths,
+diff -- docs/src/snippets/autoregressive/qwen36-deployment.jsx
+@@ -250,8 +250,9 @@ export const Qwen36Deployment = () => {
+-    // RTX Spark (35B-A3B NVFP4 only): user-tested recipe; single GPU, no --attention-backend,
+-    // flashinfer_cutlass MoE runner, --mem-fraction-static 0.8, no speculative decoding.
++    // RTX Spark (35B-A3B NVFP4 only): single GPU, no --attention-backend,
++    // marlin MoE runner (keeps 16-bit activations for W4A16_NVFP4 MoE layers),
++    // --mem-fraction-static 0.8, no speculative decoding.
+@@ -260,7 +261,7 @@ export const Qwen36Deployment = () => {
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx` modified +10/-11; `docs/src/snippets/autoregressive/qwen36-deployment.jsx` modified +4/-3
+- Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx`, `docs/src/snippets/autoregressive/qwen36-deployment.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
 ## Gap-Closure Notes
 

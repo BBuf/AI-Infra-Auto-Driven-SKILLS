@@ -9,47 +9,49 @@
 | `rust/src/chat/tests/grammar_replay/gpt-oss-20b.json` | [#71095](https://github.com/vllm-project/vllm/pull/71095) |
 | `rust/src/chat/tests/grammar_replay/gpt-oss-20b.txt` | [#71095](https://github.com/vllm-project/vllm/pull/71095) |
 | `tests/evals/gpt_oss/README.md` | 未匹配到收录的 PR |
-| `tests/evals/gpt_oss/__init__.py` | [#24920](https://github.com/vllm-project/vllm/pull/24920) |
+| `tests/evals/gpt_oss/__init__.py` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-baseline.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-bf16-cutlass.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-bf16-trtllm.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-flashinfer-mxfp4-mxfp8-cutlass.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-gfx1201.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-humming-mxfp4-mxfp8.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-marlin.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-aiter-triton-w4a16.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-baseline.yaml` | [#36179](https://github.com/vllm-project/vllm/pull/36179) |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-baseline.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-aiter.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-triton.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-fp8-triton.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-sm100-fi-mxfp4-mxfp8-trtllm-deepep-v2.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-sm100-fi-mxfp4-mxfp8-trtllm.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/gpt-oss-20b-sm120.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-xpu-baseline.yaml` | [#48703](https://github.com/vllm-project/vllm/pull/48703) |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-xpu-triton-attn.yaml` | [#48703](https://github.com/vllm-project/vllm/pull/48703) |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-xpu-baseline.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-xpu-triton-attn.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/models-b200-deepep-v2.txt` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/models-b200.txt` | 未匹配到收录的 PR |
-| `tests/evals/gpt_oss/configs/models-gfx942.txt` | [#36179](https://github.com/vllm-project/vllm/pull/36179) |
-| `tests/evals/gpt_oss/configs/models-gfx950.txt` | [#36179](https://github.com/vllm-project/vllm/pull/36179), [#38292](https://github.com/vllm-project/vllm/pull/38292) |
+| `tests/evals/gpt_oss/configs/models-gfx1201.txt` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/models-gfx942.txt` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/configs/models-gfx950.txt` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/models-h100.txt` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/configs/models-spark.txt` | 未匹配到收录的 PR |
-| `tests/evals/gpt_oss/configs/models-xpu.txt` | [#48703](https://github.com/vllm-project/vllm/pull/48703) |
-| `tests/evals/gpt_oss/conftest.py` | [#24920](https://github.com/vllm-project/vllm/pull/24920) |
+| `tests/evals/gpt_oss/configs/models-xpu.txt` | 未匹配到收录的 PR |
+| `tests/evals/gpt_oss/conftest.py` | 未匹配到收录的 PR |
 | `tests/evals/gpt_oss/run_gpqa_eval.py` | 未匹配到收录的 PR |
-| `tests/evals/gpt_oss/test_gpqa_correctness.py` | [#24920](https://github.com/vllm-project/vllm/pull/24920), [#26030](https://github.com/vllm-project/vllm/pull/26030) |
+| `tests/evals/gpt_oss/test_gpqa_correctness.py` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/gpt-oss-20b-AITER-W4A16-DEP2-ROCm.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/humming/gpt-oss-20b-humming-act-fp8.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/humming/gpt-oss-20b-humming.yaml` | 未匹配到收录的 PR |
-| `tests/kernels/moe/test_gpt_oss_triton_kernels.py` | [#22421](https://github.com/vllm-project/vllm/pull/22421), [#29008](https://github.com/vllm-project/vllm/pull/29008), [#37683](https://github.com/vllm-project/vllm/pull/37683), [#39007](https://github.com/vllm-project/vllm/pull/39007), [#45457](https://github.com/vllm-project/vllm/pull/45457), [#55934](https://github.com/vllm-project/vllm/pull/55934) |
-| `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` | [#52209](https://github.com/vllm-project/vllm/pull/52209), [#65353](https://github.com/vllm-project/vllm/pull/65353) |
-| `tests/models/quantization/test_gpt_oss.py` | [#29008](https://github.com/vllm-project/vllm/pull/29008), [#35806](https://github.com/vllm-project/vllm/pull/35806), [#35887](https://github.com/vllm-project/vllm/pull/35887), [#36174](https://github.com/vllm-project/vllm/pull/36174), [#43571](https://github.com/vllm-project/vllm/pull/43571) |
-| `vllm/model_executor/layers/fused_moe/experts/gpt_oss_triton_kernels_moe.py` | [#39007](https://github.com/vllm-project/vllm/pull/39007), [#43135](https://github.com/vllm-project/vllm/pull/43135), [#45457](https://github.com/vllm-project/vllm/pull/45457), [#55934](https://github.com/vllm-project/vllm/pull/55934) |
-| `vllm/model_executor/models/gpt_oss.py` | [#22327](https://github.com/vllm-project/vllm/pull/22327), [#22401](https://github.com/vllm-project/vllm/pull/22401), [#22446](https://github.com/vllm-project/vllm/pull/22446), [#22508](https://github.com/vllm-project/vllm/pull/22508), [#22538](https://github.com/vllm-project/vllm/pull/22538), [#22678](https://github.com/vllm-project/vllm/pull/22678), [#22948](https://github.com/vllm-project/vllm/pull/22948), [#22951](https://github.com/vllm-project/vllm/pull/22951), [#23613](https://github.com/vllm-project/vllm/pull/23613), [#23680](https://github.com/vllm-project/vllm/pull/23680), [#23807](https://github.com/vllm-project/vllm/pull/23807), [#23815](https://github.com/vllm-project/vllm/pull/23815), ... (34 total) |
+| `tests/kernels/moe/test_gpt_oss_triton_kernels.py` | 未匹配到收录的 PR |
+| `tests/model_executor/model_loader/test_gpt_oss_weight_loading.py` | [#65353](https://github.com/vllm-project/vllm/pull/65353) |
+| `tests/models/quantization/test_gpt_oss.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/layers/fused_moe/experts/gpt_oss_triton_kernels_moe.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/gpt_oss.py` | [#65353](https://github.com/vllm-project/vllm/pull/65353) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9)（2026-12-08）
-- git 追溯 PR 数: 52
-- 原文档显式引用补充 PR 数: 22
+- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
+- git 追溯 PR 数: 4
+- 原文档显式引用补充 PR 数: 70
 - 当前文档总 PR 数: 74
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

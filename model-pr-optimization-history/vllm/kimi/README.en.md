@@ -4,94 +4,94 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `benchmarks/kernels/benchmark_kimi_k3_amd_fp8_fusions.py` | [#59069](https://github.com/vllm-project/vllm/pull/59069) |
-| `benchmarks/kernels/benchmark_kimi_k3_attn_res.py` | [#54261](https://github.com/vllm-project/vllm/pull/54261) |
-| `benchmarks/kernels/benchmark_kimi_k3_kda_decode.py` | [#50654](https://github.com/vllm-project/vllm/pull/50654), [#53396](https://github.com/vllm-project/vllm/pull/53396) |
-| `benchmarks/kernels/benchmark_kimi_k3_kda_projection.py` | [#54697](https://github.com/vllm-project/vllm/pull/54697) |
-| `benchmarks/kernels/benchmark_kimi_k3_latent_moe_tail.py` | [#50089](https://github.com/vllm-project/vllm/pull/50089), [#53152](https://github.com/vllm-project/vllm/pull/53152) |
-| `benchmarks/kernels/benchmark_kimi_k3_sp_collectives.py` | [#50089](https://github.com/vllm-project/vllm/pull/50089) |
+| `benchmarks/kernels/benchmark_kimi_k3_amd_fp8_fusions.py` | no retained PR matched this path |
+| `benchmarks/kernels/benchmark_kimi_k3_attn_res.py` | no retained PR matched this path |
+| `benchmarks/kernels/benchmark_kimi_k3_kda_decode.py` | no retained PR matched this path |
+| `benchmarks/kernels/benchmark_kimi_k3_kda_projection.py` | no retained PR matched this path |
+| `benchmarks/kernels/benchmark_kimi_k3_latent_moe_tail.py` | no retained PR matched this path |
+| `benchmarks/kernels/benchmark_kimi_k3_sp_collectives.py` | no retained PR matched this path |
 | `recipes/models/moonshotai/Kimi-K2-Instruct.yaml` | no retained PR matched this path |
 | `recipes/models/moonshotai/Kimi-K2-Thinking.yaml` | no retained PR matched this path |
 | `recipes/models/moonshotai/Kimi-K2.5.yaml` | no retained PR matched this path |
 | `recipes/models/moonshotai/Kimi-K2.6.yaml` | no retained PR matched this path |
 | `recipes/models/moonshotai/Kimi-K2.7-Code.yaml` | no retained PR matched this path |
-| `recipes/models/moonshotai/Kimi-K3.1-Pro.yaml` | [#65684](https://github.com/vllm-project/vllm/pull/65684), [#65688](https://github.com/vllm-project/vllm/pull/65688), [#65725](https://github.com/vllm-project/vllm/pull/65725), [#65865](https://github.com/vllm-project/vllm/pull/65865), [#65958](https://github.com/vllm-project/vllm/pull/65958), [#66343](https://github.com/vllm-project/vllm/pull/66343), [#66433](https://github.com/vllm-project/vllm/pull/66433), [#66642](https://github.com/vllm-project/vllm/pull/66642), [#67487](https://github.com/vllm-project/vllm/pull/67487), [#67600](https://github.com/vllm-project/vllm/pull/67600), [#67719](https://github.com/vllm-project/vllm/pull/67719), [#67722](https://github.com/vllm-project/vllm/pull/67722), ... (26 total) |
-| `recipes/models/moonshotai/Kimi-K3.yaml` | [#62273](https://github.com/vllm-project/vllm/pull/62273), [#62528](https://github.com/vllm-project/vllm/pull/62528), [#62563](https://github.com/vllm-project/vllm/pull/62563), [#62610](https://github.com/vllm-project/vllm/pull/62610), [#62710](https://github.com/vllm-project/vllm/pull/62710), [#62761](https://github.com/vllm-project/vllm/pull/62761), [#62798](https://github.com/vllm-project/vllm/pull/62798), [#63222](https://github.com/vllm-project/vllm/pull/63222), [#63520](https://github.com/vllm-project/vllm/pull/63520), [#63552](https://github.com/vllm-project/vllm/pull/63552), [#63657](https://github.com/vllm-project/vllm/pull/63657), [#63726](https://github.com/vllm-project/vllm/pull/63726), ... (21 total) |
+| `recipes/models/moonshotai/Kimi-K3.1-Pro.yaml` | [#65865](https://github.com/vllm-project/vllm/pull/65865), [#65958](https://github.com/vllm-project/vllm/pull/65958), [#66433](https://github.com/vllm-project/vllm/pull/66433), [#66642](https://github.com/vllm-project/vllm/pull/66642), [#67487](https://github.com/vllm-project/vllm/pull/67487), [#67600](https://github.com/vllm-project/vllm/pull/67600), [#67719](https://github.com/vllm-project/vllm/pull/67719), [#67722](https://github.com/vllm-project/vllm/pull/67722), [#67807](https://github.com/vllm-project/vllm/pull/67807), [#67817](https://github.com/vllm-project/vllm/pull/67817), [#68093](https://github.com/vllm-project/vllm/pull/68093), [#68213](https://github.com/vllm-project/vllm/pull/68213), ... (24 total) |
+| `recipes/models/moonshotai/Kimi-K3.yaml` | [#65400](https://github.com/vllm-project/vllm/pull/65400), [#68109](https://github.com/vllm-project/vllm/pull/68109), [#69624](https://github.com/vllm-project/vllm/pull/69624), [#69625](https://github.com/vllm-project/vllm/pull/69625) |
 | `recipes/models/moonshotai/Kimi-Linear-48B-A3B-Instruct.yaml` | no retained PR matched this path |
-| `rust/src/chat/src/renderer/kimi_k3/encoding.rs` | [#50104](https://github.com/vllm-project/vllm/pull/50104), [#50420](https://github.com/vllm-project/vllm/pull/50420), [#50540](https://github.com/vllm-project/vllm/pull/50540), [#53043](https://github.com/vllm-project/vllm/pull/53043), [#56366](https://github.com/vllm-project/vllm/pull/56366), [#66028](https://github.com/vllm-project/vllm/pull/66028) |
-| `rust/src/chat/src/renderer/kimi_k3/fixtures/controls_thinking_off_input.json` | [#50104](https://github.com/vllm-project/vllm/pull/50104) |
-| `rust/src/chat/src/renderer/kimi_k3/fixtures/controls_thinking_off_output.txt` | [#50104](https://github.com/vllm-project/vllm/pull/50104) |
+| `rust/src/chat/src/renderer/kimi_k3/encoding.rs` | no retained PR matched this path |
+| `rust/src/chat/src/renderer/kimi_k3/fixtures/controls_thinking_off_input.json` | no retained PR matched this path |
+| `rust/src/chat/src/renderer/kimi_k3/fixtures/controls_thinking_off_output.txt` | no retained PR matched this path |
 | `rust/src/chat/src/renderer/kimi_k3/fixtures/dynamic_only_tool_declare_input.json` | no retained PR matched this path |
 | `rust/src/chat/src/renderer/kimi_k3/fixtures/dynamic_only_tool_declare_output.txt` | no retained PR matched this path |
-| `rust/src/chat/src/renderer/kimi_k3/fixtures/dynamic_system_tool_declare_input.json` | [#50104](https://github.com/vllm-project/vllm/pull/50104), [#50540](https://github.com/vllm-project/vllm/pull/50540) |
-| `rust/src/chat/src/renderer/kimi_k3/fixtures/dynamic_system_tool_declare_output.txt` | [#50104](https://github.com/vllm-project/vllm/pull/50104), [#50540](https://github.com/vllm-project/vllm/pull/50540) |
-| `rust/src/chat/src/renderer/kimi_k3/fixtures/history_preserve_and_image_input.json` | [#50104](https://github.com/vllm-project/vllm/pull/50104) |
-| `rust/src/chat/src/renderer/kimi_k3/fixtures/history_preserve_and_image_output.txt` | [#50104](https://github.com/vllm-project/vllm/pull/50104) |
-| `rust/src/chat/src/renderer/kimi_k3/fixtures/tools_history_and_required_input.json` | [#50104](https://github.com/vllm-project/vllm/pull/50104) |
-| `rust/src/chat/src/renderer/kimi_k3/fixtures/tools_history_and_required_output.txt` | [#50104](https://github.com/vllm-project/vllm/pull/50104) |
-| `rust/src/chat/src/renderer/kimi_k3/mod.rs` | [#50104](https://github.com/vllm-project/vllm/pull/50104), [#56366](https://github.com/vllm-project/vllm/pull/56366), [#66028](https://github.com/vllm-project/vllm/pull/66028) |
-| `rust/src/chat/src/renderer/kimi_k3/tests.rs` | [#50104](https://github.com/vllm-project/vllm/pull/50104), [#50420](https://github.com/vllm-project/vllm/pull/50420), [#50540](https://github.com/vllm-project/vllm/pull/50540), [#53043](https://github.com/vllm-project/vllm/pull/53043), [#56366](https://github.com/vllm-project/vllm/pull/56366), [#66028](https://github.com/vllm-project/vllm/pull/66028) |
+| `rust/src/chat/src/renderer/kimi_k3/fixtures/dynamic_system_tool_declare_input.json` | no retained PR matched this path |
+| `rust/src/chat/src/renderer/kimi_k3/fixtures/dynamic_system_tool_declare_output.txt` | no retained PR matched this path |
+| `rust/src/chat/src/renderer/kimi_k3/fixtures/history_preserve_and_image_input.json` | no retained PR matched this path |
+| `rust/src/chat/src/renderer/kimi_k3/fixtures/history_preserve_and_image_output.txt` | no retained PR matched this path |
+| `rust/src/chat/src/renderer/kimi_k3/fixtures/tools_history_and_required_input.json` | no retained PR matched this path |
+| `rust/src/chat/src/renderer/kimi_k3/fixtures/tools_history_and_required_output.txt` | no retained PR matched this path |
+| `rust/src/chat/src/renderer/kimi_k3/mod.rs` | no retained PR matched this path |
+| `rust/src/chat/src/renderer/kimi_k3/tests.rs` | no retained PR matched this path |
 | `rust/src/chat/tests/grammar_replay/Kimi-K2.5.json` | no retained PR matched this path |
 | `rust/src/chat/tests/grammar_replay/Kimi-K2.5.txt` | no retained PR matched this path |
-| `rust/src/chat/tests/grammar_replay/Kimi-K3.json` | [#59190](https://github.com/vllm-project/vllm/pull/59190), [#63062](https://github.com/vllm-project/vllm/pull/63062) |
-| `rust/src/chat/tests/grammar_replay/Kimi-K3.txt` | [#59190](https://github.com/vllm-project/vllm/pull/59190), [#63062](https://github.com/vllm-project/vllm/pull/63062) |
+| `rust/src/chat/tests/grammar_replay/Kimi-K3.json` | [#73037](https://github.com/vllm-project/vllm/pull/73037) |
+| `rust/src/chat/tests/grammar_replay/Kimi-K3.txt` | [#73037](https://github.com/vllm-project/vllm/pull/73037) |
 | `rust/src/parser/benches/kimi_k2.rs` | no retained PR matched this path |
 | `rust/src/parser/benches/kimi_k3.rs` | no retained PR matched this path |
 | `rust/src/parser/src/reasoning/kimi.rs` | no retained PR matched this path |
+| `rust/src/parser/src/reasoning/kimi_k2.rs` | no retained PR matched this path |
 | `rust/src/parser/src/tool/kimi_k2.rs` | [#70489](https://github.com/vllm-project/vllm/pull/70489) |
-| `rust/src/parser/src/unified/kimi_k3.rs` | [#50104](https://github.com/vllm-project/vllm/pull/50104), [#50420](https://github.com/vllm-project/vllm/pull/50420), [#52889](https://github.com/vllm-project/vllm/pull/52889), [#58358](https://github.com/vllm-project/vllm/pull/58358), [#59190](https://github.com/vllm-project/vllm/pull/59190), [#63062](https://github.com/vllm-project/vllm/pull/63062), [#66530](https://github.com/vllm-project/vllm/pull/66530) |
-| `rust/src/parser/src/unified/kimi_k3/grammar.rs` | [#59190](https://github.com/vllm-project/vllm/pull/59190), [#63062](https://github.com/vllm-project/vllm/pull/63062) |
-| `rust/src/parser/src/unified/kimi_k3/grammar/arguments.rs` | [#59190](https://github.com/vllm-project/vllm/pull/59190) |
-| `tests/distributed/test_kimi_linear_context_parallel.py` | [#50484](https://github.com/vllm-project/vllm/pull/50484), [#50493](https://github.com/vllm-project/vllm/pull/50493) |
+| `rust/src/parser/src/unified/kimi_k3.rs` | [#66530](https://github.com/vllm-project/vllm/pull/66530), [#73037](https://github.com/vllm-project/vllm/pull/73037) |
+| `rust/src/parser/src/unified/kimi_k3/grammar.rs` | [#73037](https://github.com/vllm-project/vllm/pull/73037) |
+| `rust/src/parser/src/unified/kimi_k3/grammar/arguments.rs` | no retained PR matched this path |
+| `tests/distributed/test_kimi_linear_context_parallel.py` | no retained PR matched this path |
+| `tests/entrypoints/unit_tests/tool_use/test_kimi_k3_tool_parser.py` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/Kimi-K3-pruned75-DSpark-AITER-TP4.yaml` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/Kimi-K3-pruned75-DSpark-TP4.yaml` | [#54817](https://github.com/vllm-project/vllm/pull/54817) |
-| `tests/kernels/attention/test_kimi_k3_mla_fused_epilogue.py` | [#50089](https://github.com/vllm-project/vllm/pull/50089), [#51772](https://github.com/vllm-project/vllm/pull/51772), [#54896](https://github.com/vllm-project/vllm/pull/54896), [#61527](https://github.com/vllm-project/vllm/pull/61527) |
-| `tests/kernels/attention/test_kimi_k3_mla_key_concat_kv_cache.py` | [#50484](https://github.com/vllm-project/vllm/pull/50484) |
+| `tests/evals/gsm8k/configs/Kimi-K3-pruned75-DSpark-TP4.yaml` | no retained PR matched this path |
+| `tests/kernels/attention/test_kimi_k3_mla_fused_epilogue.py` | no retained PR matched this path |
+| `tests/kernels/attention/test_kimi_k3_mla_key_concat_kv_cache.py` | no retained PR matched this path |
 | `tests/kernels/attention/test_kimi_mxfp4_indexer.py` | [#66532](https://github.com/vllm-project/vllm/pull/66532) |
-| `tests/models/kimi_k3/__init__.py` | [#51253](https://github.com/vllm-project/vllm/pull/51253) |
-| `tests/models/kimi_k3/amd_specialized_decode/__init__.py` | [#60683](https://github.com/vllm-project/vllm/pull/60683) |
-| `tests/models/kimi_k3/amd_specialized_decode/test_engine_fault.py` | [#60683](https://github.com/vllm-project/vllm/pull/60683), [#61498](https://github.com/vllm-project/vllm/pull/61498), [#64029](https://github.com/vllm-project/vllm/pull/64029) |
-| `tests/models/kimi_k3/amd_specialized_decode/test_numerics.py` | [#60683](https://github.com/vllm-project/vllm/pull/60683), [#61498](https://github.com/vllm-project/vllm/pull/61498), [#64029](https://github.com/vllm-project/vllm/pull/64029), [#67439](https://github.com/vllm-project/vllm/pull/67439) |
-| `tests/models/kimi_k3/amd_specialized_decode/test_runtime.py` | [#60683](https://github.com/vllm-project/vllm/pull/60683), [#61435](https://github.com/vllm-project/vllm/pull/61435), [#61498](https://github.com/vllm-project/vllm/pull/61498), [#63031](https://github.com/vllm-project/vllm/pull/63031), [#64029](https://github.com/vllm-project/vllm/pull/64029), [#64958](https://github.com/vllm-project/vllm/pull/64958), [#66370](https://github.com/vllm-project/vllm/pull/66370), [#66532](https://github.com/vllm-project/vllm/pull/66532) |
-| `tests/models/kimi_k3/nvidia/__init__.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/conftest.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/__init__.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_dcp_fp4_indexer_merge.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_k31_drafter_comm.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_k31_dsa_topk_exchange.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
+| `tests/models/kimi_k3/__init__.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/amd_specialized_decode/__init__.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/amd_specialized_decode/test_engine_fault.py` | [#61498](https://github.com/vllm-project/vllm/pull/61498) |
+| `tests/models/kimi_k3/amd_specialized_decode/test_numerics.py` | [#61498](https://github.com/vllm-project/vllm/pull/61498), [#67439](https://github.com/vllm-project/vllm/pull/67439) |
+| `tests/models/kimi_k3/amd_specialized_decode/test_runtime.py` | [#61498](https://github.com/vllm-project/vllm/pull/61498), [#66370](https://github.com/vllm-project/vllm/pull/66370), [#66532](https://github.com/vllm-project/vllm/pull/66532) |
+| `tests/models/kimi_k3/nvidia/__init__.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/conftest.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/specialized_decode/__init__.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_dcp_fp4_indexer_merge.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_k31_drafter_comm.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_k31_dsa_topk_exchange.py` | no retained PR matched this path |
 | `tests/models/kimi_k3/nvidia/specialized_decode/test_k31_dsa_topk_merge_settle.py` | [#69998](https://github.com/vllm-project/vllm/pull/69998) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_kimi_k3_sdec_dep.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_kimi_k3_sdec_dep_moe.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_kimi_k3_sdec_ep_comm.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_kimi_k3_sdec_hybrid.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_kimi_k3_sdec_wide_moe.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_kimi_k3_symm_multicast_budget.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_recoverssm_state.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_kimi_k3_sdec_dep.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_kimi_k3_sdec_dep_moe.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_kimi_k3_sdec_ep_comm.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_kimi_k3_sdec_hybrid.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_kimi_k3_sdec_wide_moe.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_kimi_k3_symm_multicast_budget.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_recoverssm_state.py` | no retained PR matched this path |
 | `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_attn_res_ahead.py` | [#66532](https://github.com/vllm-project/vllm/pull/66532), [#69669](https://github.com/vllm-project/vllm/pull/69669) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_dep.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030), [#66037](https://github.com/vllm-project/vllm/pull/66037) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_draft_attention.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030), [#67588](https://github.com/vllm-project/vllm/pull/67588) |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_dep.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_draft_attention.py` | [#67588](https://github.com/vllm-project/vllm/pull/67588) |
 | `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_draft_dcp_causal.py` | [#66532](https://github.com/vllm-project/vllm/pull/66532) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_drafter.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_dsa.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030), [#66037](https://github.com/vllm-project/vllm/pull/66037), [#66532](https://github.com/vllm-project/vllm/pull/66532) |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_drafter.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_dsa.py` | [#66532](https://github.com/vllm-project/vllm/pull/66532) |
 | `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_dsa_query_order.py` | [#66532](https://github.com/vllm-project/vllm/pull/66532), [#69998](https://github.com/vllm-project/vllm/pull/69998) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_dsa_sparse.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030), [#66037](https://github.com/vllm-project/vllm/pull/66037), [#66532](https://github.com/vllm-project/vllm/pull/66532), [#69998](https://github.com/vllm-project/vllm/pull/69998) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_ep_layer.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030), [#69998](https://github.com/vllm-project/vllm/pull/69998) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_fp4_indexer.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030), [#66532](https://github.com/vllm-project/vllm/pull/66532), [#69998](https://github.com/vllm-project/vllm/pull/69998) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_kda.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_kda_commit.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_kda_fused.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_kda_recoverssm.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_kda_wide.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030), [#66532](https://github.com/vllm-project/vllm/pull/66532) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_linears.py` | [#66030](https://github.com/vllm-project/vllm/pull/66030) |
-| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_local_topk_cluster.py` | [#66532](https://github.com/vllm-project/vllm/pull/66532), [#69998](https://github.com/vllm-project/vllm/pull/69998) |
-| ... | 271 more files omitted from table; all were used for git tracing. |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_dsa_sparse.py` | [#66532](https://github.com/vllm-project/vllm/pull/66532), [#69998](https://github.com/vllm-project/vllm/pull/69998) |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_ep_layer.py` | [#69998](https://github.com/vllm-project/vllm/pull/69998) |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_fp4_indexer.py` | [#66532](https://github.com/vllm-project/vllm/pull/66532), [#69998](https://github.com/vllm-project/vllm/pull/69998) |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_kda.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_kda_commit.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_kda_fused.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_kda_recoverssm.py` | no retained PR matched this path |
+| `tests/models/kimi_k3/nvidia/specialized_decode/test_specialized_decode_kda_wide.py` | [#66532](https://github.com/vllm-project/vllm/pull/66532) |
+| ... | 282 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [b57e6c4dfb6b](https://github.com/vllm-project/vllm/commit/b57e6c4dfb6b6ecdb7358efb406ebf55f64bd2e9) on 2026-12-08
-- Git-traced PRs: 267
-- Extra PRs preserved from existing docs: 10
-- Total PRs in this document: 277
+- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
+- Git-traced PRs: 69
+- Extra PRs preserved from existing docs: 217
+- Total PRs in this document: 286
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -376,6 +376,15 @@
 | 2026-12-04 | [#65169](https://github.com/vllm-project/vllm/pull/65169) | merged | [Bugfix][Reasoning] kimi_k3: return the reply as content when the think channel is skipped | `vllm/reasoning/kimi_k3_reasoning_parser.py`, `tests/reasoning/test_kimi_k3_reasoning_parser.py`, `vllm/parser/kimi_k3.py` |
 | 2026-12-05 | [#54347](https://github.com/vllm-project/vllm/pull/54347) | merged | [Kimi K3] Support sequence parallelism with pipeline parallelism | `tests/models/kimi_k3/test_sequence_parallel.py`, `vllm/models/kimi_k3/nvidia/model.py` |
 | 2026-12-07 | [#72413](https://github.com/vllm-project/vllm/pull/72413) | merged | [Bugfix][Mamba] Handle unaligned Kimi K3 state rows in Triton gather | `vllm/model_executor/layers/mamba/ops/gather_initial_states.py` |
+| 2026-12-08 | [#71469](https://github.com/vllm-project/vllm/pull/71469) | merged | [Kimi-Linear/K3][XPU] Isolate Kimi implementations from ROCm | `vllm/models/kimi_k3/xpu/linear.py`, `vllm/models/kimi_k3/xpu/model.py`, `vllm/models/kimi_k3/xpu/mtp.py` |
+| 2026-12-08 | [#72794](https://github.com/vllm-project/vllm/pull/72794) | merged | [CI] Fix Kimi Linear generation test hang after CPU thread-pool initialization | `tests/models/language/generation/test_kimi_linear.py` |
+| 2026-12-08 | [#71657](https://github.com/vllm-project/vllm/pull/71657) | merged | [Bugfix][ToolParser] Deduplicate Kimi K3 tool arguments | `tests/tool_use/test_kimi_k3_tool_parser.py`, `vllm/tool_parsers/kimi_k3_tool_parser.py` |
+| 2026-12-09 | [#70723](https://github.com/vllm-project/vllm/pull/70723) | merged | [Kimi K3][Bugfix] Register the MegaMoE layers with EPLB | `tests/models/kimi_k3/test_megamoe_eplb.py`, `vllm/models/kimi_k3/nvidia/model.py` |
+| 2026-12-09 | [#73037](https://github.com/vllm-project/vllm/pull/73037) | merged | [Rust Frontend] Kimi K3: return a skipped think channel's reply as content | `rust/src/parser/src/unified/kimi_k3.rs`, `rust/src/parser/src/unified/kimi_k3/grammar.rs`, `rust/src/chat/tests/grammar_replay/Kimi-K3.txt` |
+| 2026-12-10 | [#71107](https://github.com/vllm-project/vllm/pull/71107) | merged | [Bugfix][Multimodal] Keep Kimi tool images in rendered call order | `tests/models/multimodal/processing/test_kimi_k3.py`, `vllm/renderers/kimi_k3.py` |
+| 2026-12-10 | [#73274](https://github.com/vllm-project/vllm/pull/73274) | merged | [LoRA][Model] Enable LoRA for Kimi K2.5 and K2.6 | `vllm/model_executor/models/kimi_k25.py` |
+| 2026-12-10 | [#73428](https://github.com/vllm-project/vllm/pull/73428) | merged | [Recipe] Kimi-K3.1-Pro: move the GB300 AgentX presets to kimi-k31-cbadf19, align with InferenceX#5466 | `recipes/models/moonshotai/Kimi-K3.1-Pro.yaml` |
+| 2026-12-12 | [#73580](https://github.com/vllm-project/vllm/pull/73580) | merged | [Recipe] Kimi-K3.1-Pro: follow InferenceX#5466's six-point GB300 set | `recipes/models/moonshotai/Kimi-K3.1-Pro.yaml` |
 
 ## Per-PR Diff Audit Cards
 
@@ -9251,6 +9260,297 @@ if state_rows_aligned:
 ```
 
 The gather test now compares exact values for an odd stride and a one-element storage offset, using both present and absent state. The Buildkite Kimi K3 job tracks the shared kernel as an input dependency. The author reports that both cases failed on the baseline, both passed on GB200 after the change, and all 43 gather/scatter tests passed there. The gfx950 variants compiled offline; MI355 runtime validation was pending in the PR. [Reviewed full diff, 105 lines in three files, +34/−6](https://github.com/vllm-project/vllm/pull/72413/files) · [Reported baseline and validation](https://github.com/vllm-project/vllm/pull/72413).
+
+### PR #71469 - [Kimi-Linear/K3][XPU] Isolate Kimi implementations from ROCm
+
+- Link: https://github.com/vllm-project/vllm/pull/71469
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/language/generation/test_kimi_linear.py`, `vllm/models/kimi_k3/__init__.py`, `vllm/models/kimi_k3/xpu/__init__.py`, `vllm/models/kimi_k3/xpu/linear.py`, `vllm/models/kimi_k3/xpu/mla.py` and 9 files; associated commits `6a9800614abc`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +2594/-6, 2637 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/models/kimi_k3/xpu/linear.py` added +1238/-0 (1238 lines); hunks: -0,0 +1,1238; symbols: KimiMLP, __init__, get_input_quant_key, forward, touching `KimiMLP, __init__, get_input_quant_key`; `vllm/models/kimi_k3/xpu/model.py` added +462/-0 (462 lines); hunks: -0,0 +1,462; symbols: KimiK3ForConditionalGeneration, get_placeholder_str, __init__, process_weights_after_loading, touching `KimiK3ForConditionalGeneration, get_placeholder_str, __init__`; `vllm/models/kimi_k3/xpu/mtp.py` added +376/-0 (376 lines); hunks: -0,0 +1,376; symbols: SharedHead, __init__, KimiK3MultiTokenPredictorLayer, forward, touching `SharedHead, __init__, KimiK3MultiTokenPredictorLayer`; `vllm/models/kimi_k3/xpu/ops/attn_res.py` added +217/-0 (217 lines); hunks: -0,0 +1,217; symbols: _attn_res_kernel, attn_res, touching `_attn_res_kernel, attn_res`.
+- Code diff details:
+  - `vllm/models/kimi_k3/xpu/linear.py` added +1238/-0 (1238 lines); hunks: -0,0 +1,1238; symbols: KimiMLP, __init__, get_input_quant_key, forward
+  - `vllm/models/kimi_k3/xpu/model.py` added +462/-0 (462 lines); hunks: -0,0 +1,462; symbols: KimiK3ForConditionalGeneration, get_placeholder_str, __init__, process_weights_after_loading
+  - `vllm/models/kimi_k3/xpu/mtp.py` added +376/-0 (376 lines); hunks: -0,0 +1,376; symbols: SharedHead, __init__, KimiK3MultiTokenPredictorLayer, forward
+  - `vllm/models/kimi_k3/xpu/ops/attn_res.py` added +217/-0 (217 lines); hunks: -0,0 +1,217; symbols: _attn_res_kernel, attn_res
+  - `tests/models/language/generation/test_kimi_linear.py` added +165/-0 (165 lines); hunks: -0,0 +1,165; symbols: _make_tiny_checkpoint, test_kimi_linear_moe_generation
+- Key code excerpts:
+
+```diff
+diff -- vllm/models/kimi_k3/xpu/linear.py
+@@ -0,0 +1,1238 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++from collections.abc import Iterable
++from typing import Any, cast
++import torch
++from torch import nn
+diff -- vllm/models/kimi_k3/xpu/model.py
+@@ -0,0 +1,462 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""Kimi-K3 multimodal model implementation for vLLM."""
++import math
++from collections.abc import Hashable, Iterable
++from typing import TYPE_CHECKING, Any, cast
+diff -- vllm/models/kimi_k3/xpu/mtp.py
+@@ -0,0 +1,376 @@
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/models/kimi_k3/xpu/linear.py` added +1238/-0; `vllm/models/kimi_k3/xpu/model.py` added +462/-0; `vllm/models/kimi_k3/xpu/mtp.py` added +376/-0; `vllm/models/kimi_k3/xpu/ops/attn_res.py` added +217/-0; `vllm/models/kimi_k3/xpu/mla.py` added +122/-0; `vllm/models/kimi_k3/__init__.py` modified +6/-6
+  - tests: `tests/models/language/generation/test_kimi_linear.py` added +165/-0
+- Risk and verification: The selected diff files include tests in `tests/models/language/generation/test_kimi_linear.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #72794 - [CI] Fix Kimi Linear generation test hang after CPU thread-pool initialization
+
+- Link: https://github.com/vllm-project/vllm/pull/72794
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/language/generation/test_kimi_linear.py`; associated commits `a3790f520de4`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +1/-1, 9 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/language/generation/test_kimi_linear.py` modified +1/-1 (2 lines); hunks: -108,7 +108,7 @@ def _make_tiny_checkpoint(model_dir: Path) -> None:; symbols: _make_tiny_checkpoint, test_kimi_linear_moe_generation, touching `_make_tiny_checkpoint, test_kimi_linear_moe_generation`.
+- Code diff details:
+  - `tests/models/language/generation/test_kimi_linear.py` modified +1/-1 (2 lines); hunks: -108,7 +108,7 @@ def _make_tiny_checkpoint(model_dir: Path) -> None:; symbols: _make_tiny_checkpoint, test_kimi_linear_moe_generation
+- Key code excerpts:
+
+```diff
+diff -- tests/models/language/generation/test_kimi_linear.py
+@@ -108,7 +108,7 @@ def _make_tiny_checkpoint(model_dir: Path) -> None:
+-@create_new_process_for_each_test()
++@create_new_process_for_each_test("spawn")
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/language/generation/test_kimi_linear.py` modified +1/-1
+- Risk and verification: The selected diff files include tests in `tests/models/language/generation/test_kimi_linear.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #71657 - [Bugfix][ToolParser] Deduplicate Kimi K3 tool arguments
+
+- Link: https://github.com/vllm-project/vllm/pull/71657
+- Status/date: merged / 2026-12-08
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/tool_parsers/kimi_k3_tool_parser.py`; associated commits `5446a98511cc`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +60/-8, 142 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/tool_use/test_kimi_k3_tool_parser.py` modified +41/-1 (42 lines); hunks: -575,6 +575,44 @@ def test_streaming_stops_at_tools_close(chunk_size):; -593,7 +631,9 @@ def test_chat_stream_processor_streams_kimi_k3_tool_argument...; symbols: test_streaming_stops_at_tools_close, test_duplicate_argument_keys_keep_first_value, test_unclosed_duplicate_argument_keeps_json_valid, test_chat_stream_processor_streams_kimi_k3_tool_arguments, touching `test_streaming_stops_at_tools_close, test_duplicate_argument_keys_keep_first_value, test_unclosed_duplicate_argument_keeps_json_valid`; `vllm/tool_parsers/kimi_k3_tool_parser.py` modified +19/-7 (26 lines); hunks: -33,7 +33,7; -79,6 +79,8 @@ class _StreamingCall:; symbols: _StreamingCall, KimiK3ToolParser, _decode_call, _stream_tool_calls, touching `_StreamingCall, KimiK3ToolParser, _decode_call`.
+- Code diff details:
+  - `tests/tool_use/test_kimi_k3_tool_parser.py` modified +41/-1 (42 lines); hunks: -575,6 +575,44 @@ def test_streaming_stops_at_tools_close(chunk_size):; -593,7 +631,9 @@ def test_chat_stream_processor_streams_kimi_k3_tool_argument...; symbols: test_streaming_stops_at_tools_close, test_duplicate_argument_keys_keep_first_value, test_unclosed_duplicate_argument_keeps_json_valid, test_chat_stream_processor_streams_kimi_k3_tool_arguments
+  - `vllm/tool_parsers/kimi_k3_tool_parser.py` modified +19/-7 (26 lines); hunks: -33,7 +33,7; -79,6 +79,8 @@ class _StreamingCall:; symbols: _StreamingCall, KimiK3ToolParser, _decode_call, _stream_tool_calls
+- Key code excerpts:
+
+```diff
+diff -- tests/tool_use/test_kimi_k3_tool_parser.py
+@@ -575,6 +575,44 @@ def test_streaming_stops_at_tools_close(chunk_size):
++@pytest.mark.parametrize("chunk_size", [1, 7, 4096])
++def test_duplicate_argument_keys_keep_first_value(chunk_size):
++    output = _tools(
++        _call(
++            "calc",
++            1,
+diff -- vllm/tool_parsers/kimi_k3_tool_parser.py
+@@ -33,7 +33,7 @@
+-from dataclasses import dataclass
++from dataclasses import dataclass, field
+@@ -79,6 +79,8 @@ class _StreamingCall:
++    seen_keys: set[str] = field(default_factory=set)
++    skip_arg: bool = False
+@@ -251,6 +253,9 @@ def _decode_call(self, attrs: str, body: str) -> ToolCall | None:
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/tool_use/test_kimi_k3_tool_parser.py` modified +41/-1
+  - runtime: `vllm/tool_parsers/kimi_k3_tool_parser.py` modified +19/-7
+- Risk and verification: The selected diff files include tests in `tests/tool_use/test_kimi_k3_tool_parser.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #70723 - [Kimi K3][Bugfix] Register the MegaMoE layers with EPLB
+
+- Link: https://github.com/vllm-project/vllm/pull/70723
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/kimi_k3/test_megamoe_eplb.py`, `vllm/models/kimi_k3/nvidia/model.py`; associated commits `3016170b0916`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +253/-8, 334 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/kimi_k3/test_megamoe_eplb.py` added +144/-0 (144 lines); hunks: -0,0 +1,144; symbols: parallel_config, test_mega_moe_expert_counts, test_mega_moe_expert_counts_rejects_an_indivisible_layout, FakeMegaMoEExperts, touching `parallel_config, test_mega_moe_expert_counts, test_mega_moe_expert_counts_rejects_an_indivisible_layout`; `vllm/models/kimi_k3/nvidia/model.py` modified +109/-8 (117 lines); hunks: -10,7 +10,7; -388,6 +388,33 @@ def make_kimi_k3_mega_moe_expert_params_mapping(; symbols: make_kimi_k3_mega_moe_expert_params_mapping, mega_moe_expert_counts, KimiMoE, __init__, touching `make_kimi_k3_mega_moe_expert_params_mapping, mega_moe_expert_counts, KimiMoE`.
+- Code diff details:
+  - `tests/models/kimi_k3/test_megamoe_eplb.py` added +144/-0 (144 lines); hunks: -0,0 +1,144; symbols: parallel_config, test_mega_moe_expert_counts, test_mega_moe_expert_counts_rejects_an_indivisible_layout, FakeMegaMoEExperts
+  - `vllm/models/kimi_k3/nvidia/model.py` modified +109/-8 (117 lines); hunks: -10,7 +10,7; -388,6 +388,33 @@ def make_kimi_k3_mega_moe_expert_params_mapping(; symbols: make_kimi_k3_mega_moe_expert_params_mapping, mega_moe_expert_counts, KimiMoE, __init__
+- Key code excerpts:
+
+```diff
+diff -- tests/models/kimi_k3/test_megamoe_eplb.py
+@@ -0,0 +1,144 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""Kimi K3 reports its MegaMoE layers to EPLB only with `--enable-eplb`."""
++from types import SimpleNamespace
++import pytest
++from torch import nn
+diff -- vllm/models/kimi_k3/nvidia/model.py
+@@ -10,7 +10,7 @@
+-from vllm.config import VllmConfig
++from vllm.config import ParallelConfig, VllmConfig
+@@ -388,6 +388,33 @@ def make_kimi_k3_mega_moe_expert_params_mapping(
++def mega_moe_expert_counts(
++    num_experts: int,
++    ep_size: int,
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/kimi_k3/test_megamoe_eplb.py` added +144/-0
+  - runtime: `vllm/models/kimi_k3/nvidia/model.py` modified +109/-8
+- Risk and verification: The selected diff files include tests in `tests/models/kimi_k3/test_megamoe_eplb.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #73037 - [Rust Frontend] Kimi K3: return a skipped think channel's reply as content
+
+- Link: https://github.com/vllm-project/vllm/pull/73037
+- Status/date: merged / 2026-12-09
+- Trace source: `git log --name-only -- <model-files>` found it through `rust/src/chat/tests/grammar_replay/Kimi-K3.json`, `rust/src/chat/tests/grammar_replay/Kimi-K3.txt`, `rust/src/parser/src/unified/kimi_k3.rs`, `rust/src/parser/src/unified/kimi_k3/grammar.rs`; associated commits `0e8d6e6b390e`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +148/-34, 440 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `rust/src/parser/src/unified/kimi_k3.rs` modified +114/-9 (123 lines); hunks: -217,7 +217,12 @@ enum KimiK3Mode {; -310,7 +315,9 @@ impl KimiK3UnifiedParser {; `rust/src/parser/src/unified/kimi_k3/grammar.rs` modified +24/-20 (44 lines); hunks: -70,7 +70,7 @@ pub(super) fn build_output_grammar(; -155,13 +155,13 @@ fn response_content(answer: Option ) -> Format {; `rust/src/chat/tests/grammar_replay/Kimi-K3.txt` modified +5/-5 (10 lines); hunks: -1,6 +1,6; -47,7 +47,7 @@ sequence; `rust/src/chat/tests/grammar_replay/Kimi-K3.json` modified +5/-0 (5 lines); hunks: -16,6 +16,7; -448,6 +449,7.
+- Code diff details:
+  - `rust/src/parser/src/unified/kimi_k3.rs` modified +114/-9 (123 lines); hunks: -217,7 +217,12 @@ enum KimiK3Mode {; -310,7 +315,9 @@ impl KimiK3UnifiedParser {
+  - `rust/src/parser/src/unified/kimi_k3/grammar.rs` modified +24/-20 (44 lines); hunks: -70,7 +70,7 @@ pub(super) fn build_output_grammar(; -155,13 +155,13 @@ fn response_content(answer: Option ) -> Format {
+  - `rust/src/chat/tests/grammar_replay/Kimi-K3.txt` modified +5/-5 (10 lines); hunks: -1,6 +1,6; -47,7 +47,7 @@ sequence
+  - `rust/src/chat/tests/grammar_replay/Kimi-K3.json` modified +5/-0 (5 lines); hunks: -16,6 +16,7; -448,6 +449,7
+- Key code excerpts:
+
+```diff
+diff -- rust/src/parser/src/unified/kimi_k3.rs
+@@ -217,7 +217,12 @@ enum KimiK3Mode {
+-    PrefilledReasoning,
++    PrefilledReasoning {
++        /// The reasoning emitted so far in this channel. A `response` close
++        /// here means the model skipped the channel and this text was its
++        /// reply.
++        reasoning: String,
+diff -- rust/src/parser/src/unified/kimi_k3/grammar.rs
+@@ -70,7 +70,7 @@ pub(super) fn build_output_grammar(
+-        KimiK3Mode::PrefilledReasoning => vec![think_body(), after_reasoning(calls, answer)],
++        KimiK3Mode::PrefilledReasoning { .. } => vec![think_body(), after_reasoning(calls, answer)],
+@@ -155,13 +155,13 @@ fn response_content(answer: Option<&Format>) -> Format {
+-/// The parser also ends this channel at a `response` open, so keep that marker
+-/// out of the text: the `think` close stays the only boundary the grammar and
+-/// the parser agree on.
+diff -- rust/src/chat/tests/grammar_replay/Kimi-K3.txt
+@@ -1,6 +1,6 @@
+```
+
+- Extracted files (not manually reviewed):
+  - other: `rust/src/parser/src/unified/kimi_k3.rs` modified +114/-9; `rust/src/parser/src/unified/kimi_k3/grammar.rs` modified +24/-20
+  - tests: `rust/src/chat/tests/grammar_replay/Kimi-K3.txt` modified +5/-5; `rust/src/chat/tests/grammar_replay/Kimi-K3.json` modified +5/-0
+- Risk and verification: The selected diff files include tests in `rust/src/chat/tests/grammar_replay/Kimi-K3.txt`, `rust/src/chat/tests/grammar_replay/Kimi-K3.json`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #71107 - [Bugfix][Multimodal] Keep Kimi tool images in rendered call order
+
+- Link: https://github.com/vllm-project/vllm/pull/71107
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/processing/test_kimi_k3.py`, `vllm/renderers/kimi_k3.py`; associated commits `7ef549b974cb`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +90/-33, 233 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `tests/models/multimodal/processing/test_kimi_k3.py` modified +44/-0 (44 lines); hunks: -186,6 +186,50 @@ def _two_image_config() -> VllmConfig:; symbols: _two_image_config, test_parallel_tool_result_images_follow_call_order, _render_chat, touching `_two_image_config, test_parallel_tool_result_images_follow_call_order, _render_chat`; `vllm/renderers/kimi_k3.py` modified +46/-33 (79 lines); hunks: -91,11 +91,12 @@ def _k3_text_parts(content: list[Any]) -> list[dict[str, str...; -118,25 +119,32 @@ def _keep_k3_content_parts(; symbols: _k3_text_parts, _keep_k3_content_parts, _prepare_k3_conversation, _normalize_k3_tool_messages, touching `_k3_text_parts, _keep_k3_content_parts, _prepare_k3_conversation`.
+- Code diff details:
+  - `tests/models/multimodal/processing/test_kimi_k3.py` modified +44/-0 (44 lines); hunks: -186,6 +186,50 @@ def _two_image_config() -> VllmConfig:; symbols: _two_image_config, test_parallel_tool_result_images_follow_call_order, _render_chat
+  - `vllm/renderers/kimi_k3.py` modified +46/-33 (79 lines); hunks: -91,11 +91,12 @@ def _k3_text_parts(content: list[Any]) -> list[dict[str, str...; -118,25 +119,32 @@ def _keep_k3_content_parts(; symbols: _k3_text_parts, _keep_k3_content_parts, _prepare_k3_conversation, _normalize_k3_tool_messages
+- Key code excerpts:
+
+```diff
+diff -- tests/models/multimodal/processing/test_kimi_k3.py
+@@ -186,6 +186,50 @@ def _two_image_config() -> VllmConfig:
++@pytest.mark.asyncio
++@pytest.mark.parametrize("use_async", [False, True])
++async def test_parallel_tool_result_images_follow_call_order(use_async):
++    calls = [
++        {"type": "function", "id": name, "function": {"name": name, "arguments": "{}"}}
++        for name in ("first", "second")
+diff -- vllm/renderers/kimi_k3.py
+@@ -91,11 +91,12 @@ def _k3_text_parts(content: list[Any]) -> list[dict[str, str]] | None:
+-def _keep_k3_content_parts(
++def _prepare_k3_conversation(
++    tool_attrs: dict[int, tuple[str, int]],
+-    """Pass message content to K3's encoder as part lists.
++    """Restore K3's content parts and add the encoder's private tool attributes.
+@@ -118,25 +119,32 @@ def _keep_k3_content_parts(
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `tests/models/multimodal/processing/test_kimi_k3.py` modified +44/-0
+  - runtime: `vllm/renderers/kimi_k3.py` modified +46/-33
+- Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_kimi_k3.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #73274 - [LoRA][Model] Enable LoRA for Kimi K2.5 and K2.6
+
+- Link: https://github.com/vllm-project/vllm/pull/73274
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/kimi_k25.py`; associated commits `124981bc1ae4`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +7/-1, 43 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `vllm/model_executor/models/kimi_k25.py` modified +6/-0 (6 lines); hunks: -28,6 +28,7; -45,6 +46,7; symbols: get_replacement, KimiK25ForConditionalGeneration, compute_logits, get_mm_mapping, touching `get_replacement, KimiK25ForConditionalGeneration, compute_logits`.
+- Code diff details:
+  - `vllm/model_executor/models/kimi_k25.py` modified +6/-0 (6 lines); hunks: -28,6 +28,7; -45,6 +46,7; symbols: get_replacement, KimiK25ForConditionalGeneration, compute_logits, get_mm_mapping
+- Key code excerpts:
+
+```diff
+diff -- vllm/model_executor/models/kimi_k25.py
+@@ -28,6 +28,7 @@
++    SupportsLoRA,
+@@ -45,6 +46,7 @@
++from vllm.model_executor.models.module_mapping import MultiModelKeys
+@@ -293,6 +295,7 @@ def get_replacement(item_idx: int):
++    SupportsLoRA,
+@@ -472,6 +475,9 @@ def compute_logits(self, hidden_states: torch.Tensor, **kwargs) -> torch.Tensor:
+```
+
+- Extracted files (not manually reviewed):
+  - runtime: `vllm/model_executor/models/kimi_k25.py` modified +6/-0
+- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/kimi_k25.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #73428 - [Recipe] Kimi-K3.1-Pro: move the GB300 AgentX presets to kimi-k31-cbadf19, align with InferenceX#5466
+
+- Link: https://github.com/vllm-project/vllm/pull/73428
+- Status/date: merged / 2026-12-10
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/moonshotai/Kimi-K3.1-Pro.yaml`; associated commits `400090cbf663`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +351/-414, 0 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `recipes/models/moonshotai/Kimi-K3.1-Pro.yaml` modified +351/-414 (765 lines).
+- Code diff details:
+  - `recipes/models/moonshotai/Kimi-K3.1-Pro.yaml` modified +351/-414 (765 lines)
+- Key code excerpts:
+
+```diff
+No textual patch was returned by GitHub for the selected changed files.
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `recipes/models/moonshotai/Kimi-K3.1-Pro.yaml` modified +351/-414
+- Risk and verification: The matched documentation or recipe is in `recipes/models/moonshotai/Kimi-K3.1-Pro.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #73580 - [Recipe] Kimi-K3.1-Pro: follow InferenceX#5466's six-point GB300 set
+
+- Link: https://github.com/vllm-project/vllm/pull/73580
+- Status/date: merged / 2026-12-12
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/moonshotai/Kimi-K3.1-Pro.yaml`; associated commits `9514440d4bf4`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +27/-41, 152 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `recipes/models/moonshotai/Kimi-K3.1-Pro.yaml` modified +27/-41 (68 lines); hunks: -1966,8 +1966,8 @@ presets:; -2116,17 +2116,9 @@ presets:.
+- Code diff details:
+  - `recipes/models/moonshotai/Kimi-K3.1-Pro.yaml` modified +27/-41 (68 lines); hunks: -1966,8 +1966,8 @@ presets:; -2116,17 +2116,9 @@ presets:
+- Key code excerpts:
+
+```diff
+diff -- recipes/models/moonshotai/Kimi-K3.1-Pro.yaml
+@@ -1966,8 +1966,8 @@ presets:
+-    description: "Concurrency 36 and 46 on 48 GPUs: one TP8 + DCP8 prefill worker with EP8 on MegaMoE and five TP8 + DCP8 decode workers on the low-latency decode backend, two GB3
+-    source: { label: "InferenceX #5466", href: "https://github.com/SemiAnalysisAI/InferenceX/pull/5466", key: "kimik3.1-fp4-gb300-dynamo-vllm-agentic-dspark-mooncake-dcp8-disagg",
++    description: "Concurrency 46 on 48 GPUs: one TP8 + DCP8 prefill worker with EP8 on MegaMoE and five TP8 + DCP8 decode workers on the low-latency decode backend, two GB300 tray
++    source: { label: "InferenceX #5466", href: "https://github.com/SemiAnalysisAI/InferenceX/pull/5466", key: "kimik3.1-fp4-gb300-dynamo-vllm-agentic-dspark-mooncake-dcp8-disagg",
+@@ -2116,17 +2116,9 @@ presets:
+-      c36:
+```
+
+- Extracted files (not manually reviewed):
+  - docs: `recipes/models/moonshotai/Kimi-K3.1-Pro.yaml` modified +27/-41
+- Risk and verification: The matched documentation or recipe is in `recipes/models/moonshotai/Kimi-K3.1-Pro.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
 ## Gap-Closure Notes
 

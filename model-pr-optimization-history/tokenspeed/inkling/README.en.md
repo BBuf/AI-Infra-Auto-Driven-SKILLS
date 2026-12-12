@@ -28,7 +28,7 @@
 | `test/agentic_benchmark/inkling/tokenspeed/collect_outputs.py` | no retained PR matched this path |
 | `test/agentic_benchmark/inkling/tokenspeed/configs/attn_tp4_moe_ep4.sh` | no retained PR matched this path |
 | `test/agentic_benchmark/inkling/tokenspeed/configs/attn_tp4_moe_tp4.sh` | no retained PR matched this path |
-| `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` | [#1150](https://github.com/lightseekorg/tokenspeed/pull/1150), [#1960](https://github.com/lightseekorg/tokenspeed/pull/1960), [#2232](https://github.com/lightseekorg/tokenspeed/pull/2232) |
+| `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` | [#1150](https://github.com/lightseekorg/tokenspeed/pull/1150), [#1960](https://github.com/lightseekorg/tokenspeed/pull/1960), [#2232](https://github.com/lightseekorg/tokenspeed/pull/2232), [#4552](https://github.com/lightseekorg/tokenspeed/pull/4552) |
 | `test/ci/eval/inkling-nvfp4-mtp-evalscope-aime25.yaml` | [#1150](https://github.com/lightseekorg/tokenspeed/pull/1150), [#2665](https://github.com/lightseekorg/tokenspeed/pull/2665) |
 | `test/runtime/layers/test_inkling2_moe.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3398](https://github.com/lightseekorg/tokenspeed/pull/3398) |
 | `test/runtime/models/inkling_fixtures.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827) |
@@ -86,10 +86,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [8573652c428e](https://github.com/lightseekorg/tokenspeed/commit/8573652c428e41d8c5c735fe502534092c20108c) on 2026-12-08
-- Git-traced PRs: 17
+- Git timeline checked through [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c) on 2026-12-12
+- Git-traced PRs: 18
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 17
+- Total PRs in this document: 18
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -114,6 +114,7 @@
 | 2026-11-13 | [#3398](https://github.com/lightseekorg/tokenspeed/pull/3398) | merged | fix(inkling2): minor fixes | `test/runtime/models/test_inkling2_config.py`, `python/tokenspeed/runtime/models/inkling2.py`, `python/tokenspeed/runtime/configs/inkling2.py` |
 | 2026-11-21 | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) | merged | feat(model): day 0 support for Inkling 2 Mini | `test/runtime/models/test_inkling2_loop.py`, `python/tokenspeed/runtime/models/inkling2_monokernel.py`, `python/tokenspeed/runtime/models/inkling2.py` |
 | 2026-11-24 | [#3714](https://github.com/lightseekorg/tokenspeed/pull/3714) | merged | fix(inkling2): guard Iris imports on Ascend | `python/tokenspeed/runtime/models/inkling2_monokernel.py` |
+| 2026-12-11 | [#4552](https://github.com/lightseekorg/tokenspeed/pull/4552) | merged | ci(amd): disable the post-submit Inkling AIME25 eval on MI350 | `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` |
 
 ## Per-PR Diff Audit Cards
 
@@ -731,6 +732,29 @@ diff -- python/tokenspeed/runtime/models/inkling2_monokernel.py
 - Extracted files (not manually reviewed):
   - runtime: `python/tokenspeed/runtime/models/inkling2_monokernel.py` modified +11/-6
 - Risk and verification: Runtime changes concentrate in `python/tokenspeed/runtime/models/inkling2_monokernel.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #4552 - ci(amd): disable the post-submit Inkling AIME25 eval on MI350
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4552
+- Status/date: merged / 2026-12-11
+- Trace source: `git log --name-only -- <model-files>` found it through `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml`; associated commits `0a35bfd17ef0`
+- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +1/-1, 10 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
+- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
+- Key implementation inventory (machine-extracted): `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` modified +1/-1 (2 lines); hunks: -2,8 +2,8 @@ api_version: ci.tokenspeed.io/v1.
+- Code diff details:
+  - `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` modified +1/-1 (2 lines); hunks: -2,8 +2,8 @@ api_version: ci.tokenspeed.io/v1
+- Key code excerpts:
+
+```diff
+diff -- test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml
+@@ -2,8 +2,8 @@ api_version: ci.tokenspeed.io/v1
++# Manual only for now: post-submit runs on MI350 are disabled.
+-  - post-submit
+```
+
+- Extracted files (not manually reviewed):
+  - tests: `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` modified +1/-1
+- Risk and verification: The selected diff files include tests in `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ## Gap-Closure Notes
 
