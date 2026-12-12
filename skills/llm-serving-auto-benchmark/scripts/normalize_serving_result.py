@@ -146,6 +146,8 @@ def normalize(
                 continue
         metrics[dest] = value
     row = dict(metadata, metrics=metrics, benchmark_client=client)
+    # A metadata template can originate from a different client or trial.
+    row.pop("sglang_itl_inputs", None)
     if completed:
         add_spec_decode(row, raw, client)
     if client == "sglang" and any(key.endswith("_itl_ms") for key in metrics):
