@@ -47,3 +47,9 @@
 安装排版依赖后，可在技能目录执行 `python3 -m unittest discover -s tests`，用虚构材料复查日期筛选、来源绑定与 PDF 导出。
 
 需要 Python 3.10+、ReportLab 和涵盖草稿字形的中文 TrueType 字体。示例从技能目录运行，路径替换为本次工作目录里的新文件。需要时用 `python3 -m pip install reportlab` 安装排版依赖。在字体不能自动识别的环境下传入 `--font /path/to/font.ttf`。优先使用用户已有的 Unicode 字体。PDF 生成后可用 Poppler 的 `pdftotext -layout report.pdf -` 检查文字，`pdftoppm -png -scale-to 900 report.pdf page` 检查版面。用 PDF 阅读器或 pypdf 核对链接注释。不得将原始记录、证据编号、昵称或头像加入 PDF 元数据、书签、链接提示和附件。
+
+## 怎样判断回复的上下文足够
+
+如有 `capture.group` 或 `capture.rowsDigest`，筛选前会核对群名和完整消息数组摘要。归档发生过编辑时，从同一来源重新导出并重新核对，不要删除摘要让检查通过。无采集元数据的手工输入仍可使用，无法据此证明采集完整。
+
+`context_rows` 统计实际引入的较早消息，多个回复引用同一条时只计一次。`unavailable_replies` 按当天的回复次数统计缺少父消息、父消息未定日期、父消息来自后一天或之后、引用自身四种情况。比如“刚才那个方案复测通过了”缺少原问题，就不能认定具体方案已通过。必要时在摘要里说明证据缺口，避免补写缺失结论。隐私词和排除链接必须各自提供字符串数组。

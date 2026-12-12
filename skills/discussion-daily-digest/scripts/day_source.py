@@ -1,6 +1,7 @@
 """Select a local discussion day and check an editorial draft against that evidence."""
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -50,15 +51,42 @@ def select(source, day, group):
     if not isinstance(rows, list):
         raise ValueError("Input must contain a rows array.")
     archive_group = source.get("group")
+    if not all(isinstance(row, dict) for row in rows):
+        raise ValueError("Every archive row must be an object.")
+    if "capture" in source:
+        capture = source["capture"]
+        if (
+            not isinstance(capture, dict)
+            or capture.get("group", archive_group) != archive_group
+        ):
+            raise ValueError("Capture and archive groups disagree.")
+        if "rowsDigest" in capture:
+            # Match the archive producer while keeping this skill standalone.
+            encoded = json.dumps(
+                rows, ensure_ascii=False, sort_keys=True, separators=(",", ":")
+            )
+            if (
+                hashlib.sha256(encoded.encode("utf-8")).hexdigest()
+                != capture["rowsDigest"]
+            ):
+                raise ValueError("Archived rows do not match the capture digest.")
+    for field in ("private_terms", "reader_excluded_links"):
+        values = source.get(field, [])
+        if not isinstance(values, list) or not all(
+            isinstance(v, str) and v.strip() for v in values
+        ):
+            raise ValueError(f"{field} must be an array of nonempty strings.")
     if any(r.get("group") not in (None, archive_group) for r in rows):
         raise ValueError("Input has rows with inconsistent source groups.")
     by_id = {}
     today = []
     undated = 0
     for i, row in enumerate(rows):
+        if row.get("reply_to") is not None and not isinstance(row["reply_to"], str):
+            raise ValueError("Reply identifiers must be strings.")
         rid = row.get("id")
-        if rid:
-            if not isinstance(rid, str) or rid in by_id:
+        if rid is not None:
+            if not isinstance(rid, str) or not rid.strip() or rid in by_id:
                 raise ValueError("Source IDs must be unique strings.")
             by_id[rid] = i
         if not row.get("date"):
@@ -68,9 +96,21 @@ def select(source, day, group):
 
     # Load an earlier parent only when a selected row actually replies to it.
     contexts = set()
+    unavailable = {"missing": 0, "undated": 0, "later_day": 0, "self": 0}
     for i in today:
-        j = by_id.get(rows[i].get("reply_to"))
-        if j is not None and rows[j].get("date") and rows[j]["date"] < day:
+        parent = rows[i].get("reply_to")
+        if not parent:
+            continue
+        j = by_id.get(parent)
+        if j is None:
+            unavailable["missing"] += 1
+        elif j == i:
+            unavailable["self"] += 1
+        elif not rows[j].get("date"):
+            unavailable["undated"] += 1
+        elif rows[j]["date"] > day:
+            unavailable["later_day"] += 1
+        elif rows[j]["date"] < day:
             contexts.add(j)
     indices = sorted(set(today) | contexts)
     labels = {i: f"r{n:04d}" for n, i in enumerate(indices, 1)}
@@ -95,12 +135,14 @@ def select(source, day, group):
             if r.get(k):
                 item[k] = r[k]
         j = by_id.get(r.get("reply_to"))
-        if j in labels:
+        if j in labels and j != i:
             item["reply_to"] = labels[j]
         items.append(item)
     return {
         "date": day,
         "day_rows": len(today),
+        "context_rows": len(contexts),
+        "unavailable_replies": unavailable,
         "undated_rows": undated,
         "items": items,
         "private_terms": sorted(
@@ -229,7 +271,9 @@ def main():
         result = select(read(args.source), args.day, args.group)
         write_new(args.out, result)
         print(
-            f"Selected {result['day_rows']} same-day records. Undated in source: {result['undated_rows']}."
+            f"Selected {result['day_rows']} same-day records and {result['context_rows']} prior rows. "
+            f"Undated in source: {result['undated_rows']}. "
+            f"Unresolved replies: {sum(result['unavailable_replies'].values())}."
         )
     else:
         count = check(read(args.day_input), read(args.draft))
