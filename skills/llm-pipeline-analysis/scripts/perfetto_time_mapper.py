@@ -20,6 +20,7 @@ import sys
 from model_profiles import (
     get_profile,
     infer_profile,
+    kernel_coverage,
     last_kernel_end,
     layer_label,
     normalize_compress_ratios,
@@ -159,7 +160,7 @@ def main():
         print(f"\nForward Pass #{p} — Perfetto 相对时间:")
         print(
             f"{'L':>3s} {'c_r':>4s} {'Perfetto Start':>15s} {'Perfetto End':>13s} "
-            f"{'Wall(ms)':>9s} {'SumDur(ms)':>10s} {'Note'}"
+            f"{'Wall(ms)':>9s} {'SumDur(ms)':>10s} {'Union(ms)':>10s} {'Gap(ms)':>9s} {'Extra(ms)':>10s} {'Note'}"
         )
         print("-" * 75)
 
@@ -170,7 +171,9 @@ def main():
                 break
 
             first_k = gpu[anchor_indices[b1]]
-            end_us = last_kernel_end(gpu[anchor_indices[b1] : anchor_indices[b2_end]])
+            selected = gpu[anchor_indices[b1] : anchor_indices[b2_end]]
+            end_us = last_kernel_end(selected)
+            union, gap, extra = kernel_coverage(selected)
 
             start_s = (first_k.get("ts", 0) - trace_start) / 1e6
             end_s = (end_us - trace_start) / 1e6
@@ -193,7 +196,8 @@ def main():
 
             print(
                 f"  {layer_id:>2d}  {cr:>3d}  {start_s:>13.6f}s  {end_s:>11.6f}s  "
-                f"{wall_ms:>8.2f}  {sum_ms:>9.2f}  {note}"
+                f"{wall_ms:>8.2f}  {sum_ms:>9.2f}  "
+                f"{union/1000:>9.2f}  {gap/1000:>8.2f}  {extra/1000:>9.2f}  {note}"
             )
 
     print(f"\n提示: 在 Perfetto UI 中拖到对应时间范围即可查看")
