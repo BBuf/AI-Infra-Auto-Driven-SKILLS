@@ -8,14 +8,14 @@ concrete CLI in the target container with `--help` before a long run.
 
 | Framework | Server | Benchmark | Notes |
 | --- | --- | --- | --- |
-| SGLang | `sglang serve` or `python -m sglang.launch_server` | `python -m sglang.benchmark.serving` | Current public cookbooks emit `sglang serve`. `launch_server` remains accepted. Use `benchmark.serving` for direct native or OpenAI-compatible endpoint checks. |
+| SGLang | `sglang serve` or `python -m sglang.launch_server` | `python -m sglang.benchmark.server_traffic` | Current public cookbooks emit `sglang serve`. `launch_server` remains accepted. Use `benchmark.server_traffic` for direct native or OpenAI-compatible endpoint checks. |
 | vLLM | `vllm serve` | `vllm bench sweep serve` or `vllm bench serve` | Prefer `bench sweep serve` when sweeping server and benchmark parameter JSON files. |
 | TensorRT-LLM | `trtllm-serve serve <model>` | TensorRT-LLM serving benchmark client or a common OpenAI-compatible client | This skill does not cover engine-backed serving or non-PyTorch server backends. |
 | TokenSpeed | `tokenspeed serve` | `vllm bench serve --backend openai-chat` or a common OpenAI-compatible client | Use as a first-class baseline for agentic workloads. Some images may also expose the binary as `ts`; record the actual command. |
 
 Common source docs:
 
-- SGLang bench serving: <https://docs.sglang.io/docs/developer_guide/bench_serving>
+- [SGLang server traffic guide](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/docs/docs/developer_guide/server_traffic.mdx)
 - vLLM benchmark sweeps: <https://docs.vllm.ai/en/latest/benchmarking/sweeps/>
 - vLLM `bench sweep serve`: <https://docs.vllm.ai/en/latest/cli/bench/sweep/serve.html>
 - TensorRT-LLM `trtllm-serve`: <https://nvidia.github.io/TensorRT-LLM/commands/trtllm-serve/trtllm-serve.html>
@@ -32,7 +32,7 @@ python -m sglang.launch_server \
   --tp-size <tp> \
   --port 30000
 
-python -m sglang.benchmark.serving \
+python -m sglang.benchmark.server_traffic \
   --backend sglang-oai \
   --host 127.0.0.1 \
   --port 30000 \
@@ -169,8 +169,28 @@ not treat source presence as benchmark validation.
 
 ## Serving CLI compatibility
 
-SGLang main ships `python -m sglang.benchmark.serving`. Capture
-`sglang serve --help` and client help from the deployed image. For CUDA graph
+Check `python -m sglang.benchmark.server_traffic --help` in the image running
+the **client**. On the [inspected revision](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/benchmark/serving.py#L1-L21),
+`sglang.benchmark.serving` is a compatibility shim. Older images may only
+provide the previous module. Use its help if the new module is absent and
+record the actual invocation. Investigate other import failures before running.
+Capture `sglang serve --help` from the server image separately.
+
+Check [backend routing](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/benchmark/traffic_requests.py#L975-L1000)
+and [metric construction](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/benchmark/traffic_metrics.py#L102-L134)
+when comparing speculative decoding. This client adjusts intervals when
+`accept_length > 0` and the backend is `sglang-oai` or `sglang-oai-chat`.
+It divides an interval by the token count of its text chunk and adds one sample
+per token. The native `sglang` backend keeps the original intervals.
+
+For example, feed the metric function two intervals of 30 and 10 ms and
+chunks of three tokens and one token. The raw median is 20 ms. With an
+acceptance length of 2 on the OpenAI-compatible SGLang backends the four
+samples are each 10 ms. For a five-token response in 50 ms with a 10 ms TTFT,
+TPOT stays 10 ms in both cases. This is a synthetic calculation. The change
+in median alone does not establish faster decoding.
+
+For CUDA graph
 controls the December 6 parser accepts `full`, `breakable` and `disabled`
 and rejects `tc_piecewise`. Confirm backend support for the phase and model.
 An eager smoke run uses `--disable-decode-cuda-graph --disable-prefill-cuda-graph`.
