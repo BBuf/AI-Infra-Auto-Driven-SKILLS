@@ -822,6 +822,22 @@ def trace_time_bounds(events):
     return start, end
 
 
+def kernel_coverage(kernels):
+    """Union, uncovered span and redundant duration (us) for start-sorted kernels."""
+    if not kernels:
+        return 0, 0, 0
+    start = end = kernels[0]["ts"]
+    union = total = 0
+    for event in kernels:
+        ts = event["ts"]
+        duration = event.get("dur", 0)
+        stop = ts + duration
+        union += max(0, stop - max(end, ts))
+        total += duration
+        end = max(end, stop)
+    return union, max(0, (end - start) - union), max(0, total - union)
+
+
 def last_kernel_end(kernels):
     """A kernel that starts first on a different stream can finish last."""
     return max(k["ts"] + k.get("dur", 0) for k in kernels)

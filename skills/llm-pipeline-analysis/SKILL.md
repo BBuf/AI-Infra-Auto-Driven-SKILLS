@@ -380,3 +380,16 @@ Include:
    - Optional JSON export (`--format json`)
 8. **Perfetto UI time ranges** when requested
 9. **One-line summary**: bottleneck layer type and likely next target
+
+### Read overlap and gaps together
+
+In the per-layer tables, use the full span from the first start to the last end.
+For four kernels at [0,10), [1,4), [8,12) and [15,18) ms the span is 18 ms,
+the summed durations are 20 ms and the interval union is 15 ms. That leaves a
+3 ms gap and 5 ms of extra summed duration. Subtracting wall time from the
+sum alone hides the gap. Three kernels active for the same millisecond contribute
+two extra milliseconds. This measures overlap with multiplicity. It does not measure wasted work.
+
+A gap means no **selected layer kernel** covers that time. Check other streams,
+copies, adjacent layers and CPU launches in Perfetto before attributing device idle
+time or estimating a speedup. Layer spans may overlap across anchor boundaries.

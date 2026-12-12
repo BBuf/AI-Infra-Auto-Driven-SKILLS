@@ -29,6 +29,7 @@ from model_profiles import (
     choose_anchor,
     get_profile,
     infer_profile,
+    kernel_coverage,
     last_kernel_end,
     layer_label,
     normalize_compress_ratios,
@@ -154,9 +155,11 @@ def get_layer_info(
 
     # Wall-clock time
     first_k = gpu_kernels[anchor_indices[layer_blocks[0]]]
-    end_us = last_kernel_end(
-        gpu_kernels[anchor_indices[layer_blocks[0]] : anchor_indices[next_layer_start]]
-    )
+    selected = gpu_kernels[
+        anchor_indices[layer_blocks[0]] : anchor_indices[next_layer_start]
+    ]
+    end_us = last_kernel_end(selected)
+    info["union_us"], info["gap_us"], info["extra_us"] = kernel_coverage(selected)
     info["wall_start_us"] = first_k.get("ts", 0)
     info["wall_end_us"] = end_us
     info["wall_us"] = info["wall_end_us"] - info["wall_start_us"]
@@ -303,7 +306,7 @@ def print_layer_detail(
     print(f"  Forward Pass #{fwd_pass} — Per-Layer Detail")
     print(f"{'=':>100s}")
     print(
-        f"\n{'L':>3s} {'c_r':>4s} {'Type':<12s} {'Wall(ms)':>9s} {'SumDur(ms)':>10s} "
+        f"\n{'L':>3s} {'c_r':>4s} {'Type':<12s} {'Wall(ms)':>9s} {'SumDur(ms)':>10s} {'Union(ms)':>10s} {'Gap(ms)':>9s} {'Extra(ms)':>10s} "
         f"{attention_label:>7s} {'MoE':>7s} {'GEMM':>7s} {'NCCL':>6s} {'MHC':>6s} "
         f"{'Hadam':>6s} {'AR#':>4s} {'K#':>4s}"
     )
@@ -330,7 +333,8 @@ def print_layer_detail(
 
         print(
             f"  {layer_id:>2d}  {cr:>3d} {ltype:<12s} {info['wall_us']/1000:>8.2f} "
-            f"{info['total']/1000:>9.2f} {info.get(attention,0)/1000:>6.1f} "
+            f"{info['total']/1000:>9.2f} {info['union_us']/1000:>9.2f} "
+            f"{info['gap_us']/1000:>8.2f} {info['extra_us']/1000:>9.2f} {info.get(attention,0)/1000:>6.1f} "
             f"{info.get('moe',0)/1000:>6.1f} {gemm/1000:>6.1f} "
             f"{info.get('allreduce',0)/1000:>5.1f} {mhc/1000:>5.1f} "
             f"{info.get('hadamard',0)/1000:>5.1f} {info.get('ar_count',0):>3d} "
