@@ -232,6 +232,13 @@ def fmt_shape(*dims):
 # ---------------------------------------------------------------------------
 def _layer_moe(cfg, i):
     active = bool(cfg.get("moe")) and i >= cfg.get("first_k_dense_replace", 0)
+    if active and cfg.get("model_type") == "qwen3_moe":
+        # Transformers counts the stride from layer 1, but the exclusion
+        # list uses zero-based layer indices.
+        step = cfg.get("decoder_sparse_step", 1)
+        if not isinstance(step, int) or isinstance(step, bool) or step < 1:
+            raise ValueError("decoder_sparse_step must be a positive integer")
+        active = (i + 1) % step == 0 and i not in (cfg.get("mlp_only_layers") or [])
     for key in ("mlp_layer_types", "moe_layer_freq"):
         pattern = cfg.get(key)
         if isinstance(pattern, list):

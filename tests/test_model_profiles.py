@@ -1162,6 +1162,48 @@ def test_sglang_llama_residual_boundaries_and_operand_types():
     assert original is legacy and idx == [0, 1, 2, 3, 4] and desc == "fused_add_rms_norm"
 
 
+def test_qwen3_raw_and_indexed_widths_include_qk_norm():
+    sim = load_simulator()
+    index = json.loads(CONFIG_INDEX.read_text())
+    for size, width, kv in [
+        ("0.6B", 2048, 1024), ("1.7B", 2048, 1024),
+        ("4B", 4096, 1024), ("4B-Instruct-2507", 4096, 1024),
+        ("8B", 4096, 1024), ("14B", 5120, 1024), ("32B", 8192, 1024),
+        ("30B-A3B", 4096, 512), ("30B-A3B-Instruct-2507", 4096, 512),
+    ]:
+        cfg = sim.resolve_model("Qwen/Qwen3-" + size, index)
+        assert cfg["display_name"] == "Qwen3-" + size
+        raw = {k: v for k, v in cfg.items() if k not in ("qk_norm", "attention_type", "moe")}
+        if cfg["moe"]:
+            raw["moe_intermediate_size"] = raw.pop("routed_expert_intermediate_size")
+        for seq in (1, 7):
+            ops = sim.build_layer_ops(raw, 2, seq, 1, 1)
+            assert ops == sim.build_layer_ops(cfg, 2, seq, 1, 1)
+            by_name = {op.name: op for op in ops}
+            for name, cols in (("q_proj", width), ("kv_proj", 2 * kv)):
+                assert by_name[name].shape_out == f"[2×{seq}×{cols}]"
+            assert by_name["qk_norm"].flops == 6 * 2 * seq * (width + kv)
+            if cfg["moe"]:
+                assert by_name["routed_experts_swiglu"].flops == 6 * 2 * seq * 8 * 2048 * 768
+            else:
+                assert "router" not in by_name
+    assert index["qwen3-30b-a3b"]["max_position_embeddings"] == 40960
+    assert index["qwen3-30b-a3b-instruct-2507"]["max_position_embeddings"] == 262144
+
+
+def test_qwen3_sparse_stride_uses_one_based_step_with_zero_based_exclusions():
+    sim = load_simulator()
+    cfg = json.loads(CONFIG_INDEX.read_text())["qwen3-30b-a3b"]
+    cfg.update(decoder_sparse_step=2, mlp_only_layers=[3])
+    for layer in range(6):
+        ops = sim.build_layer_ops(cfg, 1, 1, 1, 1, layer_idx=layer)
+        assert any(op.name == "router" for op in ops) == (layer in [1, 5])
+    for step in (0, -1, 1.5, True):
+        with unittest.TestCase().assertRaisesRegex(ValueError, "decoder_sparse_step"):
+            sim.build_layer_ops(dict(cfg, decoder_sparse_step=step), 1, 1, 1, 1)
+    assert sim.normalize_model_config(dict(cfg, attention_type="gqa"))["attention_type"] == "gqa"
+
+
 def test_qwen35_text_config_counts_gates_on_the_correct_layers():
     sim = load_simulator()
     index = json.loads(CONFIG_INDEX.read_text())
