@@ -56,18 +56,24 @@ In Claude Code, run both commands.
 /plugin install ai-infra-auto-driven-skills@ai-infra-auto-driven-skills
 ```
 
-For Codex, Kimi, or another skill runtime, link the skill directories into the directory your client reads.
+For a local checkout, preview the links first. Set `SKILL_DIR` to the directory
+your client reads. The example uses Codex. For a manual Claude Code installation,
+use `$HOME/.claude/skills`.
 
 ```bash
 git clone https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS.git
 cd AI-Infra-Auto-Driven-SKILLS
-SKILL_DIR=~/.claude/skills   # or ${CODEX_HOME:-~/.codex}/skills
-mkdir -p "$SKILL_DIR"
-for d in skills/*/ skills/model-optimization/*/; do
-  [ -f "$d/SKILL.md" ] && ln -sfn "$PWD/${d%/}" "$SKILL_DIR/$(basename "$d")"
-done
-ln -sfn "$PWD/model-pr-optimization-history" "$SKILL_DIR/model-pr-history-knowledge"
+SKILL_DIR="${CODEX_HOME:-$HOME/.codex}/skills"
+python3 tools/link_skills.py --dest "$SKILL_DIR"
+python3 tools/link_skills.py --dest "$SKILL_DIR" --apply
 ```
+
+Keep the checkout in place. A fast-forward update changes existing linked
+skills immediately. Run the helper again for new skills. It reads names from
+`SKILL.md`, including the nested Day-0 skill and `model-pr-history-knowledge`.
+It leaves matching links intact and lists conflicts before writing. If a real
+directory, file or different link already owns a name, compare it with the
+checkout and preserve local changes before resolving the conflict.
 
 ## Skills
 
