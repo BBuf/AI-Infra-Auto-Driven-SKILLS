@@ -129,3 +129,32 @@ def test_project_checks_default_tracks_against_the_mounted_voice_interval(tmp_pa
     primary["start_time"], primary["duration"] = "20", "110"
     picture["duration"] = "110"
     assert results() == [False, False]
+
+
+@pytest.mark.parametrize("fragment", [
+    '<div data-composition-id="main" data-duration="9"></div>',
+    '<audio id="s-voice" data-start="-1" data-duration="3">',
+    '<audio id="s-voice" data-start="0" data-duration="3">',
+    '<audio id="s-voice" data-start="8" data-duration="5">',
+    '<audio id="s-voice" data-start="1e308" data-duration="1e308">',
+    '<audio id="s-voice" data-start="2" data-start="3" data-duration="1">',
+])
+def test_track_length_cannot_rescue_an_invalid_mount(tmp_path, fragment):
+    (tmp_path / "index.html").write_text(
+        '<div data-composition-id="main" data-start="1" data-duration="10"></div>' + fragment)
+    streams = [{"codec_type": kind, "duration": 30, "start_time": 0}
+               for kind in ("video", "audio")]
+    results = []
+    C.check_project(tmp_path, {"format": {}, "streams": streams}, lambda ok, msg: results.append(ok))
+    assert results == [False]
+
+
+def test_subframe_rounding_and_missing_playback(tmp_path):
+    (tmp_path / "index.html").write_text(
+        '<div data-composition-id="main" data-duration="1"></div>'
+        '<audio id="s-voice" data-duration="1.02">')
+    results = []
+    C.check_project(tmp_path, {"format": {}, "streams": [
+        {"codec_type": "video", "duration": "1", "start_time": 0}
+    ]}, lambda ok, msg: results.append(ok))
+    assert results == [True, False]
