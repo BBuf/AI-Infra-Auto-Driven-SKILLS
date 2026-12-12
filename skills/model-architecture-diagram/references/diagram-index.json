@@ -1,6 +1,10 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-12",
   "sources": [
+    {"name": "QwenLM/Qwen-Audio", "repo": "https://github.com/QwenLM/Qwen-Audio", "audited_commit": "b50fb958438081d36e1a14e93dbbc2f329c7f10e"},
+    {"name": "QwenLM/Qwen2-Audio", "repo": "https://github.com/QwenLM/Qwen2-Audio", "audited_commit": "595360e82b5839c1507492ec83cae5bda6d5c7d4"},
+    {"name": "QwenLM/Qwen3-TTS", "repo": "https://github.com/QwenLM/Qwen3-TTS", "audited_commit": "022e286b98fbec7e1e916cb940cdf532cd9f488e"},
+    {"name": "openai/whisper", "repo": "https://github.com/openai/whisper", "audited_commit": "86098128c0b4f24f0e2aa2994de830614b474227"},
     {"name": "Hugging Face Qwen4 release guide", "repo": "https://github.com/huggingface/blog", "audited_commit": "fd5da82198e2367fbc1e8173683aeb6e2478ac7b"},
     {"name": "Janus Technical Report", "repo": "https://arxiv.org/abs/2410.13848v1", "revision": "2410.13848v1"},
     {"name": "Janus-Pro Technical Report", "repo": "https://arxiv.org/abs/2501.17811v1", "revision": "2501.17811v1"},
@@ -79,6 +83,42 @@
     }
   ],
   "diagrams": [
+    {
+      "id": "qwen-audio-architecture",
+      "title": "Qwen-Audio hierarchical task tags and audio encoder",
+      "aliases": ["Qwen-Audio", "Qwen-Audio-Chat", "Qwen/Qwen-Audio", "Qwen/Qwen-Audio-Chat"],
+      "source": "QwenLM/Qwen-Audio",
+      "path": "assets/framework.png",
+      "url": "https://raw.githubusercontent.com/QwenLM/Qwen-Audio/b50fb958438081d36e1a14e93dbbc2f329c7f10e/assets/framework.png",
+      "exact_match": true
+    },
+    {
+      "id": "qwen2-audio-architecture",
+      "title": "Qwen2-Audio instruction conditioning and training stages",
+      "aliases": ["Qwen2-Audio", "Qwen2-Audio-7B", "Qwen2-Audio-7B-Instruct", "Qwen/Qwen2-Audio-7B", "Qwen/Qwen2-Audio-7B-Instruct"],
+      "source": "QwenLM/Qwen2-Audio",
+      "path": "assets/framework.png",
+      "url": "https://raw.githubusercontent.com/QwenLM/Qwen2-Audio/595360e82b5839c1507492ec83cae5bda6d5c7d4/assets/framework.png",
+      "exact_match": true
+    },
+    {
+      "id": "qwen3-tts-architecture",
+      "title": "Qwen3-TTS streaming codec and multi-codebook speech generation",
+      "aliases": ["Qwen3-TTS", "Qwen3-TTS-12Hz-0.6B-Base", "Qwen3-TTS-12Hz-0.6B-CustomVoice", "Qwen3-TTS-12Hz-1.7B-Base", "Qwen3-TTS-12Hz-1.7B-CustomVoice", "Qwen3-TTS-12Hz-1.7B-VoiceDesign", "Qwen/Qwen3-TTS-12Hz-0.6B-Base", "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice", "Qwen/Qwen3-TTS-12Hz-1.7B-Base", "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign"],
+      "source": "QwenLM/Qwen3-TTS",
+      "path": "README.md / Qwen3-TTS-Repo/overview.png",
+      "url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen3-TTS-Repo/overview.png",
+      "exact_match": true
+    },
+    {
+      "id": "whisper-architecture",
+      "title": "Whisper multitask audio encoder and text decoder",
+      "aliases": ["Whisper", "whisper-tiny", "whisper-base", "whisper-small", "whisper-medium", "whisper-large-v1", "whisper-large-v2", "whisper-large-v3", "openai/whisper-tiny", "openai/whisper-base", "openai/whisper-small", "openai/whisper-medium", "openai/whisper-large-v1", "openai/whisper-large-v2", "openai/whisper-large-v3"],
+      "source": "openai/whisper",
+      "path": "approach.png",
+      "url": "https://raw.githubusercontent.com/openai/whisper/86098128c0b4f24f0e2aa2994de830614b474227/approach.png",
+      "exact_match": true
+    },
     {
       "id": "qwen4-35b-a3b-architecture",
       "title": "Qwen4-35B-A3B multimodal decoder, sparse attention and MoE",
