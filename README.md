@@ -4,7 +4,7 @@
 
 **Benchmark LLM serving, read a GPU trace, or plan support for a new model with a coding agent.**
 
-[Install](#install) · [Explore the 13 skills](#skills) · [Search model PR history](#model-pr-history)
+[Replay a trace](#replay-a-trace) · [Install](#install) · [Explore the 13 skills](#skills) · [Search model PR history](#model-pr-history)
 
 </div>
 
@@ -14,6 +14,38 @@
 | --- | --- | --- |
 | Read a Torch Profiler trace | Eight single-GPU Qwen-Image-2.1-Turbo traces across BF16 and MXFP8 | A contributor found five false MoE matches on this dense model. Checking for MoE evidence removed all five while retaining the QK RMSNorm + RoPE match. [Trace findings and regression tests](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/pull/204) |
 | Plan model support | A [worked example](docs/assets/sglang-model-day0-support-demo/scope-contract.md) for a fictional vision-language checkpoint with speculative decoding | The [validation matrix](docs/assets/sglang-model-day0-support-demo/validation-matrix.md) specifies what to check when draft tokens are rejected, how to test state transfer, and which results would pass. |
+
+## Replay a trace
+
+**Did Qwen4 execute the packed convolution during decode?** From the repository
+root, inspect a [recorded H200 prefill](skills/llm-torch-profiler-analysis/examples/qwen4-ple/).
+This reads a GPU-only excerpt locally. No model download or server is needed.
+
+```bash
+P=skills/llm-torch-profiler-analysis
+python3 "$P/scripts/analyze_llm_torch_profile.py" --framework sglang \
+  --min-fusion-share-pct 0 --input "$P/examples/qwen4-ple/h200/fusion-1-EXTEND.trace.json.gz"
+```
+
+Look for **Qwen4 packed PLE prefill convolution**. Replace `EXTEND` with
+`DECODE` and repeat, then try `fusion-0` for both stages. The packed
+convolution and its state writeback each appear once in the enabled prefill
+and zero times in the other three excerpts. The [paired responses](skills/llm-torch-profiler-analysis/examples/qwen4-ple/h200/observations.json)
+agree on the first token in 16 of 16 pairs and on all eight tokens in 11 of
+16 pairs. The trace establishes dispatch. Assess output differences and
+unprofiled timing separately before recommending a rollout.
+
+<details>
+<summary>Choose a starting point for a different investigation</summary>
+
+| Question | Start here | Evidence to keep |
+| --- | --- | --- |
+| Can I run this model on the proposed GPU? | [Native deployment recipes](skills/llm-serving-auto-benchmark/configs/cookbook-llm/README.md#native-sglang-cookbook) and [capacity planner](skills/llm-serving-capacity-planner/) | Source revision, exact hardware selector, launch environment, per-rank startup log and request lengths. |
+| Which layer accounts for a long interval? | [Layer analysis](skills/llm-pipeline-analysis/) and [Perfetto guides](skills/torch-profiler-layer-track/) | Original capture, anchor names, pass index, device and stream IDs. Synthetic lanes are for navigation. |
+| Is this a deployment regression? | [Incident triage](skills/sglang-prod-incident-triage/) and [benchmark schema](skills/llm-serving-auto-benchmark/references/result-schema.md) | Compare the same traffic mix and replica labels. Preserve request counts, error rates and the measured window. |
+| Which discussion claims can I publish? | [Period selection](skills/wechat-scroll-ocr/references/period-reports.md) and [daily evidence](skills/discussion-daily-digest/references/input.md) | Keep source records and identifiers private. Verify dates, linked claims and redaction before sharing a report. |
+
+</details>
 
 ## Install
 
@@ -81,6 +113,10 @@ Dossiers are regenerated from upstream git history with
 the inspected source revisions.
 
 ## Releases
+
+The plugin manifests on `main` declare 0.14.0. They include local archive
+reports and discussion digests. Use the checkout when you need the full
+catalog above. The latest tagged release has its own snapshot.
 
 **[v0.12.1](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/releases/tag/v0.12.1)** · [Release notes](release-notes/v0.12.1.md) · [Plugin manifest](.claude-plugin/plugin.json)
 

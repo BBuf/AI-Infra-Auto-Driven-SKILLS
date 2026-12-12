@@ -1,5 +1,52 @@
 # Upstream source contracts
 
+## December 12 source cut
+
+These checks use source revisions pinned on December 12, 2026. The H200 and B300
+examples below retain their original measurement dates and software versions.
+
+### Keep the unit of observation when comparing clients
+
+- **SGLang** [c062b3f132ff](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/benchmark/serving.py#L1-L21)
+  forwards the former serving module to `sglang.benchmark.server_traffic`.
+  Its [metrics path](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/benchmark/traffic_metrics.py#L102-L134)
+  can divide a chunk interval across its retokenized text when the acceptance
+  length is positive on the two SGLang OpenAI-compatible generation backends.
+  Keep the backend, acceptance length and raw intervals with the run.
+  [Server counters](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/srt/observability/metrics_collector.py#L2220-L2256)
+  distinguish streaming requests through `is_streaming`. Compare like labels
+  across scrapes before aggregating deltas. An idle series supplies no latency samples.
+- **vLLM** [5f121cffb499](https://github.com/vllm-project/vllm/blob/5f121cffb49909094ea8bc34ed6523656296afb0/vllm/benchmarks/serve.py#L650-L686)
+  pools ITL entries from successful requests. TPOT uses one value per successful
+  response longer than one token. A long response can contribute many intervals
+  and one TPOT sample. For a [KV capacity estimate](https://github.com/vllm-project/vllm/blob/5f121cffb49909094ea8bc34ed6523656296afb0/vllm/v1/core/kv_cache_utils.py#L1146-L1171),
+  sum required blocks by pool first. A host-resident group has a separate
+  limit. The lower of the host and device ratios bounds concurrency at the
+  configured maximum length.
+
+### Locate each rank and stage before running a trace analyzer
+
+- **TensorRT-LLM** [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/blob/5ca4b6f8579528218bab3286deb1a70df9c33de8/tensorrt_llm/_torch/pyexecutor/profiling.py#L587-L598)
+  names runtime captures by profile ID and rank with a `.json` suffix.
+  [Export can fail](https://github.com/NVIDIA/TensorRT-LLM/blob/5ca4b6f8579528218bab3286deb1a70df9c33de8/tensorrt_llm/_torch/pyexecutor/profiling.py#L862-L875).
+  Check the requested ID, rank and a parseable nonempty trace before accepting
+  the capture. A directory search limited to gzip files misses this path.
+- **TokenSpeed** [d7261b01b962](https://github.com/lightseekorg/tokenspeed/blob/d7261b01b9626ac04e12c3f8becded104a4cf68c/python/tokenspeed/runtime/engine/profiler.py#L518-L528)
+  embeds profile ID, rank tag and a stage suffix in a compressed trace path.
+  [Per-stage collection](https://github.com/lightseekorg/tokenspeed/blob/d7261b01b9626ac04e12c3f8becded104a4cf68c/python/tokenspeed/runtime/engine/profiler.py#L601-L615)
+  can close an EXTEND capture at the switch to DECODE. Keep both artifacts
+  and report the step labels separately.
+
+### A replayable dispatch check
+
+[Four H200 excerpts](../skills/llm-torch-profiler-analysis/examples/qwen4-ple/)
+hold 2,337 and 2,345 timed prefill kernels with fusion on and off,
+respectively. The corresponding decode counts are 1,230 and 1,294.
+The packed convolution takes 3.104 microseconds in the enabled prefill,
+with a separate 8.352 microsecond state writeback. Those are summed kernel
+durations for a single recorded workload. They cannot predict the effect
+on unprofiled request latency.
+
 ## December 8 source cut
 
 The four model-history inventories use these immutable revisions. A model whose last matching PR predates the cut keeps that PR date. Open-PR watch entries are proposals.

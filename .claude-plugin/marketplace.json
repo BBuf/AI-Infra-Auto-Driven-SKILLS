@@ -1,6 +1,6 @@
 {
   "name": "ai-infra-auto-driven-skills",
-  "description": "Agent-ready LLM serving, SGLang model Day-0 support, profiling, capacity, incident triage, architecture, PR-history, and explainer-video skills.",
+  "description": "Agent skills for LLM serving, Day-0 support, GPU profiling, capacity, incident triage, model architecture, PR history, explainer videos and local discussion reports.",
   "owner": {
     "name": "BBuf",
     "url": "https://github.com/BBuf"
