@@ -13,6 +13,16 @@ The PR introduced a path for unequal-length requests. SGLang passes the packed t
 
 ## Replaying the profiler
 
+Run `python check.py --replay` here with Python 3.10+ to check all four excerpts
+offline. Expect one confirmed row for fusion-on EXTEND, three negative controls,
+16/16 matching first tokens and 11/16 identical eight-token outputs. The verifier
+checks the two launch counts, duration sums and number of timed kernels against
+each saved record, then computes agreement from the paired responses. It cannot
+verify the raw capture hashes without the original files. The excerpts support
+a dispatch observation. The output differences preclude claiming full token
+equivalence, and these launch durations alone cannot establish a speedup.
+
+
 From this directory, run the following command for each of the four files under `h200/`. The new table row requires the exact GPU kernel name `_qwen4_varlen_conv_kernel`. A host frame mentioning the kernel, state writeback alone, or a generic SiLU kernel cannot trigger it. The default table threshold is 1% of stage kernel time. Use zero to inspect this small launch.
 
 ```bash
