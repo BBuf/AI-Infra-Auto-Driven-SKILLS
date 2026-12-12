@@ -32,6 +32,33 @@ def period_bounds(args):
     return tuple(local_day(value) for value in args.date_range)
 
 
+def observed_calendar(days, start, end):
+    """Summarize date evidence in space proportional to observed days."""
+    observed = sorted(set(days))
+    by_month = {}
+    gaps = []
+    cursor = start.toordinal()
+    for day in observed:
+        month = day.isoformat()[:7]
+        by_month[month] = by_month.get(month, 0) + 1
+        if day.toordinal() > cursor:
+            gaps.append(
+                [
+                    date.fromordinal(cursor).isoformat(),
+                    date.fromordinal(day.toordinal() - 1).isoformat(),
+                ]
+            )
+        cursor = day.toordinal() + 1
+    if cursor <= end.toordinal():
+        gaps.append([date.fromordinal(cursor).isoformat(), end.isoformat()])
+    return {
+        "calendar_days": (end - start).days + 1,
+        "observed_days": len(observed),
+        "observed_days_by_month": by_month,
+        "unobserved_ranges": gaps,
+    }
+
+
 def scope(source, group, start, end, *, through_id=None):
     if not group.strip() or source.get("group") != group:
         raise ValueError("Group name must match the archive exactly")
@@ -40,7 +67,14 @@ def scope(source, group, start, end, *, through_id=None):
     rows = source.get("rows")
     if not isinstance(rows, list):
         raise ValueError("Expected a prepared source JSON containing rows")
-    capture = source.get("capture") or {}
+    private_terms = source.get("private_terms", [])
+    if not isinstance(private_terms, list) or not all(
+        isinstance(term, str) and term.strip() for term in private_terms
+    ):
+        raise ValueError("Expected private_terms to be an array of nonempty strings")
+    capture = source.get("capture", {})
+    if not isinstance(capture, dict):
+        raise ValueError("Expected capture metadata to be an object")
     if capture.get("group", group) != group:
         raise ValueError("Capture and archive group names disagree")
     if "rowsDigest" in capture and capture["rowsDigest"] != json_hash(rows):
@@ -106,6 +140,11 @@ def scope(source, group, start, end, *, through_id=None):
     coverage = [
         f"按归档中消息的本地日期筛选 {start} 至 {end}（含首尾），取得 {len(selected)} 条。"
     ]
+    calendar_info = observed_calendar(days, start, end)
+    coverage.append(
+        f"所选 {calendar_info['calendar_days']} 个自然日中，"
+        f"{calendar_info['observed_days']} 天有可定位的消息。未见消息的日期无法据此判断是否有讨论。"
+    )
     if reached:
         coverage.append("截止日仅计至指定记录（含该条），未按整日统计。")
     if days:
@@ -125,7 +164,9 @@ def scope(source, group, start, end, *, through_id=None):
         "topics": topics,
         "coverage": coverage,
         "reader_excluded_links": scoped_exclusions,
+        "private_terms": private_terms,
         "period_scope": {
+            **calendar_info,
             **({"through_id": through_id} if reached else {}),
             "candidate_rows": len(rows),
             "selected_rows": len(selected),
@@ -163,7 +204,8 @@ def main():
         atomic_json(args.out, scoped, create=True)
     except (ValueError, OSError) as exc:
         parser.exit(1, f"{parser.prog}: {exc}\n")
-    print(scoped["coverage"][0])
+    count = 3 if args.through_id is not None else 2
+    print(" ".join(scoped["coverage"][:count]))
 
 
 if __name__ == "__main__":

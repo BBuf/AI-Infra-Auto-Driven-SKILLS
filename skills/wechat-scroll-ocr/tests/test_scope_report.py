@@ -48,6 +48,43 @@ def source():
 
 
 class ScopeTests(unittest.TestCase):
+    def test_sparse_calendar_uses_distinct_days_and_preserves_private_terms(self):
+        s = source()
+        s["private_terms"] = ["synthetic label"]
+        s["rows"].append(dict(s["rows"][1], id="duplicate-day"))
+        s["capture"]["rowsDigest"] = json_hash(s["rows"])
+        result = scope(s, s["group"], date(2024, 1, 29), date(2024, 3, 3))
+        info = result["period_scope"]
+        self.assertEqual(result["private_terms"], s["private_terms"])
+        self.assertEqual((info["calendar_days"], info["observed_days"]), (35, 4))
+        self.assertEqual(
+            info["observed_days_by_month"], {"2024-01": 1, "2024-02": 2, "2024-03": 1}
+        )
+        self.assertEqual(
+            info["unobserved_ranges"],
+            [
+                ["2024-01-29", "2024-01-30"],
+                ["2024-02-02", "2024-02-28"],
+                ["2024-03-02", "2024-03-03"],
+            ],
+        )
+        with self.assertRaisesRegex(ValueError, "private_terms"):
+            scope({**s, "private_terms": "term"}, s["group"], date.min, date.max)
+
+    def test_empty_period_and_last_representable_date(self):
+        s = source()
+        info = scope(s, s["group"], date.max, date.max)["period_scope"]
+        self.assertEqual(info["unobserved_ranges"], [["9999-12-31", "9999-12-31"]])
+        scoped = scope(
+            {"group": "test", "rows": [{"id": "last", "date": "9999-12-31"}]},
+            "test",
+            date.min,
+            date.max,
+        )
+        self.assertEqual(
+            scoped["period_scope"]["unobserved_ranges"], [["0001-01-01", "9999-12-30"]]
+        )
+
     def test_inclusive_cutoff_filters_later_material_in_the_same_minute(self):
         s = source()
         s["rows"][2]["time"] = "12:00"
@@ -68,6 +105,9 @@ class ScopeTests(unittest.TestCase):
         self.assertEqual(filtered["rows"], [s["rows"][2]])
         self.assertEqual(filtered["topics"], s["topics"][:1])
         self.assertEqual(filtered["period_scope"]["through_id"], "leap")
+        self.assertEqual(filtered["period_scope"]["observed_days"], 1)
+        self.assertEqual(filtered["period_scope"]["unobserved_ranges"], [])
+        self.assertTrue(any("未按整日统计" in line for line in filtered["coverage"]))
         self.assertNotIn("example.org", json.dumps(filtered))
         self.assertEqual(len(scope(s, s["group"], day, day)["rows"]), 2)
 
