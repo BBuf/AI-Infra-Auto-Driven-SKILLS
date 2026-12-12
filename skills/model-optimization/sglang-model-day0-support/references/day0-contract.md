@@ -149,7 +149,11 @@ and image revisions. Record missing public artifacts as blockers.
 
 In the bundle's Source Revisions table, use full Git commit IDs for
 GitHub and Hugging Face repositories. The offline validator checks that
-column for repository URLs, GitHub raw file downloads and GitHub Contents API URLs. A file link with a pinned commit must agree with the revision column. Check that each commit
+column for repository URLs, GitHub raw file downloads and GitHub Contents API URLs.
+For model, weight, checkpoint, target, draft, tokenizer and processor rows it
+also accepts a Hub `owner/name` or `owner/name@commit`. Use a full URL for a
+single-name repository or a dataset. An inline commit must agree with the
+revision column, and revision links must identify the same repository. A file link with a pinned commit must agree with the revision column. Check that each commit
 exists in its repository and that the running server consumed it. Narrative
 locks and package versions need their own verification. For a verified image row, supply the named manifest digest and record the platform selected by your runtime. See [container evidence](#container-artifacts).
 
@@ -173,6 +177,53 @@ before making a quality claim.
 [Target metadata](https://huggingface.co/api/models/meta-models/Muse-Spark-Open-816B-A42B/revision/a604fa753b672b5dca3304d8648cf756120e29db),
 [draft configuration](https://huggingface.co/RadixArk/Muse-Spark-Open-DFlash2/blob/46c90f412549c472941a68382d91a99e5e6372a0/config.json#L2-L25)
 and [SGLang context feature selection](https://github.com/sgl-project/sglang/blob/995f4357f461b4cdb4f8c2b7668cd09849ed1174/python/sglang/srt/models/dflash.py#L1263-L1282).
+
+#### Same shapes, different protocol
+
+On 2026-12-12 the following public snapshots both specified 48 layers,
+hidden size 2048, 128 experts and top-8 routing. Loading one release's
+tokenizer with the other release's weights can still change the prompt.
+
+| Checkpoint and source | max_position_embeddings | Template references `enable_thinking` | Temperature / top_p in generation_config.json |
+| --- | ---: | --- | --- |
+| [Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B/tree/ad44e777bcd18fa416d9da3bd8f70d33ebb85d39) | 40960 | yes | 0.6 / 0.95 |
+| [Qwen3-30B-A3B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507/tree/0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe) | 262144 | no | 0.7 / 0.8 |
+
+Reproduce the metadata comparison without fetching weights. Hash the decoded
+template's UTF-8 bytes, preserving whitespace. The SHA-256 prefixes are
+`a55ee1b16601` and `64f85b198065`, respectively. Store the full digests in
+the bundle. The values in the table are repository settings. Effective
+request defaults and a supported context length need separate checks.
+
+```python
+import hashlib
+import json
+from urllib.request import urlopen
+
+for name, sha in [
+    ("Qwen3-30B-A3B", "ad44e777bcd18fa416d9da3bd8f70d33ebb85d39"),
+    ("Qwen3-30B-A3B-Instruct-2507", "0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe"),
+]:
+    files = {}
+    for key in ("config", "tokenizer_config", "generation_config"):
+        url = f"https://huggingface.co/Qwen/{name}/resolve/{sha}/{key}.json"
+        with urlopen(url, timeout=30) as response:
+            files[key] = json.load(response)
+    template = files["tokenizer_config"]["chat_template"]
+    generation = files["generation_config"]
+    print(name, files["config"]["max_position_embeddings"],
+          "enable_thinking" in template, generation["temperature"], generation["top_p"],
+          hashlib.sha256(template.encode("utf-8")).hexdigest())
+```
+
+In SGLang's [text tokenizer initialization](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/srt/managers/tokenizer_manager.py#L882-L892)
+and [processor wrapper](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/srt/managers/tokenizer_manager.py#L5533-L5542),
+the serving tokenizer path is passed with the model revision. If you need a
+separate tokenizer snapshot, verify the resolved files at runtime. Record
+any template override, render a fixed conversation through the chosen
+template, and compare the resulting input IDs with the reference before
+interpreting a generation mismatch. A passing lock check alone cannot
+establish that the server used those files.
 
 ### 2. Load gate
 

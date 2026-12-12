@@ -386,3 +386,36 @@ def test_release_lock_checks_identity_of_verified_images(tmp_path, identifier, v
     assert (findings == []) == valid
     if not valid:
         assert len(findings) == 1 and "manifest digest" in findings[0]
+
+
+@pytest.mark.parametrize(
+    "component,source,revision,valid",
+    [
+        ("Model", "`Qwen/Qwen3-8B`", "main", False),
+        ("Tokenizer/processor", "Qwen/Qwen3-8B", "v1", False),
+        ("Draft checkpoint", "org/draft", "", False),
+        ("Target weights", "org/target@main", "a" * 40, False),
+        ("Model", "Qwen/Qwen3-8B", f"https://hf.co/Qwen/Qwen3-4B/tree/{'a' * 40}", False),
+        ("Tokenizer", "org/model", f"https://hf.co/datasets/org/model/tree/{'a' * 40}", False),
+        ("Draft", "org/draft@" + "b" * 40, "a" * 40, False),
+        ("Model", "Qwen/Qwen3-8B", f"[pin](https://hf.co/Qwen/Qwen3-8B/tree/{'a' * 40})", True),
+        ("Tokenizer/processor", "`org/model@" + "a" * 40 + "`", "A" * 40, True),
+        ("Model", "Qwen/Qwen3-30B-A3B-Instruct-2507", "`" + "a" * 40 + "`", True),
+        ("Dependency", "org/package", "1.2.3", True),
+    ],
+)
+def test_shorthand_hub_release_lock(tmp_path, component, source, revision, valid):
+    write_complete_bundle(tmp_path)
+    table = (
+        "| Component | Public source | Immutable revision |\n"
+        "| --- | --- | --- |\n"
+        f"| {component} | {source} | {revision} |\n"
+    )
+    lock = tmp_path / "release-lock.md"
+    lock.write_text(lock.read_text().replace("All revisions are immutable.", table))
+    findings = validator.validate_bundle(tmp_path, {"sgl-project/sglang"}, [])
+    if valid:
+        assert findings == []
+    else:
+        assert len(findings) == 1
+        assert "immutable Git commit matching the public source" in findings[0]
