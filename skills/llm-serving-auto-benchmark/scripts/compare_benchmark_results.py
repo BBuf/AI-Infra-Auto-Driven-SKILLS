@@ -97,7 +97,7 @@ def _exclusion_reason(row: dict[str, Any]) -> str:
     ):
         if threshold not in row["sla"]:
             continue
-        if metric.endswith("_itl_ms") and _get(row, "workload.streaming") is False:
+        if metric.endswith("_itl_ms") and _get(row, "workload.streaming") is not True:
             return "Inter-token latency requires a streaming workload"
         limit = _number(row["sla"][threshold])
         measured = _number(_get(row, f"metrics.{metric}"))

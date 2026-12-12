@@ -363,7 +363,10 @@ class CompareBenchmarkResultsTest(unittest.TestCase):
             for interval, ok in ((None, False), (80, False), (50, True)):
                 row["metrics"][f"{stat}_itl_ms"] = interval
                 self.assertEqual(bool(self.mod.best_by_framework_and_scenario([row])), ok)
-            row["workload"]["streaming"] = False
+            for invalid in (False, None, 0, 1, "false", "true"):
+                row["workload"]["streaming"] = invalid
+                self.assertEqual(self.mod.best_by_framework_and_scenario([row]), [])
+            del row["workload"]["streaming"]
             self.assertEqual(self.mod.best_by_framework_and_scenario([row]), [])
 
     def test_archived_tail_limits_use_the_matching_percentile(self) -> None:

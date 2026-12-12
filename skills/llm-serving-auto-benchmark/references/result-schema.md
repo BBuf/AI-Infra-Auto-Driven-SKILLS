@@ -207,7 +207,7 @@ per output token within each request after its first token. Both clients
 serialize a zero TPOT summary for an empty sample. The importer omits TPOT
 when detailed lengths contain no multi-token request. For summary-only
 results it omits an ambiguous zero unless total output tokens exceed completed
-requests. Set `workload.streaming` from the actual run. Non-streaming runs
+requests. Set `workload.streaming` from the actual run. ITL limits require the JSON boolean `true`. Non-streaming runs
 can supply whole-request timing and throughput. Peak tokens/s, goodput under
 per-request SLOs, queue-inclusive E2E, and probe measurements each have their
 own scope and stay in the raw artifact.
