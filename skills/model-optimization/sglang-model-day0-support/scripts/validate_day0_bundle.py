@@ -91,6 +91,13 @@ GIT_URL = re.compile(
     r"https://(?:github\.com|raw\.githubusercontent\.com|api\.github\.com/repos|huggingface\.co|hf\.co)/[^\s`<>()[\]]+",
     re.I,
 )
+HUB_MODEL_ID = re.compile(
+    r"(?P<repo>[A-Za-z0-9_][\w.-]*/[A-Za-z0-9_][\w.-]*)(?:@(?P<ref>[^\s]+))?",
+    re.ASCII,
+)
+MODEL_COMPONENT = re.compile(
+    r"\b(?:model|weights?|target|draft|checkpoint|tokenizer|processor)\b", re.I
+)
 COMMIT_SHA = re.compile(r"[0-9a-fA-F]{40}")
 # Docker Distribution pull references. The last path component is always a
 # repository name; a registry host, port and image tag are optional.
@@ -255,14 +262,22 @@ def _validate_release_revisions(text: str) -> list[str]:
     for line_no, row in _lock_rows(
         text, "## Source Revisions", {"public source", "immutable revision"}
     ):
-        source = GIT_URL.search(row.get("public source", ""))
-        if source is None:
+        public_source = row.get("public source", "").strip("`")
+        if source := GIT_URL.search(public_source):
+            repo, source_sha = _git_url_parts(source.group())
+        elif MODEL_COMPONENT.search(row.get("component", "")) and (
+            hub := HUB_MODEL_ID.fullmatch(public_source)
+        ):
+            # The same owner/name spelling is used for non-Hub packages.
+            # Treat it as a model ID only in checkpoint-related rows.
+            repo = "huggingface.co/models/" + hub["repo"]
+            source_sha = hub["ref"] or ""
+        else:
             continue
         ref = row.get("immutable revision", "").strip("`")
         # Accept a Markdown commit link as well as a literal full revision.
         if match := re.fullmatch(r"\[[^\]]+\]\((https://[^\s)]+)\)", ref):
             ref = match[1]
-        repo, source_sha = _git_url_parts(source.group())
         sha = ref if COMMIT_SHA.fullmatch(ref) else ""
         if GIT_URL.fullmatch(ref):
             snapshot_repo, snapshot_sha = _git_url_parts(ref)

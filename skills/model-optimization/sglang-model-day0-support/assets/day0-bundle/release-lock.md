@@ -9,6 +9,11 @@
 | SGLang | `https://github.com/sgl-project/sglang` | `{{SGLANG_SHA}}` |
 | Dependency | `{{DEPENDENCY_SOURCE}}` | `{{DEPENDENCY_REVISION}}` |
 
+For model, tokenizer/processor and draft rows, use a public repository URL
+or a Hub `owner/name` and record the full commit in the revision column.
+If a source includes `@revision`, it must match that commit. Record the
+effective tokenizer path and chat template hash alongside the launch command.
+
 For a speculative lane, add the draft checkpoint and revision to the table.
 For a bundled draft, identify the containing snapshot and its path or weight prefix.
 For an external prompt template, record its repository, path and commit.
