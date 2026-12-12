@@ -19,3 +19,13 @@ python3 scripts/scope_report.py --source /private/archive/source.json \
 - **覆盖**结合原归档中已验证的起止、采集中断或同步缺口填写封面。筛选结果里的首末日期和条数只描述实际入选消息。零条时先确认有无该段归档；已经核实无可读材料时说明范围和结果，不填充技术结论。
 
 `screen_items_before`、`screen_items_after` 里的资料随相应消息入选。旧格式的顶层 `verified_chat_links` 可能覆盖整份归档。若能回查到本期某条消息里的卡片或图片，才将核实的完整网址加入本期副本中该消息的 `screen_items_after`，如 `{"url": "https://example.org/paper"}`；同时在私有工作区记录核对依据。原来源中 `reader_excluded_links` 对本期出现的地址或 Git 克隆地址继续生效。以后补充卡片地址时一并核对原有排除清单与可公开性。跨期主题要从入选消息重新撰写。保留原归档中的留痕与图片所有权清单；时段副本仅用于编写和核验报告。
+
+## 核对日期分布
+
+检查私有输入里的 `period_scope`。对照 `calendar_days` 和 `observed_days`，再看
+`observed_days_by_month` 中各月实际出现过消息的天数。同日的重复消息只增加行数。
+`unobserved_ranges` 逐段列出未见有日期消息的区间，包含两端。没有消息的月份不会出现在月度计数中。
+
+例如 2024 年 2 月只见 1 日和 29 日有记录，首尾日期看似覆盖全月，实际只有 2 天可见。
+先查 2 日至 28 日的采集是否完整，再决定能否比较讨论热度。无日期记录单独计数。
+范围文件会保留原始 `private_terms` 供下游脱敏检查使用，禁止把这个文件放入公开报告。
