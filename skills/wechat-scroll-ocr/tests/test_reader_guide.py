@@ -19,6 +19,19 @@ PRIVATE = "https://example.org/restricted"
 GROUP = "SYNTHETIC_GROUP_ONLY"
 
 
+def replay_example():
+    return {
+        "type": "replay",
+        "title": "顺序处理示意图",
+        "unit": "分钟",
+        "durations": [6, 4, 5],
+        "scenarios": [
+            {"name": "立即", "ready": [3, 11, 17]},
+            {"name": "延后", "ready": [3, 11, 17], "not_before": 7},
+        ],
+    }
+
+
 def fixture():
     source = {
         "group": GROUP,
@@ -96,6 +109,50 @@ def fixture():
 
 
 class GuideFields(unittest.TestCase):
+    def test_ordered_replay_distinguishes_startup_and_two_stalls(self):
+        book, source = fixture()
+        example = replay_example()
+        example["scenarios"].append({"name": "乱序", "ready": [8, 16, 2]})
+        book["chapters"][0]["blocks"][0]["example"].append(example)
+        blocks = prepare_reader(book, source)["chapters"][0]["blocks"]
+        result = next(b for b in blocks if b["type"] == "table")
+        self.assertEqual(
+            result["rows"],
+            [
+                ["立即", "3", "2", "4", "2", "22"],
+                ["延后", "7", "0", "0", "0", "22"],
+                ["乱序", "8", "1", "2", "2", "25"],
+            ],
+        )
+        self.assertEqual(result["timeline"]["end"], 25)
+        self.assertEqual(
+            [
+                [(s["start"], s["end"]) for s in lane["segments"]]
+                for lane in result["timeline"]["lanes"]
+            ],
+            [
+                [(3, 9), (11, 15), (17, 22)],
+                [(7, 13), (13, 17), (17, 22)],
+                [(8, 14), (16, 20), (20, 25)],
+            ],
+        )
+        self.assertEqual(example["type"], "replay")
+
+    def test_invalid_replay_and_restricted_labels(self):
+        for change in [
+            {"durations": [6, 0, 5]},
+            {"scenarios": [{"name": "缺失", "ready": [2]}]},
+            {"scenarios": [{"name": "负值", "ready": [2, -1, 3]}]},
+            {"scenarios": [{"name": "错误", "ready": [2, 4, 6], "not_before": True}]},
+            {"ticks": [0, 23]},
+            {"ticks": [0, 8, 8]},
+            {"title": PRIVATE},
+        ]:
+            book, source = fixture()
+            book["chapters"][0]["blocks"].append({**replay_example(), **change})
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                prepare_reader(book, source)
+
     def test_case_expansion_does_not_rewrite_inputs(self):
         book, source = fixture()
         public = prepare_reader(book, source)
@@ -134,6 +191,7 @@ class GuidePDF(unittest.TestCase):
         from render_book import build, register_fonts
 
         book, source = fixture()
+        book["chapters"][1]["blocks"].append(replay_example())
         for i in range(12):
             book["projects"].append(
                 {
@@ -180,6 +238,12 @@ class GuidePDF(unittest.TestCase):
             for marker in [GROUP, PRIVATE, "SYNTHETIC_WRITER", "M000001", "utm_medium"]:
                 self.assertNotIn(marker, text + str(reader.metadata))
             self.assertIn("    print(min(2, 5 - i))", text)
+            chart_page = next(
+                page.extract_text()
+                for page in reader.pages
+                if "顺序处理示意图" in page.extract_text()
+            )
+            self.assertIn("最长空档", chart_page)
             writer = PdfWriter(clone_from=reader)
             # The PDF still opens and the printed numbers are unchanged.
             first = writer.pages[1]["/Annots"][0].get_object()

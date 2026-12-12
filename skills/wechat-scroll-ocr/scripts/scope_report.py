@@ -59,7 +59,7 @@ def observed_calendar(days, start, end):
     }
 
 
-def scope(source, group, start, end):
+def scope(source, group, start, end, *, through_id=None):
     if not group.strip() or source.get("group") != group:
         raise ValueError("Group name must match the archive exactly")
     if end < start:
@@ -82,6 +82,8 @@ def scope(source, group, start, end):
 
     seen, selected, days = set(), [], []
     undated = 0
+    reached = False
+    previous_day = None
     for row in rows:
         rid = row.get("id")
         if not isinstance(rid, str) or not rid.strip() or rid in seen:
@@ -93,9 +95,16 @@ def scope(source, group, start, end):
             undated += 1
             continue
         day = local_day(row["date"])
-        if start <= day <= end:
+        if through_id is not None:
+            if previous_day is not None and day < previous_day:
+                raise ValueError("An inclusive cutoff needs chronological archive rows")
+            previous_day = day
+        if start <= day <= end and not reached:
             selected.append(row)
             days.append(day)
+            reached = day == end and rid == through_id
+    if through_id is not None and not reached:
+        raise ValueError("The cutoff ID must identify a record on the final date")
 
     by_id = {row["id"]: row for row in selected}
     topics = [
@@ -136,6 +145,8 @@ def scope(source, group, start, end):
         f"所选 {calendar_info['calendar_days']} 个自然日中，"
         f"{calendar_info['observed_days']} 天有可定位的消息。未见消息的日期无法据此判断是否有讨论。"
     )
+    if reached:
+        coverage.append("截止日仅计至指定记录（含该条），未按整日统计。")
     if days:
         coverage.append(f"入选消息最早为 {min(days)}，最晚为 {max(days)}。")
     if undated:
@@ -156,6 +167,7 @@ def scope(source, group, start, end):
         "private_terms": private_terms,
         "period_scope": {
             **calendar_info,
+            **({"through_id": through_id} if reached else {}),
             "candidate_rows": len(rows),
             "selected_rows": len(selected),
             "undated_rows": undated,
@@ -170,6 +182,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", required=True, type=Path)
     parser.add_argument("--group", required=True)
+    parser.add_argument(
+        "--through-id",
+        help="Include rows through this ID on the final date, in archive order",
+    )
     period = parser.add_mutually_exclusive_group(required=True)
     period.add_argument("--month", metavar="YYYY-MM")
     period.add_argument("--year", metavar="YYYY")
@@ -181,12 +197,15 @@ def main():
     try:
         start, end = period_bounds(args)
         payload = args.source.read_bytes()
-        scoped = scope(json.loads(payload), args.group, start, end)
+        scoped = scope(
+            json.loads(payload), args.group, start, end, through_id=args.through_id
+        )
         scoped["period_scope"]["source_sha256"] = hashlib.sha256(payload).hexdigest()
         atomic_json(args.out, scoped, create=True)
     except (ValueError, OSError) as exc:
         parser.exit(1, f"{parser.prog}: {exc}\n")
-    print(" ".join(scoped["coverage"][:2]))
+    count = 3 if args.through_id is not None else 2
+    print(" ".join(scoped["coverage"][:count]))
 
 
 if __name__ == "__main__":
