@@ -1,0 +1,190 @@
+"""Exercise a synthetic reader, without a client, network or recorded messages."""
+
+import json
+import shutil
+import sys
+import unittest
+from importlib.util import find_spec
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+SKILL = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(SKILL / "scripts"))
+
+from reader_guide import prepare_reader
+
+ARTICLE = "https://example.org/guide?rev=2#address"
+PROJECT = "https://example.org/sample/arrays/tree/demo/tests"
+PRIVATE = "https://example.org/restricted"
+GROUP = "SYNTHETIC_GROUP_ONLY"
+
+
+def fixture():
+    source = {
+        "group": GROUP,
+        "rows": [
+            {
+                "id": "M000001",
+                "text": ARTICLE + " " + PRIVATE,
+                "sender": "SYNTHETIC_WRITER",
+            }
+        ],
+        "reader_excluded_links": [PRIVATE],
+    }
+    case = {
+        "type": "case",
+        "title": "验证最后一次访问",
+        "problem": "有五个元素，每次取两个，第三次应当读几个？",
+        "example": [
+            {
+                "type": "steps",
+                "title": "沿着下标前进",
+                "steps": ["下标 0 和 1", "下标 2 和 3", "下标 4"],
+                "caption": "最后只余一个有效元素。",
+            },
+            {
+                "type": "code",
+                "text": "for i in range(0, 5, 2):\n    print(min(2, 5 - i))",
+            },
+        ],
+        "reasoning": "第三次从下标四开始，剩余长度为一。",
+        "check": "把长度改为六，三次都应读到两个元素。",
+    }
+    book = {
+        "title": "从下标理解边界",
+        "subtitle": "教学演算",
+        "period": "示例",
+        "group": GROUP,
+        "chapters": [
+            {
+                "id": "bounds",
+                "title": "边界检查",
+                "lead": "为什么最后一块短一些？",
+                "blocks": [case],
+                "evidence": ["M000001"],
+                "sources": [{"title": "数组文档", "url": ARTICLE}],
+            },
+            {
+                "id": "test",
+                "title": "边界测试",
+                "lead": "同时测试奇偶长度。",
+                "blocks": [{"type": "p", "text": "先查每个块实际读取的元素数。"}],
+                "evidence": ["M000001"],
+            },
+        ],
+        "routes": [
+            {
+                "title": "检查少读的元素",
+                "text": "从边界开始，再用不同长度复测。",
+                "chapters": ["bounds", "test"],
+            }
+        ],
+        "glossary": [
+            {"title": "下标", "text": "从零开始的位置编号。", "chapters": ["bounds"]}
+        ],
+        "projects": [
+            {
+                "title": "演示项目",
+                "text": "运行数组测试，对照最后一次访问。",
+                "chapters": ["test"],
+                "url": PROJECT + "?utm_medium=sample",
+            }
+        ],
+        "index": [{"terms": "末尾少一个元素", "chapters": ["test", "bounds"]}],
+    }
+    return book, source
+
+
+class GuideFields(unittest.TestCase):
+    def test_case_expansion_does_not_rewrite_inputs(self):
+        book, source = fixture()
+        public = prepare_reader(book, source)
+        self.assertNotIn(GROUP, json.dumps(public))
+        self.assertEqual(public["projects"][0]["url"], PROJECT)
+        self.assertEqual(book["group"], GROUP)
+        self.assertEqual(book["chapters"][0]["blocks"][0]["type"], "case")
+        self.assertEqual(public["chapters"][0]["blocks"][-1]["type"], "box")
+        book["show_group"] = True
+        self.assertEqual(prepare_reader(book, source)["group"], GROUP)
+
+    def test_invalid_routes_and_private_resources_fail_closed(self):
+        for key, field, value in (
+            ("routes", "chapters", ["unknown"]),
+            ("projects", "url", PRIVATE + "?utm_source=test"),
+            ("glossary", "text", "临时地址 " + PRIVATE),
+        ):
+            book, source = fixture()
+            book[key][0][field] = value
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                prepare_reader(book, source)
+
+
+@unittest.skipUnless(
+    sys.platform == "darwin"
+    and all(find_spec(p) for p in ("PIL", "reportlab", "pypdf"))
+    and all(shutil.which(t) for t in ("pdftotext", "pdftoppm")),
+    "macOS reader prerequisites",
+)
+class GuidePDF(unittest.TestCase):
+    def test_paginated_guide_and_link_tampering(self):
+        from types import SimpleNamespace
+
+        from pypdf import PdfReader, PdfWriter
+        from reader_audit import verify
+        from render_book import build, register_fonts
+
+        book, source = fixture()
+        for i in range(12):
+            book["projects"].append(
+                {
+                    "title": f"附加示例 {i}",
+                    "text": "先读边界测试，再检查各输入的有效范围。",
+                    "chapters": ["bounds"],
+                }
+            )
+        register_fonts()
+        with TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            args = SimpleNamespace(
+                source=folder / "source.json",
+                book=folder / "book.json",
+                pdf=folder / "demo.pdf",
+                concepts=folder / "concepts.json",
+                mapping=None,
+                inventory=None,
+                illustrations=None,
+                source_audit=None,
+            )
+            args.source.write_text(json.dumps(source))
+            args.book.write_text(json.dumps(book))
+            args.concepts.write_text(
+                json.dumps(
+                    [
+                        {
+                            "id": ch["id"],
+                            "refs": ch["evidence"],
+                            "title": ch["title"],
+                            "heading": ch["id"],
+                        }
+                        for ch in book["chapters"]
+                    ]
+                )
+            )
+            result = build(book, args.pdf, source)
+            audit = verify(args)
+            self.assertTrue(audit["verified"])
+            self.assertEqual(audit["guide_entries"]["projects"], 13)
+            self.assertEqual(audit["pages"], result["pages"])
+            reader = PdfReader(args.pdf)
+            text = "".join(p.extract_text() for p in reader.pages)
+            for marker in [GROUP, PRIVATE, "SYNTHETIC_WRITER", "M000001", "utm_medium"]:
+                self.assertNotIn(marker, text + str(reader.metadata))
+            self.assertIn("    print(min(2, 5 - i))", text)
+            writer = PdfWriter(clone_from=reader)
+            # The PDF still opens and the printed numbers are unchanged.
+            first = writer.pages[1]["/Annots"][0].get_object()
+            first["/Dest"][0] = writer.pages[-1].indirect_reference
+            args.pdf = folder / "changed.pdf"
+            writer.write(args.pdf)
+            with self.assertRaisesRegex(ValueError, "contents destination"):
+                verify(args)

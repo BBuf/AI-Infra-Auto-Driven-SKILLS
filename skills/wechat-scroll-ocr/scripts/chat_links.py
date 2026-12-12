@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import ipaddress
 import re
-from urllib.parse import parse_qsl, urlsplit
+from urllib.parse import parse_qsl, unquote_plus, urlsplit
 
 FORGES = (
     r"(?:github\.com|gitlab\.com|gitee\.com|gitcode\.com|codeberg\.org|huggingface\.co)"
@@ -46,6 +46,62 @@ CREDENTIAL_KEYS = {
     "x-auth-token",
     "xsec_token",
     "casa_token",
+    "pass_ticket",
+    "exportkey",
+    "appmsg_token",
+    "oauth_token",
+    "share_token",
+    "session_token",
+    "sessionid",
+    "session_id",
+    "authorization",
+}
+
+# Remove only unambiguous campaign tags across hosts. Short keys such as "t"
+# mean different things on different sites (e.g. a video timestamp).
+CAMPAIGN_KEYS = {"fbclid", "gclid", "dclid", "msclkid", "mc_cid", "mc_eid"}
+SHARE_KEYS = {
+    "mp.weixin.qq.com": {
+        "scene",
+        "subscene",
+        "ascene",
+        "from",
+        "isappinstalled",
+        "clicktime",
+        "enterid",
+        "uin",
+        "sharer_uin",
+        "sharer_shareinfo",
+        "sharer_shareinfo_first",
+        "srcid",
+        "mpshare",
+        "sharer_shareid",
+    },
+    "xiaohongshu.com": {
+        "xsec_source",
+        "app_platform",
+        "app_version",
+        "share_from_user_hidden",
+        "share_from_user_id",
+        "share_id",
+        "share_source",
+        "xhsshare",
+        "shareuid",
+        "timestamp",
+        "source",
+    },
+    "bilibili.com": {
+        "spm_id_from",
+        "vd_source",
+        "share_source",
+        "share_medium",
+        "share_plat",
+        "share_session_id",
+        "share_tag",
+        "share_times",
+    },
+    "youtu.be": {"si"},
+    "youtube.com": {"si"},
 }
 
 
@@ -265,7 +321,7 @@ def collect_remotes(source) -> list[str]:
 
 
 def _credential_query(parts):
-    for params in (parts.query, parts.fragment.rsplit("?", 1)[-1]):
+    for params in (parts.query, *parts.fragment.split("?")):
         if any(
             value and key.lower() in CREDENTIAL_KEYS for key, value in parse_qsl(params)
         ):
@@ -301,7 +357,7 @@ def _public_host(host):
 
 
 def reader_exclusions(source):
-    """Exact private resource URLs identified by the person preparing the reader."""
+    """Include the original private address and any equivalent cleaned URL."""
     urls = source.get("reader_excluded_links", [])
     if not isinstance(urls, list) or not all(
         isinstance(u, str) and _target(u) for u in urls
@@ -309,7 +365,8 @@ def reader_exclusions(source):
         raise ValueError(
             "reader_excluded_links must be a list of complete web or Git addresses"
         )
-    return {_target(u)[1] for u in urls}
+    excluded = {_target(u)[1] for u in urls}
+    return excluded | {safe for u in excluded if (safe := reader_public_url(u))}
 
 
 def is_reader_remote(url, excluded=()) -> bool:
@@ -351,8 +408,29 @@ def _meeting_link(parts):
     return False
 
 
-def reader_url(url, excluded=()):
-    """Return a reader-safe target; leave the private transcript's original intact."""
+def _without_tracking(url, parts):
+    if not parts.query:
+        return url
+    host = parts.hostname.lower().rstrip(".").removeprefix("www.")
+    site_keys = SHARE_KEYS.get(host, ())
+    kept = []
+    for field in parts.query.split("&"):
+        # Preserve the original spelling, order, repeats, and bare flags. Rebuilding
+        # with urlencode would change escapes, plus signs, and empty values.
+        key = unquote_plus(field.partition("=")[0]).lower()
+        if key.startswith("utm_") or key in CAMPAIGN_KEYS or key in site_keys:
+            continue
+        kept.append(field)
+    query = "&".join(kept)
+    if query == parts.query:
+        return url
+    base = url.partition("?")[0]
+    _, marker, fragment = url.partition("#")
+    return base + ("?" + query if query else "") + marker + fragment
+
+
+def reader_public_url(url, excluded=()):
+    """Filter a raw HTTP(S) address before removing tracking tags for publication."""
     if not isinstance(url, str) or not SCHEME.match(url) or not _target(url):
         return None
     parts = _parsed(url, remote=False)
@@ -366,7 +444,8 @@ def reader_url(url, excluded=()):
     ):
         return None
     if not _credential_query(parts):
-        return url
+        cleaned = _without_tracking(url, parts)
+        return None if cleaned in excluded else cleaned
     # These publishers identify the article in the path alone. An unrelated
     # signed URL may identify private content even after its signature is gone.
     host = parts.hostname.lower().rstrip(".")
@@ -381,6 +460,10 @@ def reader_url(url, excluded=()):
         if article not in excluded:
             return article
     return None
+
+
+# Retain the original import for the period selector and existing renderers.
+reader_url = reader_public_url
 
 
 def is_reader_link(url, excluded=()) -> bool:
@@ -423,6 +506,9 @@ def validate_reader_manuscript(book, excluded):
         "provenance",
         "parts",
         "index",
+        "routes",
+        "glossary",
+        "projects",
     ):
         check(book.get(key))
     for chapter in book["chapters"]:

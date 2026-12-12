@@ -17,8 +17,8 @@ from chat_links import (
     reader_links,
     reader_remotes,
     reader_url,
-    validate_reader_manuscript,
 )
+from reader_guide import BACK, FRONT, LINK_TITLE, TITLES, guide_fields, prepare_reader
 from reportlab.lib.colors import HexColor
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
@@ -46,12 +46,19 @@ def register_fonts():
     ):
         pdfmetrics.registerFont(TTFont(name, str(path), subfontIndex=1))
     pdfmetrics.registerFont(
+        TTFont("ReaderCode", str(root / "Menlo.ttc"), subfontIndex=0)
+    )
+    pdfmetrics.registerFont(
         TTFont("ReaderSymbols", str(root / "LucidaGrande.ttc"), subfontIndex=0)
     )
 
 
 @lru_cache(maxsize=8192)
 def glyph_face(ch, face):
+    if face == "ReaderCode" and not pdfmetrics.getFont(face).face.charToGlyph.get(
+        ord(ch)
+    ):
+        face = FONT
     if face not in (FONT, BOLD) or pdfmetrics.getFont(face).face.charToGlyph.get(
         ord(ch)
     ):
@@ -221,6 +228,61 @@ def flow(block):
     )
 
 
+def code_panel(text):
+    # A line break silently changing a Python block is worse than a failed render.
+    lines = text.expandtabs(4).splitlines()
+    if not lines or not text.strip():
+        raise ValueError("Empty code sample")
+    widest = max(length(line, "ReaderCode", 1) for line in lines)
+    size = min(10, (WIDTH - 28) / widest)
+    if size < 8.5:
+        raise ValueError("Break long code lines explicitly, preserving syntax")
+    height = 36 + len(lines) * 14
+
+    def draw(c, y):
+        rect(c, LEFT, y, WIDTH, height, DARK)
+        txt(c, LEFT + 14, y + 6, "演算", 9, BOLD, "#a5e0ce")
+        lines_at(c, LEFT + 14, y + 23, lines, size, 14, "ReaderCode", PAPER)
+
+    return Element(height + 11, draw)
+
+
+def diagram(block):
+    steps = block["steps"]
+    gap = 18
+    cell = (WIDTH - gap * (len(steps) - 1)) / len(steps)
+    labels = [wrap(s, cell - 14, 10, BOLD) for s in steps]
+    heading = wrap(block["title"], WIDTH, 11, BOLD)
+    caption = wrap(block["caption"], WIDTH, 10)
+    node_h = max(map(len, labels)) * 15 + 18
+    top = len(heading) * 16 + 8
+
+    def draw(c, y):
+        lines_at(c, LEFT, y, heading, 11, 16, BOLD, DARK)
+        y += top
+        for j, lines in enumerate(labels):
+            x = LEFT + j * (cell + gap)
+            rect(c, x, y, cell, node_h, PALE if j else DARK)
+            if j:
+                mid = y + node_h / 2
+                rule(c, x - 15, mid, x - 4, mid, TEAL, 1)
+                for delta in (-3, 3):
+                    rule(c, x - 7, mid + delta, x - 4, mid, TEAL, 1)
+            for k, line in enumerate(lines):
+                txt(
+                    c,
+                    x + (cell - length(line, BOLD, 10)) / 2,
+                    y + (node_h - len(lines) * 15) / 2 + k * 15,
+                    line,
+                    10,
+                    BOLD,
+                    TEAL if j else PAPER,
+                )
+        lines_at(c, LEFT, y + node_h + 7, caption, 10, 15, FONT, MUTED)
+
+    return Element(top + node_h + 18 + len(caption) * 15, draw)
+
+
 def timeline(data):
     labels = data["lanes"]
     scale = (WIDTH - 76) / data["end"]
@@ -348,7 +410,9 @@ def elements(chapter, index):
         elif kind in ("table", "flow"):
             elems.append(flow(b))
         elif kind == "code":
-            elems.append(callout("演算", b["text"]))
+            elems.append(code_panel(b["text"]))
+        elif kind == "steps":
+            elems.append(diagram(b))
         else:
             raise ValueError(kind)
         illustration = b.get("timeline")
@@ -394,10 +458,21 @@ def decorate(c, book, page, section, subtitle):
     txt(c, LEFT, 19, book.get("running_title", book["title"]), 8.4, FONT, MUTED)
     if len(section) > 22:
         section = section[:21] + "…"
+    if (
+        length(book.get("running_title", book["title"]), FONT, 8.4)
+        + length(section, FONT, 8.4)
+        > WIDTH - 14
+    ):
+        raise ValueError("Use a shorter running_title to keep the header readable")
     txt(c, RIGHT - length(section, FONT, 8.4), 19, section, 8.4, FONT, MUTED)
     rule(c, LEFT, 36, RIGHT, 36)
     rule(c, LEFT, H - 38, RIGHT, H - 38)
+    if length(subtitle, FONT, 8.3) > WIDTH - 68:
+        raise ValueError("Shorten the chapter title for the running footer")
     txt(c, LEFT, H - 30, subtitle, 8.3, FONT, MUTED)
+    if not (section == "目录" and subtitle == "点击章节标题可跳转"):
+        txt(c, RIGHT - 56, H - 30, "目录", 8.3, BOLD, TEAL)
+        c.linkRect("", "contents0", (RIGHT - 60, 14, RIGHT - 30, 34), thickness=0)
     num = str(page)
     txt(
         c,
@@ -408,6 +483,35 @@ def decorate(c, book, page, section, subtitle):
         "Helvetica-Bold",
         TEAL,
     )
+
+
+def cover_pattern(c, top, bottom):
+    """Fit a vector illustration in the remaining space without moving cover text."""
+    if bottom - top < 96:
+        return
+    scale = min(WIDTH / 20, (bottom - top) / 10)
+    x0, y0 = W / 2, (top + bottom) / 2 - 4.1 * scale
+    tones = ("#a1c6bb", "#79aba5", "#4a8984", "#23625e")
+    for i in range(10):
+        for j in range(10):
+            raised = 3 <= i < 7 and 3 <= j < 7
+            x = x0 + (i - j) * scale
+            y = y0 + (i + j) * scale * 0.44
+            if raised:
+                rule(c, x, y, x, y - 1.1 * scale, "#91aaa5")
+                y -= 1.1 * scale
+            tile = c.beginPath()
+            tile.moveTo(x, H - y)
+            for dx, dy in ((0.95, 0.42), (0, 0.84), (-0.95, 0.42)):
+                tile.lineTo(x + dx * scale, H - y - dy * scale)
+            tile.close()
+            tone = (
+                ("#e07e44" if i % 2 else ACCENT)
+                if raised
+                else tones[(i // 2 + j // 3) % 4]
+            )
+            c.setFillColor(HexColor(tone))
+            c.drawPath(tile, fill=1, stroke=0)
 
 
 def cover(c, book):
@@ -428,15 +532,18 @@ def cover(c, book):
     if book.get("provenance"):
         txt(c, LEFT, y, "关于材料", 10.1, BOLD, TEAL)
         ls = wrap(book["provenance"], WIDTH - 10, 10.5)
-        if y + 20 + len(ls) * 16.5 > H - 200:
-            raise ValueError("Cover notes overlap progress diagram")
         lines_at(c, LEFT, y + 20, ls, 10.5, 16.5, FONT, MUTED)
-    # Ordered, scaled diagram of the book's progression; no private source media.
+        y += 20 + len(ls) * 16.5 + 10
     stages = book.get("cover_stages", [])
+    if y > H - 145 or (stages and y > H - 185):
+        raise ValueError("Shorten the cover notes or subtitle")
+    cover_pattern(c, y, H - (196 if stages else 100))
     if stages:
         y = H - 180
         bw = WIDTH / len(stages)
         for i, s in enumerate(stages):
+            if len(wrap(s, bw - 6, 10.5, BOLD)) > 5:
+                raise ValueError("Shorten the cover stage labels")
             rect(
                 c,
                 LEFT + i * bw,
@@ -458,6 +565,7 @@ def cover(c, book):
     rule(c, LEFT, H - 84, RIGHT, H - 84)
     txt(c, LEFT, H - 67, book["group"], 10.7, BOLD, DARK)
     txt(c, LEFT, H - 46, book["period"], 10.3, FONT, MUTED)
+    c.linkRect("", "contents0", (LEFT, H - 360, RIGHT, H - 90), thickness=0)
     c.showPage()
 
 
@@ -478,13 +586,10 @@ def wrap_url(url, size):
 
 def draw_chat_links(c, book, urls, remotes, first_page):
     """Print exact addresses and add a browser action only for a web URL."""
-    title = "群聊原始链接"
+    title = LINK_TITLE
     size, leading = 10, 15
     page = first_page
-    anchor = "chat-link-appendix"
-    chapter_ids = {chapter["id"] for chapter in book["chapters"]}
-    while anchor in chapter_ids:
-        anchor += "-"
+    anchor = "guide-links"
     c.bookmarkPage(anchor)
     c.addOutlineEntry(title, anchor)
     decorate(c, book, page, "附录", title)
@@ -511,23 +616,122 @@ def draw_chat_links(c, book, urls, remotes, first_page):
     return page - first_page + 1
 
 
+def contents_groups(chapters, byid):
+    """Measure wrapped titles, questions and part headings, including page restarts."""
+    groups, group = [], []
+    used = 0
+    for ch in chapters:
+        part = byid.get(ch["id"])
+        base = 10 + len(wrap(ch["title"], WIDTH - 73, 12.7, BOLD)) * 16
+        if ch.get("question"):
+            base += 3 + len(wrap(ch["question"], WIDTH - 53, 9.45)) * 13
+        if base + (21 if part else 0) > H - 175:
+            raise ValueError("Shorten the contents entry")
+        heading = 21 if part and (not group or byid.get(group[-1]["id"]) != part) else 0
+        if group and used + base + heading > H - 175:
+            groups.append(group)
+            group, used = [], 0
+            heading = 21 if part else 0
+        group.append(ch)
+        used += base + heading
+    if group:
+        groups.append(group)
+    return groups
+
+
+def guide_pages(book, key):
+    pages = []
+    y = 98
+    for entry in book.get(key, []):
+        title, detail = guide_fields(entry, key)
+        heading = wrap(title, WIDTH - 22, 12, BOLD)
+        lines = wrap(detail, WIDTH, 10.45) if detail else []
+        h = 16 * len(heading) + 16 * len(lines) + 40
+        if h > H - 151 or len(entry["chapters"]) > int(WIDTH // 51):
+            raise ValueError(f"Split long {key} entries")
+        if not pages or y + h > H - 52:
+            pages.append([])
+            y = 98
+        pages[-1].append((entry, heading, lines, y))
+        y += h
+    return pages
+
+
+def draw_guide(c, book, key, pages, first, starts):
+    title = TITLES[key]
+    for n, page in enumerate(pages, first):
+        if n == first:
+            c.bookmarkPage("guide-" + key)
+            c.addOutlineEntry(title, "guide-" + key)
+        decorate(c, book, n, "导读", title)
+        txt(c, LEFT, 50, title, 22, BOLD, DARK)
+        for entry, head, desc, y in page:
+            rule(c, LEFT, y - 6, RIGHT, y - 6)
+            lines_at(c, LEFT, y, head, 12, 16, BOLD, TEAL if entry.get("url") else DARK)
+            if entry.get("url"):
+                txt(c, RIGHT - 13, y, "↗", 11, FONT, TEAL)
+                c.linkURL(
+                    entry["url"],
+                    (LEFT, H - y - 16 * len(head), RIGHT, H - y + 3),
+                    thickness=0,
+                )
+            y += len(head) * 16 + 4
+            lines_at(c, LEFT, y, desc, 10.45, 16, FONT, INK)
+            y += len(desc) * 16 + 5
+            for j, cid in enumerate(entry["chapters"]):
+                x = LEFT + 51 * j
+                txt(c, x, y, f"第 {starts[cid]} 页", 9.35, BOLD, TEAL)
+                c.linkRect("", cid, (x, H - y - 14, x + 48, H - y + 4), thickness=0)
+        c.showPage()
+
+
 def build(book, path, source=None):
     excluded = reader_exclusions(source if source is not None else book)
-    validate_reader_manuscript(book, excluded)
+    book = prepare_reader(book, source)
     chapters = book["chapters"]
     if not chapters or len({ch["id"] for ch in chapters}) != len(chapters):
         raise ValueError("Expected chapters with unique IDs")
+    if any(
+        ch["id"].startswith(("contents", "guide-")) or ch["id"] == "cover"
+        for ch in chapters
+    ):
+        raise ValueError("Reserved chapter ID")
     sections = book.get("parts", [])
     byid = {id_: part["title"] for part in sections for id_ in part["chapters"]}
     chpages = [paginate(elements(ch, i)) for i, ch in enumerate(chapters, 1)]
-    # Split contents by a known maximum row count, keeping entries and their links together.
-    count = (len(chapters) + 8) // 9
-    groups = [
-        chapters[i * len(chapters) // count : (i + 1) * len(chapters) // count]
-        for i in range(count)
-    ]
+    groups = contents_groups(chapters, byid)
+    guides = {key: guide_pages(book, key) for key in FRONT + BACK if book.get(key)}
+    if source is not None:
+        urls = reader_links(source)
+        remotes = reader_remotes(source)
+    else:
+        urls = book.get("chat_links", [])
+        if not isinstance(urls, list) or any(
+            not isinstance(url, str) or urlparse(url).scheme not in ("http", "https")
+            for url in urls
+        ):
+            raise ValueError("chat_links must contain HTTP(S) addresses")
+        urls = list(
+            dict.fromkeys(
+                safe for url in urls if (safe := reader_url(url, excluded)) is not None
+            )
+        )
+        remotes = book.get("chat_remotes", [])
+        if not isinstance(remotes, list) or any(
+            not isinstance(remote, str) for remote in remotes
+        ):
+            raise ValueError("chat_remotes must be a list of Git clone addresses")
+        remotes = list(
+            dict.fromkeys(
+                remote for remote in remotes if is_reader_remote(remote, excluded)
+            )
+        )
+    shortcuts = {key: TITLES[key] for key in guides}
+    if urls or remotes:
+        shortcuts["links"] = LINK_TITLE
+    front_pages = sum(len(guides.get(key, [])) for key in FRONT)
     starts = {}
-    cur = 2 + len(groups)
+    cur = 2 + len(groups) + front_pages
     for ch, pages in zip(chapters, chpages):
         starts[ch["id"]] = cur
         cur += len(pages)
@@ -571,9 +775,18 @@ def build(book, path, source=None):
             )
             rule(c, LEFT + 29, end - 4, RIGHT, end - 4)
             cur = end + 3
-        if cur > H - 47:
+        if cur > H - 80:
             raise ValueError("Contents page overflow")
+        for j, (key, label) in enumerate(shortcuts.items()):
+            x = LEFT + j * 84
+            txt(c, x, H - 67, label, 9.5, BOLD, TEAL)
+            c.linkRect("", "guide-" + key, (x, 51, x + 80, 73), thickness=0)
         c.showPage()
+    first = 2 + len(groups)
+    for key in FRONT:
+        items = guides.get(key, [])
+        draw_guide(c, book, key, items, first, starts)
+        first += len(items)
     for idx, (ch, pages) in enumerate(zip(chapters, chpages), 1):
         for offset, blocks in enumerate(pages):
             if not offset:
@@ -591,67 +804,11 @@ def build(book, path, source=None):
                 b.draw(c, y)
                 y += b.height
             c.showPage()
-    index_items = book.get("index", [])
-    if index_items:
-        page = sum(map(len, chpages)) + len(groups) + 2
-        c.bookmarkPage("termindex")
-        c.addOutlineEntry("按问题查阅", "termindex")
-        decorate(c, book, page, "索引", "点击页码可跳转至对应章节")
-        txt(c, LEFT, 50, "按问题查阅", 23, BOLD, DARK)
-        y = 97
-        for entry in index_items:
-            ids = entry["chapters"]
-            dests = "  /  ".join(str(starts[i]) for i in ids)
-            ls = wrap(entry["terms"], WIDTH - length(dests, BOLD, 11) - 22, 11)
-            lines_at(c, LEFT, y, ls, 11, 15)
-            x = RIGHT - length(dests, BOLD, 11)
-            for j, i in enumerate(ids):
-                pg = str(starts[i])
-                pw = length(pg, BOLD, 11)
-                txt(c, x, y, pg, 11, BOLD, TEAL)
-                c.linkRect(
-                    "",
-                    i,
-                    (x - 3, H - y - 15, x + pw + 3, H - y + 2),
-                    relative=0,
-                    thickness=0,
-                )
-                x += pw
-                if j < len(ids) - 1:
-                    div = "  /  "
-                    txt(c, x, y, div, 11, BOLD, MUTED)
-                    x += length(div, BOLD, 11)
-            y += len(ls) * 15 + 11
-            rule(c, LEFT, y - 5, RIGHT, y - 5)
-        if y > H - 41:
-            raise ValueError("Index overflow")
-        c.showPage()
-    pages = sum(map(len, chpages)) + len(groups) + 1 + bool(index_items)
-    if source is not None:
-        urls = reader_links(source)
-        remotes = reader_remotes(source)
-    else:
-        urls = book.get("chat_links", [])
-        if not isinstance(urls, list) or any(
-            not isinstance(url, str) or urlparse(url).scheme not in ("http", "https")
-            for url in urls
-        ):
-            raise ValueError("chat_links must contain HTTP(S) addresses")
-        urls = list(
-            dict.fromkeys(
-                safe for url in urls if (safe := reader_url(url, excluded)) is not None
-            )
-        )
-        remotes = book.get("chat_remotes", [])
-        if not isinstance(remotes, list) or any(
-            not isinstance(remote, str) for remote in remotes
-        ):
-            raise ValueError("chat_remotes must be a list of Git clone addresses")
-        remotes = list(
-            dict.fromkeys(
-                remote for remote in remotes if is_reader_remote(remote, excluded)
-            )
-        )
+    pages = front_pages + sum(map(len, chpages)) + len(groups) + 1
+    for key in BACK:
+        items = guides.get(key, [])
+        draw_guide(c, book, key, items, pages + 1, starts)
+        pages += len(items)
     if urls or remotes:
         pages += draw_chat_links(c, book, urls, remotes, pages + 1)
     c.save()

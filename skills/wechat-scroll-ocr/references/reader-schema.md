@@ -10,9 +10,37 @@
 
 ## 书稿
 
-`book.json` 含 `title`、`subtitle`、`group`、`period` 与 `chapters`。`group` 和 `period` 写封面上要显示的群名、实际时间范围。每章含 `id`、`title`、`lead`、`blocks`、`evidence`；`evidence` 是可追溯的原消息 ID。可带 `question`（目录导读）、`covers`（私有术语）、`sources`（`title` 与公共 `url`）。章末 `sources` 用于编者的延伸阅读。渲染时通过 `--source` 传入完整聊天来源，生成可单独查阅的群聊原始链接索引。
+`book.json` 含 `title`、`subtitle`、`period` 与 `chapters`。`period` 写实际时间范围。默认封面只显示「技术专题」。用户明确要求署群名时才同时提供 `group` 和 `show_group: true`。标题、页眉、作者和其他字段需自行去标识。每章含 `id`、`title`、`lead`、`blocks`、`evidence`；`evidence` 是可追溯的原消息 ID。可带 `question`（目录导读）、`covers`（私有术语）、`sources`（`title` 与公共 `url`）。章末 `sources` 用于编者的延伸阅读。渲染时通过 `--source` 传入完整聊天来源，生成可单独查阅的资料索引。先筛掉不宜公开的地址，再清理已知追踪参数。手写在正文中的链接须先清理。共享来源与章末补查资料需区分。
 
 正文块支持 `{"type":"p","text":"…"}`、`h2`、`code`、`{"type":"box","title":"…","text":"…"}` 和 `{"type":"table","headers":["情形","后果"],"rows":[["…","…"]]}`。表格的列数要一致。每块可附自制的向量时间轴 `timeline`，其字段为 `title`、`unit`、`end`、`ticks`、`lanes`。每条泳道含 `name` 和若干 `segments`，每段含 `start`、`end`、`label`。正文中新制图的标签、数据和单位应逐项核对。封面可用 `cover_lines`、`cover_note`、`cover_stages`，`provenance` 可说明材料范围。分编可用 `parts:[{title,chapters:[章节 ID]}]`，问题索引用 `index:[{terms,chapters:[章节 ID]}]`。
+
+## 提供问题入口和教学案例
+
+长读本在书稿顶层加入以下可选数组。每个非空数组会单独起页。若短月报只有一两条导读，放进 `question`、章内 `box` 和章末 `sources`，让读者少翻几页。导读自动分页，条目里的 `chapters` 是按阅读顺序排列的已有章节 ID，每项一到八个且不重复。章节 ID 避开 `cover` 和以 `contents` 或 `guide-` 开头的内部名称。项目标题跳转至公开入口，页码跳回相应章节。只有项目名时省略 `url`，说明哪些信息无法核实。
+
+```json
+{
+  "routes": [{"title":"复查坐标计算","text":"从一个二维坐标开始，检查它指向的元素。","chapters":["layout"]}],
+  "glossary": [{"title":"步长","text":"沿某一维走一步时线性偏移的变化量。这里以元素计。","chapters":["layout"]}],
+  "projects": [{"title":"教学数组库","text":"从索引测试入手，比较连续数组和转置视图的偏移。","url":"https://example.org/arrays/tests","chapters":["layout"]}]
+}
+```
+
+在章节的 `blocks` 中可加入如下案例。案例标题可作知识点的 `heading`。用 `problem` 交代输入和待判断的问题，`reasoning` 逐步推导，`check` 提供可观察的判据或反例。`example` 可选，接受 `p`、`code`、`steps`、`table` 和 `flow` 块。`steps` 也可独立使用，绘制二至五个顺序节点，用图注解释箭头与成立条件。并行重叠用时间轴表示。代码按原行与缩进排版，制表符按四列展开，超宽时请按语法主动分行。
+
+```json
+{
+  "type":"case",
+  "title":"按步长检查一次访问",
+  "problem":"两行三列，按行连续。第二行第三列距首地址多少字节？",
+  "example":[
+    {"type":"steps","title":"从坐标到地址","steps":["坐标 (1, 2)","偏移 5 项","偏移 20 字节"],"caption":"下标从零开始，每项四字节，行间无填充。"},
+    {"type":"code","text":"offset = (1 * 3 + 2) * 4"}
+  ],
+  "reasoning":"先跨过首行的三项，再跳过两项，共五项。乘以每项四字节，得到二十字节。",
+  "check":"若每行实际占四项，改用行步长四，结果变为二十四字节。"
+}
+```
 
 ## 知识点与覆盖边界
 

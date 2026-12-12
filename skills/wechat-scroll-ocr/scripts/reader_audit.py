@@ -13,11 +13,10 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from chat_links import (
-    reader_exclusions,
     reader_links,
     reader_remotes,
-    validate_reader_manuscript,
 )
+from reader_guide import BACK, FRONT, LINK_TITLE, TITLES, guide_fields, prepare_reader
 from report_workflow import atomic_json, hash_file, json_file, json_hash, json_lines
 
 
@@ -65,6 +64,10 @@ def chapter_fields(ch):
         kind = block["type"]
         if kind in ("h2", "p", "code"):
             yield block["text"]
+        elif kind == "steps":
+            yield block["title"]
+            yield from block["steps"]
+            yield block["caption"]
         elif kind == "box":
             yield block["title"]
             yield block["text"]
@@ -233,7 +236,32 @@ def independent_geometry(pdf):
     return len(pages)
 
 
-def check_manuscript(book, pages, starts):
+def navigation(reader):
+    """Resolve page objects, rejecting invalid destinations and unexpected actions."""
+    page_for = {p.indirect_reference.idnum: i for i, p in enumerate(reader.pages)}
+    internal, external = defaultdict(list), defaultdict(list)
+    for i, page in enumerate(reader.pages):
+        for ref in page.get("/Annots", []):
+            obj = ref.get_object()
+            x, y, xx, yy = map(float, obj["/Rect"])
+            if obj.get("/Subtype") != "/Link" or not (
+                0 <= x < xx <= page.mediabox.width
+                and 0 <= y < yy <= page.mediabox.height
+            ):
+                raise ValueError(f"Invalid reader annotation on page {i+1}")
+            if "/Dest" in obj and "/A" not in obj:
+                target = page_for.get(getattr(obj["/Dest"][0], "idnum", None))
+                if target is None:
+                    raise ValueError(f"Invalid internal link on page {i+1}")
+                internal[i].append(target)
+            elif obj.get("/A", {}).get("/S") == "/URI":
+                external[i].append(str(obj["/A"]["/URI"]))
+            else:
+                raise ValueError(f"Unsupported reader action on page {i+1}")
+    return internal, external
+
+
+def check_manuscript(book, pages, starts, bookmarks, internal, external, has_links):
     """Independently reconstruct the reader's visible manuscript and page furniture."""
     chapters = book["chapters"]
     cover = [
@@ -263,42 +291,97 @@ def check_manuscript(book, pages, starts):
     parts = {
         key: part["title"] for part in book.get("parts", []) for key in part["chapters"]
     }
-    toc_count = (len(chapters) + 8) // 9
     if (
         len(starts) != len(chapters)
         or not starts
         or starts != sorted(set(starts))
-        or starts[0] != 1 + toc_count
         or starts[-1] >= len(pages)
     ):
         raise ValueError("Chapter bookmarks do not match the table of contents")
-    for group in range(toc_count):
-        expected = [running, "目录", "点击章节标题可跳转", str(group + 2), "目录"]
+
+    def location(title):
+        matches = [i for i, label in bookmarks if label == norm(title)]
+        if len(matches) != 1:
+            raise ValueError("Missing or duplicated guide bookmark")
+        return matches[0]
+
+    guides = {key: location(TITLES[key]) for key in FRONT + BACK if book.get(key)}
+    front = [guides[k] for k in FRONT if k in guides] + [starts[0]]
+    back = [guides[k] for k in BACK if k in guides] + [len(pages)]
+    if (
+        front[0] < 2
+        or back[0] <= starts[-1]
+        or front + back != sorted(set(front + back))
+    ):
+        raise ValueError("Unexpected guide order")
+    shortcuts = [TITLES[key] for key in guides] + ([LINK_TITLE] if has_links else [])
+    jump = [location(label) for label in shortcuts]
+    if internal[0] != [1] or external[0]:
+        raise ValueError("Invalid cover links")
+    cursor = 0
+    for i in range(1, front[0]):
+        expected = [running, "目录", "点击章节标题可跳转", str(i + 1), "目录"]
+        n = len(internal[i]) - len(jump)
+        if n <= 0 or internal[i] != starts[cursor : cursor + n] + jump or external[i]:
+            raise ValueError("Wrong table of contents destination")
         previous = None
-        first = group * len(chapters) // toc_count
-        stop = (group + 1) * len(chapters) // toc_count
-        for idx, ch in enumerate(chapters[first:stop], first):
+        for idx in range(cursor, cursor + n):
+            ch = chapters[idx]
             part = parts.get(ch["id"], "")
             if part and part != previous:
                 expected.append(part)
             previous = part
-            expected.extend([f"{idx+1:02d}", ch["title"], str(starts[idx] + 1)])
-            if ch.get("question"):
-                expected.append(ch["question"])
-        equal(expected, pages[group + 1], f"contents page {group+2}")
+            expected.extend(
+                [
+                    f"{idx+1:02d}",
+                    ch["title"],
+                    str(starts[idx] + 1),
+                    ch.get("question", ""),
+                ]
+            )
+        equal(expected + shortcuts, pages[i], f"contents page {i+1}")
+        cursor += n
+    if cursor != len(chapters):
+        raise ValueError("Incomplete table of contents")
+    page_by_id = {ch["id"]: n for ch, n in zip(chapters, starts)}
+    for key, start in guides.items():
+        bounds = front if key in FRONT else back
+        stop = bounds[bounds.index(start) + 1]
+        entries = iter(book[key])
+        title = TITLES[key]
+        for i in range(start, stop):
+            expected = [running, "导读", title, "目录", str(i + 1), title]
+            targets = [1]
+            links = []
+            while len(targets) < len(internal[i]):
+                entry = next(entries, None)
+                if not entry:
+                    raise ValueError("Unexpected guide entry")
+                label, detail = guide_fields(entry, key)
+                expected.append(label)
+                if entry.get("url"):
+                    expected.append("↗")
+                    links.append(entry["url"])
+                expected.append(detail)
+                for cid in entry["chapters"]:
+                    targets.append(page_by_id[cid])
+                    expected.append(f"第{targets[-1]+1}页")
+            if len(targets) == 1 or internal[i] != targets or external[i] != links:
+                raise ValueError(f"Wrong guide links on page {i+1}")
+            equal(expected, pages[i], f"guide page {i+1}")
+        if next(entries, None) is not None:
+            raise ValueError("Missing guide entries")
     count = 0
     for idx, ch in enumerate(chapters):
         start = starts[idx]
-        end = (
-            starts[idx + 1]
-            if idx + 1 < len(starts)
-            else len(pages) - bool(book.get("index"))
-        )
+        end = starts[idx + 1] if idx + 1 < len(starts) else back[0]
         part = parts.get(ch["id"], "技术读本")
         part = part if len(part) <= 22 else part[:21] + "…"
         content = []
         for j in range(start, end):
-            prefix = norm(running + part + ch["title"] + str(j + 1))
+            if internal[j] != [1]:
+                raise ValueError("Wrong chapter return link")
+            prefix = norm(running + part + ch["title"] + "目录" + str(j + 1))
             if not pages[j].startswith(prefix):
                 raise ValueError(f"Unexpected page header on {j+1}")
             content.append(pages[j][len(prefix) :])
@@ -307,6 +390,8 @@ def check_manuscript(book, pages, starts):
             kind = block["type"]
             if kind in ("p", "h2"):
                 expected.append(block["text"])
+            elif kind == "steps":
+                expected.extend([block["title"], *block["steps"], block["caption"]])
             elif kind == "code":
                 expected.extend(["演算", block["text"]])
             elif kind == "box":
@@ -323,22 +408,12 @@ def check_manuscript(book, pages, starts):
             expected.append("延伸阅读")
         for source in sources:
             expected.extend(["↗", source["title"]])
+        if [item["url"] for item in sources] != [
+            url for i in range(start, end) for url in external[i]
+        ]:
+            raise ValueError("Chapter source targets differ from manuscript order")
         equal(expected, "".join(content), ch["id"])
         count += sum(1 for s in chapter_fields(ch) if norm(s))
-    if book.get("index"):
-        expected = [
-            running,
-            "索引",
-            "点击页码可跳转至对应章节",
-            str(len(pages)),
-            "按问题查阅",
-        ]
-        page_by_id = {ch["id"]: str(n + 1) for ch, n in zip(chapters, starts)}
-        for entry in book["index"]:
-            expected.extend(
-                [entry["terms"], "/".join(page_by_id[cid] for cid in entry["chapters"])]
-            )
-        equal(expected, pages[-1], "index")
     return count
 
 
@@ -352,7 +427,7 @@ def uri_annotations(page):
 
 def verify_link_appendix(reader, pages, bookmarks, running, urls, remotes):
     """Check visible URL text and every clickable target, including continued entries."""
-    title = "群聊原始链接"
+    title = LINK_TITLE
     expected = urls + remotes
     starts = [n for n, label in bookmarks if label == title]
     if not expected:
@@ -368,7 +443,12 @@ def verify_link_appendix(reader, pages, bookmarks, running, urls, remotes):
     for i in range(start, len(pages)):
         prefix = "".join(
             (
-                running + "附录" + title + str(i + 1) + (title if i == start else "")
+                running
+                + "附录"
+                + title
+                + "目录"
+                + str(i + 1)
+                + (title if i == start else "")
             ).split()
         )
         compact = "".join(pages[i].split())
@@ -490,15 +570,19 @@ def privacy(source, book, page_texts):
         ):
             raise ValueError("A sender/time transcript header appears in the reader")
     # Whole natural-language messages, not isolated shared API names or formulas.
-    body = norm("\n".join(t for ch in book["chapters"] for t in chapter_fields(ch)))
+    body = norm(
+        text
+        + "\n"
+        + "\n".join(t for ch in book["chapters"] for t in chapter_fields(ch))
+    )
     for row in source["rows"]:
         raw = row.get("text", "")
-        if len(raw) < 74:
+        if len(raw) < 40:
             continue
         natural = (
-            len(re.findall(r"[\u3400-\u9fff]", raw)) >= 26 or len(raw.split()) >= 22
+            len(re.findall(r"[\u3400-\u9fff]", raw)) >= 16 or len(raw.split()) >= 12
         )
-        if natural and re.search(r"[。！？!?；;]", raw) and norm(raw) in body:
+        if natural and norm(raw) in body:
             raise ValueError(
                 "A full source message appears verbatim in the reader: " + row["id"]
             )
@@ -508,7 +592,7 @@ def verify(args, *, source_images=()):
     from pypdf import PdfReader
 
     source, book = json_file(args.source), json_file(args.book)
-    validate_reader_manuscript(book, reader_exclusions(source))
+    book = prepare_reader(book, source)
     concepts = array_file(args.concepts, "concepts")
     mapping = array_file(args.mapping, "mapping") if args.mapping else None
     inventory = array_file(args.inventory, "topics") if args.inventory else None
@@ -547,13 +631,19 @@ def verify(args, *, source_images=()):
         chat_urls,
         chat_remotes,
     )
-    fields = check_manuscript(book, pages[:manuscript_end], starts)
-    urls = {s["url"] for c in book["chapters"] for s in c.get("sources", [])}
-    found = set()
-    for page in reader.pages[:manuscript_end]:
-        found.update(url for url, _ in uri_annotations(page))
-    if urls != found:
-        raise ValueError("External links differ between the manuscript and the PDF")
+    internal, external = navigation(reader)
+    if any(internal[i] != [1] for i in range(manuscript_end, total)):
+        raise ValueError("Wrong resource index return link")
+    fields = check_manuscript(
+        book,
+        pages[:manuscript_end],
+        starts,
+        bookmarks,
+        internal,
+        external,
+        manuscript_end < total,
+    )
+    urls = {url for i in range(manuscript_end) for url in external[i]}
     visuals = verify_media(
         reader, source, args.source_audit, args.illustrations, set(source_images)
     )
@@ -581,6 +671,8 @@ def verify(args, *, source_images=()):
         pages=total,
         manuscript_fields=fields,
         source_links=len(urls),
+        guide_entries={k: len(book.get(k, [])) for k in FRONT + BACK},
+        internal_links=sum(map(len, internal.values())),
         chat_links=len(chat_urls),
         git_clone_addresses=len(chat_remotes),
         approved_raster_assets=visuals,
@@ -588,6 +680,7 @@ def verify(args, *, source_images=()):
             manuscript_text=True,
             all_pages_rendered=True,
             page_bounds=True,
+            navigation=True,
             concepts_and_sources=True,
             original_chat_links=True,
             source_media_excluded=True,
