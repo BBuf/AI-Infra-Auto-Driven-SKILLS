@@ -363,3 +363,14 @@ def test_tokenizer_download_matches_pinned_server_and_quoted_destination():
     assert "*.model" in tokens and "*.py" in tokens
     config["model"]["tokenizer"] = "different/tokenizer"
     assert mod.tokenizer_command(config) is None
+
+
+def test_streaming_interval_config_thresholds(tmp_path):
+    config = yaml.safe_load(next(CONFIG_ROOT.rglob("*.yaml")).read_text())
+    target = tmp_path / "case.yaml"
+    validator = load_validator()
+    for value, expected in ((0, True), (50.1, True), (-1, False), (True, False), (float("nan"), False)):
+        config.setdefault("benchmark", {})["sla"] = {"max_p99_itl_ms": value}
+        target.write_text(yaml.safe_dump(config))
+        errors = validator.validate_config(target)
+        assert (not errors) == expected, errors

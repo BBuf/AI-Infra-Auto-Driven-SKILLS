@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import itertools
+import math
 import re
 import shlex
 from collections.abc import Callable
@@ -34,6 +35,8 @@ ALLOWED_SLA_KEYS = {
     "max_p50_tpot_ms",
     "min_success_rate",
     "max_p50_e2e_ms",
+    "max_p50_itl_ms",
+    "max_p99_itl_ms",
 }
 
 DEPRECATED_SLA_KEYS = {
@@ -545,8 +548,10 @@ def validate_config(
     )
     if sla_block is None:
         sla_block = config.get("sla")
+    if sla_block is not None and not isinstance(sla_block, dict):
+        errors.append("sla: expected a mapping of thresholds")
     if isinstance(sla_block, dict):
-        for key in sla_block:
+        for key, value in sla_block.items():
             if key in DEPRECATED_SLA_KEYS:
                 errors.append(
                     f"sla: {key!r} is deprecated; use {DEPRECATED_SLA_KEYS[key]!r} (see references/result-schema.md)"
@@ -555,6 +560,14 @@ def validate_config(
                 errors.append(
                     f"sla: unknown key {key!r}; allowed keys are {sorted(ALLOWED_SLA_KEYS)}"
                 )
+
+            elif (
+                type(value) not in (int, float)
+                or (isinstance(value, float) and not math.isfinite(value))
+                or value < 0
+                or (key == "min_success_rate" and value > 1)
+            ):
+                errors.append(f"sla: invalid threshold for {key}: {value!r}")
 
     return errors
 

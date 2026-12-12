@@ -355,6 +355,17 @@ class CompareBenchmarkResultsTest(unittest.TestCase):
         for row in rows[1:]:
             self.assertIn(row["candidate_id"], report)
 
+    def test_streaming_interval_is_an_independent_gate(self):
+        for stat in ("p50", "p99"):
+            row = {"framework": "sglang", "status": "ok", "workload": {"streaming": True},
+                   "sla": {"passed": True, f"max_{stat}_itl_ms": 50},
+                   "metrics": {"request_throughput": 42, "p50_tpot_ms": 6}}
+            for interval, ok in ((None, False), (80, False), (50, True)):
+                row["metrics"][f"{stat}_itl_ms"] = interval
+                self.assertEqual(bool(self.mod.best_by_framework_and_scenario([row])), ok)
+            row["workload"]["streaming"] = False
+            self.assertEqual(self.mod.best_by_framework_and_scenario([row]), [])
+
     def test_archived_tail_limits_use_the_matching_percentile(self) -> None:
         for metric in ("ttft", "tpot", "e2e"):
             with self.subTest(metric=metric):

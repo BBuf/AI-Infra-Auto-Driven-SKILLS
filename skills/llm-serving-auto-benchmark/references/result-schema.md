@@ -13,6 +13,8 @@ must agree.
 | `max_p50_ttft_ms` | both | float, milliseconds, p50 |
 | `max_p50_tpot_ms` | both | float, milliseconds, p50 |
 | `max_p50_e2e_ms` | both | float, milliseconds, median whole-request latency |
+| `max_p50_itl_ms` | both | float, median observed streaming interval in ms |
+| `max_p99_itl_ms` | both | float, 99th percentile observed streaming interval in ms |
 | `min_success_rate` | both | float in [0, 1] |
 | `passed` | result only | bool; recomputed after the run |
 

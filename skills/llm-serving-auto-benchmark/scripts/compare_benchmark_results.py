@@ -88,6 +88,8 @@ def _exclusion_reason(row: dict[str, Any]) -> str:
         ("max_p50_ttft_ms", "p50_ttft_ms"),
         ("max_p50_tpot_ms", "p50_tpot_ms"),
         ("max_p50_e2e_ms", "p50_e2e_ms"),
+        ("max_p50_itl_ms", "p50_itl_ms"),
+        ("max_p99_itl_ms", "p99_itl_ms"),
         ("max_p99_ttft_ms", "p99_ttft_ms"),
         ("max_p99_tpot_ms", "p99_tpot_ms"),
         ("max_p99_e2e_ms", "p99_e2e_ms"),
@@ -95,6 +97,8 @@ def _exclusion_reason(row: dict[str, Any]) -> str:
     ):
         if threshold not in row["sla"]:
             continue
+        if metric.endswith("_itl_ms") and _get(row, "workload.streaming") is False:
+            return "Inter-token latency requires a streaming workload"
         limit = _number(row["sla"][threshold])
         measured = _number(_get(row, f"metrics.{metric}"))
         if limit is None or (metric == "success_rate" and limit > 1):
