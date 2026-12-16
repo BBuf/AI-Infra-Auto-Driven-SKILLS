@@ -508,6 +508,13 @@ Keep it healthy:
 - **Drop an entry only after its written form also reads right in a real sentence.** A pass in the
   carrier alone is not enough.
 - **Never delete measurements from the table.** Mark a superseded row instead.
+- **Never write the spoken form into `SCRIPT.md`.** The narration is also the caption, so a brand name
+  typed the way it sounds ships that spelling on screen. PR 57435 video, 2026-12-16: a pronunciation round
+  rewrote two lines to `deep gemm 的 mega moe`; the take was unchanged (the lexicon matches `gemm` / `moe`
+  case-insensitively, so both spellings synthesize identically), but the burned-in captions read
+  「deep gemm 的 mega moe」 in a film about MegaMoE. Fix the voice with a lexicon entry, never by respelling
+  the script. When a line is already recorded, restoring the written form costs nothing if the lexicon
+  covers it — the word timings only regroup — so re-synthesize that line and rebuild the captions.
 
 ## Adding an entry
 
