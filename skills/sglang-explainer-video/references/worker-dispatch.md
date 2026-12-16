@@ -130,6 +130,17 @@ earlier film. The project's `dispatch.py` keeps the full list.
 - `hf lint` `gsap_repeated_fromto_without_baseline` is a real bug, not noise: the last-authored `fromTo` "from"
   values become the resting state on seek, which left gather pieces floating outside their cards in the
   render. Fix with one `tl.set` baseline at 0 and `tl.to` steps only.
+- `hf lint` `gsap_timeline_set_initial_hide` is also real: a zero-duration `tl.set(...)` at position 0 of a
+  PAUSED timeline does not render while the playhead sits exactly at 0, so the frame's first instant shows the
+  un-hidden state — visible in the render as a flash of the finished frame during the cross-fade in. Put initial
+  states in `gsap.set(...)` (immediate, outside the timeline) or in the CSS; keep `tl.set` for later positions.
+  Put this in the dispatch text: in the Jalapeño video (2026-12-16) 22 of 24 frames came back with it, and the
+  fix across all of them was mechanical (every `tl.set` before the first `tl.to` → `gsap.set`).
+  A worker measured it with real GSAP 3.12.5 in headless Chrome the same day: on a freshly built paused timeline
+  `seek(0)` is a no-op, so the frame rendered at exactly t=0 shows its finished state
+  (`afterCreate=1 | seek0=1 | seek0.001=0`). `tl.set(..., {..., immediateRender: true})` fixes it too
+  (`seek0=0`), so the older rule above — "one `tl.set` baseline at 0" — must carry `immediateRender: true`.
+  A cover built with `fromTo` is unaffected: `fromTo` immediate-renders by default.
 - Animated counters and the data they count must follow the mechanism's order (data lands, then the counter
   climbs, then the read). A barrier frame that ran the counter to 8 before the buffers filled read as the
   opposite of the kernel.

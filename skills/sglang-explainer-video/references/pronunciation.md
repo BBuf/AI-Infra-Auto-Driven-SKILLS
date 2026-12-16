@@ -74,6 +74,9 @@ voice changes.
 | SANA | Sana | Sun Eye → **Sanai** |
 | epilogue / launch | eppy log / lawnch | Apple Log / Lounge → **epilog / Launch** |
 | denoise | 去噪 (Chinese: no spelling passes) | Denice / Denis → **去噪** |
+| asyncio | a sync I O | Ascensio (PR 56395 video, 2026-12-16) → **A-SyncIO** |
+| admission | ad mission | Emission (PR 57435 video, 2026-12-16) → **Admission** |
+| lru / LRU | L R U | Luru (same video) → **L2U** (OK~: the letters are right, Whisper writes L2U) |
 | DeepSelect | Deep Select | DickSelect (in a sentence) → **Deep Select** |
 | hmax2 / ctas (identifier part) | h max 2 / CTAs | max2 / Tasked → **Hmax2 / CTS** |
 | **Qwen** (also inside Qwen3-8B, Qwen-Image) | Kwen (`patterns`) | **user's ear, 2026-10-17** (Whisper writes QA3 for every spelling) |
@@ -587,6 +590,10 @@ kernel PR videos (2026-11-02) the user asked that every line follow Chinese read
 | 测出来的数不可信 (same video) | 可信。 cuts 不可 | 测出来的数靠不住 |
 | 再卸上游的算子 / 一个候选想留下 / 写明了边界 / 拦下过问题 (same video) | 卸上, 一个候, 选想, 明了 | 再卸载上游的算子 / 候选版本想要留下 / 明确写了边界 / 拦下了问题 |
 | 所有人和 AI / 权重要 26.62 秒 / 配上冷启动盲测 / 关键子系统 (same video) | 人和 cuts 所有人; 权重 cuts 重要 (+100 ms pause); 上冷; 关键子 | 人类和 AI 贡献者 / 权重，需要 26.62 秒 / 和冷启动的盲测配在一起 / 关键的子系统 |
+
+The `reword` rules earn their keep: in the PR 57435 video (2026-12-16) 「cache key」 was heard T again and
+went to 「缓存的键」 per the standing rule; 「beam」 alone failed at the head of a clause in the PR 56395 video
+and reads right as 「beam search」.
 
 Natural cuts (两 | 个数, 第几 | 行, 取 | 出来, 再分 | 给, 7168个) are not reported.
 seg_check does report some cuts that leave the reading alone. In the PR 48895 video, 分 | 界值, 融合路 | 径, 本 | 卡槽 | 位 and
