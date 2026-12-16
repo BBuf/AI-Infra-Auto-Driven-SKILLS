@@ -1,0 +1,10 @@
+{
+  "issue": 0,
+  "last_run": null,
+  "chats": {
+    "zh": { "group": "你的中文群名关键词", "lang": "zh" },
+    "en": { "group": "你的英文群名关键词", "lang": "en" }
+  },
+  "exclude": ["内部保密项目的代号写这里", "不想看的方向写这里"],
+  "note": "复制成 state/config.json 再改。group 是 Lark 群名关键词，用自己的账号在网页版发，不需要 chat_id。"
+}

@@ -94,6 +94,7 @@ The playbooks cover SGLang, vLLM, TensorRT-LLM, and TokenSpeed. Per-model diffus
 | [`wechat-scroll-ocr`](skills/wechat-scroll-ocr/) | Export a named macOS WeChat group or reuse its local archive to create a Chinese technical PDF, monthly report, or annual review with repository guides and resource links. |
 | [`discussion-daily-digest`](skills/discussion-daily-digest/) | Turn one day of discussion into a searchable, anonymous Chinese PDF that explains the questions, findings, corrections, and open issues and links to the public resources shared that day. |
 | [`model-pr-history-knowledge`](model-pr-optimization-history/) | Look up a checkpoint's implementation history and read the reviewed upstream changes before planning an optimization. |
+| [`x-infra-digest`](skills/x-infra-digest/) | Sweep the X timeline every two days for infra, agent and LLM posts, and turn them into one high-resolution long image per language, pushed to two Lark groups from your own account. |
 
 ## Model PR History
 
