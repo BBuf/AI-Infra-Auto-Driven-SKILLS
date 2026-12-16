@@ -41,6 +41,7 @@ claude -p --permission-mode bypassPermissions \
   "用 x-infra-digest skill 准备这一期：抓 X（命令行没有浏览器面板，走 scripts/collect_headless.js）、筛选、写中英两版、出长图、更新 state。第 7 步发 Lark 跳过，发送要在 app 里用我自己的账号做。全程不要问我。遇到 X 登录态失效、或筛完不足 4 条，就停下来把原因写进 state/run.log。" \
   >> "$LOG" 2>&1
 code=$?
+/usr/bin/python3 -I "$SKILL/scripts/site.py" >> "$LOG" 2>&1 && say "站点已重建" || say "站点重建失败"
 say "结束 exit=$code"
 if [ "$code" -eq 0 ]; then
   d=$(date '+%Y-%m-%d')

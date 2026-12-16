@@ -159,10 +159,35 @@ node scripts/render.js runs/<日期>/digest_en.json runs/<日期>
 
 ### 8. 收尾
 
+- 重建站点：`python3 scripts/site.py`（定时跑的时候 run.sh 会自己做）。
 - 把这期所有帖子的 id 追加进 `state/seen.json`（只存 id 和日期，不存正文）。
 - `state/config.json` 的 `issue` +1，`last_run` 改成这次的截止时间。
 - 原始抓取结果留在 `runs/<日期>/raw.json`，万一要回查。
 - 给用户报一句：发了几条、两个群各几张图、这期挑了什么、有什么拿不准的。
+
+---
+
+## 站点（tailnet 内部可访问）
+
+`https://<这台机器的 tailnet 名>/xdigest/` —— 按日期倒序列出每一期，点进去是那一期的全文，
+中英两版用按钮切，链接可以直接点，长图也挂在上面。
+
+```bash
+python3 scripts/site.py            # 从 runs/ 全量重建到 site/
+```
+
+怎么挂上去的：
+- `scripts/serve.sh` 在 `127.0.0.1:18766` 起一个静态服务，由
+  `~/Library/LaunchAgents/com.x-infra-digest-site.plist` 常驻（`KeepAlive`，开机自启）。
+- `tailscale serve --bg --set-path /xdigest 18766` 把它挂到本机的 tailnet 名下。
+- **不要用 `tailscale serve <目录>`**：macOS 的 App Store 版有沙箱限制，直接服务目录会被拒，
+  只能走「本地端口 + 代理」这条路。
+- 挂之前先 `tailscale serve status` 看一眼根路径有没有被别的服务占着；有就挂子路径，**别覆盖它**。
+
+两个注意：
+- 站点跟着这台机器走，机器关了就访问不了。
+- 本机用 curl 自测要加 `--noproxy '*'`，不然系统代理会拦 `*.ts.net`，报 SSL 错。
+  有系统代理的机器上才会这样，别人那边不受影响。
 
 ---
 
@@ -233,6 +258,9 @@ X_COOKIE=auth_token=...; ct0=...
 | `scripts/render.js` | digest.json → 高清长图；按条目分页，每张自带表头和页码 |
 | `scripts/relay.py` | 本地中转，让页面能把 PNG 读成 File（走 img+canvas） |
 | `scripts/collect_headless.js` | 无人值守抓 X（cookie + 真 Chrome），手跑时用不到 |
+| `scripts/site.py` | runs/ → 静态站点，按日期分页，中英切换 |
+| `scripts/serve.sh` | 站点的本地静态服务（18766） |
+| `scripts/com.x-infra-digest-site.plist` | 站点服务的 LaunchAgent（常驻） |
 | `scripts/when.py` | 帖子 id → 北京时间 |
 | `scripts/run.sh` | launchd 的入口，带 40 小时间隔闸 |
 | `scripts/com.x-infra-digest.plist` | LaunchAgent 原件 |
@@ -241,4 +269,5 @@ X_COOKIE=auth_token=...; ct0=...
 | `references/style.md` | 中英两版的写作规范 |
 | `state/config.json` | 两个群名、`exclude`、期数、`last_run`（本地，不提交） |
 | `state/seen.json` | 发过的帖子 id，去重用（本地，不提交） |
+| `site/` | 生成出来的站点，别手改 |
 | `runs/<日期>/` | 每期的 raw.json、digest json、png（本地，不提交） |
