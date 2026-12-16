@@ -506,6 +506,7 @@ def validate_reader_manuscript(book, excluded):
         "provenance",
         "parts",
         "index",
+        "revisions",
         "routes",
         "glossary",
         "projects",

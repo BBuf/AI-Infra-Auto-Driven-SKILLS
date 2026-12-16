@@ -11,6 +11,7 @@ import unicodedata
 import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 from pathlib import Path
+from urllib.parse import unquote
 
 from chat_links import (
     reader_links,
@@ -553,11 +554,25 @@ def verify_media(reader, source, source_audit, illustrations, evidence_hashes):
     return len(observed)
 
 
-def privacy(source, book, page_texts):
-    text = "\n".join(page_texts)
+def privacy(source, book, page_texts, *, extra=()):
+    text = "\n".join([*page_texts, *extra])
+    terms = source.get("private_terms", [])
+    if not isinstance(terms, list) or not all(
+        isinstance(t, str) and t.strip() for t in terms
+    ):
+        raise ValueError("Expected a list of nonempty private terms")
+    if source.get("group") and book.get("show_group") is not True:
+        terms = [*terms, source["group"]]
+    normalized = norm(text).casefold()
+    if any(norm(term).casefold() in normalized for term in terms):
+        raise ValueError("A private term appears in the reader")
     known = {row["id"] for row in source["rows"]}
     if any(
-        x in known for x in re.findall(r"(?<![A-Za-z0-9_])[MR][0-9]{6,}(?![0-9])", text)
+        x in known
+        for x in re.findall(
+            r"(?<![A-Za-z0-9_])(?:b[0-9]+-[A-Za-z0-9_-]+|[A-Za-z][0-9]{5,})(?![A-Za-z0-9_])",
+            text,
+        )
     ):
         raise ValueError("A private message ID appears in the reader")
     for row in source["rows"]:
@@ -647,7 +662,12 @@ def verify(args, *, source_images=()):
     visuals = verify_media(
         reader, source, args.source_audit, args.illustrations, set(source_images)
     )
-    privacy(source, book, text)
+    extra = [title for _, title in bookmarks]
+    extra.extend(str(v) for v in (reader.metadata or {}).values())
+    for links in external.values():
+        for target in links:
+            extra.extend([target, unquote(target)])
+    privacy(source, book, text, extra=extra)
     render_pages(args.pdf, total)
     files = {
         k: hash_file(getattr(args, k))
@@ -671,7 +691,12 @@ def verify(args, *, source_images=()):
         pages=total,
         manuscript_fields=fields,
         source_links=len(urls),
-        guide_entries={k: len(book.get(k, [])) for k in FRONT + BACK},
+        # Cleanup compares saved audits exactly. Keep old books' counts unchanged.
+        guide_entries={
+            k: len(book.get(k, []))
+            for k in FRONT + BACK
+            if k != "revisions" or k in book
+        },
         internal_links=sum(map(len, internal.values())),
         chat_links=len(chat_urls),
         git_clone_addresses=len(chat_remotes),

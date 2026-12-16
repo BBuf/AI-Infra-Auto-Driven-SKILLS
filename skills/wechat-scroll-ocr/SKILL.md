@@ -1,6 +1,6 @@
 ---
 name: wechat-scroll-ocr
-description: Export one named macOS WeChat group or reuse its local archive to write or revise a searchable, illustrated Chinese technical PDF (技术读本), monthly report (月报), or annual report (年报) with worked examples, source-code guides and resource links.
+description: Export one named macOS WeChat group or reuse its local archives to write, revise or incrementally update (续导、增订) a searchable, illustrated Chinese technical PDF (技术读本), monthly report (月报), or annual report (年报) with worked examples, source-code guides and resource links.
 ---
 
 # 把微信群聊编成技术读本
@@ -16,7 +16,9 @@ description: Export one named macOS WeChat group or reuse its local archive to w
 - 先让赶时间的读者看懂本期改变了什么、在什么条件下成立、下一步该查什么。长报告再用一个场景串起系统分工、专题推导和结尾复盘。封面、提要、图题和正文中，同一结论的测试条件和证据强度要一致。
 - 保留报告、可续导的原始归档和证据清单于用户的本地工作目录。上传报告、转发消息或创建定时任务需要用户指定目的地或计划。
 
-用户要保存工作留痕、隔一段时间续导，或只导出上次之后的新增记录时，先按群名查找 [已有归档与续导说明](references/archive.md#从上一次留痕续导)，以已核实的最后一条消息为衔接点。
+用户要「更新之前的总 PDF」「用最新讨论增订」时，按[增订已有读本](references/revisions.md)逐群核对旧稿、完整底稿和最近的续导清单。用 `scripts/revision_source.py` 逐批核验重叠，只计一次新增。把更正、反例和新案例写回相应章节，用 `revisions` 提供可跳转的本版导读。保留旧版，另存带版次的新 PDF。
+
+只要新增原文或续存留痕时，按[原文续导](references/archive.md#从上一次留痕续导)处理。只重写原有时段时沿用旧截止点。用户限定离线时只用已存材料。
 
 ## 确定语料范围
 
@@ -57,7 +59,7 @@ python3 scripts/reader_audit.py verify --source work/source.json --book work/boo
 
 有来源主题时使用 `--inventory`，其余情况省略。按实际文件添加 `--mapping`、`--illustrations` 或 `--source-audit`。脚本比对正文、图注、导读、知识点证据、内部跳转、外部链接和原始图像排除情况，并逐页渲染。
 
-同一范围重编时，再对照旧版 PDF 的可点击资料，包含藏在短标题下的地址。
+重编或扩大收录范围时，对照旧版 PDF 的可点击资料，包含藏在短标题下的地址。增订时传本版完整私有来源。
 
 ```sh
 python3 scripts/compare_reader_links.py --previous work/previous.pdf --current outputs/技术读本.pdf --source work/source.json

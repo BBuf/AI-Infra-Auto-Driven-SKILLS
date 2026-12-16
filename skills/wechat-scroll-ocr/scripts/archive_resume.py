@@ -15,7 +15,7 @@ class NeedsReview(ValueError):
     """A checked difference that needs a comparison with the source conversation."""
 
 
-def read_rows(document, group):
+def read_rows(document, group, *, ordered=True):
     if document.get("group") != group:
         raise NeedsReview("群名与归档不一致，请核对采集会话。")
     rows = document["rows"]
@@ -28,13 +28,15 @@ def read_rows(document, group):
         )
     if "rowsDigest" in capture and json_hash(rows) != capture["rowsDigest"]:
         raise NeedsReview("消息清单与该次采集摘要不一致，请核对源文件。")
+    if any(row.get("group", group) != group for row in rows):
+        raise NeedsReview("消息所属的会话与归档不一致。")
     stamps = []
     for index, row in enumerate(rows):
         stamp = f"{row['date']} {row['time']}"
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2} \d{2}:\d{2}", stamp):
             raise NeedsReview(f"第 {index + 1} 条记录缺少可比较的日期和分钟。")
         datetime.fromisoformat(stamp)
-        if stamps and stamp < stamps[-1]:
+        if ordered and stamps and stamp < stamps[-1]:
             raise NeedsReview(
                 f"第 {index + 1} 条记录不按时间正序排列，请回查原生复制顺序。"
             )
@@ -43,6 +45,9 @@ def read_rows(document, group):
         ):
             raise NeedsReview(f"第 {index + 1} 条记录缺少原生指纹、发送者或正文。")
         stamps.append(stamp)
+    end = document.get("end")
+    if end and date.fromisoformat(end) < date.fromisoformat(max(stamps)[:10]):
+        raise NeedsReview("记录超出来源标注的截止日。")
     return rows, stamps
 
 
@@ -76,14 +81,7 @@ def visible_anchor_position(old_rows, new_rows, size):
     return positions[0]
 
 
-def compare(archive_path, candidate_path):
-    manifest = json.loads(archive_path.read_bytes())
-    if manifest["schema"] != "wechat-export-archive-v1":
-        raise NeedsReview("无法识别归档清单的格式。")
-    group = manifest["group"]
-    if not isinstance(group, str) or not group.strip():
-        raise NeedsReview("归档清单没有可核实的群名。")
-    source = manifest["files"]["source"]
+def checked_source(archive_path, source):
     root = archive_path.resolve().parent
     relative = Path(source["path"])
     location = (root / relative).resolve()
@@ -92,8 +90,24 @@ def compare(archive_path, candidate_path):
     stored = location.read_bytes()
     if hashlib.sha256(stored).hexdigest() != source["sha256"]:
         raise NeedsReview("归档源文件与留存的 SHA-256 不一致。")
-    old_rows, old_stamps = read_rows(json.loads(stored), group)
-    candidate = json.loads(candidate_path.read_bytes())
+    return json.loads(stored)
+
+
+def compare(archive_path, candidate_path):
+    manifest = json.loads(archive_path.read_bytes())
+    previous = checked_source(archive_path, manifest["files"]["source"])
+    return compare_documents(
+        manifest, previous, json.loads(candidate_path.read_bytes())
+    )
+
+
+def compare_documents(manifest, previous, candidate, *, history=None):
+    if manifest["schema"] != "wechat-export-archive-v1":
+        raise NeedsReview("无法识别归档清单的格式。")
+    group = manifest["group"]
+    if not isinstance(group, str) or not group.strip():
+        raise NeedsReview("归档清单没有可核实的群名。")
+    old_rows, old_stamps = read_rows(previous, group)
     new_rows, new_stamps = read_rows(candidate, group)
     resume = manifest["resume"]
     anchors = resume["ordered_fingerprints"]
@@ -109,6 +123,10 @@ def compare(archive_path, candidate_path):
         or find_anchors(old_fingerprints, anchors) != [len(old_rows) - len(anchors)]
     ):
         raise NeedsReview("归档清单的末段日期或连续指纹无法在旧源末尾唯一定位。")
+    for data in (previous, candidate):
+        for origin in (data, data.get("capture") or {}):
+            if origin.get("timezone", resume["timezone"]) != resume["timezone"]:
+                raise NeedsReview("来源时区与归档不一致。")
     positions = find_anchors([r["fingerprint"] for r in new_rows], anchors)
     if len(positions) > 1:
         raise NeedsReview("旧末段在新导出中多次出现，请扩大重叠区间并回查。")
@@ -119,6 +137,15 @@ def compare(archive_path, candidate_path):
     )
     boundary = position + len(anchors)
     old_start = len(old_rows) - boundary
+    if old_start <= 0 and history is not None and len(history) > len(old_rows):
+        # A short checkpoint can be extended only with verified history. Keep
+        # its original native fingerprints and compare the entire longer seam.
+        prefix = history[: -len(old_rows)]
+        old_rows = prefix + old_rows
+        old_stamps = [f"{r['date']} {r['time']}" for r in prefix] + old_stamps
+        old_start = len(old_rows) - boundary
+        if visible_anchor_position(old_rows, new_rows, len(anchors)) != position:
+            raise NeedsReview("完整历史与续导窗口的衔接位置不一致。")
     if old_start < 0:
         raise NeedsReview("新导出的重叠段比整份旧源还长，可能包含较早补入的记录。")
     start_day = candidate.get("start")

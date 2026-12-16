@@ -738,6 +738,15 @@ def build(book, path, source=None):
     shortcuts = {key: TITLES[key] for key in guides}
     if urls or remotes:
         shortcuts["links"] = LINK_TITLE
+    # Keep the original spacing when possible. In a full row the labels
+    # have different widths, so distribute just the space between them.
+    shortcut_widths = [84] * len(shortcuts)
+    if sum(shortcut_widths) > WIDTH:
+        widths = [length(label, BOLD, 9.5) for label in shortcuts.values()]
+        gap = (WIDTH - sum(widths)) / len(widths)
+        if gap < 4:
+            raise ValueError("Contents shortcuts do not fit")
+        shortcut_widths = [width + gap for width in widths]
     front_pages = sum(len(guides.get(key, [])) for key in FRONT)
     starts = {}
     cur = 2 + len(groups) + front_pages
@@ -786,10 +795,11 @@ def build(book, path, source=None):
             cur = end + 3
         if cur > H - 80:
             raise ValueError("Contents page overflow")
-        for j, (key, label) in enumerate(shortcuts.items()):
-            x = LEFT + j * 84
+        x = LEFT
+        for (key, label), width in zip(shortcuts.items(), shortcut_widths):
             txt(c, x, H - 67, label, 9.5, BOLD, TEAL)
-            c.linkRect("", "guide-" + key, (x, 51, x + 80, 73), thickness=0)
+            c.linkRect("", "guide-" + key, (x, 51, x + width - 4, 73), thickness=0)
+            x += width
         c.showPage()
     first = 2 + len(groups)
     for key in FRONT:

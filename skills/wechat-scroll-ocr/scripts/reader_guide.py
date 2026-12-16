@@ -4,10 +4,14 @@ from copy import deepcopy
 
 from chat_links import reader_exclusions, reader_url, validate_reader_manuscript
 
-FRONT = ("routes", "glossary")
+FRONT = ("revisions", "routes", "glossary")
 BACK = ("projects", "index")
 TITLES = dict(
-    routes="阅读路线", glossary="术语速查", projects="按问题找仓库", index="按问题查阅"
+    revisions="本版新增与修订",
+    routes="阅读路线",
+    glossary="术语速查",
+    projects="按问题找仓库",
+    index="按问题查阅",
 )
 LINK_TITLE = "资料索引"
 
@@ -126,13 +130,18 @@ def prepare_reader(manuscript, source):
 
     ids = {required(ch, "id") for ch in book["chapters"]}
     for key in FRONT + BACK:
-        for entry in book.get(key, []):
+        entries = book.get(key, [])
+        if not isinstance(entries, list) or not all(
+            isinstance(e, dict) for e in entries
+        ):
+            raise ValueError(f"Expected a list of guide entries in {key}")
+        for entry in entries:
             guide_fields(entry, key)
             targets = entry.get("chapters")
             if (
                 not isinstance(targets, list)
                 or not targets
-                or any(cid not in ids for cid in targets)
+                or any(not isinstance(cid, str) or cid not in ids for cid in targets)
                 or len(set(targets)) != len(targets)
             ):
                 raise ValueError(f"Missing, duplicate or unknown chapter in {key}")

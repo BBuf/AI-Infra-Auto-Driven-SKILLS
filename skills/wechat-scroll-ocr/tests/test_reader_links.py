@@ -110,7 +110,7 @@ class ReaderResources(unittest.TestCase):
                 self.assertIsNone(reader_public_url(target))
 
     def test_unfiltered_links_in_reader_guides_are_rejected(self):
-        for field in ("routes", "glossary", "projects"):
+        for field in ("revisions", "routes", "glossary", "projects"):
             for url in (
                 "https://docs.example.org/guide?utm_source=fixture",
                 "https://docs.example.org/guide?password=fixture",
