@@ -152,8 +152,8 @@ node scripts/render.js runs/<日期>/digest_en.json runs/<日期>
 ### 7. 推
 
 **用用户自己的账号发，不走 bot。** 照 `references/push.md`：在内置浏览器面板里打开 Lark 网页版，
-进群，`bash scripts/clip.sh <png>` 把图放进剪贴板，点输入框、`cmd+v`、等图出现、`Enter`。
-一张一张来，每张发完截图确认。
+进群，`scripts/relay.py` 起中转，用合成 drop 把图丢进输入框（`cmd+v` 和合成 paste 都没用），
+确认 `imgsInComposer` 是 1 再 `Enter`。一张一张来，每张发完截图确认。
 
 群名写在 `state/config.json`，中文版发中文群、英文版发英文群，发之前核一眼别发错。
 
@@ -231,7 +231,7 @@ X_COOKIE=auth_token=...; ct0=...
 | 路径 | 作用 |
 |---|---|
 | `scripts/render.js` | digest.json → 高清长图；按条目分页，每张自带表头和页码 |
-| `scripts/clip.sh` | 把 PNG 放进 macOS 剪贴板，给网页版粘贴用 |
+| `scripts/relay.py` | 本地中转，让页面能把 PNG 读成 File（走 img+canvas） |
 | `scripts/collect_headless.js` | 无人值守抓 X（cookie + 真 Chrome），手跑时用不到 |
 | `scripts/when.py` | 帖子 id → 北京时间 |
 | `scripts/run.sh` | launchd 的入口，带 40 小时间隔闸 |
