@@ -12,8 +12,15 @@
 切语言换的是整页：标题、导航、页脚、正文都跟着走，选择记在 localStorage 里。
 没有依赖，纯静态，丢给 tailscale serve 就能看。
 """
+
 from __future__ import annotations
-import argparse, html, json, re, shutil, sys
+
+import argparse
+import html
+import json
+import re
+import shutil
+import sys
 from pathlib import Path
 
 SKILL = Path(__file__).resolve().parent.parent
@@ -21,20 +28,21 @@ LANGS = [("zh", "中文"), ("en", "English")]
 
 # 界面文案：(中文, English)
 UI = {
-    "site":   ("X infra 两日汇总", "X infra digest"),
-    "all":    ("← 全部", "← All issues"),
-    "total":  ("共 {n} 期", "{n} issues"),
-    "issue":  ("第 {n} 期", "Issue {n}"),
-    "items":  ("{n} 条", "{n} items"),
+    "site": ("X infra 两日汇总", "X infra digest"),
+    "all": ("← 全部", "← All issues"),
+    "total": ("共 {n} 期", "{n} issues"),
+    "issue": ("第 {n} 期", "Issue {n}"),
+    "items": ("{n} 条", "{n} items"),
     "window": ("覆盖 {w}", "covering {w}"),
-    "stats":  ("本期扫了 {s} 条，筛出 {k} 条", "Scanned {s} posts, kept {k}"),
-    "empty":  ("还没有任何一期。", "No issues yet."),
+    "stats": ("本期扫了 {s} 条，筛出 {k} 条", "Scanned {s} posts, kept {k}"),
+    "empty": ("还没有任何一期。", "No issues yet."),
     "foot": (
         "X 上 agent / LLM / infra 方向的内容，每两天一期。中英两版同源，英文那版是给不读中文的同事看的。<br>"
         "内部材料，内容不要直接搬去对外的文章、视频或公开 PR。",
         "Agent / LLM / infra posts from X, one issue every two days. "
         "The two language versions carry the same items.<br>"
-        "Internal material — don't lift it into public posts, videos or PRs."),
+        "Internal material — don't lift it into public posts, videos or PRs.",
+    ),
 }
 
 CSS = """
@@ -122,7 +130,9 @@ def both(fn) -> str:
 
 
 def span(fn) -> str:
-    return "".join(f'<span data-lang="{c}" class="hide">{fn(c)}</span>' for c, _ in LANGS)
+    return "".join(
+        f'<span data-lang="{c}" class="hide">{fn(c)}</span>' for c, _ in LANGS
+    )
 
 
 def t(key: str, code: str, **kw) -> str:
@@ -130,26 +140,36 @@ def t(key: str, code: str, **kw) -> str:
     if not kw:
         return s
     s = s.format(**kw)
-    if code == "en" and kw.get("n") == 1:        # 1 issues -> 1 issue
+    if code == "en" and kw.get("n") == 1:  # 1 issues -> 1 issue
         s = re.sub(r"\b1 (issue|item)s\b", r"1 \1", s)
     return s
 
 
 def page(titles: dict, body: str, sub, home: bool = False) -> str:
     """titles: {lang: 标题}; sub: 取语言码返回副标题 HTML 的函数。"""
-    switch = "".join(f'<button data-pick="{c}" onclick="pick(\'{c}\')">{lab}</button>'
-                     for c, lab in LANGS)
-    back = "" if home else span(lambda c: f'<a href="index.html">{t("all", c)}</a> &nbsp;·&nbsp; ')
-    attrs = " ".join(f'data-title-{c}="{html.escape(titles[c], quote=True)}"' for c, _ in LANGS)
-    return (f'<!doctype html><html lang="zh"><meta charset="utf-8">'
-            f'<meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{e(titles["zh"])}</title><style>{CSS}</style><script>{JS}</script>'
-            f'<body {attrs} data-l="zh">'
-            f'<div class="top"><div class="wrap"><div class="hdr">'
-            f'<h1><a href="index.html">{span(lambda c: e(t("site", c)))}</a></h1>'
-            f'<div class="sw">{switch}</div></div>'
-            f'<div class="sub">{back}{span(sub)}</div></div></div>'
-            f'<div class="wrap">{body}</div></body></html>')
+    switch = "".join(
+        f'<button data-pick="{c}" onclick="pick(\'{c}\')">{lab}</button>'
+        for c, lab in LANGS
+    )
+    back = (
+        ""
+        if home
+        else span(lambda c: f'<a href="index.html">{t("all", c)}</a> &nbsp;·&nbsp; ')
+    )
+    attrs = " ".join(
+        f'data-title-{c}="{html.escape(titles[c], quote=True)}"' for c, _ in LANGS
+    )
+    return (
+        f'<!doctype html><html lang="zh"><meta charset="utf-8">'
+        f'<meta name="viewport" content="width=device-width,initial-scale=1">'
+        f'<title>{e(titles["zh"])}</title><style>{CSS}</style><script>{JS}</script>'
+        f'<body {attrs} data-l="zh">'
+        f'<div class="top"><div class="wrap"><div class="hdr">'
+        f'<h1><a href="index.html">{span(lambda c: e(t("site", c)))}</a></h1>'
+        f'<div class="sw">{switch}</div></div>'
+        f'<div class="sub">{back}{span(sub)}</div></div></div>'
+        f'<div class="wrap">{body}</div></body></html>'
+    )
 
 
 def render_digest(d: dict, shots: list[str], code: str) -> str:
@@ -164,18 +184,34 @@ def render_digest(d: dict, shots: list[str], code: str) -> str:
                 tags += f'<span class="tag int">{"内部参考" if code == "zh" else "internal only"}</span>'
             bl = "".join(f"<li>{inline(b)}</li>" for b in it.get("bullets", []))
             link = it.get("link", "")
-            src = (f'<div class="src"><a href="{e(link)}" target="_blank" rel="noopener">'
-                   f'{e(link.replace("https://", ""))}</a></div>') if link else ""
-            items.append(f'<div class="item"><div class="itop"><span class="num">{it.get("n","")}</span>'
-                         f'{tags}</div><h3 class="t">{inline(it.get("title",""))}</h3>'
-                         f'<div class="who">{inline(it.get("who",""))}</div>'
-                         f'<ul class="b">{bl}</ul>{src}</div>')
-        out.append(f'<div class="sec"><div class="sechead">{e(sec.get("title",""))}</div>'
-                   + "".join(items) + "</div>")
-    shot_links = "".join(f'<a href="img/{e(s)}" target="_blank">{e(s)}</a>' for s in shots)
-    foot = (f'<div class="foot">{t("stats", code, s=d.get("scanned","?"), k=d.get("kept","?"))}<br>'
-            f'{e(d.get("footer",""))}'
-            + (f'<div class="shots">{shot_links}</div>' if shot_links else "") + "</div>")
+            src = (
+                (
+                    f'<div class="src"><a href="{e(link)}" target="_blank" rel="noopener">'
+                    f'{e(link.replace("https://", ""))}</a></div>'
+                )
+                if link
+                else ""
+            )
+            items.append(
+                f'<div class="item"><div class="itop"><span class="num">{it.get("n","")}</span>'
+                f'{tags}</div><h3 class="t">{inline(it.get("title",""))}</h3>'
+                f'<div class="who">{inline(it.get("who",""))}</div>'
+                f'<ul class="b">{bl}</ul>{src}</div>'
+            )
+        out.append(
+            f'<div class="sec"><div class="sechead">{e(sec.get("title",""))}</div>'
+            + "".join(items)
+            + "</div>"
+        )
+    shot_links = "".join(
+        f'<a href="img/{e(s)}" target="_blank">{e(s)}</a>' for s in shots
+    )
+    foot = (
+        f'<div class="foot">{t("stats", code, s=d.get("scanned","?"), k=d.get("kept","?"))}<br>'
+        f'{e(d.get("footer",""))}'
+        + (f'<div class="shots">{shot_links}</div>' if shot_links else "")
+        + "</div>"
+    )
     return "".join(out) + foot
 
 
@@ -203,9 +239,11 @@ def build(runs: Path, out: Path) -> list[tuple[str, dict]]:
 
         get = lambda c: langs.get(c) or next(iter(langs.values()))
         body = both(lambda c: render_digest(get(c), shots.get(c, []), c))
-        sub = lambda c: (f'{e(get(c).get("date", day.name))} &nbsp;·&nbsp; '
-                         f'{t("issue", c, n=get(c).get("issue","?"))} &nbsp;·&nbsp; '
-                         f'{t("window", c, w=e(get(c).get("window","")))}')
+        sub = lambda c: (
+            f'{e(get(c).get("date", day.name))} &nbsp;·&nbsp; '
+            f'{t("issue", c, n=get(c).get("issue","?"))} &nbsp;·&nbsp; '
+            f'{t("window", c, w=e(get(c).get("window","")))}'
+        )
         titles = {c: f'{t("site", c)} {day.name}' for c, _ in LANGS}
         (out / f"{day.name}.html").write_text(page(titles, body, sub), encoding="utf-8")
         issues.append((day.name, langs))
@@ -214,21 +252,37 @@ def build(runs: Path, out: Path) -> list[tuple[str, dict]]:
         d = langs.get(c) or next(iter(langs.values()))
         n = sum(len(s.get("items", [])) for s in d.get("sections", []))
         peek = ("、" if c == "zh" else " · ").join(
-            it.get("tag", "") for s in d.get("sections", []) for it in s.get("items", []) if it.get("tag"))
-        return (f'<li><a class="row" href="{name}.html"><span class="d">{e(name)}</span>'
-                f'<span class="meta">{t("issue", c, n=d.get("issue","?"))} &nbsp;·&nbsp; '
-                f'{t("items", c, n=n)} &nbsp;·&nbsp; {t("window", c, w=e(d.get("window","")))}</span></a>'
-                + (f'<div class="peek">{e(peek)}</div>' if peek else "") + "</li>")
+            it.get("tag", "")
+            for s in d.get("sections", [])
+            for it in s.get("items", [])
+            if it.get("tag")
+        )
+        return (
+            f'<li><a class="row" href="{name}.html"><span class="d">{e(name)}</span>'
+            f'<span class="meta">{t("issue", c, n=d.get("issue","?"))} &nbsp;·&nbsp; '
+            f'{t("items", c, n=n)} &nbsp;·&nbsp; {t("window", c, w=e(d.get("window","")))}</span></a>'
+            + (f'<div class="peek">{e(peek)}</div>' if peek else "")
+            + "</li>"
+        )
 
     def index_body(c: str) -> str:
         rows = "".join(row(name, langs, c) for name, langs in issues)
-        inner = f'<ul class="issues">{rows}</ul>' if rows else f'<p class="meta">{t("empty", c)}</p>'
+        inner = (
+            f'<ul class="issues">{rows}</ul>'
+            if rows
+            else f'<p class="meta">{t("empty", c)}</p>'
+        )
         return inner + f'<div class="foot">{t("foot", c)}</div>'
 
     (out / "index.html").write_text(
-        page({c: t("site", c) for c, _ in LANGS}, both(index_body),
-             lambda c: t("total", c, n=len(issues)), home=True),
-        encoding="utf-8")
+        page(
+            {c: t("site", c) for c, _ in LANGS},
+            both(index_body),
+            lambda c: t("total", c, n=len(issues)),
+            home=True,
+        ),
+        encoding="utf-8",
+    )
     return issues
 
 
