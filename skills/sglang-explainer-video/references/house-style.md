@@ -21,14 +21,22 @@ Every rule here came from a correction on a delivered video. Apply all of them b
   (e.g. "未在新 branch 上重测", "数据来自不同模型和硬件，不能相加").
 - **Never state PR status** — no "还在 review 中", "OPEN", "未合并", "in review" in narration or on screen.
   PRs usually get merged; the video should not date itself.
-- Closing line for PR videos: `以上就是这个 PR 的全部改动。`
+- The closing line says the film is over in this film's own words (这个 PR 就这些。/ 改动就这些。). **Do not reuse
+  the previous video's**: `以上就是这个 PR 的全部改动。` was this file's prescribed closing line until 2026-12-16 and
+  so went out verbatim on video after video; the user watched three in a row and asked for the AI voice to go.
 - **Write it to be heard, not read** (user, tiny GEMM video 2026-11-03: 「AI 味很重」). The v4 script opened almost
   every line with a 「X：Y」 reveal (先看数字：/ 关键在这段循环：/ 例外有三类：/ 求和分两步：) and stacked 「；」 clauses.
   - Start with the point as a plain sentence: 先看效果。/ 慢就慢在这段循环。/ 当然也有例外。/ 求和分两步。 Keep a colon for
     the rare real list, not one per line.
   - Spoken forms: 「…的时候」 rather than 「…时」 after a number, 跟 / 也就 / 这样一来 / 毕竟, short sentences mixed with longer ones.
-  - The roadmap frame is a plan (我们先弄清楚…，然后看…，最后看…), not a numbered table of contents.
+  - The roadmap frame is a plan, not a numbered table of contents — and not a guided tour either. 「我们先看…再看…
+    然后看…最后看实测」 is the shape every roadmap falls into when you let it; three films delivered together on
+    2026-12-16 all had it, down to the same 最后看实测. Name the questions the film answers and stop
+    (MegaMoE 为什么非要独占 SM，搬 KV 的那几条路各要多少，这个 PR 怎么改的，实测又是什么样，一条条来。).
   - The last line before the closing line gives one plain takeaway (切换点交给代价模型来算，不靠拍脑袋), no slogan.
+- **Before TTS, diff the opener, the roadmap and the closing line against the last few videos' SCRIPT.md.**
+  Those three carry no PR-specific content, so they are where every film converges. A phrase that survives
+  verbatim from the previous film is a template, not a house style.
 
 ## Voice
 

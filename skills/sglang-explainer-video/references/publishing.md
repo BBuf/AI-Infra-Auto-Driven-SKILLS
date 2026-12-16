@@ -10,7 +10,14 @@ Both sites are driven in the in-app browser pane, where the user is already logg
 - **小红书: never @SGLang in the body.** An @ is not a tag. Each @ only sends the account a notification, and it
   does not put the note on the 标记墙.
 - Creation statement is always "AI-generated" on both sites: B站 创作声明 = 含AI生成内容, 小红书 内容类型声明 =
-  笔记含AI合成内容. The description says 「中文讲解 + 中英双语字幕；配音为 AI 语音合成。」.
+  笔记含AI合成内容. The B站 description also says so in one line, in this video's own words — 片子是中文讲的，带中英
+  字幕，配音是 AI 合成的。/ 全程中文，中英双语字幕，AI 配音。/ 中文讲解，中英字幕，旁白用的 AI 语音合成。 (`publish_check`
+  accepts AI 语音合成 / AI 配音 / 配音是 AI 合成的). It was a fixed sentence here until 2026-12-16 and shipped
+  identically on six texts in one batch; 小红书 carries the statement in its own toggle, so its body needs no copy.
+- **Vary the texts across a batch.** When several videos go out together, their descriptions converge: the same
+  opener shape (定义句), the same four-paragraph skeleton (背景 → 问题 → 做法 → 数字), the same 「数据取自 PR。」
+  disclaimer on its own line. Give each one its own way in (a symptom from an issue, a number, a conclusion first),
+  and fold the provenance into a sentence instead of a standalone notice.
 - Never mention PR status (OPEN / in review) in titles or descriptions.
 
 ## Who does what
