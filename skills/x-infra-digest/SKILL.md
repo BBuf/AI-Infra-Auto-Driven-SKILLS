@@ -169,8 +169,9 @@ node scripts/render.js runs/<日期>/digest_en.json runs/<日期>
 
 ## 站点（tailnet 内部可访问）
 
-`https://<这台机器的 tailnet 名>/xdigest/` —— 按日期倒序列出每一期，点进去是那一期的全文，
-中英两版用按钮切，链接可以直接点，长图也挂在上面。
+`https://<这台机器的 tailnet 名>/xdigest/` —— 按日期倒序列出每一期，点进去是那一期的全文。
+右上角的按钮切的是**整页**：标题、导航、页脚、正文都跟着换，选择记在 localStorage 里，
+翻页也不用重选。链接可以直接点，长图也挂在上面。
 
 ```bash
 python3 scripts/site.py            # 从 runs/ 全量重建到 site/

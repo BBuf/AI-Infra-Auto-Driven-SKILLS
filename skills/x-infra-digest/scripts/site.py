@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""把 runs/ 里的每一期 digest 生成一个静态站，按日期分页。
+"""把 runs/ 里的每一期 digest 生成一个静态站，按日期分页，中英整页切换。
 
 用法:
     python3 tools/site.py                 # 从 runs/ 全量重建到 site/
@@ -7,8 +7,9 @@
 
 站点结构：
     index.html          按日期倒序列出每一期
-    <日期>.html         那一期的全文，中英两版用按钮切
-    img/<日期>_*.png    那一期的长图，页面里可以点开
+    <日期>.html         那一期的全文
+    img/<日期>_*.png    那一期的长图
+切语言换的是整页：标题、导航、页脚、正文都跟着走，选择记在 localStorage 里。
 没有依赖，纯静态，丢给 tailscale serve 就能看。
 """
 from __future__ import annotations
@@ -18,29 +19,50 @@ from pathlib import Path
 SKILL = Path(__file__).resolve().parent.parent
 LANGS = [("zh", "中文"), ("en", "English")]
 
+# 界面文案：(中文, English)
+UI = {
+    "site":   ("X infra 两日汇总", "X infra digest"),
+    "all":    ("← 全部", "← All issues"),
+    "total":  ("共 {n} 期", "{n} issues"),
+    "issue":  ("第 {n} 期", "Issue {n}"),
+    "items":  ("{n} 条", "{n} items"),
+    "window": ("覆盖 {w}", "covering {w}"),
+    "stats":  ("本期扫了 {s} 条，筛出 {k} 条", "Scanned {s} posts, kept {k}"),
+    "empty":  ("还没有任何一期。", "No issues yet."),
+    "foot": (
+        "X 上 agent / LLM / infra 方向的内容，每两天一期。中英两版同源，英文那版是给不读中文的同事看的。<br>"
+        "内部材料，内容不要直接搬去对外的文章、视频或公开 PR。",
+        "Agent / LLM / infra posts from X, one issue every two days. "
+        "The two language versions carry the same items.<br>"
+        "Internal material — don't lift it into public posts, videos or PRs."),
+}
+
 CSS = """
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--ink:#13161a;--ink2:#24292f;--mute:#6b7280;--line:#e6e9ed;--bg:#fff;--card:#fff;--hl:#ffe9a8}
 @media (prefers-color-scheme:dark){:root{--ink:#e6edf3;--ink2:#c9d1d9;--mute:#8b949e;--line:#262b31;--bg:#0f1216;--card:#161a1f;--hl:#5a4a16}}
 body{background:var(--bg);color:var(--ink2);font:16px/1.7 "PingFang SC","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+body[data-l=en]{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 a{color:inherit}
 .wrap{max-width:860px;margin:0 auto;padding:0 20px 72px}
 .top{background:#13161a;color:#fff;margin-bottom:34px}
-.top .wrap{padding-top:30px;padding-bottom:26px}
-.top h1{font-size:28px;font-weight:700;letter-spacing:.4px}
+.top .wrap{padding-top:26px;padding-bottom:24px}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.top h1{font-size:27px;font-weight:700;letter-spacing:.4px}
 .top h1 a{text-decoration:none}
 .top .sub{margin-top:9px;font-size:15px;color:#9aa3ad}
 .top .sub a{color:#9aa3ad}
+.sw{display:flex;gap:0;border:1px solid #333a42;border-radius:8px;overflow:hidden;flex:none}
+.sw button{appearance:none;border:0;background:transparent;color:#9aa3ad;font:500 14px/1 inherit;padding:8px 15px;cursor:pointer}
+.sw button+button{border-left:1px solid #333a42}
+.sw button.on{background:#fff;color:#13161a}
 .issues{list-style:none}
 .issues li{border-bottom:1px solid var(--line)}
-.issues a.row{display:flex;align-items:baseline;gap:14px;padding:17px 2px;text-decoration:none}
+.issues a.row{display:flex;align-items:baseline;gap:14px;padding:17px 2px;text-decoration:none;flex-wrap:wrap}
 .issues a.row:hover{background:rgba(127,127,127,.07)}
 .d{font:600 19px ui-monospace,Menlo,monospace;color:var(--ink);min-width:116px}
 .meta{color:var(--mute);font-size:14.5px}
 .peek{color:var(--mute);font-size:14px;margin:-6px 0 15px 2px}
-.bar{display:flex;align-items:center;gap:10px;margin-bottom:26px;flex-wrap:wrap}
-.btn{border:1px solid var(--line);border-radius:7px;padding:6px 14px;font-size:14.5px;color:var(--mute);background:var(--card);cursor:pointer;text-decoration:none}
-.btn.on{background:#13161a;border-color:#13161a;color:#fff}
 .sec{margin-top:36px}
 .sechead{font-size:20px;font-weight:700;color:var(--ink);padding-bottom:10px;border-bottom:3px solid var(--ink)}
 .item{padding:22px 0 19px;border-bottom:1px solid var(--line)}
@@ -68,13 +90,17 @@ JS = r"""
 // 挂在子路径上时，没有结尾斜杠会让相对链接解析到站外，先补上
 if(!/\/$|\.html$/.test(location.pathname)) location.replace(location.pathname+'/'+location.search+location.hash);
 function pick(l){
+  document.body.dataset.l = l;
+  document.documentElement.lang = (l==='zh' ? 'zh' : 'en');
   document.querySelectorAll('[data-lang]').forEach(e=>e.classList.toggle('hide', e.dataset.lang!==l));
   document.querySelectorAll('[data-pick]').forEach(b=>b.classList.toggle('on', b.dataset.pick===l));
+  var t = document.body.getAttribute('data-title-'+l);
+  if(t) document.title = t;
   try{ localStorage.setItem('xdigest.lang', l) }catch(e){}
 }
-document.addEventListener('DOMContentLoaded',()=>{
-  let l='zh'; try{ l=localStorage.getItem('xdigest.lang')||'zh' }catch(e){}
-  if(!document.querySelector('[data-lang="'+l+'"]')) l=document.querySelector('[data-lang]')?.dataset.lang||'zh';
+document.addEventListener('DOMContentLoaded',function(){
+  var l='zh'; try{ l=localStorage.getItem('xdigest.lang')||'zh' }catch(e){}
+  if(!document.querySelector('[data-lang="'+l+'"]')) l=(document.querySelector('[data-lang]')||{dataset:{}}).dataset.lang||'zh';
   pick(l);
 });
 """
@@ -90,17 +116,43 @@ def inline(s: str) -> str:
     return s
 
 
-def page(title: str, body: str, sub: str = "", home: bool = False) -> str:
-    back = "" if home else '<a href="index.html">← 全部</a> &nbsp;·&nbsp; '
+def both(fn) -> str:
+    """fn(code) -> 这一语言的 HTML；包成可切换的两块。"""
+    return "".join(f'<div data-lang="{c}" class="hide">{fn(c)}</div>' for c, _ in LANGS)
+
+
+def span(fn) -> str:
+    return "".join(f'<span data-lang="{c}" class="hide">{fn(c)}</span>' for c, _ in LANGS)
+
+
+def t(key: str, code: str, **kw) -> str:
+    s = UI[key][0 if code == "zh" else 1]
+    if not kw:
+        return s
+    s = s.format(**kw)
+    if code == "en" and kw.get("n") == 1:        # 1 issues -> 1 issue
+        s = re.sub(r"\b1 (issue|item)s\b", r"1 \1", s)
+    return s
+
+
+def page(titles: dict, body: str, sub, home: bool = False) -> str:
+    """titles: {lang: 标题}; sub: 取语言码返回副标题 HTML 的函数。"""
+    switch = "".join(f'<button data-pick="{c}" onclick="pick(\'{c}\')">{lab}</button>'
+                     for c, lab in LANGS)
+    back = "" if home else span(lambda c: f'<a href="index.html">{t("all", c)}</a> &nbsp;·&nbsp; ')
+    attrs = " ".join(f'data-title-{c}="{html.escape(titles[c], quote=True)}"' for c, _ in LANGS)
     return (f'<!doctype html><html lang="zh"><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{e(title)}</title><style>{CSS}</style><script>{JS}</script>'
-            f'<div class="top"><div class="wrap"><h1><a href="index.html">X infra 两日汇总</a></h1>'
-            f'<div class="sub">{back}{sub}</div></div></div>'
-            f'<div class="wrap">{body}</div></html>')
+            f'<title>{e(titles["zh"])}</title><style>{CSS}</style><script>{JS}</script>'
+            f'<body {attrs} data-l="zh">'
+            f'<div class="top"><div class="wrap"><div class="hdr">'
+            f'<h1><a href="index.html">{span(lambda c: e(t("site", c)))}</a></h1>'
+            f'<div class="sw">{switch}</div></div>'
+            f'<div class="sub">{back}{span(sub)}</div></div></div>'
+            f'<div class="wrap">{body}</div></body></html>')
 
 
-def render_digest(d: dict, shots: list[str]) -> str:
+def render_digest(d: dict, shots: list[str], code: str) -> str:
     out = []
     for sec in d.get("sections", []):
         items = []
@@ -109,7 +161,7 @@ def render_digest(d: dict, shots: list[str]) -> str:
             if it.get("tag"):
                 tags += f'<span class="tag">{e(it["tag"])}</span>'
             if it.get("internal"):
-                tags += '<span class="tag int">内部参考</span>'
+                tags += f'<span class="tag int">{"内部参考" if code == "zh" else "internal only"}</span>'
             bl = "".join(f"<li>{inline(b)}</li>" for b in it.get("bullets", []))
             link = it.get("link", "")
             src = (f'<div class="src"><a href="{e(link)}" target="_blank" rel="noopener">'
@@ -121,7 +173,7 @@ def render_digest(d: dict, shots: list[str]) -> str:
         out.append(f'<div class="sec"><div class="sechead">{e(sec.get("title",""))}</div>'
                    + "".join(items) + "</div>")
     shot_links = "".join(f'<a href="img/{e(s)}" target="_blank">{e(s)}</a>' for s in shots)
-    foot = (f'<div class="foot">本期扫了 {d.get("scanned","?")} 条，筛出 {d.get("kept","?")} 条<br>'
+    foot = (f'<div class="foot">{t("stats", code, s=d.get("scanned","?"), k=d.get("kept","?"))}<br>'
             f'{e(d.get("footer",""))}'
             + (f'<div class="shots">{shot_links}</div>' if shot_links else "") + "</div>")
     return "".join(out) + foot
@@ -149,34 +201,34 @@ def build(runs: Path, out: Path) -> list[tuple[str, dict]]:
             shutil.copyfile(png, out / "img" / dst)
             shots.setdefault(code, []).append(dst)
 
-        blocks, bar = [], []
-        for code, label in LANGS:
-            if code not in langs:
-                continue
-            bar.append(f'<button class="btn" data-pick="{code}" onclick="pick(\'{code}\')">{label}</button>')
-            blocks.append(f'<div data-lang="{code}" class="hide">'
-                          + render_digest(langs[code], shots.get(code, [])) + "</div>")
-        first = langs.get("zh") or next(iter(langs.values()))
-        sub = f'{e(first.get("date", day.name))} &nbsp;·&nbsp; 第 {first.get("issue","?")} 期 &nbsp;·&nbsp; 覆盖 {e(first.get("window",""))}'
-        (out / f"{day.name}.html").write_text(
-            page(f'X infra 汇总 {day.name}', f'<div class="bar">{"".join(bar)}</div>' + "".join(blocks), sub),
-            encoding="utf-8")
-        issues.append((day.name, first))
+        get = lambda c: langs.get(c) or next(iter(langs.values()))
+        body = both(lambda c: render_digest(get(c), shots.get(c, []), c))
+        sub = lambda c: (f'{e(get(c).get("date", day.name))} &nbsp;·&nbsp; '
+                         f'{t("issue", c, n=get(c).get("issue","?"))} &nbsp;·&nbsp; '
+                         f'{t("window", c, w=e(get(c).get("window","")))}')
+        titles = {c: f'{t("site", c)} {day.name}' for c, _ in LANGS}
+        (out / f"{day.name}.html").write_text(page(titles, body, sub), encoding="utf-8")
+        issues.append((day.name, langs))
 
-    rows = []
-    for name, d in issues:
+    def row(name: str, langs: dict, c: str) -> str:
+        d = langs.get(c) or next(iter(langs.values()))
         n = sum(len(s.get("items", [])) for s in d.get("sections", []))
-        peek = "、".join(it.get("tag", "") for s in d.get("sections", []) for it in s.get("items", []) if it.get("tag"))
-        rows.append(f'<li><a class="row" href="{name}.html"><span class="d">{e(name)}</span>'
-                    f'<span class="meta">第 {d.get("issue","?")} 期 &nbsp;·&nbsp; {n} 条 &nbsp;·&nbsp; '
-                    f'覆盖 {e(d.get("window",""))}</span></a>'
-                    + (f'<div class="peek">{e(peek)}</div>' if peek else "") + "</li>")
-    body = (f'<ul class="issues">{"".join(rows)}</ul>' if rows
-            else '<p class="meta">还没有任何一期。</p>')
-    body += ('<div class="foot">X 上 agent / LLM / infra 方向的内容，每两天一期。'
-             '中英两版同源，英文那版是给不读中文的同事看的。<br>'
-             '内部材料，内容不要直接搬去对外的文章、视频或公开 PR。</div>')
-    (out / "index.html").write_text(page("X infra 两日汇总", body, f"共 {len(issues)} 期", home=True), encoding="utf-8")
+        peek = ("、" if c == "zh" else " · ").join(
+            it.get("tag", "") for s in d.get("sections", []) for it in s.get("items", []) if it.get("tag"))
+        return (f'<li><a class="row" href="{name}.html"><span class="d">{e(name)}</span>'
+                f'<span class="meta">{t("issue", c, n=d.get("issue","?"))} &nbsp;·&nbsp; '
+                f'{t("items", c, n=n)} &nbsp;·&nbsp; {t("window", c, w=e(d.get("window","")))}</span></a>'
+                + (f'<div class="peek">{e(peek)}</div>' if peek else "") + "</li>")
+
+    def index_body(c: str) -> str:
+        rows = "".join(row(name, langs, c) for name, langs in issues)
+        inner = f'<ul class="issues">{rows}</ul>' if rows else f'<p class="meta">{t("empty", c)}</p>'
+        return inner + f'<div class="foot">{t("foot", c)}</div>'
+
+    (out / "index.html").write_text(
+        page({c: t("site", c) for c, _ in LANGS}, both(index_body),
+             lambda c: t("total", c, n=len(issues)), home=True),
+        encoding="utf-8")
     return issues
 
 
