@@ -132,6 +132,31 @@ anything uncovered. Then apply the house style:
   compares each one acoustically with unambiguous homophones. Add a `patterns` rule when the spoken form
   still misreads. See `references/pronunciation.md` for the details.
 
+## 3.5 De-AI pass (before any audio exists)
+
+The script is not done when it is complete; it is done when it sounds like the user. Three films shipped on
+2026-12-16 were complete and were sent back: 「目前做出来的视频 ai 味都很重，包括生成的文案，视频字幕，描述，视频内容」.
+Do this pass **before** TTS — once audio and frames exist, a rewrite costs a re-voice and a re-render.
+
+1. **Read `references/voice.md`.** Not skim: the seven habits and the before/after table decide most lines.
+2. **Run the lint** over the finished script:
+
+   ```bash
+   $SEV_PY -I $SEV_SKILL/scripts/ai_voice_lint.py --script $P/SCRIPT.md \
+       --compare ~/工作目录/Common/videos/*/SCRIPT.md
+   ```
+
+   It flags the blacklist phrases, 「X：Y」 openers, tidy triads, frame-length uniformity, a missing first
+   person, a missing open question, and any opener / roadmap / closer shared with an earlier film. Every FAIL
+   is fixed in the script, not waived.
+3. **Rewrite by hand what the lint cannot see.** The lint counts; it does not hear. Walk the seven habits in
+   order against your own script and fix what fails. Expect to rewrite the opening frame, the roadmap frame
+   and the last two frames nearly every time — those are the ones with no PR content to anchor them.
+4. **Same pass on the surfaces** (they were in the user's complaint too): the English caption line, the title,
+   the 简介, the 小红书 body, and any comment you will leave under the video. `voice.md` §Captions, title, 简介,
+   小红书.
+5. Only then go to Step 4.
+
 ## 4. Narration (edge-tts, word timings)
 
 ```bash
@@ -371,6 +396,9 @@ lexicon, and only then render. A batch of 13 published videos (132 min) took abo
 
 ## References
 
+- `references/voice.md` — **whose voice the film is in**: the seven habits taken from the user's own 知乎
+  answers, the before/after bar, the phrase blacklist, the cadence rule, and how the title / 简介 / 小红书 body
+  have to sound. Read before writing a script and again at Step 3.5.
 - `references/house-style.md` — narration, term glossary, captions, cover, author page, ending links, brief template.
 - `references/cover-log.md` — what each cover so far looked like; read it before designing one, add a row after.
 - `references/pronunciation.md` — English terms and Chinese polyphones read right: spoken-form rules, lexicon,

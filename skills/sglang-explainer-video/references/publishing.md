@@ -54,9 +54,15 @@ The title, the 简介 and the 小红书 body are written from this video's own h
 from its content (user, 2026-11-15: 「标题和简介这些也要注意根据不同的视频去自适应的做好」). One pattern on every upload,
 such as 「【SGLang PR 讲解】… | PR #N」, makes the videos hard to tell apart in a feed.
 
+- **The register is the user's, not a channel's: `house-style.md` → `voice.md` §Captions, title, 简介, 小红书.**
+  The title, the 简介 and the 小红书 body go through the Step 3.5 de-AI pass with the script — the user's
+  2026-12-17 complaint named 文案 and 描述 alongside the narration.
 - **Find the hook first.** It is what a viewer would stop for: the symptom (一半回答变成一串感叹号), the number
   (首 token 延迟降了近一半), or something they already search for (the model, the GPU, the tool). The title leads
   with it.
+- **State the fact; don't ask a question the title leaves hanging.** 「…为什么反而更快？」 is the shape a model
+  reaches for, and the user has rejected it in writing as well as on screen. Put the finding in the title
+  (「B300 上少给 MegaMoE 8 个 SM，反而快 27%」) and let the video explain it.
 - **Name the model.** Videos whose title and description carry the name of the model the PR involves (DeepSeek,
   GLM, Qwen, Kimi, …) get more views than those that do not (user, 2026-11-15, from the account's own numbers). So:
   - Find the model in the PR: the one the bug shows up on, or the one in the benchmark conditions. Write it down in

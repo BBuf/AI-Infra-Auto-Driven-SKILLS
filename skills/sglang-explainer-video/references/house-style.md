@@ -5,6 +5,9 @@ Every rule here came from a correction on a delivered video. Apply all of them b
 ## Narration
 
 - Language: Chinese narration, plain technical register (像给同事讲 PR), no hype.
+- **Who is talking, and how it has to sound: `voice.md`.** Read it before writing a line, and again before TTS
+  (SKILL.md Step 3.5). This file says what must be true of a film; that one says whose voice says it. Nothing
+  below prescribes a sentence to reuse — a prescribed sentence is how the last three films ended up identical.
 - **Technical nouns stay English** — never translate them:
   kernel (never 内核), batch / mixed batch / mixed chunk (never 混批), prefill, decode, decode tail, prefix,
   token, attention, metadata, output buffer, fallback, bit-exact, micro benchmark, profile, launch, step, CFG,
@@ -25,18 +28,25 @@ Every rule here came from a correction on a delivered video. Apply all of them b
   the previous video's**: `以上就是这个 PR 的全部改动。` was this file's prescribed closing line until 2026-12-16 and
   so went out verbatim on video after video; the user watched three in a row and asked for the AI voice to go.
 - **Write it to be heard, not read** (user, tiny GEMM video 2026-11-03: 「AI 味很重」). The v4 script opened almost
-  every line with a 「X：Y」 reveal (先看数字：/ 关键在这段循环：/ 例外有三类：/ 求和分两步：) and stacked 「；」 clauses.
-  - Start with the point as a plain sentence: 先看效果。/ 慢就慢在这段循环。/ 当然也有例外。/ 求和分两步。 Keep a colon for
-    the rare real list, not one per line.
-  - Spoken forms: 「…的时候」 rather than 「…时」 after a number, 跟 / 也就 / 这样一来 / 毕竟, short sentences mixed with longer ones.
+  every line with a 「X：Y」 reveal and stacked 「；」 clauses; the three films delivered on 2026-12-16 shared an
+  opener shape, a roadmap shape and a closing shape. Both times the fault was a sentence pattern repeating,
+  not a word being wrong.
+  - Start with the point as a plain sentence. Keep a colon for the rare real list, not one per line.
+  - Spoken forms: 「…的时候」 rather than 「…时」 after a number, 跟 / 也就 / 这样一来 / 毕竟, short sentences mixed with
+    longer ones.
+  - **Vary the length on purpose.** ≲ 60 汉字 is a ceiling, not a target. At least a quarter of a film's frames
+    come in under 30 汉字, and the longest frame runs at least 2.5× the shortest. A one-clause frame is a frame.
   - The roadmap frame is a plan, not a numbered table of contents — and not a guided tour either. 「我们先看…再看…
-    然后看…最后看实测」 is the shape every roadmap falls into when you let it; three films delivered together on
-    2026-12-16 all had it, down to the same 最后看实测. Name the questions the film answers and stop
-    (MegaMoE 为什么非要独占 SM，搬 KV 的那几条路各要多少，这个 PR 怎么改的，实测又是什么样，一条条来。).
-  - The last line before the closing line gives one plain takeaway (切换点交给代价模型来算，不靠拍脑袋), no slogan.
-- **Before TTS, diff the opener, the roadmap and the closing line against the last few videos' SCRIPT.md.**
-  Those three carry no PR-specific content, so they are where every film converges. A phrase that survives
-  verbatim from the previous film is a template, not a house style.
+    然后看…最后看实测」 is the shape every roadmap falls into when you let it. Name the questions the film answers,
+    in this film's own words, and stop.
+  - The last line before the closing line gives one plain takeaway, no slogan.
+  - **At least one thing in the film stays unresolved** — what the PR does not say, the shape the benchmark
+    used, why the old code was written that way. Take it from `capture/understanding.md`'s open questions
+    (`voice.md` habit 3).
+- **Before TTS, diff the opener, the roadmap and the closing line against the last few videos' SCRIPT.md,** and
+  run `scripts/ai_voice_lint.py` over the script. Those three lines carry no PR-specific content, so they are
+  where every film converges. A phrase that survives verbatim from the previous film is a template, not a
+  house style — and so is a phrase copied out of this file.
 
 ## Voice
 
