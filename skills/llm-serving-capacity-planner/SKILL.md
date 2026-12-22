@@ -55,6 +55,23 @@ The user should provide the startup log from an SGLang or vLLM serving instance.
 Legacy `ServerArgs(...)`, `Memory profiling:` and `Capture cuda graph end.`
 remain accepted for older/private branch logs; they are not current main emitters.
 
+For SGLang, the analyzer selects the log segment beginning with the last
+untagged, service-level `server_args=ServerArgs(...)` or `server_args={...}`
+line before choosing a worker. It retains all worker records in that segment.
+Multiple PIDs for the same worker's memory events make the boundary ambiguous:
+the analyzer stops and asks for a separately captured latest-startup log. If no
+service-level marker is present, it reports that the boundary cannot be verified.
+Missing or truncated markers and interleaved logs can still prevent automatic
+identification; capture the latest startup separately when in doubt. vLLM logs
+are not automatically segmented.
+
+Missing SGLang memory fields appear as `N/A` in text and `null` in JSON.
+Without an `nvidia-smi` measurement, total usage and the residual are unknown.
+If known logged categories exceed the measured use by more than 0.05 GiB, the
+report warns about inconsistent evidence and shows the residual as unknown.
+Different sampling times, overlapping categories, or parsing errors can cause
+such discrepancies; the warning alone does not establish their cause.
+
 Current vLLM V1 logs instead expose:
 
 - `Initial free memory: ...; Requested memory: ...` (DEBUG only)

@@ -542,6 +542,7 @@ class ParsedLog:
     """All extracted data from a serving log."""
 
     server_args: Optional[ServerArgs] = None
+    startup_warning: Optional[str] = None
     sglang_worker: Optional[str] = None
     kv_page_size: Optional[int] = None
     checkpoints: List[MemCheckpoint] = field(default_factory=list)
@@ -589,6 +590,74 @@ def sglang_capacity_group(worker: str) -> tuple[str, ...]:
     return tuple(axis for axis in worker.split() if axis.startswith(("DP", "PP")))
 
 
+SGLANG_STARTUP_ARGS = re.compile(
+    r"^(?:\[[^\]]+\]\s*)?server_args=(?:ServerArgs\(|\{)"
+)
+SGLANG_MEMORY_EVENTS = (
+    "Load weight begin.",
+    "Load weight end.",
+    "Memory profiling:",
+    "SW KV memory calculation:",
+    "DSV4 memory calculation:",
+    "Memory pool end.",
+    "KV Cache is allocated.",
+    "KV Cache VA upper bound.",
+    "QSA compressed indexer cache dtype:",
+    "Mamba Cache is allocated.",
+    "GDN ReplaySSM ring buffers allocated",
+    "Lossless GDN tuple cache is on:",
+    "Post-capture KV sizing:",
+    "max_total_num_tokens=",
+)
+
+
+def has_sglang_memory_event(text: str) -> bool:
+    lowered = text.lower()
+    return any(event.lower() in lowered for event in SGLANG_MEMORY_EVENTS) or bool(
+        re.search(r"Capture .*cuda graph end\.", text, re.I)
+    )
+
+
+def is_sglang_startup_args(line: str) -> bool:
+    return bool(
+        SGLANG_STARTUP_ARGS.match(line.strip()) and not SGLANG_WORKER.search(line)
+    )
+
+
+def select_sglang_startup(text: str) -> tuple[str, Optional[str]]:
+    """Select the last service-level startup marker, rejecting ambiguous workers."""
+    lines = text.splitlines(keepends=True)
+    markers = [i for i, line in enumerate(lines) if is_sglang_startup_args(line)]
+    if markers:
+        lines = lines[markers[-1] :]
+
+    pids_by_worker: Dict[str, set[str]] = {}
+    for line in lines:
+        if not has_sglang_memory_event(line):
+            continue
+        prefix = re.match(r"\[([^\]]+)\]", line)
+        if not prefix:
+            continue
+        pid = re.search(r"\bPID(\d+)\b", prefix[1])
+        if pid:
+            worker = SGLANG_WORKER.search(line)
+            coordinate = " ".join(worker[1].split()) if worker else ""
+            pids_by_worker.setdefault(coordinate, set()).add(pid[1])
+    if any(len(pids) > 1 for pids in pids_by_worker.values()):
+        raise ValueError(
+            "Ambiguous SGLang startup boundaries: multiple process IDs for the "
+            "same worker. Please provide the latest startup log separately."
+        )
+
+    warning = None
+    if not markers:
+        warning = (
+            "SGLang startup boundary could not be verified; the supplied log may "
+            "contain incomplete or multiple startups."
+        )
+    return "".join(lines), warning
+
+
 def parse_log(
     text: str,
     target_rank: int = 0,
@@ -597,6 +666,15 @@ def parse_log(
 ) -> ParsedLog:
     """Parse an entire serving log and extract all memory-related data points."""
     result = ParsedLog()
+    if not vllm_worker and not VLLM_WORKER_PREFIX.search(text) and (
+        any(is_sglang_startup_args(line) for line in text.splitlines())
+        or has_sglang_memory_event(text)
+        or (
+            not re.search(r"\bvllm\b", text, re.I)
+            and ("sglang" in text.lower() or "server_args=" in text)
+        )
+    ):
+        text, result.startup_warning = select_sglang_startup(text)
     workers = set(VLLM_WORKER_PREFIX.findall(text))
     selected = [name for name in workers if vllm_worker_tp(name) == target_rank]
     if vllm_worker:
@@ -646,8 +724,7 @@ def parse_log(
             if (
                 "sglang" in line.lower()
                 or "server_args=" in line
-                or "Load weight begin" in line
-                or "max_total_num_tokens=" in line
+                or has_sglang_memory_event(line)
             ):
                 result.framework = "sglang"
         if result.framework == "unknown":
@@ -1008,6 +1085,8 @@ class MemoryBreakdown:
 
     # Derivation notes
     derivation: Dict[str, str] = field(default_factory=dict)
+    unavailable: set[str] = field(default_factory=set)
+    warnings: List[str] = field(default_factory=list)
 
 
 def decompose_memory(
@@ -1217,6 +1296,15 @@ def decompose_memory(
         bd.cuda_graph_gib = sum(g.mem_usage_gb for g in rank_graphs)
         bd.derivation["cuda_graph"] = "sum of target/draft phase captures for this rank"
 
+    if avail_before_weight is None or gpu_hbm_gib <= 0:
+        bd.unavailable.add("framework_overhead_gib")
+    if bd.derivation["model_weights"] == "insufficient data to calculate":
+        bd.unavailable.add("model_weights_gib")
+    if "kv_pool" not in bd.derivation:
+        bd.unavailable.add("kv_pool_gib")
+    if not rank_graphs:
+        bd.unavailable.add("cuda_graph_gib")
+
     # Total used
     bd.total_used_gib = (
         bd.framework_overhead_gib
@@ -1228,14 +1316,25 @@ def decompose_memory(
     # Other (from nvidia-smi residual)
     if bd.smi_used_mib > 0:
         smi_used_gib = bd.smi_used_mib / 1024.0
-        bd.other_gib = smi_used_gib - bd.total_used_gib
-        if bd.other_gib < 0:
-            bd.other_gib = 0.0
+        known_total = bd.total_used_gib
+        difference = smi_used_gib - known_total
+        if difference < 0 or bd.unavailable:
+            bd.unavailable.add("other_gib")
+        else:
+            bd.other_gib = difference
+        if difference < -0.05:
+            bd.warnings.append(
+                f"Logged memory exceeds nvidia-smi by {-difference:.2f} GiB; "
+                "sampling times, overlapping categories or log parsing may differ."
+            )
         bd.total_used_gib = smi_used_gib
         bd.derivation["other"] = (
-            f"{smi_used_gib:.2f} - {bd.total_used_gib - bd.other_gib:.2f} (smi_used - sum_of_known)"
+            f"{smi_used_gib:.2f} - {known_total:.2f} = {difference:.2f} "
+            "(smi_used - sum_of_known)"
         )
     else:
+        bd.unavailable.add("other_gib")
+        bd.unavailable.add("total_used_gib")
         bd.derivation["other"] = "nvidia-smi data not available"
 
     # Percentages
@@ -1266,7 +1365,7 @@ class ConcurrencyEstimate:
     max_concurrent: (
         int  # min(max_total_num_tokens / request_tokens, max_running_requests)
     )
-    kv_pool_gib: float
+    kv_pool_gib: Optional[float]
     bytes_per_full_token: float
     kv_dtype: str
     exceeds_context: bool = False
@@ -1296,7 +1395,7 @@ class ConcurrencyEstimate:
 
 def estimate_concurrency(
     final_info: FinalInfo,
-    kv_pool_gib: float,
+    kv_pool_gib: Optional[float],
     bytes_per_full_token: float,
     kv_dtype: str,
     request_tokens_list: Optional[List[int]] = None,
@@ -1384,28 +1483,59 @@ def format_breakdown_table(bd: MemoryBreakdown) -> str:
     lines.append("-" * 90)
 
     rows = [
-        ("Model Weights", bd.model_weights_gib, bd.derivation.get("model_weights", "")),
-        ("KV Cache Pool", bd.kv_pool_gib, bd.derivation.get("kv_pool", "")),
-        ("CUDA Graph", bd.cuda_graph_gib, bd.derivation.get("cuda_graph", "")),
+        (
+            "Model Weights",
+            "model_weights_gib",
+            bd.model_weights_gib,
+            bd.derivation.get("model_weights", ""),
+        ),
+        (
+            "KV Cache Pool",
+            "kv_pool_gib",
+            bd.kv_pool_gib,
+            bd.derivation.get("kv_pool", ""),
+        ),
+        (
+            "CUDA Graph",
+            "cuda_graph_gib",
+            bd.cuda_graph_gib,
+            bd.derivation.get("cuda_graph", ""),
+        ),
         (
             "Framework/NCCL/Driver",
+            "framework_overhead_gib",
             bd.framework_overhead_gib,
             bd.derivation.get("framework_overhead", ""),
         ),
-        ("Other (DeepGEMM etc.)", bd.other_gib, bd.derivation.get("other", "")),
+        (
+            "Other (DeepGEMM etc.)",
+            "other_gib",
+            bd.other_gib,
+            bd.derivation.get("other", ""),
+        ),
     ]
 
-    total_gib = 0.0
-    for name, gib, deriv in rows:
-        mib = gib * 1024
-        total_gib += gib
-        pct = gib / bd.total_used_gib * 100 if bd.total_used_gib > 0 else 0
-        lines.append(f"{name:<28} {gib:>8.2f} {mib:>10.0f} {pct:>6.1f}%  {deriv}")
+    for name, key, gib, deriv in rows:
+        if key in bd.unavailable:
+            lines.append(f"{name:<28} {'N/A':>8} {'N/A':>10} {'N/A':>7}  {deriv}")
+        else:
+            mib = gib * 1024
+            if "total_used_gib" in bd.unavailable:
+                pct = "N/A"
+            else:
+                percentage = (
+                    gib / bd.total_used_gib * 100 if bd.total_used_gib > 0 else 0
+                )
+                pct = f"{percentage:.1f}%"
+            lines.append(f"{name:<28} {gib:>8.2f} {mib:>10.0f} {pct:>7}  {deriv}")
 
     lines.append("-" * 90)
-    lines.append(
-        f"{'TOTAL':<28} {bd.total_used_gib:>8.2f} {bd.total_used_gib * 1024:>10.0f} {'100.0%':>7}"
-    )
+    if "total_used_gib" in bd.unavailable:
+        lines.append(f"{'TOTAL':<28} {'N/A':>8} {'N/A':>10} {'N/A':>7}")
+    else:
+        lines.append(
+            f"{'TOTAL':<28} {bd.total_used_gib:>8.2f} {bd.total_used_gib * 1024:>10.0f} {'100.0%':>7}"
+        )
     if bd.smi_used_mib > 0:
         lines.append(
             f"  nvidia-smi used: {bd.smi_used_mib} MiB = {bd.smi_used_mib / 1024:.2f} GiB"
@@ -1519,7 +1649,10 @@ def format_concurrency_table(
             lines.append(
                 f"  bytes_per_full_token = {e0.bytes_per_full_token:.2f} ({e0.bytes_per_full_token / 1024:.2f} KB)"
             )
-        lines.append(f"  KV pool size         = {e0.kv_pool_gib:.2f} GiB")
+        kv_size = (
+            f"{e0.kv_pool_gib:.2f} GiB" if e0.kv_pool_gib is not None else "N/A"
+        )
+        lines.append(f"  KV pool size         = {kv_size}")
     lines.append("")
     return "\n".join(lines)
 
@@ -1568,7 +1701,12 @@ def format_kv_pool_detail(
         lines.append(f"  rest_memory (KV):   {mp.rest_memory_gb:.2f} GiB")
         lines.append(f"  KV dtype:           {kv_dtype}")
     else:
-        lines.append(f"  KV Pool size:       {bd.kv_pool_gib:.2f} GiB (from log)")
+        kv_size = (
+            f"{bd.kv_pool_gib:.2f} GiB (from log)"
+            if "kv_pool_gib" not in bd.unavailable
+            else "N/A"
+        )
+        lines.append(f"  KV Pool size:       {kv_size}")
         lines.append(f"  KV dtype:           {kv_dtype}")
 
     if bd.attention_kv_gib is not None and (
@@ -1753,6 +1891,9 @@ def generate_report(
     header.append("=" * 80)
     header.append("")
     header.append(f"  Framework:          {parsed.framework}")
+    if parsed.framework == "sglang":
+        for warning in sglang_report_warnings(parsed, bd):
+            header.append(f"  WARNING: {warning}")
     if parsed.sglang_worker:
         header.append(f"  Scheduler worker:   {parsed.sglang_worker}")
     header.append(f"  Model:              {sa.model_path if sa else 'N/A'}")
@@ -1821,6 +1962,15 @@ def generate_report(
     return "\n".join(sections)
 
 
+def sglang_report_warnings(parsed: ParsedLog, bd: MemoryBreakdown) -> List[str]:
+    warnings = list(bd.warnings)
+    if parsed.startup_warning:
+        warnings.insert(0, parsed.startup_warning)
+    if bd.unavailable - {"other_gib", "total_used_gib"}:
+        warnings.append("Some memory data is missing; startup status is unknown.")
+    return warnings
+
+
 def generate_json_report(
     parsed: ParsedLog,
     bd: MemoryBreakdown,
@@ -1831,6 +1981,9 @@ def generate_json_report(
     gpu_hbm_gib: float,
 ) -> str:
     """Generate JSON report."""
+    def available(key: str, value: float, digits: int = 2) -> Optional[float]:
+        return None if key in bd.unavailable else round(value, digits)
+
     report = {
         "framework": parsed.framework,
         "model": parsed.server_args.model_path if parsed.server_args else None,
@@ -1847,14 +2000,24 @@ def generate_json_report(
         ),
         "memory_breakdown": {
             "rank": bd.rank,
-            "model_weights_gib": round(bd.model_weights_gib, 2),
-            "kv_pool_gib": round(bd.kv_pool_gib, 2),
-            "cuda_graph_gib": round(bd.cuda_graph_gib, 2),
-            "framework_overhead_gib": round(bd.framework_overhead_gib, 2),
-            "other_gib": round(bd.other_gib, 2),
-            "total_used_gib": round(bd.total_used_gib, 2),
-            "weight_pct": round(bd.weight_pct, 1),
-            "kv_pool_pct": round(bd.kv_pool_pct, 1),
+            "model_weights_gib": available("model_weights_gib", bd.model_weights_gib),
+            "kv_pool_gib": available("kv_pool_gib", bd.kv_pool_gib),
+            "cuda_graph_gib": available("cuda_graph_gib", bd.cuda_graph_gib),
+            "framework_overhead_gib": available(
+                "framework_overhead_gib", bd.framework_overhead_gib
+            ),
+            "other_gib": available("other_gib", bd.other_gib),
+            "total_used_gib": available("total_used_gib", bd.total_used_gib),
+            "weight_pct": (
+                available("model_weights_gib", bd.weight_pct, 1)
+                if "total_used_gib" not in bd.unavailable
+                else None
+            ),
+            "kv_pool_pct": (
+                available("kv_pool_gib", bd.kv_pool_pct, 1)
+                if "total_used_gib" not in bd.unavailable
+                else None
+            ),
         },
         "nvidia_smi": [
             {
@@ -1884,6 +2047,8 @@ def generate_json_report(
         },
     }
 
+    if parsed.framework == "sglang":
+        report["warnings"] = sglang_report_warnings(parsed, bd)
     if parsed.sglang_worker:
         report["sglang_worker"] = parsed.sglang_worker
     if parsed.vllm.worker:
@@ -2103,7 +2268,9 @@ def main():
     # Concurrency estimation
     concurrency = []
     if parsed.final_info:
-        kv_pool_gib = bd.kv_pool_gib
+        kv_pool_gib = (
+            bd.kv_pool_gib if "kv_pool_gib" not in bd.unavailable else None
+        )
         calc = parsed.sw_kv_for_rank(args.target_rank)
         bytes_per_full_token = calc.bytes_per_full_token if calc else 0.0
 

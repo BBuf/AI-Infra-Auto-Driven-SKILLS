@@ -741,7 +741,7 @@ def test_dsv4_capacity_reports_follow_selected_tp_rank(tmp_path):
 
     missing = json.loads(subprocess.check_output([*cmd, "--target-rank", "2", "--format", "json"], text=True))
     assert missing["kv_pool"] == {}
-    assert missing["memory_breakdown"]["kv_pool_gib"] == 0
+    assert missing["memory_breakdown"]["kv_pool_gib"] is None
 
 
 def test_vllm_profiler_repr_preserves_top_level_cap_and_context_boundary(tmp_path):
@@ -1037,3 +1037,157 @@ def test_scheduler_cap_and_unknown_request_limit():
         assert short.unallocated_slots == remaining
         for row in [short, long]:
             assert row.request_tokens * row.max_concurrent + row.padding_slots + row.unallocated_slots == 257
+
+
+def test_sglang_latest_startup_keeps_only_latest_configuration_and_allocations():
+    log = """[2026-12-21 06:45:00] server_args={'tp_size': 1, 'model_path': 'old'}
+[2026-12-21 06:45:44 PID284] Load weight begin. avail mem=82.41 GB
+[2026-12-21 06:45:53 PID284] Load weight end. mem usage=51.05 GB.
+[2026-12-21 06:45:55 PID284] KV Cache is allocated. K size: 3.39 GB, V size: 3.39 GB
+[2026-12-22 03:00:00] server_args={'tp_size': 1, 'model_path': 'new'}
+[2026-12-22 03:00:40 PID2794] Load weight begin. avail mem=80.00 GB
+[2026-12-22 03:00:50 PID2794] Load weight end. mem usage=40.00 GB.
+[2026-12-22 03:00:51 PID2794] KV Cache is allocated. K size: 2.00 GB, V size: 2.00 GB
+"""
+    parsed = parse_log(log)
+    bd = decompose_memory(parsed, 83)
+    assert parsed.server_args.model_path == "new"
+    assert bd.model_weights_gib == 40
+    assert bd.kv_pool_gib == 4
+    assert bd.framework_overhead_gib == 3
+
+
+def test_sglang_ambiguous_pid_restart_requires_log_trimming():
+    log = """[2026-12-21 PID284] Load weight begin. avail mem=82.41 GB
+[2026-12-21 PID284] Load weight end. mem usage=51.05 GB.
+[2026-12-22 PID2794] Load weight begin. avail mem=82.41 GB
+[2026-12-22 PID2794] Load weight end. mem usage=51.05 GB.
+"""
+    try:
+        parse_log(log)
+    except ValueError as exc:
+        assert "startup" in str(exc).lower()
+    else:
+        raise AssertionError("ambiguous startup boundaries must not be merged")
+
+
+def test_sglang_incomplete_latest_startup_reports_missing_values():
+    from capacity_analyzer import generate_json_report, generate_report
+
+    log = """[2026-12-21] server_args={'tp_size': 1}
+[2026-12-21 PID284] Load weight end. mem usage=51.05 GB.
+[2026-12-21 PID284] KV Cache is allocated. KV size: 6.78 GB
+[2026-12-22] server_args={'tp_size': 1}
+[2026-12-22 PID2794] Load weight end. mem usage=40.00 GB.
+"""
+    parsed = parse_log(log)
+    bd = decompose_memory(parsed, 83)
+    report = json.loads(generate_json_report(parsed, bd, [], None, [], "unknown", 83))
+    assert report["memory_breakdown"]["model_weights_gib"] == 40
+    assert report["memory_breakdown"]["kv_pool_gib"] is None
+    assert report["memory_breakdown"]["cuda_graph_gib"] is None
+    assert "N/A" in generate_report(parsed, bd, [], None, [], "unknown", 83)
+
+
+def test_sglang_inconsistent_smi_reports_unknown_other_and_real_difference():
+    from capacity_analyzer import NvidiaSmiEntry, generate_json_report, generate_report
+
+    parsed = parse_log("""server_args={'tp_size': 1}
+[PID1] Load weight end. mem usage=70.00 GB.
+[PID1] KV Cache is allocated. KV size: 10.00 GB
+""")
+    smi = [NvidiaSmiEntry(index=0, memory_used_mib=60 * 1024, memory_free_mib=20 * 1024)]
+    bd = decompose_memory(parsed, 80, smi)
+    report = json.loads(generate_json_report(parsed, bd, smi, None, [], "unknown", 80))
+    assert report["memory_breakdown"]["other_gib"] is None
+    assert report["warnings"]
+    text = generate_report(parsed, bd, smi, None, [], "unknown", 80)
+    assert "WARNING" in text
+    assert "60.00 - 80.00" in text
+
+
+def test_sglang_parallel_workers_share_latest_startup_and_keep_same_process_loads():
+    log = """[2026-12-21] server_args={'pp_size': 2, 'tp_size': 2, 'model_path': 'old'}
+[time PP0 TP0 PID1] Load weight end. mem usage=99.00 GB.
+[time PP0 TP0 PID1] max_total_num_tokens=99, chunked_prefill_size=128, max_prefill_tokens=256, max_running_requests=8, context_len=128, available_gpu_mem=1.25 GB
+[2026-12-22] server_args={'pp_size': 2, 'tp_size': 2, 'model_path': 'new'}
+[time PP1 TP0 PID2] Load weight begin. avail mem=80 GB
+[time PP1 TP0 PID2] max_total_num_tokens=384, chunked_prefill_size=128, max_prefill_tokens=256, max_running_requests=8, context_len=128, available_gpu_mem=1.25 GB
+[time PP1 TP1 PID3] Load weight begin. avail mem=80 GB
+[time PP1 TP1 PID3] Load weight end. mem usage=10.00 GB.
+[time PP1 TP1 PID3] Load weight begin. avail mem=70 GB
+[time PP1 TP1 PID3] Load weight end. mem usage=2.00 GB.
+"""
+    parsed = parse_log(log, sglang_worker="PP1 TP1")
+    assert parsed.server_args.model_path == "new"
+    assert parsed.weight_allocations == {1: 12}
+    assert parsed.final_info.max_total_num_tokens == 384
+    try:
+        parse_log(log, sglang_worker="PP0 TP0")
+    except ValueError as exc:
+        assert "PP1 TP1" in str(exc)
+    else:
+        raise AssertionError("an absent latest worker must not use a previous startup")
+
+
+def test_sglang_missing_startup_marker_reports_uncertain_boundary():
+    from capacity_analyzer import generate_json_report
+
+    parsed = parse_log("[time PID1] Load weight begin. avail mem=80 GB\n")
+    bd = decompose_memory(parsed, 80)
+    report = json.loads(generate_json_report(parsed, bd, [], None, [], "unknown", 80))
+    assert any("boundary could not be verified" in warning for warning in report["warnings"])
+
+
+def test_sglang_weight_end_only_log_detects_ambiguous_processes():
+    log = """[time PID1] Load weight end. mem usage=51.05 GB.
+[time PID2] Load weight end. mem usage=51.05 GB.
+"""
+    try:
+        parse_log(log)
+    except ValueError as exc:
+        assert "startup" in str(exc).lower()
+    else:
+        raise AssertionError("weight-only logs with different PIDs are ambiguous")
+
+
+def test_sglang_weight_end_only_log_reports_unknown_startup_boundary():
+    from capacity_analyzer import generate_json_report
+
+    parsed = parse_log("[time PID1] Load weight end. mem usage=51.05 GB.\n")
+    bd = decompose_memory(parsed, 80)
+    report = json.loads(generate_json_report(parsed, bd, [], None, [], "unknown", 80))
+    assert report["framework"] == "sglang"
+    assert report["memory_breakdown"]["model_weights_gib"] == 51.05
+    assert any("boundary could not be verified" in warning for warning in report["warnings"])
+
+
+def test_sglang_four_startups_match_latest_extracted_startup():
+    starts = []
+    for pid in (284, 1278, 2041, 2794):
+        starts.append(
+            f"[time] server_args={{'tp_size': 1}}\n"
+            f"[time PID{pid}] Load weight begin. avail mem=82.41 GB\n"
+            f"[time PID{pid}] Load weight end. mem usage=51.05 GB.\n"
+            f"[time PID{pid}] KV Cache is allocated. K size: 3.39 GB, V size: 3.39 GB\n"
+            f"[time PID{pid}] Capture cuda graph end. Time elapsed: 1 s. "
+            "mem usage=2.38 GB. avail mem=10 GB.\n"
+        )
+    combined = decompose_memory(parse_log("".join(starts)), 83)
+    latest = decompose_memory(parse_log(starts[-1]), 83)
+    assert combined.model_weights_gib == latest.model_weights_gib == 51.05
+    assert combined.kv_pool_gib == latest.kv_pool_gib == 6.78
+    assert combined.cuda_graph_gib == latest.cuda_graph_gib == 2.38
+
+
+def test_sglang_recurrent_cache_only_rejects_multiple_processes():
+    log = """sglang
+[time PID1] Mamba Cache is allocated. conv_state size: 2GB, ssm_state size: 3GB
+[time PID2] Mamba Cache is allocated. conv_state size: 2GB, ssm_state size: 3GB
+"""
+    try:
+        parse_log(log)
+    except ValueError as exc:
+        assert "startup" in str(exc).lower()
+    else:
+        raise AssertionError("recurrent cache records from different PIDs are ambiguous")
