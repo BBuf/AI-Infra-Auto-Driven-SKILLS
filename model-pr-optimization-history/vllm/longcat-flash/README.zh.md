@@ -5,17 +5,17 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `tests/tool_parsers/test_longcat_tool_parser.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/longcat_flash.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/longcat_flash_mtp.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/longcat_flash_ngram.py` | 未匹配到收录的 PR |
-| `vllm/tool_parsers/longcat_tool_parser.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/longcat_flash.py` | [#23991](https://github.com/vllm-project/vllm/pull/23991), [#28891](https://github.com/vllm-project/vllm/pull/28891), [#41448](https://github.com/vllm-project/vllm/pull/41448), [#47857](https://github.com/vllm-project/vllm/pull/47857), [#60080](https://github.com/vllm-project/vllm/pull/60080) |
+| `vllm/model_executor/models/longcat_flash_mtp.py` | [#23991](https://github.com/vllm-project/vllm/pull/23991), [#47857](https://github.com/vllm-project/vllm/pull/47857), [#60080](https://github.com/vllm-project/vllm/pull/60080) |
+| `vllm/model_executor/models/longcat_flash_ngram.py` | [#47857](https://github.com/vllm-project/vllm/pull/47857), [#66763](https://github.com/vllm-project/vllm/pull/66763) |
+| `vllm/tool_parsers/longcat_tool_parser.py` | [#60747](https://github.com/vllm-project/vllm/pull/60747) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 0
-- 原文档显式引用补充 PR 数: 6
-- 当前文档总 PR 数: 6
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 7
+- 原文档显式引用补充 PR 数: 0
+- 当前文档总 PR 数: 7
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -29,6 +29,7 @@
 | 2026-07-10 | [#47857](https://github.com/vllm-project/vllm/pull/47857) | merged | [Model] Add LongCat-Flash-Lite (n-gram embedding) | `vllm/model_executor/models/longcat_flash_ngram.py`, `vllm/model_executor/models/longcat_flash_mtp.py`, `vllm/model_executor/models/longcat_flash.py` |
 | 2026-10-06 | [#60080](https://github.com/vllm-project/vllm/pull/60080) | merged | [Model] LongCat-Flash: scale MLA norms while loading and drop the post-load sweep | `vllm/model_executor/models/longcat_flash.py`, `vllm/model_executor/models/longcat_flash_mtp.py` |
 | 2026-10-09 | [#60747](https://github.com/vllm-project/vllm/pull/60747) | merged | [Bugfix][Tool Parser] Use LongCat tags in the LongCat structural tag | `vllm/tool_parsers/longcat_tool_parser.py` |
+| 2026-12-15 | [#66763](https://github.com/vllm-project/vllm/pull/66763) | merged | [Bugfix][Model] Fix pipeline-parallel loading and generation for LongCat-Flash-Lite | `vllm/model_executor/models/longcat_flash_ngram.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -218,6 +219,26 @@ diff -- vllm/tool_parsers/longcat_tool_parser.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/tool_parsers/longcat_tool_parser.py` modified +2/-0
 - 验证与风险: runtime 路径改动集中在 `vllm/tool_parsers/longcat_tool_parser.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #66763 - [Bugfix][Model] Fix pipeline-parallel loading and generation for LongCat-Flash-Lite
+
+- 链接: https://github.com/vllm-project/vllm/pull/66763
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/longcat_flash_ngram.py`；关联提交 `471de1666dcf`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+73/-9，可读补丁 136 行。
+
+- `vllm/model_executor/models/longcat_flash_ngram.py` modified +15/-8 (23 lines); hunks: -25,6 +25,7; -177,6 +178,13 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__, load_weights, get_model_state_cls
+
+```diff
+diff -- vllm/model_executor/models/longcat_flash_ngram.py
+@@ -25,6 +25,7 @@
++from vllm.utils.torch_utils import async_tensor_h2d
+@@ -177,6 +178,13 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "") -> None:
++        if not get_pp_group().is_first_rank:
++            return super().load_weights(
++                (name, weight)
++                for name, weight in weights
+```
 
 ## 补漏结论
 

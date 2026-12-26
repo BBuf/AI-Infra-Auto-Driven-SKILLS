@@ -5,46 +5,46 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `examples/generate/multimodal/granite_docling_density_router_online.py` | [#66581](https://github.com/vllm-project/vllm/pull/66581), [#72824](https://github.com/vllm-project/vllm/pull/72824) |
-| `examples/tool_chat_template_granite.jinja` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `examples/tool_chat_template_granite_20b_fc.jinja` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66348](https://github.com/vllm-project/vllm/pull/66348) |
-| `recipes/models/ibm-granite/granite-3.2-2b-instruct.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `rust/src/parser/benches/granite4.rs` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#72173](https://github.com/vllm-project/vllm/pull/72173) |
-| `rust/src/parser/src/tool/json/granite4.rs` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#72173](https://github.com/vllm-project/vllm/pull/72173) |
+| `examples/tool_chat_template_granite.jinja` | [#9027](https://github.com/vllm-project/vllm/pull/9027), [#10452](https://github.com/vllm-project/vllm/pull/10452), [#43017](https://github.com/vllm-project/vllm/pull/43017) |
+| `examples/tool_chat_template_granite_20b_fc.jinja` | [#8339](https://github.com/vllm-project/vllm/pull/8339), [#66348](https://github.com/vllm-project/vllm/pull/66348) |
+| `recipes/models/ibm-granite/granite-3.2-2b-instruct.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302) |
+| `rust/src/parser/benches/granite4.rs` | [#46507](https://github.com/vllm-project/vllm/pull/46507), [#48472](https://github.com/vllm-project/vllm/pull/48472), [#62874](https://github.com/vllm-project/vllm/pull/62874), [#72173](https://github.com/vllm-project/vllm/pull/72173) |
+| `rust/src/parser/src/tool/json/granite4.rs` | [#46507](https://github.com/vllm-project/vllm/pull/46507), [#46512](https://github.com/vllm-project/vllm/pull/46512), [#46583](https://github.com/vllm-project/vllm/pull/46583), [#46584](https://github.com/vllm-project/vllm/pull/46584), [#48472](https://github.com/vllm-project/vllm/pull/48472), [#55417](https://github.com/vllm-project/vllm/pull/55417), [#62874](https://github.com/vllm-project/vllm/pull/62874), [#65375](https://github.com/vllm-project/vllm/pull/65375), [#72173](https://github.com/vllm-project/vllm/pull/72173), [#74873](https://github.com/vllm-project/vllm/pull/74873) |
 | `tests/entrypoints/e2e/tool_parsers/test_granite4_tool_parser.py` | [#73017](https://github.com/vllm-project/vllm/pull/73017) |
 | `tests/evals/gsm8k/configs/humming/granite-3.1-3b-a800m-instruct-experts-int8-ROCm.yaml` | [#71856](https://github.com/vllm-project/vllm/pull/71856) |
-| `tests/models/language/generation/test_granite.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/models/multimodal/generation/test_granite4_vision.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/models/multimodal/generation/test_granite_speech.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/parser/engine/test_granite.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/reasoning/test_granite_reasoning_parser.py` | [#50303](https://github.com/vllm-project/vllm/pull/50303), [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/reasoning/test_granite_thinking_reasoning_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/tool_parsers/test_granite4_tool_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/tool_parsers/test_granite_20b_fc_tool_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/tool_parsers/test_granite_tool_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/tool_parsers/test_granite_toolcall_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/model_executor/models/granite.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/model_executor/models/granite4_vision.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#65818](https://github.com/vllm-project/vllm/pull/65818), [#70858](https://github.com/vllm-project/vllm/pull/70858) |
-| `vllm/model_executor/models/granite_speech.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#72092](https://github.com/vllm-project/vllm/pull/72092) |
-| `vllm/model_executor/models/granite_speech_plus.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/model_executor/models/granitemoe.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/model_executor/models/granitemoehybrid.py` | [#52962](https://github.com/vllm-project/vllm/pull/52962), [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66007](https://github.com/vllm-project/vllm/pull/66007), [#67349](https://github.com/vllm-project/vllm/pull/67349), [#71719](https://github.com/vllm-project/vllm/pull/71719) |
-| `vllm/model_executor/models/granitemoeshared.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/parser/granite.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/parser/granite_thinking.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/parser/granite_toolcall.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/reasoning/granite_reasoning_parser.py` | [#50303](https://github.com/vllm-project/vllm/pull/50303), [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/reasoning/granite_thinking_engine_reasoning_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/tool_parsers/granite4_tool_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/tool_parsers/granite_20b_fc_tool_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/tool_parsers/granite_engine_tool_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/tool_parsers/granite_toolcall_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/language/generation/test_granite.py` | [#17459](https://github.com/vllm-project/vllm/pull/17459), [#17521](https://github.com/vllm-project/vllm/pull/17521), [#19100](https://github.com/vllm-project/vllm/pull/19100), [#26247](https://github.com/vllm-project/vllm/pull/26247), [#39966](https://github.com/vllm-project/vllm/pull/39966), [#52706](https://github.com/vllm-project/vllm/pull/52706), [#59762](https://github.com/vllm-project/vllm/pull/59762) |
+| `tests/models/multimodal/generation/test_granite4_vision.py` | [#65412](https://github.com/vllm-project/vllm/pull/65412), [#66029](https://github.com/vllm-project/vllm/pull/66029) |
+| `tests/models/multimodal/generation/test_granite_speech.py` | [#17459](https://github.com/vllm-project/vllm/pull/17459), [#17575](https://github.com/vllm-project/vllm/pull/17575), [#18678](https://github.com/vllm-project/vllm/pull/18678), [#19100](https://github.com/vllm-project/vllm/pull/19100), [#21470](https://github.com/vllm-project/vllm/pull/21470), [#25332](https://github.com/vllm-project/vllm/pull/25332), [#26247](https://github.com/vllm-project/vllm/pull/26247), [#26633](https://github.com/vllm-project/vllm/pull/26633), [#30013](https://github.com/vllm-project/vllm/pull/30013), [#30270](https://github.com/vllm-project/vllm/pull/30270), [#30563](https://github.com/vllm-project/vllm/pull/30563), [#37611](https://github.com/vllm-project/vllm/pull/37611), ... (15 total) |
+| `tests/parser/engine/test_granite.py` | [#49648](https://github.com/vllm-project/vllm/pull/49648), [#63569](https://github.com/vllm-project/vllm/pull/63569), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `tests/reasoning/test_granite_reasoning_parser.py` | [#14428](https://github.com/vllm-project/vllm/pull/14428), [#19100](https://github.com/vllm-project/vllm/pull/19100), [#26247](https://github.com/vllm-project/vllm/pull/26247), [#27752](https://github.com/vllm-project/vllm/pull/27752), [#50303](https://github.com/vllm-project/vllm/pull/50303) |
+| `tests/reasoning/test_granite_thinking_reasoning_parser.py` | [#55939](https://github.com/vllm-project/vllm/pull/55939), [#55957](https://github.com/vllm-project/vllm/pull/55957) |
+| `tests/tool_parsers/test_granite4_tool_parser.py` | [#37834](https://github.com/vllm-project/vllm/pull/37834), [#54492](https://github.com/vllm-project/vllm/pull/54492) |
+| `tests/tool_parsers/test_granite_20b_fc_tool_parser.py` | [#27599](https://github.com/vllm-project/vllm/pull/27599) |
+| `tests/tool_parsers/test_granite_tool_parser.py` | [#27599](https://github.com/vllm-project/vllm/pull/27599), [#47550](https://github.com/vllm-project/vllm/pull/47550), [#49648](https://github.com/vllm-project/vllm/pull/49648) |
+| `tests/tool_parsers/test_granite_toolcall_parser.py` | [#65216](https://github.com/vllm-project/vllm/pull/65216) |
+| `vllm/model_executor/models/granite.py` | [#7168](https://github.com/vllm-project/vllm/pull/7168), [#7436](https://github.com/vllm-project/vllm/pull/7436), [#8206](https://github.com/vllm-project/vllm/pull/8206), [#8464](https://github.com/vllm-project/vllm/pull/8464), [#8544](https://github.com/vllm-project/vllm/pull/8544), [#8837](https://github.com/vllm-project/vllm/pull/8837), [#9637](https://github.com/vllm-project/vllm/pull/9637), [#9642](https://github.com/vllm-project/vllm/pull/9642), [#9888](https://github.com/vllm-project/vllm/pull/9888), [#9983](https://github.com/vllm-project/vllm/pull/9983), [#10205](https://github.com/vllm-project/vllm/pull/10205), [#10327](https://github.com/vllm-project/vllm/pull/10327), ... (56 total) |
+| `vllm/model_executor/models/granite4_vision.py` | [#40282](https://github.com/vllm-project/vllm/pull/40282), [#40917](https://github.com/vllm-project/vllm/pull/40917), [#42280](https://github.com/vllm-project/vllm/pull/42280), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#52147](https://github.com/vllm-project/vllm/pull/52147), [#52827](https://github.com/vllm-project/vllm/pull/52827), [#53616](https://github.com/vllm-project/vllm/pull/53616), [#60623](https://github.com/vllm-project/vllm/pull/60623), [#65412](https://github.com/vllm-project/vllm/pull/65412), [#65818](https://github.com/vllm-project/vllm/pull/65818), [#70083](https://github.com/vllm-project/vllm/pull/70083), [#70858](https://github.com/vllm-project/vllm/pull/70858), ... (14 total) |
+| `vllm/model_executor/models/granite_speech.py` | [#16229](https://github.com/vllm-project/vllm/pull/16229), [#16246](https://github.com/vllm-project/vllm/pull/16246), [#18132](https://github.com/vllm-project/vllm/pull/18132), [#18151](https://github.com/vllm-project/vllm/pull/18151), [#19100](https://github.com/vllm-project/vllm/pull/19100), [#19446](https://github.com/vllm-project/vllm/pull/19446), [#19715](https://github.com/vllm-project/vllm/pull/19715), [#20058](https://github.com/vllm-project/vllm/pull/20058), [#20355](https://github.com/vllm-project/vllm/pull/20355), [#21059](https://github.com/vllm-project/vllm/pull/21059), [#21682](https://github.com/vllm-project/vllm/pull/21682), [#21762](https://github.com/vllm-project/vllm/pull/21762), ... (57 total) |
+| `vllm/model_executor/models/granite_speech_plus.py` | [#43519](https://github.com/vllm-project/vllm/pull/43519), [#53610](https://github.com/vllm-project/vllm/pull/53610), [#58550](https://github.com/vllm-project/vllm/pull/58550) |
+| `vllm/model_executor/models/granitemoe.py` | [#7168](https://github.com/vllm-project/vllm/pull/7168), [#8206](https://github.com/vllm-project/vllm/pull/8206), [#8464](https://github.com/vllm-project/vllm/pull/8464), [#9632](https://github.com/vllm-project/vllm/pull/9632), [#9673](https://github.com/vllm-project/vllm/pull/9673), [#9888](https://github.com/vllm-project/vllm/pull/9888), [#9983](https://github.com/vllm-project/vllm/pull/9983), [#10205](https://github.com/vllm-project/vllm/pull/10205), [#10327](https://github.com/vllm-project/vllm/pull/10327), [#10374](https://github.com/vllm-project/vllm/pull/10374), [#10558](https://github.com/vllm-project/vllm/pull/10558), [#12446](https://github.com/vllm-project/vllm/pull/12446), ... (50 total) |
+| `vllm/model_executor/models/granitemoehybrid.py` | [#17146](https://github.com/vllm-project/vllm/pull/17146), [#17497](https://github.com/vllm-project/vllm/pull/17497), [#18132](https://github.com/vllm-project/vllm/pull/18132), [#19100](https://github.com/vllm-project/vllm/pull/19100), [#19497](https://github.com/vllm-project/vllm/pull/19497), [#19652](https://github.com/vllm-project/vllm/pull/19652), [#20016](https://github.com/vllm-project/vllm/pull/20016), [#20137](https://github.com/vllm-project/vllm/pull/20137), [#20660](https://github.com/vllm-project/vllm/pull/20660), [#20840](https://github.com/vllm-project/vllm/pull/20840), [#21194](https://github.com/vllm-project/vllm/pull/21194), [#21249](https://github.com/vllm-project/vllm/pull/21249), ... (48 total) |
+| `vllm/model_executor/models/granitemoeshared.py` | [#13313](https://github.com/vllm-project/vllm/pull/13313), [#16325](https://github.com/vllm-project/vllm/pull/16325), [#17084](https://github.com/vllm-project/vllm/pull/17084), [#18132](https://github.com/vllm-project/vllm/pull/18132), [#19100](https://github.com/vllm-project/vllm/pull/19100), [#19497](https://github.com/vllm-project/vllm/pull/19497), [#20893](https://github.com/vllm-project/vllm/pull/20893), [#21174](https://github.com/vllm-project/vllm/pull/21174), [#25271](https://github.com/vllm-project/vllm/pull/25271), [#25345](https://github.com/vllm-project/vllm/pull/25345), [#25496](https://github.com/vllm-project/vllm/pull/25496), [#26247](https://github.com/vllm-project/vllm/pull/26247), ... (25 total) |
+| `vllm/parser/granite.py` | [#49648](https://github.com/vllm-project/vllm/pull/49648), [#63569](https://github.com/vllm-project/vllm/pull/63569), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/parser/granite_thinking.py` | [#55957](https://github.com/vllm-project/vllm/pull/55957), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/parser/granite_toolcall.py` | [#65158](https://github.com/vllm-project/vllm/pull/65158), [#65216](https://github.com/vllm-project/vllm/pull/65216) |
+| `vllm/reasoning/granite_reasoning_parser.py` | [#14428](https://github.com/vllm-project/vllm/pull/14428), [#16314](https://github.com/vllm-project/vllm/pull/16314), [#18454](https://github.com/vllm-project/vllm/pull/18454), [#19100](https://github.com/vllm-project/vllm/pull/19100), [#25554](https://github.com/vllm-project/vllm/pull/25554), [#25580](https://github.com/vllm-project/vllm/pull/25580), [#26247](https://github.com/vllm-project/vllm/pull/26247), [#26633](https://github.com/vllm-project/vllm/pull/26633), [#27752](https://github.com/vllm-project/vllm/pull/27752), [#28092](https://github.com/vllm-project/vllm/pull/28092), [#32240](https://github.com/vllm-project/vllm/pull/32240), [#35742](https://github.com/vllm-project/vllm/pull/35742), ... (16 total) |
+| `vllm/reasoning/granite_thinking_engine_reasoning_parser.py` | [#55957](https://github.com/vllm-project/vllm/pull/55957) |
+| `vllm/tool_parsers/granite4_tool_parser.py` | [#36827](https://github.com/vllm-project/vllm/pull/36827), [#38029](https://github.com/vllm-project/vllm/pull/38029), [#38264](https://github.com/vllm-project/vllm/pull/38264), [#54492](https://github.com/vllm-project/vllm/pull/54492), [#60522](https://github.com/vllm-project/vllm/pull/60522) |
+| `vllm/tool_parsers/granite_20b_fc_tool_parser.py` | [#30675](https://github.com/vllm-project/vllm/pull/30675), [#32240](https://github.com/vllm-project/vllm/pull/32240), [#38029](https://github.com/vllm-project/vllm/pull/38029), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#54492](https://github.com/vllm-project/vllm/pull/54492), [#60522](https://github.com/vllm-project/vllm/pull/60522) |
+| `vllm/tool_parsers/granite_engine_tool_parser.py` | [#49648](https://github.com/vllm-project/vllm/pull/49648) |
+| `vllm/tool_parsers/granite_toolcall_parser.py` | [#65216](https://github.com/vllm-project/vllm/pull/65216) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 15
-- 原文档显式引用补充 PR 数: 202
-- 当前文档总 PR 数: 217
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 218
+- 原文档显式引用补充 PR 数: 3
+- 当前文档总 PR 数: 221
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -269,6 +269,10 @@
 | 2026-12-11 | [#73017](https://github.com/vllm-project/vllm/pull/73017) | merged | [CI] Run the API server tests on both frontends from `tests/entrypoints/e2e` | `tests/entrypoints/e2e/tool_parsers/test_granite4_tool_parser.py`, `.buildkite/test_areas/entrypoints.yaml`, `.buildkite/intel_jobs/entrypoints_intel.yaml` |
 | 2026-12-12 | [#50303](https://github.com/vllm-project/vllm/pull/50303) | merged | [Bugfix] Stop the Granite reasoning marker leaking into streamed reasoning | `tests/reasoning/test_granite_reasoning_parser.py`, `vllm/reasoning/granite_reasoning_parser.py` |
 | 2026-12-12 | [#71719](https://github.com/vllm-project/vllm/pull/71719) | merged | [Bugfix][Spec Decode][PP] Keep the target input embedding on the last PP stage for drafters | `vllm/model_executor/models/granitemoehybrid.py` |
+| 2026-12-17 | [#74859](https://github.com/vllm-project/vllm/pull/74859) | merged | [MM] Support mm_device_do_normalize for Granite 4 Vision | `vllm/model_executor/models/granite4_vision.py` |
+| 2026-12-18 | [#74873](https://github.com/vllm-project/vllm/pull/74873) | merged | [Rust Frontend] Carry `DecodedText` through the tool and unified parsers | `rust/src/parser/src/tool/json/granite4.rs`, `rust/src/tokenizer/src/incremental/attribution.rs`, `rust/src/tokenizer/src/incremental/attribution/tests.rs` |
+| 2026-12-19 | [#70083](https://github.com/vllm-project/vllm/pull/70083) | merged | [Security] Clear DeepStack scratch before preparing each batch | `vllm/model_executor/models/granite4_vision.py` |
+| 2026-12-23 | [#74973](https://github.com/vllm-project/vllm/pull/74973) | merged | [MM][CG] Support ViT encoder CUDA Graph for Granite 4 Vision | `vllm/model_executor/models/granite4_vision.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -6891,6 +6895,102 @@ diff -- vllm/model_executor/models/granitemoehybrid.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/granitemoehybrid.py` modified +2/-5
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/granitemoehybrid.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #74859 - [MM] Support mm_device_do_normalize for Granite 4 Vision
+
+- 链接: https://github.com/vllm-project/vllm/pull/74859
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/granite4_vision.py`；关联提交 `c53584c5214f`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+10/-1，可读补丁 53 行。
+
+- `vllm/model_executor/models/granite4_vision.py` modified +7/-1 (8 lines); hunks: -26,6 +26,7; -438,6 +439,8 @@ class Granite4VisionForConditionalGeneration(; symbols: Granite4VisionForConditionalGeneration, attributes, __init__, _get_vision_hidden_states
+
+```diff
+diff -- vllm/model_executor/models/granite4_vision.py
+@@ -26,6 +26,7 @@
++from vllm.model_executor.layers.fusion.mm_input_norm import build_mm_input_norm
+@@ -438,6 +439,8 @@ class Granite4VisionForConditionalGeneration(
++    supports_mm_device_do_normalize = True
+@@ -483,6 +486,9 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "") -> None:
++            self.input_norm = build_mm_input_norm(
++                vllm_config.model_config, layout="bchw"
+```
+
+### PR #74873 - [Rust Frontend] Carry `DecodedText` through the tool and unified parsers
+
+- 链接: https://github.com/vllm-project/vllm/pull/74873
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `rust/src/parser/src/tool/json/granite4.rs`；关联提交 `6fb37ae06061`
+- 自动提取（不是人工审计）: GitHub files API，59 个文件，+652/-418，可读补丁 3194 行。
+
+- `rust/src/parser/src/tool/json/granite4.rs` modified +18/-12 (30 lines); hunks: -79,7 +79,7 @@ enum Granite4Event {; -89,7 +89,7 @@ impl Granite4ToolParser {
+- `rust/src/tokenizer/src/incremental/attribution.rs` modified +71/-9 (80 lines); hunks: -21,6 +21,16 @@ impl TokenAnchor {; -68,7 +78,10 @@ impl DecodedText {
+- `rust/src/tokenizer/src/incremental/attribution/tests.rs` modified +37/-1 (38 lines); hunks: -286,6 +286,42 @@ fn decoded_text_drain_prefix_preserves_order_across_anchor_...; -312,7 +348,7 @@ fn decoded_text_drain_prefix_then_append_reconstructs_origin...
+- `rust/src/parser/src/reasoning/delimited.rs` modified +2/-2 (4 lines); hunks: -283,7 +283,7 @@ impl DelimitedReasoningParser {; -322,7 +322,7 @@ impl DelimitedReasoningParser {
+- `rust/src/parser/src/reasoning/minimax_m3.rs` modified +2/-2 (4 lines); hunks: -56,7 +56,7 @@ impl MiniMaxM3ReasoningParser {; -104,7 +104,7 @@ impl ReasoningParser for MiniMaxM3ReasoningParser {
+- `rust/src/parser/src/reasoning/mod.rs` modified +2/-2 (4 lines); hunks: -95,7 +95,7 @@ impl ReasoningDelta {; -109,7 +109,7 @@ impl ReasoningDelta {
+- `rust/src/tokenizer/src/incremental/tests.rs` modified +1/-1 (2 lines); hunks: -169,7 +169,7 @@ fn flush_without_push_token_does_not_leak_prompt() {
+
+```diff
+diff -- rust/src/parser/src/tool/json/granite4.rs
+@@ -79,7 +79,7 @@ enum Granite4Event {
+-    buffer: String,
++    buffer: DecodedText,
+@@ -89,7 +89,7 @@ impl Granite4ToolParser {
+-            buffer: String::new(),
++            buffer: DecodedText::default(),
+@@ -99,7 +99,7 @@ impl Granite4ToolParser {
+diff -- rust/src/tokenizer/src/incremental/attribution.rs
+@@ -21,6 +21,16 @@ impl TokenAnchor {
++    /// Whether the token belongs to the prefix `[0, len)`: a visible token
++    /// whose first byte lies inside it, or a zero-width token at or before
++    /// `len`.
++    fn is_before(self, len: u32) -> bool {
++        match self {
++            Self::Visible { byte_offset } => byte_offset < len,
+diff -- rust/src/tokenizer/src/incremental/attribution/tests.rs
+@@ -286,6 +286,42 @@ fn decoded_text_drain_prefix_preserves_order_across_anchor_kinds() {
+```
+
+### PR #70083 - [Security] Clear DeepStack scratch before preparing each batch
+
+- 链接: https://github.com/vllm-project/vllm/pull/70083
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/granite4_vision.py`；关联提交 `3af0e73ca639`
+- 自动提取（不是人工审计）: GitHub files API，9 个文件，+266/-89，可读补丁 651 行。
+
+- `vllm/model_executor/models/granite4_vision.py` modified +14/-22 (36 lines); hunks: -56,6 +56,7; -280,8 +281,7 @@ def forward(; symbols: forward, embed_input_ids
+
+```diff
+diff -- vllm/model_executor/models/granite4_vision.py
+@@ -56,6 +56,7 @@
++from vllm.v1.worker.ubatching import dbo_current_ubatch_token_offset
+@@ -280,8 +281,7 @@ def forward(
+-            # Copy the features: on the first rank they are views of buffers the
+-            # outer model zeroes right after this forward, before the PP send.
++            # The first rank reuses these buffers for the next batch.
+@@ -808,8 +808,14 @@ def embed_input_ids(
+```
+
+### PR #74973 - [MM][CG] Support ViT encoder CUDA Graph for Granite 4 Vision
+
+- 链接: https://github.com/vllm-project/vllm/pull/74973
+- 状态/时间: merged / 2026-12-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/granite4_vision.py`；关联提交 `1d8d99ef0641`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+548/-68，可读补丁 741 行。
+
+- `vllm/model_executor/models/granite4_vision.py` modified +340/-68 (408 lines); hunks: -9,9 +9,11; -33,6 +35,7; symbols: _get_mm_fields_config, Granite4VisionForConditionalGeneration, _get_vision_hidden_states, _downsampled_grid_side
+
+```diff
+diff -- vllm/model_executor/models/granite4_vision.py
+@@ -9,9 +9,11 @@
+-from collections.abc import Iterable, Mapping
++from collections.abc import Hashable, Iterable, Mapping
++from functools import cached_property
++from typing import Any
+@@ -33,6 +35,7 @@
++    SupportsEncoderCudaGraph,
+```
 
 ## 补漏结论
 

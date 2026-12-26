@@ -4,14 +4,14 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` | [#30960](https://github.com/vllm-project/vllm/pull/30960), [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67533](https://github.com/vllm-project/vllm/pull/67533), [#68510](https://github.com/vllm-project/vllm/pull/68510), [#69244](https://github.com/vllm-project/vllm/pull/69244), [#70362](https://github.com/vllm-project/vllm/pull/70362) |
-| `vllm/model_executor/models/bailing_moe_linear.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66859](https://github.com/vllm-project/vllm/pull/66859), [#67533](https://github.com/vllm-project/vllm/pull/67533), [#70858](https://github.com/vllm-project/vllm/pull/70858) |
+| `vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py` | [#30960](https://github.com/vllm-project/vllm/pull/30960), [#43556](https://github.com/vllm-project/vllm/pull/43556), [#44880](https://github.com/vllm-project/vllm/pull/44880), [#48500](https://github.com/vllm-project/vllm/pull/48500), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#53306](https://github.com/vllm-project/vllm/pull/53306), [#58550](https://github.com/vllm-project/vllm/pull/58550), [#67533](https://github.com/vllm-project/vllm/pull/67533), [#68510](https://github.com/vllm-project/vllm/pull/68510), [#69244](https://github.com/vllm-project/vllm/pull/69244), [#70362](https://github.com/vllm-project/vllm/pull/70362) |
+| `vllm/model_executor/models/bailing_moe_linear.py` | [#35102](https://github.com/vllm-project/vllm/pull/35102), [#35782](https://github.com/vllm-project/vllm/pull/35782), [#35949](https://github.com/vllm-project/vllm/pull/35949), [#37195](https://github.com/vllm-project/vllm/pull/37195), [#37487](https://github.com/vllm-project/vllm/pull/37487), [#40671](https://github.com/vllm-project/vllm/pull/40671), [#40859](https://github.com/vllm-project/vllm/pull/40859), [#41184](https://github.com/vllm-project/vllm/pull/41184), [#41185](https://github.com/vllm-project/vllm/pull/41185), [#41188](https://github.com/vllm-project/vllm/pull/41188), [#43410](https://github.com/vllm-project/vllm/pull/43410), [#43556](https://github.com/vllm-project/vllm/pull/43556), ... (21 total) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 8
-- Extra PRs preserved from existing docs: 46
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 27
+- Extra PRs preserved from existing docs: 27
 - Total PRs in this document: 54
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

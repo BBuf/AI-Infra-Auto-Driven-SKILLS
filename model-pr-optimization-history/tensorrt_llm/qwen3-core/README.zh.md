@@ -9,13 +9,14 @@
 | `tensorrt_llm/_torch/models/modeling_qwen3.py` | [#4010](https://github.com/NVIDIA/TensorRT-LLM/pull/4010), [#5879](https://github.com/NVIDIA/TensorRT-LLM/pull/5879), [#6785](https://github.com/NVIDIA/TensorRT-LLM/pull/6785), [#7616](https://github.com/NVIDIA/TensorRT-LLM/pull/7616), [#7618](https://github.com/NVIDIA/TensorRT-LLM/pull/7618), [#7765](https://github.com/NVIDIA/TensorRT-LLM/pull/7765), [#7780](https://github.com/NVIDIA/TensorRT-LLM/pull/7780), [#7892](https://github.com/NVIDIA/TensorRT-LLM/pull/7892), [#8030](https://github.com/NVIDIA/TensorRT-LLM/pull/8030), [#8087](https://github.com/NVIDIA/TensorRT-LLM/pull/8087), [#9060](https://github.com/NVIDIA/TensorRT-LLM/pull/9060), [#9689](https://github.com/NVIDIA/TensorRT-LLM/pull/9689), ... (16 total) |
 | `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` | [#4010](https://github.com/NVIDIA/TensorRT-LLM/pull/4010), [#4058](https://github.com/NVIDIA/TensorRT-LLM/pull/4058), [#4141](https://github.com/NVIDIA/TensorRT-LLM/pull/4141), [#4304](https://github.com/NVIDIA/TensorRT-LLM/pull/4304), [#4530](https://github.com/NVIDIA/TensorRT-LLM/pull/4530), [#4575](https://github.com/NVIDIA/TensorRT-LLM/pull/4575), [#5206](https://github.com/NVIDIA/TensorRT-LLM/pull/5206), [#5369](https://github.com/NVIDIA/TensorRT-LLM/pull/5369), [#5459](https://github.com/NVIDIA/TensorRT-LLM/pull/5459), [#6199](https://github.com/NVIDIA/TensorRT-LLM/pull/6199), [#6235](https://github.com/NVIDIA/TensorRT-LLM/pull/6235), [#7443](https://github.com/NVIDIA/TensorRT-LLM/pull/7443), ... (17 total) |
 | `tests/unittest/_torch/modeling/test_modeling_qwen3.py` | [#20593](https://github.com/NVIDIA/TensorRT-LLM/pull/20593) |
+| `tests/unittest/_torch/modeling/test_modeling_qwen3_moe.py` | [#24510](https://github.com/NVIDIA/TensorRT-LLM/pull/24510) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
-- git 追溯 PR 数: 32
+- Git 时间线核对至 [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f)（2026-12-26）
+- git 追溯 PR 数: 33
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 32
+- 当前文档总 PR 数: 33
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -55,6 +56,7 @@
 | 2026-11-01 | [#20815](https://github.com/NVIDIA/TensorRT-LLM/pull/20815) | merged | [None][perf] Qwen3.5 GB300: upstream the AgentX side-branch optimizations | `tensorrt_llm/_torch/models/modeling_qwen3.py` |
 | 2026-11-14 | [#19550](https://github.com/NVIDIA/TensorRT-LLM/pull/19550) | merged | [#19510][feat] Add native Qwen3 reranking support | `tensorrt_llm/_torch/models/modeling_qwen3.py` |
 | 2026-11-16 | [#21997](https://github.com/NVIDIA/TensorRT-LLM/pull/21997) | merged | [None][feat] Qwen3.5 GB300 round 2: decode/prefill kernels, KVCM2 remote tier, disagg GEN admission | `tensorrt_llm/_torch/models/modeling_qwen3.py` |
+| 2026-12-23 | [#24510](https://github.com/NVIDIA/TensorRT-LLM/pull/24510) | merged | [None][test] Add coverage for Qwen3MoeForCausalLM | `tests/unittest/_torch/modeling/test_modeling_qwen3_moe.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -939,6 +941,26 @@ diff -- tensorrt_llm/_torch/models/modeling_qwen3.py
 - 提取文件（未人工审阅）:
   - runtime: `tensorrt_llm/_torch/models/modeling_qwen3.py` modified +8/-2
 - 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_qwen3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #24510 - [None][test] Add coverage for Qwen3MoeForCausalLM
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24510
+- 状态/时间: merged / 2026-12-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/_torch/modeling/test_modeling_qwen3_moe.py`；关联提交 `6d95ccba63ab`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+110/-0，可读补丁 118 行。
+
+- `tests/unittest/_torch/modeling/test_modeling_qwen3_moe.py` added +109/-0 (109 lines); hunks: -0,0 +1,109; symbols: test_qwen3_moe_for_causal_lm_forward
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_modeling_qwen3_moe.py
+@@ -0,0 +1,109 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+```
 
 ## 补漏结论
 

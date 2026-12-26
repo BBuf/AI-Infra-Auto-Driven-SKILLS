@@ -4,17 +4,17 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `recipes/models/Qwen/Qwen4-35B-A3B.yaml` | [#71737](https://github.com/vllm-project/vllm/pull/71737), [#71741](https://github.com/vllm-project/vllm/pull/71741), [#71760](https://github.com/vllm-project/vllm/pull/71760), [#72007](https://github.com/vllm-project/vllm/pull/72007), [#72211](https://github.com/vllm-project/vllm/pull/72211), [#72610](https://github.com/vllm-project/vllm/pull/72610) |
+| `recipes/models/Qwen/Qwen4-35B-A3B.yaml` | [#71737](https://github.com/vllm-project/vllm/pull/71737), [#71741](https://github.com/vllm-project/vllm/pull/71741), [#71760](https://github.com/vllm-project/vllm/pull/71760), [#72007](https://github.com/vllm-project/vllm/pull/72007), [#72211](https://github.com/vllm-project/vllm/pull/72211), [#72610](https://github.com/vllm-project/vllm/pull/72610), [#73077](https://github.com/vllm-project/vllm/pull/73077), [#73519](https://github.com/vllm-project/vllm/pull/73519), [#73784](https://github.com/vllm-project/vllm/pull/73784), [#74366](https://github.com/vllm-project/vllm/pull/74366), [#74463](https://github.com/vllm-project/vllm/pull/74463), [#74707](https://github.com/vllm-project/vllm/pull/74707), ... (13 total) |
 | `tests/renderers/test_qwen4.py` | [#71659](https://github.com/vllm-project/vllm/pull/71659) |
 | `vllm/parser/qwen4.py` | [#71659](https://github.com/vllm-project/vllm/pull/71659) |
 | `vllm/renderers/qwen4.py` | [#71659](https://github.com/vllm-project/vllm/pull/71659) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 7
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 14
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 7
+- Total PRs in this document: 14
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -29,6 +29,13 @@
 | 2026-12-05 | [#72007](https://github.com/vllm-project/vllm/pull/72007) | merged | [Recipe] Qwen4-35B-A3B: verify B200 | `recipes/models/Qwen/Qwen4-35B-A3B.yaml` |
 | 2026-12-06 | [#72211](https://github.com/vllm-project/vllm/pull/72211) | merged | [Recipe] Qwen4-35B-A3B: verify RTX PRO 6000 | `recipes/models/Qwen/Qwen4-35B-A3B.yaml` |
 | 2026-12-08 | [#72610](https://github.com/vllm-project/vllm/pull/72610) | merged | [Recipe] Qwen4-35B-A3B: support nightly wheels, NVFP4 K/V cache on DGX Spark | `recipes/models/Qwen/Qwen4-35B-A3B.yaml` |
+| 2026-12-14 | [#73519](https://github.com/vllm-project/vllm/pull/73519) | merged | [Recipe] Add Qwen4 SlimQuant W8A8 support on Hygon BW1100 | `recipes/models/Qwen/Qwen4-35B-A3B.yaml` |
+| 2026-12-14 | [#73784](https://github.com/vllm-project/vllm/pull/73784) | merged | [Recipe] Qwen4-35B-A3B: note the NVFP4 draft lm_head for RTX PRO 6000 | `recipes/models/Qwen/Qwen4-35B-A3B.yaml` |
+| 2026-12-14 | [#74366](https://github.com/vllm-project/vllm/pull/74366) | merged | [Model] Add RedHat NVFP4 Qwen4 recipe | `recipes/models/Qwen/Qwen4-35B-A3B.yaml` |
+| 2026-12-15 | [#74707](https://github.com/vllm-project/vllm/pull/74707) | merged | [HiSparse][Qwen4Exp] Support HiSparse with the NVFP4 QSA KV cache | `recipes/models/Qwen/Qwen4-35B-A3B.yaml`, `vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4_triton.py`, `vllm/models/qwen4_exp/nvidia/qsa.py` |
+| 2026-12-17 | [#74463](https://github.com/vllm-project/vllm/pull/74463) | merged | [Recipe][ROCm] Qwen4-35B-A3B: capture prefill CUDA graphs up to 8192 tokens on MI355X | `recipes/models/Qwen/Qwen4-35B-A3B.yaml` |
+| 2026-12-17 | [#73077](https://github.com/vllm-project/vllm/pull/73077) | merged | [Recipe][ROCm] Qwen4-35B-A3B: prefill CUDA graphs and probabilistic MTP drafts for agentic traffic on MI355X | `recipes/models/Qwen/Qwen4-35B-A3B.yaml` |
+| 2026-12-24 | [#77136](https://github.com/vllm-project/vllm/pull/77136) | merged | [Recipe] Qwen4-35B-A3B: add official FP8 on Hygon BW1100 144 GB | `recipes/models/Qwen/Qwen4-35B-A3B.yaml` |
 
 ## Per-PR Diff Audit Cards
 
@@ -87,6 +94,159 @@ The Qwen4 release recipe promotes RTX PRO 6000 from supported to upstream verifi
 The release precedes vLLM 0.36.0. The recipe accepts a nightly wheel and switches GB10's NVFP4 K/V instructions to the nightly container; the older tagged image still needs FP8 because it predates SM121 NVFP4 QSA support. Check the image, SM and runtime cache dtype together.
 
 `nightly_required: true` · [Changed source: `recipes/models/Qwen/Qwen4-35B-A3B.yaml`](https://github.com/vllm-project/vllm/blob/c8fb7d12fc9b764cd1df72858e9a6063e9390bca/recipes/models/Qwen/Qwen4-35B-A3B.yaml) · [Full patch, 131 lines, 1 files, +48/−10](https://github.com/vllm-project/vllm/pull/72610/files)
+
+### PR #73519 - [Recipe] Add Qwen4 SlimQuant W8A8 support on Hygon BW1100
+
+- Link: https://github.com/vllm-project/vllm/pull/73519
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/Qwen/Qwen4-35B-A3B.yaml`; associated commits `562f87f1a516`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +76/-7, 155 patch lines available.
+
+- `recipes/models/Qwen/Qwen4-35B-A3B.yaml` modified +76/-7 (83 lines); hunks: -5,7 +5,7 @@ meta:; -16,6 +16,7 @@ meta:
+
+```diff
+diff -- recipes/models/Qwen/Qwen4-35B-A3B.yaml
+@@ -5,7 +5,7 @@ meta:
+-  date_updated: 2026-12-08
++  date_updated: 2026-12-10
+@@ -16,6 +16,7 @@ meta:
++    bw1100: w8a8
+@@ -28,6 +29,7 @@ meta:
++    bw1100: verified
+```
+
+### PR #73784 - [Recipe] Qwen4-35B-A3B: note the NVFP4 draft lm_head for RTX PRO 6000
+
+- Link: https://github.com/vllm-project/vllm/pull/73784
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/Qwen/Qwen4-35B-A3B.yaml`; associated commits `6a7917ef076c`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +5/-1, 20 patch lines available.
+
+- `recipes/models/Qwen/Qwen4-35B-A3B.yaml` modified +5/-1 (6 lines); hunks: -5,7 +5,7 @@ meta:; -343,6 +343,10 @@ guide: |
+
+```diff
+diff -- recipes/models/Qwen/Qwen4-35B-A3B.yaml
+@@ -5,7 +5,7 @@ meta:
+-  date_updated: 2026-12-10
++  date_updated: 2026-12-14
+@@ -343,6 +343,10 @@ guide: |
++  - **RTX PRO 6000:** add `"draft_lm_head_quantization":"nvfp4"` to
++    `--speculative-config` to speed up decode: MTP drafts with an NVFP4
++    `lm_head` while the target still verifies with its BF16 head, so the
+```
+
+### PR #74366 - [Model] Add RedHat NVFP4 Qwen4 recipe
+
+- Link: https://github.com/vllm-project/vllm/pull/74366
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/Qwen/Qwen4-35B-A3B.yaml`; associated commits `082951b78955`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +25/-0, 45 patch lines available.
+
+- `recipes/models/Qwen/Qwen4-35B-A3B.yaml` modified +25/-0 (25 lines); hunks: -160,6 +160,27 @@ variants:; -343,6 +364,9 @@ guide: |
+
+```diff
+diff -- recipes/models/Qwen/Qwen4-35B-A3B.yaml
+@@ -160,6 +160,27 @@ variants:
++  nvfp4:
++    model_id: "RedHatAI/Qwen4-35B-A3B-NVFP4"
++    precision: nvfp4
++    vram_minimum_gb: 30
++    supported_hardware: [b200, gb200, b300, gb300, rtx_pro_6000, dgx_spark_gb10]
++    description: >-
+```
+
+### PR #74707 - [HiSparse][Qwen4Exp] Support HiSparse with the NVFP4 QSA KV cache
+
+- Link: https://github.com/vllm-project/vllm/pull/74707
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/Qwen/Qwen4-35B-A3B.yaml`; associated commits `243ad344ad2d`
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +281/-64, 610 patch lines available.
+
+- `recipes/models/Qwen/Qwen4-35B-A3B.yaml` modified +13/-0 (13 lines); hunks: -97,8 +97,21 @@ features:
+- `vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4_triton.py` modified +116/-53 (169 lines); hunks: -1,8 +1,8; -48,7 +48,19 @@ def _e2m1_to_fp16(packed):; symbols: _e2m1_to_fp16, _load_qat_rows, _e2m1_nibble_to_fp16
+- `vllm/models/qwen4_exp/nvidia/qsa.py` modified +29/-7 (36 lines); hunks: -455,14 +455,12 @@ def __init__(; -518,7 +516,7 @@ def forward(; symbols: __init__, kv_view, do_kv_cache_update, forward
+- `vllm/model_executor/warmup/qwen4_exp_qsa_warmup.py` modified +17/-1 (18 lines); hunks: -92,7 +92,10 @@ def block_table_for(prefix: str) -> torch.Tensor:; -106,6 +109,19 @@ def block_table_for(prefix: str) -> torch.Tensor:; symbols: block_table_for
+
+```diff
+diff -- recipes/models/Qwen/Qwen4-35B-A3B.yaml
+@@ -97,8 +97,21 @@ features:
++  hisparse:
++    label: "HiSparse"
++    description: "Keep the sparse-attention KV cache in host memory, with a host pool sized to serve the full 1,048,576-token context on each GPU."
++    args:
++      - "--max-model-len"
++      - "1048576"
+diff -- vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4_triton.py
+@@ -1,8 +1,8 @@
+-"""Triton QSA attention with the NVFP4 KV cache, used on SM11x-12x. The cache
+-layout is from `qsa_nvfp4._store_qat_row`: packed E2M1, then one E4M3 scale
+-per 16 values."""
++"""Triton QSA attention with the NVFP4 KV cache, used on SM11x-12x and for
++HiSparse. The cache layout is from `qsa_nvfp4._store_qat_row`: packed E2M1,
++then one E4M3 scale per 16 values."""
+diff -- vllm/models/qwen4_exp/nvidia/qsa.py
+@@ -455,14 +455,12 @@ def __init__(
+```
+
+### PR #74463 - [Recipe][ROCm] Qwen4-35B-A3B: capture prefill CUDA graphs up to 8192 tokens on MI355X
+
+- Link: https://github.com/vllm-project/vllm/pull/74463
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/Qwen/Qwen4-35B-A3B.yaml`; associated commits `905e7a6cbab0`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +9/-2, 32 patch lines available.
+
+- `recipes/models/Qwen/Qwen4-35B-A3B.yaml` modified +9/-2 (11 lines); hunks: -5,7 +5,7 @@ meta:; -288,6 +288,10 @@ hardware_overrides:
+
+```diff
+diff -- recipes/models/Qwen/Qwen4-35B-A3B.yaml
+@@ -5,7 +5,7 @@ meta:
+-  date_updated: 2026-12-14
++  date_updated: 2026-12-15
+@@ -288,6 +288,10 @@ hardware_overrides:
++  mi355x:
++    extra_args:
++      - "--compilation-config"
+```
+
+### PR #73077 - [Recipe][ROCm] Qwen4-35B-A3B: prefill CUDA graphs and probabilistic MTP drafts for agentic traffic on MI355X
+
+- Link: https://github.com/vllm-project/vllm/pull/73077
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/Qwen/Qwen4-35B-A3B.yaml`; associated commits `0e10d76774d6`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +29/-1, 44 patch lines available.
+
+- `recipes/models/Qwen/Qwen4-35B-A3B.yaml` modified +29/-1 (30 lines); hunks: -5,7 +5,7 @@ meta:; -262,6 +262,34 @@ strategy_overrides:
+
+```diff
+diff -- recipes/models/Qwen/Qwen4-35B-A3B.yaml
+@@ -5,7 +5,7 @@ meta:
+-  date_updated: 2026-12-14
++  date_updated: 2026-12-15
+@@ -262,6 +262,34 @@ strategy_overrides:
++presets:
++  mi355x_agentic:
++    label: "Agentic: prefill graphs + probabilistic MTP drafts"
+```
+
+### PR #77136 - [Recipe] Qwen4-35B-A3B: add official FP8 on Hygon BW1100 144 GB
+
+- Link: https://github.com/vllm-project/vllm/pull/77136
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/Qwen/Qwen4-35B-A3B.yaml`; associated commits `1264f0035539`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +58/-4, 118 patch lines available.
+
+- `recipes/models/Qwen/Qwen4-35B-A3B.yaml` modified +58/-4 (62 lines); hunks: -5,7 +5,7 @@ meta:; -17,6 +17,9 @@ meta:
+
+```diff
+diff -- recipes/models/Qwen/Qwen4-35B-A3B.yaml
+@@ -5,7 +5,7 @@ meta:
+-  date_updated: 2026-12-15
++  date_updated: 2026-12-23
+@@ -17,6 +17,9 @@ meta:
++    bw1100_144gb: fp8_hcu
++  supported_variants:
++    bw1100_144gb: [fp8_hcu]
+```
 
 ## Gap-Closure Notes
 

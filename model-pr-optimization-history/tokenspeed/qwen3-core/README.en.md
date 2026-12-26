@@ -4,16 +4,13 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `python/tokenspeed/runtime/configs/qwen3_moe_config.py` | [#181](https://github.com/lightseekorg/tokenspeed/pull/181) |
 | `python/tokenspeed/runtime/models/qwen3.py` | [#80](https://github.com/lightseekorg/tokenspeed/pull/80), [#81](https://github.com/lightseekorg/tokenspeed/pull/81), [#1281](https://github.com/lightseekorg/tokenspeed/pull/1281), [#3131](https://github.com/lightseekorg/tokenspeed/pull/3131), [#3175](https://github.com/lightseekorg/tokenspeed/pull/3175), [#3192](https://github.com/lightseekorg/tokenspeed/pull/3192) |
-| `python/tokenspeed/runtime/models/qwen3_moe.py` | [#181](https://github.com/lightseekorg/tokenspeed/pull/181), [#1713](https://github.com/lightseekorg/tokenspeed/pull/1713), [#3131](https://github.com/lightseekorg/tokenspeed/pull/3131), [#3192](https://github.com/lightseekorg/tokenspeed/pull/3192) |
-| `test/runtime/models/test_qwen3_moe_models.py` | [#181](https://github.com/lightseekorg/tokenspeed/pull/181), [#3192](https://github.com/lightseekorg/tokenspeed/pull/3192) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c) on 2026-12-12
-- Git-traced PRs: 8
-- Extra PRs preserved from existing docs: 0
+- Git timeline checked through [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc) on 2026-12-26
+- Git-traced PRs: 6
+- Extra PRs preserved from existing docs: 2
 - Total PRs in this document: 8
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

@@ -7,16 +7,16 @@
 | `recipes/models/OpenGVLab/InternVL3_5-8B.yaml` | 未匹配到收录的 PR |
 | `tests/models/multimodal/generation_ppl_test/test_internvl.py` | [#71335](https://github.com/vllm-project/vllm/pull/71335), [#72703](https://github.com/vllm-project/vllm/pull/72703) |
 | `tests/models/multimodal/pooling/test_intern_vit.py` | 未匹配到收录的 PR |
-| `tests/models/multimodal/processing/test_internvl.py` | [#68076](https://github.com/vllm-project/vllm/pull/68076), [#71335](https://github.com/vllm-project/vllm/pull/71335) |
-| `vllm/model_executor/models/intern_vit.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/internvl.py` | [#68076](https://github.com/vllm-project/vllm/pull/68076), [#71335](https://github.com/vllm-project/vllm/pull/71335) |
-| `vllm/transformers_utils/processors/internvl.py` | [#71335](https://github.com/vllm-project/vllm/pull/71335), [#72703](https://github.com/vllm-project/vllm/pull/72703) |
+| `tests/models/multimodal/processing/test_internvl.py` | [#12553](https://github.com/vllm-project/vllm/pull/12553), [#37260](https://github.com/vllm-project/vllm/pull/37260), [#68076](https://github.com/vllm-project/vllm/pull/68076), [#71335](https://github.com/vllm-project/vllm/pull/71335) |
+| `vllm/model_executor/models/intern_vit.py` | [#6514](https://github.com/vllm-project/vllm/pull/6514), [#7067](https://github.com/vllm-project/vllm/pull/7067), [#9528](https://github.com/vllm-project/vllm/pull/9528), [#23909](https://github.com/vllm-project/vllm/pull/23909), [#38049](https://github.com/vllm-project/vllm/pull/38049) |
+| `vllm/model_executor/models/internvl.py` | [#6514](https://github.com/vllm-project/vllm/pull/6514), [#7067](https://github.com/vllm-project/vllm/pull/7067), [#7164](https://github.com/vllm-project/vllm/pull/7164), [#7860](https://github.com/vllm-project/vllm/pull/7860), [#8201](https://github.com/vllm-project/vllm/pull/8201), [#8250](https://github.com/vllm-project/vllm/pull/8250), [#8299](https://github.com/vllm-project/vllm/pull/8299), [#8375](https://github.com/vllm-project/vllm/pull/8375), [#8614](https://github.com/vllm-project/vllm/pull/8614), [#8946](https://github.com/vllm-project/vllm/pull/8946), [#9351](https://github.com/vllm-project/vllm/pull/9351), [#9528](https://github.com/vllm-project/vllm/pull/9528), ... (32 total) |
+| `vllm/transformers_utils/processors/internvl.py` | [#37260](https://github.com/vllm-project/vllm/pull/37260), [#37324](https://github.com/vllm-project/vllm/pull/37324), [#71335](https://github.com/vllm-project/vllm/pull/71335), [#72703](https://github.com/vllm-project/vllm/pull/72703) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 3
-- 原文档显式引用补充 PR 数: 38
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 34
+- 原文档显式引用补充 PR 数: 7
 - 当前文档总 PR 数: 41
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

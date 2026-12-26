@@ -4,22 +4,15 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `python/tokenspeed/runtime/configs/qwen3_asr_config.py` | [#654](https://github.com/lightseekorg/tokenspeed/pull/654) |
 | `python/tokenspeed/runtime/configs/qwen3_vision_config.py` | 未匹配到收录的 PR |
-| `python/tokenspeed/runtime/models/qwen3_asr.py` | [#654](https://github.com/lightseekorg/tokenspeed/pull/654) |
-| `python/tokenspeed/runtime/models/qwen3_audio.py` | [#654](https://github.com/lightseekorg/tokenspeed/pull/654) |
-| `python/tokenspeed/runtime/models/qwen3_omni.py` | [#654](https://github.com/lightseekorg/tokenspeed/pull/654), [#2233](https://github.com/lightseekorg/tokenspeed/pull/2233), [#3175](https://github.com/lightseekorg/tokenspeed/pull/3175) |
-| `python/tokenspeed/runtime/models/qwen3_vision.py` | 未匹配到收录的 PR |
-| `test/runtime/models/test_qwen3_audio.py` | [#654](https://github.com/lightseekorg/tokenspeed/pull/654) |
-| `test/runtime/models/test_qwen3_omni.py` | [#654](https://github.com/lightseekorg/tokenspeed/pull/654), [#2233](https://github.com/lightseekorg/tokenspeed/pull/2233) |
-| `test/runtime/models/test_qwen3_omni_loader.py` | [#3175](https://github.com/lightseekorg/tokenspeed/pull/3175) |
+| `python/tokenspeed/runtime/models/qwen3_vision.py` | [#4701](https://github.com/lightseekorg/tokenspeed/pull/4701) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c)（2026-12-12）
-- git 追溯 PR 数: 3
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 3
+- Git 时间线核对至 [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc)（2026-12-26）
+- git 追溯 PR 数: 1
+- 原文档显式引用补充 PR 数: 3
+- 当前文档总 PR 数: 4
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -30,6 +23,7 @@
 | 2026-07-12 | [#654](https://github.com/lightseekorg/tokenspeed/pull/654) | merged | feat(multimodal): support ASR and Omni thinker | `python/tokenspeed/runtime/models/qwen3_audio.py`, `python/tokenspeed/runtime/models/qwen3_omni.py`, `test/runtime/models/test_qwen3_omni.py` |
 | 2026-10-12 | [#2233](https://github.com/lightseekorg/tokenspeed/pull/2233) | merged | fix(qwen3_omni, qwen3_5): start Qwen3-Omni and add deepstack to the residual | `test/runtime/models/test_qwen3_omni.py`, `python/tokenspeed/runtime/models/qwen3_omni.py` |
 | 2026-11-08 | [#3175](https://github.com/lightseekorg/tokenspeed/pull/3175) | merged | refactor(models): load Qwen3-Omni through the shared causal-LM loader | `test/runtime/models/test_qwen3_omni_loader.py`, `python/tokenspeed/runtime/models/qwen3_omni.py` |
+| 2026-12-15 | [#4701](https://github.com/lightseekorg/tokenspeed/pull/4701) | merged | refactor(models): share the Qwen3-VL vision encoder glue between Qwen3.5 and Qwen3-Omni | `python/tokenspeed/runtime/models/qwen3_vision.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -148,6 +142,26 @@ diff -- python/tokenspeed/runtime/models/qwen3_omni.py
   - tests: `test/runtime/models/test_qwen3_omni_loader.py` added +188/-0
   - runtime: `python/tokenspeed/runtime/models/qwen3_omni.py` modified +15/-107
 - 验证与风险: 选中的变更文件包含测试 `test/runtime/models/test_qwen3_omni_loader.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #4701 - refactor(models): share the Qwen3-VL vision encoder glue between Qwen3.5 and Qwen3-Omni
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4701
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/qwen3_vision.py`；关联提交 `ec79688ef57c`
+- 自动提取（不是人工审计）: GitHub files API，4 个文件，+135/-214，可读补丁 453 行。
+
+- `python/tokenspeed/runtime/models/qwen3_vision.py` modified +85/-1 (86 lines); hunks: -18,7 +18,7; -45,8 +45,13; symbols: forward_blocks, pre_encode, post_encode, encode
+
+```diff
+diff -- python/tokenspeed/runtime/models/qwen3_vision.py
+@@ -18,7 +18,7 @@
+-"""Qwen3 visual tower base reused by the Qwen3.5 target models."""
++"""Qwen3 visual tower and its encode path, shared by Qwen3.5 and Qwen3-Omni."""
+@@ -45,8 +45,13 @@
++from tokenspeed.runtime.multimodal.encoder_cudagraph import (
++    EncoderForwardStepRunner,
++    VisionEncoderCudaGraphAdapter,
+```
 
 ## 补漏结论
 

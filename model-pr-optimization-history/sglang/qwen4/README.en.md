@@ -6,18 +6,18 @@ A [worked H200 profiler example](../../../skills/llm-torch-profiler-analysis/exa
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx` | [#55185](https://github.com/sgl-project/sglang/pull/55185), [#55188](https://github.com/sgl-project/sglang/pull/55188), [#55206](https://github.com/sgl-project/sglang/pull/55206), [#55211](https://github.com/sgl-project/sglang/pull/55211), [#55222](https://github.com/sgl-project/sglang/pull/55222), [#55243](https://github.com/sgl-project/sglang/pull/55243), [#56240](https://github.com/sgl-project/sglang/pull/56240), [#56497](https://github.com/sgl-project/sglang/pull/56497) |
-| `docs/src/snippets/configs/Qwen/qwen4.jsx` | [#55185](https://github.com/sgl-project/sglang/pull/55185), [#55188](https://github.com/sgl-project/sglang/pull/55188), [#55222](https://github.com/sgl-project/sglang/pull/55222), [#55243](https://github.com/sgl-project/sglang/pull/55243), [#56240](https://github.com/sgl-project/sglang/pull/56240), [#56497](https://github.com/sgl-project/sglang/pull/56497) |
+| `docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx` | [#55185](https://github.com/sgl-project/sglang/pull/55185), [#55188](https://github.com/sgl-project/sglang/pull/55188), [#55206](https://github.com/sgl-project/sglang/pull/55206), [#55211](https://github.com/sgl-project/sglang/pull/55211), [#55222](https://github.com/sgl-project/sglang/pull/55222), [#55243](https://github.com/sgl-project/sglang/pull/55243), [#56240](https://github.com/sgl-project/sglang/pull/56240), [#56497](https://github.com/sgl-project/sglang/pull/56497), [#58546](https://github.com/sgl-project/sglang/pull/58546) |
+| `docs/src/snippets/configs/Qwen/qwen4.jsx` | [#55185](https://github.com/sgl-project/sglang/pull/55185), [#55188](https://github.com/sgl-project/sglang/pull/55188), [#55222](https://github.com/sgl-project/sglang/pull/55222), [#55243](https://github.com/sgl-project/sglang/pull/55243), [#55684](https://github.com/sgl-project/sglang/pull/55684), [#56240](https://github.com/sgl-project/sglang/pull/56240), [#56497](https://github.com/sgl-project/sglang/pull/56497), [#58546](https://github.com/sgl-project/sglang/pull/58546) |
 | `python/sglang/srt/function_call/qwen4_detector.py` | [#55676](https://github.com/sgl-project/sglang/pull/55676) |
 | `test/registered/unit/configs/test_qwen4_config.py` | [#55674](https://github.com/sgl-project/sglang/pull/55674) |
 | `test/registered/unit/parser/test_qwen4_content_format.py` | [#55675](https://github.com/sgl-project/sglang/pull/55675) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 11
-- Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 11
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 13
+- Extra PRs preserved from existing docs: 2
+- Total PRs in this document: 15
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -25,6 +25,7 @@ A [worked H200 profiler example](../../../skills/llm-torch-profiler-analysis/exa
 
 | Date | PR | State | Title | Main files |
 | --- | --- | --- | --- | --- |
+| 2026-11-30 | [#54155](https://github.com/sgl-project/sglang/pull/54155) | open | [Perf] [Ascend] qwen4_exp: NPU QSA 1D index_select, fused hc_combine_and_normalize, PLE norm, and W4A8/QSA fixes | `python/sglang/srt/layers/hyperconnection.py`, `python/sglang/srt/models/qwen4_exp.py`, `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` |
 | 2026-12-04 | [#55185](https://github.com/sgl-project/sglang/pull/55185) | merged | [Doc] cookbook: Add Qwen4-35B-A3B cookbook | `docs/src/snippets/configs/Qwen/qwen4.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx`, `python/sglang/cli/_commands/Qwen--Qwen4-35B-A3B-FP8.json` |
 | 2026-12-04 | [#55211](https://github.com/sgl-project/sglang/pull/55211) | merged | [Fix] cookbook: Fix the Qwen4-35B-A3B cookbook checks on main after #55185 | `docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx`, `python/sglang/cli/_commands/Qwen--Qwen4-35B-A3B-FP8.json`, `python/sglang/cli/_commands/Qwen--Qwen4-35B-A3B.json` |
 | 2026-12-04 | [#55188](https://github.com/sgl-project/sglang/pull/55188) | merged | [Doc] cookbook: Verify Qwen4 FP8 on M890 and disable it on 810E | `docs/src/snippets/configs/Qwen/qwen4.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx` |
@@ -36,8 +37,48 @@ A [worked H200 profiler example](../../../skills/llm-torch-profiler-analysis/exa
 | 2026-12-08 | [#55243](https://github.com/sgl-project/sglang/pull/55243) | merged | [Doc] [AMD] cookbook: Fix the Qwen4-35B-A3B AMD image tag and Docker launch notes | `docs/src/snippets/configs/Qwen/qwen4.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx` |
 | 2026-12-09 | [#56497](https://github.com/sgl-project/sglang/pull/56497) | merged | [Doc] [NPU] cookbook: add qwen4 cookbook for npu | `docs/src/snippets/configs/Qwen/qwen4.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx` |
 | 2026-12-09 | [#56240](https://github.com/sgl-project/sglang/pull/56240) | merged | [Doc] cookbook: Use 32 resident experts and the decode CUDA graph in the Qwen4-35B-A3B 16 GB recipe | `docs/src/snippets/configs/Qwen/qwen4.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx` |
+| 2026-12-15 | [#55684](https://github.com/sgl-project/sglang/pull/55684) | merged | [Feat] kv-cache: Add the fp4_e4m3_block16 KV cache for Qwen4 QSA | `docs/src/snippets/configs/Qwen/qwen4.jsx`, `python/sglang/srt/layers/attention/qsa/sparse_attn.py`, `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` |
+| 2026-12-16 | [#58546](https://github.com/sgl-project/sglang/pull/58546) | merged | [Doc] cookbook: Add the NVIDIA NVFP4 checkpoint to Qwen4-35B-A3B | `docs/src/snippets/configs/Qwen/qwen4.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx`, `python/sglang/cli/_commands/nvidia--Qwen4-35B-A3B-NVFP4.json` |
+| 2026-12-17 | [#55182](https://github.com/sgl-project/sglang/pull/55182) | closed | [Feat] model: Qwen4 day-0 support | `test/registered/unit/function_call/test_qwen4_detector.py`, `python/sglang/srt/function_call/qwen4_detector.py`, `test/registered/unit/entrypoints/openai/test_serving_chat.py` |
 
 ## Per-PR Diff Audit Cards
+
+### PR #54155 - [Perf] [Ascend] qwen4_exp: NPU QSA 1D index_select, fused hc_combine_and_normalize, PLE norm, and W4A8/QSA fixes
+
+- Link: https://github.com/sgl-project/sglang/pull/54155
+- Status/date: open / 2026-11-30
+- Trace source: preserved from an explicit existing history/skill citation
+- Generated inventory (not a manual audit): GitHub files API, 10 files, +1625/-83, 2025 patch lines available.
+
+- `python/sglang/srt/layers/hyperconnection.py` modified +385/-29 (414 lines); hunks: -1,3 +1,4; -27,6 +28,17; symbols: _is_npu_tensors, _PendingCombine, _npu_hc_combine_supports_norm, _npu_norm_supports_general_shapes
+- `python/sglang/srt/models/qwen4_exp.py` modified +135/-38 (173 lines); hunks: -1,5 +1,6; -52,6 +53,8; symbols: __init__, forward, _short_conv, _compute_qsa_topk_indices
+- `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` modified +21/-8 (29 lines); hunks: -1647,15 +1647,28 @@ def _logical_to_physical(; symbols: _logical_to_physical
+- `python/sglang/srt/models/qwen2_moe.py` modified +23/-2 (25 lines); hunks: -139,6 +139,14; -928,10 +936,18 @@ def forward(; symbols: forward
+- `python/sglang/srt/layers/quantization/unquant.py` modified +9/-0 (9 lines); hunks: -1090,6 +1090,15 @@ def apply(; symbols: apply, embedding
+- `test/registered/unit/npu/test_npu_qwen4_exp_opts.py` added +1005/-0 (1005 lines); hunks: -0,0 +1,1005; symbols: _clear_hyperconnection_caches, TestNPUQwen4ExpOpts, test_ple_grouped_norm_falls_back_when_sgl_kernel_npu_missing, test_ple_grouped_norm_general_shapes_dispatch_and_legacy_fallback
+- `python/sglang/srt/mem_cache/qsa_kv_pool.py` modified +19/-3 (22 lines); hunks: -22,6 +22,9; -273,7 +276,10 @@ def set_qsa_key_state_buffer(; symbols: set_qsa_key_state_buffer, set_qsa_rope_position_buffer, get_qsa_rope_position_buffer, set_qsa_compressed_k_buffer
+- `python/sglang/kernels/ops/mamba/qwen4_short_conv.py` modified +17/-3 (20 lines); hunks: -66,16 +66,16 @@ def can_fuse_qwen4_short_conv_state(; -92,6 +92,20 @@ def fused_qwen4_short_conv_state(; symbols: can_fuse_qwen4_short_conv_state, fused_qwen4_short_conv_state
+
+```diff
+diff -- python/sglang/srt/layers/hyperconnection.py
+@@ -1,3 +1,4 @@
++import inspect
+@@ -27,6 +28,17 @@
++def _is_npu_tensors(*tensors: torch.Tensor) -> bool:
++    if not tensors:
++        return False
++    dev = tensors[0].device
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -1,5 +1,6 @@
++import inspect
+@@ -52,6 +53,8 @@
++    _is_npu_tensors,
++    _npu_norm_supports_general_shapes,
+@@ -631,6 +634,33 @@ def __init__(
++        effective_group_size = (
+diff -- python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
+@@ -1647,15 +1647,28 @@ def _logical_to_physical(
+```
 
 ### PR #55185 - [Doc] cookbook: Add Qwen4-35B-A3B cookbook
 
@@ -206,6 +247,112 @@ diff -- docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx
 - Extracted files (not manually reviewed):
   - docs: `docs/src/snippets/configs/Qwen/qwen4.jsx` modified +1/-2; `docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx` modified +7/-2
 - Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/Qwen/qwen4.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #55684 - [Feat] kv-cache: Add the fp4_e4m3_block16 KV cache for Qwen4 QSA
+
+- Link: https://github.com/sgl-project/sglang/pull/55684
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/configs/Qwen/qwen4.jsx`; associated commits `a793c21eefe7`
+- Generated inventory (not a manual audit): GitHub files API, 23 files, +1496/-101, 2199 patch lines available.
+
+- `docs/src/snippets/configs/Qwen/qwen4.jsx` modified +13/-13 (26 lines); hunks: -275,7 +275,7 @@ export const config = {; -320,7 +320,7 @@ export const config = {
+- `python/sglang/srt/layers/attention/qsa/sparse_attn.py` modified +242/-15 (257 lines); hunks: -6,6 +6,9; -288,6 +291,8 @@ def _sparse_gqa_chunk_prefill(; symbols: _sparse_gqa_chunk_prefill, _pack_qsa_prefill_kv, pack_qsa_prefill_kv
+- `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` modified +183/-39 (222 lines); hunks: -16,6 +16,7; -40,6 +41,7; symbols: _resolve_trtllm_sparse_decode, _native_fp4_sparse_decode, _resolve_fa3_sparse_decode, _supports_fused_kv_pool
+- `python/sglang/srt/layers/quantization/fp4_kv_cache_quant_method.py` modified +104/-1 (105 lines); hunks: -914,6 +914,102 @@ def compute_cell_size(; -923,6 +1019,7 @@ def compute_cell_size(; symbols: compute_cell_size, FP4E4M3Block16KVCacheMethod, __init__, scale_buffer_view_dtype
+- `python/sglang/srt/models/qwen4_exp.py` modified +40/-1 (41 lines); hunks: -17,7 +17,12; -114,6 +119,7; symbols: _HCNorms, _fused_kv_fp4_supported, _kv_fp4_round_trip, _has_ple
+- `python/sglang/srt/layers/attention/graph_utils.py` modified +2/-0 (2 lines); hunks: -71,6 +71,7 @@ def attention_input_scope(; -150,6 +151,7 @@ def _new_attention_output(; symbols: attention_input_scope, _new_attention_output
+- `python/sglang/kernels/ops/quantization/fp4_compressed_kv.py` added +205/-0 (205 lines); hunks: -0,0 +1,205; symbols: fp4_quant_blocks, _store_fp4_row, _store_compressed_kv_fp4_kernel, _check_store
+- `python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py` modified +89/-0 (89 lines); hunks: -17,6 +17,28; -69,6 +91,7 @@ def _qwen4_exp_overrides(server_args: Any, hf_config: Any) ->...; symbols: _checkpoint_kv_cache_quant_algo, _dflash_draft_kind, _qwen4_exp_overrides
+
+```diff
+diff -- docs/src/snippets/configs/Qwen/qwen4.jsx
+@@ -275,7 +275,7 @@ export const config = {
+-      warn: "DFlash2 needs the Qwen4 DFlash hidden-state capture change, which is not yet in the published qwen4 image. The draft runs with a BF16 KV cache, so the target also use
++      warn: "DFlash2 needs the Qwen4 DFlash hidden-state capture change, which is not yet in the published qwen4 image. The draft runs with a BF16 KV cache; on Blackwell the targe
+@@ -320,7 +320,7 @@ export const config = {
+-      warn: "DFlash2 needs the Qwen4 DFlash hidden-state capture change, which is not yet in the published qwen4 image. The draft runs with a BF16 KV cache, so the target also use
++      warn: "DFlash2 needs the Qwen4 DFlash hidden-state capture change, which is not yet in the published qwen4 image. The draft runs with a BF16 KV cache; on Blackwell the targe
+@@ -414,7 +414,7 @@ export const config = {
+diff -- python/sglang/srt/layers/attention/qsa/sparse_attn.py
+@@ -6,6 +6,9 @@
++from sglang.kernels.ops.quantization.fp4_compressed_kv import (
++    dequant_compressed_kv_fp4,
++)
+@@ -288,6 +291,8 @@ def _sparse_gqa_chunk_prefill(
++    k_scales,
++    v_scales,
+diff -- python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
+@@ -16,6 +16,7 @@
+```
+
+### PR #58546 - [Doc] cookbook: Add the NVIDIA NVFP4 checkpoint to Qwen4-35B-A3B
+
+- Link: https://github.com/sgl-project/sglang/pull/58546
+- Status/date: merged / 2026-12-16
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx`, `docs/src/snippets/configs/Qwen/qwen4.jsx`; associated commits `dc5de9605c5b`
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +538/-5, 639 patch lines available.
+
+- `docs/src/snippets/configs/Qwen/qwen4.jsx` modified +516/-2 (518 lines); hunks: -36,9 +36,9 @@ export const config = {; -69,6 +69,7 @@ export const config = {
+- `docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx` modified +14/-3 (17 lines); hunks: -92,7 +92,7 @@ Set `SGLANG_PYTHON_DIR` to `sglang/python` and `KERNEL_PYTHON_...; -142,10 +142,15 @@ import { Playground } from "/src/snippets/_playground.jsx";
+- `python/sglang/cli/_commands/nvidia--Qwen4-35B-A3B-NVFP4.json` added +8/-0 (8 lines); hunks: -0,0 +1,8
+
+```diff
+diff -- docs/src/snippets/configs/Qwen/qwen4.jsx
+@@ -36,9 +36,9 @@ export const config = {
+-  // NVFP4 and Zhenwu PPU recipes are Python-only (no published Docker image yet).
++  // Both NVFP4 exports and the Zhenwu PPU recipes are Python-only (no published Docker image yet).
+-  runModes: (s) => s.quant === "nvfp4" || ["m890", "810e", "a5", "a3"].includes(s.hw)
++  runModes: (s) => ["nvfp4", "nvfp4-nvda"].includes(s.quant) || ["m890", "810e", "a5", "a3"].includes(s.hw)
+@@ -69,6 +69,7 @@ export const config = {
++      { id: "nvfp4-nvda", label: "NVFP4 (NVIDIA)" },
+diff -- docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx
+@@ -92,7 +92,7 @@ Set `SGLANG_PYTHON_DIR` to `sglang/python` and `KERNEL_PYTHON_DIR` to `sgl-kerne
+-Pick your hardware, checkpoint precision, and strategy to generate a single-node launch command. NVIDIA, AMD, and Zhenwu PPU recipes cover the BF16 and FP8 checkpoints (on PPU, FP
++Pick your hardware, checkpoint precision, and strategy to generate a single-node launch command. NVIDIA, AMD, and Zhenwu PPU recipes cover the BF16 and FP8 checkpoints (on PPU, FP
+@@ -142,10 +142,15 @@ import { Playground } from "/src/snippets/_playground.jsx";
++    <tr>
++      <td style={{padding: "9px 12px"}}><strong><a href="https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4">nvidia/Qwen4-35B-A3B-NVFP4</a></strong></td>
++      <td style={{padding: "9px 12px", textAlign: "right"}}>35B / ~3B</td>
+diff -- python/sglang/cli/_commands/nvidia--Qwen4-35B-A3B-NVFP4.json
+@@ -0,0 +1,8 @@
+```
+
+### PR #55182 - [Feat] model: Qwen4 day-0 support
+
+- Link: https://github.com/sgl-project/sglang/pull/55182
+- Status/date: closed / 2026-12-17
+- Trace source: preserved from an explicit existing history/skill citation
+- Generated inventory (not a manual audit): GitHub files API, 109 files, +12791/-295, 15262 patch lines available.
+
+- `test/registered/unit/function_call/test_qwen4_detector.py` added +1451/-0 (1451 lines); hunks: -0,0 +1,1451; symbols: _tool, _call, _reject_constant, _arguments
+- `python/sglang/srt/function_call/qwen4_detector.py` added +1114/-0 (1114 lines); hunks: -0,0 +1,1114; symbols: _Block, _resolve_local_ref, _named_types, _value_type
+- `test/registered/unit/entrypoints/openai/test_serving_chat.py` modified +552/-0 (552 lines); hunks: -14,9 +14,11; -29,6 +31,8; symbols: test_bad_thinking_is_a_client_error, _qwen4_control_id, Qwen4TokenizerFake, encode
+- `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` modified +357/-79 (436 lines); hunks: -16,6 +16,7; -38,6 +39,7; symbols: _resolve_trtllm_sparse_decode, _sm120_fp4_sparse_decode, _native_fp4_sparse_decode, _resolve_flydsl_sparse_decode
+- `python/sglang/srt/layers/attention/qsa/sparse_attn.py` modified +242/-15 (257 lines); hunks: -6,6 +6,9; -288,6 +291,8 @@ def _sparse_gqa_chunk_prefill(; symbols: _sparse_gqa_chunk_prefill, _pack_qsa_prefill_kv, pack_qsa_prefill_kv
+- `python/sglang/srt/entrypoints/openai/serving_chat.py` modified +187/-24 (211 lines); hunks: -99,7 +99,7 @@ class ThinkingMode(str, Enum):; -125,6 +125,7 @@ class ThinkingMode(str, Enum):; symbols: ThinkingMode, _build_video_config, _qwen4_reasoning_effort
+- `python/sglang/srt/layers/hyperconnection.py` modified +189/-1 (190 lines); hunks: -1,12 +1,14; -17,6 +19,56; symbols: _SM120Gate, tensor_split, _apply_sm120_gate, _PendingCombine
+- `test/registered/unit/layers/moe/paged_experts/test_paged_experts.py` modified +144/-9 (153 lines); hunks: -1133,6 +1133,11 @@ def test_an_explicit_k_caps_at_construction_and_auto_does...; -1171,7 +1176,14 @@ def runner(backend):; symbols: test_an_explicit_k_caps_at_construction_and_auto_does_not, runner, TestCompat, _check
+
+```diff
+diff -- test/registered/unit/function_call/test_qwen4_detector.py
+@@ -0,0 +1,1451 @@
++"""Qwen4Detector: the calls and text a client receives, non-streaming and at
++every way of chunking the same output."""
++import gc
++import json
++import sys
++import time
+diff -- python/sglang/srt/function_call/qwen4_detector.py
+@@ -0,0 +1,1114 @@
++import json
++import logging
++import re
++from functools import lru_cache
++from typing import Any, Collection, Literal, NamedTuple, Optional, Tuple, Union
++from jsonschema import Draft202012Validator
+diff -- test/registered/unit/entrypoints/openai/test_serving_chat.py
+@@ -14,9 +14,11 @@
+```
 
 ## Gap-Closure Notes
 

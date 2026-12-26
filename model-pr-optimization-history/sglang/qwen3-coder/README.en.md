@@ -4,25 +4,24 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
-| `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#41818](https://github.com/sgl-project/sglang/pull/41818), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
-| `docs/src/snippets/autoregressive/qwen3-coder-480b-a35b-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123) |
-| `docs/src/snippets/autoregressive/qwen3-coder-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41818](https://github.com/sgl-project/sglang/pull/41818) |
-| `docs/src/snippets/autoregressive/qwen3-coder-next-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57391](https://github.com/sgl-project/sglang/pull/57391), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58989](https://github.com/sgl-project/sglang/pull/58989), [#61279](https://github.com/sgl-project/sglang/pull/61279) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#41818](https://github.com/sgl-project/sglang/pull/41818), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57391](https://github.com/sgl-project/sglang/pull/57391), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58989](https://github.com/sgl-project/sglang/pull/58989), [#59225](https://github.com/sgl-project/sglang/pull/59225), [#61279](https://github.com/sgl-project/sglang/pull/61279) |
+| `docs/src/snippets/configs/Qwen/qwen3-coder-next.jsx` | [#58989](https://github.com/sgl-project/sglang/pull/58989), [#61279](https://github.com/sgl-project/sglang/pull/61279) |
+| `docs/src/snippets/configs/Qwen/qwen3-coder.jsx` | [#58989](https://github.com/sgl-project/sglang/pull/58989), [#61279](https://github.com/sgl-project/sglang/pull/61279) |
 | `python/sglang/srt/function_call/qwen3_coder_detector.py` | [#8357](https://github.com/sgl-project/sglang/pull/8357), [#8371](https://github.com/sgl-project/sglang/pull/8371), [#8445](https://github.com/sgl-project/sglang/pull/8445), [#9595](https://github.com/sgl-project/sglang/pull/9595), [#12226](https://github.com/sgl-project/sglang/pull/12226), [#13163](https://github.com/sgl-project/sglang/pull/13163), [#16744](https://github.com/sgl-project/sglang/pull/16744), [#21722](https://github.com/sgl-project/sglang/pull/21722), [#28370](https://github.com/sgl-project/sglang/pull/28370), [#30832](https://github.com/sgl-project/sglang/pull/30832), [#36626](https://github.com/sgl-project/sglang/pull/36626), [#44124](https://github.com/sgl-project/sglang/pull/44124), ... (13 total) |
 | `python/sglang/srt/models/qwen3_moe.py` | [#47990](https://github.com/sgl-project/sglang/pull/47990) |
 | `rust/sglang-processor/src/tool_call/models/qwen3_coder.rs` | [#43689](https://github.com/sgl-project/sglang/pull/43689), [#47119](https://github.com/sgl-project/sglang/pull/47119) |
 | `rust/sglang-processor/tests/fixtures/tool_parity/qwen3_coder.json` | [#43689](https://github.com/sgl-project/sglang/pull/43689) |
-| `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py` | [#18608](https://github.com/sgl-project/sglang/pull/18608), [#27001](https://github.com/sgl-project/sglang/pull/27001), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#49620](https://github.com/sgl-project/sglang/pull/49620), [#50874](https://github.com/sgl-project/sglang/pull/50874) |
+| `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py` | [#18608](https://github.com/sgl-project/sglang/pull/18608), [#27001](https://github.com/sgl-project/sglang/pull/27001), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#49620](https://github.com/sgl-project/sglang/pull/49620), [#50874](https://github.com/sgl-project/sglang/pull/50874), [#58085](https://github.com/sgl-project/sglang/pull/58085) |
 | `test/registered/amd/test_qwen3_coder_next_8gpu.py` | [#18608](https://github.com/sgl-project/sglang/pull/18608), [#21463](https://github.com/sgl-project/sglang/pull/21463), [#29726](https://github.com/sgl-project/sglang/pull/29726), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#40795](https://github.com/sgl-project/sglang/pull/40795), [#46085](https://github.com/sgl-project/sglang/pull/46085), [#49620](https://github.com/sgl-project/sglang/pull/49620), [#50874](https://github.com/sgl-project/sglang/pull/50874) |
 | `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py` | [#31952](https://github.com/sgl-project/sglang/pull/31952), [#33685](https://github.com/sgl-project/sglang/pull/33685), [#50874](https://github.com/sgl-project/sglang/pull/50874), [#51074](https://github.com/sgl-project/sglang/pull/51074) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 33
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 38
 - Extra PRs preserved from existing docs: 30
-- Total PRs in this document: 63
+- Total PRs in this document: 68
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -93,6 +92,11 @@
 | 2026-11-18 | [#51074](https://github.com/sgl-project/sglang/pull/51074) | merged | [Refactor] server_args: Remove deprecated flags, choice values and environment variables | `test/registered/npu/llm_models/test_npu_qwen3_coder_480b_a35b.py`, `python/sglang/srt/entrypoints/http_server.py`, `python/sglang/srt/layers/attention/attention_registry.py` |
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` |
 | 2026-12-12 | [#57391](https://github.com/sgl-project/sglang/pull/57391) | merged | [Refactor] benchmark: Rename the three entries and remove `offline_throughput` | `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`, `python/sglang/srt/models/torch_native_llama.py` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` |
+| 2026-12-15 | [#58085](https://github.com/sgl-project/sglang/pull/58085) | merged | [Refactor] kernels: Consolidate registration, runtime dispatch and test matrices | `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py`, `python/sglang/srt/models/deepseek_ocr.py`, `python/sglang/srt/multimodal/media_io.py` |
+| 2026-12-17 | [#58989](https://github.com/sgl-project/sglang/pull/58989) | merged | [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy | `docs/src/snippets/configs/Qwen/qwen3-coder.jsx`, `docs/src/snippets/configs/Qwen/qwen3-coder-next.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` |
+| 2026-12-18 | [#59225](https://github.com/sgl-project/sglang/pull/59225) | merged | [Doc] docs: Polish site-wide layout, accessibility, icons, and configs | `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` |
+| 2026-12-24 | [#61279](https://github.com/sgl-project/sglang/pull/61279) | merged | [Doc] docs: Migrate python -m sglang.launch_server examples to sglang serve | `docs/src/snippets/configs/Qwen/qwen3-coder-next.jsx`, `docs/src/snippets/configs/Qwen/qwen3-coder.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -396,14 +400,11 @@ diff -- test/srt/function_call/test_json_schema_constraint.py
 - Link: https://github.com/sgl-project/sglang/pull/13979
 - Status/date: open / 2025-11-26
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +288/-171, 521 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `.github/workflows/nightly-test-nvidia.yml` modified +232/-170 (402 lines); hunks: -72,89 +72,118 @@ jobs:; -370,119 +399,152 @@ jobs:; `test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0 (53 lines); hunks: -0,0 +1,53; symbols: TestNightlyQwen3Coder480BPerformance, setUpClass, test_bench_one_batch, touching `TestNightlyQwen3Coder480BPerformance, setUpClass, test_bench_one_batch`; `test/nightly/nightly_utils.py` modified +3/-1 (4 lines); hunks: -211,6 +211,7 @@ def run_benchmark_for_model(; -228,6 +229,7 @@ def run_benchmark_for_model(; symbols: run_benchmark_for_model, touching `run_benchmark_for_model`.
-- Code diff details:
-  - `.github/workflows/nightly-test-nvidia.yml` modified +232/-170 (402 lines); hunks: -72,89 +72,118 @@ jobs:; -370,119 +399,152 @@ jobs:
-  - `test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0 (53 lines); hunks: -0,0 +1,53; symbols: TestNightlyQwen3Coder480BPerformance, setUpClass, test_bench_one_batch
-  - `test/nightly/nightly_utils.py` modified +3/-1 (4 lines); hunks: -211,6 +211,7 @@ def run_benchmark_for_model(; -228,6 +229,7 @@ def run_benchmark_for_model(; symbols: run_benchmark_for_model
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +288/-171, 521 patch lines available.
+
+- `.github/workflows/nightly-test-nvidia.yml` modified +232/-170 (402 lines); hunks: -72,89 +72,118 @@ jobs:; -370,119 +399,152 @@ jobs:
+- `test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0 (53 lines); hunks: -0,0 +1,53; symbols: TestNightlyQwen3Coder480BPerformance, setUpClass, test_bench_one_batch
+- `test/nightly/nightly_utils.py` modified +3/-1 (4 lines); hunks: -211,6 +211,7 @@ def run_benchmark_for_model(; -228,6 +229,7 @@ def run_benchmark_for_model(; symbols: run_benchmark_for_model
 
 ```diff
 diff -- .github/workflows/nightly-test-nvidia.yml
@@ -425,11 +426,6 @@ diff -- test/nightly/test_qwen3_coder_480b_perf.py
 diff -- test/nightly/nightly_utils.py
 @@ -211,6 +211,7 @@ def run_benchmark_for_model(
 ```
-
-- Extracted files (not manually reviewed):
-  - ci: `.github/workflows/nightly-test-nvidia.yml` modified +232/-170
-  - tests: `test/nightly/test_qwen3_coder_480b_perf.py` added +53/-0; `test/nightly/nightly_utils.py` modified +3/-1
-- Risk and verification: The selected diff files include tests in `test/nightly/test_qwen3_coder_480b_perf.py`, `test/nightly/nightly_utils.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #16744 - support new qwen3_coder_detector
 
@@ -1406,13 +1402,10 @@ diff -- python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
 - Link: https://github.com/sgl-project/sglang/pull/13411
 - Status/date: closed / 2026-06-11
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +155/-10, 222 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10 (145 lines); hunks: -17,15 +17,118; -84,6 +187,14 @@ def parse_streaming_increment(; symbols: _safe_val, _convert_param_value, Qwen3CoderDetector, parse_streaming_increment, touching `_safe_val, _convert_param_value, Qwen3CoderDetector`; `test/per_commit/function_call/test_function_call_parser.py` modified +20/-0 (20 lines); hunks: -1422,6 +1422,10 @@ def test_extract_tool_calls_type_conversion(self):; -1444,6 +1448,18 @@ def test_extract_tool_calls_type_conversion(self):; symbols: test_extract_tool_calls_type_conversion, test_parse_streaming_incremental, touching `test_extract_tool_calls_type_conversion, test_parse_streaming_incremental`.
-- Code diff details:
-  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10 (145 lines); hunks: -17,15 +17,118; -84,6 +187,14 @@ def parse_streaming_increment(; symbols: _safe_val, _convert_param_value, Qwen3CoderDetector, parse_streaming_increment
-  - `test/per_commit/function_call/test_function_call_parser.py` modified +20/-0 (20 lines); hunks: -1422,6 +1422,10 @@ def test_extract_tool_calls_type_conversion(self):; -1444,6 +1448,18 @@ def test_extract_tool_calls_type_conversion(self):; symbols: test_extract_tool_calls_type_conversion, test_parse_streaming_incremental
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +155/-10, 222 patch lines available.
+
+- `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10 (145 lines); hunks: -17,15 +17,118; -84,6 +187,14 @@ def parse_streaming_increment(; symbols: _safe_val, _convert_param_value, Qwen3CoderDetector, parse_streaming_increment
+- `test/per_commit/function_call/test_function_call_parser.py` modified +20/-0 (20 lines); hunks: -1422,6 +1422,10 @@ def test_extract_tool_calls_type_conversion(self):; -1444,6 +1448,18 @@ def test_extract_tool_calls_type_conversion(self):; symbols: test_extract_tool_calls_type_conversion, test_parse_streaming_incremental
 
 ```diff
 diff -- python/sglang/srt/function_call/qwen3_coder_detector.py
@@ -1432,11 +1425,6 @@ diff -- test/per_commit/function_call/test_function_call_parser.py
 @@ -1444,6 +1448,18 @@ def test_extract_tool_calls_type_conversion(self):
 +<parameter=str_param_int_content>
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +135/-10
-  - tests: `test/per_commit/function_call/test_function_call_parser.py` modified +20/-0
-- Risk and verification: The selected diff files include tests in `test/per_commit/function_call/test_function_call_parser.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #28567 - Add get_parallel(): a structured accessor for parallel-topology state
 
@@ -1746,12 +1734,9 @@ diff -- python/sglang/srt/function_call/qwen3_coder_detector.py
 - Link: https://github.com/sgl-project/sglang/pull/21829
 - Status/date: closed / 2026-09-02
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +143/-0, 171 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0 (143 lines); hunks: -54,6 +54,13 @@ def __init__(self):; -169,6 +176,54 @@ def _convert_param_value(; symbols: __init__, has_tool_call, _convert_param_value, _should_stream_param, touching `__init__, has_tool_call, _convert_param_value`.
-- Code diff details:
-  - `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0 (143 lines); hunks: -54,6 +54,13 @@ def __init__(self):; -169,6 +176,54 @@ def _convert_param_value(; symbols: __init__, has_tool_call, _convert_param_value, _should_stream_param
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +143/-0, 171 patch lines available.
+
+- `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0 (143 lines); hunks: -54,6 +54,13 @@ def __init__(self):; -169,6 +176,54 @@ def _convert_param_value(; symbols: __init__, has_tool_call, _convert_param_value, _should_stream_param
 
 ```diff
 diff -- python/sglang/srt/function_call/qwen3_coder_detector.py
@@ -1763,10 +1748,6 @@ diff -- python/sglang/srt/function_call/qwen3_coder_detector.py
 +        self._streaming_param_emitted: int = 0  # chars processed in rest_of_slice
 +        self._streaming_param_leading_checked: bool = False
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/function_call/qwen3_coder_detector.py` modified +143/-0
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/function_call/qwen3_coder_detector.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #37210 - [CI][RFC] Replace black-jupyter with ruff-format
 
@@ -2237,6 +2218,145 @@ diff -- python/sglang/srt/models/torch_native_llama.py
   - docs: `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +9/-9; `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +3/-3
   - runtime: `python/sglang/srt/models/torch_native_llama.py` modified +2/-2; `python/sglang/srt/models/zaya.py` modified +1/-1; `python/sglang/benchmark/serving.py` modified +13/-2915; `python/sglang/benchmark/server_traffic.py` added +2923/-0; `python/sglang/benchmark/one_batch_server.py` modified +15/-1839; `python/sglang/benchmark/server_batch.py` added +1845/-0
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py`, `python/sglang/benchmark/serving.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- Link: https://github.com/sgl-project/sglang/pull/57938
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`; associated commits `3babbdb3af84`
+- Generated inventory (not a manual audit): GitHub files API, 198 files, +956/-577, 3352 patch lines available.
+
+- `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +3/-0 (3 lines); hunks: -3,8 +3,11 @@ title: Qwen3-Coder-Next
+- `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +3/-0 (3 lines); hunks: -3,8 +3,11 @@ title: Qwen3-Coder
+
+```diff
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx
+@@ -3,8 +3,11 @@ title: Qwen3-Coder-Next
++capabilities: [moe, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=moe">MoE</a><a href="/cookbook/browse/by-m
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx
+@@ -3,8 +3,11 @@ title: Qwen3-Coder
++capabilities: [moe, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=moe">MoE</a><a href="/cookbook/browse/by-m
+```
+
+### PR #58085 - [Refactor] kernels: Consolidate registration, runtime dispatch and test matrices
+
+- Link: https://github.com/sgl-project/sglang/pull/58085
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py`; associated commits `4951dbb85011`
+- Generated inventory (not a manual audit): GitHub files API, 104 files, +1761/-10910, 15936 patch lines available.
+
+- `test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py` modified +4/-185 (189 lines); hunks: -6,26 +6,13; -35,32 +22,6; symbols: ModelConfig, __post_init__, get_display_name, get_qwen3_coder_next_models
+- `python/sglang/srt/models/deepseek_ocr.py` modified +9/-32 (41 lines); hunks: -966,8 +966,6 @@ def __init__(self, cfg):; -978,36 +976,15 @@ def forward(; symbols: __init__, forward
+- `python/sglang/srt/multimodal/media_io.py` modified +3/-29 (32 lines); hunks: -1067,35 +1067,9 @@ def load_image(; symbols: load_image
+- `python/sglang/srt/entrypoints/openai/serving_chat.py` modified +9/-15 (24 lines); hunks: -4151,22 +4151,16 @@ def _patch_reasoning_skip_special_tokens(; symbols: _patch_reasoning_skip_special_tokens, supports_native_reasoning_history
+- `python/sglang/srt/layers/attention/attention_registry.py` modified +4/-16 (20 lines); hunks: -648,22 +648,10 @@ def attn_backend_wrapper(runner: "ModelRunner", full_attn_...; symbols: attn_backend_wrapper
+- `python/sglang/srt/layers/moe/ep_moe/layer.py` modified +2/-12 (14 lines); hunks: -102,13 +102,7 @@ def __init__(; -124,11 +118,7 @@ def __init__(; symbols: __init__
+- `python/sglang/srt/model_executor/model_runner_components/layer_setup.py` modified +5/-7 (12 lines); hunks: -241,14 +241,12 @@ def _compute_model_num_layers(; symbols: _compute_model_num_layers
+- `python/sglang/srt/layers/moe/moe_runner/runner.py` modified +3/-5 (8 lines); hunks: -177,12 +177,10 @@ def __init__(; symbols: __init__
+
+```diff
+diff -- test/registered/amd/accuracy/mi35x/test_qwen3_coder_next_eval_mi35x.py
+@@ -6,26 +6,13 @@
+-import ast
+-import re
+-import time
+-from dataclasses import dataclass
+-from typing import List, Optional, Tuple
++from typing import List
+diff -- python/sglang/srt/models/deepseek_ocr.py
+@@ -966,8 +966,6 @@ def __init__(self, cfg):
+-        # self.core_attention = CoreAttention(cfg, AttnType.self_attn)
+@@ -978,36 +976,15 @@ def forward(
+-        if self.use_flash_attention:
+-            xq, xk, xv = torch.split(xqkv, 1, dim=2)
+-            xq = xq.squeeze(2)
+-            xk = xk.squeeze(2)
+diff -- python/sglang/srt/multimodal/media_io.py
+@@ -1067,35 +1067,9 @@ def load_image(
+```
+
+### PR #58989 - [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy
+
+- Link: https://github.com/sgl-project/sglang/pull/58989
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`, `docs/src/snippets/configs/Qwen/qwen3-coder-next.jsx`, `docs/src/snippets/configs/Qwen/qwen3-coder.jsx`; associated commits `6db9b2958649`
+- Generated inventory (not a manual audit): GitHub files API, 268 files, +17824/-17086, 38126 patch lines available.
+
+- `docs/src/snippets/configs/Qwen/qwen3-coder.jsx` added +336/-0 (336 lines); hunks: -0,0 +1,336
+- `docs/src/snippets/configs/Qwen/qwen3-coder-next.jsx` added +290/-0 (290 lines); hunks: -0,0 +1,290
+- `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +4/-3 (7 lines); hunks: -1,14 +1,15; -42,7 +43,7 @@ This section provides deployment configurations verified on AM...
+- `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +3/-2 (5 lines); hunks: -8,7 +8,8 @@ capabilities: [moe, tool-calling]; -42,7 +43,7 @@ This section provides a progressive guide from quick deploymen...
+
+```diff
+diff -- docs/src/snippets/configs/Qwen/qwen3-coder.jsx
+@@ -0,0 +1,336 @@
++// Migrated from legacy qwen3-coder-deployment.jsx to unified <Deployment /> config.
++export const config = (() => {
++  const options = {
++    hardware: {
++      name: 'hardware',
++      title: 'Hardware Platform',
+diff -- docs/src/snippets/configs/Qwen/qwen3-coder-next.jsx
+@@ -0,0 +1,290 @@
++// Migrated from legacy qwen3-coder-next-deployment.jsx to unified <Deployment /> config.
++export const config = (() => {
++  const options = {
++    hardware: {
++      name: 'hardware',
++      title: 'Hardware Platform',
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx
+@@ -1,14 +1,15 @@
+```
+
+### PR #59225 - [Doc] docs: Polish site-wide layout, accessibility, icons, and configs
+
+- Link: https://github.com/sgl-project/sglang/pull/59225
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`; associated commits `5c9fe937312f`
+- Generated inventory (not a manual audit): GitHub files API, 129 files, +2562/-1586, 8848 patch lines available.
+
+- `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +1/-0 (1 lines); hunks: -493,6 +493,7 @@ The following runs use the same random dataset benchmark cli...
+
+```diff
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx
+@@ -493,6 +493,7 @@ The following runs use the same random dataset benchmark client commands as the
++'''
+```
+
+### PR #61279 - [Doc] docs: Migrate python -m sglang.launch_server examples to sglang serve
+
+- Link: https://github.com/sgl-project/sglang/pull/61279
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx`, `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx`, `docs/src/snippets/configs/Qwen/qwen3-coder-next.jsx`, `docs/src/snippets/configs/Qwen/qwen3-coder.jsx`; associated commits `eb4ccf97aea6`
+- Generated inventory (not a manual audit): GitHub files API, 208 files, +686/-690, 6072 patch lines available.
+
+- `docs/src/snippets/configs/Qwen/qwen3-coder-next.jsx` modified +1/-1 (2 lines); hunks: -73,7 +73,7 @@ export const config = (() => {
+- `docs/src/snippets/configs/Qwen/qwen3-coder.jsx` modified +1/-1 (2 lines); hunks: -99,7 +99,7 @@ export const config = (() => {
+- `docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx` modified +3/-3 (6 lines); hunks: -60,7 +60,7 @@ This section provides a progressive guide from quick deploymen...; -274,7 +274,7 @@ Arguments: {"code": "import math\nmath.factorial(10)"}
+- `docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx` modified +2/-2 (4 lines); hunks: -222,7 +222,7 @@ The function works with any sorted list of comparable elemen...; -307,7 +307,7 @@ We use SGLang's built-in benchmarking tool to conduct perfor...
+
+```diff
+diff -- docs/src/snippets/configs/Qwen/qwen3-coder-next.jsx
+@@ -73,7 +73,7 @@ export const config = (() => {
+-    let cmd = 'python -m sglang.launch_server \\\n';
++    let cmd = 'sglang serve \\\n';
+diff -- docs/src/snippets/configs/Qwen/qwen3-coder.jsx
+@@ -99,7 +99,7 @@ export const config = (() => {
+-    cmd += 'python -m sglang.launch_server \\\n';
++    cmd += 'sglang serve \\\n';
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx
+@@ -60,7 +60,7 @@ This section provides a progressive guide from quick deployment to performance o
+-python -m sglang.launch_server \
++sglang serve \
+@@ -274,7 +274,7 @@ Arguments: {"code": "import math\nmath.factorial(10)"}
+-python -m sglang.launch_server \
++sglang serve \
+@@ -457,7 +457,7 @@ Max ITL (ms):                            993.20
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx
+@@ -222,7 +222,7 @@ The function works with any sorted list of comparable elements (integers, string
+```
 
 ## Gap-Closure Notes
 

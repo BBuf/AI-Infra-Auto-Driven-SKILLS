@@ -47,79 +47,79 @@ PR，并采用 SGLang 风格的模型实现覆盖、PR 时间线和逐 PR diff �
 | `examples/configs/curated/qwen3.5.yaml` | [#15111](https://github.com/NVIDIA/TensorRT-LLM/pull/15111) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/__init__.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/csrc/CMakeLists.txt` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/README.md` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/__init__.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/cache_manager.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/attentionSm120Op.cpp` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/contextFmhaSm120Run.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/cudaCoreNvfp4Gemm.cu` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/cudaCoreNvfp4Gemm.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/cudaCoreNvfp4GemmOp.cpp` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/contextFmhaLastTileSplit.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/contextFmhaSm120.cu` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/contextFmhaSm120.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/contextFmhaSm120Run.cpp` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/contextFmhaSm120TestOp.cpp` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/fmhaSm120GmemTileO.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/fmhaSm120KernelTraits.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/fmhaSm120NoloopTiled.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/fmhaSm120Softmax.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlin.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4DispatchUtils.cpp` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4Gemm.cu` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4Template.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlinNvfp4W4a16Op.cpp` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/nvfp4GateUpSwigluOp.cpp` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/nvfp4GateUpSwigluSm120.cu` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/nvfp4GateUpSwigluSm120.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/nvfp4W4a16Gemv.cu` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/nvfp4W4a16Gemv.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/nvfp4W4a16GemvOp.cpp` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/barriers.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/cuda_hint.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/defines.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/hostUtils.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/ldgsts.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha.cu` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mhaUtils.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha_components.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha_stdheaders.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mma.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/platform.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/specDec.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/utils.cuh` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/utils.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqaDecodeSm120.cu` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqaDecodeSm120.h` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/fake_ops.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/modeling.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/__init__.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/activation/__init__.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/activation/_sigmoid_mul_nvfp4.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/activation/_silu_mul_nvfp4.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/activation/fused_sigmoid_mul_inplace.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/activation/sigmoid_mul_nvfp4.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/activation/silu_mul_nvfp4_permuted.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/attention/__init__.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/attention/_qkv_gemma_rmsnorm_rope_gate.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/attention/attention_sm120.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/attention/qkv_gemma_rmsnorm_rope_gate.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/embedding/__init__.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/embedding/_masked_embedding_gather.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/embedding/masked_embedding_gather.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/gemm/__init__.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/gemm/_nvfp4_gemm_runner.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/ops/gemm/_small_n_gemv.py` | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) |
-| ... | 85 more files omitted from table; all were used for git tracing. |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/kernels/__init__.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/kernels/_gemma_add_rmsnorm_1row.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/kernels/_gemma_add_rmsnorm_early_trigger.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/kernels/_masked_embedding_gather.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/kernels/_qkv_gemma_rmsnorm_rope_gate.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/README.md` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/__init__.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/cache_manager.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/claim.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/csrc/hostMailboxAllReduce.cu` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/csrc/hostMailboxAllReduce.h` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/drafter/__init__.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/drafter/config.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/drafter/model.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/drafter/ops/__init__.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/drafter/ops/block_attention.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/drafter/weights.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/drafter/worker.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/head/__init__.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/head/reduced_draft_head.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/kernels/__init__.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/kernels/add_rmsnorm.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/kernels/gdn_post_conv.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/kernels/rms_norm_gated.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/kernels/sm120_inproj_ba.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/modeling.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/mtp.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/__init__.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/activation/__init__.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/activation/fused_sigmoid_mul_inplace.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/activation/silu_mul.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/attention/__init__.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/attention/attention_bf16.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/attention/qk_rms_rope.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/attention/qkv_gemma_rmsnorm_rope_gate.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/comm/__init__.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/comm/host_mailbox_allreduce.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/comm/tp_allreduce.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/embedding/__init__.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/embedding/masked_embedding_gather.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/gemm/__init__.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/gemm/fp8_block_scale_mm.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/gemm/sm120_inproj_ba.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/norm/__init__.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/norm/add_rmsnorm.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/norm/gemma_add_rmsnorm.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/norm/rms_norm_gated.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/__init__.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_cached_replay.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_causal_conv1d_triton.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_fla/__init__.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_fla/chunk.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_fla/chunk_delta_h.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_fla/chunk_o.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_fla/chunk_scaled_dot_kkt.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_fla/cumsum.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_fla/index.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_fla/l2norm.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_fla/op.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_fla/solve_tril.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_fla/utils.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_fla/wy_fast.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_gdn_decode_kernel.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_gdn_gating.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_5_27b_fp8__sm_120__tp4/ops/ssm/_gdn_reference.py` | 未匹配到收录的 PR |
+| ... | 210 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
-- git 追溯 PR 数: 29
+- Git 时间线核对至 [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f)（2026-12-26）
+- git 追溯 PR 数: 31
 - 原文档显式引用补充 PR 数: 14
-- 当前文档总 PR 数: 43
+- 当前文档总 PR 数: 45
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -170,6 +170,8 @@ PR，并采用 SGLang 风格的模型实现覆盖、PR 时间线和逐 PR diff �
 | 2026-11-19 | [#22135](https://github.com/NVIDIA/TensorRT-LLM/pull/22135) | merged | [TRTLLM-14893][feat] Qualify the Qwen3.5 MoE vision-language root (CUTLASS BF16) for MX | `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_moe_vl.py`, `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_vl.py`, `tensorrt_llm/_torch/models/checkpoints/mx/model_loading.py` |
 | 2026-11-25 | [#22883](https://github.com/NVIDIA/TensorRT-LLM/pull/22883) | merged | [None][doc] Add Qwen3.5 GB300 AgentX serving with the remote KV cache | `examples/configs/curated/qwen3.5-gb300-agentx-dep8-prefill.yaml`, `examples/configs/curated/qwen3.5-gb300-agentx-tep8-prefill.yaml`, `examples/configs/curated/qwen3.5-gb300-agentx-tep16-prefill.yaml` |
 | 2026-12-05 | [#22204](https://github.com/NVIDIA/TensorRT-LLM/pull/22204) | merged | [None][feat] modeling_v2: Qwen3.8-27B-NVFP4 sm_120 tp1 target (qwen3_5) | `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha.cu`, `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4Template.h`, `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha_stdheaders.cuh` |
+| 2026-12-15 | [#23925](https://github.com/NVIDIA/TensorRT-LLM/pull/23925) | merged | [https://nvbugs/7241982][fix] Preserve NVFP4 scales when fusing Qwen3.5 linear attention projections | `tests/unittest/_torch/models/checkpoints/hf/test_qwen3_5_weight_mapper.py`, `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py`, `tensorrt_llm/_torch/models/modeling_qwen3_5.py` |
+| 2026-12-18 | [#24038](https://github.com/NVIDIA/TensorRT-LLM/pull/24038) | merged | [TRTLLM-17211][feat] Add an 8xH200 ModelExpress stage and qualify Qwen3.5 MoE at TP 4 | `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_moe_vl.py`, `tensorrt_llm/_torch/models/checkpoints/mx/model_loading.py`, `tensorrt_llm/_torch/weight_sharing/post_transform_profiles.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1404,6 +1406,71 @@ diff -- tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120
 - 提取文件（未人工审阅）:
   - runtime: `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha.cu` added +4239/-0; `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4Template.h` added +2329/-0; `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha_stdheaders.cuh` added +1298/-0; `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/modeling.py` added +1184/-0; `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/utils.cuh` added +1134/-0; `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/fmha/fmhaSm120NoloopTiled.cuh` added +1019/-0
 - 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha.cu`, `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/marlin/marlinNvfp4Template.h`, `tensorrt_llm/_torch/modeling_v2/models/qwen3_5/qwen3_8_27b_nvfp4__sm_120__tp1/csrc/xqa/mha_stdheaders.cuh`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #23925 - [https://nvbugs/7241982][fix] Preserve NVFP4 scales when fusing Qwen3.5 linear attention projections
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23925
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py`, `tensorrt_llm/_torch/models/modeling_qwen3_5.py`, `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py`, `tests/unittest/_torch/models/checkpoints/hf/test_qwen3_5_weight_mapper.py`；关联提交 `354a2b2bd57d`
+- 自动提取（不是人工审计）: GitHub files API，4 个文件，+117/-29，可读补丁 264 行。
+
+- `tests/unittest/_torch/models/checkpoints/hf/test_qwen3_5_weight_mapper.py` modified +71/-1 (72 lines); hunks: -19,6 +19,7; -36,7 +37,7; symbols: test_int4_partial_loading_and_mtp_names, test_modelopt_nvfp4_linear_attention, test_modelopt_fp8_per_tensor_linear_attention
+- `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py` modified +31/-18 (49 lines); hunks: -72,7 +72,10 @@ class Qwen3_5MoeHfWeightMapper(Qwen3NextHfWeightMapper):; -426,6 +429,15 @@ def _dequantize_linear_attn_fp8_qkvz(self, weights: dict) -...; symbols: Qwen3_5MoeHfWeightMapper, _dequantize_linear_attn_fp8_qkvz, _qkvz_uses_quant_algo, _requantize_linear_attn_fp8_qkvz
+- `tensorrt_llm/_torch/models/modeling_qwen3_5.py` modified +12/-10 (22 lines); hunks: -578,10 +578,11 @@ def _normalize_qwen35_quant_config_dict(; -598,7 +599,7 @@ def _normalize_qwen35_quant_config_dict(; symbols: _normalize_qwen35_quant_config_dict
+- `tests/unittest/_torch/modeling/test_modeling_qwen3_5_vl.py` modified +3/-0 (3 lines); hunks: -469,6 +469,9 @@ def test_qwen35_dense_vl_normalizes_native_nvfp4_mlp_paths(s...; symbols: test_qwen35_dense_vl_normalizes_native_nvfp4_mlp_paths, test_qwen35_fuses_fp8_linear_attn_in_proj_entries
+
+```diff
+diff -- tests/unittest/_torch/models/checkpoints/hf/test_qwen3_5_weight_mapper.py
+@@ -19,6 +19,7 @@
++from tensorrt_llm._torch.models.modeling_qwen3_5 import _normalize_qwen35_quant_config_dict
+@@ -36,7 +37,7 @@
+-# FP8_BLOCK_SCALES (ModelOpt) and MIXED_PRECISION/NVFP4 are covered by e2e tests.
++# FP8_BLOCK_SCALES (ModelOpt) is covered by e2e tests.
+@@ -387,6 +388,75 @@ def test_int4_partial_loading_and_mtp_names() -> None:
++@pytest.mark.parametrize(
+diff -- tensorrt_llm/_torch/models/checkpoints/hf/qwen3_5_weight_mapper.py
+@@ -72,7 +72,10 @@ class Qwen3_5MoeHfWeightMapper(Qwen3NextHfWeightMapper):
+-       FP8 quant entry.
++       FP8 quant entry.  For NVFP4 in_proj projections, block weight_scale
++       tensors are packed alongside the rows while input_scale and
++       weight_scale_2 must match across the split projections and are kept
++       once under the fused key.
+@@ -426,6 +429,15 @@ def _dequantize_linear_attn_fp8_qkvz(self, weights: dict) -> dict:
+diff -- tensorrt_llm/_torch/models/modeling_qwen3_5.py
+@@ -578,10 +578,11 @@ def _normalize_qwen35_quant_config_dict(
+```
+
+### PR #24038 - [TRTLLM-17211][feat] Add an 8xH200 ModelExpress stage and qualify Qwen3.5 MoE at TP 4
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24038
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_moe_vl.py`；关联提交 `dd88591bf66b`
+- 自动提取（不是人工审计）: GitHub files API，8 个文件，+269/-112，可读补丁 721 行。
+
+- `tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_moe_vl.py` modified +78/-31 (109 lines); hunks: -92,7 +92,7; -107,11 +107,20; symbols: _UnqualifiedQwen3_5MoeVLModel, _tiny_moe_hf_config_dict, _tiny_moe_vl_model
+- `tensorrt_llm/_torch/models/checkpoints/mx/model_loading.py` modified +9/-3 (12 lines); hunks: -120,8 +120,9; -149,11 +150,16
+- `tensorrt_llm/_torch/weight_sharing/post_transform_profiles.py` modified +4/-2 (6 lines); hunks: -1012,8 +1012,10 @@ def qualify(; symbols: qualify
+
+```diff
+diff -- tests/unittest/_torch/pyexecutor/test_model_loader_mx_qwen3_5_moe_vl.py
+@@ -92,7 +92,7 @@
+-_MOE_INTERMEDIATE_SIZE = 256
++_MOE_INTERMEDIATE_SIZE = 512
+@@ -107,11 +107,20 @@
+-# The admitted TP2 partitions as `(MoE EP size, MoE TP size)`; `moe_ep_size=-1`
+-# leaves MoE TP equal to TP.
+-_TP2_PARTITIONS = (
+diff -- tensorrt_llm/_torch/models/checkpoints/mx/model_loading.py
+@@ -120,8 +120,9 @@
+-# cluster == TP admits only the pure MoE-TP and MoE-EP partitions; wider TP
+-# needs a joint partition constraint.
++# cluster == TP admits only the pure MoE-TP and MoE-EP partitions. A profile
++# that admits TP 4 also admits the mixed MoE TP 2 x MoE EP 2 partition. Its rows
++# must qualify that partition too.
+@@ -149,11 +150,16 @@
+diff -- tensorrt_llm/_torch/weight_sharing/post_transform_profiles.py
+@@ -1012,8 +1012,10 @@ def qualify(
+```
 
 ## 补漏结论
 

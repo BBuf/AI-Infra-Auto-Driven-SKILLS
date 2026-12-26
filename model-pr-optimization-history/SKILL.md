@@ -5,42 +5,32 @@ description: Use when an SGLang, vLLM, TensorRT-LLM, or TokenSpeed serving/model
 
 # Model PR History Knowledge
 
-This is a PR-driven knowledge base for model optimization history. It is not a
-set of per-model skills. Each model family keeps bilingual docs with inspected
-PR diffs, implementation file coverage, timelines, changed files, code excerpts,
-and validation/risk notes.
+Start with the checkpoint and framework. Search by PR URL if you have one.
+Read the dated review first. For a generated file list, open the full upstream
+diff and check the caller in the revision you plan to run. An issue number,
+a previous PR mentioned in a revert, or an open proposal can all look like
+a landed change in a keyword search.
 
-Use it before patching model-specific serving paths, choosing an optimization
-target, or explaining why a framework already has a faster path.
+Each timeline names the last commit scanned for that family. The date on
+a review or benchmark belongs to that experiment. Check the
+[source contracts](../docs/upstream-source-contracts.md) and capture a trace
+or dispatch count before crediting a new kernel with a speedup.
 
-Use the maintained [source contracts](../docs/upstream-source-contracts.md)
-when applying historical evidence to a current branch. The review/history
-corpora retain their own capture dates; they do not certify today's dispatch
-or numerical defaults. For kernel replacements, verify that the real model
-executes the candidate before treating end-to-end tests as coverage.
-
-Check the upstream object type and current PR state before using a reference.
-A closed issue is not a merged PR, and a PR number in a commit's subject may
-refer to an issue or an earlier change. Metadata refresh does not renew a diff
-review or a benchmark result.
-
-Generated entries labeled **not a manual audit** are PR discovery inventories.
-Read their full diffs and current callers before making optimization conclusions;
-API file counts and snippets do not establish complete diff coverage. Existing
-manual audit notes retain their original dates. The source-contract
-refresh covers the named dispatch paths. Each dossier records its own PR coverage. For current
-V4.1 work, follow `deepseek_v4_mhc.py` and `deepseek_v4_boundary.py` as well as
-the historical monolithic model path; a subject-filtered V4.1 inventory can
-miss generic refactors that changed its dispatch.
+For DeepSeek V4.1, check `deepseek_v4_mhc.py` and `deepseek_v4_boundary.py`
+alongside the older model file. Refactors can move a call without naming the
+model in the PR title.
 
 ## What to verify in a trace or reproduction
 
-These four December 12 reviews combine full diffs with current callers.
-The checks use CPU fixtures or dispatch stubs. Timing reported by an upstream
-author is labeled separately.
+The December 26 and December 12 reviews below include CPU checks. The notes
+identify any timing measurements that came from the upstream author.
 
 | Symptom | Start here | Decisive observation |
 | --- | --- | --- |
+| Image positions disappear in a Qwen draft | [SGLang Qwen3.5](sglang/qwen35/README.en.md) | Compare the three M-RoPE axes with the linear KV positions. |
+| An OCR graph has extra rows | [vLLM PaddleOCR-VL](vllm/paddleocr-vl/README.en.md) | Try a token budget that is uneven across image slots. |
+| A deterministic run skips the four-GPU target | [TensorRT-LLM GLM-5.2](tensorrt_llm/glm5-glm51/README.en.md) | Check both determinism flags and the target selection policy. |
+| A shared decoder repeats its RoPE lookup | [TokenSpeed GLM-5.4](tokenspeed/glm5-glm51/README.en.md) | Count reads per distinct table and check row IDs after slicing. |
 | Reload cannot find a successor weight | [SGLang DeepSeek V4.1](sglang/deepseek-v41/README.en.md) | Compare parameter names and identities before and after linking the layers twice. |
 | The same 32-row request uses different HC kernels | [vLLM Qwen4Exp](vllm/qwen4-exp/README.en.md) | Record actual rows at the call site, GPU family, LoRA wrapping and batch-invariance settings. |
 | Draft validation reports missing pages | [TensorRT-LLM Kimi K3.1](tensorrt_llm/kimi/README.en.md) | Compute the first required ledger block from both committed and published positions. |
@@ -121,8 +111,9 @@ each dossier identifies the exact commit used for file history.
   test or recipe before transferring a checkpoint-level conclusion between them.
 - Read `deepseek-v4` alongside `deepseek-v41` for shared backend changes.
   V4.1-specific paths can trace a PR even when its title only mentions a backend.
-- `glm5-glm51` covers GLM-5, 5.1, 5.2 and 5.3-Flash (`glm5_next`,
-  `glm53_flash`, `GlmMoeDsa`).
+- `glm5-glm51` is the directory for the GLM-5 family. For 5.4, search
+  SGLang, vLLM and TokenSpeed separately. TokenSpeed's shared decoder uses
+  `glm_loop.py`. The TensorRT-LLM TEP4 review covers GLM-5.2.
 - Qwen3.6-27B and Qwen3.6-35B-A3B share their implementation classes with
   Qwen3.5. A checkpoint query returns the `qwen36` recipe and test history
   where available, then the `qwen35` runtime history. [Dense config](https://huggingface.co/Qwen/Qwen3.6-27B/blob/1cda14dd71a3f47115850eb790f416f165da1cb5/config.json)

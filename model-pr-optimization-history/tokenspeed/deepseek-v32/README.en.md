@@ -4,14 +4,13 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `python/tokenspeed/runtime/models/deepseek_v32.py` | [#930](https://github.com/lightseekorg/tokenspeed/pull/930) |
-| `python/tokenspeed/runtime/models/deepseek_v32_nextn.py` | [#930](https://github.com/lightseekorg/tokenspeed/pull/930), [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
+| - | No matching implementation file on current main |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c) on 2026-12-12
-- Git-traced PRs: 2
-- Extra PRs preserved from existing docs: 0
+- Git timeline checked through [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc) on 2026-12-26
+- Git-traced PRs: 0
+- Extra PRs preserved from existing docs: 2
 - Total PRs in this document: 2
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

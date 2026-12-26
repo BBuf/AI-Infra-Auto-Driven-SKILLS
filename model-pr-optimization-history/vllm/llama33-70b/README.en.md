@@ -4,13 +4,13 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#68680](https://github.com/vllm-project/vllm/pull/68680), [#69605](https://github.com/vllm-project/vllm/pull/69605) |
+| `recipes/models/meta-llama/Llama-3.3-70B-Instruct.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#62245](https://github.com/vllm-project/vllm/pull/62245), [#68680](https://github.com/vllm-project/vllm/pull/68680), [#69605](https://github.com/vllm-project/vllm/pull/69605) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 3
-- Extra PRs preserved from existing docs: 12
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 4
+- Extra PRs preserved from existing docs: 11
 - Total PRs in this document: 15
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

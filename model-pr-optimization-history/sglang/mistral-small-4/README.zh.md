@@ -4,37 +4,47 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
+| `docs/cards/providers/mistral.svg` | 未匹配到收录的 PR |
 | `docs/cookbook/autoregressive/Mistral/Devstral-2.mdx` | 未匹配到收录的 PR |
 | `docs/cookbook/autoregressive/Mistral/Ministral-3.mdx` | 未匹配到收录的 PR |
+| `docs/cookbook/autoregressive/Mistral/Mistral-5.mdx` | [#59462](https://github.com/sgl-project/sglang/pull/59462) |
 | `docs/cookbook/autoregressive/Mistral/Mistral-Medium-3.5.mdx` | 未匹配到收录的 PR |
 | `docs/cookbook/autoregressive/Mistral/Mistral-Small-4.mdx` | 未匹配到收录的 PR |
-| `docs/src/snippets/autoregressive/ministral-3-deployment.jsx` | 未匹配到收录的 PR |
-| `docs/src/snippets/autoregressive/mistral-medium-3-5-deployment.jsx` | 未匹配到收录的 PR |
-| `docs/src/snippets/autoregressive/mistral-small-4-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/configs/mistralai/devstral-2.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/configs/mistralai/ministral-3.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/configs/mistralai/mistral-5-benchmarks.jsx` | [#59462](https://github.com/sgl-project/sglang/pull/59462) |
+| `docs/src/snippets/configs/mistralai/mistral-5.jsx` | [#59462](https://github.com/sgl-project/sglang/pull/59462) |
+| `docs/src/snippets/configs/mistralai/mistral-medium-3-5.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/configs/mistralai/mistral-small-4.jsx` | 未匹配到收录的 PR |
+| `python/sglang/cli/_commands/mistralai--NemoChonk-Flash-422B-A24B-Preview.json` | [#59462](https://github.com/sgl-project/sglang/pull/59462) |
+| `python/sglang/cli/_commands/mistralai--NemoChonk-Nano-95B-A7B-Preview.json` | [#59462](https://github.com/sgl-project/sglang/pull/59462) |
+| `python/sglang/srt/configs/mistral_large_5.py` | [#60501](https://github.com/sgl-project/sglang/pull/60501) |
 | `python/sglang/srt/function_call/mistral_detector.py` | [#6597](https://github.com/sgl-project/sglang/pull/6597), [#14921](https://github.com/sgl-project/sglang/pull/14921), [#20708](https://github.com/sgl-project/sglang/pull/20708), [#47271](https://github.com/sgl-project/sglang/pull/47271) |
-| `python/sglang/srt/hf_transformers/mistral_utils.py` | [#47271](https://github.com/sgl-project/sglang/pull/47271) |
+| `python/sglang/srt/hf_transformers/mistral_utils.py` | [#47271](https://github.com/sgl-project/sglang/pull/47271), [#56973](https://github.com/sgl-project/sglang/pull/56973), [#58617](https://github.com/sgl-project/sglang/pull/58617), [#60501](https://github.com/sgl-project/sglang/pull/60501) |
+| `python/sglang/srt/layers/quantization/mistral5_mx.py` | [#60501](https://github.com/sgl-project/sglang/pull/60501) |
 | `python/sglang/srt/models/ministral3.py` | [#14251](https://github.com/sgl-project/sglang/pull/14251), [#29111](https://github.com/sgl-project/sglang/pull/29111) |
 | `python/sglang/srt/models/mistral.py` | [#108](https://github.com/sgl-project/sglang/pull/108), [#5099](https://github.com/sgl-project/sglang/pull/5099), [#39185](https://github.com/sgl-project/sglang/pull/39185), [#45656](https://github.com/sgl-project/sglang/pull/45656) |
 | `python/sglang/srt/models/mistral3_reranker.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/models/mistral_eagle.py` | [#49680](https://github.com/sgl-project/sglang/pull/49680) |
 | `python/sglang/srt/models/mistral_large_3.py` | [#14213](https://github.com/sgl-project/sglang/pull/14213), [#14466](https://github.com/sgl-project/sglang/pull/14466), [#14485](https://github.com/sgl-project/sglang/pull/14485) |
 | `python/sglang/srt/models/mistral_large_3_eagle.py` | [#14466](https://github.com/sgl-project/sglang/pull/14466), [#14485](https://github.com/sgl-project/sglang/pull/14485), [#20708](https://github.com/sgl-project/sglang/pull/20708), [#33785](https://github.com/sgl-project/sglang/pull/33785), [#49680](https://github.com/sgl-project/sglang/pull/49680) |
+| `python/sglang/srt/models/mistral_large_5.py` | [#60501](https://github.com/sgl-project/sglang/pull/60501), [#60502](https://github.com/sgl-project/sglang/pull/60502) |
+| `python/sglang/srt/models/mistral_large_5_indexer.py` | [#60501](https://github.com/sgl-project/sglang/pull/60501) |
 | `test/manual/models/test_mistral_large3_basic.py` | 未匹配到收录的 PR |
 | `test/registered/e2e/models_large/test_mistral_large3.py` | 未匹配到收录的 PR |
 | `test/registered/npu/vlm_models/test_npu_mistral_small_3_1_24b_instruct_2503.py` | 未匹配到收录的 PR |
 | `test/registered/unit/constrained/test_mistral_common_xgrammar.py` | [#35215](https://github.com/sgl-project/sglang/pull/35215) |
 | `test/registered/unit/function_call/test_mistral_detector.py` | [#21399](https://github.com/sgl-project/sglang/pull/21399), [#47271](https://github.com/sgl-project/sglang/pull/47271) |
-| `test/registered/unit/models/test_mistral3_reranker.py` | 未匹配到收录的 PR |
 | `test/registered/unit/models/test_mistral3_vision_feature.py` | [#39185](https://github.com/sgl-project/sglang/pull/39185), [#45656](https://github.com/sgl-project/sglang/pull/45656) |
-| `test/registered/unit/models/test_mistral_eagle_mm_embed.py` | [#49680](https://github.com/sgl-project/sglang/pull/49680) |
+| `test/registered/unit/multimodal/test_mistral3_bare_tekken_processor.py` | [#58617](https://github.com/sgl-project/sglang/pull/58617) |
 | `test/registered/unit/tokenizer/test_mistral_empty_assistant.py` | [#35915](https://github.com/sgl-project/sglang/pull/35915) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 18
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 23
 - 原文档显式引用补充 PR 数: 13
-- 当前文档总 PR 数: 31
+- 当前文档总 PR 数: 36
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -73,6 +83,11 @@
 | 2026-10-23 | [#45656](https://github.com/sgl-project/sglang/pull/45656) | merged | [Fix] mistral3: Subclass LlavaForConditionalGeneration instead of wrapping it | `test/registered/unit/models/test_mistral3_vision_feature.py`, `python/sglang/srt/models/mistral.py` |
 | 2026-12-02 | [#49680](https://github.com/sgl-project/sglang/pull/49680) | merged | [Fix] mistral_eagle: Use mm_input_embeds in the draft's prefill for multimodal requests | `test/registered/unit/models/test_mistral_eagle_mm_embed.py`, `python/sglang/srt/models/mistral_eagle.py`, `python/sglang/srt/models/mistral_large_3_eagle.py` |
 | 2026-12-07 | [#47271](https://github.com/sgl-project/sglang/pull/47271) | merged | [Feat] Mistral-Large-4: add model support | `test/registered/unit/function_call/test_mistral_detector.py`, `python/sglang/srt/function_call/mistral_detector.py`, `python/sglang/srt/hf_transformers/mistral_utils.py` |
+| 2026-12-12 | [#56973](https://github.com/sgl-project/sglang/pull/56973) | merged | [Fix] sgl-router: honor Mistral thinking on /v1/messages | `python/sglang/srt/hf_transformers/mistral_utils.py` |
+| 2026-12-17 | [#58617](https://github.com/sgl-project/sglang/pull/58617) | merged | [Fix] multimodal: Build a PixtralProcessor for bare-tekken Mistral3 checkpoints | `test/registered/unit/multimodal/test_mistral3_bare_tekken_processor.py`, `python/sglang/srt/hf_transformers/mistral_utils.py` |
+| 2026-12-18 | [#59462](https://github.com/sgl-project/sglang/pull/59462) | merged | [Doc] cookbook: Add Mistral 5 (Nano and Flash) deployment cookbook | `docs/src/snippets/configs/mistralai/mistral-5.jsx`, `docs/src/snippets/configs/mistralai/mistral-5-benchmarks.jsx`, `docs/cookbook/autoregressive/Mistral/Mistral-5.mdx` |
+| 2026-12-24 | [#60501](https://github.com/sgl-project/sglang/pull/60501) | merged | [Feat] mistral_large_5: Support Mistral 5 (Nano & Flash) on Nemotron Shortcut with Sparse MQA, MX experts & fused kernels | `python/sglang/srt/models/mistral_large_5.py`, `python/sglang/srt/configs/mistral_large_5.py`, `python/sglang/srt/layers/quantization/mistral5_mx.py` |
+| 2026-12-25 | [#60502](https://github.com/sgl-project/sglang/pull/60502) | merged | [Perf] mistral_large_5: Enable text prefill BCG and Sparse MQA draft-extend CUDA graphs | `python/sglang/srt/models/mistral_large_5.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1053,6 +1068,143 @@ if self.save_kv_cache:
 ```
 
 审阅范围包括原生权重及 tokenizer 选择、Pixtral 处理器、目标与草稿权重加载、DSA、KV 池容量、后端限制及相关测试。验收时应对比冷启动和前缀命中的答案；划分 PP 时要把提供层和使用层放在同一阶段。上游 NVFP4 TP4、BF16 KV 的两轮完整 GSM8K 准确率为 96.89% 和 97.04%。该 PR 将 AMD 整模运行和 Mistral 共享 KV 的 FP8-KV ragged prefill 列为待验证项。[完整 diff，共 6,219 行，66 个文件，+3,867/−267](https://github.com/sgl-project/sglang/pull/47271/files) · [注意力与加载实现](https://github.com/sgl-project/sglang/blob/cb342085b159fc20efd112958d7a9728c3c84db2/python/sglang/srt/models/mistral_large_4.py) · [上游测试条件](https://github.com/sgl-project/sglang/pull/47271)。
+
+### PR #56973 - [Fix] sgl-router: honor Mistral thinking on /v1/messages
+
+- 链接: https://github.com/sgl-project/sglang/pull/56973
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/hf_transformers/mistral_utils.py`；关联提交 `d1598dfe2419`
+- 自动提取（不是人工审计）: GitHub files API，16 个文件，+310/-83，可读补丁 747 行。
+
+- `python/sglang/srt/hf_transformers/mistral_utils.py` modified +12/-3 (15 lines); hunks: -921,15 +921,24 @@ def check_mistral_common_reasoning_effort(reasoning_effort...; symbols: check_mistral_common_reasoning_effort, mistral_common_default_reasoning_effort, _mistral_common_effort_setting, mistral_common_supports_thinking
+
+```diff
+diff -- python/sglang/srt/hf_transformers/mistral_utils.py
+@@ -921,15 +921,24 @@ def check_mistral_common_reasoning_effort(reasoning_effort) -> None:
+-def mistral_common_default_reasoning_effort(tokenizer) -> Optional[str]:
+-    """The effort mistral-common renders when a request leaves it unset."""
++def _mistral_common_effort_setting(tokenizer):
+-    default = getattr(getattr(builder, "reasoning_effort", None), "default", None)
++    return getattr(builder, "reasoning_effort", None)
++def mistral_common_supports_thinking(tokenizer) -> bool:
+```
+
+### PR #58617 - [Fix] multimodal: Build a PixtralProcessor for bare-tekken Mistral3 checkpoints
+
+- 链接: https://github.com/sgl-project/sglang/pull/58617
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/hf_transformers/mistral_utils.py`, `test/registered/unit/multimodal/test_mistral3_bare_tekken_processor.py`；关联提交 `eee7a35d0e32`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+121/-2，可读补丁 152 行。
+
+- `test/registered/unit/multimodal/test_mistral3_bare_tekken_processor.py` added +99/-0 (99 lines); hunks: -0,0 +1,99; symbols: _mistral3_config, _tiny_tokenizer, TestMistral3BareTekkenProcessor, _load
+- `python/sglang/srt/hf_transformers/mistral_utils.py` modified +3/-2 (5 lines); hunks: -804,7 +804,7 @@ def load_mistral_config(; -816,7 +816,8 @@ def wrap_as_pixtral(processor, config):; symbols: load_mistral_config, wrap_as_pixtral
+
+```diff
+diff -- test/registered/unit/multimodal/test_mistral3_bare_tekken_processor.py
+@@ -0,0 +1,99 @@
++"""Bare-tekken Mistral3 checkpoints get a PixtralProcessor built from config.json.
++Repos such as ``mistralai/Mistral-Small-3.2-24B-Instruct-2506`` ship tekken.json
++and params.json but no preprocessor_config.json / processor_config.json, so
++``AutoProcessor.from_pretrained`` raises OSError ("Can't load image processor")
++and the server never starts. The fallback wraps the tokenizer as a
++PixtralProcessor using the vision patch/image size and the top-level
+diff -- python/sglang/srt/hf_transformers/mistral_utils.py
+@@ -804,7 +804,7 @@ def load_mistral_config(
+-def wrap_as_pixtral(processor, config):
++def wrap_as_pixtral(processor, config, spatial_merge_size: Optional[int] = None):
+@@ -816,7 +816,8 @@ def wrap_as_pixtral(processor, config):
+-    spatial_merge_size = getattr(vision_config, "spatial_merge_size", 1)
++    if spatial_merge_size is None:
++        spatial_merge_size = getattr(vision_config, "spatial_merge_size", 1)
+```
+
+### PR #59462 - [Doc] cookbook: Add Mistral 5 (Nano and Flash) deployment cookbook
+
+- 链接: https://github.com/sgl-project/sglang/pull/59462
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Mistral/Mistral-5.mdx`, `docs/src/snippets/configs/mistralai/mistral-5-benchmarks.jsx`, `docs/src/snippets/configs/mistralai/mistral-5.jsx`, `python/sglang/cli/_commands/mistralai--NemoChonk-Flash-422B-A24B-Preview.json`, `python/sglang/cli/_commands/mistralai--NemoChonk-Nano-95B-A7B-Preview.json`；关联提交 `0b94cf75c00d`
+- 自动提取（不是人工审计）: GitHub files API，11 个文件，+990/-5，可读补丁 1068 行。
+
+- `docs/src/snippets/configs/mistralai/mistral-5.jsx` added +438/-0 (438 lines); hunks: -0,0 +1,438
+- `docs/src/snippets/configs/mistralai/mistral-5-benchmarks.jsx` added +122/-0 (122 lines); hunks: -0,0 +1,122
+- `docs/cookbook/autoregressive/Mistral/Mistral-5.mdx` added +399/-0 (399 lines); hunks: -0,0 +1,399; symbols: binary_search
+- `python/sglang/cli/_commands/mistralai--NemoChonk-Flash-422B-A24B-Preview.json` added +10/-0 (10 lines); hunks: -0,0 +1,10
+- `python/sglang/cli/_commands/mistralai--NemoChonk-Nano-95B-A7B-Preview.json` added +10/-0 (10 lines); hunks: -0,0 +1,10
+
+```diff
+diff -- docs/src/snippets/configs/mistralai/mistral-5.jsx
+@@ -0,0 +1,438 @@
++export const config = {
++  modelName: "Mistral 5",
++  supportedHardware: ["gb300", "b300", "b200", "h200"],
++  variants: [
++    { id: "nano",  label: "Nano",  subtitle: "95B / 7B active" },
++    { id: "flash", label: "Flash", subtitle: "422B / 24B active" },
+diff -- docs/src/snippets/configs/mistralai/mistral-5-benchmarks.jsx
+@@ -0,0 +1,122 @@
++// Mistral 5 per-cell benchmark numbers, keyed by the same `match` tuple as
++// mistral-5.jsx cells. Speed convention: TTFT/TPOT are medians (P50);
++// tokens_per_sec_per_gpu is total (input+output) tok/s/GPU = output_tok_s / gpus * (isl + osl) / osl.
++// Measured on single-node 4x NVIDIA GB300 (zero-flag default fp8_e4m3 KV) & 8x NVIDIA B300 (SM103a) with flashinfer 0.7.7 and zero custom env vars.
++export const benchmarks = [
++  {
+diff -- docs/cookbook/autoregressive/Mistral/Mistral-5.mdx
+@@ -0,0 +1,399 @@
+```
+
+### PR #60501 - [Feat] mistral_large_5: Support Mistral 5 (Nano & Flash) on Nemotron Shortcut with Sparse MQA, MX experts & fused kernels
+
+- 链接: https://github.com/sgl-project/sglang/pull/60501
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/configs/mistral_large_5.py`, `python/sglang/srt/hf_transformers/mistral_utils.py`, `python/sglang/srt/layers/quantization/mistral5_mx.py`, `python/sglang/srt/models/mistral_large_5.py`, `python/sglang/srt/models/mistral_large_5_indexer.py`；关联提交 `aad36da29349`
+- 自动提取（不是人工审计）: GitHub files API，37 个文件，+5198/-125，可读补丁 6082 行。
+
+- `python/sglang/srt/models/mistral_large_5.py` added +537/-0 (537 lines); hunks: -0,0 +1,537; symbols: quantize_mxfp8, _householder_major, gdp_fused_weights, MistralLarge5WeightMapper
+- `python/sglang/srt/configs/mistral_large_5.py` added +407/-0 (407 lines); hunks: -0,0 +1,407; symbols: MistralLarge5TextConfig, __init__, MistralLarge5Config, get_text_config
+- `python/sglang/srt/layers/quantization/mistral5_mx.py` added +139/-0 (139 lines); hunks: -0,0 +1,139; symbols: Mistral5MxConfig, __init__, get_name, get_supported_act_dtypes
+- `python/sglang/srt/models/mistral_large_5_indexer.py` added +116/-0 (116 lines); hunks: -0,0 +1,116; symbols: MistralLarge5Indexer, __init__, forward
+- `python/sglang/srt/hf_transformers/mistral_utils.py` modified +7/-0 (7 lines); hunks: -14,6 +14,10; -29,6 +33,9 @@ def adapt_config_dict(; symbols: adapt_config_dict
+
+```diff
+diff -- python/sglang/srt/models/mistral_large_5.py
+@@ -0,0 +1,537 @@
++# Copyright 2026 SGLang Team
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
++#
++#     http://www.apache.org/licenses/LICENSE-2.0
+diff -- python/sglang/srt/configs/mistral_large_5.py
+@@ -0,0 +1,407 @@
++# Copyright 2026 SGLang Team
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
++#
++#     http://www.apache.org/licenses/LICENSE-2.0
+diff -- python/sglang/srt/layers/quantization/mistral5_mx.py
+@@ -0,0 +1,139 @@
+```
+
+### PR #60502 - [Perf] mistral_large_5: Enable text prefill BCG and Sparse MQA draft-extend CUDA graphs
+
+- 链接: https://github.com/sgl-project/sglang/pull/60502
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/mistral_large_5.py`；关联提交 `03ed041519f9`
+- 自动提取（不是人工审计）: GitHub files API，11 个文件，+130/-80，可读补丁 355 行。
+
+- `python/sglang/srt/models/mistral_large_5.py` modified +4/-14 (18 lines); hunks: -44,13 +44,14; -371,19 +372,8 @@ def forward(; symbols: forward, load_weights
+
+```diff
+diff -- python/sglang/srt/models/mistral_large_5.py
+@@ -44,13 +44,14 @@
+-from sglang.srt.managers.mm_utils import general_mm_embed_routine, pad_mm_tokens
++from sglang.srt.managers.mm_utils import pad_mm_tokens
++    forward_shortcut_generation,
+@@ -371,19 +372,8 @@ def forward(
+-        if self.has_vision and input_embeds is None:
+-            hidden_states = general_mm_embed_routine(
+```
 
 ## 补漏结论
 

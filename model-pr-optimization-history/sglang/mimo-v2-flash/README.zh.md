@@ -11,9 +11,9 @@
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/mimo_v2_flash.mdx` | 未匹配到收录的 PR |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/mimo_v2_5_pro.mdx` | 未匹配到收录的 PR |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/mimo_v2_flash.mdx` | 未匹配到收录的 PR |
-| `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx` | [#45612](https://github.com/sgl-project/sglang/pull/45612) |
-| `docs/src/snippets/autoregressive/mimo-v25-deployment.jsx` | [#55977](https://github.com/sgl-project/sglang/pull/55977) |
+| `docs/src/snippets/configs/XiaomiMiMo/mimo-v2-flash.jsx` | 未匹配到收录的 PR |
 | `docs/src/snippets/configs/XiaomiMiMo/mimo-v2.6.jsx` | [#40622](https://github.com/sgl-project/sglang/pull/40622), [#40969](https://github.com/sgl-project/sglang/pull/40969) |
+| `docs/src/snippets/configs/XiaomiMiMo/mimo-v25.jsx` | 未匹配到收录的 PR |
 | `python/sglang/kernels/ops/attention/mimo_local_attention.py` | [#42101](https://github.com/sgl-project/sglang/pull/42101) |
 | `python/sglang/srt/arg_groups/model_overrides/mimo_v2.py` | [#41668](https://github.com/sgl-project/sglang/pull/41668), [#41886](https://github.com/sgl-project/sglang/pull/41886), [#42172](https://github.com/sgl-project/sglang/pull/42172) |
 | `python/sglang/srt/entrypoints/openai/transcription_adapters/mimo_v2_asr.py` | [#26278](https://github.com/sgl-project/sglang/pull/26278) |
@@ -21,9 +21,9 @@
 | `python/sglang/srt/models/mimo.py` | [#6059](https://github.com/sgl-project/sglang/pull/6059) |
 | `python/sglang/srt/models/mimo_audio.py` | [#23811](https://github.com/sgl-project/sglang/pull/23811), [#26278](https://github.com/sgl-project/sglang/pull/26278), [#31343](https://github.com/sgl-project/sglang/pull/31343), [#42101](https://github.com/sgl-project/sglang/pull/42101) |
 | `python/sglang/srt/models/mimo_mtp.py` | [#6059](https://github.com/sgl-project/sglang/pull/6059), [#7370](https://github.com/sgl-project/sglang/pull/7370) |
-| `python/sglang/srt/models/mimo_v2.py` | [#23808](https://github.com/sgl-project/sglang/pull/23808), [#23811](https://github.com/sgl-project/sglang/pull/23811), [#24931](https://github.com/sgl-project/sglang/pull/24931), [#25455](https://github.com/sgl-project/sglang/pull/25455), [#26278](https://github.com/sgl-project/sglang/pull/26278), [#29493](https://github.com/sgl-project/sglang/pull/29493), [#31343](https://github.com/sgl-project/sglang/pull/31343), [#37565](https://github.com/sgl-project/sglang/pull/37565), [#40448](https://github.com/sgl-project/sglang/pull/40448), [#40888](https://github.com/sgl-project/sglang/pull/40888), [#40890](https://github.com/sgl-project/sglang/pull/40890), [#41108](https://github.com/sgl-project/sglang/pull/41108), ... (14 total) |
+| `python/sglang/srt/models/mimo_v2.py` | [#23808](https://github.com/sgl-project/sglang/pull/23808), [#23811](https://github.com/sgl-project/sglang/pull/23811), [#24931](https://github.com/sgl-project/sglang/pull/24931), [#25455](https://github.com/sgl-project/sglang/pull/25455), [#26278](https://github.com/sgl-project/sglang/pull/26278), [#29493](https://github.com/sgl-project/sglang/pull/29493), [#31343](https://github.com/sgl-project/sglang/pull/31343), [#37565](https://github.com/sgl-project/sglang/pull/37565), [#40448](https://github.com/sgl-project/sglang/pull/40448), [#40888](https://github.com/sgl-project/sglang/pull/40888), [#40890](https://github.com/sgl-project/sglang/pull/40890), [#41108](https://github.com/sgl-project/sglang/pull/41108), ... (16 total) |
 | `python/sglang/srt/models/mimo_v2_asr.py` | [#26278](https://github.com/sgl-project/sglang/pull/26278), [#31343](https://github.com/sgl-project/sglang/pull/31343) |
-| `python/sglang/srt/models/mimo_v2_nextn.py` | [#23808](https://github.com/sgl-project/sglang/pull/23808), [#23811](https://github.com/sgl-project/sglang/pull/23811) |
+| `python/sglang/srt/models/mimo_v2_nextn.py` | [#23808](https://github.com/sgl-project/sglang/pull/23808), [#23811](https://github.com/sgl-project/sglang/pull/23811), [#58621](https://github.com/sgl-project/sglang/pull/58621) |
 | `python/sglang/srt/models/mimo_vl.py` | [#23811](https://github.com/sgl-project/sglang/pull/23811), [#29994](https://github.com/sgl-project/sglang/pull/29994), [#31343](https://github.com/sgl-project/sglang/pull/31343), [#40888](https://github.com/sgl-project/sglang/pull/40888) |
 | `python/sglang/srt/multimodal/processors/mimo_audio.py` | [#26278](https://github.com/sgl-project/sglang/pull/26278), [#41667](https://github.com/sgl-project/sglang/pull/41667) |
 | `python/sglang/srt/multimodal/processors/mimo_v2.py` | [#23811](https://github.com/sgl-project/sglang/pull/23811), [#24931](https://github.com/sgl-project/sglang/pull/24931), [#25588](https://github.com/sgl-project/sglang/pull/25588), [#26278](https://github.com/sgl-project/sglang/pull/26278), [#40888](https://github.com/sgl-project/sglang/pull/40888), [#41667](https://github.com/sgl-project/sglang/pull/41667) |
@@ -36,14 +36,14 @@
 | `test/registered/npu/llm_models/test_npu_mimo_7b_rl.py` | 未匹配到收录的 PR |
 | `test/registered/npu/vlm_models/test_npu_mimo_vl_7b_rl.py` | 未匹配到收录的 PR |
 | `test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_mimo.py` | 未匹配到收录的 PR |
-| `test/registered/unit/models/test_mimo_fused_qkv_loader_layout.py` | 未匹配到收录的 PR |
+| `test/registered/unit/models/test_mimo_fused_qkv_loader_layout.py` | [#58621](https://github.com/sgl-project/sglang/pull/58621) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 32
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 34
 - 原文档显式引用补充 PR 数: 23
-- 当前文档总 PR 数: 55
+- 当前文档总 PR 数: 57
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -106,6 +106,8 @@
 | 2026-12-03 | [#54224](https://github.com/sgl-project/sglang/pull/54224) | merged | [Fix] multimodal: Preserve token IDs in MiMo-ASR audio prompts | `python/sglang/srt/multimodal/processors/mimo_v2_asr.py` |
 | 2026-12-07 | [#45612](https://github.com/sgl-project/sglang/pull/45612) | merged | [Doc] [NPU] cookbook: add A3 deployment scenarios to MiMo-V2-Flash | `docs/src/snippets/autoregressive/mimo-v2-flash-deployment.jsx`, `docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx` |
 | 2026-12-07 | [#55977](https://github.com/sgl-project/sglang/pull/55977) | merged | [Doc] [NPU] docs: pdate npu cookbook about qwen3.5 and mimo v2.5 pro | `docs/src/snippets/autoregressive/mimo-v25-deployment.jsx`, `docs/cookbook/autoregressive/Xiaomi/MiMo-V2.5.mdx` |
+| 2026-12-21 | [#58621](https://github.com/sgl-project/sglang/pull/58621) | merged | [Fix] mimo: Load the MTP head's block-quantized fused QKV under attention DP | `python/sglang/srt/models/mimo_v2_nextn.py`, `python/sglang/srt/models/mimo_v2.py`, `test/registered/unit/models/test_mimo_fused_qkv_loader_layout.py` |
+| 2026-12-21 | [#59893](https://github.com/sgl-project/sglang/pull/59893) | merged | [Fix] moe: Keep TBO routing rows aligned on padded idle ranks in Qwen3-MoE and MiMo-V2 | `python/sglang/srt/models/mimo_v2.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1897,6 +1899,58 @@ diff -- docs/cookbook/autoregressive/Xiaomi/MiMo-V2-Flash.mdx
 ```
 
 运行命令前应核对 checkpoint 精度、卡与 die 的对应关系、CANN 镜像和多模态开关。补丁涉及 Qwen3.5、MiMo-V2.5 两份文档与两个部署选择器，其中 A5 的 PD 分离及 DFlash 选项属于 MiMo。上游 PR 没有新增准确率或速度测量。[完整 diff，共 579 行，四个文件，+361/−40](https://github.com/sgl-project/sglang/pull/55977/files) · [Qwen A3 选择器](https://github.com/sgl-project/sglang/blob/cb342085b159fc20efd112958d7a9728c3c84db2/docs/src/snippets/autoregressive/qwen35-deployment.jsx#L515-L530)。
+
+### PR #58621 - [Fix] mimo: Load the MTP head's block-quantized fused QKV under attention DP
+
+- 链接: https://github.com/sgl-project/sglang/pull/58621
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/mimo_v2.py`, `python/sglang/srt/models/mimo_v2_nextn.py`, `test/registered/unit/models/test_mimo_fused_qkv_loader_layout.py`；关联提交 `45dd3c122363`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+31/-8，可读补丁 89 行。
+
+- `python/sglang/srt/models/mimo_v2_nextn.py` modified +17/-1 (18 lines); hunks: -13,7 +13,7; -48,6 +48,7; symbols: load_weights, map_model_name_to_mtp_param_name
+- `python/sglang/srt/models/mimo_v2.py` modified +9/-6 (15 lines); hunks: -188,13 +188,16 @@ def load_mimo_v2_qkv_proj_weight(; symbols: load_mimo_v2_qkv_proj_weight, _get_ckpt_qkv_shard_sizes
+- `test/registered/unit/models/test_mimo_fused_qkv_loader_layout.py` modified +5/-1 (6 lines); hunks: -118,7 +118,11 @@ def load_deferred(model, projection, *, changed=False, offs...; symbols: load_deferred
+
+```diff
+diff -- python/sglang/srt/models/mimo_v2_nextn.py
+@@ -13,7 +13,7 @@
+-from typing import Iterable, Optional, Tuple
++from typing import Dict, Iterable, Optional, Tuple
+@@ -48,6 +48,7 @@
++    _resolve_deferred_qkv_scale_inv,
+@@ -286,6 +287,9 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.Tensor]], is_nextn=Fal
++        # Block-quantized qkv scales cannot be resharded when attention TP is below
+diff -- python/sglang/srt/models/mimo_v2.py
+@@ -188,13 +188,16 @@ def load_mimo_v2_qkv_proj_weight(
+-    m = re.search(r"layers\.(\d+)\.", layer_name)
+-    if m is None:
+-        return None
+-    layer_id = int(m.group(1))
++    if ".mtp_block." in layer_name:
++        # The MTP draft block (MiMoV2MTPLayer) is a sliding-window attention layer.
+diff -- test/registered/unit/models/test_mimo_fused_qkv_loader_layout.py
+@@ -118,7 +118,11 @@ def load_deferred(model, projection, *, changed=False, offset=0):
+```
+
+### PR #59893 - [Fix] moe: Keep TBO routing rows aligned on padded idle ranks in Qwen3-MoE and MiMo-V2
+
+- 链接: https://github.com/sgl-project/sglang/pull/59893
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/mimo_v2.py`；关联提交 `d567be5bf0bb`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+69/-9，可读补丁 140 行。
+
+- `python/sglang/srt/models/mimo_v2.py` modified +2/-4 (6 lines); hunks: -101,7 +101,7; -615,9 +615,7 @@ def forward_deepep(; symbols: forward_deepep, op_gate
+
+```diff
+diff -- python/sglang/srt/models/mimo_v2.py
+@@ -101,7 +101,7 @@
+-from sglang.srt.models.utils import configure_dflash_capture, is_non_idle_and_non_empty
++from sglang.srt.models.utils import configure_dflash_capture
+@@ -615,9 +615,7 @@ def forward_deepep(
+-        if is_non_idle_and_non_empty(
+-            state.forward_batch.forward_mode, state.hidden_states_mlp_input
+-        ):
+```
 
 ## 补漏结论
 

@@ -4,14 +4,14 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `vllm/model_executor/models/qwen3_next.py` | [#66866](https://github.com/vllm-project/vllm/pull/66866), [#68120](https://github.com/vllm-project/vllm/pull/68120) |
-| `vllm/model_executor/models/qwen3_next_mtp.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/qwen3_next.py` | [#24526](https://github.com/vllm-project/vllm/pull/24526), [#24709](https://github.com/vllm-project/vllm/pull/24709), [#24957](https://github.com/vllm-project/vllm/pull/24957), [#24960](https://github.com/vllm-project/vllm/pull/24960), [#25079](https://github.com/vllm-project/vllm/pull/25079), [#25243](https://github.com/vllm-project/vllm/pull/25243), [#25268](https://github.com/vllm-project/vllm/pull/25268), [#26437](https://github.com/vllm-project/vllm/pull/26437), [#27030](https://github.com/vllm-project/vllm/pull/27030), [#27578](https://github.com/vllm-project/vllm/pull/27578), [#28202](https://github.com/vllm-project/vllm/pull/28202), [#28267](https://github.com/vllm-project/vllm/pull/28267), ... (24 total) |
+| `vllm/model_executor/models/qwen3_next_mtp.py` | [#24526](https://github.com/vllm-project/vllm/pull/24526), [#25079](https://github.com/vllm-project/vllm/pull/25079), [#39280](https://github.com/vllm-project/vllm/pull/39280), [#62111](https://github.com/vllm-project/vllm/pull/62111) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 2
-- 原文档显式引用补充 PR 数: 30
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 25
+- 原文档显式引用补充 PR 数: 7
 - 当前文档总 PR 数: 32
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
@@ -908,12 +908,9 @@ diff -- vllm/model_executor/model_loader/weight_utils.py
 - 链接: https://github.com/vllm-project/vllm/pull/28182
 - 状态/时间: closed / 2026-08-19
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+2/-1，可读 patch 17 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `vllm/model_executor/models/qwen3_next.py` modified +2/-1 (3 lines); hunks: -462,7 +462,7 @@ def forward(; -503,6 +503,7 @@ def _forward_core(; symbols: forward, _forward_core，涉及 `forward, _forward_core`。
-- 代码 diff 细节:
-  - `vllm/model_executor/models/qwen3_next.py` modified +2/-1 (3 lines); hunks: -462,7 +462,7 @@ def forward(; -503,6 +503,7 @@ def _forward_core(; symbols: forward, _forward_core
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+2/-1，可读补丁 17 行。
+
+- `vllm/model_executor/models/qwen3_next.py` modified +2/-1 (3 lines); hunks: -462,7 +462,7 @@ def forward(; -503,6 +503,7 @@ def _forward_core(; symbols: forward, _forward_core
 
 ```diff
 diff -- vllm/model_executor/models/qwen3_next.py
@@ -923,10 +920,6 @@ diff -- vllm/model_executor/models/qwen3_next.py
 @@ -503,6 +503,7 @@ def _forward_core(
 +            core_attn_out.fill_(0)
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `vllm/model_executor/models/qwen3_next.py` modified +2/-1
-- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/qwen3_next.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #62111 - [Bugfix] Fix multi-layer MTP module selection for Qwen3.5 and Qwen3-Next
 

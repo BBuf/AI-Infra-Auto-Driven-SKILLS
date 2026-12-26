@@ -5,6 +5,7 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `docs/recipes/gpt-oss.md` | no retained PR matched this path |
+| `python/tokenspeed/runtime/configs/gpt_oss_config.py` | no retained PR matched this path |
 | `python/tokenspeed/runtime/models/gpt_oss.py` | [#154](https://github.com/lightseekorg/tokenspeed/pull/154), [#3017](https://github.com/lightseekorg/tokenspeed/pull/3017) |
 | `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond-amd.yaml` | [#2664](https://github.com/lightseekorg/tokenspeed/pull/2664) |
 | `test/ci/eval/gpt-oss-120b-mxfp4-evalscope-gpqa-diamond.yaml` | [#42](https://github.com/lightseekorg/tokenspeed/pull/42), [#139](https://github.com/lightseekorg/tokenspeed/pull/139), [#154](https://github.com/lightseekorg/tokenspeed/pull/154), [#278](https://github.com/lightseekorg/tokenspeed/pull/278), [#479](https://github.com/lightseekorg/tokenspeed/pull/479), [#801](https://github.com/lightseekorg/tokenspeed/pull/801), [#2664](https://github.com/lightseekorg/tokenspeed/pull/2664), [#2665](https://github.com/lightseekorg/tokenspeed/pull/2665) |
@@ -13,7 +14,7 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c) on 2026-12-12
+- Git timeline checked through [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc) on 2026-12-26
 - Git-traced PRs: 9
 - Extra PRs preserved from existing docs: 2
 - Total PRs in this document: 11

@@ -7,7 +7,7 @@
 | `docs/recipes/minimax-m3-1.md` | no retained PR matched this path |
 | `docs/recipes/minimax-m3.md` | no retained PR matched this path |
 | `python/tokenspeed/runtime/configs/minimax_m3_config.py` | [#733](https://github.com/lightseekorg/tokenspeed/pull/733) |
-| `python/tokenspeed/runtime/models/minimax_m3.py` | [#733](https://github.com/lightseekorg/tokenspeed/pull/733), [#779](https://github.com/lightseekorg/tokenspeed/pull/779), [#781](https://github.com/lightseekorg/tokenspeed/pull/781), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997), [#3022](https://github.com/lightseekorg/tokenspeed/pull/3022), [#3205](https://github.com/lightseekorg/tokenspeed/pull/3205) |
+| `python/tokenspeed/runtime/models/minimax_m3.py` | [#733](https://github.com/lightseekorg/tokenspeed/pull/733), [#779](https://github.com/lightseekorg/tokenspeed/pull/779), [#781](https://github.com/lightseekorg/tokenspeed/pull/781), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997), [#3022](https://github.com/lightseekorg/tokenspeed/pull/3022), [#3205](https://github.com/lightseekorg/tokenspeed/pull/3205), [#4306](https://github.com/lightseekorg/tokenspeed/pull/4306) |
 | `python/tokenspeed/runtime/models/minimax_m3_dspark.py` | [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986) |
 | `test/agentic_benchmark/minimax_m3/tokenspeed/agentic_bench.sh` | [#785](https://github.com/lightseekorg/tokenspeed/pull/785) |
 | `test/agentic_benchmark/minimax_m3/tokenspeed/collect_outputs.py` | [#785](https://github.com/lightseekorg/tokenspeed/pull/785) |
@@ -15,17 +15,19 @@
 | `test/agentic_benchmark/minimax_m3/tokenspeed/configs/attn_tp4_moe_tp4.sh` | [#785](https://github.com/lightseekorg/tokenspeed/pull/785) |
 | `test/ci/eval/minimax-m3-nvfp4-dspark-evalscope-aime26.yaml` | no retained PR matched this path |
 | `test/ci/eval/minimax-m3-nvfp4-evalscope-aime25.yaml` | [#785](https://github.com/lightseekorg/tokenspeed/pull/785) |
-| `test/runtime/models/test_minimax_m3.py` | [#733](https://github.com/lightseekorg/tokenspeed/pull/733), [#781](https://github.com/lightseekorg/tokenspeed/pull/781), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#3205](https://github.com/lightseekorg/tokenspeed/pull/3205) |
-| `test/runtime/test_minimax_m3_fused_qkv_indexer.py` | [#781](https://github.com/lightseekorg/tokenspeed/pull/781) |
+| `test/ci/eval/minimax-m3.1-mxfp8-nvfp4-evalscope-gsm8k-amd.yaml` | [#4304](https://github.com/lightseekorg/tokenspeed/pull/4304), [#4898](https://github.com/lightseekorg/tokenspeed/pull/4898) |
+| `test/runtime/models/test_minimax_m3.py` | [#733](https://github.com/lightseekorg/tokenspeed/pull/733), [#781](https://github.com/lightseekorg/tokenspeed/pull/781), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#3205](https://github.com/lightseekorg/tokenspeed/pull/3205), [#4306](https://github.com/lightseekorg/tokenspeed/pull/4306) |
+| `test/runtime/test_minimax_m3_fused_qkv_indexer.py` | [#781](https://github.com/lightseekorg/tokenspeed/pull/781), [#4306](https://github.com/lightseekorg/tokenspeed/pull/4306) |
 | `tokenspeed-kernel/python/tokenspeed_kernel/ops/moe/_triton/minimax_topk.py` | no retained PR matched this path |
+| `tokenspeed-kernel/test/amd/gfx950/ops/moe/test_gluon_minimax_mxfp8.py` | [#4306](https://github.com/lightseekorg/tokenspeed/pull/4306) |
 | `tokenspeed-kernel/test/ops/moe/test_minimax_biased_grouped_topk.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c) on 2026-12-12
-- Git-traced PRs: 8
+- Git timeline checked through [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc) on 2026-12-26
+- Git-traced PRs: 11
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 8
+- Total PRs in this document: 11
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -41,6 +43,9 @@
 | 2026-11-04 | [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997) | merged | refactor(moe): share one MoE block forward across DSV3, GLM-5.3-Flash and MiniMax-M3 | `python/tokenspeed/runtime/models/minimax_m3.py` |
 | 2026-11-05 | [#3022](https://github.com/lightseekorg/tokenspeed/pull/3022) | merged | refactor(models): run MiniMax-M3's final norm on CommManager | `python/tokenspeed/runtime/models/minimax_m3.py` |
 | 2026-11-09 | [#3205](https://github.com/lightseekorg/tokenspeed/pull/3205) | merged | refactor(models): run MiniMax-M3 on the shared decoder layer | `python/tokenspeed/runtime/models/minimax_m3.py`, `test/runtime/models/test_minimax_m3.py` |
+| 2026-12-17 | [#4306](https://github.com/lightseekorg/tokenspeed/pull/4306) | merged | feat(minimax): support MiniMax-M3.1-Flash on AMD gfx950 | `test/runtime/models/test_minimax_m3.py`, `python/tokenspeed/runtime/models/minimax_m3.py`, `tokenspeed-kernel/test/amd/gfx950/ops/moe/test_gluon_minimax_mxfp8.py` |
+| 2026-12-18 | [#4304](https://github.com/lightseekorg/tokenspeed/pull/4304) | merged | ci: add MiniMax AMD accuracy and performance gates | `test/ci/eval/minimax-m3.1-mxfp8-nvfp4-evalscope-gsm8k-amd.yaml` |
+| 2026-12-18 | [#4898](https://github.com/lightseekorg/tokenspeed/pull/4898) | merged | ci(amd): run the MiniMax-M3.1 GSM8K eval at TP4 only and drop its perf gate | `test/ci/eval/minimax-m3.1-mxfp8-nvfp4-evalscope-gsm8k-amd.yaml` |
 
 ## Per-PR Diff Audit Cards
 
@@ -322,6 +327,79 @@ diff -- test/runtime/models/test_minimax_m3.py
   - runtime: `python/tokenspeed/runtime/models/minimax_m3.py` modified +50/-85
   - tests: `test/runtime/models/test_minimax_m3.py` modified +24/-1
 - Risk and verification: The selected diff files include tests in `test/runtime/models/test_minimax_m3.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4306 - feat(minimax): support MiniMax-M3.1-Flash on AMD gfx950
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4306
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/minimax_m3.py`, `test/runtime/models/test_minimax_m3.py`, `test/runtime/test_minimax_m3_fused_qkv_indexer.py`, `tokenspeed-kernel/test/amd/gfx950/ops/moe/test_gluon_minimax_mxfp8.py`; associated commits `43647b742885`
+- Generated inventory (not a manual audit): GitHub files API, 15 files, +1655/-15, 1803 patch lines available.
+
+- `test/runtime/models/test_minimax_m3.py` modified +163/-2 (165 lines); hunks: -1,12 +1,22; -399,6 +409,11 @@ def _mixed_precision_config() -> "ModelOptMixedConfig":; symbols: _mixed_precision_config, test_minimax_m3_mixed_precision_quant_dispatch, test_minimax_m3_language_only_keeps_vision_modules_disabled, test_minimax_m3_mxfp8_nvfp4_quant_dispatch_and_expert_names
+- `python/tokenspeed/runtime/models/minimax_m3.py` modified +7/-6 (13 lines); hunks: -405,12 +405,13 @@ def __init__(; symbols: __init__
+- `tokenspeed-kernel/test/amd/gfx950/ops/moe/test_gluon_minimax_mxfp8.py` added +515/-0 (515 lines); hunks: -0,0 +1,515; symbols: SwiGLU, ExpertBank, __init__, _decode
+- `test/runtime/test_minimax_m3_fused_qkv_indexer.py` modified +10/-2 (12 lines); hunks: -11,10 +11,18; -84,9 +92,9 @@ def test_forward_matches_independent_projections_tp1():; symbols: test_forward_matches_independent_projections_tp1, test_sharding_across_ranks
+
+```diff
+diff -- test/runtime/models/test_minimax_m3.py
+@@ -1,12 +1,22 @@
++import os
++import sys
++from tokenspeed_kernel.platform import ArchVersion, current_platform
++sys.path.insert(
++    0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
++)
+diff -- python/tokenspeed/runtime/models/minimax_m3.py
+@@ -405,12 +405,13 @@ def __init__(
+-        if mapping.attn.tp_size > total_index_heads:
+-            raise ValueError(
+-                f"TP={mapping.attn.tp_size} exceeds {total_index_heads} index "
+-                "heads; index-head replication is not supported."
+-            )
+-        self.num_index_heads = total_index_heads // mapping.attn.tp_size
+diff -- tokenspeed-kernel/test/amd/gfx950/ops/moe/test_gluon_minimax_mxfp8.py
+@@ -0,0 +1,515 @@
+```
+
+### PR #4304 - ci: add MiniMax AMD accuracy and performance gates
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4304
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `test/ci/eval/minimax-m3.1-mxfp8-nvfp4-evalscope-gsm8k-amd.yaml`; associated commits `6aaa51f424cc`
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +217/-1, 258 patch lines available.
+
+- `test/ci/eval/minimax-m3.1-mxfp8-nvfp4-evalscope-gsm8k-amd.yaml` added +71/-0 (71 lines); hunks: -0,0 +1,71
+
+```diff
+diff -- test/ci/eval/minimax-m3.1-mxfp8-nvfp4-evalscope-gsm8k-amd.yaml
+@@ -0,0 +1,71 @@
++api_version: ci.tokenspeed.io/v1
++name: eval-minimax-m3.1-mxfp8-nvfp4-gsm8k-amd
++type: eval
++workflow_stage: model-test
++# Keep the full TP4/TP8 evaluation off pull-request CI.
++triggers:
+```
+
+### PR #4898 - ci(amd): run the MiniMax-M3.1 GSM8K eval at TP4 only and drop its perf gate
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4898
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `test/ci/eval/minimax-m3.1-mxfp8-nvfp4-evalscope-gsm8k-amd.yaml`; associated commits `b439b237ea92`
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +16/-148, 215 patch lines available.
+
+- `test/ci/eval/minimax-m3.1-mxfp8-nvfp4-evalscope-gsm8k-amd.yaml` modified +3/-9 (12 lines); hunks: -2,7 +2,7 @@ api_version: ci.tokenspeed.io/v1; -12,12 +12,6 @@ model_sources:
+
+```diff
+diff -- test/ci/eval/minimax-m3.1-mxfp8-nvfp4-evalscope-gsm8k-amd.yaml
+@@ -2,7 +2,7 @@ api_version: ci.tokenspeed.io/v1
+-# Keep the full TP4/TP8 evaluation off pull-request CI.
++# Keep the full TP4 evaluation off pull-request CI.
+@@ -12,12 +12,6 @@ model_sources:
+-    - amd-mi350-8gpu
+-  env:
+-    amd-mi350-4gpu:
+```
 
 ## Gap-Closure Notes
 

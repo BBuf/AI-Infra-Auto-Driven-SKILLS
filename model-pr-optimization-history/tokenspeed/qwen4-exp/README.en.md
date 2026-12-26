@@ -11,7 +11,7 @@
 | `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen4_exp.py` | [#1257](https://github.com/lightseekorg/tokenspeed/pull/1257), [#1278](https://github.com/lightseekorg/tokenspeed/pull/1278), [#1416](https://github.com/lightseekorg/tokenspeed/pull/1416), [#1797](https://github.com/lightseekorg/tokenspeed/pull/1797), [#2726](https://github.com/lightseekorg/tokenspeed/pull/2726), [#3389](https://github.com/lightseekorg/tokenspeed/pull/3389), [#3564](https://github.com/lightseekorg/tokenspeed/pull/3564), [#4147](https://github.com/lightseekorg/tokenspeed/pull/4147) |
 | `python/tokenspeed/runtime/layers/qwen4_exp_ple.py` | [#1361](https://github.com/lightseekorg/tokenspeed/pull/1361), [#1362](https://github.com/lightseekorg/tokenspeed/pull/1362), [#1416](https://github.com/lightseekorg/tokenspeed/pull/1416), [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3176](https://github.com/lightseekorg/tokenspeed/pull/3176), [#3575](https://github.com/lightseekorg/tokenspeed/pull/3575), [#3656](https://github.com/lightseekorg/tokenspeed/pull/3656) |
 | `python/tokenspeed/runtime/models/qwen4_exp.py` | [#1257](https://github.com/lightseekorg/tokenspeed/pull/1257), [#1361](https://github.com/lightseekorg/tokenspeed/pull/1361), [#1362](https://github.com/lightseekorg/tokenspeed/pull/1362), [#1416](https://github.com/lightseekorg/tokenspeed/pull/1416), [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3004](https://github.com/lightseekorg/tokenspeed/pull/3004), [#3208](https://github.com/lightseekorg/tokenspeed/pull/3208), [#3575](https://github.com/lightseekorg/tokenspeed/pull/3575), [#3656](https://github.com/lightseekorg/tokenspeed/pull/3656), [#4147](https://github.com/lightseekorg/tokenspeed/pull/4147), [#4244](https://github.com/lightseekorg/tokenspeed/pull/4244), [#4315](https://github.com/lightseekorg/tokenspeed/pull/4315) |
-| `python/tokenspeed/runtime/models/qwen4_exp_monokernel.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4315](https://github.com/lightseekorg/tokenspeed/pull/4315) |
+| `python/tokenspeed/runtime/models/qwen4_exp_monokernel.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221), [#4315](https://github.com/lightseekorg/tokenspeed/pull/4315) |
 | `python/tokenspeed/runtime/models/qwen4_exp_nextn.py` | [#1257](https://github.com/lightseekorg/tokenspeed/pull/1257), [#1416](https://github.com/lightseekorg/tokenspeed/pull/1416), [#2223](https://github.com/lightseekorg/tokenspeed/pull/2223), [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3001](https://github.com/lightseekorg/tokenspeed/pull/3001), [#3009](https://github.com/lightseekorg/tokenspeed/pull/3009), [#3208](https://github.com/lightseekorg/tokenspeed/pull/3208), [#3437](https://github.com/lightseekorg/tokenspeed/pull/3437), [#3575](https://github.com/lightseekorg/tokenspeed/pull/3575) |
 | `test/runtime/execution/test_qwen4_exp_prefill_graph.py` | [#1783](https://github.com/lightseekorg/tokenspeed/pull/1783), [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662) |
 | `test/runtime/models/test_qwen4_exp_draft_quantization.py` | [#4193](https://github.com/lightseekorg/tokenspeed/pull/4193) |
@@ -19,43 +19,44 @@
 | `test/runtime/test_qwen4_exp_aux_capture.py` | [#4315](https://github.com/lightseekorg/tokenspeed/pull/4315) |
 | `test/runtime/test_qwen4_exp_cache_without_gdn.py` | [#1416](https://github.com/lightseekorg/tokenspeed/pull/1416), [#3389](https://github.com/lightseekorg/tokenspeed/pull/3389), [#3564](https://github.com/lightseekorg/tokenspeed/pull/3564) |
 | `test/runtime/test_qwen4_exp_fp4_kv.py` | [#4147](https://github.com/lightseekorg/tokenspeed/pull/4147) |
+| `test/runtime/test_qwen4_exp_monokernel_prepare.py` | [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
 | `test/runtime/test_qwen4_exp_monokernel_seam.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4315](https://github.com/lightseekorg/tokenspeed/pull/4315) |
 | `test/runtime/test_qwen4_exp_ple_backend.py` | [#1416](https://github.com/lightseekorg/tokenspeed/pull/1416), [#1797](https://github.com/lightseekorg/tokenspeed/pull/1797) |
 | `test/runtime/test_qwen4_exp_ple_prefetch_timing.py` | [#1362](https://github.com/lightseekorg/tokenspeed/pull/1362), [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/README.md` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/README.md` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/__init__.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/dims.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/gdn.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/hc.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/layer.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/moe.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/moe_bf16.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/out_proj.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/ple.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/qsa.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/weights.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957) |
-| `tokenspeed-kernel/benchmarks/amd/gfx950/qwen4_exp/monokernel/layer_bench.py` | [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/dims.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/gdn.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/hc.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/layer.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/moe.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/moe_bf16.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/out_proj.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/ple.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/qsa.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/weights.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/qwen4_exp/monokernel/layer_bench.py` | [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
 | `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/qwen4_exp/__init__.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662) |
-| `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/qwen4_exp/monokernel/README.md` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662) |
-| `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/qwen4_exp/monokernel/__init__.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904) |
-| `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/qwen4_exp/monokernel/gluon.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904) |
+| `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/qwen4_exp/monokernel/README.md` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/qwen4_exp/monokernel/__init__.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/qwen4_exp/monokernel/gluon.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
 | `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/qwen4_exp/monokernel/triton.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/qwen4_exp_reference.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_qwen4_exp_gdn_gfx950.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_qwen4_exp_hc_gfx950.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_qwen4_exp_layer_gfx950.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3144](https://github.com/lightseekorg/tokenspeed/pull/3144), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_qwen4_exp_moe_bf16_gfx950.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_qwen4_exp_moe_gfx950.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_qwen4_exp_qsa_gfx950.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/qwen4_exp_reference.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_qwen4_exp_gdn_gfx950.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_qwen4_exp_hc_gfx950.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_qwen4_exp_layer_gfx950.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3144](https://github.com/lightseekorg/tokenspeed/pull/3144), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_qwen4_exp_moe_bf16_gfx950.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_qwen4_exp_moe_gfx950.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_qwen4_exp_qsa_gfx950.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3957](https://github.com/lightseekorg/tokenspeed/pull/3957), [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) |
 | `tokenspeed-kernel/test/ops/model/qwen4_exp/monokernel/test_qwen4_exp_mtp_fuse_inputs.py` | [#2662](https://github.com/lightseekorg/tokenspeed/pull/2662), [#3904](https://github.com/lightseekorg/tokenspeed/pull/3904) |
 | `tokenspeed-kernel/test/ops/test_qwen4_exp_qsa.py` | [#1257](https://github.com/lightseekorg/tokenspeed/pull/1257), [#1416](https://github.com/lightseekorg/tokenspeed/pull/1416) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c) on 2026-12-12
-- Git-traced PRs: 29
+- Git timeline checked through [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc) on 2026-12-26
+- Git-traced PRs: 30
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 29
+- Total PRs in this document: 30
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -92,6 +93,7 @@
 | 2026-12-04 | [#4193](https://github.com/lightseekorg/tokenspeed/pull/4193) | merged | perf(qwen4): serve Qwen4-35B-A3B on gfx950 with existing kernels | `test/runtime/models/test_qwen4_exp_draft_quantization.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/README.md`, `python/tokenspeed/runtime/utils/server_args.py` |
 | 2026-12-06 | [#4244](https://github.com/lightseekorg/tokenspeed/pull/4244) | merged | perf(kernel): fuse Qwen4-Exp gated residual mixing in prefill | `python/tokenspeed/runtime/models/qwen4_exp.py` |
 | 2026-12-10 | [#4315](https://github.com/lightseekorg/tokenspeed/pull/4315) | merged | feat(spec): support DFlash2 drafts for Qwen4-35B-A3B | `python/tokenspeed/runtime/models/qwen4_exp.py`, `python/tokenspeed/runtime/models/qwen4_exp_monokernel.py`, `test/runtime/test_qwen4_exp_aux_capture.py` |
+| 2026-12-14 | [#4221](https://github.com/lightseekorg/tokenspeed/pull/4221) | merged | feat(kernel): serve Qwen4-35B-A3B in the gfx950 Qwen4-Exp decode monokernels | `python/tokenspeed/runtime/models/qwen4_exp_monokernel.py`, `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_qwen4_exp_layer_gfx950.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/qsa.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1207,6 +1209,43 @@ diff -- test/runtime/test_qwen4_exp_aux_capture.py
   - runtime: `python/tokenspeed/runtime/models/qwen4_exp.py` modified +78/-4; `python/tokenspeed/runtime/models/qwen4_exp_monokernel.py` modified +17/-0
   - tests: `test/runtime/test_qwen4_exp_aux_capture.py` added +442/-0; `test/runtime/test_qwen4_exp_monokernel_seam.py` modified +66/-1
 - Risk and verification: The selected diff files include tests in `test/runtime/test_qwen4_exp_aux_capture.py`, `test/runtime/test_qwen4_exp_monokernel_seam.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4221 - feat(kernel): serve Qwen4-35B-A3B in the gfx950 Qwen4-Exp decode monokernels
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4221
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/qwen4_exp_monokernel.py`, `test/runtime/test_qwen4_exp_monokernel_prepare.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/README.md`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/dims.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/gdn.py` and 24 files; associated commits `eb0ac4dd9a77`
+- Generated inventory (not a manual audit): GitHub files API, 25 files, +3837/-1336, 8725 patch lines available.
+
+- `python/tokenspeed/runtime/models/qwen4_exp_monokernel.py` modified +8/-0 (8 lines); hunks: -302,6 +302,7 @@ def _moe_tensors(mlp) -> tuple[dict, bool]:; -597,6 +598,13 @@ def prepare_monokernel(self, final_mixer: torch.nn.Module |...; symbols: _moe_tensors, prepare_monokernel
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_qwen4_exp_layer_gfx950.py` modified +737/-241 (978 lines); hunks: -18,19 +18,23; -50,13 +54,35; symbols: _cases, _bf16_weight, _same, _Mixer
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/qsa.py` modified +347/-227 (574 lines); hunks: -28,13 +28,18; -47,22 +52,25; symbols: regions, prologue_tasks, score_groups, stages
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/moe.py` modified +358/-136 (494 lines); hunks: -20,32 +20,39; -64,24 +71,33; symbols: regions, expert_parts, shared_blocks, up_tasks
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/dims.py` modified +409/-4 (413 lines); hunks: -18,15 +18,420; symbols: _pow2, Dims, width, groups
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_qwen4_exp_qsa_gfx950.py` modified +281/-73 (354 lines); hunks: -18,28 +18,32; -57,13 +61,23; symbols: _score_pages, _select, _qsa_kernel, test_qsa_stages_match_tokenspeed_math
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/layer.py` modified +202/-87 (289 lines); hunks: -18,20 +18,22; -58,6 +60,7; symbols: _mix_base, _up_base, _tail, _regions
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/hc.py` modified +135/-90 (225 lines); hunks: -34,23 +34,30; -70,40 +77,29; symbols: regions, stages
+
+```diff
+diff -- python/tokenspeed/runtime/models/qwen4_exp_monokernel.py
+@@ -302,6 +302,7 @@ def _moe_tensors(mlp) -> tuple[dict, bool]:
++        "top_k": mlp.topk.topk_config.top_k,
+@@ -597,6 +598,13 @@ def prepare_monokernel(self, final_mixer: torch.nn.Module | None) -> None:
++            # The indexer's selection: blocks of compress_ratio tokens, the
++            # top block_topk of them.
++            "index_compress": indexer.compress_ratio,
++            "index_topk_blocks": indexer.block_topk,
+diff -- tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_qwen4_exp_layer_gfx950.py
+@@ -18,19 +18,23 @@
+-"""A whole Qwen3.8-Flash-Next Gated DeltaNet layer as one monokernel launch."""
++"""Whole Qwen4-Exp layers as one monokernel launch each, at the
++Qwen3.8-Flash-Next and Qwen4-35B-A3B dimensions."""
++import dataclasses
++import utils
++import qwen4_exp_reference as qref  # noqa: E402
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/qsa.py
+@@ -28,13 +28,18 @@
+```
 
 ## Gap-Closure Notes
 

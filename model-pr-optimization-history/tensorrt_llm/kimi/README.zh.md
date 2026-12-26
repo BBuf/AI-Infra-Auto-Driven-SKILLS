@@ -50,8 +50,8 @@ diff 审计卡。
 | `cpp/tensorrt_llm/kernels/kimiK3AttnRes/attnResFwdPersistentFused.cu` | [#19182](https://github.com/NVIDIA/TensorRT-LLM/pull/19182), [#19829](https://github.com/NVIDIA/TensorRT-LLM/pull/19829), [#21011](https://github.com/NVIDIA/TensorRT-LLM/pull/21011), [#21399](https://github.com/NVIDIA/TensorRT-LLM/pull/21399) |
 | `cpp/tensorrt_llm/kernels/kimiK3AttnRes/attnResFwdPersistentFused.h` | [#19182](https://github.com/NVIDIA/TensorRT-LLM/pull/19182), [#21011](https://github.com/NVIDIA/TensorRT-LLM/pull/21011), [#21399](https://github.com/NVIDIA/TensorRT-LLM/pull/21399) |
 | `docs/source/deployment-guide/deployment-guide-for-kimi-k2-thinking-on-trtllm.md` | [#9711](https://github.com/NVIDIA/TensorRT-LLM/pull/9711), [#11645](https://github.com/NVIDIA/TensorRT-LLM/pull/11645) |
-| `docs/source/deployment-guide/deployment-guide-for-kimi-k3-on-trtllm.md` | [#17050](https://github.com/NVIDIA/TensorRT-LLM/pull/17050), [#17327](https://github.com/NVIDIA/TensorRT-LLM/pull/17327), [#17333](https://github.com/NVIDIA/TensorRT-LLM/pull/17333), [#17845](https://github.com/NVIDIA/TensorRT-LLM/pull/17845), [#18164](https://github.com/NVIDIA/TensorRT-LLM/pull/18164), [#19179](https://github.com/NVIDIA/TensorRT-LLM/pull/19179), [#19191](https://github.com/NVIDIA/TensorRT-LLM/pull/19191), [#20888](https://github.com/NVIDIA/TensorRT-LLM/pull/20888), [#21391](https://github.com/NVIDIA/TensorRT-LLM/pull/21391), [#21489](https://github.com/NVIDIA/TensorRT-LLM/pull/21489), [#21959](https://github.com/NVIDIA/TensorRT-LLM/pull/21959) |
-| `docs/source/deployment-guide/deployment-guide-for-kimi-k3.1-pro-on-trtllm.md` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660), [#23237](https://github.com/NVIDIA/TensorRT-LLM/pull/23237), [#23751](https://github.com/NVIDIA/TensorRT-LLM/pull/23751) |
+| `docs/source/deployment-guide/deployment-guide-for-kimi-k3-on-trtllm.md` | [#17050](https://github.com/NVIDIA/TensorRT-LLM/pull/17050), [#17327](https://github.com/NVIDIA/TensorRT-LLM/pull/17327), [#17333](https://github.com/NVIDIA/TensorRT-LLM/pull/17333), [#17845](https://github.com/NVIDIA/TensorRT-LLM/pull/17845), [#18164](https://github.com/NVIDIA/TensorRT-LLM/pull/18164), [#19179](https://github.com/NVIDIA/TensorRT-LLM/pull/19179), [#19191](https://github.com/NVIDIA/TensorRT-LLM/pull/19191), [#20888](https://github.com/NVIDIA/TensorRT-LLM/pull/20888), [#21391](https://github.com/NVIDIA/TensorRT-LLM/pull/21391), [#21489](https://github.com/NVIDIA/TensorRT-LLM/pull/21489), [#21959](https://github.com/NVIDIA/TensorRT-LLM/pull/21959), [#23781](https://github.com/NVIDIA/TensorRT-LLM/pull/23781) |
+| `docs/source/deployment-guide/deployment-guide-for-kimi-k3.1-pro-on-trtllm.md` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660), [#23237](https://github.com/NVIDIA/TensorRT-LLM/pull/23237), [#23751](https://github.com/NVIDIA/TensorRT-LLM/pull/23751), [#23781](https://github.com/NVIDIA/TensorRT-LLM/pull/23781), [#24181](https://github.com/NVIDIA/TensorRT-LLM/pull/24181) |
 | `examples/configs/curated/kimi-k2-thinking.yaml` | [#11645](https://github.com/NVIDIA/TensorRT-LLM/pull/11645) |
 | `examples/configs/curated/kimi-k3.1-pro-dep16-dflash2.yaml` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
 | `examples/kimi_k3/README.md` | [#17050](https://github.com/NVIDIA/TensorRT-LLM/pull/17050), [#17327](https://github.com/NVIDIA/TensorRT-LLM/pull/17327), [#17333](https://github.com/NVIDIA/TensorRT-LLM/pull/17333), [#17334](https://github.com/NVIDIA/TensorRT-LLM/pull/17334), [#17455](https://github.com/NVIDIA/TensorRT-LLM/pull/17455), [#17456](https://github.com/NVIDIA/TensorRT-LLM/pull/17456), [#17939](https://github.com/NVIDIA/TensorRT-LLM/pull/17939), [#18164](https://github.com/NVIDIA/TensorRT-LLM/pull/18164), [#19784](https://github.com/NVIDIA/TensorRT-LLM/pull/19784), [#22400](https://github.com/NVIDIA/TensorRT-LLM/pull/22400) |
@@ -93,7 +93,7 @@ diff 审计卡。
 | `tensorrt_llm/_torch/attention/kernels/blackwell/kimi_k3_kda/kda_mtp_decode_2cta.py` | [#20941](https://github.com/NVIDIA/TensorRT-LLM/pull/20941) |
 | `tensorrt_llm/_torch/attention/kernels/blackwell/kimi_k3_kda/kda_mtp_decode_v2.py` | [#20941](https://github.com/NVIDIA/TensorRT-LLM/pull/20941) |
 | `tensorrt_llm/_torch/configs/kimi_k3.py` | [#17050](https://github.com/NVIDIA/TensorRT-LLM/pull/17050) |
-| `tensorrt_llm/_torch/configs/kimi_k31.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
+| `tensorrt_llm/_torch/configs/kimi_k31.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660), [#23623](https://github.com/NVIDIA/TensorRT-LLM/pull/23623) |
 | `tensorrt_llm/_torch/configs/kimi_linear.py` | [#17269](https://github.com/NVIDIA/TensorRT-LLM/pull/17269) |
 | `tensorrt_llm/_torch/custom_ops/cute_dsl_kimi_k3_custom_ops.py` | [#17225](https://github.com/NVIDIA/TensorRT-LLM/pull/17225), [#19885](https://github.com/NVIDIA/TensorRT-LLM/pull/19885), [#19988](https://github.com/NVIDIA/TensorRT-LLM/pull/19988), [#20888](https://github.com/NVIDIA/TensorRT-LLM/pull/20888), [#20941](https://github.com/NVIDIA/TensorRT-LLM/pull/20941) |
 | `tensorrt_llm/_torch/custom_ops/cute_dsl_kimi_k3_kda_mtp_commit.py` | 未匹配到收录的 PR |
@@ -102,36 +102,36 @@ diff 审计卡。
 | `tensorrt_llm/_torch/kernels/blackwell/kimi_k3_attn_res.py` | [#21399](https://github.com/NVIDIA/TensorRT-LLM/pull/21399) |
 | `tensorrt_llm/_torch/kimi_k3_cache_policy.py` | [#20888](https://github.com/NVIDIA/TensorRT-LLM/pull/20888) |
 | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/__init__.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
-| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/config.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
-| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/input_processor.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660), [#23084](https://github.com/NVIDIA/TensorRT-LLM/pull/23084) |
+| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/config.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660), [#23807](https://github.com/NVIDIA/TensorRT-LLM/pull/23807) |
+| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/input_processor.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660), [#23084](https://github.com/NVIDIA/TensorRT-LLM/pull/23084), [#23807](https://github.com/NVIDIA/TensorRT-LLM/pull/23807) |
 | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/__init__.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
 | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/activation/__init__.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
 | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/activation/sigmoid_gate_mul.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
 | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/activation/situ_and_mul.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
+| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/activation/situ_and_mul_mxfp8.py` | [#23807](https://github.com/NVIDIA/TensorRT-LLM/pull/23807) |
 | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/__init__.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
-| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/dsa_fp8_decode_prologue.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
+| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/_tvm_ffi_build.py` | [#23807](https://github.com/NVIDIA/TensorRT-LLM/pull/23807) |
+| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/decode_copy_prologue.py` | [#23807](https://github.com/NVIDIA/TensorRT-LLM/pull/23807) |
+| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/decode_offsets.py` | [#23807](https://github.com/NVIDIA/TensorRT-LLM/pull/23807) |
+| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/dep_mla_ctx_q_fp8.py` | [#23807](https://github.com/NVIDIA/TensorRT-LLM/pull/23807) |
+| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/dsa_fp4_decode_prologue.py` | [#23807](https://github.com/NVIDIA/TensorRT-LLM/pull/23807) |
+| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/dsa_fp8_decode_prologue.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660), [#23807](https://github.com/NVIDIA/TensorRT-LLM/pull/23807) |
 | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/dsa_index_key_norm.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
 | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/dsa_key_shard.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
-| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/dsa_key_shard_prune.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
-| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/dsa_topk_order_remap.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
-| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/gather_k_cache_paged.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
-| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/gvr_topk_decode.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
-| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/gvr_topk_decode_clus.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
-| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/gvr_topk_decode_host.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
-| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/gvr_topk_decode_reg.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
-| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/gvr_topk_decode_regclus.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
-| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/paged_mqa_schedule.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
-| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/rubin_dsa_kernels.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660) |
-| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/rubin_dsa_key_shard.py` | [#23611](https://github.com/NVIDIA/TensorRT-LLM/pull/23611) |
-| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/rubin_fp8_paged_mqa_logits.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660), [#23209](https://github.com/NVIDIA/TensorRT-LLM/pull/23209) |
-| ... | 1590 more files omitted from table; all were used for git tracing. |
+| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/dsa_key_shard_prune.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660), [#23807](https://github.com/NVIDIA/TensorRT-LLM/pull/23807) |
+| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/dsa_topk_order_remap.py` | [#22660](https://github.com/NVIDIA/TensorRT-LLM/pull/22660), [#23807](https://github.com/NVIDIA/TensorRT-LLM/pull/23807) |
+| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/dsa_topk_sorted_remap.py` | [#23807](https://github.com/NVIDIA/TensorRT-LLM/pull/23807) |
+| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/early_fp8_score_on_key_shard.py` | [#23807](https://github.com/NVIDIA/TensorRT-LLM/pull/23807) |
+| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/fp4_paged_mqa_logits.py` | [#23807](https://github.com/NVIDIA/TensorRT-LLM/pull/23807) |
+| `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/fp8_indexer_slot_mapping.py` | [#23807](https://github.com/NVIDIA/TensorRT-LLM/pull/23807) |
+| ... | 1822 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
-- git 追溯 PR 数: 136
-- 原文档显式引用补充 PR 数: 8
-- 当前文档总 PR 数: 144
+- Git 时间线核对至 [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f)（2026-12-26）
+- git 追溯 PR 数: 143
+- 原文档显式引用补充 PR 数: 13
+- 当前文档总 PR 数: 156
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -283,6 +283,18 @@ diff 审计卡。
 | 2026-12-10 | [#23237](https://github.com/NVIDIA/TensorRT-LLM/pull/23237) | merged | [TRTLLM-18406][feat] Support dspark for Kimi K3.1 Pro | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/ops/spec/dspark_drafter.py`, `tests/unittest/_torch/modeling_v2/models/kimi_k31/test_modeling_v2_routing.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/ops/attention/dspark_window.py` |
 | 2026-12-11 | [#23751](https://github.com/NVIDIA/TensorRT-LLM/pull/23751) | merged | [None][feat] Support new TP layouts for K3.1 | `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_10x__default/test_modeling_v2_modeling_dspark_helix_layout.py`, `tests/unittest/_torch/modeling_v2/models/kimi_k31/test_modeling_v2_routing.py`, `tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/attention/test_modeling_v2_dspark_window.py` |
 | 2026-12-12 | [#22100](https://github.com/NVIDIA/TensorRT-LLM/pull/22100) | merged | [None][feat] Adaptive EPLB: replicate hot experts and re-route tokens while decoding, with DSv4 + Kimi K3.1 on MegaMoE | `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/test_modeling_v2_adaptive_eplb_bridge.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/adaptive_eplb.py`, `tests/unittest/_torch/modeling_v2/models/kimi_k31/test_modeling_v2_routing.py` |
+| 2026-12-13 | [#21265](https://github.com/NVIDIA/TensorRT-LLM/pull/21265) | merged | [None][perf] Kimi K3: start shared expert at MoE A2A dispatch for small batches | `tensorrt_llm/_torch/models/modeling_kimi_linear.py` |
+| 2026-12-14 | [#23843](https://github.com/NVIDIA/TensorRT-LLM/pull/23843) | merged | [https://nvbugs/7169034][fix] Test the Kimi K3.1 KDA metadata against values worked out from the batch | `tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/ssm/test_modeling_v2_kda_metadata.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/ops/ssm/kda_metadata.py` |
+| 2026-12-14 | [#23855](https://github.com/NVIDIA/TensorRT-LLM/pull/23855) | merged | [#23712][perf] Kimi K3.1: map adaptive slots across 1..2048 rows in Rubin routing and prime adaptive variants | `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/ops/moe/test_modeling_v2_rubin_route_topk_out.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/moe/rubin_route_tail.py`, `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/test_modeling_v2_adaptive_eplb_bridge.py` |
+| 2026-12-15 | [#23623](https://github.com/NVIDIA/TensorRT-LLM/pull/23623) | merged | [None][feat] Handle Kimi K3.1 recurrent state and snapshots | `tensorrt_llm/_torch/configs/kimi_k31.py`, `tests/unittest/_torch/modules/kimi_kda/test_kda_midchunk_snapshots.py`, `tensorrt_llm/_torch/modules/kimi_kda/midchunk_snapshots.py` |
+| 2026-12-15 | [#23831](https://github.com/NVIDIA/TensorRT-LLM/pull/23831) | merged | [TRTLLM-18361][fix] Kimi K3.1: size the Helix drafter context store by the ledger block | `tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/ssm/test_modeling_v2_unified_draft_cache.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/ops/spec/unified_draft_cache_worker.py` |
+| 2026-12-16 | [#23807](https://github.com/NVIDIA/TensorRT-LLM/pull/23807) | merged | [TRTLLM-17818][perf] Massive merge back of Kimi K3.1 Pro GB300 MXFP4 + NVFP4 perf optimizations | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__dep/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/dsa_key_shard_prune.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/gemm/mxfp8_lowm_gemm.py` |
+| 2026-12-17 | [#24207](https://github.com/NVIDIA/TensorRT-LLM/pull/24207) | merged | [https://nvbugs/7259053][fix] Restrict Kimi K3.1 SM103 attention unit tests to on_sm(103) | `tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/attention/test_modeling_v2_guarded_paged_topk.py`, `tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/attention/test_modeling_v2_index_front.py` |
+| 2026-12-18 | [#24204](https://github.com/NVIDIA/TensorRT-LLM/pull/24204) | merged | [TRTLLM-18410][refactor] Share CuTe DSL MoE experts between Modeling V1 and Kimi K3 | `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/ops/moe/k3r_experts.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/common/weights.py`, `tests/unittest/_torch/modeling_v2/models/kimi_k3_vl/ops/moe/test_k3r_weight_binding.py` |
+| 2026-12-18 | [#23781](https://github.com/NVIDIA/TensorRT-LLM/pull/23781) | merged | [None][feat] Improve Kimi streaming whitespace flush and strict tool defaults | `tensorrt_llm/serve/tool_parser/kimi_k3_tool_parser.py`, `tests/unittest/llmapi/apps/test_kimi_serve_extensions.py`, `tensorrt_llm/serve/extensions/kimi_k31.py` |
+| 2026-12-18 | [#24308](https://github.com/NVIDIA/TensorRT-LLM/pull/24308) | merged | [https://nvbugs/7264364][fix] Avoid optional None defaults in Rubin K3 routing CuTe DSL launches | `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/ops/moe/test_modeling_v2_rubin_route_topk_out.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/moe/rubin_route_tail.py` |
+| 2026-12-24 | [#23638](https://github.com/NVIDIA/TensorRT-LLM/pull/23638) | merged | [None][refactor] Migrate Kimi K3 ULL target to device_copy.CopyPlan and clean up FP4 MLA tests/scratch | `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/ops/common/k3_ull_runtime.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/kernels/k3r_step/copy_plan_prologue.py`, `tests/unittest/_torch/modeling_v2/models/kimi_k3_vl/kimi_k3_nvfp4__sm_107__helix16_moetp16ep1/test_k3_ull_copy_plan_cuda.py` |
+| 2026-12-25 | [#24181](https://github.com/NVIDIA/TensorRT-LLM/pull/24181) | merged | [TRTLLM-17818][feat] Kimi K3.1: tuned GB300 MXFP4 Helix decode target (helix8) | `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__helix8/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__helix8/weights.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__helix8/ops/moe/moe_front.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -5105,6 +5117,391 @@ diff -- tests/unittest/_torch/modeling_v2/models/kimi_k31/test_modeling_v2_routi
   - tests: `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/test_modeling_v2_adaptive_eplb_bridge.py` added +906/-0; `tests/unittest/_torch/modeling_v2/models/kimi_k31/test_modeling_v2_routing.py` modified +402/-9; `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__tep8/test_modeling_v2_weights_modelopt.py` modified +242/-0; `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/test_modeling_v2_route_slot_map_equivalence.py` added +145/-0
   - runtime: `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/adaptive_eplb.py` added +523/-0; `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/kernels/moe/rubin_route_slots.py` added +246/-0; `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/modeling.py` modified +120/-18; `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/routing.py` modified +115/-10
 - 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/test_modeling_v2_adaptive_eplb_bridge.py`, `tests/unittest/_torch/modeling_v2/models/kimi_k31/test_modeling_v2_routing.py`, `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__tep8/test_modeling_v2_weights_modelopt.py`, `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/test_modeling_v2_route_slot_map_equivalence.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #21265 - [None][perf] Kimi K3: start shared expert at MoE A2A dispatch for small batches
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/21265
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_kimi_linear.py`；关联提交 `4d763fe07e73`
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+340/-1，可读补丁 517 行。
+
+- `tensorrt_llm/_torch/models/modeling_kimi_linear.py` modified +56/-0 (56 lines); hunks: -481,6 +481,39 @@ def _read_fused_attn_res_max_tokens() -> int:; -1208,6 +1241,7 @@ def __init__(; symbols: _read_fused_attn_res_max_tokens, _read_shared_expert_at_dispatch_max_tokens, _AttnResKernel, __init__
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_kimi_linear.py
+@@ -481,6 +481,39 @@ def _read_fused_attn_res_max_tokens() -> int:
++KIMI_K3_SHARED_EXPERT_AT_DISPATCH_MAX_TOKENS_ENV = "KIMI_K3_SHARED_EXPERT_AT_DISPATCH_MAX_TOKENS"
++"""Largest token count, over all ranks when ``all_rank_num_tokens`` is given,
++at which the shared expert is held back until the routed MoE issues its
++expert-parallel dispatch, so its GEMMs fill the low-occupancy dispatch/routing
++window instead of contending with the router and latent-down GEMMs. Above it
++(default 32) the shared expert starts right after the router as before,
+```
+
+### PR #23843 - [https://nvbugs/7169034][fix] Test the Kimi K3.1 KDA metadata against values worked out from the batch
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23843
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/ops/ssm/kda_metadata.py`, `tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/ssm/test_modeling_v2_kda_metadata.py`；关联提交 `f5da3c7288fb`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+96/-55，可读补丁 199 行。
+
+- `tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/ssm/test_modeling_v2_kda_metadata.py` modified +91/-52 (143 lines); hunks: -2,11 +2,12; -41,7 +42,9 @@ def get_state_indices(self, request_ids: list[int], is_padding...; symbols: get_state_indices, _make_mixed_batch, _assert_same_tensor
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/ops/ssm/kda_metadata.py` modified +5/-2 (7 lines); hunks: -3,8 +3,11; symbols: the, a
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/ssm/test_modeling_v2_kda_metadata.py
+@@ -2,11 +2,12 @@
+-An equivalence check against the engine's Kimi K3 Mamba metadata on random mixed batches: the same fields, buffers
+-and 16-byte aligned generation state indices.
++On random mixed batches, the fields the K3.1 targets read hold the values worked out from the batch, and the
++generation state indices are 16-byte aligned.
++from itertools import accumulate
+@@ -41,7 +42,9 @@ def get_state_indices(self, request_ids: list[int], is_padding: list[bool]) -> t
+diff -- tensorrt_llm/_torch/modeling_v2/models/kimi_k31/ops/ssm/kda_metadata.py
+@@ -3,8 +3,11 @@
+-the targets' KDA operations read ``kda_seq_order``, ``kda_cu_chunks``, ``kda_max_seqlen``,
+-``generation_state_indices`` and ``generation_replay_state_indices``.
++the targets read ``state_indices``, ``has_initial_states``, ``query_start_loc``, ``query_start_loc_long``,
++``kda_seq_order``, ``kda_cu_chunks``, ``kda_max_seqlen`` and ``generation_state_indices``.
++This is the family's copy of the engine's ``KimiK3MambaMetadata`` without the KDA MTP replay slot pairs, because the
++targets run their own KDA verify.
+```
+
+### PR #23855 - [#23712][perf] Kimi K3.1: map adaptive slots across 1..2048 rows in Rubin routing and prime adaptive variants
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23855
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/moe/rubin_route_tail.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/adaptive_eplb.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/kernels/moe/rubin_megamoe.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/ops/moe/rubin_route_topk_out.py`, `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/ops/moe/test_modeling_v2_rubin_route_topk_out.py` 等 7 个文件；关联提交 `630d88d25469`
+- 自动提取（不是人工审计）: GitHub files API，15 个文件，+1298/-634，可读补丁 2619 行。
+
+- `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/ops/moe/test_modeling_v2_rubin_route_topk_out.py` modified +201/-79 (280 lines); hunks: -1,17 +1,25; -24,10 +32,57; symbols: _aligned, _outputs, _route_table, _slot_map
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/moe/rubin_route_tail.py` modified +205/-19 (224 lines); hunks: -35,6 +35,7; -45,6 +46,10; symbols: _bit, K3RouteTailKernel, __init__
+- `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/test_modeling_v2_adaptive_eplb_bridge.py` modified +153/-24 (177 lines); hunks: -107,6 +107,7 @@ def _bridge(_register_names=False, **extra):; -120,7 +121,6 @@ def _bridge(_register_names=False, **extra):; symbols: _bridge, test_a_launch_in_its_bucket_gets_expert_ids_and_the_route_or_mapped_slots, _SlotHandle, __init__
+- `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/test_modeling_v2_route_slot_map_equivalence.py` modified +86/-45 (131 lines); hunks: -1,19 +1,24; -27,14 +32,32; symbols: _tail_defs, _module, modules, _table
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/kernels/moe/rubin_megamoe.py` modified +78/-32 (110 lines); hunks: -2,10 +2,10; -42,7 +42,7; symbols: _launch, _prime_adaptive_kwargs, _prime, bucket_for
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/ops/moe/rubin_route_topk_out.py` modified +51/-22 (73 lines); hunks: -10,13 +10,13; -33,7 +33,9 @@ class RubinRouteTopkOut(OpWrapper):; symbols: RubinRouteTopkOut, __call__, reference
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/adaptive_eplb.py` modified +13/-17 (30 lines); hunks: -11,9 +11,11; -50,6 +52,7; symbols: router_kwargs, RouteSlotMap, route_slot_map
+- `tests/unittest/_torch/moe/test_megamoe_adaptive_eplb.py` modified +188/-0 (188 lines); hunks: -483,3 +483,191 @@ def route_quant(*args, staged=None, slot_of_expert=None, *...; symbols: route_quant, test_prime_ladder_warms_adaptive_router_buckets_with_zero_rows_and_distinct_key, make_backend, acquire_buffers
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/ops/moe/test_modeling_v2_rubin_route_topk_out.py
+@@ -1,17 +1,25 @@
+-"""The rubin_route_topk_out entry: a sample of its cells writes noaux_tc_op's bits into the caller's rows on
+-SM107, and nothing past them."""
++"""The rubin_route_topk_out entry: its cells write noaux_tc_op's bits (or adaptive EPLB slot ids)
++into the caller's rows across 1..2048 tokens on SM107, and nothing past them."""
++import inspect
++from types import SimpleNamespace
+diff -- tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/moe/rubin_route_tail.py
+@@ -35,6 +35,7 @@
++from typing import Any, Optional
+@@ -45,6 +46,10 @@
++from tensorrt_llm._torch.moe.kernels.cutedsl_megamoe.communication.nvlink_domain.adaptive_route import (
++    AdaptiveRouteMixin,
++)
+@@ -590,7 +595,7 @@ def _bit(n, *, loc=None, ip=None):
+diff -- tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/test_modeling_v2_adaptive_eplb_bridge.py
+@@ -107,6 +107,7 @@ def _bridge(_register_names=False, **extra):
+```
+
+### PR #23623 - [None][feat] Handle Kimi K3.1 recurrent state and snapshots
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23623
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/configs/kimi_k31.py`, `tensorrt_llm/_torch/modules/kimi_kda/cache_manager.py`, `tensorrt_llm/_torch/modules/kimi_kda/midchunk_snapshots.py`, `tensorrt_llm/_torch/modules/kimi_kda/replay_region.py`, `tests/unittest/_torch/modules/kimi_kda/test_kda_cache_budget.py` 等 6 个文件；关联提交 `524d6b4e62cc`
+- 自动提取（不是人工审计）: GitHub files API，9 个文件，+896/-20，可读补丁 1013 行。
+
+- `tensorrt_llm/_torch/configs/kimi_k31.py` modified +102/-8 (110 lines); hunks: -1,23 +1,117; symbols: KimiK31TextConfig, __init__, __setattr__, is_dsa_layer
+- `tests/unittest/_torch/modules/kimi_kda/test_kda_midchunk_snapshots.py` added +339/-0 (339 lines); hunks: -0,0 +1,339; symbols: _CacheManagerStub, __init__, prepare_resources, free_resources
+- `tensorrt_llm/_torch/modules/kimi_kda/midchunk_snapshots.py` added +287/-0 (287 lines); hunks: -0,0 +1,287; symbols: _KDAMidchunkSnapshot, KDAMidchunkSnapshotMixin, __init__, _get_kda_midchunk_snapshot_alignment
+- `tests/unittest/_torch/modules/kimi_kda/test_kda_cache_budget.py` added +47/-0 (47 lines); hunks: -0,0 +1,47; symbols: test_kda_cache_budget_charges_explicit_draft_scratch_per_request
+- `tensorrt_llm/_torch/modules/kimi_kda/replay_region.py` modified +12/-1 (13 lines); hunks: -255,6 +255,17 @@ def estimate_fixed_bytes(; -267,7 +278,7 @@ def estimate_fixed_bytes(; symbols: estimate_fixed_bytes, estimate_slot_count
+- `tensorrt_llm/_torch/modules/kimi_kda/cache_manager.py` modified +5/-6 (11 lines); hunks: -1722,13 +1722,12 @@ def get_cache_size_per_token(cls, model_config, mapping:...; symbols: get_cache_size_per_token
+
+```diff
+diff -- tensorrt_llm/_torch/configs/kimi_k31.py
+@@ -1,23 +1,117 @@
+-"""Kimi K3.1 config: Kimi K3's composite config under K3.1's ``model_type: kimi_k31``.
++"""Kimi K3.1's composite config and its sparse-attention text config.
+-The text config is K3's ``KimiLinearConfig`` (model_type ``kimi_linear``), so the engine's Kimi KDA hybrid-cache paths
+-serve K3.1 as K3; K3.1's ``dsa_config`` stays a plain attribute of it.
++The text config keeps the ``kimi_linear`` model type so the engine selects the
++Kimi KDA hybrid cache manager.
+diff -- tests/unittest/_torch/modules/kimi_kda/test_kda_midchunk_snapshots.py
+@@ -0,0 +1,339 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""Exercise the shared KDA snapshot lifecycle with an in-memory request and a mock page."""
++from unittest.mock import Mock, call
++import pytest
++from tensorrt_llm._torch.modules.kimi_kda.midchunk_snapshots import KDAMidchunkSnapshotMixin
+diff -- tensorrt_llm/_torch/modules/kimi_kda/midchunk_snapshots.py
+@@ -0,0 +1,287 @@
+```
+
+### PR #23831 - [TRTLLM-18361][fix] Kimi K3.1: size the Helix drafter context store by the ledger block
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23831
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/ops/spec/unified_draft_cache_worker.py`, `tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/ssm/test_modeling_v2_unified_draft_cache.py`；关联提交 `2b7ae509a62e`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+29/-0，可读补丁 50 行。
+
+- `tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/ssm/test_modeling_v2_unified_draft_cache.py` modified +20/-0 (20 lines); hunks: -37,6 +37,7; -237,6 +238,25 @@ def test_a_history_behind_the_committed_cache_needs_only_th...; symbols: test_a_history_behind_the_committed_cache_needs_only_the_kept_window, _StoringWorker, test_a_helix_ctx_alloc_counts_a_ledger_block_in_global_positions, test_a_dummy_requests_draft_table_lists_the_pages_it_holds
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/ops/spec/unified_draft_cache_worker.py` modified +9/-0 (9 lines); hunks: -233,6 +233,15 @@ def _store_prefill_context(; symbols: _store_prefill_context, _ctx_alloc_tokens, _drop_overflowing_chunk
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/ssm/test_modeling_v2_unified_draft_cache.py
+@@ -37,6 +37,7 @@
++from tensorrt_llm._torch.speculative.dflash import DFlashWorker
+@@ -237,6 +238,25 @@ def test_a_history_behind_the_committed_cache_needs_only_the_kept_window(
++class _StoringWorker(UnifiedDraftCacheWorkerMixin, DFlashWorker):
++    """The mixin over the engine worker, built without its constructor."""
++@pytest.mark.parametrize("cp_size", [1, 8])
++def test_a_helix_ctx_alloc_counts_a_ledger_block_in_global_positions(cp_size: int) -> None:
+diff -- tensorrt_llm/_torch/modeling_v2/models/kimi_k31/ops/spec/unified_draft_cache_worker.py
+@@ -233,6 +233,15 @@ def _store_prefill_context(
++    def _ctx_alloc_tokens(self, attn_metadata, num_contexts: int) -> list[int]:
++        """The engine's per-row allocation, in global positions under Helix: a table entry is one ledger block,
++        whose ``cp_size`` rank-local pages cover ``cp_size`` times the positions of this rank's page."""
++        alloc = super()._ctx_alloc_tokens(attn_metadata, num_contexts)
++        shard = self._helix_shard() if self._has_unified_draft_cache() else None
++        if shard is None:
+```
+
+### PR #23807 - [TRTLLM-17818][perf] Massive merge back of Kimi K3.1 Pro GB300 MXFP4 + NVFP4 perf optimizations
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23807
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/config.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/input_processor.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/activation/situ_and_mul_mxfp8.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/_tvm_ffi_build.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/decode_copy_prologue.py` 等 420 个文件；关联提交 `a06f7f7d8654`
+- 自动提取（不是人工审计）: GitHub files API，449 个文件，+82516/-6673，可读补丁 76247 行。
+
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__dep/modeling.py` modified +2526/-2059 (4585 lines)
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/dsa_key_shard_prune.py` modified +4131/-386 (4517 lines)
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/gemm/mxfp8_lowm_gemm.py` added +3877/-0 (3877 lines)
+- `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_103__dep/test_modeling_v2_pp4_dep.py` added +3381/-0 (3381 lines)
+- `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_103__tep/test_modeling_v2_tep_nvfp4.py` added +2521/-0 (2521 lines)
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/gvr_topk_decode_regclus.py` modified +2060/-196 (2256 lines)
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/fp4_paged_mqa_logits.py` added +2176/-0 (2176 lines); hunks: -0,0 +1,2176; symbols: fp4_fast_topk_enabled, enable_short_row_early_release, short_row_early_release_enabled, logits_aligned_width
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/spec/k31_markov_cluster_push.py` added +2152/-0 (2152 lines); hunks: -0,0 +1,2152; symbols: markov_cluster_push_enabled, _asm, _iv, _lv
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/attention/fp4_paged_mqa_logits.py
+@@ -0,0 +1,2176 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+diff -- tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/spec/k31_markov_cluster_push.py
+@@ -0,0 +1,2152 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""Cluster-8 tcgen05 Markov W2+local-Gumbel-argmax with direct MNNVL Lamport epilogue push (SM100/SM103).
++Serves DSpark ancestral temperature-only vanilla-Markov drafting (``1 <= B <= 16``, ``K`` steps,
++``rank = 512``, ``shard_width % 1024 == 0``, ``tp_size * (shard_width // 1024) <= 256``) with a
++zero-Triton full-PDL CuTe DSL pipeline:
+```
+
+### PR #24207 - [https://nvbugs/7259053][fix] Restrict Kimi K3.1 SM103 attention unit tests to on_sm(103)
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24207
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/attention/test_modeling_v2_guarded_paged_topk.py`, `tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/attention/test_modeling_v2_index_front.py`；关联提交 `109bdf495c14`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+5/-4，可读补丁 28 行。
+
+- `tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/attention/test_modeling_v2_guarded_paged_topk.py` modified +3/-3 (6 lines); hunks: -12,12 +12,12; symbols: test_guarded_paged_topk
+- `tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/attention/test_modeling_v2_index_front.py` modified +2/-1 (3 lines); hunks: -20,9 +20,10
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/attention/test_modeling_v2_guarded_paged_topk.py
+@@ -12,12 +12,12 @@
+-__extra_import_path__ = ["../../../..", "."]
+-from _k31_topk_inputs import on_sm103  # noqa: E402
++__extra_import_path__ = ["../../../..", "../.."]
++from _k31_utils import on_sm  # noqa: E402
+-@on_sm103
++@on_sm(103)
+diff -- tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/attention/test_modeling_v2_index_front.py
+@@ -20,9 +20,10 @@
++from _k31_utils import on_sm  # noqa: E402
+-pytestmark = inputs.on_sm103
++pytestmark = on_sm(103)
+```
+
+### PR #24204 - [TRTLLM-18410][refactor] Share CuTe DSL MoE experts between Modeling V1 and Kimi K3
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24204
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/common/weights.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/engine_settings.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/kimi_k3_nvfp4__sm_107__dep16/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/kimi_k3_nvfp4__sm_107__dep16/weights.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/kimi_k3_nvfp4__sm_107__helix8_moeep8/modeling.py` 等 24 个文件；关联提交 `7b36f8ee649a`
+- 自动提取（不是人工审计）: GitHub files API，73 个文件，+5182/-2447，可读补丁 8999 行。
+
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/ops/moe/k3r_experts.py` modified +112/-602 (714 lines); hunks: -39,32 +39,34; -93,11 +95,6 @@ class Fc12ZeroedOutput:; symbols: SortTables, Fc12ZeroedOutput, ep_partition, fc1_rows_for_kernels
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/common/weights.py` added +565/-0 (565 lines); hunks: -0,0 +1,565; symbols: W, K3CuteDslNvfp4WeightsSpec, intermediate_size_per_partition, __post_init__
+- `tests/unittest/_torch/modeling_v2/models/kimi_k3_vl/ops/moe/test_k3r_weight_binding.py` added +548/-0 (548 lines); hunks: -0,0 +1,548; symbols: _rubin_target, _routed, _packed_state, test_k3_checkpoint_validates_projections_before_copy
+- `tests/unittest/_torch/modeling_v2/models/kimi_k3_vl/ops/moe/test_modeling_v2_k3r_experts.py` modified +287/-29 (316 lines); hunks: -9,7 +9,7; -22,19 +22,36; symbols: route, reference, _family, _forward
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/ops/moe/cute_dsl_nvfp4_experts.py` added +222/-0 (222 lines); hunks: -0,0 +1,222; symbols: validate_situ_expert_inputs, situ_experts_reference, CuteDslGroupedGemmNvfp4Experts, is_valid
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/ops/moe/k3_fc12_experts.py` added +159/-0 (159 lines); hunks: -0,0 +1,159; symbols: K3Fc12Experts, is_valid, reference, __call__
+- `tests/unittest/_torch/modeling_v2/models/kimi_k3_vl/_kimi_k3_streaming_experts.py` added +159/-0 (159 lines); hunks: -0,0 +1,159; symbols: _layer, _checkpoint, _stream, check_streaming_expert_bytes
+- `tests/unittest/_torch/modeling_v2/models/kimi_k3_vl/test_k3_sm107_routing.py` modified +64/-0 (64 lines); hunks: -79,9 +79,17; -170,6 +178,7 @@ def _route_name(model_config, llm_args) -> str:; symbols: _rubin_helpers, _text_config, _route_name, test_each_recipe_role_routes_to_its_target
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/ops/moe/k3r_experts.py
+@@ -39,32 +39,34 @@
+-import threading
+-from typing import Callable, Dict, List, Optional, Tuple, Union
++from typing import Callable, Dict, List, Optional, Union
++from tensorrt_llm._torch.modeling_v2.catalog.moe.moe_sort import moe_sort
++from tensorrt_llm._torch.modeling_v2.weight_layout.moe.cutedsl import (
++    CUTEDSL_FUSED_FC12_NVFP4_ID,
+diff -- tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/common/weights.py
+@@ -0,0 +1,565 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+diff -- tests/unittest/_torch/modeling_v2/models/kimi_k3_vl/ops/moe/test_k3r_weight_binding.py
+@@ -0,0 +1,548 @@
+```
+
+### PR #23781 - [None][feat] Improve Kimi streaming whitespace flush and strict tool defaults
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23781
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/source/deployment-guide/deployment-guide-for-kimi-k3-on-trtllm.md`, `docs/source/deployment-guide/deployment-guide-for-kimi-k3.1-pro-on-trtllm.md`, `tensorrt_llm/serve/extensions/kimi_k31.py`, `tensorrt_llm/serve/tool_parser/kimi_k3_tool_parser.py`, `tests/unittest/llmapi/apps/test_kimi_serve_extensions.py`；关联提交 `5cffd411fc34`
+- 自动提取（不是人工审计）: GitHub files API，13 个文件，+617/-121，可读补丁 1051 行。
+
+- `tensorrt_llm/serve/tool_parser/kimi_k3_tool_parser.py` modified +97/-13 (110 lines); hunks: -28,6 +28,7; -45,6 +46,63; symbols: _without_negative_lower_bounds, _json_schema_compiles, _unescape_attr, KimiK3ToolParser
+- `tests/unittest/llmapi/apps/test_kimi_serve_extensions.py` modified +142/-3 (145 lines); hunks: -646,11 +646,15 @@ def test_empty_tools_returns_none(self, monkeypatch: pytes...; -665,7 +669,7 @@ def test_format_shape(self, monkeypatch: pytest.MonkeyPatch)...; symbols: test_empty_tools_returns_none, test_format_shape, test_omitted_strict_defaults_on_and_false_opts_out
+- `tensorrt_llm/serve/extensions/kimi_k31.py` modified +5/-59 (64 lines); hunks: -4,20 +4,22; -231,62 +233,6 @@ def rewrite(node: Any) -> Any:; symbols: _escape_attr, rewrite, _without_negative_lower_bounds, _json_schema_compiles
+- `docs/source/deployment-guide/deployment-guide-for-kimi-k3-on-trtllm.md` modified +1/-1 (2 lines); hunks: -220,7 +220,7 @@ When the served model is Kimi K3, `trtllm-serve` applies Kim...
+- `docs/source/deployment-guide/deployment-guide-for-kimi-k3.1-pro-on-trtllm.md` modified +1/-1 (2 lines); hunks: -271,7 +271,7 @@ These options are set in the YAML file passed to `trtllm-ser...
+
+```diff
+diff -- tensorrt_llm/serve/tool_parser/kimi_k3_tool_parser.py
+@@ -28,6 +28,7 @@
++import functools
+@@ -45,6 +46,63 @@
++# JSON-schema keywords whose values are subschemas: a map of them, one, or a list.
++_SUBSCHEMA_MAPS = ("properties", "patternProperties", "$defs", "definitions", "dependentSchemas")
++_SUBSCHEMA_ONE = (
++    "items",
+diff -- tests/unittest/llmapi/apps/test_kimi_serve_extensions.py
+@@ -646,11 +646,15 @@ def test_empty_tools_returns_none(self, monkeypatch: pytest.MonkeyPatch) -> None
++        omitted = {
++            "type": "function",
++            "function": {"name": "lookup", "parameters": {"type": "object"}},
++        }
+-            "function": {"name": "search", "parameters": {"type": "object"}},
++            "function": {"name": "search", "parameters": {"type": "object"}, "strict": False},
+diff -- tensorrt_llm/serve/extensions/kimi_k31.py
+@@ -4,20 +4,22 @@
+```
+
+### PR #24308 - [https://nvbugs/7264364][fix] Avoid optional None defaults in Rubin K3 routing CuTe DSL launches
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24308
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/moe/rubin_route_tail.py`, `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/ops/moe/test_modeling_v2_rubin_route_topk_out.py`；关联提交 `9bd6dc9ffd07`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+290/-2，可读补丁 330 行。
+
+- `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/ops/moe/test_modeling_v2_rubin_route_topk_out.py` modified +208/-0 (208 lines); hunks: -194,6 +194,214 @@ def test_precompile_k3_route_slot_map_covers_runtime_keys(...; symbols: test_precompile_k3_route_slot_map_covers_runtime_keys, test_compiled_route_entries_avoid_arg_rectification_and_none_lookups, bind_stats, spy_rectify
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/moe/rubin_route_tail.py` modified +82/-2 (84 lines); hunks: -741,6 +741,54 @@ class SharedStorage:; -1332,6 +1380,35 @@ class SharedStorage:; symbols: SharedStorage, launch_no_slot_map, kernel
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_nvfp4__sm_107__dep16/ops/moe/test_modeling_v2_rubin_route_topk_out.py
+@@ -194,6 +194,214 @@ def test_precompile_k3_route_slot_map_covers_runtime_keys(monkeypatch):
++@pytest.mark.cpu_only
++def test_compiled_route_entries_avoid_arg_rectification_and_none_lookups(monkeypatch):
++    """Compiled ``rubin_route_tail`` runtime entries must bind exact positional arity with zero
++    argument rectifications and zero ``None`` adapter lookups, while direct ``__call__`` preserves
++    operand names, order, defaults, and cross-spelling bindings."""
++    if not IS_CUTLASS_DSL_AVAILABLE:
+diff -- tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kernels/moe/rubin_route_tail.py
+@@ -741,6 +741,54 @@ class SharedStorage:
++    @cute.jit
++    def launch_no_slot_map(
++        self,
++        m: Int32,
++        logits_addr: Int64,
++        bias_addr: Int64,
+```
+
+### PR #23638 - [None][refactor] Migrate Kimi K3 ULL target to device_copy.CopyPlan and clean up FP4 MLA tests/scratch
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23638
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/README.md`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/kernels/SOURCE.json`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/kernels/k3r_step/copy_plan_prologue.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/kimi_k3_nvfp4__sm_107__helix16_moetp16ep1/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/ops/cache/k3_ull_cache_manager.py` 等 13 个文件；关联提交 `2b6e8ee67eb1`
+- 自动提取（不是人工审计）: GitHub files API，34 个文件，+1215/-1600，可读补丁 3403 行。
+
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/ops/common/k3_ull_runtime.py` modified +61/-303 (364 lines); hunks: -1,28 +1,21; -35,12 +28,12; symbols: make_copy_plan, smt_siblings, maybe_refresh, StepFold
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/kernels/k3r_step/copy_plan_prologue.py` added +230/-0 (230 lines); hunks: -0,0 +1,230; symbols: _i64_at, _u32_at, _u8_at, _ensure_cutedsl_defs
+- `tests/unittest/_torch/modeling_v2/models/kimi_k3_vl/kimi_k3_nvfp4__sm_107__helix16_moetp16ep1/test_k3_ull_copy_plan_cuda.py` added +217/-0 (217 lines); hunks: -0,0 +1,217; symbols: _dev, test_copy_plan_prologue_cuda_graph_replay_and_empty_step, test_copy_plan_prologue_epoch_and_clamped_h2d_d2d_base, test_triton_block_offsets_copy_matches_reference_on_pinned_host
+- `tests/unittest/_torch/modeling_v2/models/kimi_k3_vl/kimi_k3_nvfp4__sm_107__helix16_moetp16ep1/test_k3_ull_runtime_shell.py` modified +64/-30 (94 lines); hunks: -5,10 +5,11; -17,9 +18,14; symbols: test_make_runtime_hooks_declares_the_served_shell, test_make_runtime_hooks_and_copy_plan_declare_the_served_shell, test_fold_declines_without_an_open_commit, test_commit_pack_declines_host_destinations
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/kimi_k3_nvfp4__sm_107__helix16_moetp16ep1/modeling.py` modified +39/-26 (65 lines); hunks: -131,9 +131,9; -221,7 +221,7; symbols: forward_absorption_generation, prepare, KimiK3Helix16UllForCausalLM, copy_plan
+- `tests/unittest/_torch/modeling_v2/models/kimi_k3_vl/ops/attention/test_k3_fp4_mla_plan_splits.py` modified +17/-5 (22 lines); hunks: -119,24 +119,36 @@ def test_no_packed_geometry_without_packed_rows(monkeypatch):; symbols: test_no_packed_geometry_without_packed_rows, test_ull_plan_uses_its_metadata_workspace, packed_plan_length
+- `tests/unittest/_torch/modeling_v2/models/kimi_k3_vl/test_k3_sm107_routing.py` modified +17/-0 (17 lines); hunks: -47,6 +47,10; -66,6 +70,10; symbols: test_route_returns_the_ull_target, test_ull_gsm8k_recipe_runs_natural_acceptance_accuracy_only
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/kernels/SOURCE.json` modified +0/-16 (16 lines); hunks: -789,22 +789,6
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/ops/common/k3_ull_runtime.py
+@@ -1,28 +1,21 @@
+-"""The GEN worker's step shell of this target, declared to the engine as ``RuntimeHooks``.
+-The measured deployment ran the decode-step shell ``StepShell(step_prep, step_fold, pin_executor,
+-gil_switch_us=200)``. Each piece maps onto one engine hook (``make_runtime_hooks``):
+-* ``pin_executor`` and ``gil_switch_us``: :class:`StepShellEvents`. Before the overlap loop starts,
+-  the executor thread is pinned to one physical core of the process's CPU set, and the other threads
+-  of the process are moved off that core and its SMT siblings when their affinity permits it.
+diff -- tensorrt_llm/_torch/modeling_v2/models/kimi_k3_vl/kernels/k3r_step/copy_plan_prologue.py
+@@ -0,0 +1,230 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""One-launch CuTe DSL ``InGraph.prologue_op`` for ``device_copy.CopyPlan``.
++Replaces the default three-launch Triton prologue (``_graph_scatter_kernel`` H2D +
++``_graph_scatter_kernel`` D2D + ``window[:16].zero_()``) with a single 1-CTA (8-warp)
++TVM-FFI CuTe DSL launch reading from the early-copied device window.
+diff -- tests/unittest/_torch/modeling_v2/models/kimi_k3_vl/kimi_k3_nvfp4__sm_107__helix16_moetp16ep1/test_k3_ull_copy_plan_cuda.py
+@@ -0,0 +1,217 @@
+```
+
+### PR #24181 - [TRTLLM-17818][feat] Kimi K3.1: tuned GB300 MXFP4 Helix decode target (helix8)
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24181
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/source/deployment-guide/deployment-guide-for-kimi-k3.1-pro-on-trtllm.md`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__helix8/__init__.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__helix8/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__helix8/ops/__init__.py`, `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__helix8/ops/moe/__init__.py` 等 21 个文件；关联提交 `287cdd419dad`
+- 自动提取（不是人工审计）: GitHub files API，25 个文件，+11273/-9，可读补丁 2987 行。
+
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__helix8/modeling.py` added +8444/-0 (8444 lines)
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__helix8/weights.py` added +983/-0 (983 lines); hunks: -0,0 +1,983; symbols: CheckpointWeights, strip_prefix, tp_shard, _brief
+- `tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__helix8/ops/moe/moe_front.py` added +533/-0 (533 lines); hunks: -0,0 +1,533; symbols: _cell, _route_top16, _quantize_mxfp8, MoeFront
+- `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__helix8/test_modeling_v2_helix8_moe_forward.py` added +272/-0 (272 lines); hunks: -0,0 +1,272; symbols: _order, test_unfused_forward_reduces_the_shared_expert_after_the_routed_latent, _Event, __init__
+- `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__helix8/ops/moe/test_modeling_v2_moe_front.py` added +244/-0 (244 lines); hunks: -0,0 +1,244; symbols: _weights, _weight_mismatches, _rank_cell, test_certified_cells
+- `tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__helix8/test_modeling_v2_helix8_weights.py` added +175/-0 (175 lines); hunks: -0,0 +1,175; symbols: test_read_unquantized_accepts_bf16_and_fp32, test_read_unquantized_rejects_other_dtypes_with_the_key_named, test_read_unquantized_materializes_a_lazy_slice, _Lazy
+- `tests/unittest/_torch/modeling_v2/models/kimi_k31/test_modeling_v2_routing.py` modified +150/-1 (151 lines); hunks: -3,7 +3,8; -195,6 +196,7 @@ def _dspark(max_draft_len=5, changes=None, layer=None, **top...; symbols: _dspark, test_k31_helix_tp_x_cp_routes_without_a_drafter, _helix8_deployment, test_k31_helix8_picks_the_target
+- `tests/unittest/_torch/modeling_v2/models/kimi_k31/ops/attention/test_modeling_v2_dsa_packed_proj.py` modified +113/-0 (113 lines); hunks: -215,3 +215,116 @@ def test_deferred_index_quant_matches_op1_quant_and_cache_...; symbols: test_deferred_index_quant_matches_op1_quant_and_cache_update, test_fused_index_prologue_layer_predicate, test_helix_fused_index_prologue_writes_only_owned_keys
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__helix8/weights.py
+@@ -0,0 +1,983 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""Weight loading: Kimi K3.1 Pro (MXFP4) / sm_103 / helix8.
++The checkpoint is the vision-language wrapper's (Moonshot's safetensors as published). Its keys split three ways:
++* ``language_model.*`` goes to the text model loader (:func:`load_text_model`) with the prefix stripped. That loader
++  streams the routed experts and keeps this rank's slice (whole experts under expert parallelism, the intermediate
+diff -- tensorrt_llm/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__helix8/ops/moe/moe_front.py
+@@ -0,0 +1,533 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""Kimi K3.1 sharded MoE front (router + latent_down + top-16 + MXFP8, optional shared gate_up + SiTU)
++through the family's ``moe_front`` kernel.
++This file started as a copy of the ``tep`` target's ``ops/moe/moe_front.py`` and is kept separate from it: here the
++``reference`` is plain PyTorch (the router GEMM, the top-16 and the MXFP8 quantization, checked against the native
+diff -- tests/unittest/_torch/modeling_v2/models/kimi_k31/kimi_k31_pro_mxfp4__sm_103__helix8/test_modeling_v2_helix8_moe_forward.py
+@@ -0,0 +1,272 @@
+```
 
 ## 补漏结论
 

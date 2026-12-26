@@ -4,23 +4,13 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `python/tokenspeed/runtime/configs/dots3_note_config.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141) |
-| `python/tokenspeed/runtime/layers/attention/backends/dots3_note.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141), [#3082](https://github.com/lightseekorg/tokenspeed/pull/3082), [#3614](https://github.com/lightseekorg/tokenspeed/pull/3614) |
-| `python/tokenspeed/runtime/layers/attention/configs/dots3_note.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141) |
-| `python/tokenspeed/runtime/layers/attention/kv_cache/dots3_note.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141), [#3452](https://github.com/lightseekorg/tokenspeed/pull/3452) |
-| `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/dots3_note.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141), [#2741](https://github.com/lightseekorg/tokenspeed/pull/2741), [#2830](https://github.com/lightseekorg/tokenspeed/pull/2830) |
-| `python/tokenspeed/runtime/models/dots3_note.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141), [#2843](https://github.com/lightseekorg/tokenspeed/pull/2843), [#3226](https://github.com/lightseekorg/tokenspeed/pull/3226), [#4014](https://github.com/lightseekorg/tokenspeed/pull/4014), [#4158](https://github.com/lightseekorg/tokenspeed/pull/4158) |
-| `python/tokenspeed/runtime/models/dots3_note_nextn.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141) |
-| `test/runtime/test_dots3_note_cache.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141), [#2603](https://github.com/lightseekorg/tokenspeed/pull/2603), [#2830](https://github.com/lightseekorg/tokenspeed/pull/2830), [#3082](https://github.com/lightseekorg/tokenspeed/pull/3082), [#3362](https://github.com/lightseekorg/tokenspeed/pull/3362), [#3511](https://github.com/lightseekorg/tokenspeed/pull/3511), [#3614](https://github.com/lightseekorg/tokenspeed/pull/3614), [#4014](https://github.com/lightseekorg/tokenspeed/pull/4014) |
-| `test/runtime/test_dots3_note_config.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141), [#2830](https://github.com/lightseekorg/tokenspeed/pull/2830) |
-| `test/runtime/test_dots3_note_model.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141), [#3226](https://github.com/lightseekorg/tokenspeed/pull/3226) |
-| `test/runtime/test_dots3_note_nextn.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141), [#2486](https://github.com/lightseekorg/tokenspeed/pull/2486), [#3098](https://github.com/lightseekorg/tokenspeed/pull/3098), [#4259](https://github.com/lightseekorg/tokenspeed/pull/4259) |
+| - | No matching implementation file on current main |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c) on 2026-12-12
-- Git-traced PRs: 16
-- Extra PRs preserved from existing docs: 0
+- Git timeline checked through [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc) on 2026-12-26
+- Git-traced PRs: 0
+- Extra PRs preserved from existing docs: 16
 - Total PRs in this document: 16
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

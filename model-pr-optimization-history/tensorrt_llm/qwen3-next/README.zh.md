@@ -7,6 +7,7 @@
 | `examples/configs/curated/qwen3-next.yaml` | 未匹配到收录的 PR |
 | `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_next_weight_mapper.py` | [#7892](https://github.com/NVIDIA/TensorRT-LLM/pull/7892), [#10218](https://github.com/NVIDIA/TensorRT-LLM/pull/10218), [#11370](https://github.com/NVIDIA/TensorRT-LLM/pull/11370), [#16314](https://github.com/NVIDIA/TensorRT-LLM/pull/16314) |
 | `tensorrt_llm/_torch/models/modeling_qwen3_next.py` | [#7892](https://github.com/NVIDIA/TensorRT-LLM/pull/7892), [#8064](https://github.com/NVIDIA/TensorRT-LLM/pull/8064), [#8902](https://github.com/NVIDIA/TensorRT-LLM/pull/8902), [#9691](https://github.com/NVIDIA/TensorRT-LLM/pull/9691), [#10218](https://github.com/NVIDIA/TensorRT-LLM/pull/10218), [#10228](https://github.com/NVIDIA/TensorRT-LLM/pull/10228), [#11370](https://github.com/NVIDIA/TensorRT-LLM/pull/11370), [#15194](https://github.com/NVIDIA/TensorRT-LLM/pull/15194), [#21209](https://github.com/NVIDIA/TensorRT-LLM/pull/21209) |
+| `tests/unittest/_torch/modeling/test_modeling_qwen3_next.py` | 未匹配到收录的 PR |
 | `tests/unittest/_torch/models/test_qwen3_next_decode_gates.py` | 未匹配到收录的 PR |
 | `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py` | [#15194](https://github.com/NVIDIA/TensorRT-LLM/pull/15194), [#21209](https://github.com/NVIDIA/TensorRT-LLM/pull/21209) |
 | `tests/unittest/_torch/models/test_qwen3_next_moe_quant.py` | 未匹配到收录的 PR |
@@ -14,7 +15,7 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
+- Git 时间线核对至 [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f)（2026-12-26）
 - git 追溯 PR 数: 10
 - 原文档显式引用补充 PR 数: 0
 - 当前文档总 PR 数: 10

@@ -7,6 +7,7 @@
 | `examples/configs/curated/qwen3-next.yaml` | no retained PR matched this path |
 | `tensorrt_llm/_torch/models/checkpoints/hf/qwen3_next_weight_mapper.py` | [#7892](https://github.com/NVIDIA/TensorRT-LLM/pull/7892), [#10218](https://github.com/NVIDIA/TensorRT-LLM/pull/10218), [#11370](https://github.com/NVIDIA/TensorRT-LLM/pull/11370), [#16314](https://github.com/NVIDIA/TensorRT-LLM/pull/16314) |
 | `tensorrt_llm/_torch/models/modeling_qwen3_next.py` | [#7892](https://github.com/NVIDIA/TensorRT-LLM/pull/7892), [#8064](https://github.com/NVIDIA/TensorRT-LLM/pull/8064), [#8902](https://github.com/NVIDIA/TensorRT-LLM/pull/8902), [#9691](https://github.com/NVIDIA/TensorRT-LLM/pull/9691), [#10218](https://github.com/NVIDIA/TensorRT-LLM/pull/10218), [#10228](https://github.com/NVIDIA/TensorRT-LLM/pull/10228), [#11370](https://github.com/NVIDIA/TensorRT-LLM/pull/11370), [#15194](https://github.com/NVIDIA/TensorRT-LLM/pull/15194), [#21209](https://github.com/NVIDIA/TensorRT-LLM/pull/21209) |
+| `tests/unittest/_torch/modeling/test_modeling_qwen3_next.py` | no retained PR matched this path |
 | `tests/unittest/_torch/models/test_qwen3_next_decode_gates.py` | no retained PR matched this path |
 | `tests/unittest/_torch/models/test_qwen3_next_eager_fusion.py` | [#15194](https://github.com/NVIDIA/TensorRT-LLM/pull/15194), [#21209](https://github.com/NVIDIA/TensorRT-LLM/pull/21209) |
 | `tests/unittest/_torch/models/test_qwen3_next_moe_quant.py` | no retained PR matched this path |
@@ -14,7 +15,7 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
+- Git timeline checked through [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f) on 2026-12-26
 - Git-traced PRs: 10
 - Extra PRs preserved from existing docs: 0
 - Total PRs in this document: 10

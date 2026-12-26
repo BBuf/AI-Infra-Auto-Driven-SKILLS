@@ -33,9 +33,8 @@ collective-size hang、Kimi incremental DFlash capture，以及 Kimi-K2.7 EAGLE3
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/guides/kimi-k3-hopper-pd.md` | [#1634](https://github.com/lightseekorg/tokenspeed/pull/1634) |
-| `docs/recipes/kimi-k2-5-k2-6.md` | 未匹配到收录的 PR |
-| `docs/recipes/kimi-k3-1-pro.md` | [#4347](https://github.com/lightseekorg/tokenspeed/pull/4347), [#4400](https://github.com/lightseekorg/tokenspeed/pull/4400), [#4427](https://github.com/lightseekorg/tokenspeed/pull/4427) |
+| `docs/recipes/kimi-k2-5-k2-6.md` | [#4830](https://github.com/lightseekorg/tokenspeed/pull/4830) |
+| `docs/recipes/kimi-k3-1-pro.md` | [#4347](https://github.com/lightseekorg/tokenspeed/pull/4347), [#4400](https://github.com/lightseekorg/tokenspeed/pull/4400), [#4427](https://github.com/lightseekorg/tokenspeed/pull/4427), [#4744](https://github.com/lightseekorg/tokenspeed/pull/4744) |
 | `docs/recipes/kimi-k3.md` | 未匹配到收录的 PR |
 | `python/tokenspeed/runtime/configs/kimi_k25_config.py` | 未匹配到收录的 PR |
 | `python/tokenspeed/runtime/configs/kimi_k2_config.py` | 未匹配到收录的 PR |
@@ -43,13 +42,13 @@ collective-size hang、Kimi incremental DFlash capture，以及 Kimi-K2.7 EAGLE3
 | `python/tokenspeed/runtime/configs/kimi_k3_dspark_config.py` | [#924](https://github.com/lightseekorg/tokenspeed/pull/924), [#1031](https://github.com/lightseekorg/tokenspeed/pull/1031), [#3015](https://github.com/lightseekorg/tokenspeed/pull/3015) |
 | `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/kimi_k3.py` | [#995](https://github.com/lightseekorg/tokenspeed/pull/995), [#1147](https://github.com/lightseekorg/tokenspeed/pull/1147), [#1152](https://github.com/lightseekorg/tokenspeed/pull/1152), [#1634](https://github.com/lightseekorg/tokenspeed/pull/1634), [#3015](https://github.com/lightseekorg/tokenspeed/pull/3015), [#3082](https://github.com/lightseekorg/tokenspeed/pull/3082), [#3545](https://github.com/lightseekorg/tokenspeed/pull/3545), [#3691](https://github.com/lightseekorg/tokenspeed/pull/3691), [#4203](https://github.com/lightseekorg/tokenspeed/pull/4203) |
 | `python/tokenspeed/runtime/models/kimi_k25.py` | [#477](https://github.com/lightseekorg/tokenspeed/pull/477), [#797](https://github.com/lightseekorg/tokenspeed/pull/797), [#822](https://github.com/lightseekorg/tokenspeed/pull/822), [#3130](https://github.com/lightseekorg/tokenspeed/pull/3130), [#3378](https://github.com/lightseekorg/tokenspeed/pull/3378) |
-| `python/tokenspeed/runtime/models/kimi_k3.py` | [#822](https://github.com/lightseekorg/tokenspeed/pull/822), [#852](https://github.com/lightseekorg/tokenspeed/pull/852), [#878](https://github.com/lightseekorg/tokenspeed/pull/878), [#906](https://github.com/lightseekorg/tokenspeed/pull/906), [#919](https://github.com/lightseekorg/tokenspeed/pull/919), [#924](https://github.com/lightseekorg/tokenspeed/pull/924), [#926](https://github.com/lightseekorg/tokenspeed/pull/926), [#957](https://github.com/lightseekorg/tokenspeed/pull/957), [#958](https://github.com/lightseekorg/tokenspeed/pull/958), [#959](https://github.com/lightseekorg/tokenspeed/pull/959), [#995](https://github.com/lightseekorg/tokenspeed/pull/995), [#1031](https://github.com/lightseekorg/tokenspeed/pull/1031), ... (89 total) |
-| `python/tokenspeed/runtime/models/kimi_k31.py` | [#3015](https://github.com/lightseekorg/tokenspeed/pull/3015), [#3082](https://github.com/lightseekorg/tokenspeed/pull/3082), [#3083](https://github.com/lightseekorg/tokenspeed/pull/3083), [#3184](https://github.com/lightseekorg/tokenspeed/pull/3184), [#3199](https://github.com/lightseekorg/tokenspeed/pull/3199), [#3206](https://github.com/lightseekorg/tokenspeed/pull/3206), [#3238](https://github.com/lightseekorg/tokenspeed/pull/3238), [#3269](https://github.com/lightseekorg/tokenspeed/pull/3269), [#3327](https://github.com/lightseekorg/tokenspeed/pull/3327), [#3494](https://github.com/lightseekorg/tokenspeed/pull/3494), [#3527](https://github.com/lightseekorg/tokenspeed/pull/3527), [#3645](https://github.com/lightseekorg/tokenspeed/pull/3645), ... (18 total) |
-| `python/tokenspeed/runtime/models/kimi_k3_comm.py` | [#1062](https://github.com/lightseekorg/tokenspeed/pull/1062), [#1128](https://github.com/lightseekorg/tokenspeed/pull/1128), [#1174](https://github.com/lightseekorg/tokenspeed/pull/1174), [#1300](https://github.com/lightseekorg/tokenspeed/pull/1300), [#1318](https://github.com/lightseekorg/tokenspeed/pull/1318), [#1330](https://github.com/lightseekorg/tokenspeed/pull/1330), [#1358](https://github.com/lightseekorg/tokenspeed/pull/1358), [#1383](https://github.com/lightseekorg/tokenspeed/pull/1383), [#1457](https://github.com/lightseekorg/tokenspeed/pull/1457), [#1471](https://github.com/lightseekorg/tokenspeed/pull/1471), [#1489](https://github.com/lightseekorg/tokenspeed/pull/1489), [#1539](https://github.com/lightseekorg/tokenspeed/pull/1539), ... (34 total) |
-| `python/tokenspeed/runtime/models/kimi_k3_deepep.py` | [#1634](https://github.com/lightseekorg/tokenspeed/pull/1634), [#1790](https://github.com/lightseekorg/tokenspeed/pull/1790), [#4347](https://github.com/lightseekorg/tokenspeed/pull/4347) |
+| `python/tokenspeed/runtime/models/kimi_k3.py` | [#822](https://github.com/lightseekorg/tokenspeed/pull/822), [#852](https://github.com/lightseekorg/tokenspeed/pull/852), [#878](https://github.com/lightseekorg/tokenspeed/pull/878), [#906](https://github.com/lightseekorg/tokenspeed/pull/906), [#919](https://github.com/lightseekorg/tokenspeed/pull/919), [#924](https://github.com/lightseekorg/tokenspeed/pull/924), [#926](https://github.com/lightseekorg/tokenspeed/pull/926), [#957](https://github.com/lightseekorg/tokenspeed/pull/957), [#958](https://github.com/lightseekorg/tokenspeed/pull/958), [#959](https://github.com/lightseekorg/tokenspeed/pull/959), [#995](https://github.com/lightseekorg/tokenspeed/pull/995), [#1031](https://github.com/lightseekorg/tokenspeed/pull/1031), ... (100 total) |
+| `python/tokenspeed/runtime/models/kimi_k31.py` | [#3015](https://github.com/lightseekorg/tokenspeed/pull/3015), [#3082](https://github.com/lightseekorg/tokenspeed/pull/3082), [#3083](https://github.com/lightseekorg/tokenspeed/pull/3083), [#3184](https://github.com/lightseekorg/tokenspeed/pull/3184), [#3199](https://github.com/lightseekorg/tokenspeed/pull/3199), [#3206](https://github.com/lightseekorg/tokenspeed/pull/3206), [#3238](https://github.com/lightseekorg/tokenspeed/pull/3238), [#3269](https://github.com/lightseekorg/tokenspeed/pull/3269), [#3327](https://github.com/lightseekorg/tokenspeed/pull/3327), [#3494](https://github.com/lightseekorg/tokenspeed/pull/3494), [#3527](https://github.com/lightseekorg/tokenspeed/pull/3527), [#3645](https://github.com/lightseekorg/tokenspeed/pull/3645), ... (20 total) |
+| `python/tokenspeed/runtime/models/kimi_k3_comm.py` | [#1062](https://github.com/lightseekorg/tokenspeed/pull/1062), [#1128](https://github.com/lightseekorg/tokenspeed/pull/1128), [#1174](https://github.com/lightseekorg/tokenspeed/pull/1174), [#1300](https://github.com/lightseekorg/tokenspeed/pull/1300), [#1318](https://github.com/lightseekorg/tokenspeed/pull/1318), [#1330](https://github.com/lightseekorg/tokenspeed/pull/1330), [#1358](https://github.com/lightseekorg/tokenspeed/pull/1358), [#1383](https://github.com/lightseekorg/tokenspeed/pull/1383), [#1457](https://github.com/lightseekorg/tokenspeed/pull/1457), [#1471](https://github.com/lightseekorg/tokenspeed/pull/1471), [#1489](https://github.com/lightseekorg/tokenspeed/pull/1489), [#1539](https://github.com/lightseekorg/tokenspeed/pull/1539), ... (35 total) |
+| `python/tokenspeed/runtime/models/kimi_k3_deepep.py` | [#1634](https://github.com/lightseekorg/tokenspeed/pull/1634), [#1790](https://github.com/lightseekorg/tokenspeed/pull/1790), [#4347](https://github.com/lightseekorg/tokenspeed/pull/4347), [#4771](https://github.com/lightseekorg/tokenspeed/pull/4771) |
 | `python/tokenspeed/runtime/models/kimi_k3_dspark.py` | [#924](https://github.com/lightseekorg/tokenspeed/pull/924), [#995](https://github.com/lightseekorg/tokenspeed/pull/995), [#1031](https://github.com/lightseekorg/tokenspeed/pull/1031), [#1060](https://github.com/lightseekorg/tokenspeed/pull/1060), [#1634](https://github.com/lightseekorg/tokenspeed/pull/1634), [#3239](https://github.com/lightseekorg/tokenspeed/pull/3239), [#3276](https://github.com/lightseekorg/tokenspeed/pull/3276), [#3297](https://github.com/lightseekorg/tokenspeed/pull/3297), [#3494](https://github.com/lightseekorg/tokenspeed/pull/3494), [#3545](https://github.com/lightseekorg/tokenspeed/pull/3545), [#3719](https://github.com/lightseekorg/tokenspeed/pull/3719) |
 | `python/tokenspeed/runtime/models/kimi_k3_nextn.py` | [#822](https://github.com/lightseekorg/tokenspeed/pull/822), [#919](https://github.com/lightseekorg/tokenspeed/pull/919), [#1060](https://github.com/lightseekorg/tokenspeed/pull/1060), [#1102](https://github.com/lightseekorg/tokenspeed/pull/1102), [#1383](https://github.com/lightseekorg/tokenspeed/pull/1383), [#1634](https://github.com/lightseekorg/tokenspeed/pull/1634), [#1790](https://github.com/lightseekorg/tokenspeed/pull/1790), [#2115](https://github.com/lightseekorg/tokenspeed/pull/2115), [#3613](https://github.com/lightseekorg/tokenspeed/pull/3613) |
-| `python/tokenspeed/runtime/models/kimi_k3_projection.py` | [#2115](https://github.com/lightseekorg/tokenspeed/pull/2115), [#3527](https://github.com/lightseekorg/tokenspeed/pull/3527) |
+| `python/tokenspeed/runtime/models/kimi_k3_projection.py` | [#2115](https://github.com/lightseekorg/tokenspeed/pull/2115), [#3527](https://github.com/lightseekorg/tokenspeed/pull/3527), [#4679](https://github.com/lightseekorg/tokenspeed/pull/4679) |
 | `python/tokenspeed/runtime/models/moonvit.py` | [#822](https://github.com/lightseekorg/tokenspeed/pull/822) |
 | `test/agentic_benchmark/kimi_k2.5/sglang/agentic_bench.sh` | 未匹配到收录的 PR |
 | `test/agentic_benchmark/kimi_k2.5/sglang/collect_outputs.py` | [#1326](https://github.com/lightseekorg/tokenspeed/pull/1326) |
@@ -77,25 +76,35 @@ collective-size hang、Kimi incremental DFlash capture，以及 Kimi-K2.7 EAGLE3
 | `test/agentic_benchmark/kimi_k2.5/vllm/collect_outputs.py` | [#1326](https://github.com/lightseekorg/tokenspeed/pull/1326) |
 | `test/agentic_benchmark/kimi_k2.5/vllm/configs/attn_tp4_moe_ep4.sh` | 未匹配到收录的 PR |
 | `test/agentic_benchmark/kimi_k2.5/vllm/configs/attn_tp4_moe_tp4.sh` | 未匹配到收录的 PR |
+| `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/README.md` | [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584), [#4891](https://github.com/lightseekorg/tokenspeed/pull/4891), [#4892](https://github.com/lightseekorg/tokenspeed/pull/4892) |
+| `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/agentx_client.sh` | [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584) |
+| `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/bench_agentx.sh` | [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584), [#4891](https://github.com/lightseekorg/tokenspeed/pull/4891) |
+| `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/agg_dcp8.sh` | [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584), [#4891](https://github.com/lightseekorg/tokenspeed/pull/4891) |
+| `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/decode_dep16.sh` | [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584), [#4891](https://github.com/lightseekorg/tokenspeed/pull/4891) |
+| `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/gateway.sh` | [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584), [#4891](https://github.com/lightseekorg/tokenspeed/pull/4891) |
+| `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/prefill_dwdp16.sh` | [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584), [#4891](https://github.com/lightseekorg/tokenspeed/pull/4891) |
+| `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/shared_l2.json` | [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584) |
+| `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/shared_l2_services.sh` | [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584), [#4891](https://github.com/lightseekorg/tokenspeed/pull/4891) |
+| `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/engine_control.py` | [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584) |
+| `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/serve_dcp8.sh` | [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584) |
+| `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/serve_dwdp16_dep16.sh` | [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584), [#4891](https://github.com/lightseekorg/tokenspeed/pull/4891) |
 | `test/agentic_benchmark/kimi_k3/tokenspeed/agentic_bench.sh` | [#1187](https://github.com/lightseekorg/tokenspeed/pull/1187), [#1326](https://github.com/lightseekorg/tokenspeed/pull/1326), [#1853](https://github.com/lightseekorg/tokenspeed/pull/1853), [#2284](https://github.com/lightseekorg/tokenspeed/pull/2284) |
 | `test/agentic_benchmark/kimi_k3/tokenspeed/agentic_bench.slurm` | [#1326](https://github.com/lightseekorg/tokenspeed/pull/1326), [#1456](https://github.com/lightseekorg/tokenspeed/pull/1456), [#1853](https://github.com/lightseekorg/tokenspeed/pull/1853), [#2284](https://github.com/lightseekorg/tokenspeed/pull/2284) |
-| `test/agentic_benchmark/kimi_k3/tokenspeed/agentx.md` | [#2282](https://github.com/lightseekorg/tokenspeed/pull/2282) |
-| `test/agentic_benchmark/kimi_k3/tokenspeed/agentx.slurm` | [#2282](https://github.com/lightseekorg/tokenspeed/pull/2282) |
 | `test/agentic_benchmark/kimi_k3/tokenspeed/collect_outputs.py` | [#1187](https://github.com/lightseekorg/tokenspeed/pull/1187), [#1326](https://github.com/lightseekorg/tokenspeed/pull/1326), [#2284](https://github.com/lightseekorg/tokenspeed/pull/2284) |
 | `test/agentic_benchmark/kimi_k3/tokenspeed/configs/attn_tp8_moe_ep8.sh` | [#1187](https://github.com/lightseekorg/tokenspeed/pull/1187), [#1242](https://github.com/lightseekorg/tokenspeed/pull/1242), [#1326](https://github.com/lightseekorg/tokenspeed/pull/1326), [#2282](https://github.com/lightseekorg/tokenspeed/pull/2282), [#2284](https://github.com/lightseekorg/tokenspeed/pull/2284) |
 | `test/agentic_benchmark/kimi_k3/tokenspeed/configs/attn_tp8_moe_tp8.sh` | [#1187](https://github.com/lightseekorg/tokenspeed/pull/1187), [#1242](https://github.com/lightseekorg/tokenspeed/pull/1242), [#1326](https://github.com/lightseekorg/tokenspeed/pull/1326), [#2282](https://github.com/lightseekorg/tokenspeed/pull/2282), [#2284](https://github.com/lightseekorg/tokenspeed/pull/2284) |
-| `test/agentic_benchmark/kimi_k3/tokenspeed/inferencex-tokenspeed-metrics.patch` | [#2282](https://github.com/lightseekorg/tokenspeed/pull/2282) |
-| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/README.md` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860) |
-| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/agentx_client.sh` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860) |
-| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/aiperf-smg-routing-key-source.patch` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860) |
-| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/bench_agentx.sh` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860) |
-| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/configs/decode_dep16.sh` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860) |
+| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/README.md` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860), [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584) |
+| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/agentx_client.sh` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860), [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584) |
+| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/bench_agentx.sh` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860), [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584) |
+| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/configs/agg_dcp8.sh` | [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584) |
+| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/configs/decode_dep16.sh` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860), [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584) |
 | `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/configs/gateway.sh` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860) |
-| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/configs/prefill_dwdp16.sh` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860) |
+| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/configs/prefill_dwdp16.sh` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860), [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584) |
 | `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/configs/shared_l2.json` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860) |
-| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/configs/shared_l2_services.sh` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860) |
-| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/engine_control.py` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860) |
-| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/serve_dwdp16_dep16.sh` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860) |
+| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/configs/shared_l2_services.sh` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860), [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584) |
+| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/engine_control.py` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860), [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584) |
+| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/serve_dcp8.sh` | [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584) |
+| `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/serve_dwdp16_dep16.sh` | [#3860](https://github.com/lightseekorg/tokenspeed/pull/3860), [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584) |
 | `test/ci/deepswe/install_kimi_code.sh` | 未匹配到收录的 PR |
 | `test/ci/deepswe/kimi_code_environment.py` | 未匹配到收录的 PR |
 | `test/ci/deepswe/kimi_code_pier_agent.py` | 未匹配到收录的 PR |
@@ -104,23 +113,14 @@ collective-size hang、Kimi incremental DFlash capture，以及 Kimi-K2.7 EAGLE3
 | `test/ci/eval/kimi-k2.5-nvfp4-eagle3-evalscope-aime25.yaml` | [#806](https://github.com/lightseekorg/tokenspeed/pull/806), [#1684](https://github.com/lightseekorg/tokenspeed/pull/1684) |
 | `test/ci/eval/kimi-k2.5-nvfp4-eagle3-evalscope-gpqa-diamond.yaml` | [#806](https://github.com/lightseekorg/tokenspeed/pull/806) |
 | `test/ci/eval/kimi-k2.5-nvfp4-eagle3-evalscope-gsm8k.yaml` | [#806](https://github.com/lightseekorg/tokenspeed/pull/806) |
-| `test/ci/eval/kimi-k2.5-nvfp4-eagle3-evalscope-mmlu.yaml` | [#806](https://github.com/lightseekorg/tokenspeed/pull/806) |
-| `test/ci/eval/kimi-k2.5-nvfp4-eagle3-evalscope-ocr-bench.yaml` | [#806](https://github.com/lightseekorg/tokenspeed/pull/806) |
-| `test/ci/eval/kimi-k3-deepswe-b300.yaml` | [#1306](https://github.com/lightseekorg/tokenspeed/pull/1306), [#1315](https://github.com/lightseekorg/tokenspeed/pull/1315) |
-| `test/ci/eval/kimi-k3-mxfp4-dspark-tp8-two-node-kvv-mmmu-pro-vision-gb300-slurm.yaml` | [#1165](https://github.com/lightseekorg/tokenspeed/pull/1165), [#1280](https://github.com/lightseekorg/tokenspeed/pull/1280) |
-| `test/ci/eval/kimi-k3-mxfp4-dspark-tp8-two-node-kvv-ocr-bench-gb300-slurm.yaml` | [#1165](https://github.com/lightseekorg/tokenspeed/pull/1165), [#1280](https://github.com/lightseekorg/tokenspeed/pull/1280) |
-| `test/ci/eval/kimi-k3-mxfp4-tp16-four-node-evalscope-aime26-slurm.yaml` | [#1225](https://github.com/lightseekorg/tokenspeed/pull/1225) |
-| `test/ci/eval/kimi-k3-mxfp4-tp8-two-node-evalscope-aime26-gb300-slurm.yaml` | [#1131](https://github.com/lightseekorg/tokenspeed/pull/1131), [#1155](https://github.com/lightseekorg/tokenspeed/pull/1155), [#1225](https://github.com/lightseekorg/tokenspeed/pull/1225), [#1726](https://github.com/lightseekorg/tokenspeed/pull/1726) |
-| `test/ci/eval/kimi-k3-nvfp4-dflash2-tp8-two-node-evalscope-aime26-gb300-slurm.yaml` | 未匹配到收录的 PR |
-| `test/ci/eval/kimi-k3-nvfp4-dp16-four-node-evalscope-aime26-gb300-slurm.yaml` | [#1635](https://github.com/lightseekorg/tokenspeed/pull/1635) |
-| ... | 109 more files omitted from table; all were used for git tracing. |
+| ... | 120 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c)（2026-12-12）
-- git 追溯 PR 数: 175
+- Git 时间线核对至 [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc)（2026-12-26）
+- git 追溯 PR 数: 193
 - 原文档显式引用补充 PR 数: 31
-- 当前文档总 PR 数: 206
+- 当前文档总 PR 数: 224
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -334,6 +334,24 @@ collective-size hang、Kimi incremental DFlash capture，以及 Kimi-K2.7 EAGLE3
 | 2026-12-10 | [#4415](https://github.com/lightseekorg/tokenspeed/pull/4415) | merged | perf(dsa): optimize Kimi-K3.1 MXFP4 DSA decode front, query packing, and prefill gather | `python/tokenspeed/runtime/models/kimi_k31.py`, `test/runtime/test_kimi_k31.py` |
 | 2026-12-10 | [#4439](https://github.com/lightseekorg/tokenspeed/pull/4439) | merged | perf(kimi-k3): column-split MoE router on wide prefill chunks | `python/tokenspeed/runtime/models/kimi_k3.py`, `tokenspeed-kernel/test/nvidia/ops/gemm/test_kimi3_router_blocks.py`, `test/runtime/test_kimi_k3_moe_fork_warmup.py` |
 | 2026-12-11 | [#4495](https://github.com/lightseekorg/tokenspeed/pull/4495) | merged | perf(kimi-k3): overlap the prefill row junction with its projection GEMM in row windows | `python/tokenspeed/runtime/models/kimi_k3_comm.py`, `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_row_windows.py` |
+| 2026-12-12 | [#4584](https://github.com/lightseekorg/tokenspeed/pull/4584) | merged | test(agentx): consolidate Kimi K3 benchmarks and add K3.1 configs | `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/prefill_dwdp16.sh`, `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/decode_dep16.sh`, `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/configs/agg_dcp8.sh` |
+| 2026-12-13 | [#4558](https://github.com/lightseekorg/tokenspeed/pull/4558) | merged | perf(k3.1): cut prefill indexer launches and hide the shared expert's gather on gfx950 | `python/tokenspeed/runtime/models/kimi_k3.py`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/kimi_k3/allreduce_sharded.py`, `test/runtime/test_kimi_k3_moe_fork_warmup.py` |
+| 2026-12-14 | [#4655](https://github.com/lightseekorg/tokenspeed/pull/4655) | merged | feat(moe): support uneven DWDP weight shards and static expert placement for Kimi K3.1 | `python/tokenspeed/runtime/models/kimi_k3.py`, `python/tokenspeed/runtime/models/kimi_k31.py`, `test/runtime/test_kimi_k31.py` |
+| 2026-12-14 | [#4670](https://github.com/lightseekorg/tokenspeed/pull/4670) | merged | perf(kimi): optimize attention-DP MoE communication and fix residual buffer reuse | `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_moe_attn_dp.py` |
+| 2026-12-14 | [#4681](https://github.com/lightseekorg/tokenspeed/pull/4681) | merged | perf(moe): tune Kimi MXFP4 MegaMoE for small batches | `tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/flashinfer/kimi_mega_moe.py` |
+| 2026-12-14 | [#4672](https://github.com/lightseekorg/tokenspeed/pull/4672) | merged | fix(kimi): tune the split up projection and keep serial graphs fused | `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_moe_attn_dp.py` |
+| 2026-12-14 | [#4679](https://github.com/lightseekorg/tokenspeed/pull/4679) | merged | perf(dsa): optimize DCP indexer communication and fuse Kimi K3.1 input projections | `python/tokenspeed/runtime/models/kimi_k31.py`, `python/tokenspeed/runtime/models/kimi_k3.py`, `python/tokenspeed/runtime/models/kimi_k3_projection.py` |
+| 2026-12-16 | [#4756](https://github.com/lightseekorg/tokenspeed/pull/4756) | merged | feat(kimi): support static expert placement with attention TP groups | `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_expert_placement.py` |
+| 2026-12-16 | [#4760](https://github.com/lightseekorg/tokenspeed/pull/4760) | merged | perf(kimi): overlap MegaMoE input preparation with shared expert computation | `python/tokenspeed/runtime/models/kimi_k3.py`, `tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/flashinfer/kimi_mega_moe.py`, `test/runtime/test_kimi_k3_moe_attn_dp.py` |
+| 2026-12-16 | [#4744](https://github.com/lightseekorg/tokenspeed/pull/4744) | merged | perf(k3.1): opt-in prefill graphs on a layerwise PD prefill server | `test/runtime/test_kimi_k31.py`, `docs/recipes/kimi-k3-1-pro.md`, `python/tokenspeed/runtime/layers/attention/configs/dsa.py` |
+| 2026-12-16 | [#4385](https://github.com/lightseekorg/tokenspeed/pull/4385) | merged | perf(k3.1): faster routing and down projection in the gfx950 MoE-tail launch | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/route.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/projections.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/mix.py` |
+| 2026-12-16 | [#4386](https://github.com/lightseekorg/tokenspeed/pull/4386) | merged | perf(k3.1): run two requests' decode steps in the gfx950 MoE-tail launch | `python/tokenspeed/runtime/models/kimi_k3.py`, `tokenspeed-kernel/test/amd/gfx950/ops/model/test_kimi_k3_moe_tail_gfx950.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/route.py` |
+| 2026-12-17 | [#4771](https://github.com/lightseekorg/tokenspeed/pull/4771) | merged | perf(kimi): eliminate RSAG staging copies and fuse Add3 with all-gather | `python/tokenspeed/runtime/models/kimi_k3.py`, `python/tokenspeed/runtime/models/kimi_k3_deepep.py`, `test/runtime/test_kimi_k3_moe_attn_dp.py` |
+| 2026-12-18 | [#4830](https://github.com/lightseekorg/tokenspeed/pull/4830) | merged | docs(recipes): use DeepSeek V4.1-Flash-1214, drop GLM5/5.2, share one Kimi K2 config | `docs/recipes/kimi-k2-5-k2-6.md` |
+| 2026-12-18 | [#4891](https://github.com/lightseekorg/tokenspeed/pull/4891) | merged | test(agentx): update Kimi K3.1 AgentX recipes for FP32 KDA and optimized PD serving | `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/shared_l2_services.sh`, `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/decode_dep16.sh`, `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/prefill_dwdp16.sh` |
+| 2026-12-18 | [#4892](https://github.com/lightseekorg/tokenspeed/pull/4892) | merged | docs(agentx): link Kimi K3.1 recipes and concurrency settings on InferenceX | `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/README.md` |
+| 2026-12-24 | [#5103](https://github.com/lightseekorg/tokenspeed/pull/5103) | merged | perf(kimi-k3): keep the residual row-owned at wide decode through owner-mix AttnRes junctions | `python/tokenspeed/runtime/models/kimi_k3_comm.py`, `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_comm_arming.py` |
+| 2026-12-25 | [#5169](https://github.com/lightseekorg/tokenspeed/pull/5169) | merged | perf(kimi-k3): dispatch the experts' MXFP8 input and FP32 routing weights | `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_moe_attn_dp.py`, `test/runtime/test_kimi_k3_expert_placement.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -7573,6 +7591,569 @@ diff -- test/runtime/test_kimi_k3_row_windows.py
   - runtime: `python/tokenspeed/runtime/models/kimi_k3_comm.py` modified +203/-6; `python/tokenspeed/runtime/models/kimi_k3.py` modified +37/-18
   - tests: `test/runtime/test_kimi_k3_row_windows.py` added +637/-0; `test/runtime/test_kimi_k3_comm_arming.py` modified +48/-7; `test/runtime/test_kimi_k3_sharded_residual.py` modified +5/-1; `test/runtime/test_kimi_k3_attn_res.py` modified +1/-0
 - 验证与风险: 选中的变更文件包含测试 `test/runtime/test_kimi_k3_row_windows.py`, `test/runtime/test_kimi_k3_comm_arming.py`, `test/runtime/test_kimi_k3_sharded_residual.py`, `test/runtime/test_kimi_k3_attn_res.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #4584 - test(agentx): consolidate Kimi K3 benchmarks and add K3.1 configs
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4584
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/README.md`, `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/agentx_client.sh`, `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/bench_agentx.sh`, `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/agg_dcp8.sh`, `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/decode_dep16.sh` 等 22 个文件；关联提交 `942eb3335fa7`
+- 自动提取（不是人工审计）: GitHub files API，26 个文件，+1873/-608，可读补丁 2748 行。
+
+- `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/prefill_dwdp16.sh` added +121/-0 (121 lines); hunks: -0,0 +1,121
+- `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/decode_dep16.sh` added +116/-0 (116 lines); hunks: -0,0 +1,116
+- `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/configs/agg_dcp8.sh` added +82/-0 (82 lines); hunks: -0,0 +1,82
+- `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/agg_dcp8.sh` added +76/-0 (76 lines); hunks: -0,0 +1,76
+- `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/shared_l2_services.sh` added +69/-0 (69 lines); hunks: -0,0 +1,69
+- `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/gateway.sh` added +65/-0 (65 lines); hunks: -0,0 +1,65
+- `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/shared_l2.json` added +5/-0 (5 lines); hunks: -0,0 +1,5
+- `test/agentic_benchmark/kimi_k3/tokenspeed_agentx/configs/prefill_dwdp16.sh` modified +3/-2 (5 lines); hunks: -62,6 +62,7 @@ exec python3 -m tokenspeed.runtime.entrypoints.engine \; -79,6 +80,6 @@ exec python3 -m tokenspeed.runtime.entrypoints.engine \
+
+```diff
+diff -- test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/prefill_dwdp16.sh
+@@ -0,0 +1,121 @@
++#!/usr/bin/env bash
++# MIT License
++#
++# Copyright (c) 2026 LightSeek Foundation <contact@lightseek.org>
++#
++# Permission is hereby granted, free of charge, to any person obtaining a copy
+diff -- test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/decode_dep16.sh
+@@ -0,0 +1,116 @@
++#!/usr/bin/env bash
++# MIT License
++#
++# Copyright (c) 2026 LightSeek Foundation <contact@lightseek.org>
++#
++# Permission is hereby granted, free of charge, to any person obtaining a copy
+diff -- test/agentic_benchmark/kimi_k3/tokenspeed_agentx/configs/agg_dcp8.sh
+@@ -0,0 +1,82 @@
+```
+
+### PR #4558 - perf(k3.1): cut prefill indexer launches and hide the shared expert's gather on gfx950
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4558
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_moe_fork_warmup.py`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/kimi_k3/__init__.py`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/kimi_k3/allreduce_sharded.py`；关联提交 `b4811ec3cbef`
+- 自动提取（不是人工审计）: GitHub files API，10 个文件，+599/-63，可读补丁 1019 行。
+
+- `python/tokenspeed/runtime/models/kimi_k3.py` modified +61/-32 (93 lines); hunks: -3408,7 +3408,9 @@ def _forward_amd(; -3450,6 +3452,8 @@ def _forward_amd(; symbols: _forward_amd, route
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/kimi_k3/allreduce_sharded.py` modified +143/-3 (146 lines); hunks: -22,6 +22,7; -1318,6 +1319,7 @@ def heap_bytes(max_rows: int, world_size: int, dtype: torc...; symbols: heap_bytes, __init__, moe_row_sharded_inputs
+- `test/runtime/test_kimi_k3_moe_fork_warmup.py` modified +64/-7 (71 lines); hunks: -676,6 +676,7 @@ def reduce_partials(*args, **kwargs):; -688,13 +689,15 @@ def reduce_partials(*args, **kwargs):; symbols: reduce_partials, test_row_sharded_moe_inputs_feed_experts_and_tail, project_moe_shared, routed_stages
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/kimi_k3/__init__.py` modified +32/-0 (32 lines); hunks: -1334,6 +1334,38 @@ def moe_row_sharded_inputs(; symbols: moe_row_sharded_inputs, moe_row_sharded_inputs_and_shared, join_gather
+
+```diff
+diff -- python/tokenspeed/runtime/models/kimi_k3.py
+@@ -3408,7 +3408,9 @@ def _forward_amd(
+-        projection reads ``hidden_states`` before ``attention_gather`` joins.
++        projection reads ``hidden_states`` before ``attention_gather`` joins;
++        where the shared expert waits until the routed experts' stages split,
++        it alone joins that gather, between their gate/up and down GEMMs.
+@@ -3450,6 +3452,8 @@ def _forward_amd(
++        shared_reduced = None
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/kimi_k3/allreduce_sharded.py
+@@ -22,6 +22,7 @@
++from contextlib import AbstractContextManager
+@@ -1318,6 +1319,7 @@ def heap_bytes(max_rows: int, world_size: int, dtype: torch.dtype) -> int:
++            + allocation_bytes((MOE_INPUT_GATHER_PROGRAMS, world_size), torch.int32)
+@@ -1357,6 +1359,11 @@ def __init__(self, pull: ProducerPull, *, max_rows: int) -> None:
++        # The MoE input gather's own flags let it run while the attention
++        # activation still gathers on the side stream.
+diff -- test/runtime/test_kimi_k3_moe_fork_warmup.py
+@@ -676,6 +676,7 @@ def reduce_partials(*args, **kwargs):
+```
+
+### PR #4655 - feat(moe): support uneven DWDP weight shards and static expert placement for Kimi K3.1
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4655
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/kimi_k3.py`, `python/tokenspeed/runtime/models/kimi_k31.py`, `test/runtime/test_kimi_k31.py`；关联提交 `e44f457284d1`
+- 自动提取（不是人工审计）: GitHub files API，10 个文件，+135/-23，可读补丁 341 行。
+
+- `python/tokenspeed/runtime/models/kimi_k3.py` modified +10/-12 (22 lines); hunks: -5454,7 +5454,9 @@ def __init__(; -5466,7 +5468,9 @@ def __init__(; symbols: __init__, _try_fp8_fused_assembly
+- `python/tokenspeed/runtime/models/kimi_k31.py` modified +3/-1 (4 lines); hunks: -45,7 +45,7; -1171,6 +1171,8 @@ def _sparse_attention(; symbols: _sparse_attention, KimiK31ForConditionalGeneration, __init__
+- `test/runtime/test_kimi_k31.py` modified +29/-0 (29 lines); hunks: -64,6 +64,7; -135,6 +136,34 @@ def _load_k31_model_config(tmp_path: Path) -> ModelConfig:; symbols: _load_k31_model_config, test_k31_static_placement_preserves_logical_routes, test_config_parses_dsa_geometry_and_layer_map
+
+```diff
+diff -- python/tokenspeed/runtime/models/kimi_k3.py
+@@ -5454,7 +5454,9 @@ def __init__(
+-            partition = ExpertPartition(config.num_experts, group.rank(), group.size())
++            # Equal physical shards keep peer descriptors identical on all ranks.
++            slots = ceil_div(config.num_experts, group.size()) * group.size()
++            partition = ExpertPartition(slots, group.rank(), group.size())
+@@ -5466,7 +5468,9 @@ def __init__(
+-            self.peer_weights = MoEPeerWeights(partition=partition, store=store)
+diff -- python/tokenspeed/runtime/models/kimi_k31.py
+@@ -45,7 +45,7 @@
+-from typing import TYPE_CHECKING
++from typing import TYPE_CHECKING, ClassVar
+@@ -1171,6 +1171,8 @@ def _sparse_attention(
++    supports_expert_placement: ClassVar[bool] = True
+diff -- test/runtime/test_kimi_k31.py
+@@ -64,6 +64,7 @@
++from tokenspeed.runtime.moe.expert_location import build_expert_placement
+@@ -135,6 +136,34 @@ def _load_k31_model_config(tmp_path: Path) -> ModelConfig:
+```
+
+### PR #4670 - perf(kimi): optimize attention-DP MoE communication and fix residual buffer reuse
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4670
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_moe_attn_dp.py`；关联提交 `aaeabd4ab9b3`
+- 自动提取（不是人工审计）: GitHub files API，7 个文件，+176/-61，可读补丁 416 行。
+
+- `python/tokenspeed/runtime/models/kimi_k3.py` modified +35/-23 (58 lines); hunks: -118,6 +118,7; -2751,11 +2752,8 @@ def __init__(; symbols: __init__, _forward_attn_dp
+- `test/runtime/test_kimi_k3_moe_attn_dp.py` modified +56/-30 (86 lines); hunks: -32,11 +32,13; -553,8 +555,10 @@ def test_attn_tp_route_slices_cover_each_replica_once(; symbols: test_attn_tp_route_slices_cover_each_replica_once, test_attn_tp_ranks_route_each_row_once_and_return_replica_outputs, reference, scope
+
+```diff
+diff -- python/tokenspeed/runtime/models/kimi_k3.py
+@@ -118,6 +118,7 @@
++from tokenspeed_kernel.ops.tuning import is_warming_up
+@@ -2751,11 +2752,8 @@ def __init__(
+-        # Router (gate+topk) and shared experts run on this stream,
+-        # overlapped with the main-stream routed chain
+-        # (down_proj -> fused SiTU MoE -> up_proj). Collectives stay on the default
+-        # stream (aux-stream collectives can deadlock across ranks), except the
+diff -- test/runtime/test_kimi_k3_moe_attn_dp.py
+@@ -32,11 +32,13 @@
++from tokenspeed_kernel.ops.tuning import kernel_warmup
++from tokenspeed.runtime.execution.forward_batch_info import ForwardMode
+@@ -553,8 +555,10 @@ def test_attn_tp_route_slices_cover_each_replica_once(
++@pytest.mark.parametrize("mega_moe", [False, True])
++@pytest.mark.parametrize("mode", ["eager", "tune", "warmup", "capture"])
+-    monkeypatch, replica_rows: tuple[int, int]
+```
+
+### PR #4681 - perf(moe): tune Kimi MXFP4 MegaMoE for small batches
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4681
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/flashinfer/kimi_mega_moe.py`；关联提交 `7fc13d4ea015`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+24/-11，可读补丁 101 行。
+
+- `tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/flashinfer/kimi_mega_moe.py` modified +16/-5 (21 lines); hunks: -35,6 +35,7; -47,8 +48,7; symbols: __init__
+
+```diff
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/flashinfer/kimi_mega_moe.py
+@@ -35,6 +35,7 @@
++from dataclasses import replace
+@@ -47,8 +48,7 @@
+-# Up to 128 rows the router is one CTA; smaller capacities gain nothing.
+-_MIN_CAPACITY = 128
++_MIN_CAPACITY = 64
+@@ -290,9 +290,18 @@ def __init__(
+```
+
+### PR #4672 - fix(kimi): tune the split up projection and keep serial graphs fused
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4672
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_moe_attn_dp.py`；关联提交 `f7a146eea85c`
+- 自动提取（不是人工审计）: GitHub files API，4 个文件，+59/-18，可读补丁 158 行。
+
+- `python/tokenspeed/runtime/models/kimi_k3.py` modified +18/-10 (28 lines); hunks: -239,7 +239,7; -3927,6 +3927,14 @@ def _forward_attn_dp(; symbols: _forward_attn_dp
+- `test/runtime/test_kimi_k3_moe_attn_dp.py` modified +33/-5 (38 lines); hunks: -556,7 +556,9 @@ def test_attn_tp_route_slices_cover_each_replica_once(; -581,15 +583,21 @@ def scope(*, enable, overlap):; symbols: test_attn_tp_route_slices_cover_each_replica_once, test_attn_tp_ranks_route_each_row_once_and_return_replica_outputs, scope, gather_rows
+
+```diff
+diff -- python/tokenspeed/runtime/models/kimi_k3.py
+@@ -239,7 +239,7 @@
+-from tokenspeed.runtime.utils.cuda_stream import StreamFork
++from tokenspeed.runtime.utils.cuda_stream import StreamFork, graph_branches_overlap
+@@ -3927,6 +3927,14 @@ def _forward_attn_dp(
++        # Decode graphs split the routed up projection from add3 only where it
++        # can overlap the shared reduce-scatter. Serial captures keep the
++        # fused projection, which saves the add3 launch.
+diff -- test/runtime/test_kimi_k3_moe_attn_dp.py
+@@ -556,7 +556,9 @@ def test_attn_tp_route_slices_cover_each_replica_once(
+-@pytest.mark.parametrize("mode", ["eager", "tune", "warmup", "capture"])
++@pytest.mark.parametrize(
++    "mode", ["eager", "tune", "extend_tune", "warmup", "capture", "serial_capture"]
++)
+@@ -581,15 +583,21 @@ def scope(*, enable, overlap):
++        aux_stream=object(),
+```
+
+### PR #4679 - perf(dsa): optimize DCP indexer communication and fuse Kimi K3.1 input projections
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4679
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/kimi_k3.py`, `python/tokenspeed/runtime/models/kimi_k31.py`, `python/tokenspeed/runtime/models/kimi_k3_projection.py`, `test/runtime/distributed/test_kimi_k31_dcp.py`, `test/runtime/distributed/test_kimi_k31_dsa_bf16_projection_output_lifetime.py` 等 9 个文件；关联提交 `716a2132735e`
+- 自动提取（不是人工审计）: GitHub files API，44 个文件，+874/-374，可读补丁 2875 行。
+
+- `python/tokenspeed/runtime/models/kimi_k31.py` modified +102/-46 (148 lines); hunks: -60,6 +60,7; -417,6 +418,7 @@ def __init__(; symbols: __init__, forward
+- `python/tokenspeed/runtime/models/kimi_k3.py` modified +19/-28 (47 lines); hunks: -440,12 +440,14 @@ def __init__(; -516,6 +518,9 @@ def _make_qkv_a_projection(; symbols: __init__, _make_qkv_a_projection, decode_weights, decode_projection_parts
+- `python/tokenspeed/runtime/models/kimi_k3_projection.py` modified +18/-4 (22 lines); hunks: -275,17 +275,22 @@ def __init__(; -295,6 +300,15 @@ def __init__(; symbols: __init__, _initialize_dummy_weight, weight_loader
+- `test/runtime/test_kimi_k31.py` modified +28/-35 (63 lines); hunks: -948,7 +948,7 @@ def test_a_k31_decode_step_reads_its_query_and_index_project...; -1209,16 +1209,11 @@ def test_the_fused_key_and_head_weight_projection_matche...; symbols: test_a_k31_decode_step_reads_its_query_and_index_projections, test_the_fused_key_and_head_weight_projection_matches_the_two_gemms, test_the_decode_chain_projection_carries_the_index_keys_and_head_weights, test_the_input_projection_carries_the_index_keys_and_head_weights
+- `test/runtime/distributed/test_kimi_k31_dsa_bf16_projection_output_lifetime.py` modified +12/-10 (22 lines); hunks: -85,7 +85,7 @@ def _worker(rank, rendezvous, kind):; -161,11 +161,19 @@ def _worker(rank, rendezvous, kind):; symbols: _worker, project
+- `test/runtime/test_kimi_k3_decode_chain.py` modified +3/-3 (6 lines); hunks: -912,7 +912,7 @@ def weight(rows):; -929,12 +929,12 @@ def test_a_dsa_layer_binds_its_projection_packed_with_the_...; symbols: weight, test_a_dsa_layer_binds_its_projection_packed_with_the_index_keys
+- `test/runtime/distributed/test_kimi_k31_dcp.py` modified +2/-2 (4 lines); hunks: -248,8 +248,8 @@ def _selection_case(; symbols: _selection_case
+- `test/runtime/test_kimi_k3_moe_tail.py` modified +2/-2 (4 lines); hunks: -133,7 +133,7 @@ def _layer(*, attention=torch.bfloat16, gated=True, dense=to...; -142,7 +142,7 @@ def decode_projection_parts():; symbols: _layer, linear, decode_projection_parts, input_projection_parts
+
+```diff
+diff -- python/tokenspeed/runtime/models/kimi_k31.py
+@@ -60,6 +60,7 @@
++    plan_dense_gemm,
+@@ -417,6 +418,7 @@ def __init__(
++            indexer_output_size=config.index_head_dim + config.index_n_heads,
+@@ -454,7 +456,7 @@ def __init__(
+-        # A decode chain round's norms, q_b / wq_b projection and index-K write in one launch.
++        # Decode norms, q_b / wq_b projection and index-K write in one launch.
+diff -- python/tokenspeed/runtime/models/kimi_k3.py
+@@ -440,12 +440,14 @@ def __init__(
++        indexer_output_size: int = 0,
++        self._indexer_output_size = indexer_output_size
+@@ -516,6 +518,9 @@ def _make_qkv_a_projection(
++                    indexer_output_size=(
++                        0 if self._fused_qkv_a_fp8_layout else self._indexer_output_size
++                    ),
+diff -- python/tokenspeed/runtime/models/kimi_k3_projection.py
+@@ -275,17 +275,22 @@ def __init__(
+```
+
+### PR #4756 - feat(kimi): support static expert placement with attention TP groups
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4756
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_expert_placement.py`；关联提交 `e0c34c816b55`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+37/-29，可读补丁 156 行。
+
+- `python/tokenspeed/runtime/models/kimi_k3.py` modified +4/-6 (10 lines); hunks: -2587,9 +2587,8 @@ def _check_k3_expert_placement(; -2608,13 +2607,12 @@ def _check_k3_expert_placement(; symbols: _check_k3_expert_placement
+- `test/runtime/test_kimi_k3_expert_placement.py` modified +28/-22 (50 lines); hunks: -18,7 +18,7; -53,29 +53,30; symbols: _placement, test_k3_moe_builds_physical_slots_and_a_static_router_map, Experts, __init__
+
+```diff
+diff -- python/tokenspeed/runtime/models/kimi_k3.py
+@@ -2587,9 +2587,8 @@ def _check_k3_expert_placement(
+-    Attention DP with EP-only MoE consumes one: each rank routes its own tokens
+-    to this rank's static replica choice, and the dispatch delivers each route
+-    to the rank owning that physical slot.
++    Attention TP ranks route disjoint slices of each DP replica's rows.
++    Each rank maps its own routes to physical slots before EP dispatch.
+@@ -2608,13 +2607,12 @@ def _check_k3_expert_placement(
+diff -- test/runtime/test_kimi_k3_expert_placement.py
+@@ -18,7 +18,7 @@
+-"""Kimi-K3 expert placement: 896 routed experts on 900 slots at EP20."""
++"""Kimi-K3 static expert placement with and without local DCP groups."""
+@@ -53,29 +53,30 @@
+-def _placement(ep_rank: int, device: str) -> ExpertLocationMetadata:
+-    # Trivial placement, four GPUs per node: experts 0..3 sit on rank 0 (node
+-    # 0) and again in slots 896..899 on rank 19 (node 4).
+```
+
+### PR #4760 - perf(kimi): overlap MegaMoE input preparation with shared expert computation
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4760
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_latent_front.py`, `test/runtime/test_kimi_k3_moe_attn_dp.py`, `tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/flashinfer/kimi_mega_moe.py`；关联提交 `161261f3163a`
+- 自动提取（不是人工审计）: GitHub files API，12 个文件，+186/-97，可读补丁 619 行。
+
+- `python/tokenspeed/runtime/models/kimi_k3.py` modified +16/-17 (33 lines); hunks: -3282,6 +3282,7 @@ def _routed_experts(; -3306,6 +3307,7 @@ def _routed_experts(; symbols: _routed_experts, _forward_attn_dp
+- `tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/flashinfer/kimi_mega_moe.py` modified +11/-12 (23 lines); hunks: -206,6 +206,10 @@ def __init__(self, group, config, fleet, kernel, buffers, q...; -332,7 +336,7 @@ def __init__(; symbols: __init__, compute, prepare_kimi_mega_moe_weights, input_buffers
+- `test/runtime/test_kimi_k3_moe_attn_dp.py` modified +6/-13 (19 lines); hunks: -348,6 +348,7 @@ def experts(; -673,6 +674,7 @@ def gather_rows(; symbols: experts, gather_rows, test_attn_dp_fused_moe_keeps_inputs_local_and_owns_combine, scope
+- `test/runtime/test_kimi_k3_latent_front.py` modified +4/-0 (4 lines); hunks: -78,6 +78,9 @@ def input_buffers(self, tokens, capacity):; -88,6 +91,7 @@ def forward(; symbols: input_buffers, prepare_mega_moe_inputs, forward
+
+```diff
+diff -- python/tokenspeed/runtime/models/kimi_k3.py
+@@ -3282,6 +3282,7 @@ def _routed_experts(
++        routing_prepared: object | None = None,
+@@ -3306,6 +3307,7 @@ def _routed_experts(
++            routing_prepared=routing_prepared,
+@@ -3878,13 +3880,9 @@ def _forward_attn_dp(
+-        quant_out = None
+-            activation, scales, ids, weights = self.experts.input_buffers(
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/flashinfer/kimi_mega_moe.py
+@@ -206,6 +206,10 @@ def __init__(self, group, config, fleet, kernel, buffers, quantizer):
++    def compute(self, weights: object) -> torch.Tensor:
++        """Dispatch and compute after all other streams have joined."""
++        return self._compute(weights, output=None)
+@@ -332,7 +336,7 @@ def __init__(
+-            self.run(row, ids, scores, weights, capacity)
++            self.prepare_inputs(row, ids, scores, capacity, None).compute(weights)
+diff -- test/runtime/test_kimi_k3_moe_attn_dp.py
+@@ -348,6 +348,7 @@ def experts(
+```
+
+### PR #4744 - perf(k3.1): opt-in prefill graphs on a layerwise PD prefill server
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4744
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/kimi-k3-1-pro.md`, `test/runtime/test_kimi_k31.py`；关联提交 `eb8f015d50af`
+- 自动提取（不是人工审计）: GitHub files API，14 个文件，+219/-14，可读补丁 391 行。
+
+- `test/runtime/test_kimi_k31.py` modified +26/-0 (26 lines); hunks: -345,6 +345,32 @@ def test_dsa_padded_prefill_replay_is_admitted_on_the_prefi...; symbols: test_dsa_padded_prefill_replay_is_admitted_on_the_prefill_and_aggregated_rol, test_layerwise_prefill_graph_lifts_only_the_prefill_role_layerwise_veto, test_dsa_spec_carries_the_padded_prefill_replay_admission
+- `docs/recipes/kimi-k3-1-pro.md` modified +15/-0 (15 lines); hunks: -145,6 +145,13 @@ The following defaults, limits, and tuning options apply to...; -178,6 +185,14 @@ The following constraints apply across deployment topologies:
+- `python/tokenspeed/runtime/layers/attention/configs/dsa.py` modified +16/-10 (26 lines); hunks: -279,18 +279,24 @@ def dsa_padded_prefill_replay(; symbols: dsa_padded_prefill_replay
+- `python/tokenspeed/runtime/execution/model_executor.py` modified +5/-0 (5 lines); hunks: -553,6 +553,10 @@ class ModelExecutorConfig:; -627,6 +631,7 @@ def from_server_args(; symbols: ModelExecutorConfig, from_server_args
+- `python/tokenspeed/runtime/utils/server_args.py` modified +38/-0 (38 lines); hunks: -1100,6 +1100,10 @@ class ServerArgs:; -2144,6 +2148,25 @@ def retracting_role(self) -> bool:; symbols: ServerArgs, retracting_role, streams_kv_layerwise, replays_layerwise_prefill_graphs
+- `python/tokenspeed/runtime/execution/prefill_graph.py` modified +4/-2 (6 lines); hunks: -984,8 +984,10 @@ def capture_plan(self) -> dict[str, list[tuple[int, int | N...; symbols: capture_plan
+- `python/tokenspeed/runtime/pd/utils.py` modified +3/-1 (4 lines); hunks: -60,5 +60,7 @@ def __init__(self, device: str, gpu_id: int):; symbols: __init__, record_cache
+
+```diff
+diff -- test/runtime/test_kimi_k31.py
+@@ -345,6 +345,32 @@ def test_dsa_padded_prefill_replay_is_admitted_on_the_prefill_and_aggregated_rol
++@pytest.mark.parametrize("enable_layerwise_prefill_graph", [False, True])
++@pytest.mark.parametrize("layerwise_interval", [0, 1])
++@pytest.mark.parametrize("role", ["prefill", "decode"])
++def test_layerwise_prefill_graph_lifts_only_the_prefill_role_layerwise_veto(
++    tmp_path, role, layerwise_interval, enable_layerwise_prefill_graph
++) -> None:
+diff -- docs/recipes/kimi-k3-1-pro.md
+@@ -145,6 +145,13 @@ The following defaults, limits, and tuning options apply to the AMD launch:
++- A PD prefill server with layerwise KV transfer (the default
++  `--disaggregation-layerwise-interval 1`) replays these graphs only with
++  `--enable-layerwise-prefill-graph`. On MI355X with TP8 and KVP8, it cut
++  prefill steps of 800 to 2,048 new tokens by 23% to 48%. The graphs reserve
++  about 2.8 GB per GPU out of the KV cache, which was about 9% of a prefill
++  server's KV cache at `--gpu-memory-utilization 0.88`. See
+diff -- python/tokenspeed/runtime/layers/attention/configs/dsa.py
+@@ -279,18 +279,24 @@ def dsa_padded_prefill_replay(
+```
+
+### PR #4385 - perf(k3.1): faster routing and down projection in the gfx950 MoE-tail launch
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4385
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/down.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/mix.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/polls.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/projections.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/route.py` 等 7 个文件；关联提交 `4800811ff4e6`
+- 自动提取（不是人工审计）: GitHub files API，7 个文件，+305/-108，可读补丁 617 行。
+
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/route.py` modified +178/-72 (250 lines); hunks: -58,7 +58,10; -116,24 +119,6 @@ def wave_umax(value):; symbols: _batcher, wave_umax, route_parts, extract
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/projections.py` modified +54/-7 (61 lines); hunks: -25,9 +25,12; -61,6 +64,29 @@ def row_sum(red, row, token):; symbols: row_sum, row_rs, router, quantize_latent
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/mix.py` modified +29/-7 (36 lines); hunks: -244,8 +244,11 @@ def stage_mix(; -269,6 +272,30 @@ def stage_mix(; symbols: stage_mix
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/polls.py` modified +15/-6 (21 lines); hunks: -53,37 +53,46; symbols: poll_pairs, poll_pairs_masks
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/kernel.py` modified +13/-8 (21 lines); hunks: -282,11 +282,14 @@ def gluon_kimi_k3_moe_tail_gfx950(; -390,13 +393,8 @@ def gluon_kimi_k3_moe_tail_gfx950(; symbols: gluon_kimi_k3_moe_tail_gfx950
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/down.py` modified +10/-4 (14 lines); hunks: -101,6 +101,12 @@ def load_inter(inter, workspace, tag, S: gl.constexpr, guard):; -118,7 +124,7 @@ def down_loads(w2, w2s, experts, group, nu, b0):; symbols: load_inter, down_loads, stage_down
+- `tokenspeed-kernel/test/amd/gfx950/ops/model/test_kimi_k3_moe_tail_gfx950.py` modified +6/-4 (10 lines); hunks: -88,10 +88,12
+
+```diff
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/route.py
+@@ -58,7 +58,10 @@
+-from tokenspeed_kernel_amd.ops.gfx950.kimi_k3.moe_tail._stages.polls import poll_pairs
++from tokenspeed_kernel_amd.ops.gfx950.kimi_k3.moe_tail._stages.polls import (
++    poll_pairs,
++    poll_pairs_masks,
++)
+@@ -116,24 +119,6 @@ def wave_umax(value):
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/projections.py
+@@ -25,9 +25,12 @@
+-They read the tagged post-attention-norm rows, in quarters of 1792 columns,
+-with zero-seeded wave sums and BF16 handoffs. The latent rows are quantized
+-to MXFP4 with the ceil(amax / 6) E8M0 scale rule.
++They read the post-attention rows in quarters of 1792 columns, with
++zero-seeded wave sums and BF16 handoffs. The router takes the mixed rows
++times the norm weight before the norm's 1 / rms is known and scales its
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/mix.py
+@@ -244,8 +244,11 @@ def stage_mix(
+```
+
+### PR #4386 - perf(k3.1): run two requests' decode steps in the gfx950 MoE-tail launch
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4386
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_moe_tail.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/common.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/down.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/experts.py` 等 16 个文件；关联提交 `63fe27b0e1c6`
+- 自动提取（不是人工审计）: GitHub files API，20 个文件，+1166/-224，可读补丁 2085 行。
+
+- `python/tokenspeed/runtime/models/kimi_k3.py` modified +22/-1 (23 lines); hunks: -60,6 +60,7; -100,6 +101,7; symbols: _MoeTailBinding, serves, KimiLinearDecoderLayer, _prepare_moe_tail
+- `tokenspeed-kernel/test/amd/gfx950/ops/model/test_kimi_k3_moe_tail_gfx950.py` modified +241/-36 (277 lines); hunks: -21,7 +21,8; -45,6 +46,7; symbols: _inputs, _tail_mlp_input, _fake_quantize_mxfp4, _check
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/route.py` modified +184/-74 (258 lines); hunks: -44,6 +44,7; -58,7 +59,10; symbols: _batcher, wave_umax, route_parts, extract
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/latent.py` modified +161/-0 (161 lines); hunks: -94,6 +94,167 @@ def stage_lnorm(; symbols: stage_lnorm, _stage_lnorm_wide, _stage_lnorm_rows
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/kernel.py` modified +70/-29 (99 lines); hunks: -43,7 +43,10; -102,23 +105,21; symbols: _launch_metadata, gluon_kimi_k3_moe_tail_gfx950
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/oproj.py` modified +91/-5 (96 lines); hunks: -210,6 +210,82 @@ def stage_reduce(; -257,8 +333,18 @@ def stage_reduce(; symbols: stage_reduce, _stage_reduce_wide, _stage_reduce_rows, rearm_ar
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/contract.py` modified +68/-24 (92 lines); hunks: -26,7 +26,7; -36,6 +36,11; symbols: KimiK3MoeTailBuild, __post_init__, _expert_scratch, layout_rows
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/projections.py` modified +73/-9 (82 lines); hunks: -25,9 +25,12; -38,6 +41,7; symbols: row_sum, row_rs, router, shared_gate_up
+
+```diff
+diff -- python/tokenspeed/runtime/models/kimi_k3.py
+@@ -60,6 +60,7 @@
++from dataclasses import replace as dataclass_replace
+@@ -100,6 +101,7 @@
++    kimi_k3_moe_tail_rows,
+@@ -4281,17 +4283,22 @@ class _MoeTailBinding:
++        rows: The decode row counts the tail runs: one request's
++            (``_decode_verify_width``), and several requests' where the
+diff -- tokenspeed-kernel/test/amd/gfx950/ops/model/test_kimi_k3_moe_tail_gfx950.py
+@@ -21,7 +21,8 @@
+-import socket
++import os
++import tempfile
+@@ -45,6 +46,7 @@
++    kimi_k3_moe_tail_rows,
+@@ -88,10 +90,12 @@
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/kimi_k3/moe_tail/_stages/route.py
+@@ -44,6 +44,7 @@
+```
+
+### PR #4771 - perf(kimi): eliminate RSAG staging copies and fuse Add3 with all-gather
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4771
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/kimi_k3.py`, `python/tokenspeed/runtime/models/kimi_k3_deepep.py`, `test/runtime/test_kimi_k3_deepep.py`, `test/runtime/test_kimi_k3_moe_attn_dp.py`；关联提交 `dd1cd073d99f`
+- 自动提取（不是人工审计）: GitHub files API，22 个文件，+542/-202，可读补丁 1272 行。
+
+- `python/tokenspeed/runtime/models/kimi_k3.py` modified +20/-9 (29 lines); hunks: -127,6 +127,7; -3926,6 +3927,13 @@ def _forward_attn_dp(; symbols: _forward_attn_dp
+- `python/tokenspeed/runtime/models/kimi_k3_deepep.py` modified +1/-2 (3 lines); hunks: -251,9 +251,8 @@ def compute_shared() -> None:; symbols: compute_shared
+- `test/runtime/test_kimi_k3_moe_attn_dp.py` modified +21/-20 (41 lines); hunks: -37,6 +37,7; -410,7 +411,9 @@ def up(value, residual, shared, *, norm_weight, eps):; symbols: up, dispatch, reduce_scatter_rows, gather_rows
+- `test/runtime/test_kimi_k3_deepep.py` modified +1/-2 (3 lines); hunks: -120,8 +120,7 @@ def experts(; symbols: experts, gather
+
+```diff
+diff -- python/tokenspeed/runtime/models/kimi_k3.py
+@@ -127,6 +127,7 @@
++    acquire_token_reduce_scatter_input,
+@@ -3926,6 +3927,13 @@ def _forward_attn_dp(
++        split_projection = splits_up_proj_in_graphs and graph_phase
++        tp_group = self.mapping.attn.tp_group
++        shared_out = (
++            acquire_token_reduce_scatter_input(hidden_states, tp_group)
+diff -- python/tokenspeed/runtime/models/kimi_k3_deepep.py
+@@ -251,9 +251,8 @@ def compute_shared() -> None:
+-            # Consumed immediately by routed_expert_norm and routed_expert_up_proj.
+-                routed, group=tp.tp_group, scattered_num_tokens=counts, safe=False
++                routed, group=tp.tp_group, scattered_num_tokens=counts
+diff -- test/runtime/test_kimi_k3_moe_attn_dp.py
+@@ -37,6 +37,7 @@
++from tokenspeed.runtime.distributed.comm_backend import get_global_backend
+@@ -410,7 +411,9 @@ def up(value, residual, shared, *, norm_weight, eps):
+-            attn=SimpleNamespace(dp_rank=rank, dp_size=2, tp_rank=0, tp_size=1),
+```
+
+### PR #4830 - docs(recipes): use DeepSeek V4.1-Flash-1214, drop GLM5/5.2, share one Kimi K2 config
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4830
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/kimi-k2-5-k2-6.md`；关联提交 `735f6ec6065f`
+- 自动提取（不是人工审计）: GitHub files API，7 个文件，+57/-148，可读补丁 317 行。
+
+- `docs/recipes/kimi-k2-5-k2-6.md` modified +19/-15 (34 lines); hunks: -1,32 +1,36
+
+```diff
+diff -- docs/recipes/kimi-k2-5-k2-6.md
+@@ -1,32 +1,36 @@
+-# Kimi K2.5 / K2.6
++# Kimi K2.5 / K2.6 / K2.7
+-Use this recipe to serve Kimi K2.5 or K2.6 with remote code, long context,
+-reasoning and tool parsers, and explicit MLA and MoE backends. You can also add
+-a compatible DFlash draft to Kimi K2.6.
++Use this recipe to serve Kimi K2.5, K2.6, or K2.7 with remote code, long
+```
+
+### PR #4891 - test(agentx): update Kimi K3.1 AgentX recipes for FP32 KDA and optimized PD serving
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4891
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/README.md`, `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/bench_agentx.sh`, `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/agg_dcp8.sh`, `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/decode_dep16.sh`, `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/gateway.sh` 等 8 个文件；关联提交 `e92702fb20c6`
+- 自动提取（不是人工审计）: GitHub files API，8 个文件，+47/-25，可读补丁 191 行。
+
+- `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/shared_l2_services.sh` modified +5/-5 (10 lines); hunks: -46,16 +46,16 @@ PY
+- `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/decode_dep16.sh` modified +3/-2 (5 lines); hunks: -66,7 +66,8 @@ exec python3 -m tokenspeed.runtime.entrypoints.engine \; -99,7 +100,7 @@ exec python3 -m tokenspeed.runtime.entrypoints.engine \
+- `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/prefill_dwdp16.sh` modified +3/-1 (4 lines); hunks: -51,6 +51,7 @@ SCRIPT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd); -67,9 +68,10 @@ exec python3 -m tokenspeed.runtime.entrypoints.engine \
+- `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/agg_dcp8.sh` modified +1/-1 (2 lines); hunks: -58,7 +58,7 @@ exec ts serve \
+- `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/gateway.sh` modified +0/-2 (2 lines); hunks: -37,8 +37,6 @@ exec python3 -m smg launch \
+- `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/README.md` modified +21/-9 (30 lines); hunks: -6,7 +6,7 @@ domain.; -22,14 +22,15 @@ it is not a separate prefill engine plus multiple decode eng...
+- `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/serve_dwdp16_dep16.sh` modified +13/-4 (17 lines); hunks: -37,12 +37,17 @@ export DRAFT_MODEL_PATH="${DRAFT_MODEL_PATH:?local Inferact/...; -61,7 +66,7 @@ SRUN_ARGS=(
+- `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/bench_agentx.sh` modified +1/-1 (2 lines); hunks: -48,7 +48,7 @@ export SHARED_L2_OWNER="${SHARED_L2_OWNER:-}"
+
+```diff
+diff -- test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/shared_l2_services.sh
+@@ -46,16 +46,16 @@ PY
+-            --num-providers 16 --headroom-lcm-blocks 680 --client-timeout-s 600 \
++            --num-providers 16 --headroom-lcm-blocks 0 --client-timeout-s 600 \
+-        : "${SHARED_L2_PROVIDER_BYTES:?}" "${SHARED_L2_HEAD_PROVIDER_BYTES:?}"
++        shift
++        provider_bytes=("$@")
++        : "${SLURM_NODEID:?}"
+diff -- test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/decode_dep16.sh
+@@ -66,7 +66,8 @@ exec python3 -m tokenspeed.runtime.entrypoints.engine \
+-    --mamba-ssm-dtype bfloat16 \
++    --mamba-ssm-dtype float32 \
++    --linear-attn-history-capacity 16 \
+@@ -99,7 +100,7 @@ exec python3 -m tokenspeed.runtime.entrypoints.engine \
+-    --retraction-snapshot-host-gb 20 \
++    --retraction-snapshot-host-gb 8 \
+diff -- test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/configs/prefill_dwdp16.sh
+@@ -51,6 +51,7 @@ SCRIPT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+```
+
+### PR #4892 - docs(agentx): link Kimi K3.1 recipes and concurrency settings on InferenceX
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4892
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/README.md`；关联提交 `3ff8631b03b7`
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+5/-0，可读补丁 12 行。
+
+- `test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/README.md` modified +5/-0 (5 lines); hunks: -9,6 +9,11 @@ domain.
+
+```diff
+diff -- test/agentic_benchmark/kimi_k3.1/tokenspeed_agentx/README.md
+@@ -9,6 +9,11 @@ domain.
++For more deployment options and the latest performance-tuned configurations, see
++[TokenSpeed’s Kimi K3.1 AgentX recipes on InferenceX](https://github.com/SemiAnalysisAI/InferenceX/tree/main/inferencex-e2e/benchmarks/multi_node/srt-slurm-recipes/kimik3.1/tokens
++For the corresponding concurrency settings, search for `kimik3.1-fp4-gb300-tokenspeed`
++in [`nvidia-master.yaml`](https://github.com/SemiAnalysisAI/InferenceX/blob/main/inferencex-e2e/configs/nvidia-master.yaml).
+```
+
+### PR #5103 - perf(kimi-k3): keep the residual row-owned at wide decode through owner-mix AttnRes junctions
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/5103
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/kimi_k3.py`, `python/tokenspeed/runtime/models/kimi_k3_comm.py`, `test/runtime/test_kimi_k3_comm_arming.py`, `test/runtime/test_kimi_k3_moe_fork_warmup.py`, `test/runtime/test_kimi_k3_row_windows.py` 等 6 个文件；关联提交 `22618cc3c183`
+- 自动提取（不是人工审计）: GitHub files API，13 个文件，+1303/-34，可读补丁 1631 行。
+
+- `python/tokenspeed/runtime/models/kimi_k3_comm.py` modified +153/-14 (167 lines); hunks: -86,6 +86,8; -309,6 +311,8 @@ class K3AttnComm:; symbols: K3AttnComm, __init__, row_windows, owns_rows
+- `python/tokenspeed/runtime/models/kimi_k3.py` modified +9/-5 (14 lines); hunks: -4291,7 +4291,7 @@ def forward(; -4892,14 +4892,17 @@ def _forward_fused_attnres_graph(; symbols: forward, _forward_fused_attnres_graph, _dspark_capture_stream, _sharded_residual_stream
+- `test/runtime/test_kimi_k3_comm_arming.py` modified +177/-0 (177 lines); hunks: -1118,6 +1118,183 @@ def test_the_row_junction_takes_every_windowed_partial(m...; symbols: test_the_row_junction_takes_every_windowed_partial, _recording_owned_junction, RecordingOwnedJunction, __init__
+- `test/runtime/test_kimi_k3_row_windows.py` modified +52/-1 (53 lines); hunks: -535,8 +535,25 @@ def _ordinary_bytes() -> int:; -568,11 +585,33 @@ def _check_row_junction_survives_release() -> None:; symbols: _ordinary_bytes, _owned_rows_run, _check_row_junction_survives_release
+- `test/runtime/test_kimi_k3_sharded_residual.py` modified +38/-0 (38 lines); hunks: -477,6 +477,44 @@ def gather(owned, total):; symbols: gather, test_stream_keeps_owned_junction_widths_in_captured_decode, stream, test_stream_is_limited_to_tp8_prefill_rows
+- `test/runtime/test_kimi_k3_moe_fork_warmup.py` modified +2/-2 (4 lines); hunks: -1077,7 +1077,7 @@ def gather_prefix(*args, **kwargs):; -1112,7 +1112,7 @@ def up_proj_inject_ar(routed_latent, shared_partial, prefi...; symbols: gather_prefix, up_proj_inject_ar
+
+```diff
+diff -- python/tokenspeed/runtime/models/kimi_k3_comm.py
+@@ -86,6 +86,8 @@
++# Fewest rows whose AttnRes junctions keep each rank's residual rows (NVIDIA): a K3.1 step nets -293 us at 384, +37 at 512.
++_OWNED_JUNCTION_MIN_TOKENS = 512
+@@ -309,6 +311,8 @@ class K3AttnComm:
++    # The parity of the next owned-row gather; consecutive gathers alternate.
++    owned_gather_parity: ClassVar[int] = _kept("K3AttnComm", "owned_gather_parity", 0)
+@@ -468,6 +472,15 @@ def row_windows(
+diff -- python/tokenspeed/runtime/models/kimi_k3.py
+@@ -4291,7 +4291,7 @@ def forward(
+-                elif prefix_is_sharded and self.comm.row_columns_ready:
++                elif prefix_is_sharded and self.comm.row_columns_ready(num_tokens):
+@@ -4892,14 +4892,17 @@ def _forward_fused_attnres_graph(
+-            projection_out is not None
++            (
++                projection_out is not None
+diff -- test/runtime/test_kimi_k3_comm_arming.py
+@@ -1118,6 +1118,183 @@ def test_the_row_junction_takes_every_windowed_partial(monkeypatch):
+```
+
+### PR #5169 - perf(kimi-k3): dispatch the experts' MXFP8 input and FP32 routing weights
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/5169
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/kimi_k3.py`, `test/runtime/test_kimi_k3_expert_placement.py`, `test/runtime/test_kimi_k3_moe_attn_dp.py`；关联提交 `899b837d336a`
+- 自动提取（不是人工审计）: GitHub files API，15 个文件，+590/-41，可读补丁 931 行。
+
+- `python/tokenspeed/runtime/models/kimi_k3.py` modified +15/-2 (17 lines); hunks: -3028,6 +3028,11 @@ def __init__(; -4006,6 +4011,12 @@ def _forward_attn_dp(; symbols: __init__, _forward_attn_dp
+- `test/runtime/test_kimi_k3_moe_attn_dp.py` modified +147/-2 (149 lines); hunks: -32,6 +32,7; -103,6 +104,7 @@ def __init__(self, **kwargs):; symbols: __init__, dispatch, combine, up
+- `test/runtime/test_kimi_k3_expert_placement.py` modified +1/-0 (1 lines); hunks: -89,6 +89,7 @@ def __init__(self, **kwargs):; symbols: __init__
+
+```diff
+diff -- python/tokenspeed/runtime/models/kimi_k3.py
+@@ -3028,6 +3028,11 @@ def __init__(
++                    dispatch_format=(
++                        None
++                        if self.experts.input_quantizer is None
++                        else self.experts.input_quantizer.format
++                    ),
+@@ -4006,6 +4011,12 @@ def _forward_attn_dp(
+diff -- test/runtime/test_kimi_k3_moe_attn_dp.py
+@@ -32,6 +32,7 @@
++from tokenspeed_kernel.ops.moe.types import MoEInputQuantizer
+@@ -103,6 +104,7 @@ def __init__(self, **kwargs):
++            self.input_quantizer = None
+@@ -382,8 +384,9 @@ def dispatch(local_hidden, local_ids, local_weights, max_tokens):
+-        torch.testing.assert_close(local_weights, weights[rank, :rows])
+-        return received, ids.reshape(-1, 2), weights.reshape(-1, 2)
+diff -- test/runtime/test_kimi_k3_expert_placement.py
+@@ -89,6 +89,7 @@ def __init__(self, **kwargs):
+```
 
 ## 补漏结论
 

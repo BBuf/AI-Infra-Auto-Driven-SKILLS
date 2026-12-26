@@ -13,16 +13,16 @@ The custom loader consumes `attn_hc` and `ffn_hc` parameters separately. Under P
 | `python/sglang/srt/configs/xing4_0.py` | [#39793](https://github.com/sgl-project/sglang/pull/39793) |
 | `python/sglang/srt/function_call/xing4_0_detector.py` | [#39793](https://github.com/sgl-project/sglang/pull/39793), [#53115](https://github.com/sgl-project/sglang/pull/53115), [#53647](https://github.com/sgl-project/sglang/pull/53647) |
 | `python/sglang/srt/models/xing4_0.py` | [#39793](https://github.com/sgl-project/sglang/pull/39793), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#49189](https://github.com/sgl-project/sglang/pull/49189), [#53906](https://github.com/sgl-project/sglang/pull/53906), [#55054](https://github.com/sgl-project/sglang/pull/55054) |
-| `test/registered/moe/test_xing4_0_model.py` | [#39793](https://github.com/sgl-project/sglang/pull/39793), [#53957](https://github.com/sgl-project/sglang/pull/53957) |
+| `test/registered/moe/test_xing4_0_model.py` | [#39793](https://github.com/sgl-project/sglang/pull/39793), [#53620](https://github.com/sgl-project/sglang/pull/53620), [#53957](https://github.com/sgl-project/sglang/pull/53957) |
 | `test/registered/unit/function_call/test_xing4_0_detector.py` | [#53115](https://github.com/sgl-project/sglang/pull/53115), [#53964](https://github.com/sgl-project/sglang/pull/53964) |
 | `test/registered/unit/models/test_xing4_0_weight_loading.py` | [#53906](https://github.com/sgl-project/sglang/pull/53906) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 9
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 10
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 9
+- Total PRs in this document: 10
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -39,6 +39,7 @@ The custom loader consumes `attn_hc` and `ffn_hc` parameters separately. Under P
 | 2026-12-03 | [#55054](https://github.com/sgl-project/sglang/pull/55054) | merged | [Refactor] moe: Retire the draft MoE swap contexts and read per-model values in a model scope | `python/sglang/srt/models/xing4_0.py` |
 | 2026-12-05 | [#53957](https://github.com/sgl-project/sglang/pull/53957) | merged | [Chore] ci: Update test est_time values | `test/registered/moe/test_xing4_0_model.py` |
 | 2026-12-06 | [#53906](https://github.com/sgl-project/sglang/pull/53906) | merged | [Fix] xing4_0: Skip out-of-stage mHC weights during pipeline parallel loading | `test/registered/unit/models/test_xing4_0_weight_loading.py`, `python/sglang/srt/models/xing4_0.py` |
+| 2026-12-14 | [#53620](https://github.com/sgl-project/sglang/pull/53620) | merged | [CI] xing4_0: Move test_xing4_0_model from base-b to nightly | `test/registered/moe/test_xing4_0_model.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -305,6 +306,26 @@ diff -- python/sglang/srt/models/xing4_0.py
   - tests: `test/registered/unit/models/test_xing4_0_weight_loading.py` added +154/-0
   - runtime: `python/sglang/srt/models/xing4_0.py` modified +6/-0
 - Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_xing4_0_weight_loading.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #53620 - [CI] xing4_0: Move test_xing4_0_model from base-b to nightly
+
+- Link: https://github.com/sgl-project/sglang/pull/53620
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/moe/test_xing4_0_model.py`; associated commits `29e515d875b2`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +4/-3, 30 patch lines available.
+
+- `test/registered/moe/test_xing4_0_model.py` modified +4/-3 (7 lines); hunks: -1,17 +1,17; -38,7 +38,8 @@ def setUpClass(cls):; symbols: TestXing4_0, setUpClass, tearDownClass, test_gsm8k
+
+```diff
+diff -- test/registered/moe/test_xing4_0_model.py
+@@ -1,17 +1,17 @@
+-from sglang.srt.utils import kill_process_tree
++    terminate_and_kill_process_tree,
+-register_cuda_ci(est_time=283, stage="base-b", runner_config="2-gpu-large")
++register_cuda_ci(est_time=283, stage="nightly", runner_config="2-gpu-large")
+@@ -38,7 +38,8 @@ def setUpClass(cls):
+-        kill_process_tree(cls.process.pid)
+```
 
 ## Gap-Closure Notes
 

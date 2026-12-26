@@ -16,14 +16,14 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#38295](https://github.com/sgl-project/sglang/pull/38295), [#38404](https://github.com/sgl-project/sglang/pull/38404), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#51074](https://github.com/sgl-project/sglang/pull/51074), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
-| `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_7.mdx` | [#43829](https://github.com/sgl-project/sglang/pull/43829), [#44310](https://github.com/sgl-project/sglang/pull/44310), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/cookbook/autoregressive/OpenBMB/MiniCPM5-2B.mdx` | [#38295](https://github.com/sgl-project/sglang/pull/38295), [#43829](https://github.com/sgl-project/sglang/pull/43829), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/src/snippets/autoregressive/minicpm-v-4_6-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123) |
+| `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#38295](https://github.com/sgl-project/sglang/pull/38295), [#38404](https://github.com/sgl-project/sglang/pull/38404), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#51074](https://github.com/sgl-project/sglang/pull/51074), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#54831](https://github.com/sgl-project/sglang/pull/54831), [#57391](https://github.com/sgl-project/sglang/pull/57391), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58324](https://github.com/sgl-project/sglang/pull/58324), [#58989](https://github.com/sgl-project/sglang/pull/58989), [#61279](https://github.com/sgl-project/sglang/pull/61279) |
+| `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_7.mdx` | [#43829](https://github.com/sgl-project/sglang/pull/43829), [#44310](https://github.com/sgl-project/sglang/pull/44310), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#54831](https://github.com/sgl-project/sglang/pull/54831), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#59225](https://github.com/sgl-project/sglang/pull/59225) |
+| `docs/cookbook/autoregressive/OpenBMB/MiniCPM5-2B.mdx` | [#38295](https://github.com/sgl-project/sglang/pull/38295), [#43829](https://github.com/sgl-project/sglang/pull/43829), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58324](https://github.com/sgl-project/sglang/pull/58324) |
 | `docs/src/snippets/configs/openbmb/minicpm-v-4.7-benchmarks.jsx` | [#43829](https://github.com/sgl-project/sglang/pull/43829), [#44310](https://github.com/sgl-project/sglang/pull/44310), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
-| `docs/src/snippets/configs/openbmb/minicpm-v-4.7.jsx` | [#43829](https://github.com/sgl-project/sglang/pull/43829) |
-| `docs/src/snippets/configs/openbmb/minicpm5-2b-benchmarks.jsx` | [#38295](https://github.com/sgl-project/sglang/pull/38295), [#38375](https://github.com/sgl-project/sglang/pull/38375), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#51951](https://github.com/sgl-project/sglang/pull/51951), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
-| `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` | [#38295](https://github.com/sgl-project/sglang/pull/38295), [#38375](https://github.com/sgl-project/sglang/pull/38375), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#51951](https://github.com/sgl-project/sglang/pull/51951), [#56374](https://github.com/sgl-project/sglang/pull/56374), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
+| `docs/src/snippets/configs/openbmb/minicpm-v-4.7.jsx` | [#43829](https://github.com/sgl-project/sglang/pull/43829), [#58989](https://github.com/sgl-project/sglang/pull/58989) |
+| `docs/src/snippets/configs/openbmb/minicpm-v-4_6.jsx` | [#58989](https://github.com/sgl-project/sglang/pull/58989) |
+| `docs/src/snippets/configs/openbmb/minicpm5-2b-benchmarks.jsx` | [#38295](https://github.com/sgl-project/sglang/pull/38295), [#38375](https://github.com/sgl-project/sglang/pull/38375), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#51951](https://github.com/sgl-project/sglang/pull/51951), [#57391](https://github.com/sgl-project/sglang/pull/57391), [#58324](https://github.com/sgl-project/sglang/pull/58324) |
+| `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` | [#38295](https://github.com/sgl-project/sglang/pull/38295), [#38375](https://github.com/sgl-project/sglang/pull/38375), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#51951](https://github.com/sgl-project/sglang/pull/51951), [#56374](https://github.com/sgl-project/sglang/pull/56374), [#57391](https://github.com/sgl-project/sglang/pull/57391), [#58324](https://github.com/sgl-project/sglang/pull/58324), [#58989](https://github.com/sgl-project/sglang/pull/58989) |
 | `python/sglang/cli/_commands/openbmb--MiniCPM-V-4.7-1B.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/openbmb--MiniCPM-V-4.7-35B-A3B-FP8.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/openbmb--MiniCPM-V-4.7-35B-A3B-int4.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
@@ -32,7 +32,7 @@
 | `python/sglang/kernels/jit/csrc/minicpm_sala/get_block_table.cuh` | [#30360](https://github.com/sgl-project/sglang/pull/30360), [#47300](https://github.com/sgl-project/sglang/pull/47300), [#50787](https://github.com/sgl-project/sglang/pull/50787) |
 | `python/sglang/kernels/ops/attention/minicpm_sala/__init__.py` | [#41243](https://github.com/sgl-project/sglang/pull/41243), [#50805](https://github.com/sgl-project/sglang/pull/50805) |
 | `python/sglang/kernels/ops/attention/minicpm_sala/get_block_table.py` | [#41243](https://github.com/sgl-project/sglang/pull/41243) |
-| `python/sglang/srt/arg_groups/model_overrides/minicpm.py` | [#37087](https://github.com/sgl-project/sglang/pull/37087), [#37436](https://github.com/sgl-project/sglang/pull/37436), [#40971](https://github.com/sgl-project/sglang/pull/40971), [#41818](https://github.com/sgl-project/sglang/pull/41818), [#49300](https://github.com/sgl-project/sglang/pull/49300) |
+| `python/sglang/srt/arg_groups/model_overrides/minicpm.py` | [#37087](https://github.com/sgl-project/sglang/pull/37087), [#37436](https://github.com/sgl-project/sglang/pull/37436), [#40971](https://github.com/sgl-project/sglang/pull/40971), [#41818](https://github.com/sgl-project/sglang/pull/41818), [#49300](https://github.com/sgl-project/sglang/pull/49300), [#60271](https://github.com/sgl-project/sglang/pull/60271) |
 | `python/sglang/srt/arg_groups/model_overrides/minicpmv.py` | [#37087](https://github.com/sgl-project/sglang/pull/37087), [#40971](https://github.com/sgl-project/sglang/pull/40971), [#41993](https://github.com/sgl-project/sglang/pull/41993) |
 | `python/sglang/srt/configs/minicpm.py` | [#30360](https://github.com/sgl-project/sglang/pull/30360) |
 | `python/sglang/srt/configs/minicpm5.py` | [#52071](https://github.com/sgl-project/sglang/pull/52071) |
@@ -47,14 +47,14 @@
 | `python/sglang/srt/layers/attention/minicpm/fuse_kernel.py` | [#30360](https://github.com/sgl-project/sglang/pull/30360) |
 | `python/sglang/srt/layers/attention/minicpm/sparse_kernels.py` | [#30360](https://github.com/sgl-project/sglang/pull/30360) |
 | `python/sglang/srt/layers/attention/minicpm/sparse_utils.py` | [#30360](https://github.com/sgl-project/sglang/pull/30360), [#46990](https://github.com/sgl-project/sglang/pull/46990), [#53348](https://github.com/sgl-project/sglang/pull/53348) |
-| `python/sglang/srt/models/minicpm.py` | [#602](https://github.com/sgl-project/sglang/pull/602), [#619](https://github.com/sgl-project/sglang/pull/619), [#628](https://github.com/sgl-project/sglang/pull/628), [#790](https://github.com/sgl-project/sglang/pull/790), [#807](https://github.com/sgl-project/sglang/pull/807), [#953](https://github.com/sgl-project/sglang/pull/953), [#1057](https://github.com/sgl-project/sglang/pull/1057), [#1201](https://github.com/sgl-project/sglang/pull/1201), [#1242](https://github.com/sgl-project/sglang/pull/1242), [#1253](https://github.com/sgl-project/sglang/pull/1253), [#1305](https://github.com/sgl-project/sglang/pull/1305), [#1392](https://github.com/sgl-project/sglang/pull/1392), ... (35 total) |
-| `python/sglang/srt/models/minicpm3.py` | [#1305](https://github.com/sgl-project/sglang/pull/1305), [#1371](https://github.com/sgl-project/sglang/pull/1371), [#1392](https://github.com/sgl-project/sglang/pull/1392), [#1420](https://github.com/sgl-project/sglang/pull/1420), [#1447](https://github.com/sgl-project/sglang/pull/1447), [#1543](https://github.com/sgl-project/sglang/pull/1543), [#1596](https://github.com/sgl-project/sglang/pull/1596), [#1658](https://github.com/sgl-project/sglang/pull/1658), [#1856](https://github.com/sgl-project/sglang/pull/1856), [#2077](https://github.com/sgl-project/sglang/pull/2077), [#2215](https://github.com/sgl-project/sglang/pull/2215), [#2285](https://github.com/sgl-project/sglang/pull/2285), ... (34 total) |
+| `python/sglang/srt/models/minicpm.py` | [#602](https://github.com/sgl-project/sglang/pull/602), [#619](https://github.com/sgl-project/sglang/pull/619), [#628](https://github.com/sgl-project/sglang/pull/628), [#790](https://github.com/sgl-project/sglang/pull/790), [#807](https://github.com/sgl-project/sglang/pull/807), [#953](https://github.com/sgl-project/sglang/pull/953), [#1057](https://github.com/sgl-project/sglang/pull/1057), [#1201](https://github.com/sgl-project/sglang/pull/1201), [#1242](https://github.com/sgl-project/sglang/pull/1242), [#1253](https://github.com/sgl-project/sglang/pull/1253), [#1305](https://github.com/sgl-project/sglang/pull/1305), [#1392](https://github.com/sgl-project/sglang/pull/1392), ... (36 total) |
+| `python/sglang/srt/models/minicpm3.py` | [#1305](https://github.com/sgl-project/sglang/pull/1305), [#1371](https://github.com/sgl-project/sglang/pull/1371), [#1392](https://github.com/sgl-project/sglang/pull/1392), [#1420](https://github.com/sgl-project/sglang/pull/1420), [#1447](https://github.com/sgl-project/sglang/pull/1447), [#1543](https://github.com/sgl-project/sglang/pull/1543), [#1596](https://github.com/sgl-project/sglang/pull/1596), [#1658](https://github.com/sgl-project/sglang/pull/1658), [#1856](https://github.com/sgl-project/sglang/pull/1856), [#2077](https://github.com/sgl-project/sglang/pull/2077), [#2215](https://github.com/sgl-project/sglang/pull/2215), [#2285](https://github.com/sgl-project/sglang/pull/2285), ... (35 total) |
 | `python/sglang/srt/models/minicpm5.py` | [#52071](https://github.com/sgl-project/sglang/pull/52071), [#55847](https://github.com/sgl-project/sglang/pull/55847) |
-| `python/sglang/srt/models/minicpmo.py` | [#3023](https://github.com/sgl-project/sglang/pull/3023), [#4754](https://github.com/sgl-project/sglang/pull/4754), [#4859](https://github.com/sgl-project/sglang/pull/4859), [#5349](https://github.com/sgl-project/sglang/pull/5349), [#5888](https://github.com/sgl-project/sglang/pull/5888), [#6187](https://github.com/sgl-project/sglang/pull/6187), [#6355](https://github.com/sgl-project/sglang/pull/6355), [#6603](https://github.com/sgl-project/sglang/pull/6603), [#7612](https://github.com/sgl-project/sglang/pull/7612), [#8075](https://github.com/sgl-project/sglang/pull/8075), [#8416](https://github.com/sgl-project/sglang/pull/8416), [#11479](https://github.com/sgl-project/sglang/pull/11479), ... (25 total) |
-| `python/sglang/srt/models/minicpmv.py` | [#2785](https://github.com/sgl-project/sglang/pull/2785), [#2975](https://github.com/sgl-project/sglang/pull/2975), [#2977](https://github.com/sgl-project/sglang/pull/2977), [#3023](https://github.com/sgl-project/sglang/pull/3023), [#3790](https://github.com/sgl-project/sglang/pull/3790), [#4229](https://github.com/sgl-project/sglang/pull/4229), [#4466](https://github.com/sgl-project/sglang/pull/4466), [#4661](https://github.com/sgl-project/sglang/pull/4661), [#4754](https://github.com/sgl-project/sglang/pull/4754), [#5764](https://github.com/sgl-project/sglang/pull/5764), [#5888](https://github.com/sgl-project/sglang/pull/5888), [#6494](https://github.com/sgl-project/sglang/pull/6494), ... (36 total) |
+| `python/sglang/srt/models/minicpmo.py` | [#3023](https://github.com/sgl-project/sglang/pull/3023), [#4754](https://github.com/sgl-project/sglang/pull/4754), [#4859](https://github.com/sgl-project/sglang/pull/4859), [#5349](https://github.com/sgl-project/sglang/pull/5349), [#5888](https://github.com/sgl-project/sglang/pull/5888), [#6187](https://github.com/sgl-project/sglang/pull/6187), [#6355](https://github.com/sgl-project/sglang/pull/6355), [#6603](https://github.com/sgl-project/sglang/pull/6603), [#7612](https://github.com/sgl-project/sglang/pull/7612), [#8075](https://github.com/sgl-project/sglang/pull/8075), [#8416](https://github.com/sgl-project/sglang/pull/8416), [#11479](https://github.com/sgl-project/sglang/pull/11479), ... (26 total) |
+| `python/sglang/srt/models/minicpmv.py` | [#2785](https://github.com/sgl-project/sglang/pull/2785), [#2975](https://github.com/sgl-project/sglang/pull/2975), [#2977](https://github.com/sgl-project/sglang/pull/2977), [#3023](https://github.com/sgl-project/sglang/pull/3023), [#3790](https://github.com/sgl-project/sglang/pull/3790), [#4229](https://github.com/sgl-project/sglang/pull/4229), [#4466](https://github.com/sgl-project/sglang/pull/4466), [#4661](https://github.com/sgl-project/sglang/pull/4661), [#4754](https://github.com/sgl-project/sglang/pull/4754), [#5764](https://github.com/sgl-project/sglang/pull/5764), [#5888](https://github.com/sgl-project/sglang/pull/5888), [#6494](https://github.com/sgl-project/sglang/pull/6494), ... (37 total) |
 | `python/sglang/srt/models/minicpmv_vit.py` | [#24013](https://github.com/sgl-project/sglang/pull/24013), [#24855](https://github.com/sgl-project/sglang/pull/24855), [#48781](https://github.com/sgl-project/sglang/pull/48781) |
 | `python/sglang/srt/multimodal/processors/minicpm.py` | [#5888](https://github.com/sgl-project/sglang/pull/5888), [#6003](https://github.com/sgl-project/sglang/pull/6003), [#7581](https://github.com/sgl-project/sglang/pull/7581), [#7629](https://github.com/sgl-project/sglang/pull/7629), [#7924](https://github.com/sgl-project/sglang/pull/7924), [#8075](https://github.com/sgl-project/sglang/pull/8075), [#8107](https://github.com/sgl-project/sglang/pull/8107), [#14644](https://github.com/sgl-project/sglang/pull/14644), [#15911](https://github.com/sgl-project/sglang/pull/15911), [#16152](https://github.com/sgl-project/sglang/pull/16152), [#19614](https://github.com/sgl-project/sglang/pull/19614), [#19749](https://github.com/sgl-project/sglang/pull/19749), ... (18 total) |
-| `python/sglang/srt/multimodal/processors/minicpmv4_6.py` | [#24751](https://github.com/sgl-project/sglang/pull/24751), [#24855](https://github.com/sgl-project/sglang/pull/24855), [#41993](https://github.com/sgl-project/sglang/pull/41993), [#47731](https://github.com/sgl-project/sglang/pull/47731) |
+| `python/sglang/srt/multimodal/processors/minicpmv4_6.py` | [#24751](https://github.com/sgl-project/sglang/pull/24751), [#24855](https://github.com/sgl-project/sglang/pull/24855), [#41993](https://github.com/sgl-project/sglang/pull/41993), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#60237](https://github.com/sgl-project/sglang/pull/60237) |
 | `python/sglang/srt/multimodal/processors/minicpmv4_7.py` | [#41993](https://github.com/sgl-project/sglang/pull/41993) |
 | `test/registered/kernels/benchmark/attention/minicpm_sala/bench_get_block_table.py` | [#41243](https://github.com/sgl-project/sglang/pull/41243), [#48053](https://github.com/sgl-project/sglang/pull/48053) |
 | `test/registered/kernels/ops/attention/minicpm_sala/test_get_block_table.py` | [#41243](https://github.com/sgl-project/sglang/pull/41243), [#48053](https://github.com/sgl-project/sglang/pull/48053), [#51524](https://github.com/sgl-project/sglang/pull/51524) |
@@ -66,10 +66,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 169
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 178
 - 原文档显式引用补充 PR 数: 1
-- 当前文档总 PR 数: 170
+- 当前文档总 PR 数: 179
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -247,6 +247,15 @@
 | 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/minicpmv.py` |
 | 2026-12-10 | [#56374](https://github.com/sgl-project/sglang/pull/56374) | merged | [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for LLaDA-2.1, Intern-S2-Mobius, MiniCPM5-2B, and LFM3 | `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` |
 | 2026-12-12 | [#57391](https://github.com/sgl-project/sglang/pull/57391) | merged | [Refactor] benchmark: Rename the three entries and remove `offline_throughput` | `docs/src/snippets/configs/openbmb/minicpm-v-4.7-benchmarks.jsx`, `docs/src/snippets/configs/openbmb/minicpm5-2b-benchmarks.jsx`, `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` |
+| 2026-12-13 | [#54831](https://github.com/sgl-project/sglang/pull/54831) | merged | [Doc] cookbook: Reorganize sidebar and add interactive model directory | `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx`, `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_7.mdx` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx`, `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_7.mdx`, `docs/cookbook/autoregressive/OpenBMB/MiniCPM5-2B.mdx` |
+| 2026-12-17 | [#58989](https://github.com/sgl-project/sglang/pull/58989) | merged | [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy | `docs/src/snippets/configs/openbmb/minicpm-v-4_6.jsx`, `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx`, `docs/src/snippets/configs/openbmb/minicpm-v-4.7.jsx` |
+| 2026-12-18 | [#59225](https://github.com/sgl-project/sglang/pull/59225) | merged | [Doc] docs: Polish site-wide layout, accessibility, icons, and configs | `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_7.mdx` |
+| 2026-12-19 | [#58324](https://github.com/sgl-project/sglang/pull/58324) | merged | [Doc] docker: Point docs at the per-family lmsysorg Docker Hub repos | `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx`, `docs/src/snippets/configs/openbmb/minicpm5-2b-benchmarks.jsx`, `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx` |
+| 2026-12-20 | [#59086](https://github.com/sgl-project/sglang/pull/59086) | merged | [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup | `python/sglang/srt/models/minicpm.py`, `python/sglang/srt/models/minicpm3.py`, `python/sglang/srt/models/minicpmv.py` |
+| 2026-12-22 | [#60237](https://github.com/sgl-project/sglang/pull/60237) | merged | [Fix] multimodal: Fix MiniCPM-V 4.6/4.7 video preprocessing CUDA/CPU device mismatch | `python/sglang/srt/multimodal/processors/minicpmv4_6.py` |
+| 2026-12-24 | [#60271](https://github.com/sgl-project/sglang/pull/60271) | merged | [Refactor] env: Remove redundant runtime switches and unused private arguments | `python/sglang/srt/arg_groups/model_overrides/minicpm.py` |
+| 2026-12-24 | [#61279](https://github.com/sgl-project/sglang/pull/61279) | merged | [Doc] docs: Migrate python -m sglang.launch_server examples to sglang serve | `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx` |
 
 ## 逐 PR diff 审计卡
 
@@ -5709,6 +5718,228 @@ diff -- docs/src/snippets/configs/openbmb/minicpm5-2b.jsx
   - docs: `docs/src/snippets/configs/openbmb/minicpm-v-4.7-benchmarks.jsx` modified +18/-18; `docs/src/snippets/configs/openbmb/minicpm5-2b-benchmarks.jsx` modified +2/-2; `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` modified +1/-1; `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx` modified +6/-6
   - runtime: `python/sglang/srt/models/torch_native_llama.py` modified +2/-2; `python/sglang/srt/models/zaya.py` modified +1/-1; `python/sglang/benchmark/serving.py` modified +13/-2915; `python/sglang/benchmark/server_traffic.py` added +2923/-0
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py`, `python/sglang/benchmark/serving.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #54831 - [Doc] cookbook: Reorganize sidebar and add interactive model directory
+
+- 链接: https://github.com/sgl-project/sglang/pull/54831
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx`, `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_7.mdx`；关联提交 `4629df29925d`
+- 自动提取（不是人工审计）: GitHub files API，128 个文件，+1671/-381，可读补丁 2898 行。
+
+- `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx` modified +1/-0 (1 lines); hunks: -3,6 +3,7 @@ title: MiniCPM-V 4.6
+- `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_7.mdx` modified +1/-0 (1 lines); hunks: -3,6 +3,7 @@ title: MiniCPM-V 4.7
+
+```diff
+diff -- docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx
+@@ -3,6 +3,7 @@ title: MiniCPM-V 4.6
++capabilities: [vlm, mllm, vqa, video-understanding]
+diff -- docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_7.mdx
+@@ -3,6 +3,7 @@ title: MiniCPM-V 4.7
++capabilities: [vlm, mllm, vqa, video-understanding]
+```
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- 链接: https://github.com/sgl-project/sglang/pull/57938
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx`, `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_7.mdx`, `docs/cookbook/autoregressive/OpenBMB/MiniCPM5-2B.mdx`；关联提交 `3babbdb3af84`
+- 自动提取（不是人工审计）: GitHub files API，198 个文件，+956/-577，可读补丁 3352 行。
+
+- `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx` modified +3/-1 (4 lines); hunks: -3,9 +3,11 @@ title: MiniCPM-V 4.6
+- `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_7.mdx` modified +3/-1 (4 lines); hunks: -3,9 +3,11 @@ title: MiniCPM-V 4.7
+- `docs/cookbook/autoregressive/OpenBMB/MiniCPM5-2B.mdx` modified +3/-0 (3 lines); hunks: -2,8 +2,11
+
+```diff
+diff -- docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx
+@@ -3,9 +3,11 @@ title: MiniCPM-V 4.6
+-capabilities: [vlm, mllm, vqa, video-understanding]
++capabilities: [vlm, mllm, vqa, video-understanding, reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=vlm">VLM</a><a href="/cookbook/browse/by-m
+diff -- docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_7.mdx
+@@ -3,9 +3,11 @@ title: MiniCPM-V 4.7
+-capabilities: [vlm, mllm, vqa, video-understanding]
++capabilities: [vlm, mllm, vqa, video-understanding, moe, reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=vlm">VLM</a><a href="/cookbook/browse/by-m
+diff -- docs/cookbook/autoregressive/OpenBMB/MiniCPM5-2B.mdx
+@@ -2,8 +2,11 @@
++capabilities: [reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=reasoning">Reasoning</a><a href="/cookbook
+```
+
+### PR #58989 - [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy
+
+- 链接: https://github.com/sgl-project/sglang/pull/58989
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx`, `docs/src/snippets/configs/openbmb/minicpm-v-4.7.jsx`, `docs/src/snippets/configs/openbmb/minicpm-v-4_6.jsx`, `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx`；关联提交 `6db9b2958649`
+- 自动提取（不是人工审计）: GitHub files API，268 个文件，+17824/-17086，可读补丁 38126 行。
+
+- `docs/src/snippets/configs/openbmb/minicpm-v-4_6.jsx` added +287/-0 (287 lines); hunks: -0,0 +1,287
+- `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` modified +2/-2 (4 lines); hunks: -55,7 +55,7 @@ export const config = {; -93,7 +93,7 @@ export const config = {
+- `docs/src/snippets/configs/openbmb/minicpm-v-4.7.jsx` modified +1/-1 (2 lines); hunks: -34,7 +34,7 @@ export const config = {
+- `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx` modified +3/-2 (5 lines); hunks: -49,9 +49,10 @@ For the general SGLang installation guide (PyPI, source, Dock...
+
+```diff
+diff -- docs/src/snippets/configs/openbmb/minicpm-v-4_6.jsx
+@@ -0,0 +1,287 @@
++// Migrated from legacy minicpm-v-4_6-deployment.jsx to unified <Deployment /> config.
++export const config = (() => {
++  // NVIDIA platforms listed in chronological generation order:
++  //   - A100 (Ampere, sm_80): FA3 falls back to flashinfer.
++  //   - H100 / H200 (Hopper, sm_90a): same kernel family.
++  //   - B200 (Blackwell, sm_100a): sglang auto-picks trtllm_mha; pinned
+diff -- docs/src/snippets/configs/openbmb/minicpm5-2b.jsx
+@@ -55,7 +55,7 @@ export const config = {
+-      title: "Speculative Decoding",
++      title: "Speculative",
+@@ -93,7 +93,7 @@ export const config = {
+-  // Reproduce command for the Benchmark card's "⚡ Reproduce" modal. No
++  // Reproduce command for the Benchmark card's "Reproduce" modal. No
+diff -- docs/src/snippets/configs/openbmb/minicpm-v-4.7.jsx
+@@ -34,7 +34,7 @@ export const config = {
+-      title: "Speculative Decoding",
+```
+
+### PR #59225 - [Doc] docs: Polish site-wide layout, accessibility, icons, and configs
+
+- 链接: https://github.com/sgl-project/sglang/pull/59225
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_7.mdx`；关联提交 `5c9fe937312f`
+- 自动提取（不是人工审计）: GitHub files API，129 个文件，+2562/-1586，可读补丁 8848 行。
+
+- `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_7.mdx` modified +2/-2 (4 lines); hunks: -330,7 +330,7 @@ Prompt token counts from the validation probes. The counts d...; -340,7 +340,7 @@ Prompt token counts from the validation probes. The counts d...
+
+```diff
+diff -- docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_7.mdx
+@@ -330,7 +330,7 @@ Prompt token counts from the validation probes. The counts depend on the image s
+-      <td style={{padding: "9px 12px", backgroundColor: "rgba(255,255,255,0.02)"}}>none (<code>"16x"</code>)</td>
++      <td style={{padding: "9px 12px", backgroundColor: "rgba(255,255,255,0.02)"}}>none (<code>{"\"16x\""}</code>)</td>
+@@ -340,7 +340,7 @@ Prompt token counts from the validation probes. The counts depend on the image s
+-      <td style={{padding: "9px 12px", backgroundColor: "rgba(255,255,255,0.02)"}}>none (<code>"16x"</code>)</td>
++      <td style={{padding: "9px 12px", backgroundColor: "rgba(255,255,255,0.02)"}}>none (<code>{"\"16x\""}</code>)</td>
+```
+
+### PR #58324 - [Doc] docker: Point docs at the per-family lmsysorg Docker Hub repos
+
+- 链接: https://github.com/sgl-project/sglang/pull/58324
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx`, `docs/cookbook/autoregressive/OpenBMB/MiniCPM5-2B.mdx`, `docs/src/snippets/configs/openbmb/minicpm5-2b-benchmarks.jsx`, `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx`；关联提交 `7ee124b5277c`
+- 自动提取（不是人工审计）: GitHub files API，57 个文件，+158/-136，可读补丁 846 行。
+
+- `docs/src/snippets/configs/openbmb/minicpm5-2b.jsx` modified +4/-4 (8 lines); hunks: -111,10 +111,10 @@ export const config = {
+- `docs/src/snippets/configs/openbmb/minicpm5-2b-benchmarks.jsx` modified +1/-1 (2 lines); hunks: -1,7 +1,7
+- `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx` modified +2/-2 (4 lines); hunks: -34,7 +34,7 @@ Pull the nightly Docker image (rolling tag, tracks `main`):; -301,7 +301,7 @@ To get the final natural-language answer, feed the tool's re...
+- `docs/cookbook/autoregressive/OpenBMB/MiniCPM5-2B.mdx` modified +1/-1 (2 lines); hunks: -32,7 +32,7 @@ Then run the **Python** output of the command panel below in t...
+- `python/sglang/srt/mem_cache/storage/flexkv/README.md` modified +3/-3 (6 lines); hunks: -16,7 +16,7 @@ exercised. Adjust paths / model / GPU as needed.; -32,7 +32,7 @@ docker run -d --name flexkv-sglang \
+
+```diff
+diff -- docs/src/snippets/configs/openbmb/minicpm5-2b.jsx
+@@ -111,10 +111,10 @@ export const config = {
+-    h200:    "lmsysorg/sglang:dev",
+-    rtxpro6000: "lmsysorg/sglang:dev",
+-    rtx5090: "lmsysorg/sglang:dev",
+-    "dgx-spark": "lmsysorg/sglang:dev",
++    h200:    "lmsysorg/sglang-nightly:dev",
++    rtxpro6000: "lmsysorg/sglang-nightly:dev",
+diff -- docs/src/snippets/configs/openbmb/minicpm5-2b-benchmarks.jsx
+@@ -1,7 +1,7 @@
+-// RTX 5090 32GB (`zijiexia-5090-1gpu`, `lmsysorg/sglang:dev` @ 30705c004c) with
++// RTX 5090 32GB (`zijiexia-5090-1gpu`, `lmsysorg/sglang-nightly:dev` @ 30705c004c) with
+diff -- docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx
+@@ -34,7 +34,7 @@ Pull the nightly Docker image (rolling tag, tracks `main`):
+-docker pull lmsysorg/sglang:dev
++docker pull lmsysorg/sglang-nightly:dev
+@@ -301,7 +301,7 @@ To get the final natural-language answer, feed the tool's result back as a `tool
+-- Docker Image: `lmsysorg/sglang:dev` (transformers 5.6.0, sgl-kernel 0.4.2.post1)
+```
+
+### PR #59086 - [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup
+
+- 链接: https://github.com/sgl-project/sglang/pull/59086
+- 状态/时间: merged / 2026-12-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/minicpm.py`, `python/sglang/srt/models/minicpm3.py`, `python/sglang/srt/models/minicpmo.py`, `python/sglang/srt/models/minicpmv.py`；关联提交 `38aa6c343b0e`
+- 自动提取（不是人工审计）: GitHub files API，331 个文件，+7634/-15000，可读补丁 36306 行。
+
+- `python/sglang/srt/models/minicpm.py` modified +3/-14 (17 lines); hunks: -26,9 +26,9; -57,19 +57,8 @@ def __init__(; symbols: __init__
+- `python/sglang/srt/models/minicpm3.py` modified +3/-14 (17 lines); hunks: -25,9 +25,9; -57,19 +57,8 @@ def __init__(; symbols: __init__
+- `python/sglang/srt/models/minicpmv.py` modified +2/-9 (11 lines); hunks: -57,7 +57,7; -1530,14 +1530,7 @@ def load_weights(self, weights: Iterable[Tuple[str, torch...; symbols: load_weights
+- `python/sglang/srt/models/minicpmo.py` modified +2/-8 (10 lines); hunks: -44,6 +44,7; -1700,14 +1701,7 @@ def forward(; symbols: forward, load_weights
+
+```diff
+diff -- python/sglang/srt/models/minicpm.py
+@@ -26,9 +26,9 @@
+-    MergedColumnParallelLinear,
++    init_gated_mlp_projections,
+@@ -57,19 +57,8 @@ def __init__(
+-        self.gate_up_proj = MergedColumnParallelLinear(
+-            hidden_size,
+-            [intermediate_size] * 2,
+diff -- python/sglang/srt/models/minicpm3.py
+@@ -25,9 +25,9 @@
+-    MergedColumnParallelLinear,
++    init_gated_mlp_projections,
+@@ -57,19 +57,8 @@ def __init__(
+-        self.gate_up_proj = MergedColumnParallelLinear(
+-            hidden_size,
+-            [intermediate_size] * 2,
+diff -- python/sglang/srt/models/minicpmv.py
+@@ -57,7 +57,7 @@
+```
+
+### PR #60237 - [Fix] multimodal: Fix MiniCPM-V 4.6/4.7 video preprocessing CUDA/CPU device mismatch
+
+- 链接: https://github.com/sgl-project/sglang/pull/60237
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/multimodal/processors/minicpmv4_6.py`；关联提交 `e97f27cfc124`
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+4/-1，可读补丁 19 行。
+
+- `python/sglang/srt/multimodal/processors/minicpmv4_6.py` modified +4/-1 (5 lines); hunks: -243,7 +243,9 @@ def pad_divisor(self) -> int:; -315,6 +317,7 @@ class MiniCPMV4_6MultimodalProcessor(BaseMultimodalProcessor):; symbols: pad_divisor, _normalize, __call__, MiniCPMV4_6MultimodalProcessor
+
+```diff
+diff -- python/sglang/srt/multimodal/processors/minicpmv4_6.py
+@@ -243,7 +243,9 @@ def pad_divisor(self) -> int:
+-        return (t - self.image_mean.to(t.dtype)) / self.image_std.to(t.dtype)
++        mean = self.image_mean.to(device=t.device, dtype=t.dtype)
++        std = self.image_std.to(device=t.device, dtype=t.dtype)
++        return (t - mean) / std
+@@ -315,6 +317,7 @@ class MiniCPMV4_6MultimodalProcessor(BaseMultimodalProcessor):
++    gpu_video_decode = False
+```
+
+### PR #60271 - [Refactor] env: Remove redundant runtime switches and unused private arguments
+
+- 链接: https://github.com/sgl-project/sglang/pull/60271
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/arg_groups/model_overrides/minicpm.py`；关联提交 `2bc4165345a5`
+- 自动提取（不是人工审计）: GitHub files API，321 个文件，+1749/-2781，可读补丁 11192 行。
+
+- `python/sglang/srt/arg_groups/model_overrides/minicpm.py` modified +1/-18 (19 lines); hunks: -7,7 +7,6; -25,23 +24,7 @@ def _minicpm_sala_overrides(server_args: Any, hf_config: Any)...; symbols: _minicpm_sala_overrides
+
+```diff
+diff -- python/sglang/srt/arg_groups/model_overrides/minicpm.py
+@@ -7,7 +7,6 @@
+-from sglang.srt.environ import envs
+@@ -25,23 +24,7 @@ def _minicpm_sala_overrides(server_args: Any, hf_config: Any) -> dict:
+-    if envs.SGLANG_MINICPM_FORCE_DENSE.get():
+-        dense_backends = {
+-            "minicpm_flashattn": ("fa4" if get_platform().is_blackwell else "fa3"),
+-            "minicpm_flashinfer": "flashinfer",
+```
+
+### PR #61279 - [Doc] docs: Migrate python -m sglang.launch_server examples to sglang serve
+
+- 链接: https://github.com/sgl-project/sglang/pull/61279
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx`；关联提交 `eb4ccf97aea6`
+- 自动提取（不是人工审计）: GitHub files API，208 个文件，+686/-690，可读补丁 6072 行。
+
+- `docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx` modified +1/-1 (2 lines); hunks: -307,7 +307,7 @@ To get the final natural-language answer, feed the tool's re...
+
+```diff
+diff -- docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx
+@@ -307,7 +307,7 @@ To get the final natural-language answer, feed the tool's result back as a `tool
+-CUDA_VISIBLE_DEVICES=0 python -m sglang.launch_server \
++CUDA_VISIBLE_DEVICES=0 sglang serve \
+```
 
 ## 补漏结论
 

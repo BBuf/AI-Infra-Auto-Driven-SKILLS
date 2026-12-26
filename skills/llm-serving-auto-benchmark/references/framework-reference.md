@@ -15,7 +15,7 @@ concrete CLI in the target container with `--help` before a long run.
 
 Common source docs:
 
-- [SGLang server traffic guide](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/docs/docs/developer_guide/server_traffic.mdx)
+- [SGLang server traffic guide](https://github.com/sgl-project/sglang/blob/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3/docs/docs/developer_guide/server_traffic.mdx)
 - vLLM benchmark sweeps: <https://docs.vllm.ai/en/latest/benchmarking/sweeps/>
 - vLLM `bench sweep serve`: <https://docs.vllm.ai/en/latest/cli/bench/sweep/serve.html>
 - TensorRT-LLM `trtllm-serve`: <https://nvidia.github.io/TensorRT-LLM/commands/trtllm-serve/trtllm-serve.html>
@@ -154,34 +154,29 @@ Framework CLIs move quickly. For every real run:
 3. Move renamed or removed flags out of the run plan before benchmarking.
 4. Record which frameworks were model-smoked and which only passed preflight.
 
-Historical validation from April 2026 used SGLang `0.5.10rc0`, vLLM `0.19.1`,
-and TensorRT-LLM `1.0.0`. The [source contracts](../../../docs/upstream-source-contracts.md) record the
-2026-09-18 inspected source revisions. Treat these as source evidence,
-not as a substitute for target-image `--help`. Since the prior refresh, vLLM PR
-`#46735` changed Triton/NVFP4 MoE CUDA graph capture behavior, and
-TensorRT-LLM PR `#11685` / `#15546` changed KV eviction and KV block-offset host
-staging behavior. The final increment also includes vLLM `#42669` /
-`#49982`, TensorRT-LLM `#16805` / `#16763`, and TokenSpeed `#821`; these widen
-FA4/modeling coverage, correct disaggregated speculative accounting and
-phase-1 graph cleanup, and document the Kimi K3 deployment contract
-respectively. Record stale-image risk when these surfaces affect a row, but do
-not treat source presence as benchmark validation.
+The April 2026 runs used SGLang `0.5.10rc0`, vLLM `0.19.1` and TensorRT-LLM
+`1.0.0`. If you compare those runs with a newer image, check the
+[dated source notes](../../../docs/upstream-source-contracts.md) and capture
+the installed CLI help. In particular, vLLM #46735 changed Triton/NVFP4 MoE
+graph capture, and TensorRT-LLM #11685 and #15546 changed KV eviction and
+host staging of block offsets.
 
 ## Serving CLI compatibility
 
 Check `python -m sglang.benchmark.server_traffic --help` in the image running
-the **client**. On the [inspected revision](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/benchmark/serving.py#L1-L21),
+the **client**. On the [inspected revision](https://github.com/sgl-project/sglang/blob/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3/python/sglang/benchmark/serving.py#L1-L21),
 `sglang.benchmark.serving` is a compatibility shim. Older images may only
 provide the previous module. Use its help if the new module is absent and
 record the actual invocation. Investigate other import failures before running.
 Capture `sglang serve --help` from the server image separately.
 
-Check [backend routing](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/benchmark/traffic_requests.py#L975-L1000)
-and [metric construction](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/benchmark/traffic_metrics.py#L102-L134)
+Check [backend routing](https://github.com/sgl-project/sglang/blob/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3/python/sglang/benchmark/traffic_requests.py#L1204-L1221)
+and [metric construction](https://github.com/sgl-project/sglang/blob/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3/python/sglang/benchmark/traffic_metrics.py#L120-L158)
 when comparing speculative decoding. This client adjusts intervals when
 `accept_length > 0` and the backend is `sglang-oai` or `sglang-oai-chat`.
-It divides an interval by the token count of its text chunk and adds one sample
-per token. The native `sglang` backend keeps the original intervals.
+If a chunk yields no tokens, its interval carries over to the next nonempty
+chunk. The client divides this accumulated interval by that chunk's token count
+and records one sample per token. The native `sglang` backend keeps the raw intervals.
 
 For example, feed the metric function two intervals of 30 and 10 ms and
 chunks of three tokens and one token. The raw median is 20 ms. With an

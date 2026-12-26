@@ -7,14 +7,15 @@
 | `tensorrt_llm/_torch/models/modeling_step3p7.py` | [#14711](https://github.com/NVIDIA/TensorRT-LLM/pull/14711), [#14926](https://github.com/NVIDIA/TensorRT-LLM/pull/14926) |
 | `tensorrt_llm/_torch/models/modeling_step3p7vl.py` | [#14711](https://github.com/NVIDIA/TensorRT-LLM/pull/14711), [#14926](https://github.com/NVIDIA/TensorRT-LLM/pull/14926) |
 | `tests/unittest/_torch/modeling/test_modeling_step3p7.py` | [#14711](https://github.com/NVIDIA/TensorRT-LLM/pull/14711), [#14926](https://github.com/NVIDIA/TensorRT-LLM/pull/14926) |
+| `tests/unittest/_torch/modeling/test_modeling_step3p7_forward.py` | [#24516](https://github.com/NVIDIA/TensorRT-LLM/pull/24516) |
 | `tests/unittest/_torch/modeling/test_modeling_step3p7vl.py` | [#14711](https://github.com/NVIDIA/TensorRT-LLM/pull/14711), [#14926](https://github.com/NVIDIA/TensorRT-LLM/pull/14926) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
-- Git-traced PRs: 2
+- Git timeline checked through [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f) on 2026-12-26
+- Git-traced PRs: 3
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 2
+- Total PRs in this document: 3
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -24,6 +25,7 @@
 | --- | --- | --- | --- | --- |
 | 2026-06-04 | [#14711](https://github.com/NVIDIA/TensorRT-LLM/pull/14711) | merged | [None][feat] Support Step-3.7-Flash model | `tensorrt_llm/_torch/models/modeling_step3p7.py`, `tensorrt_llm/_torch/models/modeling_step3p7vl.py`, `tests/unittest/_torch/modeling/test_modeling_step3p7.py` |
 | 2026-06-10 | [#14926](https://github.com/NVIDIA/TensorRT-LLM/pull/14926) | merged | [None][feat] Enable MTP for Step-3.7 NVFP4 and port Step-3.7VL vision tower to TRT-LLM modules | `tensorrt_llm/_torch/models/modeling_step3p7vl.py`, `tensorrt_llm/_torch/models/modeling_step3p7.py`, `tests/unittest/_torch/modeling/test_modeling_step3p7vl.py` |
+| 2026-12-23 | [#24516](https://github.com/NVIDIA/TensorRT-LLM/pull/24516) | merged | [None][test] Add coverage for Step3p7ForConditionalGeneration | `tests/unittest/_torch/modeling/test_modeling_step3p7_forward.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -108,6 +110,26 @@ diff -- tests/unittest/_torch/modeling/test_modeling_step3p7vl.py
   - runtime: `tensorrt_llm/_torch/models/modeling_step3p7vl.py` modified +513/-149; `tensorrt_llm/_torch/models/modeling_step3p7.py` modified +9/-4
   - tests: `tests/unittest/_torch/modeling/test_modeling_step3p7vl.py` modified +368/-77; `tests/unittest/_torch/modeling/test_modeling_step3p7.py` modified +37/-31
 - Risk and verification: The diff ships test coverage in `tests/integration/defs/accuracy/references/gsm8k.yaml`, `tests/integration/defs/accuracy/references/mmmu.yaml`, `tests/integration/defs/accuracy/test_llm_api_pytorch.py`, `tests/integration/defs/accuracy/test_llm_api_pytorch_multimodal.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #24516 - [None][test] Add coverage for Step3p7ForConditionalGeneration
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/24516
+- Status/date: merged / 2026-12-23
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/unittest/_torch/modeling/test_modeling_step3p7_forward.py`; associated commits `09a0b4a4cd5c`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +134/-0, 142 patch lines available.
+
+- `tests/unittest/_torch/modeling/test_modeling_step3p7_forward.py` added +133/-0 (133 lines); hunks: -0,0 +1,133; symbols: test_registered_wrapper_text_forward_matches_reference, norm
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_modeling_step3p7_forward.py
+@@ -0,0 +1,133 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+```
 
 ## Gap-Closure Notes
 

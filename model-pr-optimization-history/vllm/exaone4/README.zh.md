@@ -4,17 +4,17 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `vllm/model_executor/models/exaone4.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/exaone4_5.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/exaone4_5_mtp.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/exaone_moe.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/exaone_moe_mtp.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/exaone4.py` | [#21060](https://github.com/vllm-project/vllm/pull/21060), [#23918](https://github.com/vllm-project/vllm/pull/23918), [#31621](https://github.com/vllm-project/vllm/pull/31621), [#39388](https://github.com/vllm-project/vllm/pull/39388), [#50524](https://github.com/vllm-project/vllm/pull/50524) |
+| `vllm/model_executor/models/exaone4_5.py` | [#39388](https://github.com/vllm-project/vllm/pull/39388), [#42246](https://github.com/vllm-project/vllm/pull/42246), [#45073](https://github.com/vllm-project/vllm/pull/45073), [#61104](https://github.com/vllm-project/vllm/pull/61104) |
+| `vllm/model_executor/models/exaone4_5_mtp.py` | [#39388](https://github.com/vllm-project/vllm/pull/39388), [#39526](https://github.com/vllm-project/vllm/pull/39526), [#42246](https://github.com/vllm-project/vllm/pull/42246), [#61104](https://github.com/vllm-project/vllm/pull/61104) |
+| `vllm/model_executor/models/exaone_moe.py` | [#31621](https://github.com/vllm-project/vllm/pull/31621), [#32196](https://github.com/vllm-project/vllm/pull/32196), [#50524](https://github.com/vllm-project/vllm/pull/50524), [#60187](https://github.com/vllm-project/vllm/pull/60187) |
+| `vllm/model_executor/models/exaone_moe_mtp.py` | [#31621](https://github.com/vllm-project/vllm/pull/31621), [#39388](https://github.com/vllm-project/vllm/pull/39388), [#50524](https://github.com/vllm-project/vllm/pull/50524) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 0
-- 原文档显式引用补充 PR 数: 11
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 11
+- 原文档显式引用补充 PR 数: 0
 - 当前文档总 PR 数: 11
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

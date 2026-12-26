@@ -13,17 +13,17 @@ The checkpoint can use ModelOpt NVFP4 for the experts while the router still rea
 | `python/sglang/kernels/ops/elementwise/beam_fused.py` | [#45254](https://github.com/sgl-project/sglang/pull/45254) |
 | `python/sglang/kernels/ops/layernorm/beam_fused.py` | [#45254](https://github.com/sgl-project/sglang/pull/45254) |
 | `python/sglang/kernels/ops/moe/beam_decode_gemv.py` | [#46401](https://github.com/sgl-project/sglang/pull/46401) |
-| `python/sglang/srt/arg_groups/model_overrides/beam.py` | [#45254](https://github.com/sgl-project/sglang/pull/45254), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#52910](https://github.com/sgl-project/sglang/pull/52910) |
+| `python/sglang/srt/arg_groups/model_overrides/beam.py` | [#45254](https://github.com/sgl-project/sglang/pull/45254), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#52910](https://github.com/sgl-project/sglang/pull/52910), [#54787](https://github.com/sgl-project/sglang/pull/54787), [#57823](https://github.com/sgl-project/sglang/pull/57823) |
 | `python/sglang/srt/configs/beam.py` | [#45254](https://github.com/sgl-project/sglang/pull/45254) |
-| `python/sglang/srt/models/beam.py` | [#45254](https://github.com/sgl-project/sglang/pull/45254), [#48264](https://github.com/sgl-project/sglang/pull/48264), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#49382](https://github.com/sgl-project/sglang/pull/49382), [#51688](https://github.com/sgl-project/sglang/pull/51688), [#51923](https://github.com/sgl-project/sglang/pull/51923), [#52087](https://github.com/sgl-project/sglang/pull/52087), [#52910](https://github.com/sgl-project/sglang/pull/52910), [#55842](https://github.com/sgl-project/sglang/pull/55842) |
-| `test/registered/e2e/models/test_beam_10_b200_pd.py` | [#45254](https://github.com/sgl-project/sglang/pull/45254), [#47619](https://github.com/sgl-project/sglang/pull/47619), [#50510](https://github.com/sgl-project/sglang/pull/50510) |
+| `python/sglang/srt/models/beam.py` | [#45254](https://github.com/sgl-project/sglang/pull/45254), [#48264](https://github.com/sgl-project/sglang/pull/48264), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#49382](https://github.com/sgl-project/sglang/pull/49382), [#51688](https://github.com/sgl-project/sglang/pull/51688), [#51923](https://github.com/sgl-project/sglang/pull/51923), [#52087](https://github.com/sgl-project/sglang/pull/52087), [#52910](https://github.com/sgl-project/sglang/pull/52910), [#55842](https://github.com/sgl-project/sglang/pull/55842), [#57823](https://github.com/sgl-project/sglang/pull/57823) |
+| `test/registered/e2e/models/test_beam_10_b200_pd.py` | [#38024](https://github.com/sgl-project/sglang/pull/38024), [#45254](https://github.com/sgl-project/sglang/pull/45254), [#47619](https://github.com/sgl-project/sglang/pull/47619), [#50510](https://github.com/sgl-project/sglang/pull/50510) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 12
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 15
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 12
+- Total PRs in this document: 15
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -43,6 +43,9 @@ The checkpoint can use ModelOpt NVFP4 for the experts while the router still rea
 | 2026-12-04 | [#51923](https://github.com/sgl-project/sglang/pull/51923) | merged | [Feat] lora: Resolve the default MoE runner for expert LoRA adapters (7/9) | `python/sglang/srt/models/beam.py` |
 | 2026-12-05 | [#52910](https://github.com/sgl-project/sglang/pull/52910) | merged | [Feat] [NVIDIA] beam: Serve NVFP4 Beam on RTX PRO 6000 (SM120) | `python/sglang/srt/models/beam.py`, `python/sglang/srt/arg_groups/model_overrides/beam.py` |
 | 2026-12-07 | [#55842](https://github.com/sgl-project/sglang/pull/55842) | merged | [Refactor] layers: Move shared helpers out of model modules to their owners | `python/sglang/srt/models/beam.py` |
+| 2026-12-14 | [#54787](https://github.com/sgl-project/sglang/pull/54787) | merged | [Feat] model/ergo: Add explicit all-reduce EP, BF16 router GEMM, and breakable prefill CUDA graphs | `python/sglang/srt/arg_groups/model_overrides/beam.py` |
+| 2026-12-18 | [#57823](https://github.com/sgl-project/sglang/pull/57823) | merged | [Feat] models: Add BeamForTokenClassification for Iris Content Guard | `python/sglang/srt/models/beam.py`, `python/sglang/srt/arg_groups/model_overrides/beam.py` |
+| 2026-12-22 | [#38024](https://github.com/sgl-project/sglang/pull/38024) | merged | [Feat] PD: Make option for custom mem pool generic (backend agnostic) | `test/registered/e2e/models/test_beam_10_b200_pd.py`, `python/sglang/srt/environ.py`, `python/sglang/srt/mem_cache/utils.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -384,6 +387,87 @@ diff -- python/sglang/srt/models/beam.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/beam.py` modified +1/-1
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/beam.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #54787 - [Feat] model/ergo: Add explicit all-reduce EP, BF16 router GEMM, and breakable prefill CUDA graphs
+
+- Link: https://github.com/sgl-project/sglang/pull/54787
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/arg_groups/model_overrides/beam.py`; associated commits `900b5d7b0028`
+- Generated inventory (not a manual audit): GitHub files API, 22 files, +690/-95, 1113 patch lines available.
+
+- `python/sglang/srt/arg_groups/model_overrides/beam.py` modified +1/-1 (2 lines); hunks: -64,7 +64,7 @@ def _beam_overrides(server_args: Any, hf_config: Any) -> dict:; symbols: _beam_overrides
+
+```diff
+diff -- python/sglang/srt/arg_groups/model_overrides/beam.py
+@@ -64,7 +64,7 @@ def _beam_overrides(server_args: Any, hf_config: Any) -> dict:
+-        and cfg.moe_a2a_backend == "none"
++        and cfg.moe_a2a_backend in (None, "none")
+```
+
+### PR #57823 - [Feat] models: Add BeamForTokenClassification for Iris Content Guard
+
+- Link: https://github.com/sgl-project/sglang/pull/57823
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/arg_groups/model_overrides/beam.py`, `python/sglang/srt/models/beam.py`; associated commits `d0292adbdb40`
+- Generated inventory (not a manual audit): GitHub files API, 10 files, +637/-51, 869 patch lines available.
+
+- `python/sglang/srt/models/beam.py` modified +125/-33 (158 lines); hunks: -50,6 +50,7; -73,6 +74,7; symbols: __init__, load_weights, BeamForTokenClassification
+- `python/sglang/srt/arg_groups/model_overrides/beam.py` modified +2/-2 (4 lines); hunks: -1,6 +1,6; -17,7 +17,7; symbols: _beam_overrides
+
+```diff
+diff -- python/sglang/srt/models/beam.py
+@@ -50,6 +50,7 @@
++    require_mlp_sync,
+@@ -73,6 +74,7 @@
++from sglang.srt.layers.pooler import EmbeddingPoolerOutput
+@@ -88,6 +90,7 @@
++from sglang.srt.model_executor.forward_mode import ForwardMode
+@@ -937,6 +940,38 @@ def __init__(
+diff -- python/sglang/srt/arg_groups/model_overrides/beam.py
+@@ -1,6 +1,6 @@
+-Architectures: BeamForCausalLM.
++Architectures: BeamForCausalLM, BeamForTokenClassification.
+@@ -17,7 +17,7 @@
+-@_register_for("BeamForCausalLM")
++@_register_for("BeamForCausalLM", "BeamForTokenClassification")
+```
+
+### PR #38024 - [Feat] PD: Make option for custom mem pool generic (backend agnostic)
+
+- Link: https://github.com/sgl-project/sglang/pull/38024
+- Status/date: merged / 2026-12-22
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/e2e/models/test_beam_10_b200_pd.py`; associated commits `0aae3d710b61`
+- Generated inventory (not a manual audit): GitHub files API, 43 files, +110/-97, 850 patch lines available.
+
+- `test/registered/e2e/models/test_beam_10_b200_pd.py` modified +1/-1 (2 lines); hunks: -30,7 +30,7
+- `python/sglang/srt/environ.py` modified +6/-3 (9 lines); hunks: -1085,7 +1085,10 @@ class Envs:; -3144,8 +3147,8 @@ def apply(self, old_name: str):; symbols: Envs, apply
+- `python/sglang/srt/mem_cache/utils.py` modified +3/-4 (7 lines); hunks: -78,12 +78,11 @@ def maybe_init_custom_mem_pool(; symbols: maybe_init_custom_mem_pool
+- `python/sglang/srt/disaggregation/mooncake/utils.py` modified +3/-3 (6 lines); hunks: -46,10 +46,10 @@ def _validate_efa_allocator_compatibility(; -136,7 +136,7 @@ def check_mooncake_custom_mem_pool_enabled() -> Tuple[bool,...; symbols: _validate_efa_allocator_compatibility, check_mooncake_custom_mem_pool_enabled
+- `python/sglang/srt/arg_groups/validation_hook.py` modified +1/-2 (3 lines); hunks: -627,8 +627,7 @@ def check_server_args(server_args: Any):; symbols: check_server_args
+- `python/sglang/srt/arg_groups/auto_kv_sizing.py` modified +1/-1 (2 lines); hunks: -134,7 +134,7 @@ def _inputs_from(server_args: Any) -> AutoKVSizingInputs:; symbols: _inputs_from
+- `python/sglang/srt/disaggregation/common/staging_handler.py` modified +1/-1 (2 lines); hunks: -831,7 +831,7 @@ def _get_custom_mem_pool(device: str):; symbols: _get_custom_mem_pool
+- `python/sglang/srt/disaggregation/utils.py` modified +1/-1 (2 lines); hunks: -838,7 +838,7 @@ def metadata_buffer_device(custom_mem_pool=None) -> str:; symbols: metadata_buffer_device
+
+```diff
+diff -- test/registered/e2e/models/test_beam_10_b200_pd.py
+@@ -30,7 +30,7 @@
+-    "SGLANG_MOONCAKE_CUSTOM_MEM_POOL": "INTRA_NODE_NVLINK",
++    "SGLANG_CUSTOM_MEM_POOL": "INTRA_NODE_NVLINK",
+diff -- python/sglang/srt/environ.py
+@@ -1085,7 +1085,10 @@ class Envs:
+-    SGLANG_MOONCAKE_CUSTOM_MEM_POOL = EnvStr(None)
++    # KV-cache allocator for PD transfer; shared by the Mooncake and NIXL backends.
++    SGLANG_CUSTOM_MEM_POOL = EnvStrWithAlias(
++        None, deprecated_name="SGLANG_MOONCAKE_CUSTOM_MEM_POOL"
++    )
+@@ -3144,8 +3147,8 @@ def apply(self, old_name: str):
+diff -- python/sglang/srt/mem_cache/utils.py
+@@ -78,12 +78,11 @@ def maybe_init_custom_mem_pool(
+-    enable_custom_mem_pool = (
+-        True if envs.SGLANG_MOONCAKE_CUSTOM_MEM_POOL.get() is not None else False
+-    )
++    enable_custom_mem_pool = envs.SGLANG_CUSTOM_MEM_POOL.get() is not None
+```
 
 ## Gap-Closure Notes
 

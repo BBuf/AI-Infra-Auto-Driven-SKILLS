@@ -22,9 +22,9 @@ Filter used in this pass: merged GitHub PRs whose title or files matched `Qwen3.
 | `python/tokenspeed/runtime/configs/qwen3_5_config.py` | [#485](https://github.com/lightseekorg/tokenspeed/pull/485) |
 | `python/tokenspeed/runtime/configs/qwen3_5_text_base_config.py` | [#485](https://github.com/lightseekorg/tokenspeed/pull/485) |
 | `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/qwen35.py` | [#1096](https://github.com/lightseekorg/tokenspeed/pull/1096), [#2356](https://github.com/lightseekorg/tokenspeed/pull/2356), [#2360](https://github.com/lightseekorg/tokenspeed/pull/2360), [#2385](https://github.com/lightseekorg/tokenspeed/pull/2385) |
-| `python/tokenspeed/runtime/models/qwen3_5.py` | [#32](https://github.com/lightseekorg/tokenspeed/pull/32), [#43](https://github.com/lightseekorg/tokenspeed/pull/43), [#196](https://github.com/lightseekorg/tokenspeed/pull/196), [#198](https://github.com/lightseekorg/tokenspeed/pull/198), [#228](https://github.com/lightseekorg/tokenspeed/pull/228), [#354](https://github.com/lightseekorg/tokenspeed/pull/354), [#429](https://github.com/lightseekorg/tokenspeed/pull/429), [#485](https://github.com/lightseekorg/tokenspeed/pull/485), [#510](https://github.com/lightseekorg/tokenspeed/pull/510), [#766](https://github.com/lightseekorg/tokenspeed/pull/766), [#828](https://github.com/lightseekorg/tokenspeed/pull/828), [#928](https://github.com/lightseekorg/tokenspeed/pull/928), ... (19 total) |
+| `python/tokenspeed/runtime/models/qwen3_5.py` | [#32](https://github.com/lightseekorg/tokenspeed/pull/32), [#43](https://github.com/lightseekorg/tokenspeed/pull/43), [#196](https://github.com/lightseekorg/tokenspeed/pull/196), [#198](https://github.com/lightseekorg/tokenspeed/pull/198), [#228](https://github.com/lightseekorg/tokenspeed/pull/228), [#354](https://github.com/lightseekorg/tokenspeed/pull/354), [#429](https://github.com/lightseekorg/tokenspeed/pull/429), [#485](https://github.com/lightseekorg/tokenspeed/pull/485), [#510](https://github.com/lightseekorg/tokenspeed/pull/510), [#766](https://github.com/lightseekorg/tokenspeed/pull/766), [#828](https://github.com/lightseekorg/tokenspeed/pull/828), [#928](https://github.com/lightseekorg/tokenspeed/pull/928), ... (21 total) |
 | `python/tokenspeed/runtime/models/qwen3_5_moe.py` | [#235](https://github.com/lightseekorg/tokenspeed/pull/235), [#433](https://github.com/lightseekorg/tokenspeed/pull/433), [#1713](https://github.com/lightseekorg/tokenspeed/pull/1713), [#2098](https://github.com/lightseekorg/tokenspeed/pull/2098), [#2777](https://github.com/lightseekorg/tokenspeed/pull/2777), [#2825](https://github.com/lightseekorg/tokenspeed/pull/2825) |
-| `python/tokenspeed/runtime/models/qwen3_5_nextn.py` | [#429](https://github.com/lightseekorg/tokenspeed/pull/429), [#582](https://github.com/lightseekorg/tokenspeed/pull/582), [#777](https://github.com/lightseekorg/tokenspeed/pull/777), [#828](https://github.com/lightseekorg/tokenspeed/pull/828), [#2825](https://github.com/lightseekorg/tokenspeed/pull/2825), [#3426](https://github.com/lightseekorg/tokenspeed/pull/3426) |
+| `python/tokenspeed/runtime/models/qwen3_5_nextn.py` | [#429](https://github.com/lightseekorg/tokenspeed/pull/429), [#582](https://github.com/lightseekorg/tokenspeed/pull/582), [#777](https://github.com/lightseekorg/tokenspeed/pull/777), [#828](https://github.com/lightseekorg/tokenspeed/pull/828), [#2825](https://github.com/lightseekorg/tokenspeed/pull/2825), [#3426](https://github.com/lightseekorg/tokenspeed/pull/3426), [#4601](https://github.com/lightseekorg/tokenspeed/pull/4601) |
 | `test/ci/eval/qwen3.5-122b-a10b-nvfp4-epd-1e1p2d-evalscope-ocr-bench.yaml` | [#549](https://github.com/lightseekorg/tokenspeed/pull/549) |
 | `test/ci/eval/qwen3.5-122b-a10b-nvfp4-evalscope-ocr-bench.yaml` | [#549](https://github.com/lightseekorg/tokenspeed/pull/549) |
 | `test/ci/eval/qwen3.5-35b-a3b-fp8-deepep-tp2dp2ep4-evalscope-gsm8k.yaml` | no retained PR matched this path |
@@ -41,7 +41,7 @@ Filter used in this pass: merged GitHub PRs whose title or files matched `Qwen3.
 | `test/runtime/distributed/test_qwen35_epd_1e1p2d.py` | [#549](https://github.com/lightseekorg/tokenspeed/pull/549) |
 | `test/runtime/models/test_qwen35_vlm_e2e.py` | no retained PR matched this path |
 | `test/runtime/models/test_qwen3_5_ba_overlap.py` | no retained PR matched this path |
-| `test/runtime/models/test_qwen3_5_fused_norm.py` | [#2098](https://github.com/lightseekorg/tokenspeed/pull/2098) |
+| `test/runtime/models/test_qwen3_5_fused_norm.py` | [#2098](https://github.com/lightseekorg/tokenspeed/pull/2098), [#4601](https://github.com/lightseekorg/tokenspeed/pull/4601) |
 | `test/runtime/models/test_qwen3_5_loader.py` | [#3167](https://github.com/lightseekorg/tokenspeed/pull/3167) |
 | `test/runtime/models/test_qwen3_5_mega_moe.py` | [#2825](https://github.com/lightseekorg/tokenspeed/pull/2825) |
 | `test/runtime/models/test_qwen3_5_shared_expert_dp.py` | [#1713](https://github.com/lightseekorg/tokenspeed/pull/1713) |
@@ -50,10 +50,10 @@ Filter used in this pass: merged GitHub PRs whose title or files matched `Qwen3.
 
 ## PR Coverage Summary
 
-- Git timeline checked through [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c) on 2026-12-12
-- Git-traced PRs: 42
+- Git timeline checked through [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc) on 2026-12-26
+- Git-traced PRs: 44
 - Extra PRs preserved from existing docs: 7
-- Total PRs in this document: 49
+- Total PRs in this document: 51
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -110,6 +110,8 @@ Filter used in this pass: merged GitHub PRs whose title or files matched `Qwen3.
 | 2026-11-08 | [#3167](https://github.com/lightseekorg/tokenspeed/pull/3167) | merged | refactor(models): load Qwen3.5 through the shared causal-LM loader | `python/tokenspeed/runtime/models/qwen3_5.py`, `test/runtime/models/test_qwen3_5_loader.py` |
 | 2026-11-09 | [#3229](https://github.com/lightseekorg/tokenspeed/pull/3229) | merged | refactor(models): share one forward and MLP builder across the Qwen3.5 decoder layers | `python/tokenspeed/runtime/models/qwen3_5.py` |
 | 2026-11-14 | [#3426](https://github.com/lightseekorg/tokenspeed/pull/3426) | merged | perf(spec): split a Qwen3.5 MTP extend round's draft into a K/V writer and decode steps | `python/tokenspeed/runtime/models/qwen3_5_nextn.py` |
+| 2026-12-14 | [#4601](https://github.com/lightseekorg/tokenspeed/pull/4601) | merged | refactor(models): run the Qwen3.5 and Qwen3-Omni backbones on the base loop | `python/tokenspeed/runtime/models/qwen3_5.py`, `test/runtime/models/test_qwen3_5_fused_norm.py`, `python/tokenspeed/runtime/models/qwen3_5_nextn.py` |
+| 2026-12-15 | [#4701](https://github.com/lightseekorg/tokenspeed/pull/4701) | merged | refactor(models): share the Qwen3-VL vision encoder glue between Qwen3.5 and Qwen3-Omni | `python/tokenspeed/runtime/models/qwen3_5.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1477,6 +1479,58 @@ diff -- python/tokenspeed/runtime/models/qwen3_5_nextn.py
 - Extracted files (not manually reviewed):
   - runtime: `python/tokenspeed/runtime/models/qwen3_5_nextn.py` modified +35/-0
 - Risk and verification: Runtime changes concentrate in `python/tokenspeed/runtime/models/qwen3_5_nextn.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #4601 - refactor(models): run the Qwen3.5 and Qwen3-Omni backbones on the base loop
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4601
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/qwen3_5.py`, `python/tokenspeed/runtime/models/qwen3_5_nextn.py`, `test/runtime/models/test_qwen3_5_fused_norm.py`; associated commits `920e6af6a177`
+- Generated inventory (not a manual audit): GitHub files API, 11 files, +105/-254, 657 patch lines available.
+
+- `python/tokenspeed/runtime/models/qwen3_5.py` modified +39/-153 (192 lines); hunks: -90,9 +90,8; -768,7 +767,7 @@ def attention_fp8_scale(self) -> torch.Tensor | None:; symbols: attention_fp8_scale, attend, _maybe_narrow_residual, forward_layer
+- `test/runtime/models/test_qwen3_5_fused_norm.py` modified +2/-2 (4 lines); hunks: -494,15 +494,15 @@ def run(*args, **kwargs):; symbols: run
+- `python/tokenspeed/runtime/models/qwen3_5_nextn.py` modified +1/-1 (2 lines); hunks: -125,7 +125,7 @@ def write_kv(; symbols: write_kv
+
+```diff
+diff -- python/tokenspeed/runtime/models/qwen3_5.py
+@@ -90,9 +90,8 @@
+-from tokenspeed.runtime.models.base import BaseCausalLM
++from tokenspeed.runtime.models.base import BaseCausalLM, BaseTransformerModel
+-from tokenspeed.runtime.models.base.transformer_model import notify_target_capture
+@@ -768,7 +767,7 @@ def attention_fp8_scale(self) -> torch.Tensor | None:
+-        positions: torch.Tensor | None,
++        positions: torch.Tensor,
+diff -- test/runtime/models/test_qwen3_5_fused_norm.py
+@@ -494,15 +494,15 @@ def run(*args, **kwargs):
+-    positions = {} if kind == "linear" else {"positions": torch.arange(129).cuda()}
++    positions = torch.arange(129).cuda()
++            positions=positions,
+-            **positions,
+diff -- python/tokenspeed/runtime/models/qwen3_5_nextn.py
+@@ -125,7 +125,7 @@ def write_kv(
+-        # The layer's input norm as forward_layer opens it without a residual.
++        # The layer's input norm as forward opens it without a residual.
+```
+
+### PR #4701 - refactor(models): share the Qwen3-VL vision encoder glue between Qwen3.5 and Qwen3-Omni
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4701
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/qwen3_5.py`; associated commits `ec79688ef57c`
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +135/-214, 453 patch lines available.
+
+- `python/tokenspeed/runtime/models/qwen3_5.py` modified +6/-121 (127 lines); hunks: -103,21 +103,14; -1278,8 +1271,8 @@ def __init__(; symbols: __init__, separate_deepstack_embeds, get_image_feature, get_video_feature
+
+```diff
+diff -- python/tokenspeed/runtime/models/qwen3_5.py
+@@ -103,21 +103,14 @@
+-from tokenspeed.runtime.multimodal.encoder_cudagraph import (
+-    EncoderForwardStepRunner,
+-    VisionEncoderCudaGraphAdapter,
+-)
+-from tokenspeed.runtime.multimodal.inputs import (
+-    Modality,
+```
 
 ## Gap-Closure Notes
 

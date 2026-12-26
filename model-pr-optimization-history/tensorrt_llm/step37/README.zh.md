@@ -7,14 +7,15 @@
 | `tensorrt_llm/_torch/models/modeling_step3p7.py` | [#14711](https://github.com/NVIDIA/TensorRT-LLM/pull/14711), [#14926](https://github.com/NVIDIA/TensorRT-LLM/pull/14926) |
 | `tensorrt_llm/_torch/models/modeling_step3p7vl.py` | [#14711](https://github.com/NVIDIA/TensorRT-LLM/pull/14711), [#14926](https://github.com/NVIDIA/TensorRT-LLM/pull/14926) |
 | `tests/unittest/_torch/modeling/test_modeling_step3p7.py` | [#14711](https://github.com/NVIDIA/TensorRT-LLM/pull/14711), [#14926](https://github.com/NVIDIA/TensorRT-LLM/pull/14926) |
+| `tests/unittest/_torch/modeling/test_modeling_step3p7_forward.py` | [#24516](https://github.com/NVIDIA/TensorRT-LLM/pull/24516) |
 | `tests/unittest/_torch/modeling/test_modeling_step3p7vl.py` | [#14711](https://github.com/NVIDIA/TensorRT-LLM/pull/14711), [#14926](https://github.com/NVIDIA/TensorRT-LLM/pull/14926) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
-- git 追溯 PR 数: 2
+- Git 时间线核对至 [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f)（2026-12-26）
+- git 追溯 PR 数: 3
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 2
+- 当前文档总 PR 数: 3
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -24,6 +25,7 @@
 | --- | --- | --- | --- | --- |
 | 2026-06-04 | [#14711](https://github.com/NVIDIA/TensorRT-LLM/pull/14711) | merged | [None][feat] Support Step-3.7-Flash model | `tensorrt_llm/_torch/models/modeling_step3p7.py`, `tensorrt_llm/_torch/models/modeling_step3p7vl.py`, `tests/unittest/_torch/modeling/test_modeling_step3p7.py` |
 | 2026-06-10 | [#14926](https://github.com/NVIDIA/TensorRT-LLM/pull/14926) | merged | [None][feat] Enable MTP for Step-3.7 NVFP4 and port Step-3.7VL vision tower to TRT-LLM modules | `tensorrt_llm/_torch/models/modeling_step3p7vl.py`, `tensorrt_llm/_torch/models/modeling_step3p7.py`, `tests/unittest/_torch/modeling/test_modeling_step3p7vl.py` |
+| 2026-12-23 | [#24516](https://github.com/NVIDIA/TensorRT-LLM/pull/24516) | merged | [None][test] Add coverage for Step3p7ForConditionalGeneration | `tests/unittest/_torch/modeling/test_modeling_step3p7_forward.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -108,6 +110,26 @@ diff -- tests/unittest/_torch/modeling/test_modeling_step3p7vl.py
   - runtime: `tensorrt_llm/_torch/models/modeling_step3p7vl.py` modified +513/-149; `tensorrt_llm/_torch/models/modeling_step3p7.py` modified +9/-4
   - tests: `tests/unittest/_torch/modeling/test_modeling_step3p7vl.py` modified +368/-77; `tests/unittest/_torch/modeling/test_modeling_step3p7.py` modified +37/-31
 - 验证与风险: diff 自带测试面 `tests/integration/defs/accuracy/references/gsm8k.yaml`, `tests/integration/defs/accuracy/references/mmmu.yaml`, `tests/integration/defs/accuracy/test_llm_api_pytorch.py`, `tests/integration/defs/accuracy/test_llm_api_pytorch_multimodal.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #24516 - [None][test] Add coverage for Step3p7ForConditionalGeneration
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24516
+- 状态/时间: merged / 2026-12-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/_torch/modeling/test_modeling_step3p7_forward.py`；关联提交 `09a0b4a4cd5c`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+134/-0，可读补丁 142 行。
+
+- `tests/unittest/_torch/modeling/test_modeling_step3p7_forward.py` added +133/-0 (133 lines); hunks: -0,0 +1,133; symbols: test_registered_wrapper_text_forward_matches_reference, norm
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_modeling_step3p7_forward.py
+@@ -0,0 +1,133 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+```
 
 ## 补漏结论
 

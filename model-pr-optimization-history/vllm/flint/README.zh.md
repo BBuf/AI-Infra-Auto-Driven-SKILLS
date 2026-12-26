@@ -4,34 +4,34 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `recipes/models/RecursiveSI/flint.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#68110](https://github.com/vllm-project/vllm/pull/68110), [#73336](https://github.com/vllm-project/vllm/pull/73336) |
-| `tests/models/flint/test_decode_attention.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/models/flint/test_flint_moe.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/models/flint/test_flint_ops.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/models/flint/test_gguf_nvfp4.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/models/flint/test_qk_norm_rope.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/models/flint/test_qkv_fused.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/configs.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/gguf_nvfp4.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/model.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/cute_primitives.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/decode_attention.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/linear.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/moe.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
-| `vllm/models/flint/ops/moe_cute.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/moe_gemv.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/norm.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/nvfp4_gemv.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
-| `vllm/models/flint/ops/qk_norm_rope.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/qkv_fused.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `recipes/models/RecursiveSI/flint.yaml` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#68110](https://github.com/vllm-project/vllm/pull/68110), [#73336](https://github.com/vllm-project/vllm/pull/73336) |
+| `tests/models/flint/test_decode_attention.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `tests/models/flint/test_flint_moe.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938) |
+| `tests/models/flint/test_flint_ops.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `tests/models/flint/test_gguf_nvfp4.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938) |
+| `tests/models/flint/test_qk_norm_rope.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938) |
+| `tests/models/flint/test_qkv_fused.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/__init__.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938) |
+| `vllm/models/flint/configs.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/gguf_nvfp4.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/model.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/ops/__init__.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938) |
+| `vllm/models/flint/ops/cute_primitives.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/ops/decode_attention.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/ops/linear.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/ops/moe.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
+| `vllm/models/flint/ops/moe_cute.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/ops/moe_gemv.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/ops/norm.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/ops/nvfp4_gemv.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
+| `vllm/models/flint/ops/qk_norm_rope.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/ops/qkv_fused.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 4
-- 原文档显式引用补充 PR 数: 2
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 5
+- 原文档显式引用补充 PR 数: 1
 - 当前文档总 PR 数: 6
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

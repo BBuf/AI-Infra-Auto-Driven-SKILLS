@@ -9,13 +9,14 @@
 | `tensorrt_llm/_torch/models/modeling_qwen3.py` | [#4010](https://github.com/NVIDIA/TensorRT-LLM/pull/4010), [#5879](https://github.com/NVIDIA/TensorRT-LLM/pull/5879), [#6785](https://github.com/NVIDIA/TensorRT-LLM/pull/6785), [#7616](https://github.com/NVIDIA/TensorRT-LLM/pull/7616), [#7618](https://github.com/NVIDIA/TensorRT-LLM/pull/7618), [#7765](https://github.com/NVIDIA/TensorRT-LLM/pull/7765), [#7780](https://github.com/NVIDIA/TensorRT-LLM/pull/7780), [#7892](https://github.com/NVIDIA/TensorRT-LLM/pull/7892), [#8030](https://github.com/NVIDIA/TensorRT-LLM/pull/8030), [#8087](https://github.com/NVIDIA/TensorRT-LLM/pull/8087), [#9060](https://github.com/NVIDIA/TensorRT-LLM/pull/9060), [#9689](https://github.com/NVIDIA/TensorRT-LLM/pull/9689), ... (16 total) |
 | `tensorrt_llm/_torch/models/modeling_qwen3_moe.py` | [#4010](https://github.com/NVIDIA/TensorRT-LLM/pull/4010), [#4058](https://github.com/NVIDIA/TensorRT-LLM/pull/4058), [#4141](https://github.com/NVIDIA/TensorRT-LLM/pull/4141), [#4304](https://github.com/NVIDIA/TensorRT-LLM/pull/4304), [#4530](https://github.com/NVIDIA/TensorRT-LLM/pull/4530), [#4575](https://github.com/NVIDIA/TensorRT-LLM/pull/4575), [#5206](https://github.com/NVIDIA/TensorRT-LLM/pull/5206), [#5369](https://github.com/NVIDIA/TensorRT-LLM/pull/5369), [#5459](https://github.com/NVIDIA/TensorRT-LLM/pull/5459), [#6199](https://github.com/NVIDIA/TensorRT-LLM/pull/6199), [#6235](https://github.com/NVIDIA/TensorRT-LLM/pull/6235), [#7443](https://github.com/NVIDIA/TensorRT-LLM/pull/7443), ... (17 total) |
 | `tests/unittest/_torch/modeling/test_modeling_qwen3.py` | [#20593](https://github.com/NVIDIA/TensorRT-LLM/pull/20593) |
+| `tests/unittest/_torch/modeling/test_modeling_qwen3_moe.py` | [#24510](https://github.com/NVIDIA/TensorRT-LLM/pull/24510) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
-- Git-traced PRs: 32
+- Git timeline checked through [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f) on 2026-12-26
+- Git-traced PRs: 33
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 32
+- Total PRs in this document: 33
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -55,6 +56,7 @@
 | 2026-11-01 | [#20815](https://github.com/NVIDIA/TensorRT-LLM/pull/20815) | merged | [None][perf] Qwen3.5 GB300: upstream the AgentX side-branch optimizations | `tensorrt_llm/_torch/models/modeling_qwen3.py` |
 | 2026-11-14 | [#19550](https://github.com/NVIDIA/TensorRT-LLM/pull/19550) | merged | [#19510][feat] Add native Qwen3 reranking support | `tensorrt_llm/_torch/models/modeling_qwen3.py` |
 | 2026-11-16 | [#21997](https://github.com/NVIDIA/TensorRT-LLM/pull/21997) | merged | [None][feat] Qwen3.5 GB300 round 2: decode/prefill kernels, KVCM2 remote tier, disagg GEN admission | `tensorrt_llm/_torch/models/modeling_qwen3.py` |
+| 2026-12-23 | [#24510](https://github.com/NVIDIA/TensorRT-LLM/pull/24510) | merged | [None][test] Add coverage for Qwen3MoeForCausalLM | `tests/unittest/_torch/modeling/test_modeling_qwen3_moe.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -939,6 +941,26 @@ diff -- tensorrt_llm/_torch/models/modeling_qwen3.py
 - Extracted files (not manually reviewed):
   - runtime: `tensorrt_llm/_torch/models/modeling_qwen3.py` modified +8/-2
 - Risk and verification: Runtime changes concentrate in `tensorrt_llm/_torch/models/modeling_qwen3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #24510 - [None][test] Add coverage for Qwen3MoeForCausalLM
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/24510
+- Status/date: merged / 2026-12-23
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/unittest/_torch/modeling/test_modeling_qwen3_moe.py`; associated commits `6d95ccba63ab`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +110/-0, 118 patch lines available.
+
+- `tests/unittest/_torch/modeling/test_modeling_qwen3_moe.py` added +109/-0 (109 lines); hunks: -0,0 +1,109; symbols: test_qwen3_moe_for_causal_lm_forward
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_modeling_qwen3_moe.py
+@@ -0,0 +1,109 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+```
 
 ## Gap-Closure Notes
 

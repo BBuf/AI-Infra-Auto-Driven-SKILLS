@@ -51,10 +51,10 @@
 | `python/sglang/kernels/jit/csrc/moe/inkling_gate_topk_renorm.cuh` | no retained PR matched this path |
 | `python/sglang/kernels/ops/activation/inkling2_swiglu_quant_lowm_sm120.py` | [#53370](https://github.com/sgl-project/sglang/pull/53370) |
 | `python/sglang/kernels/ops/attention/inkling2_attn.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524), [#51926](https://github.com/sgl-project/sglang/pull/51926), [#52726](https://github.com/sgl-project/sglang/pull/52726), [#53301](https://github.com/sgl-project/sglang/pull/53301) |
-| `python/sglang/kernels/ops/attention/inkling2_attn_hip.py` | [#52726](https://github.com/sgl-project/sglang/pull/52726) |
-| `python/sglang/kernels/ops/attention/inkling2_attn_prologue.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524), [#52726](https://github.com/sgl-project/sglang/pull/52726), [#57181](https://github.com/sgl-project/sglang/pull/57181) |
+| `python/sglang/kernels/ops/attention/inkling2_attn_hip.py` | [#52726](https://github.com/sgl-project/sglang/pull/52726), [#58804](https://github.com/sgl-project/sglang/pull/58804) |
+| `python/sglang/kernels/ops/attention/inkling2_attn_prologue.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524), [#52726](https://github.com/sgl-project/sglang/pull/52726), [#57181](https://github.com/sgl-project/sglang/pull/57181), [#58804](https://github.com/sgl-project/sglang/pull/58804) |
 | `python/sglang/kernels/ops/attention/inkling2_attn_res.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524) |
-| `python/sglang/kernels/ops/attention/inkling2_decode_attention_sm90.py` | [#51926](https://github.com/sgl-project/sglang/pull/51926), [#53096](https://github.com/sgl-project/sglang/pull/53096), [#53302](https://github.com/sgl-project/sglang/pull/53302), [#54660](https://github.com/sgl-project/sglang/pull/54660) |
+| `python/sglang/kernels/ops/attention/inkling2_decode_attention_sm90.py` | [#51926](https://github.com/sgl-project/sglang/pull/51926), [#53096](https://github.com/sgl-project/sglang/pull/53096), [#53302](https://github.com/sgl-project/sglang/pull/53302), [#54660](https://github.com/sgl-project/sglang/pull/54660), [#57624](https://github.com/sgl-project/sglang/pull/57624) |
 | `python/sglang/kernels/ops/attention/inkling2_rel_verify_mxfp8_sm120.py` | [#53301](https://github.com/sgl-project/sglang/pull/53301) |
 | `python/sglang/kernels/ops/attention/inkling2_vision_rope.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524) |
 | `python/sglang/kernels/ops/attention/inkling_attn_prologue.py` | [#57181](https://github.com/sgl-project/sglang/pull/57181) |
@@ -62,36 +62,36 @@
 | `python/sglang/kernels/ops/communication/inkling_all_reduce.py` | [#50526](https://github.com/sgl-project/sglang/pull/50526), [#51926](https://github.com/sgl-project/sglang/pull/51926) |
 | `python/sglang/kernels/ops/communication/inkling_ar_fused.py` | [#57181](https://github.com/sgl-project/sglang/pull/57181) |
 | `python/sglang/kernels/ops/communication/inkling_ar_scattered_sconv.py` | no retained PR matched this path |
-| `python/sglang/kernels/ops/elementwise/inkling2_loop.py` | [#51926](https://github.com/sgl-project/sglang/pull/51926), [#52751](https://github.com/sgl-project/sglang/pull/52751) |
+| `python/sglang/kernels/ops/elementwise/inkling2_loop.py` | [#51926](https://github.com/sgl-project/sglang/pull/51926), [#52751](https://github.com/sgl-project/sglang/pull/52751), [#58434](https://github.com/sgl-project/sglang/pull/58434) |
 | `python/sglang/kernels/ops/elementwise/inkling2_residual_add.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524) |
 | `python/sglang/kernels/ops/embeddings/inkling2_bilinear_interpolate.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524) |
 | `python/sglang/kernels/ops/gemm/inkling2_cute_grouped_nvfp4.py` | [#50525](https://github.com/sgl-project/sglang/pull/50525), [#51048](https://github.com/sgl-project/sglang/pull/51048), [#51888](https://github.com/sgl-project/sglang/pull/51888) |
 | `python/sglang/kernels/ops/gemm/inkling2_grouped_sm120.py` | [#51926](https://github.com/sgl-project/sglang/pull/51926) |
-| `python/sglang/kernels/ops/gemm/inkling2_linear.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524), [#51926](https://github.com/sgl-project/sglang/pull/51926), [#52727](https://github.com/sgl-project/sglang/pull/52727), [#54044](https://github.com/sgl-project/sglang/pull/54044) |
+| `python/sglang/kernels/ops/gemm/inkling2_linear.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524), [#51926](https://github.com/sgl-project/sglang/pull/51926), [#52727](https://github.com/sgl-project/sglang/pull/52727), [#54044](https://github.com/sgl-project/sglang/pull/54044), [#54493](https://github.com/sgl-project/sglang/pull/54493) |
 | `python/sglang/kernels/ops/gemm/inkling2_marlin_sm90.py` | [#51302](https://github.com/sgl-project/sglang/pull/51302), [#51926](https://github.com/sgl-project/sglang/pull/51926), [#52727](https://github.com/sgl-project/sglang/pull/52727), [#52751](https://github.com/sgl-project/sglang/pull/52751), [#55606](https://github.com/sgl-project/sglang/pull/55606) |
 | `python/sglang/kernels/ops/gemm/inkling2_moe_gemm_lowm_sm120.py` | [#53369](https://github.com/sgl-project/sglang/pull/53369), [#53370](https://github.com/sgl-project/sglang/pull/53370) |
 | `python/sglang/kernels/ops/gemm/inkling2_mxfp8.py` | [#50525](https://github.com/sgl-project/sglang/pull/50525), [#51048](https://github.com/sgl-project/sglang/pull/51048) |
 | `python/sglang/kernels/ops/gemm/inkling2_nvfp4.py` | [#50525](https://github.com/sgl-project/sglang/pull/50525), [#51048](https://github.com/sgl-project/sglang/pull/51048), [#51888](https://github.com/sgl-project/sglang/pull/51888), [#52727](https://github.com/sgl-project/sglang/pull/52727) |
 | `python/sglang/kernels/ops/gemm/inkling_rel_proj.py` | no retained PR matched this path |
+| `python/sglang/kernels/ops/layernorm/inkling2_attn_res_1pass_hip.py` | [#55905](https://github.com/sgl-project/sglang/pull/55905) |
+| `python/sglang/kernels/ops/layernorm/inkling2_attn_res_decode.hip` | [#55905](https://github.com/sgl-project/sglang/pull/55905) |
+| `python/sglang/kernels/ops/layernorm/inkling2_attn_res_decode_hip.py` | [#55905](https://github.com/sgl-project/sglang/pull/55905) |
 | `python/sglang/kernels/ops/layernorm/inkling2_cute_utils.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524) |
 | `python/sglang/kernels/ops/layernorm/inkling2_norm_ctrl_sm120.py` | [#53299](https://github.com/sgl-project/sglang/pull/53299) |
-| `python/sglang/kernels/ops/layernorm/inkling2_norm_hip.py` | [#52728](https://github.com/sgl-project/sglang/pull/52728), [#54044](https://github.com/sgl-project/sglang/pull/54044) |
+| `python/sglang/kernels/ops/layernorm/inkling2_norm_hip.py` | [#52728](https://github.com/sgl-project/sglang/pull/52728), [#54044](https://github.com/sgl-project/sglang/pull/54044), [#55905](https://github.com/sgl-project/sglang/pull/55905) |
 | `python/sglang/kernels/ops/layernorm/inkling2_qk_l2_clip.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524) |
 | `python/sglang/kernels/ops/layernorm/inkling2_rms_norm.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524) |
 | `python/sglang/kernels/ops/mamba/inkling2_sconv.py` | [#50524](https://github.com/sgl-project/sglang/pull/50524), [#52728](https://github.com/sgl-project/sglang/pull/52728), [#53369](https://github.com/sgl-project/sglang/pull/53369), [#57181](https://github.com/sgl-project/sglang/pull/57181) |
 | `python/sglang/kernels/ops/mamba/inkling_sconv.py` | no retained PR matched this path |
 | `python/sglang/kernels/ops/mamba/inkling_sconv_triton.py` | [#57181](https://github.com/sgl-project/sglang/pull/57181) |
-| `python/sglang/kernels/ops/moe/inkling2_experts_gluon.py` | [#52727](https://github.com/sgl-project/sglang/pull/52727) |
-| `python/sglang/kernels/ops/moe/inkling2_experts_hip.py` | [#52727](https://github.com/sgl-project/sglang/pull/52727), [#52751](https://github.com/sgl-project/sglang/pull/52751), [#54044](https://github.com/sgl-project/sglang/pull/54044) |
-| `python/sglang/kernels/ops/moe/inkling2_experts_sm120.py` | [#51926](https://github.com/sgl-project/sglang/pull/51926) |
-| ... | 112 more files omitted from table; all were used for git tracing. |
+| ... | 120 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 76
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 86
 - Extra PRs preserved from existing docs: 1
-- Total PRs in this document: 77
+- Total PRs in this document: 87
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -176,6 +176,16 @@
 | 2026-12-11 | [#55606](https://github.com/sgl-project/sglang/pull/55606) | merged | [Perf] [NVIDIA] inkling2: Add SM90 grouped prefill and compact decode MoE kernels | `test/registered/unit/models/test_inkling2_sm90.py`, `python/sglang/srt/models/inkling_common/inkling2_moe.py`, `python/sglang/kernels/ops/gemm/inkling2_marlin_sm90.py` |
 | 2026-12-11 | [#57181](https://github.com/sgl-project/sglang/pull/57181) | merged | [Refactor] inkling: Write and commit verify conv windows at request-unit scratch rows | `python/sglang/srt/layers/attention/linear/inkling_sconv_backend.py`, `python/sglang/srt/models/inkling_common/attn.py`, `python/sglang/srt/models/inkling_common/sconv.py` |
 | 2026-12-12 | [#57461](https://github.com/sgl-project/sglang/pull/57461) | merged | [Doc] [TPU] cookbook: Match the Inkling-2-Small TPU7x recipe to sglang-torchtpu main | `docs/src/snippets/configs/thinkingmachines/inkling-2-small.jsx`, `docs/cookbook/autoregressive/ThinkingMachines/Inkling-2-Small.mdx` |
+| 2026-12-14 | [#57882](https://github.com/sgl-project/sglang/pull/57882) | merged | [Test] inkling: Fix the request-unit verify commit test after #57830 | `test/registered/kernels/ops/attention/test_inkling_checkpoint_indices.py` |
+| 2026-12-15 | [#54503](https://github.com/sgl-project/sglang/pull/54503) | merged | [Fix] [AMD] inkling2: Allow --dp-size replicas and reject attention data parallelism | `python/sglang/srt/models/inkling2.py`, `python/sglang/srt/arg_groups/model_overrides/inkling.py` |
+| 2026-12-16 | [#57624](https://github.com/sgl-project/sglang/pull/57624) | merged | [Test] [NVIDIA] inkling2: Cover the 32-row MXFP8 verify on SM90 and note the WIDE tiles and register cap | `test/registered/kernels/ops/attention/test_inkling2_decode_partials_sm90.py`, `python/sglang/kernels/ops/attention/inkling2_decode_attention_sm90.py` |
+| 2026-12-19 | [#54493](https://github.com/sgl-project/sglang/pull/54493) | merged | [Fix] [AMD] inkling2: Fit the split-K partials' pipeline stages to the device LDS | `test/registered/kernels/ops/gemm/test_inkling2_rocm_lds.py`, `python/sglang/kernels/ops/gemm/inkling2_linear.py` |
+| 2026-12-22 | [#60457](https://github.com/sgl-project/sglang/pull/60457) | merged | [Fix] inkling: Fix test_inkling_checkpoint_indices after #56648 | `test/registered/kernels/ops/attention/test_inkling_checkpoint_indices.py` |
+| 2026-12-24 | [#58434](https://github.com/sgl-project/sglang/pull/58434) | merged | [Perf] [NVIDIA] inkling2: Reduce controller mix JIT specializations | `python/sglang/kernels/ops/elementwise/inkling2_loop.py`, `test/registered/kernels/ops/elementwise/test_inkling2_loop.py` |
+| 2026-12-25 | [#55900](https://github.com/sgl-project/sglang/pull/55900) | merged | [Fix] [AMD] inkling2: Keep router ids in range on non-finite rows | `test/registered/kernels/ops/moe/test_inkling_router_nonfinite.py`, `test/registered/kernels/ops/moe/test_inkling2_moe_rocm.py`, `python/sglang/kernels/ops/moe/inkling2_route.py` |
+| 2026-12-25 | [#55905](https://github.com/sgl-project/sglang/pull/55905) | merged | [Perf] [AMD] inkling2: single-read attention residual, stacked norm weights read as a view | `test/registered/unit/models/test_inkling2.py`, `python/sglang/srt/models/inkling2.py`, `python/sglang/kernels/ops/layernorm/inkling2_attn_res_1pass_hip.py` |
+| 2026-12-25 | [#55907](https://github.com/sgl-project/sglang/pull/55907) | merged | [Perf] [AMD] Inkling-2-Small: tuned BF16 GEMM rows for gfx950 TP8 | `python/sglang/srt/utils/aiter_tuned_configs/bf16/inkling2_small_tp8.csv` |
+| 2026-12-25 | [#58804](https://github.com/sgl-project/sglang/pull/58804) | merged | [Perf] [AMD] inkling2: Tune the gfx950 target-verify attention and prologue launches | `test/registered/kernels/ops/attention/test_inkling2_verify_launch.py`, `python/sglang/kernels/ops/attention/inkling2_attn_hip.py`, `python/sglang/kernels/ops/attention/inkling2_attn_prologue.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2883,6 +2893,272 @@ diff -- docs/cookbook/autoregressive/ThinkingMachines/Inkling-2-Small.mdx
 - Extracted files (not manually reviewed):
   - docs: `docs/src/snippets/configs/thinkingmachines/inkling-2-small.jsx` modified +12/-72; `docs/cookbook/autoregressive/ThinkingMachines/Inkling-2-Small.mdx` modified +5/-5
 - Risk and verification: The matched documentation or recipe is in `docs/src/snippets/configs/thinkingmachines/inkling-2-small.jsx`, `docs/cookbook/autoregressive/ThinkingMachines/Inkling-2-Small.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #57882 - [Test] inkling: Fix the request-unit verify commit test after #57830
+
+- Link: https://github.com/sgl-project/sglang/pull/57882
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/kernels/ops/attention/test_inkling_checkpoint_indices.py`; associated commits `18453132a0f9`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +5/-2, 21 patch lines available.
+
+- `test/registered/kernels/ops/attention/test_inkling_checkpoint_indices.py` modified +5/-2 (7 lines); hunks: -1169,8 +1169,8 @@ def _check_request_unit_verify_commit(self, direct, graph):; -1280,6 +1280,9 @@ def verify():; symbols: _check_request_unit_verify_commit, verify
+
+```diff
+diff -- test/registered/kernels/ops/attention/test_inkling_checkpoint_indices.py
+@@ -1169,8 +1169,8 @@ def _check_request_unit_verify_commit(self, direct, graph):
+-        # Request rows 1, 2, 3 hold units 2, 3, 1; unit 0 is the padding sink.
+-        table = torch.tensor([-1, 2, 3, 1], dtype=torch.int32, device="cuda")
++        # Request rows 1, 2, 3 hold units 2, 3, 1; row 0 names the padding sink, unit 0.
++        table = torch.tensor([0, 2, 3, 1], dtype=torch.int32, device="cuda")
+@@ -1280,6 +1280,9 @@ def verify():
++                        runner_ids=SimpleNamespace(
+```
+
+### PR #54503 - [Fix] [AMD] inkling2: Allow --dp-size replicas and reject attention data parallelism
+
+- Link: https://github.com/sgl-project/sglang/pull/54503
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/arg_groups/model_overrides/inkling.py`, `python/sglang/srt/models/inkling2.py`; associated commits `c70f3ca4ecb0`
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +103/-49, 221 patch lines available.
+
+- `python/sglang/srt/models/inkling2.py` modified +8/-3 (11 lines); hunks: -615,9 +615,14 @@ def __init__(self, config: Inkling2MMConfig, quant_config=N...; symbols: __init__
+- `python/sglang/srt/arg_groups/model_overrides/inkling.py` modified +8/-2 (10 lines); hunks: -12,7 +12,7; -56,6 +56,12 @@ def _inkling_overrides(server_args: Any, hf_config: Any) -> d...; symbols: _inkling_overrides
+
+```diff
+diff -- python/sglang/srt/models/inkling2.py
+@@ -615,9 +615,14 @@ def __init__(self, config: Inkling2MMConfig, quant_config=None, prefix: str = ""
+-        # Encoder data parallelism replicates the vision tower; the LLM rejects DP.
+-        if get_parallel().dp_size != 1 and not self.encoder_only:
+-            raise ValueError("Inkling2 does not support data parallel inference")
++        # --dp-size replicas each get their own TP group, so they need nothing here.
++        # Attention DP splits tokens inside the TP group, but the experts reduce
++        # over the whole group (moe_dp_size == 1) without gathering them first.
+diff -- python/sglang/srt/arg_groups/model_overrides/inkling.py
+@@ -12,7 +12,7 @@
+-from sglang.srt.runtime_context import get_platform
++from sglang.srt.runtime_context import attn_dp_enabled_of, get_platform
+@@ -56,6 +56,12 @@ def _inkling_overrides(server_args: Any, hf_config: Any) -> dict:
++        # Fails before any scheduler launches; models/inkling2.py keeps the same check.
++        if attn_dp_enabled_of(cfg) and not cfg.encoder_only:
++            raise ValueError(
+```
+
+### PR #57624 - [Test] [NVIDIA] inkling2: Cover the 32-row MXFP8 verify on SM90 and note the WIDE tiles and register cap
+
+- Link: https://github.com/sgl-project/sglang/pull/57624
+- Status/date: merged / 2026-12-16
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/attention/inkling2_decode_attention_sm90.py`, `test/registered/kernels/ops/attention/test_inkling2_decode_partials_sm90.py`; associated commits `7aa2dd559b2e`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +32/-14, 77 patch lines available.
+
+- `test/registered/kernels/ops/attention/test_inkling2_decode_partials_sm90.py` modified +27/-13 (40 lines); hunks: -174,29 +174,43 @@ def test_decode_partials_matches_reference(heads_q, heads_...; symbols: test_decode_partials_matches_reference, test_mxfp8_verify_matches_reference
+- `python/sglang/kernels/ops/attention/inkling2_decode_attention_sm90.py` modified +5/-1 (6 lines); hunks: -196,6 +196,7 @@ def _decode_partials(; -438,7 +439,10 @@ def decode_partials(; symbols: _decode_partials, decode_partials
+
+```diff
+diff -- test/registered/kernels/ops/attention/test_inkling2_decode_partials_sm90.py
+@@ -174,29 +174,43 @@ def test_decode_partials_matches_reference(heads_q, heads_k, qlen, window, page)
+-def test_mxfp8_verify_matches_reference(monkeypatch, splits):
+-    """A global layer's verify (64 rows, 2 KV heads) on an MXFP8 cache dequantizes every
+-    key with its own slot's scale byte for its 32 channels, K's for K and V's for V, on
+-    each KV head, in wide (at 1 and 7 splits), 64-key and masked tiles alike; any split
+-    count partitions them, with sequences of each kind in one batch, and no slot past a
+-    sequence is read."""
+diff -- python/sglang/kernels/ops/attention/inkling2_decode_attention_sm90.py
+@@ -196,6 +196,7 @@ def _decode_partials(
++        # With WIDE > 0, the unmasked tiles are WIDE keys where a sequence has enough.
+@@ -438,7 +439,10 @@ def decode_partials(
+-        # capped. MXFP8 64-row launches spill 6-10 registers under the cap.
++        # capped. MXFP8 64-row launches spill 6-10 registers under the cap; uncapped
++        # they ran 3-4% faster at 16-64 sequences x 1 KV head from 32K keys, but 1-4%
++        # slower at 2 KV heads or at 1 sequence below 32K keys (H200), and sequence
+```
+
+### PR #54493 - [Fix] [AMD] inkling2: Fit the split-K partials' pipeline stages to the device LDS
+
+- Link: https://github.com/sgl-project/sglang/pull/54493
+- Status/date: merged / 2026-12-19
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/gemm/inkling2_linear.py`, `test/registered/kernels/ops/gemm/test_inkling2_rocm_lds.py`; associated commits `75b1acbc8f1d`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +242/-1, 269 patch lines available.
+
+- `test/registered/kernels/ops/gemm/test_inkling2_rocm_lds.py` added +183/-0 (183 lines); hunks: -0,0 +1,183; symbols: arch, _compile_partials, test_k_group_partials_fit_lds, test_router_tile_overflows_gfx942_at_three_stages
+- `python/sglang/kernels/ops/gemm/inkling2_linear.py` modified +59/-1 (60 lines); hunks: -1,3 +1,5; -10,6 +12,12; symbols: _k_group_blocks, lds_layout, fit_num_stages, lds_bytes
+
+```diff
+diff -- test/registered/kernels/ops/gemm/test_inkling2_rocm_lds.py
+@@ -0,0 +1,183 @@
++"""Inkling2's split-K linear kernels fit the LDS of every ROCm target they launch on:
++compiled offline for gfx942 (64 KB) and gfx950 (160 KB), no GPU needed."""
++import sys
++import pytest
++import torch
++import triton
+diff -- python/sglang/kernels/ops/gemm/inkling2_linear.py
+@@ -1,3 +1,5 @@
++import functools
+@@ -10,6 +12,12 @@
++# gfx950's 160 KB LDS fits every stage count the router reaches, so when every
++# visible GPU is gfx950 the launch keeps its stages without reading device metadata.
++_all_gfx95 = _is_hip and all(
++    "gfx95" in torch.cuda.get_device_properties(i).gcnArchName
+```
+
+### PR #60457 - [Fix] inkling: Fix test_inkling_checkpoint_indices after #56648
+
+- Link: https://github.com/sgl-project/sglang/pull/60457
+- Status/date: merged / 2026-12-22
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/kernels/ops/attention/test_inkling_checkpoint_indices.py`; associated commits `9da80b824bfc`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +13/-0, 27 patch lines available.
+
+- `test/registered/kernels/ops/attention/test_inkling_checkpoint_indices.py` modified +13/-0 (13 lines); hunks: -800,6 +800,13 @@ def _allocate_production_draft_buffers(self, multilayer, tr...; -1038,6 +1045,12 @@ def capture_graph(key, run_once, **kwargs):; symbols: _allocate_production_draft_buffers, _make_draft_checkpoint_runner, capture_graph
+
+```diff
+diff -- test/registered/kernels/ops/attention/test_inkling_checkpoint_indices.py
+@@ -800,6 +800,13 @@ def _allocate_production_draft_buffers(self, multilayer, tracking):
++            stack.enter_context(
++                patch.object(
++                    eagle.EAGLEDraftExtendCudaGraphRunner,
++                    "captures_top1",
++                    return_value=False,
++                )
+```
+
+### PR #58434 - [Perf] [NVIDIA] inkling2: Reduce controller mix JIT specializations
+
+- Link: https://github.com/sgl-project/sglang/pull/58434
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/elementwise/inkling2_loop.py`, `test/registered/kernels/ops/elementwise/test_inkling2_loop.py`; associated commits `ff6177547bc7`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +20/-5, 74 patch lines available.
+
+- `python/sglang/kernels/ops/elementwise/inkling2_loop.py` modified +10/-3 (13 lines); hunks: -99,7 +99,7 @@ def _controller_down(; -116,7 +116,8 @@ def _controller_mix(; symbols: _controller_down, _controller_mix, message_controllers
+- `test/registered/kernels/ops/elementwise/test_inkling2_loop.py` modified +10/-2 (12 lines); hunks: -38,15 +38,23 @@ def test_message_controllers_match_unfused_chain(tokens, lay...; symbols: test_message_controllers_match_unfused_chain, test_message_controllers_tile_count_boundaries, test_message_controllers_any_rank, _check
+
+```diff
+diff -- python/sglang/kernels/ops/elementwise/inkling2_loop.py
+@@ -99,7 +99,7 @@ def _controller_down(
+-@triton.jit
++@triton.jit(do_not_specialize=["TILES"])
+@@ -116,7 +116,8 @@ def _controller_mix(
+-    COLS: tl.constexpr,
++    TILES,
++    STATIC_TILES: tl.constexpr,
+diff -- test/registered/kernels/ops/elementwise/test_inkling2_loop.py
+@@ -38,15 +38,23 @@ def test_message_controllers_match_unfused_chain(tokens, layout):
++@pytest.mark.parametrize("tokens", [16, 17, 4096, 4097])
++def test_message_controllers_tile_count_boundaries(tokens):
++    _check(tokens, "views", RANK)
+-def _check(tokens, layout, rank):
++def test_message_controllers_single_controller_multi_tile():
++    _check(8192, "views", RANK, num=1)
+```
+
+### PR #55900 - [Fix] [AMD] inkling2: Keep router ids in range on non-finite rows
+
+- Link: https://github.com/sgl-project/sglang/pull/55900
+- Status/date: merged / 2026-12-25
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/moe/inkling2_route.py`, `python/sglang/kernels/ops/moe/inkling2_route_hip.py`, `test/registered/kernels/ops/moe/test_inkling2_moe_rocm.py`, `test/registered/kernels/ops/moe/test_inkling_router_nonfinite.py`; associated commits `7465d02dd0da`
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +96/-3, 135 patch lines available.
+
+- `test/registered/kernels/ops/moe/test_inkling_router_nonfinite.py` added +60/-0 (60 lines); hunks: -0,0 +1,60; symbols: _neg_nan, test_route_topk_ids_stay_in_range, test_sigmoid_gate_ids_stay_in_range
+- `test/registered/kernels/ops/moe/test_inkling2_moe_rocm.py` modified +23/-0 (23 lines); hunks: -288,6 +288,29 @@ def test_router_matches_exact_sigmoid_selection():; symbols: test_router_matches_exact_sigmoid_selection, test_route_topk_metadata_ids_stay_in_range_on_non_finite_rows, test_dynamic_conv_projection_partials
+- `python/sglang/kernels/ops/moe/inkling2_route.py` modified +4/-1 (5 lines); hunks: -73,7 +73,10 @@ def _topk_row(; symbols: _topk_row
+- `python/sglang/kernels/ops/moe/inkling2_route_hip.py` modified +3/-1 (4 lines); hunks: -77,7 +77,9 @@ def _topk_rows(; symbols: _topk_rows
+
+```diff
+diff -- test/registered/kernels/ops/moe/test_inkling_router_nonfinite.py
+@@ -0,0 +1,60 @@
++"""Inkling's shared Triton routers keep expert ids in range on rows whose selection is a negative NaN
++(inf - inf across the split-K partials, as a non-finite hidden row produces); the batch's finite rows keep
++their experts."""
++import sys
++import pytest
++import torch
+diff -- test/registered/kernels/ops/moe/test_inkling2_moe_rocm.py
+@@ -288,6 +288,29 @@ def test_router_matches_exact_sigmoid_selection():
++@pytest.mark.parametrize("bad", ["neg_nan_row", "inf_minus_inf"])
++def test_route_topk_metadata_ids_stay_in_range_on_non_finite_rows(bad):
++    """route_topk_metadata (the ROCm decode router's multi-row top-k) keeps expert ids in [0, 384) on a
++    negative-NaN row (inf - inf across the split-K partials), and the batch's finite rows keep their
++    experts; route_topk's own case is in test_inkling_router_nonfinite.py."""
++    from sglang.kernels.ops.moe.inkling2_route_hip import route_topk_metadata
+diff -- python/sglang/kernels/ops/moe/inkling2_route.py
+@@ -73,7 +73,10 @@ def _topk_row(
+```
+
+### PR #55905 - [Perf] [AMD] inkling2: single-read attention residual, stacked norm weights read as a view
+
+- Link: https://github.com/sgl-project/sglang/pull/55905
+- Status/date: merged / 2026-12-25
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/layernorm/inkling2_attn_res_1pass_hip.py`, `python/sglang/kernels/ops/layernorm/inkling2_attn_res_decode.hip`, `python/sglang/kernels/ops/layernorm/inkling2_attn_res_decode_hip.py`, `python/sglang/kernels/ops/layernorm/inkling2_norm_hip.py`, `python/sglang/srt/models/inkling2.py` and 7 files; associated commits `960e269650cb`
+- Generated inventory (not a manual audit): GitHub files API, 7 files, +1114/-24, 1238 patch lines available.
+
+- `test/registered/unit/models/test_inkling2.py` modified +50/-0 (50 lines); hunks: -1467,5 +1467,55 @@ def batch_transfer_sync_read(self, *args):; symbols: batch_transfer_sync_read, test_stack_into_rows_keeps_reloads_visible, test_rocm_prepare_loop_stacks_qkv_norms, norm
+- `python/sglang/srt/models/inkling2.py` modified +16/-10 (26 lines); hunks: -412,6 +412,15 @@ def _compute_lm_head(; -531,18 +540,15 @@ def forward(self, input_ids, positions, forward_batch, inp...; symbols: _compute_lm_head, _stack_into_rows, Inkling2CausalLLM, __init__
+- `python/sglang/kernels/ops/layernorm/inkling2_attn_res_1pass_hip.py` added +302/-0 (302 lines); hunks: -0,0 +1,302; symbols: _loads, _logits, _softmax, _acc
+- `python/sglang/kernels/ops/layernorm/inkling2_attn_res_decode.hip` added +296/-0 (296 lines); hunks: -0,0 +1,296
+- `test/registered/kernels/ops/speculative/test_inkling2_norm_spec_rocm.py` modified +269/-6 (275 lines); hunks: -9,7 +9,7; -42,9 +42,10 @@ def _attn_res_reference(sources, addend, queries, normalize):; symbols: _attn_res_reference, test_block_attention_residual, test_split_attention_residual_graph_replay_is_deterministic, test_markov_step_fold_matches_addmm_bias
+- `python/sglang/kernels/ops/layernorm/inkling2_attn_res_decode_hip.py` added +135/-0 (135 lines); hunks: -0,0 +1,135; symbols: _Args, _load, _fits, takes
+- `python/sglang/kernels/ops/layernorm/inkling2_norm_hip.py` modified +46/-8 (54 lines); hunks: -8,6 +8,9; -353,10 +356,12 @@ def _attn_res_split_kernel(; symbols: _attn_res_split_kernel, _split_chunk, attn_res
+
+```diff
+diff -- test/registered/unit/models/test_inkling2.py
+@@ -1467,5 +1467,55 @@ def batch_transfer_sync_read(self, *args):
++def test_stack_into_rows_keeps_reloads_visible():
++    """Norm weights stacked after loading stay rows of the stack: a reload into a
++    parameter (param.data.copy_) updates the stack, which captured graphs read."""
++    from sglang.srt.models.inkling2 import _stack_into_rows
++    params = [nn.Parameter(torch.full((4,), float(i))) for i in range(3)]
++    stacked = _stack_into_rows(params)
+diff -- python/sglang/srt/models/inkling2.py
+@@ -412,6 +412,15 @@ def _compute_lm_head(
++def _stack_into_rows(params):
++    """Stack parameters into one tensor and make each parameter its row, so a reload
++    (param.data.copy_) updates the stack in place."""
++    stacked = torch.stack([p.data for p in params])
++    for param, row in zip(params, stacked):
++        param.data = row
+diff -- python/sglang/kernels/ops/layernorm/inkling2_attn_res_1pass_hip.py
+@@ -0,0 +1,302 @@
+```
+
+### PR #55907 - [Perf] [AMD] Inkling-2-Small: tuned BF16 GEMM rows for gfx950 TP8
+
+- Link: https://github.com/sgl-project/sglang/pull/55907
+- Status/date: merged / 2026-12-25
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/utils/aiter_tuned_configs/bf16/inkling2_small_tp8.csv`; associated commits `63cc2e288458`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +311/-0, 82 patch lines available.
+
+- `python/sglang/srt/utils/aiter_tuned_configs/bf16/inkling2_small_tp8.csv` added +250/-0 (250 lines)
+
+### PR #58804 - [Perf] [AMD] inkling2: Tune the gfx950 target-verify attention and prologue launches
+
+- Link: https://github.com/sgl-project/sglang/pull/58804
+- Status/date: merged / 2026-12-25
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/kernels/ops/attention/inkling2_attn_hip.py`, `python/sglang/kernels/ops/attention/inkling2_attn_prologue.py`, `test/registered/kernels/ops/attention/test_inkling2_verify_launch.py`; associated commits `72533a9f61bf`
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +81/-11, 158 patch lines available.
+
+- `test/registered/kernels/ops/attention/test_inkling2_verify_launch.py` added +44/-0 (44 lines); hunks: -0,0 +1,44; symbols: TestInkling2VerifyLaunch, test_verify_gfx950, test_verify_small_batch_unchanged_on_gfx950, test_verify_other_gpus_stock
+- `python/sglang/kernels/ops/attention/inkling2_attn_hip.py` modified +21/-7 (28 lines); hunks: -13,6 +13,7; -491,6 +492,21 @@ def _rel_verify_combine(; symbols: _rel_verify_combine, _verify_launch, rel_verify_attention
+- `python/sglang/kernels/ops/attention/inkling2_attn_prologue.py` modified +16/-4 (20 lines); hunks: -5,10 +5,19; -950,7 +959,10 @@ def attention_prologue(; symbols: _prologue_launch, attention_prologue
+
+```diff
+diff -- test/registered/kernels/ops/attention/test_inkling2_verify_launch.py
+@@ -0,0 +1,44 @@
++"""gfx950 picks the tuned launch for Inkling-2 target verify; other GPUs keep the stock one."""
++import unittest
++from sglang.kernels.ops.attention.inkling2_attn_hip import _verify_launch
++from sglang.kernels.ops.attention.inkling2_attn_prologue import (
++    REL_WORKERS,
++    _prologue_launch,
+diff -- python/sglang/kernels/ops/attention/inkling2_attn_hip.py
+@@ -13,6 +13,7 @@
++from sglang.srt.utils import is_gfx95_supported
+@@ -491,6 +492,21 @@ def _rel_verify_combine(
++def _verify_launch(window, batch, kv_heads, gfx950):
++    """Launch shape of rel_verify_attention: (splits, block_n, split kernel kwargs,
++    combine kernel kwargs)."""
++    # Swept on MI350X (8-token verify, 8k-128k prefixes): long full-attention
+diff -- python/sglang/kernels/ops/attention/inkling2_attn_prologue.py
+@@ -5,10 +5,19 @@
+```
 
 ## Gap-Closure Notes
 

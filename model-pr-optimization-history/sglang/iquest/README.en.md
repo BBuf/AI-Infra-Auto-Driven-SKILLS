@@ -4,12 +4,12 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/IQuestLab/IQuest-Q1.mdx` | [#41590](https://github.com/sgl-project/sglang/pull/41590), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/src/snippets/configs/IQuestLab/iquest-q1.jsx` | [#41590](https://github.com/sgl-project/sglang/pull/41590) |
+| `docs/cookbook/autoregressive/IQuestLab/IQuest-Q1.mdx` | [#41590](https://github.com/sgl-project/sglang/pull/41590), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58324](https://github.com/sgl-project/sglang/pull/58324) |
+| `docs/src/snippets/configs/IQuestLab/iquest-q1.jsx` | [#41590](https://github.com/sgl-project/sglang/pull/41590), [#58324](https://github.com/sgl-project/sglang/pull/58324) |
 | `python/sglang/srt/arg_groups/model_overrides/iquest_q1.py` | [#41590](https://github.com/sgl-project/sglang/pull/41590), [#41818](https://github.com/sgl-project/sglang/pull/41818) |
 | `python/sglang/srt/configs/iquest_q1.py` | [#41590](https://github.com/sgl-project/sglang/pull/41590) |
-| `python/sglang/srt/function_call/iquest_q1_detector.py` | [#41590](https://github.com/sgl-project/sglang/pull/41590) |
-| `python/sglang/srt/models/iquest_loopcoder.py` | [#16348](https://github.com/sgl-project/sglang/pull/16348), [#17784](https://github.com/sgl-project/sglang/pull/17784), [#21135](https://github.com/sgl-project/sglang/pull/21135), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#48758](https://github.com/sgl-project/sglang/pull/48758), [#48781](https://github.com/sgl-project/sglang/pull/48781) |
+| `python/sglang/srt/function_call/iquest_q1_detector.py` | [#41590](https://github.com/sgl-project/sglang/pull/41590), [#57401](https://github.com/sgl-project/sglang/pull/57401), [#58043](https://github.com/sgl-project/sglang/pull/58043) |
+| `python/sglang/srt/models/iquest_loopcoder.py` | [#16348](https://github.com/sgl-project/sglang/pull/16348), [#17784](https://github.com/sgl-project/sglang/pull/17784), [#21135](https://github.com/sgl-project/sglang/pull/21135), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#48758](https://github.com/sgl-project/sglang/pull/48758), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#59086](https://github.com/sgl-project/sglang/pull/59086) |
 | `python/sglang/srt/models/iquest_q1.py` | [#41590](https://github.com/sgl-project/sglang/pull/41590), [#41815](https://github.com/sgl-project/sglang/pull/41815), [#42311](https://github.com/sgl-project/sglang/pull/42311), [#42312](https://github.com/sgl-project/sglang/pull/42312), [#42348](https://github.com/sgl-project/sglang/pull/42348), [#42426](https://github.com/sgl-project/sglang/pull/42426), [#42481](https://github.com/sgl-project/sglang/pull/42481), [#44993](https://github.com/sgl-project/sglang/pull/44993), [#48781](https://github.com/sgl-project/sglang/pull/48781) |
 | `python/sglang/srt/models/iquest_q1_mtp.py` | [#41590](https://github.com/sgl-project/sglang/pull/41590), [#48781](https://github.com/sgl-project/sglang/pull/48781) |
 | `test/registered/kernels/ops/attention/test_iquest_q1_learned_sink.py` | [#41590](https://github.com/sgl-project/sglang/pull/41590), [#48053](https://github.com/sgl-project/sglang/pull/48053), [#51524](https://github.com/sgl-project/sglang/pull/51524) |
@@ -17,10 +17,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 22
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 27
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 22
+- Total PRs in this document: 27
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -50,6 +50,11 @@
 | 2026-11-27 | [#51524](https://github.com/sgl-project/sglang/pull/51524) | merged | [CI] [AMD] ci: Run 122 more kernel tests per PR on AMD, as CUDA does | `test/registered/kernels/ops/attention/test_iquest_q1_learned_sink.py` |
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/IQuestLab/IQuest-Q1.mdx` |
 | 2026-12-05 | [#53957](https://github.com/sgl-project/sglang/pull/53957) | merged | [Chore] ci: Update test est_time values | `test/registered/unit/function_call/test_iquest_q1_detector.py` |
+| 2026-12-13 | [#57401](https://github.com/sgl-project/sglang/pull/57401) | merged | [Fix] deps: Replace orjson with meteorjson to avoid its unpatched RCE | `python/sglang/srt/function_call/iquest_q1_detector.py` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/IQuestLab/IQuest-Q1.mdx` |
+| 2026-12-19 | [#58324](https://github.com/sgl-project/sglang/pull/58324) | merged | [Doc] docker: Point docs at the per-family lmsysorg Docker Hub repos | `docs/src/snippets/configs/IQuestLab/iquest-q1.jsx`, `docs/cookbook/autoregressive/IQuestLab/IQuest-Q1.mdx`, `python/sglang/srt/mem_cache/storage/flexkv/README.md` |
+| 2026-12-20 | [#59086](https://github.com/sgl-project/sglang/pull/59086) | merged | [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup | `python/sglang/srt/models/iquest_loopcoder.py` |
+| 2026-12-22 | [#58043](https://github.com/sgl-project/sglang/pull/58043) | merged | [Fix] openai: Preserve integers beyond 64 bits across JSON request and tool-argument parsing | `python/sglang/srt/function_call/iquest_q1_detector.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -633,6 +638,111 @@ diff -- test/registered/unit/function_call/test_iquest_q1_detector.py
 - Extracted files (not manually reviewed):
   - tests: `test/registered/unit/function_call/test_iquest_q1_detector.py` modified +1/-1
 - Risk and verification: The selected diff files include tests in `test/registered/unit/function_call/test_iquest_q1_detector.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #57401 - [Fix] deps: Replace orjson with meteorjson to avoid its unpatched RCE
+
+- Link: https://github.com/sgl-project/sglang/pull/57401
+- Status/date: merged / 2026-12-13
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/function_call/iquest_q1_detector.py`; associated commits `40bb7c23fda8`
+- Generated inventory (not a manual audit): GitHub files API, 53 files, +268/-136, 1382 patch lines available.
+
+- `python/sglang/srt/function_call/iquest_q1_detector.py` modified +2/-2 (4 lines); hunks: -1,4 +1,4; -143,7 +143,7 @@ def has_tool_call(self, text):; symbols: has_tool_call, detect_and_parse
+
+```diff
+diff -- python/sglang/srt/function_call/iquest_q1_detector.py
+@@ -1,4 +1,4 @@
+-import orjson
++import meteorjson
+@@ -143,7 +143,7 @@ def has_tool_call(self, text):
+-        value = orjson.loads(text)
++        value = meteorjson.loads(text)
+```
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- Link: https://github.com/sgl-project/sglang/pull/57938
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/IQuestLab/IQuest-Q1.mdx`; associated commits `3babbdb3af84`
+- Generated inventory (not a manual audit): GitHub files API, 198 files, +956/-577, 3352 patch lines available.
+
+- `docs/cookbook/autoregressive/IQuestLab/IQuest-Q1.mdx` modified +3/-0 (3 lines); hunks: -3,8 +3,11 @@ title: IQuest-Q1
+
+```diff
+diff -- docs/cookbook/autoregressive/IQuestLab/IQuest-Q1.mdx
+@@ -3,8 +3,11 @@ title: IQuest-Q1
++capabilities: [moe, reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=moe">MoE</a><a href="/cookbook/browse/by-m
+```
+
+### PR #58324 - [Doc] docker: Point docs at the per-family lmsysorg Docker Hub repos
+
+- Link: https://github.com/sgl-project/sglang/pull/58324
+- Status/date: merged / 2026-12-19
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/IQuestLab/IQuest-Q1.mdx`, `docs/src/snippets/configs/IQuestLab/iquest-q1.jsx`; associated commits `7ee124b5277c`
+- Generated inventory (not a manual audit): GitHub files API, 57 files, +158/-136, 846 patch lines available.
+
+- `docs/src/snippets/configs/IQuestLab/iquest-q1.jsx` modified +1/-1 (2 lines); hunks: -31,7 +31,7 @@ export const config = {
+- `docs/cookbook/autoregressive/IQuestLab/IQuest-Q1.mdx` modified +1/-1 (2 lines); hunks: -17,7 +17,7 @@ capabilities: [moe, reasoning, tool-calling]
+- `python/sglang/srt/mem_cache/storage/flexkv/README.md` modified +3/-3 (6 lines); hunks: -16,7 +16,7 @@ exercised. Adjust paths / model / GPU as needed.; -32,7 +32,7 @@ docker run -d --name flexkv-sglang \
+
+```diff
+diff -- docs/src/snippets/configs/IQuestLab/iquest-q1.jsx
+@@ -31,7 +31,7 @@ export const config = {
+-  dockerImages: { h200: "lmsysorg/sglang:dev" },
++  dockerImages: { h200: "lmsysorg/sglang-nightly:dev" },
+diff -- docs/cookbook/autoregressive/IQuestLab/IQuest-Q1.mdx
+@@ -17,7 +17,7 @@ capabilities: [moe, reasoning, tool-calling]
+-docker pull lmsysorg/sglang:dev
++docker pull lmsysorg/sglang-nightly:dev
+diff -- python/sglang/srt/mem_cache/storage/flexkv/README.md
+@@ -16,7 +16,7 @@ exercised. Adjust paths / model / GPU as needed.
+-* `lmsysorg/sglang:dev` (or any sglang container with CUDA 12.x + torch 2.10+).
++* `lmsysorg/sglang-nightly:dev` (or any sglang container with CUDA 12.x + torch 2.10+).
+@@ -32,7 +32,7 @@ docker run -d --name flexkv-sglang \
+-  lmsysorg/sglang:dev sleep infinity
++  lmsysorg/sglang-nightly:dev sleep infinity
+@@ -104,7 +104,7 @@ docker exec -d flexkv-sglang bash -c '
+```
+
+### PR #59086 - [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup
+
+- Link: https://github.com/sgl-project/sglang/pull/59086
+- Status/date: merged / 2026-12-20
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/iquest_loopcoder.py`; associated commits `38aa6c343b0e`
+- Generated inventory (not a manual audit): GitHub files API, 331 files, +7634/-15000, 36306 patch lines available.
+
+- `python/sglang/srt/models/iquest_loopcoder.py` modified +2/-10 (12 lines); hunks: -29,7 +29,7; -133,15 +133,7 @@ def __init__(; symbols: __init__
+
+```diff
+diff -- python/sglang/srt/models/iquest_loopcoder.py
+@@ -29,7 +29,7 @@
+-from sglang.srt.layers.radix_attention import RadixAttention
++from sglang.srt.layers.radix_attention import RadixAttention, init_tp_attention_heads
+@@ -133,15 +133,7 @@ def __init__(
+-        self.total_num_heads = num_heads
+-        assert self.total_num_heads % tp_size == 0
+-        self.num_heads = self.total_num_heads // tp_size
+```
+
+### PR #58043 - [Fix] openai: Preserve integers beyond 64 bits across JSON request and tool-argument parsing
+
+- Link: https://github.com/sgl-project/sglang/pull/58043
+- Status/date: merged / 2026-12-22
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/function_call/iquest_q1_detector.py`; associated commits `1433bf945d2c`
+- Generated inventory (not a manual audit): GitHub files API, 19 files, +201/-86, 761 patch lines available.
+
+- `python/sglang/srt/function_call/iquest_q1_detector.py` modified +2/-3 (5 lines); hunks: -1,5 +1,3; -8,6 +6,7; symbols: IQuestQ1Detector, has_tool_call, detect_and_parse
+
+```diff
+diff -- python/sglang/srt/function_call/iquest_q1_detector.py
+@@ -1,5 +1,3 @@
+-import meteorjson
+@@ -8,6 +6,7 @@
++from sglang.srt.utils.json_response import loads_json
+@@ -143,7 +142,7 @@ def has_tool_call(self, text):
+-        value = meteorjson.loads(text)
++        value = loads_json(text)
+```
 
 ## Gap-Closure Notes
 

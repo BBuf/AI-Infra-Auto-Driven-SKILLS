@@ -1,6 +1,6 @@
 # TokenSpeed Model PR Optimization History
 
-Refresh: `2026-12-12`. Source head: `lightseekorg/tokenspeed@d7261b01b9626ac04e12c3f8becded104a4cf68c`.
+Refresh: `2026-12-26`. Source head: `lightseekorg/tokenspeed@eb8571a7da6a5612c7503c629325c41357b965cc`.
 
 Current model families:
 
@@ -10,7 +10,7 @@ Current model families:
 - [DeepSeek V4](deepseek-v4/README.en.md) · [中文](deepseek-v4/README.zh.md)
 - [DeepSeek V4.1](deepseek-v41/README.en.md) · [中文](deepseek-v41/README.zh.md)
 - [dots3 (dots.note)](dots3/README.en.md) · [中文](dots3/README.zh.md)
-- [GLM-5 Series (5/5.1/5.2/5.3-Flash)](glm5-glm51/README.en.md) · [中文](glm5-glm51/README.zh.md)
+- [GLM-5 Series](glm5-glm51/README.en.md) · [中文](glm5-glm51/README.zh.md)
 - [GPT-OSS](gpt-oss/README.en.md) · [中文](gpt-oss/README.zh.md)
 - [Inkling](inkling/README.en.md) · [中文](inkling/README.zh.md)
 - [Kimi K2/K2.5/K3/Linear/VL](kimi/README.en.md) · [中文](kimi/README.zh.md)

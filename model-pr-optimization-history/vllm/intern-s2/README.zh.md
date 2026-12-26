@@ -4,17 +4,17 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `recipes/models/internlm/Intern-S2-397B.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `recipes/models/internlm/Intern-S2-Preview.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `vllm/model_executor/models/interns2_mobius.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66827](https://github.com/vllm-project/vllm/pull/66827), [#70784](https://github.com/vllm-project/vllm/pull/70784) |
-| `vllm/model_executor/models/interns2_preview.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `recipes/models/internlm/Intern-S2-397B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
+| `recipes/models/internlm/Intern-S2-Preview.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
+| `vllm/model_executor/models/interns2_mobius.py` | [#50685](https://github.com/vllm-project/vllm/pull/50685), [#51149](https://github.com/vllm-project/vllm/pull/51149), [#51289](https://github.com/vllm-project/vllm/pull/51289), [#51838](https://github.com/vllm-project/vllm/pull/51838), [#52147](https://github.com/vllm-project/vllm/pull/52147), [#54079](https://github.com/vllm-project/vllm/pull/54079), [#58234](https://github.com/vllm-project/vllm/pull/58234), [#58997](https://github.com/vllm-project/vllm/pull/58997), [#66827](https://github.com/vllm-project/vllm/pull/66827), [#70784](https://github.com/vllm-project/vllm/pull/70784), [#77097](https://github.com/vllm-project/vllm/pull/77097) |
+| `vllm/model_executor/models/interns2_preview.py` | [#42705](https://github.com/vllm-project/vllm/pull/42705), [#53106](https://github.com/vllm-project/vllm/pull/53106) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 4
-- 原文档显式引用补充 PR 数: 11
-- 当前文档总 PR 数: 15
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 15
+- 原文档显式引用补充 PR 数: 1
+- 当前文档总 PR 数: 16
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -37,6 +37,7 @@
 | 2026-11-11 | [#66827](https://github.com/vllm-project/vllm/pull/66827) | merged | [Transformers backend] Serve Qwen2-MoE with the Transformers modeling backend | `vllm/model_executor/models/interns2_mobius.py` |
 | 2026-11-12 | [#67071](https://github.com/vllm-project/vllm/pull/67071) | merged | [Doc][Tests] Stop setting `gpu_memory_utilization` in most extensible KV cache cases | `recipes/models/internlm/Intern-S2-397B.yaml`, `recipes/models/internlm/Intern-S2-Preview.yaml`, `vllm/entrypoints/llm.py` |
 | 2026-12-01 | [#70784](https://github.com/vllm-project/vllm/pull/70784) | merged | [Bugfix][Model] Initialize video pruning state for Qwen3.5 | `vllm/model_executor/models/interns2_mobius.py` |
+| 2026-12-24 | [#77097](https://github.com/vllm-project/vllm/pull/77097) | merged | [Model] Pass embed_tokens prefix to VocabParallelEmbedding across models and MTP heads | `vllm/model_executor/models/interns2_mobius.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -475,6 +476,21 @@ diff -- vllm/model_executor/models/interns2_mobius.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/interns2_mobius.py` modified +1/-4
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/interns2_mobius.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #77097 - [Model] Pass embed_tokens prefix to VocabParallelEmbedding across models and MTP heads
+
+- 链接: https://github.com/vllm-project/vllm/pull/77097
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/interns2_mobius.py`；关联提交 `bec78a7df777`
+- 自动提取（不是人工审计）: GitHub files API，22 个文件，+26/-2，可读补丁 182 行。
+
+- `vllm/model_executor/models/interns2_mobius.py` modified +1/-0 (1 lines); hunks: -303,6 +303,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
+
+```diff
+diff -- vllm/model_executor/models/interns2_mobius.py
+@@ -303,6 +303,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "") -> None:
++            prefix=maybe_prefix(prefix, "embed_tokens"),
+```
 
 ## 补漏结论
 

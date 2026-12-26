@@ -4,22 +4,22 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx` | [#35318](https://github.com/sgl-project/sglang/pull/35318), [#35458](https://github.com/sgl-project/sglang/pull/35458), [#35920](https://github.com/sgl-project/sglang/pull/35920), [#47196](https://github.com/sgl-project/sglang/pull/47196), [#50803](https://github.com/sgl-project/sglang/pull/50803), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/src/snippets/configs/PaddlePaddle/paddleocr-vl.jsx` | [#35318](https://github.com/sgl-project/sglang/pull/35318), [#50803](https://github.com/sgl-project/sglang/pull/50803) |
+| `docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx` | [#35318](https://github.com/sgl-project/sglang/pull/35318), [#35458](https://github.com/sgl-project/sglang/pull/35458), [#35920](https://github.com/sgl-project/sglang/pull/35920), [#47196](https://github.com/sgl-project/sglang/pull/47196), [#50803](https://github.com/sgl-project/sglang/pull/50803), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#54831](https://github.com/sgl-project/sglang/pull/54831), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58324](https://github.com/sgl-project/sglang/pull/58324), [#59225](https://github.com/sgl-project/sglang/pull/59225) |
+| `docs/src/snippets/configs/PaddlePaddle/paddleocr-vl.jsx` | [#35318](https://github.com/sgl-project/sglang/pull/35318), [#50803](https://github.com/sgl-project/sglang/pull/50803), [#58324](https://github.com/sgl-project/sglang/pull/58324) |
 | `python/sglang/cli/_commands/PaddlePaddle--PaddleOCR-VL-1.5.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106), [#50803](https://github.com/sgl-project/sglang/pull/50803) |
 | `python/sglang/cli/_commands/PaddlePaddle--PaddleOCR-VL-1.6.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106), [#50803](https://github.com/sgl-project/sglang/pull/50803) |
 | `python/sglang/cli/_commands/PaddlePaddle--PaddleOCR-VL.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106), [#50803](https://github.com/sgl-project/sglang/pull/50803) |
-| `python/sglang/srt/models/paddleocr_vl.py` | [#12953](https://github.com/sgl-project/sglang/pull/12953), [#15434](https://github.com/sgl-project/sglang/pull/15434), [#20282](https://github.com/sgl-project/sglang/pull/20282), [#24013](https://github.com/sgl-project/sglang/pull/24013), [#34304](https://github.com/sgl-project/sglang/pull/34304), [#35318](https://github.com/sgl-project/sglang/pull/35318), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#40357](https://github.com/sgl-project/sglang/pull/40357), [#44845](https://github.com/sgl-project/sglang/pull/44845), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#48781](https://github.com/sgl-project/sglang/pull/48781) |
-| `python/sglang/srt/multimodal/processors/paddleocr_vlm.py` | [#12953](https://github.com/sgl-project/sglang/pull/12953), [#35318](https://github.com/sgl-project/sglang/pull/35318) |
+| `python/sglang/srt/models/paddleocr_vl.py` | [#12953](https://github.com/sgl-project/sglang/pull/12953), [#15434](https://github.com/sgl-project/sglang/pull/15434), [#20282](https://github.com/sgl-project/sglang/pull/20282), [#24013](https://github.com/sgl-project/sglang/pull/24013), [#34304](https://github.com/sgl-project/sglang/pull/34304), [#35318](https://github.com/sgl-project/sglang/pull/35318), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#40357](https://github.com/sgl-project/sglang/pull/40357), [#44845](https://github.com/sgl-project/sglang/pull/44845), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#48781](https://github.com/sgl-project/sglang/pull/48781), ... (13 total) |
+| `python/sglang/srt/multimodal/processors/paddleocr_vlm.py` | [#12953](https://github.com/sgl-project/sglang/pull/12953), [#35318](https://github.com/sgl-project/sglang/pull/35318), [#61137](https://github.com/sgl-project/sglang/pull/61137) |
 | `test/registered/unit/models/test_paddleocr_vl_vision.py` | [#35318](https://github.com/sgl-project/sglang/pull/35318), [#38238](https://github.com/sgl-project/sglang/pull/38238), [#53957](https://github.com/sgl-project/sglang/pull/53957), [#53964](https://github.com/sgl-project/sglang/pull/53964) |
 | `test/registered/vlm/test_paddleocr_vl_server.py` | [#35318](https://github.com/sgl-project/sglang/pull/35318), [#38238](https://github.com/sgl-project/sglang/pull/38238), [#46481](https://github.com/sgl-project/sglang/pull/46481), [#48053](https://github.com/sgl-project/sglang/pull/48053), [#53957](https://github.com/sgl-project/sglang/pull/53957) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 23
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 29
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 23
+- Total PRs in this document: 29
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -50,6 +50,12 @@
 | 2026-11-30 | [#53964](https://github.com/sgl-project/sglang/pull/53964) | merged | [Test] unit: Trim the per-commit CPU unit suite to high-signal tests | `test/registered/unit/models/test_paddleocr_vl_vision.py` |
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx` |
 | 2026-12-05 | [#53957](https://github.com/sgl-project/sglang/pull/53957) | merged | [Chore] ci: Update test est_time values | `test/registered/unit/models/test_paddleocr_vl_vision.py`, `test/registered/vlm/test_paddleocr_vl_server.py` |
+| 2026-12-13 | [#54831](https://github.com/sgl-project/sglang/pull/54831) | merged | [Doc] cookbook: Reorganize sidebar and add interactive model directory | `docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx` |
+| 2026-12-18 | [#59225](https://github.com/sgl-project/sglang/pull/59225) | merged | [Doc] docs: Polish site-wide layout, accessibility, icons, and configs | `docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx` |
+| 2026-12-19 | [#58324](https://github.com/sgl-project/sglang/pull/58324) | merged | [Doc] docker: Point docs at the per-family lmsysorg Docker Hub repos | `docs/src/snippets/configs/PaddlePaddle/paddleocr-vl.jsx`, `docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx`, `python/sglang/srt/mem_cache/storage/flexkv/README.md` |
+| 2026-12-20 | [#59086](https://github.com/sgl-project/sglang/pull/59086) | merged | [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup | `python/sglang/srt/models/paddleocr_vl.py` |
+| 2026-12-25 | [#61137](https://github.com/sgl-project/sglang/pull/61137) | merged | [Perf] multimodal/cache: Pack lossless uint8 single-frame image patches for Qwen-VL | `python/sglang/srt/multimodal/processors/paddleocr_vlm.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -709,6 +715,120 @@ diff -- test/registered/vlm/test_paddleocr_vl_server.py
 - Extracted files (not manually reviewed):
   - tests: `test/registered/unit/models/test_paddleocr_vl_vision.py` modified +1/-1; `test/registered/vlm/test_paddleocr_vl_server.py` modified +1/-1
 - Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_paddleocr_vl_vision.py`, `test/registered/vlm/test_paddleocr_vl_server.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #54831 - [Doc] cookbook: Reorganize sidebar and add interactive model directory
+
+- Link: https://github.com/sgl-project/sglang/pull/54831
+- Status/date: merged / 2026-12-13
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx`; associated commits `4629df29925d`
+- Generated inventory (not a manual audit): GitHub files API, 128 files, +1671/-381, 2898 patch lines available.
+
+- `docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx` modified +2/-0 (2 lines); hunks: -2,6 +2,8
+
+```diff
+diff -- docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx
+@@ -2,6 +2,8 @@
++use_cases: [ocr]
++capabilities: [vlm, mllm, text-recognition, document-parsing]
+```
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- Link: https://github.com/sgl-project/sglang/pull/57938
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx`; associated commits `3babbdb3af84`
+- Generated inventory (not a manual audit): GitHub files API, 198 files, +956/-577, 3352 patch lines available.
+
+- `docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx` modified +2/-0 (2 lines); hunks: -6,6 +6,8 @@ use_cases: [ocr]
+
+```diff
+diff -- docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx
+@@ -6,6 +6,8 @@ use_cases: [ocr]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=vlm">VLM</a><a href="/cookbook/browse/by-m
+```
+
+### PR #59225 - [Doc] docs: Polish site-wide layout, accessibility, icons, and configs
+
+- Link: https://github.com/sgl-project/sglang/pull/59225
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx`; associated commits `5c9fe937312f`
+- Generated inventory (not a manual audit): GitHub files API, 129 files, +2562/-1586, 8848 patch lines available.
+
+- `docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx` modified +1/-1 (2 lines); hunks: -124,7 +124,7 @@ One 1080p page (~2700 image tokens) in, 128 tokens out, pref...
+
+```diff
+diff -- docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx
+@@ -124,7 +124,7 @@ One 1080p page (~2700 image tokens) in, 128 tokens out, prefix cache disabled, m
+-      <td style={{padding: "9px 12px"}}>With <code>--trust-remote-code</code> (remote image processor)</td>
++      <td style={{padding: "9px 12px"}}>With <code>{"--trust-remote-code"}</code> (remote image processor)</td>
+```
+
+### PR #58324 - [Doc] docker: Point docs at the per-family lmsysorg Docker Hub repos
+
+- Link: https://github.com/sgl-project/sglang/pull/58324
+- Status/date: merged / 2026-12-19
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx`, `docs/src/snippets/configs/PaddlePaddle/paddleocr-vl.jsx`; associated commits `7ee124b5277c`
+- Generated inventory (not a manual audit): GitHub files API, 57 files, +158/-136, 846 patch lines available.
+
+- `docs/src/snippets/configs/PaddlePaddle/paddleocr-vl.jsx` modified +3/-3 (6 lines); hunks: -82,9 +82,9 @@ export const config = {
+- `docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx` modified +1/-1 (2 lines); hunks: -33,7 +33,7 @@ Then run the **Python** output of the command panel below in t...
+- `python/sglang/srt/mem_cache/storage/flexkv/README.md` modified +3/-3 (6 lines); hunks: -16,7 +16,7 @@ exercised. Adjust paths / model / GPU as needed.; -32,7 +32,7 @@ docker run -d --name flexkv-sglang \
+
+```diff
+diff -- docs/src/snippets/configs/PaddlePaddle/paddleocr-vl.jsx
+@@ -82,9 +82,9 @@ export const config = {
+-    h100: "lmsysorg/sglang:dev",
+-    h200: "lmsysorg/sglang:dev",
+-    b200: "lmsysorg/sglang:dev",
++    h100: "lmsysorg/sglang-nightly:dev",
++    h200: "lmsysorg/sglang-nightly:dev",
++    b200: "lmsysorg/sglang-nightly:dev",
+diff -- docs/cookbook/autoregressive/Baidu/PaddleOCR-VL.mdx
+@@ -33,7 +33,7 @@ Then run the **Python** output of the command panel below in that environment.
+-docker pull lmsysorg/sglang:dev
++docker pull lmsysorg/sglang-nightly:dev
+diff -- python/sglang/srt/mem_cache/storage/flexkv/README.md
+@@ -16,7 +16,7 @@ exercised. Adjust paths / model / GPU as needed.
+-* `lmsysorg/sglang:dev` (or any sglang container with CUDA 12.x + torch 2.10+).
++* `lmsysorg/sglang-nightly:dev` (or any sglang container with CUDA 12.x + torch 2.10+).
+@@ -32,7 +32,7 @@ docker run -d --name flexkv-sglang \
+-  lmsysorg/sglang:dev sleep infinity
+```
+
+### PR #59086 - [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup
+
+- Link: https://github.com/sgl-project/sglang/pull/59086
+- Status/date: merged / 2026-12-20
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/paddleocr_vl.py`; associated commits `38aa6c343b0e`
+- Generated inventory (not a manual audit): GitHub files API, 331 files, +7634/-15000, 36306 patch lines available.
+
+- `python/sglang/srt/models/paddleocr_vl.py` modified +2/-8 (10 lines); hunks: -49,6 +49,7; -656,14 +657,7 @@ def forward(; symbols: forward, load_weights
+
+```diff
+diff -- python/sglang/srt/models/paddleocr_vl.py
+@@ -49,6 +49,7 @@
++from sglang.srt.model_loader.auto_loader import LLAMA_STACKED_MAPPING
+@@ -656,14 +657,7 @@ def forward(
+-        stacked_params_mapping = [
+-            # (param_name, weight_name, shard_id)
+-            (".qkv_proj", ".q_proj", "q"),
+-            (".qkv_proj", ".k_proj", "k"),
+```
+
+### PR #61137 - [Perf] multimodal/cache: Pack lossless uint8 single-frame image patches for Qwen-VL
+
+- Link: https://github.com/sgl-project/sglang/pull/61137
+- Status/date: merged / 2026-12-25
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/multimodal/processors/paddleocr_vlm.py`; associated commits `afcbc97df1a4`
+- Generated inventory (not a manual audit): GitHub files API, 15 files, +2415/-74, 2759 patch lines available.
+
+- `python/sglang/srt/multimodal/processors/paddleocr_vlm.py` modified +1/-0 (1 lines); hunks: -19,6 +19,7; symbols: PaddleOCRVLImageProcessor
+
+```diff
+diff -- python/sglang/srt/multimodal/processors/paddleocr_vlm.py
+@@ -19,6 +19,7 @@
++    supports_packed_image_artifacts = False
+```
 
 ## Gap-Closure Notes
 

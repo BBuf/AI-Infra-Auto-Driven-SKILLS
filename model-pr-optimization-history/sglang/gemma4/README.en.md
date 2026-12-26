@@ -5,20 +5,20 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `docs/cookbook/autoregressive/Google/Gemma4.mdx` | [#44851](https://github.com/sgl-project/sglang/pull/44851), [#46816](https://github.com/sgl-project/sglang/pull/46816), [#49511](https://github.com/sgl-project/sglang/pull/49511) |
-| `docs/src/snippets/autoregressive/gemma4-deployment.jsx` | [#44851](https://github.com/sgl-project/sglang/pull/44851), [#56377](https://github.com/sgl-project/sglang/pull/56377) |
+| `docs/src/snippets/configs/google/gemma4.jsx` | no retained PR matched this path |
 | `python/sglang/kernels/aot/csrc/cpu/model/gemma4.cpp` | [#53022](https://github.com/sgl-project/sglang/pull/53022) |
 | `python/sglang/kernels/ops/layernorm/gemma4_fused_ops.py` | no retained PR matched this path |
 | `python/sglang/kernels/ops/moe/gemma4_routing.py` | no retained PR matched this path |
 | `python/sglang/srt/arg_groups/model_overrides/gemma4.py` | [#41293](https://github.com/sgl-project/sglang/pull/41293) |
-| `python/sglang/srt/dllm/algorithm/gemma4_renoise.py` | [#49782](https://github.com/sgl-project/sglang/pull/49782) |
-| `python/sglang/srt/function_call/gemma4_detector.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#48034](https://github.com/sgl-project/sglang/pull/48034), [#51592](https://github.com/sgl-project/sglang/pull/51592), [#51616](https://github.com/sgl-project/sglang/pull/51616), [#52648](https://github.com/sgl-project/sglang/pull/52648), [#55284](https://github.com/sgl-project/sglang/pull/55284) |
+| `python/sglang/srt/dllm/algorithm/gemma4_renoise.py` | [#49782](https://github.com/sgl-project/sglang/pull/49782), [#58734](https://github.com/sgl-project/sglang/pull/58734) |
+| `python/sglang/srt/function_call/gemma4_detector.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#48034](https://github.com/sgl-project/sglang/pull/48034), [#51592](https://github.com/sgl-project/sglang/pull/51592), [#51616](https://github.com/sgl-project/sglang/pull/51616), [#52648](https://github.com/sgl-project/sglang/pull/52648), [#55284](https://github.com/sgl-project/sglang/pull/55284), [#56534](https://github.com/sgl-project/sglang/pull/56534), [#57523](https://github.com/sgl-project/sglang/pull/57523) |
 | `python/sglang/srt/layers/communication/gemma4_ar_fusion.py` | [#48563](https://github.com/sgl-project/sglang/pull/48563), [#50002](https://github.com/sgl-project/sglang/pull/50002), [#50228](https://github.com/sgl-project/sglang/pull/50228) |
-| `python/sglang/srt/models/gemma4_audio.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952) |
-| `python/sglang/srt/models/gemma4_causal.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#22498](https://github.com/sgl-project/sglang/pull/22498), [#23280](https://github.com/sgl-project/sglang/pull/23280), [#24048](https://github.com/sgl-project/sglang/pull/24048), [#24436](https://github.com/sgl-project/sglang/pull/24436), [#24696](https://github.com/sgl-project/sglang/pull/24696), [#25054](https://github.com/sgl-project/sglang/pull/25054), [#25284](https://github.com/sgl-project/sglang/pull/25284), [#26026](https://github.com/sgl-project/sglang/pull/26026), [#26147](https://github.com/sgl-project/sglang/pull/26147), [#26502](https://github.com/sgl-project/sglang/pull/26502), [#27471](https://github.com/sgl-project/sglang/pull/27471), ... (21 total) |
-| `python/sglang/srt/models/gemma4_mm.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#22498](https://github.com/sgl-project/sglang/pull/22498), [#24048](https://github.com/sgl-project/sglang/pull/24048), [#24436](https://github.com/sgl-project/sglang/pull/24436), [#24696](https://github.com/sgl-project/sglang/pull/24696), [#25054](https://github.com/sgl-project/sglang/pull/25054), [#25284](https://github.com/sgl-project/sglang/pull/25284), [#26147](https://github.com/sgl-project/sglang/pull/26147), [#27471](https://github.com/sgl-project/sglang/pull/27471), [#31672](https://github.com/sgl-project/sglang/pull/31672), [#42019](https://github.com/sgl-project/sglang/pull/42019), [#44399](https://github.com/sgl-project/sglang/pull/44399), ... (18 total) |
+| `python/sglang/srt/models/gemma4_causal.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#22498](https://github.com/sgl-project/sglang/pull/22498), [#23280](https://github.com/sgl-project/sglang/pull/23280), [#24048](https://github.com/sgl-project/sglang/pull/24048), [#24436](https://github.com/sgl-project/sglang/pull/24436), [#24696](https://github.com/sgl-project/sglang/pull/24696), [#25054](https://github.com/sgl-project/sglang/pull/25054), [#25284](https://github.com/sgl-project/sglang/pull/25284), [#26026](https://github.com/sgl-project/sglang/pull/26026), [#26147](https://github.com/sgl-project/sglang/pull/26147), [#26502](https://github.com/sgl-project/sglang/pull/26502), [#27471](https://github.com/sgl-project/sglang/pull/27471), ... (23 total) |
+| `python/sglang/srt/models/gemma4_mm.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#22498](https://github.com/sgl-project/sglang/pull/22498), [#24048](https://github.com/sgl-project/sglang/pull/24048), [#24436](https://github.com/sgl-project/sglang/pull/24436), [#24696](https://github.com/sgl-project/sglang/pull/24696), [#25054](https://github.com/sgl-project/sglang/pull/25054), [#25284](https://github.com/sgl-project/sglang/pull/25284), [#26147](https://github.com/sgl-project/sglang/pull/26147), [#27471](https://github.com/sgl-project/sglang/pull/27471), [#31672](https://github.com/sgl-project/sglang/pull/31672), [#42019](https://github.com/sgl-project/sglang/pull/42019), [#44399](https://github.com/sgl-project/sglang/pull/44399), ... (19 total) |
 | `python/sglang/srt/models/gemma4_mtp.py` | [#24436](https://github.com/sgl-project/sglang/pull/24436), [#26026](https://github.com/sgl-project/sglang/pull/26026), [#32440](https://github.com/sgl-project/sglang/pull/32440) |
 | `python/sglang/srt/models/gemma4_unified.py` | [#35809](https://github.com/sgl-project/sglang/pull/35809), [#51829](https://github.com/sgl-project/sglang/pull/51829) |
-| `python/sglang/srt/models/gemma4_vision.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#22498](https://github.com/sgl-project/sglang/pull/22498), [#51615](https://github.com/sgl-project/sglang/pull/51615), [#51718](https://github.com/sgl-project/sglang/pull/51718) |
+| `python/sglang/srt/models/gemma_common/gemma4_audio.py` | no retained PR matched this path |
+| `python/sglang/srt/models/gemma_common/gemma4_vision.py` | no retained PR matched this path |
 | `python/sglang/srt/multimodal/processors/gemma4.py` | [#21952](https://github.com/sgl-project/sglang/pull/21952), [#26320](https://github.com/sgl-project/sglang/pull/26320), [#51717](https://github.com/sgl-project/sglang/pull/51717) |
 | `python/sglang/srt/multimodal/processors/gemma4_unified.py` | no retained PR matched this path |
 | `python/sglang/srt/multimodal/processors/gemma4_validation.py` | [#51829](https://github.com/sgl-project/sglang/pull/51829) |
@@ -35,16 +35,16 @@
 | `test/registered/spec/test_gemma4_dflash_31b_extra.py` | [#27471](https://github.com/sgl-project/sglang/pull/27471) |
 | `test/registered/spec/test_gemma4_mtp_31b_extra.py` | [#24552](https://github.com/sgl-project/sglang/pull/24552), [#27101](https://github.com/sgl-project/sglang/pull/27101) |
 | `test/registered/unit/dllm/algorithm/test_gemma4_sampling_cuda.py` | no retained PR matched this path |
-| `test/registered/unit/dllm/test_gemma4_renoise.py` | no retained PR matched this path |
+| `test/registered/unit/dllm/test_gemma4_renoise.py` | [#58734](https://github.com/sgl-project/sglang/pull/58734) |
 | `test/registered/unit/models/test_gemma4_language_model_only.py` | [#49511](https://github.com/sgl-project/sglang/pull/49511) |
 | `test/registered/unit/models/test_gemma4_vision_pooling.py` | [#51615](https://github.com/sgl-project/sglang/pull/51615) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 50
-- Extra PRs preserved from existing docs: 21
-- Total PRs in this document: 71
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 54
+- Extra PRs preserved from existing docs: 23
+- Total PRs in this document: 77
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -123,6 +123,12 @@
 | 2026-12-10 | [#56377](https://github.com/sgl-project/sglang/pull/56377) | merged | [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for Llama-3.1, Gemma-4, EmbeddingGemma2, and Ornith-1.0 | `docs/src/snippets/autoregressive/gemma4-deployment.jsx` |
 | 2026-12-11 | [#55284](https://github.com/sgl-project/sglang/pull/55284) | merged | [Fix] function_call: Flush Gemma 4 text held for a partial tool marker | `python/sglang/srt/function_call/gemma4_detector.py` |
 | 2026-12-11 | [#52648](https://github.com/sgl-project/sglang/pull/52648) | merged | [Fix] function_call: Drop Gemma 4 tool calls cut off by max_tokens | `python/sglang/srt/function_call/gemma4_detector.py` |
+| 2026-12-13 | [#51884](https://github.com/sgl-project/sglang/pull/51884) | merged | [Fix] gemma4: Scope FA4 image masks to sliding-window layers | `python/sglang/srt/models/gemma4_mm.py` |
+| 2026-12-16 | [#56534](https://github.com/sgl-project/sglang/pull/56534) | merged | [Fix] gemma4: Preserve tool strings with a missing opening delimiter | `python/sglang/srt/function_call/gemma4_detector.py` |
+| 2026-12-18 | [#55186](https://github.com/sgl-project/sglang/pull/55186) | merged | [Fix] [Intel] gemma4: Fix router RMSNorm scaling on CPU | `python/sglang/srt/models/gemma4_causal.py` |
+| 2026-12-19 | [#58734](https://github.com/sgl-project/sglang/pull/58734) | merged | [Perf] dllm: Generalize CPU-GPU overlap scheduling to LowConfidence, JointThreshold, Gemma4Renoise and new dllm algorithms | `python/sglang/srt/dllm/algorithm/gemma4_renoise.py`, `test/registered/unit/dllm/test_gemma4_renoise.py` |
+| 2026-12-22 | [#57523](https://github.com/sgl-project/sglang/pull/57523) | merged | [Fix] function_call: Keep literal mentions in Gemma4 prose | `python/sglang/srt/function_call/gemma4_detector.py` |
+| 2026-12-24 | [#52981](https://github.com/sgl-project/sglang/pull/52981) | merged | [Perf] [NVIDIA] kv-cache: fuse the fp8 K/V cast into the pool store and write fp8 q from the RoPE kernel (Gemma-4) | `python/sglang/srt/models/gemma4_causal.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2358,6 +2364,130 @@ diff -- python/sglang/srt/function_call/gemma4_detector.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/function_call/gemma4_detector.py` modified +12/-8
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/function_call/gemma4_detector.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #51884 - [Fix] gemma4: Scope FA4 image masks to sliding-window layers
+
+- Link: https://github.com/sgl-project/sglang/pull/51884
+- Status/date: merged / 2026-12-13
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/gemma4_mm.py`; associated commits `bc7a52bfd957`
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +266/-5, 321 patch lines available.
+
+- `python/sglang/srt/models/gemma4_mm.py` modified +5/-2 (7 lines); hunks: -312,9 +312,9 @@ def prepare_attn_masks(; -368,6 +368,9 @@ def prepare_attn_masks(; symbols: prepare_attn_masks
+
+```diff
+diff -- python/sglang/srt/models/gemma4_mm.py
+@@ -312,9 +312,9 @@ def prepare_attn_masks(
+-        Triton and XPU scope image attention to sliding-window layers when
++        Triton, FA4, and XPU scope image attention to sliding-window layers when
+-        DiffusionGemma does not). FA4 layer scoping is not handled here yet.
++        DiffusionGemma opts out with ``sliding_layers_only=False``).
+@@ -368,6 +368,9 @@ def prepare_attn_masks(
++            prefill_backend.forward_metadata.image_mask_sliding_layers_only = (
+```
+
+### PR #56534 - [Fix] gemma4: Preserve tool strings with a missing opening delimiter
+
+- Link: https://github.com/sgl-project/sglang/pull/56534
+- Status/date: merged / 2026-12-16
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/function_call/gemma4_detector.py`; associated commits `f556069cea1e`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +153/-54, 321 patch lines available.
+
+- `python/sglang/srt/function_call/gemma4_detector.py` modified +74/-54 (128 lines); hunks: -1,6 +1,7; -17,13 +18,28; symbols: _skip_delimited_string, _parse_gemma4_value, _parse_gemma4_array, _parse_gemma4_args
+
+```diff
+diff -- python/sglang/srt/function_call/gemma4_detector.py
+@@ -1,6 +1,7 @@
++import re
+@@ -17,13 +18,28 @@
++_VALUE_BOUNDARY = re.compile(r":|" + re.escape(STRING_DELIM))
++def _skip_delimited_string(text: str, pos: int) -> int:
++    """Skip a quoted string or a lone closing delimiter after a bare value."""
++    previous = pos - 1
+```
+
+### PR #55186 - [Fix] [Intel] gemma4: Fix router RMSNorm scaling on CPU
+
+- Link: https://github.com/sgl-project/sglang/pull/55186
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/gemma4_causal.py`; associated commits `704670cdc9e6`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +1/-0, 8 patch lines available.
+
+- `python/sglang/srt/models/gemma4_causal.py` modified +1/-0 (1 lines); hunks: -243,6 +243,7 @@ def __init__(; symbols: __init__, fuse_scale
+
+```diff
+diff -- python/sglang/srt/models/gemma4_causal.py
+@@ -243,6 +243,7 @@ def __init__(
++        self.norm.with_scale = True
+```
+
+### PR #58734 - [Perf] dllm: Generalize CPU-GPU overlap scheduling to LowConfidence, JointThreshold, Gemma4Renoise and new dllm algorithms
+
+- Link: https://github.com/sgl-project/sglang/pull/58734
+- Status/date: merged / 2026-12-19
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/dllm/algorithm/gemma4_renoise.py`, `test/registered/unit/dllm/test_gemma4_renoise.py`; associated commits `51db2dd8a1ad`
+- Generated inventory (not a manual audit): GitHub files API, 21 files, +1952/-246, 2774 patch lines available.
+
+- `python/sglang/srt/dllm/algorithm/gemma4_renoise.py` modified +146/-50 (196 lines); hunks: -14,13 +14,16; -71,9 +74,21 @@ def _sample_denoiser(probabilities: torch.Tensor, generator:...; symbols: _sample_denoiser, _RenoiseBlock, consume, Gemma4Renoise
+- `test/registered/unit/dllm/test_gemma4_renoise.py` modified +79/-0 (79 lines); hunks: -1,10 +1,12; -105,6 +107,83 @@ def _initialize(self, algorithm, batch, vocab_size=4, hidde...; symbols: _initialize, test_overlap_preserves_renoise_state_across_reorder_and_early_exit, test_overlap_never_queues_past_first_step_stop, test_sampling_matches_multinomial_and_advances_request_rng
+
+```diff
+diff -- python/sglang/srt/dllm/algorithm/gemma4_renoise.py
+@@ -14,13 +14,16 @@
++from sglang.srt.dllm.overlap import DllmBlock
++    from sglang.srt.managers.schedule_batch import ScheduleBatch
++    from sglang.srt.managers.utils import GenerationBatchResult
+@@ -71,9 +74,21 @@ def _sample_denoiser(probabilities: torch.Tensor, generator: torch.Generator):
++class _RenoiseBlock(DllmBlock):
++    """A request owns its canvas until the final argmax IDs commit."""
+diff -- test/registered/unit/dllm/test_gemma4_renoise.py
+@@ -1,10 +1,12 @@
++from unittest.mock import patch
++from sglang.srt.dllm.overlap import needs_batch_result, run_overlap
+@@ -105,6 +107,83 @@ def _initialize(self, algorithm, batch, vocab_size=4, hidden_size=3):
++    def test_overlap_preserves_renoise_state_across_reorder_and_early_exit(self):
++        # Row a runs once, row b joins it, then a finishes one step before b.
++        for confidence, steps in [(1.0, 2), (0.0, 4)]:
+```
+
+### PR #57523 - [Fix] function_call: Keep literal mentions in Gemma4 prose
+
+- Link: https://github.com/sgl-project/sglang/pull/57523
+- Status/date: merged / 2026-12-22
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/function_call/gemma4_detector.py`; associated commits `bf29d819e0bd`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +161/-5, 234 patch lines available.
+
+- `python/sglang/srt/function_call/gemma4_detector.py` modified +72/-5 (77 lines); hunks: -270,6 +270,8 @@ def __init__(self):; -287,6 +289,15 @@ def _extract_tool_calls(text: str) -> tuple[str, list[tuple...; symbols: __init__, _extract_tool_calls, parse_streaming_increment
+
+```diff
+diff -- python/sglang/srt/function_call/gemma4_detector.py
+@@ -270,6 +270,8 @@ def __init__(self):
++        # Before a call is parsed, a non-"call:" body makes the marker literal.
++        self.call_parsed_in_block: bool = False
+@@ -287,6 +289,15 @@ def _extract_tool_calls(text: str) -> tuple[str, list[tuple[str, str]]]:
++            # Only "call:..." (or its unclosed prefix) opens a block;
++            # otherwise the marker is literal text.
++            is_tool_call = inner.startswith("call:") or (
+```
+
+### PR #52981 - [Perf] [NVIDIA] kv-cache: fuse the fp8 K/V cast into the pool store and write fp8 q from the RoPE kernel (Gemma-4)
+
+- Link: https://github.com/sgl-project/sglang/pull/52981
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/gemma4_causal.py`; associated commits `a09c4cc8d7d1`
+- Generated inventory (not a manual audit): GitHub files API, 13 files, +841/-38, 1168 patch lines available.
+
+- `python/sglang/srt/models/gemma4_causal.py` modified +11/-3 (14 lines); hunks: -70,6 +70,7; -574,16 +575,23 @@ def forward(; symbols: forward
+
+```diff
+diff -- python/sglang/srt/models/gemma4_causal.py
+@@ -70,6 +70,7 @@
++from sglang.srt.model_executor.forward_context import get_attn_backend
+@@ -574,16 +575,23 @@ def forward(
+-        # Apply rotary embedding
++        # Apply rotary embedding. Layers whose attention kernel takes fp8 q get
++        # it straight from the RoPE kernel (no separate cast).
++        q_dtype = get_attn_backend().fp8_query_dtype(self.attn, forward_batch)
+```
 
 ## Gap-Closure Notes
 

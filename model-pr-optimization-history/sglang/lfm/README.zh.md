@@ -10,12 +10,12 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#35920](https://github.com/sgl-project/sglang/pull/35920), [#46859](https://github.com/sgl-project/sglang/pull/46859), [#51074](https://github.com/sgl-project/sglang/pull/51074), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/cookbook/autoregressive/LiquidAI/LFM3.mdx` | [#46859](https://github.com/sgl-project/sglang/pull/46859), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
+| `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#35920](https://github.com/sgl-project/sglang/pull/35920), [#46859](https://github.com/sgl-project/sglang/pull/46859), [#51074](https://github.com/sgl-project/sglang/pull/51074), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#54831](https://github.com/sgl-project/sglang/pull/54831), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58324](https://github.com/sgl-project/sglang/pull/58324), [#58989](https://github.com/sgl-project/sglang/pull/58989), [#59225](https://github.com/sgl-project/sglang/pull/59225), [#60045](https://github.com/sgl-project/sglang/pull/60045) |
+| `docs/cookbook/autoregressive/LiquidAI/LFM3.mdx` | [#46859](https://github.com/sgl-project/sglang/pull/46859), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#54831](https://github.com/sgl-project/sglang/pull/54831), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58989](https://github.com/sgl-project/sglang/pull/58989), [#59225](https://github.com/sgl-project/sglang/pull/59225) |
 | `docs/src/snippets/configs/LiquidAI/lfm2.5-benchmarks.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
-| `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#37504](https://github.com/sgl-project/sglang/pull/37504), [#47370](https://github.com/sgl-project/sglang/pull/47370), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#51074](https://github.com/sgl-project/sglang/pull/51074), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
+| `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#37504](https://github.com/sgl-project/sglang/pull/37504), [#47370](https://github.com/sgl-project/sglang/pull/47370), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#51074](https://github.com/sgl-project/sglang/pull/51074), [#56776](https://github.com/sgl-project/sglang/pull/56776), [#57391](https://github.com/sgl-project/sglang/pull/57391), [#58324](https://github.com/sgl-project/sglang/pull/58324), [#58989](https://github.com/sgl-project/sglang/pull/58989), [#60045](https://github.com/sgl-project/sglang/pull/60045) |
 | `docs/src/snippets/configs/LiquidAI/lfm3-benchmarks.jsx` | [#46859](https://github.com/sgl-project/sglang/pull/46859) |
-| `docs/src/snippets/configs/LiquidAI/lfm3.jsx` | [#46859](https://github.com/sgl-project/sglang/pull/46859), [#50671](https://github.com/sgl-project/sglang/pull/50671), [#56374](https://github.com/sgl-project/sglang/pull/56374) |
+| `docs/src/snippets/configs/LiquidAI/lfm3.jsx` | [#46859](https://github.com/sgl-project/sglang/pull/46859), [#50671](https://github.com/sgl-project/sglang/pull/50671), [#56374](https://github.com/sgl-project/sglang/pull/56374), [#56776](https://github.com/sgl-project/sglang/pull/56776), [#58989](https://github.com/sgl-project/sglang/pull/58989) |
 | `python/sglang/cli/_commands/LiquidAI--LFM2.5-1.2B-Instruct.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/LiquidAI--LFM2.5-1.2B-JP-202606.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/LiquidAI--LFM2.5-1.2B-Thinking.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
@@ -28,17 +28,17 @@
 | `python/sglang/cli/_commands/LiquidAI--LFM3-VL-2B.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/kernels/ops/mamba/lfm_short_conv.py` | [#37622](https://github.com/sgl-project/sglang/pull/37622), [#54336](https://github.com/sgl-project/sglang/pull/54336) |
 | `python/sglang/srt/arg_groups/model_overrides/lfm2.py` | [#37087](https://github.com/sgl-project/sglang/pull/37087), [#40971](https://github.com/sgl-project/sglang/pull/40971) |
-| `python/sglang/srt/arg_groups/model_overrides/lfm3.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
-| `python/sglang/srt/configs/lfm2.py` | [#16890](https://github.com/sgl-project/sglang/pull/16890), [#17626](https://github.com/sgl-project/sglang/pull/17626), [#17777](https://github.com/sgl-project/sglang/pull/17777), [#18532](https://github.com/sgl-project/sglang/pull/18532), [#30492](https://github.com/sgl-project/sglang/pull/30492), [#50804](https://github.com/sgl-project/sglang/pull/50804) |
-| `python/sglang/srt/configs/lfm2_moe.py` | [#17997](https://github.com/sgl-project/sglang/pull/17997), [#30492](https://github.com/sgl-project/sglang/pull/30492), [#43939](https://github.com/sgl-project/sglang/pull/43939) |
-| `python/sglang/srt/configs/lfm2_vl.py` | [#21230](https://github.com/sgl-project/sglang/pull/21230), [#30492](https://github.com/sgl-project/sglang/pull/30492), [#50804](https://github.com/sgl-project/sglang/pull/50804) |
+| `python/sglang/srt/arg_groups/model_overrides/lfm3.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858), [#60271](https://github.com/sgl-project/sglang/pull/60271) |
+| `python/sglang/srt/configs/lfm2.py` | [#16890](https://github.com/sgl-project/sglang/pull/16890), [#17626](https://github.com/sgl-project/sglang/pull/17626), [#17777](https://github.com/sgl-project/sglang/pull/17777), [#18532](https://github.com/sgl-project/sglang/pull/18532), [#30492](https://github.com/sgl-project/sglang/pull/30492), [#50804](https://github.com/sgl-project/sglang/pull/50804), [#59086](https://github.com/sgl-project/sglang/pull/59086) |
+| `python/sglang/srt/configs/lfm2_moe.py` | [#17997](https://github.com/sgl-project/sglang/pull/17997), [#30492](https://github.com/sgl-project/sglang/pull/30492), [#43939](https://github.com/sgl-project/sglang/pull/43939), [#59086](https://github.com/sgl-project/sglang/pull/59086) |
+| `python/sglang/srt/configs/lfm2_vl.py` | [#21230](https://github.com/sgl-project/sglang/pull/21230), [#30492](https://github.com/sgl-project/sglang/pull/30492), [#50804](https://github.com/sgl-project/sglang/pull/50804), [#59086](https://github.com/sgl-project/sglang/pull/59086) |
 | `python/sglang/srt/configs/lfm3.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
 | `python/sglang/srt/configs/lfm3_audio.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
 | `python/sglang/srt/configs/lfm3_omni.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
 | `python/sglang/srt/configs/lfm3_vl.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
 | `python/sglang/srt/entrypoints/openai/transcription_adapters/lfm3_audio.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
 | `python/sglang/srt/function_call/lfm2_detector.py` | [#16890](https://github.com/sgl-project/sglang/pull/16890), [#27614](https://github.com/sgl-project/sglang/pull/27614), [#28370](https://github.com/sgl-project/sglang/pull/28370), [#34237](https://github.com/sgl-project/sglang/pull/34237), [#50804](https://github.com/sgl-project/sglang/pull/50804) |
-| `python/sglang/srt/models/lfm2.py` | [#16890](https://github.com/sgl-project/sglang/pull/16890), [#17777](https://github.com/sgl-project/sglang/pull/17777), [#17784](https://github.com/sgl-project/sglang/pull/17784), [#21230](https://github.com/sgl-project/sglang/pull/21230), [#23975](https://github.com/sgl-project/sglang/pull/23975), [#24717](https://github.com/sgl-project/sglang/pull/24717), [#25983](https://github.com/sgl-project/sglang/pull/25983), [#26187](https://github.com/sgl-project/sglang/pull/26187), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#28691](https://github.com/sgl-project/sglang/pull/28691), [#29867](https://github.com/sgl-project/sglang/pull/29867), [#31041](https://github.com/sgl-project/sglang/pull/31041), ... (16 total) |
+| `python/sglang/srt/models/lfm2.py` | [#16890](https://github.com/sgl-project/sglang/pull/16890), [#17777](https://github.com/sgl-project/sglang/pull/17777), [#17784](https://github.com/sgl-project/sglang/pull/17784), [#21230](https://github.com/sgl-project/sglang/pull/21230), [#23975](https://github.com/sgl-project/sglang/pull/23975), [#24717](https://github.com/sgl-project/sglang/pull/24717), [#25983](https://github.com/sgl-project/sglang/pull/25983), [#26187](https://github.com/sgl-project/sglang/pull/26187), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#28691](https://github.com/sgl-project/sglang/pull/28691), [#29867](https://github.com/sgl-project/sglang/pull/29867), [#31041](https://github.com/sgl-project/sglang/pull/31041), ... (17 total) |
 | `python/sglang/srt/models/lfm2_dspark.py` | [#31041](https://github.com/sgl-project/sglang/pull/31041) |
 | `python/sglang/srt/models/lfm2_moe.py` | [#17997](https://github.com/sgl-project/sglang/pull/17997), [#23975](https://github.com/sgl-project/sglang/pull/23975), [#24717](https://github.com/sgl-project/sglang/pull/24717), [#25983](https://github.com/sgl-project/sglang/pull/25983), [#26187](https://github.com/sgl-project/sglang/pull/26187), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#29659](https://github.com/sgl-project/sglang/pull/29659), [#29867](https://github.com/sgl-project/sglang/pull/29867), [#31041](https://github.com/sgl-project/sglang/pull/31041), [#37622](https://github.com/sgl-project/sglang/pull/37622), [#40068](https://github.com/sgl-project/sglang/pull/40068), [#42588](https://github.com/sgl-project/sglang/pull/42588), ... (16 total) |
 | `python/sglang/srt/models/lfm2_vl.py` | [#21230](https://github.com/sgl-project/sglang/pull/21230), [#22448](https://github.com/sgl-project/sglang/pull/22448), [#40357](https://github.com/sgl-project/sglang/pull/40357), [#40651](https://github.com/sgl-project/sglang/pull/40651), [#44845](https://github.com/sgl-project/sglang/pull/44845), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#48781](https://github.com/sgl-project/sglang/pull/48781) |
@@ -56,10 +56,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 56
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 65
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 56
+- 当前文档总 PR 数: 65
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -123,6 +123,15 @@
 | 2026-12-09 | [#56623](https://github.com/sgl-project/sglang/pull/56623) | merged | [Fix] linear-attn: Write verify scratch at PP-stable rows in Mamba2, LFM2 and Lightning | `python/sglang/srt/models/lfm2.py` |
 | 2026-12-10 | [#56374](https://github.com/sgl-project/sglang/pull/56374) | merged | [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for LLaDA-2.1, Intern-S2-Mobius, MiniCPM5-2B, and LFM3 | `docs/src/snippets/configs/LiquidAI/lfm3.jsx` |
 | 2026-12-12 | [#57391](https://github.com/sgl-project/sglang/pull/57391) | merged | [Refactor] benchmark: Rename the three entries and remove `offline_throughput` | `docs/src/snippets/configs/LiquidAI/lfm2.5-benchmarks.jsx`, `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx`, `python/sglang/srt/models/torch_native_llama.py` |
+| 2026-12-13 | [#54831](https://github.com/sgl-project/sglang/pull/54831) | merged | [Doc] cookbook: Reorganize sidebar and add interactive model directory | `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx`, `docs/cookbook/autoregressive/LiquidAI/LFM3.mdx` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx`, `docs/cookbook/autoregressive/LiquidAI/LFM3.mdx` |
+| 2026-12-17 | [#56776](https://github.com/sgl-project/sglang/pull/56776) | merged | [Doc] [Intel] cookbook: Add Intel Arc B-Series (BMG) configs for LiquidAI LFM2.5 and LFM3 | `docs/src/snippets/configs/LiquidAI/lfm3.jsx`, `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx` |
+| 2026-12-17 | [#58989](https://github.com/sgl-project/sglang/pull/58989) | merged | [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy | `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx`, `docs/src/snippets/configs/LiquidAI/lfm3.jsx`, `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx` |
+| 2026-12-18 | [#59225](https://github.com/sgl-project/sglang/pull/59225) | merged | [Doc] docs: Polish site-wide layout, accessibility, icons, and configs | `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx`, `docs/cookbook/autoregressive/LiquidAI/LFM3.mdx` |
+| 2026-12-19 | [#58324](https://github.com/sgl-project/sglang/pull/58324) | merged | [Doc] docker: Point docs at the per-family lmsysorg Docker Hub repos | `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx`, `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx`, `python/sglang/srt/mem_cache/storage/flexkv/README.md` |
+| 2026-12-20 | [#59086](https://github.com/sgl-project/sglang/pull/59086) | merged | [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup | `python/sglang/srt/configs/lfm2.py`, `python/sglang/srt/configs/lfm2_vl.py`, `python/sglang/srt/configs/lfm2_moe.py` |
+| 2026-12-21 | [#60045](https://github.com/sgl-project/sglang/pull/60045) | merged | [CI] docker: Drop redundant CUDA suffixes from nightly and stable image tags | `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx`, `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx` |
+| 2026-12-24 | [#60271](https://github.com/sgl-project/sglang/pull/60271) | merged | [Refactor] env: Remove redundant runtime switches and unused private arguments | `python/sglang/srt/arg_groups/model_overrides/lfm3.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1865,6 +1874,248 @@ diff -- python/sglang/srt/models/zaya.py
   - docs: `docs/src/snippets/configs/LiquidAI/lfm2.5-benchmarks.jsx` modified +1/-1; `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx` modified +1/-1
   - runtime: `python/sglang/srt/models/torch_native_llama.py` modified +2/-2; `python/sglang/srt/models/zaya.py` modified +1/-1; `python/sglang/benchmark/serving.py` modified +13/-2915; `python/sglang/benchmark/server_traffic.py` added +2923/-0; `python/sglang/benchmark/one_batch_server.py` modified +15/-1839; `python/sglang/benchmark/server_batch.py` added +1845/-0
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py`, `python/sglang/benchmark/serving.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #54831 - [Doc] cookbook: Reorganize sidebar and add interactive model directory
+
+- 链接: https://github.com/sgl-project/sglang/pull/54831
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx`, `docs/cookbook/autoregressive/LiquidAI/LFM3.mdx`；关联提交 `4629df29925d`
+- 自动提取（不是人工审计）: GitHub files API，128 个文件，+1671/-381，可读补丁 2898 行。
+
+- `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx` modified +1/-0 (1 lines); hunks: -2,6 +2,7
+- `docs/cookbook/autoregressive/LiquidAI/LFM3.mdx` modified +1/-0 (1 lines); hunks: -3,6 +3,7 @@ title: LFM3
+
+```diff
+diff -- docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx
+@@ -2,6 +2,7 @@
++capabilities: [vlm, mllm, vqa]
+diff -- docs/cookbook/autoregressive/LiquidAI/LFM3.mdx
+@@ -3,6 +3,7 @@ title: LFM3
++capabilities: [vlm, mllm, vqa, video-understanding]
+```
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- 链接: https://github.com/sgl-project/sglang/pull/57938
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx`, `docs/cookbook/autoregressive/LiquidAI/LFM3.mdx`；关联提交 `3babbdb3af84`
+- 自动提取（不是人工审计）: GitHub files API，198 个文件，+956/-577，可读补丁 3352 行。
+
+- `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx` modified +3/-1 (4 lines); hunks: -2,9 +2,11
+- `docs/cookbook/autoregressive/LiquidAI/LFM3.mdx` modified +3/-1 (4 lines); hunks: -3,9 +3,11 @@ title: LFM3
+
+```diff
+diff -- docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx
+@@ -2,9 +2,11 @@
+-capabilities: [vlm, mllm, vqa]
++capabilities: [vlm, mllm, vqa, moe, reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=vlm">VLM</a><a href="/cookbook/browse/by-m
+diff -- docs/cookbook/autoregressive/LiquidAI/LFM3.mdx
+@@ -3,9 +3,11 @@ title: LFM3
+-capabilities: [vlm, mllm, vqa, video-understanding]
++capabilities: [vlm, mllm, vqa, video-understanding, reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=vlm">VLM</a><a href="/cookbook/browse/by-m
+```
+
+### PR #56776 - [Doc] [Intel] cookbook: Add Intel Arc B-Series (BMG) configs for LiquidAI LFM2.5 and LFM3
+
+- 链接: https://github.com/sgl-project/sglang/pull/56776
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx`, `docs/src/snippets/configs/LiquidAI/lfm3.jsx`；关联提交 `7da648775cf2`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+69/-10，可读补丁 209 行。
+
+- `docs/src/snippets/configs/LiquidAI/lfm3.jsx` modified +38/-3 (41 lines); hunks: -15,11 +15,12 @@ export const config = {; -86,7 +87,7 @@ sgl-eval run gsm8k \\
+- `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx` modified +31/-7 (38 lines); hunks: -152,6 +152,7 @@ sgl-eval run aime25 \\; -161,86 +162,109 @@ sgl-eval run aime25 \\
+
+```diff
+diff -- docs/src/snippets/configs/LiquidAI/lfm3.jsx
+@@ -15,11 +15,12 @@ export const config = {
+-    "mi300x", "mi325x", "mi350x", "mi355x", "xeon",
++    "mi300x", "mi325x", "mi350x", "mi355x", "xeon", "arc_b",
++    { id: "arc_b", label: "BMG", vram: "GPU", vendor: "intel" },
+@@ -86,7 +87,7 @@ sgl-eval run gsm8k \\
+-  runModes: (s) => (["mi300x", "mi325x", "mi350x", "mi355x", "xeon"].includes(s.hw)
++  runModes: (s) => (["mi300x", "mi325x", "mi350x", "mi355x", "xeon", "arc_b"].includes(s.hw)
+diff -- docs/src/snippets/configs/LiquidAI/lfm2.5.jsx
+@@ -152,6 +152,7 @@ sgl-eval run aime25 \\
++      showWhen: (base) => base.hw !== "arc_b",
+@@ -161,86 +162,109 @@ sgl-eval run aime25 \\
+-      verified: false,
++      verified: true,
++        "--trust-remote-code",
++        "--tp 1",
+```
+
+### PR #58989 - [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy
+
+- 链接: https://github.com/sgl-project/sglang/pull/58989
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx`, `docs/cookbook/autoregressive/LiquidAI/LFM3.mdx`, `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx`, `docs/src/snippets/configs/LiquidAI/lfm3.jsx`；关联提交 `6db9b2958649`
+- 自动提取（不是人工审计）: GitHub files API，268 个文件，+17824/-17086，可读补丁 38126 行。
+
+- `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx` modified +2/-2 (4 lines); hunks: -61,7 +61,7 @@ export const config = {; -107,7 +107,7 @@ sgl-eval run aime25 \\
+- `docs/src/snippets/configs/LiquidAI/lfm3.jsx` modified +2/-2 (4 lines); hunks: -114,7 +114,7 @@ sgl-eval run gsm8k \\; -132,7 +132,7 @@ sgl-eval run gsm8k \\
+- `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx` modified +4/-4 (8 lines); hunks: -72,9 +72,9 @@ import { benchmarks } from "/src/snippets/configs/LiquidAI/lfm...; -92,7 +92,7 @@ import { Playground } from "/src/snippets/_playground.jsx";
+- `docs/cookbook/autoregressive/LiquidAI/LFM3.mdx` modified +4/-4 (8 lines); hunks: -55,9 +55,9 @@ import { benchmarks } from "/src/snippets/configs/LiquidAI/lfm...; -78,7 +78,7 @@ import { Playground } from "/src/snippets/_playground.jsx";
+
+```diff
+diff -- docs/src/snippets/configs/LiquidAI/lfm2.5.jsx
+@@ -61,7 +61,7 @@ export const config = {
+-  // Reproduce commands for the Benchmark card's "⚡ Reproduce" modal.
++  // Reproduce commands for the Benchmark card's "Reproduce" modal.
+@@ -107,7 +107,7 @@ sgl-eval run aime25 \\
+-  // The eval set rendered in the benchmark card + "⚡ Reproduce" (the engine
++  // The eval set rendered in the benchmark card + "Reproduce" (the engine
+diff -- docs/src/snippets/configs/LiquidAI/lfm3.jsx
+@@ -114,7 +114,7 @@ sgl-eval run gsm8k \\
+-        { id: "nixl",     label: "NiXL" },
++        { id: "nixl",     label: "NIXL" },
+@@ -132,7 +132,7 @@ sgl-eval run gsm8k \\
+-        { id: "nixl",     label: "NiXL" },
++        { id: "nixl",     label: "NIXL" },
+diff -- docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx
+@@ -72,9 +72,9 @@ import { benchmarks } from "/src/snippets/configs/LiquidAI/lfm2.5-benchmarks.jsx
+-    <li style={{marginBottom: "0.2rem"}}><strong>⧉ Copy</strong> — copies the current command (with whichever framing is active) to your clipboard.</li>
+-    <li style={{marginBottom: "0.2rem"}}><strong>$ cURL</strong> — a sample request against <code>localhost:30000</code> to confirm the server is up.</li>
+```
+
+### PR #59225 - [Doc] docs: Polish site-wide layout, accessibility, icons, and configs
+
+- 链接: https://github.com/sgl-project/sglang/pull/59225
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx`, `docs/cookbook/autoregressive/LiquidAI/LFM3.mdx`；关联提交 `5c9fe937312f`
+- 自动提取（不是人工审计）: GitHub files API，129 个文件，+2562/-1586，可读补丁 8848 行。
+
+- `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx` modified +2/-2 (4 lines); hunks: -68,7 +68,7 @@ import { benchmarks } from "/src/snippets/configs/LiquidAI/lfm...; -91,7 +91,7 @@ import { Playground } from "/src/snippets/_playground.jsx";
+- `docs/cookbook/autoregressive/LiquidAI/LFM3.mdx` modified +2/-2 (4 lines); hunks: -51,7 +51,7 @@ import { benchmarks } from "/src/snippets/configs/LiquidAI/lfm...; -77,7 +77,7 @@ import { Playground } from "/src/snippets/_playground.jsx";
+
+```diff
+diff -- docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx
+@@ -68,7 +68,7 @@ import { benchmarks } from "/src/snippets/configs/LiquidAI/lfm2.5-benchmarks.jsx
+-<div style={{fontSize: "0.85em", lineHeight: "1.55", color: "#6b7280", margin: "0.5rem 0 1rem 0"}}>
++<div className="sg-muted-note">
+@@ -91,7 +91,7 @@ import { Playground } from "/src/snippets/_playground.jsx";
+-<div style={{fontSize: "0.85em", lineHeight: "1.55", color: "#6b7280", margin: "0.5rem 0 1rem 0"}}>
++<div className="sg-muted-note">
+diff -- docs/cookbook/autoregressive/LiquidAI/LFM3.mdx
+@@ -51,7 +51,7 @@ import { benchmarks } from "/src/snippets/configs/LiquidAI/lfm3-benchmarks.jsx";
+-<div style={{fontSize: "0.85em", lineHeight: "1.55", color: "#6b7280", margin: "0.5rem 0 1rem 0"}}>
++<div className="sg-muted-note">
+@@ -77,7 +77,7 @@ import { Playground } from "/src/snippets/_playground.jsx";
+-<div style={{fontSize: "0.85em", lineHeight: "1.55", color: "#6b7280", margin: "0.5rem 0 1rem 0"}}>
++<div className="sg-muted-note">
+```
+
+### PR #58324 - [Doc] docker: Point docs at the per-family lmsysorg Docker Hub repos
+
+- 链接: https://github.com/sgl-project/sglang/pull/58324
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx`, `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx`；关联提交 `7ee124b5277c`
+- 自动提取（不是人工审计）: GitHub files API，57 个文件，+158/-136，可读补丁 846 行。
+
+- `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx` modified +3/-3 (6 lines); hunks: -137,9 +137,9 @@ sgl-eval run aime25 \\
+- `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx` modified +2/-2 (4 lines); hunks: -38,7 +38,7 @@ Then run the **Python** output of the command panel below in t...; -50,7 +50,7 @@ docker run --gpus all \
+- `python/sglang/srt/mem_cache/storage/flexkv/README.md` modified +3/-3 (6 lines); hunks: -16,7 +16,7 @@ exercised. Adjust paths / model / GPU as needed.; -32,7 +32,7 @@ docker run -d --name flexkv-sglang \
+
+```diff
+diff -- docs/src/snippets/configs/LiquidAI/lfm2.5.jsx
+@@ -137,9 +137,9 @@ sgl-eval run aime25 \\
+-    h100: "lmsysorg/sglang:dev-cu13",
+-    h200: "lmsysorg/sglang:dev-cu13",
+-    b200: "lmsysorg/sglang:dev-cu13",
++    h100: "lmsysorg/sglang-nightly:dev-cu13",
++    h200: "lmsysorg/sglang-nightly:dev-cu13",
++    b200: "lmsysorg/sglang-nightly:dev-cu13",
+diff -- docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx
+@@ -38,7 +38,7 @@ Then run the **Python** output of the command panel below in that environment.
+-docker pull lmsysorg/sglang:dev-cu13
++docker pull lmsysorg/sglang-nightly:dev-cu13
+@@ -50,7 +50,7 @@ docker run --gpus all \
+-    lmsysorg/sglang:dev-cu13 \
++    lmsysorg/sglang-nightly:dev-cu13 \
+diff -- python/sglang/srt/mem_cache/storage/flexkv/README.md
+@@ -16,7 +16,7 @@ exercised. Adjust paths / model / GPU as needed.
+-* `lmsysorg/sglang:dev` (or any sglang container with CUDA 12.x + torch 2.10+).
+```
+
+### PR #59086 - [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup
+
+- 链接: https://github.com/sgl-project/sglang/pull/59086
+- 状态/时间: merged / 2026-12-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/configs/lfm2.py`, `python/sglang/srt/configs/lfm2_moe.py`, `python/sglang/srt/configs/lfm2_vl.py`, `python/sglang/srt/models/lfm2.py`；关联提交 `38aa6c343b0e`
+- 自动提取（不是人工审计）: GitHub files API，331 个文件，+7634/-15000，可读补丁 36306 行。
+
+- `python/sglang/srt/configs/lfm2.py` modified +1/-20 (21 lines); hunks: -24,7 +24,6; -68,25 +67,7 @@ def mamba2_cache_params(self) -> Optional[Mamba2CacheParams]:; symbols: Lfm2Config, mamba2_cache_params
+- `python/sglang/srt/configs/lfm2_vl.py` modified +1/-20 (21 lines); hunks: -18,7 +18,6; -72,25 +71,7 @@ def mamba2_cache_params(self) -> Optional[Mamba2CacheParams]:; symbols: Lfm2VlConfig, mamba2_cache_params
+- `python/sglang/srt/configs/lfm2_moe.py` modified +1/-15 (16 lines); hunks: -18,7 +18,6; -62,20 +61,7 @@ def mamba2_cache_params(self) -> Optional[Mamba2CacheParams]:; symbols: Lfm2MoeConfig, mamba2_cache_params
+- `python/sglang/srt/models/lfm2.py` modified +3/-10 (13 lines); hunks: -47,6 +47,7; -634,11 +635,7 @@ def forward(; symbols: forward, load_weights
+
+```diff
+diff -- python/sglang/srt/configs/lfm2.py
+@@ -24,7 +24,6 @@
+-from sglang.srt.runtime_context import get_parallel
+@@ -68,25 +67,7 @@ def mamba2_cache_params(self) -> Optional[Mamba2CacheParams]:
+-        # get_parallel().attn_tp_size requires initialization, default to 1 if not available
+-        try:
+-            tp_size = get_parallel().attn_tp_size
+-        except (AssertionError, RuntimeError):
+diff -- python/sglang/srt/configs/lfm2_vl.py
+@@ -18,7 +18,6 @@
+-from sglang.srt.runtime_context import get_parallel
+@@ -72,25 +71,7 @@ def mamba2_cache_params(self) -> Optional[Mamba2CacheParams]:
+-        # get_parallel().attn_tp_size requires initialization, default to 1 if not available
+-        try:
+-            tp_size = get_parallel().attn_tp_size
+-        except (AssertionError, RuntimeError):
+diff -- python/sglang/srt/configs/lfm2_moe.py
+@@ -18,7 +18,6 @@
+```
+
+### PR #60045 - [CI] docker: Drop redundant CUDA suffixes from nightly and stable image tags
+
+- 链接: https://github.com/sgl-project/sglang/pull/60045
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx`, `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx`；关联提交 `9900208af462`
+- 自动提取（不是人工审计）: GitHub files API，17 个文件，+74/-127，可读补丁 523 行。
+
+- `docs/src/snippets/configs/LiquidAI/lfm2.5.jsx` modified +3/-3 (6 lines); hunks: -137,9 +137,9 @@ sgl-eval run aime25 \\
+- `docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx` modified +3/-3 (6 lines); hunks: -35,10 +35,10 @@ Then run the **Python** output of the command panel below in...; -50,7 +50,7 @@ docker run --gpus all \
+
+```diff
+diff -- docs/src/snippets/configs/LiquidAI/lfm2.5.jsx
+@@ -137,9 +137,9 @@ sgl-eval run aime25 \\
+-    h100: "lmsysorg/sglang-nightly:dev-cu13",
+-    h200: "lmsysorg/sglang-nightly:dev-cu13",
+-    b200: "lmsysorg/sglang-nightly:dev-cu13",
++    h100: "lmsysorg/sglang-nightly:dev",
++    h200: "lmsysorg/sglang-nightly:dev",
++    b200: "lmsysorg/sglang-nightly:dev",
+diff -- docs/cookbook/autoregressive/LiquidAI/LFM2.5.mdx
+@@ -35,10 +35,10 @@ Then run the **Python** output of the command panel below in that environment.
+-LFM2.5 support ships in the pinned SGLang dev image:
++LFM2.5 support ships in the SGLang nightly image.
+-docker pull lmsysorg/sglang-nightly:dev-cu13
++docker pull lmsysorg/sglang-nightly:dev
+@@ -50,7 +50,7 @@ docker run --gpus all \
+-    lmsysorg/sglang-nightly:dev-cu13 \
+```
+
+### PR #60271 - [Refactor] env: Remove redundant runtime switches and unused private arguments
+
+- 链接: https://github.com/sgl-project/sglang/pull/60271
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/arg_groups/model_overrides/lfm3.py`；关联提交 `2bc4165345a5`
+- 自动提取（不是人工审计）: GitHub files API，321 个文件，+1749/-2781，可读补丁 11192 行。
+
+- `python/sglang/srt/arg_groups/model_overrides/lfm3.py` modified +1/-2 (3 lines); hunks: -34,8 +34,7 @@ def _lfm3_overrides(server_args: Any, hf_config: Any) -> dict:; symbols: _lfm3_overrides
+
+```diff
+diff -- python/sglang/srt/arg_groups/model_overrides/lfm3.py
+@@ -34,8 +34,7 @@ def _lfm3_overrides(server_args: Any, hf_config: Any) -> dict:
+-        if not envs.SGLANG_FLASHINFER_USE_PAGED.is_set():
+-            envs.SGLANG_FLASHINFER_USE_PAGED.set(True)
++        if envs.SGLANG_FLASHINFER_USE_PAGED.set_if_unset(True):
+```
 
 ## 补漏结论
 

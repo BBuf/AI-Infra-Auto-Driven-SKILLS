@@ -84,14 +84,14 @@
 | `cpp/tensorrt_llm/kernels/minimaxM3Sm107Tp8/sampledAccept.cu` | [#20623](https://github.com/NVIDIA/TensorRT-LLM/pull/20623) |
 | `cpp/tensorrt_llm/kernels/minimaxM3Sm107Tp8/sampledAccept.h` | [#20623](https://github.com/NVIDIA/TensorRT-LLM/pull/20623) |
 | `cpp/tensorrt_llm/kernels/minimaxM3Sm107Tp8/sparseDecodeLc8m.cu` | [#20623](https://github.com/NVIDIA/TensorRT-LLM/pull/20623) |
-| ... | 1937 more files omitted from table; all were used for git tracing. |
+| ... | 2354 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
-- git 追溯 PR 数: 82
+- Git 时间线核对至 [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f)（2026-12-26）
+- git 追溯 PR 数: 98
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 82
+- 当前文档总 PR 数: 98
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -181,6 +181,22 @@
 | 2026-12-11 | [#22263](https://github.com/NVIDIA/TensorRT-LLM/pull/22263) | merged | [None][feat] Mass merge back MiniMax-M3.1-Flash runtime optimizations for Rubin (SM107) | `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/m31_tuning/sm107/tp2/autotuner_cache.json`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_107__tp2/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_107__tp8/modeling.py` |
 | 2026-12-11 | [#23716](https://github.com/NVIDIA/TensorRT-LLM/pull/23716) | merged | [None][refactor] Split MiniMax-H3 Linear quantization GEMM paths into strategies and remove implicit V1 globals | `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/linear_strategies.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/linear.py`, `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_linear_strategies.py` |
 | 2026-12-12 | [#23274](https://github.com/NVIDIA/TensorRT-LLM/pull/23274) | merged | [https://nvbugs/7135737][fix] Select the MiniMax-M3.1 fc-shard cuBLASLt config per device | `tests/unittest/_torch/modeling_v2/models/minimax_m3/ops/gemm/test_m31_flash_fc_shard.py`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/m31/fcShardGemmOp.cpp`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/ops/gemm/m31_fc_shard.py` |
+| 2026-12-12 | [#23845](https://github.com/NVIDIA/TensorRT-LLM/pull/23845) | merged | [None][perf] MiniMax-H3: FA4 tail split, gate_up work slots, per-request row-timestep plan | `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/test_minimax_h3_scheduler_packing.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/ffn_swiglu_cute.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/packing.py` |
+| 2026-12-15 | [#23848](https://github.com/NVIDIA/TensorRT-LLM/pull/23848) | merged | [None][perf] MiniMax-H3: peer-write Ulysses exchange and rank-local projections | `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/qkv_qk_rope_push_cute.py`, `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_ulysses_peer_write.py`, `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_ulysses_peer_write_ce.py` |
+| 2026-12-15 | [#23708](https://github.com/NVIDIA/TensorRT-LLM/pull/23708) | merged | [TRTLLM-18341][test] Add MiniMax M3.1 Flash two-node stress coverage | `tests/integration/defs/stress_test/disaggregated/configs/minimax_m31_flash_1p1d_dep4.yaml`, `tests/unittest/_torch/models/test_minimax_m3_vl.py`, `tensorrt_llm/_torch/models/modeling_minimaxm3_vl.py` |
+| 2026-12-16 | [#23964](https://github.com/NVIDIA/TensorRT-LLM/pull/23964) | merged | [None][perf] VisualGen FA4: choose the 2-CTA forward per call; MiniMax-H3 asks for it on SM 107 | `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_dense_attention.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/attention_adapters/fa4.py`, `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/test_dependencies.py` |
+| 2026-12-16 | [#23963](https://github.com/NVIDIA/TensorRT-LLM/pull/23963) | merged | [None][feat] MiniMax-H3: Ulysses peer write on SM103/SM107 and across hosts; Rubin H3 kernels | `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/gate_up_swiglu_sm107.py`, `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_ulysses_peer_write.py`, `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/ops/test_qkv_qk_rope.py` |
+| 2026-12-17 | [#24194](https://github.com/NVIDIA/TensorRT-LLM/pull/24194) | merged | [None][fix] Check MPI world size for MiniMax M3.1 Flash TP8 and DEP8 tests | `tests/integration/defs/accuracy/modeling_v2/minimax_m3/minimax_m3_1_flash_nvfp4__sm_107__dep/test_accuracy.py`, `tests/integration/defs/accuracy/modeling_v2/minimax_m3/minimax_m3_1_flash_nvfp4__sm_107__tp8/test_accuracy.py` |
+| 2026-12-18 | [#24029](https://github.com/NVIDIA/TensorRT-LLM/pull/24029) | merged | [None][feat] MiniMax-M3.1-Flash sm103 DEP4 context ModelCore | `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/msa_ctx/k2q_persist.py`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/kernels/moe_tail.py`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/modeling.py` |
+| 2026-12-18 | [#23797](https://github.com/NVIDIA/TensorRT-LLM/pull/23797) | merged | [None][feat] Add opt-in SeaCache for MiniMax-H3 text-to-video with audio | `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/test_minimax_h3_pipeline.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/transformer.py`, `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_minimax_h3_transformer.py` |
+| 2026-12-19 | [#24184](https://github.com/NVIDIA/TensorRT-LLM/pull/24184) | merged | [None][feat] MiniMax-M3.1 sm103: MSA v1 dependency and shared family kernels | `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/m31/fusedSoftmaxToppSm103.cu`, `tests/unittest/_torch/modeling_v2/models/minimax_m3/msa/test_msa_v1_build_utils.py`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/ops/m31_fused_softmax_topp.py` |
+| 2026-12-19 | [#24035](https://github.com/NVIDIA/TensorRT-LLM/pull/24035) | merged | [None][feat] MiniMax-M3.1-Flash sm103 DEP16/DEP32 generation ModelCore | `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/layers/kernels/dense_blockscaled_gemm_weight_first.py`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/attention/qkv_producer_fold_gemm.py`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/layers/kernels/m31_d16p_norm.py` |
+| 2026-12-19 | [#23934](https://github.com/NVIDIA/TensorRT-LLM/pull/23934) | merged | [TRTLLM-17266][refactor] Register tool and reasoning parsers with shared NameRegistry and add DeepSeek-V3.1 / MiniMax-M2 auto coverage | `tensorrt_llm/serve/tool_parser/minimax_m2_parser.py`, `tensorrt_llm/serve/tool_parser/minimax_m3_parser.py`, `tensorrt_llm/llmapi/reasoning/minimax_m3.py` |
+| 2026-12-21 | [#24085](https://github.com/NVIDIA/TensorRT-LLM/pull/24085) | merged | [None][feat] MiniMax-M3.1-Flash sm103 TP4/TP8 decode ModelCores | `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__tp8/ops/m3_moe/m3_moe_kernel.py`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__tp4/ops/m3_moe/m3_moe_kernel_b2lag.py`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__tp8/modeling.py` |
+| 2026-12-21 | [#23706](https://github.com/NVIDIA/TensorRT-LLM/pull/23706) | merged | [https://nvbugs/7224546][fix] Preserve MiniMax-H3 offload parity | `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/test_minimax_h3_pipeline.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/pipeline.py`, `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/_pipeline_fixtures.py` |
+| 2026-12-22 | [#23550](https://github.com/NVIDIA/TensorRT-LLM/pull/23550) | merged | [#22891][fix] Address MiniMax-H3 V2 attention, FP8 descale, sharder, and DeCo follow-ups | `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_dense_attention.py`, `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/test_minimax_h3_pipeline.py`, `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_minimax_h3_v2_fusion.py` |
+| 2026-12-22 | [#24441](https://github.com/NVIDIA/TensorRT-LLM/pull/24441) | merged | [None][perf] MiniMax-H3: add Blackwell SM100/SM103 CuTe-DSL 2-CTA DiT attention | `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/dit_attn_cute.py`, `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/ops/test_dit_attn_cute.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/ops/dit_attn_cute.py` |
+| 2026-12-24 | [#24568](https://github.com/NVIDIA/TensorRT-LLM/pull/24568) | merged | [None][chore] MiniMax-M3.1 MSA: Remove decode functionality no longer needed | `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/msa/msa_decode.py`, `tests/unittest/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/test_dep_attention_planning.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -3260,6 +3276,564 @@ diff -- tensorrt_llm/_torch/modeling_v2/models/minimax_m3/ops/gemm/m31_fc_shard.
   - tests: `tests/unittest/_torch/modeling_v2/models/minimax_m3/ops/gemm/test_m31_flash_fc_shard.py` added +338/-0; `tests/unittest/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_107__tp8/test_modeling_v2_m31_fc_shard.py` removed +0/-151
   - runtime: `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/m31/fcShardGemmOp.cpp` modified +179/-50; `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/ops/gemm/m31_fc_shard.py` modified +143/-42; `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_107__tp2/ops/gemm/m31_fc_shard.py` modified +64/-56; `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_107__tp2/dspark.py` modified +6/-5; `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/fake_ops.py` modified +2/-0
 - 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling_v2/models/minimax_m3/ops/gemm/test_m31_flash_fc_shard.py`, `tests/unittest/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_107__tp8/test_modeling_v2_m31_fc_shard.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #23845 - [None][perf] MiniMax-H3: FA4 tail split, gate_up work slots, per-request row-timestep plan
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23845
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/README.md`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/transformer.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/ffn_swiglu_cute.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/packing.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/pipeline.py` 等 9 个文件；关联提交 `d420e3d96405`
+- 自动提取（不是人工审计）: GitHub files API，11 个文件，+868/-54，可读补丁 1142 行。
+
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/test_minimax_h3_scheduler_packing.py` modified +201/-0 (201 lines); hunks: -27,11 +27,15; -283,6 +287,203 @@ def test_build_row_timesteps_keeps_conditions_pinned() ->...; symbols: test_build_row_timesteps_keeps_conditions_pinned, _small_layout, _long_t2va_layout, _reference_layout
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/ffn_swiglu_cute.py` modified +91/-24 (115 lines); hunks: -15,6 +15,8; -1184,6 +1186,52 @@ class SharedStorage:; symbols: SharedStorage, _waves, _slot_rows, _device_sms
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/packing.py` modified +115/-0 (115 lines); hunks: -37,6 +37,8; -393,6 +395,119 @@ def build_row_timesteps(; symbols: build_row_timesteps, _row_timestep_classes, ids, _is_plain_float32
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/ops/test_ffn_swiglu.py` modified +92/-2 (94 lines); hunks: -81,9 +81,11 @@ def test_h3_ffn_swiglu_cute_compile_failure_propagates_and_re...; -96,7 +98,7 @@ def _fake_kernel(_x: object, _w: object, out: torch.Tensor) ->...; symbols: test_h3_ffn_swiglu_cute_compile_failure_propagates_and_recovers, _boom, _fake_kernel, _fake_get_compiled
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/pipeline.py` modified +48/-18 (66 lines); hunks: -60,10 +60,11; -103,6 +104,46 @@ def _check_denoise_step(velocity: torch.Tensor, name: str,...; symbols: _check_denoise_step, _build_row_timestep_plans, H3PipelineBase, _forward
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_minimax_h3_v2_fusion.py` modified +49/-0 (49 lines); hunks: -20,6 +20,7; -153,6 +154,54 @@ def test_attach_layout_info_rejects_out_of_range_token_tags...; symbols: test_attach_layout_info_rejects_out_of_range_token_tags, test_attach_layout_info_validates_steps_that_share_an_index_tensor, attach, test_gated_mlp_respects_down_proj_quant_exclusion
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/test_minimax_h3_pipeline.py` modified +23/-1 (24 lines); hunks: -47,7 +47,11; -1744,6 +1748,8 @@ def test_ref2va_freezes_audio_and_video_conditions(monkeyp...; symbols: test_ref2va_freezes_audio_and_video_conditions, prepare, observe
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/transformer.py` modified +7/-2 (9 lines); hunks: -1041,6 +1041,8 @@ def attach_layout_info(; -1049,8 +1051,11 @@ def attach_layout_info(; symbols: attach_layout_info
+
+```diff
+diff -- tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/test_minimax_h3_scheduler_packing.py
+@@ -27,11 +27,15 @@
++    MINIMAX_H3_KEYFRAME_NOISE_AUG,
++    MiniMaxH3PackedSequence,
++    build_reference_sequence,
++    build_row_timestep_plan,
+@@ -283,6 +287,203 @@ def test_build_row_timesteps_keeps_conditions_pinned() -> None:
++def _small_layout(keyframe_anchors: tuple[str, ...] = ()) -> MiniMaxH3PackedSequence:
+diff -- tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/ffn_swiglu_cute.py
+@@ -15,6 +15,8 @@
++from collections.abc import Callable
+@@ -1184,6 +1186,52 @@ class SharedStorage:
++# A work slot is 128 rows per CTA of its cluster: 512 rows with CONFIG's preferred (4, 1) cluster,
++# 256 with the plain (2, 1) cluster. Every slot tile spans 512 weight rows (nsub = 2 output
++# tiles of 128 columns, gate and up), so a launch has ceil(M / slot rows) * 56 slot tiles.
++_CTA_ROWS = 128
+diff -- tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/packing.py
+@@ -37,6 +37,8 @@
+```
+
+### PR #23848 - [None][perf] MiniMax-H3: peer-write Ulysses exchange and rank-local projections
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23848
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/README.md`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/attention.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/attention_adapters/fa4.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/rank_local_projections.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/sequence_sharder.py` 等 19 个文件；关联提交 `9167941e03d4`
+- 自动提取（不是人工审计）: GitHub files API，33 个文件，+9605/-38，可读补丁 10044 行。
+
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/qkv_qk_rope_push_cute.py` added +1040/-0 (1040 lines); hunks: -0,0 +1,1040; symbols: with, is, push_store_target, _stage_and_push
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_ulysses_peer_write.py` added +992/-0 (992 lines); hunks: -0,0 +1,992; symbols: _one_cpu_thread, _all_to_all_output, _cpu_inputs, test_peer_write_programs_store_where_the_all_to_all_exchange_does
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_ulysses_peer_write_ce.py` added +892/-0 (892 lines); hunks: -0,0 +1,892; symbols: _one_cpu_thread, _exact, _copy_into, test_ce_copies_and_partial_stores_fill_the_output_like_the_plain_store
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/ops/test_qkv_qk_rope_push.py` added +807/-0 (807 lines); hunks: -0,0 +1,807; symbols: _one_cpu_thread, test_push_destinations_are_this_ranks_rows_of_every_owner, store, test_push_destinations_follow_the_pool_and_alternate_with_peer_write
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_rank_local_projections.py` added +683/-0 (683 lines); hunks: -0,0 +1,683; symbols: _model_config, _build_model, _case, _mapping
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_ulysses_peer_write_multi_gpu.py` added +579/-0 (579 lines); hunks: -0,0 +1,579; symbols: run_ranks, _logic_peer_write_wrapper, test_peer_write_matches_the_all_to_all_exchange, _toy_config
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/_peer_write_fixtures.py` added +569/-0 (569 lines); hunks: -0,0 +1,569; symbols: Memory, __init__, _Address, __add__
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/ulysses_peer_write_attention.py` added +490/-0 (490 lines); hunks: -0,0 +1,490; symbols: _log_decline, H3UlyssesPeerWriteExchanges, __init__, get_exchange
+
+```diff
+diff -- tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/qkv_qk_rope_push_cute.py
+@@ -0,0 +1,1040 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""MiniMax-H3 SM100 fused QKV GEMM + QK-RMSNorm + partial RoPE that stores into the head owners.
++PUSH variant of ``qkv_qk_rope_cute.py`` for sync Ulysses with the peer-write exchange
++(``tensorrt_llm/_torch/visual_gen/parallel/ulysses_peer_write.py``). The GEMM, the per-head
++RMSNorm, the RoPE and every rounding point are those of ``FusedQKVNormRope``: the kernel class
+diff -- tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_ulysses_peer_write.py
+@@ -0,0 +1,992 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""H3 peer-write Ulysses exchange without a GPU: kernel index arithmetic, host logic, selection.
++The kernel tests run the Triton kernels' own program text against a pure-torch stand-in for
++``triton.language`` and compare every stored word with what the all-to-all exchange computes
++(``ulysses_qkv_all_to_all`` for Q/K/V, ``exchange_shards`` for the attention output). The cases
+diff -- tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_ulysses_peer_write_ce.py
+@@ -0,0 +1,892 @@
+```
+
+### PR #23708 - [TRTLLM-18341][test] Add MiniMax M3.1 Flash two-node stress coverage
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23708
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_minimaxm3_vl.py`, `tests/integration/defs/stress_test/disaggregated/configs/minimax_m31_flash_1p1d_dep4.yaml`, `tests/unittest/_torch/models/test_minimax_m3_vl.py`；关联提交 `105045521efb`
+- 自动提取（不是人工审计）: GitHub files API，6 个文件，+313/-53，可读补丁 628 行。
+
+- `tests/integration/defs/stress_test/disaggregated/configs/minimax_m31_flash_1p1d_dep4.yaml` added +90/-0 (90 lines); hunks: -0,0 +1,90
+- `tests/unittest/_torch/models/test_minimax_m3_vl.py` modified +40/-2 (42 lines); hunks: -2683,7 +2683,7 @@ def _serve_style_prompt(tokenizer, text: str, media: Dict[...; -2699,7 +2699,9 @@ def fake_from_pretrained(*args, **kwargs):; symbols: _serve_style_prompt, _tokenizer_only_processor, fake_from_pretrained, test_text_request_needs_no_hf_processor
+- `tensorrt_llm/_torch/models/modeling_minimaxm3_vl.py` modified +5/-8 (13 lines); hunks: -2235,19 +2235,16 @@ def call_with_text_prompt(; symbols: call_with_text_prompt
+
+```diff
+diff -- tests/integration/defs/stress_test/disaggregated/configs/minimax_m31_flash_1p1d_dep4.yaml
+@@ -0,0 +1,90 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++model: MiniMax-M3.1-Flash
++timeouts:
++  case: 10800
++  cleanup: 600
+diff -- tests/unittest/_torch/models/test_minimax_m3_vl.py
+@@ -2683,7 +2683,7 @@ def _serve_style_prompt(tokenizer, text: str, media: Dict[str, list]) -> dict:
+-def _tokenizer_only_processor(monkeypatch, auto_processor_result):
++def _tokenizer_only_processor(monkeypatch, auto_processor_result, *, tokenizer=None):
+@@ -2699,7 +2699,9 @@ def fake_from_pretrained(*args, **kwargs):
+-    proc = cls(model_path="/m3-model-dir", config=config, tokenizer=_WordTokenizer())
++    if tokenizer is None:
++        tokenizer = _WordTokenizer()
+diff -- tensorrt_llm/_torch/models/modeling_minimaxm3_vl.py
+@@ -2235,19 +2235,16 @@ def call_with_text_prompt(
+```
+
+### PR #23964 - [None][perf] VisualGen FA4: choose the 2-CTA forward per call; MiniMax-H3 asks for it on SM 107
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23964
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/README.md`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/attention_adapters/fa4.py`, `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_dense_attention.py`, `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/test_dependencies.py`；关联提交 `6aa6b254cafa`
+- 自动提取（不是人工审计）: GitHub files API，11 个文件，+963/-62，可读补丁 1418 行。
+
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_dense_attention.py` modified +127/-0 (127 lines); hunks: -2,6 +2,8; -13,6 +15,7; symbols: run_sleep, _gpus, capability, _FakeDeviceTensor
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/attention_adapters/fa4.py` modified +59/-6 (65 lines); hunks: -10,6 +10,7; -49,9 +50,53 @@ def build(; symbols: build, __init__, _two_cta, _two_cta_on
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/test_dependencies.py` modified +2/-0 (2 lines); hunks: -89,6 +89,8
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/README.md` modified +1/-0 (1 lines); hunks: -30,6 +30,7 @@ H3-specific deviations from catalog defaults:; symbols: GPUs
+
+```diff
+diff -- tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_dense_attention.py
+@@ -2,6 +2,8 @@
++import types
++from unittest.mock import Mock
+@@ -13,6 +15,7 @@
++from tensorrt_llm._torch.visual_gen.modeling_v2.catalog.attention import flash_attention_4 as fa4
+@@ -48,6 +51,9 @@
++from tensorrt_llm._torch.visual_gen.modeling_v2.models.minimax_h3.components.attention_adapters import (
+diff -- tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/attention_adapters/fa4.py
+@@ -10,6 +10,7 @@
++from tensorrt_llm.logger import logger
+@@ -49,9 +50,53 @@ def build(
+-        """Construct ``H3FA4Attention`` from a model config."""
+-        del config, layer_idx, module_name, runtime
+-        return cls(num_heads=num_heads, head_dim=head_dim)
++        """Construct ``H3FA4Attention`` from a model config; resolves the 2-CTA request for its ``device``."""
+diff -- tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/test_dependencies.py
+@@ -89,6 +89,8 @@
+```
+
+### PR #23963 - [None][feat] MiniMax-H3: Ulysses peer write on SM103/SM107 and across hosts; Rubin H3 kernels
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23963
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/README.md`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/attention.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/ulysses_attention.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/ulysses_peer_write_attention.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/ffn_swiglu_cute.py` 等 24 个文件；关联提交 `3307e109531e`
+- 自动提取（不是人工审计）: GitHub files API，36 个文件，+3091/-189，可读补丁 4285 行。
+
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/gate_up_swiglu_sm107.py` added +910/-0 (910 lines); hunks: -0,0 +1,910; symbols: _scale_to_bf16x2, _st_shared_zero, _ld_shared_volatile, _swiglu_bf16x2
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_ulysses_peer_write.py` modified +398/-13 (411 lines); hunks: -9,7 +9,9; -18,6 +20,7; symbols: run, test_cross_host_pool_declines_growth_without_dropping_its_reservation, test_reservation_the_driver_refused_is_retried_once_by_every_rank, test_peer_write_operator_fakes_give_the_exchanged_shapes
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/ops/test_qkv_qk_rope.py` modified +226/-2 (228 lines); hunks: -2,14 +2,19; -60,6 +65,111 @@ def test_h3_qkv_qk_norm_rope_guards_reject_ineligible_module...; symbols: test_h3_qkv_qk_norm_rope_guards_reject_ineligible_module_or_cpu, test_h3_qkv_compile_uses_process_target_and_selects_exact_reduction, compile_kernel, test_h3_qkv_local_and_push_require_matching_process_target
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/ops/test_ffn_swiglu.py` modified +222/-0 (222 lines); hunks: -6,14 +6,24; -44,6 +54,49 @@ def test_h3_gate_up_swiglu_guards_reject_ineligible_projectio...; symbols: test_h3_gate_up_swiglu_guards_reject_ineligible_projection_or_cpu, test_rubin_compile_failure_stays_with_the_projection_that_saw_it, get_compiled, test_rubin_projection_declines_a_different_cute_dsl_target
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/qkv_qk_rope_cute.py` modified +180/-31 (211 lines); hunks: -1,9 +1,9; -22,7 +22,7; symbols: _asm, _fma_rn, _mul_rn, _add_rn
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_ulysses_peer_write_multi_host.py` added +207/-0 (207 lines); hunks: -0,0 +1,207; symbols: _launched_across_ranks, ranks_across_hosts, test_peer_write_across_hosts_matches_the_all_to_all_exchange, test_attention_layer_pushes_across_hosts_after_the_text_call
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/ops/ffn_swiglu.py` modified +161/-5 (166 lines); hunks: -1,45 +1,184; -54,6 +193,11 @@ def supports_projection(self, proj) -> bool:; symbols: _is_sm107_device, ffn_swiglu_rubin_available, ffn_swiglu_rubin_projection_ok, _rubin_tensor_layout
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/qkv_qk_rope_push_cute.py` modified +92/-29 (121 lines); hunks: -1,7 +1,7; -46,6 +46,7; symbols: push_store_target, __init__, SharedStorage
+
+```diff
+diff -- tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/gate_up_swiglu_sm107.py
+@@ -0,0 +1,910 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++# H3 GateUp GEMM and SwiGLU on SM107, with a BF16 projection boundary.
++#
++from collections.abc import Callable
++from typing import Tuple
+diff -- tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_ulysses_peer_write.py
+@@ -9,7 +9,9 @@
++import ctypes
++import weakref
+@@ -18,6 +20,7 @@
++from cuda.bindings import runtime as cudart
+@@ -44,7 +47,9 @@
++from tensorrt_llm._torch.visual_gen.parallel import symm_mem_pool
+diff -- tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/ops/test_qkv_qk_rope.py
+@@ -2,14 +2,19 @@
+```
+
+### PR #24194 - [None][fix] Check MPI world size for MiniMax M3.1 Flash TP8 and DEP8 tests
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24194
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/integration/defs/accuracy/modeling_v2/minimax_m3/minimax_m3_1_flash_nvfp4__sm_107__dep/test_accuracy.py`, `tests/integration/defs/accuracy/modeling_v2/minimax_m3/minimax_m3_1_flash_nvfp4__sm_107__tp8/test_accuracy.py`；关联提交 `879efb460a5b`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+4/-4，可读补丁 28 行。
+
+- `tests/integration/defs/accuracy/modeling_v2/minimax_m3/minimax_m3_1_flash_nvfp4__sm_107__dep/test_accuracy.py` modified +2/-2 (4 lines); hunks: -37,11 +37,11 @@ class TestModelingV2MiniMaxM31FlashNvfp4Sm107Dep(_MiniMaxM31...; symbols: TestModelingV2MiniMaxM31FlashNvfp4Sm107Dep, test_gsm8k, test_dspark_gsm8k
+- `tests/integration/defs/accuracy/modeling_v2/minimax_m3/minimax_m3_1_flash_nvfp4__sm_107__tp8/test_accuracy.py` modified +2/-2 (4 lines); hunks: -28,11 +28,11 @@ class TestModelingV2MiniMaxM31FlashNvfp4Sm107Tp8(_MiniMaxM31...; symbols: TestModelingV2MiniMaxM31FlashNvfp4Sm107Tp8, test_gsm8k, test_dspark_gsm8k
+
+```diff
+diff -- tests/integration/defs/accuracy/modeling_v2/minimax_m3/minimax_m3_1_flash_nvfp4__sm_107__dep/test_accuracy.py
+@@ -37,11 +37,11 @@ class TestModelingV2MiniMaxM31FlashNvfp4Sm107Dep(_MiniMaxM31Target):
+-    @pytest.mark.skip_less_device(8)
++    @pytest.mark.skip_less_mpi_world_size(8)
+-    @pytest.mark.skip_less_device(8)
++    @pytest.mark.skip_less_mpi_world_size(8)
+diff -- tests/integration/defs/accuracy/modeling_v2/minimax_m3/minimax_m3_1_flash_nvfp4__sm_107__tp8/test_accuracy.py
+@@ -28,11 +28,11 @@ class TestModelingV2MiniMaxM31FlashNvfp4Sm107Tp8(_MiniMaxM31Target):
+-    @pytest.mark.skip_less_device(8)
++    @pytest.mark.skip_less_mpi_world_size(8)
+-    @pytest.mark.skip_less_device(8)
++    @pytest.mark.skip_less_mpi_world_size(8)
+```
+
+### PR #24029 - [None][feat] MiniMax-M3.1-Flash sm103 DEP4 context ModelCore
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24029
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/CMakeLists.txt`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/__init__.py`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/csrc/msaCtxInsertOp.cpp`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/csrc/msaCtxInsertSm103.cu`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/csrc/msaCtxInsertSm103.h` 等 41 个文件；关联提交 `6cd249f6cc22`
+- 自动提取（不是人工审计）: GitHub files API，45 个文件，+10916/-5，可读补丁 11040 行。
+
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/msa_ctx/k2q_persist.py` added +841/-0 (841 lines); hunks: -0,0 +1,841; symbols: apply
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/kernels/moe_tail.py` added +767/-0 (767 lines); hunks: -0,0 +1,767; symbols: _num_threads, _aligned, TopkReduceSharedAddKernel, __init__
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/modeling.py` added +761/-0 (761 lines); hunks: -0,0 +1,761; symbols: _eager, _c1_sink, _c1_skip_bf16, _c1_attach
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/msa_ctx/core.py` added +649/-0 (649 lines); hunks: -0,0 +1,649; symbols: and, SparseAttentionForwardNvfp4KvSm100, _epilogue_step, _m31_exit_cta_if_no_work
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/expert_placement.py` added +505/-0 (505 lines); hunks: -0,0 +1,505; symbols: _slots, check_moe_layers, _slot_of_expert, permute_expert_weights
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/csrc/msaCtxInsertSm103.cu` added +503/-0 (503 lines); hunks: -0,0 +1,503
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/kernels/norm_nvfp4.py` added +484/-0 (484 lines); hunks: -0,0 +1,484; symbols: nvfp4_sf_and_output_scale, bf16x8_scaled_to_e2m1x8, FusedAddRMSNormNVFP4Kernel, __init__
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/msa_ctx/scorer.py` added +469/-0 (469 lines); hunks: -0,0 +1,469; symbols: _StepPlan, _interface, check_config, host_inputs
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/msa_ctx/k2q_persist.py
+@@ -0,0 +1,841 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++# MV2-EXCEPTION(kernel): CUDA source appended to the packaged build_k2q_csr.cu, which has no persistent entry.
++# ruff: noqa: E501  (CUDA source lines, kept as written)
++"""Persistent, LPT-ordered k2q CSR build in one cooperative launch (`run_build_k2q_csr_lpt_persist`).
++:func:`apply` inserts `CUDA_SOURCE` before the packaged `PYBIND11_MODULE` block and `PYBIND_DEF` inside it.
+diff -- tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/kernels/moe_tail.py
+@@ -0,0 +1,767 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-FileCopyrightText: Copyright (c) 2023-2026 by FlashInfer team.
++# SPDX-License-Identifier: Apache-2.0
++#
++# The rows kernel below extends the fused add + RMSNorm kernel derived from FlashInfer
++# (https://github.com/flashinfer-ai/flashinfer, flashinfer/norm/kernels/fused_add_rmsnorm.py), licensed under the
+diff -- tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep4ctx/modeling.py
+@@ -0,0 +1,761 @@
+```
+
+### PR #23797 - [None][feat] Add opt-in SeaCache for MiniMax-H3 text-to-video with audio
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23797
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/transformer.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/pipeline.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/pipeline.py`, `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_minimax_h3_transformer.py`, `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/test_minimax_h3_pipeline.py` 等 6 个文件；关联提交 `964e0435e172`
+- 自动提取（不是人工审计）: GitHub files API，7 个文件，+512/-65，可读补丁 833 行。
+
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/test_minimax_h3_pipeline.py` modified +212/-3 (215 lines); hunks: -17,10 +17,13; -30,6 +33,7; symbols: test_pipeline_runs_generation_in_inference_mode, test_h3_seacache_request_scope, ObservedController, step
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/transformer.py` modified +92/-51 (143 lines); hunks: -17,6 +17,7; -1230,11 +1231,17 @@ def forward(; symbols: forward, run_stack
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_minimax_h3_transformer.py` modified +124/-1 (125 lines); hunks: -15,6 +15,9; -25,6 +28,7; symbols: forward, test_stack_cache_normalizes_reused_rows_for_video_and_audio, track_input, check_released
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/pipeline.py` modified +71/-2 (73 lines); hunks: -20,6 +20,7; -30,12 +31,14; symbols: H3PipelineBase, _request_generator, __init__
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/pipeline.py` modified +2/-0 (2 lines); hunks: -50,6 +50,8; symbols: MiniMaxH3Pipeline, __init__
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/test_dependencies.py` modified +2/-0 (2 lines); hunks: -17,6 +17,7; -62,6 +63,7
+
+```diff
+diff -- tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/test_minimax_h3_pipeline.py
+@@ -17,10 +17,13 @@
++from collections.abc import Callable
++from typing import Any
++from unittest.mock import Mock
+@@ -30,6 +33,7 @@
++from tensorrt_llm._torch.visual_gen.cache import seacache
+@@ -41,6 +45,9 @@
+diff -- tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/transformer.py
+@@ -17,6 +17,7 @@
++from collections.abc import Callable
+@@ -1230,11 +1231,17 @@ def forward(
++        stack_cache: Callable[[torch.Tensor, Callable[[torch.Tensor], torch.Tensor]], torch.Tensor]
++        | None = None,
++        ``stack_cache`` takes the local padded ``[batch, sequence, hidden]`` rows
++        and the callable for the block stack before final normalization. It
+diff -- tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_minimax_h3_transformer.py
+@@ -15,6 +15,9 @@
+```
+
+### PR #24184 - [None][feat] MiniMax-M3.1 sm103: MSA v1 dependency and shared family kernels
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24184
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/CMakeLists.txt`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/m31/fusedSoftmaxToppOp.cpp`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/m31/fusedSoftmaxToppSm103.cu`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/m31/fusedSoftmaxToppSm103.h`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/fake_ops.py` 等 8 个文件；关联提交 `621d3dad1daa`
+- 自动提取（不是人工审计）: GitHub files API，18 个文件，+5009/-15，可读补丁 2181 行。
+
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/m31/fusedSoftmaxToppSm103.cu` added +1073/-0 (1073 lines); hunks: -0,0 +1,1073
+- `tests/unittest/_torch/modeling_v2/models/minimax_m3/msa/test_msa_v1_build_utils.py` added +412/-0 (412 lines); hunks: -0,0 +1,412; symbols: test_the_cache_root_follows_torch_extensions_dir, test_generated_files_are_published_whole, test_readers_see_the_old_file_until_publication, paused_replace
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/ops/m31_fused_softmax_topp.py` added +151/-0 (151 lines); hunks: -0,0 +1,151; symbols: fused_softmax_topp_op, _device_index, prebuild, _sm_count
+- `tests/unittest/_torch/modeling_v2/models/minimax_m3/ops/test_m31_fused_softmax_topp.py` added +140/-0 (140 lines); hunks: -0,0 +1,140; symbols: no_family_library, missing, test_a_build_without_the_family_library_has_no_op, _FakeDevices
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/m31/fusedSoftmaxToppOp.cpp` added +100/-0 (100 lines); hunks: -0,0 +1,100
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/m31/fusedSoftmaxToppSm103.h` added +55/-0 (55 lines); hunks: -0,0 +1,55
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/fake_ops.py` modified +2/-0 (2 lines); hunks: -713,6 +713,8 @@ def _router_half_pin_fake(x, weight):; symbols: _router_half_pin_fake
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/CMakeLists.txt` modified +1/-0 (1 lines); hunks: -41,6 +41,7 @@ set_source_files_properties(
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/m31/fusedSoftmaxToppSm103.cu
+@@ -0,0 +1,1073 @@
++/*
++ * SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++ * SPDX-License-Identifier: Apache-2.0
++ *
++ * Licensed under the Apache License, Version 2.0 (the "License");
++ * you may not use this file except in compliance with the License.
+diff -- tests/unittest/_torch/modeling_v2/models/minimax_m3/msa/test_msa_v1_build_utils.py
+@@ -0,0 +1,412 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""The MSA v1 host logic that needs no GPU: the JIT cache root, the atomic publication of generated files, and the
++CUDA Graph capture rules of the decode wrappers (on simulated devices and captures)."""
++import contextlib
++import threading
+diff -- tensorrt_llm/_torch/modeling_v2/models/minimax_m3/ops/m31_fused_softmax_topp.py
+@@ -0,0 +1,151 @@
+```
+
+### PR #24035 - [None][feat] MiniMax-M3.1-Flash sm103 DEP16/DEP32 generation ModelCore
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24035
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/CMakeLists.txt`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/m31/markovSamplingOp.cpp`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/m31/markovSamplingSm107.cu`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/m31/markovSamplingSm107.h`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/__init__.py` 等 104 个文件；关联提交 `0464b4eb8bd1`
+- 自动提取（不是人工审计）: GitHub files API，124 个文件，+28298/-43，可读补丁 25734 行。
+
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/layers/kernels/dense_blockscaled_gemm_weight_first.py` added +1813/-0 (1813 lines); hunks: -0,0 +1,1813; symbols: Sm100BlockScaledPersistentDenseGemmWeightFirstKernel, __init__, _setup_attributes, grid_clusters
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/attention/qkv_producer_fold_gemm.py` added +1737/-0 (1737 lines); hunks: -0,0 +1,1737; symbols: _asm_f32, fmul_rn, fadd_rn, ffma_rn
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/layers/kernels/m31_d16p_norm.py` added +1248/-0 (1248 lines); hunks: -0,0 +1,1248; symbols: _reshape, D16PFusedAddRMSNormMXFP8Kernel, __init__, kernel
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/layers/kernels/m31_moe_tail.py` added +1104/-0 (1104 lines); hunks: -0,0 +1,1104; symbols: sf_numel, _num_threads, _aligned, _TopkReduceSharedAdd
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/csrc/layerRouterChain.cu` added +1098/-0 (1098 lines); hunks: -0,0 +1,1098
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/spec/markov_vp.py` added +899/-0 (899 lines); hunks: -0,0 +1,899; symbols: _trap_if, _word, _low, _bump_kernel
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/layers/decoder.py` added +819/-0 (819 lines); hunks: -0,0 +1,819; symbols: _plain_norm, _mxfp8_consumer, _decode_rows, _capture_hook_sums_pair
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/layers/kernels/solopt_mxfp8_pins.py` added +666/-0 (666 lines); hunks: -0,0 +1,666; symbols: note_early_producer, _take_early_producer, prequantized_early_producer, pins_allowed
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/layers/kernels/dense_blockscaled_gemm_weight_first.py
+@@ -0,0 +1,1813 @@
++# Copyright (c) 2025-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: BSD-3-Clause
++# Redistribution and use in source and binary forms, with or without
++# modification, are permitted provided that the following conditions are met:
++# 1. Redistributions of source code must retain the above copyright notice, this
++# list of conditions and the following disclaimer.
+diff -- tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/attention/qkv_producer_fold_gemm.py
+@@ -0,0 +1,1737 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: BSD-3-Clause
++"""The QKV GEMM of a decode step with the sparse layers' producer in its epilogue (MiniMax-M3.1-Flash, sm_103 DEP).
++A decode step otherwise runs the QKV projection on the pinned weight-first MXFP8 GEMM
++(`layers/kernels/dense_blockscaled_gemm_weight_first.py`), which writes the packed BF16 QKV rows, and then the decode
++producer (`csrc/attnDecodeProducer.cu`), which reads them back and writes q and index-q (FP8) and the step's K, V and
+diff -- tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/layers/kernels/m31_d16p_norm.py
+@@ -0,0 +1,1248 @@
+```
+
+### PR #23934 - [TRTLLM-17266][refactor] Register tool and reasoning parsers with shared NameRegistry and add DeepSeek-V3.1 / MiniMax-M2 auto coverage
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23934
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/llmapi/reasoning/minimax_m3.py`, `tensorrt_llm/serve/parsers/tool/minimax_m2_parser.py`, `tensorrt_llm/serve/parsers/tool/minimax_m3_parser.py`, `tensorrt_llm/serve/tool_parser/minimax_m2_parser.py`, `tensorrt_llm/serve/tool_parser/minimax_m3_parser.py`；关联提交 `7f4a8c18431e`
+- 自动提取（不是人工审计）: GitHub files API，137 个文件，+12170/-8599，可读补丁 22610 行。
+
+- `tensorrt_llm/serve/tool_parser/minimax_m2_parser.py` modified +11/-306 (317 lines); hunks: -1,311 +1,16; symbols: _get_param_types, _parse_param_value, MiniMaxM2ToolParser, __init__
+- `tensorrt_llm/serve/tool_parser/minimax_m3_parser.py` modified +10/-219 (229 lines); hunks: -1,225 +1,16; symbols: _get_param_type, _coerce_value, MiniMaxM3ToolParser, __init__
+- `tensorrt_llm/llmapi/reasoning/minimax_m3.py` added +190/-0 (190 lines); hunks: -0,0 +1,190; symbols: MiniMaxM3ReasoningParser, resolve_unmarked_prompt, __init__, parse
+- `tensorrt_llm/serve/parsers/tool/minimax_m2_parser.py` added +337/-0 (337 lines); hunks: -0,0 +1,337; symbols: _get_param_types, _is_json_finite, _parse_param_value, MiniMaxM2ToolParser
+- `tensorrt_llm/serve/parsers/tool/minimax_m3_parser.py` added +228/-0 (228 lines); hunks: -0,0 +1,228; symbols: _get_param_type, _coerce_value, MiniMaxM3ToolParser, __init__
+
+```diff
+diff -- tensorrt_llm/serve/tool_parser/minimax_m2_parser.py
+@@ -1,311 +1,16 @@
+-# SPDX-FileCopyrightText: Copyright (c) 2025-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++"""Compatibility shim for tensorrt_llm.serve.parsers.tool.minimax_m2_parser. Add new code there."""
+-import json
+-import re
+-from typing import Any, Dict, List, Optional
+diff -- tensorrt_llm/serve/tool_parser/minimax_m3_parser.py
+@@ -1,225 +1,16 @@
++"""Compatibility shim for tensorrt_llm.serve.parsers.tool.minimax_m3_parser. Add new code there."""
+-import json
+-import re
+-from typing import Any, Dict, List, Optional
++import warnings
+-from tensorrt_llm.logger import logger
+diff -- tensorrt_llm/llmapi/reasoning/minimax_m3.py
+@@ -0,0 +1,190 @@
+```
+
+### PR #24085 - [None][feat] MiniMax-M3.1-Flash sm103 TP4/TP8 decode ModelCores
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24085
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `cpp/tensorrt_llm/kernels/moe/trtllmGen/routing/RoutingMiniMax2SingleCta.cu`, `cpp/tensorrt_llm/kernels/moe/trtllmGen/routing/RoutingMiniMax2SingleCta.h`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/csrc/CMakeLists.txt`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/kernels/gemm/m31_mx_gemv_qk_norm_rope_kernel.py`, `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__tp4/__init__.py` 等 252 个文件；关联提交 `ccf7253a6265`
+- 自动提取（不是人工审计）: GitHub files API，263 个文件，+68377/-84，可读补丁 52740 行。
+
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__tp8/ops/m3_moe/m3_moe_kernel.py` added +5006/-0 (5006 lines)
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__tp4/ops/m3_moe/m3_moe_kernel_b2lag.py` added +4727/-0 (4727 lines)
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__tp8/modeling.py` added +3760/-0 (3760 lines)
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__tp4/modeling.py` added +3010/-0 (3010 lines)
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__tp4/ops/mx_gemv/d16p_qkvfold_kernel.py` added +1693/-0 (1693 lines); hunks: -0,0 +1,1693; symbols: num_k_tiles, acc_cols, a_col0, tmem_cols
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__tp8/ops/triton_sparse_decode.py` added +1664/-0 (1664 lines); hunks: -0,0 +1,1664; symbols: MergeMxfp8, __init__, buffers, _e2m1x2_to_f16x2
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__tp8/dspark.py` added +1481/-0 (1481 lines); hunks: -0,0 +1,1481; symbols: _capture_copy, _ar_norm_log_once, _od_take_pushed, _drafter_ar_norm_op
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__tp4/ops/mx_gemv/m3_mx_gemv_kernel.py` added +1241/-0 (1241 lines); hunks: -0,0 +1,1241; symbols: num_k_tiles, acc_cols, a_col0, tmem_cols
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__tp4/ops/mx_gemv/d16p_qkvfold_kernel.py
+@@ -0,0 +1,1693 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+diff -- tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__tp8/ops/triton_sparse_decode.py
+@@ -0,0 +1,1664 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++# SPDX-License-Identifier: Apache-2.0
++# Vendored from vLLM (Apache-2.0):
++# https://github.com/vllm-project/vllm/blob/6f91edf96d3f3272945809c04702380053bff4de/vllm/models/minimax_m3/common/ops/sparse_attn.py
++"""Triton block-sparse GQA decode attention for MiniMax-M3.
+diff -- tensorrt_llm/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__tp8/dspark.py
+@@ -0,0 +1,1481 @@
+```
+
+### PR #23706 - [https://nvbugs/7224546][fix] Preserve MiniMax-H3 offload parity
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23706
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/vae.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/pipeline.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/text_encoder_tp.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/pipeline.py`, `tests/integration/defs/visual_gen/modeling_v2/minimax_h3/h3_pipeline/test_minimax_h3_offload.py` 等 9 个文件；关联提交 `bf51c907527b`
+- 自动提取（不是人工审计）: GitHub files API，13 个文件，+1819/-137，可读补丁 2358 行。
+
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/test_minimax_h3_pipeline.py` modified +655/-6 (661 lines); hunks: -17,22 +17,26; -70,6 +74,7; symbols: _pinned_encoder_handoff, pin, encode_on_cpu, tensor_on_cpu
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/pipeline.py` modified +82/-77 (159 lines); hunks: -33,6 +33,7; -86,7 +87,6 @@ def __init__(self, pipeline_config: DiffusionPipelineConfig) -...; symbols: __init__, _broadcast_tensor_from_rank0, _try_load_and_encode_hf_text_encoder, _encode_text_tokens
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/_pipeline_fixtures.py` modified +114/-0 (114 lines); hunks: -15,20 +15,134; symbols: _InjectedInterrupt, _CheckpointTextEncoder, __init__, dtype
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/ops/test_vae.py` modified +72/-0 (72 lines); hunks: -8,12 +8,19; -35,6 +42,7; symbols: test_prepare_audio_vae_decoder_folds_weight_norm_bit_exact, test_post_load_audio_offload_preserves_cuda_weight_norm, reject_later_transfer, test_create_fused_vae_swiglu_returns_distinct_backend_modules
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/vae.py` modified +31/-11 (42 lines); hunks: -544,29 +544,49 @@ def _prepare_vae_decoder(vae: TiledAutoencoderKLMiniMaxH3,...; symbols: _prepare_vae_decoder, _prepare_audio_vae_decoder
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/test_text_encoder_offload.py` added +41/-0 (41 lines); hunks: -0,0 +1,41; symbols: test_managed_text_encoder_vision_handoff_uses_cuda, check_forward
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/text_encoder_tp.py` modified +2/-0 (2 lines); hunks: -195,6 +195,8 @@ def get(key):; symbols: get, MiniMaxH3TensorParallelTextEncoder, __init__
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/pipeline.py` modified +1/-1 (2 lines); hunks: -503,7 +503,7 @@ def post_load_weights(self) -> None:; symbols: post_load_weights
+
+```diff
+diff -- tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/test_minimax_h3_pipeline.py
+@@ -17,22 +17,26 @@
+-from collections.abc import Callable
+-from contextlib import contextmanager
++import sys
++from collections.abc import Callable, Generator, Iterator
++from concurrent.futures import Future
++from contextlib import contextmanager, nullcontext
+diff -- tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/pipeline.py
+@@ -33,6 +33,7 @@
++from ..components.text_encoder import encode_text_tokens
+@@ -86,7 +87,6 @@ def __init__(self, pipeline_config: DiffusionPipelineConfig) -> None:
+-        self._text_encoder_is_fused = False
+@@ -269,81 +269,91 @@ def _broadcast_tensor_from_rank0(
+-    def _try_load_and_encode_hf_text_encoder(
+-        self,
+diff -- tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/_pipeline_fixtures.py
+@@ -15,20 +15,134 @@
+```
+
+### PR #23550 - [#22891][fix] Address MiniMax-H3 V2 attention, FP8 descale, sharder, and DeCo follow-ups
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23550
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/attention.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/attention_adapters/__init__.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/attention_adapters/base.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/attention_adapters/cute_fmha.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/attention_adapters/deco.py` 等 28 个文件；关联提交 `5633007666b3`
+- 自动提取（不是人工审计）: GitHub files API，57 个文件，+3018/-701，可读补丁 5304 行。
+
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_dense_attention.py` modified +492/-240 (732 lines); hunks: -3,7 +3,9; -25,6 +27,7; symbols: test_layer_boundary_and_adapter_signatures_reject_unaccepted_inputs, test_h3_dense_attention_padding, test_h3_quant_ignore_and_ignore_steps_cpu, test_h3_deco_unpadded_ignore_steps_cuda
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/test_minimax_h3_pipeline.py` modified +465/-25 (490 lines); hunks: -910,9 +910,10 @@ def test_pipeline_reuses_static_context_across_joint_denois...; -923,18 +924,18 @@ def test_pipeline_clears_denoise_step_on_all_dispatcher_va...; symbols: test_pipeline_reuses_static_context_across_joint_denoise_steps, test_pipeline_clears_denoise_step_on_all_dispatcher_variants, test_pipeline_passes_step_context_explicitly_across_dispatcher_variants, _wrap_prepare
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_minimax_h3_v2_fusion.py` modified +283/-0 (283 lines); hunks: -3,6 +3,7; -329,3 +330,285 @@ def _record_swiglu_block_fp8(inp: torch.Tensor) -> torch.T...; symbols: _record_swiglu_block_fp8, test_h3_cudnn_ignore_shares_caches_without_mutating_model_config, test_h3_transformer_propagates_step_context_and_cuda_graph_extra_keys, _spy_quant
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/attention_adapters/dispatch.py` modified +156/-22 (178 lines); hunks: -6,20 +6,26; -92,6 +98,24 @@ def takes_token_tags(attention_config: AttentionConfig) -> bool:; symbols: takes_token_tags, takes_step_context, _scheduled_sparse_spec, create_h3_attention
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_distributed_transformer_and_vae.py` modified +118/-0 (118 lines); hunks: -359,6 +359,124 @@ def test_h3_ulysses_and_parallel_vae(; symbols: test_h3_ulysses_and_parallel_vae, _logic_h3_deco_ulysses_quant_exclusions, _build_config, test_h3_deco_ulysses_quant_exclusions
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/attention_adapters/scheduled_quant.py` added +106/-0 (106 lines); hunks: -0,0 +1,106; symbols: H3ScheduledQuantAttention, __init__, resolve_adapter, support_fused_qkv
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/pipeline.py` modified +71/-35 (106 lines); hunks: -45,7 +45,7; -206,16 +206,9 @@ def __init__(self, pipeline_config: DiffusionPipelineConfig...; symbols: __init__, _iter_attention_runtimes, _publish_denoise_step, _release_attention_runtimes
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_prims_selection.py` modified +36/-54 (90 lines); hunks: -6,10 +6,11; -50,21 +51,18 @@ def available(layer):; symbols: available, test_dense_prims_rejects_skip_softmax_at_load, test_h3_dense_prims_policy, test_routed_sage_passes_quantization_recipe
+
+```diff
+diff -- tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_dense_attention.py
+@@ -3,7 +3,9 @@
+-from unittest.mock import Mock
++from collections.abc import Callable
++from types import SimpleNamespace
++from unittest.mock import Mock, patch
+@@ -25,6 +27,7 @@
++    H3DeCoUnquantizedAttention,
+diff -- tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/test_minimax_h3_pipeline.py
+@@ -910,9 +910,10 @@ def test_pipeline_reuses_static_context_across_joint_denoise_steps(ignore_linear
+-def test_pipeline_clears_denoise_step_on_all_dispatcher_variants() -> None:
++def test_pipeline_passes_step_context_explicitly_across_dispatcher_variants() -> None:
++        H3StepContext,
+@@ -923,18 +924,18 @@ def test_pipeline_clears_denoise_step_on_all_dispatcher_variants() -> None:
+-    observed_prepare_steps: list[tuple[str, tuple[int, int] | None]] = []
+-    observed_forward_steps: list[tuple[str, tuple[int, int] | None]] = []
+diff -- tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_minimax_h3_v2_fusion.py
+@@ -3,6 +3,7 @@
+```
+
+### PR #24441 - [None][perf] MiniMax-H3: add Blackwell SM100/SM103 CuTe-DSL 2-CTA DiT attention
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24441
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/README.md`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/attention_adapters/cute_fmha.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/ulysses_peer_write_attention.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/dit_attn_cute.py`, `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/ops/dit_attn_cute.py` 等 12 个文件；关联提交 `1e640a7f2273`
+- 自动提取（不是人工审计）: GitHub files API，15 个文件，+3714/-53，可读补丁 4060 行。
+
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/dit_attn_cute.py` added +1815/-0 (1815 lines); hunks: -0,0 +1,1815; symbols: DitAttnWorkspaceProvider, get_workspace, tmem_after_wait, tmem_before_arrive
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/ops/test_dit_attn_cute.py` added +885/-0 (885 lines); hunks: -0,0 +1,885; symbols: _float64_reference_and_elem_scale, _assert_bf16_rounding_bounds, _expected_certified, _expected_retry_flags
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/ops/dit_attn_cute.py` added +405/-0 (405 lines); hunks: -0,0 +1,405; symbols: _resolve_device, _cluster_slots, _tensor_byte_span, _is_shd_head_slice
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/attention_adapters/cute_fmha.py` modified +266/-11 (277 lines); hunks: -1,18 +1,24; -60,10 +66,53 @@ def run_cute_fmha(; symbols: run_cute_fmha, _sdpa_prefix_output, _validate_valid_seq_len, _log_dit_attn_active
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_minimax_h3_transformer.py` modified +113/-1 (114 lines); hunks: -180,6 +180,116 @@ def capture_runtime(inner: object, **kwargs: object) -> ob...; -1385,7 +1495,9 @@ def _attention_config(backend: str) -> AttentionConfig:; symbols: capture_runtime, test_pipeline_dense_cutedsl_ulysses_reaches_h3_dit_attn_cute, _PassthroughUlysses, __init__
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/components/ulysses_peer_write_attention.py` modified +45/-21 (66 lines); hunks: -8,14 +8,14; -27,13 +27,13; symbols: _supports_peer_write, _inputs_decline, _peer_write_decline, _peer_write_attend_ce_output
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_ulysses_peer_write_ce.py` modified +46/-10 (56 lines); hunks: -26,16 +26,15; -54,6 +53,7; symbols: wrap
+- `tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/components/test_ulysses_peer_write_multi_gpu.py` modified +34/-0 (34 lines); hunks: -27,6 +27,9; -544,6 +547,37 @@ def call(forward, kwargs):; symbols: call
+
+```diff
+diff -- tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/kernels/dit_attn_cute.py
+@@ -0,0 +1,1815 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""Blackwell SM100/SM103 CuTe-DSL 2-CTA BF16 dense self-attention kernel for MiniMax-H3.
++Implements non-causal BF16 ``head_dim=128`` attention using 2-CTA ``tcgen05`` cluster MMA
++with FP32 score and output accumulation. When polynomial ``exp2`` is enabled (SM100
++default), Pass 1 certifies head norms and splits two of eight chunks onto cubic ``exp2``.
+diff -- tests/unittest/_torch/visual_gen/modeling_v2/models/minimax_h3/ops/test_dit_attn_cute.py
+@@ -0,0 +1,885 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++from __future__ import annotations
++import math
++from types import SimpleNamespace
++from unittest.mock import patch
+diff -- tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/ops/dit_attn_cute.py
+@@ -0,0 +1,405 @@
+```
+
+### PR #24568 - [None][chore] MiniMax-M3.1 MSA: Remove decode functionality no longer needed
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24568
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/msa/msa_decode.py`, `tests/unittest/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/test_dep_attention_planning.py`；关联提交 `beaf6ff06473`
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+88/-422，可读补丁 908 行。
+
+- `tensorrt_llm/_torch/modeling_v2/models/minimax_m3/msa/msa_decode.py` modified +0/-13 (13 lines); hunks: -182,19 +182,6 @@ def _run_sparse(; symbols: _run_sparse
+- `tests/unittest/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/test_dep_attention_planning.py` modified +11/-0 (11 lines); hunks: -192,3 +192,14 @@ def test_decode_entry_point_declines_a_misaligned_q_before_...; symbols: test_decode_entry_point_declines_a_misaligned_q_before_planning, test_decode_options_build_on_the_staged_package
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/minimax_m3/msa/msa_decode.py
+@@ -182,19 +182,6 @@ def _run_sparse(
+-        if nvfp4_args:
+-            from .kernels import msa_v1_decode
+-            # Opt-in MiniMax MSA-v1 Q8KV4 kernel; it declines any call outside
+-            # its contract, and the kernels below run instead.
+-            if msa_v1_decode.is_enabled() and msa_v1_decode.try_decode(
+-                *decode_args,
+diff -- tests/unittest/_torch/modeling_v2/models/minimax_m3/minimax_m3_1_flash_nvfp4__sm_103__dep/test_dep_attention_planning.py
+@@ -192,3 +192,14 @@ def test_decode_entry_point_declines_a_misaligned_q_before_planning(
++@pytest.mark.parametrize("world_size, fold", [(16, False), (32, True)])
++def test_decode_options_build_on_the_staged_package(world_size, fold):
++    """The DEP decode options construct on the staged msa_v1_q8kv4 package, with the 32-rank low-row fold."""
++    options = q8kv4_decode.decode_options(world_size)
++    assert (options.ctas_per_sm, options.balance_static, options.low_row_fold_legacy) == (
++        2,
+```
 
 ## 补漏结论
 

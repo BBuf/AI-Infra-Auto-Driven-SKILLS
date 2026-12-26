@@ -6,18 +6,15 @@
 | --- | --- |
 | `docs/recipes/nemotron-3-super.md` | 未匹配到收录的 PR |
 | `python/tokenspeed/runtime/configs/nemotron_h_config.py` | [#1918](https://github.com/lightseekorg/tokenspeed/pull/1918) |
-| `python/tokenspeed/runtime/configs/nemotron_omni_config.py` | [#2228](https://github.com/lightseekorg/tokenspeed/pull/2228), [#2234](https://github.com/lightseekorg/tokenspeed/pull/2234), [#2488](https://github.com/lightseekorg/tokenspeed/pull/2488) |
 | `python/tokenspeed/runtime/models/nemotron_h.py` | [#1918](https://github.com/lightseekorg/tokenspeed/pull/1918), [#1965](https://github.com/lightseekorg/tokenspeed/pull/1965), [#2177](https://github.com/lightseekorg/tokenspeed/pull/2177) |
 | `python/tokenspeed/runtime/models/nemotron_h_nextn.py` | [#1918](https://github.com/lightseekorg/tokenspeed/pull/1918), [#1965](https://github.com/lightseekorg/tokenspeed/pull/1965), [#2452](https://github.com/lightseekorg/tokenspeed/pull/2452) |
-| `python/tokenspeed/runtime/models/nemotron_omni.py` | [#2228](https://github.com/lightseekorg/tokenspeed/pull/2228), [#2234](https://github.com/lightseekorg/tokenspeed/pull/2234), [#2488](https://github.com/lightseekorg/tokenspeed/pull/2488) |
-| `test/runtime/models/test_nemotron_omni.py` | [#2228](https://github.com/lightseekorg/tokenspeed/pull/2228), [#2234](https://github.com/lightseekorg/tokenspeed/pull/2234), [#2488](https://github.com/lightseekorg/tokenspeed/pull/2488) |
 | `test/runtime/test_nemotron_h.py` | [#1918](https://github.com/lightseekorg/tokenspeed/pull/1918), [#1965](https://github.com/lightseekorg/tokenspeed/pull/1965), [#1968](https://github.com/lightseekorg/tokenspeed/pull/1968), [#2177](https://github.com/lightseekorg/tokenspeed/pull/2177), [#2452](https://github.com/lightseekorg/tokenspeed/pull/2452) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c)（2026-12-12）
-- git 追溯 PR 数: 8
-- 原文档显式引用补充 PR 数: 0
+- Git 时间线核对至 [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc)（2026-12-26）
+- git 追溯 PR 数: 5
+- 原文档显式引用补充 PR 数: 3
 - 当前文档总 PR 数: 8
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

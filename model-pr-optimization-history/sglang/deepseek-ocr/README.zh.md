@@ -5,9 +5,9 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `docs/cookbook/autoregressive/DeepSeek/DeepSeek-OCR.mdx` | 未匹配到收录的 PR |
-| `docs/src/snippets/autoregressive/deepseek-ocr-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/configs/deepseek-ai/deepseek-ocr.jsx` | 未匹配到收录的 PR |
 | `python/sglang/srt/configs/deepseek_ocr.py` | [#11891](https://github.com/sgl-project/sglang/pull/11891), [#12384](https://github.com/sgl-project/sglang/pull/12384), [#12415](https://github.com/sgl-project/sglang/pull/12415), [#12470](https://github.com/sgl-project/sglang/pull/12470), [#17897](https://github.com/sgl-project/sglang/pull/17897), [#25403](https://github.com/sgl-project/sglang/pull/25403), [#38996](https://github.com/sgl-project/sglang/pull/38996) |
-| `python/sglang/srt/models/deepseek_ocr.py` | [#11891](https://github.com/sgl-project/sglang/pull/11891), [#12555](https://github.com/sgl-project/sglang/pull/12555), [#17897](https://github.com/sgl-project/sglang/pull/17897), [#19732](https://github.com/sgl-project/sglang/pull/19732), [#33214](https://github.com/sgl-project/sglang/pull/33214), [#38996](https://github.com/sgl-project/sglang/pull/38996) |
+| `python/sglang/srt/models/deepseek_ocr.py` | [#11891](https://github.com/sgl-project/sglang/pull/11891), [#12555](https://github.com/sgl-project/sglang/pull/12555), [#17897](https://github.com/sgl-project/sglang/pull/17897), [#19732](https://github.com/sgl-project/sglang/pull/19732), [#33214](https://github.com/sgl-project/sglang/pull/33214), [#38996](https://github.com/sgl-project/sglang/pull/38996), [#56176](https://github.com/sgl-project/sglang/pull/56176), [#58844](https://github.com/sgl-project/sglang/pull/58844) |
 | `python/sglang/srt/multimodal/processors/deepseek_ocr.py` | [#11891](https://github.com/sgl-project/sglang/pull/11891), [#17897](https://github.com/sgl-project/sglang/pull/17897), [#38996](https://github.com/sgl-project/sglang/pull/38996) |
 | `test/registered/xpu/test_deepseek_ocr.py` | [#33214](https://github.com/sgl-project/sglang/pull/33214), [#38221](https://github.com/sgl-project/sglang/pull/38221) |
 | `test/registered/xpu/test_deepseek_ocr_2_olmbench.py` | 未匹配到收录的 PR |
@@ -15,10 +15,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 11
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 13
 - 原文档显式引用补充 PR 数: 23
-- 当前文档总 PR 数: 34
+- 当前文档总 PR 数: 36
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -60,6 +60,8 @@
 | 2026-09-07 | [#38221](https://github.com/sgl-project/sglang/pull/38221) | merged | test(xpu): pin --mem-fraction-static=0.7 for DeepSeek-OCR test | `test/registered/xpu/test_deepseek_ocr.py` |
 | 2026-09-17 | [#12619](https://github.com/sgl-project/sglang/pull/12619) | closed | [NPU] supports ds-ocr model on ascend | `python/sglang/srt/models/deepseek.py`, `python/sglang/srt/models/deepseek_ocr.py` |
 | 2026-09-20 | [#38996](https://github.com/sgl-project/sglang/pull/38996) | merged | [Model] Serve DeepSeek-OCR-2 with its official 768px local-crop geometry | `test/registered/unit/multimodal/test_deepseek_ocr_geometry.py`, `python/sglang/srt/configs/deepseek_ocr.py`, `python/sglang/srt/multimodal/processors/deepseek_ocr.py` |
+| 2026-12-18 | [#56176](https://github.com/sgl-project/sglang/pull/56176) | merged | [Perf] [NVIDIA] deepseek_ocr: Fuse the SAM global-block relative-position attention | `python/sglang/srt/models/deepseek_ocr.py` |
+| 2026-12-25 | [#58844](https://github.com/sgl-project/sglang/pull/58844) | merged | [Refactor] multimodal: Share vision and weight loading across DeepSeek-OCR and Unlimited-OCR | `python/sglang/srt/models/deepseek_ocr.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -805,13 +807,10 @@ diff -- python/sglang/srt/multimodal/processors/minicpm.py
 - 链接: https://github.com/sgl-project/sglang/pull/25589
 - 状态/时间: closed / 2026-05-22
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+12/-11，可读 patch 40 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/configs/deepseek_ocr.py` modified +5/-0 (5 lines); hunks: -454,6 +454,11 @@ def tokenize_with_images(; symbols: tokenize_with_images，涉及 `tokenize_with_images`；`python/sglang/benchmark/utils.py` modified +7/-11 (18 lines); hunks: -71,20 +71,16 @@ def get_processor(; symbols: get_processor, download_and_cache_hf_file，涉及 `get_processor, download_and_cache_hf_file`。
-- 代码 diff 细节:
-  - `python/sglang/srt/configs/deepseek_ocr.py` modified +5/-0 (5 lines); hunks: -454,6 +454,11 @@ def tokenize_with_images(; symbols: tokenize_with_images
-  - `python/sglang/benchmark/utils.py` modified +7/-11 (18 lines); hunks: -71,20 +71,16 @@ def get_processor(; symbols: get_processor, download_and_cache_hf_file
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+12/-11，可读补丁 40 行。
+
+- `python/sglang/srt/configs/deepseek_ocr.py` modified +5/-0 (5 lines); hunks: -454,6 +454,11 @@ def tokenize_with_images(; symbols: tokenize_with_images
+- `python/sglang/benchmark/utils.py` modified +7/-11 (18 lines); hunks: -71,20 +71,16 @@ def get_processor(; symbols: get_processor, download_and_cache_hf_file
 
 ```diff
 diff -- python/sglang/srt/configs/deepseek_ocr.py
@@ -829,10 +828,6 @@ diff -- python/sglang/benchmark/utils.py
 -        return get_processor(pretrained_model_name_or_path)
 +    from sglang.srt.utils.hf_transformers_utils import (
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/configs/deepseek_ocr.py` modified +5/-0; `python/sglang/benchmark/utils.py` modified +7/-11
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/configs/deepseek_ocr.py`, `python/sglang/benchmark/utils.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #25403 - [FIX][2/2] fix step3-vl/deepseek-ocr image processor error
 
@@ -1143,12 +1138,9 @@ diff -- test/registered/xpu/test_deepseek_ocr.py
 - 链接: https://github.com/sgl-project/sglang/pull/19722
 - 状态/时间: closed / 2026-08-11
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+14/-6，可读 patch 57 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/deepseek_ocr.py` modified +14/-6 (20 lines); hunks: -1509,18 +1509,26 @@ def _collect_mm_flag(; -1612,7 +1620,7 @@ def _pixel_values_to_embedding(; symbols: _collect_mm_flag, _encode_ocr2_features, _encode_ocr1_features, _pixel_values_to_embedding，涉及 `_collect_mm_flag, _encode_ocr2_features, _encode_ocr1_features`。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/deepseek_ocr.py` modified +14/-6 (20 lines); hunks: -1509,18 +1509,26 @@ def _collect_mm_flag(; -1612,7 +1620,7 @@ def _pixel_values_to_embedding(; symbols: _collect_mm_flag, _encode_ocr2_features, _encode_ocr1_features, _pixel_values_to_embedding
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+14/-6，可读补丁 57 行。
+
+- `python/sglang/srt/models/deepseek_ocr.py` modified +14/-6 (20 lines); hunks: -1509,18 +1509,26 @@ def _collect_mm_flag(; -1612,7 +1620,7 @@ def _pixel_values_to_embedding(; symbols: _collect_mm_flag, _encode_ocr2_features, _encode_ocr1_features, _pixel_values_to_embedding
 
 ```diff
 diff -- python/sglang/srt/models/deepseek_ocr.py
@@ -1160,10 +1152,6 @@ diff -- python/sglang/srt/models/deepseek_ocr.py
 +        sam_dtype = next(self.sam_model.parameters()).dtype
 +        vision_dtype = self.vision_model.dtype
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/deepseek_ocr.py` modified +14/-6
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/deepseek_ocr.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #38221 - test(xpu): pin --mem-fraction-static=0.7 for DeepSeek-OCR test
 
@@ -1193,13 +1181,10 @@ diff -- test/registered/xpu/test_deepseek_ocr.py
 - 链接: https://github.com/sgl-project/sglang/pull/12619
 - 状态/时间: closed / 2026-09-17
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+200/-60，可读 patch 389 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/deepseek.py` modified +142/-49 (191 lines); hunks: -23,11 +23,14; -36,19 +39,21; symbols: DeepseekMLP, __init__, get_moe_weights，涉及 `DeepseekMLP, __init__, get_moe_weights`；`python/sglang/srt/models/deepseek_ocr.py` modified +58/-11 (69 lines); hunks: -30,6 +30,7; -1770,6 +1771,13 @@ def load_weights(self, weights: Iterable[Tuple[str, torch...; symbols: load_weights，涉及 `load_weights`。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/deepseek.py` modified +142/-49 (191 lines); hunks: -23,11 +23,14; -36,19 +39,21; symbols: DeepseekMLP, __init__, get_moe_weights
-  - `python/sglang/srt/models/deepseek_ocr.py` modified +58/-11 (69 lines); hunks: -30,6 +30,7; -1770,6 +1771,13 @@ def load_weights(self, weights: Iterable[Tuple[str, torch...; symbols: load_weights
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+200/-60，可读补丁 389 行。
+
+- `python/sglang/srt/models/deepseek.py` modified +142/-49 (191 lines); hunks: -23,11 +23,14; -36,19 +39,21; symbols: DeepseekMLP, __init__, get_moe_weights
+- `python/sglang/srt/models/deepseek_ocr.py` modified +58/-11 (69 lines); hunks: -30,6 +30,7; -1770,6 +1771,13 @@ def load_weights(self, weights: Iterable[Tuple[str, torch...; symbols: load_weights
 
 ```diff
 diff -- python/sglang/srt/models/deepseek.py
@@ -1219,10 +1204,6 @@ diff -- python/sglang/srt/models/deepseek_ocr.py
 +            ckpt_down_proj_name="down_proj",
 +            ckpt_up_proj_name="up_proj",
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/deepseek.py` modified +142/-49; `python/sglang/srt/models/deepseek_ocr.py` modified +58/-11
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/deepseek.py`, `python/sglang/srt/models/deepseek_ocr.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #38996 - [Model] Serve DeepSeek-OCR-2 with its official 768px local-crop geometry
 
@@ -1264,6 +1245,46 @@ diff -- python/sglang/srt/multimodal/processors/deepseek_ocr.py
   - tests: `test/registered/unit/multimodal/test_deepseek_ocr_geometry.py` added +82/-0
   - runtime: `python/sglang/srt/configs/deepseek_ocr.py` modified +39/-5; `python/sglang/srt/multimodal/processors/deepseek_ocr.py` modified +15/-9; `python/sglang/srt/models/deepseek_ocr.py` modified +4/-10
 - 验证与风险: diff 自带测试面 `test/registered/unit/multimodal/test_deepseek_ocr_geometry.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #56176 - [Perf] [NVIDIA] deepseek_ocr: Fuse the SAM global-block relative-position attention
+
+- 链接: https://github.com/sgl-project/sglang/pull/56176
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/deepseek_ocr.py`；关联提交 `7cd5ccd2d596`
+- 自动提取（不是人工审计）: GitHub files API，6 个文件，+419/-2，可读补丁 484 行。
+
+- `python/sglang/srt/models/deepseek_ocr.py` modified +15/-1 (16 lines); hunks: -31,6 +31,10; -464,6 +468,7 @@ def __init__(; symbols: __init__, forward
+
+```diff
+diff -- python/sglang/srt/models/deepseek_ocr.py
+@@ -31,6 +31,10 @@
++from sglang.kernels.ops.attention.sam_rel_pos_attention import (
++    can_use_sam_rel_pos_attention,
++    sam_rel_pos_attention,
++)
+@@ -464,6 +468,7 @@ def __init__(
++        use_fused_rel_pos: bool = False,
+```
+
+### PR #58844 - [Refactor] multimodal: Share vision and weight loading across DeepSeek-OCR and Unlimited-OCR
+
+- 链接: https://github.com/sgl-project/sglang/pull/58844
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/deepseek_ocr.py`；关联提交 `fea781baba50`
+- 自动提取（不是人工审计）: GitHub files API，4 个文件，+263/-549，可读补丁 968 行。
+
+- `python/sglang/srt/models/deepseek_ocr.py` modified +196/-247 (443 lines); hunks: -17,7 +17,7; -1467,38 +1467,33 @@ def _fused_moe_text_config(hf_config):; symbols: _fused_moe_text_config, DeepseekOCRForCausalLM, shared_experts_fusion_disable_reason, BaseOCRForCausalLM
+
+```diff
+diff -- python/sglang/srt/models/deepseek_ocr.py
+@@ -17,7 +17,7 @@
+-"""Inference-only Apertus model compatible with HuggingFace weights."""
++"""DeepSeek-OCR and shared vision components for Unlimited-OCR."""
+@@ -1467,38 +1467,33 @@ def _fused_moe_text_config(hf_config):
+-class DeepseekOCRForCausalLM(nn.Module):
+-    @staticmethod
+-    def shared_experts_fusion_disable_reason(hf_config, quant_config):
+```
 
 ## 补漏结论
 

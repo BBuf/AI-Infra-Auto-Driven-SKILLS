@@ -4,17 +4,17 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `recipes/models/internlm/Intern-S2-397B.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `recipes/models/internlm/Intern-S2-Preview.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `vllm/model_executor/models/interns2_mobius.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66827](https://github.com/vllm-project/vllm/pull/66827), [#70784](https://github.com/vllm-project/vllm/pull/70784) |
-| `vllm/model_executor/models/interns2_preview.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `recipes/models/internlm/Intern-S2-397B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
+| `recipes/models/internlm/Intern-S2-Preview.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
+| `vllm/model_executor/models/interns2_mobius.py` | [#50685](https://github.com/vllm-project/vllm/pull/50685), [#51149](https://github.com/vllm-project/vllm/pull/51149), [#51289](https://github.com/vllm-project/vllm/pull/51289), [#51838](https://github.com/vllm-project/vllm/pull/51838), [#52147](https://github.com/vllm-project/vllm/pull/52147), [#54079](https://github.com/vllm-project/vllm/pull/54079), [#58234](https://github.com/vllm-project/vllm/pull/58234), [#58997](https://github.com/vllm-project/vllm/pull/58997), [#66827](https://github.com/vllm-project/vllm/pull/66827), [#70784](https://github.com/vllm-project/vllm/pull/70784), [#77097](https://github.com/vllm-project/vllm/pull/77097) |
+| `vllm/model_executor/models/interns2_preview.py` | [#42705](https://github.com/vllm-project/vllm/pull/42705), [#53106](https://github.com/vllm-project/vllm/pull/53106) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 4
-- Extra PRs preserved from existing docs: 11
-- Total PRs in this document: 15
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 15
+- Extra PRs preserved from existing docs: 1
+- Total PRs in this document: 16
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -37,6 +37,7 @@
 | 2026-11-11 | [#66827](https://github.com/vllm-project/vllm/pull/66827) | merged | [Transformers backend] Serve Qwen2-MoE with the Transformers modeling backend | `vllm/model_executor/models/interns2_mobius.py` |
 | 2026-11-12 | [#67071](https://github.com/vllm-project/vllm/pull/67071) | merged | [Doc][Tests] Stop setting `gpu_memory_utilization` in most extensible KV cache cases | `recipes/models/internlm/Intern-S2-397B.yaml`, `recipes/models/internlm/Intern-S2-Preview.yaml`, `vllm/entrypoints/llm.py` |
 | 2026-12-01 | [#70784](https://github.com/vllm-project/vllm/pull/70784) | merged | [Bugfix][Model] Initialize video pruning state for Qwen3.5 | `vllm/model_executor/models/interns2_mobius.py` |
+| 2026-12-24 | [#77097](https://github.com/vllm-project/vllm/pull/77097) | merged | [Model] Pass embed_tokens prefix to VocabParallelEmbedding across models and MTP heads | `vllm/model_executor/models/interns2_mobius.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -475,6 +476,21 @@ diff -- vllm/model_executor/models/interns2_mobius.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/interns2_mobius.py` modified +1/-4
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/interns2_mobius.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #77097 - [Model] Pass embed_tokens prefix to VocabParallelEmbedding across models and MTP heads
+
+- Link: https://github.com/vllm-project/vllm/pull/77097
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/interns2_mobius.py`; associated commits `bec78a7df777`
+- Generated inventory (not a manual audit): GitHub files API, 22 files, +26/-2, 182 patch lines available.
+
+- `vllm/model_executor/models/interns2_mobius.py` modified +1/-0 (1 lines); hunks: -303,6 +303,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
+
+```diff
+diff -- vllm/model_executor/models/interns2_mobius.py
+@@ -303,6 +303,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "") -> None:
++            prefix=maybe_prefix(prefix, "embed_tokens"),
+```
 
 ## Gap-Closure Notes
 

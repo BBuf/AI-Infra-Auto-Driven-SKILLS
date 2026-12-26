@@ -5,43 +5,44 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `recipes/models/openbmb/MiniCPM-OCR-1.0.yaml` | [#68078](https://github.com/vllm-project/vllm/pull/68078) |
-| `recipes/models/openbmb/MiniCPM-V-4.6.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `recipes/models/openbmb/MiniCPM-V-4.6.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302) |
 | `recipes/models/openbmb/MiniCPM5-15B-A2.5B.yaml` | [#70990](https://github.com/vllm-project/vllm/pull/70990), [#72706](https://github.com/vllm-project/vllm/pull/72706) |
-| `recipes/models/openbmb/MiniCPM5-1B.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `recipes/models/openbmb/MiniCPM5-2B.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/lora/test_minicpmv_tp.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#68884](https://github.com/vllm-project/vllm/pull/68884) |
-| `tests/model_executor/test_minicpmv.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67673](https://github.com/vllm-project/vllm/pull/67673) |
-| `tests/model_executor/test_minicpmv4_7.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#71257](https://github.com/vllm-project/vllm/pull/71257) |
-| `tests/models/multimodal/processing/test_minicpm_ocr.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
-| `tests/models/multimodal/processing/test_minicpmv.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#68096](https://github.com/vllm-project/vllm/pull/68096), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
-| `tests/parser/engine/test_minicpmv_reasoning.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/tool_parsers/test_minicpm5xml_tool_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#69128](https://github.com/vllm-project/vllm/pull/69128) |
-| `vllm/model_executor/models/minicpm.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/model_executor/models/minicpm3.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/model_executor/models/minicpm_eagle.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66063](https://github.com/vllm-project/vllm/pull/66063) |
-| `vllm/model_executor/models/minicpm_ocr.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
-| `vllm/model_executor/models/minicpmo.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66608](https://github.com/vllm-project/vllm/pull/66608), [#68010](https://github.com/vllm-project/vllm/pull/68010), [#72092](https://github.com/vllm-project/vllm/pull/72092) |
-| `vllm/model_executor/models/minicpmv.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66608](https://github.com/vllm-project/vllm/pull/66608), [#66821](https://github.com/vllm-project/vllm/pull/66821), [#68096](https://github.com/vllm-project/vllm/pull/68096), [#68623](https://github.com/vllm-project/vllm/pull/68623), [#69098](https://github.com/vllm-project/vllm/pull/69098), [#69136](https://github.com/vllm-project/vllm/pull/69136), [#72092](https://github.com/vllm-project/vllm/pull/72092) |
-| `vllm/model_executor/models/minicpmv4_6.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#68623](https://github.com/vllm-project/vllm/pull/68623), [#68793](https://github.com/vllm-project/vllm/pull/68793), [#69136](https://github.com/vllm-project/vllm/pull/69136), [#71257](https://github.com/vllm-project/vllm/pull/71257) |
-| `vllm/model_executor/models/minicpmv4_7.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `recipes/models/openbmb/MiniCPM5-1B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302) |
+| `recipes/models/openbmb/MiniCPM5-2B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302) |
+| `tests/lora/test_minicpmv_tp.py` | [#7199](https://github.com/vllm-project/vllm/pull/7199), [#9057](https://github.com/vllm-project/vllm/pull/9057), [#11234](https://github.com/vllm-project/vllm/pull/11234), [#12628](https://github.com/vllm-project/vllm/pull/12628), [#13971](https://github.com/vllm-project/vllm/pull/13971), [#14810](https://github.com/vllm-project/vllm/pull/14810), [#15867](https://github.com/vllm-project/vllm/pull/15867), [#15920](https://github.com/vllm-project/vllm/pull/15920), [#16624](https://github.com/vllm-project/vllm/pull/16624), [#19100](https://github.com/vllm-project/vllm/pull/19100), [#26247](https://github.com/vllm-project/vllm/pull/26247), [#26752](https://github.com/vllm-project/vllm/pull/26752), ... (17 total) |
+| `tests/model_executor/test_minicpmv.py` | [#54633](https://github.com/vllm-project/vllm/pull/54633), [#55485](https://github.com/vllm-project/vllm/pull/55485), [#58674](https://github.com/vllm-project/vllm/pull/58674), [#67673](https://github.com/vllm-project/vllm/pull/67673) |
+| `tests/model_executor/test_minicpmv4_7.py` | [#58674](https://github.com/vllm-project/vllm/pull/58674), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#71257](https://github.com/vllm-project/vllm/pull/71257), [#75585](https://github.com/vllm-project/vllm/pull/75585) |
+| `tests/models/multimodal/generation_ppl_test/test_minicpmv.py` | [#75585](https://github.com/vllm-project/vllm/pull/75585) |
+| `tests/models/multimodal/processing/test_minicpm_ocr.py` | [#63095](https://github.com/vllm-project/vllm/pull/63095), [#64105](https://github.com/vllm-project/vllm/pull/64105), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
+| `tests/models/multimodal/processing/test_minicpmv.py` | [#48413](https://github.com/vllm-project/vllm/pull/48413), [#54501](https://github.com/vllm-project/vllm/pull/54501), [#64342](https://github.com/vllm-project/vllm/pull/64342), [#68096](https://github.com/vllm-project/vllm/pull/68096), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
+| `tests/parser/engine/test_minicpmv_reasoning.py` | [#58674](https://github.com/vllm-project/vllm/pull/58674), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `tests/tool_parsers/test_minicpm5xml_tool_parser.py` | [#43175](https://github.com/vllm-project/vllm/pull/43175), [#48846](https://github.com/vllm-project/vllm/pull/48846), [#54492](https://github.com/vllm-project/vllm/pull/54492), [#62142](https://github.com/vllm-project/vllm/pull/62142), [#62622](https://github.com/vllm-project/vllm/pull/62622), [#64518](https://github.com/vllm-project/vllm/pull/64518), [#69128](https://github.com/vllm-project/vllm/pull/69128) |
+| `vllm/model_executor/models/minicpm.py` | [#3893](https://github.com/vllm-project/vllm/pull/3893), [#3950](https://github.com/vllm-project/vllm/pull/3950), [#4087](https://github.com/vllm-project/vllm/pull/4087), [#4097](https://github.com/vllm-project/vllm/pull/4097), [#4373](https://github.com/vllm-project/vllm/pull/4373), [#4412](https://github.com/vllm-project/vllm/pull/4412), [#4442](https://github.com/vllm-project/vllm/pull/4442), [#4751](https://github.com/vllm-project/vllm/pull/4751), [#4893](https://github.com/vllm-project/vllm/pull/4893), [#5018](https://github.com/vllm-project/vllm/pull/5018), [#5896](https://github.com/vllm-project/vllm/pull/5896), [#6758](https://github.com/vllm-project/vllm/pull/6758), ... (66 total) |
+| `vllm/model_executor/models/minicpm3.py` | [#7168](https://github.com/vllm-project/vllm/pull/7168), [#8297](https://github.com/vllm-project/vllm/pull/8297), [#8464](https://github.com/vllm-project/vllm/pull/8464), [#9286](https://github.com/vllm-project/vllm/pull/9286), [#10205](https://github.com/vllm-project/vllm/pull/10205), [#10558](https://github.com/vllm-project/vllm/pull/10558), [#10682](https://github.com/vllm-project/vllm/pull/10682), [#10751](https://github.com/vllm-project/vllm/pull/10751), [#11924](https://github.com/vllm-project/vllm/pull/11924), [#12628](https://github.com/vllm-project/vllm/pull/12628), [#13166](https://github.com/vllm-project/vllm/pull/13166), [#13555](https://github.com/vllm-project/vllm/pull/13555), ... (23 total) |
+| `vllm/model_executor/models/minicpm_eagle.py` | [#18943](https://github.com/vllm-project/vllm/pull/18943), [#19100](https://github.com/vllm-project/vllm/pull/19100), [#24862](https://github.com/vllm-project/vllm/pull/24862), [#25345](https://github.com/vllm-project/vllm/pull/25345), [#26247](https://github.com/vllm-project/vllm/pull/26247), [#26633](https://github.com/vllm-project/vllm/pull/26633), [#27583](https://github.com/vllm-project/vllm/pull/27583), [#28382](https://github.com/vllm-project/vllm/pull/28382), [#28542](https://github.com/vllm-project/vllm/pull/28542), [#28549](https://github.com/vllm-project/vllm/pull/28549), [#29611](https://github.com/vllm-project/vllm/pull/29611), [#31669](https://github.com/vllm-project/vllm/pull/31669), ... (17 total) |
+| `vllm/model_executor/models/minicpm_ocr.py` | [#63095](https://github.com/vllm-project/vllm/pull/63095), [#64105](https://github.com/vllm-project/vllm/pull/64105), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
+| `vllm/model_executor/models/minicpmo.py` | [#12069](https://github.com/vllm-project/vllm/pull/12069), [#12553](https://github.com/vllm-project/vllm/pull/12553), [#12628](https://github.com/vllm-project/vllm/pull/12628), [#13215](https://github.com/vllm-project/vllm/pull/13215), [#13380](https://github.com/vllm-project/vllm/pull/13380), [#13555](https://github.com/vllm-project/vllm/pull/13555), [#13964](https://github.com/vllm-project/vllm/pull/13964), [#13968](https://github.com/vllm-project/vllm/pull/13968), [#14417](https://github.com/vllm-project/vllm/pull/14417), [#14806](https://github.com/vllm-project/vllm/pull/14806), [#15337](https://github.com/vllm-project/vllm/pull/15337), [#15487](https://github.com/vllm-project/vllm/pull/15487), ... (60 total) |
+| `vllm/model_executor/models/minicpmv.py` | [#4087](https://github.com/vllm-project/vllm/pull/4087), [#5724](https://github.com/vllm-project/vllm/pull/5724), [#6939](https://github.com/vllm-project/vllm/pull/6939), [#7020](https://github.com/vllm-project/vllm/pull/7020), [#7109](https://github.com/vllm-project/vllm/pull/7109), [#7122](https://github.com/vllm-project/vllm/pull/7122), [#7126](https://github.com/vllm-project/vllm/pull/7126), [#7168](https://github.com/vllm-project/vllm/pull/7168), [#7199](https://github.com/vllm-project/vllm/pull/7199), [#7273](https://github.com/vllm-project/vllm/pull/7273), [#7410](https://github.com/vllm-project/vllm/pull/7410), [#7417](https://github.com/vllm-project/vllm/pull/7417), ... (157 total) |
+| `vllm/model_executor/models/minicpmv4_6.py` | [#41254](https://github.com/vllm-project/vllm/pull/41254), [#41359](https://github.com/vllm-project/vllm/pull/41359), [#43213](https://github.com/vllm-project/vllm/pull/43213), [#44509](https://github.com/vllm-project/vllm/pull/44509), [#44980](https://github.com/vllm-project/vllm/pull/44980), [#45244](https://github.com/vllm-project/vllm/pull/45244), [#45918](https://github.com/vllm-project/vllm/pull/45918), [#46740](https://github.com/vllm-project/vllm/pull/46740), [#47058](https://github.com/vllm-project/vllm/pull/47058), [#49193](https://github.com/vllm-project/vllm/pull/49193), [#49417](https://github.com/vllm-project/vllm/pull/49417), [#52136](https://github.com/vllm-project/vllm/pull/52136), ... (29 total) |
+| `vllm/model_executor/models/minicpmv4_7.py` | [#58674](https://github.com/vllm-project/vllm/pull/58674), [#62702](https://github.com/vllm-project/vllm/pull/62702), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
 | `vllm/models/minicpm5_moe/__init__.py` | [#69127](https://github.com/vllm-project/vllm/pull/69127) |
 | `vllm/models/minicpm5_moe/nvidia/__init__.py` | [#69127](https://github.com/vllm-project/vllm/pull/69127) |
 | `vllm/models/minicpm5_moe/nvidia/attention.py` | [#69127](https://github.com/vllm-project/vllm/pull/69127) |
 | `vllm/models/minicpm5_moe/nvidia/model.py` | [#69127](https://github.com/vllm-project/vllm/pull/69127), [#71719](https://github.com/vllm-project/vllm/pull/71719) |
-| `vllm/parser/minicpmv.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/reasoning/minicpmv_reasoning_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/tool_parsers/minicpm5xml_tool_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#69128](https://github.com/vllm-project/vllm/pull/69128) |
-| `vllm/transformers_utils/chat_templates/template_minicpmv45.jinja` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/parser/minicpmv.py` | [#58674](https://github.com/vllm-project/vllm/pull/58674), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/reasoning/minicpmv_reasoning_parser.py` | [#58674](https://github.com/vllm-project/vllm/pull/58674) |
+| `vllm/tool_parsers/minicpm5xml_tool_parser.py` | [#43175](https://github.com/vllm-project/vllm/pull/43175), [#44346](https://github.com/vllm-project/vllm/pull/44346), [#48846](https://github.com/vllm-project/vllm/pull/48846), [#54492](https://github.com/vllm-project/vllm/pull/54492), [#60522](https://github.com/vllm-project/vllm/pull/60522), [#64518](https://github.com/vllm-project/vllm/pull/64518), [#69128](https://github.com/vllm-project/vllm/pull/69128) |
+| `vllm/transformers_utils/chat_templates/template_minicpmv45.jinja` | [#23586](https://github.com/vllm-project/vllm/pull/23586), [#27752](https://github.com/vllm-project/vllm/pull/27752) |
 | `vllm/transformers_utils/configs/minicpm5_moe.py` | [#69127](https://github.com/vllm-project/vllm/pull/69127) |
-| `vllm/transformers_utils/processors/minicpmo.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/transformers_utils/processors/minicpmv.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `vllm/transformers_utils/processors/minicpmo.py` | [#41359](https://github.com/vllm-project/vllm/pull/41359), [#44282](https://github.com/vllm-project/vllm/pull/44282), [#44980](https://github.com/vllm-project/vllm/pull/44980), [#49745](https://github.com/vllm-project/vllm/pull/49745), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#58002](https://github.com/vllm-project/vllm/pull/58002), [#64528](https://github.com/vllm-project/vllm/pull/64528) |
+| `vllm/transformers_utils/processors/minicpmv.py` | [#41359](https://github.com/vllm-project/vllm/pull/41359), [#44282](https://github.com/vllm-project/vllm/pull/44282), [#44609](https://github.com/vllm-project/vllm/pull/44609), [#44980](https://github.com/vllm-project/vllm/pull/44980), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 20
-- Extra PRs preserved from existing docs: 245
-- Total PRs in this document: 265
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 266
+- Extra PRs preserved from existing docs: 1
+- Total PRs in this document: 267
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -314,6 +315,8 @@
 | 2026-12-06 | [#72092](https://github.com/vllm-project/vllm/pull/72092) | merged | [Refactor][Models] Remove dead code from modeling files | `vllm/model_executor/models/minicpmo.py`, `vllm/model_executor/models/minicpmv.py` |
 | 2026-12-08 | [#72706](https://github.com/vllm-project/vllm/pull/72706) | merged | [MISC] Enable nightly Docker and registry tests for MiniCPM5-15B-A2.5B | `recipes/models/openbmb/MiniCPM5-15B-A2.5B.yaml` |
 | 2026-12-12 | [#71719](https://github.com/vllm-project/vllm/pull/71719) | merged | [Bugfix][Spec Decode][PP] Keep the target input embedding on the last PP stage for drafters | `vllm/models/minicpm5_moe/nvidia/model.py`, `vllm/models/qwen3_5/amd/model.py`, `vllm/models/qwen3_5/nvidia/model.py` |
+| 2026-12-17 | [#70270](https://github.com/vllm-project/vllm/pull/70270) | merged | [Bugfix][Multimodal] Reject text fallback matches that change special tokens | `vllm/model_executor/models/minicpmv.py` |
+| 2026-12-20 | [#75585](https://github.com/vllm-project/vllm/pull/75585) | merged | [MM] Support mm_device_do_normalize for MiniCPM-V 4.6, 4.7 and MiniCPM-OCR | `vllm/model_executor/models/minicpmv4_6.py`, `tests/models/multimodal/generation_ppl_test/test_minicpmv.py`, `tests/model_executor/test_minicpmv4_7.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -8433,6 +8436,57 @@ diff -- vllm/models/qwen3_5/nvidia/model.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/models/minicpm5_moe/nvidia/model.py` modified +2/-5; `vllm/models/qwen3_5/amd/model.py` modified +2/-5; `vllm/models/qwen3_5/nvidia/model.py` modified +2/-5; `vllm/models/mistral/mistral_large4/nvidia/model.py` modified +1/-3; `vllm/models/deepseek_v4/nvidia/model.py` modified +1/-2; `vllm/models/kimi_k3/nvidia/model.py` modified +1/-2
 - Risk and verification: Runtime changes concentrate in `vllm/models/minicpm5_moe/nvidia/model.py`, `vllm/models/qwen3_5/amd/model.py`, `vllm/models/qwen3_5/nvidia/model.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #70270 - [Bugfix][Multimodal] Reject text fallback matches that change special tokens
+
+- Link: https://github.com/vllm-project/vllm/pull/70270
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/minicpmv.py`; associated commits `778527c5c04e`
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +516/-43, 683 patch lines available.
+
+- `vllm/model_executor/models/minicpmv.py` modified +1/-4 (5 lines); hunks: -1016,17 +1016,14 @@ def _apply_prompt_updates(; symbols: _apply_prompt_updates
+
+```diff
+diff -- vllm/model_executor/models/minicpmv.py
+@@ -1016,17 +1016,14 @@ def _apply_prompt_updates(
+-        # performing the updates on the decoded text, then encoding the
+-        # result back. The segments are encoded separately to avoid BPE
+-        # merges across segment boundaries.
++        # performing the updates on the decoded text.
+-                encode_segments_separately=True,
+```
+
+### PR #75585 - [MM] Support mm_device_do_normalize for MiniCPM-V 4.6, 4.7 and MiniCPM-OCR
+
+- Link: https://github.com/vllm-project/vllm/pull/75585
+- Status/date: merged / 2026-12-20
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/model_executor/test_minicpmv4_7.py`, `tests/models/multimodal/generation_ppl_test/test_minicpmv.py`, `vllm/model_executor/models/minicpmv4_6.py`; associated commits `4e761c0cd480`
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +72/-9, 167 patch lines available.
+
+- `vllm/model_executor/models/minicpmv4_6.py` modified +35/-6 (41 lines); hunks: -19,6 +19,7; -83,11 +84,11; symbols: _minicpmv4_6_field_config, process_videos, process_mm_inputs, _get_prompt_updates
+- `tests/models/multimodal/generation_ppl_test/test_minicpmv.py` added +30/-0 (30 lines); hunks: -0,0 +1,30; symbols: test_ppl
+- `tests/model_executor/test_minicpmv4_7.py` modified +4/-3 (7 lines); hunks: -19,13 +19,14 @@ def test_canvas_mrope_sizes_survive_prefix_cache_stripping():; symbols: test_canvas_mrope_sizes_survive_prefix_cache_stripping
+
+```diff
+diff -- vllm/model_executor/models/minicpmv4_6.py
+@@ -19,6 +19,7 @@
++from vllm.model_executor.layers.fusion.mm_input_norm import build_mm_input_norm
+@@ -83,11 +84,11 @@
+-        tgt_sizes=MultiModalFieldConfig.batched("image"),
++        tgt_sizes=MultiModalFieldConfig.batched("image", keep_on_cpu=True),
+-        video_tgt_sizes=MultiModalFieldConfig.batched("video"),
++        video_tgt_sizes=MultiModalFieldConfig.batched("video", keep_on_cpu=True),
+diff -- tests/models/multimodal/generation_ppl_test/test_minicpmv.py
+@@ -0,0 +1,30 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++import pytest
++from tests.models.utils import GenerateModelInfo
++from .ppl_utils import vqa_ppl_test
++MODELS = [
+diff -- tests/model_executor/test_minicpmv4_7.py
+@@ -19,13 +19,14 @@ def test_canvas_mrope_sizes_survive_prefix_cache_stripping():
+```
 
 ## Gap-Closure Notes
 

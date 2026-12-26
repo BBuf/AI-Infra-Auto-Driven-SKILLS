@@ -5,7 +5,7 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx` | [#56374](https://github.com/sgl-project/sglang/pull/56374) |
-| `docs/src/snippets/autoregressive/llada-21-deployment.jsx` | [#56374](https://github.com/sgl-project/sglang/pull/56374) |
+| `docs/src/snippets/configs/inclusionAI/llada-21.jsx` | no retained PR matched this path |
 | `python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py` | [#51069](https://github.com/sgl-project/sglang/pull/51069) |
 | `python/sglang/srt/layers/attention/llada2_cfg_flashinfer_backend.py` | no retained PR matched this path |
 | `python/sglang/srt/models/llada2.py` | [#18485](https://github.com/sgl-project/sglang/pull/18485), [#27127](https://github.com/sgl-project/sglang/pull/27127), [#31768](https://github.com/sgl-project/sglang/pull/31768), [#31772](https://github.com/sgl-project/sglang/pull/31772), [#43654](https://github.com/sgl-project/sglang/pull/43654) |
@@ -15,7 +15,7 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
 - Git-traced PRs: 9
 - Extra PRs preserved from existing docs: 34
 - Total PRs in this document: 43

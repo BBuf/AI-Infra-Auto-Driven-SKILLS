@@ -4,78 +4,78 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `examples/pooling/embed/template/nemotron_embed_vl.jinja` | no retained PR matched this path |
+| `examples/pooling/embed/template/nemotron_embed_vl.jinja` | [#35297](https://github.com/vllm-project/vllm/pull/35297) |
 | `examples/pooling/score/template/nemotron-rerank.jinja` | no retained PR matched this path |
-| `examples/pooling/score/template/nemotron-vl-rerank.jinja` | no retained PR matched this path |
+| `examples/pooling/score/template/nemotron-vl-rerank.jinja` | [#35735](https://github.com/vllm-project/vllm/pull/35735) |
 | `recipes/models/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16.yaml` | [#68901](https://github.com/vllm-project/vllm/pull/68901) |
 | `recipes/models/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16.yaml` | [#68901](https://github.com/vllm-project/vllm/pull/68901) |
 | `recipes/models/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16.yaml` | no retained PR matched this path |
 | `recipes/models/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16.yaml` | no retained PR matched this path |
 | `recipes/models/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16.yaml` | no retained PR matched this path |
-| `recipes/models/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4.yaml` | no retained PR matched this path |
+| `recipes/models/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4.yaml` | [#62451](https://github.com/vllm-project/vllm/pull/62451) |
 | `recipes/models/nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL-BF16.yaml` | no retained PR matched this path |
 | `recipes/models/nvidia/NVIDIA-Nemotron-Nano-9B-v2.yaml` | no retained PR matched this path |
 | `recipes/models/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16.yaml` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-BF16.yaml` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-BF16_MI355.yaml` | no retained PR matched this path |
+| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-BF16.yaml` | [#36803](https://github.com/vllm-project/vllm/pull/36803) |
+| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-BF16_MI355.yaml` | [#61955](https://github.com/vllm-project/vllm/pull/61955) |
 | `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-FP8-ReplaySSM-align-MI355.yaml` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-FP8.yaml` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-FP8_MI355.yaml` | no retained PR matched this path |
+| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-FP8.yaml` | [#36803](https://github.com/vllm-project/vllm/pull/36803) |
+| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-FP8_MI355.yaml` | [#61955](https://github.com/vllm-project/vllm/pull/61955) |
 | `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-NVFP4-MI355.yaml` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-NVFP4-ReplaySSM-align.yaml` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-NVFP4-dgx-spark.yaml` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-NVFP4-per-token.yaml` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-NVFP4.yaml` | no retained PR matched this path |
+| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-NVFP4.yaml` | [#36803](https://github.com/vllm-project/vllm/pull/36803) |
 | `tests/evals/gsm8k/configs/humming/NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4-humming.yaml` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/models-h200-nemotron-3-super.txt` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/models-mi355-nemotron-3-super.txt` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/moe-refactor/Nemotron-Nano-30B-Fp8-ModelOpt-fi-trtllm.yaml` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/moe-refactor/Nemotron-Nano-30B-NvFp4-ModelOpt-fi-cutlass.yaml` | no retained PR matched this path |
+| `tests/evals/gsm8k/configs/moe-refactor/Nemotron-Nano-30B-Fp8-ModelOpt-fi-trtllm.yaml` | [#34725](https://github.com/vllm-project/vllm/pull/34725) |
+| `tests/evals/gsm8k/configs/moe-refactor/Nemotron-Nano-30B-NvFp4-ModelOpt-fi-cutlass.yaml` | [#34725](https://github.com/vllm-project/vllm/pull/34725) |
 | `tests/evals/gsm8k/configs/moe-refactor/Nemotron-Nano-30B-NvFp4-ModelOpt-vllm-cutlass.yaml` | no retained PR matched this path |
 | `tests/model_executor/test_nemotron_h_quantization.py` | [#72757](https://github.com/vllm-project/vllm/pull/72757) |
 | `tests/models/language/generation/test_nemotron_dllm.py` | [#58387](https://github.com/vllm-project/vllm/pull/58387), [#68376](https://github.com/vllm-project/vllm/pull/68376), [#69143](https://github.com/vllm-project/vllm/pull/69143) |
 | `tests/models/language/pooling_mteb_test/test_nemotron.py` | no retained PR matched this path |
-| `tests/models/multimodal/generation/test_nemotron_parse.py` | no retained PR matched this path |
-| `tests/models/multimodal/generation/test_nemotron_parse_35.py` | no retained PR matched this path |
-| `tests/models/multimodal/generation/test_nemotron_parse_35_mtp.py` | no retained PR matched this path |
-| `tests/models/multimodal/pooling/test_llama_nemotron_vl.py` | no retained PR matched this path |
-| `tests/models/multimodal/processing/test_nemotron3_5_transcribe.py` | no retained PR matched this path |
-| `tests/models/multimodal/processing/test_nemotron_parse.py` | no retained PR matched this path |
-| `tests/models/multimodal/processing/test_nemotron_parse_35.py` | no retained PR matched this path |
-| `tests/models/multimodal/processing/test_nemotron_vl.py` | [#73407](https://github.com/vllm-project/vllm/pull/73407) |
-| `tests/models/multimodal/test_nano_nemotron_vl.py` | [#65941](https://github.com/vllm-project/vllm/pull/65941), [#68776](https://github.com/vllm-project/vllm/pull/68776), [#68808](https://github.com/vllm-project/vllm/pull/68808), [#71870](https://github.com/vllm-project/vllm/pull/71870), [#72008](https://github.com/vllm-project/vllm/pull/72008) |
+| `tests/models/multimodal/generation/test_nemotron_parse.py` | [#30864](https://github.com/vllm-project/vllm/pull/30864), [#37407](https://github.com/vllm-project/vllm/pull/37407), [#42498](https://github.com/vllm-project/vllm/pull/42498), [#53020](https://github.com/vllm-project/vllm/pull/53020), [#59805](https://github.com/vllm-project/vllm/pull/59805), [#60272](https://github.com/vllm-project/vllm/pull/60272), [#61651](https://github.com/vllm-project/vllm/pull/61651) |
+| `tests/models/multimodal/generation/test_nemotron_parse_35.py` | [#61651](https://github.com/vllm-project/vllm/pull/61651) |
+| `tests/models/multimodal/generation/test_nemotron_parse_35_mtp.py` | [#61651](https://github.com/vllm-project/vllm/pull/61651) |
+| `tests/models/multimodal/pooling/test_llama_nemotron_vl.py` | [#35735](https://github.com/vllm-project/vllm/pull/35735), [#37613](https://github.com/vllm-project/vllm/pull/37613), [#57928](https://github.com/vllm-project/vllm/pull/57928), [#65875](https://github.com/vllm-project/vllm/pull/65875) |
+| `tests/models/multimodal/processing/test_nemotron3_5_transcribe.py` | [#64282](https://github.com/vllm-project/vllm/pull/64282), [#64944](https://github.com/vllm-project/vllm/pull/64944) |
+| `tests/models/multimodal/processing/test_nemotron_parse.py` | [#60500](https://github.com/vllm-project/vllm/pull/60500) |
+| `tests/models/multimodal/processing/test_nemotron_parse_35.py` | [#61651](https://github.com/vllm-project/vllm/pull/61651) |
+| `tests/models/multimodal/processing/test_nemotron_vl.py` | [#20349](https://github.com/vllm-project/vllm/pull/20349), [#22739](https://github.com/vllm-project/vllm/pull/22739), [#73407](https://github.com/vllm-project/vllm/pull/73407) |
+| `tests/models/multimodal/test_nano_nemotron_vl.py` | [#41205](https://github.com/vllm-project/vllm/pull/41205), [#42244](https://github.com/vllm-project/vllm/pull/42244), [#50221](https://github.com/vllm-project/vllm/pull/50221), [#56398](https://github.com/vllm-project/vllm/pull/56398), [#56401](https://github.com/vllm-project/vllm/pull/56401), [#57924](https://github.com/vllm-project/vllm/pull/57924), [#61401](https://github.com/vllm-project/vllm/pull/61401), [#63218](https://github.com/vllm-project/vllm/pull/63218), [#65941](https://github.com/vllm-project/vllm/pull/65941), [#68776](https://github.com/vllm-project/vllm/pull/68776), [#68808](https://github.com/vllm-project/vllm/pull/68808), [#71870](https://github.com/vllm-project/vllm/pull/71870), ... (13 total) |
 | `tests/models/test_nemotron_decision.py` | [#69723](https://github.com/vllm-project/vllm/pull/69723) |
-| `tests/parser/engine/test_nemotron_v3.py` | no retained PR matched this path |
-| `tests/reasoning/test_nemotron_v3_reasoning_parser.py` | no retained PR matched this path |
+| `tests/parser/engine/test_nemotron_v3.py` | [#45755](https://github.com/vllm-project/vllm/pull/45755) |
+| `tests/reasoning/test_nemotron_v3_reasoning_parser.py` | [#36393](https://github.com/vllm-project/vllm/pull/36393), [#36635](https://github.com/vllm-project/vllm/pull/36635), [#39091](https://github.com/vllm-project/vllm/pull/39091), [#45755](https://github.com/vllm-project/vllm/pull/45755) |
 | `tests/v1/worker/test_gpu_nemotron_dllm_sampler.py` | [#68376](https://github.com/vllm-project/vllm/pull/68376) |
-| `vllm/model_executor/models/nano_nemotron_vl.py` | [#65941](https://github.com/vllm-project/vllm/pull/65941), [#68776](https://github.com/vllm-project/vllm/pull/68776), [#68808](https://github.com/vllm-project/vllm/pull/68808), [#71870](https://github.com/vllm-project/vllm/pull/71870), [#72008](https://github.com/vllm-project/vllm/pull/72008), [#72757](https://github.com/vllm-project/vllm/pull/72757) |
-| `vllm/model_executor/models/nemotron.py` | no retained PR matched this path |
-| `vllm/model_executor/models/nemotron3_5_transcribe.py` | [#65520](https://github.com/vllm-project/vllm/pull/65520), [#72757](https://github.com/vllm-project/vllm/pull/72757) |
-| `vllm/model_executor/models/nemotron3_5_transcribe_audio.py` | no retained PR matched this path |
+| `vllm/model_executor/models/nano_nemotron_vl.py` | [#23644](https://github.com/vllm-project/vllm/pull/23644), [#25708](https://github.com/vllm-project/vllm/pull/25708), [#26186](https://github.com/vllm-project/vllm/pull/26186), [#26269](https://github.com/vllm-project/vllm/pull/26269), [#27107](https://github.com/vllm-project/vllm/pull/27107), [#30864](https://github.com/vllm-project/vllm/pull/30864), [#32121](https://github.com/vllm-project/vllm/pull/32121), [#32682](https://github.com/vllm-project/vllm/pull/32682), [#35100](https://github.com/vllm-project/vllm/pull/35100), [#35539](https://github.com/vllm-project/vllm/pull/35539), [#35657](https://github.com/vllm-project/vllm/pull/35657), [#36808](https://github.com/vllm-project/vllm/pull/36808), ... (34 total) |
+| `vllm/model_executor/models/nemotron.py` | [#6611](https://github.com/vllm-project/vllm/pull/6611), [#7611](https://github.com/vllm-project/vllm/pull/7611), [#46495](https://github.com/vllm-project/vllm/pull/46495) |
+| `vllm/model_executor/models/nemotron3_5_transcribe.py` | [#64282](https://github.com/vllm-project/vllm/pull/64282), [#65520](https://github.com/vllm-project/vllm/pull/65520), [#72757](https://github.com/vllm-project/vllm/pull/72757) |
+| `vllm/model_executor/models/nemotron3_5_transcribe_audio.py` | [#64282](https://github.com/vllm-project/vllm/pull/64282), [#64944](https://github.com/vllm-project/vllm/pull/64944) |
 | `vllm/model_executor/models/nemotron_decision.py` | [#69723](https://github.com/vllm-project/vllm/pull/69723) |
 | `vllm/model_executor/models/nemotron_dllm.py` | [#58387](https://github.com/vllm-project/vllm/pull/58387), [#68376](https://github.com/vllm-project/vllm/pull/68376), [#68694](https://github.com/vllm-project/vllm/pull/68694) |
-| `vllm/model_executor/models/nemotron_nas.py` | [#69726](https://github.com/vllm-project/vllm/pull/69726) |
+| `vllm/model_executor/models/nemotron_nas.py` | [#15008](https://github.com/vllm-project/vllm/pull/15008), [#18427](https://github.com/vllm-project/vllm/pull/18427), [#30795](https://github.com/vllm-project/vllm/pull/30795), [#69726](https://github.com/vllm-project/vllm/pull/69726) |
 | `vllm/model_executor/models/nemotron_packed_layout.py` | [#69723](https://github.com/vllm-project/vllm/pull/69723) |
-| `vllm/model_executor/models/nemotron_parse.py` | no retained PR matched this path |
-| `vllm/model_executor/models/nemotron_parse3_5.py` | no retained PR matched this path |
-| `vllm/model_executor/models/nemotron_parse3_5_mtp.py` | no retained PR matched this path |
-| `vllm/model_executor/models/nemotron_vl.py` | [#72039](https://github.com/vllm-project/vllm/pull/72039) |
+| `vllm/model_executor/models/nemotron_parse.py` | [#30864](https://github.com/vllm-project/vllm/pull/30864), [#33189](https://github.com/vllm-project/vllm/pull/33189), [#37407](https://github.com/vllm-project/vllm/pull/37407), [#37456](https://github.com/vllm-project/vllm/pull/37456), [#42641](https://github.com/vllm-project/vllm/pull/42641), [#53020](https://github.com/vllm-project/vllm/pull/53020), [#59805](https://github.com/vllm-project/vllm/pull/59805), [#60272](https://github.com/vllm-project/vllm/pull/60272), [#60500](https://github.com/vllm-project/vllm/pull/60500), [#74975](https://github.com/vllm-project/vllm/pull/74975) |
+| `vllm/model_executor/models/nemotron_parse3_5.py` | [#61651](https://github.com/vllm-project/vllm/pull/61651) |
+| `vllm/model_executor/models/nemotron_parse3_5_mtp.py` | [#61651](https://github.com/vllm-project/vllm/pull/61651) |
+| `vllm/model_executor/models/nemotron_vl.py` | [#20349](https://github.com/vllm-project/vllm/pull/20349), [#22023](https://github.com/vllm-project/vllm/pull/22023), [#22739](https://github.com/vllm-project/vllm/pull/22739), [#35297](https://github.com/vllm-project/vllm/pull/35297), [#35735](https://github.com/vllm-project/vllm/pull/35735), [#36192](https://github.com/vllm-project/vllm/pull/36192), [#43581](https://github.com/vllm-project/vllm/pull/43581), [#57928](https://github.com/vllm-project/vllm/pull/57928), [#72039](https://github.com/vllm-project/vllm/pull/72039) |
 | `vllm/models/nemotron_h/__init__.py` | [#72757](https://github.com/vllm-project/vllm/pull/72757) |
 | `vllm/models/nemotron_h/common/__init__.py` | [#72757](https://github.com/vllm-project/vllm/pull/72757) |
 | `vllm/models/nemotron_h/common/model.py` | [#72757](https://github.com/vllm-project/vllm/pull/72757) |
 | `vllm/models/nemotron_h/common/mtp.py` | [#72757](https://github.com/vllm-project/vllm/pull/72757) |
-| `vllm/parser/nemotron_v3.py` | no retained PR matched this path |
-| `vllm/reasoning/nemotron_v3_engine_reasoning_parser.py` | no retained PR matched this path |
-| `vllm/transformers_utils/configs/nemotron3_5_transcribe.py` | no retained PR matched this path |
-| `vllm/transformers_utils/processors/nano_nemotron_vl.py` | [#65941](https://github.com/vllm-project/vllm/pull/65941), [#68776](https://github.com/vllm-project/vllm/pull/68776), [#68808](https://github.com/vllm-project/vllm/pull/68808) |
-| `vllm/transformers_utils/processors/nemotron_vl.py` | [#73407](https://github.com/vllm-project/vllm/pull/73407) |
+| `vllm/parser/nemotron_v3.py` | [#45755](https://github.com/vllm-project/vllm/pull/45755) |
+| `vllm/reasoning/nemotron_v3_engine_reasoning_parser.py` | [#45755](https://github.com/vllm-project/vllm/pull/45755) |
+| `vllm/transformers_utils/configs/nemotron3_5_transcribe.py` | [#64282](https://github.com/vllm-project/vllm/pull/64282) |
+| `vllm/transformers_utils/processors/nano_nemotron_vl.py` | [#36808](https://github.com/vllm-project/vllm/pull/36808), [#37903](https://github.com/vllm-project/vllm/pull/37903), [#38538](https://github.com/vllm-project/vllm/pull/38538), [#38655](https://github.com/vllm-project/vllm/pull/38655), [#40283](https://github.com/vllm-project/vllm/pull/40283), [#57924](https://github.com/vllm-project/vllm/pull/57924), [#65941](https://github.com/vllm-project/vllm/pull/65941), [#68776](https://github.com/vllm-project/vllm/pull/68776), [#68808](https://github.com/vllm-project/vllm/pull/68808) |
+| `vllm/transformers_utils/processors/nemotron_vl.py` | [#57928](https://github.com/vllm-project/vllm/pull/57928), [#73407](https://github.com/vllm-project/vllm/pull/73407) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 16
-- Extra PRs preserved from existing docs: 103
-- Total PRs in this document: 119
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 85
+- Extra PRs preserved from existing docs: 35
+- Total PRs in this document: 120
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -202,6 +202,7 @@
 | 2026-12-10 | [#72757](https://github.com/vllm-project/vllm/pull/72757) | merged | [Model Refactoring] Move Nemotron-H to vllm/models/nemotron_h/ | `vllm/models/nemotron_h/common/mtp.py`, `tests/model_executor/test_nemotron_h_quantization.py`, `vllm/models/nemotron_h/__init__.py` |
 | 2026-12-11 | [#71870](https://github.com/vllm-project/vllm/pull/71870) | merged | [Model] Nemotron VL: load quantized vision tower and projector | `tests/models/multimodal/test_nano_nemotron_vl.py`, `vllm/model_executor/models/nano_nemotron_vl.py` |
 | 2026-12-11 | [#73407](https://github.com/vllm-project/vllm/pull/73407) | merged | [Bugfix][MM] Match HF image tiling for Eagle2.5-VL and Llama-Nemotron-Nano-VL | `vllm/transformers_utils/processors/nemotron_vl.py`, `tests/models/multimodal/processing/test_nemotron_vl.py` |
+| 2026-12-22 | [#74975](https://github.com/vllm-project/vllm/pull/74975) | merged | [MM][CG] Support vision encoder CUDA graph for Nemotron-Parse | `vllm/model_executor/models/nemotron_parse.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -4075,6 +4076,26 @@ diff -- tests/models/multimodal/processing/test_nemotron_vl.py
   - runtime: `vllm/transformers_utils/processors/nemotron_vl.py` modified +4/-3
   - tests: `tests/models/multimodal/processing/test_nemotron_vl.py` modified +2/-2
 - Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_nemotron_vl.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #74975 - [MM][CG] Support vision encoder CUDA graph for Nemotron-Parse
+
+- Link: https://github.com/vllm-project/vllm/pull/74975
+- Status/date: merged / 2026-12-22
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/nemotron_parse.py`; associated commits `883b2b42e1b8`
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +314/-8, 391 patch lines available.
+
+- `vllm/model_executor/models/nemotron_parse.py` modified +138/-8 (146 lines); hunks: -8,7 +8,7; -39,9 +39,11; symbols: NemotronParsePixelInputs, _get_num_image_tokens, NemotronParseProcessingInfo, get_default_tok_params
+
+```diff
+diff -- vllm/model_executor/models/nemotron_parse.py
+@@ -8,7 +8,7 @@
+-from collections.abc import Iterable, Mapping, Sequence
++from collections.abc import Hashable, Iterable, Mapping, Sequence
+@@ -39,9 +39,11 @@
++    SupportsEncoderCudaGraph,
++from vllm.model_executor.models.utils import StageMissingLayer
+@@ -57,8 +59,16 @@
+```
 
 ## Gap-Closure Notes
 

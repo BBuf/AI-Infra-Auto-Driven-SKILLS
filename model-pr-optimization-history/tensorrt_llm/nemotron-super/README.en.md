@@ -14,84 +14,84 @@
 | `tensorrt_llm/_torch/configs/nemotron_h.py` | no retained PR matched this path |
 | `tensorrt_llm/_torch/configs/nemotron_shortcut.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
 | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/archs.py` | [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484), [#23738](https://github.com/NVIDIA/TensorRT-LLM/pull/23738) |
 | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/attention_metadata.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_103__default/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_103__default/modeling.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_103__default/multimodal.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_103__default/weights.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_10x__default/__init__.py` | [#23738](https://github.com/NVIDIA/TensorRT-LLM/pull/23738) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_10x__default/modeling.py` | [#23738](https://github.com/NVIDIA/TensorRT-LLM/pull/23738) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_10x__default/multimodal.py` | [#23738](https://github.com/NVIDIA/TensorRT-LLM/pull/23738), [#24193](https://github.com/NVIDIA/TensorRT-LLM/pull/24193) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_10x__default/weights.py` | [#23738](https://github.com/NVIDIA/TensorRT-LLM/pull/23738) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_90__default/__init__.py` | [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_90__default/modeling.py` | [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_90__default/multimodal.py` | [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_90__default/weights.py` | [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978), [#23482](https://github.com/NVIDIA/TensorRT-LLM/pull/23482), [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484), [#23730](https://github.com/NVIDIA/TensorRT-LLM/pull/23730), [#23738](https://github.com/NVIDIA/TensorRT-LLM/pull/23738), [#23857](https://github.com/NVIDIA/TensorRT-LLM/pull/23857), [#24017](https://github.com/NVIDIA/TensorRT-LLM/pull/24017), [#24193](https://github.com/NVIDIA/TensorRT-LLM/pull/24193) |
 | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/deployment.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/expert_placement.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/expert_placement.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978), [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484), [#23730](https://github.com/NVIDIA/TensorRT-LLM/pull/23730) |
 | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/gdp.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/indexer.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/gdp_replay.py` | [#24013](https://github.com/NVIDIA/TensorRT-LLM/pull/24013) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/indexer.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978), [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484) |
 | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/input_processor.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
 | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/attention/__init__.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/attention/_nvfp4_kv.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/attention/index_nvfp4.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/attention/index_nvfp4_tcgen05.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/attention/index_split_lamport.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/attention/index_union.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/attention/sparse_context_attention.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/attention/union_sparse_attention.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/comm/__init__.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/comm/dep_lamport.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/__init__.py` | [#24010](https://github.com/NVIDIA/TensorRT-LLM/pull/24010) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/act_quant.py` | [#24010](https://github.com/NVIDIA/TensorRT-LLM/pull/24010) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/aten_reduce.py` | [#24010](https://github.com/NVIDIA/TensorRT-LLM/pull/24010) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/clamped_relu2.py` | [#24010](https://github.com/NVIDIA/TensorRT-LLM/pull/24010) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/mtp_eh_norm.py` | [#24016](https://github.com/NVIDIA/TensorRT-LLM/pull/24016), [#24419](https://github.com/NVIDIA/TensorRT-LLM/pull/24419) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/ptx_math.py` | [#24010](https://github.com/NVIDIA/TensorRT-LLM/pull/24010) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/rms_norm.py` | [#24010](https://github.com/NVIDIA/TensorRT-LLM/pull/24010) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/wide_residual.py` | [#24010](https://github.com/NVIDIA/TensorRT-LLM/pull/24010) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/gemm/__init__.py` | [#24010](https://github.com/NVIDIA/TensorRT-LLM/pull/24010) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/gemm/fp8_merged.py` | [#24010](https://github.com/NVIDIA/TensorRT-LLM/pull/24010) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/gemm/nvfp4_low_m.py` | [#24010](https://github.com/NVIDIA/TensorRT-LLM/pull/24010) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/moe/__init__.py` | [#24011](https://github.com/NVIDIA/TensorRT-LLM/pull/24011) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/moe/router.py` | [#24011](https://github.com/NVIDIA/TensorRT-LLM/pull/24011) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/moe/routing_tail.py` | [#24011](https://github.com/NVIDIA/TensorRT-LLM/pull/24011) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/moe/small_m_experts.py` | [#24011](https://github.com/NVIDIA/TensorRT-LLM/pull/24011) |
 | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/gdp_chunked.py` | [#24013](https://github.com/NVIDIA/TensorRT-LLM/pull/24013) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/gdp_conv_prefill.py` | [#24013](https://github.com/NVIDIA/TensorRT-LLM/pull/24013) |
 | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/gdp_decode.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/gdp_norm.py` | [#24013](https://github.com/NVIDIA/TensorRT-LLM/pull/24013) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/gdp_recurrent.py` | [#24013](https://github.com/NVIDIA/TensorRT-LLM/pull/24013) |
 | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/lora.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/manifest.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/moe.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mtp.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/multimodal.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/manifest.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978), [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/moe.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978), [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mtp.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978), [#23730](https://github.com/NVIDIA/TensorRT-LLM/pull/23730), [#23738](https://github.com/NVIDIA/TensorRT-LLM/pull/23738) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/multimodal.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978), [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484), [#23730](https://github.com/NVIDIA/TensorRT-LLM/pull/23730), [#24193](https://github.com/NVIDIA/TensorRT-LLM/pull/24193) |
 | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
 | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/modeling.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/multimodal.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/multimodal.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978), [#24193](https://github.com/NVIDIA/TensorRT-LLM/pull/24193) |
 | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/ops.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/weights.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/weights.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978), [#23730](https://github.com/NVIDIA/TensorRT-LLM/pull/23730) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_90__default/__init__.py` | [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_90__default/modeling.py` | [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_90__default/multimodal.py` | [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_90__default/ops.py` | [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_90__default/weights.py` | [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484) |
 | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/modeling.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/multimodal.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/ops.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/weights.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/index_key_store.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/index_pool_rows.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/index_scores.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/index_topk_rows.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_kv_store_nvfp4.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_sparse_gqa_nvfp4.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/gemm/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/gemm/block_scaled.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/gemm/fp8.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/gemm/mxfp8.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/gemm/nvfp4.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/ssm/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/ssm/causal_conv.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/ssm/gdp.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/routing.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/vision.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/models/checkpoints/hf/nemotron_h_weight_mapper.py` | [#7589](https://github.com/NVIDIA/TensorRT-LLM/pull/7589), [#10118](https://github.com/NVIDIA/TensorRT-LLM/pull/10118), [#10347](https://github.com/NVIDIA/TensorRT-LLM/pull/10347), [#10754](https://github.com/NVIDIA/TensorRT-LLM/pull/10754), [#11405](https://github.com/NVIDIA/TensorRT-LLM/pull/11405), [#11601](https://github.com/NVIDIA/TensorRT-LLM/pull/11601), [#15573](https://github.com/NVIDIA/TensorRT-LLM/pull/15573), [#16833](https://github.com/NVIDIA/TensorRT-LLM/pull/16833), [#19597](https://github.com/NVIDIA/TensorRT-LLM/pull/19597), [#22864](https://github.com/NVIDIA/TensorRT-LLM/pull/22864) |
-| `tensorrt_llm/_torch/models/checkpoints/hf/nemotron_nas_weight_mapper.py` | [#13968](https://github.com/NVIDIA/TensorRT-LLM/pull/13968) |
-| `tensorrt_llm/_torch/models/modeling_nemotron.py` | no retained PR matched this path |
-| `tensorrt_llm/_torch/models/modeling_nemotron_h.py` | [#3430](https://github.com/NVIDIA/TensorRT-LLM/pull/3430), [#3646](https://github.com/NVIDIA/TensorRT-LLM/pull/3646), [#4494](https://github.com/NVIDIA/TensorRT-LLM/pull/4494), [#6334](https://github.com/NVIDIA/TensorRT-LLM/pull/6334), [#6866](https://github.com/NVIDIA/TensorRT-LLM/pull/6866), [#7589](https://github.com/NVIDIA/TensorRT-LLM/pull/7589), [#8697](https://github.com/NVIDIA/TensorRT-LLM/pull/8697), [#10118](https://github.com/NVIDIA/TensorRT-LLM/pull/10118), [#10347](https://github.com/NVIDIA/TensorRT-LLM/pull/10347), [#10754](https://github.com/NVIDIA/TensorRT-LLM/pull/10754), [#11131](https://github.com/NVIDIA/TensorRT-LLM/pull/11131), [#11273](https://github.com/NVIDIA/TensorRT-LLM/pull/11273), ... (27 total) |
-| `tensorrt_llm/_torch/models/modeling_nemotron_h_multimodal.py` | [#19146](https://github.com/NVIDIA/TensorRT-LLM/pull/19146), [#19151](https://github.com/NVIDIA/TensorRT-LLM/pull/19151), [#19597](https://github.com/NVIDIA/TensorRT-LLM/pull/19597), [#19648](https://github.com/NVIDIA/TensorRT-LLM/pull/19648), [#19702](https://github.com/NVIDIA/TensorRT-LLM/pull/19702) |
-| `tensorrt_llm/_torch/models/modeling_nemotron_nas.py` | [#3447](https://github.com/NVIDIA/TensorRT-LLM/pull/3447), [#4180](https://github.com/NVIDIA/TensorRT-LLM/pull/4180), [#4906](https://github.com/NVIDIA/TensorRT-LLM/pull/4906), [#6455](https://github.com/NVIDIA/TensorRT-LLM/pull/6455), [#8985](https://github.com/NVIDIA/TensorRT-LLM/pull/8985) |
-| `tensorrt_llm/_torch/modules/nemotron_shortcut/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/_torch/modules/nemotron_shortcut/cache_manager.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tensorrt_llm/serve/extensions/nemotron.py` | [#20422](https://github.com/NVIDIA/TensorRT-LLM/pull/20422), [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/_common.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/_engine.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/bf16__sm_103__default/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/bf16__sm_103__default/test_accuracy.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/conftest.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/mxfp8__sm_10x__default/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/mxfp8__sm_10x__default/test_accuracy.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/nvfp4__sm_10x__default/__init__.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/nvfp4__sm_10x__default/test_accuracy.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/test_batch_invariance.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/test_expert_placement.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/test_graph.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| `tests/integration/defs/accuracy/modeling_v2/nemotron_shortcut/test_long_context.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) |
-| ... | 32 more files omitted from table; all were used for git tracing. |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/modeling.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978), [#23738](https://github.com/NVIDIA/TensorRT-LLM/pull/23738), [#23857](https://github.com/NVIDIA/TensorRT-LLM/pull/23857) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/multimodal.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978), [#24193](https://github.com/NVIDIA/TensorRT-LLM/pull/24193) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/ops.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978), [#23857](https://github.com/NVIDIA/TensorRT-LLM/pull/23857) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/weights.py` | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978), [#23730](https://github.com/NVIDIA/TensorRT-LLM/pull/23730), [#23857](https://github.com/NVIDIA/TensorRT-LLM/pull/23857) |
+| `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_90__default/__init__.py` | [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484) |
+| ... | 181 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
-- Git-traced PRs: 64
+- Git timeline checked through [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f) on 2026-12-26
+- Git-traced PRs: 77
 - Extra PRs preserved from existing docs: 6
-- Total PRs in this document: 70
+- Total PRs in this document: 83
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -169,6 +169,19 @@
 | 2026-12-04 | [#23302](https://github.com/NVIDIA/TensorRT-LLM/pull/23302) | merged | [None][test] Clean up QA multi-node perf configs: remove Kimi-K2.5 and unused configs, add Nemotron-Ultra-V3 | `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` |
 | 2026-12-09 | [#23552](https://github.com/NVIDIA/TensorRT-LLM/pull/23552) | merged | [None][test] Prune Nemotron CI tests and tier the remaining coverage | `tests/unittest/_torch/modeling/test_modeling_nemotron_h.py`, `tests/scripts/perf/disaggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml`, `tests/scripts/perf-sanity/aggregated/gb300_nemotron_ultra_v3_fp4_grace_blackwell.yaml` |
 | 2026-12-10 | [#22978](https://github.com/NVIDIA/TensorRT-LLM/pull/22978) | merged | [None][feat] Add Nemotron shortcut model support to Modeling V2 | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_sparse_gqa_nvfp4.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_kv_store_nvfp4.py` |
+| 2026-12-14 | [#23730](https://github.com/NVIDIA/TensorRT-LLM/pull/23730) | merged | [None][feat] Add online EPLB for Nemotron Shortcut | `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_online_eplb.py`, `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/weights.py` |
+| 2026-12-15 | [#23910](https://github.com/NVIDIA/TensorRT-LLM/pull/23910) | merged | [None][test] Add coverage for NemotronHForCausalLM | `tests/unittest/_torch/modeling/test_modeling_nemotron_h.py` |
+| 2026-12-16 | [#23482](https://github.com/NVIDIA/TensorRT-LLM/pull/23482) | merged | [None][feat] Support 8-GPU BF16 Nemotron Shortcut TP8/DP8 on 2x4 SM100/SM103 and 1x8 SM103 | `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_decoder_math.py`, `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/routing.py` |
+| 2026-12-16 | [#23738](https://github.com/NVIDIA/TensorRT-LLM/pull/23738) | merged | [None][feat] Serve Nemotron Shortcut on Rubin (SM107) | `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_decoder_math.py`, `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py` |
+| 2026-12-18 | [#24193](https://github.com/NVIDIA/TensorRT-LLM/pull/24193) | merged | [None][refactor] Migrate Nemotron Shortcut VLM to V2 composite | `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_multimodal_frontend.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/multimodal.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/vision.py` |
+| 2026-12-18 | [#23857](https://github.com/NVIDIA/TensorRT-LLM/pull/23857) | merged | [None][perf] Fuse Nemotron Shortcut NVFP4 MoE with CuTe DSL | `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/test_nvfp4_fused_moe.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/nvfp4_fused_moe.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/modeling.py` |
+| 2026-12-21 | [#23484](https://github.com/NVIDIA/TensorRT-LLM/pull/23484) | merged | [None][feat] Add SM90 Hopper support for Nemotron Shortcut in Modeling V2 | `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_decoder_math.py`, `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py`, `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_sm90_quantized_weights.py` |
+| 2026-12-21 | [#24010](https://github.com/NVIDIA/TensorRT-LLM/pull/24010) | merged | [None][perf] Add fused dense ops and low-M NVFP4/FP8 GEMM kernels for Nemotron Shortcut | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/gemm/nvfp4_low_m.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/wide_residual.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/gemm/fp8_merged.py` |
+| 2026-12-21 | [#24011](https://github.com/NVIDIA/TensorRT-LLM/pull/24011) | merged | [None][perf] Add low-M NVFP4 MoE engine and fused router ops for Nemotron Shortcut | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/moe/small_m_experts.py`, `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/test_modeling_v2_small_m_nvfp4_moe.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/small_m_nvfp4_moe.py` |
+| 2026-12-21 | [#24016](https://github.com/NVIDIA/TensorRT-LLM/pull/24016) | merged | [None][perf] Add fused MTP embed+eh_norm single-format OpWrappers for Nemotron Shortcut | `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/norm/test_mtp_embed_eh_norm.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/mtp_eh_norm.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/norm/mtp_embed_eh_norm_fp8.py` |
+| 2026-12-21 | [#24013](https://github.com/NVIDIA/TensorRT-LLM/pull/24013) | merged | [None][perf] Add GDP replay, cuDNN chunked prefill, and coalesced causal conv1d for Nemotron Shortcut | `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/ssm/test_gdp_prefill_ops.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/gdp_chunked.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/gdp_conv_prefill.py` |
+| 2026-12-21 | [#24017](https://github.com/NVIDIA/TensorRT-LLM/pull/24017) | merged | [None][perf] Add opt-in BreakableCUDAGraph support for Nemotron Shortcut mixed/prefill steps | `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_breakable_prefill_graph.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py`, `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py` |
+| 2026-12-21 | [#24419](https://github.com/NVIDIA/TensorRT-LLM/pull/24419) | merged | [None][fix] Pass HAS_FP4_CVT=True to _e2m1x2 in Nemotron Shortcut MTP NVFP4 kernel | `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/mtp_eh_norm.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2351,6 +2364,439 @@ diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/q
   - runtime: `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_sparse_gqa_nvfp4.py` added +1218/-0; `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py` added +964/-0; `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/qsa_paged_kv_store_nvfp4.py` added +592/-0; `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/input_processor.py` added +465/-0; `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/indexer.py` added +444/-0; `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/manifest.py` added +383/-0
   - tests: `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/test_modeling_v2_qsa_paged_kv_store_nvfp4.py` added +399/-0; `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py` added +379/-0
 - Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/attention/test_modeling_v2_qsa_paged_kv_store_nvfp4.py`, `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23730 - [None][feat] Add online EPLB for Nemotron Shortcut
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23730
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/expert_placement.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mtp.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/multimodal.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/weights.py` and 14 files; associated commits `c194b27fee81`
+- Generated inventory (not a manual audit): GitHub files API, 20 files, +1390/-160, 2009 patch lines available.
+
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_online_eplb.py` added +635/-0 (635 lines); hunks: -0,0 +1,635; symbols: _RecordingSharer, __init__, share_host_tensor_with_shape, pre_register_host_tensor_with_shape
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py` modified +164/-17 (181 lines); hunks: -19,6 +19,7; -56,6 +57,8 @@ def _route(; symbols: _route, test_rejects_unsupported_cache_layout, test_rejects_online_expert_placement, test_admits_expert_placement
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/weights.py` modified +122/-25 (147 lines); hunks: -5,10 +5,12; -51,6 +53,50 @@ def plan_weights(model_config: Any) -> tuple[dict, dict, dict]:; symbols: plan_weights, _read_mxfp8_weight, _read_mxfp8_scale, _load_projection
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/weights.py` modified +128/-9 (137 lines); hunks: -6,10 +6,12; -52,9 +54,8 @@ def declare(; symbols: declare, check_shape, view
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py` modified +87/-49 (136 lines); hunks: -20,7 +20,7; -250,14 +250,20 @@ def __init__(self, model_config: Any) -> None:; symbols: __init__, _declare_moe, slot_weights, bind_eplb_slots
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/expert_placement.py` modified +71/-16 (87 lines); hunks: -1,14 +1,19; -17,29 +22,51 @@ def placement_slots(; symbols: _mtp_enabled, placement_slots, create_placements
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/routing.py` modified +54/-7 (61 lines); hunks: -11,6 +11,7; -41,6 +42,20; symbols: route
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/multimodal.py` modified +27/-24 (51 lines); hunks: -107,29 +107,32 @@ def forward(; symbols: forward
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_online_eplb.py
+@@ -0,0 +1,635 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""Core unit tests for Nemotron Shortcut online EPLB host sharing, binding, scope, and migration."""
++from __future__ import annotations
++import os
++from dataclasses import replace
+diff -- tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py
+@@ -19,6 +19,7 @@
++    LoadFormat,
+@@ -56,6 +57,8 @@ def _route(
++    load_format=None,
++    checkpoint_format=None,
+@@ -124,6 +127,13 @@ def _route(
++    if load_format is not None or checkpoint_format is not None:
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/weights.py
+@@ -5,10 +5,12 @@
+```
+
+### PR #23910 - [None][test] Add coverage for NemotronHForCausalLM
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23910
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/unittest/_torch/modeling/test_modeling_nemotron_h.py`; associated commits `5e91a616f461`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +108/-0, 131 patch lines available.
+
+- `tests/unittest/_torch/modeling/test_modeling_nemotron_h.py` modified +107/-0 (107 lines); hunks: -5,15 +5,122; symbols: test_nemotron_h_forward_reference, rms_norm
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_modeling_nemotron_h.py
+@@ -5,15 +5,122 @@
++import torch.nn.functional as F
++from transformers import PretrainedConfig
++from tensorrt_llm._torch.attention.backends import TrtllmAttentionMetadata
++from tensorrt_llm._torch.model_config import ModelConfig
++from tensorrt_llm._torch.models.modeling_nemotron_h import NemotronHForCausalLM
++from tensorrt_llm._torch.models.modeling_utils import get_registered_model_class
+```
+
+### PR #23482 - [None][feat] Support 8-GPU BF16 Nemotron Shortcut TP8/DP8 on 2x4 SM100/SM103 and 1x8 SM103
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23482
+- Status/date: merged / 2026-12-16
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/routing.py`, `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_decoder_math.py`, `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py`; associated commits `0baeae992c52`
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +319/-25, 524 patch lines available.
+
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_decoder_math.py` modified +94/-15 (109 lines); hunks: -34,35 +34,47 @@ def test_branch_norm_rounds_before_applying_weight():; -75,26 +87,27 @@ def run(strategy, *, attn_dp=False, det=False):; symbols: test_branch_norm_rounds_before_applying_weight, test_decoder_allreduce_strategy_selection, run, build
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py` modified +107/-0 (107 lines); hunks: -34,6 +34,12; -56,6 +62,9 @@ def _route(; symbols: _clean_env, _route
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/routing.py` modified +57/-8 (65 lines); hunks: -26,7 +26,7; -35,6 +35,7; symbols: route
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py` modified +60/-1 (61 lines); hunks: -144,6 +144,39 @@ def bind_projection(weight: Any) -> Callable[..., torch.Ten...; -177,6 +210,7 @@ def __init__(self, model_config: Any) -> None:; symbols: bind_projection, _verify_single_node_tp8_mpi, ShortcutDecoder, __init__
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_decoder_math.py
+@@ -34,35 +34,47 @@ def test_branch_norm_rounds_before_applying_weight():
++    from mpi4py import MPI
++    import tensorrt_llm._utils as utils
++    import tensorrt_llm.bindings as bindings
++    import tensorrt_llm.bindings.BuildInfo as build_info
++    from tensorrt_llm._torch.distributed import ops as dist_ops
++    AR = AllReduceStrategy
+diff -- tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py
+@@ -34,6 +34,12 @@
++@pytest.fixture(autouse=True)
++def _clean_env(monkeypatch: pytest.MonkeyPatch) -> None:
++    for var in ("TLLM_DISABLE_MPI", "RAY_LOCAL_WORLD_SIZE", "FORCE_DETERMINISTIC"):
++        monkeypatch.delenv(var, raising=False)
+@@ -56,6 +62,9 @@ def _route(
++    gpus_per_node: int = 8,
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/routing.py
+@@ -26,7 +26,7 @@
+```
+
+### PR #23738 - [None][feat] Serve Nemotron Shortcut on Rubin (SM107)
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23738
+- Status/date: merged / 2026-12-16
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/archs.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_10x__default/__init__.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_10x__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_10x__default/multimodal.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_10x__default/weights.py` and 37 files; associated commits `90213aa95cb8`
+- Generated inventory (not a manual audit): GitHub files API, 42 files, +907/-160, 1828 patch lines available.
+
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_decoder_math.py` modified +252/-47 (299 lines); hunks: -1,15 +1,22; -32,14 +39,254 @@ def test_branch_norm_rounds_before_applying_weight():; symbols: test_logit_correction_only_affects_expert_selection, test_branch_norm_rounds_before_applying_weight, _text_config, test_graph_decode_comparator_guards_near_tie_flips
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py` modified +176/-11 (187 lines); hunks: -10,6 +10,8; -34,6 +36,11; symbols: _full_hbm, _clean_env, _route, test_qualified_mapping_uses_default
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py` modified +110/-4 (114 lines); hunks: -8,11 +8,14; -22,7 +25,10; symbols: __init__, _fixed_rows, moe, _blend_streams_matmul
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_mtp_verify.py` modified +84/-1 (85 lines); hunks: -9,6 +9,7; -150,7 +151,10 @@ def mix(inputs, layer_cache, step_slots):; symbols: mix, test_verify_sparse_queries_see_only_their_own_causal_prefix, get_index_k_buffer, test_mtp_draft_layer_norms_ignore_cobatched_rows
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/routing.py` modified +37/-10 (47 lines); hunks: -23,6 +23,7; -59,14 +60,24; symbols: _device_memory_gib, _fits_full_layouts, route
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/archs.py` added +37/-0 (37 lines); hunks: -0,0 +1,37; symbols: served, served_names
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_native_experts.py` modified +7/-6 (13 lines); hunks: -7,6 +7,7; -73,8 +74,8 @@ def test_unquantized_mtp_experts_use_per_expert_tp_windows():; symbols: test_unquantized_mtp_experts_use_per_expert_tp_windows, test_expert_calibration_and_weighted_fc2_across_ep, oracle, test_separate_attention_scales_and_padded_segmented_projection
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mtp.py` modified +5/-6 (11 lines); hunks: -11,7 +11,6; -72,8 +71,8 @@ def forward(; symbols: DraftLayer, forward, DraftModel
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_decoder_math.py
+@@ -1,15 +1,22 @@
++from __future__ import annotations
++from typing import TYPE_CHECKING
++from tensorrt_llm._torch.modeling_v2.models.nemotron_shortcut import archs
++if TYPE_CHECKING:
++    from tensorrt_llm._torch.configs.nemotron_shortcut import NemotronShortcutTextConfig
+@@ -32,14 +39,254 @@ def test_branch_norm_rounds_before_applying_weight():
+diff -- tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py
+@@ -10,6 +10,8 @@
++from tensorrt_llm._torch.modeling_v2.models.nemotron_shortcut import archs
++from tensorrt_llm._torch.modeling_v2.models.nemotron_shortcut import routing as routing_module
+@@ -34,6 +36,11 @@
++@pytest.fixture(autouse=True)
++def _full_hbm(monkeypatch: pytest.MonkeyPatch) -> None:
++    monkeypatch.setattr(routing_module, "_device_memory_gib", lambda: 279.8)
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py
+@@ -8,11 +8,14 @@
+```
+
+### PR #24193 - [None][refactor] Migrate Nemotron Shortcut VLM to V2 composite
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/24193
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_10x__default/multimodal.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/multimodal.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/multimodal.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/multimodal.py` and 9 files; associated commits `2af88e8b43fb`
+- Generated inventory (not a manual audit): GitHub files API, 9 files, +431/-205, 845 patch lines available.
+
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_multimodal_frontend.py` modified +253/-51 (304 lines); hunks: -10,13 +10,21; -171,8 +179,12 @@ def test_chat_placeholder_and_disabled_encoder(; symbols: test_chat_placeholder_and_disabled_encoder, _Base, __init__, load_weights
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/multimodal.py` modified +54/-112 (166 lines); hunks: -1,138 +1,80; symbols: _TokenEmbeddings, __init__, num_embeddings, __call__
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/vision.py` modified +51/-15 (66 lines); hunks: -5,6 +5,7; -148,9 +149,23 @@ def _manifest(vision: "ShortcutVisionFrontend") -> dict:; symbols: _manifest, ShortcutVisionFrontend, __init__, parameter
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py` modified +31/-2 (33 lines); hunks: -9,7 +9,7; -25,6 +25,7; symbols: test_allreduce_strategy_and_disabled_mm_encoder, test_routed_v2_target_declares_multimodal_feature_gates
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py` modified +24/-1 (25 lines); hunks: -16,6 +16,7; -185,6 +186,23 @@ def _verify_single_node_tp8_mpi(world_size: int) -> bool:; symbols: _verify_single_node_tp8_mpi, _TokenEmbeddings, __init__, weight
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/routing.py` modified +6/-6 (12 lines); hunks: -359,9 +359,9 @@ def route(model_config: Any, llm_args: Any, compute_capabili...; -378,9 +378,9 @@ def route(model_config: Any, llm_args: Any, compute_capabili...; symbols: route
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_10x__default/multimodal.py` modified +4/-6 (10 lines); hunks: -1,13 +1,11; symbols: ShortcutBf16ForConditionalGeneration, ShortcutBf16ForConditionalGenerationV2
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/mxfp8__sm_10x__default/multimodal.py` modified +4/-6 (10 lines); hunks: -1,13 +1,11; symbols: ShortcutMxfp8ForConditionalGeneration, ShortcutMxfp8ForConditionalGenerationV2
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_multimodal_frontend.py
+@@ -10,13 +10,21 @@
+-from tensorrt_llm._torch.configs.nemotron_shortcut import NemotronShortcutConfig
++from tensorrt_llm._torch.configs.nemotron_shortcut import (
++    NemotronShortcutConfig,
++    NemotronShortcutTextConfig,
++)
+-from tensorrt_llm.inputs.multimodal import MULTIMODAL_ENCODER_ITEM_METADATA_KEY
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/multimodal.py
+@@ -1,138 +1,80 @@
+-"""Fuse projected visual rows into the shared text decoder."""
++"""Compose the Shortcut text decoder with its Pixtral vision tower."""
+-from collections.abc import Mapping, Sequence
+-from typing import Any
++from dataclasses import replace
++from typing import TYPE_CHECKING, Any
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/vision.py
+@@ -5,6 +5,7 @@
+```
+
+### PR #23857 - [None][perf] Fuse Nemotron Shortcut NVFP4 MoE with CuTe DSL
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23857
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/ops.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/weights.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/__init__.py` and 8 files; associated commits `04d4cf4b1ec4`
+- Generated inventory (not a manual audit): GitHub files API, 11 files, +1683/-67, 2272 patch lines available.
+
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/test_nvfp4_fused_moe.py` added +914/-0 (914 lines); hunks: -0,0 +1,914; symbols: _case, weights, _unit_case, _grouped
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/nvfp4_fused_moe.py` added +361/-0 (361 lines); hunks: -0,0 +1,361; symbols: _ones_scales, _dequantize_linear_nvfp4, Nvfp4FusedMoe, __call__
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/modeling.py` modified +42/-1 (43 lines); hunks: -5,17 +5,23; -62,6 +68,41 @@ def _attention_views(self, prefix: str) -> dict[str, Any]:; symbols: Nvfp4Decoder, __init__, _attention_views, _moe_views
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/ops.py` modified +36/-1 (37 lines); hunks: -14,8 +14,9; -57,3 +58,37 @@ def apply_experts(; symbols: apply_experts, fused_nvfp4_experts
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/weights.py` modified +25/-0 (25 lines); hunks: -336,6 +336,24 @@ def _read_host_expert_plane(; -353,6 +371,13 @@ def _share_experts(core: Any, weights: Mapping[str, Any]) -...; symbols: _read_host_expert_plane, _all_logical_input_scales_uniform, _share_experts, _kv_scale_keys
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/__init__.py` added +2/-0 (2 lines); hunks: -0,0 +1,2
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_online_eplb.py` modified +2/-0 (2 lines); hunks: -555,8 +555,10 @@ def test_nvfp4_real_online_balancer_migrates_weights_and_de...; symbols: test_nvfp4_real_online_balancer_migrates_weights_and_derived_scales
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py` modified +1/-0 (1 lines); hunks: -323,6 +323,7 @@ def __init__(self, model_config: Any) -> None:; symbols: __init__
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/test_nvfp4_fused_moe.py
+@@ -0,0 +1,914 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""Numerical and routing coverage for the fused NVFP4 expert path."""
++from functools import partial
++from types import SimpleNamespace
++import pytest
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/nvfp4_fused_moe.py
+@@ -0,0 +1,361 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""NVFP4 routed experts with clamped, pre-FC2 weighted activations."""
++import torch
++from torch.nn import functional as F
++from tensorrt_llm._torch.modeling_v2.catalog._op import Arch, Cell, OpWrapper
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_10x__default/modeling.py
+@@ -5,17 +5,23 @@
+```
+
+### PR #23484 - [None][feat] Add SM90 Hopper support for Nemotron Shortcut in Modeling V2
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23484
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/archs.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_90__default/__init__.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_90__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_90__default/multimodal.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/bf16__sm_90__default/weights.py` and 65 files; associated commits `c4ac00050de8`
+- Generated inventory (not a manual audit): GitHub files API, 76 files, +7006/-450, 9348 patch lines available.
+
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_decoder_math.py` modified +973/-8 (981 lines); hunks: -305,21 +305,25 @@ def test_decoder_allreduce_strategy_selection(monkeypatch):; -365,6 +369,8 @@ def run(*args, **kwargs):; symbols: test_decoder_allreduce_strategy_selection, build, run, _loc
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py` modified +733/-13 (746 lines); hunks: -11,7 +11,6; -37,14 +36,22; symbols: _full_hbm, _clean_env, _route
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_sm90_quantized_weights.py` added +688/-0 (688 lines); hunks: -0,0 +1,688; symbols: _patch_cpu_init, _fake_register, _tiny_cfg, _tiny_mapping
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/gemm/test_projection_ops.py` modified +352/-2 (354 lines); hunks: -12,21 +12,44; -67,6 +90,7 @@ def _assert_active(actual: torch.Tensor, expected: torch.Tenso...; symbols: _assert_active, test_fp8_projection_cells, test_fp8_projection_sm90_cells, _fixed_fp8
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/gemm/mxfp8_w8a16.py` added +343/-0 (343 lines); hunks: -0,0 +1,343; symbols: _ue8m0_to_f32, _dequant_mxfp8_2d_kernel, _dequant_mxfp8_active_kernel, dequant_mxfp8_2d_triton
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/nvfp4__sm_90__default/weights.py` added +332/-0 (332 lines); hunks: -0,0 +1,332; symbols: Projection, is_bank, suffixes, declare
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/gemm/nvfp4_w4a16.py` added +327/-0 (327 lines); hunks: -0,0 +1,327; symbols: _dequant_linear_reference, Nvfp4W4A16Projection, __call__, reference
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py` modified +209/-42 (251 lines); hunks: -18,6 +18,7; -38,6 +39,15; symbols: ShortcutDecoder, __init__
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_decoder_math.py
+@@ -305,21 +305,25 @@ def test_decoder_allreduce_strategy_selection(monkeypatch):
+-    def build(strategy, *, attn_dp=False, det=False, world=4, gpn=8):
++    def build(strategy, *, attn_dp=False, det=False, world=4, tp=None, pp=1, rank=0, gpn=8):
++        tp_size = world if tp is None else tp
+-            num_attention_heads=world,
+-            gdp_num_heads=world,
+-            gdp_num_groups=world,
+diff -- tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py
+@@ -11,7 +11,6 @@
+-from tensorrt_llm._torch.modeling_v2.models.nemotron_shortcut import routing as routing_module
+@@ -37,14 +36,22 @@
++_REAL_DEVICE_MEMORY_GIB = archs.device_memory_gib
+-    monkeypatch.setattr(routing_module, "_device_memory_gib", lambda: 279.8)
++    monkeypatch.setattr(archs, "device_memory_gib", lambda: 279.8)
+-    for var in ("TLLM_DISABLE_MPI", "RAY_LOCAL_WORLD_SIZE", "FORCE_DETERMINISTIC"):
+diff -- tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_sm90_quantized_weights.py
+@@ -0,0 +1,688 @@
+```
+
+### PR #24010 - [None][perf] Add fused dense ops and low-M NVFP4/FP8 GEMM kernels for Nemotron Shortcut
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/24010
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/__init__.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/act_quant.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/aten_reduce.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/clamped_relu2.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/ptx_math.py` and 30 files; associated commits `c4968ef191e1`
+- Generated inventory (not a manual audit): GitHub files API, 30 files, +6996/-0, 7026 patch lines available.
+
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/gemm/nvfp4_low_m.py` added +1744/-0 (1744 lines); hunks: -0,0 +1,1744; symbols: _quantize_block, _rcp_approx_ftz, _ld_global_v4, _ld_global_f32
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/wide_residual.py` added +768/-0 (768 lines); hunks: -0,0 +1,768; symbols: row_split, mix_groups, WideResidualKernel, __init__
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/gemm/fp8_merged.py` added +749/-0 (749 lines); hunks: -0,0 +1,749; symbols: _seg_rescale_split_kernel, _validate_scales_and_weight, _cublas_rescale_split, _kernel_class
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/rms_norm.py` added +488/-0 (488 lines); hunks: -0,0 +1,488; symbols: aten_block_sum, accumulate_squares, normalize_into, store_normalized
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/gemm/test_modeling_v2_low_m_gemm.py` added +427/-0 (427 lines); hunks: -0,0 +1,427; symbols: _make_nvfp4_weight, test_fp8_merged_gemm_certified_cells, test_nvfp4_low_m_gemm_certified_cells, test_nvfp4_preq_low_m_gemm_certified_cells
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/clamped_relu2.py` added +323/-0 (323 lines); hunks: -0,0 +1,323; symbols: ClampedRelu2Kernel, __init__, __call__, _activate
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/residual/test_modeling_v2_wide_residual_reads.py` added +284/-0 (284 lines); hunks: -0,0 +1,284; symbols: _build_wide, test_wide_residual_reads_certified_cells, test_wide_residual_reads_fp8_certified_cells, test_wide_residual_reads_nvfp4_certified_cells
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/act_quant.py` added +277/-0 (277 lines); hunks: -0,0 +1,277; symbols: _asm, _f32, rcp_rn, rcp_approx_ftz
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/gemm/nvfp4_low_m.py
+@@ -0,0 +1,1744 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""NVFP4 projection at decode row counts with the activation quantization inside the kernel.
++``y[m, n] = bf16(alpha * sum_k Q(x)[m, k] * W[n, k])`` for ``m < M <= tile_n`` BF16 rows
++``x`` and an NVFP4 weight ``W`` (packed E2M1, one E4M3 scale per 16 values of K in the 128x4
++swizzled layout). ``Q`` is ``fp4_quantize``'s arithmetic with the projection's global activation
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/wide_residual.py
+@@ -0,0 +1,768 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""Wide residual stream update, reads and their RMSNorms in one launch.
++The decoder keeps ``S`` FP32 residual streams per token. A block first applies the pending
++write (``streams * retain + update * write``, one FMA after the rounded retain, as
++``torch.addcmul``), then mixes the streams with each read's factors, rounds the mix to BF16
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/gemm/fp8_merged.py
+@@ -0,0 +1,749 @@
+```
+
+### PR #24011 - [None][perf] Add low-M NVFP4 MoE engine and fused router ops for Nemotron Shortcut
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/24011
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/moe/__init__.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/moe/router.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/moe/routing_tail.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/moe/small_m_experts.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/fused_router.py` and 10 files; associated commits `7a010819ac36`
+- Generated inventory (not a manual audit): GitHub files API, 11 files, +3067/-0, 3078 patch lines available.
+
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/moe/small_m_experts.py` added +1486/-0 (1486 lines); hunks: -0,0 +1,1486; symbols: _round_bf16, _bf16_bits, _st_global_zero_v4, _red_add_f32
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/test_modeling_v2_small_m_nvfp4_moe.py` added +444/-0 (444 lines); hunks: -0,0 +1,444; symbols: _quantize_experts, _make_problem, _misalign_u8, test_small_m_nvfp4_moe_cells
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/small_m_nvfp4_moe.py` added +272/-0 (272 lines); hunks: -0,0 +1,272; symbols: SmallMNvfp4Moe, __call__, reference, is_valid
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/moe/router.py` added +247/-0 (247 lines); hunks: -0,0 +1,247; symbols: _router_partials, _select_experts, _splits, router_partials
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/small_m_nvfp4_preq_moe.py` added +243/-0 (243 lines); hunks: -0,0 +1,243; symbols: _dequantize_linear_nvfp4, SmallMNvfp4PreQMoe, __call__, reference
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/test_modeling_v2_fused_router.py` added +135/-0 (135 lines); hunks: -0,0 +1,135; symbols: _same_bits, _ref_routing_weights, test_fused_router_cells, test_routing_tail_cells
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/moe/routing_tail.py` added +89/-0 (89 lines); hunks: -0,0 +1,89; symbols: _selected_weights, supports_selected_weights, selected_weights_launch
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/fused_router.py` added +88/-0 (88 lines); hunks: -0,0 +1,88; symbols: FusedRouter, __call__, reference, is_valid
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/moe/small_m_experts.py
+@@ -0,0 +1,1486 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""Small-batch NVFP4 routed experts: FC1 -> activation -> FC2 in one persistent swap-AB launch.
++This engine builds on ``PersistentMoeEngine`` in ``kernels/blackwell/moe_persistent_engine.py``.
++The five pipeline methods ``_setup``, ``_a_atoms``, ``load_a``, ``_b_stage``, and ``mma`` come from
++``kernels/blackwell/moe_nvfp4_engine.py``.
+diff -- tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/test_modeling_v2_small_m_nvfp4_moe.py
+@@ -0,0 +1,444 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""Certified-cell and edge-case tests for SmallMNvfp4Moe and SmallMNvfp4PreQMoe."""
++from __future__ import annotations
++from collections.abc import Callable
++import pytest
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/moe/small_m_nvfp4_moe.py
+@@ -0,0 +1,272 @@
+```
+
+### PR #24016 - [None][perf] Add fused MTP embed+eh_norm single-format OpWrappers for Nemotron Shortcut
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/24016
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/mtp_eh_norm.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/norm/mtp_embed_eh_norm.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/norm/mtp_embed_eh_norm_fp8.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/norm/mtp_embed_eh_norm_nvfp4.py`, `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/norm/test_mtp_embed_eh_norm.py`; associated commits `f18465bdab8d`
+- Generated inventory (not a manual audit): GitHub files API, 7 files, +931/-0, 938 patch lines available.
+
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/norm/test_mtp_embed_eh_norm.py` added +344/-0 (344 lines); hunks: -0,0 +1,344; symbols: _unpack_e2m1, _swizzle_sf_indices, _scale_near_tie, _make_inputs
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/mtp_eh_norm.py` added +275/-0 (275 lines); hunks: -0,0 +1,275; symbols: _rcp_approx, _padded_rows, _padded_scale_cols, _sf_offset
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/norm/mtp_embed_eh_norm_fp8.py` added +105/-0 (105 lines); hunks: -0,0 +1,105; symbols: MtpEmbedEhNormFp8, __call__, reference, is_valid
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/norm/mtp_embed_eh_norm_nvfp4.py` added +102/-0 (102 lines); hunks: -0,0 +1,102; symbols: MtpEmbedEhNormNvfp4, __call__, reference, is_valid
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/norm/mtp_embed_eh_norm.py` added +101/-0 (101 lines); hunks: -0,0 +1,101; symbols: _mtp_embed_eh_norm_ref, MtpEmbedEhNorm, __call__, reference
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/norm/test_mtp_embed_eh_norm.py
+@@ -0,0 +1,344 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""Contract and parity tests for MtpEmbedEhNorm, MtpEmbedEhNormFp8, and MtpEmbedEhNormNvfp4."""
++from __future__ import annotations
++from collections.abc import Callable
++import pytest
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/mtp_eh_norm.py
+@@ -0,0 +1,275 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""Triton kernel for fused MTP embedding lookup + dual RMSNorm + optional FP8/NVFP4 quantization."""
++from __future__ import annotations
++import torch
++import triton
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/norm/mtp_embed_eh_norm_fp8.py
+@@ -0,0 +1,105 @@
+```
+
+### PR #24013 - [None][perf] Add GDP replay, cuDNN chunked prefill, and coalesced causal conv1d for Nemotron Shortcut
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/24013
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/gdp_replay.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/gdp_chunked.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/gdp_conv_prefill.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/gdp_norm.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/gdp_recurrent.py` and 31 files; associated commits `c42bbb3bff73`
+- Generated inventory (not a manual audit): GitHub files API, 31 files, +28907/-0, 13336 patch lines available.
+
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/ssm/test_gdp_prefill_ops.py` added +1190/-0 (1190 lines); hunks: -0,0 +1,1190; symbols: test_gdp_ops_cells_and_cpu_contracts, test_gdp_replay_provider_vendor_lock_and_copy_sites, _broken_import, _missing_submod
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/gdp_chunked.py` added +723/-0 (723 lines); hunks: -0,0 +1,723; symbols: _resolve_cudnn_gdp_fwd, _gather_state_to_fp32_kernel, _scatter_fp32_to_state_kernel, _zero_fresh_states_kernel
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/gdp_conv_prefill.py` added +358/-0 (358 lines); hunks: -0,0 +1,358; symbols: _byte_range, tensors_overlap, _has_overlapping_conv_buffers, _causal_conv1d_w4_silu_kernel
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/ssm/gdp_replay_decode.py` added +299/-0 (299 lines); hunks: -0,0 +1,299; symbols: _resolve_gdp_replay_op, _l2_normalize, GdpReplayDecode, __call__
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/ssm/gdp_chunked.py` added +248/-0 (248 lines); hunks: -0,0 +1,248; symbols: GdpStateGatherFp32, __call__, reference, is_valid
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/ssm/gdp_norm.py` added +190/-0 (190 lines); hunks: -0,0 +1,190; symbols: _resolve_fast_gated_rmsnorm, _is_aligned_strided_bf16, _supports_cute_gated_rmsnorm, gdp_gated_rmsnorm_fast
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/ops/ssm/gdp_conv_prefill.py` added +156/-0 (156 lines); hunks: -0,0 +1,156; symbols: GdpConvPrefill, __call__, reference, is_valid
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/gdp_replay.py` added +137/-0 (137 lines); hunks: -0,0 +1,137; symbols: prepare_replay_weights, _warmup_row_counts, _replay, warmup_replay_decode
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/ops/ssm/test_gdp_prefill_ops.py
+@@ -0,0 +1,1190 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""CPU contract and CUDA parity tests for Nemotron Shortcut GDP prefill and replay ops."""
++from __future__ import annotations
++import importlib
++import inspect
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/gdp_chunked.py
+@@ -0,0 +1,723 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""cuDNN chunked GDP prefill and FP16/FP32 state transfer kernels."""
++from __future__ import annotations
++import importlib
++from collections.abc import Sequence
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/ssm/gdp_conv_prefill.py
+@@ -0,0 +1,358 @@
+```
+
+### PR #24017 - [None][perf] Add opt-in BreakableCUDAGraph support for Nemotron Shortcut mixed/prefill steps
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/24017
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py`, `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/routing.py`, `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_breakable_prefill_graph.py`, `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_multimodal_frontend.py`, `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py`; associated commits `a5707c47d1bd`
+- Generated inventory (not a manual audit): GitHub files API, 8 files, +1597/-70, 1874 patch lines available.
+
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_breakable_prefill_graph.py` added +1264/-0 (1264 lines); hunks: -0,0 +1,1264; symbols: test_prepare_bcg_step_and_break_tail_zeroing, test_mtp_forward_slices_padded_tokens_and_clears_bcg_state, _DummyEplb, forward_scope
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py` modified +210/-56 (266 lines); hunks: -30,8 +30,14; -51,6 +57,28; symbols: _breakable_prefill_cuda_graph, _decode_left_uncompiled, _BcgStepState, forward
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py` modified +82/-6 (88 lines); hunks: -387,19 +387,91 @@ def test_rejects_torch_compile_and_piecewise_prefill(; -1003,6 +1075,10 @@ def test_routed_v2_target_declares_multimodal_feature_gat...; symbols: test_rejects_torch_compile_and_piecewise_prefill, test_accepts_breakable_prefill, test_rejects_incompatible_breakable_prefill_combinations, test_routed_v2_target_declares_multimodal_feature_gates
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/routing.py` modified +20/-2 (22 lines); hunks: -11,7 +11,7; -408,6 +408,25 @@ def route(model_config: Any, llm_args: Any, compute_capabil...; symbols: route
+- `tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_multimodal_frontend.py` modified +17/-2 (19 lines); hunks: -272,7 +272,7 @@ def test_chat_placeholder_and_disabled_encoder(; -286,7 +286,7 @@ def fake_decoder(**kw):; symbols: test_chat_placeholder_and_disabled_encoder, fake_decoder
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_breakable_prefill_graph.py
+@@ -0,0 +1,1264 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""Unit tests for breakable prefill CUDA graph support on ShortcutForCausalLM."""
++from __future__ import annotations
++import contextlib
++from types import SimpleNamespace
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/decoder.py
+@@ -30,8 +30,14 @@
++from tensorrt_llm._torch.pyexecutor.breakable_cuda_graph import (
++    eager_on_graph,
++    is_in_breakable_cuda_graph,
++)
++from tensorrt_llm._torch.utils import get_moe_graph_padding
++from tensorrt_llm.llmapi.llm_args import PrefillCudaGraphBackend
+diff -- tests/unittest/_torch/modeling_v2/models/nemotron_shortcut/test_routing.py
+@@ -387,19 +387,91 @@ def test_rejects_torch_compile_and_piecewise_prefill(
+```
+
+### PR #24419 - [None][fix] Pass HAS_FP4_CVT=True to _e2m1x2 in Nemotron Shortcut MTP NVFP4 kernel
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/24419
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/mtp_eh_norm.py`; associated commits `f28f31293cf0`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +1/-1, 9 patch lines available.
+
+- `tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/mtp_eh_norm.py` modified +1/-1 (2 lines); hunks: -140,7 +140,7 @@ def _mtp_embed_eh_norm_kernel(; symbols: _mtp_embed_eh_norm_kernel
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/nemotron_shortcut/kernels/dense/mtp_eh_norm.py
+@@ -140,7 +140,7 @@ def _mtp_embed_eh_norm_kernel(
+-        codes = (_e2m1x2(v_even, v_odd) & 0xFF).to(tl.uint8)
++        codes = (_e2m1x2(v_even, v_odd, HAS_FP4_CVT=True) & 0xFF).to(tl.uint8)
+```
 
 ## Gap-Closure Notes
 

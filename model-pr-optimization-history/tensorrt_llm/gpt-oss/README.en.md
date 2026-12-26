@@ -84,14 +84,14 @@
 | `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc8.yaml` | no retained PR matched this path |
 | `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp8_conc16.yaml` | no retained PR matched this path |
 | `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp8_conc2048.yaml` | no retained PR matched this path |
-| ... | 76 more files omitted from table; all were used for git tracing. |
+| ... | 59 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
+- Git timeline checked through [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f) on 2026-12-26
 - Git-traced PRs: 20
-- Extra PRs preserved from existing docs: 2
-- Total PRs in this document: 22
+- Extra PRs preserved from existing docs: 3
+- Total PRs in this document: 23
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -121,6 +121,7 @@
 | 2026-08-04 | [#17228](https://github.com/NVIDIA/TensorRT-LLM/pull/17228) | merged | [https://nvbugs/6533913][docs] Update pinned container for GPT OSS | `docs/source/blogs/tech_blog/blog09_Deploying_GPT_OSS_on_TRTLLM.md` |
 | 2026-08-10 | [#16942](https://github.com/NVIDIA/TensorRT-LLM/pull/16942) | merged | [None][feat] Opt GPT-OSS in to KV cache manager V2 by default | `tensorrt_llm/_torch/models/modeling_gpt_oss.py`, `tests/unittest/_torch/modeling/test_modeling_gpt_oss.py` |
 | 2026-08-13 | [#17597](https://github.com/NVIDIA/TensorRT-LLM/pull/17597) | merged | [None][fix] Remove obsolete GPT-OSS two-model Eagle3 tests | `tests/unittest/_torch/modeling/test_modeling_gpt_oss.py` |
+| 2026-12-17 | [#23407](https://github.com/NVIDIA/TensorRT-LLM/pull/23407) | merged | [#23406][fix] Guard legacy GptOssConfig rope_scaling_factor mapping for HF transformers>=5 | `tensorrt_llm/_torch/models/modeling_gpt_oss.py`, `tests/unittest/_torch/modeling/test_gpt_oss_config.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -801,6 +802,35 @@ diff -- tests/unittest/_torch/modeling/test_modeling_gpt_oss.py
 - Extracted files (not manually reviewed):
   - tests: `tests/unittest/_torch/modeling/test_modeling_gpt_oss.py` modified +0/-25
 - Risk and verification: The diff ships test coverage in `tests/unittest/_torch/modeling/test_modeling_gpt_oss.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23407 - [#23406][fix] Guard legacy GptOssConfig rope_scaling_factor mapping for HF transformers>=5
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23407
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_gpt_oss.py`, `tests/unittest/_torch/modeling/test_gpt_oss_config.py`; associated commits `aeb06574cc57`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +119/-2, 129 patch lines available.
+
+- `tensorrt_llm/_torch/models/modeling_gpt_oss.py` modified +5/-2 (7 lines); hunks: -604,8 +604,11 @@ def __init__(; symbols: __init__
+- `tests/unittest/_torch/modeling/test_gpt_oss_config.py` added +114/-0 (114 lines); hunks: -0,0 +1,114; symbols: _make_hf_gpt_oss_config, test_gpt_oss_hf_config_without_rope_scaling_factor, test_gpt_oss_hf_config_without_experts_per_token, test_gpt_oss_legacy_config_with_rope_scaling_factor
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_gpt_oss.py
+@@ -604,8 +604,11 @@ def __init__(
+-        # Map config to HF format.
+-        if hasattr(model_config.pretrained_config, 'num_experts'):
++        # Map legacy non-HF config to HF format.
++        if (hasattr(model_config.pretrained_config, 'num_experts')
++                and hasattr(model_config.pretrained_config, 'experts_per_token')
++                and hasattr(model_config.pretrained_config,
+diff -- tests/unittest/_torch/modeling/test_gpt_oss_config.py
+@@ -0,0 +1,114 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+```
 
 ## Gap-Closure Notes
 

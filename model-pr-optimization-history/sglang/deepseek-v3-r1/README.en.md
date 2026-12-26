@@ -7,16 +7,17 @@
 | `docs/cookbook/autoregressive/DeepSeek/DeepSeek-R1.mdx` | [#46271](https://github.com/sgl-project/sglang/pull/46271) |
 | `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3.mdx` | no retained PR matched this path |
 | `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_1.mdx` | no retained PR matched this path |
-| `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_2.mdx` | no retained PR matched this path |
+| `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_2.mdx` | [#49167](https://github.com/sgl-project/sglang/pull/49167) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/deepseek_r1.mdx` | no retained PR matched this path |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_r1.mdx` | no retained PR matched this path |
 | `docs/docs/references/multi_node_deployment/rbg_pd/deepseekv32_pd.mdx` | no retained PR matched this path |
 | `docs/scripts/tests/deepseek-r1-ascend.test.mjs` | [#46271](https://github.com/sgl-project/sglang/pull/46271) |
-| `docs/src/snippets/autoregressive/deepseek-r1-advanced-deployment.jsx` | no retained PR matched this path |
-| `docs/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx` | [#46271](https://github.com/sgl-project/sglang/pull/46271) |
-| `docs/src/snippets/autoregressive/deepseek-v3-deployment.jsx` | no retained PR matched this path |
-| `docs/src/snippets/autoregressive/deepseek-v31-deployment.jsx` | no retained PR matched this path |
-| `docs/src/snippets/autoregressive/deepseek-v32-deployment.jsx` | no retained PR matched this path |
+| `docs/scripts/tests/deepseek-v32-ascend.test.mjs` | [#49167](https://github.com/sgl-project/sglang/pull/49167) |
+| `docs/src/snippets/configs/deepseek-ai/deepseek-r1-advanced.jsx` | no retained PR matched this path |
+| `docs/src/snippets/configs/deepseek-ai/deepseek-r1-basic.jsx` | no retained PR matched this path |
+| `docs/src/snippets/configs/deepseek-ai/deepseek-v3.jsx` | no retained PR matched this path |
+| `docs/src/snippets/configs/deepseek-ai/deepseek-v31.jsx` | no retained PR matched this path |
+| `docs/src/snippets/configs/deepseek-ai/deepseek-v32.jsx` | [#49167](https://github.com/sgl-project/sglang/pull/49167) |
 | `examples/chat_template/tool_chat_template_deepseekv3.jinja` | [#5908](https://github.com/sgl-project/sglang/pull/5908), [#9525](https://github.com/sgl-project/sglang/pull/9525), [#10209](https://github.com/sgl-project/sglang/pull/10209) |
 | `examples/chat_template/tool_chat_template_deepseekv31.jinja` | [#9446](https://github.com/sgl-project/sglang/pull/9446), [#9895](https://github.com/sgl-project/sglang/pull/9895), [#14837](https://github.com/sgl-project/sglang/pull/14837) |
 | `examples/chat_template/tool_chat_template_deepseekv32.jinja` | [#11063](https://github.com/sgl-project/sglang/pull/11063) |
@@ -69,10 +70,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 113
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 114
 - Extra PRs preserved from existing docs: 224
-- Total PRs in this document: 337
+- Total PRs in this document: 338
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -417,6 +418,7 @@
 | 2026-11-17 | [#49384](https://github.com/sgl-project/sglang/pull/49384) | merged | [CI] [AMD] deepseek-r1: Align the MI35x MXFP4 TP4 MTP GSM8K gate with the non-MTP test | `test/registered/amd/accuracy/mi35x/test_deepseek_r1_mxfp4_tp4_mtp_mi35x.py` |
 | 2026-11-24 | [#43544](https://github.com/sgl-project/sglang/pull/43544) | merged | [Fix] function_call: Match the first buffered call in DeepSeek V3/V3.1 streaming | `python/sglang/srt/function_call/deepseekv31_detector.py`, `python/sglang/srt/function_call/deepseekv3_detector.py` |
 | 2026-12-07 | [#46271](https://github.com/sgl-project/sglang/pull/46271) | merged | [Doc] [NPU] cookbook: Add Ascend A3 deployment scenarios for DeepSeek-R1 (W4A8) | `docs/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx`, `docs/scripts/tests/deepseek-r1-ascend.test.mjs`, `docs/cookbook/autoregressive/DeepSeek/DeepSeek-R1.mdx` |
+| 2026-12-23 | [#49167](https://github.com/sgl-project/sglang/pull/49167) | merged | [Doc] [NPU] cookbook: Add Ascend A3 deployment scenarios for DeepSeek-v3.2 | `docs/src/snippets/configs/deepseek-ai/deepseek-v32.jsx`, `docs/scripts/tests/deepseek-v32-ascend.test.mjs`, `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_2.mdx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2364,14 +2366,11 @@ diff -- python/sglang/srt/model_executor/cuda_graph_runner.py
 - Link: https://github.com/sgl-project/sglang/pull/6151
 - Status/date: closed / 2025-05-18
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +39/-9, 116 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/model_executor/model_runner.py` modified +24/-4 (28 lines); hunks: -143,6 +143,7 @@ def __init__(; -977,6 +978,12 @@ def init_attention_backend(self):; symbols: __init__, init_attention_backend, init_double_sparsity_channel_config, apply_torch_tp, touching `__init__, init_attention_backend, init_double_sparsity_channel_config`; `python/sglang/srt/model_executor/cuda_graph_runner.py` modified +9/-5 (14 lines); hunks: -211,9 +211,13 @@ def __init__(self, model_runner: ModelRunner):; -445,7 +449,7 @@ def capture_one_batch_size(self, bs: int, forward: Callable):; symbols: __init__, capture_one_batch_size, replay_prepare, touching `__init__, capture_one_batch_size, replay_prepare`; `python/sglang/srt/server_args.py` modified +6/-0 (6 lines); hunks: -127,6 +127,7 @@ class ServerArgs:; -873,6 +874,11 @@ def add_cli_args(parser: argparse.ArgumentParser):; symbols: ServerArgs, add_cli_args, touching `ServerArgs, add_cli_args`.
-- Code diff details:
-  - `python/sglang/srt/model_executor/model_runner.py` modified +24/-4 (28 lines); hunks: -143,6 +143,7 @@ def __init__(; -977,6 +978,12 @@ def init_attention_backend(self):; symbols: __init__, init_attention_backend, init_double_sparsity_channel_config, apply_torch_tp
-  - `python/sglang/srt/model_executor/cuda_graph_runner.py` modified +9/-5 (14 lines); hunks: -211,9 +211,13 @@ def __init__(self, model_runner: ModelRunner):; -445,7 +449,7 @@ def capture_one_batch_size(self, bs: int, forward: Callable):; symbols: __init__, capture_one_batch_size, replay_prepare
-  - `python/sglang/srt/server_args.py` modified +6/-0 (6 lines); hunks: -127,6 +127,7 @@ class ServerArgs:; -873,6 +874,11 @@ def add_cli_args(parser: argparse.ArgumentParser):; symbols: ServerArgs, add_cli_args
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +39/-9, 116 patch lines available.
+
+- `python/sglang/srt/model_executor/model_runner.py` modified +24/-4 (28 lines); hunks: -143,6 +143,7 @@ def __init__(; -977,6 +978,12 @@ def init_attention_backend(self):; symbols: __init__, init_attention_backend, init_double_sparsity_channel_config, apply_torch_tp
+- `python/sglang/srt/model_executor/cuda_graph_runner.py` modified +9/-5 (14 lines); hunks: -211,9 +211,13 @@ def __init__(self, model_runner: ModelRunner):; -445,7 +449,7 @@ def capture_one_batch_size(self, bs: int, forward: Callable):; symbols: __init__, capture_one_batch_size, replay_prepare
+- `python/sglang/srt/server_args.py` modified +6/-0 (6 lines); hunks: -127,6 +127,7 @@ class ServerArgs:; -873,6 +874,11 @@ def add_cli_args(parser: argparse.ArgumentParser):; symbols: ServerArgs, add_cli_args
 
 ```diff
 diff -- python/sglang/srt/model_executor/model_runner.py
@@ -2393,10 +2392,6 @@ diff -- python/sglang/srt/model_executor/cuda_graph_runner.py
 diff -- python/sglang/srt/server_args.py
 @@ -127,6 +127,7 @@ class ServerArgs:
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/model_executor/model_runner.py` modified +24/-4; `python/sglang/srt/model_executor/cuda_graph_runner.py` modified +9/-5; `python/sglang/srt/server_args.py` modified +6/-0
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/model_executor/model_runner.py`, `python/sglang/srt/model_executor/cuda_graph_runner.py`, `python/sglang/srt/server_args.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #6655 - fix(deepseekv3): Fix DeepSeekV3Detector tool_index assignment and multi-tool call streaming support
 
@@ -3266,16 +3261,16 @@ diff -- python/sglang/srt/function_call/deepseekv3_detector.py
 - Link: https://github.com/sgl-project/sglang/pull/8311
 - Status/date: closed / 2025-07-28
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 219 files, +16292/-3879, 27289 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/models/glm4_moe.py` added +1035/-0 (1035 lines); hunks: -0,0 +1,1035; symbols: Glm4MoeMLP, __init__, forward, Glm4MoeAttention, touching `Glm4MoeMLP, __init__, forward`; `test/srt/test_function_call_parser.py` modified +639/-0 (639 lines); hunks: -6,10 +6,12; -507,7 +509,9 @@ def setUp(self):; symbols: setUp, test_pythonic_detector_ebnf, test_qwen25_detector_ebnf, test_glm45_detector_ebnf, touching `setUp, test_pythonic_detector_ebnf, test_qwen25_detector_ebnf`; `python/sglang/srt/layers/moe/ep_moe/layer.py` modified +211/-203 (414 lines); hunks: -47,13 +47,15; -64,6 +66,13; symbols: forward, EPMoE, _get_tile_tokens_dim, __init__, touching `forward, EPMoE, _get_tile_tokens_dim`; `test/srt/openai_server/function_call/test_openai_function_calling.py` modified +360/-4 (364 lines); hunks: -16,6 +16,20; -73,9 +87,13 @@ def test_function_calling_format(self):; symbols: TestOpenAIServerFunctionCalling, setUpClass, test_function_calling_format, _test_function_calling_multiturn, touching `TestOpenAIServerFunctionCalling, setUpClass, test_function_calling_format`.
-- Code diff details:
-  - `python/sglang/srt/models/glm4_moe.py` added +1035/-0 (1035 lines); hunks: -0,0 +1,1035; symbols: Glm4MoeMLP, __init__, forward, Glm4MoeAttention
-  - `test/srt/test_function_call_parser.py` modified +639/-0 (639 lines); hunks: -6,10 +6,12; -507,7 +509,9 @@ def setUp(self):; symbols: setUp, test_pythonic_detector_ebnf, test_qwen25_detector_ebnf, test_glm45_detector_ebnf
-  - `python/sglang/srt/layers/moe/ep_moe/layer.py` modified +211/-203 (414 lines); hunks: -47,13 +47,15; -64,6 +66,13; symbols: forward, EPMoE, _get_tile_tokens_dim, __init__
-  - `test/srt/openai_server/function_call/test_openai_function_calling.py` modified +360/-4 (364 lines); hunks: -16,6 +16,20; -73,9 +87,13 @@ def test_function_calling_format(self):; symbols: TestOpenAIServerFunctionCalling, setUpClass, test_function_calling_format, _test_function_calling_multiturn
-  - `python/sglang/srt/models/interns1.py` added +328/-0 (328 lines); hunks: -0,0 +1,328; symbols: InternS1ForConditionalGeneration, __init__, _update_hf_config, pixel_shuffle
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 219 files, +16292/-3879, 27289 patch lines available.
+
+- `python/sglang/srt/models/glm4_moe.py` added +1035/-0 (1035 lines); hunks: -0,0 +1,1035; symbols: Glm4MoeMLP, __init__, forward, Glm4MoeAttention
+- `test/srt/test_function_call_parser.py` modified +639/-0 (639 lines); hunks: -6,10 +6,12; -507,7 +509,9 @@ def setUp(self):; symbols: setUp, test_pythonic_detector_ebnf, test_qwen25_detector_ebnf, test_glm45_detector_ebnf
+- `python/sglang/srt/layers/moe/ep_moe/layer.py` modified +211/-203 (414 lines); hunks: -47,13 +47,15; -64,6 +66,13; symbols: forward, EPMoE, _get_tile_tokens_dim, __init__
+- `test/srt/openai_server/function_call/test_openai_function_calling.py` modified +360/-4 (364 lines); hunks: -16,6 +16,20; -73,9 +87,13 @@ def test_function_calling_format(self):; symbols: TestOpenAIServerFunctionCalling, setUpClass, test_function_calling_format, _test_function_calling_multiturn
+- `python/sglang/srt/models/interns1.py` added +328/-0 (328 lines); hunks: -0,0 +1,328; symbols: InternS1ForConditionalGeneration, __init__, _update_hf_config, pixel_shuffle
+- `python/sglang/srt/layers/quantization/fp8.py` modified +25/-247 (272 lines); hunks: -172,6 +172,7 @@ def get_quant_method(; -180,6 +181,8 @@ def get_quant_method(; symbols: get_quant_method, get_scaled_act_names, process_weights_after_loading
+- `python/sglang/srt/layers/moe/fused_moe_triton/fused_moe.py` modified +25/-224 (249 lines); hunks: -53,19 +53,14; -533,190 +528,6 @@ def fused_moe_kernel(; symbols: fused_moe_kernel, moe_align_block_size_stage1, moe_align_block_size_stage2, moe_align_block_size_stage3
+- `python/sglang/srt/model_executor/forward_batch_info.py` modified +201/-29 (230 lines); hunks: -38,6 +38,11; -48,6 +53,7; symbols: ForwardMode, is_prefill, is_decode, is_mixed
 
 ```diff
 diff -- python/sglang/srt/models/glm4_moe.py
@@ -3297,11 +3292,6 @@ diff -- test/srt/test_function_call_parser.py
 diff -- python/sglang/srt/layers/moe/ep_moe/layer.py
 @@ -47,13 +47,15 @@
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/models/glm4_moe.py` added +1035/-0; `python/sglang/srt/layers/moe/ep_moe/layer.py` modified +211/-203; `python/sglang/srt/models/interns1.py` added +328/-0; `python/sglang/srt/layers/quantization/fp8.py` modified +25/-247; `python/sglang/srt/layers/moe/fused_moe_triton/fused_moe.py` modified +25/-224; `python/sglang/srt/model_executor/forward_batch_info.py` modified +201/-29
-  - tests: `test/srt/test_function_call_parser.py` modified +639/-0; `test/srt/openai_server/function_call/test_openai_function_calling.py` modified +360/-4
-- Risk and verification: The selected diff files include tests in `test/srt/test_function_call_parser.py`, `test/srt/openai_server/function_call/test_openai_function_calling.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #8051 - Update batch size limitation of dsv3_router_gemm kernel to 16
 
@@ -3332,16 +3322,14 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 - Link: https://github.com/sgl-project/sglang/pull/7711
 - Status/date: closed / 2025-08-04
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +2127/-65, 2500 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/modelopt_quant.py` modified +335/-51 (386 lines); hunks: -2,7 +2,7; -29,10 +29,10; symbols: ModelOptFp4LinearMethod, __init__, create_weights, apply, touching `ModelOptFp4LinearMethod, __init__, create_weights`; `python/sglang/srt/models/deepseek_v2.py` modified +22/-6 (28 lines); hunks: -117,6 +117,8; -227,9 +229,10 @@ def __init__(; symbols: __init__, forward, forward_normal_dual_stream, touching `__init__, forward, forward_normal_dual_stream`; `python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +17/-7 (24 lines); hunks: -19,12 +19,20; -102,10 +110,13 @@ def __init__(; symbols: __init__, weight_loader, touching `__init__, weight_loader`; `python/sglang/srt/layers/quantization/petit.py` modified +4/-1 (5 lines); hunks: -21,6 +21,9; -104,7 +107,7 @@ def override_quantization_method(cls, hf_quant_cfg, user_qua...; symbols: override_quantization_method, is_petit_nvfp4_compatible, is_layer_excluded, touching `override_quantization_method, is_petit_nvfp4_compatible, is_layer_excluded`.
-- Code diff details:
-  - `python/sglang/srt/layers/quantization/modelopt_quant.py` modified +335/-51 (386 lines); hunks: -2,7 +2,7; -29,10 +29,10; symbols: ModelOptFp4LinearMethod, __init__, create_weights, apply
-  - `python/sglang/srt/models/deepseek_v2.py` modified +22/-6 (28 lines); hunks: -117,6 +117,8; -227,9 +229,10 @@ def __init__(; symbols: __init__, forward, forward_normal_dual_stream
-  - `python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +17/-7 (24 lines); hunks: -19,12 +19,20; -102,10 +110,13 @@ def __init__(; symbols: __init__, weight_loader
-  - `python/sglang/srt/layers/quantization/petit.py` modified +4/-1 (5 lines); hunks: -21,6 +21,9; -104,7 +107,7 @@ def override_quantization_method(cls, hf_quant_cfg, user_qua...; symbols: override_quantization_method, is_petit_nvfp4_compatible, is_layer_excluded
-  - `test/srt/trtllm/test_trtllm_moe.py` added +1341/-0 (1341 lines); hunks: -0,0 +1,1341; symbols: moe_args, __init__, moe_args_dequant, routing_reference
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 6 files, +2127/-65, 2500 patch lines available.
+
+- `python/sglang/srt/layers/quantization/modelopt_quant.py` modified +335/-51 (386 lines); hunks: -2,7 +2,7; -29,10 +29,10; symbols: ModelOptFp4LinearMethod, __init__, create_weights, apply
+- `python/sglang/srt/models/deepseek_v2.py` modified +22/-6 (28 lines); hunks: -117,6 +117,8; -227,9 +229,10 @@ def __init__(; symbols: __init__, forward, forward_normal_dual_stream
+- `python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +17/-7 (24 lines); hunks: -19,12 +19,20; -102,10 +110,13 @@ def __init__(; symbols: __init__, weight_loader
+- `python/sglang/srt/layers/quantization/petit.py` modified +4/-1 (5 lines); hunks: -21,6 +21,9; -104,7 +107,7 @@ def override_quantization_method(cls, hf_quant_cfg, user_qua...; symbols: override_quantization_method, is_petit_nvfp4_compatible, is_layer_excluded
+- `test/srt/trtllm/test_trtllm_moe.py` added +1341/-0 (1341 lines); hunks: -0,0 +1,1341; symbols: moe_args, __init__, moe_args_dequant, routing_reference
+- `test/srt/trtllm/utils.py` added +408/-0 (408 lines); hunks: -0,0 +1,408; symbols: ASSERT_DRV, getSMVersion, getCUDAVersion, is_bf16
 
 ```diff
 diff -- python/sglang/srt/layers/quantization/modelopt_quant.py
@@ -3363,11 +3351,6 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 diff -- python/sglang/srt/layers/moe/fused_moe_triton/layer.py
 @@ -19,12 +19,20 @@
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/layers/quantization/modelopt_quant.py` modified +335/-51; `python/sglang/srt/models/deepseek_v2.py` modified +22/-6; `python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +17/-7; `python/sglang/srt/layers/quantization/petit.py` modified +4/-1
-  - tests: `test/srt/trtllm/test_trtllm_moe.py` added +1341/-0; `test/srt/trtllm/utils.py` added +408/-0
-- Risk and verification: The selected diff files include tests in `test/srt/trtllm/test_trtllm_moe.py`, `test/srt/trtllm/utils.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #9525 - tool-call(dsv3): Improve deepseek-v3 chat template and tool_choice = `required`
 
@@ -3958,15 +3941,12 @@ diff -- python/sglang/srt/layers/attention/nsa/utils.py
 - Link: https://github.com/sgl-project/sglang/pull/11109
 - Status/date: closed / 2025-10-17
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +180/-25, 309 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/attention/nsa_backend.py` modified +146/-21 (167 lines); hunks: -149,7 +149,14 @@ def compute_cu_seqlens(seqlens: torch.Tensor) -> torch.Tensor:; -186,6 +193,14 @@ def __init__(self, model_runner: ModelRunner):; symbols: compute_cu_seqlens, NativeSparseAttnBackend, __init__, touching `compute_cu_seqlens, NativeSparseAttnBackend, __init__`; `python/sglang/srt/layers/attention/nsa/nsa_indexer.py` modified +11/-3 (14 lines); hunks: -373,6 +373,9 @@ def _get_topk_ragged(; -385,7 +388,9 @@ def _get_topk_ragged(; symbols: _get_topk_ragged, _forward, touching `_get_topk_ragged, _forward`; `python/sglang/srt/configs/model_config.py` modified +5/-1 (6 lines); hunks: -53,7 +53,11 @@ def is_deepseek_nsa(config: PretrainedConfig) -> bool:; symbols: is_deepseek_nsa, touching `is_deepseek_nsa`; `python/sglang/srt/speculative/eagle_worker.py` modified +18/-0 (18 lines); hunks: -225,6 +225,7 @@ def _create_decode_backend(self):; -247,6 +248,7 @@ def _create_draft_extend_backend(self):; symbols: _create_decode_backend, _create_draft_extend_backend, _create_flashmla_decode_backend, _create_nsa_decode_backend, touching `_create_decode_backend, _create_draft_extend_backend, _create_flashmla_decode_backend`.
-- Code diff details:
-  - `python/sglang/srt/layers/attention/nsa_backend.py` modified +146/-21 (167 lines); hunks: -149,7 +149,14 @@ def compute_cu_seqlens(seqlens: torch.Tensor) -> torch.Tensor:; -186,6 +193,14 @@ def __init__(self, model_runner: ModelRunner):; symbols: compute_cu_seqlens, NativeSparseAttnBackend, __init__
-  - `python/sglang/srt/layers/attention/nsa/nsa_indexer.py` modified +11/-3 (14 lines); hunks: -373,6 +373,9 @@ def _get_topk_ragged(; -385,7 +388,9 @@ def _get_topk_ragged(; symbols: _get_topk_ragged, _forward
-  - `python/sglang/srt/configs/model_config.py` modified +5/-1 (6 lines); hunks: -53,7 +53,11 @@ def is_deepseek_nsa(config: PretrainedConfig) -> bool:; symbols: is_deepseek_nsa
-  - `python/sglang/srt/speculative/eagle_worker.py` modified +18/-0 (18 lines); hunks: -225,6 +225,7 @@ def _create_decode_backend(self):; -247,6 +248,7 @@ def _create_draft_extend_backend(self):; symbols: _create_decode_backend, _create_draft_extend_backend, _create_flashmla_decode_backend, _create_nsa_decode_backend
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +180/-25, 309 patch lines available.
+
+- `python/sglang/srt/layers/attention/nsa_backend.py` modified +146/-21 (167 lines); hunks: -149,7 +149,14 @@ def compute_cu_seqlens(seqlens: torch.Tensor) -> torch.Tensor:; -186,6 +193,14 @@ def __init__(self, model_runner: ModelRunner):; symbols: compute_cu_seqlens, NativeSparseAttnBackend, __init__
+- `python/sglang/srt/layers/attention/nsa/nsa_indexer.py` modified +11/-3 (14 lines); hunks: -373,6 +373,9 @@ def _get_topk_ragged(; -385,7 +388,9 @@ def _get_topk_ragged(; symbols: _get_topk_ragged, _forward
+- `python/sglang/srt/configs/model_config.py` modified +5/-1 (6 lines); hunks: -53,7 +53,11 @@ def is_deepseek_nsa(config: PretrainedConfig) -> bool:; symbols: is_deepseek_nsa
+- `python/sglang/srt/speculative/eagle_worker.py` modified +18/-0 (18 lines); hunks: -225,6 +225,7 @@ def _create_decode_backend(self):; -247,6 +248,7 @@ def _create_draft_extend_backend(self):; symbols: _create_decode_backend, _create_draft_extend_backend, _create_flashmla_decode_backend, _create_nsa_decode_backend
 
 ```diff
 diff -- python/sglang/srt/layers/attention/nsa_backend.py
@@ -3988,10 +3968,6 @@ diff -- python/sglang/srt/layers/attention/nsa/nsa_indexer.py
 diff -- python/sglang/srt/configs/model_config.py
 @@ -53,7 +53,11 @@ def is_deepseek_nsa(config: PretrainedConfig) -> bool:
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/layers/attention/nsa_backend.py` modified +146/-21; `python/sglang/srt/layers/attention/nsa/nsa_indexer.py` modified +11/-3; `python/sglang/srt/configs/model_config.py` modified +5/-1; `python/sglang/srt/speculative/eagle_worker.py` modified +18/-0
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/attention/nsa_backend.py`, `python/sglang/srt/layers/attention/nsa/nsa_indexer.py`, `python/sglang/srt/configs/model_config.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #11652 - [Spec Decoding] Support MTP for dsv3.2
 
@@ -7639,16 +7615,16 @@ diff -- python/sglang/srt/server_args.py
 - Link: https://github.com/sgl-project/sglang/pull/22950
 - Status/date: closed / 2026-04-21
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 11 files, +597/-64, 850 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0 (8 lines); hunks: -19,6 +19,10 @@ def __init__(; -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):; symbols: __init__, BaseReasoningFormatDetector, providing, MiniMaxAppendThinkDetector, touching `__init__, BaseReasoningFormatDetector, providing`; `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__, touching `__init__`; `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0 (238 lines); hunks: -0,0 +1,238; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator, touching `_MockReqToTokenPool, __init__, write`; `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0 (220 lines); hunks: -0,0 +1,220; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator, touching `_MockReqToTokenPool, __init__, write`.
-- Code diff details:
-  - `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0 (8 lines); hunks: -19,6 +19,10 @@ def __init__(; -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):; symbols: __init__, BaseReasoningFormatDetector, providing, MiniMaxAppendThinkDetector
-  - `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__
-  - `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0 (238 lines); hunks: -0,0 +1,238; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator
-  - `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0 (220 lines); hunks: -0,0 +1,220; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator
-  - `python/sglang/srt/mem_cache/mamba_radix_cache.py` modified +62/-50 (112 lines); hunks: -28,7 +28,6; -45,6 +44,7; symbols: cache_finished_req, _skip_cache_unfinished_req
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 11 files, +597/-64, 850 patch lines available.
+
+- `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0 (8 lines); hunks: -19,6 +19,10 @@ def __init__(; -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):; symbols: __init__, BaseReasoningFormatDetector, providing, MiniMaxAppendThinkDetector
+- `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__
+- `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0 (238 lines); hunks: -0,0 +1,238; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator
+- `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0 (220 lines); hunks: -0,0 +1,220; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator
+- `python/sglang/srt/mem_cache/mamba_radix_cache.py` modified +62/-50 (112 lines); hunks: -28,7 +28,6; -45,6 +44,7; symbols: cache_finished_req, _skip_cache_unfinished_req
+- `python/sglang/srt/mem_cache/radix_cache_cpp.py` modified +27/-14 (41 lines); hunks: -16,6 +16,7; -176,23 +177,28 @@ def cache_finished_req(self, req: Req, is_insert: bool = T...; symbols: cache_finished_req, cache_unfinished_req, pretty_print
+- `python/sglang/srt/mem_cache/common.py` modified +22/-0 (22 lines); hunks: -462,6 +462,28 @@ def alloc_for_decode(batch: ScheduleBatch, token_per_req: i...; symbols: alloc_for_decode, maybe_strip_thinking_tokens, release_kv_cache
+- `python/sglang/srt/mem_cache/radix_cache.py` modified +7/-0 (7 lines); hunks: -52,6 +52,7; -478,6 +479,9 @@ def cache_finished_req(self, req: Req, is_insert: bool = True):; symbols: cache_finished_req, cache_unfinished_req
 
 ```diff
 diff -- python/sglang/srt/parser/reasoning_parser.py
@@ -7670,11 +7646,6 @@ diff -- test/registered/unit/mem_cache/test_radix_cache_thinking.py
 +from sglang.srt.mem_cache.cache_init_params import CacheInitParams
 +from sglang.srt.mem_cache.common import maybe_strip_thinking_tokens
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0; `python/sglang/srt/configs/model_config.py` modified +1/-0; `python/sglang/srt/mem_cache/mamba_radix_cache.py` modified +62/-50; `python/sglang/srt/mem_cache/radix_cache_cpp.py` modified +27/-14; `python/sglang/srt/mem_cache/common.py` modified +22/-0; `python/sglang/srt/mem_cache/radix_cache.py` modified +7/-0
-  - tests: `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0; `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0
-- Risk and verification: The selected diff files include tests in `test/registered/unit/mem_cache/test_radix_cache_thinking.py`, `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #22774 - [MUSA][16/N] Add MUSA backend support for layers and DeepSeek models (V2/V3/R1)
 
@@ -7722,15 +7693,12 @@ diff -- python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py
 - Link: https://github.com/sgl-project/sglang/pull/23195
 - Status/date: closed / 2026-05-02
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 4 files, +138/-14, 186 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `test/registered/unit/models/test_deepseek_v2_attention_mla.py` added +111/-0 (111 lines); hunks: -0,0 +1,111; symbols: TestDeepseekV2AttentionMLA, _make_attn, test_get_fused_qkv_a_proj_weight_returns_none_when_missing, test_can_use_min_latency_fused_a_gemm_preserves_bf16_path, touching `TestDeepseekV2AttentionMLA, _make_attn, test_get_fused_qkv_a_proj_weight_returns_none_when_missing`; `python/sglang/srt/models/deepseek_v2.py` modified +18/-9 (27 lines); hunks: -1135,6 +1135,23 @@ class DeepseekV2AttentionMLA(; -1351,15 +1368,7 @@ def __init__(; symbols: DeepseekV2AttentionMLA, _get_fused_qkv_a_proj_weight, _can_use_min_latency_fused_a_gemm, __init__, touching `DeepseekV2AttentionMLA, _get_fused_qkv_a_proj_weight, _can_use_min_latency_fused_a_gemm`; `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_cpu.py` modified +5/-4 (9 lines); hunks: -29,15 +29,16 @@ def init_mla_fused_rope_cpu_forward(self: DeepseekV2Attentio...; symbols: init_mla_fused_rope_cpu_forward, touching `init_mla_fused_rope_cpu_forward`; `python/sglang/srt/models/deepseek_common/attention_backend_handler.py` modified +4/-1 (5 lines); hunks: -29,7 +29,10 @@ def _dispatch_mla_subtype(attn, forward_batch):; symbols: _dispatch_mla_subtype, touching `_dispatch_mla_subtype`.
-- Code diff details:
-  - `test/registered/unit/models/test_deepseek_v2_attention_mla.py` added +111/-0 (111 lines); hunks: -0,0 +1,111; symbols: TestDeepseekV2AttentionMLA, _make_attn, test_get_fused_qkv_a_proj_weight_returns_none_when_missing, test_can_use_min_latency_fused_a_gemm_preserves_bf16_path
-  - `python/sglang/srt/models/deepseek_v2.py` modified +18/-9 (27 lines); hunks: -1135,6 +1135,23 @@ class DeepseekV2AttentionMLA(; -1351,15 +1368,7 @@ def __init__(; symbols: DeepseekV2AttentionMLA, _get_fused_qkv_a_proj_weight, _can_use_min_latency_fused_a_gemm, __init__
-  - `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_cpu.py` modified +5/-4 (9 lines); hunks: -29,15 +29,16 @@ def init_mla_fused_rope_cpu_forward(self: DeepseekV2Attentio...; symbols: init_mla_fused_rope_cpu_forward
-  - `python/sglang/srt/models/deepseek_common/attention_backend_handler.py` modified +4/-1 (5 lines); hunks: -29,7 +29,10 @@ def _dispatch_mla_subtype(attn, forward_batch):; symbols: _dispatch_mla_subtype
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +138/-14, 186 patch lines available.
+
+- `test/registered/unit/models/test_deepseek_v2_attention_mla.py` added +111/-0 (111 lines); hunks: -0,0 +1,111; symbols: TestDeepseekV2AttentionMLA, _make_attn, test_get_fused_qkv_a_proj_weight_returns_none_when_missing, test_can_use_min_latency_fused_a_gemm_preserves_bf16_path
+- `python/sglang/srt/models/deepseek_v2.py` modified +18/-9 (27 lines); hunks: -1135,6 +1135,23 @@ class DeepseekV2AttentionMLA(; -1351,15 +1368,7 @@ def __init__(; symbols: DeepseekV2AttentionMLA, _get_fused_qkv_a_proj_weight, _can_use_min_latency_fused_a_gemm, __init__
+- `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_cpu.py` modified +5/-4 (9 lines); hunks: -29,15 +29,16 @@ def init_mla_fused_rope_cpu_forward(self: DeepseekV2Attentio...; symbols: init_mla_fused_rope_cpu_forward
+- `python/sglang/srt/models/deepseek_common/attention_backend_handler.py` modified +4/-1 (5 lines); hunks: -29,7 +29,10 @@ def _dispatch_mla_subtype(attn, forward_batch):; symbols: _dispatch_mla_subtype
 
 ```diff
 diff -- test/registered/unit/models/test_deepseek_v2_attention_mla.py
@@ -7752,11 +7720,6 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 diff -- python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_cpu.py
 @@ -29,15 +29,16 @@ def init_mla_fused_rope_cpu_forward(self: DeepseekV2AttentionMLA):
 ```
-
-- Extracted files (not manually reviewed):
-  - tests: `test/registered/unit/models/test_deepseek_v2_attention_mla.py` added +111/-0
-  - runtime: `python/sglang/srt/models/deepseek_v2.py` modified +18/-9; `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_cpu.py` modified +5/-4; `python/sglang/srt/models/deepseek_common/attention_backend_handler.py` modified +4/-1
-- Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_deepseek_v2_attention_mla.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #24356 - [Intel GPU] Enable DeepSeek V3.2 inference on XPU
 
@@ -10103,14 +10066,11 @@ diff -- python/sglang/srt/batch_overlap/two_batch_overlap.py
 - Link: https://github.com/sgl-project/sglang/pull/6011
 - Status/date: closed / 2026-06-10
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +70/-3, 101 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/attention/flashinfer_mla_backend.py` modified +2/-0 (2 lines); hunks: -634,6 +634,7 @@ def call_begin_forward(; -651,6 +652,7 @@ def call_begin_forward(; symbols: call_begin_forward, touching `call_begin_forward`; `test/srt/test_mla_flashinfer.py` modified +61/-0 (61 lines); hunks: -162,6 +162,67 @@ def test_gsm8k(self):; symbols: test_gsm8k, TestFlashinferMLAMTPTopK, setUpClass, tearDownClass, touching `test_gsm8k, TestFlashinferMLAMTPTopK, setUpClass`; `python/sglang/srt/speculative/eagle_worker.py` modified +7/-3 (10 lines); hunks: -346,9 +346,13 @@ def draft(self, batch: ScheduleBatch):; symbols: draft, touching `draft`.
-- Code diff details:
-  - `python/sglang/srt/layers/attention/flashinfer_mla_backend.py` modified +2/-0 (2 lines); hunks: -634,6 +634,7 @@ def call_begin_forward(; -651,6 +652,7 @@ def call_begin_forward(; symbols: call_begin_forward
-  - `test/srt/test_mla_flashinfer.py` modified +61/-0 (61 lines); hunks: -162,6 +162,67 @@ def test_gsm8k(self):; symbols: test_gsm8k, TestFlashinferMLAMTPTopK, setUpClass, tearDownClass
-  - `python/sglang/srt/speculative/eagle_worker.py` modified +7/-3 (10 lines); hunks: -346,9 +346,13 @@ def draft(self, batch: ScheduleBatch):; symbols: draft
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +70/-3, 101 patch lines available.
+
+- `python/sglang/srt/layers/attention/flashinfer_mla_backend.py` modified +2/-0 (2 lines); hunks: -634,6 +634,7 @@ def call_begin_forward(; -651,6 +652,7 @@ def call_begin_forward(; symbols: call_begin_forward
+- `test/srt/test_mla_flashinfer.py` modified +61/-0 (61 lines); hunks: -162,6 +162,67 @@ def test_gsm8k(self):; symbols: test_gsm8k, TestFlashinferMLAMTPTopK, setUpClass, tearDownClass
+- `python/sglang/srt/speculative/eagle_worker.py` modified +7/-3 (10 lines); hunks: -346,9 +346,13 @@ def draft(self, batch: ScheduleBatch):; symbols: draft
 
 ```diff
 diff -- python/sglang/srt/layers/attention/flashinfer_mla_backend.py
@@ -10132,11 +10092,6 @@ diff -- python/sglang/srt/speculative/eagle_worker.py
 -                    "page_size > 1 and top_k > 1 are not supported."
 -                )
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/layers/attention/flashinfer_mla_backend.py` modified +2/-0; `python/sglang/srt/speculative/eagle_worker.py` modified +7/-3
-  - tests: `test/srt/test_mla_flashinfer.py` modified +61/-0
-- Risk and verification: The selected diff files include tests in `test/srt/test_mla_flashinfer.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #27964 - [Spec] Retire Spec V1
 
@@ -10186,16 +10141,15 @@ diff -- python/sglang/srt/arg_groups/speculative_hook.py
 - Link: https://github.com/sgl-project/sglang/pull/15315
 - Status/date: closed / 2026-06-11
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +58/-11, 205 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/moe/cutlass_w4a8_moe.py` modified +6/-0 (6 lines); hunks: -170,6 +170,7 @@ def cutlass_w4a8_moe(; -193,6 +194,7 @@ def cutlass_w4a8_moe(; symbols: cutlass_w4a8_moe, cutlass_w4a8_moe_deepep_normal, cutlass_w4a8_moe_deepep_ll, touching `cutlass_w4a8_moe, cutlass_w4a8_moe_deepep_normal, cutlass_w4a8_moe_deepep_ll`; `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +38/-6 (44 lines); hunks: -79,10 +79,12 @@ void dispatch_w4a8_moe_mm_sm90(; -114,6 +116,20 @@ void dispatch_w4a8_moe_mm_sm90(; `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3 (9 lines); hunks: -23,7 +23,8 @@ void cutlass_w4a8_moe_mm_sm90(; -49,7 +50,8 @@ void cutlass_w4a8_moe_mm(; `sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0 (4 lines); hunks: -57,6 +57,7 @@ def cutlass_w4a8_moe_mm(; -83,6 +84,8 @@ def cutlass_w4a8_moe_mm(; symbols: cutlass_w4a8_moe_mm, touching `cutlass_w4a8_moe_mm`.
-- Code diff details:
-  - `python/sglang/srt/layers/moe/cutlass_w4a8_moe.py` modified +6/-0 (6 lines); hunks: -170,6 +170,7 @@ def cutlass_w4a8_moe(; -193,6 +194,7 @@ def cutlass_w4a8_moe(; symbols: cutlass_w4a8_moe, cutlass_w4a8_moe_deepep_normal, cutlass_w4a8_moe_deepep_ll
-  - `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +38/-6 (44 lines); hunks: -79,10 +79,12 @@ void dispatch_w4a8_moe_mm_sm90(; -114,6 +116,20 @@ void dispatch_w4a8_moe_mm_sm90(
-  - `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3 (9 lines); hunks: -23,7 +23,8 @@ void cutlass_w4a8_moe_mm_sm90(; -49,7 +50,8 @@ void cutlass_w4a8_moe_mm(
-  - `sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0 (4 lines); hunks: -57,6 +57,7 @@ def cutlass_w4a8_moe_mm(; -83,6 +84,8 @@ def cutlass_w4a8_moe_mm(; symbols: cutlass_w4a8_moe_mm
-  - `sgl-kernel/include/sgl_kernel_ops.h` modified +2/-1 (3 lines); hunks: -459,7 +459,8 @@ void cutlass_w4a8_moe_mm(
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 7 files, +58/-11, 205 patch lines available.
+
+- `python/sglang/srt/layers/moe/cutlass_w4a8_moe.py` modified +6/-0 (6 lines); hunks: -170,6 +170,7 @@ def cutlass_w4a8_moe(; -193,6 +194,7 @@ def cutlass_w4a8_moe(; symbols: cutlass_w4a8_moe, cutlass_w4a8_moe_deepep_normal, cutlass_w4a8_moe_deepep_ll
+- `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +38/-6 (44 lines); hunks: -79,10 +79,12 @@ void dispatch_w4a8_moe_mm_sm90(; -114,6 +116,20 @@ void dispatch_w4a8_moe_mm_sm90(
+- `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3 (9 lines); hunks: -23,7 +23,8 @@ void cutlass_w4a8_moe_mm_sm90(; -49,7 +50,8 @@ void cutlass_w4a8_moe_mm(
+- `sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0 (4 lines); hunks: -57,6 +57,7 @@ def cutlass_w4a8_moe_mm(; -83,6 +84,8 @@ def cutlass_w4a8_moe_mm(; symbols: cutlass_w4a8_moe_mm
+- `sgl-kernel/include/sgl_kernel_ops.h` modified +2/-1 (3 lines); hunks: -459,7 +459,8 @@ void cutlass_w4a8_moe_mm(
+- `sgl-kernel/csrc/common_extension.cc` modified +1/-1 (2 lines); hunks: -297,7 +297,7 @@ TORCH_LIBRARY_FRAGMENT(sgl_kernel, m) {
+- `python/sglang/test/test_cutlass_w4a8_moe.py` modified +1/-0 (1 lines); hunks: -225,6 +225,7 @@ def cutlass_moe(; symbols: cutlass_moe
 
 ```diff
 diff -- python/sglang/srt/layers/moe/cutlass_w4a8_moe.py
@@ -10217,12 +10171,6 @@ diff -- sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu
 diff -- sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu
 @@ -23,7 +23,8 @@ void cutlass_w4a8_moe_mm_sm90(
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/layers/moe/cutlass_w4a8_moe.py` modified +6/-0
-  - other: `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +38/-6; `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3; `sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0; `sgl-kernel/include/sgl_kernel_ops.h` modified +2/-1; `sgl-kernel/csrc/common_extension.cc` modified +1/-1
-  - tests: `python/sglang/test/test_cutlass_w4a8_moe.py` modified +1/-0
-- Risk and verification: The selected diff files include tests in `python/sglang/test/test_cutlass_w4a8_moe.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #27956 - Use the correct wrapper for `fp4_quantize`
 
@@ -11112,12 +11060,9 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 - Link: https://github.com/sgl-project/sglang/pull/22268
 - Status/date: closed / 2026-06-27
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +5/-0, 17 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/models/deepseek_v2.py` modified +5/-0 (5 lines); hunks: -1562,11 +1562,16 @@ def prepare_qkv_latent(; symbols: prepare_qkv_latent, touching `prepare_qkv_latent`.
-- Code diff details:
-  - `python/sglang/srt/models/deepseek_v2.py` modified +5/-0 (5 lines); hunks: -1562,11 +1562,16 @@ def prepare_qkv_latent(; symbols: prepare_qkv_latent
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +5/-0, 17 patch lines available.
+
+- `python/sglang/srt/models/deepseek_v2.py` modified +5/-0 (5 lines); hunks: -1562,11 +1562,16 @@ def prepare_qkv_latent(; symbols: prepare_qkv_latent
 
 ```diff
 diff -- python/sglang/srt/models/deepseek_v2.py
@@ -11128,10 +11073,6 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 +        is_lora_wrapped = hasattr(self.fused_qkv_a_proj_with_mqa, "base_layer")
 +            and not is_lora_wrapped
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/models/deepseek_v2.py` modified +5/-0
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/deepseek_v2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #29463 - [DeepSeek V3] Reland: run routed experts on main stream in dual-stream MoE
 
@@ -11307,16 +11248,16 @@ diff -- python/sglang/srt/models/deepseek_common/attention_forward_methods/forwa
 - Link: https://github.com/sgl-project/sglang/pull/18892
 - Status/date: closed / 2026-08-05
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 9 files, +1284/-0, 1299 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/jit_kernel/csrc/gemm/dsv3_fused_a_gemm.cuh` added +602/-0 (602 lines); hunks: -0,0 +1,602; symbols: Type, touching `Type`; `python/sglang/jit_kernel/csrc/gemm/dsv3_router_gemm.cuh` added +176/-0 (176 lines); hunks: -0,0 +1,176; `python/sglang/jit_kernel/benchmark/bench_dsv3_router_gemm.py` added +118/-0 (118 lines); hunks: -0,0 +1,118; symbols: benchmark_bf16, tflops, benchmark_fp32, touching `benchmark_bf16, tflops, benchmark_fp32`; `python/sglang/jit_kernel/benchmark/bench_dsv3_fused_a_gemm.py` added +83/-0 (83 lines); hunks: -0,0 +1,83; symbols: _make_inputs, benchmark, tflops, touching `_make_inputs, benchmark, tflops`.
-- Code diff details:
-  - `python/sglang/jit_kernel/csrc/gemm/dsv3_fused_a_gemm.cuh` added +602/-0 (602 lines); hunks: -0,0 +1,602; symbols: Type
-  - `python/sglang/jit_kernel/csrc/gemm/dsv3_router_gemm.cuh` added +176/-0 (176 lines); hunks: -0,0 +1,176
-  - `python/sglang/jit_kernel/benchmark/bench_dsv3_router_gemm.py` added +118/-0 (118 lines); hunks: -0,0 +1,118; symbols: benchmark_bf16, tflops, benchmark_fp32
-  - `python/sglang/jit_kernel/benchmark/bench_dsv3_fused_a_gemm.py` added +83/-0 (83 lines); hunks: -0,0 +1,83; symbols: _make_inputs, benchmark, tflops
-  - `python/sglang/jit_kernel/dsv3_fused_a_gemm.py` added +82/-0 (82 lines); hunks: -0,0 +1,82; symbols: _jit_dsv3_fused_a_gemm_module, jit_dsv3_fused_a_gemm, dsv3_fused_a_gemm
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 9 files, +1284/-0, 1299 patch lines available.
+
+- `python/sglang/jit_kernel/csrc/gemm/dsv3_fused_a_gemm.cuh` added +602/-0 (602 lines); hunks: -0,0 +1,602; symbols: Type
+- `python/sglang/jit_kernel/csrc/gemm/dsv3_router_gemm.cuh` added +176/-0 (176 lines); hunks: -0,0 +1,176
+- `python/sglang/jit_kernel/benchmark/bench_dsv3_router_gemm.py` added +118/-0 (118 lines); hunks: -0,0 +1,118; symbols: benchmark_bf16, tflops, benchmark_fp32
+- `python/sglang/jit_kernel/benchmark/bench_dsv3_fused_a_gemm.py` added +83/-0 (83 lines); hunks: -0,0 +1,83; symbols: _make_inputs, benchmark, tflops
+- `python/sglang/jit_kernel/dsv3_fused_a_gemm.py` added +82/-0 (82 lines); hunks: -0,0 +1,82; symbols: _jit_dsv3_fused_a_gemm_module, jit_dsv3_fused_a_gemm, dsv3_fused_a_gemm
+- `python/sglang/jit_kernel/dsv3_router_gemm.py` added +76/-0 (76 lines); hunks: -0,0 +1,76; symbols: _jit_dsv3_router_gemm_module, jit_dsv3_router_gemm, dsv3_router_gemm
+- `python/sglang/jit_kernel/tests/test_dsv3_fused_a_gemm.py` added +69/-0 (69 lines); hunks: -0,0 +1,69; symbols: test_jit_vs_torch_matmul, test_jit_vs_aot
+- `python/sglang/jit_kernel/tests/test_dsv3_router_gemm.py` added +61/-0 (61 lines); hunks: -0,0 +1,61; symbols: test_jit_vs_torch_matmul, test_jit_vs_aot
 
 ```diff
 diff -- python/sglang/jit_kernel/csrc/gemm/dsv3_fused_a_gemm.cuh
@@ -11339,22 +11280,14 @@ diff -- python/sglang/jit_kernel/benchmark/bench_dsv3_router_gemm.py
 @@ -0,0 +1,118 @@
 ```
 
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/jit_kernel/csrc/gemm/dsv3_fused_a_gemm.cuh` added +602/-0; `python/sglang/jit_kernel/csrc/gemm/dsv3_router_gemm.cuh` added +176/-0; `python/sglang/jit_kernel/benchmark/bench_dsv3_router_gemm.py` added +118/-0; `python/sglang/jit_kernel/benchmark/bench_dsv3_fused_a_gemm.py` added +83/-0; `python/sglang/jit_kernel/dsv3_fused_a_gemm.py` added +82/-0; `python/sglang/jit_kernel/dsv3_router_gemm.py` added +76/-0
-  - tests: `python/sglang/jit_kernel/tests/test_dsv3_fused_a_gemm.py` added +69/-0; `python/sglang/jit_kernel/tests/test_dsv3_router_gemm.py` added +61/-0
-- Risk and verification: The selected diff files include tests in `python/sglang/jit_kernel/tests/test_dsv3_fused_a_gemm.py`, `python/sglang/jit_kernel/tests/test_dsv3_router_gemm.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #21526 - Fix aiter router GEMM regression for non-DSR1 MoE models on ROCm gfx95
 
 - Link: https://github.com/sgl-project/sglang/pull/21526
 - Status/date: closed / 2026-08-10
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +1/-0, 8 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/models/deepseek_v2.py` modified +1/-0 (1 lines); hunks: -330,6 +330,7 @@ def forward(; symbols: forward, touching `forward`.
-- Code diff details:
-  - `python/sglang/srt/models/deepseek_v2.py` modified +1/-0 (1 lines); hunks: -330,6 +330,7 @@ def forward(; symbols: forward
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +1/-0, 8 patch lines available.
+
+- `python/sglang/srt/models/deepseek_v2.py` modified +1/-0 (1 lines); hunks: -330,6 +330,7 @@ def forward(; symbols: forward
 
 ```diff
 diff -- python/sglang/srt/models/deepseek_v2.py
@@ -11362,21 +11295,14 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 +                and hidden_states.shape[1] == 7168  # tuned for DSR1/V3
 ```
 
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/models/deepseek_v2.py` modified +1/-0
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/deepseek_v2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
-
 ### PR #6738 - Partially supports using MHA kernels in MLA forward when page-size > 1.
 
 - Link: https://github.com/sgl-project/sglang/pull/6738
 - Status/date: closed / 2026-08-13
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +41/-0, 83 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/models/deepseek_v2.py` modified +41/-0 (41 lines); hunks: -152,6 +152,10 @@ class AttnForwardMethod(IntEnum):; -1005,6 +1009,7 @@ def _dispatch_mla_subtype():; symbols: AttnForwardMethod, _dispatch_mla_subtype, forward_prepare, forward_core, touching `AttnForwardMethod, _dispatch_mla_subtype, forward_prepare`.
-- Code diff details:
-  - `python/sglang/srt/models/deepseek_v2.py` modified +41/-0 (41 lines); hunks: -152,6 +152,10 @@ class AttnForwardMethod(IntEnum):; -1005,6 +1009,7 @@ def _dispatch_mla_subtype():; symbols: AttnForwardMethod, _dispatch_mla_subtype, forward_prepare, forward_core
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +41/-0, 83 patch lines available.
+
+- `python/sglang/srt/models/deepseek_v2.py` modified +41/-0 (41 lines); hunks: -152,6 +152,10 @@ class AttnForwardMethod(IntEnum):; -1005,6 +1009,7 @@ def _dispatch_mla_subtype():; symbols: AttnForwardMethod, _dispatch_mla_subtype, forward_prepare, forward_core
 
 ```diff
 diff -- python/sglang/srt/models/deepseek_v2.py
@@ -11389,22 +11315,15 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 @@ -1018,6 +1023,16 @@ def _dispatch_mla_subtype():
 ```
 
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/models/deepseek_v2.py` modified +41/-0
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/deepseek_v2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
-
 ### PR #22938 - [AMD][MI30X] Restore DeepSeek MLA MI300X paths after MLA refactor (#19122)
 
 - Link: https://github.com/sgl-project/sglang/pull/22938
 - Status/date: closed / 2026-08-18
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +12/-8, 76 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py` modified +12/-5 (17 lines); hunks: -19,7 +19,6; -67,6 +66,9 @@ def bmm_fp8(A, B, A_scale, B_scale, dtype, out=None):; symbols: bmm_fp8, DeepseekMLAForwardMixin, forward_absorb_prepare, forward_absorb_core, touching `bmm_fp8, DeepseekMLAForwardMixin, forward_absorb_prepare`; `python/sglang/srt/models/deepseek_v2.py` modified +0/-3 (3 lines); hunks: -169,9 +169,6.
-- Code diff details:
-  - `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py` modified +12/-5 (17 lines); hunks: -19,7 +19,6; -67,6 +66,9 @@ def bmm_fp8(A, B, A_scale, B_scale, dtype, out=None):; symbols: bmm_fp8, DeepseekMLAForwardMixin, forward_absorb_prepare, forward_absorb_core
-  - `python/sglang/srt/models/deepseek_v2.py` modified +0/-3 (3 lines); hunks: -169,9 +169,6
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +12/-8, 76 patch lines available.
+
+- `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py` modified +12/-5 (17 lines); hunks: -19,7 +19,6; -67,6 +66,9 @@ def bmm_fp8(A, B, A_scale, B_scale, dtype, out=None):; symbols: bmm_fp8, DeepseekMLAForwardMixin, forward_absorb_prepare, forward_absorb_core
+- `python/sglang/srt/models/deepseek_v2.py` modified +0/-3 (3 lines); hunks: -169,9 +169,6
 
 ```diff
 diff -- python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
@@ -11421,22 +11340,15 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 -    pass
 ```
 
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py` modified +12/-5; `python/sglang/srt/models/deepseek_v2.py` modified +0/-3
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py`, `python/sglang/srt/models/deepseek_v2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
-
 ### PR #23257 - Fix double-reduce in DeepseekV2MoE with flashinfer_cutedsl + EP + DP-attention
 
 - Link: https://github.com/sgl-project/sglang/pull/23257
 - Status/date: closed / 2026-08-19
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +5/-0, 33 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/models/deepseek_v2.py` modified +3/-0 (3 lines); hunks: -89,6 +89,7; -648,6 +649,7 @@ def forward_normal_dual_stream(; symbols: forward_normal_dual_stream, _post_combine_hook, touching `forward_normal_dual_stream, _post_combine_hook`; `python/sglang/srt/layers/moe/moe_runner/flashinfer_cutedsl.py` modified +2/-0 (2 lines); hunks: -249,6 +249,8 @@ def ensure_cutedsl_wrapper(layer: torch.nn.Module) -> None:; symbols: ensure_cutedsl_wrapper, touching `ensure_cutedsl_wrapper`.
-- Code diff details:
-  - `python/sglang/srt/models/deepseek_v2.py` modified +3/-0 (3 lines); hunks: -89,6 +89,7; -648,6 +649,7 @@ def forward_normal_dual_stream(; symbols: forward_normal_dual_stream, _post_combine_hook
-  - `python/sglang/srt/layers/moe/moe_runner/flashinfer_cutedsl.py` modified +2/-0 (2 lines); hunks: -249,6 +249,8 @@ def ensure_cutedsl_wrapper(layer: torch.nn.Module) -> None:; symbols: ensure_cutedsl_wrapper
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +5/-0, 33 patch lines available.
+
+- `python/sglang/srt/models/deepseek_v2.py` modified +3/-0 (3 lines); hunks: -89,6 +89,7; -648,6 +649,7 @@ def forward_normal_dual_stream(; symbols: forward_normal_dual_stream, _post_combine_hook
+- `python/sglang/srt/layers/moe/moe_runner/flashinfer_cutedsl.py` modified +2/-0 (2 lines); hunks: -249,6 +249,8 @@ def ensure_cutedsl_wrapper(layer: torch.nn.Module) -> None:; symbols: ensure_cutedsl_wrapper
 
 ```diff
 diff -- python/sglang/srt/models/deepseek_v2.py
@@ -11452,25 +11364,18 @@ diff -- python/sglang/srt/layers/moe/moe_runner/flashinfer_cutedsl.py
 +        max_num_tokens *= server_args.dp_size
 ```
 
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/models/deepseek_v2.py` modified +3/-0; `python/sglang/srt/layers/moe/moe_runner/flashinfer_cutedsl.py` modified +2/-0
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/deepseek_v2.py`, `python/sglang/srt/layers/moe/moe_runner/flashinfer_cutedsl.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
-
 ### PR #15380 - [Performance] sgl-kernel, optimize group gemm in DeepSeek-R1-W4AFP8 w4a8 moe
 
 - Link: https://github.com/sgl-project/sglang/pull/15380
 - Status/date: closed / 2026-08-24
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +79/-56, 233 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +66/-51 (117 lines); hunks: -98,17 +98,22 @@ void dispatch_w4a8_moe_mm_sm90(; -124,62 +129,70 @@ void dispatch_w4a8_moe_mm_sm90(; `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3 (9 lines); hunks: -23,7 +23,8 @@ void cutlass_w4a8_moe_mm_sm90(; -49,7 +50,8 @@ void cutlass_w4a8_moe_mm(; `sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0 (4 lines); hunks: -57,6 +57,7 @@ def cutlass_w4a8_moe_mm(; -83,6 +84,8 @@ def cutlass_w4a8_moe_mm(; symbols: cutlass_w4a8_moe_mm, touching `cutlass_w4a8_moe_mm`; `sgl-kernel/include/sgl_kernel_ops.h` modified +2/-1 (3 lines); hunks: -383,7 +383,8 @@ void cutlass_w4a8_moe_mm(.
-- Code diff details:
-  - `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +66/-51 (117 lines); hunks: -98,17 +98,22 @@ void dispatch_w4a8_moe_mm_sm90(; -124,62 +129,70 @@ void dispatch_w4a8_moe_mm_sm90(
-  - `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3 (9 lines); hunks: -23,7 +23,8 @@ void cutlass_w4a8_moe_mm_sm90(; -49,7 +50,8 @@ void cutlass_w4a8_moe_mm(
-  - `sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0 (4 lines); hunks: -57,6 +57,7 @@ def cutlass_w4a8_moe_mm(; -83,6 +84,8 @@ def cutlass_w4a8_moe_mm(; symbols: cutlass_w4a8_moe_mm
-  - `sgl-kernel/include/sgl_kernel_ops.h` modified +2/-1 (3 lines); hunks: -383,7 +383,8 @@ void cutlass_w4a8_moe_mm(
-  - `sgl-kernel/csrc/common_extension.cc` modified +1/-1 (2 lines); hunks: -245,7 +245,7 @@ TORCH_LIBRARY_FRAGMENT(sgl_kernel, m) {
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +79/-56, 233 patch lines available.
+
+- `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +66/-51 (117 lines); hunks: -98,17 +98,22 @@ void dispatch_w4a8_moe_mm_sm90(; -124,62 +129,70 @@ void dispatch_w4a8_moe_mm_sm90(
+- `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3 (9 lines); hunks: -23,7 +23,8 @@ void cutlass_w4a8_moe_mm_sm90(; -49,7 +50,8 @@ void cutlass_w4a8_moe_mm(
+- `sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0 (4 lines); hunks: -57,6 +57,7 @@ def cutlass_w4a8_moe_mm(; -83,6 +84,8 @@ def cutlass_w4a8_moe_mm(; symbols: cutlass_w4a8_moe_mm
+- `sgl-kernel/include/sgl_kernel_ops.h` modified +2/-1 (3 lines); hunks: -383,7 +383,8 @@ void cutlass_w4a8_moe_mm(
+- `sgl-kernel/csrc/common_extension.cc` modified +1/-1 (2 lines); hunks: -245,7 +245,7 @@ TORCH_LIBRARY_FRAGMENT(sgl_kernel, m) {
 
 ```diff
 diff -- sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu
@@ -11493,22 +11398,15 @@ diff -- sgl-kernel/python/sgl_kernel/cutlass_moe.py
 @@ -57,6 +57,7 @@ def cutlass_w4a8_moe_mm(
 ```
 
-- Extracted files (not manually reviewed):
-  - other: `sgl-kernel/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu` modified +66/-51; `sgl-kernel/csrc/moe/cutlass_moe/w4a8/scaled_mm_entry.cu` modified +6/-3; `sgl-kernel/python/sgl_kernel/cutlass_moe.py` modified +4/-0; `sgl-kernel/include/sgl_kernel_ops.h` modified +2/-1; `sgl-kernel/csrc/common_extension.cc` modified +1/-1
-- Risk and verification: No explicit test appears among the selected files; future edits should add or run model loading, short generation, and parser/multimodal regression checks.
-
 ### PR #21530 - [ROCm] Fix fused MLA decode rope path for Kimi K2.5 and DeepSeek-variant models
 
 - Link: https://github.com/sgl-project/sglang/pull/21530
 - Status/date: closed / 2026-08-25
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +103/-33, 224 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py` modified +68/-19 (87 lines); hunks: -25,6 +25,53; -42,9 +89,6 @@ def forward_absorb_fused_mla_rope_prepare(; symbols: _get_cos_sin_cache, _ensure_cuda_2d, _bmm_absorb, DeepseekMLARocmForwardMixin, touching `_get_cos_sin_cache, _ensure_cuda_2d, _bmm_absorb`; `python/sglang/srt/layers/attention/triton_ops/rocm_mla_decode_rope.py` modified +35/-14 (49 lines); hunks: -20,6 +20,7; -115,7 +116,7 @@ def _fwd_grouped_kernel_stage1_rope(; symbols: _fwd_grouped_kernel_stage1_rope, decode_attention_fwd_grouped_rope, touching `_fwd_grouped_kernel_stage1_rope, decode_attention_fwd_grouped_rope`.
-- Code diff details:
-  - `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py` modified +68/-19 (87 lines); hunks: -25,6 +25,53; -42,9 +89,6 @@ def forward_absorb_fused_mla_rope_prepare(; symbols: _get_cos_sin_cache, _ensure_cuda_2d, _bmm_absorb, DeepseekMLARocmForwardMixin
-  - `python/sglang/srt/layers/attention/triton_ops/rocm_mla_decode_rope.py` modified +35/-14 (49 lines); hunks: -20,6 +20,7; -115,7 +116,7 @@ def _fwd_grouped_kernel_stage1_rope(; symbols: _fwd_grouped_kernel_stage1_rope, decode_attention_fwd_grouped_rope
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +103/-33, 224 patch lines available.
+
+- `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py` modified +68/-19 (87 lines); hunks: -25,6 +25,53; -42,9 +89,6 @@ def forward_absorb_fused_mla_rope_prepare(; symbols: _get_cos_sin_cache, _ensure_cuda_2d, _bmm_absorb, DeepseekMLARocmForwardMixin
+- `python/sglang/srt/layers/attention/triton_ops/rocm_mla_decode_rope.py` modified +35/-14 (49 lines); hunks: -20,6 +20,7; -115,7 +116,7 @@ def _fwd_grouped_kernel_stage1_rope(; symbols: _fwd_grouped_kernel_stage1_rope, decode_attention_fwd_grouped_rope
 
 ```diff
 diff -- python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py
@@ -11529,25 +11427,21 @@ diff -- python/sglang/srt/layers/attention/triton_ops/rocm_mla_decode_rope.py
 -            # debug assert
 ```
 
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py` modified +68/-19; `python/sglang/srt/layers/attention/triton_ops/rocm_mla_decode_rope.py` modified +35/-14
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_fused_rope_rocm.py`, `python/sglang/srt/layers/attention/triton_ops/rocm_mla_decode_rope.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
-
 ### PR #21529 - Add MXFP4 (including Quark W4A4) quantization support for DeepSeek-architecture on ROCm
 
 - Link: https://github.com/sgl-project/sglang/pull/21529
 - Status/date: closed / 2026-08-26
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 10 files, +308/-126, 644 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +85/-44 (129 lines); hunks: -33,8 +33,7; -52,7 +51,7 @@ def __init__(self, weight_config: dict[str, Any], input_config...; symbols: __init__, create_weights, process_weights_after_loading, create_moe_runner, touching `__init__, create_weights, process_weights_after_loading`; `python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +28/-14 (42 lines); hunks: -297,6 +297,21 @@ def __init__(; -444,8 +459,11 @@ def _load_w13(; symbols: __init__, _load_w13, _load_w2, weight_loader, touching `__init__, _load_w13, _load_w2`; `python/sglang/srt/models/deepseek_v2.py` modified +20/-2 (22 lines); hunks: -2057,8 +2057,10 @@ def forward(; -2160,6 +2162,22 @@ def determine_num_fused_shared_experts(; symbols: forward, DeepseekV2ForCausalLM, __init__, determine_num_fused_shared_experts, touching `forward, DeepseekV2ForCausalLM, __init__`; `python/sglang/srt/layers/quantization/mxfp4.py` modified +7/-1 (8 lines); hunks: -298,7 +298,7 @@ def get_quant_method(; -332,6 +332,12 @@ def create_weights(; symbols: get_quant_method, get_scaled_act_names, create_weights, touching `get_quant_method, get_scaled_act_names, create_weights`.
-- Code diff details:
-  - `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +85/-44 (129 lines); hunks: -33,8 +33,7; -52,7 +51,7 @@ def __init__(self, weight_config: dict[str, Any], input_config...; symbols: __init__, create_weights, process_weights_after_loading, create_moe_runner
-  - `python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +28/-14 (42 lines); hunks: -297,6 +297,21 @@ def __init__(; -444,8 +459,11 @@ def _load_w13(; symbols: __init__, _load_w13, _load_w2, weight_loader
-  - `python/sglang/srt/models/deepseek_v2.py` modified +20/-2 (22 lines); hunks: -2057,8 +2057,10 @@ def forward(; -2160,6 +2162,22 @@ def determine_num_fused_shared_experts(; symbols: forward, DeepseekV2ForCausalLM, __init__, determine_num_fused_shared_experts
-  - `python/sglang/srt/layers/quantization/mxfp4.py` modified +7/-1 (8 lines); hunks: -298,7 +298,7 @@ def get_quant_method(; -332,6 +332,12 @@ def create_weights(; symbols: get_quant_method, get_scaled_act_names, create_weights
-  - `python/sglang/srt/layers/quantization/quark/quark.py` modified +6/-2 (8 lines); hunks: -85,7 +85,9 @@ def get_quant_method(; -94,7 +96,9 @@ def get_quant_method(; symbols: get_quant_method
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 10 files, +308/-126, 644 patch lines available.
+
+- `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +85/-44 (129 lines); hunks: -33,8 +33,7; -52,7 +51,7 @@ def __init__(self, weight_config: dict[str, Any], input_config...; symbols: __init__, create_weights, process_weights_after_loading, create_moe_runner
+- `python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +28/-14 (42 lines); hunks: -297,6 +297,21 @@ def __init__(; -444,8 +459,11 @@ def _load_w13(; symbols: __init__, _load_w13, _load_w2, weight_loader
+- `python/sglang/srt/models/deepseek_v2.py` modified +20/-2 (22 lines); hunks: -2057,8 +2057,10 @@ def forward(; -2160,6 +2162,22 @@ def determine_num_fused_shared_experts(; symbols: forward, DeepseekV2ForCausalLM, __init__, determine_num_fused_shared_experts
+- `python/sglang/srt/layers/quantization/mxfp4.py` modified +7/-1 (8 lines); hunks: -298,7 +298,7 @@ def get_quant_method(; -332,6 +332,12 @@ def create_weights(; symbols: get_quant_method, get_scaled_act_names, create_weights
+- `python/sglang/srt/layers/quantization/quark/quark.py` modified +6/-2 (8 lines); hunks: -85,7 +85,9 @@ def get_quant_method(; -94,7 +96,9 @@ def get_quant_method(; symbols: get_quant_method
+- `python/sglang/srt/layers/quantization/quark/utils.py` modified +3/-1 (4 lines); hunks: -125,7 +125,9 @@ def _is_equal_or_regex_match(; symbols: _is_equal_or_regex_match, b_dynamic_mxfp4_quant, mxfp4_to_f32
+- `python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py` modified +4/-0 (4 lines); hunks: -555,10 +555,14 @@ def post_load_weights(; symbols: post_load_weights
+- `python/sglang/srt/layers/linear.py` modified +1/-0 (1 lines); hunks: -73,6 +73,7
 
 ```diff
 diff -- python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py
@@ -11569,10 +11463,6 @@ diff -- python/sglang/srt/layers/moe/fused_moe_triton/layer.py
 diff -- python/sglang/srt/models/deepseek_v2.py
 @@ -2057,8 +2057,10 @@ def forward(
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +85/-44; `python/sglang/srt/layers/moe/fused_moe_triton/layer.py` modified +28/-14; `python/sglang/srt/models/deepseek_v2.py` modified +20/-2; `python/sglang/srt/layers/quantization/mxfp4.py` modified +7/-1; `python/sglang/srt/layers/quantization/quark/quark.py` modified +6/-2; `python/sglang/srt/layers/quantization/quark/utils.py` modified +3/-1
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `python/sglang/srt/layers/moe/fused_moe_triton/layer.py`, `python/sglang/srt/models/deepseek_v2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #34693 - [Kernel] Replace dsv3_router_gemm with the unified tiny GEMM
 
@@ -11662,16 +11552,16 @@ diff -- python/sglang/srt/models/deepseek_common/attention_forward_methods/forwa
 - Link: https://github.com/sgl-project/sglang/pull/7005
 - Status/date: closed / 2026-09-22
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 11 files, +601/-19, 856 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/linear.py` modified +107/-8 (115 lines); hunks: -7,6 +7,7; -17,6 +18,8; symbols: adjust_marlin_shard, create_weights, __init__, touching `adjust_marlin_shard, create_weights, __init__`; `python/sglang/srt/models/deepseek_v2.py` modified +97/-6 (103 lines); hunks: -23,6 +23,7; -124,6 +125,25; symbols: PrefetchStreamManager, initialize_stream, get_stream, AttnForwardMethod, touching `PrefetchStreamManager, initialize_stream, get_stream`; `python/sglang/srt/model_executor/cuda_graph_runner.py` modified +19/-2 (21 lines); hunks: -287,6 +287,15 @@ def __init__(self, model_runner: ModelRunner):; -556,8 +565,16 @@ def run_once():; symbols: __init__, run_once, touching `__init__, run_once`; `python/sglang/srt/layers/quantization/fp8.py` modified +9/-2 (11 lines); hunks: -219,6 +219,7 @@ def create_weights(; -263,8 +264,14 @@ def create_weights(; symbols: create_weights, touching `create_weights`.
-- Code diff details:
-  - `python/sglang/srt/layers/linear.py` modified +107/-8 (115 lines); hunks: -7,6 +7,7; -17,6 +18,8; symbols: adjust_marlin_shard, create_weights, __init__
-  - `python/sglang/srt/models/deepseek_v2.py` modified +97/-6 (103 lines); hunks: -23,6 +23,7; -124,6 +125,25; symbols: PrefetchStreamManager, initialize_stream, get_stream, AttnForwardMethod
-  - `python/sglang/srt/model_executor/cuda_graph_runner.py` modified +19/-2 (21 lines); hunks: -287,6 +287,15 @@ def __init__(self, model_runner: ModelRunner):; -556,8 +565,16 @@ def run_once():; symbols: __init__, run_once
-  - `python/sglang/srt/layers/quantization/fp8.py` modified +9/-2 (11 lines); hunks: -219,6 +219,7 @@ def create_weights(; -263,8 +264,14 @@ def create_weights(; symbols: create_weights
-  - `vtensor/vtensor.cpp` added +196/-0 (196 lines); hunks: -0,0 +1,196
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 11 files, +601/-19, 856 patch lines available.
+
+- `python/sglang/srt/layers/linear.py` modified +107/-8 (115 lines); hunks: -7,6 +7,7; -17,6 +18,8; symbols: adjust_marlin_shard, create_weights, __init__
+- `python/sglang/srt/models/deepseek_v2.py` modified +97/-6 (103 lines); hunks: -23,6 +23,7; -124,6 +125,25; symbols: PrefetchStreamManager, initialize_stream, get_stream, AttnForwardMethod
+- `python/sglang/srt/model_executor/cuda_graph_runner.py` modified +19/-2 (21 lines); hunks: -287,6 +287,15 @@ def __init__(self, model_runner: ModelRunner):; -556,8 +565,16 @@ def run_once():; symbols: __init__, run_once
+- `python/sglang/srt/layers/quantization/fp8.py` modified +9/-2 (11 lines); hunks: -219,6 +219,7 @@ def create_weights(; -263,8 +264,14 @@ def create_weights(; symbols: create_weights
+- `vtensor/vtensor.cpp` added +196/-0 (196 lines); hunks: -0,0 +1,196
+- `vtensor/vtensor.h` added +101/-0 (101 lines); hunks: -0,0 +1,101; symbols: PhyBlock, VmmTensor
+- `vtensor/setup.py` added +28/-0 (28 lines); hunks: -0,0 +1,28
+- `vtensor/test/test_vtensor.py` added +25/-0 (25 lines); hunks: -0,0 +1,25
 
 ```diff
 diff -- python/sglang/srt/layers/linear.py
@@ -11693,12 +11583,6 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 diff -- python/sglang/srt/model_executor/cuda_graph_runner.py
 @@ -287,6 +287,15 @@ def __init__(self, model_runner: ModelRunner):
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/layers/linear.py` modified +107/-8; `python/sglang/srt/models/deepseek_v2.py` modified +97/-6; `python/sglang/srt/model_executor/cuda_graph_runner.py` modified +19/-2; `python/sglang/srt/layers/quantization/fp8.py` modified +9/-2
-  - other: `vtensor/vtensor.cpp` added +196/-0; `vtensor/vtensor.h` added +101/-0; `vtensor/setup.py` added +28/-0
-  - tests: `vtensor/test/test_vtensor.py` added +25/-0
-- Risk and verification: The selected diff files include tests in `vtensor/test/test_vtensor.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #49384 - [CI] [AMD] deepseek-r1: Align the MI35x MXFP4 TP4 MTP GSM8K gate with the non-MTP test
 
@@ -11762,6 +11646,38 @@ diff -- python/sglang/srt/function_call/deepseekv3_detector.py
 The DeepSeek-R1 cookbook adds Ascend A3 W4A8 launch scenarios. The recipe tests distinguish a single TP16 deployment from disaggregated prefill/decode with the Ascend transfer backend, checking generated flags and device counts. Validate CANN/image and both endpoints for the selected topology.
 
 `"--disaggregation-transfer-backend ascend",` · [Changed source: `docs/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx`](https://github.com/sgl-project/sglang/blob/bdb329b616c55f12c455258b1f37ec7363e6c1dc/docs/src/snippets/autoregressive/deepseek-r1-basic-deployment.jsx) · [Full patch, 672 lines, 4 files, +499/−39](https://github.com/sgl-project/sglang/pull/46271/files)
+
+### PR #49167 - [Doc] [NPU] cookbook: Add Ascend A3 deployment scenarios for DeepSeek-v3.2
+
+- Link: https://github.com/sgl-project/sglang/pull/49167
+- Status/date: merged / 2026-12-23
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_2.mdx`, `docs/scripts/tests/deepseek-v32-ascend.test.mjs`, `docs/src/snippets/configs/deepseek-ai/deepseek-v32.jsx`; associated commits `ce6bdd8f8110`
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +520/-18, 639 patch lines available.
+
+- `docs/src/snippets/configs/deepseek-ai/deepseek-v32.jsx` modified +213/-13 (226 lines); hunks: -6,6 +6,11 @@ export const config = (() => {; -15,7 +20,8 @@ export const config = (() => {
+- `docs/scripts/tests/deepseek-v32-ascend.test.mjs` added +222/-0 (222 lines); hunks: -0,0 +1,222
+- `docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_2.mdx` modified +85/-5 (90 lines); hunks: -44,9 +44,8 @@ docker pull lmsysorg/sglang:v0.5.8-rocm700-mi35x; -55,15 +54,15 @@ This section provides a progressive guide from quick deploym...
+
+```diff
+diff -- docs/src/snippets/configs/deepseek-ai/deepseek-v32.jsx
+@@ -6,6 +6,11 @@ export const config = (() => {
++  //
++  // Ascend A3: four independent single-node instances (2P2D), 8 cards / 16 dies each.
++  // Adapts the Ascend best practice to P CP16/EP16 and D attention DP16/EP16.
++  // Instance IDs select hosts, not distributed node ranks. Tests cover these adaptations.
++  const isAscend = (values) => values.hardware === 'a3';
+@@ -15,7 +20,8 @@ export const config = (() => {
+diff -- docs/scripts/tests/deepseek-v32-ascend.test.mjs
+@@ -0,0 +1,222 @@
++// Exercise the actual DeepSeek-V3.2 selector and its Ascend A3 shell output through the documentation CI entry.
++import assert from 'node:assert/strict';
++import { readFileSync } from 'node:fs';
++import { spawnSync } from 'node:child_process';
++import { test } from 'node:test';
++const read = (path) => readFileSync(new URL(path, import.meta.url), 'utf8').replace(/\r\n/g, '\n');
+diff -- docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_2.mdx
+@@ -44,9 +44,8 @@ docker pull lmsysorg/sglang:v0.5.8-rocm700-mi35x
+```
 
 ## Gap-Closure Notes
 

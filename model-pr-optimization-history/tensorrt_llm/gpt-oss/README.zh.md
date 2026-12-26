@@ -84,14 +84,14 @@
 | `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp4_conc8.yaml` | 未匹配到收录的 PR |
 | `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp8_conc16.yaml` | 未匹配到收录的 PR |
 | `examples/configs/database/openai/gpt-oss-120b/H200/1k1k_tp8_conc2048.yaml` | 未匹配到收录的 PR |
-| ... | 76 more files omitted from table; all were used for git tracing. |
+| ... | 59 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
+- Git 时间线核对至 [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f)（2026-12-26）
 - git 追溯 PR 数: 20
-- 原文档显式引用补充 PR 数: 2
-- 当前文档总 PR 数: 22
+- 原文档显式引用补充 PR 数: 3
+- 当前文档总 PR 数: 23
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -121,6 +121,7 @@
 | 2026-08-04 | [#17228](https://github.com/NVIDIA/TensorRT-LLM/pull/17228) | merged | [https://nvbugs/6533913][docs] Update pinned container for GPT OSS | `docs/source/blogs/tech_blog/blog09_Deploying_GPT_OSS_on_TRTLLM.md` |
 | 2026-08-10 | [#16942](https://github.com/NVIDIA/TensorRT-LLM/pull/16942) | merged | [None][feat] Opt GPT-OSS in to KV cache manager V2 by default | `tensorrt_llm/_torch/models/modeling_gpt_oss.py`, `tests/unittest/_torch/modeling/test_modeling_gpt_oss.py` |
 | 2026-08-13 | [#17597](https://github.com/NVIDIA/TensorRT-LLM/pull/17597) | merged | [None][fix] Remove obsolete GPT-OSS two-model Eagle3 tests | `tests/unittest/_torch/modeling/test_modeling_gpt_oss.py` |
+| 2026-12-17 | [#23407](https://github.com/NVIDIA/TensorRT-LLM/pull/23407) | merged | [#23406][fix] Guard legacy GptOssConfig rope_scaling_factor mapping for HF transformers>=5 | `tensorrt_llm/_torch/models/modeling_gpt_oss.py`, `tests/unittest/_torch/modeling/test_gpt_oss_config.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -801,6 +802,35 @@ diff -- tests/unittest/_torch/modeling/test_modeling_gpt_oss.py
 - 提取文件（未人工审阅）:
   - tests: `tests/unittest/_torch/modeling/test_modeling_gpt_oss.py` modified +0/-25
 - 验证与风险: diff 自带测试面 `tests/unittest/_torch/modeling/test_modeling_gpt_oss.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #23407 - [#23406][fix] Guard legacy GptOssConfig rope_scaling_factor mapping for HF transformers>=5
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23407
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_gpt_oss.py`, `tests/unittest/_torch/modeling/test_gpt_oss_config.py`；关联提交 `aeb06574cc57`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+119/-2，可读补丁 129 行。
+
+- `tensorrt_llm/_torch/models/modeling_gpt_oss.py` modified +5/-2 (7 lines); hunks: -604,8 +604,11 @@ def __init__(; symbols: __init__
+- `tests/unittest/_torch/modeling/test_gpt_oss_config.py` added +114/-0 (114 lines); hunks: -0,0 +1,114; symbols: _make_hf_gpt_oss_config, test_gpt_oss_hf_config_without_rope_scaling_factor, test_gpt_oss_hf_config_without_experts_per_token, test_gpt_oss_legacy_config_with_rope_scaling_factor
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_gpt_oss.py
+@@ -604,8 +604,11 @@ def __init__(
+-        # Map config to HF format.
+-        if hasattr(model_config.pretrained_config, 'num_experts'):
++        # Map legacy non-HF config to HF format.
++        if (hasattr(model_config.pretrained_config, 'num_experts')
++                and hasattr(model_config.pretrained_config, 'experts_per_token')
++                and hasattr(model_config.pretrained_config,
+diff -- tests/unittest/_torch/modeling/test_gpt_oss_config.py
+@@ -0,0 +1,114 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+```
 
 ## 补漏结论
 

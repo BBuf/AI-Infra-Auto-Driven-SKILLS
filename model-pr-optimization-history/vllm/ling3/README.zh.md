@@ -8,24 +8,22 @@
 | `recipes/models/inclusionAI/Ling-3.0-flash.yaml` | 未匹配到收录的 PR |
 | `recipes/models/inclusionAI/Ling-3.0-tiny.yaml` | 未匹配到收录的 PR |
 | `recipes/models/inclusionAI/Ling-3.1-flash.yaml` | 未匹配到收录的 PR |
+| `recipes/models/inclusionAI/Ling-3.3-flash.yaml` | [#77850](https://github.com/vllm-project/vllm/pull/77850) |
 | `tests/models/multimodal/generation/test_bailing_moe_v3_vl.py` | 未匹配到收录的 PR |
 | `tests/models/multimodal/processing/test_bailing_moe_v3_vl.py` | 未匹配到收录的 PR |
-| `tests/parser/engine/test_ling3.py` | 未匹配到收录的 PR |
-| `tests/transformers_utils/test_bailing_moe_v3_vl_config.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/bailing_moe_v3.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/bailing_moe_v3_mtp.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/bailing_moe_v3_vl.py` | 未匹配到收录的 PR |
-| `vllm/parser/ling3.py` | 未匹配到收录的 PR |
-| `vllm/reasoning/ling3_reasoning_parser.py` | 未匹配到收录的 PR |
-| `vllm/tool_parsers/ling3_tool_parser.py` | 未匹配到收录的 PR |
-| `vllm/transformers_utils/configs/bailing_moe_v3_vl.py` | 未匹配到收录的 PR |
+| `tests/parser/engine/test_ling3.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
+| `tests/transformers_utils/test_bailing_moe_v3_vl_config.py` | [#77379](https://github.com/vllm-project/vllm/pull/77379) |
+| `vllm/parser/ling3.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
+| `vllm/reasoning/ling3_reasoning_parser.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
+| `vllm/tool_parsers/ling3_tool_parser.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
+| `vllm/transformers_utils/configs/bailing_moe_v3_vl.py` | [#77379](https://github.com/vllm-project/vllm/pull/77379) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 0
-- 原文档显式引用补充 PR 数: 5
-- 当前文档总 PR 数: 5
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 3
+- 原文档显式引用补充 PR 数: 4
+- 当前文档总 PR 数: 7
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -38,6 +36,8 @@
 | 2026-08-25 | [#53593](https://github.com/vllm-project/vllm/pull/53593) | merged | [Bugfix] BailingMoeV3 KDA: skip absent metadata during CUDA graph profiling | `vllm/model_executor/models/bailing_moe_v3.py` |
 | 2026-10-14 | [#61642](https://github.com/vllm-project/vllm/pull/61642) | merged | [Bugfix] Fix TP loading of small block-FP8 MLA gates in BailingMoeV3 | `vllm/model_executor/models/bailing_moe_v3.py` |
 | 2026-11-05 | [#65088](https://github.com/vllm-project/vllm/pull/65088) | merged | [Bugfix][Model] Fix Ling3 SwiGLU clamping | `vllm/model_executor/models/bailing_moe_v3.py` |
+| 2026-12-25 | [#77379](https://github.com/vllm-project/vllm/pull/77379) | merged | [Model] Add Ling 3.3 Flash CSA and MLA DSpark support | `vllm/transformers_utils/configs/bailing_moe_v3_vl.py`, `tests/transformers_utils/test_bailing_moe_v3_vl_config.py` |
+| 2026-12-25 | [#77850](https://github.com/vllm-project/vllm/pull/77850) | merged | [Recipe] Add Ling-3.3-flash | `recipes/models/inclusionAI/Ling-3.3-flash.yaml` |
 
 ## 逐 PR diff 审计卡
 
@@ -196,6 +196,55 @@ diff -- vllm/model_executor/models/bailing_moe_v3.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/bailing_moe_v3.py` modified +3/-1
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/bailing_moe_v3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #77379 - [Model] Add Ling 3.3 Flash CSA and MLA DSpark support
+
+- 链接: https://github.com/vllm-project/vllm/pull/77379
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/transformers_utils/test_bailing_moe_v3_vl_config.py`, `vllm/transformers_utils/configs/bailing_moe_v3_vl.py`；关联提交 `14ba2347ad3e`
+- 自动提取（不是人工审计）: GitHub files API，20 个文件，+2452/-56，可读补丁 2819 行。
+
+- `vllm/transformers_utils/configs/bailing_moe_v3_vl.py` modified +22/-14 (36 lines); hunks: -34,20 +34,28 @@ def _normalize_mrope_parameters(; -98,7 +106,7 @@ def __init__(; symbols: _normalize_mrope_parameters, _build_layer_types, BailingMoeV3TextConfig, __init__
+- `tests/transformers_utils/test_bailing_moe_v3_vl_config.py` modified +19/-0 (19 lines); hunks: -9,6 +9,7; -140,6 +141,18 @@ def test_bailing_v3_vl_config_loads_nested_mrope_section(tm...; symbols: test_bailing_v3_vl_config_loads_nested_mrope_section, test_bailing_v3_legacy_text_checkpoint_without_layer_types, test_bailing_v3_text_config_trailing_and_legacy_layers
+
+```diff
+diff -- vllm/transformers_utils/configs/bailing_moe_v3_vl.py
+@@ -34,20 +34,28 @@ def _normalize_mrope_parameters(
+-    layer_group_size: int,
++    layer_group_size: int | list[int],
+-    if layer_group_size <= 0:
+-        raise ValueError(
+-            f"Bailing V3 VL layer_group_size must be positive, got {layer_group_size}"
+-        )
+diff -- tests/transformers_utils/test_bailing_moe_v3_vl_config.py
+@@ -9,6 +9,7 @@
++from tests.config_utils import create_test_model_config
+@@ -140,6 +141,18 @@ def test_bailing_v3_vl_config_loads_nested_mrope_section(tmp_path: Path, field:
++def test_bailing_v3_legacy_text_checkpoint_without_layer_types():
++    config = create_test_model_config(
++        hf_overrides={
++            "architectures": ["BailingMoeV3ForCausalLM"],
+```
+
+### PR #77850 - [Recipe] Add Ling-3.3-flash
+
+- 链接: https://github.com/vllm-project/vllm/pull/77850
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/inclusionAI/Ling-3.3-flash.yaml`；关联提交 `999a4e760afe`
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+171/-0，可读补丁 172 行。
+
+- `recipes/models/inclusionAI/Ling-3.3-flash.yaml` added +171/-0 (171 lines); hunks: -0,0 +1,171
+
+```diff
+diff -- recipes/models/inclusionAI/Ling-3.3-flash.yaml
+@@ -0,0 +1,171 @@
++# yaml-language-server: $schema=https://recipes.vllm.ai/recipe.schema.json
++meta:
++  title: "Ling-3.3-flash"
++  slug: "ling-3-3-flash"
++  provider: "inclusionAI"
++  description: "Ling-3.3-flash vision-language MoE with compressed sparse attention, block-FP8 weights, and optional DSpark speculative decoding"
+```
 
 ## 补漏结论
 

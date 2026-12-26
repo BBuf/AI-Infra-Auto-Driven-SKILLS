@@ -4,17 +4,17 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/InclusionAI/Ring-2.5-1T.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/src/snippets/autoregressive/ring-25-1t-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123) |
-| `python/sglang/srt/models/bailing_moe_linear.py` | [#9744](https://github.com/sgl-project/sglang/pull/9744), [#18598](https://github.com/sgl-project/sglang/pull/18598), [#18793](https://github.com/sgl-project/sglang/pull/18793), [#21126](https://github.com/sgl-project/sglang/pull/21126), [#23732](https://github.com/sgl-project/sglang/pull/23732), [#23748](https://github.com/sgl-project/sglang/pull/23748), [#23837](https://github.com/sgl-project/sglang/pull/23837), [#23906](https://github.com/sgl-project/sglang/pull/23906), [#26474](https://github.com/sgl-project/sglang/pull/26474), [#26623](https://github.com/sgl-project/sglang/pull/26623), [#27116](https://github.com/sgl-project/sglang/pull/27116), [#27120](https://github.com/sgl-project/sglang/pull/27120), ... (68 total) |
+| `docs/cookbook/autoregressive/InclusionAI/Ring-2.5-1T.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58989](https://github.com/sgl-project/sglang/pull/58989), [#61350](https://github.com/sgl-project/sglang/pull/61350) |
+| `docs/src/snippets/configs/inclusionAI/ring-25-1t.jsx` | [#58989](https://github.com/sgl-project/sglang/pull/58989) |
+| `python/sglang/srt/models/bailing_moe_linear.py` | [#9744](https://github.com/sgl-project/sglang/pull/9744), [#18598](https://github.com/sgl-project/sglang/pull/18598), [#18793](https://github.com/sgl-project/sglang/pull/18793), [#21126](https://github.com/sgl-project/sglang/pull/21126), [#23732](https://github.com/sgl-project/sglang/pull/23732), [#23748](https://github.com/sgl-project/sglang/pull/23748), [#23837](https://github.com/sgl-project/sglang/pull/23837), [#23906](https://github.com/sgl-project/sglang/pull/23906), [#26474](https://github.com/sgl-project/sglang/pull/26474), [#26623](https://github.com/sgl-project/sglang/pull/26623), [#27116](https://github.com/sgl-project/sglang/pull/27116), [#27120](https://github.com/sgl-project/sglang/pull/27120), ... (69 total) |
 | `test/registered/e2e/models_large/test_ring_2_5_1t.py` | [#37436](https://github.com/sgl-project/sglang/pull/37436) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 72
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 76
 - 原文档显式引用补充 PR 数: 34
-- 当前文档总 PR 数: 106
+- 当前文档总 PR 数: 110
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -128,6 +128,10 @@
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/InclusionAI/Ring-2.5-1T.mdx` |
 | 2026-12-07 | [#55842](https://github.com/sgl-project/sglang/pull/55842) | merged | [Refactor] layers: Move shared helpers out of model modules to their owners | `python/sglang/srt/models/bailing_moe_linear.py` |
 | 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/InclusionAI/Ring-2.5-1T.mdx` |
+| 2026-12-17 | [#58989](https://github.com/sgl-project/sglang/pull/58989) | merged | [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy | `docs/src/snippets/configs/inclusionAI/ring-25-1t.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ring-2.5-1T.mdx` |
+| 2026-12-20 | [#59086](https://github.com/sgl-project/sglang/pull/59086) | merged | [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-12-25 | [#61350](https://github.com/sgl-project/sglang/pull/61350) | merged | [Doc] docs: Unify Cookbook overviews, refine modals, tables, and HIG | `docs/cookbook/autoregressive/InclusionAI/Ring-2.5-1T.mdx` |
 
 ## 逐 PR diff 审计卡
 
@@ -3420,6 +3424,90 @@ diff -- python/sglang/srt/models/bailing_moe_linear.py
 加载器与模型实现以前通过 models 包取得权重名映射和自动加载器，现在统一从 model_loader.auto_loader 引入。应同时检查模块导入与使用重映射名称的权重加载。此次迁移本身不能用来估计服务速度变化。
 
 `from sglang.srt.model_loader.auto_loader import WeightsMapper` · [改动源码: `python/sglang/srt/layers/quantization/base_config.py`](https://github.com/sgl-project/sglang/blob/ff9b508f36b3d6ab5a26ec63e902e2a2389325a5/python/sglang/srt/layers/quantization/base_config.py) · [完整补丁 1,231 行，42 个文件，+290/−286](https://github.com/sgl-project/sglang/pull/56084/files)
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- 链接: https://github.com/sgl-project/sglang/pull/57938
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/InclusionAI/Ring-2.5-1T.mdx`；关联提交 `3babbdb3af84`
+- 自动提取（不是人工审计）: GitHub files API，198 个文件，+956/-577，可读补丁 3352 行。
+
+- `docs/cookbook/autoregressive/InclusionAI/Ring-2.5-1T.mdx` modified +3/-0 (3 lines); hunks: -3,8 +3,11 @@ title: Ring-2.5-1T
+
+```diff
+diff -- docs/cookbook/autoregressive/InclusionAI/Ring-2.5-1T.mdx
+@@ -3,8 +3,11 @@ title: Ring-2.5-1T
++capabilities: [moe, reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=moe">MoE</a><a href="/cookbook/browse/by-m
+```
+
+### PR #58989 - [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy
+
+- 链接: https://github.com/sgl-project/sglang/pull/58989
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/InclusionAI/Ring-2.5-1T.mdx`, `docs/src/snippets/configs/inclusionAI/ring-25-1t.jsx`；关联提交 `6db9b2958649`
+- 自动提取（不是人工审计）: GitHub files API，268 个文件，+17824/-17086，可读补丁 38126 行。
+
+- `docs/src/snippets/configs/inclusionAI/ring-25-1t.jsx` added +285/-0 (285 lines); hunks: -0,0 +1,285
+- `docs/cookbook/autoregressive/InclusionAI/Ring-2.5-1T.mdx` modified +3/-2 (5 lines); hunks: -52,9 +52,10 @@ This section provides deployment configurations optimized for...
+
+```diff
+diff -- docs/src/snippets/configs/inclusionAI/ring-25-1t.jsx
+@@ -0,0 +1,285 @@
++// Migrated from legacy ring-25-1t-deployment.jsx to unified <Deployment /> config.
++export const config = (() => {
++  // Config mirrors sgl-cookbook src/components/autoregressive/Ring25ConfigGenerator/index.js.
++  //
++  // GPU requirements:
++  //   H200 / B200 / B300 / GB200 / GB300 / MI355X: single-node (tp per platform)
+diff -- docs/cookbook/autoregressive/InclusionAI/Ring-2.5-1T.mdx
+@@ -52,9 +52,10 @@ This section provides deployment configurations optimized for different hardware
+-import { Ring251TDeployment } from '/src/snippets/autoregressive/ring-25-1t-deployment.jsx'
++import { Deployment } from "/src/snippets/_deployment.jsx";
++import { config } from "/src/snippets/configs/inclusionAI/ring-25-1t.jsx";
+-<Ring251TDeployment />
++<Deployment config={config} />
+```
+
+### PR #59086 - [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup
+
+- 链接: https://github.com/sgl-project/sglang/pull/59086
+- 状态/时间: merged / 2026-12-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/bailing_moe_linear.py`；关联提交 `38aa6c343b0e`
+- 自动提取（不是人工审计）: GitHub files API，331 个文件，+7634/-15000，可读补丁 36306 行。
+
+- `python/sglang/srt/models/bailing_moe_linear.py` modified +6/-76 (82 lines); hunks: -63,6 +63,10; -179,28 +183,7 @@ def __init__(; symbols: __init__
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -63,6 +63,10 @@
++from sglang.srt.models.bailing_moe_common import (
++    init_bailing_attention,
++    init_bailing_gate,
++)
+@@ -179,28 +183,7 @@ def __init__(
+-        self.num_expert_group = getattr(config, "n_group", 0)
+```
+
+### PR #61350 - [Doc] docs: Unify Cookbook overviews, refine modals, tables, and HIG
+
+- 链接: https://github.com/sgl-project/sglang/pull/61350
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/InclusionAI/Ring-2.5-1T.mdx`；关联提交 `d9a2c2366552`
+- 自动提取（不是人工审计）: GitHub files API，144 个文件，+4467/-1972，可读补丁 3540 行。
+
+- `docs/cookbook/autoregressive/InclusionAI/Ring-2.5-1T.mdx` modified +2/-3 (5 lines); hunks: -127,8 +127,7 @@ for chunk in response:; -180,7 +179,7 @@ Alternatively, using the fraction:
+
+```diff
+diff -- docs/cookbook/autoregressive/InclusionAI/Ring-2.5-1T.mdx
+@@ -127,8 +127,7 @@ for chunk in response:
+-<details>
+-<summary>Output Example</summary>
++<Accordion title="Output Example">
+@@ -180,7 +179,7 @@ Alternatively, using the fraction:
+-</details>
++</Accordion>
+```
 
 ## 补漏结论
 

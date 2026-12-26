@@ -6,18 +6,15 @@
 | --- | --- |
 | `docs/recipes/nemotron-3-super.md` | no retained PR matched this path |
 | `python/tokenspeed/runtime/configs/nemotron_h_config.py` | [#1918](https://github.com/lightseekorg/tokenspeed/pull/1918) |
-| `python/tokenspeed/runtime/configs/nemotron_omni_config.py` | [#2228](https://github.com/lightseekorg/tokenspeed/pull/2228), [#2234](https://github.com/lightseekorg/tokenspeed/pull/2234), [#2488](https://github.com/lightseekorg/tokenspeed/pull/2488) |
 | `python/tokenspeed/runtime/models/nemotron_h.py` | [#1918](https://github.com/lightseekorg/tokenspeed/pull/1918), [#1965](https://github.com/lightseekorg/tokenspeed/pull/1965), [#2177](https://github.com/lightseekorg/tokenspeed/pull/2177) |
 | `python/tokenspeed/runtime/models/nemotron_h_nextn.py` | [#1918](https://github.com/lightseekorg/tokenspeed/pull/1918), [#1965](https://github.com/lightseekorg/tokenspeed/pull/1965), [#2452](https://github.com/lightseekorg/tokenspeed/pull/2452) |
-| `python/tokenspeed/runtime/models/nemotron_omni.py` | [#2228](https://github.com/lightseekorg/tokenspeed/pull/2228), [#2234](https://github.com/lightseekorg/tokenspeed/pull/2234), [#2488](https://github.com/lightseekorg/tokenspeed/pull/2488) |
-| `test/runtime/models/test_nemotron_omni.py` | [#2228](https://github.com/lightseekorg/tokenspeed/pull/2228), [#2234](https://github.com/lightseekorg/tokenspeed/pull/2234), [#2488](https://github.com/lightseekorg/tokenspeed/pull/2488) |
 | `test/runtime/test_nemotron_h.py` | [#1918](https://github.com/lightseekorg/tokenspeed/pull/1918), [#1965](https://github.com/lightseekorg/tokenspeed/pull/1965), [#1968](https://github.com/lightseekorg/tokenspeed/pull/1968), [#2177](https://github.com/lightseekorg/tokenspeed/pull/2177), [#2452](https://github.com/lightseekorg/tokenspeed/pull/2452) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c) on 2026-12-12
-- Git-traced PRs: 8
-- Extra PRs preserved from existing docs: 0
+- Git timeline checked through [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc) on 2026-12-26
+- Git-traced PRs: 5
+- Extra PRs preserved from existing docs: 3
 - Total PRs in this document: 8
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

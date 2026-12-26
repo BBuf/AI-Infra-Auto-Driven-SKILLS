@@ -6,92 +6,92 @@
 | --- | --- |
 | `recipes/models/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp.yaml` | no retained PR matched this path |
 | `recipes/models/deepseek-ai/DeepSeek-V4-Flash.yaml` | no retained PR matched this path |
-| `recipes/models/deepseek-ai/DeepSeek-V4-Pro.yaml` | no retained PR matched this path |
-| `recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml` | [#67378](https://github.com/vllm-project/vllm/pull/67378), [#67586](https://github.com/vllm-project/vllm/pull/67586), [#67930](https://github.com/vllm-project/vllm/pull/67930), [#68109](https://github.com/vllm-project/vllm/pull/68109), [#68556](https://github.com/vllm-project/vllm/pull/68556), [#69752](https://github.com/vllm-project/vllm/pull/69752), [#71891](https://github.com/vllm-project/vllm/pull/71891), [#72941](https://github.com/vllm-project/vllm/pull/72941) |
+| `recipes/models/deepseek-ai/DeepSeek-V4-Pro.yaml` | [#64316](https://github.com/vllm-project/vllm/pull/64316), [#64322](https://github.com/vllm-project/vllm/pull/64322) |
+| `recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml` | [#62179](https://github.com/vllm-project/vllm/pull/62179), [#62534](https://github.com/vllm-project/vllm/pull/62534), [#62541](https://github.com/vllm-project/vllm/pull/62541), [#62561](https://github.com/vllm-project/vllm/pull/62561), [#62670](https://github.com/vllm-project/vllm/pull/62670), [#62713](https://github.com/vllm-project/vllm/pull/62713), [#62954](https://github.com/vllm-project/vllm/pull/62954), [#62971](https://github.com/vllm-project/vllm/pull/62971), [#63344](https://github.com/vllm-project/vllm/pull/63344), [#63560](https://github.com/vllm-project/vllm/pull/63560), [#63665](https://github.com/vllm-project/vllm/pull/63665), [#64589](https://github.com/vllm-project/vllm/pull/64589), ... (25 total) |
 | `rust/src/chat/src/renderer/deepseek_v4/fixtures/test_input_1.json` | no retained PR matched this path |
 | `rust/src/chat/src/renderer/deepseek_v4/fixtures/test_input_2.json` | no retained PR matched this path |
 | `rust/src/chat/src/renderer/deepseek_v4/fixtures/test_input_developer_tools.json` | no retained PR matched this path |
 | `rust/src/chat/src/renderer/deepseek_v4/fixtures/test_output_1.txt` | no retained PR matched this path |
 | `rust/src/chat/src/renderer/deepseek_v4/fixtures/test_output_2.txt` | no retained PR matched this path |
-| `rust/src/chat/src/renderer/deepseek_v4/fixtures/test_output_developer_tools.txt` | no retained PR matched this path |
+| `rust/src/chat/src/renderer/deepseek_v4/fixtures/test_output_developer_tools.txt` | [#75493](https://github.com/vllm-project/vllm/pull/75493) |
 | `rust/src/chat/src/renderer/deepseek_v4/fixtures/tool_search_references.txt` | no retained PR matched this path |
-| `rust/src/chat/src/renderer/deepseek_v4/mod.rs` | [#68969](https://github.com/vllm-project/vllm/pull/68969), [#70271](https://github.com/vllm-project/vllm/pull/70271), [#71019](https://github.com/vllm-project/vllm/pull/71019) |
-| `rust/src/chat/src/renderer/deepseek_v4/tests.rs` | [#71019](https://github.com/vllm-project/vllm/pull/71019) |
-| `rust/src/chat/src/renderer/deepseek_v41/fixtures/test_output_1.txt` | no retained PR matched this path |
-| `rust/src/chat/src/renderer/deepseek_v41/fixtures/test_output_2.txt` | no retained PR matched this path |
-| `rust/src/chat/src/renderer/deepseek_v41/fixtures/test_output_developer_tools.txt` | no retained PR matched this path |
+| `rust/src/chat/src/renderer/deepseek_v4/mod.rs` | [#56208](https://github.com/vllm-project/vllm/pull/56208), [#56366](https://github.com/vllm-project/vllm/pull/56366), [#68969](https://github.com/vllm-project/vllm/pull/68969), [#70271](https://github.com/vllm-project/vllm/pull/70271), [#71019](https://github.com/vllm-project/vllm/pull/71019) |
+| `rust/src/chat/src/renderer/deepseek_v4/tests.rs` | [#50580](https://github.com/vllm-project/vllm/pull/50580), [#51262](https://github.com/vllm-project/vllm/pull/51262), [#53281](https://github.com/vllm-project/vllm/pull/53281), [#54854](https://github.com/vllm-project/vllm/pull/54854), [#56593](https://github.com/vllm-project/vllm/pull/56593), [#63762](https://github.com/vllm-project/vllm/pull/63762), [#71019](https://github.com/vllm-project/vllm/pull/71019), [#75493](https://github.com/vllm-project/vllm/pull/75493) |
+| `rust/src/chat/src/renderer/deepseek_v41/fixtures/test_output_1.txt` | [#56208](https://github.com/vllm-project/vllm/pull/56208), [#58316](https://github.com/vllm-project/vllm/pull/58316) |
+| `rust/src/chat/src/renderer/deepseek_v41/fixtures/test_output_2.txt` | [#56208](https://github.com/vllm-project/vllm/pull/56208), [#58316](https://github.com/vllm-project/vllm/pull/58316) |
+| `rust/src/chat/src/renderer/deepseek_v41/fixtures/test_output_developer_tools.txt` | [#56208](https://github.com/vllm-project/vllm/pull/56208), [#58316](https://github.com/vllm-project/vllm/pull/58316), [#75493](https://github.com/vllm-project/vllm/pull/75493) |
 | `rust/src/chat/src/renderer/deepseek_v41/fixtures/tool_search_references.txt` | no retained PR matched this path |
-| `rust/src/chat/src/renderer/deepseek_v41/mod.rs` | [#68969](https://github.com/vllm-project/vllm/pull/68969), [#70271](https://github.com/vllm-project/vllm/pull/70271), [#71019](https://github.com/vllm-project/vllm/pull/71019) |
-| `rust/src/chat/src/renderer/deepseek_v41/tests.rs` | [#70271](https://github.com/vllm-project/vllm/pull/70271) |
-| `rust/src/chat/tests/grammar_replay/DeepSeek-V4-Flash.json` | no retained PR matched this path |
+| `rust/src/chat/src/renderer/deepseek_v41/mod.rs` | [#56208](https://github.com/vllm-project/vllm/pull/56208), [#56366](https://github.com/vllm-project/vllm/pull/56366), [#68969](https://github.com/vllm-project/vllm/pull/68969), [#70271](https://github.com/vllm-project/vllm/pull/70271), [#71019](https://github.com/vllm-project/vllm/pull/71019) |
+| `rust/src/chat/src/renderer/deepseek_v41/tests.rs` | [#56208](https://github.com/vllm-project/vllm/pull/56208), [#56366](https://github.com/vllm-project/vllm/pull/56366), [#56593](https://github.com/vllm-project/vllm/pull/56593), [#58316](https://github.com/vllm-project/vllm/pull/58316), [#62200](https://github.com/vllm-project/vllm/pull/62200), [#63762](https://github.com/vllm-project/vllm/pull/63762), [#70271](https://github.com/vllm-project/vllm/pull/70271), [#74951](https://github.com/vllm-project/vllm/pull/74951), [#75493](https://github.com/vllm-project/vllm/pull/75493) |
 | `rust/src/chat/tests/grammar_replay/DeepSeek-V4-Flash.txt` | no retained PR matched this path |
-| `rust/src/chat/tests/grammar_replay/DeepSeek-V4.1-Flash.json` | no retained PR matched this path |
 | `rust/src/chat/tests/grammar_replay/DeepSeek-V4.1-Flash.txt` | no retained PR matched this path |
 | `rust/src/parser/src/reasoning/deepseek_v4.rs` | no retained PR matched this path |
-| `rust/src/parser/src/tool/deepseek_dsml/deepseek_v4.rs` | no retained PR matched this path |
-| `rust/src/parser/src/tool/deepseek_dsml/deepseek_v41.rs` | no retained PR matched this path |
-| `rust/src/parser/src/tool/deepseek_dsml/deepseek_v41/tests.rs` | no retained PR matched this path |
+| `rust/src/parser/src/tool/deepseek_dsml/deepseek_v4.rs` | [#56271](https://github.com/vllm-project/vllm/pull/56271) |
+| `rust/src/parser/src/tool/deepseek_dsml/deepseek_v41.rs` | [#56208](https://github.com/vllm-project/vllm/pull/56208) |
+| `rust/src/parser/src/tool/deepseek_dsml/deepseek_v41/tests.rs` | [#56208](https://github.com/vllm-project/vllm/pull/56208), [#56271](https://github.com/vllm-project/vllm/pull/56271) |
 | `tests/distributed/test_deepseek_v41_multimodal_pcp.py` | [#64435](https://github.com/vllm-project/vllm/pull/64435) |
 | `tests/evals/gsm8k/configs/DeepSeek-V4-Flash-DSpark-AITER-TEP4.yaml` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/DeepSeek-V4-Flash-DSpark-FP8-TP4-ROCm.yaml` | no retained PR matched this path |
 | `tests/evals/gsm8k/configs/DeepSeek-V4-Flash-DSpark-confidence-TEP4.yaml` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/DeepSeek-V4-Flash-EPLB-TEP4.yaml` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/DeepSeek-V4-Flash-NVFP4.yaml` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/DeepSeek-V4-Pro-NVFP4.yaml` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/DeepSeek-V4.1-Flash-NVFP4-DSpark-TP4.yaml` | [#61530](https://github.com/vllm-project/vllm/pull/61530) |
-| `tests/evals/gsm8k/configs/moe-refactor/DeepSeek-V4-Flash-deepgemm-mega-moe.yaml` | [#71504](https://github.com/vllm-project/vllm/pull/71504) |
+| `tests/evals/gsm8k/configs/DeepSeek-V4-Flash-EPLB-TEP4.yaml` | [#59611](https://github.com/vllm-project/vllm/pull/59611) |
+| `tests/evals/gsm8k/configs/DeepSeek-V4-Flash-NVFP4.yaml` | [#47972](https://github.com/vllm-project/vllm/pull/47972) |
+| `tests/evals/gsm8k/configs/DeepSeek-V4-Pro-NVFP4.yaml` | [#47972](https://github.com/vllm-project/vllm/pull/47972) |
+| `tests/evals/gsm8k/configs/DeepSeek-V4.1-Flash-NVFP4-DSpark-TP4.yaml` | [#59655](https://github.com/vllm-project/vllm/pull/59655), [#61530](https://github.com/vllm-project/vllm/pull/61530), [#61763](https://github.com/vllm-project/vllm/pull/61763) |
+| `tests/evals/gsm8k/configs/moe-refactor/DeepSeek-V4-Flash-deepgemm-mega-moe.yaml` | [#42111](https://github.com/vllm-project/vllm/pull/42111), [#71504](https://github.com/vllm-project/vllm/pull/71504) |
 | `tests/kernels/attention/test_deepseek_v41_combine_topk_swa_warmup.py` | [#64001](https://github.com/vllm-project/vllm/pull/64001) |
-| `tests/kernels/test_deepseek_v4_cpu_kernels.py` | [#65365](https://github.com/vllm-project/vllm/pull/65365) |
+| `tests/kernels/test_deepseek_v4_cpu_kernels.py` | [#55355](https://github.com/vllm-project/vllm/pull/55355), [#65365](https://github.com/vllm-project/vllm/pull/65365) |
 | `tests/kernels/test_deepseek_v4_xpu_qnorm_rope_large_batch.py` | [#64515](https://github.com/vllm-project/vllm/pull/64515) |
-| `tests/kernels/test_fused_deepseek_v4_qnorm_rope_kv_insert.py` | no retained PR matched this path |
-| `tests/models/deepseek_v41/__init__.py` | no retained PR matched this path |
+| `tests/kernels/test_fused_deepseek_v4_qnorm_rope_kv_insert.py` | [#40860](https://github.com/vllm-project/vllm/pull/40860), [#42353](https://github.com/vllm-project/vllm/pull/42353), [#43073](https://github.com/vllm-project/vllm/pull/43073), [#43162](https://github.com/vllm-project/vllm/pull/43162), [#43827](https://github.com/vllm-project/vllm/pull/43827), [#45681](https://github.com/vllm-project/vllm/pull/45681), [#49236](https://github.com/vllm-project/vllm/pull/49236), [#52836](https://github.com/vllm-project/vllm/pull/52836), [#56215](https://github.com/vllm-project/vllm/pull/56215), [#56893](https://github.com/vllm-project/vllm/pull/56893), [#56935](https://github.com/vllm-project/vllm/pull/56935), [#61371](https://github.com/vllm-project/vllm/pull/61371), ... (13 total) |
+| `tests/models/deepseek_v41/__init__.py` | [#61868](https://github.com/vllm-project/vllm/pull/61868) |
 | `tests/models/deepseek_v41/amd/__init__.py` | no retained PR matched this path |
 | `tests/models/deepseek_v41/amd/data/expert_counts_agentx_c1024.npz` | [#72383](https://github.com/vllm-project/vllm/pull/72383) |
 | `tests/models/deepseek_v41/amd/mono/__init__.py` | no retained PR matched this path |
 | `tests/models/deepseek_v41/amd/mono/test_primitives.py` | no retained PR matched this path |
-| `tests/models/deepseek_v41/amd/test_amd_kernels_routes.py` | [#69415](https://github.com/vllm-project/vllm/pull/69415), [#72408](https://github.com/vllm-project/vllm/pull/72408), [#72621](https://github.com/vllm-project/vllm/pull/72621) |
+| `tests/models/deepseek_v41/amd/test_amd_kernels_routes.py` | [#69415](https://github.com/vllm-project/vllm/pull/69415), [#72408](https://github.com/vllm-project/vllm/pull/72408), [#72621](https://github.com/vllm-project/vllm/pull/72621), [#75197](https://github.com/vllm-project/vllm/pull/75197) |
 | `tests/models/deepseek_v41/amd/test_expert_placement.py` | [#72383](https://github.com/vllm-project/vllm/pull/72383) |
-| `tests/models/deepseek_v41/nvidia/__init__.py` | no retained PR matched this path |
+| `tests/models/deepseek_v41/nvidia/__init__.py` | [#61868](https://github.com/vllm-project/vllm/pull/61868) |
 | `tests/models/deepseek_v41/nvidia/conftest.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/__init__.py` | no retained PR matched this path |
+| `tests/models/deepseek_v41/nvidia/specialized_decode/__init__.py` | [#61868](https://github.com/vllm-project/vllm/pull/61868) |
 | `tests/models/deepseek_v41/nvidia/specialized_decode/ampere/__init__.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/ampere/reference.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/ampere/test_all_gather.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/ampere/test_all_reduce.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/ampere/test_gemv.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/ampere/test_indexer_row_shard.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/ampere/test_kernels.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/ampere/test_mhc.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/ampere/test_mhc_projection.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/ampere/test_prefill_row_shard.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
+| `tests/models/deepseek_v41/nvidia/specialized_decode/ampere/reference.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497), [#75813](https://github.com/vllm-project/vllm/pull/75813) |
 | `tests/models/deepseek_v41/nvidia/specialized_decode/hopper/__init__.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
 | `tests/models/deepseek_v41/nvidia/specialized_decode/hopper/test_indexer.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
 | `tests/models/deepseek_v41/nvidia/specialized_decode/hopper/test_indexer_metadata.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/hopper/test_mhc_all_reduce.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/hopper/test_selection.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
+| `tests/models/deepseek_v41/nvidia/specialized_decode/hopper/test_selection.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497), [#74658](https://github.com/vllm-project/vllm/pull/74658) |
 | `tests/models/deepseek_v41/nvidia/specialized_decode/hopper/test_sparse_mla.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/test_all_gather.py` | no retained PR matched this path |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/test_decode_topk.py` | no retained PR matched this path |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/test_kernels.py` | [#61869](https://github.com/vllm-project/vllm/pull/61869) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/test_layers.py` | [#61869](https://github.com/vllm-project/vllm/pull/61869) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/test_metadata_graph_state.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497), [#68005](https://github.com/vllm-project/vllm/pull/68005) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/test_numerics.py` | [#61869](https://github.com/vllm-project/vllm/pull/61869) |
-| `tests/models/deepseek_v41/nvidia/specialized_decode/test_sparse_mla_cute.py` | no retained PR matched this path |
+| `tests/models/deepseek_v41/nvidia/specialized_decode/test_all_gather.py` | [#63921](https://github.com/vllm-project/vllm/pull/63921) |
+| `tests/models/deepseek_v41/nvidia/specialized_decode/test_decode_topk.py` | [#63921](https://github.com/vllm-project/vllm/pull/63921), [#64364](https://github.com/vllm-project/vllm/pull/64364) |
+| `tests/models/deepseek_v41/nvidia/specialized_decode/test_kernels.py` | [#61868](https://github.com/vllm-project/vllm/pull/61868), [#61869](https://github.com/vllm-project/vllm/pull/61869), [#63914](https://github.com/vllm-project/vllm/pull/63914), [#63921](https://github.com/vllm-project/vllm/pull/63921), [#65552](https://github.com/vllm-project/vllm/pull/65552) |
+| `tests/models/deepseek_v41/nvidia/specialized_decode/test_layers.py` | [#61868](https://github.com/vllm-project/vllm/pull/61868), [#61869](https://github.com/vllm-project/vllm/pull/61869), [#63921](https://github.com/vllm-project/vllm/pull/63921) |
+| `tests/models/deepseek_v41/nvidia/specialized_decode/test_metadata_graph_state.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497), [#68005](https://github.com/vllm-project/vllm/pull/68005), [#74658](https://github.com/vllm-project/vllm/pull/74658) |
+| `tests/models/deepseek_v41/nvidia/specialized_decode/test_numerics.py` | [#61868](https://github.com/vllm-project/vllm/pull/61868), [#61869](https://github.com/vllm-project/vllm/pull/61869), [#63914](https://github.com/vllm-project/vllm/pull/63914), [#63921](https://github.com/vllm-project/vllm/pull/63921) |
+| `tests/models/deepseek_v41/nvidia/specialized_decode/test_sparse_mla_cute.py` | [#63921](https://github.com/vllm-project/vllm/pull/63921), [#64364](https://github.com/vllm-project/vllm/pull/64364) |
 | `tests/models/deepseek_v41/nvidia/test_candidate_indexer.py` | [#65656](https://github.com/vllm-project/vllm/pull/65656) |
-| `tests/models/deepseek_v41/nvidia/test_fused_markov.py` | no retained PR matched this path |
-| `tests/models/deepseek_v41/nvidia/test_mhc_dispatch.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
+| `tests/models/deepseek_v41/nvidia/test_fused_markov.py` | [#64442](https://github.com/vllm-project/vllm/pull/64442) |
+| `tests/models/deepseek_v41/nvidia/test_mhc_dispatch.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497), [#74658](https://github.com/vllm-project/vllm/pull/74658), [#75813](https://github.com/vllm-project/vllm/pull/75813) |
 | `tests/models/deepseek_v41/nvidia/test_mxfp4_marlin_padding.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
-| `tests/models/deepseek_v41/nvidia/test_quantization.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497), [#69446](https://github.com/vllm-project/vllm/pull/69446) |
-| `tests/models/deepseek_v41/nvidia/test_swapab_decode.py` | no retained PR matched this path |
+| `tests/models/deepseek_v41/nvidia/test_quantization.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497), [#69446](https://github.com/vllm-project/vllm/pull/69446), [#74658](https://github.com/vllm-project/vllm/pull/74658), [#75813](https://github.com/vllm-project/vllm/pull/75813), [#75924](https://github.com/vllm-project/vllm/pull/75924) |
+| `tests/models/deepseek_v41/nvidia/test_swapab_decode.py` | [#62633](https://github.com/vllm-project/vllm/pull/62633) |
 | `tests/models/deepseek_v41/test_quant_config.py` | [#66497](https://github.com/vllm-project/vllm/pull/66497) |
-| ... | 323 more files omitted from table; all were used for git tracing. |
+| `tests/models/multimodal/processing/test_deepseek_v4_vl.py` | [#57985](https://github.com/vllm-project/vllm/pull/57985), [#59373](https://github.com/vllm-project/vllm/pull/59373), [#61392](https://github.com/vllm-project/vllm/pull/61392), [#62802](https://github.com/vllm-project/vllm/pull/62802) |
+| `tests/models/test_deepseek_v41_amd_replay_forward.py` | [#59039](https://github.com/vllm-project/vllm/pull/59039), [#62384](https://github.com/vllm-project/vllm/pull/62384), [#66644](https://github.com/vllm-project/vllm/pull/66644) |
+| `tests/models/test_deepseek_v41_decoder_replay_layers.py` | [#58132](https://github.com/vllm-project/vllm/pull/58132), [#59532](https://github.com/vllm-project/vllm/pull/59532), [#59894](https://github.com/vllm-project/vllm/pull/59894), [#60378](https://github.com/vllm-project/vllm/pull/60378), [#60392](https://github.com/vllm-project/vllm/pull/60392), [#61041](https://github.com/vllm-project/vllm/pull/61041), [#63155](https://github.com/vllm-project/vllm/pull/63155) |
+| `tests/models/test_deepseek_v41_pcp.py` | [#59857](https://github.com/vllm-project/vllm/pull/59857), [#61746](https://github.com/vllm-project/vllm/pull/61746), [#61994](https://github.com/vllm-project/vllm/pull/61994), [#62384](https://github.com/vllm-project/vllm/pull/62384), [#63098](https://github.com/vllm-project/vllm/pull/63098), [#63106](https://github.com/vllm-project/vllm/pull/63106), [#65373](https://github.com/vllm-project/vllm/pull/65373), [#66842](https://github.com/vllm-project/vllm/pull/66842), [#72023](https://github.com/vllm-project/vllm/pull/72023), [#74478](https://github.com/vllm-project/vllm/pull/74478) |
+| `tests/models/test_deepseek_v41_pipeline.py` | [#62208](https://github.com/vllm-project/vllm/pull/62208), [#63106](https://github.com/vllm-project/vllm/pull/63106), [#66497](https://github.com/vllm-project/vllm/pull/66497), [#75813](https://github.com/vllm-project/vllm/pull/75813) |
+| `tests/models/test_deepseek_v41_replay_batch.py` | [#58132](https://github.com/vllm-project/vllm/pull/58132), [#59039](https://github.com/vllm-project/vllm/pull/59039), [#59532](https://github.com/vllm-project/vllm/pull/59532), [#59894](https://github.com/vllm-project/vllm/pull/59894), [#61643](https://github.com/vllm-project/vllm/pull/61643), [#62009](https://github.com/vllm-project/vllm/pull/62009), [#62183](https://github.com/vllm-project/vllm/pull/62183), [#62384](https://github.com/vllm-project/vllm/pull/62384), [#62652](https://github.com/vllm-project/vllm/pull/62652), [#65524](https://github.com/vllm-project/vllm/pull/65524), [#66397](https://github.com/vllm-project/vllm/pull/66397) |
+| `tests/models/test_deepseek_v41_replay_start.py` | [#56227](https://github.com/vllm-project/vllm/pull/56227), [#62183](https://github.com/vllm-project/vllm/pull/62183) |
+| `tests/models/test_deepseek_v4_aiter_mega_moe.py` | [#59685](https://github.com/vllm-project/vllm/pull/59685), [#61004](https://github.com/vllm-project/vllm/pull/61004), [#61262](https://github.com/vllm-project/vllm/pull/61262), [#61345](https://github.com/vllm-project/vllm/pull/61345), [#61819](https://github.com/vllm-project/vllm/pull/61819), [#67584](https://github.com/vllm-project/vllm/pull/67584), [#70258](https://github.com/vllm-project/vllm/pull/70258), [#75188](https://github.com/vllm-project/vllm/pull/75188), [#75197](https://github.com/vllm-project/vllm/pull/75197) |
+| `tests/models/test_deepseek_v4_dspark_rocm.py` | [#52362](https://github.com/vllm-project/vllm/pull/52362), [#60462](https://github.com/vllm-project/vllm/pull/60462) |
+| `tests/models/test_deepseek_v4_fi_moe_ep.py` | [#49636](https://github.com/vllm-project/vllm/pull/49636), [#65766](https://github.com/vllm-project/vllm/pull/65766) |
+| `tests/models/test_deepseek_v4_mega_moe.py` | [#40860](https://github.com/vllm-project/vllm/pull/40860), [#43004](https://github.com/vllm-project/vllm/pull/43004), [#43077](https://github.com/vllm-project/vllm/pull/43077), [#43632](https://github.com/vllm-project/vllm/pull/43632), [#51368](https://github.com/vllm-project/vllm/pull/51368), [#53040](https://github.com/vllm-project/vllm/pull/53040), [#56214](https://github.com/vllm-project/vllm/pull/56214), [#56228](https://github.com/vllm-project/vllm/pull/56228), [#56266](https://github.com/vllm-project/vllm/pull/56266), [#56568](https://github.com/vllm-project/vllm/pull/56568), [#56599](https://github.com/vllm-project/vllm/pull/56599), [#56741](https://github.com/vllm-project/vllm/pull/56741), ... (18 total) |
+| ... | 317 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 84
-- Extra PRs preserved from existing docs: 362
-- Total PRs in this document: 446
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 430
+- Extra PRs preserved from existing docs: 42
+- Total PRs in this document: 472
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -537,14 +537,40 @@
 | 2026-12-07 | [#71504](https://github.com/vllm-project/vllm/pull/71504) | merged | [CI] Fix B200 nightly MoE evals: NVSHMEM env for DeepEP-LL and DeepSeek-V4-Flash startup wait | `tests/evals/gsm8k/configs/moe-refactor/DeepSeek-V4-Flash-deepgemm-mega-moe.yaml` |
 | 2026-12-07 | [#72441](https://github.com/vllm-project/vllm/pull/72441) | merged | [ROCm][DSv4.1] Import amd_kernels in akr_experts.post_load only when a layer needs it | `vllm/models/deepseek_v41/amd/akr_experts.py` |
 | 2026-12-07 | [#72065](https://github.com/vllm-project/vllm/pull/72065) | merged | [ROCm][DSv4.1] Cache compiled launchers in gfx942 large-step MoE | `vllm/models/deepseek_v41/amd/largestep/moe.py`, `tests/kernels/models/amd/test_dsv41_largestep_moe.py` |
-| 2026-12-08 | [#72131](https://github.com/vllm-project/vllm/pull/72131) | merged | [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5 | `vllm/models/minimax_m3/nvidia/model.py`, `vllm/models/step5/nvidia/model.py`, `vllm/models/deepseek_v32/nvidia/model.py` |
 | 2026-12-08 | [#68124](https://github.com/vllm-project/vllm/pull/68124) | merged | [ROCm][Perf][DSv4.1] Mono: tuned K1/K2 for every compress ratio at TP2 | `vllm/models/deepseek_v41/amd/mono/README.md`, `vllm/models/deepseek_v41/amd/mono/layer.py`, `vllm/models/deepseek_v41/amd/mono/runner.py` |
 | 2026-12-08 | [#72621](https://github.com/vllm-project/vllm/pull/72621) | merged | [ROCm][Bugfix][DSv4.1] Keep the amd_kernels indexer route's skip_decode within its own call | `vllm/models/deepseek_v41/amd/rocm.py`, `tests/models/deepseek_v41/amd/test_amd_kernels_routes.py` |
 | 2026-12-08 | [#72023](https://github.com/vllm-project/vllm/pull/72023) | merged | [ROCm][Perf][DSv4.1] Faster DSv4.1 mono decode: fp8_e4m3 KV, merged K2+K1, K2 seam, DSpark draft fusions, step glue and fused LM head | `vllm/models/deepseek_v41/amd/mono/lm_head/kernels.py`, `vllm/models/deepseek_v41/amd/mono/stages/moe.py`, `vllm/models/deepseek_v41/amd/mono/draft_head.py` |
+| 2026-12-08 | [#72131](https://github.com/vllm-project/vllm/pull/72131) | merged | [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5 | `vllm/models/minimax_m3/nvidia/model.py`, `vllm/models/step5/nvidia/model.py`, `vllm/models/deepseek_v32/nvidia/model.py` |
 | 2026-12-09 | [#72383](https://github.com/vllm-project/vllm/pull/72383) | merged | [ROCm][Perf][DSv4.1] Support EPLB initial placement for static mode and add expert placement plan for DeepSeek-V4.1-Flash | `tests/models/deepseek_v41/amd/test_expert_placement.py`, `vllm/models/deepseek_v41/amd/expert_placement_plan.py`, `vllm/models/deepseek_v41/amd/expert_counts.py` |
 | 2026-12-09 | [#72941](https://github.com/vllm-project/vllm/pull/72941) | merged | [ROCm][Docs] DeepSeek-V4.1-Flash: MI300X and MI325X AgentX presets from InferenceX #5046 and #5395 | `recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml` |
 | 2026-12-11 | [#72408](https://github.com/vllm-project/vllm/pull/72408) | merged | [ROCm][CI] Trim the amd-kernels route tests for DeepSeek-V4.1-Flash and run them in CI | `tests/models/deepseek_v41/amd/test_amd_kernels_routes.py`, `tests/model_executor/test_amd_kernels_routes.py` |
 | 2026-12-12 | [#71891](https://github.com/vllm-project/vllm/pull/71891) | merged | [Recipe][ROCm] DeepSeek-V4.1-Flash MI355X AgentX PD disaggregation over Mooncake (main nightly) | `recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml` |
+| 2026-12-12 | [#72578](https://github.com/vllm-project/vllm/pull/72578) | merged | [DeepSeek-V4] Stop runtime JIT of CombineTopkSwaIndicesKernel at offset prefill chunks | `vllm/models/deepseek_v4/common/ops/cache_utils.py` |
+| 2026-12-14 | [#72901](https://github.com/vllm-project/vllm/pull/72901) | merged | [Bugfix][DSv4] Size the SM120 FlashInfer workspace for split-K decode | `vllm/models/deepseek_v4/nvidia/flashinfer_sparse.py` |
+| 2026-12-14 | [#74276](https://github.com/vllm-project/vllm/pull/74276) | merged | [Recipe] DeepSeek-V4.1-Flash: add the 1214 checkpoint as an opt-in variant | `recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml` |
+| 2026-12-15 | [#61746](https://github.com/vllm-project/vllm/pull/61746) | merged | [Feature][DSv4.1][NIXL] Enable PCP Prefill with NIXL P/D | `tests/models/test_deepseek_v41_pcp.py`, `vllm/models/deepseek_v41/nvidia/model.py` |
+| 2026-12-15 | [#74531](https://github.com/vllm-project/vllm/pull/74531) | merged | [ROCm][Perf][DSv4.1] Let the DSpark draft MoE layers join EPLB on ROCm | `vllm/models/deepseek_v41/amd/dspark.py` |
+| 2026-12-15 | [#71505](https://github.com/vllm-project/vllm/pull/71505) | merged | [ROCm][Perf][DSv4.1] Mono: TP4/TP8 decode seam mailbox, fused LM-head tail and step glue | `vllm/models/deepseek_v41/amd/mono/lm_head/merged.py`, `tests/models/test_dsv41_mono_head_merged.py`, `vllm/models/deepseek_v41/amd/mono/stages/moe.py` |
+| 2026-12-15 | [#67584](https://github.com/vllm-project/vllm/pull/67584) | merged | [ROCm][DSv4] MegaMoE: pick small/large/staged route from the DP-group max rows | `tests/models/test_deepseek_v4_aiter_mega_moe.py`, `vllm/models/deepseek_v4/amd/mega_moe.py`, `vllm/models/deepseek_v41/amd/akr_experts.py` |
+| 2026-12-16 | [#74478](https://github.com/vllm-project/vllm/pull/74478) | merged | [Feature][DSv4.1] Enable PCP with Mooncake P/D on CUDA | `tests/models/test_deepseek_v41_pcp.py`, `vllm/models/deepseek_v41/nvidia/model.py` |
+| 2026-12-16 | [#74797](https://github.com/vllm-project/vllm/pull/74797) | merged | [Recipe][ROCm] DeepSeek-V4.1-Flash: MI355X AgentX presets on the main nightly (InferenceX #5603) | `recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml` |
+| 2026-12-16 | [#74658](https://github.com/vllm-project/vllm/pull/74658) | merged | [Model][DSv4.1] Restore the stock path on SM90 | `vllm/models/deepseek_v41/nvidia/ops/mhc.py`, `tests/models/deepseek_v41/nvidia/test_mhc_dispatch.py`, `vllm/models/deepseek_v41/nvidia/quantization.py` |
+| 2026-12-16 | [#73132](https://github.com/vllm-project/vllm/pull/73132) | merged | [ROCm][Perf][DSv4.1] Mono: merge K2(l) + K1(l+1) at TP2 | `vllm/models/deepseek_v41/amd/mono/README.md`, `vllm/models/deepseek_v41/amd/mono_decode.py` |
+| 2026-12-17 | [#74951](https://github.com/vllm-project/vllm/pull/74951) | merged | [Bugfix][Frontend] Preserve DeepSeek V4.1 grounding tokens in replayed tool arguments | `tests/tokenizers_/test_deepseek_v41.py`, `vllm/tokenizers/deepseek_v41.py`, `rust/src/chat/src/renderer/deepseek_v41/tests.rs` |
+| 2026-12-17 | [#64364](https://github.com/vllm-project/vllm/pull/64364) | merged | [Perf][DSv4.1] Improve the TP4 concurrency-1 specialized decode | `vllm/models/deepseek_v41/nvidia/specialized_decode/attention/sparse_mla_cute.py`, `vllm/models/deepseek_v41/nvidia/specialized_decode/attention/sparse_topk_small.cu`, `vllm/models/deepseek_v41/nvidia/specialized_decode/attention/step.py` |
+| 2026-12-18 | [#74922](https://github.com/vllm-project/vllm/pull/74922) | merged | [ROCm][Perf][DSv4.1] Mono: faster TP8 decode layer on gfx942 (MI300X) | `vllm/models/deepseek_v41/amd/mono/stages/moe.py`, `tests/kernels/models/amd/test_dsv41_mono_gfx942.py`, `vllm/models/deepseek_v41/amd/mono/attention/back.py` |
+| 2026-12-18 | [#75493](https://github.com/vllm-project/vllm/pull/75493) | merged | [Rust Frontend] Render DeepSeek V4 and V4.1 developer messages as deepseek-recipe does | `rust/src/chat/src/renderer/deepseek_v41/tests.rs`, `rust/src/chat/src/renderer/deepseek_v4/tests.rs`, `rust/src/chat/src/renderer/deepseek_v4/fixtures/test_output_developer_tools.txt` |
+| 2026-12-19 | [#73133](https://github.com/vllm-project/vllm/pull/73133) | merged | [ROCm][Perf][DSv4.1] Opt-in FP8 target LM head shared with the DSpark | `vllm/models/deepseek_v41/amd/model.py` |
+| 2026-12-21 | [#76078](https://github.com/vllm-project/vllm/pull/76078) | merged | [Recipe][ROCm] DeepSeek-V4.1-Flash: MI355X AgentX DEP8 to 1280 with lpt_2d EPLB and Router 0.1.18.1 (InferenceX #5416) | `recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml` |
+| 2026-12-21 | [#75188](https://github.com/vllm-project/vllm/pull/75188) | merged | [ROCm][Perf][DSv4.1] Vectorize the MegaMoE EPLB expert placement kernel over top-k | `vllm/models/deepseek_v4/amd/mega_moe.py`, `tests/models/test_deepseek_v4_aiter_mega_moe.py` |
+| 2026-12-21 | [#75924](https://github.com/vllm-project/vllm/pull/75924) | merged | [CI][Test] Add missing activation clamp field to DeepSeek V4.1 Marlin test config | `tests/models/deepseek_v41/nvidia/test_quantization.py` |
+| 2026-12-21 | [#74939](https://github.com/vllm-project/vllm/pull/74939) | merged | [Bugfix][Fast Start] Fix DeepSeek-V4.1 pre-processed weight loading compatibility | `vllm/models/deepseek_v41/common/engram.py`, `vllm/models/deepseek_v41/nvidia/model.py`, `vllm/models/deepseek_v41/nvidia/ops/fused_markov.py` |
+| 2026-12-21 | [#73759](https://github.com/vllm-project/vllm/pull/73759) | merged | [ROCm][Perf][DSv4.1] Mono: index projections in K1, TP-sharded Markov sampling, TP8 tag-free seam | `vllm/models/deepseek_v41/amd/mono/draft_head_sampled.py`, `vllm/models/deepseek_v41/amd/mono/stages/ixp.py`, `tests/models/test_dsv41_mono_decode.py` |
+| 2026-12-21 | [#67368](https://github.com/vllm-project/vllm/pull/67368) | merged | [ROCm][Perf][DSv4.1] Compute the indexer head weights inside the MXFP4 Q quant launch | `vllm/models/deepseek_v41/amd/rocm.py`, `vllm/models/deepseek_v41/attention.py`, `vllm/models/deepseek_v41/amd/index_select.py` |
+| 2026-12-22 | [#75813](https://github.com/vllm-project/vllm/pull/75813) | merged | [Perf][Kernel][DSv4.1] Run the CuTe DSL mHC boundary on SM90 and clean Ampere obsolete kernels | `vllm/models/deepseek_v41/nvidia/specialized_decode/ampere/mhc.py`, `vllm/models/deepseek_v41/nvidia/ops/mhc.py`, `tests/models/deepseek_v41/nvidia/specialized_decode/ampere/test_all_gather.py` |
+| 2026-12-22 | [#75197](https://github.com/vllm-project/vllm/pull/75197) | merged | [ROCm][Perf][DSv4.1] Fuse EPLB routes into the amd-kernels router | `tests/models/deepseek_v41/amd/test_amd_kernels_routes.py`, `tests/models/test_deepseek_v4_aiter_mega_moe.py`, `vllm/models/deepseek_v4/amd/mega_moe.py` |
+| 2026-12-24 | [#76311](https://github.com/vllm-project/vllm/pull/76311) | merged | [Perf][DSv4.1][PCP] Size compressor tail gathers by active segments | `vllm/models/deepseek_v41/nvidia/model_state.py`, `vllm/models/deepseek_v41/compressor.py` |
+| 2026-12-24 | [#77451](https://github.com/vllm-project/vllm/pull/77451) | merged | [Bugfix][Frontend] Emit assistant header for leading system messages in DeepSeek-V4.1 | `tests/tokenizers_/test_deepseek_v41.py`, `vllm/tokenizers/deepseek_v41_encoding.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -675,16 +701,16 @@ diff -- vllm/model_executor/layers/fused_moe/cpu_fused_moe.py
 - Link: https://github.com/vllm-project/vllm/pull/40760
 - Status/date: closed / 2026-04-27
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 158 files, +16968/-760, 21398 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `vllm/model_executor/models/deepseek_v4.py` added +1437/-0 (1437 lines); hunks: -0,0 +1,1437; symbols: DeepseekV4FP8Config, __init__, get_name, override_quantization_method, touching `DeepseekV4FP8Config, __init__, get_name`; `vllm/model_executor/layers/deepseek_v4_attention.py` added +1062/-0 (1062 lines); hunks: -0,0 +1,1062; symbols: DeepseekV4MLAModules, DeepseekV4MultiHeadLatentAttentionWrapper, takes, does, touching `DeepseekV4MLAModules, DeepseekV4MultiHeadLatentAttentionWrapper, takes`; `vllm/tokenizers/deepseek_v4_encoding.py` added +757/-0 (757 lines); hunks: -0,0 +1,757; symbols: to_json, tools_from_openai_format, tool_calls_from_openai_format, tool_calls_to_openai_format, touching `to_json, tools_from_openai_format, tool_calls_from_openai_format`; `vllm/model_executor/models/deepseek_v4_mtp.py` added +472/-0 (472 lines); hunks: -0,0 +1,472; symbols: DeepSeekV4MultiTokenPredictorLayer, __init__, forward, DeepSeekV4MultiTokenPredictor, touching `DeepSeekV4MultiTokenPredictorLayer, __init__, forward`.
-- Code diff details:
-  - `vllm/model_executor/models/deepseek_v4.py` added +1437/-0 (1437 lines); hunks: -0,0 +1,1437; symbols: DeepseekV4FP8Config, __init__, get_name, override_quantization_method
-  - `vllm/model_executor/layers/deepseek_v4_attention.py` added +1062/-0 (1062 lines); hunks: -0,0 +1,1062; symbols: DeepseekV4MLAModules, DeepseekV4MultiHeadLatentAttentionWrapper, takes, does
-  - `vllm/tokenizers/deepseek_v4_encoding.py` added +757/-0 (757 lines); hunks: -0,0 +1,757; symbols: to_json, tools_from_openai_format, tool_calls_from_openai_format, tool_calls_to_openai_format
-  - `vllm/model_executor/models/deepseek_v4_mtp.py` added +472/-0 (472 lines); hunks: -0,0 +1,472; symbols: DeepSeekV4MultiTokenPredictorLayer, __init__, forward, DeepSeekV4MultiTokenPredictor
-  - `vllm/model_executor/layers/deepseek_compressor.py` added +436/-0 (436 lines); hunks: -0,0 +1,436; symbols: CompressorBackend, __init__, get_name, get_supported_kernel_block_sizes
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 158 files, +16968/-760, 21398 patch lines available.
+
+- `vllm/model_executor/models/deepseek_v4.py` added +1437/-0 (1437 lines); hunks: -0,0 +1,1437; symbols: DeepseekV4FP8Config, __init__, get_name, override_quantization_method
+- `vllm/model_executor/layers/deepseek_v4_attention.py` added +1062/-0 (1062 lines); hunks: -0,0 +1,1062; symbols: DeepseekV4MLAModules, DeepseekV4MultiHeadLatentAttentionWrapper, takes, does
+- `vllm/tokenizers/deepseek_v4_encoding.py` added +757/-0 (757 lines); hunks: -0,0 +1,757; symbols: to_json, tools_from_openai_format, tool_calls_from_openai_format, tool_calls_to_openai_format
+- `vllm/model_executor/models/deepseek_v4_mtp.py` added +472/-0 (472 lines); hunks: -0,0 +1,472; symbols: DeepSeekV4MultiTokenPredictorLayer, __init__, forward, DeepSeekV4MultiTokenPredictor
+- `vllm/model_executor/layers/deepseek_compressor.py` added +436/-0 (436 lines); hunks: -0,0 +1,436; symbols: CompressorBackend, __init__, get_name, get_supported_kernel_block_sizes
+- `vllm/model_executor/layers/mhc.py` added +436/-0 (436 lines); hunks: -0,0 +1,436; symbols: compute_num_split, mhc_pre_big_fuse_tilelang, mhc_pre, _mhc_pre_fake
+- `vllm/model_executor/layers/fused_moe/oracle/mxfp4.py` modified +409/-10 (419 lines); hunks: -16,13 +16,15; -45,6 +47,8; symbols: Mxfp4MoeBackend, backend_to_kernel_cls, map_mxfp4_backend
+- `vllm/model_executor/layers/quantization/mxfp4.py` modified +333/-0 (333 lines); hunks: -20,10 +20,12; -219,6 +221,7 @@ def create_weights(; symbols: create_weights, get_fused_moe_quant_config, select_gemm_impl, apply_monolithic
 
 ```diff
 diff -- vllm/model_executor/models/deepseek_v4.py
@@ -706,10 +732,6 @@ diff -- vllm/model_executor/layers/deepseek_v4_attention.py
 diff -- vllm/tokenizers/deepseek_v4_encoding.py
 @@ -0,0 +1,757 @@
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `vllm/model_executor/models/deepseek_v4.py` added +1437/-0; `vllm/model_executor/layers/deepseek_v4_attention.py` added +1062/-0; `vllm/tokenizers/deepseek_v4_encoding.py` added +757/-0; `vllm/model_executor/models/deepseek_v4_mtp.py` added +472/-0; `vllm/model_executor/layers/deepseek_compressor.py` added +436/-0; `vllm/model_executor/layers/mhc.py` added +436/-0
-- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/deepseek_v4.py`, `vllm/model_executor/layers/deepseek_v4_attention.py`, `vllm/tokenizers/deepseek_v4_encoding.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #41006 - [Model][DSV4] Support base model
 
@@ -3564,16 +3586,13 @@ diff -- vllm/models/deepseek_v4/nvidia/ops/prepare_megamoe.py
 - Link: https://github.com/vllm-project/vllm/pull/40811
 - Status/date: closed / 2026-06-25
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 5 files, +777/-347, 1666 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `vllm/model_executor/layers/sparse_attn_indexer.py` modified +6/-0 (6 lines); hunks: -98,6 +98,7 @@ def sparse_attn_indexer(; -227,6 +228,7 @@ def sparse_attn_indexer(; symbols: sparse_attn_indexer, __init__, forward_cuda, touching `sparse_attn_indexer, __init__, forward_cuda`; `vllm/model_executor/layers/deepseek_v4_attention.py` modified +1/-0 (1 lines); hunks: -1051,6 +1051,7 @@ def __init__(; symbols: __init__, forward, touching `__init__, forward`; `csrc/persistent_topk.cuh` modified +623/-232 (855 lines); hunks: -6,10 +6,12; -58,6 +60,76 @@ __device__ __forceinline__ auto convert_to_uint8(float x) ->...; `csrc/topk.cu` modified +143/-115 (258 lines); hunks: -1,5 +1,4; -13,131 +12,158.
-- Code diff details:
-  - `vllm/model_executor/layers/sparse_attn_indexer.py` modified +6/-0 (6 lines); hunks: -98,6 +98,7 @@ def sparse_attn_indexer(; -227,6 +228,7 @@ def sparse_attn_indexer(; symbols: sparse_attn_indexer, __init__, forward_cuda
-  - `vllm/model_executor/layers/deepseek_v4_attention.py` modified +1/-0 (1 lines); hunks: -1051,6 +1051,7 @@ def __init__(; symbols: __init__, forward
-  - `csrc/persistent_topk.cuh` modified +623/-232 (855 lines); hunks: -6,10 +6,12; -58,6 +60,76 @@ __device__ __forceinline__ auto convert_to_uint8(float x) ->...
-  - `csrc/topk.cu` modified +143/-115 (258 lines); hunks: -1,5 +1,4; -13,131 +12,158
-  - `vllm/utils/deep_gemm.py` modified +4/-0 (4 lines); hunks: -345,6 +345,7 @@ def fp8_fp4_mqa_logits(; -380,6 +381,7 @@ def fp8_fp4_mqa_logits(; symbols: fp8_fp4_mqa_logits, fp8_fp4_paged_mqa_logits
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +777/-347, 1666 patch lines available.
+
+- `vllm/model_executor/layers/sparse_attn_indexer.py` modified +6/-0 (6 lines); hunks: -98,6 +98,7 @@ def sparse_attn_indexer(; -227,6 +228,7 @@ def sparse_attn_indexer(; symbols: sparse_attn_indexer, __init__, forward_cuda
+- `vllm/model_executor/layers/deepseek_v4_attention.py` modified +1/-0 (1 lines); hunks: -1051,6 +1051,7 @@ def __init__(; symbols: __init__, forward
+- `csrc/persistent_topk.cuh` modified +623/-232 (855 lines); hunks: -6,10 +6,12; -58,6 +60,76 @@ __device__ __forceinline__ auto convert_to_uint8(float x) ->...
+- `csrc/topk.cu` modified +143/-115 (258 lines); hunks: -1,5 +1,4; -13,131 +12,158
+- `vllm/utils/deep_gemm.py` modified +4/-0 (4 lines); hunks: -345,6 +345,7 @@ def fp8_fp4_mqa_logits(; -380,6 +381,7 @@ def fp8_fp4_mqa_logits(; symbols: fp8_fp4_mqa_logits, fp8_fp4_paged_mqa_logits
 
 ```diff
 diff -- vllm/model_executor/layers/sparse_attn_indexer.py
@@ -3595,11 +3614,6 @@ diff -- csrc/persistent_topk.cuh
 +__device__ __forceinline__ auto convert_to_uint16_bf16(__nv_bfloat16 x)
 +    -> uint16_t {
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `vllm/model_executor/layers/sparse_attn_indexer.py` modified +6/-0; `vllm/model_executor/layers/deepseek_v4_attention.py` modified +1/-0; `vllm/utils/deep_gemm.py` modified +4/-0
-  - other: `csrc/persistent_topk.cuh` modified +623/-232; `csrc/topk.cu` modified +143/-115
-- Risk and verification: Runtime changes concentrate in `vllm/model_executor/layers/sparse_attn_indexer.py`, `vllm/model_executor/layers/deepseek_v4_attention.py`, `vllm/utils/deep_gemm.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #43950 - [ROCm][DSV4] Use aiter mHC pre/post as the default ROCm path
 
@@ -6698,16 +6712,16 @@ diff -- rust/src/chat/src/renderer/deepseek_v32/tests.rs
 - Link: https://github.com/vllm-project/vllm/pull/56255
 - Status/date: closed / 2026-09-15
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 11 files, +315/-43, 566 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `vllm/models/deepseek_v4_1/nvidia/ops/mega_mhc.py` added +144/-0 (144 lines); hunks: -0,0 +1,144; symbols: is_mega_mhc_supported, mhc_shifted_post_pre_deep_gemm, mhc_shifted_post_pre, touching `is_mega_mhc_supported, mhc_shifted_post_pre_deep_gemm, mhc_shifted_post_pre`; `vllm/models/deepseek_v4_1/nvidia/model.py` modified +41/-21 (62 lines); hunks: -76,6 +76,7; -334,30 +335,48 @@ def forward(; symbols: forward, touching `forward`; `vllm/models/deepseek_v4_1/nvidia/ops/__init__.py` added +2/-0 (2 lines); hunks: -0,0 +1,2; `tests/kernels/test_mhc_kernels.py` modified +88/-0 (88 lines); hunks: -9,9 +9,11; -32,6 +34,10; symbols: reference, test_mhc_pre_delayed_custom_op_supports_compile, test_deep_gemm_mega_mhc_correctness, sinkhorn_normalize_ref, touching `reference, test_mhc_pre_delayed_custom_op_supports_compile, test_deep_gemm_mega_mhc_correctness`.
-- Code diff details:
-  - `vllm/models/deepseek_v4_1/nvidia/ops/mega_mhc.py` added +144/-0 (144 lines); hunks: -0,0 +1,144; symbols: is_mega_mhc_supported, mhc_shifted_post_pre_deep_gemm, mhc_shifted_post_pre
-  - `vllm/models/deepseek_v4_1/nvidia/model.py` modified +41/-21 (62 lines); hunks: -76,6 +76,7; -334,30 +335,48 @@ def forward(; symbols: forward
-  - `vllm/models/deepseek_v4_1/nvidia/ops/__init__.py` added +2/-0 (2 lines); hunks: -0,0 +1,2
-  - `tests/kernels/test_mhc_kernels.py` modified +88/-0 (88 lines); hunks: -9,9 +9,11; -32,6 +34,10; symbols: reference, test_mhc_pre_delayed_custom_op_supports_compile, test_deep_gemm_mega_mhc_correctness, sinkhorn_normalize_ref
-  - `cmake/external_projects/deepgemm.cmake` modified +14/-13 (27 lines); hunks: -29,8 +29,8 @@ if(DEEPGEMM_SRC_DIR); -51,16 +51,14 @@ else()
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 11 files, +315/-43, 566 patch lines available.
+
+- `vllm/models/deepseek_v4_1/nvidia/ops/mega_mhc.py` added +144/-0 (144 lines); hunks: -0,0 +1,144; symbols: is_mega_mhc_supported, mhc_shifted_post_pre_deep_gemm, mhc_shifted_post_pre
+- `vllm/models/deepseek_v4_1/nvidia/model.py` modified +41/-21 (62 lines); hunks: -76,6 +76,7; -334,30 +335,48 @@ def forward(; symbols: forward
+- `vllm/models/deepseek_v4_1/nvidia/ops/__init__.py` added +2/-0 (2 lines); hunks: -0,0 +1,2
+- `tests/kernels/test_mhc_kernels.py` modified +88/-0 (88 lines); hunks: -9,9 +9,11; -32,6 +34,10; symbols: reference, test_mhc_pre_delayed_custom_op_supports_compile, test_deep_gemm_mega_mhc_correctness, sinkhorn_normalize_ref
+- `cmake/external_projects/deepgemm.cmake` modified +14/-13 (27 lines); hunks: -29,8 +29,8 @@ if(DEEPGEMM_SRC_DIR); -51,16 +51,14 @@ else()
+- `vllm/utils/deep_gemm.py` modified +14/-1 (15 lines); hunks: -159,6 +159,7 @@ def _missing(*_: Any, **__: Any) -> NoReturn:; -231,7 +232,7 @@ def _lazy_init() -> None:; symbols: _missing, _lazy_init, tf32_hc_prenorm_gemm
+- `tests/kernels/quantization/test_block_fp8.py` modified +6/-1 (7 lines); hunks: -27,6 +27,7; -291,7 +292,11 @@ def test_w8a8_block_fp8_deep_gemm_matmul(M, N, K, block_siz...; symbols: test_w8a8_block_fp8_deep_gemm_matmul
+- `vllm/platforms/cuda.py` modified +2/-3 (5 lines); hunks: -705,9 +705,8 @@ def support_static_graph_mode(cls) -> bool:; symbols: support_static_graph_mode, support_deep_gemm
 
 ```diff
 diff -- vllm/models/deepseek_v4_1/nvidia/ops/mega_mhc.py
@@ -6729,12 +6743,6 @@ diff -- vllm/models/deepseek_v4_1/nvidia/model.py
 diff -- vllm/models/deepseek_v4_1/nvidia/ops/__init__.py
 @@ -0,0 +1,2 @@
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `vllm/models/deepseek_v4_1/nvidia/ops/mega_mhc.py` added +144/-0; `vllm/models/deepseek_v4_1/nvidia/model.py` modified +41/-21; `vllm/models/deepseek_v4_1/nvidia/ops/__init__.py` added +2/-0; `vllm/utils/deep_gemm.py` modified +14/-1; `vllm/platforms/cuda.py` modified +2/-3
-  - tests: `tests/kernels/test_mhc_kernels.py` modified +88/-0; `tests/kernels/quantization/test_block_fp8.py` modified +6/-1
-  - other: `cmake/external_projects/deepgemm.cmake` modified +14/-13
-- Risk and verification: The selected diff files include tests in `tests/kernels/test_mhc_kernels.py`, `tests/kernels/quantization/test_block_fp8.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #56441 - [Perf][DSpark] Add KV-only context insertion across V4.1 cache formats
 
@@ -15594,14 +15602,6 @@ The gfx942 large-step MoE eager path repeatedly compiled its FlyDSL launchers. R
 
 `_run_compiled(self.sort, ids.data_ptr(), p, tab, cnt, st)` · [Changed source: `vllm/models/deepseek_v41/amd/largestep/moe.py`](https://github.com/vllm-project/vllm/blob/8c6e63b067f247263b97460e6f39be51e8b44d78/vllm/models/deepseek_v41/amd/largestep/moe.py) · [Full patch, 65 lines, 2 files, +15/−6](https://github.com/vllm-project/vllm/pull/72065/files)
 
-### PR #72131 - [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5
-
-- Status/date: merged / 2026-12-08T01:25:01Z
-
-With pipeline and sequence parallelism together, later PP stages could process residuals with the wrong row ownership. The NVIDIA implementations now handle shard creation at the appropriate stages, size intermediates accordingly and gather at final boundaries, including auxiliary hidden taps. Compare PP/TP output on padded token counts and with speculative taps enabled.
-
-`packed = sp_all_gather(torch.cat(aux_hidden_states, dim=-1))` · [Changed source: `vllm/models/minimax_m3/nvidia/model.py`](https://github.com/vllm-project/vllm/blob/52c991bb36283d6303f00d8cbea034c57d0eb0ab/vllm/models/minimax_m3/nvidia/model.py) · [Full patch, 382 lines, 6 files, +73/−54](https://github.com/vllm-project/vllm/pull/72131/files)
-
 ### PR #68124 - [ROCm][Perf][DSv4.1] Mono: tuned K1/K2 for every compress ratio at TP2
 
 - Link: https://github.com/vllm-project/vllm/pull/68124
@@ -15719,6 +15719,14 @@ diff -- vllm/models/deepseek_v41/amd/mono/draft_head.py
   - runtime: `vllm/models/deepseek_v41/amd/mono/lm_head/kernels.py` added +586/-0; `vllm/models/deepseek_v41/amd/mono/stages/moe.py` modified +424/-19; `vllm/models/deepseek_v41/amd/mono/draft_head.py` added +438/-0; `vllm/models/deepseek_v41/amd/mono/attention/back.py` modified +284/-78; `vllm/models/deepseek_v41/amd/mono/lm_head/head.py` added +329/-0; `vllm/models/deepseek_v41/amd/mono/swa_group_meta.py` added +290/-0
   - tests: `tests/models/test_dsv41_mono_decode.py` modified +328/-3
 - Risk and verification: The selected diff files include tests in `tests/models/test_dsv41_mono_decode.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #72131 - [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5
+
+- Status/date: merged / 2026-12-08T01:25:01Z
+
+With pipeline and sequence parallelism together, later PP stages could process residuals with the wrong row ownership. The NVIDIA implementations now handle shard creation at the appropriate stages, size intermediates accordingly and gather at final boundaries, including auxiliary hidden taps. Compare PP/TP output on padded token counts and with speculative taps enabled.
+
+`packed = sp_all_gather(torch.cat(aux_hidden_states, dim=-1))` · [Changed source: `vllm/models/minimax_m3/nvidia/model.py`](https://github.com/vllm-project/vllm/blob/52c991bb36283d6303f00d8cbea034c57d0eb0ab/vllm/models/minimax_m3/nvidia/model.py) · [Full patch, 382 lines, 6 files, +73/−54](https://github.com/vllm-project/vllm/pull/72131/files)
 
 ### PR #72383 - [ROCm][Perf][DSv4.1] Support EPLB initial placement for static mode and add expert placement plan for DeepSeek-V4.1-Flash
 
@@ -15851,6 +15859,748 @@ diff -- recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml
 - Extracted files (not manually reviewed):
   - docs: `recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml` modified +276/-2
 - Risk and verification: The matched documentation or recipe is in `recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #72578 - [DeepSeek-V4] Stop runtime JIT of CombineTopkSwaIndicesKernel at offset prefill chunks
+
+- Link: https://github.com/vllm-project/vllm/pull/72578
+- Status/date: merged / 2026-12-12
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/deepseek_v4/common/ops/cache_utils.py`; associated commits `47ef7350bbd2`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +16/-39, 114 patch lines available.
+
+- `vllm/models/deepseek_v4/common/ops/cache_utils.py` modified +16/-39 (55 lines); hunks: -28,7 +28,6; -818,13 +817,23 @@ class CompileKey:; symbols: CompileKey, dispatch, get_warmup_keys
+
+```diff
+diff -- vllm/models/deepseek_v4/common/ops/cache_utils.py
+@@ -28,7 +28,6 @@
+-    TritonPointerInputVariant,
+@@ -818,13 +817,23 @@ class CompileKey:
+-        input_variant: TritonPointerInputVariant
++    # Every access is a scalar load/store (rows start at ptr + token * stride
++    # with an unspecialized stride), so pointer alignment changes no codegen
++    # while chunked prefill slices these at arbitrary offsets.
+```
+
+### PR #72901 - [Bugfix][DSv4] Size the SM120 FlashInfer workspace for split-K decode
+
+- Link: https://github.com/vllm-project/vllm/pull/72901
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/deepseek_v4/nvidia/flashinfer_sparse.py`; associated commits `b8bba18ce282`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +25/-1, 60 patch lines available.
+
+- `vllm/models/deepseek_v4/nvidia/flashinfer_sparse.py` modified +25/-1 (26 lines); hunks: -22,12 +22,14; -43,14 +45,24; symbols: _require_flashinfer_dsv4_workspace_bytes, get_flashinfer_dsv4_workspace, __init__
+
+```diff
+diff -- vllm/models/deepseek_v4/nvidia/flashinfer_sparse.py
+@@ -22,12 +22,14 @@
++    _C128A_TOPK_ALIGNMENT,
++from vllm.utils.math_utils import cdiv, round_up
+@@ -43,14 +45,24 @@
++_flashinfer_dsv4_workspace_bytes = _FLASHINFER_DSV4_WORKSPACE_BUFFER_SIZE
++def _require_flashinfer_dsv4_workspace_bytes(num_bytes: int) -> None:
++    """Raise the shared workspace size. Call before the first get."""
+```
+
+### PR #74276 - [Recipe] DeepSeek-V4.1-Flash: add the 1214 checkpoint as an opt-in variant
+
+- Link: https://github.com/vllm-project/vllm/pull/74276
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml`; associated commits `3c1f1a8afc11`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +54/-23, 198 patch lines available.
+
+- `recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml` modified +54/-23 (77 lines); hunks: -5,7 +5,7 @@ meta:; -189,6 +189,24 @@ variants:
+
+```diff
+diff -- recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml
+@@ -5,7 +5,7 @@ meta:
+-  date_updated: 2026-12-10
++  date_updated: 2026-12-14
+@@ -189,6 +189,24 @@ variants:
++  fp8_1214:
++    # 2026-12-14 weight refresh, opt-in for now: the vllm-ascend overlay pins its
++    # 950DT serve flags (--served-model-name ...-1017) and default preset on
+```
+
+### PR #61746 - [Feature][DSv4.1][NIXL] Enable PCP Prefill with NIXL P/D
+
+- Link: https://github.com/vllm-project/vllm/pull/61746
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/test_deepseek_v41_pcp.py`, `vllm/models/deepseek_v41/nvidia/model.py`; associated commits `4e5493d6657c`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +66/-2, 106 patch lines available.
+
+- `tests/models/test_deepseek_v41_pcp.py` modified +41/-0 (41 lines); hunks: -7,6 +7,7; -300,6 +301,46 @@ def test_pcp_rejects_speculation_other_than_fixed_length_ds...; symbols: test_pcp_rejects_speculation_other_than_fixed_length_dspark, test_pcp_nixl_pull_config, _rocm_pcp_config
+- `vllm/models/deepseek_v41/nvidia/model.py` modified +25/-2 (27 lines); hunks: -223,6 +223,29 @@ def forward_unfinalized(; -877,7 +900,6 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: forward_unfinalized, _validate_pcp_kv_transfer, _select_dsv4_attn_cls, for
+
+```diff
+diff -- tests/models/test_deepseek_v41_pcp.py
+@@ -7,6 +7,7 @@
++from vllm.config import KVTransferConfig
+@@ -300,6 +301,46 @@ def test_pcp_rejects_speculation_other_than_fixed_length_dspark(method, adaptive
++@pytest.mark.parametrize(
++    "overrides,pp_size,error",
++    [
++        ({}, 1, None),
+diff -- vllm/models/deepseek_v41/nvidia/model.py
+@@ -223,6 +223,29 @@ def forward_unfinalized(
++def _validate_pcp_kv_transfer(vllm_config: VllmConfig) -> None:
++    parallel_config = vllm_config.parallel_config
++    kv_transfer_config = vllm_config.kv_transfer_config
++    if parallel_config.prefill_context_parallel_size <= 1 or kv_transfer_config is None:
++        return
++    from vllm.distributed.kv_transfer.kv_connector.factory import KVConnectorFactory
+```
+
+### PR #74531 - [ROCm][Perf][DSv4.1] Let the DSpark draft MoE layers join EPLB on ROCm
+
+- Link: https://github.com/vllm-project/vllm/pull/74531
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/deepseek_v41/amd/dspark.py`; associated commits `cd30695add40`
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +23/-14, 101 patch lines available.
+
+- `vllm/models/deepseek_v41/amd/dspark.py` modified +14/-1 (15 lines); hunks: -48,6 +48,7; -56,7 +57,9; symbols: _insert_context_kv, DSparkDeepseekV4ForCausalLM, __init__, set_moe_parameters
+
+```diff
+diff -- vllm/models/deepseek_v41/amd/dspark.py
+@@ -48,6 +48,7 @@
++from vllm.models.deepseek_v4.common.eplb_util import collect_moe_layers
+@@ -56,7 +57,9 @@
++    DeepseekV4MixtureOfExperts,
++    DeepseekV4MoE,
+@@ -358,7 +361,7 @@ def _insert_context_kv(
+-class DSparkDeepseekV4ForCausalLM(nn.Module):
+```
+
+### PR #71505 - [ROCm][Perf][DSv4.1] Mono: TP4/TP8 decode seam mailbox, fused LM-head tail and step glue
+
+- Link: https://github.com/vllm-project/vllm/pull/71505
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/deepseek_v41/amd/model_state.py`, `vllm/models/deepseek_v41/amd/mono/README.md`, `vllm/models/deepseek_v41/amd/mono/attention/back.py`, `vllm/models/deepseek_v41/amd/mono/attention/device.py`, `vllm/models/deepseek_v41/amd/mono/attention/front.py` and 19 files; associated commits `ba1a4f28d5e4`
+- Generated inventory (not a manual audit): GitHub files API, 32 files, +2841/-153, 3821 patch lines available.
+
+- `vllm/models/deepseek_v41/amd/mono/lm_head/merged.py` added +509/-0 (509 lines); hunks: -0,0 +1,509; symbols: supported, _poll_load, _f32_key, _pick_push_kernel
+- `tests/models/test_dsv41_mono_head_merged.py` added +310/-0 (310 lines); hunks: -0,0 +1,310; symbols: _on_cdna4, _make_batch, _local_logits, _stock_verify
+- `vllm/models/deepseek_v41/amd/mono/stages/moe.py` modified +240/-13 (253 lines); hunks: -105,7 +105,13; -137,7 +143,11; symbols: scratch_layout, put_mxfp8_group_vllm, router_task_weights, stage_router
+- `vllm/models/deepseek_v41/amd/mono/layer.py` modified +232/-12 (244 lines); hunks: -14,7 +14,9; -29,6 +31,7; symbols: _reread_cached, run, MonoBuild, tuned
+- `vllm/models/deepseek_v41/amd/mono/draft_swa_meta.py` added +211/-0 (211 lines); hunks: -0,0 +1,211; symbols: _draft_swa_groups_kernel, _launch, _takes, _tail
+- `vllm/models/deepseek_v41/amd/mono/draft_prepare.py` added +202/-0 (202 lines); hunks: -0,0 +1,202; symbols: _prepare_dflash_inputs_groups_kernel, prepare_groups
+- `vllm/models/deepseek_v41/amd/mono/common/numa.py` added +140/-0 (140 lines); hunks: -0,0 +1,140; symbols: _getreg_xcc, _wait_eq, _build, kprobe
+- `vllm/models/deepseek_v41/amd/mono/lm_head/head.py` modified +136/-3 (139 lines); hunks: -2,9 +2,12; -15,7 +18,9; symbols: Served, _state, __init__, warm_up
+
+```diff
+diff -- vllm/models/deepseek_v41/amd/mono/lm_head/merged.py
+@@ -0,0 +1,509 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""The tail of the mono LM head in two launches.
++Without this module the fused head (`head.py`) runs, after the LM head GEMM,
++six launches: `local_pick`, a copy of its words into the all-gather's buffer,
++the all-gather, `verify`, the runner's draft counts and `post_update`. Here:
+diff -- tests/models/test_dsv41_mono_head_merged.py
+@@ -0,0 +1,310 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""The DeepSeek-V4.1 mono merged LM-head tail at TP4 on CDNA4 against the tail
++it replaces.
++The stock tail is `kernels.local_pick` on each rank, an all-gather of the
++packed words, `kernels.verify`, the runner's draft counts and
+diff -- vllm/models/deepseek_v41/amd/mono/stages/moe.py
+@@ -105,7 +105,13 @@
+```
+
+### PR #67584 - [ROCm][DSv4] MegaMoE: pick small/large/staged route from the DP-group max rows
+
+- Link: https://github.com/vllm-project/vllm/pull/67584
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/test_deepseek_v4_aiter_mega_moe.py`, `vllm/models/deepseek_v4/amd/mega_moe.py`, `vllm/models/deepseek_v41/amd/akr_experts.py`; associated commits `ffba606339d1`
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +293/-10, 412 patch lines available.
+
+- `tests/models/test_deepseek_v4_aiter_mega_moe.py` modified +212/-2 (214 lines); hunks: -1,7 +1,8; -189,7 +190,216 @@ def test_runtime_selected_by_max_tokens_across_dp(; symbols: test_runtime_selected_by_max_tokens_across_dp, test_select_runtime_without_forward_context_passes_no_hint, _RouteRuntime, __init__
+- `vllm/models/deepseek_v4/amd/mega_moe.py` modified +80/-7 (87 lines); hunks: -177,6 +177,13 @@ class DeepseekV4AiterMegaMoEExperts(nn.Module):; -225,6 +232,12 @@ def __init__(; symbols: DeepseekV4AiterMegaMoEExperts, __init__, make_param, load_shared_expert
+- `vllm/models/deepseek_v41/amd/akr_experts.py` modified +1/-1 (2 lines); hunks: -75,7 +75,7 @@ def post_load(model, draft: bool) -> None:; symbols: post_load
+
+```diff
+diff -- tests/models/test_deepseek_v4_aiter_mega_moe.py
+@@ -1,7 +1,8 @@
+-from types import SimpleNamespace
++import sys
++from types import ModuleType, SimpleNamespace
+@@ -189,7 +190,216 @@ def test_runtime_selected_by_max_tokens_across_dp(
+-    assert experts.select_runtime(4) == expected
++    runtime, max_tokens = experts.select_runtime(4)
+diff -- vllm/models/deepseek_v4/amd/mega_moe.py
+@@ -177,6 +177,13 @@ class DeepseekV4AiterMegaMoEExperts(nn.Module):
++    # Distinct large-input protocol slot per layer sharing one runtime. Layers
++    # with the same runtime shape (num_experts, top_k, hidden, inter, swiglu)
++    # share a `MegaMoEV2`, so slots are counted per shape, not globally: an
++    # MTP/DSpark drafter has its own runtime shape and must not inflate the
++    # target's `large_m_state_slots` (which would push the large-input route
++    # arena over budget and silently drop the route). Maps shape -> count.
+diff -- vllm/models/deepseek_v41/amd/akr_experts.py
+@@ -75,7 +75,7 @@ def post_load(model, draft: bool) -> None:
+```
+
+### PR #74478 - [Feature][DSv4.1] Enable PCP with Mooncake P/D on CUDA
+
+- Link: https://github.com/vllm-project/vllm/pull/74478
+- Status/date: merged / 2026-12-16
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/test_deepseek_v41_pcp.py`, `vllm/models/deepseek_v41/nvidia/model.py`; associated commits `b304f64bc40c`
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +95/-20, 194 patch lines available.
+
+- `tests/models/test_deepseek_v41_pcp.py` modified +49/-8 (57 lines); hunks: -302,25 +302,34 @@ def test_pcp_rejects_speculation_other_than_fixed_length_d...; -333,6 +342,7 @@ def test_pcp_nixl_pull_config(default_vllm_config, overrides...; symbols: test_pcp_rejects_speculation_other_than_fixed_length_dspark, test_pcp_nixl_pull_config
+- `vllm/models/deepseek_v41/nvidia/model.py` modified +19/-9 (28 lines); hunks: -229,20 +229,30 @@ def _validate_pcp_kv_transfer(vllm_config: VllmConfig) ->...; symbols: _validate_pcp_kv_transfer
+
+```diff
+diff -- tests/models/test_deepseek_v41_pcp.py
+@@ -302,25 +302,34 @@ def test_pcp_rejects_speculation_other_than_fixed_length_dspark(method, adaptive
+-    "overrides,pp_size,error",
++    "overrides,pp_size,is_cuda,error",
+-        ({}, 1, None),
+-        ({"kv_connector": "NixlConnector"}, 1, None),
++        ({}, 1, True, None),
++        ({"kv_connector": "NixlConnector"}, 1, True, None),
+diff -- vllm/models/deepseek_v41/nvidia/model.py
+@@ -229,20 +229,30 @@ def _validate_pcp_kv_transfer(vllm_config: VllmConfig) -> None:
+-    from vllm.distributed.kv_transfer.kv_connector.factory import KVConnectorFactory
+-    from vllm.distributed.kv_transfer.kv_connector.v1.nixl import NixlPullConnector
+-        kv_transfer_config.kv_connector_module_path is not None
++        not current_platform.is_cuda()
+-        or KVConnectorFactory.get_connector_class(kv_transfer_config)
+-        is not NixlPullConnector
+```
+
+### PR #74797 - [Recipe][ROCm] DeepSeek-V4.1-Flash: MI355X AgentX presets on the main nightly (InferenceX #5603)
+
+- Link: https://github.com/vllm-project/vllm/pull/74797
+- Status/date: merged / 2026-12-16
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml`; associated commits `e6722ee298fe`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +112/-163, 460 patch lines available.
+
+- `recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml` modified +112/-163 (275 lines); hunks: -5,7 +5,7 @@ meta:; -229,7 +229,7 @@ compatible_strategies:
+
+```diff
+diff -- recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml
+@@ -5,7 +5,7 @@ meta:
+-  date_updated: 2026-12-14
++  date_updated: 2026-12-16
+@@ -229,7 +229,7 @@ compatible_strategies:
+-  # MI355X, attention DP2: the AgentX DP preset (mi355x_agentx_dp).
++  # MI355X, attention DP2 (vllm-project/vllm#67378), measured in InferenceX #5195.
+@@ -1456,26 +1456,23 @@ presets:
+```
+
+### PR #74658 - [Model][DSv4.1] Restore the stock path on SM90
+
+- Link: https://github.com/vllm-project/vllm/pull/74658
+- Status/date: merged / 2026-12-16
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/deepseek_v41/nvidia/specialized_decode/hopper/test_selection.py`, `tests/models/deepseek_v41/nvidia/specialized_decode/test_metadata_graph_state.py`, `tests/models/deepseek_v41/nvidia/test_mhc_dispatch.py`, `tests/models/deepseek_v41/nvidia/test_quantization.py`, `vllm/models/deepseek_v41/nvidia/dspark.py` and 10 files; associated commits `f0e05adc6fa3`
+- Generated inventory (not a manual audit): GitHub files API, 14 files, +99/-597, 1093 patch lines available.
+
+- `vllm/models/deepseek_v41/nvidia/ops/mhc.py` modified +8/-100 (108 lines); hunks: -66,31 +66,16 @@ def supports_mhc_overlap(vllm_config: VllmConfig) -> bool:; -99,7 +84,7 @@ def use_ampere_mhc() -> bool:; symbols: supports_mhc_overlap, ampere_mhc_max_tokens, use_ampere_mhc, supports_ampere_mhc_overlap
+- `tests/models/deepseek_v41/nvidia/test_mhc_dispatch.py` modified +9/-68 (77 lines); hunks: -1,11 +1,10; -37,7 +36,7 @@ def set_capability(value: int, cuda: bool = True) -> None:; symbols: set_capability, test_ampere_mhc_max_tokens, test_boundary_rows, takes
+- `vllm/models/deepseek_v41/nvidia/quantization.py` modified +20/-37 (57 lines); hunks: -5,13 +5,12; -23,8 +22,6; symbols: mxfp8_linear_as_bf16, apply, MarlinMxfp4MoEMethod, __init__
+- `tests/models/deepseek_v41/nvidia/test_quantization.py` modified +8/-48 (56 lines); hunks: -24,58 +24,18 @@ def _platform(capability):; -102,7 +62,7 @@ def create_weights(self, layer, *args, **kwargs):; symbols: _platform, test_mxfp8_linear_as_bf16, test_mxfp8_linear_method_is_stock_at_sm90_tp1, test_mxfp8_linear_method_is_stock_at_sm90
+- `vllm/models/deepseek_v41/nvidia/model.py` modified +11/-21 (32 lines); hunks: -134,7 +134,6; -177,7 +176,7 @@ def defer_finalize(self) -> None:; symbols: defer_finalize, _select_dsv4_attn_cls, __init__
+- `tests/models/deepseek_v41/nvidia/specialized_decode/hopper/test_selection.py` modified +15/-8 (23 lines); hunks: -1,7 +1,7; -16,30 +16,37; symbols: _config, sm90, test_sm90_takes_the_hopper_layer
+- `vllm/models/deepseek_v41/nvidia/dspark.py` modified +9/-10 (19 lines); hunks: -79,7 +79,6; -143,17 +142,17 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__
+- `vllm/models/deepseek_v41/nvidia/specialized_decode/ampere/columns.py` modified +7/-11 (18 lines); hunks: -1,7 +1,6; -16,8 +15,7; symbols: supports_column_gathers
+
+```diff
+diff -- vllm/models/deepseek_v41/nvidia/ops/mhc.py
+@@ -66,31 +66,16 @@ def supports_mhc_overlap(vllm_config: VllmConfig) -> bool:
+-# SM90 runs the same kernels up to this many rows, with the coefficients on
+-# CUDA cores (see ``_uses_mma``): on H100 at TP8 with five draft tokens they
+-# beat the stock boundary, whose projection runs on DeepGEMM's tensor-core
+-# kernel, at 48 rows and lost from 96.
+-SM90_MHC_MAX_TOKENS = 48
+-# The fused all-reduce is one-shot, as FlashInfer's MNNVL one-shot kernel,
+diff -- tests/models/deepseek_v41/nvidia/test_mhc_dispatch.py
+@@ -1,11 +1,10 @@
+-of them on SM80, those of up to `SM90_MHC_MAX_TOKENS` rows on SM90, none
+-elsewhere; which deployments fuse the TP all-reduce into the boundaries, and
+-up to how many rows on SM90; which SM80 deployments reduce at the boundaries
+-with the two-shot kernel, and up to how many rows, with the MoE's top-k
+-reduction where the MoE leaves it open."""
++of them on SM80, none elsewhere; which deployments fuse the TP all-reduce
+diff -- vllm/models/deepseek_v41/nvidia/quantization.py
+@@ -5,13 +5,12 @@
+```
+
+### PR #73132 - [ROCm][Perf][DSv4.1] Mono: merge K2(l) + K1(l+1) at TP2
+
+- Link: https://github.com/vllm-project/vllm/pull/73132
+- Status/date: merged / 2026-12-16
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/deepseek_v41/amd/mono/README.md`, `vllm/models/deepseek_v41/amd/mono_decode.py`; associated commits `90cf2537c60d`
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +12/-8, 49 patch lines available.
+
+- `vllm/models/deepseek_v41/amd/mono/README.md` modified +2/-1 (3 lines); hunks: -73,7 +73,8 @@ new, reading vLLM's KV records and weights as loaded.
+- `vllm/models/deepseek_v41/amd/mono_decode.py` modified +1/-0 (1 lines); hunks: -94,6 +94,7 @@ def _merge_widths(draft: bool) -> tuple[int, ...]:; symbols: _merge_widths
+
+```diff
+diff -- vllm/models/deepseek_v41/amd/mono/README.md
+@@ -73,7 +73,8 @@ new, reading vLLM's KV records and weights as loaded.
+-layers; `mono_decode.MERGE_WIDTHS`, TP4 and TP8): the K2 body without its
++layers; `mono_decode.MERGE_WIDTHS`, TP4 and TP8; at TP2 the target's layers at
++1..4 requests): the K2 body without its
+diff -- vllm/models/deepseek_v41/amd/mono_decode.py
+@@ -94,6 +94,7 @@ def _merge_widths(draft: bool) -> tuple[int, ...]:
++MERGE_WIDTHS[(2, False)] = (6, 12, 18, 24)
+```
+
+### PR #74951 - [Bugfix][Frontend] Preserve DeepSeek V4.1 grounding tokens in replayed tool arguments
+
+- Link: https://github.com/vllm-project/vllm/pull/74951
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `rust/src/chat/src/renderer/deepseek_v41/tests.rs`, `tests/tokenizers_/test_deepseek_v41.py`, `vllm/tokenizers/deepseek_v41.py`; associated commits `8d681637ea60`
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +39/-14, 128 patch lines available.
+
+- `tests/tokenizers_/test_deepseek_v41.py` modified +16/-2 (18 lines); hunks: -711,6 +711,11 @@ def _tool_reference_case(value):; -734,8 +739,17 @@ def _tool_reference_case(value):; symbols: _tool_reference_case, test_reserved_tokens_in_text_are_plain_text, render
+- `vllm/tokenizers/deepseek_v41.py` modified +7/-5 (12 lines); hunks: -30,9 +30,10; -135,13 +136,14 @@ def _normalize_messages(; symbols: _normalize_messages
+- `rust/src/chat/src/renderer/deepseek_v41/tests.rs` modified +5/-3 (8 lines); hunks: -220,7 +220,9 @@ fn drop_thinking_keeps_current_turn_across_tool_results() {; -345,8 +347,8 @@ fn client_special_token_spellings_encode_as_plain_text() {
+
+```diff
+diff -- tests/tokenizers_/test_deepseek_v41.py
+@@ -711,6 +711,11 @@ def _tool_reference_case(value):
++    # A non-string value is rendered as JSON, with its strings inside.
++    "arguments_json": lambda v: (
++        _tool_turn(tool_call("f", json.dumps({"x": [v]}))),
++        None,
++    ),
+@@ -734,8 +739,17 @@ def _tool_reference_case(value):
+diff -- vllm/tokenizers/deepseek_v41.py
+@@ -30,9 +30,10 @@
+-# As in deepseek-recipe, the only special tokens that assistant content and
+-# reasoning content can contain are the grounding tokens; every other added
+-# token there is plain text.
++# The only special tokens that assistant content, reasoning content, and tool
++# call arguments can contain are the grounding tokens; every other added token
++# there is plain text. deepseek-recipe keeps them in content and reasoning only;
+diff -- rust/src/chat/src/renderer/deepseek_v41/tests.rs
+@@ -220,7 +220,9 @@ fn drop_thinking_keeps_current_turn_across_tool_results() {
+```
+
+### PR #64364 - [Perf][DSv4.1] Improve the TP4 concurrency-1 specialized decode
+
+- Link: https://github.com/vllm-project/vllm/pull/64364
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/deepseek_v41/nvidia/specialized_decode/test_decode_topk.py`, `tests/models/deepseek_v41/nvidia/specialized_decode/test_sparse_mla_cute.py`, `vllm/models/deepseek_v41/common/ops/query_quant.py`, `vllm/models/deepseek_v41/nvidia/ops/cute_dsl/all_reduce_mhc.py`, `vllm/models/deepseek_v41/nvidia/specialized_decode/AGENTS.md` and 18 files; associated commits `b5ee5b17587c`
+- Generated inventory (not a manual audit): GitHub files API, 22 files, +2749/-260, 4183 patch lines available.
+
+- `vllm/models/deepseek_v41/nvidia/specialized_decode/attention/sparse_mla_cute.py` modified +895/-78 (973 lines); hunks: -49,10 +49,28; -63,6 +81,7; symbols: QRope, LocalIndices, _sdesc, ld_global_s32
+- `vllm/models/deepseek_v41/nvidia/specialized_decode/attention/sparse_topk_small.cu` added +490/-0 (490 lines); hunks: -0,0 +1,490
+- `vllm/models/deepseek_v41/nvidia/specialized_decode/attention/step.py` modified +209/-33 (242 lines); hunks: -23,9 +23,17; -40,8 +48,12; symbols: __init__, _norm_fused, run
+- `vllm/models/deepseek_v41/nvidia/specialized_decode/attention/sparse_mla.py` modified +218/-12 (230 lines); hunks: -21,6 +21,13; -37,11 +44,18; symbols: lookup, fork_all, peek, join
+- `tests/models/deepseek_v41/nvidia/specialized_decode/test_sparse_mla_cute.py` modified +179/-0 (179 lines); hunks: -9,14 +9,27; -184,3 +197,169 @@ def test_index_rows_wider_than_the_table() -> None:; symbols: test_index_rows_wider_than_the_table, test_q_rope_split_matches_the_fused_insert_bitwise, test_local_indices_match_the_built_table_bitwise
+- `vllm/models/deepseek_v41/nvidia/specialized_decode/attention/indexer.py` modified +117/-13 (130 lines); hunks: -30,13 +30,19; -63,6 +69,7; symbols: row_shard_rows, DecodeRowsPlan, decode_rows, _decode_rows
+- `vllm/models/deepseek_v41/nvidia/ops/cute_dsl/all_reduce_mhc.py` modified +87/-38 (125 lines); hunks: -331,6 +331,7 @@ def __init__(; -365,6 +366,9 @@ def __init__(; symbols: __init__, smem_size_in_bytes, kernel
+- `vllm/models/deepseek_v41/common/ops/query_quant.py` modified +105/-5 (110 lines); hunks: -1,6 +1,8; -33,7 +35,47 @@ def mxfp8_scale_bytes(tokens: int, width: int) -> int:; symbols: mxfp8_scale_bytes, KVCacheInsert, _gptj_rope, _q_kv_norm_quant_kernel
+
+```diff
+diff -- vllm/models/deepseek_v41/nvidia/specialized_decode/attention/sparse_mla_cute.py
+@@ -49,10 +49,28 @@
+-Synchronization. The kernel reads the sinks (weights) before its grid
+-dependency wait and everything else after it, and lets its dependents launch
+-once its S MMAs are issued (programmatic dependent launch). Masked columns
+-gather zeros and score -inf.
++Synchronization. The kernel issues the loads no earlier kernel of the step
++writes (the sinks and, with `QRope`, the query scale and the token's
+diff -- vllm/models/deepseek_v41/nvidia/specialized_decode/attention/sparse_topk_small.cu
+@@ -0,0 +1,490 @@
++// SPDX-License-Identifier: Apache-2.0
++// SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++//
++// Adapted from SGLang (Apache-2.0):
++// https://github.com/sgl-project/sglang/blob/656331295619a4d0267b40b7da0b5cd5b549fcbc/python/sglang/kernels/jit/csrc/deepseek_v4/topk_bf16_small.cuh
++// which adapts DeepSelect's init-window select
+diff -- vllm/models/deepseek_v41/nvidia/specialized_decode/attention/step.py
+@@ -23,9 +23,17 @@
+```
+
+### PR #74922 - [ROCm][Perf][DSv4.1] Mono: faster TP8 decode layer on gfx942 (MI300X)
+
+- Link: https://github.com/vllm-project/vllm/pull/74922
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/deepseek_v41/amd/largestep/moe.py`, `vllm/models/deepseek_v41/amd/largestep/moe_ug.py`, `vllm/models/deepseek_v41/amd/mono/README.md`, `vllm/models/deepseek_v41/amd/mono/attention/back.py`, `vllm/models/deepseek_v41/amd/mono/attention/front.py` and 17 files; associated commits `bf26f0df638c`
+- Generated inventory (not a manual audit): GitHub files API, 21 files, +6391/-290, 8424 patch lines available.
+
+- `vllm/models/deepseek_v41/amd/mono/stages/moe.py` modified +1467/-32 (1499 lines); hunks: -46,13 +46,22; -88,6 +97,7; symbols: scratch_layout, peer_bytes, stage_router, router_sq_ctas
+- `tests/kernels/models/amd/test_dsv41_mono_gfx942.py` modified +1405/-43 (1448 lines); hunks: -14,6 +14,11; -55,17 +60,27 @@ def _on_gfx942() -> bool:; symbols: _on_gfx942, test_entry_seam_matches_torch, _build_gemv, U
+- `vllm/models/deepseek_v41/amd/mono/attention/back.py` modified +978/-18 (996 lines); hunks: -31,23 +31,28; -63,14 +68,26; symbols: BackBuild, plus, p_row, publish
+- `vllm/models/deepseek_v41/amd/mono/stages/seam.py` modified +564/-15 (579 lines); hunks: -32,6 +32,7; -48,6 +49,8; symbols: dense_pair, rs_peer_bytes, ag_peer_bytes, rs_pair
+- `vllm/models/deepseek_v41/amd/mono/layer.py` modified +460/-46 (506 lines); hunks: -36,21 +36,32; -80,6 +91,7; symbols: MonoBuild, __post_init__, fast, tuned
+- `vllm/models/deepseek_v41/amd/mono/attention/front.py` modified +421/-22 (443 lines); hunks: -39,6 +39,7; -60,9 +61,19; symbols: publish, publish_pairs, await_flags, abs_bits
+- `vllm/models/deepseek_v41/amd/mono/weights942.py` modified +126/-5 (131 lines); hunks: -27,7 +27,28; -95,16 +116,17 @@ def linear_copy(w: torch.Tensor, scale: torch.Tensor):; symbols: folded, ocp_from_dequant, linear_copy, moe_copies
+- `vllm/models/deepseek_v41/amd/mono/attention/gemv.py` modified +89/-24 (113 lines); hunks: -20,7 +20,7; -53,7 +53,7 @@ def _steps(c, nsteps, split, tiled):; symbols: _steps, _step_load
+
+```diff
+diff -- vllm/models/deepseek_v41/amd/mono/stages/moe.py
+@@ -46,13 +46,22 @@
++from aiter.ops.flydsl.kernels.dpp_utils import update_dpp_i32
++from flydsl._mlir.dialects import arith, llvm
++    FOLD_MANT,
++    FOLD_T0,
++    FOLD_T1,
++    acc_scaled,
+diff -- tests/kernels/models/amd/test_dsv41_mono_gfx942.py
+@@ -14,6 +14,11 @@
++  fast forms the functions that the fast build (TP8 on an MI300X) uses in
++             place of main's, against main's on the same
++             inputs: the MXFP8 of a 32-group, the integer bf16 rounding, the
++             attention's PV operand, the route with its table, the down
++             stage's factor over the codes and a sum handed between lanes.
+@@ -55,17 +60,27 @@ def _on_gfx942() -> bool:
+diff -- vllm/models/deepseek_v41/amd/mono/attention/back.py
+@@ -31,23 +31,28 @@
+```
+
+### PR #75493 - [Rust Frontend] Render DeepSeek V4 and V4.1 developer messages as deepseek-recipe does
+
+- Link: https://github.com/vllm-project/vllm/pull/75493
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `rust/src/chat/src/renderer/deepseek_v4/fixtures/test_output_developer_tools.txt`, `rust/src/chat/src/renderer/deepseek_v4/tests.rs`, `rust/src/chat/src/renderer/deepseek_v41/fixtures/test_output_developer_tools.txt`, `rust/src/chat/src/renderer/deepseek_v41/tests.rs`; associated commits `4bbd036282fb`
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +462/-231, 978 patch lines available.
+
+- `rust/src/chat/src/renderer/deepseek_v41/tests.rs` modified +201/-9 (210 lines); hunks: -20,7 +20,7 @@ use crate::renderer::test_utils::{; -145,7 +145,7 @@ fn media_order_follows_reordered_tool_results() {
+- `rust/src/chat/src/renderer/deepseek_v4/tests.rs` modified +133/-63 (196 lines); hunks: -22,7 +22,7 @@ use crate::renderer::test_utils::{; -91,15 +91,17 @@ fn renders_v4_fixture_2_multi_turn_drop_thinking() {
+- `rust/src/chat/src/renderer/deepseek_v4/fixtures/test_output_developer_tools.txt` modified +4/-2 (6 lines); hunks: -1,4 +1,4; -25,4 +25,6 @@ Otherwise, output directly after with tool calls or final resp...
+- `rust/src/chat/src/renderer/deepseek_v41/fixtures/test_output_developer_tools.txt` modified +1/-1 (2 lines); hunks: -1,6 +1,6
+
+```diff
+diff -- rust/src/chat/src/renderer/deepseek_v41/tests.rs
+@@ -20,7 +20,7 @@ use crate::renderer::test_utils::{
+-    ChatContent, ChatContentPart, ChatMessage, ChatRequest, GenerationPromptMode,
++    ChatContent, ChatContentPart, ChatMessage, ChatRequest, ChatTool, GenerationPromptMode,
+@@ -145,7 +145,7 @@ fn media_order_follows_reordered_tool_results() {
+-fn media_order_excludes_dropped_historical_developer_content() {
++fn media_order_includes_historical_developer_content() {
+@@ -159,8 +159,99 @@ fn media_order_excludes_dropped_historical_developer_content() {
+diff -- rust/src/chat/src/renderer/deepseek_v4/tests.rs
+@@ -22,7 +22,7 @@ use crate::renderer::test_utils::{
+-    ChatContentPart, ChatMessage, ChatRequest, ChatTool, ChatToolChoice, GenerationPromptMode,
++    ChatContentPart, ChatMessage, ChatRequest, ChatToolChoice, GenerationPromptMode,
+@@ -91,15 +91,17 @@ fn renders_v4_fixture_2_multi_turn_drop_thinking() {
+-fn renders_developer_tools_like_hf_python() {
++fn renders_developer_tools_like_deepseek_recipe() {
++/// V4 has no developer turn: as deepseek-recipe, a developer message is user
+diff -- rust/src/chat/src/renderer/deepseek_v4/fixtures/test_output_developer_tools.txt
+@@ -1,4 +1,4 @@
+```
+
+### PR #73133 - [ROCm][Perf][DSv4.1] Opt-in FP8 target LM head shared with the DSpark
+
+- Link: https://github.com/vllm-project/vllm/pull/73133
+- Status/date: merged / 2026-12-19
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/deepseek_v41/amd/model.py`; associated commits `c44f88106587`
+- Generated inventory (not a manual audit): GitHub files API, 7 files, +135/-11, 276 patch lines available.
+
+- `vllm/models/deepseek_v41/amd/model.py` modified +10/-5 (15 lines); hunks: -1703,6 +1703,8 @@ class DeepseekV41LLMForCausalLM(; -1765,23 +1767,26 @@ def set_moe_parameters(self) -> None:; symbols: DeepseekV41LLMForCausalLM, __init__, set_moe_parameters, embed_input_ids
+
+```diff
+diff -- vllm/models/deepseek_v41/amd/model.py
+@@ -1703,6 +1703,8 @@ class DeepseekV41LLMForCausalLM(
++    quantized_lm_head: ParallelLMHead | None = None
+@@ -1765,23 +1767,26 @@ def set_moe_parameters(self) -> None:
++    def use_quantized_lm_head(self, head: ParallelLMHead) -> None:
++        object.__setattr__(self, "quantized_lm_head", head)
++        head = self.quantized_lm_head or self.lm_head
+-        logits = akr_draft.lm_head_logits(
+```
+
+### PR #76078 - [Recipe][ROCm] DeepSeek-V4.1-Flash: MI355X AgentX DEP8 to 1280 with lpt_2d EPLB and Router 0.1.18.1 (InferenceX #5416)
+
+- Link: https://github.com/vllm-project/vllm/pull/76078
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml`; associated commits `a1b3ddb89685`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +62/-36, 199 patch lines available.
+
+- `recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml` modified +62/-36 (98 lines); hunks: -5,7 +5,7 @@ meta:; -1456,7 +1456,7 @@ presets:
+
+```diff
+diff -- recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml
+@@ -5,7 +5,7 @@ meta:
+-  date_updated: 2026-12-16
++  date_updated: 2026-12-21
+@@ -1456,7 +1456,7 @@ presets:
+-  # MI355X: the single-node vLLM AgentX lanes of SemiAnalysisAI/InferenceX#5603,
++  # MI355X: the single-node vLLM AgentX lanes of SemiAnalysisAI/InferenceX#5416,
+@@ -1470,9 +1470,9 @@ presets:
+```
+
+### PR #75188 - [ROCm][Perf][DSv4.1] Vectorize the MegaMoE EPLB expert placement kernel over top-k
+
+- Link: https://github.com/vllm-project/vllm/pull/75188
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/test_deepseek_v4_aiter_mega_moe.py`, `vllm/models/deepseek_v4/amd/mega_moe.py`; associated commits `ef9f40679a9f`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +40/-27, 136 patch lines available.
+
+- `vllm/models/deepseek_v4/amd/mega_moe.py` modified +29/-23 (52 lines); hunks: -83,46 +83,51 @@ def _eplb_place_experts_kernel(; -526,6 +531,7 @@ def place_experts(; symbols: _eplb_place_experts_kernel, place_experts
+- `tests/models/test_deepseek_v4_aiter_mega_moe.py` modified +11/-4 (15 lines); hunks: -39,6 +39,7 @@ def _make_experts(; -53,7 +54,7 @@ def _make_experts(; symbols: _make_experts, _eplb_reference, test_eplb_place_experts_matches_reference
+
+```diff
+diff -- vllm/models/deepseek_v4/amd/mega_moe.py
+@@ -83,46 +83,51 @@ def _eplb_place_experts_kernel(
++    TOPK_P2: tl.constexpr,
+-    mask = rows < num_tokens
++    ks = tl.arange(0, TOPK_P2)
++    row_mask = rows < num_tokens
++    mask = row_mask[:, None] & (ks[None, :] < TOPK)
+-    for k in tl.static_range(TOPK):
+diff -- tests/models/test_deepseek_v4_aiter_mega_moe.py
+@@ -39,6 +39,7 @@ def _make_experts(
++    top_k=2,
+@@ -53,7 +54,7 @@ def _make_experts(
+-        top_k=2,
++        top_k=top_k,
+@@ -468,9 +469,14 @@ def _eplb_reference(ids, l2p, replica_count, num_unpadded, record, num_physical)
++# top_k 3 and 6 pad the [BLOCK_M, TOPK_P2] tile like the DSpark draft and target
+```
+
+### PR #75924 - [CI][Test] Add missing activation clamp field to DeepSeek V4.1 Marlin test config
+
+- Link: https://github.com/vllm-project/vllm/pull/75924
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/deepseek_v41/nvidia/test_quantization.py`; associated commits `3eabfc615d5c`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +1/-0, 8 patch lines available.
+
+- `tests/models/deepseek_v41/nvidia/test_quantization.py` modified +1/-0 (1 lines); hunks: -333,6 +333,7 @@ def mxfp4_experts(n, k):; symbols: mxfp4_experts
+
+```diff
+diff -- tests/models/deepseek_v41/nvidia/test_quantization.py
+@@ -333,6 +333,7 @@ def mxfp4_experts(n, k):
++        activation_clamped_relu2_limit=None,
+```
+
+### PR #74939 - [Bugfix][Fast Start] Fix DeepSeek-V4.1 pre-processed weight loading compatibility
+
+- Link: https://github.com/vllm-project/vllm/pull/74939
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/deepseek_v41/common/engram.py`, `vllm/models/deepseek_v41/nvidia/dspark.py`, `vllm/models/deepseek_v41/nvidia/model.py`, `vllm/models/deepseek_v41/nvidia/ops/fused_markov.py`, `vllm/models/deepseek_v41/nvidia/specialized_decode/__init__.py`; associated commits `5c87bb10d76c`
+- Generated inventory (not a manual audit): GitHub files API, 12 files, +220/-64, 542 patch lines available.
+
+- `vllm/models/deepseek_v41/common/engram.py` modified +39/-9 (48 lines); hunks: -26,7 +26,7; -53,7 +53,11; symbols: can_share_engram_tables, __init__, process_weights_after_loading, init_peer_exchange
+- `vllm/models/deepseek_v41/nvidia/model.py` modified +29/-13 (42 lines); hunks: -68,6 +68,7; -971,6 +972,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__, process_weights_after_loading
+- `vllm/models/deepseek_v41/nvidia/ops/fused_markov.py` modified +6/-2 (8 lines); hunks: -6,6 +6,7; -149,8 +150,11 @@ def __init__(; symbols: __init__, __call__
+- `vllm/models/deepseek_v41/nvidia/dspark.py` modified +2/-0 (2 lines); hunks: -45,6 +45,7; -134,6 +135,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
+- `vllm/models/deepseek_v41/nvidia/specialized_decode/__init__.py` modified +1/-1 (2 lines); hunks: -153,7 +153,7 @@ def specialized_decode_config(vllm_config: VllmConfig) -> De...; symbols: specialized_decode_config
+
+```diff
+diff -- vllm/models/deepseek_v41/common/engram.py
+@@ -26,7 +26,7 @@
+-from typing import BinaryIO
++from typing import Any, BinaryIO
+@@ -53,7 +53,11 @@
+-from vllm.model_executor.utils import set_weight_attrs
++from vllm.model_executor.utils import (
++    get_runtime_scratch_device,
+diff -- vllm/models/deepseek_v41/nvidia/model.py
+@@ -68,6 +68,7 @@
++from vllm.model_executor.utils import get_runtime_scratch_device
+@@ -971,6 +972,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
++            device=get_runtime_scratch_device(),
+@@ -984,6 +986,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
++                device=get_runtime_scratch_device(),
+@@ -1019,7 +1022,12 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
+diff -- vllm/models/deepseek_v41/nvidia/ops/fused_markov.py
+@@ -6,6 +6,7 @@
+```
+
+### PR #73759 - [ROCm][Perf][DSv4.1] Mono: index projections in K1, TP-sharded Markov sampling, TP8 tag-free seam
+
+- Link: https://github.com/vllm-project/vllm/pull/73759
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/deepseek_v41/amd/dspark.py`, `vllm/models/deepseek_v41/amd/index_select.py`, `vllm/models/deepseek_v41/amd/mono/README.md`, `vllm/models/deepseek_v41/amd/mono/attention/front.py`, `vllm/models/deepseek_v41/amd/mono/common/sync.py` and 13 files; associated commits `0929127c10ea`
+- Generated inventory (not a manual audit): GitHub files API, 18 files, +2116/-48, 2604 patch lines available.
+
+- `vllm/models/deepseek_v41/amd/mono/draft_head_sampled.py` added +641/-0 (641 lines); hunks: -0,0 +1,641; symbols: _poll_pause, _key32, _tile_logits, _peer_ptrs
+- `vllm/models/deepseek_v41/amd/mono/stages/ixp.py` added +188/-0 (188 lines); hunks: -0,0 +1,188; symbols: ixp_tasks, mailbox_pairs, _ptrs, _poll_bounded
+- `tests/models/test_dsv41_mono_decode.py` modified +168/-0 (168 lines); hunks: -1534,6 +1534,7 @@ def test_dspark_draft_model_samples_with_fused_markov(; -1544,6 +1545,9 @@ def test_dspark_draft_model_samples_with_fused_markov(; symbols: test_dspark_draft_model_samples_with_fused_markov, __getitem__, _sampled_spec, test_sampled_markov_head_gate
+- `vllm/models/deepseek_v41/amd/mono/layer.py` modified +89/-12 (101 lines); hunks: -45,9 +45,11; -67,14 +69,22; symbols: MonoBuild, __post_init__, tuned, tp4_tuned
+- `vllm/models/deepseek_v41/amd/mono/runner.py` modified +96/-3 (99 lines); hunks: -42,6 +42,8; -341,6 +343,19 @@ def __init__(; symbols: __init__, index_qx, _ixp_block, err_word
+- `vllm/models/deepseek_v41/amd/mono_decode.py` modified +57/-4 (61 lines); hunks: -449,10 +449,49 @@ def _select(; -952,9 +991,23 @@ def __call__(; symbols: _select, _ixp_weights, MonoDecodeLayer, __call__
+- `vllm/models/deepseek_v41/amd/mono/common/sync.py` modified +35/-3 (38 lines); hunks: -246,14 +246,42 @@ def dense_put(a, i, words):; -275,7 +303,11 @@ def pending(v):; symbols: dense_put, dense_poll, _spin_bounded, _flag_if
+- `vllm/models/deepseek_v41/amd/mono/README.md` modified +18/-7 (25 lines); hunks: -19,7 +19,10 @@ new, reading vLLM's KV records and weights as loaded.; -37,10 +40,10 @@ new, reading vLLM's KV records and weights as loaded.
+
+```diff
+diff -- vllm/models/deepseek_v41/amd/mono/draft_head_sampled.py
+@@ -0,0 +1,641 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""The DSpark draft's probabilistic Markov chain, vocab-sharded across TP ranks,
++in one launch (gfx950, --monokernel, TP8).
++`ops/fused_markov.py` serves `draft_sample_method=probabilistic` from the
++full-vocabulary base logits, so every rank first all-gathers them and then reads
+diff -- vllm/models/deepseek_v41/amd/mono/stages/ixp.py
+@@ -0,0 +1,188 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""An index source's indexer projections inside K1 (`MonoBuild.ixp_kv` /
++`ixp_w`, gfx950, plain fp8 KV only): the compressor's kv_score
++(`fused_wkv_wgate`, bf16 [kv_rows, 5120] -> f32) and the indexer's
++weights_proj (bf16 [w_rows, 5120] -> bf16), both on K1's normed input rows,
+diff -- tests/models/test_dsv41_mono_decode.py
+@@ -1534,6 +1534,7 @@ def test_dspark_draft_model_samples_with_fused_markov(
+```
+
+### PR #67368 - [ROCm][Perf][DSv4.1] Compute the indexer head weights inside the MXFP4 Q quant launch
+
+- Link: https://github.com/vllm-project/vllm/pull/67368
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/deepseek_v41/amd/index_select.py`, `vllm/models/deepseek_v41/amd/rocm.py`, `vllm/models/deepseek_v41/attention.py`, `vllm/models/deepseek_v41/nvidia/specialized_decode/ampere/indexer.py`; associated commits `6c283453a55a`
+- Generated inventory (not a manual audit): GitHub files API, 8 files, +584/-50, 921 patch lines available.
+
+- `vllm/models/deepseek_v41/amd/rocm.py` modified +40/-8 (48 lines); hunks: -20,6 +20,7; -79,6 +80,7; symbols: _produce_k, projects_weights, forward_q, akr_compressor_chain
+- `vllm/models/deepseek_v41/attention.py` modified +8/-1 (9 lines); hunks: -1645,19 +1645,26 @@ def _produce_k(; symbols: _produce_k, projects_weights, forward_q
+- `vllm/models/deepseek_v41/amd/index_select.py` modified +2/-5 (7 lines); hunks: -89,11 +89,8 @@ def keys() -> None:; symbols: keys, queries
+- `vllm/models/deepseek_v41/nvidia/specialized_decode/ampere/indexer.py` modified +5/-1 (6 lines); hunks: -716,12 +716,16 @@ def forward_q(; symbols: forward_q
+- `vllm/v1/attention/ops/rocm_paged_mxfp4_indexer.py` modified +40/-9 (49 lines); hunks: -41,6 +41,10; -174,30 +178,57 @@ def rocm_mxfp4_indexer_k_store(; symbols: rocm_mxfp4_indexer_k_store, rocm_mxfp4_indexer_q_projects_weights, rocm_mxfp4_indexer_q_quant
+
+```diff
+diff -- vllm/models/deepseek_v41/amd/rocm.py
+@@ -20,6 +20,7 @@
++from vllm.lora.layers.base import BaseLayerWithLoRA
+@@ -79,6 +80,7 @@
++    rocm_mxfp4_indexer_q_projects_weights,
+@@ -646,14 +648,26 @@ def _produce_k(
++    def projects_weights(self, hidden_states: torch.Tensor) -> bool:
++        return not isinstance(
+diff -- vllm/models/deepseek_v41/attention.py
+@@ -1645,19 +1645,26 @@ def _produce_k(
++    def projects_weights(self, hidden_states: torch.Tensor) -> bool:
++        return False
+-        indexer_weights: torch.Tensor,
++        indexer_weights: torch.Tensor | None,
++        hidden_states: torch.Tensor | None = None,
++        if indexer_weights is None:
+diff -- vllm/models/deepseek_v41/amd/index_select.py
+@@ -89,11 +89,8 @@ def keys() -> None:
+```
+
+### PR #75813 - [Perf][Kernel][DSv4.1] Run the CuTe DSL mHC boundary on SM90 and clean Ampere obsolete kernels
+
+- Link: https://github.com/vllm-project/vllm/pull/75813
+- Status/date: merged / 2026-12-22
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/deepseek_v41/nvidia/specialized_decode/ampere/reference.py`, `tests/models/deepseek_v41/nvidia/test_mhc_dispatch.py`, `tests/models/deepseek_v41/nvidia/test_quantization.py`, `tests/models/test_deepseek_v41_pipeline.py`, `vllm/models/deepseek_v41/nvidia/dspark.py` and 15 files; associated commits `c1db7d824325`
+- Generated inventory (not a manual audit): GitHub files API, 30 files, +479/-6287, 7535 patch lines available.
+
+- `vllm/models/deepseek_v41/nvidia/specialized_decode/ampere/mhc.py` removed +0/-1760 (1760 lines); hunks: -1,1760 +0,0; symbols: _asm, load_words, load_weights4, load_weights2
+- `vllm/models/deepseek_v41/nvidia/ops/mhc.py` modified +27/-423 (450 lines); hunks: -13,7 +13,6; -32,7 +31,6; symbols: supports_mhc_overlap, ampere_mhc_max_tokens, use_ampere_mhc, supports_ampere_mhc_overlap
+- `tests/models/deepseek_v41/nvidia/specialized_decode/ampere/test_all_gather.py` removed +0/-443 (443 lines); hunks: -1,443 +0,0; symbols: _late, _rows, _buffer, _assert_gathered
+- `vllm/models/deepseek_v41/nvidia/ops/mhc_boundary.py` modified +234/-78 (312 lines); hunks: -4,22 +4,28; -30,32 +36,102; symbols: BoundaryLayout, max_tokens, _co_resident_clusters, boundary_layout
+- `tests/models/deepseek_v41/nvidia/specialized_decode/ampere/test_mhc.py` removed +0/-232 (232 lines); hunks: -1,232 +0,0; symbols: _inputs, randn, rand, _projection_terms
+- `tests/models/deepseek_v41/nvidia/test_mhc_dispatch.py` modified +2/-215 (217 lines); hunks: -1,64 +1,13; -98,165 +47,3 @@ def test_supports_mhc_all_reduce(monkeypatch, value, tp, mul...; symbols: capability, set_capability, test_ampere_mhc_max_tokens, test_boundary_rows
+- `tests/models/deepseek_v41/nvidia/specialized_decode/ampere/test_gemv.py` removed +0/-163 (163 lines); hunks: -1,163 +0,0; symbols: _weight, _bound, test_decode_bitwise, test_shapes
+- `vllm/models/deepseek_v41/nvidia/quantization.py` modified +2/-146 (148 lines); hunks: -9,8 +9,7; -23,27 +22,15; symbols: mxfp8_linear_method_cls, _identity_index, DeferringMarlinExperts, process_weights_after_loading
+
+```diff
+diff -- vllm/models/deepseek_v41/nvidia/specialized_decode/ampere/mhc.py
+@@ -1,1760 +0,0 @@
+-# SPDX-License-Identifier: Apache-2.0
+-# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
+-"""The mHC layer boundary of DeepSeek-V4.1 on SM80, in CuTe DSL.
+-DeepSeek-V4.1 carries `hc = 4` residual streams per token (manifold
+-hyper-connections, mHC). Every sublayer boundary does two things with them:
+-1. **Post and collapse** (`reference.mhc_post_collapse`). The sublayer
+diff -- vllm/models/deepseek_v41/nvidia/ops/mhc.py
+@@ -13,7 +13,6 @@
+-    mhc_pre_delayed_tilelang,
+@@ -32,7 +31,6 @@
+-    from ..specialized_decode.ampere.all_reduce import AmpereAllReduce
+@@ -43,9 +41,6 @@
+-# The SM80 boundaries' two-shot Lamport all-reduce, built once by
+-# init_ampere_all_reduce.
+diff -- tests/models/deepseek_v41/nvidia/specialized_decode/ampere/test_all_gather.py
+@@ -1,443 +0,0 @@
+```
+
+### PR #75197 - [ROCm][Perf][DSv4.1] Fuse EPLB routes into the amd-kernels router
+
+- Link: https://github.com/vllm-project/vllm/pull/75197
+- Status/date: merged / 2026-12-22
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/deepseek_v41/amd/test_amd_kernels_routes.py`, `tests/models/test_deepseek_v4_aiter_mega_moe.py`, `vllm/models/deepseek_v4/amd/mega_moe.py`, `vllm/models/deepseek_v4/amd/model.py`, `vllm/models/deepseek_v41/amd/akr_moe.py`; associated commits `a9696c0afa4b`
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +140/-11, 260 patch lines available.
+
+- `tests/models/deepseek_v41/amd/test_amd_kernels_routes.py` modified +59/-1 (60 lines); hunks: -397,6 +397,22 @@ def test_lm_head_matches_logits_processor(vllm_config):; -420,6 +436,7 @@ def moe(vllm_config):; symbols: test_lm_head_matches_logits_processor, _eplb_experts, moe, test_router_matches_stock
+- `tests/models/test_deepseek_v4_aiter_mega_moe.py` modified +35/-3 (38 lines); hunks: -495,12 +495,28 @@ def test_eplb_place_experts_matches_reference(; -527,6 +543,21 @@ def test_eplb_place_experts_matches_reference(; symbols: test_eplb_place_experts_matches_reference, test_router_eplb_args_none_when_counting_experts, forward, experts
+- `vllm/models/deepseek_v4/amd/mega_moe.py` modified +25/-1 (26 lines); hunks: -578,20 +578,44 @@ def append_shared_expert(; symbols: append_shared_expert, router_eplb_args, forward
+- `vllm/models/deepseek_v41/amd/akr_moe.py` modified +13/-3 (16 lines); hunks: -62,8 +62,9 @@ def shared_takes_codes(m: int) -> bool:; -78,11 +79,20 @@ def router_topk(moe, x: torch.Tensor) -> tuple[torch.Tensor,...; symbols: shared_takes_codes, router_topk, SharedExpert
+- `vllm/models/deepseek_v4/amd/model.py` modified +8/-3 (11 lines); hunks: -982,11 +982,14 @@ def _forward_mega_moe_routed(; -1004,8 +1007,10 @@ def _forward_mega_moe_routed(; symbols: _forward_mega_moe_routed
+
+```diff
+diff -- tests/models/deepseek_v41/amd/test_amd_kernels_routes.py
+@@ -397,6 +397,22 @@ def test_lm_head_matches_logits_processor(vllm_config):
++def _eplb_experts(vllm_config):
++    """MegaMoE experts of a 384-expert layer with 8 redundant slots, for the
++    EPLB tables the router reads (their weights are never used)."""
++    from vllm.models.deepseek_v4.amd.mega_moe import DeepseekV4AiterMegaMoEExperts
++    return DeepseekV4AiterMegaMoEExperts(
++        vllm_config,
+diff -- tests/models/test_deepseek_v4_aiter_mega_moe.py
+@@ -495,12 +495,28 @@ def test_eplb_place_experts_matches_reference(
++    assert experts.router_eplb_args() is None
+-    experts.eplb_state.should_record_tensor = torch.tensor(record, device="cuda")
+-    experts.eplb_state.num_unpadded_tokens_tensors = [
++    state = experts.eplb_state
++    state.should_record_tensor = torch.tensor(record, device="cuda")
++    state.num_unpadded_tokens_tensors = [
+diff -- vllm/models/deepseek_v4/amd/mega_moe.py
+@@ -578,20 +578,44 @@ def append_shared_expert(
+```
+
+### PR #76311 - [Perf][DSv4.1][PCP] Size compressor tail gathers by active segments
+
+- Link: https://github.com/vllm-project/vllm/pull/76311
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/deepseek_v41/compressor.py`, `vllm/models/deepseek_v41/nvidia/model_state.py`; associated commits `de775e05a79b`
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +73/-15, 237 patch lines available.
+
+- `vllm/models/deepseek_v41/nvidia/model_state.py` modified +30/-7 (37 lines); hunks: -12,6 +12,7; -153,17 +154,29 @@ def _gather_replay_batch_kernel(; symbols: _gather_replay_batch_kernel, ReplayAttnMetadata, DeepseekV41AttnMetadata, __init__
+- `vllm/models/deepseek_v41/compressor.py` modified +17/-3 (20 lines); hunks: -136,6 +136,8 @@ def build(; -163,20 +165,32 @@ def build(; symbols: build, _link_pcp_chunks
+
+```diff
+diff -- vllm/models/deepseek_v41/nvidia/model_state.py
+@@ -12,6 +12,7 @@
++from vllm.models.deepseek_v41.compressor import CompressorMetadataBuilder
+@@ -153,17 +154,29 @@ def _gather_replay_batch_kernel(
+-class ReplayAttnMetadata(ModelSpecificAttnMetadata):
+-    """Hands the batch's replay starts to the sliding-window builders."""
++class DeepseekV41AttnMetadata(ModelSpecificAttnMetadata):
++    """Pass replay starts and the eager PCP segment limit to their builders."""
+diff -- vllm/models/deepseek_v41/compressor.py
+@@ -136,6 +136,8 @@ def build(
++        *,
++        pcp_max_num_segments: int | None = None,
+@@ -163,20 +165,32 @@ def build(
+-            self._link_pcp_chunks(metadata, common_attn_metadata.num_reqs, positions)
++            self._link_pcp_chunks(
++                metadata,
+```
+
+### PR #77451 - [Bugfix][Frontend] Emit assistant header for leading system messages in DeepSeek-V4.1
+
+- Link: https://github.com/vllm-project/vllm/pull/77451
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/tokenizers_/test_deepseek_v41.py`, `vllm/tokenizers/deepseek_v41_encoding.py`; associated commits `8e641252c7fd`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +64/-4, 85 patch lines available.
+
+- `tests/tokenizers_/test_deepseek_v41.py` modified +56/-0 (56 lines); hunks: -228,6 +228,62 @@ def test_mid_system_gets_its_own_marker_and_generation_head...; symbols: test_mid_system_gets_its_own_marker_and_generation_header, test_system_only_request_generation_header, test_leading_system_before_assistant_gets_assistant_header, renderer
+- `vllm/tokenizers/deepseek_v41_encoding.py` modified +8/-4 (12 lines); hunks: -517,13 +517,17 @@ def render_message(; symbols: render_message
+
+```diff
+diff -- tests/tokenizers_/test_deepseek_v41.py
+@@ -228,6 +228,62 @@ def test_mid_system_gets_its_own_marker_and_generation_header():
++@pytest.mark.parametrize(
++    ("kwargs", "expected"),
++    [
++        (
++            {"thinking": False},
++            (
+diff -- vllm/tokenizers/deepseek_v41_encoding.py
+@@ -517,13 +517,17 @@ def render_message(
+-        messages[index].get("role") in ["user", "developer"]
+-        or (messages[index].get("role") == "system" and index > 0)
++        role in ["user", "developer"]
++        or (
++            role == "system"
++            and (index > 0 or is_last or messages[index + 1].get("role") == "assistant")
+```
 
 ## Gap-Closure Notes
 

@@ -4,41 +4,41 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `recipes/models/reflection/Beam-1.0-501B-A23B.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#70814](https://github.com/vllm-project/vllm/pull/70814) |
-| `vllm/models/beam/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/beam/amd/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/beam/amd/activation.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/beam/amd/attention.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/beam/amd/attention_ops.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/beam/amd/dflash2.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/beam/amd/dflash2_context_ops.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/beam/amd/dflash2_conv_ops.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/beam/amd/layernorm.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/beam/amd/model.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#65764](https://github.com/vllm-project/vllm/pull/65764) |
-| `vllm/models/beam/amd/moe.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66859](https://github.com/vllm-project/vllm/pull/66859) |
-| `vllm/models/beam/nvidia/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/beam/nvidia/activation.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/beam/nvidia/allreduce.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/beam/nvidia/attention.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#65764](https://github.com/vllm-project/vllm/pull/65764) |
-| `vllm/models/beam/nvidia/attention_ops.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/beam/nvidia/attention_ops_cutedsl.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/beam/nvidia/dflash2.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#72349](https://github.com/vllm-project/vllm/pull/72349) |
-| `vllm/models/beam/nvidia/dflash2_conv_ops.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/beam/nvidia/layernorm.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/beam/nvidia/model.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#65764](https://github.com/vllm-project/vllm/pull/65764) |
-| `vllm/models/beam/nvidia/moe.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66859](https://github.com/vllm-project/vllm/pull/66859) |
-| `vllm/models/beam/nvidia/projection.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/parser/beam.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66156](https://github.com/vllm-project/vllm/pull/66156) |
-| `vllm/reasoning/beam_reasoning_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/tool_parsers/beam_tool_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/transformers_utils/configs/beam.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `recipes/models/reflection/Beam-1.0-501B-A23B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#62057](https://github.com/vllm-project/vllm/pull/62057), [#70814](https://github.com/vllm-project/vllm/pull/70814), [#72438](https://github.com/vllm-project/vllm/pull/72438) |
+| `vllm/models/beam/__init__.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057), [#62074](https://github.com/vllm-project/vllm/pull/62074) |
+| `vllm/models/beam/amd/__init__.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057) |
+| `vllm/models/beam/amd/activation.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057) |
+| `vllm/models/beam/amd/attention.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057) |
+| `vllm/models/beam/amd/attention_ops.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057), [#72734](https://github.com/vllm-project/vllm/pull/72734) |
+| `vllm/models/beam/amd/dflash2.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057) |
+| `vllm/models/beam/amd/dflash2_context_ops.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057) |
+| `vllm/models/beam/amd/dflash2_conv_ops.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057), [#72734](https://github.com/vllm-project/vllm/pull/72734) |
+| `vllm/models/beam/amd/layernorm.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057) |
+| `vllm/models/beam/amd/model.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057), [#65764](https://github.com/vllm-project/vllm/pull/65764) |
+| `vllm/models/beam/amd/moe.py` | [#62057](https://github.com/vllm-project/vllm/pull/62057), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#66859](https://github.com/vllm-project/vllm/pull/66859) |
+| `vllm/models/beam/nvidia/__init__.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074) |
+| `vllm/models/beam/nvidia/activation.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074) |
+| `vllm/models/beam/nvidia/allreduce.py` | [#62366](https://github.com/vllm-project/vllm/pull/62366) |
+| `vllm/models/beam/nvidia/attention.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074), [#62366](https://github.com/vllm-project/vllm/pull/62366), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#65764](https://github.com/vllm-project/vllm/pull/65764) |
+| `vllm/models/beam/nvidia/attention_ops.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#72734](https://github.com/vllm-project/vllm/pull/72734) |
+| `vllm/models/beam/nvidia/attention_ops_cutedsl.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074) |
+| `vllm/models/beam/nvidia/dflash2.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074), [#63205](https://github.com/vllm-project/vllm/pull/63205), [#64357](https://github.com/vllm-project/vllm/pull/64357), [#64692](https://github.com/vllm-project/vllm/pull/64692), [#64916](https://github.com/vllm-project/vllm/pull/64916), [#72349](https://github.com/vllm-project/vllm/pull/72349) |
+| `vllm/models/beam/nvidia/dflash2_conv_ops.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074), [#72734](https://github.com/vllm-project/vllm/pull/72734) |
+| `vllm/models/beam/nvidia/layernorm.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074), [#62366](https://github.com/vllm-project/vllm/pull/62366), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/beam/nvidia/model.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074), [#62366](https://github.com/vllm-project/vllm/pull/62366), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#65764](https://github.com/vllm-project/vllm/pull/65764) |
+| `vllm/models/beam/nvidia/moe.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074), [#62366](https://github.com/vllm-project/vllm/pull/62366), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#66859](https://github.com/vllm-project/vllm/pull/66859) |
+| `vllm/models/beam/nvidia/projection.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074) |
+| `vllm/parser/beam.py` | [#62052](https://github.com/vllm-project/vllm/pull/62052), [#66156](https://github.com/vllm-project/vllm/pull/66156), [#73973](https://github.com/vllm-project/vllm/pull/73973) |
+| `vllm/reasoning/beam_reasoning_parser.py` | [#62052](https://github.com/vllm-project/vllm/pull/62052) |
+| `vllm/tool_parsers/beam_tool_parser.py` | [#62052](https://github.com/vllm-project/vllm/pull/62052) |
+| `vllm/transformers_utils/configs/beam.py` | [#62074](https://github.com/vllm-project/vllm/pull/62074), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 6
-- Extra PRs preserved from existing docs: 10
-- Total PRs in this document: 16
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 18
+- Extra PRs preserved from existing docs: 1
+- Total PRs in this document: 19
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -62,6 +62,9 @@
 | 2026-11-30 | [#70814](https://github.com/vllm-project/vllm/pull/70814) | merged | [Recipe] Beam 1.0: add Iris Cyber Probe and Content Guard | `recipes/models/reflection/Beam-1.0-501B-A23B.yaml` |
 | 2026-12-02 | [#65764](https://github.com/vllm-project/vllm/pull/65764) | merged | [Model] Add LoRA support for Reflection Beam | `vllm/models/beam/nvidia/attention.py`, `vllm/models/beam/nvidia/model.py`, `vllm/models/beam/amd/model.py` |
 | 2026-12-11 | [#72349](https://github.com/vllm-project/vllm/pull/72349) | merged | [Perf][Spec Decode] Qwen3 DFlash/DSpark draft: fuse QK-norm/RoPE/KV writes | `vllm/models/beam/nvidia/dflash2.py`, `tests/v1/spec_decode/test_dflash2.py` |
+| 2026-12-16 | [#72438](https://github.com/vllm-project/vllm/pull/72438) | merged | [Frontend][Rust Frontend] No default engine startup deadline | `recipes/models/reflection/Beam-1.0-501B-A23B.yaml`, `vllm/v1/engine/core_client.py`, `vllm/v1/utils.py` |
+| 2026-12-17 | [#72734](https://github.com/vllm-project/vllm/pull/72734) | merged | [Bugfix][Model] Pin Beam Triton reduction configs under VLLM_BATCH_INVARIANT=1 | `vllm/models/beam/amd/dflash2_conv_ops.py`, `vllm/models/beam/nvidia/dflash2_conv_ops.py`, `vllm/models/beam/amd/attention_ops.py` |
+| 2026-12-21 | [#73973](https://github.com/vllm-project/vllm/pull/73973) | merged | [Bugfix][Frontend] Fix Beam parser crash on named custom tool choice | `vllm/parser/beam.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -637,6 +640,91 @@ diff -- tests/v1/spec_decode/test_dflash2.py
   - runtime: `vllm/models/beam/nvidia/dflash2.py` modified +8/-84
   - tests: `tests/v1/spec_decode/test_dflash2.py` modified +2/-2
 - Risk and verification: The selected diff files include tests in `tests/v1/spec_decode/test_dflash2.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #72438 - [Frontend][Rust Frontend] No default engine startup deadline
+
+- Link: https://github.com/vllm-project/vllm/pull/72438
+- Status/date: merged / 2026-12-16
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/reflection/Beam-1.0-501B-A23B.yaml`; associated commits `8b5120ff50d4`
+- Generated inventory (not a manual audit): GitHub files API, 28 files, +200/-106, 721 patch lines available.
+
+- `recipes/models/reflection/Beam-1.0-501B-A23B.yaml` modified +3/-3 (6 lines); hunks: -48,7 +48,7 @@ model:; -370,8 +370,8 @@ guide: |
+- `vllm/v1/engine/core_client.py` modified +9/-4 (13 lines); hunks: -801,17 +801,22 @@ def __init__(; symbols: __init__
+- `vllm/v1/utils.py` modified +3/-4 (7 lines); hunks: -308,6 +308,7 @@ def shutdown(self, timeout: float | None = None) -> None:; -382,10 +383,8 @@ def rust_frontend_args(; symbols: shutdown, rust_frontend_args
+- `vllm/envs.py` modified +2/-1 (3 lines); hunks: -845,7 +845,8 @@ def _resolve_rust_cli_path() -> str | None:; symbols: _resolve_rust_cli_path
+
+```diff
+diff -- recipes/models/reflection/Beam-1.0-501B-A23B.yaml
+@@ -48,7 +48,7 @@ model:
+-    # kernels, close to the 600 s default engine-ready timeout.
++    # kernels; allow up to an hour.
+@@ -370,8 +370,8 @@ guide: |
+-  kernel. That is close to vLLM's default 600 s engine-ready timeout, so the
+-  generated command sets `VLLM_ENGINE_READY_TIMEOUT_S=3600`.
++  kernel, so the generated command allows up to an hour with
+diff -- vllm/v1/engine/core_client.py
+@@ -801,17 +801,22 @@ def __init__(
++            # There is no deadline unless one is set explicitly: the launcher
++            # already aborts startup if a local engine exits.
++            ready_timeout_ms = (
++                envs.VLLM_ENGINE_READY_TIMEOUT_S * 1000
++                if envs.is_set("VLLM_ENGINE_READY_TIMEOUT_S")
++                else None
+diff -- vllm/v1/utils.py
+@@ -308,6 +308,7 @@ def shutdown(self, timeout: float | None = None) -> None:
+```
+
+### PR #72734 - [Bugfix][Model] Pin Beam Triton reduction configs under VLLM_BATCH_INVARIANT=1
+
+- Link: https://github.com/vllm-project/vllm/pull/72734
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/beam/amd/attention_ops.py`, `vllm/models/beam/amd/dflash2_conv_ops.py`, `vllm/models/beam/nvidia/attention_ops.py`, `vllm/models/beam/nvidia/dflash2_conv_ops.py`; associated commits `21ff1f03fb66`
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +14/-4, 74 patch lines available.
+
+- `vllm/models/beam/amd/dflash2_conv_ops.py` modified +5/-1 (6 lines); hunks: -3,6 +3,7; -74,7 +75,10 @@ def conv_residual_norm(; symbols: conv_residual_norm
+- `vllm/models/beam/nvidia/dflash2_conv_ops.py` modified +5/-1 (6 lines); hunks: -3,6 +3,7; -68,7 +69,10 @@ def conv_residual_norm(; symbols: conv_residual_norm
+- `vllm/models/beam/amd/attention_ops.py` modified +2/-1 (3 lines); hunks: -4,6 +4,7; -208,7 +209,7 @@ def beam_qk_norm_rope(; symbols: beam_qk_norm_rope
+- `vllm/models/beam/nvidia/attention_ops.py` modified +2/-1 (3 lines); hunks: -4,6 +4,7; -207,7 +208,7 @@ def beam_qk_norm_rope(; symbols: beam_qk_norm_rope
+
+```diff
+diff -- vllm/models/beam/amd/dflash2_conv_ops.py
+@@ -3,6 +3,7 @@
++import vllm.envs as envs
+@@ -74,7 +75,10 @@ def conv_residual_norm(
+-        num_warps = 16 if rows <= 256 else (8 if rows < 4096 else 4)
++        if envs.VLLM_BATCH_INVARIANT:
++            num_warps = 8
++        else:
+diff -- vllm/models/beam/nvidia/dflash2_conv_ops.py
+@@ -3,6 +3,7 @@
++import vllm.envs as envs
+@@ -68,7 +69,10 @@ def conv_residual_norm(
+-        num_warps = 16 if rows <= 256 else (8 if rows < 4096 else 4)
++        if envs.VLLM_BATCH_INVARIANT:
++            num_warps = 8
++        else:
+diff -- vllm/models/beam/amd/attention_ops.py
+@@ -4,6 +4,7 @@
+```
+
+### PR #73973 - [Bugfix][Frontend] Fix Beam parser crash on named custom tool choice
+
+- Link: https://github.com/vllm-project/vllm/pull/73973
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/parser/beam.py`; associated commits `3b733a573310`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +20/-2, 43 patch lines available.
+
+- `vllm/parser/beam.py` modified +2/-2 (4 lines); hunks: -7,7 +7,7; -50,7 +50,7; symbols: _named_tool
+
+```diff
+diff -- vllm/parser/beam.py
+@@ -7,7 +7,7 @@
+-from openai.types.responses import ToolChoiceFunction
++from openai.types.responses import ToolChoiceCustom, ToolChoiceFunction
+@@ -50,7 +50,7 @@
+-    if isinstance(choice, ToolChoiceFunction):
++    if isinstance(choice, (ToolChoiceFunction, ToolChoiceCustom)):
+```
 
 ## Gap-Closure Notes
 

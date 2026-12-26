@@ -1,6 +1,6 @@
 # TensorRT-LLM Model PR Optimization History
 
-Refresh: `2026-12-12`. Source head: `NVIDIA/TensorRT-LLM@5ca4b6f8579528218bab3286deb1a70df9c33de8`.
+Refresh: `2026-12-26`. Source head: `NVIDIA/TensorRT-LLM@84054dc4b4645ac7d09c4ea57cfccab2ccbe209f`.
 
 Current model families:
 
@@ -12,7 +12,7 @@ Current model families:
 - [DeepSeek V4.1](deepseek-v41/README.en.md) · [中文](deepseek-v41/README.zh.md)
 - [EXAONE 4/4.5/K-EXAONE](exaone4/README.en.md) · [中文](exaone4/README.zh.md)
 - [Gemma 4](gemma4/README.en.md) · [中文](gemma4/README.zh.md)
-- [GLM-5 Series (5/5.1/5.2/5.3-Flash)](glm5-glm51/README.en.md) · [中文](glm5-glm51/README.zh.md)
+- [GLM-5 Series](glm5-glm51/README.en.md) · [中文](glm5-glm51/README.zh.md)
 - [GPT-OSS](gpt-oss/README.en.md) · [中文](gpt-oss/README.zh.md)
 - [Inkling](inkling/README.en.md) · [中文](inkling/README.zh.md)
 - [Kimi K2/K2.5/K3/Linear/VL](kimi/README.en.md) · [中文](kimi/README.zh.md)

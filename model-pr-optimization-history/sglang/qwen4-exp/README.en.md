@@ -4,23 +4,24 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py` | [#39614](https://github.com/sgl-project/sglang/pull/39614), [#55674](https://github.com/sgl-project/sglang/pull/55674) |
+| `python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py` | [#39614](https://github.com/sgl-project/sglang/pull/39614), [#52107](https://github.com/sgl-project/sglang/pull/52107), [#55674](https://github.com/sgl-project/sglang/pull/55674), [#55684](https://github.com/sgl-project/sglang/pull/55684) |
 | `python/sglang/srt/configs/qwen4_exp.py` | [#55674](https://github.com/sgl-project/sglang/pull/55674) |
-| `python/sglang/srt/models/qwen4_exp.py` | [#37570](https://github.com/sgl-project/sglang/pull/37570), [#38878](https://github.com/sgl-project/sglang/pull/38878), [#38900](https://github.com/sgl-project/sglang/pull/38900), [#39928](https://github.com/sgl-project/sglang/pull/39928), [#40501](https://github.com/sgl-project/sglang/pull/40501), [#42175](https://github.com/sgl-project/sglang/pull/42175), [#42478](https://github.com/sgl-project/sglang/pull/42478), [#43032](https://github.com/sgl-project/sglang/pull/43032), [#43048](https://github.com/sgl-project/sglang/pull/43048), [#46248](https://github.com/sgl-project/sglang/pull/46248), [#46543](https://github.com/sgl-project/sglang/pull/46543), [#48648](https://github.com/sgl-project/sglang/pull/48648), ... (20 total) |
-| `python/sglang/srt/models/qwen4_exp_mtp.py` | [#55681](https://github.com/sgl-project/sglang/pull/55681) |
+| `python/sglang/srt/models/qwen4_exp.py` | [#37570](https://github.com/sgl-project/sglang/pull/37570), [#38878](https://github.com/sgl-project/sglang/pull/38878), [#38900](https://github.com/sgl-project/sglang/pull/38900), [#39928](https://github.com/sgl-project/sglang/pull/39928), [#40501](https://github.com/sgl-project/sglang/pull/40501), [#42175](https://github.com/sgl-project/sglang/pull/42175), [#42478](https://github.com/sgl-project/sglang/pull/42478), [#43032](https://github.com/sgl-project/sglang/pull/43032), [#43048](https://github.com/sgl-project/sglang/pull/43048), [#46248](https://github.com/sgl-project/sglang/pull/46248), [#46421](https://github.com/sgl-project/sglang/pull/46421), [#46543](https://github.com/sgl-project/sglang/pull/46543), ... (26 total) |
+| `python/sglang/srt/models/qwen4_exp_mtp.py` | [#55468](https://github.com/sgl-project/sglang/pull/55468), [#55681](https://github.com/sgl-project/sglang/pull/55681), [#60336](https://github.com/sgl-project/sglang/pull/60336) |
 | `test/registered/e2e/disaggregation/test_qwen4_exp_pd_kv_cache_sharding.py` | [#44447](https://github.com/sgl-project/sglang/pull/44447) |
 | `test/registered/e2e/disaggregation/test_qwen4_exp_pd_kv_cache_sharding_nixl.py` | [#44447](https://github.com/sgl-project/sglang/pull/44447) |
 | `test/registered/e2e/disaggregation/test_qwen4_exp_pd_prefill_cp.py` | no retained PR matched this path |
 | `test/registered/e2e/models/test_qwen4_exp_models.py` | [#39662](https://github.com/sgl-project/sglang/pull/39662) |
 | `test/registered/unit/layer_boundary/test_qwen4_exp_ple_rows.py` | [#42478](https://github.com/sgl-project/sglang/pull/42478), [#43048](https://github.com/sgl-project/sglang/pull/43048) |
-| `test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py` | [#55193](https://github.com/sgl-project/sglang/pull/55193) |
+| `test/registered/unit/models/test_qwen4_exp_language_model_only.py` | [#51663](https://github.com/sgl-project/sglang/pull/51663), [#58663](https://github.com/sgl-project/sglang/pull/58663) |
+| `test/registered/unit/models/test_qwen4_exp_short_conv_split.py` | [#46421](https://github.com/sgl-project/sglang/pull/46421) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 24
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 32
 - Extra PRs preserved from existing docs: 2
-- Total PRs in this document: 26
+- Total PRs in this document: 34
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -54,6 +55,14 @@
 | 2026-12-09 | [#56689](https://github.com/sgl-project/sglang/pull/56689) | merged | [Fix] qwen4_exp: Read the AITER switch through use_aiter() | `python/sglang/srt/models/qwen4_exp.py` |
 | 2026-12-09 | [#55681](https://github.com/sgl-project/sglang/pull/55681) | merged | [Feat] qwen4: Capture aux hidden states for EAGLE3 and DFlash drafts | `python/sglang/srt/models/qwen4_exp.py`, `python/sglang/srt/models/qwen4_exp_mtp.py` |
 | 2026-12-12 | [#55888](https://github.com/sgl-project/sglang/pull/55888) | merged | [Perf] startup: Read the checkpoint into the page cache during startup and slim the Qwen4 weight load | `python/sglang/srt/models/qwen4_exp.py` |
+| 2026-12-14 | [#55468](https://github.com/sgl-project/sglang/pull/55468) | merged | [Feat] spec: DMTP (native MTP T1 + dual-anchor DFlash2) for Qwen4 | `python/sglang/srt/models/qwen4_exp.py`, `python/sglang/srt/models/qwen4_exp_mtp.py` |
+| 2026-12-15 | [#55684](https://github.com/sgl-project/sglang/pull/55684) | merged | [Feat] kv-cache: Add the fp4_e4m3_block16 KV cache for Qwen4 QSA | `python/sglang/srt/models/qwen4_exp.py`, `python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py` |
+| 2026-12-17 | [#47673](https://github.com/sgl-project/sglang/pull/47673) | merged | [Feat] qwen4-exp: Add local and auto/manual remote Engram storage | `python/sglang/srt/models/qwen4_exp.py` |
+| 2026-12-20 | [#46421](https://github.com/sgl-project/sglang/pull/46421) | merged | [Fix] [AMD] qwen4_exp: Split the PLE prefill short conv under the int32 limit | `test/registered/unit/models/test_qwen4_exp_short_conv_split.py`, `python/sglang/srt/models/qwen4_exp.py` |
+| 2026-12-20 | [#51663](https://github.com/sgl-project/sglang/pull/51663) | merged | [Feat] qwen4_exp: Support --language-model-only | `test/registered/unit/models/test_qwen4_exp_language_model_only.py`, `python/sglang/srt/server_args.py` |
+| 2026-12-22 | [#52107](https://github.com/sgl-project/sglang/pull/52107) | merged | [Perf] [NPU] qwen3.8-flash-next: Optimize sparse attention and prefill on A3 | `python/sglang/srt/models/qwen4_exp.py`, `python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py` |
+| 2026-12-23 | [#60336](https://github.com/sgl-project/sglang/pull/60336) | merged | [Fix] qwen: Pass M-RoPE positions in multimodal Qwen 3.5 and Qwen 4 MTP | `python/sglang/srt/models/qwen4_exp_mtp.py` |
+| 2026-12-24 | [#58663](https://github.com/sgl-project/sglang/pull/58663) | merged | [Feat] qwen4: Support Cloudflare Clef-2 decision model and cookbook | `python/sglang/srt/models/qwen4_exp.py`, `test/registered/unit/models/test_qwen4_exp_language_model_only.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -684,6 +693,208 @@ diff -- python/sglang/srt/models/qwen4_exp.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/qwen4_exp.py` modified +29/-1
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/qwen4_exp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #55468 - [Feat] spec: DMTP (native MTP T1 + dual-anchor DFlash2) for Qwen4
+
+- Link: https://github.com/sgl-project/sglang/pull/55468
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/qwen4_exp.py`, `python/sglang/srt/models/qwen4_exp_mtp.py`; associated commits `7b666974bec6`
+- Generated inventory (not a manual audit): GitHub files API, 13 files, +916/-32, 1262 patch lines available.
+
+- `python/sglang/srt/models/qwen4_exp.py` modified +19/-6 (25 lines); hunks: -2302,6 +2302,15 @@ def forward(; -2474,6 +2483,8 @@ def forward(; symbols: forward, Qwen4ExpModel, set_dflash_layers_to_capture, _build_embed_tokens
+- `python/sglang/srt/models/qwen4_exp_mtp.py` modified +13/-4 (17 lines); hunks: -13,7 +13,7; -28,6 +28,8; symbols: Qwen4ExpForCausalLMMTP, __init__, forward
+
+```diff
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -2302,6 +2302,15 @@ def forward(
++    capture_final_mix = False
++    def set_dflash_layers_to_capture(self, layers_to_capture: list[int]):
++        num_layers = self.config.num_hidden_layers
++        self.capture_final_mix = num_layers in layers_to_capture
++        super().set_dflash_layers_to_capture(
++            [layer_id for layer_id in layers_to_capture if layer_id != num_layers]
+diff -- python/sglang/srt/models/qwen4_exp_mtp.py
+@@ -13,7 +13,7 @@
+-from sglang.srt.layers.logits_processor import LogitsProcessor
++from sglang.srt.layers.logits_processor import LogitsProcessor, LogitsProcessorOutput
+@@ -28,6 +28,8 @@
++    draft_extend_hidden_only = False
+@@ -217,9 +219,16 @@ def forward(
+-        logits_output = self.logits_processor(
+```
+
+### PR #55684 - [Feat] kv-cache: Add the fp4_e4m3_block16 KV cache for Qwen4 QSA
+
+- Link: https://github.com/sgl-project/sglang/pull/55684
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py`, `python/sglang/srt/models/qwen4_exp.py`; associated commits `a793c21eefe7`
+- Generated inventory (not a manual audit): GitHub files API, 23 files, +1496/-101, 2199 patch lines available.
+
+- `python/sglang/srt/models/qwen4_exp.py` modified +40/-1 (41 lines); hunks: -17,7 +17,12; -114,6 +119,7; symbols: _HCNorms, _fused_kv_fp4_supported, _kv_fp4_round_trip, _has_ple
+- `python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py` modified +89/-0 (89 lines); hunks: -17,6 +17,28; -69,6 +91,7 @@ def _qwen4_exp_overrides(server_args: Any, hf_config: Any) ->...; symbols: _checkpoint_kv_cache_quant_algo, _dflash_draft_kind, _qwen4_exp_overrides
+
+```diff
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -17,7 +17,12 @@
+-from sglang.srt.configs.qwen4_exp import Qwen4ExpConfig, Qwen4ExpTextConfig
++from sglang.kernels.ops.quantization.fp4_fake_quant import fake_quant_compressed_kv
++from sglang.srt.configs.qwen4_exp import (
++    QWEN4_MODEL_TYPES,
++    Qwen4ExpConfig,
++    Qwen4ExpTextConfig,
+diff -- python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py
+@@ -17,6 +17,28 @@
++def _checkpoint_kv_cache_quant_algo(hf_config: Any):
++    for config in (hf_config, getattr(hf_config, "text_config", None)):
++        quant = getattr(config, "quantization_config", None)
++        if not isinstance(quant, dict):
++            continue
++        for scope in (quant, quant.get("quantization") or {}):
+```
+
+### PR #47673 - [Feat] qwen4-exp: Add local and auto/manual remote Engram storage
+
+- Link: https://github.com/sgl-project/sglang/pull/47673
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/qwen4_exp.py`; associated commits `c7c5f214ae03`
+- Generated inventory (not a manual audit): GitHub files API, 7 files, +588/-38, 805 patch lines available.
+
+- `python/sglang/srt/models/qwen4_exp.py` modified +23/-5 (28 lines); hunks: -555,10 +555,13 @@ def _ple_track_targets(; -731,6 +734,12 @@ def __init__(; symbols: _ple_track_targets, _pad_token_rows, __init__
+
+```diff
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -555,10 +555,13 @@ def _ple_track_targets(
+-def _pad_token_rows(x: torch.Tensor, total_tokens: int) -> torch.Tensor:
++def _pad_token_rows(
++    x: torch.Tensor, total_tokens: int, pad_value: int | torch.Tensor = 0
++) -> torch.Tensor:
+-    out = x.new_zeros((total_tokens, *x.shape[1:]))
++    out = x.new_empty((total_tokens, *x.shape[1:]))
+```
+
+### PR #46421 - [Fix] [AMD] qwen4_exp: Split the PLE prefill short conv under the int32 limit
+
+- Link: https://github.com/sgl-project/sglang/pull/46421
+- Status/date: merged / 2026-12-20
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/qwen4_exp.py`, `test/registered/unit/models/test_qwen4_exp_short_conv_split.py`; associated commits `14bd51687802`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +194/-5, 224 patch lines available.
+
+- `test/registered/unit/models/test_qwen4_exp_short_conv_split.py` added +156/-0 (156 lines); hunks: -0,0 +1,156; symbols: _build_layer, TestQwen4ExpShortConvSplit, test_padded_prefill_conv_is_split_under_the_limit, run
+- `python/sglang/srt/models/qwen4_exp.py` modified +38/-5 (43 lines); hunks: -555,6 +555,39 @@ def _ple_track_targets(; -1396,21 +1429,21 @@ def _short_conv(; symbols: _ple_track_targets, _short_conv1d, conv, _pad_token_rows
+
+```diff
+diff -- test/registered/unit/models/test_qwen4_exp_short_conv_split.py
+@@ -0,0 +1,156 @@
++"""The Qwen4-Exp PLE prefill short conv stays under the int32 element limit."""
++import unittest
++import weakref
++from types import SimpleNamespace
++from unittest.mock import Mock, patch
++import torch
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -555,6 +555,39 @@ def _ple_track_targets(
++# The PLE short conv is depthwise and dilated. PyTorch does not send dilated grouped
++# convs to MIOpen, so ROCm runs PyTorch's native depthwise kernel, which rejects
++# inputs and outputs with 2**31 - 1 or more elements.
++_SHORT_CONV_MAX_NUMEL = torch.iinfo(torch.int32).max
++def _short_conv1d(conv_input: torch.Tensor, weight: torch.Tensor, dilation: int):
++    """Depthwise conv of [rows, channels, halo + width] into [rows, channels, width].
+```
+
+### PR #51663 - [Feat] qwen4_exp: Support --language-model-only
+
+- Link: https://github.com/sgl-project/sglang/pull/51663
+- Status/date: merged / 2026-12-20
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/unit/models/test_qwen4_exp_language_model_only.py`; associated commits `0f4e0ebe8a72`
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +204/-0, 233 patch lines available.
+
+- `test/registered/unit/models/test_qwen4_exp_language_model_only.py` added +112/-0 (112 lines); hunks: -0,0 +1,112; symbols: _hf_config, _RecordingTextModel, __init__, forward
+- `python/sglang/srt/server_args.py` modified +1/-0 (1 lines); hunks: -387,6 +387,7 @@ def resolved_dict(self) -> dict[str, Any]:; symbols: resolved_dict
+
+```diff
+diff -- test/registered/unit/models/test_qwen4_exp_language_model_only.py
+@@ -0,0 +1,112 @@
++"""`--language-model-only` on Qwen4-Exp: the text-only forward passes the 1-D
++positions it is given to the language model, with M-RoPE off.
++The real `__init__` and `forward` run on CPU. Only the text model, the LM head,
++the logits processor and the vision tower are replaced, so whether M-RoPE is on
++and which positions reach the text model are decided by the code under test.
++"""
+diff -- python/sglang/srt/server_args.py
+@@ -387,6 +387,7 @@ def resolved_dict(self) -> dict[str, Any]:
++        "Qwen4ExpForConditionalGeneration",
+```
+
+### PR #52107 - [Perf] [NPU] qwen3.8-flash-next: Optimize sparse attention and prefill on A3
+
+- Link: https://github.com/sgl-project/sglang/pull/52107
+- Status/date: merged / 2026-12-22
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py`, `python/sglang/srt/models/qwen4_exp.py`; associated commits `cb7bfd2992eb`
+- Generated inventory (not a manual audit): GitHub files API, 25 files, +1799/-168, 2555 patch lines available.
+
+- `python/sglang/srt/models/qwen4_exp.py` modified +17/-1 (18 lines); hunks: -136,6 +136,9; -664,6 +667,14 @@ def __init__(; symbols: __init__, forward, self_attention
+- `python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py` modified +10/-2 (12 lines); hunks: -181,8 +181,16 @@ def _qwen4_exp_overrides(server_args: Any, hf_config: Any)...; symbols: _qwen4_exp_overrides
+
+```diff
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -136,6 +136,9 @@
++    from sgl_kernel_npu.operators.activation import (
++        fused_sigmoid_mul as npu_fused_sigmoid_mul,
++    )
+@@ -664,6 +667,14 @@ def __init__(
++        if _is_npu:
++            from sgl_kernel_npu.operators.norm import (
+diff -- python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py
+@@ -181,8 +181,16 @@ def _qwen4_exp_overrides(server_args: Any, hf_config: Any) -> dict:
++        if get_platform().is_npu:
++            from sglang.srt.hardware_backend.npu.attention.qsa_config import (
++                supports_npu_qsa_block_path,
++            )
++            if supports_npu_qsa_block_path(profile):
++                overrides["page_size"] = 128
+```
+
+### PR #60336 - [Fix] qwen: Pass M-RoPE positions in multimodal Qwen 3.5 and Qwen 4 MTP
+
+- Link: https://github.com/sgl-project/sglang/pull/60336
+- Status/date: merged / 2026-12-23
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/qwen4_exp_mtp.py`; associated commits `6e842578fa10`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +16/-0, 51 patch lines available.
+
+- `python/sglang/srt/models/qwen4_exp_mtp.py` modified +3/-0 (3 lines); hunks: -39,6 +39,7 @@ def __init__(; -203,6 +204,8 @@ def forward(; symbols: __init__, forward
+
+```diff
+diff -- python/sglang/srt/models/qwen4_exp_mtp.py
+@@ -39,6 +39,7 @@ def __init__(
++        self.is_mrope_enabled = self._is_mrope_enabled(config)
+@@ -203,6 +204,8 @@ def forward(
++        if self.is_mrope_enabled and forward_batch.mrope_positions is not None:
++            positions = forward_batch.mrope_positions
+```
+
+### PR #58663 - [Feat] qwen4: Support Cloudflare Clef-2 decision model and cookbook
+
+- Link: https://github.com/sgl-project/sglang/pull/58663
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/qwen4_exp.py`, `test/registered/unit/models/test_qwen4_exp_language_model_only.py`; associated commits `22b5a17f892a`
+- Generated inventory (not a manual audit): GitHub files API, 19 files, +1308/-35, 1638 patch lines available.
+
+- `python/sglang/srt/models/qwen4_exp.py` modified +100/-0 (100 lines); hunks: -14,10 +14,14; -53,6 +57,7; symbols: __init__, get_embed_and_head, load_qwen4_exp_ple_shard, _validate_disk_weight_update_source
+- `test/registered/unit/models/test_qwen4_exp_language_model_only.py` modified +1/-0 (1 lines); hunks: -35,6 +35,7; symbols: _hf_config
+
+```diff
+diff -- python/sglang/srt/models/qwen4_exp.py
+@@ -14,10 +14,14 @@
++from safetensors import safe_open
++from safetensors.torch import load_file
++from transformers.utils import cached_file
++from sglang.srt.configs.model_config import load_joint_head_config
+@@ -53,6 +57,7 @@
++from sglang.srt.layers.joint_schema_head import JointSchemaHead, JointSchemaPooler
+diff -- test/registered/unit/models/test_qwen4_exp_language_model_only.py
+@@ -35,6 +35,7 @@
++        architectures=None,
+```
 
 ## Gap-Closure Notes
 

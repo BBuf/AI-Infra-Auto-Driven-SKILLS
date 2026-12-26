@@ -4,24 +4,23 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `examples/pooling/score/colqwen3_5_rerank_online.py` | 未匹配到收录的 PR |
+| `examples/pooling/score/colqwen3_5_rerank_online.py` | [#36887](https://github.com/vllm-project/vllm/pull/36887), [#46108](https://github.com/vllm-project/vllm/pull/46108) |
 | `recipes/models/Qwen/Qwen3.5-0.8B.yaml` | [#64070](https://github.com/vllm-project/vllm/pull/64070) |
 | `recipes/models/Qwen/Qwen3.5-122B-A10B.yaml` | [#64070](https://github.com/vllm-project/vllm/pull/64070) |
 | `recipes/models/Qwen/Qwen3.5-27B.yaml` | [#64070](https://github.com/vllm-project/vllm/pull/64070), [#70598](https://github.com/vllm-project/vllm/pull/70598) |
 | `recipes/models/Qwen/Qwen3.5-2B.yaml` | [#64070](https://github.com/vllm-project/vllm/pull/64070) |
 | `recipes/models/Qwen/Qwen3.5-35B-A3B.yaml` | [#64070](https://github.com/vllm-project/vllm/pull/64070), [#70598](https://github.com/vllm-project/vllm/pull/70598) |
-| `recipes/models/Qwen/Qwen3.5-397B-A17B.yaml` | [#64070](https://github.com/vllm-project/vllm/pull/64070) |
+| `recipes/models/Qwen/Qwen3.5-397B-A17B.yaml` | [#64070](https://github.com/vllm-project/vllm/pull/64070), [#64607](https://github.com/vllm-project/vllm/pull/64607) |
 | `recipes/models/Qwen/Qwen3.5-4B.yaml` | [#64070](https://github.com/vllm-project/vllm/pull/64070) |
 | `recipes/models/Qwen/Qwen3.5-9B.yaml` | [#64070](https://github.com/vllm-project/vllm/pull/64070) |
-| `rust/src/chat/tests/grammar_replay/Qwen3.5-4B.json` | 未匹配到收录的 PR |
 | `rust/src/chat/tests/grammar_replay/Qwen3.5-4B.txt` | 未匹配到收录的 PR |
 | `rust/src/chat/tests/templates/qwen35.jinja` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/Qwen3.5-35B-A3B-DEP2.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/Qwen3.5-35B-A3B-FP8-DEP2.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/Qwen3.5-35B-A3B-MXFP4-AITER-TP2.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/Qwen3.5-35B-A3B-DEP2.yaml` | [#38083](https://github.com/vllm-project/vllm/pull/38083), [#45002](https://github.com/vllm-project/vllm/pull/45002), [#51293](https://github.com/vllm-project/vllm/pull/51293) |
+| `tests/evals/gsm8k/configs/Qwen3.5-35B-A3B-FP8-DEP2.yaml` | [#38083](https://github.com/vllm-project/vllm/pull/38083) |
+| `tests/evals/gsm8k/configs/Qwen3.5-35B-A3B-MXFP4-AITER-TP2.yaml` | [#46520](https://github.com/vllm-project/vllm/pull/46520) |
 | `tests/evals/gsm8k/configs/Qwen3.5-35B-A3B-MXFP4-EMU-TP2.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/Qwen3.5-397B-A17B-NVFP4-DEP2-MTP.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/Qwen3.5-397B-A17B-NVFP4-DEP2.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/Qwen3.5-397B-A17B-NVFP4-DEP2-MTP.yaml` | [#44700](https://github.com/vllm-project/vllm/pull/44700), [#49881](https://github.com/vllm-project/vllm/pull/49881), [#52007](https://github.com/vllm-project/vllm/pull/52007) |
+| `tests/evals/gsm8k/configs/Qwen3.5-397B-A17B-NVFP4-DEP2.yaml` | [#38083](https://github.com/vllm-project/vllm/pull/38083), [#38632](https://github.com/vllm-project/vllm/pull/38632), [#52007](https://github.com/vllm-project/vllm/pull/52007) |
 | `tests/evals/gsm8k/configs/Qwen3.5-4B-Octave-k3v3-compact.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/Qwen3.5-4B-Octave-k3v3.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/Qwen3.5-4B-Octave-k3v4.yaml` | 未匹配到收录的 PR |
@@ -38,60 +37,60 @@
 | `tests/evals/gsm8k/configs/humming/Qwen3.5-4B-quantized.w4a16-humming.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/humming/Qwen3.5-9B-int6wc-hadamard-humming-act-int8.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/humming/Qwen3.5-9B-int6wc-hadamard-humming.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/models-qwen35-blackwell.txt` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/models-qwen35-mi355.txt` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/models-qwen35-blackwell.txt` | [#38083](https://github.com/vllm-project/vllm/pull/38083), [#44700](https://github.com/vllm-project/vllm/pull/44700) |
+| `tests/evals/gsm8k/configs/models-qwen35-mi355.txt` | [#38155](https://github.com/vllm-project/vllm/pull/38155), [#38664](https://github.com/vllm-project/vllm/pull/38664) |
 | `tests/evals/mrcr/configs/Qwen3.5-4B.yaml` | 未匹配到收录的 PR |
-| `tests/lora/test_qwen35_densemodel_lora.py` | 未匹配到收录的 PR |
+| `tests/lora/test_qwen35_densemodel_lora.py` | [#37816](https://github.com/vllm-project/vllm/pull/37816) |
 | `tests/model_executor/test_qwen3_5_quantization.py` | 未匹配到收录的 PR |
-| `tests/models/multimodal/pooling/test_colqwen3_5.py` | [#73071](https://github.com/vllm-project/vllm/pull/73071) |
-| `tests/models/qwen3_5/__init__.py` | 未匹配到收录的 PR |
+| `tests/models/multimodal/pooling/test_colqwen3_5.py` | [#36887](https://github.com/vllm-project/vllm/pull/36887), [#46108](https://github.com/vllm-project/vllm/pull/46108), [#49372](https://github.com/vllm-project/vllm/pull/49372), [#73071](https://github.com/vllm-project/vllm/pull/73071) |
+| `tests/models/qwen3_5/__init__.py` | [#64509](https://github.com/vllm-project/vllm/pull/64509) |
 | `tests/models/qwen3_5/test_amd_model.py` | [#66320](https://github.com/vllm-project/vllm/pull/66320) |
-| `tests/models/qwen3_5/test_fused_allreduce_norm_quant.py` | [#67393](https://github.com/vllm-project/vllm/pull/67393) |
+| `tests/models/qwen3_5/test_fused_allreduce_norm_quant.py` | [#64723](https://github.com/vllm-project/vllm/pull/64723), [#67393](https://github.com/vllm-project/vllm/pull/67393), [#76110](https://github.com/vllm-project/vllm/pull/76110), [#76590](https://github.com/vllm-project/vllm/pull/76590) |
 | `tests/models/qwen3_5/test_gdn_ba_overlap.py` | 未匹配到收录的 PR |
-| `tests/models/qwen3_5/test_gemma_add_rms_norm_quant.py` | [#67393](https://github.com/vllm-project/vllm/pull/67393), [#70028](https://github.com/vllm-project/vllm/pull/70028), [#72990](https://github.com/vllm-project/vllm/pull/72990) |
+| `tests/models/qwen3_5/test_gemma_add_rms_norm_quant.py` | [#64509](https://github.com/vllm-project/vllm/pull/64509), [#66289](https://github.com/vllm-project/vllm/pull/66289), [#67393](https://github.com/vllm-project/vllm/pull/67393), [#70028](https://github.com/vllm-project/vllm/pull/70028), [#72990](https://github.com/vllm-project/vllm/pull/72990), [#76110](https://github.com/vllm-project/vllm/pull/76110) |
 | `tests/models/qwen3_5/test_sequence_parallel.py` | [#61644](https://github.com/vllm-project/vllm/pull/61644) |
 | `tests/models/qwen3_5/xpu_specialized_decode/__init__.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
 | `tests/models/qwen3_5/xpu_specialized_decode/test_integration.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
-| `tests/models/test_qwen3_5.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687), [#66320](https://github.com/vllm-project/vllm/pull/66320) |
-| `tests/models/test_qwen3_5_mtp_config.py` | 未匹配到收录的 PR |
+| `tests/models/test_qwen3_5.py` | [#51012](https://github.com/vllm-project/vllm/pull/51012), [#64687](https://github.com/vllm-project/vllm/pull/64687), [#66320](https://github.com/vllm-project/vllm/pull/66320), [#75182](https://github.com/vllm-project/vllm/pull/75182) |
+| `tests/models/test_qwen3_5_mtp_config.py` | [#50734](https://github.com/vllm-project/vllm/pull/50734), [#55369](https://github.com/vllm-project/vllm/pull/55369), [#62111](https://github.com/vllm-project/vllm/pull/62111) |
 | `tests/models/test_qwen3_5_slot.py` | 未匹配到收录的 PR |
 | `tests/v1/e2e/spec_decode/mtp/qwen3_5/__init__.py` | 未匹配到收录的 PR |
-| `tests/v1/e2e/spec_decode/mtp/qwen3_5/test_mtp.py` | 未匹配到收录的 PR |
+| `tests/v1/e2e/spec_decode/mtp/qwen3_5/test_mtp.py` | [#62111](https://github.com/vllm-project/vllm/pull/62111), [#68286](https://github.com/vllm-project/vllm/pull/68286) |
 | `tests/v1/e2e/spec_decode/mtp/qwen3_5/test_rejected_placeholders.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/colqwen3_5.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/qwen3_5.py` | [#66866](https://github.com/vllm-project/vllm/pull/66866), [#70784](https://github.com/vllm-project/vllm/pull/70784) |
-| `vllm/model_executor/models/qwen3_5_mtp.py` | [#67414](https://github.com/vllm-project/vllm/pull/67414) |
+| `vllm/model_executor/models/colqwen3_5.py` | [#36887](https://github.com/vllm-project/vllm/pull/36887), [#46108](https://github.com/vllm-project/vllm/pull/46108), [#54847](https://github.com/vllm-project/vllm/pull/54847) |
+| `vllm/model_executor/models/qwen3_5.py` | [#34110](https://github.com/vllm-project/vllm/pull/34110), [#34198](https://github.com/vllm-project/vllm/pull/34198), [#34200](https://github.com/vllm-project/vllm/pull/34200), [#34313](https://github.com/vllm-project/vllm/pull/34313), [#34489](https://github.com/vllm-project/vllm/pull/34489), [#34492](https://github.com/vllm-project/vllm/pull/34492), [#34512](https://github.com/vllm-project/vllm/pull/34512), [#34683](https://github.com/vllm-project/vllm/pull/34683), [#34697](https://github.com/vllm-project/vllm/pull/34697), [#34719](https://github.com/vllm-project/vllm/pull/34719), [#34723](https://github.com/vllm-project/vllm/pull/34723), [#35617](https://github.com/vllm-project/vllm/pull/35617), ... (34 total) |
+| `vllm/model_executor/models/qwen3_5_mtp.py` | [#34110](https://github.com/vllm-project/vllm/pull/34110), [#34512](https://github.com/vllm-project/vllm/pull/34512), [#35581](https://github.com/vllm-project/vllm/pull/35581), [#37114](https://github.com/vllm-project/vllm/pull/37114), [#38832](https://github.com/vllm-project/vllm/pull/38832), [#42716](https://github.com/vllm-project/vllm/pull/42716), [#45002](https://github.com/vllm-project/vllm/pull/45002), [#48816](https://github.com/vllm-project/vllm/pull/48816), [#62111](https://github.com/vllm-project/vllm/pull/62111), [#67414](https://github.com/vllm-project/vllm/pull/67414), [#68286](https://github.com/vllm-project/vllm/pull/68286) |
 | `vllm/model_executor/models/qwen3_5_slot.py` | 未匹配到收录的 PR |
-| `vllm/models/qwen3_5/__init__.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687), [#66320](https://github.com/vllm-project/vllm/pull/66320) |
+| `vllm/models/qwen3_5/__init__.py` | [#51012](https://github.com/vllm-project/vllm/pull/51012), [#64687](https://github.com/vllm-project/vllm/pull/64687), [#66320](https://github.com/vllm-project/vllm/pull/66320) |
 | `vllm/models/qwen3_5/amd/__init__.py` | [#66320](https://github.com/vllm-project/vllm/pull/66320) |
-| `vllm/models/qwen3_5/amd/model.py` | [#66320](https://github.com/vllm-project/vllm/pull/66320), [#70784](https://github.com/vllm-project/vllm/pull/70784) |
-| `vllm/models/qwen3_5/amd/mtp.py` | [#66320](https://github.com/vllm-project/vllm/pull/66320) |
+| `vllm/models/qwen3_5/amd/model.py` | [#66320](https://github.com/vllm-project/vllm/pull/66320), [#70784](https://github.com/vllm-project/vllm/pull/70784), [#73785](https://github.com/vllm-project/vllm/pull/73785), [#75182](https://github.com/vllm-project/vllm/pull/75182) |
+| `vllm/models/qwen3_5/amd/mtp.py` | [#66320](https://github.com/vllm-project/vllm/pull/66320), [#68286](https://github.com/vllm-project/vllm/pull/68286) |
 | `vllm/models/qwen3_5/common/__init__.py` | [#66320](https://github.com/vllm-project/vllm/pull/66320) |
 | `vllm/models/qwen3_5/common/fused_gdn_gated_norm.py` | [#66320](https://github.com/vllm-project/vllm/pull/66320) |
-| `vllm/models/qwen3_5/nvidia/__init__.py` | 未匹配到收录的 PR |
-| `vllm/models/qwen3_5/nvidia/model.py` | [#66320](https://github.com/vllm-project/vllm/pull/66320), [#66866](https://github.com/vllm-project/vllm/pull/66866), [#67393](https://github.com/vllm-project/vllm/pull/67393), [#70028](https://github.com/vllm-project/vllm/pull/70028), [#70784](https://github.com/vllm-project/vllm/pull/70784), [#72990](https://github.com/vllm-project/vllm/pull/72990) |
-| `vllm/models/qwen3_5/nvidia/mtp.py` | [#67414](https://github.com/vllm-project/vllm/pull/67414) |
-| `vllm/models/qwen3_5/nvidia/ops/__init__.py` | 未匹配到收录的 PR |
-| `vllm/models/qwen3_5/nvidia/ops/fused_allreduce_norm_quant.py` | [#67393](https://github.com/vllm-project/vllm/pull/67393), [#70028](https://github.com/vllm-project/vllm/pull/70028), [#72990](https://github.com/vllm-project/vllm/pull/72990) |
-| `vllm/models/qwen3_5/nvidia/ops/fused_norm_quant.py` | [#67393](https://github.com/vllm-project/vllm/pull/67393), [#70028](https://github.com/vllm-project/vllm/pull/70028), [#72990](https://github.com/vllm-project/vllm/pull/72990) |
+| `vllm/models/qwen3_5/nvidia/__init__.py` | [#51012](https://github.com/vllm-project/vllm/pull/51012) |
+| `vllm/models/qwen3_5/nvidia/model.py` | [#51012](https://github.com/vllm-project/vllm/pull/51012), [#64425](https://github.com/vllm-project/vllm/pull/64425), [#64509](https://github.com/vllm-project/vllm/pull/64509), [#64723](https://github.com/vllm-project/vllm/pull/64723), [#66289](https://github.com/vllm-project/vllm/pull/66289), [#66320](https://github.com/vllm-project/vllm/pull/66320), [#66866](https://github.com/vllm-project/vllm/pull/66866), [#67393](https://github.com/vllm-project/vllm/pull/67393), [#70028](https://github.com/vllm-project/vllm/pull/70028), [#70784](https://github.com/vllm-project/vllm/pull/70784), [#72990](https://github.com/vllm-project/vllm/pull/72990), [#73785](https://github.com/vllm-project/vllm/pull/73785), ... (15 total) |
+| `vllm/models/qwen3_5/nvidia/mtp.py` | [#51012](https://github.com/vllm-project/vllm/pull/51012), [#62111](https://github.com/vllm-project/vllm/pull/62111), [#67414](https://github.com/vllm-project/vllm/pull/67414), [#68286](https://github.com/vllm-project/vllm/pull/68286), [#74099](https://github.com/vllm-project/vllm/pull/74099) |
+| `vllm/models/qwen3_5/nvidia/ops/__init__.py` | [#51012](https://github.com/vllm-project/vllm/pull/51012) |
+| `vllm/models/qwen3_5/nvidia/ops/fused_allreduce_norm_quant.py` | [#64723](https://github.com/vllm-project/vllm/pull/64723), [#67393](https://github.com/vllm-project/vllm/pull/67393), [#70028](https://github.com/vllm-project/vllm/pull/70028), [#72990](https://github.com/vllm-project/vllm/pull/72990), [#76110](https://github.com/vllm-project/vllm/pull/76110), [#76590](https://github.com/vllm-project/vllm/pull/76590) |
+| `vllm/models/qwen3_5/nvidia/ops/fused_norm_quant.py` | [#64509](https://github.com/vllm-project/vllm/pull/64509), [#66289](https://github.com/vllm-project/vllm/pull/66289), [#67393](https://github.com/vllm-project/vllm/pull/67393), [#70028](https://github.com/vllm-project/vllm/pull/70028), [#72990](https://github.com/vllm-project/vllm/pull/72990), [#76110](https://github.com/vllm-project/vllm/pull/76110) |
 | `vllm/models/qwen3_5/xpu/__init__.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
-| `vllm/models/qwen3_5/xpu/model.py` | [#61644](https://github.com/vllm-project/vllm/pull/61644), [#64687](https://github.com/vllm-project/vllm/pull/64687), [#69314](https://github.com/vllm-project/vllm/pull/69314), [#70784](https://github.com/vllm-project/vllm/pull/70784) |
-| `vllm/models/qwen3_5/xpu/mtp.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687), [#72624](https://github.com/vllm-project/vllm/pull/72624) |
-| `vllm/models/qwen3_5/xpu/ops/__init__.py` | [#61644](https://github.com/vllm-project/vllm/pull/61644) |
-| `vllm/models/qwen3_5/xpu/ops/ag_gemm.py` | [#61644](https://github.com/vllm-project/vllm/pull/61644) |
-| `vllm/models/qwen3_5/xpu/ops/gemm_rs.py` | [#61644](https://github.com/vllm-project/vllm/pull/61644) |
+| `vllm/models/qwen3_5/xpu/model.py` | [#61644](https://github.com/vllm-project/vllm/pull/61644), [#64687](https://github.com/vllm-project/vllm/pull/64687), [#69314](https://github.com/vllm-project/vllm/pull/69314), [#70784](https://github.com/vllm-project/vllm/pull/70784), [#73785](https://github.com/vllm-project/vllm/pull/73785), [#75182](https://github.com/vllm-project/vllm/pull/75182) |
+| `vllm/models/qwen3_5/xpu/mtp.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687), [#68286](https://github.com/vllm-project/vllm/pull/68286), [#72624](https://github.com/vllm-project/vllm/pull/72624) |
 | `vllm/models/qwen3_5/xpu/specialized_decode/README.md` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
 | `vllm/models/qwen3_5/xpu/specialized_decode/__init__.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
 | `vllm/models/qwen3_5/xpu/specialized_decode/config.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
 | `vllm/models/qwen3_5/xpu/specialized_decode/hooks.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
-| ... | 4 more files omitted from table; all were used for git tracing. |
+| `vllm/models/qwen3_5/xpu/specialized_decode/model_state.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
+| `vllm/models/qwen3_5/xpu/specialized_decode/moe.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
+| `vllm/models/qwen3_5/xpu/specialized_decode/planning.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
+| `vllm/models/qwen3_5/xpu/specialized_decode/weights.py` | [#64687](https://github.com/vllm-project/vllm/pull/64687) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 14
-- 原文档显式引用补充 PR 数: 67
-- 当前文档总 PR 数: 81
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 77
+- 原文档显式引用补充 PR 数: 10
+- 当前文档总 PR 数: 87
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -180,6 +179,12 @@
 | 2026-12-09 | [#73071](https://github.com/vllm-project/vllm/pull/73071) | merged | [CI] Move the OmniEVIE tests into their own module so the ColQwen3.5 … | `tests/models/multimodal/pooling/test_colqwen3_5.py` |
 | 2026-12-10 | [#72990](https://github.com/vllm-project/vllm/pull/72990) | merged | [Perf][Qwen3.5] Fuse dynamic per-token INT8 input quant into Gemma add-RMSNorm | `tests/models/qwen3_5/test_gemma_add_rms_norm_quant.py`, `vllm/models/qwen3_5/nvidia/ops/fused_norm_quant.py`, `vllm/models/qwen3_5/nvidia/ops/fused_allreduce_norm_quant.py` |
 | 2026-12-11 | [#72624](https://github.com/vllm-project/vllm/pull/72624) | merged | [Bugfix][XPU] Fix draft step routing and local argmax for Qwen3.5 MTP | `vllm/models/qwen3_5/xpu/mtp.py` |
+| 2026-12-17 | [#74099](https://github.com/vllm-project/vllm/pull/74099) | merged | [Bugfix] Do not initialize CUDA when importing Qwen3.5 models | `vllm/models/qwen3_5/nvidia/model.py`, `vllm/models/qwen3_5/nvidia/mtp.py` |
+| 2026-12-17 | [#73785](https://github.com/vllm-project/vllm/pull/73785) | merged | [Bugfix][Model] Initialize marker embeddings for Qwen3.5 encoder-only pruning | `vllm/model_executor/models/qwen3_5.py`, `vllm/models/qwen3_5/amd/model.py`, `vllm/models/qwen3_5/nvidia/model.py` |
+| 2026-12-21 | [#76110](https://github.com/vllm-project/vllm/pull/76110) | merged | [Quantization][Humming] Support QuantizedActivation fusion for Humming linears and Qwen3.5 norms | `vllm/models/qwen3_5/nvidia/ops/fused_norm_quant.py`, `tests/models/qwen3_5/test_gemma_add_rms_norm_quant.py`, `tests/models/qwen3_5/test_fused_allreduce_norm_quant.py` |
+| 2026-12-22 | [#75182](https://github.com/vllm-project/vllm/pull/75182) | merged | [Bugfix][Model] Load Qwen3.5 pooling checkpoints saved by Transformers | `tests/models/test_qwen3_5.py`, `vllm/model_executor/models/qwen3_5.py`, `vllm/models/qwen3_5/amd/model.py` |
+| 2026-12-22 | [#76590](https://github.com/vllm-project/vllm/pull/76590) | merged | [Perf][Qwen3.5] Quantize MXFP8 inside FlashInfer's fused all-reduce norm | `vllm/models/qwen3_5/nvidia/ops/fused_allreduce_norm_quant.py`, `tests/models/qwen3_5/test_fused_allreduce_norm_quant.py` |
+| 2026-12-23 | [#68286](https://github.com/vllm-project/vllm/pull/68286) | merged | [Bugfix][Spec Decode] Fail when a Qwen3.5 MTP checkpoint has no mtp.* weights | `vllm/model_executor/models/qwen3_5_mtp.py`, `vllm/models/qwen3_5/amd/mtp.py`, `vllm/models/qwen3_5/nvidia/mtp.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -968,12 +973,9 @@ diff -- tests/evals/gsm8k/configs/Qwen3.5-397B-A17B-NVFP4-DEP2.yaml
 - 链接: https://github.com/vllm-project/vllm/pull/38650
 - 状态/时间: closed / 2026-04-02
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+25/-9，可读 patch 70 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `vllm/model_executor/models/qwen3_5_mtp.py` modified +25/-9 (34 lines); hunks: -15,6 +15,7; -43,6 +44,15; symbols: _get_qwen3_5_mtp_quant_config, __init__，涉及 `_get_qwen3_5_mtp_quant_config, __init__`。
-- 代码 diff 细节:
-  - `vllm/model_executor/models/qwen3_5_mtp.py` modified +25/-9 (34 lines); hunks: -15,6 +15,7; -43,6 +44,15; symbols: _get_qwen3_5_mtp_quant_config, __init__
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+25/-9，可读补丁 70 行。
+
+- `vllm/model_executor/models/qwen3_5_mtp.py` modified +25/-9 (34 lines); hunks: -15,6 +15,7; -43,6 +44,15; symbols: _get_qwen3_5_mtp_quant_config, __init__
 
 ```diff
 diff -- vllm/model_executor/models/qwen3_5_mtp.py
@@ -985,10 +987,6 @@ diff -- vllm/model_executor/models/qwen3_5_mtp.py
 +) -> QuantizationConfig | None:
 +    # Qwen3.5 NVFP4 checkpoints keep the entire MTP branch in bf16 weights.
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `vllm/model_executor/models/qwen3_5_mtp.py` modified +25/-9
-- 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/qwen3_5_mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #38664 - [CI][ROCm] Add Qwen3.5-35B-A3B-MXFP4 model eval into CI
 
@@ -2752,6 +2750,199 @@ diff -- vllm/models/qwen3_5/xpu/mtp.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/models/qwen3_5/xpu/mtp.py` modified +14/-2
 - 验证与风险: runtime 路径改动集中在 `vllm/models/qwen3_5/xpu/mtp.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #74099 - [Bugfix] Do not initialize CUDA when importing Qwen3.5 models
+
+- 链接: https://github.com/vllm-project/vllm/pull/74099
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/models/qwen3_5/nvidia/model.py`, `vllm/models/qwen3_5/nvidia/mtp.py`；关联提交 `9ccb0961074f`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+24/-9，可读补丁 90 行。
+
+- `vllm/models/qwen3_5/nvidia/model.py` modified +20/-6 (26 lines); hunks: -44,10 +44,6; -132,7 +128,6; symbols: forward_fused, __init__, forward
+- `vllm/models/qwen3_5/nvidia/mtp.py` modified +4/-3 (7 lines); hunks: -11,9 +11,6; -141,6 +138,10 @@ def forward(; symbols: forward
+
+```diff
+diff -- vllm/models/qwen3_5/nvidia/model.py
+@@ -44,10 +44,6 @@
+-from vllm.model_executor.layers.fused_allreduce_gemma_rms_norm import (
+-    flashinfer_trtllm_fused_allreduce_norm,
+-    fused_allreduce_gemma_rms_norm,
+-)
+@@ -132,7 +128,6 @@
+-from .ops.fused_allreduce_norm_quant import fused_allreduce_gemma_rms_norm_quant
+diff -- vllm/models/qwen3_5/nvidia/mtp.py
+@@ -11,9 +11,6 @@
+-from vllm.model_executor.layers.fused_allreduce_gemma_rms_norm import (
+-    fused_allreduce_gemma_rms_norm,
+-)
+@@ -141,6 +138,10 @@ def forward(
++            from vllm.model_executor.layers.fused_allreduce_gemma_rms_norm import (
++                fused_allreduce_gemma_rms_norm,
+```
+
+### PR #73785 - [Bugfix][Model] Initialize marker embeddings for Qwen3.5 encoder-only pruning
+
+- 链接: https://github.com/vllm-project/vllm/pull/73785
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/qwen3_5.py`, `vllm/models/qwen3_5/amd/model.py`, `vllm/models/qwen3_5/nvidia/model.py`, `vllm/models/qwen3_5/xpu/model.py`；关联提交 `33adfb3a5d32`
+- 自动提取（不是人工审计）: GitHub files API，7 个文件，+40/-8，可读补丁 153 行。
+
+- `vllm/model_executor/models/qwen3_5.py` modified +2/-0 (2 lines); hunks: -524,6 +524,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; -747,6 +748,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
+- `vllm/models/qwen3_5/amd/model.py` modified +2/-0 (2 lines); hunks: -778,6 +778,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; -984,6 +985,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
+- `vllm/models/qwen3_5/nvidia/model.py` modified +2/-0 (2 lines); hunks: -896,6 +896,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; -1102,6 +1103,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__
+- `vllm/models/qwen3_5/xpu/model.py` modified +2/-0 (2 lines); hunks: -749,6 +749,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; -952,6 +953,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__
+
+```diff
+diff -- vllm/model_executor/models/qwen3_5.py
+@@ -524,6 +524,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "model"):
++        self._init_marker_embed_tokens(vllm_config, prefix, use_quant_config=False)
+@@ -747,6 +748,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "model"):
++        self._init_marker_embed_tokens(vllm_config, prefix, use_quant_config=False)
+diff -- vllm/models/qwen3_5/amd/model.py
+@@ -778,6 +778,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "model"):
++        self._init_marker_embed_tokens(vllm_config, prefix, use_quant_config=False)
+@@ -984,6 +985,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "model"):
++        self._init_marker_embed_tokens(vllm_config, prefix, use_quant_config=False)
+diff -- vllm/models/qwen3_5/nvidia/model.py
+@@ -896,6 +896,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "model"):
++        self._init_marker_embed_tokens(vllm_config, prefix, use_quant_config=False)
+@@ -1102,6 +1103,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "model"):
++        self._init_marker_embed_tokens(vllm_config, prefix, use_quant_config=False)
+diff -- vllm/models/qwen3_5/xpu/model.py
+@@ -749,6 +749,7 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "model"):
++        self._init_marker_embed_tokens(vllm_config, prefix, use_quant_config=False)
+```
+
+### PR #76110 - [Quantization][Humming] Support QuantizedActivation fusion for Humming linears and Qwen3.5 norms
+
+- 链接: https://github.com/vllm-project/vllm/pull/76110
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/qwen3_5/test_fused_allreduce_norm_quant.py`, `tests/models/qwen3_5/test_gemma_add_rms_norm_quant.py`, `vllm/models/qwen3_5/nvidia/model.py`, `vllm/models/qwen3_5/nvidia/ops/fused_allreduce_norm_quant.py`, `vllm/models/qwen3_5/nvidia/ops/fused_norm_quant.py`；关联提交 `10977f19be58`
+- 自动提取（不是人工审计）: GitHub files API，16 个文件，+705/-180，可读补丁 1612 行。
+
+- `vllm/models/qwen3_5/nvidia/ops/fused_norm_quant.py` modified +96/-43 (139 lines); hunks: -5,9 +5,10; -18,10 +19,12; symbols: _cvt_e2m1x2, _swizzled_128x4_off, _gemma_add_rms_norm_quant_kernel
+- `tests/models/qwen3_5/test_gemma_add_rms_norm_quant.py` modified +64/-24 (88 lines); hunks: -1,20 +1,22; -56,25 +58,43 @@ def _swizzled_sf_rows(sf: torch.Tensor, m: int, h: int) -> t...; symbols: _swizzled_sf_rows, test_gemma_add_rms_norm_quant_matches_chain
+- `tests/models/qwen3_5/test_fused_allreduce_norm_quant.py` modified +65/-19 (84 lines); hunks: -1,8 +1,8; -19,7 +19,7; symbols: _worker, make_linear
+- `vllm/models/qwen3_5/nvidia/ops/fused_allreduce_norm_quant.py` modified +37/-22 (59 lines); hunks: -3,12 +3,9; -30,11 +27,17; symbols: fused_allreduce_gemma_rms_norm_quant
+- `vllm/models/qwen3_5/nvidia/model.py` modified +32/-26 (58 lines); hunks: -48,6 +48,7; -65,10 +66,10; symbols: _norm_quant_key, _norm_quant_spec, _fused_gdn_gated_rms_norm_quant, forward_fused
+
+```diff
+diff -- vllm/models/qwen3_5/nvidia/ops/fused_norm_quant.py
+@@ -5,9 +5,10 @@
+-(`scaled_int8_quant`), or NVFP4 (`scaled_fp4_quant`) kernel. The quantized
+-values are computed from the bf16-rounded normed activation with the same
+-scale arithmetic as those kernels, so codes match the unfused chain.
++(`scaled_int8_quant`), NVFP4 (`scaled_fp4_quant`), or MXFP8
++(`mxfp8_e4m3_quantize`) kernel. The quantized values are computed from the
++bf16-rounded normed activation with the same scale arithmetic as those kernels,
+diff -- tests/models/qwen3_5/test_gemma_add_rms_norm_quant.py
+@@ -1,20 +1,22 @@
+-(flashinfer gemma norm, then static or per-token scaled_fp8_quant /
+-scaled_int8_quant / scaled_fp4_quant), plus the unquantized `gemma_add_rms_norm`
+-(pre-SM80 fallback) vs a naive fp32 reference."""
++(flashinfer gemma norm, then static/per-token/group FP8, INT8, NVFP4, or MXFP8
++quantization), plus the unquantized `gemma_add_rms_norm` (pre-SM80 fallback)
++vs a naive fp32 reference."""
+diff -- tests/models/qwen3_5/test_fused_allreduce_norm_quant.py
+@@ -1,8 +1,8 @@
+```
+
+### PR #75182 - [Bugfix][Model] Load Qwen3.5 pooling checkpoints saved by Transformers
+
+- 链接: https://github.com/vllm-project/vllm/pull/75182
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/test_qwen3_5.py`, `vllm/model_executor/models/qwen3_5.py`, `vllm/models/qwen3_5/amd/model.py`, `vllm/models/qwen3_5/nvidia/model.py`, `vllm/models/qwen3_5/xpu/model.py`；关联提交 `ef8e00a5e060`
+- 自动提取（不是人工审计）: GitHub files API，9 个文件，+78/-4，可读补丁 160 行。
+
+- `tests/models/test_qwen3_5.py` modified +28/-0 (28 lines); hunks: -73,3 +73,31 @@ def test_clef_flash_uses_checkpoint_ssm_dtype(tmp_path):; symbols: test_clef_flash_uses_checkpoint_ssm_dtype, test_qwen3_5_text_only_mapper_accepts_vl_checkpoint
+- `vllm/model_executor/models/qwen3_5.py` modified +9/-1 (10 lines); hunks: -327,8 +327,16 @@ class Qwen3_5ForCausalLMBase(; symbols: Qwen3_5ForCausalLMBase, __init__
+- `vllm/models/qwen3_5/amd/model.py` modified +9/-1 (10 lines); hunks: -578,8 +578,16 @@ class Qwen3_5ForCausalLMBase(; symbols: Qwen3_5ForCausalLMBase, __init__
+- `vllm/models/qwen3_5/nvidia/model.py` modified +9/-1 (10 lines); hunks: -696,8 +696,16 @@ class Qwen3_5ForCausalLMBase(; symbols: Qwen3_5ForCausalLMBase, __init__
+- `vllm/models/qwen3_5/xpu/model.py` modified +9/-1 (10 lines); hunks: -545,8 +545,16 @@ def get_model_state_cls(self) -> type:; symbols: get_model_state_cls, __init__
+
+```diff
+diff -- tests/models/test_qwen3_5.py
+@@ -73,3 +73,31 @@ def test_clef_flash_uses_checkpoint_ssm_dtype(tmp_path):
++@pytest.mark.parametrize(
++    "module",
++    [
++        "vllm.model_executor.models.qwen3_5",
++        "vllm.models.qwen3_5.nvidia.model",
++        "vllm.models.qwen3_5.xpu.model",
+diff -- vllm/model_executor/models/qwen3_5.py
+@@ -327,8 +327,16 @@ class Qwen3_5ForCausalLMBase(
++    # Pooling checkpoints saved from the VL classes also carry the vision tower,
++    # and the bare `Qwen3_5Model` layout has no leading `model.`.
+-        orig_to_new_prefix={"model.language_model.": "model.", "mtp.": None},
++        orig_to_new_prefix={
++            "model.language_model.": "model.",
++            "model.visual.": None,
+diff -- vllm/models/qwen3_5/amd/model.py
+@@ -578,8 +578,16 @@ class Qwen3_5ForCausalLMBase(
+```
+
+### PR #76590 - [Perf][Qwen3.5] Quantize MXFP8 inside FlashInfer's fused all-reduce norm
+
+- 链接: https://github.com/vllm-project/vllm/pull/76590
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/qwen3_5/test_fused_allreduce_norm_quant.py`, `vllm/models/qwen3_5/nvidia/ops/fused_allreduce_norm_quant.py`；关联提交 `0eca8df08165`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+20/-13，可读补丁 69 行。
+
+- `vllm/models/qwen3_5/nvidia/ops/fused_allreduce_norm_quant.py` modified +14/-11 (25 lines); hunks: -2,10 +2,9; -27,9 +26,6; symbols: fused_allreduce_gemma_rms_norm_quant
+- `tests/models/qwen3_5/test_fused_allreduce_norm_quant.py` modified +6/-2 (8 lines); hunks: -182,9 +182,13 @@ def run_one(case, allreduce, num_tokens):; symbols: run_one
+
+```diff
+diff -- vllm/models/qwen3_5/nvidia/ops/fused_allreduce_norm_quant.py
+@@ -2,10 +2,9 @@
+-Calls FlashInfer's `kARResidualRMSNormOut{FP8,FP4}Quant` patterns directly
+-(no torch.compile custom op) for static FP8 and NVFP4; dynamic FP8/INT8 and
+-MXFP8 have no fused FlashInfer AR+quant pattern and run FlashInfer AR+norm
+-followed by the standalone quantizer.
++Calls FlashInfer's `kARResidualRMSNormOut{FP8,FP4,MXFP8}Quant` patterns directly
++(no torch.compile custom op) for static FP8, NVFP4 and MXFP8; dynamic FP8/INT8
+diff -- tests/models/qwen3_5/test_fused_allreduce_norm_quant.py
+@@ -182,9 +182,13 @@ def run_one(case, allreduce, num_tokens):
+-            assert torch.equal(qa.scale, ref_sf)
++            # Swizzled padding rows, which FlashInfer's AR kernel does not write.
++            padding = ref_sf == 0
++            assert torch.equal(qa.scale.masked_fill(padding, 0), ref_sf)
+-            if not allreduce and not swizzled:
++            if swizzled or not allreduce:
+```
+
+### PR #68286 - [Bugfix][Spec Decode] Fail when a Qwen3.5 MTP checkpoint has no mtp.* weights
+
+- 链接: https://github.com/vllm-project/vllm/pull/68286
+- 状态/时间: merged / 2026-12-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/v1/e2e/spec_decode/mtp/qwen3_5/test_mtp.py`, `vllm/model_executor/models/qwen3_5_mtp.py`, `vllm/models/qwen3_5/amd/mtp.py`, `vllm/models/qwen3_5/nvidia/mtp.py`, `vllm/models/qwen3_5/xpu/mtp.py`；关联提交 `62c3bfea93fb`
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+95/-4，可读补丁 206 行。
+
+- `vllm/model_executor/models/qwen3_5_mtp.py` modified +13/-1 (14 lines); hunks: -17,6 +17,7; -292,18 +293,29 @@ def is_unused_checkpoint_weight(self, name: str) -> bool:; symbols: is_unused_checkpoint_weight, load_weights, remap_weight_names, Qwen3_5MoeMTP
+- `vllm/models/qwen3_5/amd/mtp.py` modified +13/-1 (14 lines); hunks: -21,6 +21,7; -302,18 +303,29 @@ def is_unused_checkpoint_weight(self, name: str) -> bool:; symbols: is_unused_checkpoint_weight, load_weights, remap_weight_names, Qwen3_5MoeMTP
+- `vllm/models/qwen3_5/nvidia/mtp.py` modified +13/-1 (14 lines); hunks: -17,6 +17,7; -259,18 +260,29 @@ def is_unused_checkpoint_weight(self, name: str) -> bool:; symbols: is_unused_checkpoint_weight, load_weights, remap_weight_names, Qwen3_5MoeMTP
+- `vllm/models/qwen3_5/xpu/mtp.py` modified +13/-1 (14 lines); hunks: -18,6 +18,7; -296,18 +297,29 @@ def is_unused_checkpoint_weight(self, name: str) -> bool:; symbols: is_unused_checkpoint_weight, load_weights, remap_weight_names, Qwen3_5MoeMTP
+- `tests/v1/e2e/spec_decode/mtp/qwen3_5/test_mtp.py` modified +43/-0 (43 lines); hunks: -133,6 +133,49 @@ def test_mtp_draft_steps_use_their_own_module(; symbols: test_mtp_draft_steps_use_their_own_module, _drop_mtp_weights, test_mtp_without_mtp_weights_fails_to_load, test_multi_module_mtp_reused_slot_has_only_current_request_inputs
+
+```diff
+diff -- vllm/model_executor/models/qwen3_5_mtp.py
+@@ -17,6 +17,7 @@
++from vllm.model_executor.model_loader.reload import weight_update_active
+@@ -292,18 +293,29 @@ def is_unused_checkpoint_weight(self, name: str) -> bool:
++        num_mtp_weights = 0
++            nonlocal num_mtp_weights
++                    num_mtp_weights += 1
+-        return loader.load_weights(remap_weight_names(weights))
+diff -- vllm/models/qwen3_5/amd/mtp.py
+@@ -21,6 +21,7 @@
++from vllm.model_executor.model_loader.reload import weight_update_active
+@@ -302,18 +303,29 @@ def is_unused_checkpoint_weight(self, name: str) -> bool:
++        num_mtp_weights = 0
++            nonlocal num_mtp_weights
++                    num_mtp_weights += 1
+-        return loader.load_weights(remap_weight_names(weights))
+diff -- vllm/models/qwen3_5/nvidia/mtp.py
+@@ -17,6 +17,7 @@
+```
 
 ## 补漏结论
 

@@ -4,16 +4,13 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `python/tokenspeed/runtime/configs/qwen3_moe_config.py` | [#181](https://github.com/lightseekorg/tokenspeed/pull/181) |
 | `python/tokenspeed/runtime/models/qwen3.py` | [#80](https://github.com/lightseekorg/tokenspeed/pull/80), [#81](https://github.com/lightseekorg/tokenspeed/pull/81), [#1281](https://github.com/lightseekorg/tokenspeed/pull/1281), [#3131](https://github.com/lightseekorg/tokenspeed/pull/3131), [#3175](https://github.com/lightseekorg/tokenspeed/pull/3175), [#3192](https://github.com/lightseekorg/tokenspeed/pull/3192) |
-| `python/tokenspeed/runtime/models/qwen3_moe.py` | [#181](https://github.com/lightseekorg/tokenspeed/pull/181), [#1713](https://github.com/lightseekorg/tokenspeed/pull/1713), [#3131](https://github.com/lightseekorg/tokenspeed/pull/3131), [#3192](https://github.com/lightseekorg/tokenspeed/pull/3192) |
-| `test/runtime/models/test_qwen3_moe_models.py` | [#181](https://github.com/lightseekorg/tokenspeed/pull/181), [#3192](https://github.com/lightseekorg/tokenspeed/pull/3192) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c)（2026-12-12）
-- git 追溯 PR 数: 8
-- 原文档显式引用补充 PR 数: 0
+- Git 时间线核对至 [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc)（2026-12-26）
+- git 追溯 PR 数: 6
+- 原文档显式引用补充 PR 数: 2
 - 当前文档总 PR 数: 8
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

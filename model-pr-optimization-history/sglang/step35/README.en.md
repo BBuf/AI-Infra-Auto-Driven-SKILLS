@@ -5,17 +5,17 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `python/sglang/srt/configs/step3p5.py` | [#18084](https://github.com/sgl-project/sglang/pull/18084) |
-| `python/sglang/srt/models/step3p5.py` | [#18084](https://github.com/sgl-project/sglang/pull/18084), [#22076](https://github.com/sgl-project/sglang/pull/22076), [#22773](https://github.com/sgl-project/sglang/pull/22773), [#41082](https://github.com/sgl-project/sglang/pull/41082), [#41198](https://github.com/sgl-project/sglang/pull/41198), [#41437](https://github.com/sgl-project/sglang/pull/41437), [#41754](https://github.com/sgl-project/sglang/pull/41754), [#42302](https://github.com/sgl-project/sglang/pull/42302) |
+| `python/sglang/srt/models/step3p5.py` | [#18084](https://github.com/sgl-project/sglang/pull/18084), [#22076](https://github.com/sgl-project/sglang/pull/22076), [#22773](https://github.com/sgl-project/sglang/pull/22773), [#41082](https://github.com/sgl-project/sglang/pull/41082), [#41198](https://github.com/sgl-project/sglang/pull/41198), [#41437](https://github.com/sgl-project/sglang/pull/41437), [#41754](https://github.com/sgl-project/sglang/pull/41754), [#42302](https://github.com/sgl-project/sglang/pull/42302), [#56379](https://github.com/sgl-project/sglang/pull/56379) |
 | `python/sglang/srt/models/step3p5_mtp.py` | [#18084](https://github.com/sgl-project/sglang/pull/18084) |
 | `rust/sglang-processor/src/render/models/step3p5.rs` | [#49392](https://github.com/sgl-project/sglang/pull/49392) |
 | `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json` | [#49392](https://github.com/sgl-project/sglang/pull/49392) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 9
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 10
 - Extra PRs preserved from existing docs: 12
-- Total PRs in this document: 21
+- Total PRs in this document: 22
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -44,6 +44,7 @@
 | 2026-09-30 | [#41754](https://github.com/sgl-project/sglang/pull/41754) | merged | [Fix] Step-3.5: build the shared expert without TP under all-to-all MoE backends | `python/sglang/srt/models/step3p5.py` |
 | 2026-10-03 | [#42302](https://github.com/sgl-project/sglang/pull/42302) | merged | [Fix] Step-3.5 DeepEP routed scaling and Sarvam shared expert under dense TP1 | `python/sglang/srt/models/step3p5.py` |
 | 2026-11-10 | [#49392](https://github.com/sgl-project/sglang/pull/49392) | merged | [Feat] sgl-router: Render StepFun (Step-3.5-Flash, Step-3.7-Flash, Step-5-Preview) through sglang-processor | `rust/sglang-processor/src/render/models/step3p5.rs`, `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json` |
+| 2026-12-21 | [#56379](https://github.com/sgl-project/sglang/pull/56379) | merged | [Feat] [CPU] Enable: Step-3.5-Flash and Step-3.7-Flash on xeon | `python/sglang/srt/models/step3p5.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -746,6 +747,21 @@ No textual patch was returned by GitHub for the selected changed files.
   - runtime: `rust/sglang-processor/src/render/models/step3p5.rs` added +459/-0
   - tests: `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json` added +268/-0
 - Risk and verification: The selected diff files include tests in `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #56379 - [Feat] [CPU] Enable: Step-3.5-Flash and Step-3.7-Flash on xeon
+
+- Link: https://github.com/sgl-project/sglang/pull/56379
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/step3p5.py`; associated commits `a231680c8060`
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +9/-1, 45 patch lines available.
+
+- `python/sglang/srt/models/step3p5.py` modified +1/-0 (1 lines); hunks: -170,6 +170,7 @@ def __init__(; symbols: __init__
+
+```diff
+diff -- python/sglang/srt/models/step3p5.py
+@@ -170,6 +170,7 @@ def __init__(
++            params_dtype=torch.float32 if self.need_fp32_gate else None,
+```
 
 ## Gap-Closure Notes
 

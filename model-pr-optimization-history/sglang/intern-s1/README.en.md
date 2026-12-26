@@ -5,7 +5,7 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `docs/cookbook/autoregressive/InternLM/Intern-S1.mdx` | no retained PR matched this path |
-| `docs/src/snippets/autoregressive/intern-s1-deployment.jsx` | no retained PR matched this path |
+| `docs/src/snippets/configs/internlm/intern-s1.jsx` | no retained PR matched this path |
 | `python/sglang/srt/function_call/internlm_detector.py` | [#14866](https://github.com/sgl-project/sglang/pull/14866) |
 | `python/sglang/srt/models/interns1.py` | [#8350](https://github.com/sgl-project/sglang/pull/8350), [#9299](https://github.com/sgl-project/sglang/pull/9299), [#12367](https://github.com/sgl-project/sglang/pull/12367), [#28629](https://github.com/sgl-project/sglang/pull/28629) |
 | `python/sglang/srt/models/interns1pro.py` | [#18145](https://github.com/sgl-project/sglang/pull/18145) |
@@ -14,7 +14,7 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
 - Git-traced PRs: 6
 - Extra PRs preserved from existing docs: 7
 - Total PRs in this document: 13

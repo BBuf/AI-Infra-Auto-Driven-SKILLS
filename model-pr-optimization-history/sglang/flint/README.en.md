@@ -4,7 +4,7 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Recursive/Flint.mdx` | [#45625](https://github.com/sgl-project/sglang/pull/45625), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
+| `docs/cookbook/autoregressive/Recursive/Flint.mdx` | [#45625](https://github.com/sgl-project/sglang/pull/45625), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57938](https://github.com/sgl-project/sglang/pull/57938) |
 | `docs/src/snippets/configs/RecursiveSI/flint.jsx` | [#45625](https://github.com/sgl-project/sglang/pull/45625) |
 | `python/sglang/cli/_commands/RecursiveSI--flint.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/srt/arg_groups/model_overrides/flint.py` | [#45624](https://github.com/sgl-project/sglang/pull/45624) |
@@ -13,10 +13,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 7
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 8
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 7
+- Total PRs in this document: 8
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -31,6 +31,7 @@
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/Recursive/Flint.mdx` |
 | 2026-12-07 | [#55842](https://github.com/sgl-project/sglang/pull/55842) | merged | [Refactor] layers: Move shared helpers out of model modules to their owners | `python/sglang/srt/models/flint.py` |
 | 2026-12-07 | [#55863](https://github.com/sgl-project/sglang/pull/55863) | merged | [Refactor] attention: Let RadixAttention apply RoPE and decide the fused KV store | `python/sglang/srt/models/flint.py` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/Recursive/Flint.mdx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -214,6 +215,22 @@ diff -- python/sglang/srt/models/flint.py
 Flint and other attention callers can delegate rotary embedding and the decision to write K/V during RoPE to RadixAttention. The layer keeps an explicit opt-out and output-dtype choice for callers whose cache layout does not allow the fused path. Compare cached K/V and subsequent decode results for fused and separate stores.
 
 `allow_fused_kv_store: bool = True,` · [Changed source: `python/sglang/srt/layers/radix_attention.py`](https://github.com/sgl-project/sglang/blob/9c0721f5391b96f5ae4849c8d71902eeac58f257/python/sglang/srt/layers/radix_attention.py) · [Full patch, 794 lines, 15 files, +164/−222](https://github.com/sgl-project/sglang/pull/55863/files)
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- Link: https://github.com/sgl-project/sglang/pull/57938
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Recursive/Flint.mdx`; associated commits `3babbdb3af84`
+- Generated inventory (not a manual audit): GitHub files API, 198 files, +956/-577, 3352 patch lines available.
+
+- `docs/cookbook/autoregressive/Recursive/Flint.mdx` modified +3/-0 (3 lines); hunks: -3,8 +3,11 @@ title: Flint
+
+```diff
+diff -- docs/cookbook/autoregressive/Recursive/Flint.mdx
+@@ -3,8 +3,11 @@ title: Flint
++capabilities: [moe, reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=moe">MoE</a><a href="/cookbook/browse/by-m
+```
 
 ## Gap-Closure Notes
 

@@ -4,15 +4,15 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/AnswerAI/ModernBERT.mdx` | [#11256](https://github.com/sgl-project/sglang/pull/11256) |
+| `docs/cookbook/autoregressive/AnswerAI/ModernBERT.mdx` | [#11256](https://github.com/sgl-project/sglang/pull/11256), [#54831](https://github.com/sgl-project/sglang/pull/54831), [#57938](https://github.com/sgl-project/sglang/pull/57938) |
 | `python/sglang/srt/models/modernbert.py` | [#11256](https://github.com/sgl-project/sglang/pull/11256), [#55506](https://github.com/sgl-project/sglang/pull/55506) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 2
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 4
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 2
+- Total PRs in this document: 4
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -22,6 +22,8 @@
 | --- | --- | --- | --- | --- |
 | 2026-12-04 | [#11256](https://github.com/sgl-project/sglang/pull/11256) | merged | [Feat] model: Support ModernBERT embeddings | `python/sglang/srt/models/modernbert.py`, `docs/cookbook/autoregressive/AnswerAI/ModernBERT.mdx` |
 | 2026-12-06 | [#55506](https://github.com/sgl-project/sglang/pull/55506) | merged | [Fix] models: Import add_prefix from its new module in ModernBERT | `python/sglang/srt/models/modernbert.py` |
+| 2026-12-13 | [#54831](https://github.com/sgl-project/sglang/pull/54831) | merged | [Doc] cookbook: Reorganize sidebar and add interactive model directory | `docs/cookbook/autoregressive/AnswerAI/ModernBERT.mdx` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/AnswerAI/ModernBERT.mdx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -84,6 +86,36 @@ diff -- python/sglang/srt/models/modernbert.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/modernbert.py` modified +1/-1
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/modernbert.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #54831 - [Doc] cookbook: Reorganize sidebar and add interactive model directory
+
+- Link: https://github.com/sgl-project/sglang/pull/54831
+- Status/date: merged / 2026-12-13
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/AnswerAI/ModernBERT.mdx`; associated commits `4629df29925d`
+- Generated inventory (not a manual audit): GitHub files API, 128 files, +1671/-381, 2898 patch lines available.
+
+- `docs/cookbook/autoregressive/AnswerAI/ModernBERT.mdx` modified +1/-0 (1 lines); hunks: -3,6 +3,7 @@ title: ModernBERT-base
+
+```diff
+diff -- docs/cookbook/autoregressive/AnswerAI/ModernBERT.mdx
+@@ -3,6 +3,7 @@ title: ModernBERT-base
++use_cases: [embeddings]
+```
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- Link: https://github.com/sgl-project/sglang/pull/57938
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/AnswerAI/ModernBERT.mdx`; associated commits `3babbdb3af84`
+- Generated inventory (not a manual audit): GitHub files API, 198 files, +956/-577, 3352 patch lines available.
+
+- `docs/cookbook/autoregressive/AnswerAI/ModernBERT.mdx` modified +2/-0 (2 lines); hunks: -6,6 +6,8 @@ modalities: [text]
+
+```diff
+diff -- docs/cookbook/autoregressive/AnswerAI/ModernBERT.mdx
+@@ -6,6 +6,8 @@ modalities: [text]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=embeddings">Embeddings</a></div>
+```
 
 ## Gap-Closure Notes
 

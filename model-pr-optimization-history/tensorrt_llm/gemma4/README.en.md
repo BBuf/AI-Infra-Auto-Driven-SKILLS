@@ -7,26 +7,28 @@
 | `tensorrt_llm/_torch/configs/gemma4.py` | [#15833](https://github.com/NVIDIA/TensorRT-LLM/pull/15833) |
 | `tensorrt_llm/_torch/models/checkpoints/hf/gemma4_weight_mapper.py` | [#12932](https://github.com/NVIDIA/TensorRT-LLM/pull/12932), [#15768](https://github.com/NVIDIA/TensorRT-LLM/pull/15768), [#15833](https://github.com/NVIDIA/TensorRT-LLM/pull/15833), [#16108](https://github.com/NVIDIA/TensorRT-LLM/pull/16108), [#16797](https://github.com/NVIDIA/TensorRT-LLM/pull/16797) |
 | `tensorrt_llm/_torch/models/modeling_gemma4.py` | [#12932](https://github.com/NVIDIA/TensorRT-LLM/pull/12932), [#14134](https://github.com/NVIDIA/TensorRT-LLM/pull/14134), [#15768](https://github.com/NVIDIA/TensorRT-LLM/pull/15768), [#15833](https://github.com/NVIDIA/TensorRT-LLM/pull/15833), [#15848](https://github.com/NVIDIA/TensorRT-LLM/pull/15848), [#16074](https://github.com/NVIDIA/TensorRT-LLM/pull/16074), [#17396](https://github.com/NVIDIA/TensorRT-LLM/pull/17396), [#17557](https://github.com/NVIDIA/TensorRT-LLM/pull/17557), [#17837](https://github.com/NVIDIA/TensorRT-LLM/pull/17837), [#18002](https://github.com/NVIDIA/TensorRT-LLM/pull/18002), [#18547](https://github.com/NVIDIA/TensorRT-LLM/pull/18547), [#18912](https://github.com/NVIDIA/TensorRT-LLM/pull/18912), ... (13 total) |
-| `tensorrt_llm/_torch/models/modeling_gemma4_audio.py` | [#14300](https://github.com/NVIDIA/TensorRT-LLM/pull/14300) |
+| `tensorrt_llm/_torch/models/modeling_gemma4_audio.py` | [#14300](https://github.com/NVIDIA/TensorRT-LLM/pull/14300), [#24600](https://github.com/NVIDIA/TensorRT-LLM/pull/24600) |
 | `tensorrt_llm/_torch/models/modeling_gemma4_unified.py` | [#15768](https://github.com/NVIDIA/TensorRT-LLM/pull/15768), [#15833](https://github.com/NVIDIA/TensorRT-LLM/pull/15833), [#16662](https://github.com/NVIDIA/TensorRT-LLM/pull/16662), [#18547](https://github.com/NVIDIA/TensorRT-LLM/pull/18547), [#20663](https://github.com/NVIDIA/TensorRT-LLM/pull/20663) |
-| `tensorrt_llm/_torch/models/modeling_gemma4_vision.py` | [#14300](https://github.com/NVIDIA/TensorRT-LLM/pull/14300), [#15566](https://github.com/NVIDIA/TensorRT-LLM/pull/15566), [#16509](https://github.com/NVIDIA/TensorRT-LLM/pull/16509), [#19571](https://github.com/NVIDIA/TensorRT-LLM/pull/19571) |
+| `tensorrt_llm/_torch/models/modeling_gemma4_vision.py` | [#14300](https://github.com/NVIDIA/TensorRT-LLM/pull/14300), [#15566](https://github.com/NVIDIA/TensorRT-LLM/pull/15566), [#16509](https://github.com/NVIDIA/TensorRT-LLM/pull/16509), [#19571](https://github.com/NVIDIA/TensorRT-LLM/pull/19571), [#24600](https://github.com/NVIDIA/TensorRT-LLM/pull/24600) |
 | `tensorrt_llm/_torch/models/modeling_gemma4mm.py` | [#12932](https://github.com/NVIDIA/TensorRT-LLM/pull/12932), [#14134](https://github.com/NVIDIA/TensorRT-LLM/pull/14134), [#14300](https://github.com/NVIDIA/TensorRT-LLM/pull/14300), [#15566](https://github.com/NVIDIA/TensorRT-LLM/pull/15566), [#15833](https://github.com/NVIDIA/TensorRT-LLM/pull/15833), [#15848](https://github.com/NVIDIA/TensorRT-LLM/pull/15848), [#16662](https://github.com/NVIDIA/TensorRT-LLM/pull/16662), [#17231](https://github.com/NVIDIA/TensorRT-LLM/pull/17231), [#17396](https://github.com/NVIDIA/TensorRT-LLM/pull/17396), [#17837](https://github.com/NVIDIA/TensorRT-LLM/pull/17837), [#18274](https://github.com/NVIDIA/TensorRT-LLM/pull/18274), [#18547](https://github.com/NVIDIA/TensorRT-LLM/pull/18547), ... (14 total) |
 | `tensorrt_llm/_torch/modules/gemma4/__init__.py` | [#16074](https://github.com/NVIDIA/TensorRT-LLM/pull/16074) |
 | `tensorrt_llm/_torch/modules/gemma4/clustered_logits.py` | [#22497](https://github.com/NVIDIA/TensorRT-LLM/pull/22497) |
 | `tensorrt_llm/_torch/modules/gemma4/fused_qkv.py` | [#16074](https://github.com/NVIDIA/TensorRT-LLM/pull/16074), [#22497](https://github.com/NVIDIA/TensorRT-LLM/pull/22497) |
+| `tensorrt_llm/llmapi/reasoning/gemma4.py` | no retained PR matched this path |
+| `tensorrt_llm/serve/parsers/tool/gemma4_parser.py` | no retained PR matched this path |
 | `tensorrt_llm/serve/tool_parser/gemma4_parser.py` | [#12932](https://github.com/NVIDIA/TensorRT-LLM/pull/12932), [#13248](https://github.com/NVIDIA/TensorRT-LLM/pull/13248) |
 | `tests/scripts/perf-sanity/aggregated/gemma4_26b_a4b_nvfp4_blackwell.yaml` | no retained PR matched this path |
 | `tests/scripts/perf/disaggregated/gemma4_26b_a4b_nvfp4_blackwell.yaml` | no retained PR matched this path |
-| `tests/unittest/_torch/modeling/test_gemma4_e2e_dummy.py` | [#12932](https://github.com/NVIDIA/TensorRT-LLM/pull/12932), [#16099](https://github.com/NVIDIA/TensorRT-LLM/pull/16099), [#21993](https://github.com/NVIDIA/TensorRT-LLM/pull/21993) |
-| `tests/unittest/_torch/modeling/test_gemma4_multimodal.py` | [#12932](https://github.com/NVIDIA/TensorRT-LLM/pull/12932), [#14300](https://github.com/NVIDIA/TensorRT-LLM/pull/14300), [#15848](https://github.com/NVIDIA/TensorRT-LLM/pull/15848), [#16662](https://github.com/NVIDIA/TensorRT-LLM/pull/16662), [#17231](https://github.com/NVIDIA/TensorRT-LLM/pull/17231), [#18274](https://github.com/NVIDIA/TensorRT-LLM/pull/18274), [#18912](https://github.com/NVIDIA/TensorRT-LLM/pull/18912), [#20663](https://github.com/NVIDIA/TensorRT-LLM/pull/20663) |
+| `tests/unittest/_torch/modeling/test_gemma4_e2e_dummy.py` | [#12932](https://github.com/NVIDIA/TensorRT-LLM/pull/12932), [#16099](https://github.com/NVIDIA/TensorRT-LLM/pull/16099), [#21993](https://github.com/NVIDIA/TensorRT-LLM/pull/21993), [#24153](https://github.com/NVIDIA/TensorRT-LLM/pull/24153) |
+| `tests/unittest/_torch/modeling/test_gemma4_multimodal.py` | [#12932](https://github.com/NVIDIA/TensorRT-LLM/pull/12932), [#14300](https://github.com/NVIDIA/TensorRT-LLM/pull/14300), [#15848](https://github.com/NVIDIA/TensorRT-LLM/pull/15848), [#16662](https://github.com/NVIDIA/TensorRT-LLM/pull/16662), [#17231](https://github.com/NVIDIA/TensorRT-LLM/pull/17231), [#18274](https://github.com/NVIDIA/TensorRT-LLM/pull/18274), [#18912](https://github.com/NVIDIA/TensorRT-LLM/pull/18912), [#20663](https://github.com/NVIDIA/TensorRT-LLM/pull/20663), [#24600](https://github.com/NVIDIA/TensorRT-LLM/pull/24600) |
 | `tests/unittest/_torch/modules/test_gemma4_fused_qkv_prep.py` | [#16074](https://github.com/NVIDIA/TensorRT-LLM/pull/16074) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
-- Git-traced PRs: 26
+- Git timeline checked through [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f) on 2026-12-26
+- Git-traced PRs: 28
 - Extra PRs preserved from existing docs: 3
-- Total PRs in this document: 29
+- Total PRs in this document: 31
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -63,6 +65,8 @@
 | 2026-11-07 | [#18912](https://github.com/NVIDIA/TensorRT-LLM/pull/18912) | merged | [None][feat] Add Gemma4 variable-window attention | `tensorrt_llm/_torch/models/modeling_gemma4.py`, `tests/unittest/_torch/modeling/test_gemma4_multimodal.py`, `tensorrt_llm/_torch/models/modeling_gemma4mm.py` |
 | 2026-11-11 | [#21993](https://github.com/NVIDIA/TensorRT-LLM/pull/21993) | merged | [https://nvbugs/6607482][fix] Skip the KV host tier in the Gemma4 dummy E2E tests | `tests/unittest/_torch/modeling/test_gemma4_e2e_dummy.py` |
 | 2026-11-20 | [#22497](https://github.com/NVIDIA/TensorRT-LLM/pull/22497) | merged | [None][perf] Gemma4 decode fusions: norm/RoPE, FP8 input quantization, PLE tail and assistant head | `tensorrt_llm/_torch/models/modeling_gemma4.py`, `tests/unittest/_torch/modeling/test_gemma4_fused_ops.py`, `tensorrt_llm/_torch/modules/gemma4/clustered_logits.py` |
+| 2026-12-18 | [#24153](https://github.com/NVIDIA/TensorRT-LLM/pull/24153) | merged | [None][test] Trim Mamba replay state update matrices and bound Gemma4 dummy E2E budgets | `tests/unittest/_torch/modeling/test_gemma4_e2e_dummy.py` |
+| 2026-12-23 | [#24600](https://github.com/NVIDIA/TensorRT-LLM/pull/24600) | merged | [TRTLLM-19082][fix] Build Gemma4 audio 5D mask directly and pool vision patches without one-hot matrix | `tests/unittest/_torch/modeling/test_gemma4_multimodal.py`, `tensorrt_llm/_torch/models/modeling_gemma4_audio.py`, `tensorrt_llm/_torch/models/modeling_gemma4_vision.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1121,6 +1125,58 @@ diff -- tensorrt_llm/_torch/modules/gemma4/clustered_logits.py
   - runtime: `tensorrt_llm/_torch/models/modeling_gemma4.py` modified +299/-59; `tensorrt_llm/_torch/modules/gemma4/clustered_logits.py` added +196/-0; `tensorrt_llm/_torch/modules/gemma4/fused_qkv.py` modified +75/-33
   - tests: `tests/unittest/_torch/modeling/test_gemma4_fused_ops.py` added +197/-0; `tests/unittest/_torch/modeling/test_modeling_gemma4.py` modified +16/-0
 - Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling/test_gemma4_fused_ops.py`, `tests/unittest/_torch/modeling/test_modeling_gemma4.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #24153 - [None][test] Trim Mamba replay state update matrices and bound Gemma4 dummy E2E budgets
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/24153
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/unittest/_torch/modeling/test_gemma4_e2e_dummy.py`; associated commits `e65d27d4157a`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +520/-128, 773 patch lines available.
+
+- `tests/unittest/_torch/modeling/test_gemma4_e2e_dummy.py` modified +27/-50 (77 lines); hunks: -49,16 +49,25; -197,17 +206,11 @@ def _make_dummy_config_dir(; symbols: _make_dummy_config_dir, test_e2e_text_26b_dummy, test_e2e_text_e2b_dummy
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_gemma4_e2e_dummy.py
+@@ -49,16 +49,25 @@
+-from tensorrt_llm.llmapi import LLM, KvCacheConfig, SamplingParams  # noqa: E402
++from tensorrt_llm.llmapi import LLM, CudaGraphConfig, KvCacheConfig, SamplingParams  # noqa: E402
+-# These tests never offload KV pages, so also skip the host tier that KV cache
+-# manager V2 otherwise sizes to match the device pool: tens of GiB of pinned
+-# host memory that executor startup must populate and shutdown must release.
+-_KV_CACHE_CONFIG = KvCacheConfig(free_gpu_memory_fraction=0.5, host_cache_size=0)
+```
+
+### PR #24600 - [TRTLLM-19082][fix] Build Gemma4 audio 5D mask directly and pool vision patches without one-hot matrix
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/24600
+- Status/date: merged / 2026-12-23
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_gemma4_audio.py`, `tensorrt_llm/_torch/models/modeling_gemma4_vision.py`, `tests/unittest/_torch/modeling/test_gemma4_multimodal.py`; associated commits `2475e1088dd8`
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +244/-43, 345 patch lines available.
+
+- `tests/unittest/_torch/modeling/test_gemma4_multimodal.py` modified +200/-1 (201 lines); hunks: -1052,7 +1052,7 @@ def test_forward_under_breakable_cuda_graph_uses_tower_met...; -2986,5 +2986,204 @@ def test_forward_parity_head_dim_72(self):; symbols: test_forward_under_breakable_cuda_graph_uses_tower_metadata, test_load_weights_fuses_qkv, test_forward_parity_head_dim_72, _reference_audio_blocked_mask
+- `tensorrt_llm/_torch/models/modeling_gemma4_audio.py` modified +30/-35 (65 lines); hunks: -617,47 +617,43 @@ def __init__(self, model_config: ModelConfig):; -682,10 +678,9 @@ def forward(; symbols: __init__, _convert_4d_mask_to_blocked_5d, _build_blocked_local_mask, _build_chunked_local_mask
+- `tensorrt_llm/_torch/models/modeling_gemma4_vision.py` modified +14/-7 (21 lines); hunks: -44,7 +44,6; -664,7 +663,7 @@ def __init__(self, config):; symbols: __init__, _avg_pool_by_positions, forward
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_gemma4_multimodal.py
+@@ -1052,7 +1052,7 @@ def test_forward_under_breakable_cuda_graph_uses_tower_metadata(self):
+-        torch.testing.assert_close(actual, expected, atol=0, rtol=0)
++        torch.testing.assert_close(actual, expected, atol=1e-4, rtol=0)
+@@ -2986,5 +2986,204 @@ def test_forward_parity_head_dim_72(self):
++def _reference_audio_blocked_mask(
++    output_mask: torch.Tensor,
++    chunk_size: int,
+diff -- tensorrt_llm/_torch/models/modeling_gemma4_audio.py
+@@ -617,47 +617,43 @@ def __init__(self, model_config: ModelConfig):
+-    def _convert_4d_mask_to_blocked_5d(self, mask_4d: torch.Tensor) -> torch.Tensor:
+-        """Reshape ``[B, 1, T, T]`` causal/window mask → ``[B, 1, num_blocks, chunk_size, context_size]``."""
+-        batch_size, _, seq_len, _ = mask_4d.shape
+-        device = mask_4d.device
++    def _build_blocked_local_mask(
++        self, output_mask: torch.Tensor, seq_len: int, device: torch.device
+diff -- tensorrt_llm/_torch/models/modeling_gemma4_vision.py
+@@ -44,7 +44,6 @@
+```
 
 ## Gap-Closure Notes
 

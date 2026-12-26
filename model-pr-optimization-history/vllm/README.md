@@ -1,6 +1,6 @@
 # vLLM Model PR Optimization History
 
-Refresh: `2026-12-12`. Source head: `vllm-project/vllm@5f121cffb49909094ea8bc34ed6523656296afb0`.
+Refresh: `2026-12-26`. Source head: `vllm-project/vllm@0e94d321cae600b177156c72d74fcf8dc887780a`.
 
 Current model families:
 
@@ -22,7 +22,7 @@ Current model families:
 - [GLM VLM/OCR](glm-vlm-ocr/README.en.md) · [中文](glm-vlm-ocr/README.zh.md)
 - [GLM-4.5](glm45/README.en.md) · [中文](glm45/README.zh.md)
 - [GLM-4.6/4.7](glm46-glm47/README.en.md) · [中文](glm46-glm47/README.zh.md)
-- [GLM-5 Series (5/5.1/5.2/5.3-Flash)](glm5-glm51/README.en.md) · [中文](glm5-glm51/README.zh.md)
+- [GLM-5 Series](glm5-glm51/README.en.md) · [中文](glm5-glm51/README.zh.md)
 - [GPT-OSS](gpt-oss/README.en.md) · [中文](gpt-oss/README.zh.md)
 - [IBM Granite](granite/README.en.md) · [中文](granite/README.zh.md)
 - [Hunyuan3 Preview](hunyuan3-preview/README.en.md) · [中文](hunyuan3-preview/README.zh.md)

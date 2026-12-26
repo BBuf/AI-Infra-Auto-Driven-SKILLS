@@ -967,8 +967,9 @@ def start_remote_profiler(
         if framework == "trtllm":
             raise RuntimeError(
                 "TensorRT-LLM live torch profiling requires "
-                "a server build that exposes POST /start_profile with output_dir "
-                "and activities, and a trace directory visible to this client."
+                "POST /start_profile and a shared output directory. Check "
+                "TLLM_TORCH_PROFILER_DIR on the server. If runtime control "
+                "requires signing, use its client and analyze the trace with --input."
             ) from exc
         if framework == "tokenspeed":
             raise RuntimeError(

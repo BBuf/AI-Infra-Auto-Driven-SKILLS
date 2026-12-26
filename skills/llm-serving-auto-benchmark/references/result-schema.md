@@ -162,7 +162,7 @@ Optional blocks:
 
 ## Import a raw serving-client result
 
-The current SGLang client [appends one JSON object per invocation](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/benchmark/server_traffic.py#L811-L834).
+The current SGLang client [appends one JSON object per invocation](https://github.com/sgl-project/sglang/blob/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3/python/sglang/benchmark/server_traffic.py#L592-L611).
 Give each trial a fresh JSONL path or specify a one-based `--record`. With
 `--output-details` the raw file includes generated text and per-request
 intervals. Keep it private. When normalized streaming ITL is present,
@@ -171,6 +171,15 @@ length if available. Both can affect the [ITL sample set](framework-reference.md
 Confirm the client revision before pooling results. Older records without
 these fields cannot establish the adjustment mode.
 
+The normalizer keeps two optional client reports outside `metrics`.
+
+- `sglang_steady_state` copies the [selected window](https://github.com/sgl-project/sglang/blob/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3/python/sglang/benchmark/server_traffic.py#L566-L567).
+  Check its duration, concurrency threshold and token counts before comparing
+  two windows. A missing window leaves the full-run throughput intact.
+- `vllm_failed_by_status` preserves [measured failures](https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/benchmarks/serve.py#L1340-L1351)
+  including `unknown`. The counts must add up to `failed` when supplied.
+  An empty breakdown alone leaves the attempt count unknown. Success rate
+  uses all measured attempts, including failures.
 
 Use `scripts/normalize_serving_result.py` for generation results written by
 `python -m sglang.benchmark.server_traffic` or `vllm bench serve`. The client can

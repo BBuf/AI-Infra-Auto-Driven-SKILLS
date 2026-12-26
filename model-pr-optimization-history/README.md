@@ -1,24 +1,19 @@
 # Model PR Optimization History
 
-This directory stores PR-driven model optimization histories by serving
-framework. These records are documentation, not installable per-model skills:
-the directory acts as one queryable knowledge base for model-family PR evidence.
+Run a search from this directory, or open a model in
+[SGLang](sglang/), [vLLM](vllm/), [TensorRT-LLM](tensorrt_llm/) or
+[TokenSpeed](tokenspeed/). The [open PR list](open-pr-watch.md) tracks proposals
+separately.
 
-- `sglang/`: SGLang model histories and audits.
-- `vllm/`: vLLM model histories and audits.
-- `tensorrt_llm/`: TensorRT-LLM model histories and audits.
-- `tokenspeed/`: TokenSpeed model histories and audits.
-- `SKILL.md`: agent instructions for using this directory as knowledge.
-- `scripts/query.py`: small local search helper for model slugs, doc paths, and
-  keyword snippets.
-- `open-pr-watch.md`: generated watch list for current open PRs that may affect
-  benchmark, profiler, and model-history guidance.
+On December 26 we checked how four changes behave on small inputs. Each
+note links to the code and describes the limits of the CPU check.
 
-Each model history is bilingual when practical (`README.zh.md` and
-`README.en.md`) and should be grounded in inspected PR diffs, source files, and
-validation/risk notes. SGLang, vLLM, TensorRT-LLM, and TokenSpeed entries use
-the same timeline plus per-PR diff-card format whenever a model family has
-upstream PR evidence.
+| Model | What to reproduce | Notes |
+| --- | --- | --- |
+| SGLang Qwen3.5 and Qwen4 | A draft can use the right KV slots and still miss the image offset. | [EN](sglang/qwen35/README.en.md) · [中文](sglang/qwen35/README.zh.md) |
+| vLLM PaddleOCR-VL | A budget of 65 tokens across four image slots exposes a rounding error that 64 hides. | [EN](vllm/paddleocr-vl/README.en.md) · [中文](vllm/paddleocr-vl/README.zh.md) |
+| TensorRT-LLM GLM-5.2 | Either determinism flag can change target selection on four B300s. | [EN](tensorrt_llm/glm5-glm51/README.en.md) · [中文](tensorrt_llm/glm5-glm51/README.zh.md) |
+| TokenSpeed GLM-5.4 | Two rotary tables read three times each need only two indexed reads per forward. | [EN](tokenspeed/glm5-glm51/README.en.md) · [中文](tokenspeed/glm5-glm51/README.zh.md) |
 
 Each framework index links both dossier languages. The PR coverage summary records
 the commit checked for that model. A quiet family can have an older final PR.
@@ -43,10 +38,10 @@ the upstream reference resolves. Before a long refresh, scan all open PR pages. 
 with `--preview-per-repo 12` and use `--output /tmp/open-pr-watch.md` without the
 preview option for a full local copy. Review the diff before using any open item.
 
-Generated entries labeled **not a manual audit** are PR discovery inventories.
-Read their full diffs and current callers before making optimization conclusions;
-API file counts and snippets do not establish complete diff coverage. Existing
-manual audit notes retain their original dates.
+Generated entries list matching files and excerpts. GitHub can omit or
+truncate patches. Check the complete diff and the current caller before
+drawing conclusions about performance. Dated reviews keep the original
+validation scope.
 
 Quick queries:
 

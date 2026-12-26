@@ -4,15 +4,17 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/GigaChat/GigaChat3.5-Reasoning.mdx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#50613](https://github.com/sgl-project/sglang/pull/50613), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/cookbook/autoregressive/GigaChat/GigaChat3.5.mdx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#50613](https://github.com/sgl-project/sglang/pull/50613), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx` | [#50613](https://github.com/sgl-project/sglang/pull/50613), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
+| `docs/cards/providers/gigachat-dark.svg` | [#61350](https://github.com/sgl-project/sglang/pull/61350) |
+| `docs/cards/providers/gigachat-light.svg` | [#61350](https://github.com/sgl-project/sglang/pull/61350) |
+| `docs/cookbook/autoregressive/GigaChat/GigaChat3.5-Reasoning.mdx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#50613](https://github.com/sgl-project/sglang/pull/50613), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58324](https://github.com/sgl-project/sglang/pull/58324) |
+| `docs/cookbook/autoregressive/GigaChat/GigaChat3.5.mdx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#50613](https://github.com/sgl-project/sglang/pull/50613), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58324](https://github.com/sgl-project/sglang/pull/58324) |
+| `docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx` | [#50613](https://github.com/sgl-project/sglang/pull/50613), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58989](https://github.com/sgl-project/sglang/pull/58989) |
 | `docs/src/snippets/configs/ai-sage/gigachat3.5-benchmarks.jsx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
 | `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning-benchmarks.jsx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
-| `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning.jsx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
-| `docs/src/snippets/configs/ai-sage/gigachat3.5.jsx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
+| `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning.jsx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#57391](https://github.com/sgl-project/sglang/pull/57391), [#58324](https://github.com/sgl-project/sglang/pull/58324) |
+| `docs/src/snippets/configs/ai-sage/gigachat3.5.jsx` | [#41118](https://github.com/sgl-project/sglang/pull/41118), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#57391](https://github.com/sgl-project/sglang/pull/57391), [#58324](https://github.com/sgl-project/sglang/pull/58324) |
 | `docs/src/snippets/configs/ai-sage/gigachat4-benchmarks.jsx` | [#50613](https://github.com/sgl-project/sglang/pull/50613) |
-| `docs/src/snippets/configs/ai-sage/gigachat4.jsx` | [#50613](https://github.com/sgl-project/sglang/pull/50613), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
+| `docs/src/snippets/configs/ai-sage/gigachat4.jsx` | [#50613](https://github.com/sgl-project/sglang/pull/50613), [#57391](https://github.com/sgl-project/sglang/pull/57391), [#58324](https://github.com/sgl-project/sglang/pull/58324) |
 | `python/sglang/cli/_commands/ai-sage--GigaChat3.5-432B-A28B-Reasoning.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/ai-sage--GigaChat3.5-432B-A28B.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/ai-sage--GigaChat4-708B-A41B.json` | [#50613](https://github.com/sgl-project/sglang/pull/50613) |
@@ -32,10 +34,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 33
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 37
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 33
+- Total PRs in this document: 37
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -76,6 +78,10 @@
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/GigaChat/GigaChat3.5-Reasoning.mdx`, `docs/cookbook/autoregressive/GigaChat/GigaChat3.5.mdx`, `docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx` |
 | 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/gigachat35.py` |
 | 2026-12-12 | [#57391](https://github.com/sgl-project/sglang/pull/57391) | merged | [Refactor] benchmark: Rename the three entries and remove `offline_throughput` | `docs/src/snippets/configs/ai-sage/gigachat3.5-benchmarks.jsx`, `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning-benchmarks.jsx`, `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning.jsx` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/GigaChat/GigaChat3.5-Reasoning.mdx`, `docs/cookbook/autoregressive/GigaChat/GigaChat3.5.mdx`, `docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx` |
+| 2026-12-17 | [#58989](https://github.com/sgl-project/sglang/pull/58989) | merged | [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy | `docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx` |
+| 2026-12-19 | [#58324](https://github.com/sgl-project/sglang/pull/58324) | merged | [Doc] docker: Point docs at the per-family lmsysorg Docker Hub repos | `docs/cookbook/autoregressive/GigaChat/GigaChat3.5-Reasoning.mdx`, `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning.jsx`, `docs/src/snippets/configs/ai-sage/gigachat3.5.jsx` |
+| 2026-12-25 | [#61350](https://github.com/sgl-project/sglang/pull/61350) | merged | [Doc] docs: Unify Cookbook overviews, refine modals, tables, and HIG | `docs/cards/providers/gigachat-dark.svg`, `docs/cards/providers/gigachat-light.svg` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1061,6 +1067,105 @@ diff -- docs/src/snippets/configs/ai-sage/gigachat3.5.jsx
   - docs: `docs/src/snippets/configs/ai-sage/gigachat3.5-benchmarks.jsx` modified +2/-2; `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning-benchmarks.jsx` modified +1/-1; `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning.jsx` modified +1/-1; `docs/src/snippets/configs/ai-sage/gigachat3.5.jsx` modified +1/-1; `docs/src/snippets/configs/ai-sage/gigachat4.jsx` modified +1/-1
   - runtime: `python/sglang/srt/models/torch_native_llama.py` modified +2/-2; `python/sglang/srt/models/zaya.py` modified +1/-1; `python/sglang/benchmark/serving.py` modified +13/-2915
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py`, `python/sglang/benchmark/serving.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- Link: https://github.com/sgl-project/sglang/pull/57938
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GigaChat/GigaChat3.5-Reasoning.mdx`, `docs/cookbook/autoregressive/GigaChat/GigaChat3.5.mdx`, `docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx`; associated commits `3babbdb3af84`
+- Generated inventory (not a manual audit): GitHub files API, 198 files, +956/-577, 3352 patch lines available.
+
+- `docs/cookbook/autoregressive/GigaChat/GigaChat3.5-Reasoning.mdx` modified +3/-0 (3 lines); hunks: -2,8 +2,11
+- `docs/cookbook/autoregressive/GigaChat/GigaChat3.5.mdx` modified +3/-0 (3 lines); hunks: -2,8 +2,11
+- `docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx` modified +3/-0 (3 lines); hunks: -3,8 +3,11 @@ title: GigaChat 4
+
+```diff
+diff -- docs/cookbook/autoregressive/GigaChat/GigaChat3.5-Reasoning.mdx
+@@ -2,8 +2,11 @@
++capabilities: [moe, reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=moe">MoE</a><a href="/cookbook/browse/by-m
+diff -- docs/cookbook/autoregressive/GigaChat/GigaChat3.5.mdx
+@@ -2,8 +2,11 @@
++capabilities: [moe, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=moe">MoE</a><a href="/cookbook/browse/by-m
+diff -- docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx
+@@ -3,8 +3,11 @@ title: GigaChat 4
++capabilities: [moe, reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=moe">MoE</a><a href="/cookbook/browse/by-m
+```
+
+### PR #58989 - [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy
+
+- Link: https://github.com/sgl-project/sglang/pull/58989
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx`; associated commits `6db9b2958649`
+- Generated inventory (not a manual audit): GitHub files API, 268 files, +17824/-17086, 38126 patch lines available.
+
+- `docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx` modified +2/-2 (4 lines); hunks: -1,6 +1,6; -18,7 +18,7 @@ For all installation methods and hardware platforms, see the [...
+
+```diff
+diff -- docs/cookbook/autoregressive/GigaChat/GigaChat4.mdx
+@@ -1,6 +1,6 @@
+-description: "Deploy GigaChat 4 with SGLang — the 708B-A41B hybrid DeepSeek Sparse Attention (DSA) + Gated DeltaNet (GDN) Mixture-of-Experts model. Deployment recipes and OpenAI-c
++description: "Deploy GigaChat 4 with SGLang: the 708B-A41B hybrid DeepSeek Sparse Attention (DSA) + Gated DeltaNet (GDN) Mixture-of-Experts model. Deployment recipes and OpenAI-co
+@@ -18,7 +18,7 @@ For all installation methods and hardware platforms, see the [SGLang installatio
+-GigaChat 4 supports both **instant** and **reasoning** modes in the same checkpoint, selected per request. Pick your hardware and serving strategy to generate the launch command:
++GigaChat 4 supports both **instant** and **reasoning** modes in the same checkpoint, selected per request. The [GigaChat blog](https://giga.chat/blog/en) provides live updates on
+```
+
+### PR #58324 - [Doc] docker: Point docs at the per-family lmsysorg Docker Hub repos
+
+- Link: https://github.com/sgl-project/sglang/pull/58324
+- Status/date: merged / 2026-12-19
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/GigaChat/GigaChat3.5-Reasoning.mdx`, `docs/cookbook/autoregressive/GigaChat/GigaChat3.5.mdx`, `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning.jsx`, `docs/src/snippets/configs/ai-sage/gigachat3.5.jsx`, `docs/src/snippets/configs/ai-sage/gigachat4.jsx`; associated commits `7ee124b5277c`
+- Generated inventory (not a manual audit): GitHub files API, 57 files, +158/-136, 846 patch lines available.
+
+- `docs/cookbook/autoregressive/GigaChat/GigaChat3.5-Reasoning.mdx` modified +2/-2 (4 lines); hunks: -32,10 +32,10 @@ Then run the **Python** output of the command panel below.
+- `docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning.jsx` modified +2/-2 (4 lines); hunks: -73,8 +73,8 @@ sgl-eval run gsm8k \\
+- `docs/src/snippets/configs/ai-sage/gigachat3.5.jsx` modified +2/-2 (4 lines); hunks: -73,8 +73,8 @@ sgl-eval run gsm8k \\
+- `docs/src/snippets/configs/ai-sage/gigachat4.jsx` modified +1/-1 (2 lines); hunks: -26,7 +26,7 @@ export const config = {
+- `docs/cookbook/autoregressive/GigaChat/GigaChat3.5.mdx` modified +2/-2 (4 lines); hunks: -32,10 +32,10 @@ Then run the **Python** output of the command panel below.
+- `python/sglang/srt/mem_cache/storage/flexkv/README.md` modified +3/-3 (6 lines); hunks: -16,7 +16,7 @@ exercised. Adjust paths / model / GPU as needed.; -32,7 +32,7 @@ docker run -d --name flexkv-sglang \
+
+```diff
+diff -- docs/cookbook/autoregressive/GigaChat/GigaChat3.5-Reasoning.mdx
+@@ -32,10 +32,10 @@ Then run the **Python** output of the command panel below.
+-<Note>No released `lmsysorg/sglang` tag carries GigaChat 3.5 yet. The nightly `lmsysorg/sglang:dev` is rebuilt from `main` and carries the model in builds after 2026-09-21, but th
++<Note>No released `lmsysorg/sglang` tag carries GigaChat 3.5 yet. The nightly `lmsysorg/sglang-nightly:dev` is rebuilt from `main` and carries the model in builds after 2026-09-21
+-docker pull lmsysorg/sglang:dev
++docker pull lmsysorg/sglang-nightly:dev
+diff -- docs/src/snippets/configs/ai-sage/gigachat3.5-reasoning.jsx
+@@ -73,8 +73,8 @@ sgl-eval run gsm8k \\
+-    h100: "lmsysorg/sglang:dev",
+-    h200: "lmsysorg/sglang:dev",
++    h100: "lmsysorg/sglang-nightly:dev",
++    h200: "lmsysorg/sglang-nightly:dev",
+diff -- docs/src/snippets/configs/ai-sage/gigachat3.5.jsx
+@@ -73,8 +73,8 @@ sgl-eval run gsm8k \\
+-    h100: "lmsysorg/sglang:dev",
+-    h200: "lmsysorg/sglang:dev",
++    h100: "lmsysorg/sglang-nightly:dev",
++    h200: "lmsysorg/sglang-nightly:dev",
+```
+
+### PR #61350 - [Doc] docs: Unify Cookbook overviews, refine modals, tables, and HIG
+
+- Link: https://github.com/sgl-project/sglang/pull/61350
+- Status/date: merged / 2026-12-25
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cards/providers/gigachat-dark.svg`, `docs/cards/providers/gigachat-light.svg`; associated commits `d9a2c2366552`
+- Generated inventory (not a manual audit): GitHub files API, 144 files, +4467/-1972, 3540 patch lines available.
+
+- `docs/cards/providers/gigachat-dark.svg` added +1/-0 (1 lines); hunks: -0,0 +1
+- `docs/cards/providers/gigachat-light.svg` added +1/-0 (1 lines); hunks: -0,0 +1
+
+```diff
+diff -- docs/cards/providers/gigachat-dark.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 44 424 424" width="512.00" height="512.00"><path fill="#F5F5F5" fill-opacity=".96" fill-rule="evenodd" clip-rule="evenodd" d="M
+diff -- docs/cards/providers/gigachat-light.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 44 424 424" width="512.00" height="512.00"><path fill="#080808" fill-opacity=".96" fill-rule="evenodd" clip-rule="evenodd" d="M
+```
 
 ## Gap-Closure Notes
 

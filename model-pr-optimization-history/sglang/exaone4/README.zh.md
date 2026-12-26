@@ -4,16 +4,16 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `python/sglang/srt/models/exaone4.py` | [#8205](https://github.com/sgl-project/sglang/pull/8205), [#42303](https://github.com/sgl-project/sglang/pull/42303), [#48629](https://github.com/sgl-project/sglang/pull/48629) |
+| `python/sglang/srt/models/exaone4.py` | [#8205](https://github.com/sgl-project/sglang/pull/8205), [#42303](https://github.com/sgl-project/sglang/pull/42303), [#48629](https://github.com/sgl-project/sglang/pull/48629), [#58367](https://github.com/sgl-project/sglang/pull/58367) |
 | `python/sglang/srt/models/exaone_moe.py` | [#16294](https://github.com/sgl-project/sglang/pull/16294), [#42303](https://github.com/sgl-project/sglang/pull/42303), [#42304](https://github.com/sgl-project/sglang/pull/42304), [#42305](https://github.com/sgl-project/sglang/pull/42305), [#48629](https://github.com/sgl-project/sglang/pull/48629) |
 | `python/sglang/srt/models/exaone_moe_mtp.py` | [#16294](https://github.com/sgl-project/sglang/pull/16294) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 6
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 7
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 6
+- 当前文档总 PR 数: 7
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -27,6 +27,7 @@
 | 2026-10-03 | [#42304](https://github.com/sgl-project/sglang/pull/42304) | merged | [Refactor] Build the ERNIE 4.5 VL MoE and EXAONE MoE decoders from stage boundaries | `python/sglang/srt/models/exaone_moe.py` |
 | 2026-10-03 | [#42305](https://github.com/sgl-project/sglang/pull/42305) | merged | [Fix] EXAONE MoE under DP attention and DeepEP | `python/sglang/srt/models/exaone_moe.py` |
 | 2026-11-13 | [#48629](https://github.com/sgl-project/sglang/pull/48629) | merged | [Perf] models: use fused apply_qk_norm in Exaone, HunYuan-V3, AfMoE, and BailingMoE | `python/sglang/srt/models/exaone_moe.py`, `python/sglang/srt/models/exaone4.py` |
+| 2026-12-16 | [#58367](https://github.com/sgl-project/sglang/pull/58367) | merged | [Fix] EXAONE: Use the config epsilon for the query/key norms | `python/sglang/srt/models/exaone4.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -217,6 +218,21 @@ diff -- python/sglang/srt/models/exaone4.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/exaone_moe.py` modified +12/-7; `python/sglang/srt/models/exaone4.py` modified +8/-10
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/exaone_moe.py`, `python/sglang/srt/models/exaone4.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #58367 - [Fix] EXAONE: Use the config epsilon for the query/key norms
+
+- 链接: https://github.com/sgl-project/sglang/pull/58367
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/exaone4.py`；关联提交 `d818f048ed30`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+12/-1，可读补丁 41 行。
+
+- `python/sglang/srt/models/exaone4.py` modified +1/-0 (1 lines); hunks: -248,6 +248,7 @@ def __init__(; symbols: __init__
+
+```diff
+diff -- python/sglang/srt/models/exaone4.py
+@@ -248,6 +248,7 @@ def __init__(
++            rms_norm_eps=config.rms_norm_eps,
+```
 
 ## 补漏结论
 

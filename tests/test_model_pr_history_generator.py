@@ -46,11 +46,27 @@ class TestModelHistoryConfiguration(unittest.TestCase):
         en = self.mod.card_en(bundle, "DeepSeek V4.1")
         zh = self.mod.card_zh(bundle, "DeepSeek V4.1")
         self.assertIn("not a manual audit", en)
-        self.assertIn("Manual review pending", en)
+        for card in (en, zh):
+            self.assertEqual(card.count("`kernel.py`"), 1)
+            self.assertIn("+x = y", card)
+            self.assertEqual(self.mod.card_state(card), "merged")
         self.assertNotIn("- Diff scope read:", en)
         self.assertNotIn("- Reviewed files:", en)
         self.assertIn("不是人工审计", zh)
         self.assertNotIn("- 已读文件:", zh)
+
+    def test_shared_titles_keep_model_specific_mtp_and_loop_files(self):
+        for framework, model, path in [
+            ("sglang", "qwen35", "python/sglang/srt/models/qwen3_5_mtp.py"),
+            ("tokenspeed", "glm5-glm51", "python/tokenspeed/runtime/models/glm_loop.py"),
+        ]:
+            traces = {
+                1: self.mod.TraceInfo(files={path}, subjects={"Fix rotary positions"}),
+                2: self.mod.TraceInfo(files={"shared.py"}, subjects={"Fix rotary positions"}),
+            }
+            with self.subTest(path=path):
+                self.assertIn(path, self.mod.selected_files(framework, model, [path]))
+                self.assertEqual(set(self.mod.filter_traces_by_subject(framework, model, traces)), {1})
 
     def test_reused_review_keeps_code_indentation(self):
         card = "### PR #7 - Cache update\n\n```python\n            return x\n```"
@@ -67,8 +83,8 @@ class TestModelHistoryConfiguration(unittest.TestCase):
             self.mod.TraceInfo(files={beam}), {"git-trace"},
         )
         self.assertEqual(self.mod.file_category(beam), "docs")
-        self.assertIn(beam, self.mod.validation_en(bundle))
-        self.assertNotIn(unrelated, self.mod.validation_en(bundle))
+        self.assertIn(beam, self.mod.card_en(bundle, "Beam"))
+        self.assertNotIn(unrelated, self.mod.card_en(bundle, "Beam"))
 
     def test_parser_and_checkpoint_paths_are_model_specific(self):
         paths = ["rust/src/parser/src/tool/qwen_coder.rs", "vllm/model_executor/models/colqwen3.py",

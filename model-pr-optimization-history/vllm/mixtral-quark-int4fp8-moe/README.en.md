@@ -4,36 +4,37 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/features/quantization/quark.md` | [#65288](https://github.com/vllm-project/vllm/pull/65288) |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-aiter.yaml` | no retained PR matched this path |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-triton.yaml` | no retained PR matched this path |
-| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-fp8-triton.yaml` | no retained PR matched this path |
+| `docs/features/quantization/quark.md` | [#17888](https://github.com/vllm-project/vllm/pull/17888), [#24239](https://github.com/vllm-project/vllm/pull/24239), [#52736](https://github.com/vllm-project/vllm/pull/52736), [#65288](https://github.com/vllm-project/vllm/pull/65288) |
+| `rust/src/chat/tests/grammar_replay/Muse-Spark-Open-816B-A42B-Quark-MXFP4.txt` | no retained PR matched this path |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-aiter.yaml` | [#38504](https://github.com/vllm-project/vllm/pull/38504), [#38774](https://github.com/vllm-project/vllm/pull/38774) |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-bf16-triton.yaml` | [#38504](https://github.com/vllm-project/vllm/pull/38504), [#38774](https://github.com/vllm-project/vllm/pull/38774) |
+| `tests/evals/gpt_oss/configs/gpt-oss-20b-rocm-quark-mxfp4-fp8-triton.yaml` | [#38504](https://github.com/vllm-project/vllm/pull/38504), [#38774](https://github.com/vllm-project/vllm/pull/38774) |
 | `tests/evals/gsm8k/configs/Qwen3-30B-A3B-NVFP4-quark.yaml` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/moe-refactor/Mixtral-8x7B-BF16-fi-cutlass.yaml` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/moe-refactor/Mixtral-8x7B-BF16-triton.yaml` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/moe-refactor/Mixtral-8x7B-Fp8-AutoFp8-fi-cutlass.yaml` | no retained PR matched this path |
-| `tests/evals/gsm8k/configs/moe-refactor/Mixtral-8x7B-Fp8-AutoFp8-triton.yaml` | no retained PR matched this path |
-| `tests/lora/test_mixtral.py` | [#70327](https://github.com/vllm-project/vllm/pull/70327) |
-| `tests/quantization/test_quark.py` | [#56523](https://github.com/vllm-project/vllm/pull/56523), [#58672](https://github.com/vllm-project/vllm/pull/58672), [#65177](https://github.com/vllm-project/vllm/pull/65177), [#65951](https://github.com/vllm-project/vllm/pull/65951), [#66118](https://github.com/vllm-project/vllm/pull/66118), [#67549](https://github.com/vllm-project/vllm/pull/67549), [#67938](https://github.com/vllm-project/vllm/pull/67938), [#68505](https://github.com/vllm-project/vllm/pull/68505), [#71619](https://github.com/vllm-project/vllm/pull/71619) |
-| `vllm/model_executor/layers/quantization/quark/__init__.py` | no retained PR matched this path |
-| `vllm/model_executor/layers/quantization/quark/quark.py` | [#65951](https://github.com/vllm-project/vllm/pull/65951) |
-| `vllm/model_executor/layers/quantization/quark/quark_moe.py` | [#56523](https://github.com/vllm-project/vllm/pull/56523), [#58672](https://github.com/vllm-project/vllm/pull/58672), [#61962](https://github.com/vllm-project/vllm/pull/61962), [#62603](https://github.com/vllm-project/vllm/pull/62603), [#65177](https://github.com/vllm-project/vllm/pull/65177), [#68160](https://github.com/vllm-project/vllm/pull/68160), [#68171](https://github.com/vllm-project/vllm/pull/68171), [#68968](https://github.com/vllm-project/vllm/pull/68968), [#69826](https://github.com/vllm-project/vllm/pull/69826), [#70295](https://github.com/vllm-project/vllm/pull/70295), [#71619](https://github.com/vllm-project/vllm/pull/71619) |
-| `vllm/model_executor/layers/quantization/quark/schemes/__init__.py` | no retained PR matched this path |
-| `vllm/model_executor/layers/quantization/quark/schemes/quark_nvfp4.py` | no retained PR matched this path |
-| `vllm/model_executor/layers/quantization/quark/schemes/quark_ocp_mx.py` | no retained PR matched this path |
-| `vllm/model_executor/layers/quantization/quark/schemes/quark_scheme.py` | no retained PR matched this path |
-| `vllm/model_executor/layers/quantization/quark/schemes/quark_w4a16_int4.py` | no retained PR matched this path |
-| `vllm/model_executor/layers/quantization/quark/schemes/quark_w4a8_mxfp4_fp8.py` | no retained PR matched this path |
-| `vllm/model_executor/layers/quantization/quark/schemes/quark_w8a8_fp8.py` | no retained PR matched this path |
-| `vllm/model_executor/layers/quantization/quark/schemes/quark_w8a8_int8.py` | no retained PR matched this path |
-| `vllm/model_executor/layers/quantization/quark/utils.py` | no retained PR matched this path |
-| `vllm/model_executor/models/mixtral.py` | no retained PR matched this path |
+| `tests/evals/gsm8k/configs/moe-refactor/Mixtral-8x7B-BF16-fi-cutlass.yaml` | [#31827](https://github.com/vllm-project/vllm/pull/31827), [#33715](https://github.com/vllm-project/vllm/pull/33715), [#33807](https://github.com/vllm-project/vllm/pull/33807) |
+| `tests/evals/gsm8k/configs/moe-refactor/Mixtral-8x7B-BF16-triton.yaml` | [#31827](https://github.com/vllm-project/vllm/pull/31827) |
+| `tests/evals/gsm8k/configs/moe-refactor/Mixtral-8x7B-Fp8-AutoFp8-fi-cutlass.yaml` | [#31759](https://github.com/vllm-project/vllm/pull/31759), [#33807](https://github.com/vllm-project/vllm/pull/33807) |
+| `tests/evals/gsm8k/configs/moe-refactor/Mixtral-8x7B-Fp8-AutoFp8-triton.yaml` | [#31759](https://github.com/vllm-project/vllm/pull/31759) |
+| `tests/lora/test_mixtral.py` | [#2831](https://github.com/vllm-project/vllm/pull/2831), [#9008](https://github.com/vllm-project/vllm/pull/9008), [#11390](https://github.com/vllm-project/vllm/pull/11390), [#28322](https://github.com/vllm-project/vllm/pull/28322), [#70327](https://github.com/vllm-project/vllm/pull/70327) |
+| `tests/quantization/test_quark.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#12612](https://github.com/vllm-project/vllm/pull/12612), [#16236](https://github.com/vllm-project/vllm/pull/16236), [#17888](https://github.com/vllm-project/vllm/pull/17888), [#24649](https://github.com/vllm-project/vllm/pull/24649), [#26364](https://github.com/vllm-project/vllm/pull/26364), [#35658](https://github.com/vllm-project/vllm/pull/35658), [#35859](https://github.com/vllm-project/vllm/pull/35859), [#36320](https://github.com/vllm-project/vllm/pull/36320), [#41184](https://github.com/vllm-project/vllm/pull/41184), [#46142](https://github.com/vllm-project/vllm/pull/46142), [#46765](https://github.com/vllm-project/vllm/pull/46765), ... (37 total) |
+| `vllm/model_executor/layers/quantization/quark/__init__.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765) |
+| `vllm/model_executor/layers/quantization/quark/quark.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#15734](https://github.com/vllm-project/vllm/pull/15734), [#16943](https://github.com/vllm-project/vllm/pull/16943), [#17215](https://github.com/vllm-project/vllm/pull/17215), [#17888](https://github.com/vllm-project/vllm/pull/17888), [#20251](https://github.com/vllm-project/vllm/pull/20251), [#24239](https://github.com/vllm-project/vllm/pull/24239), [#28275](https://github.com/vllm-project/vllm/pull/28275), [#28638](https://github.com/vllm-project/vllm/pull/28638), [#29008](https://github.com/vllm-project/vllm/pull/29008), [#30071](https://github.com/vllm-project/vllm/pull/30071), [#32779](https://github.com/vllm-project/vllm/pull/32779), ... (27 total) |
+| `vllm/model_executor/layers/quantization/quark/quark_moe.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#11528](https://github.com/vllm-project/vllm/pull/11528), [#13784](https://github.com/vllm-project/vllm/pull/13784), [#14245](https://github.com/vllm-project/vllm/pull/14245), [#17888](https://github.com/vllm-project/vllm/pull/17888), [#22035](https://github.com/vllm-project/vllm/pull/22035), [#22537](https://github.com/vllm-project/vllm/pull/22537), [#23123](https://github.com/vllm-project/vllm/pull/23123), [#24649](https://github.com/vllm-project/vllm/pull/24649), [#26545](https://github.com/vllm-project/vllm/pull/26545), [#26739](https://github.com/vllm-project/vllm/pull/26739), [#27029](https://github.com/vllm-project/vllm/pull/27029), ... (94 total) |
+| `vllm/model_executor/layers/quantization/quark/schemes/__init__.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#16943](https://github.com/vllm-project/vllm/pull/16943), [#35316](https://github.com/vllm-project/vllm/pull/35316), [#35859](https://github.com/vllm-project/vllm/pull/35859), [#47972](https://github.com/vllm-project/vllm/pull/47972), [#48606](https://github.com/vllm-project/vllm/pull/48606) |
+| `vllm/model_executor/layers/quantization/quark/schemes/quark_nvfp4.py` | [#35859](https://github.com/vllm-project/vllm/pull/35859), [#52958](https://github.com/vllm-project/vllm/pull/52958) |
+| `vllm/model_executor/layers/quantization/quark/schemes/quark_ocp_mx.py` | [#36100](https://github.com/vllm-project/vllm/pull/36100), [#36232](https://github.com/vllm-project/vllm/pull/36232), [#48015](https://github.com/vllm-project/vllm/pull/48015), [#48949](https://github.com/vllm-project/vllm/pull/48949), [#49348](https://github.com/vllm-project/vllm/pull/49348), [#51800](https://github.com/vllm-project/vllm/pull/51800), [#52958](https://github.com/vllm-project/vllm/pull/52958), [#57071](https://github.com/vllm-project/vllm/pull/57071), [#63637](https://github.com/vllm-project/vllm/pull/63637) |
+| `vllm/model_executor/layers/quantization/quark/schemes/quark_scheme.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#52958](https://github.com/vllm-project/vllm/pull/52958) |
+| `vllm/model_executor/layers/quantization/quark/schemes/quark_w4a16_int4.py` | [#48606](https://github.com/vllm-project/vllm/pull/48606) |
+| `vllm/model_executor/layers/quantization/quark/schemes/quark_w4a8_mxfp4_fp8.py` | [#35316](https://github.com/vllm-project/vllm/pull/35316), [#52958](https://github.com/vllm-project/vllm/pull/52958) |
+| `vllm/model_executor/layers/quantization/quark/schemes/quark_w8a8_fp8.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#12612](https://github.com/vllm-project/vllm/pull/12612), [#14245](https://github.com/vllm-project/vllm/pull/14245), [#14390](https://github.com/vllm-project/vllm/pull/14390), [#14578](https://github.com/vllm-project/vllm/pull/14578), [#16236](https://github.com/vllm-project/vllm/pull/16236), [#19830](https://github.com/vllm-project/vllm/pull/19830), [#20251](https://github.com/vllm-project/vllm/pull/20251), [#27814](https://github.com/vllm-project/vllm/pull/27814), [#33892](https://github.com/vllm-project/vllm/pull/33892), [#44626](https://github.com/vllm-project/vllm/pull/44626), [#47972](https://github.com/vllm-project/vllm/pull/47972), ... (15 total) |
+| `vllm/model_executor/layers/quantization/quark/schemes/quark_w8a8_int8.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#16236](https://github.com/vllm-project/vllm/pull/16236), [#27814](https://github.com/vllm-project/vllm/pull/27814), [#41892](https://github.com/vllm-project/vllm/pull/41892), [#52958](https://github.com/vllm-project/vllm/pull/52958) |
+| `vllm/model_executor/layers/quantization/quark/utils.py` | [#10765](https://github.com/vllm-project/vllm/pull/10765), [#35859](https://github.com/vllm-project/vllm/pull/35859), [#46757](https://github.com/vllm-project/vllm/pull/46757), [#48606](https://github.com/vllm-project/vllm/pull/48606), [#52958](https://github.com/vllm-project/vllm/pull/52958) |
+| `vllm/model_executor/models/mixtral.py` | [#2011](https://github.com/vllm-project/vllm/pull/2011), [#2015](https://github.com/vllm-project/vllm/pull/2015), [#2036](https://github.com/vllm-project/vllm/pull/2036), [#2090](https://github.com/vllm-project/vllm/pull/2090), [#2208](https://github.com/vllm-project/vllm/pull/2208), [#2542](https://github.com/vllm-project/vllm/pull/2542), [#2677](https://github.com/vllm-project/vllm/pull/2677), [#2769](https://github.com/vllm-project/vllm/pull/2769), [#2831](https://github.com/vllm-project/vllm/pull/2831), [#2880](https://github.com/vllm-project/vllm/pull/2880), [#3597](https://github.com/vllm-project/vllm/pull/3597), [#4244](https://github.com/vllm-project/vllm/pull/4244), ... (43 total) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 18
-- Extra PRs preserved from existing docs: 191
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 187
+- Extra PRs preserved from existing docs: 22
 - Total PRs in this document: 209
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
@@ -510,16 +511,16 @@ diff -- vllm/model_executor/models/mixtral.py
 - Link: https://github.com/vllm-project/vllm/pull/2293
 - Status/date: closed / 2024-01-30
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 8 files, +515/-126, 720 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `vllm/model_executor/layers/moe.py` added +369/-0 (369 lines); hunks: -0,0 +1,369; symbols: MoE, __init__, weight_loader, forward, touching `MoE, __init__, weight_loader`; `vllm/model_executor/models/mixtral.py` modified +34/-126 (160 lines); hunks: -23,10 +23,7; -35,17 +32,15; symbols: MixtralMLP, __init__, forward, MixtralMoE, touching `MixtralMLP, __init__, forward`; `tests/kernels/test_moe_grouped_matmul.py` added +57/-0 (57 lines); hunks: -0,0 +1,57; symbols: ref_grouped_matmul, test_moe_grouped_matmul, touching `ref_grouped_matmul, test_moe_grouped_matmul`; `csrc/misc_kernels.cu` added +35/-0 (35 lines); hunks: -0,0 +1,35.
-- Code diff details:
-  - `vllm/model_executor/layers/moe.py` added +369/-0 (369 lines); hunks: -0,0 +1,369; symbols: MoE, __init__, weight_loader, forward
-  - `vllm/model_executor/models/mixtral.py` modified +34/-126 (160 lines); hunks: -23,10 +23,7; -35,17 +32,15; symbols: MixtralMLP, __init__, forward, MixtralMoE
-  - `tests/kernels/test_moe_grouped_matmul.py` added +57/-0 (57 lines); hunks: -0,0 +1,57; symbols: ref_grouped_matmul, test_moe_grouped_matmul
-  - `csrc/misc_kernels.cu` added +35/-0 (35 lines); hunks: -0,0 +1,35
-  - `csrc/dispatch_utils.h` modified +11/-0 (11 lines); hunks: -14,3 +14,14
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 8 files, +515/-126, 720 patch lines available.
+
+- `vllm/model_executor/layers/moe.py` added +369/-0 (369 lines); hunks: -0,0 +1,369; symbols: MoE, __init__, weight_loader, forward
+- `vllm/model_executor/models/mixtral.py` modified +34/-126 (160 lines); hunks: -23,10 +23,7; -35,17 +32,15; symbols: MixtralMLP, __init__, forward, MixtralMoE
+- `tests/kernels/test_moe_grouped_matmul.py` added +57/-0 (57 lines); hunks: -0,0 +1,57; symbols: ref_grouped_matmul, test_moe_grouped_matmul
+- `csrc/misc_kernels.cu` added +35/-0 (35 lines); hunks: -0,0 +1,35
+- `csrc/dispatch_utils.h` modified +11/-0 (11 lines); hunks: -14,3 +14,14
+- `csrc/ops.h` modified +4/-0 (4 lines); hunks: -89,3 +89,7 @@ torch::Tensor gptq_gemm(
+- `csrc/pybind.cpp` modified +4/-0 (4 lines); hunks: -55,6 +55,10 @@ PYBIND11_MODULE(TORCH_EXTENSION_NAME, m) {
+- `setup.py` modified +1/-0 (1 lines); hunks: -221,6 +221,7 @@ def get_torch_arch_list() -> Set[str]:; symbols: get_torch_arch_list
 
 ```diff
 diff -- vllm/model_executor/layers/moe.py
@@ -541,12 +542,6 @@ diff -- vllm/model_executor/models/mixtral.py
 diff -- tests/kernels/test_moe_grouped_matmul.py
 @@ -0,0 +1,57 @@
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `vllm/model_executor/layers/moe.py` added +369/-0; `vllm/model_executor/models/mixtral.py` modified +34/-126
-  - tests: `tests/kernels/test_moe_grouped_matmul.py` added +57/-0
-  - other: `csrc/misc_kernels.cu` added +35/-0; `csrc/dispatch_utils.h` modified +11/-0; `csrc/ops.h` modified +4/-0; `csrc/pybind.cpp` modified +4/-0; `setup.py` modified +1/-0
-- Risk and verification: The selected diff files include tests in `tests/kernels/test_moe_grouped_matmul.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #2677 - Add unit test for Mixtral MoE layer
 
@@ -675,12 +670,9 @@ diff -- vllm/model_executor/models/mixtral.py
 - Link: https://github.com/vllm-project/vllm/pull/2875
 - Status/date: closed / 2024-02-15
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +1/-1, 9 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `vllm/model_executor/models/mixtral.py` modified +1/-1 (2 lines); hunks: -293,7 +293,7 @@ def __init__(; symbols: __init__, touching `__init__`.
-- Code diff details:
-  - `vllm/model_executor/models/mixtral.py` modified +1/-1 (2 lines); hunks: -293,7 +293,7 @@ def __init__(; symbols: __init__
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +1/-1, 9 patch lines available.
+
+- `vllm/model_executor/models/mixtral.py` modified +1/-1 (2 lines); hunks: -293,7 +293,7 @@ def __init__(; symbols: __init__
 
 ```diff
 diff -- vllm/model_executor/models/mixtral.py
@@ -688,10 +680,6 @@ diff -- vllm/model_executor/models/mixtral.py
 -            org_num_embeddings=self.org_vocab_size,
 +            org_num_embeddings=self.vocab_size,
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `vllm/model_executor/models/mixtral.py` modified +1/-1
-- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/mixtral.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #2979 - Optimized fused MoE Kernel, take 2
 
@@ -894,13 +882,10 @@ diff -- vllm/model_executor/models/mixtral.py
 - Link: https://github.com/vllm-project/vllm/pull/4436
 - Status/date: closed / 2024-05-01
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +105/-40, 223 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `vllm/model_executor/models/mixtral.py` modified +100/-40 (140 lines); hunks: -46,7 +46,8; -78,6 +79,8 @@ def __init__(; symbols: __init__, weight_loader, touching `__init__, weight_loader`; `vllm/model_executor/model_loader/weight_utils.py` modified +5/-0 (5 lines); hunks: -370,3 +370,8 @@ def initialize_dummy_weights(; symbols: initialize_dummy_weights, all_close_1d, touching `initialize_dummy_weights, all_close_1d`.
-- Code diff details:
-  - `vllm/model_executor/models/mixtral.py` modified +100/-40 (140 lines); hunks: -46,7 +46,8; -78,6 +79,8 @@ def __init__(; symbols: __init__, weight_loader
-  - `vllm/model_executor/model_loader/weight_utils.py` modified +5/-0 (5 lines); hunks: -370,3 +370,8 @@ def initialize_dummy_weights(; symbols: initialize_dummy_weights, all_close_1d
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +105/-40, 223 patch lines available.
+
+- `vllm/model_executor/models/mixtral.py` modified +100/-40 (140 lines); hunks: -46,7 +46,8; -78,6 +79,8 @@ def __init__(; symbols: __init__, weight_loader
+- `vllm/model_executor/model_loader/weight_utils.py` modified +5/-0 (5 lines); hunks: -370,3 +370,8 @@ def initialize_dummy_weights(; symbols: initialize_dummy_weights, all_close_1d
 
 ```diff
 diff -- vllm/model_executor/models/mixtral.py
@@ -917,10 +902,6 @@ diff -- vllm/model_executor/model_loader/weight_utils.py
 +    assert len(x.shape) == 1
 +    return all(torch.allclose(x[0], x[i]) for i in range(x.shape[0]))
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `vllm/model_executor/models/mixtral.py` modified +100/-40; `vllm/model_executor/model_loader/weight_utils.py` modified +5/-0
-- Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/mixtral.py`, `vllm/model_executor/model_loader/weight_utils.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #4527 - [Kernel] Support MoE Fp8 Checkpoints for Mixtral (Static Weights with Dynamic/Static Activations)
 
@@ -1529,16 +1510,16 @@ diff -- vllm/model_executor/layers/quantization/quark/quark_moe.py
 - Link: https://github.com/vllm-project/vllm/pull/3208
 - Status/date: closed / 2025-02-17
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 14 files, +203/-71, 473 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `vllm/model_executor/layers/fused_moe/configs/E=8,N=7168,device_name=NVIDIA_H100_80GB_HBM3.json` modified +22/-22 (44 lines); hunks: -1,24 +1,24; `vllm/model_executor/models/mixtral.py` modified +36/-2 (38 lines); hunks: -21,6 +21,7; -93,13 +94,23 @@ def __init__(; symbols: __init__, weight_loader, forward, touching `__init__, weight_loader, forward`; `vllm/model_executor/layers/fused_moe/fused_moe.py` modified +18/-14 (32 lines); hunks: -114,7 +114,7 @@ def fused_moe_kernel(; -186,7 +186,7 @@ def invoke_fused_moe_kernel(A: torch.Tensor, B: torch.Tensor...; symbols: fused_moe_kernel, invoke_fused_moe_kernel, fused_moe, touching `fused_moe_kernel, invoke_fused_moe_kernel, fused_moe`; `vllm/model_executor/layers/fused_moe/configs/E=8,N=3584,device_name=NVIDIA_H100_80GB_HBM3.json` added +24/-0 (24 lines); hunks: -0,0 +1,24.
-- Code diff details:
-  - `vllm/model_executor/layers/fused_moe/configs/E=8,N=7168,device_name=NVIDIA_H100_80GB_HBM3.json` modified +22/-22 (44 lines); hunks: -1,24 +1,24
-  - `vllm/model_executor/models/mixtral.py` modified +36/-2 (38 lines); hunks: -21,6 +21,7; -93,13 +94,23 @@ def __init__(; symbols: __init__, weight_loader, forward
-  - `vllm/model_executor/layers/fused_moe/fused_moe.py` modified +18/-14 (32 lines); hunks: -114,7 +114,7 @@ def fused_moe_kernel(; -186,7 +186,7 @@ def invoke_fused_moe_kernel(A: torch.Tensor, B: torch.Tensor...; symbols: fused_moe_kernel, invoke_fused_moe_kernel, fused_moe
-  - `vllm/model_executor/layers/fused_moe/configs/E=8,N=3584,device_name=NVIDIA_H100_80GB_HBM3.json` added +24/-0 (24 lines); hunks: -0,0 +1,24
-  - `vllm/model_executor/layers/fused_moe/configs/E=8,N=3584,device_name=NVIDIA_A100-SXM4-80GB.json` removed +0/-20 (20 lines); hunks: -1,20 +0,0
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 14 files, +203/-71, 473 patch lines available.
+
+- `vllm/model_executor/layers/fused_moe/configs/E=8,N=7168,device_name=NVIDIA_H100_80GB_HBM3.json` modified +22/-22 (44 lines); hunks: -1,24 +1,24
+- `vllm/model_executor/models/mixtral.py` modified +36/-2 (38 lines); hunks: -21,6 +21,7; -93,13 +94,23 @@ def __init__(; symbols: __init__, weight_loader, forward
+- `vllm/model_executor/layers/fused_moe/fused_moe.py` modified +18/-14 (32 lines); hunks: -114,7 +114,7 @@ def fused_moe_kernel(; -186,7 +186,7 @@ def invoke_fused_moe_kernel(A: torch.Tensor, B: torch.Tensor...; symbols: fused_moe_kernel, invoke_fused_moe_kernel, fused_moe
+- `vllm/model_executor/layers/fused_moe/configs/E=8,N=3584,device_name=NVIDIA_H100_80GB_HBM3.json` added +24/-0 (24 lines); hunks: -0,0 +1,24
+- `vllm/model_executor/layers/fused_moe/configs/E=8,N=3584,device_name=NVIDIA_A100-SXM4-80GB.json` removed +0/-20 (20 lines); hunks: -1,20 +0,0
+- `csrc/activation_kernels.cu` modified +40/-0 (40 lines); hunks: -39,6 +39,23 @@ __device__ __forceinline__ T gelu_kernel(const T& x) {; -66,6 +83,29 @@ void silu_and_mul(
+- `examples/quantization/mixtral/mixtral_fp8_quantization.py` added +34/-0 (34 lines); hunks: -0,0 +1,34; symbols: rewrite_safetensors
+- `benchmarks/kernels/benchmark_mixtral_moe.py` modified +4/-7 (11 lines); hunks: -12,10 +12,7; -124,20 +121,20 @@ def run_timing(num_calls: int, bs: int, d_model: int, num_...; symbols: main, run_timing
 
 ```diff
 diff -- vllm/model_executor/layers/fused_moe/configs/E=8,N=7168,device_name=NVIDIA_H100_80GB_HBM3.json
@@ -1560,12 +1541,6 @@ diff -- vllm/model_executor/models/mixtral.py
 diff -- vllm/model_executor/layers/fused_moe/fused_moe.py
 @@ -114,7 +114,7 @@ def fused_moe_kernel(
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `vllm/model_executor/layers/fused_moe/configs/E=8,N=7168,device_name=NVIDIA_H100_80GB_HBM3.json` modified +22/-22; `vllm/model_executor/models/mixtral.py` modified +36/-2; `vllm/model_executor/layers/fused_moe/fused_moe.py` modified +18/-14; `vllm/model_executor/layers/fused_moe/configs/E=8,N=3584,device_name=NVIDIA_H100_80GB_HBM3.json` added +24/-0; `vllm/model_executor/layers/fused_moe/configs/E=8,N=3584,device_name=NVIDIA_A100-SXM4-80GB.json` removed +0/-20
-  - other: `csrc/activation_kernels.cu` modified +40/-0; `benchmarks/kernels/benchmark_mixtral_moe.py` modified +4/-7
-  - docs: `examples/quantization/mixtral/mixtral_fp8_quantization.py` added +34/-0
-- Risk and verification: Runtime changes concentrate in `vllm/model_executor/layers/fused_moe/configs/E=8,N=7168,device_name=NVIDIA_H100_80GB_HBM3.json`, `vllm/model_executor/models/mixtral.py`, `vllm/model_executor/layers/fused_moe/fused_moe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #13591 - [core] set up data parallel communication
 

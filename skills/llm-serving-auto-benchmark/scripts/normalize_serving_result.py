@@ -85,6 +85,15 @@ def normalize(
         denominators.add(count(attempted, "--attempted-requests"))
     if "failed" in raw:
         denominators.add(completed + count(raw["failed"], "failed"))
+    failures = raw.get("failed_by_status") if client == "vllm" else None
+    if failures is not None:
+        if not isinstance(failures, dict):
+            raise ValueError("failed_by_status must be a JSON object")
+        failed = sum(count(n, "failed_by_status count") for n in failures.values())
+        # vLLM omits this breakdown for clean runs. An empty template alone
+        # gives us no measured request count.
+        if failures or "failed" in raw:
+            denominators.add(completed + failed)
     lengths = raw.get("output_lens")
     if lengths is not None:
         if not isinstance(lengths, list):
@@ -147,7 +156,17 @@ def normalize(
         metrics[dest] = value
     row = dict(metadata, metrics=metrics, benchmark_client=client)
     # A metadata template can originate from a different client or trial.
-    row.pop("sglang_itl_inputs", None)
+    for key in ("sglang_itl_inputs", "sglang_steady_state", "vllm_failed_by_status"):
+        row.pop(key, None)
+    if failures:
+        row["vllm_failed_by_status"] = failures.copy()
+    if client == "sglang" and raw.get("steady_state") is not None:
+        # This optional window has different time and request denominators.
+        # Keep it out of the full-run metrics used for ranking and SLA checks.
+        window = raw["steady_state"]
+        if not isinstance(window, dict):
+            raise ValueError("steady_state must be a JSON object")
+        row["sglang_steady_state"] = window.copy()
     if completed:
         add_spec_decode(row, raw, client)
     if client == "sglang" and any(key.endswith("_itl_ms") for key in metrics):

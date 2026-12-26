@@ -5,10 +5,9 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` | [#40677](https://github.com/sgl-project/sglang/pull/40677), [#43551](https://github.com/sgl-project/sglang/pull/43551), [#47785](https://github.com/sgl-project/sglang/pull/47785), [#48051](https://github.com/sgl-project/sglang/pull/48051), [#55347](https://github.com/sgl-project/sglang/pull/55347), [#56350](https://github.com/sgl-project/sglang/pull/56350) |
-| `docs/src/snippets/autoregressive/qwen3-deployment.jsx` | [#43554](https://github.com/sgl-project/sglang/pull/43554), [#55347](https://github.com/sgl-project/sglang/pull/55347) |
 | `python/sglang/srt/arg_groups/model_overrides/qwen3_moe.py` | [#39126](https://github.com/sgl-project/sglang/pull/39126), [#49535](https://github.com/sgl-project/sglang/pull/49535) |
 | `python/sglang/srt/models/qwen3.py` | [#4693](https://github.com/sgl-project/sglang/pull/4693), [#6250](https://github.com/sgl-project/sglang/pull/6250), [#6990](https://github.com/sgl-project/sglang/pull/6990), [#7312](https://github.com/sgl-project/sglang/pull/7312), [#7681](https://github.com/sgl-project/sglang/pull/7681), [#7740](https://github.com/sgl-project/sglang/pull/7740), [#10574](https://github.com/sgl-project/sglang/pull/10574), [#15223](https://github.com/sgl-project/sglang/pull/15223), [#15390](https://github.com/sgl-project/sglang/pull/15390), [#16115](https://github.com/sgl-project/sglang/pull/16115), [#17535](https://github.com/sgl-project/sglang/pull/17535), [#19532](https://github.com/sgl-project/sglang/pull/19532), ... (27 total) |
-| `python/sglang/srt/models/qwen3_moe.py` | [#4693](https://github.com/sgl-project/sglang/pull/4693), [#5917](https://github.com/sgl-project/sglang/pull/5917), [#6120](https://github.com/sgl-project/sglang/pull/6120), [#6250](https://github.com/sgl-project/sglang/pull/6250), [#6533](https://github.com/sgl-project/sglang/pull/6533), [#6598](https://github.com/sgl-project/sglang/pull/6598), [#6652](https://github.com/sgl-project/sglang/pull/6652), [#6709](https://github.com/sgl-project/sglang/pull/6709), [#6820](https://github.com/sgl-project/sglang/pull/6820), [#7740](https://github.com/sgl-project/sglang/pull/7740), [#8751](https://github.com/sgl-project/sglang/pull/8751), [#9973](https://github.com/sgl-project/sglang/pull/9973), ... (36 total) |
+| `python/sglang/srt/models/qwen3_moe.py` | [#4693](https://github.com/sgl-project/sglang/pull/4693), [#5917](https://github.com/sgl-project/sglang/pull/5917), [#6120](https://github.com/sgl-project/sglang/pull/6120), [#6250](https://github.com/sgl-project/sglang/pull/6250), [#6533](https://github.com/sgl-project/sglang/pull/6533), [#6598](https://github.com/sgl-project/sglang/pull/6598), [#6652](https://github.com/sgl-project/sglang/pull/6652), [#6709](https://github.com/sgl-project/sglang/pull/6709), [#6820](https://github.com/sgl-project/sglang/pull/6820), [#7740](https://github.com/sgl-project/sglang/pull/7740), [#8751](https://github.com/sgl-project/sglang/pull/8751), [#9973](https://github.com/sgl-project/sglang/pull/9973), ... (37 total) |
 | `python/sglang/srt/models/qwen3_moe_mtp.py` | [#26468](https://github.com/sgl-project/sglang/pull/26468) |
 | `test/registered/asr/test_serving_transcription_qwen3.py` | no retained PR matched this path |
 | `test/registered/cpu/test_qwen3.py` | [#31171](https://github.com/sgl-project/sglang/pull/31171) |
@@ -16,10 +15,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
 - Git-traced PRs: 66
-- Extra PRs preserved from existing docs: 67
-- Total PRs in this document: 133
+- Extra PRs preserved from existing docs: 68
+- Total PRs in this document: 134
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -160,6 +159,7 @@
 | 2026-12-07 | [#55347](https://github.com/sgl-project/sglang/pull/55347) | merged | [Doc] cookbook: Enable mixed chunking in the Qwen3-32B H200 command | `docs/src/snippets/autoregressive/qwen3-deployment.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` |
 | 2026-12-07 | [#40677](https://github.com/sgl-project/sglang/pull/40677) | merged | [Doc] [NPU] cookbook: add Qwen3 Ascend recipes and measured A3/A2 results | `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` |
 | 2026-12-09 | [#56350](https://github.com/sgl-project/sglang/pull/56350) | merged | [Doc] [NPU] Cookbook: Add Ascend recipes for Hy3 Preview and Qwen3 BF16 | `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` |
+| 2026-12-21 | [#59893](https://github.com/sgl-project/sglang/pull/59893) | merged | [Fix] moe: Keep TBO routing rows aligned on padded idle ranks in Qwen3-MoE and MiMo-V2 | `python/sglang/srt/models/qwen3_moe.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1950,16 +1950,16 @@ diff -- python/sglang/srt/models/qwen3_moe.py
 - Link: https://github.com/sgl-project/sglang/pull/11984
 - Status/date: closed / 2025-12-15
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 17 files, +834/-95, 1206 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/quantization/w4a4_int4.py` added +284/-0 (284 lines); hunks: -0,0 +1,284; symbols: W4A4Int4Config, for, __init__, get_supported_act_dtypes, touching `W4A4Int4Config, for, __init__`; `python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_int8.py` modified +91/-68 (159 lines); hunks: -7,6 +7,8; -17,8 +19,9; symbols: get_min_capability, process_weights_after_loading, create_weights, touching `get_min_capability, process_weights_after_loading, create_weights`; `python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors_moe.py` modified +123/-1 (124 lines); hunks: -11,6 +11,8; -26,7 +28,7; symbols: GPTQMarlinState, get_moe_method, apply, CompressedTensorsW8A8Int8MoEMethod, touching `GPTQMarlinState, get_moe_method, apply`; `python/sglang/srt/layers/quantization/w8a8_int8.py` modified +25/-8 (33 lines); hunks: -64,6 +64,7; -730,8 +731,11 @@ def process_weights_after_loading(self, layer):; symbols: process_weights_after_loading, NPU_W8A8LinearMethodMTImpl, NPU_W8A8DynamicLinearMethod, touching `process_weights_after_loading, NPU_W8A8LinearMethodMTImpl, NPU_W8A8DynamicLinearMethod`.
-- Code diff details:
-  - `python/sglang/srt/layers/quantization/w4a4_int4.py` added +284/-0 (284 lines); hunks: -0,0 +1,284; symbols: W4A4Int4Config, for, __init__, get_supported_act_dtypes
-  - `python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_int8.py` modified +91/-68 (159 lines); hunks: -7,6 +7,8; -17,8 +19,9; symbols: get_min_capability, process_weights_after_loading, create_weights
-  - `python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors_moe.py` modified +123/-1 (124 lines); hunks: -11,6 +11,8; -26,7 +28,7; symbols: GPTQMarlinState, get_moe_method, apply, CompressedTensorsW8A8Int8MoEMethod
-  - `python/sglang/srt/layers/quantization/w8a8_int8.py` modified +25/-8 (33 lines); hunks: -64,6 +64,7; -730,8 +731,11 @@ def process_weights_after_loading(self, layer):; symbols: process_weights_after_loading, NPU_W8A8LinearMethodMTImpl, NPU_W8A8DynamicLinearMethod
-  - `python/sglang/srt/models/qwen3_moe.py` modified +10/-7 (17 lines); hunks: -66,6 +66,7; -947,14 +948,16 @@ def load_weights(self, weights: Iterable[Tuple[str, torch....; symbols: load_weights, get_model_config_for_expert_location
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 17 files, +834/-95, 1206 patch lines available.
+
+- `python/sglang/srt/layers/quantization/w4a4_int4.py` added +284/-0 (284 lines); hunks: -0,0 +1,284; symbols: W4A4Int4Config, for, __init__, get_supported_act_dtypes
+- `python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_int8.py` modified +91/-68 (159 lines); hunks: -7,6 +7,8; -17,8 +19,9; symbols: get_min_capability, process_weights_after_loading, create_weights
+- `python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors_moe.py` modified +123/-1 (124 lines); hunks: -11,6 +11,8; -26,7 +28,7; symbols: GPTQMarlinState, get_moe_method, apply, CompressedTensorsW8A8Int8MoEMethod
+- `python/sglang/srt/layers/quantization/w8a8_int8.py` modified +25/-8 (33 lines); hunks: -64,6 +64,7; -730,8 +731,11 @@ def process_weights_after_loading(self, layer):; symbols: process_weights_after_loading, NPU_W8A8LinearMethodMTImpl, NPU_W8A8DynamicLinearMethod
+- `python/sglang/srt/models/qwen3_moe.py` modified +10/-7 (17 lines); hunks: -66,6 +66,7; -947,14 +948,16 @@ def load_weights(self, weights: Iterable[Tuple[str, torch....; symbols: load_weights, get_model_config_for_expert_location
+- `python/sglang/srt/layers/quantization/unquant.py` modified +14/-0 (14 lines); hunks: -25,6 +25,7; -40,13 +41,19; symbols: process_weights_after_loading, create_moe_runner
+- `python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors.py` modified +5/-1 (6 lines); hunks: -42,9 +42,11; -517,7 +519,9 @@ def get_scheme(; symbols: get_scheme
+- `python/sglang/srt/layers/quantization/compressed_tensors/README.md` modified +4/-1 (5 lines); hunks: -3,4 +3,7
 
 ```diff
 diff -- python/sglang/srt/layers/quantization/w4a4_int4.py
@@ -1981,10 +1981,6 @@ diff -- python/sglang/srt/layers/quantization/compressed_tensors/schemes/compres
 diff -- python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors_moe.py
 @@ -11,6 +11,8 @@
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/layers/quantization/w4a4_int4.py` added +284/-0; `python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_int8.py` modified +91/-68; `python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors_moe.py` modified +123/-1; `python/sglang/srt/layers/quantization/w8a8_int8.py` modified +25/-8; `python/sglang/srt/models/qwen3_moe.py` modified +10/-7; `python/sglang/srt/layers/quantization/unquant.py` modified +14/-0
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/layers/quantization/w4a4_int4.py`, `python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_int8.py`, `python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors_moe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #15223 - [bug fix][pp] fix qwen3 model load
 
@@ -2783,16 +2779,16 @@ diff -- python/sglang/srt/models/qwen3_moe.py
 - Link: https://github.com/sgl-project/sglang/pull/23397
 - Status/date: open / 2026-04-21
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 83 files, +4952/-581, 7494 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `test/srt/models/test_params_mapping.py` added +292/-0 (292 lines); hunks: -0,0 +1,292; symbols: _make_model, _deepseek_mutate, _deepseek_scale_remap, _glm4lite_mutate, touching `_make_model, _deepseek_mutate, _deepseek_scale_remap`; `python/sglang/srt/layers/on_policy_utils.py` added +222/-0 (222 lines); hunks: -0,0 +1,222; symbols: _get_server_args, get_rl_on_policy_target, is_true_on_policy_enabled, is_tp_invariant_target, touching `_get_server_args, get_rl_on_policy_target, is_true_on_policy_enabled`; `python/sglang/srt/model_executor/model_runner.py` modified +166/-7 (173 lines); hunks: -72,7 +72,10; -112,6 +115,7; symbols: __init__, initialize, touching `__init__, initialize`; `python/sglang/srt/models/qwen3_vl.py` modified +60/-112 (172 lines); hunks: -431,75 +431,73 @@ def rot_pos_emb(; -607,61 +605,6 @@ def bucket_flashinfer_max_seqlen(self, real_max_seqlen: int...; symbols: rot_pos_emb, _get_interpolation_indices, fast_pos_embed_interpolate, _calculate_indices_and_weights, touching `rot_pos_emb, _get_interpolation_indices, fast_pos_embed_interpolate`.
-- Code diff details:
-  - `test/srt/models/test_params_mapping.py` added +292/-0 (292 lines); hunks: -0,0 +1,292; symbols: _make_model, _deepseek_mutate, _deepseek_scale_remap, _glm4lite_mutate
-  - `python/sglang/srt/layers/on_policy_utils.py` added +222/-0 (222 lines); hunks: -0,0 +1,222; symbols: _get_server_args, get_rl_on_policy_target, is_true_on_policy_enabled, is_tp_invariant_target
-  - `python/sglang/srt/model_executor/model_runner.py` modified +166/-7 (173 lines); hunks: -72,7 +72,10; -112,6 +115,7; symbols: __init__, initialize
-  - `python/sglang/srt/models/qwen3_vl.py` modified +60/-112 (172 lines); hunks: -431,75 +431,73 @@ def rot_pos_emb(; -607,61 +605,6 @@ def bucket_flashinfer_max_seqlen(self, real_max_seqlen: int...; symbols: rot_pos_emb, _get_interpolation_indices, fast_pos_embed_interpolate, _calculate_indices_and_weights
-  - `python/sglang/srt/models/deepseek_v2.py` modified +100/-9 (109 lines); hunks: -152,6 +152,7; -167,8 +168,6; symbols: forward, __init__, op_prepare
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 83 files, +4952/-581, 7494 patch lines available.
+
+- `test/srt/models/test_params_mapping.py` added +292/-0 (292 lines); hunks: -0,0 +1,292; symbols: _make_model, _deepseek_mutate, _deepseek_scale_remap, _glm4lite_mutate
+- `python/sglang/srt/layers/on_policy_utils.py` added +222/-0 (222 lines); hunks: -0,0 +1,222; symbols: _get_server_args, get_rl_on_policy_target, is_true_on_policy_enabled, is_tp_invariant_target
+- `python/sglang/srt/model_executor/model_runner.py` modified +166/-7 (173 lines); hunks: -72,7 +72,10; -112,6 +115,7; symbols: __init__, initialize
+- `python/sglang/srt/models/qwen3_vl.py` modified +60/-112 (172 lines); hunks: -431,75 +431,73 @@ def rot_pos_emb(; -607,61 +605,6 @@ def bucket_flashinfer_max_seqlen(self, real_max_seqlen: int...; symbols: rot_pos_emb, _get_interpolation_indices, fast_pos_embed_interpolate, _calculate_indices_and_weights
+- `python/sglang/srt/models/deepseek_v2.py` modified +100/-9 (109 lines); hunks: -152,6 +152,7; -167,8 +168,6; symbols: forward, __init__, op_prepare
+- `python/sglang/srt/models/qwen3_moe.py` modified +59/-22 (81 lines); hunks: -22,6 +22,7; -54,7 +55,7; symbols: forward_normal, __init__, op_prepare
+- `python/sglang/srt/models/glm4_moe.py` modified +32/-38 (70 lines); hunks: -15,7 +15,6; -1130,9 +1129,37 @@ def __init__(; symbols: __init__, mutate_weight_preload, get_input_embeddings, determine_num_fused_shared_experts
+- `python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_wNa16_moe.py` modified +58/-8 (66 lines); hunks: -17,7 +17,10; -64,7 +67,7 @@ def __init__(self, quant_config: CompressedTensorsConfig, num_...; symbols: __init__, create_weights, process_weights_after_loading
 
 ```diff
 diff -- test/srt/models/test_params_mapping.py
@@ -2814,11 +2810,6 @@ diff -- python/sglang/srt/layers/on_policy_utils.py
 diff -- python/sglang/srt/model_executor/model_runner.py
 @@ -72,7 +72,10 @@
 ```
-
-- Extracted files (not manually reviewed):
-  - tests: `test/srt/models/test_params_mapping.py` added +292/-0
-  - runtime: `python/sglang/srt/layers/on_policy_utils.py` added +222/-0; `python/sglang/srt/model_executor/model_runner.py` modified +166/-7; `python/sglang/srt/models/qwen3_vl.py` modified +60/-112; `python/sglang/srt/models/deepseek_v2.py` modified +100/-9; `python/sglang/srt/models/qwen3_moe.py` modified +59/-22; `python/sglang/srt/models/glm4_moe.py` modified +32/-38
-- Risk and verification: The selected diff files include tests in `test/srt/models/test_params_mapping.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #23731 - Fix Qwen3 MoE double-reduce when DP attention + EP + reduce_scatterv (#23729)
 
@@ -2961,12 +2952,9 @@ diff -- python/sglang/srt/models/qwen3.py
 - Link: https://github.com/sgl-project/sglang/pull/22674
 - Status/date: closed / 2026-05-07
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +2/-0, 9 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/model_loader/loader.py` modified +2/-0 (2 lines); hunks: -215,6 +215,8 @@ def _get_quantization_config(; symbols: _get_quantization_config, touching `_get_quantization_config`.
-- Code diff details:
-  - `python/sglang/srt/model_loader/loader.py` modified +2/-0 (2 lines); hunks: -215,6 +215,8 @@ def _get_quantization_config(; symbols: _get_quantization_config
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +2/-0, 9 patch lines available.
+
+- `python/sglang/srt/model_loader/loader.py` modified +2/-0 (2 lines); hunks: -215,6 +215,8 @@ def _get_quantization_config(; symbols: _get_quantization_config
 
 ```diff
 diff -- python/sglang/srt/model_loader/loader.py
@@ -2974,10 +2962,6 @@ diff -- python/sglang/srt/model_loader/loader.py
 +                    "in_proj_qkvz": ["in_proj_qkv", "in_proj_z"],
 +                    "in_proj_ba": ["in_proj_b", "in_proj_a"],
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/model_loader/loader.py` modified +2/-0
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/model_loader/loader.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #25825 - [Refactor] Pass PP start_layer via model constructor instead of forward_batch.token_to_kv_pool
 
@@ -3369,16 +3353,16 @@ diff -- python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
 - Link: https://github.com/sgl-project/sglang/pull/9147
 - Status/date: closed / 2026-06-10
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 636 files, +14735/-62339, 94998 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/models/phi4mm_utils.py` removed +0/-1917 (1917 lines); hunks: -1,1917 +0,0; symbols: BlockBase, __init__, get_activation, adaptive_enc_mask, touching `BlockBase, __init__, get_activation`; `python/sglang/srt/layers/attention/dual_chunk_flashattention_backend.py` removed +0/-1700 (1700 lines); hunks: -1,1700 +0,0; symbols: DualChunkFlashAttentionMetadata, DualChunkFlashAttentionBackend, __init__, get_sparse_attention_config, touching `DualChunkFlashAttentionMetadata, DualChunkFlashAttentionBackend, __init__`; `python/sglang/srt/entrypoints/openai/serving_responses.py` removed +0/-1273 (1273 lines); hunks: -1,1273 +0,0; symbols: OpenAIServingResponses, __init__, _request_id_prefix, create_responses, touching `OpenAIServingResponses, __init__, _request_id_prefix`; `python/sglang/srt/models/phi4mm_audio.py` removed +0/-1260 (1260 lines); hunks: -1,1260 +0,0; symbols: ConformerEncoderLayer, __init__, forward, TransformerEncoderBase, touching `ConformerEncoderLayer, __init__, forward`.
-- Code diff details:
-  - `python/sglang/srt/models/phi4mm_utils.py` removed +0/-1917 (1917 lines); hunks: -1,1917 +0,0; symbols: BlockBase, __init__, get_activation, adaptive_enc_mask
-  - `python/sglang/srt/layers/attention/dual_chunk_flashattention_backend.py` removed +0/-1700 (1700 lines); hunks: -1,1700 +0,0; symbols: DualChunkFlashAttentionMetadata, DualChunkFlashAttentionBackend, __init__, get_sparse_attention_config
-  - `python/sglang/srt/entrypoints/openai/serving_responses.py` removed +0/-1273 (1273 lines); hunks: -1,1273 +0,0; symbols: OpenAIServingResponses, __init__, _request_id_prefix, create_responses
-  - `python/sglang/srt/models/phi4mm_audio.py` removed +0/-1260 (1260 lines); hunks: -1,1260 +0,0; symbols: ConformerEncoderLayer, __init__, forward, TransformerEncoderBase
-  - `python/sglang/srt/models/gpt_oss.py` removed +0/-1134 (1134 lines); hunks: -1,1134 +0,0; symbols: GptOssConfig, __init__, get_attention_sliding_window_size, GptOssSparseMoeBlock
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 636 files, +14735/-62339, 94998 patch lines available.
+
+- `python/sglang/srt/models/phi4mm_utils.py` removed +0/-1917 (1917 lines); hunks: -1,1917 +0,0; symbols: BlockBase, __init__, get_activation, adaptive_enc_mask
+- `python/sglang/srt/layers/attention/dual_chunk_flashattention_backend.py` removed +0/-1700 (1700 lines); hunks: -1,1700 +0,0; symbols: DualChunkFlashAttentionMetadata, DualChunkFlashAttentionBackend, __init__, get_sparse_attention_config
+- `python/sglang/srt/entrypoints/openai/serving_responses.py` removed +0/-1273 (1273 lines); hunks: -1,1273 +0,0; symbols: OpenAIServingResponses, __init__, _request_id_prefix, create_responses
+- `python/sglang/srt/models/phi4mm_audio.py` removed +0/-1260 (1260 lines); hunks: -1,1260 +0,0; symbols: ConformerEncoderLayer, __init__, forward, TransformerEncoderBase
+- `python/sglang/srt/models/gpt_oss.py` removed +0/-1134 (1134 lines); hunks: -1,1134 +0,0; symbols: GptOssConfig, __init__, get_attention_sliding_window_size, GptOssSparseMoeBlock
+- `python/sglang/srt/layers/moe/ep_moe/layer.py` modified +856/-275 (1131 lines); hunks: -1,53 +1,72; -56,23 +75,80; symbols: _cast_to_e8m0_with_rounding_up, GroupedGemmRunner, __init__, _init_flashinfer_wrapper
+- `python/sglang/srt/models/glm4_moe.py` removed +0/-1112 (1112 lines); hunks: -1,1112 +0,0; symbols: Glm4MoeMLP, __init__, forward, Glm4MoeAttention
+- `python/sglang/srt/models/step3_vl.py` removed +0/-1000 (1000 lines); hunks: -1,1000 +0,0; symbols: Step3TextMLP, __init__, forward, Step3TextMoEMLP
 
 ```diff
 diff -- python/sglang/srt/models/phi4mm_utils.py
@@ -3401,22 +3385,15 @@ diff -- python/sglang/srt/entrypoints/openai/serving_responses.py
 @@ -1,1273 +0,0 @@
 ```
 
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/models/phi4mm_utils.py` removed +0/-1917; `python/sglang/srt/layers/attention/dual_chunk_flashattention_backend.py` removed +0/-1700; `python/sglang/srt/entrypoints/openai/serving_responses.py` removed +0/-1273; `python/sglang/srt/models/phi4mm_audio.py` removed +0/-1260; `python/sglang/srt/models/gpt_oss.py` removed +0/-1134; `python/sglang/srt/layers/moe/ep_moe/layer.py` modified +856/-275
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/phi4mm_utils.py`, `python/sglang/srt/layers/attention/dual_chunk_flashattention_backend.py`, `python/sglang/srt/entrypoints/openai/serving_responses.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
-
 ### PR #22837 - [Bug] Qwen3 reasoning detector silently swallows tool_call when is missing
 
 - Link: https://github.com/sgl-project/sglang/pull/22837
 - Status/date: closed / 2026-06-10
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +43/-0, 57 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `test/registered/unit/parser/test_reasoning_parser.py` modified +42/-0 (42 lines); hunks: -269,6 +269,48 @@ def test_streaming_qwen3_forced_reasoning_format(self):; symbols: test_streaming_qwen3_forced_reasoning_format, test_detect_and_parse_tool_call_without_think_close, test_streaming_tool_call_without_think_close, TestKimiDetector, touching `test_streaming_qwen3_forced_reasoning_format, test_detect_and_parse_tool_call_without_think_close, test_streaming_tool_call_without_think_close`; `python/sglang/srt/parser/reasoning_parser.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__, touching `__init__`.
-- Code diff details:
-  - `test/registered/unit/parser/test_reasoning_parser.py` modified +42/-0 (42 lines); hunks: -269,6 +269,48 @@ def test_streaming_qwen3_forced_reasoning_format(self):; symbols: test_streaming_qwen3_forced_reasoning_format, test_detect_and_parse_tool_call_without_think_close, test_streaming_tool_call_without_think_close, TestKimiDetector
-  - `python/sglang/srt/parser/reasoning_parser.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +43/-0, 57 patch lines available.
+
+- `test/registered/unit/parser/test_reasoning_parser.py` modified +42/-0 (42 lines); hunks: -269,6 +269,48 @@ def test_streaming_qwen3_forced_reasoning_format(self):; symbols: test_streaming_qwen3_forced_reasoning_format, test_detect_and_parse_tool_call_without_think_close, test_streaming_tool_call_without_think_close, TestKimiDetector
+- `python/sglang/srt/parser/reasoning_parser.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__
 
 ```diff
 diff -- test/registered/unit/parser/test_reasoning_parser.py
@@ -3431,11 +3408,6 @@ diff -- python/sglang/srt/parser/reasoning_parser.py
 @@ -242,6 +242,7 @@ def __init__(
 +            tool_start_token="<tool_call>",
 ```
-
-- Extracted files (not manually reviewed):
-  - tests: `test/registered/unit/parser/test_reasoning_parser.py` modified +42/-0
-  - runtime: `python/sglang/srt/parser/reasoning_parser.py` modified +1/-0
-- Risk and verification: The selected diff files include tests in `test/registered/unit/parser/test_reasoning_parser.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #28421 - [3/N][CP] Implement zigzag CP strategy
 
@@ -3658,12 +3630,9 @@ diff -- python/sglang/srt/models/qwen3.py
 - Link: https://github.com/sgl-project/sglang/pull/22450
 - Status/date: closed / 2026-07-06
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +323/-0, 344 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `docs/platforms/ascend/ascend_npu_best_practice.md` modified +323/-0 (323 lines); hunks: -39,6 +39,9 @@ you encounter issues or have any questions, please [open an is...; -53,6 +56,7 @@ you encounter issues or have any questions, please [open an is....
-- Code diff details:
-  - `docs/platforms/ascend/ascend_npu_best_practice.md` modified +323/-0 (323 lines); hunks: -39,6 +39,9 @@ you encounter issues or have any questions, please [open an is...; -53,6 +56,7 @@ you encounter issues or have any questions, please [open an is...
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +323/-0, 344 patch lines available.
+
+- `docs/platforms/ascend/ascend_npu_best_practice.md` modified +323/-0 (323 lines); hunks: -39,6 +39,9 @@ you encounter issues or have any questions, please [open an is...; -53,6 +56,7 @@ you encounter issues or have any questions, please [open an is...
 
 ```diff
 diff -- docs/platforms/ascend/ascend_npu_best_practice.md
@@ -3675,10 +3644,6 @@ diff -- docs/platforms/ascend/ascend_npu_best_practice.md
 +| Qwen3-14B                      | Atlas 800I A3 | 1     | PD Mixed          | 3.5K+1.5K | 50ms  | W8A8 INT8    | [Optimal Configuration](#qwen3-14b-3_5k-1_5k-50ms-on-a3-1-card-mi
 @@ -1864,6 +1868,325 @@ We tested it based on the `RANDOM` dataset.
 ```
-
-- Extracted files (not manually reviewed):
-  - docs: `docs/platforms/ascend/ascend_npu_best_practice.md` modified +323/-0
-- Risk and verification: The matched documentation or recipe is in `docs/platforms/ascend/ascend_npu_best_practice.md`; validation should confirm the documented command still maps to current CLI flags and model repo names.
 
 ### PR #31171 - [CPU] add fused input proj for qwen3.5
 
@@ -3774,16 +3739,14 @@ diff -- python/sglang/srt/models/qwen3_moe.py
 - Link: https://github.com/sgl-project/sglang/pull/20474
 - Status/date: closed / 2026-08-10
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 6 files, +159/-7, 221 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/layers/rotary_embedding/mrope.py` modified +9/-0 (9 lines); hunks: -243,6 +243,15 @@ def forward_npu(; symbols: forward_npu, forward_xpu, get_rope_index, touching `forward_npu, forward_xpu, get_rope_index`; `python/sglang/srt/layers/attention/fla/layernorm_gated.py` modified +4/-0 (4 lines); hunks: -21,11 +21,13; -172,6 +174,8 @@ def _layer_norm_fwd_1pass_kernel(; symbols: _layer_norm_fwd_1pass_kernel, _get_sm_count, touching `_layer_norm_fwd_1pass_kernel, _get_sm_count`; `test/srt/xpu/test_qwen3.py` added +133/-0 (133 lines); hunks: -0,0 +1,133; symbols: TestQwen3, setUpClass, tearDownClass, get_request_json, touching `TestQwen3, setUpClass, tearDownClass`; `docker/xpu.Dockerfile` modified +11/-6 (17 lines); hunks: -20,6 +20,17 @@ ARG SG_LANG_KERNEL_BRANCH=main; -38,12 +49,6 @@ RUN curl -fsSL -v -o miniforge.sh -O https://github.com/conda....
-- Code diff details:
-  - `python/sglang/srt/layers/rotary_embedding/mrope.py` modified +9/-0 (9 lines); hunks: -243,6 +243,15 @@ def forward_npu(; symbols: forward_npu, forward_xpu, get_rope_index
-  - `python/sglang/srt/layers/attention/fla/layernorm_gated.py` modified +4/-0 (4 lines); hunks: -21,11 +21,13; -172,6 +174,8 @@ def _layer_norm_fwd_1pass_kernel(; symbols: _layer_norm_fwd_1pass_kernel, _get_sm_count
-  - `test/srt/xpu/test_qwen3.py` added +133/-0 (133 lines); hunks: -0,0 +1,133; symbols: TestQwen3, setUpClass, tearDownClass, get_request_json
-  - `docker/xpu.Dockerfile` modified +11/-6 (17 lines); hunks: -20,6 +20,17 @@ ARG SG_LANG_KERNEL_BRANCH=main; -38,12 +49,6 @@ RUN curl -fsSL -v -o miniforge.sh -O https://github.com/conda...
-  - `.github/workflows/pr-test-xpu.yml` modified +1/-1 (2 lines); hunks: -120,7 +120,7 @@ jobs:
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 6 files, +159/-7, 221 patch lines available.
+
+- `python/sglang/srt/layers/rotary_embedding/mrope.py` modified +9/-0 (9 lines); hunks: -243,6 +243,15 @@ def forward_npu(; symbols: forward_npu, forward_xpu, get_rope_index
+- `python/sglang/srt/layers/attention/fla/layernorm_gated.py` modified +4/-0 (4 lines); hunks: -21,11 +21,13; -172,6 +174,8 @@ def _layer_norm_fwd_1pass_kernel(; symbols: _layer_norm_fwd_1pass_kernel, _get_sm_count
+- `test/srt/xpu/test_qwen3.py` added +133/-0 (133 lines); hunks: -0,0 +1,133; symbols: TestQwen3, setUpClass, tearDownClass, get_request_json
+- `docker/xpu.Dockerfile` modified +11/-6 (17 lines); hunks: -20,6 +20,17 @@ ARG SG_LANG_KERNEL_BRANCH=main; -38,12 +49,6 @@ RUN curl -fsSL -v -o miniforge.sh -O https://github.com/conda...
+- `.github/workflows/pr-test-xpu.yml` modified +1/-1 (2 lines); hunks: -120,7 +120,7 @@ jobs:
+- `test/srt/run_suite.py` modified +1/-0 (1 lines); hunks: -78,6 +78,7
 
 ```diff
 diff -- python/sglang/srt/layers/rotary_embedding/mrope.py
@@ -3806,24 +3769,14 @@ diff -- test/srt/xpu/test_qwen3.py
 +"""
 ```
 
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/layers/rotary_embedding/mrope.py` modified +9/-0; `python/sglang/srt/layers/attention/fla/layernorm_gated.py` modified +4/-0
-  - tests: `test/srt/xpu/test_qwen3.py` added +133/-0; `test/srt/run_suite.py` modified +1/-0
-  - other: `docker/xpu.Dockerfile` modified +11/-6
-  - ci: `.github/workflows/pr-test-xpu.yml` modified +1/-1
-- Risk and verification: The selected diff files include tests in `test/srt/xpu/test_qwen3.py`, `test/srt/run_suite.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #21412 - [Bugfix] Fix Qwen3 RoPE config compatibility for old-style checkpoints
 
 - Link: https://github.com/sgl-project/sglang/pull/21412
 - Status/date: closed / 2026-08-10
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +2/-2, 18 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/models/qwen3.py` modified +2/-2 (4 lines); hunks: -31,6 +31,7; -216,8 +217,7 @@ def __init__(; symbols: __init__, touching `__init__`.
-- Code diff details:
-  - `python/sglang/srt/models/qwen3.py` modified +2/-2 (4 lines); hunks: -31,6 +31,7; -216,8 +217,7 @@ def __init__(; symbols: __init__
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +2/-2, 18 patch lines available.
+
+- `python/sglang/srt/models/qwen3.py` modified +2/-2 (4 lines); hunks: -31,6 +31,7; -216,8 +217,7 @@ def __init__(; symbols: __init__
 
 ```diff
 diff -- python/sglang/srt/models/qwen3.py
@@ -3835,22 +3788,15 @@ diff -- python/sglang/srt/models/qwen3.py
 +        rope_theta, rope_scaling = get_rope_config(config)
 ```
 
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/models/qwen3.py` modified +2/-2
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/qwen3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
-
 ### PR #21770 - [Apple][MLX][Test] Add Qwen3 correctness and accuracy tests for Apple Silicon
 
 - Link: https://github.com/sgl-project/sglang/pull/21770
 - Status/date: closed / 2026-08-11
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 2 files, +159/-0, 161 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `test/registered/models/test_qwen3_mlx_correctness.py` added +89/-0 (89 lines); hunks: -0,0 +1,89; symbols: TestQwen3MlxCorrectness, setUpClass, tearDownClass, _chat, touching `TestQwen3MlxCorrectness, setUpClass, tearDownClass`; `test/registered/models/test_qwen3_mlx_accuracy.py` added +70/-0 (70 lines); hunks: -0,0 +1,70; symbols: TestQwen3MlxAccuracy, setUpClass, tearDownClass, test_gsm8k_accuracy, touching `TestQwen3MlxAccuracy, setUpClass, tearDownClass`.
-- Code diff details:
-  - `test/registered/models/test_qwen3_mlx_correctness.py` added +89/-0 (89 lines); hunks: -0,0 +1,89; symbols: TestQwen3MlxCorrectness, setUpClass, tearDownClass, _chat
-  - `test/registered/models/test_qwen3_mlx_accuracy.py` added +70/-0 (70 lines); hunks: -0,0 +1,70; symbols: TestQwen3MlxAccuracy, setUpClass, tearDownClass, test_gsm8k_accuracy
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +159/-0, 161 patch lines available.
+
+- `test/registered/models/test_qwen3_mlx_correctness.py` added +89/-0 (89 lines); hunks: -0,0 +1,89; symbols: TestQwen3MlxCorrectness, setUpClass, tearDownClass, _chat
+- `test/registered/models/test_qwen3_mlx_accuracy.py` added +70/-0 (70 lines); hunks: -0,0 +1,70; symbols: TestQwen3MlxAccuracy, setUpClass, tearDownClass, test_gsm8k_accuracy
 
 ```diff
 diff -- test/registered/models/test_qwen3_mlx_correctness.py
@@ -3870,10 +3816,6 @@ diff -- test/registered/models/test_qwen3_mlx_accuracy.py
 +from sglang.test.few_shot_gsm8k import run_eval
 +from sglang.test.test_utils import (
 ```
-
-- Extracted files (not manually reviewed):
-  - tests: `test/registered/models/test_qwen3_mlx_correctness.py` added +89/-0; `test/registered/models/test_qwen3_mlx_accuracy.py` added +70/-0
-- Risk and verification: The selected diff files include tests in `test/registered/models/test_qwen3_mlx_correctness.py`, `test/registered/models/test_qwen3_mlx_accuracy.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #34810 - fix(qwen3): support DeepEP-class backends and early EPLB state
 
@@ -3907,16 +3849,15 @@ diff -- python/sglang/srt/models/qwen3_moe.py
 - Link: https://github.com/sgl-project/sglang/pull/23372
 - Status/date: closed / 2026-08-18
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 7 files, +759/-14, 829 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_attention_mode.py` added +193/-0 (193 lines); hunks: -0,0 +1,193; symbols: TestAscendSpeculativeAttentionMode, setUpClass, start_prefill, start_decode, touching `TestAscendSpeculativeAttentionMode, setUpClass, start_prefill`; `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_multi_npu.py` added +164/-0 (164 lines); hunks: -0,0 +1,164; symbols: TestNpuSpeculativeDraftParams, setUpClass, tearDownClass, test_draft_params_via_server_info, touching `TestNpuSpeculativeDraftParams, setUpClass, tearDownClass`; `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_token_map.py` added +161/-0 (161 lines); hunks: -0,0 +1,161; symbols: TestNpuSpeculativeTokenMap, test_eagle3_ignores_token_map_gsm8k, test_eagle_with_valid_token_map_gsm8k, touching `TestNpuSpeculativeTokenMap, test_eagle3_ignores_token_map_gsm8k, test_eagle_with_valid_token_map_gsm8k`; `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_draft_attention_backend.py` added +110/-0 (110 lines); hunks: -0,0 +1,110; symbols: TestAscendSpeculativeDraftAttentionAndMoeRunner, setUpClass, tearDownClass, test_a_gsm8k, touching `TestAscendSpeculativeDraftAttentionAndMoeRunner, setUpClass, tearDownClass`.
-- Code diff details:
-  - `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_attention_mode.py` added +193/-0 (193 lines); hunks: -0,0 +1,193; symbols: TestAscendSpeculativeAttentionMode, setUpClass, start_prefill, start_decode
-  - `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_multi_npu.py` added +164/-0 (164 lines); hunks: -0,0 +1,164; symbols: TestNpuSpeculativeDraftParams, setUpClass, tearDownClass, test_draft_params_via_server_info
-  - `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_token_map.py` added +161/-0 (161 lines); hunks: -0,0 +1,161; symbols: TestNpuSpeculativeTokenMap, test_eagle3_ignores_token_map_gsm8k, test_eagle_with_valid_token_map_gsm8k
-  - `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_draft_attention_backend.py` added +110/-0 (110 lines); hunks: -0,0 +1,110; symbols: TestAscendSpeculativeDraftAttentionAndMoeRunner, setUpClass, tearDownClass, test_a_gsm8k
-  - `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_moe_a2a_backend.py` added +104/-0 (104 lines); hunks: -0,0 +1,104; symbols: TestAscendSpeculativeMoeA2ABackend, setUpClass, test_a_gsm8k
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 7 files, +759/-14, 829 patch lines available.
+
+- `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_attention_mode.py` added +193/-0 (193 lines); hunks: -0,0 +1,193; symbols: TestAscendSpeculativeAttentionMode, setUpClass, start_prefill, start_decode
+- `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_multi_npu.py` added +164/-0 (164 lines); hunks: -0,0 +1,164; symbols: TestNpuSpeculativeDraftParams, setUpClass, tearDownClass, test_draft_params_via_server_info
+- `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_token_map.py` added +161/-0 (161 lines); hunks: -0,0 +1,161; symbols: TestNpuSpeculativeTokenMap, test_eagle3_ignores_token_map_gsm8k, test_eagle_with_valid_token_map_gsm8k
+- `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_draft_attention_backend.py` added +110/-0 (110 lines); hunks: -0,0 +1,110; symbols: TestAscendSpeculativeDraftAttentionAndMoeRunner, setUpClass, tearDownClass, test_a_gsm8k
+- `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_moe_a2a_backend.py` added +104/-0 (104 lines); hunks: -0,0 +1,104; symbols: TestAscendSpeculativeMoeA2ABackend, setUpClass, test_a_gsm8k
+- `test/registered/ascend/basic_function/speculative_inference/test_npu_eagle3.py` modified +14/-12 (26 lines); hunks: -9,7 +9,7; -64,6 +64,8 @@ def setUpClass(cls):; symbols: setUpClass, test_gsm8k
+- `python/sglang/test/ascend/test_ascend_utils.py` modified +13/-2 (15 lines); hunks: -87,6 +87,12; -207,7 +213,12; symbols: ModelTestConfig
 
 ```diff
 diff -- test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_attention_mode.py
@@ -3939,23 +3880,16 @@ diff -- test/registered/ascend/basic_function/speculative_inference/test_npu_spe
 @@ -0,0 +1,161 @@
 ```
 
-- Extracted files (not manually reviewed):
-  - tests: `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_attention_mode.py` added +193/-0; `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_multi_npu.py` added +164/-0; `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_token_map.py` added +161/-0; `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_draft_attention_backend.py` added +110/-0; `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_moe_a2a_backend.py` added +104/-0; `test/registered/ascend/basic_function/speculative_inference/test_npu_eagle3.py` modified +14/-12
-- Risk and verification: The selected diff files include tests in `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_attention_mode.py`, `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_multi_npu.py`, `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_token_map.py`, `test/registered/ascend/basic_function/speculative_inference/test_npu_speculative_draft_attention_backend.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
-
 ### PR #20127 - [Qwen] Handle tie_word_embeddings for Qwen MoE and Qwen3Next
 
 - Link: https://github.com/sgl-project/sglang/pull/20127
 - Status/date: closed / 2026-08-26
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 3 files, +66/-25, 148 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/models/qwen3_moe.py` modified +25/-8 (33 lines); hunks: -62,7 +62,7; -947,13 +947,20 @@ def __init__(; symbols: __init__, load_weights, touching `__init__, load_weights`; `python/sglang/srt/models/qwen2_moe.py` modified +24/-7 (31 lines); hunks: -743,13 +743,20 @@ def __init__(; -850,6 +857,16 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.T...; symbols: __init__, load_weights, touching `__init__, load_weights`; `python/sglang/srt/models/qwen3_next.py` modified +17/-10 (27 lines); hunks: -888,14 +888,17 @@ def __init__(; -936,9 +939,11 @@ def get_embed_and_head(self):; symbols: __init__, get_embed_and_head, set_embed_and_head, load_weights, touching `__init__, get_embed_and_head, set_embed_and_head`.
-- Code diff details:
-  - `python/sglang/srt/models/qwen3_moe.py` modified +25/-8 (33 lines); hunks: -62,7 +62,7; -947,13 +947,20 @@ def __init__(; symbols: __init__, load_weights
-  - `python/sglang/srt/models/qwen2_moe.py` modified +24/-7 (31 lines); hunks: -743,13 +743,20 @@ def __init__(; -850,6 +857,16 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.T...; symbols: __init__, load_weights
-  - `python/sglang/srt/models/qwen3_next.py` modified +17/-10 (27 lines); hunks: -888,14 +888,17 @@ def __init__(; -936,9 +939,11 @@ def get_embed_and_head(self):; symbols: __init__, get_embed_and_head, set_embed_and_head, load_weights
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +66/-25, 148 patch lines available.
+
+- `python/sglang/srt/models/qwen3_moe.py` modified +25/-8 (33 lines); hunks: -62,7 +62,7; -947,13 +947,20 @@ def __init__(; symbols: __init__, load_weights
+- `python/sglang/srt/models/qwen2_moe.py` modified +24/-7 (31 lines); hunks: -743,13 +743,20 @@ def __init__(; -850,6 +857,16 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.T...; symbols: __init__, load_weights
+- `python/sglang/srt/models/qwen3_next.py` modified +17/-10 (27 lines); hunks: -888,14 +888,17 @@ def __init__(; -936,9 +939,11 @@ def get_embed_and_head(self):; symbols: __init__, get_embed_and_head, set_embed_and_head, load_weights
 
 ```diff
 diff -- python/sglang/srt/models/qwen3_moe.py
@@ -3978,21 +3912,14 @@ diff -- python/sglang/srt/models/qwen3_next.py
 @@ -888,14 +888,17 @@ def __init__(
 ```
 
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/models/qwen3_moe.py` modified +25/-8; `python/sglang/srt/models/qwen2_moe.py` modified +24/-7; `python/sglang/srt/models/qwen3_next.py` modified +17/-10
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/qwen3_moe.py`, `python/sglang/srt/models/qwen2_moe.py`, `python/sglang/srt/models/qwen3_next.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
-
 ### PR #22529 - [Model] Support sliding window attention for Qwen3
 
 - Link: https://github.com/sgl-project/sglang/pull/22529
 - Status/date: closed / 2026-08-28
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 1 files, +29/-0, 71 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `python/sglang/srt/models/qwen3.py` modified +29/-0 (29 lines); hunks: -36,6 +36,17; -71,6 +82,7 @@ def __init__(; symbols: get_attention_sliding_window_size, __init__, touching `get_attention_sliding_window_size, __init__`.
-- Code diff details:
-  - `python/sglang/srt/models/qwen3.py` modified +29/-0 (29 lines); hunks: -36,6 +36,17; -71,6 +82,7 @@ def __init__(; symbols: get_attention_sliding_window_size, __init__
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +29/-0, 71 patch lines available.
+
+- `python/sglang/srt/models/qwen3.py` modified +29/-0 (29 lines); hunks: -36,6 +36,17; -71,6 +82,7 @@ def __init__(; symbols: get_attention_sliding_window_size, __init__
 
 ```diff
 diff -- python/sglang/srt/models/qwen3.py
@@ -4004,10 +3931,6 @@ diff -- python/sglang/srt/models/qwen3.py
 +        return config.sliding_window - 1
 +    else:
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `python/sglang/srt/models/qwen3.py` modified +29/-0
-- Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/qwen3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
 
 ### PR #39126 - [Qwen3.8] Enable NVIDIA NVFP4 on DGX Spark with file-backed PLE and PDL router fix
 
@@ -4447,6 +4370,26 @@ diff -- docs/cookbook/autoregressive/Qwen/Qwen3.mdx
 - Extracted files (not manually reviewed):
   - docs: `docs/cookbook/autoregressive/Qwen/Qwen3.mdx` modified +7/-5
 - Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/Qwen/Qwen3.mdx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #59893 - [Fix] moe: Keep TBO routing rows aligned on padded idle ranks in Qwen3-MoE and MiMo-V2
+
+- Link: https://github.com/sgl-project/sglang/pull/59893
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/qwen3_moe.py`; associated commits `d567be5bf0bb`
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +69/-9, 140 patch lines available.
+
+- `python/sglang/srt/models/qwen3_moe.py` modified +1/-4 (5 lines); hunks: -67,7 +67,6; -409,9 +408,7 @@ def _forward_mega_moe(; symbols: _forward_mega_moe, op_gate
+
+```diff
+diff -- python/sglang/srt/models/qwen3_moe.py
+@@ -67,7 +67,6 @@
+-from sglang.srt.models.utils import is_non_idle_and_non_empty
+@@ -409,9 +408,7 @@ def _forward_mega_moe(
+-        if is_non_idle_and_non_empty(
+-            state.forward_batch.forward_mode, state.hidden_states_mlp_input
+-        ):
++        if state.hidden_states_mlp_input.shape[0] > 0:
+```
 
 ## Gap-Closure Notes
 

@@ -4,8 +4,7 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `recipes/models/mistralai/Mistral-Large-4-1T-A52B.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#68126](https://github.com/vllm-project/vllm/pull/68126), [#68666](https://github.com/vllm-project/vllm/pull/68666) |
-| `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.json` | [#69601](https://github.com/vllm-project/vllm/pull/69601), [#73313](https://github.com/vllm-project/vllm/pull/73313) |
+| `recipes/models/mistralai/Mistral-Large-4-1T-A52B.yaml` | [#64527](https://github.com/vllm-project/vllm/pull/64527), [#64544](https://github.com/vllm-project/vllm/pull/64544), [#64792](https://github.com/vllm-project/vllm/pull/64792), [#67071](https://github.com/vllm-project/vllm/pull/67071), [#68126](https://github.com/vllm-project/vllm/pull/68126), [#68666](https://github.com/vllm-project/vllm/pull/68666) |
 | `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.txt` | [#69601](https://github.com/vllm-project/vllm/pull/69601), [#73313](https://github.com/vllm-project/vllm/pull/73313) |
 | `tests/models/mistral/mistral_large4/amd_specialized_decode/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `tests/models/mistral/mistral_large4/amd_specialized_decode/test_fp8_kv_cache.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
@@ -26,7 +25,7 @@
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/plan/build_key.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/plan/execution.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/plan/layout.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/plan/tiles.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/plan/tiles.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#74297](https://github.com/vllm-project/vllm/pull/74297) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/plan/trace.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/runtime/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/runtime/consensus.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#71884](https://github.com/vllm-project/vllm/pull/71884) |
@@ -35,13 +34,13 @@
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/runtime/step_begin.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/weights/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/weights/config.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/weights/formats.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#69975](https://github.com/vllm-project/vllm/pull/69975) |
+| `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/weights/formats.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#69975](https://github.com/vllm-project/vllm/pull/69975), [#74297](https://github.com/vllm-project/vllm/pull/74297) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/weights/layer.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#69975](https://github.com/vllm-project/vllm/pull/69975) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/weights/packing.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#69975](https://github.com/vllm-project/vllm/pull/69975) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/geometry.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/geometry_config.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/kernel.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#71884](https://github.com/vllm-project/vllm/pull/71884) |
-| `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/layout.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#72653](https://github.com/vllm-project/vllm/pull/72653) |
+| `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/kernel.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#71884](https://github.com/vllm-project/vllm/pull/71884), [#74297](https://github.com/vllm-project/vllm/pull/74297) |
+| `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/layout.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#72653](https://github.com/vllm-project/vllm/pull/72653), [#74297](https://github.com/vllm-project/vllm/pull/74297) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/op.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/variant.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/mistral_large4/amd/specialized_decode/runtime/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
@@ -57,10 +56,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 14
-- Extra PRs preserved from existing docs: 3
-- Total PRs in this document: 17
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 17
+- Extra PRs preserved from existing docs: 1
+- Total PRs in this document: 18
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -85,6 +84,7 @@
 | 2026-12-08 | [#72653](https://github.com/vllm-project/vllm/pull/72653) | merged | [Chore] Burn down the ty baseline: Phase 1, PR 1 (Cleanups) | `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/layout.py`, `vllm/distributed/kv_transfer/kv_connector/v1/moriio/moriio_layout.py` |
 | 2026-12-10 | [#73313](https://github.com/vllm-project/vllm/pull/73313) | merged | [Rust Frontend] Refuse an answer constraint that needs calls without a tool grammar | `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.json`, `rust/src/chat/tests/grammar_replay/Mistral-Large-4-1T-A52B.txt` |
 | 2026-12-12 | [#71719](https://github.com/vllm-project/vllm/pull/71719) | merged | [Bugfix][Spec Decode][PP] Keep the target input embedding on the last PP stage for drafters | `vllm/models/minicpm5_moe/nvidia/model.py`, `vllm/models/qwen3_5/amd/model.py`, `vllm/models/qwen3_5/nvidia/model.py` |
+| 2026-12-15 | [#74297](https://github.com/vllm-project/vllm/pull/74297) | merged | [Refactor] Remove multiple dead code in models | `vllm/models/kimi_k3/nvidia/kv_balanced_mla/kernel.py`, `vllm/models/minimax_m3/amd/glue/kernel.py`, `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/layout.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -639,6 +639,43 @@ diff -- vllm/models/qwen3_5/nvidia/model.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/models/minicpm5_moe/nvidia/model.py` modified +2/-5; `vllm/models/qwen3_5/amd/model.py` modified +2/-5; `vllm/models/qwen3_5/nvidia/model.py` modified +2/-5; `vllm/models/mistral/mistral_large4/nvidia/model.py` modified +1/-3; `vllm/models/deepseek_v4/nvidia/model.py` modified +1/-2; `vllm/models/kimi_k3/nvidia/model.py` modified +1/-2
 - Risk and verification: Runtime changes concentrate in `vllm/models/minicpm5_moe/nvidia/model.py`, `vllm/models/qwen3_5/amd/model.py`, `vllm/models/qwen3_5/nvidia/model.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #74297 - [Refactor] Remove multiple dead code in models
+
+- Link: https://github.com/vllm-project/vllm/pull/74297
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/plan/tiles.py`, `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/weights/formats.py`, `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/kernel.py`, `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/layout.py`; associated commits `924b1288dc9a`
+- Generated inventory (not a manual audit): GitHub files API, 14 files, +0/-332, 469 patch lines available.
+
+- `vllm/models/kimi_k3/nvidia/kv_balanced_mla/kernel.py` modified +0/-98 (98 lines); hunks: -4742,101 +4742,3 @@ def initialize_workspace(; symbols: initialize_workspace, can_implement
+- `vllm/models/minimax_m3/amd/glue/kernel.py` modified +0/-47 (47 lines); hunks: -431,43 +431,6 @@ def resolve(key: GlueBuild) -> GlueBuild:; -1325,16 +1288,6 @@ def peer_row(c, q):; symbols: resolve, tl_participants, peer_row, orouter_row_ctas
+- `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/layout.py` modified +0/-47 (47 lines); hunks: -5,7 +5,6; -93,43 +92,6 @@ def index_fp8_scale_dword(page, row, page_size):; symbols: index_fp8_scale_dword, sparse_cache_rows, paged_row_contract, down_x_words
+- `vllm/models/minimax_m3/nvidia/specialized_decode/kernels/moe/kernel.py` modified +0/-32 (32 lines); hunks: -271,11 +271,6 @@ def _cfg(key: str, default):; -2018,33 +2013,6 @@ def _ar_in_reduce(; symbols: _cfg, _nkb2, _ar_in_reduce, _ar_in_rearm
+- `vllm/models/minimax_m3/nvidia/specialized_decode/kernels/front_kernel.py` modified +0/-25 (25 lines); hunks: -377,19 +377,6 @@ def ldg_nc_b32(addr, *, loc=None, ip=None):; -807,18 +794,6 @@ def poll_x(pend, g0, g1, g2, g3, gw, s0, s1, s2, s3, sw, *,...; symbols: ldg_nc_b32, ldv_v4, ldv_v4_pred, poll_x
+- `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/weights/formats.py` modified +0/-23 (23 lines); hunks: -10,17 +10,6; -30,18 +19,6 @@ def e8m0_to_float(scale: torch.Tensor) -> torch.Tensor:; symbols: float_to_e8m0, e8m0_to_float, _float_to_fp4_codes, dequantize_mxfp4
+- `vllm/models/minimax_m3/nvidia/specialized_decode/kernels/sparse_decode_kernel.py` modified +0/-12 (12 lines); hunks: -409,18 +409,6 @@ def _st_b8(addr, w, *, loc=None, ip=None):; symbols: _st_b8, _red_release_add1, _sts_f32_if
+- `vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/common/plan/tiles.py` modified +0/-10 (10 lines); hunks: -15,16 +15,6; symbols: atom_mxfp4_weight_index, atom_mxfp4_scale_index
+
+```diff
+diff -- vllm/models/kimi_k3/nvidia/kv_balanced_mla/kernel.py
+@@ -4742,101 +4742,3 @@ def initialize_workspace(
+-    @staticmethod
+-    def can_implement(
+-        B: int,
+-        S: int,
+-        K: int,
+-        H: int,
+diff -- vllm/models/minimax_m3/amd/glue/kernel.py
+@@ -431,43 +431,6 @@ def resolve(key: GlueBuild) -> GlueBuild:
+-def tl_participants(
+-    s: int, orouter: bool = False, afinish: bool = False
+-) -> dict[str, list[int]]:
+-    """The CTAs that do the work a stamp closes (the harness reduces min / median / max
+-    over them)."""
+-    seam = list(range(SEAM0, SEAM0 + SEAM_TASKS))
+diff -- vllm/models/mistral/mistral_large4/amd/specialized_decode/mono/layout.py
+@@ -5,7 +5,6 @@
+```
 
 ## Gap-Closure Notes
 

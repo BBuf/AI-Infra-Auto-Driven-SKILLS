@@ -8,24 +8,22 @@
 | `recipes/models/inclusionAI/Ling-3.0-flash.yaml` | no retained PR matched this path |
 | `recipes/models/inclusionAI/Ling-3.0-tiny.yaml` | no retained PR matched this path |
 | `recipes/models/inclusionAI/Ling-3.1-flash.yaml` | no retained PR matched this path |
+| `recipes/models/inclusionAI/Ling-3.3-flash.yaml` | [#77850](https://github.com/vllm-project/vllm/pull/77850) |
 | `tests/models/multimodal/generation/test_bailing_moe_v3_vl.py` | no retained PR matched this path |
 | `tests/models/multimodal/processing/test_bailing_moe_v3_vl.py` | no retained PR matched this path |
-| `tests/parser/engine/test_ling3.py` | no retained PR matched this path |
-| `tests/transformers_utils/test_bailing_moe_v3_vl_config.py` | no retained PR matched this path |
-| `vllm/model_executor/models/bailing_moe_v3.py` | no retained PR matched this path |
-| `vllm/model_executor/models/bailing_moe_v3_mtp.py` | no retained PR matched this path |
-| `vllm/model_executor/models/bailing_moe_v3_vl.py` | no retained PR matched this path |
-| `vllm/parser/ling3.py` | no retained PR matched this path |
-| `vllm/reasoning/ling3_reasoning_parser.py` | no retained PR matched this path |
-| `vllm/tool_parsers/ling3_tool_parser.py` | no retained PR matched this path |
-| `vllm/transformers_utils/configs/bailing_moe_v3_vl.py` | no retained PR matched this path |
+| `tests/parser/engine/test_ling3.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
+| `tests/transformers_utils/test_bailing_moe_v3_vl_config.py` | [#77379](https://github.com/vllm-project/vllm/pull/77379) |
+| `vllm/parser/ling3.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
+| `vllm/reasoning/ling3_reasoning_parser.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
+| `vllm/tool_parsers/ling3_tool_parser.py` | [#51045](https://github.com/vllm-project/vllm/pull/51045) |
+| `vllm/transformers_utils/configs/bailing_moe_v3_vl.py` | [#77379](https://github.com/vllm-project/vllm/pull/77379) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 0
-- Extra PRs preserved from existing docs: 5
-- Total PRs in this document: 5
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 3
+- Extra PRs preserved from existing docs: 4
+- Total PRs in this document: 7
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -38,6 +36,8 @@
 | 2026-08-25 | [#53593](https://github.com/vllm-project/vllm/pull/53593) | merged | [Bugfix] BailingMoeV3 KDA: skip absent metadata during CUDA graph profiling | `vllm/model_executor/models/bailing_moe_v3.py` |
 | 2026-10-14 | [#61642](https://github.com/vllm-project/vllm/pull/61642) | merged | [Bugfix] Fix TP loading of small block-FP8 MLA gates in BailingMoeV3 | `vllm/model_executor/models/bailing_moe_v3.py` |
 | 2026-11-05 | [#65088](https://github.com/vllm-project/vllm/pull/65088) | merged | [Bugfix][Model] Fix Ling3 SwiGLU clamping | `vllm/model_executor/models/bailing_moe_v3.py` |
+| 2026-12-25 | [#77379](https://github.com/vllm-project/vllm/pull/77379) | merged | [Model] Add Ling 3.3 Flash CSA and MLA DSpark support | `vllm/transformers_utils/configs/bailing_moe_v3_vl.py`, `tests/transformers_utils/test_bailing_moe_v3_vl_config.py` |
+| 2026-12-25 | [#77850](https://github.com/vllm-project/vllm/pull/77850) | merged | [Recipe] Add Ling-3.3-flash | `recipes/models/inclusionAI/Ling-3.3-flash.yaml` |
 
 ## Per-PR Diff Audit Cards
 
@@ -196,6 +196,55 @@ diff -- vllm/model_executor/models/bailing_moe_v3.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/bailing_moe_v3.py` modified +3/-1
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/bailing_moe_v3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #77379 - [Model] Add Ling 3.3 Flash CSA and MLA DSpark support
+
+- Link: https://github.com/vllm-project/vllm/pull/77379
+- Status/date: merged / 2026-12-25
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/transformers_utils/test_bailing_moe_v3_vl_config.py`, `vllm/transformers_utils/configs/bailing_moe_v3_vl.py`; associated commits `14ba2347ad3e`
+- Generated inventory (not a manual audit): GitHub files API, 20 files, +2452/-56, 2819 patch lines available.
+
+- `vllm/transformers_utils/configs/bailing_moe_v3_vl.py` modified +22/-14 (36 lines); hunks: -34,20 +34,28 @@ def _normalize_mrope_parameters(; -98,7 +106,7 @@ def __init__(; symbols: _normalize_mrope_parameters, _build_layer_types, BailingMoeV3TextConfig, __init__
+- `tests/transformers_utils/test_bailing_moe_v3_vl_config.py` modified +19/-0 (19 lines); hunks: -9,6 +9,7; -140,6 +141,18 @@ def test_bailing_v3_vl_config_loads_nested_mrope_section(tm...; symbols: test_bailing_v3_vl_config_loads_nested_mrope_section, test_bailing_v3_legacy_text_checkpoint_without_layer_types, test_bailing_v3_text_config_trailing_and_legacy_layers
+
+```diff
+diff -- vllm/transformers_utils/configs/bailing_moe_v3_vl.py
+@@ -34,20 +34,28 @@ def _normalize_mrope_parameters(
+-    layer_group_size: int,
++    layer_group_size: int | list[int],
+-    if layer_group_size <= 0:
+-        raise ValueError(
+-            f"Bailing V3 VL layer_group_size must be positive, got {layer_group_size}"
+-        )
+diff -- tests/transformers_utils/test_bailing_moe_v3_vl_config.py
+@@ -9,6 +9,7 @@
++from tests.config_utils import create_test_model_config
+@@ -140,6 +141,18 @@ def test_bailing_v3_vl_config_loads_nested_mrope_section(tmp_path: Path, field:
++def test_bailing_v3_legacy_text_checkpoint_without_layer_types():
++    config = create_test_model_config(
++        hf_overrides={
++            "architectures": ["BailingMoeV3ForCausalLM"],
+```
+
+### PR #77850 - [Recipe] Add Ling-3.3-flash
+
+- Link: https://github.com/vllm-project/vllm/pull/77850
+- Status/date: merged / 2026-12-25
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/inclusionAI/Ling-3.3-flash.yaml`; associated commits `999a4e760afe`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +171/-0, 172 patch lines available.
+
+- `recipes/models/inclusionAI/Ling-3.3-flash.yaml` added +171/-0 (171 lines); hunks: -0,0 +1,171
+
+```diff
+diff -- recipes/models/inclusionAI/Ling-3.3-flash.yaml
+@@ -0,0 +1,171 @@
++# yaml-language-server: $schema=https://recipes.vllm.ai/recipe.schema.json
++meta:
++  title: "Ling-3.3-flash"
++  slug: "ling-3-3-flash"
++  provider: "inclusionAI"
++  description: "Ling-3.3-flash vision-language MoE with compressed sparse attention, block-FP8 weights, and optional DSpark speculative decoding"
+```
 
 ## Gap-Closure Notes
 

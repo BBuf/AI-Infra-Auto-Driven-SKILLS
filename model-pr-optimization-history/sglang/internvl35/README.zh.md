@@ -6,17 +6,17 @@
 | --- | --- |
 | `docs/cookbook/autoregressive/InternVL/InternVL3.5.mdx` | 未匹配到收录的 PR |
 | `python/sglang/srt/configs/internvl.py` | [#5350](https://github.com/sgl-project/sglang/pull/5350), [#8067](https://github.com/sgl-project/sglang/pull/8067), [#9705](https://github.com/sgl-project/sglang/pull/9705) |
-| `python/sglang/srt/models/internvl.py` | [#5350](https://github.com/sgl-project/sglang/pull/5350), [#6870](https://github.com/sgl-project/sglang/pull/6870), [#9705](https://github.com/sgl-project/sglang/pull/9705), [#13640](https://github.com/sgl-project/sglang/pull/13640), [#13925](https://github.com/sgl-project/sglang/pull/13925), [#15942](https://github.com/sgl-project/sglang/pull/15942), [#16732](https://github.com/sgl-project/sglang/pull/16732), [#19127](https://github.com/sgl-project/sglang/pull/19127) |
+| `python/sglang/srt/models/internvl.py` | [#5350](https://github.com/sgl-project/sglang/pull/5350), [#6870](https://github.com/sgl-project/sglang/pull/6870), [#9705](https://github.com/sgl-project/sglang/pull/9705), [#13640](https://github.com/sgl-project/sglang/pull/13640), [#13925](https://github.com/sgl-project/sglang/pull/13925), [#15942](https://github.com/sgl-project/sglang/pull/15942), [#16732](https://github.com/sgl-project/sglang/pull/16732), [#19127](https://github.com/sgl-project/sglang/pull/19127), [#35304](https://github.com/sgl-project/sglang/pull/35304) |
 | `python/sglang/srt/multimodal/internvl_utils.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/multimodal/internvl_vit_cuda_graph_runner.py` | [#16732](https://github.com/sgl-project/sglang/pull/16732) |
 | `python/sglang/srt/multimodal/processors/internvl.py` | [#9381](https://github.com/sgl-project/sglang/pull/9381), [#9795](https://github.com/sgl-project/sglang/pull/9795), [#10375](https://github.com/sgl-project/sglang/pull/10375), [#15942](https://github.com/sgl-project/sglang/pull/15942), [#17040](https://github.com/sgl-project/sglang/pull/17040), [#19127](https://github.com/sgl-project/sglang/pull/19127), [#19997](https://github.com/sgl-project/sglang/pull/19997) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 14
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 15
 - 原文档显式引用补充 PR 数: 12
-- 当前文档总 PR 数: 26
+- 当前文档总 PR 数: 27
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -50,6 +50,7 @@
 | 2026-05-13 | [#25182](https://github.com/sgl-project/sglang/pull/25182) | merged | chore: add vLLM SPDX copyright headers to ported files | `python/sglang/srt/models/baichuan.py`, `python/sglang/srt/models/commandr.py`, `python/sglang/srt/models/dbrx.py` |
 | 2026-05-22 | [#24751](https://github.com/sgl-project/sglang/pull/24751) | merged | fix(mm): make multimodal data loading non-blocking to prevent health check stalls | `python/sglang/srt/multimodal/processors/base_processor.py`, `python/sglang/srt/multimodal/processors/internvl.py`, `python/sglang/srt/multimodal/processors/minicpm.py` |
 | 2026-06-18 | [#28567](https://github.com/sgl-project/sglang/pull/28567) | merged | Add get_parallel(): a structured accessor for parallel-topology state | `python/sglang/srt/models/apertus.py`, `python/sglang/srt/models/solar.py`, `python/sglang/srt/models/gpt_oss.py` |
+| 2026-12-25 | [#35304](https://github.com/sgl-project/sglang/pull/35304) | merged | [Feat] [XPU] encoder: Support NomicBERT embeddings and InternVL3_5 | `python/sglang/srt/models/internvl.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -58,16 +59,16 @@
 - 链接: https://github.com/sgl-project/sglang/pull/3351
 - 状态/时间: closed / 2025-03-21
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 24 个文件，+4538/-163，可读 patch 5186 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/deepseek_janus_pro.py` added +2174/-0 (2174 lines); hunks: -0,0 +1,2174; symbols: VQ_16, ModelArgs, _ntuple, parse，涉及 `VQ_16, ModelArgs, _ntuple`；`python/sglang/srt/models/internvl.py` added +622/-0 (622 lines); hunks: -0,0 +1,622; symbols: InternVisionEmbeddings, __init__, _get_pos_embed, forward，涉及 `InternVisionEmbeddings, __init__, _get_pos_embed`；`python/sglang/srt/tokenizers/lmtokenizer.py` added +242/-0 (242 lines); hunks: -0,0 +1,242; symbols: InternLM2Tokenizer, __init__, no_prefix_space_tokens, vocab_size，涉及 `InternLM2Tokenizer, __init__, no_prefix_space_tokens`；`python/sglang/srt/configs/janus.py` added +155/-0 (155 lines); hunks: -0,0 +1,155; symbols: DictToObject, __init__, VisionConfig, GenAlignerConfig，涉及 `DictToObject, __init__, VisionConfig`。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/deepseek_janus_pro.py` added +2174/-0 (2174 lines); hunks: -0,0 +1,2174; symbols: VQ_16, ModelArgs, _ntuple, parse
-  - `python/sglang/srt/models/internvl.py` added +622/-0 (622 lines); hunks: -0,0 +1,622; symbols: InternVisionEmbeddings, __init__, _get_pos_embed, forward
-  - `python/sglang/srt/tokenizers/lmtokenizer.py` added +242/-0 (242 lines); hunks: -0,0 +1,242; symbols: InternLM2Tokenizer, __init__, no_prefix_space_tokens, vocab_size
-  - `python/sglang/srt/configs/janus.py` added +155/-0 (155 lines); hunks: -0,0 +1,155; symbols: DictToObject, __init__, VisionConfig, GenAlignerConfig
-  - `python/sglang/srt/models/minicpmv.py` modified +11/-73 (84 lines); hunks: -41,7 +41,6; -51,7 +50,7; symbols: __init__, pad_input_ids
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，24 个文件，+4538/-163，可读补丁 5186 行。
+
+- `python/sglang/srt/models/deepseek_janus_pro.py` added +2174/-0 (2174 lines); hunks: -0,0 +1,2174; symbols: VQ_16, ModelArgs, _ntuple, parse
+- `python/sglang/srt/models/internvl.py` added +622/-0 (622 lines); hunks: -0,0 +1,622; symbols: InternVisionEmbeddings, __init__, _get_pos_embed, forward
+- `python/sglang/srt/tokenizers/lmtokenizer.py` added +242/-0 (242 lines); hunks: -0,0 +1,242; symbols: InternLM2Tokenizer, __init__, no_prefix_space_tokens, vocab_size
+- `python/sglang/srt/configs/janus.py` added +155/-0 (155 lines); hunks: -0,0 +1,155; symbols: DictToObject, __init__, VisionConfig, GenAlignerConfig
+- `python/sglang/srt/models/minicpmv.py` modified +11/-73 (84 lines); hunks: -41,7 +41,6; -51,7 +50,7; symbols: __init__, pad_input_ids
+- `python/sglang/srt/models/qwen2_vl.py` modified +12/-35 (47 lines); hunks: -42,7 +42,10; -402,40 +405,6 @@ def calculate_num_image_tokens(self, image_grid_thw: Tuple[...; symbols: calculate_num_image_tokens, pad_input_ids, __init__
+- `python/sglang/srt/managers/tokenizer_manager.py` modified +6/-2 (8 lines); hunks: -36,7 +36,11; -160,7 +164,7 @@ def __init__(; symbols: __init__
+- `python/sglang/srt/configs/model_config.py` modified +3/-1 (4 lines); hunks: -380,7 +380,7 @@ def _get_and_verify_dtype(; -405,6 +405,8 @@ def is_multimodal_model(model_architectures: List[str]):; symbols: _get_and_verify_dtype, is_generation_model, is_multimodal_model
 
 ```diff
 diff -- python/sglang/srt/models/deepseek_janus_pro.py
@@ -89,10 +90,6 @@ diff -- python/sglang/srt/models/internvl.py
 diff -- python/sglang/srt/tokenizers/lmtokenizer.py
 @@ -0,0 +1,242 @@
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/deepseek_janus_pro.py` added +2174/-0; `python/sglang/srt/models/internvl.py` added +622/-0; `python/sglang/srt/tokenizers/lmtokenizer.py` added +242/-0; `python/sglang/srt/configs/janus.py` added +155/-0; `python/sglang/srt/models/minicpmv.py` modified +11/-73; `python/sglang/srt/models/qwen2_vl.py` modified +12/-35
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/deepseek_janus_pro.py`, `python/sglang/srt/models/internvl.py`, `python/sglang/srt/tokenizers/lmtokenizer.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #5350 - Support InternVL3
 
@@ -138,16 +135,16 @@ diff -- python/sglang/srt/managers/multimodal_processors/internvl.py
 - 链接: https://github.com/sgl-project/sglang/pull/4433
 - 状态/时间: closed / 2025-05-30
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 16 个文件，+1210/-16，可读 patch 1464 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/internvl.py` added +733/-0 (733 lines); hunks: -0,0 +1,733; symbols: FlashAttention, __init__, forward, InternVisionEmbeddings，涉及 `FlashAttention, __init__, forward`；`python/sglang/srt/managers/tokenizer_manager.py` modified +7/-2 (9 lines); hunks: -49,7 +49,11; -187,7 +191,7 @@ def __init__(; symbols: __init__，涉及 `__init__`；`python/sglang/srt/configs/model_config.py` modified +5/-1 (6 lines); hunks: -318,7 +318,10 @@ def _verify_quantization(self) -> None:; -472,6 +475,7 @@ def is_generation_model(model_architectures: List[str], is_e...; symbols: _verify_quantization, get_hf_eos_token_id, is_generation_model，涉及 `_verify_quantization, get_hf_eos_token_id, is_generation_model`；`python/sglang/srt/models/deepseek_janus_pro.py` modified +1/-1 (2 lines); hunks: -1984,7 +1984,7 @@ def forward(; symbols: forward，涉及 `forward`。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/internvl.py` added +733/-0 (733 lines); hunks: -0,0 +1,733; symbols: FlashAttention, __init__, forward, InternVisionEmbeddings
-  - `python/sglang/srt/managers/tokenizer_manager.py` modified +7/-2 (9 lines); hunks: -49,7 +49,11; -187,7 +191,7 @@ def __init__(; symbols: __init__
-  - `python/sglang/srt/configs/model_config.py` modified +5/-1 (6 lines); hunks: -318,7 +318,10 @@ def _verify_quantization(self) -> None:; -472,6 +475,7 @@ def is_generation_model(model_architectures: List[str], is_e...; symbols: _verify_quantization, get_hf_eos_token_id, is_generation_model
-  - `python/sglang/srt/models/deepseek_janus_pro.py` modified +1/-1 (2 lines); hunks: -1984,7 +1984,7 @@ def forward(; symbols: forward
-  - `python/sglang/srt/models/internlm2.py` modified +1/-1 (2 lines); hunks: -114,7 +114,7 @@ def __init__(; symbols: __init__
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，16 个文件，+1210/-16，可读补丁 1464 行。
+
+- `python/sglang/srt/models/internvl.py` added +733/-0 (733 lines); hunks: -0,0 +1,733; symbols: FlashAttention, __init__, forward, InternVisionEmbeddings
+- `python/sglang/srt/managers/tokenizer_manager.py` modified +7/-2 (9 lines); hunks: -49,7 +49,11; -187,7 +191,7 @@ def __init__(; symbols: __init__
+- `python/sglang/srt/configs/model_config.py` modified +5/-1 (6 lines); hunks: -318,7 +318,10 @@ def _verify_quantization(self) -> None:; -472,6 +475,7 @@ def is_generation_model(model_architectures: List[str], is_e...; symbols: _verify_quantization, get_hf_eos_token_id, is_generation_model
+- `python/sglang/srt/models/deepseek_janus_pro.py` modified +1/-1 (2 lines); hunks: -1984,7 +1984,7 @@ def forward(; symbols: forward
+- `python/sglang/srt/models/internlm2.py` modified +1/-1 (2 lines); hunks: -114,7 +114,7 @@ def __init__(; symbols: __init__
+- `python/sglang/srt/managers/image_processors/intern_vl.py` added +230/-0 (230 lines); hunks: -0,0 +1,230; symbols: InternVLImageProcessor, __init__, _process_single_image_task, build_transform
+- `python/sglang/srt/managers/multi_modality_padding.py` modified +123/-0 (123 lines); hunks: -132,3 +132,126 @@ def pad_input_tokens(; symbols: pad_input_tokens, MediaPaddingHelper, provides, MediaPaddingHelperTokenPairs
+- `python/sglang/srt/hf_transformers_utils.py` modified +33/-1 (34 lines); hunks: -19,13 +19,15; -59,6 +61,20; symbols: suppress_transformers_warnings, suppress_warnings, download_from_hf, get_config
 
 ```diff
 diff -- python/sglang/srt/models/internvl.py
@@ -169,10 +166,6 @@ diff -- python/sglang/srt/managers/tokenizer_manager.py
 diff -- python/sglang/srt/configs/model_config.py
 @@ -318,7 +318,10 @@ def _verify_quantization(self) -> None:
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/internvl.py` added +733/-0; `python/sglang/srt/managers/tokenizer_manager.py` modified +7/-2; `python/sglang/srt/configs/model_config.py` modified +5/-1; `python/sglang/srt/models/deepseek_janus_pro.py` modified +1/-1; `python/sglang/srt/models/internlm2.py` modified +1/-1; `python/sglang/srt/managers/image_processors/intern_vl.py` added +230/-0
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/internvl.py`, `python/sglang/srt/managers/tokenizer_manager.py`, `python/sglang/srt/configs/model_config.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #6870 - vlm: adapt internvl to VisionAttention
 
@@ -978,6 +971,26 @@ diff -- python/sglang/srt/models/gpt_oss.py
 - 已读文件:
   - runtime: `python/sglang/srt/models/apertus.py` modified +686/-687; `python/sglang/srt/models/solar.py` modified +28/-27; `python/sglang/srt/models/gpt_oss.py` modified +17/-24; `python/sglang/srt/models/deepseek_v2.py` modified +14/-23; `python/sglang/srt/layers/communicator.py` modified +13/-19; `python/sglang/srt/models/qwen3_moe.py` modified +12/-18
 - 验证与风险: diff 自带测试面 `python/sglang/test/kits/attention_unittest/attention_methods/dense_attention.py`, `python/sglang/test/kits/attention_unittest/attention_methods/dsa_attention.py`, `python/sglang/test/kits/attention_unittest/attention_methods/dsv4_attention.py`, `python/sglang/test/kits/attention_unittest/attention_methods/dual_chunk_attention.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #35304 - [Feat] [XPU] encoder: Support NomicBERT embeddings and InternVL3_5
+
+- 链接: https://github.com/sgl-project/sglang/pull/35304
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/internvl.py`；关联提交 `da2234b05b63`
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+362/-7，可读补丁 425 行。
+
+- `python/sglang/srt/models/internvl.py` modified +22/-3 (25 lines); hunks: -46,11 +46,12; -370,15 +371,21 @@ def forward(; symbols: InternAttention, forward, get_image_feature, get_video_feature
+
+```diff
+diff -- python/sglang/srt/models/internvl.py
+@@ -46,11 +46,12 @@
+-from sglang.srt.utils import is_cuda
++from sglang.srt.utils import is_cuda, is_xpu
++_is_xpu = is_xpu()
+@@ -370,15 +371,21 @@ def forward(
++        vision_max_seqlen = None
++            # XPU only: pass max_seqlen so the backend skips a device->host
+```
 
 ## 补漏结论
 

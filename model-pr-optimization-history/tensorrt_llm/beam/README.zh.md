@@ -21,7 +21,7 @@
 | `tensorrt_llm/_torch/modeling_v2/models/beam/full_model_nvfp4__sm_103__tp4/__init__.py` | [#22286](https://github.com/NVIDIA/TensorRT-LLM/pull/22286) |
 | `tensorrt_llm/_torch/modeling_v2/models/beam/full_model_nvfp4__sm_103__tp4/component.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472), [#22286](https://github.com/NVIDIA/TensorRT-LLM/pull/22286) |
 | `tensorrt_llm/_torch/modeling_v2/models/beam/full_model_nvfp4__sm_103__tp4/expert.py` | [#22286](https://github.com/NVIDIA/TensorRT-LLM/pull/22286) |
-| `tensorrt_llm/_torch/modeling_v2/models/beam/full_model_nvfp4__sm_103__tp4/layout.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472), [#22286](https://github.com/NVIDIA/TensorRT-LLM/pull/22286) |
+| `tensorrt_llm/_torch/modeling_v2/models/beam/full_model_nvfp4__sm_103__tp4/layout.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472), [#22286](https://github.com/NVIDIA/TensorRT-LLM/pull/22286), [#24555](https://github.com/NVIDIA/TensorRT-LLM/pull/24555) |
 | `tensorrt_llm/_torch/modeling_v2/models/beam/full_model_nvfp4__sm_103__tp4/limits.py` | [#21473](https://github.com/NVIDIA/TensorRT-LLM/pull/21473) |
 | `tensorrt_llm/_torch/modeling_v2/models/beam/full_model_nvfp4__sm_103__tp4/loader.py` | [#22286](https://github.com/NVIDIA/TensorRT-LLM/pull/22286) |
 | `tensorrt_llm/_torch/modeling_v2/models/beam/full_model_nvfp4__sm_103__tp4/model.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472), [#21473](https://github.com/NVIDIA/TensorRT-LLM/pull/21473), [#22286](https://github.com/NVIDIA/TensorRT-LLM/pull/22286) |
@@ -45,7 +45,7 @@
 | `tensorrt_llm/_torch/modeling_v2/models/beam/routing.py` | [#21473](https://github.com/NVIDIA/TensorRT-LLM/pull/21473) |
 | `tensorrt_llm/_torch/models/checkpoints/beam/__init__.py` | [#21473](https://github.com/NVIDIA/TensorRT-LLM/pull/21473) |
 | `tensorrt_llm/_torch/models/checkpoints/beam/checkpoint_loader.py` | [#21473](https://github.com/NVIDIA/TensorRT-LLM/pull/21473) |
-| `tensorrt_llm/serve/extensions/beam.py` | [#21473](https://github.com/NVIDIA/TensorRT-LLM/pull/21473) |
+| `tensorrt_llm/serve/extensions/beam.py` | [#21473](https://github.com/NVIDIA/TensorRT-LLM/pull/21473), [#23934](https://github.com/NVIDIA/TensorRT-LLM/pull/23934) |
 | `tests/integration/defs/accuracy/modeling_v2/beam/__init__.py` | [#21473](https://github.com/NVIDIA/TensorRT-LLM/pull/21473) |
 | `tests/integration/defs/accuracy/modeling_v2/beam/full_model_nvfp4__sm_103__tp4/__init__.py` | [#21473](https://github.com/NVIDIA/TensorRT-LLM/pull/21473) |
 | `tests/integration/defs/accuracy/modeling_v2/beam/full_model_nvfp4__sm_103__tp4/test_accuracy.py` | [#21473](https://github.com/NVIDIA/TensorRT-LLM/pull/21473) |
@@ -55,16 +55,16 @@
 | `tests/integration/defs/beam/_components/moe/__init__.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472) |
 | `tests/integration/defs/beam/_components/moe/_moe_reference.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472) |
 | `tests/integration/defs/beam/_components/moe/moe.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472) |
-| `tests/integration/defs/beam/_components/moe/test_moe.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472), [#21473](https://github.com/NVIDIA/TensorRT-LLM/pull/21473), [#22656](https://github.com/NVIDIA/TensorRT-LLM/pull/22656) |
+| `tests/integration/defs/beam/_components/moe/test_moe.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472), [#21473](https://github.com/NVIDIA/TensorRT-LLM/pull/21473), [#22656](https://github.com/NVIDIA/TensorRT-LLM/pull/22656), [#23630](https://github.com/NVIDIA/TensorRT-LLM/pull/23630) |
 | `tests/integration/defs/beam/_components/six_layer_model/__init__.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472) |
-| `tests/integration/defs/beam/_components/six_layer_model/generation.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472) |
-| `tests/integration/defs/beam/_components/six_layer_model/model.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472) |
+| `tests/integration/defs/beam/_components/six_layer_model/generation.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472), [#23630](https://github.com/NVIDIA/TensorRT-LLM/pull/23630) |
+| `tests/integration/defs/beam/_components/six_layer_model/model.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472), [#23630](https://github.com/NVIDIA/TensorRT-LLM/pull/23630) |
 | `tests/integration/defs/beam/_components/six_layer_model/test_cached_generation.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472) |
 | `tests/integration/defs/beam/_components/six_layer_model/test_small_model_prefill.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472) |
 | `tests/integration/defs/beam/_components/sparse_block/__init__.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472) |
 | `tests/integration/defs/beam/_components/sparse_block/_sparse_block_reference.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472) |
 | `tests/integration/defs/beam/_components/sparse_block/block.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472) |
-| `tests/integration/defs/beam/_components/sparse_block/test_sparse_block.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472), [#21473](https://github.com/NVIDIA/TensorRT-LLM/pull/21473), [#22656](https://github.com/NVIDIA/TensorRT-LLM/pull/22656) |
+| `tests/integration/defs/beam/_components/sparse_block/test_sparse_block.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472), [#21473](https://github.com/NVIDIA/TensorRT-LLM/pull/21473), [#22656](https://github.com/NVIDIA/TensorRT-LLM/pull/22656), [#23630](https://github.com/NVIDIA/TensorRT-LLM/pull/23630) |
 | `tests/integration/defs/beam/test_distributed_loading.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472) |
 | `tests/scripts/beam_component_qa.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472) |
 | `tests/unittest/_torch/modeling_v2/models/beam/_beam_component_support.py` | [#21472](https://github.com/NVIDIA/TensorRT-LLM/pull/21472), [#21473](https://github.com/NVIDIA/TensorRT-LLM/pull/21473), [#22656](https://github.com/NVIDIA/TensorRT-LLM/pull/22656) |
@@ -88,10 +88,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
-- git 追溯 PR 数: 6
+- Git 时间线核对至 [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f)（2026-12-26）
+- git 追溯 PR 数: 11
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 6
+- 当前文档总 PR 数: 11
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -105,6 +105,11 @@
 | 2026-11-30 | [#22656](https://github.com/NVIDIA/TensorRT-LLM/pull/22656) | merged | [None][test] Support to check the compatibility between mocks and production definitions in advisory type checks | `tests/unittest/_torch/modeling_v2/models/beam/_beam_component_support.py`, `tests/unittest/_torch/modeling_v2/models/beam/_components/dense_block/test_dense_block.py`, `tests/unittest/_torch/modeling_v2/models/beam/_components/moe_router/test_router.py` |
 | 2026-12-02 | [#21473](https://github.com/NVIDIA/TensorRT-LLM/pull/21473) | merged | [TRTLLM-17362][feat] Integrate Beam with standard serving and public evaluation | `tests/unittest/_torch/modeling_v2/models/beam/_beam_reference.py`, `tests/unittest/_torch/modeling_v2/models/beam/full_model_nvfp4__sm_103__tp4/test_target_contracts.py`, `tests/unittest/_torch/modeling_v2/models/beam/test_component_contracts.py` |
 | 2026-12-07 | [#23399](https://github.com/NVIDIA/TensorRT-LLM/pull/23399) | merged | [https://nvbugs/7192261][fix] Correct Beam README relative links | `tensorrt_llm/_torch/modeling_v2/models/beam/README.md` |
+| 2026-12-14 | [#23630](https://github.com/NVIDIA/TensorRT-LLM/pull/23630) | merged | [None][test] Enable Pyrefly missing-attribute checks in tests | `tests/unittest/_torch/models/checkpoints/beam/test_beam_checkpoint_loader.py`, `tests/integration/defs/beam/_components/sparse_block/test_sparse_block.py`, `tests/integration/defs/beam/_components/moe/test_moe.py` |
+| 2026-12-16 | [#23719](https://github.com/NVIDIA/TensorRT-LLM/pull/23719) | merged | [None][fix] Resolve production Pyrefly name and call diagnostics | `tests/unittest/serve/test_beam_structured_output.py`, `tensorrt_llm/models/convert_utils.py`, `tensorrt_llm/_torch/models/modeling_dflash.py` |
+| 2026-12-19 | [#20781](https://github.com/NVIDIA/TensorRT-LLM/pull/20781) | merged | [TRTLLM-16725][feat] Add Model Streamer checkpoint loading | `tests/unittest/_torch/models/checkpoints/beam/test_beam_checkpoint_loader.py`, `tensorrt_llm/_torch/models/checkpoints/model_streamer/model_loading.py`, `tensorrt_llm/_torch/models/checkpoints/model_streamer/__init__.py` |
+| 2026-12-19 | [#23934](https://github.com/NVIDIA/TensorRT-LLM/pull/23934) | merged | [TRTLLM-17266][refactor] Register tool and reasoning parsers with shared NameRegistry and add DeepSeek-V3.1 / MiniMax-M2 auto coverage | `tests/unittest/llmapi/test_beam_reasoning_parser.py`, `tensorrt_llm/serve/extensions/beam.py`, `tests/unittest/serve/test_beam_structured_output.py` |
+| 2026-12-23 | [#24555](https://github.com/NVIDIA/TensorRT-LLM/pull/24555) | merged | [None][refactor] Move the module name matching out of QuantConfig | `tensorrt_llm/_torch/modeling_v2/models/beam/full_model_nvfp4__sm_103__tp4/layout.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -341,6 +346,169 @@ diff -- tensorrt_llm/_torch/modeling_v2/models/beam/README.md
 - 提取文件（未人工审阅）:
   - runtime: `tensorrt_llm/_torch/modeling_v2/models/beam/README.md` modified +2/-2
 - 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/modeling_v2/models/beam/README.md`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #23630 - [None][test] Enable Pyrefly missing-attribute checks in tests
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23630
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/integration/defs/beam/_components/moe/test_moe.py`, `tests/integration/defs/beam/_components/six_layer_model/generation.py`, `tests/integration/defs/beam/_components/six_layer_model/model.py`, `tests/integration/defs/beam/_components/sparse_block/test_sparse_block.py`, `tests/unittest/_torch/models/checkpoints/beam/test_beam_checkpoint_loader.py`；关联提交 `be0ef84367a5`
+- 自动提取（不是人工审计）: GitHub files API，479 个文件，+3945/-2004，可读补丁 19216 行。
+
+- `tests/unittest/_torch/models/checkpoints/beam/test_beam_checkpoint_loader.py` modified +7/-2 (9 lines); hunks: -94,12 +94,16 @@ def test_missing_preload_interface_clears_previous_success(m...; -112,13 +116,14 @@ def test_worker_pickle_preserves_options_but_not_preloaded...; symbols: test_missing_preload_interface_clears_previous_success, _CustomConfigLoader, test_worker_pickle_preserves_options_but_not_preloaded_state
+- `tests/integration/defs/beam/_components/sparse_block/test_sparse_block.py` modified +6/-7 (13 lines); hunks: -235,9 +235,9 @@ def block_config(**overrides) -> types.SimpleNamespace:; -976,18 +976,17 @@ def test_causal_prefix_independence(record_property, ieee_...; symbols: block_config, test_causal_prefix_independence
+- `tests/integration/defs/beam/_components/moe/test_moe.py` modified +3/-0 (3 lines); hunks: -761,13 +761,16 @@ def test_changed_routing_between_calls(record_property, ie...; symbols: test_changed_routing_between_calls
+- `tests/integration/defs/beam/_components/six_layer_model/generation.py` modified +1/-1 (2 lines); hunks: -256,7 +256,7 @@ class RequestState:; symbols: RequestState, __init__
+- `tests/integration/defs/beam/_components/six_layer_model/model.py` modified +2/-0 (2 lines); hunks: -274,6 +274,8 @@ def check_request(md: TrtllmAttentionMetadata, num_tokens: i...; symbols: check_request
+- `tensorrt_llm/_torch/models/checkpoints/base_weight_loader.py` modified +3/-0 (3 lines); hunks: -23,6 +23,9 @@ class ConsumableWeightsDict:; symbols: ConsumableWeightsDict, __init__
+- `tensorrt_llm/_torch/pyexecutor/py_executor.py` modified +85/-58 (143 lines); hunks: -19,7 +19,7; -58,6 +58,7; symbols: PyExecutor, _initialize_execution, on_detected, _maybe_record_hang_diagnostic_phase
+- `tensorrt_llm/executor/zmq_wire/codec.py` modified +66/-55 (121 lines); hunks: -124,7 +124,7 @@ def put_blob(; -135,10 +135,10 @@ def get_blob(; symbols: put_blob, get_blob, track_shm
+
+```diff
+diff -- tests/unittest/_torch/models/checkpoints/beam/test_beam_checkpoint_loader.py
+@@ -94,12 +94,16 @@ def test_missing_preload_interface_clears_previous_success(model):
++class _CustomConfigLoader(HfConfigLoader):
++    test_setting: str
+-        config_loader = HfConfigLoader()
++        config_loader = _CustomConfigLoader()
+@@ -112,13 +116,14 @@ def test_worker_pickle_preserves_options_but_not_preloaded_state(custom):
+-    assert type(restored.config_loader) is HfConfigLoader
+diff -- tests/integration/defs/beam/_components/sparse_block/test_sparse_block.py
+@@ -235,9 +235,9 @@ def block_config(**overrides) -> types.SimpleNamespace:
+-    fields["rope_parameters"] = {
+-        k: (dict(v) if v else v) for k, v in fields["rope_parameters"].items()
+-    }
++    rope_parameters = fields["rope_parameters"]
++    assert isinstance(rope_parameters, dict)
++    fields["rope_parameters"] = {k: (dict(v) if v else v) for k, v in rope_parameters.items()}
+diff -- tests/integration/defs/beam/_components/moe/test_moe.py
+@@ -761,13 +761,16 @@ def test_changed_routing_between_calls(record_property, ieee_fp32) -> None:
+```
+
+### PR #23719 - [None][fix] Resolve production Pyrefly name and call diagnostics
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23719
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/serve/test_beam_structured_output.py`；关联提交 `7d15eaac32f9`
+- 自动提取（不是人工审计）: GitHub files API，164 个文件，+1248/-801，可读补丁 4734 行。
+
+- `tests/unittest/serve/test_beam_structured_output.py` modified +9/-0 (9 lines); hunks: -73,6 +73,15 @@ def test_tool_validation_is_scoped_to_beam_parser() -> None:; symbols: test_tool_validation_is_scoped_to_beam_parser, test_reject_null_json_schema
+- `tensorrt_llm/models/convert_utils.py` modified +8/-67 (75 lines); hunks: -292,15 +292,12 @@ def has_safetensors(model_dir: str):; -417,9 +414,10 @@ def generate_int8(; symbols: has_safetensors, apply_smoothing, generate_int8
+- `tensorrt_llm/_torch/models/modeling_dflash.py` modified +37/-17 (54 lines); hunks: -1953,12 +1953,7 @@ def dflash_forward(; -1994,8 +1989,9 @@ def dflash_forward(; symbols: dflash_forward
+- `tensorrt_llm/_torch/models/modeling_dspark.py` modified +40/-7 (47 lines); hunks: -90,6 +90,7 @@ class or the edge would become a cycle.; -526,6 +527,36 @@ def _rmsnorm_rope_batched(; symbols: or, _rmsnorm_rope_batched, _DSparkAttentionWeights, _DSparkAttentionParams
+- `tensorrt_llm/_torch/visual_gen/modeling_v2/models/minimax_h3/h3_pipeline/pipeline.py` modified +14/-15 (29 lines); hunks: -312,7 +312,6 @@ def _encode_text_tokens(; -323,20 +322,20 @@ def _encode_text_tokens(; symbols: _encode_text_tokens
+- `tensorrt_llm/_torch/models/musespark_open_finalize_ar.py` modified +8/-8 (16 lines); hunks: -101,6 +101,10 @@ def _dsl_version_supported() -> bool:; -112,17 +116,13 @@ def _dsl_version_supported() -> bool:; symbols: _dsl_version_supported, _pdl_enabled, _asm
+- `tensorrt_llm/_torch/visual_gen/models/wan/transformer_wan.py` modified +3/-10 (13 lines); hunks: -47,15 +47,6; -628,6 +619,8 @@ def forward(; symbols: get_parameter_device, forward, unpatchify
+- `tensorrt_llm/_torch/models/modeling_vila.py` modified +10/-2 (12 lines); hunks: -160,10 +160,17 @@ def process_image(image: Union[Image.Image, torch.Tensor],; -925,8 +932,9 @@ def __init__(self,; symbols: process_image, __init__, config
+
+```diff
+diff -- tests/unittest/serve/test_beam_structured_output.py
+@@ -73,6 +73,15 @@ def test_tool_validation_is_scoped_to_beam_parser() -> None:
++@pytest.mark.parametrize("reasoning_parser", [None, "beam_harmony_text"])
++def test_reject_null_json_schema(reasoning_parser: str | None) -> None:
++    response_format = ResponseFormat(
++        type="json_schema", json_schema={"name": "answer", "schema": None}
++    )
++    with pytest.raises(ValueError, match="schema cannot be null"):
+diff -- tensorrt_llm/models/convert_utils.py
+@@ -292,15 +292,12 @@ def has_safetensors(model_dir: str):
+-def apply_smoothing(
+-        scales: torch.Tensor,
+-        gemm_weights: Union[torch.Tensor, List[torch.Tensor]],
+-        layernorm_weights: Optional[Union[torch.Tensor,
+-                                          List[torch.Tensor]]] = None,
+-        layernorm_bias: Optional[Union[torch.Tensor,
+diff -- tensorrt_llm/_torch/models/modeling_dflash.py
+@@ -1953,12 +1953,7 @@ def dflash_forward(
+```
+
+### PR #20781 - [TRTLLM-16725][feat] Add Model Streamer checkpoint loading
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/20781
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/_torch/models/checkpoints/beam/test_beam_checkpoint_loader.py`；关联提交 `96498a3376bf`
+- 自动提取（不是人工审计）: GitHub files API，30 个文件，+1616/-81，可读补丁 2157 行。
+
+- `tests/unittest/_torch/models/checkpoints/beam/test_beam_checkpoint_loader.py` modified +2/-2 (4 lines); hunks: -22,7 +22,7; -73,7 +73,7 @@ def test_auto_load_populates_beam_target_once():; symbols: test_auto_load_populates_beam_target_once
+- `tensorrt_llm/_torch/models/checkpoints/model_streamer/model_loading.py` added +654/-0 (654 lines); hunks: -0,0 +1,654; symbols: ModelStreamerPlan, ModelStreamerMetricNames, _get_weight_source_map, _world_allgather
+- `tensorrt_llm/_torch/models/checkpoints/model_streamer/__init__.py` added +14/-0 (14 lines); hunks: -0,0 +1,14
+- `tensorrt_llm/_torch/models/checkpoints/hf/weight_loader.py` modified +4/-1 (5 lines); hunks: -55,8 +55,11
+- `tensorrt_llm/_torch/distributed/initialization.py` modified +71/-1 (72 lines); hunks: -5,24 +5,28; -520,6 +524,72 @@ def ensure_lamport_torch_distributed(; symbols: ensure_lamport_torch_distributed, model_streamer_torch_distributed, moe_ep_process_group
+- `tensorrt_llm/_torch/pyexecutor/model_loader.py` modified +62/-9 (71 lines); hunks: -57,6 +57,8; -633,18 +635,28 @@ def _resolve_checkpoint_io_policy(; symbols: _resolve_checkpoint_io_policy, construct_checkpoint_loader, _checkpoint_startup_metadata, _check_post_init_model_compat
+- `tensorrt_llm/llmapi/llm_args.py` modified +31/-3 (34 lines); hunks: -9264,6 +9264,7 @@ class CheckpointIOPolicy(StrEnum):; -10067,9 +10068,15 @@ def validate_mla_skip_correction_config(self) -> 'Torch...; symbols: CheckpointIOPolicy, LoadFormat, validate_mla_skip_correction_config, validate_checkpoint_format
+- `cpp/tensorrt_llm/runtime/ipcNvlsMemory.cu` modified +28/-0 (28 lines); hunks: -30,6 +30,7; -785,6 +786,33 @@ bool ipcNvlsFabricUsable()
+
+```diff
+diff -- tests/unittest/_torch/models/checkpoints/beam/test_beam_checkpoint_loader.py
+@@ -22,7 +22,7 @@
+-from tensorrt_llm.llmapi.llm_args import TorchLlmArgs
++from tensorrt_llm.llmapi.llm_args import CheckpointIOPolicy, TorchLlmArgs
+@@ -73,7 +73,7 @@ def test_auto_load_populates_beam_target_once():
+-        llm_args=None,
++        llm_args=SimpleNamespace(checkpoint_io_policy=CheckpointIOPolicy.AUTO),
+diff -- tensorrt_llm/_torch/models/checkpoints/model_streamer/model_loading.py
+@@ -0,0 +1,654 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""Model Streamer helpers that `ModelLoader` calls for ``checkpoint_io_policy="model_streamer"``.
++Run:ai Model Streamer streams checkpoint data to CPU and GPU, faster than the TRTLLM native loader.
++It has several modes to load data to GPU:
++- Non-distributed mode: each rank streams its required tensors from storage into CPU, then to GPU.
+diff -- tensorrt_llm/_torch/models/checkpoints/model_streamer/__init__.py
+@@ -0,0 +1,14 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+```
+
+### PR #23934 - [TRTLLM-17266][refactor] Register tool and reasoning parsers with shared NameRegistry and add DeepSeek-V3.1 / MiniMax-M2 auto coverage
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23934
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/serve/extensions/beam.py`, `tests/unittest/llmapi/test_beam_reasoning_parser.py`, `tests/unittest/serve/test_beam_structured_output.py`；关联提交 `7f4a8c18431e`
+- 自动提取（不是人工审计）: GitHub files API，137 个文件，+12170/-8599，可读补丁 22610 行。
+
+- `tests/unittest/llmapi/test_beam_reasoning_parser.py` modified +2/-1 (3 lines); hunks: -4,7 +4,8
+- `tensorrt_llm/serve/extensions/beam.py` modified +3/-26 (29 lines); hunks: -12,34 +12,11; symbols: BeamServingExtension, validate_tools, structured_output_format
+- `tests/unittest/serve/test_beam_structured_output.py` modified +19/-7 (26 lines); hunks: -20,7 +20,8; -64,8 +65,9 @@ def test_beam_tools_rejected_before_generation(serve_env, endp...; symbols: test_beam_tools_rejected_before_generation, test_tool_validation_is_scoped_to_beam_parser, test_reject_null_json_schema, test_chat_constraint_starts_at_final_channel
+
+```diff
+diff -- tests/unittest/llmapi/test_beam_reasoning_parser.py
+@@ -4,7 +4,8 @@
+-from tensorrt_llm.llmapi.reasoning_parser import BeamHarmonyTextParser, ReasoningParserFactory
++from tensorrt_llm.llmapi.reasoning import ReasoningParserFactory
++from tensorrt_llm.llmapi.reasoning.beam_harmony_text import BeamHarmonyTextParser
+diff -- tensorrt_llm/serve/extensions/beam.py
+@@ -12,34 +12,11 @@
+-"""Request constraints and structured-output placement for Beam's text format."""
+-from typing import Any
++"""Serving extension for Beam's text format."""
+-_FINAL_CHANNEL_START = "<|channel|>final<|message|>"
+-@register_serving_extension(model_types=("beam",), reasoning_parsers=("beam_harmony_text",))
++@register_serving_extension(model_types=("beam",))
+diff -- tests/unittest/serve/test_beam_structured_output.py
+@@ -20,7 +20,8 @@
+-from tensorrt_llm.llmapi.reasoning_parser import BeamHarmonyTextParser
++from tensorrt_llm.llmapi.reasoning import ReasoningParserFactory
++from tensorrt_llm.llmapi.reasoning.beam_harmony_text import BeamHarmonyTextParser
+```
+
+### PR #24555 - [None][refactor] Move the module name matching out of QuantConfig
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24555
+- 状态/时间: merged / 2026-12-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/beam/full_model_nvfp4__sm_103__tp4/layout.py`；关联提交 `8e46e2f8063f`
+- 自动提取（不是人工审计）: GitHub files API，6 个文件，+45/-34，可读补丁 170 行。
+
+- `tensorrt_llm/_torch/modeling_v2/models/beam/full_model_nvfp4__sm_103__tp4/layout.py` modified +3/-4 (7 lines); hunks: -275,14 +275,13 @@ def check_recipe(quant_config: Any, specs: Mapping[str, An...; symbols: check_recipe
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/beam/full_model_nvfp4__sm_103__tp4/layout.py
+@@ -275,14 +275,13 @@ def check_recipe(quant_config: Any, specs: Mapping[str, Any]) -> dict:
+-    from tensorrt_llm.models.modeling_utils import QuantConfig
++    from tensorrt_llm.models.modeling_utils import module_name_matches
+-    excluded = QuantConfig(exclude_modules=patterns).is_module_excluded_from_quantization
+-    wrongly_excluded = [m for m in quantized if excluded(m)]
++    wrongly_excluded = [m for m in quantized if module_name_matches(m, patterns)]
+-    not_excluded = [m for m in kept if not excluded(m)]
+```
 
 ## 补漏结论
 

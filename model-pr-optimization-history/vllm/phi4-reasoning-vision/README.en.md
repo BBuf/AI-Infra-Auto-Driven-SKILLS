@@ -4,13 +4,13 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `vllm/model_executor/models/phi4siglip.py` | [#69223](https://github.com/vllm-project/vllm/pull/69223) |
+| `vllm/model_executor/models/phi4siglip.py` | [#38306](https://github.com/vllm-project/vllm/pull/38306), [#69223](https://github.com/vllm-project/vllm/pull/69223) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 1
-- Extra PRs preserved from existing docs: 1
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 2
+- Extra PRs preserved from existing docs: 0
 - Total PRs in this document: 2
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

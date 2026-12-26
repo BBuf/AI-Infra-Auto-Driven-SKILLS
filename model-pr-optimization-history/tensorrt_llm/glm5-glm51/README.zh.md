@@ -1,4 +1,24 @@
-# TensorRT-LLM GLM-5 Series (5/5.1/5.2/5.3-Flash) 模型 PR 优化历史
+# TensorRT-LLM GLM-5 Series 模型 PR 优化历史
+
+## 2026-12-26 · 开启确定性模式后，GLM-5.2 为什么跳过四卡 B300 的 TEP4 实现
+
+[PR #24355](https://github.com/NVIDIA/TensorRT-LLM/pull/24355) 于 2026-12-21 07:11:37 UTC 合入。
+完整阅读了 `227bb83c38f98e5a0ec351fe2b4f942b334c935e` 的 29 行 diff，2 个文件，+7/−0。
+
+GLM-5.2 NVFP4 在四卡 B300 上有一条 TEP4 路径，注意力做四路张量并行，专家做四路专家并行。
+[FC2 的融合写回](https://github.com/NVIDIA/TensorRT-LLM/blob/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f/tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/kernels/moe/moe_grouped_gemm_finalize_fusion.py#L37-L45)把多个专家对同一 token 的贡献用 BF16 原子加累积到同一行。
+每次运行时加法顺序可能不同，舍入结果也会跟着变。
+
+`FORCE_DETERMINISTIC=1` 和 `FORCE_MOE_KERNEL_DETERMINISTIC=1` 任开一个，[ModelConfig](https://github.com/NVIDIA/TensorRT-LLM/blob/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f/tensorrt_llm/_torch/model_config.py#L768-L772) 就会把 `moe_disable_finalize_fusion` 设为真。
+即使检查点满足其他条件，[routing.py](https://github.com/NVIDIA/TensorRT-LLM/blob/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f/tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/routing.py#L412-L437)（+5/−0）现在也会在这个标志为真时抛出 `NoTarget`。
+[上层解析器](https://github.com/NVIDIA/TensorRT-LLM/blob/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f/tensorrt_llm/_torch/modeling_v2/_router_index.py#L601-L643)在 `auto` 模式下返回 `None`，引擎回退到内置实现。若指定 `require`，则报 `ValueError`。
+
+[CPU 回归测试](https://github.com/NVIDIA/TensorRT-LLM/blob/227bb83c38f98e5a0ec351fe2b4f942b334c935e/tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/test_routing.py#L981-L1019)（+2/−0）把第 0 层的索引器设为 `full`，后面 77 层设为 `shared`。
+这组配置原本能选中 TEP4。只把禁用融合的标志改为真，`auto` 就会跳过它。
+
+**本地检查。** 在 CPU 上提取路由逻辑，模拟 SM103、FP8 KV、无投机解码，用替身提供设备信息、检查点元数据和目标类。
+分别单独打开两个开关，修复前的父提交在两种模式下都选中 TEP4，合入提交和 `84054dc4` 在 `auto` 下返回 `None`，在 `require` 下报 `ValueError`。
+两个开关都不设时，三个版本在两种模式下都选中 TEP4。这里只验证了路由选择，未运行 GPU 算子。
 
 ## 模型实现文件覆盖
 
@@ -84,14 +104,14 @@
 | `tensorrt_llm/_torch/modeling_v2/models/glm5_next/glm_5_3_flash_nvfp4__sm_10x__tp4/csrc/gemm.cpp` | [#21019](https://github.com/NVIDIA/TensorRT-LLM/pull/21019) |
 | `tensorrt_llm/_torch/modeling_v2/models/glm5_next/glm_5_3_flash_nvfp4__sm_10x__tp4/csrc/gemm.h` | [#21019](https://github.com/NVIDIA/TensorRT-LLM/pull/21019) |
 | `tensorrt_llm/_torch/modeling_v2/models/glm5_next/glm_5_3_flash_nvfp4__sm_10x__tp4/csrc/kernels/allreduce.cu` | [#21019](https://github.com/NVIDIA/TensorRT-LLM/pull/21019) |
-| ... | 887 more files omitted from table; all were used for git tracing. |
+| ... | 894 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
-- git 追溯 PR 数: 41
+- Git 时间线核对至 [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f)（2026-12-26）
+- git 追溯 PR 数: 43
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 41
+- 当前文档总 PR 数: 43
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -140,6 +160,8 @@
 | 2026-12-07 | [#23370](https://github.com/NVIDIA/TensorRT-LLM/pull/23370) | merged | [None][test] Add GLM-5.3-Flash NVFP4 AgentX and FP8 ModelingV2 GB300 perf-sanity cases | `tests/scripts/perf-sanity/aggregated/gb300_glm53_flash_nvfp4_agentx_grace_blackwell.yaml`, `tests/scripts/perf-sanity/aggregated/gb300_glm53_flash_fp8_grace_blackwell.yaml` |
 | 2026-12-10 | [#22499](https://github.com/NVIDIA/TensorRT-LLM/pull/22499) | merged | [TRTLLM-14889][feat] Qualify GLM-5 (DSA + FP8 block-scale MoE) on SM90 for MX | `tests/unittest/_torch/pyexecutor/test_model_loader_mx_glm5.py`, `tensorrt_llm/_torch/models/checkpoints/mx/model_loading.py`, `tensorrt_llm/_torch/weight_sharing/post_transform_profiles.py` |
 | 2026-12-11 | [#23608](https://github.com/NVIDIA/TensorRT-LLM/pull/23608) | merged | [TRTLLM-18573][fix] Restore GLM-5.2 NVFP4 high-throughput warmup | `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/attention/backend.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/moe/megamoe.py` |
+| 2026-12-15 | [#23479](https://github.com/NVIDIA/TensorRT-LLM/pull/23479) | merged | [None][feat] Support BF16 weight loading and allow_partial_loading in Glm5Next | `tensorrt_llm/_torch/models/modeling_glm5_next.py`, `tensorrt_llm/_torch/models/modeling_glm5_next_vision.py`, `tests/unittest/_torch/modeling/test_glm5_next_contracts.py` |
+| 2026-12-21 | [#24355](https://github.com/NVIDIA/TensorRT-LLM/pull/24355) | merged | [#24354][fix] Respect FORCE_DETERMINISTIC when routing GLM-5.2 on B300 | `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/routing.py`, `tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/test_routing.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1638,6 +1660,62 @@ diff -- tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107
 - 提取文件（未人工审阅）:
   - runtime: `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/attention/backend.py` modified +16/-6; `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/modeling.py` modified +2/-0; `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/moe/megamoe.py` modified +2/-0
 - 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/attention/backend.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/moe/megamoe.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #23479 - [None][feat] Support BF16 weight loading and allow_partial_loading in Glm5Next
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23479
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_glm5_next.py`, `tensorrt_llm/_torch/models/modeling_glm5_next_vision.py`, `tests/unittest/_torch/modeling/test_glm5_next_contracts.py`；关联提交 `52cf057266a6`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+743/-48，可读补丁 979 行。
+
+- `tensorrt_llm/_torch/models/modeling_glm5_next.py` modified +280/-43 (323 lines); hunks: -56,7 +56,7; -640,20 +640,83 @@ def requires_kv_cache_manager_v2(pretrained_config: Any =...; symbols: requires_kv_cache_manager_v2, _load_device, pre_reload_weights, post_load_weights
+- `tensorrt_llm/_torch/models/modeling_glm5_next_vision.py` modified +46/-5 (51 lines); hunks: -345,6 +345,7 @@ def __init__(self, model_config: ModelConfig[PretrainedConfi...; -353,6 +354,10 @@ def __init__(self, model_config: ModelConfig[PretrainedConf...; symbols: __init__, project_merged, _refresh_downsample_weight, post_load_weights
+- `tests/unittest/_torch/modeling/test_glm5_next_contracts.py` modified +417/-0 (417 lines); hunks: -1895,3 +1895,420 @@ def set_batch(num_tokens, seed):; symbols: set_batch, test_glm5_next_bf16_and_partial_loading, _FakeKDA, __init__
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_glm5_next.py
+@@ -56,7 +56,7 @@
+-from ..modules.linear import Linear, TensorParallelMode
++from ..modules.linear import Linear, NVFP4LinearMethod, TensorParallelMode
+@@ -640,20 +640,83 @@ def requires_kv_cache_manager_v2(pretrained_config: Any = None) -> bool:
++    def _load_device(self) -> torch.device:
++        return torch.device("cuda", torch.cuda.current_device())
++    def pre_reload_weights(self) -> None:
+diff -- tensorrt_llm/_torch/models/modeling_glm5_next_vision.py
+@@ -345,6 +345,7 @@ def __init__(self, model_config: ModelConfig[PretrainedConfig]) -> None:
++        local_context_dim = context_dim // mapping.tp_size
+@@ -353,6 +354,10 @@ def __init__(self, model_config: ModelConfig[PretrainedConfig]) -> None:
++            fused_weight_shard_indices_mapping={
++                "gate": (0, local_context_dim),
++                "up": (local_context_dim, local_context_dim),
++            },
+diff -- tests/unittest/_torch/modeling/test_glm5_next_contracts.py
+@@ -1895,3 +1895,420 @@ def set_batch(num_tokens, seed):
+```
+
+### PR #24355 - [#24354][fix] Respect FORCE_DETERMINISTIC when routing GLM-5.2 on B300
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24355
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/routing.py`, `tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/test_routing.py`；关联提交 `227bb83c38f9`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+7/-0，可读补丁 21 行。
+
+- `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/routing.py` modified +5/-0 (5 lines); hunks: -424,6 +424,11 @@ def route(; symbols: route
+- `tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/test_routing.py` modified +2/-0 (2 lines); hunks: -1011,6 +1011,8 @@ def test_tep4_requires_indexer_schedule(; symbols: test_tep4_requires_indexer_schedule
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/routing.py
+@@ -424,6 +424,11 @@ def route(
++            if model_config.moe_disable_finalize_fusion:
++                raise NoTarget(
++                    "ModelingV2Glm52Nvfp4Sm103Tep4 requires the fused MoE finalize "
++                    "(moe_disable_finalize_fusion / FORCE_DETERMINISTIC is not supported)"
++                )
+diff -- tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/test_routing.py
+@@ -1011,6 +1011,8 @@ def test_tep4_requires_indexer_schedule(
++        model_config.moe_disable_finalize_fusion = True
++        assert modeling_v2_resolve(model_config, _llm_args("auto")) is None
+```
 
 ## 补漏结论
 

@@ -42,7 +42,7 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
 - git 追溯 PR 数: 7
 - 原文档显式引用补充 PR 数: 100
 - 当前文档总 PR 数: 107
@@ -710,13 +710,10 @@ diff -- python/sglang/test/run_eval.py
 - 链接: https://github.com/sgl-project/sglang/pull/17320
 - 状态/时间: closed / 2026-01-19
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+14/-16，可读 patch 56 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse，涉及 `detect_and_parse`；`examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14。
-- 代码 diff 细节:
-  - `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse
-  - `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+14/-16，可读补丁 56 行。
+
+- `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse
+- `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14
 
 ```diff
 diff -- python/sglang/srt/function_call/deepseekv32_detector.py
@@ -736,24 +733,16 @@ diff -- examples/chat_template/tool_chat_template_deepseekv32.jinja
 -      {%- if not ns.is_first %}
 -        {%- if message['content'] is none %}
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4
-  - docs: `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/deepseekv32_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #17141 - fix: Fixed the issue where "finish_reason":"stop" appeared when calling the tool and the tool was in the content.
 
 - 链接: https://github.com/sgl-project/sglang/pull/17141
 - 状态/时间: closed / 2026-01-22
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+14/-16，可读 patch 56 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse，涉及 `detect_and_parse`；`examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14。
-- 代码 diff 细节:
-  - `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse
-  - `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+14/-16，可读补丁 56 行。
+
+- `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse
+- `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14
 
 ```diff
 diff -- python/sglang/srt/function_call/deepseekv32_detector.py
@@ -773,24 +762,16 @@ diff -- examples/chat_template/tool_chat_template_deepseekv32.jinja
 -      {%- if not ns.is_first %}
 -        {%- if message['content'] is none %}
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4
-  - docs: `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/deepseekv32_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #17558 - fix: Fixed the issue where "finish_reason":"stop" appeared when calling the tool and the tool was in the content.
 
 - 链接: https://github.com/sgl-project/sglang/pull/17558
 - 状态/时间: closed / 2026-01-24
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+14/-16，可读 patch 56 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse，涉及 `detect_and_parse`；`examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14。
-- 代码 diff 细节:
-  - `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse
-  - `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+14/-16，可读补丁 56 行。
+
+- `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4 (12 lines); hunks: -195,12 +195,16 @@ def detect_and_parse(self, text: str, tools: list[Tool]) -...; symbols: detect_and_parse
+- `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12 (18 lines); hunks: -22,7 +22,7; -41,20 +41,14
 
 ```diff
 diff -- python/sglang/srt/function_call/deepseekv32_detector.py
@@ -810,11 +791,6 @@ diff -- examples/chat_template/tool_chat_template_deepseekv32.jinja
 -      {%- if not ns.is_first %}
 -        {%- if message['content'] is none %}
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/function_call/deepseekv32_detector.py` modified +8/-4
-  - docs: `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +6/-12
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/deepseekv32_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #21593 - Fix tool call constrained decoding and parsing for models with native formats
 
@@ -989,16 +965,16 @@ diff -- python/sglang/srt/server_args.py
 - 链接: https://github.com/sgl-project/sglang/pull/22950
 - 状态/时间: closed / 2026-04-21
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 11 个文件，+597/-64，可读 patch 850 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0 (8 lines); hunks: -19,6 +19,10 @@ def __init__(; -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):; symbols: __init__, BaseReasoningFormatDetector, providing, MiniMaxAppendThinkDetector，涉及 `__init__, BaseReasoningFormatDetector, providing`；`python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__，涉及 `__init__`；`test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0 (238 lines); hunks: -0,0 +1,238; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator，涉及 `_MockReqToTokenPool, __init__, write`；`test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0 (220 lines); hunks: -0,0 +1,220; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator，涉及 `_MockReqToTokenPool, __init__, write`。
-- 代码 diff 细节:
-  - `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0 (8 lines); hunks: -19,6 +19,10 @@ def __init__(; -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):; symbols: __init__, BaseReasoningFormatDetector, providing, MiniMaxAppendThinkDetector
-  - `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__
-  - `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0 (238 lines); hunks: -0,0 +1,238; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator
-  - `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0 (220 lines); hunks: -0,0 +1,220; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator
-  - `python/sglang/srt/mem_cache/mamba_radix_cache.py` modified +62/-50 (112 lines); hunks: -28,7 +28,6; -45,6 +44,7; symbols: cache_finished_req, _skip_cache_unfinished_req
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，11 个文件，+597/-64，可读补丁 850 行。
+
+- `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0 (8 lines); hunks: -19,6 +19,10 @@ def __init__(; -395,6 +399,10 @@ class MiniMaxAppendThinkDetector(BaseReasoningFormatDetector):; symbols: __init__, BaseReasoningFormatDetector, providing, MiniMaxAppendThinkDetector
+- `python/sglang/srt/configs/model_config.py` modified +1/-0 (1 lines); hunks: -242,6 +242,7 @@ def __init__(; symbols: __init__
+- `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0 (238 lines); hunks: -0,0 +1,238; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator
+- `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0 (220 lines); hunks: -0,0 +1,220; symbols: _MockReqToTokenPool, __init__, write, _MockAllocator
+- `python/sglang/srt/mem_cache/mamba_radix_cache.py` modified +62/-50 (112 lines); hunks: -28,7 +28,6; -45,6 +44,7; symbols: cache_finished_req, _skip_cache_unfinished_req
+- `python/sglang/srt/mem_cache/radix_cache_cpp.py` modified +27/-14 (41 lines); hunks: -16,6 +16,7; -176,23 +177,28 @@ def cache_finished_req(self, req: Req, is_insert: bool = T...; symbols: cache_finished_req, cache_unfinished_req, pretty_print
+- `python/sglang/srt/mem_cache/common.py` modified +22/-0 (22 lines); hunks: -462,6 +462,28 @@ def alloc_for_decode(batch: ScheduleBatch, token_per_req: i...; symbols: alloc_for_decode, maybe_strip_thinking_tokens, release_kv_cache
+- `python/sglang/srt/mem_cache/radix_cache.py` modified +7/-0 (7 lines); hunks: -52,6 +52,7; -478,6 +479,9 @@ def cache_finished_req(self, req: Req, is_insert: bool = True):; symbols: cache_finished_req, cache_unfinished_req
 
 ```diff
 diff -- python/sglang/srt/parser/reasoning_parser.py
@@ -1020,11 +996,6 @@ diff -- test/registered/unit/mem_cache/test_radix_cache_thinking.py
 +from sglang.srt.mem_cache.cache_init_params import CacheInitParams
 +from sglang.srt.mem_cache.common import maybe_strip_thinking_tokens
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/parser/reasoning_parser.py` modified +8/-0; `python/sglang/srt/configs/model_config.py` modified +1/-0; `python/sglang/srt/mem_cache/mamba_radix_cache.py` modified +62/-50; `python/sglang/srt/mem_cache/radix_cache_cpp.py` modified +27/-14; `python/sglang/srt/mem_cache/common.py` modified +22/-0; `python/sglang/srt/mem_cache/radix_cache.py` modified +7/-0
-  - tests: `test/registered/unit/mem_cache/test_radix_cache_thinking.py` added +238/-0; `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py` added +220/-0
-- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/mem_cache/test_radix_cache_thinking.py`, `test/registered/unit/mem_cache/test_radix_cache_thinking_gated.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #22774 - [MUSA][16/N] Add MUSA backend support for layers and DeepSeek models (V2/V3/R1)
 
@@ -3910,12 +3881,9 @@ diff -- python/sglang/srt/models/deepseek_v2.py
 - 链接: https://github.com/sgl-project/sglang/pull/21739
 - 状态/时间: closed / 2026-08-11
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+163/-19，可读 patch 270 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `docs/platforms/ascend/ascend_npu_best_practice.md` modified +163/-19 (182 lines); hunks: -20,6 +20,7 @@ you encounter issues or have any questions, please [open an is...; -177,7 +178,148 @@ We tested it based on the `RANDOM` dataset.。
-- 代码 diff 细节:
-  - `docs/platforms/ascend/ascend_npu_best_practice.md` modified +163/-19 (182 lines); hunks: -20,6 +20,7 @@ you encounter issues or have any questions, please [open an is...; -177,7 +178,148 @@ We tested it based on the `RANDOM` dataset.
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+163/-19，可读补丁 270 行。
+
+- `docs/platforms/ascend/ascend_npu_best_practice.md` modified +163/-19 (182 lines); hunks: -20,6 +20,7 @@ you encounter issues or have any questions, please [open an is...; -177,7 +178,148 @@ We tested it based on the `RANDOM` dataset.
 
 ```diff
 diff -- docs/platforms/ascend/ascend_npu_best_practice.md
@@ -3928,23 +3896,16 @@ diff -- docs/platforms/ascend/ascend_npu_best_practice.md
 +DeployMode: PD Separation
 ```
 
-- 提取文件（未人工审阅）:
-  - docs: `docs/platforms/ascend/ascend_npu_best_practice.md` modified +163/-19
-- 验证与风险: 该 PR 主要落在文档/示例 `docs/platforms/ascend/ascend_npu_best_practice.md`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
-
 ### PR #17761 - fix: missing Assistant token after tool output in DeepSeek v3.1/v3.2 chat templates
 
 - 链接: https://github.com/sgl-project/sglang/pull/17761
 - 状态/时间: closed / 2026-08-19
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+79/-2，可读 patch 102 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `test/manual/test_deepseek_chat_templates.py` modified +77/-0 (77 lines); hunks: -313,6 +313,83 @@ def test_tool_call_with_content(self):; symbols: test_tool_call_with_content, test_assistant_marker_after_tool_output，涉及 `test_tool_call_with_content, test_assistant_marker_after_tool_output`；`examples/chat_template/tool_chat_template_deepseekv31.jinja` modified +1/-1 (2 lines); hunks: -60,7 +60,7；`examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +1/-1 (2 lines); hunks: -57,7 +57,7。
-- 代码 diff 细节:
-  - `test/manual/test_deepseek_chat_templates.py` modified +77/-0 (77 lines); hunks: -313,6 +313,83 @@ def test_tool_call_with_content(self):; symbols: test_tool_call_with_content, test_assistant_marker_after_tool_output
-  - `examples/chat_template/tool_chat_template_deepseekv31.jinja` modified +1/-1 (2 lines); hunks: -60,7 +60,7
-  - `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +1/-1 (2 lines); hunks: -57,7 +57,7
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+79/-2，可读补丁 102 行。
+
+- `test/manual/test_deepseek_chat_templates.py` modified +77/-0 (77 lines); hunks: -313,6 +313,83 @@ def test_tool_call_with_content(self):; symbols: test_tool_call_with_content, test_assistant_marker_after_tool_output
+- `examples/chat_template/tool_chat_template_deepseekv31.jinja` modified +1/-1 (2 lines); hunks: -60,7 +60,7
+- `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +1/-1 (2 lines); hunks: -57,7 +57,7
 
 ```diff
 diff -- test/manual/test_deepseek_chat_templates.py
@@ -3965,22 +3926,14 @@ diff -- examples/chat_template/tool_chat_template_deepseekv32.jinja
 +    {%- if ns.is_last_user or ns.is_tool %}
 ```
 
-- 提取文件（未人工审阅）:
-  - tests: `test/manual/test_deepseek_chat_templates.py` modified +77/-0
-  - docs: `examples/chat_template/tool_chat_template_deepseekv31.jinja` modified +1/-1; `examples/chat_template/tool_chat_template_deepseekv32.jinja` modified +1/-1
-- 验证与风险: 选中的变更文件包含测试 `test/manual/test_deepseek_chat_templates.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
-
 ### PR #18236 - Fix function call arguments missing in streaming mode for DeepSeek V3.1
 
 - 链接: https://github.com/sgl-project/sglang/pull/18236
 - 状态/时间: closed / 2026-08-20
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+21/-3，可读 patch 57 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/function_call/deepseekv31_detector.py` modified +21/-3 (24 lines); hunks: -52,6 +52,7 @@ def __init__(self):; -111,6 +112,18 @@ def parse_streaming_increment(; symbols: __init__, has_tool_call, parse_streaming_increment，涉及 `__init__, has_tool_call, parse_streaming_increment`。
-- 代码 diff 细节:
-  - `python/sglang/srt/function_call/deepseekv31_detector.py` modified +21/-3 (24 lines); hunks: -52,6 +52,7 @@ def __init__(self):; -111,6 +112,18 @@ def parse_streaming_increment(; symbols: __init__, has_tool_call, parse_streaming_increment
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+21/-3，可读补丁 57 行。
+
+- `python/sglang/srt/function_call/deepseekv31_detector.py` modified +21/-3 (24 lines); hunks: -52,6 +52,7 @@ def __init__(self):; -111,6 +112,18 @@ def parse_streaming_increment(; symbols: __init__, has_tool_call, parse_streaming_increment
 
 ```diff
 diff -- python/sglang/srt/function_call/deepseekv31_detector.py
@@ -3993,21 +3946,14 @@ diff -- python/sglang/srt/function_call/deepseekv31_detector.py
 +            # Find the first tool call marker
 ```
 
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/function_call/deepseekv31_detector.py` modified +21/-3
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/function_call/deepseekv31_detector.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
-
 ### PR #22433 - [Test] Add unit tests for DeepSeekV31Detector
 
 - 链接: https://github.com/sgl-project/sglang/pull/22433
 - 状态/时间: closed / 2026-08-27
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+314/-0，可读 patch 315 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `test/registered/unit/function_call/test_deepseekv31_detector.py` added +314/-0 (314 lines); hunks: -0,0 +1,314; symbols: _wrap_single, _make_tools, TestDeepSeekV31DetectorHasToolCall, setUp，涉及 `_wrap_single, _make_tools, TestDeepSeekV31DetectorHasToolCall`。
-- 代码 diff 细节:
-  - `test/registered/unit/function_call/test_deepseekv31_detector.py` added +314/-0 (314 lines); hunks: -0,0 +1,314; symbols: _wrap_single, _make_tools, TestDeepSeekV31DetectorHasToolCall, setUp
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+314/-0，可读补丁 315 行。
+
+- `test/registered/unit/function_call/test_deepseekv31_detector.py` added +314/-0 (314 lines); hunks: -0,0 +1,314; symbols: _wrap_single, _make_tools, TestDeepSeekV31DetectorHasToolCall, setUp
 
 ```diff
 diff -- test/registered/unit/function_call/test_deepseekv31_detector.py
@@ -4020,23 +3966,16 @@ diff -- test/registered/unit/function_call/test_deepseekv31_detector.py
 +    <｜tool▁calls▁end｜>
 ```
 
-- 提取文件（未人工审阅）:
-  - tests: `test/registered/unit/function_call/test_deepseekv31_detector.py` added +314/-0
-- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/function_call/test_deepseekv31_detector.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
-
 ### PR #22981 - [Test] Add unit tests for 7 missing function call detectors
 
 - 链接: https://github.com/sgl-project/sglang/pull/22981
 - 状态/时间: closed / 2026-09-18
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+1015/-0，可读 patch 1059 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `test/registered/unit/function_call/test_function_call_parser.py` modified +958/-0 (958 lines); hunks: -7,10 +7,12; -23,13 +25,18; symbols: setUp, test_has_tool_call, test_detect_and_parse_single, test_detect_and_parse_multiple，涉及 `setUp, test_has_tool_call, test_detect_and_parse_single`；`test/manual/openai_server/function_call/test_tool_choice.py` modified +57/-0 (57 lines); hunks: -890,5 +890,62 @@ def setUpClass(cls):; symbols: setUpClass, TestToolChoiceWithConstrainedDecoding, test_tool_choice_required_strict_finish_reason，涉及 `setUpClass, TestToolChoiceWithConstrainedDecoding, test_tool_choice_required_strict_finish_reason`；`test/registered/unit/function_call/test_kimik2_detector.py` renamed +0/-0 (0 lines)。
-- 代码 diff 细节:
-  - `test/registered/unit/function_call/test_function_call_parser.py` modified +958/-0 (958 lines); hunks: -7,10 +7,12; -23,13 +25,18; symbols: setUp, test_has_tool_call, test_detect_and_parse_single, test_detect_and_parse_multiple
-  - `test/manual/openai_server/function_call/test_tool_choice.py` modified +57/-0 (57 lines); hunks: -890,5 +890,62 @@ def setUpClass(cls):; symbols: setUpClass, TestToolChoiceWithConstrainedDecoding, test_tool_choice_required_strict_finish_reason
-  - `test/registered/unit/function_call/test_kimik2_detector.py` renamed +0/-0 (0 lines)
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+1015/-0，可读补丁 1059 行。
+
+- `test/registered/unit/function_call/test_function_call_parser.py` modified +958/-0 (958 lines); hunks: -7,10 +7,12; -23,13 +25,18; symbols: setUp, test_has_tool_call, test_detect_and_parse_single, test_detect_and_parse_multiple
+- `test/manual/openai_server/function_call/test_tool_choice.py` modified +57/-0 (57 lines); hunks: -890,5 +890,62 @@ def setUpClass(cls):; symbols: setUpClass, TestToolChoiceWithConstrainedDecoding, test_tool_choice_required_strict_finish_reason
+- `test/registered/unit/function_call/test_kimik2_detector.py` renamed +0/-0 (0 lines)
 
 ```diff
 diff -- test/registered/unit/function_call/test_function_call_parser.py
@@ -4056,10 +3995,6 @@ diff -- test/manual/openai_server/function_call/test_tool_choice.py
 +    """
 +    @classmethod
 ```
-
-- 提取文件（未人工审阅）:
-  - tests: `test/registered/unit/function_call/test_function_call_parser.py` modified +958/-0; `test/manual/openai_server/function_call/test_tool_choice.py` modified +57/-0; `test/registered/unit/function_call/test_kimik2_detector.py` renamed +0/-0
-- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/function_call/test_function_call_parser.py`, `test/manual/openai_server/function_call/test_tool_choice.py`, `test/registered/unit/function_call/test_kimik2_detector.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #43544 - [Fix] function_call: Match the first buffered call in DeepSeek V3/V3.1 streaming
 

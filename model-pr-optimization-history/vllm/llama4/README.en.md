@@ -4,23 +4,25 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `examples/tool_chat_template_llama4_json.jinja` | no retained PR matched this path |
-| `examples/tool_chat_template_llama4_pythonic.jinja` | no retained PR matched this path |
-| `tests/models/multimodal/processing/test_llama4.py` | [#71322](https://github.com/vllm-project/vllm/pull/71322) |
+| `examples/tool_chat_template_llama4_json.jinja` | [#16428](https://github.com/vllm-project/vllm/pull/16428) |
+| `examples/tool_chat_template_llama4_pythonic.jinja` | [#16463](https://github.com/vllm-project/vllm/pull/16463), [#17917](https://github.com/vllm-project/vllm/pull/17917) |
+| `tests/models/multimodal/generation/test_llama4.py` | [#73302](https://github.com/vllm-project/vllm/pull/73302) |
+| `tests/models/multimodal/generation_ppl_test/test_llama4.py` | [#73302](https://github.com/vllm-project/vllm/pull/73302) |
+| `tests/models/multimodal/processing/test_llama4.py` | [#16113](https://github.com/vllm-project/vllm/pull/16113), [#71322](https://github.com/vllm-project/vllm/pull/71322) |
 | `tests/models/multimodal/processing/test_mllama4.py` | [#67813](https://github.com/vllm-project/vllm/pull/67813) |
 | `tests/tool_parsers/test_llama4_pythonic_tool_parser.py` | no retained PR matched this path |
-| `vllm/model_executor/layers/rotary_embedding/llama4_vision_rope.py` | no retained PR matched this path |
-| `vllm/model_executor/models/llama4.py` | [#65987](https://github.com/vllm-project/vllm/pull/65987) |
-| `vllm/model_executor/models/llama4_eagle.py` | no retained PR matched this path |
-| `vllm/model_executor/models/mllama4.py` | [#67813](https://github.com/vllm-project/vllm/pull/67813), [#71322](https://github.com/vllm-project/vllm/pull/71322) |
+| `vllm/model_executor/layers/rotary_embedding/llama4_vision_rope.py` | [#25145](https://github.com/vllm-project/vllm/pull/25145), [#25889](https://github.com/vllm-project/vllm/pull/25889), [#26790](https://github.com/vllm-project/vllm/pull/26790), [#30709](https://github.com/vllm-project/vllm/pull/30709) |
+| `vllm/model_executor/models/llama4.py` | [#16113](https://github.com/vllm-project/vllm/pull/16113), [#16311](https://github.com/vllm-project/vllm/pull/16311), [#16439](https://github.com/vllm-project/vllm/pull/16439), [#16512](https://github.com/vllm-project/vllm/pull/16512), [#16801](https://github.com/vllm-project/vllm/pull/16801), [#17315](https://github.com/vllm-project/vllm/pull/17315), [#19997](https://github.com/vllm-project/vllm/pull/19997), [#20419](https://github.com/vllm-project/vllm/pull/20419), [#20788](https://github.com/vllm-project/vllm/pull/20788), [#21499](https://github.com/vllm-project/vllm/pull/21499), [#22691](https://github.com/vllm-project/vllm/pull/22691), [#22701](https://github.com/vllm-project/vllm/pull/22701), ... (21 total) |
+| `vllm/model_executor/models/llama4_eagle.py` | [#20591](https://github.com/vllm-project/vllm/pull/20591), [#20788](https://github.com/vllm-project/vllm/pull/20788), [#27136](https://github.com/vllm-project/vllm/pull/27136), [#29926](https://github.com/vllm-project/vllm/pull/29926), [#57633](https://github.com/vllm-project/vllm/pull/57633) |
+| `vllm/model_executor/models/mllama4.py` | [#16113](https://github.com/vllm-project/vllm/pull/16113), [#16201](https://github.com/vllm-project/vllm/pull/16201), [#16365](https://github.com/vllm-project/vllm/pull/16365), [#16746](https://github.com/vllm-project/vllm/pull/16746), [#18368](https://github.com/vllm-project/vllm/pull/18368), [#20419](https://github.com/vllm-project/vllm/pull/20419), [#22021](https://github.com/vllm-project/vllm/pull/22021), [#22107](https://github.com/vllm-project/vllm/pull/22107), [#25961](https://github.com/vllm-project/vllm/pull/25961), [#28602](https://github.com/vllm-project/vllm/pull/28602), [#30709](https://github.com/vllm-project/vllm/pull/30709), [#35147](https://github.com/vllm-project/vllm/pull/35147), ... (18 total) |
 | `vllm/tool_parsers/llama4_pythonic_tool_parser.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 3
-- Extra PRs preserved from existing docs: 61
-- Total PRs in this document: 64
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 45
+- Extra PRs preserved from existing docs: 20
+- Total PRs in this document: 65
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -92,6 +94,7 @@
 | 2026-11-10 | [#65987](https://github.com/vllm-project/vllm/pull/65987) | merged | [Bugfix] Make fused MoE expert weights contiguous before GPU copy in Llama-4 | `vllm/model_executor/models/llama4.py` |
 | 2026-11-16 | [#67813](https://github.com/vllm-project/vllm/pull/67813) | merged | [Bugfix][Multimodal] Llama 4: honor per-request max_patches | `tests/models/multimodal/processing/test_mllama4.py`, `vllm/model_executor/models/mllama4.py` |
 | 2026-12-10 | [#71322](https://github.com/vllm-project/vllm/pull/71322) | merged | [EPD] Support Llama 4 image metadata-only inputs | `tests/models/multimodal/processing/test_llama4.py`, `vllm/model_executor/models/mllama4.py` |
+| 2026-12-15 | [#73302](https://github.com/vllm-project/vllm/pull/73302) | merged | [MM] Support mm_device_do_normalize for Llama 4 | `tests/models/multimodal/generation/test_llama4.py`, `tests/models/multimodal/generation_ppl_test/test_llama4.py`, `vllm/model_executor/models/mllama4.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -2241,6 +2244,38 @@ diff -- vllm/model_executor/models/mllama4.py
   - tests: `tests/models/multimodal/processing/test_llama4.py` modified +162/-0
   - runtime: `vllm/model_executor/models/mllama4.py` modified +110/-20
 - Risk and verification: The selected diff files include tests in `tests/models/multimodal/processing/test_llama4.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #73302 - [MM] Support mm_device_do_normalize for Llama 4
+
+- Link: https://github.com/vllm-project/vllm/pull/73302
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/generation/test_llama4.py`, `tests/models/multimodal/generation_ppl_test/test_llama4.py`, `vllm/model_executor/models/mllama4.py`; associated commits `8df9f239fd69`
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +140/-2, 191 patch lines available.
+
+- `tests/models/multimodal/generation/test_llama4.py` added +78/-0 (78 lines); hunks: -0,0 +1,78; symbols: _record_vision_inputs, record, _pop_vision_inputs, test_vision_input_matches_hf
+- `tests/models/multimodal/generation_ppl_test/test_llama4.py` added +51/-0 (51 lines); hunks: -0,0 +1,51; symbols: test_ppl
+- `vllm/model_executor/models/mllama4.py` modified +10/-2 (12 lines); hunks: -42,6 +42,7; -816,6 +817,7 @@ class Llama4ForConditionalGeneration(; symbols: Llama4ForConditionalGeneration, get_placeholder_str, __init__, encode_image_chunks
+
+```diff
+diff -- tests/models/multimodal/generation/test_llama4.py
+@@ -0,0 +1,78 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++from functools import partial
++import pytest
++import torch
++from transformers import AutoProcessor
+diff -- tests/models/multimodal/generation_ppl_test/test_llama4.py
+@@ -0,0 +1,51 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++import pytest
++from tests.models.utils import GenerateModelInfo
++from tests.utils import large_gpu_mark
++from .ppl_utils import vqa_ppl_test
+diff -- vllm/model_executor/models/mllama4.py
+@@ -42,6 +42,7 @@
+```
 
 ## Gap-Closure Notes
 

@@ -4,13 +4,13 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `vllm/model_executor/models/iquest_loopcoder.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66834](https://github.com/vllm-project/vllm/pull/66834), [#69703](https://github.com/vllm-project/vllm/pull/69703) |
+| `vllm/model_executor/models/iquest_loopcoder.py` | [#31575](https://github.com/vllm-project/vllm/pull/31575), [#31916](https://github.com/vllm-project/vllm/pull/31916), [#32064](https://github.com/vllm-project/vllm/pull/32064), [#33063](https://github.com/vllm-project/vllm/pull/33063), [#43167](https://github.com/vllm-project/vllm/pull/43167), [#51665](https://github.com/vllm-project/vllm/pull/51665), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#52147](https://github.com/vllm-project/vllm/pull/52147), [#54079](https://github.com/vllm-project/vllm/pull/54079), [#58550](https://github.com/vllm-project/vllm/pull/58550), [#64528](https://github.com/vllm-project/vllm/pull/64528), [#66834](https://github.com/vllm-project/vllm/pull/66834), ... (13 total) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 3
-- Extra PRs preserved from existing docs: 11
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 13
+- Extra PRs preserved from existing docs: 1
 - Total PRs in this document: 14
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

@@ -4,16 +4,16 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `python/tokenspeed/runtime/models/longcat_flash.py` | [#1](https://github.com/lightseekorg/tokenspeed/pull/1), [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582), [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952), [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973) |
-| `test/runtime/models/test_longcat_flash.py` | [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582), [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952), [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973) |
+| `python/tokenspeed/runtime/models/longcat_flash.py` | [#1](https://github.com/lightseekorg/tokenspeed/pull/1), [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582), [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952), [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973), [#4694](https://github.com/lightseekorg/tokenspeed/pull/4694) |
+| `test/runtime/models/test_longcat_flash.py` | [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582), [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952), [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973), [#4694](https://github.com/lightseekorg/tokenspeed/pull/4694) |
 | `tokenspeed-kernel/test/ops/test_longcat_lsa_topk.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c) on 2026-12-12
-- Git-traced PRs: 4
+- Git timeline checked through [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc) on 2026-12-26
+- Git-traced PRs: 5
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 4
+- Total PRs in this document: 5
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -25,6 +25,7 @@
 | 2026-09-19 | [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582) | merged | fix(longcat): select precomputed SwiGLU expert routing | `test/runtime/models/test_longcat_flash.py`, `python/tokenspeed/runtime/models/longcat_flash.py` |
 | 2026-10-04 | [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952) | merged | fix(longcat): keep the attention branches in the dense row layout under attention DP | `test/runtime/models/test_longcat_flash.py`, `python/tokenspeed/runtime/models/longcat_flash.py` |
 | 2026-10-04 | [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973) | merged | fix(longcat): count the identity zero-expert residual once under MoE TP/EP | `test/runtime/models/test_longcat_flash.py`, `python/tokenspeed/runtime/models/longcat_flash.py` |
+| 2026-12-15 | [#4694](https://github.com/lightseekorg/tokenspeed/pull/4694) | merged | refactor(longcat): run the LongCat backbone on the base loop | `python/tokenspeed/runtime/models/longcat_flash.py`, `test/runtime/models/test_longcat_flash.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -161,6 +162,35 @@ diff -- python/tokenspeed/runtime/models/longcat_flash.py
   - tests: `test/runtime/models/test_longcat_flash.py` modified +76/-13
   - runtime: `python/tokenspeed/runtime/models/longcat_flash.py` modified +34/-5
 - Risk and verification: The diff ships test coverage in `test/runtime/models/test_longcat_flash.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4694 - refactor(longcat): run the LongCat backbone on the base loop
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4694
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/longcat_flash.py`, `test/runtime/models/test_longcat_flash.py`; associated commits `6674471e61a4`
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +132/-118, 356 patch lines available.
+
+- `python/tokenspeed/runtime/models/longcat_flash.py` modified +29/-91 (120 lines); hunks: -66,19 +66,14; -98,7 +93,12; symbols: _init_comm, forward, _RuntimeLongcatModel, __init__
+- `test/runtime/models/test_longcat_flash.py` modified +98/-7 (105 lines); hunks: -555,11 +555,8 @@ def moe(hidden, num_global_tokens, max_num_tokens_per_gpu):; -576,19 +573,113 @@ def _run(self, *, mapping, local_tokens: int):; symbols: moe, _run, _inputs
+
+```diff
+diff -- python/tokenspeed/runtime/models/longcat_flash.py
+@@ -66,19 +66,14 @@
+-from tokenspeed.runtime.layers.vocab_parallel_embedding import (
+-    VocabParallelEmbedding as _VocabParallelEmbedding,
+-)
++from tokenspeed.runtime.models.base import BaseTransformerModel as _BaseTransformerModel
+-from tokenspeed.runtime.models.base.transformer_model import (
+-    notify_target_capture as _notify_target_capture,
+diff -- test/runtime/models/test_longcat_flash.py
+@@ -555,11 +555,8 @@ def moe(hidden, num_global_tokens, max_num_tokens_per_gpu):
+-    def _run(self, *, mapping, local_tokens: int):
+-        from tokenspeed.runtime.distributed import comm_manager as comm_module
+-        rows_seen: dict = {}
+-        layer = self._layer(mapping, rows_seen)
++    def _inputs(self, mapping, layer, local_tokens: int):
++        """The forward context, and the layer input in the previous layer's layout."""
+```
 
 ## Gap-Closure Notes
 

@@ -6,24 +6,25 @@
 | --- | --- |
 | `recipes/models/baidu/ERNIE-4.5-21B-A3B-PT.yaml` | no retained PR matched this path |
 | `recipes/models/baidu/ERNIE-4.5-VL-28B-A3B-PT.yaml` | no retained PR matched this path |
-| `tests/model_executor/test_ernie45_vl_mrope.py` | no retained PR matched this path |
+| `tests/model_executor/test_ernie45_vl_mrope.py` | [#39753](https://github.com/vllm-project/vllm/pull/39753) |
+| `tests/models/multimodal/generation_ppl_test/test_ernie45_vl.py` | [#73308](https://github.com/vllm-project/vllm/pull/73308), [#75270](https://github.com/vllm-project/vllm/pull/75270), [#75577](https://github.com/vllm-project/vllm/pull/75577) |
 | `tests/models/multimodal/processing/test_ernie45_vl.py` | [#68122](https://github.com/vllm-project/vllm/pull/68122) |
-| `tests/reasoning/test_ernie45_reasoning_parser.py` | no retained PR matched this path |
+| `tests/reasoning/test_ernie45_reasoning_parser.py` | [#25027](https://github.com/vllm-project/vllm/pull/25027) |
 | `tests/tool_parsers/test_ernie45_moe_tool_parser.py` | no retained PR matched this path |
-| `vllm/model_executor/layers/rotary_embedding/ernie45_vl_rope.py` | no retained PR matched this path |
-| `vllm/model_executor/models/ernie45_moe.py` | [#65983](https://github.com/vllm-project/vllm/pull/65983) |
-| `vllm/model_executor/models/ernie45_vl.py` | [#66937](https://github.com/vllm-project/vllm/pull/66937), [#68122](https://github.com/vllm-project/vllm/pull/68122) |
-| `vllm/model_executor/models/ernie45_vl_moe.py` | no retained PR matched this path |
-| `vllm/model_executor/models/ernie_mtp.py` | [#69087](https://github.com/vllm-project/vllm/pull/69087) |
-| `vllm/reasoning/ernie45_reasoning_parser.py` | no retained PR matched this path |
+| `vllm/model_executor/layers/rotary_embedding/ernie45_vl_rope.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#55942](https://github.com/vllm-project/vllm/pull/55942) |
+| `vllm/model_executor/models/ernie45_moe.py` | [#20220](https://github.com/vllm-project/vllm/pull/20220), [#21586](https://github.com/vllm-project/vllm/pull/21586), [#21717](https://github.com/vllm-project/vllm/pull/21717), [#22100](https://github.com/vllm-project/vllm/pull/22100), [#25936](https://github.com/vllm-project/vllm/pull/25936), [#26684](https://github.com/vllm-project/vllm/pull/26684), [#27316](https://github.com/vllm-project/vllm/pull/27316), [#65983](https://github.com/vllm-project/vllm/pull/65983) |
+| `vllm/model_executor/models/ernie45_vl.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#24074](https://github.com/vllm-project/vllm/pull/24074), [#31274](https://github.com/vllm-project/vllm/pull/31274), [#39753](https://github.com/vllm-project/vllm/pull/39753), [#45254](https://github.com/vllm-project/vllm/pull/45254), [#51461](https://github.com/vllm-project/vllm/pull/51461), [#66937](https://github.com/vllm-project/vllm/pull/66937), [#68122](https://github.com/vllm-project/vllm/pull/68122), [#73308](https://github.com/vllm-project/vllm/pull/73308), [#75270](https://github.com/vllm-project/vllm/pull/75270), [#75577](https://github.com/vllm-project/vllm/pull/75577) |
+| `vllm/model_executor/models/ernie45_vl_moe.py` | [#22514](https://github.com/vllm-project/vllm/pull/22514), [#24074](https://github.com/vllm-project/vllm/pull/24074), [#25936](https://github.com/vllm-project/vllm/pull/25936), [#26885](https://github.com/vllm-project/vllm/pull/26885), [#67057](https://github.com/vllm-project/vllm/pull/67057), [#75270](https://github.com/vllm-project/vllm/pull/75270), [#75577](https://github.com/vllm-project/vllm/pull/75577) |
+| `vllm/model_executor/models/ernie_mtp.py` | [#22169](https://github.com/vllm-project/vllm/pull/22169), [#69087](https://github.com/vllm-project/vllm/pull/69087) |
+| `vllm/reasoning/ernie45_reasoning_parser.py` | [#25027](https://github.com/vllm-project/vllm/pull/25027), [#27973](https://github.com/vllm-project/vllm/pull/27973), [#46255](https://github.com/vllm-project/vllm/pull/46255) |
 | `vllm/tool_parsers/ernie45_tool_parser.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 4
-- Extra PRs preserved from existing docs: 27
-- Total PRs in this document: 31
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 27
+- Extra PRs preserved from existing docs: 8
+- Total PRs in this document: 35
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -62,6 +63,10 @@
 | 2026-11-16 | [#66937](https://github.com/vllm-project/vllm/pull/66937) | merged | [Bugfix][Multimodal] Profile ERNIE-4.5-VL with the largest admitted video | `vllm/model_executor/models/ernie45_vl.py` |
 | 2026-11-17 | [#68122](https://github.com/vllm-project/vllm/pull/68122) | merged | [Bugfix][Multimodal] Size the ERNIE-4.5-VL image budget from the processor's pixel limits | `vllm/model_executor/models/ernie45_vl.py`, `tests/models/multimodal/processing/test_ernie45_vl.py` |
 | 2026-11-23 | [#69087](https://github.com/vllm-project/vllm/pull/69087) | merged | [Model] Migrate ERNIE 4.5 to Transformers backend | `vllm/model_executor/models/ernie_mtp.py` |
+| 2026-12-17 | [#73308](https://github.com/vllm-project/vllm/pull/73308) | merged | [MM] Support mm_device_do_normalize for ERNIE-4.5-VL | `tests/models/multimodal/generation_ppl_test/test_ernie45_vl.py`, `vllm/model_executor/models/ernie45_vl.py` |
+| 2026-12-17 | [#75270](https://github.com/vllm-project/vllm/pull/75270) | merged | [Bugfix][Model] Remove GPU CPU syncs in ERNIE-4.5-VL | `vllm/model_executor/models/ernie45_vl_moe.py`, `vllm/model_executor/models/ernie45_vl.py`, `tests/models/multimodal/generation_ppl_test/test_ernie45_vl.py` |
+| 2026-12-18 | [#67057](https://github.com/vllm-project/vllm/pull/67057) | merged | [Bugfix][Model] Fix ERNIE 4.5 VL pipeline startup and visual routing | `vllm/model_executor/models/ernie45_vl_moe.py` |
+| 2026-12-24 | [#75577](https://github.com/vllm-project/vllm/pull/75577) | merged | [Model] Remove the remaining GPU CPU sync in ERNIE-4.5-VL MoE routing | `vllm/model_executor/models/ernie45_vl_moe.py`, `vllm/model_executor/models/ernie45_vl.py`, `tests/models/multimodal/generation_ppl_test/test_ernie45_vl.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1069,6 +1074,119 @@ diff -- vllm/model_executor/models/ernie_mtp.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/ernie_mtp.py` modified +7/-2
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/ernie_mtp.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #73308 - [MM] Support mm_device_do_normalize for ERNIE-4.5-VL
+
+- Link: https://github.com/vllm-project/vllm/pull/73308
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/generation_ppl_test/test_ernie45_vl.py`, `vllm/model_executor/models/ernie45_vl.py`; associated commits `8dfe1d64c606`
+- Generated inventory (not a manual audit): GitHub files API, 6 files, +142/-11, 256 patch lines available.
+
+- `tests/models/multimodal/generation_ppl_test/test_ernie45_vl.py` added +65/-0 (65 lines); hunks: -0,0 +1,65; symbols: test_ppl, test_ppl_cg
+- `vllm/model_executor/models/ernie45_vl.py` modified +25/-10 (35 lines); hunks: -45,6 +45,11; -367,8 +372,10 @@ def __init__(; symbols: __init__, forward, _postprocess_hf_mm_data, Ernie4_5_VLMoeForConditionalGeneration
+
+```diff
+diff -- tests/models/multimodal/generation_ppl_test/test_ernie45_vl.py
+@@ -0,0 +1,65 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++import pytest
++from tests.models.utils import GenerateModelInfo
++from tests.utils import large_gpu_mark
++from .ppl_utils import vqa_ppl_test
+diff -- vllm/model_executor/models/ernie45_vl.py
+@@ -45,6 +45,11 @@
++from vllm.model_executor.layers.fusion.mm_input_norm import (
++    FusedMMInputNorm,
++    IdentityInputNorm,
++    build_mm_input_norm,
++)
+@@ -367,8 +372,10 @@ def __init__(
+```
+
+### PR #75270 - [Bugfix][Model] Remove GPU CPU syncs in ERNIE-4.5-VL
+
+- Link: https://github.com/vllm-project/vllm/pull/75270
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/generation_ppl_test/test_ernie45_vl.py`, `vllm/model_executor/models/ernie45_vl.py`, `vllm/model_executor/models/ernie45_vl_moe.py`; associated commits `8c7331b47ba2`
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +37/-26, 150 patch lines available.
+
+- `vllm/model_executor/models/ernie45_vl_moe.py` modified +33/-20 (53 lines); hunks: -60,6 +60,7; -186,6 +187,25 @@ def forward(; symbols: forward, _split_tokens_by_modality, Ernie4_5_VLMoeMoE, __init__
+- `vllm/model_executor/models/ernie45_vl.py` modified +3/-5 (8 lines); hunks: -1791,12 +1791,10 @@ def encoder_eager_forward(; symbols: encoder_eager_forward, postprocess_encoder_output
+- `tests/models/multimodal/generation_ppl_test/test_ernie45_vl.py` modified +1/-1 (2 lines); hunks: -22,7 +22,7
+
+```diff
+diff -- vllm/model_executor/models/ernie45_vl_moe.py
+@@ -60,6 +60,7 @@
++from vllm.utils.gpu_sync_debug import gpu_sync_allowed
+@@ -186,6 +187,25 @@ def forward(
++def _split_tokens_by_modality(
++    visual_token_mask: torch.Tensor | None,
++) -> tuple[torch.Tensor, torch.Tensor] | None:
++    """Text and vision token indices, or None without vision tokens."""
+diff -- vllm/model_executor/models/ernie45_vl.py
+@@ -1791,12 +1791,10 @@ def encoder_eager_forward(
+-        # resampler on both outputs.
++        # resampler on both outputs. The grids stay on the host, where
++        # prepare_encoder_metadata reads them.
+-        grid_thw = async_tensor_h2d(
+-            mm_kwargs["image_grid_thw"], self.vision_model.device
+-        )
+diff -- tests/models/multimodal/generation_ppl_test/test_ernie45_vl.py
+@@ -22,7 +22,7 @@
+```
+
+### PR #67057 - [Bugfix][Model] Fix ERNIE 4.5 VL pipeline startup and visual routing
+
+- Link: https://github.com/vllm-project/vllm/pull/67057
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/ernie45_vl_moe.py`; associated commits `ec27f39d8e77`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +145/-6, 193 patch lines available.
+
+- `vllm/model_executor/models/ernie45_vl_moe.py` modified +22/-6 (28 lines); hunks: -516,7 +516,9 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; -543,7 +545,9 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str =...; symbols: __init__, embed_input_ids, forward
+
+```diff
+diff -- vllm/model_executor/models/ernie45_vl_moe.py
+@@ -516,7 +516,9 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
+-        if get_pp_group().is_first_rank:
++        if get_pp_group().is_first_rank or (
++            config.tie_word_embeddings and get_pp_group().is_last_rank
++        ):
+@@ -543,7 +545,9 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
+-            ["hidden_states", "residual"], config.hidden_size
+```
+
+### PR #75577 - [Model] Remove the remaining GPU CPU sync in ERNIE-4.5-VL MoE routing
+
+- Link: https://github.com/vllm-project/vllm/pull/75577
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/generation_ppl_test/test_ernie45_vl.py`, `vllm/model_executor/models/ernie45_vl.py`, `vllm/model_executor/models/ernie45_vl_moe.py`; associated commits `0c80e957fe4e`
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +246/-64, 499 patch lines available.
+
+- `vllm/model_executor/models/ernie45_vl_moe.py` modified +144/-32 (176 lines); hunks: -24,9 +24,11; -61,6 +63,7; symbols: forward, _split_tokens_by_modality, ModalityTokenIndices, split_tokens_by_modality
+- `vllm/model_executor/models/ernie45_vl.py` modified +31/-32 (63 lines); hunks: -39,6 +39,7; -83,7 +84,7; symbols: __init__, _vision_forward, _set_visual_token_mask, get_mrope_input_positions
+- `tests/models/multimodal/generation_ppl_test/test_ernie45_vl.py` modified +60/-0 (60 lines); hunks: -2,12 +2,18; -63,3 +69,57 @@ def test_ppl_cg(; symbols: test_ppl_cg, test_delimiters_at_split_request_edges_route_to_vision, test_later_pipeline_stages_rebuild_the_same_expert_batches
+
+```diff
+diff -- vllm/model_executor/models/ernie45_vl_moe.py
+@@ -24,9 +24,11 @@
++from dataclasses import dataclass
++import numpy as np
+@@ -61,6 +63,7 @@
++from vllm.utils.platform_utils import is_pin_memory_available
+@@ -187,23 +190,127 @@ def forward(
+-def _split_tokens_by_modality(
+diff -- vllm/model_executor/models/ernie45_vl.py
+@@ -39,6 +39,7 @@
++from vllm.forward_context import get_forward_context, is_forward_context_available
+@@ -83,7 +84,7 @@
+-from .ernie45_vl_moe import Ernie4_5_VLMoeForCausalLM
++from .ernie45_vl_moe import Ernie4_5_VLMoeForCausalLM, split_tokens_by_modality
+@@ -1462,7 +1463,8 @@ def __init__(self, vllm_config: VllmConfig, prefix: str = "") -> None:
+-        self.visual_token_mask = None
+diff -- tests/models/multimodal/generation_ppl_test/test_ernie45_vl.py
+@@ -2,12 +2,18 @@
+```
 
 ## Gap-Closure Notes
 

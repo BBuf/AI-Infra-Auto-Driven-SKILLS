@@ -7,7 +7,7 @@
 | `examples/ray_serving/elastic_ep/serve_deepseek_v2.sh` | 未匹配到收录的 PR |
 | `recipes/models/deepseek-ai/DeepSeek-V3.2-Exp.yaml` | 未匹配到收录的 PR |
 | `recipes/models/deepseek-ai/DeepSeek-V3.2.yaml` | 未匹配到收录的 PR |
-| `rust/src/chat/src/renderer/deepseek_v32/encoding.rs` | [#71597](https://github.com/vllm-project/vllm/pull/71597) |
+| `rust/src/chat/src/renderer/deepseek_v32/encoding.rs` | [#45155](https://github.com/vllm-project/vllm/pull/45155), [#56593](https://github.com/vllm-project/vllm/pull/56593), [#66103](https://github.com/vllm-project/vllm/pull/66103), [#71597](https://github.com/vllm-project/vllm/pull/71597) |
 | `rust/src/chat/src/renderer/deepseek_v32/fixtures/test_input.json` | 未匹配到收录的 PR |
 | `rust/src/chat/src/renderer/deepseek_v32/fixtures/test_input_developer_tools.json` | 未匹配到收录的 PR |
 | `rust/src/chat/src/renderer/deepseek_v32/fixtures/test_input_search_w_date.json` | 未匹配到收录的 PR |
@@ -17,51 +17,58 @@
 | `rust/src/chat/src/renderer/deepseek_v32/fixtures/test_output_search_wo_date.txt` | 未匹配到收录的 PR |
 | `rust/src/chat/src/renderer/deepseek_v32/fixtures/test_output_vllm_parity.txt` | 未匹配到收录的 PR |
 | `rust/src/chat/src/renderer/deepseek_v32/mod.rs` | 未匹配到收录的 PR |
-| `rust/src/chat/src/renderer/deepseek_v32/tests.rs` | [#71597](https://github.com/vllm-project/vllm/pull/71597) |
-| `rust/src/chat/tests/grammar_replay/DeepSeek-V3.2-Exp.json` | 未匹配到收录的 PR |
+| `rust/src/chat/src/renderer/deepseek_v32/tests.rs` | [#45155](https://github.com/vllm-project/vllm/pull/45155), [#56593](https://github.com/vllm-project/vllm/pull/56593), [#66103](https://github.com/vllm-project/vllm/pull/66103), [#71597](https://github.com/vllm-project/vllm/pull/71597) |
 | `rust/src/chat/tests/grammar_replay/DeepSeek-V3.2-Exp.txt` | 未匹配到收录的 PR |
 | `rust/src/parser/benches/deepseek_v32.rs` | 未匹配到收录的 PR |
 | `rust/src/parser/src/tool/deepseek_dsml/deepseek_v32.rs` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/DeepSeek-V3.2-DP.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/DeepSeek-V3.2-DP_MI355.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/DeepSeek-V3.2-TP.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/DeepSeek-V3.2-TP_MI355.yaml` | 未匹配到收录的 PR |
-| `tests/kernels/test_fused_deepseek_v32_norm_rope.py` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/DeepSeek-V3.2-DP.yaml` | [#33566](https://github.com/vllm-project/vllm/pull/33566) |
+| `tests/evals/gsm8k/configs/DeepSeek-V3.2-DP_MI355.yaml` | [#64734](https://github.com/vllm-project/vllm/pull/64734) |
+| `tests/evals/gsm8k/configs/DeepSeek-V3.2-TP.yaml` | [#33566](https://github.com/vllm-project/vllm/pull/33566) |
+| `tests/evals/gsm8k/configs/DeepSeek-V3.2-TP_MI355.yaml` | [#64734](https://github.com/vllm-project/vllm/pull/64734) |
+| `tests/kernels/test_fused_deepseek_v32_norm_rope.py` | [#46876](https://github.com/vllm-project/vllm/pull/46876), [#47207](https://github.com/vllm-project/vllm/pull/47207), [#50005](https://github.com/vllm-project/vllm/pull/50005), [#51915](https://github.com/vllm-project/vllm/pull/51915), [#52046](https://github.com/vllm-project/vllm/pull/52046), [#52381](https://github.com/vllm-project/vllm/pull/52381) |
 | `tests/model_executor/test_deepseek_v2_sequence_parallel.py` | 未匹配到收录的 PR |
-| `tests/models/deepseek_v32/test_pp_topk.py` | [#68074](https://github.com/vllm-project/vllm/pull/68074) |
-| `tests/models/deepseek_v32/test_sequence_parallel.py` | [#68074](https://github.com/vllm-project/vllm/pull/68074) |
+| `tests/models/deepseek_v32/test_glm53_decode_kernels.py` | 未匹配到收录的 PR |
+| `tests/models/deepseek_v32/test_indexer_skip.py` | [#68970](https://github.com/vllm-project/vllm/pull/68970) |
+| `tests/models/deepseek_v32/test_pp_topk.py` | [#59961](https://github.com/vllm-project/vllm/pull/59961), [#68074](https://github.com/vllm-project/vllm/pull/68074) |
+| `tests/models/deepseek_v32/test_sequence_parallel.py` | [#51434](https://github.com/vllm-project/vllm/pull/51434), [#59961](https://github.com/vllm-project/vllm/pull/59961), [#68074](https://github.com/vllm-project/vllm/pull/68074) |
 | `tests/models/deepseek_v32/test_shardq_sequence_parallel.py` | [#68074](https://github.com/vllm-project/vllm/pull/68074) |
 | `tests/parser/engine/test_deepseek_v32.py` | 未匹配到收录的 PR |
 | `tests/renderers/test_deepseek_v32.py` | [#64493](https://github.com/vllm-project/vllm/pull/64493) |
-| `tests/tool_parsers/test_deepseekv32_tool_parser.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/deepseek_mtp.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/deepseek_v2.py` | [#65842](https://github.com/vllm-project/vllm/pull/65842), [#68948](https://github.com/vllm-project/vllm/pull/68948) |
-| `vllm/models/deepseek_v32/__init__.py` | 未匹配到收录的 PR |
-| `vllm/models/deepseek_v32/amd/__init__.py` | 未匹配到收录的 PR |
-| `vllm/models/deepseek_v32/amd/model.py` | 未匹配到收录的 PR |
-| `vllm/models/deepseek_v32/amd/mtp.py` | [#67704](https://github.com/vllm-project/vllm/pull/67704), [#68632](https://github.com/vllm-project/vllm/pull/68632) |
-| `vllm/models/deepseek_v32/amd/rocm.py` | 未匹配到收录的 PR |
-| `vllm/models/deepseek_v32/attention.py` | [#65947](https://github.com/vllm-project/vllm/pull/65947) |
-| `vllm/models/deepseek_v32/common/__init__.py` | 未匹配到收录的 PR |
-| `vllm/models/deepseek_v32/common/kernels.py` | 未匹配到收录的 PR |
-| `vllm/models/deepseek_v32/nvidia/__init__.py` | 未匹配到收录的 PR |
+| `tests/tool_parsers/test_deepseekv32_tool_parser.py` | [#33703](https://github.com/vllm-project/vllm/pull/33703), [#36056](https://github.com/vllm-project/vllm/pull/36056), [#41198](https://github.com/vllm-project/vllm/pull/41198), [#41801](https://github.com/vllm-project/vllm/pull/41801), [#43019](https://github.com/vllm-project/vllm/pull/43019), [#43255](https://github.com/vllm-project/vllm/pull/43255), [#58780](https://github.com/vllm-project/vllm/pull/58780) |
+| `vllm/model_executor/models/deepseek_mtp.py` | [#25896](https://github.com/vllm-project/vllm/pull/25896), [#38684](https://github.com/vllm-project/vllm/pull/38684), [#38870](https://github.com/vllm-project/vllm/pull/38870), [#48036](https://github.com/vllm-project/vllm/pull/48036) |
+| `vllm/model_executor/models/deepseek_v2.py` | [#25896](https://github.com/vllm-project/vllm/pull/25896), [#25999](https://github.com/vllm-project/vllm/pull/25999), [#26456](https://github.com/vllm-project/vllm/pull/26456), [#26465](https://github.com/vllm-project/vllm/pull/26465), [#26670](https://github.com/vllm-project/vllm/pull/26670), [#26763](https://github.com/vllm-project/vllm/pull/26763), [#27532](https://github.com/vllm-project/vllm/pull/27532), [#27568](https://github.com/vllm-project/vllm/pull/27568), [#28968](https://github.com/vllm-project/vllm/pull/28968), [#29287](https://github.com/vllm-project/vllm/pull/29287), [#30841](https://github.com/vllm-project/vllm/pull/30841), [#31046](https://github.com/vllm-project/vllm/pull/31046), ... (25 total) |
+| `vllm/models/deepseek_v32/__init__.py` | [#46808](https://github.com/vllm-project/vllm/pull/46808), [#47207](https://github.com/vllm-project/vllm/pull/47207), [#51915](https://github.com/vllm-project/vllm/pull/51915) |
+| `vllm/models/deepseek_v32/amd/__init__.py` | [#47207](https://github.com/vllm-project/vllm/pull/47207) |
+| `vllm/models/deepseek_v32/amd/model.py` | [#47207](https://github.com/vllm-project/vllm/pull/47207), [#59961](https://github.com/vllm-project/vllm/pull/59961), [#68970](https://github.com/vllm-project/vllm/pull/68970) |
+| `vllm/models/deepseek_v32/amd/mtp.py` | [#47207](https://github.com/vllm-project/vllm/pull/47207), [#67704](https://github.com/vllm-project/vllm/pull/67704), [#68632](https://github.com/vllm-project/vllm/pull/68632) |
+| `vllm/models/deepseek_v32/amd/rocm.py` | [#47207](https://github.com/vllm-project/vllm/pull/47207), [#50904](https://github.com/vllm-project/vllm/pull/50904), [#51425](https://github.com/vllm-project/vllm/pull/51425), [#51915](https://github.com/vllm-project/vllm/pull/51915), [#74935](https://github.com/vllm-project/vllm/pull/74935) |
+| `vllm/models/deepseek_v32/attention.py` | [#47207](https://github.com/vllm-project/vllm/pull/47207), [#50005](https://github.com/vllm-project/vllm/pull/50005), [#50904](https://github.com/vllm-project/vllm/pull/50904), [#51298](https://github.com/vllm-project/vllm/pull/51298), [#51425](https://github.com/vllm-project/vllm/pull/51425), [#51915](https://github.com/vllm-project/vllm/pull/51915), [#52046](https://github.com/vllm-project/vllm/pull/52046), [#53021](https://github.com/vllm-project/vllm/pull/53021), [#59961](https://github.com/vllm-project/vllm/pull/59961), [#65947](https://github.com/vllm-project/vllm/pull/65947), [#69465](https://github.com/vllm-project/vllm/pull/69465), [#74935](https://github.com/vllm-project/vllm/pull/74935) |
+| `vllm/models/deepseek_v32/common/__init__.py` | [#47207](https://github.com/vllm-project/vllm/pull/47207) |
+| `vllm/models/deepseek_v32/common/kernels.py` | [#47207](https://github.com/vllm-project/vllm/pull/47207), [#50005](https://github.com/vllm-project/vllm/pull/50005), [#51915](https://github.com/vllm-project/vllm/pull/51915), [#52046](https://github.com/vllm-project/vllm/pull/52046), [#52381](https://github.com/vllm-project/vllm/pull/52381) |
+| `vllm/models/deepseek_v32/nvidia/__init__.py` | [#46808](https://github.com/vllm-project/vllm/pull/46808) |
 | `vllm/models/deepseek_v32/nvidia/glm52_low_latency_gemm.py` | 未匹配到收录的 PR |
-| `vllm/models/deepseek_v32/nvidia/model.py` | [#65947](https://github.com/vllm-project/vllm/pull/65947), [#68074](https://github.com/vllm-project/vllm/pull/68074), [#72131](https://github.com/vllm-project/vllm/pull/72131) |
-| `vllm/models/deepseek_v32/nvidia/mtp.py` | [#68632](https://github.com/vllm-project/vllm/pull/68632) |
+| `vllm/models/deepseek_v32/nvidia/glm53_decode/__init__.py` | 未匹配到收录的 PR |
+| `vllm/models/deepseek_v32/nvidia/glm53_decode/all_reduce_norm.py` | 未匹配到收录的 PR |
+| `vllm/models/deepseek_v32/nvidia/glm53_decode/attention.py` | 未匹配到收录的 PR |
+| `vllm/models/deepseek_v32/nvidia/glm53_decode/fp8.py` | 未匹配到收录的 PR |
+| `vllm/models/deepseek_v32/nvidia/glm53_decode/gemv.py` | 未匹配到收录的 PR |
+| `vllm/models/deepseek_v32/nvidia/glm53_decode/moe.py` | 未匹配到收录的 PR |
+| `vllm/models/deepseek_v32/nvidia/model.py` | [#46808](https://github.com/vllm-project/vllm/pull/46808), [#46876](https://github.com/vllm-project/vllm/pull/46876), [#47207](https://github.com/vllm-project/vllm/pull/47207), [#51434](https://github.com/vllm-project/vllm/pull/51434), [#59961](https://github.com/vllm-project/vllm/pull/59961), [#65947](https://github.com/vllm-project/vllm/pull/65947), [#68074](https://github.com/vllm-project/vllm/pull/68074), [#68970](https://github.com/vllm-project/vllm/pull/68970), [#72131](https://github.com/vllm-project/vllm/pull/72131) |
+| `vllm/models/deepseek_v32/nvidia/mtp.py` | [#46808](https://github.com/vllm-project/vllm/pull/46808), [#46876](https://github.com/vllm-project/vllm/pull/46876), [#47207](https://github.com/vllm-project/vllm/pull/47207), [#48036](https://github.com/vllm-project/vllm/pull/48036), [#51434](https://github.com/vllm-project/vllm/pull/51434), [#68632](https://github.com/vllm-project/vllm/pull/68632) |
 | `vllm/models/deepseek_v32/nvidia/ops/__init__.py` | 未匹配到收录的 PR |
 | `vllm/models/deepseek_v32/nvidia/ops/fused_q_cutedsl.py` | 未匹配到收录的 PR |
-| `vllm/parser/deepseek_v32.py` | 未匹配到收录的 PR |
-| `vllm/renderers/deepseek_v32.py` | 未匹配到收录的 PR |
-| `vllm/tokenizers/deepseek_v32.py` | [#64493](https://github.com/vllm-project/vllm/pull/64493) |
-| `vllm/tokenizers/deepseek_v32_encoding.py` | [#64493](https://github.com/vllm-project/vllm/pull/64493) |
+| `vllm/parser/deepseek_v32.py` | [#58780](https://github.com/vllm-project/vllm/pull/58780) |
+| `vllm/renderers/deepseek_v32.py` | [#33855](https://github.com/vllm-project/vllm/pull/33855) |
+| `vllm/tokenizers/deepseek_v32.py` | [#30658](https://github.com/vllm-project/vllm/pull/30658), [#33855](https://github.com/vllm-project/vllm/pull/33855), [#37004](https://github.com/vllm-project/vllm/pull/37004), [#64493](https://github.com/vllm-project/vllm/pull/64493) |
+| `vllm/tokenizers/deepseek_v32_encoding.py` | [#29837](https://github.com/vllm-project/vllm/pull/29837), [#30025](https://github.com/vllm-project/vllm/pull/30025), [#31147](https://github.com/vllm-project/vllm/pull/31147), [#32884](https://github.com/vllm-project/vllm/pull/32884), [#64493](https://github.com/vllm-project/vllm/pull/64493) |
 | `vllm/tool_parsers/deepseekv32_engine_tool_parser.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 9
-- 原文档显式引用补充 PR 数: 70
-- 当前文档总 PR 数: 79
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 67
+- 原文档显式引用补充 PR 数: 15
+- 当前文档总 PR 数: 82
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -148,6 +155,9 @@
 | 2026-12-02 | [#67704](https://github.com/vllm-project/vllm/pull/67704) | merged | [ROCm][Spec Decode] Add get_top_tokens to the GLM-5.2 / DeepSeek-V3.2 AMD MTP drafter | `vllm/models/deepseek_v32/amd/mtp.py` |
 | 2026-12-03 | [#71597](https://github.com/vllm-project/vllm/pull/71597) | merged | [Bugfix][Rust Frontend] Keep the continued DeepSeek V3.2 assistant turn's reasoning | `rust/src/chat/src/renderer/deepseek_v32/tests.rs`, `rust/src/chat/src/renderer/deepseek_v32/encoding.rs` |
 | 2026-12-08 | [#72131](https://github.com/vllm-project/vllm/pull/72131) | merged | [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5 | `vllm/models/minimax_m3/nvidia/model.py`, `vllm/models/step5/nvidia/model.py`, `vllm/models/deepseek_v32/nvidia/model.py` |
+| 2026-12-13 | [#68970](https://github.com/vllm-project/vllm/pull/68970) | merged | [Bugfix][Model] Skip unbuilt indexer weights in DeepseekV32Model loaders | `tests/models/deepseek_v32/test_indexer_skip.py`, `vllm/models/deepseek_v32/amd/model.py`, `vllm/models/deepseek_v32/nvidia/model.py` |
+| 2026-12-15 | [#69465](https://github.com/vllm-project/vllm/pull/69465) | merged | [Bugfix][DSv3.2] Fix DCP ShardQ crash and keep models with shared indexer layers on the DCP path | `vllm/models/deepseek_v32/attention.py` |
+| 2026-12-16 | [#74935](https://github.com/vllm-project/vllm/pull/74935) | merged | [Bugfix][MLA] Run the MLA memory profile hooks for DeepSeek-V3.2 | `vllm/model_executor/layers/attention/mla_attention.py`, `vllm/models/deepseek_v32/amd/rocm.py`, `vllm/models/deepseek_v32/attention.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -812,22 +822,15 @@ diff -- vllm/distributed/kv_transfer/kv_connector/utils.py
 - 链接: https://github.com/vllm-project/vllm/pull/33086
 - 状态/时间: closed / 2026-01-27
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+0/-1，可读 patch 8 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `vllm/v1/attention/backends/mla/indexer.py` modified +0/-1 (1 lines); hunks: -49,7 +49,6 @@ def get_kv_cache_shape(; symbols: get_kv_cache_shape，涉及 `get_kv_cache_shape`。
-- 代码 diff 细节:
-  - `vllm/v1/attention/backends/mla/indexer.py` modified +0/-1 (1 lines); hunks: -49,7 +49,6 @@ def get_kv_cache_shape(; symbols: get_kv_cache_shape
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+0/-1，可读补丁 8 行。
+
+- `vllm/v1/attention/backends/mla/indexer.py` modified +0/-1 (1 lines); hunks: -49,7 +49,6 @@ def get_kv_cache_shape(; symbols: get_kv_cache_shape
 
 ```diff
 diff -- vllm/v1/attention/backends/mla/indexer.py
 @@ -49,7 +49,6 @@ def get_kv_cache_shape(
 -        assert num_kv_heads == 1
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `vllm/v1/attention/backends/mla/indexer.py` modified +0/-1
-- 验证与风险: runtime 路径改动集中在 `vllm/v1/attention/backends/mla/indexer.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #33566 - [CI] Add DeepSeek V3.2 nightly eval
 
@@ -1130,14 +1133,11 @@ diff -- vllm/model_executor/models/deepseek_v2.py
 - 链接: https://github.com/vllm-project/vllm/pull/35968
 - 状态/时间: closed / 2026-04-27
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+187/-11，可读 patch 255 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `vllm/model_executor/models/deepseek_v2.py` modified +84/-8 (92 lines); hunks: -79,7 +79,8; -625,6 +626,11 @@ def __init__(; symbols: __init__, _compute_k, forward，涉及 `__init__, _compute_k, forward`；`vllm/model_executor/layers/layernorm.py` modified +20/-3 (23 lines); hunks: -615,7 +615,24 @@ def __init__(self, dim: int, eps: float = 1e-6):; symbols: __init__, _forward_static, forward，涉及 `__init__, _forward_static, forward`；`tests/utils_/test_indexer_dual_stream.py` added +83/-0 (83 lines); hunks: -0,0 +1,83; symbols: _indexer_weights_and_k_proj_fake, TestIndexerWeightsAndKProjOp, test_fake_output_shapes_and_strides, test_fake_output_shapes_parametrized，涉及 `_indexer_weights_and_k_proj_fake, TestIndexerWeightsAndKProjOp, test_fake_output_shapes_and_strides`。
-- 代码 diff 细节:
-  - `vllm/model_executor/models/deepseek_v2.py` modified +84/-8 (92 lines); hunks: -79,7 +79,8; -625,6 +626,11 @@ def __init__(; symbols: __init__, _compute_k, forward
-  - `vllm/model_executor/layers/layernorm.py` modified +20/-3 (23 lines); hunks: -615,7 +615,24 @@ def __init__(self, dim: int, eps: float = 1e-6):; symbols: __init__, _forward_static, forward
-  - `tests/utils_/test_indexer_dual_stream.py` added +83/-0 (83 lines); hunks: -0,0 +1,83; symbols: _indexer_weights_and_k_proj_fake, TestIndexerWeightsAndKProjOp, test_fake_output_shapes_and_strides, test_fake_output_shapes_parametrized
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+187/-11，可读补丁 255 行。
+
+- `vllm/model_executor/models/deepseek_v2.py` modified +84/-8 (92 lines); hunks: -79,7 +79,8; -625,6 +626,11 @@ def __init__(; symbols: __init__, _compute_k, forward
+- `vllm/model_executor/layers/layernorm.py` modified +20/-3 (23 lines); hunks: -615,7 +615,24 @@ def __init__(self, dim: int, eps: float = 1e-6):; symbols: __init__, _forward_static, forward
+- `tests/utils_/test_indexer_dual_stream.py` added +83/-0 (83 lines); hunks: -0,0 +1,83; symbols: _indexer_weights_and_k_proj_fake, TestIndexerWeightsAndKProjOp, test_fake_output_shapes_and_strides, test_fake_output_shapes_parametrized
 
 ```diff
 diff -- vllm/model_executor/models/deepseek_v2.py
@@ -1159,11 +1159,6 @@ diff -- vllm/model_executor/layers/layernorm.py
 diff -- tests/utils_/test_indexer_dual_stream.py
 @@ -0,0 +1,83 @@
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `vllm/model_executor/models/deepseek_v2.py` modified +84/-8; `vllm/model_executor/layers/layernorm.py` modified +20/-3
-  - tests: `tests/utils_/test_indexer_dual_stream.py` added +83/-0
-- 验证与风险: 选中的变更文件包含测试 `tests/utils_/test_indexer_dual_stream.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #41198 - [Bugfix] DSV32/V4 add missing type conversion for non-streaming tool calls
 
@@ -2709,6 +2704,86 @@ diff -- rust/src/chat/src/renderer/deepseek_v32/encoding.rs
 PP 与序列并行同时启用时，后续流水级可能按错误的 token 行归属处理残差。多种 NVIDIA 模型实现调整分片位置与中间缓冲大小，在最终边界合并，辅助 hidden tap 也按此处理。应在 token 数需要填充并启用推测 tap 时对齐 PP/TP 输出。
 
 `packed = sp_all_gather(torch.cat(aux_hidden_states, dim=-1))` · [改动源码: `vllm/models/minimax_m3/nvidia/model.py`](https://github.com/vllm-project/vllm/blob/52c991bb36283d6303f00d8cbea034c57d0eb0ab/vllm/models/minimax_m3/nvidia/model.py) · [完整补丁 382 行，6 个文件，+73/−54](https://github.com/vllm-project/vllm/pull/72131/files)
+
+### PR #68970 - [Bugfix][Model] Skip unbuilt indexer weights in DeepseekV32Model loaders
+
+- 链接: https://github.com/vllm-project/vllm/pull/68970
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/deepseek_v32/test_indexer_skip.py`, `vllm/models/deepseek_v32/amd/model.py`, `vllm/models/deepseek_v32/nvidia/model.py`；关联提交 `2e8a03db4915`
+- 自动提取（不是人工审计）: GitHub files API，4 个文件，+69/-0，可读补丁 109 行。
+
+- `tests/models/deepseek_v32/test_indexer_skip.py` added +49/-0 (49 lines); hunks: -0,0 +1,49; symbols: test_deepseek_v32_load_weights_skips_unbuilt_indexers
+- `vllm/models/deepseek_v32/amd/model.py` modified +9/-0 (9 lines); hunks: -277,11 +277,20 @@ def load_weights(self, weights: Iterable[tuple[str, torch....; symbols: load_weights
+- `vllm/models/deepseek_v32/nvidia/model.py` modified +9/-0 (9 lines); hunks: -385,12 +385,21 @@ def load_weights(self, weights: Iterable[tuple[str, torch....; symbols: load_weights
+
+```diff
+diff -- tests/models/deepseek_v32/test_indexer_skip.py
+@@ -0,0 +1,49 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++from types import SimpleNamespace
++import pytest
++import torch
++from torch import nn
+diff -- vllm/models/deepseek_v32/amd/model.py
+@@ -277,11 +277,20 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Tensor]]) -> set[str]:
++        # With index_topk_freq>1 only some layers build an indexer, yet the
++        # checkpoint ships indexer weights for all of them; track the built ones.
++        indexer_present_prefixes = {
++            n.rsplit(".indexer.", 1)[0] for n in params_dict if ".indexer." in n
++        }
++            if ".indexer." in name and (
+diff -- vllm/models/deepseek_v32/nvidia/model.py
+@@ -385,12 +385,21 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Tensor]]) -> set[str]:
+```
+
+### PR #69465 - [Bugfix][DSv3.2] Fix DCP ShardQ crash and keep models with shared indexer layers on the DCP path
+
+- 链接: https://github.com/vllm-project/vllm/pull/69465
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/models/deepseek_v32/attention.py`；关联提交 `b9c425d4a976`
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+44/-11，可读补丁 106 行。
+
+- `vllm/models/deepseek_v32/attention.py` modified +44/-11 (55 lines); hunks: -172,7 +172,8 @@ def __init__(; -215,8 +216,13 @@ def __init__(; symbols: __init__, _sparse_indexer_and_attn, _forward_sparse_mqa
+
+```diff
+diff -- vllm/models/deepseek_v32/attention.py
+@@ -172,7 +172,8 @@ def __init__(
+-        skip_topk = layer_id in compute_skip_topk_layers(config)
++        skip_topk_layers = compute_skip_topk_layers(config)
++        skip_topk = layer_id in skip_topk_layers
+@@ -215,8 +216,13 @@ def __init__(
+-            # compact per-rank layout would break.
+-            shardq_eligible=not is_mtp_layer,
+```
+
+### PR #74935 - [Bugfix][MLA] Run the MLA memory profile hooks for DeepSeek-V3.2
+
+- 链接: https://github.com/vllm-project/vllm/pull/74935
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/models/deepseek_v32/amd/rocm.py`, `vllm/models/deepseek_v32/attention.py`；关联提交 `d85892a64f90`
+- 自动提取（不是人工审计）: GitHub files API，4 个文件，+20/-20，可读补丁 82 行。
+
+- `vllm/model_executor/layers/attention/mla_attention.py` modified +15/-20 (35 lines); hunks: -942,6 +942,20 @@ def _uses_flat_kv_cache(self) -> bool:; -1161,26 +1175,7 @@ def forward_impl(; symbols: _uses_flat_kv_cache, writes_kv_cache, reserve_profile_memory, chunked_prefill_workspace_size
+- `vllm/models/deepseek_v32/amd/rocm.py` modified +1/-0 (1 lines); hunks: -348,6 +348,7 @@ def _fused_attention(; symbols: _fused_attention
+- `vllm/models/deepseek_v32/attention.py` modified +1/-0 (1 lines); hunks: -610,6 +610,7 @@ def _sparse_indexer_and_attn(; symbols: _sparse_indexer_and_attn
+
+```diff
+diff -- vllm/model_executor/layers/attention/mla_attention.py
+@@ -942,6 +942,20 @@ def _uses_flat_kv_cache(self) -> bool:
++    def reserve_profile_memory(self, like: torch.Tensor) -> None:
++        """Claim in the memory profile run, which skips attention, what a real
++        step allocates. A full chunk's `kv_b_proj` output and concatenated `k`
++        are alive together in `_compute_prefill_context`."""
++        shape = (self.chunked_prefill_workspace_size, self.num_heads)
++        kv_nope = like.new_empty((*shape, self.qk_nope_head_dim + self.v_head_dim))
+diff -- vllm/models/deepseek_v32/amd/rocm.py
+@@ -348,6 +348,7 @@ def _fused_attention(
++            self.reserve_profile_memory(output)
+diff -- vllm/models/deepseek_v32/attention.py
+@@ -610,6 +610,7 @@ def _sparse_indexer_and_attn(
++            self.reserve_profile_memory(output)
+```
 
 ## 补漏结论
 

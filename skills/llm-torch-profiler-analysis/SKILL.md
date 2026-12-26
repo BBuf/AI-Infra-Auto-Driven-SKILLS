@@ -110,6 +110,7 @@ Use a fresh output directory. Drive the intended workload while the window is
 armed, using the serving API key for inference when configured. For staged v1
 capture set `profile_by_stage:true` and supply both phases. Inspect the emitted
 rank traces with `--framework sglang --input /shared/profiles/run-001`.
+If decode never starts under attention DP, check [per-rank readiness](../../docs/upstream-source-contracts.md#before-starting-a-profiler) and `SGLANG_PROFILE_BY_STAGE_DECODE_MIN_BS` on the non-v2 path.
 The native `python -m sglang.profiler` also reads `SGLANG_ADMIN_API_KEY` for
 its start request; its separate `/server_info` request has no bearer.
 
@@ -153,16 +154,14 @@ iteration controls differ:
   2026-09-21; older images need separate launches for prefill and decode.
   Keep CPU in `torch_profiler_activities` for source attribution and step
   annotations; CUDA-only activities omit both Python stacks and annotations.
-- **TensorRT-LLM:** the inspected PyTorch server accepts runtime start with
-  `output_dir` and `activities`; the helper sends both and stops after probes.
-  Native traces are uniquely named per request and rank. There is no need for
-  the retired `py_executor.py` rank0-only patch or host-specific matrix runner.
-  The shared `ProfileController` in `_torch/pyexecutor/profiling.py` runs Kineto
-  on the executor thread with shapes and module information. Python stacks are
-  disabled. Multiple environment-defined windows add `-iterations-<start>-<stop>`
-  to the ranked trace name. Report unresolved Python attribution, or make a separate,
-  recorded mapping build against that installed file. Older images without
-  HTTP support must use their documented capture method plus `--input`.
+- **TensorRT-LLM:** check the [server's profiling controls](../../docs/upstream-source-contracts.md#before-starting-a-profiler).
+  This helper posts unsigned requests with `output_dir` and CPU/GPU activities.
+  On the December 26 server, choose a shared location under the server's
+  `TLLM_TORCH_PROFILER_DIR`. If runtime control requires signing, capture with
+  the server's supported client and pass the resulting file to `--input`.
+  Runtime captures [accept stack, shape and memory options](https://github.com/NVIDIA/TensorRT-LLM/blob/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f/tensorrt_llm/serve/openai_server.py#L4380-L4393).
+  The helper leaves these at server defaults. Look for the new profile ID
+  and rank in each JSON filename and check that the trace contains GPU events.
 - **TokenSpeed:** the helper sends `output_dir`, CPU/GPU activities,
   `with_stack=true`, `record_shapes=false`, and a stage-qualified `profile_id`.
   Current servers expose start/stop; verify the deployed image. Proton's

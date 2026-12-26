@@ -7,27 +7,26 @@
 | `recipes/models/zai-org/GLM-4.6.yaml` | no retained PR matched this path |
 | `recipes/models/zai-org/GLM-4.6V.yaml` | no retained PR matched this path |
 | `recipes/models/zai-org/GLM-4.7.yaml` | no retained PR matched this path |
-| `rust/src/chat/tests/grammar_replay/GLM-4.7-Flash.json` | no retained PR matched this path |
 | `rust/src/chat/tests/grammar_replay/GLM-4.7-Flash.txt` | no retained PR matched this path |
 | `rust/src/parser/src/reasoning/glm47.rs` | no retained PR matched this path |
 | `rust/src/parser/src/tool/glm_xml/glm47_moe.rs` | no retained PR matched this path |
-| `tests/parser/engine/test_glm47_moe.py` | [#69637](https://github.com/vllm-project/vllm/pull/69637) |
+| `tests/parser/engine/test_glm47_moe.py` | [#64535](https://github.com/vllm-project/vllm/pull/64535), [#69637](https://github.com/vllm-project/vllm/pull/69637) |
 | `tests/reasoning/test_glm4_moe_reasoning_parser.py` | no retained PR matched this path |
-| `tests/tool_parsers/test_glm47_moe_tool_parser.py` | no retained PR matched this path |
-| `tests/tool_parsers/test_glm4_moe_tool_parser.py` | no retained PR matched this path |
-| `vllm/model_executor/models/glm4_moe.py` | no retained PR matched this path |
-| `vllm/model_executor/models/glm4_moe_lite.py` | no retained PR matched this path |
-| `vllm/model_executor/models/glm4_moe_lite_mtp.py` | no retained PR matched this path |
-| `vllm/model_executor/models/glm4_moe_mtp.py` | no retained PR matched this path |
-| `vllm/parser/glm47_moe.py` | [#69637](https://github.com/vllm-project/vllm/pull/69637) |
+| `tests/tool_parsers/test_glm47_moe_tool_parser.py` | [#37386](https://github.com/vllm-project/vllm/pull/37386) |
+| `tests/tool_parsers/test_glm4_moe_tool_parser.py` | [#37386](https://github.com/vllm-project/vllm/pull/37386) |
+| `vllm/model_executor/models/glm4_moe.py` | [#30876](https://github.com/vllm-project/vllm/pull/30876) |
+| `vllm/model_executor/models/glm4_moe_lite.py` | [#31386](https://github.com/vllm-project/vllm/pull/31386) |
+| `vllm/model_executor/models/glm4_moe_lite_mtp.py` | [#31386](https://github.com/vllm-project/vllm/pull/31386) |
+| `vllm/model_executor/models/glm4_moe_mtp.py` | [#27597](https://github.com/vllm-project/vllm/pull/27597), [#31386](https://github.com/vllm-project/vllm/pull/31386) |
+| `vllm/parser/glm47_moe.py` | [#64535](https://github.com/vllm-project/vllm/pull/64535), [#69637](https://github.com/vllm-project/vllm/pull/69637) |
 | `vllm/reasoning/glm47_moe_reasoning_parser.py` | no retained PR matched this path |
-| `vllm/tool_parsers/glm47_moe_tool_parser.py` | no retained PR matched this path |
+| `vllm/tool_parsers/glm47_moe_tool_parser.py` | [#30876](https://github.com/vllm-project/vllm/pull/30876), [#37386](https://github.com/vllm-project/vllm/pull/37386), [#56403](https://github.com/vllm-project/vllm/pull/56403) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 1
-- Extra PRs preserved from existing docs: 26
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 7
+- Extra PRs preserved from existing docs: 20
 - Total PRs in this document: 27
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

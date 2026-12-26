@@ -5,10 +5,11 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `docs/cookbook/autoregressive/OpenAI/GPT-OSS.mdx` | 未匹配到收录的 PR |
-| `docs/src/snippets/autoregressive/gpt-oss-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/configs/openai/gpt-oss.jsx` | 未匹配到收录的 PR |
 | `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` | [#54712](https://github.com/sgl-project/sglang/pull/54712) |
 | `python/sglang/srt/function_call/gpt_oss_detector.py` | [#9043](https://github.com/sgl-project/sglang/pull/9043), [#9190](https://github.com/sgl-project/sglang/pull/9190), [#9657](https://github.com/sgl-project/sglang/pull/9657) |
-| `python/sglang/srt/models/gpt_oss.py` | [#8824](https://github.com/sgl-project/sglang/pull/8824), [#8843](https://github.com/sgl-project/sglang/pull/8843), [#8944](https://github.com/sgl-project/sglang/pull/8944), [#9028](https://github.com/sgl-project/sglang/pull/9028), [#9146](https://github.com/sgl-project/sglang/pull/9146), [#9161](https://github.com/sgl-project/sglang/pull/9161), [#9359](https://github.com/sgl-project/sglang/pull/9359), [#9433](https://github.com/sgl-project/sglang/pull/9433), [#9469](https://github.com/sgl-project/sglang/pull/9469), [#9783](https://github.com/sgl-project/sglang/pull/9783), [#14197](https://github.com/sgl-project/sglang/pull/14197), [#16775](https://github.com/sgl-project/sglang/pull/16775), ... (27 total) |
+| `python/sglang/srt/layers/moe/gpt_oss_fp8_gluon.py` | [#60764](https://github.com/sgl-project/sglang/pull/60764) |
+| `python/sglang/srt/models/gpt_oss.py` | [#8824](https://github.com/sgl-project/sglang/pull/8824), [#8843](https://github.com/sgl-project/sglang/pull/8843), [#8944](https://github.com/sgl-project/sglang/pull/8944), [#9028](https://github.com/sgl-project/sglang/pull/9028), [#9146](https://github.com/sgl-project/sglang/pull/9146), [#9161](https://github.com/sgl-project/sglang/pull/9161), [#9359](https://github.com/sgl-project/sglang/pull/9359), [#9433](https://github.com/sgl-project/sglang/pull/9433), [#9469](https://github.com/sgl-project/sglang/pull/9469), [#9783](https://github.com/sgl-project/sglang/pull/9783), [#14197](https://github.com/sgl-project/sglang/pull/14197), [#16775](https://github.com/sgl-project/sglang/pull/16775), ... (28 total) |
 | `python/sglang/test/gpt_oss_common.py` | [#16426](https://github.com/sgl-project/sglang/pull/16426) |
 | `test/registered/amd/accuracy/mi30x/test_gpt_oss_eval_amd.py` | 未匹配到收录的 PR |
 | `test/registered/amd/accuracy/mi35x/test_gpt_oss_eval_mi35x.py` | [#26884](https://github.com/sgl-project/sglang/pull/26884) |
@@ -31,10 +32,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 37
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 38
 - 原文档显式引用补充 PR 数: 21
-- 当前文档总 PR 数: 58
+- 当前文档总 PR 数: 59
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -100,6 +101,7 @@
 | 2026-11-10 | [#47398](https://github.com/sgl-project/sglang/pull/47398) | merged | [Feat] [AMD] gpt-oss: Mixed W4A8 MoE on gfx1250, Gluon below a token count and FlyDSL above | `python/sglang/srt/models/gpt_oss.py`, `test/registered/amd/test_gpt_oss_w4a8_flydsl_moe_gfx1250.py` |
 | 2026-12-05 | [#54712](https://github.com/sgl-project/sglang/pull/54712) | merged | [Perf] [SM90] gpt_oss: Use Marlin MXFP4 MoE runner and support block-sharded TP | `python/sglang/srt/arg_groups/model_overrides/gpt_oss.py` |
 | 2026-12-08 | [#55649](https://github.com/sgl-project/sglang/pull/55649) | merged | [Fix] gpt-oss: Fix expert weight loading with pipeline parallelism | `test/registered/unit/models/test_gpt_oss_pp_loader.py`, `python/sglang/srt/models/gpt_oss.py` |
+| 2026-12-25 | [#60764](https://github.com/sgl-project/sglang/pull/60764) | merged | [Perf] [AMD] moe: Gluon FP8 MoE kernel for gpt-oss on gfx1250 | `python/sglang/srt/layers/moe/gpt_oss_fp8_gluon.py`, `python/sglang/srt/models/gpt_oss.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1920,6 +1922,35 @@ diff -- python/sglang/srt/models/gpt_oss.py
   - tests: `test/registered/unit/models/test_gpt_oss_pp_loader.py` added +94/-0
   - runtime: `python/sglang/srt/models/gpt_oss.py` modified +22/-11
 - 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_gpt_oss_pp_loader.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #60764 - [Perf] [AMD] moe: Gluon FP8 MoE kernel for gpt-oss on gfx1250
+
+- 链接: https://github.com/sgl-project/sglang/pull/60764
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/layers/moe/gpt_oss_fp8_gluon.py`, `python/sglang/srt/models/gpt_oss.py`；关联提交 `63a83ab5ba3e`
+- 自动提取（不是人工审计）: GitHub files API，10 个文件，+1314/-4，可读补丁 1373 行。
+
+- `python/sglang/srt/layers/moe/gpt_oss_fp8_gluon.py` added +358/-0 (358 lines); hunks: -0,0 +1,358; symbols: _require, _is_per_tensor_fp8, _expert_contract_gaps, validate_gluon_quant_method
+- `python/sglang/srt/models/gpt_oss.py` modified +29/-1 (30 lines); hunks: -54,7 +54,10; -202,6 +205,7 @@ def __init__(; symbols: __init__, forward
+
+```diff
+diff -- python/sglang/srt/layers/moe/gpt_oss_fp8_gluon.py
+@@ -0,0 +1,358 @@
++"""Native SGLang integration of the gfx1250 Gluon FP8 MoE for GPT-OSS."""
++from __future__ import annotations
++import logging
++from typing import Optional
++import torch
++from sglang.srt.layers.moe.gluon_backend import GluonMoeBackend
+diff -- python/sglang/srt/models/gpt_oss.py
+@@ -54,7 +54,10 @@
+-from sglang.srt.layers.moe.utils import get_local_expert_weights
++from sglang.srt.layers.moe.utils import (
++    get_local_expert_weights,
++    get_moe_runner_backend,
++)
+@@ -202,6 +205,7 @@ def __init__(
+```
 
 ## 补漏结论
 

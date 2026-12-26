@@ -17,6 +17,9 @@
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` | no retained PR matched this path |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/routing.py` | no retained PR matched this path |
 | `tensorrt_llm/_torch/models/modeling_deepseekv3.py` | [#8405](https://github.com/NVIDIA/TensorRT-LLM/pull/8405), [#11507](https://github.com/NVIDIA/TensorRT-LLM/pull/11507), [#11989](https://github.com/NVIDIA/TensorRT-LLM/pull/11989), [#14848](https://github.com/NVIDIA/TensorRT-LLM/pull/14848) |
+| `tensorrt_llm/serve/parsers/tool/deepseekv31_parser.py` | no retained PR matched this path |
+| `tensorrt_llm/serve/parsers/tool/deepseekv32_parser.py` | no retained PR matched this path |
+| `tensorrt_llm/serve/parsers/tool/deepseekv3_parser.py` | no retained PR matched this path |
 | `tensorrt_llm/serve/tool_parser/deepseekv31_parser.py` | no retained PR matched this path |
 | `tensorrt_llm/serve/tool_parser/deepseekv32_parser.py` | [#10126](https://github.com/NVIDIA/TensorRT-LLM/pull/10126), [#11935](https://github.com/NVIDIA/TensorRT-LLM/pull/11935) |
 | `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py` | no retained PR matched this path |
@@ -28,7 +31,6 @@
 | `tests/integration/defs/accuracy/modeling_v2/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_accuracy.py` | no retained PR matched this path |
 | `tests/integration/defs/disaggregated/test_configs/disagg_config_cache_aware_balance_deepseek_v3.yaml` | no retained PR matched this path |
 | `tests/integration/defs/disaggregated/test_configs/disagg_config_cache_reuse_deepseek_v3.yaml` | no retained PR matched this path |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_conditional_deepseek_v3.yaml` | no retained PR matched this path |
 | `tests/integration/defs/disaggregated/test_configs/disagg_config_conditional_deepseek_v3_v2.yaml` | no retained PR matched this path |
 | `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp1_gentp1_deepseek_v3_lite.yaml` | no retained PR matched this path |
 | `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp1_gentp1_deepseek_v3_lite_one_mtp.yaml` | no retained PR matched this path |
@@ -55,6 +57,7 @@
 | `tests/unittest/_torch/modeling/test_modeling_deepseekv3.py` | no retained PR matched this path |
 | `tests/unittest/_torch/modeling/test_modeling_deepseekv32.py` | [#19332](https://github.com/NVIDIA/TensorRT-LLM/pull/19332) |
 | `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/ops/moe/test_modeling_v2_fused_moe.py` | no retained PR matched this path |
+| `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_alltoall.py` | no retained PR matched this path |
 | `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` | no retained PR matched this path |
 | `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py` | no retained PR matched this path |
 | `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py` | no retained PR matched this path |
@@ -65,7 +68,7 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
+- Git timeline checked through [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f) on 2026-12-26
 - Git-traced PRs: 12
 - Extra PRs preserved from existing docs: 0
 - Total PRs in this document: 12

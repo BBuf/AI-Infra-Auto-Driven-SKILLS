@@ -4,16 +4,16 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx` | [#38678](https://github.com/sgl-project/sglang/pull/38678), [#44707](https://github.com/sgl-project/sglang/pull/44707), [#54858](https://github.com/sgl-project/sglang/pull/54858) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx` | [#38678](https://github.com/sgl-project/sglang/pull/38678), [#44707](https://github.com/sgl-project/sglang/pull/44707), [#54858](https://github.com/sgl-project/sglang/pull/54858), [#61189](https://github.com/sgl-project/sglang/pull/61189) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_6_27b.mdx` | no retained PR matched this path |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/best-practices/qwen3_6_35b_a3b.mdx` | no retained PR matched this path |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_6_27b.mdx` | [#50267](https://github.com/sgl-project/sglang/pull/50267) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_6_35b_a3b.mdx` | no retained PR matched this path |
-| `docs/src/snippets/autoregressive/qwen36-deployment.jsx` | [#38678](https://github.com/sgl-project/sglang/pull/38678), [#44707](https://github.com/sgl-project/sglang/pull/44707), [#54858](https://github.com/sgl-project/sglang/pull/54858) |
+| `docs/src/snippets/configs/Qwen/qwen36.jsx` | [#61189](https://github.com/sgl-project/sglang/pull/61189) |
 | `test/manual/ascend/llm_models/test_npu_qwen3_6_27b_modelslim_mxfp8_kv_gpqa.py` | no retained PR matched this path |
 | `test/registered/accuracy/models/test_npu_qwen36_block_fp8_gsm8k.py` | [#46212](https://github.com/sgl-project/sglang/pull/46212) |
 | `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_1p_gpqa.py` | [#39813](https://github.com/sgl-project/sglang/pull/39813), [#40889](https://github.com/sgl-project/sglang/pull/40889) |
-| `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_1p_in3k5_out1k5_50ms_gpqa.py` | [#39813](https://github.com/sgl-project/sglang/pull/39813), [#40889](https://github.com/sgl-project/sglang/pull/40889), [#48640](https://github.com/sgl-project/sglang/pull/48640), [#53543](https://github.com/sgl-project/sglang/pull/53543), [#54020](https://github.com/sgl-project/sglang/pull/54020) |
+| `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_1p_in3k5_out1k5_50ms_gpqa.py` | [#39813](https://github.com/sgl-project/sglang/pull/39813), [#40889](https://github.com/sgl-project/sglang/pull/40889), [#48640](https://github.com/sgl-project/sglang/pull/48640), [#53543](https://github.com/sgl-project/sglang/pull/53543), [#54020](https://github.com/sgl-project/sglang/pull/54020), [#58277](https://github.com/sgl-project/sglang/pull/58277) |
 | `test/registered/npu/accuracy/qwen3_6_35b_a3b/test_npu_qwen3_6_35b_a3b_1p_aime26.py` | [#40889](https://github.com/sgl-project/sglang/pull/40889) |
 | `test/registered/npu/accuracy/qwen3_6_35b_a3b/test_npu_qwen3_6_35b_a3b_1p_in64k_out1k_prefix90_50ms_aime26.py` | [#40889](https://github.com/sgl-project/sglang/pull/40889) |
 | `test/registered/npu/performance/qwen3_6_27b/test_npu_qwen3_6_27b_1p_in1024x1024_30_out1024_50ms.py` | no retained PR matched this path |
@@ -31,10 +31,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 11
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 13
 - Extra PRs preserved from existing docs: 4
-- Total PRs in this document: 15
+- Total PRs in this document: 17
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -57,6 +57,8 @@
 | 2026-11-28 | [#53543](https://github.com/sgl-project/sglang/pull/53543) | merged | [Test] [NPU] qwen3.6-27b: fix the 16k perf OOM and the GPQA W8A8 accuracy drift | `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_1p_in3k5_out1k5_50ms_gpqa.py`, `test/registered/npu/performance/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_2p_in16k_out1k_50ms.py` |
 | 2026-11-30 | [#54020](https://github.com/sgl-project/sglang/pull/54020) | merged | [Test] [NPU] qwen3.6-27b: restore eval batch 16 and trim decode graph sizes | `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_1p_in3k5_out1k5_50ms_gpqa.py` |
 | 2026-12-10 | [#54858](https://github.com/sgl-project/sglang/pull/54858) | merged | [Doc] cookbook: Use marlin MoE runner for Qwen3.6-35B-A3B NVFP4 on RTX Spark | `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx`, `docs/src/snippets/autoregressive/qwen36-deployment.jsx` |
+| 2026-12-15 | [#58277](https://github.com/sgl-project/sglang/pull/58277) | merged | [Test] [NPU] qwen3.6-27b: update GPQA sampling config and accuracy baseline | `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_1p_in3k5_out1k5_50ms_gpqa.py` |
+| 2026-12-24 | [#61189](https://github.com/sgl-project/sglang/pull/61189) | merged | [Doc] cookbook: Update Qwen3.6 speculative serving config | `docs/src/snippets/configs/Qwen/qwen36.jsx`, `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -455,6 +457,55 @@ diff -- docs/src/snippets/autoregressive/qwen36-deployment.jsx
 - Extracted files (not manually reviewed):
   - docs: `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx` modified +10/-11; `docs/src/snippets/autoregressive/qwen36-deployment.jsx` modified +4/-3
 - Risk and verification: The matched documentation or recipe is in `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx`, `docs/src/snippets/autoregressive/qwen36-deployment.jsx`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #58277 - [Test] [NPU] qwen3.6-27b: update GPQA sampling config and accuracy baseline
+
+- Link: https://github.com/sgl-project/sglang/pull/58277
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_1p_in3k5_out1k5_50ms_gpqa.py`; associated commits `a9c1efc2fded`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +5/-11, 34 patch lines available.
+
+- `test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_1p_in3k5_out1k5_50ms_gpqa.py` modified +5/-11 (16 lines); hunks: -35,14 +35,6; -107,13 +99,15 @@ class TestNPUQwen3_6_27B_1P_In3k5_Out1k5_gpqa(TestNpuAccura...; symbols: TestNPUQwen3_6_27B_1P_In3k5_Out1k5_gpqa
+
+```diff
+diff -- test/registered/npu/accuracy/qwen3_6_27b/test_npu_qwen3_6_27b_w8a8_1p_in3k5_out1k5_50ms_gpqa.py
+@@ -35,14 +35,6 @@
+-    # HCCL_DETERMINISTIC removed to re-measure the temperature=0 drift over
+-    # a few nightly runs; put back "HCCL_DETERMINISTIC": "true" if accuracy
+-    # failures beyond the 5-question tolerance reappear.
+-    # GDN attention path used by the other qwen3.6-27b cases
+-    # (test_npu_qwen3_6_27b_1p_gpqa.py and
+-    # test_npu_qwen3_6_27b_w8a8_2p_in16k_out1k_50ms.py). The nightly stage
+```
+
+### PR #61189 - [Doc] cookbook: Update Qwen3.6 speculative serving config
+
+- Link: https://github.com/sgl-project/sglang/pull/61189
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx`, `docs/src/snippets/configs/Qwen/qwen36.jsx`; associated commits `012dabb7959f`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +31/-12, 100 patch lines available.
+
+- `docs/src/snippets/configs/Qwen/qwen36.jsx` modified +24/-8 (32 lines); hunks: -101,8 +101,10 @@ export const config = (() => {; -121,15 +123,21 @@ export const config = (() => {
+- `docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx` modified +7/-4 (11 lines); hunks: -127,10 +127,11 @@ loss.; -349,6 +350,8 @@ sglang serve \
+
+```diff
+diff -- docs/src/snippets/configs/Qwen/qwen36.jsx
+@@ -101,8 +101,10 @@ export const config = (() => {
+-        const algo = values.hardware === 'a3' ? 'NEXTN' : 'EAGLE';
+-        return `--speculative-algorithm ${algo} \\\n  --speculative-num-steps 3 \\\n  --speculative-eagle-topk 1 \\\n  --speculative-num-draft-tokens 4`;
++        if (values.hardware === 'a3') {
++          return `--speculative-algorithm NEXTN \\\n  --speculative-num-steps 3 \\\n  --speculative-eagle-topk 1 \\\n  --speculative-num-draft-tokens 4`;
++        }
++        return `--speculative-algorithm EAGLE \\\n  --speculative-num-steps 3 \\\n  --speculative-eagle-topk 1 \\\n  --speculative-num-draft-tokens 4 \\\n  --max-running-requests
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx
+@@ -127,10 +127,11 @@ loss.
+-- Speculative decoding (MTP) can significantly reduce latency for interactive use cases.
+-- **Mamba Radix Cache**: Qwen3.6's hybrid Gated Delta Networks architecture supports two mamba scheduling strategies via `--mamba-radix-cache-strategy`:
+-  - **V1 (`no_buffer`)**: Default. No overlap scheduler, lower memory usage.
+-  - **V2 (`extra_buffer`)**: Enables overlap scheduling and branching point caching with `--mamba-radix-cache-strategy extra_buffer --page-size 64`. Requires FLA kernel backend (N
++- Speculative decoding (MTP) can significantly reduce latency for interactive use cases. Pair it with `--max-running-requests 128` (or higher, depending on available GPU memory) s
++- **Mamba Radix Cache**: Qwen3.6's hybrid Gated Delta Networks architecture supports three mamba scheduling strategies via `--mamba-radix-cache-strategy`:
+```
 
 ## Gap-Closure Notes
 

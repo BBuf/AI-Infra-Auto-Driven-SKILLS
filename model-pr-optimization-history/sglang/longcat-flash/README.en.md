@@ -5,21 +5,21 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `docs/cookbook/autoregressive/Meituan/LongCat-2.0.mdx` | no retained PR matched this path |
-| `docs/src/snippets/configs/LongCat/longcat-image.jsx` | no retained PR matched this path |
+| `docs/src/snippets/configs/LongCat/longcat-image.jsx` | [#56780](https://github.com/sgl-project/sglang/pull/56780) |
 | `docs/src/snippets/configs/meituan-longcat/longcat-2.0-benchmarks.jsx` | no retained PR matched this path |
 | `docs/src/snippets/configs/meituan-longcat/longcat-2.0.jsx` | no retained PR matched this path |
 | `python/sglang/cli/_commands/meituan-longcat--LongCat-2.0-FP8.json` | no retained PR matched this path |
 | `python/sglang/srt/configs/longcat_flash.py` | [#9824](https://github.com/sgl-project/sglang/pull/9824), [#17838](https://github.com/sgl-project/sglang/pull/17838), [#30275](https://github.com/sgl-project/sglang/pull/30275) |
-| `python/sglang/srt/models/longcat_flash.py` | [#9824](https://github.com/sgl-project/sglang/pull/9824), [#9916](https://github.com/sgl-project/sglang/pull/9916), [#14007](https://github.com/sgl-project/sglang/pull/14007), [#14161](https://github.com/sgl-project/sglang/pull/14161), [#17838](https://github.com/sgl-project/sglang/pull/17838), [#30247](https://github.com/sgl-project/sglang/pull/30247), [#30275](https://github.com/sgl-project/sglang/pull/30275), [#31311](https://github.com/sgl-project/sglang/pull/31311), [#40799](https://github.com/sgl-project/sglang/pull/40799), [#41436](https://github.com/sgl-project/sglang/pull/41436), [#47917](https://github.com/sgl-project/sglang/pull/47917) |
-| `python/sglang/srt/models/longcat_flash_nextn.py` | [#9824](https://github.com/sgl-project/sglang/pull/9824), [#9916](https://github.com/sgl-project/sglang/pull/9916), [#32125](https://github.com/sgl-project/sglang/pull/32125), [#47917](https://github.com/sgl-project/sglang/pull/47917) |
+| `python/sglang/srt/models/longcat_flash.py` | [#9824](https://github.com/sgl-project/sglang/pull/9824), [#9916](https://github.com/sgl-project/sglang/pull/9916), [#14007](https://github.com/sgl-project/sglang/pull/14007), [#14161](https://github.com/sgl-project/sglang/pull/14161), [#17838](https://github.com/sgl-project/sglang/pull/17838), [#30247](https://github.com/sgl-project/sglang/pull/30247), [#30275](https://github.com/sgl-project/sglang/pull/30275), [#31311](https://github.com/sgl-project/sglang/pull/31311), [#40799](https://github.com/sgl-project/sglang/pull/40799), [#41436](https://github.com/sgl-project/sglang/pull/41436), [#47917](https://github.com/sgl-project/sglang/pull/47917), [#58684](https://github.com/sgl-project/sglang/pull/58684) |
+| `python/sglang/srt/models/longcat_flash_nextn.py` | [#9824](https://github.com/sgl-project/sglang/pull/9824), [#9916](https://github.com/sgl-project/sglang/pull/9916), [#32125](https://github.com/sgl-project/sglang/pull/32125), [#47917](https://github.com/sgl-project/sglang/pull/47917), [#58684](https://github.com/sgl-project/sglang/pull/58684) |
 | `test/registered/e2e/models_large/test_longcat_flash_lite_fp8.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 12
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 14
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 12
+- Total PRs in this document: 14
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -39,6 +39,8 @@
 | 2026-09-23 | [#40799](https://github.com/sgl-project/sglang/pull/40799) | merged | [Fix] Avoid duplicate residual in LongCat MoE shortcut | `python/sglang/srt/models/longcat_flash.py` |
 | 2026-09-27 | [#41436](https://github.com/sgl-project/sglang/pull/41436) | merged | [Fix] LongCat-Flash under attention DP: branch and merge the dense FFNs through the communicators | `python/sglang/srt/models/longcat_flash.py` |
 | 2026-11-10 | [#47917](https://github.com/sgl-project/sglang/pull/47917) | merged | [Feat] [NPU] longcat: Support Longcat2.0 for arch22 NPU | `python/sglang/srt/models/longcat_flash.py`, `python/sglang/srt/models/longcat_flash_nextn.py` |
+| 2026-12-15 | [#56780](https://github.com/sgl-project/sglang/pull/56780) | merged | [Doc] [Intel] cookbook: Add Intel Arc B-Series (BMG) configs for FLUX, HiDream-O1, Krea2, and LongCat-Image | `docs/src/snippets/configs/LongCat/longcat-image.jsx` |
+| 2026-12-21 | [#58684](https://github.com/sgl-project/sglang/pull/58684) | merged | [Feat] [NPU] longcat: Support LongCat 2.0 FP8 on Ascend 950 | `python/sglang/srt/models/longcat_flash_nextn.py`, `python/sglang/srt/models/longcat_flash.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -417,6 +419,55 @@ diff -- python/sglang/srt/models/longcat_flash_nextn.py
 - Extracted files (not manually reviewed):
   - runtime: `python/sglang/srt/models/longcat_flash.py` modified +56/-8; `python/sglang/srt/models/longcat_flash_nextn.py` modified +54/-8
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/longcat_flash.py`, `python/sglang/srt/models/longcat_flash_nextn.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #56780 - [Doc] [Intel] cookbook: Add Intel Arc B-Series (BMG) configs for FLUX, HiDream-O1, Krea2, and LongCat-Image
+
+- Link: https://github.com/sgl-project/sglang/pull/56780
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/configs/LongCat/longcat-image.jsx`; associated commits `0e39d0b1d4b6`
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +53/-17, 217 patch lines available.
+
+- `docs/src/snippets/configs/LongCat/longcat-image.jsx` modified +11/-4 (15 lines); hunks: -10,6 +10,11 @@ export const config = (() => {; -24,10 +29,11 @@ export const config = (() => {
+
+```diff
+diff -- docs/src/snippets/configs/LongCat/longcat-image.jsx
+@@ -10,6 +10,11 @@ export const config = (() => {
++    if (s.hw === "arc_b") {
++      gpus = 4;
++      t = { tp_size: 4, ulysses_degree: 1, ring_degree: 1 };
++      flags.splice(flags.length - 1, 0, "--num-gpus 4", "--tp-size 4");
++    }
+@@ -24,10 +29,11 @@ export const config = (() => {
+```
+
+### PR #58684 - [Feat] [NPU] longcat: Support LongCat 2.0 FP8 on Ascend 950
+
+- Link: https://github.com/sgl-project/sglang/pull/58684
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/longcat_flash.py`, `python/sglang/srt/models/longcat_flash_nextn.py`; associated commits `15ffabb2125f`
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +124/-8, 280 patch lines available.
+
+- `python/sglang/srt/models/longcat_flash_nextn.py` modified +44/-0 (44 lines); hunks: -401,6 +401,14 @@ def post_load_weights(self):; -530,6 +538,8 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.Te...; symbols: post_load_weights, load_weights
+- `python/sglang/srt/models/longcat_flash.py` modified +35/-1 (36 lines); hunks: -51,6 +51,7; -74,6 +75,7; symbols: __init__, forward, post_load_weights
+
+```diff
+diff -- python/sglang/srt/models/longcat_flash_nextn.py
+@@ -401,6 +401,14 @@ def post_load_weights(self):
++                elif _is_npu:
++                    # NPU MLA BMMs consume BF16 derived weights with scales applied.
++                    w = block_quant_dequant(
++                        weight,
++                        weight_scale,
++                        weight_block_size,
+diff -- python/sglang/srt/models/longcat_flash.py
+@@ -51,6 +51,7 @@
++    get_is_extend_in_batch,
+@@ -74,6 +75,7 @@
++    get_moe_ascend_ops_config,
+@@ -93,6 +95,9 @@
++from sglang.srt.model_executor.runner_utils.prefill_graph import (
++    is_in_prefill_graph_scope,
+```
 
 ## Gap-Closure Notes
 

@@ -4,7 +4,7 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Recursive/Flint.mdx` | [#45625](https://github.com/sgl-project/sglang/pull/45625), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
+| `docs/cookbook/autoregressive/Recursive/Flint.mdx` | [#45625](https://github.com/sgl-project/sglang/pull/45625), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57938](https://github.com/sgl-project/sglang/pull/57938) |
 | `docs/src/snippets/configs/RecursiveSI/flint.jsx` | [#45625](https://github.com/sgl-project/sglang/pull/45625) |
 | `python/sglang/cli/_commands/RecursiveSI--flint.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/srt/arg_groups/model_overrides/flint.py` | [#45624](https://github.com/sgl-project/sglang/pull/45624) |
@@ -13,10 +13,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 7
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 8
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 7
+- 当前文档总 PR 数: 8
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -31,6 +31,7 @@
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/Recursive/Flint.mdx` |
 | 2026-12-07 | [#55842](https://github.com/sgl-project/sglang/pull/55842) | merged | [Refactor] layers: Move shared helpers out of model modules to their owners | `python/sglang/srt/models/flint.py` |
 | 2026-12-07 | [#55863](https://github.com/sgl-project/sglang/pull/55863) | merged | [Refactor] attention: Let RadixAttention apply RoPE and decide the fused KV store | `python/sglang/srt/models/flint.py` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/Recursive/Flint.mdx` |
 
 ## 逐 PR diff 审计卡
 
@@ -214,6 +215,22 @@ diff -- python/sglang/srt/models/flint.py
 Flint 等调用方可把旋转位置编码和是否顺便写 K/V 的判断交由 RadixAttention。层接口保留独立的关闭项和输出类型，以适应不支持融合写入的缓存布局。应对比融合与独立写入的 K/V 以及后续 decode 输出。
 
 `allow_fused_kv_store: bool = True,` · [改动源码: `python/sglang/srt/layers/radix_attention.py`](https://github.com/sgl-project/sglang/blob/9c0721f5391b96f5ae4849c8d71902eeac58f257/python/sglang/srt/layers/radix_attention.py) · [完整补丁 794 行，15 个文件，+164/−222](https://github.com/sgl-project/sglang/pull/55863/files)
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- 链接: https://github.com/sgl-project/sglang/pull/57938
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Recursive/Flint.mdx`；关联提交 `3babbdb3af84`
+- 自动提取（不是人工审计）: GitHub files API，198 个文件，+956/-577，可读补丁 3352 行。
+
+- `docs/cookbook/autoregressive/Recursive/Flint.mdx` modified +3/-0 (3 lines); hunks: -3,8 +3,11 @@ title: Flint
+
+```diff
+diff -- docs/cookbook/autoregressive/Recursive/Flint.mdx
+@@ -3,8 +3,11 @@ title: Flint
++capabilities: [moe, reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=moe">MoE</a><a href="/cookbook/browse/by-m
+```
 
 ## 补漏结论
 

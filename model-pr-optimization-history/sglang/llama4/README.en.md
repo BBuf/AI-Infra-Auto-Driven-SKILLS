@@ -5,8 +5,8 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `docs/cookbook/autoregressive/Meta/Llama4.mdx` | no retained PR matched this path |
-| `docs/src/snippets/autoregressive/llama4-maverick-deployment.jsx` | no retained PR matched this path |
-| `docs/src/snippets/autoregressive/llama4-scout-deployment.jsx` | no retained PR matched this path |
+| `docs/src/snippets/configs/meta-llama/llama4-maverick.jsx` | no retained PR matched this path |
+| `docs/src/snippets/configs/meta-llama/llama4-scout.jsx` | no retained PR matched this path |
 | `examples/chat_template/tool_chat_template_llama4_pythonic.jinja` | [#6679](https://github.com/sgl-project/sglang/pull/6679) |
 | `python/sglang/srt/arg_groups/model_overrides/llama4.py` | no retained PR matched this path |
 | `python/sglang/srt/models/llama4.py` | [#5092](https://github.com/sgl-project/sglang/pull/5092), [#5127](https://github.com/sgl-project/sglang/pull/5127), [#5128](https://github.com/sgl-project/sglang/pull/5128), [#5144](https://github.com/sgl-project/sglang/pull/5144), [#5159](https://github.com/sgl-project/sglang/pull/5159), [#5194](https://github.com/sgl-project/sglang/pull/5194), [#6752](https://github.com/sgl-project/sglang/pull/6752), [#7729](https://github.com/sgl-project/sglang/pull/7729), [#8512](https://github.com/sgl-project/sglang/pull/8512), [#8683](https://github.com/sgl-project/sglang/pull/8683), [#9101](https://github.com/sgl-project/sglang/pull/9101), [#10047](https://github.com/sgl-project/sglang/pull/10047), ... (17 total) |
@@ -16,10 +16,11 @@
 | `test/manual/lora/test_lora_llama4.py` | no retained PR matched this path |
 | `test/manual/models/test_llama4_models.py` | no retained PR matched this path |
 | `test/registered/npu/llm_models/test_npu_llama4_scount_17b_16e.py` | no retained PR matched this path |
+| `test/registered/unit/models/test_llama4_vision_loading.py` | no retained PR matched this path |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
 - Git-traced PRs: 26
 - Extra PRs preserved from existing docs: 8
 - Total PRs in this document: 34

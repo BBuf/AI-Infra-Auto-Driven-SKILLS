@@ -4,16 +4,17 @@
 
 | File | Git-traced PRs |
 | --- | --- |
+| `python/tokenspeed/runtime/configs/deepseek_v3_config.py` | no retained PR matched this path |
 | `python/tokenspeed/runtime/models/deepseek_nextn.py` | [#544](https://github.com/lightseekorg/tokenspeed/pull/544) |
-| `python/tokenspeed/runtime/models/deepseek_v3.py` | [#544](https://github.com/lightseekorg/tokenspeed/pull/544), [#602](https://github.com/lightseekorg/tokenspeed/pull/602), [#840](https://github.com/lightseekorg/tokenspeed/pull/840), [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997), [#3226](https://github.com/lightseekorg/tokenspeed/pull/3226) |
+| `python/tokenspeed/runtime/models/deepseek_v3.py` | [#544](https://github.com/lightseekorg/tokenspeed/pull/544), [#602](https://github.com/lightseekorg/tokenspeed/pull/602), [#840](https://github.com/lightseekorg/tokenspeed/pull/840), [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997), [#3226](https://github.com/lightseekorg/tokenspeed/pull/3226), [#4577](https://github.com/lightseekorg/tokenspeed/pull/4577) |
 | `test/runtime/models/test_deepseek_v3_loader.py` | [#602](https://github.com/lightseekorg/tokenspeed/pull/602) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c) on 2026-12-12
-- Git-traced PRs: 5
+- Git timeline checked through [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc) on 2026-12-26
+- Git-traced PRs: 6
 - Extra PRs preserved from existing docs: 1
-- Total PRs in this document: 6
+- Total PRs in this document: 7
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -27,6 +28,7 @@
 | 2026-07-29 | [#840](https://github.com/lightseekorg/tokenspeed/pull/840) | merged | refactor: backend seq_lens ownership and fix dsv3 | `python/tokenspeed/runtime/models/deepseek_v3.py` |
 | 2026-11-04 | [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997) | merged | refactor(moe): share one MoE block forward across DSV3, GLM-5.3-Flash and MiniMax-M3 | `python/tokenspeed/runtime/models/deepseek_v3.py` |
 | 2026-11-09 | [#3226](https://github.com/lightseekorg/tokenspeed/pull/3226) | merged | refactor(models): build the DeepSeek-V3 decoder layer on BaseDecoderLayer | `python/tokenspeed/runtime/models/deepseek_v3.py` |
+| 2026-12-12 | [#4577](https://github.com/lightseekorg/tokenspeed/pull/4577) | merged | refactor(models): build the DeepSeek-V3 backbone on BaseTransformerModel | `python/tokenspeed/runtime/models/deepseek_v3.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -218,6 +220,26 @@ diff -- python/tokenspeed/runtime/models/deepseek_v3.py
 - Extracted files (not manually reviewed):
   - runtime: `python/tokenspeed/runtime/models/deepseek_v3.py` modified +80/-113
 - Risk and verification: Runtime changes concentrate in `python/tokenspeed/runtime/models/deepseek_v3.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #4577 - refactor(models): build the DeepSeek-V3 backbone on BaseTransformerModel
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4577
+- Status/date: merged / 2026-12-12
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/deepseek_v3.py`; associated commits `bac54247ffb0`
+- Generated inventory (not a manual audit): GitHub files API, 6 files, +130/-155, 404 patch lines available.
+
+- `python/tokenspeed/runtime/models/deepseek_v3.py` modified +31/-95 (126 lines); hunks: -48,6 +48,7; -126,17 +127,17; symbols: defers_moe_combine, DeepseekV3Model, __init__, forward
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v3.py
+@@ -48,6 +48,7 @@
++from typing_extensions import override
+@@ -126,17 +127,17 @@
+-from tokenspeed.runtime.models.base import BaseCausalLM
++from tokenspeed.runtime.models.base import BaseCausalLM, BaseTransformerModel
+-from tokenspeed.runtime.models.base.transformer_model import notify_target_capture
++    make_layers,
+```
 
 ## Gap-Closure Notes
 

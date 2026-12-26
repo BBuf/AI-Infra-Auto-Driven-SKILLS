@@ -17,14 +17,14 @@ The upstream CUDA test compares both outputs with the original modules, checks t
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/recipes/beam.md` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#2433](https://github.com/lightseekorg/tokenspeed/pull/2433), [#4278](https://github.com/lightseekorg/tokenspeed/pull/4278), [#4298](https://github.com/lightseekorg/tokenspeed/pull/4298) |
+| `docs/recipes/beam.md` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#2433](https://github.com/lightseekorg/tokenspeed/pull/2433), [#4278](https://github.com/lightseekorg/tokenspeed/pull/4278), [#4298](https://github.com/lightseekorg/tokenspeed/pull/4298), [#4829](https://github.com/lightseekorg/tokenspeed/pull/4829), [#4841](https://github.com/lightseekorg/tokenspeed/pull/4841), [#4846](https://github.com/lightseekorg/tokenspeed/pull/4846), [#4847](https://github.com/lightseekorg/tokenspeed/pull/4847), [#4871](https://github.com/lightseekorg/tokenspeed/pull/4871) |
 | `python/tokenspeed/runtime/configs/beam_config.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#4450](https://github.com/lightseekorg/tokenspeed/pull/4450) |
-| `python/tokenspeed/runtime/models/beam.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#2446](https://github.com/lightseekorg/tokenspeed/pull/2446), [#2470](https://github.com/lightseekorg/tokenspeed/pull/2470), [#2543](https://github.com/lightseekorg/tokenspeed/pull/2543), [#2581](https://github.com/lightseekorg/tokenspeed/pull/2581), [#2840](https://github.com/lightseekorg/tokenspeed/pull/2840), [#2958](https://github.com/lightseekorg/tokenspeed/pull/2958), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#3022](https://github.com/lightseekorg/tokenspeed/pull/3022), [#3098](https://github.com/lightseekorg/tokenspeed/pull/3098), [#3151](https://github.com/lightseekorg/tokenspeed/pull/3151), [#3158](https://github.com/lightseekorg/tokenspeed/pull/3158), ... (17 total) |
+| `python/tokenspeed/runtime/models/beam.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#2446](https://github.com/lightseekorg/tokenspeed/pull/2446), [#2470](https://github.com/lightseekorg/tokenspeed/pull/2470), [#2543](https://github.com/lightseekorg/tokenspeed/pull/2543), [#2581](https://github.com/lightseekorg/tokenspeed/pull/2581), [#2840](https://github.com/lightseekorg/tokenspeed/pull/2840), [#2958](https://github.com/lightseekorg/tokenspeed/pull/2958), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#3022](https://github.com/lightseekorg/tokenspeed/pull/3022), [#3098](https://github.com/lightseekorg/tokenspeed/pull/3098), [#3151](https://github.com/lightseekorg/tokenspeed/pull/3151), [#3158](https://github.com/lightseekorg/tokenspeed/pull/3158), ... (24 total) |
 | `python/tokenspeed/runtime/models/beam_dflash2.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418) |
 | `python/tokenspeed/runtime/models/beam_quant.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#2446](https://github.com/lightseekorg/tokenspeed/pull/2446) |
 | `python/tokenspeed/runtime/models/beam_sandwich_fusion.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#2446](https://github.com/lightseekorg/tokenspeed/pull/2446), [#2543](https://github.com/lightseekorg/tokenspeed/pull/2543), [#3466](https://github.com/lightseekorg/tokenspeed/pull/3466) |
 | `test/runtime/models/beam_fixture.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418) |
-| `test/runtime/models/test_beam_amd_fp8.py` | [#2446](https://github.com/lightseekorg/tokenspeed/pull/2446) |
+| `test/runtime/models/test_beam_amd_fp8.py` | [#2446](https://github.com/lightseekorg/tokenspeed/pull/2446), [#5090](https://github.com/lightseekorg/tokenspeed/pull/5090) |
 | `test/runtime/models/test_beam_constrained_decoding_launch.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418) |
 | `test/runtime/models/test_beam_hopper_fp8.py` | [#2581](https://github.com/lightseekorg/tokenspeed/pull/2581) |
 | `test/runtime/models/test_beam_launch.py` | [#2418](https://github.com/lightseekorg/tokenspeed/pull/2418), [#2544](https://github.com/lightseekorg/tokenspeed/pull/2544) |
@@ -39,10 +39,10 @@ The upstream CUDA test compares both outputs with the original modules, checks t
 
 ## PR Coverage Summary
 
-- Git timeline checked through [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c) on 2026-12-12
-- Git-traced PRs: 24
+- Git timeline checked through [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc) on 2026-12-26
+- Git-traced PRs: 36
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 24
+- Total PRs in this document: 36
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -74,6 +74,18 @@ The upstream CUDA test compares both outputs with the original modules, checks t
 | 2026-12-07 | [#4298](https://github.com/lightseekorg/tokenspeed/pull/4298) | merged | docs: select hardware in each model recipe to generate its launch command | `docs/recipes/beam.md` |
 | 2026-12-09 | [#3894](https://github.com/lightseekorg/tokenspeed/pull/3894) | merged | perf(dsv41,moe): add gated BF16 MegaGate routing, MegaMHC staging, and Triton expert load recording | `test/runtime/models/test_beam_moe_quant.py`, `python/tokenspeed/runtime/models/beam.py` |
 | 2026-12-12 | [#4450](https://github.com/lightseekorg/tokenspeed/pull/4450) | merged | feat(model): serve Amazon Ergo MXFP4, BF16, and DSpark | `python/tokenspeed/runtime/configs/beam_config.py` |
+| 2026-12-14 | [#4601](https://github.com/lightseekorg/tokenspeed/pull/4601) | merged | refactor(models): run the Qwen3.5 and Qwen3-Omni backbones on the base loop | `python/tokenspeed/runtime/models/beam.py` |
+| 2026-12-15 | [#4676](https://github.com/lightseekorg/tokenspeed/pull/4676) | merged | perf(dsv41): overlap the MoE shared expert with routing under HIP graphs | `python/tokenspeed/runtime/models/beam.py` |
+| 2026-12-15 | [#4706](https://github.com/lightseekorg/tokenspeed/pull/4706) | merged | Revert "perf(dsv41): overlap the MoE shared expert with routing under HIP graphs" | `python/tokenspeed/runtime/models/beam.py` |
+| 2026-12-17 | [#4805](https://github.com/lightseekorg/tokenspeed/pull/4805) | merged | fix(lm-head): gather a head sharded over attention TP under attention DP | `python/tokenspeed/runtime/models/beam.py` |
+| 2026-12-18 | [#4829](https://github.com/lightseekorg/tokenspeed/pull/4829) | merged | docs(recipes): state shared builder and MI355X guidance once | `docs/recipes/beam.md` |
+| 2026-12-18 | [#4841](https://github.com/lightseekorg/tokenspeed/pull/4841) | merged | docs(recipes): tell GB200 trays from B200 nodes in the builder | `docs/recipes/beam.md` |
+| 2026-12-18 | [#4846](https://github.com/lightseekorg/tokenspeed/pull/4846) | merged | docs(recipes): restructure the model recipes and state shared guidance once | `docs/recipes/beam.md` |
+| 2026-12-18 | [#4847](https://github.com/lightseekorg/tokenspeed/pull/4847) | merged | docs(recipes): use Hub model IDs instead of placeholder paths | `docs/recipes/beam.md` |
+| 2026-12-18 | [#4871](https://github.com/lightseekorg/tokenspeed/pull/4871) | merged | docs: align page titles and headings | `docs/recipes/beam.md` |
+| 2026-12-23 | [#4444](https://github.com/lightseekorg/tokenspeed/pull/4444) | merged | refactor(models): share EAGLE3/DFLASH aux capture through a mixin with clearer capture-id errors | `python/tokenspeed/runtime/models/beam.py` |
+| 2026-12-24 | [#5107](https://github.com/lightseekorg/tokenspeed/pull/5107) | merged | perf(dspark): greedy point proposals and a vocab-shard Markov walk | `python/tokenspeed/runtime/models/beam.py` |
+| 2026-12-25 | [#5090](https://github.com/lightseekorg/tokenspeed/pull/5090) | merged | feat(glm-5.4): add glm5.4 serving support for blackwell and cdna4 | `python/tokenspeed/runtime/models/beam.py`, `test/runtime/models/test_beam_amd_fp8.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -819,6 +831,239 @@ diff -- python/tokenspeed/runtime/configs/beam_config.py
 - Extracted files (not manually reviewed):
   - runtime: `python/tokenspeed/runtime/configs/beam_config.py` modified +3/-14
 - Risk and verification: Runtime changes concentrate in `python/tokenspeed/runtime/configs/beam_config.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #4601 - refactor(models): run the Qwen3.5 and Qwen3-Omni backbones on the base loop
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4601
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/beam.py`; associated commits `920e6af6a177`
+- Generated inventory (not a manual audit): GitHub files API, 11 files, +105/-254, 657 patch lines available.
+
+- `python/tokenspeed/runtime/models/beam.py` modified +2/-3 (5 lines); hunks: -1443,8 +1443,6 @@ def __init__(; -1469,7 +1467,8 @@ def resolve_embed(self, config: Any, prefix: str):; symbols: __init__, resolve_embed, resolve_final_norm, resolve_norm
+
+```diff
+diff -- python/tokenspeed/runtime/models/beam.py
+@@ -1443,8 +1443,6 @@ def __init__(
+-        # The final norm consumes the last layer's raw MLP pair.
+-        self.norm = self.resolve_final_norm(config)
+@@ -1469,7 +1467,8 @@ def resolve_embed(self, config: Any, prefix: str):
+-    def resolve_final_norm(self, config: Any):
++    def resolve_norm(self, config: Any):
++        # The final norm consumes the last layer's raw MLP pair.
+```
+
+### PR #4676 - perf(dsv41): overlap the MoE shared expert with routing under HIP graphs
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4676
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/beam.py`; associated commits `bb3cf34aa8e4`
+- Generated inventory (not a manual audit): GitHub files API, 24 files, +105/-52, 506 patch lines available.
+
+- `python/tokenspeed/runtime/models/beam.py` modified +3/-1 (4 lines); hunks: -1069,7 +1069,9 @@ def forward(; symbols: forward
+
+```diff
+diff -- python/tokenspeed/runtime/models/beam.py
+@@ -1069,7 +1069,9 @@ def forward(
+-            enable=get_is_cuda_graph_phase(), overlap=get_is_capture_mode()
++            enable=get_is_cuda_graph_phase(),
++            overlap=get_is_capture_mode(),
++            hip_graph=False,
+```
+
+### PR #4706 - Revert "perf(dsv41): overlap the MoE shared expert with routing under HIP graphs"
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4706
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/beam.py`; associated commits `28f7fd59add6`
+- Generated inventory (not a manual audit): GitHub files API, 24 files, +52/-105, 506 patch lines available.
+
+- `python/tokenspeed/runtime/models/beam.py` modified +1/-3 (4 lines); hunks: -1069,9 +1069,7 @@ def forward(; symbols: forward
+
+```diff
+diff -- python/tokenspeed/runtime/models/beam.py
+@@ -1069,9 +1069,7 @@ def forward(
+-            enable=get_is_cuda_graph_phase(),
+-            overlap=get_is_capture_mode(),
+-            hip_graph=False,
++            enable=get_is_cuda_graph_phase(), overlap=get_is_capture_mode()
+```
+
+### PR #4805 - fix(lm-head): gather a head sharded over attention TP under attention DP
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4805
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/beam.py`; associated commits `f6acc8e2f35b`
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +127/-6, 179 patch lines available.
+
+- `python/tokenspeed/runtime/models/beam.py` modified +3/-1 (4 lines); hunks: -1521,7 +1521,9 @@ def __init__(self, config: Any, mapping: Any) -> None:; symbols: __init__
+
+```diff
+diff -- python/tokenspeed/runtime/models/beam.py
+@@ -1521,7 +1521,9 @@ def __init__(self, config: Any, mapping: Any) -> None:
+-            dp_lm_head_tp=False,
++            # The head stays sharded over the attention TP group under
++            # attention DP, so that group gathers the vocabulary.
++            dp_lm_head_tp=tp.has_dp and tp.has_tp,
+```
+
+### PR #4829 - docs(recipes): state shared builder and MI355X guidance once
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4829
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/recipes/beam.md`; associated commits `f9ac72de89a3`
+- Generated inventory (not a manual audit): GitHub files API, 20 files, +168/-444, 1022 patch lines available.
+
+- `docs/recipes/beam.md` modified +1/-7 (8 lines); hunks: -7,16 +7,10 @@ hardware or AMD gfx950.
+
+```diff
+diff -- docs/recipes/beam.md
+@@ -7,16 +7,10 @@ hardware or AMD gfx950.
+-Select your hardware and the features you need. For the 2-node NVIDIA
+-configuration, also select the node: only `--node-rank` differs between the
+-nodes. The builder prints the launch command and the request that verifies
+-the server. Hardware without a command for this model is unavailable.
++Select your hardware and the features you need.
+-Replace the checkpoint placeholders with local checkpoint paths. A ready
+```
+
+### PR #4841 - docs(recipes): tell GB200 trays from B200 nodes in the builder
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4841
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/recipes/beam.md`; associated commits `c77be6af9b0d`
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +168/-97, 439 patch lines available.
+
+- `docs/recipes/beam.md` modified +10/-5 (15 lines); hunks: -18,8 +18,13 @@ checkpoint's own quantization configuration selects the path,...; -55,15 +60,15 @@ The first start on a fresh machine tunes kernels for 30 to 4...
+
+```diff
+diff -- docs/recipes/beam.md
+@@ -18,8 +18,13 @@ checkpoint's own quantization configuration selects the path, with no flag.
+-The NVIDIA recipe runs one TP8 replica over two 4-GPU nodes, as in the recipe's
+-GB200 measurements. Serving requires `--dtype bfloat16`.
++The NVIDIA recipe runs one TP8 replica over two 4-GPU GB200 or GB300 trays,
++as in the recipe's GB200 measurements. Each tray takes its own launch command
++with the distributed-launch flags. A B200 or B300 node holds all 8 GPUs
++itself, so its builder configuration, **1 B200 node × 8 GPUs** or
+```
+
+### PR #4846 - docs(recipes): restructure the model recipes and state shared guidance once
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4846
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/recipes/beam.md`; associated commits `6960df73ab3f`
+- Generated inventory (not a manual audit): GitHub files API, 21 files, +1340/-1829, 3770 patch lines available.
+
+- `docs/recipes/beam.md` modified +67/-117 (184 lines); hunks: -1,157 +1,107
+
+```diff
+diff -- docs/recipes/beam.md
+@@ -1,157 +1,107 @@
+-Beam (`model_type=beam`, `BeamForCausalLM`) is a mixture-of-experts model
+-with 52 decoder layers: 9 full-attention layers and 43 sliding-window layers
+-with a 512-token window. Use this recipe to serve Beam on supported NVIDIA
+-hardware or AMD gfx950.
++This recipe serves Beam (`model_type=beam`, `BeamForCausalLM`) on supported
++NVIDIA hardware or AMD gfx950. Beam is a mixture-of-experts model with 52
+```
+
+### PR #4847 - docs(recipes): use Hub model IDs instead of placeholder paths
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4847
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/recipes/beam.md`; associated commits `af2b801c532d`
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +41/-43, 168 patch lines available.
+
+- `docs/recipes/beam.md` modified +4/-3 (7 lines); hunks: -13,9 +13,10 @@ decoder layers: 9 full-attention layers and 43 sliding-window...
+
+```diff
+diff -- docs/recipes/beam.md
+@@ -13,9 +13,10 @@ decoder layers: 9 full-attention layers and 43 sliding-window layers with a
+-- Stage the target checkpoint, and for speculative decoding the
+-  `reflection/Beam-1.0-501B-A23B-DFlash2` drafter at revision `8d26c952`, in a
+-  local directory. Use the same path on every node.
++- The commands load the target checkpoint and the
++  `reflection/Beam-1.0-501B-A23B-DFlash2` drafter from the Hugging Face Hub;
++  the drafter was validated at revision `8d26c952`. To serve local copies,
+```
+
+### PR #4871 - docs: align page titles and headings
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4871
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/recipes/beam.md`; associated commits `982a635a2885`
+- Generated inventory (not a manual audit): GitHub files API, 38 files, +68/-46, 460 patch lines available.
+
+- `docs/recipes/beam.md` modified +1/-1 (2 lines); hunks: -8,7 +8,7 @@ decoder layers: 9 full-attention layers and 43 sliding-window la...
+
+```diff
+diff -- docs/recipes/beam.md
+@@ -8,7 +8,7 @@ decoder layers: 9 full-attention layers and 43 sliding-window layers with a
+-  [Getting started](../guides/getting-started.md).
++  [Get started with TokenSpeed](../guides/getting-started.md).
+```
+
+### PR #4444 - refactor(models): share EAGLE3/DFLASH aux capture through a mixin with clearer capture-id errors
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4444
+- Status/date: merged / 2026-12-23
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/beam.py`; associated commits `344cf2183ae9`
+- Generated inventory (not a manual audit): GitHub files API, 16 files, +782/-116, 1205 patch lines available.
+
+- `python/tokenspeed/runtime/models/beam.py` modified +2/-2 (4 lines); hunks: -103,6 +103,7; -1583,9 +1584,8 @@ def __call__(; symbols: __call__, BeamForCausalLM, __init__
+
+```diff
+diff -- python/tokenspeed/runtime/models/beam.py
+@@ -103,6 +103,7 @@
++    AuxCaptureCausalLMMixin,
+@@ -1583,9 +1584,8 @@ def __call__(
+-class BeamForCausalLM(BaseCausalLM):
++class BeamForCausalLM(AuxCaptureCausalLMMixin, BaseCausalLM):
+-    supports_aux_capture = True
+```
+
+### PR #5107 - perf(dspark): greedy point proposals and a vocab-shard Markov walk
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/5107
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/beam.py`; associated commits `c711cbe4d9fa`
+- Generated inventory (not a manual audit): GitHub files API, 14 files, +1345/-59, 1670 patch lines available.
+
+- `python/tokenspeed/runtime/models/beam.py` modified +4/-0 (4 lines); hunks: -1537,6 +1537,10 @@ def fuse_argmax(self) -> None:; symbols: fuse_argmax, _get_logits, gathers_shard_projections, sampled_shard_dtype
+
+```diff
+diff -- python/tokenspeed/runtime/models/beam.py
+@@ -1537,6 +1537,10 @@ def fuse_argmax(self) -> None:
++    def gathers_shard_projections(self, lm_head: Any) -> bool:
++        # The cap runs on the gathered logits, after the projection.
++        return self.beam_softcap is None and super().gathers_shard_projections(lm_head)
+```
+
+### PR #5090 - feat(glm-5.4): add glm5.4 serving support for blackwell and cdna4
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/5090
+- Status/date: merged / 2026-12-25
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/beam.py`, `test/runtime/models/test_beam_amd_fp8.py`; associated commits `5c1a35113224`
+- Generated inventory (not a manual audit): GitHub files API, 180 files, +20276/-1259, 26867 patch lines available.
+
+- `python/tokenspeed/runtime/models/beam.py` modified +4/-1 (5 lines); hunks: -914,6 +914,7 @@ def _init_moe(; -1405,7 +1406,9 @@ def forward(; symbols: _init_moe, forward
+- `test/runtime/models/test_beam_amd_fp8.py` modified +3/-1 (4 lines); hunks: -537,7 +537,9 @@ def test_unfused_beam_boundaries_keep_the_owned_depth_scale_...; symbols: test_unfused_beam_boundaries_keep_the_owned_depth_scale_pair
+
+```diff
+diff -- python/tokenspeed/runtime/models/beam.py
+@@ -914,6 +914,7 @@ def _init_moe(
++            float32_router_logits=False,
+@@ -1405,7 +1406,9 @@ def forward(
+-            hidden_states, residual = comm.input_reduce_norm(hidden_states, residual)
++            hidden_states, residual = comm.input_reduce_norm(
++                hidden_states, residual, ctx=None
++            )
+diff -- test/runtime/models/test_beam_amd_fp8.py
+@@ -537,7 +537,9 @@ def test_unfused_beam_boundaries_keep_the_owned_depth_scale_pair(
+-        output, residual_out = layer.comm_manager.input_reduce_norm(hidden, residual)
++        output, residual_out = layer.comm_manager.input_reduce_norm(
++            hidden, residual, ctx=None
++        )
+```
 
 ## Gap-Closure Notes
 

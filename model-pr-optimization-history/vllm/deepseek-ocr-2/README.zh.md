@@ -5,14 +5,15 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `recipes/models/deepseek-ai/DeepSeek-OCR-2.yaml` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/deepseek_ocr2.py` | [#64311](https://github.com/vllm-project/vllm/pull/64311) |
+| `tests/models/multimodal/generation_ppl_test/test_deepseek_ocr2.py` | [#72680](https://github.com/vllm-project/vllm/pull/72680) |
+| `vllm/model_executor/models/deepseek_ocr2.py` | [#33165](https://github.com/vllm-project/vllm/pull/33165), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#64311](https://github.com/vllm-project/vllm/pull/64311), [#72680](https://github.com/vllm-project/vllm/pull/72680) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 1
-- 原文档显式引用补充 PR 数: 39
-- 当前文档总 PR 数: 40
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 4
+- 原文档显式引用补充 PR 数: 37
+- 当前文档总 PR 数: 41
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -60,6 +61,7 @@
 | 2026-06-17 | [#41992](https://github.com/vllm-project/vllm/pull/41992) | merged | [MM][Perf][CG] Support ViT full CUDA graph for Kimi-VL | `vllm/model_executor/models/moonvit.py`, `vllm/model_executor/models/kimi_vl.py`, `tests/models/multimodal/generation/test_vit_cudagraph.py` |
 | 2026-06-22 | [#45993](https://github.com/vllm-project/vllm/pull/45993) | merged | [Model] Remove MiniMaxText01, MiniMaxVL01, MiniMaxForCausalLM | `tests/tool_parsers/test_minimax_tool_parser.py`, `vllm/model_executor/models/minimax_text_01.py`, `vllm/tool_parsers/minimax_tool_parser.py` |
 | 2026-11-26 | [#64311](https://github.com/vllm-project/vllm/pull/64311) | merged | [MM][CG] support ViT encoder cudagraph for DeepSeek-OCR2 | `vllm/model_executor/models/deepseek_ocr2.py` |
+| 2026-12-19 | [#72680](https://github.com/vllm-project/vllm/pull/72680) | merged | [MM] Support mm_device_do_normalize for DeepSeek-OCR-2 | `tests/models/multimodal/generation_ppl_test/test_deepseek_ocr2.py`, `vllm/model_executor/models/deepseek_ocr2.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1650,6 +1652,35 @@ diff -- vllm/model_executor/models/deepseek_ocr2.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/deepseek_ocr2.py` modified +193/-2
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/deepseek_ocr2.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #72680 - [MM] Support mm_device_do_normalize for DeepSeek-OCR-2
+
+- 链接: https://github.com/vllm-project/vllm/pull/72680
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/generation_ppl_test/test_deepseek_ocr2.py`, `vllm/model_executor/models/deepseek_ocr2.py`；关联提交 `f2c429d88c59`
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+104/-4，可读补丁 206 行。
+
+- `tests/models/multimodal/generation_ppl_test/test_deepseek_ocr2.py` added +60/-0 (60 lines); hunks: -0,0 +1,60; symbols: test_ppl, test_ppl_cg
+- `vllm/model_executor/models/deepseek_ocr2.py` modified +31/-2 (33 lines); hunks: -14,6 +14,10; -241,6 +245,8 @@ def get_replacement_deepseek_vl2(item_idx: int):; symbols: get_replacement_deepseek_vl2, DeepseekOCR2ForCausalLM, __init__, _parse_and_validate_image_input
+
+```diff
+diff -- tests/models/multimodal/generation_ppl_test/test_deepseek_ocr2.py
+@@ -0,0 +1,60 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++import pytest
++from tests.models.utils import GenerateModelInfo
++from .ppl_utils import vqa_ppl_test
++# DeepSeek-OCR-2 uses a plain prompt template (no chat_template in
+diff -- vllm/model_executor/models/deepseek_ocr2.py
+@@ -14,6 +14,10 @@
++from vllm.model_executor.layers.fusion.mm_input_norm import (
++    FusedMMInputNorm,
++    IdentityInputNorm,
++)
+@@ -241,6 +245,8 @@ def get_replacement_deepseek_vl2(item_idx: int):
++    supports_mm_device_do_normalize = True
+```
 
 ## 补漏结论
 

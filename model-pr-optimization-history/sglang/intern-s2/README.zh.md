@@ -4,24 +4,24 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx` | [#33820](https://github.com/sgl-project/sglang/pull/33820), [#34908](https://github.com/sgl-project/sglang/pull/34908), [#35920](https://github.com/sgl-project/sglang/pull/35920), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#33820](https://github.com/sgl-project/sglang/pull/33820), [#35920](https://github.com/sgl-project/sglang/pull/35920), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/src/snippets/autoregressive/intern-s2-preview-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#50798](https://github.com/sgl-project/sglang/pull/50798) |
-| `docs/src/snippets/configs/internlm/intern-s2-mobius-benchmarks.jsx` | [#33820](https://github.com/sgl-project/sglang/pull/33820) |
-| `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` | [#33820](https://github.com/sgl-project/sglang/pull/33820), [#34908](https://github.com/sgl-project/sglang/pull/34908), [#37504](https://github.com/sgl-project/sglang/pull/37504), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#56374](https://github.com/sgl-project/sglang/pull/56374), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
+| `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx` | [#33820](https://github.com/sgl-project/sglang/pull/33820), [#34908](https://github.com/sgl-project/sglang/pull/34908), [#35920](https://github.com/sgl-project/sglang/pull/35920), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#54831](https://github.com/sgl-project/sglang/pull/54831), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58324](https://github.com/sgl-project/sglang/pull/58324) |
+| `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#33820](https://github.com/sgl-project/sglang/pull/33820), [#35920](https://github.com/sgl-project/sglang/pull/35920), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#54831](https://github.com/sgl-project/sglang/pull/54831), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58989](https://github.com/sgl-project/sglang/pull/58989) |
+| `docs/src/snippets/configs/internlm/intern-s2-mobius-benchmarks.jsx` | [#33820](https://github.com/sgl-project/sglang/pull/33820), [#58324](https://github.com/sgl-project/sglang/pull/58324) |
+| `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` | [#33820](https://github.com/sgl-project/sglang/pull/33820), [#34908](https://github.com/sgl-project/sglang/pull/34908), [#37504](https://github.com/sgl-project/sglang/pull/37504), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#56374](https://github.com/sgl-project/sglang/pull/56374), [#57391](https://github.com/sgl-project/sglang/pull/57391), [#58324](https://github.com/sgl-project/sglang/pull/58324), [#58989](https://github.com/sgl-project/sglang/pull/58989) |
+| `docs/src/snippets/configs/internlm/intern-s2-preview.jsx` | [#58989](https://github.com/sgl-project/sglang/pull/58989), [#59057](https://github.com/sgl-project/sglang/pull/59057) |
 | `python/sglang/cli/_commands/internlm--Intern-S2-Mobius-FP8.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/internlm--Intern-S2-Mobius.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/srt/configs/interns2_mobius.py` | [#33691](https://github.com/sgl-project/sglang/pull/33691) |
 | `python/sglang/srt/configs/interns2preview.py` | [#24875](https://github.com/sgl-project/sglang/pull/24875) |
-| `python/sglang/srt/models/interns2_mobius.py` | [#29753](https://github.com/sgl-project/sglang/pull/29753), [#33691](https://github.com/sgl-project/sglang/pull/33691), [#34908](https://github.com/sgl-project/sglang/pull/34908), [#40068](https://github.com/sgl-project/sglang/pull/40068), [#41097](https://github.com/sgl-project/sglang/pull/41097), [#41199](https://github.com/sgl-project/sglang/pull/41199), [#41254](https://github.com/sgl-project/sglang/pull/41254), [#41443](https://github.com/sgl-project/sglang/pull/41443), [#41548](https://github.com/sgl-project/sglang/pull/41548), [#41549](https://github.com/sgl-project/sglang/pull/41549), [#41550](https://github.com/sgl-project/sglang/pull/41550), [#41553](https://github.com/sgl-project/sglang/pull/41553), ... (25 total) |
+| `python/sglang/srt/models/interns2_mobius.py` | [#29753](https://github.com/sgl-project/sglang/pull/29753), [#33691](https://github.com/sgl-project/sglang/pull/33691), [#34908](https://github.com/sgl-project/sglang/pull/34908), [#40068](https://github.com/sgl-project/sglang/pull/40068), [#41097](https://github.com/sgl-project/sglang/pull/41097), [#41199](https://github.com/sgl-project/sglang/pull/41199), [#41254](https://github.com/sgl-project/sglang/pull/41254), [#41443](https://github.com/sgl-project/sglang/pull/41443), [#41548](https://github.com/sgl-project/sglang/pull/41548), [#41549](https://github.com/sgl-project/sglang/pull/41549), [#41550](https://github.com/sgl-project/sglang/pull/41550), [#41553](https://github.com/sgl-project/sglang/pull/41553), ... (26 total) |
 | `python/sglang/srt/models/interns2preview.py` | [#24875](https://github.com/sgl-project/sglang/pull/24875) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 35
-- 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 35
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 40
+- 原文档显式引用补充 PR 数: 1
+- 当前文档总 PR 数: 41
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -64,6 +64,12 @@
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx`, `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx` |
 | 2026-12-10 | [#56374](https://github.com/sgl-project/sglang/pull/56374) | merged | [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for LLaDA-2.1, Intern-S2-Mobius, MiniCPM5-2B, and LFM3 | `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` |
 | 2026-12-12 | [#57391](https://github.com/sgl-project/sglang/pull/57391) | merged | [Refactor] benchmark: Rename the three entries and remove `offline_throughput` | `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx`, `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py` |
+| 2026-12-13 | [#54831](https://github.com/sgl-project/sglang/pull/54831) | merged | [Doc] cookbook: Reorganize sidebar and add interactive model directory | `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx`, `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx`, `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx` |
+| 2026-12-17 | [#58989](https://github.com/sgl-project/sglang/pull/58989) | merged | [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy | `docs/src/snippets/configs/internlm/intern-s2-preview.jsx`, `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx`, `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx` |
+| 2026-12-19 | [#58324](https://github.com/sgl-project/sglang/pull/58324) | merged | [Doc] docker: Point docs at the per-family lmsysorg Docker Hub repos | `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx`, `docs/src/snippets/configs/internlm/intern-s2-mobius-benchmarks.jsx`, `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx` |
+| 2026-12-21 | [#59333](https://github.com/sgl-project/sglang/pull/59333) | merged | [Perf] pd-decode: Skip unused vision tower and VLM cache reservation on pure PD decode | `python/sglang/srt/models/interns2_mobius.py` |
+| 2026-12-24 | [#59057](https://github.com/sgl-project/sglang/pull/59057) | merged | [Doc] [Intel] cookbook: Add BMG configs for FLUX 3 Action and Pi0.5, and fix Intern-S2-Preview Xeon flag | `docs/src/snippets/configs/internlm/intern-s2-preview.jsx` |
 
 ## 逐 PR diff 审计卡
 
@@ -1087,6 +1093,146 @@ diff -- python/sglang/benchmark/one_batch_server.py
   - docs: `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` modified +1/-1
   - runtime: `python/sglang/srt/models/torch_native_llama.py` modified +2/-2; `python/sglang/srt/models/zaya.py` modified +1/-1; `python/sglang/benchmark/serving.py` modified +13/-2915; `python/sglang/benchmark/server_traffic.py` added +2923/-0; `python/sglang/benchmark/one_batch_server.py` modified +15/-1839; `python/sglang/benchmark/server_batch.py` added +1845/-0
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py`, `python/sglang/benchmark/serving.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #54831 - [Doc] cookbook: Reorganize sidebar and add interactive model directory
+
+- 链接: https://github.com/sgl-project/sglang/pull/54831
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx`, `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx`；关联提交 `4629df29925d`
+- 自动提取（不是人工审计）: GitHub files API，128 个文件，+1671/-381，可读补丁 2898 行。
+
+- `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx` modified +1/-0 (1 lines); hunks: -3,6 +3,7 @@ title: Intern-S2-Mobius
+- `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx` modified +1/-0 (1 lines); hunks: -3,6 +3,7 @@ title: Intern-S2-Preview
+
+```diff
+diff -- docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx
+@@ -3,6 +3,7 @@ title: Intern-S2-Mobius
++capabilities: [vlm, mllm, vqa]
+diff -- docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx
+@@ -3,6 +3,7 @@ title: Intern-S2-Preview
++capabilities: [vlm, mllm, vqa]
+```
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- 链接: https://github.com/sgl-project/sglang/pull/57938
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx`, `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx`；关联提交 `3babbdb3af84`
+- 自动提取（不是人工审计）: GitHub files API，198 个文件，+956/-577，可读补丁 3352 行。
+
+- `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx` modified +3/-1 (4 lines); hunks: -3,9 +3,11 @@ title: Intern-S2-Mobius
+- `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx` modified +3/-1 (4 lines); hunks: -3,9 +3,11 @@ title: Intern-S2-Preview
+
+```diff
+diff -- docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx
+@@ -3,9 +3,11 @@ title: Intern-S2-Mobius
+-capabilities: [vlm, mllm, vqa]
++capabilities: [vlm, mllm, vqa, moe, reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=vlm">VLM</a><a href="/cookbook/browse/by-m
+diff -- docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx
+@@ -3,9 +3,11 @@ title: Intern-S2-Preview
+-capabilities: [vlm, mllm, vqa]
++capabilities: [vlm, mllm, vqa, moe, reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=vlm">VLM</a><a href="/cookbook/browse/by-m
+```
+
+### PR #58989 - [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy
+
+- 链接: https://github.com/sgl-project/sglang/pull/58989
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx`, `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx`, `docs/src/snippets/configs/internlm/intern-s2-preview.jsx`；关联提交 `6db9b2958649`
+- 自动提取（不是人工审计）: GitHub files API，268 个文件，+17824/-17086，可读补丁 38126 行。
+
+- `docs/src/snippets/configs/internlm/intern-s2-preview.jsx` added +228/-0 (228 lines); hunks: -0,0 +1,228
+- `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` modified +1/-1 (2 lines); hunks: -41,7 +41,7 @@ export const config = {
+- `docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx` modified +4/-3 (7 lines); hunks: -1,7 +1,7; -48,9 +48,10 @@ docker run --gpus all \
+
+```diff
+diff -- docs/src/snippets/configs/internlm/intern-s2-preview.jsx
+@@ -0,0 +1,228 @@
++// Migrated from legacy intern-s2-preview-deployment.jsx to unified <Deployment /> config.
++export const config = (() => {
++  const options = {
++    hardware: {
++      name: 'hardware',
++      title: 'Hardware Platform',
+diff -- docs/src/snippets/configs/internlm/intern-s2-mobius.jsx
+@@ -41,7 +41,7 @@ export const config = {
+-  // Reproduce commands for the Benchmark card's "⚡ Reproduce" modal.
++  // Reproduce commands for the Benchmark card's "Reproduce" modal.
+diff -- docs/cookbook/autoregressive/InternLM/Intern-S2-Preview.mdx
+@@ -1,7 +1,7 @@
+-    description: "Deploy Intern-S2-Preview with SGLang"
++    description: "Deploy Intern-S2-Preview with SGLang."
+@@ -48,9 +48,10 @@ docker run --gpus all \
+-import { InternS2PreviewDeployment } from "/src/snippets/autoregressive/intern-s2-preview-deployment.jsx";
+```
+
+### PR #58324 - [Doc] docker: Point docs at the per-family lmsysorg Docker Hub repos
+
+- 链接: https://github.com/sgl-project/sglang/pull/58324
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx`, `docs/src/snippets/configs/internlm/intern-s2-mobius-benchmarks.jsx`, `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx`；关联提交 `7ee124b5277c`
+- 自动提取（不是人工审计）: GitHub files API，57 个文件，+158/-136，可读补丁 846 行。
+
+- `docs/src/snippets/configs/internlm/intern-s2-mobius.jsx` modified +2/-2 (4 lines); hunks: -88,8 +88,8 @@ sgl-eval run gpqa \\
+- `docs/src/snippets/configs/internlm/intern-s2-mobius-benchmarks.jsx` modified +1/-1 (2 lines); hunks: -1,6 +1,6
+- `docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx` modified +3/-3 (6 lines); hunks: -33,10 +33,10 @@ Then run the **Python** output of the command panel below in...; -56,7 +56,7 @@ import { benchmarks } from "/src/snippets/configs/internlm/int...
+- `python/sglang/srt/mem_cache/storage/flexkv/README.md` modified +3/-3 (6 lines); hunks: -16,7 +16,7 @@ exercised. Adjust paths / model / GPU as needed.; -32,7 +32,7 @@ docker run -d --name flexkv-sglang \
+
+```diff
+diff -- docs/src/snippets/configs/internlm/intern-s2-mobius.jsx
+@@ -88,8 +88,8 @@ sgl-eval run gpqa \\
+-    h200: "lmsysorg/sglang:dev",
+-    b200: "lmsysorg/sglang:dev",
++    h200: "lmsysorg/sglang-nightly:dev",
++    b200: "lmsysorg/sglang-nightly:dev",
+diff -- docs/src/snippets/configs/internlm/intern-s2-mobius-benchmarks.jsx
+@@ -1,6 +1,6 @@
+-// (TP=2, sglang main @ e0828ee3 + PR #33691 head — model landed in main 2026-08-08, so lmsysorg/sglang:dev is equivalent now). Speed workload = random 8K-in /
++// (TP=2, sglang main @ e0828ee3 + PR #33691 head — model landed in main 2026-08-08, so lmsysorg/sglang-nightly:dev is equivalent now). Speed workload = random 8K-in /
+diff -- docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx
+@@ -33,10 +33,10 @@ Then run the **Python** output of the command panel below in that environment.
+-docker pull lmsysorg/sglang:dev
++docker pull lmsysorg/sglang-nightly:dev
+-Intern-S2-Mobius was upstreamed in PR [#33691](https://github.com/sgl-project/sglang/pull/33691) (merged 2026-08-08) — it lives on `lmsysorg/sglang:dev` (nightly) until the next r
++Intern-S2-Mobius was upstreamed in PR [#33691](https://github.com/sgl-project/sglang/pull/33691) (merged 2026-08-08) — it lives on `lmsysorg/sglang-nightly:dev` (nightly) until th
+@@ -56,7 +56,7 @@ import { benchmarks } from "/src/snippets/configs/internlm/intern-s2-mobius-benc
+-  Speed and accuracy numbers apply to the BF16 checkpoint. They were measured with `--random-range-ratio 1.0`, `--flush-cache`, on 2×H200 TP=2 against `main @ e0828ee3` + PR [#336
+```
+
+### PR #59333 - [Perf] pd-decode: Skip unused vision tower and VLM cache reservation on pure PD decode
+
+- 链接: https://github.com/sgl-project/sglang/pull/59333
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/interns2_mobius.py`；关联提交 `21a0050bd822`
+- 自动提取（不是人工审计）: GitHub files API，43 个文件，+508/-212，可读补丁 2014 行。
+
+- `python/sglang/srt/models/interns2_mobius.py` modified +3/-2 (5 lines); hunks: -245,11 +245,12 @@ def record_slot(name, shard_id=None, expert_id=None):; symbols: record_slot
+
+```diff
+diff -- python/sglang/srt/models/interns2_mobius.py
+@@ -245,11 +245,12 @@ def record_slot(name, shard_id=None, expert_id=None):
++        name = _normalize_mobius_weight_name(source_name)
++        if owner.visual is None and name.startswith(owner.vision_weight_prefixes):
++            continue
+-        name = _normalize_mobius_weight_name(source_name)
+```
+
+### PR #59057 - [Doc] [Intel] cookbook: Add BMG configs for FLUX 3 Action and Pi0.5, and fix Intern-S2-Preview Xeon flag
+
+- 链接: https://github.com/sgl-project/sglang/pull/59057
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/configs/internlm/intern-s2-preview.jsx`；关联提交 `03e998a31cfd`
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+40/-13，可读补丁 137 行。
+
+- `docs/src/snippets/configs/internlm/intern-s2-preview.jsx` modified +1/-0 (1 lines); hunks: -63,6 +63,7 @@ export const config = (() => {
+
+```diff
+diff -- docs/src/snippets/configs/internlm/intern-s2-preview.jsx
+@@ -63,6 +63,7 @@ export const config = (() => {
++      flags.push('  --trust-remote-code');
+```
 
 ## 补漏结论
 

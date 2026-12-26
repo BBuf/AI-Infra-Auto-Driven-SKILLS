@@ -7,12 +7,13 @@
 | `examples/models/core/cosmos3/README.md` | [#17746](https://github.com/NVIDIA/TensorRT-LLM/pull/17746) |
 | `examples/visual_gen/configs/cosmos3-fp8-1gpu.yaml` | [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476), [#20007](https://github.com/NVIDIA/TensorRT-LLM/pull/20007) |
 | `examples/visual_gen/configs/cosmos3-nano-1gpu.yaml` | [#14824](https://github.com/NVIDIA/TensorRT-LLM/pull/14824), [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827) |
+| `examples/visual_gen/configs/cosmos3-nano-sim-1gpu.yaml` | [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907) |
 | `examples/visual_gen/configs/cosmos3-super-4gpu-hopper.yaml` | [#17746](https://github.com/NVIDIA/TensorRT-LLM/pull/17746) |
 | `examples/visual_gen/configs/cosmos3-super-4gpu.yaml` | [#14824](https://github.com/NVIDIA/TensorRT-LLM/pull/14824), [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#17746](https://github.com/NVIDIA/TensorRT-LLM/pull/17746) |
 | `examples/visual_gen/configs/cosmos3-t2i-1gpu.yaml` | [#16563](https://github.com/NVIDIA/TensorRT-LLM/pull/16563) |
 | `examples/visual_gen/configs/cosmos3_t2v_bf16_gb200_nvl72.yaml` | [#15420](https://github.com/NVIDIA/TensorRT-LLM/pull/15420) |
-| `examples/visual_gen/models/cosmos3/README.md` | [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155), [#16394](https://github.com/NVIDIA/TensorRT-LLM/pull/16394), [#16563](https://github.com/NVIDIA/TensorRT-LLM/pull/16563), [#16690](https://github.com/NVIDIA/TensorRT-LLM/pull/16690), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476), [#17746](https://github.com/NVIDIA/TensorRT-LLM/pull/17746), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#19504](https://github.com/NVIDIA/TensorRT-LLM/pull/19504), [#20007](https://github.com/NVIDIA/TensorRT-LLM/pull/20007), ... (16 total) |
-| `examples/visual_gen/models/cosmos3/cosmos3.py` | [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155), [#16394](https://github.com/NVIDIA/TensorRT-LLM/pull/16394), [#16690](https://github.com/NVIDIA/TensorRT-LLM/pull/16690), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476), [#17493](https://github.com/NVIDIA/TensorRT-LLM/pull/17493), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463) |
+| `examples/visual_gen/models/cosmos3/README.md` | [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155), [#16394](https://github.com/NVIDIA/TensorRT-LLM/pull/16394), [#16563](https://github.com/NVIDIA/TensorRT-LLM/pull/16563), [#16690](https://github.com/NVIDIA/TensorRT-LLM/pull/16690), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476), [#17746](https://github.com/NVIDIA/TensorRT-LLM/pull/17746), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#19504](https://github.com/NVIDIA/TensorRT-LLM/pull/19504), [#20007](https://github.com/NVIDIA/TensorRT-LLM/pull/20007), ... (17 total) |
+| `examples/visual_gen/models/cosmos3/cosmos3.py` | [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155), [#16394](https://github.com/NVIDIA/TensorRT-LLM/pull/16394), [#16690](https://github.com/NVIDIA/TensorRT-LLM/pull/16690), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476), [#17493](https://github.com/NVIDIA/TensorRT-LLM/pull/17493), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907) |
 | `examples/visual_gen/models/cosmos3/cosmos3_negative_prompt.json` | [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#17523](https://github.com/NVIDIA/TensorRT-LLM/pull/17523) |
 | `examples/visual_gen/models/cosmos3/generate_bouncing_ball_control.py` | [#16394](https://github.com/NVIDIA/TensorRT-LLM/pull/16394) |
 | `examples/visual_gen/models/cosmos3/prompts/action_edge_policy_droid.json` | [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463) |
@@ -28,69 +29,69 @@
 | `tensorrt_llm/_torch/configs/cosmos3_edge.py` | [#20307](https://github.com/NVIDIA/TensorRT-LLM/pull/20307) |
 | `tensorrt_llm/_torch/models/checkpoints/hf/cosmos3_edge_weight_mapper.py` | [#20307](https://github.com/NVIDIA/TensorRT-LLM/pull/20307) |
 | `tensorrt_llm/_torch/models/checkpoints/hf/cosmos3_weight_mapper.py` | [#15117](https://github.com/NVIDIA/TensorRT-LLM/pull/15117), [#20703](https://github.com/NVIDIA/TensorRT-LLM/pull/20703) |
-| `tensorrt_llm/_torch/models/modeling_cosmos3.py` | [#15117](https://github.com/NVIDIA/TensorRT-LLM/pull/15117), [#18464](https://github.com/NVIDIA/TensorRT-LLM/pull/18464), [#20802](https://github.com/NVIDIA/TensorRT-LLM/pull/20802), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334) |
-| `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py` | [#20307](https://github.com/NVIDIA/TensorRT-LLM/pull/20307), [#20802](https://github.com/NVIDIA/TensorRT-LLM/pull/20802), [#20932](https://github.com/NVIDIA/TensorRT-LLM/pull/20932), [#21052](https://github.com/NVIDIA/TensorRT-LLM/pull/21052), [#21333](https://github.com/NVIDIA/TensorRT-LLM/pull/21333), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334), [#22635](https://github.com/NVIDIA/TensorRT-LLM/pull/22635) |
-| `tensorrt_llm/_torch/visual_gen/models/cosmos3/__init__.py` | [#14012](https://github.com/NVIDIA/TensorRT-LLM/pull/14012) |
-| `tensorrt_llm/_torch/visual_gen/models/cosmos3/action.py` | [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368) |
+| `tensorrt_llm/_torch/models/modeling_cosmos3.py` | [#15117](https://github.com/NVIDIA/TensorRT-LLM/pull/15117), [#18464](https://github.com/NVIDIA/TensorRT-LLM/pull/18464), [#20802](https://github.com/NVIDIA/TensorRT-LLM/pull/20802), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334), [#22831](https://github.com/NVIDIA/TensorRT-LLM/pull/22831) |
+| `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py` | [#20307](https://github.com/NVIDIA/TensorRT-LLM/pull/20307), [#20802](https://github.com/NVIDIA/TensorRT-LLM/pull/20802), [#20932](https://github.com/NVIDIA/TensorRT-LLM/pull/20932), [#21052](https://github.com/NVIDIA/TensorRT-LLM/pull/21052), [#21333](https://github.com/NVIDIA/TensorRT-LLM/pull/21333), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334), [#22635](https://github.com/NVIDIA/TensorRT-LLM/pull/22635), [#22831](https://github.com/NVIDIA/TensorRT-LLM/pull/22831), [#24431](https://github.com/NVIDIA/TensorRT-LLM/pull/24431) |
+| `tensorrt_llm/_torch/visual_gen/models/cosmos3/__init__.py` | [#14012](https://github.com/NVIDIA/TensorRT-LLM/pull/14012), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907) |
+| `tensorrt_llm/_torch/visual_gen/models/cosmos3/action.py` | [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907) |
 | `tensorrt_llm/_torch/visual_gen/models/cosmos3/checkpoint_keys.py` | [#21572](https://github.com/NVIDIA/TensorRT-LLM/pull/21572) |
-| `tensorrt_llm/_torch/visual_gen/models/cosmos3/defaults.py` | [#14012](https://github.com/NVIDIA/TensorRT-LLM/pull/14012), [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155), [#16394](https://github.com/NVIDIA/TensorRT-LLM/pull/16394), [#16563](https://github.com/NVIDIA/TensorRT-LLM/pull/16563), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#17493](https://github.com/NVIDIA/TensorRT-LLM/pull/17493), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#20984](https://github.com/NVIDIA/TensorRT-LLM/pull/20984), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368) |
+| `tensorrt_llm/_torch/visual_gen/models/cosmos3/defaults.py` | [#14012](https://github.com/NVIDIA/TensorRT-LLM/pull/14012), [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155), [#16394](https://github.com/NVIDIA/TensorRT-LLM/pull/16394), [#16563](https://github.com/NVIDIA/TensorRT-LLM/pull/16563), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#17493](https://github.com/NVIDIA/TensorRT-LLM/pull/17493), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#20984](https://github.com/NVIDIA/TensorRT-LLM/pull/20984), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907), ... (13 total) |
+| `tensorrt_llm/_torch/visual_gen/models/cosmos3/frame_packing.py` | [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907) |
 | `tensorrt_llm/_torch/visual_gen/models/cosmos3/guardrails.py` | [#14012](https://github.com/NVIDIA/TensorRT-LLM/pull/14012), [#19504](https://github.com/NVIDIA/TensorRT-LLM/pull/19504) |
 | `tensorrt_llm/_torch/visual_gen/models/cosmos3/modules.py` | [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827) |
 | `tensorrt_llm/_torch/visual_gen/models/cosmos3/negative_prompt.py` | [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17523](https://github.com/NVIDIA/TensorRT-LLM/pull/17523) |
-| `tensorrt_llm/_torch/visual_gen/models/cosmos3/overrides.py` | [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368) |
-| `tensorrt_llm/_torch/visual_gen/models/cosmos3/parameter_resolver.py` | [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368) |
-| `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_cosmos3.py` | [#14012](https://github.com/NVIDIA/TensorRT-LLM/pull/14012), [#14095](https://github.com/NVIDIA/TensorRT-LLM/pull/14095), [#14687](https://github.com/NVIDIA/TensorRT-LLM/pull/14687), [#14733](https://github.com/NVIDIA/TensorRT-LLM/pull/14733), [#14824](https://github.com/NVIDIA/TensorRT-LLM/pull/14824), [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#14956](https://github.com/NVIDIA/TensorRT-LLM/pull/14956), [#15093](https://github.com/NVIDIA/TensorRT-LLM/pull/15093), [#15417](https://github.com/NVIDIA/TensorRT-LLM/pull/15417), [#15545](https://github.com/NVIDIA/TensorRT-LLM/pull/15545), [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155), [#16394](https://github.com/NVIDIA/TensorRT-LLM/pull/16394), ... (29 total) |
-| `tensorrt_llm/_torch/visual_gen/models/cosmos3/sampling.py` | [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155), [#16563](https://github.com/NVIDIA/TensorRT-LLM/pull/16563), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#20984](https://github.com/NVIDIA/TensorRT-LLM/pull/20984), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368) |
+| `tensorrt_llm/_torch/visual_gen/models/cosmos3/overrides.py` | [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907) |
+| `tensorrt_llm/_torch/visual_gen/models/cosmos3/parameter_resolver.py` | [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907) |
+| `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_cosmos3.py` | [#14012](https://github.com/NVIDIA/TensorRT-LLM/pull/14012), [#14095](https://github.com/NVIDIA/TensorRT-LLM/pull/14095), [#14687](https://github.com/NVIDIA/TensorRT-LLM/pull/14687), [#14733](https://github.com/NVIDIA/TensorRT-LLM/pull/14733), [#14824](https://github.com/NVIDIA/TensorRT-LLM/pull/14824), [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#14956](https://github.com/NVIDIA/TensorRT-LLM/pull/14956), [#15093](https://github.com/NVIDIA/TensorRT-LLM/pull/15093), [#15417](https://github.com/NVIDIA/TensorRT-LLM/pull/15417), [#15545](https://github.com/NVIDIA/TensorRT-LLM/pull/15545), [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155), [#16394](https://github.com/NVIDIA/TensorRT-LLM/pull/16394), ... (32 total) |
+| `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_sim.py` | [#20707](https://github.com/NVIDIA/TensorRT-LLM/pull/20707), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907), [#24176](https://github.com/NVIDIA/TensorRT-LLM/pull/24176) |
+| `tensorrt_llm/_torch/visual_gen/models/cosmos3/sampling.py` | [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155), [#16563](https://github.com/NVIDIA/TensorRT-LLM/pull/16563), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#20984](https://github.com/NVIDIA/TensorRT-LLM/pull/20984), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907), [#24431](https://github.com/NVIDIA/TensorRT-LLM/pull/24431) |
 | `tensorrt_llm/_torch/visual_gen/models/cosmos3/sound_tokenizer.py` | [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827) |
 | `tensorrt_llm/_torch/visual_gen/models/cosmos3/step_precision.py` | [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476) |
 | `tensorrt_llm/_torch/visual_gen/models/cosmos3/transfer.py` | [#16394](https://github.com/NVIDIA/TensorRT-LLM/pull/16394), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#20984](https://github.com/NVIDIA/TensorRT-LLM/pull/20984), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368) |
-| `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py` | [#13944](https://github.com/NVIDIA/TensorRT-LLM/pull/13944), [#14012](https://github.com/NVIDIA/TensorRT-LLM/pull/14012), [#14095](https://github.com/NVIDIA/TensorRT-LLM/pull/14095), [#14687](https://github.com/NVIDIA/TensorRT-LLM/pull/14687), [#14824](https://github.com/NVIDIA/TensorRT-LLM/pull/14824), [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#14956](https://github.com/NVIDIA/TensorRT-LLM/pull/14956), [#14961](https://github.com/NVIDIA/TensorRT-LLM/pull/14961), [#15417](https://github.com/NVIDIA/TensorRT-LLM/pull/15417), [#15545](https://github.com/NVIDIA/TensorRT-LLM/pull/15545), [#16394](https://github.com/NVIDIA/TensorRT-LLM/pull/16394), [#16563](https://github.com/NVIDIA/TensorRT-LLM/pull/16563), ... (25 total) |
+| `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py` | [#13944](https://github.com/NVIDIA/TensorRT-LLM/pull/13944), [#14012](https://github.com/NVIDIA/TensorRT-LLM/pull/14012), [#14095](https://github.com/NVIDIA/TensorRT-LLM/pull/14095), [#14687](https://github.com/NVIDIA/TensorRT-LLM/pull/14687), [#14824](https://github.com/NVIDIA/TensorRT-LLM/pull/14824), [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#14956](https://github.com/NVIDIA/TensorRT-LLM/pull/14956), [#14961](https://github.com/NVIDIA/TensorRT-LLM/pull/14961), [#15417](https://github.com/NVIDIA/TensorRT-LLM/pull/15417), [#15545](https://github.com/NVIDIA/TensorRT-LLM/pull/15545), [#16394](https://github.com/NVIDIA/TensorRT-LLM/pull/16394), [#16563](https://github.com/NVIDIA/TensorRT-LLM/pull/16563), ... (32 total) |
 | `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_edge_i2v_lpips_golden_video.json` | [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17780](https://github.com/NVIDIA/TensorRT-LLM/pull/17780), [#18550](https://github.com/NVIDIA/TensorRT-LLM/pull/18550) |
 | `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_edge_t2i_lpips_golden.json` | [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17780](https://github.com/NVIDIA/TensorRT-LLM/pull/17780), [#18550](https://github.com/NVIDIA/TensorRT-LLM/pull/18550) |
 | `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_edge_t2v_lpips_golden_video.json` | [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17780](https://github.com/NVIDIA/TensorRT-LLM/pull/17780), [#18550](https://github.com/NVIDIA/TensorRT-LLM/pull/18550) |
 | `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_i2v_4step_lpips_golden_video.json` | [#16690](https://github.com/NVIDIA/TensorRT-LLM/pull/16690) |
-| `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_nano_fp8_blockwise_lpips_golden.json` | [#16683](https://github.com/NVIDIA/TensorRT-LLM/pull/16683), [#17780](https://github.com/NVIDIA/TensorRT-LLM/pull/17780), [#18550](https://github.com/NVIDIA/TensorRT-LLM/pull/18550), [#19237](https://github.com/NVIDIA/TensorRT-LLM/pull/19237) |
-| `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_nano_nvfp4_lpips_golden.json` | [#16683](https://github.com/NVIDIA/TensorRT-LLM/pull/16683), [#19237](https://github.com/NVIDIA/TensorRT-LLM/pull/19237), [#22526](https://github.com/NVIDIA/TensorRT-LLM/pull/22526) |
+| `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_nano_nvfp4_lpips_golden.json` | [#16683](https://github.com/NVIDIA/TensorRT-LLM/pull/16683), [#19237](https://github.com/NVIDIA/TensorRT-LLM/pull/19237), [#22526](https://github.com/NVIDIA/TensorRT-LLM/pull/22526), [#23680](https://github.com/NVIDIA/TensorRT-LLM/pull/23680) |
 | `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_nano_t2i_lpips_golden.json` | [#15564](https://github.com/NVIDIA/TensorRT-LLM/pull/15564), [#17780](https://github.com/NVIDIA/TensorRT-LLM/pull/17780), [#18550](https://github.com/NVIDIA/TensorRT-LLM/pull/18550) |
 | `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_nano_t2v_lpips_golden_video.json` | [#15564](https://github.com/NVIDIA/TensorRT-LLM/pull/15564), [#17780](https://github.com/NVIDIA/TensorRT-LLM/pull/17780), [#18550](https://github.com/NVIDIA/TensorRT-LLM/pull/18550) |
 | `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_nano_v2v_lpips_golden_frame.json` | [#17780](https://github.com/NVIDIA/TensorRT-LLM/pull/17780), [#18550](https://github.com/NVIDIA/TensorRT-LLM/pull/18550) |
-| `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/visual_gen_lpips_golden_media_cosmos3.zip` | [#19237](https://github.com/NVIDIA/TensorRT-LLM/pull/19237), [#22526](https://github.com/NVIDIA/TensorRT-LLM/pull/22526) |
+| `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/visual_gen_lpips_golden_media_cosmos3.zip` | [#19237](https://github.com/NVIDIA/TensorRT-LLM/pull/19237), [#22526](https://github.com/NVIDIA/TensorRT-LLM/pull/22526), [#23680](https://github.com/NVIDIA/TensorRT-LLM/pull/23680) |
 | `tests/integration/defs/examples/visual_gen/test_data/cosmos3_v2v_lpips_reference.mp4` | [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155) |
-| `tests/integration/defs/examples/visual_gen/test_visual_gen_cosmos3.py` | [#16683](https://github.com/NVIDIA/TensorRT-LLM/pull/16683), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476), [#17780](https://github.com/NVIDIA/TensorRT-LLM/pull/17780), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#18550](https://github.com/NVIDIA/TensorRT-LLM/pull/18550), [#18745](https://github.com/NVIDIA/TensorRT-LLM/pull/18745), [#19054](https://github.com/NVIDIA/TensorRT-LLM/pull/19054), [#19259](https://github.com/NVIDIA/TensorRT-LLM/pull/19259), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#21572](https://github.com/NVIDIA/TensorRT-LLM/pull/21572), [#22120](https://github.com/NVIDIA/TensorRT-LLM/pull/22120), ... (13 total) |
+| `tests/integration/defs/examples/visual_gen/test_visual_gen_cosmos3.py` | [#16683](https://github.com/NVIDIA/TensorRT-LLM/pull/16683), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476), [#17780](https://github.com/NVIDIA/TensorRT-LLM/pull/17780), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#18550](https://github.com/NVIDIA/TensorRT-LLM/pull/18550), [#18745](https://github.com/NVIDIA/TensorRT-LLM/pull/18745), [#19054](https://github.com/NVIDIA/TensorRT-LLM/pull/19054), [#19259](https://github.com/NVIDIA/TensorRT-LLM/pull/19259), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#21572](https://github.com/NVIDIA/TensorRT-LLM/pull/21572), [#22120](https://github.com/NVIDIA/TensorRT-LLM/pull/22120), ... (14 total) |
 | `tests/unittest/_torch/modeling/_cosmos3_test_utils.py` | [#23666](https://github.com/NVIDIA/TensorRT-LLM/pull/23666) |
-| `tests/unittest/_torch/modeling/test_modeling_cosmos3.py` | [#15117](https://github.com/NVIDIA/TensorRT-LLM/pull/15117), [#18464](https://github.com/NVIDIA/TensorRT-LLM/pull/18464), [#22026](https://github.com/NVIDIA/TensorRT-LLM/pull/22026), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334), [#23666](https://github.com/NVIDIA/TensorRT-LLM/pull/23666) |
-| `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py` | [#19694](https://github.com/NVIDIA/TensorRT-LLM/pull/19694), [#20307](https://github.com/NVIDIA/TensorRT-LLM/pull/20307), [#20391](https://github.com/NVIDIA/TensorRT-LLM/pull/20391), [#21333](https://github.com/NVIDIA/TensorRT-LLM/pull/21333), [#23666](https://github.com/NVIDIA/TensorRT-LLM/pull/23666) |
-| `tests/unittest/_torch/visual_gen/cosmos3_edge_diffusers_parity.py` | [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#19097](https://github.com/NVIDIA/TensorRT-LLM/pull/19097) |
-| `tests/unittest/_torch/visual_gen/cosmos3_fixtures.py` | [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368) |
-| `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py` | [#14824](https://github.com/NVIDIA/TensorRT-LLM/pull/14824), [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#14961](https://github.com/NVIDIA/TensorRT-LLM/pull/14961), [#15417](https://github.com/NVIDIA/TensorRT-LLM/pull/15417), [#15786](https://github.com/NVIDIA/TensorRT-LLM/pull/15786), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#17884](https://github.com/NVIDIA/TensorRT-LLM/pull/17884), [#18705](https://github.com/NVIDIA/TensorRT-LLM/pull/18705), [#19054](https://github.com/NVIDIA/TensorRT-LLM/pull/19054), [#20007](https://github.com/NVIDIA/TensorRT-LLM/pull/20007), [#20203](https://github.com/NVIDIA/TensorRT-LLM/pull/20203), ... (14 total) |
-| `tests/unittest/_torch/visual_gen/test_cosmos3_action.py` | [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368) |
-| `tests/unittest/_torch/visual_gen/test_cosmos3_distilled.py` | [#14095](https://github.com/NVIDIA/TensorRT-LLM/pull/14095), [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155), [#16563](https://github.com/NVIDIA/TensorRT-LLM/pull/16563), [#16690](https://github.com/NVIDIA/TensorRT-LLM/pull/16690), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17212](https://github.com/NVIDIA/TensorRT-LLM/pull/17212), [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#20984](https://github.com/NVIDIA/TensorRT-LLM/pull/20984), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368) |
-| `tests/unittest/_torch/visual_gen/test_cosmos3_edge.py` | [#14095](https://github.com/NVIDIA/TensorRT-LLM/pull/14095), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#18733](https://github.com/NVIDIA/TensorRT-LLM/pull/18733), [#19054](https://github.com/NVIDIA/TensorRT-LLM/pull/19054), [#19097](https://github.com/NVIDIA/TensorRT-LLM/pull/19097), [#20984](https://github.com/NVIDIA/TensorRT-LLM/pull/20984), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#21572](https://github.com/NVIDIA/TensorRT-LLM/pull/21572) |
+| `tests/unittest/_torch/modeling/test_modeling_cosmos3.py` | [#15117](https://github.com/NVIDIA/TensorRT-LLM/pull/15117), [#18464](https://github.com/NVIDIA/TensorRT-LLM/pull/18464), [#22026](https://github.com/NVIDIA/TensorRT-LLM/pull/22026), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334), [#23630](https://github.com/NVIDIA/TensorRT-LLM/pull/23630), [#23666](https://github.com/NVIDIA/TensorRT-LLM/pull/23666) |
+| `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py` | [#19694](https://github.com/NVIDIA/TensorRT-LLM/pull/19694), [#20307](https://github.com/NVIDIA/TensorRT-LLM/pull/20307), [#20391](https://github.com/NVIDIA/TensorRT-LLM/pull/20391), [#21333](https://github.com/NVIDIA/TensorRT-LLM/pull/21333), [#22831](https://github.com/NVIDIA/TensorRT-LLM/pull/22831), [#23630](https://github.com/NVIDIA/TensorRT-LLM/pull/23630), [#23666](https://github.com/NVIDIA/TensorRT-LLM/pull/23666) |
+| `tests/unittest/_torch/visual_gen/cosmos3_edge_diffusers_parity.py` | [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#19097](https://github.com/NVIDIA/TensorRT-LLM/pull/19097), [#23630](https://github.com/NVIDIA/TensorRT-LLM/pull/23630) |
+| `tests/unittest/_torch/visual_gen/cosmos3_fixtures.py` | [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907) |
+| `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_sim_ulysses.py` | [#20707](https://github.com/NVIDIA/TensorRT-LLM/pull/20707), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907) |
+| `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py` | [#14824](https://github.com/NVIDIA/TensorRT-LLM/pull/14824), [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#14961](https://github.com/NVIDIA/TensorRT-LLM/pull/14961), [#15417](https://github.com/NVIDIA/TensorRT-LLM/pull/15417), [#15786](https://github.com/NVIDIA/TensorRT-LLM/pull/15786), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#17884](https://github.com/NVIDIA/TensorRT-LLM/pull/17884), [#18705](https://github.com/NVIDIA/TensorRT-LLM/pull/18705), [#19054](https://github.com/NVIDIA/TensorRT-LLM/pull/19054), [#20007](https://github.com/NVIDIA/TensorRT-LLM/pull/20007), [#20203](https://github.com/NVIDIA/TensorRT-LLM/pull/20203), ... (19 total) |
+| `tests/unittest/_torch/visual_gen/test_cosmos3_action.py` | [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907) |
+| `tests/unittest/_torch/visual_gen/test_cosmos3_distilled.py` | [#14095](https://github.com/NVIDIA/TensorRT-LLM/pull/14095), [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155), [#16563](https://github.com/NVIDIA/TensorRT-LLM/pull/16563), [#16690](https://github.com/NVIDIA/TensorRT-LLM/pull/16690), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17212](https://github.com/NVIDIA/TensorRT-LLM/pull/17212), [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#20984](https://github.com/NVIDIA/TensorRT-LLM/pull/20984), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907), ... (14 total) |
+| `tests/unittest/_torch/visual_gen/test_cosmos3_edge.py` | [#14095](https://github.com/NVIDIA/TensorRT-LLM/pull/14095), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#18733](https://github.com/NVIDIA/TensorRT-LLM/pull/18733), [#19054](https://github.com/NVIDIA/TensorRT-LLM/pull/19054), [#19097](https://github.com/NVIDIA/TensorRT-LLM/pull/19097), [#20984](https://github.com/NVIDIA/TensorRT-LLM/pull/20984), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#21572](https://github.com/NVIDIA/TensorRT-LLM/pull/21572), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907), [#23630](https://github.com/NVIDIA/TensorRT-LLM/pull/23630) |
 | `tests/unittest/_torch/visual_gen/test_cosmos3_edge_fp8_manifest.py` | [#21572](https://github.com/NVIDIA/TensorRT-LLM/pull/21572) |
-| `tests/unittest/_torch/visual_gen/test_cosmos3_example_prompts.py` | [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#21702](https://github.com/NVIDIA/TensorRT-LLM/pull/21702) |
-| `tests/unittest/_torch/visual_gen/test_cosmos3_fp8.py` | [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476), [#20007](https://github.com/NVIDIA/TensorRT-LLM/pull/20007), [#20984](https://github.com/NVIDIA/TensorRT-LLM/pull/20984), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368) |
+| `tests/unittest/_torch/visual_gen/test_cosmos3_example_prompts.py` | [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#18463](https://github.com/NVIDIA/TensorRT-LLM/pull/18463), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#21702](https://github.com/NVIDIA/TensorRT-LLM/pull/21702), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907) |
+| `tests/unittest/_torch/visual_gen/test_cosmos3_fp8.py` | [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476), [#20007](https://github.com/NVIDIA/TensorRT-LLM/pull/20007), [#20984](https://github.com/NVIDIA/TensorRT-LLM/pull/20984), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#23630](https://github.com/NVIDIA/TensorRT-LLM/pull/23630), [#23849](https://github.com/NVIDIA/TensorRT-LLM/pull/23849) |
+| `tests/unittest/_torch/visual_gen/test_cosmos3_frame_packing.py` | [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907) |
 | `tests/unittest/_torch/visual_gen/test_cosmos3_guardrails.py` | [#19504](https://github.com/NVIDIA/TensorRT-LLM/pull/19504) |
-| `tests/unittest/_torch/visual_gen/test_cosmos3_parameter_resolver.py` | [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368) |
-| `tests/unittest/_torch/visual_gen/test_cosmos3_pipeline.py` | [#14095](https://github.com/NVIDIA/TensorRT-LLM/pull/14095), [#14824](https://github.com/NVIDIA/TensorRT-LLM/pull/14824), [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#15170](https://github.com/NVIDIA/TensorRT-LLM/pull/15170), [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155), [#16394](https://github.com/NVIDIA/TensorRT-LLM/pull/16394), [#16563](https://github.com/NVIDIA/TensorRT-LLM/pull/16563), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476), [#17493](https://github.com/NVIDIA/TensorRT-LLM/pull/17493), [#17510](https://github.com/NVIDIA/TensorRT-LLM/pull/17510), ... (18 total) |
+| `tests/unittest/_torch/visual_gen/test_cosmos3_parameter_resolver.py` | [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907) |
+| `tests/unittest/_torch/visual_gen/test_cosmos3_pipeline.py` | [#14095](https://github.com/NVIDIA/TensorRT-LLM/pull/14095), [#14824](https://github.com/NVIDIA/TensorRT-LLM/pull/14824), [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#15170](https://github.com/NVIDIA/TensorRT-LLM/pull/15170), [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155), [#16394](https://github.com/NVIDIA/TensorRT-LLM/pull/16394), [#16563](https://github.com/NVIDIA/TensorRT-LLM/pull/16563), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476), [#17493](https://github.com/NVIDIA/TensorRT-LLM/pull/17493), [#17510](https://github.com/NVIDIA/TensorRT-LLM/pull/17510), ... (20 total) |
 | `tests/unittest/_torch/visual_gen/test_cosmos3_seacache.py` | [#21288](https://github.com/NVIDIA/TensorRT-LLM/pull/21288) |
-| `tests/unittest/_torch/visual_gen/test_cosmos3_sigma_grid.py` | [#20984](https://github.com/NVIDIA/TensorRT-LLM/pull/20984), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368) |
+| `tests/unittest/_torch/visual_gen/test_cosmos3_sigma_grid.py` | [#20984](https://github.com/NVIDIA/TensorRT-LLM/pull/20984), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#23630](https://github.com/NVIDIA/TensorRT-LLM/pull/23630) |
+| `tests/unittest/_torch/visual_gen/test_cosmos3_sim_pipeline.py` | [#20707](https://github.com/NVIDIA/TensorRT-LLM/pull/20707), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907), [#24176](https://github.com/NVIDIA/TensorRT-LLM/pull/24176), [#24552](https://github.com/NVIDIA/TensorRT-LLM/pull/24552) |
+| `tests/unittest/_torch/visual_gen/test_cosmos3_sim_transformer.py` | [#20707](https://github.com/NVIDIA/TensorRT-LLM/pull/20707), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907), [#23630](https://github.com/NVIDIA/TensorRT-LLM/pull/23630) |
 | `tests/unittest/_torch/visual_gen/test_cosmos3_step_precision.py` | [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476) |
 | `tests/unittest/_torch/visual_gen/test_cosmos3_step_precision_component.py` | [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476) |
 | `tests/unittest/_torch/visual_gen/test_cosmos3_t2v_offload.py` | [#14095](https://github.com/NVIDIA/TensorRT-LLM/pull/14095), [#19054](https://github.com/NVIDIA/TensorRT-LLM/pull/19054) |
-| `tests/unittest/_torch/visual_gen/test_cosmos3_transfer.py` | [#14095](https://github.com/NVIDIA/TensorRT-LLM/pull/14095), [#16394](https://github.com/NVIDIA/TensorRT-LLM/pull/16394), [#17493](https://github.com/NVIDIA/TensorRT-LLM/pull/17493), [#18705](https://github.com/NVIDIA/TensorRT-LLM/pull/18705), [#20984](https://github.com/NVIDIA/TensorRT-LLM/pull/20984), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#22120](https://github.com/NVIDIA/TensorRT-LLM/pull/22120) |
-| `tests/unittest/_torch/visual_gen/test_cosmos3_transformer.py` | [#14095](https://github.com/NVIDIA/TensorRT-LLM/pull/14095), [#14824](https://github.com/NVIDIA/TensorRT-LLM/pull/14824), [#14827](https://github.com/NVIDIA/TensorRT-LLM/pull/14827), [#15170](https://github.com/NVIDIA/TensorRT-LLM/pull/15170), [#15259](https://github.com/NVIDIA/TensorRT-LLM/pull/15259), [#15417](https://github.com/NVIDIA/TensorRT-LLM/pull/15417), [#16563](https://github.com/NVIDIA/TensorRT-LLM/pull/16563), [#16690](https://github.com/NVIDIA/TensorRT-LLM/pull/16690), [#16773](https://github.com/NVIDIA/TensorRT-LLM/pull/16773), [#16847](https://github.com/NVIDIA/TensorRT-LLM/pull/16847), [#17325](https://github.com/NVIDIA/TensorRT-LLM/pull/17325), [#17476](https://github.com/NVIDIA/TensorRT-LLM/pull/17476), ... (15 total) |
-| `tests/unittest/_torch/visual_gen/test_data/cosmos3_checkpoint_configs.json` | [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368) |
-| `tests/unittest/_torch/visual_gen/test_data/cosmos3_v2v_ref_9f_bframes.avi` | [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155) |
-| `tests/unittest/_torch/visual_gen/test_data/cosmos3_v2v_ref_9f_bframes.mp4` | [#16155](https://github.com/NVIDIA/TensorRT-LLM/pull/16155) |
-| `tests/unittest/_torch/visual_gen/testdata/cosmos3_edge_fp8_keys.json` | [#21572](https://github.com/NVIDIA/TensorRT-LLM/pull/21572) |
-| `tests/unittest/_torch/visual_gen/testdata/cosmos3_edge_fp8_quant.json` | [#21572](https://github.com/NVIDIA/TensorRT-LLM/pull/21572) |
+| `tests/unittest/_torch/visual_gen/test_cosmos3_transfer.py` | [#14095](https://github.com/NVIDIA/TensorRT-LLM/pull/14095), [#16394](https://github.com/NVIDIA/TensorRT-LLM/pull/16394), [#17493](https://github.com/NVIDIA/TensorRT-LLM/pull/17493), [#18705](https://github.com/NVIDIA/TensorRT-LLM/pull/18705), [#20984](https://github.com/NVIDIA/TensorRT-LLM/pull/20984), [#21368](https://github.com/NVIDIA/TensorRT-LLM/pull/21368), [#22120](https://github.com/NVIDIA/TensorRT-LLM/pull/22120), [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907) |
+| ... | 6 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
-- git 追溯 PR 数: 76
+- Git 时间线核对至 [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f)（2026-12-26）
+- git 追溯 PR 数: 90
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 76
+- 当前文档总 PR 数: 90
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -174,6 +175,20 @@
 | 2026-12-04 | [#22526](https://github.com/NVIDIA/TensorRT-LLM/pull/22526) | merged | [None][test] Refresh NVFP4 goldens and unwaive tests | `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_nano_nvfp4_lpips_golden.json`, `tests/integration/defs/examples/visual_gen/test_visual_gen_cosmos3.py`, `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/visual_gen_lpips_golden_media_cosmos3.zip` |
 | 2026-12-09 | [#22635](https://github.com/NVIDIA/TensorRT-LLM/pull/22635) | merged | [TRTLLM-18000][feat] Accept precomputed prompt_embeds on the PyTorch backend | `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py` |
 | 2026-12-12 | [#23666](https://github.com/NVIDIA/TensorRT-LLM/pull/23666) | merged | [None][test] Remove outdated and orphaned PyTorch modeling unit tests | `tests/unittest/_torch/modeling/_cosmos3_test_utils.py`, `tests/unittest/_torch/modeling/test_modeling_cosmos3.py`, `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py` |
+| 2026-12-13 | [#22907](https://github.com/NVIDIA/TensorRT-LLM/pull/22907) | merged | [None][feat] Add Cosmos3 Nano Sim Bimanual: chunked causal video generation driven by an action trajectory | `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_sim.py`, `tensorrt_llm/_torch/visual_gen/models/cosmos3/parameter_resolver.py`, `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py` |
+| 2026-12-13 | [#23750](https://github.com/NVIDIA/TensorRT-LLM/pull/23750) | merged | [None][feat] separate Q/KV length, grouped K/V heads, and cross-attention routing for DeCo-Attention | `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py`, `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py` |
+| 2026-12-14 | [#23630](https://github.com/NVIDIA/TensorRT-LLM/pull/23630) | merged | [None][test] Enable Pyrefly missing-attribute checks in tests | `tests/unittest/_torch/visual_gen/test_cosmos3_sigma_grid.py`, `tests/unittest/_torch/visual_gen/test_cosmos3_sim_transformer.py`, `tests/unittest/_torch/visual_gen/test_cosmos3_distilled.py` |
+| 2026-12-16 | [#20707](https://github.com/NVIDIA/TensorRT-LLM/pull/20707) | merged | [None][chore] VisualGen: windowed paged K/V cache for causal video rollouts | `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_sim.py`, `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py`, `tests/unittest/_torch/visual_gen/test_cosmos3_sim_transformer.py` |
+| 2026-12-17 | [#23680](https://github.com/NVIDIA/TensorRT-LLM/pull/23680) | merged | [None][fix] Adjust VisualGen LPIPS thresholds and prune dynamic quant tests | `tests/integration/defs/examples/visual_gen/test_visual_gen_cosmos3.py`, `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/visual_gen_lpips_golden_media_cosmos3.zip`, `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_nano_nvfp4_lpips_golden.json` |
+| 2026-12-17 | [#22831](https://github.com/NVIDIA/TensorRT-LLM/pull/22831) | merged | [#20141][fix] Share one video frame plan between the loader and the model processor | `tensorrt_llm/_torch/models/modeling_cosmos3.py`, `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py`, `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py` |
+| 2026-12-17 | [#23849](https://github.com/NVIDIA/TensorRT-LLM/pull/23849) | merged | [None][feat] MoT shared attention enablement for DeCo-Attention via key ordering | `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py`, `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py`, `tests/unittest/_torch/visual_gen/test_cosmos3_fp8.py` |
+| 2026-12-18 | [#24176](https://github.com/NVIDIA/TensorRT-LLM/pull/24176) | merged | [None][feat] VisualGen: per-request MP4 encoder settings and JSON work-log lines | `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_sim.py`, `tests/unittest/_torch/visual_gen/test_cosmos3_sim_pipeline.py` |
+| 2026-12-18 | [#24023](https://github.com/NVIDIA/TensorRT-LLM/pull/24023) | merged | [None][feat] Cross-attention in DeCo-Attention with valid key and query lengths and key token tags | `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py`, `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py` |
+| 2026-12-19 | [#22788](https://github.com/NVIDIA/TensorRT-LLM/pull/22788) | merged | [None][perf] VisualGen: Overlap Ulysses exchanges with head-group attention | `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py`, `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py` |
+| 2026-12-21 | [#24120](https://github.com/NVIDIA/TensorRT-LLM/pull/24120) | merged | [None][test] Reduce VisualGen pre-merge setup and focus parallel video checks | `tests/unittest/_torch/visual_gen/test_cosmos3_pipeline.py`, `tests/unittest/_torch/visual_gen/test_cosmos3_distilled.py` |
+| 2026-12-22 | [#24552](https://github.com/NVIDIA/TensorRT-LLM/pull/24552) | merged | [https://nvbugs/6859087][fix] Validate parallel VAE resolutions on every rank | `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_cosmos3.py`, `tests/unittest/_torch/visual_gen/test_cosmos3_sim_pipeline.py` |
+| 2026-12-23 | [#24431](https://github.com/NVIDIA/TensorRT-LLM/pull/24431) | merged | [None][fix] Resolve Pyrefly diagnostics in production Python code | `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_cosmos3.py`, `tensorrt_llm/_torch/visual_gen/models/cosmos3/sampling.py`, `tensorrt_llm/_torch/visual_gen/models/cosmos3/defaults.py` |
+| 2026-12-24 | [#24180](https://github.com/NVIDIA/TensorRT-LLM/pull/24180) | merged | [None][feat] Require per-modality sampling tags for DeCo-Attention | `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py`, `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2900,6 +2915,435 @@ diff -- tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py
 - 提取文件（未人工审阅）:
   - tests: `tests/unittest/_torch/modeling/_cosmos3_test_utils.py` added +181/-0; `tests/unittest/_torch/modeling/test_modeling_cosmos3.py` modified +32/-20; `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py` modified +12/-11
 - 验证与风险: 选中的变更文件包含测试 `tests/unittest/_torch/modeling/_cosmos3_test_utils.py`, `tests/unittest/_torch/modeling/test_modeling_cosmos3.py`, `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #22907 - [None][feat] Add Cosmos3 Nano Sim Bimanual: chunked causal video generation driven by an action trajectory
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22907
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `examples/visual_gen/configs/cosmos3-nano-sim-1gpu.yaml`, `examples/visual_gen/models/cosmos3/README.md`, `examples/visual_gen/models/cosmos3/cosmos3.py`, `tensorrt_llm/_torch/visual_gen/models/cosmos3/__init__.py`, `tensorrt_llm/_torch/visual_gen/models/cosmos3/action.py` 等 26 个文件；关联提交 `94bb5e0b166f`
+- 自动提取（不是人工审计）: GitHub files API，43 个文件，+9053/-311，可读补丁 10727 行。
+
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_sim.py` added +1757/-0 (1757 lines); hunks: -0,0 +1,1757; symbols: _validate_audio_off, _validate_domain_ids, _validate_domain_names, split_row_domain_ids
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/parameter_resolver.py` modified +514/-42 (556 lines); hunks: -26,7 +26,7; -37,7 +37,7; symbols: select, Conflict, doc, value
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py` modified +526/-21 (547 lines); hunks: -17,7 +17,7; -31,10 +31,14; symbols: uses_static_fp8, forward, fused, fused_add_
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_cosmos3.py` modified +100/-69 (169 lines); hunks: -348,6 +348,12 @@ class _ResolvedRequest:; -608,11 +614,7 @@ def load_standard_components(; symbols: _ResolvedRequest, load_standard_components, _load_vae, default_warmup_resolutions
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/defaults.py` modified +95/-36 (131 lines); hunks: -12,10 +12,10; -293,6 +293,9 @@ def resolve_raw_action_dim(; symbols: resolve_raw_action_dim, checkpoint_row, get_domain_preset
+- `examples/visual_gen/models/cosmos3/cosmos3.py` modified +102/-15 (117 lines); hunks: -74,6 +74,54 @@ def _load_transfer_controls(extra_params: dict[str, Any]) ->...; -209,6 +257,20 @@ def resolve_prompt_and_options(; symbols: _load_transfer_controls, _action_extra_params, _apply_action_json, _json_object
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/frame_packing.py` added +98/-0 (98 lines); hunks: -0,0 +1,98; symbols: FramePacking, tokens_per_frame, num_tokens, interleave
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/sampling.py` modified +77/-0 (77 lines); hunks: -45,7 +45,9; -334,6 +336,56 @@ def load_scheduler(checkpoint_dir: str, subfolder: str = "s...; symbols: load_scheduler, FixedStochasticSchedule, __len__, step
+
+```diff
+diff -- tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_sim.py
+@@ -0,0 +1,1757 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+diff -- tensorrt_llm/_torch/visual_gen/models/cosmos3/parameter_resolver.py
+@@ -26,7 +26,7 @@
+-  policy block), else the per-family tables and the embodiment presets.
++  policy block), else the tables of the checkpoint's row and the embodiment presets.
+@@ -37,7 +37,7 @@
+-from collections.abc import Mapping
++from collections.abc import Mapping, Sequence
+@@ -49,6 +49,7 @@
+diff -- tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py
+@@ -17,7 +17,7 @@
+```
+
+### PR #23750 - [None][feat] separate Q/KV length, grouped K/V heads, and cross-attention routing for DeCo-Attention
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23750
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py`, `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py`；关联提交 `81433059e150`
+- 自动提取（不是人工审计）: GitHub files API，37 个文件，+1305/-666，可读补丁 4895 行。
+
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py` modified +16/-3 (19 lines); hunks: -33,6 +33,7; -75,15 +76,25 @@ def uses_static_fp8(model_config: DiffusionModelConfig) -> b...; symbols: uses_static_fp8, _cosmos3_cute_dsl_backend, _resolve_cosmos3_cross_attention_backend, _noop_offload_context
+- `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py` modified +6/-0 (6 lines); hunks: -37,6 +37,7; -183,6 +184,11; symbols: test_cosmos3_cross_attention_backend_resolution
+
+```diff
+diff -- tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py
+@@ -33,6 +33,7 @@
++from tensorrt_llm._torch.visual_gen.attention.backends.utils import get_quant_algorithm
+@@ -75,15 +76,25 @@ def uses_static_fp8(model_config: DiffusionModelConfig) -> bool:
++def _cosmos3_cute_dsl_backend(quant_attention_config: Optional[Any]) -> str:
++    """The generation attention runs DeCo-Attention unquantized on VANILLA."""
++    if get_quant_algorithm(quant_attention_config) == "deco_attention":
++        return "VANILLA"
+diff -- tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py
+@@ -37,6 +37,7 @@
++from tensorrt_llm.visual_gen.args import DeCoQuantAttentionConfig
+@@ -183,6 +184,11 @@
++    # Under DeCo-Attention, CUTEDSL resolves to VANILLA.
++    recipe = DeCoQuantAttentionConfig()
++    assert _resolve_cosmos3_cross_attention_backend(backend, mapping, recipe) == (
++        "VANILLA" if expected == "CUTEDSL" else expected
+```
+
+### PR #23630 - [None][test] Enable Pyrefly missing-attribute checks in tests
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23630
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/_torch/modeling/test_modeling_cosmos3.py`, `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py`, `tests/unittest/_torch/visual_gen/cosmos3_edge_diffusers_parity.py`, `tests/unittest/_torch/visual_gen/test_cosmos3_distilled.py`, `tests/unittest/_torch/visual_gen/test_cosmos3_edge.py` 等 8 个文件；关联提交 `be0ef84367a5`
+- 自动提取（不是人工审计）: GitHub files API，479 个文件，+3945/-2004，可读补丁 19216 行。
+
+- `tests/unittest/_torch/visual_gen/test_cosmos3_sigma_grid.py` modified +24/-21 (45 lines); hunks: -22,7 +22,8; -368,8 +369,16; symbols: _policy, _unipc_scheduler, test_matches_the_pinned_scheduler_flow_branch, TestKarrasGrid
+- `tests/unittest/_torch/visual_gen/test_cosmos3_sim_transformer.py` modified +14/-16 (30 lines); hunks: -83,6 +83,16 @@ def _cleanup_mpi_env():; -151,26 +161,14 @@ def model(request):; symbols: _cleanup_mpi_env, model, make_cache, prompt
+- `tests/unittest/_torch/visual_gen/test_cosmos3_distilled.py` modified +11/-5 (16 lines); hunks: -15,7 +15,10; -242,9 +245,10 @@ def test_diffusers_retains_unexpected_config_keys(self):; symbols: test_diffusers_retains_unexpected_config_keys, test_t_list_on_unipc_raises, test_unipc_rebuilds_on_change, test_current_shift_read_from_scheduler_config
+- `tests/unittest/_torch/visual_gen/test_cosmos3_fp8.py` modified +5/-2 (7 lines); hunks: -731,14 +731,17 @@ def _build_distilled_test_models(device):; -768,7 +771,7 @@ def _run_distilled_loop(model, device) -> torch.Tensor:; symbols: _build_distilled_test_models, _run_distilled_loop
+- `tests/unittest/_torch/visual_gen/test_cosmos3_edge.py` modified +3/-2 (5 lines); hunks: -20,7 +20,7; -631,7 +631,8 @@ def test_non_native_keeps_checkpoint_config(self):; symbols: test_non_native_keeps_checkpoint_config, test_matches_cosmos_framework_reference
+- `tests/unittest/_torch/modeling/test_modeling_cosmos3.py` modified +1/-0 (1 lines); hunks: -121,6 +121,7 @@ def test_cosmos3_preserves_prepared_video_frame_count(; symbols: test_cosmos3_preserves_prepared_video_frame_count
+- `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py` modified +0/-1 (1 lines); hunks: -222,7 +222,6 @@ def test_edge_resize_keeps_a_factor_on_each_side():; symbols: test_edge_resize_keeps_a_factor_on_each_side, capture_resize
+- `tests/unittest/_torch/visual_gen/cosmos3_edge_diffusers_parity.py` modified +0/-1 (1 lines); hunks: -72,7 +72,6 @@ def spy(**kwargs):; symbols: spy
+
+```diff
+diff -- tests/unittest/_torch/visual_gen/test_cosmos3_sigma_grid.py
+@@ -22,7 +22,8 @@
+-from diffusers import FlowMatchEulerDiscreteScheduler, UniPCMultistepScheduler
++from diffusers import FlowMatchEulerDiscreteScheduler
++from diffusers.schedulers.scheduling_unipc_multistep import UniPCMultistepScheduler
+@@ -368,8 +369,16 @@
+-def _policy(*, native_flow_schedule: bool = False) -> tuple[Cosmos3SamplingPolicy, object]:
+-    base = UniPCMultistepScheduler.from_config(BASE_UNIPC_CONFIG)
+diff -- tests/unittest/_torch/visual_gen/test_cosmos3_sim_transformer.py
+@@ -83,6 +83,16 @@ def _cleanup_mpi_env():
++_TOKENS_PER_FRAME = A + (H // 2) * (W // 2)
++_ROLLOUT_SPEC = RolloutSpec(
++    window_tokens=(WINDOW_FRAMES - 1) * _TOKENS_PER_FRAME,
++    max_staged_tokens=CHUNK_FRAMES * _TOKENS_PER_FRAME,
++    causal_blocks={
++        _TOKENS_PER_FRAME: CHUNK_FRAMES,
+diff -- tests/unittest/_torch/visual_gen/test_cosmos3_distilled.py
+@@ -15,7 +15,10 @@
+```
+
+### PR #20707 - [None][chore] VisualGen: windowed paged K/V cache for causal video rollouts
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/20707
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_sim.py`, `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py`, `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_sim_ulysses.py`, `tests/unittest/_torch/visual_gen/test_cosmos3_sim_pipeline.py`, `tests/unittest/_torch/visual_gen/test_cosmos3_sim_transformer.py`；关联提交 `29c3f1e842d0`
+- 自动提取（不是人工审计）: GitHub files API，57 个文件，+5457/-5650，可读补丁 10379 行。
+
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_sim.py` modified +9/-9 (18 lines); hunks: -38,7 +38,7; -334,7 +334,7 @@ class _SimRollout:; symbols: _SimRollout, __init__, _kv_geometry, _pool_bytes_for_tokens
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py` modified +3/-3 (6 lines); hunks: -34,7 +34,7; -1928,7 +1928,7 @@ def _run_gen_stack(; symbols: _run_gen_stack, write_prompt_kv, forward_causal
+- `tests/unittest/_torch/visual_gen/test_cosmos3_sim_transformer.py` modified +10/-8 (18 lines); hunks: -36,7 +36,7; -161,13 +161,13 @@ def model(request):; symbols: model, make_cache, open_with_prompt, cached_kv
+- `tests/unittest/_torch/visual_gen/test_cosmos3_sim_pipeline.py` modified +8/-8 (16 lines); hunks: -33,7 +33,7; -158,14 +158,14 @@ def test_window_tokens_invert_the_pool_size():; symbols: test_window_tokens_invert_the_pool_size, test_settings_require_the_checkpoint_keys, test_pool_built_without_warmup_takes_its_share_of_free_memory, pipe_on_backend
+- `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_sim_ulysses.py` modified +2/-4 (6 lines); hunks: -213,16 +213,14 @@ def build_and_fail():; symbols: build_and_fail, FailingOnce, __init__
+
+```diff
+diff -- tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_sim.py
+@@ -38,7 +38,7 @@
+-from ...cache import BlockCausalKVCacheManager, RolloutSpec
++from ...cache import PagedRolloutKVCache, RolloutSpec
+@@ -334,7 +334,7 @@ class _SimRollout:
+-    kv_cache: BlockCausalKVCacheManager
++    kv_cache: PagedRolloutKVCache
+@@ -471,7 +471,7 @@ def __init__(self, pipeline_config: DiffusionPipelineConfig) -> None:
+diff -- tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py
+@@ -34,7 +34,7 @@
+-from tensorrt_llm._torch.visual_gen.cache import BlockCausalKVCacheManager, ForwardPlan
++from tensorrt_llm._torch.visual_gen.cache import ForwardPlan, PagedRolloutKVCache
+@@ -1928,7 +1928,7 @@ def _run_gen_stack(
+-        kv_cache: BlockCausalKVCacheManager,
++        kv_cache: PagedRolloutKVCache,
+@@ -2011,7 +2011,7 @@ def forward_causal(
+diff -- tests/unittest/_torch/visual_gen/test_cosmos3_sim_transformer.py
+@@ -36,7 +36,7 @@
+```
+
+### PR #23680 - [None][fix] Adjust VisualGen LPIPS thresholds and prune dynamic quant tests
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23680
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_nano_nvfp4_lpips_golden.json`, `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/visual_gen_lpips_golden_media_cosmos3.zip`, `tests/integration/defs/examples/visual_gen/test_visual_gen_cosmos3.py`；关联提交 `059e38dc6a1e`
+- 自动提取（不是人工审计）: GitHub files API，32 个文件，+59/-713，可读补丁 1087 行。
+
+- `tests/integration/defs/examples/visual_gen/test_visual_gen_cosmos3.py` modified +3/-11 (14 lines); hunks: -102,8 +102,7; -123,10 +122,7 @@ class Cosmos3AccuracyCase:; symbols: Cosmos3AccuracyCase, _build_cosmos3_accuracy_cases
+- `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/visual_gen_lpips_golden_media_cosmos3.zip` modified +2/-2 (4 lines); hunks: -1,3 +1,3
+- `tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_nano_nvfp4_lpips_golden.json` modified +1/-1 (2 lines); hunks: -17,7 +17,7
+
+```diff
+diff -- tests/integration/defs/examples/visual_gen/test_visual_gen_cosmos3.py
+@@ -102,8 +102,7 @@
+-COSMOS3_FEATURE_LPIPS_THRESHOLD = 0.05
+-COSMOS3_NVFP4_LPIPS_THRESHOLD = 0.15
++COSMOS3_NVFP4_LPIPS_THRESHOLD = 0.2
+@@ -123,10 +122,7 @@ class Cosmos3AccuracyCase:
+-COSMOS3_FEATURE_PROFILES = (
+-    ("fp8-blockwise", FeatureConfigState(quantization="FP8_BLOCK_SCALES")),
+diff -- tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/visual_gen_lpips_golden_media_cosmos3.zip
+@@ -1,3 +1,3 @@
+-oid sha256:d70fb60ba4c659ac52d0f4956f8d91292b99ee172e4720e407d48d1250f83e65
+-size 6509351
++oid sha256:cc70eec979c9f22c1ee41e81dc261f4179330562f8962e8908b996154800992f
++size 5156466
+diff -- tests/integration/defs/examples/visual_gen/golden/visual_gen_lpips/cosmos3_nano_nvfp4_lpips_golden.json
+@@ -17,7 +17,7 @@
+-  "lpips_threshold": 0.15,
++  "lpips_threshold": 0.2,
+```
+
+### PR #22831 - [#20141][fix] Share one video frame plan between the loader and the model processor
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22831
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_cosmos3.py`, `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py`, `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py`；关联提交 `b203a9118552`
+- 自动提取（不是人工审计）: GitHub files API，47 个文件，+2705/-400，可读补丁 4557 行。
+
+- `tensorrt_llm/_torch/models/modeling_cosmos3.py` modified +4/-0 (4 lines); hunks: -15,6 +15,7; -57,6 +58,9 @@ def _get_cosmos3_model_paths(config: PretrainedConfig) -> Tupl...; symbols: _get_cosmos3_model_paths, Cosmos3InputProcessor, get_preferred_media_io_kwargs
+- `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py` modified +4/-0 (4 lines); hunks: -47,6 +47,7; -964,6 +965,9 @@ def register_cosmos3_edge_processor() -> None:; symbols: register_cosmos3_edge_processor, Cosmos3EdgeInputProcessor, __init__
+- `tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py` modified +3/-0 (3 lines); hunks: -400,6 +400,9 @@ def test_patch_merger_intermediate_width_is_optional():; symbols: test_patch_merger_intermediate_width_is_optional, TestCosmos3Edge, setUp
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_cosmos3.py
+@@ -15,6 +15,7 @@
++from ...inputs.video import VideoFrameSampler
+@@ -57,6 +58,9 @@ def _get_cosmos3_model_paths(config: PretrainedConfig) -> Tuple[str, str, str]:
++    # Keep the frames of an already sampled clip unless the request asks for sampling.
++    video_frame_sampler = VideoFrameSampler(default_enabled=False)
+diff -- tensorrt_llm/_torch/models/modeling_cosmos3_edge.py
+@@ -47,6 +47,7 @@
++from ...inputs.video import VideoFrameSampler
+@@ -964,6 +965,9 @@ def register_cosmos3_edge_processor() -> None:
++    # Keep the frames of an already sampled clip unless the request asks for sampling.
++    video_frame_sampler = VideoFrameSampler(default_enabled=False)
+diff -- tests/unittest/_torch/modeling/test_modeling_cosmos3_edge.py
+@@ -400,6 +400,9 @@ def test_patch_merger_intermediate_width_is_optional():
++    # Eight frames at temporal patch size 1 take about 16.4k prompt tokens.
++    video_token_budget = 32768
+```
+
+### PR #23849 - [None][feat] MoT shared attention enablement for DeCo-Attention via key ordering
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23849
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py`, `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py`, `tests/unittest/_torch/visual_gen/test_cosmos3_fp8.py`；关联提交 `f646cf511f29`
+- 自动提取（不是人工审计）: GitHub files API，18 个文件，+1567/-257，可读补丁 2751 行。
+
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py` modified +10/-2 (12 lines); hunks: -77,9 +77,15 @@ def uses_static_fp8(model_config: DiffusionModelConfig) -> bool:; -838,6 +844,8 @@ def __init__(; symbols: uses_static_fp8, _cosmos3_cute_dsl_backend, __init__
+- `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py` modified +26/-5 (31 lines); hunks: -27,6 +27,7; -182,13 +183,18; symbols: test_cosmos3_cross_attention_backend_resolution, test_cute_dsl_ulysses_backend_rejected, test_cosmos3_deco_rejected_on_sm120, _cleanup_mpi_env
+- `tests/unittest/_torch/visual_gen/test_cosmos3_fp8.py` modified +3/-0 (3 lines); hunks: -287,6 +287,9 @@ def test_topology_follows_quantization(checkpoint_subdir, st...; symbols: test_topology_follows_quantization
+
+```diff
+diff -- tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py
+@@ -77,9 +77,15 @@ def uses_static_fp8(model_config: DiffusionModelConfig) -> bool:
+-    """The generation attention runs DeCo-Attention unquantized on VANILLA."""
++    """Return CUTEDSL; DeCo-Attention on SM120 raises (its kernels serve SM100, SM103 and SM107)."""
+-        return "VANILLA"
++        from tensorrt_llm._torch.visual_gen.cute_dsl_kernels.blackwell.deco_attention import target
++        if target.kernel_family() == "sm120":
++            raise ValueError(
+diff -- tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py
+@@ -27,6 +27,7 @@
++from tensorrt_llm._torch.visual_gen.cute_dsl_kernels.blackwell.deco_attention import target
+@@ -182,13 +183,18 @@
+-def test_cosmos3_cross_attention_backend_resolution(backend, mapping, expected):
++def test_cosmos3_cross_attention_backend_resolution(backend, mapping, expected, monkeypatch):
+-    # Under DeCo-Attention, CUTEDSL resolves to VANILLA.
++    # With DeCo-Attention, CUTEDSL stays on SM100, SM103 and SM107 and raises on SM120.
+diff -- tests/unittest/_torch/visual_gen/test_cosmos3_fp8.py
+@@ -287,6 +287,9 @@ def test_topology_follows_quantization(checkpoint_subdir, static_fp8):
+```
+
+### PR #24176 - [None][feat] VisualGen: per-request MP4 encoder settings and JSON work-log lines
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24176
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_sim.py`, `tests/unittest/_torch/visual_gen/test_cosmos3_sim_pipeline.py`；关联提交 `7172f6a835e6`
+- 自动提取（不是人工审计）: GitHub files API，21 个文件，+3412/-139，可读补丁 4236 行。
+
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_sim.py` modified +1/-1 (2 lines); hunks: -1544,7 +1544,7 @@ def _rollout_chunk(; symbols: _rollout_chunk
+- `tests/unittest/_torch/visual_gen/test_cosmos3_sim_pipeline.py` modified +52/-0 (52 lines); hunks: -1830,3 +1830,55 @@ def pipe_with(decode_device, offloaded=(), parallel_vae_s...; symbols: pipe_with, _chunk_pipe, test_rollout_chunk_records_each_generated_chunk_once
+
+```diff
+diff -- tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_sim.py
+@@ -1544,7 +1544,7 @@ def _rollout_chunk(
+-                else enumerate(steps.timesteps)
++                else self._count_denoise_steps(enumerate(steps.timesteps), len(steps.timesteps))
+diff -- tests/unittest/_torch/visual_gen/test_cosmos3_sim_pipeline.py
+@@ -1830,3 +1830,55 @@ def pipe_with(decode_device, offloaded=(), parallel_vae_size=1):
++def _chunk_pipe():
++    """A pipeline with what ``_rollout_chunk`` reads: a transformer that returns ones,
++    the profiler off, and a request's work log."""
++    pipe = Cosmos3SimPipeline.__new__(Cosmos3SimPipeline)
++    pipe._device = torch.device("cpu")
++    pipe.pipeline_config = SimpleNamespace(torch_dtype=torch.float32)
+```
+
+### PR #24023 - [None][feat] Cross-attention in DeCo-Attention with valid key and query lengths and key token tags
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24023
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py`, `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py`；关联提交 `5616bea4e71b`
+- 自动提取（不是人工审计）: GitHub files API，41 个文件，+1680/-749，可读补丁 4843 行。
+
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py` modified +11/-9 (20 lines); hunks: -77,15 +77,15 @@ def uses_static_fp8(model_config: DiffusionModelConfig) -> b...; -846,6 +846,8 @@ def __init__(; symbols: uses_static_fp8, _cosmos3_cute_dsl_backend, __init__
+- `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py` modified +45/-10 (55 lines); hunks: -14,6 +14,7; -26,8 +27,8; symbols: test_cosmos3_cross_attention_backend_resolution, test_cosmos3_deco_cross_attention, test_cosmos3_cross_attention_rejects_cute_dsl_with_attention2d, test_cute_dsl_ulysses_backend_rejected
+
+```diff
+diff -- tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py
+@@ -77,15 +77,15 @@ def uses_static_fp8(model_config: DiffusionModelConfig) -> bool:
+-    """Return CUTEDSL; DeCo-Attention on SM120 raises (its kernels serve SM100, SM103 and SM107)."""
+-    if get_quant_algorithm(quant_attention_config) == "deco_attention":
+-        from tensorrt_llm._torch.visual_gen.cute_dsl_kernels.blackwell.deco_attention import target
+-        if target.kernel_family() == "sm120":
+-            raise ValueError(
+-                "Cosmos3 with DeCo-Attention is not supported on SM120. Use attention backend "
+diff -- tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py
+@@ -14,6 +14,7 @@
++from unittest.mock import patch
+@@ -26,8 +27,8 @@
++    create_attention_metadata_state,
+-from tensorrt_llm._torch.visual_gen.cute_dsl_kernels.blackwell.deco_attention import target
+@@ -183,20 +184,55 @@
+-def test_cosmos3_cross_attention_backend_resolution(backend, mapping, expected, monkeypatch):
+```
+
+### PR #22788 - [None][perf] VisualGen: Overlap Ulysses exchanges with head-group attention
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/22788
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py`, `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py`；关联提交 `63c4b94ecfdf`
+- 自动提取（不是人工审计）: GitHub files API，57 个文件，+6193/-356，可读补丁 8870 行。
+
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py` modified +1/-0 (1 lines); hunks: -855,6 +855,7 @@ def __init__(; symbols: __init__
+- `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py` modified +40/-0 (40 lines); hunks: -197,6 +197,46 @@ def test_cosmos3_cross_attention_backend_resolution(backend...; symbols: test_cosmos3_cross_attention_backend_resolution, test_cosmos3_cross_attention_keeps_nccl_with_ce_plan, record_plan, test_cosmos3_deco_cross_attention
+
+```diff
+diff -- tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py
+@@ -855,6 +855,7 @@ def __init__(
++                cross_attention_layer=True,
+diff -- tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py
+@@ -197,6 +197,46 @@ def test_cosmos3_cross_attention_backend_resolution(backend, mapping, expected):
++@pytest.mark.cpu_only
++def test_cosmos3_cross_attention_keeps_nccl_with_ce_plan(
++    monkeypatch: pytest.MonkeyPatch,
++) -> None:
++    from tensorrt_llm._torch.visual_gen.attention import attention as attention_module
++    from tensorrt_llm._torch.visual_gen.attention.attention import Attention
+```
+
+### PR #24120 - [None][test] Reduce VisualGen pre-merge setup and focus parallel video checks
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24120
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/_torch/visual_gen/test_cosmos3_distilled.py`, `tests/unittest/_torch/visual_gen/test_cosmos3_pipeline.py`；关联提交 `060b983dc3a8`
+- 自动提取（不是人工审计）: GitHub files API，23 个文件，+590/-202，可读补丁 1348 行。
+
+- `tests/unittest/_torch/visual_gen/test_cosmos3_pipeline.py` modified +26/-11 (37 lines); hunks: -79,8 +79,24 @@ def _cleanup_mpi_env():; -716,16 +732,15 @@ def test_resolution_is_keyed_on_output_kind(self, output_t...; symbols: _cleanup_mpi_env, _pipeline_cache, _cleanup_gpu, test_resolution_is_keyed_on_output_kind
+- `tests/unittest/_torch/visual_gen/test_cosmos3_distilled.py` modified +5/-1 (6 lines); hunks: -43,7 +43,11
+
+```diff
+diff -- tests/unittest/_torch/visual_gen/test_cosmos3_pipeline.py
+@@ -79,8 +79,24 @@ def _cleanup_mpi_env():
++@pytest.fixture(scope="module")
++def _pipeline_cache() -> Generator[dict[str, Cosmos3OmniMoTPipeline], None, None]:
++    pipelines: dict[str, Cosmos3OmniMoTPipeline] = {}
++    yield pipelines
++    pipelines.clear()
++    gc.collect()
+diff -- tests/unittest/_torch/visual_gen/test_cosmos3_distilled.py
+@@ -43,7 +43,11 @@
+-pytestmark = [pytest.mark.cosmos3, pytest.mark.usefixtures("disable_cosmos3_guardrails")]
++pytestmark = [
++    pytest.mark.cpu_only,
++    pytest.mark.cosmos3,
++    pytest.mark.usefixtures("disable_cosmos3_guardrails"),
++]
+```
+
+### PR #24552 - [https://nvbugs/6859087][fix] Validate parallel VAE resolutions on every rank
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24552
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_cosmos3.py`, `tests/unittest/_torch/visual_gen/test_cosmos3_sim_pipeline.py`；关联提交 `cacb84241957`
+- 自动提取（不是人工审计）: GitHub files API，9 个文件，+543/-7，可读补丁 685 行。
+
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_cosmos3.py` modified +11/-0 (11 lines); hunks: -1409,6 +1409,7 @@ def _encode_video_tensor(self, video_tensor: torch.Tensor)...; -1838,6 +1839,16 @@ def _resolve_request(; symbols: _encode_video_tensor, _resolve_request
+- `tests/unittest/_torch/visual_gen/test_cosmos3_sim_pipeline.py` modified +208/-0 (208 lines); hunks: -65,6 +65,214; symbols: _tiny_cosmos_pretrained, test_request_resolution_checks_parallel_vae, encode_boundary, test_sim_prompt_only_one_frame_keeps_request
+
+```diff
+diff -- tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_cosmos3.py
+@@ -1409,6 +1409,7 @@ def _encode_video_tensor(self, video_tensor: torch.Tensor) -> torch.Tensor:
++        self.validate_parallel_vae_resolution(video_tensor.shape[-2], video_tensor.shape[-1])
+@@ -1838,6 +1839,16 @@ def _resolve_request(
++        if getattr(self, "_parallel_vae_enabled", False):
++            scale = self.vae_scale_factor_spatial
++            if do_action:
++                assert action_content_h is not None and action_content_w is not None
+diff -- tests/unittest/_torch/visual_gen/test_cosmos3_sim_pipeline.py
+@@ -65,6 +65,214 @@
++def _tiny_cosmos_pretrained(*, action_gen=False):
++    return SimpleNamespace(
++        action_dim=16,
++        action_gen=action_gen,
++        hidden_size=32,
++        intermediate_size=64,
+```
+
+### PR #24431 - [None][fix] Resolve Pyrefly diagnostics in production Python code
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24431
+- 状态/时间: merged / 2026-12-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py`, `tensorrt_llm/_torch/visual_gen/models/cosmos3/defaults.py`, `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_cosmos3.py`, `tensorrt_llm/_torch/visual_gen/models/cosmos3/sampling.py`；关联提交 `e47847e670ca`
+- 自动提取（不是人工审计）: GitHub files API，281 个文件，+3095/-1319，可读补丁 11841 行。
+
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_cosmos3.py` modified +5/-5 (10 lines); hunks: -3221,19 +3221,19 @@ def _forward_transfer(; symbols: _forward_transfer
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/sampling.py` modified +4/-1 (5 lines); hunks: -46,7 +46,10
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/defaults.py` modified +2/-2 (4 lines); hunks: -439,7 +439,7 @@ def checkpoint_row(backbone: str, has_rollout: bool) -> str:; -452,7 +452,7 @@ def _normalize_condition_video_latent_indexes(; symbols: checkpoint_row, _normalize_condition_video_latent_indexes
+- `tensorrt_llm/_torch/models/modeling_cosmos3_edge.py` modified +1/-0 (1 lines); hunks: -692,6 +692,7 @@ class Cosmos3EdgeImagesKwargs(Siglip2ImageProcessor.valid_kw...; symbols: Cosmos3EdgeImagesKwargs, Cosmos3EdgeImageProcessor
+
+```diff
+diff -- tensorrt_llm/_torch/visual_gen/models/cosmos3/pipeline_cosmos3.py
+@@ -3221,19 +3221,19 @@ def _forward_transfer(
+-        video = host_output
++        output_video = host_output
+-                video = check_video_safety(video, self.safety_checker)
++                output_video = check_video_safety(output_video, self.safety_checker)
+-        if video is not None:
+-            video = video.to(self.device)
+diff -- tensorrt_llm/_torch/visual_gen/models/cosmos3/sampling.py
+@@ -46,7 +46,10 @@
+-from diffusers import FlowMatchEulerDiscreteScheduler, UniPCMultistepScheduler
++from diffusers.schedulers.scheduling_flow_match_euler_discrete import (
++    FlowMatchEulerDiscreteScheduler,
++)
++from diffusers.schedulers.scheduling_unipc_multistep import UniPCMultistepScheduler
+diff -- tensorrt_llm/_torch/visual_gen/models/cosmos3/defaults.py
+@@ -439,7 +439,7 @@ def checkpoint_row(backbone: str, has_rollout: bool) -> str:
+-    indexes: Iterable[int] | None,
+```
+
+### PR #24180 - [None][feat] Require per-modality sampling tags for DeCo-Attention
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/24180
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py`, `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py`；关联提交 `fe147a8546b5`
+- 自动提取（不是人工审计）: GitHub files API，44 个文件，+972/-219，可读补丁 2843 行。
+
+- `tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py` modified +38/-4 (42 lines); hunks: -17,7 +17,7; -47,7 +47,7; symbols: _resolve_cosmos3_cross_attention_backend, _run_tags, _noop_offload_context, forward_with_kv
+- `tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py` modified +17/-3 (20 lines); hunks: -37,6 +37,7; -238,7 +239,7 @@ def record_plan(inner: object, **kwargs: object) -> object:; symbols: record_plan, test_cosmos3_deco_cross_attention
+
+```diff
+diff -- tensorrt_llm/_torch/visual_gen/models/cosmos3/transformer_cosmos3.py
+@@ -17,7 +17,7 @@
+-from typing import Any, Callable, ContextManager, Optional, Sequence, Tuple
++from typing import Any, Callable, ContextManager, Optional, Sequence, Tuple, Union
+@@ -47,7 +47,7 @@
+-from tensorrt_llm._torch.visual_gen.utils import SequenceSharder
++from tensorrt_llm._torch.visual_gen.utils import Modality, SequenceSharder, modality_tags
+@@ -118,6 +118,14 @@ def _resolve_cosmos3_cross_attention_backend(
+diff -- tests/unittest/_torch/visual_gen/multi_gpu/test_cosmos3_transformer_parallel.py
+@@ -37,6 +37,7 @@
++from tensorrt_llm._torch.visual_gen.utils import Modality
+@@ -238,7 +239,7 @@ def record_plan(inner: object, **kwargs: object) -> object:
+-    """A fused generation projection still attends to a separate text prefix."""
++    """A fused generation projection still attends to a separate text prefix and tags each row."""
+@@ -262,14 +263,27 @@ def test_cosmos3_deco_cross_attention(require_deco_kernels):
+-    inputs = (q, k, v, kt, vt, [0, 16], None)
+```
 
 ## 补漏结论
 

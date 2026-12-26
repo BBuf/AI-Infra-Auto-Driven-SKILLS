@@ -4,13 +4,13 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `vllm/model_executor/models/iquest_loopcoder.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66834](https://github.com/vllm-project/vllm/pull/66834), [#69703](https://github.com/vllm-project/vllm/pull/69703) |
+| `vllm/model_executor/models/iquest_loopcoder.py` | [#31575](https://github.com/vllm-project/vllm/pull/31575), [#31916](https://github.com/vllm-project/vllm/pull/31916), [#32064](https://github.com/vllm-project/vllm/pull/32064), [#33063](https://github.com/vllm-project/vllm/pull/33063), [#43167](https://github.com/vllm-project/vllm/pull/43167), [#51665](https://github.com/vllm-project/vllm/pull/51665), [#52136](https://github.com/vllm-project/vllm/pull/52136), [#52147](https://github.com/vllm-project/vllm/pull/52147), [#54079](https://github.com/vllm-project/vllm/pull/54079), [#58550](https://github.com/vllm-project/vllm/pull/58550), [#64528](https://github.com/vllm-project/vllm/pull/64528), [#66834](https://github.com/vllm-project/vllm/pull/66834), ... (13 total) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 3
-- 原文档显式引用补充 PR 数: 11
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 13
+- 原文档显式引用补充 PR 数: 1
 - 当前文档总 PR 数: 14
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

@@ -4,10 +4,10 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47861](https://github.com/sgl-project/sglang/pull/47861), [#47921](https://github.com/sgl-project/sglang/pull/47921), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/cookbook/autoregressive/Baidu/Unlimited-OCR.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#35318](https://github.com/sgl-project/sglang/pull/35318), [#35920](https://github.com/sgl-project/sglang/pull/35920), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/src/snippets/configs/baidu/unlimited-ocr-2.jsx` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47861](https://github.com/sgl-project/sglang/pull/47861), [#47921](https://github.com/sgl-project/sglang/pull/47921) |
-| `docs/src/snippets/configs/baidu/unlimited-ocr.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123) |
+| `docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47861](https://github.com/sgl-project/sglang/pull/47861), [#47921](https://github.com/sgl-project/sglang/pull/47921), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#54831](https://github.com/sgl-project/sglang/pull/54831), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58324](https://github.com/sgl-project/sglang/pull/58324), [#59225](https://github.com/sgl-project/sglang/pull/59225) |
+| `docs/cookbook/autoregressive/Baidu/Unlimited-OCR.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#35318](https://github.com/sgl-project/sglang/pull/35318), [#35920](https://github.com/sgl-project/sglang/pull/35920), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#54831](https://github.com/sgl-project/sglang/pull/54831), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58324](https://github.com/sgl-project/sglang/pull/58324) |
+| `docs/src/snippets/configs/baidu/unlimited-ocr-2.jsx` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47861](https://github.com/sgl-project/sglang/pull/47861), [#47921](https://github.com/sgl-project/sglang/pull/47921), [#58324](https://github.com/sgl-project/sglang/pull/58324) |
+| `docs/src/snippets/configs/baidu/unlimited-ocr.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#58324](https://github.com/sgl-project/sglang/pull/58324) |
 | `python/sglang/cli/_commands/baidu--Unlimited-OCR-2.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/baidu--Unlimited-OCR.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/kernels/ops/attention/unlimited_ocr_dash/__init__.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196) |
@@ -21,20 +21,20 @@
 | `python/sglang/kernels/ops/attention/unlimited_ocr_dash/page2d_rope.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196) |
 | `python/sglang/kernels/ops/attention/unlimited_ocr_dash/route.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196) |
 | `python/sglang/srt/arg_groups/model_overrides/unlimited_ocr_v2.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#48932](https://github.com/sgl-project/sglang/pull/48932), [#49300](https://github.com/sgl-project/sglang/pull/49300) |
-| `python/sglang/srt/configs/unlimited_ocr.py` | [#29186](https://github.com/sgl-project/sglang/pull/29186), [#42725](https://github.com/sgl-project/sglang/pull/42725), [#47196](https://github.com/sgl-project/sglang/pull/47196), [#49189](https://github.com/sgl-project/sglang/pull/49189), [#53454](https://github.com/sgl-project/sglang/pull/53454) |
+| `python/sglang/srt/configs/unlimited_ocr.py` | [#29186](https://github.com/sgl-project/sglang/pull/29186), [#42725](https://github.com/sgl-project/sglang/pull/42725), [#47196](https://github.com/sgl-project/sglang/pull/47196), [#49189](https://github.com/sgl-project/sglang/pull/49189), [#53454](https://github.com/sgl-project/sglang/pull/53454), [#59086](https://github.com/sgl-project/sglang/pull/59086) |
 | `python/sglang/srt/configs/unlimited_ocr_v2.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196) |
 | `python/sglang/srt/entrypoints/warmups/unlimited_ocr_v2.py` | [#48932](https://github.com/sgl-project/sglang/pull/48932) |
 | `python/sglang/srt/layers/attention/unlimited_ocr_v2_backend.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47921](https://github.com/sgl-project/sglang/pull/47921), [#53249](https://github.com/sgl-project/sglang/pull/53249), [#55873](https://github.com/sgl-project/sglang/pull/55873) |
-| `python/sglang/srt/models/unlimited_ocr.py` | [#29186](https://github.com/sgl-project/sglang/pull/29186), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#40357](https://github.com/sgl-project/sglang/pull/40357), [#44845](https://github.com/sgl-project/sglang/pull/44845), [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#50804](https://github.com/sgl-project/sglang/pull/50804) |
-| `python/sglang/srt/models/unlimited_ocr_v2.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#47921](https://github.com/sgl-project/sglang/pull/47921), [#48781](https://github.com/sgl-project/sglang/pull/48781) |
+| `python/sglang/srt/models/unlimited_ocr.py` | [#29186](https://github.com/sgl-project/sglang/pull/29186), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#40357](https://github.com/sgl-project/sglang/pull/40357), [#44845](https://github.com/sgl-project/sglang/pull/44845), [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#50804](https://github.com/sgl-project/sglang/pull/50804), [#57203](https://github.com/sgl-project/sglang/pull/57203), [#58844](https://github.com/sgl-project/sglang/pull/58844), [#59086](https://github.com/sgl-project/sglang/pull/59086) |
+| `python/sglang/srt/models/unlimited_ocr_v2.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#47921](https://github.com/sgl-project/sglang/pull/47921), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#57203](https://github.com/sgl-project/sglang/pull/57203), [#58844](https://github.com/sgl-project/sglang/pull/58844) |
 | `python/sglang/srt/models/unlimited_ocr_v2_support/__init__.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196) |
-| `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py` | [#47735](https://github.com/sgl-project/sglang/pull/47735), [#51667](https://github.com/sgl-project/sglang/pull/51667) |
-| `python/sglang/srt/models/unlimited_ocr_v2_support/async_shm.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#54331](https://github.com/sgl-project/sglang/pull/54331) |
-| `python/sglang/srt/models/unlimited_ocr_v2_support/chat.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#50576](https://github.com/sgl-project/sglang/pull/50576), [#53454](https://github.com/sgl-project/sglang/pull/53454) |
-| `python/sglang/srt/models/unlimited_ocr_v2_support/crop_transfer.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#47921](https://github.com/sgl-project/sglang/pull/47921), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#54331](https://github.com/sgl-project/sglang/pull/54331) |
+| `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py` | [#47735](https://github.com/sgl-project/sglang/pull/47735), [#51667](https://github.com/sgl-project/sglang/pull/51667), [#57119](https://github.com/sgl-project/sglang/pull/57119), [#60049](https://github.com/sgl-project/sglang/pull/60049) |
+| `python/sglang/srt/models/unlimited_ocr_v2_support/async_shm.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#54331](https://github.com/sgl-project/sglang/pull/54331), [#60271](https://github.com/sgl-project/sglang/pull/60271) |
+| `python/sglang/srt/models/unlimited_ocr_v2_support/chat.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#50576](https://github.com/sgl-project/sglang/pull/50576), [#53454](https://github.com/sgl-project/sglang/pull/53454), [#57401](https://github.com/sgl-project/sglang/pull/57401), [#58572](https://github.com/sgl-project/sglang/pull/58572), [#60271](https://github.com/sgl-project/sglang/pull/60271) |
+| `python/sglang/srt/models/unlimited_ocr_v2_support/crop_transfer.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#47921](https://github.com/sgl-project/sglang/pull/47921), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#54331](https://github.com/sgl-project/sglang/pull/54331), [#60271](https://github.com/sgl-project/sglang/pull/60271) |
 | `python/sglang/srt/models/unlimited_ocr_v2_support/decode_graph_io.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47735](https://github.com/sgl-project/sglang/pull/47735), [#51719](https://github.com/sgl-project/sglang/pull/51719), [#52035](https://github.com/sgl-project/sglang/pull/52035), [#52192](https://github.com/sgl-project/sglang/pull/52192), [#53649](https://github.com/sgl-project/sglang/pull/53649), [#53655](https://github.com/sgl-project/sglang/pull/53655), [#54508](https://github.com/sgl-project/sglang/pull/54508) |
-| `python/sglang/srt/models/unlimited_ocr_v2_support/document_prefetch.py` | [#43901](https://github.com/sgl-project/sglang/pull/43901), [#43908](https://github.com/sgl-project/sglang/pull/43908), [#43910](https://github.com/sgl-project/sglang/pull/43910), [#47120](https://github.com/sgl-project/sglang/pull/47120), [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#47921](https://github.com/sgl-project/sglang/pull/47921), [#49496](https://github.com/sgl-project/sglang/pull/49496), [#49623](https://github.com/sgl-project/sglang/pull/49623), [#49677](https://github.com/sgl-project/sglang/pull/49677), [#54065](https://github.com/sgl-project/sglang/pull/54065) |
-| `python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#48010](https://github.com/sgl-project/sglang/pull/48010), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#48491](https://github.com/sgl-project/sglang/pull/48491), [#51667](https://github.com/sgl-project/sglang/pull/51667), [#52035](https://github.com/sgl-project/sglang/pull/52035), [#54065](https://github.com/sgl-project/sglang/pull/54065) |
+| `python/sglang/srt/models/unlimited_ocr_v2_support/document_prefetch.py` | [#43901](https://github.com/sgl-project/sglang/pull/43901), [#43908](https://github.com/sgl-project/sglang/pull/43908), [#43910](https://github.com/sgl-project/sglang/pull/43910), [#44129](https://github.com/sgl-project/sglang/pull/44129), [#47120](https://github.com/sgl-project/sglang/pull/47120), [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#47921](https://github.com/sgl-project/sglang/pull/47921), [#49496](https://github.com/sgl-project/sglang/pull/49496), [#49623](https://github.com/sgl-project/sglang/pull/49623), [#49677](https://github.com/sgl-project/sglang/pull/49677), [#54065](https://github.com/sgl-project/sglang/pull/54065), ... (13 total) |
+| `python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#48010](https://github.com/sgl-project/sglang/pull/48010), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#48491](https://github.com/sgl-project/sglang/pull/48491), [#51667](https://github.com/sgl-project/sglang/pull/51667), [#52035](https://github.com/sgl-project/sglang/pull/52035), [#54065](https://github.com/sgl-project/sglang/pull/54065), [#57119](https://github.com/sgl-project/sglang/pull/57119) |
 | `python/sglang/srt/models/unlimited_ocr_v2_support/document_split.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196) |
 | `python/sglang/srt/models/unlimited_ocr_v2_support/greedy_graph.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47735](https://github.com/sgl-project/sglang/pull/47735), [#50804](https://github.com/sgl-project/sglang/pull/50804), [#51719](https://github.com/sgl-project/sglang/pull/51719), [#52035](https://github.com/sgl-project/sglang/pull/52035), [#52185](https://github.com/sgl-project/sglang/pull/52185), [#52192](https://github.com/sgl-project/sglang/pull/52192), [#53649](https://github.com/sgl-project/sglang/pull/53649), [#53655](https://github.com/sgl-project/sglang/pull/53655) |
 | `python/sglang/srt/models/unlimited_ocr_v2_support/overlap_release.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196) |
@@ -46,26 +46,27 @@
 | `python/sglang/srt/multimodal/processors/unlimited_ocr_v2.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731) |
 | `python/sglang/test/kernels/unlimited_ocr_dash.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196) |
 | `test/manual/kernels/attention/bench_unlimited_ocr_dash_mps.py` | [#47921](https://github.com/sgl-project/sglang/pull/47921) |
+| `test/manual/models/test_unlimited_ocr_mixed_crops.py` | [#57203](https://github.com/sgl-project/sglang/pull/57203) |
 | `test/registered/kernels/benchmark/attention/bench_unlimited_ocr_dash_decode.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#48053](https://github.com/sgl-project/sglang/pull/48053), [#52132](https://github.com/sgl-project/sglang/pull/52132) |
 | `test/registered/kernels/ops/attention/test_unlimited_ocr_dash_attend.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#48053](https://github.com/sgl-project/sglang/pull/48053) |
 | `test/registered/kernels/ops/attention/test_unlimited_ocr_dash_decode_meta.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#48053](https://github.com/sgl-project/sglang/pull/48053), [#51524](https://github.com/sgl-project/sglang/pull/51524), [#53249](https://github.com/sgl-project/sglang/pull/53249) |
 | `test/registered/kernels/ops/attention/test_unlimited_ocr_dash_mps.py` | [#47921](https://github.com/sgl-project/sglang/pull/47921), [#50874](https://github.com/sgl-project/sglang/pull/50874) |
-| `test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#48053](https://github.com/sgl-project/sglang/pull/48053), [#51524](https://github.com/sgl-project/sglang/pull/51524) |
+| `test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#48053](https://github.com/sgl-project/sglang/pull/48053), [#51524](https://github.com/sgl-project/sglang/pull/51524), [#59086](https://github.com/sgl-project/sglang/pull/59086) |
 | `test/registered/mps/models_e2e/test_unlimited_ocr_v2_torch_mps.py` | [#47921](https://github.com/sgl-project/sglang/pull/47921), [#48932](https://github.com/sgl-project/sglang/pull/48932), [#50874](https://github.com/sgl-project/sglang/pull/50874) |
-| `test/registered/unit/models/test_unlimited_ocr_crop_transfer_cuda.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#51523](https://github.com/sgl-project/sglang/pull/51523) |
-| `test/registered/unit/models/test_unlimited_ocr_crop_transfer_mps.py` | [#47921](https://github.com/sgl-project/sglang/pull/47921), [#50874](https://github.com/sgl-project/sglang/pull/50874) |
-| `test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py` | [#47120](https://github.com/sgl-project/sglang/pull/47120), [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#53957](https://github.com/sgl-project/sglang/pull/53957), [#53964](https://github.com/sgl-project/sglang/pull/53964) |
-| `test/registered/unit/models/unlimited_ocr_v2/test_document_split.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#48366](https://github.com/sgl-project/sglang/pull/48366), [#53957](https://github.com/sgl-project/sglang/pull/53957), [#53964](https://github.com/sgl-project/sglang/pull/53964) |
+| `test/registered/unit/models/test_unlimited_ocr_crop_transfer_cuda.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#51523](https://github.com/sgl-project/sglang/pull/51523), [#60271](https://github.com/sgl-project/sglang/pull/60271) |
+| `test/registered/unit/models/test_unlimited_ocr_crop_transfer_mps.py` | [#47921](https://github.com/sgl-project/sglang/pull/47921), [#50874](https://github.com/sgl-project/sglang/pull/50874), [#60271](https://github.com/sgl-project/sglang/pull/60271) |
+| `test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py` | [#47120](https://github.com/sgl-project/sglang/pull/47120), [#47196](https://github.com/sgl-project/sglang/pull/47196), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#53957](https://github.com/sgl-project/sglang/pull/53957), [#53964](https://github.com/sgl-project/sglang/pull/53964), [#58844](https://github.com/sgl-project/sglang/pull/58844), [#60271](https://github.com/sgl-project/sglang/pull/60271), [#61346](https://github.com/sgl-project/sglang/pull/61346) |
+| `test/registered/unit/models/unlimited_ocr_v2/test_document_split.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#48366](https://github.com/sgl-project/sglang/pull/48366), [#53957](https://github.com/sgl-project/sglang/pull/53957), [#53964](https://github.com/sgl-project/sglang/pull/53964), [#57401](https://github.com/sgl-project/sglang/pull/57401), [#60271](https://github.com/sgl-project/sglang/pull/60271) |
 | `test/registered/vlm/test_unlimited_ocr_server.py` | [#29520](https://github.com/sgl-project/sglang/pull/29520), [#38238](https://github.com/sgl-project/sglang/pull/38238), [#44235](https://github.com/sgl-project/sglang/pull/44235), [#46481](https://github.com/sgl-project/sglang/pull/46481), [#48617](https://github.com/sgl-project/sglang/pull/48617), [#53957](https://github.com/sgl-project/sglang/pull/53957) |
 | `test/registered/vlm/test_unlimited_ocr_v2_server.py` | [#47196](https://github.com/sgl-project/sglang/pull/47196), [#48053](https://github.com/sgl-project/sglang/pull/48053) |
 | `test/registered/xpu/test_pure_swa_unlimited_ocr.py` | [#42725](https://github.com/sgl-project/sglang/pull/42725), [#50874](https://github.com/sgl-project/sglang/pull/50874) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 62
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 76
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 62
+- 当前文档总 PR 数: 76
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -135,6 +136,20 @@
 | 2026-12-05 | [#53957](https://github.com/sgl-project/sglang/pull/53957) | merged | [Chore] ci: Update test est_time values | `test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py`, `test/registered/unit/models/unlimited_ocr_v2/test_document_split.py`, `test/registered/vlm/test_unlimited_ocr_server.py` |
 | 2026-12-07 | [#55873](https://github.com/sgl-project/sglang/pull/55873) | merged | [Refactor] layers: Move code that layers import out of model modules | `python/sglang/srt/layers/attention/unlimited_ocr_v2_backend.py` |
 | 2026-12-10 | [#51667](https://github.com/sgl-project/sglang/pull/51667) | merged | [Refactor] scheduler: Split SchedulePolicy into per-policy rankers and SchedulePlanner | `python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py`, `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py`, `python/sglang/srt/managers/scheduler_components/prefill_admission.py` |
+| 2026-12-13 | [#57401](https://github.com/sgl-project/sglang/pull/57401) | merged | [Fix] deps: Replace orjson with meteorjson to avoid its unpatched RCE | `python/sglang/srt/entrypoints/openai/serving_chat.py`, `python/sglang/srt/models/unlimited_ocr_v2_support/chat.py`, `test/registered/unit/models/unlimited_ocr_v2/test_document_split.py` |
+| 2026-12-13 | [#54831](https://github.com/sgl-project/sglang/pull/54831) | merged | [Doc] cookbook: Reorganize sidebar and add interactive model directory | `docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx`, `docs/cookbook/autoregressive/Baidu/Unlimited-OCR.mdx` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx`, `docs/cookbook/autoregressive/Baidu/Unlimited-OCR.mdx` |
+| 2026-12-16 | [#57119](https://github.com/sgl-project/sglang/pull/57119) | merged | [Feat] scheduler: Skip the unfinished chunked prefill for a pass while other requests are admitted | `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py`, `python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py`, `python/sglang/srt/managers/scheduler_components/prefill_admission.py` |
+| 2026-12-18 | [#59225](https://github.com/sgl-project/sglang/pull/59225) | merged | [Doc] docs: Polish site-wide layout, accessibility, icons, and configs | `docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx` |
+| 2026-12-19 | [#58324](https://github.com/sgl-project/sglang/pull/58324) | merged | [Doc] docker: Point docs at the per-family lmsysorg Docker Hub repos | `docs/src/snippets/configs/baidu/unlimited-ocr-2.jsx`, `docs/src/snippets/configs/baidu/unlimited-ocr.jsx`, `docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx` |
+| 2026-12-19 | [#44129](https://github.com/sgl-project/sglang/pull/44129) | merged | [Fix] mm: encode a multimodal item once per request in chunked prefill | `python/sglang/srt/models/unlimited_ocr_v2_support/document_prefetch.py` |
+| 2026-12-20 | [#59086](https://github.com/sgl-project/sglang/pull/59086) | merged | [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup | `python/sglang/srt/configs/unlimited_ocr.py`, `python/sglang/srt/models/unlimited_ocr.py`, `test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py` |
+| 2026-12-21 | [#57203](https://github.com/sgl-project/sglang/pull/57203) | merged | [Fix] unlimited_ocr: handle batched image requests with different crop counts | `test/manual/models/test_unlimited_ocr_mixed_crops.py`, `python/sglang/srt/models/unlimited_ocr_v2.py`, `python/sglang/srt/models/unlimited_ocr.py` |
+| 2026-12-22 | [#60049](https://github.com/sgl-project/sglang/pull/60049) | merged | [Refactor] scheduler: Scope provisional prefix matches to prefill admission | `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py`, `python/sglang/srt/managers/scheduler_components/prefill_admission.py`, `test/registered/unit/managers/test_scheduler_held_row_admission.py` |
+| 2026-12-24 | [#58572](https://github.com/sgl-project/sglang/pull/58572) | merged | [Feat] mm: Bound the /dev/shm bytes in-flight multimodal features hold | `python/sglang/srt/models/unlimited_ocr_v2_support/chat.py` |
+| 2026-12-24 | [#60271](https://github.com/sgl-project/sglang/pull/60271) | merged | [Refactor] env: Remove redundant runtime switches and unused private arguments | `test/registered/unit/models/unlimited_ocr_v2/test_document_split.py`, `python/sglang/srt/models/unlimited_ocr_v2_support/crop_transfer.py`, `python/sglang/srt/models/unlimited_ocr_v2_support/async_shm.py` |
+| 2026-12-25 | [#61346](https://github.com/sgl-project/sglang/pull/61346) | merged | [CI] test: Trim anti-pattern and niche-hardware CPU unit tests | `test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py` |
+| 2026-12-25 | [#58844](https://github.com/sgl-project/sglang/pull/58844) | merged | [Refactor] multimodal: Share vision and weight loading across DeepSeek-OCR and Unlimited-OCR | `python/sglang/srt/models/unlimited_ocr.py`, `python/sglang/srt/models/unlimited_ocr_v2.py`, `test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -2175,6 +2190,394 @@ diff -- python/sglang/srt/managers/scheduler_components/prefill_admission.py
   - runtime: `python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py` modified +4/-2; `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py` modified +1/-1; `python/sglang/srt/managers/scheduler_components/prefill_admission.py` renamed +5/-863
   - tests: `test/registered/unit/managers/test_scheduler_held_row_admission.py` modified +7/-4
 - 验证与风险: 选中的变更文件包含测试 `test/registered/unit/managers/test_scheduler_held_row_admission.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #57401 - [Fix] deps: Replace orjson with meteorjson to avoid its unpatched RCE
+
+- 链接: https://github.com/sgl-project/sglang/pull/57401
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/unlimited_ocr_v2_support/chat.py`, `test/registered/unit/models/unlimited_ocr_v2/test_document_split.py`；关联提交 `40bb7c23fda8`
+- 自动提取（不是人工审计）: GitHub files API，53 个文件，+268/-136，可读补丁 1382 行。
+
+- `python/sglang/srt/entrypoints/openai/serving_chat.py` modified +7/-7 (14 lines); hunks: -30,7 +30,7 @@ class ThinkingMode(str, Enum):; -44,7 +44,7 @@ class ThinkingMode(str, Enum):; symbols: ThinkingMode, normalize_tool_content, parse_tool_call_arguments
+- `python/sglang/srt/models/unlimited_ocr_v2_support/chat.py` modified +5/-4 (9 lines); hunks: -15,9 +15,9; -42,6 +42,7; symbols: _is_doc_split_context_error
+- `test/registered/unit/models/unlimited_ocr_v2/test_document_split.py` modified +1/-2 (3 lines); hunks: -6,8 +6,6; -22,6 +20,7
+
+```diff
+diff -- python/sglang/srt/entrypoints/openai/serving_chat.py
+@@ -30,7 +30,7 @@ class ThinkingMode(str, Enum):
+-import orjson
++import meteorjson
+@@ -44,7 +44,7 @@ class ThinkingMode(str, Enum):
+-from fastapi.responses import ORJSONResponse, Response, StreamingResponse
++from fastapi.responses import Response, StreamingResponse
+@@ -161,7 +161,7 @@ class ThinkingMode(str, Enum):
+diff -- python/sglang/srt/models/unlimited_ocr_v2_support/chat.py
+@@ -15,9 +15,9 @@
++import meteorjson
+-import orjson
+-from fastapi.responses import ORJSONResponse, StreamingResponse
++from fastapi.responses import StreamingResponse
+@@ -42,6 +42,7 @@
++from sglang.srt.utils.json_response import ORJSONResponse
+diff -- test/registered/unit/models/unlimited_ocr_v2/test_document_split.py
+@@ -6,8 +6,6 @@
+```
+
+### PR #54831 - [Doc] cookbook: Reorganize sidebar and add interactive model directory
+
+- 链接: https://github.com/sgl-project/sglang/pull/54831
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx`, `docs/cookbook/autoregressive/Baidu/Unlimited-OCR.mdx`；关联提交 `4629df29925d`
+- 自动提取（不是人工审计）: GitHub files API，128 个文件，+1671/-381，可读补丁 2898 行。
+
+- `docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx` modified +2/-0 (2 lines); hunks: -3,6 +3,8 @@ title: Unlimited-OCR-2
+- `docs/cookbook/autoregressive/Baidu/Unlimited-OCR.mdx` modified +2/-0 (2 lines); hunks: -2,6 +2,8
+
+```diff
+diff -- docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx
+@@ -3,6 +3,8 @@ title: Unlimited-OCR-2
++use_cases: [ocr]
++capabilities: [vlm, mllm, text-recognition, document-parsing]
+diff -- docs/cookbook/autoregressive/Baidu/Unlimited-OCR.mdx
+@@ -2,6 +2,8 @@
++use_cases: [ocr]
++capabilities: [vlm, mllm, text-recognition, document-parsing]
+```
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- 链接: https://github.com/sgl-project/sglang/pull/57938
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx`, `docs/cookbook/autoregressive/Baidu/Unlimited-OCR.mdx`；关联提交 `3babbdb3af84`
+- 自动提取（不是人工审计）: GitHub files API，198 个文件，+956/-577，可读补丁 3352 行。
+
+- `docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx` modified +3/-1 (4 lines); hunks: -4,9 +4,11 @@ description: "Deploy Baidu Unlimited-OCR-2 with SGLang for mult...
+- `docs/cookbook/autoregressive/Baidu/Unlimited-OCR.mdx` modified +3/-1 (4 lines); hunks: -3,9 +3,11 @@ title: Unlimited-OCR
+
+```diff
+diff -- docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx
+@@ -4,9 +4,11 @@ description: "Deploy Baidu Unlimited-OCR-2 with SGLang for multi-page and book-l
+-capabilities: [vlm, mllm, text-recognition, document-parsing]
++capabilities: [vlm, mllm, text-recognition, document-parsing, moe]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=vlm">VLM</a><a href="/cookbook/browse/by-m
+diff -- docs/cookbook/autoregressive/Baidu/Unlimited-OCR.mdx
+@@ -3,9 +3,11 @@ title: Unlimited-OCR
+-capabilities: [vlm, mllm, text-recognition, document-parsing]
++capabilities: [vlm, mllm, text-recognition, document-parsing, moe]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=vlm">VLM</a><a href="/cookbook/browse/by-m
+```
+
+### PR #57119 - [Feat] scheduler: Skip the unfinished chunked prefill for a pass while other requests are admitted
+
+- 链接: https://github.com/sgl-project/sglang/pull/57119
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py`, `python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py`；关联提交 `2f0861ab7f28`
+- 自动提取（不是人工审计）: GitHub files API，18 个文件，+362/-186，可读补丁 1217 行。
+
+- `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py` modified +1/-1 (2 lines); hunks: -12,7 +12,7 @@ def should_defer(self, req) -> bool:; symbols: should_defer, batch_is_full_after_rejection
+- `python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py` modified +1/-1 (2 lines); hunks: -1083,7 +1083,7 @@ def on_no_token(; symbols: on_no_token
+- `python/sglang/srt/managers/scheduler_components/prefill_admission.py` modified +112/-79 (191 lines); hunks: -49,6 +49,7; -273,7 +274,6 @@ def __init__(; symbols: __init__, _admitted_decode_tokens, _admit, rem_total_tokens
+- `test/registered/unit/managers/test_scheduler_held_row_admission.py` modified +6/-4 (10 lines); hunks: -72,19 +72,21 @@ class _Adder(PrefillAdder):; -109,7 +111,7 @@ def _scheduler(self, running, final_chunk, waiting, adder_cl...; symbols: _Adder, __init__, add_chunked_req, budget_state
+
+```diff
+diff -- python/sglang/srt/models/unlimited_ocr_v2_support/admission.py
+@@ -12,7 +12,7 @@ def should_defer(self, req) -> bool:
+-            nothing_running=self.running_batch.is_empty() and not self.can_run_list,
++            nothing_running=self.running_batch.is_empty() and not self.counted_reqs,
+diff -- python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py
+@@ -1083,7 +1083,7 @@ def on_no_token(
+-        if has_reuse and nothing_running and not adder.can_run_list:
++        if has_reuse and nothing_running and not adder.counted_reqs:
+diff -- python/sglang/srt/managers/scheduler_components/prefill_admission.py
+@@ -49,6 +49,7 @@
++    Tuple,
+@@ -273,7 +274,6 @@ def __init__(
+-        self.chunked_req_limit: Optional[int] = None
+@@ -290,22 +290,26 @@ def __init__(
+-        if self.rem_chunk_tokens is not None:
++        if self.has_chunk_budget:
+diff -- test/registered/unit/managers/test_scheduler_held_row_admission.py
+@@ -72,19 +72,21 @@ class _Adder(PrefillAdder):
+```
+
+### PR #59225 - [Doc] docs: Polish site-wide layout, accessibility, icons, and configs
+
+- 链接: https://github.com/sgl-project/sglang/pull/59225
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx`；关联提交 `5c9fe937312f`
+- 自动提取（不是人工审计）: GitHub files API，129 个文件，+2562/-1586，可读补丁 8848 行。
+
+- `docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx` modified +4/-4 (8 lines); hunks: -183,22 +183,22 @@ Pass `images_config.image_mode` per request; when it is om...
+
+```diff
+diff -- docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx
+@@ -183,22 +183,22 @@ Pass `images_config.image_mode` per request; when it is omitted SGLang uses `gun
+-      <td style={{padding: "9px 12px"}}><code>--uocr-doc-page-window</code></td>
++      <td style={{padding: "9px 12px"}}><code>{"--uocr-doc-page-window"}</code></td>
+-      <td style={{padding: "9px 12px"}}><code>--uocr-doc-page-window</code></td>
++      <td style={{padding: "9px 12px"}}><code>{"--uocr-doc-page-window"}</code></td>
+-      <td style={{padding: "9px 12px"}}><code>--uocr-doc-page-window</code></td>
++      <td style={{padding: "9px 12px"}}><code>{"--uocr-doc-page-window"}</code></td>
+```
+
+### PR #58324 - [Doc] docker: Point docs at the per-family lmsysorg Docker Hub repos
+
+- 链接: https://github.com/sgl-project/sglang/pull/58324
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx`, `docs/cookbook/autoregressive/Baidu/Unlimited-OCR.mdx`, `docs/src/snippets/configs/baidu/unlimited-ocr-2.jsx`, `docs/src/snippets/configs/baidu/unlimited-ocr.jsx`；关联提交 `7ee124b5277c`
+- 自动提取（不是人工审计）: GitHub files API，57 个文件，+158/-136，可读补丁 846 行。
+
+- `docs/src/snippets/configs/baidu/unlimited-ocr-2.jsx` modified +7/-7 (14 lines); hunks: -52,13 +52,13 @@ export const config = {
+- `docs/src/snippets/configs/baidu/unlimited-ocr.jsx` modified +1/-1 (2 lines); hunks: -43,7 +43,7 @@ export const config = {
+- `docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx` modified +1/-1 (2 lines); hunks: -37,7 +37,7 @@ Then run the **Python** output of the command panel below in t...
+- `docs/cookbook/autoregressive/Baidu/Unlimited-OCR.mdx` modified +1/-1 (2 lines); hunks: -37,7 +37,7 @@ Then run the **Python** output of the command panel below in t...
+- `python/sglang/srt/mem_cache/storage/flexkv/README.md` modified +3/-3 (6 lines); hunks: -16,7 +16,7 @@ exercised. Adjust paths / model / GPU as needed.; -32,7 +32,7 @@ docker run -d --name flexkv-sglang \
+
+```diff
+diff -- docs/src/snippets/configs/baidu/unlimited-ocr-2.jsx
+@@ -52,13 +52,13 @@ export const config = {
+-    l20: "lmsysorg/sglang:dev",
+-    h100: "lmsysorg/sglang:dev",
+-    h200: "lmsysorg/sglang:dev",
+-    b200: "lmsysorg/sglang:dev",
+-    b300: "lmsysorg/sglang:dev",
+-    gb200: "lmsysorg/sglang:dev",
+diff -- docs/src/snippets/configs/baidu/unlimited-ocr.jsx
+@@ -43,7 +43,7 @@ export const config = {
+-    h100: "lmsysorg/sglang:dev",
++    h100: "lmsysorg/sglang-nightly:dev",
+diff -- docs/cookbook/autoregressive/Baidu/Unlimited-OCR-2.mdx
+@@ -37,7 +37,7 @@ Then run the **Python** output of the command panel below in that environment.
+-docker pull lmsysorg/sglang:dev
++docker pull lmsysorg/sglang-nightly:dev
+diff -- docs/cookbook/autoregressive/Baidu/Unlimited-OCR.mdx
+@@ -37,7 +37,7 @@ Then run the **Python** output of the command panel below in that environment.
+```
+
+### PR #44129 - [Fix] mm: encode a multimodal item once per request in chunked prefill
+
+- 链接: https://github.com/sgl-project/sglang/pull/44129
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/unlimited_ocr_v2_support/document_prefetch.py`；关联提交 `dcabb66b5c61`
+- 自动提取（不是人工审计）: GitHub files API，9 个文件，+630/-62，可读补丁 1143 行。
+
+- `python/sglang/srt/models/unlimited_ocr_v2_support/document_prefetch.py` modified +7/-4 (11 lines); hunks: -13,7 +13,7; -89,7 +89,7 @@ class EarlyEmbeddings(PrefetchedEmbeddingFunc):; symbols: EarlyEmbeddings, __init__, prefetched, holds_for
+
+```diff
+diff -- python/sglang/srt/models/unlimited_ocr_v2_support/document_prefetch.py
+@@ -13,7 +13,7 @@
+-from typing import TYPE_CHECKING, Callable, Dict, List, Optional
++from typing import TYPE_CHECKING, Callable, Dict, List, Optional, Set
+@@ -89,7 +89,7 @@ class EarlyEmbeddings(PrefetchedEmbeddingFunc):
+-        self._owned: Dict[str, List[bytes]] = {}
++        self._owned: Dict[str, Set[bytes]] = {}
+@@ -107,6 +107,9 @@ def prefetched(
+```
+
+### PR #59086 - [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup
+
+- 链接: https://github.com/sgl-project/sglang/pull/59086
+- 状态/时间: merged / 2026-12-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/configs/unlimited_ocr.py`, `python/sglang/srt/models/unlimited_ocr.py`, `test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py`；关联提交 `38aa6c343b0e`
+- 自动提取（不是人工审计）: GitHub files API，331 个文件，+7634/-15000，可读补丁 36306 行。
+
+- `python/sglang/srt/configs/unlimited_ocr.py` modified +4/-38 (42 lines); hunks: -20,8 +20,9; -52,42 +53,7 @@ def dynamic_preprocess(; symbols: dynamic_preprocess
+- `python/sglang/srt/models/unlimited_ocr.py` modified +2/-26 (28 lines); hunks: -20,6 +20,7; -364,32 +365,7 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.T...; symbols: load_weights, post_load_weights
+- `test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py` modified +14/-21 (35 lines); hunks: -51,10 +51,9 @@ def _decode_inputs(width, seq_lens, dql, density, gen):; -75,6 +74,15 @@ def _decode_reference(idx_q, k_bar, bt, seq, allow, width, dq...; symbols: _decode_inputs, _decode_reference, _route_reference
+
+```diff
+diff -- python/sglang/srt/configs/unlimited_ocr.py
+@@ -20,8 +20,9 @@
+-    crop_image,
+-    find_closest_aspect_ratio,
++)
++from sglang.srt.configs.deepseek_ocr import dynamic_preprocess as _dynamic_preprocess
++from sglang.srt.configs.deepseek_ocr import (
+@@ -52,42 +53,7 @@ def dynamic_preprocess(
+diff -- python/sglang/srt/models/unlimited_ocr.py
+@@ -20,6 +20,7 @@
++    _process_ocr_amx_weights,
+@@ -364,32 +365,7 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.Tensor]]):
+-            from sglang.srt.layers.amx_utils import _amx_process_weight_after_loading
+-            layer_ids = int(self.config.num_hidden_layers)
+-            first_k_dense_replace_id = (
+-                self.config.first_k_dense_replace
+diff -- test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py
+@@ -51,10 +51,9 @@ def _decode_inputs(width, seq_lens, dql, density, gen):
+```
+
+### PR #57203 - [Fix] unlimited_ocr: handle batched image requests with different crop counts
+
+- 链接: https://github.com/sgl-project/sglang/pull/57203
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/unlimited_ocr.py`, `python/sglang/srt/models/unlimited_ocr_v2.py`, `test/manual/models/test_unlimited_ocr_mixed_crops.py`；关联提交 `7b8c4a1629ff`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+103/-11，可读补丁 129 行。
+
+- `test/manual/models/test_unlimited_ocr_mixed_crops.py` added +96/-0 (96 lines); hunks: -0,0 +1,96; symbols: _make_item, _make_model, encode, TestUnlimitedOCRMixedCrops
+- `python/sglang/srt/models/unlimited_ocr_v2.py` modified +0/-11 (11 lines); hunks: -398,17 +398,6 @@ def _encode_ocr1_features(self, images: torch.Tensor) -> to...; symbols: _encode_ocr1_features, _process_image_input
+- `python/sglang/srt/models/unlimited_ocr.py` modified +7/-0 (7 lines); hunks: -232,6 +232,13 @@ def _stack_crop_inputs(; symbols: _stack_crop_inputs, _process_image_input
+
+```diff
+diff -- test/manual/models/test_unlimited_ocr_mixed_crops.py
+@@ -0,0 +1,96 @@
++"""Regression test for the Unlimited-OCR mixed-crop batch crash.
++Two image requests with different numbers of local crops scheduled into the same
++prefill batch reached ``torch.stack`` in ``_stack_crop_inputs`` with tensors of
++different sizes ("stack expects each tensor to be equal size, but got
++[1, 20, 3, 640, 640] at entry 0 and [1, 12, 3, 640, 640] at entry 1"), which
++killed the scheduler. ``_process_image_input`` must encode such items
+diff -- python/sglang/srt/models/unlimited_ocr_v2.py
+@@ -398,17 +398,6 @@ def _encode_ocr1_features(self, images: torch.Tensor) -> torch.Tensor:
+-    def _process_image_input(self, mm_items: List[MultimodalDataItem]) -> torch.Tensor:
+-        """Batch matching crop geometries; encode mixed geometries separately."""
+-        if (
+-            len(mm_items) == 1
+-            or len({tuple(item.images_crop.shape) for item in mm_items}) == 1
+-        ):
+diff -- python/sglang/srt/models/unlimited_ocr.py
+@@ -232,6 +232,13 @@ def _stack_crop_inputs(
+```
+
+### PR #60049 - [Refactor] scheduler: Scope provisional prefix matches to prefill admission
+
+- 链接: https://github.com/sgl-project/sglang/pull/60049
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py`；关联提交 `bbe2dfa26391`
+- 自动提取（不是人工审计）: GitHub files API，27 个文件，+858/-443，可读补丁 2210 行。
+
+- `python/sglang/srt/models/unlimited_ocr_v2_support/admission.py` modified +2/-2 (4 lines); hunks: -15,8 +15,8 @@ def should_defer(self, req) -> bool:; symbols: should_defer, batch_is_full_after_rejection, batch_is_full_after_no_token
+- `python/sglang/srt/managers/scheduler_components/prefill_admission.py` modified +39/-15 (54 lines); hunks: -3,6 +3,8; -153,6 +155,29 @@ class AddReqResult(Enum):; symbols: AddReqResult, PrefillOutcome, __post_init__, _PrefillAdmission
+- `test/registered/unit/managers/test_scheduler_held_row_admission.py` modified +5/-4 (9 lines); hunks: -14,13 +14,15; -86,7 +88,7 @@ def budget_state(self):; symbols: budget_state, add_one_req, _BatchBuilt, _scheduler
+
+```diff
+diff -- python/sglang/srt/models/unlimited_ocr_v2_support/admission.py
+@@ -15,8 +15,8 @@ def should_defer(self, req) -> bool:
+-    def batch_is_full_after_rejection(self, req) -> bool:
+-        full = super().batch_is_full_after_rejection(req)
++    def batch_is_full_after_no_token(self, req) -> bool:
++        full = super().batch_is_full_after_no_token(req)
+diff -- python/sglang/srt/managers/scheduler_components/prefill_admission.py
+@@ -3,6 +3,8 @@
++import msgspec
+@@ -153,6 +155,29 @@ class AddReqResult(Enum):
++class PrefillOutcome(msgspec.Struct, frozen=True, kw_only=True):
++    """A request can be admitted even when its verdict stops the scan."""
++    admitted: bool
++    scan_verdict: AddReqResult
+diff -- test/registered/unit/managers/test_scheduler_held_row_admission.py
+@@ -14,13 +14,15 @@
++    PrefillOutcome,
++from sglang.srt.mem_cache.radix_cache import RadixCache
+```
+
+### PR #58572 - [Feat] mm: Bound the /dev/shm bytes in-flight multimodal features hold
+
+- 链接: https://github.com/sgl-project/sglang/pull/58572
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/unlimited_ocr_v2_support/chat.py`；关联提交 `bc93f205a0b3`
+- 自动提取（不是人工审计）: GitHub files API，15 个文件，+2517/-89，可读补丁 3115 行。
+
+- `python/sglang/srt/models/unlimited_ocr_v2_support/chat.py` modified +12/-1 (13 lines); hunks: -36,6 +36,7; -916,7 +917,11 @@ async def _handle_split_document(self, request, raw_request...; symbols: _handle_split_document
+
+```diff
+diff -- python/sglang/srt/models/unlimited_ocr_v2_support/chat.py
+@@ -36,6 +36,7 @@
++from sglang.srt.managers.tokenizer_manager import TokenizerManager
+@@ -916,7 +917,11 @@ async def _handle_split_document(self, request, raw_request, plan, *, doc_reuse_
++                expected_predecessor = None
++                    if isinstance(self._tokenizer_manager, TokenizerManager):
++                        self._tokenizer_manager.expect_predecessor_dispatch(sub_rid)
++                        expected_predecessor = sub_rid
+```
+
+### PR #60271 - [Refactor] env: Remove redundant runtime switches and unused private arguments
+
+- 链接: https://github.com/sgl-project/sglang/pull/60271
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/unlimited_ocr_v2_support/async_shm.py`, `python/sglang/srt/models/unlimited_ocr_v2_support/chat.py`, `python/sglang/srt/models/unlimited_ocr_v2_support/crop_transfer.py`, `python/sglang/srt/models/unlimited_ocr_v2_support/document_prefetch.py`, `test/registered/unit/models/test_unlimited_ocr_crop_transfer_cuda.py` 等 8 个文件；关联提交 `2bc4165345a5`
+- 自动提取（不是人工审计）: GitHub files API，321 个文件，+1749/-2781，可读补丁 11192 行。
+
+- `test/registered/unit/models/unlimited_ocr_v2/test_document_split.py` modified +30/-36 (66 lines); hunks: -458,26 +458,23 @@ async def generate_request(adapted, raw_request):; -513,24 +510,21 @@ async def handle_window(sub, raw_request):; symbols: generate_request, handle_window
+- `python/sglang/srt/models/unlimited_ocr_v2_support/crop_transfer.py` modified +10/-21 (31 lines); hunks: -23,13 +23,6; -67,14 +60,11 @@ class PinnedSlot(msgspec.Struct):; symbols: CropTransferConfig, CropSignature, PinnedSlot, _read_config
+- `python/sglang/srt/models/unlimited_ocr_v2_support/async_shm.py` modified +8/-10 (18 lines); hunks: -63,6 +63,7 @@ def __init__(; -71,14 +72,7 @@ def __init__(; symbols: __init__, create_async_shm_materializer
+- `test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py` modified +13/-1 (14 lines); hunks: -93,11 +93,23 @@ def test_split_pages_pickle_only_their_own_crops(self):; symbols: test_split_pages_pickle_only_their_own_crops, TestUnlimitedOCRCropTransfer, _transfer, test_zero_budget_skips_the_worker
+- `python/sglang/srt/models/unlimited_ocr_v2_support/chat.py` modified +2/-9 (11 lines); hunks: -35,7 +35,6; -885,9 +884,6 @@ async def _handle_split_document(self, request, raw_request,...; symbols: _handle_split_document, _split_document_stream
+- `test/registered/unit/models/test_unlimited_ocr_crop_transfer_mps.py` modified +2/-2 (4 lines); hunks: -20,7 +20,7 @@ class TestUocrCropTransferMps(CustomTestCase):; -40,7 +40,7 @@ def test_prefetch_stages_host_crops_beside_mps_work(self):; symbols: TestUocrCropTransferMps, test_prefetch_stages_host_crops_beside_mps_work, test_stack_without_prefetch_returns_usable_mps_tensor
+- `python/sglang/srt/models/unlimited_ocr_v2_support/document_prefetch.py` modified +0/-2 (2 lines); hunks: -226,8 +226,6 @@ def park(self, req: Req) -> bool:; symbols: park
+- `test/registered/unit/models/test_unlimited_ocr_crop_transfer_cuda.py` modified +1/-1 (2 lines); hunks: -18,7 +18,7; symbols: UnlimitedOcrCropTransferCudaTest, test_repeated_pinned_reuse_preserves_bytes
+
+```diff
+diff -- test/registered/unit/models/unlimited_ocr_v2/test_document_split.py
+@@ -458,26 +458,23 @@ async def generate_request(adapted, raw_request):
+-            with serving_chat_doc_split.envs.SGLANG_ENABLE_UOCR_DOC_PREFETCH.override(
+-                True
+-            ):
+-                stream = splitter._split_document_stream(
+-                    _document_request(2, stream=True),
+-                    None,
+diff -- python/sglang/srt/models/unlimited_ocr_v2_support/crop_transfer.py
+@@ -23,13 +23,6 @@
+-class CropTransferConfig(msgspec.Struct, frozen=True):
+-    """Store resolved crop-transfer switches and resource limits."""
+-    enabled: bool
+-    max_bytes: int
+@@ -67,14 +60,11 @@ class PinnedSlot(msgspec.Struct):
+-def _read_config() -> CropTransferConfig:
+diff -- python/sglang/srt/models/unlimited_ocr_v2_support/async_shm.py
+@@ -63,6 +63,7 @@ def __init__(
+```
+
+### PR #61346 - [CI] test: Trim anti-pattern and niche-hardware CPU unit tests
+
+- 链接: https://github.com/sgl-project/sglang/pull/61346
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py`；关联提交 `27f76d59c592`
+- 自动提取（不是人工审计）: GitHub files API，211 个文件，+319/-16945，可读补丁 20857 行。
+
+- `test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py` modified +0/-77 (77 lines); hunks: -1,13 +1,9; -18,79 +14,6; symbols: TestUnlimitedOCRSpatialMetadata, test_mixed_crop_pages_keep_their_own_tiles_and_ignore_padding, encode, TestUnlimitedOCRPageSlices
+
+```diff
+diff -- test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py
+@@ -1,13 +1,9 @@
+-import pickle
+-from sglang.srt.models.unlimited_ocr_v2 import (
+-    UnlimitedOCRV2ForCausalLM,
+-)
+@@ -18,79 +14,6 @@
+-class TestUnlimitedOCRSpatialMetadata(CustomTestCase):
+```
+
+### PR #58844 - [Refactor] multimodal: Share vision and weight loading across DeepSeek-OCR and Unlimited-OCR
+
+- 链接: https://github.com/sgl-project/sglang/pull/58844
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/unlimited_ocr.py`, `python/sglang/srt/models/unlimited_ocr_v2.py`, `test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py`；关联提交 `fea781baba50`
+- 自动提取（不是人工审计）: GitHub files API，4 个文件，+263/-549，可读补丁 968 行。
+
+- `python/sglang/srt/models/unlimited_ocr.py` modified +8/-262 (270 lines); hunks: -1,89 +1,27; -101,53 +39,6 @@ def is_prefill_aware_swa(self) -> bool:; symbols: UnlimitedOCRForCausalLM, __init__, _build_language_model, is_prefill_aware_swa
+- `python/sglang/srt/models/unlimited_ocr_v2.py` modified +10/-40 (50 lines); hunks: -31,7 +31,6; -504,14 +503,15 @@ def forward(; symbols: forward, load_weights, _rewrite_v2_names, _lm_prefix
+- `test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py` modified +49/-0 (49 lines); hunks: -3,7 +3,10; -14,6 +17,52; symbols: TestUnlimitedOCRSpatialMetadata, test_crop_limits_and_reading_order, TestUnlimitedOCRWeights, test_only_v1_fuses_qkv
+
+```diff
+diff -- python/sglang/srt/models/unlimited_ocr.py
+@@ -1,89 +1,27 @@
+-"""Standalone UNLIMITED-OCR model (SAM + CLIP vision encoders, Deepseek backbone)."""
++"""Unlimited-OCR with SAM + CLIP vision encoders and prefill-aware SWA."""
+-import logging
+-from array import array
+-from typing import Iterable, List, Optional, Set, Tuple, TypeAlias, Union
++from typing import List, Optional, Tuple
+diff -- python/sglang/srt/models/unlimited_ocr_v2.py
+@@ -31,7 +31,6 @@
+-from sglang.srt.model_loader.weight_utils import default_weight_loader
+@@ -504,14 +503,15 @@ def forward(
++    # DASH attention keeps separate Q/K/V; only the MLP is fused.
++    _stacked_params_mapping = (
++        (".gate_up_proj", ".gate_proj", 0),
++        (".gate_up_proj", ".up_proj", 1),
+diff -- test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py
+@@ -3,7 +3,10 @@
+```
 
 ## 补漏结论
 

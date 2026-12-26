@@ -4,10 +4,15 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Meta/MuseGlimmer.mdx` | [#34271](https://github.com/sgl-project/sglang/pull/34271), [#34278](https://github.com/sgl-project/sglang/pull/34278), [#34281](https://github.com/sgl-project/sglang/pull/34281), [#35920](https://github.com/sgl-project/sglang/pull/35920), [#44527](https://github.com/sgl-project/sglang/pull/44527), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
+| `docs/cookbook/autoregressive/Meta/MuseGlimmer.mdx` | [#34271](https://github.com/sgl-project/sglang/pull/34271), [#34278](https://github.com/sgl-project/sglang/pull/34278), [#34281](https://github.com/sgl-project/sglang/pull/34281), [#35920](https://github.com/sgl-project/sglang/pull/35920), [#44527](https://github.com/sgl-project/sglang/pull/44527), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#54831](https://github.com/sgl-project/sglang/pull/54831), [#57938](https://github.com/sgl-project/sglang/pull/57938) |
+| `docs/cookbook/autoregressive/Meta/MuseGlimmer1.5.mdx` | [#59497](https://github.com/sgl-project/sglang/pull/59497) |
+| `docs/src/snippets/configs/meta-models/muse-glimmer-1.5-benchmarks.jsx` | [#59497](https://github.com/sgl-project/sglang/pull/59497) |
+| `docs/src/snippets/configs/meta-models/muse-glimmer-1.5.jsx` | [#59497](https://github.com/sgl-project/sglang/pull/59497) |
 | `docs/src/snippets/configs/meta-models/muse-glimmer-benchmarks.jsx` | [#34271](https://github.com/sgl-project/sglang/pull/34271), [#51951](https://github.com/sgl-project/sglang/pull/51951) |
 | `docs/src/snippets/configs/meta-models/muse-glimmer.jsx` | [#34271](https://github.com/sgl-project/sglang/pull/34271), [#34323](https://github.com/sgl-project/sglang/pull/34323), [#34626](https://github.com/sgl-project/sglang/pull/34626), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#50798](https://github.com/sgl-project/sglang/pull/50798), [#51951](https://github.com/sgl-project/sglang/pull/51951), [#54980](https://github.com/sgl-project/sglang/pull/54980), [#56375](https://github.com/sgl-project/sglang/pull/56375), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
 | `python/sglang/cli/_commands/RadixArk--Muse-Glimmer-NVFP4.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106), [#51951](https://github.com/sgl-project/sglang/pull/51951) |
+| `python/sglang/cli/_commands/meta-models--Muse-Glimmer-1.5-30B-NVFP4.json` | [#59497](https://github.com/sgl-project/sglang/pull/59497) |
+| `python/sglang/cli/_commands/meta-models--Muse-Glimmer-1.5-30B.json` | [#59497](https://github.com/sgl-project/sglang/pull/59497) |
 | `python/sglang/cli/_commands/meta-models--Muse-Glimmer-30B.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106), [#51951](https://github.com/sgl-project/sglang/pull/51951) |
 | `python/sglang/srt/arg_groups/model_overrides/muse_glimmer.py` | [#37087](https://github.com/sgl-project/sglang/pull/37087), [#40971](https://github.com/sgl-project/sglang/pull/40971) |
 | `python/sglang/srt/configs/muse_glimmer.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262), [#34524](https://github.com/sgl-project/sglang/pull/34524), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#44624](https://github.com/sgl-project/sglang/pull/44624) |
@@ -15,7 +20,7 @@
 | `python/sglang/srt/function_call/muse_glimmer_detector.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262), [#34781](https://github.com/sgl-project/sglang/pull/34781), [#44666](https://github.com/sgl-project/sglang/pull/44666) |
 | `python/sglang/srt/function_call/muse_glimmer_format.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262), [#51173](https://github.com/sgl-project/sglang/pull/51173) |
 | `python/sglang/srt/hardware_backend/mlx/models/muse_glimmer_mlx.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262), [#37210](https://github.com/sgl-project/sglang/pull/37210) |
-| `python/sglang/srt/models/muse_glimmer.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#37510](https://github.com/sgl-project/sglang/pull/37510), [#39538](https://github.com/sgl-project/sglang/pull/39538), [#40357](https://github.com/sgl-project/sglang/pull/40357), [#44624](https://github.com/sgl-project/sglang/pull/44624), [#44845](https://github.com/sgl-project/sglang/pull/44845), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#50855](https://github.com/sgl-project/sglang/pull/50855), [#55842](https://github.com/sgl-project/sglang/pull/55842), ... (13 total) |
+| `python/sglang/srt/models/muse_glimmer.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#37510](https://github.com/sgl-project/sglang/pull/37510), [#39538](https://github.com/sgl-project/sglang/pull/39538), [#40357](https://github.com/sgl-project/sglang/pull/40357), [#44624](https://github.com/sgl-project/sglang/pull/44624), [#44845](https://github.com/sgl-project/sglang/pull/44845), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#50855](https://github.com/sgl-project/sglang/pull/50855), [#55842](https://github.com/sgl-project/sglang/pull/55842), ... (15 total) |
 | `python/sglang/srt/multimodal/processors/muse_glimmer.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262), [#47731](https://github.com/sgl-project/sglang/pull/47731) |
 | `test/registered/spec/dflash/test_muse_glimmer_dflash_assistant_gsm8k.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262) |
 | `test/registered/unit/function_call/test_muse_glimmer_detector.py` | [#34262](https://github.com/sgl-project/sglang/pull/34262), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#53957](https://github.com/sgl-project/sglang/pull/53957) |
@@ -24,10 +29,10 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 42
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 47
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 42
+- Total PRs in this document: 47
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -77,6 +82,11 @@
 | 2026-12-10 | [#56375](https://github.com/sgl-project/sglang/pull/56375) | merged | [Doc] [CPU] cookbook: Add Intel Xeon CPU recipes for FireRed-Image-Edit and Hunyuan3D-2 | `docs/src/snippets/configs/meta-models/muse-glimmer.jsx` |
 | 2026-12-10 | [#51173](https://github.com/sgl-project/sglang/pull/51173) | merged | [Fix] parser: Muse structured output frames the constrained answer (Muse Glimmer, Muse Spark Open) | `python/sglang/srt/function_call/muse_glimmer_format.py` |
 | 2026-12-12 | [#57391](https://github.com/sgl-project/sglang/pull/57391) | merged | [Refactor] benchmark: Rename the three entries and remove `offline_throughput` | `docs/src/snippets/configs/meta-models/muse-glimmer.jsx`, `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py` |
+| 2026-12-13 | [#54831](https://github.com/sgl-project/sglang/pull/54831) | merged | [Doc] cookbook: Reorganize sidebar and add interactive model directory | `docs/cookbook/autoregressive/Meta/MuseGlimmer.mdx` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/Meta/MuseGlimmer.mdx` |
+| 2026-12-19 | [#59497](https://github.com/sgl-project/sglang/pull/59497) | merged | [Doc] cookbook: Add Muse Glimmer 1.5 cookbook | `docs/src/snippets/configs/meta-models/muse-glimmer-1.5.jsx`, `docs/src/snippets/configs/meta-models/muse-glimmer-1.5-benchmarks.jsx`, `docs/cookbook/autoregressive/Meta/MuseGlimmer1.5.mdx` |
+| 2026-12-20 | [#59086](https://github.com/sgl-project/sglang/pull/59086) | merged | [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup | `python/sglang/srt/models/muse_glimmer.py` |
+| 2026-12-21 | [#59333](https://github.com/sgl-project/sglang/pull/59333) | merged | [Perf] pd-decode: Skip unused vision tower and VLM cache reservation on pure PD decode | `python/sglang/srt/models/muse_glimmer.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1274,6 +1284,112 @@ diff -- python/sglang/benchmark/one_batch_server.py
   - docs: `docs/src/snippets/configs/meta-models/muse-glimmer.jsx` modified +1/-1
   - runtime: `python/sglang/srt/models/torch_native_llama.py` modified +2/-2; `python/sglang/srt/models/zaya.py` modified +1/-1; `python/sglang/benchmark/serving.py` modified +13/-2915; `python/sglang/benchmark/server_traffic.py` added +2923/-0; `python/sglang/benchmark/one_batch_server.py` modified +15/-1839; `python/sglang/benchmark/server_batch.py` added +1845/-0
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py`, `python/sglang/benchmark/serving.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #54831 - [Doc] cookbook: Reorganize sidebar and add interactive model directory
+
+- Link: https://github.com/sgl-project/sglang/pull/54831
+- Status/date: merged / 2026-12-13
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Meta/MuseGlimmer.mdx`; associated commits `4629df29925d`
+- Generated inventory (not a manual audit): GitHub files API, 128 files, +1671/-381, 2898 patch lines available.
+
+- `docs/cookbook/autoregressive/Meta/MuseGlimmer.mdx` modified +1/-0 (1 lines); hunks: -2,6 +2,7
+
+```diff
+diff -- docs/cookbook/autoregressive/Meta/MuseGlimmer.mdx
+@@ -2,6 +2,7 @@
++capabilities: [vlm, mllm, vqa]
+```
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- Link: https://github.com/sgl-project/sglang/pull/57938
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Meta/MuseGlimmer.mdx`; associated commits `3babbdb3af84`
+- Generated inventory (not a manual audit): GitHub files API, 198 files, +956/-577, 3352 patch lines available.
+
+- `docs/cookbook/autoregressive/Meta/MuseGlimmer.mdx` modified +3/-1 (4 lines); hunks: -2,9 +2,11
+
+```diff
+diff -- docs/cookbook/autoregressive/Meta/MuseGlimmer.mdx
+@@ -2,9 +2,11 @@
+-capabilities: [vlm, mllm, vqa]
++capabilities: [vlm, mllm, vqa, reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=vlm">VLM</a><a href="/cookbook/browse/by-m
+```
+
+### PR #59497 - [Doc] cookbook: Add Muse Glimmer 1.5 cookbook
+
+- Link: https://github.com/sgl-project/sglang/pull/59497
+- Status/date: merged / 2026-12-19
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Meta/MuseGlimmer1.5.mdx`, `docs/src/snippets/configs/meta-models/muse-glimmer-1.5-benchmarks.jsx`, `docs/src/snippets/configs/meta-models/muse-glimmer-1.5.jsx`, `python/sglang/cli/_commands/meta-models--Muse-Glimmer-1.5-30B-NVFP4.json`, `python/sglang/cli/_commands/meta-models--Muse-Glimmer-1.5-30B.json`; associated commits `17682c446e5f`
+- Generated inventory (not a manual audit): GitHub files API, 10 files, +678/-4, 736 patch lines available.
+
+- `docs/src/snippets/configs/meta-models/muse-glimmer-1.5.jsx` added +455/-0 (455 lines); hunks: -0,0 +1,455
+- `docs/src/snippets/configs/meta-models/muse-glimmer-1.5-benchmarks.jsx` added +21/-0 (21 lines); hunks: -0,0 +1,21
+- `docs/cookbook/autoregressive/Meta/MuseGlimmer1.5.mdx` added +184/-0 (184 lines); hunks: -0,0 +1,184
+- `python/sglang/cli/_commands/meta-models--Muse-Glimmer-1.5-30B-NVFP4.json` added +6/-0 (6 lines); hunks: -0,0 +1,6
+- `python/sglang/cli/_commands/meta-models--Muse-Glimmer-1.5-30B.json` added +6/-0 (6 lines); hunks: -0,0 +1,6
+
+```diff
+diff -- docs/src/snippets/configs/meta-models/muse-glimmer-1.5.jsx
+@@ -0,0 +1,455 @@
++// Muse Glimmer 1.5 — same architecture as Muse Glimmer 1.0 (MuseGlimmerForConditionalGeneration),
++// new weights. The recipes are specific to the 1.5 checkpoints:
++//   - DFlash-2 uses the matching BF16 or NVFP4 assistant. GGUF is Standard only.
++//   - NVFP4 is the vendor's ModelOpt repo, served with the vendor's flags
++//     (GETTING_STARTED.md in meta-models/Muse-Glimmer-1.5-30B);
++//   - no MLX artifact is published, so there is no Apple Silicon row.
+diff -- docs/src/snippets/configs/meta-models/muse-glimmer-1.5-benchmarks.jsx
+@@ -0,0 +1,21 @@
++export const benchmarks = [
++  { match: { hw: "rtx5090", variant: "default", quant: "gguf", strategy: "standard", nodes: "single" } },
++  { match: { hw: "rtx5090", variant: "default", quant: "nvfp4", strategy: "standard", nodes: "single" } },
++  { match: { hw: "rtx5090", variant: "default", quant: "nvfp4", strategy: "dflash", nodes: "single" } },
++  { match: { hw: "rtxpro6000", variant: "default", quant: "gguf", strategy: "standard", nodes: "single" } },
++  { match: { hw: "rtxpro6000", variant: "default", quant: "bf16", strategy: "standard", nodes: "single" } },
+diff -- docs/cookbook/autoregressive/Meta/MuseGlimmer1.5.mdx
+@@ -0,0 +1,184 @@
+```
+
+### PR #59086 - [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup
+
+- Link: https://github.com/sgl-project/sglang/pull/59086
+- Status/date: merged / 2026-12-20
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/muse_glimmer.py`; associated commits `38aa6c343b0e`
+- Generated inventory (not a manual audit): GitHub files API, 331 files, +7634/-15000, 36306 patch lines available.
+
+- `python/sglang/srt/models/muse_glimmer.py` modified +2/-9 (11 lines); hunks: -55,7 +55,7; -884,14 +884,7 @@ def set_dflash_layers_to_capture(self, layer_ids: List[int]):; symbols: set_dflash_layers_to_capture, load_weights
+
+```diff
+diff -- python/sglang/srt/models/muse_glimmer.py
+@@ -55,7 +55,7 @@
+-from sglang.srt.model_loader.auto_loader import WeightsMapper
++from sglang.srt.model_loader.auto_loader import STANDARD_STACKED_MAPPING, WeightsMapper
+@@ -884,14 +884,7 @@ def set_dflash_layers_to_capture(self, layer_ids: List[int]):
+-        stacked_params_mapping = [
+-            # (param_name, shard_name, shard_id)
+-            ("qkv_proj", "q_proj", "q"),
+```
+
+### PR #59333 - [Perf] pd-decode: Skip unused vision tower and VLM cache reservation on pure PD decode
+
+- Link: https://github.com/sgl-project/sglang/pull/59333
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/muse_glimmer.py`; associated commits `21a0050bd822`
+- Generated inventory (not a manual audit): GitHub files API, 43 files, +508/-212, 2014 patch lines available.
+
+- `python/sglang/srt/models/muse_glimmer.py` modified +14/-11 (25 lines); hunks: -52,6 +52,7; -61,7 +62,7; symbols: fused_sigmoid_mul, load_weights, MuseGlimmerForConditionalGeneration, __init__
+
+```diff
+diff -- python/sglang/srt/models/muse_glimmer.py
+@@ -52,6 +52,7 @@
++    require_vision_tower,
+@@ -61,7 +62,7 @@
+-from sglang.srt.runtime_context import get_parallel
++from sglang.srt.runtime_context import get_parallel, should_skip_vision_tower
+@@ -89,12 +90,12 @@ def fused_sigmoid_mul(x, gate, inplace=True):
+-_VISION_NAME_FRAGMENTS = (
+```
 
 ## Gap-Closure Notes
 

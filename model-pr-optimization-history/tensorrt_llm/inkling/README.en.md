@@ -4,9 +4,9 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/source/deployment-guide/deployment-guide-for-inkling-2-small-on-trtllm.md` | [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628) |
+| `docs/source/deployment-guide/deployment-guide-for-inkling-2-small-on-trtllm.md` | [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628), [#24052](https://github.com/NVIDIA/TensorRT-LLM/pull/24052) |
 | `tensorrt_llm/_torch/configs/inkling2.py` | [#22625](https://github.com/NVIDIA/TensorRT-LLM/pull/22625) |
-| `tensorrt_llm/_torch/modeling_v2/models/inkling2/README.md` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627), [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628) |
+| `tensorrt_llm/_torch/modeling_v2/models/inkling2/README.md` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627), [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628), [#24053](https://github.com/NVIDIA/TensorRT-LLM/pull/24053) |
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/__init__.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/config.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627), [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628) |
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/inkling_2_small_nvfp4__sm_103__tep4/__init__.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
@@ -14,7 +14,7 @@
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/inkling_2_small_nvfp4__sm_103__tep4/modeling.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627), [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628) |
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/inkling_2_small_nvfp4__sm_103__tep4/weights.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/kernels/__init__.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
-| `tensorrt_llm/_torch/modeling_v2/models/inkling2/kernels/mxfp8_moe.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
+| `tensorrt_llm/_torch/modeling_v2/models/inkling2/kernels/mxfp8_moe.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627), [#24053](https://github.com/NVIDIA/TensorRT-LLM/pull/24053) |
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/kernels/paged_attention.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/kernels/short_conv.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/ops/__init__.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
@@ -24,14 +24,16 @@
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/ops/conv/__init__.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/ops/conv/inkling2_short_conv.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/ops/moe/__init__.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
-| `tensorrt_llm/_torch/modeling_v2/models/inkling2/ops/moe/inkling2_mxfp8_experts.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
+| `tensorrt_llm/_torch/modeling_v2/models/inkling2/ops/moe/inkling2_mxfp8_experts.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627), [#24053](https://github.com/NVIDIA/TensorRT-LLM/pull/24053) |
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/ops/moe/inkling2_nvfp4_experts.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/ops/moe/inkling2_router.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/ops/residual/__init__.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/ops/residual/inkling2_residual_mix.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
 | `tensorrt_llm/_torch/modeling_v2/models/inkling2/routing.py` | [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628) |
-| `tensorrt_llm/llmapi/reasoning/inkling.py` | [#22626](https://github.com/NVIDIA/TensorRT-LLM/pull/22626), [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628) |
-| `tensorrt_llm/serve/tool_parser/inkling_tool_parser.py` | [#22626](https://github.com/NVIDIA/TensorRT-LLM/pull/22626), [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628) |
+| `tensorrt_llm/llmapi/reasoning/inkling.py` | [#22626](https://github.com/NVIDIA/TensorRT-LLM/pull/22626), [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628), [#23934](https://github.com/NVIDIA/TensorRT-LLM/pull/23934), [#24052](https://github.com/NVIDIA/TensorRT-LLM/pull/24052) |
+| `tensorrt_llm/serve/extensions/inkling2.py` | [#24052](https://github.com/NVIDIA/TensorRT-LLM/pull/24052) |
+| `tensorrt_llm/serve/parsers/tool/inkling_tool_parser.py` | [#23934](https://github.com/NVIDIA/TensorRT-LLM/pull/23934) |
+| `tensorrt_llm/serve/tool_parser/inkling_tool_parser.py` | [#22626](https://github.com/NVIDIA/TensorRT-LLM/pull/22626), [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628), [#23934](https://github.com/NVIDIA/TensorRT-LLM/pull/23934) |
 | `tests/integration/defs/accuracy/modeling_v2/inkling2/__init__.py` | [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628) |
 | `tests/integration/defs/accuracy/modeling_v2/inkling2/inkling_2_small_nvfp4__sm_103__tep4/__init__.py` | [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628) |
 | `tests/integration/defs/accuracy/modeling_v2/inkling2/inkling_2_small_nvfp4__sm_103__tep4/test_accuracy.py` | [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628) |
@@ -41,18 +43,19 @@
 | `tests/unittest/_torch/modeling_v2/models/inkling2/ops/attention/test_modeling_v2_inkling2_attention_prologue.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
 | `tests/unittest/_torch/modeling_v2/models/inkling2/ops/attention/test_modeling_v2_inkling2_paged_attention.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
 | `tests/unittest/_torch/modeling_v2/models/inkling2/ops/conv/test_modeling_v2_inkling2_short_conv.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627), [#22656](https://github.com/NVIDIA/TensorRT-LLM/pull/22656) |
-| `tests/unittest/_torch/modeling_v2/models/inkling2/ops/moe/test_modeling_v2_inkling2_moe.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
+| `tests/unittest/_torch/modeling_v2/models/inkling2/ops/moe/test_modeling_v2_inkling2_moe.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627), [#24053](https://github.com/NVIDIA/TensorRT-LLM/pull/24053) |
 | `tests/unittest/_torch/modeling_v2/models/inkling2/ops/residual/test_modeling_v2_inkling2_residual_mix.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
 | `tests/unittest/_torch/modeling_v2/models/inkling2/test_config.py` | [#22627](https://github.com/NVIDIA/TensorRT-LLM/pull/22627) |
 | `tests/unittest/_torch/modeling_v2/models/inkling2/test_routing.py` | [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628) |
-| `tests/unittest/serve/tool_parser/test_inkling_tool_parser.py` | [#22626](https://github.com/NVIDIA/TensorRT-LLM/pull/22626), [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628) |
+| `tests/unittest/serve/extensions/test_inkling2.py` | [#21551](https://github.com/NVIDIA/TensorRT-LLM/pull/21551), [#24052](https://github.com/NVIDIA/TensorRT-LLM/pull/24052) |
+| `tests/unittest/serve/tool_parser/test_inkling_tool_parser.py` | [#22626](https://github.com/NVIDIA/TensorRT-LLM/pull/22626), [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628), [#23934](https://github.com/NVIDIA/TensorRT-LLM/pull/23934) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
-- Git-traced PRs: 5
+- Git timeline checked through [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f) on 2026-12-26
+- Git-traced PRs: 9
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 5
+- Total PRs in this document: 9
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -65,6 +68,10 @@
 | 2026-12-02 | [#22625](https://github.com/NVIDIA/TensorRT-LLM/pull/22625) | merged | [None][feat] Load Inkling 2 checkpoints for Modeling V2 targets | `tensorrt_llm/_torch/configs/inkling2.py` |
 | 2026-12-07 | [#22626](https://github.com/NVIDIA/TensorRT-LLM/pull/22626) | merged | [None][feat] Add Inkling reasoning and tool parsers and a config EOS fallback | `tests/unittest/serve/tool_parser/test_inkling_tool_parser.py`, `tensorrt_llm/llmapi/reasoning/inkling.py`, `tensorrt_llm/serve/tool_parser/inkling_tool_parser.py` |
 | 2026-12-11 | [#22628](https://github.com/NVIDIA/TensorRT-LLM/pull/22628) | merged | [TRTLLM-18080][feat] Serve Inkling-2-Small through the LLM API and trtllm-serve with a GSM8K gate | `tests/unittest/_torch/modeling_v2/models/inkling2/test_routing.py`, `tensorrt_llm/_torch/modeling_v2/models/inkling2/routing.py`, `tests/unittest/serve/tool_parser/test_inkling_tool_parser.py` |
+| 2026-12-18 | [#24053](https://github.com/NVIDIA/TensorRT-LLM/pull/24053) | merged | [TRTLLM-18089][perf] Inkling 2: MXFP8 experts on block-scaled MMAs | `tensorrt_llm/_torch/modeling_v2/models/inkling2/kernels/mxfp8_moe.py`, `tensorrt_llm/_torch/modeling_v2/models/inkling2/ops/moe/inkling2_mxfp8_experts.py`, `tensorrt_llm/_torch/modeling_v2/models/inkling2/README.md` |
+| 2026-12-19 | [#23934](https://github.com/NVIDIA/TensorRT-LLM/pull/23934) | merged | [TRTLLM-17266][refactor] Register tool and reasoning parsers with shared NameRegistry and add DeepSeek-V3.1 / MiniMax-M2 auto coverage | `tensorrt_llm/serve/tool_parser/inkling_tool_parser.py`, `tensorrt_llm/serve/parsers/tool/inkling_tool_parser.py`, `tensorrt_llm/llmapi/reasoning/inkling.py` |
+| 2026-12-19 | [#24052](https://github.com/NVIDIA/TensorRT-LLM/pull/24052) | merged | [TRTLLM-18813][feat] Inkling 2: honor the request-level reasoning_effort | `tensorrt_llm/llmapi/reasoning/inkling.py`, `tests/unittest/serve/extensions/test_inkling2.py`, `tensorrt_llm/serve/extensions/inkling2.py` |
+| 2026-12-23 | [#21551](https://github.com/NVIDIA/TensorRT-LLM/pull/21551) | merged | [TRTLLM-17263][refactor] Typed chat core, converged Anthropic serving, shared app assembly, and per-dialect error renderers | `tests/unittest/serve/extensions/test_inkling2.py`, `tensorrt_llm/serve/openai_server.py`, `tensorrt_llm/serve/openai_disagg_server.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -223,6 +230,142 @@ diff -- tests/unittest/serve/tool_parser/test_inkling_tool_parser.py
   - tests: `tests/unittest/_torch/modeling_v2/models/inkling2/test_routing.py` added +347/-0; `tests/unittest/serve/tool_parser/test_inkling_tool_parser.py` modified +62/-2
   - runtime: `tensorrt_llm/_torch/modeling_v2/models/inkling2/routing.py` added +197/-0; `tensorrt_llm/llmapi/reasoning/inkling.py` modified +23/-11; `tensorrt_llm/_torch/modeling_v2/models/inkling2/README.md` modified +27/-3; `tensorrt_llm/serve/tool_parser/inkling_tool_parser.py` modified +6/-4; `tensorrt_llm/_torch/modeling_v2/models/inkling2/inkling_2_small_nvfp4__sm_103__tep4/modeling.py` modified +1/-5; `tensorrt_llm/_torch/modeling_v2/models/inkling2/config.py` modified +5/-0
 - Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling_v2/models/inkling2/test_routing.py`, `tests/unittest/serve/tool_parser/test_inkling_tool_parser.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #24053 - [TRTLLM-18089][perf] Inkling 2: MXFP8 experts on block-scaled MMAs
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/24053
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/inkling2/README.md`, `tensorrt_llm/_torch/modeling_v2/models/inkling2/kernels/mxfp8_moe.py`, `tensorrt_llm/_torch/modeling_v2/models/inkling2/ops/moe/inkling2_mxfp8_experts.py`, `tests/unittest/_torch/modeling_v2/models/inkling2/ops/moe/test_modeling_v2_inkling2_moe.py`; associated commits `bbd787ac5880`
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +101/-69, 351 patch lines available.
+
+- `tensorrt_llm/_torch/modeling_v2/models/inkling2/kernels/mxfp8_moe.py` modified +84/-60 (144 lines); hunks: -7,13 +7,14; -79,14 +80,6 @@ def align_routes(; symbols: align_routes, _dequant_tile, _round_e4m3, _gemm1_kernel
+- `tensorrt_llm/_torch/modeling_v2/models/inkling2/ops/moe/inkling2_mxfp8_experts.py` modified +13/-5 (18 lines); hunks: -15,16 +15,22; -104,9 +110,11 @@ def __call__(; symbols: __call__
+- `tensorrt_llm/_torch/modeling_v2/models/inkling2/README.md` modified +2/-2 (4 lines); hunks: -71,5 +71,5 @@ if __name__ == "__main__":
+- `tests/unittest/_torch/modeling_v2/models/inkling2/ops/moe/test_modeling_v2_inkling2_moe.py` modified +2/-2 (4 lines); hunks: -300,8 +300,8 @@ def test_mxfp8_certified_cells(cell, certifying) -> None: #...; symbols: test_mxfp8_certified_cells
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/inkling2/kernels/mxfp8_moe.py
+@@ -7,13 +7,14 @@
+-  up rows `2j + 1` of `w13`), with the E4M3 weights and their UE8M0 scales expanded to bf16 in the
+-  kernel (exactly: an E4M3 value times a power of two is a bf16 value), fp32 accumulation, then
+-  SiTU and the MXFP8 rounding of the result per 32 columns; writes `h^` `[routes, I]` bf16.
+-* `gemm2`: per block and 128 hidden columns, `h^ @ down^T` in fp32, times the route's weight,
+-  added atomically into the fp32 output row of its token.
++  up rows `2j + 1` of `w13`) as block-scaled MMAs of the E4M3 values and their UE8M0 scales
+diff -- tensorrt_llm/_torch/modeling_v2/models/inkling2/ops/moe/inkling2_mxfp8_experts.py
+@@ -15,16 +15,22 @@
+-(`kernels/mxfp8_moe.py`): the kernels expand the E4M3 weights to bf16 in registers, which is
+-exact, and accumulate in fp32, so only the summation order differs from an MXFP8 MMA. Experts'
+-outputs meet in fp32 atomic adds. Nothing synchronizes with the host.
++(`kernels/mxfp8_moe.py`), as block-scaled MXFP8 MMAs with fp32 accumulation. Experts' outputs
++meet in fp32 atomic adds. Nothing synchronizes with the host.
++The op quantizes `x` with the catalog's MXFP8 kernel (`Mxfp8Quantize`, linear scale layout), which
+diff -- tensorrt_llm/_torch/modeling_v2/models/inkling2/README.md
+@@ -71,5 +71,5 @@ if __name__ == "__main__":
+```
+
+### PR #23934 - [TRTLLM-17266][refactor] Register tool and reasoning parsers with shared NameRegistry and add DeepSeek-V3.1 / MiniMax-M2 auto coverage
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23934
+- Status/date: merged / 2026-12-19
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/llmapi/reasoning/inkling.py`, `tensorrt_llm/serve/parsers/tool/inkling_tool_parser.py`, `tensorrt_llm/serve/tool_parser/inkling_tool_parser.py`, `tests/unittest/serve/tool_parser/test_inkling_tool_parser.py`; associated commits `7f4a8c18431e`
+- Generated inventory (not a manual audit): GitHub files API, 137 files, +12170/-8599, 22610 patch lines available.
+
+- `tensorrt_llm/serve/tool_parser/inkling_tool_parser.py` modified +10/-310 (320 lines); hunks: -1,316 +1,16; symbols: _reject_constant, InklingToolParser, __init__, has_tool_call
+- `tensorrt_llm/serve/parsers/tool/inkling_tool_parser.py` added +318/-0 (318 lines); hunks: -0,0 +1,318; symbols: _reject_constant, InklingToolParser, __init__, has_tool_call
+- `tensorrt_llm/llmapi/reasoning/inkling.py` modified +5/-7 (12 lines); hunks: -27,7 +27,7; -37,11 +37,9; symbols: _is_json, InklingReasoningParser
+- `tests/unittest/serve/tool_parser/test_inkling_tool_parser.py` modified +3/-3 (6 lines); hunks: -31,6 +31,7; -42,10 +43,9
+
+```diff
+diff -- tensorrt_llm/serve/tool_parser/inkling_tool_parser.py
+@@ -1,316 +1,16 @@
+-# Adapted from https://github.com/sgl-project/sglang/blob/e2cf21b9e5615e1b485dcbb8f4cd6a56889010ae/python/sglang/srt/function_call/inkling_detector.py
+-#
+-# Licensed under the Apache License, Version 2.0 (the "License");
+-# you may not use this file except in compliance with the License.
+-# You may obtain a copy of the License at
+-#
+diff -- tensorrt_llm/serve/parsers/tool/inkling_tool_parser.py
+@@ -0,0 +1,318 @@
++# Adapted from https://github.com/sgl-project/sglang/blob/e2cf21b9e5615e1b485dcbb8f4cd6a56889010ae/python/sglang/srt/function_call/inkling_detector.py
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
+diff -- tensorrt_llm/llmapi/reasoning/inkling.py
+@@ -27,7 +27,7 @@
+```
+
+### PR #24052 - [TRTLLM-18813][feat] Inkling 2: honor the request-level reasoning_effort
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/24052
+- Status/date: merged / 2026-12-19
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/source/deployment-guide/deployment-guide-for-inkling-2-small-on-trtllm.md`, `tensorrt_llm/llmapi/reasoning/inkling.py`, `tensorrt_llm/serve/extensions/inkling2.py`, `tests/unittest/serve/extensions/test_inkling2.py`; associated commits `35574414044c`
+- Generated inventory (not a manual audit): GitHub files API, 6 files, +385/-8, 441 patch lines available.
+
+- `tensorrt_llm/llmapi/reasoning/inkling.py` modified +3/-3 (6 lines); hunks: -354,9 +354,9 @@ class InklingReasoningParser(BaseReasoningParser):; symbols: InklingReasoningParser
+- `tests/unittest/serve/extensions/test_inkling2.py` added +286/-0 (286 lines); hunks: -0,0 +1,286; symbols: make_request, apply, test_registered_for_the_inkling2_model_type, TestChatCompletionsEffort
+- `tensorrt_llm/serve/extensions/inkling2.py` added +88/-0 (88 lines); hunks: -0,0 +1,88; symbols: normalize_inkling2_effort, Inkling2ServingExtension, normalize_reasoning_effort, apply_chat_extensions
+- `docs/source/deployment-guide/deployment-guide-for-inkling-2-small-on-trtllm.md` modified +4/-5 (9 lines); hunks: -210,20 +210,20 @@ With `"stream": true`, the reasoning arrives first, in `de...; -305,7 +305,6 @@ The InferenceX protocol sends each problem through the chat...
+
+```diff
+diff -- tensorrt_llm/llmapi/reasoning/inkling.py
+@@ -354,9 +354,9 @@ class InklingReasoningParser(BaseReasoningParser):
+-    budget is rejected on every route; Anthropic clients send thinking "adaptive" or set the effort
+-    through `output_config`, and "disabled" changes nothing, since the chat template reads only the
+-    reasoning effort. Structured output (a `response_format` other than a structural tag, a
++    budget is rejected on every route. Anthropic clients send thinking "adaptive" or "disabled", or
++    set the effort through `output_config`. The `inkling2` serving extension maps "disabled" to
++    effort none. Structured output (a `response_format` other than a structural tag, a
+diff -- tests/unittest/serve/extensions/test_inkling2.py
+@@ -0,0 +1,286 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
++# you may not use this file except in compliance with the License.
++# You may obtain a copy of the License at
+diff -- tensorrt_llm/serve/extensions/inkling2.py
+@@ -0,0 +1,88 @@
+```
+
+### PR #21551 - [TRTLLM-17263][refactor] Typed chat core, converged Anthropic serving, shared app assembly, and per-dialect error renderers
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/21551
+- Status/date: merged / 2026-12-23
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/unittest/serve/extensions/test_inkling2.py`; associated commits `97fb30137a51`
+- Generated inventory (not a manual audit): GitHub files API, 66 files, +6788/-1247, 9437 patch lines available.
+
+- `tests/unittest/serve/extensions/test_inkling2.py` modified +2/-2 (4 lines); hunks: -25,8 +25,8
+- `tensorrt_llm/serve/openai_server.py` modified +235/-544 (779 lines); hunks: -6,6 +6,7; -24,12 +25,12; symbols: resolve_spec_decode_num_spec_tokens, _AggregatedChatBackend, __init__, create_chat_completion
+- `tensorrt_llm/serve/openai_disagg_server.py` modified +256/-139 (395 lines); hunks: -15,14 +15,16; -41,16 +43,14; symbols: _upstream_error_message, _envelope_message, _wrap_accepts_hold_headers, _close_streaming_response
+- `tensorrt_llm/serve/api/anthropic/serving.py` added +357/-0 (357 lines); hunks: -0,0 +1,357; symbols: here, _error_type, AnthropicMessagesServing, serves
+- `tensorrt_llm/serve/_base/errors.py` added +348/-0 (348 lines); hunks: -0,0 +1,348; symbols: error_body, ServingError, __init__, serving_error
+- `tensorrt_llm/serve/exception_handling/register.py` added +284/-0 (284 lines); hunks: -0,0 +1,284; symbols: route_dialect, mark, dialect_of, ErrorRenderers
+- `tensorrt_llm/serve/_base/request_context.py` added +156/-0 (156 lines); hunks: -0,0 +1,156; symbols: RequestContext, __init__, from_http, internal
+- `tensorrt_llm/serve/_base/app_builder.py` added +153/-0 (153 lines); hunks: -0,0 +1,153; symbols: build_http_app, and, for, serve_uvicorn
+
+```diff
+diff -- tests/unittest/serve/extensions/test_inkling2.py
+@@ -25,8 +25,8 @@
+-from tensorrt_llm.serve.anthropic_adapter import convert_anthropic_request
+-from tensorrt_llm.serve.anthropic_protocol import AnthropicMessagesRequest
++from tensorrt_llm.serve.api.anthropic.adapter import convert_anthropic_request
++from tensorrt_llm.serve.api.anthropic.protocol import AnthropicMessagesRequest
+diff -- tensorrt_llm/serve/openai_server.py
+@@ -6,6 +6,7 @@
++import dataclasses
+@@ -24,12 +25,12 @@
+-from typing import (Annotated, Any, AsyncGenerator, AsyncIterator, Callable,
+-                    Dict, List, Optional, Tuple, TypeVar, Union)
++from typing import (Annotated, Any, AsyncIterator, Callable, Dict, List,
++                    Optional, TypeVar, Union)
+diff -- tensorrt_llm/serve/openai_disagg_server.py
+@@ -15,14 +15,16 @@
++import functools
++import inspect
+```
 
 ## Gap-Closure Notes
 

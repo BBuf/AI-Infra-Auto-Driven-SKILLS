@@ -7,7 +7,7 @@
 | `docs/cookbook/autoregressive/NVIDIA/Nemotron3-Nano-Omni.mdx` | [#50815](https://github.com/sgl-project/sglang/pull/50815) |
 | `docs/cookbook/omni/FishAudio/S2-Pro.mdx` | 未匹配到收录的 PR |
 | `docs/cookbook/omni/intro.mdx` | 未匹配到收录的 PR |
-| `docs/src/snippets/autoregressive/nemotron3-nano-omni-deployment.jsx` | [#50815](https://github.com/sgl-project/sglang/pull/50815) |
+| `docs/src/snippets/configs/nvidia/nemotron3-nano-omni.jsx` | 未匹配到收录的 PR |
 | `examples/chat_template/qwen3_vl_reranker.jinja` | 未匹配到收录的 PR |
 | `examples/runtime/qwen3_vl_reranker.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/arg_groups/model_overrides/qwen3_vl.py` | [#36411](https://github.com/sgl-project/sglang/pull/36411) |
@@ -25,13 +25,13 @@
 | `python/sglang/srt/models/glmasr.py` | [#15570](https://github.com/sgl-project/sglang/pull/15570), [#15772](https://github.com/sgl-project/sglang/pull/15772), [#32611](https://github.com/sgl-project/sglang/pull/32611) |
 | `python/sglang/srt/models/lfm3_omni.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
 | `python/sglang/srt/models/muse_spark_omni.py` | 未匹配到收录的 PR |
-| `python/sglang/srt/models/qwen2_5_vl.py` | [#5003](https://github.com/sgl-project/sglang/pull/5003), [#5349](https://github.com/sgl-project/sglang/pull/5349), [#6136](https://github.com/sgl-project/sglang/pull/6136), [#8801](https://github.com/sgl-project/sglang/pull/8801), [#13055](https://github.com/sgl-project/sglang/pull/13055), [#13075](https://github.com/sgl-project/sglang/pull/13075), [#13126](https://github.com/sgl-project/sglang/pull/13126), [#13904](https://github.com/sgl-project/sglang/pull/13904), [#14292](https://github.com/sgl-project/sglang/pull/14292), [#15138](https://github.com/sgl-project/sglang/pull/15138), [#15320](https://github.com/sgl-project/sglang/pull/15320), [#37043](https://github.com/sgl-project/sglang/pull/37043), ... (14 total) |
+| `python/sglang/srt/models/qwen2_5_vl.py` | [#5003](https://github.com/sgl-project/sglang/pull/5003), [#5349](https://github.com/sgl-project/sglang/pull/5349), [#6136](https://github.com/sgl-project/sglang/pull/6136), [#8801](https://github.com/sgl-project/sglang/pull/8801), [#13055](https://github.com/sgl-project/sglang/pull/13055), [#13075](https://github.com/sgl-project/sglang/pull/13075), [#13126](https://github.com/sgl-project/sglang/pull/13126), [#13904](https://github.com/sgl-project/sglang/pull/13904), [#14292](https://github.com/sgl-project/sglang/pull/14292), [#15138](https://github.com/sgl-project/sglang/pull/15138), [#15320](https://github.com/sgl-project/sglang/pull/15320), [#37043](https://github.com/sgl-project/sglang/pull/37043), ... (15 total) |
 | `python/sglang/srt/models/qwen2_audio.py` | 未匹配到收录的 PR |
-| `python/sglang/srt/models/qwen2_vl.py` | [#2055](https://github.com/sgl-project/sglang/pull/2055), [#5003](https://github.com/sgl-project/sglang/pull/5003), [#5349](https://github.com/sgl-project/sglang/pull/5349), [#5783](https://github.com/sgl-project/sglang/pull/5783), [#6136](https://github.com/sgl-project/sglang/pull/6136), [#13055](https://github.com/sgl-project/sglang/pull/13055), [#13736](https://github.com/sgl-project/sglang/pull/13736) |
+| `python/sglang/srt/models/qwen2_vl.py` | [#2055](https://github.com/sgl-project/sglang/pull/2055), [#5003](https://github.com/sgl-project/sglang/pull/5003), [#5349](https://github.com/sgl-project/sglang/pull/5349), [#5783](https://github.com/sgl-project/sglang/pull/5783), [#6136](https://github.com/sgl-project/sglang/pull/6136), [#13055](https://github.com/sgl-project/sglang/pull/13055), [#13736](https://github.com/sgl-project/sglang/pull/13736), [#61137](https://github.com/sgl-project/sglang/pull/61137) |
 | `python/sglang/srt/models/qwen3_asr.py` | [#22073](https://github.com/sgl-project/sglang/pull/22073) |
-| `python/sglang/srt/models/qwen3_omni_moe.py` | [#10911](https://github.com/sgl-project/sglang/pull/10911), [#11791](https://github.com/sgl-project/sglang/pull/11791), [#12333](https://github.com/sgl-project/sglang/pull/12333), [#12662](https://github.com/sgl-project/sglang/pull/12662), [#18185](https://github.com/sgl-project/sglang/pull/18185), [#46413](https://github.com/sgl-project/sglang/pull/46413) |
-| `python/sglang/srt/models/qwen3_vl.py` | [#10323](https://github.com/sgl-project/sglang/pull/10323), [#10911](https://github.com/sgl-project/sglang/pull/10911), [#11458](https://github.com/sgl-project/sglang/pull/11458), [#11481](https://github.com/sgl-project/sglang/pull/11481), [#12333](https://github.com/sgl-project/sglang/pull/12333), [#12662](https://github.com/sgl-project/sglang/pull/12662), [#13724](https://github.com/sgl-project/sglang/pull/13724), [#13736](https://github.com/sgl-project/sglang/pull/13736), [#14292](https://github.com/sgl-project/sglang/pull/14292), [#15205](https://github.com/sgl-project/sglang/pull/15205), [#15320](https://github.com/sgl-project/sglang/pull/15320), [#16366](https://github.com/sgl-project/sglang/pull/16366), ... (24 total) |
-| `python/sglang/srt/models/qwen3_vl_moe.py` | [#10323](https://github.com/sgl-project/sglang/pull/10323), [#10911](https://github.com/sgl-project/sglang/pull/10911), [#11481](https://github.com/sgl-project/sglang/pull/11481), [#13983](https://github.com/sgl-project/sglang/pull/13983), [#21469](https://github.com/sgl-project/sglang/pull/21469), [#34690](https://github.com/sgl-project/sglang/pull/34690) |
+| `python/sglang/srt/models/qwen3_omni_moe.py` | [#10911](https://github.com/sgl-project/sglang/pull/10911), [#11791](https://github.com/sgl-project/sglang/pull/11791), [#12333](https://github.com/sgl-project/sglang/pull/12333), [#12662](https://github.com/sgl-project/sglang/pull/12662), [#18185](https://github.com/sgl-project/sglang/pull/18185), [#46413](https://github.com/sgl-project/sglang/pull/46413), [#58854](https://github.com/sgl-project/sglang/pull/58854) |
+| `python/sglang/srt/models/qwen3_vl.py` | [#10323](https://github.com/sgl-project/sglang/pull/10323), [#10911](https://github.com/sgl-project/sglang/pull/10911), [#11458](https://github.com/sgl-project/sglang/pull/11458), [#11481](https://github.com/sgl-project/sglang/pull/11481), [#12333](https://github.com/sgl-project/sglang/pull/12333), [#12662](https://github.com/sgl-project/sglang/pull/12662), [#13724](https://github.com/sgl-project/sglang/pull/13724), [#13736](https://github.com/sgl-project/sglang/pull/13736), [#14292](https://github.com/sgl-project/sglang/pull/14292), [#15205](https://github.com/sgl-project/sglang/pull/15205), [#15320](https://github.com/sgl-project/sglang/pull/15320), [#16366](https://github.com/sgl-project/sglang/pull/16366), ... (26 total) |
+| `python/sglang/srt/models/qwen3_vl_moe.py` | [#10323](https://github.com/sgl-project/sglang/pull/10323), [#10911](https://github.com/sgl-project/sglang/pull/10911), [#11481](https://github.com/sgl-project/sglang/pull/11481), [#13983](https://github.com/sgl-project/sglang/pull/13983), [#21469](https://github.com/sgl-project/sglang/pull/21469), [#34690](https://github.com/sgl-project/sglang/pull/34690), [#58854](https://github.com/sgl-project/sglang/pull/58854) |
 | `python/sglang/srt/multimodal/processors/dots_note_omni.py` | [#33829](https://github.com/sgl-project/sglang/pull/33829) |
 | `python/sglang/srt/multimodal/processors/dots_note_omni_video_core/__init__.py` | [#33829](https://github.com/sgl-project/sglang/pull/33829) |
 | `python/sglang/srt/multimodal/processors/dots_note_omni_video_core/flatten_runner.py` | [#33829](https://github.com/sgl-project/sglang/pull/33829) |
@@ -42,9 +42,9 @@
 | `python/sglang/srt/multimodal/processors/lfm3_omni.py` | [#46858](https://github.com/sgl-project/sglang/pull/46858) |
 | `python/sglang/srt/multimodal/processors/muse_spark_omni.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/multimodal/processors/qwen3_asr.py` | [#22073](https://github.com/sgl-project/sglang/pull/22073), [#22089](https://github.com/sgl-project/sglang/pull/22089), [#22181](https://github.com/sgl-project/sglang/pull/22181) |
-| `python/sglang/srt/multimodal/processors/qwen_vl.py` | [#10323](https://github.com/sgl-project/sglang/pull/10323), [#10911](https://github.com/sgl-project/sglang/pull/10911), [#11377](https://github.com/sgl-project/sglang/pull/11377), [#12240](https://github.com/sgl-project/sglang/pull/12240), [#12458](https://github.com/sgl-project/sglang/pull/12458), [#12662](https://github.com/sgl-project/sglang/pull/12662), [#26094](https://github.com/sgl-project/sglang/pull/26094), [#26116](https://github.com/sgl-project/sglang/pull/26116), [#26167](https://github.com/sgl-project/sglang/pull/26167), [#36411](https://github.com/sgl-project/sglang/pull/36411), [#39278](https://github.com/sgl-project/sglang/pull/39278), [#46413](https://github.com/sgl-project/sglang/pull/46413), ... (18 total) |
-| `python/sglang/srt/multimodal/qwen_vl_media_processing.py` | [#46413](https://github.com/sgl-project/sglang/pull/46413) |
-| `python/sglang/srt/multimodal/token_space_mm_process/models/qwen_vl.py` | [#46413](https://github.com/sgl-project/sglang/pull/46413) |
+| `python/sglang/srt/multimodal/processors/qwen_vl.py` | [#10323](https://github.com/sgl-project/sglang/pull/10323), [#10911](https://github.com/sgl-project/sglang/pull/10911), [#11377](https://github.com/sgl-project/sglang/pull/11377), [#12240](https://github.com/sgl-project/sglang/pull/12240), [#12458](https://github.com/sgl-project/sglang/pull/12458), [#12662](https://github.com/sgl-project/sglang/pull/12662), [#26094](https://github.com/sgl-project/sglang/pull/26094), [#26116](https://github.com/sgl-project/sglang/pull/26116), [#26167](https://github.com/sgl-project/sglang/pull/26167), [#36411](https://github.com/sgl-project/sglang/pull/36411), [#39278](https://github.com/sgl-project/sglang/pull/39278), [#46413](https://github.com/sgl-project/sglang/pull/46413), ... (21 total) |
+| `python/sglang/srt/multimodal/qwen_vl_media_processing.py` | [#46413](https://github.com/sgl-project/sglang/pull/46413), [#54445](https://github.com/sgl-project/sglang/pull/54445), [#57288](https://github.com/sgl-project/sglang/pull/57288), [#57928](https://github.com/sgl-project/sglang/pull/57928) |
+| `python/sglang/srt/multimodal/token_space_mm_process/models/qwen_vl.py` | [#46413](https://github.com/sgl-project/sglang/pull/46413), [#54445](https://github.com/sgl-project/sglang/pull/54445), [#57246](https://github.com/sgl-project/sglang/pull/57246), [#57288](https://github.com/sgl-project/sglang/pull/57288) |
 | `python/sglang/test/external_models/custom_qwen2_vl.py` | 未匹配到收录的 PR |
 | `rust/sglang-mm/src/qwen_vl/mod.rs` | [#32364](https://github.com/sgl-project/sglang/pull/32364), [#32365](https://github.com/sgl-project/sglang/pull/32365) |
 | `rust/sglang-processor/tests/qwen3_asr.rs` | 未匹配到收录的 PR |
@@ -61,18 +61,17 @@
 | `test/registered/npu/vlm_models/test_npu_qwen3_vl_30b_a3b_instruct.py` | 未匹配到收录的 PR |
 | `test/registered/npu/vlm_models/test_npu_qwen3_vl_4b_instruct.py` | 未匹配到收录的 PR |
 | `test/registered/npu/vlm_models/test_npu_qwen3_vl_8b_instruct.py` | 未匹配到收录的 PR |
-| `test/registered/unit/models/test_qwen3_vl_feature_materialization.py` | [#31596](https://github.com/sgl-project/sglang/pull/31596), [#36411](https://github.com/sgl-project/sglang/pull/36411) |
 | `test/registered/unit/multimodal/test_dots_note_omni.py` | [#33829](https://github.com/sgl-project/sglang/pull/33829) |
-| `test/registered/unit/multimodal/test_qwen3_vl_video.py` | 未匹配到收录的 PR |
+| `test/registered/unit/multimodal/test_qwen3_vl_video.py` | [#57288](https://github.com/sgl-project/sglang/pull/57288) |
 | `test/registered/unit/multimodal/test_qwen_vl_preprocess_chunking.py` | [#50007](https://github.com/sgl-project/sglang/pull/50007), [#51867](https://github.com/sgl-project/sglang/pull/51867), [#56128](https://github.com/sgl-project/sglang/pull/56128), [#56851](https://github.com/sgl-project/sglang/pull/56851) |
 | `test/registered/unit/npu/modules/test_npu_qwen_vl_processor.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 67
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 74
 - 原文档显式引用补充 PR 数: 56
-- 当前文档总 PR 数: 123
+- 当前文档总 PR 数: 130
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -203,6 +202,13 @@
 | 2026-12-11 | [#56128](https://github.com/sgl-project/sglang/pull/56128) | merged | [Perf] mm: Keep Qwen-VL image features on GPU for requests with many images | `test/registered/unit/multimodal/test_qwen_vl_preprocess_chunking.py`, `python/sglang/srt/multimodal/processors/qwen_vl.py` |
 | 2026-12-12 | [#56851](https://github.com/sgl-project/sglang/pull/56851) | merged | [Perf] mm: Tokenize the Qwen-VL image prompt while the images are prepared | `test/registered/unit/multimodal/test_qwen_vl_preprocess_chunking.py`, `python/sglang/srt/multimodal/processors/qwen_vl.py` |
 | 2026-12-12 | [#55706](https://github.com/sgl-project/sglang/pull/55706) | merged | [Refactor] vision: Share the Qwen-VL patch layout helpers between SRT and diffusion | `python/sglang/srt/models/qwen2_5_vl.py`, `python/sglang/srt/models/qwen3_vl.py` |
+| 2026-12-12 | [#57246](https://github.com/sgl-project/sglang/pull/57246) | merged | [Perf] multimodal: Send token-space Qwen-VL pixel values in the model dtype | `python/sglang/srt/multimodal/token_space_mm_process/models/qwen_vl.py` |
+| 2026-12-15 | [#54445](https://github.com/sgl-project/sglang/pull/54445) | merged | [Fix] multimodal: Retry Qwen-VL video decode and resize on CPU after GPU OOM | `python/sglang/srt/multimodal/qwen_vl_media_processing.py`, `python/sglang/srt/multimodal/token_space_mm_process/models/qwen_vl.py`, `python/sglang/srt/multimodal/processors/qwen_vl.py` |
+| 2026-12-16 | [#57313](https://github.com/sgl-project/sglang/pull/57313) | merged | [Perf] multimodal: Encode a long Qwen3-VL video by frame group when the cache cannot hold it | `python/sglang/srt/models/qwen3_vl.py` |
+| 2026-12-18 | [#57288](https://github.com/sgl-project/sglang/pull/57288) | merged | [Fix] multimodal: Bound token-space Qwen3-VL video GPU preprocessing by time chunks | `test/registered/unit/multimodal/test_qwen3_vl_video.py`, `python/sglang/srt/multimodal/token_space_mm_process/models/qwen_vl.py`, `python/sglang/srt/multimodal/qwen_vl_media_processing.py` |
+| 2026-12-19 | [#57928](https://github.com/sgl-project/sglang/pull/57928) | merged | [Perf] multimodal: Preprocess Qwen-VL videos on one thread off the event loop | `python/sglang/srt/multimodal/processors/qwen_vl.py`, `python/sglang/srt/multimodal/qwen_vl_media_processing.py` |
+| 2026-12-25 | [#61137](https://github.com/sgl-project/sglang/pull/61137) | merged | [Perf] multimodal/cache: Pack lossless uint8 single-frame image patches for Qwen-VL | `python/sglang/srt/multimodal/processors/qwen_vl.py`, `python/sglang/srt/models/qwen3_vl.py`, `python/sglang/srt/models/qwen2_5_vl.py` |
+| 2026-12-25 | [#58854](https://github.com/sgl-project/sglang/pull/58854) | merged | [Fix] qwen3-moe: Load mixed expert layouts in Qwen3-VL and Omni | `python/sglang/srt/models/qwen3_vl_moe.py`, `python/sglang/srt/models/qwen3_omni_moe.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -689,13 +695,10 @@ diff -- python/sglang/srt/multimodal/processors/qwen_vl.py
 - 链接: https://github.com/sgl-project/sglang/pull/12703
 - 状态/时间: open / 2025-11-05
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+150/-0，可读 patch 158 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `docs/basic_usage/qwen3_omni.md` added +149/-0 (149 lines); hunks: -0,0 +1,149；`docs/index.rst` modified +1/-0 (1 lines); hunks: -31,6 +31,7 @@ Its core features include:。
-- 代码 diff 细节:
-  - `docs/basic_usage/qwen3_omni.md` added +149/-0 (149 lines); hunks: -0,0 +1,149
-  - `docs/index.rst` modified +1/-0 (1 lines); hunks: -31,6 +31,7 @@ Its core features include:
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+150/-0，可读补丁 158 行。
+
+- `docs/basic_usage/qwen3_omni.md` added +149/-0 (149 lines); hunks: -0,0 +1,149
+- `docs/index.rst` modified +1/-0 (1 lines); hunks: -31,6 +31,7 @@ Its core features include:
 
 ```diff
 diff -- docs/basic_usage/qwen3_omni.md
@@ -710,10 +713,6 @@ diff -- docs/index.rst
 @@ -31,6 +31,7 @@ Its core features include:
 +   basic_usage/qwen3_omni.md
 ```
-
-- 提取文件（未人工审阅）:
-  - docs: `docs/basic_usage/qwen3_omni.md` added +149/-0; `docs/index.rst` modified +1/-0
-- 验证与风险: 该 PR 主要落在文档/示例 `docs/basic_usage/qwen3_omni.md`, `docs/index.rst`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
 
 ### PR #12240 - [VLM] Optimize qwen_vl preprocess_video
 
@@ -1424,13 +1423,10 @@ diff -- python/sglang/srt/models/qwen3_vl.py
 - 链接: https://github.com/sgl-project/sglang/pull/18721
 - 状态/时间: open / 2026-02-12
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+3/-1，可读 patch 18 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/layers/vocab_parallel_embedding.py` modified +2/-1 (3 lines); hunks: -224,7 +224,8 @@ def __init__(; symbols: __init__，涉及 `__init__`；`python/sglang/srt/models/qwen3_vl.py` modified +1/-0 (1 lines); hunks: -308,6 +308,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
-- 代码 diff 细节:
-  - `python/sglang/srt/layers/vocab_parallel_embedding.py` modified +2/-1 (3 lines); hunks: -224,7 +224,8 @@ def __init__(; symbols: __init__
-  - `python/sglang/srt/models/qwen3_vl.py` modified +1/-0 (1 lines); hunks: -308,6 +308,7 @@ def __init__(; symbols: __init__
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+3/-1，可读补丁 18 行。
+
+- `python/sglang/srt/layers/vocab_parallel_embedding.py` modified +2/-1 (3 lines); hunks: -224,7 +224,8 @@ def __init__(; symbols: __init__
+- `python/sglang/srt/models/qwen3_vl.py` modified +1/-0 (1 lines); hunks: -308,6 +308,7 @@ def __init__(; symbols: __init__
 
 ```diff
 diff -- python/sglang/srt/layers/vocab_parallel_embedding.py
@@ -1443,31 +1439,20 @@ diff -- python/sglang/srt/models/qwen3_vl.py
 +                enable_tp=not get_global_server_args().mm_enable_dp_encoder,
 ```
 
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/layers/vocab_parallel_embedding.py` modified +2/-1; `python/sglang/srt/models/qwen3_vl.py` modified +1/-0
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/vocab_parallel_embedding.py`, `python/sglang/srt/models/qwen3_vl.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
-
 ### PR #18771 - Add Qwen3-Omni to Qwen MoE architecture handling in fused_moe_triton
 
 - 链接: https://github.com/sgl-project/sglang/pull/18771
 - 状态/时间: open / 2026-02-13
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+1/-0，可读 patch 8 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `benchmark/kernels/fused_moe_triton/common_utils.py` modified +1/-0 (1 lines); hunks: -67,6 +67,7 @@ def get_model_config(; symbols: get_model_config，涉及 `get_model_config`。
-- 代码 diff 细节:
-  - `benchmark/kernels/fused_moe_triton/common_utils.py` modified +1/-0 (1 lines); hunks: -67,6 +67,7 @@ def get_model_config(; symbols: get_model_config
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+1/-0，可读补丁 8 行。
+
+- `benchmark/kernels/fused_moe_triton/common_utils.py` modified +1/-0 (1 lines); hunks: -67,6 +67,7 @@ def get_model_config(; symbols: get_model_config
 
 ```diff
 diff -- benchmark/kernels/fused_moe_triton/common_utils.py
 @@ -67,6 +67,7 @@ def get_model_config(
 +        "Qwen3OmniMoeForConditionalGeneration",
 ```
-
-- 提取文件（未人工审阅）:
-  - other: `benchmark/kernels/fused_moe_triton/common_utils.py` modified +1/-0
-- 验证与风险: 未看到显式测试文件；下一次修改同一区域时需要补足模型加载、短文本生成和 parser/多模态输入的回归验证。
 
 ### PR #19003 - [VLM] Introduce FlashInfer CUDNN Prefill as ViT Backend
 
@@ -1721,14 +1706,11 @@ diff -- python/sglang/srt/models/qwen3_vl_moe.py
 - 链接: https://github.com/sgl-project/sglang/pull/22052
 - 状态/时间: open / 2026-04-03
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+10/-11，可读 patch 57 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_vl.py` modified +3/-7 (10 lines); hunks: -310,7 +310,7 @@ def __init__(; -524,12 +524,8 @@ def fast_pos_embed_interpolate_from_list(self, grid_thw):; symbols: __init__, fast_pos_embed_interpolate_from_list，涉及 `__init__, fast_pos_embed_interpolate_from_list`；`python/sglang/srt/server_args.py` modified +6/-3 (9 lines); hunks: -675,7 +675,7 @@ class ServerArgs:; -5732,9 +5732,12 @@ def add_cli_args(parser: argparse.ArgumentParser):; symbols: ServerArgs, add_cli_args，涉及 `ServerArgs, add_cli_args`；`docs/advanced_features/server_arguments.md` modified +1/-1 (2 lines); hunks: -469,7 +469,7 @@ Please consult the documentation below and [server_args.py](...。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3_vl.py` modified +3/-7 (10 lines); hunks: -310,7 +310,7 @@ def __init__(; -524,12 +524,8 @@ def fast_pos_embed_interpolate_from_list(self, grid_thw):; symbols: __init__, fast_pos_embed_interpolate_from_list
-  - `python/sglang/srt/server_args.py` modified +6/-3 (9 lines); hunks: -675,7 +675,7 @@ class ServerArgs:; -5732,9 +5732,12 @@ def add_cli_args(parser: argparse.ArgumentParser):; symbols: ServerArgs, add_cli_args
-  - `docs/advanced_features/server_arguments.md` modified +1/-1 (2 lines); hunks: -469,7 +469,7 @@ Please consult the documentation below and [server_args.py](...
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+10/-11，可读补丁 57 行。
+
+- `python/sglang/srt/models/qwen3_vl.py` modified +3/-7 (10 lines); hunks: -310,7 +310,7 @@ def __init__(; -524,12 +524,8 @@ def fast_pos_embed_interpolate_from_list(self, grid_thw):; symbols: __init__, fast_pos_embed_interpolate_from_list
+- `python/sglang/srt/server_args.py` modified +6/-3 (9 lines); hunks: -675,7 +675,7 @@ class ServerArgs:; -5732,9 +5732,12 @@ def add_cli_args(parser: argparse.ArgumentParser):; symbols: ServerArgs, add_cli_args
+- `docs/advanced_features/server_arguments.md` modified +1/-1 (2 lines); hunks: -469,7 +469,7 @@ Please consult the documentation below and [server_args.py](...
 
 ```diff
 diff -- python/sglang/srt/models/qwen3_vl.py
@@ -1750,11 +1732,6 @@ diff -- python/sglang/srt/server_args.py
 diff -- docs/advanced_features/server_arguments.md
 @@ -469,7 +469,7 @@ Please consult the documentation below and [server_args.py](https://github.com/s
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/qwen3_vl.py` modified +3/-7; `python/sglang/srt/server_args.py` modified +6/-3
-  - docs: `docs/advanced_features/server_arguments.md` modified +1/-1
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_vl.py`, `python/sglang/srt/server_args.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #22038 - [VLM] Chunk-aware ViT encoding with per-image cache and lazy device transfer
 
@@ -2036,12 +2013,9 @@ diff -- python/sglang/srt/multimodal/processors/qwen_vl.py
 - 链接: https://github.com/sgl-project/sglang/pull/23304
 - 状态/时间: closed / 2026-04-21
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+1/-10，可读 patch 18 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3.py` modified +1/-10 (11 lines); hunks: -316,16 +316,7 @@ def __init__(; symbols: __init__，涉及 `__init__`。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3.py` modified +1/-10 (11 lines); hunks: -316,16 +316,7 @@ def __init__(; symbols: __init__
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+1/-10，可读补丁 18 行。
+
+- `python/sglang/srt/models/qwen3.py` modified +1/-10 (11 lines); hunks: -316,16 +316,7 @@ def __init__(; symbols: __init__
 
 ```diff
 diff -- python/sglang/srt/models/qwen3.py
@@ -2053,10 +2027,6 @@ diff -- python/sglang/srt/models/qwen3.py
 -        ):
 -            rope_theta = config.rope_parameters["rope_theta"]
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/qwen3.py` modified +1/-10
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #23907 - [Docs] add Nemotron 3 Nano Omni cookbook
 
@@ -2652,12 +2622,9 @@ diff -- python/sglang/srt/multimodal/processors/qwen_vl.py
 - 链接: https://github.com/sgl-project/sglang/pull/23469
 - 状态/时间: closed / 2026-05-24
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+18/-0，可读 patch 25 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/utils/common.py` modified +18/-0 (18 lines); hunks: -740,6 +740,24 @@ def load_audio(; symbols: load_audio，涉及 `load_audio`。
-- 代码 diff 细节:
-  - `python/sglang/srt/utils/common.py` modified +18/-0 (18 lines); hunks: -740,6 +740,24 @@ def load_audio(; symbols: load_audio
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+18/-0，可读补丁 25 行。
+
+- `python/sglang/srt/utils/common.py` modified +18/-0 (18 lines); hunks: -740,6 +740,24 @@ def load_audio(; symbols: load_audio
 
 ```diff
 diff -- python/sglang/srt/utils/common.py
@@ -2669,10 +2636,6 @@ diff -- python/sglang/srt/utils/common.py
 +        else:
 +            audio, original_sr = sf.read(source)
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/utils/common.py` modified +18/-0
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/utils/common.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #26094 - [VLM] fix: fix only the grids from last split mm item is collected for qwen-vl
 
@@ -2706,16 +2669,13 @@ diff -- python/sglang/srt/multimodal/processors/qwen_vl.py
 - 链接: https://github.com/sgl-project/sglang/pull/19242
 - 状态/时间: closed / 2026-05-25
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+475/-0，可读 patch 519 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/multimodal/processors/qwen3_asr.py` added +252/-0 (252 lines); hunks: -0,0 +1,252; symbols: Qwen3ASRMultimodalProcessor, __init__, _get_feature_extractor, _compute_audio_output_length，涉及 `Qwen3ASRMultimodalProcessor, __init__, _get_feature_extractor`；`python/sglang/srt/configs/qwen3_asr.py` added +217/-0 (217 lines); hunks: -0,0 +1,217; symbols: Qwen3ASRHFProcessor, __init__, from_pretrained, Qwen3ASRAudioEncoderConfig，涉及 `Qwen3ASRHFProcessor, __init__, from_pretrained`；`python/sglang/srt/configs/__init__.py` modified +2/-0 (2 lines); hunks: -22,6 +22,7; -47,6 +48,7；`python/sglang/srt/configs/model_config.py` modified +2/-0 (2 lines); hunks: -1259,6 +1259,7 @@ def is_generation_model(model_architectures: List[str], is...; -1299,6 +1300,7 @@ def is_image_gen_model(model_architectures: List[str]):; symbols: is_generation_model, is_image_gen_model, is_audio_model，涉及 `is_generation_model, is_image_gen_model, is_audio_model`。
-- 代码 diff 细节:
-  - `python/sglang/srt/multimodal/processors/qwen3_asr.py` added +252/-0 (252 lines); hunks: -0,0 +1,252; symbols: Qwen3ASRMultimodalProcessor, __init__, _get_feature_extractor, _compute_audio_output_length
-  - `python/sglang/srt/configs/qwen3_asr.py` added +217/-0 (217 lines); hunks: -0,0 +1,217; symbols: Qwen3ASRHFProcessor, __init__, from_pretrained, Qwen3ASRAudioEncoderConfig
-  - `python/sglang/srt/configs/__init__.py` modified +2/-0 (2 lines); hunks: -22,6 +22,7; -47,6 +48,7
-  - `python/sglang/srt/configs/model_config.py` modified +2/-0 (2 lines); hunks: -1259,6 +1259,7 @@ def is_generation_model(model_architectures: List[str], is...; -1299,6 +1300,7 @@ def is_image_gen_model(model_architectures: List[str]):; symbols: is_generation_model, is_image_gen_model, is_audio_model
-  - `python/sglang/srt/utils/hf_transformers_utils.py` modified +2/-0 (2 lines); hunks: -64,6 +64,7; -104,6 +105,7
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+475/-0，可读补丁 519 行。
+
+- `python/sglang/srt/multimodal/processors/qwen3_asr.py` added +252/-0 (252 lines); hunks: -0,0 +1,252; symbols: Qwen3ASRMultimodalProcessor, __init__, _get_feature_extractor, _compute_audio_output_length
+- `python/sglang/srt/configs/qwen3_asr.py` added +217/-0 (217 lines); hunks: -0,0 +1,217; symbols: Qwen3ASRHFProcessor, __init__, from_pretrained, Qwen3ASRAudioEncoderConfig
+- `python/sglang/srt/configs/__init__.py` modified +2/-0 (2 lines); hunks: -22,6 +22,7; -47,6 +48,7
+- `python/sglang/srt/configs/model_config.py` modified +2/-0 (2 lines); hunks: -1259,6 +1259,7 @@ def is_generation_model(model_architectures: List[str], is...; -1299,6 +1300,7 @@ def is_image_gen_model(model_architectures: List[str]):; symbols: is_generation_model, is_image_gen_model, is_audio_model
+- `python/sglang/srt/utils/hf_transformers_utils.py` modified +2/-0 (2 lines); hunks: -64,6 +64,7; -104,6 +105,7
 
 ```diff
 diff -- python/sglang/srt/multimodal/processors/qwen3_asr.py
@@ -2737,10 +2697,6 @@ diff -- python/sglang/srt/configs/qwen3_asr.py
 diff -- python/sglang/srt/configs/__init__.py
 @@ -22,6 +22,7 @@
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/multimodal/processors/qwen3_asr.py` added +252/-0; `python/sglang/srt/configs/qwen3_asr.py` added +217/-0; `python/sglang/srt/configs/__init__.py` modified +2/-0; `python/sglang/srt/configs/model_config.py` modified +2/-0; `python/sglang/srt/utils/hf_transformers_utils.py` modified +2/-0
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/multimodal/processors/qwen3_asr.py`, `python/sglang/srt/configs/qwen3_asr.py`, `python/sglang/srt/configs/__init__.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #12662 - [CPU] Add support for Qwen3-vl and Qwen3-omni
 
@@ -2945,13 +2901,10 @@ diff -- docs_new/cookbook/autoregressive/intro.mdx
 - 链接: https://github.com/sgl-project/sglang/pull/13918
 - 状态/时间: closed / 2026-06-11
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+30/-3，可读 patch 63 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_vl.py` modified +23/-1 (24 lines); hunks: -624,6 +624,9 @@ def __init__(; -711,9 +714,13 @@ def forward(; symbols: __init__, separate_deepstack_embeds, forward, load_weights，涉及 `__init__, separate_deepstack_embeds, forward`；`python/sglang/srt/models/llama_eagle3.py` modified +7/-2 (9 lines); hunks: -116,9 +116,14 @@ def __init__(; symbols: __init__，涉及 `__init__`。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3_vl.py` modified +23/-1 (24 lines); hunks: -624,6 +624,9 @@ def __init__(; -711,9 +714,13 @@ def forward(; symbols: __init__, separate_deepstack_embeds, forward, load_weights
-  - `python/sglang/srt/models/llama_eagle3.py` modified +7/-2 (9 lines); hunks: -116,9 +116,14 @@ def __init__(; symbols: __init__
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+30/-3，可读补丁 63 行。
+
+- `python/sglang/srt/models/qwen3_vl.py` modified +23/-1 (24 lines); hunks: -624,6 +624,9 @@ def __init__(; -711,9 +714,13 @@ def forward(; symbols: __init__, separate_deepstack_embeds, forward, load_weights
+- `python/sglang/srt/models/llama_eagle3.py` modified +7/-2 (9 lines); hunks: -116,9 +116,14 @@ def __init__(; symbols: __init__
 
 ```diff
 diff -- python/sglang/srt/models/qwen3_vl.py
@@ -2972,21 +2925,14 @@ diff -- python/sglang/srt/models/llama_eagle3.py
 +            if not self.mrope_interleaved:
 ```
 
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/qwen3_vl.py` modified +23/-1; `python/sglang/srt/models/llama_eagle3.py` modified +7/-2
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_vl.py`, `python/sglang/srt/models/llama_eagle3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
-
 ### PR #17276 - Add Qwen3VL Eagle3 Inference Support
 
 - 链接: https://github.com/sgl-project/sglang/pull/17276
 - 状态/时间: closed / 2026-06-11
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+35/-0，可读 patch 62 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_vl.py` modified +35/-0 (35 lines); hunks: -733,6 +733,9 @@ def __init__(; -920,13 +923,18 @@ def forward(; symbols: __init__, separate_deepstack_embeds, forward, load_weights，涉及 `__init__, separate_deepstack_embeds, forward`。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3_vl.py` modified +35/-0 (35 lines); hunks: -733,6 +733,9 @@ def __init__(; -920,13 +923,18 @@ def forward(; symbols: __init__, separate_deepstack_embeds, forward, load_weights
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+35/-0，可读补丁 62 行。
+
+- `python/sglang/srt/models/qwen3_vl.py` modified +35/-0 (35 lines); hunks: -733,6 +733,9 @@ def __init__(; -920,13 +923,18 @@ def forward(; symbols: __init__, separate_deepstack_embeds, forward, load_weights
 
 ```diff
 diff -- python/sglang/srt/models/qwen3_vl.py
@@ -2998,10 +2944,6 @@ diff -- python/sglang/srt/models/qwen3_vl.py
 +        if self.capture_aux_hidden_states:
 +            hidden_states, aux_hidden_states = hidden_states
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/qwen3_vl.py` modified +35/-0
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_vl.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #28567 - Add get_parallel(): a structured accessor for parallel-topology state
 
@@ -3195,12 +3137,9 @@ No textual patch was returned by GitHub for the selected changed files.
 - 链接: https://github.com/sgl-project/sglang/pull/12261
 - 状态/时间: closed / 2026-08-11
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+5/-5，可读 patch 21 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen2_5_vl.py` modified +5/-5 (10 lines); hunks: -430,15 +430,15 @@ def forward(; symbols: forward，涉及 `forward`。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/qwen2_5_vl.py` modified +5/-5 (10 lines); hunks: -430,15 +430,15 @@ def forward(; symbols: forward
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+5/-5，可读补丁 21 行。
+
+- `python/sglang/srt/models/qwen2_5_vl.py` modified +5/-5 (10 lines); hunks: -430,15 +430,15 @@ def forward(; symbols: forward
 
 ```diff
 diff -- python/sglang/srt/models/qwen2_5_vl.py
@@ -3213,22 +3152,15 @@ diff -- python/sglang/srt/models/qwen2_5_vl.py
 -                .cumsum(dim=0)
 ```
 
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/qwen2_5_vl.py` modified +5/-5
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen2_5_vl.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
-
 ### PR #14886 - Support qwen3-omni with DP Encoder
 
 - 链接: https://github.com/sgl-project/sglang/pull/14886
 - 状态/时间: closed / 2026-08-15
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+32/-3，可读 patch 151 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_omni_moe.py` modified +31/-3 (34 lines); hunks: -30,6 +30,10; -42,6 +46,7; symbols: __init__, _get_feat_extract_output_lengths, Qwen3OmniMoeAudioEncoder，涉及 `__init__, _get_feat_extract_output_lengths, Qwen3OmniMoeAudioEncoder`；`test/nightly/test_encoder_dp.py` modified +1/-0 (1 lines); hunks: -21,6 +21,7。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3_omni_moe.py` modified +31/-3 (34 lines); hunks: -30,6 +30,10; -42,6 +46,7; symbols: __init__, _get_feat_extract_output_lengths, Qwen3OmniMoeAudioEncoder
-  - `test/nightly/test_encoder_dp.py` modified +1/-0 (1 lines); hunks: -21,6 +21,7
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+32/-3，可读补丁 151 行。
+
+- `python/sglang/srt/models/qwen3_omni_moe.py` modified +31/-3 (34 lines); hunks: -30,6 +30,10; -42,6 +46,7; symbols: __init__, _get_feat_extract_output_lengths, Qwen3OmniMoeAudioEncoder
+- `test/nightly/test_encoder_dp.py` modified +1/-0 (1 lines); hunks: -21,6 +21,7
 
 ```diff
 diff -- python/sglang/srt/models/qwen3_omni_moe.py
@@ -3244,22 +3176,14 @@ diff -- test/nightly/test_encoder_dp.py
 +    SimpleNamespace(model="Qwen/Qwen3-Omni-30B-A3B-Instruct", mmmu_accuracy=0.55),
 ```
 
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/qwen3_omni_moe.py` modified +31/-3
-  - tests: `test/nightly/test_encoder_dp.py` modified +1/-0
-- 验证与风险: 选中的变更文件包含测试 `test/nightly/test_encoder_dp.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
-
 ### PR #16491 - [Qwen3-VL][PP] Skip loading expert weights not on this rank
 
 - 链接: https://github.com/sgl-project/sglang/pull/16491
 - 状态/时间: closed / 2026-08-16
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+3/-0，可读 patch 10 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_vl_moe.py` modified +3/-0 (3 lines); hunks: -274,6 +274,9 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.Te...; symbols: load_weights，涉及 `load_weights`。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3_vl_moe.py` modified +3/-0 (3 lines); hunks: -274,6 +274,9 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.Te...; symbols: load_weights
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+3/-0，可读补丁 10 行。
+
+- `python/sglang/srt/models/qwen3_vl_moe.py` modified +3/-0 (3 lines); hunks: -274,6 +274,9 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.Te...; symbols: load_weights
 
 ```diff
 diff -- python/sglang/srt/models/qwen3_vl_moe.py
@@ -3268,10 +3192,6 @@ diff -- python/sglang/srt/models/qwen3_vl_moe.py
 +                        # Expert weight not on this rank, will be skipped below
 +                        continue
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/qwen3_vl_moe.py` modified +3/-0
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_vl_moe.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #32611 - Fix transcription & audio-understanding for ASR/audio/speech models
 
@@ -3318,12 +3238,9 @@ diff -- python/sglang/srt/entrypoints/openai/transcription_adapters/qwen2_audio.
 - 链接: https://github.com/sgl-project/sglang/pull/23115
 - 状态/时间: closed / 2026-08-19
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 1 个文件，+1/-0，可读 patch 8 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_vl_moe.py` modified +1/-0 (1 lines); hunks: -235,6 +235,7 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.Te...; symbols: load_weights，涉及 `load_weights`。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3_vl_moe.py` modified +1/-0 (1 lines); hunks: -235,6 +235,7 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.Te...; symbols: load_weights
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+1/-0，可读补丁 8 行。
+
+- `python/sglang/srt/models/qwen3_vl_moe.py` modified +1/-0 (1 lines); hunks: -235,6 +235,7 @@ def load_weights(self, weights: Iterable[Tuple[str, torch.Te...; symbols: load_weights
 
 ```diff
 diff -- python/sglang/srt/models/qwen3_vl_moe.py
@@ -3331,25 +3248,19 @@ diff -- python/sglang/srt/models/qwen3_vl_moe.py
 +                and hasattr(self, "model")
 ```
 
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/qwen3_vl_moe.py` modified +1/-0
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_vl_moe.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
-
 ### PR #16996 - feat: Support 'use_audio_in_video' option for qwen3omnimoe model
 
 - 链接: https://github.com/sgl-project/sglang/pull/16996
 - 状态/时间: closed / 2026-08-21
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 6 个文件，+129/-12，可读 patch 330 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/multimodal/processors/base_processor.py` modified +34/-3 (37 lines); hunks: -324,7 +324,22 @@ def process_mm_data(; -405,6 +420,7 @@ def _load_single_item(; symbols: process_mm_data, _load_single_item, submit_data_loading_tasks，涉及 `process_mm_data, _load_single_item, submit_data_loading_tasks`；`python/sglang/srt/multimodal/processors/qwen_vl.py` modified +25/-2 (27 lines); hunks: -151,6 +151,7 @@ async def preprocess_video(; -201,8 +202,16 @@ async def preprocess_video(; symbols: preprocess_video, __init__, process_mm_data_async，涉及 `preprocess_video, __init__, process_mm_data_async`；`python/sglang/srt/entrypoints/openai/protocol.py` modified +3/-0 (3 lines); hunks: -552,6 +552,8 @@ class ChatCompletionRequest(BaseModel):; -698,6 +700,7 @@ def get_param(param_name: str):; symbols: ChatCompletionRequest, get_param，涉及 `ChatCompletionRequest, get_param`；`python/sglang/srt/utils/common.py` modified +63/-7 (70 lines); hunks: -72,6 +72,7; -878,6 +879,43 @@ def load_audio(; symbols: load_audio, extract_audio_via_av, ImageData, get_image_bytes，涉及 `load_audio, extract_audio_via_av, ImageData`。
-- 代码 diff 细节:
-  - `python/sglang/srt/multimodal/processors/base_processor.py` modified +34/-3 (37 lines); hunks: -324,7 +324,22 @@ def process_mm_data(; -405,6 +420,7 @@ def _load_single_item(; symbols: process_mm_data, _load_single_item, submit_data_loading_tasks
-  - `python/sglang/srt/multimodal/processors/qwen_vl.py` modified +25/-2 (27 lines); hunks: -151,6 +151,7 @@ async def preprocess_video(; -201,8 +202,16 @@ async def preprocess_video(; symbols: preprocess_video, __init__, process_mm_data_async
-  - `python/sglang/srt/entrypoints/openai/protocol.py` modified +3/-0 (3 lines); hunks: -552,6 +552,8 @@ class ChatCompletionRequest(BaseModel):; -698,6 +700,7 @@ def get_param(param_name: str):; symbols: ChatCompletionRequest, get_param
-  - `python/sglang/srt/utils/common.py` modified +63/-7 (70 lines); hunks: -72,6 +72,7; -878,6 +879,43 @@ def load_audio(; symbols: load_audio, extract_audio_via_av, ImageData, get_image_bytes
-  - `python/sglang/srt/managers/io_struct.py` modified +3/-0 (3 lines); hunks: -273,6 +273,9 @@ class GenerateReqInput(BaseReq, APIServingTimingMixin):; symbols: GenerateReqInput, contains_mm_input
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，6 个文件，+129/-12，可读补丁 330 行。
+
+- `python/sglang/srt/multimodal/processors/base_processor.py` modified +34/-3 (37 lines); hunks: -324,7 +324,22 @@ def process_mm_data(; -405,6 +420,7 @@ def _load_single_item(; symbols: process_mm_data, _load_single_item, submit_data_loading_tasks
+- `python/sglang/srt/multimodal/processors/qwen_vl.py` modified +25/-2 (27 lines); hunks: -151,6 +151,7 @@ async def preprocess_video(; -201,8 +202,16 @@ async def preprocess_video(; symbols: preprocess_video, __init__, process_mm_data_async
+- `python/sglang/srt/entrypoints/openai/protocol.py` modified +3/-0 (3 lines); hunks: -552,6 +552,8 @@ class ChatCompletionRequest(BaseModel):; -698,6 +700,7 @@ def get_param(param_name: str):; symbols: ChatCompletionRequest, get_param
+- `python/sglang/srt/utils/common.py` modified +63/-7 (70 lines); hunks: -72,6 +72,7; -878,6 +879,43 @@ def load_audio(; symbols: load_audio, extract_audio_via_av, ImageData, get_image_bytes
+- `python/sglang/srt/managers/io_struct.py` modified +3/-0 (3 lines); hunks: -273,6 +273,9 @@ class GenerateReqInput(BaseReq, APIServingTimingMixin):; symbols: GenerateReqInput, contains_mm_input
+- `python/pyproject_npu.toml` modified +1/-0 (1 lines); hunks: -64,6 +64,7 @@ dependencies = [
 
 ```diff
 diff -- python/sglang/srt/multimodal/processors/base_processor.py
@@ -3371,10 +3282,6 @@ diff -- python/sglang/srt/multimodal/processors/qwen_vl.py
 diff -- python/sglang/srt/entrypoints/openai/protocol.py
 @@ -552,6 +552,8 @@ class ChatCompletionRequest(BaseModel):
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/multimodal/processors/base_processor.py` modified +34/-3; `python/sglang/srt/multimodal/processors/qwen_vl.py` modified +25/-2; `python/sglang/srt/entrypoints/openai/protocol.py` modified +3/-0; `python/sglang/srt/utils/common.py` modified +63/-7; `python/sglang/srt/managers/io_struct.py` modified +3/-0; `python/pyproject_npu.toml` modified +1/-0
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/multimodal/processors/base_processor.py`, `python/sglang/srt/multimodal/processors/qwen_vl.py`, `python/sglang/srt/entrypoints/openai/protocol.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #33829 - [Model] Complete dots.note.omni support with native encoders, video preprocessing, and MTP decoding
 
@@ -3423,13 +3330,10 @@ diff -- python/sglang/srt/multimodal/processors/dots_note_omni.py
 - 链接: https://github.com/sgl-project/sglang/pull/17202
 - 状态/时间: closed / 2026-08-22
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+27/-9，可读 patch 56 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/layers/attention/vision.py` modified +3/-3 (6 lines); hunks: -1005,9 +1005,9 @@ def forward(; symbols: forward，涉及 `forward`；`python/sglang/srt/managers/mm_utils.py` modified +24/-6 (30 lines); hunks: -1029,18 +1029,36 @@ def embed_mm_inputs(; symbols: embed_mm_inputs，涉及 `embed_mm_inputs`。
-- 代码 diff 细节:
-  - `python/sglang/srt/layers/attention/vision.py` modified +3/-3 (6 lines); hunks: -1005,9 +1005,9 @@ def forward(; symbols: forward
-  - `python/sglang/srt/managers/mm_utils.py` modified +24/-6 (30 lines); hunks: -1029,18 +1029,36 @@ def embed_mm_inputs(; symbols: embed_mm_inputs
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+27/-9，可读补丁 56 行。
+
+- `python/sglang/srt/layers/attention/vision.py` modified +3/-3 (6 lines); hunks: -1005,9 +1005,9 @@ def forward(; symbols: forward
+- `python/sglang/srt/managers/mm_utils.py` modified +24/-6 (30 lines); hunks: -1029,18 +1029,36 @@ def embed_mm_inputs(; symbols: embed_mm_inputs
 
 ```diff
 diff -- python/sglang/srt/layers/attention/vision.py
@@ -3450,22 +3354,15 @@ diff -- python/sglang/srt/managers/mm_utils.py
 +        # Convert embedding to target device/dtype if needed
 ```
 
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/layers/attention/vision.py` modified +3/-3; `python/sglang/srt/managers/mm_utils.py` modified +24/-6
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/layers/attention/vision.py`, `python/sglang/srt/managers/mm_utils.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
-
 ### PR #16571 - [Feature] [ROCM] Support Add & LayerNorm fused for Qwen3-VL VIT
 
 - 链接: https://github.com/sgl-project/sglang/pull/16571
 - 状态/时间: closed / 2026-08-23
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 2 个文件，+87/-15，可读 patch 204 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_vl.py` modified +60/-15 (75 lines); hunks: -42,6 +42,7; -72,7 +73,7; symbols: Qwen3_VisionMLP, __init__, forward, Qwen3VLMoeVisionPatchMerger，涉及 `Qwen3_VisionMLP, __init__, forward`；`python/sglang/srt/layers/layernorm.py` modified +27/-0 (27 lines); hunks: -67,6 +67,7; -367,6 +368,9 @@ def __init__(; symbols: __init__, forward_cuda, forward_cpu, forward_aiter，涉及 `__init__, forward_cuda, forward_cpu`。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3_vl.py` modified +60/-15 (75 lines); hunks: -42,6 +42,7; -72,7 +73,7; symbols: Qwen3_VisionMLP, __init__, forward, Qwen3VLMoeVisionPatchMerger
-  - `python/sglang/srt/layers/layernorm.py` modified +27/-0 (27 lines); hunks: -67,6 +67,7; -367,6 +368,9 @@ def __init__(; symbols: __init__, forward_cuda, forward_cpu, forward_aiter
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+87/-15，可读补丁 204 行。
+
+- `python/sglang/srt/models/qwen3_vl.py` modified +60/-15 (75 lines); hunks: -42,6 +42,7; -72,7 +73,7; symbols: Qwen3_VisionMLP, __init__, forward, Qwen3VLMoeVisionPatchMerger
+- `python/sglang/srt/layers/layernorm.py` modified +27/-0 (27 lines); hunks: -67,6 +67,7; -367,6 +368,9 @@ def __init__(; symbols: __init__, forward_cuda, forward_cpu, forward_aiter
 
 ```diff
 diff -- python/sglang/srt/models/qwen3_vl.py
@@ -3486,25 +3383,18 @@ diff -- python/sglang/srt/layers/layernorm.py
 +    def forward_aiter(
 ```
 
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/qwen3_vl.py` modified +60/-15; `python/sglang/srt/layers/layernorm.py` modified +27/-0
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_vl.py`, `python/sglang/srt/layers/layernorm.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
-
 ### PR #20857 - add EVS support for Qwen3-VL
 
 - 链接: https://github.com/sgl-project/sglang/pull/20857
 - 状态/时间: closed / 2026-08-24
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+151/-4，可读 patch 269 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/multimodal/processors/qwen_vl.py` modified +109/-0 (109 lines); hunks: -10,6 +10,7; -22,6 +23,9; symbols: __init__, _maybe_apply_qwen3_evs, get_mm_data, process_mm_data_async，涉及 `__init__, _maybe_apply_qwen3_evs, get_mm_data`；`python/sglang/srt/layers/rotary_embedding/mrope_rope_index.py` modified +20/-2 (22 lines); hunks: -121,6 +121,7 @@ def get_rope_index(; -134,13 +135,22 @@ def get_rope_index(; symbols: get_rope_index，涉及 `get_rope_index`；`python/sglang/srt/models/qwen3_vl.py` modified +10/-2 (12 lines); hunks: -69,6 +69,7; -1047,7 +1048,7 @@ def forward(; symbols: forward, Qwen3VLForConditionalGeneration, __init__，涉及 `forward, Qwen3VLForConditionalGeneration, __init__`；`python/sglang/srt/multimodal/evs/evs_processor.py` modified +10/-0 (10 lines); hunks: -65,6 +65,16 @@ def __init__(; symbols: __init__，涉及 `__init__`。
-- 代码 diff 细节:
-  - `python/sglang/srt/multimodal/processors/qwen_vl.py` modified +109/-0 (109 lines); hunks: -10,6 +10,7; -22,6 +23,9; symbols: __init__, _maybe_apply_qwen3_evs, get_mm_data, process_mm_data_async
-  - `python/sglang/srt/layers/rotary_embedding/mrope_rope_index.py` modified +20/-2 (22 lines); hunks: -121,6 +121,7 @@ def get_rope_index(; -134,13 +135,22 @@ def get_rope_index(; symbols: get_rope_index
-  - `python/sglang/srt/models/qwen3_vl.py` modified +10/-2 (12 lines); hunks: -69,6 +69,7; -1047,7 +1048,7 @@ def forward(; symbols: forward, Qwen3VLForConditionalGeneration, __init__
-  - `python/sglang/srt/multimodal/evs/evs_processor.py` modified +10/-0 (10 lines); hunks: -65,6 +65,16 @@ def __init__(; symbols: __init__
-  - `python/sglang/srt/configs/qwen3_vl.py` modified +2/-0 (2 lines); hunks: -244,6 +244,7 @@ def __init__(; -261,6 +262,7 @@ def __init__(; symbols: __init__
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+151/-4，可读补丁 269 行。
+
+- `python/sglang/srt/multimodal/processors/qwen_vl.py` modified +109/-0 (109 lines); hunks: -10,6 +10,7; -22,6 +23,9; symbols: __init__, _maybe_apply_qwen3_evs, get_mm_data, process_mm_data_async
+- `python/sglang/srt/layers/rotary_embedding/mrope_rope_index.py` modified +20/-2 (22 lines); hunks: -121,6 +121,7 @@ def get_rope_index(; -134,13 +135,22 @@ def get_rope_index(; symbols: get_rope_index
+- `python/sglang/srt/models/qwen3_vl.py` modified +10/-2 (12 lines); hunks: -69,6 +69,7; -1047,7 +1048,7 @@ def forward(; symbols: forward, Qwen3VLForConditionalGeneration, __init__
+- `python/sglang/srt/multimodal/evs/evs_processor.py` modified +10/-0 (10 lines); hunks: -65,6 +65,16 @@ def __init__(; symbols: __init__
+- `python/sglang/srt/configs/qwen3_vl.py` modified +2/-0 (2 lines); hunks: -244,6 +244,7 @@ def __init__(; -261,6 +262,7 @@ def __init__(; symbols: __init__
 
 ```diff
 diff -- python/sglang/srt/multimodal/processors/qwen_vl.py
@@ -3526,10 +3416,6 @@ diff -- python/sglang/srt/layers/rotary_embedding/mrope_rope_index.py
 diff -- python/sglang/srt/models/qwen3_vl.py
 @@ -69,6 +69,7 @@
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/multimodal/processors/qwen_vl.py` modified +109/-0; `python/sglang/srt/layers/rotary_embedding/mrope_rope_index.py` modified +20/-2; `python/sglang/srt/models/qwen3_vl.py` modified +10/-2; `python/sglang/srt/multimodal/evs/evs_processor.py` modified +10/-0; `python/sglang/srt/configs/qwen3_vl.py` modified +2/-0
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/multimodal/processors/qwen_vl.py`, `python/sglang/srt/layers/rotary_embedding/mrope_rope_index.py`, `python/sglang/srt/models/qwen3_vl.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #34690 - [BugFix][VLM] keep Qwen3-VL MoE inference deepstack order
 
@@ -3572,16 +3458,16 @@ diff -- python/sglang/srt/models/qwen3_vl.py
 - 链接: https://github.com/sgl-project/sglang/pull/19693
 - 状态/时间: closed / 2026-08-29
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 14 个文件，+199/-108，可读 patch 518 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_vl.py` modified +79/-20 (99 lines); hunks: -19,6 +19,7; -397,30 +398,89 @@ def rot_pos_emb(; symbols: rot_pos_emb, fast_pos_embed_interpolate, forward, Qwen3VLForConditionalGeneration，涉及 `rot_pos_emb, fast_pos_embed_interpolate, forward`；`python/sglang/srt/models/llama.py` modified +37/-4 (41 lines); hunks: -52,10 +52,14; -185,15 +189,44 @@ def __init__(; symbols: LlamaMLP, __init__, forward_prepare_native, forward_prepare_npu，涉及 `LlamaMLP, __init__, forward_prepare_native`；`python/sglang/srt/layers/rotary_embedding.py` modified +4/-3 (7 lines); hunks: -115,9 +115,10 @@ def __init__(; -294,8 +295,8 @@ def forward_npu(; symbols: __init__, forward_npu，涉及 `__init__, forward_npu`；`python/sglang/srt/models/qwen3.py` modified +4/-3 (7 lines); hunks: -161,12 +161,12 @@ def forward_prepare_npu(self, positions, hidden_states, fo...; -372,6 +372,7 @@ def __init__(; symbols: forward_prepare_npu, __init__，涉及 `forward_prepare_npu, __init__`。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3_vl.py` modified +79/-20 (99 lines); hunks: -19,6 +19,7; -397,30 +398,89 @@ def rot_pos_emb(; symbols: rot_pos_emb, fast_pos_embed_interpolate, forward, Qwen3VLForConditionalGeneration
-  - `python/sglang/srt/models/llama.py` modified +37/-4 (41 lines); hunks: -52,10 +52,14; -185,15 +189,44 @@ def __init__(; symbols: LlamaMLP, __init__, forward_prepare_native, forward_prepare_npu
-  - `python/sglang/srt/layers/rotary_embedding.py` modified +4/-3 (7 lines); hunks: -115,9 +115,10 @@ def __init__(; -294,8 +295,8 @@ def forward_npu(; symbols: __init__, forward_npu
-  - `python/sglang/srt/models/qwen3.py` modified +4/-3 (7 lines); hunks: -161,12 +161,12 @@ def forward_prepare_npu(self, positions, hidden_states, fo...; -372,6 +372,7 @@ def __init__(; symbols: forward_prepare_npu, __init__
-  - `python/sglang/srt/models/qwen3_moe.py` modified +3/-3 (6 lines); hunks: -523,12 +523,12 @@ def forward_prepare_npu(; symbols: forward_prepare_npu
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，14 个文件，+199/-108，可读补丁 518 行。
+
+- `python/sglang/srt/models/qwen3_vl.py` modified +79/-20 (99 lines); hunks: -19,6 +19,7; -397,30 +398,89 @@ def rot_pos_emb(; symbols: rot_pos_emb, fast_pos_embed_interpolate, forward, Qwen3VLForConditionalGeneration
+- `python/sglang/srt/models/llama.py` modified +37/-4 (41 lines); hunks: -52,10 +52,14; -185,15 +189,44 @@ def __init__(; symbols: LlamaMLP, __init__, forward_prepare_native, forward_prepare_npu
+- `python/sglang/srt/layers/rotary_embedding.py` modified +4/-3 (7 lines); hunks: -115,9 +115,10 @@ def __init__(; -294,8 +295,8 @@ def forward_npu(; symbols: __init__, forward_npu
+- `python/sglang/srt/models/qwen3.py` modified +4/-3 (7 lines); hunks: -161,12 +161,12 @@ def forward_prepare_npu(self, positions, hidden_states, fo...; -372,6 +372,7 @@ def __init__(; symbols: forward_prepare_npu, __init__
+- `python/sglang/srt/models/qwen3_moe.py` modified +3/-3 (6 lines); hunks: -523,12 +523,12 @@ def forward_prepare_npu(; symbols: forward_prepare_npu
+- `python/sglang/srt/layers/vocab_parallel_embedding.py` modified +3/-1 (4 lines); hunks: -31,13 +31,15; -123,7 +125,7 @@ def __post_init__(self):; symbols: __post_init__, get_masked_input_and_mask
+- `python/sglang/srt/layers/layernorm.py` modified +3/-0 (3 lines); hunks: -139,6 +139,9 @@ def forward_npu(; symbols: forward_npu
+- `python/sglang/srt/hardware_backend/npu/attention/ascend_backend.py` modified +37/-38 (75 lines); hunks: -18,6 +18,7; -1050,9 +1051,42 @@ def forward_decode_graph(; symbols: forward_decode_graph
 
 ```diff
 diff -- python/sglang/srt/models/qwen3_vl.py
@@ -3603,10 +3489,6 @@ diff -- python/sglang/srt/models/llama.py
 diff -- python/sglang/srt/layers/rotary_embedding.py
 @@ -115,9 +115,10 @@ def __init__(
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/qwen3_vl.py` modified +79/-20; `python/sglang/srt/models/llama.py` modified +37/-4; `python/sglang/srt/layers/rotary_embedding.py` modified +4/-3; `python/sglang/srt/models/qwen3.py` modified +4/-3; `python/sglang/srt/models/qwen3_moe.py` modified +3/-3; `python/sglang/srt/layers/vocab_parallel_embedding.py` modified +3/-1
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen3_vl.py`, `python/sglang/srt/models/llama.py`, `python/sglang/srt/layers/rotary_embedding.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #37043 - [vlm] fix: preserve per-request vit graph metadata for qwen-vl
 
@@ -3646,16 +3528,13 @@ diff -- python/sglang/srt/models/qwen3_vl.py
 - 链接: https://github.com/sgl-project/sglang/pull/16785
 - 状态/时间: closed / 2026-08-31
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+113/-36，可读 patch 307 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen3_vl.py` modified +41/-18 (59 lines); hunks: -913,16 +913,37 @@ def __init__(; -963,7 +984,7 @@ def forward(; symbols: __init__, get_deepstack_embeds, forward，涉及 `__init__, get_deepstack_embeds, forward`；`python/sglang/srt/models/qwen3_vl_moe.py` modified +29/-8 (37 lines); hunks: -57,19 +57,40 @@ def __init__(; -109,7 +130,7 @@ def forward(; symbols: __init__, get_input_embeddings, get_deepstack_embeds, forward，涉及 `__init__, get_input_embeddings, get_deepstack_embeds`；`python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py` modified +25/-1 (26 lines); hunks: -245,6 +245,18 @@ def __init__(self, model_runner: ModelRunner):; -392,6 +404,9 @@ def warmup_torch_compile(self, num_tokens: int):; symbols: __init__, warmup_torch_compile, _cache_loc_dtype, capture_one_batch_size，涉及 `__init__, warmup_torch_compile, _cache_loc_dtype`；`python/sglang/srt/managers/mm_utils.py` modified +13/-6 (19 lines); hunks: -919,6 +919,7 @@ def embed_mm_inputs(; -1019,12 +1020,16 @@ def embed_mm_inputs(; symbols: embed_mm_inputs, general_mm_embed_routine，涉及 `embed_mm_inputs, general_mm_embed_routine`。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/qwen3_vl.py` modified +41/-18 (59 lines); hunks: -913,16 +913,37 @@ def __init__(; -963,7 +984,7 @@ def forward(; symbols: __init__, get_deepstack_embeds, forward
-  - `python/sglang/srt/models/qwen3_vl_moe.py` modified +29/-8 (37 lines); hunks: -57,19 +57,40 @@ def __init__(; -109,7 +130,7 @@ def forward(; symbols: __init__, get_input_embeddings, get_deepstack_embeds, forward
-  - `python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py` modified +25/-1 (26 lines); hunks: -245,6 +245,18 @@ def __init__(self, model_runner: ModelRunner):; -392,6 +404,9 @@ def warmup_torch_compile(self, num_tokens: int):; symbols: __init__, warmup_torch_compile, _cache_loc_dtype, capture_one_batch_size
-  - `python/sglang/srt/managers/mm_utils.py` modified +13/-6 (19 lines); hunks: -919,6 +919,7 @@ def embed_mm_inputs(; -1019,12 +1020,16 @@ def embed_mm_inputs(; symbols: embed_mm_inputs, general_mm_embed_routine
-  - `test/manual/nightly/test_vlms_piecewise_cuda_graph.py` modified +5/-3 (8 lines); hunks: -18,7 +18,9; -59,7 +61,7 @@ def run_mmmu_eval(; symbols: run_mmmu_eval, _run_vlm_mmmu_test
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+113/-36，可读补丁 307 行。
+
+- `python/sglang/srt/models/qwen3_vl.py` modified +41/-18 (59 lines); hunks: -913,16 +913,37 @@ def __init__(; -963,7 +984,7 @@ def forward(; symbols: __init__, get_deepstack_embeds, forward
+- `python/sglang/srt/models/qwen3_vl_moe.py` modified +29/-8 (37 lines); hunks: -57,19 +57,40 @@ def __init__(; -109,7 +130,7 @@ def forward(; symbols: __init__, get_input_embeddings, get_deepstack_embeds, forward
+- `python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py` modified +25/-1 (26 lines); hunks: -245,6 +245,18 @@ def __init__(self, model_runner: ModelRunner):; -392,6 +404,9 @@ def warmup_torch_compile(self, num_tokens: int):; symbols: __init__, warmup_torch_compile, _cache_loc_dtype, capture_one_batch_size
+- `python/sglang/srt/managers/mm_utils.py` modified +13/-6 (19 lines); hunks: -919,6 +919,7 @@ def embed_mm_inputs(; -1019,12 +1020,16 @@ def embed_mm_inputs(; symbols: embed_mm_inputs, general_mm_embed_routine
+- `test/manual/nightly/test_vlms_piecewise_cuda_graph.py` modified +5/-3 (8 lines); hunks: -18,7 +18,9; -59,7 +61,7 @@ def run_mmmu_eval(; symbols: run_mmmu_eval, _run_vlm_mmmu_test
 
 ```diff
 diff -- python/sglang/srt/models/qwen3_vl.py
@@ -3677,11 +3556,6 @@ diff -- python/sglang/srt/models/qwen3_vl_moe.py
 diff -- python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py
 @@ -245,6 +245,18 @@ def __init__(self, model_runner: ModelRunner):
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/qwen3_vl.py` modified +41/-18; `python/sglang/srt/models/qwen3_vl_moe.py` modified +29/-8; `python/sglang/srt/model_executor/piecewise_cuda_graph_runner.py` modified +25/-1; `python/sglang/srt/managers/mm_utils.py` modified +13/-6
-  - tests: `test/manual/nightly/test_vlms_piecewise_cuda_graph.py` modified +5/-3
-- 验证与风险: 选中的变更文件包含测试 `test/manual/nightly/test_vlms_piecewise_cuda_graph.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #36411 - [Perf] Optimize Qwen3-VL unique-image serving on H100
 
@@ -3756,16 +3630,13 @@ diff -- python/sglang/srt/multimodal/processors/qwen_vl.py
 - 链接: https://github.com/sgl-project/sglang/pull/22839
 - 状态/时间: closed / 2026-09-15
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 5 个文件，+306/-0，可读 patch 389 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `test/registered/unit/configs/test_qwen3_vl_config.py` added +198/-0 (198 lines); hunks: -0,0 +1,198; symbols: TestQwen3VLConfigFromDict, test_qwen3vl_config_dict_conversion, test_qwen3vl_config_with_object, test_qwen3vl_moe_config_dict_conversion，涉及 `TestQwen3VLConfigFromDict, test_qwen3vl_config_dict_conversion, test_qwen3vl_config_with_object`；`python/sglang/srt/configs/qwen3_5.py` modified +71/-0 (71 lines); hunks: -78,6 +78,17 @@ class Qwen3_5Config(PretrainedConfig):; -112,6 +123,55 @@ class Qwen3_5MoeVisionConfig(Qwen3_5VisionConfig):; symbols: Qwen3_5Config, from_dict, __init__, Qwen3_5MoeVisionConfig，涉及 `Qwen3_5Config, from_dict, __init__`；`python/sglang/srt/configs/qwen3_vl.py` modified +30/-0 (30 lines); hunks: -236,6 +236,17 @@ class Qwen3VLConfig(PretrainedConfig):; -251,11 +262,15 @@ def __init__(; symbols: Qwen3VLConfig, from_dict, __init__, Qwen3VLMoeConfig，涉及 `Qwen3VLConfig, from_dict, __init__`；`python/sglang/srt/configs/__init__.py` modified +3/-0 (3 lines); hunks: -25,6 +25,7; -65,4 +66,6。
-- 代码 diff 细节:
-  - `test/registered/unit/configs/test_qwen3_vl_config.py` added +198/-0 (198 lines); hunks: -0,0 +1,198; symbols: TestQwen3VLConfigFromDict, test_qwen3vl_config_dict_conversion, test_qwen3vl_config_with_object, test_qwen3vl_moe_config_dict_conversion
-  - `python/sglang/srt/configs/qwen3_5.py` modified +71/-0 (71 lines); hunks: -78,6 +78,17 @@ class Qwen3_5Config(PretrainedConfig):; -112,6 +123,55 @@ class Qwen3_5MoeVisionConfig(Qwen3_5VisionConfig):; symbols: Qwen3_5Config, from_dict, __init__, Qwen3_5MoeVisionConfig
-  - `python/sglang/srt/configs/qwen3_vl.py` modified +30/-0 (30 lines); hunks: -236,6 +236,17 @@ class Qwen3VLConfig(PretrainedConfig):; -251,11 +262,15 @@ def __init__(; symbols: Qwen3VLConfig, from_dict, __init__, Qwen3VLMoeConfig
-  - `python/sglang/srt/configs/__init__.py` modified +3/-0 (3 lines); hunks: -25,6 +25,7; -65,4 +66,6
-  - `python/sglang/srt/utils/hf_transformers_utils.py` modified +4/-0 (4 lines); hunks: -87,6 +87,8; -121,6 +123,8
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+306/-0，可读补丁 389 行。
+
+- `test/registered/unit/configs/test_qwen3_vl_config.py` added +198/-0 (198 lines); hunks: -0,0 +1,198; symbols: TestQwen3VLConfigFromDict, test_qwen3vl_config_dict_conversion, test_qwen3vl_config_with_object, test_qwen3vl_moe_config_dict_conversion
+- `python/sglang/srt/configs/qwen3_5.py` modified +71/-0 (71 lines); hunks: -78,6 +78,17 @@ class Qwen3_5Config(PretrainedConfig):; -112,6 +123,55 @@ class Qwen3_5MoeVisionConfig(Qwen3_5VisionConfig):; symbols: Qwen3_5Config, from_dict, __init__, Qwen3_5MoeVisionConfig
+- `python/sglang/srt/configs/qwen3_vl.py` modified +30/-0 (30 lines); hunks: -236,6 +236,17 @@ class Qwen3VLConfig(PretrainedConfig):; -251,11 +262,15 @@ def __init__(; symbols: Qwen3VLConfig, from_dict, __init__, Qwen3VLMoeConfig
+- `python/sglang/srt/configs/__init__.py` modified +3/-0 (3 lines); hunks: -25,6 +25,7; -65,4 +66,6
+- `python/sglang/srt/utils/hf_transformers_utils.py` modified +4/-0 (4 lines); hunks: -87,6 +87,8; -121,6 +123,8
 
 ```diff
 diff -- test/registered/unit/configs/test_qwen3_vl_config.py
@@ -3787,11 +3658,6 @@ diff -- python/sglang/srt/configs/qwen3_5.py
 diff -- python/sglang/srt/configs/qwen3_vl.py
 @@ -236,6 +236,17 @@ class Qwen3VLConfig(PretrainedConfig):
 ```
-
-- 提取文件（未人工审阅）:
-  - tests: `test/registered/unit/configs/test_qwen3_vl_config.py` added +198/-0
-  - runtime: `python/sglang/srt/configs/qwen3_5.py` modified +71/-0; `python/sglang/srt/configs/qwen3_vl.py` modified +30/-0; `python/sglang/srt/configs/__init__.py` modified +3/-0; `python/sglang/srt/utils/hf_transformers_utils.py` modified +4/-0
-- 验证与风险: 选中的变更文件包含测试 `test/registered/unit/configs/test_qwen3_vl_config.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #43309 - [Fix] Adapt NPU Qwen-VL processor patch to transformers 5.19 resize() signature change
 
@@ -4150,6 +4016,197 @@ diff -- python/sglang/srt/models/qwen3_vl.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/models/qwen2_5_vl.py` modified +13/-62; `python/sglang/srt/models/qwen3_vl.py` modified +8/-4
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen2_5_vl.py`, `python/sglang/srt/models/qwen3_vl.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #57246 - [Perf] multimodal: Send token-space Qwen-VL pixel values in the model dtype
+
+- 链接: https://github.com/sgl-project/sglang/pull/57246
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/multimodal/token_space_mm_process/models/qwen_vl.py`；关联提交 `d7ed8b9892f9`
+- 自动提取（不是人工审计）: GitHub files API，6 个文件，+90/-2，可读补丁 174 行。
+
+- `python/sglang/srt/multimodal/token_space_mm_process/models/qwen_vl.py` modified +2/-0 (2 lines); hunks: -54,6 +54,8 @@ class QwenTokenSpaceServingSpec(TokenSpaceServingSpec):; symbols: QwenTokenSpaceServingSpec, __init__
+
+```diff
+diff -- python/sglang/srt/multimodal/token_space_mm_process/models/qwen_vl.py
+@@ -54,6 +54,8 @@ class QwenTokenSpaceServingSpec(TokenSpaceServingSpec):
++    # The legacy QwenVLImageProcessor serves these towers with the same flag.
++    pixel_values_in_model_dtype = True
+```
+
+### PR #54445 - [Fix] multimodal: Retry Qwen-VL video decode and resize on CPU after GPU OOM
+
+- 链接: https://github.com/sgl-project/sglang/pull/54445
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/multimodal/processors/qwen_vl.py`, `python/sglang/srt/multimodal/qwen_vl_media_processing.py`, `python/sglang/srt/multimodal/token_space_mm_process/models/qwen_vl.py`；关联提交 `d0a6574550a9`
+- 自动提取（不是人工审计）: GitHub files API，12 个文件，+744/-28，可读补丁 1011 行。
+
+- `python/sglang/srt/multimodal/qwen_vl_media_processing.py` modified +86/-6 (92 lines); hunks: -9,6 +9,12; -149,10 +155,72 @@ def smart_nframes(; symbols: smart_nframes, _decode_frames, _resize_frames, run
+- `python/sglang/srt/multimodal/token_space_mm_process/models/qwen_vl.py` modified +60/-12 (72 lines); hunks: -20,6 +20,7; -117,6 +118,10 @@ class QwenTokenSpaceProcessStrategy(TokenSpaceProcessStrate...; symbols: QwenTokenSpaceProcessStrategy, resolve_media_options, process_image, process_video
+- `python/sglang/srt/multimodal/processors/qwen_vl.py` modified +10/-2 (12 lines); hunks: -208,9 +208,13 @@ async def preprocess_video(; -1077,7 +1081,11 @@ async def _process_mm_data_uncached(; symbols: preprocess_video, _process_mm_data_uncached
+
+```diff
+diff -- python/sglang/srt/multimodal/qwen_vl_media_processing.py
+@@ -9,6 +9,12 @@
++from sglang.srt.multimodal.serving_preprocessing import (
++    is_cuda_out_of_memory,
++)
++from sglang.srt.multimodal.serving_preprocessing import (
++    retry_on_cpu_after_gpu_oom as retry_preprocess_on_cpu,
++)
+diff -- python/sglang/srt/multimodal/token_space_mm_process/models/qwen_vl.py
+@@ -20,6 +20,7 @@
++from sglang.srt.multimodal.serving_preprocessing import retry_on_cpu_after_gpu_oom
+@@ -117,6 +118,10 @@ class QwenTokenSpaceProcessStrategy(TokenSpaceProcessStrategy):
++    # As sglang.srt.multimodal.processors.qwen_vl.QwenVLImageProcessor for the
++    # same family: a video decode or resize that runs out of GPU memory retries
++    # on CPU instead of failing the request.
++    retry_on_cpu_after_gpu_oom = True
+diff -- python/sglang/srt/multimodal/processors/qwen_vl.py
+@@ -208,9 +208,13 @@ async def preprocess_video(
+```
+
+### PR #57313 - [Perf] multimodal: Encode a long Qwen3-VL video by frame group when the cache cannot hold it
+
+- 链接: https://github.com/sgl-project/sglang/pull/57313
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_vl.py`；关联提交 `002735cb4dd8`
+- 自动提取（不是人工审计）: GitHub files API，15 个文件，+1414/-12，可读补丁 1786 行。
+
+- `python/sglang/srt/models/qwen3_vl.py` modified +15/-3 (18 lines); hunks: -818,8 +818,12 @@ def fast_pos_embed_interpolate(self, grid_thw):; -1050,7 +1054,7 @@ def forward_with_cuda_graph(; symbols: fast_pos_embed_interpolate, forward_with_cuda_graph, check_not_image_generation_head, Qwen3VLForConditionalGeneration
+
+```diff
+diff -- python/sglang/srt/models/qwen3_vl.py
+@@ -818,8 +818,12 @@ def fast_pos_embed_interpolate(self, grid_thw):
+-        idx_tensor = torch.from_numpy(all_indices_np).to(device)
+-        weight_tensor = torch.from_numpy(all_weights_np).to(dtype=dtype, device=device)
++        # The driver stages a pageable non-blocking copy without waiting for queued
++        # work (measured up to 2 MB); pinning it first costs more per call.
++        idx_tensor = torch.from_numpy(all_indices_np).to(device, non_blocking=True)
++        weight_tensor = (
+```
+
+### PR #57288 - [Fix] multimodal: Bound token-space Qwen3-VL video GPU preprocessing by time chunks
+
+- 链接: https://github.com/sgl-project/sglang/pull/57288
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/multimodal/qwen_vl_media_processing.py`, `python/sglang/srt/multimodal/token_space_mm_process/models/qwen_vl.py`, `test/registered/unit/multimodal/test_qwen3_vl_video.py`；关联提交 `bccb72ee1647`
+- 自动提取（不是人工审计）: GitHub files API，11 个文件，+996/-91，可读补丁 1373 行。
+
+- `test/registered/unit/multimodal/test_qwen3_vl_video.py` modified +340/-0 (340 lines); hunks: -11,6 +11,8; -28,8 +30,13; symbols: test_item_size_within_the_qwen3_vl_budget_is_accepted, test_video_chunked_to_the_host_matches_one_whole_video_call, sample_on_device, process
+- `python/sglang/srt/multimodal/token_space_mm_process/models/qwen_vl.py` modified +225/-9 (234 lines); hunks: -1,4 +1,5; -17,9 +18,13; symbols: process_image, process_video, _bound_item_video_options
+- `python/sglang/srt/multimodal/qwen_vl_media_processing.py` modified +118/-12 (130 lines); hunks: -217,11 +217,25 @@ def _decode_frames(vr, indices, retry_on_cpu_after_gpu_oom):; -357,6 +371,26 @@ def preprocess_qwen3_vl_video_sync(; symbols: _decode_frames, _resize_frames, run, run_on_cpu
+
+```diff
+diff -- test/registered/unit/multimodal/test_qwen3_vl_video.py
+@@ -11,6 +11,8 @@
++from types import SimpleNamespace
++from unittest.mock import Mock, patch
+@@ -28,8 +30,13 @@
++    _GPU_VIDEO_CHUNK_BUDGET_BYTES,
++    qwen3_vl_video_gpu_chunk_frames,
++    qwen3_vl_video_gpu_chunks,
+diff -- python/sglang/srt/multimodal/token_space_mm_process/models/qwen_vl.py
+@@ -1,4 +1,5 @@
++import threading
+@@ -17,9 +18,13 @@
+-    preprocess_qwen3_vl_video_sync,
++    qwen3_vl_video_gpu_chunk_frames,
++    qwen3_vl_video_gpu_chunks,
++    qwen3_vl_video_gpu_resize_frames,
+diff -- python/sglang/srt/multimodal/qwen_vl_media_processing.py
+@@ -217,11 +217,25 @@ def _decode_frames(vr, indices, retry_on_cpu_after_gpu_oom):
+```
+
+### PR #57928 - [Perf] multimodal: Preprocess Qwen-VL videos on one thread off the event loop
+
+- 链接: https://github.com/sgl-project/sglang/pull/57928
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/multimodal/processors/qwen_vl.py`, `python/sglang/srt/multimodal/qwen_vl_media_processing.py`；关联提交 `91caef185ef1`
+- 自动提取（不是人工审计）: GitHub files API，19 个文件，+795/-120，可读补丁 1213 行。
+
+- `python/sglang/srt/multimodal/processors/qwen_vl.py` modified +76/-48 (124 lines); hunks: -2,8 +2,10; -220,6 +222,19 @@ async def preprocess_video(; symbols: preprocess_video, preprocess_videos_sync, QwenVLImageProcessor, __init__
+- `python/sglang/srt/multimodal/qwen_vl_media_processing.py` modified +28/-14 (42 lines); hunks: -19,6 +19,9; -220,22 +223,33 @@ def _decode_frames(vr, indices, retry_on_cpu_after_gpu_oom):; symbols: _decode_frames, _resize_frames, resize, run
+
+```diff
+diff -- python/sglang/srt/multimodal/processors/qwen_vl.py
+@@ -2,8 +2,10 @@
++from contextlib import nullcontext
++from functools import partial
+@@ -220,6 +222,19 @@ async def preprocess_video(
++def preprocess_videos_sync(
++    videos, video_config: dict, retry_on_cpu_after_gpu_oom: bool
++):
+diff -- python/sglang/srt/multimodal/qwen_vl_media_processing.py
+@@ -19,6 +19,9 @@
++# 32 of 400 720p frames take 1 GiB of GPU memory to resize where all of them take 6 GiB
++_GPU_RESIZE_CHUNK_FRAMES = 32
+@@ -220,22 +223,33 @@ def _decode_frames(vr, indices, retry_on_cpu_after_gpu_oom):
+-    """Resize frames, retrying on CPU after a GPU OOM when enabled."""
++    """Resize frames, retrying on CPU after a GPU OOM when enabled.
++    On a GPU, a long video resizes a chunk of frames at a time. Frames resize
+```
+
+### PR #61137 - [Perf] multimodal/cache: Pack lossless uint8 single-frame image patches for Qwen-VL
+
+- 链接: https://github.com/sgl-project/sglang/pull/61137
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen2_5_vl.py`, `python/sglang/srt/models/qwen2_vl.py`, `python/sglang/srt/models/qwen3_vl.py`, `python/sglang/srt/multimodal/processors/qwen_vl.py`；关联提交 `afcbc97df1a4`
+- 自动提取（不是人工审计）: GitHub files API，15 个文件，+2415/-74，可读补丁 2759 行。
+
+- `python/sglang/srt/multimodal/processors/qwen_vl.py` modified +229/-7 (236 lines); hunks: -38,6 +38,7; -47,6 +48,11; symbols: preprocess_videos_sync, _PackedImagePlan, _direct_uint8_qwen2_vl_classes, _is_uint8_rgb_media
+- `python/sglang/srt/models/qwen3_vl.py` modified +20/-3 (23 lines); hunks: -82,6 +82,11; -1611,11 +1616,13 @@ def _materialize_visual_items(; symbols: _materialize_visual_items
+- `python/sglang/srt/models/qwen2_5_vl.py` modified +3/-2 (5 lines); hunks: -77,6 +77,7; -765,8 +766,8 @@ def vision_warmup_items(self, *, num_images: int) -> List[Mu...; symbols: vision_warmup_items, get_image_feature
+- `python/sglang/srt/models/qwen2_vl.py` modified +3/-2 (5 lines); hunks: -58,6 +58,7; -414,8 +415,8 @@ def pad_input_ids(self, input_ids: array, mm_inputs: Multimo...; symbols: pad_input_ids, get_image_feature
+
+```diff
+diff -- python/sglang/srt/multimodal/processors/qwen_vl.py
+@@ -38,6 +38,7 @@
++    ExactGpuQwen2VLImageProcessor,
+@@ -47,6 +48,11 @@
++from sglang.srt.multimodal.packed_pixels import (
++    PACKED_PIXEL_PATCHES_KEY,
++    build_channel_lut_from_processor,
++    pack_affine_pixel_patches,
+diff -- python/sglang/srt/models/qwen3_vl.py
+@@ -82,6 +82,11 @@
++from sglang.srt.multimodal.packed_pixels import (
++    PACKED_PIXEL_PATCHES_KEY,
++    has_packed_pixel_patches,
++    materialize_pixel_features,
++)
+@@ -1611,11 +1616,13 @@ def _materialize_visual_items(
+diff -- python/sglang/srt/models/qwen2_5_vl.py
+@@ -77,6 +77,7 @@
+```
+
+### PR #58854 - [Fix] qwen3-moe: Load mixed expert layouts in Qwen3-VL and Omni
+
+- 链接: https://github.com/sgl-project/sglang/pull/58854
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/qwen3_omni_moe.py`, `python/sglang/srt/models/qwen3_vl_moe.py`；关联提交 `de1b14f36155`
+- 自动提取（不是人工审计）: GitHub files API，4 个文件，+168/-327，可读补丁 573 行。
+
+- `python/sglang/srt/models/qwen3_vl_moe.py` modified +108/-179 (287 lines); hunks: -16,6 +16,7; -168,40 +169,101 @@ def forward(; symbols: forward, load_fused_expert_weights, Qwen3MoeWeightLoader, __init__
+- `python/sglang/srt/models/qwen3_omni_moe.py` modified +11/-147 (158 lines); hunks: -36,20 +36,15; -525,155 +520,24 @@ def __init__(; symbols: __init__, load_weights
+
+```diff
+diff -- python/sglang/srt/models/qwen3_vl_moe.py
+@@ -16,6 +16,7 @@
++from functools import cached_property
+@@ -168,40 +169,101 @@ def forward(
+-def load_fused_expert_weights(
+-    name: str,
+-    params_dict: dict,
+-    loaded_weight: torch.Tensor,
+diff -- python/sglang/srt/models/qwen3_omni_moe.py
+@@ -36,20 +36,15 @@
+-from sglang.srt.layers.moe.fused_moe_triton.layer import FusedMoE
+-from sglang.srt.model_loader.auto_loader import VL_STACKED_MAPPING
+-from sglang.srt.model_loader.weight_utils import default_weight_loader
+-    QWEN_VL_FUSED_EXPERT_PARAMS_MAPPING,
+-    QWEN_VL_IGNORE_SUFFIXES,
++    Qwen3MoeWeightLoader,
+```
 
 ## 补漏结论
 

@@ -4,19 +4,19 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `python/tokenspeed/runtime/models/llama.py` | [#390](https://github.com/lightseekorg/tokenspeed/pull/390), [#593](https://github.com/lightseekorg/tokenspeed/pull/593), [#745](https://github.com/lightseekorg/tokenspeed/pull/745), [#890](https://github.com/lightseekorg/tokenspeed/pull/890), [#1008](https://github.com/lightseekorg/tokenspeed/pull/1008), [#1238](https://github.com/lightseekorg/tokenspeed/pull/1238), [#1299](https://github.com/lightseekorg/tokenspeed/pull/1299), [#1415](https://github.com/lightseekorg/tokenspeed/pull/1415), [#1772](https://github.com/lightseekorg/tokenspeed/pull/1772), [#2355](https://github.com/lightseekorg/tokenspeed/pull/2355), [#2547](https://github.com/lightseekorg/tokenspeed/pull/2547), [#2840](https://github.com/lightseekorg/tokenspeed/pull/2840), ... (17 total) |
-| `python/tokenspeed/runtime/models/llama_eagle3.py` | [#295](https://github.com/lightseekorg/tokenspeed/pull/295), [#390](https://github.com/lightseekorg/tokenspeed/pull/390), [#526](https://github.com/lightseekorg/tokenspeed/pull/526), [#596](https://github.com/lightseekorg/tokenspeed/pull/596), [#745](https://github.com/lightseekorg/tokenspeed/pull/745), [#751](https://github.com/lightseekorg/tokenspeed/pull/751), [#837](https://github.com/lightseekorg/tokenspeed/pull/837), [#890](https://github.com/lightseekorg/tokenspeed/pull/890), [#1008](https://github.com/lightseekorg/tokenspeed/pull/1008), [#1299](https://github.com/lightseekorg/tokenspeed/pull/1299), [#1772](https://github.com/lightseekorg/tokenspeed/pull/1772), [#2355](https://github.com/lightseekorg/tokenspeed/pull/2355), ... (14 total) |
-| `python/tokenspeed/runtime/models/llama_eagle4.py` | [#2547](https://github.com/lightseekorg/tokenspeed/pull/2547), [#3523](https://github.com/lightseekorg/tokenspeed/pull/3523), [#4012](https://github.com/lightseekorg/tokenspeed/pull/4012) |
+| `python/tokenspeed/runtime/models/llama.py` | [#390](https://github.com/lightseekorg/tokenspeed/pull/390), [#593](https://github.com/lightseekorg/tokenspeed/pull/593), [#745](https://github.com/lightseekorg/tokenspeed/pull/745), [#890](https://github.com/lightseekorg/tokenspeed/pull/890), [#1008](https://github.com/lightseekorg/tokenspeed/pull/1008), [#1238](https://github.com/lightseekorg/tokenspeed/pull/1238), [#1299](https://github.com/lightseekorg/tokenspeed/pull/1299), [#1415](https://github.com/lightseekorg/tokenspeed/pull/1415), [#1772](https://github.com/lightseekorg/tokenspeed/pull/1772), [#2355](https://github.com/lightseekorg/tokenspeed/pull/2355), [#2547](https://github.com/lightseekorg/tokenspeed/pull/2547), [#2840](https://github.com/lightseekorg/tokenspeed/pull/2840), ... (21 total) |
+| `python/tokenspeed/runtime/models/llama_eagle3.py` | [#295](https://github.com/lightseekorg/tokenspeed/pull/295), [#390](https://github.com/lightseekorg/tokenspeed/pull/390), [#526](https://github.com/lightseekorg/tokenspeed/pull/526), [#596](https://github.com/lightseekorg/tokenspeed/pull/596), [#745](https://github.com/lightseekorg/tokenspeed/pull/745), [#751](https://github.com/lightseekorg/tokenspeed/pull/751), [#837](https://github.com/lightseekorg/tokenspeed/pull/837), [#890](https://github.com/lightseekorg/tokenspeed/pull/890), [#1008](https://github.com/lightseekorg/tokenspeed/pull/1008), [#1299](https://github.com/lightseekorg/tokenspeed/pull/1299), [#1772](https://github.com/lightseekorg/tokenspeed/pull/1772), [#2355](https://github.com/lightseekorg/tokenspeed/pull/2355), ... (16 total) |
+| `python/tokenspeed/runtime/models/llama_eagle4.py` | [#2547](https://github.com/lightseekorg/tokenspeed/pull/2547), [#3523](https://github.com/lightseekorg/tokenspeed/pull/3523), [#4012](https://github.com/lightseekorg/tokenspeed/pull/4012), [#5183](https://github.com/lightseekorg/tokenspeed/pull/5183), [#5189](https://github.com/lightseekorg/tokenspeed/pull/5189) |
 | `test/runtime/models/test_llama_eagle3.py` | [#1415](https://github.com/lightseekorg/tokenspeed/pull/1415), [#2355](https://github.com/lightseekorg/tokenspeed/pull/2355) |
 | `test/runtime/models/test_llama_eagle4.py` | [#2547](https://github.com/lightseekorg/tokenspeed/pull/2547), [#3523](https://github.com/lightseekorg/tokenspeed/pull/3523) |
 | `test/runtime/models/test_llama_eagle4_draft_config.py` | [#4012](https://github.com/lightseekorg/tokenspeed/pull/4012) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c)（2026-12-12）
-- git 追溯 PR 数: 24
+- Git 时间线核对至 [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc)（2026-12-26）
+- git 追溯 PR 数: 28
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 24
+- 当前文档总 PR 数: 28
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -48,6 +48,10 @@
 | 2026-11-21 | [#3523](https://github.com/lightseekorg/tokenspeed/pull/3523) | merged | fix(eagle4): accept the decode_monokernel key startup sets on draft configs | `test/runtime/models/test_llama_eagle4.py`, `python/tokenspeed/runtime/models/llama_eagle4.py` |
 | 2026-11-26 | [#3667](https://github.com/lightseekorg/tokenspeed/pull/3667) | merged | feat(ascend): suspend and resume ACL graphs with torch-npu-memory-saver | `python/tokenspeed/runtime/models/llama_eagle3.py`, `python/tokenspeed/runtime/models/llama.py` |
 | 2026-12-01 | [#4012](https://github.com/lightseekorg/tokenspeed/pull/4012) | merged | fix(eagle4): accept draft_moe_quantization in the EAGLE-4 draft config | `test/runtime/models/test_llama_eagle4_draft_config.py`, `python/tokenspeed/runtime/models/llama_eagle4.py` |
+| 2026-12-22 | [#4351](https://github.com/lightseekorg/tokenspeed/pull/4351) | merged | feat(dflash,gdn): add adaptive verify with packed rejection sampling and GDN support | `python/tokenspeed/runtime/models/llama.py` |
+| 2026-12-23 | [#4444](https://github.com/lightseekorg/tokenspeed/pull/4444) | merged | refactor(models): share EAGLE3/DFLASH aux capture through a mixin with clearer capture-id errors | `python/tokenspeed/runtime/models/llama.py` |
+| 2026-12-25 | [#5183](https://github.com/lightseekorg/tokenspeed/pull/5183) | merged | refactor(runtime): reduce direct transformers dependencies | `python/tokenspeed/runtime/models/llama.py`, `python/tokenspeed/runtime/models/llama_eagle3.py`, `python/tokenspeed/runtime/models/llama_eagle4.py` |
+| 2026-12-25 | [#5189](https://github.com/lightseekorg/tokenspeed/pull/5189) | merged | refactor(config): localize model configs and typing protocols | `python/tokenspeed/runtime/models/llama.py`, `python/tokenspeed/runtime/models/llama_eagle3.py`, `python/tokenspeed/runtime/models/llama_eagle4.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -791,6 +795,98 @@ diff -- python/tokenspeed/runtime/models/llama_eagle4.py
   - tests: `test/runtime/models/test_llama_eagle4_draft_config.py` added +91/-0
   - runtime: `python/tokenspeed/runtime/models/llama_eagle4.py` modified +3/-0
 - 验证与风险: 选中的变更文件包含测试 `test/runtime/models/test_llama_eagle4_draft_config.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #4351 - feat(dflash,gdn): add adaptive verify with packed rejection sampling and GDN support
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4351
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/llama.py`；关联提交 `a976b9fcfc51`
+- 自动提取（不是人工审计）: GitHub files API，106 个文件，+10511/-222，可读补丁 12806 行。
+
+- `python/tokenspeed/runtime/models/llama.py` modified +2/-0 (2 lines); hunks: -204,6 +204,8 @@ class LlamaModel(BaseTransformerModel):; symbols: LlamaModel, LlamaForCausalLM
+
+```diff
+diff -- python/tokenspeed/runtime/models/llama.py
+@@ -204,6 +204,8 @@ class LlamaModel(BaseTransformerModel):
++    supports_packed_verify = True
+```
+
+### PR #4444 - refactor(models): share EAGLE3/DFLASH aux capture through a mixin with clearer capture-id errors
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4444
+- 状态/时间: merged / 2026-12-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/llama.py`；关联提交 `344cf2183ae9`
+- 自动提取（不是人工审计）: GitHub files API，16 个文件，+782/-116，可读补丁 1205 行。
+
+- `python/tokenspeed/runtime/models/llama.py` modified +2/-2 (4 lines); hunks: -40,6 +40,7; -203,11 +204,10 @@ class LlamaModel(BaseTransformerModel):; symbols: LlamaModel, LlamaForCausalLM, get_input_embeddings
+
+```diff
+diff -- python/tokenspeed/runtime/models/llama.py
+@@ -40,6 +40,7 @@
++    AuxCaptureCausalLMMixin,
+@@ -203,11 +204,10 @@ class LlamaModel(BaseTransformerModel):
+-class LlamaForCausalLM(BaseCausalLM):
++class LlamaForCausalLM(AuxCaptureCausalLMMixin, BaseCausalLM):
+-    supports_aux_capture = True
+```
+
+### PR #5183 - refactor(runtime): reduce direct transformers dependencies
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/5183
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/llama.py`, `python/tokenspeed/runtime/models/llama_eagle3.py`, `python/tokenspeed/runtime/models/llama_eagle4.py`；关联提交 `de5ac8150209`
+- 自动提取（不是人工审计）: GitHub files API，28 个文件，+344/-810，可读补丁 1626 行。
+
+- `python/tokenspeed/runtime/models/llama.py` modified +5/-1 (6 lines); hunks: -27,9 +27,10; -50,6 +51,9; symbols: LlamaAttention
+- `python/tokenspeed/runtime/models/llama_eagle3.py` modified +5/-1 (6 lines); hunks: -27,10 +27,10; -62,6 +62,10
+- `python/tokenspeed/runtime/models/llama_eagle4.py` modified +5/-1 (6 lines); hunks: -31,6 +31,7; -40,7 +41,6
+
+```diff
+diff -- python/tokenspeed/runtime/models/llama.py
+@@ -27,9 +27,10 @@
++from typing import TYPE_CHECKING
+-from transformers import LlamaConfig
+@@ -50,6 +51,9 @@
++if TYPE_CHECKING:
++    from transformers import LlamaConfig
+diff -- python/tokenspeed/runtime/models/llama_eagle3.py
+@@ -27,10 +27,10 @@
++from typing import TYPE_CHECKING
+-from transformers import LlamaConfig
+@@ -62,6 +62,10 @@
++if TYPE_CHECKING:
++    from transformers import LlamaConfig
+diff -- python/tokenspeed/runtime/models/llama_eagle4.py
+@@ -31,6 +31,7 @@
++from typing import TYPE_CHECKING
+@@ -40,7 +41,6 @@
+```
+
+### PR #5189 - refactor(config): localize model configs and typing protocols
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/5189
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/llama.py`, `python/tokenspeed/runtime/models/llama_eagle3.py`, `python/tokenspeed/runtime/models/llama_eagle4.py`；关联提交 `f950bed6b2d0`
+- 自动提取（不是人工审计）: GitHub files API，36 个文件，+765/-59，可读补丁 1152 行。
+
+- `python/tokenspeed/runtime/models/llama.py` modified +1/-1 (2 lines); hunks: -52,7 +52,7; symbols: LlamaAttention
+- `python/tokenspeed/runtime/models/llama_eagle3.py` modified +1/-1 (2 lines); hunks: -63,7 +63,7
+- `python/tokenspeed/runtime/models/llama_eagle4.py` modified +1/-1 (2 lines); hunks: -65,7 +65,7
+
+```diff
+diff -- python/tokenspeed/runtime/models/llama.py
+@@ -52,7 +52,7 @@
+-    from transformers import LlamaConfig
++    from tokenspeed.runtime.configs.protocols import ConfigLike as LlamaConfig
+diff -- python/tokenspeed/runtime/models/llama_eagle3.py
+@@ -63,7 +63,7 @@
+-    from transformers import LlamaConfig
++    from tokenspeed.runtime.configs.protocols import ConfigLike as LlamaConfig
+diff -- python/tokenspeed/runtime/models/llama_eagle4.py
+@@ -65,7 +65,7 @@
+-    from transformers import LlamaConfig
++    from tokenspeed.runtime.configs.protocols import ConfigLike as LlamaConfig
+```
 
 ## 补漏结论
 

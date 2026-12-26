@@ -5,14 +5,16 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `examples/generate/multimodal/mistral-small_offline.py` | no retained PR matched this path |
-| `examples/tool_chat_template_mistral.jinja` | no retained PR matched this path |
-| `examples/tool_chat_template_mistral3.jinja` | no retained PR matched this path |
-| `examples/tool_chat_template_mistral_parallel.jinja` | no retained PR matched this path |
+| `examples/tool_chat_template_mistral.jinja` | [#5649](https://github.com/vllm-project/vllm/pull/5649) |
+| `examples/tool_chat_template_mistral3.jinja` | [#17195](https://github.com/vllm-project/vllm/pull/17195), [#17644](https://github.com/vllm-project/vllm/pull/17644) |
+| `examples/tool_chat_template_mistral_parallel.jinja` | [#5649](https://github.com/vllm-project/vllm/pull/5649) |
 | `recipes/models/mistralai/Ministral-3-14B-Instruct-2512.yaml` | no retained PR matched this path |
 | `recipes/models/mistralai/Ministral-3-8B-Reasoning-2512.yaml` | no retained PR matched this path |
 | `recipes/models/mistralai/Mistral-Large-3-675B-Instruct-2512.yaml` | no retained PR matched this path |
 | `recipes/models/mistralai/Mistral-Medium-3.5-128B.yaml` | no retained PR matched this path |
 | `recipes/models/mistralai/Mistral-Small-4-119B-2603.yaml` | no retained PR matched this path |
+| `recipes/models/mistralai/NemoChonk-Flash-422B-A24B-Preview.yaml` | [#75326](https://github.com/vllm-project/vllm/pull/75326) |
+| `recipes/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.yaml` | [#75326](https://github.com/vllm-project/vllm/pull/75326), [#75682](https://github.com/vllm-project/vllm/pull/75682) |
 | `recipes/models/mistralai/Voxtral-Mini-4B-Realtime-2602.yaml` | no retained PR matched this path |
 | `rust/src/parser/src/reasoning/mistral.rs` | [#48013](https://github.com/vllm-project/vllm/pull/48013) |
 | `rust/src/parser/src/tool/json/mistral.rs` | [#69601](https://github.com/vllm-project/vllm/pull/69601), [#72919](https://github.com/vllm-project/vllm/pull/72919) |
@@ -21,24 +23,28 @@
 | `tests/entrypoints/e2e/tool_use/mistral/conftest.py` | no retained PR matched this path |
 | `tests/entrypoints/e2e/tool_use/mistral/test_mistral_tool_calls.py` | no retained PR matched this path |
 | `tests/entrypoints/e2e/tool_use/mistral/utils.py` | no retained PR matched this path |
-| `tests/model_executor/test_mistral_large_3_eagle.py` | [#67515](https://github.com/vllm-project/vllm/pull/67515) |
+| `tests/evals/gsm8k/configs/Mistral-5-Nano-MTP.yaml` | [#77340](https://github.com/vllm-project/vllm/pull/77340) |
+| `tests/model_executor/test_mistral_large_3_eagle.py` | [#45217](https://github.com/vllm-project/vllm/pull/45217), [#65449](https://github.com/vllm-project/vllm/pull/65449), [#67515](https://github.com/vllm-project/vllm/pull/67515) |
 | `tests/models/fixtures/ministral_3b_chat.json` | no retained PR matched this path |
-| `tests/models/fixtures/mistral_small_3_chat.json` | no retained PR matched this path |
-| `tests/models/language/generation/test_mistral.py` | no retained PR matched this path |
+| `tests/models/fixtures/mistral_small_3_chat.json` | [#14977](https://github.com/vllm-project/vllm/pull/14977) |
+| `tests/models/language/generation/test_mistral.py` | [#20093](https://github.com/vllm-project/vllm/pull/20093), [#28659](https://github.com/vllm-project/vllm/pull/28659), [#29918](https://github.com/vllm-project/vllm/pull/29918), [#48629](https://github.com/vllm-project/vllm/pull/48629), [#48947](https://github.com/vllm-project/vllm/pull/48947) |
+| `tests/models/mistral/clipstral/test_clipstral.py` | no retained PR matched this path |
+| `tests/models/mistral/mistral5/nvidia/test_all_reduce_wide_residual.py` | [#76861](https://github.com/vllm-project/vllm/pull/76861) |
 | `tests/models/mistral/test_fused_ops.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#67984](https://github.com/vllm-project/vllm/pull/67984), [#68103](https://github.com/vllm-project/vllm/pull/68103) |
+| `tests/models/mistral/test_mistral5.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716), [#76945](https://github.com/vllm-project/vllm/pull/76945), [#76948](https://github.com/vllm-project/vllm/pull/76948) |
 | `tests/models/mistral/test_ml4_compressed_tensors.py` | [#71088](https://github.com/vllm-project/vllm/pull/71088) |
 | `tests/models/mistral/test_ml4_dspark.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `tests/models/multimodal/processing/test_mistral3.py` | no retained PR matched this path |
-| `tests/parser/mistral/__init__.py` | no retained PR matched this path |
-| `tests/parser/mistral/test_reasoning.py` | no retained PR matched this path |
-| `tests/parser/mistral/test_tool_calls.py` | no retained PR matched this path |
-| `tests/renderers/test_mistral.py` | [#70646](https://github.com/vllm-project/vllm/pull/70646) |
-| `tests/tokenizers_/test_mistral.py` | no retained PR matched this path |
-| `vllm/model_executor/models/mistral.py` | no retained PR matched this path |
-| `vllm/model_executor/models/mistral3.py` | [#72726](https://github.com/vllm-project/vllm/pull/72726) |
-| `vllm/model_executor/models/mistral_eagle.py` | no retained PR matched this path |
-| `vllm/model_executor/models/mistral_large_3.py` | no retained PR matched this path |
-| `vllm/model_executor/models/mistral_large_3_eagle.py` | [#67515](https://github.com/vllm-project/vllm/pull/67515) |
+| `tests/models/multimodal/processing/test_mistral3.py` | [#52874](https://github.com/vllm-project/vllm/pull/52874), [#53758](https://github.com/vllm-project/vllm/pull/53758), [#57531](https://github.com/vllm-project/vllm/pull/57531) |
+| `tests/parser/mistral/__init__.py` | [#48947](https://github.com/vllm-project/vllm/pull/48947) |
+| `tests/parser/mistral/test_reasoning.py` | [#48947](https://github.com/vllm-project/vllm/pull/48947) |
+| `tests/parser/mistral/test_tool_calls.py` | [#48947](https://github.com/vllm-project/vllm/pull/48947), [#54844](https://github.com/vllm-project/vllm/pull/54844), [#64169](https://github.com/vllm-project/vllm/pull/64169), [#65118](https://github.com/vllm-project/vllm/pull/65118), [#75904](https://github.com/vllm-project/vllm/pull/75904) |
+| `tests/renderers/test_mistral.py` | [#63812](https://github.com/vllm-project/vllm/pull/63812), [#64861](https://github.com/vllm-project/vllm/pull/64861), [#70646](https://github.com/vllm-project/vllm/pull/70646), [#75904](https://github.com/vllm-project/vllm/pull/75904) |
+| `tests/tokenizers_/test_mistral.py` | [#29757](https://github.com/vllm-project/vllm/pull/29757), [#38150](https://github.com/vllm-project/vllm/pull/38150), [#41658](https://github.com/vllm-project/vllm/pull/41658), [#44622](https://github.com/vllm-project/vllm/pull/44622), [#48947](https://github.com/vllm-project/vllm/pull/48947), [#55735](https://github.com/vllm-project/vllm/pull/55735), [#63812](https://github.com/vllm-project/vllm/pull/63812), [#64169](https://github.com/vllm-project/vllm/pull/64169) |
+| `vllm/model_executor/models/mistral.py` | [#1196](https://github.com/vllm-project/vllm/pull/1196), [#1220](https://github.com/vllm-project/vllm/pull/1220), [#1254](https://github.com/vllm-project/vllm/pull/1254), [#1303](https://github.com/vllm-project/vllm/pull/1303), [#2868](https://github.com/vllm-project/vllm/pull/2868), [#32780](https://github.com/vllm-project/vllm/pull/32780), [#33095](https://github.com/vllm-project/vllm/pull/33095), [#48629](https://github.com/vllm-project/vllm/pull/48629) |
+| `vllm/model_executor/models/mistral3.py` | [#15505](https://github.com/vllm-project/vllm/pull/15505), [#15950](https://github.com/vllm-project/vllm/pull/15950), [#17270](https://github.com/vllm-project/vllm/pull/17270), [#17428](https://github.com/vllm-project/vllm/pull/17428), [#21945](https://github.com/vllm-project/vllm/pull/21945), [#33939](https://github.com/vllm-project/vllm/pull/33939), [#36928](https://github.com/vllm-project/vllm/pull/36928), [#52874](https://github.com/vllm-project/vllm/pull/52874), [#53758](https://github.com/vllm-project/vllm/pull/53758), [#56277](https://github.com/vllm-project/vllm/pull/56277), [#57531](https://github.com/vllm-project/vllm/pull/57531), [#71968](https://github.com/vllm-project/vllm/pull/71968), ... (13 total) |
+| `vllm/model_executor/models/mistral_eagle.py` | [#41024](https://github.com/vllm-project/vllm/pull/41024) |
+| `vllm/model_executor/models/mistral_large_3.py` | [#29757](https://github.com/vllm-project/vllm/pull/29757), [#48153](https://github.com/vllm-project/vllm/pull/48153) |
+| `vllm/model_executor/models/mistral_large_3_eagle.py` | [#29757](https://github.com/vllm-project/vllm/pull/29757), [#36163](https://github.com/vllm-project/vllm/pull/36163), [#37232](https://github.com/vllm-project/vllm/pull/37232), [#45217](https://github.com/vllm-project/vllm/pull/45217), [#48153](https://github.com/vllm-project/vllm/pull/48153), [#57633](https://github.com/vllm-project/vllm/pull/57633), [#65449](https://github.com/vllm-project/vllm/pull/65449), [#67515](https://github.com/vllm-project/vllm/pull/67515) |
 | `vllm/models/mistral/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/amd/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/amd/attention.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
@@ -50,33 +56,42 @@
 | `vllm/models/mistral/amd/ops/layernorm.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/amd/ops/ssmax.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/amd/ssmax.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/clipstral/__init__.py` | no retained PR matched this path |
+| `vllm/models/mistral/clipstral/configs.py` | no retained PR matched this path |
+| `vllm/models/mistral/clipstral/model.py` | no retained PR matched this path |
+| `vllm/models/mistral/clipstral/processing.py` | no retained PR matched this path |
+| `vllm/models/mistral/clipstral/video.py` | no retained PR matched this path |
 | `vllm/models/mistral/common/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/common/layer_pattern.py` | [#75326](https://github.com/vllm-project/vllm/pull/75326), [#75716](https://github.com/vllm-project/vllm/pull/75716) |
 | `vllm/models/mistral/common/layer_spec.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
 | `vllm/models/mistral/common/rope.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
+| `vllm/models/mistral/mistral5/__init__.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716) |
+| `vllm/models/mistral/mistral5/nvidia/__init__.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716) |
+| `vllm/models/mistral/mistral5/nvidia/_all_reduce_wide_residual_cutedsl.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716), [#76861](https://github.com/vllm-project/vllm/pull/76861) |
+| `vllm/models/mistral/mistral5/nvidia/all_reduce_wide_residual.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716), [#76861](https://github.com/vllm-project/vllm/pull/76861), [#76948](https://github.com/vllm-project/vllm/pull/76948) |
+| `vllm/models/mistral/mistral5/nvidia/gdp.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716), [#76066](https://github.com/vllm-project/vllm/pull/76066) |
+| `vllm/models/mistral/mistral5/nvidia/gdp_decode_prep.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716), [#76066](https://github.com/vllm-project/vllm/pull/76066) |
+| `vllm/models/mistral/mistral5/nvidia/gdp_log_decay.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716) |
+| `vllm/models/mistral/mistral5/nvidia/indexer.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716) |
+| `vllm/models/mistral/mistral5/nvidia/mlp.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716), [#76066](https://github.com/vllm-project/vllm/pull/76066) |
+| `vllm/models/mistral/mistral5/nvidia/model.py` | [#71968](https://github.com/vllm-project/vllm/pull/71968), [#75716](https://github.com/vllm-project/vllm/pull/75716), [#76861](https://github.com/vllm-project/vllm/pull/76861) |
+| `vllm/models/mistral/mistral5/nvidia/moe.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716), [#76066](https://github.com/vllm-project/vllm/pull/76066) |
+| `vllm/models/mistral/mistral5/nvidia/mtp.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716), [#75718](https://github.com/vllm-project/vllm/pull/75718) |
+| `vllm/models/mistral/mistral5/nvidia/sp_residual.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716), [#76066](https://github.com/vllm-project/vllm/pull/76066) |
+| `vllm/models/mistral/mistral5/nvidia/sparse_mqa.py` | [#75682](https://github.com/vllm-project/vllm/pull/75682), [#75716](https://github.com/vllm-project/vllm/pull/75716) |
+| `vllm/models/mistral/mistral5/nvidia/sparse_mqa_fp8_cache.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716) |
+| `vllm/models/mistral/mistral5/nvidia/sparse_mqa_triton.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716) |
+| `vllm/models/mistral/mistral5/nvidia/wide_residual.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716), [#76066](https://github.com/vllm-project/vllm/pull/76066) |
+| `vllm/models/mistral/mistral5/quant_config.py` | [#75716](https://github.com/vllm-project/vllm/pull/75716) |
 | `vllm/models/mistral/nvidia/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `vllm/models/mistral/nvidia/attention.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `vllm/models/mistral/nvidia/indexer.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534), [#68103](https://github.com/vllm-project/vllm/pull/68103) |
-| `vllm/models/mistral/nvidia/mlp.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `vllm/models/mistral/nvidia/moe.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `vllm/models/mistral/nvidia/ops/__init__.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `vllm/models/mistral/nvidia/ops/indexer.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `vllm/models/mistral/nvidia/ops/layernorm.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `vllm/models/mistral/nvidia/ops/ssmax.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `vllm/models/mistral/nvidia/ssmax.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `vllm/parser/mistral.py` | no retained PR matched this path |
-| `vllm/reasoning/mistral_reasoning_parser.py` | no retained PR matched this path |
-| `vllm/renderers/mistral.py` | no retained PR matched this path |
-| `vllm/tokenizers/mistral.py` | [#70646](https://github.com/vllm-project/vllm/pull/70646) |
-| `vllm/tool_parsers/mistral_tool_parser.py` | no retained PR matched this path |
-| `vllm/transformers_utils/configs/mistral.py` | [#64534](https://github.com/vllm-project/vllm/pull/64534) |
-| `vllm/utils/mistral.py` | no retained PR matched this path |
+| ... | 16 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 10
-- Extra PRs preserved from existing docs: 79
-- Total PRs in this document: 89
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 87
+- Extra PRs preserved from existing docs: 15
+- Total PRs in this document: 102
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -173,6 +188,19 @@
 | 2026-12-02 | [#71088](https://github.com/vllm-project/vllm/pull/71088) | merged | [Bugfix][Mistral] Skip KV-cache quantization params in the Mistral Large 4 loader check | `tests/models/mistral/test_ml4_compressed_tensors.py`, `vllm/models/mistral/mistral_large4/nvidia/model.py` |
 | 2026-12-09 | [#72726](https://github.com/vllm-project/vllm/pull/72726) | merged | [MM][LoRA] Support tower and connector LoRA for Mistral3 | `vllm/model_executor/models/mistral3.py` |
 | 2026-12-10 | [#72919](https://github.com/vllm-project/vllm/pull/72919) | merged | [Rust Frontend] Support pre-v11 Mistral tool calling with Python parity | `rust/src/parser/src/tool/json/mistral.rs`, `rust/src/parser/src/tool/mistral.rs` |
+| 2026-12-18 | [#75326](https://github.com/vllm-project/vllm/pull/75326) | merged | [Model] Add Mistral 5 NemoChonk (Nano and Flash) | `vllm/transformers_utils/configs/mistral.py`, `recipes/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.yaml`, `recipes/models/mistralai/NemoChonk-Flash-422B-A24B-Preview.yaml` |
+| 2026-12-19 | [#75716](https://github.com/vllm-project/vllm/pull/75716) | merged | [Model] Rename Mistral Large 5 to Mistral 5 | `tests/models/mistral/test_mistral5.py`, `vllm/models/mistral/mistral5/nvidia/model.py`, `vllm/transformers_utils/configs/mistral.py` |
+| 2026-12-19 | [#48629](https://github.com/vllm-project/vllm/pull/48629) | merged | [Bugfix][Model] Fix missing Ministral3 query scaling with Transformers configs | `tests/models/language/generation/test_mistral.py`, `vllm/model_executor/models/mistral.py` |
+| 2026-12-19 | [#75682](https://github.com/vllm-project/vllm/pull/75682) | merged | [Model] Mistral 5 NemoChonk Nano on DGX Spark and RTX Blackwell | `recipes/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.yaml`, `vllm/models/mistral/mistral5/nvidia/sparse_mqa.py` |
+| 2026-12-20 | [#75904](https://github.com/vllm-project/vllm/pull/75904) | merged | [Bugfix][Mistral] Avoid mutating or dumping messages tool_calls in Mistral serving | `tests/parser/mistral/test_tool_calls.py`, `tests/renderers/test_mistral.py`, `vllm/parser/mistral.py` |
+| 2026-12-20 | [#71968](https://github.com/vllm-project/vllm/pull/71968) | merged | [Model][Perf] Support encoder data parallel for Pixtral and Mistral 3+ | `vllm/model_executor/models/mistral3.py`, `vllm/models/mistral/mistral5/nvidia/model.py` |
+| 2026-12-22 | [#75718](https://github.com/vllm-project/vllm/pull/75718) | merged | [Bugfix][Spec Decode] Mistral 5 MTP: feed the shortcut MoE the pre-attention residual | `vllm/models/mistral/mistral5/nvidia/mtp.py` |
+| 2026-12-23 | [#76945](https://github.com/vllm-project/vllm/pull/76945) | merged | [Bugfix][Mistral5] Replace B300 MoE tactics that can hang in FlashInfer | `tests/models/mistral/test_mistral5.py`, `vllm/model_executor/layers/fused_moe/experts/flashinfer_cutedsl_configs/E=512,top_k=10,H=1536,N=1792,device_name=NVIDIA_B300,dtype=w4a8.json`, `vllm/model_executor/layers/fused_moe/experts/flashinfer_cutedsl_configs/E=512,top_k=10,H=768,N=2048,device_name=NVIDIA_B300,dtype=w4a8.json` |
+| 2026-12-23 | [#76066](https://github.com/vllm-project/vllm/pull/76066) | merged | [Perf][Mistral5] SM103 Triton tuning, fused routed-expert AR+RMSNorm, and GDP MTP verify glue | `vllm/models/mistral/mistral5/nvidia/gdp_decode_prep.py`, `vllm/models/mistral/mistral5/nvidia/moe.py`, `vllm/models/mistral/mistral5/nvidia/gdp.py` |
+| 2026-12-24 | [#76948](https://github.com/vllm-project/vllm/pull/76948) | merged | [Bugfix][Mistral5] Skip the fused all-reduce wide residual without a shared symmetric-memory fabric | `tests/models/mistral/test_mistral5.py`, `vllm/models/mistral/mistral5/nvidia/all_reduce_wide_residual.py` |
+| 2026-12-24 | [#76861](https://github.com/vllm-project/vllm/pull/76861) | merged | [Perf][Mistral5] Fuse the TP all-reduce with the wide residual for BF16 streams | `tests/models/mistral/mistral5/nvidia/test_all_reduce_wide_residual.py`, `vllm/models/mistral/mistral5/nvidia/_all_reduce_wide_residual_cutedsl.py`, `vllm/models/mistral/mistral5/nvidia/all_reduce_wide_residual.py` |
+| 2026-12-24 | [#64861](https://github.com/vllm-project/vllm/pull/64861) | merged | [Bugfix] Require mistral-common 1.13.1 for `developer` role support | `tests/renderers/test_mistral.py` |
+| 2026-12-24 | [#77340](https://github.com/vllm-project/vllm/pull/77340) | merged | [CI][Mistral5] Add a nightly GSM8K eval for Mistral 5 Nano on one B200 | `tests/evals/gsm8k/configs/Mistral-5-Nano-MTP.yaml` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1022,16 +1050,16 @@ diff -- vllm/reasoning/mistral_reasoning_parser.py
 - Link: https://github.com/vllm-project/vllm/pull/30588
 - Status/date: closed / 2025-12-15
 - Trace source: preserved from an explicit existing history/skill citation
-- Extracted diff scope (not a manual audit): GitHub Pull Request files API returned 241 files, +6757/-2646, 15228 readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-- Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-- Key implementation inventory (machine-extracted): `vllm/model_executor/models/audioflamingo3.py` added +639/-0 (639 lines); hunks: -0,0 +1,639; symbols: AudioFlamingo3FeatureInputs, AudioFlamingo3EmbeddingInputs, AudioFlamingo3Encoder, __init__, touching `AudioFlamingo3FeatureInputs, AudioFlamingo3EmbeddingInputs, AudioFlamingo3Encoder`; `vllm/model_executor/models/bagel.py` added +584/-0 (584 lines); hunks: -0,0 +1,584; symbols: BagelImagePixelInputs, BagelVisionMLP, __init__, forward, touching `BagelImagePixelInputs, BagelVisionMLP, __init__`; `vllm/model_executor/models/qwen3_vl.py` modified +448/-34 (482 lines); hunks: -50,7 +50,7; -67,12 +67,19; symbols: __init__, forward, touching `__init__, forward`; `tests/models/multimodal/generation/test_vit_backend_functionality.py` added +434/-0 (434 lines); hunks: -0,0 +1,434; symbols: build_dots_ocr_prompt, build_processor_prompt, build_ovis_prompt, build_qwen2_5_video_prompt, touching `build_dots_ocr_prompt, build_processor_prompt, build_ovis_prompt`.
-- Code diff details:
-  - `vllm/model_executor/models/audioflamingo3.py` added +639/-0 (639 lines); hunks: -0,0 +1,639; symbols: AudioFlamingo3FeatureInputs, AudioFlamingo3EmbeddingInputs, AudioFlamingo3Encoder, __init__
-  - `vllm/model_executor/models/bagel.py` added +584/-0 (584 lines); hunks: -0,0 +1,584; symbols: BagelImagePixelInputs, BagelVisionMLP, __init__, forward
-  - `vllm/model_executor/models/qwen3_vl.py` modified +448/-34 (482 lines); hunks: -50,7 +50,7; -67,12 +67,19; symbols: __init__, forward
-  - `tests/models/multimodal/generation/test_vit_backend_functionality.py` added +434/-0 (434 lines); hunks: -0,0 +1,434; symbols: build_dots_ocr_prompt, build_processor_prompt, build_ovis_prompt, build_qwen2_5_video_prompt
-  - `tests/entrypoints/openai/test_sparse_tensor_validation.py` added +342/-0 (342 lines); hunks: -0,0 +1,342; symbols: _encode_tensor, _create_malicious_sparse_tensor, _create_valid_sparse_tensor, _create_valid_dense_tensor
-- Key code excerpts:
+- Generated inventory (not a manual audit): GitHub files API, 241 files, +6757/-2646, 15228 patch lines available.
+
+- `vllm/model_executor/models/audioflamingo3.py` added +639/-0 (639 lines); hunks: -0,0 +1,639; symbols: AudioFlamingo3FeatureInputs, AudioFlamingo3EmbeddingInputs, AudioFlamingo3Encoder, __init__
+- `vllm/model_executor/models/bagel.py` added +584/-0 (584 lines); hunks: -0,0 +1,584; symbols: BagelImagePixelInputs, BagelVisionMLP, __init__, forward
+- `vllm/model_executor/models/qwen3_vl.py` modified +448/-34 (482 lines); hunks: -50,7 +50,7; -67,12 +67,19; symbols: __init__, forward
+- `tests/models/multimodal/generation/test_vit_backend_functionality.py` added +434/-0 (434 lines); hunks: -0,0 +1,434; symbols: build_dots_ocr_prompt, build_processor_prompt, build_ovis_prompt, build_qwen2_5_video_prompt
+- `tests/entrypoints/openai/test_sparse_tensor_validation.py` added +342/-0 (342 lines); hunks: -0,0 +1,342; symbols: _encode_tensor, _create_malicious_sparse_tensor, _create_valid_sparse_tensor, _create_valid_dense_tensor
+- `vllm/attention/layers/mm_encoder_attention.py` added +284/-0 (284 lines); hunks: -0,0 +1,284; symbols: maybe_get_vit_flash_attn_backend, MMEncoderAttention, __init__, enabled
+- `vllm/model_executor/layers/quantization/fp8.py` modified +157/-92 (249 lines); hunks: -137,7 +137,7 @@ def get_fp8_moe_backend(; -148,7 +148,7 @@ def get_fp8_moe_backend(; symbols: get_fp8_moe_backend, get_quant_method, create_weights
+- `tests/models/multimodal/generation/test_whisper.py` modified +123/-111 (234 lines); hunks: -1,166 +1,178; symbols: use_spawn_for_whisper, run_test, input_audios, test_models
 
 ```diff
 diff -- vllm/model_executor/models/audioflamingo3.py
@@ -1053,11 +1081,6 @@ diff -- vllm/model_executor/models/bagel.py
 diff -- vllm/model_executor/models/qwen3_vl.py
 @@ -50,7 +50,7 @@
 ```
-
-- Extracted files (not manually reviewed):
-  - runtime: `vllm/model_executor/models/audioflamingo3.py` added +639/-0; `vllm/model_executor/models/bagel.py` added +584/-0; `vllm/model_executor/models/qwen3_vl.py` modified +448/-34; `vllm/attention/layers/mm_encoder_attention.py` added +284/-0; `vllm/model_executor/layers/quantization/fp8.py` modified +157/-92
-  - tests: `tests/models/multimodal/generation/test_vit_backend_functionality.py` added +434/-0; `tests/entrypoints/openai/test_sparse_tensor_validation.py` added +342/-0; `tests/models/multimodal/generation/test_whisper.py` modified +123/-111
-- Risk and verification: The selected diff files include tests in `tests/models/multimodal/generation/test_vit_backend_functionality.py`, `tests/entrypoints/openai/test_sparse_tensor_validation.py`, `tests/models/multimodal/generation/test_whisper.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
 
 ### PR #30724 - Fix edge case Mistral tool parser
 
@@ -3166,6 +3189,379 @@ diff -- rust/src/parser/src/tool/mistral.rs
 - Extracted files (not manually reviewed):
   - other: `rust/src/parser/src/tool/json/mistral.rs` modified +574/-27; `rust/src/parser/src/tool/mistral.rs` modified +4/-9
 - Risk and verification: No explicit test appears among the selected files; future edits should add or run model loading, short generation, and parser/multimodal regression checks.
+
+### PR #75326 - [Model] Add Mistral 5 NemoChonk (Nano and Flash)
+
+- Link: https://github.com/vllm-project/vllm/pull/75326
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/mistralai/NemoChonk-Flash-422B-A24B-Preview.yaml`, `recipes/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.yaml`, `vllm/models/mistral/common/layer_pattern.py`, `vllm/transformers_utils/configs/mistral.py`; associated commits `ca8a384c54e9`
+- Generated inventory (not a manual audit): GitHub files API, 57 files, +12146/-50, 12728 patch lines available.
+
+- `vllm/transformers_utils/configs/mistral.py` modified +334/-6 (340 lines); hunks: -4,21 +4,44; -27,11 +50,16 @@ def adapt_config_dict(; symbols: MistralLarge5Config, is_moe_layer, adapt_config_dict
+- `recipes/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.yaml` added +152/-0 (152 lines); hunks: -0,0 +1,152
+- `recipes/models/mistralai/NemoChonk-Flash-422B-A24B-Preview.yaml` added +149/-0 (149 lines); hunks: -0,0 +1,149
+- `vllm/models/mistral/common/layer_pattern.py` added +125/-0 (125 lines); hunks: -0,0 +1,125; symbols: parse_hybrid_layer_pattern, blocks_of_sublayers, MistralLarge5LayerSpec, is_linear_attention
+
+```diff
+diff -- vllm/transformers_utils/configs/mistral.py
+@@ -4,21 +4,44 @@
++import torch
++from vllm.models.mistral.common.layer_pattern import parse_hybrid_layer_pattern
++class MistralLarge5Config(PreTrainedConfig):
++    """PreTrainedConfig subclass for Mistral Large 5 with per-layer MoE lookup.
++    ML5 interleaves dense, no-FFN, and MoE blocks across the trunk, so
++    `first_k_dense_replace` alone cannot identify which layers are MoE for
+diff -- recipes/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.yaml
+@@ -0,0 +1,152 @@
++# yaml-language-server: $schema=https://recipes.vllm.ai/recipe.schema.json
++meta:
++  title: "Mistral 5 Nano NemoChonk 95B-A7B (Preview)"
++  slug: "nemochonk-nano-95b-a7b-preview"
++  provider: "Mistral AI"
++  description: "Mistral 5 Nano Preview: a 95B-total / 6.7B-active multimodal reasoning MoE with linear and sparse attention, a 1M-token context window and built-in MTP, in MXFP4 o
+diff -- recipes/models/mistralai/NemoChonk-Flash-422B-A24B-Preview.yaml
+@@ -0,0 +1,149 @@
+```
+
+### PR #75716 - [Model] Rename Mistral Large 5 to Mistral 5
+
+- Link: https://github.com/vllm-project/vllm/pull/75716
+- Status/date: merged / 2026-12-19
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/mistral/test_mistral5.py`, `vllm/models/mistral/common/layer_pattern.py`, `vllm/models/mistral/mistral5/__init__.py`, `vllm/models/mistral/mistral5/nvidia/__init__.py`, `vllm/models/mistral/mistral5/nvidia/_all_reduce_wide_residual_cutedsl.py` and 21 files; associated commits `f29d4b85cbd2`
+- Generated inventory (not a manual audit): GitHub files API, 33 files, +368/-372, 2262 patch lines available.
+
+- `tests/models/mistral/test_mistral5.py` renamed +118/-120 (238 lines); hunks: -1,6 +1,6; -13,46 +13,46; symbols: _ml5_flash_params, _mistral5_flash_params, test_ml5_flash_pattern_parsing
+- `vllm/models/mistral/mistral5/nvidia/model.py` renamed +43/-45 (88 lines); hunks: -1,19 +1,19; -67,21 +67,21; symbols: make_empty_intermediate_tensors, _map_ml5_layer_subname, _map_mistral5_layer_subname, map_ml5_weight_name
+- `vllm/transformers_utils/configs/mistral.py` modified +37/-39 (76 lines); hunks: -13,15 +13,15; -37,11 +37,11 @@ def adapt_config_dict(; symbols: MistralLarge5Config, Mistral5Config, is_moe_layer, adapt_config_dict
+- `vllm/models/mistral/mistral5/nvidia/mtp.py` renamed +30/-28 (58 lines); hunks: -1,6 +1,6; -32,27 +32,27; symbols: map_ml5_mtp_weight_name, map_mistral5_mtp_weight_name, _shard_eagle_inputs, MistralLarge5MTPInputProjection
+- `vllm/models/mistral/mistral5/nvidia/indexer.py` renamed +20/-20 (40 lines); hunks: -1,6 +1,6; -27,7 +27,7; symbols: _max_prefill_buffer_size, _fused_indexer_q_quant_scale_kernel, _ml5_indexer_q_quant_scale, _mistral5_indexer_q_quant_scale
+- `vllm/models/mistral/mistral5/nvidia/gdp.py` renamed +16/-16 (32 lines); hunks: -4,7 +4,7; -50,14 +50,14; symbols: _beta_logits, _warm_up_ll_bf16_decay_beta, forward
+- `vllm/models/mistral/mistral5/nvidia/all_reduce_wide_residual.py` renamed +12/-12 (24 lines); hunks: -2,12 +2,12; -22,7 +22,7; symbols: geometries_for_hidden, _get_or_create_workspace, warmup_fused_allreduce_wide_residual, _fused_allreduce_wide_write_read_rms_norm
+- `vllm/models/mistral/common/layer_pattern.py` modified +8/-8 (16 lines); hunks: -1,6 +1,6; -53,8 +53,8 @@ def blocks_of_sublayers(pattern: str) -> list[int]:; symbols: blocks_of_sublayers, MistralLarge5LayerSpec, Mistral5LayerSpec, has_ffn
+
+```diff
+diff -- tests/models/mistral/test_mistral5.py
+@@ -1,6 +1,6 @@
+-"""Unit tests for vLLM-native Mistral Large 5 config, pattern, and weight mapping."""
++"""Unit tests for vLLM-native Mistral 5 config, pattern, and weight mapping."""
+@@ -13,46 +13,46 @@
+-    get_ml5_layer_specs,
++    get_mistral5_layer_specs,
+-from vllm.models.mistral.mistral_large5.nvidia.all_reduce_wide_residual import (
+diff -- vllm/models/mistral/mistral5/nvidia/model.py
+@@ -1,19 +1,19 @@
+-"""vLLM-native Mistral Large 5 (ML5) model implementation for NVIDIA GPUs.
++"""vLLM-native Mistral 5 model implementation for NVIDIA GPUs.
+-Implements ML5's hybrid architecture purely on vLLM's modeling, attention,
++Implements Mistral 5's hybrid architecture purely on vLLM's modeling, attention,
+-  (`MistralSparseMQAAttention` + `MistralLarge5Indexer`) blocks.
++  (`MistralSparseMQAAttention` + `Mistral5Indexer`) blocks.
+diff -- vllm/transformers_utils/configs/mistral.py
+@@ -13,15 +13,15 @@
+```
+
+### PR #48629 - [Bugfix][Model] Fix missing Ministral3 query scaling with Transformers configs
+
+- Link: https://github.com/vllm-project/vllm/pull/48629
+- Status/date: merged / 2026-12-19
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/language/generation/test_mistral.py`, `vllm/model_executor/models/mistral.py`; associated commits `2634c87e8d5e`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +65/-0, 86 patch lines available.
+
+- `tests/models/language/generation/test_mistral.py` modified +54/-0 (54 lines); hunks: -4,6 +4,7; -180,6 +181,59 @@ def test_models(; symbols: test_models, test_ministral3_nested_llama_4_scaling
+- `vllm/model_executor/models/mistral.py` modified +11/-0 (11 lines); hunks: -108,6 +108,17 @@ def __init__(; symbols: __init__
+
+```diff
+diff -- tests/models/language/generation/test_mistral.py
+@@ -4,6 +4,7 @@
++import torch
+@@ -180,6 +181,59 @@ def test_models(
++@pytest.mark.core_model
++@pytest.mark.parametrize(
++    "top_level", [False, True], ids=["nested", "top-level-precedence"]
++)
+diff -- vllm/model_executor/models/mistral.py
+@@ -108,6 +108,17 @@ def __init__(
++        if llama_4_scaling_config is None:
++            rope_parameters = getattr(config, "rope_parameters", None) or {}
++            beta = rope_parameters.get("llama_4_scaling_beta")
++            original_max_position = rope_parameters.get(
++                "original_max_position_embeddings"
++            )
+```
+
+### PR #75682 - [Model] Mistral 5 NemoChonk Nano on DGX Spark and RTX Blackwell
+
+- Link: https://github.com/vllm-project/vllm/pull/75682
+- Status/date: merged / 2026-12-19
+- Trace source: `git log --name-only -- <model-files>` found it through `recipes/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.yaml`, `vllm/models/mistral/mistral5/nvidia/sparse_mqa.py`; associated commits `a6768a2ac6de`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +44/-7, 112 patch lines available.
+
+- `recipes/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.yaml` modified +44/-2 (46 lines); hunks: -5,7 +5,7 @@ meta:; -15,6 +15,8 @@ meta:
+- `vllm/models/mistral/mistral5/nvidia/sparse_mqa.py` modified +0/-5 (5 lines); hunks: -54,7 +54,6; -223,10 +222,6 @@ def customize_spec(cls, spec: AttentionSpec) -> AttentionSpec:; symbols: customize_spec, supports_head_size_v, supports_compute_capability, is_sparse
+
+```diff
+diff -- recipes/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.yaml
+@@ -5,7 +5,7 @@ meta:
+-  date_updated: 2026-12-17
++  date_updated: 2026-12-18
+@@ -15,6 +15,8 @@ meta:
++    dgx_spark_gb10: verified
++    rtx_pro_6000: supported
+@@ -70,18 +72,43 @@ variants:
+diff -- vllm/models/mistral/mistral5/nvidia/sparse_mqa.py
+@@ -54,7 +54,6 @@
+-from vllm.platforms.interface import DeviceCapability
+@@ -223,10 +222,6 @@ def customize_spec(cls, spec: AttentionSpec) -> AttentionSpec:
+-    @classmethod
+-    def supports_compute_capability(cls, capability: DeviceCapability) -> bool:
+-        return capability.major in (9, 10)
+```
+
+### PR #75904 - [Bugfix][Mistral] Avoid mutating or dumping messages tool_calls in Mistral serving
+
+- Link: https://github.com/vllm-project/vllm/pull/75904
+- Status/date: merged / 2026-12-20
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/parser/mistral/test_tool_calls.py`, `tests/renderers/test_mistral.py`, `vllm/parser/mistral.py`; associated commits `6ca1689775ec`
+- Generated inventory (not a manual audit): GitHub files API, 7 files, +245/-12, 354 patch lines available.
+
+- `tests/parser/mistral/test_tool_calls.py` modified +55/-0 (55 lines); hunks: -2,7 +2,9; -2291,6 +2293,59 @@ def test_grammar_from_parser_set_by_adjust_request(; symbols: test_grammar_from_parser_set_by_adjust_request, test_adjust_request_no_pydantic_serialization_warnings, test_streaming_pre_v11_parallel_calls_batched_deltas
+- `tests/renderers/test_mistral.py` modified +52/-0 (52 lines); hunks: -50,6 +50,7 @@ class MockModelConfig:; -154,6 +155,57 @@ def test_renderer_passes_response_format_to_tokenizer(; symbols: MockModelConfig, test_renderer_passes_response_format_to_tokenizer, test_mistral_renderer_preserves_caller_tool_call_arguments, test_apply_mistral_chat_template_thinking_chunk
+- `vllm/parser/mistral.py` modified +9/-2 (11 lines); hunks: -9,7 +9,7; -440,9 +440,16 @@ def adjust_request(; symbols: adjust_request
+
+```diff
+diff -- tests/parser/mistral/test_tool_calls.py
+@@ -2,7 +2,9 @@
++import warnings
++from typing import Any, cast
+@@ -2291,6 +2293,59 @@ def test_grammar_from_parser_set_by_adjust_request(
++@pytest.mark.parametrize("mutated_arguments", [False, True])
++def test_adjust_request_no_pydantic_serialization_warnings(
++    mistral_tool_parser: MistralToolParser,
+diff -- tests/renderers/test_mistral.py
+@@ -50,6 +50,7 @@ class MockModelConfig:
++    multimodal_config: Any = None
+@@ -154,6 +155,57 @@ def test_renderer_passes_response_format_to_tokenizer(
++@pytest.mark.parametrize(
++    ("raw_args", "expected_conv_args"),
++    [
++        ('{"city": "Paris"}', {"city": "Paris"}),
+diff -- vllm/parser/mistral.py
+@@ -9,7 +9,7 @@
+```
+
+### PR #71968 - [Model][Perf] Support encoder data parallel for Pixtral and Mistral 3+
+
+- Link: https://github.com/vllm-project/vllm/pull/71968
+- Status/date: merged / 2026-12-20
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/mistral3.py`, `vllm/models/mistral/mistral5/nvidia/model.py`; associated commits `ecf22de82cda`
+- Generated inventory (not a manual audit): GitHub files API, 7 files, +198/-33, 404 patch lines available.
+
+- `vllm/model_executor/models/mistral3.py` modified +11/-17 (28 lines); hunks: -66,6 +66,7; -171,6 +172,7 @@ def __init__(; symbols: Mistral3ImagePixelInputs, __init__, forward
+- `vllm/models/mistral/mistral5/nvidia/model.py` modified +1/-0 (1 lines); hunks: -940,6 +940,7 @@ class Mistral5ForConditionalGeneration(; symbols: Mistral5ForConditionalGeneration
+
+```diff
+diff -- vllm/model_executor/models/mistral3.py
+@@ -66,6 +66,7 @@
++from .vision import is_vit_use_data_parallel
+@@ -171,6 +172,7 @@ def __init__(
++        use_data_parallel = is_vit_use_data_parallel()
+@@ -184,6 +186,7 @@ def __init__(
++            disable_tp=use_data_parallel,
+@@ -192,6 +195,7 @@ def __init__(
+diff -- vllm/models/mistral/mistral5/nvidia/model.py
+@@ -940,6 +940,7 @@ class Mistral5ForConditionalGeneration(
++    supports_encoder_tp_data = True
+```
+
+### PR #75718 - [Bugfix][Spec Decode] Mistral 5 MTP: feed the shortcut MoE the pre-attention residual
+
+- Link: https://github.com/vllm-project/vllm/pull/75718
+- Status/date: merged / 2026-12-22
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/mistral/mistral5/nvidia/mtp.py`; associated commits `f08b6e102425`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +3/-1, 11 patch lines available.
+
+- `vllm/models/mistral/mistral5/nvidia/mtp.py` modified +3/-1 (4 lines); hunks: -170,7 +170,9 @@ def forward(; symbols: forward
+
+```diff
+diff -- vllm/models/mistral/mistral5/nvidia/mtp.py
+@@ -170,7 +170,9 @@ def forward(
+-        shortcut_in = residual if self.has_shortcut else None
++        # The shortcut reads the pre-attention residual, which
++        # post_attention_layernorm may update in place.
++        shortcut_in = residual.clone() if self.has_shortcut else None
+```
+
+### PR #76945 - [Bugfix][Mistral5] Replace B300 MoE tactics that can hang in FlashInfer
+
+- Link: https://github.com/vllm-project/vllm/pull/76945
+- Status/date: merged / 2026-12-23
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/mistral/test_mistral5.py`; associated commits `06d5e66d4671`
+- Generated inventory (not a manual audit): GitHub files API, 6 files, +41/-18, 102 patch lines available.
+
+- `tests/models/mistral/test_mistral5.py` modified +17/-0 (17 lines); hunks: -762,6 +762,23 @@ def test_mistral5_moe_tactics_are_shared_by_board_variants(; symbols: test_mistral5_moe_tactics_are_shared_by_board_variants, test_moe_tactic_tables_leave_out_hanging_tactics, test_mistral5_max_position_embeddings_from_max_seq_len
+- `vllm/model_executor/layers/fused_moe/experts/flashinfer_cutedsl_configs/E=512,top_k=10,H=1536,N=1792,device_name=NVIDIA_B300,dtype=w4a8.json` modified +6/-6 (12 lines); hunks: -1,13 +1,13
+- `vllm/model_executor/layers/fused_moe/experts/flashinfer_cutedsl_configs/E=512,top_k=10,H=768,N=2048,device_name=NVIDIA_B300,dtype=w4a8.json` modified +5/-5 (10 lines); hunks: -1,13 +1,13
+- `vllm/model_executor/layers/fused_moe/experts/flashinfer_cutedsl_configs/E=512,top_k=10,H=768,N=4096,device_name=NVIDIA_B200,dtype=w4a8.json` modified +5/-5 (10 lines); hunks: -1,15 +1,15
+- `vllm/model_executor/layers/fused_moe/experts/flashinfer_cutedsl_configs/README.md` modified +7/-1 (8 lines); hunks: -9,7 +9,13 @@ the FlashInfer `cute_dsl_fused_moe` tactic. A call takes the sm...
+- `vllm/model_executor/layers/fused_moe/experts/flashinfer_cutedsl_configs/E=512,top_k=10,H=768,N=4096,device_name=NVIDIA_B300,dtype=w4a8.json` modified +1/-1 (2 lines); hunks: -1 +1
+
+```diff
+diff -- tests/models/mistral/test_mistral5.py
+@@ -762,6 +762,23 @@ def test_mistral5_moe_tactics_are_shared_by_board_variants(
++def test_moe_tactic_tables_leave_out_hanging_tactics():
++    """In FlashInfer < 0.7.8 their FC1 can wait forever (flashinfer#10950)."""
++    from vllm.model_executor.layers.fused_moe.experts import (
++        flashinfer_cutedsl_tactics as tactics,
++    )
++    hanging = [
+diff -- vllm/model_executor/layers/fused_moe/experts/flashinfer_cutedsl_configs/E=512,top_k=10,H=1536,N=1792,device_name=NVIDIA_B300,dtype=w4a8.json
+@@ -1,13 +1,13 @@
+-    "4": [16, [[256, 16], [2, 1], false], [[128, 16], [1, 1], false], [4, 8], false],
++    "4": [16, [[256, 16], [2, 1], false], [[128, 16], [1, 1], false], [8, 8], false],
+-    "16": [16, [[256, 16], [2, 1], false], [[128, 16], [1, 1], false], [4, 8], true],
+-    "32": [16, [[512, 16], [2, 1], false], [[128, 16], [1, 1], false], [4, 8], true],
+-    "64": [16, [[512, 16], [2, 1], false], [[128, 16], [1, 1], false], [4, 8], true],
+-    "128": [16, [[512, 16], [2, 1], false], [[128, 16], [1, 1], false], [4, 4], true],
+diff -- vllm/model_executor/layers/fused_moe/experts/flashinfer_cutedsl_configs/E=512,top_k=10,H=768,N=2048,device_name=NVIDIA_B300,dtype=w4a8.json
+@@ -1,13 +1,13 @@
+```
+
+### PR #76066 - [Perf][Mistral5] SM103 Triton tuning, fused routed-expert AR+RMSNorm, and GDP MTP verify glue
+
+- Link: https://github.com/vllm-project/vllm/pull/76066
+- Status/date: merged / 2026-12-23
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/models/mistral/mistral5/nvidia/gdp.py`, `vllm/models/mistral/mistral5/nvidia/gdp_decode_prep.py`, `vllm/models/mistral/mistral5/nvidia/mlp.py`, `vllm/models/mistral/mistral5/nvidia/moe.py`, `vllm/models/mistral/mistral5/nvidia/sp_residual.py` and 6 files; associated commits `5e2296e447b9`
+- Generated inventory (not a manual audit): GitHub files API, 6 files, +376/-19, 698 patch lines available.
+
+- `vllm/models/mistral/mistral5/nvidia/gdp_decode_prep.py` modified +207/-12 (219 lines); hunks: -44,10 +44,20 @@ def _conv(; -89,8 +99,119 @@ def _conv(; symbols: _conv, _store_split_qkv, _copy_split_kv, _out_offsets
+- `vllm/models/mistral/mistral5/nvidia/moe.py` modified +75/-3 (78 lines); hunks: -10,7 +10,14; -26,6 +33,7; symbols: sigmoid_bias_routing, _routed_allreduce_rms_norm, _routed_allreduce_rms_norm_fake, MistralLatentMoE
+- `vllm/models/mistral/mistral5/nvidia/gdp.py` modified +65/-1 (66 lines); hunks: -521,6 +521,41 @@ def cake_window_slots(; -534,6 +569,7 @@ def gated_delta_net_decode_fp32_state(; symbols: cake_window_slots, group_window_slots, gated_delta_net_decode_fp32_state
+- `vllm/models/mistral/mistral5/nvidia/wide_residual.py` modified +12/-1 (13 lines); hunks: -345,6 +345,16 @@ def _fused_wide_write_read_rms_norm(; -382,8 +392,9 @@ def _fused_wide_write_read_rms_norm(; symbols: _fused_wide_write_read_rms_norm
+- `vllm/models/mistral/mistral5/nvidia/mlp.py` modified +11/-1 (12 lines); hunks: -42,7 +42,16 @@ def _clamped_relu2(hidden_states: torch.Tensor, clamp_scale:...; -52,6 +61,7 @@ def _clamped_relu2(hidden_states: torch.Tensor, clamp_scale: f...; symbols: _clamped_relu2
+- `vllm/models/mistral/mistral5/nvidia/sp_residual.py` modified +6/-1 (7 lines); hunks: -306,7 +306,12 @@ def _partial_sum_switches(; symbols: _partial_sum_switches
+
+```diff
+diff -- vllm/models/mistral/mistral5/nvidia/gdp_decode_prep.py
+@@ -44,10 +44,20 @@ def _conv(
++    k_out_ptr: tl.tensor,
++    v_out_ptr: tl.tensor,
++    num_seqs: tl.tensor,
++    num_tokens: tl.tensor,
++    SPLIT_KV: tl.constexpr,
++    K_HEADS: tl.constexpr,
+diff -- vllm/models/mistral/mistral5/nvidia/moe.py
+@@ -10,7 +10,14 @@
++from vllm import ir
++from vllm.distributed import get_tp_group
++from vllm.model_executor.layers.fused_allreduce_gemma_rms_norm import (
++    _AR_RESIDUAL_RMS_NORM,
++    _can_use_flashinfer,
++    flashinfer_trtllm_fused_allreduce_norm,
+diff -- vllm/models/mistral/mistral5/nvidia/gdp.py
+@@ -521,6 +521,41 @@ def cake_window_slots(
+```
+
+### PR #76948 - [Bugfix][Mistral5] Skip the fused all-reduce wide residual without a shared symmetric-memory fabric
+
+- Link: https://github.com/vllm-project/vllm/pull/76948
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/mistral/test_mistral5.py`, `vllm/models/mistral/mistral5/nvidia/all_reduce_wide_residual.py`; associated commits `a660e3be75cf`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +49/-0, 70 patch lines available.
+
+- `tests/models/mistral/test_mistral5.py` modified +33/-0 (33 lines); hunks: -502,6 +502,39 @@ def test_mistral5_kv_connector_and_ar_wide_geometry():; symbols: test_mistral5_kv_connector_and_ar_wide_geometry, test_mistral5_fused_ar_wide_residual_needs_symmetric_memory, topology
+- `vllm/models/mistral/mistral5/nvidia/all_reduce_wide_residual.py` modified +16/-0 (16 lines); hunks: -18,6 +18,10; -172,6 +176,18 @@ def _get_or_create_workspace(; symbols: _get_or_create_workspace
+
+```diff
+diff -- tests/models/mistral/test_mistral5.py
+@@ -502,6 +502,39 @@ def test_mistral5_kv_connector_and_ar_wide_geometry():
++def test_mistral5_fused_ar_wide_residual_needs_symmetric_memory(
++    monkeypatch: pytest.MonkeyPatch,
++):
++    """TP ranks without a shared symmetric-memory fabric (e.g. multi-node over
++    RoCE) keep the unfused path instead of rendezvousing across nodes."""
++    from vllm.distributed.device_communicators.nvlink_fabric import (
+diff -- vllm/models/mistral/mistral5/nvidia/all_reduce_wide_residual.py
+@@ -18,6 +18,10 @@
++from vllm.distributed.device_communicators.nvlink_fabric import (
++    SymmetricMemoryTopology,
++    get_symmetric_memory_topology,
++)
+@@ -172,6 +176,18 @@ def _get_or_create_workspace(
++    # A cross-node symmetric-memory rendezvous is only safe on a shared NVLink
+```
+
+### PR #76861 - [Perf][Mistral5] Fuse the TP all-reduce with the wide residual for BF16 streams
+
+- Link: https://github.com/vllm-project/vllm/pull/76861
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/mistral/mistral5/nvidia/test_all_reduce_wide_residual.py`, `vllm/models/mistral/mistral5/nvidia/_all_reduce_wide_residual_cutedsl.py`, `vllm/models/mistral/mistral5/nvidia/all_reduce_wide_residual.py`, `vllm/models/mistral/mistral5/nvidia/model.py`; associated commits `d813496fe55e`
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +217/-24, 402 patch lines available.
+
+- `tests/models/mistral/mistral5/nvidia/test_all_reduce_wide_residual.py` added +163/-0 (163 lines); hunks: -0,0 +1,163; symbols: _randn, _partial, _all_reduced, _boundary
+- `vllm/models/mistral/mistral5/nvidia/_all_reduce_wide_residual_cutedsl.py` modified +44/-19 (63 lines); hunks: -3,12 +3,11; -33,6 +32,7; symbols: MnnvlUnavailableError, WideResidualVariant, stream_alignment, _LamportWideResidualDeviceKernel
+- `vllm/models/mistral/mistral5/nvidia/all_reduce_wide_residual.py` modified +6/-4 (10 lines); hunks: -205,6 +205,7 @@ def warmup_fused_allreduce_wide_residual(; -217,7 +218,7 @@ def warmup_fused_allreduce_wide_residual(; symbols: warmup_fused_allreduce_wide_residual, _fused_allreduce_wide_write_read_rms_norm
+- `vllm/models/mistral/mistral5/nvidia/model.py` modified +4/-1 (5 lines); hunks: -571,7 +571,10 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__
+
+```diff
+diff -- tests/models/mistral/mistral5/nvidia/test_all_reduce_wide_residual.py
+@@ -0,0 +1,163 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""The TP all-reduce fused with the wide-residual write, reads, RMSNorm and MXFP8
++quantization, against float64 and an all-gather."""
++import pytest
++import torch
+diff -- vllm/models/mistral/mistral5/nvidia/_all_reduce_wide_residual_cutedsl.py
+@@ -3,12 +3,11 @@
+-for Mistral 5 on Blackwell NVLink systems (e.g. H=5632, num_residual_streams=3,
+-residual_in_fp32=True).
++for Mistral 5 on Blackwell NVLink systems (e.g. H=5632, num_residual_streams=3).
+-- FP32 3-stream static wide-residual write/read (diagonal retention, static logits)
+-  using `load_f32x8` / `store_f32x8` from `flashinfer.comm.mnnvl_cutedsl`.
++- FP32 or BF16 3-stream static wide-residual write/read (diagonal retention, static
+diff -- vllm/models/mistral/mistral5/nvidia/all_reduce_wide_residual.py
+@@ -205,6 +205,7 @@ def warmup_fused_allreduce_wide_residual(
+```
+
+### PR #64861 - [Bugfix] Require mistral-common 1.13.1 for `developer` role support
+
+- Link: https://github.com/vllm-project/vllm/pull/64861
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/renderers/test_mistral.py`; associated commits `d74d199d28c7`
+- Generated inventory (not a manual audit): GitHub files API, 10 files, +72/-17, 163 patch lines available.
+
+- `tests/renderers/test_mistral.py` modified +55/-0 (55 lines); hunks: -24,6 +24,7; -338,3 +339,57 @@ def test_explicit_truncation_side_keeps_bos(truncation_side):; symbols: test_explicit_truncation_side_keeps_bos, test_renderer_treats_developer_role_as_system, make_messages, test_mid_chat_developer_preserves_native_system_message_grouping
+
+```diff
+diff -- tests/renderers/test_mistral.py
+@@ -24,6 +24,7 @@
++from vllm.renderers.registry import renderer_from_config
+@@ -338,3 +339,57 @@ def test_explicit_truncation_side_keeps_bos(truncation_side):
++@pytest.mark.asyncio
++async def test_renderer_treats_developer_role_as_system():
++    """The OpenAI `developer` role must render like `system` for mistral-common."""
++    model_config = ModelConfig(MODEL_NAME, tokenizer_mode="mistral")
+```
+
+### PR #77340 - [CI][Mistral5] Add a nightly GSM8K eval for Mistral 5 Nano on one B200
+
+- Link: https://github.com/vllm-project/vllm/pull/77340
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/evals/gsm8k/configs/Mistral-5-Nano-MTP.yaml`; associated commits `77e128b7d8ee`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +17/-0, 22 patch lines available.
+
+- `tests/evals/gsm8k/configs/Mistral-5-Nano-MTP.yaml` added +16/-0 (16 lines); hunks: -0,0 +1,16
+
+```diff
+diff -- tests/evals/gsm8k/configs/Mistral-5-Nano-MTP.yaml
+@@ -0,0 +1,16 @@
++model_name: "mistralai/NemoChonk-Nano-95B-A7B-Preview"
++accuracy_threshold: 0.97
++tolerance: 0.02
++min_acceptance_length: 2.4
++num_questions: 1319
++num_fewshot: 5
+```
 
 ## Gap-Closure Notes
 

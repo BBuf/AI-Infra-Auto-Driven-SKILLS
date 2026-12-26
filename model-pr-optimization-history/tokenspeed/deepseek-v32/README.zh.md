@@ -4,14 +4,13 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `python/tokenspeed/runtime/models/deepseek_v32.py` | [#930](https://github.com/lightseekorg/tokenspeed/pull/930) |
-| `python/tokenspeed/runtime/models/deepseek_v32_nextn.py` | [#930](https://github.com/lightseekorg/tokenspeed/pull/930), [#1259](https://github.com/lightseekorg/tokenspeed/pull/1259) |
+| - | 当前主线没有匹配到实现文件 |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c)（2026-12-12）
-- git 追溯 PR 数: 2
-- 原文档显式引用补充 PR 数: 0
+- Git 时间线核对至 [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc)（2026-12-26）
+- git 追溯 PR 数: 0
+- 原文档显式引用补充 PR 数: 2
 - 当前文档总 PR 数: 2
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

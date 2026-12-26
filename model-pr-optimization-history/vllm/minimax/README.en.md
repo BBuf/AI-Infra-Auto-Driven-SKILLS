@@ -8,67 +8,72 @@
 | `recipes/models/MiniMaxAI/MiniMax-M2.5.yaml` | no retained PR matched this path |
 | `recipes/models/MiniMaxAI/MiniMax-M2.7.yaml` | no retained PR matched this path |
 | `recipes/models/MiniMaxAI/MiniMax-M2.yaml` | no retained PR matched this path |
-| `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml` | [#65400](https://github.com/vllm-project/vllm/pull/65400), [#66184](https://github.com/vllm-project/vllm/pull/66184), [#67184](https://github.com/vllm-project/vllm/pull/67184), [#67272](https://github.com/vllm-project/vllm/pull/67272), [#67857](https://github.com/vllm-project/vllm/pull/67857), [#68486](https://github.com/vllm-project/vllm/pull/68486), [#68487](https://github.com/vllm-project/vllm/pull/68487), [#69734](https://github.com/vllm-project/vllm/pull/69734), [#70882](https://github.com/vllm-project/vllm/pull/70882), [#71808](https://github.com/vllm-project/vllm/pull/71808), [#73195](https://github.com/vllm-project/vllm/pull/73195) |
-| `recipes/models/MiniMaxAI/MiniMax-M3.yaml` | no retained PR matched this path |
-| `rust/src/chat/tests/grammar_replay/MiniMax-M2.5.json` | no retained PR matched this path |
+| `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml` | [#63236](https://github.com/vllm-project/vllm/pull/63236), [#63244](https://github.com/vllm-project/vllm/pull/63244), [#63257](https://github.com/vllm-project/vllm/pull/63257), [#63428](https://github.com/vllm-project/vllm/pull/63428), [#64108](https://github.com/vllm-project/vllm/pull/64108), [#64283](https://github.com/vllm-project/vllm/pull/64283), [#64284](https://github.com/vllm-project/vllm/pull/64284), [#64805](https://github.com/vllm-project/vllm/pull/64805), [#64821](https://github.com/vllm-project/vllm/pull/64821), [#64909](https://github.com/vllm-project/vllm/pull/64909), [#64910](https://github.com/vllm-project/vllm/pull/64910), [#65258](https://github.com/vllm-project/vllm/pull/65258), ... (27 total) |
+| `recipes/models/MiniMaxAI/MiniMax-M3.yaml` | [#62543](https://github.com/vllm-project/vllm/pull/62543), [#63163](https://github.com/vllm-project/vllm/pull/63163), [#63391](https://github.com/vllm-project/vllm/pull/63391), [#63394](https://github.com/vllm-project/vllm/pull/63394), [#63395](https://github.com/vllm-project/vllm/pull/63395), [#63407](https://github.com/vllm-project/vllm/pull/63407), [#63534](https://github.com/vllm-project/vllm/pull/63534), [#63868](https://github.com/vllm-project/vllm/pull/63868), [#64114](https://github.com/vllm-project/vllm/pull/64114) |
 | `rust/src/chat/tests/grammar_replay/MiniMax-M2.5.txt` | no retained PR matched this path |
-| `rust/src/chat/tests/grammar_replay/MiniMax-M3.json` | no retained PR matched this path |
 | `rust/src/chat/tests/grammar_replay/MiniMax-M3.txt` | no retained PR matched this path |
 | `rust/src/parser/benches/minimax_m2.rs` | no retained PR matched this path |
 | `rust/src/parser/src/reasoning/minimax_m2.rs` | no retained PR matched this path |
 | `rust/src/parser/src/reasoning/minimax_m3.rs` | no retained PR matched this path |
 | `rust/src/parser/src/tool/minimax_m2.rs` | no retained PR matched this path |
 | `rust/src/parser/src/tool/minimax_m3.rs` | [#66531](https://github.com/vllm-project/vllm/pull/66531), [#66767](https://github.com/vllm-project/vllm/pull/66767) |
-| `tests/distributed/test_minimax_m3_indexer_cp_tp.py` | no retained PR matched this path |
-| `tests/kernels/attention/minimax_m3_nvfp4_ref.py` | no retained PR matched this path |
-| `tests/kernels/attention/test_minimax_m3.py` | [#56451](https://github.com/vllm-project/vllm/pull/56451), [#66018](https://github.com/vllm-project/vllm/pull/66018), [#67215](https://github.com/vllm-project/vllm/pull/67215) |
-| `tests/kernels/attention/test_minimax_m3_fp8_triton_indexer.py` | no retained PR matched this path |
-| `tests/kernels/attention/test_minimax_m3_index_topk_decode.py` | no retained PR matched this path |
-| `tests/kernels/attention/test_minimax_m3_indexer_cp.py` | [#56451](https://github.com/vllm-project/vllm/pull/56451) |
-| `tests/kernels/attention/test_minimax_m3_msa_cutlass_sparse_decode.py` | no retained PR matched this path |
-| `tests/kernels/attention/test_minimax_m3_norm_rope_nvfp4_insert.py` | no retained PR matched this path |
-| `tests/kernels/attention/test_minimax_m3_nvfp4_index.py` | [#66934](https://github.com/vllm-project/vllm/pull/66934) |
-| `tests/kernels/attention/test_minimax_m3_nvfp4_indexer_decode_cp.py` | no retained PR matched this path |
-| `tests/kernels/attention/test_minimax_m3_nvfp4_prefill_flydsl.py` | no retained PR matched this path |
-| `tests/kernels/attention/test_minimax_m3_nvfp4_sparse_decode.py` | [#66934](https://github.com/vllm-project/vllm/pull/66934) |
+| `tests/distributed/test_minimax_m3_indexer_cp_tp.py` | [#57832](https://github.com/vllm-project/vllm/pull/57832), [#61813](https://github.com/vllm-project/vllm/pull/61813) |
+| `tests/kernels/attention/minimax_m3_nvfp4_ref.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111) |
+| `tests/kernels/attention/test_minimax_m3.py` | [#45381](https://github.com/vllm-project/vllm/pull/45381), [#45720](https://github.com/vllm-project/vllm/pull/45720), [#45892](https://github.com/vllm-project/vllm/pull/45892), [#47287](https://github.com/vllm-project/vllm/pull/47287), [#47502](https://github.com/vllm-project/vllm/pull/47502), [#47984](https://github.com/vllm-project/vllm/pull/47984), [#52664](https://github.com/vllm-project/vllm/pull/52664), [#54535](https://github.com/vllm-project/vllm/pull/54535), [#54597](https://github.com/vllm-project/vllm/pull/54597), [#54682](https://github.com/vllm-project/vllm/pull/54682), [#55235](https://github.com/vllm-project/vllm/pull/55235), [#56151](https://github.com/vllm-project/vllm/pull/56151), ... (27 total) |
+| `tests/kernels/attention/test_minimax_m3_fp8_triton_indexer.py` | [#59081](https://github.com/vllm-project/vllm/pull/59081), [#59481](https://github.com/vllm-project/vllm/pull/59481), [#62270](https://github.com/vllm-project/vllm/pull/62270) |
+| `tests/kernels/attention/test_minimax_m3_index_topk_decode.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111), [#65087](https://github.com/vllm-project/vllm/pull/65087) |
+| `tests/kernels/attention/test_minimax_m3_indexer_cp.py` | [#56451](https://github.com/vllm-project/vllm/pull/56451), [#57832](https://github.com/vllm-project/vllm/pull/57832), [#57909](https://github.com/vllm-project/vllm/pull/57909) |
+| `tests/kernels/attention/test_minimax_m3_msa_cutlass_sparse_decode.py` | [#50032](https://github.com/vllm-project/vllm/pull/50032), [#51203](https://github.com/vllm-project/vllm/pull/51203), [#55838](https://github.com/vllm-project/vllm/pull/55838), [#59300](https://github.com/vllm-project/vllm/pull/59300), [#60684](https://github.com/vllm-project/vllm/pull/60684), [#64111](https://github.com/vllm-project/vllm/pull/64111), [#64856](https://github.com/vllm-project/vllm/pull/64856) |
+| `tests/kernels/attention/test_minimax_m3_norm_rope_nvfp4_insert.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111) |
+| `tests/kernels/attention/test_minimax_m3_nvfp4_index.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111), [#64448](https://github.com/vllm-project/vllm/pull/64448), [#65267](https://github.com/vllm-project/vllm/pull/65267), [#65432](https://github.com/vllm-project/vllm/pull/65432), [#66934](https://github.com/vllm-project/vllm/pull/66934) |
+| `tests/kernels/attention/test_minimax_m3_nvfp4_indexer_decode_cp.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111) |
+| `tests/kernels/attention/test_minimax_m3_nvfp4_prefill_flydsl.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111) |
+| `tests/kernels/attention/test_minimax_m3_nvfp4_sparse_decode.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111), [#65481](https://github.com/vllm-project/vllm/pull/65481), [#65508](https://github.com/vllm-project/vllm/pull/65508), [#66934](https://github.com/vllm-project/vllm/pull/66934) |
 | `tests/kernels/attention/test_minimax_m3_varlen_cudagraph.py` | [#56451](https://github.com/vllm-project/vllm/pull/56451) |
-| `tests/kernels/core/test_minimax_reduce_rms.py` | no retained PR matched this path |
-| `tests/kernels/test_fused_minimax_m3_qknorm_rope_kv_insert.py` | no retained PR matched this path |
-| `tests/kernels/test_minimax_m3_amd_ops.py` | [#65479](https://github.com/vllm-project/vllm/pull/65479), [#68806](https://github.com/vllm-project/vllm/pull/68806) |
-| `tests/kernels/test_minimax_m3_dspark_draft.py` | no retained PR matched this path |
-| `tests/kernels/test_minimax_m3_sparse_attn_fp8_scale.py` | no retained PR matched this path |
-| `tests/models/minimax_m3/__init__.py` | no retained PR matched this path |
+| `tests/kernels/core/test_minimax_reduce_rms.py` | [#37045](https://github.com/vllm-project/vllm/pull/37045), [#43410](https://github.com/vllm-project/vllm/pull/43410), [#45935](https://github.com/vllm-project/vllm/pull/45935), [#55057](https://github.com/vllm-project/vllm/pull/55057) |
+| `tests/kernels/test_fused_minimax_m3_qknorm_rope_kv_insert.py` | [#45381](https://github.com/vllm-project/vllm/pull/45381), [#45892](https://github.com/vllm-project/vllm/pull/45892), [#47287](https://github.com/vllm-project/vllm/pull/47287), [#50032](https://github.com/vllm-project/vllm/pull/50032), [#59300](https://github.com/vllm-project/vllm/pull/59300), [#62270](https://github.com/vllm-project/vllm/pull/62270), [#64111](https://github.com/vllm-project/vllm/pull/64111), [#64475](https://github.com/vllm-project/vllm/pull/64475) |
+| `tests/kernels/test_minimax_m3_amd_ops.py` | [#45381](https://github.com/vllm-project/vllm/pull/45381), [#46117](https://github.com/vllm-project/vllm/pull/46117), [#47158](https://github.com/vllm-project/vllm/pull/47158), [#53674](https://github.com/vllm-project/vllm/pull/53674), [#56849](https://github.com/vllm-project/vllm/pull/56849), [#63637](https://github.com/vllm-project/vllm/pull/63637), [#64111](https://github.com/vllm-project/vllm/pull/64111), [#65478](https://github.com/vllm-project/vllm/pull/65478), [#65479](https://github.com/vllm-project/vllm/pull/65479), [#68806](https://github.com/vllm-project/vllm/pull/68806), [#74801](https://github.com/vllm-project/vllm/pull/74801) |
+| `tests/kernels/test_minimax_m3_dspark_draft.py` | [#61813](https://github.com/vllm-project/vllm/pull/61813), [#64111](https://github.com/vllm-project/vllm/pull/64111) |
+| `tests/kernels/test_minimax_m3_sparse_attn_fp8_scale.py` | [#47287](https://github.com/vllm-project/vllm/pull/47287), [#57420](https://github.com/vllm-project/vllm/pull/57420) |
+| `tests/models/minimax_m3/__init__.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111) |
 | `tests/models/minimax_m3/amd_specialized_decode/_reference.py` | no retained PR matched this path |
-| `tests/models/minimax_m3/amd_specialized_decode/_xcd_stress.py` | no retained PR matched this path |
-| `tests/models/minimax_m3/amd_specialized_decode/test_model.py` | [#68646](https://github.com/vllm-project/vllm/pull/68646) |
-| `tests/models/minimax_m3/amd_specialized_decode/test_ops.py` | no retained PR matched this path |
-| `tests/models/minimax_m3/amd_specialized_decode/test_runtime.py` | no retained PR matched this path |
-| `tests/models/minimax_m3/test_dense_gemm1_mxfp8.py` | no retained PR matched this path |
-| `tests/models/minimax_m3/test_dspark_draft_compile.py` | no retained PR matched this path |
-| `tests/models/minimax_m3/test_dspark_drafter.py` | [#66184](https://github.com/vllm-project/vllm/pull/66184) |
+| `tests/models/minimax_m3/amd_specialized_decode/_xcd_stress.py` | [#62712](https://github.com/vllm-project/vllm/pull/62712) |
+| `tests/models/minimax_m3/amd_specialized_decode/test_model.py` | [#61813](https://github.com/vllm-project/vllm/pull/61813), [#62712](https://github.com/vllm-project/vllm/pull/62712), [#62994](https://github.com/vllm-project/vllm/pull/62994), [#68646](https://github.com/vllm-project/vllm/pull/68646) |
+| `tests/models/minimax_m3/amd_specialized_decode/test_ops.py` | [#62712](https://github.com/vllm-project/vllm/pull/62712) |
+| `tests/models/minimax_m3/amd_specialized_decode/test_runtime.py` | [#61813](https://github.com/vllm-project/vllm/pull/61813), [#62712](https://github.com/vllm-project/vllm/pull/62712), [#62994](https://github.com/vllm-project/vllm/pull/62994) |
+| `tests/models/minimax_m3/test_amd_kernels_routes.py` | [#75784](https://github.com/vllm-project/vllm/pull/75784), [#76492](https://github.com/vllm-project/vllm/pull/76492) |
+| `tests/models/minimax_m3/test_dense_gemm1_mxfp8.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111) |
+| `tests/models/minimax_m3/test_dspark_draft_compile.py` | [#61813](https://github.com/vllm-project/vllm/pull/61813), [#64111](https://github.com/vllm-project/vllm/pull/64111) |
+| `tests/models/minimax_m3/test_dspark_drafter.py` | [#65386](https://github.com/vllm-project/vllm/pull/65386), [#66184](https://github.com/vllm-project/vllm/pull/66184) |
 | `tests/models/minimax_m3/test_finalize_allreduce_norm.py` | [#71959](https://github.com/vllm-project/vllm/pull/71959) |
 | `tests/models/minimax_m3/test_glue_shared.py` | [#72481](https://github.com/vllm-project/vllm/pull/72481) |
-| `tests/models/minimax_m3/test_index_cache_overrides.py` | [#64403](https://github.com/vllm-project/vllm/pull/64403) |
-| `tests/models/minimax_m3/test_mono_host.py` | [#66184](https://github.com/vllm-project/vllm/pull/66184), [#68646](https://github.com/vllm-project/vllm/pull/68646), [#69734](https://github.com/vllm-project/vllm/pull/69734) |
-| `tests/models/minimax_m3/test_norm_mxfp8.py` | no retained PR matched this path |
-| `tests/models/minimax_m3/test_qkv_index_fused_epilogue.py` | no retained PR matched this path |
-| `tests/models/multimodal/processing/test_minimax_m3.py` | no retained PR matched this path |
-| `tests/models/test_minimax_m3_mega_moe.py` | [#65904](https://github.com/vllm-project/vllm/pull/65904) |
-| `tests/parser/engine/test_minimax_m2.py` | no retained PR matched this path |
-| `tests/parser/engine/test_minimax_m3.py` | no retained PR matched this path |
-| `tests/reasoning/test_minimax_m2_append_reasoning_parser.py` | no retained PR matched this path |
-| `tests/reasoning/test_minimax_m2_reasoning_parser.py` | no retained PR matched this path |
-| `tests/reasoning/test_minimax_m3_reasoning_parser.py` | no retained PR matched this path |
-| `tests/tool_parsers/test_minimax_m2_tool_parser.py` | no retained PR matched this path |
-| `tests/tool_parsers/test_minimax_m3_tool_parser.py` | no retained PR matched this path |
-| `tests/transformers_utils/test_minimax_m3_config.py` | no retained PR matched this path |
-| `vllm/model_executor/layers/minimax_rms_norm/__init__.py` | no retained PR matched this path |
-| `vllm/model_executor/layers/minimax_rms_norm/lamport_workspace.py` | no retained PR matched this path |
-| `vllm/model_executor/layers/minimax_rms_norm/rms_norm_tp.py` | no retained PR matched this path |
-| `vllm/model_executor/models/minimax_m2.py` | no retained PR matched this path |
-| `vllm/model_executor/warmup/minimax_m3_msa_warmup.py` | no retained PR matched this path |
-| `vllm/models/minimax_m3/__init__.py` | no retained PR matched this path |
-| `vllm/models/minimax_m3/amd/__init__.py` | no retained PR matched this path |
+| `tests/models/minimax_m3/test_index_cache_overrides.py` | [#61813](https://github.com/vllm-project/vllm/pull/61813), [#63082](https://github.com/vllm-project/vllm/pull/63082), [#64403](https://github.com/vllm-project/vllm/pull/64403) |
+| `tests/models/minimax_m3/test_mono_host.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111), [#66184](https://github.com/vllm-project/vllm/pull/66184), [#68646](https://github.com/vllm-project/vllm/pull/68646), [#69734](https://github.com/vllm-project/vllm/pull/69734) |
+| `tests/models/minimax_m3/test_norm_mxfp8.py` | [#64852](https://github.com/vllm-project/vllm/pull/64852) |
+| `tests/models/minimax_m3/test_qkv_index_fused_epilogue.py` | [#64111](https://github.com/vllm-project/vllm/pull/64111) |
+| `tests/models/minimax_m3/test_vision_tower_chunking.py` | [#77106](https://github.com/vllm-project/vllm/pull/77106) |
+| `tests/models/multimodal/processing/test_minimax_m3.py` | [#45381](https://github.com/vllm-project/vllm/pull/45381), [#64111](https://github.com/vllm-project/vllm/pull/64111) |
+| `tests/models/test_minimax_m3_mega_moe.py` | [#61813](https://github.com/vllm-project/vllm/pull/61813), [#64111](https://github.com/vllm-project/vllm/pull/64111), [#65904](https://github.com/vllm-project/vllm/pull/65904) |
+| `tests/parser/engine/test_minimax_m2.py` | [#45701](https://github.com/vllm-project/vllm/pull/45701), [#62035](https://github.com/vllm-project/vllm/pull/62035) |
+| `tests/parser/engine/test_minimax_m3.py` | [#59743](https://github.com/vllm-project/vllm/pull/59743) |
+| `tests/reasoning/test_minimax_m2_append_reasoning_parser.py` | [#29882](https://github.com/vllm-project/vllm/pull/29882) |
+| `tests/reasoning/test_minimax_m2_reasoning_parser.py` | [#29882](https://github.com/vllm-project/vllm/pull/29882), [#45701](https://github.com/vllm-project/vllm/pull/45701) |
+| `tests/reasoning/test_minimax_m3_reasoning_parser.py` | [#45381](https://github.com/vllm-project/vllm/pull/45381), [#45718](https://github.com/vllm-project/vllm/pull/45718), [#64111](https://github.com/vllm-project/vllm/pull/64111) |
+| `tests/tool_parsers/test_minimax_m2_tool_parser.py` | [#35895](https://github.com/vllm-project/vllm/pull/35895), [#39599](https://github.com/vllm-project/vllm/pull/39599), [#45701](https://github.com/vllm-project/vllm/pull/45701), [#48846](https://github.com/vllm-project/vllm/pull/48846) |
+| `tests/tool_parsers/test_minimax_m3_tool_parser.py` | [#45381](https://github.com/vllm-project/vllm/pull/45381), [#48523](https://github.com/vllm-project/vllm/pull/48523), [#59743](https://github.com/vllm-project/vllm/pull/59743) |
+| `tests/transformers_utils/test_minimax_m3_config.py` | [#61813](https://github.com/vllm-project/vllm/pull/61813) |
+| `vllm/model_executor/layers/minimax_rms_norm/__init__.py` | [#43410](https://github.com/vllm-project/vllm/pull/43410) |
+| `vllm/model_executor/layers/minimax_rms_norm/lamport_workspace.py` | [#43410](https://github.com/vllm-project/vllm/pull/43410), [#60917](https://github.com/vllm-project/vllm/pull/60917) |
+| `vllm/model_executor/layers/minimax_rms_norm/rms_norm_tp.py` | [#43410](https://github.com/vllm-project/vllm/pull/43410), [#44849](https://github.com/vllm-project/vllm/pull/44849), [#44983](https://github.com/vllm-project/vllm/pull/44983), [#45935](https://github.com/vllm-project/vllm/pull/45935) |
+| `vllm/model_executor/models/minimax_m2.py` | [#27535](https://github.com/vllm-project/vllm/pull/27535), [#27537](https://github.com/vllm-project/vllm/pull/27537), [#27627](https://github.com/vllm-project/vllm/pull/27627), [#30384](https://github.com/vllm-project/vllm/pull/30384), [#31493](https://github.com/vllm-project/vllm/pull/31493), [#32763](https://github.com/vllm-project/vllm/pull/32763), [#36965](https://github.com/vllm-project/vllm/pull/36965), [#37045](https://github.com/vllm-project/vllm/pull/37045), [#37214](https://github.com/vllm-project/vllm/pull/37214), [#37512](https://github.com/vllm-project/vllm/pull/37512), [#38191](https://github.com/vllm-project/vllm/pull/38191), [#38445](https://github.com/vllm-project/vllm/pull/38445), ... (13 total) |
+| `vllm/model_executor/warmup/minimax_m3_msa_warmup.py` | [#45381](https://github.com/vllm-project/vllm/pull/45381), [#64111](https://github.com/vllm-project/vllm/pull/64111) |
+| `vllm/models/minimax_m3/__init__.py` | [#45381](https://github.com/vllm-project/vllm/pull/45381) |
+| `vllm/models/minimax_m3/amd/__init__.py` | [#45381](https://github.com/vllm-project/vllm/pull/45381) |
+| `vllm/models/minimax_m3/amd/akr_arnorm.py` | [#75784](https://github.com/vllm-project/vllm/pull/75784) |
+| `vllm/models/minimax_m3/amd/akr_attn.py` | [#75784](https://github.com/vllm-project/vllm/pull/75784) |
+| `vllm/models/minimax_m3/amd/akr_config.py` | [#75784](https://github.com/vllm-project/vllm/pull/75784) |
+| `vllm/models/minimax_m3/amd/akr_gemm.py` | [#75784](https://github.com/vllm-project/vllm/pull/75784), [#76492](https://github.com/vllm-project/vllm/pull/76492) |
+| `vllm/models/minimax_m3/amd/akr_moe.py` | [#75784](https://github.com/vllm-project/vllm/pull/75784) |
 | `vllm/models/minimax_m3/amd/glue/__init__.py` | [#67039](https://github.com/vllm-project/vllm/pull/67039) |
 | `vllm/models/minimax_m3/amd/glue/aiter_moe.py` | no retained PR matched this path |
 | `vllm/models/minimax_m3/amd/glue/carry.py` | no retained PR matched this path |
@@ -77,21 +82,16 @@
 | `vllm/models/minimax_m3/amd/glue/runtime.py` | [#67039](https://github.com/vllm-project/vllm/pull/67039), [#72481](https://github.com/vllm-project/vllm/pull/72481), [#72521](https://github.com/vllm-project/vllm/pull/72521) |
 | `vllm/models/minimax_m3/amd/glue/shared.py` | [#68454](https://github.com/vllm-project/vllm/pull/68454), [#72481](https://github.com/vllm-project/vllm/pull/72481) |
 | `vllm/models/minimax_m3/amd/glue/sp.py` | [#67039](https://github.com/vllm-project/vllm/pull/67039) |
-| `vllm/models/minimax_m3/amd/indexer_context_parallel.py` | no retained PR matched this path |
-| `vllm/models/minimax_m3/amd/indexer_cp.py` | no retained PR matched this path |
-| `vllm/models/minimax_m3/amd/indexer_msa.py` | [#66934](https://github.com/vllm-project/vllm/pull/66934) |
-| `vllm/models/minimax_m3/amd/indexer_nvfp4.py` | [#66934](https://github.com/vllm-project/vllm/pull/66934) |
-| `vllm/models/minimax_m3/amd/model.py` | [#64403](https://github.com/vllm-project/vllm/pull/64403), [#65479](https://github.com/vllm-project/vllm/pull/65479), [#65904](https://github.com/vllm-project/vllm/pull/65904), [#66184](https://github.com/vllm-project/vllm/pull/66184), [#68806](https://github.com/vllm-project/vllm/pull/68806), [#70882](https://github.com/vllm-project/vllm/pull/70882) |
-| `vllm/models/minimax_m3/amd/model_state.py` | no retained PR matched this path |
-| `vllm/models/minimax_m3/amd/mono/__init__.py` | [#66184](https://github.com/vllm-project/vllm/pull/66184) |
-| ... | 153 more files omitted from table; all were used for git tracing. |
+| `vllm/models/minimax_m3/amd/indexer_context_parallel.py` | [#57832](https://github.com/vllm-project/vllm/pull/57832), [#61813](https://github.com/vllm-project/vllm/pull/61813) |
+| `vllm/models/minimax_m3/amd/indexer_cp.py` | [#57909](https://github.com/vllm-project/vllm/pull/57909) |
+| ... | 158 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 31
-- Extra PRs preserved from existing docs: 158
-- Total PRs in this document: 189
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 171
+- Extra PRs preserved from existing docs: 23
+- Total PRs in this document: 194
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -288,6 +288,11 @@
 | 2026-12-08 | [#72131](https://github.com/vllm-project/vllm/pull/72131) | merged | [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5 | `vllm/models/minimax_m3/nvidia/model.py`, `vllm/models/step5/nvidia/model.py`, `vllm/models/deepseek_v32/nvidia/model.py` |
 | 2026-12-09 | [#72481](https://github.com/vllm-project/vllm/pull/72481) | merged | [ROCm][Perf][MiniMax-M3.1] Decode glue: use AITER's fused_shared_w* argument names | `vllm/models/minimax_m3/amd/glue/shared.py`, `tests/models/minimax_m3/test_glue_shared.py`, `vllm/models/minimax_m3/amd/glue/runtime.py` |
 | 2026-12-10 | [#73195](https://github.com/vllm-project/vllm/pull/73195) | merged | [Recipe] Add MiniMax M3.1 MI355X UMBP SSD preset | `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml` |
+| 2026-12-14 | [#68284](https://github.com/vllm-project/vllm/pull/68284) | merged | [Bugfix][MiniMax-M3] Match NVFP4 indexer reference to SM107 decode precision | `tests/kernels/attention/test_minimax_m3.py` |
+| 2026-12-18 | [#74801](https://github.com/vllm-project/vllm/pull/74801) | merged | [Bugfix] Avoid int32 row-offset overflow in MiniMax-M3 swiglu_oai kernel | `vllm/models/minimax_m3/amd/ops/swiglu_oai.py`, `tests/kernels/test_minimax_m3_amd_ops.py` |
+| 2026-12-21 | [#75784](https://github.com/vllm-project/vllm/pull/75784) | merged | [ROCm][MiniMax-M3.1] Add core amd_kernels target routes for single-node TP4/TP1 serving | `vllm/models/minimax_m3/amd/akr_attn.py`, `vllm/models/minimax_m3/amd/model.py`, `tests/models/minimax_m3/test_amd_kernels_routes.py` |
+| 2026-12-21 | [#76492](https://github.com/vllm-project/vllm/pull/76492) | merged | [Bugfix][ROCm] Skip requantization sources in MiniMax-M3 gemm route | `tests/models/minimax_m3/test_amd_kernels_routes.py`, `vllm/models/minimax_m3/amd/akr_gemm.py` |
+| 2026-12-24 | [#77106](https://github.com/vllm-project/vllm/pull/77106) | merged | [Bugfix][MiniMax-M3] Chunk eager vision tower forward to bound peak activation memory | `tests/models/minimax_m3/test_vision_tower_chunking.py`, `vllm/models/minimax_m3/common/vision_tower.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -6608,6 +6613,149 @@ diff -- recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml
 - Extracted files (not manually reviewed):
   - docs: `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml` modified +205/-1
 - Risk and verification: The matched documentation or recipe is in `recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml`; validation should confirm the documented command still maps to current CLI flags and model repo names.
+
+### PR #68284 - [Bugfix][MiniMax-M3] Match NVFP4 indexer reference to SM107 decode precision
+
+- Link: https://github.com/vllm-project/vllm/pull/68284
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/kernels/attention/test_minimax_m3.py`; associated commits `7dbd4e0748c4`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +18/-7, 68 patch lines available.
+
+- `tests/kernels/attention/test_minimax_m3.py` modified +18/-7 (25 lines); hunks: -1423,8 +1423,8 @@ def test_flashinfer_indexer_impl_matches_triton(local_bloc...; -1454,8 +1454,10 @@ def _random_nvfp4_index_pages(; symbols: test_flashinfer_indexer_impl_matches_triton, _random_nvfp4_index_pages, _dequant_nvfp4_index_pages
+
+```diff
+diff -- tests/kernels/attention/test_minimax_m3.py
+@@ -1423,8 +1423,8 @@ def test_flashinfer_indexer_impl_matches_triton(local_blocks, index_dtype, monke
+-# NVFP4 index cache (SM100/SM103): MSA Q8KV4 decode on the packed pages, FP8
+-# gather + Q8KV8 prefill. Both rank pages from e4m3_rn_satfinite(e2m1 * scale).
++# NVFP4 index cache: MSA Q8KV4 decode on packed pages, FP8 gather + Q8KV8
++# prefill. SM107 decode keeps exact FP16 products; the other paths round to E4M3.
+@@ -1454,8 +1454,10 @@ def _random_nvfp4_index_pages(
+-def _dequant_nvfp4_index_pages(pages: torch.Tensor) -> torch.Tensor:
+```
+
+### PR #74801 - [Bugfix] Avoid int32 row-offset overflow in MiniMax-M3 swiglu_oai kernel
+
+- Link: https://github.com/vllm-project/vllm/pull/74801
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/kernels/test_minimax_m3_amd_ops.py`, `vllm/models/minimax_m3/amd/ops/swiglu_oai.py`; associated commits `956def4013b0`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +130/-2, 153 patch lines available.
+
+- `vllm/models/minimax_m3/amd/ops/swiglu_oai.py` modified +2/-2 (4 lines); hunks: -42,7 +42,7 @@ def _swiglu_oai_kernel(; -92,7 +92,7 @@ def _swiglu_oai_quant_kernel(; symbols: _swiglu_oai_kernel, _swiglu_oai_quant_kernel
+- `tests/kernels/test_minimax_m3_amd_ops.py` modified +128/-0 (128 lines); hunks: -381,6 +381,134 @@ def test_swiglu_oai_split(m, inter, limit, dtype):; symbols: test_swiglu_oai_split, test_swiglu_oai_row_offset_past_int32_boundary, test_swiglu_oai_quantize_mxfp8_uses_e4m3_range_for_scale
+
+```diff
+diff -- vllm/models/minimax_m3/amd/ops/swiglu_oai.py
+@@ -42,7 +42,7 @@ def _swiglu_oai_kernel(
+-    row = tl.program_id(0)
++    row = tl.program_id(0).to(tl.int64)
+@@ -92,7 +92,7 @@ def _swiglu_oai_quant_kernel(
+-    pid_m = tl.program_id(0)
++    pid_m = tl.program_id(0).to(tl.int64)
+diff -- tests/kernels/test_minimax_m3_amd_ops.py
+@@ -381,6 +381,134 @@ def test_swiglu_oai_split(m, inter, limit, dtype):
++@torch.inference_mode()
++def test_swiglu_oai_row_offset_past_int32_boundary():
++    """Check both SwiGLU-OAI kernels with strided rows past 2**31 and 2**32."""
++    from vllm.model_executor.layers.quantization.utils.mxfp8_utils import (
++        MXFP8_BLOCK_SIZE,
++        MXFP8_SCALE_DTYPE,
+```
+
+### PR #75784 - [ROCm][MiniMax-M3.1] Add core amd_kernels target routes for single-node TP4/TP1 serving
+
+- Link: https://github.com/vllm-project/vllm/pull/75784
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/minimax_m3/test_amd_kernels_routes.py`, `vllm/models/minimax_m3/amd/akr_arnorm.py`, `vllm/models/minimax_m3/amd/akr_attn.py`, `vllm/models/minimax_m3/amd/akr_config.py`, `vllm/models/minimax_m3/amd/akr_gemm.py` and 9 files; associated commits `82a2e12f8957`
+- Generated inventory (not a manual audit): GitHub files API, 9 files, +1174/-35, 1414 patch lines available.
+
+- `vllm/models/minimax_m3/amd/akr_attn.py` added +291/-0 (291 lines); hunks: -0,0 +1,291; symbols: kernels, qkv_on, qkv_norm_rope_nvfp4_insert, oproj_input
+- `vllm/models/minimax_m3/amd/model.py` modified +171/-32 (203 lines); hunks: -109,6 +109,13; -550,6 +557,14 @@ def __init__(; symbols: __init__, process_weights_after_loading, ebias_weight_loader, forward
+- `tests/models/minimax_m3/test_amd_kernels_routes.py` added +179/-0 (179 lines); hunks: -0,0 +1,179; symbols: routes, set_routes, test_all_routes_on_by_default, test_disabled_flag_turns_off_all_routes
+- `vllm/models/minimax_m3/amd/akr_arnorm.py` added +161/-0 (161 lines); hunks: -0,0 +1,161; symbols: DeferredFfn, _lib, unsupported_reason, init
+- `vllm/models/minimax_m3/amd/akr_gemm.py` added +160/-0 (160 lines); hunks: -0,0 +1,160; symbols: _gemm, is_akr_layer, akr_codes, mark_akr_linear
+- `vllm/models/minimax_m3/amd/akr_moe.py` added +139/-0 (139 lines); hunks: -0,0 +1,139; symbols: _pkg, setup, unsupported_reason, build_weights
+- `vllm/models/minimax_m3/amd/akr_config.py` added +33/-0 (33 lines); hunks: -0,0 +1,33; symbols: routes, on
+- `vllm/models/minimax_m3/amd/indexer_nvfp4.py` modified +21/-2 (23 lines); hunks: -14,6 +14,7; -134,6 +135,11 @@ def __init__(self, **kwargs) -> None:; symbols: __init__, _new_score, forward
+
+```diff
+diff -- vllm/models/minimax_m3/amd/akr_attn.py
+@@ -0,0 +1,291 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""The attention side of the MiniMax-M3.1 NVFP4 sparse layers on amd_kernels: the
++`qkv` route (QKV GEMM + norms + RoPE + NVFP4 inserts), the `attention` route
++(sparse decode / prefill; pure decode steps write o_proj's MXFP8 input) and the
++`indexer` route (the decode top-16, run inside the same layer's sparse decode, and
+diff -- vllm/models/minimax_m3/amd/model.py
+@@ -109,6 +109,13 @@
++from vllm.models.minimax_m3.amd import (
++    akr_arnorm,
++    akr_attn,
++    akr_config,
++    akr_gemm,
++    akr_moe,
+diff -- tests/models/minimax_m3/test_amd_kernels_routes.py
+@@ -0,0 +1,179 @@
+```
+
+### PR #76492 - [Bugfix][ROCm] Skip requantization sources in MiniMax-M3 gemm route
+
+- Link: https://github.com/vllm-project/vllm/pull/76492
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/minimax_m3/test_amd_kernels_routes.py`, `vllm/models/minimax_m3/amd/akr_gemm.py`; associated commits `b190df2b9ed3`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +31/-0, 52 patch lines available.
+
+- `tests/models/minimax_m3/test_amd_kernels_routes.py` modified +24/-0 (24 lines); hunks: -110,6 +110,30 @@ def test_akr_gemm_binds_locally_without_global_registry(rou...; symbols: test_akr_gemm_binds_locally_without_global_registry, test_akr_gemm_skips_requantization_source, test_akr_gemm_backs_off_under_monokernel
+- `vllm/models/minimax_m3/amd/akr_gemm.py` modified +7/-0 (7 lines); hunks: -14,6 +14,9; -60,6 +63,10 @@ def mark_akr_linear(layer: torch.nn.Module | None) -> bool:; symbols: mark_akr_linear
+
+```diff
+diff -- tests/models/minimax_m3/test_amd_kernels_routes.py
+@@ -110,6 +110,30 @@ def test_akr_gemm_binds_locally_without_global_registry(routes, monkeypatch):
++def test_akr_gemm_skips_requantization_source(routes, monkeypatch):
++    from types import SimpleNamespace
++    from vllm.model_executor.kernels.linear.requantization_source import (
++        FakeMxFp8LinearKernel,
++    )
++    from vllm.models.minimax_m3.amd import akr_gemm
+diff -- vllm/models/minimax_m3/amd/akr_gemm.py
+@@ -14,6 +14,9 @@
++from vllm.model_executor.kernels.linear.requantization_source import (
++    FakeMxFp8LinearKernel,
++)
+@@ -60,6 +63,10 @@ def mark_akr_linear(layer: torch.nn.Module | None) -> bool:
++    # A requantization source only dequantizes weights. Its placeholder
++    # has no config and must not be replaced by a compute kernel.
+```
+
+### PR #77106 - [Bugfix][MiniMax-M3] Chunk eager vision tower forward to bound peak activation memory
+
+- Link: https://github.com/vllm-project/vllm/pull/77106
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/minimax_m3/test_vision_tower_chunking.py`, `vllm/models/minimax_m3/common/vision_tower.py`; associated commits `d37c76fd5a26`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +164/-0, 186 patch lines available.
+
+- `tests/models/minimax_m3/test_vision_tower_chunking.py` added +110/-0 (110 lines); hunks: -0,0 +1,110; symbols: model, _random_pixels, _one_pass, test_chunked_forward_matches_one_pass
+- `vllm/models/minimax_m3/common/vision_tower.py` modified +54/-0 (54 lines); hunks: -611,6 +611,29 @@ def forward(self, x: torch.Tensor) -> torch.Tensor:; -679,6 +702,11 @@ def forward(; symbols: forward, _group_segments, MiniMaxVLVisionModel
+
+```diff
+diff -- tests/models/minimax_m3/test_vision_tower_chunking.py
+@@ -0,0 +1,110 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""The MiniMax-M3 vision tower encodes large batches a group of segments at a
++time; the result must match encoding everything in one pass, with less memory."""
++import pytest
++import torch
+diff -- vllm/models/minimax_m3/common/vision_tower.py
+@@ -611,6 +611,29 @@ def forward(self, x: torch.Tensor) -> torch.Tensor:
++# Max patches per eager vision pass (16,384 output tokens), so transient memory
++# scales with this (or one segment, if larger) rather than the batch. Must be a
++# multiple of spatial_merge_size**2.
++VIT_CHUNK_PATCHES = 65_536
++def _group_segments(
++    segments: list[list[int]], max_patches: int
+```
 
 ## Gap-Closure Notes
 

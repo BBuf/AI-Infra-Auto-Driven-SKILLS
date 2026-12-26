@@ -4,22 +4,22 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `recipes/models/baidu/Unlimited-OCR.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/models/multimodal/generation/test_unlimited_ocr.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66031](https://github.com/vllm-project/vllm/pull/66031), [#66495](https://github.com/vllm-project/vllm/pull/66495), [#66982](https://github.com/vllm-project/vllm/pull/66982), [#66994](https://github.com/vllm-project/vllm/pull/66994), [#68254](https://github.com/vllm-project/vllm/pull/68254) |
-| `tests/models/multimodal/processing/test_unlimited_ocr.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66031](https://github.com/vllm-project/vllm/pull/66031), [#66473](https://github.com/vllm-project/vllm/pull/66473), [#66638](https://github.com/vllm-project/vllm/pull/66638), [#68254](https://github.com/vllm-project/vllm/pull/68254), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
-| `tests/v1/attention/test_unlimited_ocr2.py` | [#61452](https://github.com/vllm-project/vllm/pull/61452), [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66031](https://github.com/vllm-project/vllm/pull/66031), [#66982](https://github.com/vllm-project/vllm/pull/66982) |
-| `tests/v1/logits_processors/test_unlimited_ocr2_page_guard.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/model_executor/models/unlimited_ocr.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66638](https://github.com/vllm-project/vllm/pull/66638), [#66859](https://github.com/vllm-project/vllm/pull/66859), [#68623](https://github.com/vllm-project/vllm/pull/68623), [#71947](https://github.com/vllm-project/vllm/pull/71947), [#72092](https://github.com/vllm-project/vllm/pull/72092) |
-| `vllm/model_executor/models/unlimited_ocr2.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/renderers/unlimited_ocr2.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/transformers_utils/configs/unlimited_ocr.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/transformers_utils/processors/unlimited_ocr.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
+| `recipes/models/baidu/Unlimited-OCR.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302) |
+| `tests/models/multimodal/generation/test_unlimited_ocr.py` | [#63373](https://github.com/vllm-project/vllm/pull/63373), [#64016](https://github.com/vllm-project/vllm/pull/64016), [#66031](https://github.com/vllm-project/vllm/pull/66031), [#66046](https://github.com/vllm-project/vllm/pull/66046), [#66495](https://github.com/vllm-project/vllm/pull/66495), [#66982](https://github.com/vllm-project/vllm/pull/66982), [#66994](https://github.com/vllm-project/vllm/pull/66994), [#68254](https://github.com/vllm-project/vllm/pull/68254) |
+| `tests/models/multimodal/processing/test_unlimited_ocr.py` | [#61946](https://github.com/vllm-project/vllm/pull/61946), [#63120](https://github.com/vllm-project/vllm/pull/63120), [#63373](https://github.com/vllm-project/vllm/pull/63373), [#64016](https://github.com/vllm-project/vllm/pull/64016), [#64342](https://github.com/vllm-project/vllm/pull/64342), [#66031](https://github.com/vllm-project/vllm/pull/66031), [#66473](https://github.com/vllm-project/vllm/pull/66473), [#66638](https://github.com/vllm-project/vllm/pull/66638), [#68254](https://github.com/vllm-project/vllm/pull/68254), [#68623](https://github.com/vllm-project/vllm/pull/68623) |
+| `tests/v1/attention/test_unlimited_ocr2.py` | [#61452](https://github.com/vllm-project/vllm/pull/61452), [#64016](https://github.com/vllm-project/vllm/pull/64016), [#66031](https://github.com/vllm-project/vllm/pull/66031), [#66046](https://github.com/vllm-project/vllm/pull/66046), [#66982](https://github.com/vllm-project/vllm/pull/66982) |
+| `tests/v1/logits_processors/test_unlimited_ocr2_page_guard.py` | [#64016](https://github.com/vllm-project/vllm/pull/64016) |
+| `vllm/model_executor/models/unlimited_ocr.py` | [#46564](https://github.com/vllm-project/vllm/pull/46564), [#47102](https://github.com/vllm-project/vllm/pull/47102), [#53275](https://github.com/vllm-project/vllm/pull/53275), [#53610](https://github.com/vllm-project/vllm/pull/53610), [#58239](https://github.com/vllm-project/vllm/pull/58239), [#61946](https://github.com/vllm-project/vllm/pull/61946), [#63120](https://github.com/vllm-project/vllm/pull/63120), [#63373](https://github.com/vllm-project/vllm/pull/63373), [#64016](https://github.com/vllm-project/vllm/pull/64016), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#66638](https://github.com/vllm-project/vllm/pull/66638), [#66859](https://github.com/vllm-project/vllm/pull/66859), ... (15 total) |
+| `vllm/model_executor/models/unlimited_ocr2.py` | [#64016](https://github.com/vllm-project/vllm/pull/64016), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/renderers/unlimited_ocr2.py` | [#64016](https://github.com/vllm-project/vllm/pull/64016) |
+| `vllm/transformers_utils/configs/unlimited_ocr.py` | [#46564](https://github.com/vllm-project/vllm/pull/46564), [#64016](https://github.com/vllm-project/vllm/pull/64016) |
+| `vllm/transformers_utils/processors/unlimited_ocr.py` | [#46564](https://github.com/vllm-project/vllm/pull/46564), [#64016](https://github.com/vllm-project/vllm/pull/64016), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#71612](https://github.com/vllm-project/vllm/pull/71612) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 14
-- 原文档显式引用补充 PR 数: 13
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 26
+- 原文档显式引用补充 PR 数: 1
 - 当前文档总 PR 数: 27
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

@@ -7,27 +7,26 @@
 | `recipes/models/zai-org/GLM-4.6.yaml` | 未匹配到收录的 PR |
 | `recipes/models/zai-org/GLM-4.6V.yaml` | 未匹配到收录的 PR |
 | `recipes/models/zai-org/GLM-4.7.yaml` | 未匹配到收录的 PR |
-| `rust/src/chat/tests/grammar_replay/GLM-4.7-Flash.json` | 未匹配到收录的 PR |
 | `rust/src/chat/tests/grammar_replay/GLM-4.7-Flash.txt` | 未匹配到收录的 PR |
 | `rust/src/parser/src/reasoning/glm47.rs` | 未匹配到收录的 PR |
 | `rust/src/parser/src/tool/glm_xml/glm47_moe.rs` | 未匹配到收录的 PR |
-| `tests/parser/engine/test_glm47_moe.py` | [#69637](https://github.com/vllm-project/vllm/pull/69637) |
+| `tests/parser/engine/test_glm47_moe.py` | [#64535](https://github.com/vllm-project/vllm/pull/64535), [#69637](https://github.com/vllm-project/vllm/pull/69637) |
 | `tests/reasoning/test_glm4_moe_reasoning_parser.py` | 未匹配到收录的 PR |
-| `tests/tool_parsers/test_glm47_moe_tool_parser.py` | 未匹配到收录的 PR |
-| `tests/tool_parsers/test_glm4_moe_tool_parser.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/glm4_moe.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/glm4_moe_lite.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/glm4_moe_lite_mtp.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/glm4_moe_mtp.py` | 未匹配到收录的 PR |
-| `vllm/parser/glm47_moe.py` | [#69637](https://github.com/vllm-project/vllm/pull/69637) |
+| `tests/tool_parsers/test_glm47_moe_tool_parser.py` | [#37386](https://github.com/vllm-project/vllm/pull/37386) |
+| `tests/tool_parsers/test_glm4_moe_tool_parser.py` | [#37386](https://github.com/vllm-project/vllm/pull/37386) |
+| `vllm/model_executor/models/glm4_moe.py` | [#30876](https://github.com/vllm-project/vllm/pull/30876) |
+| `vllm/model_executor/models/glm4_moe_lite.py` | [#31386](https://github.com/vllm-project/vllm/pull/31386) |
+| `vllm/model_executor/models/glm4_moe_lite_mtp.py` | [#31386](https://github.com/vllm-project/vllm/pull/31386) |
+| `vllm/model_executor/models/glm4_moe_mtp.py` | [#27597](https://github.com/vllm-project/vllm/pull/27597), [#31386](https://github.com/vllm-project/vllm/pull/31386) |
+| `vllm/parser/glm47_moe.py` | [#64535](https://github.com/vllm-project/vllm/pull/64535), [#69637](https://github.com/vllm-project/vllm/pull/69637) |
 | `vllm/reasoning/glm47_moe_reasoning_parser.py` | 未匹配到收录的 PR |
-| `vllm/tool_parsers/glm47_moe_tool_parser.py` | 未匹配到收录的 PR |
+| `vllm/tool_parsers/glm47_moe_tool_parser.py` | [#30876](https://github.com/vllm-project/vllm/pull/30876), [#37386](https://github.com/vllm-project/vllm/pull/37386), [#56403](https://github.com/vllm-project/vllm/pull/56403) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 1
-- 原文档显式引用补充 PR 数: 26
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 7
+- 原文档显式引用补充 PR 数: 20
 - 当前文档总 PR 数: 27
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

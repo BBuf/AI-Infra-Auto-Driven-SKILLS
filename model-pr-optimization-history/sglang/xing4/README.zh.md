@@ -13,16 +13,16 @@
 | `python/sglang/srt/configs/xing4_0.py` | [#39793](https://github.com/sgl-project/sglang/pull/39793) |
 | `python/sglang/srt/function_call/xing4_0_detector.py` | [#39793](https://github.com/sgl-project/sglang/pull/39793), [#53115](https://github.com/sgl-project/sglang/pull/53115), [#53647](https://github.com/sgl-project/sglang/pull/53647) |
 | `python/sglang/srt/models/xing4_0.py` | [#39793](https://github.com/sgl-project/sglang/pull/39793), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#49189](https://github.com/sgl-project/sglang/pull/49189), [#53906](https://github.com/sgl-project/sglang/pull/53906), [#55054](https://github.com/sgl-project/sglang/pull/55054) |
-| `test/registered/moe/test_xing4_0_model.py` | [#39793](https://github.com/sgl-project/sglang/pull/39793), [#53957](https://github.com/sgl-project/sglang/pull/53957) |
+| `test/registered/moe/test_xing4_0_model.py` | [#39793](https://github.com/sgl-project/sglang/pull/39793), [#53620](https://github.com/sgl-project/sglang/pull/53620), [#53957](https://github.com/sgl-project/sglang/pull/53957) |
 | `test/registered/unit/function_call/test_xing4_0_detector.py` | [#53115](https://github.com/sgl-project/sglang/pull/53115), [#53964](https://github.com/sgl-project/sglang/pull/53964) |
 | `test/registered/unit/models/test_xing4_0_weight_loading.py` | [#53906](https://github.com/sgl-project/sglang/pull/53906) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 9
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 10
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 9
+- 当前文档总 PR 数: 10
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -39,6 +39,7 @@
 | 2026-12-03 | [#55054](https://github.com/sgl-project/sglang/pull/55054) | merged | [Refactor] moe: Retire the draft MoE swap contexts and read per-model values in a model scope | `python/sglang/srt/models/xing4_0.py` |
 | 2026-12-05 | [#53957](https://github.com/sgl-project/sglang/pull/53957) | merged | [Chore] ci: Update test est_time values | `test/registered/moe/test_xing4_0_model.py` |
 | 2026-12-06 | [#53906](https://github.com/sgl-project/sglang/pull/53906) | merged | [Fix] xing4_0: Skip out-of-stage mHC weights during pipeline parallel loading | `test/registered/unit/models/test_xing4_0_weight_loading.py`, `python/sglang/srt/models/xing4_0.py` |
+| 2026-12-14 | [#53620](https://github.com/sgl-project/sglang/pull/53620) | merged | [CI] xing4_0: Move test_xing4_0_model from base-b to nightly | `test/registered/moe/test_xing4_0_model.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -305,6 +306,26 @@ diff -- python/sglang/srt/models/xing4_0.py
   - tests: `test/registered/unit/models/test_xing4_0_weight_loading.py` added +154/-0
   - runtime: `python/sglang/srt/models/xing4_0.py` modified +6/-0
 - 验证与风险: 选中的变更文件包含测试 `test/registered/unit/models/test_xing4_0_weight_loading.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #53620 - [CI] xing4_0: Move test_xing4_0_model from base-b to nightly
+
+- 链接: https://github.com/sgl-project/sglang/pull/53620
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/moe/test_xing4_0_model.py`；关联提交 `29e515d875b2`
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+4/-3，可读补丁 30 行。
+
+- `test/registered/moe/test_xing4_0_model.py` modified +4/-3 (7 lines); hunks: -1,17 +1,17; -38,7 +38,8 @@ def setUpClass(cls):; symbols: TestXing4_0, setUpClass, tearDownClass, test_gsm8k
+
+```diff
+diff -- test/registered/moe/test_xing4_0_model.py
+@@ -1,17 +1,17 @@
+-from sglang.srt.utils import kill_process_tree
++    terminate_and_kill_process_tree,
+-register_cuda_ci(est_time=283, stage="base-b", runner_config="2-gpu-large")
++register_cuda_ci(est_time=283, stage="nightly", runner_config="2-gpu-large")
+@@ -38,7 +38,8 @@ def setUpClass(cls):
+-        kill_process_tree(cls.process.pid)
+```
 
 ## 补漏结论
 

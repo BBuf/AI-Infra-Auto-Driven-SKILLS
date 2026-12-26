@@ -4,21 +4,21 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `tests/models/multimodal/pooling/test_colqwen3.py` | 未匹配到收录的 PR |
-| `tests/parser/engine/test_qwen3.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/colqwen3.py` | [#71390](https://github.com/vllm-project/vllm/pull/71390) |
-| `vllm/model_executor/models/qwen3.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/qwen3_dflash.py` | [#72349](https://github.com/vllm-project/vllm/pull/72349) |
-| `vllm/model_executor/models/qwen3_moe.py` | 未匹配到收录的 PR |
-| `vllm/parser/qwen3.py` | 未匹配到收录的 PR |
-| `vllm/transformers_utils/configs/colqwen3.py` | 未匹配到收录的 PR |
+| `tests/models/multimodal/pooling/test_colqwen3.py` | [#34398](https://github.com/vllm-project/vllm/pull/34398), [#34574](https://github.com/vllm-project/vllm/pull/34574), [#55588](https://github.com/vllm-project/vllm/pull/55588), [#55878](https://github.com/vllm-project/vllm/pull/55878), [#55889](https://github.com/vllm-project/vllm/pull/55889), [#73808](https://github.com/vllm-project/vllm/pull/73808) |
+| `tests/parser/engine/test_qwen3.py` | [#45413](https://github.com/vllm-project/vllm/pull/45413), [#46047](https://github.com/vllm-project/vllm/pull/46047), [#46351](https://github.com/vllm-project/vllm/pull/46351), [#48846](https://github.com/vllm-project/vllm/pull/48846), [#59928](https://github.com/vllm-project/vllm/pull/59928), [#62027](https://github.com/vllm-project/vllm/pull/62027), [#64675](https://github.com/vllm-project/vllm/pull/64675) |
+| `vllm/model_executor/models/colqwen3.py` | [#34398](https://github.com/vllm-project/vllm/pull/34398), [#34574](https://github.com/vllm-project/vllm/pull/34574), [#51289](https://github.com/vllm-project/vllm/pull/51289), [#71390](https://github.com/vllm-project/vllm/pull/71390), [#73808](https://github.com/vllm-project/vllm/pull/73808) |
+| `vllm/model_executor/models/qwen3.py` | [#15289](https://github.com/vllm-project/vllm/pull/15289), [#17735](https://github.com/vllm-project/vllm/pull/17735), [#19260](https://github.com/vllm-project/vllm/pull/19260), [#21924](https://github.com/vllm-project/vllm/pull/21924), [#29816](https://github.com/vllm-project/vllm/pull/29816), [#59853](https://github.com/vllm-project/vllm/pull/59853) |
+| `vllm/model_executor/models/qwen3_dflash.py` | [#52560](https://github.com/vllm-project/vllm/pull/52560), [#72349](https://github.com/vllm-project/vllm/pull/72349) |
+| `vllm/model_executor/models/qwen3_moe.py` | [#15289](https://github.com/vllm-project/vllm/pull/15289), [#16203](https://github.com/vllm-project/vllm/pull/16203), [#17735](https://github.com/vllm-project/vllm/pull/17735), [#18118](https://github.com/vllm-project/vllm/pull/18118), [#19598](https://github.com/vllm-project/vllm/pull/19598), [#19860](https://github.com/vllm-project/vllm/pull/19860), [#20101](https://github.com/vllm-project/vllm/pull/20101), [#20815](https://github.com/vllm-project/vllm/pull/20815), [#21924](https://github.com/vllm-project/vllm/pull/21924), [#22017](https://github.com/vllm-project/vllm/pull/22017), [#22785](https://github.com/vllm-project/vllm/pull/22785), [#23169](https://github.com/vllm-project/vllm/pull/23169), ... (24 total) |
+| `vllm/parser/qwen3.py` | [#45413](https://github.com/vllm-project/vllm/pull/45413), [#45763](https://github.com/vllm-project/vllm/pull/45763), [#46047](https://github.com/vllm-project/vllm/pull/46047), [#46314](https://github.com/vllm-project/vllm/pull/46314), [#46351](https://github.com/vllm-project/vllm/pull/46351), [#48846](https://github.com/vllm-project/vllm/pull/48846), [#59928](https://github.com/vllm-project/vllm/pull/59928), [#62027](https://github.com/vllm-project/vllm/pull/62027), [#64675](https://github.com/vllm-project/vllm/pull/64675) |
+| `vllm/transformers_utils/configs/colqwen3.py` | [#34398](https://github.com/vllm-project/vllm/pull/34398) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 2
-- 原文档显式引用补充 PR 数: 46
-- 当前文档总 PR 数: 48
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 44
+- 原文档显式引用补充 PR 数: 5
+- 当前文档总 PR 数: 49
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -74,6 +74,7 @@
 | 2026-10-31 | [#64675](https://github.com/vllm-project/vllm/pull/64675) | merged | [Bugfix][Parser] Parse closed Qwen3 tool parameters once while streaming | `tests/parser/engine/test_qwen3.py`, `vllm/parser/qwen3.py` |
 | 2026-12-07 | [#71390](https://github.com/vllm-project/vllm/pull/71390) | merged | [MM] Support mm_device_do_normalize for ColQwen3 | `vllm/model_executor/models/colqwen3.py` |
 | 2026-12-11 | [#72349](https://github.com/vllm-project/vllm/pull/72349) | merged | [Perf][Spec Decode] Qwen3 DFlash/DSpark draft: fuse QK-norm/RoPE/KV writes | `vllm/model_executor/models/qwen3_dflash.py` |
+| 2026-12-18 | [#73808](https://github.com/vllm-project/vllm/pull/73808) | merged | [Bugfix][Model] Load ColQwen3 projection bias instead of dropping it | `tests/models/multimodal/pooling/test_colqwen3.py`, `vllm/model_executor/models/colqwen3.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1556,6 +1557,35 @@ diff -- vllm/model_executor/models/qwen3_dflash.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/qwen3_dflash.py` modified +160/-1
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/qwen3_dflash.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #73808 - [Bugfix][Model] Load ColQwen3 projection bias instead of dropping it
+
+- 链接: https://github.com/vllm-project/vllm/pull/73808
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/pooling/test_colqwen3.py`, `vllm/model_executor/models/colqwen3.py`；关联提交 `a11cca801775`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+130/-79，可读补丁 330 行。
+
+- `tests/models/multimodal/pooling/test_colqwen3.py` modified +118/-79 (197 lines); hunks: -7,27 +7,32; -44,24 +49,60; symbols: colqwen3_model, _hf_reference_embeddings, ColQwen3Results, results
+- `vllm/model_executor/models/colqwen3.py` modified +12/-0 (12 lines); hunks: -293,6 +293,18 @@ def load_weights(self, weights: Iterable[tuple[str, torch.T...; symbols: load_weights
+
+```diff
+diff -- tests/models/multimodal/pooling/test_colqwen3.py
+@@ -7,27 +7,32 @@
++from dataclasses import dataclass
++from transformers import AutoModel
++from vllm.outputs import ScoringRequestOutput
+-from ....conftest import VllmRunner
++from ....conftest import HfRunner, VllmRunner
++NEMOTRON_MODEL = "nvidia/nemotron-colembed-vl-4b-v2"
+diff -- vllm/model_executor/models/colqwen3.py
+@@ -293,6 +293,18 @@ def load_weights(self, weights: Iterable[tuple[str, torch.Tensor]]) -> set[str]:
++                    if param is None and param_name == "bias":
++                        # ColPali defines the projection with bias=True, so
++                        # checkpoints can carry a trained bias even though the
++                        # layer is built bias-less; attach it on demand.
++                        param = nn.Parameter(
++                            torch.empty(
+```
 
 ## 补漏结论
 

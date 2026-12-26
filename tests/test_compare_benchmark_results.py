@@ -429,6 +429,39 @@ class CompareBenchmarkResultsTest(unittest.TestCase):
             self.assertEqual(records["a"]["prefix_cache_hit_rate"], "0")
             self.assertEqual(records["smoke"]["ranking_exclusion"], "measurement_kind=smoke")
 
+    def test_client_diagnostics_stay_with_the_measured_run(self):
+        normalize = load_module(SCRIPT.with_name("normalize_serving_result.py")).normalize
+        metadata = {"workload": {"streaming": True}, "sglang_steady_state": {"duration": 99},
+                    "vllm_failed_by_status": {"500": 15}}
+        common = dict(completed=2, total_output_tokens=12, output_throughput=6)
+        window = dict(duration=0.5, concurrency_ratio=0.8, output_throughput=10,
+                      input_throughput=None, completed=1)
+        raw = dict(common, total_throughput=15, steady_state=window)
+        row = normalize(raw, metadata, "sglang", 2)
+        self.assertEqual(row["sglang_steady_state"], window)
+        self.assertEqual(row["metrics"]["output_token_throughput"], 6)
+        self.assertEqual(row["metrics"]["completed_requests"], 2)
+        self.assertNotIn("vllm_failed_by_status", row)
+        del raw["steady_state"]
+        self.assertNotIn("sglang_steady_state", normalize(raw, metadata, "sglang", 2))
+
+        failures = {"429": 2, "503": 1, "unknown": 1}
+        raw = dict(common, total_token_throughput=15, failed=4, failed_by_status=failures)
+        row = normalize(raw, metadata, "vllm", None)
+        self.assertEqual(row["vllm_failed_by_status"], failures)
+        self.assertEqual(row["metrics"]["success_rate"], 2 / 6)
+        self.assertNotIn("sglang_steady_state", row)
+        self.assertEqual(metadata["sglang_steady_state"]["duration"], 99)
+        summary = dict(common, total_token_throughput=15, failed_by_status={})
+        self.assertNotIn("success_rate", normalize(summary, metadata, "vllm", None)["metrics"])
+        summary["failed_by_status"] = failures
+        self.assertEqual(normalize(summary, metadata, "vllm", None)["metrics"]["attempted_requests"], 6)
+        for invalid in ({}, {"429": 3}, {"unknown": -1}, {"503": True}, []):
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                normalize(dict(raw, failed_by_status=invalid), metadata, "vllm", 6)
+        with self.assertRaises(ValueError):
+            normalize(dict(common, total_throughput=15, steady_state=[]), metadata, "sglang", 2)
+
     def test_raw_generation_results_use_matching_counts_units_and_scope(self) -> None:
         normalize = load_module(SCRIPT.with_name("normalize_serving_result.py")).normalize
         metadata = {

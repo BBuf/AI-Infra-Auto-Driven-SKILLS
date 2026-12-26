@@ -1,5 +1,55 @@
 # Upstream source contracts
 
+## December 26, 2026
+
+### Two throughput numbers in one SGLang run
+
+With [`--steady-state-concurrency-ratio`](https://github.com/sgl-project/sglang/blob/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3/python/sglang/benchmark/traffic_args.py#L461-L469),
+SGLang keeps the [full run and a separate window](https://github.com/sgl-project/sglang/blob/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3/python/sglang/benchmark/server_traffic.py#L485-L497).
+The [window](https://github.com/sgl-project/sglang/blob/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3/python/sglang/benchmark/steady_state.py#L49-L102)
+is the longest continuous interval with at least
+`ceil(peak concurrency × ratio)` successful requests in flight. The client
+[apportions output tokens by event timestamps](https://github.com/sgl-project/sglang/blob/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3/python/sglang/benchmark/steady_state.py#L115-L146).
+It counts prompts by arrival time and completions by finish time.
+
+A CPU example makes the denominators visible. Start two successful requests at
+0 s and 1 s. Give them four and two tokens respectively, one token per second,
+with the first token arriving one second after each start. At a ratio of 0.8
+the window runs from 1 s to 3 s. Both endpoints count for output events.
+The first request contributes three tokens, the second two. Only the second
+request finishes in the window. The result is **2.5 tokens/s** in the window
+and **1.5 tokens/s** across all four seconds. The
+[normalizer](../skills/llm-serving-auto-benchmark/references/result-schema.md#import-a-raw-serving-client-result)
+keeps the full-run rate for ranking. This example uses synthetic timestamps.
+
+### Failed requests and token weights
+
+- **vLLM** groups [failed requests by HTTP status](https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/benchmarks/serve.py#L1340-L1351).
+  Keep `unknown` for requests that lack a status. The
+  [client test](https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/tests/benchmarks/test_serve_failures.py#L22-L70)
+  returns 502 during warmup. The saved run has two 429s, one 503 and one
+  unknown. Counting warmup would add a fifth failure.
+- **TokenSpeed** drains [weighted TPOT samples](https://github.com/lightseekorg/tokenspeed/blob/eb8571a7da6a5612c7503c629325c41357b965cc/tokenspeed-engine/crates/ts-control/src/event_loop.rs#L2088-L2138).
+  A chunk with three tokens after a 30 ms gap adds three 10 ms observations
+  and 30 ms to the [histogram sum](https://github.com/lightseekorg/tokenspeed/blob/eb8571a7da6a5612c7503c629325c41357b965cc/tokenspeed-engine/crates/ts-metrics/src/lib.rs#L429-L446).
+  The [end-to-end TPOT series](https://github.com/lightseekorg/tokenspeed/blob/eb8571a7da6a5612c7503c629325c41357b965cc/tokenspeed-engine/crates/ts-metrics/src/lib.rs#L1604-L1631)
+  still has one sample per finished request. Compare percentiles within a series.
+
+### Before starting a profiler
+
+- **TensorRT-LLM** checks the [runtime control key on both endpoints](https://github.com/NVIDIA/TensorRT-LLM/blob/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f/tensorrt_llm/serve/openai_server.py#L1837-L1858).
+  The local helper sends an explicit directory. For unsigned requests the server
+  [resolves it under `TLLM_TORCH_PROFILER_DIR`](https://github.com/NVIDIA/TensorRT-LLM/blob/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f/tensorrt_llm/serve/openai_server.py#L752-L793).
+  Use the deployed server's signed client when required and analyze its
+  exported trace with `--input`. A [trace name](https://github.com/NVIDIA/TensorRT-LLM/blob/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f/tensorrt_llm/executor/request.py#L68-L71)
+  contains the profile ID and rank, optionally preceded by a prefix.
+- **SGLang** coordinates by-stage decode across attention-DP ranks in the
+  [non-v2 manager](https://github.com/sgl-project/sglang/blob/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3/python/sglang/srt/managers/scheduler_components/profiler_manager.py#L549-L589).
+  The first capture step waits for every rank to release its hold. With a
+  positive `SGLANG_PROFILE_BY_STAGE_DECODE_MIN_BS`, an idle rank can keep
+  the window from starting. Check how the probe requests reached each rank
+  before extending the capture.
+
 ## December 12 source cut
 
 These checks use source revisions pinned on December 12, 2026. The H200 and B300

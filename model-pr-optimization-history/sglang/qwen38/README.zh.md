@@ -15,12 +15,12 @@ serving 方案。
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `docs/cookbook/autoregressive/Qwen/Qwen3.8-27B.mdx` | [#34860](https://github.com/sgl-project/sglang/pull/34860), [#34863](https://github.com/sgl-project/sglang/pull/34863), [#35064](https://github.com/sgl-project/sglang/pull/35064), [#35065](https://github.com/sgl-project/sglang/pull/35065), [#35121](https://github.com/sgl-project/sglang/pull/35121), [#35663](https://github.com/sgl-project/sglang/pull/35663), [#35753](https://github.com/sgl-project/sglang/pull/35753), [#35767](https://github.com/sgl-project/sglang/pull/35767), [#35786](https://github.com/sgl-project/sglang/pull/35786), [#35825](https://github.com/sgl-project/sglang/pull/35825), [#36020](https://github.com/sgl-project/sglang/pull/36020), [#36496](https://github.com/sgl-project/sglang/pull/36496), ... (13 total) |
-| `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` | [#36496](https://github.com/sgl-project/sglang/pull/36496), [#36499](https://github.com/sgl-project/sglang/pull/36499), [#37995](https://github.com/sgl-project/sglang/pull/37995), [#41046](https://github.com/sgl-project/sglang/pull/41046), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#43159](https://github.com/sgl-project/sglang/pull/43159), [#45245](https://github.com/sgl-project/sglang/pull/45245), [#47520](https://github.com/sgl-project/sglang/pull/47520), [#47560](https://github.com/sgl-project/sglang/pull/47560), [#47951](https://github.com/sgl-project/sglang/pull/47951), [#48432](https://github.com/sgl-project/sglang/pull/48432), [#48879](https://github.com/sgl-project/sglang/pull/48879), ... (14 total) |
+| `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` | [#36496](https://github.com/sgl-project/sglang/pull/36496), [#36499](https://github.com/sgl-project/sglang/pull/36499), [#37995](https://github.com/sgl-project/sglang/pull/37995), [#41046](https://github.com/sgl-project/sglang/pull/41046), [#43083](https://github.com/sgl-project/sglang/pull/43083), [#43159](https://github.com/sgl-project/sglang/pull/43159), [#45245](https://github.com/sgl-project/sglang/pull/45245), [#47520](https://github.com/sgl-project/sglang/pull/47520), [#47560](https://github.com/sgl-project/sglang/pull/47560), [#47951](https://github.com/sgl-project/sglang/pull/47951), [#48432](https://github.com/sgl-project/sglang/pull/48432), [#48879](https://github.com/sgl-project/sglang/pull/48879), ... (15 total) |
 | `docs/cookbook/autoregressive/Qwen/Qwen3.8.mdx` | [#34587](https://github.com/sgl-project/sglang/pull/34587), [#34590](https://github.com/sgl-project/sglang/pull/34590), [#34601](https://github.com/sgl-project/sglang/pull/34601), [#34860](https://github.com/sgl-project/sglang/pull/34860), [#45594](https://github.com/sgl-project/sglang/pull/45594) |
 | `docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/qwen3_8_max.mdx` | [#34836](https://github.com/sgl-project/sglang/pull/34836), [#45574](https://github.com/sgl-project/sglang/pull/45574) |
 | `docs/src/snippets/_qwen38_mamba_ratio_calculator.jsx` | [#34860](https://github.com/sgl-project/sglang/pull/34860), [#35064](https://github.com/sgl-project/sglang/pull/35064), [#36020](https://github.com/sgl-project/sglang/pull/36020), [#38611](https://github.com/sgl-project/sglang/pull/38611) |
 | `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx` | [#56171](https://github.com/sgl-project/sglang/pull/56171), [#56364](https://github.com/sgl-project/sglang/pull/56364) |
-| `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` | [#43083](https://github.com/sgl-project/sglang/pull/43083), [#45039](https://github.com/sgl-project/sglang/pull/45039), [#56356](https://github.com/sgl-project/sglang/pull/56356), [#56672](https://github.com/sgl-project/sglang/pull/56672), [#57304](https://github.com/sgl-project/sglang/pull/57304) |
+| `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` | [#43083](https://github.com/sgl-project/sglang/pull/43083), [#45039](https://github.com/sgl-project/sglang/pull/45039), [#56356](https://github.com/sgl-project/sglang/pull/56356), [#56672](https://github.com/sgl-project/sglang/pull/56672), [#57304](https://github.com/sgl-project/sglang/pull/57304), [#58241](https://github.com/sgl-project/sglang/pull/58241) |
 | `docs/src/snippets/configs/Qwen/qwen3.8-27b-benchmarks.jsx` | [#34863](https://github.com/sgl-project/sglang/pull/34863), [#35065](https://github.com/sgl-project/sglang/pull/35065), [#36020](https://github.com/sgl-project/sglang/pull/36020) |
 | `docs/src/snippets/configs/Qwen/qwen3.8-27b.jsx` | [#34860](https://github.com/sgl-project/sglang/pull/34860), [#34863](https://github.com/sgl-project/sglang/pull/34863), [#35065](https://github.com/sgl-project/sglang/pull/35065), [#35121](https://github.com/sgl-project/sglang/pull/35121), [#35663](https://github.com/sgl-project/sglang/pull/35663), [#35753](https://github.com/sgl-project/sglang/pull/35753), [#35786](https://github.com/sgl-project/sglang/pull/35786), [#35825](https://github.com/sgl-project/sglang/pull/35825), [#36020](https://github.com/sgl-project/sglang/pull/36020), [#38611](https://github.com/sgl-project/sglang/pull/38611) |
 | `docs/src/snippets/configs/Qwen/qwen3.8-benchmarks.jsx` | [#34587](https://github.com/sgl-project/sglang/pull/34587) |
@@ -39,9 +39,9 @@ serving 方案。
 | `python/sglang/cli/_commands/amd--Qwen3.8-Flash-Next-Quark-MXFP4-AttnFP8-PLEFP8.json` | [#55406](https://github.com/sgl-project/sglang/pull/55406) |
 | `python/sglang/cli/_commands/nvidia--Qwen3.8-27B-NVFP4.json` | 未匹配到收录的 PR |
 | `python/sglang/cli/_commands/nvidia--Qwen3.8-Flash-Next-NVFP4.json` | 未匹配到收录的 PR |
-| `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/README.md` | 未匹配到收录的 PR |
-| `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/__init__.py` | 未匹配到收录的 PR |
-| `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/kernel.py` | 未匹配到收录的 PR |
+| `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/README.md` | [#56782](https://github.com/sgl-project/sglang/pull/56782) |
+| `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/__init__.py` | [#56782](https://github.com/sgl-project/sglang/pull/56782) |
+| `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/kernel.py` | [#56782](https://github.com/sgl-project/sglang/pull/56782) |
 | `rust/sglang-processor/src/render/models/qwen38.rs` | [#43689](https://github.com/sgl-project/sglang/pull/43689) |
 | `rust/sglang-processor/tests/fixtures/openai_parity/qwen3.8-27b-json-tool-calls.json` | 未匹配到收录的 PR |
 | `rust/sglang-processor/tests/fixtures/openai_parity/qwen3.8-27b.json` | [#43689](https://github.com/sgl-project/sglang/pull/43689) |
@@ -54,10 +54,10 @@ serving 方案。
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 42
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 45
 - 原文档显式引用补充 PR 数: 1
-- 当前文档总 PR 数: 43
+- 当前文档总 PR 数: 46
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -108,6 +108,9 @@ serving 方案。
 | 2026-12-09 | [#56364](https://github.com/sgl-project/sglang/pull/56364) | merged | [Doc] cookbook: Restore the Qwen3.8-Flash-Next Mintlify preview | `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx` |
 | 2026-12-09 | [#56672](https://github.com/sgl-project/sglang/pull/56672) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 H200 concurrency points, Muse Spark GB300 on main) | `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` |
 | 2026-12-11 | [#57304](https://github.com/sgl-project/sglang/pull/57304) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3-Flash GB300 megakernel, MiniMax-M3.1-Flash GB300 Dynamo, Qwen3.8 B200 Dynamo agg) | `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` |
+| 2026-12-15 | [#58241](https://github.com/sgl-project/sglang/pull/58241) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 GB300 Dynamo, DSV4.1 B200/GB200 Dynamo, Muse Spark GB300 retune) | `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` |
+| 2026-12-17 | [#58138](https://github.com/sgl-project/sglang/pull/58138) | merged | [Doc] cookbook: Recommend --enable-strict-thinking for Qwen3.8-Flash-Next coding agents | `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` |
+| 2026-12-22 | [#56782](https://github.com/sgl-project/sglang/pull/56782) | merged | [Fix] [NVIDIA] qsa: Serve Qwen3.8 SM121 sparse decode at TP4/TP8 and past the KDA contract | `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/README.md`, `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/__init__.py`, `python/sglang/kernels/ops/attention/__init__.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -803,16 +806,16 @@ diff -- docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx
 - 链接: https://github.com/sgl-project/sglang/pull/36497
 - 状态/时间: closed / 2026-09-08
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 115 个文件，+20609/-116，可读 patch 22023 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `python/sglang/srt/models/qwen4_exp.py` added +2182/-0 (2182 lines); hunks: -0,0 +1,2182; symbols: _ple_table_is_fp8, _get_ple_forward_mode, _get_processed_token_count, _PLEBatch，涉及 `_ple_table_is_fp8, _get_ple_forward_mode, _get_processed_token_count`；`python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0 (1883 lines); hunks: -0,0 +1,1883; symbols: _resolve_trtllm_sparse_decode, _resolve_flash_attn_varlen_func, flash_attn_varlen_func, QwenSparseAttnMetadata，涉及 `_resolve_trtllm_sparse_decode, _resolve_flash_attn_varlen_func, flash_attn_varlen_func`；`python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0 (652 lines); hunks: -0,0 +1,652; symbols: _qsa_prefill_row_chunk_size, QSAIndexer, __init__, _validate_config，涉及 `_qsa_prefill_row_chunk_size, QSAIndexer, __init__`；`python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0 (483 lines); hunks: -0,0 +1,483; symbols: PleFilePrefetcher, __init__, pages_for_rows, _advise，涉及 `PleFilePrefetcher, __init__, pages_for_rows`。
-- 代码 diff 细节:
-  - `python/sglang/srt/models/qwen4_exp.py` added +2182/-0 (2182 lines); hunks: -0,0 +1,2182; symbols: _ple_table_is_fp8, _get_ple_forward_mode, _get_processed_token_count, _PLEBatch
-  - `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0 (1883 lines); hunks: -0,0 +1,1883; symbols: _resolve_trtllm_sparse_decode, _resolve_flash_attn_varlen_func, flash_attn_varlen_func, QwenSparseAttnMetadata
-  - `python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0 (652 lines); hunks: -0,0 +1,652; symbols: _qsa_prefill_row_chunk_size, QSAIndexer, __init__, _validate_config
-  - `python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0 (483 lines); hunks: -0,0 +1,483; symbols: PleFilePrefetcher, __init__, pages_for_rows, _advise
-  - `python/sglang/srt/layers/attention/qsa/sparse_attn.py` added +456/-0 (456 lines); hunks: -0,0 +1,456; symbols: _get_best_config, _sparse_gqa_prefill, sparse_gqa_fwd_interface_triton, _sparse_gqa_chunk_prefill
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，115 个文件，+20609/-116，可读补丁 22023 行。
+
+- `python/sglang/srt/models/qwen4_exp.py` added +2182/-0 (2182 lines); hunks: -0,0 +1,2182; symbols: _ple_table_is_fp8, _get_ple_forward_mode, _get_processed_token_count, _PLEBatch
+- `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0 (1883 lines); hunks: -0,0 +1,1883; symbols: _resolve_trtllm_sparse_decode, _resolve_flash_attn_varlen_func, flash_attn_varlen_func, QwenSparseAttnMetadata
+- `python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0 (652 lines); hunks: -0,0 +1,652; symbols: _qsa_prefill_row_chunk_size, QSAIndexer, __init__, _validate_config
+- `python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0 (483 lines); hunks: -0,0 +1,483; symbols: PleFilePrefetcher, __init__, pages_for_rows, _advise
+- `python/sglang/srt/layers/attention/qsa/sparse_attn.py` added +456/-0 (456 lines); hunks: -0,0 +1,456; symbols: _get_best_config, _sparse_gqa_prefill, sparse_gqa_fwd_interface_triton, _sparse_gqa_chunk_prefill
+- `python/sglang/srt/layers/attention/qsa/mqa.py` added +422/-0 (422 lines); hunks: -0,0 +1,422; symbols: _validate_q, _validate_k, torch_qsa_mqa_prefill, _validate_decode_inputs
+- `python/sglang/srt/layers/attention/qsa/dsa_indexer.py` added +369/-0 (369 lines); hunks: -0,0 +1,369; symbols: torch_dsa_weighted_mqa_logits, QwenDSAIndexer, __init__, project_qkw
+- `python/sglang/srt/layers/attention/qsa/kernel.py` added +354/-0 (354 lines); hunks: -0,0 +1,354; symbols: average_pool_qsa_keys, qsa_fast_topk, _rerank_qsa_topk_candidates, torch_expand_qsa_block_indices
 
 ```diff
 diff -- python/sglang/srt/models/qwen4_exp.py
@@ -834,10 +837,6 @@ diff -- python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
 diff -- python/sglang/srt/layers/attention/qsa/qsa_indexer.py
 @@ -0,0 +1,652 @@
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `python/sglang/srt/models/qwen4_exp.py` added +2182/-0; `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py` added +1883/-0; `python/sglang/srt/layers/attention/qsa/qsa_indexer.py` added +652/-0; `python/sglang/srt/models/qwen4_exp_ple_table.py` added +483/-0; `python/sglang/srt/layers/attention/qsa/sparse_attn.py` added +456/-0; `python/sglang/srt/layers/attention/qsa/mqa.py` added +422/-0
-- 验证与风险: runtime 路径改动集中在 `python/sglang/srt/models/qwen4_exp.py`, `python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py`, `python/sglang/srt/layers/attention/qsa/qsa_indexer.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
 
 ### PR #38611 - [docs] Add the NVIDIA NVFP4 export to the Qwen3.8-27B cookbook
 
@@ -1400,6 +1399,74 @@ diff -- docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx
 - 提取文件（未人工审阅）:
   - docs: `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` modified +1217/-60
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #58241 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 GB300 Dynamo, DSV4.1 B200/GB200 Dynamo, Muse Spark GB300 retune)
+
+- 链接: https://github.com/sgl-project/sglang/pull/58241
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx`；关联提交 `5c83724d04c7`
+- 自动提取（不是人工审计）: GitHub files API，8 个文件，+5058/-1280，可读补丁 8780 行。
+
+- `docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx` modified +1632/-224 (1856 lines); hunks: -1,33 +1,48; -50,7 +65,12 @@ export const agentx = {
+
+```diff
+diff -- docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx
+@@ -1,33 +1,48 @@
+-// (SemiAnalysisAI/InferenceX main@ccea2e536c2d plus open PRs #5312, #5346, #5417, #5418, #5419, #5488, #5490, #5506, #5516), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@5e77d54f62af plus open PRs #5095, #5312, #5346, #5417, #5418, #5419, #5432, #5433, #5506, #5516, #5605, #5623, #5630), with SA-specific settings
+- "generatedOn": "2026-12-11",
++ "generatedOn": "2026-12-14",
+-  "main": "ccea2e536c2daeef06647ab8626ca0f4975c4470",
++  "main": "5e77d54f62af21c864b51dae64aa1a6b5a89bdba",
+```
+
+### PR #58138 - [Doc] cookbook: Recommend --enable-strict-thinking for Qwen3.8-Flash-Next coding agents
+
+- 链接: https://github.com/sgl-project/sglang/pull/58138
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx`；关联提交 `25f3a2c048b1`
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+1/-0，可读补丁 8 行。
+
+- `docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx` modified +1/-0 (1 lines); hunks: -79,6 +79,7 @@ Agentic workloads reuse long prompt prefixes across turns. Sel...
+
+```diff
+diff -- docs/cookbook/autoregressive/Qwen/Qwen3.8-Flash-Next.mdx
+@@ -79,6 +79,7 @@ Agentic workloads reuse long prompt prefixes across turns. Select hardware, chec
++- **Coding agents.** Add `--enable-strict-thinking` when serving Codex or another agent over `/v1/responses` or `/v1/chat/completions`. Without it, the model can emit `<|im_end|>`
+```
+
+### PR #56782 - [Fix] [NVIDIA] qsa: Serve Qwen3.8 SM121 sparse decode at TP4/TP8 and past the KDA contract
+
+- 链接: https://github.com/sgl-project/sglang/pull/56782
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/README.md`, `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/__init__.py`, `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/kernel.py`；关联提交 `26216445bdd0`
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+202/-28，可读补丁 351 行。
+
+- `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/README.md` modified +16/-10 (26 lines); hunks: -9,21 +9,27 @@ The kernel is specialized for the packed QSA decode tensors ca...
+- `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/__init__.py` modified +21/-4 (25 lines); hunks: -9,13 +9,23; -33,7 +43,7 @@ def can_use_qwen38_qsa_sm121(; symbols: is_supported_head_topology, can_use_qwen38_qsa_sm121, qwen38_qsa_sm121
+- `python/sglang/kernels/ops/attention/__init__.py` modified +3/-9 (12 lines); hunks: -94,7 +94,7 @@ def can_use_kda_qwen38_qsa_sm121(; -114,17 +114,11 @@ def qwen38_qsa_sm121_varlen(; symbols: can_use_kda_qwen38_qsa_sm121, qwen38_qsa_sm121_varlen
+- `python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/kernel.py` modified +3/-0 (3 lines); hunks: -229,6 +229,9 @@ def qwen38_qsa_sm121(; symbols: qwen38_qsa_sm121
+
+```diff
+diff -- python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/README.md
+@@ -9,21 +9,27 @@ The kernel is specialized for the packed QSA decode tensors captured from
+-- 12 query heads per KV head: TP1 uses 24Q/2KV and TP2 uses 12Q/1KV
++- one or two KV heads per rank and up to 16 query heads per KV head
++- TP1 uses 24Q/2KV and TP2 uses 12Q/1KV. TP4 (6Q/1KV) and TP8 (3Q/1KV)
++  replicate KV heads across ranks.
+-The implementation groups the 12 query heads that share one KV head into one
+-CTA, uses BF16 tensor-core QK/PV products with FP32 online-softmax state, and
+diff -- python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/__init__.py
+@@ -9,13 +9,23 @@
+-_SUPPORTED_HEAD_TOPOLOGIES = frozenset({(12, 1), (24, 2)})
++# One CTA holds a whole GQA group in its 16-row tile (kernel._BLOCK_M);
++# the split scratch holds two KV-head slots per sequence (kernel._MAX_KV_HEADS).
++_MAX_QUERIES_PER_KV = 16
++_MAX_KV_HEADS = 2
++def is_supported_head_topology(num_q_heads: int, num_kv_heads: int) -> bool:
+diff -- python/sglang/kernels/ops/attention/__init__.py
+@@ -94,7 +94,7 @@ def can_use_kda_qwen38_qsa_sm121(
+```
 
 ## 补漏结论
 

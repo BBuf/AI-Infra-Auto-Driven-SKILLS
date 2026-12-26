@@ -5,22 +5,31 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `docs/design/deepseek-v41-context-parallelism.md` | [#2274](https://github.com/lightseekorg/tokenspeed/pull/2274), [#2686](https://github.com/lightseekorg/tokenspeed/pull/2686), [#3892](https://github.com/lightseekorg/tokenspeed/pull/3892), [#4474](https://github.com/lightseekorg/tokenspeed/pull/4474) |
-| `docs/recipes/deepseek-v4-1-flash.md` | [#4353](https://github.com/lightseekorg/tokenspeed/pull/4353), [#4388](https://github.com/lightseekorg/tokenspeed/pull/4388), [#4467](https://github.com/lightseekorg/tokenspeed/pull/4467), [#4528](https://github.com/lightseekorg/tokenspeed/pull/4528) |
+| `docs/recipes/deepseek-v4-1-flash.md` | [#4353](https://github.com/lightseekorg/tokenspeed/pull/4353), [#4388](https://github.com/lightseekorg/tokenspeed/pull/4388), [#4467](https://github.com/lightseekorg/tokenspeed/pull/4467), [#4528](https://github.com/lightseekorg/tokenspeed/pull/4528), [#4830](https://github.com/lightseekorg/tokenspeed/pull/4830), [#4939](https://github.com/lightseekorg/tokenspeed/pull/4939), [#4940](https://github.com/lightseekorg/tokenspeed/pull/4940), [#4968](https://github.com/lightseekorg/tokenspeed/pull/4968), [#4973](https://github.com/lightseekorg/tokenspeed/pull/4973), [#4978](https://github.com/lightseekorg/tokenspeed/pull/4978), [#5049](https://github.com/lightseekorg/tokenspeed/pull/5049), [#5087](https://github.com/lightseekorg/tokenspeed/pull/5087), ... (13 total) |
 | `python/tokenspeed/runtime/configs/deepseek_v41_config.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1567](https://github.com/lightseekorg/tokenspeed/pull/1567), [#4164](https://github.com/lightseekorg/tokenspeed/pull/4164) |
-| `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py` | [#1595](https://github.com/lightseekorg/tokenspeed/pull/1595), [#1686](https://github.com/lightseekorg/tokenspeed/pull/1686), [#1863](https://github.com/lightseekorg/tokenspeed/pull/1863), [#2352](https://github.com/lightseekorg/tokenspeed/pull/2352), [#2512](https://github.com/lightseekorg/tokenspeed/pull/2512), [#3216](https://github.com/lightseekorg/tokenspeed/pull/3216), [#3902](https://github.com/lightseekorg/tokenspeed/pull/3902), [#3912](https://github.com/lightseekorg/tokenspeed/pull/3912), [#3924](https://github.com/lightseekorg/tokenspeed/pull/3924), [#4528](https://github.com/lightseekorg/tokenspeed/pull/4528) |
-| `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1565](https://github.com/lightseekorg/tokenspeed/pull/1565), [#1594](https://github.com/lightseekorg/tokenspeed/pull/1594), [#1595](https://github.com/lightseekorg/tokenspeed/pull/1595), [#1623](https://github.com/lightseekorg/tokenspeed/pull/1623), [#1636](https://github.com/lightseekorg/tokenspeed/pull/1636), [#1660](https://github.com/lightseekorg/tokenspeed/pull/1660), [#1663](https://github.com/lightseekorg/tokenspeed/pull/1663), [#1664](https://github.com/lightseekorg/tokenspeed/pull/1664), [#1686](https://github.com/lightseekorg/tokenspeed/pull/1686), [#1863](https://github.com/lightseekorg/tokenspeed/pull/1863), [#2219](https://github.com/lightseekorg/tokenspeed/pull/2219), ... (42 total) |
+| `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py` | [#1595](https://github.com/lightseekorg/tokenspeed/pull/1595), [#1686](https://github.com/lightseekorg/tokenspeed/pull/1686), [#1863](https://github.com/lightseekorg/tokenspeed/pull/1863), [#2352](https://github.com/lightseekorg/tokenspeed/pull/2352), [#2512](https://github.com/lightseekorg/tokenspeed/pull/2512), [#3216](https://github.com/lightseekorg/tokenspeed/pull/3216), [#3902](https://github.com/lightseekorg/tokenspeed/pull/3902), [#3912](https://github.com/lightseekorg/tokenspeed/pull/3912), [#3924](https://github.com/lightseekorg/tokenspeed/pull/3924), [#4528](https://github.com/lightseekorg/tokenspeed/pull/4528), [#4581](https://github.com/lightseekorg/tokenspeed/pull/4581), [#4704](https://github.com/lightseekorg/tokenspeed/pull/4704), ... (16 total) |
+| `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1565](https://github.com/lightseekorg/tokenspeed/pull/1565), [#1594](https://github.com/lightseekorg/tokenspeed/pull/1594), [#1595](https://github.com/lightseekorg/tokenspeed/pull/1595), [#1623](https://github.com/lightseekorg/tokenspeed/pull/1623), [#1636](https://github.com/lightseekorg/tokenspeed/pull/1636), [#1660](https://github.com/lightseekorg/tokenspeed/pull/1660), [#1663](https://github.com/lightseekorg/tokenspeed/pull/1663), [#1664](https://github.com/lightseekorg/tokenspeed/pull/1664), [#1686](https://github.com/lightseekorg/tokenspeed/pull/1686), [#1863](https://github.com/lightseekorg/tokenspeed/pull/1863), [#2219](https://github.com/lightseekorg/tokenspeed/pull/2219), ... (50 total) |
 | `python/tokenspeed/runtime/layers/attention/configs/deepseek_v41.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1595](https://github.com/lightseekorg/tokenspeed/pull/1595), [#1636](https://github.com/lightseekorg/tokenspeed/pull/1636), [#2274](https://github.com/lightseekorg/tokenspeed/pull/2274), [#2686](https://github.com/lightseekorg/tokenspeed/pull/2686), [#3902](https://github.com/lightseekorg/tokenspeed/pull/3902), [#4528](https://github.com/lightseekorg/tokenspeed/pull/4528) |
 | `python/tokenspeed/runtime/layers/attention/deepseek_v41_geometry.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1595](https://github.com/lightseekorg/tokenspeed/pull/1595), [#1636](https://github.com/lightseekorg/tokenspeed/pull/1636), [#2290](https://github.com/lightseekorg/tokenspeed/pull/2290), [#3135](https://github.com/lightseekorg/tokenspeed/pull/3135) |
 | `python/tokenspeed/runtime/layers/attention/deepseek_v41_kvp.py` | [#2274](https://github.com/lightseekorg/tokenspeed/pull/2274), [#2686](https://github.com/lightseekorg/tokenspeed/pull/2686) |
 | `python/tokenspeed/runtime/layers/attention/kv_cache/deepseek_v41.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1595](https://github.com/lightseekorg/tokenspeed/pull/1595), [#1636](https://github.com/lightseekorg/tokenspeed/pull/1636), [#1664](https://github.com/lightseekorg/tokenspeed/pull/1664), [#3891](https://github.com/lightseekorg/tokenspeed/pull/3891) |
 | `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/deepseek_v41.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1594](https://github.com/lightseekorg/tokenspeed/pull/1594), [#1595](https://github.com/lightseekorg/tokenspeed/pull/1595), [#1611](https://github.com/lightseekorg/tokenspeed/pull/1611), [#1636](https://github.com/lightseekorg/tokenspeed/pull/1636), [#2274](https://github.com/lightseekorg/tokenspeed/pull/2274), [#2290](https://github.com/lightseekorg/tokenspeed/pull/2290), [#2996](https://github.com/lightseekorg/tokenspeed/pull/2996), [#3126](https://github.com/lightseekorg/tokenspeed/pull/3126), [#3135](https://github.com/lightseekorg/tokenspeed/pull/3135), [#3386](https://github.com/lightseekorg/tokenspeed/pull/3386), [#4226](https://github.com/lightseekorg/tokenspeed/pull/4226), ... (14 total) |
-| `python/tokenspeed/runtime/models/deepseek_v41.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1565](https://github.com/lightseekorg/tokenspeed/pull/1565), [#1567](https://github.com/lightseekorg/tokenspeed/pull/1567), [#1594](https://github.com/lightseekorg/tokenspeed/pull/1594), [#1636](https://github.com/lightseekorg/tokenspeed/pull/1636), [#1660](https://github.com/lightseekorg/tokenspeed/pull/1660), [#1686](https://github.com/lightseekorg/tokenspeed/pull/1686), [#1701](https://github.com/lightseekorg/tokenspeed/pull/1701), [#1863](https://github.com/lightseekorg/tokenspeed/pull/1863), [#1971](https://github.com/lightseekorg/tokenspeed/pull/1971), [#2004](https://github.com/lightseekorg/tokenspeed/pull/2004), [#2030](https://github.com/lightseekorg/tokenspeed/pull/2030), ... (67 total) |
-| `python/tokenspeed/runtime/models/deepseek_v41_dspark.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1552](https://github.com/lightseekorg/tokenspeed/pull/1552), [#1567](https://github.com/lightseekorg/tokenspeed/pull/1567), [#1594](https://github.com/lightseekorg/tokenspeed/pull/1594), [#1595](https://github.com/lightseekorg/tokenspeed/pull/1595), [#1660](https://github.com/lightseekorg/tokenspeed/pull/1660), [#1686](https://github.com/lightseekorg/tokenspeed/pull/1686), [#2219](https://github.com/lightseekorg/tokenspeed/pull/2219), [#2274](https://github.com/lightseekorg/tokenspeed/pull/2274), [#2310](https://github.com/lightseekorg/tokenspeed/pull/2310), [#2352](https://github.com/lightseekorg/tokenspeed/pull/2352), [#2477](https://github.com/lightseekorg/tokenspeed/pull/2477), ... (29 total) |
-| `python/tokenspeed/runtime/models/deepseek_v41_dspark_heads.py` | [#2352](https://github.com/lightseekorg/tokenspeed/pull/2352), [#4224](https://github.com/lightseekorg/tokenspeed/pull/4224) |
-| `python/tokenspeed/runtime/models/deepseek_v41_engram.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1664](https://github.com/lightseekorg/tokenspeed/pull/1664), [#1686](https://github.com/lightseekorg/tokenspeed/pull/1686), [#1971](https://github.com/lightseekorg/tokenspeed/pull/1971), [#2477](https://github.com/lightseekorg/tokenspeed/pull/2477), [#2552](https://github.com/lightseekorg/tokenspeed/pull/2552), [#2686](https://github.com/lightseekorg/tokenspeed/pull/2686), [#3067](https://github.com/lightseekorg/tokenspeed/pull/3067), [#3161](https://github.com/lightseekorg/tokenspeed/pull/3161), [#3165](https://github.com/lightseekorg/tokenspeed/pull/3165), [#3892](https://github.com/lightseekorg/tokenspeed/pull/3892), [#4268](https://github.com/lightseekorg/tokenspeed/pull/4268), ... (14 total) |
-| `python/tokenspeed/runtime/models/deepseek_v41_moe.py` | [#1770](https://github.com/lightseekorg/tokenspeed/pull/1770), [#2310](https://github.com/lightseekorg/tokenspeed/pull/2310), [#2477](https://github.com/lightseekorg/tokenspeed/pull/2477), [#2480](https://github.com/lightseekorg/tokenspeed/pull/2480), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#3028](https://github.com/lightseekorg/tokenspeed/pull/3028), [#3894](https://github.com/lightseekorg/tokenspeed/pull/3894), [#3912](https://github.com/lightseekorg/tokenspeed/pull/3912), [#4407](https://github.com/lightseekorg/tokenspeed/pull/4407), [#4528](https://github.com/lightseekorg/tokenspeed/pull/4528) |
-| `python/tokenspeed/runtime/models/deepseek_v41_monokernel.py` | [#4164](https://github.com/lightseekorg/tokenspeed/pull/4164), [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275), [#4530](https://github.com/lightseekorg/tokenspeed/pull/4530) |
-| `python/tokenspeed/runtime/models/deepseek_v41_vision.py` | [#1567](https://github.com/lightseekorg/tokenspeed/pull/1567), [#1844](https://github.com/lightseekorg/tokenspeed/pull/1844) |
+| `python/tokenspeed/runtime/models/deepseek_v41.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1565](https://github.com/lightseekorg/tokenspeed/pull/1565), [#1567](https://github.com/lightseekorg/tokenspeed/pull/1567), [#1594](https://github.com/lightseekorg/tokenspeed/pull/1594), [#1636](https://github.com/lightseekorg/tokenspeed/pull/1636), [#1660](https://github.com/lightseekorg/tokenspeed/pull/1660), [#1686](https://github.com/lightseekorg/tokenspeed/pull/1686), [#1701](https://github.com/lightseekorg/tokenspeed/pull/1701), [#1863](https://github.com/lightseekorg/tokenspeed/pull/1863), [#1971](https://github.com/lightseekorg/tokenspeed/pull/1971), [#2004](https://github.com/lightseekorg/tokenspeed/pull/2004), [#2030](https://github.com/lightseekorg/tokenspeed/pull/2030), ... (82 total) |
+| `python/tokenspeed/runtime/models/deepseek_v41_dspark.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1552](https://github.com/lightseekorg/tokenspeed/pull/1552), [#1567](https://github.com/lightseekorg/tokenspeed/pull/1567), [#1594](https://github.com/lightseekorg/tokenspeed/pull/1594), [#1595](https://github.com/lightseekorg/tokenspeed/pull/1595), [#1660](https://github.com/lightseekorg/tokenspeed/pull/1660), [#1686](https://github.com/lightseekorg/tokenspeed/pull/1686), [#2219](https://github.com/lightseekorg/tokenspeed/pull/2219), [#2274](https://github.com/lightseekorg/tokenspeed/pull/2274), [#2310](https://github.com/lightseekorg/tokenspeed/pull/2310), [#2352](https://github.com/lightseekorg/tokenspeed/pull/2352), [#2477](https://github.com/lightseekorg/tokenspeed/pull/2477), ... (34 total) |
+| `python/tokenspeed/runtime/models/deepseek_v41_dspark_heads.py` | [#2352](https://github.com/lightseekorg/tokenspeed/pull/2352), [#4224](https://github.com/lightseekorg/tokenspeed/pull/4224), [#4581](https://github.com/lightseekorg/tokenspeed/pull/4581), [#4939](https://github.com/lightseekorg/tokenspeed/pull/4939) |
+| `python/tokenspeed/runtime/models/deepseek_v41_engram.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1664](https://github.com/lightseekorg/tokenspeed/pull/1664), [#1686](https://github.com/lightseekorg/tokenspeed/pull/1686), [#1971](https://github.com/lightseekorg/tokenspeed/pull/1971), [#2477](https://github.com/lightseekorg/tokenspeed/pull/2477), [#2552](https://github.com/lightseekorg/tokenspeed/pull/2552), [#2686](https://github.com/lightseekorg/tokenspeed/pull/2686), [#3067](https://github.com/lightseekorg/tokenspeed/pull/3067), [#3161](https://github.com/lightseekorg/tokenspeed/pull/3161), [#3165](https://github.com/lightseekorg/tokenspeed/pull/3165), [#3892](https://github.com/lightseekorg/tokenspeed/pull/3892), [#4268](https://github.com/lightseekorg/tokenspeed/pull/4268), ... (17 total) |
+| `python/tokenspeed/runtime/models/deepseek_v41_moe.py` | [#1770](https://github.com/lightseekorg/tokenspeed/pull/1770), [#2310](https://github.com/lightseekorg/tokenspeed/pull/2310), [#2477](https://github.com/lightseekorg/tokenspeed/pull/2477), [#2480](https://github.com/lightseekorg/tokenspeed/pull/2480), [#2986](https://github.com/lightseekorg/tokenspeed/pull/2986), [#3028](https://github.com/lightseekorg/tokenspeed/pull/3028), [#3894](https://github.com/lightseekorg/tokenspeed/pull/3894), [#3912](https://github.com/lightseekorg/tokenspeed/pull/3912), [#4399](https://github.com/lightseekorg/tokenspeed/pull/4399), [#4407](https://github.com/lightseekorg/tokenspeed/pull/4407), [#4528](https://github.com/lightseekorg/tokenspeed/pull/4528), [#4573](https://github.com/lightseekorg/tokenspeed/pull/4573), ... (22 total) |
+| `python/tokenspeed/runtime/models/deepseek_v41_monokernel.py` | [#4164](https://github.com/lightseekorg/tokenspeed/pull/4164), [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275), [#4530](https://github.com/lightseekorg/tokenspeed/pull/4530), [#4973](https://github.com/lightseekorg/tokenspeed/pull/4973) |
+| `python/tokenspeed/runtime/models/deepseek_v41_vision.py` | [#1567](https://github.com/lightseekorg/tokenspeed/pull/1567), [#1844](https://github.com/lightseekorg/tokenspeed/pull/1844), [#4996](https://github.com/lightseekorg/tokenspeed/pull/4996) |
+| `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/README.md` | [#4691](https://github.com/lightseekorg/tokenspeed/pull/4691) |
+| `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/agentx_client.sh` | [#4691](https://github.com/lightseekorg/tokenspeed/pull/4691) |
+| `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/bench_agentx.sh` | [#4691](https://github.com/lightseekorg/tokenspeed/pull/4691) |
+| `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/configs/decode.sh` | [#4691](https://github.com/lightseekorg/tokenspeed/pull/4691) |
+| `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/configs/deployments.sh` | [#4691](https://github.com/lightseekorg/tokenspeed/pull/4691) |
+| `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/configs/gateway.sh` | [#4691](https://github.com/lightseekorg/tokenspeed/pull/4691) |
+| `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/configs/prefill.sh` | [#4691](https://github.com/lightseekorg/tokenspeed/pull/4691) |
+| `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/engine_control.py` | [#4691](https://github.com/lightseekorg/tokenspeed/pull/4691) |
+| `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/serve_pd.sh` | [#4691](https://github.com/lightseekorg/tokenspeed/pull/4691) |
 | `test/ci/eval/deepseek-v4.1-flash-dspark-evalscope-gsm8k-amd.yaml` | [#1748](https://github.com/lightseekorg/tokenspeed/pull/1748), [#2359](https://github.com/lightseekorg/tokenspeed/pull/2359), [#2466](https://github.com/lightseekorg/tokenspeed/pull/2466), [#4449](https://github.com/lightseekorg/tokenspeed/pull/4449), [#4474](https://github.com/lightseekorg/tokenspeed/pull/4474) |
 | `test/ci/eval/deepseek-v4.1-flash-dspark-evalscope-gsm8k.yaml` | [#1748](https://github.com/lightseekorg/tokenspeed/pull/1748), [#2359](https://github.com/lightseekorg/tokenspeed/pull/2359), [#2466](https://github.com/lightseekorg/tokenspeed/pull/2466) |
 | `test/ci/eval/deepseek-v4.1-flash-pd-1p1d-dspark-evalscope-gsm8k-gb300-slurm.yaml` | [#1603](https://github.com/lightseekorg/tokenspeed/pull/1603), [#2359](https://github.com/lightseekorg/tokenspeed/pull/2359), [#2466](https://github.com/lightseekorg/tokenspeed/pull/2466) |
@@ -29,37 +38,39 @@
 | `test/ci_system/test_deepseek_v41_pd_launcher.py` | [#1603](https://github.com/lightseekorg/tokenspeed/pull/1603), [#2359](https://github.com/lightseekorg/tokenspeed/pull/2359) |
 | `test/cli/test_serve_smg_deepseek_v41.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1567](https://github.com/lightseekorg/tokenspeed/pull/1567), [#2835](https://github.com/lightseekorg/tokenspeed/pull/2835) |
 | `test/runtime/distributed/test_deepseek_v41_pd_1p1d.py` | [#1595](https://github.com/lightseekorg/tokenspeed/pull/1595) |
+| `test/runtime/distributed/test_deepseek_v41_petit_shared_stream.py` | [#4399](https://github.com/lightseekorg/tokenspeed/pull/4399) |
 | `test/runtime/run_deepseek_v41_eval.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1552](https://github.com/lightseekorg/tokenspeed/pull/1552) |
-| `test/runtime/test_deepseek_v41_attention.py` | [#2219](https://github.com/lightseekorg/tokenspeed/pull/2219), [#2274](https://github.com/lightseekorg/tokenspeed/pull/2274), [#2477](https://github.com/lightseekorg/tokenspeed/pull/2477), [#2480](https://github.com/lightseekorg/tokenspeed/pull/2480), [#2484](https://github.com/lightseekorg/tokenspeed/pull/2484), [#2686](https://github.com/lightseekorg/tokenspeed/pull/2686), [#3872](https://github.com/lightseekorg/tokenspeed/pull/3872), [#3902](https://github.com/lightseekorg/tokenspeed/pull/3902), [#4353](https://github.com/lightseekorg/tokenspeed/pull/4353), [#4407](https://github.com/lightseekorg/tokenspeed/pull/4407), [#4467](https://github.com/lightseekorg/tokenspeed/pull/4467), [#4528](https://github.com/lightseekorg/tokenspeed/pull/4528) |
-| `test/runtime/test_deepseek_v41_cache.py` | [#1498](https://github.com/lightseekorg/tokenspeed/pull/1498), [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1552](https://github.com/lightseekorg/tokenspeed/pull/1552), [#1565](https://github.com/lightseekorg/tokenspeed/pull/1565), [#1594](https://github.com/lightseekorg/tokenspeed/pull/1594), [#1595](https://github.com/lightseekorg/tokenspeed/pull/1595), [#1611](https://github.com/lightseekorg/tokenspeed/pull/1611), [#1636](https://github.com/lightseekorg/tokenspeed/pull/1636), [#1660](https://github.com/lightseekorg/tokenspeed/pull/1660), [#1663](https://github.com/lightseekorg/tokenspeed/pull/1663), [#1664](https://github.com/lightseekorg/tokenspeed/pull/1664), [#1863](https://github.com/lightseekorg/tokenspeed/pull/1863), ... (40 total) |
+| `test/runtime/test_deepseek_v41_attention.py` | [#2219](https://github.com/lightseekorg/tokenspeed/pull/2219), [#2274](https://github.com/lightseekorg/tokenspeed/pull/2274), [#2477](https://github.com/lightseekorg/tokenspeed/pull/2477), [#2480](https://github.com/lightseekorg/tokenspeed/pull/2480), [#2484](https://github.com/lightseekorg/tokenspeed/pull/2484), [#2686](https://github.com/lightseekorg/tokenspeed/pull/2686), [#3872](https://github.com/lightseekorg/tokenspeed/pull/3872), [#3902](https://github.com/lightseekorg/tokenspeed/pull/3902), [#4353](https://github.com/lightseekorg/tokenspeed/pull/4353), [#4407](https://github.com/lightseekorg/tokenspeed/pull/4407), [#4467](https://github.com/lightseekorg/tokenspeed/pull/4467), [#4528](https://github.com/lightseekorg/tokenspeed/pull/4528), ... (13 total) |
+| `test/runtime/test_deepseek_v41_cache.py` | [#1498](https://github.com/lightseekorg/tokenspeed/pull/1498), [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1552](https://github.com/lightseekorg/tokenspeed/pull/1552), [#1565](https://github.com/lightseekorg/tokenspeed/pull/1565), [#1594](https://github.com/lightseekorg/tokenspeed/pull/1594), [#1595](https://github.com/lightseekorg/tokenspeed/pull/1595), [#1611](https://github.com/lightseekorg/tokenspeed/pull/1611), [#1636](https://github.com/lightseekorg/tokenspeed/pull/1636), [#1660](https://github.com/lightseekorg/tokenspeed/pull/1660), [#1663](https://github.com/lightseekorg/tokenspeed/pull/1663), [#1664](https://github.com/lightseekorg/tokenspeed/pull/1664), [#1863](https://github.com/lightseekorg/tokenspeed/pull/1863), ... (44 total) |
 | `test/runtime/test_deepseek_v41_config.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1552](https://github.com/lightseekorg/tokenspeed/pull/1552), [#1565](https://github.com/lightseekorg/tokenspeed/pull/1565), [#1567](https://github.com/lightseekorg/tokenspeed/pull/1567), [#1636](https://github.com/lightseekorg/tokenspeed/pull/1636), [#1660](https://github.com/lightseekorg/tokenspeed/pull/1660), [#1978](https://github.com/lightseekorg/tokenspeed/pull/1978) |
-| `test/runtime/test_deepseek_v41_dp_collectives.py` | [#3492](https://github.com/lightseekorg/tokenspeed/pull/3492), [#3504](https://github.com/lightseekorg/tokenspeed/pull/3504), [#3892](https://github.com/lightseekorg/tokenspeed/pull/3892) |
+| `test/runtime/test_deepseek_v41_dp_collectives.py` | [#3492](https://github.com/lightseekorg/tokenspeed/pull/3492), [#3504](https://github.com/lightseekorg/tokenspeed/pull/3504), [#3892](https://github.com/lightseekorg/tokenspeed/pull/3892), [#4940](https://github.com/lightseekorg/tokenspeed/pull/4940) |
 | `test/runtime/test_deepseek_v41_dp_service.py` | [#3216](https://github.com/lightseekorg/tokenspeed/pull/3216) |
-| `test/runtime/test_deepseek_v41_dspark.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1552](https://github.com/lightseekorg/tokenspeed/pull/1552), [#1565](https://github.com/lightseekorg/tokenspeed/pull/1565), [#1567](https://github.com/lightseekorg/tokenspeed/pull/1567), [#1594](https://github.com/lightseekorg/tokenspeed/pull/1594), [#1595](https://github.com/lightseekorg/tokenspeed/pull/1595), [#1660](https://github.com/lightseekorg/tokenspeed/pull/1660), [#1686](https://github.com/lightseekorg/tokenspeed/pull/1686), [#1863](https://github.com/lightseekorg/tokenspeed/pull/1863), [#1972](https://github.com/lightseekorg/tokenspeed/pull/1972), [#2219](https://github.com/lightseekorg/tokenspeed/pull/2219), [#2310](https://github.com/lightseekorg/tokenspeed/pull/2310), ... (28 total) |
+| `test/runtime/test_deepseek_v41_dspark.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1552](https://github.com/lightseekorg/tokenspeed/pull/1552), [#1565](https://github.com/lightseekorg/tokenspeed/pull/1565), [#1567](https://github.com/lightseekorg/tokenspeed/pull/1567), [#1594](https://github.com/lightseekorg/tokenspeed/pull/1594), [#1595](https://github.com/lightseekorg/tokenspeed/pull/1595), [#1660](https://github.com/lightseekorg/tokenspeed/pull/1660), [#1686](https://github.com/lightseekorg/tokenspeed/pull/1686), [#1863](https://github.com/lightseekorg/tokenspeed/pull/1863), [#1972](https://github.com/lightseekorg/tokenspeed/pull/1972), [#2219](https://github.com/lightseekorg/tokenspeed/pull/2219), [#2310](https://github.com/lightseekorg/tokenspeed/pull/2310), ... (34 total) |
 | `test/runtime/test_deepseek_v41_dspark_sampling.py` | 未匹配到收录的 PR |
-| `test/runtime/test_deepseek_v41_engram.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1664](https://github.com/lightseekorg/tokenspeed/pull/1664), [#1686](https://github.com/lightseekorg/tokenspeed/pull/1686), [#1971](https://github.com/lightseekorg/tokenspeed/pull/1971), [#2477](https://github.com/lightseekorg/tokenspeed/pull/2477), [#2484](https://github.com/lightseekorg/tokenspeed/pull/2484), [#2552](https://github.com/lightseekorg/tokenspeed/pull/2552), [#2686](https://github.com/lightseekorg/tokenspeed/pull/2686), [#3067](https://github.com/lightseekorg/tokenspeed/pull/3067), [#3161](https://github.com/lightseekorg/tokenspeed/pull/3161), [#3165](https://github.com/lightseekorg/tokenspeed/pull/3165), [#3892](https://github.com/lightseekorg/tokenspeed/pull/3892), ... (15 total) |
+| `test/runtime/test_deepseek_v41_engram.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1664](https://github.com/lightseekorg/tokenspeed/pull/1664), [#1686](https://github.com/lightseekorg/tokenspeed/pull/1686), [#1971](https://github.com/lightseekorg/tokenspeed/pull/1971), [#2477](https://github.com/lightseekorg/tokenspeed/pull/2477), [#2484](https://github.com/lightseekorg/tokenspeed/pull/2484), [#2552](https://github.com/lightseekorg/tokenspeed/pull/2552), [#2686](https://github.com/lightseekorg/tokenspeed/pull/2686), [#3067](https://github.com/lightseekorg/tokenspeed/pull/3067), [#3161](https://github.com/lightseekorg/tokenspeed/pull/3161), [#3165](https://github.com/lightseekorg/tokenspeed/pull/3165), [#3892](https://github.com/lightseekorg/tokenspeed/pull/3892), ... (17 total) |
 | `test/runtime/test_deepseek_v41_eval.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1552](https://github.com/lightseekorg/tokenspeed/pull/1552), [#2484](https://github.com/lightseekorg/tokenspeed/pull/2484) |
-| `test/runtime/test_deepseek_v41_fused_decode.py` | [#3102](https://github.com/lightseekorg/tokenspeed/pull/3102), [#3139](https://github.com/lightseekorg/tokenspeed/pull/3139), [#3642](https://github.com/lightseekorg/tokenspeed/pull/3642), [#3902](https://github.com/lightseekorg/tokenspeed/pull/3902) |
+| `test/runtime/test_deepseek_v41_fused_decode.py` | [#3102](https://github.com/lightseekorg/tokenspeed/pull/3102), [#3139](https://github.com/lightseekorg/tokenspeed/pull/3139), [#3642](https://github.com/lightseekorg/tokenspeed/pull/3642), [#3902](https://github.com/lightseekorg/tokenspeed/pull/3902), [#4941](https://github.com/lightseekorg/tokenspeed/pull/4941), [#4977](https://github.com/lightseekorg/tokenspeed/pull/4977) |
 | `test/runtime/test_deepseek_v41_inputs.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1594](https://github.com/lightseekorg/tokenspeed/pull/1594), [#1664](https://github.com/lightseekorg/tokenspeed/pull/1664), [#1863](https://github.com/lightseekorg/tokenspeed/pull/1863), [#2004](https://github.com/lightseekorg/tokenspeed/pull/2004), [#2378](https://github.com/lightseekorg/tokenspeed/pull/2378), [#2477](https://github.com/lightseekorg/tokenspeed/pull/2477), [#2484](https://github.com/lightseekorg/tokenspeed/pull/2484), [#2512](https://github.com/lightseekorg/tokenspeed/pull/2512), [#3599](https://github.com/lightseekorg/tokenspeed/pull/3599), [#3902](https://github.com/lightseekorg/tokenspeed/pull/3902) |
 | `test/runtime/test_deepseek_v41_kvp.py` | [#2274](https://github.com/lightseekorg/tokenspeed/pull/2274), [#2686](https://github.com/lightseekorg/tokenspeed/pull/2686) |
-| `test/runtime/test_deepseek_v41_model.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1552](https://github.com/lightseekorg/tokenspeed/pull/1552), [#1565](https://github.com/lightseekorg/tokenspeed/pull/1565), [#1567](https://github.com/lightseekorg/tokenspeed/pull/1567), [#1594](https://github.com/lightseekorg/tokenspeed/pull/1594), [#1636](https://github.com/lightseekorg/tokenspeed/pull/1636), [#1660](https://github.com/lightseekorg/tokenspeed/pull/1660), [#1701](https://github.com/lightseekorg/tokenspeed/pull/1701), [#1863](https://github.com/lightseekorg/tokenspeed/pull/1863), [#1971](https://github.com/lightseekorg/tokenspeed/pull/1971), [#1972](https://github.com/lightseekorg/tokenspeed/pull/1972), [#2004](https://github.com/lightseekorg/tokenspeed/pull/2004), ... (55 total) |
+| `test/runtime/test_deepseek_v41_model.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#1552](https://github.com/lightseekorg/tokenspeed/pull/1552), [#1565](https://github.com/lightseekorg/tokenspeed/pull/1565), [#1567](https://github.com/lightseekorg/tokenspeed/pull/1567), [#1594](https://github.com/lightseekorg/tokenspeed/pull/1594), [#1636](https://github.com/lightseekorg/tokenspeed/pull/1636), [#1660](https://github.com/lightseekorg/tokenspeed/pull/1660), [#1701](https://github.com/lightseekorg/tokenspeed/pull/1701), [#1863](https://github.com/lightseekorg/tokenspeed/pull/1863), [#1971](https://github.com/lightseekorg/tokenspeed/pull/1971), [#1972](https://github.com/lightseekorg/tokenspeed/pull/1972), [#2004](https://github.com/lightseekorg/tokenspeed/pull/2004), ... (66 total) |
+| `test/runtime/test_deepseek_v41_moe_shared_stream.py` | [#4399](https://github.com/lightseekorg/tokenspeed/pull/4399), [#4689](https://github.com/lightseekorg/tokenspeed/pull/4689), [#4720](https://github.com/lightseekorg/tokenspeed/pull/4720) |
 | `test/runtime/test_deepseek_v41_packed_attention.py` | [#3216](https://github.com/lightseekorg/tokenspeed/pull/3216) |
 | `test/runtime/test_deepseek_v41_tokenizer.py` | [#1549](https://github.com/lightseekorg/tokenspeed/pull/1549), [#2484](https://github.com/lightseekorg/tokenspeed/pull/2484), [#2835](https://github.com/lightseekorg/tokenspeed/pull/2835) |
-| `test/runtime/test_deepseek_v41_vision.py` | [#1844](https://github.com/lightseekorg/tokenspeed/pull/1844), [#2484](https://github.com/lightseekorg/tokenspeed/pull/2484) |
-| `test/runtime/test_deepseek_v4_config.py` | [#30](https://github.com/lightseekorg/tokenspeed/pull/30), [#51](https://github.com/lightseekorg/tokenspeed/pull/51), [#93](https://github.com/lightseekorg/tokenspeed/pull/93), [#122](https://github.com/lightseekorg/tokenspeed/pull/122), [#192](https://github.com/lightseekorg/tokenspeed/pull/192), [#203](https://github.com/lightseekorg/tokenspeed/pull/203), [#207](https://github.com/lightseekorg/tokenspeed/pull/207), [#213](https://github.com/lightseekorg/tokenspeed/pull/213), [#224](https://github.com/lightseekorg/tokenspeed/pull/224), [#242](https://github.com/lightseekorg/tokenspeed/pull/242), [#288](https://github.com/lightseekorg/tokenspeed/pull/288), [#329](https://github.com/lightseekorg/tokenspeed/pull/329), ... (41 total) |
+| `test/runtime/test_deepseek_v41_vision.py` | [#1844](https://github.com/lightseekorg/tokenspeed/pull/1844), [#2484](https://github.com/lightseekorg/tokenspeed/pull/2484), [#4996](https://github.com/lightseekorg/tokenspeed/pull/4996) |
+| `test/runtime/test_deepseek_v4_config.py` | [#30](https://github.com/lightseekorg/tokenspeed/pull/30), [#51](https://github.com/lightseekorg/tokenspeed/pull/51), [#93](https://github.com/lightseekorg/tokenspeed/pull/93), [#122](https://github.com/lightseekorg/tokenspeed/pull/122), [#192](https://github.com/lightseekorg/tokenspeed/pull/192), [#203](https://github.com/lightseekorg/tokenspeed/pull/203), [#207](https://github.com/lightseekorg/tokenspeed/pull/207), [#213](https://github.com/lightseekorg/tokenspeed/pull/213), [#224](https://github.com/lightseekorg/tokenspeed/pull/224), [#242](https://github.com/lightseekorg/tokenspeed/pull/242), [#288](https://github.com/lightseekorg/tokenspeed/pull/288), [#329](https://github.com/lightseekorg/tokenspeed/pull/329), ... (44 total) |
 | `test/runtime/test_deepseek_v4_mega_moe.py` | [#30](https://github.com/lightseekorg/tokenspeed/pull/30), [#339](https://github.com/lightseekorg/tokenspeed/pull/339), [#1201](https://github.com/lightseekorg/tokenspeed/pull/1201), [#1701](https://github.com/lightseekorg/tokenspeed/pull/1701), [#2484](https://github.com/lightseekorg/tokenspeed/pull/2484) |
 | `test/runtime/test_deepseek_v4_mtp_prefix_cache.py` | [#361](https://github.com/lightseekorg/tokenspeed/pull/361), [#503](https://github.com/lightseekorg/tokenspeed/pull/503), [#614](https://github.com/lightseekorg/tokenspeed/pull/614), [#2310](https://github.com/lightseekorg/tokenspeed/pull/2310), [#2352](https://github.com/lightseekorg/tokenspeed/pull/2352), [#2512](https://github.com/lightseekorg/tokenspeed/pull/2512) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/README.md` | [#4164](https://github.com/lightseekorg/tokenspeed/pull/4164), [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275), [#4530](https://github.com/lightseekorg/tokenspeed/pull/4530) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/README.md` | [#4164](https://github.com/lightseekorg/tokenspeed/pull/4164), [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275), [#4530](https://github.com/lightseekorg/tokenspeed/pull/4530), [#4973](https://github.com/lightseekorg/tokenspeed/pull/4973) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/__init__.py` | [#4164](https://github.com/lightseekorg/tokenspeed/pull/4164) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/compress.py` | [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/core.py` | [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275), [#4535](https://github.com/lightseekorg/tokenspeed/pull/4535) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/core.py` | [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275), [#4535](https://github.com/lightseekorg/tokenspeed/pull/4535), [#4554](https://github.com/lightseekorg/tokenspeed/pull/4554) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/dims.py` | [#4164](https://github.com/lightseekorg/tokenspeed/pull/4164) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/engram.py` | [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/entry.py` | [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/experts.py` | [#4164](https://github.com/lightseekorg/tokenspeed/pull/4164), [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275), [#4530](https://github.com/lightseekorg/tokenspeed/pull/4530) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/front.py` | [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/head.py` | [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/index.py` | [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/index.py` | [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275), [#4634](https://github.com/lightseekorg/tokenspeed/pull/4634) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/layer.py` | [#4164](https://github.com/lightseekorg/tokenspeed/pull/4164), [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275), [#4530](https://github.com/lightseekorg/tokenspeed/pull/4530) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/moe_input.py` | [#4164](https://github.com/lightseekorg/tokenspeed/pull/4164), [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/router.py` | [#4164](https://github.com/lightseekorg/tokenspeed/pull/4164), [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275) |
@@ -73,24 +84,14 @@
 | `tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/cuda/csrc/dsv4_persistent_topk.cuh` | [#1201](https://github.com/lightseekorg/tokenspeed/pull/1201), [#1366](https://github.com/lightseekorg/tokenspeed/pull/1366), [#2283](https://github.com/lightseekorg/tokenspeed/pull/2283), [#2479](https://github.com/lightseekorg/tokenspeed/pull/2479) |
 | `tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/cuda/csrc/dsv4_topk.cu` | [#1201](https://github.com/lightseekorg/tokenspeed/pull/1201), [#1366](https://github.com/lightseekorg/tokenspeed/pull/1366), [#2283](https://github.com/lightseekorg/tokenspeed/pull/2283), [#2439](https://github.com/lightseekorg/tokenspeed/pull/2439), [#2835](https://github.com/lightseekorg/tokenspeed/pull/2835) |
 | `tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/cuda/dsv4_attention.py` | [#1201](https://github.com/lightseekorg/tokenspeed/pull/1201), [#2283](https://github.com/lightseekorg/tokenspeed/pull/2283), [#2439](https://github.com/lightseekorg/tokenspeed/pull/2439), [#2835](https://github.com/lightseekorg/tokenspeed/pull/2835), [#3348](https://github.com/lightseekorg/tokenspeed/pull/3348) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_deepseek_v41_core_gfx950.py` | [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275), [#4535](https://github.com/lightseekorg/tokenspeed/pull/4535) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_deepseek_v41_ffn_gfx950.py` | [#4164](https://github.com/lightseekorg/tokenspeed/pull/4164), [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275), [#4530](https://github.com/lightseekorg/tokenspeed/pull/4530) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_deepseek_v41_front_gfx950.py` | [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275), [#4530](https://github.com/lightseekorg/tokenspeed/pull/4530) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_deepseek_v41_head_gfx950.py` | [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_deepseek_v41_route_gfx950.py` | [#4164](https://github.com/lightseekorg/tokenspeed/pull/4164), [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_deepseek_v41_seam_gfx950.py` | [#4164](https://github.com/lightseekorg/tokenspeed/pull/4164), [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_deepseek_v41_shared_gfx950.py` | [#4164](https://github.com/lightseekorg/tokenspeed/pull/4164), [#4275](https://github.com/lightseekorg/tokenspeed/pull/4275) |
-| `tokenspeed-kernel/test/nvidia/ops/moe/test_dsv4_routing_topk.py` | [#1770](https://github.com/lightseekorg/tokenspeed/pull/1770) |
-| `tokenspeed-kernel/test/nvidia/ops/test_dsv4_router_gemm.py` | [#1770](https://github.com/lightseekorg/tokenspeed/pull/1770) |
-| `tokenspeed-kernel/test/ops/moe/test_triton_dsv4_router.py` | [#1531](https://github.com/lightseekorg/tokenspeed/pull/1531), [#1635](https://github.com/lightseekorg/tokenspeed/pull/1635), [#1664](https://github.com/lightseekorg/tokenspeed/pull/1664), [#1701](https://github.com/lightseekorg/tokenspeed/pull/1701), [#1770](https://github.com/lightseekorg/tokenspeed/pull/1770), [#1978](https://github.com/lightseekorg/tokenspeed/pull/1978), [#2004](https://github.com/lightseekorg/tokenspeed/pull/2004), [#2491](https://github.com/lightseekorg/tokenspeed/pull/2491), [#2494](https://github.com/lightseekorg/tokenspeed/pull/2494), [#2529](https://github.com/lightseekorg/tokenspeed/pull/2529), [#2719](https://github.com/lightseekorg/tokenspeed/pull/2719), [#3894](https://github.com/lightseekorg/tokenspeed/pull/3894) |
-| `tokenspeed-kernel/test/ops/test_dsv4_router_validation.py` | [#1404](https://github.com/lightseekorg/tokenspeed/pull/1404), [#1701](https://github.com/lightseekorg/tokenspeed/pull/1701), [#1706](https://github.com/lightseekorg/tokenspeed/pull/1706), [#1770](https://github.com/lightseekorg/tokenspeed/pull/1770) |
+| ... | 11 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c)（2026-12-12）
-- git 追溯 PR 数: 144
+- Git 时间线核对至 [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc)（2026-12-26）
+- git 追溯 PR 数: 182
 - 原文档显式引用补充 PR 数: 17
-- 当前文档总 PR 数: 161
+- 当前文档总 PR 数: 199
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -259,6 +260,44 @@
 | 2026-12-11 | [#4530](https://github.com/lightseekorg/tokenspeed/pull/4530) | merged | perf(dsv41): run C5-C8 decode steps through the gfx950 monokernel | `python/tokenspeed/runtime/models/deepseek_v41_monokernel.py`, `python/tokenspeed/runtime/models/deepseek_v41.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/experts.py` |
 | 2026-12-11 | [#4535](https://github.com/lightseekorg/tokenspeed/pull/4535) | merged | perf(dsv41): optimize gfx950 decode selected attention | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/core.py`, `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_deepseek_v41_core_gfx950.py` |
 | 2026-12-11 | [#4538](https://github.com/lightseekorg/tokenspeed/pull/4538) | merged | perf(dsv41): rotate the query and output inside the gfx950 prefill attention | `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_dspark.py` |
+| 2026-12-13 | [#4590](https://github.com/lightseekorg/tokenspeed/pull/4590) | merged | test(dsv41): deflake the Engram graph captures and the HC-fork control | `test/runtime/test_deepseek_v41_model.py`, `test/runtime/test_deepseek_v41_engram.py` |
+| 2026-12-13 | [#4534](https://github.com/lightseekorg/tokenspeed/pull/4534) | merged | perf(dsv41): optimize gfx950 decode indexer scoring and selection | `python/tokenspeed/runtime/models/deepseek_v41.py`, `test/runtime/test_deepseek_v41_attention.py`, `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_deepseek_v41_front_gfx950.py` |
+| 2026-12-13 | [#4554](https://github.com/lightseekorg/tokenspeed/pull/4554) | merged | perf(dsv41): optimize gfx950 decode selected attention with RoPE | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/core.py` |
+| 2026-12-13 | [#4573](https://github.com/lightseekorg/tokenspeed/pull/4573) | merged | perf(dsv41): fuse the gfx950 decode all-reduces with the mHC post through an Iris Lamport two-shot | `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `test/runtime/test_deepseek_v41_model.py` |
+| 2026-12-13 | [#4581](https://github.com/lightseekorg/tokenspeed/pull/4581) | merged | perf(dsv41): accelerate Ascend 950DT decode indexing, RoPE scatter an… | `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_dspark_heads.py`, `python/tokenspeed/runtime/models/deepseek_v41_moe.py` |
+| 2026-12-13 | [#4227](https://github.com/lightseekorg/tokenspeed/pull/4227) | merged | perf(dsv41): fused RoPE cache writes on gfx950 and unpadded DSpark draft attention on AMD | `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_dspark.py`, `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py` |
+| 2026-12-13 | [#4566](https://github.com/lightseekorg/tokenspeed/pull/4566) | merged | perf(dsv41): fold the gfx950 decode query RoPE and SWA write into existing launches | `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_dspark.py` |
+| 2026-12-13 | [#4578](https://github.com/lightseekorg/tokenspeed/pull/4578) | merged | perf(dsv41): fuse the gfx950 decode MoE preparation, shared expert and wo_a launches | `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `python/tokenspeed/runtime/models/deepseek_v41.py`, `test/runtime/test_deepseek_v41_model.py` |
+| 2026-12-13 | [#4594](https://github.com/lightseekorg/tokenspeed/pull/4594) | merged | perf(dsv41): add gluon mega_mhc for gfx950 decode | `python/tokenspeed/runtime/models/deepseek_v41.py`, `test/runtime/test_deepseek_v41_model.py` |
+| 2026-12-14 | [#4634](https://github.com/lightseekorg/tokenspeed/pull/4634) | merged | perf(dsv41): size the gfx950 decode indexer by the rows' visible keys | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/index.py` |
+| 2026-12-15 | [#4676](https://github.com/lightseekorg/tokenspeed/pull/4676) | merged | perf(dsv41): overlap the MoE shared expert with routing under HIP graphs | `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `python/tokenspeed/runtime/models/deepseek_v41.py`, `test/runtime/test_deepseek_v41_model.py` |
+| 2026-12-15 | [#4706](https://github.com/lightseekorg/tokenspeed/pull/4706) | merged | Revert "perf(dsv41): overlap the MoE shared expert with routing under HIP graphs" | `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `python/tokenspeed/runtime/models/deepseek_v41.py`, `test/runtime/test_deepseek_v41_model.py` |
+| 2026-12-15 | [#4704](https://github.com/lightseekorg/tokenspeed/pull/4704) | merged | feat(dspark): block verification for V4.1 DSpark with DP-local graphs | `test/runtime/test_deepseek_v41_dspark.py`, `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py` |
+| 2026-12-15 | [#4399](https://github.com/lightseekorg/tokenspeed/pull/4399) | merged | perf(dsv4): run the Gluon Petit shared expert on the aux stream | `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `test/runtime/distributed/test_deepseek_v41_petit_shared_stream.py`, `test/runtime/test_deepseek_v41_moe_shared_stream.py` |
+| 2026-12-15 | [#4731](https://github.com/lightseekorg/tokenspeed/pull/4731) | merged | feat(dspark): allow FlashInfer synthetic verification for V4.1 DSpark with DP-local graphs | `test/runtime/test_deepseek_v41_dspark.py`, `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py` |
+| 2026-12-16 | [#4720](https://github.com/lightseekorg/tokenspeed/pull/4720) | merged | perf(dsv41): overlap the MoE shared expert with routing | `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `test/runtime/test_deepseek_v41_moe_shared_stream.py` |
+| 2026-12-16 | [#4691](https://github.com/lightseekorg/tokenspeed/pull/4691) | merged | test(agentx): add DeepSeek-V4.1-Flash FP4 GB300 PD benchmark recipe | `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/configs/decode.sh`, `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/configs/deployments.sh`, `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/configs/prefill.sh` |
+| 2026-12-16 | [#4689](https://github.com/lightseekorg/tokenspeed/pull/4689) | merged | perf(dsv41): optimize MoE routing, tiles and shared-expert on gfx950 | `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `test/runtime/test_deepseek_v41_moe_shared_stream.py` |
+| 2026-12-18 | [#4830](https://github.com/lightseekorg/tokenspeed/pull/4830) | merged | docs(recipes): use DeepSeek V4.1-Flash-1214, drop GLM5/5.2, share one Kimi K2 config | `docs/recipes/deepseek-v4-1-flash.md` |
+| 2026-12-19 | [#4815](https://github.com/lightseekorg/tokenspeed/pull/4815) | merged | perf(dsv41): optimize gfx950 TP4 decode GEMMs and routed-MoE path selection | `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_dspark.py` |
+| 2026-12-20 | [#4940](https://github.com/lightseekorg/tokenspeed/pull/4940) | merged | feat(dspark): generate the first DeepSeek V4.1 draft block during prefill | `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py`, `test/runtime/test_deepseek_v41_dspark.py`, `test/runtime/test_deepseek_v41_dp_collectives.py` |
+| 2026-12-20 | [#4968](https://github.com/lightseekorg/tokenspeed/pull/4968) | merged | docs(dsv41): add the MI355X TP4 agentic command | `docs/recipes/deepseek-v4-1-flash.md` |
+| 2026-12-20 | [#4973](https://github.com/lightseekorg/tokenspeed/pull/4973) | merged | perf(dsv41): cap the TP4 decode monokernel at two requests | `python/tokenspeed/runtime/models/deepseek_v41_monokernel.py`, `docs/recipes/deepseek-v4-1-flash.md`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/README.md` |
+| 2026-12-21 | [#4939](https://github.com/lightseekorg/tokenspeed/pull/4939) | merged | feat(dspark): support sampled V4.1 drafts with attention TP > 1 | `python/tokenspeed/runtime/models/deepseek_v41_dspark_heads.py`, `python/tokenspeed/runtime/models/deepseek_v41_dspark.py`, `test/runtime/test_deepseek_v41_dspark.py` |
+| 2026-12-21 | [#4996](https://github.com/lightseekorg/tokenspeed/pull/4996) | merged | fix(dsv41): stop image encoding from waiting for the device | `python/tokenspeed/runtime/models/deepseek_v41_vision.py`, `test/runtime/test_deepseek_v41_vision.py` |
+| 2026-12-21 | [#4941](https://github.com/lightseekorg/tokenspeed/pull/4941) | merged | perf(dsv41): reduce small-batch decode latency on NVIDIA Blackwell | `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py` |
+| 2026-12-21 | [#4977](https://github.com/lightseekorg/tokenspeed/pull/4977) | merged | perf(dsv41): enable fused q-norm and SWA scatter with PDL on Blackwell | `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py`, `test/runtime/test_deepseek_v41_cache.py` |
+| 2026-12-21 | [#4785](https://github.com/lightseekorg/tokenspeed/pull/4785) | merged | perf(dsv41): use MegaMHC FP8 on decode attention and direct FFN staging | `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `test/runtime/test_deepseek_v41_model.py` |
+| 2026-12-22 | [#4850](https://github.com/lightseekorg/tokenspeed/pull/4850) | merged | feat(moe): add NemoChonk latent MoE, ClampedRelu2 experts and MXFP8/MXFP4 quantization | `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `tokenspeed-kernel/test/ops/test_dsv4_router_validation.py` |
+| 2026-12-22 | [#4946](https://github.com/lightseekorg/tokenspeed/pull/4946) | merged | perf(dspark): store greedy proposals as token IDs for DeepSeek V4.1 | `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py`, `test/runtime/test_deepseek_v41_dspark.py` |
+| 2026-12-22 | [#4966](https://github.com/lightseekorg/tokenspeed/pull/4966) | merged | perf(v41): update replayable decode block tables directly from compact windows | `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py`, `test/runtime/test_deepseek_v41_cache.py` |
+| 2026-12-22 | [#5049](https://github.com/lightseekorg/tokenspeed/pull/5049) | merged | perf(dsv41): lift the 10.3 arch cap on DeepSeek-V4.1 kernels and add a one-tray recipe | `docs/recipes/deepseek-v4-1-flash.md`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/gemm/deepgemm.py`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/gemm/README.md` |
+| 2026-12-23 | [#5043](https://github.com/lightseekorg/tokenspeed/pull/5043) | merged | perf(dsv41): optimize Full indexer scheduling and metadata reuse during prefill | `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py`, `test/runtime/test_deepseek_v41_cache.py` |
+| 2026-12-24 | [#5111](https://github.com/lightseekorg/tokenspeed/pull/5111) | merged | fix(dsv41): size the RoPE table for speculation past the context limit | `python/tokenspeed/runtime/models/deepseek_v41.py`, `test/runtime/test_deepseek_v41_model.py` |
+| 2026-12-24 | [#5087](https://github.com/lightseekorg/tokenspeed/pull/5087) | merged | build(dsv41): pin tokenspeed-deepselect 1.1.0.post20261223 and lift the remaining 10.3 arch caps | `docs/recipes/deepseek-v4-1-flash.md`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/attention/dsv41/README.md`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/attention/dsv41/deep_gemm.py` |
+| 2026-12-24 | [#5164](https://github.com/lightseekorg/tokenspeed/pull/5164) | merged | perf(dsv41): canonicalize Engram group shards at load time | `python/tokenspeed/runtime/models/deepseek_v41_engram.py`, `python/tokenspeed/runtime/models/deepseek_v41.py`, `test/runtime/test_deepseek_v41_model.py` |
+| 2026-12-25 | [#5199](https://github.com/lightseekorg/tokenspeed/pull/5199) | merged | perf(dsv41): optimize MXFP8 lookups for CUDA Engram groups | `python/tokenspeed/runtime/models/deepseek_v41_engram.py` |
+| 2026-12-25 | [#4978](https://github.com/lightseekorg/tokenspeed/pull/4978) | merged | feat(dsv41): support sub-engine Engram shard groups via namespaced stores | `python/tokenspeed/runtime/models/deepseek_v41_engram.py`, `python/tokenspeed/runtime/models/deepseek_v41.py`, `test/runtime/test_deepseek_v41_engram.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -6268,6 +6307,1144 @@ diff -- python/tokenspeed/runtime/models/deepseek_v41_dspark.py
   - runtime: `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py` modified +38/-5; `python/tokenspeed/runtime/models/deepseek_v41.py` modified +17/-1; `python/tokenspeed/runtime/models/deepseek_v41_dspark.py` modified +4/-0
   - tests: `test/runtime/test_deepseek_v41_model.py` modified +5/-0
 - 验证与风险: 选中的变更文件包含测试 `test/runtime/test_deepseek_v41_model.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #4590 - test(dsv41): deflake the Engram graph captures and the HC-fork control
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4590
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/runtime/test_deepseek_v41_engram.py`, `test/runtime/test_deepseek_v41_model.py`；关联提交 `7b1f26a8c4ce`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+32/-15，可读补丁 167 行。
+
+- `test/runtime/test_deepseek_v41_model.py` modified +16/-9 (25 lines); hunks: -41,7 +41,11; -1852,7 +1856,7 @@ def record_scope(*, enable, overlap):; symbols: record_scope, share_and_free, run, assert_rows
+- `test/runtime/test_deepseek_v41_engram.py` modified +16/-6 (22 lines); hunks: -185,6 +185,16 @@ def _mapping(rank, tp_size, world_size):; -555,7 +565,7 @@ def test_cuda_lookup_hash_and_graph_replay():; symbols: _mapping, _graph_capture, _weights, test_cuda_lookup_hash_and_graph_replay
+
+```diff
+diff -- test/runtime/test_deepseek_v41_model.py
+@@ -41,7 +41,11 @@
+-from test.runtime.test_deepseek_v41_engram import _mapping, _Tokenizer
++from test.runtime.test_deepseek_v41_engram import (
++    _graph_capture,
++    _mapping,
++    _Tokenizer,
++)
+diff -- test/runtime/test_deepseek_v41_engram.py
+@@ -185,6 +185,16 @@ def _mapping(rank, tp_size, world_size):
++@contextlib.contextmanager
++def _graph_capture(
++    graph: torch.cuda.CUDAGraph, stream: torch.cuda.Stream | None = None
++):
++    """Collect first, so no finalizer (cudaHostUnregister) runs mid-capture."""
++    gc.collect()
+```
+
+### PR #4534 - perf(dsv41): optimize gfx950 decode indexer scoring and selection
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4534
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v41.py`, `test/runtime/test_deepseek_v41_attention.py`, `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_deepseek_v41_front_gfx950.py`；关联提交 `5b7a5fae8582`
+- 自动提取（不是人工审计）: GitHub files API，7 个文件，+1442/-88，可读补丁 2038 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41.py` modified +24/-3 (27 lines); hunks: -1482,6 +1482,7 @@ def forward(; -1497,6 +1498,9 @@ def forward(; symbols: forward, query_from_projections
+- `test/runtime/test_deepseek_v41_attention.py` modified +9/-3 (12 lines); hunks: -209,7 +209,9 @@ def test_indexer_fused_forward_and_key(monkeypatch, tokens,...; -231,7 +233,9 @@ def test_indexer_fused_graph_refreshes_inputs_and_positions(...; symbols: test_indexer_fused_forward_and_key, test_indexer_fused_graph_refreshes_inputs_and_positions, run, test_indexer_cpu_and_small_geometry_keep_portable_path
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_deepseek_v41_front_gfx950.py` modified +1/-1 (2 lines); hunks: -347,7 +347,7 @@ def _check_index_query(f, x, weights, out, scale):; symbols: _check_index_query
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41.py
+@@ -1482,6 +1482,7 @@ def forward(
++        defer_rope: bool,
+@@ -1497,6 +1498,9 @@ def forward(
++            defer_rope: Whether the query's consumer takes a deferred
++                ``IndexQueryInput`` on CDNA4, as the decode selection does;
++                the prefill paths read rotated queries.
+@@ -1513,10 +1517,10 @@ def forward(
+diff -- test/runtime/test_deepseek_v41_attention.py
+@@ -209,7 +209,9 @@ def test_indexer_fused_forward_and_key(monkeypatch, tokens, compress_ratio):
+-    q, weights = indexer(x, qr, None, positions, rotary, precomputed_weights=None)
++    q, weights = indexer(
++        x, qr, None, positions, rotary, precomputed_weights=None, defer_rope=True
++    )
+@@ -231,7 +233,9 @@ def test_indexer_fused_graph_refreshes_inputs_and_positions(monkeypatch):
+-        q, weights = indexer(x, qr, None, positions, rotary, precomputed_weights=None)
+diff -- tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_deepseek_v41_front_gfx950.py
+@@ -347,7 +347,7 @@ def _check_index_query(f, x, weights, out, scale):
+```
+
+### PR #4554 - perf(dsv41): optimize gfx950 decode selected attention with RoPE
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4554
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/core.py`；关联提交 `b9cd29facd74`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+353/-127，可读补丁 745 行。
+
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/core.py` modified +2/-1 (3 lines); hunks: -486,8 +486,9 @@ def atc_stage(mb, task, ops, STAGE: gl.constexpr):; symbols: atc_stage
+
+```diff
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/core.py
+@@ -486,8 +486,9 @@ def atc_stage(mb, task, ops, STAGE: gl.constexpr):
++        cosine, sine = selected._rope_tables(rope_row, dims, ROPE_DIM)
+-            result, dims, out_heads, rope_row, db * DIM_BLOCK, ROPE_DIM
++            result, dims, out_heads, cosine, sine, db * DIM_BLOCK, ROPE_DIM
+```
+
+### PR #4573 - perf(dsv41): fuse the gfx950 decode all-reduces with the mHC post through an Iris Lamport two-shot
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4573
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `test/runtime/test_deepseek_v41_model.py`, `test/runtime/test_deepseek_v4_config.py`；关联提交 `b02a6bb37f7d`
+- 自动提取（不是人工审计）: GitHub files API，14 个文件，+1146/-29，可读补丁 1539 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41.py` modified +97/-8 (105 lines); hunks: -140,8 +140,11; -1254,6 +1257,11 @@ def reserve_v41_all_reduce_heap(; symbols: reserve_v41_all_reduce_heap, prepare_v41_all_reduce_buffers, V41HCPost, finish
+- `python/tokenspeed/runtime/models/deepseek_v41_moe.py` modified +49/-6 (55 lines); hunks: -706,12 +706,55 @@ def forward_normal(; -741,10 +784,10 @@ def forward_normal(; symbols: forward_normal, forward_normal_split, _forward_normal, forward
+- `test/runtime/test_deepseek_v41_model.py` modified +87/-5 (92 lines); hunks: -300,6 +300,11 @@ def forward(; -685,13 +690,70 @@ def test_generation_token_blacklist_scatter_matches_index_...; symbols: forward, forward_normal_split, mega_moe_staging_buffers, test_generation_token_blacklist_scatter_matches_index_fill_across_batches
+- `test/runtime/test_deepseek_v4_config.py` modified +29/-0 (29 lines); hunks: -274,6 +274,8 @@ def _bind_deepseek_v4_moe_methods(self, moe):; -586,6 +588,33 @@ def test_deepseek_v4_moe_keeps_finalize_for_unsupported_con...; symbols: _bind_deepseek_v4_moe_methods, test_deepseek_v4_moe_keeps_finalize_for_unsupported_consumer, test_deepseek_v4_moe_split_returns_unsummed_outputs, test_deepseek_v4_shared_expert_tp_group
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41.py
+@@ -140,8 +140,11 @@
++    all_reduce_mhc_post,
++    defers_all_reduce_to_mhc_post,
++    supports_all_reduce_mhc_post,
+@@ -1254,6 +1257,11 @@ def reserve_v41_all_reduce_heap(
++        + (
++            IrisAllReduce.lamport_two_shot_heap_bytes(producer_direct_numel, len(group))
+diff -- python/tokenspeed/runtime/models/deepseek_v41_moe.py
+@@ -706,12 +706,55 @@ def forward_normal(
++        output, _ = self._forward_normal(
++            hidden_states,
++            input_ids,
++            num_global_tokens,
++            max_num_tokens_per_gpu,
++            False,
+diff -- test/runtime/test_deepseek_v41_model.py
+@@ -300,6 +300,11 @@ def forward(
+```
+
+### PR #4581 - perf(dsv41): accelerate Ascend 950DT decode indexing, RoPE scatter an…
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4581
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py`, `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_dspark_heads.py`, `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `test/runtime/test_deepseek_v41_cache.py`；关联提交 `4d5b926b9c99`
+- 自动提取（不是人工审计）: GitHub files API，20 个文件，+1895/-115，可读补丁 2563 行。
+
+- `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py` modified +28/-3 (31 lines); hunks: -554,6 +554,8 @@ def __init__(self, config: AttnConfig, spec: DeepseekV41Conf...; -661,6 +663,8 @@ def _publish_cache_pool(self, cache_pool: CachePool) -> None:; symbols: __init__, _publish_cache_pool, init_cuda_graph_state, _decode_view
+- `python/tokenspeed/runtime/models/deepseek_v41_dspark_heads.py` modified +22/-0 (22 lines); hunks: -28,6 +28,8; -105,6 +107,8 @@ def sample_dspark_block_greedy(; symbols: sample_dspark_block_greedy
+- `python/tokenspeed/runtime/models/deepseek_v41_moe.py` modified +16/-5 (21 lines); hunks: -105,11 +105,22 @@ def routing(; symbols: routing
+- `test/runtime/test_deepseek_v41_cache.py` modified +71/-0 (71 lines); hunks: -7373,3 +7373,74 @@ def ordinary_segments():; symbols: ordinary_segments, test_refresh_decode_metadata_dirty_block_table_tracking, make_tables, check_tables
+- `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py` modified +25/-2 (27 lines); hunks: -45,6 +45,9; -1630,10 +1633,29 @@ def _draft_decode_rows(; symbols: _draft_decode_rows
+
+```diff
+diff -- python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py
+@@ -554,6 +554,8 @@ def __init__(self, config: AttnConfig, spec: DeepseekV41Config) -> None:
++        self._block_table_dirty_cols: dict[str, int] = {}
++        self._block_table_dirty_rows: dict[str, int] = {}
+@@ -661,6 +663,8 @@ def _publish_cache_pool(self, cache_pool: CachePool) -> None:
++        self._block_table_dirty_cols.clear()
++        self._block_table_dirty_rows.clear()
+@@ -730,6 +734,12 @@ def init_cuda_graph_state(
+diff -- python/tokenspeed/runtime/models/deepseek_v41_dspark_heads.py
+@@ -28,6 +28,8 @@
++    dspark_block_greedy_ascend,
++    dspark_block_greedy_ascend_supported,
+@@ -105,6 +107,8 @@ def sample_dspark_block_greedy(
++    *,
++    mutate_logits: bool = False,
+@@ -146,6 +150,24 @@ def sample_dspark_block_greedy(
+diff -- python/tokenspeed/runtime/models/deepseek_v41_moe.py
+@@ -105,11 +105,22 @@ def routing(
+```
+
+### PR #4227 - perf(dsv41): fused RoPE cache writes on gfx950 and unpadded DSpark draft attention on AMD
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4227
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_dspark.py`, `test/runtime/test_deepseek_v41_dspark.py`；关联提交 `5c0e92a44eb4`
+- 自动提取（不是人工审计）: GitHub files API，12 个文件，+515/-59，可读补丁 748 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41.py` modified +9/-5 (14 lines); hunks: -1499,8 +1499,9 @@ def forward(; -1583,7 +1584,7 @@ def key(; symbols: forward, key, _write_global_kv, _forward_with_prefill_stage
+- `python/tokenspeed/runtime/models/deepseek_v41_dspark.py` modified +11/-1 (12 lines); hunks: -139,6 +139,15 @@ def supports_canonical_fused_decode(self) -> bool:; -251,7 +260,8 @@ def _kernel_forward(self, q, kv, attn_sink, softmax_scale):; symbols: supports_canonical_fused_decode, pads_decode_query_heads, supports_fused_prefill, _kernel_forward
+- `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py` modified +6/-0 (6 lines); hunks: -3688,6 +3688,12 @@ def supports_fused_prefill(self) -> bool:; symbols: supports_fused_prefill, pads_decode_query_heads, forward_v41
+- `test/runtime/test_deepseek_v41_dspark.py` modified +22/-0 (22 lines); hunks: -573,6 +573,28 @@ def test_window_attention_kernel_matches_reference():; symbols: test_window_attention_kernel_matches_reference
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41.py
+@@ -1499,8 +1499,9 @@ def forward(
+-                ``IndexQueryInput`` on CDNA4, as the decode selection does;
+-                the prefill paths read rotated queries.
++                ``IndexQueryInput`` on CDNA4, as the decode selection and
++                ``prepare_index_query`` do; the other prefill paths read
++                rotated queries.
+@@ -1583,7 +1584,7 @@ def key(
+diff -- python/tokenspeed/runtime/models/deepseek_v41_dspark.py
+@@ -139,6 +139,15 @@ def supports_canonical_fused_decode(self) -> bool:
++    @property
++    def pads_decode_query_heads(self) -> bool:
++        # AMD's workspace kernels take any head count: the gfx950 and gfx1250
++        # Gluon dsv41_dense_prefill mask query heads in 16-head groups, and the
++        # portable Triton kernel runs one program per head. There the draft's
++        # local heads (16 at TP4) skip padding to 64 heads of which 3/4 are
+diff -- python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py
+@@ -3688,6 +3688,12 @@ def supports_fused_prefill(self) -> bool:
+```
+
+### PR #4566 - perf(dsv41): fold the gfx950 decode query RoPE and SWA write into existing launches
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4566
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_dspark.py`, `test/runtime/test_deepseek_v41_model.py`, `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_deepseek_v41_core_gfx950.py`；关联提交 `392c56afb966`
+- 自动提取（不是人工审计）: GitHub files API，11 个文件，+756/-99，可读补丁 1228 行。
+
+- `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py` modified +108/-6 (114 lines); hunks: -2881,6 +2881,101 @@ def write_decode_swa_with_query(; -3717,9 +3812,9 @@ def forward_v41(; symbols: write_decode_swa_with_query, write_decode_swa_with_q_norm, decode_swa_slots, forward_v41
+- `python/tokenspeed/runtime/models/deepseek_v41.py` modified +48/-14 (62 lines); hunks: -2972,17 +2972,49 @@ def _attention(; -3236,9 +3268,10 @@ def _attention(; symbols: _attention
+- `python/tokenspeed/runtime/models/deepseek_v41_dspark.py` modified +8/-0 (8 lines); hunks: -146,6 +146,14 @@ def supports_fused_prefill(self) -> bool:; symbols: supports_fused_prefill, write_decode_swa_with_q_norm, _workspace
+- `test/runtime/test_deepseek_v41_model.py` modified +6/-0 (6 lines); hunks: -372,6 +372,12 @@ def write_decode_swa(self, *args, **kwargs):; symbols: write_decode_swa, write_decode_swa_with_q_norm, forward_v41
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_deepseek_v41_core_gfx950.py` modified +1/-0 (1 lines); hunks: -115,6 +115,7 @@ def test_attention_core_matches_regular_kernels(rows, world,...; symbols: test_attention_core_matches_regular_kernels
+
+```diff
+diff -- python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py
+@@ -2881,6 +2881,101 @@ def write_decode_swa_with_query(
++    def write_decode_swa_with_q_norm(
++        self,
++        layer_id: int,
++        swa_kv: torch.Tensor,
++        q_latent: torch.Tensor,
++        q_norm_weight: torch.Tensor,
+diff -- python/tokenspeed/runtime/models/deepseek_v41.py
+@@ -2972,17 +2972,49 @@ def _attention(
+-            qr, q_input, q_scale = rmsnorm_quantize_fp8_group32(
+-                qr,
+-                self.q_norm.weight,
+-                self.q_norm.variance_epsilon,
+-                scale_layout=scale_layout,
+-                return_normalized=need_normalized,
+diff -- python/tokenspeed/runtime/models/deepseek_v41_dspark.py
+@@ -146,6 +146,14 @@ def supports_fused_prefill(self) -> bool:
+```
+
+### PR #4578 - perf(dsv41): fuse the gfx950 decode MoE preparation, shared expert and wo_a launches
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4578
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `test/runtime/test_deepseek_v41_model.py`；关联提交 `384479fb427f`
+- 自动提取（不是人工审计）: GitHub files API，19 个文件，+1171/-43，可读补丁 1934 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41_moe.py` modified +90/-6 (96 lines); hunks: -25,7 +25,7; -42,6 +42,8; symbols: forward, _is_group32_fp8_projection, _deepseek_v4_routed_expert_quant_config, _forward_shared_experts
+- `python/tokenspeed/runtime/models/deepseek_v41.py` modified +52/-2 (54 lines); hunks: -1342,6 +1342,20 @@ def prepare_v41_all_reduce_buffers(; -4279,6 +4293,12 @@ def forward(; symbols: prepare_v41_all_reduce_buffers, _v41_shared_takes_fp8, _v41_hc_input_fp8, forward
+- `test/runtime/test_deepseek_v41_model.py` modified +2/-0 (2 lines); hunks: -1805,6 +1805,7 @@ class FFN:; -2183,6 +2184,7 @@ class FFN:; symbols: FFN, __init__, mega_moe_staging_buffers
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41_moe.py
+@@ -25,7 +25,7 @@
+-from tokenspeed_kernel.ops.gemm import dsv4_linear_fp32
++from tokenspeed_kernel.ops.gemm import dsv4_linear_fp32, mm_mxfp8_swiglu_quantize_fp8
+@@ -42,6 +42,8 @@
++from tokenspeed.runtime.layers.activation import SiluAndMul
++from tokenspeed.runtime.layers.dense.fp8 import Fp8LinearMethod
+@@ -204,6 +206,24 @@ def forward(
+diff -- python/tokenspeed/runtime/models/deepseek_v41.py
+@@ -1342,6 +1342,20 @@ def prepare_v41_all_reduce_buffers(
++def _v41_shared_takes_fp8(ffn: DeepseekV4MoE) -> bool:
++    """Whether the FFN's shared expert reads producer-quantized FP8 rows.
++    The producer writes the group-32 codes (``_v41_hc_input_fp8``) on CDNA4.
++    """
++    shared = ffn.shared_experts
++    return (
+diff -- test/runtime/test_deepseek_v41_model.py
+@@ -1805,6 +1805,7 @@ class FFN:
+```
+
+### PR #4594 - perf(dsv41): add gluon mega_mhc for gfx950 decode
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4594
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v41.py`, `test/runtime/test_deepseek_v41_model.py`；关联提交 `9cca9a7caf45`
+- 自动提取（不是人工审计）: GitHub files API，7 个文件，+1269/-64，可读补丁 1655 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41.py` modified +19/-7 (26 lines); hunks: -237,7 +237,7; -3818,16 +3818,21 @@ def _share_hc_residual(residual: torch.Tensor, fork: Str...; symbols: _share_hc_residual, _v41_supports_reduce_fusion, prepare_shifted_mhc_weights, forward
+- `test/runtime/test_deepseek_v41_model.py` modified +11/-3 (14 lines); hunks: -2400,12 +2400,15 @@ def test_single_pass_two_layer_chain_and_comb_orientatio...; -2432,6 +2435,10 @@ def test_cross_layer_reduction_uses_consumer_norm(monkeyp...; symbols: test_single_pass_two_layer_chain_and_comb_orientation, test_cross_layer_reduction_uses_consumer_norm, run
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41.py
+@@ -237,7 +237,7 @@
+-from tokenspeed.runtime.utils.cuda_stream import StreamFork
++from tokenspeed.runtime.utils.cuda_stream import StreamFork, graph_branches_overlap
+@@ -3818,16 +3818,21 @@ def _share_hc_residual(residual: torch.Tensor, fork: StreamFork, enabled: bool)
+-    x: torch.Tensor, norm_weight: torch.Tensor, group: Group
++    x: torch.Tensor,
++    norm_weight: torch.Tensor,
+diff -- test/runtime/test_deepseek_v41_model.py
+@@ -2400,12 +2400,15 @@ def test_single_pass_two_layer_chain_and_comb_orientation(monkeypatch):
++@pytest.mark.parametrize("prepared", [False, True])
+-def test_cross_layer_reduction_uses_consumer_norm(monkeypatch, fusion, mode, post_only):
++def test_cross_layer_reduction_uses_consumer_norm(
++    monkeypatch, fusion, mode, post_only, prepared
++):
+@@ -2432,6 +2435,10 @@ def test_cross_layer_reduction_uses_consumer_norm(monkeypatch, fusion, mode, pos
+```
+
+### PR #4634 - perf(dsv41): size the gfx950 decode indexer by the rows' visible keys
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4634
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/index.py`；关联提交 `525001daaa57`
+- 自动提取（不是人工审计）: GitHub files API，11 个文件，+2010/-444，可读补丁 3385 行。
+
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/index.py` modified +8/-0 (8 lines); hunks: -670,6 +670,8 @@ def isl_stage(mb, task, ops, STAGE: gl.constexpr):; -764,6 +766,8 @@ def _merge_select(mb, row, ops, STAGE: gl.constexpr):; symbols: isl_stage, _merge_select, _cand_select, ibs_stage
+
+```diff
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/index.py
+@@ -670,6 +670,8 @@ def isl_stage(mb, task, ops, STAGE: gl.constexpr):
++        ops.logits,
++        False,
+@@ -764,6 +766,8 @@ def _merge_select(mb, row, ops, STAGE: gl.constexpr):
++        ops.logits,
++        False,
+@@ -807,6 +811,8 @@ def _cand_select(mb, row, ops, STAGE: gl.constexpr):
+```
+
+### PR #4676 - perf(dsv41): overlap the MoE shared expert with routing under HIP graphs
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4676
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `test/runtime/test_deepseek_v41_model.py`；关联提交 `bb3cf34aa8e4`
+- 自动提取（不是人工审计）: GitHub files API，24 个文件，+105/-52，可读补丁 506 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41_moe.py` modified +18/-5 (23 lines); hunks: -61,7 +61,7; -746,7 +746,9 @@ def forward_mega_moe(; symbols: forward_mega_moe, _forward_normal
+- `python/tokenspeed/runtime/models/deepseek_v41.py` modified +15/-5 (20 lines); hunks: -2553,7 +2553,9 @@ def _forward_with_prefill_stage(self, positions, hidden, c...; -3100,7 +3102,9 @@ def _attention(; symbols: _forward_with_prefill_stage, _attention, forward, _attention_sublayer
+- `test/runtime/test_deepseek_v41_model.py` modified +8/-6 (14 lines); hunks: -1581,8 +1581,8 @@ def test_attention_reduction_precedes_hc_join_unless_fusible(; -1895,9 +1895,9 @@ def shifted(*args):; symbols: test_attention_reduction_precedes_hc_join_unless_fusible, record_scope, shifted
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41_moe.py
+@@ -61,7 +61,7 @@
+-from tokenspeed.runtime.utils.cuda_stream import StreamFork
++from tokenspeed.runtime.utils.cuda_stream import StreamFork, graph_branches_overlap
+@@ -746,7 +746,9 @@ def forward_mega_moe(
+-        with self.stream_fork.scope(enable=get_is_capture_mode()) as fork:
++        with self.stream_fork.scope(
++            enable=get_is_capture_mode(), hip_graph=False
+diff -- python/tokenspeed/runtime/models/deepseek_v41.py
+@@ -2553,7 +2553,9 @@ def _forward_with_prefill_stage(self, positions, hidden, ctx, codes, scales):
+-        with self.stream_fork.scope(enable=overlap, overlap=True) as fork:
++        with self.stream_fork.scope(
++            enable=overlap, overlap=True, hip_graph=False
++        ) as fork:
+@@ -3100,7 +3102,9 @@ def _attention(
+-        with self.stream_fork.scope(enable=overlap, overlap=True) as fork:
+diff -- test/runtime/test_deepseek_v41_model.py
+@@ -1581,8 +1581,8 @@ def test_attention_reduction_precedes_hc_join_unless_fusible(
+```
+
+### PR #4706 - Revert "perf(dsv41): overlap the MoE shared expert with routing under HIP graphs"
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4706
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `test/runtime/test_deepseek_v41_model.py`；关联提交 `28f7fd59add6`
+- 自动提取（不是人工审计）: GitHub files API，24 个文件，+52/-105，可读补丁 506 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41_moe.py` modified +5/-18 (23 lines); hunks: -61,7 +61,7; -746,9 +746,7 @@ def forward_mega_moe(; symbols: forward_mega_moe, _forward_normal
+- `python/tokenspeed/runtime/models/deepseek_v41.py` modified +5/-15 (20 lines); hunks: -2553,9 +2553,7 @@ def _forward_with_prefill_stage(self, positions, hidden, c...; -3102,9 +3100,7 @@ def _attention(; symbols: _forward_with_prefill_stage, _attention, forward, _attention_sublayer
+- `test/runtime/test_deepseek_v41_model.py` modified +6/-8 (14 lines); hunks: -1581,8 +1581,8 @@ def test_attention_reduction_precedes_hc_join_unless_fusible(; -1895,9 +1895,9 @@ def shifted(*args):; symbols: test_attention_reduction_precedes_hc_join_unless_fusible, record_scope, shifted
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41_moe.py
+@@ -61,7 +61,7 @@
+-from tokenspeed.runtime.utils.cuda_stream import StreamFork, graph_branches_overlap
++from tokenspeed.runtime.utils.cuda_stream import StreamFork
+@@ -746,9 +746,7 @@ def forward_mega_moe(
+-        with self.stream_fork.scope(
+-            enable=get_is_capture_mode(), hip_graph=False
+-        ) as fork:
+diff -- python/tokenspeed/runtime/models/deepseek_v41.py
+@@ -2553,9 +2553,7 @@ def _forward_with_prefill_stage(self, positions, hidden, ctx, codes, scales):
+-        with self.stream_fork.scope(
+-            enable=overlap, overlap=True, hip_graph=False
+-        ) as fork:
++        with self.stream_fork.scope(enable=overlap, overlap=True) as fork:
+@@ -3102,9 +3100,7 @@ def _attention(
+-        with self.stream_fork.scope(
+diff -- test/runtime/test_deepseek_v41_model.py
+@@ -1581,8 +1581,8 @@ def test_attention_reduction_precedes_hc_join_unless_fusible(
+```
+
+### PR #4704 - feat(dspark): block verification for V4.1 DSpark with DP-local graphs
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4704
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py`, `test/runtime/test_deepseek_v41_dspark.py`；关联提交 `ca7156588c4b`
+- 自动提取（不是人工审计）: GitHub files API，10 个文件，+961/-147，可读补丁 1359 行。
+
+- `test/runtime/test_deepseek_v41_dspark.py` modified +322/-97 (419 lines); hunks: -27,6 +27,7; -2352,6 +2353,91 @@ def test_sonic_dspark_server_args_allow_fixed_width_sampl...; symbols: test_sonic_dspark_server_args_allow_fixed_width_sampled_verification, _dp_local_sampled_dspark_cli, test_dp_local_graphs_accept_flashinfer_block_verification, test_dp_local_graphs_refuse_other_flashinfer_and_triton_verifiers
+- `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py` modified +6/-3 (9 lines); hunks: -416,9 +416,12 @@ def bind_sampling_backend(self, sampling_backend) -> None:; -431,7 +434,7 @@ def bind_sampling_backend(self, sampling_backend) -> None:; symbols: bind_sampling_backend
+
+```diff
+diff -- test/runtime/test_deepseek_v41_dspark.py
+@@ -27,6 +27,7 @@
++from dataclasses import dataclass
+@@ -2352,6 +2353,91 @@ def test_sonic_dspark_server_args_allow_fixed_width_sampled_verification():
++def _dp_local_sampled_dspark_cli(*extra: str) -> list[str]:
++    """A DEP16 sampled DSpark decode launch with DP-local CUDA graphs."""
++    return [
++        "--model",
+diff -- python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py
+@@ -416,9 +416,12 @@ def bind_sampling_backend(self, sampling_backend) -> None:
+-            if self.adaptive_verify is None:
++            # flashinfer verifies these drafts adaptively (the packed
++            # token-wise rule) or at fixed width by block verification.
++            if self.adaptive_verify is None and not sampling_backend.block_verify:
+-                    "flashinfer sampled V4.1 DSpark requires adaptive verification"
++                    "flashinfer sampled V4.1 DSpark requires adaptive or block "
+```
+
+### PR #4399 - perf(dsv4): run the Gluon Petit shared expert on the aux stream
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4399
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `test/runtime/distributed/test_deepseek_v41_petit_shared_stream.py`, `test/runtime/test_deepseek_v41_moe_shared_stream.py`, `test/runtime/test_deepseek_v4_config.py`；关联提交 `d89c3691aa86`
+- 自动提取（不是人工审计）: GitHub files API，11 个文件，+866/-27，可读补丁 1023 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41_moe.py` modified +23/-8 (31 lines); hunks: -281,9 +281,7 @@ def __init__(; -837,7 +835,23 @@ def _forward_normal(; symbols: __init__, _forward_normal
+- `test/runtime/distributed/test_deepseek_v41_petit_shared_stream.py` added +540/-0 (540 lines); hunks: -0,0 +1,540; symbols: _mapping, _config, _quant, _load_weights
+- `test/runtime/test_deepseek_v41_moe_shared_stream.py` added +207/-0 (207 lines); hunks: -0,0 +1,207; symbols: _Trace, log, stream_of, order
+- `test/runtime/test_deepseek_v4_config.py` modified +2/-0 (2 lines); hunks: -307,6 +307,8 @@ def routed_experts(**kwargs):; symbols: routed_experts, shared_experts
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41_moe.py
+@@ -281,9 +281,7 @@ def __init__(
+-        # Petit's VMM-backed collective and auxiliary-stream shared experts do
+-        # not replay safely together. Keep both branches on the main stream.
+-        self.stream_fork = StreamFork(None if self.use_gluon_petit else aux_stream)
++        self.stream_fork = StreamFork(aux_stream)
+@@ -837,7 +835,23 @@ def _forward_normal(
+-        with self.stream_fork.scope(enable=get_is_capture_mode()) as fork:
+diff -- test/runtime/distributed/test_deepseek_v41_petit_shared_stream.py
+@@ -0,0 +1,540 @@
++# Copyright (c) 2026 LightSeek Foundation
++#
++# Permission is hereby granted, free of charge, to any person obtaining a copy
++# of this software and associated documentation files (the "Software"), to deal
++# in the Software without restriction, including without limitation the rights
++# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+diff -- test/runtime/test_deepseek_v41_moe_shared_stream.py
+@@ -0,0 +1,207 @@
+```
+
+### PR #4731 - feat(dspark): allow FlashInfer synthetic verification for V4.1 DSpark with DP-local graphs
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4731
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py`, `test/runtime/test_deepseek_v41_dspark.py`；关联提交 `1c5ec4988008`
+- 自动提取（不是人工审计）: GitHub files API，7 个文件，+250/-57，可读补丁 548 行。
+
+- `test/runtime/test_deepseek_v41_dspark.py` modified +100/-15 (115 lines); hunks: -2401,11 +2401,48 @@ def test_dp_local_graphs_accept_flashinfer_block_verific...; -2414,7 +2451,7 @@ def test_dp_local_graphs_accept_flashinfer_block_verificat...; symbols: test_dp_local_graphs_accept_flashinfer_block_verification, test_dp_local_graphs_accept_flashinfer_synthetic_verification, test_dp_local_graphs_refuse_other_flashinfer_and_triton_verifiers
+- `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py` modified +11/-6 (17 lines); hunks: -417,11 +417,16 @@ def bind_sampling_backend(self, sampling_backend) -> None:; -434,8 +439,8 @@ def bind_sampling_backend(self, sampling_backend) -> None:; symbols: bind_sampling_backend
+
+```diff
+diff -- test/runtime/test_deepseek_v41_dspark.py
+@@ -2401,11 +2401,48 @@ def test_dp_local_graphs_accept_flashinfer_block_verification(extra):
++@pytest.mark.parametrize(
++    "extra",
++    [
++        ["--synthetic-acceptance-length", "3.51"],
++        [
++            "--speculative-rejection-sample-method",
+diff -- python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py
+@@ -417,11 +417,16 @@ def bind_sampling_backend(self, sampling_backend) -> None:
+-            # token-wise rule) or at fixed width by block verification.
+-            if self.adaptive_verify is None and not sampling_backend.block_verify:
++            # token-wise rule) or at fixed width by block or synthetic
++            # verification.
++            if (
++                self.adaptive_verify is None
+```
+
+### PR #4720 - perf(dsv41): overlap the MoE shared expert with routing
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4720
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `test/runtime/test_deepseek_v41_moe_shared_stream.py`；关联提交 `eacc35ba30c6`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+23/-9，可读补丁 74 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41_moe.py` modified +19/-4 (23 lines); hunks: -61,7 +61,7; -826,8 +826,20 @@ def _forward_normal(; symbols: _forward_normal
+- `test/runtime/test_deepseek_v41_moe_shared_stream.py` modified +4/-5 (9 lines); hunks: -23,8 +23,8; -190,15 +190,14 @@ def test_petit_issues_the_shared_expert_on_aux_before_peti...; symbols: test_petit_issues_the_shared_expert_on_aux_before_petit, test_other_backends_fork_after_the_routed_experts_under_cuda_capture, test_other_backends_fork_after_the_routed_experts_under_capture
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41_moe.py
+@@ -61,7 +61,7 @@
+-from tokenspeed.runtime.utils.cuda_stream import StreamFork
++from tokenspeed.runtime.utils.cuda_stream import StreamFork, graph_branches_overlap
+@@ -826,8 +826,20 @@ def _forward_normal(
+-        with nvtx_range("moe_select_experts"):
+-            topk_output = self._compute_topk_output(hidden_states, input_ids)
++        # In a ROCm CUDA graph, a kernel that does not overlap shared experts
+diff -- test/runtime/test_deepseek_v41_moe_shared_stream.py
+@@ -23,8 +23,8 @@
+-capture, after the routed experts, and a HIP capture keeps that branch on the
+-capturing stream.
++capture and issue the shared expert after the routed experts; in a ROCm capture
++their fork opens before the router.
+@@ -190,15 +190,14 @@ def test_petit_issues_the_shared_expert_on_aux_before_petit(monkeypatch, capture
+-def test_other_backends_fork_after_the_routed_experts_under_cuda_capture(
+```
+
+### PR #4691 - test(agentx): add DeepSeek-V4.1-Flash FP4 GB300 PD benchmark recipe
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4691
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/README.md`, `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/agentx_client.sh`, `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/bench_agentx.sh`, `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/configs/decode.sh`, `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/configs/deployments.sh` 等 9 个文件；关联提交 `1bb19b105589`
+- 自动提取（不是人工审计）: GitHub files API，9 个文件，+1351/-0，可读补丁 1360 行。
+
+- `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/configs/decode.sh` added +141/-0 (141 lines); hunks: -0,0 +1,141
+- `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/configs/deployments.sh` added +132/-0 (132 lines); hunks: -0,0 +1,132
+- `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/configs/prefill.sh` added +121/-0 (121 lines); hunks: -0,0 +1,121
+- `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/configs/gateway.sh` added +77/-0 (77 lines); hunks: -0,0 +1,77
+- `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/engine_control.py` added +309/-0 (309 lines); hunks: -0,0 +1,309; symbols: http_json, check_healthy_workers, check_idle_ranks, wait_ready
+- `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/serve_pd.sh` added +228/-0 (228 lines); hunks: -0,0 +1,228
+- `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/README.md` added +154/-0 (154 lines); hunks: -0,0 +1,154
+- `test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/agentx_client.sh` added +98/-0 (98 lines); hunks: -0,0 +1,98
+
+```diff
+diff -- test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/configs/decode.sh
+@@ -0,0 +1,141 @@
++#!/usr/bin/env bash
++# MIT License
++#
++# Copyright (c) 2026 LightSeek Foundation <contact@lightseek.org>
++#
++# Permission is hereby granted, free of charge, to any person obtaining a copy
+diff -- test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/configs/deployments.sh
+@@ -0,0 +1,132 @@
++#!/usr/bin/env bash
++# MIT License
++#
++# Copyright (c) 2026 LightSeek Foundation <contact@lightseek.org>
++#
++# Permission is hereby granted, free of charge, to any person obtaining a copy
+diff -- test/agentic_benchmark/deepseek_v4.1_flash/tokenspeed_agentx/configs/prefill.sh
+@@ -0,0 +1,121 @@
+```
+
+### PR #4689 - perf(dsv41): optimize MoE routing, tiles and shared-expert on gfx950
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4689
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `test/runtime/test_deepseek_v41_moe_shared_stream.py`；关联提交 `4fb5e4653155`
+- 自动提取（不是人工审计）: GitHub files API，14 个文件，+512/-49，可读补丁 1020 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41_moe.py` modified +115/-17 (132 lines); hunks: -22,6 +22,7; -34,6 +35,7; symbols: forward, _takes_shared_rows, _byte_span, _is_group32_fp8_projection
+- `test/runtime/test_deepseek_v41_moe_shared_stream.py` modified +76/-5 (81 lines); hunks: -32,6 +32,7; -77,9 +78,17 @@ def order(self) -> list[str]:; symbols: order, _moe, Gate, __init__
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41_moe.py
+@@ -22,6 +22,7 @@
++from collections.abc import Callable
+@@ -34,6 +35,7 @@
++from tokenspeed_kernel.ops.quantization import quantize_fp8
+@@ -217,6 +219,35 @@ def forward(
++def _takes_shared_rows(out: torch.Tensor | None, *inputs: torch.Tensor) -> bool:
++    """Whether the shared expert can write its rows into out first.
+diff -- test/runtime/test_deepseek_v41_moe_shared_stream.py
+@@ -32,6 +32,7 @@
++import contextlib
+@@ -77,9 +78,17 @@ def order(self) -> list[str]:
+-    monkeypatch, backend: MoeBackend, trace: _Trace, aux: torch.cuda.Stream
++    monkeypatch,
++    backend: MoeBackend,
++    trace: _Trace,
+```
+
+### PR #4830 - docs(recipes): use DeepSeek V4.1-Flash-1214, drop GLM5/5.2, share one Kimi K2 config
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4830
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/deepseek-v4-1-flash.md`；关联提交 `735f6ec6065f`
+- 自动提取（不是人工审计）: GitHub files API，7 个文件，+57/-148，可读补丁 317 行。
+
+- `docs/recipes/deepseek-v4-1-flash.md` modified +6/-7 (13 lines); hunks: -6,19 +6,18 @@ decoding, and Engram table configuration for your deployment.
+
+```diff
+diff -- docs/recipes/deepseek-v4-1-flash.md
+@@ -6,19 +6,18 @@ decoding, and Engram table configuration for your deployment.
+-  get access to the `deepseek-ai/DeepSeek-V4.1-Flash` checkpoint.
++  get access to the `deepseek-ai/DeepSeek-V4.1-Flash-1214` checkpoint.
+-- To reproduce the validated CI configuration, use
+-  `deepseek-ai/DeepSeek-V4.1-Flash-1017`. The B200 and AMD GSM8K CI jobs, the
+-  GB300 Slurm 1P1D GSM8K job, and the manual 1P1D smoke test use this
+-  checkpoint. The 1P1D CI tasks set `MODEL` explicitly so both serving roles
+```
+
+### PR #4815 - perf(dsv41): optimize gfx950 TP4 decode GEMMs and routed-MoE path selection
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4815
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_dspark.py`, `python/tokenspeed/runtime/models/deepseek_v41_moe.py`；关联提交 `b29d3363223e`
+- 自动提取（不是人工审计）: GitHub files API，13 个文件，+1126/-63，可读补丁 1752 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41.py` modified +91/-7 (98 lines); hunks: -93,16 +93,20; -1832,6 +1836,11 @@ def __init__(; symbols: __init__, prepare_output_projections, _prepare_wo_a_decode_weight, warmup_output_projections
+- `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py` modified +17/-1 (18 lines); hunks: -3811,6 +3811,12 @@ def supports_fused_attention(self) -> bool:; -3858,6 +3864,7 @@ def forward_v41(; symbols: supports_fused_attention, supports_mxfp8_output, supports_canonical_fused_decode, forward_v41
+- `python/tokenspeed/runtime/models/deepseek_v41_dspark.py` modified +4/-0 (4 lines); hunks: -134,6 +134,10 @@ def query_metadata(self, mode):; symbols: query_metadata, supports_fused_attention, supports_mxfp8_output, supports_canonical_fused_decode
+- `python/tokenspeed/runtime/models/deepseek_v41_moe.py` modified +1/-0 (1 lines); hunks: -708,6 +708,7 @@ def _forward_shared_experts_fp8(; symbols: _forward_shared_experts_fp8
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41.py
+@@ -93,16 +93,20 @@
++    grouped_mxfp8_projection_quantize_fp8,
++    has_grouped_mxfp8_projection,
++    prepare_grouped_mxfp8_projection,
++    warmup_grouped_mxfp8_projection,
+@@ -1832,6 +1836,11 @@ def __init__(
++        # CDNA4 decode: an E4M3 copy of the BF16 wo_a (exact for an FP8
+diff -- python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py
+@@ -3811,6 +3811,12 @@ def supports_fused_attention(self) -> bool:
++    @property
++    def supports_mxfp8_output(self) -> bool:
++        # forward_v41(mxfp8_out=True) may return paged decode output as
++        # group-32 MXFP8 codes and scales.
++        return True
+@@ -3858,6 +3864,7 @@ def forward_v41(
+diff -- python/tokenspeed/runtime/models/deepseek_v41_dspark.py
+@@ -134,6 +134,10 @@ def query_metadata(self, mode):
+```
+
+### PR #4940 - feat(dspark): generate the first DeepSeek V4.1 draft block during prefill
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4940
+- 状态/时间: merged / 2026-12-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/deepseek-v4-1-flash.md`, `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py`, `test/runtime/test_deepseek_v41_dp_collectives.py`, `test/runtime/test_deepseek_v41_dspark.py`；关联提交 `30bd81066393`
+- 自动提取（不是人工审计）: GitHub files API，11 个文件，+408/-197，可读补丁 1049 行。
+
+- `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py` modified +163/-94 (257 lines); hunks: -27,17 +27,17; -48,6 +48,7; symbols: DeepseekV41DSpark, __init__, idle_forward_global_num_tokens, _draft_token_counts
+- `test/runtime/test_deepseek_v41_dspark.py` modified +149/-58 (207 lines); hunks: -50,7 +50,7; -1074,11 +1074,16 @@ def draft():; symbols: draft, _assert_drafter_run_writes_rows_and_drafts, window_slots, test_tp1_ep2_draft_checkpoint_and_idle_schedule
+- `test/runtime/test_deepseek_v41_dp_collectives.py` modified +20/-0 (20 lines); hunks: -53,6 +53,7; -489,6 +490,25 @@ def test_dp_ep_collectives_keep_real_two_rank_data_flow(mon...; symbols: test_dp_ep_collectives_keep_real_two_rank_data_flow
+- `docs/recipes/deepseek-v4-1-flash.md` modified +10/-5 (15 lines); hunks: -146,7 +146,11 @@ EP8 rank of an H20 with CUDA graph replay:; -260,10 +264,11 @@ Markov distributions. For the adaptive FlashInfer sampler,...
+
+```diff
+diff -- python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py
+@@ -27,17 +27,17 @@
+-transfer and L2 therefore carry the draft context with the KV. Sampled proposal
+-laws belong to RuntimeStates slot storage; a PD destination seeds local
+-proposals after its first target draw.
++transfer and L2 therefore carry the draft context with the KV. Completing
++prompts and decode requests propose together. PD sends the first block and
++its recorded distributions with the prompt's final chunk.
+diff -- test/runtime/test_deepseek_v41_dspark.py
+@@ -50,7 +50,7 @@
+-from tokenspeed.runtime.execution.drafter import get_drafter_impl
++from tokenspeed.runtime.execution.drafter import get_drafter_impl, needs_pd_draft_probs
+@@ -1074,11 +1074,16 @@ def draft():
+-    """Drive run() through a fake V4.1 backend: extend rows seed, decode rows draft."""
+-    from tokenspeed.runtime.execution.input_buffer import InputBuffers
++    """Draft the last prompt row and the accepted decode row in one batch."""
+diff -- test/runtime/test_deepseek_v41_dp_collectives.py
+@@ -53,6 +53,7 @@
+```
+
+### PR #4968 - docs(dsv41): add the MI355X TP4 agentic command
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4968
+- 状态/时间: merged / 2026-12-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/deepseek-v4-1-flash.md`；关联提交 `5e9820f8e92e`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+58/-1，可读补丁 87 行。
+
+- `docs/recipes/deepseek-v4-1-flash.md` modified +26/-0 (26 lines); hunks: -15,6 +15,9 @@ speculative decoding, and Engram table settings.; -87,6 +90,29 @@ table:
+
+```diff
+diff -- docs/recipes/deepseek-v4-1-flash.md
+@@ -15,6 +15,9 @@ speculative decoding, and Engram table settings.
++  - MI355X: four GPUs for the
++    [agentic configuration](#serve-agentic-traffic-on-mi355x) and access to
++    `deepseek-ai/DeepSeek-V4.1-Flash`.
+@@ -87,6 +90,29 @@ table:
++## Serve agentic traffic on MI355X
++The **DSpark, decode monokernel** configuration serves one TP4 engine on four
+```
+
+### PR #4973 - perf(dsv41): cap the TP4 decode monokernel at two requests
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4973
+- 状态/时间: merged / 2026-12-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/deepseek-v4-1-flash.md`, `python/tokenspeed/runtime/models/deepseek_v41_monokernel.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/README.md`；关联提交 `0f72491f628e`
+- 自动提取（不是人工审计）: GitHub files API，4 个文件，+13/-10，可读补丁 65 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41_monokernel.py` modified +4/-3 (7 lines); hunks: -22,7 +22,7; -103,8 +103,9 @@ def __init__(self, model, mapping, tokens_per_request: int)...; symbols: __init__
+- `docs/recipes/deepseek-v4-1-flash.md` modified +4/-3 (7 lines); hunks: -98,9 +98,10 @@ concurrent sessions:
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/README.md` modified +4/-3 (7 lines); hunks: -65,7 +65,7 @@ their launchers (`launch_gluon_deepseek_v41_ffn_gfx950`,; -87,8 +87,9 @@ sublayer with the regular code, leaving its output unreduced,...
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41_monokernel.py
+@@ -22,7 +22,7 @@
+-48 token rows (32 at TP2) runs its FFN half as one persistent launch a TP rank
++48 token rows (32 at TP2, 12 at TP4) runs its FFN half as one persistent launch a TP rank
+@@ -103,8 +103,9 @@ def __init__(self, model, mapping, tokens_per_request: int) -> None:
+-        # 32 rows.
+-        max_rows = 32 if self.world == 2 else 48
++        # 32 rows. At TP4 the regular decode path is faster from 3 requests'
+diff -- docs/recipes/deepseek-v4-1-flash.md
+@@ -98,9 +98,10 @@ concurrent sessions:
+-- `--decode-monokernel` runs the FFN half of each decoder layer as one
+-  persistent kernel on gfx950 in decode steps of up to 48 token rows (8
+-  requests of 6 DSpark verify rows). Larger steps take the regular path.
++- `--decode-monokernel` runs each decoder layer as persistent kernels on
++  gfx950 in decode steps of up to 12 token rows (2 requests of 6 DSpark verify
++  rows). Larger steps take the regular path, which is faster from 3 requests
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/README.md
+@@ -65,7 +65,7 @@ their launchers (`launch_gluon_deepseek_v41_ffn_gfx950`,
+```
+
+### PR #4939 - feat(dspark): support sampled V4.1 drafts with attention TP > 1
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4939
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/deepseek-v4-1-flash.md`, `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py`, `python/tokenspeed/runtime/models/deepseek_v41_dspark.py`, `python/tokenspeed/runtime/models/deepseek_v41_dspark_heads.py`, `test/runtime/test_deepseek_v41_dspark.py`；关联提交 `ee9423959440`
+- 自动提取（不是人工审计）: GitHub files API，12 个文件，+653/-546，可读补丁 1608 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41_dspark_heads.py` modified +22/-15 (37 lines); hunks: -20,13 +20,7; -62,11 +56,24; symbols: uses_sampled_dspark_proposals, DSparkVanillaMarkov, __init__, dspark_sampled_workspace
+- `python/tokenspeed/runtime/models/deepseek_v41_dspark.py` modified +15/-6 (21 lines); hunks: -65,9 +65,14; -396,8 +401,7 @@ def __init__(self, config, mapping, quant_config, prefix):; symbols: _quantized_kv, __init__
+- `test/runtime/test_deepseek_v41_dspark.py` modified +156/-218 (374 lines); hunks: -273,6 +273,59 @@ def _draft_checkpoint(model):; -792,6 +845,58 @@ def forward():; symbols: _draft_checkpoint, dspark_backend_aliases, test_tp_markov_projection_loading, test_draft_checkpoint_strict_shards
+- `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py` modified +47/-51 (98 lines); hunks: -50,6 +50,7; -93,6 +94,7; symbols: __init__, configure_decode_graph_scope, bind_sampling_backend, _propose
+- `docs/recipes/deepseek-v4-1-flash.md` modified +17/-23 (40 lines); hunks: -171,19 +171,18 @@ EP8 rank of an H20 with CUDA graph replay:; -283,19 +282,14 @@ verification. There is no online exploration or per-step t...
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41_dspark_heads.py
+@@ -20,13 +20,7 @@
+-"""Tensor-parallel DSpark Markov head and greedy block sampler.
+-The Markov head keeps the checkpoint's BF16 dtypes: its bigram table is
+-replicated on every rank so a lookup is a plain gather, and its rank-``R``
+-projection is sharded over the vocabulary exactly like the LM head, so the
+-bias of a shard column lands on the rank that owns that column's base logit.
+-"""
+diff -- python/tokenspeed/runtime/models/deepseek_v41_dspark.py
+@@ -65,9 +65,14 @@
+-from tokenspeed.runtime.models.deepseek_v41_dspark_heads import DSparkVanillaMarkov
++from tokenspeed.runtime.models.deepseek_v41_dspark_heads import (
++    DSparkVanillaMarkov,
++    uses_sampled_dspark_proposals,
++)
++from tokenspeed.runtime.sampling.registry import resolve_sampling_backend_class
+diff -- test/runtime/test_deepseek_v41_dspark.py
+@@ -273,6 +273,59 @@ def _draft_checkpoint(model):
+```
+
+### PR #4996 - fix(dsv41): stop image encoding from waiting for the device
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4996
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v41_vision.py`, `test/runtime/test_deepseek_v41_vision.py`；关联提交 `f7bd49dea330`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+70/-15，可读补丁 144 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41_vision.py` modified +31/-15 (46 lines); hunks: -38,6 +38,7; -53,7 +54,16 @@ def get_vision_cos_sin(; symbols: get_vision_cos_sin, image_token_types, apply_vision_rotary, forward_packed
+- `test/runtime/test_deepseek_v41_vision.py` modified +39/-0 (39 lines); hunks: -190,6 +190,45 @@ def test_packed_matches_independent_images_and_isolation(ba...; symbols: test_packed_matches_independent_images_and_isolation, test_new_image_sizes_do_not_wait_for_the_device, test_token_types_may_live_on_the_device, test_cudnn_uses_singleton_batches
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41_vision.py
+@@ -38,6 +38,7 @@
++from tokenspeed.runtime.utils.host_sync import host_to_device
+@@ -53,7 +54,16 @@ def get_vision_cos_sin(
+-    return freqs.cos().unsqueeze(1).to(device), freqs.sin().unsqueeze(1).to(device)
++    return (
++        host_to_device(freqs.cos().unsqueeze(1), dtype=torch.float32, device=device),
++        host_to_device(freqs.sin().unsqueeze(1), dtype=torch.float32, device=device),
+diff -- test/runtime/test_deepseek_v41_vision.py
+@@ -190,6 +190,45 @@ def test_packed_matches_independent_images_and_isolation(backend, num_images):
++@pytest.mark.skipif(
++    not (torch.cuda.is_available() and current_platform().is_nvidia),
++    reason="torch reports synchronizing operations only on CUDA",
++)
++@pytest.mark.parametrize("backend", ["triton_attn", "flashinfer_cudnn"])
++@pytest.mark.parametrize("pixels", ["device", "pinned"])
+```
+
+### PR #4941 - perf(dsv41): reduce small-batch decode latency on NVIDIA Blackwell
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4941
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_dspark.py`, `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `test/runtime/test_deepseek_v41_fused_decode.py` 等 7 个文件；关联提交 `bddcb8eb5d2b`
+- 自动提取（不是人工审计）: GitHub files API，43 个文件，+3437/-568，可读补丁 5160 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41.py` modified +154/-75 (229 lines); hunks: -86,6 +86,7; -117,6 +118,7; symbols: forward
+- `python/tokenspeed/runtime/models/deepseek_v41_moe.py` modified +63/-13 (76 lines); hunks: -26,6 +26,7; -880,19 +881,18 @@ def forward_normal_split(; symbols: forward_normal_split, _forward_normal, _normal_expert_rows, shared_addend
+- `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py` modified +55/-0 (55 lines); hunks: -118,6 +118,14 @@ def _indexer_query_chunk_size(rows: int) -> int:; -3840,6 +3848,25 @@ def pads_decode_query_heads(self) -> bool:; symbols: _indexer_query_chunk_size, V41GroupedDecode, V41CompressorPlan, pads_decode_query_heads
+- `python/tokenspeed/runtime/models/deepseek_v41_dspark.py` modified +3/-0 (3 lines); hunks: -223,7 +223,10 @@ def forward_v41(; symbols: forward_v41
+- `test/runtime/test_deepseek_v41_model.py` modified +198/-11 (209 lines); hunks: -56,6 +56,7; -70,6 +71,7; symbols: weight, _DenseFFN, __init__, forward_v41
+- `test/runtime/test_deepseek_v41_fused_decode.py` modified +66/-3 (69 lines); hunks: -41,6 +41,7; -176,12 +177,16 @@ def _load_decode_projections(attn, *, seed):; symbols: _load_decode_projections, _real_backend, _decode, test_grouped_decode_uses_compact_heads_and_swizzled_input
+- `test/runtime/test_deepseek_v4_config.py` modified +1/-0 (1 lines); hunks: -292,6 +292,7 @@ def _bind_deepseek_v4_moe_methods(self, moe):; symbols: _bind_deepseek_v4_moe_methods
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41.py
+@@ -86,6 +86,7 @@
++from tokenspeed_kernel.ops.communication import DeferredExpertRows
+@@ -117,6 +118,7 @@
++    MXFP8Rows,
+@@ -225,7 +227,10 @@
+-from tokenspeed.runtime.models.deepseek_v41_moe import DeepseekV4MoE, V41GateRows
++from tokenspeed.runtime.models.deepseek_v41_moe import (
+diff -- python/tokenspeed/runtime/models/deepseek_v41_moe.py
+@@ -26,6 +26,7 @@
++from tokenspeed_kernel.ops.communication import DeferredExpertRows
+@@ -880,19 +881,18 @@ def forward_normal_split(
+-    def _forward_normal(
++    def _normal_expert_rows(
++        *,
++        deferred_finalize: bool,
+diff -- python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py
+@@ -118,6 +118,14 @@ def _indexer_query_chunk_size(rows: int) -> int:
+```
+
+### PR #4977 - perf(dsv41): enable fused q-norm and SWA scatter with PDL on Blackwell
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4977
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41.py`, `test/runtime/test_deepseek_v41_cache.py`, `test/runtime/test_deepseek_v41_fused_decode.py`；关联提交 `f1c591d60017`
+- 自动提取（不是人工审计）: GitHub files API，9 个文件，+397/-31，可读补丁 603 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41.py` modified +24/-17 (41 lines); hunks: -3038,6 +3038,13 @@ def _attention(; -3069,16 +3076,19 @@ def _attention(; symbols: _attention
+- `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py` modified +8/-6 (14 lines); hunks: -2943,8 +2943,10 @@ def write_decode_swa_with_q_norm(; -2972,10 +2974,10 @@ def write_decode_swa_with_q_norm(; symbols: write_decode_swa_with_q_norm
+- `test/runtime/test_deepseek_v41_cache.py` modified +127/-0 (127 lines); hunks: -34,6 +34,7; -454,6 +455,132 @@ def forward(early):; symbols: forward, test_write_decode_swa_with_q_norm_matches_separate_fused_decode, _tables
+- `test/runtime/test_deepseek_v41_fused_decode.py` modified +68/-0 (68 lines); hunks: -291,6 +291,74 @@ def _require_fused_cuda():; symbols: _require_fused_cuda, test_fused_decode_swa_write_preserves_index_overlap, decode, test_kvp_keeps_canonical_weights_without_unused_fused_copies
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41.py
+@@ -3038,6 +3038,13 @@ def _attention(
++        can_overlap_index = (
++            self.is_index_source
++            and hidden_states.is_cuda
++            and hidden_states.numel() > 0
++            and self.stream_fork.aux_stream is not None
++            and self.stream_fork.aux_stream.device == hidden_states.device
+diff -- python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py
+@@ -2943,8 +2943,10 @@ def write_decode_swa_with_q_norm(
+-        """:meth:`write_decode_swa` (with the deferred norm) and the q latent's
+-        ``rmsnorm_quantize_fp8_group32`` in one launch (see
++        """Write decode SWA rows together with q-latent norm and FP8 quant.
++        Runs :meth:`write_decode_swa` (with the deferred norm) and the q
++        latent's ``rmsnorm_quantize_fp8_group32`` in one launch (see
+@@ -2972,10 +2974,10 @@ def write_decode_swa_with_q_norm(
+diff -- test/runtime/test_deepseek_v41_cache.py
+@@ -34,6 +34,7 @@
+```
+
+### PR #4785 - perf(dsv41): use MegaMHC FP8 on decode attention and direct FFN staging
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4785
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `test/runtime/test_deepseek_v41_model.py`；关联提交 `b9cc578b208d`
+- 自动提取（不是人工审计）: GitHub files API，8 个文件，+404/-89，可读补丁 588 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41.py` modified +30/-12 (42 lines); hunks: -3977,6 +3977,9 @@ def finish(self, residual: torch.Tensor) -> torch.Tensor:; -4454,17 +4457,23 @@ def forward(; symbols: finish, forward, _attention_sublayer
+- `python/tokenspeed/runtime/models/deepseek_v41_moe.py` modified +4/-0 (4 lines); hunks: -744,9 +744,13 @@ def forward_mega_moe(; symbols: forward_mega_moe
+- `test/runtime/test_deepseek_v41_model.py` modified +24/-0 (24 lines); hunks: -7221,3 +7221,27 @@ def test_dsv41_prefill_aux_overlap_and_capture_match_eage...; symbols: test_dsv41_prefill_aux_overlap_and_capture_match_eager, test_forward_mega_moe_defers_direct_routing_during_cuda_graph_capture
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41.py
+@@ -3977,6 +3977,9 @@ def finish(self, residual: torch.Tensor) -> torch.Tensor:
++# SM103 decode crossover where MegaMHC FP8 + DeepGEMM wq_a_wkv beats the
++# overlapped Triton mHC + FlashInfer projection path.
++_MHC_ATTN_MEGA_MIN_ROWS = 385
+@@ -4454,17 +4457,23 @@ def forward(
+-        # the warmups on the captured kernels.
+-        prefer_ffn_overlap = decode_hc and can_overlap and graph_branches_overlap()
+diff -- python/tokenspeed/runtime/models/deepseek_v41_moe.py
+@@ -744,9 +744,13 @@ def forward_mega_moe(
++        # Padded CUDA-graph replays must stage routing through the kernel so
++        # filler rows are masked via mega_moe_live_requests.
++        capturing = hidden_states.is_cuda and torch.cuda.is_current_stream_capturing()
++            and not capturing
+diff -- test/runtime/test_deepseek_v41_model.py
+@@ -7221,3 +7221,27 @@ def test_dsv41_prefill_aux_overlap_and_capture_match_eager(monkeypatch):
++def test_forward_mega_moe_defers_direct_routing_during_cuda_graph_capture(
++    monkeypatch,
+```
+
+### PR #4850 - feat(moe): add NemoChonk latent MoE, ClampedRelu2 experts and MXFP8/MXFP4 quantization
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4850
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `tokenspeed-kernel/test/ops/test_dsv4_router_validation.py`；关联提交 `736ca75afdb8`
+- 自动提取（不是人工审计）: GitHub files API，70 个文件，+4387/-121，可读补丁 5886 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41_moe.py` modified +2/-0 (2 lines); hunks: -185,6 +185,8 @@ def __init__(; symbols: __init__
+- `tokenspeed-kernel/test/ops/test_dsv4_router_validation.py` modified +1/-0 (1 lines); hunks: -158,6 +158,7 @@ def test_unified_router_preserves_override_and_output_dtypes(; symbols: test_unified_router_preserves_override_and_output_dtypes
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41_moe.py
+@@ -185,6 +185,8 @@ def __init__(
++            # The correction bias is added to the sqrt-softplus scores.
++            router_bias_space="score",
+diff -- tokenspeed-kernel/test/ops/test_dsv4_router_validation.py
+@@ -158,6 +158,7 @@ def test_unified_router_preserves_override_and_output_dtypes(
++        bias_space="score" if score_function == "sigmoid" else None,
+```
+
+### PR #4946 - perf(dspark): store greedy proposals as token IDs for DeepSeek V4.1
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4946
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py`, `test/runtime/test_deepseek_v41_dspark.py`；关联提交 `b7b14d7b78b9`
+- 自动提取（不是人工审计）: GitHub files API，7 个文件，+136/-33，可读补丁 320 行。
+
+- `python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py` modified +35/-14 (49 lines); hunks: -404,26 +404,43 @@ def configure_decode_graph_scope(self, *, local: bool) ->...; -1703,10 +1720,6 @@ def _propose(; symbols: configure_decode_graph_scope, supports_point_proposals, _clamp_output_ids, bind_sampling_backend
+- `test/runtime/test_deepseek_v41_dspark.py` modified +24/-5 (29 lines); hunks: -1178,10 +1178,12 @@ def window_slots(group_id, start_pos, request_indices):; -2505,6 +2507,7 @@ def test_bind_sampling_backend_contracts_for_sonic():; symbols: window_slots, test_bind_sampling_backend_contracts_for_sonic, _drafter, test_dspark_warmup_extend_compiles_anchors_and_rows
+
+```diff
+diff -- python/tokenspeed/runtime/execution/drafter/deepseek_v41_dspark.py
+@@ -404,26 +404,43 @@ def configure_decode_graph_scope(self, *, local: bool) -> None:
++    def supports_point_proposals(self) -> bool:
++        # The Markov argmax is a deterministic target-vocabulary ID.
++        return True
++    def _clamp_output_ids(self, tokens: torch.Tensor) -> None:
++        # Clamping point proposals before publication would hide invalid draw IDs.
++        if self.runtime_states is not None and self.runtime_states.point_proposals:
+diff -- test/runtime/test_deepseek_v41_dspark.py
+@@ -1178,10 +1178,12 @@ def window_slots(group_id, start_pos, request_indices):
++    assert states.draft_probs is None
++    assert states.point_proposals
++    write_slots = torch.tensor([7, 5], device="cuda:0")
++    states.publish_draft_window(write_slots, next_tokens[[0, 2]], proposed=True)
+-    assert not states.invalid_draft_rows(
+-        torch.tensor([7, 5], device="cuda:0"), next_tokens[[0, 2], 1:]
+```
+
+### PR #4966 - perf(v41): update replayable decode block tables directly from compact windows
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4966
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py`, `test/runtime/test_deepseek_v41_cache.py`；关联提交 `51c040e9f861`
+- 自动提取（不是人工审计）: GitHub files API，15 个文件，+1132/-42，可读补丁 1620 行。
+
+- `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py` modified +121/-1 (122 lines); hunks: -58,6 +58,7; -66,6 +67,9; symbols: __init__, _publish_cache_pool, init_cuda_graph_state, compact_decode_block_table_groups
+- `test/runtime/test_deepseek_v41_cache.py` modified +196/-0 (196 lines); hunks: -7579,6 +7579,202 @@ def check_tables(bs, actual_bs, tables):; symbols: check_tables, test_refresh_decode_metadata_compact_windowed_tracking, make_compact, check_compact
+
+```diff
+diff -- python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py
+@@ -58,6 +58,7 @@
++from tokenspeed.runtime.engine.scheduler_utils import CompactWindowTable
+@@ -66,6 +67,9 @@
++from tokenspeed.runtime.layers.attention.backends.cache_metadata import (
++    BatchBlockTables,
++)
+@@ -569,6 +573,8 @@ def __init__(self, config: AttnConfig, spec: DeepseekV41Config) -> None:
+diff -- test/runtime/test_deepseek_v41_cache.py
+@@ -7579,6 +7579,202 @@ def check_tables(bs, actual_bs, tables):
++def test_refresh_decode_metadata_compact_windowed_tracking():
++    """Compact windowed decode refresh matches dense copies across transitions.
++    Covers window slides, batch shrinks and grows, dense/idle transitions,
++    self-alias refreshes, and cache-pool rebinds.
++    """
++    from tokenspeed.runtime.engine.scheduler_utils import CompactWindowTable
+```
+
+### PR #5049 - perf(dsv41): lift the 10.3 arch cap on DeepSeek-V4.1 kernels and add a one-tray recipe
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/5049
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/deepseek-v4-1-flash.md`；关联提交 `f33b7bb5bc0c`
+- 自动提取（不是人工审计）: GitHub files API，21 个文件，+149/-37，可读补丁 452 行。
+
+- `docs/recipes/deepseek-v4-1-flash.md` modified +29/-0 (29 lines); hunks: -15,6 +15,9 @@ speculative decoding, and Engram table settings.; -90,6 +93,32 @@ table:
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/gemm/deepgemm.py` modified +11/-6 (17 lines); hunks: -259,9 +259,10 @@ def prepare_deepgemm_fp8_weight(; -316,7 +317,7 @@ def prepare_deepgemm_fp8_weight(; symbols: prepare_deepgemm_fp8_weight, deepgemm_mm_fp8_blockscale
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/gemm/README.md` modified +5/-5 (10 lines); hunks: -433,18 +433,18 @@ keeps a row's result independent of the batch, and its PDL...; -462,7 +462,7 @@ canonical `[groups * N, K / 32]` weight scales out once for...
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/attention/dsv41/README.md` modified +6/-1 (7 lines); hunks: -103,6 +103,11 @@ selected score multisets against the same BF16 input, while...; -315,7 +320,7 @@ E2M1 pairs to FP16 in hardware before scaling and packing th...
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/quantization/README.md` modified +3/-3 (6 lines); hunks: -94,7 +94,7 @@ MN-major scales, and the FP8 MoE always does.; -105,7 +105,7 @@ PDL and CUDA Graph replay use the same implementation.
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/attention/dsv41/flash_mla.py` modified +2/-2 (4 lines); hunks: -64,7 +64,7; -540,7 +540,7 @@ def flashmla_selected_attention_fp8(; symbols: flashmla_selected_attention_fp8
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/moe/flashinfer.py` modified +2/-2 (4 lines); hunks: -2456,7 +2456,7 @@ def _call_mxfp4_routed_moe(; -2482,7 +2482,7 @@ def _call_mxfp4_routed_moe(; symbols: _call_mxfp4_routed_moe
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/quantization/cute_dsl.py` modified +2/-2 (4 lines); hunks: -33,7 +33,7; -107,7 +107,7 @@ def cute_dsl_quantize_fp8_group128_packed(; symbols: cute_dsl_quantize_fp8_group128_packed
+
+```diff
+diff -- docs/recipes/deepseek-v4-1-flash.md
+@@ -15,6 +15,9 @@ speculative decoding, and Engram table settings.
++  - Vera Rubin: one tray for the
++    [agentic configuration](#serve-agentic-traffic-on-vera-rubin) and access
++    to `deepseek-ai/DeepSeek-V4.1-Flash-1214`.
+@@ -90,6 +93,32 @@ table:
++## Serve agentic traffic on Vera Rubin
++The **DSpark, Engram tables in HBM** configuration serves one TP4 engine on a
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/ops/gemm/deepgemm.py
+@@ -259,9 +259,10 @@ def prepare_deepgemm_fp8_weight(
+-        or platform.arch_version in (ArchVersion(10, 0), ArchVersion(10, 3))
++        or platform.arch_version
++        in (ArchVersion(10, 0), ArchVersion(10, 3), ArchVersion(10, 7))
+-        raise ValueError("DeepGEMM dense FP8 requires SM90, SM100 or SM103")
++        raise ValueError("DeepGEMM dense FP8 requires SM90, SM100, SM103 or SM107")
+@@ -316,7 +317,7 @@ def prepare_deepgemm_fp8_weight(
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/ops/gemm/README.md
+@@ -433,18 +433,18 @@ keeps a row's result independent of the batch, and its PDL order.
+```
+
+### PR #5043 - perf(dsv41): optimize Full indexer scheduling and metadata reuse during prefill
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/5043
+- 状态/时间: merged / 2026-12-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py`, `test/runtime/test_deepseek_v41_cache.py`；关联提交 `f2081d3db5b3`
+- 自动提取（不是人工审计）: GitHub files API，8 个文件，+351/-41，可读补丁 625 行。
+
+- `python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py` modified +22/-5 (27 lines); hunks: -2169,8 +2169,8 @@ def select_global(; -2357,7 +2357,7 @@ def select_global(; symbols: select_global, _split_index_windows
+- `test/runtime/test_deepseek_v41_cache.py` modified +57/-7 (64 lines); hunks: -4500,16 +4500,66 @@ def scored(; symbols: scored, test_one_request_full_window_splits_when_logits_exceed_budget, test_full_prefill_packs_one_history_for_multiple_logits_tiles, test_full_prefill_tiles_one_history_without_changing_a_mixed_tail
+
+```diff
+diff -- python/tokenspeed/runtime/layers/attention/backends/specific/deepseek_v41.py
+@@ -2169,8 +2169,8 @@ def select_global(
+-        prefill batches request windows into one index_topk call within the
+-        index_logit_rows budget. TP gathers Q/weight once per call.
++        prefill bounds each logits tile by index_logit_rows. A long request
++        can reuse one packed history across tiles. TP gathers Q/weight once per call.
+@@ -2357,7 +2357,7 @@ def select_global(
+-        # index_topk call covers the index_logit_rows budget. KVP windows stay
+diff -- test/runtime/test_deepseek_v41_cache.py
+@@ -4500,16 +4500,66 @@ def scored(
+-def test_one_request_full_window_splits_when_logits_exceed_budget(monkeypatch):
++def test_full_prefill_packs_one_history_for_multiple_logits_tiles(monkeypatch):
+-    # 12000 rows over ~1M history columns is ~24GB of BF16 logits.
+-    limit = dsv41.index_logit_rows(backend._index_columns(span, 2))
+-    windows = backend._merge_index_windows([(0, 12_000, span)], ratio=2, reindex=False)
+-    assert [w[1] - w[0] for w in windows] == [limit, limit, 12_000 - 2 * limit]
+```
+
+### PR #5111 - fix(dsv41): size the RoPE table for speculation past the context limit
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/5111
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v41.py`, `test/runtime/test_deepseek_v41_model.py`；关联提交 `1865188829f7`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+94/-1，可读补丁 137 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41.py` modified +29/-1 (30 lines); hunks: -247,6 +247,7; -712,7 +713,20 @@ def __init__(self, config, compress_ratio: int):; symbols: __init__, DeepseekV41ForCausalLM, rope_positions, routed_experts_weights_of_layer
+- `test/runtime/test_deepseek_v41_model.py` modified +59/-0 (59 lines); hunks: -3685,6 +3685,40 @@ def test_upstream_rope_and_hc_methods():; -5113,6 +5147,31 @@ def _loader_model(monkeypatch, config, rank, device, *, m...; symbols: test_upstream_rope_and_hc_methods, test_rope_tables_cover_speculation_at_the_context_limit, test_cuda_exact_fp8_linear_and_engram_method, _loader_model
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41.py
+@@ -247,6 +247,7 @@
++from tokenspeed.runtime.utils.server_args import spec_rope_positions
+@@ -712,7 +713,20 @@ def __init__(self, config, compress_ratio: int):
+-        self.max_positions = config.max_position_embeddings
++        # The kernels index the table by raw position, so it covers the longer of
++        # the checkpoint's context and --max-model-len, plus the positions
++        # speculative decoding writes past it. The frequencies do not depend on
+diff -- test/runtime/test_deepseek_v41_model.py
+@@ -3685,6 +3685,40 @@ def test_upstream_rope_and_hc_methods():
++@pytest.mark.parametrize("ratio", [0, 1, 2])
++@pytest.mark.parametrize(
++    ("max_model_len", "algorithm", "rows"),
++    [
++        (None, None, 64),
++        (64, "DSPARK", 64 + 4 * 6),
+```
+
+### PR #5087 - build(dsv41): pin tokenspeed-deepselect 1.1.0.post20261223 and lift the remaining 10.3 arch caps
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/5087
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/deepseek-v4-1-flash.md`；关联提交 `5dc046792f8b`
+- 自动提取（不是人工审计）: GitHub files API，6 个文件，+8/-20，可读补丁 89 行。
+
+- `docs/recipes/deepseek-v4-1-flash.md` modified +0/-5 (5 lines); hunks: -100,11 +100,6 @@ Vera Rubin tray with up to 16 running requests, mixed prefi...
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/attention/dsv41/README.md` modified +0/-5 (5 lines); hunks: -112,11 +112,6 @@ selected score multisets against the same BF16 input, while...
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/attention/dsv41/deep_gemm.py` modified +2/-2 (4 lines); hunks: -684,7 +684,7 @@ def _dense_scores(; -924,7 +924,7 @@ def _finish_tile(; symbols: _dense_scores, _finish_tile
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/attention/dsv41/deep_select.py` modified +2/-2 (4 lines); hunks: -150,7 +150,7 @@ def _candidate_picks(logits, valid_lengths, topk_blocks, blo...; -209,7 +209,7 @@ def _topk_picks(logits, valid_lengths, candidate_blocks, top...; symbols: _candidate_picks, _topk_picks
+- `tokenspeed-kernel/python/requirements/cuda-thirdparty.txt` modified +1/-1 (2 lines); hunks: -1,7 +1,7
+
+```diff
+diff -- docs/recipes/deepseek-v4-1-flash.md
+@@ -100,11 +100,6 @@ Vera Rubin tray with up to 16 running requests, mixed prefill and decode
+-These settings and the comparisons below were measured with a
+-`tokenspeed-deepselect` build that supports Vera Rubin. The pinned release
+-doesn't, so index selection runs on a slower portable kernel, throughput is
+-lower, and the best settings may differ.
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/ops/attention/dsv41/README.md
+@@ -112,11 +112,6 @@ selected score multisets against the same BF16 input, while model-quality
+-The native DeepGEMM indexer and the DeepSelect selectors stay on SM100 and
+-SM103: the pinned `tokenspeed-deepselect` wheel has no SM107 cubins, so raising
+-their caps makes serving fail at startup. SM107 scores and selects with the
+-portable Triton kernels until a wheel with that target is pinned.
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/ops/attention/dsv41/deep_gemm.py
+@@ -684,7 +684,7 @@ def _dense_scores(
+-        max_arch_version=ArchVersion(10, 3),
++        max_arch_version=ArchVersion(10, 7),
+@@ -924,7 +924,7 @@ def _finish_tile(
+-        max_arch_version=ArchVersion(10, 3),
+```
+
+### PR #5164 - perf(dsv41): canonicalize Engram group shards at load time
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/5164
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/deepseek-v4-1-flash.md`, `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_engram.py`, `test/runtime/test_deepseek_v41_model.py`；关联提交 `0f115dbcb40e`
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+127/-30，可读补丁 291 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41_engram.py` modified +48/-18 (66 lines); hunks: -39,6 +39,8; -79,6 +81,7; symbols: allocate, publish_loaded, load_sharded
+- `python/tokenspeed/runtime/models/deepseek_v41.py` modified +11/-1 (12 lines); hunks: -5456,7 +5456,17 @@ def initialize_engram(self, tokenizer) -> None:; symbols: initialize_engram, forward
+- `test/runtime/test_deepseek_v41_model.py` modified +20/-4 (24 lines); hunks: -5172,20 +5172,36 @@ def test_rope_capacity_warning_uses_the_speculative_tabl...; symbols: test_rope_capacity_warning_uses_the_speculative_table, test_engram_publication_follows_final_dummy_fill, publish
+- `docs/recipes/deepseek-v4-1-flash.md` modified +6/-0 (6 lines); hunks: -539,6 +539,12 @@ loads only its own rows from the checkpoint. With
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41_engram.py
+@@ -39,6 +39,8 @@
++  When every reader uses MXFP8, each owner canonicalizes its rows in place
++  before the group publishes the table.
+@@ -79,6 +81,7 @@
++from collections.abc import Iterable
+@@ -827,10 +830,25 @@ def allocate(
+-    def publish_loaded(self) -> None:
+diff -- python/tokenspeed/runtime/models/deepseek_v41.py
+@@ -5456,7 +5456,17 @@ def initialize_engram(self, tokenizer) -> None:
+-        if self.engram_group is not None:
++        if isinstance(self.engram_group, EngramGroup):
++            # Some loaders fill parameters again after post_load_weights.
++            # Only convert immutable shards once those writes are final.
++            self.engram_group.publish_loaded(
++                mxfp8_tables=(
+diff -- test/runtime/test_deepseek_v41_model.py
+@@ -5172,20 +5172,36 @@ def test_rope_capacity_warning_uses_the_speculative_table(monkeypatch, caplog):
+```
+
+### PR #5199 - perf(dsv41): optimize MXFP8 lookups for CUDA Engram groups
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/5199
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v41_engram.py`；关联提交 `ad8e3cefe4a8`
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+439/-15，可读补丁 576 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41_engram.py` modified +7/-0 (7 lines); hunks: -1318,6 +1318,13 @@ def mxfp8_rows(; symbols: mxfp8_rows
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41_engram.py
+@@ -1318,6 +1318,13 @@ def mxfp8_rows(
++            if self.group is not None:
++                return host_gather.group_mxfp8_row_gather(
++                    self.packed,
++                    indices,
++                    host=self.group.host,
++                    scale_layout=scale_layout,
+```
+
+### PR #4978 - feat(dsv41): support sub-engine Engram shard groups via namespaced stores
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4978
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/deepseek-v4-1-flash.md`, `python/tokenspeed/runtime/models/deepseek_v41.py`, `python/tokenspeed/runtime/models/deepseek_v41_engram.py`, `test/runtime/test_deepseek_v41_engram.py`；关联提交 `c984679737b6`
+- 自动提取（不是人工审计）: GitHub files API，7 个文件，+115/-6，可读补丁 223 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v41_engram.py` modified +10/-2 (12 lines); hunks: -731,6 +731,8 @@ class EngramGroup:; -741,6 +743,7 @@ def __init__(; symbols: EngramGroup, __init__, allocate
+- `python/tokenspeed/runtime/models/deepseek_v41.py` modified +10/-1 (11 lines); hunks: -5271,8 +5271,17 @@ def __init__(; symbols: __init__
+- `test/runtime/test_deepseek_v41_engram.py` modified +23/-0 (23 lines); hunks: -1384,6 +1384,29 @@ def test_engram_group_server_args_take_tcp_stores_and_run...; symbols: test_engram_group_server_args_take_tcp_stores_and_runai_streamer, test_engram_group_server_args_allow_world_size_divisors, test_resolve_engram_host_alloc_follows_the_cli
+- `docs/recipes/deepseek-v4-1-flash.md` modified +10/-0 (10 lines); hunks: -524,6 +524,16 @@ or `s3://` checkpoint.
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v41_engram.py
+@@ -731,6 +731,8 @@ class EngramGroup:
++        namespace: Optional key prefix isolating disjoint subgroups sharing one
++            store. ``None`` uses the store's root namespace.
+@@ -741,6 +743,7 @@ def __init__(
++        namespace: str | None = None,
+@@ -751,11 +754,14 @@ def __init__(
++        self.namespace = namespace
+diff -- python/tokenspeed/runtime/models/deepseek_v41.py
+@@ -5271,8 +5271,17 @@ def __init__(
++                namespace = (
++                    f"group-{mapping.rank // group_size}"
++                    if group_size < mapping.world_size
++                    else None
++                )
+-                    group_size, store_path, device, host=host_table
+diff -- test/runtime/test_deepseek_v41_engram.py
+@@ -1384,6 +1384,29 @@ def test_engram_group_server_args_take_tcp_stores_and_runai_streamer():
+```
 
 ## 补漏结论
 

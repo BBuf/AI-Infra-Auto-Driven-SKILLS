@@ -16,7 +16,7 @@
 | `docs/source/blogs/tech_blog/blog01_Pushing_Latency_Boundaries_Optimizing_DeepSeek-R1_Performance_on_NVIDIA_B200_GPUs.md` | no retained PR matched this path |
 | `docs/source/blogs/tech_blog/blog02_DeepSeek_R1_MTP_Implementation_and_Optimization.md` | no retained PR matched this path |
 | `docs/source/blogs/tech_blog/blog03_Optimizing_DeepSeek_R1_Throughput_on_NVIDIA_Blackwell_GPUs.md` | no retained PR matched this path |
-| `docs/source/deployment-guide/deployment-guide-for-deepseek-r1-on-trtllm.md` | no retained PR matched this path |
+| `docs/source/deployment-guide/deployment-guide-for-deepseek-r1-on-trtllm.md` | [#23099](https://github.com/NVIDIA/TensorRT-LLM/pull/23099) |
 | `examples/configs/curated/deepseek-r1-deepgemm.yaml` | no retained PR matched this path |
 | `examples/configs/curated/deepseek-r1-latency.yaml` | no retained PR matched this path |
 | `examples/configs/curated/deepseek-r1-throughput.yaml` | no retained PR matched this path |
@@ -84,14 +84,14 @@
 | `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc64.yaml` | no retained PR matched this path |
 | `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/1k8k_tp8_conc8.yaml` | no retained PR matched this path |
 | `examples/configs/database/deepseek-ai/DeepSeek-R1-0528/H200/8k1k_tp8_conc1.yaml` | no retained PR matched this path |
-| ... | 165 more files omitted from table; all were used for git tracing. |
+| ... | 169 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
-- Git-traced PRs: 46
+- Git timeline checked through [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f) on 2026-12-26
+- Git-traced PRs: 50
 - Extra PRs preserved from existing docs: 2
-- Total PRs in this document: 48
+- Total PRs in this document: 52
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -147,6 +147,10 @@
 | 2026-12-03 | [#23178](https://github.com/NVIDIA/TensorRT-LLM/pull/23178) | merged | [https://nvbugs/7045027][test] Fix VR200 startup timeout for DeepSeek-V3-Lite disagg tests | `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp1cp2_deepseek_v3_lite_bf16_tllm_gen.yaml` |
 | 2026-12-07 | [#23375](https://github.com/NVIDIA/TensorRT-LLM/pull/23375) | merged | [https://nvbugs/7088440][test] Fix SM107 startup timeout for the DeepSeek-V3-Lite FP8 NIXL disagg test | `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp2_gentp2_deepseek_v3_lite_nixl.yaml` |
 | 2026-12-08 | [#22285](https://github.com/NVIDIA/TensorRT-LLM/pull/22285) | merged | [TRTLLM-17824][feat] Online EPLB for the DeepSeek-R1 modeling_v2 target | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` |
+| 2026-12-15 | [#23099](https://github.com/NVIDIA/TensorRT-LLM/pull/23099) | merged | [None][doc] Document attention_dp_config in the DeepSeek-R1 deployment guide | `docs/source/deployment-guide/deployment-guide-for-deepseek-r1-on-trtllm.md` |
+| 2026-12-18 | [#23872](https://github.com/NVIDIA/TensorRT-LLM/pull/23872) | merged | [None][refactor] Extend weight_layout and bundle contracts to DeepSeek-R1 Attention and MoE | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py` |
+| 2026-12-19 | [#23934](https://github.com/NVIDIA/TensorRT-LLM/pull/23934) | merged | [TRTLLM-17266][refactor] Register tool and reasoning parsers with shared NameRegistry and add DeepSeek-V3.1 / MiniMax-M2 auto coverage | `tensorrt_llm/serve/tool_parser/deepseekv32_parser.py`, `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py`, `tensorrt_llm/serve/tool_parser/deepseekv31_parser.py` |
+| 2026-12-23 | [#22509](https://github.com/NVIDIA/TensorRT-LLM/pull/22509) | merged | [TRTLLM-17824][feat] Wide expert parallelism for the DeepSeek-R1 modeling_v2 target | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_alltoall.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1609,6 +1613,132 @@ diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x
   - runtime: `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py` modified +184/-95; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +185/-32; `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/routing.py` modified +1/-1
   - tests: `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py` modified +247/-12; `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py` modified +36/-10; `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` modified +16/-1; `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_weight_table.py` modified +6/-1; `tests/integration/defs/accuracy/modeling_v2/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_accuracy.py` modified +48/-22
 - Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_weight_table.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23099 - [None][doc] Document attention_dp_config in the DeepSeek-R1 deployment guide
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23099
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/source/deployment-guide/deployment-guide-for-deepseek-r1-on-trtllm.md`; associated commits `43bb3b7b5d68`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +24/-0, 31 patch lines available.
+
+- `docs/source/deployment-guide/deployment-guide-for-deepseek-r1-on-trtllm.md` modified +24/-0 (24 lines); hunks: -204,6 +204,30 @@ kv_cache_config:
+
+```diff
+diff -- docs/source/deployment-guide/deployment-guide-for-deepseek-r1-on-trtllm.md
+@@ -204,6 +204,30 @@ kv_cache_config:
++#### `attention_dp_config`
++* **Description**: Controls how requests are scheduled across ranks when `enable_attention_dp: true`. See [ADP Balance Strategy](../blogs/tech_blog/blog10_ADP_Balance_Strategy.md)
++* **Options**:
++  * `enable_balance`: If `true`, ranks briefly hold new context requests so that they run their context (prefill) phases together, instead of one rank's mixed context-and-generati
++    **Default**: `false`
++  * `batching_wait_iters`: When every rank has context requests, a free context slot and generation work, the number of iterations the ranks wait to accumulate more context reques
+```
+
+### PR #23872 - [None][refactor] Extend weight_layout and bundle contracts to DeepSeek-R1 Attention and MoE
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23872
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/ops/moe/fused_moe.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/ops/moe/test_modeling_v2_fused_moe.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py`; associated commits `90fff35968a1`
+- Generated inventory (not a manual audit): GitHub files API, 19 files, +2482/-328, 3316 patch lines available.
+
+- `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` modified +404/-191 (595 lines); hunks: -92,12 +92,47; -211,54 +246,6 @@ def _read(entry, cut: Cut | None) -> torch.Tensor:; symbols: _read, _swizzle, _regroup_kv_b, _cat_rows
+- `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py` modified +119/-130 (249 lines); hunks: -54,6 +54,7; -101,10 +102,22; symbols: of, _LayerWeights, _layer_views
+- `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py` modified +141/-0 (141 lines); hunks: -511,3 +511,144 @@ def launch(*args, **kwargs):; symbols: launch, test_r1_layer_and_mtp_bind_attention_mlp_and_moe_layouts, map_slots, fake_fused_moe
+- `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/ops/moe/fused_moe.py` modified +56/-7 (63 lines); hunks: -16,6 +16,14; -116,9 +124,9 @@ def __call__(; symbols: _r1, __call__, is_valid
+- `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/ops/moe/test_modeling_v2_fused_moe.py` modified +43/-0 (43 lines); hunks: -9,13 +9,19; -235,6 +241,43 @@ def test_wrapper_rejects_output_dtype_mismatch() -> None:; symbols: test_wrapper_rejects_output_dtype_mismatch, test_wrapper_validates_unquantized_moe_bundle, test_op_rejects_unsupported_domains
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py
+@@ -92,12 +92,47 @@
++from tensorrt_llm._torch.attention.weights.mla import (
++    MlaAttentionWeights,
++    bind_mla_attention_weights,
++    pack_mla_kv_b_proj,
++)
++from tensorrt_llm._torch.modeling_v2.weight_layout.attention.mla import (
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py
+@@ -54,6 +54,7 @@
++from tensorrt_llm._torch.attention.weights.mla import MlaAttentionWeights
+@@ -101,10 +102,22 @@
++from tensorrt_llm._torch.modeling_v2.weight_layout.attention.mla import (
++    assert_mla_attention_weights_match_layout,
++)
++from tensorrt_llm._torch.modeling_v2.weight_layout.moe.cutlass import (
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py
+@@ -511,3 +511,144 @@ def launch(*args, **kwargs):
+```
+
+### PR #23934 - [TRTLLM-17266][refactor] Register tool and reasoning parsers with shared NameRegistry and add DeepSeek-V3.1 / MiniMax-M2 auto coverage
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23934
+- Status/date: merged / 2026-12-19
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/llmapi/reasoning/deepseek_r1.py`, `tensorrt_llm/serve/parsers/tool/deepseekv31_parser.py`, `tensorrt_llm/serve/parsers/tool/deepseekv32_parser.py`, `tensorrt_llm/serve/parsers/tool/deepseekv3_parser.py`, `tensorrt_llm/serve/tool_parser/deepseekv31_parser.py` and 7 files; associated commits `7f4a8c18431e`
+- Generated inventory (not a manual audit): GitHub files API, 137 files, +12170/-8599, 22610 patch lines available.
+
+- `tensorrt_llm/serve/tool_parser/deepseekv32_parser.py` modified +12/-407 (419 lines); hunks: -1,411 +1,16; symbols: DeepSeekV32Parser, __init__, has_tool_call, single_call_stops
+- `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py` modified +10/-214 (224 lines); hunks: -1,220 +1,16; symbols: DeepSeekV3Parser, __init__, has_tool_call, detect_and_parse
+- `tensorrt_llm/serve/tool_parser/deepseekv31_parser.py` modified +10/-210 (220 lines); hunks: -1,216 +1,16; symbols: DeepSeekV31Parser, __init__, has_tool_call, detect_and_parse
+- `tensorrt_llm/llmapi/reasoning/deepseek_r1.py` added +158/-0 (158 lines); hunks: -0,0 +1,158; symbols: DeepSeekR1Parser, __init__, structured_output_format, _create_reasoning_end_result
+- `tensorrt_llm/serve/parsers/tool/deepseekv32_parser.py` added +415/-0 (415 lines); hunks: -0,0 +1,415; symbols: DeepSeekV32Parser, __init__, has_tool_call, single_call_stops
+- `tensorrt_llm/serve/parsers/tool/deepseekv31_parser.py` added +244/-0 (244 lines); hunks: -0,0 +1,244; symbols: DeepSeekV31Parser, __init__, has_tool_call, detect_and_parse
+- `tensorrt_llm/serve/parsers/tool/deepseekv3_parser.py` added +242/-0 (242 lines); hunks: -0,0 +1,242; symbols: resolve_deepseek_v3_tool_parser, DeepSeekV3Parser, __init__, has_tool_call
+
+```diff
+diff -- tensorrt_llm/serve/tool_parser/deepseekv32_parser.py
+@@ -1,411 +1,16 @@
+-# Adapted from https://github.com/sgl-project/sglang/blob/0071fe9c407ad59f2803cc319e1bcaa3ac2021f1/python/sglang/srt/function_call/deepseekv32_detector.py
+-import json
+-import re
+-from typing import List
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
+diff -- tensorrt_llm/serve/tool_parser/deepseekv3_parser.py
+@@ -1,220 +1,16 @@
+-# Adapted from https://github.com/sgl-project/sglang/blob/94e1251131ca27260cb0e8938aeb7b4a4e630b19/python/sglang/srt/function_call/deepseekv3_detector.py
+-import json
+-import re
+-from typing import List
++"""Compatibility shim for tensorrt_llm.serve.parsers.tool.deepseekv3_parser. Add new code there."""
+-from tensorrt_llm.logger import logger
+diff -- tensorrt_llm/serve/tool_parser/deepseekv31_parser.py
+@@ -1,216 +1,16 @@
+```
+
+### PR #22509 - [TRTLLM-17824][feat] Wide expert parallelism for the DeepSeek-R1 modeling_v2 target
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/22509
+- Status/date: merged / 2026-12-23
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/routing.py`, `tests/integration/defs/accuracy/modeling_v2/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_accuracy.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_alltoall.py`, `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` and 6 files; associated commits `966539cdd0cf`
+- Generated inventory (not a manual audit): GitHub files API, 22 files, +2637/-133, 3587 patch lines available.
+
+- `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py` modified +379/-44 (423 lines); hunks: -26,7 +26,13; -45,7 +51,9; symbols: _build_step_args, _moe_alltoall, _every_rank, _yarn_mscale
+- `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py` modified +309/-15 (324 lines); hunks: -28,12 +28,21; -49,9 +58,35; symbols: _one_torch_thread, _load_cases, _placement, test_eplb_slots_hold_the_placed_experts
+- `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_alltoall.py` added +279/-0 (279 lines); hunks: -0,0 +1,279; symbols: _worker, pool, _run, test_the_alltoall_matches_the_allgather_round_trip
+- `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/routing.py` modified +120/-9 (129 lines); hunks: -11,6 +11,7; -56,9 +57,19; symbols: _multi_node_nvlink, _oss_cutlass_moe, route
+- `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` modified +34/-10 (44 lines); hunks: -51,8 +51,19; -73,6 +84,13 @@ def _first_per(key) -> list:; symbols: _one_torch_thread, _first_per, _ranks, _layout_id
+- `tests/unittest/_torch/modeling_v2/test_modeling_v2_routing.py` modified +208/-4 (212 lines); hunks: -28,6 +28,7; -38,6 +39,7; symbols: _on_sm10x, _set_mnnvl, _gpt_oss_config, test_gpt_oss_default_matches
+- `tests/integration/defs/accuracy/modeling_v2/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_accuracy.py` modified +47/-13 (60 lines); hunks: -26,6 +26,7; -77,6 +78,14 @@ def _layout(layout_id, world_size, moe_tp_size, moe_ep_size,...; symbols: _layout, _eplb_placement
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/modeling.py
+@@ -26,7 +26,13 @@
+-Under EPLB (`moe_config.load_balancer`, attention DP at dep4 and dep8) every routed MoE layer
++* **Wide expert parallelism** (attention DP with pure expert parallelism over 16 or more
++  ranks, on multi-node NVLink). The routed experts exchange tokens rather than gather them:
++  each rank routes its own tokens, and `comm/moe_alltoall` sends them to the ranks whose
++  slot windows hold their experts and sums what those ranks computed back, in rounds every
++  rank runs (`_experts_alltoall`). The trunk sends NVFP4 rows, the MTP layer bf16 rows.
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py
+@@ -28,12 +28,21 @@
++    _ranks,
++    _tiny,
++from tensorrt_llm._torch.distributed import communicator
++from tensorrt_llm._torch.modeling_v2.catalog.moe import eplb as eplb_module
+-from tensorrt_llm._torch.modeling_v2.catalog.moe.eplb import EplbLayer, EplbLayers, EplbSlots
++from tensorrt_llm._torch.modeling_v2.catalog.moe.eplb import (
+diff -- tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_alltoall.py
+@@ -0,0 +1,279 @@
+```
 
 ## Gap-Closure Notes
 

@@ -5,15 +5,15 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `tensorrt_llm/_torch/configs/minicpmv4_6.py` | [#15976](https://github.com/NVIDIA/TensorRT-LLM/pull/15976) |
-| `tensorrt_llm/_torch/models/modeling_minicpmv4_6.py` | [#15976](https://github.com/NVIDIA/TensorRT-LLM/pull/15976), [#17968](https://github.com/NVIDIA/TensorRT-LLM/pull/17968), [#20802](https://github.com/NVIDIA/TensorRT-LLM/pull/20802), [#21251](https://github.com/NVIDIA/TensorRT-LLM/pull/21251), [#21333](https://github.com/NVIDIA/TensorRT-LLM/pull/21333), [#22121](https://github.com/NVIDIA/TensorRT-LLM/pull/22121), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334), [#22500](https://github.com/NVIDIA/TensorRT-LLM/pull/22500), [#22896](https://github.com/NVIDIA/TensorRT-LLM/pull/22896) |
-| `tests/unittest/_torch/modeling/test_modeling_minicpmv4_6.py` | [#15976](https://github.com/NVIDIA/TensorRT-LLM/pull/15976), [#21251](https://github.com/NVIDIA/TensorRT-LLM/pull/21251), [#21333](https://github.com/NVIDIA/TensorRT-LLM/pull/21333), [#22121](https://github.com/NVIDIA/TensorRT-LLM/pull/22121) |
+| `tensorrt_llm/_torch/models/modeling_minicpmv4_6.py` | [#15976](https://github.com/NVIDIA/TensorRT-LLM/pull/15976), [#17968](https://github.com/NVIDIA/TensorRT-LLM/pull/17968), [#20802](https://github.com/NVIDIA/TensorRT-LLM/pull/20802), [#21251](https://github.com/NVIDIA/TensorRT-LLM/pull/21251), [#21333](https://github.com/NVIDIA/TensorRT-LLM/pull/21333), [#22121](https://github.com/NVIDIA/TensorRT-LLM/pull/22121), [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334), [#22500](https://github.com/NVIDIA/TensorRT-LLM/pull/22500), [#22896](https://github.com/NVIDIA/TensorRT-LLM/pull/22896), [#23949](https://github.com/NVIDIA/TensorRT-LLM/pull/23949) |
+| `tests/unittest/_torch/modeling/test_modeling_minicpmv4_6.py` | [#15976](https://github.com/NVIDIA/TensorRT-LLM/pull/15976), [#21251](https://github.com/NVIDIA/TensorRT-LLM/pull/21251), [#21333](https://github.com/NVIDIA/TensorRT-LLM/pull/21333), [#22121](https://github.com/NVIDIA/TensorRT-LLM/pull/22121), [#23630](https://github.com/NVIDIA/TensorRT-LLM/pull/23630) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
-- git 追溯 PR 数: 9
+- Git 时间线核对至 [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f)（2026-12-26）
+- git 追溯 PR 数: 11
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 9
+- 当前文档总 PR 数: 11
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -30,6 +30,8 @@
 | 2026-11-25 | [#22334](https://github.com/NVIDIA/TensorRT-LLM/pull/22334) | merged | [None][perf] BREAKING: Decode images as PIL and video as uint8 by default and remove format and device from media_io_kwargs | `tensorrt_llm/_torch/models/modeling_minicpmv4_6.py` |
 | 2026-11-27 | [#21333](https://github.com/NVIDIA/TensorRT-LLM/pull/21333) | merged | [None][perf] Enable breakable prefill CUDA graphs for multimodal models, for text and media requests | `tensorrt_llm/_torch/models/modeling_minicpmv4_6.py`, `tests/unittest/_torch/modeling/test_modeling_minicpmv4_6.py` |
 | 2026-12-02 | [#22896](https://github.com/NVIDIA/TensorRT-LLM/pull/22896) | merged | [TRTLLM-17812][refactor] Read the recurrent-state declaration before construction and unify V2 manager selection and construction | `tensorrt_llm/_torch/models/modeling_minicpmv4_6.py` |
+| 2026-12-14 | [#23630](https://github.com/NVIDIA/TensorRT-LLM/pull/23630) | merged | [None][test] Enable Pyrefly missing-attribute checks in tests | `tests/unittest/_torch/modeling/test_modeling_minicpmv4_6.py`, `tensorrt_llm/_torch/models/checkpoints/base_weight_loader.py`, `tensorrt_llm/_torch/pyexecutor/py_executor.py` |
+| 2026-12-16 | [#23949](https://github.com/NVIDIA/TensorRT-LLM/pull/23949) | merged | [TRTLLM-18736][refactor] Declare recurrent cache dtype policy on model classes | `tensorrt_llm/_torch/models/modeling_minicpmv4_6.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -313,6 +315,60 @@ diff -- tensorrt_llm/_torch/models/modeling_minicpmv4_6.py
 - 提取文件（未人工审阅）:
   - runtime: `tensorrt_llm/_torch/models/modeling_minicpmv4_6.py` modified +9/-3
 - 验证与风险: runtime 路径改动集中在 `tensorrt_llm/_torch/models/modeling_minicpmv4_6.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #23630 - [None][test] Enable Pyrefly missing-attribute checks in tests
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23630
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/unittest/_torch/modeling/test_modeling_minicpmv4_6.py`；关联提交 `be0ef84367a5`
+- 自动提取（不是人工审计）: GitHub files API，479 个文件，+3945/-2004，可读补丁 19216 行。
+
+- `tests/unittest/_torch/modeling/test_modeling_minicpmv4_6.py` modified +1/-0 (1 lines); hunks: -261,6 +261,7 @@ def test_passes_on_supported_transformers(self, monkeypatch,...; symbols: test_passes_on_supported_transformers, test_native_minicpmv4_6_config_available
+- `tensorrt_llm/_torch/models/checkpoints/base_weight_loader.py` modified +3/-0 (3 lines); hunks: -23,6 +23,9 @@ class ConsumableWeightsDict:; symbols: ConsumableWeightsDict, __init__
+- `tensorrt_llm/_torch/pyexecutor/py_executor.py` modified +85/-58 (143 lines); hunks: -19,7 +19,7; -58,6 +58,7; symbols: PyExecutor, _initialize_execution, on_detected, _maybe_record_hang_diagnostic_phase
+- `tensorrt_llm/executor/zmq_wire/codec.py` modified +66/-55 (121 lines); hunks: -124,7 +124,7 @@ def put_blob(; -135,10 +135,10 @@ def get_blob(; symbols: put_blob, get_blob, track_shm
+- `tensorrt_llm/llmapi/llm.py` modified +68/-9 (77 lines); hunks: -24,7 +24,7; -35,7 +35,8; symbols: RequestOutput, __init__, BaseLLM, _validate_prepared_media
+- `tensorrt_llm/contracts/engine/v1/wire_codec.py` modified +42/-28 (70 lines); hunks: -148,11 +148,22 @@ class FrameRow:; -165,7 +176,7 @@ def encode_frame(; symbols: FrameRow, parsed_extra, encode_frame, _encode_frame_python
+- `tensorrt_llm/_torch/utils.py` modified +36/-25 (61 lines); hunks: -8,7 +8,7; -23,30 +23,41; symbols: AuxStreamType, EventType, is_gdn_replay_enabled
+- `tensorrt_llm/_torch/distributed/communicator.py` modified +35/-7 (42 lines); hunks: -22,7 +22,8; -59,6 +60,9; symbols: reduce_op_to_mpi, Distributed, recv_object, isend_object
+
+```diff
+diff -- tests/unittest/_torch/modeling/test_modeling_minicpmv4_6.py
+@@ -261,6 +261,7 @@ def test_passes_on_supported_transformers(self, monkeypatch, version):
++    # pyrefly: ignore [missing-module-attribute]
+diff -- tensorrt_llm/_torch/models/checkpoints/base_weight_loader.py
+@@ -23,6 +23,9 @@ class ConsumableWeightsDict:
++    checkpoint_dir: str | None = None
++    checkpoint_prefix: str = ""
+diff -- tensorrt_llm/_torch/pyexecutor/py_executor.py
+@@ -19,7 +19,7 @@
+-                    cast)
++                    cast, overload)
+@@ -58,6 +58,7 @@
++                                          DSparkDecodingConfig,
+@@ -121,7 +122,8 @@
+-from .cuda_graph_runner import ADPShapeAgreement, CUDAGraphRunner
+diff -- tensorrt_llm/executor/zmq_wire/codec.py
+@@ -124,7 +124,7 @@ def put_blob(
+-    ) -> ProtoMessage: ...
+```
+
+### PR #23949 - [TRTLLM-18736][refactor] Declare recurrent cache dtype policy on model classes
+
+- 链接: https://github.com/NVIDIA/TensorRT-LLM/pull/23949
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tensorrt_llm/_torch/models/modeling_minicpmv4_6.py`；关联提交 `1939e7a049bb`
+- 自动提取（不是人工审计）: GitHub files API，21 个文件，+645/-82，可读补丁 1098 行。
+
+- `tensorrt_llm/_torch/models/modeling_minicpmv4_6.py` modified +3/-0 (3 lines); hunks: -71,6 +71,7; -917,6 +918,8 @@ def mamba_metadata_cls(self):; symbols: mamba_metadata_cls, of, get_recurrent_state_spec
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_minicpmv4_6.py
+@@ -71,6 +71,7 @@
++    resolve_text_recurrent_state_dtype,
+@@ -917,6 +918,8 @@ def mamba_metadata_cls(self):
++    get_recurrent_state_dtype = staticmethod(resolve_text_recurrent_state_dtype)
+```
 
 ## 补漏结论
 

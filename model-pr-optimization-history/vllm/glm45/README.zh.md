@@ -6,23 +6,22 @@
 | --- | --- |
 | `recipes/models/zai-org/GLM-4.5.yaml` | 未匹配到收录的 PR |
 | `recipes/models/zai-org/GLM-4.5V.yaml` | 未匹配到收录的 PR |
-| `rust/src/chat/tests/grammar_replay/GLM-4.5.json` | 未匹配到收录的 PR |
 | `rust/src/chat/tests/grammar_replay/GLM-4.5.txt` | 未匹配到收录的 PR |
 | `rust/src/parser/benches/glm45_moe.rs` | 未匹配到收录的 PR |
 | `rust/src/parser/src/reasoning/glm45.rs` | 未匹配到收录的 PR |
 | `rust/src/parser/src/tool/glm_xml/glm45_moe.rs` | 未匹配到收录的 PR |
 | `tests/reasoning/test_glm4_moe_reasoning_parser.py` | 未匹配到收录的 PR |
-| `tests/tool_parsers/test_glm4_moe_tool_parser.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/glm4_moe.py` | 未匹配到收录的 PR |
+| `tests/tool_parsers/test_glm4_moe_tool_parser.py` | [#39601](https://github.com/vllm-project/vllm/pull/39601) |
+| `vllm/model_executor/models/glm4_moe.py` | [#21435](https://github.com/vllm-project/vllm/pull/21435), [#22143](https://github.com/vllm-project/vllm/pull/22143), [#22203](https://github.com/vllm-project/vllm/pull/22203), [#22460](https://github.com/vllm-project/vllm/pull/22460), [#22520](https://github.com/vllm-project/vllm/pull/22520), [#22832](https://github.com/vllm-project/vllm/pull/22832), [#24849](https://github.com/vllm-project/vllm/pull/24849), [#25830](https://github.com/vllm-project/vllm/pull/25830), [#41755](https://github.com/vllm-project/vllm/pull/41755), [#44313](https://github.com/vllm-project/vllm/pull/44313) |
 | `vllm/model_executor/models/glm4_moe_lite.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/glm4_moe_lite_mtp.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/glm4_moe_mtp.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/glm4_moe_lite_mtp.py` | [#62234](https://github.com/vllm-project/vllm/pull/62234) |
+| `vllm/model_executor/models/glm4_moe_mtp.py` | [#27597](https://github.com/vllm-project/vllm/pull/27597), [#28805](https://github.com/vllm-project/vllm/pull/28805), [#44313](https://github.com/vllm-project/vllm/pull/44313), [#62234](https://github.com/vllm-project/vllm/pull/62234) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 0
-- 原文档显式引用补充 PR 数: 57
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 14
+- 原文档显式引用补充 PR 数: 43
 - 当前文档总 PR 数: 57
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

@@ -35,20 +35,16 @@ With captured help files, add `--help-dir <artifact-help-dir>` to check the conc
 
 ## Native SGLang cookbook
 
-Inspect the upstream command before allocating hardware. The reader resolves a Git
-revision once and reads the committed native JSON files. The December 12 snapshot
-has 155 checkpoint IDs and 961 deployment cells. SGLang marks 576 verified,
-56 in progress and 329 unverified. This is six fewer cells than December 8
-despite an unchanged checkpoint count. Count cells per hardware target with
-`--summary` before comparing snapshots. A cell represents a deployment recipe.
-Multiple cells can refer to the same model. These labels come from upstream
-and provide no local accuracy or throughput measurements.
-The JSON output retains the source model, device, GPU count, environment,
-command, and exact cookbook link with its selectors.
+At [the December 26 commit](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3),
+SGLang lists 1,079 deployment recipes for 174 checkpoints, up from 961 recipes
+for 155 checkpoints on December 12. SGLang labels 645 verified, 61 in progress
+and 373 unverified. These are upstream labels. One checkpoint can have several
+recipes for the same GPU, so filter by hardware, GPU count and strategy before
+copying a command.
 
 ```bash
 REPO=/path/to/sglang
-REV=c062b3f132ff57d21990a5b62f0f9f336ebe11a2
+REV=eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3
 TOOLS=skills/llm-serving-auto-benchmark/scripts
 python "$TOOLS/inspect_sglang_recipes.py" --sglang-repo "$REPO" --revision "$REV" --summary
 python "$TOOLS/inspect_sglang_recipes.py" --sglang-repo "$REPO" --revision "$REV" --list-models
@@ -63,7 +59,7 @@ on B300. Some pages label a strategy in the URL and leave the native `mode`
 field empty. Filter those with `--selector`. In the installed SGLang image,
 `sglang serve OWNER/MODEL --dry-run` performs the corresponding selection for
 the visible GPUs. Check the selected cell and environment again on that image.
-[Native CLI selection](https://github.com/sgl-project/sglang/blob/c062b3f132ff57d21990a5b62f0f9f336ebe11a2/python/sglang/cli/interactive.py)
+[CLI dispatch](https://github.com/sgl-project/sglang/blob/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3/python/sglang/cli/serve.py#L251-L265) · [Recipe selection](https://github.com/sgl-project/sglang/blob/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3/python/sglang/cli/guide.py#L178-L203)
 
 The following standalone YAML plans each select one published single-node cell.
 Their input and output lengths, concurrency points and SLA targets belong to

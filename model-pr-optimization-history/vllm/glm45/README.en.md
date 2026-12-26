@@ -6,23 +6,22 @@
 | --- | --- |
 | `recipes/models/zai-org/GLM-4.5.yaml` | no retained PR matched this path |
 | `recipes/models/zai-org/GLM-4.5V.yaml` | no retained PR matched this path |
-| `rust/src/chat/tests/grammar_replay/GLM-4.5.json` | no retained PR matched this path |
 | `rust/src/chat/tests/grammar_replay/GLM-4.5.txt` | no retained PR matched this path |
 | `rust/src/parser/benches/glm45_moe.rs` | no retained PR matched this path |
 | `rust/src/parser/src/reasoning/glm45.rs` | no retained PR matched this path |
 | `rust/src/parser/src/tool/glm_xml/glm45_moe.rs` | no retained PR matched this path |
 | `tests/reasoning/test_glm4_moe_reasoning_parser.py` | no retained PR matched this path |
-| `tests/tool_parsers/test_glm4_moe_tool_parser.py` | no retained PR matched this path |
-| `vllm/model_executor/models/glm4_moe.py` | no retained PR matched this path |
+| `tests/tool_parsers/test_glm4_moe_tool_parser.py` | [#39601](https://github.com/vllm-project/vllm/pull/39601) |
+| `vllm/model_executor/models/glm4_moe.py` | [#21435](https://github.com/vllm-project/vllm/pull/21435), [#22143](https://github.com/vllm-project/vllm/pull/22143), [#22203](https://github.com/vllm-project/vllm/pull/22203), [#22460](https://github.com/vllm-project/vllm/pull/22460), [#22520](https://github.com/vllm-project/vllm/pull/22520), [#22832](https://github.com/vllm-project/vllm/pull/22832), [#24849](https://github.com/vllm-project/vllm/pull/24849), [#25830](https://github.com/vllm-project/vllm/pull/25830), [#41755](https://github.com/vllm-project/vllm/pull/41755), [#44313](https://github.com/vllm-project/vllm/pull/44313) |
 | `vllm/model_executor/models/glm4_moe_lite.py` | no retained PR matched this path |
-| `vllm/model_executor/models/glm4_moe_lite_mtp.py` | no retained PR matched this path |
-| `vllm/model_executor/models/glm4_moe_mtp.py` | no retained PR matched this path |
+| `vllm/model_executor/models/glm4_moe_lite_mtp.py` | [#62234](https://github.com/vllm-project/vllm/pull/62234) |
+| `vllm/model_executor/models/glm4_moe_mtp.py` | [#27597](https://github.com/vllm-project/vllm/pull/27597), [#28805](https://github.com/vllm-project/vllm/pull/28805), [#44313](https://github.com/vllm-project/vllm/pull/44313), [#62234](https://github.com/vllm-project/vllm/pull/62234) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 0
-- Extra PRs preserved from existing docs: 57
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 14
+- Extra PRs preserved from existing docs: 43
 - Total PRs in this document: 57
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

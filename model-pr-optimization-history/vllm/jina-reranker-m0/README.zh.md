@@ -5,26 +5,26 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `examples/pooling/embed/embed_jina_embeddings_v3_offline.py` | 未匹配到收录的 PR |
-| `examples/pooling/score/template/qwen3_vl_reranker.jinja` | 未匹配到收录的 PR |
+| `examples/pooling/score/template/qwen3_vl_reranker.jinja` | [#31890](https://github.com/vllm-project/vllm/pull/31890), [#42412](https://github.com/vllm-project/vllm/pull/42412) |
 | `examples/pooling/score/vision_reranker_offline.py` | 未匹配到收录的 PR |
 | `examples/pooling/token_embed/jina_embeddings_v4_offline.py` | 未匹配到收录的 PR |
-| `examples/pooling/token_embed/jina_reranker_v3_offline.py` | 未匹配到收录的 PR |
-| `examples/pooling/token_embed/jina_reranker_v3_online.py` | 未匹配到收录的 PR |
+| `examples/pooling/token_embed/jina_reranker_v3_offline.py` | [#38800](https://github.com/vllm-project/vllm/pull/38800) |
+| `examples/pooling/token_embed/jina_reranker_v3_online.py` | [#47590](https://github.com/vllm-project/vllm/pull/47590) |
 | `recipes/models/jinaai/jina-embeddings-v5-text-small.yaml` | [#70800](https://github.com/vllm-project/vllm/pull/70800) |
 | `recipes/models/jinaai/jina-reranker-m0.yaml` | 未匹配到收录的 PR |
 | `tests/entrypoints/unit_tests/pooling/scoring/test_jina_ranking_io_processor_unit.py` | 未匹配到收录的 PR |
-| `tests/models/language/pooling/test_jina_reranker_v3.py` | 未匹配到收录的 PR |
+| `tests/models/language/pooling/test_jina_reranker_v3.py` | [#38800](https://github.com/vllm-project/vllm/pull/38800), [#47590](https://github.com/vllm-project/vllm/pull/47590), [#55200](https://github.com/vllm-project/vllm/pull/55200) |
 | `tests/models/language/pooling_mteb_test/test_bge_reranker_v2_gemma.py` | 未匹配到收录的 PR |
-| `tests/models/language/pooling_mteb_test/test_jina.py` | [#70800](https://github.com/vllm-project/vllm/pull/70800), [#71035](https://github.com/vllm-project/vllm/pull/71035) |
-| `tests/models/multimodal/pooling/test_jinavl_reranker.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/jina.py` | [#70800](https://github.com/vllm-project/vllm/pull/70800) |
-| `vllm/model_executor/models/jina_vl.py` | 未匹配到收录的 PR |
+| `tests/models/language/pooling_mteb_test/test_jina.py` | [#26687](https://github.com/vllm-project/vllm/pull/26687), [#39575](https://github.com/vllm-project/vllm/pull/39575), [#50688](https://github.com/vllm-project/vllm/pull/50688), [#50917](https://github.com/vllm-project/vllm/pull/50917), [#70800](https://github.com/vllm-project/vllm/pull/70800), [#71035](https://github.com/vllm-project/vllm/pull/71035) |
+| `tests/models/multimodal/pooling/test_jinavl_reranker.py` | [#20260](https://github.com/vllm-project/vllm/pull/20260), [#20907](https://github.com/vllm-project/vllm/pull/20907), [#31445](https://github.com/vllm-project/vllm/pull/31445), [#57347](https://github.com/vllm-project/vllm/pull/57347) |
+| `vllm/model_executor/models/jina.py` | [#38800](https://github.com/vllm-project/vllm/pull/38800), [#39575](https://github.com/vllm-project/vllm/pull/39575), [#50688](https://github.com/vllm-project/vllm/pull/50688), [#52037](https://github.com/vllm-project/vllm/pull/52037), [#70800](https://github.com/vllm-project/vllm/pull/70800) |
+| `vllm/model_executor/models/jina_vl.py` | [#20260](https://github.com/vllm-project/vllm/pull/20260), [#53553](https://github.com/vllm-project/vllm/pull/53553) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 2
-- 原文档显式引用补充 PR 数: 54
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 17
+- 原文档显式引用补充 PR 数: 39
 - 当前文档总 PR 数: 56
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

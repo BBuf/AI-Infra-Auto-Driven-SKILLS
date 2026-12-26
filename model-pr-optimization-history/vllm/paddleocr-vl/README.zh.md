@@ -1,21 +1,40 @@
 # vLLM PaddleOCR-VL 模型 PR 优化历史
 
+## 2026-12-26 · PaddleOCR-VL 明明只给了 160 个 token，怎么捕获了 168 个？
+
+[PR #77158](https://github.com/vllm-project/vllm/pull/77158) 于 2026-12-24 08:02:33 UTC 合入。
+完整阅读了 `b279cf7c8569d3ac85256a5d38aac2dae352a472` 的 15 行 diff，只改了 [vllm/model_executor/models/paddleocr_vl.py](https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/model_executor/models/paddleocr_vl.py#L1263-L1299)（+2/−2）。
+
+[图管理器](https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/v1/worker/encoder_cudagraph.py#L413-L442)传进来两个数，整批的输出 token 预算和最多能放几张图。旧代码把 160 个 token 平分给 14 张图，每张向上取整到 12 个，捕获的图就有了 168 行输出。按 2×2 合并，每次回放这张图，视觉编码器都得多处理 32 个输入 patch。
+
+| 输出 token 预算 | 图片槽位 | 改前的 patch 数 | 改后的 patch 数 |
+| ---: | ---: | ---: | ---: |
+| 64 | 4 | 256 | 256 |
+| 65 | 4 | 272 | 260 |
+| 160 | 14 | 672 | 640 |
+
+现在捕获时只用一张模拟图片，大小按整批的预算来定。[回放时](https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/model_executor/models/paddleocr_vl.py#L1301-L1320)按真实图片重算边界。拿[测试里的三张图](https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/tests/v1/cudagraph/test_encoder_cudagraph.py#L2808-L2813)来说，各占 24、32、4 个 patch，[`cu_seqlens`](https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/model_executor/models/paddleocr_vl.py#L828-L836) 是 `[0, 24, 56, 60, 60]`。最后一个 60 重复一次，第四个槽位就空着。
+
+**验证。** [上游测试](https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/tests/v1/cudagraph/test_encoder_cudagraph.py#L2941-L2975)用 64 个 token、4 个槽位对比图回放和 eager 的结果。64 恰好能整除，改前改后的 patch 数一样。保留这批图片，把预算改成 65，旧版就会多出 12 个 patch。在 CPU 上提取了改前改后的捕获函数，用测试桩代替张量分配，合并边长固定为 2，槽位从 1 到 32，预算从槽位数到 256，共核对 7,696 组，还检查了三组测试图片补齐后的偏移量。本地没跑 CUDA。
+
+[作者在 A10 上用 PaddleOCR-VL-1.8 做了三轮配对测试](https://gist.github.com/DuYves886/87d0d60453ecc03203be7f48c994bb42/9af56a47352dcc98955644e67bf76fab0e2e3bd0#file-benchmark-txt)。并发为 8 时，每张图的编码耗时下降 5.25%，但首 token 延迟的 P99 上升了 10.70%。两个数都取自三轮各自变化百分比的中位数。
+
 ## 模型实现文件覆盖
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `recipes/models/PaddlePaddle/PaddleOCR-VL-1.5.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `recipes/models/PaddlePaddle/PaddleOCR-VL-1.6.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `recipes/models/PaddlePaddle/PaddleOCR-VL.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#65894](https://github.com/vllm-project/vllm/pull/65894) |
-| `tests/model_executor/test_paddleocr_vl_mrope.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
-| `vllm/model_executor/models/paddleocr_vl.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#69087](https://github.com/vllm-project/vllm/pull/69087), [#69975](https://github.com/vllm-project/vllm/pull/69975), [#70955](https://github.com/vllm-project/vllm/pull/70955), [#72092](https://github.com/vllm-project/vllm/pull/72092) |
+| `recipes/models/PaddlePaddle/PaddleOCR-VL-1.5.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#73811](https://github.com/vllm-project/vllm/pull/73811) |
+| `recipes/models/PaddlePaddle/PaddleOCR-VL-1.6.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#73811](https://github.com/vllm-project/vllm/pull/73811) |
+| `recipes/models/PaddlePaddle/PaddleOCR-VL.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#65894](https://github.com/vllm-project/vllm/pull/65894), [#73811](https://github.com/vllm-project/vllm/pull/73811) |
+| `tests/model_executor/test_paddleocr_vl_mrope.py` | [#39888](https://github.com/vllm-project/vllm/pull/39888), [#55485](https://github.com/vllm-project/vllm/pull/55485), [#67297](https://github.com/vllm-project/vllm/pull/67297), [#74223](https://github.com/vllm-project/vllm/pull/74223), [#74447](https://github.com/vllm-project/vllm/pull/74447) |
+| `vllm/model_executor/models/paddleocr_vl.py` | [#24794](https://github.com/vllm-project/vllm/pull/24794), [#27583](https://github.com/vllm-project/vllm/pull/27583), [#27758](https://github.com/vllm-project/vllm/pull/27758), [#28395](https://github.com/vllm-project/vllm/pull/28395), [#28399](https://github.com/vllm-project/vllm/pull/28399), [#28442](https://github.com/vllm-project/vllm/pull/28442), [#28711](https://github.com/vllm-project/vllm/pull/28711), [#28842](https://github.com/vllm-project/vllm/pull/28842), [#29262](https://github.com/vllm-project/vllm/pull/29262), [#29471](https://github.com/vllm-project/vllm/pull/29471), [#29873](https://github.com/vllm-project/vllm/pull/29873), [#30035](https://github.com/vllm-project/vllm/pull/30035), ... (61 total) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 7
-- 原文档显式引用补充 PR 数: 54
-- 当前文档总 PR 数: 61
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 66
+- 原文档显式引用补充 PR 数: 1
+- 当前文档总 PR 数: 67
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -84,6 +103,12 @@
 | 2026-11-30 | [#65894](https://github.com/vllm-project/vllm/pull/65894) | merged | [Docs] Prepare PaddleOCR-VL recipe for the Ascend owner overlay | `recipes/models/PaddlePaddle/PaddleOCR-VL.yaml` |
 | 2026-12-02 | [#70955](https://github.com/vllm-project/vllm/pull/70955) | merged | [Feature][LoRA] Add SupportsLoRA and tower/connector LoRA for PaddleOCR-VL | `vllm/model_executor/models/paddleocr_vl.py` |
 | 2026-12-06 | [#72092](https://github.com/vllm-project/vllm/pull/72092) | merged | [Refactor][Models] Remove dead code from modeling files | `vllm/model_executor/models/paddleocr_vl.py` |
+| 2026-12-17 | [#73811](https://github.com/vllm-project/vllm/pull/73811) | merged | [Recipes] Drop --trust-remote-code from PaddleOCR-VL recipes | `recipes/models/PaddlePaddle/PaddleOCR-VL-1.5.yaml`, `recipes/models/PaddlePaddle/PaddleOCR-VL-1.6.yaml`, `recipes/models/PaddlePaddle/PaddleOCR-VL.yaml` |
+| 2026-12-21 | [#74909](https://github.com/vllm-project/vllm/pull/74909) | merged | [Multimodal][Deprecation] Deprecate torch.compile for multimodal encoder | `vllm/model_executor/models/paddleocr_vl.py` |
+| 2026-12-21 | [#49062](https://github.com/vllm-project/vllm/pull/49062) | merged | [Bugfix][Model] Remove redundant all_gather_interleave in ViT split_qkv | `vllm/model_executor/models/paddleocr_vl.py` |
+| 2026-12-22 | [#74447](https://github.com/vllm-project/vllm/pull/74447) | merged | [Perf][Model] Reuse vision RoPE tables and rotate Q/K in place for PaddleOCR-VL | `vllm/model_executor/models/paddleocr_vl.py`, `tests/model_executor/test_paddleocr_vl_mrope.py` |
+| 2026-12-23 | [#74223](https://github.com/vllm-project/vllm/pull/74223) | merged | [MM][Perf] Enable encoder CUDA Graphs for PaddleOCR-VL | `vllm/model_executor/models/paddleocr_vl.py`, `tests/model_executor/test_paddleocr_vl_mrope.py` |
+| 2026-12-24 | [#77158](https://github.com/vllm-project/vllm/pull/77158) | merged | [MM][Perf] Capture exact encoder token budgets for PaddleOCR-VL | `vllm/model_executor/models/paddleocr_vl.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -1734,6 +1759,151 @@ diff -- vllm/model_executor/models/paddleocr_vl.py
 - 提取文件（未人工审阅）:
   - runtime: `vllm/model_executor/models/paddleocr_vl.py` modified +0/-1
 - 验证与风险: runtime 路径改动集中在 `vllm/model_executor/models/paddleocr_vl.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #73811 - [Recipes] Drop --trust-remote-code from PaddleOCR-VL recipes
+
+- 链接: https://github.com/vllm-project/vllm/pull/73811
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/PaddlePaddle/PaddleOCR-VL-1.5.yaml`, `recipes/models/PaddlePaddle/PaddleOCR-VL-1.6.yaml`, `recipes/models/PaddlePaddle/PaddleOCR-VL.yaml`；关联提交 `20c2094c5ae9`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+0/-6，可读补丁 48 行。
+
+- `recipes/models/PaddlePaddle/PaddleOCR-VL-1.5.yaml` modified +0/-3 (3 lines); hunks: -18,7 +18,6 @@ model:; -116,7 +115,6 @@ guide: |
+- `recipes/models/PaddlePaddle/PaddleOCR-VL-1.6.yaml` modified +0/-2 (2 lines); hunks: -19,7 +19,6 @@ model:; -106,7 +105,6 @@ guide: |
+- `recipes/models/PaddlePaddle/PaddleOCR-VL.yaml` modified +0/-1 (1 lines); hunks: -17,7 +17,6 @@ model:
+
+```diff
+diff -- recipes/models/PaddlePaddle/PaddleOCR-VL-1.5.yaml
+@@ -18,7 +18,6 @@ model:
+-    - "--trust-remote-code"
+@@ -116,7 +115,6 @@ guide: |
+-    --trust-remote-code \
+@@ -128,7 +126,6 @@ guide: |
+-    --trust-remote-code \
+diff -- recipes/models/PaddlePaddle/PaddleOCR-VL-1.6.yaml
+@@ -19,7 +19,6 @@ model:
+-    - "--trust-remote-code"
+@@ -106,7 +105,6 @@ guide: |
+-    --trust-remote-code \
+diff -- recipes/models/PaddlePaddle/PaddleOCR-VL.yaml
+@@ -17,7 +17,6 @@ model:
+-    - "--trust-remote-code"
+```
+
+### PR #74909 - [Multimodal][Deprecation] Deprecate torch.compile for multimodal encoder
+
+- 链接: https://github.com/vllm-project/vllm/pull/74909
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/paddleocr_vl.py`；关联提交 `a77e54fa180c`
+- 自动提取（不是人工审计）: GitHub files API，47 个文件，+636/-1054，可读补丁 3062 行。
+
+- `vllm/model_executor/models/paddleocr_vl.py` modified +8/-19 (27 lines); hunks: -38,10 +38,6; -51,6 +47,7; symbols: forward, SiglipEncoderLayer, __init__
+
+```diff
+diff -- vllm/model_executor/models/paddleocr_vl.py
+@@ -38,10 +38,6 @@
+-from vllm.compilation.decorators import (
+-    should_torch_compile_mm_encoder,
+-    support_torch_compile,
+-)
+@@ -51,6 +47,7 @@
++from vllm.model_executor.layers.layernorm import LayerNorm
+```
+
+### PR #49062 - [Bugfix][Model] Remove redundant all_gather_interleave in ViT split_qkv
+
+- 链接: https://github.com/vllm-project/vllm/pull/49062
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/paddleocr_vl.py`；关联提交 `4ac5868dad51`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+0/-59，可读补丁 94 行。
+
+- `vllm/model_executor/models/paddleocr_vl.py` modified +0/-29 (29 lines); hunks: -516,25 +516,6 @@ def forward(; -586,19 +567,9 @@ def __init__(; symbols: forward, all_gather_interleave, SiglipAttention, __init__
+
+```diff
+diff -- vllm/model_executor/models/paddleocr_vl.py
+@@ -516,25 +516,6 @@ def forward(
+-def all_gather_interleave(local_tensor: torch.Tensor, hidden_size: int, tp_size: int):
+-    """All-gather the input tensor interleavely across model parallel group."""
+-    import torch.distributed as dist
+-    gathered_tensors = [torch.zeros_like(local_tensor) for _ in range(tp_size)]
+-    dist.all_gather(
+-        gathered_tensors, local_tensor, group=parallel_state.get_tp_group().device_group
+```
+
+### PR #74447 - [Perf][Model] Reuse vision RoPE tables and rotate Q/K in place for PaddleOCR-VL
+
+- 链接: https://github.com/vllm-project/vllm/pull/74447
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/model_executor/test_paddleocr_vl_mrope.py`, `vllm/model_executor/models/paddleocr_vl.py`；关联提交 `3ab0e95d0e9c`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+78/-14，可读补丁 182 行。
+
+- `vllm/model_executor/models/paddleocr_vl.py` modified +45/-14 (59 lines); hunks: -38,6 +38,7; -76,6 +77,7; symbols: __init__, split_qkv, forward
+- `tests/model_executor/test_paddleocr_vl_mrope.py` modified +33/-0 (33 lines); hunks: -4,16 +4,19; -210,3 +213,33 @@ def test_get_mrope_input_positions_image_at_start():; symbols: test_get_mrope_input_positions_image_at_start, test_paddleocr_vision_rope
+
+```diff
+diff -- vllm/model_executor/models/paddleocr_vl.py
+@@ -38,6 +38,7 @@
++from vllm import _custom_ops as ops
+@@ -76,6 +77,7 @@
++from vllm.platforms import current_platform
+@@ -566,17 +568,7 @@ def __init__(
+-        seq_len, bs, _ = qkv.shape
+-        q, k, v = qkv.chunk(3, dim=2)
+diff -- tests/model_executor/test_paddleocr_vl_mrope.py
+@@ -4,16 +4,19 @@
++from transformers import SiglipVisionConfig
++    SiglipEncoder,
++from vllm.platforms import current_platform
+@@ -210,3 +213,33 @@ def test_get_mrope_input_positions_image_at_start():
++@torch.no_grad()
++def test_paddleocr_vision_rope(default_vllm_config, dist_init):
+```
+
+### PR #74223 - [MM][Perf] Enable encoder CUDA Graphs for PaddleOCR-VL
+
+- 链接: https://github.com/vllm-project/vllm/pull/74223
+- 状态/时间: merged / 2026-12-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/model_executor/test_paddleocr_vl_mrope.py`, `vllm/model_executor/models/paddleocr_vl.py`；关联提交 `e39b6b518780`
+- 自动提取（不是人工审计）: GitHub files API，6 个文件，+684/-189，可读补丁 1052 行。
+
+- `vllm/model_executor/models/paddleocr_vl.py` modified +350/-183 (533 lines); hunks: -15,9 +15,9; -33,9 +33,6; symbols: smart_resize, forward, forward_packed, PaddleOCRImagePixelInputs
+- `tests/model_executor/test_paddleocr_vl_mrope.py` modified +15/-6 (21 lines); hunks: -8,7 +8,7; -221,7 +221,8 @@ def test_paddleocr_vision_rope(default_vllm_config, dist_init):; symbols: test_paddleocr_vision_rope, run_encoder
+
+```diff
+diff -- vllm/model_executor/models/paddleocr_vl.py
+@@ -15,9 +15,9 @@
+-from collections.abc import Iterable, Iterator, Mapping, Sequence
++from collections.abc import Hashable, Iterable, Iterator, Mapping, Sequence
+-from typing import Annotated, Literal
++from typing import Annotated, Any, Literal
+@@ -33,9 +33,6 @@
+-from transformers.modeling_outputs import (
+diff -- tests/model_executor/test_paddleocr_vl_mrope.py
+@@ -8,7 +8,7 @@
+-    SiglipEncoder,
++    SiglipVisionTransformer,
+@@ -221,7 +221,8 @@ def test_paddleocr_vision_rope(default_vllm_config, dist_init):
+-        encoder = SiglipEncoder(config)
++        vision = SiglipVisionTransformer(config)
++        encoder = vision.encoder
+```
+
+### PR #77158 - [MM][Perf] Capture exact encoder token budgets for PaddleOCR-VL
+
+- 链接: https://github.com/vllm-project/vllm/pull/77158
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/paddleocr_vl.py`；关联提交 `b279cf7c8569`
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+2/-2，可读补丁 11 行。
+
+- `vllm/model_executor/models/paddleocr_vl.py` modified +2/-2 (4 lines); hunks: -1275,8 +1275,8 @@ def prepare_encoder_cudagraph_capture_inputs(; symbols: prepare_encoder_cudagraph_capture_inputs
+
+```diff
+diff -- vllm/model_executor/models/paddleocr_vl.py
+@@ -1275,8 +1275,8 @@ def prepare_encoder_cudagraph_capture_inputs(
+-        per_item_output = (token_budget + max_batch_size - 1) // max_batch_size
+-        grid_config = [(1, m, per_item_output * m) for _ in range(max_batch_size)]
++        # Capture the exact token budget; cu_seqlens is padded separately.
++        grid_config = [(1, m, token_budget * m)]
+```
 
 ## 补漏结论
 

@@ -4,16 +4,16 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/src/snippets/autoregressive/ling-25-1t-deployment.jsx` | [#32123](https://github.com/sgl-project/sglang/pull/32123) |
-| `python/sglang/srt/models/bailing_moe_linear.py` | [#9744](https://github.com/sgl-project/sglang/pull/9744), [#18598](https://github.com/sgl-project/sglang/pull/18598), [#18793](https://github.com/sgl-project/sglang/pull/18793), [#21126](https://github.com/sgl-project/sglang/pull/21126), [#23732](https://github.com/sgl-project/sglang/pull/23732), [#23748](https://github.com/sgl-project/sglang/pull/23748), [#23837](https://github.com/sgl-project/sglang/pull/23837), [#23906](https://github.com/sgl-project/sglang/pull/23906), [#26474](https://github.com/sgl-project/sglang/pull/26474), [#26623](https://github.com/sgl-project/sglang/pull/26623), [#27116](https://github.com/sgl-project/sglang/pull/27116), [#27120](https://github.com/sgl-project/sglang/pull/27120), ... (68 total) |
+| `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` | [#32123](https://github.com/sgl-project/sglang/pull/32123), [#41215](https://github.com/sgl-project/sglang/pull/41215), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58989](https://github.com/sgl-project/sglang/pull/58989), [#61279](https://github.com/sgl-project/sglang/pull/61279) |
+| `docs/src/snippets/configs/inclusionAI/ling-25-1t.jsx` | [#58989](https://github.com/sgl-project/sglang/pull/58989), [#61279](https://github.com/sgl-project/sglang/pull/61279) |
+| `python/sglang/srt/models/bailing_moe_linear.py` | [#9744](https://github.com/sgl-project/sglang/pull/9744), [#18598](https://github.com/sgl-project/sglang/pull/18598), [#18793](https://github.com/sgl-project/sglang/pull/18793), [#21126](https://github.com/sgl-project/sglang/pull/21126), [#23732](https://github.com/sgl-project/sglang/pull/23732), [#23748](https://github.com/sgl-project/sglang/pull/23748), [#23837](https://github.com/sgl-project/sglang/pull/23837), [#23906](https://github.com/sgl-project/sglang/pull/23906), [#26474](https://github.com/sgl-project/sglang/pull/26474), [#26623](https://github.com/sgl-project/sglang/pull/26623), [#27116](https://github.com/sgl-project/sglang/pull/27116), [#27120](https://github.com/sgl-project/sglang/pull/27120), ... (69 total) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 71
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 75
 - Extra PRs preserved from existing docs: 30
-- Total PRs in this document: 101
+- Total PRs in this document: 105
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -122,6 +122,10 @@
 | 2026-12-02 | [#54271](https://github.com/sgl-project/sglang/pull/54271) | merged | [Doc] cookbook: Browse models by modality and use case from page tags | `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` |
 | 2026-12-07 | [#55842](https://github.com/sgl-project/sglang/pull/55842) | merged | [Refactor] layers: Move shared helpers out of model modules to their owners | `python/sglang/srt/models/bailing_moe_linear.py` |
 | 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` |
+| 2026-12-17 | [#58989](https://github.com/sgl-project/sglang/pull/58989) | merged | [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy | `docs/src/snippets/configs/inclusionAI/ling-25-1t.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` |
+| 2026-12-20 | [#59086](https://github.com/sgl-project/sglang/pull/59086) | merged | [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup | `python/sglang/srt/models/bailing_moe_linear.py` |
+| 2026-12-24 | [#61279](https://github.com/sgl-project/sglang/pull/61279) | merged | [Doc] docs: Migrate python -m sglang.launch_server examples to sglang serve | `docs/src/snippets/configs/inclusionAI/ling-25-1t.jsx`, `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` |
 
 ## Per-PR Diff Audit Cards
 
@@ -3233,6 +3237,94 @@ diff -- python/sglang/srt/models/bailing_moe_linear.py
 Weight-name mapping and automatic loading were imported from the models package by loaders and model implementations. Their common home is now model_loader.auto_loader; the changed checkpoint classes import the shared implementation there. Check importability and a load with remapped names. This refactor alone establishes no change in serving speed.
 
 `from sglang.srt.model_loader.auto_loader import WeightsMapper` · [Changed source: `python/sglang/srt/layers/quantization/base_config.py`](https://github.com/sgl-project/sglang/blob/ff9b508f36b3d6ab5a26ec63e902e2a2389325a5/python/sglang/srt/layers/quantization/base_config.py) · [Full patch, 1,231 lines, 42 files, +290/−286](https://github.com/sgl-project/sglang/pull/56084/files)
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- Link: https://github.com/sgl-project/sglang/pull/57938
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx`; associated commits `3babbdb3af84`
+- Generated inventory (not a manual audit): GitHub files API, 198 files, +956/-577, 3352 patch lines available.
+
+- `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` modified +3/-0 (3 lines); hunks: -3,8 +3,11 @@ title: Ling-2.5-1T
+
+```diff
+diff -- docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx
+@@ -3,8 +3,11 @@ title: Ling-2.5-1T
++capabilities: [moe, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=moe">MoE</a><a href="/cookbook/browse/by-m
+```
+
+### PR #58989 - [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy
+
+- Link: https://github.com/sgl-project/sglang/pull/58989
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx`, `docs/src/snippets/configs/inclusionAI/ling-25-1t.jsx`; associated commits `6db9b2958649`
+- Generated inventory (not a manual audit): GitHub files API, 268 files, +17824/-17086, 38126 patch lines available.
+
+- `docs/src/snippets/configs/inclusionAI/ling-25-1t.jsx` added +245/-0 (245 lines); hunks: -0,0 +1,245
+- `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` modified +3/-2 (5 lines); hunks: -43,9 +43,10 @@ Ling-2.5-1T is also supported via the **nightly PyPI builds**...
+
+```diff
+diff -- docs/src/snippets/configs/inclusionAI/ling-25-1t.jsx
+@@ -0,0 +1,245 @@
++// Migrated from legacy ling-25-1t-deployment.jsx to unified <Deployment /> config.
++export const config = (() => {
++  // Config options
++  const options = {
++    hardware: {
++      name: 'hardware',
+diff -- docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx
+@@ -43,9 +43,10 @@ Ling-2.5-1T is also supported via the **nightly PyPI builds**. See the [SGLang I
+-import { Ling251TDeployment } from '/src/snippets/autoregressive/ling-25-1t-deployment.jsx'
++import { Deployment } from "/src/snippets/_deployment.jsx";
++import { config } from "/src/snippets/configs/inclusionAI/ling-25-1t.jsx";
+-<Ling251TDeployment />
++<Deployment config={config} />
+```
+
+### PR #59086 - [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup
+
+- Link: https://github.com/sgl-project/sglang/pull/59086
+- Status/date: merged / 2026-12-20
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/bailing_moe_linear.py`; associated commits `38aa6c343b0e`
+- Generated inventory (not a manual audit): GitHub files API, 331 files, +7634/-15000, 36306 patch lines available.
+
+- `python/sglang/srt/models/bailing_moe_linear.py` modified +6/-76 (82 lines); hunks: -63,6 +63,10; -179,28 +183,7 @@ def __init__(; symbols: __init__
+
+```diff
+diff -- python/sglang/srt/models/bailing_moe_linear.py
+@@ -63,6 +63,10 @@
++from sglang.srt.models.bailing_moe_common import (
++    init_bailing_attention,
++    init_bailing_gate,
++)
+@@ -179,28 +183,7 @@ def __init__(
+-        self.num_expert_group = getattr(config, "n_group", 0)
+```
+
+### PR #61279 - [Doc] docs: Migrate python -m sglang.launch_server examples to sglang serve
+
+- Link: https://github.com/sgl-project/sglang/pull/61279
+- Status/date: merged / 2026-12-24
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx`, `docs/src/snippets/configs/inclusionAI/ling-25-1t.jsx`; associated commits `eb4ccf97aea6`
+- Generated inventory (not a manual audit): GitHub files API, 208 files, +686/-690, 6072 patch lines available.
+
+- `docs/src/snippets/configs/inclusionAI/ling-25-1t.jsx` modified +1/-1 (2 lines); hunks: -66,7 +66,7 @@ export const config = (() => {
+- `docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx` modified +2/-2 (4 lines); hunks: -67,7 +67,7 @@ export PORT=30000; -83,7 +83,7 @@ python3 -m sglang.launch_server \
+
+```diff
+diff -- docs/src/snippets/configs/inclusionAI/ling-25-1t.jsx
+@@ -66,7 +66,7 @@ export const config = (() => {
+-      let cmd = `${envPrefix}python3 -m sglang.launch_server \\\n`;
++      let cmd = `${envPrefix}sglang serve \\\n`;
+diff -- docs/cookbook/autoregressive/InclusionAI/Ling-2.5-1T.mdx
+@@ -67,7 +67,7 @@ export PORT=30000
+-python3 -m sglang.launch_server \
++sglang serve \
+@@ -83,7 +83,7 @@ python3 -m sglang.launch_server \
+-python3 -m sglang.launch_server \
++sglang serve \
+```
 
 ## Gap-Closure Notes
 

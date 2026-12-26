@@ -118,7 +118,7 @@ MODEL_TITLES = {
     "glm-vlm-ocr": "GLM VLM/OCR",
     "glm45": "GLM-4.5",
     "glm46-glm47": "GLM-4.6/4.7",
-    "glm5-glm51": "GLM-5 Series (5/5.1/5.2/5.3-Flash)",
+    "glm5-glm51": "GLM-5 Series",
     "gpt-oss": "GPT-OSS",
     "hunyuan3-preview": "Hunyuan3 Preview",
     "hunyuan4": "Hunyuan V4 (Hy4)",
@@ -748,7 +748,7 @@ MODEL_FILTERS: dict[str, dict[str, dict[str, list[str]]]] = {
             "include": ["*deepseek_v41*", "*deepseek-v4.1*", "*dsv41*", "*deepseek_v4*", "*deepseek-v4*", "*deepseek-v4-1*", "*test_mhc_v41_gfx950.py"],
             "exclude": [],
         },
-        "glm5-glm51": {"include": ["*glm5*", "*glm-5*", "*glm53*", "*glm_moe_dsa*"], "exclude": []},
+        "glm5-glm51": {"include": ["*glm5*", "*glm-5*", "*glm53*", "*glm_moe_dsa*", "*glm_loop*"], "exclude": []},
         "gpt-oss": {"include": ["*gpt_oss*", "*gpt-oss*"], "exclude": []},
         "inkling": {"include": ["*inkling*"], "exclude": []},
         "kimi": {"include": ["*kimi*", "*moonvit*"], "exclude": []},
@@ -809,7 +809,7 @@ SUBJECT_HINTS = {
     "glm-vlm-ocr": ["glm-ocr", "glm ocr", "glm4v", "glm-vlm", "glm vlm", "glm-4.1v", "glm-4.5v", "glm-4.6v"],
     "glm45": ["glm-4.5", "glm 4.5", "glm45", "glm4-moe"],
     "glm46-glm47": ["glm-4.6", "glm 4.6", "glm-4.7", "glm 4.7", "glm46", "glm47"],
-    "glm5-glm51": ["glm-5", "glm 5", "glm5", "glm-5.1", "glm 5.1", "glm51", "glm53", "glmmoedsa", "glm-moe-dsa"],
+    "glm5-glm51": ["glm-5", "glm 5", "glm5", "glm-5.1", "glm 5.1", "glm51", "glm53", "glm54", "glm_loop", "glmmoedsa", "glm-moe-dsa"],
     "gpt-oss": ["gpt-oss", "gpt oss", "gpt_oss", "gptoss"],
     "hunyuan3-preview": ["hunyuan3", "hy3", "hunyuan 3"],
     "hunyuan4": ["hunyuan4", "hunyuan-v4", "hunyuan v4", "hy4", "hy-v4", "hunyuan 4"],
@@ -853,7 +853,8 @@ PATH_IDENTITY_HINTS = {
     ("tokenspeed", "deepseek-v41"): ["deepseek_v41", "deepseek-v4.1", "deepseek-v4-1", "dsv41", "test_mhc_v41_gfx950.py"],
     ("tokenspeed", "deepseek-v4"): ["dsv4_"],
     ("tensorrt_llm", "deepseek-v4"): ["dsv4_", "policy_dsv4.py", "dsv4constants.h", "fmhadsv4epiloguefusiontest.cpp"],
-    ("sglang", "qwen35"): ["/srt/models/qwen3_5.py"],
+    ("sglang", "qwen35"): ["/srt/models/qwen3_5.py", "/srt/models/qwen3_5_mtp.py"],
+    ("tokenspeed", "glm5-glm51"): ["glm_loop"],
     ("sglang", "qwen3-coder"): ["qwen3coder", "qwen3-coder", "/qwen_coder.rs"],
     ("sglang", "llama33-70b"): ["llama-3.3-70b"],
     ("sglang", "ling25"): ["bailing_moe_linear.py", "bailing_linear_attn.py", "ling-2.5", "ling-25"],
@@ -1661,16 +1662,6 @@ def file_category(path: str) -> str:
     return "other"
 
 
-def group_files(files: list[dict[str, Any]], limit: int = 6) -> dict[str, list[str]]:
-    grouped: dict[str, list[str]] = defaultdict(list)
-    for file in files:
-        path = file.get("filename", "")
-        grouped[file_category(path)].append(
-            f"`{path}` {file_status(file)} +{file.get('additions', 0)}/-{file.get('deletions', 0)}"
-        )
-    return {key: values[:limit] for key, values in grouped.items()}
-
-
 def symbols_from_patch(file: dict[str, Any], limit: int = 5) -> list[str]:
     symbols: list[str] = []
     for line in patch_lines(file):
@@ -1774,138 +1765,47 @@ def source_text_en(bundle: PRBundle) -> str:
     return "; ".join(parts) or "Preserved from existing docs; not directly traced from current implementation files"
 
 
-def implementation_zh(bundle: PRBundle) -> str:
-    files = top_files(bundle, 5)
-    if not files:
-        return "GitHub 没有返回文件级 patch；本卡仅保留 PR 元数据，后续审计应重新打开 PR 页面确认最终 diff。"
-    pieces: list[str] = []
-    for file in files[:4]:
-        symbols = symbols_from_patch(file)
-        symbol_text = f"，涉及 `{', '.join(symbols[:3])}`" if symbols else ""
-        pieces.append(f"{digest_file(file)}{symbol_text}")
-    return "；".join(pieces) + "。"
-
-
-def validation_zh(bundle: PRBundle) -> str:
-    files = top_files(bundle)
-    tests = [f.get("filename", "") for f in files if file_category(f.get("filename", "")) == "tests"]
-    docs = [f.get("filename", "") for f in files if file_category(f.get("filename", "")) == "docs"]
-    runtime = [f.get("filename", "") for f in files if file_category(f.get("filename", "")) == "runtime"]
-    if tests:
-        names = ", ".join(f"`{p}`" for p in tests[:4])
-        return f"选中的变更文件包含测试 {names}；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。"
-    if runtime:
-        names = ", ".join(f"`{p}`" for p in runtime[:3])
-        return f"runtime 路径改动集中在 {names}；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。"
-    if docs:
-        names = ", ".join(f"`{p}`" for p in docs[:3])
-        return f"该 PR 主要落在文档/示例 {names}；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。"
-    return "未看到显式测试文件；下一次修改同一区域时需要补足模型加载、短文本生成和 parser/多模态输入的回归验证。"
-
-
-def implementation_en(bundle: PRBundle) -> str:
-    files = top_files(bundle, 5)
-    if not files:
-        return "GitHub returned no file-level patch; this card keeps the PR metadata and should be re-opened manually before code changes depend on it."
-    pieces: list[str] = []
-    for file in files[:4]:
-        symbols = symbols_from_patch(file)
-        symbol_text = f", touching `{', '.join(symbols[:3])}`" if symbols else ""
-        pieces.append(f"{digest_file(file)}{symbol_text}")
-    return "; ".join(pieces) + "."
-
-
-def validation_en(bundle: PRBundle) -> str:
-    files = top_files(bundle)
-    tests = [f.get("filename", "") for f in files if file_category(f.get("filename", "")) == "tests"]
-    docs = [f.get("filename", "") for f in files if file_category(f.get("filename", "")) == "docs"]
-    runtime = [f.get("filename", "") for f in files if file_category(f.get("filename", "")) == "runtime"]
-    if tests:
-        names = ", ".join(f"`{p}`" for p in tests[:4])
-        return f"The selected diff files include tests in {names}; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke."
-    if runtime:
-        names = ", ".join(f"`{p}`" for p in runtime[:3])
-        return f"Runtime changes concentrate in {names}; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output."
-    if docs:
-        names = ", ".join(f"`{p}`" for p in docs[:3])
-        return f"The matched documentation or recipe is in {names}; validation should confirm the documented command still maps to current CLI flags and model repo names."
-    return "No explicit test appears among the selected files; future edits should add or run model loading, short generation, and parser/multimodal regression checks."
+def inventory_card(bundle: PRBundle, lang: str) -> str:
+    """Keep the trace and one file list. A patch excerpt cannot tell us intent or test results."""
+    zh = lang == "zh"
+    files = top_files(bundle, 8)
+    origin = "GitHub files API"
+    if (bundle.info or {}).get("file_inventory_origin") == "graphql":
+        origin = "GitHub GraphQL + diff"
+    additions = sum(int(f.get("additions") or 0) for f in bundle.files)
+    deletions = sum(int(f.get("deletions") or 0) for f in bundle.files)
+    changes = f"+{additions}/-{deletions}"
+    lines = total_patch_lines(bundle.files)
+    status = f"{pr_state(bundle)} / {pr_when(bundle)}"
+    header = f"### PR #{bundle.number} - {pr_title(bundle)}"
+    if zh:
+        meta = [
+            f"- 链接: {pr_url(bundle)}",
+            f"- 状态/时间: {status}",
+            f"- 反查来源: {source_text_zh(bundle)}",
+            f"- 自动提取（不是人工审计）: {origin}，{len(bundle.files)} 个文件，{changes}，可读补丁 {lines} 行。",
+        ]
+    else:
+        meta = [
+            f"- Link: {pr_url(bundle)}",
+            f"- Status/date: {status}",
+            f"- Trace source: {source_text_en(bundle)}",
+            f"- Generated inventory (not a manual audit): {origin}, {len(bundle.files)} files, {changes}, {lines} patch lines available.",
+        ]
+    sections = [header, "\n".join(meta)]
+    if files:
+        sections.append("\n".join(f"- {digest_file(file)}" for file in files))
+    if any(patch_lines(file) for file in files):
+        sections.append(f"```diff\n{diff_snippet(files)}\n```")
+    return "\n\n".join(sections)
 
 
 def card_zh(bundle: PRBundle, model_title: str) -> str:
-    inventory_origin = "GitHub GraphQL 文件列表与上游统一 diff" if (bundle.info or {}).get("file_inventory_origin") == "graphql" else "GitHub Pull Request files API"
-    files = top_files(bundle, 8)
-    total_files = len(bundle.files)
-    additions = sum(int(f.get("additions") or 0) for f in bundle.files)
-    deletions = sum(int(f.get("deletions") or 0) for f in bundle.files)
-    patch_count = total_patch_lines(bundle.files)
-    groups = group_files(files)
-    grouped_text = "\n".join(
-        f"  - {key}: " + "; ".join(values)
-        for key, values in groups.items()
-    ) or "  - GitHub 未返回文件级 patch。"
-    digest = "\n".join(f"  - {digest_file(f)}" for f in files[:5]) or "  - GitHub 未返回文件级 patch。"
-    return clean_block(
-        f"""\
-        ### PR #{bundle.number} - {pr_title(bundle)}
-
-        - 链接: {pr_url(bundle)}
-        - 状态/时间: {pr_state(bundle)} / {pr_when(bundle)}
-        - 反查来源: {source_text_zh(bundle)}
-        - 提取的 diff 范围（不是人工审计）: {inventory_origin} 返回 {total_files} 个文件，+{additions}/-{deletions}，可读 patch {patch_count} 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-        - 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-        - 实现变更清单（机器提取）: {implementation_zh(bundle)}
-        - 代码 diff 细节:
-        {digest}
-        - 关键代码摘录:
-
-        ```diff
-        {diff_snippet(files)}
-        ```
-
-        - 提取文件（未人工审阅）:
-        {grouped_text}
-        - 验证与风险: {validation_zh(bundle)}
-        """
-    )
+    return inventory_card(bundle, "zh")
 
 
 def card_en(bundle: PRBundle, model_title: str) -> str:
-    inventory_origin = "GitHub GraphQL file inventory and upstream unified diff" if (bundle.info or {}).get("file_inventory_origin") == "graphql" else "GitHub Pull Request files API"
-    files = top_files(bundle, 8)
-    total_files = len(bundle.files)
-    additions = sum(int(f.get("additions") or 0) for f in bundle.files)
-    deletions = sum(int(f.get("deletions") or 0) for f in bundle.files)
-    patch_count = total_patch_lines(bundle.files)
-    groups = group_files(files)
-    grouped_text = "\n".join(
-        f"  - {key}: " + "; ".join(values)
-        for key, values in groups.items()
-    ) or "  - No patch file list returned by GitHub."
-    digest = "\n".join(f"  - {digest_file(f)}" for f in files[:5]) or "  - No patch file list returned by GitHub."
-    return clean_block(
-        f"""\
-        ### PR #{bundle.number} - {pr_title(bundle)}
-
-        - Link: {pr_url(bundle)}
-        - Status/date: {pr_state(bundle)} / {pr_when(bundle)}
-        - Trace source: {source_text_en(bundle)}
-        - Extracted diff scope (not a manual audit): {inventory_origin} returned {total_files} files, +{additions}/-{deletions}, {patch_count} readable patch lines; API patches may be truncated or absent; inspect the full diff before using this entry as optimization evidence.
-        - Motivation: Manual review pending; the PR title and file inventory below are discovery evidence, not an inferred rationale.
-        - Key implementation inventory (machine-extracted): {implementation_en(bundle)}
-        - Code diff details:
-        {digest}
-        - Key code excerpts:
-
-        ```diff
-        {diff_snippet(files)}
-        ```
-
-        - Extracted files (not manually reviewed):
-        {grouped_text}
-        - Risk and verification: {validation_en(bundle)}
-        """
-    )
+    return inventory_card(bundle, "en")
 
 
 def timeline_zh(

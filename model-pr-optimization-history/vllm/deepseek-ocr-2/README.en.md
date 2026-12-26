@@ -5,14 +5,15 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `recipes/models/deepseek-ai/DeepSeek-OCR-2.yaml` | no retained PR matched this path |
-| `vllm/model_executor/models/deepseek_ocr2.py` | [#64311](https://github.com/vllm-project/vllm/pull/64311) |
+| `tests/models/multimodal/generation_ppl_test/test_deepseek_ocr2.py` | [#72680](https://github.com/vllm-project/vllm/pull/72680) |
+| `vllm/model_executor/models/deepseek_ocr2.py` | [#33165](https://github.com/vllm-project/vllm/pull/33165), [#33909](https://github.com/vllm-project/vllm/pull/33909), [#64311](https://github.com/vllm-project/vllm/pull/64311), [#72680](https://github.com/vllm-project/vllm/pull/72680) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 1
-- Extra PRs preserved from existing docs: 39
-- Total PRs in this document: 40
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 4
+- Extra PRs preserved from existing docs: 37
+- Total PRs in this document: 41
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -60,6 +61,7 @@
 | 2026-06-17 | [#41992](https://github.com/vllm-project/vllm/pull/41992) | merged | [MM][Perf][CG] Support ViT full CUDA graph for Kimi-VL | `vllm/model_executor/models/moonvit.py`, `vllm/model_executor/models/kimi_vl.py`, `tests/models/multimodal/generation/test_vit_cudagraph.py` |
 | 2026-06-22 | [#45993](https://github.com/vllm-project/vllm/pull/45993) | merged | [Model] Remove MiniMaxText01, MiniMaxVL01, MiniMaxForCausalLM | `tests/tool_parsers/test_minimax_tool_parser.py`, `vllm/model_executor/models/minimax_text_01.py`, `vllm/tool_parsers/minimax_tool_parser.py` |
 | 2026-11-26 | [#64311](https://github.com/vllm-project/vllm/pull/64311) | merged | [MM][CG] support ViT encoder cudagraph for DeepSeek-OCR2 | `vllm/model_executor/models/deepseek_ocr2.py` |
+| 2026-12-19 | [#72680](https://github.com/vllm-project/vllm/pull/72680) | merged | [MM] Support mm_device_do_normalize for DeepSeek-OCR-2 | `tests/models/multimodal/generation_ppl_test/test_deepseek_ocr2.py`, `vllm/model_executor/models/deepseek_ocr2.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1650,6 +1652,35 @@ diff -- vllm/model_executor/models/deepseek_ocr2.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/model_executor/models/deepseek_ocr2.py` modified +193/-2
 - Risk and verification: Runtime changes concentrate in `vllm/model_executor/models/deepseek_ocr2.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #72680 - [MM] Support mm_device_do_normalize for DeepSeek-OCR-2
+
+- Link: https://github.com/vllm-project/vllm/pull/72680
+- Status/date: merged / 2026-12-19
+- Trace source: `git log --name-only -- <model-files>` found it through `tests/models/multimodal/generation_ppl_test/test_deepseek_ocr2.py`, `vllm/model_executor/models/deepseek_ocr2.py`; associated commits `f2c429d88c59`
+- Generated inventory (not a manual audit): GitHub files API, 5 files, +104/-4, 206 patch lines available.
+
+- `tests/models/multimodal/generation_ppl_test/test_deepseek_ocr2.py` added +60/-0 (60 lines); hunks: -0,0 +1,60; symbols: test_ppl, test_ppl_cg
+- `vllm/model_executor/models/deepseek_ocr2.py` modified +31/-2 (33 lines); hunks: -14,6 +14,10; -241,6 +245,8 @@ def get_replacement_deepseek_vl2(item_idx: int):; symbols: get_replacement_deepseek_vl2, DeepseekOCR2ForCausalLM, __init__, _parse_and_validate_image_input
+
+```diff
+diff -- tests/models/multimodal/generation_ppl_test/test_deepseek_ocr2.py
+@@ -0,0 +1,60 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++import pytest
++from tests.models.utils import GenerateModelInfo
++from .ppl_utils import vqa_ppl_test
++# DeepSeek-OCR-2 uses a plain prompt template (no chat_template in
+diff -- vllm/model_executor/models/deepseek_ocr2.py
+@@ -14,6 +14,10 @@
++from vllm.model_executor.layers.fusion.mm_input_norm import (
++    FusedMMInputNorm,
++    IdentityInputNorm,
++)
+@@ -241,6 +245,8 @@ def get_replacement_deepseek_vl2(item_idx: int):
++    supports_mm_device_do_normalize = True
+```
 
 ## Gap-Closure Notes
 

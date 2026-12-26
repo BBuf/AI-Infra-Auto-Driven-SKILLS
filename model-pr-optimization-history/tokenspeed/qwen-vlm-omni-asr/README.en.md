@@ -4,22 +4,15 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `python/tokenspeed/runtime/configs/qwen3_asr_config.py` | [#654](https://github.com/lightseekorg/tokenspeed/pull/654) |
 | `python/tokenspeed/runtime/configs/qwen3_vision_config.py` | no retained PR matched this path |
-| `python/tokenspeed/runtime/models/qwen3_asr.py` | [#654](https://github.com/lightseekorg/tokenspeed/pull/654) |
-| `python/tokenspeed/runtime/models/qwen3_audio.py` | [#654](https://github.com/lightseekorg/tokenspeed/pull/654) |
-| `python/tokenspeed/runtime/models/qwen3_omni.py` | [#654](https://github.com/lightseekorg/tokenspeed/pull/654), [#2233](https://github.com/lightseekorg/tokenspeed/pull/2233), [#3175](https://github.com/lightseekorg/tokenspeed/pull/3175) |
-| `python/tokenspeed/runtime/models/qwen3_vision.py` | no retained PR matched this path |
-| `test/runtime/models/test_qwen3_audio.py` | [#654](https://github.com/lightseekorg/tokenspeed/pull/654) |
-| `test/runtime/models/test_qwen3_omni.py` | [#654](https://github.com/lightseekorg/tokenspeed/pull/654), [#2233](https://github.com/lightseekorg/tokenspeed/pull/2233) |
-| `test/runtime/models/test_qwen3_omni_loader.py` | [#3175](https://github.com/lightseekorg/tokenspeed/pull/3175) |
+| `python/tokenspeed/runtime/models/qwen3_vision.py` | [#4701](https://github.com/lightseekorg/tokenspeed/pull/4701) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c) on 2026-12-12
-- Git-traced PRs: 3
-- Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 3
+- Git timeline checked through [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc) on 2026-12-26
+- Git-traced PRs: 1
+- Extra PRs preserved from existing docs: 3
+- Total PRs in this document: 4
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -30,6 +23,7 @@
 | 2026-07-12 | [#654](https://github.com/lightseekorg/tokenspeed/pull/654) | merged | feat(multimodal): support ASR and Omni thinker | `python/tokenspeed/runtime/models/qwen3_audio.py`, `python/tokenspeed/runtime/models/qwen3_omni.py`, `test/runtime/models/test_qwen3_omni.py` |
 | 2026-10-12 | [#2233](https://github.com/lightseekorg/tokenspeed/pull/2233) | merged | fix(qwen3_omni, qwen3_5): start Qwen3-Omni and add deepstack to the residual | `test/runtime/models/test_qwen3_omni.py`, `python/tokenspeed/runtime/models/qwen3_omni.py` |
 | 2026-11-08 | [#3175](https://github.com/lightseekorg/tokenspeed/pull/3175) | merged | refactor(models): load Qwen3-Omni through the shared causal-LM loader | `test/runtime/models/test_qwen3_omni_loader.py`, `python/tokenspeed/runtime/models/qwen3_omni.py` |
+| 2026-12-15 | [#4701](https://github.com/lightseekorg/tokenspeed/pull/4701) | merged | refactor(models): share the Qwen3-VL vision encoder glue between Qwen3.5 and Qwen3-Omni | `python/tokenspeed/runtime/models/qwen3_vision.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -148,6 +142,26 @@ diff -- python/tokenspeed/runtime/models/qwen3_omni.py
   - tests: `test/runtime/models/test_qwen3_omni_loader.py` added +188/-0
   - runtime: `python/tokenspeed/runtime/models/qwen3_omni.py` modified +15/-107
 - Risk and verification: The selected diff files include tests in `test/runtime/models/test_qwen3_omni_loader.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #4701 - refactor(models): share the Qwen3-VL vision encoder glue between Qwen3.5 and Qwen3-Omni
+
+- Link: https://github.com/lightseekorg/tokenspeed/pull/4701
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `python/tokenspeed/runtime/models/qwen3_vision.py`; associated commits `ec79688ef57c`
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +135/-214, 453 patch lines available.
+
+- `python/tokenspeed/runtime/models/qwen3_vision.py` modified +85/-1 (86 lines); hunks: -18,7 +18,7; -45,8 +45,13; symbols: forward_blocks, pre_encode, post_encode, encode
+
+```diff
+diff -- python/tokenspeed/runtime/models/qwen3_vision.py
+@@ -18,7 +18,7 @@
+-"""Qwen3 visual tower base reused by the Qwen3.5 target models."""
++"""Qwen3 visual tower and its encode path, shared by Qwen3.5 and Qwen3-Omni."""
+@@ -45,8 +45,13 @@
++from tokenspeed.runtime.multimodal.encoder_cudagraph import (
++    EncoderForwardStepRunner,
++    VisionEncoderCudaGraphAdapter,
+```
 
 ## Gap-Closure Notes
 

@@ -17,93 +17,94 @@ head = mapping.lm_head if dp_lm_head_tp else mapping.attn
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/recipes/muse-spark-open.md` | [#4278](https://github.com/lightseekorg/tokenspeed/pull/4278), [#4298](https://github.com/lightseekorg/tokenspeed/pull/4298) |
+| `docs/recipes/muse-spark-open.md` | [#4278](https://github.com/lightseekorg/tokenspeed/pull/4278), [#4298](https://github.com/lightseekorg/tokenspeed/pull/4298), [#4794](https://github.com/lightseekorg/tokenspeed/pull/4794), [#4807](https://github.com/lightseekorg/tokenspeed/pull/4807), [#4825](https://github.com/lightseekorg/tokenspeed/pull/4825), [#4829](https://github.com/lightseekorg/tokenspeed/pull/4829), [#4846](https://github.com/lightseekorg/tokenspeed/pull/4846), [#4871](https://github.com/lightseekorg/tokenspeed/pull/4871) |
 | `python/tokenspeed/runtime/configs/muse_spark_config.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `python/tokenspeed/runtime/models/muse_spark.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2487](https://github.com/lightseekorg/tokenspeed/pull/2487), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2567](https://github.com/lightseekorg/tokenspeed/pull/2567), [#2570](https://github.com/lightseekorg/tokenspeed/pull/2570), [#2572](https://github.com/lightseekorg/tokenspeed/pull/2572), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2634](https://github.com/lightseekorg/tokenspeed/pull/2634), [#2635](https://github.com/lightseekorg/tokenspeed/pull/2635), [#2637](https://github.com/lightseekorg/tokenspeed/pull/2637), ... (54 total) |
+| `python/tokenspeed/runtime/models/muse_spark.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2487](https://github.com/lightseekorg/tokenspeed/pull/2487), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2567](https://github.com/lightseekorg/tokenspeed/pull/2567), [#2570](https://github.com/lightseekorg/tokenspeed/pull/2570), [#2572](https://github.com/lightseekorg/tokenspeed/pull/2572), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2634](https://github.com/lightseekorg/tokenspeed/pull/2634), [#2635](https://github.com/lightseekorg/tokenspeed/pull/2635), [#2637](https://github.com/lightseekorg/tokenspeed/pull/2637), ... (61 total) |
 | `python/tokenspeed/runtime/models/muse_spark_audio.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388) |
 | `python/tokenspeed/runtime/models/muse_spark_dflash2_monokernel.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
-| `python/tokenspeed/runtime/models/muse_spark_monokernel.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3712](https://github.com/lightseekorg/tokenspeed/pull/3712) |
+| `python/tokenspeed/runtime/models/muse_spark_monokernel.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3712](https://github.com/lightseekorg/tokenspeed/pull/3712), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
 | `python/tokenspeed/runtime/models/muse_spark_vision.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388) |
-| `test/ci/eval/muse-spark-mxfp4-tp4ep4-evalscope-aime26-amd.yaml` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704) |
-| `test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml` | [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2685](https://github.com/lightseekorg/tokenspeed/pull/2685), [#2959](https://github.com/lightseekorg/tokenspeed/pull/2959), [#3209](https://github.com/lightseekorg/tokenspeed/pull/3209), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704) |
-| `test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml` | [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704) |
-| `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704), [#3940](https://github.com/lightseekorg/tokenspeed/pull/3940), [#4264](https://github.com/lightseekorg/tokenspeed/pull/4264), [#4507](https://github.com/lightseekorg/tokenspeed/pull/4507) |
+| `test/ci/eval/muse-spark-mxfp4-tp4ep4-evalscope-aime26-amd.yaml` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704), [#4685](https://github.com/lightseekorg/tokenspeed/pull/4685) |
+| `test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml` | [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2685](https://github.com/lightseekorg/tokenspeed/pull/2685), [#2959](https://github.com/lightseekorg/tokenspeed/pull/2959), [#3209](https://github.com/lightseekorg/tokenspeed/pull/3209), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704), [#4556](https://github.com/lightseekorg/tokenspeed/pull/4556), [#4595](https://github.com/lightseekorg/tokenspeed/pull/4595), [#4685](https://github.com/lightseekorg/tokenspeed/pull/4685) |
+| `test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml` | [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704), [#4556](https://github.com/lightseekorg/tokenspeed/pull/4556), [#4595](https://github.com/lightseekorg/tokenspeed/pull/4595), [#4685](https://github.com/lightseekorg/tokenspeed/pull/4685) |
+| `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3704](https://github.com/lightseekorg/tokenspeed/pull/3704), [#3940](https://github.com/lightseekorg/tokenspeed/pull/3940), [#4264](https://github.com/lightseekorg/tokenspeed/pull/4264), [#4507](https://github.com/lightseekorg/tokenspeed/pull/4507), [#4556](https://github.com/lightseekorg/tokenspeed/pull/4556), [#4687](https://github.com/lightseekorg/tokenspeed/pull/4687) |
 | `test/runtime/distributed/test_muse_owned_projections.py` | [#3651](https://github.com/lightseekorg/tokenspeed/pull/3651), [#3694](https://github.com/lightseekorg/tokenspeed/pull/3694), [#3751](https://github.com/lightseekorg/tokenspeed/pull/3751), [#4334](https://github.com/lightseekorg/tokenspeed/pull/4334), [#4450](https://github.com/lightseekorg/tokenspeed/pull/4450) |
-| `test/runtime/models/test_muse_spark.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2419](https://github.com/lightseekorg/tokenspeed/pull/2419), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2487](https://github.com/lightseekorg/tokenspeed/pull/2487), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2567](https://github.com/lightseekorg/tokenspeed/pull/2567), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2891](https://github.com/lightseekorg/tokenspeed/pull/2891), [#2897](https://github.com/lightseekorg/tokenspeed/pull/2897), [#2900](https://github.com/lightseekorg/tokenspeed/pull/2900), [#2902](https://github.com/lightseekorg/tokenspeed/pull/2902), ... (33 total) |
-| `test/runtime/models/test_muse_spark_attention_dp.py` | [#3404](https://github.com/lightseekorg/tokenspeed/pull/3404), [#4334](https://github.com/lightseekorg/tokenspeed/pull/4334) |
+| `test/runtime/models/test_muse_spark.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2419](https://github.com/lightseekorg/tokenspeed/pull/2419), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2487](https://github.com/lightseekorg/tokenspeed/pull/2487), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2567](https://github.com/lightseekorg/tokenspeed/pull/2567), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2891](https://github.com/lightseekorg/tokenspeed/pull/2891), [#2897](https://github.com/lightseekorg/tokenspeed/pull/2897), [#2900](https://github.com/lightseekorg/tokenspeed/pull/2900), [#2902](https://github.com/lightseekorg/tokenspeed/pull/2902), ... (37 total) |
+| `test/runtime/models/test_muse_spark_attention_dp.py` | [#3404](https://github.com/lightseekorg/tokenspeed/pull/3404), [#4334](https://github.com/lightseekorg/tokenspeed/pull/4334), [#4974](https://github.com/lightseekorg/tokenspeed/pull/4974) |
 | `test/runtime/models/test_muse_spark_audio.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
 | `test/runtime/models/test_muse_spark_checkpoint.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#3085](https://github.com/lightseekorg/tokenspeed/pull/3085) |
-| `test/runtime/models/test_muse_spark_iris.py` | [#3193](https://github.com/lightseekorg/tokenspeed/pull/3193), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3278](https://github.com/lightseekorg/tokenspeed/pull/3278), [#3286](https://github.com/lightseekorg/tokenspeed/pull/3286), [#3338](https://github.com/lightseekorg/tokenspeed/pull/3338), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3644](https://github.com/lightseekorg/tokenspeed/pull/3644), [#3651](https://github.com/lightseekorg/tokenspeed/pull/3651), [#3675](https://github.com/lightseekorg/tokenspeed/pull/3675), [#3683](https://github.com/lightseekorg/tokenspeed/pull/3683), [#3685](https://github.com/lightseekorg/tokenspeed/pull/3685), [#3686](https://github.com/lightseekorg/tokenspeed/pull/3686), ... (16 total) |
+| `test/runtime/models/test_muse_spark_iris.py` | [#3193](https://github.com/lightseekorg/tokenspeed/pull/3193), [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3278](https://github.com/lightseekorg/tokenspeed/pull/3278), [#3286](https://github.com/lightseekorg/tokenspeed/pull/3286), [#3338](https://github.com/lightseekorg/tokenspeed/pull/3338), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3644](https://github.com/lightseekorg/tokenspeed/pull/3644), [#3651](https://github.com/lightseekorg/tokenspeed/pull/3651), [#3675](https://github.com/lightseekorg/tokenspeed/pull/3675), [#3683](https://github.com/lightseekorg/tokenspeed/pull/3683), [#3685](https://github.com/lightseekorg/tokenspeed/pull/3685), [#3686](https://github.com/lightseekorg/tokenspeed/pull/3686), ... (18 total) |
 | `test/runtime/test_muse_spark_dflash2_monokernel_seam.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3362](https://github.com/lightseekorg/tokenspeed/pull/3362) |
 | `test/runtime/test_muse_spark_monokernel_seam.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3712](https://github.com/lightseekorg/tokenspeed/pull/3712) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/README.md` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/README.md` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#4931](https://github.com/lightseekorg/tokenspeed/pull/4931), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/__init__.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attention.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3986](https://github.com/lightseekorg/tokenspeed/pull/3986), [#4539](https://github.com/lightseekorg/tokenspeed/pull/4539) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attn_tail.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attention.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3986](https://github.com/lightseekorg/tokenspeed/pull/3986), [#4539](https://github.com/lightseekorg/tokenspeed/pull/4539), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attn_tail.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/dims.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_attn.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_context.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_head.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_layer.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_mlp.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/layer.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3986](https://github.com/lightseekorg/tokenspeed/pull/3986) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#4539](https://github.com/lightseekorg/tokenspeed/pull/4539) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_pool.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_route.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_tail.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/qkvg.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
-| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/stuck_report.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_attn.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_context.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_head.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#4923](https://github.com/lightseekorg/tokenspeed/pull/4923), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_layer.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#4923](https://github.com/lightseekorg/tokenspeed/pull/4923), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_mlp.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#4923](https://github.com/lightseekorg/tokenspeed/pull/4923) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/layer.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3986](https://github.com/lightseekorg/tokenspeed/pull/3986), [#4923](https://github.com/lightseekorg/tokenspeed/pull/4923), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#4539](https://github.com/lightseekorg/tokenspeed/pull/4539), [#4923](https://github.com/lightseekorg/tokenspeed/pull/4923), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_pool.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_route.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_tail.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/puts.py` | [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/qkvg.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/stuck_report.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
 | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/weights.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `tokenspeed-kernel/benchmarks/amd/gfx950/muse_spark/README.md` | [#3933](https://github.com/lightseekorg/tokenspeed/pull/3933) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/muse_spark/README.md` | [#3933](https://github.com/lightseekorg/tokenspeed/pull/3933), [#4924](https://github.com/lightseekorg/tokenspeed/pull/4924) |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/muse_spark/attention.json` | [#2696](https://github.com/lightseekorg/tokenspeed/pull/2696), [#3933](https://github.com/lightseekorg/tokenspeed/pull/3933) |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/muse_spark/gemm.json` | [#2696](https://github.com/lightseekorg/tokenspeed/pull/2696), [#3933](https://github.com/lightseekorg/tokenspeed/pull/3933) |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/muse_spark/layernorm.json` | [#2696](https://github.com/lightseekorg/tokenspeed/pull/2696), [#3933](https://github.com/lightseekorg/tokenspeed/pull/3933) |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/muse_spark/moe.json` | [#2696](https://github.com/lightseekorg/tokenspeed/pull/2696), [#3933](https://github.com/lightseekorg/tokenspeed/pull/3933) |
-| `tokenspeed-kernel/benchmarks/amd/gfx950/muse_spark/monokernel/README.md` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/muse_spark/monokernel/README.md` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#4924](https://github.com/lightseekorg/tokenspeed/pull/4924) |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/muse_spark/monokernel/draft_head_bench.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/muse_spark/monokernel/draft_layer_bench.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `tokenspeed-kernel/benchmarks/amd/gfx950/muse_spark/monokernel/layer_bench.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280) |
+| `tokenspeed-kernel/benchmarks/amd/gfx950/muse_spark/monokernel/layer_bench.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
 | `tokenspeed-kernel/benchmarks/amd/gfx950/muse_spark/residual.json` | [#2696](https://github.com/lightseekorg/tokenspeed/pull/2696), [#3933](https://github.com/lightseekorg/tokenspeed/pull/3933) |
 | `tokenspeed-kernel/python/tokenspeed_kernel/benchmark/muse_spark_monokernel.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `tokenspeed-kernel/python/tokenspeed_kernel/benchmark/muse_spark_monokernel_gluon.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366) |
-| `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/__init__.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2564](https://github.com/lightseekorg/tokenspeed/pull/2564), [#2565](https://github.com/lightseekorg/tokenspeed/pull/2565), [#2566](https://github.com/lightseekorg/tokenspeed/pull/2566), [#2570](https://github.com/lightseekorg/tokenspeed/pull/2570), [#2571](https://github.com/lightseekorg/tokenspeed/pull/2571), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2637](https://github.com/lightseekorg/tokenspeed/pull/2637), [#2732](https://github.com/lightseekorg/tokenspeed/pull/2732), ... (29 total) |
-| `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/all_gather.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2732](https://github.com/lightseekorg/tokenspeed/pull/2732), [#3120](https://github.com/lightseekorg/tokenspeed/pull/3120), [#3268](https://github.com/lightseekorg/tokenspeed/pull/3268) |
-| `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/all_to_all.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2732](https://github.com/lightseekorg/tokenspeed/pull/2732), [#3268](https://github.com/lightseekorg/tokenspeed/pull/3268), [#3685](https://github.com/lightseekorg/tokenspeed/pull/3685), [#3693](https://github.com/lightseekorg/tokenspeed/pull/3693), [#4122](https://github.com/lightseekorg/tokenspeed/pull/4122) |
-| `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/attntail.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2566](https://github.com/lightseekorg/tokenspeed/pull/2566), [#2569](https://github.com/lightseekorg/tokenspeed/pull/2569), [#2732](https://github.com/lightseekorg/tokenspeed/pull/2732), [#3120](https://github.com/lightseekorg/tokenspeed/pull/3120), [#3268](https://github.com/lightseekorg/tokenspeed/pull/3268), [#3675](https://github.com/lightseekorg/tokenspeed/pull/3675), [#3772](https://github.com/lightseekorg/tokenspeed/pull/3772), [#3800](https://github.com/lightseekorg/tokenspeed/pull/3800) |
+| `tokenspeed-kernel/python/tokenspeed_kernel/benchmark/muse_spark_monokernel_gluon.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/__init__.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2561](https://github.com/lightseekorg/tokenspeed/pull/2561), [#2562](https://github.com/lightseekorg/tokenspeed/pull/2562), [#2564](https://github.com/lightseekorg/tokenspeed/pull/2564), [#2565](https://github.com/lightseekorg/tokenspeed/pull/2565), [#2566](https://github.com/lightseekorg/tokenspeed/pull/2566), [#2570](https://github.com/lightseekorg/tokenspeed/pull/2570), [#2571](https://github.com/lightseekorg/tokenspeed/pull/2571), [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2637](https://github.com/lightseekorg/tokenspeed/pull/2637), [#2732](https://github.com/lightseekorg/tokenspeed/pull/2732), ... (31 total) |
+| `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/all_gather.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2732](https://github.com/lightseekorg/tokenspeed/pull/2732), [#3120](https://github.com/lightseekorg/tokenspeed/pull/3120), [#3268](https://github.com/lightseekorg/tokenspeed/pull/3268), [#4597](https://github.com/lightseekorg/tokenspeed/pull/4597), [#4735](https://github.com/lightseekorg/tokenspeed/pull/4735) |
+| `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/all_to_all.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2732](https://github.com/lightseekorg/tokenspeed/pull/2732), [#3268](https://github.com/lightseekorg/tokenspeed/pull/3268), [#3685](https://github.com/lightseekorg/tokenspeed/pull/3685), [#3693](https://github.com/lightseekorg/tokenspeed/pull/3693), [#4122](https://github.com/lightseekorg/tokenspeed/pull/4122), [#4597](https://github.com/lightseekorg/tokenspeed/pull/4597) |
+| `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/attntail.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2566](https://github.com/lightseekorg/tokenspeed/pull/2566), [#2569](https://github.com/lightseekorg/tokenspeed/pull/2569), [#2732](https://github.com/lightseekorg/tokenspeed/pull/2732), [#3120](https://github.com/lightseekorg/tokenspeed/pull/3120), [#3268](https://github.com/lightseekorg/tokenspeed/pull/3268), [#3675](https://github.com/lightseekorg/tokenspeed/pull/3675), [#3772](https://github.com/lightseekorg/tokenspeed/pull/3772), [#3800](https://github.com/lightseekorg/tokenspeed/pull/3800), [#4736](https://github.com/lightseekorg/tokenspeed/pull/4736) |
 | `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/column_split.py` | [#2902](https://github.com/lightseekorg/tokenspeed/pull/2902), [#3268](https://github.com/lightseekorg/tokenspeed/pull/3268) |
 | `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/moetail.py` | [#2633](https://github.com/lightseekorg/tokenspeed/pull/2633), [#2637](https://github.com/lightseekorg/tokenspeed/pull/2637), [#3120](https://github.com/lightseekorg/tokenspeed/pull/3120) |
-| `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/routed_moe.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2564](https://github.com/lightseekorg/tokenspeed/pull/2564), [#2732](https://github.com/lightseekorg/tokenspeed/pull/2732), [#2901](https://github.com/lightseekorg/tokenspeed/pull/2901), [#2903](https://github.com/lightseekorg/tokenspeed/pull/2903), [#2957](https://github.com/lightseekorg/tokenspeed/pull/2957), [#3268](https://github.com/lightseekorg/tokenspeed/pull/3268), [#3685](https://github.com/lightseekorg/tokenspeed/pull/3685) |
+| `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/routed_moe.py` | [#2388](https://github.com/lightseekorg/tokenspeed/pull/2388), [#2449](https://github.com/lightseekorg/tokenspeed/pull/2449), [#2564](https://github.com/lightseekorg/tokenspeed/pull/2564), [#2732](https://github.com/lightseekorg/tokenspeed/pull/2732), [#2901](https://github.com/lightseekorg/tokenspeed/pull/2901), [#2903](https://github.com/lightseekorg/tokenspeed/pull/2903), [#2957](https://github.com/lightseekorg/tokenspeed/pull/2957), [#3268](https://github.com/lightseekorg/tokenspeed/pull/3268), [#3685](https://github.com/lightseekorg/tokenspeed/pull/3685), [#4816](https://github.com/lightseekorg/tokenspeed/pull/4816) |
 | `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/muse_spark/__init__.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/muse_spark/monokernel/README.md` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
+| `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/muse_spark/monokernel/README.md` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#4924](https://github.com/lightseekorg/tokenspeed/pull/4924) |
 | `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/muse_spark/monokernel/__init__.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3986](https://github.com/lightseekorg/tokenspeed/pull/3986) |
 | `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/muse_spark/monokernel/gluon.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
 | `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/muse_spark_reference.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366), [#3947](https://github.com/lightseekorg/tokenspeed/pull/3947) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/muse_spark_standins.py` | [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_attention_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3908](https://github.com/lightseekorg/tokenspeed/pull/3908) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_attn_tail_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_attn_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_context_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_head_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_layer_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_mlp_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_experts_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/muse_spark_standins.py` | [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_attention_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3908](https://github.com/lightseekorg/tokenspeed/pull/3908), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_attn_tail_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366), [#5051](https://github.com/lightseekorg/tokenspeed/pull/5051), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_comb_ss3.py` | [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_attn_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366), [#5051](https://github.com/lightseekorg/tokenspeed/pull/5051) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_context_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366), [#5051](https://github.com/lightseekorg/tokenspeed/pull/5051) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_head_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366), [#5051](https://github.com/lightseekorg/tokenspeed/pull/5051) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_layer_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366), [#5051](https://github.com/lightseekorg/tokenspeed/pull/5051) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_mlp_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366), [#4923](https://github.com/lightseekorg/tokenspeed/pull/4923), [#5051](https://github.com/lightseekorg/tokenspeed/pull/5051) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_experts_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366), [#4923](https://github.com/lightseekorg/tokenspeed/pull/4923), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_lane_slot.py` | [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
 | `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_launch_metadata.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_layer_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366), [#3459](https://github.com/lightseekorg/tokenspeed/pull/3459), [#3908](https://github.com/lightseekorg/tokenspeed/pull/3908), [#3986](https://github.com/lightseekorg/tokenspeed/pull/3986) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_moe_tail_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366), [#3908](https://github.com/lightseekorg/tokenspeed/pull/3908) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_pool_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_layer_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366), [#3459](https://github.com/lightseekorg/tokenspeed/pull/3459), [#3908](https://github.com/lightseekorg/tokenspeed/pull/3908), [#3986](https://github.com/lightseekorg/tokenspeed/pull/3986), [#4896](https://github.com/lightseekorg/tokenspeed/pull/4896), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_moe_tail_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366), [#3908](https://github.com/lightseekorg/tokenspeed/pull/3908), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_pool_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366), [#5051](https://github.com/lightseekorg/tokenspeed/pull/5051) |
 | `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_qkvg_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3280](https://github.com/lightseekorg/tokenspeed/pull/3280), [#3908](https://github.com/lightseekorg/tokenspeed/pull/3908) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_route_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_slots_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3908](https://github.com/lightseekorg/tokenspeed/pull/3908) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_topk_nan_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_moetail_gfx950.py` | [#3120](https://github.com/lightseekorg/tokenspeed/pull/3120) |
-| `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py` | [#2732](https://github.com/lightseekorg/tokenspeed/pull/2732), [#2743](https://github.com/lightseekorg/tokenspeed/pull/2743), [#2897](https://github.com/lightseekorg/tokenspeed/pull/2897), [#2900](https://github.com/lightseekorg/tokenspeed/pull/2900), [#2901](https://github.com/lightseekorg/tokenspeed/pull/2901), [#2902](https://github.com/lightseekorg/tokenspeed/pull/2902), [#2903](https://github.com/lightseekorg/tokenspeed/pull/2903), [#2930](https://github.com/lightseekorg/tokenspeed/pull/2930), [#2957](https://github.com/lightseekorg/tokenspeed/pull/2957), [#3118](https://github.com/lightseekorg/tokenspeed/pull/3118), [#3120](https://github.com/lightseekorg/tokenspeed/pull/3120), [#3122](https://github.com/lightseekorg/tokenspeed/pull/3122), ... (26 total) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_route_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3366](https://github.com/lightseekorg/tokenspeed/pull/3366), [#5051](https://github.com/lightseekorg/tokenspeed/pull/5051) |
+| `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_slots_gfx950.py` | [#3233](https://github.com/lightseekorg/tokenspeed/pull/3233), [#3908](https://github.com/lightseekorg/tokenspeed/pull/3908), [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) |
+| ... | 4 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c)（2026-12-12）
-- git 追溯 PR 数: 100
+- Git 时间线核对至 [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc)（2026-12-26）
+- git 追溯 PR 数: 129
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 100
+- 当前文档总 PR 数: 129
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -211,6 +212,35 @@ head = mapping.lm_head if dp_lm_head_tp else mapping.attn
 | 2026-12-11 | [#4519](https://github.com/lightseekorg/tokenspeed/pull/4519) | merged | fix: preserve batch invariance in speculative sampling | `test/runtime/models/test_muse_spark_iris.py`, `python/tokenspeed/runtime/layers/paged_attention.py`, `python/tokenspeed/runtime/models/inkling2_mtp.py` |
 | 2026-12-11 | [#4539](https://github.com/lightseekorg/tokenspeed/pull/4539) | merged | refactor(kernel): use gl.amd.cdna4.async_copy directly | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/attention.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attention.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py` |
 | 2026-12-12 | [#4450](https://github.com/lightseekorg/tokenspeed/pull/4450) | merged | feat(model): serve Amazon Ergo MXFP4, BF16, and DSpark | `test/runtime/distributed/test_muse_owned_projections.py`, `python/tokenspeed/runtime/models/ergo.py`, `python/tokenspeed/runtime/models/ergo_moe.py` |
+| 2026-12-12 | [#4556](https://github.com/lightseekorg/tokenspeed/pull/4556) | merged | ci(amd): run the 8-GPU evals and perf gates on the MI355X 8-GPU pool | `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml`, `test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml`, `test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml` |
+| 2026-12-12 | [#4595](https://github.com/lightseekorg/tokenspeed/pull/4595) | merged | ci(amd): run AMD performance jobs on MI355X and 8-GPU evals on MI350X | `test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml`, `test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml` |
+| 2026-12-13 | [#4597](https://github.com/lightseekorg/tokenspeed/pull/4597) | merged | perf(amd): iris row copies issue every peer load before the first store | `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/all_gather.py`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/all_gather.py` |
+| 2026-12-13 | [#4598](https://github.com/lightseekorg/tokenspeed/pull/4598) | merged | perf(amd): iris two-shot pull all-reduce gathers every peer before storing | `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/all_reduce.py` |
+| 2026-12-13 | [#4578](https://github.com/lightseekorg/tokenspeed/pull/4578) | merged | perf(dsv41): fuse the gfx950 decode MoE preparation, shared expert and wo_a launches | `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py`, `python/tokenspeed/runtime/models/deepseek_v41_moe.py`, `python/tokenspeed/runtime/models/deepseek_v41.py` |
+| 2026-12-14 | [#4601](https://github.com/lightseekorg/tokenspeed/pull/4601) | merged | refactor(models): run the Qwen3.5 and Qwen3-Omni backbones on the base loop | `python/tokenspeed/runtime/models/muse_spark.py` |
+| 2026-12-14 | [#4651](https://github.com/lightseekorg/tokenspeed/pull/4651) | merged | fix(muse): gather the final draft capture by the last layer's layout | `python/tokenspeed/runtime/models/muse_spark.py`, `test/runtime/models/test_muse_spark.py` |
+| 2026-12-14 | [#4687](https://github.com/lightseekorg/tokenspeed/pull/4687) | merged | ci(amd): run the MI350 perf tests in model-test again | `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml` |
+| 2026-12-15 | [#4676](https://github.com/lightseekorg/tokenspeed/pull/4676) | merged | perf(dsv41): overlap the MoE shared expert with routing under HIP graphs | `python/tokenspeed/runtime/models/muse_spark.py` |
+| 2026-12-15 | [#4706](https://github.com/lightseekorg/tokenspeed/pull/4706) | merged | Revert "perf(dsv41): overlap the MoE shared expert with routing under HIP graphs" | `python/tokenspeed/runtime/models/muse_spark.py` |
+| 2026-12-16 | [#4736](https://github.com/lightseekorg/tokenspeed/pull/4736) | merged | perf(amd): sliding decode split merge without a per-split L2 write-back | `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/attntail.py` |
+| 2026-12-17 | [#4794](https://github.com/lightseekorg/tokenspeed/pull/4794) | merged | build(deps): pin tokenspeed-smg 1.18.0.post20261217 and matching gRPC packages | `docs/recipes/muse-spark-open.md`, `python/tokenspeed/runtime/grammar/reasoning_structural_tag.py`, `python/tokenspeed/cli/serve_smg.py` |
+| 2026-12-17 | [#4816](https://github.com/lightseekorg/tokenspeed/pull/4816) | merged | refactor(amd): drop Iris waits that release atomics now cover | `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/routed_moe.py`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/__init__.py` |
+| 2026-12-18 | [#4825](https://github.com/lightseekorg/tokenspeed/pull/4825) | merged | docs(recipes): follow the InferenceX recipes for MI355X launch commands | `docs/recipes/muse-spark-open.md` |
+| 2026-12-18 | [#4829](https://github.com/lightseekorg/tokenspeed/pull/4829) | merged | docs(recipes): state shared builder and MI355X guidance once | `docs/recipes/muse-spark-open.md` |
+| 2026-12-18 | [#4685](https://github.com/lightseekorg/tokenspeed/pull/4685) | merged | ci(amd): move MI350X tasks to amd-mi350- gpu labels | `test/ci/eval/muse-spark-mxfp4-tp4ep4-evalscope-aime26-amd.yaml`, `test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml`, `test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml` |
+| 2026-12-18 | [#4846](https://github.com/lightseekorg/tokenspeed/pull/4846) | merged | docs(recipes): restructure the model recipes and state shared guidance once | `docs/recipes/muse-spark-open.md` |
+| 2026-12-18 | [#4735](https://github.com/lightseekorg/tokenspeed/pull/4735) | merged | perf(muse-spark): owned decode collectives skip their exit waits | `test/runtime/models/test_muse_spark_iris.py`, `python/tokenspeed/runtime/models/muse_spark.py`, `test/runtime/models/test_muse_spark.py` |
+| 2026-12-18 | [#4871](https://github.com/lightseekorg/tokenspeed/pull/4871) | merged | docs: align page titles and headings | `docs/recipes/muse-spark-open.md` |
+| 2026-12-18 | [#4807](https://github.com/lightseekorg/tokenspeed/pull/4807) | merged | fix(sampling): preserve draft distributions across PD and unify chain rejection sampling | `docs/recipes/muse-spark-open.md`, `python/tokenspeed/runtime/execution/model_executor.py`, `python/tokenspeed/runtime/layers/attention/backends/paged/mha.py` |
+| 2026-12-18 | [#4896](https://github.com/lightseekorg/tokenspeed/pull/4896) | merged | test(amd): trim excessive kernel test combinations to cut CI time | `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_layer_gfx950.py` |
+| 2026-12-19 | [#4923](https://github.com/lightseekorg/tokenspeed/pull/4923) | merged | refactor(amd): drop dead code from the AMD kernels | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/layer.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_mlp.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py` |
+| 2026-12-19 | [#4924](https://github.com/lightseekorg/tokenspeed/pull/4924) | merged | docs(kernel): improve readability and consistency | `tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/msa/cute/README.md`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/conv/README.md`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/moe/README.md` |
+| 2026-12-19 | [#4931](https://github.com/lightseekorg/tokenspeed/pull/4931) | merged | docs(amd): improve readability and consistency | `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/README.md`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/README.md`, `tokenspeed-kernel-amd/README.md` |
+| 2026-12-20 | [#4974](https://github.com/lightseekorg/tokenspeed/pull/4974) | merged | test(runtime): start spawned ranks from a file rendezvous instead of a probed port | `test/runtime/models/test_muse_spark.py`, `test/runtime/models/test_muse_spark_iris.py`, `test/runtime/models/test_muse_spark_attention_dp.py` |
+| 2026-12-22 | [#4850](https://github.com/lightseekorg/tokenspeed/pull/4850) | merged | feat(moe): add NemoChonk latent MoE, ClampedRelu2 experts and MXFP8/MXFP4 quantization | `test/runtime/models/test_muse_spark.py`, `python/tokenspeed/runtime/models/muse_spark.py`, `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py` |
+| 2026-12-23 | [#4444](https://github.com/lightseekorg/tokenspeed/pull/4444) | merged | refactor(models): share EAGLE3/DFLASH aux capture through a mixin with clearer capture-id errors | `python/tokenspeed/runtime/models/muse_spark.py` |
+| 2026-12-23 | [#5051](https://github.com/lightseekorg/tokenspeed/pull/5051) | merged | feat(monokernel): fixed regions, zero-sentinel words and branch-free puts | `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_layer_gfx950.py`, `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_pool_gfx950.py`, `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_route_gfx950.py` |
+| 2026-12-24 | [#5052](https://github.com/lightseekorg/tokenspeed/pull/5052) | merged | perf(monokernel): Muse Spark zero-sentinel handoffs and one-round attention | `python/tokenspeed/runtime/models/muse_spark_monokernel.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py`, `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_layer_gfx950.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -3750,6 +3780,793 @@ diff -- python/tokenspeed/runtime/models/ergo_moe.py
   - tests: `test/runtime/distributed/test_muse_owned_projections.py` modified +18/-22
   - runtime: `python/tokenspeed/runtime/models/ergo.py` added +518/-0; `python/tokenspeed/runtime/models/ergo_moe.py` added +236/-0; `python/tokenspeed/runtime/configs/ergo_config.py` added +82/-0; `python/tokenspeed/runtime/layers/attention/backends/paged/trtllm.py` modified +25/-34; `python/tokenspeed/runtime/grammar/reasoning_structural_tag.py` modified +25/-18; `python/tokenspeed/runtime/models/dflash.py` modified +29/-9
 - 验证与风险: 选中的变更文件包含测试 `test/runtime/distributed/test_muse_owned_projections.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #4556 - ci(amd): run the 8-GPU evals and perf gates on the MI355X 8-GPU pool
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4556
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml`, `test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml`, `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml`；关联提交 `b227ca5cb80e`
+- 自动提取（不是人工审计）: GitHub files API，13 个文件，+22/-20，可读补丁 161 行。
+
+- `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml` modified +6/-7 (13 lines); hunks: -1,18 +1,17; -30,7 +29,7 @@ model_sources:
+- `test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml` modified +1/-1 (2 lines); hunks: -13,7 +13,7 @@ model_sources:
+- `test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml` modified +1/-1 (2 lines); hunks: -6,7 +6,7 @@ triggers:
+
+```diff
+diff -- test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml
+@@ -1,18 +1,17 @@
+-# EP1) of an MI35x 8-GPU runner, which already serves this checkpoint for its
+-# AIME26 eval.
++# EP1) of an MI355X 8-GPU runner.
+-# either falls below --min-accuracy, and perf_reference (set from this
+-# runner's runs) gates each run's decode rate. A one-request run whose decode
+-# steps leave the monokernels falls below it; at two requests it catches gross
+diff -- test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml
+@@ -13,7 +13,7 @@ model_sources:
+-    - amd-mi35x-8gpu-test
++    - amd-mi355-8gpu
+diff -- test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml
+@@ -6,7 +6,7 @@ triggers:
+-    - amd-mi35x-8gpu-test
++    - amd-mi355-8gpu
+```
+
+### PR #4595 - ci(amd): run AMD performance jobs on MI355X and 8-GPU evals on MI350X
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4595
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml`, `test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml`；关联提交 `f1a8c6c3e561`
+- 自动提取（不是人工审计）: GitHub files API，9 个文件，+9/-12，可读补丁 84 行。
+
+- `test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml` modified +1/-1 (2 lines); hunks: -13,7 +13,7 @@ model_sources:
+- `test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml` modified +1/-1 (2 lines); hunks: -6,7 +6,7 @@ triggers:
+
+```diff
+diff -- test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml
+@@ -13,7 +13,7 @@ model_sources:
+-    - amd-mi355-8gpu
++    - amd-mi35x-8gpu-test
+diff -- test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml
+@@ -6,7 +6,7 @@ triggers:
+-    - amd-mi355-8gpu
++    - amd-mi35x-8gpu-test
+```
+
+### PR #4597 - perf(amd): iris row copies issue every peer load before the first store
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4597
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/all_gather.py`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/all_to_all.py`, `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py`；关联提交 `8ea4a098e0ff`
+- 自动提取（不是人工审计）: GitHub files API，4 个文件，+105/-6，可读补丁 154 行。
+
+- `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py` modified +76/-0 (76 lines); hunks: -1214,6 +1214,82 @@ def test_routed_pull_stores_reach_l2_before_release():; symbols: test_routed_pull_stores_reach_l2_before_release, _row_copy_kernels, test_row_copies_issue_every_peer_load_before_a_store, test_route_sum_gather_lamport_polling_codegen
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/all_gather.py` modified +12/-3 (15 lines); hunks: -435,13 +435,22 @@ def iris_pull_allgather_rows(; symbols: iris_pull_allgather_rows
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/all_gather.py` modified +10/-2 (12 lines); hunks: -154,12 +154,20 @@ def iris_pull_allgather_moe_inputs(; symbols: iris_pull_allgather_moe_inputs
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/all_to_all.py` modified +7/-1 (8 lines); hunks: -85,6 +85,8 @@ def iris_a2a_transpose_qkvg(; -103,7 +105,11 @@ def iris_a2a_transpose_qkvg(; symbols: iris_a2a_transpose_qkvg
+
+```diff
+diff -- tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py
+@@ -1214,6 +1214,82 @@ def test_routed_pull_stores_reach_l2_before_release():
++def _row_copy_kernels(world_size):
++    """Yield each row-copy kernel with its signature types and launch constexprs
++    for world_size."""
++    from tokenspeed_kernel.ops.communication._iris.all_gather import (
++        iris_pull_allgather_rows,
++    )
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/all_gather.py
+@@ -435,13 +435,22 @@ def iris_pull_allgather_rows(
++        # Issue every peer load before the first store: the stores may alias the
++        # loads, so a load-store pair per peer would serialize the WORLD_SIZE
++        # remote reads.
++        loaded = ()
+-            values = gl.amd.cdna4.buffer_load(
+-                peers[(RANK + step) % WORLD_SIZE], offsets, mask, 0, cache=".cg"
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/all_gather.py
+@@ -154,12 +154,20 @@ def iris_pull_allgather_moe_inputs(
+```
+
+### PR #4598 - perf(amd): iris two-shot pull all-reduce gathers every peer before storing
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4598
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py`；关联提交 `a7fc15a57fb0`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+62/-3，可读补丁 82 行。
+
+- `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py` modified +51/-0 (51 lines); hunks: -1290,6 +1290,57 @@ def test_row_copies_issue_every_peer_load_before_a_store(...; symbols: test_row_copies_issue_every_peer_load_before_a_store, test_pull_twoshot_gather_issues_every_peer_load_before_a_store, test_route_sum_gather_lamport_polling_codegen
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/all_reduce.py` modified +11/-3 (14 lines); hunks: -3430,12 +3430,20 @@ def iris_pull_twoshot_allreduce(; symbols: iris_pull_twoshot_allreduce
+
+```diff
+diff -- tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py
+@@ -1290,6 +1290,57 @@ def test_row_copies_issue_every_peer_load_before_a_store(world_size):
++@pytest.mark.parametrize("world_size", [4, 8])
++def test_pull_twoshot_gather_issues_every_peer_load_before_a_store(world_size):
++    """The two-shot pull reads every peer's reduced partition before storing.
++    Its gather copies each peer's partition to the output. The compiler must
++    assume a store may alias a later peer's buffer, so a load-store pair per
++    peer waits for every remote read in turn. Each run of buffer loads that a
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/all_reduce.py
+@@ -3430,12 +3430,20 @@ def iris_pull_twoshot_allreduce(
++        # Issue every peer load before the first store: the stores may alias the
++        # loads, so a load-store pair per peer would serialize the remote reads.
++        loaded = ()
++        for step in gl.static_range(WORLD_SIZE):
++            loaded += (
++                gl.amd.cdna4.buffer_load(
+```
+
+### PR #4578 - perf(dsv41): fuse the gfx950 decode MoE preparation, shared expert and wo_a launches
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4578
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py`；关联提交 `384479fb427f`
+- 自动提取（不是人工审计）: GitHub files API，19 个文件，+1171/-43，可读补丁 1934 行。
+
+- `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py` modified +1/-0 (1 lines); hunks: -3529,6 +3529,7 @@ def sorted_routes(rows):; symbols: sorted_routes
+- `python/tokenspeed/runtime/models/deepseek_v41_moe.py` modified +90/-6 (96 lines); hunks: -25,7 +25,7; -42,6 +42,8; symbols: forward, _is_group32_fp8_projection, _deepseek_v4_routed_expert_quant_config, _forward_shared_experts
+- `python/tokenspeed/runtime/models/deepseek_v41.py` modified +52/-2 (54 lines); hunks: -1342,6 +1342,20 @@ def prepare_v41_all_reduce_buffers(; -4279,6 +4293,12 @@ def forward(; symbols: prepare_v41_all_reduce_buffers, _v41_shared_takes_fp8, _v41_hc_input_fp8, forward
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/gemm/mxfp8/decode.py` modified +218/-14 (232 lines); hunks: -282,6 +282,18 @@ def _mma_tile(; -313,6 +325,14 @@ def gluon_mm_mxfp8_decode_gfx950(; symbols: _mma_tile, _swiglu_weight_rows, gluon_mm_mxfp8_decode_gfx950
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/moe/mxfp4/fused/quantize.py` modified +231/-0 (231 lines); hunks: -351,6 +351,237 @@ def _mxfp4_quantize_cdna4_scale_tiled_kernel(; symbols: _mxfp4_quantize_cdna4_scale_tiled_kernel, _sorted_scale_launch_metadata, _mxfp4_quantize_sorted_scale_kernel, quantize_mxfp4_sorted_scale
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/moe/mxfp4/moe_sorting.py` modified +86/-15 (101 lines); hunks: -65,6 +65,8; -319,6 +321,7 @@ def _moe_sorting_stage4_kernel(; symbols: _small_sort_launch_metadata, _moe_sorting_stage4_kernel
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/moe/mxfp4/fused/moe.py` modified +89/-4 (93 lines); hunks: -56,6 +56,7; -105,6 +106,9; symbols: gluon_mxfp4_fp8_precomputed_situ, _package_prefill_reduces, _package_fused_scale_routes, _package_single_chunk_sort
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/gemm/gluon.py` modified +62/-0 (62 lines); hunks: -219,9 +219,18; -804,6 +813,59 @@ def gluon_grouped_bf16_projection_fp8_gfx950(; symbols: gluon_grouped_bf16_projection_fp8_gfx950, gluon_mm_mxfp8_decode_swiglu_gfx950, _gemv_a16w16_filter
+
+```diff
+diff -- tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py
+@@ -3529,6 +3529,7 @@ def sorted_routes(rows):
++            single_chunk=False,
+diff -- python/tokenspeed/runtime/models/deepseek_v41_moe.py
+@@ -25,7 +25,7 @@
+-from tokenspeed_kernel.ops.gemm import dsv4_linear_fp32
++from tokenspeed_kernel.ops.gemm import dsv4_linear_fp32, mm_mxfp8_swiglu_quantize_fp8
+@@ -42,6 +42,8 @@
++from tokenspeed.runtime.layers.activation import SiluAndMul
++from tokenspeed.runtime.layers.dense.fp8 import Fp8LinearMethod
+@@ -204,6 +206,24 @@ def forward(
+diff -- python/tokenspeed/runtime/models/deepseek_v41.py
+@@ -1342,6 +1342,20 @@ def prepare_v41_all_reduce_buffers(
++def _v41_shared_takes_fp8(ffn: DeepseekV4MoE) -> bool:
++    """Whether the FFN's shared expert reads producer-quantized FP8 rows.
++    The producer writes the group-32 codes (``_v41_hc_input_fp8``) on CDNA4.
++    """
++    shared = ffn.shared_experts
+```
+
+### PR #4601 - refactor(models): run the Qwen3.5 and Qwen3-Omni backbones on the base loop
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4601
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/muse_spark.py`；关联提交 `920e6af6a177`
+- 自动提取（不是人工审计）: GitHub files API，11 个文件，+105/-254，可读补丁 657 行。
+
+- `python/tokenspeed/runtime/models/muse_spark.py` modified +8/-6 (14 lines); hunks: -3315,12 +3315,6 @@ def __init__(; -3332,6 +3326,14 @@ def __init__(; symbols: __init__, resolve_norm, resolve_layers
+
+```diff
+diff -- python/tokenspeed/runtime/models/muse_spark.py
+@@ -3315,12 +3315,6 @@ def __init__(
+-        self.norm = MuseSparkRMSNorm(
+-            hidden_size=config.hidden_size,
+-            eps=config.rms_norm_eps,
+-            has_weight=True,
+-            weight_offset=OUTPUT_GAIN_OFFSET,
+-        )
+```
+
+### PR #4651 - fix(muse): gather the final draft capture by the last layer's layout
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4651
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/muse_spark.py`, `test/runtime/models/test_muse_spark.py`；关联提交 `b552d3c37733`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+55/-22，可读补丁 135 行。
+
+- `python/tokenspeed/runtime/models/muse_spark.py` modified +11/-7 (18 lines); hunks: -3570,16 +3570,20 @@ def _capture(; symbols: _capture
+- `test/runtime/models/test_muse_spark.py` modified +2/-0 (2 lines); hunks: -557,6 +557,8 @@ def __init__(self, value: float) -> None:; symbols: __init__, forward
+
+```diff
+diff -- python/tokenspeed/runtime/models/muse_spark.py
+@@ -3570,16 +3570,20 @@ def _capture(
+-            # The final capture (index num_layers + 1) gathers like the last layer's.
+-            layer = self.layers[min(layer_index, len(self.layers) - 1)]
++            if layer_index < len(self.layers):
++                comm = self.layers[layer_index].comm_manager
++                scattered = comm.needs_pre_attn_all_gather()
++                gather = comm.gather_residual
+diff -- test/runtime/models/test_muse_spark.py
+@@ -557,6 +557,8 @@ def __init__(self, value: float) -> None:
++            gather_final_residual=lambda rows, ctx: rows,
++            needs_final_all_gather=lambda: False,
+```
+
+### PR #4687 - ci(amd): run the MI350 perf tests in model-test again
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4687
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml`；关联提交 `7a45f86b5232`
+- 自动提取（不是人工审计）: GitHub files API，10 个文件，+30/-105，可读补丁 325 行。
+
+- `test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml` modified +1/-1 (2 lines); hunks: -17,7 +17,7 @@ api_version: ci.tokenspeed.io/v1
+
+```diff
+diff -- test/ci/perf/muse-spark-mxfp4-monokernel-gsm8k-single-request-mi35x.yaml
+@@ -17,7 +17,7 @@ api_version: ci.tokenspeed.io/v1
+-workflow_stage: perf-test
++workflow_stage: model-test
+```
+
+### PR #4676 - perf(dsv41): overlap the MoE shared expert with routing under HIP graphs
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4676
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/muse_spark.py`；关联提交 `bb3cf34aa8e4`
+- 自动提取（不是人工审计）: GitHub files API，24 个文件，+105/-52，可读补丁 506 行。
+
+- `python/tokenspeed/runtime/models/muse_spark.py` modified +6/-2 (8 lines); hunks: -2531,7 +2531,9 @@ def forward(; -2767,7 +2769,9 @@ def forward_rank_local(; symbols: forward, forward_rank_local
+
+```diff
+diff -- python/tokenspeed/runtime/models/muse_spark.py
+@@ -2531,7 +2531,9 @@ def forward(
+-                enable=get_is_cuda_graph_phase(), overlap=get_is_capture_mode()
++                enable=get_is_cuda_graph_phase(),
++                overlap=get_is_capture_mode(),
++                hip_graph=False,
+@@ -2767,7 +2769,9 @@ def forward_rank_local(
+-                enable=get_is_cuda_graph_phase(), overlap=get_is_capture_mode()
+```
+
+### PR #4706 - Revert "perf(dsv41): overlap the MoE shared expert with routing under HIP graphs"
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4706
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/muse_spark.py`；关联提交 `28f7fd59add6`
+- 自动提取（不是人工审计）: GitHub files API，24 个文件，+52/-105，可读补丁 506 行。
+
+- `python/tokenspeed/runtime/models/muse_spark.py` modified +2/-6 (8 lines); hunks: -2531,9 +2531,7 @@ def forward(; -2769,9 +2767,7 @@ def forward_rank_local(; symbols: forward, forward_rank_local
+
+```diff
+diff -- python/tokenspeed/runtime/models/muse_spark.py
+@@ -2531,9 +2531,7 @@ def forward(
+-                enable=get_is_cuda_graph_phase(),
+-                overlap=get_is_capture_mode(),
+-                hip_graph=False,
++                enable=get_is_cuda_graph_phase(), overlap=get_is_capture_mode()
+@@ -2769,9 +2767,7 @@ def forward_rank_local(
+-                enable=get_is_cuda_graph_phase(),
+```
+
+### PR #4736 - perf(amd): sliding decode split merge without a per-split L2 write-back
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4736
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/attntail.py`；关联提交 `317334aca87b`
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+57/-42，可读补丁 207 行。
+
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/attntail.py` modified +1/-1 (2 lines); hunks: -986,7 +986,7 @@ def muse_attntail_attention(; symbols: muse_attntail_attention
+
+```diff
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/attntail.py
+@@ -986,7 +986,7 @@ def muse_attntail_attention(
+-    program.store_split(acc, l_i, m_i)
++    program.store_split(acc, l_i, m_i, CACHE=".wt")
+```
+
+### PR #4794 - build(deps): pin tokenspeed-smg 1.18.0.post20261217 and matching gRPC packages
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4794
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/muse-spark-open.md`；关联提交 `18fe1573f3dd`
+- 自动提取（不是人工审计）: GitHub files API，12 个文件，+105/-49，可读补丁 299 行。
+
+- `docs/recipes/muse-spark-open.md` modified +1/-1 (2 lines); hunks: -56,7 +56,7 @@ The gateway loads the checkpoint's `chat_template.jinja`; pass
+- `python/tokenspeed/runtime/grammar/reasoning_structural_tag.py` modified +3/-3 (6 lines); hunks: -64,9 +64,9
+- `python/tokenspeed/cli/serve_smg.py` modified +56/-19 (75 lines); hunks: -39,8 +39,8; -187,18 +187,11 @@ def _gateway_args_with_default_port(gateway_args: list[str...; symbols: _gateway_args_with_default_port, _gateway_args_with_default_reasoning_parser, _smg_parser_args
+- `python/pyproject.toml` modified +3/-3 (6 lines); hunks: -76,9 +76,9 @@ dependencies = [
+
+```diff
+diff -- docs/recipes/muse-spark-open.md
+@@ -56,7 +56,7 @@ The gateway loads the checkpoint's `chat_template.jinja`; pass
+-with its Symphony parser, which `ts serve` selects with `--parser symphony`.
++with the `muse_spark` Symphony format selected by `ts serve`.
+diff -- python/tokenspeed/runtime/grammar/reasoning_structural_tag.py
+@@ -64,9 +64,9 @@
+-# smg reasoning_parser name → xgrammar builtin model template. Keys
+-# must match ``smg::get_available_reasoning_parsers()`` exactly. Unmapped
+-# parsers fall through to the unwrapped json_schema constraint.
++# Engine reasoning_parser name → xgrammar builtin model template. ts serve
++# translates these names only for the gateway. Unmapped parsers fall through
++# to the unwrapped json_schema constraint.
+diff -- python/tokenspeed/cli/serve_smg.py
+@@ -39,8 +39,8 @@
+-get the gateway's Symphony parser (``--parser symphony``) and the engine's xgrammar
+-backend (``--grammar-backend xgrammar``), so forced tool calls and JSON answers
++get the engine's xgrammar backend (``--grammar-backend xgrammar``), so
++forced tool calls and JSON answers
+```
+
+### PR #4816 - refactor(amd): drop Iris waits that release atomics now cover
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4816
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/__init__.py`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/routed_moe.py`, `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py`；关联提交 `065db8e47d3a`
+- 自动提取（不是人工审计）: GitHub files API，7 个文件，+77/-54，可读补丁 293 行。
+
+- `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py` modified +6/-11 (17 lines); hunks: -1167,14 +1167,13 @@ def test_routed_lamport_polling_codegen(rank):; -1202,7 +1201,6 @@ def test_routed_pull_stores_reach_l2_before_release():; symbols: test_routed_lamport_polling_codegen, test_routed_pull_stores_reach_l2_before_release, run, _muse_decode_step_lamport_worker
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/routed_moe.py` modified +2/-6 (8 lines); hunks: -56,7 +56,6 @@ def iris_fused_pull_oneshot_allreduce_routed_rmsnorm_sum(; -100,14 +99,11 @@ def iris_fused_pull_oneshot_allreduce_routed_rmsnorm_sum(; symbols: iris_fused_pull_oneshot_allreduce_routed_rmsnorm_sum
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/__init__.py` modified +0/-2 (2 lines); hunks: -2450,7 +2450,6 @@ def all_reduce_routed_rmsnorm_sum(; -2951,7 +2950,6 @@ def all_gather_rmsnorm_mxfp4_quant(; symbols: all_reduce_routed_rmsnorm_sum, all_gather_rmsnorm_mxfp4_quant
+
+```diff
+diff -- tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py
+@@ -1167,14 +1167,13 @@ def test_routed_lamport_polling_codegen(rank):
+-    All eight subgroups store the token sum into the symmetric input, and the
+-    release run by one thread waits only for its own subgroup's stores.
+-    Compile without launching and check that, on every path, each subgroup
+-    runs s_waitcnt vmcnt(0) before the barrier preceding the release. The
+-    later completion release only reports returned peer reads, so it needs
+-    just a barrier after them.
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/routed_moe.py
+@@ -56,7 +56,6 @@ def iris_fused_pull_oneshot_allreduce_routed_rmsnorm_sum(
+-    WAIT_STORES: gl.constexpr,
+@@ -100,14 +99,11 @@ def iris_fused_pull_oneshot_allreduce_routed_rmsnorm_sum(
+-    # The barrier the compiler inserts before the one-thread release does not
+-    # wait for memory, and the releasing thread's buffer_wbl2 and s_waitcnt
+-    # vmcnt(0) cover only its own subgroup's stores. So each subgroup first
+-    # waits until its stores reach L2 (s_waitcnt vmcnt(0) on gfx950).
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/__init__.py
+@@ -2450,7 +2450,6 @@ def all_reduce_routed_rmsnorm_sum(
+```
+
+### PR #4825 - docs(recipes): follow the InferenceX recipes for MI355X launch commands
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4825
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/muse-spark-open.md`；关联提交 `edb85f2e2b83`
+- 自动提取（不是人工审计）: GitHub files API，11 个文件，+1028/-404，可读补丁 1775 行。
+
+- `docs/recipes/muse-spark-open.md` modified +59/-35 (94 lines); hunks: -2,7 +2,7; -19,16 +19,16 @@ Before you start, complete the following prerequisites:
+
+```diff
+diff -- docs/recipes/muse-spark-open.md
+@@ -2,7 +2,7 @@
+-with MXFP4 on eight AMD MI355X GPUs or NVFP4 on four NVIDIA B300 GPUs, and
++with MXFP4 on four or eight AMD MI355X GPUs or NVFP4 on four NVIDIA B300 GPUs, and
+@@ -19,16 +19,16 @@ Before you start, complete the following prerequisites:
+-  - Eight MI355X GPUs (gfx950), the
++  - Four or eight MI355X GPUs (gfx950), the
+-Select your hardware. On MI355X, also select the concurrency of your agentic
+```
+
+### PR #4829 - docs(recipes): state shared builder and MI355X guidance once
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4829
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/muse-spark-open.md`；关联提交 `f9ac72de89a3`
+- 自动提取（不是人工审计）: GitHub files API，20 个文件，+168/-444，可读补丁 1022 行。
+
+- `docs/recipes/muse-spark-open.md` modified +18/-38 (56 lines); hunks: -10,7 +10,7 @@ tune the serving configuration for your workload.; -28,17 +28,10 @@ Before you start, complete the following prerequisites:
+
+```diff
+diff -- docs/recipes/muse-spark-open.md
+@@ -10,7 +10,7 @@ tune the serving configuration for your workload.
+-  `ts` command is available. Install `curl` for the verification steps.
++  `ts` command is available.
+@@ -28,17 +28,10 @@ Before you start, complete the following prerequisites:
+-of your agentic workload. The builder prints the launch command and the request that verifies the
+-server. Hardware without a command for this model is unavailable.
++of your agentic workload.
+```
+
+### PR #4685 - ci(amd): move MI350X tasks to amd-mi350- gpu labels
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4685
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/ci/eval/muse-spark-mxfp4-tp4ep4-evalscope-aime26-amd.yaml`, `test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml`, `test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml`；关联提交 `43566bab12bf`
+- 自动提取（不是人工审计）: GitHub files API，24 个文件，+62/-47，可读补丁 414 行。
+
+- `test/ci/eval/muse-spark-mxfp4-tp4ep4-evalscope-aime26-amd.yaml` modified +1/-1 (2 lines); hunks: -6,7 +6,7 @@ triggers:
+- `test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml` modified +1/-1 (2 lines); hunks: -13,7 +13,7 @@ model_sources:
+- `test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml` modified +1/-1 (2 lines); hunks: -6,7 +6,7 @@ triggers:
+
+```diff
+diff -- test/ci/eval/muse-spark-mxfp4-tp4ep4-evalscope-aime26-amd.yaml
+@@ -6,7 +6,7 @@ triggers:
+-    - amd-mi35x-4gpu-test
++    - amd-mi350-4gpu
+diff -- test/ci/eval/muse-spark-mxfp4-tp8ep1-evalscope-aime26-amd.yaml
+@@ -13,7 +13,7 @@ model_sources:
+-    - amd-mi35x-8gpu-test
++    - amd-mi350-8gpu
+diff -- test/ci/eval/muse-spark-mxfp4-tp8ep8-evalscope-aime26-amd.yaml
+@@ -6,7 +6,7 @@ triggers:
+-    - amd-mi35x-8gpu-test
++    - amd-mi350-8gpu
+```
+
+### PR #4846 - docs(recipes): restructure the model recipes and state shared guidance once
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4846
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/muse-spark-open.md`；关联提交 `6960df73ab3f`
+- 自动提取（不是人工审计）: GitHub files API，21 个文件，+1340/-1829，可读补丁 3770 行。
+
+- `docs/recipes/muse-spark-open.md` modified +99/-142 (241 lines); hunks: -1,116 +1,91; -121,44 +96,26 @@ following table:
+
+```diff
+diff -- docs/recipes/muse-spark-open.md
+@@ -1,116 +1,91 @@
+-<a id="muse-spark-open"></a>
+-Serve [Muse Spark Open](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B)
+-with MXFP4 on four or eight AMD MI355X GPUs or NVFP4 on four NVIDIA B300 GPUs, and
+-tune the serving configuration for your workload.
+-## Prerequisites
+-Before you start, complete the following prerequisites:
+```
+
+### PR #4735 - perf(muse-spark): owned decode collectives skip their exit waits
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4735
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/muse_spark.py`, `test/runtime/models/test_muse_spark.py`, `test/runtime/models/test_muse_spark_iris.py`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/__init__.py`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/all_gather.py` 等 6 个文件；关联提交 `0e5e801aee99`
+- 自动提取（不是人工审计）: GitHub files API，12 个文件，+1452/-154，可读补丁 2507 行。
+
+- `test/runtime/models/test_muse_spark_iris.py` modified +153/-20 (173 lines); hunks: -440,11 +440,17 @@ def run(item):; -595,7 +601,9 @@ def sequence():; symbols: run, sequence
+- `python/tokenspeed/runtime/models/muse_spark.py` modified +138/-17 (155 lines); hunks: -1637,6 +1637,60 @@ def _collective_payload(forward_mode: ForwardMode) -> str:; -1961,11 +2015,13 @@ def _reduce_expert_routes(; symbols: _collective_payload, _owned_exit_wait, _warm_exit_free_boundaries, PreparedFP32RouterGEMV
+- `test/runtime/models/test_muse_spark.py` modified +11/-2 (13 lines); hunks: -752,15 +752,22 @@ class _TwoRankGather:; -849,6 +856,7 @@ def test_muse_spark_moe_matches_torch_reference(bf16_default...; symbols: _TwoRankGather, all_gather_owned_rows, all_gather_owned_stream_bf16, test_owned_row_taps_gather_full_rows
+- `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py` modified +482/-27 (509 lines); hunks: -964,8 +964,10 @@ def update(item, step):; -977,17 +979,19 @@ def one(item):; symbols: update, one, _row_copy_kernels, _muse_moetail_reference
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/__init__.py` modified +442/-50 (492 lines); hunks: -171,6 +171,52 @@ class MuseIrisState:; -591,6 +637,11 @@ def __init__(; symbols: MuseIrisState, __init__, reduce, reduce_outputs
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/all_gather.py` modified +19/-14 (33 lines); hunks: -412,6 +412,7 @@ def iris_pull_allgather_rows(; -421,8 +422,11 @@ def iris_pull_allgather_rows(; symbols: iris_pull_allgather_rows
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/communication/_iris/muse_spark/all_gather.py` modified +16/-12 (28 lines); hunks: -120,6 +120,7 @@ def iris_pull_allgather_moe_inputs(; -130,7 +131,9 @@ def iris_pull_allgather_moe_inputs(; symbols: iris_pull_allgather_moe_inputs
+
+```diff
+diff -- test/runtime/models/test_muse_spark_iris.py
+@@ -440,11 +440,17 @@ def run(item):
+-            normalized = state.all_gather_owned_rows(local, full.shape[0], True)
++            normalized = state.all_gather_owned_rows(
++                local, full.shape[0], True, exit_wait=True
++            )
+-        reduced = state.reduce_scatter_owned_rows(poison, payload="bf16")
+-        gathered = state.all_gather_owned_rows(reduced, full.shape[0], True)
+diff -- python/tokenspeed/runtime/models/muse_spark.py
+@@ -1637,6 +1637,60 @@ def _collective_payload(forward_mode: ForwardMode) -> str:
++def _owned_exit_wait(
++    owned_global_rows: int, iris: MuseIrisState, forward_mode: ForwardMode
++) -> bool:
++    """Whether a layer's owned-row collectives wait at exit for peers' reads.
++    Decode (and verify) layers below the QKVG all-to-all's rows launch them
++    in the order "Owned-row exit waits" (MuseIrisState) covers, so they skip
+diff -- test/runtime/models/test_muse_spark.py
+@@ -752,15 +752,22 @@ class _TwoRankGather:
+```
+
+### PR #4871 - docs: align page titles and headings
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4871
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/muse-spark-open.md`；关联提交 `982a635a2885`
+- 自动提取（不是人工审计）: GitHub files API，38 个文件，+68/-46，可读补丁 460 行。
+
+- `docs/recipes/muse-spark-open.md` modified +1/-1 (2 lines); hunks: -8,7 +8,7 @@ GPUs.
+
+```diff
+diff -- docs/recipes/muse-spark-open.md
+@@ -8,7 +8,7 @@ GPUs.
+-  [Getting started](../guides/getting-started.md).
++  [Get started with TokenSpeed](../guides/getting-started.md).
+```
+
+### PR #4807 - fix(sampling): preserve draft distributions across PD and unify chain rejection sampling
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4807
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/recipes/muse-spark-open.md`；关联提交 `ad80e0c59ddc`
+- 自动提取（不是人工审计）: GitHub files API，179 个文件，+6355/-5841，可读补丁 19412 行。
+
+- `docs/recipes/muse-spark-open.md` modified +2/-3 (5 lines); hunks: -68,9 +68,8 @@ from the
+- `python/tokenspeed/runtime/execution/model_executor.py` modified +124/-74 (198 lines); hunks: -163,6 +163,7; -490,11 +491,6 @@ class ModelExecutorConfig:; symbols: ModelExecutorConfig, from_server_args, __init__, _finish_decode_verify
+- `python/tokenspeed/runtime/layers/attention/backends/paged/mha.py` modified +10/-14 (24 lines); hunks: -62,7 +62,7; -174,22 +174,18 @@ def resolve_kernel_page_size(; symbols: resolve_kernel_page_size, __init__
+- `python/tokenspeed/runtime/layers/logits_processor.py` modified +19/-1 (20 lines); hunks: -514,7 +514,7 @@ def require_full_vocab_logits(self) -> None:; -1647,6 +1647,13 @@ def _finish_logits(; symbols: require_full_vocab_logits, _finish_logits
+- `python/tokenspeed/runtime/models/dflash.py` modified +5/-8 (13 lines); hunks: -78,7 +78,7; -166,7 +166,7 @@ def __init__(; symbols: __init__, forward, _require_batch_invariant_draft
+- `python/tokenspeed/runtime/layers/attention/backends/base.py` modified +6/-4 (10 lines); hunks: -232,6 +232,11 @@ def child_backends(self) -> tuple[CachePoolBinding, ...]:; -590,10 +595,7 @@ def stores_in_forward_state_checkpoints(self) -> bool:; symbols: child_backends, mask_draft_write_locations, replay_retirement_enabled, stores_in_forward_state_checkpoints
+- `python/tokenspeed/runtime/layers/attention/backends/paged/router.py` modified +5/-1 (6 lines); hunks: -1017,6 +1017,10 @@ def publish_draft_step_locations(; -1238,7 +1242,7 @@ def supports_layer_window_sink(self) -> bool:; symbols: publish_draft_step_locations, mask_draft_write_locations, advance_draft_forward_metadata, supports_layer_window_sink
+- `python/tokenspeed/runtime/layers/attention/backends/paged/base.py` modified +1/-4 (5 lines); hunks: -110,10 +110,7 @@ class PagedAttentionBackend(CachePoolBinding, ABC):; symbols: PagedAttentionBackend
+
+```diff
+diff -- docs/recipes/muse-spark-open.md
+@@ -68,9 +68,8 @@ from the
+-- The draft proposes seven tokens per step, and
+-  `--enable-speculative-sampling` verifies them by rejection sampling, so
+-  sampled requests keep the target model's output distribution.
++- The draft proposes seven tokens per step. Rejection sampling uses the recorded
++  proposal probabilities to preserve the target model's output distribution.
+diff -- python/tokenspeed/runtime/execution/model_executor.py
+@@ -163,6 +163,7 @@
++    DRAFT_REJECT_THRESHOLD,
+@@ -490,11 +491,6 @@ class ModelExecutorConfig:
+-    # Draft-prob rejection sampling: the drafter records its per-step
+-    # proposal distributions in RuntimeStates.draft_probs and verify accepts
+-    # with coin * q(x) < p(x) (see --enable-speculative-sampling). Selects
+-    # the verify rule, so it is explicit.
+diff -- python/tokenspeed/runtime/layers/attention/backends/paged/mha.py
+@@ -62,7 +62,7 @@
+-from tokenspeed.runtime.utils.env import global_server_args_dict
+```
+
+### PR #4896 - test(amd): trim excessive kernel test combinations to cut CI time
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4896
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_layer_gfx950.py`；关联提交 `50eecfdf3785`
+- 自动提取（不是人工审计）: GitHub files API，35 个文件，+807/-361，可读补丁 1935 行。
+
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_layer_gfx950.py` modified +7/-2 (9 lines); hunks: -1575,8 +1575,13 @@ def test_graph_replays_match_eager_launches():; symbols: test_graph_replays_match_eager_launches, test_both_kinds_of_layer_lay_the_scratch_out_alike
+
+```diff
+diff -- tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_layer_gfx950.py
+@@ -1575,8 +1575,13 @@ def test_graph_replays_match_eager_launches():
+-@pytest.mark.parametrize("variants", _VARIANTS)
+-@pytest.mark.parametrize("check_parity", [False, True])
++@pytest.mark.parametrize(
++    "variants, check_parity",
++    # The parity check appends one region to both kinds' regions, whatever
++    # their stages: one variant runs with it.
+```
+
+### PR #4923 - refactor(amd): drop dead code from the AMD kernels
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4923
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_head.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_layer.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_mlp.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/layer.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py` 等 7 个文件；关联提交 `1e47d636bb8b`
+- 自动提取（不是人工审计）: GitHub files API，69 个文件，+99/-543，可读补丁 2354 行。
+
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/layer.py` modified +0/-16 (16 lines); hunks: -688,22 +688,6 @@ def launch_gluon_deepseek_v41_ffn_gfx950(; symbols: launch_gluon_deepseek_v41_ffn_gfx950
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_mlp.py` modified +2/-4 (6 lines); hunks: -378,9 +378,7 @@ def _sum_norm(; -467,7 +465,7 @@ def proj_task(; symbols: _sum_norm, proj_issue, proj_task
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py` modified +2/-3 (5 lines); hunks: -340,7 +340,7 @@ def slot_table_stage(mb, STAGE: gl.constexpr):; -802,7 +802,7 @@ def ex1_poll_routes(mb, task, task2, active, STAGE: gl.const...; symbols: slot_table_stage, _table_layout, ex1_poll_routes, ex2_finish
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_head.py` modified +1/-1 (2 lines); hunks: -335,7 +335,7 @@ def hproj_stage(mb, task, x, w):; symbols: hproj_stage
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_layer.py` modified +1/-1 (2 lines); hunks: -517,7 +517,7 @@ def gluon_muse_spark_draft_layer_gfx950(; symbols: gluon_muse_spark_draft_layer_gfx950
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_mlp_gfx950.py` modified +1/-1 (2 lines); hunks: -178,7 +178,7 @@ def draft_mlp_kernel(; symbols: draft_mlp_kernel
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/layer.py` modified +0/-1 (1 lines); hunks: -619,7 +619,6 @@ def gluon_muse_spark_layer_gfx950(; symbols: gluon_muse_spark_layer_gfx950
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_experts_gfx950.py` modified +0/-1 (1 lines); hunks: -137,7 +137,6 @@ def experts_kernel(; symbols: experts_kernel
+
+```diff
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/layer.py
+@@ -688,22 +688,6 @@ def launch_gluon_deepseek_v41_ffn_gfx950(
+-FRONT_ORDER = (
+-    "qkv",
+-    "qn",
+-    "kv",
+-    "iqw",
+-    "cpj",
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_mlp.py
+@@ -378,9 +378,7 @@ def _sum_norm(
+-def proj_issue(
+-    task, w, N: gl.constexpr, K: gl.constexpr, NR: gl.constexpr, KS: gl.constexpr
+-):
++def proj_issue(task, w, K: gl.constexpr, NR: gl.constexpr, KS: gl.constexpr):
+@@ -467,7 +465,7 @@ def proj_task(
+-    tiles = proj_issue(task, w, N, K, NR, KS)
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py
+@@ -340,7 +340,7 @@ def slot_table_stage(mb, STAGE: gl.constexpr):
+```
+
+### PR #4924 - docs(kernel): improve readability and consistency
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4924
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tokenspeed-kernel/benchmarks/amd/gfx950/muse_spark/README.md`, `tokenspeed-kernel/benchmarks/amd/gfx950/muse_spark/monokernel/README.md`, `tokenspeed-kernel/python/tokenspeed_kernel/ops/model/muse_spark/monokernel/README.md`；关联提交 `c91df9fe98d2`
+- 自动提取（不是人工审计）: GitHub files API，43 个文件，+639/-569，可读补丁 3125 行。
+
+- `tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/msa/cute/README.md` modified +76/-69 (145 lines); hunks: -1,15 +1,13; -23,12 +21,12 @@ For production sparse attention, the recommended flow is to...
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/conv/README.md` modified +78/-53 (131 lines); hunks: -1,55 +1,80
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/moe/README.md` modified +35/-44 (79 lines); hunks: -1,6 +1,7; -140,7 +141,7 @@ The mask and the one-replica counts are shared across the la...
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/ple/README.md` modified +41/-37 (78 lines); hunks: -1,56 +1,60
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/attention/dsa/README.md` modified +38/-31 (69 lines); hunks: -46,8 +46,8 @@ Short batches and packed workspaces over; -97,7 +97,7 @@ KVP. Explicit solution pins and kernel plans are preserved; use
+- `tokenspeed-kernel/README.md` modified +31/-30 (61 lines); hunks: -1,15 +1,14; -43,7 +42,7 @@ from tokenspeed_kernel.selection import select_kernel, kernel_...
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/gemm/README.md` modified +31/-27 (58 lines); hunks: -19,20 +19,20 @@ honors the process PDL setting.; -44,7 +44,7 @@ the first samples above those cutovers remain C=32 and C=8.
+- `tokenspeed-kernel/python/tokenspeed_kernel/ops/attention/qsa/README.md` modified +22/-20 (42 lines); hunks: -13,7 +13,8 @@ load failure, or missing `dsv4_persistent_topk` export. Explic...; -67,7 +68,7 @@ logical-ID boundary retain their synchronization contracts.
+
+```diff
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/thirdparty/msa/cute/README.md
+@@ -1,15 +1,13 @@
+-# MiniMax Sparse Attention (MSA) — CuTe-DSL kernel
++# MiniMax Sparse Attention (MSA) — CuTe DSL kernel
+-This is the **CuTe-DSL** implementation of MSA, shipped inside the
+-`fmha_sm100` Python package. For the package overview, install steps, and
+-the dense csrc JIT path, see the
+-[top-level README](../../../../README.md).
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/ops/conv/README.md
+@@ -1,55 +1,80 @@
+-`inkling_ring_sconv` uses the same raw-input ring and checkpoint fields for static and dynamic weights.
+-Prefill reads pre-chunk values from the input checkpoint.
+-Decode and verification read pre-chunk values from the ring.
+-The output multiplier never changes stored raw inputs.
+-Callers explicitly supply `dynamic_weights` and `output_scale`.
+-Static callers pass `None` and their selected scale.
+diff -- tokenspeed-kernel/python/tokenspeed_kernel/ops/moe/README.md
+@@ -1,6 +1,7 @@
+```
+
+### PR #4931 - docs(amd): improve readability and consistency
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4931
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/README.md`；关联提交 `aa3f0acde5f8`
+- 自动提取（不是人工审计）: GitHub files API，10 个文件，+327/-259，可读补丁 1050 行。
+
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/README.md` modified +131/-113 (244 lines); hunks: -1,103 +1,118; -485,9 +500,10 @@ the router's split-K GEMM and an independent BF16 decode GEMM
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/README.md` modified +42/-35 (77 lines); hunks: -1,18 +1,19; -63,33 +64,39 @@ their launchers (`launch_gluon_deepseek_v41_ffn_gfx950`,
+- `tokenspeed-kernel-amd/README.md` modified +48/-16 (64 lines); hunks: -1,30 +1,54; -41,19 +65,24 @@ tokenspeed-kernel-amd/
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/inkling2/README.md` modified +33/-24 (57 lines); hunks: -1,17 +1,19; -20,8 +22,9 @@ layers `6 k` (0, 6, .., 42) and the full attention layers `6 k...
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/README.md` modified +25/-24 (49 lines); hunks: -4,44 +4,45 @@ A decode monokernel runs one decoder layer's decode step as on...; -139,7 +140,7 @@ A `Plan` lists the stages in execution order and the mailbox...
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/moe/mxfp4/README.md` modified +18/-19 (37 lines); hunks: -1,22 +1,21; -93,13 +92,13 @@ Organized by approach; every module states which regime owns...
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/README.md` modified +15/-14 (29 lines); hunks: -1,17 +1,18; -58,7 +59,7 @@ seam. The switch `--decode-monokernel` enables it.
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/qwen4_exp/README.md` modified +15/-14 (29 lines); hunks: -8,20 +8,21 @@ the rules for writing a stage.; -33,7 +34,7 @@ with a top 512 of 4-token blocks, 16 n-gram heads of `hidden /...
+
+```diff
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/README.md
+@@ -1,103 +1,118 @@
++This document describes the contracts, algorithms, numerical behavior, and
++performance tradeoffs of TokenSpeed's AMD kernels. For package installation
++and an overview of the supported architectures, see the
++[package README](../../../README.md).
+-Profilers show kernel names after the `def` that `@gluon.jit` decorates,
+-so the kernel should carry the `tokenspeed-kernel` registration name verbatim
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/deepseek_v41/README.md
+@@ -1,18 +1,19 @@
+-These kernels run one DeepSeek V4.1 Flash (`deepseek_v41`) decoder layer as
+-persistent launches per rank of a TP group (attention TP = MoE TP, MoE EP
+-1), for 1 to 48 token rows of a decode step: the FFN half as one launch,
+-and for most layers the whole layer as two launches, the attention front,
+-then the FFN launch from the rotated query (the attention core, the output
+-projections, and the FFN half). They use the building blocks in
+diff -- tokenspeed-kernel-amd/README.md
+@@ -1,30 +1,54 @@
+```
+
+### PR #4974 - test(runtime): start spawned ranks from a file rendezvous instead of a probed port
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4974
+- 状态/时间: merged / 2026-12-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/runtime/models/test_muse_spark.py`, `test/runtime/models/test_muse_spark_attention_dp.py`, `test/runtime/models/test_muse_spark_iris.py`；关联提交 `c035fa42c469`
+- 自动提取（不是人工审计）: GitHub files API，26 个文件，+204/-300，可读补丁 1555 行。
+
+- `test/runtime/models/test_muse_spark.py` modified +11/-13 (24 lines); hunks: -23,9 +23,9; -2446,7 +2446,7 @@ def test_gathered_projection_reads_a_square_weight_as_out_...; symbols: test_gathered_projection_reads_a_square_weight_as_out_by_in, _lm_head_tp_under_attention_dp_worker
+- `test/runtime/models/test_muse_spark_iris.py` modified +5/-11 (16 lines); hunks: -23,10 +23,10; -66,12 +66,6 @@ def _kernel_test_utils():; symbols: _kernel_test_utils, _get_open_port, _skip_if_unsupported, _spawn_and_collect
+- `test/runtime/models/test_muse_spark_attention_dp.py` modified +5/-7 (12 lines); hunks: -34,8 +34,8; -311,7 +311,7 @@ def _reference_output(; symbols: _reference_output, _attention_dp_worker, test_attention_dp_experts_match_reference
+
+```diff
+diff -- test/runtime/models/test_muse_spark.py
+@@ -23,9 +23,9 @@
+-import socket
++from test.runtime.rank_workers_test_utils import file_rendezvous
+@@ -2446,7 +2446,7 @@ def test_gathered_projection_reads_a_square_weight_as_out_by_in(
+-def _lm_head_tp_under_attention_dp_worker(rank: int, port: int) -> None:
++def _lm_head_tp_under_attention_dp_worker(rank: int, rendezvous: str) -> None:
+@@ -2464,7 +2464,7 @@ def _lm_head_tp_under_attention_dp_worker(rank: int, port: int) -> None:
+diff -- test/runtime/models/test_muse_spark_iris.py
+@@ -23,10 +23,10 @@
+-import socket
++from test.runtime.rank_workers_test_utils import file_rendezvous
+@@ -66,12 +66,6 @@ def _kernel_test_utils():
+-def _get_open_port() -> int:
+-    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as sock:
+-        sock.bind(("", 0))
+diff -- test/runtime/models/test_muse_spark_attention_dp.py
+@@ -34,8 +34,8 @@
+```
+
+### PR #4850 - feat(moe): add NemoChonk latent MoE, ClampedRelu2 experts and MXFP8/MXFP4 quantization
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4850
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/muse_spark.py`, `test/runtime/models/test_muse_spark.py`, `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py`；关联提交 `736ca75afdb8`
+- 自动提取（不是人工审计）: GitHub files API，70 个文件，+4387/-121，可读补丁 5886 行。
+
+- `test/runtime/models/test_muse_spark.py` modified +2/-1 (3 lines); hunks: -2255,10 +2255,11 @@ def test_select_experts_routes_in_the_topk_kernel_when_p...; symbols: test_select_experts_routes_in_the_topk_kernel_when_prepared, fused
+- `python/tokenspeed/runtime/models/muse_spark.py` modified +2/-0 (2 lines); hunks: -2540,6 +2540,7 @@ def _select_experts(; -2556,6 +2557,7 @@ def _select_experts(; symbols: _select_experts, forward
+- `tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py` modified +1/-0 (1 lines); hunks: -2156,6 +2156,7 @@ def update(phase):; symbols: update
+
+```diff
+diff -- test/runtime/models/test_muse_spark.py
+@@ -2255,10 +2255,11 @@ def test_select_experts_routes_in_the_topk_kernel_when_prepared(
+-    def fused(*args):
++    def fused(*args, bias_space):
++        assert bias_space == "score"
+diff -- python/tokenspeed/runtime/models/muse_spark.py
+@@ -2540,6 +2540,7 @@ def _select_experts(
++                bias_space="score",
+@@ -2556,6 +2557,7 @@ def _select_experts(
++            bias_space="score",
+diff -- tokenspeed-kernel/test/amd/gfx950/ops/test_iris_muse_spark.py
+@@ -2156,6 +2156,7 @@ def update(phase):
++                bias_space="score",
+```
+
+### PR #4444 - refactor(models): share EAGLE3/DFLASH aux capture through a mixin with clearer capture-id errors
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4444
+- 状态/时间: merged / 2026-12-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/muse_spark.py`；关联提交 `344cf2183ae9`
+- 自动提取（不是人工审计）: GitHub files API，16 个文件，+782/-116，可读补丁 1205 行。
+
+- `python/tokenspeed/runtime/models/muse_spark.py` modified +1/-1 (2 lines); hunks: -138,7 +138,7
+
+```diff
+diff -- python/tokenspeed/runtime/models/muse_spark.py
+@@ -138,7 +138,7 @@
+-from tokenspeed.runtime.models.base.transformer_model import notify_target_capture
++from tokenspeed.runtime.models.base.aux_capture import notify_target_capture
+```
+
+### PR #5051 - feat(monokernel): fixed regions, zero-sentinel words and branch-free puts
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/5051
+- 状态/时间: merged / 2026-12-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_attn_tail_gfx950.py`, `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_attn_gfx950.py`, `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_context_gfx950.py`, `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_head_gfx950.py`, `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_layer_gfx950.py` 等 8 个文件；关联提交 `2e9b2d7692e0`
+- 自动提取（不是人工审计）: GitHub files API，25 个文件，+3221/-405，可读补丁 5014 行。
+
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_layer_gfx950.py` modified +23/-22 (45 lines); hunks: -23,7 +23,6; -32,7 +31,7; symbols: _gather, _worker, test_draft_layer_in_one_launch_hands_the_attention_partial_to_the_mlp
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_pool_gfx950.py` modified +10/-13 (23 lines); hunks: -22,15 +22,14; -69,7 +68,7 @@ def pool_kernel(scratch, step, bases, w, PLAN: gl.constexpr, R...; symbols: pool_kernel, _worker
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_route_gfx950.py` modified +10/-13 (23 lines); hunks: -22,14 +22,13; -112,7 +111,7 @@ def _inputs(seed: int, rows: int, present):; symbols: _inputs, _worker
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_attn_gfx950.py` modified +9/-12 (21 lines); hunks: -22,7 +22,6; -31,7 +30,7; symbols: _close_chained, _half_worker, bf
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_attn_tail_gfx950.py` modified +7/-12 (19 lines); hunks: -22,14 +22,13; -160,15 +159,15 @@ def _reference_tail(launch: int, b: torch.Tensor, present):; symbols: _reference_tail, _worker, test_attention_tail_reduces_scatters_and_normalizes_across_ranks
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_context_gfx950.py` modified +7/-12 (19 lines); hunks: -25,14 +25,13; -81,7 +80,7 @@ def _reference(taps, fc, norm_w, qkv, k_norm, cos_sin, positio...; symbols: _reference, _worker, far_cache
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_head_gfx950.py` modified +7/-12 (19 lines); hunks: -24,15 +24,14; -96,7 +95,7 @@ def _reference_scores(x, hidden_proj, pred, succ, anchor, ids,...; symbols: _reference_scores, _worker, test_draft_head_in_one_launch_matches_the_vocab_parallel_top16_and_selector
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_mlp_gfx950.py` modified +7/-12 (19 lines); hunks: -22,7 +22,6; -31,7 +30,7; symbols: _plan, _worker, region, test_draft_mlp_half_matches_the_reference_stage_by_stage
+
+```diff
+diff -- tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_draft_layer_gfx950.py
+@@ -23,7 +23,6 @@
+-import socket
+@@ -32,7 +31,7 @@
+-from utils import assert_no_triton_compile, is_cdna4
++from utils import assert_no_triton_compile, file_rendezvous, is_cdna4
+@@ -105,7 +104,7 @@ def _gather(t: torch.Tensor, present) -> list[torch.Tensor]:
+-def _worker(me: int, port: int, prefix: int, present) -> None:
+diff -- tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_pool_gfx950.py
+@@ -22,15 +22,14 @@
+-import socket
+-from utils import is_cdna4
++from utils import file_rendezvous, is_cdna4
+@@ -69,7 +68,7 @@ def pool_kernel(scratch, step, bases, w, PLAN: gl.constexpr, RANK: gl.constexpr)
+-def _worker(me: int, port: int, rows: int, present) -> None:
++def _worker(me: int, init_method: str, rows: int, present) -> None:
+diff -- tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_route_gfx950.py
+@@ -22,14 +22,13 @@
+```
+
+### PR #5052 - perf(monokernel): Muse Spark zero-sentinel handoffs and one-round attention
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/5052
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/muse_spark_monokernel.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/README.md`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attention.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attn_tail.py`, `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/draft_attn.py` 等 28 个文件；关联提交 `4ed6820454a0`
+- 自动提取（不是人工审计）: GitHub files API，38 个文件，+7721/-1416，可读补丁 8947 行。
+
+- `python/tokenspeed/runtime/models/muse_spark_monokernel.py` modified +5/-3 (8 lines); hunks: -388,7 +388,7 @@ class MuseSparkMonokernelState(MonokernelState):; -415,8 +415,10 @@ def __init__(; symbols: MuseSparkMonokernelState, __init__
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_experts.py` modified +2221/-367 (2588 lines)
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_layer_gfx950.py` modified +1421/-145 (1566 lines); hunks: -24,8 +24,11; -37,7 +40,7; symbols: raw_experts, _reference
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attention.py` modified +594/-145 (739 lines); hunks: -34,7 +34,7; -49,24 +49,42; symbols: regions, fixed, zs_handoff, stages
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_experts_gfx950.py` modified +489/-176 (665 lines); hunks: -23,7 +23,6; -32,13 +31,13; symbols: experts_kernel, _picks
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/moe_tail.py` modified +438/-176 (614 lines); hunks: -25,46 +25,115; -73,7 +142,11; symbols: ffn_words, rank_blocks, zs_cmb, fixed
+- `tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/layer.py` modified +388/-126 (514 lines); hunks: -73,17 +73,38; -95,14 +116,17; symbols: _paired_splits, attn_splits, _bases, _head_after_attn
+- `tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_moe_tail_gfx950.py` modified +330/-116 (446 lines); hunks: -23,21 +23,20; -46,6 +45,9; symbols: moe_tail_kernel, _inputs, _crafted_inputs, _check_crafted
+
+```diff
+diff -- python/tokenspeed/runtime/models/muse_spark_monokernel.py
+@@ -388,7 +388,7 @@ class MuseSparkMonokernelState(MonokernelState):
+-    heap bases of the TP8 group, the q | k | v hand-off between launches, the
++    heap bases of the TP8 group, the q | k | v handoff between launches, the
+@@ -415,8 +415,10 @@ def __init__(
+-        # The scratch is on the Iris heap. Nothing clears it: the tags make old
+-        # pairs stale.
++        # The scratch is on the Iris heap, zero when made: a zero-sentinel
+diff -- tokenspeed-kernel/test/amd/gfx950/ops/monokernel/test_muse_spark_layer_gfx950.py
+@@ -24,8 +24,11 @@
++import itertools
+-import socket
++import subprocess
++import sys
++import textwrap
+@@ -37,7 +40,7 @@
+diff -- tokenspeed-kernel-amd/python/tokenspeed_kernel_amd/ops/gfx950/monokernel/muse_spark/attention.py
+@@ -34,7 +34,7 @@
+```
 
 ## 补漏结论
 

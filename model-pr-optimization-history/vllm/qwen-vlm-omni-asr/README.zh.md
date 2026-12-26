@@ -8,62 +8,62 @@
 | `examples/generate/multimodal/qwen2_5_omni/only_thinker.py` | 未匹配到收录的 PR |
 | `examples/generate/multimodal/qwen3_omni/only_thinker.py` | 未匹配到收录的 PR |
 | `examples/pooling/embed/template/dse_qwen2_vl.jinja` | 未匹配到收录的 PR |
-| `examples/pooling/score/template/qwen3_vl_reranker.jinja` | 未匹配到收录的 PR |
+| `examples/pooling/score/template/qwen3_vl_reranker.jinja` | [#31890](https://github.com/vllm-project/vllm/pull/31890) |
 | `recipes/models/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16.yaml` | 未匹配到收录的 PR |
 | `tests/entrypoints/unit_tests/speech_to_text/transcription/test_qwen3_asr_sanitize_prompt.py` | 未匹配到收录的 PR |
 | `tests/model_executor/test_qwen3_asr_mrope.py` | 未匹配到收录的 PR |
-| `tests/model_executor/test_qwen3_omni.py` | [#68099](https://github.com/vllm-project/vllm/pull/68099), [#68200](https://github.com/vllm-project/vllm/pull/68200) |
-| `tests/model_executor/test_qwen3_omni_mrope.py` | 未匹配到收录的 PR |
-| `tests/model_executor/test_qwen3_vl_mrope.py` | [#68270](https://github.com/vllm-project/vllm/pull/68270) |
+| `tests/model_executor/test_qwen3_omni.py` | [#27721](https://github.com/vllm-project/vllm/pull/27721), [#52560](https://github.com/vllm-project/vllm/pull/52560), [#54886](https://github.com/vllm-project/vllm/pull/54886), [#56011](https://github.com/vllm-project/vllm/pull/56011), [#56600](https://github.com/vllm-project/vllm/pull/56600), [#57044](https://github.com/vllm-project/vllm/pull/57044), [#68099](https://github.com/vllm-project/vllm/pull/68099), [#68200](https://github.com/vllm-project/vllm/pull/68200) |
+| `tests/model_executor/test_qwen3_omni_mrope.py` | [#58890](https://github.com/vllm-project/vllm/pull/58890), [#59842](https://github.com/vllm-project/vllm/pull/59842) |
+| `tests/model_executor/test_qwen3_vl_mrope.py` | [#68270](https://github.com/vllm-project/vllm/pull/68270), [#75854](https://github.com/vllm-project/vllm/pull/75854) |
 | `tests/model_executor/test_qwen_vl_triton_warmup.py` | 未匹配到收录的 PR |
-| `tests/models/multimodal/generation/test_qwen2_5_vl.py` | 未匹配到收录的 PR |
+| `tests/models/multimodal/generation/test_qwen2_5_vl.py` | [#40830](https://github.com/vllm-project/vllm/pull/40830), [#47736](https://github.com/vllm-project/vllm/pull/47736), [#48072](https://github.com/vllm-project/vllm/pull/48072), [#66432](https://github.com/vllm-project/vllm/pull/66432) |
 | `tests/models/multimodal/generation/test_qwen2_vl.py` | 未匹配到收录的 PR |
 | `tests/models/multimodal/generation/test_qwen3_asr.py` | [#68083](https://github.com/vllm-project/vllm/pull/68083) |
-| `tests/models/multimodal/generation/test_qwen3_vl.py` | [#68270](https://github.com/vllm-project/vllm/pull/68270), [#68314](https://github.com/vllm-project/vllm/pull/68314) |
+| `tests/models/multimodal/generation/test_qwen3_vl.py` | [#68270](https://github.com/vllm-project/vllm/pull/68270), [#68314](https://github.com/vllm-project/vllm/pull/68314), [#75729](https://github.com/vllm-project/vllm/pull/75729), [#75854](https://github.com/vllm-project/vllm/pull/75854) |
 | `tests/models/multimodal/generation/test_transformers_omni.py` | [#60648](https://github.com/vllm-project/vllm/pull/60648) |
-| `tests/models/multimodal/pooling/test_clef_omni.py` | 未匹配到收录的 PR |
+| `tests/models/multimodal/pooling/test_clef_omni.py` | [#61064](https://github.com/vllm-project/vllm/pull/61064) |
 | `tests/models/multimodal/pooling/test_dse_qwen2_vl.py` | 未匹配到收录的 PR |
 | `tests/models/multimodal/pooling/test_omnievie.py` | [#73071](https://github.com/vllm-project/vllm/pull/73071), [#73364](https://github.com/vllm-project/vllm/pull/73364) |
-| `tests/models/multimodal/pooling/test_qwen3_asr_forced_aligner.py` | 未匹配到收录的 PR |
+| `tests/models/multimodal/pooling/test_qwen3_asr_forced_aligner.py` | [#63274](https://github.com/vllm-project/vllm/pull/63274) |
 | `tests/models/multimodal/processing/test_lfm3_omni.py` | [#65829](https://github.com/vllm-project/vllm/pull/65829) |
 | `tests/models/multimodal/processing/test_mimo_v2_omni.py` | [#66201](https://github.com/vllm-project/vllm/pull/66201) |
-| `tests/models/multimodal/processing/test_qwen2_5_omni.py` | [#66690](https://github.com/vllm-project/vllm/pull/66690) |
-| `tests/models/multimodal/processing/test_qwen2_5_omni_embed.py` | [#68099](https://github.com/vllm-project/vllm/pull/68099), [#68200](https://github.com/vllm-project/vllm/pull/68200) |
-| `tests/models/multimodal/processing/test_qwen2_vl.py` | 未匹配到收录的 PR |
-| `tests/models/multimodal/processing/test_qwen3_asr.py` | 未匹配到收录的 PR |
-| `tests/models/multimodal/processing/test_qwen3_omni.py` | 未匹配到收录的 PR |
-| `tests/models/multimodal/processing/test_qwen3_vl.py` | [#68583](https://github.com/vllm-project/vllm/pull/68583), [#68832](https://github.com/vllm-project/vllm/pull/68832) |
+| `tests/models/multimodal/processing/test_qwen2_5_omni.py` | [#66190](https://github.com/vllm-project/vllm/pull/66190), [#66690](https://github.com/vllm-project/vllm/pull/66690) |
+| `tests/models/multimodal/processing/test_qwen2_5_omni_embed.py` | [#35368](https://github.com/vllm-project/vllm/pull/35368), [#46213](https://github.com/vllm-project/vllm/pull/46213), [#68099](https://github.com/vllm-project/vllm/pull/68099), [#68200](https://github.com/vllm-project/vllm/pull/68200) |
+| `tests/models/multimodal/processing/test_qwen2_vl.py` | [#47736](https://github.com/vllm-project/vllm/pull/47736), [#66432](https://github.com/vllm-project/vllm/pull/66432), [#76150](https://github.com/vllm-project/vllm/pull/76150) |
+| `tests/models/multimodal/processing/test_qwen3_asr.py` | [#57146](https://github.com/vllm-project/vllm/pull/57146) |
+| `tests/models/multimodal/processing/test_qwen3_omni.py` | [#29255](https://github.com/vllm-project/vllm/pull/29255), [#61064](https://github.com/vllm-project/vllm/pull/61064), [#66017](https://github.com/vllm-project/vllm/pull/66017), [#66190](https://github.com/vllm-project/vllm/pull/66190) |
+| `tests/models/multimodal/processing/test_qwen3_vl.py` | [#36136](https://github.com/vllm-project/vllm/pull/36136), [#46026](https://github.com/vllm-project/vllm/pull/46026), [#46305](https://github.com/vllm-project/vllm/pull/46305), [#54380](https://github.com/vllm-project/vllm/pull/54380), [#68583](https://github.com/vllm-project/vllm/pull/68583), [#68832](https://github.com/vllm-project/vllm/pull/68832) |
 | `tests/models/multimodal/processing/test_transformers_omni.py` | [#60648](https://github.com/vllm-project/vllm/pull/60648) |
 | `tests/models/multimodal/test_mimo_v2_omni.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/clef_omni.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/glmasr.py` | [#71298](https://github.com/vllm-project/vllm/pull/71298) |
-| `vllm/model_executor/models/glmasr_utils.py` | [#71298](https://github.com/vllm-project/vllm/pull/71298) |
+| `vllm/model_executor/models/clef_omni.py` | [#61064](https://github.com/vllm-project/vllm/pull/61064), [#66017](https://github.com/vllm-project/vllm/pull/66017), [#66190](https://github.com/vllm-project/vllm/pull/66190) |
+| `vllm/model_executor/models/glmasr.py` | [#31436](https://github.com/vllm-project/vllm/pull/31436), [#31779](https://github.com/vllm-project/vllm/pull/31779), [#32540](https://github.com/vllm-project/vllm/pull/32540), [#40160](https://github.com/vllm-project/vllm/pull/40160), [#71298](https://github.com/vllm-project/vllm/pull/71298) |
+| `vllm/model_executor/models/glmasr_utils.py` | [#31436](https://github.com/vllm-project/vllm/pull/31436), [#31779](https://github.com/vllm-project/vllm/pull/31779), [#71298](https://github.com/vllm-project/vllm/pull/71298) |
 | `vllm/model_executor/models/lfm3_omni.py` | [#65829](https://github.com/vllm-project/vllm/pull/65829), [#68099](https://github.com/vllm-project/vllm/pull/68099), [#68200](https://github.com/vllm-project/vllm/pull/68200), [#70521](https://github.com/vllm-project/vllm/pull/70521) |
 | `vllm/model_executor/models/mimo_v2_omni.py` | [#66201](https://github.com/vllm-project/vllm/pull/66201) |
 | `vllm/model_executor/models/omnievie.py` | [#71616](https://github.com/vllm-project/vllm/pull/71616) |
-| `vllm/model_executor/models/qwen2_5_omni_thinker.py` | [#60648](https://github.com/vllm-project/vllm/pull/60648), [#66690](https://github.com/vllm-project/vllm/pull/66690), [#68099](https://github.com/vllm-project/vllm/pull/68099), [#68200](https://github.com/vllm-project/vllm/pull/68200) |
-| `vllm/model_executor/models/qwen2_5_vl.py` | [#66067](https://github.com/vllm-project/vllm/pull/66067) |
-| `vllm/model_executor/models/qwen2_audio.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/qwen2_vl.py` | [#66067](https://github.com/vllm-project/vllm/pull/66067) |
-| `vllm/model_executor/models/qwen3_asr.py` | [#68099](https://github.com/vllm-project/vllm/pull/68099), [#68831](https://github.com/vllm-project/vllm/pull/68831) |
-| `vllm/model_executor/models/qwen3_asr_forced_aligner.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/qwen3_asr_realtime.py` | [#61031](https://github.com/vllm-project/vllm/pull/61031) |
-| `vllm/model_executor/models/qwen3_omni_moe_thinker.py` | [#60648](https://github.com/vllm-project/vllm/pull/60648), [#67426](https://github.com/vllm-project/vllm/pull/67426), [#68083](https://github.com/vllm-project/vllm/pull/68083), [#68099](https://github.com/vllm-project/vllm/pull/68099), [#68200](https://github.com/vllm-project/vllm/pull/68200), [#68831](https://github.com/vllm-project/vllm/pull/68831) |
-| `vllm/model_executor/models/qwen3_vl.py` | [#66067](https://github.com/vllm-project/vllm/pull/66067), [#68270](https://github.com/vllm-project/vllm/pull/68270), [#68314](https://github.com/vllm-project/vllm/pull/68314), [#68583](https://github.com/vllm-project/vllm/pull/68583), [#68832](https://github.com/vllm-project/vllm/pull/68832), [#70521](https://github.com/vllm-project/vllm/pull/70521), [#71561](https://github.com/vllm-project/vllm/pull/71561), [#71853](https://github.com/vllm-project/vllm/pull/71853) |
-| `vllm/model_executor/models/qwen3_vl_moe.py` | [#68314](https://github.com/vllm-project/vllm/pull/68314) |
+| `vllm/model_executor/models/qwen2_5_omni_thinker.py` | [#15130](https://github.com/vllm-project/vllm/pull/15130), [#16872](https://github.com/vllm-project/vllm/pull/16872), [#17301](https://github.com/vllm-project/vllm/pull/17301), [#17838](https://github.com/vllm-project/vllm/pull/17838), [#23058](https://github.com/vllm-project/vllm/pull/23058), [#24231](https://github.com/vllm-project/vllm/pull/24231), [#24420](https://github.com/vllm-project/vllm/pull/24420), [#26004](https://github.com/vllm-project/vllm/pull/26004), [#27721](https://github.com/vllm-project/vllm/pull/27721), [#27920](https://github.com/vllm-project/vllm/pull/27920), [#30883](https://github.com/vllm-project/vllm/pull/30883), [#32772](https://github.com/vllm-project/vllm/pull/32772), ... (27 total) |
+| `vllm/model_executor/models/qwen2_5_vl.py` | [#12944](https://github.com/vllm-project/vllm/pull/12944), [#13155](https://github.com/vllm-project/vllm/pull/13155), [#13286](https://github.com/vllm-project/vllm/pull/13286), [#13533](https://github.com/vllm-project/vllm/pull/13533), [#13968](https://github.com/vllm-project/vllm/pull/13968), [#14377](https://github.com/vllm-project/vllm/pull/14377), [#15130](https://github.com/vllm-project/vllm/pull/15130), [#15200](https://github.com/vllm-project/vllm/pull/15200), [#15273](https://github.com/vllm-project/vllm/pull/15273), [#16907](https://github.com/vllm-project/vllm/pull/16907), [#16974](https://github.com/vllm-project/vllm/pull/16974), [#17726](https://github.com/vllm-project/vllm/pull/17726), ... (32 total) |
+| `vllm/model_executor/models/qwen2_audio.py` | [#11258](https://github.com/vllm-project/vllm/pull/11258), [#35994](https://github.com/vllm-project/vllm/pull/35994) |
+| `vllm/model_executor/models/qwen2_vl.py` | [#7905](https://github.com/vllm-project/vllm/pull/7905), [#8442](https://github.com/vllm-project/vllm/pull/8442), [#8696](https://github.com/vllm-project/vllm/pull/8696), [#8770](https://github.com/vllm-project/vllm/pull/8770), [#8837](https://github.com/vllm-project/vllm/pull/8837), [#9250](https://github.com/vllm-project/vllm/pull/9250), [#10112](https://github.com/vllm-project/vllm/pull/10112), [#10169](https://github.com/vllm-project/vllm/pull/10169), [#10221](https://github.com/vllm-project/vllm/pull/10221), [#11258](https://github.com/vllm-project/vllm/pull/11258), [#11430](https://github.com/vllm-project/vllm/pull/11430), [#11663](https://github.com/vllm-project/vllm/pull/11663), ... (33 total) |
+| `vllm/model_executor/models/qwen3_asr.py` | [#33312](https://github.com/vllm-project/vllm/pull/33312), [#33410](https://github.com/vllm-project/vllm/pull/33410), [#33644](https://github.com/vllm-project/vllm/pull/33644), [#35415](https://github.com/vllm-project/vllm/pull/35415), [#37247](https://github.com/vllm-project/vllm/pull/37247), [#42478](https://github.com/vllm-project/vllm/pull/42478), [#52824](https://github.com/vllm-project/vllm/pull/52824), [#57146](https://github.com/vllm-project/vllm/pull/57146), [#60979](https://github.com/vllm-project/vllm/pull/60979), [#66097](https://github.com/vllm-project/vllm/pull/66097), [#68099](https://github.com/vllm-project/vllm/pull/68099), [#68831](https://github.com/vllm-project/vllm/pull/68831) |
+| `vllm/model_executor/models/qwen3_asr_forced_aligner.py` | [#63274](https://github.com/vllm-project/vllm/pull/63274), [#66097](https://github.com/vllm-project/vllm/pull/66097) |
+| `vllm/model_executor/models/qwen3_asr_realtime.py` | [#34613](https://github.com/vllm-project/vllm/pull/34613), [#35869](https://github.com/vllm-project/vllm/pull/35869), [#61031](https://github.com/vllm-project/vllm/pull/61031) |
+| `vllm/model_executor/models/qwen3_omni_moe_thinker.py` | [#25550](https://github.com/vllm-project/vllm/pull/25550), [#26608](https://github.com/vllm-project/vllm/pull/26608), [#26815](https://github.com/vllm-project/vllm/pull/26815), [#27705](https://github.com/vllm-project/vllm/pull/27705), [#27721](https://github.com/vllm-project/vllm/pull/27721), [#27920](https://github.com/vllm-project/vllm/pull/27920), [#29255](https://github.com/vllm-project/vllm/pull/29255), [#29828](https://github.com/vllm-project/vllm/pull/29828), [#29896](https://github.com/vllm-project/vllm/pull/29896), [#29974](https://github.com/vllm-project/vllm/pull/29974), [#31007](https://github.com/vllm-project/vllm/pull/31007), [#31790](https://github.com/vllm-project/vllm/pull/31790), ... (46 total) |
+| `vllm/model_executor/models/qwen3_vl.py` | [#24727](https://github.com/vllm-project/vllm/pull/24727), [#24955](https://github.com/vllm-project/vllm/pull/24955), [#25337](https://github.com/vllm-project/vllm/pull/25337), [#25347](https://github.com/vllm-project/vllm/pull/25347), [#25557](https://github.com/vllm-project/vllm/pull/25557), [#25646](https://github.com/vllm-project/vllm/pull/25646), [#25648](https://github.com/vllm-project/vllm/pull/25648), [#25788](https://github.com/vllm-project/vllm/pull/25788), [#26000](https://github.com/vllm-project/vllm/pull/26000), [#27104](https://github.com/vllm-project/vllm/pull/27104), [#27705](https://github.com/vllm-project/vllm/pull/27705), [#28663](https://github.com/vllm-project/vllm/pull/28663), ... (41 total) |
+| `vllm/model_executor/models/qwen3_vl_moe.py` | [#24727](https://github.com/vllm-project/vllm/pull/24727), [#24955](https://github.com/vllm-project/vllm/pull/24955), [#25300](https://github.com/vllm-project/vllm/pull/25300), [#26000](https://github.com/vllm-project/vllm/pull/26000), [#42394](https://github.com/vllm-project/vllm/pull/42394), [#42716](https://github.com/vllm-project/vllm/pull/42716), [#43272](https://github.com/vllm-project/vllm/pull/43272), [#44863](https://github.com/vllm-project/vllm/pull/44863), [#59853](https://github.com/vllm-project/vllm/pull/59853), [#68314](https://github.com/vllm-project/vllm/pull/68314) |
 | `vllm/model_executor/warmup/qwen_vl_triton_warmup.py` | 未匹配到收录的 PR |
 | `vllm/models/muse_spark/common/omni.py` | 未匹配到收录的 PR |
 | `vllm/transformers_utils/configs/lfm3_omni.py` | [#65829](https://github.com/vllm-project/vllm/pull/65829) |
 | `vllm/transformers_utils/configs/mimo_v2_omni.py` | 未匹配到收录的 PR |
 | `vllm/transformers_utils/processors/lfm3_omni.py` | [#65829](https://github.com/vllm-project/vllm/pull/65829) |
-| `vllm/transformers_utils/processors/mimo_v2_omni.py` | 未匹配到收录的 PR |
+| `vllm/transformers_utils/processors/mimo_v2_omni.py` | [#43117](https://github.com/vllm-project/vllm/pull/43117) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 22
-- 原文档显式引用补充 PR 数: 163
-- 当前文档总 PR 数: 185
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 173
+- 原文档显式引用补充 PR 数: 16
+- 当前文档总 PR 数: 189
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -256,6 +256,10 @@
 | 2026-12-09 | [#71616](https://github.com/vllm-project/vllm/pull/71616) | merged | [Model] Add OmniEVIE-4B support | `vllm/model_executor/models/omnievie.py` |
 | 2026-12-09 | [#73071](https://github.com/vllm-project/vllm/pull/73071) | merged | [CI] Move the OmniEVIE tests into their own module so the ColQwen3.5 … | `tests/models/multimodal/pooling/test_omnievie.py` |
 | 2026-12-10 | [#73364](https://github.com/vllm-project/vllm/pull/73364) | merged | [CI] Encode the OmniEVIE prefix test requests separately so they run with the same batch shape | `tests/models/multimodal/pooling/test_omnievie.py` |
+| 2026-12-16 | [#62043](https://github.com/vllm-project/vllm/pull/62043) | merged | [Bugfix][Qwen3-Omni] Pass prefix to thinker lm_head so quant configs match it | `vllm/model_executor/models/qwen3_omni_moe_thinker.py` |
+| 2026-12-19 | [#75729](https://github.com/vllm-project/vllm/pull/75729) | merged | [Bugfix][Model] Fix mixed images and prompt embeddings in Qwen3-VL and Cohere Compass | `vllm/model_executor/models/qwen3_vl.py`, `tests/models/multimodal/generation/test_qwen3_vl.py` |
+| 2026-12-22 | [#76150](https://github.com/vllm-project/vllm/pull/76150) | merged | [Model] Honor max_video_tokens in Qwen2-VL memory profiling | `tests/models/multimodal/processing/test_qwen2_vl.py`, `vllm/model_executor/models/qwen2_vl.py` |
+| 2026-12-25 | [#75854](https://github.com/vllm-project/vllm/pull/75854) | merged | [Bugfix][Multimodal] Preserve Qwen3-VL M-RoPE positions across pruned video chunks | `tests/model_executor/test_qwen3_vl_mrope.py`, `tests/models/multimodal/generation/test_qwen3_vl.py`, `vllm/model_executor/models/qwen3_vl.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -6270,6 +6274,116 @@ diff -- tests/models/multimodal/pooling/test_omnievie.py
 - 提取文件（未人工审阅）:
   - tests: `tests/models/multimodal/pooling/test_omnievie.py` modified +7/-5
 - 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/pooling/test_omnievie.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #62043 - [Bugfix][Qwen3-Omni] Pass prefix to thinker lm_head so quant configs match it
+
+- 链接: https://github.com/vllm-project/vllm/pull/62043
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/qwen3_omni_moe_thinker.py`；关联提交 `d61fe4ec6515`
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+4/-1，可读补丁 12 行。
+
+- `vllm/model_executor/models/qwen3_omni_moe_thinker.py` modified +4/-1 (5 lines); hunks: -1289,7 +1289,10 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: st...; symbols: __init__
+
+```diff
+diff -- vllm/model_executor/models/qwen3_omni_moe_thinker.py
+@@ -1289,7 +1289,10 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = ""):
+-                config.vocab_size, config.hidden_size, quant_config=quant_config
++                config.vocab_size,
++                config.hidden_size,
++                quant_config=quant_config,
++                prefix=maybe_prefix(prefix, "lm_head"),
+```
+
+### PR #75729 - [Bugfix][Model] Fix mixed images and prompt embeddings in Qwen3-VL and Cohere Compass
+
+- 链接: https://github.com/vllm-project/vllm/pull/75729
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/generation/test_qwen3_vl.py`, `vllm/model_executor/models/qwen3_vl.py`；关联提交 `0de17f47d85b`
+- 自动提取（不是人工审计）: GitHub files API，4 个文件，+96/-83，可读补丁 267 行。
+
+- `vllm/model_executor/models/qwen3_vl.py` modified +6/-41 (47 lines); hunks: -163,6 +163,7; -1744,6 +1745,7 @@ class Qwen3VLForConditionalGeneration(; symbols: Qwen3VLForConditionalGeneration, _recompute_mrope_positions, embed_multimodal, _compute_deepstack_embeds
+- `tests/models/multimodal/generation/test_qwen3_vl.py` modified +36/-0 (36 lines); hunks: -5,10 +5,13; -42,6 +45,39 @@ def qwen3_vl_chat_template(*query: str) -> str:; symbols: qwen3_vl_chat_template, test_deepstack_image_with_prompt_embeds, embed, generate
+
+```diff
+diff -- vllm/model_executor/models/qwen3_vl.py
+@@ -163,6 +163,7 @@
++    DeepStackEmbeddingMixin,
+@@ -1744,6 +1745,7 @@ class Qwen3VLForConditionalGeneration(
++    DeepStackEmbeddingMixin,
+@@ -2629,6 +2631,10 @@ def _recompute_mrope_positions(
++            if getattr(mm, "modality", None) == "prompt_embeds":
++                # Passthrough text has no appended visual position channels.
+diff -- tests/models/multimodal/generation/test_qwen3_vl.py
+@@ -5,10 +5,13 @@
++from PIL import Image
++from vllm.multimodal.utils import encode_image_url
++from vllm.utils.serial_utils import tensor2base64
+@@ -42,6 +45,39 @@ def qwen3_vl_chat_template(*query: str) -> str:
++@pytest.mark.core_model
++@pytest.mark.parametrize("model_id", [MODEL, "CohereLabs/North-Micro-Vision-Instruct"])
+```
+
+### PR #76150 - [Model] Honor max_video_tokens in Qwen2-VL memory profiling
+
+- 链接: https://github.com/vllm-project/vllm/pull/76150
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/processing/test_qwen2_vl.py`, `vllm/model_executor/models/qwen2_vl.py`；关联提交 `7412eac81237`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+48/-0，可读补丁 62 行。
+
+- `tests/models/multimodal/processing/test_qwen2_vl.py` modified +34/-0 (34 lines); hunks: -463,6 +463,40 @@ def test_max_video_tokens_fills_context(; symbols: test_max_video_tokens_fills_context, test_max_video_tokens_honors_video_token_cap
+- `vllm/model_executor/models/qwen2_vl.py` modified +14/-0 (14 lines); hunks: -1322,6 +1322,20 @@ def frames_on_smaller_canvas() -> tuple[ImageSize, int]:; symbols: frames_on_smaller_canvas
+
+```diff
+diff -- tests/models/multimodal/processing/test_qwen2_vl.py
+@@ -463,6 +463,40 @@ def test_max_video_tokens_fills_context(
++@pytest.mark.parametrize(
++    ("mm_processor_kwargs", "expected"),
++    [
++        ({"cap_pixels_per_frame": True, "max_video_tokens": 4096}, 3686),
++        ({"cap_pixels_per_frame": True, "max_video_tokens": 8192}, 7372),
++        ({"cap_pixels_per_frame": True, "max_video_tokens": 32768}, 20000),
+diff -- vllm/model_executor/models/qwen2_vl.py
+@@ -1322,6 +1322,20 @@ def frames_on_smaller_canvas() -> tuple[ImageSize, int]:
++        video_processor = getattr(self.get_hf_processor(), "video_processor", None)
++        videos_kwargs = self._merge_and_resolve_mm_processor_kwargs({}).get(
++            "videos_kwargs", {}
++        )
++        cap_enabled = videos_kwargs.get(
++            "cap_pixels_per_frame",
+```
+
+### PR #75854 - [Bugfix][Multimodal] Preserve Qwen3-VL M-RoPE positions across pruned video chunks
+
+- 链接: https://github.com/vllm-project/vllm/pull/75854
+- 状态/时间: merged / 2026-12-25
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/model_executor/test_qwen3_vl_mrope.py`, `tests/models/multimodal/generation/test_qwen3_vl.py`, `vllm/model_executor/models/qwen2_5_vl.py`, `vllm/model_executor/models/qwen3_vl.py`；关联提交 `fbad252b9dd2`
+- 自动提取（不是人工审计）: GitHub files API，11 个文件，+239/-78，可读补丁 585 行。
+
+- `tests/model_executor/test_qwen3_vl_mrope.py` modified +121/-0 (121 lines); hunks: -14,6 +14,7; -446,3 +447,123 @@ def test_pruned_video_prefix_cache_hit_matches_recompute(; symbols: test_pruned_video_prefix_cache_hit_matches_recompute, _video_embedding, test_pruned_video_chunked_prefill, test_two_pruned_videos_single_prefill
+- `tests/models/multimodal/generation/test_qwen3_vl.py` modified +18/-4 (22 lines); hunks: -111,12 +111,21 @@ def max_logprob_gap(miss: CompletionOutput, hit: Completio...; -141,6 +150,8 @@ def test_qwen3_vl_pruned_video_prefix_cache_hit(; symbols: max_logprob_gap, test_qwen3_vl_pruned_video_prefix_cache_hit
+- `vllm/model_executor/models/qwen3_vl.py` modified +12/-1 (13 lines); hunks: -2560,6 +2560,8 @@ def recompute_mrope_positions(; -2575,6 +2577,8 @@ def recompute_mrope_positions(; symbols: recompute_mrope_positions, _recompute_mrope_positions
+- `vllm/model_executor/models/qwen2_5_vl.py` modified +4/-0 (4 lines); hunks: -73,6 +73,7; -1581,6 +1582,8 @@ def recompute_mrope_positions(; symbols: recompute_mrope_positions
+
+```diff
+diff -- tests/model_executor/test_qwen3_vl_mrope.py
+@@ -14,6 +14,7 @@
++from vllm.multimodal.utils import get_mm_embedding_ranges
+@@ -446,3 +447,123 @@ def test_pruned_video_prefix_cache_hit_matches_recompute(
++def _video_embedding(
++    ids: torch.Tensor, positions: torch.Tensor, span: PlaceholderRange
++) -> torch.Tensor:
++    start, end = span.offset, span.offset + span.length
+diff -- tests/models/multimodal/generation/test_qwen3_vl.py
+@@ -111,12 +111,21 @@ def max_logprob_gap(miss: CompletionOutput, hit: CompletionOutput) -> float:
+-    "video_pruning_method,video_pruning_rate",
+-    [("evs", 0.0), ("evs", 0.5), ("vidcom2", 0.5)],
+-    ids=["unpruned", "evs-0.5", "vidcom2-0.5"],
++    "video_pruning_method,video_pruning_rate,chunk_size",
++    [
++        ("evs", 0.0, None),
+diff -- vllm/model_executor/models/qwen3_vl.py
+@@ -2560,6 +2560,8 @@ def recompute_mrope_positions(
+```
 
 ## 补漏结论
 

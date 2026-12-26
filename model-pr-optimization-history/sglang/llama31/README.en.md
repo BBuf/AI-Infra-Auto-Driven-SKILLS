@@ -5,7 +5,7 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `docs/cookbook/autoregressive/Meta/Llama3.1.mdx` | no retained PR matched this path |
-| `docs/src/snippets/autoregressive/llama31-deployment.jsx` | no retained PR matched this path |
+| `docs/src/snippets/configs/meta-llama/llama31.jsx` | no retained PR matched this path |
 | `examples/chat_template/tool_chat_template_llama3.1_json.jinja` | [#13935](https://github.com/sgl-project/sglang/pull/13935) |
 | `test/manual/quant/kv_cache_scales_llama3_1_8b.json` | no retained PR matched this path |
 | `test/registered/cpu/test_llama31_8b.py` | no retained PR matched this path |
@@ -13,7 +13,7 @@
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
 - Git-traced PRs: 1
 - Extra PRs preserved from existing docs: 12
 - Total PRs in this document: 13

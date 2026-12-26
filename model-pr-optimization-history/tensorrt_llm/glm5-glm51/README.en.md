@@ -1,4 +1,24 @@
-# TensorRT-LLM GLM-5 Series (5/5.1/5.2/5.3-Flash) Model PR Optimization History
+# TensorRT-LLM GLM-5 Series Model PR Optimization History
+
+## 2026-12-26 · Why GLM-5.2 skips the four-B300 target in deterministic mode
+
+[PR #24355](https://github.com/NVIDIA/TensorRT-LLM/pull/24355) merged on 2026-12-21 at 07:11:37 UTC.
+Reviewed the complete 29-line diff at `227bb83c38f98e5a0ec351fe2b4f942b334c935e` (2 files, +7/−0).
+
+On four B300s, the GLM-5.2 NVFP4 TEP4 target splits attention across four ranks and shards the experts four ways.
+Its [fused FC2 epilogue](https://github.com/NVIDIA/TensorRT-LLM/blob/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f/tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_103__tep4/kernels/moe/moe_grouped_gemm_finalize_fusion.py#L37-L45) adds several experts’ contributions to the same token row with BF16 atomics.
+The order can vary between runs, changing the rounding.
+
+[ModelConfig](https://github.com/NVIDIA/TensorRT-LLM/blob/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f/tensorrt_llm/_torch/model_config.py#L768-L772) sets `moe_disable_finalize_fusion` when either `FORCE_DETERMINISTIC=1` or `FORCE_MOE_KERNEL_DETERMINISTIC=1`.
+After the checkpoint checks pass, [routing.py](https://github.com/NVIDIA/TensorRT-LLM/blob/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f/tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/routing.py#L412-L437) (+5/−0) now raises `NoTarget` if that flag is set.
+The [resolver](https://github.com/NVIDIA/TensorRT-LLM/blob/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f/tensorrt_llm/_torch/modeling_v2/_router_index.py#L601-L643) returns `None` in `auto` so the engine uses the built-in model. In `require` it raises `ValueError`.
+
+The [CPU regression test](https://github.com/NVIDIA/TensorRT-LLM/blob/227bb83c38f98e5a0ec351fe2b4f942b334c935e/tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/test_routing.py#L981-L1019) (+2/−0) starts with one `full` indexer followed by 77 `shared` layers.
+That configuration selects TEP4. Flipping just the fusion flag makes `auto` decline it.
+
+**Local check.** Ran the extracted routing logic on CPU with SM103, FP8 KV, no speculation and stubbed device, checkpoint metadata and target classes.
+With either switch set alone, the parent selected TEP4 in both modes. The merge and `84054dc4` returned `None` in `auto` and raised `ValueError` in `require`.
+With both switches unset, all three revisions selected TEP4 in both modes. This checks target selection only. No GPU kernels ran.
 
 ## Implementation File Coverage
 
@@ -84,14 +104,14 @@
 | `tensorrt_llm/_torch/modeling_v2/models/glm5_next/glm_5_3_flash_nvfp4__sm_10x__tp4/csrc/gemm.cpp` | [#21019](https://github.com/NVIDIA/TensorRT-LLM/pull/21019) |
 | `tensorrt_llm/_torch/modeling_v2/models/glm5_next/glm_5_3_flash_nvfp4__sm_10x__tp4/csrc/gemm.h` | [#21019](https://github.com/NVIDIA/TensorRT-LLM/pull/21019) |
 | `tensorrt_llm/_torch/modeling_v2/models/glm5_next/glm_5_3_flash_nvfp4__sm_10x__tp4/csrc/kernels/allreduce.cu` | [#21019](https://github.com/NVIDIA/TensorRT-LLM/pull/21019) |
-| ... | 887 more files omitted from table; all were used for git tracing. |
+| ... | 894 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
-- Git-traced PRs: 41
+- Git timeline checked through [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f) on 2026-12-26
+- Git-traced PRs: 43
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 41
+- Total PRs in this document: 43
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -140,6 +160,8 @@
 | 2026-12-07 | [#23370](https://github.com/NVIDIA/TensorRT-LLM/pull/23370) | merged | [None][test] Add GLM-5.3-Flash NVFP4 AgentX and FP8 ModelingV2 GB300 perf-sanity cases | `tests/scripts/perf-sanity/aggregated/gb300_glm53_flash_nvfp4_agentx_grace_blackwell.yaml`, `tests/scripts/perf-sanity/aggregated/gb300_glm53_flash_fp8_grace_blackwell.yaml` |
 | 2026-12-10 | [#22499](https://github.com/NVIDIA/TensorRT-LLM/pull/22499) | merged | [TRTLLM-14889][feat] Qualify GLM-5 (DSA + FP8 block-scale MoE) on SM90 for MX | `tests/unittest/_torch/pyexecutor/test_model_loader_mx_glm5.py`, `tensorrt_llm/_torch/models/checkpoints/mx/model_loading.py`, `tensorrt_llm/_torch/weight_sharing/post_transform_profiles.py` |
 | 2026-12-11 | [#23608](https://github.com/NVIDIA/TensorRT-LLM/pull/23608) | merged | [TRTLLM-18573][fix] Restore GLM-5.2 NVFP4 high-throughput warmup | `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/attention/backend.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/moe/megamoe.py` |
+| 2026-12-15 | [#23479](https://github.com/NVIDIA/TensorRT-LLM/pull/23479) | merged | [None][feat] Support BF16 weight loading and allow_partial_loading in Glm5Next | `tensorrt_llm/_torch/models/modeling_glm5_next.py`, `tensorrt_llm/_torch/models/modeling_glm5_next_vision.py`, `tests/unittest/_torch/modeling/test_glm5_next_contracts.py` |
+| 2026-12-21 | [#24355](https://github.com/NVIDIA/TensorRT-LLM/pull/24355) | merged | [#24354][fix] Respect FORCE_DETERMINISTIC when routing GLM-5.2 on B300 | `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/routing.py`, `tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/test_routing.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1638,6 +1660,62 @@ diff -- tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107
 - Extracted files (not manually reviewed):
   - runtime: `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/attention/backend.py` modified +16/-6; `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/modeling.py` modified +2/-0; `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/moe/megamoe.py` modified +2/-0
 - Risk and verification: Runtime changes concentrate in `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/attention/backend.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/glm_5_2_nvfp4__sm_107__high_throughput/ops/moe/megamoe.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #23479 - [None][feat] Support BF16 weight loading and allow_partial_loading in Glm5Next
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23479
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_glm5_next.py`, `tensorrt_llm/_torch/models/modeling_glm5_next_vision.py`, `tests/unittest/_torch/modeling/test_glm5_next_contracts.py`; associated commits `52cf057266a6`
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +743/-48, 979 patch lines available.
+
+- `tensorrt_llm/_torch/models/modeling_glm5_next.py` modified +280/-43 (323 lines); hunks: -56,7 +56,7; -640,20 +640,83 @@ def requires_kv_cache_manager_v2(pretrained_config: Any =...; symbols: requires_kv_cache_manager_v2, _load_device, pre_reload_weights, post_load_weights
+- `tensorrt_llm/_torch/models/modeling_glm5_next_vision.py` modified +46/-5 (51 lines); hunks: -345,6 +345,7 @@ def __init__(self, model_config: ModelConfig[PretrainedConfi...; -353,6 +354,10 @@ def __init__(self, model_config: ModelConfig[PretrainedConf...; symbols: __init__, project_merged, _refresh_downsample_weight, post_load_weights
+- `tests/unittest/_torch/modeling/test_glm5_next_contracts.py` modified +417/-0 (417 lines); hunks: -1895,3 +1895,420 @@ def set_batch(num_tokens, seed):; symbols: set_batch, test_glm5_next_bf16_and_partial_loading, _FakeKDA, __init__
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_glm5_next.py
+@@ -56,7 +56,7 @@
+-from ..modules.linear import Linear, TensorParallelMode
++from ..modules.linear import Linear, NVFP4LinearMethod, TensorParallelMode
+@@ -640,20 +640,83 @@ def requires_kv_cache_manager_v2(pretrained_config: Any = None) -> bool:
++    def _load_device(self) -> torch.device:
++        return torch.device("cuda", torch.cuda.current_device())
++    def pre_reload_weights(self) -> None:
+diff -- tensorrt_llm/_torch/models/modeling_glm5_next_vision.py
+@@ -345,6 +345,7 @@ def __init__(self, model_config: ModelConfig[PretrainedConfig]) -> None:
++        local_context_dim = context_dim // mapping.tp_size
+@@ -353,6 +354,10 @@ def __init__(self, model_config: ModelConfig[PretrainedConfig]) -> None:
++            fused_weight_shard_indices_mapping={
++                "gate": (0, local_context_dim),
++                "up": (local_context_dim, local_context_dim),
++            },
+diff -- tests/unittest/_torch/modeling/test_glm5_next_contracts.py
+@@ -1895,3 +1895,420 @@ def set_batch(num_tokens, seed):
+```
+
+### PR #24355 - [#24354][fix] Respect FORCE_DETERMINISTIC when routing GLM-5.2 on B300
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/24355
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/routing.py`, `tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/test_routing.py`; associated commits `227bb83c38f9`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +7/-0, 21 patch lines available.
+
+- `tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/routing.py` modified +5/-0 (5 lines); hunks: -424,6 +424,11 @@ def route(; symbols: route
+- `tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/test_routing.py` modified +2/-0 (2 lines); hunks: -1011,6 +1011,8 @@ def test_tep4_requires_indexer_schedule(; symbols: test_tep4_requires_indexer_schedule
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/glm_moe_dsa/routing.py
+@@ -424,6 +424,11 @@ def route(
++            if model_config.moe_disable_finalize_fusion:
++                raise NoTarget(
++                    "ModelingV2Glm52Nvfp4Sm103Tep4 requires the fused MoE finalize "
++                    "(moe_disable_finalize_fusion / FORCE_DETERMINISTIC is not supported)"
++                )
+diff -- tests/unittest/_torch/modeling_v2/models/glm_moe_dsa/test_routing.py
+@@ -1011,6 +1011,8 @@ def test_tep4_requires_indexer_schedule(
++        model_config.moe_disable_finalize_fusion = True
++        assert modeling_v2_resolve(model_config, _llm_args("auto")) is None
+```
 
 ## Gap-Closure Notes
 

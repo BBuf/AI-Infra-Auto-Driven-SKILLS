@@ -5,18 +5,18 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `rust/src/parser/src/unified/hy/hy_v3.rs` | no retained PR matched this path |
-| `tests/reasoning/test_hy_v3_reasoning_parser.py` | no retained PR matched this path |
-| `tests/tool_parsers/test_hy_v3_tool_parser.py` | no retained PR matched this path |
-| `vllm/model_executor/models/hy_v3.py` | no retained PR matched this path |
-| `vllm/model_executor/models/hy_v3_mtp.py` | no retained PR matched this path |
-| `vllm/reasoning/hy_v3_reasoning_parser.py` | no retained PR matched this path |
-| `vllm/tool_parsers/hy_v3_tool_parser.py` | no retained PR matched this path |
+| `tests/reasoning/test_hy_v3_reasoning_parser.py` | [#40681](https://github.com/vllm-project/vllm/pull/40681) |
+| `tests/tool_parsers/test_hy_v3_tool_parser.py` | [#40681](https://github.com/vllm-project/vllm/pull/40681) |
+| `vllm/model_executor/models/hy_v3.py` | [#40681](https://github.com/vllm-project/vllm/pull/40681) |
+| `vllm/model_executor/models/hy_v3_mtp.py` | [#40681](https://github.com/vllm-project/vllm/pull/40681) |
+| `vllm/reasoning/hy_v3_reasoning_parser.py` | [#40681](https://github.com/vllm-project/vllm/pull/40681), [#47192](https://github.com/vllm-project/vllm/pull/47192) |
+| `vllm/tool_parsers/hy_v3_tool_parser.py` | [#40681](https://github.com/vllm-project/vllm/pull/40681), [#47192](https://github.com/vllm-project/vllm/pull/47192) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 0
-- Extra PRs preserved from existing docs: 2
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 2
+- Extra PRs preserved from existing docs: 0
 - Total PRs in this document: 2
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

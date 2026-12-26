@@ -5,7 +5,7 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx` | [#56374](https://github.com/sgl-project/sglang/pull/56374) |
-| `docs/src/snippets/autoregressive/llada-21-deployment.jsx` | [#56374](https://github.com/sgl-project/sglang/pull/56374) |
+| `docs/src/snippets/configs/inclusionAI/llada-21.jsx` | 未匹配到收录的 PR |
 | `python/sglang/srt/hardware_backend/npu/attention/ascend_llada2_cfg_backend.py` | [#51069](https://github.com/sgl-project/sglang/pull/51069) |
 | `python/sglang/srt/layers/attention/llada2_cfg_flashinfer_backend.py` | 未匹配到收录的 PR |
 | `python/sglang/srt/models/llada2.py` | [#18485](https://github.com/sgl-project/sglang/pull/18485), [#27127](https://github.com/sgl-project/sglang/pull/27127), [#31768](https://github.com/sgl-project/sglang/pull/31768), [#31772](https://github.com/sgl-project/sglang/pull/31772), [#43654](https://github.com/sgl-project/sglang/pull/43654) |
@@ -15,7 +15,7 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
 - git 追溯 PR 数: 9
 - 原文档显式引用补充 PR 数: 34
 - 当前文档总 PR 数: 43

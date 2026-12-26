@@ -5,15 +5,15 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `examples/ray_serving/elastic_ep/serve_deepseek_v2.sh` | 未匹配到收录的 PR |
-| `examples/tool_chat_template_deepseekv3.jinja` | 未匹配到收录的 PR |
-| `examples/tool_chat_template_deepseekv31.jinja` | 未匹配到收录的 PR |
+| `examples/tool_chat_template_deepseekv3.jinja` | [#17784](https://github.com/vllm-project/vllm/pull/17784) |
+| `examples/tool_chat_template_deepseekv31.jinja` | [#23454](https://github.com/vllm-project/vllm/pull/23454) |
 | `recipes/models/deepseek-ai/DeepSeek-R1.yaml` | 未匹配到收录的 PR |
 | `recipes/models/deepseek-ai/DeepSeek-V3.yaml` | 未匹配到收录的 PR |
 | `rust/src/parser/src/reasoning/deepseek_r1.rs` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/DeepSeek-R1-DP.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/DeepSeek-R1-DP_MI355.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/DeepSeek-R1-TP.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/DeepSeek-R1-TP_MI355.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/DeepSeek-R1-DP.yaml` | [#30356](https://github.com/vllm-project/vllm/pull/30356) |
+| `tests/evals/gsm8k/configs/DeepSeek-R1-DP_MI355.yaml` | [#59666](https://github.com/vllm-project/vllm/pull/59666) |
+| `tests/evals/gsm8k/configs/DeepSeek-R1-TP.yaml` | [#30356](https://github.com/vllm-project/vllm/pull/30356) |
+| `tests/evals/gsm8k/configs/DeepSeek-R1-TP_MI355.yaml` | [#59666](https://github.com/vllm-project/vllm/pull/59666) |
 | `tests/evals/gsm8k/configs/models-h200-deepseek-r1-dp.txt` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/models-h200-deepseek-r1-tp.txt` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/models-h200-deepseek-v32-dp.txt` | 未匹配到收录的 PR |
@@ -23,22 +23,22 @@
 | `tests/evals/gsm8k/configs/models-mi355-deepseek-v32-dp.txt` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/models-mi355-deepseek-v32-tp.txt` | 未匹配到收录的 PR |
 | `tests/model_executor/test_deepseek_v2_sequence_parallel.py` | 未匹配到收录的 PR |
-| `tests/reasoning/test_deepseekv3_reasoning_parser.py` | 未匹配到收录的 PR |
-| `tests/tool_parsers/test_deepseekv31_tool_parser.py` | 未匹配到收录的 PR |
-| `tests/tool_parsers/test_deepseekv32_tool_parser.py` | 未匹配到收录的 PR |
-| `tests/tool_parsers/test_deepseekv3_tool_parser.py` | [#48367](https://github.com/vllm-project/vllm/pull/48367) |
-| `vllm/model_executor/models/deepseek_mtp.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/deepseek_v2.py` | [#68948](https://github.com/vllm-project/vllm/pull/68948) |
+| `tests/reasoning/test_deepseekv3_reasoning_parser.py` | [#25589](https://github.com/vllm-project/vllm/pull/25589), [#58626](https://github.com/vllm-project/vllm/pull/58626) |
+| `tests/tool_parsers/test_deepseekv31_tool_parser.py` | [#60362](https://github.com/vllm-project/vllm/pull/60362) |
+| `tests/tool_parsers/test_deepseekv32_tool_parser.py` | [#33703](https://github.com/vllm-project/vllm/pull/33703), [#36056](https://github.com/vllm-project/vllm/pull/36056), [#41198](https://github.com/vllm-project/vllm/pull/41198), [#41801](https://github.com/vllm-project/vllm/pull/41801), [#43019](https://github.com/vllm-project/vllm/pull/43019), [#43255](https://github.com/vllm-project/vllm/pull/43255) |
+| `tests/tool_parsers/test_deepseekv3_tool_parser.py` | [#48367](https://github.com/vllm-project/vllm/pull/48367), [#60362](https://github.com/vllm-project/vllm/pull/60362) |
+| `vllm/model_executor/models/deepseek_mtp.py` | [#25896](https://github.com/vllm-project/vllm/pull/25896), [#29545](https://github.com/vllm-project/vllm/pull/29545), [#38684](https://github.com/vllm-project/vllm/pull/38684), [#38870](https://github.com/vllm-project/vllm/pull/38870), [#48036](https://github.com/vllm-project/vllm/pull/48036) |
+| `vllm/model_executor/models/deepseek_v2.py` | [#13833](https://github.com/vllm-project/vllm/pull/13833), [#23971](https://github.com/vllm-project/vllm/pull/23971), [#24119](https://github.com/vllm-project/vllm/pull/24119), [#25896](https://github.com/vllm-project/vllm/pull/25896), [#25999](https://github.com/vllm-project/vllm/pull/25999), [#26456](https://github.com/vllm-project/vllm/pull/26456), [#26465](https://github.com/vllm-project/vllm/pull/26465), [#26670](https://github.com/vllm-project/vllm/pull/26670), [#26763](https://github.com/vllm-project/vllm/pull/26763), [#27532](https://github.com/vllm-project/vllm/pull/27532), [#27568](https://github.com/vllm-project/vllm/pull/27568), [#28968](https://github.com/vllm-project/vllm/pull/28968), ... (31 total) |
 | `vllm/reasoning/deepseek_r1_reasoning_parser.py` | 未匹配到收录的 PR |
-| `vllm/tool_parsers/deepseekv31_tool_parser.py` | 未匹配到收录的 PR |
+| `vllm/tool_parsers/deepseekv31_tool_parser.py` | [#60362](https://github.com/vllm-project/vllm/pull/60362) |
 | `vllm/tool_parsers/deepseekv32_engine_tool_parser.py` | 未匹配到收录的 PR |
-| `vllm/tool_parsers/deepseekv3_tool_parser.py` | [#48367](https://github.com/vllm-project/vllm/pull/48367) |
+| `vllm/tool_parsers/deepseekv3_tool_parser.py` | [#48367](https://github.com/vllm-project/vllm/pull/48367), [#60362](https://github.com/vllm-project/vllm/pull/60362) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 2
-- 原文档显式引用补充 PR 数: 60
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 47
+- 原文档显式引用补充 PR 数: 15
 - 当前文档总 PR 数: 62
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
@@ -905,16 +905,16 @@ diff -- vllm/tool_parsers/deepseekv32_tool_parser.py
 - 链接: https://github.com/vllm-project/vllm/pull/24972
 - 状态/时间: closed / 2026-02-07
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 15 个文件，+214/-11，可读 patch 330 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `tests/reasoning/test_deepseekv3_reasoning_parser.py` added +73/-0 (73 lines); hunks: -0,0 +1,73; symbols: tokenizer, test_parser_selection, test_identity_reasoning_parser_basic，涉及 `tokenizer, test_parser_selection, test_identity_reasoning_parser_basic`；`vllm/reasoning/deepseek_v3_reasoning_parser.py` added +64/-0 (64 lines); hunks: -0,0 +1,64; symbols: DeepSeekV3ReasoningParser, __init__, is_reasoning_end, extract_content_ids，涉及 `DeepSeekV3ReasoningParser, __init__, is_reasoning_end`；`vllm/reasoning/identity_reasoning_parser.py` added +59/-0 (59 lines); hunks: -0,0 +1,59; symbols: IdentityReasoningParser, __init__, is_reasoning_end, extract_content_ids，涉及 `IdentityReasoningParser, __init__, is_reasoning_end`；`vllm/entrypoints/openai/serving_chat.py` modified +4/-2 (6 lines); hunks: -527,7 +527,8 @@ async def chat_completion_stream_generator(; -1230,7 +1231,8 @@ async def chat_completion_full_generator(; symbols: chat_completion_stream_generator, chat_completion_full_generator，涉及 `chat_completion_stream_generator, chat_completion_full_generator`。
-- 代码 diff 细节:
-  - `tests/reasoning/test_deepseekv3_reasoning_parser.py` added +73/-0 (73 lines); hunks: -0,0 +1,73; symbols: tokenizer, test_parser_selection, test_identity_reasoning_parser_basic
-  - `vllm/reasoning/deepseek_v3_reasoning_parser.py` added +64/-0 (64 lines); hunks: -0,0 +1,64; symbols: DeepSeekV3ReasoningParser, __init__, is_reasoning_end, extract_content_ids
-  - `vllm/reasoning/identity_reasoning_parser.py` added +59/-0 (59 lines); hunks: -0,0 +1,59; symbols: IdentityReasoningParser, __init__, is_reasoning_end, extract_content_ids
-  - `vllm/entrypoints/openai/serving_chat.py` modified +4/-2 (6 lines); hunks: -527,7 +527,8 @@ async def chat_completion_stream_generator(; -1230,7 +1231,8 @@ async def chat_completion_full_generator(; symbols: chat_completion_stream_generator, chat_completion_full_generator
-  - `vllm/reasoning/__init__.py` modified +4/-0 (4 lines); hunks: -3,10 +3,12; -15,6 +17,8
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，15 个文件，+214/-11，可读补丁 330 行。
+
+- `tests/reasoning/test_deepseekv3_reasoning_parser.py` added +73/-0 (73 lines); hunks: -0,0 +1,73; symbols: tokenizer, test_parser_selection, test_identity_reasoning_parser_basic
+- `vllm/reasoning/deepseek_v3_reasoning_parser.py` added +64/-0 (64 lines); hunks: -0,0 +1,64; symbols: DeepSeekV3ReasoningParser, __init__, is_reasoning_end, extract_content_ids
+- `vllm/reasoning/identity_reasoning_parser.py` added +59/-0 (59 lines); hunks: -0,0 +1,59; symbols: IdentityReasoningParser, __init__, is_reasoning_end, extract_content_ids
+- `vllm/entrypoints/openai/serving_chat.py` modified +4/-2 (6 lines); hunks: -527,7 +527,8 @@ async def chat_completion_stream_generator(; -1230,7 +1231,8 @@ async def chat_completion_full_generator(; symbols: chat_completion_stream_generator, chat_completion_full_generator
+- `vllm/reasoning/__init__.py` modified +4/-0 (4 lines); hunks: -3,10 +3,12; -15,6 +17,8
+- `vllm/reasoning/abs_reasoning_parsers.py` modified +1/-1 (2 lines); hunks: -34,7 +34,7 @@ class ReasoningParser:; symbols: ReasoningParser, __init__
+- `vllm/reasoning/deepseek_r1_reasoning_parser.py` modified +1/-1 (2 lines); hunks: -29,7 +29,7 @@ class DeepSeekR1ReasoningParser(ReasoningParser):; symbols: DeepSeekR1ReasoningParser, __init__
+- `vllm/reasoning/glm4_moe_reasoning_parser.py` modified +1/-1 (2 lines); hunks: -26,7 +26,7 @@ class Glm4MoeModelReasoningParser(ReasoningParser):; symbols: Glm4MoeModelReasoningParser, __init__
 
 ```diff
 diff -- tests/reasoning/test_deepseekv3_reasoning_parser.py
@@ -936,11 +936,6 @@ diff -- vllm/reasoning/deepseek_v3_reasoning_parser.py
 diff -- vllm/reasoning/identity_reasoning_parser.py
 @@ -0,0 +1,59 @@
 ```
-
-- 提取文件（未人工审阅）:
-  - tests: `tests/reasoning/test_deepseekv3_reasoning_parser.py` added +73/-0
-  - runtime: `vllm/reasoning/deepseek_v3_reasoning_parser.py` added +64/-0; `vllm/reasoning/identity_reasoning_parser.py` added +59/-0; `vllm/entrypoints/openai/serving_chat.py` modified +4/-2; `vllm/reasoning/__init__.py` modified +4/-0; `vllm/reasoning/abs_reasoning_parsers.py` modified +1/-1; `vllm/reasoning/deepseek_r1_reasoning_parser.py` modified +1/-1
-- 验证与风险: 选中的变更文件包含测试 `tests/reasoning/test_deepseekv3_reasoning_parser.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #34758 - [Model Bash] DeepSeek R1 BF16 Min Latency QKV A GEMM (0.5% E2E Speedup)
 
@@ -1250,14 +1245,11 @@ diff -- vllm/model_executor/models/deepseek_v2.py
 - 链接: https://github.com/vllm-project/vllm/pull/35968
 - 状态/时间: closed / 2026-04-27
 - 反查来源: 保留自原 history/skill 显式引用
-- 提取的 diff 范围（不是人工审计）: GitHub Pull Request files API 返回 3 个文件，+187/-11，可读 patch 255 行；API patch 可能被截断或缺失，用作优化证据前须人工阅读完整 diff。
-- 动机: 待人工核验；标题和文件清单仅供发现 PR，不构成已核验的动机。
-- 实现变更清单（机器提取）: `vllm/model_executor/models/deepseek_v2.py` modified +84/-8 (92 lines); hunks: -79,7 +79,8; -625,6 +626,11 @@ def __init__(; symbols: __init__, _compute_k, forward，涉及 `__init__, _compute_k, forward`；`vllm/model_executor/layers/layernorm.py` modified +20/-3 (23 lines); hunks: -615,7 +615,24 @@ def __init__(self, dim: int, eps: float = 1e-6):; symbols: __init__, _forward_static, forward，涉及 `__init__, _forward_static, forward`；`tests/utils_/test_indexer_dual_stream.py` added +83/-0 (83 lines); hunks: -0,0 +1,83; symbols: _indexer_weights_and_k_proj_fake, TestIndexerWeightsAndKProjOp, test_fake_output_shapes_and_strides, test_fake_output_shapes_parametrized，涉及 `_indexer_weights_and_k_proj_fake, TestIndexerWeightsAndKProjOp, test_fake_output_shapes_and_strides`。
-- 代码 diff 细节:
-  - `vllm/model_executor/models/deepseek_v2.py` modified +84/-8 (92 lines); hunks: -79,7 +79,8; -625,6 +626,11 @@ def __init__(; symbols: __init__, _compute_k, forward
-  - `vllm/model_executor/layers/layernorm.py` modified +20/-3 (23 lines); hunks: -615,7 +615,24 @@ def __init__(self, dim: int, eps: float = 1e-6):; symbols: __init__, _forward_static, forward
-  - `tests/utils_/test_indexer_dual_stream.py` added +83/-0 (83 lines); hunks: -0,0 +1,83; symbols: _indexer_weights_and_k_proj_fake, TestIndexerWeightsAndKProjOp, test_fake_output_shapes_and_strides, test_fake_output_shapes_parametrized
-- 关键代码摘录:
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+187/-11，可读补丁 255 行。
+
+- `vllm/model_executor/models/deepseek_v2.py` modified +84/-8 (92 lines); hunks: -79,7 +79,8; -625,6 +626,11 @@ def __init__(; symbols: __init__, _compute_k, forward
+- `vllm/model_executor/layers/layernorm.py` modified +20/-3 (23 lines); hunks: -615,7 +615,24 @@ def __init__(self, dim: int, eps: float = 1e-6):; symbols: __init__, _forward_static, forward
+- `tests/utils_/test_indexer_dual_stream.py` added +83/-0 (83 lines); hunks: -0,0 +1,83; symbols: _indexer_weights_and_k_proj_fake, TestIndexerWeightsAndKProjOp, test_fake_output_shapes_and_strides, test_fake_output_shapes_parametrized
 
 ```diff
 diff -- vllm/model_executor/models/deepseek_v2.py
@@ -1279,11 +1271,6 @@ diff -- vllm/model_executor/layers/layernorm.py
 diff -- tests/utils_/test_indexer_dual_stream.py
 @@ -0,0 +1,83 @@
 ```
-
-- 提取文件（未人工审阅）:
-  - runtime: `vllm/model_executor/models/deepseek_v2.py` modified +84/-8; `vllm/model_executor/layers/layernorm.py` modified +20/-3
-  - tests: `tests/utils_/test_indexer_dual_stream.py` added +83/-0
-- 验证与风险: 选中的变更文件包含测试 `tests/utils_/test_indexer_dual_stream.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
 ### PR #41198 - [Bugfix] DSV32/V4 add missing type conversion for non-streaming tool calls
 

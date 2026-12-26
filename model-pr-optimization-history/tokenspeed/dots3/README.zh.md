@@ -4,23 +4,13 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `python/tokenspeed/runtime/configs/dots3_note_config.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141) |
-| `python/tokenspeed/runtime/layers/attention/backends/dots3_note.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141), [#3082](https://github.com/lightseekorg/tokenspeed/pull/3082), [#3614](https://github.com/lightseekorg/tokenspeed/pull/3614) |
-| `python/tokenspeed/runtime/layers/attention/configs/dots3_note.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141) |
-| `python/tokenspeed/runtime/layers/attention/kv_cache/dots3_note.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141), [#3452](https://github.com/lightseekorg/tokenspeed/pull/3452) |
-| `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/dots3_note.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141), [#2741](https://github.com/lightseekorg/tokenspeed/pull/2741), [#2830](https://github.com/lightseekorg/tokenspeed/pull/2830) |
-| `python/tokenspeed/runtime/models/dots3_note.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141), [#2843](https://github.com/lightseekorg/tokenspeed/pull/2843), [#3226](https://github.com/lightseekorg/tokenspeed/pull/3226), [#4014](https://github.com/lightseekorg/tokenspeed/pull/4014), [#4158](https://github.com/lightseekorg/tokenspeed/pull/4158) |
-| `python/tokenspeed/runtime/models/dots3_note_nextn.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141) |
-| `test/runtime/test_dots3_note_cache.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141), [#2603](https://github.com/lightseekorg/tokenspeed/pull/2603), [#2830](https://github.com/lightseekorg/tokenspeed/pull/2830), [#3082](https://github.com/lightseekorg/tokenspeed/pull/3082), [#3362](https://github.com/lightseekorg/tokenspeed/pull/3362), [#3511](https://github.com/lightseekorg/tokenspeed/pull/3511), [#3614](https://github.com/lightseekorg/tokenspeed/pull/3614), [#4014](https://github.com/lightseekorg/tokenspeed/pull/4014) |
-| `test/runtime/test_dots3_note_config.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141), [#2830](https://github.com/lightseekorg/tokenspeed/pull/2830) |
-| `test/runtime/test_dots3_note_model.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141), [#3226](https://github.com/lightseekorg/tokenspeed/pull/3226) |
-| `test/runtime/test_dots3_note_nextn.py` | [#2141](https://github.com/lightseekorg/tokenspeed/pull/2141), [#2486](https://github.com/lightseekorg/tokenspeed/pull/2486), [#3098](https://github.com/lightseekorg/tokenspeed/pull/3098), [#4259](https://github.com/lightseekorg/tokenspeed/pull/4259) |
+| - | 当前主线没有匹配到实现文件 |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c)（2026-12-12）
-- git 追溯 PR 数: 16
-- 原文档显式引用补充 PR 数: 0
+- Git 时间线核对至 [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc)（2026-12-26）
+- git 追溯 PR 数: 0
+- 原文档显式引用补充 PR 数: 16
 - 当前文档总 PR 数: 16
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计

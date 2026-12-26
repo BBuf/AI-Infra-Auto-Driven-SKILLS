@@ -10,17 +10,17 @@ Moving FlashMLA out of the vendored CUDA package left two lazy imports pointing 
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/Baidu/ERNIE-5.5-Flash.mdx` | [#48546](https://github.com/sgl-project/sglang/pull/48546), [#52626](https://github.com/sgl-project/sglang/pull/52626), [#52754](https://github.com/sgl-project/sglang/pull/52754), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
-| `docs/src/snippets/configs/baidu/ernie-5.5-flash.jsx` | [#48546](https://github.com/sgl-project/sglang/pull/48546), [#50671](https://github.com/sgl-project/sglang/pull/50671), [#52626](https://github.com/sgl-project/sglang/pull/52626), [#52754](https://github.com/sgl-project/sglang/pull/52754) |
+| `docs/cookbook/autoregressive/Baidu/ERNIE-5.5-Flash.mdx` | [#48546](https://github.com/sgl-project/sglang/pull/48546), [#52626](https://github.com/sgl-project/sglang/pull/52626), [#52754](https://github.com/sgl-project/sglang/pull/52754), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57938](https://github.com/sgl-project/sglang/pull/57938) |
+| `docs/src/snippets/configs/baidu/ernie-5.5-flash.jsx` | [#48546](https://github.com/sgl-project/sglang/pull/48546), [#50671](https://github.com/sgl-project/sglang/pull/50671), [#52626](https://github.com/sgl-project/sglang/pull/52626), [#52754](https://github.com/sgl-project/sglang/pull/52754), [#58989](https://github.com/sgl-project/sglang/pull/58989) |
 | `python/sglang/cli/_commands/baidu--ERNIE-5.5-Flash-Preview-BF16.json` | [#52754](https://github.com/sgl-project/sglang/pull/52754) |
 | `python/sglang/cli/_commands/baidu--ERNIE-5.5-Flash-Preview-FP8.json` | [#52754](https://github.com/sgl-project/sglang/pull/52754) |
 | `python/sglang/cli/_commands/baidu--ERNIE-5.5-Flash-Preview.json` | [#52626](https://github.com/sgl-project/sglang/pull/52626), [#52754](https://github.com/sgl-project/sglang/pull/52754) |
 | `python/sglang/srt/arg_groups/model_overrides/ernie55.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#51236](https://github.com/sgl-project/sglang/pull/51236) |
 | `python/sglang/srt/configs/ernie55.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#51236](https://github.com/sgl-project/sglang/pull/51236) |
 | `python/sglang/srt/entrypoints/openai/serving_ernie55.py` | [#51236](https://github.com/sgl-project/sglang/pull/51236) |
-| `python/sglang/srt/function_call/ernie55_detector.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#54032](https://github.com/sgl-project/sglang/pull/54032) |
+| `python/sglang/srt/function_call/ernie55_detector.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#54032](https://github.com/sgl-project/sglang/pull/54032), [#59086](https://github.com/sgl-project/sglang/pull/59086) |
 | `python/sglang/srt/kernel_plugins/nvidia/ernie55_low_latency_binding.py` | [#56208](https://github.com/sgl-project/sglang/pull/56208) |
-| `python/sglang/srt/layers/attention/ernie55_backend.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#48891](https://github.com/sgl-project/sglang/pull/48891), [#49399](https://github.com/sgl-project/sglang/pull/49399), [#52590](https://github.com/sgl-project/sglang/pull/52590) |
+| `python/sglang/srt/layers/attention/ernie55_backend.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#48891](https://github.com/sgl-project/sglang/pull/48891), [#49399](https://github.com/sgl-project/sglang/pull/49399), [#51672](https://github.com/sgl-project/sglang/pull/51672), [#52590](https://github.com/sgl-project/sglang/pull/52590), [#61405](https://github.com/sgl-project/sglang/pull/61405) |
 | `python/sglang/srt/mem_cache/ernie55_memory_pool.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547) |
 | `python/sglang/srt/models/ernie55.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#48947](https://github.com/sgl-project/sglang/pull/48947), [#49093](https://github.com/sgl-project/sglang/pull/49093), [#51236](https://github.com/sgl-project/sglang/pull/51236), [#52590](https://github.com/sgl-project/sglang/pull/52590), [#55054](https://github.com/sgl-project/sglang/pull/55054), [#56208](https://github.com/sgl-project/sglang/pull/56208), [#57103](https://github.com/sgl-project/sglang/pull/57103) |
 | `python/sglang/srt/models/ernie55_dspark.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#49093](https://github.com/sgl-project/sglang/pull/49093), [#51236](https://github.com/sgl-project/sglang/pull/51236), [#52593](https://github.com/sgl-project/sglang/pull/52593), [#56208](https://github.com/sgl-project/sglang/pull/56208), [#57103](https://github.com/sgl-project/sglang/pull/57103) |
@@ -29,14 +29,13 @@ Moving FlashMLA out of the vendored CUDA package left two lazy imports pointing 
 | `test/registered/unit/function_call/test_ernie55_detector.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#53957](https://github.com/sgl-project/sglang/pull/53957), [#53964](https://github.com/sgl-project/sglang/pull/53964) |
 | `test/registered/unit/layers/attention/test_ernie55_indexer_k_range.py` | [#52590](https://github.com/sgl-project/sglang/pull/52590) |
 | `test/registered/unit/mem_cache/test_ernie55_memory_pool.py` | [#48547](https://github.com/sgl-project/sglang/pull/48547), [#53957](https://github.com/sgl-project/sglang/pull/53957), [#53964](https://github.com/sgl-project/sglang/pull/53964) |
-| `test/registered/unit/models/test_ernie55_low_latency_binding.py` | [#56208](https://github.com/sgl-project/sglang/pull/56208) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 19
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 24
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 19
+- Total PRs in this document: 24
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -63,6 +62,11 @@ Moving FlashMLA out of the vendored CUDA package left two lazy imports pointing 
 | 2026-12-10 | [#52590](https://github.com/sgl-project/sglang/pull/52590) | merged | [Feat] ernie55: Add FlashIndexer head selection and a HALOps prefill indexer top-k | `test/registered/unit/layers/attention/test_ernie55_indexer_k_range.py`, `python/sglang/srt/models/ernie55.py`, `python/sglang/srt/layers/attention/ernie55_backend.py` |
 | 2026-12-10 | [#57103](https://github.com/sgl-project/sglang/pull/57103) | merged | [Perf] dsa: Build the FlashIndexer gate at construction so HALOps warms up once | `python/sglang/srt/models/ernie55.py`, `python/sglang/srt/models/ernie55_dspark.py` |
 | 2026-12-11 | [#56208](https://github.com/sgl-project/sglang/pull/56208) | merged | [Feat] ernie55: Add NVIDIA megakernel low-latency decode binding | `test/registered/unit/models/test_ernie55_low_latency_binding.py`, `python/sglang/srt/models/ernie55_dspark.py`, `python/sglang/srt/models/ernie55.py` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/Baidu/ERNIE-5.5-Flash.mdx` |
+| 2026-12-17 | [#58989](https://github.com/sgl-project/sglang/pull/58989) | merged | [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy | `docs/src/snippets/configs/baidu/ernie-5.5-flash.jsx` |
+| 2026-12-20 | [#51672](https://github.com/sgl-project/sglang/pull/51672) | merged | [Feat] Hy4: Add model and DFly speculative decoding support | `python/sglang/srt/layers/attention/ernie55_backend.py` |
+| 2026-12-20 | [#59086](https://github.com/sgl-project/sglang/pull/59086) | merged | [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup | `python/sglang/srt/function_call/ernie55_detector.py` |
+| 2026-12-25 | [#61405](https://github.com/sgl-project/sglang/pull/61405) | merged | [Fix] attention: Accept layer_id in Ernie5_5MlaAttnBackend._forward_flashmla_sparse | `python/sglang/srt/layers/attention/ernie55_backend.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -703,6 +707,87 @@ diff -- python/sglang/srt/models/ernie55.py
   - tests: `test/registered/unit/models/test_ernie55_low_latency_binding.py` added +128/-0
   - runtime: `python/sglang/srt/models/ernie55_dspark.py` modified +39/-8; `python/sglang/srt/models/ernie55.py` modified +42/-4; `python/sglang/srt/kernel_plugins/nvidia/ernie55_low_latency_binding.py` added +84/-0
 - Risk and verification: The selected diff files include tests in `test/registered/unit/models/test_ernie55_low_latency_binding.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- Link: https://github.com/sgl-project/sglang/pull/57938
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/Baidu/ERNIE-5.5-Flash.mdx`; associated commits `3babbdb3af84`
+- Generated inventory (not a manual audit): GitHub files API, 198 files, +956/-577, 3352 patch lines available.
+
+- `docs/cookbook/autoregressive/Baidu/ERNIE-5.5-Flash.mdx` modified +3/-0 (3 lines); hunks: -3,8 +3,11 @@ title: ERNIE-5.5-Flash
+
+```diff
+diff -- docs/cookbook/autoregressive/Baidu/ERNIE-5.5-Flash.mdx
+@@ -3,8 +3,11 @@ title: ERNIE-5.5-Flash
++capabilities: [moe, reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=moe">MoE</a><a href="/cookbook/browse/by-m
+```
+
+### PR #58989 - [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy
+
+- Link: https://github.com/sgl-project/sglang/pull/58989
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/configs/baidu/ernie-5.5-flash.jsx`; associated commits `6db9b2958649`
+- Generated inventory (not a manual audit): GitHub files API, 268 files, +17824/-17086, 38126 patch lines available.
+
+- `docs/src/snippets/configs/baidu/ernie-5.5-flash.jsx` modified +0/-0 (0 lines)
+
+### PR #51672 - [Feat] Hy4: Add model and DFly speculative decoding support
+
+- Link: https://github.com/sgl-project/sglang/pull/51672
+- Status/date: merged / 2026-12-20
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/attention/ernie55_backend.py`; associated commits `6328505dbad4`
+- Generated inventory (not a manual audit): GitHub files API, 93 files, +8621/-954, 12256 patch lines available.
+
+- `python/sglang/srt/layers/attention/ernie55_backend.py` modified +11/-2 (13 lines); hunks: -26,13 +26,14 @@ class inherits unchanged. The MLA layers run a DSA sub-backe...; -164,23 +165,31 @@ def init_forward_metadata_out_graph(; symbols: inherits, init_forward_metadata_out_graph, _use_triton_sink_decode, _forward_flashmla_sparse
+
+```diff
+diff -- python/sglang/srt/layers/attention/ernie55_backend.py
+@@ -26,13 +26,14 @@ class inherits unchanged. The MLA layers run a DSA sub-backend over
+-from typing import TYPE_CHECKING, Optional
++from typing import TYPE_CHECKING, Optional, Tuple
++from sglang.kernels.ops.attention.utils import concat_mla_absorb_q_general
+@@ -164,23 +165,31 @@ def init_forward_metadata_out_graph(
++    def _use_triton_sink_decode(self, q_nope, kv_cache, page_table_1, attn_sink):
++        # The indexer excludes the trailing window until _forward_flashmla_sparse.
+```
+
+### PR #59086 - [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup
+
+- Link: https://github.com/sgl-project/sglang/pull/59086
+- Status/date: merged / 2026-12-20
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/function_call/ernie55_detector.py`; associated commits `38aa6c343b0e`
+- Generated inventory (not a manual audit): GitHub files API, 331 files, +7634/-15000, 36306 patch lines available.
+
+- `python/sglang/srt/function_call/ernie55_detector.py` modified +2/-33 (35 lines); hunks: -30,7 +30,7; -165,7 +165,7 @@ def _json_string_body(text: str) -> str:; symbols: _json_string_body, Ernie5_5Detector, __init__, _extract
+
+```diff
+diff -- python/sglang/srt/function_call/ernie55_detector.py
+@@ -30,7 +30,7 @@
+-from sglang.srt.function_call.base_format_detector import BaseFormatDetector
++from sglang.srt.function_call.base_format_detector import InvokeFormatDetector
+@@ -165,7 +165,7 @@ def _json_string_body(text: str) -> str:
+-class Ernie5_5Detector(BaseFormatDetector):
++class Ernie5_5Detector(InvokeFormatDetector):
+@@ -180,12 +180,6 @@ def __init__(self):
+```
+
+### PR #61405 - [Fix] attention: Accept layer_id in Ernie5_5MlaAttnBackend._forward_flashmla_sparse
+
+- Link: https://github.com/sgl-project/sglang/pull/61405
+- Status/date: merged / 2026-12-25
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/layers/attention/ernie55_backend.py`; associated commits `819d13934944`
+- Generated inventory (not a manual audit): GitHub files API, 1 files, +2/-0, 16 patch lines available.
+
+- `python/sglang/srt/layers/attention/ernie55_backend.py` modified +2/-0 (2 lines); hunks: -180,13 +180,15 @@ def _forward_flashmla_sparse(; symbols: _forward_flashmla_sparse
+
+```diff
+diff -- python/sglang/srt/layers/attention/ernie55_backend.py
+@@ -180,13 +180,15 @@ def _forward_flashmla_sparse(
++        layer_id: Optional[int] = None,
++        self._fused_mla_q_stash = None
+```
 
 ## Gap-Closure Notes
 

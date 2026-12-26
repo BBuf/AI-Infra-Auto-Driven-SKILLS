@@ -6,9 +6,23 @@
 | --- | --- |
 | `tensorrt_llm/_torch/configs/qwen4_exp.py` | [#18585](https://github.com/NVIDIA/TensorRT-LLM/pull/18585), [#23476](https://github.com/NVIDIA/TensorRT-LLM/pull/23476) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/__init__.py` | no retained PR matched this path |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/archs.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552), [#23694](https://github.com/NVIDIA/TensorRT-LLM/pull/23694) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/_vision.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/archs.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552), [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664), [#23694](https://github.com/NVIDIA/TensorRT-LLM/pull/23694) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/chunk_broker.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/CMakeLists.txt` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/__init__.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389), [#24187](https://github.com/NVIDIA/TensorRT-LLM/pull/24187) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/deployment.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389), [#23723](https://github.com/NVIDIA/TensorRT-LLM/pull/23723), [#24187](https://github.com/NVIDIA/TensorRT-LLM/pull/24187) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/pool.py` | [#24187](https://github.com/NVIDIA/TensorRT-LLM/pull/24187) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/vision.py` | [#24187](https://github.com/NVIDIA/TensorRT-LLM/pull/24187) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/vision_rope.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/weight_table.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/CMakeLists.txt` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552), [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389), [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/fastSplitTopKSample.cu` | [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/fastSplitTopKSample.h` | [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/fastSplitTopKSampleOp.cpp` | [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/fp8BlockMoeTpb.cu` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389), [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/fp8BlockMoeTpb.h` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389), [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/fp8BlockMoeTpbOp.cpp` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389), [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/fake_ops.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389), [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/kernels/__init__.py` | no retained PR matched this path |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/kernels/moe/__init__.py` | no retained PR matched this path |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/kernels/moe/blockscaled_contiguous_grouped_gemm_finalize_fusion.py` | no retained PR matched this path |
@@ -17,81 +31,67 @@
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/activation/fused_sigmoid_mul_inplace.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/activation/gelu_erf.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/activation/gelu_tanh.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/activation/silu_and_mul_rows.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/activation/silu_and_mul_rows.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552), [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/__init__.py` | no retained PR matched this path |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/draft_continue_rows__decode.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_c1_prefill_compress_store.py` | [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_canonical_selection.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_cold_index_codec.py` | [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_expand_block_indices.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_fp8_pages_to_bf16__prefill.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_index_scores_cute__prefill.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389), [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_index_scores_fp8.py` | [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_index_scores_fp8_cute_flat.py` | [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_index_scores_groups_cute__decode.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_index_split_plan__decode.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_index_topk_hybrid_cute.py` | [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_mtp_reuse_topk.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_nvfp4_pages_to_bf16.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_nvfp4_verify_ptx.py` | no retained PR matched this path |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_index_scores.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_nvfp4_pages_to_bf16__prefill.py` | [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_nvfp4_verify_ptx.py` | [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_index_scores.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552), [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664), [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_index_store.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_index_store__stable_jit.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_kv_store.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_kv_store__stable_jit.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_kv_store_nvfp4.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_sparse_gqa.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_sparse_gqa.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552), [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_sparse_gqa__stable_jit.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389), [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_sparse_gqa_decode.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_sparse_gqa_nvfp4.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_sparse_gqa_e4m3_decode.py` | [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_sparse_gqa_fp8_verify.py` | [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_sparse_gqa_nvfp4.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552), [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_sparse_gqa_nvfp4_decode.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_sparse_gqa_nvfp4_verify.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_sparse_gqa_nvfp4_verify.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552), [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_prefill_compress.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_rollback_planes.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_rollback_planes.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552), [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_rowtile_attention_cute.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_sparse_gqa_grouped_cute__decode.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389), [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_sparse_gqa_rowtile.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_topk_expand_decode.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_sparse_gqa_rowtile__prefill.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389), [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_sparse_gqa_splitk_cute__decode.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389), [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664), [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_spec_step_metadata__decode.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_topk_expand_cluster__decode.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389), [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_topk_expand_decode.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552), [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_topk_rows_cute__prefill.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_topk_select.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qwen4_exp_attn_decode_prologue.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_triton_kernels__stable_jit.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389), [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qwen4_exp_attn_decode_prologue.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552), [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qwen4_exp_attn_decode_prologue__decode.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389), [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qwen4_exp_qk_norm_rope.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/spec_rollback_commit.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/verify_step_setup.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/embedding/__init__.py` | no retained PR matched this path |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/embedding/ngram_hash.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/gemm/__init__.py` | no retained PR matched this path |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/gemm/bf16_gemv_pdl.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/gemm/fp8_gemv.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/gemm/fp8_per_tensor_mm.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/gemm/low_m_bf16_mm.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/gemm/mid_rows_mm.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/gemm/nvfp4_gemv.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/hc/__init__.py` | no retained PR matched this path |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/hc/qwen4_exp_gated_residual.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/hc/qwen4_exp_hc_decode_first_cute.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/hc/qwen4_exp_hc_decode_mix_fp4_cute.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/hc/qwen4_exp_hc_decode_rows_tc.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/hc/qwen4_exp_hc_first_rescale_tc.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/hc/qwen4_exp_hc_inject_norm.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/hc/qwen4_exp_hc_inject_rstd.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/hc/qwen4_exp_hc_lowrank_act.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/hc/qwen4_exp_hc_up_gate_mean.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/hc/qwen4_exp_hc_up_gate_mean_rstd.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/hc/qwen4_exp_post_inject.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/jit_variants.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/__init__.py` | no retained PR matched this path |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/cute_dsl_nvfp4_gather_grouped_gemm_act_fusion.py` | no retained PR matched this path |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/cute_dsl_nvfp4_grouped_gemm.py` | no retained PR matched this path |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/fp4_block_scale_moe_renorm_permuted.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/fp4_block_scale_moe_renorm_routed.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/fp4_moe_renorm_cute_dsl.py` | [#23694](https://github.com/NVIDIA/TensorRT-LLM/pull/23694) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/fp8_block_scale_moe_runner.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/fused_sigmoid_gate_mul_add.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/moe_sort.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/moe_unpermute_inplace.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/renorm_moe_routing_op.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/norm/__init__.py` | no retained PR matched this path |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/norm/flashinfer_gemma_rmsnorm.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/norm/layer_norm.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/norm/rms_norm_gated_token_major.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/ple/__init__.py` | no retained PR matched this path |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/ple/ngram_token_history.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/ple/ple_gate_conv_inject_norm.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/ple/ple_ngram_embed.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552) |
-| ... | 235 more files omitted from table; all were used for git tracing. |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/spec_rollback_begin__verify.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/spec_rollback_commit.py` | [#21621](https://github.com/NVIDIA/TensorRT-LLM/pull/21621), [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552), [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664), [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/verify_step_setup.py` | [#22552](https://github.com/NVIDIA/TensorRT-LLM/pull/22552), [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389), [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/comm/__init__.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389) |
+| `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/comm/ce_exchange__sp_pair.py` | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389) |
+| ... | 368 more files omitted from table; all were used for git tracing. |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8) on 2026-12-12
-- Git-traced PRs: 17
+- Git timeline checked through [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f) on 2026-12-26
+- Git-traced PRs: 26
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 17
+- Total PRs in this document: 26
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -116,6 +116,15 @@
 | 2026-12-09 | [#23476](https://github.com/NVIDIA/TensorRT-LLM/pull/23476) | merged | [None][feat] Add Qwen4-35B-A3B model support and RTX PRO 6000 recipes | `tensorrt_llm/_torch/models/modeling_qwen4_exp.py`, `tensorrt_llm/_torch/configs/qwen4_exp.py`, `tests/unittest/_torch/modeling/test_qwen4_exp_support.py` |
 | 2026-12-11 | [#23620](https://github.com/NVIDIA/TensorRT-LLM/pull/23620) | merged | [None][fix] Preserve Qwen4 structured content parts and native token-ID multimodal expansion | `tensorrt_llm/_torch/models/modeling_qwen4_exp.py`, `tests/unittest/_torch/modeling/test_qwen4_exp_support.py` |
 | 2026-12-12 | [#23694](https://github.com/NVIDIA/TensorRT-LLM/pull/23694) | merged | [None][perf] Enable Rubin CuTe DSL MoE for Qwen3.8 Flash Next | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/fp4_moe_renorm_cute_dsl.py`, `tests/unittest/_torch/modeling_v2/models/qwen4_exp/ops/moe/test_modeling_v2_fp4_moe_renorm_cute_dsl.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/modeling.py` |
+| 2026-12-16 | [#23389](https://github.com/NVIDIA/TensorRT-LLM/pull/23389) | merged | [None][feat] Add Qwen4-35B-A3B Modeling V2 support on GB300 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_fp8__sm_103__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_bf16__sm_103__default/modeling.py`, `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_fp8__sm_10x__default/test_routing_and_layout.py` |
+| 2026-12-16 | [#23947](https://github.com/NVIDIA/TensorRT-LLM/pull/23947) | merged | [TRTLLM-18237][fix] Reject Qwen4-Exp drafters that cannot roll back PLE and QSA state | `tensorrt_llm/_torch/models/modeling_qwen4_exp.py`, `tests/unittest/_torch/modeling/test_qwen4_exp_support.py` |
+| 2026-12-16 | [#23960](https://github.com/NVIDIA/TensorRT-LLM/pull/23960) | merged | [#23959][fix] Widen row program ID to int64 in Qwen4-Exp hyper_connection Triton kernels | `tests/unittest/_torch/modules/test_qwen4_exp_hyper_connection.py`, `tensorrt_llm/_torch/modules/qwen4_exp/hyper_connection_kernels.py` |
+| 2026-12-18 | [#23723](https://github.com/NVIDIA/TensorRT-LLM/pull/23723) | merged | [None][feat] Add Qwen4-35B-A3B GB300 curated configs and deployment guide | `tests/unittest/_torch/modeling_v2/models/qwen4_exp/common/_qwen4_35b_a3b_checkpoint.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/deployment.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_bf16__sm_103__default/modeling.py` |
+| 2026-12-18 | [#23663](https://github.com/NVIDIA/TensorRT-LLM/pull/23663) | merged | [None][perf] Qwen3.8-Flash-Next NVFP4 shared runtime, backend, and Blackwell MoE kernel support | `tensorrt_llm/_torch/modules/qwen4_exp/cache_manager.py`, `tensorrt_llm/_torch/modules/fla/cache_manager.py` |
+| 2026-12-19 | [#24130](https://github.com/NVIDIA/TensorRT-LLM/pull/24130) | merged | [TRTLLM-18820][feat] Accept prompt_embeds on DeepSeek-V4 and Qwen4-Exp | `tensorrt_llm/_torch/models/modeling_qwen4_exp.py`, `tests/unittest/_torch/modeling/test_qwen4_exp_support.py` |
+| 2026-12-21 | [#24187](https://github.com/NVIDIA/TensorRT-LLM/pull/24187) | merged | [None][feat] Add Modeling V2 support for Qwen4-35B-A3B NVFP4 on sm_103 and sm_107 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_nvfp4__sm_10x__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_fp8__sm_103__default/vision.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_fp8__sm_103__default/pool.py` |
+| 2026-12-21 | [#23664](https://github.com/NVIDIA/TensorRT-LLM/pull/23664) | merged | [None][perf] Qwen3.8-Flash-Next NVFP4 Modeling V2: consolidated context, multi-rank decode, and SM103 MoE optimizations | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/dep_a2a_dispatch_fused.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/dep_a2a_combine_fold.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_sparse_gqa_fp8_verify.py` |
+| 2026-12-22 | [#23918](https://github.com/NVIDIA/TensorRT-LLM/pull/23918) | merged | [None][perf] Optimize Modeling V2 Qwen4-35B-A3B FP8 and NVFP4 on GB300 | `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/fastSplitTopKSample.cu`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_nvfp4__sm_10x__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_fp8__sm_103__default/modeling.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -710,6 +719,304 @@ diff -- tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp
   - runtime: `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/fp4_moe_renorm_cute_dsl.py` modified +123/-36; `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/modeling.py` modified +50/-8; `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/weights.py` modified +17/-8
   - tests: `tests/unittest/_torch/modeling_v2/models/qwen4_exp/ops/moe/test_modeling_v2_fp4_moe_renorm_cute_dsl.py` modified +141/-14; `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/test_routed_experts.py` modified +41/-12; `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/test_core_layout.py` modified +30/-2; `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/test_routing.py` modified +7/-3; `tests/unittest/_torch/modeling_v2/models/qwen4_exp/ops/moe/test_modeling_v2_cute_dsl_nvfp4_gather_grouped_gemm_act_fusion.py` modified +3/-4
 - Risk and verification: The selected diff files include tests in `tests/unittest/_torch/modeling_v2/models/qwen4_exp/ops/moe/test_modeling_v2_fp4_moe_renorm_cute_dsl.py`, `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/test_routed_experts.py`, `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/test_core_layout.py`, `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/test_routing.py`; future changes in this area should rerun those tests plus a minimal launch or accuracy smoke.
+
+### PR #23389 - [None][feat] Add Qwen4-35B-A3B Modeling V2 support on GB300
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23389
+- Status/date: merged / 2026-12-16
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/__init__.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/deployment.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/vision_rope.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/weight_table.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/CMakeLists.txt` and 133 files; associated commits `4a500d9b92e2`
+- Generated inventory (not a manual audit): GitHub files API, 168 files, +27436/-16895, 34223 patch lines available.
+
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_fp8__sm_103__default/modeling.py` added +6740/-0 (6740 lines)
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_bf16__sm_103__default/modeling.py` added +6555/-0 (6555 lines)
+- `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_fp8__sm_10x__default/test_routing_and_layout.py` modified +0/-1551 (1551 lines); hunks: -3,16 +3,13; -21,16 +18,10; symbols: test_breakable_prefill_cuda_graph_resolves_without_warnings, _mtp, _core, test_the_tp_sum_runs_at_the_engines_allreduce_strategy
+- `tests/unittest/_torch/modeling_v2/models/qwen4_exp/ops/attention/test_modeling_v2_qsa_entries.py` renamed +503/-948 (1451 lines); hunks: -1,15 +1,16; -18,85 +19,80; symbols: refill, check, _check_draft_continue_select, _check_sparse_gqa_splitk
+- `tests/unittest/_torch/modeling_v2/models/qwen4_exp/ops/ssm/test_modeling_v2_gdn_chunk_replay_conv_entries.py` added +1316/-0 (1316 lines); hunks: -0,0 +1,1316; symbols: _scattered, _check, _ArrayInterface, __init__
+- `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_fp8__sm_10x__default/test_weights.py` removed +0/-1244 (1244 lines); hunks: -1,1244 +0,0; symbols: checkpoint, index, stored, id_space
+- `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/test_weight_shards.py` removed +0/-1119 (1119 lines); hunks: -1,1119 +0,0; symbols: checkpoint, stored, configs, _mapping
+- `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_fp8__sm_10x__default/test_moe_and_dense_ops.py` modified +64/-1021 (1085 lines); hunks: -1,1055 +1,98; symbols: _seed, _moe_compare, _weights, _stack_window
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_fp8__sm_10x__default/test_routing_and_layout.py
+@@ -3,16 +3,13 @@
+-import contextlib
+-from types import SimpleNamespace
+-from tensorrt_llm._torch.configs import Qwen4ExpTextConfig, Qwen4ExpVisionConfig
+@@ -21,16 +18,10 @@
+-from tensorrt_llm._torch.modeling_v2.models.qwen4_exp.qwen3_8_flash_next_fp8__sm_10x__default import (  # noqa: E501
+-    pool as P,
+diff -- tests/unittest/_torch/modeling_v2/models/qwen4_exp/ops/attention/test_modeling_v2_qsa_entries.py
+@@ -1,15 +1,16 @@
+-"""GPU tests for the FP8 target's attention entries other than `thop_attention`: every
+-certified cell against the entry's `reference` over the engine's paged state, plus the TP index
+-split, captured stores, kernels without cells, the call sites, the rows a draft-extend step
+-attends, the plans the grouped entry's first call compiles and the FP8 KV range probe."""
++"""GPU tests for the QSA attention entries the FP8 ModelCores run (`qsa_paged_index_store__stable_jit`,
++`qsa_paged_kv_store__stable_jit`, `qsa_paged_sparse_gqa__stable_jit` and their kernels in
+diff -- tests/unittest/_torch/modeling_v2/models/qwen4_exp/ops/ssm/test_modeling_v2_gdn_chunk_replay_conv_entries.py
+@@ -0,0 +1,1316 @@
+```
+
+### PR #23947 - [TRTLLM-18237][fix] Reject Qwen4-Exp drafters that cannot roll back PLE and QSA state
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23947
+- Status/date: merged / 2026-12-16
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_qwen4_exp.py`, `tests/unittest/_torch/modeling/test_qwen4_exp_support.py`; associated commits `4e01526d0ee5`
+- Generated inventory (not a manual audit): GitHub files API, 4 files, +110/-15, 185 patch lines available.
+
+- `tensorrt_llm/_torch/models/modeling_qwen4_exp.py` modified +20/-4 (24 lines); hunks: -24,6 +24,7; -1167,10 +1168,25 @@ def __init__(self, model_config: ModelConfig[PretrainedC...; symbols: __init__
+- `tests/unittest/_torch/modeling/test_qwen4_exp_support.py` modified +85/-2 (87 lines); hunks: -11,6 +11,18; -1019,7 +1031,7 @@ def test_v2_cache_estimator_charges_the_qsa_pages(is_draft...; symbols: _text_config_dict, test_v2_cache_estimator_charges_the_qsa_pages, test_runtime_config_rejects_unsupported_semantics, test_rejects_unsupported_speculative_decoding
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_qwen4_exp.py
+@@ -24,6 +24,7 @@
++from ..._errors import UnsupportedError
+@@ -1167,10 +1168,25 @@ def __init__(self, model_config: ModelConfig[PretrainedConfig]):
+-        if spec_config is not None and spec_config.spec_dec_mode.is_mtp_one_model():
+-            # The checkpoint contains one trained layer. Multi-token drafting
+-            # replays that layer recurrently rather than expecting distinct weights.
+-            model_config.pretrained_config.num_nextn_predict_layers = 1
+diff -- tests/unittest/_torch/modeling/test_qwen4_exp_support.py
+@@ -11,6 +11,18 @@
++from tensorrt_llm._errors import UnsupportedError
++from tensorrt_llm.llmapi.llm_args import (
++    DecodingBaseConfig,
++    DFlashDecodingConfig,
++    Eagle3DecodingConfig,
++    MTPDecodingConfig,
+```
+
+### PR #23960 - [#23959][fix] Widen row program ID to int64 in Qwen4-Exp hyper_connection Triton kernels
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23960
+- Status/date: merged / 2026-12-16
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modules/qwen4_exp/hyper_connection_kernels.py`, `tests/unittest/_torch/modules/test_qwen4_exp_hyper_connection.py`; associated commits `fc56f204f16d`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +338/-5, 389 patch lines available.
+
+- `tests/unittest/_torch/modules/test_qwen4_exp_hyper_connection.py` modified +333/-0 (333 lines); hunks: -7,6 +7,11; -424,3 +429,331 @@ def test_deferred_moe_finalize_matches_staged_combine_norm...; symbols: test_deferred_moe_finalize_matches_staged_combine_norm_and_graph, test_qwen4_exp_hc_kernels_int64_row_offsets, _reset_slab
+- `tensorrt_llm/_torch/modules/qwen4_exp/hyper_connection_kernels.py` modified +5/-5 (10 lines); hunks: -44,7 +44,7 @@ def _hc_silu_kernel(; -111,7 +111,7 @@ def _hc_gate_mix_kernel(; symbols: _hc_silu_kernel, _hc_gate_mix_kernel, _hc_combine_kernel, _hc_combine_norm_kernel
+
+```diff
+diff -- tests/unittest/_torch/modules/test_qwen4_exp_hyper_connection.py
+@@ -7,6 +7,11 @@
++    _hc_combine_kernel,
++    _hc_combine_norm_kernel,
++    _hc_gate_mix_kernel,
++    _hc_moe_finalize_combine_norm_kernel,
++    _hc_silu_kernel,
+@@ -424,3 +429,331 @@ def test_deferred_moe_finalize_matches_staged_combine_norm_and_graph(
+diff -- tensorrt_llm/_torch/modules/qwen4_exp/hyper_connection_kernels.py
+@@ -44,7 +44,7 @@ def _hc_silu_kernel(
+-    row = tl.program_id(0)
++    row = tl.program_id(0).to(tl.int64)
+@@ -111,7 +111,7 @@ def _hc_gate_mix_kernel(
+-    row = tl.program_id(0)
++    row = tl.program_id(0).to(tl.int64)
+@@ -207,7 +207,7 @@ def _hc_combine_kernel(
+```
+
+### PR #23723 - [None][feat] Add Qwen4-35B-A3B GB300 curated configs and deployment guide
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23723
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/deployment.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_bf16__sm_103__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_fp8__sm_103__default/modeling.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/routing.py`, `tests/integration/defs/accuracy/modeling_v2/qwen4_exp/_qwen4_35b_a3b.py` and 9 files; associated commits `59c1bd9c676a`
+- Generated inventory (not a manual audit): GitHub files API, 22 files, +440/-187, 1045 patch lines available.
+
+- `tests/unittest/_torch/modeling_v2/models/qwen4_exp/common/_qwen4_35b_a3b_checkpoint.py` modified +51/-0 (51 lines); hunks: -275,6 +275,33 @@ def mtp_options(draft: int, **fields) -> dict:; -387,6 +414,30 @@ def mtp_options(draft: int, **fields) -> dict:; symbols: mtp_options
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/deployment.py` modified +23/-8 (31 lines); hunks: -25,7 +25,7; -404,14 +404,29 @@ def check_deployment(; symbols: check_deployment
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_bf16__sm_103__default/modeling.py` modified +8/-10 (18 lines); hunks: -106,11 +106,7; -259,6 +255,7; symbols: forward, ModelingV2Qwen435bA3bBf16Sm103Default, validate_request, set_guided_decoder
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_fp8__sm_103__default/modeling.py` modified +8/-10 (18 lines); hunks: -113,11 +113,7; -269,6 +265,7; symbols: forward, ModelingV2Qwen435bA3bFp8Sm103Default, validate_request, set_guided_decoder
+- `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_bf16__sm_103__default/test_routing.py` modified +14/-1 (15 lines); hunks: -65,7 +65,7 @@ def test_claimed_deployments_and_profiles(ckpt, monkeypatch, c...; -191,3 +191,16 @@ def test_checkpoint_shape_lora_and_quantization_boundaries(...; symbols: test_claimed_deployments_and_profiles, test_checkpoint_shape_lora_and_quantization_boundaries, test_set_guided_decoder_forwards_to_spec_worker
+- `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_fp8__sm_103__default/test_routing.py` modified +14/-1 (15 lines); hunks: -63,7 +63,7 @@ def test_claimed_deployments_and_profiles(ckpt, monkeypatch, c...; -194,3 +194,16 @@ def test_block_major_decode_moe_condition():; symbols: test_claimed_deployments_and_profiles, test_block_major_decode_moe_condition, test_set_guided_decoder_forwards_to_spec_worker
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/routing.py` modified +5/-6 (11 lines); hunks: -14,12 +14,11
+- `tests/integration/defs/accuracy/modeling_v2/qwen4_exp/_qwen4_35b_a3b.py` modified +22/-74 (96 lines); hunks: -21,13 +21,12; -56,6 +55,17; symbols: curated_config, _merged, acceptance_length, gsm8k
+
+```diff
+diff -- tests/unittest/_torch/modeling_v2/models/qwen4_exp/common/_qwen4_35b_a3b_checkpoint.py
+@@ -275,6 +275,33 @@ def mtp_options(draft: int, **fields) -> dict:
++    (
++        "tp1-encoder-cuda-graph-disabled-mm",
++        "tp1",
++        {},
++        dict(
++            disable_mm_encoder=True,
+diff -- tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/deployment.py
+@@ -25,7 +25,7 @@
+-from tensorrt_llm.llmapi.llm_args import PrefillCudaGraphBackend
++from tensorrt_llm.llmapi.llm_args import MultimodalEncoderSchedulingPolicy, PrefillCudaGraphBackend
+@@ -404,14 +404,29 @@ def check_deployment(
+-    if not disable_mm_encoder and getattr(
+-        llm_args.multimodal_config, "vision_gpu_normalize", False
+-    ):
+diff -- tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_bf16__sm_103__default/modeling.py
+@@ -106,11 +106,7 @@
+```
+
+### PR #23663 - [None][perf] Qwen3.8-Flash-Next NVFP4 shared runtime, backend, and Blackwell MoE kernel support
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23663
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modules/qwen4_exp/cache_manager.py`; associated commits `210571bce75f`
+- Generated inventory (not a manual audit): GitHub files API, 44 files, +6188/-378, 8477 patch lines available.
+
+- `tensorrt_llm/_torch/modules/qwen4_exp/cache_manager.py` modified +294/-27 (321 lines); hunks: -5,6 +5,7; -27,6 +28,7; symbols: _env_on, qsa_hot_compact_index_enabled, _qsa_c1_tail_bytes_per_slot, Qwen4ExpHybridCacheManager
+- `tensorrt_llm/_torch/modules/fla/cache_manager.py` modified +2/-0 (2 lines); hunks: -525,6 +525,7 @@ class GDNCachedReplayState(GDNReplayState):; -730,6 +731,7 @@ def commit_all_layers(self, attention_metadata: object, num_...; symbols: GDNCachedReplayState, __init__, commit_all_layers
+
+```diff
+diff -- tensorrt_llm/_torch/modules/qwen4_exp/cache_manager.py
+@@ -5,6 +5,7 @@
++import os
+@@ -27,6 +28,7 @@
++    GDNCachedReplayState,
+@@ -84,6 +86,34 @@
++# Compact hot-tier QSA index (C1): per-sequence trailing raw keys (<=3 tokens/layer)
++# and per-layer group-first coordinates, stored in PG1 alongside GDN/PLE recurrent state.
+diff -- tensorrt_llm/_torch/modules/fla/cache_manager.py
+@@ -525,6 +525,7 @@ class GDNCachedReplayState(GDNReplayState):
++        self.tune_small_batch_commit = False
+@@ -730,6 +731,7 @@ def commit_all_layers(self, attention_metadata: object, num_decodes: int) -> Non
++            tune_small_batch_commit=self.tune_small_batch_commit,
+```
+
+### PR #24130 - [TRTLLM-18820][feat] Accept prompt_embeds on DeepSeek-V4 and Qwen4-Exp
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/24130
+- Status/date: merged / 2026-12-19
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/models/modeling_qwen4_exp.py`, `tests/unittest/_torch/modeling/test_qwen4_exp_support.py`; associated commits `5bfcc1c93279`
+- Generated inventory (not a manual audit): GitHub files API, 9 files, +222/-18, 428 patch lines available.
+
+- `tensorrt_llm/_torch/models/modeling_qwen4_exp.py` modified +8/-3 (11 lines); hunks: -1166,6 +1166,14 @@ class Qwen4ExpForCausalLM(SpecDecOneEngineForCausalLM[Qwe...; -1464,9 +1472,6 @@ def _attach_multimodal_embeddings_impl(; symbols: Qwen4ExpForCausalLM, prompt_embeds_model_inputs, __init__, _attach_multimodal_embeddings_impl
+- `tests/unittest/_torch/modeling/test_qwen4_exp_support.py` modified +54/-6 (60 lines); hunks: -528,12 +528,17 @@ def test_text_model_registration_and_defaults() -> None:; -542,8 +547,9 @@ def test_conditional_generation_text_forward() -> None:; symbols: test_text_model_registration_and_defaults, test_conditional_generation_text_forward
+
+```diff
+diff -- tensorrt_llm/_torch/models/modeling_qwen4_exp.py
+@@ -1166,6 +1166,14 @@ class Qwen4ExpForCausalLM(SpecDecOneEngineForCausalLM[Qwen4ExpModel, PretrainedC
++    supports_prompt_embeds = True
++    def prompt_embeds_model_inputs(
++        self, input_ids: torch.Tensor, embed_rows: torch.Tensor
++    ) -> dict[str, torch.Tensor]:
++        """Per-layer n-gram embeddings read ids; embedding rows use their placeholder id."""
++        return {"orig_input_ids": input_ids}
+diff -- tests/unittest/_torch/modeling/test_qwen4_exp_support.py
+@@ -528,12 +528,17 @@ def test_text_model_registration_and_defaults() -> None:
+-def test_conditional_generation_text_forward() -> None:
++@pytest.mark.parametrize("ple", [False, True], ids=["no_ple", "ple"])
++def test_conditional_generation_text_forward(ple: bool, monkeypatch) -> None:
+-    from tensorrt_llm._torch.models.modeling_qwen4_exp import Qwen4ExpForConditionalGeneration
++    from tensorrt_llm._torch.models.modeling_qwen4_exp import (
++        Qwen4ExpForConditionalGeneration,
+```
+
+### PR #24187 - [None][feat] Add Modeling V2 support for Qwen4-35B-A3B NVFP4 on sm_103 and sm_107
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/24187
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/__init__.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/deployment.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/pool.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/vision.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/bf16_moe_runner.py` and 22 files; associated commits `359c456b9dfa`
+- Generated inventory (not a manual audit): GitHub files API, 34 files, +7837/-1373, 2783 patch lines available.
+
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_nvfp4__sm_10x__default/modeling.py` added +6780/-0 (6780 lines)
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_fp8__sm_103__default/vision.py` removed +0/-710 (710 lines); hunks: -1,710 +0,0; symbols: _VisionBlockWeights, _VisionWeights, _vision_views, _frame_calls
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_fp8__sm_103__default/pool.py` removed +0/-581 (581 lines); hunks: -1,581 +0,0; symbols: PoolGeometry, conv_sections, kv_block_scales, index_page_bytes
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_nvfp4__sm_10x__default/weights.py` added +555/-0 (555 lines); hunks: -0,0 +1,555; symbols: _qkv_blocks, _in_proj, _conv, _cat_rows
+- `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_nvfp4__sm_10x__default/test_routing.py` added +172/-0 (172 lines); hunks: -0,0 +1,172; symbols: ckpt, test_claimed_layouts_and_default_routing, test_claimed_feature_profiles, test_unsupported_deployments_decline
+- `tests/unittest/_torch/modeling_v2/models/qwen4_exp/common/_qwen4_35b_a3b_checkpoint.py` modified +37/-3 (40 lines); hunks: -121,6 +121,27; -153,16 +174,29 @@ def on_sm103(monkeypatch):; symbols: on_sm103, write_checkpoint, mtp_options
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/routing.py` modified +23/-9 (32 lines); hunks: -2,23 +2,26; -141,6 +144,17 @@ def route(; symbols: route
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/common/deployment.py` modified +16/-3 (19 lines); hunks: -25,7 +25,11; -301,6 +305,8 @@ def check_deployment(; symbols: check_deployment
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_fp8__sm_103__default/vision.py
+@@ -1,710 +0,0 @@
+-# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+-# SPDX-License-Identifier: Apache-2.0
+-"""The vision tower and the multimodal splice's host bookkeeping.
+-The checkpoint's 27-block bf16 ViT and its 2x2 patch merger turn a request's media into one
+-`[rows, hidden]` row per placeholder token, which the prefill target's `_splice` writes over the
+-token embedding. Every rank holds the whole tower and runs it eagerly, outside any captured graph,
+diff -- tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_fp8__sm_103__default/pool.py
+@@ -1,581 +0,0 @@
+-# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+-# SPDX-License-Identifier: Apache-2.0
+-"""The KV cache manager's pools as one rank of this ModelCore sees them, and their contract.
+-Every rank builds the stock ``Qwen4ExpHybridCacheManager``, a KV cache manager V2 (which QSA
+-requires). `pool_geometry` derives the per-rank shapes it allocates:
+-===================  ============================================  =============================
+diff -- tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_nvfp4__sm_10x__default/weights.py
+@@ -0,0 +1,555 @@
+```
+
+### PR #23664 - [None][perf] Qwen3.8-Flash-Next NVFP4 Modeling V2: consolidated context, multi-rank decode, and SM103 MoE optimizations
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23664
+- Status/date: merged / 2026-12-21
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/archs.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/activation/silu_and_mul_rows.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_c1_prefill_compress_store.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_cold_index_codec.py`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_index_scores_fp8.py` and 157 files; associated commits `7f2f43b77a41`
+- Generated inventory (not a manual audit): GitHub files API, 174 files, +43185/-869, 37925 patch lines available.
+
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/dep_a2a_dispatch_fused.py` added +3025/-0 (3025 lines)
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/dep_a2a_combine_fold.py` added +2816/-0 (2816 lines)
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_sparse_gqa_fp8_verify.py` added +2541/-0 (2541 lines)
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/cd_fc2_k2.py` added +2389/-0 (2389 lines); hunks: -0,0 +1,2389; symbols: Sm100BlockScaledContiguousGroupedGemmKernel, implements, __init__, _setup_attributes
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_index_topk_hybrid_cute.py` added +2055/-0 (2055 lines); hunks: -0,0 +1,2055; symbols: _fence_before, _fence_after, _f32_to_i32, _i32_to_f32
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_index_scores_fp8.py` added +1252/-0 (1252 lines); hunks: -0,0 +1,1252; symbols: _anchors_to_fp8_kernel, _fp8_view, _is_compact_index_cache, index_anchors_to_fp8
+- `tests/unittest/_torch/modeling_v2/models/qwen4_exp/qwen3_8_flash_next_nvfp4__sm_10x__default/test_decode_dispatch.py` added +1027/-0 (1027 lines); hunks: -0,0 +1,1027; symbols: _scores_calls, triton_op, test_index_scores_dispatch, test_index_scores_tep4_rows
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_paged_sparse_gqa_e4m3_decode.py` added +997/-0 (997 lines); hunks: -0,0 +1,997; symbols: _ir, _asm, _unpack_i32, _cp16z
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/cd_fc2_k2.py
+@@ -0,0 +1,2389 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++# Copyright (c) 2025-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++#
++# Licensed under the Apache License, Version 2.0 (the "License");
+diff -- tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_index_topk_hybrid_cute.py
+@@ -0,0 +1,2055 @@
++# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++# SPDX-License-Identifier: Apache-2.0
++"""1-sweep hybrid QSA context index scoring + top-512 selection + 4x token expansion in CuTe DSL.
++Three kernels using a single e4m3 tcgen05 MMA sweep over the paged index cache:
++  1. `_IndexTableAndGmaxKernel`: scores `[rows, width]` against e4m3 index anchors via tcgen05,
++     writing the fp32 score table (64-bit byte-addressed) and per-lane 16-tile running maxima
+diff -- tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_index_scores_fp8.py
+@@ -0,0 +1,1252 @@
+```
+
+### PR #23918 - [None][perf] Optimize Modeling V2 Qwen4-35B-A3B FP8 and NVFP4 on GB300
+
+- Link: https://github.com/NVIDIA/TensorRT-LLM/pull/23918
+- Status/date: merged / 2026-12-22
+- Trace source: `git log --name-only -- <model-files>` found it through `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/CMakeLists.txt`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/fastSplitTopKSample.cu`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/fastSplitTopKSample.h`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/fastSplitTopKSampleOp.cpp`, `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/fp8BlockMoeTpb.cu` and 56 files; associated commits `71cef84b7caa`
+- Generated inventory (not a manual audit): GitHub files API, 57 files, +13056/-684, 14297 patch lines available.
+
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/fastSplitTopKSample.cu` added +2255/-0 (2255 lines); hunks: -0,0 +1,2255
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_nvfp4__sm_10x__default/modeling.py` modified +1506/-137 (1643 lines)
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_fp8__sm_103__default/modeling.py` modified +1295/-172 (1467 lines); hunks: -99,6 +99,7; -109,10 +110,12; symbols: _context_index_scores, _own_ipc, _tp_sum_lamport
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/moe_prefill_grouped__prefill.py` modified +1065/-13 (1078 lines); hunks: -11,10 +11,23; -350,9 +363,8 @@ def tile_bound(rows: int, local: int, topk: int = TOPK) -> int:; symbols: tile_bound, _plan, _plan_prefix, fc2g
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/comm/out_proj_tp_sum__tp_sum.py` added +931/-0 (931 lines); hunks: -0,0 +1,931; symbols: _epilogue_smem_bytes, fused_tactic, reachable_rows, _st_next_slot_lanes
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/comm/lamport_tp_sum__tp_sum.py` added +591/-0 (591 lines); hunks: -0,0 +1,591; symbols: max_rows, _asm, _v, _struct
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/comm/logits_allgather__lm_head.py` added +574/-0 (574 lines); hunks: -0,0 +1,574; symbols: packets, slot_and_tag, _st_release_sys_b64, _ld_acquire_sys_b64
+- `tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/attention/qsa_nvfp4_pages_to_bf16__prefill.py` added +513/-0 (513 lines); hunks: -0,0 +1,513; symbols: _spec, _e2m1_bytes_times_scale_bf16x2, _load_role_page, _store_role_page
+
+```diff
+diff -- tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/csrc/fastSplitTopKSample.cu
+@@ -0,0 +1,2255 @@
++/*
++ * SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
++ * SPDX-License-Identifier: Apache-2.0
++ *
++ * Licensed under the Apache License, Version 2.0 (the "License");
++ * you may not use this file except in compliance with the License.
+diff -- tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/qwen4_35b_a3b_fp8__sm_103__default/modeling.py
+@@ -99,6 +99,7 @@
++import weakref
+@@ -109,10 +110,12 @@
++from tensorrt_llm._torch.distributed import allgather as _lm_head_allgather
++from tensorrt_llm._torch.modeling_v2._native import load_family_ops
+@@ -258,7 +261,7 @@
+-from tensorrt_llm._torch.pyexecutor.runtime_hooks import RuntimeHooks
+diff -- tensorrt_llm/_torch/modeling_v2/models/qwen4_exp/ops/moe/moe_prefill_grouped__prefill.py
+@@ -11,10 +11,23 @@
+```
 
 ## Gap-Closure Notes
 

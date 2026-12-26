@@ -10,9 +10,10 @@ TP4 的分离式 prefill 在多模态预热时，视觉 patch 投影继承了语
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` | [#44527](https://github.com/sgl-project/sglang/pull/44527), [#44654](https://github.com/sgl-project/sglang/pull/44654), [#44687](https://github.com/sgl-project/sglang/pull/44687), [#44947](https://github.com/sgl-project/sglang/pull/44947), [#45360](https://github.com/sgl-project/sglang/pull/45360), [#45629](https://github.com/sgl-project/sglang/pull/45629), [#45683](https://github.com/sgl-project/sglang/pull/45683), [#45689](https://github.com/sgl-project/sglang/pull/45689), [#47394](https://github.com/sgl-project/sglang/pull/47394), [#47422](https://github.com/sgl-project/sglang/pull/47422), [#47539](https://github.com/sgl-project/sglang/pull/47539), [#48277](https://github.com/sgl-project/sglang/pull/48277), ... (22 total) |
-| `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` | [#44654](https://github.com/sgl-project/sglang/pull/44654), [#44712](https://github.com/sgl-project/sglang/pull/44712), [#45111](https://github.com/sgl-project/sglang/pull/45111), [#45311](https://github.com/sgl-project/sglang/pull/45311), [#45513](https://github.com/sgl-project/sglang/pull/45513), [#45749](https://github.com/sgl-project/sglang/pull/45749), [#46005](https://github.com/sgl-project/sglang/pull/46005), [#46388](https://github.com/sgl-project/sglang/pull/46388), [#46506](https://github.com/sgl-project/sglang/pull/46506), [#46547](https://github.com/sgl-project/sglang/pull/46547), [#46807](https://github.com/sgl-project/sglang/pull/46807), [#46948](https://github.com/sgl-project/sglang/pull/46948), ... (36 total) |
-| `docs/src/snippets/configs/meta-models/muse-spark.jsx` | [#44527](https://github.com/sgl-project/sglang/pull/44527), [#45360](https://github.com/sgl-project/sglang/pull/45360), [#45422](https://github.com/sgl-project/sglang/pull/45422), [#45429](https://github.com/sgl-project/sglang/pull/45429), [#45683](https://github.com/sgl-project/sglang/pull/45683), [#47539](https://github.com/sgl-project/sglang/pull/47539), [#48277](https://github.com/sgl-project/sglang/pull/48277), [#50671](https://github.com/sgl-project/sglang/pull/50671), [#52182](https://github.com/sgl-project/sglang/pull/52182) |
+| `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` | [#38024](https://github.com/sgl-project/sglang/pull/38024), [#44527](https://github.com/sgl-project/sglang/pull/44527), [#44654](https://github.com/sgl-project/sglang/pull/44654), [#44687](https://github.com/sgl-project/sglang/pull/44687), [#44947](https://github.com/sgl-project/sglang/pull/44947), [#45360](https://github.com/sgl-project/sglang/pull/45360), [#45629](https://github.com/sgl-project/sglang/pull/45629), [#45683](https://github.com/sgl-project/sglang/pull/45683), [#45689](https://github.com/sgl-project/sglang/pull/45689), [#47394](https://github.com/sgl-project/sglang/pull/47394), [#47422](https://github.com/sgl-project/sglang/pull/47422), [#47539](https://github.com/sgl-project/sglang/pull/47539), ... (29 total) |
+| `docs/src/snippets/agentx/meta-models/muse-spark-open-mi355x.jsx` | [#61074](https://github.com/sgl-project/sglang/pull/61074) |
+| `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` | [#44654](https://github.com/sgl-project/sglang/pull/44654), [#44712](https://github.com/sgl-project/sglang/pull/44712), [#45111](https://github.com/sgl-project/sglang/pull/45111), [#45311](https://github.com/sgl-project/sglang/pull/45311), [#45513](https://github.com/sgl-project/sglang/pull/45513), [#45749](https://github.com/sgl-project/sglang/pull/45749), [#46005](https://github.com/sgl-project/sglang/pull/46005), [#46388](https://github.com/sgl-project/sglang/pull/46388), [#46506](https://github.com/sgl-project/sglang/pull/46506), [#46547](https://github.com/sgl-project/sglang/pull/46547), [#46807](https://github.com/sgl-project/sglang/pull/46807), [#46948](https://github.com/sgl-project/sglang/pull/46948), ... (46 total) |
+| `docs/src/snippets/configs/meta-models/muse-spark.jsx` | [#38024](https://github.com/sgl-project/sglang/pull/38024), [#44527](https://github.com/sgl-project/sglang/pull/44527), [#45360](https://github.com/sgl-project/sglang/pull/45360), [#45422](https://github.com/sgl-project/sglang/pull/45422), [#45429](https://github.com/sgl-project/sglang/pull/45429), [#45683](https://github.com/sgl-project/sglang/pull/45683), [#47539](https://github.com/sgl-project/sglang/pull/47539), [#48277](https://github.com/sgl-project/sglang/pull/48277), [#50671](https://github.com/sgl-project/sglang/pull/50671), [#52182](https://github.com/sgl-project/sglang/pull/52182), [#58989](https://github.com/sgl-project/sglang/pull/58989) |
 | `python/sglang/cli/_commands/amd--Muse-Spark-Open-816B-A42B-Quark-MXFP4.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/meta-models--Muse-Spark-Open-816B-A42B-NVFP4.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/meta-models--Muse-Spark-Open-816B-A42B.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
@@ -33,12 +34,13 @@ TP4 的分离式 prefill 在多模态预热时，视觉 patch 投影继承了语
 | `python/sglang/kernels/ops/attention/muse_spark_qk_norm_rope_store.py` | [#45112](https://github.com/sgl-project/sglang/pull/45112), [#47371](https://github.com/sgl-project/sglang/pull/47371), [#53186](https://github.com/sgl-project/sglang/pull/53186) |
 | `python/sglang/kernels/ops/attention/muse_spark_qk_norm_rope_store_helion.py` | [#45112](https://github.com/sgl-project/sglang/pull/45112) |
 | `python/sglang/kernels/ops/attention/muse_spark_verify_sm90.py` | [#52182](https://github.com/sgl-project/sglang/pull/52182) |
-| `python/sglang/kernels/ops/communication/muse_spark_all_gather.py` | [#45112](https://github.com/sgl-project/sglang/pull/45112), [#47129](https://github.com/sgl-project/sglang/pull/47129), [#47782](https://github.com/sgl-project/sglang/pull/47782), [#49365](https://github.com/sgl-project/sglang/pull/49365), [#49382](https://github.com/sgl-project/sglang/pull/49382), [#52182](https://github.com/sgl-project/sglang/pull/52182), [#54533](https://github.com/sgl-project/sglang/pull/54533) |
+| `python/sglang/kernels/ops/communication/muse_spark_all_gather.py` | [#45112](https://github.com/sgl-project/sglang/pull/45112), [#47129](https://github.com/sgl-project/sglang/pull/47129), [#47517](https://github.com/sgl-project/sglang/pull/47517), [#47782](https://github.com/sgl-project/sglang/pull/47782), [#49365](https://github.com/sgl-project/sglang/pull/49365), [#49382](https://github.com/sgl-project/sglang/pull/49382), [#52182](https://github.com/sgl-project/sglang/pull/52182), [#54533](https://github.com/sgl-project/sglang/pull/54533) |
 | `python/sglang/kernels/ops/communication/muse_spark_all_gather_norm_residual.py` | [#45112](https://github.com/sgl-project/sglang/pull/45112), [#47782](https://github.com/sgl-project/sglang/pull/47782), [#49365](https://github.com/sgl-project/sglang/pull/49365), [#49382](https://github.com/sgl-project/sglang/pull/49382), [#52182](https://github.com/sgl-project/sglang/pull/52182) |
 | `python/sglang/kernels/ops/communication/muse_spark_moe_finalize_all_reduce.py` | [#45112](https://github.com/sgl-project/sglang/pull/45112), [#46724](https://github.com/sgl-project/sglang/pull/46724) |
 | `python/sglang/kernels/ops/communication/muse_spark_moe_finalize_all_reduce_cutedsl.py` | [#45112](https://github.com/sgl-project/sglang/pull/45112), [#46724](https://github.com/sgl-project/sglang/pull/46724), [#47782](https://github.com/sgl-project/sglang/pull/47782), [#49365](https://github.com/sgl-project/sglang/pull/49365) |
 | `python/sglang/kernels/ops/communication/muse_spark_moe_finalize_all_reduce_helion.py` | [#45112](https://github.com/sgl-project/sglang/pull/45112) |
 | `python/sglang/kernels/ops/gemm/muse_spark_router_gemv_cutedsl.py` | [#45508](https://github.com/sgl-project/sglang/pull/45508), [#47782](https://github.com/sgl-project/sglang/pull/47782) |
+| `python/sglang/kernels/ops/gemm/muse_spark_router_tf32.py` | [#47636](https://github.com/sgl-project/sglang/pull/47636) |
 | `python/sglang/kernels/ops/layernorm/_muse_spark_tuning.py` | [#45112](https://github.com/sgl-project/sglang/pull/45112), [#47371](https://github.com/sgl-project/sglang/pull/47371) |
 | `python/sglang/kernels/ops/layernorm/muse_spark_norm_gate.py` | [#45112](https://github.com/sgl-project/sglang/pull/45112), [#47371](https://github.com/sgl-project/sglang/pull/47371) |
 | `python/sglang/kernels/ops/layernorm/muse_spark_norm_gate_helion.py` | [#45112](https://github.com/sgl-project/sglang/pull/45112) |
@@ -50,54 +52,52 @@ TP4 的分离式 prefill 在多模态预热时，视觉 patch 投影继承了语
 | `python/sglang/kernels/ops/moe/muse_spark_nvfp4_w4a16_moe.py` | [#52182](https://github.com/sgl-project/sglang/pull/52182) |
 | `python/sglang/kernels/ops/moe/muse_spark_post_expert_finalize_triton.py` | [#45112](https://github.com/sgl-project/sglang/pull/45112), [#45462](https://github.com/sgl-project/sglang/pull/45462), [#52182](https://github.com/sgl-project/sglang/pull/52182) |
 | `python/sglang/kernels/ops/moe/muse_spark_routing.py` | [#45112](https://github.com/sgl-project/sglang/pull/45112), [#47371](https://github.com/sgl-project/sglang/pull/47371), [#47641](https://github.com/sgl-project/sglang/pull/47641), [#48366](https://github.com/sgl-project/sglang/pull/48366), [#51116](https://github.com/sgl-project/sglang/pull/51116) |
-| `python/sglang/srt/arg_groups/muse_spark_hook.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#45683](https://github.com/sgl-project/sglang/pull/45683), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#48758](https://github.com/sgl-project/sglang/pull/48758), [#49216](https://github.com/sgl-project/sglang/pull/49216), [#52182](https://github.com/sgl-project/sglang/pull/52182) |
+| `python/sglang/srt/arg_groups/muse_spark_hook.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#45683](https://github.com/sgl-project/sglang/pull/45683), [#47359](https://github.com/sgl-project/sglang/pull/47359), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#48758](https://github.com/sgl-project/sglang/pull/48758), [#49216](https://github.com/sgl-project/sglang/pull/49216), [#52182](https://github.com/sgl-project/sglang/pull/52182), [#55305](https://github.com/sgl-project/sglang/pull/55305), [#60271](https://github.com/sgl-project/sglang/pull/60271) |
 | `python/sglang/srt/configs/muse_spark.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666) |
 | `python/sglang/srt/layers/communication/muse_spark_finalize_workspace.py` | [#45112](https://github.com/sgl-project/sglang/pull/45112), [#46724](https://github.com/sgl-project/sglang/pull/46724), [#49365](https://github.com/sgl-project/sglang/pull/49365), [#49382](https://github.com/sgl-project/sglang/pull/49382) |
-| `python/sglang/srt/layers/communication/muse_spark_gemm_ag.py` | [#45112](https://github.com/sgl-project/sglang/pull/45112), [#49382](https://github.com/sgl-project/sglang/pull/49382) |
+| `python/sglang/srt/layers/communication/muse_spark_gemm_ag.py` | [#45112](https://github.com/sgl-project/sglang/pull/45112), [#47517](https://github.com/sgl-project/sglang/pull/47517), [#49382](https://github.com/sgl-project/sglang/pull/49382) |
 | `python/sglang/srt/layers/muse_spark/__init__.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666) |
 | `python/sglang/srt/layers/muse_spark/fused/glue.py` | [#52182](https://github.com/sgl-project/sglang/pull/52182) |
 | `python/sglang/srt/layers/muse_spark/muse_spark_audio.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666) |
-| `python/sglang/srt/layers/muse_spark/muse_spark_bf16_moe.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#44993](https://github.com/sgl-project/sglang/pull/44993), [#45112](https://github.com/sgl-project/sglang/pull/45112), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#50065](https://github.com/sgl-project/sglang/pull/50065), [#52182](https://github.com/sgl-project/sglang/pull/52182) |
+| `python/sglang/srt/layers/muse_spark/muse_spark_bf16_moe.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#44993](https://github.com/sgl-project/sglang/pull/44993), [#45112](https://github.com/sgl-project/sglang/pull/45112), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#50065](https://github.com/sgl-project/sglang/pull/50065), [#52182](https://github.com/sgl-project/sglang/pull/52182), [#58270](https://github.com/sgl-project/sglang/pull/58270), [#58318](https://github.com/sgl-project/sglang/pull/58318) |
 | `python/sglang/srt/layers/muse_spark/muse_spark_dynamic_guests.py` | [#52182](https://github.com/sgl-project/sglang/pull/52182) |
-| `python/sglang/srt/layers/muse_spark/muse_spark_fp4_moe.py` | [#44554](https://github.com/sgl-project/sglang/pull/44554), [#44666](https://github.com/sgl-project/sglang/pull/44666), [#44993](https://github.com/sgl-project/sglang/pull/44993), [#44994](https://github.com/sgl-project/sglang/pull/44994), [#45112](https://github.com/sgl-project/sglang/pull/45112), [#45462](https://github.com/sgl-project/sglang/pull/45462), [#45520](https://github.com/sgl-project/sglang/pull/45520), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#50065](https://github.com/sgl-project/sglang/pull/50065), [#52182](https://github.com/sgl-project/sglang/pull/52182) |
+| `python/sglang/srt/layers/muse_spark/muse_spark_fp4_moe.py` | [#44554](https://github.com/sgl-project/sglang/pull/44554), [#44666](https://github.com/sgl-project/sglang/pull/44666), [#44993](https://github.com/sgl-project/sglang/pull/44993), [#44994](https://github.com/sgl-project/sglang/pull/44994), [#45112](https://github.com/sgl-project/sglang/pull/45112), [#45462](https://github.com/sgl-project/sglang/pull/45462), [#45520](https://github.com/sgl-project/sglang/pull/45520), [#47561](https://github.com/sgl-project/sglang/pull/47561), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#50065](https://github.com/sgl-project/sglang/pull/50065), [#52182](https://github.com/sgl-project/sglang/pull/52182), [#58270](https://github.com/sgl-project/sglang/pull/58270), ... (13 total) |
 | `python/sglang/srt/layers/muse_spark/muse_spark_int4_moe.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666) |
-| `python/sglang/srt/layers/muse_spark/muse_spark_layers.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#52182](https://github.com/sgl-project/sglang/pull/52182), [#54331](https://github.com/sgl-project/sglang/pull/54331) |
-| `python/sglang/srt/layers/muse_spark/muse_spark_megamoe.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#45637](https://github.com/sgl-project/sglang/pull/45637) |
+| `python/sglang/srt/layers/muse_spark/muse_spark_layers.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#52182](https://github.com/sgl-project/sglang/pull/52182), [#54331](https://github.com/sgl-project/sglang/pull/54331), [#58318](https://github.com/sgl-project/sglang/pull/58318) |
+| `python/sglang/srt/layers/muse_spark/muse_spark_megamoe.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#45637](https://github.com/sgl-project/sglang/pull/45637), [#58264](https://github.com/sgl-project/sglang/pull/58264), [#58270](https://github.com/sgl-project/sglang/pull/58270) |
 | `python/sglang/srt/layers/muse_spark/muse_spark_navit.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#48781](https://github.com/sgl-project/sglang/pull/48781) |
 | `python/sglang/srt/layers/muse_spark/muse_spark_nvfp4_moe.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#52182](https://github.com/sgl-project/sglang/pull/52182) |
 | `python/sglang/srt/layers/muse_spark/muse_spark_sp_experts.py` | [#52182](https://github.com/sgl-project/sglang/pull/52182) |
-| `python/sglang/srt/models/muse_spark.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#45112](https://github.com/sgl-project/sglang/pull/45112), [#45356](https://github.com/sgl-project/sglang/pull/45356), [#45508](https://github.com/sgl-project/sglang/pull/45508), [#45631](https://github.com/sgl-project/sglang/pull/45631), [#46990](https://github.com/sgl-project/sglang/pull/46990), [#47129](https://github.com/sgl-project/sglang/pull/47129), [#47371](https://github.com/sgl-project/sglang/pull/47371), [#48366](https://github.com/sgl-project/sglang/pull/48366), [#48399](https://github.com/sgl-project/sglang/pull/48399), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#48947](https://github.com/sgl-project/sglang/pull/48947), ... (18 total) |
-| `python/sglang/srt/models/muse_spark_omni.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#47371](https://github.com/sgl-project/sglang/pull/47371), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#52182](https://github.com/sgl-project/sglang/pull/52182), [#53890](https://github.com/sgl-project/sglang/pull/53890) |
-| `python/sglang/srt/multimodal/processors/muse_spark_omni.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#47120](https://github.com/sgl-project/sglang/pull/47120), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#48758](https://github.com/sgl-project/sglang/pull/48758), [#51074](https://github.com/sgl-project/sglang/pull/51074), [#54331](https://github.com/sgl-project/sglang/pull/54331), [#55538](https://github.com/sgl-project/sglang/pull/55538) |
+| `python/sglang/srt/models/muse_spark.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#45112](https://github.com/sgl-project/sglang/pull/45112), [#45356](https://github.com/sgl-project/sglang/pull/45356), [#45508](https://github.com/sgl-project/sglang/pull/45508), [#45631](https://github.com/sgl-project/sglang/pull/45631), [#46990](https://github.com/sgl-project/sglang/pull/46990), [#47129](https://github.com/sgl-project/sglang/pull/47129), [#47371](https://github.com/sgl-project/sglang/pull/47371), [#47517](https://github.com/sgl-project/sglang/pull/47517), [#47561](https://github.com/sgl-project/sglang/pull/47561), [#47636](https://github.com/sgl-project/sglang/pull/47636), [#48366](https://github.com/sgl-project/sglang/pull/48366), ... (25 total) |
+| `python/sglang/srt/models/muse_spark_omni.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#47371](https://github.com/sgl-project/sglang/pull/47371), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#48087](https://github.com/sgl-project/sglang/pull/48087), [#48781](https://github.com/sgl-project/sglang/pull/48781), [#52182](https://github.com/sgl-project/sglang/pull/52182), [#53890](https://github.com/sgl-project/sglang/pull/53890), [#57317](https://github.com/sgl-project/sglang/pull/57317) |
+| `python/sglang/srt/multimodal/processors/muse_spark_omni.py` | [#44666](https://github.com/sgl-project/sglang/pull/44666), [#47120](https://github.com/sgl-project/sglang/pull/47120), [#47731](https://github.com/sgl-project/sglang/pull/47731), [#47990](https://github.com/sgl-project/sglang/pull/47990), [#48758](https://github.com/sgl-project/sglang/pull/48758), [#51074](https://github.com/sgl-project/sglang/pull/51074), [#54331](https://github.com/sgl-project/sglang/pull/54331), [#55538](https://github.com/sgl-project/sglang/pull/55538), [#58559](https://github.com/sgl-project/sglang/pull/58559) |
 | `python/sglang/srt/rocm_muse_spark/__init__.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371) |
-| `python/sglang/srt/rocm_muse_spark/attention_kv_write.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704) |
+| `python/sglang/srt/rocm_muse_spark/attention_kv_write.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704), [#51303](https://github.com/sgl-project/sglang/pull/51303), [#52816](https://github.com/sgl-project/sglang/pull/52816), [#58147](https://github.com/sgl-project/sglang/pull/58147), [#60271](https://github.com/sgl-project/sglang/pull/60271) |
 | `python/sglang/srt/rocm_muse_spark/base_fused_op.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#51116](https://github.com/sgl-project/sglang/pull/51116) |
 | `python/sglang/srt/rocm_muse_spark/configs/gfx1250_tp8_ep8_a8w4_local_ids_fmoe.csv` | [#50707](https://github.com/sgl-project/sglang/pull/50707) |
-| `python/sglang/srt/rocm_muse_spark/expert_placement.py` | [#50707](https://github.com/sgl-project/sglang/pull/50707) |
+| `python/sglang/srt/rocm_muse_spark/expert_placement.py` | [#50707](https://github.com/sgl-project/sglang/pull/50707), [#52811](https://github.com/sgl-project/sglang/pull/52811), [#57078](https://github.com/sgl-project/sglang/pull/57078) |
 | `python/sglang/srt/rocm_muse_spark/fi_trtllm_moe_finalize_with_rmsnorm_cutedsl.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371) |
 | `python/sglang/srt/rocm_muse_spark/finalize_allreduce.hip` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704) |
-| `python/sglang/srt/rocm_muse_spark/finalize_allreduce.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704) |
+| `python/sglang/srt/rocm_muse_spark/finalize_allreduce.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704), [#52811](https://github.com/sgl-project/sglang/pull/52811), [#60271](https://github.com/sgl-project/sglang/pull/60271) |
 | `python/sglang/srt/rocm_muse_spark/fp4_moe.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371) |
 | `python/sglang/srt/rocm_muse_spark/fused_muse_spark_routing.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#51074](https://github.com/sgl-project/sglang/pull/51074), [#51116](https://github.com/sgl-project/sglang/pull/51116) |
-| `python/sglang/srt/rocm_muse_spark/fused_norm_gate.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#50707](https://github.com/sgl-project/sglang/pull/50707) |
-| `python/sglang/srt/rocm_muse_spark/fused_norm_residual.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#50354](https://github.com/sgl-project/sglang/pull/50354) |
+| `python/sglang/srt/rocm_muse_spark/fused_norm_gate.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#50707](https://github.com/sgl-project/sglang/pull/50707), [#51303](https://github.com/sgl-project/sglang/pull/51303), [#55138](https://github.com/sgl-project/sglang/pull/55138) |
+| `python/sglang/srt/rocm_muse_spark/fused_norm_residual.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#50354](https://github.com/sgl-project/sglang/pull/50354), [#52816](https://github.com/sgl-project/sglang/pull/52816), [#55137](https://github.com/sgl-project/sglang/pull/55137), [#57078](https://github.com/sgl-project/sglang/pull/57078), [#58147](https://github.com/sgl-project/sglang/pull/58147) |
 | `python/sglang/srt/rocm_muse_spark/fused_op_tuning.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#50707](https://github.com/sgl-project/sglang/pull/50707) |
 | `python/sglang/srt/rocm_muse_spark/fused_post_expert_norm_weighted_sum_trtllm.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371) |
 | `python/sglang/srt/rocm_muse_spark/layers.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#54331](https://github.com/sgl-project/sglang/pull/54331) |
-| `python/sglang/srt/rocm_muse_spark/model.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704), [#50354](https://github.com/sgl-project/sglang/pull/50354), [#50707](https://github.com/sgl-project/sglang/pull/50707), [#52743](https://github.com/sgl-project/sglang/pull/52743), [#56102](https://github.com/sgl-project/sglang/pull/56102) |
-| `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704), [#54921](https://github.com/sgl-project/sglang/pull/54921), [#55133](https://github.com/sgl-project/sglang/pull/55133) |
+| `python/sglang/srt/rocm_muse_spark/model.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704), [#50354](https://github.com/sgl-project/sglang/pull/50354), [#50707](https://github.com/sgl-project/sglang/pull/50707), [#51303](https://github.com/sgl-project/sglang/pull/51303), [#52743](https://github.com/sgl-project/sglang/pull/52743), [#52811](https://github.com/sgl-project/sglang/pull/52811), [#52812](https://github.com/sgl-project/sglang/pull/52812), [#52816](https://github.com/sgl-project/sglang/pull/52816), [#55137](https://github.com/sgl-project/sglang/pull/55137), [#55140](https://github.com/sgl-project/sglang/pull/55140), [#56102](https://github.com/sgl-project/sglang/pull/56102), ... (16 total) |
+| `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704), [#52812](https://github.com/sgl-project/sglang/pull/52812), [#52816](https://github.com/sgl-project/sglang/pull/52816), [#54921](https://github.com/sgl-project/sglang/pull/54921), [#55133](https://github.com/sgl-project/sglang/pull/55133), [#58147](https://github.com/sgl-project/sglang/pull/58147), [#60271](https://github.com/sgl-project/sglang/pull/60271) |
 | `python/sglang/srt/rocm_muse_spark/muse_moe_triton.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#50707](https://github.com/sgl-project/sglang/pull/50707) |
 | `python/sglang/srt/rocm_muse_spark/muse_qk_norm.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#50707](https://github.com/sgl-project/sglang/pull/50707) |
-| `python/sglang/srt/rocm_muse_spark/mxfp4_moe.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371), [#49704](https://github.com/sgl-project/sglang/pull/49704), [#50707](https://github.com/sgl-project/sglang/pull/50707) |
-| `python/sglang/srt/rocm_muse_spark/nvfp4_moe.py` | [#47371](https://github.com/sgl-project/sglang/pull/47371) |
-| ... | 22 more files omitted from table; all were used for git tracing. |
+| ... | 39 more files omitted from table; all were used for git tracing. |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 121
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 166
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 121
+- 当前文档总 PR 数: 166
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -216,16 +216,61 @@ TP4 的分离式 prefill 在多模态预热时，视觉 patch 投影继承了语
 | 2026-12-04 | [#55336](https://github.com/sgl-project/sglang/pull/55336) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3 H200, DSV4.1 B300, Kimi-K3.1-Pro GB300) | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
 | 2026-12-05 | [#53957](https://github.com/sgl-project/sglang/pull/53957) | merged | [Chore] ci: Update test est_time values | `test/registered/e2e/models/test_muse_spark_12_b300_pd.py`, `test/registered/unit/layers/muse_spark/test_muse_spark_projection_support.py` |
 | 2026-12-07 | [#54533](https://github.com/sgl-project/sglang/pull/54533) | merged | [Perf] dflash: Optimize the DFlash draft step by fusing small kernels | `test/registered/unit/layers/muse_spark/test_muse_spark_projection_support.py`, `python/sglang/srt/models/muse_spark.py`, `python/sglang/kernels/ops/communication/muse_spark_all_gather.py` |
-| 2026-12-08 | [#56104](https://github.com/sgl-project/sglang/pull/56104) | merged | [Doc] [AMD] cookbook: Update Muse Spark Open MI355X AgentX recipe to the 1205 image | `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` |
-| 2026-12-08 | [#56102](https://github.com/sgl-project/sglang/pull/56102) | merged | [Chore] srt: Remove unread module variables and fix test patches that reach nothing | `python/sglang/srt/rocm_muse_spark/model.py` |
 | 2026-12-08 | [#54921](https://github.com/sgl-project/sglang/pull/54921) | merged | [Perf] [AMD] muse-spark/moe: Pick faster routed-expert MoE tiles for EP4 verify and BF16 prefill on gfx950 (Hyperloom) | `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` |
 | 2026-12-08 | [#56356](https://github.com/sgl-project/sglang/pull/56356) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 RTX PRO 6000, GLM-5.3 B300 / H200) | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
 | 2026-12-08 | [#55538](https://github.com/sgl-project/sglang/pull/55538) | merged | [Perf] multimodal: Cast pixel values to the model dtype before transport | `python/sglang/srt/multimodal/processors/muse_spark_omni.py` |
+| 2026-12-08 | [#56104](https://github.com/sgl-project/sglang/pull/56104) | merged | [Doc] [AMD] cookbook: Update Muse Spark Open MI355X AgentX recipe to the 1205 image | `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` |
+| 2026-12-08 | [#56102](https://github.com/sgl-project/sglang/pull/56102) | merged | [Chore] srt: Remove unread module variables and fix test patches that reach nothing | `python/sglang/srt/rocm_muse_spark/model.py` |
 | 2026-12-09 | [#55133](https://github.com/sgl-project/sglang/pull/55133) | merged | [Perf] [AMD] muse-spark: Use the BM32 BN64 verify tile for the BF16 MoE layers up to 320 rows | `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` |
 | 2026-12-09 | [#56672](https://github.com/sgl-project/sglang/pull/56672) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 H200 concurrency points, Muse Spark GB300 on main) | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
 | 2026-12-10 | [#56564](https://github.com/sgl-project/sglang/pull/56564) | merged | [Fix] [AMD] muse-spark: Serve Muse Spark on MI455X (gfx1250) without launch-script environment | `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx`, `python/sglang/srt/layers/attention/aiter_backend.py`, `python/sglang/srt/environ.py` |
 | 2026-12-11 | [#57025](https://github.com/sgl-project/sglang/pull/57025) | merged | [CI] [AMD] agentx: Sync nightly recipes with InferenceX main | `test/registered/amd/perf/mi35x/test_muse_spark_agentx_mi35x.py` |
 | 2026-12-11 | [#57304](https://github.com/sgl-project/sglang/pull/57304) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3-Flash GB300 megakernel, MiniMax-M3.1-Flash GB300 Dynamo, Qwen3.8 B200 Dynamo agg) | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
+| 2026-12-13 | [#54831](https://github.com/sgl-project/sglang/pull/54831) | merged | [Doc] cookbook: Reorganize sidebar and add interactive model directory | `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` |
+| 2026-12-14 | [#52811](https://github.com/sgl-project/sglang/pull/52811) | merged | [Perf] [AMD] muse-spark: Expert placement for the gfx950 MXFP4 experts | `python/sglang/srt/rocm_muse_spark/expert_placement.py`, `python/sglang/srt/rocm_muse_spark/model.py`, `python/sglang/srt/rocm_muse_spark/mxfp4_moe.py` |
+| 2026-12-14 | [#52812](https://github.com/sgl-project/sglang/pull/52812) | merged | [Perf] [AMD] muse-spark: Faster prefill-width QKV/O, pooler/unpooler and BF16 expert GEMMs | `python/sglang/srt/rocm_muse_spark/model.py`, `python/sglang/srt/rocm_muse_spark/sequence_parallel.py`, `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` |
+| 2026-12-14 | [#52816](https://github.com/sgl-project/sglang/pull/52816) | merged | [Perf] [AMD] muse-spark: Faster dense GEMMs and less per-layer overhead in the decode / verify step | `python/sglang/srt/rocm_muse_spark/model.py`, `python/sglang/srt/rocm_muse_spark/attention_kv_write.py`, `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` |
+| 2026-12-14 | [#57317](https://github.com/sgl-project/sglang/pull/57317) | merged | [Fix] multimodal: Warm every DP replica and every data-parallel encoder rank at startup | `python/sglang/srt/models/muse_spark_omni.py` |
+| 2026-12-14 | [#58147](https://github.com/sgl-project/sglang/pull/58147) | merged | Revert "[Perf] [AMD] muse-spark: Faster dense GEMMs and less per-layer overhead in the decode / verify step" | `python/sglang/srt/rocm_muse_spark/model.py`, `python/sglang/srt/rocm_muse_spark/attention_kv_write.py`, `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` |
+| 2026-12-15 | [#58241](https://github.com/sgl-project/sglang/pull/58241) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 GB300 Dynamo, DSV4.1 B200/GB200 Dynamo, Muse Spark GB300 retune) | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
+| 2026-12-15 | [#58439](https://github.com/sgl-project/sglang/pull/58439) | merged | [Doc] cookbook: Add the Amazon Ergo agentic long-context section and refresh SemiAnalysis AgentX launches | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
+| 2026-12-16 | [#47636](https://github.com/sgl-project/sglang/pull/47636) | merged | [Perf] [NVIDIA] muse-spark: TF32 cluster split-K GEMM for the decode router logits | `python/sglang/srt/models/muse_spark.py`, `test/registered/kernels/ops/gemm/test_muse_spark_router_tf32.py`, `python/sglang/kernels/ops/gemm/muse_spark_router_tf32.py` |
+| 2026-12-16 | [#58607](https://github.com/sgl-project/sglang/pull/58607) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches with InferenceX main and 12 open PRs | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
+| 2026-12-16 | [#55138](https://github.com/sgl-project/sglang/pull/55138) | merged | [Perf] [AMD] muse-spark: Fuse the Ulysses norm-gate with its FP8 row quant | `python/sglang/srt/rocm_muse_spark/fused_norm_gate.py`, `test/registered/kernels/ops/layernorm/test_muse_spark_ulysses_norm_gate_quant.py`, `python/sglang/srt/rocm_muse_spark/sequence_parallel.py` |
+| 2026-12-16 | [#55132](https://github.com/sgl-project/sglang/pull/55132) | merged | [Fix] [AMD] muse-spark: Make the DFlash draft QKV GEMM deterministic at 1-16 rows | `test/registered/kernels/ops/gemm/test_muse_spark_draft_qkv_deterministic.py`, `python/sglang/kernels/ops/gemm/bf16_tiled_small_m_gemm.py` |
+| 2026-12-16 | [#55137](https://github.com/sgl-project/sglang/pull/55137) | merged | [Perf] [AMD] muse-spark: Fold the unpooler split-K sum into the residual boundary | `test/registered/kernels/ops/layernorm/test_muse_spark_unpool_sum_fold.py`, `python/sglang/srt/rocm_muse_spark/model.py`, `python/sglang/srt/rocm_muse_spark/fused_norm_residual.py` |
+| 2026-12-17 | [#55140](https://github.com/sgl-project/sglang/pull/55140) | merged | [Perf] [AMD] muse-spark: Project the DFlash context before the sequence-parallel gather | `test/registered/amd/test_muse_spark_sp_aux_pack.py`, `test/registered/amd/test_muse_spark_dflash_context_projection_tp4.py`, `python/sglang/srt/rocm_muse_spark/model.py` |
+| 2026-12-17 | [#56306](https://github.com/sgl-project/sglang/pull/56306) | merged | [Perf] [AMD] muse-spark: Run the prefill FP8 GEMMs at the recipe's widths on hipBLASLt | `test/registered/kernels/ops/gemm/test_muse_spark_prefill_fp8_hipblaslt.py`, `python/sglang/srt/rocm_muse_spark/sequence_parallel.py`, `python/sglang/srt/rocm_muse_spark/model.py` |
+| 2026-12-17 | [#47359](https://github.com/sgl-project/sglang/pull/47359) | merged | [Feat] speculative: Add DSpine speculative decoding | `python/sglang/srt/arg_groups/muse_spark_hook.py` |
+| 2026-12-17 | [#59000](https://github.com/sgl-project/sglang/pull/59000) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches with InferenceX main and 11 open PRs | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
+| 2026-12-17 | [#58264](https://github.com/sgl-project/sglang/pull/58264) | merged | [Perf] [NVIDIA] muse-spark: Share one MegaMoE symmetric buffer across expert precisions | `test/registered/unit/layers/muse_spark/test_muse_spark_megamoe_symm.py`, `python/sglang/srt/layers/muse_spark/muse_spark_megamoe.py` |
+| 2026-12-17 | [#58989](https://github.com/sgl-project/sglang/pull/58989) | merged | [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy | `docs/src/snippets/configs/meta-models/muse-spark.jsx`, `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` |
+| 2026-12-17 | [#59158](https://github.com/sgl-project/sglang/pull/59158) | merged | [CI] jit-kernel: Run kernel correctness tests that need no Hopper path on the 5090 shards | `test/registered/kernels/ops/moe/test_muse_spark_expert_tp_finalize.py` |
+| 2026-12-18 | [#59246](https://github.com/sgl-project/sglang/pull/59246) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches with InferenceX main and 10 open PRs | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
+| 2026-12-18 | [#59297](https://github.com/sgl-project/sglang/pull/59297) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches with InferenceX main and 10 open PRs | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
+| 2026-12-19 | [#55305](https://github.com/sgl-project/sglang/pull/55305) | merged | [Feat] server_args: Decide automatic KV sizing in one module with a validated allowlist (4/6) | `python/sglang/srt/arg_groups/muse_spark_hook.py` |
+| 2026-12-19 | [#59497](https://github.com/sgl-project/sglang/pull/59497) | merged | [Doc] cookbook: Add Muse Glimmer 1.5 cookbook | `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx`, `python/sglang/cli/_commands/meta-models--Muse-Glimmer-1.5-30B-NVFP4.json`, `python/sglang/cli/_commands/meta-models--Muse-Glimmer-1.5-30B.json` |
+| 2026-12-21 | [#47517](https://github.com/sgl-project/sglang/pull/47517) | merged | [Perf] [NVIDIA] muse-spark-open: Fuse all-gather + Norm + Quant | `python/sglang/srt/layers/communication/muse_spark_gemm_ag.py`, `python/sglang/srt/models/muse_spark.py`, `test/registered/unit/layers/muse_spark/test_muse_spark_projection_support.py` |
+| 2026-12-21 | [#58270](https://github.com/sgl-project/sglang/pull/58270) | merged | [Feat] [NVIDIA] muse-spark: Expert relocation and a BF16 TRT-LLM expert window for out-of-tree kernels | `test/registered/unit/layers/muse_spark/test_muse_spark_expert_window.py`, `python/sglang/srt/layers/muse_spark/muse_spark_bf16_moe.py`, `python/sglang/srt/layers/muse_spark/muse_spark_fp4_moe.py` |
+| 2026-12-21 | [#60020](https://github.com/sgl-project/sglang/pull/60020) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches with Vera Rubin NVL72 and 7 open InferenceX PRs | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
+| 2026-12-21 | [#60066](https://github.com/sgl-project/sglang/pull/60066) | merged | [Doc] cookbook: Restore the Muse Spark Open GB300 Dynamo+SGLang AgentX lanes measured by InferenceX #5605 | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
+| 2026-12-22 | [#51303](https://github.com/sgl-project/sglang/pull/51303) | merged | [Perf] [AMD] kernels: Update gfx950 TLX ops to upstream and add opt-in Muse Spark paths | `python/sglang/srt/rocm_muse_spark/attention_kv_write.py`, `python/sglang/srt/rocm_muse_spark/fused_norm_gate.py`, `python/sglang/srt/rocm_muse_spark/mxfp4_moe.py` |
+| 2026-12-22 | [#57078](https://github.com/sgl-project/sglang/pull/57078) | merged | [Perf] [AMD] muse-spark: Run gfx950 decode layers on TLX collectives and tensor-parallel MXFP4 experts | `test/registered/unit/models/test_muse_spark_tlx_decode_moe_prepare.py`, `python/sglang/srt/rocm_muse_spark/tlx_decode_moe.py`, `python/sglang/srt/rocm_muse_spark/model.py` |
+| 2026-12-22 | [#47561](https://github.com/sgl-project/sglang/pull/47561) | merged | [Perf] [NVIDIA] muse-spark: Build the routed-MoE routing metadata on router stream | `python/sglang/srt/layers/muse_spark/muse_spark_fp4_moe.py`, `python/sglang/srt/models/muse_spark.py` |
+| 2026-12-22 | [#58224](https://github.com/sgl-project/sglang/pull/58224) | merged | [Feat] [NVIDIA] megakernel: Register a spec's SGLang hooks only with --enable-nvidia-megakernel | `python/sglang/srt/models/muse_spark.py` |
+| 2026-12-22 | [#60473](https://github.com/sgl-project/sglang/pull/60473) | merged | [Doc] cookbook: Refresh SemiAnalysis AgentX launches with InferenceX main and 8 open PRs | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` |
+| 2026-12-22 | [#59459](https://github.com/sgl-project/sglang/pull/59459) | merged | [Fix] [NVIDIA] muse-spark: Enable fused QK-norm, RoPE, and KV store in prefill | `python/sglang/srt/models/muse_spark.py` |
+| 2026-12-22 | [#58318](https://github.com/sgl-project/sglang/pull/58318) | merged | [Feat] [NVIDIA] muse-spark: Named forward steps for out-of-tree kernels | `python/sglang/srt/models/muse_spark.py`, `python/sglang/srt/layers/muse_spark/muse_spark_fp4_moe.py`, `python/sglang/srt/layers/muse_spark/muse_spark_bf16_moe.py` |
+| 2026-12-22 | [#38024](https://github.com/sgl-project/sglang/pull/38024) | merged | [Feat] PD: Make option for custom mem pool generic (backend agnostic) | `docs/src/snippets/configs/meta-models/muse-spark.jsx`, `test/registered/e2e/models/test_muse_spark_12_b300_pd.py`, `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` |
+| 2026-12-23 | [#55498](https://github.com/sgl-project/sglang/pull/55498) | merged | [Perf] [AMD] muse-spark: Fuse the split-K QKV and router/pooler GEMMs, add a TLX all-reduce, and TLX attention for full layers | `test/registered/kernels/ops/gemm/test_muse_spark_fused_splitk.py`, `python/sglang/srt/rocm_muse_spark/sequence_parallel.py`, `test/manual/kernels/bench_muse_spark_fused_splitk.py` |
+| 2026-12-23 | [#53202](https://github.com/sgl-project/sglang/pull/53202) | merged | [Feat] megakernel: Select providers for out-of-tree platforms | `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`, `python/sglang/srt/layers/moe/paged_experts/method.py`, `python/sglang/srt/kernel_plugins/megakernel.py` |
+| 2026-12-24 | [#58559](https://github.com/sgl-project/sglang/pull/58559) | merged | [Perf] multimodal/cache: Serve resent DeepSeek-V4.1 screenshots from the preprocess cache | `python/sglang/srt/multimodal/processors/muse_spark_omni.py` |
+| 2026-12-24 | [#61074](https://github.com/sgl-project/sglang/pull/61074) | merged | [Doc] [AMD] cookbook: Align Muse Spark Open MI355X AgentX with InferenceX #5974 | `docs/src/snippets/agentx/meta-models/muse-spark-open-mi355x.jsx`, `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` |
+| 2026-12-24 | [#61183](https://github.com/sgl-project/sglang/pull/61183) | merged | [CI] cpu-tests: Speed up CPU unit tests with fork_ranks and caching | `test/registered/unit/models/test_muse_spark_tlx_decode_moe_prepare.py` |
+| 2026-12-24 | [#60271](https://github.com/sgl-project/sglang/pull/60271) | merged | [Refactor] env: Remove redundant runtime switches and unused private arguments | `python/sglang/srt/models/muse_spark.py`, `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py`, `python/sglang/srt/rocm_muse_spark/model.py` |
+| 2026-12-24 | [#61330](https://github.com/sgl-project/sglang/pull/61330) | merged | [CI] cpu-tests: Clean up anti-pattern and hardware-specific CPU unit tests | `test/registered/unit/models/test_muse_spark_tlx_decode_moe_prepare.py` |
+| 2026-12-24 | [#61279](https://github.com/sgl-project/sglang/pull/61279) | merged | [Doc] docs: Migrate python -m sglang.launch_server examples to sglang serve | `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` |
 
 ## 逐 PR diff 审计卡
 
@@ -3726,22 +3771,6 @@ diff -- python/sglang/kernels/ops/communication/muse_spark_all_gather.py
   - runtime: `python/sglang/srt/models/muse_spark.py` modified +9/-0; `python/sglang/kernels/ops/communication/muse_spark_all_gather.py` modified +14/-0
 - 验证与风险: 选中的变更文件包含测试 `test/registered/unit/layers/muse_spark/test_muse_spark_projection_support.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
 
-### PR #56104 - [Doc] [AMD] cookbook: Update Muse Spark Open MI355X AgentX recipe to the 1205 image
-
-- 状态/时间: merged / 2026-12-08T00:02:43Z
-
-MI355X 上 Muse Spark Open 的 AgentX 配方切换了 ROCm 镜像。复现时把 12 月 5 日构建与对应启动命令配套使用，分开对照旧镜像的结果。该修改位于部署手册。
-
-`lmsysorg/sglang-rocm:v1.0.0-rocm10-mi35x-20261205` · [改动源码: `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx`](https://github.com/sgl-project/sglang/blob/51d9f3de389d77052ddfd6640dfb0b36e3b12fe7/docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx) · [完整补丁 77 行，1 个文件，+27/−8](https://github.com/sgl-project/sglang/pull/56104/files)
-
-### PR #56102 - [Chore] srt: Remove unread module variables and fix test patches that reach nothing
-
-- 状态/时间: merged / 2026-12-08T00:19:49Z
-
-本次清理删除未被读取的模块变量，其中包含 ROCm Muse Spark 模型，并修复 mock 了无调用对象的测试。FCFS 驱逐测试直接执行准入后再次访问前缀的场景。应按实际行为重跑测试，旧 mock 通过不能证明相应代码曾被执行。
-
-`def test_a_prefix_touched_after_admission_outlives_the_admitted_one(self):` · [改动源码: `test/registered/unit/mem_cache/test_fcfs_waiting_prefix_refresh.py`](https://github.com/sgl-project/sglang/blob/da2ffad9445918c1eb549fcd4bf1b08cbcd13607/test/registered/unit/mem_cache/test_fcfs_waiting_prefix_refresh.py) · [完整补丁 744 行，35 个文件，+23/−115](https://github.com/sgl-project/sglang/pull/56102/files)
-
 ### PR #54921 - [Perf] [AMD] muse-spark/moe: Pick faster routed-expert MoE tiles for EP4 verify and BF16 prefill on gfx950 (Hyperloom)
 
 - 链接: https://github.com/sgl-project/sglang/pull/54921
@@ -3822,6 +3851,22 @@ diff -- python/sglang/srt/multimodal/processors/muse_spark_omni.py
 - 提取文件（未人工审阅）:
   - runtime: `python/sglang/srt/multimodal/processors/muse_spark_omni.py` modified +12/-4
 - 验证与风险: runtime 路径改动集中在 `python/sglang/srt/multimodal/processors/muse_spark_omni.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #56104 - [Doc] [AMD] cookbook: Update Muse Spark Open MI355X AgentX recipe to the 1205 image
+
+- 状态/时间: merged / 2026-12-08T00:02:43Z
+
+MI355X 上 Muse Spark Open 的 AgentX 配方切换了 ROCm 镜像。复现时把 12 月 5 日构建与对应启动命令配套使用，分开对照旧镜像的结果。该修改位于部署手册。
+
+`lmsysorg/sglang-rocm:v1.0.0-rocm10-mi35x-20261205` · [改动源码: `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx`](https://github.com/sgl-project/sglang/blob/51d9f3de389d77052ddfd6640dfb0b36e3b12fe7/docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx) · [完整补丁 77 行，1 个文件，+27/−8](https://github.com/sgl-project/sglang/pull/56104/files)
+
+### PR #56102 - [Chore] srt: Remove unread module variables and fix test patches that reach nothing
+
+- 状态/时间: merged / 2026-12-08T00:19:49Z
+
+本次清理删除未被读取的模块变量，其中包含 ROCm Muse Spark 模型，并修复 mock 了无调用对象的测试。FCFS 驱逐测试直接执行准入后再次访问前缀的场景。应按实际行为重跑测试，旧 mock 通过不能证明相应代码曾被执行。
+
+`def test_a_prefix_touched_after_admission_outlives_the_admitted_one(self):` · [改动源码: `test/registered/unit/mem_cache/test_fcfs_waiting_prefix_refresh.py`](https://github.com/sgl-project/sglang/blob/da2ffad9445918c1eb549fcd4bf1b08cbcd13607/test/registered/unit/mem_cache/test_fcfs_waiting_prefix_refresh.py) · [完整补丁 744 行，35 个文件，+23/−115](https://github.com/sgl-project/sglang/pull/56102/files)
 
 ### PR #55133 - [Perf] [AMD] muse-spark: Use the BM32 BN64 verify tile for the BF16 MoE layers up to 320 rows
 
@@ -3970,6 +4015,1174 @@ diff -- docs/src/snippets/agentx/meta-models/muse-spark-open.jsx
 - 提取文件（未人工审阅）:
   - docs: `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +29/-20
 - 验证与风险: 该 PR 主要落在文档/示例 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；验证重点是文档命令仍能映射到当前 CLI 参数和模型仓库名。
+
+### PR #54831 - [Doc] cookbook: Reorganize sidebar and add interactive model directory
+
+- 链接: https://github.com/sgl-project/sglang/pull/54831
+- 状态/时间: merged / 2026-12-13
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx`；关联提交 `4629df29925d`
+- 自动提取（不是人工审计）: GitHub files API，128 个文件，+1671/-381，可读补丁 2898 行。
+
+- `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` modified +1/-0 (1 lines); hunks: -3,6 +3,7 @@ title: Muse Spark Open
+
+```diff
+diff -- docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx
+@@ -3,6 +3,7 @@ title: Muse Spark Open
++capabilities: [vlm, mllm, vqa, video-understanding]
+```
+
+### PR #52811 - [Perf] [AMD] muse-spark: Expert placement for the gfx950 MXFP4 experts
+
+- 链接: https://github.com/sgl-project/sglang/pull/52811
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/rocm_muse_spark/expert_placement.py`, `python/sglang/srt/rocm_muse_spark/finalize_allreduce.py`, `python/sglang/srt/rocm_muse_spark/model.py`, `python/sglang/srt/rocm_muse_spark/mxfp4_moe.py`；关联提交 `2f6d46189c7d`
+- 自动提取（不是人工审计）: GitHub files API，6 个文件，+199/-24，可读补丁 419 行。
+
+- `python/sglang/srt/rocm_muse_spark/expert_placement.py` modified +143/-15 (158 lines); hunks: -16,6 +16,11; -45,16 +50,24; symbols: plan_swaps, plan_swaps_joint
+- `python/sglang/srt/rocm_muse_spark/model.py` modified +29/-0 (29 lines); hunks: -463,6 +463,8 @@ def _prefill_tuned_gemms():; -1351,6 +1353,7 @@ def forward(; symbols: _prefill_tuned_gemms, forward, run_experts, post_load_weights
+- `python/sglang/srt/rocm_muse_spark/mxfp4_moe.py` modified +5/-4 (9 lines); hunks: -115,12 +115,13 @@ def _finalize_per_slot(; symbols: _finalize_per_slot, run_compact_a4
+- `python/sglang/srt/rocm_muse_spark/finalize_allreduce.py` modified +4/-2 (6 lines); hunks: -286,14 +286,16 @@ def run_compact_a4_allreduce(; symbols: run_compact_a4_allreduce
+
+```diff
+diff -- python/sglang/srt/rocm_muse_spark/expert_placement.py
+@@ -16,6 +16,11 @@
++gfx950 (``verify_blocks``; MXFP4 experts at TP = EP, off by default): a rank's compact A4 verify time follows its
++expert blocks, which the routing launch adds to ``expert_load_verify`` (each rank its own experts). The verify load
++is re-placed after ``min_verify_rows`` rows whether or not an SP prefill ran, jointly with the prefill rows when there
++are any; those are counted up to the first placement only and then follow their experts.
+@@ -45,16 +50,24 @@
++# gfx950 block counts: one swap moves at most one block a step, so the same balance takes more swaps than rows do.
+diff -- python/sglang/srt/rocm_muse_spark/model.py
+@@ -463,6 +463,8 @@ def _prefill_tuned_gemms():
++# gfx950 MXFP4 experts at TP = EP: the same re-placement, from the SP prefill rows and the compact A4 verify blocks.
++_GFX950_EXPERT_PLACEMENT = envs.SGLANG_ROCM_MUSE_GFX950_EXPERT_PLACEMENT.get()
+@@ -1351,6 +1353,7 @@ def forward(
++                load=self.expert_load_verify,
+@@ -1549,6 +1552,7 @@ def run_experts(
++                load=self.expert_load_verify,
+diff -- python/sglang/srt/rocm_muse_spark/mxfp4_moe.py
+@@ -115,12 +115,13 @@ def _finalize_per_slot(
+```
+
+### PR #52812 - [Perf] [AMD] muse-spark: Faster prefill-width QKV/O, pooler/unpooler and BF16 expert GEMMs
+
+- 链接: https://github.com/sgl-project/sglang/pull/52812
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/rocm_muse_spark/model.py`, `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py`, `python/sglang/srt/rocm_muse_spark/sequence_parallel.py`；关联提交 `39b7ca9f005f`
+- 自动提取（不是人工审计）: GitHub files API，6 个文件，+111/-6，可读补丁 223 行。
+
+- `python/sglang/srt/rocm_muse_spark/model.py` modified +27/-2 (29 lines); hunks: -40,6 +40,7; -420,6 +421,9 @@ def _compute_sliding_window(config, layer_idx: int) -> int |...; symbols: _compute_sliding_window, _prefill_fp8_rows, _stage_fp8_weight, _dense_linear
+- `python/sglang/srt/rocm_muse_spark/sequence_parallel.py` modified +12/-2 (14 lines); hunks: -35,6 +35,7; -61,6 +62,7; symbols: prepare_ulysses, _ulysses_fp8_weight, ulysses_prepared, _o_projection
+- `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` modified +2/-0 (2 lines); hunks: -112,6 +112,8 @@ def _pick_flydsl_config(M: int, topk: int, E: int, mxfp4: bo...; symbols: _pick_flydsl_config
+
+```diff
+diff -- python/sglang/srt/rocm_muse_spark/model.py
+@@ -40,6 +40,7 @@
++    preshuffle_weight,
+@@ -420,6 +421,9 @@ def _compute_sliding_window(config, layer_idx: int) -> int | None:
++_PREFILL_FP8_PRESHUFFLE = (
++    _PREFILL_DENSE_FP8 and envs.SGLANG_ROCM_MUSE_PREFILL_FP8_PRESHUFFLE.get()
++)
+@@ -562,6 +566,20 @@ def _prefill_fp8_rows(forward_batch: ForwardBatch, rows: int) -> bool:
+diff -- python/sglang/srt/rocm_muse_spark/sequence_parallel.py
+@@ -35,6 +35,7 @@
++    preshuffle_weight,
+@@ -61,6 +62,7 @@
++_ULYSSES_FP8_PRESHUFFLE = envs.SGLANG_ROCM_MUSE_PREFILL_FP8_PRESHUFFLE.get()
+@@ -665,8 +667,13 @@ def prepare_ulysses(attention, fp8: bool) -> None:
+-    attention.ulysses_qkv_fp8 = quantize_weight(qkv) if fp8 else None
+-    attention.ulysses_o_fp8 = quantize_weight(o) if fp8 else None
+diff -- python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py
+@@ -112,6 +112,8 @@ def _pick_flydsl_config(M: int, topk: int, E: int, mxfp4: bool) -> dict:
+```
+
+### PR #52816 - [Perf] [AMD] muse-spark: Faster dense GEMMs and less per-layer overhead in the decode / verify step
+
+- 链接: https://github.com/sgl-project/sglang/pull/52816
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/rocm_muse_spark/attention_kv_write.py`, `python/sglang/srt/rocm_muse_spark/fused_norm_residual.py`, `python/sglang/srt/rocm_muse_spark/model.py`, `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py`；关联提交 `6f79e0f5d020`
+- 自动提取（不是人工审计）: GitHub files API，12 个文件，+499/-52，可读补丁 911 行。
+
+- `python/sglang/srt/rocm_muse_spark/model.py` modified +59/-6 (65 lines); hunks: -45,6 +45,7; -56,6 +57,7; symbols: _compute_sliding_window, _prefill_tuned_gemms, _stream_unpool_rows, forward
+- `python/sglang/srt/rocm_muse_spark/attention_kv_write.py` modified +45/-0 (45 lines); hunks: -7,6 +7,8; -22,6 +24,7; symbols: qk_norm_rope_kv_write, qkv_fp8_norm_rope_kv_write
+- `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` modified +10/-0 (10 lines); hunks: -140,6 +140,16 @@ def _pick_flydsl_config(M: int, topk: int, E: int, mxfp4: b...; symbols: _pick_flydsl_config
+- `python/sglang/srt/rocm_muse_spark/fused_norm_residual.py` modified +3/-0 (3 lines); hunks: -47,6 +47,9 @@ def _fused_norm_residual_config(; symbols: _fused_norm_residual_config
+
+```diff
+diff -- python/sglang/srt/rocm_muse_spark/model.py
+@@ -45,6 +45,7 @@
++    fp8_gemm_serves,
+@@ -56,6 +57,7 @@
++from sglang.kernels.ops.gemm.stream_small_m_gemm import stream_launch
+@@ -96,6 +98,7 @@
++    qkv_fp8_norm_rope_kv_write,
+@@ -417,11 +420,13 @@ def _compute_sliding_window(config, layer_idx: int) -> int | None:
+diff -- python/sglang/srt/rocm_muse_spark/attention_kv_write.py
+@@ -7,6 +7,8 @@
++* ``qkv_fp8_norm_rope_kv_write`` (both switches): where the QKV + output-gate projection runs the FP8 small-M
++  GEMM, its split-K partials feed that epilogue, which applies the projection's scales.
+@@ -22,6 +24,7 @@
++    qkv_fp8_qk_norm_rope_cache,
+@@ -202,3 +205,45 @@ def qk_norm_rope_kv_write(
++def qkv_fp8_norm_rope_kv_write(
+diff -- python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py
+@@ -140,6 +140,16 @@ def _pick_flydsl_config(M: int, topk: int, E: int, mxfp4: bool) -> dict:
+```
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- 链接: https://github.com/sgl-project/sglang/pull/57938
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx`；关联提交 `3babbdb3af84`
+- 自动提取（不是人工审计）: GitHub files API，198 个文件，+956/-577，可读补丁 3352 行。
+
+- `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` modified +3/-1 (4 lines); hunks: -3,9 +3,11 @@ title: Muse Spark Open
+
+```diff
+diff -- docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx
+@@ -3,9 +3,11 @@ title: Muse Spark Open
+-capabilities: [vlm, mllm, vqa, video-understanding]
++capabilities: [vlm, mllm, vqa, video-understanding, moe, reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=vlm">VLM</a><a href="/cookbook/browse/by-m
+```
+
+### PR #57317 - [Fix] multimodal: Warm every DP replica and every data-parallel encoder rank at startup
+
+- 链接: https://github.com/sgl-project/sglang/pull/57317
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/muse_spark_omni.py`；关联提交 `4aeca41a547d`
+- 自动提取（不是人工审计）: GitHub files API，7 个文件，+269/-18，可读补丁 395 行。
+
+- `python/sglang/srt/models/muse_spark_omni.py` modified +7/-7 (14 lines); hunks: -206,17 +206,17 @@ def __init__(; -229,7 +229,7 @@ def __init__(; symbols: __init__, get_image_feature, get_video_feature, _encode_audio
+
+```diff
+diff -- python/sglang/srt/models/muse_spark_omni.py
+@@ -206,17 +206,17 @@ def __init__(
+-        self.use_data_parallel_encoder = get_mm().mm_enable_dp_encoder
++        self.use_data_parallel = get_mm().mm_enable_dp_encoder
+-            use_data_parallel=self.use_data_parallel_encoder,
++            use_data_parallel=self.use_data_parallel,
+-        if self.use_data_parallel_encoder or (
++        if self.use_data_parallel or (
+```
+
+### PR #58147 - Revert "[Perf] [AMD] muse-spark: Faster dense GEMMs and less per-layer overhead in the decode / verify step"
+
+- 链接: https://github.com/sgl-project/sglang/pull/58147
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/rocm_muse_spark/attention_kv_write.py`, `python/sglang/srt/rocm_muse_spark/fused_norm_residual.py`, `python/sglang/srt/rocm_muse_spark/model.py`, `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py`；关联提交 `704c3301f339`
+- 自动提取（不是人工审计）: GitHub files API，12 个文件，+52/-499，可读补丁 911 行。
+
+- `python/sglang/srt/rocm_muse_spark/model.py` modified +6/-59 (65 lines); hunks: -46,7 +46,6; -58,7 +57,6; symbols: _compute_sliding_window, _prefill_tuned_gemms, _stream_unpool_rows, forward
+- `python/sglang/srt/rocm_muse_spark/attention_kv_write.py` modified +0/-45 (45 lines); hunks: -7,8 +7,6; -24,7 +22,6; symbols: qk_norm_rope_kv_write, qkv_fp8_norm_rope_kv_write
+- `python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py` modified +0/-10 (10 lines); hunks: -143,16 +143,6 @@ def _pick_flydsl_config(M: int, topk: int, E: int, mxfp4: b...; symbols: _pick_flydsl_config
+- `python/sglang/srt/rocm_muse_spark/fused_norm_residual.py` modified +0/-3 (3 lines); hunks: -47,9 +47,6 @@ def _fused_norm_residual_config(; symbols: _fused_norm_residual_config
+
+```diff
+diff -- python/sglang/srt/rocm_muse_spark/model.py
+@@ -46,7 +46,6 @@
+-    fp8_gemm_serves,
+@@ -58,7 +57,6 @@
+-from sglang.kernels.ops.gemm.stream_small_m_gemm import stream_launch
+@@ -99,7 +97,6 @@
+-    qkv_fp8_norm_rope_kv_write,
+@@ -411,13 +408,11 @@ def _compute_sliding_window(config, layer_idx: int) -> int | None:
+diff -- python/sglang/srt/rocm_muse_spark/attention_kv_write.py
+@@ -7,8 +7,6 @@
+-* ``qkv_fp8_norm_rope_kv_write`` (both switches): where the QKV + output-gate projection runs the FP8 small-M
+-  GEMM, its split-K partials feed that epilogue, which applies the projection's scales.
+@@ -24,7 +22,6 @@
+-    qkv_fp8_qk_norm_rope_cache,
+@@ -205,45 +202,3 @@ def qk_norm_rope_kv_write(
+-def qkv_fp8_norm_rope_kv_write(
+diff -- python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py
+@@ -143,16 +143,6 @@ def _pick_flydsl_config(M: int, topk: int, E: int, mxfp4: bool) -> dict:
+```
+
+### PR #58241 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 GB300 Dynamo, DSV4.1 B200/GB200 Dynamo, Muse Spark GB300 retune)
+
+- 链接: https://github.com/sgl-project/sglang/pull/58241
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；关联提交 `5c83724d04c7`
+- 自动提取（不是人工审计）: GitHub files API，8 个文件，+5058/-1280，可读补丁 8780 行。
+
+- `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +1090/-638 (1728 lines); hunks: -1,33 +1,48; -50,7 +65,12 @@ export const agentx = {
+
+```diff
+diff -- docs/src/snippets/agentx/meta-models/muse-spark-open.jsx
+@@ -1,33 +1,48 @@
+-// (SemiAnalysisAI/InferenceX main@ccea2e536c2d plus open PRs #5312, #5346, #5417, #5418, #5419, #5488, #5490, #5506, #5516), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@5e77d54f62af plus open PRs #5095, #5312, #5346, #5417, #5418, #5419, #5432, #5433, #5506, #5516, #5605, #5623, #5630), with SA-specific settings
+- "generatedOn": "2026-12-11",
++ "generatedOn": "2026-12-14",
+-  "main": "ccea2e536c2daeef06647ab8626ca0f4975c4470",
++  "main": "5e77d54f62af21c864b51dae64aa1a6b5a89bdba",
+```
+
+### PR #58439 - [Doc] cookbook: Add the Amazon Ergo agentic long-context section and refresh SemiAnalysis AgentX launches
+
+- 链接: https://github.com/sgl-project/sglang/pull/58439
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；关联提交 `79da21d7a673`
+- 自动提取（不是人工审计）: GitHub files API，10 个文件，+1221/-97，可读补丁 1774 行。
+
+- `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +11/-6 (17 lines); hunks: -1,18 +1,23; -24,13 +29,13 @@ export const agentx = {
+
+```diff
+diff -- docs/src/snippets/agentx/meta-models/muse-spark-open.jsx
+@@ -1,18 +1,23 @@
+-// (SemiAnalysisAI/InferenceX main@5e77d54f62af plus open PRs #5095, #5312, #5346, #5417, #5418, #5419, #5432, #5433, #5506, #5516, #5605, #5623, #5630), with SA-specific settings
++// (SemiAnalysisAI/InferenceX main@173d66c75cd4 plus open PRs #5095, #5312, #5346, #5417, #5418, #5419, #5432, #5433, #5506, #5516, #5605, #5623, #5629, #5630), with SA-specific s
+- "generatedOn": "2026-12-14",
++ "generatedOn": "2026-12-15",
+-  "main": "5e77d54f62af21c864b51dae64aa1a6b5a89bdba",
++  "main": "173d66c75cd4e1dadd3546a05d4dc2f90591538d",
+```
+
+### PR #47636 - [Perf] [NVIDIA] muse-spark: TF32 cluster split-K GEMM for the decode router logits
+
+- 链接: https://github.com/sgl-project/sglang/pull/47636
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/kernels/ops/gemm/muse_spark_router_tf32.py`, `python/sglang/srt/models/muse_spark.py`, `test/registered/kernels/ops/gemm/test_muse_spark_router_tf32.py`；关联提交 `72ed9cafb7de`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+256/-0，可读补丁 272 行。
+
+- `python/sglang/srt/models/muse_spark.py` modified +7/-0 (7 lines); hunks: -33,6 +33,10; -445,6 +449,9 @@ def forward(self, hidden_states: torch.Tensor) -> torch.Tensor:; symbols: forward
+- `test/registered/kernels/ops/gemm/test_muse_spark_router_tf32.py` added +143/-0 (143 lines); hunks: -0,0 +1,143; symbols: _supported, tf32, _router, _inputs
+- `python/sglang/kernels/ops/gemm/muse_spark_router_tf32.py` added +106/-0 (106 lines); hunks: -0,0 +1,106; symbols: _mm_tf32, router_tf32_eligible, router_tf32
+
+```diff
+diff -- python/sglang/srt/models/muse_spark.py
+@@ -33,6 +33,10 @@
++from sglang.kernels.ops.gemm.muse_spark_router_tf32 import (
++    router_tf32,
++    router_tf32_eligible,
++)
+@@ -445,6 +449,9 @@ def forward(self, hidden_states: torch.Tensor) -> torch.Tensor:
++        # Multi-row logits under TF32: one cluster split-K launch instead of cuBLAS's GEMM + reduce.
+diff -- test/registered/kernels/ops/gemm/test_muse_spark_router_tf32.py
+@@ -0,0 +1,143 @@
++# SPDX-License-Identifier: Apache-2.0
++"""Muse Spark multi-row router logits under TF32 (MuseSpark1xRouter -> flashinfer.mm_tf32).
++With TF32 matmuls allowed, 2 <= T <= MAX_TOKENS FP32 logits on SM100-family GPUs run
++FlashInfer's TF32 cluster split-K GEMM; under "highest" they stay on the FP32 paths.
++Small-integer inputs are exact in TF32 and keep every partial sum exact, so they must
++return the exact logits; random inputs stay within TF32 error of the FP64 product and
+diff -- python/sglang/kernels/ops/gemm/muse_spark_router_tf32.py
+@@ -0,0 +1,106 @@
+```
+
+### PR #58607 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches with InferenceX main and 12 open PRs
+
+- 链接: https://github.com/sgl-project/sglang/pull/58607
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；关联提交 `6593535dffd3`
+- 自动提取（不是人工审计）: GitHub files API，9 个文件，+898/-1003，可读补丁 3418 行。
+
+- `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +27/-35 (62 lines); hunks: -1,31 +1,36; -34,18 +39,8 @@ export const agentx = {
+
+```diff
+diff -- docs/src/snippets/agentx/meta-models/muse-spark-open.jsx
+@@ -1,31 +1,36 @@
+-// (SemiAnalysisAI/InferenceX main@173d66c75cd4 plus open PRs #5095, #5312, #5346, #5417, #5418, #5419, #5432, #5433, #5506, #5516, #5605, #5623, #5629, #5630), with SA-specific s
++// (SemiAnalysisAI/InferenceX main@7e3348f63e53 plus open PRs #5095, #5346, #5417, #5418, #5419, #5506, #5516, #5605, #5623, #5630, #5661, #5666), with SA-specific settings remove
+-  "main": "173d66c75cd4e1dadd3546a05d4dc2f90591538d",
++  "main": "7e3348f63e53b20b56a76b1202f6a67cb1294d75",
++   "5666": {
++    "run": null,
+```
+
+### PR #55138 - [Perf] [AMD] muse-spark: Fuse the Ulysses norm-gate with its FP8 row quant
+
+- 链接: https://github.com/sgl-project/sglang/pull/55138
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/rocm_muse_spark/fused_norm_gate.py`, `python/sglang/srt/rocm_muse_spark/sequence_parallel.py`, `test/registered/kernels/ops/layernorm/test_muse_spark_ulysses_norm_gate_quant.py`；关联提交 `282b967c58c2`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+248/-4，可读补丁 305 行。
+
+- `python/sglang/srt/rocm_muse_spark/fused_norm_gate.py` modified +117/-1 (118 lines); hunks: -19,6 +19,10; -42,6 +46,19 @@ def _as_grouped_gate_view(; symbols: _as_grouped_gate_view, _lane_tree_row_sum, _rms_norm_gate_fwd_kernel
+- `test/registered/kernels/ops/layernorm/test_muse_spark_ulysses_norm_gate_quant.py` added +118/-0 (118 lines); hunks: -0,0 +1,118; symbols: _op, _heads, _two_launches, _gfx1250_rms_norm_gate_rule
+- `python/sglang/srt/rocm_muse_spark/sequence_parallel.py` modified +13/-3 (16 lines); hunks: -748,11 +748,21 @@ def _gated_heads(attention, heads: torch.Tensor, gate: tor...; -913,7 +923,7 @@ def _pipelined_o_projection(attention, out, gates, group, o_...; symbols: _gated_heads, _gated_heads_fp8, _o_projection, _pipelined_o_projection
+
+```diff
+diff -- python/sglang/srt/rocm_muse_spark/fused_norm_gate.py
+@@ -19,6 +19,10 @@
++from sglang.srt.utils.device import is_gfx95_supported
++_is_gfx95 = is_gfx95_supported()
++_RMS_NORM_GATE_DEFAULT_LAUNCH = {"block_m": 8, "num_warps": 4}
+@@ -42,6 +46,19 @@ def _as_grouped_gate_view(
++@triton.jit
++def _lane_tree_row_sum(v, BLOCK_M: tl.constexpr):
+diff -- test/registered/kernels/ops/layernorm/test_muse_spark_ulysses_norm_gate_quant.py
+@@ -0,0 +1,118 @@
++"""Ulysses O-projection input in one pass (FusedRMSNormGate.forward_quant_fp8_heads) against the norm-gate then
++quantize_head_rows_fp8, and its gate falling back to those two launches off their default gfx950 launch."""
++import types
++import unittest
++from unittest import mock
++import torch
+diff -- python/sglang/srt/rocm_muse_spark/sequence_parallel.py
+@@ -748,11 +748,21 @@ def _gated_heads(attention, heads: torch.Tensor, gate: torch.Tensor) -> torch.Te
+```
+
+### PR #55132 - [Fix] [AMD] muse-spark: Make the DFlash draft QKV GEMM deterministic at 1-16 rows
+
+- 链接: https://github.com/sgl-project/sglang/pull/55132
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/kernels/ops/gemm/test_muse_spark_draft_qkv_deterministic.py`；关联提交 `1ebbcd5bc309`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+87/-1，可读补丁 96 行。
+
+- `test/registered/kernels/ops/gemm/test_muse_spark_draft_qkv_deterministic.py` added +83/-0 (83 lines); hunks: -0,0 +1,83; symbols: test_draft_qkv_has_a_row_major_launch_down_to_one_row, _digest, _on_gfx950, test_draft_qkv_is_bitwise_stable_eager_and_in_a_graph
+- `python/sglang/kernels/ops/gemm/bf16_tiled_small_m_gemm.py` modified +4/-1 (5 lines); hunks: -60,7 +60,10
+
+```diff
+diff -- test/registered/kernels/ops/gemm/test_muse_spark_draft_qkv_deterministic.py
+@@ -0,0 +1,83 @@
++"""The DFlash draft QKV projection [2560, 8192] at 1..16 rows (one request's draft block) is bitwise stable run to
++run: it runs the row-major split-K GEMM (FP32 partials, ordered sum), not aiter's FlyDSL split-K kernel with bf16
++atomic adds (aiter's tuned choice at 1 and 9..16 rows)."""
++import hashlib
++import sys
++import pytest
+diff -- python/sglang/kernels/ops/gemm/bf16_tiled_small_m_gemm.py
+@@ -60,7 +60,10 @@
+-    # QKV [2560, 8192] (12.6 vs 14.6 at 32, 15.4 vs 15.8 at 64, 20.1 vs 21.1 at 128),
++    # QKV [2560, 8192] (12.6 vs 14.6 at 32, 15.4 vs 15.8 at 64, 20.1 vs 21.1 at 128); at 1 and 9..16 rows the
++    # alternative is aiter's tuned FlyDSL split-K kernel, whose bf16 atomic adds make the draft run-to-run
++    # nondeterministic (FP32 partials summed in order here),
++    (2560, 8192, 16): (128, 128, 8, 8, 3),
+```
+
+### PR #55137 - [Perf] [AMD] muse-spark: Fold the unpooler split-K sum into the residual boundary
+
+- 链接: https://github.com/sgl-project/sglang/pull/55137
+- 状态/时间: merged / 2026-12-16
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/rocm_muse_spark/fused_norm_residual.py`, `python/sglang/srt/rocm_muse_spark/model.py`, `test/registered/kernels/ops/layernorm/test_muse_spark_unpool_sum_fold.py`；关联提交 `3e68fefa1829`
+- 自动提取（不是人工审计）: GitHub files API，4 个文件，+265/-20，可读补丁 421 行。
+
+- `test/registered/kernels/ops/layernorm/test_muse_spark_unpool_sum_fold.py` added +165/-0 (165 lines); hunks: -0,0 +1,165; symbols: _init, _boundary, _bits, test_two_way_split_at_65_to_128_rows
+- `python/sglang/srt/rocm_muse_spark/model.py` modified +59/-12 (71 lines); hunks: -34,6 +34,8; -566,6 +568,24 @@ def _prefill_fp8_rows(forward_batch: ForwardBatch, rows: in...; symbols: _prefill_fp8_rows, fold_unpool_applies, _dense_rowmajor, _stage_fp8_weight
+- `python/sglang/srt/rocm_muse_spark/fused_norm_residual.py` modified +32/-7 (39 lines); hunks: -65,6 +65,7 @@ def _fused_norm_residual_triton_kernel(; -76,12 +77,21 @@ def _fused_norm_residual_triton_kernel(; symbols: _fused_norm_residual_triton_kernel, forward_native, _triton_supported
+
+```diff
+diff -- test/registered/kernels/ops/layernorm/test_muse_spark_unpool_sum_fold.py
+@@ -0,0 +1,165 @@
++"""The ROCm Muse Spark FFN boundary (FusedPostNormResidualPreNorm) fed the MoE unpooler's two FP32 split-K partials
++returns the bits it returns when fed the unpooler's BF16 output (the row-major GEMM followed by its sum kernel), at
++the widths where that GEMM splits K two ways (65-128 rows), on the Triton path and the torch reference; and
++the MoE's unpool_partials followed by the boundary matches its unpool followed by the boundary."""
++import itertools
++import pytest
+diff -- python/sglang/srt/rocm_muse_spark/model.py
+@@ -34,6 +34,8 @@
++    rowmajor_gemm_partials,
++    rowmajor_gemm_split_k,
+@@ -566,6 +568,24 @@ def _prefill_fp8_rows(forward_batch: ForwardBatch, rows: int) -> bool:
++def fold_unpool_applies(ffn_boundary, sp, prefill_fp8: bool) -> bool:
++    """Whether a MoE layer's FFN boundary takes the unpooler's split-K partials and sums them itself. Not with the
++    TLX boundary: it takes only the BF16 branch, so the folded call would run the Triton kernel instead."""
+diff -- python/sglang/srt/rocm_muse_spark/fused_norm_residual.py
+@@ -65,6 +65,7 @@ def _fused_norm_residual_triton_kernel(
+```
+
+### PR #55140 - [Perf] [AMD] muse-spark: Project the DFlash context before the sequence-parallel gather
+
+- 链接: https://github.com/sgl-project/sglang/pull/55140
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/rocm_muse_spark/model.py`, `test/registered/amd/test_muse_spark_dflash_context_projection_tp4.py`, `test/registered/amd/test_muse_spark_sp_aux_pack.py`；关联提交 `ec790cfa7dc6`
+- 自动提取（不是人工审计）: GitHub files API，8 个文件，+549/-14，可读补丁 664 行。
+
+- `test/registered/amd/test_muse_spark_sp_aux_pack.py` added +224/-0 (224 lines); hunks: -0,0 +1,224; symbols: _row_norm, _Layer, __init__, self_attn_input_norm
+- `test/registered/amd/test_muse_spark_dflash_context_projection_tp4.py` added +177/-0 (177 lines); hunks: -0,0 +1,177; symbols: group, _row_norm, _Layer, __init__
+- `python/sglang/srt/rocm_muse_spark/model.py` modified +51/-6 (57 lines); hunks: -20,7 +20,7; -68,6 +68,7; symbols: __init__, forward, set_dflash_layers_to_capture, set_dflash_context_projector
+
+```diff
+diff -- test/registered/amd/test_muse_spark_sp_aux_pack.py
+@@ -0,0 +1,224 @@
++"""Muse Spark sequence-parallel prefill: packed DFlash aux captures and the draft's context projector.
++The real ``MuseSpark1xModel`` (built through its constructor, with stub decoder layers) runs its ``forward`` on CPU
++with a TP group simulated by one thread per rank (the real ``sp_shard`` / ``sp_gather`` run unchanged)."""
++import os
++import threading
++import types
+diff -- test/registered/amd/test_muse_spark_dflash_context_projection_tp4.py
+@@ -0,0 +1,177 @@
++"""Muse Spark TP4 sequence-parallel prefill: the DFlash context the target hands the draft after each rank projected
++its own token rows (``project_context_shard`` + ``sp_gather``) against the draft's projection of the unsharded
++captures (``project_target_hidden``, the fc split over output features)."""
++import os
++from unittest import mock
++import pytest
+diff -- python/sglang/srt/rocm_muse_spark/model.py
+@@ -20,7 +20,7 @@
+```
+
+### PR #56306 - [Perf] [AMD] muse-spark: Run the prefill FP8 GEMMs at the recipe's widths on hipBLASLt
+
+- 链接: https://github.com/sgl-project/sglang/pull/56306
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/rocm_muse_spark/model.py`, `python/sglang/srt/rocm_muse_spark/sequence_parallel.py`, `test/registered/kernels/ops/gemm/test_muse_spark_prefill_fp8_hipblaslt.py`；关联提交 `a7921148b835`
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+223/-29，可读补丁 411 行。
+
+- `test/registered/kernels/ops/gemm/test_muse_spark_prefill_fp8_hipblaslt.py` added +92/-0 (92 lines); hunks: -0,0 +1,92; symbols: _ck, _bf16_ulp, TestPrefillFp8Hipblaslt, setUpClass
+- `python/sglang/srt/rocm_muse_spark/sequence_parallel.py` modified +20/-21 (41 lines); hunks: -35,6 +35,7; -62,6 +63,7; symbols: ulysses_attention, _qkv_projection, _gated_heads_fp8, _o_projection
+- `python/sglang/srt/rocm_muse_spark/model.py` modified +19/-3 (22 lines); hunks: -44,6 +44,7; -115,6 +116,7; symbols: _dense_linear, forward, post_load_weights
+
+```diff
+diff -- test/registered/kernels/ops/gemm/test_muse_spark_prefill_fp8_hipblaslt.py
+@@ -0,0 +1,92 @@
++"""The Muse Spark prefill FP8 GEMMs at the row counts that run on hipBLASLt's row-wise FP8 GEMM (gfx950) against
++aiter's CK a8w8 GEMM they replace there: same FP8 operands and FP32 accumulation in another K order, so the BF16
++outputs may differ by one rounding; the row-block write of the pipelined Ulysses O projection must stay inside its
++block."""
++import unittest
++import torch
+diff -- python/sglang/srt/rocm_muse_spark/sequence_parallel.py
+@@ -35,6 +35,7 @@
++    fp8_prefill_gemm_into,
+@@ -62,6 +63,7 @@
++PREFILL_FP8_HIPBLASLT = envs.SGLANG_ROCM_MUSE_PREFILL_FP8_HIPBLASLT.get()
+@@ -727,15 +729,17 @@ def ulysses_attention(
+-        return fp8_prefill_gemm(xq, xs, attention.ulysses_o_fp8)
++        return fp8_prefill_gemm(xq, xs, attention.ulysses_o_fp8, PREFILL_FP8_HIPBLASLT)
+diff -- python/sglang/srt/rocm_muse_spark/model.py
+@@ -44,6 +44,7 @@
+```
+
+### PR #47359 - [Feat] speculative: Add DSpine speculative decoding
+
+- 链接: https://github.com/sgl-project/sglang/pull/47359
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/arg_groups/muse_spark_hook.py`；关联提交 `db71494f83c7`
+- 自动提取（不是人工审计）: GitHub files API，27 个文件，+2920/-18，可读补丁 3183 行。
+
+- `python/sglang/srt/arg_groups/muse_spark_hook.py` modified +1/-0 (1 lines); hunks: -145,6 +145,7 @@ def _apply_muse_spark_launch_defaults(server_args: Any) -> N...; symbols: _apply_muse_spark_launch_defaults
+
+```diff
+diff -- python/sglang/srt/arg_groups/muse_spark_hook.py
+@@ -145,6 +145,7 @@ def _apply_muse_spark_launch_defaults(server_args: Any) -> None:
++            allow_legacy_dspine=cfg._allow_legacy_dspine,
+```
+
+### PR #59000 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches with InferenceX main and 11 open PRs
+
+- 链接: https://github.com/sgl-project/sglang/pull/59000
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；关联提交 `858cb7bfea05`
+- 自动提取（不是人工审计）: GitHub files API，9 个文件，+1268/-905，可读补丁 3615 行。
+
+- `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +265/-22 (287 lines); hunks: -1,36 +1,31; -58,10 +53,10 @@ export const agentx = {
+
+```diff
+diff -- docs/src/snippets/agentx/meta-models/muse-spark-open.jsx
+@@ -1,36 +1,31 @@
+-// (SemiAnalysisAI/InferenceX main@7e3348f63e53 plus open PRs #5095, #5346, #5417, #5418, #5419, #5506, #5516, #5605, #5623, #5630, #5661, #5666), with SA-specific settings remove
++// (SemiAnalysisAI/InferenceX main@b2df75702af8 plus open PRs #5095, #5312, #5417, #5418, #5419, #5506, #5516, #5605, #5623, #5630, #5666), with SA-specific settings removed.
+- "generatedOn": "2026-12-15",
++ "generatedOn": "2026-12-16",
+-  "main": "7e3348f63e53b20b56a76b1202f6a67cb1294d75",
++  "main": "b2df75702af8ac147f1504ab1541dd7ee28731bc",
+```
+
+### PR #58264 - [Perf] [NVIDIA] muse-spark: Share one MegaMoE symmetric buffer across expert precisions
+
+- 链接: https://github.com/sgl-project/sglang/pull/58264
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/layers/muse_spark/muse_spark_megamoe.py`, `test/registered/unit/layers/muse_spark/test_muse_spark_megamoe_symm.py`；关联提交 `60badab89468`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+290/-24，可读补丁 353 行。
+
+- `test/registered/unit/layers/muse_spark/test_muse_spark_megamoe_symm.py` added +195/-0 (195 lines); hunks: -0,0 +1,195; symbols: _FakeGroup, __init__, size, rank
+- `python/sglang/srt/layers/muse_spark/muse_spark_megamoe.py` modified +95/-24 (119 lines); hunks: -17,7 +17,12; -131,6 +136,7 @@ def bind_megamoe_shared_weights(layer, mma_type) -> None:; symbols: bind_megamoe_shared_weights, _token_capacity, _get_symm_buffer, _layer_config
+
+```diff
+diff -- test/registered/unit/layers/muse_spark/test_muse_spark_megamoe_symm.py
+@@ -0,0 +1,195 @@
++"""Muse MegaMoE symmetric buffers.
++DeepGEMM is replaced by a fake: these cases pin which buffers are allocated or
++derived, not the kernels themselves.
++"""
++import types
++import unittest
+diff -- python/sglang/srt/layers/muse_spark/muse_spark_megamoe.py
+@@ -17,7 +17,12 @@
++# (group id, group size, rank, device, capacity, config) -> deep_gemm SymmBuffer.
++# Every bound config: (experts, top_k, hidden, intermediate, mma_type).
++_MEGAMOE_CONFIGS: set = set()
++# (group id, group size, rank, device, capacity, experts, top_k) -> shared base.
++_MEGAMOE_SHARED_BASES: dict = {}
+@@ -131,6 +136,7 @@ def bind_megamoe_shared_weights(layer, mma_type) -> None:
+```
+
+### PR #58989 - [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy
+
+- 链接: https://github.com/sgl-project/sglang/pull/58989
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx`, `docs/src/snippets/configs/meta-models/muse-spark.jsx`；关联提交 `6db9b2958649`
+- 自动提取（不是人工审计）: GitHub files API，268 个文件，+17824/-17086，可读补丁 38126 行。
+
+- `docs/src/snippets/configs/meta-models/muse-spark.jsx` modified +6/-6 (12 lines); hunks: -240,7 +240,7 @@ export const config = {; -266,8 +266,8 @@ export const config = {
+- `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` modified +1/-1 (2 lines); hunks: -1,6 +1,6
+
+```diff
+diff -- docs/src/snippets/configs/meta-models/muse-spark.jsx
+@@ -240,7 +240,7 @@ export const config = {
+-        id: "speculative", title: "Speculative Decoding",
++        id: "speculative", title: "Speculative",
+@@ -266,8 +266,8 @@ export const config = {
+-          { id: "fa4", label: "fa4", flags: ["--speculative-draft-attention-backend fa4"] },
+-          { id: "triton", label: "triton", flags: ["--speculative-draft-attention-backend triton"] },
++          { id: "fa4", label: "FA4", flags: ["--speculative-draft-attention-backend fa4"] },
+diff -- docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx
+@@ -1,6 +1,6 @@
+-description: "Deploy Muse Spark Open with SGLang — launch recipes, feature compatibility, and tuning notes for GB300, B300, B200, H200, MI355X, MI455X, Intel Xeon"
++description: "Deploy Muse Spark Open with SGLang: launch recipes, feature compatibility, and tuning notes for GB300, B300, B200, H200, MI355X, MI455X, and Intel Xeon."
+```
+
+### PR #59158 - [CI] jit-kernel: Run kernel correctness tests that need no Hopper path on the 5090 shards
+
+- 链接: https://github.com/sgl-project/sglang/pull/59158
+- 状态/时间: merged / 2026-12-17
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/kernels/ops/moe/test_muse_spark_expert_tp_finalize.py`；关联提交 `fb3a08d72dc4`
+- 自动提取（不是人工审计）: GitHub files API，64 个文件，+81/-71，可读补丁 642 行。
+
+- `test/registered/kernels/ops/moe/test_muse_spark_expert_tp_finalize.py` modified +1/-1 (2 lines); hunks: -10,7 +10,7
+
+```diff
+diff -- test/registered/kernels/ops/moe/test_muse_spark_expert_tp_finalize.py
+@@ -10,7 +10,7 @@
+-register_cuda_ci(est_time=30, stage="base-b-kernel-unit", runner_config="1-gpu-large")
++register_cuda_ci(est_time=30, stage="base-b-kernel-unit", runner_config="1-gpu-small")
+```
+
+### PR #59246 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches with InferenceX main and 10 open PRs
+
+- 链接: https://github.com/sgl-project/sglang/pull/59246
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；关联提交 `6246a2e634a3`
+- 自动提取（不是人工审计）: GitHub files API，9 个文件，+83/-122，可读补丁 550 行。
+
+- `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +5/-10 (15 lines); hunks: -1,22 +1,22; -28,11 +28,6 @@ export const agentx = {
+
+```diff
+diff -- docs/src/snippets/agentx/meta-models/muse-spark-open.jsx
+@@ -1,22 +1,22 @@
+-// (SemiAnalysisAI/InferenceX main@b2df75702af8 plus open PRs #5095, #5312, #5417, #5418, #5419, #5506, #5516, #5605, #5623, #5630, #5666), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@da42e3a67430 plus open PRs #5095, #5312, #5417, #5418, #5419, #5506, #5605, #5623, #5630, #5666), with SA-specific settings removed.
+- "generatedOn": "2026-12-16",
++ "generatedOn": "2026-12-17",
+-  "main": "b2df75702af8ac147f1504ab1541dd7ee28731bc",
++  "main": "da42e3a6743031b7c0c97ee974b215d1ff4489c6",
+```
+
+### PR #59297 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches with InferenceX main and 10 open PRs
+
+- 链接: https://github.com/sgl-project/sglang/pull/59297
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；关联提交 `8fb10fdede8a`
+- 自动提取（不是人工审计）: GitHub files API，9 个文件，+1329/-169，可读补丁 2158 行。
+
+- `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +55/-25 (80 lines); hunks: -1,12 +1,12; -24,9 +24,9 @@ export const agentx = {
+
+```diff
+diff -- docs/src/snippets/agentx/meta-models/muse-spark-open.jsx
+@@ -1,12 +1,12 @@
+-// (SemiAnalysisAI/InferenceX main@da42e3a67430 plus open PRs #5095, #5312, #5417, #5418, #5419, #5506, #5605, #5623, #5630, #5666), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@45124dcd5034 plus open PRs #5095, #5312, #5417, #5418, #5419, #5506, #5605, #5623, #5630, #5666), with SA-specific settings removed.
+-  "main": "da42e3a6743031b7c0c97ee974b215d1ff4489c6",
++  "main": "45124dcd503408e05405d3b44b375d61532ccc9d",
+@@ -24,9 +24,9 @@ export const agentx = {
+-    "run": null,
+```
+
+### PR #55305 - [Feat] server_args: Decide automatic KV sizing in one module with a validated allowlist (4/6)
+
+- 链接: https://github.com/sgl-project/sglang/pull/55305
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/arg_groups/muse_spark_hook.py`；关联提交 `cb7f715babc1`
+- 自动提取（不是人工审计）: GitHub files API，13 个文件，+578/-255，可读补丁 1038 行。
+
+- `python/sglang/srt/arg_groups/muse_spark_hook.py` modified +0/-1 (1 lines); hunks: -23,7 +23,6
+
+```diff
+diff -- python/sglang/srt/arg_groups/muse_spark_hook.py
+@@ -23,7 +23,6 @@
+-    (envs.SGLANG_ENABLE_POST_CAPTURE_KV_SIZING, True),
+```
+
+### PR #59497 - [Doc] cookbook: Add Muse Glimmer 1.5 cookbook
+
+- 链接: https://github.com/sgl-project/sglang/pull/59497
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx`；关联提交 `17682c446e5f`
+- 自动提取（不是人工审计）: GitHub files API，10 个文件，+678/-4，可读补丁 736 行。
+
+- `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` modified +0/-1 (1 lines); hunks: -1,7 +1,6
+- `python/sglang/cli/_commands/meta-models--Muse-Glimmer-1.5-30B-NVFP4.json` added +6/-0 (6 lines); hunks: -0,0 +1,6
+- `python/sglang/cli/_commands/meta-models--Muse-Glimmer-1.5-30B.json` added +6/-0 (6 lines); hunks: -0,0 +1,6
+
+```diff
+diff -- docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx
+@@ -1,7 +1,6 @@
+-tag: NEW
+diff -- python/sglang/cli/_commands/meta-models--Muse-Glimmer-1.5-30B-NVFP4.json
+@@ -0,0 +1,6 @@
++[
++  {"hw":"rtx5090","mode":null,"verified":"verified","gpus":1,"env":{},"url":"https://docs.sglang.io/cookbook/autoregressive/Meta/MuseGlimmer1.5#hw=rtx5090&variant=default&quant=nv
++  {"hw":"rtxpro6000","mode":null,"verified":"verified","gpus":1,"env":{},"url":"https://docs.sglang.io/cookbook/autoregressive/Meta/MuseGlimmer1.5#hw=rtxpro6000&variant=default&qu
++  {"hw":"dgx-spark","mode":null,"verified":"verified","gpus":1,"env":{},"url":"https://docs.sglang.io/cookbook/autoregressive/Meta/MuseGlimmer1.5#hw=dgx-spark&variant=default&quan
++  {"hw":"b200","mode":null,"verified":"verified","gpus":1,"env":{},"url":"https://docs.sglang.io/cookbook/autoregressive/Meta/MuseGlimmer1.5#hw=b200&variant=default&quant=nvfp4&st
++]
+diff -- python/sglang/cli/_commands/meta-models--Muse-Glimmer-1.5-30B.json
+@@ -0,0 +1,6 @@
++[
++  {"hw":"rtxpro6000","mode":null,"verified":"verified","gpus":1,"env":{},"url":"https://docs.sglang.io/cookbook/autoregressive/Meta/MuseGlimmer1.5#hw=rtxpro6000&variant=default&qu
++  {"hw":"dgx-spark","mode":null,"verified":"verified","gpus":1,"env":{},"url":"https://docs.sglang.io/cookbook/autoregressive/Meta/MuseGlimmer1.5#hw=dgx-spark&variant=default&quan
++  {"hw":"b200","mode":null,"verified":"verified","gpus":1,"env":{},"url":"https://docs.sglang.io/cookbook/autoregressive/Meta/MuseGlimmer1.5#hw=b200&variant=default&quant=bf16&str
++  {"hw":"h200","mode":null,"verified":"verified","gpus":1,"env":{},"url":"https://docs.sglang.io/cookbook/autoregressive/Meta/MuseGlimmer1.5#hw=h200&variant=default&quant=bf16&str
+```
+
+### PR #47517 - [Perf] [NVIDIA] muse-spark-open: Fuse all-gather + Norm + Quant
+
+- 链接: https://github.com/sgl-project/sglang/pull/47517
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/kernels/ops/communication/muse_spark_all_gather.py`, `python/sglang/srt/layers/communication/muse_spark_gemm_ag.py`, `python/sglang/srt/models/muse_spark.py`, `test/registered/kernels/ops/communication/test_muse_spark_gemm_ag_norm_fp4_quant.py`, `test/registered/unit/layers/muse_spark/test_muse_spark_projection_support.py`；关联提交 `8d62d82768a0`
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+468/-16，可读补丁 602 行。
+
+- `python/sglang/srt/layers/communication/muse_spark_gemm_ag.py` modified +85/-0 (85 lines); hunks: -10,10 +10,12; -28,6 +30,8; symbols: muse_workspace, gemm_ag, _norm_quant_available, gemm_ag_norm_fp4_quant_supported
+- `python/sglang/srt/models/muse_spark.py` modified +36/-9 (45 lines); hunks: -58,6 +58,8; -780,7 +782,7 @@ def __init__(; symbols: __init__, _side_stream, _fuse_ag_norm_quant, _routing_op
+- `test/registered/unit/layers/muse_spark/test_muse_spark_projection_support.py` modified +37/-4 (41 lines); hunks: -10,6 +10,7; -23,15 +24,17 @@ def setUp(self):; symbols: setUp, supported, test_b200_tp8_token_and_output_boundaries
+- `test/registered/kernels/ops/communication/test_muse_spark_gemm_ag_norm_fp4_quant.py` added +291/-0 (291 lines); hunks: -0,0 +1,291; symbols: _init, _assert_all_ranks, _bits, _gather
+- `python/sglang/kernels/ops/communication/muse_spark_all_gather.py` modified +19/-3 (22 lines); hunks: -50,23 +50,39 @@ def _jit_module(n: int, world_size: int) -> Module:; symbols: _jit_module, _is_sm10x_arch, gemm_ag_supported
+
+```diff
+diff -- python/sglang/srt/layers/communication/muse_spark_gemm_ag.py
+@@ -10,10 +10,12 @@
++from functools import cache
++from sglang.kernels.arch import current_arch
+@@ -28,6 +30,8 @@
++# FlashInfer's gather + RMSNorm + NVFP4 quant on the lease's push plane; one per process.
++_NORM_QUANT_OP = None
+@@ -111,3 +115,84 @@ def gemm_ag(
+diff -- python/sglang/srt/models/muse_spark.py
+@@ -58,6 +58,8 @@
++    gemm_ag_norm_fp4_quant,
++    gemm_ag_norm_fp4_quant_supported,
+@@ -780,7 +782,7 @@ def __init__(
+-                or (self.tp_size == 8 and torch.cuda.get_device_capability() == (10, 0))
++                or torch.cuda.get_device_capability() in ((10, 0), (10, 7))
+@@ -868,6 +870,17 @@ def _side_stream(self) -> torch.cuda.Stream:
+diff -- test/registered/unit/layers/muse_spark/test_muse_spark_projection_support.py
+@@ -10,6 +10,7 @@
+```
+
+### PR #58270 - [Feat] [NVIDIA] muse-spark: Expert relocation and a BF16 TRT-LLM expert window for out-of-tree kernels
+
+- 链接: https://github.com/sgl-project/sglang/pull/58270
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/layers/muse_spark/muse_spark_bf16_moe.py`, `python/sglang/srt/layers/muse_spark/muse_spark_fp4_moe.py`, `python/sglang/srt/layers/muse_spark/muse_spark_megamoe.py`, `test/registered/unit/layers/muse_spark/test_muse_spark_expert_window.py`；关联提交 `336f23fab05c`
+- 自动提取（不是人工审计）: GitHub files API，4 个文件，+326/-6，可读补丁 451 行。
+
+- `test/registered/unit/layers/muse_spark/test_muse_spark_expert_window.py` added +209/-0 (209 lines); hunks: -0,0 +1,209; symbols: _bound_bf16_experts, _expert_params, TestExpertRelocation, _stacks
+- `python/sglang/srt/layers/muse_spark/muse_spark_bf16_moe.py` modified +51/-5 (56 lines); hunks: -10,8 +10,9; -29,6 +30,7; symbols: TrtllmExpertWindow, __post_init__, _rows_kernel, __init__
+- `python/sglang/srt/layers/muse_spark/muse_spark_fp4_moe.py` modified +48/-1 (49 lines); hunks: -14,7 +14,7; -180,6 +180,7 @@ def __init__(; symbols: __init__, set_post_expert_norm, relocate_local_experts, _pre_norm_weight
+- `python/sglang/srt/layers/muse_spark/muse_spark_megamoe.py` modified +18/-0 (18 lines); hunks: -12,9 +12,16; -144,6 +151,17 @@ def bind_megamoe_shared_weights(layer, mma_type) -> None:; symbols: bind_megamoe_shared_weights, rebind_megamoe_shared_weights, build_nvfp4_megamoe_weights
+
+```diff
+diff -- test/registered/unit/layers/muse_spark/test_muse_spark_expert_window.py
+@@ -0,0 +1,209 @@
++"""Muse expert relocation and the BF16 expert window.
++FlashInfer is replaced by a fake: these cases pin which tensors move and which
++reach the kernel call, not the kernels themselves.
++"""
++import types
++import unittest
+diff -- python/sglang/srt/layers/muse_spark/muse_spark_bf16_moe.py
+@@ -10,8 +10,9 @@
+-from typing import TYPE_CHECKING, Optional
++from typing import TYPE_CHECKING, Mapping, Optional
++import msgspec
+@@ -29,6 +30,7 @@
++    relocate_local_expert_parameters,
+@@ -67,6 +69,28 @@
+diff -- python/sglang/srt/layers/muse_spark/muse_spark_fp4_moe.py
+@@ -14,7 +14,7 @@
+```
+
+### PR #60020 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches with Vera Rubin NVL72 and 7 open InferenceX PRs
+
+- 链接: https://github.com/sgl-project/sglang/pull/60020
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；关联提交 `ef911359e0c3`
+- 自动提取（不是人工审计）: GitHub files API，10 个文件，+7024/-1764，可读补丁 3865 行。
+
+- `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +549/-1181 (1730 lines); hunks: -1,37 +1,27; -48,11 +38,6 @@ export const agentx = {
+
+```diff
+diff -- docs/src/snippets/agentx/meta-models/muse-spark-open.jsx
+@@ -1,37 +1,27 @@
+-// (SemiAnalysisAI/InferenceX main@45124dcd5034 plus open PRs #5095, #5312, #5417, #5418, #5419, #5506, #5605, #5623, #5630, #5666), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@04b72404aedb plus open PRs #5095, #5417, #5418, #5419, #5666, #5763, #5799), with SA-specific settings removed.
+- "generatedOn": "2026-12-17",
++ "generatedOn": "2026-12-20",
+-  "main": "45124dcd503408e05405d3b44b375d61532ccc9d",
++  "main": "04b72404aedbfa405cd857725aa1f6c99b8d00bc",
+```
+
+### PR #60066 - [Doc] cookbook: Restore the Muse Spark Open GB300 Dynamo+SGLang AgentX lanes measured by InferenceX #5605
+
+- 链接: https://github.com/sgl-project/sglang/pull/60066
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；关联提交 `05be8e4ea857`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+1137/-496，可读补丁 2074 行。
+
+- `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +1134/-493 (1627 lines); hunks: -84,12 +84,29 @@ export const agentx = {; -157,6 +174,10 @@ export const agentx = {
+
+```diff
+diff -- docs/src/snippets/agentx/meta-models/muse-spark-open.jsx
+@@ -84,12 +84,29 @@ export const agentx = {
++   "DYN_DEFAULT_CHAT_TEMPLATE_KWARGS": "{\"current_date\": \"\"}",
++   "DYN_TOKENIZER": "fastokens",
++   "DYN_TOKENIZER_CACHE_BYTES": "34359738368",
++  },
++  {
++   "CUDA_VISIBLE_DEVICES": "",
+```
+
+### PR #51303 - [Perf] [AMD] kernels: Update gfx950 TLX ops to upstream and add opt-in Muse Spark paths
+
+- 链接: https://github.com/sgl-project/sglang/pull/51303
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/rocm_muse_spark/attention_kv_write.py`, `python/sglang/srt/rocm_muse_spark/fused_norm_gate.py`, `python/sglang/srt/rocm_muse_spark/model.py`, `python/sglang/srt/rocm_muse_spark/mxfp4_moe.py`；关联提交 `7785ceedc933`
+- 自动提取（不是人工审计）: GitHub files API，30 个文件，+4430/-254，可读补丁 5925 行。
+
+- `python/sglang/srt/rocm_muse_spark/attention_kv_write.py` modified +64/-1 (65 lines); hunks: -6,7 +6,9; -34,6 +36,7; symbols: qk_norm_rope_kv_write, _tlx_qk_norm_rope_kv_write
+- `python/sglang/srt/rocm_muse_spark/fused_norm_gate.py` modified +43/-0 (43 lines); hunks: -17,13 +17,19; -229,6 +235,13 @@ def __init__(self, o_norm, use_o_gate: bool, head_dim: int):; symbols: _as_grouped_gate_view, __init__, _backend_runtime_eligible, tlx_decode_foldable
+- `python/sglang/srt/rocm_muse_spark/mxfp4_moe.py` modified +28/-13 (41 lines); hunks: -20,6 +20,10; -43,6 +47,7 @@ def _has_module(name: str) -> bool:; symbols: _has_module, _is_gfx1250, run_a4w4
+- `python/sglang/srt/rocm_muse_spark/model.py` modified +20/-1 (21 lines); hunks: -466,6 +466,10 @@ def _prefill_tuned_gemms():; -889,13 +893,28 @@ def forward(; symbols: _prefill_tuned_gemms, forward
+
+```diff
+diff -- python/sglang/srt/rocm_muse_spark/attention_kv_write.py
+@@ -6,7 +6,9 @@
+-* ``qk_norm_rope_kv_write`` (``SGLANG_ROCM_MUSE_QK_ROPE_CACHE``): up to 64 rows, from the projected Q/K/V.
++* ``qk_norm_rope_kv_write`` (``SGLANG_ROCM_MUSE_QK_ROPE_CACHE``): up to ``SGLANG_ROCM_MUSE_QK_ROPE_CACHE_MAX_ROWS``
++  rows, from the projected Q/K/V; with ``SGLANG_USE_TLX_QK_NORM_ROPE``, any row count on the vendored
++  ``tlx.ops.qk_norm_rope_kv_cache``.
+@@ -34,6 +36,7 @@
++_USE_TLX_QK_NORM_ROPE = envs.SGLANG_USE_TLX_QK_NORM_ROPE.get()
+diff -- python/sglang/srt/rocm_muse_spark/fused_norm_gate.py
+@@ -17,13 +17,19 @@
++from sglang.srt.environ import envs
++_USE_TLX_RMSNORM_GATE = envs.SGLANG_USE_TLX_RMSNORM_GATE.get()
++# MI350X, 16 heads of 64: the two are within noise up to 256 rows; tlx.ops.rmsnorm_gate is 1.07x at 512, 1.28x at
++# 2048 and 1.38x at 8192 rows. Both are bitwise equal.
++_TLX_RMSNORM_GATE_MIN_ROWS = 512
+@@ -229,6 +235,13 @@ def __init__(self, o_norm, use_o_gate: bool, head_dim: int):
+diff -- python/sglang/srt/rocm_muse_spark/mxfp4_moe.py
+@@ -20,6 +20,10 @@
+```
+
+### PR #57078 - [Perf] [AMD] muse-spark: Run gfx950 decode layers on TLX collectives and tensor-parallel MXFP4 experts
+
+- 链接: https://github.com/sgl-project/sglang/pull/57078
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/rocm_muse_spark/expert_placement.py`, `python/sglang/srt/rocm_muse_spark/fused_norm_residual.py`, `python/sglang/srt/rocm_muse_spark/model.py`, `python/sglang/srt/rocm_muse_spark/tlx_decode_moe.py`, `test/registered/unit/models/test_muse_spark_tlx_decode_moe_prepare.py`；关联提交 `e9721481a244`
+- 自动提取（不是人工审计）: GitHub files API，27 个文件，+8003/-58，可读补丁 8290 行。
+
+- `test/registered/unit/models/test_muse_spark_tlx_decode_moe_prepare.py` added +209/-0 (209 lines); hunks: -0,0 +1,209; symbols: _Gathered, _layer, _worker, gather
+- `python/sglang/srt/rocm_muse_spark/tlx_decode_moe.py` added +569/-0 (569 lines); hunks: -0,0 +1,569; symbols: _LayerOperands, __init__, _opt, _layer_ok
+- `python/sglang/srt/rocm_muse_spark/model.py` modified +91/-8 (99 lines); hunks: -96,6 +96,7; -497,6 +498,9 @@ def _prefill_tuned_gemms():; symbols: _prefill_tuned_gemms, forward, _router_logits, _tlx_route
+- `python/sglang/srt/rocm_muse_spark/expert_placement.py` modified +7/-3 (10 lines); hunks: -6,8 +6,9; -34,7 +35,7; symbols: _renumber_router, ExpertPlacement
+- `python/sglang/srt/rocm_muse_spark/fused_norm_residual.py` modified +10/-0 (10 lines); hunks: -303,6 +303,16 @@ def _ensure_cached_weights(self, branch_dtype: torch.dtype)...; symbols: _ensure_cached_weights, tlx_boundary_supported, forward_triton
+
+```diff
+diff -- test/registered/unit/models/test_muse_spark_tlx_decode_moe_prepare.py
+@@ -0,0 +1,209 @@
++"""Unit tests for which TLX decode paths of ROCm Muse Spark ``tlx_decode_moe.prepare`` enables, on eight gloo ranks:
++the ranks agree before any of them gathers experts or builds a workspace -- no GPU, no model, no kernel."""
++from sglang.test.ci.ci_register import register_cpu_ci
++register_cpu_ci(est_time=60, suite="base-a-test-cpu")
++import importlib.util
++import multiprocessing as mp
+diff -- python/sglang/srt/rocm_muse_spark/tlx_decode_moe.py
+@@ -0,0 +1,569 @@
++"""Decode layers of ROCm Muse Spark on the vendored gfx950 TLX collectives (``sglang.kernels.ops.communication.tlx``,
++``sglang.kernels.ops.moe.tlx``). Each switch is off by default; ``prepare`` builds what the enabled ones need after
++loading, collectively over the TP group, and the decode paths fall back to the stock layer whenever they do not apply.
++- ``SGLANG_USE_TLX_TP_MOE``: every rank also keeps 1/TP of every MXFP4 expert (gate/up rows of its ``I / TP``
++  intermediate columns, down rows of its ``H / TP`` output columns), gathered from the EP layout with one
++  all-to-all per layer at load time; prefill and wider batches keep the EP experts. Decode steps of 1-64 rows then
+diff -- python/sglang/srt/rocm_muse_spark/model.py
+@@ -96,6 +96,7 @@
+```
+
+### PR #47561 - [Perf] [NVIDIA] muse-spark: Build the routed-MoE routing metadata on router stream
+
+- 链接: https://github.com/sgl-project/sglang/pull/47561
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/layers/muse_spark/muse_spark_fp4_moe.py`, `python/sglang/srt/models/muse_spark.py`；关联提交 `c3b7ffeaede5`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+127/-0，可读补丁 204 行。
+
+- `python/sglang/srt/layers/muse_spark/muse_spark_fp4_moe.py` modified +108/-0 (108 lines); hunks: -56,6 +56,11; -70,6 +75,20; symbols: _DirectDispatcher, _forward_marlin, populate_routing_metadata, _prepared_input_meta
+- `python/sglang/srt/models/muse_spark.py` modified +19/-0 (19 lines); hunks: -123,6 +123,7; -1027,6 +1028,18 @@ def _forward_dp_attention(; symbols: _forward_dp_attention, _routing_metadata, _forward_experts
+
+```diff
+diff -- python/sglang/srt/layers/muse_spark/muse_spark_fp4_moe.py
+@@ -56,6 +56,11 @@
++    from flashinfer.fused_moe import (
++        TrtllmMoERoutingMetadata,
++        TrtllmMoERoutingMetadataSlot,
++    )
+@@ -70,6 +75,20 @@
++# Measured range: decode up to c = 128 with 8 draft tokens.
+diff -- python/sglang/srt/models/muse_spark.py
+@@ -123,6 +123,7 @@
++from sglang.srt.model_executor.runner_utils.capture_mode import get_is_capture_mode
+@@ -1027,6 +1028,18 @@ def _forward_dp_attention(
++    def _routing_metadata(self, packed_topk_ids: Optional[torch.Tensor]):
++        if not (
++            self.nvfp4_checkpoint
++            and packed_topk_ids is not None
+```
+
+### PR #58224 - [Feat] [NVIDIA] megakernel: Register a spec's SGLang hooks only with --enable-nvidia-megakernel
+
+- 链接: https://github.com/sgl-project/sglang/pull/58224
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/muse_spark.py`；关联提交 `80736f9c1109`
+- 自动提取（不是人工审计）: GitHub files API，7 个文件，+249/-16，可读补丁 405 行。
+
+- `python/sglang/srt/models/muse_spark.py` modified +18/-3 (21 lines); hunks: -628,6 +628,23 @@ def forward(; -652,9 +669,7 @@ def forward(; symbols: forward, gated_attention, MuseSpark1xMLP
+
+```diff
+diff -- python/sglang/srt/models/muse_spark.py
+@@ -628,6 +628,23 @@ def forward(
++        # Only the Hopper prefill tail sets rows;
++        # every other call keeps the three-argument form plugin hooks take.
++        if rows is None:
++            output = self.gated_attention(positions, qkv, forward_batch)
++        else:
++            output = self.gated_attention(positions, qkv, forward_batch, rows)
+```
+
+### PR #60473 - [Doc] cookbook: Refresh SemiAnalysis AgentX launches with InferenceX main and 8 open PRs
+
+- 链接: https://github.com/sgl-project/sglang/pull/60473
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；关联提交 `2f6db0f44a87`
+- 自动提取（不是人工审计）: GitHub files API，10 个文件，+1638/-345，可读补丁 3072 行。
+
+- `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +14/-9 (23 lines); hunks: -1,41 +1,46
+
+```diff
+diff -- docs/src/snippets/agentx/meta-models/muse-spark-open.jsx
+@@ -1,41 +1,46 @@
+-// (SemiAnalysisAI/InferenceX main@04b72404aedb plus open PRs #5095, #5417, #5418, #5419, #5666, #5763, #5799), with SA-specific settings removed.
++// (SemiAnalysisAI/InferenceX main@4f621349e308 plus open PRs #5095, #5417, #5418, #5419, #5666, #5721, #5763, #5799), with SA-specific settings removed.
+- "generatedOn": "2026-12-20",
++ "generatedOn": "2026-12-21",
+-  "main": "04b72404aedbfa405cd857725aa1f6c99b8d00bc",
++  "main": "4f621349e30849bbbe8a38e3f8e186963c580c41",
+```
+
+### PR #59459 - [Fix] [NVIDIA] muse-spark: Enable fused QK-norm, RoPE, and KV store in prefill
+
+- 链接: https://github.com/sgl-project/sglang/pull/59459
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/muse_spark.py`；关联提交 `0159c4b6dfce`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+114/-3，可读补丁 155 行。
+
+- `python/sglang/srt/models/muse_spark.py` modified +2/-2 (4 lines); hunks: -592,10 +592,10 @@ def _fused_kv_store(; symbols: _fused_kv_store
+
+```diff
+diff -- python/sglang/srt/models/muse_spark.py
+@@ -592,10 +592,10 @@ def _fused_kv_store(
+-            # Prefill excluded: the fused store segfaults at breakable prefill replay.
++            and forward_batch.out_cache_loc is not None
+-                or forward_batch.forward_mode.is_target_verify()
++                or forward_batch.forward_mode.is_extend()
+```
+
+### PR #58318 - [Feat] [NVIDIA] muse-spark: Named forward steps for out-of-tree kernels
+
+- 链接: https://github.com/sgl-project/sglang/pull/58318
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/layers/muse_spark/muse_spark_bf16_moe.py`, `python/sglang/srt/layers/muse_spark/muse_spark_fp4_moe.py`, `python/sglang/srt/layers/muse_spark/muse_spark_layers.py`, `python/sglang/srt/models/muse_spark.py`；关联提交 `50782190f811`
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+815/-96，可读补丁 1093 行。
+
+- `python/sglang/srt/models/muse_spark.py` modified +259/-96 (355 lines); hunks: -13,7 +13,7; -260,6 +260,26 @@ def _hopper_kernels_enabled() -> bool:; symbols: _hopper_kernels_enabled, _gathers_expert_projection, _fused_norm_boundary, MuseSpark1xRouter
+- `python/sglang/srt/layers/muse_spark/muse_spark_fp4_moe.py` modified +22/-0 (22 lines); hunks: -312,6 +312,10 @@ def relocate_local_experts(self, stacks: Mapping[str, torch...; -387,6 +391,24 @@ def forward_dispatched(; symbols: relocate_local_experts, pre_norm_weight, _pre_norm_weight, forward_dispatched
+- `python/sglang/srt/layers/muse_spark/muse_spark_bf16_moe.py` modified +16/-0 (16 lines); hunks: -516,6 +516,22 @@ def forward_dispatched(; symbols: forward_dispatched, finalize_deferred_output, _finalize_deferred_output
+- `python/sglang/srt/layers/muse_spark/muse_spark_layers.py` modified +4/-0 (4 lines); hunks: -96,6 +96,10 @@ def __init__(; symbols: __init__, effective_weight, _get_effective_weight
+
+```diff
+diff -- python/sglang/srt/models/muse_spark.py
+@@ -13,7 +13,7 @@
+-from typing import Iterable, List, Optional, Tuple
++from typing import Iterable, List, Optional, Tuple, Union
+@@ -260,6 +260,26 @@ def _hopper_kernels_enabled() -> bool:
++def _gathers_expert_projection(
++    comm,
++    hidden_states: torch.Tensor,
+diff -- python/sglang/srt/layers/muse_spark/muse_spark_fp4_moe.py
+@@ -312,6 +312,10 @@ def relocate_local_experts(self, stacks: Mapping[str, torch.Tensor]) -> None:
++    def pre_norm_weight(self, pre_expert_norm: nn.Module) -> Optional[torch.Tensor]:
++        """Public for plugins; the BF16 weight the fused norm + FP4 quantization reads."""
++        return self._pre_norm_weight(pre_expert_norm)
+@@ -387,6 +391,24 @@ def forward_dispatched(
++    def finalize_deferred_output(
++        self,
+diff -- python/sglang/srt/layers/muse_spark/muse_spark_bf16_moe.py
+@@ -516,6 +516,22 @@ def forward_dispatched(
+```
+
+### PR #38024 - [Feat] PD: Make option for custom mem pool generic (backend agnostic)
+
+- 链接: https://github.com/sgl-project/sglang/pull/38024
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx`, `docs/src/snippets/configs/meta-models/muse-spark.jsx`, `test/registered/e2e/models/test_muse_spark_12_b300_pd.py`；关联提交 `0aae3d710b61`
+- 自动提取（不是人工审计）: GitHub files API，43 个文件，+110/-97，可读补丁 850 行。
+
+- `docs/src/snippets/configs/meta-models/muse-spark.jsx` modified +5/-5 (10 lines); hunks: -130,7 +130,7 @@ export const config = {; -152,7 +152,7 @@ export const config = {
+- `test/registered/e2e/models/test_muse_spark_12_b300_pd.py` modified +1/-1 (2 lines); hunks: -32,7 +32,7
+- `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` modified +3/-3 (6 lines); hunks: -1134,7 +1134,7 @@ CUDA_VISIBLE_DEVICES=0,1 sglang serve \; -1161,7 +1161,7 @@ CUDA_VISIBLE_DEVICES=0,1,2,3 sglang serve \
+- `python/sglang/srt/environ.py` modified +6/-3 (9 lines); hunks: -1085,7 +1085,10 @@ class Envs:; -3144,8 +3147,8 @@ def apply(self, old_name: str):; symbols: Envs, apply
+- `python/sglang/srt/mem_cache/utils.py` modified +3/-4 (7 lines); hunks: -78,12 +78,11 @@ def maybe_init_custom_mem_pool(; symbols: maybe_init_custom_mem_pool
+- `python/sglang/srt/disaggregation/mooncake/utils.py` modified +3/-3 (6 lines); hunks: -46,10 +46,10 @@ def _validate_efa_allocator_compatibility(; -136,7 +136,7 @@ def check_mooncake_custom_mem_pool_enabled() -> Tuple[bool,...; symbols: _validate_efa_allocator_compatibility, check_mooncake_custom_mem_pool_enabled
+- `python/sglang/srt/arg_groups/validation_hook.py` modified +1/-2 (3 lines); hunks: -627,8 +627,7 @@ def check_server_args(server_args: Any):; symbols: check_server_args
+- `python/sglang/srt/arg_groups/auto_kv_sizing.py` modified +1/-1 (2 lines); hunks: -134,7 +134,7 @@ def _inputs_from(server_args: Any) -> AutoKVSizingInputs:; symbols: _inputs_from
+
+```diff
+diff -- docs/src/snippets/configs/meta-models/muse-spark.jsx
+@@ -130,7 +130,7 @@ export const config = {
+-        "SGLANG_MOONCAKE_CUSTOM_MEM_POOL", "CUDA_VISIBLE_DEVICES",
++        "SGLANG_CUSTOM_MEM_POOL", "CUDA_VISIBLE_DEVICES",
+@@ -152,7 +152,7 @@ export const config = {
+-            "SGLANG_MOONCAKE_CUSTOM_MEM_POOL=INTRA_NODE_NVLINK",
++            "SGLANG_CUSTOM_MEM_POOL=INTRA_NODE_NVLINK",
+@@ -161,7 +161,7 @@ export const config = {
+diff -- test/registered/e2e/models/test_muse_spark_12_b300_pd.py
+@@ -32,7 +32,7 @@
+-    "SGLANG_MOONCAKE_CUSTOM_MEM_POOL": "INTRA_NODE_NVLINK",
++    "SGLANG_CUSTOM_MEM_POOL": "INTRA_NODE_NVLINK",
+diff -- docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx
+@@ -1134,7 +1134,7 @@ CUDA_VISIBLE_DEVICES=0,1 sglang serve \
+-export SGLANG_MOONCAKE_CUSTOM_MEM_POOL=INTRA_NODE_NVLINK
++export SGLANG_CUSTOM_MEM_POOL=INTRA_NODE_NVLINK
+@@ -1161,7 +1161,7 @@ CUDA_VISIBLE_DEVICES=0,1,2,3 sglang serve \
+-export SGLANG_MOONCAKE_CUSTOM_MEM_POOL=INTRA_NODE_NVLINK
+```
+
+### PR #55498 - [Perf] [AMD] muse-spark: Fuse the split-K QKV and router/pooler GEMMs, add a TLX all-reduce, and TLX attention for full layers
+
+- 链接: https://github.com/sgl-project/sglang/pull/55498
+- 状态/时间: merged / 2026-12-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/rocm_muse_spark/sequence_parallel.py`, `test/manual/kernels/bench_muse_spark_fused_splitk.py`, `test/registered/amd/test_muse_spark_sp_workspace_views.py`, `test/registered/kernels/ops/gemm/test_muse_spark_fused_splitk.py`；关联提交 `de66ce896fb0`
+- 自动提取（不是人工审计）: GitHub files API，30 个文件，+3991/-40，可读补丁 4378 行。
+
+- `test/registered/kernels/ops/gemm/test_muse_spark_fused_splitk.py` added +247/-0 (247 lines); hunks: -0,0 +1,247; symbols: _bits, _qkv_case, _run_qkv, test_qkv_fused_bitwise
+- `python/sglang/srt/rocm_muse_spark/sequence_parallel.py` modified +152/-20 (172 lines); hunks: -24,6 +24,7; -66,6 +67,9; symbols: sp_gather, sp_reduce_scatter, _pad_rows, _make_tlx_workspace
+- `test/manual/kernels/bench_muse_spark_fused_splitk.py` added +164/-0 (164 lines); hunks: -0,0 +1,164; symbols: _graph_us, _qkv_calls, calls, _joint_calls
+- `test/registered/amd/test_muse_spark_sp_workspace_views.py` added +117/-0 (117 lines); hunks: -0,0 +1,117; symbols: _Workspace, __init__, input, offset
+
+```diff
+diff -- test/registered/kernels/ops/gemm/test_muse_spark_fused_splitk.py
+@@ -0,0 +1,247 @@
++"""Muse Spark fused split-K projections (gfx950): bitwise equal to the two-launch paths with either main loop.
++The fused kernels reproduce the reference epilogues' FP32 summation orders, which depend on the reference kernels'
++one-wave layouts on gfx950; a rewrite of either side that changes an order, or a broken handoff between the programs
++of a tile, shows up here as a bit mismatch. Partials are pre-filled with NaN, so a program that reads a partial
++before it is visible poisons the output.
++"""
+diff -- python/sglang/srt/rocm_muse_spark/sequence_parallel.py
+@@ -24,6 +24,7 @@
++import math
+@@ -66,6 +67,9 @@
++_TLX_SP = envs.SGLANG_USE_TLX_SP_COLLECTIVES.get()
++# The TP group's tlx.ops collectives workspace (SGLANG_USE_TLX_SP_COLLECTIVES), made at load by prepare_ulysses.
++_tlx_ws = None
+@@ -133,6 +137,19 @@ def sp_gather(shard: torch.Tensor, rows: int, push: bool = False) -> torch.Tenso
+diff -- test/manual/kernels/bench_muse_spark_fused_splitk.py
+@@ -0,0 +1,164 @@
+```
+
+### PR #53202 - [Feat] megakernel: Select providers for out-of-tree platforms
+
+- 链接: https://github.com/sgl-project/sglang/pull/53202
+- 状态/时间: merged / 2026-12-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx`；关联提交 `eea50cec2139`
+- 自动提取（不是人工审计）: GitHub files API，47 个文件，+557/-98，可读补丁 1427 行。
+
+- `docs/src/snippets/agentx/meta-models/muse-spark-open.jsx` modified +3/-3 (6 lines); hunks: -812,7 +812,7 @@ export const agentx = {; -1180,7 +1180,7 @@ export const agentx = {
+- `python/sglang/srt/layers/moe/paged_experts/method.py` modified +1/-1 (2 lines); hunks: -757,7 +757,7 @@ def check_paged_experts_compat(layer, expert_format) -> None:; symbols: check_paged_experts_compat
+- `python/sglang/srt/kernel_plugins/megakernel.py` added +147/-0 (147 lines); hunks: -0,0 +1,147; symbols: MegakernelSelection, get_oot_megakernel_selection, select_oot_megakernel, load_selected_oot_megakernel
+- `python/sglang/srt/kernel_plugins/nvidia/binding.py` modified +22/-6 (28 lines); hunks: -1,5 +1,5; -56,13 +56,18; symbols: megakernel_disable_reasons, megakernel_config_disable_reasons, _dtype_reasons, handle_nvidia_megakernel
+- `python/sglang/kernels/plugin_kernels/README.md` modified +19/-1 (20 lines); hunks: -26,7 +26,7 @@ srt/kernel_plugins/ # SGLang's integration; -60,6 +60,24 @@ API v5 uses `Requirements.device_targets` for device targetin...
+- `python/sglang/kernels/plugin_kernels/megakernel/spec.py` modified +11/-0 (11 lines); hunks: -429,6 +429,17 @@ def spec_registered(; symbols: spec_registered, find_target_registration, find_spec
+- `python/sglang/srt/platforms/interface.py` modified +11/-0 (11 lines); hunks: -69,6 +69,8 @@ class PlatformCapabilities(msgspec.Struct, frozen=True, kw_onl...; -82,6 +84,7 @@ class PlatformCapabilities(msgspec.Struct, frozen=True, kw_onl...; symbols: PlatformCapabilities, apply_server_args_defaults, get_megakernel_target, apply_profile_request_defaults
+- `python/sglang/cli/_commands/MiniMaxAI--MiniMax-M3.1-Flash.json` modified +4/-4 (8 lines); hunks: -1,15 +1,15
+
+```diff
+diff -- docs/src/snippets/agentx/meta-models/muse-spark-open.jsx
+@@ -812,7 +812,7 @@ export const agentx = {
+-         "--enable-nvidia-megakernel": [],
++         "--enable-megakernel": [],
+@@ -1180,7 +1180,7 @@ export const agentx = {
+-        ["--enable-nvidia-megakernel"],
++        ["--enable-megakernel"],
+@@ -1263,7 +1263,7 @@ export const agentx = {
+diff -- python/sglang/srt/layers/moe/paged_experts/method.py
+@@ -757,7 +757,7 @@ def check_paged_experts_compat(layer, expert_format) -> None:
+-            ("--enable-nvidia-megakernel", get_exec().kernel.enable_nvidia_megakernel),
++            ("--enable-megakernel", get_exec().kernel.enable_megakernel),
+diff -- python/sglang/srt/kernel_plugins/megakernel.py
+@@ -0,0 +1,147 @@
++# SPDX-License-Identifier: Apache-2.0
++"""Launcher and child-process selection of out-of-tree megakernel providers."""
++from __future__ import annotations
++from typing import TYPE_CHECKING
+```
+
+### PR #58559 - [Perf] multimodal/cache: Serve resent DeepSeek-V4.1 screenshots from the preprocess cache
+
+- 链接: https://github.com/sgl-project/sglang/pull/58559
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/multimodal/processors/muse_spark_omni.py`；关联提交 `6de14775fa9c`
+- 自动提取（不是人工审计）: GitHub files API，29 个文件，+2216/-467，可读补丁 3502 行。
+
+- `python/sglang/srt/multimodal/processors/muse_spark_omni.py` modified +5/-4 (9 lines); hunks: -665,8 +665,8 @@ def has_feature(self) -> bool:; -748,7 +748,7 @@ async def _run_preprocess_and_build_artifact_batch(self, ent...; symbols: has_feature, cache_value, _run_preprocess_and_build_artifact_batch, decode_media_snapshot
+
+```diff
+diff -- python/sglang/srt/multimodal/processors/muse_spark_omni.py
+@@ -665,8 +665,8 @@ def has_feature(self) -> bool:
+-        # The IO worker prepares this copy. Never synchronize D2H on the
+-        # tokenizer event loop, or make a miss request upload the copy again.
++        # The IO worker prepares this copy for a retained input. Never synchronize
++        # D2H on the tokenizer event loop, or make a miss request upload it again.
+@@ -748,7 +748,7 @@ async def _run_preprocess_and_build_artifact_batch(self, entries):
+-            self.io_executor, self.prepare_artifact_batch, entries
+```
+
+### PR #61074 - [Doc] [AMD] cookbook: Align Muse Spark Open MI355X AgentX with InferenceX #5974
+
+- 链接: https://github.com/sgl-project/sglang/pull/61074
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx`, `docs/src/snippets/agentx/meta-models/muse-spark-open-mi355x.jsx`；关联提交 `48cb6d885041`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+358/-93，可读补丁 467 行。
+
+- `docs/src/snippets/agentx/meta-models/muse-spark-open-mi355x.jsx` added +356/-0 (356 lines); hunks: -0,0 +1,356
+- `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` modified +2/-93 (95 lines); hunks: -52,8 +52,9 @@ Agentic workloads, such as coding agents and other multi-turn,...; -450,98 +451,6 @@ python3 -m dynamo.sglang \
+
+```diff
+diff -- docs/src/snippets/agentx/meta-models/muse-spark-open-mi355x.jsx
+@@ -0,0 +1,356 @@
++// Hand-maintained: MI355X AgentX launches of Muse Spark Open (SGLang only), rendered with the
++// NVIDIA snapshot in one explorer. Same encoding as the generated agentx/ files (see _agentx.jsx).
++// The commands are SemiAnalysisAI/InferenceX#5974's MI355X recipe: TP8·EP8 c1-c32 and TP4·EP4 with
++// HiCache c24-c48. Each point is as srt-slurm resolves it, minus --served-model-name (the model path)
++// and the Python launcher and Hugging Face cache variables.
++export const agentxMi355x = {
+diff -- docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx
+@@ -52,8 +52,9 @@ Agentic workloads, such as coding agents and other multi-turn, tool-using assist
++import { agentxMi355x } from "/src/snippets/agentx/meta-models/muse-spark-open-mi355x.jsx";
+-<AgentX data={agentx} />
++<AgentX data={[agentx, agentxMi355x]} />
+@@ -450,98 +451,6 @@ python3 -m dynamo.sglang \
+-### MI355X deployment measured with SemiAnalysis InferenceX
+-DFlash V2 on MI355X, measured in [SemiAnalysis InferenceX](https://inferencex.semianalysis.com/) at concurrency 1–58: TP8·EP8 with the AMD monokernels at low concurrency, TP8·EP8
+```
+
+### PR #61183 - [CI] cpu-tests: Speed up CPU unit tests with fork_ranks and caching
+
+- 链接: https://github.com/sgl-project/sglang/pull/61183
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/unit/models/test_muse_spark_tlx_decode_moe_prepare.py`；关联提交 `82fa6a65872e`
+- 自动提取（不是人工审计）: GitHub files API，20 个文件，+162/-83，可读补丁 722 行。
+
+- `test/registered/unit/models/test_muse_spark_tlx_decode_moe_prepare.py` modified +6/-4 (10 lines); hunks: -16,7 +16,7; -119,13 +119,15 @@ def _open_port():; symbols: _open_port, _prepare
+
+```diff
+diff -- test/registered/unit/models/test_muse_spark_tlx_decode_moe_prepare.py
+@@ -16,7 +16,7 @@
+-from sglang.test.test_utils import CustomTestCase
++from sglang.test.test_utils import CustomTestCase, run_in_child
+@@ -119,13 +119,15 @@ def _open_port():
+-    ctx = mp.get_context("spawn")
++    import sglang.srt.rocm_muse_spark.tlx_decode_moe  # noqa: F401
++    ctx = mp.get_context("fork")
+```
+
+### PR #60271 - [Refactor] env: Remove redundant runtime switches and unused private arguments
+
+- 链接: https://github.com/sgl-project/sglang/pull/60271
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/arg_groups/muse_spark_hook.py`, `python/sglang/srt/models/muse_spark.py`, `python/sglang/srt/rocm_muse_spark/attention_kv_write.py`, `python/sglang/srt/rocm_muse_spark/finalize_allreduce.py`, `python/sglang/srt/rocm_muse_spark/model.py` 等 14 个文件；关联提交 `2bc4165345a5`
+- 自动提取（不是人工审计）: GitHub files API，321 个文件，+1749/-2781，可读补丁 11192 行。
+
+- `python/sglang/srt/models/muse_spark.py` modified +3/-8 (11 lines); hunks: -52,7 +52,6; -952,7 +951,7 @@ def _side_stream(self) -> torch.cuda.Stream:; symbols: _side_stream, _fuse_ag_norm_quant, _forward_experts, bind_next_pre_attn_norm
+- `python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py` modified +2/-2 (4 lines); hunks: -1226,7 +1226,7 @@ def apply_weights(; -1362,7 +1362,7 @@ def _process_weights_triton_w4a16(self, layer: torch.nn.Mo...; symbols: apply_weights, _process_weights_triton_w4a16, _apply_triton_w4a16
+- `python/sglang/srt/rocm_muse_spark/model.py` modified +45/-104 (149 lines); hunks: -99,8 +99,6; -117,7 +115,6; symbols: _compute_lm_head, _is_rocm, _moe_backend, _compute_sliding_window
+- `python/sglang/srt/rocm_muse_spark/sequence_parallel.py` modified +11/-42 (53 lines); hunks: -5,9 +5,9; -62,9 +62,7; symbols: ulysses_attention, _qkv_projection, _gated_heads_fp8, _o_projection
+- `python/sglang/srt/rocm_muse_spark/router_pooler.py` modified +8/-25 (33 lines); hunks: -2,9 +2,8; -28,18 +27,12; symbols: can_share_router_pooler, can_route_fp8_joint, route_with_shared_pooler
+- `test/manual/kernels/bench_muse_spark_fused_splitk.py` modified +8/-10 (18 lines); hunks: -1,5 +1,5; -8,19 +8,19; symbols: main
+- `test/registered/kernels/ops/gemm/test_muse_spark_fused_splitk.py` modified +6/-4 (10 lines); hunks: -7,6 +7,7; -17,15 +18,14; symbols: _run_qkv, test_qkv_fused_bitwise
+- `test/registered/amd/test_muse_spark_sp_aux_pack.py` modified +5/-3 (8 lines); hunks: -3,7 +3,6; -90,10 +89,13 @@ def _decoder():; symbols: _decoder
+
+```diff
+diff -- python/sglang/srt/models/muse_spark.py
+@@ -52,7 +52,6 @@
+-from sglang.srt.environ import envs
+@@ -952,7 +951,7 @@ def _side_stream(self) -> torch.cuda.Stream:
+-    def _fuse_ag_norm_quant(self, hidden_states: torch.Tensor) -> bool:
++    def _fuse_ag_norm_quant(self) -> bool:
+@@ -1164,7 +1163,7 @@ def _forward_experts(
+-            and self._fuse_ag_norm_quant(hidden_states)
+diff -- python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py
+@@ -1226,7 +1226,7 @@ def apply_weights(
+-            return self._apply_triton_w4a16(layer, dispatch_output)
++            return self._apply_triton_w4a16(dispatch_output)
+@@ -1362,7 +1362,7 @@ def _process_weights_triton_w4a16(self, layer: torch.nn.Module) -> None:
+-        self, layer: torch.nn.Module, dispatch_output: StandardDispatchOutput
++        self, dispatch_output: StandardDispatchOutput
+diff -- python/sglang/srt/rocm_muse_spark/model.py
+@@ -99,8 +99,6 @@
+-    FUSED_QKV_CACHE,
+```
+
+### PR #61330 - [CI] cpu-tests: Clean up anti-pattern and hardware-specific CPU unit tests
+
+- 链接: https://github.com/sgl-project/sglang/pull/61330
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `test/registered/unit/models/test_muse_spark_tlx_decode_moe_prepare.py`；关联提交 `7a4a53131187`
+- 自动提取（不是人工审计）: GitHub files API，58 个文件，+95/-1649，可读补丁 2510 行。
+
+- `test/registered/unit/models/test_muse_spark_tlx_decode_moe_prepare.py` modified +2/-2 (4 lines); hunks: -1,9 +1,9
+
+```diff
+diff -- test/registered/unit/models/test_muse_spark_tlx_decode_moe_prepare.py
+@@ -1,9 +1,9 @@
+-from sglang.test.ci.ci_register import register_cpu_ci
++from sglang.test.ci.ci_register import register_amd_ci
+-register_cpu_ci(est_time=60, suite="base-a-test-cpu")
++register_amd_ci(est_time=30, suite="base-b-test-1-gpu-small-amd-mi35x")
+```
+
+### PR #61279 - [Doc] docs: Migrate python -m sglang.launch_server examples to sglang serve
+
+- 链接: https://github.com/sgl-project/sglang/pull/61279
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx`；关联提交 `eb4ccf97aea6`
+- 自动提取（不是人工审计）: GitHub files API，208 个文件，+686/-690，可读补丁 6072 行。
+
+- `docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx` modified +4/-4 (8 lines); hunks: -460,7 +460,7 @@ DFlash V2 on MI455X (gfx1250) with the A8W4 TDM MoE, the gfx...; -572,7 +572,7 @@ SGLANG_TPU_RPA_SWA_PREFILL_BLOCKS=512:512 \
+
+```diff
+diff -- docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx
+@@ -460,7 +460,7 @@ DFlash V2 on MI455X (gfx1250) with the A8W4 TDM MoE, the gfx1250 extend and veri
+-python -m sglang.launch_server \
++sglang serve \
+@@ -572,7 +572,7 @@ SGLANG_TPU_RPA_SWA_PREFILL_BLOCKS=512:512 \
+-python3 -m sglang.launch_server \
++sglang serve \
+@@ -678,7 +678,7 @@ SGLANG_TPU_RPA_SWA_PREFILL_BLOCKS=512:512 \
+```
 
 ## 补漏结论
 

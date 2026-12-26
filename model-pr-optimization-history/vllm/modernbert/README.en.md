@@ -4,14 +4,14 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `tests/models/language/pooling_mteb_test/test_modernbert_fp8.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#68505](https://github.com/vllm-project/vllm/pull/68505) |
-| `vllm/model_executor/models/modernbert.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/language/pooling_mteb_test/test_modernbert_fp8.py` | [#53101](https://github.com/vllm-project/vllm/pull/53101), [#53589](https://github.com/vllm-project/vllm/pull/53589), [#57364](https://github.com/vllm-project/vllm/pull/57364), [#63281](https://github.com/vllm-project/vllm/pull/63281), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#68505](https://github.com/vllm-project/vllm/pull/68505) |
+| `vllm/model_executor/models/modernbert.py` | [#16188](https://github.com/vllm-project/vllm/pull/16188), [#16229](https://github.com/vllm-project/vllm/pull/16229), [#16648](https://github.com/vllm-project/vllm/pull/16648), [#17986](https://github.com/vllm-project/vllm/pull/17986), [#18132](https://github.com/vllm-project/vllm/pull/18132), [#18838](https://github.com/vllm-project/vllm/pull/18838), [#19100](https://github.com/vllm-project/vllm/pull/19100), [#20067](https://github.com/vllm-project/vllm/pull/20067), [#20927](https://github.com/vllm-project/vllm/pull/20927), [#20930](https://github.com/vllm-project/vllm/pull/20930), [#21058](https://github.com/vllm-project/vllm/pull/21058), [#21128](https://github.com/vllm-project/vllm/pull/21128), ... (49 total) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 2
-- Extra PRs preserved from existing docs: 53
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 54
+- Extra PRs preserved from existing docs: 1
 - Total PRs in this document: 55
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

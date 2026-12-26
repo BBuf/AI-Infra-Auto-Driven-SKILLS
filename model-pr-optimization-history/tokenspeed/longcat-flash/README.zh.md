@@ -4,16 +4,16 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `python/tokenspeed/runtime/models/longcat_flash.py` | [#1](https://github.com/lightseekorg/tokenspeed/pull/1), [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582), [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952), [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973) |
-| `test/runtime/models/test_longcat_flash.py` | [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582), [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952), [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973) |
+| `python/tokenspeed/runtime/models/longcat_flash.py` | [#1](https://github.com/lightseekorg/tokenspeed/pull/1), [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582), [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952), [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973), [#4694](https://github.com/lightseekorg/tokenspeed/pull/4694) |
+| `test/runtime/models/test_longcat_flash.py` | [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582), [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952), [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973), [#4694](https://github.com/lightseekorg/tokenspeed/pull/4694) |
 | `tokenspeed-kernel/test/ops/test_longcat_lsa_topk.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c)（2026-12-12）
-- git 追溯 PR 数: 4
+- Git 时间线核对至 [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc)（2026-12-26）
+- git 追溯 PR 数: 5
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 4
+- 当前文档总 PR 数: 5
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -25,6 +25,7 @@
 | 2026-09-19 | [#1582](https://github.com/lightseekorg/tokenspeed/pull/1582) | merged | fix(longcat): select precomputed SwiGLU expert routing | `test/runtime/models/test_longcat_flash.py`, `python/tokenspeed/runtime/models/longcat_flash.py` |
 | 2026-10-04 | [#1952](https://github.com/lightseekorg/tokenspeed/pull/1952) | merged | fix(longcat): keep the attention branches in the dense row layout under attention DP | `test/runtime/models/test_longcat_flash.py`, `python/tokenspeed/runtime/models/longcat_flash.py` |
 | 2026-10-04 | [#1973](https://github.com/lightseekorg/tokenspeed/pull/1973) | merged | fix(longcat): count the identity zero-expert residual once under MoE TP/EP | `test/runtime/models/test_longcat_flash.py`, `python/tokenspeed/runtime/models/longcat_flash.py` |
+| 2026-12-15 | [#4694](https://github.com/lightseekorg/tokenspeed/pull/4694) | merged | refactor(longcat): run the LongCat backbone on the base loop | `python/tokenspeed/runtime/models/longcat_flash.py`, `test/runtime/models/test_longcat_flash.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -161,6 +162,35 @@ diff -- python/tokenspeed/runtime/models/longcat_flash.py
   - tests: `test/runtime/models/test_longcat_flash.py` modified +76/-13
   - runtime: `python/tokenspeed/runtime/models/longcat_flash.py` modified +34/-5
 - 验证与风险: diff 自带测试面 `test/runtime/models/test_longcat_flash.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #4694 - refactor(longcat): run the LongCat backbone on the base loop
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4694
+- 状态/时间: merged / 2026-12-15
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/longcat_flash.py`, `test/runtime/models/test_longcat_flash.py`；关联提交 `6674471e61a4`
+- 自动提取（不是人工审计）: GitHub files API，4 个文件，+132/-118，可读补丁 356 行。
+
+- `python/tokenspeed/runtime/models/longcat_flash.py` modified +29/-91 (120 lines); hunks: -66,19 +66,14; -98,7 +93,12; symbols: _init_comm, forward, _RuntimeLongcatModel, __init__
+- `test/runtime/models/test_longcat_flash.py` modified +98/-7 (105 lines); hunks: -555,11 +555,8 @@ def moe(hidden, num_global_tokens, max_num_tokens_per_gpu):; -576,19 +573,113 @@ def _run(self, *, mapping, local_tokens: int):; symbols: moe, _run, _inputs
+
+```diff
+diff -- python/tokenspeed/runtime/models/longcat_flash.py
+@@ -66,19 +66,14 @@
+-from tokenspeed.runtime.layers.vocab_parallel_embedding import (
+-    VocabParallelEmbedding as _VocabParallelEmbedding,
+-)
++from tokenspeed.runtime.models.base import BaseTransformerModel as _BaseTransformerModel
+-from tokenspeed.runtime.models.base.transformer_model import (
+-    notify_target_capture as _notify_target_capture,
+diff -- test/runtime/models/test_longcat_flash.py
+@@ -555,11 +555,8 @@ def moe(hidden, num_global_tokens, max_num_tokens_per_gpu):
+-    def _run(self, *, mapping, local_tokens: int):
+-        from tokenspeed.runtime.distributed import comm_manager as comm_module
+-        rows_seen: dict = {}
+-        layer = self._layer(mapping, rows_seen)
++    def _inputs(self, mapping, layer, local_tokens: int):
++        """The forward context, and the layer input in the previous layer's layout."""
+```
 
 ## 补漏结论
 

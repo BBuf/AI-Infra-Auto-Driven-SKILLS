@@ -5,17 +5,17 @@
 | File | Git-traced PRs |
 | --- | --- |
 | `tests/tool_parsers/test_longcat_tool_parser.py` | no retained PR matched this path |
-| `vllm/model_executor/models/longcat_flash.py` | no retained PR matched this path |
-| `vllm/model_executor/models/longcat_flash_mtp.py` | no retained PR matched this path |
-| `vllm/model_executor/models/longcat_flash_ngram.py` | no retained PR matched this path |
-| `vllm/tool_parsers/longcat_tool_parser.py` | no retained PR matched this path |
+| `vllm/model_executor/models/longcat_flash.py` | [#23991](https://github.com/vllm-project/vllm/pull/23991), [#28891](https://github.com/vllm-project/vllm/pull/28891), [#41448](https://github.com/vllm-project/vllm/pull/41448), [#47857](https://github.com/vllm-project/vllm/pull/47857), [#60080](https://github.com/vllm-project/vllm/pull/60080) |
+| `vllm/model_executor/models/longcat_flash_mtp.py` | [#23991](https://github.com/vllm-project/vllm/pull/23991), [#47857](https://github.com/vllm-project/vllm/pull/47857), [#60080](https://github.com/vllm-project/vllm/pull/60080) |
+| `vllm/model_executor/models/longcat_flash_ngram.py` | [#47857](https://github.com/vllm-project/vllm/pull/47857), [#66763](https://github.com/vllm-project/vllm/pull/66763) |
+| `vllm/tool_parsers/longcat_tool_parser.py` | [#60747](https://github.com/vllm-project/vllm/pull/60747) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 0
-- Extra PRs preserved from existing docs: 6
-- Total PRs in this document: 6
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 7
+- Extra PRs preserved from existing docs: 0
+- Total PRs in this document: 7
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -29,6 +29,7 @@
 | 2026-07-10 | [#47857](https://github.com/vllm-project/vllm/pull/47857) | merged | [Model] Add LongCat-Flash-Lite (n-gram embedding) | `vllm/model_executor/models/longcat_flash_ngram.py`, `vllm/model_executor/models/longcat_flash_mtp.py`, `vllm/model_executor/models/longcat_flash.py` |
 | 2026-10-06 | [#60080](https://github.com/vllm-project/vllm/pull/60080) | merged | [Model] LongCat-Flash: scale MLA norms while loading and drop the post-load sweep | `vllm/model_executor/models/longcat_flash.py`, `vllm/model_executor/models/longcat_flash_mtp.py` |
 | 2026-10-09 | [#60747](https://github.com/vllm-project/vllm/pull/60747) | merged | [Bugfix][Tool Parser] Use LongCat tags in the LongCat structural tag | `vllm/tool_parsers/longcat_tool_parser.py` |
+| 2026-12-15 | [#66763](https://github.com/vllm-project/vllm/pull/66763) | merged | [Bugfix][Model] Fix pipeline-parallel loading and generation for LongCat-Flash-Lite | `vllm/model_executor/models/longcat_flash_ngram.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -218,6 +219,26 @@ diff -- vllm/tool_parsers/longcat_tool_parser.py
 - Extracted files (not manually reviewed):
   - runtime: `vllm/tool_parsers/longcat_tool_parser.py` modified +2/-0
 - Risk and verification: Runtime changes concentrate in `vllm/tool_parsers/longcat_tool_parser.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #66763 - [Bugfix][Model] Fix pipeline-parallel loading and generation for LongCat-Flash-Lite
+
+- Link: https://github.com/vllm-project/vllm/pull/66763
+- Status/date: merged / 2026-12-15
+- Trace source: `git log --name-only -- <model-files>` found it through `vllm/model_executor/models/longcat_flash_ngram.py`; associated commits `471de1666dcf`
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +73/-9, 136 patch lines available.
+
+- `vllm/model_executor/models/longcat_flash_ngram.py` modified +15/-8 (23 lines); hunks: -25,6 +25,7; -177,6 +178,13 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str...; symbols: __init__, load_weights, get_model_state_cls
+
+```diff
+diff -- vllm/model_executor/models/longcat_flash_ngram.py
+@@ -25,6 +25,7 @@
++from vllm.utils.torch_utils import async_tensor_h2d
+@@ -177,6 +178,13 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "") -> None:
++        if not get_pp_group().is_first_rank:
++            return super().load_weights(
++                (name, weight)
++                for name, weight in weights
+```
 
 ## Gap-Closure Notes
 

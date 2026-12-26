@@ -4,16 +4,17 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
+| `python/tokenspeed/runtime/configs/deepseek_v3_config.py` | 未匹配到收录的 PR |
 | `python/tokenspeed/runtime/models/deepseek_nextn.py` | [#544](https://github.com/lightseekorg/tokenspeed/pull/544) |
-| `python/tokenspeed/runtime/models/deepseek_v3.py` | [#544](https://github.com/lightseekorg/tokenspeed/pull/544), [#602](https://github.com/lightseekorg/tokenspeed/pull/602), [#840](https://github.com/lightseekorg/tokenspeed/pull/840), [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997), [#3226](https://github.com/lightseekorg/tokenspeed/pull/3226) |
+| `python/tokenspeed/runtime/models/deepseek_v3.py` | [#544](https://github.com/lightseekorg/tokenspeed/pull/544), [#602](https://github.com/lightseekorg/tokenspeed/pull/602), [#840](https://github.com/lightseekorg/tokenspeed/pull/840), [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997), [#3226](https://github.com/lightseekorg/tokenspeed/pull/3226), [#4577](https://github.com/lightseekorg/tokenspeed/pull/4577) |
 | `test/runtime/models/test_deepseek_v3_loader.py` | [#602](https://github.com/lightseekorg/tokenspeed/pull/602) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c)（2026-12-12）
-- git 追溯 PR 数: 5
+- Git 时间线核对至 [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc)（2026-12-26）
+- git 追溯 PR 数: 6
 - 原文档显式引用补充 PR 数: 1
-- 当前文档总 PR 数: 6
+- 当前文档总 PR 数: 7
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -27,6 +28,7 @@
 | 2026-07-29 | [#840](https://github.com/lightseekorg/tokenspeed/pull/840) | merged | refactor: backend seq_lens ownership and fix dsv3 | `python/tokenspeed/runtime/models/deepseek_v3.py` |
 | 2026-11-04 | [#2997](https://github.com/lightseekorg/tokenspeed/pull/2997) | merged | refactor(moe): share one MoE block forward across DSV3, GLM-5.3-Flash and MiniMax-M3 | `python/tokenspeed/runtime/models/deepseek_v3.py` |
 | 2026-11-09 | [#3226](https://github.com/lightseekorg/tokenspeed/pull/3226) | merged | refactor(models): build the DeepSeek-V3 decoder layer on BaseDecoderLayer | `python/tokenspeed/runtime/models/deepseek_v3.py` |
+| 2026-12-12 | [#4577](https://github.com/lightseekorg/tokenspeed/pull/4577) | merged | refactor(models): build the DeepSeek-V3 backbone on BaseTransformerModel | `python/tokenspeed/runtime/models/deepseek_v3.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -218,6 +220,26 @@ diff -- python/tokenspeed/runtime/models/deepseek_v3.py
 - 提取文件（未人工审阅）:
   - runtime: `python/tokenspeed/runtime/models/deepseek_v3.py` modified +80/-113
 - 验证与风险: runtime 路径改动集中在 `python/tokenspeed/runtime/models/deepseek_v3.py`；风险点是权重加载、并行切分、attention/MoE 后端和 parser 输出，需要至少做一次真实 checkpoint 或等价 mock smoke。
+
+### PR #4577 - refactor(models): build the DeepSeek-V3 backbone on BaseTransformerModel
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4577
+- 状态/时间: merged / 2026-12-12
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/models/deepseek_v3.py`；关联提交 `bac54247ffb0`
+- 自动提取（不是人工审计）: GitHub files API，6 个文件，+130/-155，可读补丁 404 行。
+
+- `python/tokenspeed/runtime/models/deepseek_v3.py` modified +31/-95 (126 lines); hunks: -48,6 +48,7; -126,17 +127,17; symbols: defers_moe_combine, DeepseekV3Model, __init__, forward
+
+```diff
+diff -- python/tokenspeed/runtime/models/deepseek_v3.py
+@@ -48,6 +48,7 @@
++from typing_extensions import override
+@@ -126,17 +127,17 @@
+-from tokenspeed.runtime.models.base import BaseCausalLM
++from tokenspeed.runtime.models.base import BaseCausalLM, BaseTransformerModel
+-from tokenspeed.runtime.models.base.transformer_model import notify_target_capture
++    make_layers,
+```
 
 ## 补漏结论
 

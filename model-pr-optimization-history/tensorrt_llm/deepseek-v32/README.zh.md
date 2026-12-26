@@ -17,6 +17,9 @@
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/weights.py` | 未匹配到收录的 PR |
 | `tensorrt_llm/_torch/modeling_v2/models/deepseek_v3/routing.py` | 未匹配到收录的 PR |
 | `tensorrt_llm/_torch/models/modeling_deepseekv3.py` | [#8405](https://github.com/NVIDIA/TensorRT-LLM/pull/8405), [#11507](https://github.com/NVIDIA/TensorRT-LLM/pull/11507), [#11989](https://github.com/NVIDIA/TensorRT-LLM/pull/11989), [#14848](https://github.com/NVIDIA/TensorRT-LLM/pull/14848) |
+| `tensorrt_llm/serve/parsers/tool/deepseekv31_parser.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/serve/parsers/tool/deepseekv32_parser.py` | 未匹配到收录的 PR |
+| `tensorrt_llm/serve/parsers/tool/deepseekv3_parser.py` | 未匹配到收录的 PR |
 | `tensorrt_llm/serve/tool_parser/deepseekv31_parser.py` | 未匹配到收录的 PR |
 | `tensorrt_llm/serve/tool_parser/deepseekv32_parser.py` | [#10126](https://github.com/NVIDIA/TensorRT-LLM/pull/10126), [#11935](https://github.com/NVIDIA/TensorRT-LLM/pull/11935) |
 | `tensorrt_llm/serve/tool_parser/deepseekv3_parser.py` | 未匹配到收录的 PR |
@@ -28,7 +31,6 @@
 | `tests/integration/defs/accuracy/modeling_v2/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_accuracy.py` | 未匹配到收录的 PR |
 | `tests/integration/defs/disaggregated/test_configs/disagg_config_cache_aware_balance_deepseek_v3.yaml` | 未匹配到收录的 PR |
 | `tests/integration/defs/disaggregated/test_configs/disagg_config_cache_reuse_deepseek_v3.yaml` | 未匹配到收录的 PR |
-| `tests/integration/defs/disaggregated/test_configs/disagg_config_conditional_deepseek_v3.yaml` | 未匹配到收录的 PR |
 | `tests/integration/defs/disaggregated/test_configs/disagg_config_conditional_deepseek_v3_v2.yaml` | 未匹配到收录的 PR |
 | `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp1_gentp1_deepseek_v3_lite.yaml` | 未匹配到收录的 PR |
 | `tests/integration/defs/disaggregated/test_configs/disagg_config_ctxtp1_gentp1_deepseek_v3_lite_one_mtp.yaml` | 未匹配到收录的 PR |
@@ -55,6 +57,7 @@
 | `tests/unittest/_torch/modeling/test_modeling_deepseekv3.py` | 未匹配到收录的 PR |
 | `tests/unittest/_torch/modeling/test_modeling_deepseekv32.py` | [#19332](https://github.com/NVIDIA/TensorRT-LLM/pull/19332) |
 | `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/ops/moe/test_modeling_v2_fused_moe.py` | 未匹配到收录的 PR |
+| `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_alltoall.py` | 未匹配到收录的 PR |
 | `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_default_shards.py` | 未匹配到收录的 PR |
 | `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb.py` | 未匹配到收录的 PR |
 | `tests/unittest/_torch/modeling_v2/models/deepseek_v3/r1_0528_nvfp4__sm_10x__default/test_modeling_v2_deepseek_eplb_shards.py` | 未匹配到收录的 PR |
@@ -65,7 +68,7 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5ca4b6f85795](https://github.com/NVIDIA/TensorRT-LLM/commit/5ca4b6f8579528218bab3286deb1a70df9c33de8)（2026-12-12）
+- Git 时间线核对至 [84054dc4b464](https://github.com/NVIDIA/TensorRT-LLM/commit/84054dc4b4645ac7d09c4ea57cfccab2ccbe209f)（2026-12-26）
 - git 追溯 PR 数: 12
 - 原文档显式引用补充 PR 数: 0
 - 当前文档总 PR 数: 12

@@ -10,7 +10,7 @@
 | `python/tokenspeed/runtime/configs/inkling_config.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827), [#1110](https://github.com/lightseekorg/tokenspeed/pull/1110), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
 | `python/tokenspeed/runtime/execution/drafter/inkling2.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
 | `python/tokenspeed/runtime/grammar/inkling2_json.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
-| `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py` | [#2638](https://github.com/lightseekorg/tokenspeed/pull/2638), [#3127](https://github.com/lightseekorg/tokenspeed/pull/3127), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
+| `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py` | [#2638](https://github.com/lightseekorg/tokenspeed/pull/2638), [#3127](https://github.com/lightseekorg/tokenspeed/pull/3127), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#4668](https://github.com/lightseekorg/tokenspeed/pull/4668) |
 | `python/tokenspeed/runtime/layers/attention/kv_cache/hybrid_inkling.py` | [#3127](https://github.com/lightseekorg/tokenspeed/pull/3127), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
 | `python/tokenspeed/runtime/layers/attention/kv_cache/recipes/inkling.py` | [#996](https://github.com/lightseekorg/tokenspeed/pull/996), [#1040](https://github.com/lightseekorg/tokenspeed/pull/1040), [#1110](https://github.com/lightseekorg/tokenspeed/pull/1110), [#3127](https://github.com/lightseekorg/tokenspeed/pull/3127), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
 | `python/tokenspeed/runtime/layers/moe/inkling2.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
@@ -46,11 +46,11 @@
 | `test/runtime/test_inkling2_monokernel_seam.py` | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
 | `test/runtime/test_inkling2_quantization.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
 | `test/runtime/test_inkling_activation_parity.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827), [#996](https://github.com/lightseekorg/tokenspeed/pull/996), [#1040](https://github.com/lightseekorg/tokenspeed/pull/1040), [#1110](https://github.com/lightseekorg/tokenspeed/pull/1110), [#3127](https://github.com/lightseekorg/tokenspeed/pull/3127) |
-| `test/runtime/test_inkling_cache_capacity.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3398](https://github.com/lightseekorg/tokenspeed/pull/3398), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) |
+| `test/runtime/test_inkling_cache_capacity.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#3398](https://github.com/lightseekorg/tokenspeed/pull/3398), [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682), [#4668](https://github.com/lightseekorg/tokenspeed/pull/4668) |
 | `test/runtime/test_inkling_cache_plan.py` | [#3127](https://github.com/lightseekorg/tokenspeed/pull/3127), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
 | `test/runtime/test_inkling_json_grammar.py` | [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
 | `test/runtime/test_inkling_load_weights.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827), [#1110](https://github.com/lightseekorg/tokenspeed/pull/1110) |
-| `test/runtime/test_inkling_mtp_conv_state.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#996](https://github.com/lightseekorg/tokenspeed/pull/996), [#1040](https://github.com/lightseekorg/tokenspeed/pull/1040), [#2638](https://github.com/lightseekorg/tokenspeed/pull/2638), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371) |
+| `test/runtime/test_inkling_mtp_conv_state.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#996](https://github.com/lightseekorg/tokenspeed/pull/996), [#1040](https://github.com/lightseekorg/tokenspeed/pull/1040), [#2638](https://github.com/lightseekorg/tokenspeed/pull/2638), [#3371](https://github.com/lightseekorg/tokenspeed/pull/3371), [#4668](https://github.com/lightseekorg/tokenspeed/pull/4668) |
 | `test/runtime/test_inkling_mtp_load_weights.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827) |
 | `test/runtime/test_inkling_mtp_text_config.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689), [#827](https://github.com/lightseekorg/tokenspeed/pull/827), [#1110](https://github.com/lightseekorg/tokenspeed/pull/1110) |
 | `test/runtime/test_inkling_real_checkpoint_load.py` | [#689](https://github.com/lightseekorg/tokenspeed/pull/689) |
@@ -86,10 +86,10 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [d7261b01b962](https://github.com/lightseekorg/tokenspeed/commit/d7261b01b9626ac04e12c3f8becded104a4cf68c)（2026-12-12）
-- git 追溯 PR 数: 18
+- Git 时间线核对至 [eb8571a7da6a](https://github.com/lightseekorg/tokenspeed/commit/eb8571a7da6a5612c7503c629325c41357b965cc)（2026-12-26）
+- git 追溯 PR 数: 19
 - 原文档显式引用补充 PR 数: 0
-- 当前文档总 PR 数: 18
+- 当前文档总 PR 数: 19
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -115,6 +115,7 @@
 | 2026-11-21 | [#3682](https://github.com/lightseekorg/tokenspeed/pull/3682) | merged | feat(model): day 0 support for Inkling 2 Mini | `test/runtime/models/test_inkling2_loop.py`, `python/tokenspeed/runtime/models/inkling2_monokernel.py`, `python/tokenspeed/runtime/models/inkling2.py` |
 | 2026-11-24 | [#3714](https://github.com/lightseekorg/tokenspeed/pull/3714) | merged | fix(inkling2): guard Iris imports on Ascend | `python/tokenspeed/runtime/models/inkling2_monokernel.py` |
 | 2026-12-11 | [#4552](https://github.com/lightseekorg/tokenspeed/pull/4552) | merged | ci(amd): disable the post-submit Inkling AIME25 eval on MI350 | `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` |
+| 2026-12-14 | [#4668](https://github.com/lightseekorg/tokenspeed/pull/4668) | merged | refactor(inkling): drop the attention wrapper's __getattr__ forwarding | `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py`, `test/runtime/test_inkling_mtp_conv_state.py`, `test/runtime/test_inkling_cache_capacity.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -755,6 +756,38 @@ diff -- test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml
 - 提取文件（未人工审阅）:
   - tests: `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml` modified +1/-1
 - 验证与风险: 选中的变更文件包含测试 `test/ci/eval/inkling-mxfp4-mtp-evalscope-aime25.yaml`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #4668 - refactor(inkling): drop the attention wrapper's __getattr__ forwarding
+
+- 链接: https://github.com/lightseekorg/tokenspeed/pull/4668
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py`, `test/runtime/test_inkling_cache_capacity.py`, `test/runtime/test_inkling_mtp_conv_state.py`；关联提交 `d49ddef4e1c6`
+- 自动提取（不是人工审计）: GitHub files API，4 个文件，+66/-22，可读补丁 151 行。
+
+- `python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py` modified +7/-16 (23 lines); hunks: -50,7 +50,7; -301,7 +301,8 @@ class InklingAttnBackend(AttentionBackend):; symbols: InklingAttnBackend, only, __init__, _inner_max_context_len
+- `test/runtime/test_inkling_mtp_conv_state.py` modified +54/-0 (54 lines); hunks: -43,6 +43,60 @@ class HistoryBackend:; symbols: HistoryBackend, test_only_a_target_verify_defers_the_live_publish, test_remote_restore_pending_is_consumed_once_and_cleared_on_reuse
+- `test/runtime/test_inkling_cache_capacity.py` modified +3/-3 (6 lines); hunks: -217,7 +217,7 @@ def test_native_draft_workspace_matches_target_ring(tmp_path...; -228,7 +228,7 @@ def test_native_draft_workspace_matches_target_ring(tmp_path...; symbols: test_native_draft_workspace_matches_target_ring, test_model_free_drafting_plans_the_target_verify_ring
+
+```diff
+diff -- python/tokenspeed/runtime/layers/attention/backends/specific/inkling.py
+@@ -50,7 +50,7 @@
+-from typing import TYPE_CHECKING, Any, TypedDict
++from typing import TYPE_CHECKING, TypedDict
+@@ -301,7 +301,8 @@ class InklingAttnBackend(AttentionBackend):
+-    are unaware anything beyond dense attention exists.
++    are unaware anything beyond dense attention exists. Nothing else is
++    forwarded: members not defined here keep the ``AttentionBackend`` defaults.
+diff -- test/runtime/test_inkling_mtp_conv_state.py
+@@ -43,6 +43,60 @@ class HistoryBackend:
++    def test_only_a_target_verify_defers_the_live_publish(self):
++        """A target verify publishes its window after acceptance; a draft
++        depth's decode publishes it live. The side is the wrapped router's."""
++        from tokenspeed.runtime.execution.context import ForwardContext
++        from tokenspeed.runtime.execution.forward_batch_info import ForwardMode
++        from tokenspeed.runtime.execution.output_layout import ForwardOutputLayout
+diff -- test/runtime/test_inkling_cache_capacity.py
+@@ -217,7 +217,7 @@ def test_native_draft_workspace_matches_target_ring(tmp_path: Path) -> None:
+```
 
 ## 补漏结论
 

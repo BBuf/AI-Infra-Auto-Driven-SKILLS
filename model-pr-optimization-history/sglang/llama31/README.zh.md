@@ -5,7 +5,7 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `docs/cookbook/autoregressive/Meta/Llama3.1.mdx` | 未匹配到收录的 PR |
-| `docs/src/snippets/autoregressive/llama31-deployment.jsx` | 未匹配到收录的 PR |
+| `docs/src/snippets/configs/meta-llama/llama31.jsx` | 未匹配到收录的 PR |
 | `examples/chat_template/tool_chat_template_llama3.1_json.jinja` | [#13935](https://github.com/sgl-project/sglang/pull/13935) |
 | `test/manual/quant/kv_cache_scales_llama3_1_8b.json` | 未匹配到收录的 PR |
 | `test/registered/cpu/test_llama31_8b.py` | 未匹配到收录的 PR |
@@ -13,7 +13,7 @@
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
 - git 追溯 PR 数: 1
 - 原文档显式引用补充 PR 数: 12
 - 当前文档总 PR 数: 13

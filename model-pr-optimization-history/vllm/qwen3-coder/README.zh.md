@@ -4,19 +4,19 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `examples/tool_chat_template_qwen3coder.jinja` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `recipes/models/Qwen/Qwen3-Coder-480B-A35B-Instruct.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
-| `rust/src/parser/benches/qwen3_coder.rs` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#71578](https://github.com/vllm-project/vllm/pull/71578), [#72172](https://github.com/vllm-project/vllm/pull/72172), [#72173](https://github.com/vllm-project/vllm/pull/72173) |
-| `rust/src/parser/src/tool/qwen_coder.rs` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66528](https://github.com/vllm-project/vllm/pull/66528), [#71578](https://github.com/vllm-project/vllm/pull/71578), [#71659](https://github.com/vllm-project/vllm/pull/71659), [#71798](https://github.com/vllm-project/vllm/pull/71798), [#72173](https://github.com/vllm-project/vllm/pull/72173) |
-| `tests/tool_parsers/test_qwen3coder_tool_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/model_executor/models/qwen3_moe.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `examples/tool_chat_template_qwen3coder.jinja` | [#23099](https://github.com/vllm-project/vllm/pull/23099) |
+| `recipes/models/Qwen/Qwen3-Coder-480B-A35B-Instruct.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302), [#67071](https://github.com/vllm-project/vllm/pull/67071) |
+| `rust/src/parser/benches/qwen3_coder.rs` | [#46583](https://github.com/vllm-project/vllm/pull/46583), [#48472](https://github.com/vllm-project/vllm/pull/48472), [#62874](https://github.com/vllm-project/vllm/pull/62874), [#71578](https://github.com/vllm-project/vllm/pull/71578), [#72172](https://github.com/vllm-project/vllm/pull/72172), [#72173](https://github.com/vllm-project/vllm/pull/72173) |
+| `rust/src/parser/src/tool/qwen_coder.rs` | [#46512](https://github.com/vllm-project/vllm/pull/46512), [#46583](https://github.com/vllm-project/vllm/pull/46583), [#46584](https://github.com/vllm-project/vllm/pull/46584), [#47741](https://github.com/vllm-project/vllm/pull/47741), [#48472](https://github.com/vllm-project/vllm/pull/48472), [#49161](https://github.com/vllm-project/vllm/pull/49161), [#55417](https://github.com/vllm-project/vllm/pull/55417), [#57933](https://github.com/vllm-project/vllm/pull/57933), [#59408](https://github.com/vllm-project/vllm/pull/59408), [#62874](https://github.com/vllm-project/vllm/pull/62874), [#65375](https://github.com/vllm-project/vllm/pull/65375), [#66528](https://github.com/vllm-project/vllm/pull/66528), ... (18 total) |
+| `tests/tool_parsers/test_qwen3coder_tool_parser.py` | [#30693](https://github.com/vllm-project/vllm/pull/30693), [#32240](https://github.com/vllm-project/vllm/pull/32240), [#37831](https://github.com/vllm-project/vllm/pull/37831), [#38172](https://github.com/vllm-project/vllm/pull/38172), [#38189](https://github.com/vllm-project/vllm/pull/38189), [#38751](https://github.com/vllm-project/vllm/pull/38751), [#38848](https://github.com/vllm-project/vllm/pull/38848), [#38973](https://github.com/vllm-project/vllm/pull/38973), [#40894](https://github.com/vllm-project/vllm/pull/40894), [#43243](https://github.com/vllm-project/vllm/pull/43243), [#45003](https://github.com/vllm-project/vllm/pull/45003), [#45413](https://github.com/vllm-project/vllm/pull/45413), ... (20 total) |
+| `vllm/model_executor/models/qwen3_moe.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 8
-- 原文档显式引用补充 PR 数: 33
-- 当前文档总 PR 数: 41
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 42
+- 原文档显式引用补充 PR 数: 1
+- 当前文档总 PR 数: 43
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -65,6 +65,8 @@
 | 2026-12-04 | [#71659](https://github.com/vllm-project/vllm/pull/71659) | merged | [Model] Add Qwen4 MoE | `rust/src/parser/src/tool/qwen_coder.rs`, `vllm/models/qwen4_exp/nvidia/ops/qsa_nvfp4.py`, `vllm/models/qwen4_exp/nvidia/qsa.py` |
 | 2026-12-07 | [#72173](https://github.com/vllm-project/vllm/pull/72173) | merged | [Rust Frontend] Select parsers through a `ModelRegistry` | `rust/src/parser/src/tool/qwen_coder.rs`, `rust/src/parser/benches/qwen3_coder.rs`, `rust/src/chat/src/parser/reasoning/mod.rs` |
 | 2026-12-07 | [#72172](https://github.com/vllm-project/vllm/pull/72172) | merged | [Rust Frontend] Drop the smg parser comparison from the `vllm-parser` benches | `rust/src/parser/benches/qwen3_coder.rs` |
+| 2026-12-18 | [#74873](https://github.com/vllm-project/vllm/pull/74873) | merged | [Rust Frontend] Carry `DecodedText` through the tool and unified parsers | `rust/src/parser/src/tool/qwen_coder.rs`, `rust/src/tokenizer/src/incremental/attribution.rs`, `rust/src/tokenizer/src/incremental/attribution/tests.rs` |
+| 2026-12-23 | [#76245](https://github.com/vllm-project/vllm/pull/76245) | merged | [Rust Frontend] Label Responses messages with `phase` and round-trip it | `rust/src/parser/src/tool/qwen_coder.rs`, `rust/src/parser/src/reasoning/tests.rs` |
 
 ## 逐 PR diff 审计卡
 
@@ -1227,6 +1229,61 @@ Rust 前端通过共享 ModelRegistry 解析模型所需的 parser，减少各�
 Rust 解析器微基准去掉外部 SMG 对照，保留本地 parser/tokenizer 测试工具。变化影响基准表的对比对象，所列模型的线上协议不能据此推断。做时间对照时应固定相同版本的测试工具。
 
 `use utils::{feed_parser, test_tokenizer};` · [改动源码: `rust/src/parser/benches/deepseek_v3.rs`](https://github.com/vllm-project/vllm/blob/ce248ab7797df100d6208b0f72c4b8649c63b63b/rust/src/parser/benches/deepseek_v3.rs) · [完整补丁 1,116 行，12 个文件，+9/−665](https://github.com/vllm-project/vllm/pull/72172/files)
+
+### PR #74873 - [Rust Frontend] Carry `DecodedText` through the tool and unified parsers
+
+- 链接: https://github.com/vllm-project/vllm/pull/74873
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `rust/src/parser/src/tool/qwen_coder.rs`；关联提交 `6fb37ae06061`
+- 自动提取（不是人工审计）: GitHub files API，59 个文件，+652/-418，可读补丁 3194 行。
+
+- `rust/src/parser/src/tool/qwen_coder.rs` modified +6/-6 (12 lines); hunks: -191,7 +191,7 @@ impl Qwen3CoderToolParser {; -217,10 +217,10 @@ impl Qwen3CoderToolParser {
+- `rust/src/tokenizer/src/incremental/attribution.rs` modified +71/-9 (80 lines); hunks: -21,6 +21,16 @@ impl TokenAnchor {; -68,7 +78,10 @@ impl DecodedText {
+- `rust/src/tokenizer/src/incremental/attribution/tests.rs` modified +37/-1 (38 lines); hunks: -286,6 +286,42 @@ fn decoded_text_drain_prefix_preserves_order_across_anchor_...; -312,7 +348,7 @@ fn decoded_text_drain_prefix_then_append_reconstructs_origin...
+- `rust/src/parser/src/reasoning/delimited.rs` modified +2/-2 (4 lines); hunks: -283,7 +283,7 @@ impl DelimitedReasoningParser {; -322,7 +322,7 @@ impl DelimitedReasoningParser {
+- `rust/src/parser/src/reasoning/minimax_m3.rs` modified +2/-2 (4 lines); hunks: -56,7 +56,7 @@ impl MiniMaxM3ReasoningParser {; -104,7 +104,7 @@ impl ReasoningParser for MiniMaxM3ReasoningParser {
+- `rust/src/parser/src/reasoning/mod.rs` modified +2/-2 (4 lines); hunks: -95,7 +95,7 @@ impl ReasoningDelta {; -109,7 +109,7 @@ impl ReasoningDelta {
+- `rust/src/tokenizer/src/incremental/tests.rs` modified +1/-1 (2 lines); hunks: -169,7 +169,7 @@ fn flush_without_push_token_does_not_leak_prompt() {
+
+```diff
+diff -- rust/src/parser/src/tool/qwen_coder.rs
+@@ -191,7 +191,7 @@ impl Qwen3CoderToolParser {
+-                output.push_text(&self.buffer.text[..consumed_len]);
++                output.push_text_prefix(&self.buffer, consumed_len);
+@@ -217,10 +217,10 @@ impl Qwen3CoderToolParser {
+-    fn reset(&mut self) -> String {
++    fn reset(&mut self) -> DecodedText {
+-        std::mem::take(&mut self.buffer).text
+diff -- rust/src/tokenizer/src/incremental/attribution.rs
+@@ -21,6 +21,16 @@ impl TokenAnchor {
++    /// Whether the token belongs to the prefix `[0, len)`: a visible token
++    /// whose first byte lies inside it, or a zero-width token at or before
++    /// `len`.
++    fn is_before(self, len: u32) -> bool {
++        match self {
++            Self::Visible { byte_offset } => byte_offset < len,
+diff -- rust/src/tokenizer/src/incremental/attribution/tests.rs
+@@ -286,6 +286,42 @@ fn decoded_text_drain_prefix_preserves_order_across_anchor_kinds() {
+```
+
+### PR #76245 - [Rust Frontend] Label Responses messages with `phase` and round-trip it
+
+- 链接: https://github.com/vllm-project/vllm/pull/76245
+- 状态/时间: merged / 2026-12-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `rust/src/parser/src/tool/qwen_coder.rs`；关联提交 `dcb577143245`
+- 自动提取（不是人工审计）: GitHub files API，66 个文件，+1158/-291，可读补丁 3582 行。
+
+- `rust/src/parser/src/tool/qwen_coder.rs` modified +1/-0 (1 lines); hunks: -523,6 +523,7 @@ mod tests {
+- `rust/src/parser/src/reasoning/tests.rs` modified +1/-0 (1 lines); hunks: -766,6 +766,7 @@ fn grammar_excludes_opener_tokens_from_reasoning() {
+
+```diff
+diff -- rust/src/parser/src/tool/qwen_coder.rs
+@@ -523,6 +523,7 @@ mod tests {
++            commentary: None,
+diff -- rust/src/parser/src/reasoning/tests.rs
+@@ -766,6 +766,7 @@ fn grammar_excludes_opener_tokens_from_reasoning() {
++        commentary: None,
+```
 
 ## 补漏结论
 

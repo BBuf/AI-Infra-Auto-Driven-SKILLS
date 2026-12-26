@@ -4,78 +4,78 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `examples/pooling/embed/template/nemotron_embed_vl.jinja` | 未匹配到收录的 PR |
+| `examples/pooling/embed/template/nemotron_embed_vl.jinja` | [#35297](https://github.com/vllm-project/vllm/pull/35297) |
 | `examples/pooling/score/template/nemotron-rerank.jinja` | 未匹配到收录的 PR |
-| `examples/pooling/score/template/nemotron-vl-rerank.jinja` | 未匹配到收录的 PR |
+| `examples/pooling/score/template/nemotron-vl-rerank.jinja` | [#35735](https://github.com/vllm-project/vllm/pull/35735) |
 | `recipes/models/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16.yaml` | [#68901](https://github.com/vllm-project/vllm/pull/68901) |
 | `recipes/models/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16.yaml` | [#68901](https://github.com/vllm-project/vllm/pull/68901) |
 | `recipes/models/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16.yaml` | 未匹配到收录的 PR |
 | `recipes/models/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16.yaml` | 未匹配到收录的 PR |
 | `recipes/models/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16.yaml` | 未匹配到收录的 PR |
-| `recipes/models/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4.yaml` | 未匹配到收录的 PR |
+| `recipes/models/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4.yaml` | [#62451](https://github.com/vllm-project/vllm/pull/62451) |
 | `recipes/models/nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL-BF16.yaml` | 未匹配到收录的 PR |
 | `recipes/models/nvidia/NVIDIA-Nemotron-Nano-9B-v2.yaml` | 未匹配到收录的 PR |
 | `recipes/models/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-BF16.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-BF16_MI355.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-BF16.yaml` | [#36803](https://github.com/vllm-project/vllm/pull/36803) |
+| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-BF16_MI355.yaml` | [#61955](https://github.com/vllm-project/vllm/pull/61955) |
 | `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-FP8-ReplaySSM-align-MI355.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-FP8.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-FP8_MI355.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-FP8.yaml` | [#36803](https://github.com/vllm-project/vllm/pull/36803) |
+| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-FP8_MI355.yaml` | [#61955](https://github.com/vllm-project/vllm/pull/61955) |
 | `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-NVFP4-MI355.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-NVFP4-ReplaySSM-align.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-NVFP4-dgx-spark.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-NVFP4-per-token.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-NVFP4.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/Nemotron-3-Super-120B-A12B-NVFP4.yaml` | [#36803](https://github.com/vllm-project/vllm/pull/36803) |
 | `tests/evals/gsm8k/configs/humming/NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4-humming.yaml` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/models-h200-nemotron-3-super.txt` | 未匹配到收录的 PR |
 | `tests/evals/gsm8k/configs/models-mi355-nemotron-3-super.txt` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/moe-refactor/Nemotron-Nano-30B-Fp8-ModelOpt-fi-trtllm.yaml` | 未匹配到收录的 PR |
-| `tests/evals/gsm8k/configs/moe-refactor/Nemotron-Nano-30B-NvFp4-ModelOpt-fi-cutlass.yaml` | 未匹配到收录的 PR |
+| `tests/evals/gsm8k/configs/moe-refactor/Nemotron-Nano-30B-Fp8-ModelOpt-fi-trtllm.yaml` | [#34725](https://github.com/vllm-project/vllm/pull/34725) |
+| `tests/evals/gsm8k/configs/moe-refactor/Nemotron-Nano-30B-NvFp4-ModelOpt-fi-cutlass.yaml` | [#34725](https://github.com/vllm-project/vllm/pull/34725) |
 | `tests/evals/gsm8k/configs/moe-refactor/Nemotron-Nano-30B-NvFp4-ModelOpt-vllm-cutlass.yaml` | 未匹配到收录的 PR |
 | `tests/model_executor/test_nemotron_h_quantization.py` | [#72757](https://github.com/vllm-project/vllm/pull/72757) |
 | `tests/models/language/generation/test_nemotron_dllm.py` | [#58387](https://github.com/vllm-project/vllm/pull/58387), [#68376](https://github.com/vllm-project/vllm/pull/68376), [#69143](https://github.com/vllm-project/vllm/pull/69143) |
 | `tests/models/language/pooling_mteb_test/test_nemotron.py` | 未匹配到收录的 PR |
-| `tests/models/multimodal/generation/test_nemotron_parse.py` | 未匹配到收录的 PR |
-| `tests/models/multimodal/generation/test_nemotron_parse_35.py` | 未匹配到收录的 PR |
-| `tests/models/multimodal/generation/test_nemotron_parse_35_mtp.py` | 未匹配到收录的 PR |
-| `tests/models/multimodal/pooling/test_llama_nemotron_vl.py` | 未匹配到收录的 PR |
-| `tests/models/multimodal/processing/test_nemotron3_5_transcribe.py` | 未匹配到收录的 PR |
-| `tests/models/multimodal/processing/test_nemotron_parse.py` | 未匹配到收录的 PR |
-| `tests/models/multimodal/processing/test_nemotron_parse_35.py` | 未匹配到收录的 PR |
-| `tests/models/multimodal/processing/test_nemotron_vl.py` | [#73407](https://github.com/vllm-project/vllm/pull/73407) |
-| `tests/models/multimodal/test_nano_nemotron_vl.py` | [#65941](https://github.com/vllm-project/vllm/pull/65941), [#68776](https://github.com/vllm-project/vllm/pull/68776), [#68808](https://github.com/vllm-project/vllm/pull/68808), [#71870](https://github.com/vllm-project/vllm/pull/71870), [#72008](https://github.com/vllm-project/vllm/pull/72008) |
+| `tests/models/multimodal/generation/test_nemotron_parse.py` | [#30864](https://github.com/vllm-project/vllm/pull/30864), [#37407](https://github.com/vllm-project/vllm/pull/37407), [#42498](https://github.com/vllm-project/vllm/pull/42498), [#53020](https://github.com/vllm-project/vllm/pull/53020), [#59805](https://github.com/vllm-project/vllm/pull/59805), [#60272](https://github.com/vllm-project/vllm/pull/60272), [#61651](https://github.com/vllm-project/vllm/pull/61651) |
+| `tests/models/multimodal/generation/test_nemotron_parse_35.py` | [#61651](https://github.com/vllm-project/vllm/pull/61651) |
+| `tests/models/multimodal/generation/test_nemotron_parse_35_mtp.py` | [#61651](https://github.com/vllm-project/vllm/pull/61651) |
+| `tests/models/multimodal/pooling/test_llama_nemotron_vl.py` | [#35735](https://github.com/vllm-project/vllm/pull/35735), [#37613](https://github.com/vllm-project/vllm/pull/37613), [#57928](https://github.com/vllm-project/vllm/pull/57928), [#65875](https://github.com/vllm-project/vllm/pull/65875) |
+| `tests/models/multimodal/processing/test_nemotron3_5_transcribe.py` | [#64282](https://github.com/vllm-project/vllm/pull/64282), [#64944](https://github.com/vllm-project/vllm/pull/64944) |
+| `tests/models/multimodal/processing/test_nemotron_parse.py` | [#60500](https://github.com/vllm-project/vllm/pull/60500) |
+| `tests/models/multimodal/processing/test_nemotron_parse_35.py` | [#61651](https://github.com/vllm-project/vllm/pull/61651) |
+| `tests/models/multimodal/processing/test_nemotron_vl.py` | [#20349](https://github.com/vllm-project/vllm/pull/20349), [#22739](https://github.com/vllm-project/vllm/pull/22739), [#73407](https://github.com/vllm-project/vllm/pull/73407) |
+| `tests/models/multimodal/test_nano_nemotron_vl.py` | [#41205](https://github.com/vllm-project/vllm/pull/41205), [#42244](https://github.com/vllm-project/vllm/pull/42244), [#50221](https://github.com/vllm-project/vllm/pull/50221), [#56398](https://github.com/vllm-project/vllm/pull/56398), [#56401](https://github.com/vllm-project/vllm/pull/56401), [#57924](https://github.com/vllm-project/vllm/pull/57924), [#61401](https://github.com/vllm-project/vllm/pull/61401), [#63218](https://github.com/vllm-project/vllm/pull/63218), [#65941](https://github.com/vllm-project/vllm/pull/65941), [#68776](https://github.com/vllm-project/vllm/pull/68776), [#68808](https://github.com/vllm-project/vllm/pull/68808), [#71870](https://github.com/vllm-project/vllm/pull/71870), ... (13 total) |
 | `tests/models/test_nemotron_decision.py` | [#69723](https://github.com/vllm-project/vllm/pull/69723) |
-| `tests/parser/engine/test_nemotron_v3.py` | 未匹配到收录的 PR |
-| `tests/reasoning/test_nemotron_v3_reasoning_parser.py` | 未匹配到收录的 PR |
+| `tests/parser/engine/test_nemotron_v3.py` | [#45755](https://github.com/vllm-project/vllm/pull/45755) |
+| `tests/reasoning/test_nemotron_v3_reasoning_parser.py` | [#36393](https://github.com/vllm-project/vllm/pull/36393), [#36635](https://github.com/vllm-project/vllm/pull/36635), [#39091](https://github.com/vllm-project/vllm/pull/39091), [#45755](https://github.com/vllm-project/vllm/pull/45755) |
 | `tests/v1/worker/test_gpu_nemotron_dllm_sampler.py` | [#68376](https://github.com/vllm-project/vllm/pull/68376) |
-| `vllm/model_executor/models/nano_nemotron_vl.py` | [#65941](https://github.com/vllm-project/vllm/pull/65941), [#68776](https://github.com/vllm-project/vllm/pull/68776), [#68808](https://github.com/vllm-project/vllm/pull/68808), [#71870](https://github.com/vllm-project/vllm/pull/71870), [#72008](https://github.com/vllm-project/vllm/pull/72008), [#72757](https://github.com/vllm-project/vllm/pull/72757) |
-| `vllm/model_executor/models/nemotron.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/nemotron3_5_transcribe.py` | [#65520](https://github.com/vllm-project/vllm/pull/65520), [#72757](https://github.com/vllm-project/vllm/pull/72757) |
-| `vllm/model_executor/models/nemotron3_5_transcribe_audio.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/nano_nemotron_vl.py` | [#23644](https://github.com/vllm-project/vllm/pull/23644), [#25708](https://github.com/vllm-project/vllm/pull/25708), [#26186](https://github.com/vllm-project/vllm/pull/26186), [#26269](https://github.com/vllm-project/vllm/pull/26269), [#27107](https://github.com/vllm-project/vllm/pull/27107), [#30864](https://github.com/vllm-project/vllm/pull/30864), [#32121](https://github.com/vllm-project/vllm/pull/32121), [#32682](https://github.com/vllm-project/vllm/pull/32682), [#35100](https://github.com/vllm-project/vllm/pull/35100), [#35539](https://github.com/vllm-project/vllm/pull/35539), [#35657](https://github.com/vllm-project/vllm/pull/35657), [#36808](https://github.com/vllm-project/vllm/pull/36808), ... (34 total) |
+| `vllm/model_executor/models/nemotron.py` | [#6611](https://github.com/vllm-project/vllm/pull/6611), [#7611](https://github.com/vllm-project/vllm/pull/7611), [#46495](https://github.com/vllm-project/vllm/pull/46495) |
+| `vllm/model_executor/models/nemotron3_5_transcribe.py` | [#64282](https://github.com/vllm-project/vllm/pull/64282), [#65520](https://github.com/vllm-project/vllm/pull/65520), [#72757](https://github.com/vllm-project/vllm/pull/72757) |
+| `vllm/model_executor/models/nemotron3_5_transcribe_audio.py` | [#64282](https://github.com/vllm-project/vllm/pull/64282), [#64944](https://github.com/vllm-project/vllm/pull/64944) |
 | `vllm/model_executor/models/nemotron_decision.py` | [#69723](https://github.com/vllm-project/vllm/pull/69723) |
 | `vllm/model_executor/models/nemotron_dllm.py` | [#58387](https://github.com/vllm-project/vllm/pull/58387), [#68376](https://github.com/vllm-project/vllm/pull/68376), [#68694](https://github.com/vllm-project/vllm/pull/68694) |
-| `vllm/model_executor/models/nemotron_nas.py` | [#69726](https://github.com/vllm-project/vllm/pull/69726) |
+| `vllm/model_executor/models/nemotron_nas.py` | [#15008](https://github.com/vllm-project/vllm/pull/15008), [#18427](https://github.com/vllm-project/vllm/pull/18427), [#30795](https://github.com/vllm-project/vllm/pull/30795), [#69726](https://github.com/vllm-project/vllm/pull/69726) |
 | `vllm/model_executor/models/nemotron_packed_layout.py` | [#69723](https://github.com/vllm-project/vllm/pull/69723) |
-| `vllm/model_executor/models/nemotron_parse.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/nemotron_parse3_5.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/nemotron_parse3_5_mtp.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/nemotron_vl.py` | [#72039](https://github.com/vllm-project/vllm/pull/72039) |
+| `vllm/model_executor/models/nemotron_parse.py` | [#30864](https://github.com/vllm-project/vllm/pull/30864), [#33189](https://github.com/vllm-project/vllm/pull/33189), [#37407](https://github.com/vllm-project/vllm/pull/37407), [#37456](https://github.com/vllm-project/vllm/pull/37456), [#42641](https://github.com/vllm-project/vllm/pull/42641), [#53020](https://github.com/vllm-project/vllm/pull/53020), [#59805](https://github.com/vllm-project/vllm/pull/59805), [#60272](https://github.com/vllm-project/vllm/pull/60272), [#60500](https://github.com/vllm-project/vllm/pull/60500), [#74975](https://github.com/vllm-project/vllm/pull/74975) |
+| `vllm/model_executor/models/nemotron_parse3_5.py` | [#61651](https://github.com/vllm-project/vllm/pull/61651) |
+| `vllm/model_executor/models/nemotron_parse3_5_mtp.py` | [#61651](https://github.com/vllm-project/vllm/pull/61651) |
+| `vllm/model_executor/models/nemotron_vl.py` | [#20349](https://github.com/vllm-project/vllm/pull/20349), [#22023](https://github.com/vllm-project/vllm/pull/22023), [#22739](https://github.com/vllm-project/vllm/pull/22739), [#35297](https://github.com/vllm-project/vllm/pull/35297), [#35735](https://github.com/vllm-project/vllm/pull/35735), [#36192](https://github.com/vllm-project/vllm/pull/36192), [#43581](https://github.com/vllm-project/vllm/pull/43581), [#57928](https://github.com/vllm-project/vllm/pull/57928), [#72039](https://github.com/vllm-project/vllm/pull/72039) |
 | `vllm/models/nemotron_h/__init__.py` | [#72757](https://github.com/vllm-project/vllm/pull/72757) |
 | `vllm/models/nemotron_h/common/__init__.py` | [#72757](https://github.com/vllm-project/vllm/pull/72757) |
 | `vllm/models/nemotron_h/common/model.py` | [#72757](https://github.com/vllm-project/vllm/pull/72757) |
 | `vllm/models/nemotron_h/common/mtp.py` | [#72757](https://github.com/vllm-project/vllm/pull/72757) |
-| `vllm/parser/nemotron_v3.py` | 未匹配到收录的 PR |
-| `vllm/reasoning/nemotron_v3_engine_reasoning_parser.py` | 未匹配到收录的 PR |
-| `vllm/transformers_utils/configs/nemotron3_5_transcribe.py` | 未匹配到收录的 PR |
-| `vllm/transformers_utils/processors/nano_nemotron_vl.py` | [#65941](https://github.com/vllm-project/vllm/pull/65941), [#68776](https://github.com/vllm-project/vllm/pull/68776), [#68808](https://github.com/vllm-project/vllm/pull/68808) |
-| `vllm/transformers_utils/processors/nemotron_vl.py` | [#73407](https://github.com/vllm-project/vllm/pull/73407) |
+| `vllm/parser/nemotron_v3.py` | [#45755](https://github.com/vllm-project/vllm/pull/45755) |
+| `vllm/reasoning/nemotron_v3_engine_reasoning_parser.py` | [#45755](https://github.com/vllm-project/vllm/pull/45755) |
+| `vllm/transformers_utils/configs/nemotron3_5_transcribe.py` | [#64282](https://github.com/vllm-project/vllm/pull/64282) |
+| `vllm/transformers_utils/processors/nano_nemotron_vl.py` | [#36808](https://github.com/vllm-project/vllm/pull/36808), [#37903](https://github.com/vllm-project/vllm/pull/37903), [#38538](https://github.com/vllm-project/vllm/pull/38538), [#38655](https://github.com/vllm-project/vllm/pull/38655), [#40283](https://github.com/vllm-project/vllm/pull/40283), [#57924](https://github.com/vllm-project/vllm/pull/57924), [#65941](https://github.com/vllm-project/vllm/pull/65941), [#68776](https://github.com/vllm-project/vllm/pull/68776), [#68808](https://github.com/vllm-project/vllm/pull/68808) |
+| `vllm/transformers_utils/processors/nemotron_vl.py` | [#57928](https://github.com/vllm-project/vllm/pull/57928), [#73407](https://github.com/vllm-project/vllm/pull/73407) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 16
-- 原文档显式引用补充 PR 数: 103
-- 当前文档总 PR 数: 119
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 85
+- 原文档显式引用补充 PR 数: 35
+- 当前文档总 PR 数: 120
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -202,6 +202,7 @@
 | 2026-12-10 | [#72757](https://github.com/vllm-project/vllm/pull/72757) | merged | [Model Refactoring] Move Nemotron-H to vllm/models/nemotron_h/ | `vllm/models/nemotron_h/common/mtp.py`, `tests/model_executor/test_nemotron_h_quantization.py`, `vllm/models/nemotron_h/__init__.py` |
 | 2026-12-11 | [#71870](https://github.com/vllm-project/vllm/pull/71870) | merged | [Model] Nemotron VL: load quantized vision tower and projector | `tests/models/multimodal/test_nano_nemotron_vl.py`, `vllm/model_executor/models/nano_nemotron_vl.py` |
 | 2026-12-11 | [#73407](https://github.com/vllm-project/vllm/pull/73407) | merged | [Bugfix][MM] Match HF image tiling for Eagle2.5-VL and Llama-Nemotron-Nano-VL | `vllm/transformers_utils/processors/nemotron_vl.py`, `tests/models/multimodal/processing/test_nemotron_vl.py` |
+| 2026-12-22 | [#74975](https://github.com/vllm-project/vllm/pull/74975) | merged | [MM][CG] Support vision encoder CUDA graph for Nemotron-Parse | `vllm/model_executor/models/nemotron_parse.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -4075,6 +4076,26 @@ diff -- tests/models/multimodal/processing/test_nemotron_vl.py
   - runtime: `vllm/transformers_utils/processors/nemotron_vl.py` modified +4/-3
   - tests: `tests/models/multimodal/processing/test_nemotron_vl.py` modified +2/-2
 - 验证与风险: 选中的变更文件包含测试 `tests/models/multimodal/processing/test_nemotron_vl.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #74975 - [MM][CG] Support vision encoder CUDA graph for Nemotron-Parse
+
+- 链接: https://github.com/vllm-project/vllm/pull/74975
+- 状态/时间: merged / 2026-12-22
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/nemotron_parse.py`；关联提交 `883b2b42e1b8`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+314/-8，可读补丁 391 行。
+
+- `vllm/model_executor/models/nemotron_parse.py` modified +138/-8 (146 lines); hunks: -8,7 +8,7; -39,9 +39,11; symbols: NemotronParsePixelInputs, _get_num_image_tokens, NemotronParseProcessingInfo, get_default_tok_params
+
+```diff
+diff -- vllm/model_executor/models/nemotron_parse.py
+@@ -8,7 +8,7 @@
+-from collections.abc import Iterable, Mapping, Sequence
++from collections.abc import Hashable, Iterable, Mapping, Sequence
+@@ -39,9 +39,11 @@
++    SupportsEncoderCudaGraph,
++from vllm.model_executor.models.utils import StageMissingLayer
+@@ -57,8 +59,16 @@
+```
 
 ## 补漏结论
 

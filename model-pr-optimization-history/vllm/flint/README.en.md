@@ -4,34 +4,34 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `recipes/models/RecursiveSI/flint.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#68110](https://github.com/vllm-project/vllm/pull/68110), [#73336](https://github.com/vllm-project/vllm/pull/73336) |
-| `tests/models/flint/test_decode_attention.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/models/flint/test_flint_moe.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/models/flint/test_flint_ops.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/models/flint/test_gguf_nvfp4.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/models/flint/test_qk_norm_rope.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/models/flint/test_qkv_fused.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/configs.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/gguf_nvfp4.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/model.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/__init__.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/cute_primitives.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/decode_attention.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/linear.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/moe.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
-| `vllm/models/flint/ops/moe_cute.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/moe_gemv.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/norm.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/nvfp4_gemv.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
-| `vllm/models/flint/ops/qk_norm_rope.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/models/flint/ops/qkv_fused.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `recipes/models/RecursiveSI/flint.yaml` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#68110](https://github.com/vllm-project/vllm/pull/68110), [#73336](https://github.com/vllm-project/vllm/pull/73336) |
+| `tests/models/flint/test_decode_attention.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `tests/models/flint/test_flint_moe.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938) |
+| `tests/models/flint/test_flint_ops.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `tests/models/flint/test_gguf_nvfp4.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938) |
+| `tests/models/flint/test_qk_norm_rope.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938) |
+| `tests/models/flint/test_qkv_fused.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/__init__.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938) |
+| `vllm/models/flint/configs.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/gguf_nvfp4.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/model.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/ops/__init__.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938) |
+| `vllm/models/flint/ops/cute_primitives.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/ops/decode_attention.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/ops/linear.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/ops/moe.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
+| `vllm/models/flint/ops/moe_cute.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/ops/moe_gemv.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/ops/norm.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/ops/nvfp4_gemv.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158), [#67297](https://github.com/vllm-project/vllm/pull/67297) |
+| `vllm/models/flint/ops/qk_norm_rope.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
+| `vllm/models/flint/ops/qkv_fused.py` | [#62938](https://github.com/vllm-project/vllm/pull/62938), [#65158](https://github.com/vllm-project/vllm/pull/65158) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) on 2026-12-12
-- Git-traced PRs: 4
-- Extra PRs preserved from existing docs: 2
+- Git timeline checked through [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) on 2026-12-26
+- Git-traced PRs: 5
+- Extra PRs preserved from existing docs: 1
 - Total PRs in this document: 6
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits

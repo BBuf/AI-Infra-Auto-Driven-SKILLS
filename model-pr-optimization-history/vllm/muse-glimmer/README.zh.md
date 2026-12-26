@@ -8,23 +8,34 @@
 
 | 文件 | git 追溯到的 PR |
 | --- | --- |
-| `examples/tool_chat_template_muse_glimmer.jinja` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `recipes/models/meta-models/Muse-Glimmer-30B.yaml` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `tests/compile/passes/test_muse_glimmer_sandwich_norm_fusion.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `examples/tool_chat_template_muse_glimmer.jinja` | [#51655](https://github.com/vllm-project/vllm/pull/51655) |
+| `recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml` | [#75897](https://github.com/vllm-project/vllm/pull/75897), [#75925](https://github.com/vllm-project/vllm/pull/75925), [#75957](https://github.com/vllm-project/vllm/pull/75957), [#77283](https://github.com/vllm-project/vllm/pull/77283) |
+| `recipes/models/meta-models/Muse-Glimmer-30B.yaml` | [#61302](https://github.com/vllm-project/vllm/pull/61302) |
+| `tests/compile/passes/test_muse_glimmer_sandwich_norm_fusion.py` | [#61448](https://github.com/vllm-project/vllm/pull/61448), [#76086](https://github.com/vllm-project/vllm/pull/76086) |
 | `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer.py` | [#73017](https://github.com/vllm-project/vllm/pull/73017) |
 | `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer_parse_delta.py` | [#73017](https://github.com/vllm-project/vllm/pull/73017) |
-| `vllm/compilation/passes/fusion/muse_glimmer_qk_rope_cache_fusion.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/compilation/passes/fusion/muse_glimmer_sandwich_norm_fusion.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/model_executor/models/muse_glimmer.py` | [#64822](https://github.com/vllm-project/vllm/pull/64822), [#65576](https://github.com/vllm-project/vllm/pull/65576), [#66608](https://github.com/vllm-project/vllm/pull/66608), [#68021](https://github.com/vllm-project/vllm/pull/68021), [#70858](https://github.com/vllm-project/vllm/pull/70858) |
-| `vllm/reasoning/muse_glimmer_reasoning_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
-| `vllm/tool_parsers/muse_glimmer_tool_parser.py` | [#65576](https://github.com/vllm-project/vllm/pull/65576) |
+| `tests/models/multimodal/generation_ppl_test/test_muse_glimmer.py` | [#76657](https://github.com/vllm-project/vllm/pull/76657), [#77528](https://github.com/vllm-project/vllm/pull/77528) |
+| `tests/models/multimodal/processing/test_muse_glimmer.py` | [#67111](https://github.com/vllm-project/vllm/pull/67111), [#76016](https://github.com/vllm-project/vllm/pull/76016) |
+| `tests/models/muse_glimmer/test_amd_nvfp4.py` | [#76086](https://github.com/vllm-project/vllm/pull/76086) |
+| `tests/models/muse_glimmer/test_decoder.py` | [#76086](https://github.com/vllm-project/vllm/pull/76086) |
+| `tests/models/muse_glimmer/test_decoder_kernels.py` | [#76086](https://github.com/vllm-project/vllm/pull/76086) |
+| `vllm/compilation/passes/fusion/muse_glimmer_qk_rope_cache_fusion.py` | [#61448](https://github.com/vllm-project/vllm/pull/61448), [#76086](https://github.com/vllm-project/vllm/pull/76086) |
+| `vllm/compilation/passes/fusion/muse_glimmer_sandwich_norm_fusion.py` | [#61448](https://github.com/vllm-project/vllm/pull/61448), [#76086](https://github.com/vllm-project/vllm/pull/76086) |
+| `vllm/models/muse_glimmer/__init__.py` | [#76086](https://github.com/vllm-project/vllm/pull/76086) |
+| `vllm/models/muse_glimmer/amd/__init__.py` | [#76086](https://github.com/vllm-project/vllm/pull/76086) |
+| `vllm/models/muse_glimmer/amd/nvfp4.py` | [#76086](https://github.com/vllm-project/vllm/pull/76086) |
+| `vllm/models/muse_glimmer/common/__init__.py` | [#76086](https://github.com/vllm-project/vllm/pull/76086) |
+| `vllm/models/muse_glimmer/common/kernels.py` | [#76086](https://github.com/vllm-project/vllm/pull/76086) |
+| `vllm/models/muse_glimmer/common/model.py` | [#76016](https://github.com/vllm-project/vllm/pull/76016), [#76086](https://github.com/vllm-project/vllm/pull/76086), [#76657](https://github.com/vllm-project/vllm/pull/76657) |
+| `vllm/reasoning/muse_glimmer_reasoning_parser.py` | [#51655](https://github.com/vllm-project/vllm/pull/51655), [#54492](https://github.com/vllm-project/vllm/pull/54492), [#62207](https://github.com/vllm-project/vllm/pull/62207) |
+| `vllm/tool_parsers/muse_glimmer_tool_parser.py` | [#51655](https://github.com/vllm-project/vllm/pull/51655), [#54492](https://github.com/vllm-project/vllm/pull/54492), [#57322](https://github.com/vllm-project/vllm/pull/57322), [#60522](https://github.com/vllm-project/vllm/pull/60522), [#62207](https://github.com/vllm-project/vllm/pull/62207), [#75696](https://github.com/vllm-project/vllm/pull/75696) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 6
-- 原文档显式引用补充 PR 数: 22
-- 当前文档总 PR 数: 28
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 18
+- 原文档显式引用补充 PR 数: 20
+- 当前文档总 PR 数: 38
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -60,6 +71,16 @@
 | 2026-11-26 | [#67972](https://github.com/vllm-project/vllm/pull/67972) | merged | [Bugfix][Tool Parser][Rust Frontend] Muse: map ` . ` back to a registered bare tool | `tests/tool_use/test_muse_glimmer.py`, `vllm/tool_parsers/muse_tool_parser.py` |
 | 2026-12-03 | [#70858](https://github.com/vllm-project/vllm/pull/70858) | merged | [CI] Add pre-commit dead code check using unref | `vllm/model_executor/models/muse_glimmer.py` |
 | 2026-12-11 | [#73017](https://github.com/vllm-project/vllm/pull/73017) | merged | [CI] Run the API server tests on both frontends from `tests/entrypoints/e2e` | `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer.py`, `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer_parse_delta.py`, `.buildkite/test_areas/entrypoints.yaml` |
+| 2026-12-14 | [#67111](https://github.com/vllm-project/vllm/pull/67111) | merged | [Bugfix][Multimodal] Size multimodal profiling from the processor's effective kwargs | `tests/models/multimodal/processing/test_muse_glimmer.py`, `vllm/model_executor/models/qwen2_vl.py`, `vllm/model_executor/models/muse_glimmer.py` |
+| 2026-12-19 | [#75897](https://github.com/vllm-project/vllm/pull/75897) | merged | [Recipe] Add meta-models/Muse-Glimmer-1.5-30B | `recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml` |
+| 2026-12-20 | [#75925](https://github.com/vllm-project/vllm/pull/75925) | merged | [Recipe] Add RTX 5090 / RTX Pro 6000 and default DGX Spark to NVFP4 for Muse-Glimmer-1.5-30B | `recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml` |
+| 2026-12-20 | [#75957](https://github.com/vllm-project/vllm/pull/75957) | merged | [Recipe] Add RTX 4090 to NVFP4 for Muse-Glimmer-1.5-30B | `recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml` |
+| 2026-12-21 | [#75696](https://github.com/vllm-project/vllm/pull/75696) | merged | [Model] Add Muse Glimmer 1.5 support | `vllm/tool_parsers/muse_glimmer_tool_parser.py` |
+| 2026-12-23 | [#76086](https://github.com/vllm-project/vllm/pull/76086) | merged | [Perf][Model] Optimize the Muse Glimmer 1.5 decoder and enable NVFP4 on MI355X | `vllm/models/muse_glimmer/amd/nvfp4.py`, `vllm/models/muse_glimmer/common/model.py`, `vllm/models/muse_glimmer/common/kernels.py` |
+| 2026-12-23 | [#76016](https://github.com/vllm-project/vllm/pull/76016) | merged | [Bugfix][EPD] Declare embedding fields for Muse Glimmer | `vllm/models/muse_glimmer/common/model.py`, `tests/models/multimodal/processing/test_muse_glimmer.py` |
+| 2026-12-24 | [#77283](https://github.com/vllm-project/vllm/pull/77283) | merged | [Recipe][ROCm] Muse Glimmer 1.5: use AITER attention on AMD | `recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml` |
+| 2026-12-24 | [#76657](https://github.com/vllm-project/vllm/pull/76657) | merged | [MM] Support mm_device_do_normalize for Muse Glimmer | `tests/models/multimodal/generation_ppl_test/test_muse_glimmer.py`, `vllm/models/muse_glimmer/common/model.py` |
+| 2026-12-24 | [#77528](https://github.com/vllm-project/vllm/pull/77528) | merged | [Bugfix][CI] Pin Muse-Glimmer PPL reference per platform | `tests/models/multimodal/generation_ppl_test/test_muse_glimmer.py`, `.buildkite/test_areas/models_multimodal.yaml` |
 
 ## 逐 PR diff 审计卡
 
@@ -935,6 +956,259 @@ diff -- .buildkite/test_areas/model_executor.yaml
   - tests: `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer.py` renamed +0/-0; `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer_parse_delta.py` renamed +0/-0
   - runtime: `.buildkite/test_areas/entrypoints.yaml` modified +176/-90; `.buildkite/intel_jobs/entrypoints_intel.yaml` modified +84/-58; `.buildkite/test_areas/model_executor.yaml` modified +6/-6
 - 验证与风险: 选中的变更文件包含测试 `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer.py`, `tests/entrypoints/unit_tests/tool_use/test_muse_glimmer_parse_delta.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #67111 - [Bugfix][Multimodal] Size multimodal profiling from the processor's effective kwargs
+
+- 链接: https://github.com/vllm-project/vllm/pull/67111
+- 状态/时间: merged / 2026-12-14
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/processing/test_muse_glimmer.py`；关联提交 `e70e2c1516f1`
+- 自动提取（不是人工审计）: GitHub files API，17 个文件，+2206/-177，可读补丁 2912 行。
+
+- `tests/models/multimodal/processing/test_muse_glimmer.py` added +480/-0 (480 lines); hunks: -0,0 +1,480; symbols: _video, _budget_and_dummy, test_profiling_reads_scoped_processor_kwargs, test_dummy_fills_budget_for_non_square_token_limits
+- `vllm/model_executor/models/qwen2_vl.py` modified +282/-33 (315 lines); hunks: -26,7 +26,7; -87,6 +87,7; symbols: get_mm_max_tokens_per_item, get_extra_profiled_modalities, _get_vision_info, closest_factor_pair
+- `vllm/model_executor/models/muse_glimmer.py` modified +193/-46 (239 lines); hunks: -31,10 +31,12; -44,7 +46,11; symbols: _muse_glimmer_has_vision, _has_size_hint, _get_canvas_with_most_tokens, _video_timestamp_text
+- `vllm/model_executor/models/embedding_gemma2.py` modified +120/-45 (165 lines); hunks: -6,6 +6,7; -21,8 +22,10; symbols: get_default_tok_params, behavior, get_mm_max_tokens_per_item, get_max_video_frames
+- `vllm/multimodal/encoder_budget.py` modified +49/-6 (55 lines); hunks: -204,15 +204,15 @@ def get_dummy_encoder_profile_inputs(; -223,12 +223,55 @@ def get_dummy_encoder_profile_inputs(; symbols: get_dummy_encoder_profile_inputs, _get_dummy_encoder_profile_remainder, get_dummy_encoder_profile_single_input
+- `vllm/multimodal/processing/context.py` modified +38/-0 (38 lines); hunks: -618,6 +618,44 @@ def _merge_and_resolve_mm_processor_kwargs(; symbols: _merge_and_resolve_mm_processor_kwargs, get_mm_processor_defaults, mm_processor_defaults, _get_effective_mm_processor_kwargs
+- `vllm/model_executor/models/bailing_moe_v3_vl.py` modified +7/-28 (35 lines); hunks: -13,8 +13,6; -30,7 +28,7; symbols: get_mm_max_tokens_per_item, _get_video_size_with_most_features, _get_video_default_size, BailingMoeV3VLDummyInputsBuilder
+- `vllm/model_executor/models/qwen2_5_omni_thinker.py` modified +28/-4 (32 lines); hunks: -22,7 +22,7; -492,6 +492,14 @@ def get_target_channels(self) -> int:; symbols: get_target_channels, get_supported_mm_limits, get_extra_profiled_modalities, _get_videos_kwargs
+
+```diff
+diff -- tests/models/multimodal/processing/test_muse_glimmer.py
+@@ -0,0 +1,480 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++import numpy as np
++import pytest
++from PIL import Image
++from vllm.config import SchedulerConfig, VllmConfig
+diff -- vllm/model_executor/models/qwen2_vl.py
+@@ -26,7 +26,7 @@
+-from collections.abc import Callable, Iterable, Iterator, Mapping, Sequence
++from collections.abc import Callable, Collection, Iterable, Iterator, Mapping, Sequence
+@@ -87,6 +87,7 @@
++from vllm.multimodal.video_prune.evs import compute_retained_tokens_count
+@@ -983,6 +984,26 @@ def get_mm_max_tokens_per_item(
++    def get_extra_profiled_modalities(
+diff -- vllm/model_executor/models/muse_glimmer.py
+@@ -31,10 +31,12 @@
+```
+
+### PR #75897 - [Recipe] Add meta-models/Muse-Glimmer-1.5-30B
+
+- 链接: https://github.com/vllm-project/vllm/pull/75897
+- 状态/时间: merged / 2026-12-19
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml`；关联提交 `4ad0b8659f1b`
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+197/-0，可读补丁 198 行。
+
+- `recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml` added +197/-0 (197 lines); hunks: -0,0 +1,197
+
+```diff
+diff -- recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml
+@@ -0,0 +1,197 @@
++# yaml-language-server: $schema=https://recipes.vllm.ai/recipe.schema.json
++meta:
++  title: "Muse Glimmer 1.5 30B"
++  slug: "muse-glimmer-1.5-30b"
++  provider: "Muse (Meta)"
++  description: "Dense 29.6B vision-language model (including a ~1.8B ViT-G/14 perception encoder) with a 1M-token context, built on Muse Glimmer 1.0 for agentic and coding work on
+```
+
+### PR #75925 - [Recipe] Add RTX 5090 / RTX Pro 6000 and default DGX Spark to NVFP4 for Muse-Glimmer-1.5-30B
+
+- 链接: https://github.com/vllm-project/vllm/pull/75925
+- 状态/时间: merged / 2026-12-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml`；关联提交 `3cb6484ce443`
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+31/-11，可读补丁 120 行。
+
+- `recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml` modified +31/-11 (42 lines); hunks: -6,17 +6,22 @@ meta:; -41,6 +46,9 @@ model:
+
+```diff
+diff -- recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml
+@@ -6,17 +6,22 @@ meta:
+-  date_updated: 2026-12-19
++  date_updated: 2026-12-20
++  default_variant:
++    dgx_spark_gb10: nvfp4
++    rtx_pro_6000: nvfp4
++    rtx_pro_6000: supported
+```
+
+### PR #75957 - [Recipe] Add RTX 4090 to NVFP4 for Muse-Glimmer-1.5-30B
+
+- 链接: https://github.com/vllm-project/vllm/pull/75957
+- 状态/时间: merged / 2026-12-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml`；关联提交 `210f14df5791`
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+59/-4，可读补丁 126 行。
+
+- `recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml` modified +59/-4 (63 lines); hunks: -23,6 +23,8 @@ meta:; -73,6 +75,10 @@ features:
+
+```diff
+diff -- recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml
+@@ -23,6 +23,8 @@ meta:
++    # Restricted profile: the NVFP4 checkpoint, weight-only, with the limits below.
++    rtx_4090: verified
+@@ -73,6 +75,10 @@ features:
++          # RTX 4090 keeps the 16 requests of its hardware_overrides (omit --max-num-seqs 64) and pins
++          # the KV cache at 3 GB: with the drafter, --max-model-len auto fits only ~62K tokens.
++          rtx_4090:
+```
+
+### PR #75696 - [Model] Add Muse Glimmer 1.5 support
+
+- 链接: https://github.com/vllm-project/vllm/pull/75696
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/tool_parsers/muse_glimmer_tool_parser.py`；关联提交 `db427dc2d09f`
+- 自动提取（不是人工审计）: GitHub files API，5 个文件，+721/-78，可读补丁 1255 行。
+
+- `vllm/tool_parsers/muse_glimmer_tool_parser.py` modified +2/-2 (4 lines); hunks: -9,5 +9,5; symbols: MuseGlimmerToolParser
+
+```diff
+diff -- vllm/tool_parsers/muse_glimmer_tool_parser.py
+@@ -9,5 +9,5 @@
+-    _content_recipients = (None, "user")
+-    _non_tool_recipients = ("self", "user")
++    _content_recipients = (None, "user", "commentary")
++    _non_tool_recipients = ("self", "user", "commentary")
+```
+
+### PR #76086 - [Perf][Model] Optimize the Muse Glimmer 1.5 decoder and enable NVFP4 on MI355X
+
+- 链接: https://github.com/vllm-project/vllm/pull/76086
+- 状态/时间: merged / 2026-12-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/compile/passes/test_muse_glimmer_sandwich_norm_fusion.py`, `tests/models/muse_glimmer/test_amd_nvfp4.py`, `tests/models/muse_glimmer/test_decoder.py`, `tests/models/muse_glimmer/test_decoder_kernels.py`, `vllm/compilation/passes/fusion/muse_glimmer_qk_rope_cache_fusion.py` 等 12 个文件；关联提交 `f84f11ae3ded`
+- 自动提取（不是人工审计）: GitHub files API，21 个文件，+1487/-102，可读补丁 1916 行。
+
+- `vllm/models/muse_glimmer/amd/nvfp4.py` added +413/-0 (413 lines); hunks: -0,0 +1,413; symbols: _dot_pair, _gemv, _decode_pair, _decode
+- `vllm/models/muse_glimmer/common/model.py` renamed +222/-72 (294 lines); hunks: -47,7 +47,6; -62,6 +61,7; symbols: _text_config, __init__, forward, _can_pack_output_gate
+- `vllm/models/muse_glimmer/common/kernels.py` added +270/-0 (270 lines); hunks: -0,0 +1,270; symbols: _apply_gate_kernel, apply_packed_gate, _weightless_qk_norm_rope_kernel, fused_weightless_qk_norm_rope
+- `tests/models/muse_glimmer/test_amd_nvfp4.py` added +249/-0 (249 lines); hunks: -0,0 +1,249; symbols: test_glimmer_modelopt_dispatch_stays_local, test_glimmer_assistant_requires_matching_recipe, _dense_nvfp4_reference, test_glimmer_nvfp4_linear
+- `tests/models/muse_glimmer/test_decoder.py` added +130/-0 (130 lines); hunks: -0,0 +1,130; symbols: test_glimmer_qkv_gate_mapping_keeps_mlp_and_vision_shards, _engine_config, test_glimmer_graphs_without_compile, test_glimmer_output_gate_requires_matching_precision
+- `tests/models/muse_glimmer/test_decoder_kernels.py` added +123/-0 (123 lines); hunks: -0,0 +1,123; symbols: test_weightless_qk_norm_rope, test_glimmer_packed_gate, test_scale_and_soft_cap_all_bf16_logits, test_scale_and_soft_cap_preserves_fp32_head
+- `vllm/models/muse_glimmer/__init__.py` added +7/-0 (7 lines); hunks: -0,0 +1,7
+- `vllm/models/muse_glimmer/amd/__init__.py` added +2/-0 (2 lines); hunks: -0,0 +1,2
+
+```diff
+diff -- vllm/models/muse_glimmer/amd/nvfp4.py
+@@ -0,0 +1,413 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""Muse Glimmer's mixed NVFP4 checkpoint and W4A16 assistant on CDNA4."""
++from copy import copy
++import torch
++import torch.nn.functional as F
+diff -- vllm/models/muse_glimmer/common/model.py
+@@ -47,7 +47,6 @@
+-from vllm.compilation.decorators import support_torch_compile
+@@ -62,6 +61,7 @@
++from vllm.model_executor.layers.fusion.fused_act_quant import maybe_fused_act_quant
+@@ -71,13 +71,39 @@
+-from vllm.model_executor.layers.rotary_embedding import get_rope
++from vllm.model_executor.layers.rotary_embedding import RotaryEmbedding, get_rope
+diff -- vllm/models/muse_glimmer/common/kernels.py
+@@ -0,0 +1,270 @@
+```
+
+### PR #76016 - [Bugfix][EPD] Declare embedding fields for Muse Glimmer
+
+- 链接: https://github.com/vllm-project/vllm/pull/76016
+- 状态/时间: merged / 2026-12-23
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/processing/test_muse_glimmer.py`, `vllm/models/muse_glimmer/common/model.py`；关联提交 `d6448767469f`
+- 自动提取（不是人工审计）: GitHub files API，2 个文件，+144/-10，可读补丁 223 行。
+
+- `vllm/models/muse_glimmer/common/model.py` modified +75/-10 (85 lines); hunks: -58,7 +58,7; -86,6 +86,7; symbols: MuseGlimmerVideoPixelInputs, _video_metadata_fields, MuseGlimmerMultiModalDataParser, _parse_video_data
+- `tests/models/multimodal/processing/test_muse_glimmer.py` modified +69/-0 (69 lines); hunks: -3,17 +3,43; -28,6 +54,49 @@ def _video(num_frames: int, height: int, width: int) -> tuple...; symbols: test_rejects_supplied_embeddings, _video, test_metadata_only_roundtrip, _budget_and_dummy
+
+```diff
+diff -- vllm/models/muse_glimmer/common/model.py
+@@ -58,7 +58,7 @@
+-from vllm.inputs import MultiModalDataDict
++from vllm.inputs import ModalityData, MultiModalDataDict
+@@ -86,6 +86,7 @@
++from vllm.model_executor.models.qwen2_vl import Qwen2VLMultiModalDataParser
+@@ -105,8 +106,18 @@
+-from vllm.multimodal.inputs import MultiModalFieldConfig, MultiModalKwargsItems
+diff -- tests/models/multimodal/processing/test_muse_glimmer.py
+@@ -3,17 +3,43 @@
++import torch
++from vllm.distributed.ec_transfer.ec_connector.utils import (
++    PlaceholderMetadataResolver,
++    collect_ec_item_metadata,
++)
++from vllm.models.muse_glimmer.common.model import MuseGlimmerMultiModalDataParser
+```
+
+### PR #77283 - [Recipe][ROCm] Muse Glimmer 1.5: use AITER attention on AMD
+
+- 链接: https://github.com/vllm-project/vllm/pull/77283
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml`；关联提交 `d7ba924e334e`
+- 自动提取（不是人工审计）: GitHub files API，1 个文件，+7/-1，可读补丁 29 行。
+
+- `recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml` modified +7/-1 (8 lines); hunks: -6,7 +6,7 @@ meta:; -22,6 +22,7 @@ meta:
+
+```diff
+diff -- recipes/models/meta-models/Muse-Glimmer-1.5-30B.yaml
+@@ -6,7 +6,7 @@ meta:
+-  date_updated: 2026-12-20
++  date_updated: 2026-12-23
+@@ -22,6 +22,7 @@ meta:
++    mi355x: verified
+@@ -135,6 +136,11 @@ compatible_strategies:
++  amd:
+```
+
+### PR #76657 - [MM] Support mm_device_do_normalize for Muse Glimmer
+
+- 链接: https://github.com/vllm-project/vllm/pull/76657
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/generation_ppl_test/test_muse_glimmer.py`, `vllm/models/muse_glimmer/common/model.py`；关联提交 `f508d14d7151`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+70/-1，可读补丁 128 行。
+
+- `tests/models/multimodal/generation_ppl_test/test_muse_glimmer.py` added +51/-0 (51 lines); hunks: -0,0 +1,51; symbols: test_ppl
+- `vllm/models/muse_glimmer/common/model.py` modified +18/-1 (19 lines); hunks: -62,6 +62,10; -1027,6 +1031,7 @@ def __init__(; symbols: __init__, _pool_video_features, _normalize_pixel_values, _forward_chunk
+
+```diff
+diff -- tests/models/multimodal/generation_ppl_test/test_muse_glimmer.py
+@@ -0,0 +1,51 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++import pytest
++from tests.models.utils import GenerateModelInfo
++from tests.utils import large_gpu_mark
++from .ppl_utils import vqa_ppl_test
+diff -- vllm/models/muse_glimmer/common/model.py
+@@ -62,6 +62,10 @@
++from vllm.model_executor.layers.fusion.mm_input_norm import (
++    IdentityInputNorm,
++    build_mm_input_norm,
++)
+@@ -1027,6 +1031,7 @@ def __init__(
++        input_norm: nn.Module | None = None,
+```
+
+### PR #77528 - [Bugfix][CI] Pin Muse-Glimmer PPL reference per platform
+
+- 链接: https://github.com/vllm-project/vllm/pull/77528
+- 状态/时间: merged / 2026-12-24
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/generation_ppl_test/test_muse_glimmer.py`；关联提交 `c15c67d0d653`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+7/-1，可读补丁 42 行。
+
+- `tests/models/multimodal/generation_ppl_test/test_muse_glimmer.py` modified +5/-0 (5 lines); hunks: -11,6 +11,10; -47,5 +51,6 @@ def test_ppl(; symbols: test_ppl
+- `.buildkite/test_areas/models_multimodal.yaml` modified +0/-1 (1 lines); hunks: -304,7 +304,6 @@ steps:
+
+```diff
+diff -- tests/models/multimodal/generation_ppl_test/test_muse_glimmer.py
+@@ -11,6 +11,10 @@
++# Left to itself the template puts today's date in the prompt, which moves the
++# scores; pin it to the day hf_ppl was measured on.
++CHAT_TEMPLATE_KWARGS = {"current_date": "2026-12-22"}
+@@ -47,5 +51,6 @@ def test_ppl(
++        chat_template_kwargs=CHAT_TEMPLATE_KWARGS,
+diff -- .buildkite/test_areas/models_multimodal.yaml
+@@ -304,7 +304,6 @@ steps:
+-      timeout_in_minutes: 90
+```
 
 ## 补漏结论
 

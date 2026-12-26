@@ -5,17 +5,17 @@
 | 文件 | git 追溯到的 PR |
 | --- | --- |
 | `python/sglang/srt/configs/step3p5.py` | [#18084](https://github.com/sgl-project/sglang/pull/18084) |
-| `python/sglang/srt/models/step3p5.py` | [#18084](https://github.com/sgl-project/sglang/pull/18084), [#22076](https://github.com/sgl-project/sglang/pull/22076), [#22773](https://github.com/sgl-project/sglang/pull/22773), [#41082](https://github.com/sgl-project/sglang/pull/41082), [#41198](https://github.com/sgl-project/sglang/pull/41198), [#41437](https://github.com/sgl-project/sglang/pull/41437), [#41754](https://github.com/sgl-project/sglang/pull/41754), [#42302](https://github.com/sgl-project/sglang/pull/42302) |
+| `python/sglang/srt/models/step3p5.py` | [#18084](https://github.com/sgl-project/sglang/pull/18084), [#22076](https://github.com/sgl-project/sglang/pull/22076), [#22773](https://github.com/sgl-project/sglang/pull/22773), [#41082](https://github.com/sgl-project/sglang/pull/41082), [#41198](https://github.com/sgl-project/sglang/pull/41198), [#41437](https://github.com/sgl-project/sglang/pull/41437), [#41754](https://github.com/sgl-project/sglang/pull/41754), [#42302](https://github.com/sgl-project/sglang/pull/42302), [#56379](https://github.com/sgl-project/sglang/pull/56379) |
 | `python/sglang/srt/models/step3p5_mtp.py` | [#18084](https://github.com/sgl-project/sglang/pull/18084) |
 | `rust/sglang-processor/src/render/models/step3p5.rs` | [#49392](https://github.com/sgl-project/sglang/pull/49392) |
 | `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json` | [#49392](https://github.com/sgl-project/sglang/pull/49392) |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2)（2026-12-12）
-- git 追溯 PR 数: 9
+- Git 时间线核对至 [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3)（2026-12-26）
+- git 追溯 PR 数: 10
 - 原文档显式引用补充 PR 数: 12
-- 当前文档总 PR 数: 21
+- 当前文档总 PR 数: 22
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -44,6 +44,7 @@
 | 2026-09-30 | [#41754](https://github.com/sgl-project/sglang/pull/41754) | merged | [Fix] Step-3.5: build the shared expert without TP under all-to-all MoE backends | `python/sglang/srt/models/step3p5.py` |
 | 2026-10-03 | [#42302](https://github.com/sgl-project/sglang/pull/42302) | merged | [Fix] Step-3.5 DeepEP routed scaling and Sarvam shared expert under dense TP1 | `python/sglang/srt/models/step3p5.py` |
 | 2026-11-10 | [#49392](https://github.com/sgl-project/sglang/pull/49392) | merged | [Feat] sgl-router: Render StepFun (Step-3.5-Flash, Step-3.7-Flash, Step-5-Preview) through sglang-processor | `rust/sglang-processor/src/render/models/step3p5.rs`, `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json` |
+| 2026-12-21 | [#56379](https://github.com/sgl-project/sglang/pull/56379) | merged | [Feat] [CPU] Enable: Step-3.5-Flash and Step-3.7-Flash on xeon | `python/sglang/srt/models/step3p5.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -746,6 +747,21 @@ No textual patch was returned by GitHub for the selected changed files.
   - runtime: `rust/sglang-processor/src/render/models/step3p5.rs` added +459/-0
   - tests: `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json` added +268/-0
 - 验证与风险: 选中的变更文件包含测试 `rust/sglang-processor/tests/fixtures/parity/step-3.5-flash.json`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #56379 - [Feat] [CPU] Enable: Step-3.5-Flash and Step-3.7-Flash on xeon
+
+- 链接: https://github.com/sgl-project/sglang/pull/56379
+- 状态/时间: merged / 2026-12-21
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `python/sglang/srt/models/step3p5.py`；关联提交 `a231680c8060`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+9/-1，可读补丁 45 行。
+
+- `python/sglang/srt/models/step3p5.py` modified +1/-0 (1 lines); hunks: -170,6 +170,7 @@ def __init__(; symbols: __init__
+
+```diff
+diff -- python/sglang/srt/models/step3p5.py
+@@ -170,6 +170,7 @@ def __init__(
++            params_dtype=torch.float32 if self.need_fp32_gate else None,
+```
 
 ## 补漏结论
 

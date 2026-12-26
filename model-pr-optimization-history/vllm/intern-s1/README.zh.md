@@ -9,19 +9,20 @@
 | `recipes/models/internlm/Intern-S2-397B.yaml` | 未匹配到收录的 PR |
 | `recipes/models/internlm/Intern-S2-Preview.yaml` | 未匹配到收录的 PR |
 | `rust/src/parser/src/tool/json/internlm2.rs` | 未匹配到收录的 PR |
+| `tests/models/multimodal/generation_ppl_test/test_interns1.py` | [#72993](https://github.com/vllm-project/vllm/pull/72993) |
 | `tests/tool_parsers/test_internlm2_tool_parser.py` | 未匹配到收录的 PR |
 | `vllm/model_executor/models/internlm2.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/interns1.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/interns1_pro.py` | 未匹配到收录的 PR |
-| `vllm/model_executor/models/interns1_vit.py` | 未匹配到收录的 PR |
+| `vllm/model_executor/models/interns1.py` | [#21628](https://github.com/vllm-project/vllm/pull/21628), [#21671](https://github.com/vllm-project/vllm/pull/21671), [#22417](https://github.com/vllm-project/vllm/pull/22417), [#23510](https://github.com/vllm-project/vllm/pull/23510), [#25644](https://github.com/vllm-project/vllm/pull/25644), [#64634](https://github.com/vllm-project/vllm/pull/64634), [#72993](https://github.com/vllm-project/vllm/pull/72993) |
+| `vllm/model_executor/models/interns1_pro.py` | [#33636](https://github.com/vllm-project/vllm/pull/33636), [#33793](https://github.com/vllm-project/vllm/pull/33793) |
+| `vllm/model_executor/models/interns1_vit.py` | [#21628](https://github.com/vllm-project/vllm/pull/21628), [#27480](https://github.com/vllm-project/vllm/pull/27480) |
 | `vllm/tool_parsers/internlm2_tool_parser.py` | 未匹配到收录的 PR |
 
 ## PR 覆盖总览
 
-- Git 时间线核对至 [5f121cffb499](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0)（2026-12-12）
-- git 追溯 PR 数: 0
-- 原文档显式引用补充 PR 数: 24
-- 当前文档总 PR 数: 24
+- Git 时间线核对至 [0e94d321cae6](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a)（2026-12-26）
+- git 追溯 PR 数: 10
+- 原文档显式引用补充 PR 数: 16
+- 当前文档总 PR 数: 26
 - 文件追溯命令: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - diff 清单来源: GitHub PR 文件元数据及可取得的补丁；新生成条目不是人工审计
 
@@ -53,6 +54,8 @@
 | 2026-04-23 | [#40671](https://github.com/vllm-project/vllm/pull/40671) | merged | [MoE Refactor] Rename FusedMoE.make_expert_params_mapping to fused_moe_make_expert_params_mapping | `vllm/model_executor/layers/fused_moe/layer.py`, `vllm/model_executor/models/llama4.py`, `vllm/model_executor/models/glm4_moe_lite.py` |
 | 2026-05-26 | [#38278](https://github.com/vllm-project/vllm/pull/38278) | merged | [Model] Use AutoWeightsLoader for InternLM2 | `vllm/model_executor/models/internlm2.py` |
 | 2026-06-12 | [#45129](https://github.com/vllm-project/vllm/pull/45129) | merged | [Model] Remove Mono-InternVL (InternLM2VEForCausalLM) | `vllm/model_executor/models/internlm2_ve.py`, `vllm/model_executor/models/internvl.py`, `vllm/model_executor/models/skyworkr1v.py` |
+| 2026-12-18 | [#72993](https://github.com/vllm-project/vllm/pull/72993) | merged | [MM] Support mm_device_do_normalize for InternS1 and InternVLForConditionalGeneration | `tests/models/multimodal/generation_ppl_test/test_interns1.py`, `vllm/model_executor/models/interns1.py` |
+| 2026-12-20 | [#64634](https://github.com/vllm-project/vllm/pull/64634) | merged | [MM][CG] Support ViT full CUDA graph for Intern-S1 | `vllm/model_executor/models/interns1.py` |
 
 ## 逐 PR diff 审计卡
 
@@ -922,6 +925,55 @@ diff -- vllm/model_executor/models/skyworkr1v.py
   - tests: `tests/models/registry.py` modified +0/-11; `tests/models/multimodal/generation/test_common.py` modified +0/-2
   - docs: `docs/models/supported_models.md` modified +1/-1
 - 验证与风险: diff 自带测试面 `tests/models/multimodal/generation/test_common.py`, `tests/models/registry.py`；如果继续改同一模型，优先复跑这些测试并补一个最小 launch/accuracy smoke。
+
+### PR #72993 - [MM] Support mm_device_do_normalize for InternS1 and InternVLForConditionalGeneration
+
+- 链接: https://github.com/vllm-project/vllm/pull/72993
+- 状态/时间: merged / 2026-12-18
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `tests/models/multimodal/generation_ppl_test/test_interns1.py`, `vllm/model_executor/models/interns1.py`；关联提交 `cee56ba572d3`
+- 自动提取（不是人工审计）: GitHub files API，3 个文件，+41/-0，可读补丁 80 行。
+
+- `tests/models/multimodal/generation_ppl_test/test_interns1.py` added +31/-0 (31 lines); hunks: -0,0 +1,31; symbols: test_ppl
+- `vllm/model_executor/models/interns1.py` modified +8/-0 (8 lines); hunks: -24,6 +24,7; -545,6 +546,8 @@ def get_replacement_interns1_video(item_idx: int):; symbols: get_replacement_interns1_video, InternS1ForConditionalGeneration, __init__, pixel_shuffle
+
+```diff
+diff -- tests/models/multimodal/generation_ppl_test/test_interns1.py
+@@ -0,0 +1,31 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++import pytest
++from tests.models.utils import GenerateModelInfo
++from .ppl_utils import vqa_ppl_test
++MODELS = [
+diff -- vllm/model_executor/models/interns1.py
+@@ -24,6 +24,7 @@
++from vllm.model_executor.layers.fusion.mm_input_norm import build_mm_input_norm
+@@ -545,6 +546,8 @@ def get_replacement_interns1_video(item_idx: int):
++    supports_mm_device_do_normalize = True
+@@ -584,6 +587,9 @@ def __init__(self, *, vllm_config: VllmConfig, prefix: str = "") -> None:
++            self.input_norm = build_mm_input_norm(
++                vllm_config.model_config, layout="bchw"
+```
+
+### PR #64634 - [MM][CG] Support ViT full CUDA graph for Intern-S1
+
+- 链接: https://github.com/vllm-project/vllm/pull/64634
+- 状态/时间: merged / 2026-12-20
+- 反查来源: `git log --name-only -- <model-files>` 反查到 `vllm/model_executor/models/interns1.py`；关联提交 `5ca083ce1862`
+- 自动提取（不是人工审计）: GitHub files API，4 个文件，+273/-4，可读补丁 338 行。
+
+- `vllm/model_executor/models/interns1.py` modified +176/-3 (179 lines); hunks: -6,8 +6,8; -54,6 +54,7; symbols: get_replacement_interns1_video, InternS1ForConditionalGeneration, get_mm_mapping, get_encoder_cudagraph_config
+
+```diff
+diff -- vllm/model_executor/models/interns1.py
+@@ -6,8 +6,8 @@
+-from collections.abc import Iterable, Mapping, Sequence
+-from typing import Annotated, Literal, TypeAlias, TypedDict
++from collections.abc import Hashable, Iterable, Mapping, Sequence
++from typing import Annotated, Any, Literal, TypeAlias, TypedDict
+@@ -54,6 +54,7 @@
++    SupportsEncoderCudaGraph,
+```
 
 ## 补漏结论
 

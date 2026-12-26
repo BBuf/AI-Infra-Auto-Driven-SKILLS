@@ -4,9 +4,9 @@
 
 | File | Git-traced PRs |
 | --- | --- |
-| `docs/cookbook/autoregressive/IBM/Granite-4.2.mdx` | [#36286](https://github.com/sgl-project/sglang/pull/36286), [#36342](https://github.com/sgl-project/sglang/pull/36342), [#49600](https://github.com/sgl-project/sglang/pull/49600), [#54271](https://github.com/sgl-project/sglang/pull/54271) |
+| `docs/cookbook/autoregressive/IBM/Granite-4.2.mdx` | [#36286](https://github.com/sgl-project/sglang/pull/36286), [#36342](https://github.com/sgl-project/sglang/pull/36342), [#49600](https://github.com/sgl-project/sglang/pull/49600), [#54271](https://github.com/sgl-project/sglang/pull/54271), [#57938](https://github.com/sgl-project/sglang/pull/57938), [#58324](https://github.com/sgl-project/sglang/pull/58324) |
 | `docs/src/snippets/configs/ibm-granite/granite-4.2-benchmarks.jsx` | [#36286](https://github.com/sgl-project/sglang/pull/36286) |
-| `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` | [#36286](https://github.com/sgl-project/sglang/pull/36286), [#36342](https://github.com/sgl-project/sglang/pull/36342), [#47370](https://github.com/sgl-project/sglang/pull/47370), [#50798](https://github.com/sgl-project/sglang/pull/50798), [#54980](https://github.com/sgl-project/sglang/pull/54980), [#57391](https://github.com/sgl-project/sglang/pull/57391) |
+| `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` | [#36286](https://github.com/sgl-project/sglang/pull/36286), [#36342](https://github.com/sgl-project/sglang/pull/36342), [#47370](https://github.com/sgl-project/sglang/pull/47370), [#50798](https://github.com/sgl-project/sglang/pull/50798), [#54980](https://github.com/sgl-project/sglang/pull/54980), [#56777](https://github.com/sgl-project/sglang/pull/56777), [#57391](https://github.com/sgl-project/sglang/pull/57391), [#58324](https://github.com/sgl-project/sglang/pull/58324), [#58989](https://github.com/sgl-project/sglang/pull/58989) |
 | `python/sglang/cli/_commands/ibm-granite--granite-4.2-30b.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/ibm-granite--granite-4.2-3b.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
 | `python/sglang/cli/_commands/ibm-granite--granite-4.2-8b.json` | [#50106](https://github.com/sgl-project/sglang/pull/50106) |
@@ -14,19 +14,20 @@
 | `python/sglang/srt/configs/granitemoehybrid.py` | [#18040](https://github.com/sgl-project/sglang/pull/18040), [#30492](https://github.com/sgl-project/sglang/pull/30492), [#35794](https://github.com/sgl-project/sglang/pull/35794), [#43688](https://github.com/sgl-project/sglang/pull/43688), [#50804](https://github.com/sgl-project/sglang/pull/50804) |
 | `python/sglang/srt/entrypoints/openai/transcription_adapters/granite_speech.py` | [#32611](https://github.com/sgl-project/sglang/pull/32611) |
 | `python/sglang/srt/function_call/granite_toolcall_detector.py` | [#49600](https://github.com/sgl-project/sglang/pull/49600) |
-| `python/sglang/srt/models/granite.py` | [#2437](https://github.com/sgl-project/sglang/pull/2437), [#2907](https://github.com/sgl-project/sglang/pull/2907), [#2964](https://github.com/sgl-project/sglang/pull/2964), [#3790](https://github.com/sgl-project/sglang/pull/3790), [#4686](https://github.com/sgl-project/sglang/pull/4686), [#8987](https://github.com/sgl-project/sglang/pull/8987), [#17784](https://github.com/sgl-project/sglang/pull/17784), [#25182](https://github.com/sgl-project/sglang/pull/25182), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#35794](https://github.com/sgl-project/sglang/pull/35794), [#35921](https://github.com/sgl-project/sglang/pull/35921), [#37210](https://github.com/sgl-project/sglang/pull/37210), ... (16 total) |
-| `python/sglang/srt/models/granitemoe.py` | [#7959](https://github.com/sgl-project/sglang/pull/7959), [#7966](https://github.com/sgl-project/sglang/pull/7966), [#8448](https://github.com/sgl-project/sglang/pull/8448), [#8849](https://github.com/sgl-project/sglang/pull/8849), [#17784](https://github.com/sgl-project/sglang/pull/17784), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#35794](https://github.com/sgl-project/sglang/pull/35794), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#37679](https://github.com/sgl-project/sglang/pull/37679), [#40638](https://github.com/sgl-project/sglang/pull/40638), [#40980](https://github.com/sgl-project/sglang/pull/40980), [#41289](https://github.com/sgl-project/sglang/pull/41289), ... (17 total) |
-| `python/sglang/srt/models/granitemoehybrid.py` | [#15829](https://github.com/sgl-project/sglang/pull/15829), [#18040](https://github.com/sgl-project/sglang/pull/18040), [#25983](https://github.com/sgl-project/sglang/pull/25983), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#35794](https://github.com/sgl-project/sglang/pull/35794), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#40068](https://github.com/sgl-project/sglang/pull/40068), [#40638](https://github.com/sgl-project/sglang/pull/40638), [#41816](https://github.com/sgl-project/sglang/pull/41816), [#42306](https://github.com/sgl-project/sglang/pull/42306), [#42309](https://github.com/sgl-project/sglang/pull/42309), [#42312](https://github.com/sgl-project/sglang/pull/42312), ... (16 total) |
+| `python/sglang/srt/models/granite.py` | [#2437](https://github.com/sgl-project/sglang/pull/2437), [#2907](https://github.com/sgl-project/sglang/pull/2907), [#2964](https://github.com/sgl-project/sglang/pull/2964), [#3790](https://github.com/sgl-project/sglang/pull/3790), [#4686](https://github.com/sgl-project/sglang/pull/4686), [#8987](https://github.com/sgl-project/sglang/pull/8987), [#17784](https://github.com/sgl-project/sglang/pull/17784), [#25182](https://github.com/sgl-project/sglang/pull/25182), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#35794](https://github.com/sgl-project/sglang/pull/35794), [#35921](https://github.com/sgl-project/sglang/pull/35921), [#37210](https://github.com/sgl-project/sglang/pull/37210), ... (17 total) |
+| `python/sglang/srt/models/granitemoe.py` | [#7959](https://github.com/sgl-project/sglang/pull/7959), [#7966](https://github.com/sgl-project/sglang/pull/7966), [#8448](https://github.com/sgl-project/sglang/pull/8448), [#8849](https://github.com/sgl-project/sglang/pull/8849), [#17784](https://github.com/sgl-project/sglang/pull/17784), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#35794](https://github.com/sgl-project/sglang/pull/35794), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#37679](https://github.com/sgl-project/sglang/pull/37679), [#40638](https://github.com/sgl-project/sglang/pull/40638), [#40980](https://github.com/sgl-project/sglang/pull/40980), [#41289](https://github.com/sgl-project/sglang/pull/41289), ... (19 total) |
+| `python/sglang/srt/models/granitemoehybrid.py` | [#15829](https://github.com/sgl-project/sglang/pull/15829), [#18040](https://github.com/sgl-project/sglang/pull/18040), [#25983](https://github.com/sgl-project/sglang/pull/25983), [#28567](https://github.com/sgl-project/sglang/pull/28567), [#35794](https://github.com/sgl-project/sglang/pull/35794), [#37210](https://github.com/sgl-project/sglang/pull/37210), [#40068](https://github.com/sgl-project/sglang/pull/40068), [#40638](https://github.com/sgl-project/sglang/pull/40638), [#41816](https://github.com/sgl-project/sglang/pull/41816), [#42306](https://github.com/sgl-project/sglang/pull/42306), [#42309](https://github.com/sgl-project/sglang/pull/42309), [#42312](https://github.com/sgl-project/sglang/pull/42312), ... (17 total) |
+| `test/manual/ascend/llm_models/test_npu_granite_4_2_3b.py` | [#54341](https://github.com/sgl-project/sglang/pull/54341) |
 | `test/manual/models/test_granite_moe_hybrid.py` | [#15829](https://github.com/sgl-project/sglang/pull/15829), [#38375](https://github.com/sgl-project/sglang/pull/38375) |
 | `test/registered/unit/function_call/test_granite_toolcall_detector.py` | [#49600](https://github.com/sgl-project/sglang/pull/49600), [#53957](https://github.com/sgl-project/sglang/pull/53957) |
-| `test/registered/unit/models/test_granitemoe_split_expert_loading.py` | [#37679](https://github.com/sgl-project/sglang/pull/37679), [#46481](https://github.com/sgl-project/sglang/pull/46481), [#53957](https://github.com/sgl-project/sglang/pull/53957) |
+| `test/registered/unit/models/test_granitemoe_split_expert_loading.py` | [#37679](https://github.com/sgl-project/sglang/pull/37679), [#46481](https://github.com/sgl-project/sglang/pull/46481), [#51581](https://github.com/sgl-project/sglang/pull/51581), [#53957](https://github.com/sgl-project/sglang/pull/53957) |
 
 ## PR Coverage Summary
 
-- Git timeline checked through [c062b3f132ff](https://github.com/sgl-project/sglang/commit/c062b3f132ff57d21990a5b62f0f9f336ebe11a2) on 2026-12-12
-- Git-traced PRs: 54
+- Git timeline checked through [eb5e1dfe32d4](https://github.com/sgl-project/sglang/commit/eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3) on 2026-12-26
+- Git-traced PRs: 61
 - Extra PRs preserved from existing docs: 0
-- Total PRs in this document: 54
+- Total PRs in this document: 61
 - File trace command: `git log --first-parent --diff-merges=first-parent --name-only -- <model-files>`
 - Diff inventory source: GitHub pull request file metadata and available patch text; generated entries are not manual audits
 
@@ -88,6 +89,13 @@
 | 2026-12-07 | [#56084](https://github.com/sgl-project/sglang/pull/56084) | merged | [Refactor] model_loader: Move WeightsMapper and AutoWeightsLoader out of models/utils.py | `python/sglang/srt/models/granitemoe.py` |
 | 2026-12-09 | [#54980](https://github.com/sgl-project/sglang/pull/54980) | merged | [Doc] [Intel] cookbook: add validated Xeon recipes for 10 autoregressive and VLA models | `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` |
 | 2026-12-12 | [#57391](https://github.com/sgl-project/sglang/pull/57391) | merged | [Refactor] benchmark: Rename the three entries and remove `offline_throughput` | `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx`, `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py` |
+| 2026-12-14 | [#57938](https://github.com/sgl-project/sglang/pull/57938) | merged | [Doc] cookbook: Link recipe and directory tags to matching models | `docs/cookbook/autoregressive/IBM/Granite-4.2.mdx` |
+| 2026-12-16 | [#51581](https://github.com/sgl-project/sglang/pull/51581) | merged | [Perf] moe: Load fused expert tensors in one copy | `test/registered/unit/models/test_granitemoe_split_expert_loading.py`, `python/sglang/srt/models/granitemoe.py` |
+| 2026-12-17 | [#56777](https://github.com/sgl-project/sglang/pull/56777) | merged | [Doc] [Intel] cookbook: Add Intel Arc B-Series (BMG) configs for IFM Jais-3, K2-Horizon, and IBM Granite-4.2 | `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` |
+| 2026-12-17 | [#58989](https://github.com/sgl-project/sglang/pull/58989) | merged | [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy | `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` |
+| 2026-12-18 | [#54341](https://github.com/sgl-project/sglang/pull/54341) | merged | [Test] [NPU] granite-4.2: Add NPU manual test and weight path | `test/manual/ascend/llm_models/test_npu_granite_4_2_3b.py` |
+| 2026-12-19 | [#58324](https://github.com/sgl-project/sglang/pull/58324) | merged | [Doc] docker: Point docs at the per-family lmsysorg Docker Hub repos | `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx`, `docs/cookbook/autoregressive/IBM/Granite-4.2.mdx`, `python/sglang/srt/mem_cache/storage/flexkv/README.md` |
+| 2026-12-20 | [#59086](https://github.com/sgl-project/sglang/pull/59086) | merged | [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup | `python/sglang/srt/models/granitemoehybrid.py`, `python/sglang/srt/models/granite.py`, `python/sglang/srt/models/granitemoe.py` |
 
 ## Per-PR Diff Audit Cards
 
@@ -1636,6 +1644,174 @@ diff -- python/sglang/benchmark/one_batch_server.py
   - docs: `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` modified +1/-1
   - runtime: `python/sglang/srt/models/torch_native_llama.py` modified +2/-2; `python/sglang/srt/models/zaya.py` modified +1/-1; `python/sglang/benchmark/serving.py` modified +13/-2915; `python/sglang/benchmark/server_traffic.py` added +2923/-0; `python/sglang/benchmark/one_batch_server.py` modified +15/-1839; `python/sglang/benchmark/server_batch.py` added +1845/-0
 - Risk and verification: Runtime changes concentrate in `python/sglang/srt/models/torch_native_llama.py`, `python/sglang/srt/models/zaya.py`, `python/sglang/benchmark/serving.py`; regression risk is weight loading, parallel sharding, attention/MoE backend selection, and parser output.
+
+### PR #57938 - [Doc] cookbook: Link recipe and directory tags to matching models
+
+- Link: https://github.com/sgl-project/sglang/pull/57938
+- Status/date: merged / 2026-12-14
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/IBM/Granite-4.2.mdx`; associated commits `3babbdb3af84`
+- Generated inventory (not a manual audit): GitHub files API, 198 files, +956/-577, 3352 patch lines available.
+
+- `docs/cookbook/autoregressive/IBM/Granite-4.2.mdx` modified +3/-0 (3 lines); hunks: -3,8 +3,11 @@ title: Granite 4.2
+
+```diff
+diff -- docs/cookbook/autoregressive/IBM/Granite-4.2.mdx
+@@ -3,8 +3,11 @@ title: Granite 4.2
++capabilities: [reasoning, tool-calling]
++<div className="not-prose sgc-recipe-tags"><a href="/cookbook/browse/by-modality#text">Text</a><a href="/cookbook/browse/by-modality?tag=reasoning">Reasoning</a><a href="/cookbook
+```
+
+### PR #51581 - [Perf] moe: Load fused expert tensors in one copy
+
+- Link: https://github.com/sgl-project/sglang/pull/51581
+- Status/date: merged / 2026-12-16
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/granitemoe.py`, `test/registered/unit/models/test_granitemoe_split_expert_loading.py`; associated commits `025d7e90dd3f`
+- Generated inventory (not a manual audit): GitHub files API, 10 files, +567/-130, 963 patch lines available.
+
+- `test/registered/unit/models/test_granitemoe_split_expert_loading.py` modified +37/-28 (65 lines); hunks: -19,7 +19,7; -153,18 +153,6 @@ def test_non_expert_tensors_pass_through_untouched(self):; symbols: test_non_expert_tensors_pass_through_untouched, test_packed_layout_experts_pass_through, test_unrecognised_expert_tensor_raises, TestIsPackedExpert
+- `python/sglang/srt/models/granitemoe.py` modified +24/-22 (46 lines); hunks: -35,23 +35,29; -67,11 +73,6 @@ def _match_split_expert(; symbols: granitemoe_split_expert_weights, granitemoe_load_packed_experts, _match_split_expert, _is_packed_expert
+
+```diff
+diff -- test/registered/unit/models/test_granitemoe_split_expert_loading.py
+@@ -19,7 +19,7 @@
+-    _is_packed_expert,
++    granitemoe_load_packed_experts,
+@@ -153,18 +153,6 @@ def test_non_expert_tensors_pass_through_untouched(self):
+-    def test_packed_layout_experts_pass_through(self):
+-        """The packed (unquantized) path pre-splits into w1/w2/w3, which load
+-        downstream. Claiming or rejecting them here breaks the bf16 model."""
+diff -- python/sglang/srt/models/granitemoe.py
+@@ -35,23 +35,29 @@
+-def granitemoe_split_expert_weights(
++def granitemoe_load_packed_experts(
++    params_dict: dict[str, torch.nn.Parameter],
+-    """Split the packed expert tensors into per-expert w1/w2/w3."""
++    """Load the packed expert tensors, yielding the tensors it does not claim."""
+-            for e in range(weight.size(0)):
+```
+
+### PR #56777 - [Doc] [Intel] cookbook: Add Intel Arc B-Series (BMG) configs for IFM Jais-3, K2-Horizon, and IBM Granite-4.2
+
+- Link: https://github.com/sgl-project/sglang/pull/56777
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx`; associated commits `0b364f07b9ef`
+- Generated inventory (not a manual audit): GitHub files API, 3 files, +114/-17, 274 patch lines available.
+
+- `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` modified +25/-5 (30 lines); hunks: -69,7 +69,7 @@ export const config = {; -81,7 +81,7 @@ export const config = {
+
+```diff
+diff -- docs/src/snippets/configs/ibm-granite/granite-4.2.jsx
+@@ -69,7 +69,7 @@ export const config = {
+-      showWhen: (base) => base.hw !== "xeon",
++      showWhen: (base) => base.hw !== "xeon" && base.hw !== "arc_b",
+@@ -81,7 +81,7 @@ export const config = {
+-      showWhen: (base) => base.hw !== "xeon",
++      showWhen: (base) => base.hw !== "xeon" && base.hw !== "arc_b",
+@@ -94,7 +94,7 @@ export const config = {
+```
+
+### PR #58989 - [Doc] cookbook: Deprecate legacy pickers, polish HIG layout, and clean website copy
+
+- Link: https://github.com/sgl-project/sglang/pull/58989
+- Status/date: merged / 2026-12-17
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx`; associated commits `6db9b2958649`
+- Generated inventory (not a manual audit): GitHub files API, 268 files, +17824/-17086, 38126 patch lines available.
+
+- `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` modified +2/-2 (4 lines); hunks: -89,7 +89,7 @@ export const config = {; -100,7 +100,7 @@ export const config = {
+
+```diff
+diff -- docs/src/snippets/configs/ibm-granite/granite-4.2.jsx
+@@ -89,7 +89,7 @@ export const config = {
+-        { id: "nixl", label: "NiXL" },
++        { id: "nixl", label: "NIXL" },
+@@ -100,7 +100,7 @@ export const config = {
+-        { id: "nixl", label: "NiXL" },
++        { id: "nixl", label: "NIXL" },
+```
+
+### PR #54341 - [Test] [NPU] granite-4.2: Add NPU manual test and weight path
+
+- Link: https://github.com/sgl-project/sglang/pull/54341
+- Status/date: merged / 2026-12-18
+- Trace source: `git log --name-only -- <model-files>` found it through `test/manual/ascend/llm_models/test_npu_granite_4_2_3b.py`; associated commits `fbffa4487bef`
+- Generated inventory (not a manual audit): GitHub files API, 2 files, +32/-0, 40 patch lines available.
+
+- `test/manual/ascend/llm_models/test_npu_granite_4_2_3b.py` added +29/-0 (29 lines); hunks: -0,0 +1,29; symbols: TestGranite42_3B
+
+```diff
+diff -- test/manual/ascend/llm_models/test_npu_granite_4_2_3b.py
+@@ -0,0 +1,29 @@
++import unittest
++from sglang.test.ascend.gsm8k_ascend_mixin import GSM8KAscendMixin
++from sglang.test.ascend.test_ascend_utils import GRANITE_4_2_3B_WEIGHTS_PATH
++from sglang.test.test_utils import CustomTestCase
++class TestGranite42_3B(GSM8KAscendMixin, CustomTestCase):
++    """Testcase: Verify that the inference accuracy of the ibm-granite/granite-4.2-3b model on the GSM8K dataset is no less than 0.72.
+```
+
+### PR #58324 - [Doc] docker: Point docs at the per-family lmsysorg Docker Hub repos
+
+- Link: https://github.com/sgl-project/sglang/pull/58324
+- Status/date: merged / 2026-12-19
+- Trace source: `git log --name-only -- <model-files>` found it through `docs/cookbook/autoregressive/IBM/Granite-4.2.mdx`, `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx`; associated commits `7ee124b5277c`
+- Generated inventory (not a manual audit): GitHub files API, 57 files, +158/-136, 846 patch lines available.
+
+- `docs/src/snippets/configs/ibm-granite/granite-4.2.jsx` modified +2/-2 (4 lines); hunks: -59,8 +59,8 @@ export const config = {
+- `docs/cookbook/autoregressive/IBM/Granite-4.2.mdx` modified +3/-3 (6 lines); hunks: -33,7 +33,7 @@ Then run the **Python** output of the command panel below in t...; -53,7 +53,7 @@ import { benchmarks } from "/src/snippets/configs/ibm-granite/...
+- `python/sglang/srt/mem_cache/storage/flexkv/README.md` modified +3/-3 (6 lines); hunks: -16,7 +16,7 @@ exercised. Adjust paths / model / GPU as needed.; -32,7 +32,7 @@ docker run -d --name flexkv-sglang \
+
+```diff
+diff -- docs/src/snippets/configs/ibm-granite/granite-4.2.jsx
+@@ -59,8 +59,8 @@ export const config = {
+-    h200: "lmsysorg/sglang:dev",
+-    b200: "lmsysorg/sglang:dev",
++    h200: "lmsysorg/sglang-nightly:dev",
++    b200: "lmsysorg/sglang-nightly:dev",
+diff -- docs/cookbook/autoregressive/IBM/Granite-4.2.mdx
+@@ -33,7 +33,7 @@ Then run the **Python** output of the command panel below in that environment.
+-docker pull lmsysorg/sglang:dev
++docker pull lmsysorg/sglang-nightly:dev
+@@ -53,7 +53,7 @@ import { benchmarks } from "/src/snippets/configs/ibm-granite/granite-4.2-benchm
+-  The H200 speed results use `lmsysorg/sglang:dev` at SGLang commit `d59c1ddf7` and the B200 results at commit `d10a656ad8`; the launch recipes were verified end to end on both GP
++  The H200 speed results use `lmsysorg/sglang-nightly:dev` at SGLang commit `d59c1ddf7` and the B200 results at commit `d10a656ad8`; the launch recipes were verified end to end on
+@@ -106,7 +106,7 @@ import { Playground } from "/src/snippets/_playground.jsx";
+diff -- python/sglang/srt/mem_cache/storage/flexkv/README.md
+@@ -16,7 +16,7 @@ exercised. Adjust paths / model / GPU as needed.
+-* `lmsysorg/sglang:dev` (or any sglang container with CUDA 12.x + torch 2.10+).
++* `lmsysorg/sglang-nightly:dev` (or any sglang container with CUDA 12.x + torch 2.10+).
+```
+
+### PR #59086 - [Refactor] kernels: Share SM120 MLA dispatch and speculative verification setup
+
+- Link: https://github.com/sgl-project/sglang/pull/59086
+- Status/date: merged / 2026-12-20
+- Trace source: `git log --name-only -- <model-files>` found it through `python/sglang/srt/models/granite.py`, `python/sglang/srt/models/granitemoe.py`, `python/sglang/srt/models/granitemoehybrid.py`; associated commits `38aa6c343b0e`
+- Generated inventory (not a manual audit): GitHub files API, 331 files, +7634/-15000, 36306 patch lines available.
+
+- `python/sglang/srt/models/granitemoehybrid.py` modified +40/-58 (98 lines); hunks: -79,6 +79,44 @@ def _make_stages(layer, config: GraniteMoeHybridConfig, layer...; -106,35 +144,7 @@ def __init__(; symbols: _make_stages, _init_decoder_ffn, GraniteMoeHybridMambaDecoderLayer, __init__
+- `python/sglang/srt/models/granite.py` modified +3/-14 (17 lines); hunks: -30,9 +30,9; -95,19 +95,8 @@ def __init__(; symbols: __init__
+- `python/sglang/srt/models/granitemoe.py` modified +2/-14 (16 lines); hunks: -19,7 +19,7; -224,19 +224,7 @@ def __init__(; symbols: __init__
+
+```diff
+diff -- python/sglang/srt/models/granitemoehybrid.py
+@@ -79,6 +79,44 @@ def _make_stages(layer, config: GraniteMoeHybridConfig, layer_idx: int):
++def _init_decoder_ffn(
++    layer: nn.Module,
++    config: GraniteMoeHybridConfig,
++    layer_idx: int,
++    quant_config: QuantizationConfig | None,
++    prefix: str,
+diff -- python/sglang/srt/models/granite.py
+@@ -30,9 +30,9 @@
+-    MergedColumnParallelLinear,
++    init_gated_mlp_projections,
+@@ -95,19 +95,8 @@ def __init__(
+-        self.gate_up_proj = MergedColumnParallelLinear(
+-            hidden_size,
+-            [intermediate_size] * 2,
+diff -- python/sglang/srt/models/granitemoe.py
+@@ -19,7 +19,7 @@
+```
 
 ## Gap-Closure Notes
 
